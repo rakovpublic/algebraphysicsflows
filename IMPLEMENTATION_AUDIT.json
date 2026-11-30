@@ -1,0 +1,1091 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-11-30T00:52:33.809379",
+  "phase": "1C",
+  "registry_validation": {
+    "total_records": 2426,
+    "canonical_concepts": 446,
+    "operations": 1980
+  },
+  "audit_statistics": {
+    "concepts_audited": 87,
+    "status_breakdown": {
+      "PARTIAL": 58,
+      "FULL_NATIVE": 29
+    }
+  },
+  "authoritative_source": "MATHEMATICS_ARCHITECTURE_MAPPING.json",
+  "mappings": [
+    {
+      "concept_id": "abstract-algebra.law-counterexample-search",
+      "keywords": [
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "core",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "foundations.empty-set",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses AbelianGroupElement",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "foundations.singleton",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "number-systems.n",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "number-systems.q",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "number-systems.z",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "number-systems.modular-integers",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.AbelianGroupElementAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses AbelianGroupElement",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.AbelianGroupHomomorphismAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.AbelianGroupTypeAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses AbelianGroupType",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.BooleanAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses AbelianGroupElement",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteAdjunctionAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteCategoryAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteCoconeAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteConeAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteEquivalenceAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteFunctorAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteIntegerFunctionAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteIntegerRelationAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteMarkovAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteNaturalTransformationAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteProbabilityAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteSimplicialAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.FiniteSimplicialMapAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegerMatrixFamily",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegerRing",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses AbelianGroupElement",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegerSetAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegerVectorFamily",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses AbelianGroupElement",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegralChainConeMapAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegralChainMappingConeAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegralConeChainAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegralConeCochainAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegralConeEquivalenceAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegralConeHomotopyAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegralConeMapSpaceAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.IntegralHomologyAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.NaturalSemiring",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses AbelianGroupElement",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.PolynomialCellAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.PolynomialChainAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.PolynomialDifferentialFormAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.PresentedAbelianGroupAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses AbelianGroupElement",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.PrimeField",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalAffineSpaceAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalComplexField",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalCyclotomicAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalDixonZ2Algebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalExteriorAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalField",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalFunctionField",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalImaginaryAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalMatrixAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalMatrixFamily",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalMultivariatePolynomialAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalOctonionAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalPolynomialMapAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalPolynomialRing",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalQuaternionAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalSampleAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalTensorAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalTwistedHahnMalcevNeumannAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalTwistedLatticeAlgebraFamily",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalVectorFamily",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RationalVectorSpace",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RelativeCapProductAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RelativeSimplicialAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RelativeSimplicialChainAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RelativeSimplicialCochainAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RelativeSimplicialMapAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RelativeSimplicialTripleAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.RelativeSimplicialTripleMapAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.ResidueRing",
+      "keywords": [
+        "Lambda function calls",
+        "Algebraic operation declarations (closed/unary/binary)",
+        "Uses Algebra",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "concrete",
+      "sublayer": "hybrid",
+      "status": "FULL_NATIVE"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialChainAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialChainEquivalenceAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialChainHomotopyAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialChainMapAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialChainMapClassAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialChainMapSpaceAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialCochainAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialCollapseAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialCollapseSequenceAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialCoverAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialCoverMapAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialHomotopyAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialHomotopyEquivalenceAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialHomotopyPathAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SimplicialSubdivisionAlgebra",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    },
+    {
+      "concept_id": "concrete-algebra.SymmetricGroup",
+      "keywords": [
+        "Lambda function calls",
+        "Uses IMathToolInitializer",
+        "Imports from mathematics package",
+        "Uses mathematical structure: True"
+      ],
+      "layer": "foundations",
+      "sublayer": "hybrid",
+      "status": "PARTIAL"
+    }
+  ]
+}

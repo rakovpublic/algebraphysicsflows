@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created": "2026-11-28T23:30:00+02:00",
+    "branch": "new-branch",
+    "author": "Algebra Physics Autonomous Agent"
+  },
+  "architecture_overview": {
+    "description": "Multi-layered architecture separating mathematical abstractions from concrete implementations",
+    "primary_layers": [
+      "mathematics/ - Mathematical utilities, interfaces, and abstractions",
+      "algebra/concrete/ - Concrete algebraic structure implementations"
+    ],
+    "build_system": "Maven (Java 1.8)"
+  },
+  "components": {
+    "layer_1_mathematics_abstractions": {
+      "location": "mathematics/",
+      "files_count": 135,
+      "responsibility": "Mathematical definitions, interfaces, generic operations",
+      "subpackages": [
+        {"name": "adapters", "purpose": "Bridge patterns between systems"},
+        {"name": "applied", "purpose": "Applied mathematical utilities"},
+        {"name": "calculus", "purpose": "Calculus operations and derivatives"},
+        {"name": "catalog", "purpose": "Mathematical entity catalogs"},
+        {"name": "core", "purpose": "Core algebraic interfaces and base classes"},
+        {"name": "examples", "purpose": "Example implementations and demonstrations"},
+        {"name": "foundations", "purpose": "Foundational set theory and logic"},
+        {"name": "linear", "purpose": "Linear algebra operations"},
+        {"name": "numbers", "purpose": "Number system abstractions (R, Q, Z)"},
+        {"name": "probability", "purpose": "Probability theory implementations"},
+        {"name": "statistics", "purpose": "Statistical computations"},
+        {"name": "structures", "purpose": "Abstract algebraic structures"},
+        {"name": "topology", "purpose": "Topological space definitions"}
+      ]
+    },
+    "layer_2_concrete_implementations": {
+      "location": "algebra/concrete/",
+      "files_count": 60,
+      "responsibility": "Concrete algebraic structure implementations",
+      "patterns": ["Algebra<T> carrier model", "AbstractAlgebra base implementation"]
+    },
+    "layer_3_infrastructure": {
+      "location": "Other packages in src/main/java",
+      "components": [
+        "Factories (AlgebraFactories)",
+        "Operation registration (OperationRegistration)",
+        "Matrix and family utilities",
+        "Ring/field definitions"
+      ]
+    }
+  },
+  "integration_points": {
+    "operation_registry": {
+      "pattern": "OperationRegistration.java in algebra package",
+      "purpose": "Central registry for mathematical operations"
+    },
+    "mathematical_tools": {
+      "location": "mathematics/catalog/",
+      "purpose": "Tool registry and catalog of available operations"
+    }
+  },
+  "known_gaps": [
+    "AbstractAlgebra interface - needs verification in actual source",
+    "MathTool registry - existence and semantics to confirm",
+    "Cross-domain compatibility uses class names rather than mathematical definitions",
+    "Missing provenance/law tracking in operation interfaces"
+  ],
+  "architectural_principles": [
+    "Separation of abstractions (mathematics/) from implementations (algebra/concrete/)",
+    "Carrier pattern for type-specific algebras",
+    "Operation registration pattern for extensibility",
+    "Interface-first design with concrete implementations"
+  ]
+}
