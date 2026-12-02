@@ -1,6 +1,6 @@
 # Two-Tier Hybrid Algebra — Definition and Establish Status
 
-Status: **Tier 1 implemented and source-verified. Tier 2 implemented as a rational-function subring. The proposed full embedding is FALSIFIED.**
+Status: **Tier 1 implemented and source-verified. Tier 2 implemented as a rational-function subring. The proposed full embedding is FALSIFIED. The E3 associator quotient is implemented and verified on finite examples, but it is not faithful.**
 
 This document defines the two objects precisely, maps them to actual Java source, and records the mathematical obstruction. It is not a substitute for the implementation or tests cited.
 
@@ -90,7 +90,7 @@ Distinct constructions, not equivalent to the falsified embedding:
 
 1. **Restricted associative subalgebra embedding.** The quaternion slice \(\mathbb H(\mathbb Q)\) embeds in Tier 2. This is implemented and tested (`embed-quaternion`, round trip exact). It does not carry the octonion directions \(l,il,jl,kl\) or the odd crossed-product block.
 2. **Regular representation on a module.** `RationalDixonZ2.leftMultiplicationMatrix()` is a faithful \(\mathbb Q\)-linear map to \(128\times128\) matrices. It is explicitly documented as *not* a multiplicative representation when the algebra is nonassociative.
-3. **Associative quotient by the associator ideal.** Mathematically available in principle; **NOT_IMPLEMENTED**. It would not be faithful.
+3. **Associative quotient by the associator ideal.** Implemented exactly for finite-dimensional rational algebras (`FiniteDimensionalAlgebra`, `AssociativeQuotient`) and verified on two examples (`AssociativeQuotientTest`). For the 3-dimensional witness \(1,x,y\) with \(x^2=y\), \(xy=y\), \(yx=y^2=0\), the associator \((xx)y-x(xy)=-y\) generates a 1-dimensional ideal and the quotient is a genuine 2-dimensional associative algebra. For the rational octonions the associator ideal is the whole algebra, because the octonions are simple, so the quotient is zero. The quotient is **not faithful**: it removes the obstruction by discarding information and does not reopen the full embedding.
 4. **Non-faithful representation.** Viable but does not establish an embedding.
 
 ## 5. Six-path consequence
@@ -109,4 +109,5 @@ No branch may claim a Tier-1-to-Tier-2 algebra embedding. Any downstream constru
 mvn -f groupimp/pom.xml -q test -Dtest=DixonZ2GradingTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierEmbeddingObstructionTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwistedHahnMalcevNeumannStructureTest
+mvn -f groupimp/pom.xml -q test -Dtest=AssociativeQuotientTest
 ```

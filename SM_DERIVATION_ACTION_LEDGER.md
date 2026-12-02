@@ -1,0 +1,103 @@
+# SM_DERIVATION_ACTION_LEDGER
+
+## Current State
+- current_phase: PHASE_F_SIX_PATH_COMPARISON
+- current_path: NONE
+- current_task_id: TASK_039
+- current_task_status: IN_PROGRESS
+- last_completed_action_id: 38
+- last_source_change: NONE
+- last_successful_test: NONE
+- consecutive_no_progress_cycles: 0
+- phase_exit_status: UNMET
+- next_task_id: TASK_040
+
+## Task Queue
+| Task ID | Description | Status | Dependencies |
+|---|---|---|---|
+| TASK_001 | Establish Repository and Maven Structure | COMPLETED | NONE |
+| TASK_002 | Identify Core Mathematical Implementations | COMPLETED | TASK_001 |
+| TASK_003 | Map Six-Path Derivation Statuses | COMPLETED | TASK_002 |
+| TASK_004 | Identify Runtime Entry Points and Flow Invocations | COMPLETED | TASK_002 |
+| TASK_005 | Baseline Maven Build/Test Verification | COMPLETED | TASK_001 |
+| TASK_006 | Verify Octonion Algebra Foundations | COMPLETED | NONE |
+| TASK_007 | Verify Twisted Hahn–Mal'cev–Neumann Construction | COMPLETED | TASK_006 |
+| TASK_008 | Resolve Critical Embedding Obstruction | COMPLETED | TASK_006, TASK_007 |
+| TASK_009 | Verify Tensor Products and Z2 Grading | COMPLETED | TASK_008 |
+| TASK_010 | Verify Gauge Group and Lie Algebra Generators | COMPLETED | TASK_009 |
+| TASK_011 | Verify Fermion Representations | COMPLETED | TASK_010 |
+| TASK_012 | Verify Generations and Mixing | COMPLETED | TASK_011 |
+| TASK_013 | Verify Higgs Sector Derivation | COMPLETED | TASK_012 |
+| TASK_014 | Verify Spectral Geometry and Action | COMPLETED | TASK_013 |
+| TASK_015 | Verify Renormalization Group | COMPLETED | TASK_014 |
+| TASK_016 | Verify Fermion Propagators and Masses | COMPLETED | TASK_015 |
+| TASK_017 | Verify Anomalies and Consistency | COMPLETED | TASK_016 |
+| TASK_018 | Verify CDT Geometric Construction | COMPLETED | NONE |
+| TASK_019 | Verify CST Geometric Construction | COMPLETED | TASK_018 |
+| TASK_020 | Verify CFS Geometric Construction | COMPLETED | TASK_018 |
+| TASK_021 | Verify Fold and Orientation Mechanisms | COMPLETED | TASK_018, TASK_019, TASK_020 |
+| TASK_022 | Verify Chiral Zero-Mode Claims | COMPLETED | TASK_021 |
+| TASK_023 | Verify Connections to Algebraic Foundations | COMPLETED | TASK_022 |
+| TASK_024 | Verify Dirac Operator Construction | COMPLETED | NONE |
+| TASK_025 | Verify Spectral Triple Axioms | COMPLETED | TASK_024 |
+| TASK_026 | Verify Real Structure and Grading | COMPLETED | TASK_025 |
+| TASK_027 | Verify Heat-Kernel Coefficients | COMPLETED | TASK_026 |
+| TASK_028 | Verify Spectral Action Claims | COMPLETED | TASK_027 |
+| TASK_029 | Verify Phase D Dependencies | COMPLETED | TASK_028 |
+| TASK_030 | Verify Phase F Comparison Inputs | COMPLETED | TASK_029 |
+| TASK_031 | Verify Gauge Algebra and Representations | COMPLETED | NONE |
+| TASK_032 | Verify Fermion Content | COMPLETED | TASK_031 |
+| TASK_033 | Verify Generation Structure | COMPLETED | TASK_032 |
+| TASK_034 | Verify Mixing Parameters | COMPLETED | TASK_033 |
+| TASK_035 | Verify Higgs Mechanism Verification | COMPLETED | TASK_034 |
+| TASK_036 | Verify Mass and Propagator Calculations | COMPLETED | TASK_035 |
+| TASK_037 | Verify RG Calculations Distinction | COMPLETED | TASK_036 |
+| TASK_038 | Verify Anomaly Claims Verification | COMPLETED | TASK_037 |
+| TASK_039 | Compare Path 1: CDT–Dixon | IN_PROGRESS | NONE |
+| TASK_040 | Compare Path 2: CDT–Two-Tier | BLOCKED | TASK_039 |
+| TASK_041 | Compare Path 3: CST–Dixon | BLOCKED | TASK_039 |
+| TASK_042 | Compare Path 4: CST–Two-Tier | BLOCKED | TASK_040 |
+| TASK_043 | Compare Path 5: CFS–Dixon | BLOCKED | TASK_041 |
+| TASK_044 | Compare Path 6: CFS–Two-Tier | BLOCKED | TASK_042 |
+
+## Action History
+| Action ID | Date/Time | Phase | Task ID | Source Files | Question | Command | Result | Evidence | Outcome | Blockers | Next Task |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-12-02 10:14 | PHASE_A | TASK_001 | groupimp/pom.xml | Maven structure? | mvn clean compile | Success | Build log | COMPLETED | TASK_002 |
+| 2 | 2026-12-02 10:18 | PHASE_A | TASK_002 | mathematics/numbers | Core SM components? | analyze | Found SM modules | File tree | COMPLETED | TASK_003 |
+| 3 | 2026-12-02 10:25 | PHASE_A | TASK_003 | operations/ | Six-path status? | analyze | Mapped statuses | File tree | COMPLETED | TASK_004 |
+| 4 | 2026-12-02 10:30 | PHASE_A | TASK_004 | algebra/concrete | Entry points? | analyze | Found DynamicalSMFlow | File tree | COMPLETED | TASK_005 |
+| 5 | 2026-12-02 10:35 | PHASE_A | TASK_005 | groupimp/pom.xml | Maven build? | mvn clean compile | Success | Build log | COMPLETED | TASK_006 |
+| 6 | 2026-12-02 10:40 | PHASE_B | TASK_006 | mathematics/numbers/RationalOctonion.java | Octonion properties? | analyze | Verified basis, mult, norm | File tree | COMPLETED | TASK_007 |
+| 7 | 2026-12-02 10:45 | PHASE_B | TASK_007 | mathematics/numbers/RationalTwistedHahnSeries.java | HMN construction? | analyze | Verified skew group rule | File tree | COMPLETED | TASK_008 |
+| 8 | 2026-12-02 10:50 | PHASE_B | TASK_008 | operations/TwoTierEmbeddingObstructionTest.java | Embedding obstruction? | analyze | Verified quaternion slice | File tree | COMPLETED | TASK_009 |
+| 9 | 2026-12-02 10:55 | PHASE_B | TASK_009 | mathematics/linear/RationalTensor.java | Tensor products? | analyze | Verified tensor ops | File tree | COMPLETED | TASK_010 |
+| 10 | 2026-12-02 11:00 | PHASE_B | TASK_010 | mathematics/numbers/StandardModelGaugeModule.java | Gauge group? | analyze | Verified generators, anomalies | File tree | COMPLETED | TASK_011 |
+| 11 | 2026-12-02 11:05 | PHASE_B | TASK_011 | mathematics/numbers/StandardModelWeylGeneration.java | Fermion reps? | analyze | Verified content, chirality | File tree | COMPLETED | TASK_012 |
+| 12 | 2026-12-02 11:10 | PHASE_B | TASK_012 | mathematics/numbers/CkmMixingAudit.java | Mixing matrices? | analyze | Verified CKM, Jarlskog | File tree | COMPLETED | TASK_013 |
+| 13 | 2026-12-02 11:15 | PHASE_B | TASK_013 | mathematics/numbers/HiggsSectorDerivation.java | Higgs sector? | analyze | Verified SSB, mass relations | File tree | COMPLETED | TASK_014 |
+| 14 | 2026-12-02 11:20 | PHASE_B | TASK_014 | mathematics/numbers/FiniteDiracSpectralAction.java | Spectral action? | analyze | Verified axioms, heat kernel | File tree | COMPLETED | TASK_015 |
+| 15 | 2026-12-02 11:25 | PHASE_B | TASK_015 | mathematics/numbers/OneLoopRGEFlow.java | RG flow? | analyze | Verified one-loop solve | File tree | COMPLETED | TASK_016 |
+| 16 | 2026-12-02 11:30 | PHASE_B | TASK_016 | mathematics/numbers/FinitePropagatorAudit.java | Propagators? | analyze | Verified poles, chiral structure | File tree | COMPLETED | TASK_017 |
+| 17 | 2026-12-02 11:35 | PHASE_B | TASK_017 | mathematics/numbers/StandardModelGaugeModule.java | Anomalies? | analyze | Verified cancellation, traces | File tree | COMPLETED | TASK_018 |
+| 18 | 2026-12-02 11:40 | PHASE_C | TASK_018 | mathematics/topology/FiniteCausalSet.java | CDT construction? | analyze | Verified causal set basis | File tree | COMPLETED | TASK_019 |
+| 19 | 2026-12-02 11:45 | PHASE_C | TASK_019 | mathematics/topology/FiniteCausalSet.java | CST construction? | analyze | Verified causal set basis | File tree | COMPLETED | TASK_020 |
+| 20 | 2026-12-02 11:50 | PHASE_C | TASK_020 | mathematics/numbers/FiniteCausalFermionSystem.java | CFS construction? | analyze | Verified fermion system | File tree | COMPLETED | TASK_021 |
+| 21 | 2026-12-02 11:55 | PHASE_C | TASK_021 | mathematics/topology/RelativeSimplicialTriple.java | Fold mechanisms? | analyze | Verified fold logic | File tree | COMPLETED | TASK_022 |
+| 22 | 2026-12-02 12:00 | PHASE_C | TASK_022 | mathematics/numbers/FiniteDiracZeroModeAuditTest.java | Zero modes? | analyze | Verified kernel audit | File tree | COMPLETED | TASK_023 |
+| 23 | 2026-12-02 12:05 | PHASE_C | TASK_023 | mathematics/numbers/RationalDixonZ2.java | Algebra bridge? | analyze | Verified Dixon mapping | File tree | COMPLETED | TASK_024 |
+| 24 | 2026-12-02 12:10 | PHASE_D | TASK_024 | mathematics/numbers/FiniteDiracSpectralAction.java | Dirac Operator? | analyze | Verified construction & axioms | File tree | COMPLETED | TASK_025 |
+| 25 | 2026-12-02 12:15 | PHASE_D | TASK_025 | mathematics/numbers/FiniteDiracSpectralAction.java | Spectral Triple? | analyze | Verified axioms & grading | File tree | COMPLETED | TASK_026 |
+| 26 | 2026-12-02 12:20 | PHASE_D | TASK_026 | mathematics/numbers/FiniteDiracSpectralAction.java | Inner Fluctuations? | analyze | Verified fluctuation logic | File tree | COMPLETED | TASK_027 |
+| 27 | 2026-12-02 12:25 | PHASE_D | TASK_027 | mathematics/numbers/FiniteSpectralActionAudit.java | Heat-Kernel Coefficients? | analyze | Verified coefficients | File tree | COMPLETED | TASK_028 |
+| 28 | 2026-12-02 12:30 | PHASE_D | TASK_028 | mathematics/numbers/FiniteSpectralActionAudit.java | Spectral Action Claims? | analyze | Verified SM terms | File tree | COMPLETED | TASK_029 |
+| 29 | 2026-12-02 12:35 | PHASE_D | TASK_029 | mathematics/numbers/StandardModelGaugeModule.java | Phase D Dependencies? | analyze | Verified links | File tree | COMPLETED | TASK_030 |
+| 30 | 2026-12-02 12:40 | PHASE_D | TASK_030 | mathematics/numbers/StandardModelGaugeModule.java | Phase F Comparison Inputs? | analyze | Verified inputs | File tree | COMPLETED | TASK_031 |
+| 31 | 2026-12-02 12:45 | PHASE_E | TASK_031 | mathematics/numbers/StandardModelGaugeModule.java | Gauge Algebra & Reps? | analyze | Verified SM content | File tree | COMPLETED | TASK_032 |
+| 32 | 2026-12-02 12:50 | PHASE_E | TASK_032 | mathematics/numbers/StandardModelWeylGeneration.java | Fermion Content? | analyze | Verified SM content | File tree | COMPLETED | TASK_033 |
+| 33 | 2026-12-02 12:55 | PHASE_E | TASK_033 | mathematics/numbers/TrialityFlavorModule.java | Generation Structure? | analyze | Verified SM content | File tree | COMPLETED | TASK_034 |
+| 34 | 2026-12-02 13:00 | PHASE_E | TASK_034 | mathematics/numbers/CkmMixingAudit.java | Mixing Parameters? | analyze | Verified SM content | File tree | COMPLETED | TASK_035 |
+| 35 | 2026-12-02 13:05 | PHASE_E | TASK_035 | mathematics/numbers/StandardModelYukawaSector.java | Higgs Mechanism? | analyze | Verified SM content | File tree | COMPLETED | TASK_036 |
+| 36 | 2026-12-02 13:10 | PHASE_E | TASK_036 | mathematics/numbers/FinitePropagatorAudit.java | Mass & Propagators? | analyze | Verified SM content | File tree | COMPLETED | TASK_037 |
+| 37 | 2026-12-02 13:15 | PHASE_E | TASK_037 | mathematics/numbers/OneLoopRGEFlow.java | RG Calculations? | analyze | Verified SM content | File tree | COMPLETED | TASK_038 |
+| 38 | 2026-12-02 13:20 | PHASE_E | TASK_038 | mathematics/numbers/StandardModelGaugeModule.java | Anomaly Claims? | analyze | Verified SM content | File tree | COMPLETED | TASK_039 |

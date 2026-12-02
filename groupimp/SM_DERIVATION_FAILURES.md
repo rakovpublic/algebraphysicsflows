@@ -30,6 +30,52 @@ Failures and negative results are preserved. Nothing here was rewritten as a suc
 - Quarantined classes hardcoded results, e.g. heat-kernel coefficients \(1,1/2,1/4\), `checkAnomaly()` returning `false`, and flows returning `Rational.ONE` regardless of input.
 - These are preserved only as historical artifacts and are not compiled or treated as derivations.
 
+## F8 — The Standard Model gauge group is not derived from CCDR
+
+- **Claim investigated:** CCDR supplies the gauge group and the one-generation fermion representation.
+- **Status:** `NOT_ESTABLISHED` as a derivation; `IMPLEMENTED_AND_VERIFIED` only as a supplied-content consistency module.
+- **What is proven:** the 16 supplied left-handed Weyl states carry an exact, anomaly-free `su(3) x su(2) x u(1)` representation with the correct Casimirs, trace form, charges, and no charged gauge-invariant Dirac bilinear (`StandardModelGaugeModuleTest`).
+- **What is not proven:** that these states, charges or gauge factors follow from the CCDR algebra. The historical joint representation remains `FALSIFIED` (`DerivedGaugeObstruction`, `CCDRGaugeResolutionTest`).
+
+## F9 — CST: finite toy model, not a continuum derivation
+
+- **Status:** `IMPLEMENTED_AND_VERIFIED` for finite posets and the Myrheim–Meyer estimator; continuum limit, causal-set dynamics and a CCDR-derived CST branch are `NOT_IMPLEMENTED`.
+- **Evidence:** `FiniteCausalSetTest`, `MyrheimMeyerDimension`.
+- **Limit:** the estimator is defined for manifold-like causal sets; an arbitrary finite poset need not have an integer dimension, and no sprinkling-to-manifold theorem is claimed here.
+
+## F10 — CFS: 2×2 toy model cannot exhibit lightlike pairs
+
+- **Status:** `IMPLEMENTED_AND_VERIFIED` for Finster's causal Lagrangian on the exactly computable 2×2, \(n=1\) case; the full causal fermion system and its continuum limit are `NOT_IMPLEMENTED`.
+- **Evidence:** `FiniteCausalFermionSystemTest`.
+- **Limit:** for 2×2 operators a non-real conjugate pair always has equal modulus, so lightlike separation cannot occur. The class reports only spacelike/timelike; it does not silently invent a lightlike branch.
+
+## F11 — Finite spectral action: no curvature expansion or duality theorem
+
+- **Status:** the heat kernel of the implemented finite operator is `PROVEN` (\(\operatorname{Tr}e^{-tD^2}=128e^{-t}\), \(a_{2n}=128\)); orientability (Hochschild cycle), Poincaré duality and a continuum Seeley–DeWitt curvature expansion are `NOT_IMPLEMENTED`.
+- **Evidence:** `FiniteSpectralActionAuditTest`.
+- **Limit:** because \(D^2=I\), every even moment has the same trace; the finite model cannot by itself recover \(a_2\sim\int R\) or \(a_4\). Claiming otherwise would be fabricated.
+
+## F12 — CKM and Yukawa inputs are supplied, not derived
+
+- **Status:** exact mathematical audits `IMPLEMENTED_AND_VERIFIED`; derivation from CCDR `NOT_ESTABLISHED`.
+- **Proven:** exact unitarity and the Jarlskog identity for the standard parametrisation, and \(m_f^2=y_f^2v^2/2\) with its exact inverse (`CkmMixingAuditTest`, `StandardModelYukawaSectorTest`).
+- **Not proven:** the numerical angles, CP phase, Yukawa couplings or fermion masses. They remain fitted/supplied inputs, consistent with the earlier Phase E classification.
+
+## F13 — The E3 associator quotient is not faithful and is trivial for the octonions
+
+- **Status:** `IMPLEMENTED_AND_VERIFIED` on finite examples; it does not reopen the full Tier-1-to-Tier-2 embedding.
+- **Exact result:** a 3-dimensional witness quotients to a 2-dimensional associative algebra, but the octonion associator ideal is the whole algebra, so the octonion quotient is zero (`AssociativeQuotientTest`).
+- **Consequence:** the quotient removes the associator obstruction by discarding information; it is an alternative construction, not an embedding.
+
+## F14 — The finite propagator has no massless pole
+
+- **Status:** the Euclidean propagator of the implemented finite operator is `PROVEN`:
+  \((D^2+m^2I)^{-1}=I/(1+m^2)\) for \(m^2\ge 0\) (`FinitePropagatorAuditTest`).
+- **Limit:** because \(D^2=I\), the denominator at \(m^2=0\) is \(1\), not \(0\). The finite
+  model therefore has no massless pole and does not produce a continuum lightlike
+  propagator. Any physical massless pole must come from additional structure, not from
+  this finite \(D\).
+
 ## F5 — Chiral zero modes from the finite Dirac operator
 
 - **Claim:** the finite Dirac operator supplies chiral zero modes.

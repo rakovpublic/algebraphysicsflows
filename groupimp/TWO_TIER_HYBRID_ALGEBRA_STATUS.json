@@ -31,8 +31,17 @@
   "available_constructions": {
     "quaternion_slice_embedding": "IMPLEMENTED_AND_TESTED (partial subalgebra only)",
     "regular_left_multiplication_representation": "IMPLEMENTED_AND_TESTED (Q-linear, explicitly not multiplicative)",
-    "associative_quotient_by_associator_ideal": "NOT_IMPLEMENTED (would not be faithful)",
+    "associative_quotient_by_associator_ideal": "IMPLEMENTED_AND_TESTED_ON_FINITE_EXAMPLES (not faithful; octonion quotient is zero)",
     "non_faithful_representation": "NOT_ESTABLISHED"
+  },
+  "associative_quotient": {
+    "implementation": "mathematics/numbers/FiniteDimensionalAlgebra.java; mathematics/numbers/AssociativeQuotient.java",
+    "construction": "span of all associators closed under left and right multiplication by the algebra basis; explicit complement; exact quotient structure constants",
+    "witness_3d": "quotient dimension 2, associative; the associator generator is projected to zero",
+    "octonions": "the associator ideal is the whole 8-dimensional algebra, so the quotient is zero-dimensional",
+    "faithful": false,
+    "reopens_full_embedding": false,
+    "evidence": ["AssociativeQuotientTest"]
   },
   "six_paths": {
     "CDT-TwoTier": "BLOCKED",

@@ -7,8 +7,8 @@ Six paths are treated independently. No equivalence is asserted between any two 
 | Branch | Approach A (Dixon / Octonionic) | Approach B (Two-Tier Hybrid) |
 |---|---|---|
 | **CDT** | `PARTIALLY_IMPLEMENTED` — shared Dixon algebra, finite simplicial topology, finite Dirac operator and fold exist; no CDT dynamics or CDT-specific chirality operator | `BLOCKED` — full embedding falsified; only the quaternion slice is available |
-| **CST** | `NOT_IMPLEMENTED` — no causal-set construction, operator, or boundary condition in source | `BLOCKED` — full embedding falsified |
-| **CFS** | `NOT_IMPLEMENTED` — CFS is not implemented and is not assumed to be CFT | `BLOCKED` — full embedding falsified |
+| **CST** | `FINITE_TOY_ONLY` — exact finite causal sets and the Myrheim–Meyer estimator implemented; no continuum limit, sprinkling theorem, or CCDR-derived CST dynamics | `BLOCKED` — full embedding falsified; only the quaternion slice is available |
+| **CFS** | `FINITE_TOY_ONLY` — exact Finster causal Lagrangian on 2×2, \(n=1\) data; no continuum limit and no lightlike separation at 2×2 | `BLOCKED` — full embedding falsified; only the quaternion slice is available |
 
 ## What is shared versus path-specific
 
@@ -22,10 +22,10 @@ Six paths are treated independently. No equivalence is asserted between any two 
 ### Path-specific
 
 - **CDT:** none implemented beyond the generic finite simplicial topology. No causal triangulation dynamics, no foliation operator, no CDT transfer matrix.
-- **CST:** nothing implemented.
-- **CFS:** nothing implemented.
+- **CST:** `FiniteCausalSet` and `MyrheimMeyerDimension` implement exact finite poset observables and the dimension estimator. This is a finite toy model; no continuum limit or causal-set dynamics is claimed.
+- **CFS:** `FiniteCausalFermionSystem` implements Finster's causal Lagrangian and action exactly on 2×2 operators with spin dimension \(n=1\). This is a finite toy model; no continuum limit is claimed, and 2×2 data cannot be lightlike.
 
-Consequently the shared algebra cannot be used to attribute a result to CST or CFS. Any claim of a CST-Dixon or CFS-Dixon derivation is currently `NOT_ESTABLISHED`.
+Consequently the shared algebra cannot be used to attribute a result to CST or CFS. Any claim of a CST-Dixon or CFS-Dixon derivation is currently `NOT_ESTABLISHED`; the finite implementations do not change that.
 
 ## Comparison of the two approaches on the shared algebra
 
@@ -36,7 +36,7 @@ Consequently the shared algebra cannot be used to attribute a result to CST or C
 | Full embedding A→B | — | `FALSIFIED` |
 | Quaternion slice | Embeds in A | Embeds in B; round trip exact |
 | Z2 grading | Block parity, verified for all 64×64 products | Not applicable to the represented subring |
-| Gauge Lie algebra | Raw commutator closed but Jacobi fails | No commutator construction registered |
+| Gauge Lie algebra | Raw commutator closed but Jacobi fails; explicit compact \(g_2\) and \(su(3)\) derivations exist | No commutator construction registered; E3 associator quotient implemented but not faithful |
 | Chirality | Fold sign bookkeeping; not the Dirac grading | Not implemented |
 | Zero modes | None: \(D^2=I\) | Not applicable |
 
@@ -63,3 +63,13 @@ which is not an equivalence of the full algebras and does not extend to the octo
 | No chiral zero modes | `FiniteDiracZeroModeAuditTest` |
 | Gauge sector and joint-representation failure | `CCDRGaugeResolutionTest` |
 | Spectral triple signs and quartic | `CCDRDynamicalDerivationTest` |
+| Octonion derivation algebra \(g_2\) and colour stabilizer | `OctonionDerivationAlgebraTest` |
+| Supplied 16-state SM gauge module and anomalies | `StandardModelGaugeModuleTest` |
+| Finite causal sets and Myrheim–Meyer estimator | `FiniteCausalSetTest` |
+| Finite causal fermion system (2×2, \(n=1\)) | `FiniteCausalFermionSystemTest` |
+| Electroweak vacuum and gauge masses | `StandardModelElectroweakSectorTest` |
+| Finite heat kernel and spectral action | `FiniteSpectralActionAuditTest` |
+| Finite Euclidean propagator | `FinitePropagatorAuditTest` |
+| E3 associator quotient | `AssociativeQuotientTest` |
+| CKM unitarity / Jarlskog | `CkmMixingAuditTest` |
+| Yukawa mass relation | `StandardModelYukawaSectorTest` |

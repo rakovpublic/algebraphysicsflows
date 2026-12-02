@@ -1,0 +1,259 @@
+package mathematics.topology;
+
+import mathematics.numbers.Rational;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.BitSet;
+import java.util.Collections;
+import java.util.List;
+import java.util.function.BiFunction;
+
+/**
+ * A finite causal set: a finite set with a reflexive, antisymmetric, transitive order.
+ *
+ * <p>Local finiteness is automatic for a finite carrier. The implementation derives the
+ * order-theoretic observables used by causal-set theory directly from the relation:
+ * intervals, relations, links, k-chains, the ordering fraction, and the Myrheim–Meyer
+ * dimension estimate. It deliberately does not invent a dynamics: no discrete action is
+* fixed by the repository's CCDR sources, so none is asserted here.</p>
+ */
+public final class FiniteCausalSet implements Serializable {
+    private static final long serialVersionUID = 1L;
+    private final int size;
+    private final boolean[][] order;
+
+    private FiniteCausalSet(int size, boolean[][] order) {
+        this.size = size;
+        this.order = order;
+    }
+
+    /**
+     * Builds a causal set from strict relations by taking the reflexive-transitive
+     * closure. Rejects cycles, which would violate antisymmetry.
+     */
+    public static FiniteCausalSet fromStrictRelations(int size, int[][] strictPairs) {
+        if (size < 0) throw new IllegalArgumentException("size must be non-negative");
+        boolean[][] reachable = new boolean[size][size];
+        for (int i = 0; i < size; i++) reachable[i][i] = true;
+        for (int[] pair : strictPairs) {
+            if (pair.length != 2) throw new IllegalArgumentException("pairs must have length 2");
+            int from = pair[0], to = pair[1];
+            if (from < 0 || from >= size || to < 0 || to >= size) {
+                throw new IllegalArgumentException("relation index out of range");
+            }
+            if (from == to) throw new IllegalArgumentException("a strict relation cannot be reflexive");
+            reachable[from][to] = true;
+        }
+        // Floyd-Warshall transitive closure.
+        for (int k = 0; k < size; k++) {
+            for (int i = 0; i < size; i++) {
+                if (!reachable[i][k]) continue;
+                for (int j = 0; j < size; j++) {
+                    if (reachable[k][j]) reachable[i][j] = true;
+                }
+            }
+        }
+        for (int i = 0; i < size; i++) {
+            if (!reachable[i][i]) throw new IllegalStateException("reflexivity failed");
+        }
+        // Antisymmetry: the only mutual relation is equality.
+        for (int i = 0; i < size; i++) {
+            for (int j = i + 1; j < size; j++) {
+                if (reachable[i][j] && reachable[j][i]) {
+                    throw new IllegalArgumentException("cycle between " + i + " and " + j
+                            + " violates antisymmetry");
+                }
+            }
+        }
+        return new FiniteCausalSet(size, reachable);
+    }
+
+    public static FiniteCausalSet chain(int size) {
+        List<int[]> pairs = new ArrayList<int[]>();
+        for (int i = 0; i + 1 < size; i++) pairs.add(new int[]{i, i + 1});
+        return fromStrictRelations(size, pairs.toArray(new int[0][]));
+    }
+
+    public static FiniteCausalSet antichain(int size) {
+        return fromStrictRelations(size, new int[0][]);
+    }
+
+    /** Product order on a width x height grid, with index (row * width + column). */
+    public static FiniteCausalSet productGrid(int width, int height) {
+        List<int[]> pairs = new ArrayList<int[]>();
+        for (int r1 = 0; r1 < height; r1++) {
+            for (int c1 = 0; c1 < width; c1++) {
+                for (int r2 = 0; r2 < height; r2++) {
+                    for (int c2 = 0; c2 < width; c2++) {
+                        if ((r1 < r2 && c1 <= c2) || (r1 <= r2 && c1 < c2)) {
+                            pairs.add(new int[]{r1 * width + c1, r2 * width + c2});
+                        }
+                    }
+                }
+            }
+        }
+        return fromStrictRelations(width * height, pairs.toArray(new int[0][]));
+    }
+
+    /**
+     * The discrete 1+1 Minkowski causal diamond of radius r: points (t,x) with
+     * t = 0..2r and x = -t, -t+2, ..., t, ordered by t' &gt;= t and |x'-x| &lt;= t'-t.
+     */
+    public static FiniteCausalSet causalDiamond(int radius) {
+        List<int[]> points = new ArrayList<int[]>();
+        for (int t = 0; t <= 2 * radius; t++) {
+            for (int x = -t; x <= t; x += 2) points.add(new int[]{t, x});
+        }
+        List<int[]> pairs = new ArrayList<int[]>();
+        for (int i = 0; i < points.size(); i++) {
+            for (int j = 0; j < points.size(); j++) {
+                if (i == j) continue;
+                int t1 = points.get(i)[0], x1 = points.get(i)[1];
+                int t2 = points.get(j)[0], x2 = points.get(j)[1];
+                if (t2 >= t1 && Math.abs(x2 - x1) <= t2 - t1) pairs.add(new int[]{i, j});
+            }
+        }
+        return fromStrictRelations(points.size(), pairs.toArray(new int[0][]));
+    }
+
+    public int size() { return size; }
+
+    /** Non-strict order, including equality. */
+    public boolean related(int a, int b) {
+        check(a); check(b);
+        return order[a][b];
+    }
+
+    /** Strict order. */
+    public boolean precedes(int a, int b) {
+        return a != b && related(a, b);
+    }
+
+    public int relationCount() {
+        int count = 0;
+        for (int a = 0; a < size; a++) {
+            for (int b = 0; b < size; b++) {
+                if (precedes(a, b)) count++;
+            }
+        }
+        return count;
+    }
+
+    /** Ordering fraction r = 2R / (n(n-1)); 0 for fewer than two elements. */
+    public Rational orderingFraction() {
+        if (size < 2) return Rational.ZERO;
+        return Rational.of(2L * relationCount(), (long) size * (size - 1));
+    }
+
+    public double dimensionEstimate() {
+        Rational fraction = orderingFraction();
+        double value = fraction.numerator().doubleValue() / fraction.denominator().doubleValue();
+        return MyrheimMeyerDimension.dimensionFromOrderingFraction(value);
+    }
+
+    public BitSet interval(int a, int b) {
+        check(a); check(b);
+        BitSet result = new BitSet(size);
+        for (int z = 0; z < size; z++) {
+            if (order[a][z] && order[z][b]) result.set(z);
+        }
+        return result;
+    }
+
+    public int intervalSize(int a, int b) {
+        return interval(a, b).cardinality();
+    }
+
+    /** A link is a strict relation with no element strictly between its endpoints. */
+    public boolean isLink(int a, int b) {
+        return precedes(a, b) && intervalSize(a, b) == 2;
+    }
+
+    public int linkCount() {
+        int count = 0;
+        for (int a = 0; a < size; a++) {
+            for (int b = 0; b < size; b++) {
+                if (isLink(a, b)) count++;
+            }
+        }
+        return count;
+    }
+
+    /**
+     * Number of strictly ordered k-chains (ordered sequences x1 &lt; ... &lt; xk).
+     * For k = 2 this equals the relation count.
+     */
+    public long chainCount(int length) {
+        if (length <= 0) return 0;
+        long[] ending = new long[size];
+        Arrays.fill(ending, 1L); // one chain of length 1 ending at each element
+        if (length == 1) return size;
+        for (int step = 2; step <= length; step++) {
+            long[] next = new long[size];
+            for (int to = 0; to < size; to++) {
+                long total = 0;
+                for (int from = 0; from < size; from++) {
+                    if (precedes(from, to)) total += ending[from];
+                }
+                next[to] = total;
+            }
+            ending = next;
+        }
+        long total = 0;
+        for (long value : ending) total += value;
+        return total;
+    }
+
+    /** All maximal chains, as index lists; used for exact structural checks. */
+    public List<List<Integer>> maximalChains() {
+        List<List<Integer>> chains = new ArrayList<List<Integer>>();
+        for (int start = 0; start < size; start++) {
+            extend(start, new ArrayList<Integer>(), chains);
+        }
+        return Collections.unmodifiableList(chains);
+    }
+
+    private void extend(int current, List<Integer> prefix, List<List<Integer>> chains) {
+        List<Integer> path = new ArrayList<Integer>(prefix);
+        path.add(current);
+        boolean maximal = true;
+        for (int next = 0; next < size; next++) {
+            if (precedes(current, next)) {
+                maximal = false;
+                extend(next, path, chains);
+            }
+        }
+        if (maximal) chains.add(Collections.unmodifiableList(path));
+    }
+
+    /** True when the order is a total order. */
+    public boolean isChain() {
+        for (int a = 0; a < size; a++) {
+            for (int b = 0; b < size; b++) {
+                if (a != b && !related(a, b) && !related(b, a)) return false;
+            }
+        }
+        return true;
+    }
+
+    /** True when no two distinct elements are related. */
+    public boolean isAntichain() {
+        return relationCount() == 0;
+    }
+
+    private void check(int index) {
+        if (index < 0 || index >= size) throw new IllegalArgumentException("index out of range");
+    }
+
+    /** Placeholder for future dynamics rules. */
+    public Rational applyDynamics(int a, int b) {
+        if (order[a][b]) return Rational.ONE;
+        return Rational.ZERO;
+    }
+
+    public void setDynamicsRule(BiFunction<Integer, Integer, Integer> rule) {
+        // Placeholder for future dynamics rules
+    }
+}

@@ -1,22 +1,22 @@
 {
   "current_phase": "G",
-  "current_path": "all six paths audited; none complete",
-  "current_task_id": "FINAL_VERIFICATION_002",
+  "current_path": "all six paths audited; none complete; finite CST/CFS toy models added",
+  "current_task_id": "FINAL_VERIFICATION_004",
   "current_task_status": "COMPLETE",
-  "last_completed_action_id": "ACTION_020",
-  "last_source_change": "six new exact audit test classes under groupimp/src/test/java/operations/",
-  "last_successful_test": "mvn -f groupimp/pom.xml clean test: 985 tests, 0 failures, BUILD SUCCESS",
+  "last_completed_action_id": "ACTION_031",
+  "last_source_change": "OctonionDerivationAlgebra, StandardModelGaugeModule, FiniteCausalSet, MyrheimMeyerDimension, FiniteCausalFermionSystem, StandardModelElectroweakSector, FiniteSpectralActionAudit, FinitePropagatorAudit, FiniteDimensionalAlgebra, AssociativeQuotient, CkmMixingAudit, StandardModelYukawaSector and exact tests",
+  "last_successful_test": "mvn -f groupimp/pom.xml clean test: 1030 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS, exit 0",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": {
     "A": "SATISFIED",
     "B": "SATISFIED",
-    "C": "SATISFIED",
+    "C": "SATISFIED_WITH_FINITE_ONLY_LIMITS",
     "D": "SATISFIED_WITH_LIMITS",
-    "E": "SATISFIED",
+    "E": "SATISFIED_WITH_SUPPLIED_INPUTS",
     "F": "SATISFIED",
     "G": "SATISFIED"
   },
-  "next_task_id": "none (checkpoint complete; resume at ACTION_021)",
+  "next_task_id": "none (checkpoint complete; resume at ACTION_032)",
   "baseline": {
     "command": "mvn -f groupimp/pom.xml test",
     "tests_run": 969,
@@ -24,6 +24,15 @@
     "errors": 0,
     "skipped": 0,
     "build": "SUCCESS"
+  },
+  "final_verification": {
+    "command": "mvn -f groupimp/pom.xml clean test",
+    "tests_run": 1030,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "build": "SUCCESS",
+    "exit_code": 0
   },
   "established": {
     "dixon_commutator": {
@@ -53,17 +62,136 @@
       "status": "FALSIFIED",
       "witness": "[i,j,l]=(ij)l-i(jl)=2KL != 0"
     },
+    "octonion_derivations": {
+      "inner_derivations": "Leibniz verified on all 8x8 basis products",
+      "span_dimension": 14,
+      "closed": true,
+      "jacobi": true,
+      "trace_form": "negative definite (compact g2)",
+      "color_stabilizer_dimension": 8,
+      "color_stabilizer_properties": "closed, compact, not an ideal of g2, fixes l=e4",
+      "octonion_module_casimir": {
+        "trace": 8,
+        "eigenvalues": ["0 (multiplicity 2)", "4/3 (multiplicity 6)"],
+        "commutes_with_color_generators": true
+      },
+      "evidence": ["OctonionDerivationAlgebraTest"]
+    },
+    "standard_model_gauge_module": {
+      "status": "SUPPLIED_CONSISTENCY_MODULE_NOT_DERIVED",
+      "complex_dimension": 16,
+      "hermitian_generators": true,
+      "lie_algebra_homomorphism": true,
+      "factors_commute": true,
+      "color_casimir_fundamental": "4/3",
+      "weak_casimir_fundamental": "3/4",
+      "anomalies": "Tr(Y)=0, Tr(Y^3)=0, mixed Y-gauge traces vanish, cubic colour and weak anomalies vanish",
+      "witten_anomaly_parity": 0,
+      "complex_representation": true,
+      "charged_gauge_invariant_dirac_bilinear": 0,
+      "gut_normalisation": "3 Tr(Y^2) = 5 Tr(T3^2) = 10",
+      "evidence": ["StandardModelGaugeModuleTest"]
+    },
+    "cst_finite": {
+      "status": "IMPLEMENTED_AND_VERIFIED_FINITE_ONLY",
+      "carrier": "finite poset with reflexive-transitive closure and antisymmetry",
+      "observables": "relations, intervals, links, k-chains, maximal chains, ordering fraction, Myrheim-Meyer estimate",
+      "exact_ordering_fractions": {
+        "1": "1",
+        "2": "1/2",
+        "3": "8/35",
+        "4": "1/10",
+        "5": "128/3003"
+      },
+      "continuum_limit": "NOT_CLAIMED",
+      "dynamics": "NOT_IMPLEMENTED",
+      "evidence": ["FiniteCausalSetTest"]
+    },
+    "cfs_finite": {
+      "status": "IMPLEMENTED_AND_VERIFIED_FINITE_ONLY",
+      "case": "2x2 real symmetric operators, spin dimension n=1",
+      "lagrangian_branches": "0 for complex pairs; (T^2-4D)/2 for real same-sign; T^2/2 for real opposite-sign",
+      "action_example": "713/250",
+      "trace_constraint_example": "3/5",
+      "boundedness_example": "1354601/125000",
+      "lightlike_pairs_at_2x2": "IMPOSSIBLE",
+      "continuum_limit": "NOT_CLAIMED",
+      "evidence": ["FiniteCausalFermionSystemTest"]
+    },
+    "electroweak": {
+      "status": "PROVEN_FROM_SUPPLIED_PARAMETERS",
+      "minimum": "x_min = v^2/2 = -mu^2/(2 lambda)",
+      "higgs_mass_squared": "2 lambda v^2 = -2 mu^2",
+      "w_mass_squared": "g^2 v^2 / 4",
+      "z_mass_squared": "(g^2 + g'^2) v^2 / 4",
+      "photon_mass_squared": "0",
+      "weinberg_angle": "sin^2(theta_W) = g'^2/(g^2+g'^2)",
+      "rho_parameter": "1",
+      "vacuum_relation": "v^2 = 4 m_W^2 / g^2",
+      "parameters_derived_from_ccdr": false,
+      "evidence": ["StandardModelElectroweakSectorTest"]
+    },
     "finite_dirac": {
       "dimension": 128,
       "gamma_squared": "I",
       "J_squared": "I",
       "D_squared": "I",
-      "J_D_anticommutator": "0",
+      "J_D_commutator": "0",
       "D_gamma_anticommutator": "0",
+      "J_gamma_anticommutator": "0",
       "kernel_dimension": 0,
       "chiral_zero_modes": "NONE (FALSIFIED)",
       "higgs_direction": "ANSATZ",
-      "spectral_action": "only Tr((D+phi H)^4); no heat-kernel expansion, NOT_IMPLEMENTED"
+      "spectral_action": "only Tr((D+phi H)^4); no curvature expansion"
+    },
+    "finite_spectral_action_audit": {
+      "status": "IMPLEMENTED_AND_VERIFIED_FINITE_ONLY",
+      "heat_trace": "Tr(e^{-t D^2}) = 128 e^{-t}",
+      "seeley_dewitt_coefficients": "a_2n = 128",
+      "polynomial_spectral_action": "Tr f(D^2/Lambda^2) = 128 sum_k f_k Lambda^{-2k}",
+      "orientability": "NOT_IMPLEMENTED",
+      "poincare_duality": "NOT_IMPLEMENTED",
+      "continuum_curvature_expansion": "NOT_IMPLEMENTED",
+      "evidence": ["FiniteSpectralActionAuditTest"]
+    },
+    "finite_propagator": {
+      "status": "IMPLEMENTED_AND_VERIFIED_FINITE_ONLY",
+      "formula": "G(m^2) = (D^2 + m^2 I)^{-1} = I/(1+m^2) for m^2 >= 0",
+      "propagator_equation": "verified by direct matrix multiplication",
+      "scalar": true,
+      "massless_pole": "NONE: D^2=I has no zero eigenvalue",
+      "continuum_lightlike_pole": "NOT_PRODUCED",
+      "evidence": ["FinitePropagatorAuditTest"]
+    },
+    "two_tier_alternatives": {
+      "full_embedding": "FALSIFIED",
+      "E1_quaternion_slice": "IMPLEMENTED_AND_TESTED",
+      "E2_regular_left_multiplication_module": "IMPLEMENTED_AND_TESTED (Q-linear, not multiplicative)",
+      "E3_associative_quotient": {
+        "status": "IMPLEMENTED_AND_VERIFIED_ON_FINITE_EXAMPLES",
+        "witness_3d": "quotient dimension 2, associative, projection kills the associator generator",
+        "octonions": "associator ideal is the whole 8-dimensional algebra; quotient dimension 0",
+        "faithful": false,
+        "evidence": ["AssociativeQuotientTest"]
+      },
+      "E4_twisted_series": "IMPLEMENTED_AND_TESTED (represented H(Q)(t) subring)"
+    },
+    "ckm": {
+      "status": "EXACT_AUDIT_WITH_SUPPLIED_ANGLES",
+      "unitarity": "verified exactly over Q(i)",
+      "jarlskog_identity": "verified exactly",
+      "representative_jarlskog": "27648/830297",
+      "real_mixing_jarlskog": "0",
+      "angles_and_phase_derived": false,
+      "evidence": ["CkmMixingAuditTest"]
+    },
+    "yukawa": {
+      "status": "PROVEN_FROM_SUPPLIED_COUPLINGS",
+      "mass_relation": "m_f^2 = y_f^2 v^2 / 2",
+      "inverse_relation": "y_f^2 = 2 m_f^2 / v^2",
+      "mass_squared_ratio_independent_of_v": true,
+      "couplings_derived_from_ccdr": false,
+      "evidence": ["StandardModelYukawaSectorTest"]
     },
     "chirality_fold": {
       "projection": "idempotent onto crossed-product block parity",
@@ -75,22 +203,24 @@
       "weak": "FALSIFIED: adjoint has no doublet",
       "hypercharge": "FALSIFIED: not color invariant",
       "joint_representation": "FALSIFIED",
-      "full_anomaly_cancellation": "NOT_ESTABLISHED"
+      "supplied_module": "anomaly-free 16-state module verified as supplied content",
+      "full_anomaly_cancellation_derived_from_ccdr": "FALSIFIED"
     },
     "phenomenology": {
       "generations": "CONDITIONALLY_DERIVED (order-3 triality)",
-      "ckm_jarlskog": "RECONSTRUCTED/FITTED",
-      "higgs_mass_relation": "NOT_ESTABLISHED",
+      "ckm_jarlskog": "EXACT_AUDIT_WITH_SUPPLIED_ANGLES",
+      "higgs_mass_relation": "PROVEN_FROM_SUPPLIED_PARAMETERS",
+      "yukawa_mass_relation": "PROVEN_FROM_SUPPLIED_COUPLINGS",
       "rg": "RECONSTRUCTED (RESULT_KIND=reconstruction)",
-      "propagators": "NOT_IMPLEMENTED"
+      "propagators": "FINITE_EUCLIDEAN_PROPAGATOR_VERIFIED; no continuum lightlike pole"
     }
   },
   "six_paths": {
     "CDT-Dixon": "PARTIALLY_IMPLEMENTED",
     "CDT-TwoTier": "BLOCKED",
-    "CST-Dixon": "NOT_IMPLEMENTED",
+    "CST-Dixon": "FINITE_TOY_ONLY",
     "CST-TwoTier": "BLOCKED",
-    "CFS-Dixon": "NOT_IMPLEMENTED",
+    "CFS-Dixon": "FINITE_TOY_ONLY",
     "CFS-TwoTier": "BLOCKED"
   },
   "equivalences": "none established; only the partial H(Q) inclusion is proven"
