@@ -1,0 +1,97 @@
+{
+  "current_phase": "G",
+  "current_path": "all six paths audited; none complete",
+  "current_task_id": "FINAL_VERIFICATION_002",
+  "current_task_status": "COMPLETE",
+  "last_completed_action_id": "ACTION_020",
+  "last_source_change": "six new exact audit test classes under groupimp/src/test/java/operations/",
+  "last_successful_test": "mvn -f groupimp/pom.xml clean test: 985 tests, 0 failures, BUILD SUCCESS",
+  "consecutive_no_progress_cycles": 0,
+  "phase_exit_status": {
+    "A": "SATISFIED",
+    "B": "SATISFIED",
+    "C": "SATISFIED",
+    "D": "SATISFIED_WITH_LIMITS",
+    "E": "SATISFIED",
+    "F": "SATISFIED",
+    "G": "SATISFIED"
+  },
+  "next_task_id": "none (checkpoint complete; resume at ACTION_021)",
+  "baseline": {
+    "command": "mvn -f groupimp/pom.xml test",
+    "tests_run": 969,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "build": "SUCCESS"
+  },
+  "established": {
+    "dixon_commutator": {
+      "definition": "commutator(a,b)=a*b-b*a, exact for all 4096 ordered basis pairs",
+      "span_dimension_over_Q": 63,
+      "closed_under_commutator": true,
+      "jacobi": false,
+      "jacobi_failing_triples": 7424,
+      "consequence": "closed bilinear bracket, not a Lie algebra"
+    },
+    "z2_grading": {
+      "block_parity": "verified for all 64x64 basis products",
+      "alpha": "involutive algebra automorphism, verified for all 64x64 basis pairs"
+    },
+    "hmn_subring": {
+      "carrier": "H(Q)(t) subset of H(Q)((Z;sigma,1))",
+      "associative": true,
+      "sigma": "involutive algebra automorphism",
+      "skew_law": "X*q=sigma(q)*X",
+      "inverses": "two-sided on tested samples",
+      "tau": "1; X^m X^n = X^(m+n)",
+      "full_octonion_embedding": "FALSIFIED",
+      "full_dixon_embedding": "FALSIFIED",
+      "embeddable_slice": "H(Q) only"
+    },
+    "two_tier_embedding": {
+      "status": "FALSIFIED",
+      "witness": "[i,j,l]=(ij)l-i(jl)=2KL != 0"
+    },
+    "finite_dirac": {
+      "dimension": 128,
+      "gamma_squared": "I",
+      "J_squared": "I",
+      "D_squared": "I",
+      "J_D_anticommutator": "0",
+      "D_gamma_anticommutator": "0",
+      "kernel_dimension": 0,
+      "chiral_zero_modes": "NONE (FALSIFIED)",
+      "higgs_direction": "ANSATZ",
+      "spectral_action": "only Tr((D+phi H)^4); no heat-kernel expansion, NOT_IMPLEMENTED"
+    },
+    "chirality_fold": {
+      "projection": "idempotent onto crossed-product block parity",
+      "dirac_grading_identification": "FALSIFIED",
+      "determination": "input sign product, not derived"
+    },
+    "gauge": {
+      "color": "compact su(3), Casimir 4/3 on octonion module and 2/3 on 16-dim occupation module",
+      "weak": "FALSIFIED: adjoint has no doublet",
+      "hypercharge": "FALSIFIED: not color invariant",
+      "joint_representation": "FALSIFIED",
+      "full_anomaly_cancellation": "NOT_ESTABLISHED"
+    },
+    "phenomenology": {
+      "generations": "CONDITIONALLY_DERIVED (order-3 triality)",
+      "ckm_jarlskog": "RECONSTRUCTED/FITTED",
+      "higgs_mass_relation": "NOT_ESTABLISHED",
+      "rg": "RECONSTRUCTED (RESULT_KIND=reconstruction)",
+      "propagators": "NOT_IMPLEMENTED"
+    }
+  },
+  "six_paths": {
+    "CDT-Dixon": "PARTIALLY_IMPLEMENTED",
+    "CDT-TwoTier": "BLOCKED",
+    "CST-Dixon": "NOT_IMPLEMENTED",
+    "CST-TwoTier": "BLOCKED",
+    "CFS-Dixon": "NOT_IMPLEMENTED",
+    "CFS-TwoTier": "BLOCKED"
+  },
+  "equivalences": "none established; only the partial H(Q) inclusion is proven"
+}
