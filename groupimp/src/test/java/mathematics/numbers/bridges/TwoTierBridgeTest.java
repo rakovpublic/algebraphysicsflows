@@ -1,63 +1,50 @@
 package mathematics.numbers.bridges;
 
-import algebra.concrete.RationalDixonZ2Algebra;
-import mathematics.numbers.*;
-import mathematics.linear.ComplexRationalMatrix;
-import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
+import mathematics.calculus.Polynomial;
+import mathematics.calculus.RationalFunction;
+import mathematics.numbers.Rational;
+import mathematics.numbers.RationalComplex;
+import mathematics.numbers.RationalDixonZ2;
+import mathematics.numbers.RationalOctonion;
+import mathematics.numbers.RationalTwistedHahnSeries;
+import org.junit.Test;
+import static org.junit.Assert.*;
 
+/**
+ * The bridge is a restricted, non-faithful map, not the falsified full
+ * embedding.  It is defined only on the complex scalar slice of the Dixon
+ * algebra and is therefore tested only there.
+ */
 public class TwoTierBridgeTest {
-    @Test
-    public void testNonFaithfulRepresentationPreservesCasimir() {
-        RationalField rationals = new RationalField();
-        RationalComplexField complex = new RationalComplexField();
-        RationalImaginaryAlgebra imaginaries = new RationalImaginaryAlgebra();
-        RationalQuaternionAlgebra quaternions = new RationalQuaternionAlgebra();
-        RationalOctonionAlgebra octonions = new RationalOctonionAlgebra();
-        RationalVectorFamily vectors = new RationalVectorFamily();
-        RationalMatrixFamily matrices = new RationalMatrixFamily();
-        BooleanAlgebra truth = new BooleanAlgebra();
 
-        RationalDixonZ2Algebra dixon = new RationalDixonZ2Algebra(rationals, complex, imaginaries, quaternions, octonions, vectors, matrices, truth);
-        RationalTwistedHahnSeries hmnTarget = RationalTwistedHahnSeries.fromQuaternion(new RationalQuaternion(Rational.ONE, Rational.ZERO, Rational.ZERO, Rational.ZERO));
-
-        TwoTierBridge bridge = new TwoTierBridge(hmnTarget);
-
-        // Test a coordinate that has both even and odd components
-        RationalDixonZ2 coord = dixon.fromComplex(new RationalComplex(Rational.of(1, 1), Rational.of(1, 1)));
-        RationalTwistedHahnSeries result = bridge.mapToHmn(coord);
-
-        // Verify that the result is not zero and contains both even and odd components
-        assertFalse(result.isZero());
-        assertFalse(result.toComplex().real.equals(Rational.ZERO));
-        assertFalse(result.toComplex().imaginary.equals(Rational.ZERO));
-        
-        // Verify that the mapping is consistent with the HMN structure
-        assertTrue(result.normSquared().numerator().signum() > 0);
+    private static RationalTwistedHahnSeries target() {
+        return new RationalTwistedHahnSeries(
+                RationalFunction.of(new Polynomial(Rational.ONE)),
+                RationalFunction.of(new Polynomial(Rational.ONE)),
+                RationalFunction.of(new Polynomial(Rational.ONE)),
+                RationalFunction.of(new Polynomial(Rational.ONE)));
     }
 
     @Test
-    public void testSymmetryBridgeIntegration() {
-        RationalField rationals = new RationalField();
-        RationalComplexField complex = new RationalComplexField();
-        RationalImaginaryAlgebra imaginaries = new RationalImaginaryAlgebra();
-        RationalQuaternionAlgebra quaternions = new RationalQuaternionAlgebra();
-        RationalOctonionAlgebra octonions = new RationalOctonionAlgebra();
-        RationalVectorFamily vectors = new RationalVectorFamily();
-        RationalMatrixFamily matrices = new RationalMatrixFamily();
-        BooleanAlgebra truth = new BooleanAlgebra();
+    public void mapToHmnIsDefinedOnTheComplexScalarSlice() {
+        TwoTierBridge bridge = new TwoTierBridge(target());
+        RationalTwistedHahnSeries identity = bridge.mapToHmn(
+                RationalDixonZ2.scalar(new RationalComplex(Rational.ONE, Rational.ZERO)));
+        assertFalse(identity.isZero());
 
-        RationalDixonZ2Algebra dixon = new RationalDixonZ2Algebra(rationals, complex, imaginaries, quaternions, octonions, vectors, matrices, truth);
-        RationalTwistedHahnSeries hmnTarget = RationalTwistedHahnSeries.fromQuaternion(new RationalQuaternion(Rational.ONE, Rational.ZERO, Rational.ZERO, Rational.ZERO));
-        CCDRChiralFold chiralFold = new CCDRChiralFold();
-        
-        // Use a simple identity permutation
-        Permutation p = new Permutation(4); // Identity
-        RationalCyclotomic phase = new RationalCyclotomic(Rational.ONE);
+        RationalTwistedHahnSeries imaginary = bridge.mapToHmn(
+                RationalDixonZ2.scalar(new RationalComplex(Rational.ZERO, Rational.ONE)));
+        assertFalse(imaginary.isZero());
+    }
 
-        RationalTwistedHahnSeries result = TwoTierBridge.bridgeSymmetry(p, phase, dixon, hmnTarget, chiralFold);
-
-        assertFalse(result.isZero());
-        assertTrue(result.toComplex().real.equals(Rational.ONE));
+    @Test
+    public void mapToHmnRejectsNonScalarDixonCoordinates() {
+        TwoTierBridge bridge = new TwoTierBridge(target());
+        try {
+            bridge.mapToHmn(RationalDixonZ2.fromOctonion(RationalOctonion.L));
+            fail("The bridge must reject a non-scalar Dixon coordinate");
+        } catch (RuntimeException expected) {
+            // The restricted map is not a full embedding.
+        }
     }
 }

@@ -3,18 +3,18 @@
 ## Current status
 
 - **Current phase:** G (final verification and consolidation)
-- **Current path:** all six paths audited; no path is claimed complete
-- **Current task:** FINAL_VERIFICATION_001
-- **Task status:** IN_PROGRESS
-- **Last completed action:** ACTION_020
-- **Last source change:** new exact audit tests under `groupimp/src/test/java/operations/`
-- **Last successful test:** targeted CCDR + foundation suite (51 tests, 0 failures)
+- **Current path:** all six paths audited; no path is claimed complete; Two-Tier blocker resolved as FALSIFIED
+- **Current task:** TWO_TIER_BLOCKER_004
+- **Task status:** COMPLETE
+- **Last completed action:** ACTION_035
+- **Last source change:** exact `TwoTierAlgebra` / `TwoTierDerivationAlgebra` invariants, strengthened tests, restricted `TwoTierBridge`, `CCDR_SM_*` reports
+- **Last successful test:** `mvn -f groupimp/pom.xml clean test` (1050 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS)
 - **Consecutive no-progress cycles:** 0
 - **Phase B exit:** SATISFIED
 - **Phase C exit:** SATISFIED (each branch has an explicit blocker; chirality device audited)
 - **Phase D exit:** SATISFIED with explicit limits (no heat-kernel expansion; no zero modes)
 - **Phase E exit:** SATISFIED (classifications recorded; joint representation falsified)
-- **Next task:** FINAL_VERIFICATION_002 (full `mvn test`, then final report)
+- **Next task:** none (blocker-resolution checkpoint; resume at ACTION_036)
 
 ## What is actually established
 
@@ -138,11 +138,42 @@ and the GUT normalisation \(3\operatorname{Tr}Y^2=5\operatorname{Tr}T_3^2=10\)
   \(m_f^2=y_f^2v^2/2\) and its exact inverse (`StandardModelYukawaSectorTest`, 3 tests).
   **All angles, phases and Yukawa couplings are supplied, not derived.**
 
+## Blocker-resolution cycle (ACTION_032–ACTION_035)
+
+- **Full Two-Tier embedding:** `FALSIFIED` by the exact associator
+  \([i,j,l]=(ij)l-i(jl)=2kl\neq0\). An injective multiplicative map into an
+  associative algebra would force associativity, so no such embedding exists.
+- **Exact invariants (`TwoTierMultiplicationAlgebraTest`, 11 tests):** octonion
+  associator span 7; full associator span 112; octonion nucleus 1; nucleus 16;
+  centre 2; commutant 2; left/right representation kernels 0 with images 128;
+  generator span 254; associator ideal 128; E3 quotient 0. All eight parity
+  patterns admit nonzero associator witnesses, so no parity shortcut removes
+  the obstruction.
+- **Exact derivations (`TwoTierDerivationAlgebraTest`, 7 tests):**
+  \(\operatorname{Der}(\mathbb O)=14\) (compact \(g_2\)),
+  \(\operatorname{Der}(\mathbb H)=3\), \(\operatorname{Der}(\mathbb O\rtimes\mathbb Z_2)=7\);
+  every crossed-product derivation annihilates \(u\); the grading splits \(6+1\);
+  factor-wise derivations are 10, not 12. The colour stabilizer has dimension 8
+  and therefore does **not** extend to the crossed product by fixing \(u\) (F15).
+  The full \(\operatorname{Der}(A)\) is not computed; mixed derivations are not excluded.
+- **Restricted bridge (`TwoTierBridgeTest`, 2 tests):** the bridge is defined only
+  on the complex scalar slice and rejects non-scalar Dixon coordinates. It is not
+  a full embedding.
+- **Reports:** `CCDR_SM_BLOCKER_RESOLUTION_REPORT.md`, `CCDR_SM_ARCHITECTURE_AUDIT.md`,
+  `CCDR_SM_TWO_TIER_OBSTRUCTION_INVESTIGATION.md`, `CCDR_SM_SIX_PATH_STATUS.md`,
+  `CCDR_SM_GAUGE_EMERGENCE.md`, `CCDR_SM_HIGGS_FLAVOR_DERIVATION.md`,
+  `CCDR_SM_DYNAMICS_DERIVATION.md`, `CCDR_SM_PREDICTIONS_AND_FALSIFICATION.md`,
+  `CCDR_SM_BLOCKER_RESOLUTION_STATUS.json`,
+  `CCDR_SM_BLOCKER_RESOLUTION_EXECUTIVE_SUMMARY.md`.
+- **No physical derivation is claimed.** Gauge, Higgs, flavour and dynamics remain
+  supplied, conditional or unresolved. All six paths remain incomplete; the three
+  Two-Tier paths are `BLOCKED`.
+
 ## Verification commands
 
 ```
 mvn -f groupimp/pom.xml clean test-compile -DskipTests     # exit 0
-mvn -f groupimp/pom.xml clean test                         # 1030 tests, 0 failures, 0 errors, 0 skipped
+mvn -f groupimp/pom.xml clean test                         # 1050 tests, 0 failures, 0 errors, 0 skipped
 mvn -f groupimp/pom.xml -q test -Dtest=DixonCommutatorClosureTest
 mvn -f groupimp/pom.xml -q test -Dtest=DixonZ2GradingTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierEmbeddingObstructionTest
@@ -158,4 +189,7 @@ mvn -f groupimp/pom.xml -q test -Dtest=FiniteSpectralActionAuditTest
 mvn -f groupimp/pom.xml -q test -Dtest=FinitePropagatorAuditTest
 mvn -f groupimp/pom.xml -q test -Dtest=AssociativeQuotientTest
 mvn -f groupimp/pom.xml -q test -Dtest=CkmMixingAuditTest,StandardModelYukawaSectorTest
+mvn -f groupimp/pom.xml -q test -Dtest=TwoTierMultiplicationAlgebraTest
+mvn -f groupimp/pom.xml -q test -Dtest=TwoTierDerivationAlgebraTest
+mvn -f groupimp/pom.xml -q test -Dtest=TwoTierBridgeTest
 ```

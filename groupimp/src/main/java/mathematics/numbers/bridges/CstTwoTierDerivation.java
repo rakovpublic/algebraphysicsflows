@@ -39,7 +39,8 @@ public final class CstTwoTierDerivation {
 
         // 2. Map symmetry to Dixon coordinates via SymmetryChainBridge.
         // We provide a default SymmetricGroup for the bridge.
-        SymmetryChainBridge symmetryBridge = new SymmetryChainBridge(new algebra.concrete.SymmetricGroup(5), dixon, chiralFold);
+        algebra.concrete.ConcreteMathematics math = new algebra.concrete.ConcreteMathematics();
+        SymmetryChainBridge symmetryBridge = new SymmetryChainBridge(new algebra.concrete.SymmetricGroup(5, math.naturals, math.integers, math.booleans), dixon, chiralFold);
         RationalDixonZ2 dixonCoord = symmetryBridge.mapSymmetryToDixon(p, phase);
 
         // 3. Map Dixon coordinates to HMN target via TwoTierBridge.

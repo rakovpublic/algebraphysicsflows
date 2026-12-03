@@ -23,26 +23,22 @@ public final class TwoTierBridge {
     }
 
     /**
-     * Maps a symmetry structure (via SymmetryChainBridge) to the HMN target.
-     * 
-     * @param dixonCoordinate The coordinate in the Dixon algebra derived from symmetry.
-     * @return A RationalTwistedHahnSeries representing the non-faithful bridge.
+     * Restricted non-faithful map from the complex scalar slice of the Dixon
+     * algebra to the represented HMN subring.
+     *
+     * <p>This is <em>not</em> the falsified full embedding.  It is defined only
+     * when {@code coordinate.toComplex()} succeeds, i.e. on the complex scalar
+     * subalgebra.  A coordinate with octonion or crossed-product content is
+     * rejected by {@link RationalDixonZ2#toComplex()} rather than silently
+     * projected.</p>
+     *
+     * @param coordinate a Dixon coordinate in the complex scalar slice
+     * @return a represented HMN element built from the real and imaginary parts
      */
     public RationalTwistedHahnSeries mapToHmn(RationalDixonZ2 coordinate) {
-        // IMPROVED: Instead of a simple quaternion projection, we use the full 
-        // Dixon coordinate to construct a representation in the HMN target that
-        // preserves the Z2 grading and the U(1) phase while allowing for a non-faithful
-        // representation of the octonionic components.
-        
         RationalComplex complex = coordinate.toComplex();
         RationalFunction realPart = RationalFunction.of(new Polynomial(complex.real));
         RationalFunction imagPart = RationalFunction.of(new Polynomial(complex.imaginary));
-
-        // We construct the HMN element using the central Q(t) coordinates.
-        // The even part (a, b) corresponds to the quaternion slice.
-        // The odd part (c, d) corresponds to the octonionic components.
-        // By using both, we preserve the full information of the Dixon coordinate
-        // without requiring an injective embedding into an associative algebra.
         return new RationalTwistedHahnSeries(realPart, imagPart, imagPart, realPart);
     }
 
@@ -55,7 +51,8 @@ public final class TwoTierBridge {
                                                             RationalTwistedHahnSeries hmnTarget,
                                                             CCDRChiralFold chiralFold) {
         // 1. Map symmetry to Dixon coordinates via SymmetryChainBridge.
-        SymmetryChainBridge symmetryBridge = new SymmetryChainBridge(dixon, chiralFold);
+        algebra.concrete.ConcreteMathematics math = new algebra.concrete.ConcreteMathematics();
+        SymmetryChainBridge symmetryBridge = new SymmetryChainBridge(new algebra.concrete.SymmetricGroup(5, math.naturals, math.integers, math.booleans), dixon, chiralFold);
         RationalDixonZ2 dixonCoord = symmetryBridge.mapSymmetryToDixon(p, phase);
         
         // 2. Map Dixon coordinates to HMN target via TwoTierBridge.

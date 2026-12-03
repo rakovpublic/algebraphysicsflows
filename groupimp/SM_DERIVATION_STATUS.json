@@ -1,11 +1,11 @@
 {
   "current_phase": "G",
-  "current_path": "all six paths audited; none complete; finite CST/CFS toy models added",
-  "current_task_id": "FINAL_VERIFICATION_004",
+  "current_path": "all six paths audited; none complete; Two-Tier blocker resolved as FALSIFIED; finite CST/CFS toy models added",
+  "current_task_id": "TWO_TIER_BLOCKER_004",
   "current_task_status": "COMPLETE",
-  "last_completed_action_id": "ACTION_031",
-  "last_source_change": "OctonionDerivationAlgebra, StandardModelGaugeModule, FiniteCausalSet, MyrheimMeyerDimension, FiniteCausalFermionSystem, StandardModelElectroweakSector, FiniteSpectralActionAudit, FinitePropagatorAudit, FiniteDimensionalAlgebra, AssociativeQuotient, CkmMixingAudit, StandardModelYukawaSector and exact tests",
-  "last_successful_test": "mvn -f groupimp/pom.xml clean test: 1030 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS, exit 0",
+  "last_completed_action_id": "ACTION_035",
+  "last_source_change": "Exact TwoTierAlgebra and TwoTierDerivationAlgebra invariants; strengthened TwoTierMultiplicationAlgebraTest and TwoTierDerivationAlgebraTest; restricted TwoTierBridge to the complex scalar slice; CCDR_SM_* blocker-resolution reports",
+  "last_successful_test": "mvn -f groupimp/pom.xml clean test: 1050 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS, exit 0",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": {
     "A": "SATISFIED",
@@ -16,7 +16,7 @@
     "F": "SATISFIED",
     "G": "SATISFIED"
   },
-  "next_task_id": "none (checkpoint complete; resume at ACTION_032)",
+  "next_task_id": "none (blocker-resolution checkpoint complete; resume at ACTION_036)",
   "baseline": {
     "command": "mvn -f groupimp/pom.xml test",
     "tests_run": 969,
@@ -27,11 +27,12 @@
   },
   "final_verification": {
     "command": "mvn -f groupimp/pom.xml clean test",
-    "tests_run": 1030,
+    "tests_run": 1050,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
     "build": "SUCCESS",
+    "warnings": 6,
     "exit_code": 0
   },
   "established": {
@@ -171,10 +172,43 @@
         "status": "IMPLEMENTED_AND_VERIFIED_ON_FINITE_EXAMPLES",
         "witness_3d": "quotient dimension 2, associative, projection kills the associator generator",
         "octonions": "associator ideal is the whole 8-dimensional algebra; quotient dimension 0",
+        "full_two_tier": "associator ideal is the whole 128-dimensional algebra; quotient dimension 0",
         "faithful": false,
-        "evidence": ["AssociativeQuotientTest"]
+        "evidence": ["AssociativeQuotientTest", "TwoTierMultiplicationAlgebraTest"]
       },
       "E4_twisted_series": "IMPLEMENTED_AND_TESTED (represented H(Q)(t) subring)"
+    },
+    "two_tier_exact_invariants": {
+      "status": "MATHEMATICALLY_VERIFIED",
+      "result_kind": "MATHEMATICALLY_DERIVED_FROM_CCDR",
+      "rational_dimension": 128,
+      "octonion_associator_span": 7,
+      "full_associator_span": 112,
+      "octonion_nucleus": 1,
+      "octonion_left_nucleus": 1,
+      "octonion_middle_nucleus": 1,
+      "octonion_right_nucleus": 1,
+      "nucleus": 16,
+      "centre": 2,
+      "commutant": 2,
+      "generator_span": 254,
+      "left_representation_kernel": 0,
+      "left_representation_image": 128,
+      "right_representation_kernel": 0,
+      "right_representation_image": 128,
+      "associator_ideal": 128,
+      "associator_quotient": 0,
+      "der_octonion": 14,
+      "der_quaternion": 3,
+      "der_crossed_product": 7,
+      "crossed_product_derivations_annihilating_u": 7,
+      "crossed_product_grading_preserving": 6,
+      "crossed_product_grading_reversing": 1,
+      "factor_wise_derivations": 10,
+      "colour_stabilizer": 8,
+      "colour_extends_to_crossed_product": false,
+      "parity_shortcut_removes_obstruction": false,
+      "evidence": ["TwoTierMultiplicationAlgebraTest", "TwoTierDerivationAlgebraTest", "TwoTierBridgeTest"]
     },
     "ckm": {
       "status": "EXACT_AUDIT_WITH_SUPPLIED_ANGLES",
