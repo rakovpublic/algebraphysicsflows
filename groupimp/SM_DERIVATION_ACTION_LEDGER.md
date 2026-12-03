@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | current_phase | G (Final verification and consolidation) |
-| current_path | all six paths audited; none complete; finite CST/CFS toy models added |
+| current_path | all six paths audited; none complete; Two-Tier blocker resolved as FALSIFIED; finite CST/CFS toy models added |
 | current_task_id | TWO_TIER_BLOCKER_004 |
 | current_task_status | COMPLETE |
 | last_completed_action_id | ACTION_035 |
