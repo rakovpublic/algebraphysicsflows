@@ -174,14 +174,9 @@ public final class TwoTierGaugeEmbeddingAnalysis {
         if (!reductiveSplitting || !derivedIsSemisimple || !idealDecompositionComplete) {
             return GaugeEmbeddingStatus.NOT_CLASSIFIED;
         }
-        int sum = 0;
-        for (int dimension : factorDimensions) {
-            if (dimension >= 8) return GaugeEmbeddingStatus.NOT_CLASSIFIED;
-            sum += dimension;
-        }
-        // su(3) is simple of dimension 8, so every homomorphism into a direct
-        // sum of smaller ideals is zero.
-        if (sum == derivedBasis.size() && !factorDimensions.isEmpty()) {
+        if (derivedIdealsBlockSu3 && idealDecompositionComplete) {
+            // Each verified ideal is a form of sl(2) over its centroid. A homomorphism
+            // into the direct sum is a tuple of homomorphisms, and sl(3) has none into sl(2)^n.
             return GaugeEmbeddingStatus.FALSIFIED;
         }
         return GaugeEmbeddingStatus.NOT_CLASSIFIED;
@@ -572,7 +567,8 @@ public final class TwoTierGaugeEmbeddingAnalysis {
                     : ". A block of dimension " + largest + " did not split, so the su(3) obstruction is not claimed.");
         boolean complete = largest < 8;
         return new IdealData(complete, dimensions, dimensions.size(), coarse.compactCount, coarse.splitCount,
-                coarse.forms, coarse.compact, coarse.split, note);
+                coarse.forms, coarse.compact, coarse.split, note, refined,
+                coarse.minimalPolynomialVerified, coarse.minimalPolynomial);
     }
 
     private static List<List<RationalVector>> splitSpace(Rational[][][] fs, RationalMatrix killing,
