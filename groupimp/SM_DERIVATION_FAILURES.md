@@ -8,7 +8,7 @@ Failures and negative results are preserved. Nothing here was rewritten as a suc
 - **Status:** `FALSIFIED`.
 - **Reason:** injective multiplicative maps into associative targets force associativity. The source has \([i,j,l]=(ij)l-i(jl)=2KL\neq0\).
 - **Evidence:** `TwoTierEmbeddingObstructionTest`, `TwistedHahnMalcevNeumannStructureTest`.
-- **Consequence:** all Two-Tier paths (`CDT-TwoTier`, `CST-TwoTier`, `CFS-TwoTier`) are `BLOCKED`.
+- **Consequence:** the full-embedding claim fails for all Two-Tier paths (`CDT-TwoTier`, `CST-TwoTier`, `CFS-TwoTier`). Those paths now exist only as finite toy bridges (`FINITE_TOY_ONLY`).
 
 ## F2 — Raw Dixon commutator as a gauge Lie algebra
 

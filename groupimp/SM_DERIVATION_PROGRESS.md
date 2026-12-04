@@ -167,7 +167,8 @@ and the GUT normalisation \(3\operatorname{Tr}Y^2=5\operatorname{Tr}T_3^2=10\)
   `CCDR_SM_BLOCKER_RESOLUTION_EXECUTIVE_SUMMARY.md`.
 - **No physical derivation is claimed.** Gauge, Higgs, flavour and dynamics remain
   supplied, conditional or unresolved. All six paths remain incomplete; the three
-  Two-Tier paths are `BLOCKED`.
+  Two-Tier paths have finite toy bridges (`FINITE_TOY_ONLY`), while the full
+  Tier-1-to-Tier-2 multiplicative embedding is `FALSIFIED`.
 
 ## Verification commands
 

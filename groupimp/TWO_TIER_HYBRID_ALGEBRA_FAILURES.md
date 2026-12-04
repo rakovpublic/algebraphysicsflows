@@ -8,7 +8,10 @@ Historical failures are preserved, not rewritten.
 - **Result:** FALSIFIED.
 - **Reason:** an injective multiplicative map into an associative target forces associativity of the source. Tier 1 has the exact nonzero associator \([i,j,l]=(ij)l-i(jl)=2KL\).
 - **Evidence:** `TwoTierEmbeddingObstructionTest` (exact); `TwistedHahnMalcevNeumannStructureTest`; `RationalTwistedHahnMalcevNeumannAlgebra` law entry.
-- **Consequences:** all three Two-Tier branch paths are `BLOCKED` at the full embedding. Only the quaternion-slice embedding (a proper associative subalgebra) survives.
+- **Consequences:** the full-embedding construction is `BLOCKED`/`FALSIFIED`. The
+  three Two-Tier paths now exist only as finite toy bridges (`FINITE_TOY_ONLY`) and
+  do not reopen the multiplicative embedding. Only the quaternion-slice embedding (a
+  proper associative subalgebra) survives.
 - **What would reopen it:** new evidence that the intended map is not an injective multiplicative map but a restricted embedding, representation, quotient, or non-faithful map, stated precisely.
 
 ## F2 — Raw Dixon commutator as a Lie algebra

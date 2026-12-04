@@ -97,9 +97,9 @@ Distinct constructions, not equivalent to the falsified embedding:
 
 | Branch | Approach B (Two-Tier) status |
 |---|---|
-| CDT–Two-Tier | `BLOCKED` at the full embedding; only the quaternion-slice embedding is available |
-| CST–Two-Tier | `BLOCKED` at the full embedding; only the quaternion-slice embedding is available |
-| CFS–Two-Tier | `BLOCKED` at the full embedding; only the quaternion-slice embedding is available |
+| CDT–Two-Tier | `FINITE_TOY_ONLY` at the finite volume-profile bridge; the full embedding is `FALSIFIED`; only the quaternion-slice embedding survives |
+| CST–Two-Tier | `FINITE_TOY_ONLY` at the finite causal-order bridge; the full embedding is `FALSIFIED`; only the quaternion-slice embedding survives |
+| CFS–Two-Tier | `FINITE_TOY_ONLY` at the finite spectral bridge; the full embedding is `FALSIFIED`; only the quaternion-slice embedding survives |
 
 No branch may claim a Tier-1-to-Tier-2 algebra embedding. Any downstream construction that assumes one is invalid until it is reformulated as a restricted embedding, representation, quotient, or non-faithful map with its own proof.
 

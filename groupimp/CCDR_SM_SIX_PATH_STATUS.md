@@ -1,6 +1,6 @@
 # CCDR Standard Model — Six-Path Status
 
-Status: **all six paths audited. None is complete. CDT-Dixon is `PARTIALLY_IMPLEMENTED`; CST-Dixon and CFS-Dixon are `FINITE_TOY_ONLY`; all three Two-Tier paths are `BLOCKED` by the falsified full embedding. No equivalence between any two paths is established.**
+Status: **all six paths audited. None is complete. CDT-Dixon is `PARTIALLY_IMPLEMENTED`; CST-Dixon and CFS-Dixon are `FINITE_TOY_ONLY`. All three Two-Tier paths now have explicit finite toy bridges (`FINITE_TOY_ONLY`), while the full Tier-1-to-Tier-2 multiplicative embedding remains `FALSIFIED`. No equivalence between any two paths is established.**
 
 The six paths are independent. A result obtained in one path is not attributed to another. The shared algebra is a common carrier, not a common derivation.
 
@@ -10,15 +10,16 @@ The six paths are independent. A result obtained in one path is not attributed t
 
 | Path | Approach A: Dixon / octonionic | Approach B: Two-Tier hybrid |
 |---|---|---|
-| **CDT** | `PARTIALLY_IMPLEMENTED` | `BLOCKED` |
-| **CST** | `FINITE_TOY_ONLY` | `BLOCKED` |
-| **CFS** | `FINITE_TOY_ONLY` | `BLOCKED` |
+| **CDT** | `PARTIALLY_IMPLEMENTED` | `FINITE_TOY_ONLY` (full embedding `FALSIFIED`) |
+| **CST** | `FINITE_TOY_ONLY` | `FINITE_TOY_ONLY` (full embedding `FALSIFIED`) |
+| **CFS** | `FINITE_TOY_ONLY` | `FINITE_TOY_ONLY` (full embedding `FALSIFIED`) |
 
 ### Status definitions
 
 - `PARTIALLY_IMPLEMENTED`: some path-specific structures exist, but the path's defining dynamics or derivation is absent.
 - `FINITE_TOY_ONLY`: an exact finite model exists; no continuum limit, no path-specific CCDR dynamics, no physical derivation.
 - `BLOCKED`: a proved obstruction prevents the path from proceeding under its current definition.
+- `FALSIFIED`: an explicit exact counterexample disproves the stated construction.
 
 ---
 
@@ -30,13 +31,14 @@ What exists:
 
 - The shared exact Dixon algebra `RationalDixonZ2`.
 - Finite simplicial topology (`FiniteSimplicialComplex` and related classes).
+- A finite 1+1 causal triangulation carrier (`FiniteCausalTriangulation`): vertex times, causal triangles, spatial-volume profile, spatial/timelike/boundary edges, and the induced causal set.
 - The finite Dirac spectral triple with \(D^2=I\) (`FiniteDiracSpectralAction`).
 - The chiral fold as crossed-product block parity (`CCDRChiralFold`).
 - Exact finite heat kernel and propagator (`FiniteSpectralActionAudit`, `FinitePropagatorAudit`).
 
 What is missing:
 
-- No causal triangulation dynamics.
+- No sum over causal triangulations and no Regge action.
 - No foliation operator or CDT transfer matrix.
 - No CDT-specific chirality operator.
 - No continuum limit.
@@ -44,13 +46,13 @@ What is missing:
 
 The finite Dirac operator has a trivial kernel, so it supplies no chiral zero modes. The fold is not the Dirac grading. These are falsifications, not implementation gaps.
 
-Evidence: `NativeDixonZ2AlgebraTest`, `DixonZ2GradingTest`, `FiniteDiracZeroModeAuditTest`, `CCDRFoldChiralityAuditTest`, `FiniteSpectralActionAuditTest`, `FinitePropagatorAuditTest`.
+Evidence: `NativeDixonZ2AlgebraTest`, `DixonZ2GradingTest`, `FiniteCausalTriangulationTest`, `FiniteDiracZeroModeAuditTest`, `CCDRFoldChiralityAuditTest`, `FiniteSpectralActionAuditTest`, `FinitePropagatorAuditTest`.
 
 ---
 
 ## 3. CDT-TwoTier
 
-**Status:** `BLOCKED`.
+**Status:** `FINITE_TOY_ONLY`; the full embedding is `FALSIFIED`.
 
 The full embedding of the nonassociative Tier 1 algebra into the associative Tier 2 ring is `FALSIFIED` by the exact associator
 
@@ -62,13 +64,20 @@ An injective multiplicative map into an associative algebra would force associat
 
 What survives:
 
+- The operational additive boundary map
+  `RationalTwistedLatticeAlgebra.foldParityClassesToDixonBoundary()`, from the
+  finite-support twisted lattice algebra onto all 128 Dixon coordinates (rank at
+  least five). It is additive and surjective, but not multiplicative.
 - The quaternion-slice inclusion \(\mathbb H(\mathbb Q)\hookrightarrow A\) and \(\mathbb H(\mathbb Q)\hookrightarrow B\).
 - The faithful Q-linear regular representation, which is not multiplicative.
 - Restricted non-faithful maps such as `TwoTierBridge`, defined only on the complex scalar slice.
+- A finite CDT toy bridge `CdtTwoTierDerivation` driven by the volume profile and
+  simplicial/causal counts of `FiniteCausalTriangulation`. It is four-valued,
+  non-faithful, and has no continuum limit.
 
 The E3 associator quotient is zero for the full algebra, so it does not provide a nontrivial associative target either.
 
-Evidence: `TwoTierEmbeddingObstructionTest`, `TwoTierMultiplicationAlgebraTest`, `TwoTierBridgeTest`, `TwistedHahnMalcevNeumannStructureTest`.
+Evidence: `TwoTierEmbeddingObstructionTest`, `TwoTierMultiplicationAlgebraTest`, `TwoTierBoundaryFoldTest`, `TwoTierBridgeTest`, `TwistedHahnMalcevNeumannStructureTest`, `FiniteCausalTriangulationTest`, `CdtTwoTierDerivationTest`.
 
 ---
 
@@ -102,11 +111,16 @@ Evidence: `FiniteCausalSetTest`, `MyrheimMeyerDimension`.
 
 ## 5. CST-TwoTier
 
-**Status:** `BLOCKED`.
+**Status:** `FINITE_TOY_ONLY`; the full embedding is `FALSIFIED`.
 
 The same full-embedding obstruction applies. The CST data can be mapped into the Dixon algebra and then through the restricted scalar-slice bridge, but this is not a multiplicative embedding into the associative Tier 2 ring. No CST-specific Two-Tier dynamics or gauge derivation exists.
 
-Evidence: `TwoTierEmbeddingObstructionTest`, `TwoTierBridgeTest`, `FiniteCausalSetTest`.
+A finite toy bridge `CstTwoTierDerivation` maps an isomorphism-invariant causal-order
+signature (relation count, link count, 3-chain count) modulo four to one of four
+Dixon coordinates. It distinguishes non-isomorphic causal sets of equal
+cardinality, but it is four-valued, non-faithful, and has no continuum limit.
+
+Evidence: `TwoTierEmbeddingObstructionTest`, `TwoTierBridgeTest`, `FiniteCausalSetTest`, `CstTwoTierDerivationTest`.
 
 ---
 
@@ -139,11 +153,18 @@ Evidence: `FiniteCausalFermionSystemTest`.
 
 ## 7. CFS-TwoTier
 
-**Status:** `BLOCKED`.
+**Status:** `FINITE_TOY_ONLY`; the full embedding is `FALSIFIED`.
 
 The full-embedding obstruction applies. The CFS finite data can be passed through the restricted scalar-slice bridge, but no multiplicative embedding or gauge derivation exists.
 
-Evidence: `TwoTierEmbeddingObstructionTest`, `TwoTierBridgeTest`, `FiniteCausalFermionSystemTest`.
+A finite toy bridge `CFSTwoTierDerivation` uses exact CFS operator/spectral data:
+the causal action, the boundedness functional, the trace constraint, the
+spacelike pair count, and the third-order trace
+\(\sum_{ijk} w_i w_j w_k \operatorname{tr}(x_i x_j x_k)\), which is not fixed by
+the pair spectra. The signature is reduced modulo four. It is a finite
+fingerprint, not an algebra homomorphism and not a Standard Model derivation.
+
+Evidence: `TwoTierEmbeddingObstructionTest`, `TwoTierBridgeTest`, `FiniteCausalFermionSystemTest`, `CFSTwoTierDerivationTest`.
 
 ---
 
@@ -151,17 +172,17 @@ Evidence: `TwoTierEmbeddingObstructionTest`, `TwoTierBridgeTest`, `FiniteCausalF
 
 ### Shared (does not imply equivalence)
 
-- `RationalOctonion`, `RationalQuaternion`, `RationalDixonZ2`, `RationalTwistedHahnSeries`.
+- `RationalOctonion`, `RationalQuaternion`, `RationalDixonZ2`, `RationalTwistedHahnSeries`, `RationalTwistedLatticeAlgebra`.
 - `FiniteDiracSpectralAction`.
 - `CCDRChiralFold`.
-- `TwoTierAlgebra`, `TwoTierDerivationAlgebra`.
+- `TwoTierAlgebra`, `TwoTierDerivationAlgebra`, `FullTwoTierDerivationAlgebra`.
 - Committed tests for the algebraic carriers.
 
 ### Path-specific
 
-- **CDT:** generic finite simplicial topology only; no CDT dynamics.
-- **CST:** `FiniteCausalSet`, `MyrheimMeyerDimension`.
-- **CFS:** `FiniteCausalFermionSystem`.
+- **CDT:** `FiniteCausalTriangulation`, `CdtTwoTierDerivation`; no CDT sum, transfer matrix or continuum dynamics.
+- **CST:** `FiniteCausalSet`, `MyrheimMeyerDimension`, `CstTwoTierDerivation`.
+- **CFS:** `FiniteCausalFermionSystem`, `CFSTwoTierDerivation`.
 
 The shared algebra cannot be used to claim a CST or CFS derivation. Any such claim is `NOT_ESTABLISHED`.
 
@@ -184,23 +205,36 @@ The shared algebra cannot be used to claim a CST or CFS derivation. Any such cla
 | \(\operatorname{Der}(\mathbb H)\) | 3 | `TwoTierDerivationAlgebra` |
 | \(\operatorname{Der}(\mathbb O\rtimes\mathbb Z_2)\) | 7 | `TwoTierDerivationAlgebra` |
 | Factor-wise derivations | 10 | `TwoTierDerivationAlgebra` |
+| Full \(\dim_{\mathbb Q}\operatorname{Der}(A)\) | 26 | `FullTwoTierDerivationAlgebra` |
+| Mixed derivations | 16 | `FullTwoTierDerivationAlgebra` |
+| Grading-preserving / reversing | \(18 / 8\) | `FullTwoTierDerivationAlgebra` |
+| Centre / derived algebra | \(2 / 24\) | `FullTwoTierDerivationAlgebra` |
+| Trace-form / Killing-form ranks | \(26 / 24\) | `FullTwoTierDerivationAlgebra` |
+| Octonion restriction image / kernel | \(6 / 6\) | `FullTwoTierDerivationAlgebra` |
+| Inherited colour extension | 3 | `FullTwoTierDerivationAlgebra` |
 
-The colour \(su(3)\) stabilizer has dimension 8. Every derivation of \(\mathbb O\rtimes\mathbb Z_2\) annihilates \(u\), so restriction to the even block gives a 7-dimensional image in \(\operatorname{Der}(\mathbb O)\); the colour stabilizer cannot lie in that image. The natural colour action does not extend to the crossed product by fixing \(u\).
+The full derivation algebra is not the factor-wise 10-dimensional algebra: it
+includes 16 mixed directions. The colour \(su(3)\) stabilizer has dimension 8.
+The restriction image of the full \(\operatorname{Der}(A)\) on \(\mathbb O\) has
+dimension 6, so the inherited colour stabilizer cannot lie in it; its
+intersection with the image is 3-dimensional. This falsifies the gauge-emergence
+claim for the inherited colour sector. It is **not** a classification of every
+abstract \(\mathfrak{su}(3)\) subalgebra of \(\operatorname{Der}(A)\).
 
 ---
 
 ## 10. Overall verdict
 
-No path is complete. The strongest exact results are finite algebraic and finite toy-model computations. The physical Standard Model content is not derived in any path. The Two-Tier paths are blocked by a mathematical obstruction, not by a missing implementation.
+No path is complete. The strongest exact results are finite algebraic and finite toy-model computations. The physical Standard Model content is not derived in any path. The full Two-Tier embedding is falsified by a mathematical obstruction, and the inherited colour stabilizer does not extend to the full derivation algebra.
 
 The correct status is:
 
 - **CDT-Dixon:** `PARTIALLY_IMPLEMENTED`, no Standard Model derivation.
-- **CDT-TwoTier:** `BLOCKED`.
+- **CDT-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`.
 - **CST-Dixon:** `FINITE_TOY_ONLY`, no Standard Model derivation.
-- **CST-TwoTier:** `BLOCKED`.
+- **CST-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`.
 - **CFS-Dixon:** `FINITE_TOY_ONLY`, no Standard Model derivation.
-- **CFS-TwoTier:** `BLOCKED`.
+- **CFS-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`.
 
 ---
 
@@ -210,8 +244,14 @@ The correct status is:
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierMultiplicationAlgebraTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierDerivationAlgebraTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierEmbeddingObstructionTest
+mvn -f groupimp/pom.xml -q test -Dtest=TwoTierBoundaryFoldTest
+mvn -f groupimp/pom.xml -q test -Dtest=FullTwoTierDerivationAlgebraTest
 mvn -f groupimp/pom.xml -q test -Dtest=FiniteCausalSetTest
+mvn -f groupimp/pom.xml -q test -Dtest=CstTwoTierDerivationTest
 mvn -f groupimp/pom.xml -q test -Dtest=FiniteCausalFermionSystemTest
+mvn -f groupimp/pom.xml -q test -Dtest=CFSTwoTierDerivationTest
+mvn -f groupimp/pom.xml -q test -Dtest=FiniteCausalTriangulationTest
+mvn -f groupimp/pom.xml -q test -Dtest=CdtTwoTierDerivationTest
 mvn -f groupimp/pom.xml -q test -Dtest=FiniteDiracZeroModeAuditTest
 mvn -f groupimp/pom.xml -q test -Dtest=CCDRFoldChiralityAuditTest
 ```

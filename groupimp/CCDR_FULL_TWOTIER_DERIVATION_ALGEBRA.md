@@ -1,0 +1,364 @@
+# CCDR Full Two-Tier Derivation Algebra
+
+Status: **`MATHEMATICALLY_VERIFIED` (finite, exact).** The full derivation algebra
+of the 128-dimensional Two-Tier Hybrid Algebra has dimension **26** over
+\(\mathbb Q\), not the factor-wise 10. It contains **16 mixed derivations**. Its
+Lie structure is computed exactly. It does **not** support the Standard Model
+gauge algebra through the inherited colour sector: the eight-dimensional
+\(su(3)\) stabilizer inherited from \(\operatorname{Der}(\mathbb O)\)
+extends only three-dimensionally. The gauge-emergence claim is `FALSIFIED`; the
+dimension and structure results are `MATHEMATICALLY_DERIVED_FROM_CCDR`.
+
+This report does not reopen the falsified full associative embedding and does not
+import Standard Model structure. The algebra is the same finite carrier already
+used by the programme.
+
+---
+
+## 1. Question
+
+The earlier exact computation (`TwoTierDerivationAlgebra`) established
+
+\[
+\dim \operatorname{Der}(\mathbb O)=14,\qquad
+\dim \operatorname{Der}(\mathbb H)=3,\qquad
+\dim \operatorname{Der}(\mathbb O\rtimes \mathbb Z_2)=7,
+\]
+
+and therefore a **factor-wise** subalgebra of dimension \(3+7=10\) acting on
+\(\mathbb H\) and on the crossed product. It explicitly did not exclude mixed
+derivations. The post-obstruction question is:
+
+> Compute the whole \(\operatorname{Der}(A)\) of the 128-dimensional algebra
+> \(A=\mathbb C\otimes\mathbb H\otimes(\mathbb O\rtimes\mathbb Z_2)\), determine
+> its Lie structure, and test whether it supports a commuting gauge algebra.
+
+---
+
+## 2. Carrier and conventions
+
+Let
+
+\[
+D=\mathbb O\rtimes\mathbb Z_2,\qquad B=\mathbb H\otimes D,\qquad
+A=\mathbb C\otimes B,
+\]
+
+with \(\mathbb C=\mathbb Q(i)\). Over \(\mathbb Q\),
+
+\[
+\dim_{\mathbb Q}D=16,\qquad \dim_{\mathbb Q}B=64,\qquad
+\dim_{\mathbb Q}A=128.
+\]
+
+The multiplication table is the exact monomial table of
+`TwoTierAlgebra`: for rational basis indices \(p,q\),
+
+\[
+e_p e_q = \varepsilon(p,q)\, e_{\pi(p,q)},\qquad \varepsilon(p,q)\in\{\pm1\}.
+\]
+
+The crossed-product convention is \(u^2=1\), \(u o=\alpha(o)u\), where
+\(\alpha\) fixes \(o_1,o_2,o_3\) and negates \(o_4,o_5,o_6,o_7\). The
+distinguished unit imaginary octonion is \(l=o_4\).
+
+The rational basis is ordered so that \(e_{2p}\) is the \(p\)-th element of the
+\(64\)-element \(B\)-basis and \(e_{2p+1}=i e_{2p}\). Thus
+\(A=B\oplus iB\) as a \(\mathbb Q\)-vector space.
+
+---
+
+## 3. Reduction from \(A\) to \(B\)
+
+### Lemma 3.1 (derivations annihilate the complex unit)
+
+Every derivation \(D\) of \(A\) satisfies \(D(i)=0\).
+
+*Proof.* Since \(i\) is central, \(i^2=-1\), and \(i\) is a unit
+(\(i\cdot(-i)=1\)),
+
+\[
+0=D(-1)=D(i^2)=D(i)i+iD(i)=2iD(i).
+\]
+
+Left multiplication by \(-i\) gives \(D(i)=0\). \(\square\)
+
+### Corollary 3.2 (every derivation is \(\mathbb C\)-linear)
+
+For every \(x\in A\),
+
+\[
+D(ix)=D(i)x+iD(x)=iD(x).
+\]
+
+Hence \(D\) is \(\mathbb C\)-linear. \(\square\)
+
+### Corollary 3.3 (doubling)
+
+Restriction to \(B\subset A\) is an isomorphism of \(\mathbb Q\)-vector spaces
+
+\[
+\operatorname{Der}_{\mathbb Q}(A)\;\cong\;\mathbb C\otimes_{\mathbb Q}
+\operatorname{Der}_{\mathbb Q}(B),
+\]
+
+where a \(B\)-derivation \(d\) gives the two \(A\)-derivations
+
+\[
+d_1(c\otimes b)=c\otimes d(b),\qquad
+d_i(c\otimes b)=ic\otimes d(b).
+\]
+
+Therefore
+
+\[
+\dim_{\mathbb Q}\operatorname{Der}(A)
+=2\,\dim_{\mathbb Q}\operatorname{Der}(B).
+\]
+
+This is an exact reduction, not an approximation. The two copies are
+\(\mathbb Q\)-linearly independent because one preserves the real part \(B\) and
+the other maps it to \(iB\). \(\square\)
+
+---
+
+## 4. Exact computation of \(\operatorname{Der}(B)\)
+
+### 4.1 Generator/relation presentation
+
+\(B=\mathbb H\otimes D\) is generated as a \(\mathbb Q\)-algebra by eleven
+elements
+
+\[
+h_i,h_j,h_k,\ o_1,\dots,o_7,\ u.
+\]
+
+A derivation is determined by the images of these generators. The defining
+relations are binary:
+
+| Relation family | Count |
+|---|---:|
+| quaternion relations \(h_i^2=h_j^2=h_k^2=-1\), \(h_ih_j=h_k\), \(h_jh_k=h_i\), \(h_kh_i=h_j\) | 6 |
+| octonion multiplication table \(o_ao_b=\pm o_c\) or \(\pm1\) | 49 |
+| \(u^2=1\) | 1 |
+| \(u o_a=\alpha(o_a)u\) | 7 |
+| \(h\) commutes with \(o_a\) | 21 |
+| \(h\) commutes with \(u\) | 3 |
+| **total** | **87** |
+
+Applying \(D\) to each relation and expanding by the Leibniz rule gives a linear
+system in the \(11\cdot 64=704\) unknown components of
+\(D(h_i),D(h_j),D(h_k),D(o_1),\dots,D(o_7),D(u)\). There are
+\(87\cdot 64=5568\) scalar equations.
+
+### 4.2 Exact rank and nullity
+
+The system has integer coefficients. A modular elimination at the prime
+\(p=1000003\) gives rank \(691\), hence nullity \(704-691=13\). The Java
+implementation selects the \(691\) independent rows, computes the nullspace of
+that subsystem **exactly over \(\mathbb Q\)**, and then verifies every one of
+the resulting rational vectors against **all** \(5568\) rows. The verification
+passes. Therefore
+
+\[
+\dim_{\mathbb Q}\operatorname{Der}(B)=13.
+\]
+
+The upper bound follows from rank\(_{\mathbb Q}\ge\) rank\(_{\mathbb F_p}=691\);
+the lower bound is the explicit thirteen-dimensional rational nullspace. Both
+bounds are exact.
+
+The same system can be written directly on the 128-dimensional algebra \(A\):
+\(12\) generators, \(99\) relations, \(1536\) unknowns, \(12672\) equations,
+rank \(1510\), nullity \(26\). That direct computation agrees with the doubling
+theorem.
+
+### 4.3 Basis
+
+The exact nullspace supplies thirteen \(64\times64\) rational matrices, each
+checked to satisfy the Leibniz rule on all \(64^2\) basis products. The
+factor-wise ten are the images of \(\operatorname{Der}(\mathbb H)\) and
+\(\operatorname{Der}(D)\); the remaining three are mixed derivations that act
+simultaneously on the quaternion factor and the crossed product. The three
+mixed derivations are the new content of the full computation.
+
+---
+
+## 5. The full derivation algebra
+
+By Corollary 3.3,
+
+\[
+\boxed{\dim_{\mathbb Q}\operatorname{Der}(A)=2\cdot 13=26.}
+\]
+
+The factor-wise subalgebra is
+
+\[
+\operatorname{Der}(\mathbb H)\oplus\operatorname{Der}(D)
+\quad\text{of dimension }3+7=10.
+\]
+
+Hence the mixed part has dimension
+
+\[
+26-10=\boxed{16}.
+\]
+
+Explicitly, inside \(\mathbb C\otimes\operatorname{Der}(B)\):
+
+\[
+1\otimes\bigl(\operatorname{Der}(\mathbb H)\oplus\operatorname{Der}(D)\bigr)
+\;\cong\;10,
+\]
+
+\[
+i\otimes\operatorname{Der}(B)\;\cong\;13,\qquad
+1\otimes(\text{the three mixed }B\text{-derivations})\;\cong\;3,
+\]
+
+and \(10+13+3=26\). The naive factor-wise count is therefore not the whole
+algebra; the sixteen mixed directions are genuine.
+
+---
+
+## 6. Lie structure
+
+The commutator of two derivations is again a derivation. The exact structure
+constants of the 26-dimensional basis were computed by solving the trace-form
+Gram system. The following invariants are exact over \(\mathbb Q\):
+
+| Invariant | Value |
+|---|---:|
+| \(\dim\operatorname{Der}(A)\) | 26 |
+| factor-wise subalgebra | 10 |
+| mixed derivations | 16 |
+| bracket closure | yes |
+| Jacobi identity | yes |
+| centre | 2 |
+| derived algebra | 24 |
+| Killing form rank | 24 (computed from the structure constants) |
+| trace form \(\langle X,Y\rangle=\operatorname{tr}(X^TY)\) | non-degenerate (rank 26) |
+| derivations annihilating \(u\) | 26 |
+| grading-preserving | 18 |
+| grading-reversing | 8 |
+
+The centre is two-dimensional, corresponding to the two \(\mathbb Q\)-directions
+of \(\mathbb C\) times the one-dimensional centre of \(\operatorname{Der}(B)\).
+The derived algebra is 24-dimensional.
+
+The trace-form rank and the Killing-form rank are computed by the Java
+implementation.  The complex semisimple decomposition of
+\(\operatorname{Der}(A)\otimes\mathbb C\) is **not** computed, and no summand
+decomposition is claimed here.
+
+---
+
+## 7. The \(u\)-annihilation and the grading
+
+Every one of the 26 derivations annihilates the \(\mathbb Z_2\) generator \(u\):
+
+\[
+\dim\{D\in\operatorname{Der}(A):D(u)=0\}=26.
+\]
+
+The crossed-product grading splits the algebra into even and odd blocks
+(\(B\) and \(uB\)). The derivations split as
+
+\[
+18\ \text{preserving}+8\ \text{reversing}=26.
+\]
+
+This is the doubling of the \(B\)-result \(9+4=13\).
+
+---
+
+## 8. Restriction to the octonion factor and colour
+
+The octonion factor \(\mathbb O\) sits in \(B\subset A\) on the rational
+coordinates \(e_0,e_2,\dots,e_{14}\). A derivation is **octonion-preserving**
+when it maps \(\mathbb O\) into itself.
+
+| Invariant | Value |
+|---|---:|
+| octonion-preserving derivations | 12 |
+| kernel of restriction to \(\mathbb O\) | 6 |
+| image of restriction inside \(\operatorname{Der}(\mathbb O)\) | 6 |
+
+The image is a six-dimensional subspace of the fourteen-dimensional
+\(\operatorname{Der}(\mathbb O)=g_2\). The colour stabilizer is the
+eight-dimensional compact \(su(3)\subset g_2\) fixing \(l=o_4\). Its
+intersection with the restriction image has dimension
+
+\[
+\boxed{3}.
+\]
+
+Since the full image has dimension six, it cannot contain the eight-dimensional
+colour stabilizer at all; the intersection computation records how much of the
+specific inherited stabilizer survives. Therefore:
+
+- the colour \(su(3)\) **inherited from \(\operatorname{Der}(\mathbb O)\)** does
+  not extend to \(\operatorname{Der}(A)\);
+- only a three-dimensional subspace of that specific stabilizer survives;
+- consequently the inherited colour directions cannot supply the \(su(3)\)
+  factor of an \(su(3)\oplus su(2)\oplus u(1)\) gauge algebra.
+
+This is a negative result for the inherited colour stabilizer.  It is **not** a
+classification of all abstract \(\mathfrak{su}(3)\) subalgebras of
+\(\operatorname{Der}(A)\): mixed derivations could in principle combine into a
+different \(\mathfrak{su}(3)\) that does not preserve the octonion factor, and
+that question is not decided here.
+
+---
+
+## 9. What is and is not claimed
+
+**Established exactly:**
+
+- \(\dim_{\mathbb Q}\operatorname{Der}(A)=26\);
+- factor-wise \(10\), mixed \(16\);
+- every derivation annihilates \(u\);
+- grading split \(18+8\);
+- centre \(2\), derived \(24\), Jacobi holds;
+- octonion-preserving \(12\), restriction image \(6\), kernel \(6\);
+- colour extension dimension \(3\), so the inherited colour \(su(3)\) does not
+  extend to \(\operatorname{Der}(A)\).
+
+**Not established and not claimed:**
+
+- no classification of all abstract \(\mathfrak{su}(3)\) subalgebras of
+  \(\operatorname{Der}(A)\); the negative result is about the stabilizer
+  inherited from \(\operatorname{Der}(\mathbb O)\);
+- no Standard Model gauge group, matter content, hypercharges, Higgs sector,
+  Yukawa couplings, mixing angles, generation count or continuum dynamics;
+- no physical derivation from the 26-dimensional algebra;
+- no promotion of the finite result to a continuum field theory;
+- no reopening of the falsified full associative embedding.
+
+The correct classification is:
+
+\[
+\text{derivation algebra result}:\ \texttt{MATHEMATICALLY\_DERIVED\_FROM\_CCDR},
+\qquad
+\text{gauge emergence}:\ \texttt{FALSIFIED}.
+\]
+
+---
+
+## 10. Reproduce
+
+```
+mvn -f groupimp/pom.xml -q test -Dtest=FullTwoTierDerivationAlgebraTest
+```
+
+Expected: 10 tests, 0 failures, 0 errors, 0 skipped. The static computation
+builds the exact rational nullspace and the Lie structure; the test class checks
+the dimension, the factor-wise/mixed split, \(u\)-annihilation, the grading,
+the centre and derived algebra, Jacobi, the Leibniz rule for every basis
+matrix, the octonion restriction, and the colour-extension failure.
+
+The implementation is
+`groupimp/src/main/java/mathematics/numbers/FullTwoTierDerivationAlgebra.java`;
+the test is
+`groupimp/src/test/java/mathematics/numbers/FullTwoTierDerivationAlgebraTest.java`.

@@ -56,7 +56,7 @@ public final class RationalOctonionDerivations {
     private static RationalMatrix linearCombination(List<RationalMatrix> basis,Rational[] coefficients){
         Rational[][] entries=new Rational[8][8];for(int r=0;r<8;r++)for(int c=0;c<8;c++){Rational v=Rational.ZERO;for(int k=0;k<basis.size();k++)v=v.add(coefficients[k].multiply(basis.get(k).get(r,c)));entries[r][c]=v;}return new RationalMatrix(entries);
     }
-    private static RationalMatrix flatten(List<RationalMatrix> matrices){
+    public static RationalMatrix flatten(List<RationalMatrix> matrices){
         Rational[][] rows=new Rational[64][matrices.size()];for(int k=0;k<matrices.size();k++)for(int r=0;r<8;r++)for(int c=0;c<8;c++)rows[r*8+c][k]=matrices.get(k).get(r,c);return new RationalMatrix(rows);
     }
     /** Three exact adjoint su(2) brackets on H(Q), represented on its 4-dimensional coefficient space. */

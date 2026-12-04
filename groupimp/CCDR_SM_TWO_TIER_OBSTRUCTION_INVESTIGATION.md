@@ -401,7 +401,7 @@ The strongest mathematically valid alternatives are E3 and E4. Neither produces 
 5. The associator ideal is the whole algebra; the E3 quotient is **zero**.
 6. The crossed-product derivation algebra has dimension **7**; the factor-wise derivation algebra has dimension **10**, not 12.
 7. Every derivation of \(D\) annihilates \(u\), so restriction to \(\mathbb O\) gives a 7-dimensional image in \(\operatorname{Der}(\mathbb O)\). The colour \(su(3)\) stabilizer has dimension 8 and cannot lie in that image, so the natural colour action does not extend to the crossed product by fixing \(u\).
-8. No Standard Model gauge, matter, Higgs or flavour content is derived from the Two-Tier construction. All three Two-Tier paths remain **`BLOCKED`**.
+8. No Standard Model gauge, matter, Higgs or flavour content is derived from the Two-Tier construction. The full multiplicative embedding is `FALSIFIED`; all three Two-Tier paths exist only as finite toy bridges (`FINITE_TOY_ONLY`).
 
 ---
 

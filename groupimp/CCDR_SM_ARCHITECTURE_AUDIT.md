@@ -108,11 +108,11 @@ The six paths are independent. No equivalence is asserted.
 | Path | Approach | Status |
 |---|---|---|
 | CDT-Dixon | Shared Dixon algebra + finite simplicial topology + finite Dirac + fold | `PARTIALLY_IMPLEMENTED` |
-| CDT-TwoTier | Restricted Two-Tier maps only | `BLOCKED` |
+| CDT-TwoTier | Finite triangulation + restricted Two-Tier toy bridge | `FINITE_TOY_ONLY` |
 | CST-Dixon | Finite causal sets + Myrheim–Meyer | `FINITE_TOY_ONLY` |
-| CST-TwoTier | Restricted Two-Tier maps only | `BLOCKED` |
+| CST-TwoTier | Finite causal-set + restricted Two-Tier toy bridge | `FINITE_TOY_ONLY` |
 | CFS-Dixon | Finite causal fermion system \(2\times2\), \(n=1\) | `FINITE_TOY_ONLY` |
-| CFS-TwoTier | Restricted Two-Tier maps only | `BLOCKED` |
+| CFS-TwoTier | Finite CFS spectral + restricted Two-Tier toy bridge | `FINITE_TOY_ONLY` |
 
 The shared algebra cannot be used to attribute a result to CST or CFS. The finite CST and CFS models are not derived from CCDR and do not establish a continuum limit.
 

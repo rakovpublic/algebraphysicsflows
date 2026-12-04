@@ -56,6 +56,13 @@ public final class RationalMatrix implements Serializable {
         for(int r=0;r<rows;r++) for(int c=0;c<columns;c++) values[r][c]=values[r][c].multiply(scalar);
         return new RationalMatrix(values);
     }
+    public RationalMatrix subtract(RationalMatrix b) {
+        return add(b.scale(Rational.of(-1)));
+    }
+    public boolean isZero() {
+        for (int r=0;r<rows;r++) for(int c=0;c<columns;c++) if(get(r,c).signum()!=0) return false;
+        return true;
+    }
     public RationalMatrix rref() { return new RationalRowReduction(this,null).matrix; }
     public List<Integer> pivotColumns() { return new RationalRowReduction(this,null).pivots; }
     public List<RationalVector> nullspace() { return new RationalRowReduction(this,null).nullspace(); }
@@ -193,4 +200,4 @@ public final class RationalMatrix implements Serializable {
     @Override public boolean equals(Object b) { return b instanceof RationalMatrix && Arrays.deepEquals(entries,((RationalMatrix)b).entries); }
     @Override public int hashCode() { return Arrays.deepHashCode(entries); }
     @Override public String toString() { return Arrays.deepToString(entries); }
-}
+}

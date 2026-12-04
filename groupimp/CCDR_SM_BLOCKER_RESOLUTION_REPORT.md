@@ -150,11 +150,11 @@ No single pipeline derives the Standard Model. The shared algebra is a common ca
 | Path | Status | Reason |
 |---|---|---|
 | CDT-Dixon | `PARTIALLY_IMPLEMENTED` | shared algebra, finite topology, finite Dirac; no CDT dynamics or continuum limit |
-| CDT-TwoTier | `BLOCKED` | full embedding falsified |
+| CDT-TwoTier | `FINITE_TOY_ONLY` | full multiplicative embedding falsified; finite volume-profile toy bridge exists |
 | CST-Dixon | `FINITE_TOY_ONLY` | exact finite posets and estimator; no continuum limit or dynamics |
-| CST-TwoTier | `BLOCKED` | full embedding falsified |
+| CST-TwoTier | `FINITE_TOY_ONLY` | full multiplicative embedding falsified; finite causal-order toy bridge exists |
 | CFS-Dixon | `FINITE_TOY_ONLY` | exact \(2\times2\), \(n=1\) Finster Lagrangian; no continuum limit |
-| CFS-TwoTier | `BLOCKED` | full embedding falsified |
+| CFS-TwoTier | `FINITE_TOY_ONLY` | full multiplicative embedding falsified; finite spectral toy bridge exists |
 
 No equivalence between any two paths is established.
 
@@ -287,7 +287,7 @@ The count includes the strengthened exact Two-Tier tests, the restricted-bridge 
 2. The exact Two-Tier invariants are established: associator span 112, nucleus 16, centre 2, commutant 2, generator span 254, associator ideal 128, quotient 0, \(\operatorname{Der}(D)=7\), factor-wise 10.
 3. The restricted alternatives E3 and E4 are mathematically valid but do not produce the Standard Model.
 4. The gauge, Higgs, flavour and dynamics sectors remain supplied, conditional or unresolved.
-5. All six paths remain incomplete; the three Two-Tier paths are `BLOCKED`.
+5. All six paths remain incomplete; the three Two-Tier paths have finite toy bridges (`FINITE_TOY_ONLY`), while the full Tier-1-to-Tier-2 multiplicative embedding is `FALSIFIED`.
 6. No Standard Model derivation is claimed.
 
 This is the honest state of the programme.
