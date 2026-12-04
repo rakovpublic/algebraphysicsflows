@@ -1,5 +1,16 @@
 # CCDR_MASTER_CHECKPOINT.md
 
+## Session 2026-12-04 (Grok 4.7) — compact/split su(2) and the withdrawn sl_2^8 certificate
+
+- **Branch:** `ccdr-derivation-audit`
+- **Starting HEAD:** `94745742fc5b452d8f02f45d12c1cfacba3c87c0`
+- **Correction:** `findSu2` no longer returns a Killing inertia of `(2,1,0)` as a compact `su(2)`. Compact and split real forms are separate statuses. Inertia uses hyperbolic 2×2 pivots; the old one-by-one off-diagonal pivot divides by zero on the standard `sl(2,R)` Killing matrix.
+- **Withdrawn:** `s ⊗ Qbar ≅ sl_2(C)^8`. A square-free factor of degree 8 is not eight rational eigenvalues. The centroid operator has no rational eigenvalue. Its cyclic polynomial factors as `(t^2-4t+8)(t^2-12t+72)(t^2-18t+130)`, and the kernels are ideals of dimensions **6, 6 and 12**.
+- **Abstract su(3):** `NOT_CLASSIFIED`. The 12-dimensional ideal is large enough to contain it. The inherited octonion stabilizer remains a separate `FALSIFIED` extension.
+- **Exhibited:** compact `su(2)` with inertia `(0,3,0)`, and split `sl(2,R)` with inertia `(2,1,0)`. The centre is not physical hypercharge.
+- **Tests:** `mvn -f groupimp/pom.xml test -Dtest=TwoTierGaugeEmbeddingAnalysisTest,ThreeDimensionalLieAlgebraTest` → 15 tests, 0 failures. The full module suite was not re-run.
+- **Next task:** split the 12-dimensional ideal. Restrict the invariant forms to that kernel and decide whether it is one simple real algebra or a sum of two 6-dimensional ideals. Only a decomposition into ideals of dimension less than 8 would make abstract `su(3)` `FALSIFIED`. Do not revive the square-free characteristic-polynomial count.
+
 ## Session 2026-12-04 (ACTION_041–ACTION_046) — Tier-1 map correction, CFS/CDT toys, full derivation audit
 
 - **Branch:** `ccdr-derivation-audit`

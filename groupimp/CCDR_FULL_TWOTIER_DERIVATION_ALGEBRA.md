@@ -3,19 +3,13 @@
 Status: **`MATHEMATICALLY_VERIFIED` (finite, exact).** The full derivation
 algebra of the 128-dimensional Two-Tier Hybrid Algebra has dimension **26** over
 \(\mathbb Q\), not the factor-wise 10. It contains **16 mixed derivations**. Its
-Lie structure is computed exactly. It does **not** support the Standard Model
-gauge algebra: the eight-dimensional \(su(3)\) stabilizer inherited from
-\(\operatorname{Der}(\mathbb O)\) extends only three-dimensionally, and — more
-strongly — the derived algebra \(s=[g,g]\) is semisimple of dimension 24 with
-**eight simple factors each of dimension 3** (so \(s\otimes\mathbb Qbar\cong
-\mathfrak{sl}_2(\mathbb C)^{8}\)) and **non-compact** Killing form of inertia
-\((12,12,0)\). Because \(\mathfrak{su}(3)\) is absolutely simple of dimension 8,
-**no abstract \(\mathfrak{su}(3)\) embeds in \(\operatorname{Der}(A)\)**; this
-is an exact obstruction, proved in `TwoTierGaugeEmbeddingAnalysis`, not a failed
-numerical search. A compact \(\mathfrak{su}(2)\) and a central \(\mathfrak u(1)\)
-do embed, but no commuting full \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus
-\mathfrak u(1)\) exists. The gauge-emergence claim is `FALSIFIED`; the dimension
-and structure results are `MATHEMATICALLY_DERIVED_FROM_CCDR`.
+Lie structure is computed exactly. The inherited octonion \(su(3)\) stabilizer
+extends only three-dimensionally. The derived algebra is semisimple of dimension
+24, but it is a direct sum of ideals of dimensions **6, 6 and 12**, not eight
+rational copies of \(\mathfrak{sl}_2\). Abstract \(\mathfrak{su}(3)\) is
+`NOT_CLASSIFIED`. A compact \(\mathfrak{su}(2)\) and a split
+\(\mathfrak{sl}(2,\mathbb R)\) both embed and are distinguished by Killing
+inertia. The full gauge algebra is `NOT_ESTABLISHED`.
 
 This report does not reopen the falsified full associative embedding and does not
 import Standard Model structure. The algebra is the same finite carrier already
@@ -337,55 +331,43 @@ The Killing form of \(g\) has rank 24, so its radical is exactly \(Z\) and the
 restriction of the Killing form to \(s\) is non-degenerate.  By Cartan's
 criterion \(s\) is **semisimple**.
 
-**Simple factors.** The space of invariant symmetric bilinear forms on \(s\) has
-dimension \(m=8\); for a semisimple algebra this equals the number of absolutely
-simple factors.  To obtain their dimensions, let \(T\) be the trace form and
-\(B\) a generic invariant symmetric form, and set \(z=T^{-1}B\).  The
-characteristic polynomial of \(z\) is
+**Ideals, not eight rational lines.** The space of invariant symmetric bilinear
+forms on \(s\) has dimension \(m=8\). That dimension is not, by itself, the
+number of rational simple ideals. A generic centroid element \(z=K^{-1}B\) has
+no rational eigenvalue. Its cyclic minimal polynomial is
 
 \[
-\chi_z(t)=a(t)^{3},\qquad \deg a=8,\ a\ \text{square-free},
+t^6-34t^5+546t^4-4768t^3+24128t^2-60288t+74880
+=(t^2-4t+8)(t^2-12t+72)(t^2-18t+130),
 \]
 
-so \(z\) has eight distinct eigenvalues, each of multiplicity 3.  Each
-eigenspace is a simple ideal of \(s\otimes\mathbb Qbar\), hence
+with each quadratic irreducible over \(\mathbb Q\). The kernels are ideals of
+dimensions \(6\), \(6\) and \(12\). A square-free factor of degree 8 in a
+degree-24 characteristic polynomial does not mean eight rational eigenspaces of
+dimension 3, and it does not prove
 
 \[
-s\otimes\mathbb Qbar\;\cong\;\mathfrak{sl}_2(\mathbb C)^{8},
-\qquad\text{eight simple factors, each of dimension }3 .
+s\otimes\overline{\mathbb Q}\cong\mathfrak{sl}_2(\mathbb C)^8.
 \]
 
-The rank of \(s\) is 8, consistent with eight rank-one factors.
+That isomorphism is withdrawn. The rank of \(s\) is still 8.
 
-**Non-compactness.** The Killing form of \(s\) has inertia \((12,12,0)\): it is
-indefinite, so \(s\) is a **non-compact** real form (a mix of split
-\(\mathfrak{sl}_2(\mathbb R)\) and compact \(\mathfrak{su}(2)\) factors).  It is
-not the compact algebra \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus
-\mathfrak u(1)\).
+**Non-compactness.** The Killing form of \(s\) is indefinite (nullity 0), so
+\(s\) is a non-compact real form. It is not the compact algebra
+\(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\).
 
-**The \(\mathfrak{su}(3)\) obstruction.** \(\mathfrak{su}(3)\) is absolutely
-simple of dimension 8.  A semisimple subalgebra of \(g\) necessarily lies in
-\([g,g]=s\).  Since every absolutely simple factor of \(s\) has dimension 3, no
-copy of \(\mathfrak{su}(3)\) can inject into \(s\), and therefore none into
-\(g\):
-
-\[
-\boxed{\text{no abstract }\mathfrak{su}(3)\text{ embeds in }\operatorname{Der}(A).}
-\]
-
-This is an exact obstruction (a dimension/structure argument), **not** a failed
-numerical search.  The status is `FALSIFIED`.
+**The \(\mathfrak{su}(3)\) question.** The 12-dimensional ideal has dimension
+greater than 8, so the ideal decomposition does not forbid an abstract
+\(\mathfrak{su}(3)\). The status is `NOT_CLASSIFIED`, not `FALSIFIED`. The
+inherited octonion stabilizer remains a separate, already falsified extension.
 
 **\(\mathfrak{su}(2)\) and \(\mathfrak u(1)\).** A compact \(\mathfrak{su}(2)\)
-does embed: the search in `TwoTierGaugeEmbeddingAnalysis` exhibits three explicit
-generators whose brackets close and whose Killing form is negative definite
-(inertia \((0,3,0)\)).  The two-dimensional centre supplies central
-\(\mathfrak u(1)\) directions.  Neither the compact \(\mathfrak{su}(2)\) nor the
-central \(\mathfrak u(1)\) is identified with the electroweak factor or the
-physical hypercharge; those are separate physical claims and remain
-`NOT_ESTABLISHED`.  Because no \(\mathfrak{su}(3)\) embeds, the full commuting
-\(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\) does not embed
-either (`FALSIFIED`).
+is exhibited by three generators whose Killing form has inertia \((0,3,0)\).
+A split \(\mathfrak{sl}(2,\mathbb R)\) is exhibited separately, with inertia
+\((2,1,0)\). The implementation no longer accepts the split inertia as a
+compact real form. The two-dimensional centre supplies a central direction.
+Neither is identified with electroweak \(\mathfrak{su}(2)\) or physical
+hypercharge. The full commuting gauge algebra remains `NOT_ESTABLISHED`.
 
 ---
 
@@ -401,13 +383,14 @@ either (`FALSIFIED`).
 - octonion-preserving \(12\), restriction image \(6\), kernel \(6\);
 - colour extension dimension \(3\), so the inherited colour \(su(3)\) does not
   extend to \(\operatorname{Der}(A)\);
-- \(g=Z\oplus s\) with \(s\) semisimple of dimension 24, Killing inertia
-  \((12,12,0)\) (non-compact), rank 8, and \(s\otimes\mathbb Qbar\cong
-  \mathfrak{sl}_2(\mathbb C)^8\) (eight 3-dimensional simple factors);
-- **no abstract \(\mathfrak{su}(3)\) embeds in \(\operatorname{Der}(A)\)**
-  (exact obstruction, `FALSIFIED`);
-- a compact \(\mathfrak{su}(2)\) embeds (explicit generators, `VERIFIED_EXACT`),
-  and the centre supplies central \(\mathfrak u(1)\) directions.
+- \(g=Z\oplus s\) with \(s\) semisimple of dimension 24, indefinite Killing form
+  of nullity 0, and rank 8;
+- \(s\) is the direct sum of ideals of dimensions 6, 6 and 12;
+- the reading \(s\otimes\overline{\mathbb Q}\cong\mathfrak{sl}_2(\mathbb C)^8\)
+  is withdrawn;
+- abstract \(\mathfrak{su}(3)\) is `NOT_CLASSIFIED`;
+- a compact \(\mathfrak{su}(2)\) and a split \(\mathfrak{sl}(2,\mathbb R)\) both
+  embed, and the centre supplies a central direction that is not hypercharge.
 
 **Not established and not claimed:**
 
@@ -425,9 +408,9 @@ The correct classification is:
 \[
 \text{derivation algebra result}:\ \texttt{MATHEMATICALLY\_DERIVED\_FROM\_CCDR},
 \qquad
-\text{abstract } \mathfrak{su}(3):\ \texttt{FALSIFIED},
+\text{abstract } \mathfrak{su}(3):\ \texttt{NOT\_CLASSIFIED},
 \qquad
-\text{full gauge emergence}:\ \texttt{FALSIFIED}.
+\text{full gauge emergence}:\ \texttt{NOT\_ESTABLISHED}.
 \]
 
 ---

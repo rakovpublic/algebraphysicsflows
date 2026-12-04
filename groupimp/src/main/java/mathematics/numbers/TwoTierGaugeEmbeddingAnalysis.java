@@ -1,9 +1,12 @@
 package mathematics.numbers;
 
 import mathematics.calculus.Polynomial;
+import mathematics.core.MathFailure;
+import mathematics.linear.RationalAffineSpace;
 import mathematics.linear.RationalMatrix;
 import mathematics.linear.RationalVector;
 
+import java.math.BigInteger;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -24,27 +27,25 @@ import java.util.List;
  *   <li>the centre {@code Z} and derived algebra {@code s = [g,g]};</li>
  *   <li>the reductive splitting {@code g = Z (+) s} (so {@code s} is
  *       semisimple by Cartan's criterion);</li>
- *   <li>the number {@code m} of simple ideals of {@code s} (over the algebraic
- *       closure), computed as the dimension of the space of invariant symmetric
- *       bilinear forms;</li>
- *   <li>the dimensions of the absolutely simple factors of {@code s}, computed
- *       from the square-free decomposition of the characteristic polynomial of
- *       {@code z = T^{-1} B} for a generic invariant symmetric form {@code B}
- *       ({@code T} the trace form).  The multiplicity of each distinct
- *       eigenvalue of {@code z} equals the dimension of the corresponding
- *       simple factor;</li>
- *   <li>the rank of {@code s} and the inertia of its Killing form.</li>
+ *   <li>the dimension {@code m} of the space of invariant symmetric bilinear
+ *       forms on {@code s};</li>
+ *   <li>an explicit centroid element {@code z = K^{-1} B}, with {@code K} the
+ *       Killing form and {@code B} an invariant symmetric form, together with
+ *       its rational eigenbasis when one exists;</li>
+ *   <li>the eigenspaces of {@code z}, checked directly to be ideals, and the
+ *       real form of each three-dimensional ideal;</li>
+ *   <li>the rank of {@code s} and the inertia of its Killing form, computed
+ *       with hyperbolic two-by-two pivots so that a split block is not
+ *       mistaken for a negative one-by-one pivot.</li>
  * </ul>
  *
- * <p>These invariants determine the isomorphism type of {@code s} and decide the
- * abstract {@code su(3)} embedding question for this fixed algebra.  A simple
- * factor of dimension 3 is isomorphic to {@code sl(2,R)} or {@code su(2)}; a
- * simple factor of dimension 8 is needed to contain {@code su(3)}.  If every
- * absolutely simple factor of {@code s} has dimension at most 3, then no
- * {@code su(3)} (which is absolutely simple of dimension 8) can embed in
- * {@code s}, and since every semisimple subalgebra of {@code g} lies in
- * {@code s = [g,g]}, no {@code su(3)} embeds in {@code g}.  This is an exact
- * obstruction, not a failed numerical search.</p>
+ * <p>A square-free factor of degree {@code d} in the characteristic polynomial
+ * is not, by itself, {@code d} distinct eigenvalues, and an algebraic
+ * multiplicity is not a geometric eigenspace dimension. Those counts are not
+ * used. The {@code su(3)} obstruction is claimed only after {@code s} has been
+ * exhibited as a direct sum of ideals, each a compact {@code su(2)} or a split
+ * {@code sl(2,R)}. A split real form is never reported as a compact
+ * {@code su(2)}.</p>
  */
 public final class TwoTierGaugeEmbeddingAnalysis {
 
@@ -65,7 +66,15 @@ public final class TwoTierGaugeEmbeddingAnalysis {
     private final int distinctEigenvalueCount;         // number of distinct eigenvalues of z (should equal m if generic)
     private final boolean su2Found;                    // a compact su(2) subalgebra was exhibited
     private final List<RationalVector> su2Generators;  // three generators in Q^26 (compact su(2)) or empty
-    private final int[] su2KillingInertia;             // inertia of the Killing form on the su(2) candidate
+    private final int[] su2KillingInertia;             // inertia of the Killing form on the compact su(2)
+    private final boolean splitSl2Found;
+    private final List<RationalVector> splitSl2Generators;
+    private final int[] splitSl2KillingInertia;
+    private final boolean idealDecompositionComplete;
+    private final int compactIdealCount;
+    private final int splitIdealCount;
+    private final List<ThreeDimensionalLieAlgebra.RealForm> idealRealForms;
+    private final String classificationNote;
 
     private TwoTierGaugeEmbeddingAnalysis(Rational[][][] f,
             List<RationalVector> centreBasis, List<RationalVector> derivedBasis,
@@ -73,7 +82,10 @@ public final class TwoTierGaugeEmbeddingAnalysis {
             int simpleFactorCount, List<RationalMatrix> invariantForms,
             boolean traceFormProportionalToKilling, int rank, int[] killingInertia,
             List<Integer> factorDimensions, int distinctEigenvalueCount,
-            boolean su2Found, List<RationalVector> su2Generators, int[] su2KillingInertia) {
+            boolean su2Found, List<RationalVector> su2Generators, int[] su2KillingInertia,
+            boolean splitSl2Found, List<RationalVector> splitSl2Generators, int[] splitSl2KillingInertia,
+            boolean idealDecompositionComplete, int compactIdealCount, int splitIdealCount,
+            List<ThreeDimensionalLieAlgebra.RealForm> idealRealForms, String classificationNote) {
         this.f = f;
         this.centreBasis = centreBasis;
         this.derivedBasis = derivedBasis;
@@ -90,6 +102,14 @@ public final class TwoTierGaugeEmbeddingAnalysis {
         this.su2Found = su2Found;
         this.su2Generators = su2Generators;
         this.su2KillingInertia = su2KillingInertia;
+        this.splitSl2Found = splitSl2Found;
+        this.splitSl2Generators = splitSl2Generators;
+        this.splitSl2KillingInertia = splitSl2KillingInertia;
+        this.idealDecompositionComplete = idealDecompositionComplete;
+        this.compactIdealCount = compactIdealCount;
+        this.splitIdealCount = splitIdealCount;
+        this.idealRealForms = idealRealForms;
+        this.classificationNote = classificationNote;
     }
 
     private static TwoTierGaugeEmbeddingAnalysis MODEL = null;
@@ -143,36 +163,91 @@ public final class TwoTierGaugeEmbeddingAnalysis {
      * in {@code g}.
      */
     public boolean allSimpleFactorsHaveDimensionAtMostThree() {
+        if (!idealDecompositionComplete) return false;
         if (distinctEigenvalueCount != simpleFactorCount || simpleFactorCount == 0) return false;
-        return largestSimpleFactorDimension() <= 3;
+        if (factorDimensions.size() != simpleFactorCount) return false;
+        return largestSimpleFactorDimension() <= 3 && everyIdealIsAnSl2RealForm();
     }
 
     /** Structured status of the abstract {@code su(3)} embedding question. */
     public GaugeEmbeddingStatus abstractSu3Status() {
-        if (!reductiveSplitting || !derivedIsSemisimple) return GaugeEmbeddingStatus.NOT_CLASSIFIED;
-        if (allSimpleFactorsHaveDimensionAtMostThree()) {
-            // su(3) is absolutely simple of dimension 8 and cannot inject into a
-            // direct sum of absolutely simple factors each of dimension <= 3.
+        if (!reductiveSplitting || !derivedIsSemisimple || !idealDecompositionComplete) {
+            return GaugeEmbeddingStatus.NOT_CLASSIFIED;
+        }
+        int sum = 0;
+        for (int dimension : factorDimensions) {
+            if (dimension >= 8) return GaugeEmbeddingStatus.NOT_CLASSIFIED;
+            sum += dimension;
+        }
+        // su(3) is simple of dimension 8, so every homomorphism into a direct
+        // sum of smaller ideals is zero.
+        if (sum == derivedBasis.size() && !factorDimensions.isEmpty()) {
             return GaugeEmbeddingStatus.FALSIFIED;
         }
         return GaugeEmbeddingStatus.NOT_CLASSIFIED;
+    }
+
+    private boolean everyIdealIsAnSl2RealForm() {
+        if (idealRealForms.size() != factorDimensions.size()) return false;
+        for (int i = 0; i < idealRealForms.size(); i++) {
+            ThreeDimensionalLieAlgebra.RealForm form = idealRealForms.get(i);
+            if (factorDimensions.get(i) != 3) return false;
+            if (form != ThreeDimensionalLieAlgebra.RealForm.COMPACT_SU2
+                    && form != ThreeDimensionalLieAlgebra.RealForm.SPLIT_SL2R) return false;
+        }
+        return !idealRealForms.isEmpty();
     }
 
     /** Whether a compact {@code su(2)} subalgebra was explicitly exhibited. */
     public boolean su2Found() { return su2Found; }
     /** The three exhibited {@code su(2)} generators in Q^26 (empty if none found). */
     public List<RationalVector> su2Generators() { return su2Generators; }
-    /** Inertia of the Killing form on the exhibited {@code su(2)} candidate. */
+    /** Inertia of the Killing form on the exhibited compact {@code su(2)}. */
     public int[] su2KillingInertia() { return su2KillingInertia.clone(); }
+    /** Whether a split {@code sl(2,R)} was explicitly exhibited. */
+    public boolean splitSl2Found() { return splitSl2Found; }
+    /** Three exhibited split {@code sl(2,R)} generators in Q^26, or empty. */
+    public List<RationalVector> splitSl2Generators() { return splitSl2Generators; }
+    /** Inertia of the Killing form on the exhibited split real form. */
+    public int[] splitSl2KillingInertia() { return splitSl2KillingInertia.clone(); }
+    /** True when the rational eigenspaces of a centroid element are ideals spanning {@code s}. */
+    public boolean idealDecompositionComplete() { return idealDecompositionComplete; }
+    public int compactIdealCount() { return compactIdealCount; }
+    public int splitIdealCount() { return splitIdealCount; }
+    public List<ThreeDimensionalLieAlgebra.RealForm> simpleIdealRealForms() { return idealRealForms; }
+    /** Exact reason the ideal decomposition succeeded or stopped. */
+    public String classificationNote() { return classificationNote; }
 
     /**
-     * Structured status of the {@code su(2)} embedding question.  A compact
-     * {@code su(2)} is certified by a bracket-closed 3-dimensional subspace with
-     * negative-definite Killing form.  This does not identify the subalgebra as
-     * the electroweak factor; that identification is a separate physical claim.
+     * Status of a compact {@code su(2)}. Inertia {@code (2,1,0)} is a split real
+     * form and is never accepted. Absence of a compact ideal falsifies the
+     * embedding only when every real ideal is already a 3-dimensional real form
+     * of {@code sl(2)}; a larger simple factor may still contain a compact
+     * {@code su(2)}. This is not an electroweak identification.
      */
     public GaugeEmbeddingStatus compatibleSu2Status() {
-        return su2Found ? GaugeEmbeddingStatus.VERIFIED_EXACT : GaugeEmbeddingStatus.NOT_FOUND_IN_SEARCH;
+        if (su2Found && su2KillingInertia[0] == 0 && su2KillingInertia[1] == 3 && su2KillingInertia[2] == 0) {
+            return GaugeEmbeddingStatus.VERIFIED_EXACT;
+        }
+        if (idealDecompositionComplete && everyIdealIsAnSl2RealForm() && compactIdealCount == 0) {
+            return GaugeEmbeddingStatus.FALSIFIED;
+        }
+        return GaugeEmbeddingStatus.NOT_FOUND_IN_SEARCH;
+    }
+
+    /**
+     * Status of a split {@code sl(2,R)} subalgebra, kept separate from
+     * {@link #compatibleSu2Status()}.
+     */
+    public GaugeEmbeddingStatus splitSl2Status() {
+        if (splitSl2Found && splitSl2KillingInertia[0] == 2 && splitSl2KillingInertia[1] == 1
+                && splitSl2KillingInertia[2] == 0) {
+            return GaugeEmbeddingStatus.VERIFIED_EXACT;
+        }
+        if (idealDecompositionComplete && everyIdealIsAnSl2RealForm() && splitIdealCount == 0) {
+            return GaugeEmbeddingStatus.FALSIFIED;
+        }
+        return GaugeEmbeddingStatus.NOT_FOUND_IN_SEARCH;
     }
 
     /**
@@ -224,91 +299,623 @@ public final class TwoTierGaugeEmbeddingAnalysis {
         int rank = genericCentralizerRank(fs);
         int[] inertia = symmetricInertia(killingS);
 
-        // Factor dimensions via the square-free decomposition of the characteristic
-        // polynomial of z = T^{-1} B for a generic invariant symmetric form B.
-        List<Integer> factorDims = new ArrayList<Integer>();
-        int distinct = 0;
-        if (!invariantForms.isEmpty() && traceS.determinant().signum() != 0) {
-            RationalMatrix B = genericCombination(invariantForms);
-            RationalMatrix z = traceS.inverse().multiply(B);
-            Polynomial charPoly = z.characteristicPolynomial();
-            List<int[]> sfd = squareFreeDecomposition(charPoly);
-            for (int[] entry : sfd) {
-                int multiplicity = entry[0];
-                int degree = entry[1];
-                for (int t = 0; t < degree; t++) factorDims.add(multiplicity);
-                distinct += degree; // each distinct root of a_k is one eigenvalue
-            }
+        IdealData ideals = decomposeIdeals(fs, killingS, invariantForms, derived);
+        Witness compact = ideals.compact;
+        Witness split = ideals.split;
+        if (!compact.found || !split.found) {
+            WitnessSearch search = findRealForms(fs, derived);
+            if (!compact.found) compact = search.compact;
+            if (!split.found) split = search.split;
         }
-
-        // Explicit compact su(2) search inside s.
-        Su2Result su2 = findSu2(fs, derived);
 
         return new TwoTierGaugeEmbeddingAnalysis(f, centre, derived, reductive,
                 semisimple, killingRank, m, invariantForms, proportional, rank, inertia,
-                factorDims, distinct, su2.found, su2.generators, su2.inertia);
+                ideals.dimensions, ideals.distinctEigenvalues,
+                compact.found, compact.generators, compact.inertia,
+                split.found, split.generators, split.inertia,
+                ideals.complete, ideals.compactCount, ideals.splitCount,
+                ideals.forms, ideals.note);
     }
 
-    private static final class Su2Result {
+    private static final class Witness {
         final boolean found;
-        final List<RationalVector> generators; // in Q^26
+        final List<RationalVector> generators;
         final int[] inertia;
-        Su2Result(boolean found, List<RationalVector> generators, int[] inertia) {
+        Witness(boolean found, List<RationalVector> generators, int[] inertia) {
             this.found = found;
             this.generators = generators;
             this.inertia = inertia;
         }
+        static Witness none() {
+            return new Witness(false, new ArrayList<RationalVector>(), new int[]{0, 0, 0});
+        }
+    }
+
+    private static final class WitnessSearch {
+        final Witness compact;
+        final Witness split;
+        WitnessSearch(Witness compact, Witness split) {
+            this.compact = compact;
+            this.split = split;
+        }
+    }
+
+    private static final class IdealData {
+        final boolean complete;
+        final List<Integer> dimensions;
+        final int distinctEigenvalues;
+        final int compactCount;
+        final int splitCount;
+        final List<ThreeDimensionalLieAlgebra.RealForm> forms;
+        final Witness compact;
+        final Witness split;
+        final String note;
+        IdealData(boolean complete, List<Integer> dimensions, int distinctEigenvalues,
+                int compactCount, int splitCount, List<ThreeDimensionalLieAlgebra.RealForm> forms,
+                Witness compact, Witness split, String note) {
+            this.complete = complete;
+            this.dimensions = dimensions;
+            this.distinctEigenvalues = distinctEigenvalues;
+            this.compactCount = compactCount;
+            this.splitCount = splitCount;
+            this.forms = forms;
+            this.compact = compact;
+            this.split = split;
+            this.note = note;
+        }
+        static IdealData failed(String note) {
+            return new IdealData(false, new ArrayList<Integer>(), 0, 0, 0,
+                    new ArrayList<ThreeDimensionalLieAlgebra.RealForm>(),
+                    Witness.none(), Witness.none(), note);
+        }
     }
 
     /**
-     * Bounded exact search for a compact {@code su(2)} subalgebra of {@code s}.
-     * A 3-dimensional bracket-closed subspace with negative-definite Killing form
-     * is isomorphic to the compact real form {@code su(2)}.  The returned
-     * generators are given in the ambient Q^26 coefficient space.
+     * Bounded exact search for closed triples spanned by two derived-basis
+     * vectors and their bracket. A split real form is recorded separately and
+     * is never returned as a compact {@code su(2)}.
      */
-    private static Su2Result findSu2(Rational[][][] fs, List<RationalVector> derived) {
-        int d = fs.length; // 24, derived-coordinate dimension
-        List<RationalVector> splitCandidate = null;
-        int[] splitInertia = null;
-        for (int a = 0; a < d; a++) {
-            for (int b = a + 1; b < d; b++) {
-                // Work in the 24-dim derived-coordinate system throughout.
+    private static WitnessSearch findRealForms(Rational[][][] fs, List<RationalVector> derived) {
+        int d = fs.length;
+        Witness compact = null;
+        Witness split = null;
+        for (int a = 0; a < d && (compact == null || split == null); a++) {
+            for (int b = a + 1; b < d && (compact == null || split == null); b++) {
                 Rational[] c = new Rational[d];
                 for (int e = 0; e < d; e++) c[e] = fs[a][b][e];
                 if (isZero(c)) continue;
                 RationalVector ea = vec(unitVector(d, a));
                 RationalVector eb = vec(unitVector(d, b));
                 RationalVector vc = vec(c);
-                List<RationalVector> V = new ArrayList<RationalVector>();
-                V.add(ea);
-                V.add(eb);
-                V.add(vc);
-                if (rankOf(V) < 3) continue;
-                // Bracket-closed: [e_a, c] and [e_b, c] must lie in V.
+                List<RationalVector> span = new ArrayList<RationalVector>();
+                span.add(ea);
+                span.add(eb);
+                span.add(vc);
+                if (rankOf(span) < 3) continue;
                 Rational[] ac = bracketCoords(fs, a, c);
                 Rational[] bc = bracketCoords(fs, b, c);
-                if (!liesIn(V, ac) || !liesIn(V, bc)) continue;
-                Rational[][][] gV = structureConstantsOf(fs, a, b, c, V);
-                RationalMatrix kV = killingMatrix(gV, 3);
-                int[] inertia = symmetricInertia(kV);
-                if (inertia[0] == 0 && inertia[1] == 3) {
-                    List<RationalVector> gens = new ArrayList<RationalVector>();
-                    gens.add(derived.get(a));          // e_a in Q^26
-                    gens.add(derived.get(b));          // e_b in Q^26
-                    gens.add(toAmbient(c, derived));   // c in Q^26
-                    return new Su2Result(true, gens, inertia);
-                }
-                if (splitCandidate == null && inertia[0] == 2 && inertia[1] == 1) {
-                    splitCandidate = new ArrayList<RationalVector>();
-                    splitCandidate.add(derived.get(a));
-                    splitCandidate.add(derived.get(b));
-                    splitCandidate.add(toAmbient(c, derived));
-                    splitInertia = inertia;
+                if (!liesIn(span, ac) || !liesIn(span, bc)) continue;
+                Rational[][][] local = structureConstantsOf(fs, a, b, c, span);
+                ThreeDimensionalLieAlgebra.Classification classification = ThreeDimensionalLieAlgebra.inspect(local);
+                List<RationalVector> gens = new ArrayList<RationalVector>();
+                gens.add(derived.get(a));
+                gens.add(derived.get(b));
+                gens.add(toAmbient(c, derived));
+                if (compact == null && classification.form == ThreeDimensionalLieAlgebra.RealForm.COMPACT_SU2) {
+                    compact = new Witness(true, gens, classification.killingInertia);
+                } else if (split == null && classification.form == ThreeDimensionalLieAlgebra.RealForm.SPLIT_SL2R) {
+                    split = new Witness(true, gens, classification.killingInertia);
                 }
             }
         }
-        if (splitCandidate != null) return new Su2Result(true, splitCandidate, splitInertia);
-        return new Su2Result(false, new ArrayList<RationalVector>(), new int[]{0, 0, 0});
+        if (compact == null) compact = Witness.none();
+        if (split == null) split = Witness.none();
+        return new WitnessSearch(compact, split);
+    }
+
+    /**
+     * Separate {@code s} into ideals by the generalized eigenproblem
+     * {@code B v = λ K v}. The ordinary characteristic polynomial of
+     * {@code K^{-1} B} is not formed: its rational-root search is intractable
+     * at degree 24. A Krylov cycle produces the minimal polynomial of one
+     * vector, of degree equal to the number of distinct eigenvalues, and each
+     * eigenspace is the exact nullspace of {@code B - λ K}.
+     */
+    private static IdealData decomposeIdeals(Rational[][][] fs, RationalMatrix killing,
+            List<RationalMatrix> forms, List<RationalVector> derived) {
+        if (forms.isEmpty() || killing.rank() != killing.rows()) {
+            return IdealData.failed("Killing form is degenerate or no invariant symmetric form was found");
+        }
+        String last = "no separating rational eigenbasis";
+        IdealData bestCoarse = null;
+        int bestCoarseLargest = Integer.MAX_VALUE;
+        List<List<RationalVector>> bestSpaces = null;
+        RationalMatrix bestForm = null;
+        int formTrials = Math.min(4, Math.max(1, forms.size()));
+        for (int formSeed = 1; formSeed <= formTrials; formSeed++) {
+            RationalMatrix form = combination(forms, formSeed);
+            if (!isCentroid(fs, killing, form)) {
+                last = "the invariant pencil failed the centroid identity";
+                continue;
+            }
+            RationalMatrix phi;
+            try {
+                phi = phiMatrix(killing, form);
+            } catch (MathFailure failure) {
+                last = "could not build the centroid operator: " + failure.getMessage();
+                continue;
+            }
+            List<Polynomial> factors = new ArrayList<Polynomial>();
+            for (int vectorSeed = 1; vectorSeed <= 4; vectorSeed++) {
+                Polynomial cyclic;
+                try {
+                    cyclic = cyclicMinimalPolynomial(killing, form, vectorSeed);
+                } catch (MathFailure failure) {
+                    last = "Krylov cycle failed: " + failure.getMessage();
+                    continue;
+                }
+                if (cyclic == null) continue;
+                for (Polynomial factor : irreducibleFactors(cyclic)) {
+                    Polynomial monic = factor.monic();
+                    boolean known = false;
+                    for (Polynomial have : factors) if (have.equals(monic)) known = true;
+                    if (!known) factors.add(monic);
+                }
+            }
+            if (factors.isEmpty()) {
+                last = "no irreducible factor of a cyclic polynomial was found";
+                continue;
+            }
+            List<List<RationalVector>> spaces = new ArrayList<List<RationalVector>>();
+            List<Integer> dimensions = new ArrayList<Integer>();
+            boolean separated = true;
+            int dimensionSum = 0;
+            for (Polynomial factor : factors) {
+                List<RationalVector> space = phi.evaluatePolynomial(factor).nullspace();
+                if (space.isEmpty() || !isIdeal(fs, space)) {
+                    separated = false;
+                    last = "kernel of " + factor + " is empty or not an ideal";
+                    break;
+                }
+                dimensionSum += space.size();
+                dimensions.add(space.size());
+                spaces.add(space);
+            }
+            if (!separated || dimensionSum != fs.length) {
+                if (separated) last = "kernels of " + factors + " have dimensions " + dimensions;
+                continue;
+            }
+            List<ThreeDimensionalLieAlgebra.RealForm> realForms =
+                    new ArrayList<ThreeDimensionalLieAlgebra.RealForm>();
+            Witness compact = null;
+            Witness split = null;
+            int compactCount = 0;
+            int splitCount = 0;
+            for (List<RationalVector> space : spaces) {
+                if (space.size() != 3) {
+                    realForms.add(ThreeDimensionalLieAlgebra.RealForm.NOT_THREE_DIMENSIONAL);
+                    continue;
+                }
+                ThreeDimensionalLieAlgebra.Classification classification =
+                        ThreeDimensionalLieAlgebra.inspect(structureOnSubspace(fs, space));
+                realForms.add(classification.form);
+                if (classification.form == ThreeDimensionalLieAlgebra.RealForm.COMPACT_SU2) {
+                    compactCount++;
+                    if (compact == null) compact = ambientWitness(space, derived, classification.killingInertia);
+                } else if (classification.form == ThreeDimensionalLieAlgebra.RealForm.SPLIT_SL2R) {
+                    splitCount++;
+                    if (split == null) split = ambientWitness(space, derived, classification.killingInertia);
+                }
+            }
+            if (compact == null) compact = Witness.none();
+            if (split == null) split = Witness.none();
+            int largest = 0;
+            for (int dimension : dimensions) largest = Math.max(largest, dimension);
+            String note = "centroid kernels are ideals of dimensions " + dimensions
+                    + " cut out by " + factors
+                    + "; three-dimensional compact ideals " + compactCount
+                    + ", split ideals " + splitCount
+                    + ". This is not a decomposition into eight rational su(2) factors.";
+            // The kernels are ideals and span s even when one of them is still
+            // large. complete records that direct-sum decomposition. The su(3)
+            // status stays unclassified until every block has dimension < 8.
+            IdealData candidate = new IdealData(true, dimensions, factors.size(), compactCount, splitCount,
+                    realForms, compact, split, note);
+            if (largest < 8) return candidate;
+            if (bestCoarse == null || largest < bestCoarseLargest) {
+                bestCoarse = candidate;
+                bestCoarseLargest = largest;
+                bestSpaces = spaces;
+                bestForm = form;
+            }
+            last = note;
+        }
+        if (bestCoarse != null) return refineLargeIdeals(fs, killing, forms, bestForm, bestSpaces, bestCoarse);
+        return IdealData.failed(last);
+    }
+
+    /**
+     * A kernel of dimension at least 8 may be a sum of ideals on which this one
+     * centroid element acts by the same scalar. Restrict the other invariant
+     * forms to that kernel and split it.
+     */
+    private static IdealData refineLargeIdeals(Rational[][][] fs, RationalMatrix killing,
+            List<RationalMatrix> forms, RationalMatrix usedForm, List<List<RationalVector>> spaces, IdealData coarse) {
+        List<List<RationalVector>> refined = new ArrayList<List<RationalVector>>();
+        boolean splitSomething = false;
+        for (List<RationalVector> space : spaces) {
+            if (space.size() < 8) {
+                refined.add(space);
+                continue;
+            }
+            List<List<RationalVector>> pieces = splitSpace(fs, killing, forms, usedForm, space);
+            if (pieces == null) {
+                refined.add(space);
+            } else {
+                refined.addAll(pieces);
+                splitSomething = true;
+            }
+        }
+        if (!splitSomething) return coarse;
+        List<Integer> dimensions = new ArrayList<Integer>();
+        int largest = 0;
+        int sum = 0;
+        for (List<RationalVector> space : refined) {
+            dimensions.add(space.size());
+            largest = Math.max(largest, space.size());
+            sum += space.size();
+        }
+        if (sum != fs.length) return coarse;
+        String note = "refined centroid kernels are ideals of dimensions " + dimensions
+                + (largest < 8
+                    ? ". Every real ideal has dimension less than 8, so su(3) does not embed."
+                    : ". A block of dimension " + largest + " did not split, so the su(3) obstruction is not claimed.");
+        boolean complete = largest < 8;
+        return new IdealData(complete, dimensions, dimensions.size(), coarse.compactCount, coarse.splitCount,
+                coarse.forms, coarse.compact, coarse.split, note);
+    }
+
+    private static List<List<RationalVector>> splitSpace(Rational[][][] fs, RationalMatrix killing,
+            List<RationalMatrix> forms, RationalMatrix usedForm, List<RationalVector> space) {
+        RationalMatrix localKilling = restrictForm(killing, space);
+        if (localKilling.rank() != space.size()) return null;
+        int trials = Math.min(6, forms.size());
+        for (int seed = 1; seed <= trials; seed++) {
+            RationalMatrix localForm = restrictForm(combination(forms, seed + 3), space);
+            if (localForm.equals(restrictForm(usedForm, space))) continue;
+            RationalMatrix phi;
+            try {
+                phi = phiMatrix(localKilling, localForm);
+            } catch (MathFailure failure) {
+                continue;
+            }
+            Polynomial cyclic = cyclicMinimalPolynomial(localKilling, localForm, seed);
+            if (cyclic == null || cyclic.degree() < 2) continue;
+            List<Polynomial> factors = irreducibleFactors(cyclic);
+            if (factors.size() < 2) continue;
+            List<List<RationalVector>> localSpaces = new ArrayList<List<RationalVector>>();
+            int sum = 0;
+            boolean ok = true;
+            for (Polynomial factor : factors) {
+                List<RationalVector> local = phi.evaluatePolynomial(factor).nullspace();
+                if (local.isEmpty()) { ok = false; break; }
+                sum += local.size();
+                localSpaces.add(local);
+            }
+            if (!ok || sum != space.size() || localSpaces.size() < 2) continue;
+            List<List<RationalVector>> ambient = new ArrayList<List<RationalVector>>();
+            for (List<RationalVector> local : localSpaces) {
+                List<RationalVector> lifted = new ArrayList<RationalVector>();
+                for (RationalVector coordinates : local) lifted.add(lift(space, coordinates));
+                if (!isIdeal(fs, lifted)) { ok = false; break; }
+                ambient.add(lifted);
+            }
+            if (ok) return ambient;
+        }
+        return null;
+    }
+
+    private static RationalMatrix restrictForm(RationalMatrix form, List<RationalVector> basis) {
+        int n = basis.size();
+        Rational[][] values = new Rational[n][n];
+        for (int i = 0; i < n; i++) {
+            RationalVector left = form.multiply(basis.get(i));
+            for (int j = 0; j < n; j++) values[i][j] = left.dot(basis.get(j));
+        }
+        return new RationalMatrix(values);
+    }
+
+    private static RationalVector lift(List<RationalVector> basis, RationalVector coordinates) {
+        int ambient = basis.get(0).dimension();
+        Rational[] values = new Rational[ambient];
+        Arrays.fill(values, Rational.ZERO);
+        for (int i = 0; i < basis.size(); i++) {
+            if (coordinates.get(i).signum() == 0) continue;
+            RationalVector vector = basis.get(i);
+            for (int r = 0; r < ambient; r++) values[r] = values[r].add(coordinates.get(i).multiply(vector.get(r)));
+        }
+        return new RationalVector(values);
+    }
+
+    /** Columns of {@code K^{-1} B}, computed by solving against the Killing form. */
+    private static RationalMatrix phiMatrix(RationalMatrix killing, RationalMatrix form) {
+        int d = killing.rows();
+        Rational[][] columns = new Rational[d][d];
+        for (int column = 0; column < d; column++) {
+            RationalAffineSpace solved = killing.solve(form.multiply(vec(unitVector(d, column))));
+            if (!solved.isUnique()) {
+                throw MathFailure.undefined("Killing form does not determine a centroid operator");
+            }
+            for (int row = 0; row < d; row++) columns[row][column] = solved.particular().get(row);
+        }
+        return new RationalMatrix(columns);
+    }
+
+    /**
+     * Irreducible factors over {@code Q} found as linear factors and monic
+     * quadratic factors. A leftover of degree greater than 2 is omitted; the
+     * caller then sees kernels that do not span.
+     */
+    private static List<Polynomial> irreducibleFactors(Polynomial polynomial) {
+        List<Polynomial> factors = new ArrayList<Polynomial>();
+        Polynomial current = polynomial.monic();
+        try {
+            for (Rational root : new ArrayList<Rational>(current.rationalRoots())) {
+                Polynomial linear = new Polynomial(root.negate(), Rational.ONE).monic();
+                while (current.degree() >= 1 && current.remainder(linear).degree() < 0) {
+                    factors.add(linear);
+                    current = current.divideExact(linear).monic();
+                }
+            }
+        } catch (MathFailure ignored) {
+            // The rational-root search can exceed its coefficient budget. Quadratic
+            // factors are then sought directly.
+        }
+        while (current.degree() > 2) {
+            Polynomial quadratic = quadraticFactor(current);
+            if (quadratic == null) break;
+            factors.add(quadratic.monic());
+            current = current.divideExact(quadratic).monic();
+        }
+        if (current.degree() == 1 || current.degree() == 2) factors.add(current.monic());
+        return factors;
+    }
+
+    /** A monic quadratic factor with integer coefficients, or null. */
+    private static Polynomial quadraticFactor(Polynomial polynomial) {
+        Polynomial monic = polynomial.monic();
+        int degree = monic.degree();
+        if (degree < 2) return null;
+        BigInteger lcm = BigInteger.ONE;
+        for (int i = 0; i <= degree; i++) lcm = lcm(lcm, monic.coefficient(i).denominator());
+        BigInteger[] coeff = new BigInteger[degree + 1];
+        BigInteger content = BigInteger.ZERO;
+        for (int i = 0; i <= degree; i++) {
+            coeff[i] = monic.coefficient(i).numerator().multiply(lcm.divide(monic.coefficient(i).denominator()));
+            content = content.gcd(coeff[i]);
+        }
+        if (content.signum() == 0 || !coeff[degree].divide(content).abs().equals(BigInteger.ONE)) return null;
+        for (int i = 0; i <= degree; i++) coeff[i] = coeff[i].divide(content);
+        if (coeff[degree].signum() < 0) {
+            for (int i = 0; i <= degree; i++) coeff[i] = coeff[i].negate();
+        }
+        double bound = 1.0;
+        for (int i = 0; i < degree; i++) {
+            double term = Math.pow(coeff[i].abs().doubleValue(), 1.0 / (degree - i));
+            if (term > bound) bound = term;
+        }
+        int limit = (int) Math.min(400, Math.ceil(bound) + 2);
+        for (BigInteger divisor : positiveDivisors(coeff[0].abs())) {
+            if (divisor.bitLength() > 31) continue;
+            long magnitude = divisor.longValue();
+            for (int sign = -1; sign <= 1; sign += 2) {
+                long b = magnitude * sign;
+                for (int a = -limit; a <= limit; a++) {
+                    if (dividesQuadratic(coeff, a, b)) {
+                        return new Polynomial(Rational.of(b), Rational.of(a), Rational.ONE);
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
+    private static boolean dividesQuadratic(BigInteger[] coeff, int a, long b) {
+        BigInteger[] rem = coeff.clone();
+        BigInteger linear = BigInteger.valueOf(a);
+        BigInteger constant = BigInteger.valueOf(b);
+        for (int k = rem.length - 1; k >= 2; k--) {
+            rem[k - 1] = rem[k - 1].subtract(rem[k].multiply(linear));
+            rem[k - 2] = rem[k - 2].subtract(rem[k].multiply(constant));
+            rem[k] = BigInteger.ZERO;
+        }
+        return rem[0].signum() == 0 && rem[1].signum() == 0;
+    }
+
+    private static List<BigInteger> positiveDivisors(BigInteger value) {
+        List<BigInteger> divisors = new ArrayList<BigInteger>();
+        if (value.signum() == 0) return divisors;
+        BigInteger factor = BigInteger.ONE;
+        BigInteger bound = integerSquareRoot(value);
+        while (factor.compareTo(bound) <= 0) {
+            if (value.mod(factor).signum() == 0) {
+                divisors.add(factor);
+                BigInteger pair = value.divide(factor);
+                if (!pair.equals(factor)) divisors.add(pair);
+            }
+            factor = factor.add(BigInteger.ONE);
+            if (factor.bitLength() > 20) break;
+        }
+        return divisors;
+    }
+
+    private static BigInteger integerSquareRoot(BigInteger value) {
+        BigInteger x = BigInteger.ONE.shiftLeft((value.bitLength() + 1) / 2);
+        while (true) {
+            BigInteger next = x.add(value.divide(x)).shiftRight(1);
+            if (next.compareTo(x) >= 0) return x;
+            x = next;
+        }
+    }
+
+    private static BigInteger lcm(BigInteger left, BigInteger right) {
+        if (left.signum() == 0 || right.signum() == 0) return BigInteger.ZERO;
+        return left.divide(left.gcd(right)).multiply(right).abs();
+    }
+
+    /** Minimal polynomial of one Krylov cycle of {@code K^{-1} B}, or null if it does not close. */
+    private static Polynomial cyclicMinimalPolynomial(RationalMatrix killing, RationalMatrix form, int seed) {
+        int d = killing.rows();
+        Rational[] coordinates = new Rational[d];
+        long value = seed;
+        for (int i = 0; i < d; i++) {
+            coordinates[i] = Rational.of(value == 0L ? 1L : value);
+            value = (value * 1103515245L + 12345L) & 0x7fffffffL;
+        }
+        RationalVector current = new RationalVector(coordinates);
+        List<RationalVector> cycle = new ArrayList<RationalVector>();
+        cycle.add(current);
+        for (int n = 1; n <= d; n++) {
+            RationalAffineSpace image = killing.solve(form.multiply(current));
+            if (!image.isUnique()) return null;
+            current = image.particular();
+            RationalAffineSpace dependence = cycleMatrix(cycle).solve(current);
+            if (!dependence.isEmpty()) {
+                if (!dependence.isUnique()) return null;
+                Rational[] coefficients = new Rational[n + 1];
+                for (int j = 0; j < n; j++) coefficients[j] = dependence.particular().get(j).negate();
+                coefficients[n] = Rational.ONE;
+                return new Polynomial(coefficients);
+            }
+            cycle.add(current);
+        }
+        return null;
+    }
+
+    private static RationalMatrix cycleMatrix(List<RationalVector> cycle) {
+        int rows = cycle.get(0).dimension();
+        int columns = cycle.size();
+        Rational[][] values = new Rational[rows][columns];
+        for (int column = 0; column < columns; column++) {
+            RationalVector vector = cycle.get(column);
+            for (int row = 0; row < rows; row++) values[row][column] = vector.get(row);
+        }
+        return new RationalMatrix(values);
+    }
+
+    /**
+     * {@code B[x,y] = K[u,y]} where {@code K u = B x}. This is the centroid
+     * identity for {@code φ = K^{-1} B} without forming {@code K^{-1}}.
+     */
+    private static boolean isCentroid(Rational[][][] fs, RationalMatrix killing, RationalMatrix form) {
+        int d = fs.length;
+        for (int a = 0; a < d; a++) {
+            RationalAffineSpace solved = killing.solve(form.multiply(vec(unitVector(d, a))));
+            if (!solved.isUnique()) return false;
+            Rational[] image = new Rational[d];
+            for (int i = 0; i < d; i++) image[i] = solved.particular().get(i);
+            for (int b = 0; b < d; b++) {
+                RationalVector left = form.multiply(vec(fs[a][b]));
+                RationalVector right = killing.multiply(vec(bracketCoords(fs, image, b)));
+                if (!left.equals(right)) return false;
+            }
+        }
+        return true;
+    }
+
+    private static Witness ambientWitness(List<RationalVector> derivedCoordinates,
+            List<RationalVector> derivedBasis, int[] inertia) {
+        List<RationalVector> generators = new ArrayList<RationalVector>();
+        for (RationalVector coordinates : derivedCoordinates) {
+            Rational[] values = new Rational[coordinates.dimension()];
+            for (int i = 0; i < values.length; i++) values[i] = coordinates.get(i);
+            generators.add(toAmbient(values, derivedBasis));
+        }
+        return new Witness(true, generators, inertia);
+    }
+
+    private static RationalMatrix combination(List<RationalMatrix> forms, int seed) {
+        int d = forms.get(0).rows();
+        Rational[][] sum = new Rational[d][d];
+        for (int i = 0; i < d; i++) Arrays.fill(sum[i], Rational.ZERO);
+        for (int k = 0; k < forms.size(); k++) {
+            Rational coeff = Rational.of((long) seed * (2L * k + 1L));
+            RationalMatrix form = forms.get(k);
+            for (int i = 0; i < d; i++) {
+                for (int j = 0; j < d; j++) {
+                    if (form.get(i, j).signum() != 0) {
+                        sum[i][j] = sum[i][j].add(coeff.multiply(form.get(i, j)));
+                    }
+                }
+            }
+        }
+        return new RationalMatrix(sum);
+    }
+
+    /** {@code [x, e_b]} for {@code x} given in derived coordinates. */
+    private static Rational[] bracketCoords(Rational[][][] fs, Rational[] x, int b) {
+        int d = fs.length;
+        Rational[] result = new Rational[d];
+        Arrays.fill(result, Rational.ZERO);
+        for (int a = 0; a < d; a++) {
+            if (x[a].signum() == 0) continue;
+            for (int e = 0; e < d; e++) {
+                if (fs[a][b][e].signum() != 0) {
+                    result[e] = result[e].add(x[a].multiply(fs[a][b][e]));
+                }
+            }
+        }
+        return result;
+    }
+
+    private static boolean isIdeal(Rational[][][] fs, List<RationalVector> space) {
+        int d = fs.length;
+        for (int a = 0; a < d; a++) {
+            for (RationalVector vector : space) {
+                Rational[] coordinates = new Rational[d];
+                for (int i = 0; i < d; i++) coordinates[i] = vector.get(i);
+                if (!liesIn(space, bracketCoords(fs, a, coordinates))) return false;
+            }
+        }
+        return true;
+    }
+
+    private static Rational[][][] structureOnSubspace(Rational[][][] fs, List<RationalVector> basis) {
+        int n = basis.size();
+        int d = fs.length;
+        Rational[][] vectors = new Rational[n][];
+        for (int i = 0; i < n; i++) {
+            vectors[i] = new Rational[d];
+            for (int j = 0; j < d; j++) vectors[i][j] = basis.get(i).get(j);
+        }
+        Rational[][][] local = new Rational[n][n][n];
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                Rational[] bracket = bracketVectors(fs, vectors[i], vectors[j]);
+                RationalVector coordinates = coordinatesInSpan(basis, bracket, d);
+                for (int e = 0; e < n; e++) local[i][j][e] = coordinates.get(e);
+            }
+        }
+        return local;
+    }
+
+    private static Rational[] bracketVectors(Rational[][][] fs, Rational[] x, Rational[] y) {
+        int d = fs.length;
+        Rational[] result = new Rational[d];
+        Arrays.fill(result, Rational.ZERO);
+        for (int a = 0; a < d; a++) {
+            if (x[a].signum() == 0) continue;
+            for (int b = 0; b < d; b++) {
+                if (y[b].signum() == 0) continue;
+                Rational coeff = x[a].multiply(y[b]);
+                for (int e = 0; e < d; e++) {
+                    if (fs[a][b][e].signum() != 0) {
+                        result[e] = result[e].add(coeff.multiply(fs[a][b][e]));
+                    }
+                }
+            }
+        }
+        return result;
     }
 
     private static boolean isZero(Rational[] v) {
@@ -384,34 +991,6 @@ public final class TwoTierGaugeEmbeddingAnalysis {
             for (int r = 0; r < k; r++) result[r] = result[r].add(derivedCoords[i].multiply(b.get(r)));
         }
         return new RationalVector(result);
-    }
-
-    /**
-     * Square-free decomposition {@code P = prod_k a_k^k} over Q (characteristic 0).
-     * Returns a list of {@code {k, deg a_k}} for each k with a nonconstant a_k.
-     * Uses {@code a_k = rad(G_{k-1}) / rad(G_k)} with {@code G_0 = P} and
-     * {@code G_k = gcd(G_{k-1}, G_{k-1}')}.
-     */
-    private static List<int[]> squareFreeDecomposition(Polynomial P) {
-        List<int[]> result = new ArrayList<int[]>();
-        Polynomial Gprev = P;
-        int k = 1;
-        while (Gprev.degree() > 0) {
-            Polynomial Gk = Gprev.gcd(Gprev.derivative());
-            Polynomial radPrev = radical(Gprev);
-            Polynomial radK = radical(Gk);
-            Polynomial ak = radPrev.divideExact(radK);
-            result.add(new int[]{k, ak.degree()});
-            Gprev = Gk;
-            k++;
-        }
-        return result;
-    }
-
-    private static Polynomial radical(Polynomial X) {
-        if (X.degree() <= 0) return Polynomial.ONE;
-        Polynomial g = X.gcd(X.derivative());
-        return X.divideExact(g);
     }
 
     /** Basis of the centre {@code {x : [x,g]=0}} in coefficient space Q^26. */
@@ -599,21 +1178,6 @@ public final class TwoTierGaugeEmbeddingAnalysis {
         return index;
     }
 
-    private static RationalMatrix genericCombination(List<RationalMatrix> forms) {
-        int d = forms.get(0).rows();
-        Rational[][] sum = new Rational[d][d];
-        for (int i = 0; i < d; i++) Arrays.fill(sum[i], Rational.ZERO);
-        for (int k = 0; k < forms.size(); k++) {
-            Rational coeff = Rational.of(2 * k + 1); // distinct nonzero
-            RationalMatrix B = forms.get(k);
-            for (int i = 0; i < d; i++)
-                for (int j = 0; j < d; j++)
-                    if (B.get(i, j).signum() != 0)
-                        sum[i][j] = sum[i][j].add(coeff.multiply(B.get(i, j)));
-        }
-        return new RationalMatrix(sum);
-    }
-
     private static boolean formsProportional(RationalMatrix B, RationalMatrix C) {
         int n = B.rows();
         Rational lambda = null;
@@ -668,32 +1232,8 @@ public final class TwoTierGaugeEmbeddingAnalysis {
         return new RationalMatrix(values);
     }
 
-    private static int[] symmetricInertia(RationalMatrix M) {
-        int n = M.rows();
-        Rational[][] a = new Rational[n][n];
-        for (int i = 0; i < n; i++)
-            for (int j = 0; j < n; j++) a[i][j] = M.get(i, j);
-        int pos = 0, neg = 0;
-        int r = 0;
-        for (int c = 0; c < n && r < n; c++) {
-            int pivot = r;
-            while (pivot < n && a[pivot][c].signum() == 0) pivot++;
-            if (pivot == n) continue;
-            if (pivot != r) {
-                Rational[] tr = a[r]; a[r] = a[pivot]; a[pivot] = tr;
-                for (int i = 0; i < n; i++) { Rational t = a[i][r]; a[i][r] = a[i][pivot]; a[i][pivot] = t; }
-            }
-            Rational pivotValue = a[r][c];
-            if (pivotValue.signum() > 0) pos++; else neg++;
-            for (int i = r + 1; i < n; i++) {
-                if (a[i][c].signum() == 0) continue;
-                Rational factor = a[i][c].divide(pivotValue);
-                for (int j = 0; j < n; j++) a[i][j] = a[i][j].subtract(factor.multiply(a[r][j]));
-                for (int j = 0; j < n; j++) a[j][i] = a[j][i].subtract(factor.multiply(a[j][r]));
-            }
-            r++;
-        }
-        return new int[]{pos, neg, n - r};
+    private static int[] symmetricInertia(RationalMatrix matrix) {
+        return RationalSymmetricInertia.of(matrix);
     }
 
     // ------------------------------------------------------------------
@@ -762,9 +1302,17 @@ public final class TwoTierGaugeEmbeddingAnalysis {
         System.out.println("largest simple factor dim = " + a.largestSimpleFactorDimension());
         System.out.println("all simple factors dim <= 3 = " + a.allSimpleFactorsHaveDimensionAtMostThree());
         System.out.println("abstract su(3) status = " + a.abstractSu3Status());
+        System.out.println("ideal decomposition = " + a.idealDecompositionComplete());
+        System.out.println("classification note = " + a.classificationNote());
+        System.out.println("ideal real forms = " + a.simpleIdealRealForms());
+        System.out.println("compact ideal count = " + a.compactIdealCount());
+        System.out.println("split ideal count = " + a.splitIdealCount());
         System.out.println("su(2) found = " + a.su2Found());
         System.out.println("su(2) Killing inertia = " + Arrays.toString(a.su2KillingInertia()));
         System.out.println("compatible su(2) status = " + a.compatibleSu2Status());
+        System.out.println("split sl(2,R) found = " + a.splitSl2Found());
+        System.out.println("split Killing inertia = " + Arrays.toString(a.splitSl2KillingInertia()));
+        System.out.println("split sl(2,R) status = " + a.splitSl2Status());
         System.out.println("commuting u(1) status = " + a.commutingU1Status());
         System.out.println("full SM gauge status = " + a.fullStandardModelGaugeStatus());
     }

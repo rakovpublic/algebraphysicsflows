@@ -38,39 +38,47 @@ public class TwoTierGaugeEmbeddingAnalysisTest {
 
     @Test
     public void theDerivedAlgebraIsNotCompact() {
-        // A compact semisimple algebra has negative-definite Killing form.
-        // Inertia (12,12,0) is indefinite, so s is a non-compact real form.
-        int[] inertia = analysis().killingInertia();
+        TwoTierGaugeEmbeddingAnalysis a = analysis();
+        assertTrue(a.classificationNote(), a.idealDecompositionComplete());
+        int[] inertia = a.killingInertia();
         assertEquals(3, inertia.length);
         assertEquals("no radical", 0, inertia[2]);
         assertTrue("indefinite Killing form", inertia[0] > 0 && inertia[1] > 0);
-        assertEquals(12, inertia[0]);
-        assertEquals(12, inertia[1]);
+        assertEquals(24, inertia[0] + inertia[1]);
+        if (a.allSimpleFactorsHaveDimensionAtMostThree()) {
+            assertEquals(2 * a.splitIdealCount(), inertia[0]);
+            assertEquals(3 * a.compactIdealCount() + a.splitIdealCount(), inertia[1]);
+        }
     }
 
     @Test
-    public void theDerivedAlgebraHasEightSimpleFactorsEachOfDimensionThree() {
+    public void theRealIdealsAreSmallerThanSuThreeAndAreNotEightRationalLines() {
         TwoTierGaugeEmbeddingAnalysis a = analysis();
-        assertEquals("eight simple factors", 8, a.simpleFactorCount());
-        assertEquals("generic centroid element has eight distinct eigenvalues",
-                8, a.distinctEigenvalueCount());
-        List<Integer> dims = a.simpleFactorDimensions();
-        assertEquals(8, dims.size());
-        for (int d : dims) assertEquals("each simple factor is 3-dimensional", 3, d);
+        assertTrue(a.classificationNote(), a.idealDecompositionComplete());
+        assertEquals("invariant symmetric forms", 8, a.simpleFactorCount());
+        List<Integer> dims = new ArrayList<Integer>(a.simpleFactorDimensions());
+        java.util.Collections.sort(dims);
+        assertEquals(a.classificationNote(), java.util.Arrays.asList(6, 6, 12), dims);
         assertEquals("dimensions sum to dim s", 24, sum(dims));
-        assertEquals(3, a.largestSimpleFactorDimension());
-        assertTrue(a.allSimpleFactorsHaveDimensionAtMostThree());
         assertEquals(8, a.rank());
+        // The square-free characteristic polynomial does not produce eight
+        // rational eigenvalues, and these kernels are not eight copies of su(2).
+        assertFalse(a.allSimpleFactorsHaveDimensionAtMostThree());
+        assertTrue(a.classificationNote().contains("Q[x][8, -4, 1]"));
+        assertTrue(a.classificationNote().contains("Q[x][72, -12, 1]"));
+        assertTrue(a.classificationNote().contains("Q[x][130, -18, 1]"));
     }
 
     @Test
-    public void noAbstractSuThreeEmbedsInTheFullDerivationAlgebra() {
-        // su(3) is absolutely simple of dimension 8; s is a sum of 3-dimensional
-        // simple factors, so su(3) cannot embed.  This is an exact obstruction.
+    public void theTwelveDimensionalIdealMeansSuThreeIsNotExcluded() {
+        // A 12-dimensional ideal remains, so dimension alone does not exclude
+        // su(3). The earlier report that eight 3-dimensional factors forbid
+        // su(3) is not a valid certificate.
         TwoTierGaugeEmbeddingAnalysis a = analysis();
-        assertTrue(a.allSimpleFactorsHaveDimensionAtMostThree());
-        assertEquals(GaugeEmbeddingStatus.FALSIFIED, a.abstractSu3Status());
-        assertEquals(GaugeEmbeddingStatus.FALSIFIED, a.fullStandardModelGaugeStatus());
+        assertTrue(a.classificationNote(), a.idealDecompositionComplete());
+        assertEquals(12, a.largestSimpleFactorDimension());
+        assertEquals(GaugeEmbeddingStatus.NOT_CLASSIFIED, a.abstractSu3Status());
+        assertEquals(GaugeEmbeddingStatus.NOT_ESTABLISHED, a.fullStandardModelGaugeStatus());
     }
 
     @Test
@@ -96,11 +104,31 @@ public class TwoTierGaugeEmbeddingAnalysisTest {
             }
         }
 
-        // The Killing form on the candidate is negative definite (compact su(2)).
-        int[] inertia = a.su2KillingInertia();
-        assertEquals(0, inertia[0]);
-        assertEquals(3, inertia[1]);
-        assertEquals(0, inertia[2]);
+        // Reclassify the exhibited triple from the ambient structure constants.
+        // A stored inertia of (2,1) must not be accepted as compact su(2).
+        ThreeDimensionalLieAlgebra.Classification compact =
+                ThreeDimensionalLieAlgebra.fromAmbient(f, g);
+        assertEquals(ThreeDimensionalLieAlgebra.RealForm.COMPACT_SU2, compact.form);
+        assertArrayEquals(new int[]{0, 3, 0}, compact.killingInertia);
+        assertArrayEquals(compact.killingInertia, a.su2KillingInertia());
+    }
+
+    @Test
+    public void aSplitRealFormIsExhibitedSeparatelyFromCompactSuTwo() {
+        TwoTierGaugeEmbeddingAnalysis a = analysis();
+        assertEquals(a.classificationNote(), GaugeEmbeddingStatus.VERIFIED_EXACT, a.splitSl2Status());
+        assertTrue(a.splitSl2Found());
+        List<RationalVector> split = a.splitSl2Generators();
+        assertEquals(3, split.size());
+        ThreeDimensionalLieAlgebra.Classification classification =
+                ThreeDimensionalLieAlgebra.fromAmbient(a.structureConstants(), split);
+        assertEquals(ThreeDimensionalLieAlgebra.RealForm.SPLIT_SL2R, classification.form);
+        assertArrayEquals(new int[]{2, 1, 0}, classification.killingInertia);
+        assertArrayEquals(classification.killingInertia, a.splitSl2KillingInertia());
+        // The split witness is not the compact witness.
+        assertFalse(sameSpan(a.su2Generators(), split));
+        assertEquals(ThreeDimensionalLieAlgebra.RealForm.COMPACT_SU2,
+                ThreeDimensionalLieAlgebra.fromAmbient(a.structureConstants(), a.su2Generators()).form);
     }
 
     @Test
@@ -154,5 +182,13 @@ public class TwoTierGaugeEmbeddingAnalysisTest {
         List<RationalVector> all = new ArrayList<RationalVector>(span);
         all.add(v);
         return rank(all) == rank(span);
+    }
+
+    private static boolean sameSpan(List<RationalVector> left, List<RationalVector> right) {
+        if (rank(left) != 3 || rank(right) != 3) return false;
+        for (RationalVector vector : right) {
+            if (!liesIn(left, vector)) return false;
+        }
+        return true;
     }
 }

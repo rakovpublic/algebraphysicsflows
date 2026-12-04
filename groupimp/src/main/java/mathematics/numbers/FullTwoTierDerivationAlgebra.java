@@ -171,8 +171,9 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
      * {@code su(3)} embeds in {@code Der(A)}.  This class computes the
      * derivation algebra and the inherited stabilizer, but does not itself
      * classify abstract subalgebras.  The exact ideal-decomposition
-     * classification is implemented in {@code TwoTierGaugeEmbeddingAnalysis},
-     * which reports {@code FALSIFIED} for this fixed 26-dimensional algebra.
+     * classification is implemented in {@code TwoTierGaugeEmbeddingAnalysis}.
+     * That classification exhibits ideals of dimensions 6, 6 and 12 and does
+     * not exclude an abstract {@code su(3)}; it reports {@code NOT_CLASSIFIED}.
      */
     public GaugeEmbeddingStatus alternativeAbstractSu3Status() {
         return GaugeEmbeddingStatus.NOT_CLASSIFIED;
@@ -200,8 +201,8 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
      * Status of the full commuting Standard Model gauge algebra
      * {@code su(3) + su(2) + u(1)} inside {@code Der(A)}.  This class alone does
      * not classify the abstract subalgebra question and therefore reports
-     * {@code NOT_CLASSIFIED}; the exact obstruction is in
-     * {@code TwoTierGaugeEmbeddingAnalysis}.
+     * {@code NOT_CLASSIFIED}. {@code TwoTierGaugeEmbeddingAnalysis} likewise
+     * reports {@code NOT_ESTABLISHED} while a 12-dimensional ideal remains.
      */
     public GaugeEmbeddingStatus fullStandardModelGaugeStatus() {
         return GaugeEmbeddingStatus.NOT_CLASSIFIED;
