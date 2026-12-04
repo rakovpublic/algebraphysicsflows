@@ -20,12 +20,18 @@ import java.util.List;
  *
  * <p>Method.  Write {@code B = H tensor (O semidirect C2)}, so that
  * {@code A = C tensor B} with {@code C = Q(i)}.  A derivation of {@code A}
- * satisfies {@code D(i) = 0} because {@code i} is a unit and {@code i^2 = -1};
- * consequently every derivation is {@code C}-linear and is determined by its
- * restriction to {@code B}.  The restriction is a derivation of {@code B}, and
- * every derivation of {@code B} extends in exactly two ways, as
- * {@code b -> D(b)} and {@code b -> i D(b)}.  Hence
- * {@code dim_Q Der(A) = 2 dim_Q Der(B)}.</p>
+ * satisfies {@code D(i) = 0} because {@code i} is central, a unit, and
+ * {@code i^2 = -1}: applying the Leibniz rule to {@code i*i = -1} gives
+ * {@code 2 i D(i) = 0}.  Consequently every derivation is {@code C}-linear and
+ * is determined by its restriction to {@code B}.  The restriction is a
+ * derivation of {@code B}, and the extensions of a fixed {@code D} form the
+ * two-dimensional {@code Q}-vector space with basis {@code D} and
+ * {@code i D}; every rational linear combination
+ * {@code a D + b (i D)} is again a derivation.  The linear maps
+ * {@link #extendLinearly} and {@link #extendByImaginaryUnit} construct a basis
+ * of that space, so {@code dim_Q Der(A) = 2 dim_Q Der(B)}.  The map
+ * {@code J(a D + b iD) = a(iD) - b D} is the associated exact complex
+ * structure; it is verified in {@code TwoTierGaugeEmbeddingAnalysis}.</p>
  *
  * <p>{@code Der(B)} is computed from a finite presentation of {@code B} with
  * eleven generators {@code hi, hj, hk, o1, ..., o7, u} and eighty-seven binary
@@ -72,7 +78,9 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
     private final int octonionRestrictionKernelDimension;
     private final int colourExtensionDimension;
     private final boolean containsFullColourSu3;
-    private final boolean containsCommutingStandardModelGauge;
+    private final boolean gradingRespected;
+    private final boolean bracketClosureVerified;
+    private final Rational[][][] structureConstants;
     private final List<RationalMatrix> basis;
 
     private FullTwoTierDerivationAlgebra(int derivationDimension, int factorWiseDimension,
@@ -82,7 +90,8 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
             boolean everyBasisMatrixIsADerivation, int octonionPreservingDimension,
             int octonionRestrictionImageDimension, int octonionRestrictionKernelDimension,
             int colourExtensionDimension, boolean containsFullColourSu3,
-            boolean containsCommutingStandardModelGauge, List<RationalMatrix> basis) {
+            boolean gradingRespected, boolean bracketClosureVerified,
+            Rational[][][] structureConstants, List<RationalMatrix> basis) {
         this.derivationDimension = derivationDimension;
         this.factorWiseDimension = factorWiseDimension;
         this.mixedDimension = derivationDimension - factorWiseDimension;
@@ -100,7 +109,9 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
         this.octonionRestrictionKernelDimension = octonionRestrictionKernelDimension;
         this.colourExtensionDimension = colourExtensionDimension;
         this.containsFullColourSu3 = containsFullColourSu3;
-        this.containsCommutingStandardModelGauge = containsCommutingStandardModelGauge;
+        this.gradingRespected = gradingRespected;
+        this.bracketClosureVerified = bracketClosureVerified;
+        this.structureConstants = structureConstants;
         this.basis = Collections.unmodifiableList(basis);
     }
 
@@ -138,15 +149,84 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
      * this is less than 8, the full colour algebra does not extend.
      */
     public int colourExtensionDimension() { return colourExtensionDimension; }
-    public boolean containsFullColourSu3() { return containsFullColourSu3; }
     /**
-     * True when the supplied colour stabilizer extends far enough to carry the
-     * Standard Model gauge algebra.  This is a statement about that inherited
-     * stabilizer, not an exhaustive search over all abstract subalgebras of
-     * {@code Der(A)}; a false value does not by itself rule out every possible
-     * embedded {@code su(3)}.
+     * Whether the <em>inherited</em> octonion colour stabilizer extends to an
+     * eight-dimensional {@code su(3)} inside {@code Der(A)}.  This is a
+     * statement about that specific stabilizer only; see
+     * {@link #alternativeAbstractSu3Status()}.
      */
-    public boolean containsCommutingStandardModelGauge() { return containsCommutingStandardModelGauge; }
+    public boolean containsFullColourSu3() { return containsFullColourSu3; }
+
+    /**
+     * Structured status of the inherited colour stabilizer's extension.  The
+     * exact computation gives a three-dimensional intersection, so the
+     * inherited eight-dimensional colour algebra does not extend.
+     */
+    public GaugeEmbeddingStatus inheritedColourExtensionStatus() {
+        return containsFullColourSu3 ? GaugeEmbeddingStatus.VERIFIED_EXACT : GaugeEmbeddingStatus.FALSIFIED;
+    }
+
+    /**
+     * Status of the <em>global</em> question whether any abstract
+     * {@code su(3)} embeds in {@code Der(A)}.  This class computes the
+     * derivation algebra and the inherited stabilizer, but does not itself
+     * classify abstract subalgebras.  The exact ideal-decomposition
+     * classification is implemented in {@code TwoTierGaugeEmbeddingAnalysis},
+     * which reports {@code FALSIFIED} for this fixed 26-dimensional algebra.
+     */
+    public GaugeEmbeddingStatus alternativeAbstractSu3Status() {
+        return GaugeEmbeddingStatus.NOT_CLASSIFIED;
+    }
+
+    /**
+     * Status of a compatible {@code su(2)} embedding.  This class does not
+     * construct one; {@code TwoTierGaugeEmbeddingAnalysis} verifies an explicit
+     * exact compact {@code su(2)} subalgebra.
+     */
+    public GaugeEmbeddingStatus compatibleSu2Status() {
+        return GaugeEmbeddingStatus.NOT_ESTABLISHED;
+    }
+
+    /**
+     * Status of a commuting {@code u(1)} generator.  The two-dimensional centre
+     * supplies central generators, but this class does not construct a physical
+     * hypercharge; see {@code TwoTierGaugeEmbeddingAnalysis}.
+     */
+    public GaugeEmbeddingStatus commutingU1Status() {
+        return GaugeEmbeddingStatus.NOT_ESTABLISHED;
+    }
+
+    /**
+     * Status of the full commuting Standard Model gauge algebra
+     * {@code su(3) + su(2) + u(1)} inside {@code Der(A)}.  This class alone does
+     * not classify the abstract subalgebra question and therefore reports
+     * {@code NOT_CLASSIFIED}; the exact obstruction is in
+     * {@code TwoTierGaugeEmbeddingAnalysis}.
+     */
+    public GaugeEmbeddingStatus fullStandardModelGaugeStatus() {
+        return GaugeEmbeddingStatus.NOT_CLASSIFIED;
+    }
+
+    /** True when the {@code 18 + 8} crossed-product grading is respected by the bracket. */
+    public boolean gradingIsRespected() { return gradingRespected; }
+    /** True when every computed bracket lies in the computed span of the basis. */
+    public boolean bracketClosureVerified() { return bracketClosureVerified; }
+
+    /**
+     * Exact structure constants {@code f[a][b][e]} with
+     * {@code [T_a,T_b] = sum_e f[a][b][e] T_e}.  A defensive copy is returned.
+     */
+    public Rational[][][] structureConstants() {
+        int k = structureConstants.length;
+        Rational[][][] copy = new Rational[k][k][k];
+        for (int a = 0; a < k; a++) {
+            for (int b = 0; b < k; b++) {
+                copy[a][b] = structureConstants[a][b].clone();
+            }
+        }
+        return copy;
+    }
+
     public List<RationalMatrix> basis() { return basis; }
 
     // ------------------------------------------------------------------
@@ -170,7 +250,8 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
             if (!isDerivationOfA(derivation)) { everyDerivation = false; break; }
         }
 
-        Rational[][][] structure = structureConstants(aDerivations);
+        StructureData structureData = structureData(aDerivations);
+        Rational[][][] structure = structureData.constants;
         boolean jacobi = jacobiHolds(structure);
         int centre = centreDimension(structure);
         int derived = derivedDimension(structure);
@@ -178,8 +259,13 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
         int killingRank = killingForm(structure).rank();
 
         int annihilatingU = constrainedDimension(aDerivations, uAnnihilationConstraints());
-        int gradingPreserving = constrainedDimension(aDerivations, gradingPreservingConstraints());
-        int gradingReversing = constrainedDimension(aDerivations, gradingReversingConstraints());
+        List<RationalVector> gradingPreservingBasis =
+                constraintNullspace(aDerivations, gradingPreservingConstraints());
+        List<RationalVector> gradingReversingBasis =
+                constraintNullspace(aDerivations, gradingReversingConstraints());
+        int gradingPreserving = gradingPreservingBasis.size();
+        int gradingReversing = gradingReversingBasis.size();
+        boolean gradingRespected = gradingRespected(structure, gradingPreservingBasis, gradingReversingBasis);
 
         int octonionPreserving = constrainedDimension(aDerivations, octonionPreservingConstraints());
         int octonionKernel = constrainedDimension(aDerivations, octonionKillingConstraints());
@@ -187,15 +273,12 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
         int colourExtension = constrainedDimension(aDerivations, octonionPreservingAndFixingColourConstraints()) - octonionKernel;
 
         boolean fullColour = colourExtension >= 8;
-        // The Standard Model gauge algebra su(3) + su(2) + u(1) is not a
-        // subalgebra of Der(A): the colour su(3) already fails to extend.
-        boolean standardModelGauge = fullColour;
 
         int factorWise = 10; // Der(H) + Der(D), verified by TwoTierDerivationAlgebra.
         return new FullTwoTierDerivationAlgebra(aDimension, factorWise, annihilatingU,
                 gradingPreserving, gradingReversing, centre, derived, traceRank, killingRank, jacobi,
                 everyDerivation, octonionPreserving, octonionImage, octonionKernel, colourExtension,
-                fullColour, standardModelGauge, aDerivations);
+                fullColour, gradingRespected, structureData.bracketClosure, structure, aDerivations);
     }
 
     // ------------------------------------------------------------------
@@ -560,7 +643,17 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
     // Lie structure
     // ------------------------------------------------------------------
 
-    private static Rational[][][] structureConstants(List<RationalMatrix> basis) {
+    private static final class StructureData {
+        final Rational[][][] constants;
+        final boolean bracketClosure;
+
+        StructureData(Rational[][][] constants, boolean bracketClosure) {
+            this.constants = constants;
+            this.bracketClosure = bracketClosure;
+        }
+    }
+
+    private static StructureData structureData(List<RationalMatrix> basis) {
         int k = basis.size();
         Rational[][][] constants = new Rational[k][k][k];
         // The trace form <X,Y> = trace(X^T Y) is non-degenerate on Der(A), so the
@@ -570,6 +663,7 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
             for (int b = 0; b < k; b++) gramValues[a][b] = traceProduct(basis.get(a), basis.get(b));
         }
         RationalMatrix gramInverse = new RationalMatrix(gramValues).inverse();
+        boolean closure = true;
         for (int a = 0; a < k; a++) {
             for (int b = 0; b < k; b++) {
                 if (a == b) {
@@ -581,9 +675,20 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
                 for (int e = 0; e < k; e++) target[e] = traceProduct(bracket, basis.get(e));
                 RationalVector coefficients = gramInverse.multiply(new RationalVector(target));
                 for (int e = 0; e < k; e++) constants[a][b][e] = coefficients.get(e);
+                // The trace form is positive definite, so the residual
+                // bracket - sum f[a][b][e] T_e vanishes exactly when its
+                // squared norm vanishes.  By Pythagoras that squared norm is
+                // ||bracket||^2 - sum_e f[a][b][e] <bracket,T_e>.
+                Rational projectedSquared = Rational.ZERO;
+                for (int e = 0; e < k; e++) {
+                    if (coefficients.get(e).signum() != 0 && target[e].signum() != 0) {
+                        projectedSquared = projectedSquared.add(coefficients.get(e).multiply(target[e]));
+                    }
+                }
+                if (!projectedSquared.equals(traceProduct(bracket, bracket))) closure = false;
             }
         }
-        return constants;
+        return new StructureData(constants, closure);
     }
 
     private static Rational traceProduct(RationalMatrix left, RationalMatrix right) {
@@ -723,9 +828,16 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
     // ------------------------------------------------------------------
 
     private static int constrainedDimension(List<RationalMatrix> basis, List<RationalVector> constraints) {
-        // Solve for coefficients c_a such that sum c_a * basis_a satisfies the
-        // constraints.  Each constraint is a row on the flattened matrix; the
-        // coefficient of c_a is constraint . flatten(basis_a).
+        return constraintNullspace(basis, constraints).size();
+    }
+
+    /**
+     * Solves for coefficients {@code c_a} such that {@code sum c_a basis_a}
+     * satisfies every constraint.  The returned vectors live in the
+     * {@code k}-dimensional coefficient space of the derivation basis.
+     */
+    private static List<RationalVector> constraintNullspace(
+            List<RationalMatrix> basis, List<RationalVector> constraints) {
         int k = basis.size();
         int rows = constraints.size();
         Rational[][] system = new Rational[rows][k];
@@ -745,7 +857,68 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
                 system[r][a] = sum;
             }
         }
-        return k - new RationalMatrix(system).rank();
+        return new RationalMatrix(system).nullspace();
+    }
+
+    /**
+     * Verifies the crossed-product grading directly on the structure constants:
+     * {@code [g0,g0] <= g0}, {@code [g0,g1] <= g1}, {@code [g1,g1] <= g0}.
+     */
+    private static boolean gradingRespected(Rational[][][] constants,
+            List<RationalVector> even, List<RationalVector> odd) {
+        return bracketSubspaceIn(constants, even, even, even)
+                && bracketSubspaceIn(constants, even, odd, odd)
+                && bracketSubspaceIn(constants, odd, odd, even);
+    }
+
+    private static boolean bracketSubspaceIn(Rational[][][] constants,
+            List<RationalVector> left, List<RationalVector> right, List<RationalVector> target) {
+        int k = constants.length;
+        int targetRank = rankOf(target);
+        for (RationalVector x : left) {
+            for (RationalVector y : right) {
+                Rational[] bracket = new Rational[k];
+                Arrays.fill(bracket, Rational.ZERO);
+                for (int a = 0; a < k; a++) {
+                    if (x.get(a).signum() == 0) continue;
+                    for (int b = 0; b < k; b++) {
+                        if (y.get(b).signum() == 0) continue;
+                        Rational product = x.get(a).multiply(y.get(b));
+                        if (product.signum() == 0) continue;
+                        for (int e = 0; e < k; e++) {
+                            if (constants[a][b][e].signum() != 0) {
+                                bracket[e] = bracket[e].add(product.multiply(constants[a][b][e]));
+                            }
+                        }
+                    }
+                }
+                if (!liesIn(target, bracket, targetRank)) return false;
+            }
+        }
+        return true;
+    }
+
+    private static int rankOf(List<RationalVector> vectors) {
+        Rational[][] rows = new Rational[vectors.size()][];
+        for (int i = 0; i < vectors.size(); i++) {
+            RationalVector vector = vectors.get(i);
+            Rational[] row = new Rational[vector.dimension()];
+            for (int j = 0; j < row.length; j++) row[j] = vector.get(j);
+            rows[i] = row;
+        }
+        return new RationalMatrix(rows).rank();
+    }
+
+    private static boolean liesIn(List<RationalVector> span, Rational[] vector, int spanRank) {
+        Rational[][] rows = new Rational[span.size() + 1][];
+        for (int i = 0; i < span.size(); i++) {
+            RationalVector basisVector = span.get(i);
+            Rational[] row = new Rational[basisVector.dimension()];
+            for (int j = 0; j < row.length; j++) row[j] = basisVector.get(j);
+            rows[i] = row;
+        }
+        rows[span.size()] = vector;
+        return new RationalMatrix(rows).rank() == spanRank;
     }
 
     private static List<RationalVector> uAnnihilationConstraints() {
@@ -853,7 +1026,11 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
         System.out.println("restriction kernel = " + model.octonionRestrictionKernelDimension());
         System.out.println("colour extension = " + model.colourExtensionDimension());
         System.out.println("contains full colour su(3) = " + model.containsFullColourSu3());
-        System.out.println("contains SM gauge = " + model.containsCommutingStandardModelGauge());
+        System.out.println("inherited colour status = " + model.inheritedColourExtensionStatus());
+        System.out.println("alternative abstract su(3) status = " + model.alternativeAbstractSu3Status());
+        System.out.println("grading respected = " + model.gradingIsRespected());
+        System.out.println("bracket closure verified = " + model.bracketClosureVerified());
+        System.out.println("full SM gauge status = " + model.fullStandardModelGaugeStatus());
         System.out.println("elapsed ms = " + elapsed);
     }
 }

@@ -1,13 +1,21 @@
 # CCDR Full Two-Tier Derivation Algebra
 
-Status: **`MATHEMATICALLY_VERIFIED` (finite, exact).** The full derivation algebra
-of the 128-dimensional Two-Tier Hybrid Algebra has dimension **26** over
+Status: **`MATHEMATICALLY_VERIFIED` (finite, exact).** The full derivation
+algebra of the 128-dimensional Two-Tier Hybrid Algebra has dimension **26** over
 \(\mathbb Q\), not the factor-wise 10. It contains **16 mixed derivations**. Its
 Lie structure is computed exactly. It does **not** support the Standard Model
-gauge algebra through the inherited colour sector: the eight-dimensional
-\(su(3)\) stabilizer inherited from \(\operatorname{Der}(\mathbb O)\)
-extends only three-dimensionally. The gauge-emergence claim is `FALSIFIED`; the
-dimension and structure results are `MATHEMATICALLY_DERIVED_FROM_CCDR`.
+gauge algebra: the eight-dimensional \(su(3)\) stabilizer inherited from
+\(\operatorname{Der}(\mathbb O)\) extends only three-dimensionally, and — more
+strongly — the derived algebra \(s=[g,g]\) is semisimple of dimension 24 with
+**eight simple factors each of dimension 3** (so \(s\otimes\mathbb Qbar\cong
+\mathfrak{sl}_2(\mathbb C)^{8}\)) and **non-compact** Killing form of inertia
+\((12,12,0)\). Because \(\mathfrak{su}(3)\) is absolutely simple of dimension 8,
+**no abstract \(\mathfrak{su}(3)\) embeds in \(\operatorname{Der}(A)\)**; this
+is an exact obstruction, proved in `TwoTierGaugeEmbeddingAnalysis`, not a failed
+numerical search. A compact \(\mathfrak{su}(2)\) and a central \(\mathfrak u(1)\)
+do embed, but no commuting full \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus
+\mathfrak u(1)\) exists. The gauge-emergence claim is `FALSIFIED`; the dimension
+and structure results are `MATHEMATICALLY_DERIVED_FROM_CCDR`.
 
 This report does not reopen the falsified full associative embedding and does not
 import Standard Model structure. The algebra is the same finite carrier already
@@ -304,11 +312,80 @@ specific inherited stabilizer survives. Therefore:
 - consequently the inherited colour directions cannot supply the \(su(3)\)
   factor of an \(su(3)\oplus su(2)\oplus u(1)\) gauge algebra.
 
-This is a negative result for the inherited colour stabilizer.  It is **not** a
-classification of all abstract \(\mathfrak{su}(3)\) subalgebras of
-\(\operatorname{Der}(A)\): mixed derivations could in principle combine into a
-different \(\mathfrak{su}(3)\) that does not preserve the octonion factor, and
-that question is not decided here.
+This is a negative result for the inherited colour stabilizer.  The global
+question — whether **any** abstract \(\mathfrak{su}(3)\) embeds in
+\(\operatorname{Der}(A)\), not only the inherited one — is settled in Section
+8b below, and the answer is also negative, by an exact structural obstruction.
+
+---
+
+## 8b. Classification of abstract \(\mathfrak{su}(3)\) subalgebras
+
+The class `TwoTierGaugeEmbeddingAnalysis` works directly with the exact
+structure constants \(f_{ab}{}^{e}\) of the 26-dimensional algebra
+\(g=\operatorname{Der}(A)\) and establishes the following, all exact over
+\(\mathbb Q\).
+
+**Reductive splitting.** The centre \(Z\) has dimension 2, the derived algebra
+\(s=[g,g]\) has dimension 24, and \(Z\cap s=0\), so
+
+\[
+g=Z\oplus s,\qquad \dim s=24 .
+\]
+
+The Killing form of \(g\) has rank 24, so its radical is exactly \(Z\) and the
+restriction of the Killing form to \(s\) is non-degenerate.  By Cartan's
+criterion \(s\) is **semisimple**.
+
+**Simple factors.** The space of invariant symmetric bilinear forms on \(s\) has
+dimension \(m=8\); for a semisimple algebra this equals the number of absolutely
+simple factors.  To obtain their dimensions, let \(T\) be the trace form and
+\(B\) a generic invariant symmetric form, and set \(z=T^{-1}B\).  The
+characteristic polynomial of \(z\) is
+
+\[
+\chi_z(t)=a(t)^{3},\qquad \deg a=8,\ a\ \text{square-free},
+\]
+
+so \(z\) has eight distinct eigenvalues, each of multiplicity 3.  Each
+eigenspace is a simple ideal of \(s\otimes\mathbb Qbar\), hence
+
+\[
+s\otimes\mathbb Qbar\;\cong\;\mathfrak{sl}_2(\mathbb C)^{8},
+\qquad\text{eight simple factors, each of dimension }3 .
+\]
+
+The rank of \(s\) is 8, consistent with eight rank-one factors.
+
+**Non-compactness.** The Killing form of \(s\) has inertia \((12,12,0)\): it is
+indefinite, so \(s\) is a **non-compact** real form (a mix of split
+\(\mathfrak{sl}_2(\mathbb R)\) and compact \(\mathfrak{su}(2)\) factors).  It is
+not the compact algebra \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus
+\mathfrak u(1)\).
+
+**The \(\mathfrak{su}(3)\) obstruction.** \(\mathfrak{su}(3)\) is absolutely
+simple of dimension 8.  A semisimple subalgebra of \(g\) necessarily lies in
+\([g,g]=s\).  Since every absolutely simple factor of \(s\) has dimension 3, no
+copy of \(\mathfrak{su}(3)\) can inject into \(s\), and therefore none into
+\(g\):
+
+\[
+\boxed{\text{no abstract }\mathfrak{su}(3)\text{ embeds in }\operatorname{Der}(A).}
+\]
+
+This is an exact obstruction (a dimension/structure argument), **not** a failed
+numerical search.  The status is `FALSIFIED`.
+
+**\(\mathfrak{su}(2)\) and \(\mathfrak u(1)\).** A compact \(\mathfrak{su}(2)\)
+does embed: the search in `TwoTierGaugeEmbeddingAnalysis` exhibits three explicit
+generators whose brackets close and whose Killing form is negative definite
+(inertia \((0,3,0)\)).  The two-dimensional centre supplies central
+\(\mathfrak u(1)\) directions.  Neither the compact \(\mathfrak{su}(2)\) nor the
+central \(\mathfrak u(1)\) is identified with the electroweak factor or the
+physical hypercharge; those are separate physical claims and remain
+`NOT_ESTABLISHED`.  Because no \(\mathfrak{su}(3)\) embeds, the full commuting
+\(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\) does not embed
+either (`FALSIFIED`).
 
 ---
 
@@ -323,13 +400,20 @@ that question is not decided here.
 - centre \(2\), derived \(24\), Jacobi holds;
 - octonion-preserving \(12\), restriction image \(6\), kernel \(6\);
 - colour extension dimension \(3\), so the inherited colour \(su(3)\) does not
-  extend to \(\operatorname{Der}(A)\).
+  extend to \(\operatorname{Der}(A)\);
+- \(g=Z\oplus s\) with \(s\) semisimple of dimension 24, Killing inertia
+  \((12,12,0)\) (non-compact), rank 8, and \(s\otimes\mathbb Qbar\cong
+  \mathfrak{sl}_2(\mathbb C)^8\) (eight 3-dimensional simple factors);
+- **no abstract \(\mathfrak{su}(3)\) embeds in \(\operatorname{Der}(A)\)**
+  (exact obstruction, `FALSIFIED`);
+- a compact \(\mathfrak{su}(2)\) embeds (explicit generators, `VERIFIED_EXACT`),
+  and the centre supplies central \(\mathfrak u(1)\) directions.
 
 **Not established and not claimed:**
 
-- no classification of all abstract \(\mathfrak{su}(3)\) subalgebras of
-  \(\operatorname{Der}(A)\); the negative result is about the stabilizer
-  inherited from \(\operatorname{Der}(\mathbb O)\);
+- the compact \(\mathfrak{su}(2)\) is **not** identified with the electroweak
+  factor, and the central \(\mathfrak u(1)\) is **not** identified with the
+  physical hypercharge; no charge normalization is derived;
 - no Standard Model gauge group, matter content, hypercharges, Higgs sector,
   Yukawa couplings, mixing angles, generation count or continuum dynamics;
 - no physical derivation from the 26-dimensional algebra;
@@ -341,7 +425,9 @@ The correct classification is:
 \[
 \text{derivation algebra result}:\ \texttt{MATHEMATICALLY\_DERIVED\_FROM\_CCDR},
 \qquad
-\text{gauge emergence}:\ \texttt{FALSIFIED}.
+\text{abstract } \mathfrak{su}(3):\ \texttt{FALSIFIED},
+\qquad
+\text{full gauge emergence}:\ \texttt{FALSIFIED}.
 \]
 
 ---
@@ -350,15 +436,25 @@ The correct classification is:
 
 ```
 mvn -f groupimp/pom.xml -q test -Dtest=FullTwoTierDerivationAlgebraTest
+mvn -f groupimp/pom.xml -q test -Dtest=TwoTierGaugeEmbeddingAnalysisTest
 ```
 
-Expected: 10 tests, 0 failures, 0 errors, 0 skipped. The static computation
-builds the exact rational nullspace and the Lie structure; the test class checks
-the dimension, the factor-wise/mixed split, \(u\)-annihilation, the grading,
-the centre and derived algebra, Jacobi, the Leibniz rule for every basis
-matrix, the octonion restriction, and the colour-extension failure.
+Expected: 15 tests and 6 tests respectively, 0 failures, 0 errors, 0 skipped.
+`FullTwoTierDerivationAlgebra` builds the exact rational nullspace and the Lie
+structure; its test checks the dimension, the factor-wise/mixed split,
+\(u\)-annihilation, the grading, the centre and derived algebra, Jacobi, the
+Leibniz rule for every basis matrix, the octonion restriction, the
+colour-extension failure, the structured statuses, and the structure-constant
+antisymmetry.  `TwoTierGaugeEmbeddingAnalysis` classifies the abstract
+subalgebra question; its test verifies the reductive splitting, the eight
+3-dimensional simple factors, the non-compact Killing form, the explicit compact
+\(\mathfrak{su}(2)\), and the \(\mathfrak{su}(3)\) obstruction.
 
-The implementation is
-`groupimp/src/main/java/mathematics/numbers/FullTwoTierDerivationAlgebra.java`;
-the test is
-`groupimp/src/test/java/mathematics/numbers/FullTwoTierDerivationAlgebraTest.java`.
+The implementations are
+`groupimp/src/main/java/mathematics/numbers/FullTwoTierDerivationAlgebra.java`
+and
+`groupimp/src/main/java/mathematics/numbers/TwoTierGaugeEmbeddingAnalysis.java`;
+the tests are
+`groupimp/src/test/java/mathematics/numbers/FullTwoTierDerivationAlgebraTest.java`
+and
+`groupimp/src/test/java/mathematics/numbers/TwoTierGaugeEmbeddingAnalysisTest.java`.

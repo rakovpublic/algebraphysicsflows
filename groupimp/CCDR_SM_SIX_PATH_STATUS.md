@@ -1,6 +1,6 @@
 # CCDR Standard Model — Six-Path Status
 
-Status: **all six paths audited. None is complete. CDT-Dixon is `PARTIALLY_IMPLEMENTED`; CST-Dixon and CFS-Dixon are `FINITE_TOY_ONLY`. All three Two-Tier paths now have explicit finite toy bridges (`FINITE_TOY_ONLY`), while the full Tier-1-to-Tier-2 multiplicative embedding remains `FALSIFIED`. No equivalence between any two paths is established.**
+Status: **all six paths audited. None is complete. CDT-Dixon is `PARTIALLY_IMPLEMENTED`; CST-Dixon and CFS-Dixon are `FINITE_TOY_ONLY`. All three Two-Tier paths now have explicit finite toy bridges (`FINITE_TOY_ONLY`), while the full Tier-1-to-Tier-2 multiplicative embedding remains `FALSIFIED`. The shared Two-Tier derivation algebra has now been classified: no abstract `su(3)` embeds in it (`FALSIFIED`, exact obstruction), so no Two-Tier path can carry the Standard Model gauge algebra. No equivalence between any two paths is established.**
 
 The six paths are independent. A result obtained in one path is not attributed to another. The shared algebra is a common carrier, not a common derivation.
 
@@ -212,29 +212,45 @@ The shared algebra cannot be used to claim a CST or CFS derivation. Any such cla
 | Trace-form / Killing-form ranks | \(26 / 24\) | `FullTwoTierDerivationAlgebra` |
 | Octonion restriction image / kernel | \(6 / 6\) | `FullTwoTierDerivationAlgebra` |
 | Inherited colour extension | 3 | `FullTwoTierDerivationAlgebra` |
+| Derived algebra \(s\): simple factors | \(8\), each dim \(3\) | `TwoTierGaugeEmbeddingAnalysis` |
+| Derived algebra \(s\): Killing inertia | \((12,12,0)\), non-compact | `TwoTierGaugeEmbeddingAnalysis` |
+| Derived algebra \(s\): rank | 8 | `TwoTierGaugeEmbeddingAnalysis` |
+| Abstract \(\mathfrak{su}(3)\) embedding | `FALSIFIED` | `TwoTierGaugeEmbeddingAnalysis` |
+| Compact \(\mathfrak{su}(2)\) embedding | `VERIFIED_EXACT` | `TwoTierGaugeEmbeddingAnalysis` |
+| Full commuting SM gauge algebra | `FALSIFIED` | `TwoTierGaugeEmbeddingAnalysis` |
 
 The full derivation algebra is not the factor-wise 10-dimensional algebra: it
 includes 16 mixed directions. The colour \(su(3)\) stabilizer has dimension 8.
 The restriction image of the full \(\operatorname{Der}(A)\) on \(\mathbb O\) has
 dimension 6, so the inherited colour stabilizer cannot lie in it; its
 intersection with the image is 3-dimensional. This falsifies the gauge-emergence
-claim for the inherited colour sector. It is **not** a classification of every
-abstract \(\mathfrak{su}(3)\) subalgebra of \(\operatorname{Der}(A)\).
+claim for the inherited colour sector.
+
+The global question is now also settled.  The derived algebra \(s=[g,g]\) is
+semisimple of dimension 24 with eight simple factors each of dimension 3 (so
+\(s\otimes\mathbb Qbar\cong\mathfrak{sl}_2(\mathbb C)^8\)) and non-compact Killing
+form of inertia \((12,12,0)\).  Since \(\mathfrak{su}(3)\) is absolutely simple
+of dimension 8, **no abstract \(\mathfrak{su}(3)\) embeds in
+\(\operatorname{Der}(A)\)**; this is an exact obstruction, not a failed search.
+A compact \(\mathfrak{su}(2)\) and a central \(\mathfrak u(1)\) do embed, but the
+full commuting \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\)
+does not.  This result concerns the **shared Two-Tier algebra** and is not
+transferred to the Dixon (octonionic) branches.
 
 ---
 
 ## 10. Overall verdict
 
-No path is complete. The strongest exact results are finite algebraic and finite toy-model computations. The physical Standard Model content is not derived in any path. The full Two-Tier embedding is falsified by a mathematical obstruction, and the inherited colour stabilizer does not extend to the full derivation algebra.
+No path is complete. The strongest exact results are finite algebraic and finite toy-model computations. The physical Standard Model content is not derived in any path. The full Two-Tier embedding is falsified by a mathematical obstruction, the inherited colour stabilizer does not extend to the full derivation algebra, and — decisively — the shared Two-Tier derivation algebra contains **no abstract \(su(3)\) subalgebra at all** (its derived algebra is a sum of eight 3-dimensional simple factors). This last result is an exact obstruction proved in `TwoTierGaugeEmbeddingAnalysis`; it applies to the shared Two-Tier algebra and is not transferred to the Dixon branches.
 
 The correct status is:
 
 - **CDT-Dixon:** `PARTIALLY_IMPLEMENTED`, no Standard Model derivation.
-- **CDT-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`.
+- **CDT-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`, no abstract `su(3)` in the shared algebra.
 - **CST-Dixon:** `FINITE_TOY_ONLY`, no Standard Model derivation.
-- **CST-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`.
+- **CST-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`, no abstract `su(3)` in the shared algebra.
 - **CFS-Dixon:** `FINITE_TOY_ONLY`, no Standard Model derivation.
-- **CFS-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`.
+- **CFS-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`, no abstract `su(3)` in the shared algebra.
 
 ---
 
@@ -246,6 +262,7 @@ mvn -f groupimp/pom.xml -q test -Dtest=TwoTierDerivationAlgebraTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierEmbeddingObstructionTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierBoundaryFoldTest
 mvn -f groupimp/pom.xml -q test -Dtest=FullTwoTierDerivationAlgebraTest
+mvn -f groupimp/pom.xml -q test -Dtest=TwoTierGaugeEmbeddingAnalysisTest
 mvn -f groupimp/pom.xml -q test -Dtest=FiniteCausalSetTest
 mvn -f groupimp/pom.xml -q test -Dtest=CstTwoTierDerivationTest
 mvn -f groupimp/pom.xml -q test -Dtest=FiniteCausalFermionSystemTest
