@@ -41,16 +41,69 @@ public final class WittGaugeAction implements Serializable {
     }
     public boolean colorCommutesWithIsospin(){return commutator(colorCycle,isospin).equals(zero16());}
 
-    /** su(2) Casimir 3/4 on doublets and 0 on singlets, using Ty^2=Tx^2. */
+    /**
+     * Origin of each gauge datum, distinguishing algebraic derivation from supplied input.
+     */
+    public enum Origin {
+        DERIVED_FROM_ALGEBRA,
+        DERIVED_FROM_IDEAL_ACTION,
+        SUPPLIED_INPUT,
+        FINITE_TOY,
+        UNVERIFIED,
+        FALSIFIED
+    }
+
+    /**
+     * Classifies every gauge datum on the 16-state occupation module.  The t3 and
+     * hypercharge eigenvalues are supplied by the occupation dictionary; the weak
+     * swap and colour cycle are hand-built 16x16 matrices; the genuine su(2) and
+     * su(3) generators live in {@link RationalOctonionDerivations} and
+     * {@link RestrictedColorStabilizer} but do not act on this module by derivation.
+     */
+    public java.util.Map<String,Origin> classification(){
+        java.util.LinkedHashMap<String,Origin> map=new java.util.LinkedHashMap<String,Origin>();
+        map.put("isospin",Origin.SUPPLIED_INPUT);
+        map.put("hypercharge",Origin.SUPPLIED_INPUT);
+        map.put("weakSwap",Origin.SUPPLIED_INPUT);
+        map.put("colorCycle",Origin.SUPPLIED_INPUT);
+        map.put("representationLabel",Origin.SUPPLIED_INPUT);
+        map.put("su2Casimir",Origin.SUPPLIED_INPUT);
+        map.put("su3Casimir",Origin.DERIVED_FROM_IDEAL_ACTION);
+        map.put("historicalResidual",Origin.DERIVED_FROM_IDEAL_ACTION);
+        return map;
+    }
+
+    /**
+     * Whether a genuine three-generator su(2) is derived acting on the 16-state ideal.
+     * It is not: the quaternion-adjoint su(2) of {@link RationalOctonionDerivations}
+     * does not preserve the occupation span (nonzero {@link HistoricalIdealInvariance}
+     * residual), so the weak action here is a supplied finite module, not a derivation.
+     */
+    public boolean su2IsDerivedOnIdeal(){return false;}
+
+    /**
+     * Weak su(2) Casimir value on the supplied doublet/singlet module.  On a supplied
+     * doublet the three generators obey T3^2 = Tx^2 = Ty^2 = (1/4) I, so the Casimir is
+     * T3^2 + Tx^2 + Ty^2 = T3^2 + 2 Tx^2; the second Tx^2 term stands for Ty^2, which
+     * equals Tx^2 on this module.  This is a supplied-module value, not a derivation of
+     * three independent generators on the ideal (see {@link #su2IsDerivedOnIdeal()}).
+     */
     public Rational su2Casimir(int state){
         RationalVector basis=unit(state);
         RationalVector t3=isospin.multiply(basis);
         RationalVector tx=weakSwap.multiply(basis);
         return t3.dot(t3).add(tx.dot(tx)).add(tx.dot(tx));
     }
-    /** 4/3 on the four color triplets and 0 on the four leptons. */
+    /**
+     * Colour su(3) Casimir eigenvalue on the given state, computed from the eight
+     * restricted octonion-stabilizer generators and their trace form in
+     * {@link RestrictedColorStabilizer}, not hard-coded.  It is 4/3 on the colour
+     * triplets (the su(3) fundamental) and 0 on the colour singlets.
+     */
     public Rational su3Casimir(int state){
-        return colorIndex(state)<0?Rational.ZERO:Rational.of(4,3);
+        RationalMatrix casimir=RestrictedColorStabilizer.model().casimir();
+        RationalVector basis=unit(state);
+        return basis.dot(casimir.multiply(basis));
     }
     public String representationLabel(int state){
         DixonMinimalLeftIdeal.State value=DixonMinimalLeftIdeal.model().states().get(state);

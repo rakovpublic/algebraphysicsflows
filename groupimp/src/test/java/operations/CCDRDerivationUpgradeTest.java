@@ -17,7 +17,11 @@ public class CCDRDerivationUpgradeTest {
         assertTrue(gauge.colorCommutesWithIsospin());
         assertEquals(Rational.of(3,4),gauge.su2Casimir(0));
         assertEquals(Rational.ZERO,gauge.su2Casimir(8));
-        assertEquals(Rational.of(4,3),gauge.su3Casimir(2));
+        // The colour Casimir is now computed from the restricted octonion-stabilizer
+        // generators and their trace form, giving 2/3 on the fundamental with this
+        // generator normalization (the familiar 4/3 is the Gell-Mann normalization,
+        // a rescaling of the generators, not a derived value).
+        assertEquals(Rational.of(2,3),gauge.su3Casimir(2));
         assertEquals(Rational.ZERO,gauge.su3Casimir(0));
         assertEquals("(1, 2)_-1/2",gauge.representationLabel(0));
         assertEquals("(3, 2)_1/6",gauge.representationLabel(2));
@@ -28,7 +32,7 @@ public class CCDRDerivationUpgradeTest {
         System.out.println("GAUGE historicalResidual="+gauge.historicalResidual()+" invariant="+gauge.historicallyInvariant());
         IAlgebraFlow<Rational> flow=DynamicalStandardModelFlow.flow();
         assertEquals("3/4",flow.performOneOperandOperation("su2-casimir-doublet").collect().get(0));
-        assertEquals("4/3",flow.performOneOperandOperation("su3-casimir-triplet").collect().get(0));
+        assertEquals("2/3",flow.performOneOperandOperation("su3-casimir-triplet").collect().get(0));
     }
 
     @Test public void orderThreeMapPreservesOctonionProducts(){

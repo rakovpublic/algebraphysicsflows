@@ -52,6 +52,31 @@
 - **Next task:** reconcile the remaining six-path records with these results
   and keep continuum limits marked `NOT_IMPLEMENTED` in every path.
 
+### ACTION_049 — DA/O gauge-action audit (computed colour Casimir, supplied weak su(2))
+
+- **Colour su(3) Casimir computed, not hard-coded.** `WittGaugeAction.su3Casimir`
+  now evaluates `RestrictedColorStabilizer.casimir()` (built from the eight
+  restricted octonion-stabilizer generators and their trace form). The derived
+  eigenvalue is **2/3** on the colour fundamental and **0** on the singlets; the
+  former hard-coded `4/3` was the Gell-Mann normalization (a rescaling of the
+  generators) and is withdrawn as a derived value.
+- **Weak su(2) is supplied, not derived.** `su2Casimir` is documented as a
+  supplied-module value (on a doublet `T3^2 = Tx^2 = Ty^2 = 1/4`, so the second
+  `Tx^2` term stands for `Ty^2`); `su2IsDerivedOnIdeal()` is `false`. Of the three
+  quaternion-adjoint su(2) generators, two (the I and K adjoints) have nonzero
+  `HistoricalIdealInvariance` residual, so the weak action does not preserve the
+  16D ideal and no derived weak gauge action exists on it.
+- **Derived vs supplied classification.** `WittGaugeAction.classification()`
+  marks `isospin`, `hypercharge`, `weakSwap`, `colorCycle`, `representationLabel`
+  as `SUPPLIED_INPUT`, and `su3Casimir`, `historicalResidual` as
+  `DERIVED_FROM_IDEAL_ACTION`.
+- **16D ideal.** The Witt vacuum `(1 + i_C l)/2` is idempotent; the 16 occupation
+  states are independent (rank 16); all eight colour generators preserve the span
+  (two copies of the 8D octonion module); the weak su(2) does not.
+- **Tests:** `DAOGaugeActionAuditTest` (6) added; `CCDRDerivationUpgradeTest`
+  corrected (`4/3` → `2/3` for the derived colour Casimir).
+- **No Standard Model gauge action is derived on the ideal.**
+
 ## Session 2026-12-04 (Grok 4.7) — compact/split su(2) and the withdrawn sl_2^8 certificate
 
 - **Branch:** `ccdr-derivation-audit`

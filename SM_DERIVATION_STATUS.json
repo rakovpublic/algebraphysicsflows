@@ -3,9 +3,9 @@
   "current_path": "NONE",
   "current_task_id": "TASK_039",
   "current_task_status": "IN_PROGRESS",
-  "last_completed_action_id": 48,
-  "last_source_change": "groupimp/src/test/java/mathematics/numbers/DAO_GaugeEmergenceTest.java",
-  "last_successful_test": "mvn -f groupimp/pom.xml clean test -> 1132 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS (2026-12-05T12:05:34+02:00)",
+  "last_completed_action_id": 49,
+  "last_source_change": "groupimp/src/main/java/mathematics/numbers/WittGaugeAction.java",
+  "last_successful_test": "mvn -f groupimp/pom.xml clean test -> 1138 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS (2026-12-05)",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED",
   "next_task_id": "TASK_040",
@@ -14,7 +14,7 @@
     "starting_commit": "71bdf5f0cf23de2510a3c59b82db5a8fa6b39062",
     "commits": ["4b25a58", "01f6ed5"],
     "baseline_tests": 0,
-    "final_tests": 1132,
+    "final_tests": 1138,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
@@ -37,6 +37,14 @@
         "proof_grade": "P3",
         "result": "The eight octonion su(3) stabilizer generators restrict exactly to the 16D occupation ideal (two copies of the 8D octonion module). This derived span is distinct from the supplied RationalOctonionRepresentationLift (union rank 16); the supplied lift is supported only on indices 0..7 while the derived restriction leaves that block. The supplied t3/Y table remains supplied, not derived.",
         "tests": "DAO_GaugeEmergenceTest (8), CCDRDynamicalDerivationTest (4), CCDRGaugeResolutionTest, OctonionDerivationAlgebraTest"
+      },
+      {
+        "id": "ACTION_049",
+        "title": "DA/O gauge-action audit: computed colour Casimir, supplied weak su(2), derived-vs-supplied classification",
+        "classification": "PARTIAL_DERIVATION",
+        "proof_grade": "P3",
+        "result": "WittGaugeAction.su3Casimir now computes the colour Casimir from the eight restricted octonion-stabilizer generators and their trace form (RestrictedColorStabilizer.casimir), giving the derived value 2/3 on the colour fundamental and 0 on the singlets; the previous hard-coded 4/3 was the Gell-Mann normalization (a rescaling), not a derivation, and is withdrawn. su2Casimir is documented as a supplied-module value (on a doublet T3^2=Tx^2=Ty^2=1/4, so the second Tx^2 term stands for Ty^2); su2IsDerivedOnIdeal() is false because the quaternion-adjoint su(2) does not fully preserve the ideal (2 of its 3 generators have nonzero HistoricalIdealInvariance residual). A classification() map separates SUPPLIED_INPUT (isospin, hypercharge, weakSwap, colorCycle, labels) from DERIVED_FROM_IDEAL_ACTION (su3Casimir, historicalResidual). The 16D Witt ideal is idempotent-generated, rank 16, independent; all 8 colour generators preserve it (two copies of the octonion module) while the weak su(2) does not. No Standard Model gauge action is derived on the ideal.",
+        "tests": "DAOGaugeActionAuditTest (6), CCDRDerivationUpgradeTest (7, corrected 4/3->2/3), CCDRHistoricalInvarianceTest (3), DAO_GaugeEmergenceTest (8)"
       }
     ],
     "classifications": {
@@ -44,6 +52,8 @@
       "two_tier_abstract_su3": "FALSIFIED",
       "two_tier_full_gauge_emergence": "FALSIFIED (scoped to g = Der(A))",
       "dao_derived_colour_action": "PARTIAL_DERIVATION",
+      "dao_colour_casimir": "DERIVED_FROM_IDEAL_ACTION (2/3 trace-form normalization)",
+      "dao_weak_su2_action": "SUPPLIED_INPUT (not derived on the ideal)",
       "dao_16x16_gauge_lift": "SUPPLIED_CONSISTENCY_MODULE",
       "withdrawn_sl2_complexification": "WITHDRAWN",
       "continuum_limits": "NOT_IMPLEMENTED"
@@ -51,6 +61,7 @@
     "remaining_blockers": [
       "No continuum limit or sum over triangulations in any path.",
       "The supplied DA/O t3/Y quantum-number table is not derived from the octonion algebra.",
+      "The DA/O weak su(2) does not fully preserve the 16D occupation ideal (2 of 3 quaternion-adjoint generators have nonzero residual), so no derived weak gauge action exists on the ideal.",
       "The supplied 16x16 DA/O block lift has no embedding into Der(A).",
       "CFS/CST/CDT Two-Tier bridges remain four-valued non-faithful finite toys.",
       "The full multiplicative Tier1->Tier2 embedding is FALSIFIED; only the additive non-multiplicative fold exists.",
