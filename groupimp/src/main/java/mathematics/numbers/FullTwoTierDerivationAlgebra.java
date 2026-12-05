@@ -966,10 +966,10 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
     }
 
     private static List<RationalVector> octonionPreservingConstraints() {
-        // The octonion factor O sits in B with rational indices 0,2,...,14.
+        // The octonion factor O sits in B with rational indices 0,1,2,3,4,5,6,7.
         List<RationalVector> constraints = new ArrayList<RationalVector>();
         boolean[] octonion = new boolean[A_DIMENSION];
-        for (int o = 0; o < 8; o++) octonion[2 * o] = true;
+        for (int o = 0; o < 8; o++) octonion[o] = true;
         for (int generator = 3; generator <= 9; generator++) {
             int basis = GENERATOR_BASIS[generator];
             for (int target = 0; target < A_DIMENSION; target++) {
@@ -984,7 +984,7 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
         for (int generator = 3; generator <= 9; generator++) {
             int basis = GENERATOR_BASIS[generator];
             for (int target = 0; target < A_DIMENSION; target++) {
-                constraints.add(matrixEntryConstraint(target, basis));
+                if (target >= 8) constraints.add(matrixEntryConstraint(target, basis));
             }
         }
         return constraints;
@@ -992,6 +992,20 @@ public final class FullTwoTierDerivationAlgebra implements Serializable {
 
     private static List<RationalVector> octonionPreservingAndFixingColourConstraints() {
         List<RationalVector> constraints = new ArrayList<RationalVector>(octonionPreservingConstraints());
+        // Enforce su(3) invariance on the 6-plane (orthogonal complement of e4).
+        // The 6-plane is spanned by indices {1, 2, 3, 5, 6, 7}.
+        int[] sixPlane = {1, 2, 3, 5, 6, 7};
+        for (int i : sixPlane) {
+            for (int target = 0; target < A_DIMENSION; target++) {
+                boolean isSixPlane = false;
+                for (int p : sixPlane) if (target == p) isSixPlane = true;
+                // Ensure the derivation maps the 6-plane to itself.
+                // We exclude index 8 as it is the fixed e4 unit.
+                if (!isSixPlane && target != 8) {
+                    constraints.add(matrixEntryConstraint(target, i));
+                }
+            }
+        }
         // Fix the distinguished unit imaginary octonion l = e4, rational index 8.
         for (int target = 0; target < A_DIMENSION; target++) {
             constraints.add(matrixEntryConstraint(target, 8));
