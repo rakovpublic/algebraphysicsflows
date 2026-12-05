@@ -3,9 +3,9 @@
   "current_path": "NONE",
   "current_task_id": "TASK_039",
   "current_task_status": "IN_PROGRESS",
-  "last_completed_action_id": 49,
-  "last_source_change": "groupimp/src/main/java/mathematics/numbers/WittGaugeAction.java",
-  "last_successful_test": "mvn -f groupimp/pom.xml clean test -> 1138 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS (2026-12-05)",
+  "last_completed_action_id": 50,
+  "last_source_change": "groupimp/src/main/java/mathematics/numbers/DAOColorU1Centralizer.java",
+  "last_successful_test": "mvn -f groupimp/pom.xml clean test -> 1143 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS (2026-12-05)",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED",
   "next_task_id": "TASK_040",
@@ -14,7 +14,7 @@
     "starting_commit": "71bdf5f0cf23de2510a3c59b82db5a8fa6b39062",
     "commits": ["4b25a58", "01f6ed5"],
     "baseline_tests": 0,
-    "final_tests": 1138,
+    "final_tests": 1143,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
@@ -45,6 +45,14 @@
         "proof_grade": "P3",
         "result": "WittGaugeAction.su3Casimir now computes the colour Casimir from the eight restricted octonion-stabilizer generators and their trace form (RestrictedColorStabilizer.casimir), giving the derived value 2/3 on the colour fundamental and 0 on the singlets; the previous hard-coded 4/3 was the Gell-Mann normalization (a rescaling), not a derivation, and is withdrawn. su2Casimir is documented as a supplied-module value (on a doublet T3^2=Tx^2=Ty^2=1/4, so the second Tx^2 term stands for Ty^2); su2IsDerivedOnIdeal() is false because the quaternion-adjoint su(2) does not fully preserve the ideal (2 of its 3 generators have nonzero HistoricalIdealInvariance residual). A classification() map separates SUPPLIED_INPUT (isospin, hypercharge, weakSwap, colorCycle, labels) from DERIVED_FROM_IDEAL_ACTION (su3Casimir, historicalResidual). The 16D Witt ideal is idempotent-generated, rank 16, independent; all 8 colour generators preserve it (two copies of the octonion module) while the weak su(2) does not. No Standard Model gauge action is derived on the ideal.",
         "tests": "DAOGaugeActionAuditTest (6), CCDRDerivationUpgradeTest (7, corrected 4/3->2/3), CCDRHistoricalInvarianceTest (3), DAO_GaugeEmergenceTest (8)"
+      },
+      {
+        "id": "ACTION_050",
+        "title": "Derived central u(1) and su(3) (+) u(1) on the 16D Dixon ideal; supplied-Y commutation audit",
+        "classification": "PARTIAL_DERIVATION",
+        "proof_grade": "P3",
+        "result": "DAOColorU1Centralizer proves the central complex phase i_C preserves the 16D occupation ideal EXACTLY (augmented rank 16, no residual); its coordinate restriction J is 16x16 with J^2=-I, rank 16, trace 0, invertible, and metric-skew (J^T G + G J = 0). J commutes exactly with all eight derived colour generators ([J,T_a]=0, all commutator ranks 0). {J,T_a} has combined rank 9, the colour algebra has zero centre, and the nine-dimensional algebra has one-dimensional centre: a derived su(3) (+) u(1) EXISTS on the ideal (VERIFIED_EXACT). The supplied diagonal hypercharge Y does NOT commute with colour: [Y,T_a] ranks = [12,4,8,12,4,8,8,0], so 7 of 8 fail; Y is not proportional to J. Hence the supplied Y is not a valid joint representation with the derived colour and is not the derived u(1). The real commutant of colour is 24-dimensional (complex centralizer 16), so the central u(1) is not unique; J is a distinguished complex-phase symmetry, not the physical hypercharge. No physical hypercharge is derived.",
+        "tests": "DAOColorU1CentralizerTest (5), full suite 1143 green"
       }
     ],
     "classifications": {
@@ -55,6 +63,10 @@
       "dao_colour_casimir": "DERIVED_FROM_IDEAL_ACTION (2/3 trace-form normalization)",
       "dao_weak_su2_action": "SUPPLIED_INPUT (not derived on the ideal)",
       "dao_16x16_gauge_lift": "SUPPLIED_CONSISTENCY_MODULE",
+      "dao_derived_central_u1": "VERIFIED_EXACT (complex structure J, J^2=-I, commutes with colour)",
+      "dao_su3_plus_u1": "VERIFIED_EXACT (derived su(3) (+) u(1) on the 16D ideal, 9-dim, centre 1)",
+      "dao_supplied_hypercharge_commutation": "FALSIFIED (7 of 8 [Y,T_a] nonzero; Y not proportional to J)",
+      "dao_physical_hypercharge": "NOT_DERIVED (supplied Y incompatible with derived colour; J is not physical hypercharge)",
       "withdrawn_sl2_complexification": "WITHDRAWN",
       "continuum_limits": "NOT_IMPLEMENTED"
     },

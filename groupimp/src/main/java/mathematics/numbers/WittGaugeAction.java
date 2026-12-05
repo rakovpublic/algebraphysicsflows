@@ -97,8 +97,12 @@ public final class WittGaugeAction implements Serializable {
     /**
      * Colour su(3) Casimir eigenvalue on the given state, computed from the eight
      * restricted octonion-stabilizer generators and their trace form in
-     * {@link RestrictedColorStabilizer}, not hard-coded.  It is 4/3 on the colour
-     * triplets (the su(3) fundamental) and 0 on the colour singlets.
+     * {@link RestrictedColorStabilizer}, not hard-coded.  Normalization: the value
+     * is 4/3 on the 8-dimensional octonion module (the su(3) fundamental), 2/3 on
+     * the 16-dimensional restricted occupation module (two copies of the octonion
+     * module, in the trace-form normalization used here), and 0 on the colour
+     * singlets.  The familiar 4/3 on the 16D module would be the Gell-Mann
+     * rescaling of the generators, not the derived trace-form value.
      */
     public Rational su3Casimir(int state){
         RationalMatrix casimir=RestrictedColorStabilizer.model().casimir();
