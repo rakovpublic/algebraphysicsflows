@@ -19,7 +19,7 @@
     "proof_grade": "P3",
     "results": {
       "derived_colour_action": "The eight octonion su(3) stabilizer generators restrict exactly to the 16D occupation ideal through WittGaugeAction. The resulting module is two copies of the 8D octonion module; it is compact with Casimir 4/3 on the 8D module and 2/3 on the 16D module.",
-      "supplied_gauge_lift": "RationalOctonionRepresentationLift is a hand-built block-diagonal su(3) + su(2) + u(1) consistency module. It is not derived from the octonion algebra and is not the Der(A) restriction image (image dimension 6 < 8). The derived colour span and the supplied block-lift span are distinct (union rank 16).",
+      "supplied_gauge_lift": "RationalOctonionRepresentationLift is a hand-built block-diagonal su(3) + su(2) + u(1) consistency module. It is not derived from the octonion algebra and is not the restriction image of the Two-Tier algebra Der(A) on the octonion factor (that image has dimension 6 < 8). The derived colour span and the supplied block-lift span are distinct (union rank 16).",
       "ideal_states": "The 16 occupation states are derived from the Witt idempotent and occupation monomials, and are linearly independent in the minimal left ideal.",
       "supplied_quantum_numbers": "The t3 and hypercharge table is supplied and realised by self-adjoint extension operators; it is not derived from the gauge generators."
     },
