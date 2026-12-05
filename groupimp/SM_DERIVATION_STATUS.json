@@ -1,32 +1,49 @@
 {
+  "last_updated": "2026-12-05",
+  "last_verified_code_head": "01f6ed5",
+  "last_successful_test": "mvn -f groupimp/pom.xml clean test -> 1132 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS (2026-12-05T12:05:34+02:00)",
   "two_tier_classification": {
-    "status": "MATHEMATICALLY_VERIFIED",
+    "status": "PROVED_EXACT",
     "proof_grade": "P3",
     "results": {
-      "centroid_polynomial": "Verified as minimal polynomial of the centroid operator.",
-      "6_plus_6_plus_12_decomposition": "Verified via ideal decomposition routines.",
-      "su3_obstruction": "Confirmed: 12D ideal is a form of sl(2) over a degree-4 field; complexification is sl(2)^4, which admits no su(3) homomorphism."
+      "centroid_audit": "Exact checks of centroid commutativity, closure, identity, generator degree equal to centroid dimension, and complete Kronecker irreducibility over Q. A non-trivial idempotent vetoes any field claim.",
+      "ideal_decomposition": "s = I1 (+) I2 (+) I3 (+) I4, with dim I_j = 6. The four summands are independent, pairwise commuting ideals spanning s. Each is semisimple, has trivial centre, Killing rank 6, and is simple.",
+      "quadratic_centroid_field": "Each 6D ideal has a 2-dimensional centroid. The audit certifies a generator with irreducible minimal polynomial t^2-6t+10, of degree equal to the centroid dimension, so the centroid is a quadratic field and the ideal is a form of sl(2).",
+      "withdrawn_degree_four_field": "False. A union of two 6D summands (the old 12D block) has centroid Q(i) x Q(i), dimension 4 with non-trivial idempotents. A generic element has minimal polynomial (t^2-6t+10)(t^2-14t+74), which is reducible. The old degree-four-field claim is withdrawn.",
+      "su3_obstruction": "FALSIFIED exactly. su(3) is simple of dimension 8, while every ideal summand has dimension 6, so every component of a homomorphism su(3) -> s is zero. The same holds in g = Z (+) s. This is separate from the falsified inherited colour stabilizer."
     },
     "blockers": []
   },
   "dao_occupation_space": {
-    "status": "FINITE_TOY_ONLY",
-    "proof_grade": "P1",
+    "status": "PARTIAL_DERIVATION",
+    "proof_grade": "P3",
     "results": {
-      "derivation_status": "Derived as a minimal left ideal of the Dixon algebra using the Witt vacuum.",
-      "invariance": "Verified that charge operators are self-adjoint extensions on the 16D basis. Gauge actions are block-diagonal consistency lifts."
+      "derived_colour_action": "The eight octonion su(3) stabilizer generators restrict exactly to the 16D occupation ideal through WittGaugeAction. The resulting module is two copies of the 8D octonion module; it is compact with Casimir 4/3 on the 8D module and 2/3 on the 16D module.",
+      "supplied_gauge_lift": "RationalOctonionRepresentationLift is a hand-built block-diagonal su(3) + su(2) + u(1) consistency module. It is not derived from the octonion algebra and is not the Der(A) restriction image (image dimension 6 < 8). The derived colour span and the supplied block-lift span are distinct (union rank 16).",
+      "ideal_states": "The 16 occupation states are derived from the Witt idempotent and occupation monomials, and are linearly independent in the minimal left ideal.",
+      "supplied_quantum_numbers": "The t3 and hypercharge table is supplied and realised by self-adjoint extension operators; it is not derived from the gauge generators."
     },
     "blockers": [
-      "Lack of non-block-diagonal derivation of the 16D module from the octonion algebra."
+      "No derivation of the supplied t3/Y quantum-number table from the octonion algebra.",
+      "No embedding of the supplied 16D block lift into Der(A)."
     ]
   },
   "production_bridges": {
     "status": "MATHEMATICALLY_VERIFIED",
     "proof_grade": "P2",
     "results": {
-      "two_tier_bridge": "Verified mapping of complex scalar slice to HMN target.",
+      "two_tier_bridge": "Verified mapping of the complex scalar slice to the HMN target.",
       "symmetry_chain_bridge": "Verified mapping of permutations/phases to Dixon coordinates."
     },
     "blockers": []
-  }
+  },
+  "six_paths": {
+    "cdt_dixon": "PARTIALLY_IMPLEMENTED",
+    "cdt_two_tier": "FINITE_TOY_ONLY; full embedding FALSIFIED; abstract su(3) FALSIFIED in the shared derivation algebra",
+    "cst_dixon": "FINITE_TOY_ONLY",
+    "cst_two_tier": "FINITE_TOY_ONLY; full embedding FALSIFIED; abstract su(3) FALSIFIED in the shared derivation algebra",
+    "cfs_dixon": "FINITE_TOY_ONLY",
+    "cfs_two_tier": "FINITE_TOY_ONLY; full embedding FALSIFIED; abstract su(3) FALSIFIED in the shared derivation algebra"
+  },
+  "continuum_limits": "NOT_IMPLEMENTED in all six paths"
 }

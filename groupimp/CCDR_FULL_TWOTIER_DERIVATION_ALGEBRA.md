@@ -5,11 +5,15 @@ algebra of the 128-dimensional Two-Tier Hybrid Algebra has dimension **26** over
 \(\mathbb Q\), not the factor-wise 10. It contains **16 mixed derivations**. Its
 Lie structure is computed exactly. The inherited octonion \(su(3)\) stabilizer
 extends only three-dimensionally. The derived algebra is semisimple of dimension
-24, but it is a direct sum of ideals of dimensions **6, 6 and 12**, not eight
-rational copies of \(\mathfrak{sl}_2\). Abstract \(\mathfrak{su}(3)\) is
-`NOT_CLASSIFIED`. A compact \(\mathfrak{su}(2)\) and a split
-\(\mathfrak{sl}(2,\mathbb R)\) both embed and are distinguished by Killing
-inertia. The full gauge algebra is `NOT_ESTABLISHED`.
+24, but it is a direct sum of four 6-dimensional ideals, not eight
+rational copies of \(\mathfrak{sl}_2\). Each 6-dimensional ideal is a form of
+\(\mathfrak{sl}_2\) over the quadratic field
+\(\mathbb Q[t]/(t^2-6t+10)\). No non-zero \(\mathfrak{su}(3)\) embeds in the
+derived algebra: abstract \(\mathfrak{su}(3)\) is `FALSIFIED`. A compact
+\(\mathfrak{su}(2)\) and a split \(\mathfrak{sl}(2,\mathbb R)\) both embed and
+are distinguished by Killing inertia. Consequently the full Standard Model
+gauge algebra is absent from this derivation algebra (`FALSIFIED` for this
+construction); no statement is made about unrelated constructions.
 
 This report does not reopen the falsified full associative embedding and does not
 import Standard Model structure. The algebra is the same finite carrier already
@@ -341,10 +345,10 @@ t^6-34t^5+546t^4-4768t^3+24128t^2-60288t+74880
 =(t^2-4t+8)(t^2-12t+72)(t^2-18t+130),
 \]
 
-with each quadratic irreducible over \(\mathbb Q\). The kernels are ideals of
-dimensions \(6\), \(6\) and \(12\). A square-free factor of degree 8 in a
-degree-24 characteristic polynomial does not mean eight rational eigenspaces of
-dimension 3, and it does not prove
+with each quadratic irreducible over \(\mathbb Q\). The kernels of these factors
+are ideals of dimensions \(6\), \(6\) and \(12\). A square-free factor of degree
+8 in a degree-24 characteristic polynomial does not mean eight rational
+eigenspaces of dimension 3, and it does not prove
 
 \[
 s\otimes\overline{\mathbb Q}\cong\mathfrak{sl}_2(\mathbb C)^8.
@@ -352,14 +356,56 @@ s\otimes\overline{\mathbb Q}\cong\mathfrak{sl}_2(\mathbb C)^8.
 
 That isomorphism is withdrawn. The rank of \(s\) is still 8.
 
+**The 12-dimensional block splits exactly.** The 12-dimensional kernel has a
+four-dimensional centroid, and that centroid is not a field. Exact rational
+centroid idempotents \(e\) and \(1-e\) exist; their images are ideals of
+dimension 6, and the block is their direct sum. Repeating the exact
+centroid-idempotent split and the ideal checks gives
+
+\[
+s=I_1\oplus I_2\oplus I_3\oplus I_4,\qquad \dim_{\mathbb Q} I_j=6 .
+\]
+
+The four summands are independent, pairwise commuting ideals that span \(s\).
+Each \(I_j\) is semisimple, has trivial centre, and has Killing form of rank 6.
+Its centroid is two-dimensional. For each \(I_j\) the audit exhibits a centroid
+element whose minimal polynomial is the irreducible quadratic
+\(t^2-6t+10\), of degree equal to the centroid dimension; hence the centroid is
+the field \(\mathbb Q(i)\cong\mathbb Q[t]/(t^2-6t+10)\), and \(I_j\) is simple.
+The field is three-dimensional over its centroid, so \(I_j\) is a form of
+\(\mathfrak{sl}_2\). Its complexification is
+\(\mathfrak{sl}_2(\mathbb C)\oplus\mathfrak{sl}_2(\mathbb C)\): the quadratic
+centroid complexifies to \(\mathbb C\times\mathbb C\).
+
+A union of two of these 6-dimensional summands is the 12-dimensional block
+considered above. Its centroid is
+\(\mathbb Q(i)\times\mathbb Q(i)\), not a field. It contains the non-trivial
+idempotents \(e\) and \(1-e\). A generic centroid element has minimal polynomial
+
+\[
+t^4-20t^3+168t^2-584t+740=(t^2-6t+10)(t^2-14t+74),
+\]
+
+which is reducible. The claim that this 12-dimensional ideal is a form of
+\(\mathfrak{sl}_2\) over a degree-four field is therefore false and is
+withdrawn. The 12-dimensional block is not simple over \(\mathbb Q\).
+
 **Non-compactness.** The Killing form of \(s\) is indefinite (nullity 0), so
 \(s\) is a non-compact real form. It is not the compact algebra
 \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\).
 
-**The \(\mathfrak{su}(3)\) question.** The 12-dimensional ideal has dimension
-greater than 8, so the ideal decomposition does not forbid an abstract
-\(\mathfrak{su}(3)\). The status is `NOT_CLASSIFIED`, not `FALSIFIED`. The
-inherited octonion stabilizer remains a separate, already falsified extension.
+**The \(\mathfrak{su}(3)\) question.** Let
+\(\varphi\colon\mathfrak{su}(3)\to s\) be a Lie algebra homomorphism.
+\(\mathfrak{su}(3)\) is simple of dimension 8. Since
+\(s=I_1\oplus\cdots\oplus I_4\) and each \(I_j\) has dimension \(6<8\), the
+component \(\varphi_j\colon\mathfrak{su}(3)\to I_j\) is either zero or
+injective; injectivity is impossible by dimension. Hence every component is
+zero and \(\varphi=0\). No non-zero abstract \(\mathfrak{su}(3)\) embeds in
+\(s\). The same holds in \(g=Z\oplus s\): a homomorphism into the abelian centre
+is zero on \([\mathfrak{su}(3),\mathfrak{su}(3)]=\mathfrak{su}(3)\). The status
+`FALSIFIED` is therefore an exact structural obstruction, not a failed search.
+The inherited octonion stabilizer remains a separate, already falsified
+extension.
 
 **\(\mathfrak{su}(2)\) and \(\mathfrak u(1)\).** A compact \(\mathfrak{su}(2)\)
 is exhibited by three generators whose Killing form has inertia \((0,3,0)\).
@@ -367,7 +413,10 @@ A split \(\mathfrak{sl}(2,\mathbb R)\) is exhibited separately, with inertia
 \((2,1,0)\). The implementation no longer accepts the split inertia as a
 compact real form. The two-dimensional centre supplies a central direction.
 Neither is identified with electroweak \(\mathfrak{su}(2)\) or physical
-hypercharge. The full commuting gauge algebra remains `NOT_ESTABLISHED`.
+hypercharge. Because no \(\mathfrak{su}(3)\) factor is present, the full
+commuting Standard Model gauge algebra does not arise in this derivation algebra
+(`FALSIFIED` for this construction); no statement is made about unrelated
+constructions.
 
 ---
 
@@ -385,10 +434,12 @@ hypercharge. The full commuting gauge algebra remains `NOT_ESTABLISHED`.
   extend to \(\operatorname{Der}(A)\);
 - \(g=Z\oplus s\) with \(s\) semisimple of dimension 24, indefinite Killing form
   of nullity 0, and rank 8;
-- \(s\) is the direct sum of ideals of dimensions 6, 6 and 12;
+- \(s\) is the direct sum of four ideals of dimension \(6\), each a form of
+  \(\mathfrak{sl}_2\) over a quadratic centroid field; the earlier reading of a
+  single degree-four field on a 12-dimensional ideal is false;
 - the reading \(s\otimes\overline{\mathbb Q}\cong\mathfrak{sl}_2(\mathbb C)^8\)
   is withdrawn;
-- abstract \(\mathfrak{su}(3)\) is `NOT_CLASSIFIED`;
+- abstract \(\mathfrak{su}(3)\) is `FALSIFIED` by the exact ideal decomposition;
 - a compact \(\mathfrak{su}(2)\) and a split \(\mathfrak{sl}(2,\mathbb R)\) both
   embed, and the centre supplies a central direction that is not hypercharge.
 
@@ -408,10 +459,13 @@ The correct classification is:
 \[
 \text{derivation algebra result}:\ \texttt{MATHEMATICALLY\_DERIVED\_FROM\_CCDR},
 \qquad
-\text{abstract } \mathfrak{su}(3):\ \texttt{NOT\_CLASSIFIED},
+\text{abstract } \mathfrak{su}(3):\ \texttt{FALSIFIED},
 \qquad
-\text{full gauge emergence}:\ \texttt{NOT\_ESTABLISHED}.
+\text{full gauge emergence from } g:\ \texttt{FALSIFIED}.
 \]
+
+The last entry is scoped to the algebra \(g=\operatorname{Der}(A)\). It is not a
+claim that no other CCDR carrier can ever produce a colour factor.
 
 ---
 
@@ -422,16 +476,18 @@ mvn -f groupimp/pom.xml -q test -Dtest=FullTwoTierDerivationAlgebraTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierGaugeEmbeddingAnalysisTest
 ```
 
-Expected: 15 tests and 6 tests respectively, 0 failures, 0 errors, 0 skipped.
+Expected: 15 tests and 9 tests respectively, 0 failures, 0 errors, 0 skipped.
 `FullTwoTierDerivationAlgebra` builds the exact rational nullspace and the Lie
 structure; its test checks the dimension, the factor-wise/mixed split,
 \(u\)-annihilation, the grading, the centre and derived algebra, Jacobi, the
 Leibniz rule for every basis matrix, the octonion restriction, the
 colour-extension failure, the structured statuses, and the structure-constant
 antisymmetry.  `TwoTierGaugeEmbeddingAnalysis` classifies the abstract
-subalgebra question; its test verifies the reductive splitting, the eight
-3-dimensional simple factors, the non-compact Killing form, the explicit compact
-\(\mathfrak{su}(2)\), and the \(\mathfrak{su}(3)\) obstruction.
+subalgebra question; its test verifies the reductive splitting, the four
+6-dimensional rational ideals, the non-compact Killing form, the explicit
+compact \(\mathfrak{su}(2)\), the exact centroid field certificate for each
+ideal, the non-field centroid of the 12-dimensional union, and the
+\(\mathfrak{su}(3)\) obstruction.
 
 The implementations are
 `groupimp/src/main/java/mathematics/numbers/FullTwoTierDerivationAlgebra.java`

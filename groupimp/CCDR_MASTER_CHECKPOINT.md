@@ -1,15 +1,67 @@
 # CCDR_MASTER_CHECKPOINT.md
 
+## Session 2026-12-05 — build repair and exact Two-Tier ideal decomposition
+
+- **Branch:** `ccdr-derivation-audit`
+- **Starting HEAD:** `71bdf5f0cf23de2510a3c59b82db5a8fa6b39062`. The reported
+  working tree was clean; `stash@{0}` still holds an older unrelated entry.
+- **Baseline failure.** `mvn -f groupimp/pom.xml clean test` at that HEAD failed
+  with 16 compile errors. Four JUnit test classes had been committed under
+  `src/main/java` while JUnit is `scope=test`. They were deleted: their content
+  was not evidence (`DAOInvarianceTest` used zero matrices,
+  `DixonRepresentationVerificationTest` used arbitrary dummy matrices,
+  `TwoTierControlTest` called nonexistent APIs, and
+  `TwoTierDerivedIdealStructureTest` was an empty placeholder).
+- **Derivation-algebra regression repaired.** HEAD had changed the octonion
+  index map from the even `A = C⊗B` indices `2*o` to `0..7` and rewrote the
+  kernel/colour constraints inconsistently, producing two Der(A) test failures.
+  The parent-verified constraints were restored. `FullTwoTierDerivationAlgebraTest`
+  is 15/15.
+- **Complete irreducibility.** The bounded centroid heuristic was replaced by
+  `PolynomialIrreducibility`, a complete exact Kronecker enumeration over `Q`,
+  with `UNRESOLVED` guards where the enumeration is not completed. A transposed
+  Vandermonde index was found and fixed; it had misclassified the reducible
+  quartic `x^4-20x^3+168x^2-584x+740` as irreducible. Exact controls are in
+  `PolynomialIrreducibilityTest`.
+- **Centroid certificate.** The audit now checks centroid identity, closure,
+  commutativity, generator degree equal to centroid dimension, complete
+  irreducibility, and reports a nontrivial idempotent as an exact non-field
+  certificate.
+- **Exact decomposition.** `s = I1 ⊕ I2 ⊕ I3 ⊕ I4`, with every `dim I_j = 6`.
+  Each `I_j` is simple and a form of `sl(2)` over a quadratic centroid field;
+  the audit certifies an element with minimal polynomial `t^2-6t+10`. The union
+  of two summands (the old 12-dimensional block) has centroid `Q(i) x Q(i)`,
+  not a field. Its generic minimal polynomial is
+  `(t^2-6t+10)(t^2-14t+74)`; the earlier degree-four-field claim is withdrawn.
+- **Abstract `su(3)`.** `FALSIFIED`. `su(3)` is simple of dimension 8, while
+  every ideal summand has dimension 6, so every component of a homomorphism
+  `su(3) -> s` is zero. The same holds in `g = Z ⊕ s`. This is an exact
+  structural obstruction, not a failed search, and it is distinct from the
+  separately falsified inherited colour stabilizer.
+- **DA/O audit.** The derived colour action
+  (`RestrictedColorStabilizer` through `WittGaugeAction`, two copies of the
+  8-dimensional octonion module) spans a different 8-dimensional subspace from
+  the supplied `RationalOctonionRepresentationLift` (union rank 16). The
+  supplied block lift is not a derivation restriction. A tautological
+  ideal-membership assertion was replaced by the real Witt-vacuum check.
+- **Tests:** `mvn -f groupimp/pom.xml clean test` → **1132 tests, 0 failures,
+  0 errors, 0 skipped, BUILD SUCCESS** (2026-12-05T12:05:34+02:00).
+- **Commits:** `4b25a58` (Two-Tier decomposition and classifier), `01f6ed5`
+  (DA/O separation). Documentation reconciliation is the final step of this
+  session.
+- **Next task:** reconcile the remaining six-path records with these results
+  and keep continuum limits marked `NOT_IMPLEMENTED` in every path.
+
 ## Session 2026-12-04 (Grok 4.7) — compact/split su(2) and the withdrawn sl_2^8 certificate
 
 - **Branch:** `ccdr-derivation-audit`
 - **Starting HEAD:** `94745742fc5b452d8f02f45d12c1cfacba3c87c0`
 - **Correction:** `findSu2` no longer returns a Killing inertia of `(2,1,0)` as a compact `su(2)`. Compact and split real forms are separate statuses. Inertia uses hyperbolic 2×2 pivots; the old one-by-one off-diagonal pivot divides by zero on the standard `sl(2,R)` Killing matrix.
-- **Withdrawn:** `s ⊗ Qbar ≅ sl_2(C)^8`. A square-free factor of degree 8 is not eight rational eigenvalues. The centroid operator has no rational eigenvalue. Its cyclic polynomial factors as `(t^2-4t+8)(t^2-12t+72)(t^2-18t+130)`, and the kernels are ideals of dimensions **6, 6 and 12**.
-- **Abstract su(3):** `NOT_CLASSIFIED`. The 12-dimensional ideal is large enough to contain it. The inherited octonion stabilizer remains a separate `FALSIFIED` extension.
+- **Withdrawn:** `s ⊗ Qbar ≅ sl_2(C)^8`. A square-free factor of degree 8 is not eight rational eigenvalues. The centroid operator has no rational eigenvalue. Its cyclic polynomial factors as `(t^2-4t+8)(t^2-12t+72)(t^2-18t+130)`, and the kernels are ideals of dimensions **6, 6 and 12**. *Superseded 2026-12-05:* the 12-dimensional kernel splits by exact centroid idempotents into two 6-dimensional ideals, so `s` has four 6-dimensional summands.
+- **Abstract su(3):** `NOT_CLASSIFIED`. The 12-dimensional ideal is large enough to contain it. *Superseded 2026-12-05:* the 12-dimensional ideal splits, so abstract `su(3)` is `FALSIFIED`. The inherited octonion stabilizer remains a separate `FALSIFIED` extension.
 - **Exhibited:** compact `su(2)` with inertia `(0,3,0)`, and split `sl(2,R)` with inertia `(2,1,0)`. The centre is not physical hypercharge.
 - **Tests:** `mvn -f groupimp/pom.xml test -Dtest=TwoTierGaugeEmbeddingAnalysisTest,ThreeDimensionalLieAlgebraTest` → 15 tests, 0 failures. The full module suite was not re-run.
-- **Next task:** split the 12-dimensional ideal. Restrict the invariant forms to that kernel and decide whether it is one simple real algebra or a sum of two 6-dimensional ideals. Only a decomposition into ideals of dimension less than 8 would make abstract `su(3)` `FALSIFIED`. Do not revive the square-free characteristic-polynomial count.
+- **Next task:** split the 12-dimensional ideal. Restrict the invariant forms to that kernel and decide whether it is one simple real algebra or a sum of two 6-dimensional ideals. Only a decomposition into ideals of dimension less than 8 would make abstract `su(3)` `FALSIFIED`. Do not revive the square-free characteristic-polynomial count. *Completed 2026-12-05:* the block splits into two 6-dimensional ideals, and abstract `su(3)` is `FALSIFIED`.
 
 ## Session 2026-12-04 (ACTION_041–ACTION_046) — Tier-1 map correction, CFS/CDT toys, full derivation audit
 
@@ -131,7 +183,7 @@ Added:
 | DA/O 16x16 gauge lift | `SUPPLIED_CONSISTENCY_MODULE` | `RationalOctonionRepresentationLift`, `DAO_GaugeEmergenceTest` |
 | Full Der(Two-Tier) = 26 | `MATHEMATICALLY_DERIVED_FROM_CCDR` finite, P3 | `FullTwoTierDerivationAlgebraTest` |
 | Inherited colour su(3) extension | `FALSIFIED` | `FullTwoTierDerivationAlgebraTest` |
-| Classification of all abstract su(3) subalgebras | `NOT_IMPLEMENTED` | — |
+| Classification of all abstract su(3) subalgebras | `FALSIFIED` (2026-12-05); was `NOT_IMPLEMENTED` | `TwoTierGaugeEmbeddingAnalysisTest` |
 | Continuum limits (all paths) | `NOT_IMPLEMENTED` | — |
 
 ### Current six-path status

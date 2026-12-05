@@ -1,6 +1,6 @@
 # CCDR Standard Model — Six-Path Status
 
-Status: **all six paths audited. None is complete. CDT-Dixon is `PARTIALLY_IMPLEMENTED`; CST-Dixon and CFS-Dixon are `FINITE_TOY_ONLY`. All three Two-Tier paths now have explicit finite toy bridges (`FINITE_TOY_ONLY`), while the full Tier-1-to-Tier-2 multiplicative embedding remains `FALSIFIED`. The shared Two-Tier derivation algebra does not carry a proved abstract `su(3)` obstruction: its derived algebra splits into ideals of dimensions 6, 6 and 12, and the earlier `sl_2^8` certificate is withdrawn. No equivalence between any two paths is established.**
+Status: **all six paths audited. None is complete. CDT-Dixon is `PARTIALLY_IMPLEMENTED`; CST-Dixon and CFS-Dixon are `FINITE_TOY_ONLY`. All three Two-Tier paths now have explicit finite toy bridges (`FINITE_TOY_ONLY`), while the full Tier-1-to-Tier-2 multiplicative embedding remains `FALSIFIED`. The shared Two-Tier derivation algebra carries an exact abstract `su(3)` obstruction: its derived algebra splits into four 6-dimensional ideals, so no non-zero `su(3)` embeds. The earlier `sl_2^8` certificate and the degree-four-field reading of the 12-dimensional block are withdrawn. No equivalence between any two paths is established.**
 
 The six paths are independent. A result obtained in one path is not attributed to another. The shared algebra is a common carrier, not a common derivation.
 
@@ -212,14 +212,14 @@ The shared algebra cannot be used to claim a CST or CFS derivation. Any such cla
 | Trace-form / Killing-form ranks | \(26 / 24\) | `FullTwoTierDerivationAlgebra` |
 | Octonion restriction image / kernel | \(6 / 6\) | `FullTwoTierDerivationAlgebra` |
 | Inherited colour extension | 3 | `FullTwoTierDerivationAlgebra` |
-| Derived algebra \(s\): exhibited ideals | dimensions \(6,6,12\) | `TwoTierGaugeEmbeddingAnalysis` |
+| Derived algebra \(s\): exhibited ideals | four ideals of dimension \(6\) | `TwoTierGaugeEmbeddingAnalysis` |
 | Derived algebra \(s\): Killing inertia | non-compact, nullity \(0\) | `TwoTierGaugeEmbeddingAnalysis` |
 | Derived algebra \(s\): rank | 8 | `TwoTierGaugeEmbeddingAnalysis` |
 | Eight rational 3-dimensional factors | `FALSIFIED` as a certificate | square-free degree is not an eigenbasis |
-| Abstract \(\mathfrak{su}(3)\) embedding | `NOT_CLASSIFIED` | a 12-dimensional ideal remains |
+| Abstract \(\mathfrak{su}(3)\) embedding | `FALSIFIED` | every ideal summand has dimension \(6<8\) |
 | Compact \(\mathfrak{su}(2)\) embedding | `VERIFIED_EXACT` | inertia \((0,3,0)\), not \((2,1,0)\) |
 | Split \(\mathfrak{sl}(2,\mathbb R)\) | `VERIFIED_EXACT`, separate from compact | inertia \((2,1,0)\) |
-| Full commuting SM gauge algebra | `NOT_ESTABLISHED` | `TwoTierGaugeEmbeddingAnalysis` |
+| Full commuting SM gauge algebra | `FALSIFIED` for \(g=\operatorname{Der}(A)\) | no \(\mathfrak{su}(3)\) factor |
 
 The full derivation algebra is not the factor-wise 10-dimensional algebra: it
 includes 16 mixed directions. The colour \(su(3)\) stabilizer has dimension 8.
@@ -235,26 +235,34 @@ eigenvalue. Its minimal polynomial is divisible by the irreducible quadratics
 dimensions 6, 6 and 12. The claim
 \(s\otimes\overline{\mathbb Q}\cong\mathfrak{sl}_2(\mathbb C)^8\) is withdrawn:
 a square-free factor's degree is not a count of rational eigenspaces. The
-12-dimensional ideal means abstract \(\mathfrak{su}(3)\) is `NOT_CLASSIFIED`.
-A compact \(\mathfrak{su}(2)\) (inertia \((0,3,0)\)) and a split
-\(\mathfrak{sl}(2,\mathbb R)\) (inertia \((2,1,0)\)) are exhibited separately.
-A central direction exists and is not physical hypercharge. This concerns the
-shared Two-Tier algebra and is not transferred to the Dixon branches.
+12-dimensional kernel is not simple and does not have a degree-four-field
+centroid: exact centroid idempotents split it into two 6-dimensional ideals. Hence
+\[
+s=I_1\oplus I_2\oplus I_3\oplus I_4,\qquad \dim I_j=6.
+\]
+Each \(I_j\) is a form of \(\mathfrak{sl}_2\) over a quadratic centroid field.
+Because \(\mathfrak{su}(3)\) is simple of dimension 8 and every \(I_j\) has
+dimension 6, every component of a homomorphism \(\mathfrak{su}(3)\to s\) is zero;
+abstract \(\mathfrak{su}(3)\) is `FALSIFIED`. A compact \(\mathfrak{su}(2)\)
+(inertia \((0,3,0)\)) and a split \(\mathfrak{sl}(2,\mathbb R)\)
+(inertia \((2,1,0)\)) are exhibited separately. A central direction exists and is
+not physical hypercharge. This concerns the shared Two-Tier algebra and is not
+transferred to the Dixon branches.
 
 ---
 
 ## 10. Overall verdict
 
-No path is complete. The strongest exact results are finite algebraic and finite toy-model computations. The physical Standard Model content is not derived in any path. The full Two-Tier embedding is falsified, and the inherited colour stabilizer does not extend. The shared derived algebra splits into ideals of dimensions 6, 6 and 12. That is not eight rational copies of \(su(2)\), and it does not exclude abstract \(su(3)\). Compact \(su(2)\) and split \(sl(2,\mathbb R)\) are both present and are distinguished by Killing inertia.
+No path is complete. The strongest exact results are finite algebraic and finite toy-model computations. The physical Standard Model content is not derived in any path. The full Two-Tier embedding is falsified, and the inherited colour stabilizer does not extend. The shared derived algebra splits into four ideals of dimension 6, each a form of \(sl(2)\) over a quadratic field. That is not eight rational copies of \(su(2)\), and it excludes abstract \(su(3)\) exactly. Compact \(su(2)\) and split \(sl(2,\mathbb R)\) are both present and are distinguished by Killing inertia.
 
 The correct status is:
 
 - **CDT-Dixon:** `PARTIALLY_IMPLEMENTED`, no Standard Model derivation.
-- **CDT-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`, abstract `su(3)` `NOT_CLASSIFIED`.
+- **CDT-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`, abstract `su(3)` `FALSIFIED` in the shared derivation algebra.
 - **CST-Dixon:** `FINITE_TOY_ONLY`, no Standard Model derivation.
-- **CST-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`, abstract `su(3)` `NOT_CLASSIFIED`.
+- **CST-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`, abstract `su(3)` `FALSIFIED` in the shared derivation algebra.
 - **CFS-Dixon:** `FINITE_TOY_ONLY`, no Standard Model derivation.
-- **CFS-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`, abstract `su(3)` `NOT_CLASSIFIED`.
+- **CFS-TwoTier:** `FINITE_TOY_ONLY`, full embedding `FALSIFIED`, abstract `su(3)` `FALSIFIED` in the shared derivation algebra.
 
 ---
 
