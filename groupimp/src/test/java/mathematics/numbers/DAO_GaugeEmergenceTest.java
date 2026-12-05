@@ -114,6 +114,73 @@ public final class DAO_GaugeEmergenceTest {
                 restrictionImage < su3.size());
     }
 
+    @Test
+    public void derivedColorActionIsDistinctFromTheSuppliedBlockLift() {
+        // The derived object is the restriction of the eight octonion su(3)
+        // generators to the 16-dimensional occupation ideal. The supplied
+        // object places the same 8x8 generators in the first block of a 16x16
+        // matrix by hand.
+        List<RationalMatrix> derived = RestrictedColorStabilizer.model().generators();
+        List<RationalMatrix> supplied = RationalOctonionRepresentationLift.liftSu3(
+                RationalOctonionDerivations.su3StabilizerCandidates());
+        assertEquals(8, derived.size());
+        assertEquals(8, supplied.size());
+        assertEquals("derived generators are independent", 8, rank(derived));
+        assertEquals("supplied generators are independent", 8, rank(supplied));
+
+        // The supplied block lift is supported entirely on indices 0..7.
+        for (RationalMatrix matrix : supplied) {
+            assertEquals(16, matrix.rows());
+            assertEquals(16, matrix.columns());
+            for (int r = 0; r < 16; r++) {
+                for (int c = 0; c < 16; c++) {
+                    if (r >= 8 || c >= 8) {
+                        assertEquals("supplied lift is a block lift, entry (" + r + "," + c + ")",
+                                Rational.ZERO, matrix.get(r, c));
+                    }
+                }
+            }
+        }
+
+        // The derived restriction leaves that block, so it is not the supplied
+        // lift under any relabelling of the same block.
+        boolean leavesBlock = false;
+        for (RationalMatrix matrix : derived) {
+            for (int r = 0; r < 16; r++) {
+                for (int c = 0; c < 16; c++) {
+                    if ((r >= 8 || c >= 8) && matrix.get(r, c).signum() != 0) leavesBlock = true;
+                }
+            }
+        }
+        assertTrue("the derived colour restriction is not confined to the 0..7 block", leavesBlock);
+
+        List<RationalMatrix> union = new ArrayList<RationalMatrix>(derived);
+        union.addAll(supplied);
+        assertEquals("the two 8-dimensional spans are distinct", 16, rank(union));
+
+        // The derived 16-dimensional module is exactly two copies of the
+        // 8-dimensional octonion module. The supplied block lift is not that
+        // restriction; it is a consistency module placed by hand.
+        RestrictedColorStabilizer color = RestrictedColorStabilizer.model();
+        assertTrue("the derived colour module is two copies of the octonion module",
+                color.twoCopiesOfOctonionModule());
+        assertEquals(8, color.independentCount());
+        assertTrue(color.closed());
+        assertTrue(color.jacobi());
+        assertTrue(color.compact());
+    }
+
+    private static int rank(List<RationalMatrix> matrices) {
+        int size = matrices.get(0).rows();
+        Rational[][] rows = new Rational[size * size][matrices.size()];
+        for (int k = 0; k < matrices.size(); k++) {
+            for (int r = 0; r < size; r++) {
+                for (int c = 0; c < size; c++) rows[r * size + c][k] = matrices.get(k).get(r, c);
+            }
+        }
+        return new RationalMatrix(rows).rank();
+    }
+
     private static RationalMatrix commutator(RationalMatrix a, RationalMatrix b) {
         return a.multiply(b).subtract(b.multiply(a));
     }
