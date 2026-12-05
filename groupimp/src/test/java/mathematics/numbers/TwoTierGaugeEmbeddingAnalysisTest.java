@@ -52,33 +52,104 @@ public class TwoTierGaugeEmbeddingAnalysisTest {
     }
 
     @Test
-    public void theRealIdealsAreSmallerThanSuThreeAndAreNotEightRationalLines() {
+    public void theDerivedAlgebraDecomposesIntoFourSixDimensionalIdeals() {
         TwoTierGaugeEmbeddingAnalysis a = analysis();
         assertTrue(a.classificationNote(), a.idealDecompositionComplete());
-        assertEquals("invariant symmetric forms", 8, a.simpleFactorCount());
-        List<Integer> dims = new ArrayList<Integer>(a.simpleFactorDimensions());
+        assertEquals("invariant symmetric forms = absolutely simple factors",
+                8, a.simpleFactorCount());
+        List<Integer> dims = new ArrayList<Integer>(a.rationalIdealDimensions());
         java.util.Collections.sort(dims);
-        assertEquals(a.classificationNote(), java.util.Arrays.asList(6, 6, 12), dims);
+        assertEquals(a.classificationNote(), java.util.Arrays.asList(6, 6, 6, 6), dims);
         assertEquals("dimensions sum to dim s", 24, sum(dims));
         assertEquals(8, a.rank());
-        // The square-free characteristic polynomial does not produce eight
-        // rational eigenvalues, and these kernels are not eight copies of su(2).
+        assertEquals(6, a.largestSimpleFactorDimension());
+        assertTrue("every rational ideal is smaller than 8", a.decomposesIntoIdealsBelowDimensionEight());
+        // A 6-dimensional ideal is 3-dimensional over a quadratic centroid field,
+        // so it is not an eight-dimensional su(3).
         assertFalse(a.allSimpleFactorsHaveDimensionAtMostThree());
-        assertTrue(a.classificationNote().contains("Q[x][8, -4, 1]"));
-        assertTrue(a.classificationNote().contains("Q[x][72, -12, 1]"));
-        assertTrue(a.classificationNote().contains("Q[x][130, -18, 1]"));
     }
 
     @Test
-    public void theTwelveDimensionalIdealMeansSuThreeIsNotExcluded() {
-        // A 12-dimensional ideal remains, so dimension alone does not exclude
-        // su(3). The earlier report that eight 3-dimensional factors forbid
-        // su(3) is not a valid certificate.
+    public void theFourIdealsAreExactDirectSummandsAndEachIsAFormOfSlTwo() {
         TwoTierGaugeEmbeddingAnalysis a = analysis();
-        assertTrue(a.classificationNote(), a.idealDecompositionComplete());
-        assertEquals(12, a.largestSimpleFactorDimension());
-        assertEquals(GaugeEmbeddingStatus.NOT_CLASSIFIED, a.abstractSu3Status());
-        assertEquals(GaugeEmbeddingStatus.NOT_ESTABLISHED, a.fullStandardModelGaugeStatus());
+        Rational[][][] f = a.structureConstants();
+        List<RationalVector> derived = a.derivedBasis();
+        List<List<RationalVector>> bases = a.idealBases();
+        assertEquals(4, bases.size());
+
+        List<RationalVector> union = new ArrayList<RationalVector>();
+        for (int i = 0; i < bases.size(); i++) {
+            List<RationalVector> ideal = lift(bases.get(i), derived);
+            assertEquals(6, ideal.size());
+            union.addAll(ideal);
+            // Closed under the ambient bracket.
+            for (RationalVector x : ideal) {
+                for (RationalVector y : ideal) {
+                    assertTrue("ideal " + i + " is closed", liesIn(ideal, bracket(f, x, y)));
+                }
+            }
+            // Each ideal is a form of sl(2) over a degree-2 field.
+            Rational[][][] local = TwoTierDerivedIdealStructure.structureOn(f, ideal);
+            TwoTierDerivedIdealStructure.Report report = TwoTierDerivedIdealStructure.analyze(local);
+            assertEquals(6, report.dimension);
+            assertTrue(report.reason, report.semisimple);
+            assertTrue(report.reason, report.centroidIsAField);
+            assertEquals(GaugeEmbeddingStatus.PROVED_EXACT, report.centroidFieldStatus);
+            assertEquals(PolynomialIrreducibility.Status.IRREDUCIBLE, report.centroidIrreducibility);
+            assertEquals(2, report.centroidDimension);
+            assertEquals(2, report.centroidMinimalDegree);
+            assertTrue(report.reason, report.simple);
+            assertTrue(report.reason, report.formOfSl2);
+            assertTrue(report.reason, report.blocksAbstractSu3);
+        }
+        assertEquals("the four ideals span the derived algebra", 24, rank(union));
+
+        // Distinct ideals commute: their brackets vanish.
+        for (int i = 0; i < bases.size(); i++) {
+            List<RationalVector> left = lift(bases.get(i), derived);
+            for (int j = i + 1; j < bases.size(); j++) {
+                List<RationalVector> right = lift(bases.get(j), derived);
+                for (RationalVector x : left) {
+                    for (RationalVector y : right) {
+                        assertTrue("[I" + i + ",I" + j + "] = 0", isZero(bracket(f, x, y)));
+                    }
+                }
+            }
+        }
+    }
+
+    @Test
+    public void theUnionOfTwoSixDimensionalIdealsHasNoDegreeFourFieldCentroid() {
+        // The withdrawn checkpoint claim was that a 12-dimensional ideal has a
+        // degree-four field centroid. Its union with another 6-dimensional ideal
+        // is exactly such a 12-dimensional ideal, and its centroid is Q(i) x Q(i),
+        // not a field.
+        TwoTierGaugeEmbeddingAnalysis a = analysis();
+        Rational[][][] f = a.structureConstants();
+        List<RationalVector> derived = a.derivedBasis();
+        List<List<RationalVector>> bases = a.idealBases();
+        List<RationalVector> twelve = new ArrayList<RationalVector>();
+        twelve.addAll(lift(bases.get(0), derived));
+        twelve.addAll(lift(bases.get(1), derived));
+        assertEquals(12, twelve.size());
+        Rational[][][] local = TwoTierDerivedIdealStructure.structureOn(f, twelve);
+        TwoTierDerivedIdealStructure.Report report = TwoTierDerivedIdealStructure.analyze(local);
+        assertEquals(12, report.dimension);
+        assertEquals(4, report.centroidDimension);
+        assertFalse("centroid is Q(i) x Q(i), not a field", report.centroidIsAField);
+        assertEquals(GaugeEmbeddingStatus.FALSIFIED, report.centroidFieldStatus);
+        assertEquals(PolynomialIrreducibility.Status.REDUCIBLE, report.centroidIrreducibility);
+        assertTrue(report.hasNontrivialIdempotent);
+        assertEquals(6, report.idempotentImageDimension);
+        assertFalse(report.simple);
+        assertFalse(report.formOfSl2);
+    }
+
+    @Test
+    public void noAbstractSuThreeEmbedsInTheDerivedAlgebra() {
+        TwoTierGaugeEmbeddingAnalysis a = analysis();
+        assertEquals(GaugeEmbeddingStatus.FALSIFIED, a.abstractSu3Status());
+        assertEquals(GaugeEmbeddingStatus.FALSIFIED, a.fullStandardModelGaugeStatus());
     }
 
     @Test
@@ -146,6 +217,35 @@ public class TwoTierGaugeEmbeddingAnalysisTest {
         int s = 0;
         for (int v : values) s += v;
         return s;
+    }
+
+    /** Lifts coordinates in the derived basis to ambient vectors. */
+    private static List<RationalVector> lift(List<RationalVector> coordinates,
+            List<RationalVector> derivedBasis) {
+        int dimension = derivedBasis.get(0).dimension();
+        List<RationalVector> result = new ArrayList<RationalVector>();
+        for (RationalVector coordinate : coordinates) {
+            Rational[] values = new Rational[dimension];
+            Arrays.fill(values, Rational.ZERO);
+            for (int i = 0; i < coordinate.dimension(); i++) {
+                if (coordinate.get(i).signum() == 0) continue;
+                for (int j = 0; j < dimension; j++) {
+                    if (derivedBasis.get(i).get(j).signum() != 0) {
+                        values[j] = values[j].add(
+                                coordinate.get(i).multiply(derivedBasis.get(i).get(j)));
+                    }
+                }
+            }
+            result.add(new RationalVector(values));
+        }
+        return result;
+    }
+
+    private static boolean isZero(RationalVector vector) {
+        for (int i = 0; i < vector.dimension(); i++) {
+            if (vector.get(i).signum() != 0) return false;
+        }
+        return true;
     }
 
     private static int rank(List<RationalVector> vectors) {

@@ -1,25 +1,39 @@
 package mathematics.numbers;
 
 import mathematics.calculus.Polynomial;
-import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
 import mathematics.linear.RationalVector;
 
-import java.math.BigInteger;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
 /**
- * Exact structure of one rational ideal of the Two-Tier derived algebra.
+ * Exact structure of a rational Lie algebra arising in the Two-Tier
+ * decomposition, with a complete audit of its centroid.
  *
- * <p>The point of this class is the 12-dimensional summand. A square-free
- * characteristic polynomial does not classify it. Here the bracket, the Killing
- * form and the centroid are computed directly. A semisimple Lie algebra whose
- * centroid is a field is simple. If that centroid has degree 4 and the ideal has
- * dimension 12, the ideal is 3-dimensional over its centroid, hence a form of
- * {@code sl(2)}. Its complexification is then {@code sl(2)^4}, which admits no
- * homomorphism from {@code sl(3)} and therefore no real form {@code su(3)}.</p>
+ * <p>For a semisimple Lie algebra over a field of characteristic zero the
+ * centroid is a commutative algebra.  The algebra is simple exactly when the
+ * centroid is a field.  A positive field certificate is constructed as
+ * follows: exhibit a centroid element {@code z} whose minimal polynomial is
+ * irreducible of degree equal to {@code dim centroid}.  Then
+ * {@code Q[z]} is a field of full centroid dimension, hence equal to the
+ * centroid.  The irreducibility test is the complete exact Kronecker
+ * enumeration in {@link PolynomialIrreducibility}; a bounded search is never
+ * used as a proof.</p>
+ *
+ * <p>Conversely, if any centroid element has a reducible minimal polynomial,
+ * then {@code Q[z]} already has zero divisors (or nilpotents), so the centroid
+ * is not a field.  Non-trivial idempotents are recorded separately because
+ * they split the Lie algebra into a direct sum of ideals.</p>
+ *
+ * <p>A semisimple algebra with a degree-{@code m} field centroid and dimension
+ * {@code 3m} is a form of {@code sl(2)} over its centroid; its
+ * complexification is {@code sl(2)^m}.  Such an algebra contains no
+ * eight-dimensional simple subalgebra, so it admits no non-zero
+ * homomorphism from {@code sl(3)}.  This statement is scoped to the algebra
+ * analysed here; it does not assert anything about a larger ambient algebra
+ * unless that algebra is explicitly a direct sum of such pieces.</p>
  */
 public final class TwoTierDerivedIdealStructure {
     private TwoTierDerivedIdealStructure() {}
@@ -38,15 +52,29 @@ public final class TwoTierDerivedIdealStructure {
         public final boolean centroidIsAField;
         public final boolean semisimple;
         public final boolean simple;
+        public final boolean formOfSl2;
         public final boolean blocksAbstractSu3;
         public final String centroidMinimalPolynomial;
+        public final boolean centroidClosedUnderProduct;
+        public final boolean centroidCommutative;
+        public final boolean centroidContainsIdentity;
+        public final boolean centroidGeneratorSpansCentroid;
+        public final PolynomialIrreducibility.Status centroidIrreducibility;
+        public final GaugeEmbeddingStatus centroidFieldStatus;
+        public final boolean hasNontrivialIdempotent;
+        public final int idempotentImageDimension;
         public final String reason;
 
         Report(int dimension, int centreDimension, int derivedDimension, int secondDerivedDimension,
                 int killingRank, int[] killingInertia, int radicalDimension, int nilradicalDimension,
                 int centroidDimension, int centroidMinimalDegree, boolean centroidIsAField,
-                boolean semisimple, boolean simple, boolean blocksAbstractSu3,
-                String centroidMinimalPolynomial, String reason) {
+                boolean semisimple, boolean simple, boolean formOfSl2, boolean blocksAbstractSu3,
+                String centroidMinimalPolynomial,
+                boolean centroidClosedUnderProduct, boolean centroidCommutative,
+                boolean centroidContainsIdentity, boolean centroidGeneratorSpansCentroid,
+                PolynomialIrreducibility.Status centroidIrreducibility,
+                GaugeEmbeddingStatus centroidFieldStatus,
+                boolean hasNontrivialIdempotent, int idempotentImageDimension, String reason) {
             this.dimension = dimension;
             this.centreDimension = centreDimension;
             this.derivedDimension = derivedDimension;
@@ -60,8 +88,17 @@ public final class TwoTierDerivedIdealStructure {
             this.centroidIsAField = centroidIsAField;
             this.semisimple = semisimple;
             this.simple = simple;
+            this.formOfSl2 = formOfSl2;
             this.blocksAbstractSu3 = blocksAbstractSu3;
             this.centroidMinimalPolynomial = centroidMinimalPolynomial;
+            this.centroidClosedUnderProduct = centroidClosedUnderProduct;
+            this.centroidCommutative = centroidCommutative;
+            this.centroidContainsIdentity = centroidContainsIdentity;
+            this.centroidGeneratorSpansCentroid = centroidGeneratorSpansCentroid;
+            this.centroidIrreducibility = centroidIrreducibility;
+            this.centroidFieldStatus = centroidFieldStatus;
+            this.hasNontrivialIdempotent = hasNontrivialIdempotent;
+            this.idempotentImageDimension = idempotentImageDimension;
             this.reason = reason;
         }
     }
@@ -78,34 +115,45 @@ public final class TwoTierDerivedIdealStructure {
         boolean semisimple = killingRank == dimension;
         int nilradical = semisimple ? 0 : nilradicalDimension(structure, radical);
         List<RationalMatrix> centroid = centroidBasis(structure);
-        int centroidDimension = centroid.size();
-        Polynomial centroidPolynomial = genericCentroidPolynomial(centroid);
-        int centroidDegree = centroidPolynomial == null ? 0 : centroidPolynomial.degree();
-        boolean field = centroidDimension > 0 && centroidDegree == centroidDimension
-                && squareFree(centroidPolynomial) && irreducible(centroidPolynomial);
-        boolean simple = semisimple && field;
-        boolean blocks = false;
+        CentroidAudit audit = auditCentroid(structure, centroid);
+
+        boolean simple = semisimple && audit.field;
+        boolean formOfSl2 = simple && audit.dimension > 0
+                && dimension > 0 && dimension % audit.dimension == 0
+                && dimension / audit.dimension == 3;
+        boolean blocks = formOfSl2;
+
         String reason;
-        if (simple && centroidDimension > 0 && dimension / centroidDimension == 3
-                && dimension % centroidDimension == 0 && derived == dimension) {
-            blocks = true;
+        if (formOfSl2) {
             reason = "semisimple of dimension " + dimension + " with centroid a degree-"
-                    + centroidDimension + " field, so it is 3-dimensional and nonabelian over that "
-                    + "centroid and therefore a form of sl(2). Complexification is sl(2) to the power "
-                    + centroidDimension + ". Hom(sl(3), sl(2)^n)=0, so su(3) does not embed.";
-        } else if (semisimple && !field) {
-            reason = "semisimple but the centroid is not a field (dimension " + centroidDimension
-                    + ", generic degree " + centroidDegree + "); the ideal was not split further.";
+                    + audit.dimension + " field. It is three-dimensional over that field, hence a "
+                    + "form of sl(2). Its complexification is sl(2)^" + audit.dimension
+                    + ", so no eight-dimensional simple sl(3) embeds.";
+        } else if (semisimple && audit.fieldStatus == GaugeEmbeddingStatus.FALSIFIED) {
+            reason = "semisimple but the centroid is not a field: a centroid element has a reducible "
+                    + "minimal polynomial, so the centroid has zero divisors or nilpotents. "
+                    + (audit.hasIdempotent
+                        ? "A non-trivial idempotent gives an ideal of dimension "
+                          + audit.idempotentDimension + " and a complementary ideal."
+                        : "The ideal was not split further here.");
+        } else if (semisimple && audit.field) {
+            reason = "semisimple but the dimension is not three times the centroid degree; "
+                    + "the sl(2)-form criterion does not apply.";
         } else if (!semisimple) {
             reason = "Killing rank " + killingRank + " is less than " + dimension
-                    + "; radical dimension " + radical + ". No Levi factor was identified, so su(3) stays open.";
+                    + "; radical dimension " + radical + ". No Levi factor was identified.";
         } else {
-            reason = "semisimple of dimension " + dimension + " with centroid degree " + centroidDegree
-                    + "; the sl(2)-form criterion does not apply.";
+            reason = "semisimple; the centroid field question is unresolved "
+                    + "(centroid dimension " + audit.dimension + ", generator degree "
+                    + audit.generatorDegree + ").";
         }
+
         return new Report(dimension, centre, derived, secondDerived, killingRank, inertia, radical, nilradical,
-                centroidDimension, centroidDegree, field, semisimple, simple, blocks,
-                centroidPolynomial == null ? "" : centroidPolynomial.toString(), reason);
+                audit.dimension, audit.generatorDegree, audit.field, semisimple, simple, formOfSl2, blocks,
+                audit.generatorPolynomial == null ? "" : audit.generatorPolynomial.toString(),
+                audit.closed, audit.commutative, audit.identity, audit.generatorSpans,
+                audit.irreducibility, audit.fieldStatus, audit.hasIdempotent, audit.idempotentDimension,
+                reason);
     }
 
     /** Structure constants of the subalgebra spanned by {@code basis} inside {@code fs}. */
@@ -155,16 +203,14 @@ public final class TwoTierDerivedIdealStructure {
 
     private static int secondDerivedDimension(Rational[][][] structure) {
         int derived = derivedDimension(structure);
-        if (derived == 0 || derived == structure.length) return derived == 0 ? 0 : derivedDimension(structure);
+        if (derived == 0 || derived == structure.length) {
+            return derived == 0 ? 0 : derivedDimension(structure);
+        }
         List<RationalVector> basis = derivedBasis(structure);
-        return derivedDimension(structureOnBracket(structure, basis));
+        return derivedDimension(structureOn(structure, basis));
     }
 
-    private static Rational[][][] structureOnBracket(Rational[][][] structure, List<RationalVector> basis) {
-        return structureOn(structure, basis);
-    }
-
-    /** {@code {x | κ(x,[g,g])=0}}, the solvable radical in characteristic zero. */
+    /** {@code {x | kappa(x,[g,g])=0}}, the solvable radical in characteristic zero. */
     static int radicalDimension(Rational[][][] structure, RationalMatrix killing) {
         List<RationalVector> derived = derivedBasis(structure);
         if (derived.isEmpty()) return structure.length;
@@ -177,11 +223,6 @@ public final class TwoTierDerivedIdealStructure {
         return new RationalMatrix(rows).nullspace().size();
     }
 
-    /**
-     * If the radical is nilpotent it equals the nilradical. Otherwise the lower
-     * central series of the radical stops at the nilradical only when that series
-     * reaches zero; a nonzero terminal term is reported as not yet identified.
-     */
     private static int nilradicalDimension(Rational[][][] structure, int radicalDimension) {
         if (radicalDimension == 0) return 0;
         List<RationalVector> radical = radicalBasis(structure);
@@ -198,6 +239,10 @@ public final class TwoTierDerivedIdealStructure {
         return -1;
     }
 
+    /**
+     * A basis of the centroid as a rational subspace of {@code End(L)}.  Every
+     * returned matrix {@code c} satisfies {@code c([a,b]) = [c(a),b]}.
+     */
     static List<RationalMatrix> centroidBasis(Rational[][][] structure) {
         int d = structure.length;
         int unknowns = d * d;
@@ -233,44 +278,162 @@ public final class TwoTierDerivedIdealStructure {
         return operators;
     }
 
-    private static Polynomial genericCentroidPolynomial(List<RationalMatrix> centroid) {
-        if (centroid.isEmpty()) return null;
+    private static final class CentroidAudit {
+        int dimension;
+        boolean commutative;
+        boolean closed;
+        boolean identity;
+        int generatorDegree;
+        boolean generatorSpans;
+        Polynomial generatorPolynomial;
+        PolynomialIrreducibility.Status irreducibility = PolynomialIrreducibility.Status.UNRESOLVED;
+        GaugeEmbeddingStatus fieldStatus = GaugeEmbeddingStatus.NOT_CLASSIFIED;
+        boolean field;
+        boolean hasIdempotent;
+        int idempotentDimension;
+    }
+
+    private static CentroidAudit auditCentroid(Rational[][][] structure, List<RationalMatrix> centroid) {
+        CentroidAudit audit = new CentroidAudit();
+        audit.dimension = centroid.size();
+        if (centroid.isEmpty()) {
+            audit.fieldStatus = GaugeEmbeddingStatus.NOT_ESTABLISHED;
+            return audit;
+        }
         int d = centroid.get(0).rows();
-        Rational[][] sum = new Rational[d][d];
-        for (int i = 0; i < d; i++) Arrays.fill(sum[i], Rational.ZERO);
-        for (int k = 0; k < centroid.size(); k++) {
-            Rational scale = Rational.of(2L * k + 1L);
-            RationalMatrix operator = centroid.get(k);
-            for (int i = 0; i < d; i++) {
-                for (int j = 0; j < d; j++) {
-                    if (operator.get(i, j).signum() != 0) {
-                        sum[i][j] = sum[i][j].add(scale.multiply(operator.get(i, j)));
-                    }
+
+        audit.commutative = true;
+        for (int i = 0; i < centroid.size(); i++) {
+            for (int j = i + 1; j < centroid.size(); j++) {
+                if (!centroid.get(i).multiply(centroid.get(j))
+                        .equals(centroid.get(j).multiply(centroid.get(i)))) {
+                    audit.commutative = false;
                 }
             }
         }
-        try {
-            return new RationalMatrix(sum).minimalPolynomial().monic();
-        } catch (MathFailure failure) {
-            return null;
+
+        audit.closed = true;
+        for (int i = 0; i < centroid.size(); i++) {
+            for (int j = 0; j < centroid.size(); j++) {
+                if (!inMatrixSpan(centroid, centroid.get(i).multiply(centroid.get(j)))) {
+                    audit.closed = false;
+                }
+            }
         }
+
+        audit.identity = inMatrixSpan(centroid, RationalMatrix.identity(d));
+
+        // A non-trivial idempotent splits the centroid as a product of two
+        // non-zero algebras, so the centroid cannot be a field. Detect this
+        // before relying on a minimal polynomial.
+        for (RationalMatrix operator : centroid) {
+            if (operator.multiply(operator).equals(operator)) {
+                int rank = operator.rank();
+                if (rank > 0 && rank < d) {
+                    audit.hasIdempotent = true;
+                    audit.idempotentDimension = rank;
+                    break;
+                }
+            }
+        }
+
+        // Try several rational centroid elements. A reducible minimal polynomial
+        // already proves that the centroid is not a field; an irreducible one of
+        // full degree proves that it is.
+        for (int seed = 0; seed < 8; seed++) {
+            RationalMatrix generator = centroidCombination(centroid, seed);
+            Polynomial minimal;
+            try {
+                minimal = generator.minimalPolynomial().monic();
+            } catch (RuntimeException failure) {
+                continue;
+            }
+            PolynomialIrreducibility.Status status = PolynomialIrreducibility.classify(minimal);
+            if (status == PolynomialIrreducibility.Status.REDUCIBLE) {
+                audit.irreducibility = status;
+                audit.generatorPolynomial = minimal;
+                audit.generatorDegree = minimal.degree();
+                audit.fieldStatus = GaugeEmbeddingStatus.FALSIFIED;
+                audit.field = false;
+                break;
+            }
+            if (status == PolynomialIrreducibility.Status.IRREDUCIBLE
+                    && minimal.degree() == audit.dimension
+                    && !audit.hasIdempotent
+                    && audit.commutative && audit.closed && audit.identity) {
+                audit.irreducibility = status;
+                audit.generatorPolynomial = minimal;
+                audit.generatorDegree = minimal.degree();
+                audit.generatorSpans = true;
+                audit.fieldStatus = GaugeEmbeddingStatus.PROVED_EXACT;
+                audit.field = true;
+                break;
+            }
+            if (audit.generatorPolynomial == null) {
+                audit.generatorPolynomial = minimal;
+                audit.generatorDegree = minimal.degree();
+                audit.irreducibility = status;
+            }
+        }
+
+        if (audit.hasIdempotent && audit.fieldStatus != GaugeEmbeddingStatus.FALSIFIED) {
+            // The idempotent is a direct exact certificate that the centroid is
+            // not a field, whatever a generic element's minimal polynomial is.
+            audit.fieldStatus = GaugeEmbeddingStatus.FALSIFIED;
+            audit.field = false;
+        }
+        return audit;
     }
 
-    private static boolean squareFree(Polynomial polynomial) {
-        if (polynomial == null || polynomial.degree() < 0) return false;
-        return polynomial.gcd(polynomial.derivative()).degree() < 0;
+    private static RationalMatrix centroidCombination(List<RationalMatrix> centroid, int seed) {
+        RationalMatrix sum = null;
+        for (int k = 0; k < centroid.size(); k++) {
+            long coefficient = seed == 0 ? 2L * k + 1L : seed * 7L + 3L * k + 1L;
+            RationalMatrix term = centroid.get(k).scale(Rational.of(coefficient));
+            sum = sum == null ? term : sum.add(term);
+        }
+        return sum == null ? RationalMatrix.identity(0) : sum;
     }
 
-    static boolean irreducible(Polynomial polynomial) {
-        if (polynomial == null || polynomial.degree() <= 0) return false;
-        Polynomial monic = polynomial.monic();
-        if (monic.degree() == 1) return true;
+    private static boolean inMatrixSpan(List<RationalMatrix> basis, RationalMatrix target) {
+        int n = basis.size();
+        int d = target.rows();
+        Rational[][] gram = new Rational[n][n];
+        Rational[] rhs = new Rational[n];
+        for (int i = 0; i < n; i++) {
+            RationalMatrix left = basis.get(i);
+            for (int j = 0; j < n; j++) {
+                RationalMatrix right = basis.get(j);
+                Rational sum = Rational.ZERO;
+                for (int r = 0; r < d; r++)
+                    for (int c = 0; c < d; c++)
+                        sum = sum.add(left.get(r, c).multiply(right.get(r, c)));
+                gram[i][j] = sum;
+            }
+            Rational sum = Rational.ZERO;
+            for (int r = 0; r < d; r++)
+                for (int c = 0; c < d; c++)
+                    sum = sum.add(left.get(r, c).multiply(target.get(r, c)));
+            rhs[i] = sum;
+        }
         try {
-            if (!monic.rationalRoots().isEmpty()) return false;
-        } catch (MathFailure failure) {
+            RationalVector coordinates = new RationalMatrix(gram).inverse().multiply(new RationalVector(rhs));
+            Rational[][] reconstruction = new Rational[d][d];
+            for (int r = 0; r < d; r++) {
+                for (int c = 0; c < d; c++) {
+                    Rational value = Rational.ZERO;
+                    for (int i = 0; i < n; i++) {
+                        if (coordinates.get(i).signum() != 0 && basis.get(i).get(r, c).signum() != 0) {
+                            value = value.add(coordinates.get(i).multiply(basis.get(i).get(r, c)));
+                        }
+                    }
+                    reconstruction[r][c] = value;
+                }
+            }
+            return new RationalMatrix(reconstruction).equals(target);
+        } catch (RuntimeException failure) {
             return false;
         }
-        return quadraticFactor(monic) == null && monic.degree() <= 4;
     }
 
     private static List<RationalVector> derivedBasis(Rational[][][] structure) {
@@ -374,76 +537,5 @@ public final class TwoTierDerivedIdealStructure {
             rhs[i] = sum;
         }
         return new RationalMatrix(gram).inverse().multiply(new RationalVector(rhs));
-    }
-
-    private static Polynomial quadraticFactor(Polynomial polynomial) {
-        Polynomial monic = polynomial.monic();
-        int degree = monic.degree();
-        if (degree < 4) return degree > 2 ? null : null;
-        BigInteger lcm = BigInteger.ONE;
-        for (int i = 0; i <= degree; i++) lcm = lcm(lcm, monic.coefficient(i).denominator());
-        BigInteger[] coeff = new BigInteger[degree + 1];
-        BigInteger content = BigInteger.ZERO;
-        for (int i = 0; i <= degree; i++) {
-            coeff[i] = monic.coefficient(i).numerator().multiply(lcm.divide(monic.coefficient(i).denominator()));
-            content = content.gcd(coeff[i]);
-        }
-        if (content.signum() == 0 || !coeff[degree].divide(content).abs().equals(BigInteger.ONE)) return null;
-        for (int i = 0; i <= degree; i++) coeff[i] = coeff[i].divide(content);
-        if (coeff[degree].signum() < 0) {
-            for (int i = 0; i <= degree; i++) coeff[i] = coeff[i].negate();
-        }
-        List<BigInteger> divisors = new ArrayList<BigInteger>();
-        divisors.add(BigInteger.ONE);
-        BigInteger remaining = coeff[0].abs();
-        for (long prime = 2; remaining.compareTo(BigInteger.ONE) > 0 && prime < 200; prime++) {
-            BigInteger p = BigInteger.valueOf(prime);
-            int exponent = 0;
-            while (remaining.mod(p).signum() == 0) {
-                remaining = remaining.divide(p);
-                exponent++;
-            }
-            if (exponent > 0) appendPowers(divisors, p, exponent);
-        }
-        if (remaining.compareTo(BigInteger.ONE) > 0) divisors.add(remaining);
-        for (BigInteger divisor : divisors) {
-            if (divisor.bitLength() > 20) continue;
-            long magnitude = divisor.longValue();
-            for (int sign = -1; sign <= 1; sign += 2) {
-                long constant = magnitude * sign;
-                for (int linear = -40; linear <= 40; linear++) {
-                    if (dividesQuadratic(coeff, linear, constant)) {
-                        return new Polynomial(Rational.of(constant), Rational.of(linear), Rational.ONE);
-                    }
-                }
-            }
-        }
-        return null;
-    }
-
-    private static void appendPowers(List<BigInteger> values, BigInteger prime, int exponent) {
-        int original = values.size();
-        BigInteger power = BigInteger.ONE;
-        for (int e = 1; e <= exponent; e++) {
-            power = power.multiply(prime);
-            for (int i = 0; i < original; i++) values.add(values.get(i).multiply(power));
-        }
-    }
-
-    private static boolean dividesQuadratic(BigInteger[] coeff, int linearCoefficient, long constant) {
-        BigInteger[] remainder = coeff.clone();
-        BigInteger linear = BigInteger.valueOf(linearCoefficient);
-        BigInteger constantTerm = BigInteger.valueOf(constant);
-        for (int k = remainder.length - 1; k >= 2; k--) {
-            remainder[k - 1] = remainder[k - 1].subtract(remainder[k].multiply(linear));
-            remainder[k - 2] = remainder[k - 2].subtract(remainder[k].multiply(constantTerm));
-            remainder[k] = BigInteger.ZERO;
-        }
-        return remainder[0].signum() == 0 && remainder[1].signum() == 0;
-    }
-
-    private static BigInteger lcm(BigInteger left, BigInteger right) {
-        if (left.signum() == 0 || right.signum() == 0) return BigInteger.ZERO;
-        return left.divide(left.gcd(right)).multiply(right).abs();
     }
 }

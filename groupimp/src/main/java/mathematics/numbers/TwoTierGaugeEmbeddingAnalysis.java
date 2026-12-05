@@ -74,6 +74,7 @@ public final class TwoTierGaugeEmbeddingAnalysis {
     private final int compactIdealCount;
     private final int splitIdealCount;
     private final List<ThreeDimensionalLieAlgebra.RealForm> idealRealForms;
+    private final List<List<RationalVector>> idealBases;
     private final String classificationNote;
 
     private TwoTierGaugeEmbeddingAnalysis(Rational[][][] f,
@@ -85,7 +86,8 @@ public final class TwoTierGaugeEmbeddingAnalysis {
             boolean su2Found, List<RationalVector> su2Generators, int[] su2KillingInertia,
             boolean splitSl2Found, List<RationalVector> splitSl2Generators, int[] splitSl2KillingInertia,
             boolean idealDecompositionComplete, int compactIdealCount, int splitIdealCount,
-            List<ThreeDimensionalLieAlgebra.RealForm> idealRealForms, String classificationNote) {
+            List<ThreeDimensionalLieAlgebra.RealForm> idealRealForms,
+            List<List<RationalVector>> idealBases, String classificationNote) {
         this.f = f;
         this.centreBasis = centreBasis;
         this.derivedBasis = derivedBasis;
@@ -109,6 +111,7 @@ public final class TwoTierGaugeEmbeddingAnalysis {
         this.compactIdealCount = compactIdealCount;
         this.splitIdealCount = splitIdealCount;
         this.idealRealForms = idealRealForms;
+        this.idealBases = idealBases;
         this.classificationNote = classificationNote;
     }
 
@@ -147,6 +150,15 @@ public final class TwoTierGaugeEmbeddingAnalysis {
      */
     public List<Integer> simpleFactorDimensions() { return factorDimensions; }
 
+    /**
+     * Dimensions of the rational ideals produced by the exact decomposition.
+     * Conjugate absolutely-simple factors are grouped here; the number of
+     * absolutely simple factors is {@link #simpleFactorCount()}.
+     */
+    public List<Integer> rationalIdealDimensions() {
+        return new ArrayList<Integer>(factorDimensions);
+    }
+
     /** Number of distinct eigenvalues of the generic centroid element {@code z}. */
     public int distinctEigenvalueCount() { return distinctEigenvalueCount; }
 
@@ -171,15 +183,33 @@ public final class TwoTierGaugeEmbeddingAnalysis {
 
     /** Structured status of the abstract {@code su(3)} embedding question. */
     public GaugeEmbeddingStatus abstractSu3Status() {
-        if (!reductiveSplitting || !derivedIsSemisimple || !idealDecompositionComplete) {
+        if (!reductiveSplitting || !derivedIsSemisimple) {
             return GaugeEmbeddingStatus.NOT_CLASSIFIED;
         }
-        if (derivedIdealsBlockSu3 && idealDecompositionComplete) {
-            // Each verified ideal is a form of sl(2) over its centroid. A homomorphism
-            // into the direct sum is a tuple of homomorphisms, and sl(3) has none into sl(2)^n.
+        if (decomposesIntoIdealsBelowDimensionEight()) {
+            // s is a direct sum of ideals of dimension < 8. For any Lie algebra
+            // homomorphism su(3) -> s, each projection to a summand is either zero
+            // or injective (su(3) is simple); injective is impossible by dimension.
+            // Hence every projection is zero and the homomorphism is zero.
             return GaugeEmbeddingStatus.FALSIFIED;
         }
         return GaugeEmbeddingStatus.NOT_CLASSIFIED;
+    }
+
+    /**
+     * True when the exact decomposition exhibits {@code s} as a direct sum of
+     * ideals, each of dimension strictly less than eight. Under that certificate
+     * no eight-dimensional simple algebra, in particular {@code su(3)}, embeds
+     * in {@code s}.
+     */
+    public boolean decomposesIntoIdealsBelowDimensionEight() {
+        if (!idealDecompositionComplete || factorDimensions.isEmpty()) return false;
+        int sum = 0;
+        for (int dimension : factorDimensions) {
+            if (dimension >= 8) return false;
+            sum += dimension;
+        }
+        return sum == derivedBasis.size();
     }
 
     private boolean everyIdealIsAnSl2RealForm() {
@@ -210,6 +240,19 @@ public final class TwoTierGaugeEmbeddingAnalysis {
     public int compactIdealCount() { return compactIdealCount; }
     public int splitIdealCount() { return splitIdealCount; }
     public List<ThreeDimensionalLieAlgebra.RealForm> simpleIdealRealForms() { return idealRealForms; }
+
+    /**
+     * Bases of the exact ideals, each vector expressed in the {@link #derivedBasis()}
+     * coordinate system.  Together they span {@code s = [g,g]}.  A vector here can
+     * be lifted to {@code Q^26} with {@code sum_i c_i * derivedBasis().get(i)}.
+     */
+    public List<List<RationalVector>> idealBases() {
+        List<List<RationalVector>> copy = new ArrayList<List<RationalVector>>();
+        for (List<RationalVector> basis : idealBases) {
+            copy.add(new ArrayList<RationalVector>(basis));
+        }
+        return copy;
+    }
     /** Exact reason the ideal decomposition succeeded or stopped. */
     public String classificationNote() { return classificationNote; }
 
@@ -309,7 +352,7 @@ public final class TwoTierGaugeEmbeddingAnalysis {
                 compact.found, compact.generators, compact.inertia,
                 split.found, split.generators, split.inertia,
                 ideals.complete, ideals.compactCount, ideals.splitCount,
-                ideals.forms, ideals.note);
+                ideals.forms, ideals.spaces, ideals.note);
     }
 
     private static final class Witness {
@@ -344,10 +387,11 @@ public final class TwoTierGaugeEmbeddingAnalysis {
         final List<ThreeDimensionalLieAlgebra.RealForm> forms;
         final Witness compact;
         final Witness split;
+        final List<List<RationalVector>> spaces;
         final String note;
         IdealData(boolean complete, List<Integer> dimensions, int distinctEigenvalues,
                 int compactCount, int splitCount, List<ThreeDimensionalLieAlgebra.RealForm> forms,
-                Witness compact, Witness split, String note) {
+                Witness compact, Witness split, List<List<RationalVector>> spaces, String note) {
             this.complete = complete;
             this.dimensions = dimensions;
             this.distinctEigenvalues = distinctEigenvalues;
@@ -356,12 +400,14 @@ public final class TwoTierGaugeEmbeddingAnalysis {
             this.forms = forms;
             this.compact = compact;
             this.split = split;
+            this.spaces = spaces;
             this.note = note;
         }
         static IdealData failed(String note) {
             return new IdealData(false, new ArrayList<Integer>(), 0, 0, 0,
                     new ArrayList<ThreeDimensionalLieAlgebra.RealForm>(),
-                    Witness.none(), Witness.none(), note);
+                    Witness.none(), Witness.none(),
+                    new ArrayList<List<RationalVector>>(), note);
         }
     }
 
@@ -515,7 +561,7 @@ public final class TwoTierGaugeEmbeddingAnalysis {
             // large. complete records that direct-sum decomposition. The su(3)
             // status stays unclassified until every block has dimension < 8.
             IdealData candidate = new IdealData(true, dimensions, factors.size(), compactCount, splitCount,
-                    realForms, compact, split, note);
+                    realForms, compact, split, spaces, note);
             if (largest < 8) return candidate;
             if (bestCoarse == null || largest < bestCoarseLargest) {
                 bestCoarse = candidate;
@@ -544,12 +590,30 @@ public final class TwoTierGaugeEmbeddingAnalysis {
                 continue;
             }
             List<List<RationalVector>> pieces = splitSpace(fs, killing, forms, usedForm, space);
+            if (pieces == null) pieces = splitByCentroidIdempotents(fs, space);
             if (pieces == null) {
                 refined.add(space);
             } else {
                 refined.addAll(pieces);
                 splitSomething = true;
             }
+        }
+        // A split piece may still be large; repeat until no block of dimension
+        // at least eight remains (or no further split is certified).
+        boolean changed = splitSomething;
+        while (changed) {
+            changed = false;
+            List<List<RationalVector>> next = new ArrayList<List<RationalVector>>();
+            for (List<RationalVector> space : refined) {
+                if (space.size() < 8) {
+                    next.add(space);
+                    continue;
+                }
+                List<List<RationalVector>> pieces = splitByCentroidIdempotents(fs, space);
+                if (pieces == null) next.add(space);
+                else { next.addAll(pieces); changed = true; }
+            }
+            refined = next;
         }
         if (!splitSomething) return coarse;
         List<Integer> dimensions = new ArrayList<Integer>();
@@ -561,14 +625,73 @@ public final class TwoTierGaugeEmbeddingAnalysis {
             sum += space.size();
         }
         if (sum != fs.length) return coarse;
-        String note = "refined centroid kernels are ideals of dimensions " + dimensions
+        String note = "refined centroid kernels and idempotent images are ideals of dimensions "
+                + dimensions
                 + (largest < 8
-                    ? ". Every real ideal has dimension less than 8, so su(3) does not embed."
-                    : ". A block of dimension " + largest + " did not split, so the su(3) obstruction is not claimed.");
+                    ? ". Every rational ideal has dimension less than 8, so no eight-dimensional "
+                      + "simple su(3) can embed in their direct sum."
+                    : ". A block of dimension " + largest + " did not split, so the su(3) "
+                      + "obstruction is not claimed.");
         boolean complete = largest < 8;
-        return new IdealData(complete, dimensions, dimensions.size(), coarse.compactCount, coarse.splitCount,
-                coarse.forms, coarse.compact, coarse.split, note, refined,
-                coarse.minimalPolynomialVerified, coarse.minimalPolynomial);
+        return new IdealData(complete, dimensions, coarse.distinctEigenvalues,
+                coarse.compactCount, coarse.splitCount,
+                coarse.forms, coarse.compact, coarse.split, refined, note);
+    }
+
+    /**
+     * Splits an ideal using a non-trivial idempotent in its centroid.  If
+     * {@code e} is a centroid idempotent, its image and kernel are ideals and
+     * the block is their direct sum.  This is the exact mechanism that splits
+     * the coarse 12-dimensional block into two 6-dimensional ideals.
+     */
+    private static List<List<RationalVector>> splitByCentroidIdempotents(
+            Rational[][][] fs, List<RationalVector> space) {
+        int d = space.size();
+        Rational[][][] local = structureOnSubspace(fs, space);
+        List<RationalMatrix> centroid = TwoTierDerivedIdealStructure.centroidBasis(local);
+        if (centroid.isEmpty()) return null;
+        List<RationalMatrix> candidates = new ArrayList<RationalMatrix>(centroid);
+        for (int i = 0; i < centroid.size(); i++) {
+            for (int j = i + 1; j < centroid.size(); j++) {
+                for (int a = -2; a <= 2; a++) {
+                    for (int b = -2; b <= 2; b++) {
+                        if (a == 0 && b == 0) continue;
+                        candidates.add(centroid.get(i).scale(Rational.of(a))
+                                .add(centroid.get(j).scale(Rational.of(b))));
+                    }
+                }
+            }
+        }
+        for (RationalMatrix idempotent : candidates) {
+            if (!idempotent.multiply(idempotent).equals(idempotent)) continue;
+            int rank = idempotent.rank();
+            if (rank == 0 || rank == d) continue;
+            List<RationalVector> image = columnSpace(idempotent);
+            List<RationalVector> kernel = idempotent.nullspace();
+            if (image.size() != rank || kernel.size() != d - rank) continue;
+            List<RationalVector> left = liftAll(space, image);
+            List<RationalVector> right = liftAll(space, kernel);
+            if (isIdeal(fs, left) && isIdeal(fs, right)) {
+                return Arrays.asList(left, right);
+            }
+        }
+        return null;
+    }
+
+    private static List<RationalVector> columnSpace(RationalMatrix matrix) {
+        int rows = matrix.rows();
+        int columns = matrix.columns();
+        Rational[][] transposeRows = new Rational[columns][rows];
+        for (int c = 0; c < columns; c++) {
+            for (int r = 0; r < rows; r++) transposeRows[c][r] = matrix.get(r, c);
+        }
+        return new RationalMatrix(transposeRows).rowSpace();
+    }
+
+    private static List<RationalVector> liftAll(List<RationalVector> basis, List<RationalVector> coordinates) {
+        List<RationalVector> lifted = new ArrayList<RationalVector>();
+        for (RationalVector coordinate : coordinates) lifted.add(lift(basis, coordinate));
+        return lifted;
     }
 
     private static List<List<RationalVector>> splitSpace(Rational[][][] fs, RationalMatrix killing,
