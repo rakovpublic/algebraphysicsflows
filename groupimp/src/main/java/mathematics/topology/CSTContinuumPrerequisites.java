@@ -1,7 +1,9 @@
 package mathematics.topology;
 
 import mathematics.linear.RationalMatrix;
+import mathematics.numbers.Rational;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
