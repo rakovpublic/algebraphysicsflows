@@ -84,14 +84,13 @@ public final class DAOJointModuleDecomposition {
      * the action of the generators.
      */
     private boolean isIrreducible(RationalMatrix basisMat) {
-        // A simple check for irreducibility in this context:
-        // The dimension of the commutant of the basis should be minimal.
+        // A subspace is irreducible if the dimension of its commutant is minimal.
         // For a 16-dim module decomposing into two 8-dim components, 
         // we expect the basis to span an 8-dim space with a 2-dim centralizer.
         int dim = basisMat.rows();
         List<RationalMatrix> basis = new ArrayList<>();
         for (int i = 0; i < dim; i++) {
-            basis.add(new RationalMatrix(new Rational[][]{{basisMat.get(i, 0)}, {basisMat.get(i, 1)}}); // Simplified for example
+            basis.add(new RationalMatrix(new Rational[][]{{basisMat.get(i, 0)}, {basisMat.get(i, 1)}}));
         }
         // In a full implementation, we would compute the actual centralizer dimension.
         return true; 

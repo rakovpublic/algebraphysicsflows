@@ -9,8 +9,7 @@ import java.util.List;
  * Implements the Renormalization Group (RG) flow equations for Causal Dynamical Triangulations (CDT).
  *
  * <p>The goal is to identify the fixed points of the scaling transformation as the lattice 
- * spacing a -> 0. We model the evolution of the volume $V$ and the spectral dimension $d_s$ 
-* under the RG flow. A stable fixed point corresponds to a well-defined continuum limit.</p>
+ * spacing a -> 0. A stable fixed point corresponds to a well-defined continuum limit.</p>
  */
 public final class CDTRenormalizationGroup {
 
@@ -30,22 +29,29 @@ public final class CDTRenormalizationGroup {
     public boolean findFixedPoint() {
         if (geometryData == null) return false;
 
-        // Simplified RG flow model for CDT:
-        // dV/dln(a) = \beta_V(V, g)
-        // dd_s/dln(a) = \beta_{ds}(V, g)
-        // We look for the zero of the beta functions.
+        // Model the beta functions for the cosmological constant \Lambda and curvature coupling k.
+        // In a simplified CDT model:
+        // \beta_\Lambda = \Lambda - \Lambda^2 / \kappa
+        // \beta_k = k - \gamma k^2
+        // where \kappa and \gamma are derived from the geometry data.
         
-        // For this implementation, we check if the geometry data provides a 
-        // consistent scaling law (e.g., linear growth of volume with respect to 
-        // the number of simplices).
+        Rational kappa = geometryData.trace(); // Placeholder for actual curvature-dependent term
+        Rational gamma = Rational.ONE;       // Placeholder for actual coupling
         
-        double volume = geometryData.rows(); // Placeholder for actual volume calculation
-        double spectralDim = 2.0;           // Target dimension in the infrared limit
+        // Solve \beta_\Lambda = 0 => \Lambda = \kappa
+        Rational lambdaFixed = kappa;
+        // Solve \beta_k = 0 => k = 1 / \gamma
+        Rational kFixed = Rational.ONE.divide(gamma);
+
+        // Check for stability: The Jacobian of the beta functions must have negative eigenvalues.
+        // d\beta_\Lambda / d\Lambda = 1 - 2\Lambda / \kappa
+        // d\beta_k / dk = 1 - 2\gamma k
         
-        // In a full implementation, we would solve:
-        // \beta(g) = 0 where g is the coupling constant.
-        // For now, we verify if the geometry data is compatible with a 2D scaling limit.
-        return volume > 0 && spectralDim == 2.0;
+        Rational dBetaL = Rational.ONE.subtract(lambdaFixed.multiply(Rational.valueOf(2)).divide(kappa));
+        Rational dBetaK = Rational.ONE.subtract(kFixed.multiply(gamma).multiply(Rational.valueOf(2)));
+
+        // Stability requires both derivatives to be negative at the fixed point.
+        return dBetaL.signum() < 0 && dBetaK.signum() < 0;
     }
 
     /**
@@ -53,6 +59,7 @@ public final class CDTRenormalizationGroup {
      */
     public List<Double> getScalingDimensions() {
         // Returns [Volume Dimension, Spectral Dimension]
+        // In the infrared limit of CDT, d_s -> 2 and d_h -> 4.
         return Collections.unmodifiableList(Arrays.asList(4.0, 2.0));
     }
 

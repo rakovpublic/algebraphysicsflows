@@ -12,7 +12,7 @@ public final class DAOHyperchargeAnomalyAnalysis {
 
     public DAOHyperchargeAnomalyAnalysis(int weakFactorIndex) {
         this.weakFactorIndex = weakFactorIndex;
-        this.chargeSpaceBasis = DAOIntrinsicChargeSpace.new(weakFactorIndex).computeChargeSpace();
+        this.chargeSpaceBasis = DAOIntrinsicChargeSpace.computeChargeSpace(weakFactorIndex);
         this.colourGenerators = RestrictedColorStabilizer.model().generators();
     }
 
