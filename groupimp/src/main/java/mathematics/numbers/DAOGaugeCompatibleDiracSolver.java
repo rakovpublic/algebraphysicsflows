@@ -91,7 +91,7 @@ public final class DAOGaugeCompatibleDiracSolver {
         List<RationalMatrix> all = solve();
         List<RationalMatrix> result = new ArrayList<>();
         for (RationalMatrix d : all) {
-            if (d.multiply(gamma).equals(gamma.multiply(d).scale(Rational.ONE.negate())) {
+            if (d.multiply(gamma).equals(gamma.multiply(d).scale(Rational.ONE.negate()))) {
                 result.add(d);
             }
         }
@@ -105,7 +105,7 @@ public final class DAOGaugeCompatibleDiracSolver {
         List<RationalMatrix> all = solve();
         List<RationalMatrix> result = new ArrayList<>();
         for (RationalMatrix d : all) {
-            if (d.multiply(j).equals(j.multiply(d).scale(Rational.ONE.negate())) {
+            if (d.multiply(j).equals(j.multiply(d).scale(Rational.ONE.negate()))) {
                 result.add(d);
             }
         }
