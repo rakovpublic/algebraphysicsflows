@@ -11,12 +11,19 @@ import static org.junit.Assert.*;
 
 /** Gauge representation, graded leading terms, oriented fold, and cosmological transfers. */
 public class CCDRDerivationUpgradeTest {
-    @Test public void gaugeActionHasStandardModelCasimirsAndCommutingHypercharge(){
+    @Test public void gaugeActionHasComputedRealModuleCasimirsAndCommutingHypercharge(){
         WittGaugeAction gauge=WittGaugeAction.model();
         assertTrue(gauge.hyperchargeCommutesWithGauge());
         assertTrue(gauge.colorCommutesWithIsospin());
+        // The supplied weak module models the complex SU(2) doublet, so the standard
+        // quadratic Casimir is T1^2+T2^2+T3^2=(3/4)I on a doublet and 0 on a singlet.
+        // The real slice {T1,[T3,T1],T3} is a non-compact sl(2,R): its unweighted square
+        // sum is 1/4 and its invariant Casimir is 3/8.  These are different exact
+        // quantities; su2Casimir reports the supplied complex-normalization value.
         assertEquals(Rational.of(3,4),gauge.su2Casimir(0));
         assertEquals(Rational.ZERO,gauge.su2Casimir(8));
+        assertEquals(Rational.of(1,4),gauge.realWeakGeneratorSquareSum(0));
+        assertEquals(Rational.ZERO,gauge.realWeakGeneratorSquareSum(8));
         // The colour Casimir is now computed from the restricted octonion-stabilizer
         // generators and their trace form, giving 2/3 on the fundamental with this
         // generator normalization (the familiar 4/3 is the Gell-Mann normalization,

@@ -3,9 +3,9 @@
   "current_path": "NONE",
   "current_task_id": "TASK_039",
   "current_task_status": "IN_PROGRESS",
-  "last_completed_action_id": 50,
-  "last_source_change": "groupimp/src/main/java/mathematics/numbers/DAOColorU1Centralizer.java",
-  "last_successful_test": "mvn -f groupimp/pom.xml clean test -> 1143 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS (2026-12-05)",
+  "last_completed_action_id": 51,
+  "last_source_change": "groupimp/src/main/java/mathematics/numbers/DAOCommutantDerivation.java",
+  "last_successful_test": "mvn -f groupimp/pom.xml clean test -> 1157 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS (2026-12-06)",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED",
   "next_task_id": "TASK_040",
@@ -14,7 +14,7 @@
     "starting_commit": "71bdf5f0cf23de2510a3c59b82db5a8fa6b39062",
     "commits": ["4b25a58", "01f6ed5"],
     "baseline_tests": 0,
-    "final_tests": 1143,
+    "final_tests": 1157,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
@@ -53,6 +53,14 @@
         "proof_grade": "P3",
         "result": "DAOColorU1Centralizer proves the central complex phase i_C preserves the 16D occupation ideal EXACTLY (augmented rank 16, no residual); its coordinate restriction J is 16x16 with J^2=-I, rank 16, trace 0, invertible, and metric-skew (J^T G + G J = 0). J commutes exactly with all eight derived colour generators ([J,T_a]=0, all commutator ranks 0). {J,T_a} has combined rank 9, the colour algebra has zero centre, and the nine-dimensional algebra has one-dimensional centre: a derived su(3) (+) u(1) EXISTS on the ideal (VERIFIED_EXACT). The supplied diagonal hypercharge Y does NOT commute with colour: [Y,T_a] ranks = [12,4,8,12,4,8,8,0], so 7 of 8 fail; Y is not proportional to J. Hence the supplied Y is not a valid joint representation with the derived colour and is not the derived u(1). The real commutant of colour is 24-dimensional (complex centralizer 16), so the central u(1) is not unique; J is a distinguished complex-phase symmetry, not the physical hypercharge. No physical hypercharge is derived.",
         "tests": "DAOColorU1CentralizerTest (5), full suite 1143 green"
+      },
+      {
+        "id": "ACTION_051",
+        "title": "Exact colour commutant C and metric-skew algebra k on the 16D Dixon ideal",
+        "classification": "MATHEMATICALLY_VERIFIED",
+        "proof_grade": "P3",
+        "result": "The commutant C of the eight derived colour generators on the 16D ideal is computed from one exact rational system (8x256 commutator rows) and has dimension 24; the metric-skew algebra k is computed from the combined commutator plus metric-skew system (not by filtering an arbitrary commutant basis) and has dimension 10. Every returned basis vector is checked directly against its defining equations. C is closed under product, unital, semisimple (trace-form rank 24), has centre 3, and has primitive central idempotents of ranks 4 and 12 with factor dimensions 16 and 8: C = M4(R) (+) M2(C). k is closed under bracket, compact (k is contained in so(G) for the positive-definite Gram matrix G = B^T B), has centre 1, derived algebra 9, Killing rank 9 and a negative-semidefinite Killing form; the derived label is su(2)^3 (+) u(1), a consequence of the exact invariants plus the dimension classification of compact simple algebras. J lies in C and k with J^2=-I and rank 16; the k-centre element has rank 12, so J is not the centre. Explicit compact su(2) triples in k are DERIVED_MODULE_SYMMETRY, not the physical weak group; the supplied weakSwap, isospin, real third generator and hypercharge are all outside C. The supplied weak Casimir is retained at 3/4 (complex SU(2) normalization); the real commutator triple is sl(2,R) with unweighted square sum 1/4 and invariant Casimir 3/8, all three computed exactly. The non-compiling 128-dimensional TwoTierOperatorAlgebraSearchTest was withdrawn to quarantine (WITHDRAWN, not FALSIFIED; it produced no evidence).",
+        "tests": "DAOCommutantDerivationTest (5), DAOCommutantStructureTest (8), DAOGaugeActionAuditTest (7), CCDRDerivationUpgradeTest (7); full suite 1157 green"
       }
     ],
     "classifications": {
@@ -67,6 +75,11 @@
       "dao_su3_plus_u1": "VERIFIED_EXACT (derived su(3) (+) u(1) on the 16D ideal, 9-dim, centre 1)",
       "dao_supplied_hypercharge_commutation": "FALSIFIED (7 of 8 [Y,T_a] nonzero; Y not proportional to J)",
       "dao_physical_hypercharge": "NOT_DERIVED (supplied Y incompatible with derived colour; J is not physical hypercharge)",
+      "dao_colour_commutant": "VERIFIED_EXACT (C dim 24; C = M4(R) (+) M2(C); centre 3; idempotent ranks 4 and 12)",
+      "dao_colour_metric_skew_algebra": "VERIFIED_EXACT (k dim 10; compact; centre 1; derived 9; Killing rank 9, negative semidefinite)",
+      "dao_commutant_compact_su2": "DERIVED_MODULE_SYMMETRY (compact su(2) factors in k; not the physical weak group)",
+      "dao_supplied_weak_in_commutant": "FALSIFIED (weakSwap, isospin, real third generator and hypercharge are all outside C)",
+      "withdrawn_128d_operator_search": "WITHDRAWN (did not compile; produced no mathematical evidence)",
       "withdrawn_sl2_complexification": "WITHDRAWN",
       "continuum_limits": "NOT_IMPLEMENTED"
     },
@@ -77,6 +90,7 @@
       "The supplied 16x16 DA/O block lift has no embedding into Der(A).",
       "CFS/CST/CDT Two-Tier bridges remain four-valued non-faithful finite toys.",
       "The full multiplicative Tier1->Tier2 embedding is FALSIFIED; only the additive non-multiplicative fold exists.",
+      "The 24-dimensional colour commutant contains compact su(2) factors only as derived module symmetries; no identification with the physical weak group or with hypercharge is derived.",
       "No complete Standard Model gauge group, matter content, Higgs, Yukawa, mixing, or generation structure is derived in any path."
     ]
   },

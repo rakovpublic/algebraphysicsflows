@@ -1,8 +1,10 @@
 package mathematics.numbers;
 
 import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
 import org.junit.Test;
 
+import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
 
@@ -92,9 +94,157 @@ public final class DAOGaugeActionAuditTest {
         assertEquals(WittGaugeAction.Origin.DERIVED_FROM_IDEAL_ACTION, origin.get("historicalResidual"));
     }
 
+    @Test
+    public void theSuppliedWeakTripleIsARealNonCompactSl2NotTheComplexHermitianSu2() {
+        WittGaugeAction gauge = WittGaugeAction.model();
+        RationalMatrix t1 = gauge.weakSwap();
+        RationalMatrix t2 = gauge.weakThirdGenerator();
+        RationalMatrix t3 = gauge.isospin();
+
+        assertEquals("T2 = [T3,T1]", commutator(t3, t1), t2);
+        assertEquals("[T1,T2] = -T3", t3.scale(Rational.of(-1)), commutator(t1, t2));
+        assertEquals("[T2,T3] = -T1", t1.scale(Rational.of(-1)), commutator(t2, t3));
+
+        // Three distinct exact numbers must not be conflated:
+        //  - the supplied complex SU(2) Casimir (T1^2+T2^2+T3^2 with the complex T2)
+        //    is 3/4 on a doublet;
+        //  - the unweighted square sum with the real commutator T2=[T3,T1] is 1/4;
+        //  - the invariant Casimir of the real sl(2,R), using the inverse Killing form,
+        //    is 3/8.
+        RationalMatrix realSquareSum = t1.multiply(t1)
+                .add(t2.multiply(t2)).add(t3.multiply(t3));
+        for (int state = 0; state < 16; state++) {
+            RationalVector basis = unit(state);
+            boolean singlet = DixonMinimalLeftIdeal.model().states().get(state)
+                    .t3().signum() == 0;
+
+            assertEquals("realWeakGeneratorSquareSum(" + state + ") equals T1^2+T2^2+T3^2",
+                    basis.dot(realSquareSum.multiply(basis)),
+                    gauge.realWeakGeneratorSquareSum(state));
+            assertEquals("unweighted real square sum on state " + state,
+                    singlet ? Rational.ZERO : Rational.of(1, 4),
+                    gauge.realWeakGeneratorSquareSum(state));
+
+            assertEquals("supplied complex SU(2) Casimir on state " + state,
+                    singlet ? Rational.ZERO : Rational.of(3, 4),
+                    gauge.su2Casimir(state));
+        }
+
+        // The real triple has an indefinite Killing form, so its real form is sl(2,R),
+        // not the compact su(2) of the complex Hermitian normalization.
+        RationalMatrix killing = killing(structureConstants(Arrays.asList(t1, t2, t3)));
+        Rational[][] expectedKilling = new Rational[3][3];
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                expectedKilling[i][j] = Rational.ZERO;
+            }
+        }
+        expectedKilling[0][0] = Rational.of(2);
+        expectedKilling[1][1] = Rational.of(-2);
+        expectedKilling[2][2] = Rational.of(2);
+        assertEquals("real weak Killing form diag(2,-2,2)",
+                new RationalMatrix(expectedKilling), killing);
+        boolean positive = false;
+        boolean negative = false;
+        for (int index = 0; index < 3; index++) {
+            if (killing.get(index, index).signum() > 0) positive = true;
+            if (killing.get(index, index).signum() < 0) negative = true;
+        }
+        assertTrue("the supplied weak triple is non-compact", positive && negative);
+
+        // The invariant Casimir with respect to the (indefinite) Killing form is
+        // sum_{ab} K^{ab} T_a T_b, which is 3/8 on a doublet and 0 on a singlet.
+        RationalMatrix inverseKilling = killing.inverse();
+        List<RationalMatrix> triple = Arrays.asList(t1, t2, t3);
+        RationalMatrix invariant = RationalMatrix.identity(16).scale(Rational.ZERO);
+        for (int a = 0; a < 3; a++) {
+            for (int b = 0; b < 3; b++) {
+                if (inverseKilling.get(a, b).signum() == 0) continue;
+                invariant = invariant.add(triple.get(a).multiply(triple.get(b))
+                        .scale(inverseKilling.get(a, b)));
+            }
+        }
+        for (int state = 0; state < 16; state++) {
+            boolean singlet = DixonMinimalLeftIdeal.model().states().get(state)
+                    .t3().signum() == 0;
+            assertEquals("real invariant Casimir on state " + state,
+                    singlet ? Rational.ZERO : Rational.of(3, 8),
+                    unit(state).dot(invariant.multiply(unit(state))));
+        }
+    }
+
     private static int countStates(WittGaugeAction gauge, Rational value) {
         int count = 0;
         for (int state = 0; state < 16; state++) if (gauge.su3Casimir(state).equals(value)) count++;
         return count;
+    }
+
+    private static RationalVector unit(int state) {
+        Rational[] values = new Rational[16];
+        Arrays.fill(values, Rational.ZERO);
+        values[state] = Rational.ONE;
+        return new RationalVector(values);
+    }
+
+    private static RationalMatrix commutator(RationalMatrix left, RationalMatrix right) {
+        return left.multiply(right).add(right.multiply(left).scale(Rational.ONE.negate()));
+    }
+
+    private static Rational[][][] structureConstants(List<RationalMatrix> basis) {
+        int count = basis.size();
+        RationalMatrix span = flatten(basis);
+        RationalMatrix leftInverse = span.transpose().multiply(span).inverse()
+                .multiply(span.transpose());
+        Rational[][][] constants = new Rational[count][count][count];
+        for (int a = 0; a < count; a++) {
+            for (int b = 0; b < count; b++) {
+                RationalVector coefficients = leftInverse.multiply(
+                        new RationalVector(flatten(commutator(basis.get(a), basis.get(b)))));
+                for (int c = 0; c < count; c++) {
+                    constants[a][b][c] = coefficients.get(c);
+                }
+            }
+        }
+        return constants;
+    }
+
+    private static RationalMatrix killing(Rational[][][] constants) {
+        int count = constants.length;
+        Rational[][] form = new Rational[count][count];
+        for (int a = 0; a < count; a++) {
+            for (int b = 0; b < count; b++) {
+                Rational sum = Rational.ZERO;
+                for (int c = 0; c < count; c++) {
+                    for (int d = 0; d < count; d++) {
+                        sum = sum.add(constants[a][c][d].multiply(constants[b][d][c]));
+                    }
+                }
+                form[a][b] = sum;
+            }
+        }
+        return new RationalMatrix(form);
+    }
+
+    private static Rational[] flatten(RationalMatrix matrix) {
+        Rational[] values = new Rational[256];
+        for (int row = 0; row < 16; row++) {
+            for (int column = 0; column < 16; column++) {
+                values[row * 16 + column] = matrix.get(row, column);
+            }
+        }
+        return values;
+    }
+
+    private static RationalMatrix flatten(List<RationalMatrix> matrices) {
+        Rational[][] rows = new Rational[256][matrices.size()];
+        for (int index = 0; index < matrices.size(); index++) {
+            RationalMatrix matrix = matrices.get(index);
+            for (int row = 0; row < 16; row++) {
+                for (int column = 0; column < 16; column++) {
+                    rows[row * 16 + column][index] = matrix.get(row, column);
+                }
+            }
+        }
+        return new RationalMatrix(rows);
     }
 }

@@ -77,6 +77,54 @@
   corrected (`4/3` → `2/3` for the derived colour Casimir).
 - **No Standard Model gauge action is derived on the ideal.**
 
+### ACTION_050 — Derived central u(1) and `su(3) ⊕ u(1)` on the 16D ideal
+
+- `DAOColorU1Centralizer` proves the central complex phase preserves the 16D
+  occupation ideal exactly (augmented rank 16, no residual). Its coordinate
+  restriction `J` is a `16 x 16` matrix with `J^2 = -I`, rank 16, trace 0, and
+  `J^T G + G J = 0`; it commutes with all eight derived colour generators.
+- `{J, T_a}` has rank 9 and one-dimensional centre, so a derived
+  `su(3) ⊕ u(1)` exists on the ideal.
+- The supplied hypercharge `Y` fails 7 of 8 colour commutators and is not
+  proportional to `J`. The real commutant is 24-dimensional, so the central
+  `u(1)` is not unique; `J` is not the physical hypercharge.
+- **Tests:** `DAOColorU1CentralizerTest` (5); full suite 1143 green.
+
+### ACTION_051 — Exact colour commutant `C` and metric-skew algebra `k`
+
+- **`C`:** one exact rational system (eight colour generators against all
+  `16 x 16` entries). `dim C = 24`; `C` is closed under product, unital, and
+  semisimple (trace-form rank 24). Centre 3; primitive central idempotents of
+  ranks 4 and 12 with factor dimensions 16 and 8, so
+  `C ≅ M4(R) ⊕ M2(C)` exactly.
+- **`k`:** combined commutator plus metric-skew system (not a filter of an
+  arbitrary commutant basis). `dim k = 10`; closed under bracket; compact
+  (`k ⊂ so(G)` for `G = B^T B`); centre 1; derived 9; Killing rank 9 and
+  negative semidefinite. Derived label `su(2)^3 ⊕ u(1)` from the exact
+  invariants plus the dimension classification of compact simple algebras.
+- **`J`:** lies in `C ∩ k`, `J^2 = -I`, rank 16; the `k`-centre element has
+  rank 12, so `J` is not the centre.
+- **Compact `su(2)`:** explicit triples in `k` are independent, closed,
+  3-dimensional derived, and negative definite. They are
+  `DERIVED_MODULE_SYMMETRY`, not the physical weak group.
+- **Supplied weak data:** `weakSwap`, `isospin`, `[T3,T1]`, and hypercharge are
+  all outside `C`. The real triple is a non-compact `sl(2,R)` with Killing
+  form `diag(2,-2,2)`; the standard supplied complex `SU(2)` Casimir remains
+  `3/4` on a doublet, the unweighted real square sum is `1/4`, and the
+  invariant real Casimir is `3/8`. The three values are exact and distinct.
+- **Lie-centre correction:** the centre system must contract the input index
+  (`sum_a c_{ab}^c x_a = 0`); contracting the output index computes the
+  codimension of the derived algebra instead. The corrected system gives
+  centre 1, and the test directly verifies that the centre element commutes
+  with every `k` basis vector.
+- **Withdrawal:** the non-compiling 128-dimensional
+  `TwoTierOperatorAlgebraSearchTest` was withdrawn to
+  `groupimp/docs/quarantine/2026-12-05_withdrawn_operator_search/` and recorded
+  as `WITHDRAWN` (not `FALSIFIED`).
+- **Tests:** `DAOCommutantDerivationTest` (5), `DAOCommutantStructureTest` (8),
+  `DAOGaugeActionAuditTest` (7), `CCDRDerivationUpgradeTest` (7); full suite
+  1157 green.
+
 ## Session 2026-12-04 (Grok 4.7) — compact/split su(2) and the withdrawn sl_2^8 certificate
 
 - **Branch:** `ccdr-derivation-audit`

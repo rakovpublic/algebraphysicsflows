@@ -1,7 +1,7 @@
 # CCDR Master Checkpoint
 ## Current Phase: Verification of Two-Tier and DA/O Foundations
 
-**Last updated: 2026-12-05.** This supersedes the earlier root text that
+**Last updated: 2026-12-06.** This supersedes the earlier root text that
 reported a 6+6+12 decomposition and a degree-four-field reading of the
 12-dimensional ideal. Both are withdrawn.
 
@@ -50,6 +50,41 @@ reported a 6+6+12 decomposition and a degree-four-field reading of the
   coordinates → HMN target is verified.
 - **Integrity:** No circular dependencies or loops detected in the bridge logic.
 
+### 4. Exact Colour Commutant and Metric-Skew Algebra (ACTION_051)
+
+- **Commutant `C`:** computed from one exact rational system (the eight colour
+  generators against all `16 x 16` matrix entries). `dim C = 24`; `C` is closed
+  under product, unital, and semisimple (trace-form rank 24). Its centre is
+  3-dimensional, with primitive central idempotents of ranks 4 and 12 and
+  simple-factor dimensions 16 and 8, so `C ≅ M4(R) ⊕ M2(C)` exactly.
+- **Metric-skew algebra `k`:** computed from the combined commutator plus
+  metric-skew system, not by filtering an arbitrary commutant basis.
+  `dim k = 10`; `k` is closed under the bracket and compact (`k ⊂ so(G)` for
+  the positive-definite Gram matrix `G = B^T B`). Its centre is 1-dimensional,
+  its derived algebra is 9-dimensional, and its Killing form has rank 9 and is
+  negative semidefinite. The derived label `su(2)^3 ⊕ u(1)` follows from these
+  exact invariants plus the dimension classification of compact simple
+  algebras; it is not an independent isomorphism computation.
+- **Complex structure `J`:** lies in `C ∩ k`, satisfies `J^2 = -I`, and has rank
+  16. The `k`-centre element has rank 12, so `J` is not the centre.
+- **Compact `su(2)` factors:** explicit triples in `k` are verified to be
+  independent, closed, 3-dimensional derived, and negative definite. They are
+  `DERIVED_MODULE_SYMMETRY`, not the physical weak group.
+- **Supplied weak data:** `weakSwap`, `isospin`, the real third generator
+  `[T3,T1]`, and hypercharge are all outside `C`; the supplied weak action is
+  not part of the derived commutant. The real triple is a non-compact
+  `sl(2,R)` (Killing form `diag(2,-2,2)`); the standard supplied complex
+  `SU(2)` Casimir remains `3/4` on a doublet, the unweighted real square sum is
+  `1/4`, and the invariant real Casimir is `3/8`. All three are exact and
+  answer different questions.
+- **Withdrawn search:** the non-compiling 128-dimensional
+  `TwoTierOperatorAlgebraSearchTest` was withdrawn to
+  `groupimp/docs/quarantine/2026-12-05_withdrawn_operator_search/` and recorded
+  as `WITHDRAWN` (not `FALSIFIED`); it produced no evidence.
+- **Tests:** `DAOCommutantDerivationTest` (5), `DAOCommutantStructureTest` (8),
+  `DAOGaugeActionAuditTest` (7), `CCDRDerivationUpgradeTest` (7); full suite
+  `1157` green.
+
 ## Blockers
 
 - **Gauge emergence:** No derivation of non-block-diagonal gauge generators from
@@ -64,6 +99,9 @@ reported a 6+6+12 decomposition and a degree-four-field reading of the
   `su(3)` and full gauge emergence `FALSIFIED` for `g = Der(A)`.
 - **DA/O:** `PARTIAL_DERIVATION` (ideal derived; colour restriction derived;
   16D block lift supplied).
+- **DA/O colour commutant:** `VERIFIED_EXACT` finite structure;
+  `C ≅ M4(R) ⊕ M2(C)`, `k ≅ su(2)^3 ⊕ u(1)` as a derived label. The compact
+  `su(2)` factors are derived module symmetries, not the physical weak group.
 - **Production Bridges:** `MATHEMATICALLY_VERIFIED`.
 - **Six-Paths:** `IN_PROGRESS` (records reconciled 2026-12-05).
 - **Overall programme:** `PARTIAL_DERIVATION`; no complete Standard Model
@@ -71,5 +109,8 @@ reported a 6+6+12 decomposition and a degree-four-field reading of the
 
 ## Next Action
 
-Investigate non-block-diagonal gauge emergence outside the falsified `Der(A)`
-carrier, and keep every continuum limit marked `NOT_IMPLEMENTED`.
+Use the exact commutant `C` and metric-skew algebra `k` to test whether any
+derived subalgebra matches the supplied weak/hypercharge quantum numbers; no
+such match is currently derived. Investigate non-block-diagonal gauge emergence
+outside the falsified `Der(A)` carrier, and keep every continuum limit marked
+`NOT_IMPLEMENTED`.

@@ -82,17 +82,60 @@ public final class WittGaugeAction implements Serializable {
     public boolean su2IsDerivedOnIdeal(){return false;}
 
     /**
-     * Weak su(2) Casimir value on the supplied doublet/singlet module.  On a supplied
-     * doublet the three generators obey T3^2 = Tx^2 = Ty^2 = (1/4) I, so the Casimir is
-     * T3^2 + Tx^2 + Ty^2 = T3^2 + 2 Tx^2; the second Tx^2 term stands for Ty^2, which
-     * equals Tx^2 on this module.  This is a supplied-module value, not a derivation of
-     * three independent generators on the ideal (see {@link #su2IsDerivedOnIdeal()}).
+     * The third real weak generator derived from the two supplied ones:
+     * {@code T2 = [T3, T1]} with {@code T1 = weakSwap} and {@code T3 = isospin}.
+     * On every weak doublet this is the real antisymmetric generator, so the real span
+     * {T1, T2, T3} is a non-compact sl(2,R) real form, not the compact su(2) of the
+     * complex Hermitian convention.  It is supplied input, not a derivation from the ideal.
+     */
+    public RationalMatrix weakThirdGenerator(){
+        return commutator(isospin,weakSwap);
+    }
+
+    /** The three real matrices {@code T1=weakSwap}, {@code T2=[T3,T1]}, {@code T3=isospin}. */
+    public java.util.List<RationalMatrix> realWeakTriple(){
+        return Collections.unmodifiableList(Arrays.asList(weakSwap,weakThirdGenerator(),isospin));
+    }
+
+    /**
+     * Supplied weak quadratic Casimir eigenvalue on the given occupation state.
+     *
+     * <p>The supplied weak module models the complex SU(2) doublet, where
+     * {@code T1^2 = T2^2 = T3^2 = I/4} and the quadratic Casimir is
+     * {@code T1^2+T2^2+T3^2 = (3/4) I} on a doublet and {@code 0} on a singlet.
+     * Only {@code T1 = weakSwap} and {@code T3 = isospin} are realized as real matrices on
+     * the 16-state occupation module; the complex third generator is not a real matrix
+     * there.  Because the complex {@code T2^2 = T1^2} on a doublet, the exact real
+     * computation {@code T3^2 + 2 T1^2} reproduces the same {@code 3/4}.  This is a
+     * supplied complex-normalization value, not the invariant Casimir of the real
+     * sl(2,R) slice; see {@link #realWeakGeneratorSquareSum(int)}.</p>
      */
     public Rational su2Casimir(int state){
         RationalVector basis=unit(state);
         RationalVector t3=isospin.multiply(basis);
-        RationalVector tx=weakSwap.multiply(basis);
-        return t3.dot(t3).add(tx.dot(tx)).add(tx.dot(tx));
+        RationalVector t1=weakSwap.multiply(basis);
+        return t3.dot(t3).add(t1.dot(t1)).add(t1.dot(t1));
+    }
+
+    /**
+     * Exact value of the unweighted operator sum {@code T1^2+T2^2+T3^2} with the real
+     * commutator {@code T2=[T3,T1]}.  On a doublet {@code T1^2=T3^2=I/4} and
+     * {@code T2^2=-I/4}, so the sum is {@code 1/4}; on a singlet it is {@code 0}.
+     *
+     * <p>This is <em>not</em> a quadratic Casimir of the real sl(2,R) slice.  The real
+     * Killing form is indefinite, {@code diag(2,-2,2)} in this basis, so the invariant
+     * Casimir is {@code (1/2)T1^2-(1/2)T2^2+(1/2)T3^2 = 3/8} on a doublet.  The standard
+     * supplied complex SU(2) Casimir {@code 3/4} is returned by {@link #su2Casimir(int)}.
+     * The three exact numbers {@code 3/4}, {@code 1/4}, {@code 3/8} answer three different
+     * questions and must not be conflated.</p>
+     */
+    public Rational realWeakGeneratorSquareSum(int state){
+        RationalVector basis=unit(state);
+        RationalMatrix t2=weakThirdGenerator();
+        RationalMatrix sum=weakSwap.multiply(weakSwap)
+                .add(t2.multiply(t2))
+                .add(isospin.multiply(isospin));
+        return basis.dot(sum.multiply(basis));
     }
     /**
      * Colour su(3) Casimir eigenvalue on the given state, computed from the eight
