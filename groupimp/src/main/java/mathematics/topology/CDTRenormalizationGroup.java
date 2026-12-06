@@ -1,69 +1,61 @@
 package mathematics.topology;
 
+import mathematics.core.MathFailure;
+import mathematics.linear.RationalAffineSpace;
 import mathematics.linear.RationalMatrix;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import mathematics.linear.RationalVector;
+import mathematics.numbers.Rational;
+import java.util.*;
 
-/**
- * Implements the Renormalization Group (RG) flow equations for Causal Dynamical Triangulations (CDT).
- *
- * <p>The goal is to identify the fixed points of the scaling transformation as the lattice 
- * spacing a -> 0. A stable fixed point corresponds to a well-defined continuum limit.</p>
+/** Exact fixed-point analysis for an EXPLICITLY SUPPLIED affine coarse-graining map
+ * g' = A g + b, with Jacobian A. Does not infer a CDT RG map from nonempty geometry.
+ * No continuum limit or spectral dimension follows from this calculation alone.
  */
 public final class CDTRenormalizationGroup {
-
-    private final RationalMatrix geometryData;
-
+    public enum Status { UNRESOLVED, NO_FIXED_POINT, FIXED_SET_VERIFIED }
+    public enum Stability { ATTRACTING, REPELLING, SADDLE, NONHYPERBOLIC, UNRESOLVED }
+    private final List<RationalMatrix> geometry;
+    private final RationalMatrix jacobian;
+    private final RationalVector offset;
+    private final String variables,scaleDefinition;
     public CDTRenormalizationGroup(List<RationalMatrix> geometryData) {
-        this.geometryData = geometryData.isEmpty() ? null : geometryData.get(0);
+        if(geometryData==null) throw new IllegalArgumentException("Geometry list required");
+        geometry=Collections.unmodifiableList(new ArrayList<>(geometryData));
+        jacobian=null; offset=null; variables="unspecified"; scaleDefinition="unspecified";
     }
-
-    /**
-     * Computes the RG flow for the CDT continuum limit.
-     * 
-     * <p>We model the scaling of the volume $V$ and the spectral dimension $d_s$.
-     * A fixed point exists if there is a scale $\alpha$ such that the dimensions 
-     * remain invariant under the transformation.</p>
-     */
-    public boolean findFixedPoint() {
-        if (geometryData == null) return false;
-
-        // Model the beta functions for the cosmological constant \Lambda and curvature coupling k.
-        // In a simplified CDT model:
-        // \beta_\Lambda = \Lambda - \Lambda^2 / \kappa
-        // \beta_k = k - \gamma k^2
-        // where \kappa and \gamma are derived from the geometry data.
-        
-        Rational kappa = geometryData.trace(); // Placeholder for actual curvature-dependent term
-        Rational gamma = Rational.ONE;       // Placeholder for actual coupling
-        
-        // Solve \beta_\Lambda = 0 => \Lambda = \kappa
-        Rational lambdaFixed = kappa;
-        // Solve \beta_k = 0 => k = 1 / \gamma
-        Rational kFixed = Rational.ONE.divide(gamma);
-
-        // Check for stability: The Jacobian of the beta functions must have negative eigenvalues.
-        // d\beta_\Lambda / d\Lambda = 1 - 2\Lambda / \kappa
-        // d\beta_k / dk = 1 - 2\gamma k
-        
-        Rational dBetaL = Rational.ONE.subtract(lambdaFixed.multiply(Rational.valueOf(2)).divide(kappa));
-        Rational dBetaK = Rational.ONE.subtract(kFixed.multiply(gamma).multiply(Rational.valueOf(2)));
-
-        // Stability requires both derivatives to be negative at the fixed point.
-        return dBetaL.signum() < 0 && dBetaK.signum() < 0;
+    public CDTRenormalizationGroup(RationalMatrix a,RationalVector b,String variables,String scaleDefinition) {
+        if(a==null || b==null || a.rows()!=a.columns() || a.rows()!=b.dimension()) throw new IllegalArgumentException("Affine RG map dimensions differ");
+        if(variables==null || variables.trim().isEmpty() || scaleDefinition==null || scaleDefinition.trim().isEmpty()) throw new IllegalArgumentException("Define couplings and the scale step explicitly");
+        jacobian=a; offset=b; this.variables=variables; this.scaleDefinition=scaleDefinition; geometry=Collections.emptyList();
     }
-
-    /**
-     * Returns the scaling dimensions at the identified fixed point.
-     */
-    public List<Double> getScalingDimensions() {
-        // Returns [Volume Dimension, Spectral Dimension]
-        // In the infrared limit of CDT, d_s -> 2 and d_h -> 4.
-        return Collections.unmodifiableList(Arrays.asList(4.0, 2.0));
+    private void requireMap() { if(jacobian==null) throw MathFailure.undefined("UNRESOLVED: no coarse-graining map has been derived from the supplied CDT geometry"); }
+    public RationalVector step(RationalVector g) { requireMap(); return jacobian.multiply(g).add(offset); }
+    public RationalAffineSpace fixedPoints() {
+        requireMap();
+        RationalAffineSpace points=RationalMatrix.identity(jacobian.rows()).subtract(jacobian).solve(offset);
+        if(!points.isEmpty()) {
+            if(!step(points.particular()).equals(points.particular())) throw new IllegalStateException("Fixed-point residual is nonzero");
+            for(RationalVector d:points.directions()) if(!jacobian.multiply(d).equals(d)) throw new IllegalStateException("Fixed-set direction residual is nonzero");
+        }
+        return points;
     }
-
-    public RationalMatrix getGeometryData() {
-        return geometryData;
+    public Status status() { return jacobian==null?Status.UNRESOLVED:(fixedPoints().isEmpty()?Status.NO_FIXED_POINT:Status.FIXED_SET_VERIFIED); }
+    public boolean findFixedPoint() { return !fixedPoints().isEmpty(); }
+    public RationalMatrix jacobian() { requireMap(); return jacobian; }
+    public Stability stability() {
+        requireMap(); boolean below=false,above=false,unit=false; int multiplicity=0;
+        for(Rational eigen:jacobian.rationalEigenvalues()) {
+            multiplicity+=jacobian.eigenvalueMultiplicity(eigen);
+            int comparison=eigen.multiply(eigen).compareTo(Rational.ONE);
+            if(comparison<0) below=true; else if(comparison>0) above=true; else unit=true;
+        }
+        if(multiplicity!=jacobian.rows()) return Stability.UNRESOLVED; // do not silently omit nonrational eigenvalues
+        if(unit) return Stability.NONHYPERBOLIC;
+        return below && above?Stability.SADDLE:(below?Stability.ATTRACTING:Stability.REPELLING);
     }
+    /** Scaling exponents require an explicitly specified scale ratio and convention. */
+    public List<Double> getScalingDimensions() { throw MathFailure.undefined("UNRESOLVED: no scaling-exponent matching implemented"); }
+    public RationalMatrix getGeometryData() { return geometry.isEmpty()?null:geometry.get(0); }
+    public String variables() { return variables; }
+    public String scaleDefinition() { return scaleDefinition; }
 }

@@ -1,0 +1,30 @@
+# Implementation backlog
+
+The completed finite mathematics and its tests are recorded in `MATHEMATICAL_VERIFICATION_LEDGER.md`. This is a research backlog, not permission to replace missing derivations with constants or successful empty lists.
+
+| Priority | Concrete unfinished task | Required input / acceptance evidence | Status |
+|---|---|---|---|
+| 1 | Derive a geometric CDT coarse-graining map | Specify ensemble, dimension, action, measure, couplings, scale transformation and observables; derive map, solve fixed-point equations and verify stability. The supplied affine-map solver is infrastructure only. | UNRESOLVED |
+| 1 | Construct the CDT dynamics and transfer operator | Actual spatial state space, allowed gluings/moves and weights; check the resulting operator against the chosen action and constraints. | UNRESOLVED |
+| 1 | Derive a spacetime-to-algebra action independently for each of six paths | Explicit source/target objects and action/intertwining equations, checked on generators; no automatic DA/O–Two-Tier map. | UNRESOLVED |
+| 1 | Physical chiral matter and hypercharge | Specify a complex Weyl representation, grading, charge normalization and conjugation conventions; verify gauge action and every anomaly tensor. Existing rational trace diagnostics are not this derivation. | UNRESOLVED |
+| 2 | Complete rational module decomposition beyond sufficient certificates | Resolve remaining blocks without using scalar commutant as an irreducibility proof. Use a mathematically justified module algorithm over Q and test nonsemisimple and nonsplit examples. | PARTIAL |
+| 2 | Global compact-factor automorphism orbits and uniqueness | Construct the admissible automorphism group/action, preserve multiplication and selected ideal/J/metric, and establish orbit completeness. Supplied conjugation witnesses do not establish global uniqueness. | UNRESOLVED |
+| 2 | Classify the computed Two-Tier operator Lie algebras | Use the calculated 282-dimensional ternary space and 26-dimensional binary subalgebra; compute structural invariants before naming Lie factors. Dimensions alone are not classifications. | UNRESOLVED |
+| 2 | DAO generation multiplicities | Determine isomorphism classes and multiplicity spaces of verified constituents; then separately justify a physical generation interpretation. | UNRESOLVED |
+| 2 | Full spectral-triple/Higgs inner fluctuations | Supply a verified Dirac operator, algebra representation, real structure and first-order conditions. A commutator-direction span is only one finite linear calculation. | UNRESOLVED |
+| 2 | CDT continuum control | Specify a refinement/coarse-graining sequence, causal preservation, dynamics, spectral convergence and scaling bounds. A finite Hodge-Dirac spectrum is insufficient. | UNRESOLVED |
+| 2 | CST continuum approximation | Specify order-compatible approximations, volume/dimension controls and faithful manifold-approximation/convergence criteria. Do not import CDT triangulation assumptions. | UNRESOLVED |
+| 2 | CFS continuum approximation | Specify Hilbert/operator/measure sequences, spin-dimension constraints, causal-action variations and regularisation removal/convergence. | UNRESOLVED |
+| 3 | Expand supplied CFS finite variations | Current Hessian varies measure weights at fixed support only. Derive and test operator-variable constrained variations separately. | PARTIAL |
+| 3 | Extend finite CDT spectra beyond rational split cases | Keep exact matrix identities; expose nonrational/algebraic spectral data honestly rather than inventing complete rational spectra. | PARTIAL |
+| 3 | Independent mathematical review | Review completeness of the checked XOR grading reduction, streamed-kernel certificates, rational splitting assumptions and operator descent. Tests are not formal proof. | UNREVIEWED |
+| 3 | Runtime compatibility on JDK 8 | Current Maven source/target is Java 8 and tests execute on provisioned JDK 17; run on an actual JDK 8 distribution if runtime support is required. | PENDING |
+| 3 | Resolve existing logging dependency mismatch | Align Log4j API/core deliberately and rerun regressions; no mathematical failure was inferred from fallback-logger warnings. | PENDING |
+| 3 | Publish through authenticated GitHub | Sandbox push dry-run failed: no HTTPS username/credential. Remote branch advanced beyond requested baseline. Rebase/cherry-pick on a separate branch, resolve conflicts and rerun Maven; never force-push over remote work. | BLOCKED: authentication |
+
+## Preserved falsifications
+
+- A faithful multiplicative embedding of a nonassociative octonionic algebra into an associative target is not reintroduced.
+- An additive parity fold is not relabelled multiplicative.
+- No DA/O result is copied from Two-Tier merely because both use native flows.

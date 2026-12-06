@@ -1,16 +1,17 @@
 package algebra.concrete;
 
-import algebra.imp.Algebra;
 import mathematics.numbers.TwoTierAssociatorOperatorAlgebra;
-import operations.IAbsOperation;
-import java.io.Serializable;
 
-/**
- * Registration for the Two-Tier associator operator calculation.
- */
-public final class TwoTierAssociatorRegistration implements OperationRegistration {
-    public TwoTierAssociatorRegistration() {
-        super("two_tier_associator", "Two-Tier Associator Operators", 
-               null, null, null, true, false, null);
+/** Native operation construction, not an implementation of the final registration descriptor. */
+public final class TwoTierAssociatorRegistration extends ConcreteAlgebra<TwoTierAssociatorOperatorAlgebra> {
+    private static final long serialVersionUID=1L;
+    public TwoTierAssociatorRegistration(ConcreteMathematics math) {
+        super(carrier("TwoTierTensorOperators",TwoTierAssociatorOperatorAlgebra.class,"Full rational binary/ternary operator equations",x->true),math.unit);
+        law("Binary derivations and ternary associator derivations are solved as distinct exact homogeneous systems; each is closed under the operator commutator.");
+        unaryFlat("associator-preservers",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::solve);
+        unaryFlat("ordinary-derivations",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::ordinaryDerivations);
+        unaryFlat("intersection",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::intersectWithDerivations);
+        unaryFlat("associator-image",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::getAssociatorBasis);
+        unary("lie-closed",algebra(),math.booleans.algebra(),false,TwoTierAssociatorOperatorAlgebra::isLieClosed);
     }
 }

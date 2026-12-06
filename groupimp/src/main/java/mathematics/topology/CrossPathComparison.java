@@ -1,6 +1,7 @@
 package mathematics.topology;
 
 import mathematics.linear.RationalMatrix;
+import java.util.Arrays;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -28,37 +29,28 @@ public final class CrossPathComparison {
      * Determines which CDT data induces a causal-set structure.
      */
     public boolean checkCdtToCstInduction() {
-        // Implementation would check if the simplicial incidence and 
-        // causal relations of the CDT triangulation can be mapped to 
-        // a valid causal set relation.
-        return true;
+        throw mathematics.core.MathFailure.undefined("UNRESOLVED: supply actual triangulation/order data and a labelled comparison map");
     }
 
     /**
      * Identifies information lost in the mapping from CDT to CST.
      */
     public List<String> identifyLostInformation() {
-        // Implementation would compare the invariants of the CDT triangulation
-        // with the invariants of the resulting causal set.
-        return Arrays.asList("Simplicial curvature", "Spatial volume profile");
+        throw mathematics.core.MathFailure.undefined("UNRESOLVED: information loss requires a defined map and fibre analysis");
     }
 
     /**
      * Determines if the induced algebraic actions agree between the two paths.
      */
     public boolean checkActionAgreement() {
-        // Implementation would compare the derived gauge algebras 
-        // from both the CDT and CST paths.
-        return true;
+        throw mathematics.core.MathFailure.undefined("UNRESOLVED: no structure-preserving relation between the path actions established");
     }
 
     /**
      * Investigates whether one can reconstruct the other from the implemented finite models.
      */
     public boolean checkReconstructibility() {
-        // Implementation would check if the causal-set invariants 
-        // are sufficient to reconstruct the CDT triangulation.
-        return false;
+        throw mathematics.core.MathFailure.undefined("UNRESOLVED: no reconstruction algorithm or impossibility proof");
     }
 
     public List<RationalMatrix> getCdtData() {

@@ -23,14 +23,17 @@ public final class DAOGaugeAlgebraVerification {
     private final List<RationalMatrix> colourGenerators;
     private final List<RationalMatrix> weakGenerators;
     private final RationalMatrix hypercharge;
-    private final int totalDimension = 16;
+    private final int totalDimension;
 
     public DAOGaugeAlgebraVerification(List<RationalMatrix> colour, 
                                       List<RationalMatrix> weak, 
                                       RationalMatrix y) {
-        this.colourGenerators = colour;
-        this.weakGenerators = weak;
+        if(colour==null || weak==null || y==null || y.rows()!=y.columns()) throw new IllegalArgumentException("Square representation matrices required");
+        this.totalDimension=y.rows();
+        this.colourGenerators = Collections.unmodifiableList(new ArrayList<>(colour));
+        this.weakGenerators = Collections.unmodifiableList(new ArrayList<>(weak));
         this.hypercharge = y;
+        for(RationalMatrix matrix:fullAlgebra()) if(matrix.rows()!=totalDimension || matrix.columns()!=totalDimension) throw new IllegalArgumentException("Representation dimensions differ");
     }
 
     /**
@@ -67,19 +70,16 @@ public final class DAOGaugeAlgebraVerification {
         for (RationalMatrix s : weakGenerators) {
             if (!commutator(s, hypercharge).isZero()) return false;
         }
-        return true;
+        return spanRank(fullAlgebra())==spanRank(colourGenerators)+spanRank(weakGenerators)+spanRank(Collections.singletonList(hypercharge));
     }
 
     /**
      * Checks if the representation is faithful (kernel is trivial).
      */
     public boolean isFaithful() {
-        for (RationalMatrix g : fullAlgebra()) {
-            if (!g.isZero() && g.trace().signum() == 0 && g.rank() == 0) {
-                // This is a simplified check; a full kernel analysis would be more robust.
-            }
-        }
-        return true;
+        // Faithful as a map from the formal vector space with the supplied list as basis.
+        // Does not assert that this formal domain is the physical SM Lie algebra.
+        return spanRank(fullAlgebra())==fullAlgebra().size();
     }
 
     private List<RationalMatrix> fullAlgebra() {
@@ -102,13 +102,13 @@ public final class DAOGaugeAlgebraVerification {
             }
         }
         RationalMatrix spanMatrix = new RationalMatrix(rows);
-        List<RationalVector> nullspace = spanMatrix.nullspace();
+        int actualRank = spanMatrix.rank();
         
         // Check if the matrix is in the span by seeing if it's in the nullspace of the 
         // orthogonal complement, or more simply, if rank(basis) == rank(basis + matrix).
         List<RationalMatrix> combined = new ArrayList<>(basis);
         combined.add(matrix);
-        return spanRank(combined) == dim;
+        return spanRank(combined) == actualRank;
     }
 
     private RationalMatrix commutator(RationalMatrix left, RationalMatrix right) {

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "AlgebraPhysicsFlows mathematical coverage",
   "baseline_commit": "ef1a9a548aea4ea75fc98d6798952f373de48da9",
-  "survey_date": "2026-11-22",
+  "survey_date": "2026-12-06",
   "scope": "An initial, explicitly scoped survey and tested implementation. Not a census of all mathematics and not a proof of universality.",
   "classification_basis": "Representation status applies only to each record's explicit scope. Catalog-only rows are initial triage, not established minimality results. Native registrations use Algebra and the existing operations interfaces; the optional Domain/Structure prototype does not execute those registrations. Implementation, empirical testing and mathematical proof are independent axes.",
   "sources": [
@@ -25305,6 +25305,136 @@
       "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION"
     },
     {
+      "id": "concrete-algebra.CCDRFinitePathAlgebra",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePathAlgebra",
+      "specification_section": 0,
+      "record_kind": "DOMAIN_OR_STRUCTURE",
+      "domain_A": null,
+      "domain_B": null,
+      "domain_C": "CCDRFinitePath",
+      "operation_signature": null,
+      "arity": null,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "Original Algebra with native operations; ConcreteMathematics installs registrations in the existing MathTool.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION"
+    },
+    {
+      "id": "concrete-algebra.DAOModuleDecompositionAlgebra",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOModuleDecompositionAlgebra",
+      "specification_section": 0,
+      "record_kind": "DOMAIN_OR_STRUCTURE",
+      "domain_A": null,
+      "domain_B": null,
+      "domain_C": "DAOJointModule",
+      "operation_signature": null,
+      "arity": null,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "Original Algebra with native operations; ConcreteMathematics installs registrations in the existing MathTool.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION"
+    },
+    {
       "id": "concrete-algebra.FiniteAdjunctionAlgebra",
       "mathematical_area": "Concrete MathTool algebras",
       "subfield": "FiniteAdjunctionAlgebra",
@@ -27972,12 +28102,14 @@
       "implementation_status": "IMPLEMENTED",
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -28012,7 +28144,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -30465,6 +30597,69 @@
         "reviewed_by": null,
         "version": "2",
         "date": "2026-09-28",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION"
+    },
+    {
+      "id": "concrete-algebra.TwoTierAssociatorRegistration",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierAssociatorRegistration",
+      "specification_section": 0,
+      "record_kind": "DOMAIN_OR_STRUCTURE",
+      "domain_A": null,
+      "domain_B": null,
+      "domain_C": "TwoTierTensorOperators",
+      "operation_signature": null,
+      "arity": null,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "Original Algebra with native operations; ConcreteMathematics installs registrations in the existing MathTool.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48267,12 +48462,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/ClosedOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -48307,7 +48504,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48348,12 +48545,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/ClosedOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -48388,7 +48587,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48429,12 +48628,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/ClosedOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -48469,7 +48670,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48509,12 +48710,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/OneOperandOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -48549,7 +48752,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48590,12 +48793,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/OneOperandOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -48630,7 +48835,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48670,12 +48875,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/CustomMemberOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -48710,7 +48917,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48751,12 +48958,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -48791,7 +49000,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48832,12 +49041,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/OneOperandOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -48872,7 +49083,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48913,12 +49124,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -48953,7 +49166,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -48994,12 +49207,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49034,7 +49249,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49076,12 +49291,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49116,7 +49333,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49158,12 +49375,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49198,7 +49417,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49240,12 +49459,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49280,7 +49501,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49322,12 +49543,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49362,7 +49585,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49404,12 +49627,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49444,7 +49669,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49486,12 +49711,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49526,7 +49753,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49566,12 +49793,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49606,7 +49835,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49646,12 +49875,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49686,7 +49917,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49727,12 +49958,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/CustomResultOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49767,7 +50000,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49808,12 +50041,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49848,7 +50083,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49889,12 +50124,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -49929,7 +50166,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -49970,12 +50207,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/OneOperandOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50010,7 +50249,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50051,12 +50290,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/OneOperandOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50091,7 +50332,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50132,12 +50373,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50172,7 +50415,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50213,12 +50456,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50253,7 +50498,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50294,12 +50539,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/OneOperandOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50334,7 +50581,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50375,12 +50622,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/OneOperandOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50415,7 +50664,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50456,12 +50705,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/OneOperandOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50496,7 +50747,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50537,12 +50788,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50577,7 +50830,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50618,12 +50871,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50658,7 +50913,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50699,12 +50954,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50739,7 +50996,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50780,12 +51037,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/MixedOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50820,7 +51079,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50861,12 +51120,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50901,7 +51162,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -50942,12 +51203,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -50982,7 +51245,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51023,12 +51286,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/CustomMemberOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51063,7 +51328,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51104,12 +51369,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51144,7 +51411,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51186,12 +51453,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51226,7 +51495,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51268,12 +51537,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/MixedFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51308,7 +51579,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51350,12 +51621,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/MixedFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51390,7 +51663,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51431,12 +51704,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/MixedOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51471,7 +51746,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51512,12 +51787,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51552,7 +51829,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51594,12 +51871,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/flat/OneOperandFlatOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51634,7 +51913,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51675,12 +51954,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/CustomMemberOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51715,7 +51996,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51756,12 +52037,14 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
         "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
         "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
         "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
         "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
         "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
@@ -51796,7 +52079,7 @@
         "generated_by_model": "not recorded",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-09-28",
+        "date": "2026-12-06",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -51808,6 +52091,172 @@
       "runtime_catalog": "ConcreteMathematics",
       "legacy_operation_name": "Mat(Q).companion",
       "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.Mat(Q).descend-operator",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "RationalMatrixFamily",
+      "concept": "Mat(Q).descend-operator",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Mat(Q)",
+      "domain_B": "Mat(Q)",
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Mat(Q) x Mat(Q) -> Mat(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Positive rectangular rational matrices with shape-checked operations and exact row-reduction bases; native operation Mat(Q).descend-operator",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "First input F is surjective and second input X is square on its source. Requires FX ker(F)=0; constructs the unique induced operator and verifies barX F=FX.",
+        "Shapes are stored explicitly. RREF uses exact rational row operations; bases preserve rank-nullity and declared coordinate dimensions.",
+        "Spectral arithmetic is exact over Q. Characteristic/minimal polynomials retain nonrational factors; eigenvalue enumeration and diagonalization remain over Q. Diagonalization emits P then D with A*P=P*D."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "IOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
+        "groupimp/src/main/java/operations/simple/ClosedOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
+        "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
+        "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
+        "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
+        "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
+        "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Dense exact matrices with positive row and column counts only; zero-sized matrices, sparse algorithms, general algebraic/complex eigenvalue representations and numerical error contracts are not supplied by this carrier.",
+        "Pseudoinverse and least-squares use exact rational arithmetic in the standard Euclidean inner products; no floating-point rank tolerance, weighted metric or approximation error estimate is provided.",
+        "Spectral and matrix polynomial operations require square dimension at most 32. Matrix polynomial evaluation and natural powers allow degree/exponent at most 10000. Each calculation shares 5000000 arithmetic work units across matrix products, diagonal shifts, power elimination and eigenspace reductions. Exceeding a cap raises IMPLEMENTATION_FAILURE, not a mathematical nonexistence result. Other matrix operations keep their existing scope.",
+        "Rational root search and root multiplicity accept degree at most 64. Search uses exact trial division of primitive integer coefficients with at most 100000 trial divisions, 100000 signed candidate pairs, 50000 divisors per coefficient, and 1000000 coefficient visits; it may fail for large coefficients even at degree two. Exhaustion raises IMPLEMENTATION_FAILURE and never yields a partial root list. Coefficient bit lengths are unbounded. These caps do not restrict existing polynomial arithmetic."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html",
+        "https://docs.sympy.org/latest/modules/matrices/matrices.html",
+        "https://docs.sympy.org/latest/modules/matrices/matrices.html",
+        "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix2.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
+        "implemented_by": "Codex",
+        "generated_by_model": "not recorded",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "Mat(Q).descend-operator",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "descend-operator",
+      "legacy_operation_interface": "IOperation"
+    },
+    {
+      "id": "concrete-operation.Mat(Q).operator-descends",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "RationalMatrixFamily",
+      "concept": "Mat(Q).operator-descends",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Mat(Q)",
+      "domain_B": "Mat(Q)",
+      "domain_C": "Boolean",
+      "operation_signature": "Mat(Q) x Mat(Q) -> Boolean",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Positive rectangular rational matrices with shape-checked operations and exact row-reduction bases; native operation Mat(Q).operator-descends",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Checks the exact kernel-invariance criterion for a square source endomorphism; descent construction additionally requires surjectivity onto the stated target.",
+        "Shapes are stored explicitly. RREF uses exact rational row operations; bases preserve rank-nullity and declared coordinate dimensions.",
+        "Spectral arithmetic is exact over Q. Characteristic/minimal polynomials retain nonrational factors; eigenvalue enumeration and diagonalization remain over Q. Diagonalization emits P then D with A*P=P*D."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ICustomResultOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
+        "groupimp/src/main/java/operations/simple/CustomResultOperation.java",
+        "groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java",
+        "groupimp/src/main/java/mathematics/calculus/RationalPolynomialRoots.java",
+        "groupimp/src/main/java/algebra/concrete/MatrixSpectralOperations.java",
+        "groupimp/src/main/java/mathematics/linear/RationalMatrixSpectral.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/operations/NativeRectangularLinearTest.java",
+        "groupimp/src/test/java/operations/NativeLeastSquaresTest.java",
+        "groupimp/src/test/java/operations/NativeSpectralLinearTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Dense exact matrices with positive row and column counts only; zero-sized matrices, sparse algorithms, general algebraic/complex eigenvalue representations and numerical error contracts are not supplied by this carrier.",
+        "Pseudoinverse and least-squares use exact rational arithmetic in the standard Euclidean inner products; no floating-point rank tolerance, weighted metric or approximation error estimate is provided.",
+        "Spectral and matrix polynomial operations require square dimension at most 32. Matrix polynomial evaluation and natural powers allow degree/exponent at most 10000. Each calculation shares 5000000 arithmetic work units across matrix products, diagonal shifts, power elimination and eigenspace reductions. Exceeding a cap raises IMPLEMENTATION_FAILURE, not a mathematical nonexistence result. Other matrix operations keep their existing scope.",
+        "Rational root search and root multiplicity accept degree at most 64. Search uses exact trial division of primitive integer coefficients with at most 100000 trial divisions, 100000 signed candidate pairs, 50000 divisors per coefficient, and 1000000 coefficient visits; it may fail for large coefficients even at degree two. Exhaustion raises IMPLEMENTATION_FAILURE and never yields a partial root list. Coefficient bit lengths are unbounded. These caps do not restrict existing polynomial arithmetic."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html",
+        "https://docs.sympy.org/latest/modules/matrices/matrices.html",
+        "https://docs.sympy.org/latest/modules/matrices/matrices.html",
+        "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix2.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/RationalMatrixFamily.java",
+        "implemented_by": "Codex",
+        "generated_by_model": "not recorded",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "Mat(Q).operator-descends",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "operator-descends",
+      "legacy_operation_interface": "ICustomResultOperation"
     },
     {
       "id": "concrete-operation.Affine(Q).solve",
@@ -79226,6 +79675,1440 @@
       "runtime_catalog": "ConcreteMathematics",
       "legacy_operation_name": "FiniteCocone.opposite-cone",
       "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.analyze",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.analyze",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOJointModule",
+      "domain_B": null,
+      "domain_C": "DAOJointModuleResult",
+      "operation_signature": "DAOJointModule -> DAOJointModuleResult",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.analyze",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Input is a nonempty list of equal-size square rational generators. Unsplit blocks can have UNRESOLVED irreducibility; no physical matter interpretation is inferred."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "DAOJointModule.analyze",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "analyze",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.commutant",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.commutant",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOJointModule",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "DAOJointModule -> List(Mat(Q))",
+      "arity": 1,
+      "scalar_or_flat": "LIST",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.commutant",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Solves every DG-GD equation exactly; outputs are operators, not subspace bases.",
+        "Finite ordered wrapped results; duplicates and empty lists are retained."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferFlatOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "DAOJointModule.commutant",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "commutant",
+      "legacy_operation_interface": "ITransferFlatOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.invariant-subspaces",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.invariant-subspaces",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOJointModule",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "DAOJointModule -> List(Mat(Q))",
+      "arity": 1,
+      "scalar_or_flat": "LIST",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.invariant-subspaces",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Constructs invariant rational blocks whose concatenation is invertible; not a guaranteed irreducible decomposition.",
+        "Finite ordered wrapped results; duplicates and empty lists are retained."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferFlatOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "DAOJointModule.invariant-subspaces",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "invariant-subspaces",
+      "legacy_operation_interface": "ITransferFlatOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.factor-preserves-metric",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.factor-preserves-metric",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOCompactFactorSelection",
+      "domain_B": "N",
+      "domain_C": "Boolean",
+      "operation_signature": "DAOCompactFactorSelection x N -> Boolean",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.factor-preserves-metric",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "The selected index must identify one of the three constructed factors; tests X^T G+GX=0 on actual matrices."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "IUnsafeOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/MixedOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "DAOJointModule.factor-preserves-metric",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.factor-preserves-metric",
+      "legacy_operation_interface": "IUnsafeOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.factor-preserves-complex-structure",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.factor-preserves-complex-structure",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOCompactFactorSelection",
+      "domain_B": "N",
+      "domain_C": "Boolean",
+      "operation_signature": "DAOCompactFactorSelection x N -> Boolean",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.factor-preserves-complex-structure",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Valid factor index; tests commutation with the distinguished J, not uniqueness under all automorphisms."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "IUnsafeOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/MixedOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "DAOJointModule.factor-preserves-complex-structure",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.factor-preserves-complex-structure",
+      "legacy_operation_interface": "IUnsafeOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.factor-preserves-singlet",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.factor-preserves-singlet",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOCompactFactorSelection",
+      "domain_B": "N",
+      "domain_C": "Boolean",
+      "operation_signature": "DAOCompactFactorSelection x N -> Boolean",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.factor-preserves-singlet",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Valid factor index; checks (I-P)XP=0 for the actual singlet projector."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "IUnsafeOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/MixedOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "DAOJointModule.factor-preserves-singlet",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.factor-preserves-singlet",
+      "legacy_operation_interface": "IUnsafeOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.gauge-lie-closed",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.gauge-lie-closed",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOGaugeActionAudit",
+      "domain_B": null,
+      "domain_C": "Boolean",
+      "operation_signature": "DAOGaugeActionAudit -> Boolean",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.gauge-lie-closed",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "DAOJointModule.gauge-lie-closed",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.gauge-lie-closed",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.gauge-direct-sum",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.gauge-direct-sum",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOGaugeActionAudit",
+      "domain_B": null,
+      "domain_C": "Boolean",
+      "operation_signature": "DAOGaugeActionAudit -> Boolean",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.gauge-direct-sum",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "DAOJointModule.gauge-direct-sum",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.gauge-direct-sum",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.gauge-formal-faithful",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.gauge-formal-faithful",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOGaugeActionAudit",
+      "domain_B": null,
+      "domain_C": "Boolean",
+      "operation_signature": "DAOGaugeActionAudit -> Boolean",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.gauge-formal-faithful",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "DAOJointModule.gauge-formal-faithful",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.gauge-formal-faithful",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.anomaly-traces",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.anomaly-traces",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOAnomalyTraceAudit",
+      "domain_B": null,
+      "domain_C": "DAOAnomalyTraceResult",
+      "operation_signature": "DAOAnomalyTraceAudit -> List(DAOAnomalyTraceResult)",
+      "arity": 1,
+      "scalar_or_flat": "LIST",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.anomaly-traces",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Supplied same-size matrices; returns all mixed tensor components. Physical chiral representation matching remains unresolved.",
+        "Finite ordered wrapped results; duplicates and empty lists are retained."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferFlatOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "DAOJointModule.anomaly-traces",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.anomaly-traces",
+      "legacy_operation_interface": "ITransferFlatOperation"
+    },
+    {
+      "id": "concrete-operation.TwoTierTensorOperators.associator-preservers",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierTensorOperators.associator-preservers",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "TwoTierTensorOperators",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "TwoTierTensorOperators -> List(Mat(Q))",
+      "arity": 1,
+      "scalar_or_flat": "LIST",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification; native operation TwoTierTensorOperators.associator-preservers",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Full rational endomorphism space of the implemented boundary. Signed XOR grading is checked against all basis products before tensor reduction.",
+        "Finite ordered wrapped results; duplicates and empty lists are retained."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferFlatOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "TwoTierTensorOperators.associator-preservers",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "associator-preservers",
+      "legacy_operation_interface": "ITransferFlatOperation"
+    },
+    {
+      "id": "concrete-operation.TwoTierTensorOperators.ordinary-derivations",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierTensorOperators.ordinary-derivations",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "TwoTierTensorOperators",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "TwoTierTensorOperators -> List(Mat(Q))",
+      "arity": 1,
+      "scalar_or_flat": "LIST",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification; native operation TwoTierTensorOperators.ordinary-derivations",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Solves the binary Leibniz identity, distinct from the ternary associator identity.",
+        "Finite ordered wrapped results; duplicates and empty lists are retained."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferFlatOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "TwoTierTensorOperators.ordinary-derivations",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "ordinary-derivations",
+      "legacy_operation_interface": "ITransferFlatOperation"
+    },
+    {
+      "id": "concrete-operation.TwoTierTensorOperators.intersection",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierTensorOperators.intersection",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "TwoTierTensorOperators",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "TwoTierTensorOperators -> List(Mat(Q))",
+      "arity": 1,
+      "scalar_or_flat": "LIST",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification; native operation TwoTierTensorOperators.intersection",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Solves the combined binary and ternary system; no hardcoded dimension.",
+        "Finite ordered wrapped results; duplicates and empty lists are retained."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferFlatOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "TwoTierTensorOperators.intersection",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "intersection",
+      "legacy_operation_interface": "ITransferFlatOperation"
+    },
+    {
+      "id": "concrete-operation.TwoTierTensorOperators.associator-image",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierTensorOperators.associator-image",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "TwoTierTensorOperators",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "TwoTierTensorOperators -> List(Mat(Q))",
+      "arity": 1,
+      "scalar_or_flat": "LIST",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification; native operation TwoTierTensorOperators.associator-image",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Basis of the image span of all associators in the algebra, not an operator-space basis.",
+        "Finite ordered wrapped results; duplicates and empty lists are retained."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferFlatOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "TwoTierTensorOperators.associator-image",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "associator-image",
+      "legacy_operation_interface": "ITransferFlatOperation"
+    },
+    {
+      "id": "concrete-operation.TwoTierTensorOperators.lie-closed",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierTensorOperators.lie-closed",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "TwoTierTensorOperators",
+      "domain_B": null,
+      "domain_C": "Boolean",
+      "operation_signature": "TwoTierTensorOperators -> Boolean",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification; native operation TwoTierTensorOperators.lie-closed",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Every pairwise operator bracket is tested for membership in the solved exact space."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "TwoTierTensorOperators.lie-closed",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "lie-closed",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.analyze",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.analyze",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CCDRFinitePath",
+      "domain_B": null,
+      "domain_C": "CCDRFinitePathResult",
+      "operation_signature": "CCDRFinitePath -> CCDRFinitePathResult",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.analyze",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Typed finite CDT/CST/CFS data plus exactly one independent algebra input. Does not derive a coupling or continuum limit."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.analyze",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "analyze",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.finite-operator",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.finite-operator",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CCDRFinitePath",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "CCDRFinitePath -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.finite-operator",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "CDT uses finite cochain Hodge-Dirac with positive boundary sizes; CST uses skew link operator on a nonempty order; CFS uses a weight Hessian at fixed support. These operators are not identified across paths."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.finite-operator",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "finite-operator",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.rg-fixed-points",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.rg-fixed-points",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "SuppliedAffineRGMap",
+      "domain_B": null,
+      "domain_C": "Affine(Q)",
+      "operation_signature": "SuppliedAffineRGMap -> Affine(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.rg-fixed-points",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Requires an explicitly supplied affine map g'=Ag+b and scale-step definition. Fixed points are not a derived CDT RG flow or continuum proof."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.rg-fixed-points",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.rg-fixed-points",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.rg-jacobian",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.rg-jacobian",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "SuppliedAffineRGMap",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "SuppliedAffineRGMap -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.rg-jacobian",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Returns A for the supplied affine map only."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.rg-jacobian",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.rg-jacobian",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.rg-step",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.rg-step",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "SuppliedAffineRGMap",
+      "domain_B": "Vec(Q)",
+      "domain_C": "Vec(Q)",
+      "operation_signature": "SuppliedAffineRGMap x Vec(Q) -> Vec(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.rg-step",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Requires the supplied affine map and a vector of matching coupling dimension."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ILeftProjectionOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-06",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.rg-step",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.rg-step",
+      "legacy_operation_interface": "ILeftProjectionOperation"
     },
     {
       "id": "concrete-operation.Q(zeta_12).add",
@@ -177978,6 +179861,9 @@
         "CoverMap.target-sum-homology",
         "CoverMap.union-cohomology-map",
         "CoverMap.union-homology-map",
+        "DAOJointModule.factor-preserves-complex-structure",
+        "DAOJointModule.factor-preserves-metric",
+        "DAOJointModule.factor-preserves-singlet",
         "Exterior(Q).ambient-dimension",
         "Exterior(Q).basis-masks",
         "Exterior(Q).degrees",
@@ -178857,6 +180743,12 @@
         "CoverMap.contiguous",
         "CoverMap.equal",
         "CoverMap.is-isomorphism",
+        "DAOJointModule.factor-preserves-complex-structure",
+        "DAOJointModule.factor-preserves-metric",
+        "DAOJointModule.factor-preserves-singlet",
+        "DAOJointModule.gauge-direct-sum",
+        "DAOJointModule.gauge-formal-faithful",
+        "DAOJointModule.gauge-lie-closed",
         "DixonZ2(Q).equal",
         "DixonZ2(Q).equal-zero",
         "DixonZ2(Q).idempotent",
@@ -178922,6 +180814,7 @@
         "IntegralHomology.is-cycle",
         "Mat(Q).equal",
         "Mat(Q).is-diagonalizable-over-q",
+        "Mat(Q).operator-descends",
         "Mat(Z).equal",
         "Mat(Z).has-integer-solution",
         "Mat2(Q).is-diagonalizable-over-q",
@@ -178994,6 +180887,7 @@
         "TripleMap.contiguous",
         "TripleMap.equal",
         "TripleMap.is-isomorphism",
+        "TwoTierTensorOperators.lie-closed",
         "Vec(Z).equal",
         "Z.equal",
         "Z.greater",
@@ -180721,6 +182615,7 @@
         "Affine(Q).minimum-norm",
         "Affine(Q).particular",
         "Affine(Q).solve",
+        "CCDRFinitePath.rg-step",
         "DixonZ2(Q).from-vector",
         "DixonZ2(Q).to-vector",
         "Exterior(Q).from-vector",
@@ -180816,6 +182711,10 @@
       "supported_operations": [
         "Affine(Q).least-squares",
         "Affine(Q).solve",
+        "CCDRFinitePath.finite-operator",
+        "CCDRFinitePath.rg-jacobian",
+        "DAOJointModule.commutant",
+        "DAOJointModule.invariant-subspaces",
         "DixonZ2(Q).from-left-multiplication-matrix",
         "DixonZ2(Q).group-idempotent-minus-left-projector",
         "DixonZ2(Q).group-idempotent-plus-left-projector",
@@ -180838,6 +182737,7 @@
         "Mat(Q).column-space-basis",
         "Mat(Q).columns",
         "Mat(Q).companion",
+        "Mat(Q).descend-operator",
         "Mat(Q).determinant",
         "Mat(Q).diagonalize-over-q",
         "Mat(Q).eigenspace-basis",
@@ -180857,6 +182757,7 @@
         "Mat(Q).negate",
         "Mat(Q).nullity",
         "Mat(Q).nullspace-basis",
+        "Mat(Q).operator-descends",
         "Mat(Q).pivot-columns",
         "Mat(Q).pow",
         "Mat(Q).project-column",
@@ -180884,7 +182785,11 @@
         "PolynomialMap(Q).jacobian-at",
         "PolynomialMap(Q).linear-part",
         "Tensor(Q).from-matrix",
-        "Tensor(Q).to-matrix"
+        "Tensor(Q).to-matrix",
+        "TwoTierTensorOperators.associator-image",
+        "TwoTierTensorOperators.associator-preservers",
+        "TwoTierTensorOperators.intersection",
+        "TwoTierTensorOperators.ordinary-derivations"
       ],
       "invariants": [
         "Positive row and column counts",
@@ -180936,7 +182841,8 @@
         "Affine(Q).least-squares",
         "Affine(Q).minimum-norm",
         "Affine(Q).particular",
-        "Affine(Q).solve"
+        "Affine(Q).solve",
+        "CCDRFinitePath.rg-fixed-points"
       ],
       "invariants": [
         "Retained positive ambient dimension",

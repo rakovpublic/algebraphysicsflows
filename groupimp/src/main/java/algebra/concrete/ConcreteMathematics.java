@@ -92,6 +92,9 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final PolynomialCellAlgebra polynomialCells;
     public final PolynomialChainAlgebra polynomialChains;
     public final List<PrimeField> primeFields;
+    public final DAOModuleDecompositionAlgebra daoModules;
+    public final TwoTierAssociatorRegistration twoTierOperators;
+    public final CCDRFinitePathAlgebra ccdrFinitePaths;
     public final MathTool mathTool=new MathTool("concrete-mathematics");
     private final List<ConcreteAlgebra<?>> algebras;
     private final Map<String,OperationRegistration> operations=new LinkedHashMap<>();
@@ -167,6 +170,10 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         booleans.connectScalars(naturals,integers,rationals,complexRationals,quaternions,imaginaries,octonions,dixonZ2,twistedHahnMalcevNeumann,cyclotomics,twistedLattice,polynomials,rationalFunctions,
                 tensors,matrices,residues,primeFields);
         List<ConcreteAlgebra<?>> values=new ArrayList<>(Arrays.asList(booleans,naturals,integers,rationals,complexRationals,imaginaries,octonions,dixonZ2,twistedHahnMalcevNeumann,vectors,matrices,finiteVectors,rectangularMatrices,affineSpaces,tensors,exterior,quaternions,polynomials,rationalFunctions,integerSets,samples,integerProbabilities,complexes,integerRelations,permutations,residues,integerFunctions,categories,functors,naturalTransformations,equivalences,adjunctions,cones,cocones));
+        daoModules=new DAOModuleDecompositionAlgebra(this);
+        twoTierOperators=new TwoTierAssociatorRegistration(this);
+        ccdrFinitePaths=new CCDRFinitePathAlgebra(this);
+        values.add(daoModules); values.add(twoTierOperators); values.add(ccdrFinitePaths);
         values.add(cyclotomics); values.add(twistedLattice);
         values.add(multivariatePolynomials); values.add(polynomialMaps);
         values.add(polynomialForms);

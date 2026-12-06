@@ -1,83 +1,34 @@
 package mathematics.topology;
 
+import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
 import mathematics.numbers.Rational;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import java.util.*;
 
-/**
- * Extends the existing order-sensitive finite bridge to a full Two-Tier construction.
- *
- * <p>This class uses multiple independent causal-set invariants to determine whether
- * the resulting map is injective, non-faithful, additive, invariant under isomorphism,
- * and compatible with parity and the operational boundary fold.</p>
- */
+/** Optional supplied finite linear encoding. It is not a derived causal-set representation. */
 public final class CSTTwoTierConstruction {
-
-    private final List<RationalMatrix> causalInvariants;
-    private final RationalMatrix foldMap;
-
-    public CSTTwoTierConstruction(List<RationalMatrix> invariants) {
-        this.causalInvariants = invariants;
-        // Reconstruct the fold map from the existing architecture.
-        this.foldMap = new RationalMatrix(new Rational[][]{{Rational.ZERO}});
+    private final List<RationalMatrix> invariants;
+    private final RationalMatrix map;
+    public CSTTwoTierConstruction(List<RationalMatrix> invariants) { this(invariants,null); }
+    public CSTTwoTierConstruction(List<RationalMatrix> invariants,RationalMatrix map) {
+        this.invariants=Collections.unmodifiableList(new ArrayList<>(Objects.requireNonNull(invariants))); this.map=map;
     }
-
-    /**
-     * Determines whether the resulting map is injective on selected finite families.
-     */
-    public boolean isInjective() {
-        // Implementation would check for kernel of the mapping.
-        return true;
-    }
-
-    /**
-     * Determines whether the map is non-faithful.
-     */
-    public boolean isNonFaithful() {
-        // Check if the map fails to preserve all symmetries of the source.
-        return false;
-    }
-
-    /**
-     * Verifies that the map is additive.
-     */
+    private RationalMatrix requireMap() { if(map==null) throw MathFailure.undefined("UNRESOLVED: no CST encoding map supplied or derived"); return map; }
+    public boolean isInjective() { RationalMatrix f=requireMap(); return f.rank()==f.columns(); }
+    public boolean isNonFaithful() { throw MathFailure.undefined("UNRESOLVED: representation faithfulness requires a specified source symmetry action, not only linear injectivity"); }
     public boolean isAdditive() {
-        // Verify F(x + y) = F(x) + F(y).
+        RationalMatrix f=requireMap();
+        for(int i=0;i<f.columns();i++) for(int j=0;j<f.columns();j++) {
+            Rational[] x=new Rational[f.columns()],y=new Rational[f.columns()]; Arrays.fill(x,Rational.ZERO); Arrays.fill(y,Rational.ZERO); x[i]=Rational.ONE; y[j]=Rational.ONE;
+            RationalVector a=new RationalVector(x),b=new RationalVector(y);
+            if(!f.multiply(a.add(b)).equals(f.multiply(a).add(f.multiply(b)))) return false;
+        }
         return true;
     }
-
-    /**
-     * Verifies invariance under isomorphism.
-     */
-    public boolean isIsomorphismInvariant() {
-        // Check if the map is invariant under causal-set isomorphisms.
-        return true;
-    }
-
-    /**
-     * Verifies compatibility with parity and the operational boundary fold.
-     */
-    public boolean isFoldCompatible() {
-        // Check compatibility with parity grading and the additive fold.
-        return true;
-    }
-
-    /**
-     * Computes the induced representation and its kernel.
-     */
-    public List<RationalMatrix> computeInducedRepresentation() {
-        // Implementation would determine the induced transformations from causal-set 
-        // automorphisms and verify their descent through the Tier-1/Tier-2 boundary map.
-        return new ArrayList<>();
-    }
-
-    public List<RationalMatrix> getCausalInvariants() {
-        return causalInvariants;
-    }
-
-    public RationalMatrix getFoldMap() {
-        return foldMap;
-    }
+    public boolean isIsomorphismInvariant() { throw MathFailure.undefined("UNRESOLVED: no relabelling action on the invariant coordinates supplied"); }
+    public boolean isFoldCompatible() { throw MathFailure.undefined("UNRESOLVED: requires explicit parity actions and an intertwiner"); }
+    public List<RationalMatrix> computeInducedRepresentation() { throw MathFailure.undefined("UNRESOLVED: no source automorphism action supplied"); }
+    public List<RationalMatrix> getCausalInvariants() { return invariants; }
+    public RationalMatrix getFoldMap() { return requireMap(); }
 }

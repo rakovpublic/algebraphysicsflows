@@ -160,6 +160,18 @@ public final class DAOModuleDecomposition {
         return metric;
     }
 
+    /** Actual ambient occupation-basis columns, not an inferred minimal-ideal claim. */
+    public List<RationalMatrix> getOccupationBasis() {
+        RationalMatrix b=HistoricalIdealInvariance.model().basis();
+        List<RationalMatrix> result=new ArrayList<>();
+        for(int c=0;c<b.columns();c++) {
+            Rational[][] column=new Rational[b.rows()][1];
+            for(int r=0;r<b.rows();r++) column[r][0]=b.get(r,c);
+            result.add(new RationalMatrix(column));
+        }
+        return Collections.unmodifiableList(result);
+    }
+
     public List<RationalMatrix> commutantBasis() {
         return commutant;
     }

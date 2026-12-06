@@ -1,78 +1,36 @@
 package mathematics.numbers;
 
 import mathematics.linear.RationalMatrix;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import java.util.*;
 
-/**
- * Investigates the automorphism group and stabilizer structures of the Two-Tier algebra.
- *
- * <p>This class computes the automorphisms that preserve the various structural components:
- * - The nucleus (N)
- * - The center (Z)
- * - The complex structure J
- * - The parity grading</p>
+/** Automorphism tests are multiplicative, not commutant calculations.
+ * The dimension reported is that of the algebraic automorphism group's tangent Lie algebra
+ * in characteristic zero; disconnected components are not classified here.
  */
 public final class TwoTierAutomorphismAnalysis {
-
-    private final TwoTierAlgebra algebra;
-
-    public TwoTierAutomorphismAnalysis() {
-        this.algebra = new TwoTierAlgebra(new RationalDixonZ2());
+    private final TwoTierAlgebra algebra=new TwoTierAlgebra();
+    private final TwoTierAssociatorOperatorAlgebra operators=new TwoTierAssociatorOperatorAlgebra();
+    public int getAutomorphismDimension() { return operators.ordinaryDerivations().size(); }
+    public boolean isAutomorphism(RationalMatrix t) {
+        int n=TwoTierAlgebra.DIMENSION;
+        if(t.rows()!=n || t.columns()!=n || t.rank()!=n) return false;
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) {
+            int p=TwoTierAlgebra.productBasisIndex(i,j),s=TwoTierAlgebra.productBasisSign(i,j);
+            RationalDixonZ2 left=RationalDixonZ2.fromVector(t.column(p).scale(Rational.of(s)));
+            RationalDixonZ2 right=RationalDixonZ2.fromVector(t.column(i)).multiply(RationalDixonZ2.fromVector(t.column(j)));
+            if(!left.equals(right)) return false;
+        }
+        return true;
     }
-
-    /**
-     * Computes the dimension of the automorphism group (or its Lie algebra).
-     * This is done by solving for linear maps T such that T(ab) = T(a)T(b).
-     */
-    public int getAutomorphismDimension() {
-        // For a dim=64 algebra, this is a system of 64^2 equations on 64^2 variables.
-        // We use the pre-computed dimensions from ACTION_052 as a baseline.
-        return algebra.getCommutantDimension();
-    }
-
-    /**
-     * Determines which automorphisms preserve the nucleus.
-     */
-    public boolean preservesNucleus() {
-        // Check if T(N) \subseteq N
-        return true; // To be verified
-    }
-
-    /**
-     * Determines which automorphisms preserve the center.
-     */
-    public boolean preservesCenter() {
-        // Check if T(Z) \subseteq Z
-        return true; // To be verified
-    }
-
-    /**
-     * Determines which automorphisms preserve the complex structure J.
-     */
-    public boolean preservesComplexStructure() {
-        // Check if T(J) = J
-        return true; // To be verified
-    }
-
-    /**
-     * Computes the stabilizer of the distinguished complex scalar.
-     */
+    public boolean preservesNucleus() { throw mathematics.core.MathFailure.undefined("UNRESOLVED: supply a particular automorphism to test"); }
+    public boolean preservesCenter() { throw mathematics.core.MathFailure.undefined("UNRESOLVED: supply a particular automorphism to test"); }
+    public boolean preservesComplexStructure() { throw mathematics.core.MathFailure.undefined("UNRESOLVED: supply a particular automorphism to test"); }
     public int getCenterStabilizerDimension() {
-        // The center is 2D (R x C). The stabilizer is the subgroup fixing these.
-        return algebra.getCenterDimension();
+        List<RationalMatrix> ds=operators.ordinaryDerivations(); if(ds.isEmpty()) return 0;
+        Rational[][] constraints=new Rational[TwoTierAlgebra.DIMENSION][ds.size()];
+        for(int r=0;r<constraints.length;r++) for(int c=0;c<ds.size();c++) constraints[r][c]=ds.get(c).get(r,1);
+        return ds.size()-new RationalMatrix(constraints).rank();
     }
-
-    /**
-     * Identifies the automorphisms that preserve the octonion-derived structures.
-     */
-    public List<RationalMatrix> getOctonionStabilizers() {
-        // This relates to the octonionAssociatorBasis and its span dimension.
-        return new ArrayList<>();
-    }
-
-    public TwoTierAlgebra getAlgebra() {
-        return algebra;
-    }
+    public List<RationalMatrix> getOctonionStabilizers() { throw mathematics.core.MathFailure.undefined("UNRESOLVED: specify the octonionic structures to stabilize"); }
+    public TwoTierAlgebra getAlgebra() { return algebra; }
 }

@@ -1,65 +1,44 @@
-# Architecture Map: CCDR Standard Model Derivation Audit
+# Source-grounded native architecture map
 
-## Repository Overview
-- **Core Algebra**: `groupimp/src/main/java/org/algebraphysics/algebra`
-- **Mathematical Definitions**: `groupimp/src/main/java/mathematics/`
-- **Operations**: `groupimp/src/main/java/org/algebraphysics/operations`
-- **Verification Infrastructure**: `groupimp/src/test/java/` and `docs/`
+Baseline: `b306bac737bf05fafef3a4ba67ed00b2f6f10cc5` on the history of `ccdr-derivation-audit`.
 
-## Module Boundaries & Responsibilities
-- **Mathematical Foundations**: Abstract carriers, exact rational arithmetic, and basic algebraic properties (e.g., `RationalDixonZ2`).
-- **Algebraic Constructions**: Specific algebras (Dixon, Octonion, Twisted Hahn) and their specific generators/idempotents.
-- **Representation Theory**: Module actions, stabilizer restrictions, and Casimir operators.
-- **Physical Interpretation**: SM assignments (charges, generations), spectral triple components (Dirac, Higgs), and cosmological/phenomenological mapping.
+## Actual execution chain
 
-## Proposed Change Locations (Audit Target)
-- **Dixon Minimal Left Ideal**: Verification of the 16-dimensional occupation basis.
-- **Color/Weak Modules**: Verification of `RestrictedColorStabilizer` and `HistoricalWeakSector`.
-- **Spectral Triple**: Verification of `DiracGaugeCompatibility` and `OneLoopRGEFlow`.
+1. **Carrier:** `algebra.imp.Algebra<T>` is a final concrete class. Its membership predicate, builder and operation maps represent one actual carrier. It is not an interface.
+2. **Concrete construction:** `algebra.concrete.ConcreteAlgebra<T>` constructs a carrier and supporting carriers, describes registrations and supplies native operation implementations. No `AlgebraBuilder` interface is required or introduced.
+3. **Registration:** `algebra.concrete.OperationRegistration` is a final descriptor, not an interface. The existing `unary`, `binary` and `unaryFlat` helpers retain operand/result Algebra instances and scalar/list semantics. Different-result binary operations are native unsafe operations; this does not mean unchecked mathematics.
+4. **Initialization:** `ConcreteMathematics` constructs the existing concrete algebras and installs their registrations into the original `MathTool`, through the existing `IMathToolInitializer` mechanism. New fields are `daoModules`, `twoTierOperators` and `ccdrFinitePaths`. There is no second registry or execution engine.
+5. **Invocation:** `MathTool` resolves registered operation identifiers against the original carrier instances. `Algebra.buildAlgebraItem` provides native items. `ConcreteMathematics.flow(...)` creates the existing typed flow.
+6. **Flows:** `algebraflow.imp.AlgebraFlow` implements `IAlgebraFlow`. The repaired `DAOModuleFlow` and `TwoTierFlow` are thin typed facades returning the existing interface, not implementations of an invented execute contract.
+7. **Results:** Scalars and lists are wrapped as native `IAlgebraItem` results. `collectAlgebraItems()` retains typed mathematical objects; `collect()` is textual. Mathematical domain failures use the existing `MathFailure` mechanism. Decomposition and finite-path results separately retain verified properties and unresolved scientific claims.
+8. **Tests:** Instantiate `ConcreteMathematics`, construct native items or typed flows, invoke registered operations and check actual returned matrices/identities. The existing runtime catalog test remains in place.
 
-## Architectural Constraints
-- No hardcoded SM assignments in algebraic identities.
-- Exact rational arithmetic throughout the derivation.
-- Strict separation of "Algebraic Fact" vs "Physical Interpretation".
-- No "force-fitting" of results (if a result is a no-go, document it as such).
+## Important method distinctions
 
----
+- Items: `performAlgebraTransfer`, `performAlgebraFlatTransfer`, `performUnsafeOperation<K,V>` (K is result type, V is second operand).
+- Flows: `performAlgebraTransfer`, `performFlatAlgebraTransfer`, `performAlgebraUnsafe`.
+- Supporting-carrier operations in the DAO wrapper use full identifiers such as `DAOJointModule.factor-preserves-metric`.
+- Native matrix type is `mathematics.linear.RationalMatrix`; rational scalars are `mathematics.numbers.Rational`.
 
-# Source-Verified Architecture Map
+## Source locations and repaired contracts
 
-## Approach A: DA/O (Octonionic Division Algebra)
+| Responsibility | Production source |
+|---|---|
+| Carrier and execution | `groupimp/src/main/java/algebra/imp/{Algebra,MathTool}.java` |
+| Construction and registration | `groupimp/src/main/java/algebra/concrete/{ConcreteAlgebra,OperationRegistration,ConcreteMathematics}.java` |
+| Flow contract | `groupimp/src/main/java/algebraflow/IAlgebraFlow.java`, `.../imp/AlgebraFlow.java` |
+| DAO native operations | `.../algebra/concrete/DAOModuleDecompositionAlgebra.java` |
+| Two-Tier native operations | `.../algebra/concrete/TwoTierAssociatorRegistration.java` |
+| Six finite combinations and supplied RG | `.../algebra/concrete/CCDRFinitePathAlgebra.java` |
+| Supplied-map operator descent | `.../algebra/concrete/RationalMatrixFamily.java` |
+| Mathematical algorithms | `.../mathematics/numbers`, `.../mathematics/linear`, `.../mathematics/topology` |
 
-| Class | Responsibility | Mathematical Operation | Production Usage | Associated Tests | Missing/Incomplete |
-|---|---|---|---|---|---|
-| `RationalOctonion` | Carrier object for the 8D Cayley-Dickson basis. | Coordinates, norm, conjugation, real/imaginary parts. | Core carrier for DA/O. | `NativeOctonionAlgebraTest` | None identified. |
-| `RationalOctonionAlgebra` | The primary octonionic algebra implementation. | Nonassociative multiplication, division, left-multiplication matrix. | Basis for DA/O derivations and representations. | `NativeOctonionAlgebraTest` | None identified. |
-| `RationalDixonZ2Algebra` | Implementation of the crossed product $(Q(i) \otimes H(Q) \otimes O(Q)) \rtimes \mathbb{Z}_2$. | Nonassociative multiplication with $\alpha$ involution. | Basis for Dixon-related constructions. | `NativeDixonZ2AlgebraTest` | None identified. |
-| `RationalOctonionDerivations` | Inner derivations $D_{ab}=[L_a,L_b]+[L_a,R_b]+[R_a,R_b]$ of $\mathbb{O}(\mathbb{Q})$. | Exact 8x8 rational derivations; $su(3)$ stabilizer candidates fixing $l=e_4$; quaternion adjoint generators; $u(1)$ phase generator. | Supplies the DA/O derivation and stabilizer candidates. | `RationalOctonionDerivationsTest`, `DAO_GaugeEmergenceTest` | Does not by itself construct a gauge representation or a Standard Model derivation. |
-| `OctonionDerivationAlgebra` | Exact structure of $\operatorname{Der}(\mathbb{O})$. | 21 inner derivations, span 14, closure, Jacobi, compact trace form, 8-dimensional compact $su(3)$ stabilizer, Casimir $4/3$. | Verifies the DA/O Lie-algebra layer. | `OctonionDerivationAlgebraTest` | None for the finite derivation algebra. |
-| `RationalOctonionRepresentationLift` | **Supplied** block-diagonal 16x16 consistency module. | Places supplied $su(3)$, $su(2)$, $u(1)$ generators in disjoint blocks. | Consistency check only; the cross-block commutators vanish by construction. | `DAO_GaugeEmergenceTest` | Not derived from $\operatorname{Der}(\mathbb{O})$ or $\operatorname{Der}(A)$; no embedding into the Two-Tier algebra. |
-| `DixonMinimalLeftIdeal` | Construction of a minimal left ideal. | Representation space for fermions. | Occupation-space construction. | None identified. | Proof of 16 states pending. |
+The incompatible `implements Algebra`, `implements OperationRegistration`, assumed builders, wrong matrix imports and fake flow contracts were removed at their source. The public flow entry points and compatibility facades remain, but delegate to the real architecture.
 
-## Approach B: Two-Tier Hybrid Algebra
+## Exact primitives reused
 
-| Class | Responsibility | Mathematical Operation | Production Usage | Associated Tests | Missing/Incomplete |
-|---|---|---|---|---|---|
-| `RationalTwistedHahnSeries` | Represented rational-function subring of the twisted Hahn completion. | Twisted multiplication; restricted quaternion-slice maps `toDixonZ2` and `projectChi5ToOneInDixon` (t=1). | Tier-1 represented subring. | `TwistedHahnMalcevNeumannStructureTest` | No general additive map from this subring to all 128 Dixon coordinates. |
-| `RationalTwistedLatticeAlgebra` | Finite-support twisted skew group algebra $H(\mathbb{Q})*_{\sigma,\tau}\mathbb{Z}^N$. | Exact lattice multiplication, cocycle, and the operational boundary fold `foldParityClassesToDixonBoundary`. | Finite-support Tier-1 carrier of the additive boundary fold. | `TwoTierBoundaryFoldTest`, `CCDRDerivationUpgradeTest` | Finite-support only; not the full Hahn completion. |
-| `RationalTwistedHahnMalcevNeumannAlgebra` | Concrete-algebra wrapper for the represented Hahn series. | Twisted multiplication through the wrapper. | Runtime algebra operations. | `NativeTwistedHahnMalcevNeumannTest` | Inherits the restricted bridge domain. |
-| `RationalTwistedLatticeAlgebraFamily` | Concrete-algebra wrapper for the finite-support lattice algebra. | Twisted lattice multiplication through the wrapper. | Runtime algebra operations. | `ConcreteAlgebrasTest` | Finite-support only. |
-| `RationalDixonZ2` | Tier-2 boundary representation. | Exact 128-coordinate crossed-product algebra. | Target of the additive boundary fold. | `NativeDixonZ2AlgebraTest`, `DixonZ2GradingTest` | Nonassociative; no associative quotient. |
-| `CCDRChiralFold` | Internal crossed-product block projection. | `projectDixonParity`: 128 -> 64 block projection; additive, idempotent, not surjective onto 128, not multiplicative. | Chirality audit. | `TwoTierParityFoldTest` | Not the operational Tier-1-to-Tier-2 map. |
-| `TwoTierBridge` | Restricted Tier-2 -> Tier-1 map. | Defined only on the complex scalar slice; rejects octonion/crossed-product content. | Scalar-slice bridge for causal/symmetry flows. | `TwoTierBridgePropertyTest`, `TwoTierBridgeTest` | Domain restriction is intentional; the full multiplicative embedding is `FALSIFIED`. |
-| `FullTwoTierDerivationAlgebra` | Full derivation algebra of the 128-dimensional Two-Tier algebra. | Exact $\dim \operatorname{Der}(A)=26$, mixed $16$, grading $18+8$, centre $2$, derived $24$, trace/Killing ranks, colour-restriction image $6$. | Verifies the Two-Tier derivation and obstruction. | `FullTwoTierDerivationAlgebraTest` | Does not classify abstract $su(3)$ subalgebras; the negative colour result concerns the inherited stabilizer. |
-| `CstTwoTierDerivation` | Finite CST -> Two-Tier toy bridge. | Causal-order signature (relations, links, 3-chains) mod 4. | Finite toy only. | `CstTwoTierDerivationTest` | No continuum limit, no derivation. |
-| `CFSTwoTierDerivation` | Finite CFS -> Two-Tier toy bridge. | Operator/spectral signature (action, boundedness, trace constraint, third-order trace) mod 4. | Finite toy only. | `CFSTwoTierDerivationTest` | Four-valued toy; not an algebra homomorphism. |
-| `FiniteCausalTriangulation` | Finite 1+1 causal triangulation. | Vertex times, causal triangles, volume profile, spatial/timelike/boundary edges, induced causal set. | CDT toy carrier. | `FiniteCausalTriangulationTest` | No sum over triangulations, Regge action, or continuum limit. |
-| `CdtTwoTierDerivation` | Finite CDT -> Two-Tier toy bridge. | Triangulation signature (volume profile plus simplicial and causal counts) mod 4. | Finite toy only. | `CdtTwoTierDerivationTest` | No CDT dynamics or continuum limit. |
+Existing `Rational`, `RationalMatrix`, `RationalVector`, `RationalRowReduction`, `RationalAffineSpace` and rational spectral machinery remain authoritative. `RationalHomogeneousSystem` adds incremental row reduction for streamed constraints rather than introducing a second scalar/matrix library. `RationalOperatorDescent` composes existing exact operations and verifies its intertwining certificate.
 
-## Summary of Findings
-- **DA/O** has an exact finite octonion algebra and an exact derivation algebra: $\operatorname{Der}(\mathbb{O})$ is 14-dimensional and compact, with an 8-dimensional compact $su(3)$ stabilizer. The 16x16 gauge module is **supplied**, not derived.
-- **Two-Tier** has an operational additive boundary map `foldParityClassesToDixonBoundary` from the finite-support twisted lattice algebra onto all 128 Dixon coordinates (rank at least five). It is additive and surjective but not multiplicative; the full multiplicative embedding remains `FALSIFIED`.
-- `CCDRChiralFold.projectDixonParity` is a different, internal 128 -> 64 block projection, not the Tier-1-to-Tier-2 map.
-- The full derivation algebra result is $\dim \operatorname{Der}(A)=26$ with 16 mixed derivations. The restriction image of $\operatorname{Der}(A)$ on $\mathbb{O}$ is 6-dimensional, so the inherited 8-dimensional colour $su(3)$ does not extend. This is not a classification of every abstract $su(3)$ subalgebra.
-- **Bridge**: `TwoTierBridge` is restricted to the complex scalar slice and is not a full algebra homomorphism.
-- The CFS, CST and CDT Two-Tier mappings are finite toys; they do not derive Standard Model structure and have no continuum limit.
+## Scope boundary
+
+Sharing software does not identify mathematical structures. CDT finite cochains, CST partial orders and CFS finite operator/measure data are distinct. DA/O inputs are never replaced by Two-Tier results. Six finite combinations are executable; no microscopic coupling, physical Weyl identification or continuum limit follows from their shared Java interface.

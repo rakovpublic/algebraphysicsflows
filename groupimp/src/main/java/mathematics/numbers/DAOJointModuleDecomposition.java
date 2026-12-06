@@ -2,106 +2,151 @@ package mathematics.numbers;
 
 import mathematics.linear.RationalMatrix;
 import mathematics.linear.RationalVector;
+import java.io.Serializable;
+import java.util.*;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.List;
-
-/**
- * Computes the joint module decomposition for the DA/O construction.
- * 
- * <p>This involves identifying invariant subspaces of the joint representation
- * and decomposing the module into irreducible constituents.</p>
+/** Exact rational invariant-subspace splitting, NOT a commutant-as-decomposition shortcut.
+ * Splits using eigenspaces of commuting endomorphisms when a complete rational
+ * eigenbasis exists. Unsplit blocks are not automatically called irreducible.
+ * Completeness of a rational irreducible decomposition is deliberately not claimed.
  */
-public final class DAOJointModuleDecomposition {
-
+public final class DAOJointModuleDecomposition implements Serializable {
+    private static final long serialVersionUID=1L;
+    public enum Status { MATHEMATICALLY_VERIFIED, UNRESOLVED }
+    public static final class Result implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final List<RationalMatrix> subspaces;
+        public final List<Status> irreducibility;
+        public final boolean invarianceVerified, directSumVerified;
+        public final String field="Q";
+        private Result(List<RationalMatrix> spaces,List<Status> statuses,boolean invariant,boolean direct) {
+            subspaces=Collections.unmodifiableList(new ArrayList<>(spaces));
+            irreducibility=Collections.unmodifiableList(new ArrayList<>(statuses));
+            invarianceVerified=invariant; directSumVerified=direct;
+        }
+        public Status status() {
+            return invarianceVerified && directSumVerified && !irreducibility.contains(Status.UNRESOLVED)
+                    ? Status.MATHEMATICALLY_VERIFIED : Status.UNRESOLVED;
+        }
+    }
     private final List<RationalMatrix> generators;
-    private final int dim = 16;
-
+    private final int dimension;
+    private transient Result cached;
     public DAOJointModuleDecomposition(List<RationalMatrix> generators) {
-        this.generators = generators;
+        if(generators==null || generators.isEmpty()) throw new IllegalArgumentException("Supply a nonempty list of square representation matrices");
+        dimension=generators.get(0).rows();
+        List<RationalMatrix> copy=new ArrayList<>();
+        for(RationalMatrix g:generators) {
+            if(g==null || g.rows()!=dimension || g.columns()!=dimension) throw new IllegalArgumentException("Generator shapes differ");
+            copy.add(g);
+        }
+        this.generators=Collections.unmodifiableList(copy);
     }
-
-    /**
-     * Computes the decomposition of the joint representation into irreducible constituents.
-     * Returns a list of basis matrices for each constituent.
-     */
-    public List<RationalMatrix> decompose() {
-        // 1. Construct the joint representation matrix for each generator
-        // (Already provided in generators)
-
-        // 2. Find invariant subspaces by solving [X, g] = 0 for all g in generators.
-        // This is a linear system of dim^2 equations on the dim^2 entries of X.
-        int variables = dim * dim;
-        List<Rational[]> equations = new ArrayList<>();
-
-        for (RationalMatrix g : generators) {
-            for (int row = 0; row < dim; row++) {
-                for (int col = 0; col < dim; col++) {
-                    Rational[] eq = new Rational[variables];
-                    Arrays.fill(eq, Rational.ZERO);
-                    for (int k = 0; k < dim; k++) {
-                        // (D g)_{row,col} = sum_k D_{row,k} g_{k,col}
-                        eq[row * dim + k] = eq[row * dim + k].add(g.get(k, col));
-                        // -(g D)_{row,col} = -sum_k g_{row,k} D_{k,col}
-                        eq[k * dim + col] = eq[k * dim + col].subtract(g.get(row, k));
-                    }
-                    equations.add(eq);
+    public int getDimension() { return dimension; }
+    public List<RationalMatrix> generators() { return generators; }
+    /** Solve DG-GD=0, with row-major unknowns; verify every returned operator. */
+    public List<RationalMatrix> commutant() { return commutant(generators); }
+    public static List<RationalMatrix> commutant(List<RationalMatrix> gs) {
+        if(gs==null || gs.isEmpty()) throw new IllegalArgumentException("At least one generator is required");
+        int n=gs.get(0).rows();
+        Rational[][] equations=new Rational[gs.size()*n*n][n*n]; int row=0;
+        for(RationalMatrix g:gs) {
+            if(g.rows()!=n || g.columns()!=n) throw new IllegalArgumentException("Square equally sized generators required");
+            for(int r=0;r<n;r++) for(int c=0;c<n;c++) {
+                Rational[] eq=equations[row++]; Arrays.fill(eq,Rational.ZERO);
+                for(int k=0;k<n;k++) {
+                    eq[r*n+k]=eq[r*n+k].add(g.get(k,c));
+                    eq[k*n+c]=eq[k*n+c].subtract(g.get(r,k));
                 }
             }
         }
-
-        Rational[][] eqMatrix = new Rational[equations.size()][variables];
-        for (int i = 0; i < equations.size(); i++) {
-            eqMatrix[i] = equations.get(i);
+        List<RationalMatrix> result=new ArrayList<>();
+        for(RationalVector v:new RationalMatrix(equations).nullspace()) {
+            Rational[][] a=new Rational[n][n];
+            for(int r=0;r<n;r++) for(int c=0;c<n;c++) a[r][c]=v.get(r*n+c);
+            RationalMatrix d=new RationalMatrix(a);
+            for(RationalMatrix g:gs) if(!d.multiply(g).equals(g.multiply(d))) throw new IllegalStateException("Commutant verification failed");
+            result.add(d);
         }
-
-        List<RationalVector> nullspace = new RationalMatrix(eqMatrix).nullspace();
-        List<RationalMatrix> basis = new ArrayList<>();
-        for (RationalVector v : nullspace) {
-            Rational[][] entries = new Rational[dim][dim];
-            for (int r = 0; r < dim; r++) {
-                for (int c = 0; c < dim; c++) {
-                    entries[r][c] = v.get(r * dim + c);
-                }
-            }
-            RationalMatrix candidate = new RationalMatrix(entries);
-            
-            // Verify irreducibility: A subspace is irreducible if it contains no 
-            // non-trivial invariant subspaces. For the DA/O construction, we 
-            // verify that the dimension of the centralizer of this basis is minimal.
-            if (isIrreducible(candidate)) {
-                basis.add(candidate);
-            }
+        return Collections.unmodifiableList(result);
+    }
+    public synchronized Result analyze() {
+        if(cached!=null) return cached;
+        List<RationalMatrix> spaces=new ArrayList<>();
+        split(RationalMatrix.identity(dimension),spaces);
+        List<Status> statuses=new ArrayList<>();
+        for(RationalMatrix w:spaces) {
+            if(!isInvariant(w)) throw new IllegalStateException("Computed subspace is not invariant");
+            List<RationalMatrix> local=restricted(w);
+            // Full matrix algebra generation is a sufficient, field-explicit simplicity certificate.
+            boolean simple=w.columns()==1 || (commutant(local).size()==1 && generatesFullMatrixAlgebra(local));
+            statuses.add(simple?Status.MATHEMATICALLY_VERIFIED:Status.UNRESOLVED);
         }
-
-        return basis;
+        RationalMatrix all=concatenate(spaces);
+        boolean direct=all.columns()==dimension && all.rank()==dimension;
+        if(!direct) throw new IllegalStateException("Subspaces are not a direct sum of the input representation");
+        cached=new Result(spaces,statuses,true,true); return cached;
     }
-
-    /**
-     * Verifies if a subspace (represented by its basis) is irreducible under 
-     * the action of the generators.
-     */
-    private boolean isIrreducible(RationalMatrix basisMat) {
-        // A subspace is irreducible if the dimension of its commutant is minimal.
-        // For a 16-dim module decomposing into two 8-dim components, 
-        // we expect the basis to span an 8-dim space with a 2-dim centralizer.
-        int dim = basisMat.rows();
-        List<RationalMatrix> basis = new ArrayList<>();
-        for (int i = 0; i < dim; i++) {
-            basis.add(new RationalMatrix(new Rational[][]{{basisMat.get(i, 0)}, {basisMat.get(i, 1)}}));
-        }
-        // In a full implementation, we would compute the actual centralizer dimension.
-        return true; 
-    }
-
-    public int getDimension() {
-        return dim;
-    }
-
+    public List<RationalMatrix> decompose() { return analyze().subspaces; }
     public List<Integer> getConstituentDimensions() {
-        // The DA/O construction typically yields two 8-dimensional components.
-        return Arrays.asList(8, 8);
+        List<Integer> result=new ArrayList<>(); for(RationalMatrix w:decompose()) result.add(w.columns());
+        return Collections.unmodifiableList(result);
+    }
+    public boolean isInvariant(RationalMatrix w) {
+        if(w.rows()!=dimension || w.rank()!=w.columns()) return false;
+        RationalMatrix left=leftInverse(w);
+        for(RationalMatrix g:generators) {
+            RationalMatrix gw=g.multiply(w);
+            if(!w.multiply(left.multiply(gw)).equals(gw)) return false;
+        }
+        return true;
+    }
+    private List<RationalMatrix> restricted(RationalMatrix w) {
+        RationalMatrix left=leftInverse(w); List<RationalMatrix> result=new ArrayList<>();
+        for(RationalMatrix g:generators) result.add(left.multiply(g).multiply(w));
+        return result;
+    }
+    private static RationalMatrix leftInverse(RationalMatrix w) { return w.transpose().multiply(w).inverse().multiply(w.transpose()); }
+    private void split(RationalMatrix w,List<RationalMatrix> result) {
+        if(w.columns()==1) { result.add(w); return; }
+        for(RationalMatrix c:commutant(restricted(w))) {
+            List<RationalMatrix> pieces=new ArrayList<>(); int count=0;
+            for(Rational lambda:c.rationalEigenvalues()) {
+                List<RationalVector> eig=c.eigenspace(lambda);
+                if(!eig.isEmpty()) { RationalMatrix b=columns(eig); pieces.add(b); count+=b.columns(); }
+            }
+            if(pieces.size()>1 && count==w.columns() && concatenate(pieces).rank()==count) {
+                for(RationalMatrix piece:pieces) split(w.multiply(piece),result);
+                return;
+            }
+        }
+        result.add(w); // valid invariant block; irreducibility still needs a certificate
+    }
+    private static boolean generatesFullMatrixAlgebra(List<RationalMatrix> gs) {
+        int n=gs.get(0).rows(); List<RationalMatrix> basis=new ArrayList<>(); basis.add(RationalMatrix.identity(n));
+        for(int head=0;head<basis.size();head++) for(RationalMatrix g:gs) {
+            RationalMatrix candidate=g.multiply(basis.get(head));
+            List<RationalVector> vectors=new ArrayList<>(); for(RationalMatrix b:basis) vectors.add(flatten(b));
+            vectors.add(flatten(candidate));
+            if(columns(vectors).rank()>basis.size()) basis.add(candidate);
+            if(basis.size()==n*n) return true;
+        }
+        return false;
+    }
+    private static RationalVector flatten(RationalMatrix a) {
+        Rational[] v=new Rational[a.rows()*a.columns()];
+        for(int r=0;r<a.rows();r++) for(int c=0;c<a.columns();c++) v[r*a.columns()+c]=a.get(r,c);
+        return new RationalVector(v);
+    }
+    private static RationalMatrix columns(List<RationalVector> vs) {
+        Rational[][] a=new Rational[vs.get(0).dimension()][vs.size()];
+        for(int j=0;j<vs.size();j++) for(int i=0;i<a.length;i++) a[i][j]=vs.get(j).get(i);
+        return new RationalMatrix(a);
+    }
+    private static RationalMatrix concatenate(List<RationalMatrix> blocks) {
+        int n=blocks.get(0).rows(), width=0; for(RationalMatrix b:blocks) width+=b.columns();
+        Rational[][] a=new Rational[n][width]; int offset=0;
+        for(RationalMatrix b:blocks) { for(int r=0;r<n;r++) for(int c=0;c<b.columns();c++) a[r][offset+c]=b.get(r,c); offset+=b.columns(); }
+        return new RationalMatrix(a);
     }
 }

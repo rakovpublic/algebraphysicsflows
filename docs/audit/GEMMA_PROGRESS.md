@@ -1,29 +1,82 @@
-# GEMMA Progress Tracking
+# Implementation handoff / progress checkpoint
 
-**Current Branch:** `ccdr-derivation-audit`
-**Current HEAD:** `2dda921ef8324f10713d09d0fb89acd56a2f3aef`
+## Repository and safety
 
-## Completed Tasks
-- [x] Repository and Architecture Inspection
-- [x] Architecture Map Created
+- Repository: `https://github.com/rakovpublic/algebraphysicsflows`.
+- Requested branch history: `ccdr-derivation-audit`.
+- Starting HEAD and current uncommitted-source base: `b306bac737bf05fafef3a4ba67ed00b2f6f10cc5`.
+- Work is in a fresh detached scratch clone; initial Git status was clean. No pre-existing user checkout was modified.
+- Remote branch observed later at `4ea481fcf3d5dda60674f64477479a91326dd26e`; do not overwrite that work or assume this baseline patch applies cleanly there.
+- No commits, branch resets or remote pushes were made. The user subsequently authorized publication, but an HTTPS dry-run failed for lack of authentication; neither GH_TOKEN nor GITHUB_TOKEN was present. Fork/PR creation is blocked by the same missing authentication.
+- No cluster/distributed code or new Java dependencies were added.
 
-## Files Changed
-- `docs/audit/ARCHITECTURE_MAP.md`
+## Implemented checkpoint
 
-## Tests Executed
-- None
+| Task | Actual implementation / source | Tests / status | Remaining work |
+|---|---|---|---|
+| Native architecture | Existing ConcreteAlgebra registrations, MathTool initialization, typed flow facades; repaired incorrect final-class inheritance/API assumptions. | Focused native catalog and flow tests passed. | Independent review. |
+| DAO modules | `DAOJointModuleDecomposition`: exact commutant, verified invariant direct sum, sufficient irreducibility certificates. | 5 new exact tests passed. | Complete general irreducible decomposition remains open. |
+| DAO finite action audits | Compact metric/J/projector tests, actual action rank/closure/direct sum, retained mixed anomaly tensors; native supporting carriers. | 4 new tests passed, including negative cases. | Global factor orbits, physical Weyl/hypercharge selection. |
+| Two-Tier tensors | `TwoTierAssociatorOperatorAlgebra`: full checked signed-grading binary/ternary exact systems, intersection, all-pair Lie closure. | All 6 expanded Two-Tier tests passed in final full verification. | Lie algebra classification, physical interpretation. |
+| Supplied quotient descent | `RationalOperatorDescent`, registered in Mat(Q): kernel criterion and verified intertwining. | Included in 7 primitive tests, passed. | Derive physical maps independently. |
+| CDT finite mathematics / RG infrastructure | Actual simplicial boundaries and Hodge-Dirac; supplied affine fixed-point/Jacobian/stability solver. | Primitive and finite-spacetime focused tests passed. | Geometric RG, dynamics, continuum proof. |
+| CST and CFS finite mathematics | Order-specific observables/link operator; CFS fixed-support measure-weight Hessian and traces. | 6 finite-spacetime tests passed. | Framework-specific convergence and full variations. |
+| Six finite combinations | Typed CDT/CST/CFS × independent DAO/Two-Tier inputs in existing framework. | All six finite paths passed in the final full run. | All microscopic coupling and physical SM conclusions UNRESOLVED. |
+| False-success guards | Missing physics/continuum/map/chirality claims explicitly fail or return UNRESOLVED rather than true/zero/empty success. | Negative primitive tests passed. | Guards do not count as solved mathematics. |
 
-## Mathematical Conclusions
-- Baseline architecture identifies the need for a separate `mathematics` layer to avoid encoding physical assumptions into algebraic identities.
-- The `DixonMinimalLeftIdeal` currently defines a 16-dimensional occupation basis.
+Computed finite output from earlier core solver execution: associator image 112; ternary-preserver algebra 282; ordinary derivations 26; combined intersection 26. These are not hardcoded dimensions and not a Standard Model derivation.
 
-## Unresolved Questions
-- [x] Stage A: Occupation basis is an invariant subspace under the Multiplication Algebra (even subalgebra).?
-- [ ] Stage B: Are the color stabilizers exactly $\mathfrak{su}(3)$?
-- [ ] Stage C: What is the Casimir normalization?
-- [ ] Stage D: Can a weak doublet be derived?
-- [ ] Stage E: Is there a color-invariant hypercharge?
-- [ ] Stage F: Is the Dirac operator gauge-covariant?
+## Toolchain and exact commands
 
-## Next Action
-- Perform Stage A verification: calculate the exact closure of the 16-dimensional occupation basis under the ambient algebra's basis elements.
+Java provisioned locally: Temurin JDK 17.0.21.1; Maven 3.9.11. Maven source/target remains Java 8. Provisioning was needed because the initial environment lacked Java/Maven. No actual JDK8 runtime execution is claimed.
+
+Commands used (toolchain paths describe this sandbox; use local `mvn` in a normal checkout):
+
+```sh
+JAVA_HOME=/tmp/ccdr-java-toolchain/jdk MAVEN_OPTS='-Xmx2g' \
+ /tmp/ccdr-java-toolchain/maven/bin/mvn -B -f /tmp/ccdr-java-work/groupimp/pom.xml -DskipTests test-compile
+
+JAVA_HOME=/tmp/ccdr-java-toolchain/jdk MAVEN_OPTS='-Xmx2g' \
+ /tmp/ccdr-java-toolchain/maven/bin/mvn -B -f /tmp/ccdr-java-work/groupimp/pom.xml \
+ -Dtest=ConcreteAlgebrasTest,DAOJointModuleExactTest,ExactRefactoringPrimitivesTest,FiniteSpacetimeExactTest,DAOActionAuditExactTest \
+ -DargLine=-Xmx2g test
+
+JAVA_HOME=/tmp/ccdr-java-toolchain/jdk MAVEN_OPTS='-Xmx2g' \
+ /tmp/ccdr-java-toolchain/maven/bin/mvn -B -f /tmp/ccdr-java-work/groupimp/pom.xml -DargLine=-Xmx2g clean verify
+```
+
+Runtime manifest regeneration used `ConcreteAlgebrasExample --catalog` on the Maven-built classpath. Current manifest: 1,961 operations, adding 22 without removing any baseline operation identifier; 83 concrete owners.
+
+Metadata commands, all exit 0:
+
+```sh
+python3 tools/sync_native_catalog.py
+python3 tools/coverage.py
+python3 tools/sync_native_catalog.py --check
+python3 tools/coverage.py --check
+python3 tools/generate_reference_fixtures.py --check
+python3 -m unittest discover -s tools -p 'test_*.py'
+git diff --check
+```
+
+Coverage validation: 2,451 scoped records, 112 domain descriptors, 9 extension proposals. Reference fixtures: 104 cases checked. Python metadata tests: 15 passed. Metadata is not a second mathematical verification or human/formal review.
+
+## Maven evidence
+
+- Baseline: actual compile failure from malformed DAO constructor and joint-decomposition source; no baseline green suite claimed.
+- Initial core focused run: 12 tests, 0 failures, 0 errors, 0 skips.
+- Initial full regression: 1,195 tests, 2 failures and 1 error, all in ConcreteAlgebrasTest registry/law/manifest integration; retained and repaired, not deleted.
+- Final production and test compilation: exit 0.
+- Latest fast focused run: **32 tests, 0 failures, 0 errors, 0 skips; exit 0**.
+- **FINAL_FULL_VERIFICATION: PASSED. `clean verify`, exit 0; 1,211 tests, 0 failures, 0 errors, 0 skips across 144 Surefire XML reports; elapsed 11:40 min, finished 2026-12-06 21:47:15 UTC.** All compiled production class files have Java class major version 52 (Java 8 target); runtime testing used JDK 17.
+
+Relevant warnings: existing Log4j API/core mismatch produces a fallback-logger warning; expected invalid-member negative tests can log errors. These messages do not substitute for the actual Maven result. See final build log for compiler warnings.
+
+## Handoff and next concrete task
+
+1. Final clean full verification is complete and passed; totals were independently summed from all 144 Surefire XML files.
+2. Preserve all changed source, generated metadata and four audit ledgers in a baseline patch and source archive; include actual logs/XML and hashes.
+3. Validate patch application against a separate clean copy of the exact baseline. Never apply blindly to the advanced remote branch.
+4. The next mathematical research task is a specified CDT dynamics/coarse-graining model, not another interface or a hardcoded RG result.
+
+Uncommitted file inventory is captured in the delivery report/evidence archive. See `ARCHITECTURE_MAP.md`, `MATHEMATICAL_VERIFICATION_LEDGER.md` and `IMPLEMENTATION_BACKLOG.md`; do not restart completed finite algebra after context compaction.

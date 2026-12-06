@@ -1,69 +1,20 @@
 package mathematics.topology;
 
+import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
-import mathematics.numbers.Rational;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.List;
+import java.util.*;
 
-/**
- * Investigates the continuum prerequisites for Causal Set Theory (CST).
- *
- * <p>This class aims to determine:
- * 1. The requirements for a sequence of causal sets.
- * 2. The existence of a controlled refinement.
- * 3. The construction of a transfer matrix.
- * 4. The existence of a continuum scaling limit.</p>
- */
+/** A finite partial order is not a proof of a Lorentzian continuum approximation. */
 public final class CSTContinuumPrerequisites {
-
+    public enum Status { UNRESOLVED }
     private final List<RationalMatrix> geometryData;
-
-    public CSTContinuumPrerequisites(List<RationalMatrix> geometryData) {
-        this.geometryData = geometryData;
-    }
-
-    /**
-     * Determines the requirements for a sequence of causal sets.
-     */
+    public CSTContinuumPrerequisites(List<RationalMatrix> data) { geometryData=Collections.unmodifiableList(new ArrayList<>(Objects.requireNonNull(data))); }
+    public Status status() { return Status.UNRESOLVED; }
     public List<String> getSequenceRequirements() {
-        // Implementation would check for consistency in the 
-        // growth of elements and causal relations.
-        if (geometryData == null || geometryData.isEmpty()) {
-            return Collections.emptyList();
-        }
-        return Arrays.asList("Element growth", "Causal ordering", "Lorentzian volume");
+        return Collections.unmodifiableList(Arrays.asList("Specified locally finite order sequence", "Order-compatible coarse graining", "Volume/dimension-estimator control", "Faithful manifold-approximation criterion", "Convergence proof"));
     }
-
-    /**
-     * Investigates the existence of a controlled refinement.
-     */
-    public boolean hasControlledRefinement() {
-        // Implementation would check if refining the causal set 
-        // preserves the causal structure and local geometry.
-        return false;
-    }
-
-    /**
-     * Constructs a transfer matrix for the continuum limit.
-     */
-    public List<RationalMatrix> constructTransferMatrix() {
-        // Implementation would define the transfer matrix in the 
-        // continuum limit (e.g., as an operator on a Hilbert space).
-        return new ArrayList<>();
-    }
-
-    /**
-     * Determines if a continuum scaling limit exists.
-     */
-    public boolean hasContinuumScalingLimit() {
-        // Implementation would check for the existence of a 
-        // renormalization group fixed point or similar.
-        return false;
-    }
-
-    public List<RationalMatrix> getGeometryData() {
-        return geometryData;
-    }
+    public boolean hasControlledRefinement() { throw MathFailure.undefined("UNRESOLVED: no order-compatible refinement/coarse-graining witnesses supplied"); }
+    public List<RationalMatrix> constructTransferMatrix() { throw MathFailure.undefined("UNRESOLVED: causal order alone specifies no canonical transfer operator or dynamics"); }
+    public boolean hasContinuumScalingLimit() { throw MathFailure.undefined("UNRESOLVED: no faithful embedding or continuum convergence established"); }
+    public List<RationalMatrix> getGeometryData() { return geometryData; }
 }

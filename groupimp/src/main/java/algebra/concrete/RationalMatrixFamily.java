@@ -62,6 +62,8 @@ public final class RationalMatrixFamily extends ConcreteAlgebra<RationalMatrix> 
         this(rationals,vectors,naturals,truth,fixed);
         MatrixSpectralOperations.install(this,vectors.algebra(),rationals,polynomials,naturals,truth,true);
         unary("companion",polynomials.algebra(),algebra(),true,RationalMatrix::companion);
+        closed("descend-operator",true,RationalOperatorDescent::induced);
+        binary("operator-descends",algebra(),algebra(),truth.algebra(),true,RationalOperatorDescent::descends);
     }
     private static RationalMatrix same(RationalMatrix a,RationalMatrix b) {
         if(a.rows()!=b.rows() || a.columns()!=b.columns()) throw MathFailure.undefined("Matrix shapes must agree"); return a;

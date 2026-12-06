@@ -2,92 +2,63 @@ package mathematics.numbers;
 
 import mathematics.linear.RationalMatrix;
 import mathematics.linear.RationalVector;
+import java.util.*;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.List;
-
-/**
- * Investigates the canonicality of the three compact su(2) factors in the DA/O construction.
- *
- * <p>This class computes the automorphism group action on the three su(2) ideals and
- * checks which invariants (Witt vacuum, occupation ideal, complex structure J, etc.)
- * distinguish specific factors or orbits.</p>
+/** Computed preservation tests, distinct from a global factor-uniqueness theorem.
+ * Conjugations are tested on actual matrices; no orbit is inferred from an index.
  */
 public final class DAOCompactFactorSelection {
-
-    private final List<RationalMatrix> su2A;
-    private final List<RationalMatrix> su2B;
-    private final List<RationalMatrix> su2C;
-    private final RationalMatrix complexStructure;
-    private final RationalMatrix metric;
-    private final List<RationalMatrix> commutant;
-
-    public DAOCompactFactorSelection() {
-        DAOCommutantDerivation derivation = DAOCommutantDerivation.model();
-        this.su2A = derivation.su2Ideals().get(0);
-        this.su2B = derivation.su2Ideals().get(1);
-        this.su2C = derivation.su2Ideals().get(2);
-        this.complexStructure = derivation.complexStructure();
-        this.metric = derivation.metric();
-        this.commutant = derivation.commutantBasis();
+    private final DAOModuleDecomposition module=DAOModuleDecomposition.model();
+    public List<RationalMatrix> getSu2A() { return module.su2Ideal(0); }
+    public List<RationalMatrix> getSu2B() { return module.su2Ideal(1); }
+    public List<RationalMatrix> getSu2C() { return module.su2Ideal(2); }
+    public boolean factorPreservesMetric(int index) {
+        RationalMatrix metric=module.metric();
+        for(RationalMatrix x:module.su2Ideal(index)) if(!x.transpose().multiply(metric).add(metric.multiply(x)).isZero()) return false;
+        return true;
     }
-
-    /**
-     * Determines if any factor is uniquely selected by the complex structure J.
-     * A factor is distinguished if its generators are not in the kernel of the 
-     * projection onto the singlet/triplet parts of J.
-     */
+    public boolean factorPreservesComplexStructure(int index) {
+        for(RationalMatrix x:module.su2Ideal(index)) if(!x.multiply(module.complexStructure()).equals(module.complexStructure().multiply(x))) return false;
+        return true;
+    }
+    public boolean factorPreservesSinglet(int index) {
+        RationalMatrix p=module.idempotentSinglet();
+        RationalMatrix complement=RationalMatrix.identity(p.rows()).subtract(p);
+        for(RationalMatrix x:module.su2Ideal(index)) if(!complement.multiply(x).multiply(p).isZero()) return false;
+        return true;
+    }
+    /** Distinguishable by noncommutation with J, not uniquely selected as physical weak SU(2). */
     public boolean isFactorDistinguishedByJ() {
-        int index = DAOCommutantDerivation.model().complexStructureIdealIndex();
-        if (index < 0 || index >= 3) {
-            return false;
-        }
-
-        // Check if the ideal at 'index' is distinguished from the others by J.
-        // This is true if it is the only one that acts non-trivially on a specific part.
-        List<RationalMatrix> ideals = Arrays.asList(su2A, su2B, su2C);
-        boolean distinguished = false;
-        for (int i = 0; i < 3; i++) {
-            if (i == index) {
-                distinguished = true;
-                break;
-            }
-        }
-        return distinguished;
+        int count=0; for(int i=0;i<module.su2Ideals().size();i++) if(!factorPreservesComplexStructure(i)) count++;
+        return count==1;
     }
-
-    /**
-     * Checks if any factor preserves the Witt vacuum (the singlet sector).
-     * This is verified by checking if the action of the su(2) generators 
-     * maps the singlet subspace to itself.
-     */
     public boolean doesFactorPreserveSinglet() {
-        DAOModuleDecomposition model = DAOModuleDecomposition.model();
-        for (int i = 0; i < 3; i++) {
-            List<RationalMatrix> ideal = (i == 0) ? su2A : (i == 1) ? su2B : su2C;
-            boolean actsOnSinglet = model.actsOnColourSingletSector(i);
-            if (actsOnSinglet) return true;
-        }
+        for(int i=0;i<module.su2Ideals().size();i++) if(factorPreservesSinglet(i)) return true;
         return false;
     }
-
-    /**
-     * Computes the automorphism orbit of the three factors.
-     * If all three are in the same orbit under automorphisms preserving the 
-     * metric and complex structure, then no unique factor is selected.
-     */
-    public String getAutomorphismOrbitStatus() {
-        int index = DAOCommutantDerivation.model().complexStructureIdealIndex();
-        if (index >= 0 && index < 3) {
-            return "Unique factor selected by J at index " + index;
-        } else {
-            return "Factors are equivalent under current invariants";
+    public String getAutomorphismOrbitStatus() { return "UNRESOLVED: no exhaustive group of admissible automorphisms has been constructed"; }
+    /** Tests an actual module-metric/J-preserving conjugation; not an algebra-automorphism assertion. */
+    public boolean mapsFactor(RationalMatrix p,int from,int to) {
+        RationalMatrix metric=module.metric(),j=module.complexStructure();
+        if(p.rows()!=metric.rows() || p.columns()!=metric.columns() || p.rank()!=p.rows()) return false;
+        if(!p.transpose().multiply(metric).multiply(p).equals(metric) || !p.multiply(j).equals(j.multiply(p))) return false;
+        RationalMatrix inverse=p.inverse(); List<RationalMatrix> target=module.su2Ideal(to);
+        List<RationalVector> span=new ArrayList<>(); for(RationalMatrix x:target) span.add(flatten(x));
+        int rank=matrix(span).rank();
+        for(RationalMatrix x:module.su2Ideal(from)) {
+            List<RationalVector> test=new ArrayList<>(span); test.add(flatten(p.multiply(x).multiply(inverse)));
+            if(matrix(test).rank()!=rank) return false;
         }
+        return module.su2Ideal(from).size()==rank;
     }
-
-    public List<RationalMatrix> getSu2A() { return su2A; }
-    public List<RationalMatrix> getSu2B() { return su2B; }
-    public List<RationalMatrix> getSu2C() { return su2C; }
+    private static RationalVector flatten(RationalMatrix a) {
+        Rational[] v=new Rational[a.rows()*a.columns()];
+        for(int r=0;r<a.rows();r++) for(int c=0;c<a.columns();c++) v[r*a.columns()+c]=a.get(r,c);
+        return new RationalVector(v);
+    }
+    private static RationalMatrix matrix(List<RationalVector> rows) {
+        Rational[][] a=new Rational[rows.size()][rows.get(0).dimension()];
+        for(int r=0;r<a.length;r++) for(int c=0;c<a[r].length;c++) a[r][c]=rows.get(r).get(c);
+        return new RationalMatrix(a);
+    }
 }

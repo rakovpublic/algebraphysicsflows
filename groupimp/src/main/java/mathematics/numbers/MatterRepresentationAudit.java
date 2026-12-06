@@ -30,18 +30,14 @@ public final class MatterRepresentationAudit {
      * physically meaningful chiral matter module.
      */
     public boolean checkChiralDecomposition() {
-        // Implementation would search for a decomposition of the 16D space 
-        // into a chiral sector (e.g., left-handed or right-handed) 
-        // that is invariant under the gauge actions.
-        return true;
+        throw mathematics.core.MathFailure.undefined("UNRESOLVED: supply a verified chirality operator and its invariant matter subspaces");
     }
 
     /**
      * Computes the representation decomposition under every viable derived gauge candidate.
      */
     public void computeDecompositions() {
-        // Implementation would iterate over all viable gauge candidates 
-        // and compute the irreducible constituents of the occupation space.
+        for(int index=0;index<DAOModuleDecomposition.model().su2Ideals().size();index++) decompositionForFactor(index);
     }
 
     /**
@@ -49,20 +45,20 @@ public final class MatterRepresentationAudit {
      * after obtaining the decomposition.
      */
     public void compareWithStandardModel() {
-        // Implementation would check for:
-        // - Exact match
-        // - Partial match
-        // - Mismatch
-        // - Missing sector
-        // - Extra sector
+        throw mathematics.core.MathFailure.undefined("UNRESOLVED: no independently derived physical Weyl/charge matching");
     }
 
     /**
      * Determines whether the construction produces a chiral representation.
      */
     public boolean isChiral() {
-        // Check if the resulting fermion sector has a non-trivial chirality.
-        return true;
+        throw mathematics.core.MathFailure.undefined("UNRESOLVED: no physical chirality representation was derived");
+    }
+
+    public DAOJointModuleDecomposition.Result decompositionForFactor(int index) {
+        List<RationalMatrix> joint=new ArrayList<>(colourGenerators);
+        joint.addAll(DAOModuleDecomposition.model().su2Ideal(index));
+        return new DAOJointModuleDecomposition(joint).analyze();
     }
 
     public List<RationalMatrix> getOccupationBasis() {

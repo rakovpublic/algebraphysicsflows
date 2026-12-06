@@ -1,67 +1,66 @@
 package mathematics.topology;
 
+import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import mathematics.numbers.Rational;
+import java.util.*;
 
-/**
- * Computes exact geometric invariants for finite Causal Dynamical Triangulations (CDT).
- *
- * <p>This class extends the finite simplicial topology by computing:
- * 1. Spatial slice volume profiles.
- * 2. Timelike edge structure and causal relations.
- * 3. Simplicial incidence matrices and Euler characteristics.
- * 4. Discrete curvature candidates based on deficit angles.</p>
- */
+/** Exact finite 1+1-dimensional simplicial data. Vertex counts are not metric volumes. */
 public final class CDTGeometryInvariants {
-
-    private final List<RationalMatrix> incidenceMatrices;
+    private final FiniteCausalTriangulation triangulation;
     private final int numSimplices;
-
+    /** Legacy count-only input cannot determine topology, incidence, or curvature. */
     public CDTGeometryInvariants(int numSimplices) {
-        this.numSimplices = numSimplices;
-        this.incidenceMatrices = new ArrayList<>();
+        if(numSimplices<0) throw new IllegalArgumentException("Negative simplex count");
+        this.numSimplices=numSimplices; triangulation=null;
     }
-
-    /**
-     * Computes the Euler characteristic of the triangulation.
-     * \chi = V - E + F - T (for 3D).
-     */
+    public CDTGeometryInvariants(FiniteCausalTriangulation triangulation) {
+        this.triangulation=Objects.requireNonNull(triangulation); numSimplices=triangulation.triangleCount();
+    }
+    private FiniteCausalTriangulation requireGeometry() {
+        if(triangulation==null) throw MathFailure.undefined("UNRESOLVED: a simplex count does not specify a causal triangulation");
+        return triangulation;
+    }
     public Rational getEulerCharacteristic() {
-        // Implementation would count vertices, edges, faces, and tetrahedra
-        return Rational.ZERO;
+        FiniteCausalTriangulation t=requireGeometry();
+        return Rational.of((long)t.vertexCount()-t.edgeCount()+t.triangleCount());
     }
-
-    /**
-     * Computes the spatial volume profile as a function of discrete time.
-     */
     public List<Rational> getVolumeProfile() {
-        // Returns a list of volumes for each spatial slice.
-        return new ArrayList<>();
+        List<Rational> result=new ArrayList<>(); for(int v:requireGeometry().volumeProfile()) result.add(Rational.of(v));
+        return Collections.unmodifiableList(result);
     }
-
-    /**
-     * Identifies timelike edges and their causal relations.
-     */
     public List<RationalMatrix> getTimelikeEdgeStructure() {
-        // Returns the adjacency matrix of timelike edges.
-        return new ArrayList<>();
+        FiniteCausalTriangulation t=requireGeometry(); Rational[][] a=zeros(t.vertexCount(),t.vertexCount());
+        for(int[] edge:t.edges()) {
+            int i=edge[0],j=edge[1];
+            if(t.vertexTime(i)<t.vertexTime(j)) a[i][j]=Rational.ONE;
+            else if(t.vertexTime(j)<t.vertexTime(i)) a[j][i]=Rational.ONE;
+        }
+        return Collections.singletonList(new RationalMatrix(a));
     }
-
-    /**
-     * Computes discrete curvature candidates at each vertex/edge.
-     */
-    public List<Rational> getCurvatureCandidates() {
-        // Based on deficit angles in the simplicial complex.
-        return new ArrayList<>();
-    }
-
+    public List<Rational> getCurvatureCandidates() { throw MathFailure.undefined("UNRESOLVED: metric/angle data and a curvature prescription are required"); }
+    /** Boundary maps d1:C1->C0 and d2:C2->C1, with sorted vertex orientation. */
     public List<RationalMatrix> getIncidenceMatrices() {
-        return incidenceMatrices;
+        FiniteCausalTriangulation t=requireGeometry(); List<int[]> edges=t.edges(); int[][] faces=t.triangles();
+        if(edges.isEmpty() || faces.length==0) throw MathFailure.undefined("Zero-sized rational boundary matrices are not represented; use the existing integral chain carrier");
+        Rational[][] d1=zeros(t.vertexCount(),edges.size()),d2=zeros(edges.size(),faces.length);
+        for(int e=0;e<edges.size();e++) { d1[edges.get(e)[0]][e]=Rational.of(-1); d1[edges.get(e)[1]][e]=Rational.ONE; }
+        for(int f=0;f<faces.length;f++) {
+            int[] vertices=faces[f].clone(); Arrays.sort(vertices);
+            for(int omitted=0;omitted<3;omitted++) {
+                int[] edge=new int[2]; int cursor=0;
+                for(int v=0;v<3;v++) if(v!=omitted) edge[cursor++]=vertices[v];
+                boolean found=false;
+                for(int e=0;e<edges.size();e++) if(Arrays.equals(edges.get(e),edge)) { d2[e][f]=Rational.of(omitted%2==0?1:-1); found=true; break; }
+                if(!found) throw new IllegalStateException("Face boundary edge missing");
+            }
+        }
+        RationalMatrix b1=new RationalMatrix(d1),b2=new RationalMatrix(d2);
+        if(!b1.multiply(b2).isZero()) throw new IllegalStateException("Boundary squared is nonzero");
+        return Collections.unmodifiableList(Arrays.asList(b1,b2));
     }
-
-    public int getNumSimplices() {
-        return numSimplices;
+    private static Rational[][] zeros(int rows,int columns) {
+        Rational[][] a=new Rational[rows][columns]; for(Rational[] row:a) Arrays.fill(row,Rational.ZERO); return a;
     }
+    public int getNumSimplices() { return numSimplices; }
 }

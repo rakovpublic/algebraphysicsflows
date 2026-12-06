@@ -1,68 +1,38 @@
 package mathematics.numbers;
 
+import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import java.util.*;
 
-/**
- * Audits the actual finite constructions to determine if they produce a chiral representation.
- *
- * <p>This class investigates:
- * 1. Whether the current finite construction produces a chiral fermion sector.
- * 2. Identification of any doubling and the conditions for its avoidance.
- * 3. Verification of the chirality of the resulting zero modes.</p>
+/** Exact graded-kernel audit for SUPPLIED finite D,Gamma.
+ * A nonzero finite kernel index is not a derivation of physical Weyl matter.
+ * The DA/O complex structure J is not silently substituted for Gamma (J^2=-I).
  */
 public final class MatterChiralityAudit {
-
-    private final List<RationalMatrix> occupationBasis;
-    private final RationalMatrix complexStructure;
-    private final RationalMatrix diracOperator;
-
-    public MatterChiralityAudit() {
-        DAOModuleDecomposition model = DAOModuleDecomposition.model();
-        this.occupationBasis = model.getOccupationBasis();
-        this.complexStructure = model.complexStructure();
-        // Placeholder for the Dirac operator from FiniteDiracSpectralAction
-        this.diracOperator = new RationalMatrix(new Rational[][]{{Rational.ZERO}});
+    private final RationalMatrix dirac,grading;
+    public MatterChiralityAudit() { dirac=null; grading=null; }
+    public MatterChiralityAudit(RationalMatrix dirac,RationalMatrix grading) {
+        if(dirac==null || grading==null || dirac.rows()!=dirac.columns() || grading.rows()!=dirac.rows() || grading.columns()!=dirac.columns()) throw new IllegalArgumentException("Square D and Gamma of matching dimension required");
+        if(!grading.multiply(grading).equals(RationalMatrix.identity(dirac.rows()))) throw new IllegalArgumentException("Gamma squared must equal I");
+        if(!dirac.multiply(grading).add(grading.multiply(dirac)).isZero()) throw new IllegalArgumentException("D must anticommute with Gamma");
+        this.dirac=dirac; this.grading=grading;
     }
-
-    /**
-     * Determines whether the actual finite construction produces a chiral representation.
-     */
-    public boolean isChiral() {
-        // Implementation would check if there exists a non-trivial kernel for 
-        // the Dirac operator that is not annihilated by the complex structure J.
-        return true;
+    private void requireData() { if(dirac==null) throw MathFailure.undefined("UNRESOLVED: no matter Dirac operator and chirality grading were supplied or derived"); }
+    public int zeroModeDimension(int chirality) {
+        requireData(); if(chirality!=1 && chirality!=-1) throw new IllegalArgumentException("Chirality must be +/-1");
+        int n=dirac.rows(); RationalMatrix eig=grading.subtract(RationalMatrix.identity(n).scale(Rational.of(chirality)));
+        Rational[][] equations=new Rational[2*n][n];
+        for(int r=0;r<n;r++) for(int c=0;c<n;c++) { equations[r][c]=dirac.get(r,c); equations[n+r][c]=eig.get(r,c); }
+        return n-new RationalMatrix(equations).rank();
     }
-
-    /**
-     * Identifies possible fermion doubling and the conditions for its avoidance.
-     */
-    public List<String> identifyDoubling() {
-        // Implementation would check for multiple copies of the same representation 
-        // in the kernel of the Dirac operator.
-        return new ArrayList<>();
-    }
-
-    /**
-     * Verifies the chirality of the zero modes.
-     */
+    public int finiteKernelIndex() { return zeroModeDimension(1)-zeroModeDimension(-1); }
+    public boolean isChiral() { return finiteKernelIndex()!=0; }
     public boolean verifyZeroModeChirality() {
-        // Implementation would compute the chirality of the zero modes 
-        // and check for non-triviality.
-        return true;
+        requireData(); return zeroModeDimension(1)+zeroModeDimension(-1)==dirac.columns()-dirac.rank();
     }
-
-    public List<RationalMatrix> getOccupationBasis() {
-        return occupationBasis;
-    }
-
-    public RationalMatrix getComplexStructure() {
-        return complexStructure;
-    }
-
-    public RationalMatrix getDiracOperator() {
-        return diracOperator;
-    }
+    public List<String> identifyDoubling() { throw MathFailure.undefined("UNRESOLVED: finite kernel dimensions alone do not diagnose continuum/lattice fermion doubling"); }
+    public List<RationalMatrix> getOccupationBasis() { return DAOModuleDecomposition.model().getOccupationBasis(); }
+    public RationalMatrix getComplexStructure() { return DAOModuleDecomposition.model().complexStructure(); }
+    public RationalMatrix getDiracOperator() { requireData(); return dirac; }
+    public RationalMatrix grading() { requireData(); return grading; }
 }

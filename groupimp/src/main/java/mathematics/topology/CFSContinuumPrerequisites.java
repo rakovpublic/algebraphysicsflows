@@ -1,67 +1,20 @@
 package mathematics.topology;
 
+import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import java.util.*;
 
-/**
- * Investigates the continuum prerequisites for Causal Fermion Systems (CFS).
- *
- * <p>This class aims to determine:
- * 1. The requirements for a sequence of fermion systems.
- * 2. The existence of a controlled refinement.
- * 3. The construction of a transfer matrix.
- * 4. The existence of a continuum scaling limit.</p>
- */
+/** Causal FERMION system continuum requirements; no imported CDT refinement criteria. */
 public final class CFSContinuumPrerequisites {
-
+    public enum Status { UNRESOLVED }
     private final List<RationalMatrix> geometryData;
-
-    public CFSContinuumPrerequisites(List<RationalMatrix> geometryData) {
-        this.geometryData = geometryData;
-    }
-
-    /**
-     * Determines the requirements for a sequence of fermion systems.
-     */
+    public CFSContinuumPrerequisites(List<RationalMatrix> data) { geometryData=Collections.unmodifiableList(new ArrayList<>(Objects.requireNonNull(data))); }
+    public Status status() { return Status.UNRESOLVED; }
     public List<String> getSequenceRequirements() {
-        // Implementation would check for consistency in the 
-        // growth of fermions and causal structure.
-        if (geometryData == null || geometryData.isEmpty()) {
-            return Collections.emptyList();
-        }
-        return Arrays.asList("Fermion growth", "Causal ordering", "Volume scaling");
+        return Collections.unmodifiableList(Arrays.asList("Specified Hilbert/operator/measure sequence", "Spin-dimension and spectral control", "Causal-action constraints and variational equations", "Regularisation/removal prescription", "Continuum-limit convergence"));
     }
-
-    /**
-     * Investigates the existence of a controlled refinement.
-     */
-    public boolean hasControlledRefinement() {
-        // Implementation would check if refining the fermion system 
-        // preserves the causal structure and local geometry.
-        return false;
-    }
-
-    /**
-     * Constructs a transfer matrix for the continuum limit.
-     */
-    public List<RationalMatrix> constructTransferMatrix() {
-        // Implementation would define the transfer matrix in the 
-        // continuum limit (e.g., as an operator on a Hilbert space).
-        return new ArrayList<>();
-    }
-
-    /**
-     * Determines if a continuum scaling limit exists.
-     */
-    public boolean hasContinuumScalingLimit() {
-        // Implementation would check for the existence of a 
-        // renormalization group fixed point or similar.
-        return false;
-    }
-
-    public List<RationalMatrix> getGeometryData() {
-        return geometryData;
-    }
+    public boolean hasControlledRefinement() { throw MathFailure.undefined("UNRESOLVED: no operator-measure approximation sequence with convergence bounds"); }
+    public List<RationalMatrix> constructTransferMatrix() { throw MathFailure.undefined("UNRESOLVED: causal fermion data do not define a canonical CDT-style transfer matrix"); }
+    public boolean hasContinuumScalingLimit() { throw MathFailure.undefined("UNRESOLVED: finite causal-action calculations do not establish a continuum limit"); }
+    public List<RationalMatrix> getGeometryData() { return geometryData; }
 }

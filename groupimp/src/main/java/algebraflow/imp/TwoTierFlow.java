@@ -1,32 +1,16 @@
 package algebraflow.imp;
 
-import algebra.concrete.TwoTierAssociatorRegistration;
-import algebra.imp.Algebra;
+import algebra.concrete.ConcreteMathematics;
+import algebraflow.IAlgebraFlow;
+import mathematics.linear.RationalMatrix;
 import mathematics.numbers.TwoTierAssociatorOperatorAlgebra;
-import java.util.List;
+import java.util.Collections;
 
-/**
- * Production flow for the Two-Tier construction, integrating the associator 
- * operator derivation into a typed execution pipeline.
- */
-public final class TwoTierFlow implements IAlgebraFlow<TwoTierAssociatorOperatorAlgebra> {
-
-    @Override
-    public TwoTierAssociatorOperatorAlgebra execute(List<RationalMatrix> basis) {
-        // The Two-Tier algebra is constructed from the underlying Dixon Z2 structure.
-        // For this flow, we assume the basis provided corresponds to the 
-        // required generators for the associator calculation.
-        TwoTierAssociatorOperatorAlgebra algebra = new TwoTierAssociatorOperatorAlgebra();
-        
-        // Perform the derivation of the associator-preserving operators.
-        List<RationalMatrix> basisOperators = algebra.solve();
-        
-        if (basisOperators.isEmpty()) {
-            throw new RuntimeException("Failed to derive associator-preserving operators for Two-Tier construction.");
-        }
-        
-        // In a full implementation, we would verify the Lie closure and 
-        // intersection with derivations here.
-        return algebra;
+/** Uses the existing typed AlgebraFlow; no second engine or DA/O result transfer. */
+public final class TwoTierFlow {
+    private TwoTierFlow() { }
+    public static IAlgebraFlow<RationalMatrix> execute(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input) {
+        return math.flow(math.twoTierOperators,Collections.singletonList(input))
+                .performFlatAlgebraTransfer("associator-preservers");
     }
 }

@@ -1,70 +1,23 @@
 package mathematics.topology;
 
+import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import java.util.*;
 
-/**
- * Investigates the continuum prerequisites for Causal Dynamical Triangulations (CDT).
- *
- * <p>This class aims to determine:
- * 1. The requirements for a sequence of triangulations.
- * 2. The existence of a controlled refinement.
- * 3. The construction of a transfer matrix.
- * 4. The existence of a continuum scaling limit.</p>
- */
+/** Explicit boundary: arbitrary geometry matrices are not evidence of a CDT continuum limit. */
 public final class CDTContinuumPrerequisites {
-
+    public enum Status { UNRESOLVED }
     private final List<RationalMatrix> geometryData;
-
     public CDTContinuumPrerequisites(List<RationalMatrix> geometryData) {
-        this.geometryData = geometryData;
+        if(geometryData==null) throw new IllegalArgumentException("Geometry list required");
+        this.geometryData=Collections.unmodifiableList(new ArrayList<>(geometryData));
     }
-
-    /**
-     * Determines the requirements for a sequence of triangulations.
-     */
     public List<String> getSequenceRequirements() {
-        // Implementation would check for consistency in the 
-        // growth of simplices and causal structure.
-        if (geometryData == null || geometryData.isEmpty()) {
-            return Collections.emptyList();
-        }
-        return Arrays.asList("Simplicial growth", "Causal gluing", "Volume scaling");
+        return Collections.unmodifiableList(Arrays.asList("Defined causal triangulation sequence", "Explicit causal refinement maps", "Action-derived transfer operators", "Controlled spectral convergence", "Scaling-limit proof"));
     }
-
-    /**
-     * Investigates the existence of a controlled refinement.
-     */
-    public boolean hasControlledRefinement() {
-        // Implementation would check if refining the triangulation 
-        // preserves the causal structure and local geometry.
-        return false;
-    }
-
-    /**
-     * Constructs a transfer matrix for the continuum limit.
-     */
-    public List<RationalMatrix> constructTransferMatrix() {
-        // Implementation would define the transfer matrix in the 
-        // continuum limit (e.g., as an operator on a Hilbert space).
-        return new ArrayList<>();
-    }
-
-    /**
-     * Determines if a continuum scaling limit exists.
-     */
-    public boolean hasContinuumScalingLimit() {
-        if (geometryData == null || geometryData.isEmpty()) {
-            return false;
-        }
-        // Use the RG solver to find a stable fixed point.
-        CDTRenormalizationGroup rg = new CDTRenormalizationGroup(geometryData);
-        return rg.findFixedPoint();
-    }
-
-    public List<RationalMatrix> getGeometryData() {
-        return geometryData;
-    }
+    public Status status() { return Status.UNRESOLVED; }
+    public boolean hasControlledRefinement() { throw MathFailure.undefined("UNRESOLVED: no refinement maps supplied or verified"); }
+    public List<RationalMatrix> constructTransferMatrix() { throw MathFailure.undefined("UNRESOLVED: use an action-defined finite transfer operator; geometry matrices alone are insufficient"); }
+    public boolean hasContinuumScalingLimit() { throw MathFailure.undefined("UNRESOLVED: finite fixed points do not establish a continuum limit"); }
+    public List<RationalMatrix> getGeometryData() { return geometryData; }
 }

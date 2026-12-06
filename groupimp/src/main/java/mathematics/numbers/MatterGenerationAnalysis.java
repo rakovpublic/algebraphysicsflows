@@ -30,28 +30,22 @@ public final class MatterGenerationAnalysis {
      * Searches for invariant decompositions of the occupation space.
      */
     public List<Integer> findGenerationMultiplicities() {
-        // Implementation would search for invariant decompositions of the 16D space
-        // under the joint action of colour and weak symmetries.
-        // We look for a multiplicity of 3 in the irreducible constituents.
-        return new ArrayList<>();
+        throw mathematics.core.MathFailure.undefined("UNRESOLVED: invariant blocks do not by themselves determine isomorphism-class multiplicities or physical generations");
     }
 
     /**
      * Investigates centralizer structures for natural multiplicity.
      */
     public List<RationalMatrix> investigateCentralizerStructures() {
-        // Implementation would compute the centralizers of the derived gauge generators
-        // and check if they admit a 3D representation or other structure.
-        return new ArrayList<>();
+        List<RationalMatrix> joint=new ArrayList<>(colourGenerators); joint.addAll(weakGenerators);
+        return DAOJointModuleDecomposition.commutant(joint);
     }
 
     /**
      * Searches for natural automorphism orbits that might correspond to generations.
      */
     public List<Integer> findAutomorphismOrbits() {
-        // Implementation would use the TwoTierAutomorphismAnalysis to find 
-        // orbits of the basis elements under the symmetry group.
-        return new ArrayList<>();
+        throw mathematics.core.MathFailure.undefined("UNRESOLVED: no DA/O automorphism action was constructed; Two-Tier results cannot be imported automatically");
     }
 
     public List<RationalMatrix> getOccupationBasis() {

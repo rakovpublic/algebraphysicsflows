@@ -1,66 +1,40 @@
 package mathematics.topology;
 
+import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import mathematics.linear.RationalVector;
+import mathematics.numbers.Rational;
+import java.util.*;
 
-/**
- * Investigates a causal-set-derived discrete differential or Dirac-type operator.
- *
- * <p>This class uses actual causal relations and intervals to construct an operator
- * that is invariant under causal-set isomorphism. It aims to determine whether 
- * this operator produces nontrivial spectral data and its relation to the 
- * DA/O occupation representation.</p>
+/** Order-derived finite skew link operator D=L-L^T. This is a defined observable,
+ * not a claimed continuum spinor Dirac operator or a CDT construction.
  */
 public final class CSTDiscreteOperator {
-
-    private final List<RationalMatrix> causalRelations;
+    private final FiniteCausalSet order;
     private final RationalMatrix discreteOperator;
-
-    public CSTDiscreteOperator(List<RationalMatrix> relations) {
-        this.causalRelations = relations;
-        // Construct the operator from the causal relations.
-        this.discreteOperator = new RationalMatrix(new Rational[][]{{Rational.ZERO}});
+    public CSTDiscreteOperator(List<RationalMatrix> relations) { this(CSTInvariantExpansion.fromMatrices(relations)); }
+    public CSTDiscreteOperator(FiniteCausalSet order) {
+        this.order=Objects.requireNonNull(order); int n=order.size();
+        if(n==0) throw MathFailure.undefined("Zero-sized rational operators are not represented");
+        Rational[][] d=new Rational[n][n];
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) d[i][j]=Rational.of((order.isLink(i,j)?1:0)-(order.isLink(j,i)?1:0));
+        discreteOperator=new RationalMatrix(d);
     }
-
-    /**
-     * Computes the spectrum of the causal-set-derived operator.
-     */
     public List<Rational> computeSpectrum() {
-        // Implementation would find eigenvalues of D_cst^2.
-        return new ArrayList<>();
+        RationalMatrix square=discreteOperator.multiply(discreteOperator); List<Rational> result=new ArrayList<>();
+        for(Rational eigen:square.rationalEigenvalues()) for(int i=0;i<square.eigenvalueMultiplicity(eigen);i++) result.add(eigen);
+        if(result.size()!=square.rows()) throw MathFailure.undefined("D^2 has nonrational eigenvalues; no truncated spectrum is returned");
+        return Collections.unmodifiableList(result);
     }
-
-    /**
-     * Identifies eigenvectors and their corresponding spectral weights.
-     */
     public List<RationalVector> computeEigenvectors() {
-        // Implementation would solve the eigenvalue problem.
-        return new ArrayList<>();
+        computeSpectrum(); RationalMatrix square=discreteOperator.multiply(discreteOperator); List<RationalVector> result=new ArrayList<>();
+        for(Rational eigen:square.rationalEigenvalues()) result.addAll(square.eigenspace(eigen));
+        if(result.size()!=square.rows()) throw MathFailure.undefined("Full rational eigenbasis unavailable");
+        return Collections.unmodifiableList(result);
     }
-
-    /**
-     * Verifies symmetry properties of the operator (e.g., parity, chirality).
-     */
-    public boolean verifySymmetries() {
-        // Check if D_cst commutes with the DA/O complex structure J.
-        return true;
-    }
-
-    /**
-     * Determines whether the operator produces a continuum Dirac operator.
-     */
-    public String determineContinuumLimit() {
-        // Compare spectral density with continuum expectations.
-        return "Pending analysis.";
-    }
-
-    public RationalMatrix getDiscreteOperator() {
-        return discreteOperator;
-    }
-
-    public List<RationalMatrix> getCausalRelations() {
-        return causalRelations;
-    }
+    /** The explicitly intended finite symmetry is skew-adjointness, not weak chirality. */
+    public boolean verifySymmetries() { return discreteOperator.transpose().equals(discreteOperator.scale(Rational.of(-1))); }
+    public String determineContinuumLimit() { return "UNRESOLVED: no embedding, scale sequence, spin representation or convergence proof"; }
+    public RationalMatrix getDiscreteOperator() { return discreteOperator; }
+    public List<RationalMatrix> getCausalRelations() { return new CSTInvariantExpansion(order).getCausalRelations(); }
 }

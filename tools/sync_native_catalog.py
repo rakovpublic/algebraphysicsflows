@@ -8,8 +8,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATABASE = ROOT / "mathematics-coverage.json"
 MANIFEST = ROOT / "groupimp/src/test/resources/mathematics/concrete-catalog.tsv"
-DATE = "2026-11-22"
+DATE = "2026-12-06"
 OWNERS = {
+    "DAOModuleDecompositionAlgebra": ("DAOJointModule", "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved"),
+    "TwoTierAssociatorRegistration": ("TwoTierTensorOperators", "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification"),
+    "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred"),
     "IntegralConeMapSpaceAlgebra": ("ConeMapSpace", "Additive lattices of retained cone maps and their integral homotopy quotient, with boundary intersection, torsion, class projection and representative squares"),
     "IntegralConeEquivalenceAlgebra": ("ConeEquivalence", "Integral equivalences between retained cones with opposite witnessed squares, both inverse homotopies, bounded retained-inverse solving, composition, typed actions and inverse integral maps"),
     "IntegralConeHomotopyAlgebra": ("ConeHomotopy", "Integral homotopies between retained cone maps, bounded integral solving and complete affine generators, exact witness composition, typed actions and explicit or solved contractions"),
@@ -217,6 +220,29 @@ CONDITIONS = {
 
 
 OWNER_CONDITIONS = {
+    "DAOModuleDecompositionAlgebra": {
+        "analyze": "Input is a nonempty list of equal-size square rational generators. Unsplit blocks can have UNRESOLVED irreducibility; no physical matter interpretation is inferred.",
+        "commutant": "Solves every DG-GD equation exactly; outputs are operators, not subspace bases.",
+        "invariant-subspaces": "Constructs invariant rational blocks whose concatenation is invertible; not a guaranteed irreducible decomposition.",
+        "factor-preserves-metric": "The selected index must identify one of the three constructed factors; tests X^T G+GX=0 on actual matrices.",
+        "factor-preserves-complex-structure": "Valid factor index; tests commutation with the distinguished J, not uniqueness under all automorphisms.",
+        "factor-preserves-singlet": "Valid factor index; checks (I-P)XP=0 for the actual singlet projector.",
+        "anomaly-traces": "Supplied same-size matrices; returns all mixed tensor components. Physical chiral representation matching remains unresolved."
+    },
+    "TwoTierAssociatorRegistration": {
+        "associator-preservers": "Full rational endomorphism space of the implemented boundary. Signed XOR grading is checked against all basis products before tensor reduction.",
+        "ordinary-derivations": "Solves the binary Leibniz identity, distinct from the ternary associator identity.",
+        "intersection": "Solves the combined binary and ternary system; no hardcoded dimension.",
+        "associator-image": "Basis of the image span of all associators in the algebra, not an operator-space basis.",
+        "lie-closed": "Every pairwise operator bracket is tested for membership in the solved exact space."
+    },
+    "CCDRFinitePathAlgebra": {
+        "analyze": "Typed finite CDT/CST/CFS data plus exactly one independent algebra input. Does not derive a coupling or continuum limit.",
+        "finite-operator": "CDT uses finite cochain Hodge-Dirac with positive boundary sizes; CST uses skew link operator on a nonempty order; CFS uses a weight Hessian at fixed support. These operators are not identified across paths.",
+        "rg-fixed-points": "Requires an explicitly supplied affine map g'=Ag+b and scale-step definition. Fixed points are not a derived CDT RG flow or continuum proof.",
+        "rg-jacobian": "Returns A for the supplied affine map only.",
+        "rg-step": "Requires the supplied affine map and a vector of matching coupling dimension."
+    },
     "IntegralConeMapSpaceAlgebra": {
         "from-cones": "Retain the exact full source and target defining cones without eager reduction or Hom-rank checks. Algebraic queries impose their resource bounds separately.",
         "source": "Return the full source cone, including its defining chain map and both labelled relative pairs.",
@@ -1605,6 +1631,8 @@ OWNER_CONDITIONS = {
         "empty": "The unique zero-dimensional vector, not a zero vector of every dimension.",
     },
     "RationalMatrixFamily": {
+        "descend-operator": "First input F is surjective and second input X is square on its source. Requires FX ker(F)=0; constructs the unique induced operator and verifies barX F=FX.",
+        "operator-descends": "Checks the exact kernel-invariance criterion for a square source endomorphism; descent construction additionally requires surjectivity onto the stated target.",
         "add": "Both matrices have identical row and column counts.",
         "subtract": "Both matrices have identical row and column counts.",
         "multiply": "The first matrix's column count equals the second matrix's row count; the result retains the outer dimensions.",
@@ -2115,6 +2143,18 @@ def record(identifier, owner, concept, paths, operation=None):
                          "groupimp/src/main/java/mathematics/topology/RelativeSimplicialCochain.java",
                          "groupimp/src/main/java/mathematics/linear/IntegerSmithNormalForm.java"]
     tests = ["groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java"]
+    if owner == "DAOModuleDecompositionAlgebra":
+        tests += ["groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java", "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"]
+        paths += ["groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java", "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java", "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"]
+    if owner == "RationalMatrixFamily":
+        tests += ["groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"]
+        paths += ["groupimp/src/main/java/mathematics/linear/RationalOperatorDescent.java"]
+    if owner == "TwoTierAssociatorRegistration":
+        tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"]
+        paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
+    if owner == "CCDRFinitePathAlgebra":
+        tests += ["groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"]
+        paths += ["groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java", "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"]
     if owner in BOOLEAN_TRANSITION_OWNERS:
         tests.append("groupimp/src/test/java/operations/NativeBooleanTransitionTest.java")
     if owner in ("IntegralChainConeMapAlgebra", "IntegralConeHomotopyAlgebra", "IntegralConeEquivalenceAlgebra") and (not operation or operation["id"] in (
@@ -2678,6 +2718,10 @@ def record(identifier, owner, concept, paths, operation=None):
     if owner == "ResidueRing":
         value["known_limitations"].append("Only fixed moduli greater than one are supported. Enumeration and congruence solution lists are capped at 10000 outputs; exceeding the cap is IMPLEMENTATION_FAILURE, not mathematical nonexistence.")
         value["references"].append("https://doc.sagemath.org/html/en/reference/finite_rings/sage/rings/finite_rings/integer_mod.html")
+    if owner in ("DAOModuleDecompositionAlgebra", "TwoTierAssociatorRegistration", "CCDRFinitePathAlgebra"):
+        value["provenance"]["implemented_by"] = "Academia Co-scientist"
+        value["provenance"]["generated_by_model"] = "GPT-6.1 Sol"
+        value["known_limitations"].append("Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md.")
     return value
 
 

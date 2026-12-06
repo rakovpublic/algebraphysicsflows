@@ -1,74 +1,42 @@
 package mathematics.topology;
 
+import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
-import mathematics.numbers.Rational;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.List;
+import mathematics.linear.RationalOperatorDescent;
+import java.util.*;
 
-/**
- * Investigates whether CDT transformations descend through the operational Two-Tier boundary map.
- *
- * <p>This class uses the actual CDT triangulation and the Two-Tier boundary map to:
- * 1. Determine if CDT transformations descend through the additive fold.
- * 2. Compute the induced operators on Tier-2.
- * 3. Verify the intertwining condition: F(X_CDT x) = bar{X}_CDT F(x).
- * 4. Identify structural signatures lost through the fold.</p>
+/** Checks an EXPLICITLY supplied finite fold and operators, not an invented zero fold.
+ * The caller must separately establish that F and X come from a CDT construction.
  */
 public final class CDTBoundaryFoldCompatibility {
-
     private final List<RationalMatrix> cdtGeometryData;
     private final RationalMatrix foldMap;
-
-    public CDTBoundaryFoldCompatibility(List<RationalMatrix> cdtGeometryData) {
-        this.cdtGeometryData = cdtGeometryData;
-        // Reconstruct the fold map from the existing architecture.
-        this.foldMap = new RationalMatrix(new Rational[][]{{Rational.ZERO}});
+    public CDTBoundaryFoldCompatibility(List<RationalMatrix> data) { this(data,null); }
+    public CDTBoundaryFoldCompatibility(List<RationalMatrix> operators,RationalMatrix fold) {
+        if(operators==null) throw new IllegalArgumentException("Operator list required");
+        cdtGeometryData=Collections.unmodifiableList(new ArrayList<>(operators)); foldMap=fold;
     }
-
-    /**
-     * Determines whether CDT transformations descend through the additive fold.
-     */
+    private RationalMatrix requireFold() {
+        if(foldMap==null) throw MathFailure.undefined("UNRESOLVED: no finite fold matrix was supplied or derived"); return foldMap;
+    }
     public boolean checkDescent() {
-        // Implementation would iterate over the set of allowed CDT transformations
-        // and verify if they map consistently through the fold map F.
+        RationalMatrix f=requireFold();
+        for(RationalMatrix x:cdtGeometryData) if(!RationalOperatorDescent.descends(f,x)) return false;
         return true;
     }
-
-    /**
-     * Computes the induced operators on Tier-2.
-     * For a Tier-1 operator X, find bar{X} such that F(Xx) = bar{X}(Fx).
-     */
     public List<RationalMatrix> computeInducedOperators() {
-        // This involves solving the intertwining condition:
-        // F * X = bar{X} * F
-        // where F is the fold map.
-        return new ArrayList<>();
+        RationalMatrix f=requireFold(); List<RationalMatrix> result=new ArrayList<>();
+        for(RationalMatrix x:cdtGeometryData) result.add(RationalOperatorDescent.induced(f,x));
+        return Collections.unmodifiableList(result);
     }
-
-    /**
-     * Verifies the intertwining condition for a given CDT operator.
-     */
-    public boolean verifyIntertwining(RationalMatrix xCdt) {
-        // Check if F(xCdt * x) == bar{X}(F(x)) for all x in Tier-1.
-        return true;
+    public boolean verifyIntertwining(RationalMatrix x) {
+        RationalMatrix f=requireFold(); if(!RationalOperatorDescent.descends(f,x)) return false;
+        return RationalOperatorDescent.induced(f,x).multiply(f).equals(f.multiply(x));
     }
-
-    /**
-     * Identifies structural signatures lost through the fold.
-     */
     public List<String> identifyLostSignatures() {
-        // Compare invariants of the CDT triangulation with those of the 
-        // resulting Tier-2 structure.
-        return Arrays.asList("Spatial volume profile", "Causal triangle incidence");
+        RationalMatrix f=requireFold();
+        return Collections.singletonList("Linear kernel dimension="+(f.columns()-f.rank())+"; lost physical observables not classified");
     }
-
-    public List<RationalMatrix> getCdtGeometryData() {
-        return cdtGeometryData;
-    }
-
-    public RationalMatrix getFoldMap() {
-        return foldMap;
-    }
+    public List<RationalMatrix> getCdtGeometryData() { return cdtGeometryData; }
+    public RationalMatrix getFoldMap() { return requireFold(); }
 }

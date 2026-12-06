@@ -18,6 +18,7 @@ public final class DAOHiggsDirectionDerivation {
     private final RationalMatrix higgsAnsatz;
     private final RationalMatrix complexStructure;
     private final List<RationalMatrix> metricSkewBasis;
+    private RationalMatrix dirac;
 
     public DAOHiggsDirectionDerivation(List<RationalMatrix> gauge, 
                                        RationalMatrix higgs, 
@@ -27,6 +28,11 @@ public final class DAOHiggsDirectionDerivation {
         this.higgsAnsatz = higgs;
         this.complexStructure = j;
         this.metricSkewBasis = kBasis;
+    }
+
+    /** Supply D explicitly; the commutator image is not a full spectral-triple fluctuation calculation. */
+    public DAOHiggsDirectionDerivation(List<RationalMatrix> gauge,RationalMatrix higgs,RationalMatrix j,List<RationalMatrix> kBasis,RationalMatrix dirac) {
+        this(gauge,higgs,j,kBasis); this.dirac=dirac;
     }
 
     /**
@@ -63,8 +69,8 @@ public final class DAOHiggsDirectionDerivation {
     }
 
     private RationalMatrix derivationDirac() {
-        // Placeholder for the actual Dirac operator D from FiniteDiracSpectralAction
-        return new RationalMatrix(new Rational[][]{{Rational.ZERO}});
+        if(dirac==null) throw mathematics.core.MathFailure.undefined("UNRESOLVED: supply a Dirac operator; no 1x1 zero substitute is allowed");
+        return dirac;
     }
 
     private boolean inSpan(List<RationalMatrix> basis, List<RationalMatrix> tested) {
@@ -79,11 +85,11 @@ public final class DAOHiggsDirectionDerivation {
             }
         }
         RationalMatrix spanMatrix = new RationalMatrix(rows);
-        List<RationalVector> nullspace = spanMatrix.nullspace();
+        int actualRank = spanMatrix.rank();
         
         List<RationalMatrix> combined = new ArrayList<>(basis);
         combined.add(tested.get(0));
-        return spanRank(combined) == dim;
+        return spanRank(combined) == actualRank;
     }
 
     private int spanRank(List<RationalMatrix> matrices) {
