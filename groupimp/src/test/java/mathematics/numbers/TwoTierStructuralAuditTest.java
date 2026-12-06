@@ -19,20 +19,48 @@ public class TwoTierStructuralAuditTest {
     @Test
     public void testFactorPreservingOperators() {
         TwoTierOperatorAlgebra algebra = TwoTierOperatorAlgebra.model();
-        int[] coreBasis = algebra.coreBasis(); // Basis for B factor (64D)
-        int dimB = coreBasis.length;
+        // The basis for M(B) is the full End(B), which has dimension 64^2 = 4096.
+        // We check if operators in the metric-skew basis preserve the H and D factors.
+        // Mapping: complex index p = i * 16 + j, where i is quaternion (0..3) and j is crossed-product (0..15).
+        // Rational basis k = 2p or 2p+1.
         
-        System.out.println("Core basis dimension (B factor): " + dimB);
+        List<RationalMatrix> msBasis = algebra.lieAlgebra();
+        System.out.println("Testing " + msBasis.size() + " metric-skew operators for factor preservation.");
 
-        // Construct the basis for M(B) using left and right operators on the core basis.
-        // M(B) has dimension dimB^2 = 4096.
-        List<RationalMatrix> mBBasis = new ArrayList<>();
-        for (int i = 0; i < dimB; i++) {
-            mBBasis.add(algebra.coreLeftMultiplication(i));
-            mBBasis.add(algebra.coreRightMultiplication(i));
+        for (int idx = 0; idx < msBasis.size(); idx++) {
+            RationalMatrix T = msBasis.get(idx);
+            boolean preservesH = true;
+            boolean preservesD = true;
+
+            for (int p = 0; p < 64; p++) {
+                int i = p / 16;
+                int j = p % 16;
+
+                // Check column 2p
+                for (int k = 0; k < 128; k++) {
+                    Rational val = T.get(k, 2 * p);
+                    if (val.signum() != 0) {
+                        int k_complex = k / 2;
+                        int k_i = k_complex / 16;
+                        int k_j = k_complex % 16;
+                        if (k_j != j) preservesH = false;
+                        if (k_i != i) preservesD = false;
+                    }
+                }
+                // Check column 2p+1
+                for (int k = 0; k < 128; k++) {
+                    Rational val = T.get(k, 2 * p + 1);
+                    if (val.signum() != 0) {
+                        int k_complex = k / 2;
+                        int k_i = k_complex / 16;
+                        int k_j = k_complex % 16;
+                        if (k_j != j) preservesH = false;
+                        if (k_i != i) preservesD = false;
+                    }
+                }
+            }
+            System.out.println("Operator " + idx + ": preservesH=" + preservesH + ", preservesD=" + preservesD);
         }
-        // Note: This is a simplification; we need to ensure independence and correct span.
-        System.out.println("Constructed M(B) basis from core left/right operators.");
     }
 
     @Test
