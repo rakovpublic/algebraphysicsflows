@@ -1,6 +1,6 @@
 # CCDR Standard Model — Six-Path Status
 
-Status: **all six paths audited. None is complete. CDT-Dixon is `PARTIALLY_IMPLEMENTED`; CST-Dixon and CFS-Dixon are `FINITE_TOY_ONLY`. All three Two-Tier paths now have explicit finite toy bridges (`FINITE_TOY_ONLY`), while the full Tier-1-to-Tier-2 multiplicative embedding remains `FALSIFIED`. The shared Two-Tier derivation algebra carries an exact abstract `su(3)` obstruction: its derived algebra splits into four 6-dimensional ideals, so no non-zero `su(3)` embeds. The earlier `sl_2^8` certificate and the degree-four-field reading of the 12-dimensional block are withdrawn. No equivalence between any two paths is established.**
+Status: **all six paths audited. None is complete. CDT-Dixon is `PARTIALLY_IMPLEMENTED`; CST-Dixon and CFS-Dixon are `FINITE_TOY_ONLY`. All three Two-Tier paths now have explicit finite toy bridges (`FINITE_TOY_ONLY`), while the full Tier-1-to-Tier-2 multiplicative embedding remains `FALSIFIED`. The shared Two-Tier derivation algebra carries an exact abstract `su(3)` obstruction: its derived algebra splits into four 6-dimensional ideals, so no non-zero `su(3)` embeds. The earlier `sl_2^8` certificate and the degree-four-field reading of the 12-dimensional block are withdrawn. The shared Two-Tier multiplication-operator algebra is exactly `M_64(Q(i))` (dimension 8192), while its raw 254-dimensional generator span is not Lie closed. No equivalence between any two paths is established.**
 
 The six paths are independent. A result obtained in one path is not attributed to another. The shared algebra is a common carrier, not a common derivation.
 
@@ -175,7 +175,7 @@ Evidence: `TwoTierEmbeddingObstructionTest`, `TwoTierBridgeTest`, `FiniteCausalF
 - `RationalOctonion`, `RationalQuaternion`, `RationalDixonZ2`, `RationalTwistedHahnSeries`, `RationalTwistedLatticeAlgebra`.
 - `FiniteDiracSpectralAction`.
 - `CCDRChiralFold`.
-- `TwoTierAlgebra`, `TwoTierDerivationAlgebra`, `FullTwoTierDerivationAlgebra`.
+- `TwoTierAlgebra`, `TwoTierDerivationAlgebra`, `FullTwoTierDerivationAlgebra`, `TwoTierOperatorAlgebra`.
 - Committed tests for the algebraic carriers.
 
 ### Path-specific
@@ -220,6 +220,10 @@ The shared algebra cannot be used to claim a CST or CFS derivation. Any such cla
 | Compact \(\mathfrak{su}(2)\) embedding | `VERIFIED_EXACT` | inertia \((0,3,0)\), not \((2,1,0)\) |
 | Split \(\mathfrak{sl}(2,\mathbb R)\) | `VERIFIED_EXACT`, separate from compact | inertia \((2,1,0)\) |
 | Full commuting SM gauge algebra | `FALSIFIED` for \(g=\operatorname{Der}(A)\) | no \(\mathfrak{su}(3)\) factor |
+| Raw multiplication-operator span | \(254\), **not** Lie closed | `TwoTierOperatorAlgebra` (witness \([L_1,L_2]\)) |
+| Multiplication algebra \(M(A)\) | \(M_{64}(\mathbb Q(i))\), dimension \(8192\) | `TwoTierOperatorAlgebra` |
+| Operator Lie closure | \(gl_{64}(\mathbb Q(i))\), dimension \(8192\) | `TwoTierOperatorAlgebra` |
+| Operator-algebra centre / derived | \(2 / 8190\) | `TwoTierOperatorAlgebra` |
 
 The full derivation algebra is not the factor-wise 10-dimensional algebra: it
 includes 16 mixed directions. The colour \(su(3)\) stabilizer has dimension 8.
@@ -249,6 +253,20 @@ abstract \(\mathfrak{su}(3)\) is `FALSIFIED`. A compact \(\mathfrak{su}(2)\)
 not physical hypercharge. This concerns the shared Two-Tier algebra and is not
 transferred to the Dixon branches.
 
+The left/right multiplication operators of the Two-Tier algebra were also
+audited exactly (`TwoTierOperatorAlgebra`). Their raw span is \(254=2\cdot128-2\)
+and is **not** a Lie subalgebra: an exact modulo-prime witness leaves the span.
+The closed object is the associative multiplication algebra. The factorisations
+\(B=H\otimes D\) and \(A=C\otimes B\) (with \(C=\mathbb Q(i)\)) are verified
+entrywise, and the factor and reduced closures give
+\[
+M(A)=M_{64}(\mathbb Q(i)),\qquad \dim_{\mathbb Q}M(A)=8192,
+\]
+with Lie closure \(gl_{64}(\mathbb Q(i))\), centre \(C\cdot I\) (dimension 2)
+and derived algebra \(sl_{64}(\mathbb Q(i))\) (dimension 8190). This is a
+structural statement about the shared carrier; it derives no Standard Model
+gauge group, representation, or quantum number.
+
 ---
 
 ## 10. Overall verdict
@@ -275,6 +293,7 @@ mvn -f groupimp/pom.xml -q test -Dtest=TwoTierEmbeddingObstructionTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierBoundaryFoldTest
 mvn -f groupimp/pom.xml -q test -Dtest=FullTwoTierDerivationAlgebraTest
 mvn -f groupimp/pom.xml -q test -Dtest=TwoTierGaugeEmbeddingAnalysisTest
+mvn -f groupimp/pom.xml -q test -Dtest=TwoTierOperatorAlgebraTest
 mvn -f groupimp/pom.xml -q test -Dtest=FiniteCausalSetTest
 mvn -f groupimp/pom.xml -q test -Dtest=CstTwoTierDerivationTest
 mvn -f groupimp/pom.xml -q test -Dtest=FiniteCausalFermionSystemTest
