@@ -40,7 +40,6 @@ public final class CDTContinuumPrerequisites {
     public boolean hasControlledRefinement() {
         // Implementation would check if refining the triangulation 
         // preserves the causal structure and local geometry.
-        // Returns false as no actual refinement logic is implemented yet.
         return false;
     }
 
@@ -57,10 +56,12 @@ public final class CDTContinuumPrerequisites {
      * Determines if a continuum scaling limit exists.
      */
     public boolean hasContinuumScalingLimit() {
-        // Implementation would check for the existence of a 
-        // renormalization group fixed point or similar.
-        // Returns false as no actual scaling limit proof is implemented yet.
-        return false;
+        if (geometryData == null || geometryData.isEmpty()) {
+            return false;
+        }
+        // Use the RG solver to find a stable fixed point.
+        CDTRenormalizationGroup rg = new CDTRenormalizationGroup(geometryData);
+        return rg.findFixedPoint();
     }
 
     public List<RationalMatrix> getGeometryData() {
