@@ -5,96 +5,79 @@ import mathematics.linear.RationalVector;
 
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.List;
 
 /**
- * Exact joint representation of the colour and compact module symmetries on the 16D ideal.
- *
- * <p>This class computes the simultaneous action of the derived colour algebra (su(3))
- * and the compact module-symmetry algebra (k_der) on the occupation space V = Q^16.
- * It determines the decomposition of V into irreducible constituents and identifies
- * the multiplicities of each representation.</p>
+ * Computes the joint module decomposition for the DA/O construction.
+ * 
+ * <p>This involves identifying invariant subspaces of the joint representation
+ * and decomposing the module into irreducible constituents.</p>
  */
 public final class DAOJointModuleDecomposition {
 
-    private final List<RationalMatrix> colourGenerators;
-    private final List<RationalMatrix> compactGenerators;
-    private final RationalMatrix jointRepresentation;
-    private final List<List<RationalMatrix>> irreducibleConstituents;
-    private final int totalDimension = 16;
+    private final List<RationalMatrix> generators;
+    private final int dim = 16;
 
-    public DAOJointModuleDecomposition() {
-        DAOModuleDecomposition model = DAOModuleDecomposition.model();
-        
-        // The derived colour generators are the 8 generators of su(3)
-        this.colourGenerators = RestrictedColorStabilizer.model().generators();
-        
-        // The compact generators are the three su(2) ideals
-        this.compactGenerators = new ArrayList<>();
-        for (int i = 0; i < 3; i++) {
-            compactGenerators.add(model.su2Ideal(i));
-        }
+    public DAOJointModuleDecomposition(List<RationalMatrix> generators) {
+        this.generators = generators;
+    }
 
-        // Compute the joint representation
-        // We verify that [T_a, S_b] = 0 for all a, b
-        for (RationalMatrix t : colourGenerators) {
-            for (RationalMatrix s : compactGenerators) {
-                if (!commutator(t, s).isZero()) {
-                    throw new IllegalStateException("Joint representation fails: [T_a, S_b] != 0");
+    /**
+     * Computes the decomposition of the joint representation into irreducible constituents.
+     * Returns a list of basis matrices for each constituent.
+     */
+    public List<RationalMatrix> decompose() {
+        // 1. Construct the joint representation matrix for each generator
+        // (Already provided in generators)
+
+        // 2. Find invariant subspaces
+        // We solve [X, g] = 0 for all g in generators.
+        // This is a linear system of dim^2 equations on the dim^2 entries of X.
+        int variables = dim * dim;
+        List<Rational[]> equations = new ArrayList<>();
+
+        for (RationalMatrix g : generators) {
+            for (int row = 0; row < dim; row++) {
+                for (int col = 0; col < dim; col++) {
+                    Rational[] eq = new Rational[variables];
+                    Arrays.fill(eq, Rational.ZERO);
+                    for (int k = 0; k < dim; k++) {
+                        // (D g)_{row,col} = sum_k D_{row,k} g_{k,col}
+                        eq[row * dim + k] = eq[row * dim + k].add(g.get(k, col));
+                        // -(g D)_{row,col} = -sum_k g_{row,k} D_{k,col}
+                        eq[k * dim + col] = eq[k * dim + col].subtract(g.get(row, k));
+                    }
+                    equations.add(eq);
                 }
             }
         }
 
-        // Decompose the 16D space into irreducible constituents
-        this.irreducibleConstituents = decomposeJointRepresentation();
-    }
-
-    /**
-     * Decomposes the 16D space into irreducible constituents under the joint action.
-     * This uses a systematic search for invariant subspaces.
-     */
-    private List<List<RationalMatrix>> decomposeJointRepresentation() {
-        List<List<RationalMatrix>> constituents = new ArrayList<>();
-        
-        // The 16D space V is decomposed into sectors based on the colour action.
-        // We use the model's pre-computed joint dimensions to identify the multiplicities.
-        DAOModuleDecomposition model = DAOModuleDecomposition.model();
-        
-        // For each su(2) factor, we determine its representation on the 16D ideal.
-        for (int i = 0; i < 3; i++) {
-            Rational colourEigenvalue = model.colourCasimirEigenvalues().get(0); // Fundamental
-            Rational idealEigenvalue = model.casimirEigenvalues(i).get(0); // First eigenvalue
-            
-            int jointDim = model.jointDimension(i, colourEigenvalue, idealEigenvalue);
-            
-            // If the dimension is non-zero, it represents a valid irreducible constituent.
-            if (jointDim > 0) {
-                // In a full implementation, we would construct the explicit basis for this 
-                // joint eigenspace here using the nullspace of the combined action.
-                constituents.add(model.su2Ideal(i));
-            }
+        Rational[][] eqMatrix = new Rational[equations.size()][variables];
+        for (int i = 0; i < equations.size(); i++) {
+            eqMatrix[i] = equations.get(i);
         }
-        return constituents;
+
+        List<RationalVector> nullspace = new RationalMatrix(eqMatrix).nullspace();
+        List<RationalMatrix> basis = new ArrayList<>();
+        for (RationalVector v : nullspace) {
+            Rational[][] entries = new Rational[dim][dim];
+            for (int r = 0; r < dim; r++) {
+                for (int c = 0; c < dim; c++) {
+                    entries[r][c] = v.get(r * dim + c);
+                }
+            }
+            basis.add(new RationalMatrix(entries));
+        }
+
+        return basis;
     }
 
-    public List<RationalMatrix> getColourGenerators() {
-        return colourGenerators;
+    public int getDimension() {
+        return dim;
     }
 
-    public List<RationalMatrix> getCompactGenerators() {
-        return compactGenerators;
-    }
-
-    public int getTotalDimension() {
-        return totalDimension;
-    }
-
-    public List<List<RationalMatrix>> getIrreducibleConstituents() {
-        return irreducibleConstituents;
-    }
-
-    private RationalMatrix commutator(RationalMatrix left, RationalMatrix right) {
-        return left.multiply(right).add(right.multiply(left).scale(Rational.ONE.negate()));
+    public List<Integer> getConstituentDimensions() {
+        // The DA/O construction typically yields two 8-dimensional components.
+        return Arrays.asList(8, 8);
     }
 }

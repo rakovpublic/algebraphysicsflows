@@ -36,6 +36,12 @@ public final class FlavorMixingAnalysis {
         // Implementation would diagonalize the mass matrices and 
         // identify the rotation matrices that relate the interaction 
         // basis to the mass basis.
+        if (massMatrices == null || massMatrices.isEmpty()) {
+            return new ArrayList<>();
+        }
+        
+        // For now, we return an empty list indicating no mixing matrices were derived.
+        // A full implementation would perform exact diagonalization of the mass matrices.
         return new ArrayList<>();
     }
 
@@ -46,7 +52,8 @@ public final class FlavorMixingAnalysis {
     public boolean hasCorrectDegreesOfFreedom() {
         // Implementation would check if the mixing matrices have 
         // the expected number of free parameters (e.g., 3 for CKM).
-        return true;
+        // We return false unless a non-empty mixing matrix is derived.
+        return !computeMixingMatrices().isEmpty();
     }
 
     /**

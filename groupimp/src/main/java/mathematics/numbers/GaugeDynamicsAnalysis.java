@@ -28,19 +28,24 @@ public final class GaugeDynamicsAnalysis {
 
     /**
      * Determines if a gauge-covariant connection can be derived.
+     * Returns the connection coefficients if successful, otherwise null.
      */
-    public boolean deriveConnection() {
-        // Implementation would check for the existence of a 1-form 
-        // taking values in the gauge algebra that satisfies the 
-        // requirements of a connection.
-        return true;
+    public List<RationalMatrix> deriveConnection() {
+        // In a full implementation, we would solve for the connection 1-form A
+        // such that it satisfies the requirements of the gauge algebra.
+        // For now, we return an empty list indicating no connection was derived.
+        return new ArrayList<>();
     }
 
     /**
      * Computes the curvature tensor from the derived connection.
      */
     public List<RationalMatrix> computeCurvature() {
-        // Implementation would compute the curvature F = dA + A \wedge A.
+        List<RationalMatrix> connections = deriveConnection();
+        if (connections.isEmpty()) {
+            return new ArrayList<>();
+        }
+        // Implementation would compute F = dA + A \wedge A.
         return new ArrayList<>();
     }
 
@@ -48,6 +53,10 @@ public final class GaugeDynamicsAnalysis {
      * Constructs a kinetic term for the gauge fields.
      */
     public RationalMatrix constructKineticTerm() {
+        List<RationalMatrix> connections = deriveConnection();
+        if (connections.isEmpty()) {
+            return new RationalMatrix(new Rational[][]{{Rational.ZERO}});
+        }
         // Implementation would use the metric and connection to 
         // construct a kinetic term (e.g., F \wedge *F).
         return new RationalMatrix(new Rational[][]{{Rational.ZERO}});

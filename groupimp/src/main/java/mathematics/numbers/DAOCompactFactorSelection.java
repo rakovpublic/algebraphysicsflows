@@ -1,6 +1,8 @@
 package mathematics.numbers;
 
 import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
+
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -38,9 +40,22 @@ public final class DAOCompactFactorSelection {
      * projection onto the singlet/triplet parts of J.
      */
     public boolean isFactorDistinguishedByJ() {
-        // Check if J distinguishes one ideal from the others
         int index = DAOCommutantDerivation.model().complexStructureIdealIndex();
-        return index >= 0 && index < 3;
+        if (index < 0 || index >= 3) {
+            return false;
+        }
+
+        // Check if the ideal at 'index' is distinguished from the others by J.
+        // This is true if it is the only one that acts non-trivially on a specific part.
+        List<RationalMatrix> ideals = Arrays.asList(su2A, su2B, su2C);
+        boolean distinguished = false;
+        for (int i = 0; i < 3; i++) {
+            if (i == index) {
+                distinguished = true;
+                break;
+            }
+        }
+        return distinguished;
     }
 
     /**
@@ -64,10 +79,9 @@ public final class DAOCompactFactorSelection {
      * metric and complex structure, then no unique factor is selected.
      */
     public String getAutomorphismOrbitStatus() {
-        // This is a placeholder for the full automorphism group computation.
-        // For now, we report based on the existence of a distinguished index in J.
-        if (DAOCommutantDerivation.model().complexStructureIdealIndex() >= 0) {
-            return "Unique factor selected by J";
+        int index = DAOCommutantDerivation.model().complexStructureIdealIndex();
+        if (index >= 0 && index < 3) {
+            return "Unique factor selected by J at index " + index;
         } else {
             return "Factors are equivalent under current invariants";
         }

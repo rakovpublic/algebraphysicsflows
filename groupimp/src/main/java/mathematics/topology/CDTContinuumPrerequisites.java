@@ -28,6 +28,9 @@ public final class CDTContinuumPrerequisites {
     public List<String> getSequenceRequirements() {
         // Implementation would check for consistency in the 
         // growth of simplices and causal structure.
+        if (geometryData == null || geometryData.isEmpty()) {
+            return Collections.emptyList();
+        }
         return Arrays.asList("Simplicial growth", "Causal gluing", "Volume scaling");
     }
 
@@ -37,7 +40,8 @@ public final class CDTContinuumPrerequisites {
     public boolean hasControlledRefinement() {
         // Implementation would check if refining the triangulation 
         // preserves the causal structure and local geometry.
-        return true;
+        // Returns false as no actual refinement logic is implemented yet.
+        return false;
     }
 
     /**
@@ -55,7 +59,8 @@ public final class CDTContinuumPrerequisites {
     public boolean hasContinuumScalingLimit() {
         // Implementation would check for the existence of a 
         // renormalization group fixed point or similar.
-        return true;
+        // Returns false as no actual scaling limit proof is implemented yet.
+        return false;
     }
 
     public List<RationalMatrix> getGeometryData() {
