@@ -171,6 +171,18 @@ public final class FiniteSpectralActionAudit implements Serializable {
         return traceOfPower(2 * n).divide(denominator);
     }
 
+    /** Squared coordinate Frobenius norm of D_phi-D_phi^t, computed from the
+     * actual legacy fluctuation. Zero is necessary for a real finite spectral
+     * Dirac operator. The existing Higgs ansatz gives 512*phi^2, so its negative
+     * quadratic trace term is not a physical self-adjoint spectral-action Higgs
+     * derivation. Legacy matrices and trace APIs are not silently replaced.
+     */
+    public Rational fluctuationSelfAdjointDefect(Rational phi) {
+        RationalMatrix a=source.fluctuated(phi),defect=a.subtract(a.transpose());
+        Rational norm=Rational.ZERO;
+        for(int r=0;r<dimension;r++) for(int c=0;c<dimension;c++) norm=norm.add(defect.get(r,c).pow(2));
+        return norm;
+    }
     public FiniteDiracSpectralAction source() { return source; }
 
     private static RationalMatrix identity(int size) {

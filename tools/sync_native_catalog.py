@@ -185,6 +185,13 @@ EXTRA_TESTS = {
     "ResidueRing": "NativeResidueRingTest",
 }
 CONDITIONS = {
+    "occupation-compact-extension-certificate": "Two native word rounds on the actual occupation basis and full compact colour/J commutant. Full parameter rank excludes nonzero restrictions of ambient binary derivations, not all ambient derivations or enlarged action classes.",
+    "occupation-compact-extension-relations": "Rows [round,word column,ambient coordinate,coefficients...]; exact necessary Leibniz constraints, with native pivot-column reconstruction and original nonassociative parentheses.",
+    "radical-product-recovery-certificate": "Actual W x W basis products recover every N axis. Certifies injectivity of the binary-defect map on all End(N), not physical gauge selection.",
+    "radical-binary-defect-recovery": "Require a 128x128 X supported N to N and zero on W. Sign-normalized native Leibniz-defect columns recover exactly all radical columns of X.",
+    "finite-dirac-fluctuation-adjoint-defect": "Rational phi; actual legacy D+phi H adjoint-defect norm. Nonzero value falsifies self-adjoint spectral-Dirac admissibility for that fluctuation, not all spectral-action Higgs constructions.",
+    "cfs-cyclic-shell": "Vec [V,T,q], V>0, q>=1/2, signed trace allowed. Twelve finite rational-Hermitian competitors, not a selected CFS vacuum or general optimum.",
+    "cfs-cyclic-shell-curve": "Rational q>=1/2; exact normalized piecewise [q,S,B,Sprime,Bprime,branch]. Its irrational cusp is outside rational inputs; restricted-family diagnostics only.",
     "complexification-certificate": "Supplied rational symmetric positive definite metric; complexification answer is conditional on checked adjoint stability, -1 denotes inconclusive.",
     "complex-module-certificate": "Stack G then J; G positive definite, J^2=-I, J orthogonal and commuting with every generator; -1 denotes missing adjoint stability, not irreducibility.",
     "complex-eigenprojector": "Same checked stacked G,J; output is realification of (I-iJ)/2 on the complexification, not a physical Weyl projector.",

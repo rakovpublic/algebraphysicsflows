@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Active Task058 — input49d4fd8
+
+For the specified internal occupation/J/colour inputs, the new native word relations exclude every nonzero compact colour/J-commuting restriction as an ordinary ambient product derivation. This shared algebra theorem supplies no causal-set spinor/internal bridge and imports no CDT foliation/BZ or continuum result. CST order/local finiteness/interval operators still require a manifold/propagation/spinor limit, independently selected internal action and endpoint conditions. Legacy finite real Higgs trace is not a physical self-adjoint fluctuation (defect512phi²). No CFS cap theorem is a CST dynamics theorem. χ→1 unchanged; all13 physical acceptance items incomplete. Proofs ../../audit/TASK058_MATHEMATICAL_RESULTS.md; evidence ../../audit/evidence/task058/verification-summary.json. Next: CST-specific spinor/internal construction and justified larger module action. Earlier active sections historical.
+
 ## Active Task057 — input714c64d, P2
 
 The actual supplied DA/O occupation module has W+W+1+1 with exact projectors/intertwiners and scoped compact/product/anomaly obstructions. This is an unchanged algebra input, not a CST-derived selection. Order-to-Lorentzian/spinor/module/continuum maps remain independent missing obligations; no CDT fold/ensemble imported. Full physical SM NOT COMPLETE. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.

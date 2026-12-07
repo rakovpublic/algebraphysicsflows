@@ -234,6 +234,50 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
         }
         return new RationalMatrix(new Rational[][]{{Rational.of(-1),Rational.of(-1),Rational.of(-1),Rational.ZERO}});
     }
+    /** Constructive binary recovery of every common-associator-radical axis
+     * from two axes in its complementary image. Rows [c,i,j,sign] certify
+     * e_i e_j = sign e_c. Failure is explicit if this carrier loses the property.
+     * For X=P_N X P_N, the Leibniz defect on this pair is sign X(e_c).
+     * Consequently the FULL End(N) defect map is injective, not just each tested
+     * compact basis direction. Also any binary automorphism fixing W pointwise
+     * fixes N pointwise, including disconnected automorphisms.
+     */
+    public RationalMatrix radicalProductRecoveryCertificate() {
+        boolean[] radical=associatorRadicalCoordinates();List<Rational[]> rows=new ArrayList<>();
+        for(int c=0;c<n;c++) if(radical[c]) {
+            boolean found=false;
+            for(int i=0;i<n;i++) if(!radical[i]) {
+                int j=i^c;
+                if(!radical[j]) { rows.add(new Rational[]{Rational.of(c),Rational.of(i),Rational.of(j),Rational.of(sign(i,j))});found=true;break; }
+            }
+            if(!found) throw mathematics.core.MathFailure.undefined("Radical axis has no certified product of image axes");
+        }
+        if(rows.isEmpty()) throw mathematics.core.MathFailure.undefined("Empty radical requires a separate empty certificate");
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    /** Defect columns at the certified W x W recovery pairs, multiplied by the
+     * product sign. Returns exactly the radical columns of X and verifies this
+     * equality from the native binary rule. Domain is X=P_N X P_N only.
+     */
+    public RationalMatrix radicalBinaryDefectRecovery(RationalMatrix x) {
+        boolean[] radical=associatorRadicalCoordinates();
+        if(x.rows()!=n || x.columns()!=n) throw mathematics.core.MathFailure.invalid("128x128 operator required");
+        for(int r=0;r<n;r++) for(int c=0;c<n;c++)
+            if((!radical[r] || !radical[c]) && x.get(r,c).signum()!=0)
+                throw mathematics.core.MathFailure.invalid("Operator must be supported N to N and vanish on W");
+        RationalMatrix pairs=radicalProductRecoveryCertificate();Rational[][] out=new Rational[n][pairs.rows()];
+        for(int k=0;k<pairs.rows();k++) {
+            int c=pairs.get(k,0).numerator().intValueExact(),i=pairs.get(k,1).numerator().intValueExact(),j=pairs.get(k,2).numerator().intValueExact();
+            for(int r=0;r<n;r++) {
+                Rational defect=x.get(r,i^j).multiply(Rational.of(sign(i,j)))
+                        .subtract(x.get(r^j,i).multiply(Rational.of(sign(r^j,j))))
+                        .subtract(x.get(r^i,j).multiply(Rational.of(sign(i,r^i))));
+                out[r][k]=defect.multiply(pairs.get(k,3));
+                if(!out[r][k].equals(x.get(r,c))) throw new IllegalStateException("Binary defect recovery failed");
+            }
+        }
+        return new RationalMatrix(out);
+    }
     public int getDimension() { return solve().size(); }
     public boolean preservesAssociator(RationalMatrix x) { return contains(associatorModel(),x); }
     public boolean isOrdinaryDerivation(RationalMatrix x) { return contains(derivationModel(),x); }

@@ -21,6 +21,8 @@ public final class DAOModuleDecompositionAlgebra extends ConcreteAlgebra<DAOJoin
         binary("complexification-certificate",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,DAOJointModuleDecomposition::complexificationCertificate);
         binary("complex-module-certificate",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,DAOJointModuleDecomposition::complexModuleCertificate);
         binary("complex-eigenprojector",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,DAOJointModuleDecomposition::complexEigenprojector);
+        unary("occupation-compact-extension-certificate",math.unit,math.rectangularMatrices.algebra(),true,u->mathematics.numbers.DAOModuleDecomposition.occupationCompactExtensionCertificate());
+        unary("occupation-compact-extension-relations",math.unit,math.rectangularMatrices.algebra(),true,u->mathematics.numbers.DAOModuleDecomposition.occupationCompactExtensionRelations());
         unary("occupation-product-closure-residuals",math.unit,math.rectangularMatrices.algebra(),false,u->mathematics.numbers.DAOModuleDecomposition.occupationProductClosureResiduals());
         unaryFlat("occupation-compact-vacuum-stabilizer",math.unit,math.rectangularMatrices.algebra(),false,u->mathematics.numbers.DAOModuleDecomposition.occupationCompactVacuumStabilizer());
         unary("occupation-module",math.unit,algebra(),false,u->new DAOJointModuleDecomposition(mathematics.numbers.RestrictedColorStabilizer.model().generators()));

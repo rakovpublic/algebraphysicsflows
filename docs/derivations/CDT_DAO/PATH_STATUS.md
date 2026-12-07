@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Active Task058 — input49d4fd8
+
+The supplied actual occupation/J/colour data now satisfy an exact necessary-relation no-go: every nonzero compact colour/J-commuting restriction fails to extend as an ordinary native-product ambient derivation (word spans28 then32, constraint ranks6 then8). This does not classify all derivations or module gauge laws and does not select that module from CDT. CDT cochain data still do not provide a physical spinor bundle, both endpoint maps, chirality, weak/hypercharge or continuum ensemble. The legacy128D real Higgs ansatz has adjoint defect512phi², so its negative quadratic is not a derived self-adjoint Higgs mass. No CFS cap result is transferred to CDT. χ→1 unchanged; all13 physical acceptance items remain incomplete. Proofs ../../audit/TASK058_MATHEMATICAL_RESULTS.md; final evidence ../../audit/evidence/task058/verification-summary.json; next: CDT-specific Clifford/spinor/internal map and physically justified non-derivation action. Earlier active sections are historical.
+
 ## Active Task057 — input714c64d, P1
 
 Actual chosen-J occupation decomposition W+W+1+1, primitive projectors, intertwiner/compact multiplicities and scoped product/vacuum/anomaly obstructions are native internal results. They do not select e4/J from CDT, supply Weyl chirality or derive weak/hypercharge. Volume-preserving residual-box relaxation ties every axis; this is not a CDT ensemble theorem. Physical3+1/refinement/spinor/module/action bridge remains open. χ->1 unchanged; no CST/CFS continuum transfer. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.

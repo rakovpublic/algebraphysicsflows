@@ -699,6 +699,8 @@ DAOJointModule.positive-metric-irreducibility-certificate	DAOModuleDecomposition
 DAOJointModule.complexification-certificate	DAOModuleDecompositionAlgebra	complexification-certificate	DAOJointModule	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 DAOJointModule.complex-module-certificate	DAOModuleDecompositionAlgebra	complex-module-certificate	DAOJointModule	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 DAOJointModule.complex-eigenprojector	DAOModuleDecompositionAlgebra	complex-eigenprojector	DAOJointModule	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+DAOJointModule.occupation-compact-extension-certificate	DAOModuleDecompositionAlgebra	DAOJointModule.occupation-compact-extension-certificate	Unit	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+DAOJointModule.occupation-compact-extension-relations	DAOModuleDecompositionAlgebra	DAOJointModule.occupation-compact-extension-relations	Unit	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 DAOJointModule.occupation-product-closure-residuals	DAOModuleDecompositionAlgebra	DAOJointModule.occupation-product-closure-residuals	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 DAOJointModule.occupation-compact-vacuum-stabilizer	DAOModuleDecompositionAlgebra	DAOJointModule.occupation-compact-vacuum-stabilizer	Unit	-	Mat(Q)	LIST	TOTAL	ITransferFlatOperation
 DAOJointModule.occupation-module	DAOModuleDecompositionAlgebra	DAOJointModule.occupation-module	Unit	-	DAOJointModule	SCALAR	TOTAL	ITransferOperation
@@ -721,6 +723,8 @@ TwoTierTensorOperators.associator-image	TwoTierAssociatorRegistration	associator
 TwoTierTensorOperators.compact-radical-j-linear	TwoTierAssociatorRegistration	compact-radical-j-linear	TwoTierTensorOperators	-	Mat(Q)	LIST	PARTIAL	ITransferFlatOperation
 TwoTierTensorOperators.compact-radical-j-graded	TwoTierAssociatorRegistration	compact-radical-j-graded	TwoTierTensorOperators	-	Mat(Q)	LIST	PARTIAL	ITransferFlatOperation
 TwoTierTensorOperators.binary-leibniz-witness	TwoTierAssociatorRegistration	binary-leibniz-witness	TwoTierTensorOperators	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+TwoTierTensorOperators.radical-product-recovery-certificate	TwoTierAssociatorRegistration	radical-product-recovery-certificate	TwoTierTensorOperators	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+TwoTierTensorOperators.radical-binary-defect-recovery	TwoTierAssociatorRegistration	radical-binary-defect-recovery	TwoTierTensorOperators	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 TwoTierTensorOperators.lie-closed	TwoTierAssociatorRegistration	lie-closed	TwoTierTensorOperators	-	Boolean	SCALAR	TOTAL	ITransferOperation
 TwoTierTensorOperators.associator-radical-projector	TwoTierAssociatorRegistration	associator-radical-projector	TwoTierTensorOperators	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 TwoTierTensorOperators.associator-splitting-certificate	TwoTierAssociatorRegistration	associator-splitting-certificate	TwoTierTensorOperators	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
@@ -785,6 +789,9 @@ CCDRFinitePath.cfs-hermitian-weight-hessian	CCDRFinitePathAlgebra	CCDRFinitePath
 CCDRFinitePath.cfs-hermitian-action	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-action	FiniteCFSMeasure	-	Q	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.cfs-hermitian-boundedness	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-boundedness	FiniteCFSMeasure	-	Q	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.cfs-hermitian-rank-one-minimum	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-rank-one-minimum	Vec(Q)	-	FiniteCFSMeasure	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cfs-cyclic-shell	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-cyclic-shell	Vec(Q)	-	FiniteCFSMeasure	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cfs-cyclic-shell-curve	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-cyclic-shell-curve	Q	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect	CCDRFinitePathAlgebra	CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect	Q	-	Q	SCALAR	TOTAL	IOneOperandOperation
 CCDRFinitePath.box-fold-geometry	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-geometry	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-from-self-extent	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-from-self-extent	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-scores	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-scores	CCDRBoxFoldGeometry	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation

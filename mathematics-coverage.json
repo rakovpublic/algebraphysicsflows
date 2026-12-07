@@ -80346,6 +80346,152 @@
       "legacy_operation_interface": "ILeftProjectionOperation"
     },
     {
+      "id": "concrete-operation.DAOJointModule.occupation-compact-extension-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.occupation-compact-extension-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Unit",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Unit -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, rational chosen-J primitive projectors, linear/antilinear intertwiners and actual occupation product/vacuum residuals, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.occupation-compact-extension-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Two native word rounds on the actual occupation basis and full compact colour/J commutant. Full parameter rank excludes nonzero restrictions of ambient binary derivations, not all ambient derivations or enlarged action classes."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOOccupationComplexExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "DAOJointModule.occupation-compact-extension-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.occupation-compact-extension-certificate",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.occupation-compact-extension-relations",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.occupation-compact-extension-relations",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Unit",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Unit -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, rational chosen-J primitive projectors, linear/antilinear intertwiners and actual occupation product/vacuum residuals, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.occupation-compact-extension-relations",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Rows [round,word column,ambient coordinate,coefficients...]; exact necessary Leibniz constraints, with native pivot-column reconstruction and original nonassociative parentheses."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOOccupationComplexExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "DAOJointModule.occupation-compact-extension-relations",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.occupation-compact-extension-relations",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
       "id": "concrete-operation.DAOJointModule.occupation-product-closure-residuals",
       "mathematical_area": "Concrete MathTool algebras",
       "subfield": "DAOModuleDecompositionAlgebra",
@@ -81933,6 +82079,148 @@
       "runtime_operation_id": "TwoTierTensorOperators.binary-leibniz-witness",
       "runtime_catalog": "ConcreteMathematics",
       "legacy_operation_name": "binary-leibniz-witness",
+      "legacy_operation_interface": "ILeftProjectionOperation"
+    },
+    {
+      "id": "concrete-operation.TwoTierTensorOperators.radical-product-recovery-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierTensorOperators.radical-product-recovery-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "TwoTierTensorOperators",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "TwoTierTensorOperators -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction and compact radical J-linear/graded operators tested separately against the actual binary Leibniz equation; no physical gauge identification; native operation TwoTierTensorOperators.radical-product-recovery-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Actual W x W basis products recover every N axis. Certifies injectivity of the binary-defect map on all End(N), not physical gauge selection."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "TwoTierTensorOperators.radical-product-recovery-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "radical-product-recovery-certificate",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.TwoTierTensorOperators.radical-binary-defect-recovery",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierTensorOperators.radical-binary-defect-recovery",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "TwoTierTensorOperators",
+      "domain_B": "Mat(Q)",
+      "domain_C": "Mat(Q)",
+      "operation_signature": "TwoTierTensorOperators x Mat(Q) -> Mat(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction and compact radical J-linear/graded operators tested separately against the actual binary Leibniz equation; no physical gauge identification; native operation TwoTierTensorOperators.radical-binary-defect-recovery",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Require a 128x128 X supported N to N and zero on W. Sign-normalized native Leibniz-defect columns recover exactly all radical columns of X."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ILeftProjectionOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "TwoTierTensorOperators.radical-binary-defect-recovery",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "radical-binary-defect-recovery",
       "legacy_operation_interface": "ILeftProjectionOperation"
     },
     {
@@ -87180,6 +87468,255 @@
       "runtime_catalog": "ConcreteMathematics",
       "legacy_operation_name": "CCDRFinitePath.cfs-hermitian-rank-one-minimum",
       "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-cyclic-shell",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-cyclic-shell",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "FiniteCFSMeasure",
+      "operation_signature": "Vec(Q) -> FiniteCFSMeasure",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-cyclic-shell",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Vec [V,T,q], V>0, q>=1/2, signed trace allowed. Twelve finite rational-Hermitian competitors, not a selected CFS vacuum or general optimum."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-cyclic-shell",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-cyclic-shell",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-cyclic-shell-curve",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-cyclic-shell-curve",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Q",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Q -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-cyclic-shell-curve",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Rational q>=1/2; exact normalized piecewise [q,S,B,Sprime,Bprime,branch]. Its irrational cusp is outside rational inputs; restricted-family diagnostics only."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-cyclic-shell-curve",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-cyclic-shell-curve",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Q",
+      "domain_B": null,
+      "domain_C": "Q",
+      "operation_signature": "Q -> Q",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Rational phi; actual legacy D+phi H adjoint-defect norm. Nonzero value falsifies self-adjoint spectral-Dirac admissibility for that fluctuation, not all spectral-action Higgs constructions."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "IOneOperandOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/OneOperandOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect",
+      "legacy_operation_interface": "IOneOperandOperation"
     },
     {
       "id": "concrete-operation.CCDRFinitePath.box-fold-geometry",
@@ -186873,6 +187410,7 @@
         "Boolean.to-rational",
         "CCDRFinitePath.cfs-boundedness-first-variation",
         "CCDRFinitePath.cfs-boundedness-second-variation",
+        "CCDRFinitePath.cfs-cyclic-shell-curve",
         "CCDRFinitePath.cfs-hermitian-action",
         "CCDRFinitePath.cfs-hermitian-boundedness",
         "CCDRFinitePath.cfs-operator-first-variation",
@@ -186883,6 +187421,7 @@
         "CCDRFinitePath.cfs-trace-second-variation",
         "CCDRFinitePath.cfs-volume-first-variation",
         "CCDRFinitePath.connection-coordinate-energy",
+        "CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect",
         "CCDRFinitePath.strip-one-coupling-residual",
         "DixonZ2(Q).embed-rational",
         "DixonZ2(Q).to-rational",
@@ -187519,6 +188058,8 @@
         "AbelianGroupType.zero",
         "Boolean.one",
         "Boolean.zero",
+        "DAOJointModule.occupation-compact-extension-certificate",
+        "DAOJointModule.occupation-compact-extension-relations",
         "DAOJointModule.occupation-compact-vacuum-stabilizer",
         "DAOJointModule.occupation-metric-and-j",
         "DAOJointModule.occupation-module",
@@ -189210,6 +189751,7 @@
         "CCDRFinitePath.box-fold-isotropic-relaxation-scores",
         "CCDRFinitePath.box-fold-minimizers",
         "CCDRFinitePath.box-fold-occupancy-comparison",
+        "CCDRFinitePath.cfs-cyclic-shell",
         "CCDRFinitePath.cfs-descent-direction",
         "CCDRFinitePath.cfs-hermitian-rank-one-minimum",
         "CCDRFinitePath.cfs-kkt-multiplier",
@@ -189317,6 +189859,7 @@
         "CCDRFinitePath.box-fold-scores",
         "CCDRFinitePath.cfs-constraint-gradients",
         "CCDRFinitePath.cfs-constraint-jacobian",
+        "CCDRFinitePath.cfs-cyclic-shell-curve",
         "CCDRFinitePath.cfs-from-pauli-table",
         "CCDRFinitePath.cfs-hermitian-boundedness-certificate",
         "CCDRFinitePath.cfs-hermitian-moment-cone",
@@ -189360,6 +189903,8 @@
         "DAOJointModule.complex-primitive-projectors",
         "DAOJointModule.complexification-certificate",
         "DAOJointModule.invariant-subspaces",
+        "DAOJointModule.occupation-compact-extension-certificate",
+        "DAOJointModule.occupation-compact-extension-relations",
         "DAOJointModule.occupation-compact-vacuum-stabilizer",
         "DAOJointModule.occupation-metric-and-j",
         "DAOJointModule.occupation-product-closure-residuals",
@@ -189444,7 +189989,9 @@
         "TwoTierTensorOperators.compact-radical-j-graded",
         "TwoTierTensorOperators.compact-radical-j-linear",
         "TwoTierTensorOperators.intersection",
-        "TwoTierTensorOperators.ordinary-derivations"
+        "TwoTierTensorOperators.ordinary-derivations",
+        "TwoTierTensorOperators.radical-binary-defect-recovery",
+        "TwoTierTensorOperators.radical-product-recovery-certificate"
       ],
       "invariants": [
         "Positive row and column counts",

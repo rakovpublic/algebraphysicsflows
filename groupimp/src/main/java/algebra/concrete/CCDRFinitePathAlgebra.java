@@ -92,6 +92,12 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [V,T]");
             return mathematics.numbers.FiniteCausalFermionSystem.hermitianRankOneMinimum(v.get(0),v.get(1));
         });
+        unary("cfs-cyclic-shell",math.finiteVectors.algebra(),cfsMeasures,true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [V,T,q]");
+            return mathematics.numbers.FiniteCausalFermionSystem.cyclicShellMeasure(v.get(0),v.get(1),v.get(2));
+        });
+        unary("cfs-cyclic-shell-curve",math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::cyclicShellCurve);
+        unary("finite-dirac-fluctuation-adjoint-defect",math.rationals.algebra(),math.rationals.algebra(),false,phi->mathematics.numbers.FiniteSpectralActionAudit.model().fluctuationSelfAdjointDefect(phi));
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

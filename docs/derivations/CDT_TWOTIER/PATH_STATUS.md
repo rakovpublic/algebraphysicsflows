@@ -1,5 +1,9 @@
 # Path D — CDT–Two-Tier
 
+## Active Task058 — input49d4fd8
+
+Each of the16 radical axes is a signed binary product of two W axes in the actual128D carrier. Thus selected binary defects recover every radical-supported X (all256 End(N) directions), excluding cancellation among compact64/graded32 candidates. Binary automorphisms fixing W pointwise are identity, including disconnected cases. Mixed N/W action classes remain open; no DA/O colour/J result is used. CDT independently needs a justified spinor/internal map, physical operator covariance, both endpoint conditions, gauge/chiral matter and continuum dynamics. Legacy finite Higgs ansatz fails self-adjointness away fromphi0. All13 physical acceptance items incomplete; χ→1 unchanged. Proofs ../../audit/TASK058_MATHEMATICAL_RESULTS.md; evidence ../../audit/evidence/task058/verification-summary.json. Next: admissible mixed/action-preserving operators plus CDT spinor construction, not reclassification of Der26/ternary282. Earlier active sections historical.
+
 ## Active Task057 — input714c64d, P4
 
 Independent actual Two-Tier common-radical compact J-linear u8 (64), crossed-graded u4+u4 (32), and native binary Leibniz witnesses implemented. Every supplied graded basis candidate fails product derivation; ternary compactness does not identify a gauge group. Prior Der26/ternary282 results retained, not reclassified. No DA/O triplets imported. CDT physical ensemble/spinor/admissibility/continuum missing; box isotropization ties axes rather than supplies a fold selector. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.

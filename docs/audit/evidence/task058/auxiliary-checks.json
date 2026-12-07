@@ -1,0 +1,52 @@
+[
+  {
+    "check": "python-tests-final",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tools",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 33.549,
+    "tail": "ve_native_binary_recovery) ... ok\ntest_restricted_minimum_in_quadratic_field_and_rg_scale_nonidentifiability (test_task058_independent.Independent058.test_restricted_minimum_in_quadratic_field_and_rg_scale_nonidentifiability) ... ok\ntest_sharper_cap_witness_retains_nonzero_cross_pair_action (test_task058_independent.Independent058.test_sharper_cap_witness_retains_nonzero_cross_pair_action) ... ok\n\n----------------------------------------------------------------------\nRan 68 tests in 32.312s\n\nOK\n"
+  },
+  {
+    "check": "catalog-check-final",
+    "command": [
+      "python3",
+      "tools/sync_native_catalog.py",
+      "--check"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.749,
+    "tail": "Synchronized native facts for 2049 operations and 83 algebra builders.\n"
+  },
+  {
+    "check": "coverage-check-final",
+    "command": [
+      "python3",
+      "tools/coverage.py",
+      "--check"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 2.151,
+    "tail": "Validated 2539 scoped concepts, 112 domain descriptors, 9 extension proposals.\n"
+  },
+  {
+    "check": "reference-check-final",
+    "command": [
+      "python3",
+      "tools/generate_reference_fixtures.py",
+      "--check"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.287,
+    "tail": "104 independent reference cases verified\n"
+  }
+]

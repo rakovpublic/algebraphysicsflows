@@ -152,20 +152,102 @@ public final class DAOModuleDecomposition {
      * product covariance. No particle charge enters the linear system.
      */
     public static List<RationalMatrix> occupationCompactVacuumStabilizer() {
+        return occupationCompactActions(true);
+    }
+    /** Full compact colour/J commutant; no vacuum-fixing assumption. */
+    public static List<RationalMatrix> occupationCompactComplexActions() {
+        return occupationCompactActions(false);
+    }
+    private static List<RationalMatrix> occupationCompactActions(boolean fixVacuum) {
         HistoricalIdealInvariance h=HistoricalIdealInvariance.model();RationalMatrix b=h.basis(),g=b.transpose().multiply(b),j=h.complexStructureCoordinates();
         List<RationalMatrix> gs=new ArrayList<>(RestrictedColorStabilizer.model().generators());gs.add(j);
         List<RationalMatrix> cs=DAOJointModuleDecomposition.commutant(gs);
         RationalVector vacuum=h.gramInverse().multiply(b.transpose()).multiply(DixonMinimalLeftIdeal.wittVacuum().toVector());
-        Rational[][] eq=new Rational[272][cs.size()];
+        Rational[][] eq=new Rational[fixVacuum?272:256][cs.size()];
         for(int k=0;k<cs.size();k++) {
             RationalMatrix a=cs.get(k),skew=a.transpose().multiply(g).add(g.multiply(a));RationalVector v=a.multiply(vacuum);
-            for(int r=0;r<16;r++){eq[256+r][k]=v.get(r);for(int c=0;c<16;c++)eq[r*16+c][k]=skew.get(r,c);}
+            for(int r=0;r<16;r++){if(fixVacuum) eq[256+r][k]=v.get(r);for(int c=0;c<16;c++)eq[r*16+c][k]=skew.get(r,c);}
         }
         List<RationalMatrix> result=new ArrayList<>();
         for(RationalVector v:new RationalMatrix(eq).nullspace()) {
             RationalMatrix a=RationalMatrix.identity(16).scale(Rational.ZERO);for(int k=0;k<cs.size();k++)a=a.add(cs.get(k).scale(v.get(k)));result.add(a);
         }
         return Collections.unmodifiableList(result);
+    }
+
+    /** Necessary Leibniz relations for an ambient extension of the ACTUAL compact
+     * colour/J commutant. All products lie in the even native C tensor H tensor O
+     * subalgebra; no crossed-product derivation classification is imported.
+     * Rows [input span dimension, parameter count, expanded span, constraint rank].
+     * Full parameter rank excludes every nonzero linear combination, even before
+     * imposing ambient metric, grading, e4 or vacuum conditions. Zero restriction
+     * does NOT imply that the ambient derivation itself is zero.
+     */
+    public static RationalMatrix occupationCompactExtensionCertificate() { return ExtensionHolder.AUDIT.summary; }
+    /** Independent constraint rows [round,word column,ambient coordinate,c_0,...].
+     * A putative extension with coefficients u must obey sum c_k u_k=0.
+     * Words are the old independent basis followed by its row-major binary products;
+     * the new independent basis uses native RationalMatrix pivotColumns().
+     */
+    public static RationalMatrix occupationCompactExtensionRelations() { return ExtensionHolder.AUDIT.relations; }
+    private static final class ExtensionHolder { static final ExtensionAudit AUDIT=extensionAudit(); }
+    private static final class ExtensionAudit {
+        final RationalMatrix summary,relations;
+        ExtensionAudit(RationalMatrix s,RationalMatrix r) { summary=s;relations=r; }
+    }
+    private static final class ProductWord {
+        final RationalDixonZ2 value;
+        final List<RationalDixonZ2> derivatives;
+        ProductWord(RationalDixonZ2 v,List<RationalDixonZ2> d) { value=v;derivatives=d; }
+        ProductWord multiply(ProductWord b) {
+            List<RationalDixonZ2> d=new ArrayList<>();
+            for(int k=0;k<derivatives.size();k++)
+                d.add(derivatives.get(k).multiply(b.value).add(value.multiply(b.derivatives.get(k))));
+            return new ProductWord(value.multiply(b.value),d);
+        }
+    }
+    private static RationalMatrix wordColumns(List<ProductWord> words,int derivative) {
+        Rational[][] a=new Rational[128][words.size()];
+        for(int c=0;c<words.size();c++) {
+            RationalVector v=(derivative<0?words.get(c).value:words.get(c).derivatives.get(derivative)).toVector();
+            for(int r=0;r<128;r++) a[r][c]=v.get(r);
+        }
+        return new RationalMatrix(a);
+    }
+    private static ExtensionAudit extensionAudit() {
+        RationalMatrix b=HistoricalIdealInvariance.model().basis();
+        List<RationalMatrix> actions=occupationCompactComplexActions();int p=actions.size();
+        List<RationalMatrix> images=new ArrayList<>();for(RationalMatrix x:actions) images.add(b.multiply(x));
+        List<ProductWord> basis=new ArrayList<>();
+        for(int c=0;c<b.columns();c++) {
+            List<RationalDixonZ2> d=new ArrayList<>();for(RationalMatrix a:images) d.add(RationalDixonZ2.fromVector(a.column(c)));
+            basis.add(new ProductWord(RationalDixonZ2.fromVector(b.column(c)),d));
+        }
+        mathematics.linear.RationalHomogeneousSystem constraints=new mathematics.linear.RationalHomogeneousSystem(p);
+        List<Rational[]> records=new ArrayList<>(),summaries=new ArrayList<>();
+        // Two bounded word rounds give necessary relations, not a generic symbolic engine.
+        for(int round=0;round<2;round++) {
+            List<ProductWord> words=new ArrayList<>(basis);
+            for(ProductWord x:basis) for(ProductWord y:basis) words.add(x.multiply(y));
+            RationalMatrix all=wordColumns(words,-1);List<ProductWord> selected=new ArrayList<>();
+            for(int c:all.pivotColumns()) selected.add(words.get(c));
+            RationalMatrix span=wordColumns(selected,-1);
+            RationalMatrix coordinates=span.transpose().multiply(span).inverse().multiply(span.transpose()).multiply(all);
+            if(!span.multiply(coordinates).equals(all)) throw new IllegalStateException("Word span reconstruction failed");
+            List<RationalMatrix> residuals=new ArrayList<>();
+            for(int k=0;k<p;k++) residuals.add(wordColumns(words,k).subtract(wordColumns(selected,k).multiply(coordinates)));
+            for(int c=0;c<words.size();c++) for(int r=0;r<128;r++) {
+                Rational[] row=new Rational[p];for(int k=0;k<p;k++) row[k]=residuals.get(k).get(r,c);
+                if(constraints.add(row)) {
+                    Rational[] record=new Rational[p+3];record[0]=Rational.of(round);record[1]=Rational.of(c);record[2]=Rational.of(r);
+                    System.arraycopy(row,0,record,3,p);records.add(record);
+                }
+            }
+            summaries.add(new Rational[]{Rational.of(basis.size()),Rational.of(p),Rational.of(selected.size()),Rational.of(constraints.rank())});
+            basis=selected;
+        }
+        if(records.isEmpty()) { Rational[] zero=new Rational[p+3];Arrays.fill(zero,Rational.ZERO);records.add(zero); }
+        return new ExtensionAudit(new RationalMatrix(summaries.toArray(new Rational[0][])),new RationalMatrix(records.toArray(new Rational[0][])));
     }
 
     public static DAOModuleDecomposition model() {

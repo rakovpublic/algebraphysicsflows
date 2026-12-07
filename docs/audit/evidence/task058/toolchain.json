@@ -1,0 +1,41 @@
+{
+  "java": {
+    "command": [
+      "java",
+      "-version"
+    ],
+    "exit": 0,
+    "output": "openjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)\nOpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)\n"
+  },
+  "maven": {
+    "command": [
+      "mvn",
+      "-version"
+    ],
+    "exit": 0,
+    "output": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)\nMaven home: /tmp/ccdr-java-toolchain/maven\nJava version: 17.0.21.1, vendor: Eclipse Adoptium, runtime: /tmp/ccdr-java-toolchain/jdk\nDefault locale: en, platform encoding: UTF-8\nOS name: \"linux\", version: \"6.12.119-fly\", arch: \"amd64\", family: \"unix\"\n"
+  },
+  "python": {
+    "command": [
+      "python3",
+      "--version"
+    ],
+    "exit": 0,
+    "output": "Python 3.14.4\n"
+  },
+  "git": {
+    "command": [
+      "git",
+      "--version"
+    ],
+    "exit": 0,
+    "output": "git version 2.53.0\n"
+  },
+  "production_bytecode": {
+    "class_files": 567,
+    "major_versions": [
+      52
+    ],
+    "java8_runtime_tested": false
+  }
+}

@@ -11,7 +11,8 @@ import java.util.List;
 
 /**
  * A finite causal fermion system in the sense of Finster, restricted to the exactly
- * computable case of 2x2 real symmetric operators with spin dimension n = 1.
+ * computable case of 2x2 rational-Hermitian operators with spin dimension n = 1.
+ * The original real-symmetric API remains an explicit subdomain.
  *
  * <p>Definition used (Finster): a causal fermion system is a triple (H, F, rho) where F
  * consists of self-adjoint finite-rank operators with at most n positive and n negative
@@ -175,6 +176,41 @@ public final class FiniteCausalFermionSystem implements Serializable {
         Rational[][] a=new Rational[6][5]; Rational h=trace.divide(volume).divide(Rational.of(2));
         for(int k=0;k<6;k++) { Arrays.fill(a[k],Rational.ZERO);a[k][0]=volume.divide(Rational.of(6));a[k][1]=h;a[k][2+k/2]=(k%2==0?h:h.negate()); }
         return fromPauliTable(new RationalMatrix(a));
+    }
+
+    /** Twelve equally weighted points, cyclic permutations of (0,+/-1/2,+/-q),
+     * with a=1/2, scaled by T/V. q>=1/2, V>0; negative and zero T are allowed.
+     * This is a variational competitor family, NOT a selected CFS vacuum.
+     */
+    public static FiniteCausalFermionSystem cyclicShellMeasure(Rational volume,Rational trace,Rational q) {
+        if(volume.signum()<=0 || q.compareTo(Rational.of(1,2))<0)
+            throw mathematics.core.MathFailure.invalid("Require V>0 and q>=1/2");
+        Rational[][] rows=new Rational[12][5];int k=0;Rational scale=trace.divide(volume);
+        for(int zero=0;zero<3;zero++) for(int s:new int[]{-1,1}) for(int t:new int[]{-1,1}) {
+            Arrays.fill(rows[k],Rational.ZERO);rows[k][0]=volume.divide(Rational.of(12));rows[k][1]=scale.divide(Rational.of(2));
+            rows[k][2+(zero+1)%3]=scale.multiply(Rational.of(s,2));rows[k][2+(zero+2)%3]=scale.multiply(q).multiply(Rational.of(t));k++;
+        }
+        return fromPauliTable(new RationalMatrix(rows));
+    }
+    /** Exact normalized piecewise shell energy and derivatives; columns
+     * [q,S,B,dS/dq,dB/dq,clipped-branch].
+     * S=(1/4+q^2)/6+(2/3)max((1/4+q/2)^2-q^4,0), B=2S+4q^4.
+     * The branch threshold is irrational (1+sqrt(5))/4, hence no rational input
+     * lies at the nonsmooth cusp. No general optimum or cap transition follows.
+     */
+    public static RationalMatrix cyclicShellCurve(Rational q) {
+        if(q.compareTo(Rational.of(1,2))<0) throw mathematics.core.MathFailure.invalid("Require q>=1/2");
+        Rational term=Rational.of(1,4).add(q.divide(Rational.of(2))).pow(2).subtract(q.pow(4));
+        boolean clipped=term.signum()<=0;
+        Rational s=Rational.of(1,4).add(q.pow(2)).divide(Rational.of(6));
+        Rational ds=q.divide(Rational.of(3));
+        if(!clipped) {
+            s=s.add(term.multiply(Rational.of(2,3)));
+            ds=ds.add(Rational.of(1,4).add(q.divide(Rational.of(2))).subtract(q.pow(3).multiply(Rational.of(4))).multiply(Rational.of(2,3)));
+        }
+        Rational b=s.multiply(Rational.of(2)).add(q.pow(4).multiply(Rational.of(4)));
+        Rational db=ds.multiply(Rational.of(2)).add(q.pow(3).multiply(Rational.of(16)));
+        return new RationalMatrix(new Rational[][]{{q,s,b,ds,db,clipped?Rational.ONE:Rational.ZERO}});
     }
 
     public static FiniteCausalFermionSystem model() { return MODEL; }

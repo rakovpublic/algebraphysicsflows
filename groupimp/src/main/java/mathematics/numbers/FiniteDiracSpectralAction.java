@@ -5,7 +5,10 @@ import java.io.Serializable;
 import java.util.Arrays;
 
 /**
- * Finite spectral triple data on the 128 rational coordinates of {@link RationalDixonZ2}.
+ * Supplied finite spectral data on the 128 rational coordinates of {@link RationalDixonZ2}.
+ * The unfluctuated D is self-adjoint, but the legacy real Higgs fluctuation is
+ * D+phi H with H^t=-H. For nonzero real phi it is NOT a self-adjoint Dirac
+ * operator and does not establish a physical spectral-triple Higgs sector.
  * N_g=1. The grading is the octonion grading involution. The real structure swaps the
  * two octonion grades and conjugates Q(i). The Dirac operator pairs those grades across
  * the C2 fold. Inner fluctuations use A + J A J^{-1}.
@@ -30,7 +33,8 @@ public final class FiniteDiracSpectralAction implements Serializable {
     public int dimension(){return N;}
     /** Coefficient of phi^4 in Tr(D_A^4), with D_A = D + phi H and H the symmetrized Higgs direction. */
     public Rational quarticNumerator(){return quarticNumerator;}
-    /** Coefficient of phi^2 in Tr(D_A^4). Negative means a tachyonic mass term before the quartic stabilizes it. */
+    /** Coefficient of phi^2 in the legacy trace polynomial. Its negative sign
+     * is NOT a physical tachyonic mass: D+phi H is not self-adjoint for phi!=0. */
     public Rational quadraticNumerator(){return quadraticNumerator;}
     public boolean quarticIsPositive(){return quarticNumerator.signum()>0;}
 
@@ -42,7 +46,8 @@ public final class FiniteDiracSpectralAction implements Serializable {
         RationalMatrix gamma=gradingMatrix();
         RationalMatrix real=realStructureMatrix();
         RationalMatrix dirac=diracMatrix();
-        // Block-odd sign makes the fold-odd direction square to -I after composition with D, giving -mu^2.
+        // Legacy block-odd ansatz: H^2=-I and H^t=-H. The resulting negative
+        // quadratic trace term cannot be promoted to a self-adjoint spectral Higgs action.
         RationalMatrix rawHiggs=blockSignature().multiply(dirac);
         RationalMatrix higgs=rawHiggs.add(real.multiply(rawHiggs).multiply(real)).scale(Rational.of(1,2));
         Rational constant=tracePolynomial(dirac,higgs,0);

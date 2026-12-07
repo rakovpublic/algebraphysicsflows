@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Active Task058 — input49d4fd8
+
+Actual Two-Tier selected binary defects injectively recover all radical-supported End(N), not just individual compact basis elements; binary automorphisms fixing W pointwise are identity. This internal no-go does not exclude mixed operators, replace the nonmultiplicative bulk-boundary fold with an embedding, or import a DA/O representation. CST still needs independent causal-order/manifold/spinor/propagation control and a selected physical Two-Tier module/action. Legacy finite real Higgs direction is skew-adjoint, not an admissible nonzero real Dirac fluctuation. All13 physical acceptance items incomplete, χ→1 unchanged; no CDT continuum transfer. Proofs ../../audit/TASK058_MATHEMATICAL_RESULTS.md; evidence ../../audit/evidence/task058/verification-summary.json. Next: CST-specific spinor/internal construction and mathematically justified mixed operator class. Earlier active sections historical.
+
 ## Active Task057 — input714c64d, P5
 
 Actual Two-Tier compact radical J-linear/graded bases64/32 and exact binary candidate defects are native independent algebra results, not DA/O transfer or physical gauge selection. Order-to-boundary action, Lorentzian approximation, matter/spinor selection and continuum remain unresolved. No CDT fold/phase assumptions imported. Full physical SM NOT COMPLETE. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.

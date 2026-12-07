@@ -1,0 +1,177 @@
+{
+  "task": "058",
+  "repository": "https://github.com/rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "head": "49d4fd89723af8c97e63787950e1c48c049aa73b",
+  "parent": "714c64dd3fdb2569f063709ce143c49e80a5a93a",
+  "source_uncommitted": true,
+  "no_commit_push_merge_reset_or_remote_writes": true,
+  "baseline": {
+    "tests": 1299,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 157
+  },
+  "final_maven": {
+    "tests": 1317,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 161,
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "build": "SUCCESS",
+    "exit_code": 0,
+    "elapsed": "13:25",
+    "finished_at": "2026-12-07T13:11:39Z"
+  },
+  "focused_final": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "build": "SUCCESS"
+  },
+  "intermediate_first_three_packages": {
+    "tests": 1313,
+    "build": "SUCCESS",
+    "not_final_source": true
+  },
+  "interrupted_focused_attempt": {
+    "claimed_success": false,
+    "reason": "240s tool timeout; later focused retries passed"
+  },
+  "python": {
+    "tests": 68,
+    "result": "OK",
+    "new_task058_tests": 8
+  },
+  "auxiliary_checks": [
+    {
+      "check": "python-tests-final",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 33.549,
+      "tail": "ve_native_binary_recovery) ... ok\ntest_restricted_minimum_in_quadratic_field_and_rg_scale_nonidentifiability (test_task058_independent.Independent058.test_restricted_minimum_in_quadratic_field_and_rg_scale_nonidentifiability) ... ok\ntest_sharper_cap_witness_retains_nonzero_cross_pair_action (test_task058_independent.Independent058.test_sharper_cap_witness_retains_nonzero_cross_pair_action) ... ok\n\n----------------------------------------------------------------------\nRan 68 tests in 32.312s\n\nOK\n"
+    },
+    {
+      "check": "catalog-check-final",
+      "command": [
+        "python3",
+        "tools/sync_native_catalog.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.749,
+      "tail": "Synchronized native facts for 2049 operations and 83 algebra builders.\n"
+    },
+    {
+      "check": "coverage-check-final",
+      "command": [
+        "python3",
+        "tools/coverage.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.151,
+      "tail": "Validated 2539 scoped concepts, 112 domain descriptors, 9 extension proposals.\n"
+    },
+    {
+      "check": "reference-check-final",
+      "command": [
+        "python3",
+        "tools/generate_reference_fixtures.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.287,
+      "tail": "104 independent reference cases verified\n"
+    }
+  ],
+  "catalog": {
+    "operations": 2049,
+    "owners": 83,
+    "new_operations": 7
+  },
+  "coverage": {
+    "scoped_concepts": 2539,
+    "domain_descriptors": 112,
+    "extension_proposals": 9
+  },
+  "reference_fixtures": 104,
+  "source_identity": {
+    "native_manifest_files": 575,
+    "native_mismatches": [],
+    "tool_files": 13,
+    "tool_mismatches": [],
+    "final_mismatches": []
+  },
+  "toolchain": {
+    "java": {
+      "command": [
+        "java",
+        "-version"
+      ],
+      "exit": 0,
+      "output": "openjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)\nOpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)\n"
+    },
+    "maven": {
+      "command": [
+        "mvn",
+        "-version"
+      ],
+      "exit": 0,
+      "output": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)\nMaven home: /tmp/ccdr-java-toolchain/maven\nJava version: 17.0.21.1, vendor: Eclipse Adoptium, runtime: /tmp/ccdr-java-toolchain/jdk\nDefault locale: en, platform encoding: UTF-8\nOS name: \"linux\", version: \"6.12.119-fly\", arch: \"amd64\", family: \"unix\"\n"
+    },
+    "python": {
+      "command": [
+        "python3",
+        "--version"
+      ],
+      "exit": 0,
+      "output": "Python 3.14.4\n"
+    },
+    "git": {
+      "command": [
+        "git",
+        "--version"
+      ],
+      "exit": 0,
+      "output": "git version 2.53.0\n"
+    },
+    "production_bytecode": {
+      "class_files": 567,
+      "major_versions": [
+        52
+      ],
+      "java8_runtime_tested": false
+    }
+  },
+  "task057_reconciliation": {
+    "manifest_files": 571,
+    "matching_committed_files": 571,
+    "baseline_runtime_catalog_identical": true,
+    "archive_recovery_needed": false
+  },
+  "whitespace_check_exit": 0,
+  "physical_sm_derived": false,
+  "completed_physical_paths": 0,
+  "extra_cfs_mixture": {
+    "verification": "analytic proof plus independent Fraction all324 pairs; no dedicated Java API/regression",
+    "rational_action": "7081/42525",
+    "rational_cap": "1633738/893025",
+    "transition_lower_bound": "7/12",
+    "transition_upper_bound_infimum": "(1168+360sqrt(5))/1083",
+    "global_optimum_or_exact_transition_claimed": false
+  }
+}
