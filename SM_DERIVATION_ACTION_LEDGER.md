@@ -1,6 +1,12 @@
 # SM_DERIVATION_ACTION_LEDGER
 
-## CURRENT actions066–071 — input b2709edb3afbeab20546882c22726769e17db559
+## CURRENT actions072–077 — input161e5ad16011d16ab40b9dffc04d67ebaa085b78
+
+Six batches: complete supplied semisimple-bimodule first-order classifier/projection; canonical gauge image and scoped real/Dirac/scalar link constraints; full-Hermitian radius-preserving CFS position nonminimality and improved cap upper bound1.5774902126335992; separate foundation sign-lift/face contracts; spectral compression/local-global RG/probability transfer limits; correct fixed-field volume-Weyl shape EL. Five additive existing-owner operations, five production files, two new Java test classes, an exact TSV fixture and independent Fraction/F2 checks. No new arithmetic, carriers or engine.
+
+Authoritative proofs, all-six-path/all-layer/nine-direction matrix, graph and completed execution/source identity: `docs/audit/TASK072_MATHEMATICAL_RESULTS.md`, `TASK072_PATHS_LAYERS_AND_GAPS.md`, `TASK072_PROOF_DEPENDENCIES.json`, `evidence/task072/verification-summary.json`. Historical Task066 tested-source hashes609/609 match input; stale uncommitted metadata is superseded, old evidence preserved. Source remains deliberately uncommitted, with no remote/history writes. Zero complete physical SM derivations; local asynchronous χ→1 retained.
+
+## HISTORICAL actions066–071 — input b2709edb3afbeab20546882c22726769e17db559
 
 Six scoped batches: regular-bimodule first-order classification and gauge/grading limits; transported endpoint projectors/counterexamples; CFS fixed-moment weight nonminimality; multi-singlet mass charge-pairing/rank; conditional small-module anomaly/graph-charge constraints; exact fixed-support weight minimum and cap upper bound1.5774902441491958. Seven new registered operations, four existing mathematical owners, two builders and two thin facades. No new arithmetic/carriers/engine, commits, pushes or unrelated work changes.
 

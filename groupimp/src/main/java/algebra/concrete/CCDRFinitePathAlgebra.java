@@ -86,6 +86,8 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("cfs-hermitian-boundedness-certificate",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianBoundednessCertificate);
         unary("cfs-hermitian-moment-cone",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMomentConeCertificate);
         unary("cfs-hermitian-weight-hessian",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightHessian);
+        binary("cfs-hermitian-sphere-rotate",cfsMeasures,math.finiteVectors.algebra(),cfsMeasures,true,mathematics.numbers.FiniteCausalFermionSystem::hermitianSphereRotate);
+        unary("cfs-hermitian-sphere-rotation-jets",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianSphereRotationJets);
         unary("cfs-fixed-moment-weight-descent",cfsMeasures,math.finiteVectors.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianFixedMomentWeightDescent);
         unary("cfs-fixed-moment-descent-certificate",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianFixedMomentDescentCertificate);
         binary("cfs-hermitian-weight-jet",cfsMeasures,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightJet);
@@ -93,6 +95,9 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         binary("cfs-hermitian-weight-kkt",cfsMeasures,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightKktResiduals);
         unary("conditional-generation-anomalies",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.StandardModelGaugeModule::conditionalGenerationAnomalies);
         unary("conditional-linear-anomaly-charges",math.finiteVectors.algebra(),math.finiteVectors.algebra(),true,mathematics.numbers.StandardModelGaugeModule::conditionalLinearAnomalyCharges);
+        unary("semisimple-bimodule-gauge-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleBimoduleGaugeCertificate);
+        binary("semisimple-bimodule-first-order-projection",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleBimoduleFirstOrderProjection);
+        binary("semisimple-bimodule-first-order-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleBimoduleFirstOrderCertificate);
         unary("regular-bimodule-first-order-factors",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::regularBimoduleFirstOrderFactors);
         unary("regular-bimodule-first-order-projection",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::regularBimoduleFirstOrderProjection);
         unary("conditional-majorana-charge-residual",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.StandardModelYukawaSector::majoranaChargeResidual);

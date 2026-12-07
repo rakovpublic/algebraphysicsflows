@@ -1,0 +1,27 @@
+[
+  {
+    "command": "python3 -m unittest discover -s tools -p test_*.py",
+    "exit_status": 0,
+    "tail": ".................................................................................................................\n----------------------------------------------------------------------\nRan 113 tests in 231.882s\n\nOK\n"
+  },
+  {
+    "command": "python3 tools/generate_reference_fixtures.py --check",
+    "exit_status": 0,
+    "tail": "104 independent reference cases verified\n"
+  },
+  {
+    "command": "python3 tools/sync_native_catalog.py --check",
+    "exit_status": 0,
+    "tail": "Synchronized native facts for 2105 operations and 83 algebra builders.\n"
+  },
+  {
+    "command": "python3 tools/coverage.py --check",
+    "exit_status": 0,
+    "tail": "Validated 2595 scoped concepts, 112 domain descriptors, 9 extension proposals.\n"
+  },
+  {
+    "command": "python3 docs/audit/evidence/task061/check_continuation.py",
+    "exit_status": 0,
+    "tail": "PASS: spectral obstruction; exact ten-family polynomial/root/cap; cubic invariant16; conditional global-kernel congruences (244 cases).\n"
+  }
+]

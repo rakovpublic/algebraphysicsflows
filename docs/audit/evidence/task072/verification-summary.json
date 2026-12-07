@@ -1,0 +1,106 @@
+{
+  "starting_head": "161e5ad16011d16ab40b9dffc04d67ebaa085b78",
+  "ending_head": "161e5ad16011d16ab40b9dffc04d67ebaa085b78",
+  "parent": "b2709edb3afbeab20546882c22726769e17db559",
+  "remote_head_final": "161e5ad16011d16ab40b9dffc04d67ebaa085b78",
+  "source_status": "Isolated uncommitted continuation; no Git history or remote writes",
+  "generated_at": "2026-12-07T21:13:20.711165+00:00",
+  "baseline": {
+    "tests": 1424,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 180,
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "runtime": "24:15 min",
+    "finished_at": "2026-12-07T21:01:33Z",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "final": {
+    "tests": 1444,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 182,
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "runtime": "20:39 min",
+    "finished_at": "2026-12-07T21:13:14Z",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "checks": [
+    {
+      "command": "python3 -m unittest discover -s tools -p test_*.py",
+      "exit_status": 0,
+      "tail": "..................................................................................................................\n----------------------------------------------------------------------\nRan 114 tests in 138.781s\n\nOK\n"
+    },
+    {
+      "command": "python3 tools/generate_reference_fixtures.py --check",
+      "exit_status": 0,
+      "tail": "104 independent reference cases verified\n"
+    },
+    {
+      "command": "python3 tools/sync_native_catalog.py --check",
+      "exit_status": 0,
+      "tail": "Synchronized native facts for 2105 operations and 83 algebra builders.\n"
+    },
+    {
+      "command": "python3 tools/coverage.py --check",
+      "exit_status": 0,
+      "tail": "Validated 2595 scoped concepts, 112 domain descriptors, 9 extension proposals.\n"
+    },
+    {
+      "command": "python3 docs/audit/evidence/task061/check_continuation.py",
+      "exit_status": 0,
+      "tail": "PASS: spectral obstruction; exact ten-family polynomial/root/cap; cubic invariant16; conditional global-kernel congruences (244 cases).\n"
+    },
+    {
+      "command": "python3 docs/audit/evidence/task072/check_left_unimodularity.py",
+      "exit_status": 0,
+      "tail": "PASS: exact left determinant, kernel shift, all canonical edge charges; 180 general rational phase controls\n"
+    }
+  ],
+  "java_frozen_manifest_files": 597,
+  "post_verification_java_source_mismatches": [],
+  "post_verification_tool_source_mismatches": [],
+  "frozen_tool_files": 16,
+  "catalog": {
+    "operations": 2105,
+    "owners": 83,
+    "concepts": 2595,
+    "domains": 112,
+    "extensions": 9,
+    "reference_fixtures": 104
+  },
+  "new_java_tests": 20,
+  "new_operations": 5,
+  "sm_derived": false,
+  "cfs_transition_upper_bound": 1.5774902126335992,
+  "cfs_transition_lower_bound": "7/12",
+  "cap_scope": "Exact rotated-support affine trial family upper bound, not global transition or vacuum",
+  "proof_reports": [
+    "TASK072_MATHEMATICAL_RESULTS.md",
+    "TASK072_PATHS_LAYERS_AND_GAPS.md",
+    "TASK072_PROOF_DEPENDENCIES.json"
+  ],
+  "whitespace_exit_status": 0,
+  "historical_source_reconciliation": "All609 tested source hashes matched input;11 absent historical log files, no production mismatch",
+  "interrupted_attempt": "First extension clean verify interrupted before completion to add defensive coordinate bound; not counted",
+  "focused_runs": [
+    {
+      "log": "focused.log",
+      "tests": 19,
+      "status": "SUCCESS"
+    },
+    {
+      "log": "focused2.log",
+      "status": "COMPILE_FAILURE_MISSING_IMPORTS"
+    },
+    {
+      "log": "focused3.log",
+      "tests": 29,
+      "status": "SUCCESS_BEFORE_ADDED_OVERFLOW_REGRESSION"
+    }
+  ]
+}

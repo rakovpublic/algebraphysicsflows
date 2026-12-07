@@ -1,0 +1,7 @@
+[
+  {"id":"CCDRFinitePath.semisimple-bimodule-gauge-certificate","owner":"FiniteDiracSpectralAction","signature":"Mat(Q)->Mat(Q)","dispatch":"IOneOperandOperation","test":"SemisimpleBimoduleFirstOrderExactTest"},
+  {"id":"CCDRFinitePath.semisimple-bimodule-first-order-projection","owner":"FiniteDiracSpectralAction","signature":"Mat(Q) x Mat(Q)->Mat(Q)","dispatch":"ICustomResultOperation","test":"SemisimpleBimoduleFirstOrderExactTest"},
+  {"id":"CCDRFinitePath.semisimple-bimodule-first-order-certificate","owner":"FiniteDiracSpectralAction","signature":"Mat(Q) x Mat(Q)->Mat(Q)","dispatch":"ICustomResultOperation","test":"SemisimpleBimoduleFirstOrderExactTest"},
+  {"id":"CCDRFinitePath.cfs-hermitian-sphere-rotate","owner":"FiniteCausalFermionSystem","signature":"FiniteCFSMeasure x Vec(Q)->FiniteCFSMeasure","dispatch":"ICustomMemberOperation","test":"CFSSpherePositionExactTest"},
+  {"id":"CCDRFinitePath.cfs-hermitian-sphere-rotation-jets","owner":"FiniteCausalFermionSystem","signature":"FiniteCFSMeasure->Mat(Q)","dispatch":"ITransferOperation","test":"CFSSpherePositionExactTest"}
+]

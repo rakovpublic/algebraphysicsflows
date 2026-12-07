@@ -211,6 +211,104 @@ public final class FiniteDiracSpectralAction implements Serializable {
         return new RationalMatrix(projected);
     }
 
+    /** Rows [i,a,j,b,mu] specify complete rectangular simple bimodule copies.
+     * The represented algebra and module are supplied, not selected by CCDR. */
+    private static int[][] bimoduleCoordinates(RationalMatrix descriptor) {
+        if(descriptor.columns()!=5) throw mathematics.core.MathFailure.invalid("Bimodule descriptor needs five columns");
+        int[][] c=new int[descriptor.rows()][5];
+        java.util.Map<Integer,Integer> dims=new java.util.HashMap<>();
+        java.util.Set<String> rows=new java.util.HashSet<>();
+        for(int r=0;r<c.length;r++) {
+            for(int k=0;k<5;k++) {
+                try { c[r][k]=descriptor.get(r,k).numerator().intValueExact(); }
+                catch(ArithmeticException e) {throw mathematics.core.MathFailure.invalid("Coordinate outside int range");}
+                if(c[r][k]<0 || !descriptor.get(r,k).equals(Rational.of(c[r][k]))) throw mathematics.core.MathFailure.invalid("Nonnegative integer coordinates required");
+                if((k==1 || k==3) && c[r][k]>=c.length) throw mathematics.core.MathFailure.invalid("Complete rectangle index exceeds module dimension");
+            }
+            if(!rows.add(java.util.Arrays.toString(c[r]))) throw mathematics.core.MathFailure.invalid("Duplicate bimodule coordinate");
+            dims.put(c[r][0],Math.max(dims.getOrDefault(c[r][0],0),c[r][1]+1));
+            dims.put(c[r][2],Math.max(dims.getOrDefault(c[r][2],0),c[r][3]+1));
+        }
+        for(int[] v:c) for(int a=0;a<dims.get(v[0]);a++) for(int b=0;b<dims.get(v[2]);b++)
+            if(!rows.contains(java.util.Arrays.toString(new int[]{v[0],a,v[2],b,v[4]}))) throw mathematics.core.MathFailure.invalid("Incomplete bimodule rectangle");
+        return c;
+    }
+    private static int coordinateIndex(int[][] c,int[] v) {
+        for(int k=0;k<c.length;k++) if(java.util.Arrays.equals(c[k],v)) return k;
+        throw mathematics.core.MathFailure.invalid("Missing bimodule coordinate");
+    }
+    private static RationalMatrix bimoduleExpectation(RationalMatrix d,int[][] c,boolean left) {
+        int vertex=left?0:2,index=left?1:3;
+        Rational[][] out=new Rational[c.length][c.length];
+        for(int r=0;r<c.length;r++) for(int s=0;s<c.length;s++) {
+            Rational sum=Rational.ZERO;
+            if(c[r][vertex]==c[s][vertex] && c[r][index]==c[s][index]) {
+                int n=0;for(int[] v:c) if(v[vertex]==c[r][vertex]) n=Math.max(n,v[index]+1);
+                for(int a=0;a<n;a++) {
+                    int[] vr=c[r].clone(),vs=c[s].clone();vr[index]=a;vs[index]=a;
+                    sum=sum.add(d.get(coordinateIndex(c,vr),coordinateIndex(c,vs)));
+                }
+                sum=sum.divide(Rational.of(n));
+            }
+            out[r][s]=sum;
+        }
+        return new RationalMatrix(out);
+    }
+    /** Orthogonal first-order projection Pi=E_left+E_right-E_left E_right
+     * on any supplied finite complex semisimple bimodule, rational slice. */
+    public static RationalMatrix semisimpleBimoduleFirstOrderProjection(RationalMatrix operator,RationalMatrix descriptor) {
+        int[][] c=bimoduleCoordinates(descriptor);
+        if(operator.rows()!=c.length || operator.columns()!=c.length) throw mathematics.core.MathFailure.invalid("Operator/module shape mismatch");
+        RationalMatrix l=bimoduleExpectation(operator,c,true),r=bimoduleExpectation(operator,c,false);
+        return l.add(r).subtract(bimoduleExpectation(r,c,true));
+    }
+    /** Row: dim H, left/right/joint commutant dimensions, first-order dimension,
+     * squared projection residual, squared idempotence defect. Complex dimensions. */
+    public static RationalMatrix semisimpleBimoduleFirstOrderCertificate(RationalMatrix operator,RationalMatrix descriptor) {
+        int[][] c=bimoduleCoordinates(descriptor); RationalMatrix p=semisimpleBimoduleFirstOrderProjection(operator,descriptor);
+        java.util.Map<Integer,java.util.Set<String>> lm=new java.util.HashMap<>(),rm=new java.util.HashMap<>();
+        java.util.Map<String,java.util.Set<Integer>> mult=new java.util.HashMap<>();
+        for(int[] v:c) {
+            lm.computeIfAbsent(v[0],k->new java.util.HashSet<>()).add(v[2]+":"+v[3]+":"+v[4]);
+            rm.computeIfAbsent(v[2],k->new java.util.HashSet<>()).add(v[0]+":"+v[1]+":"+v[4]);
+            mult.computeIfAbsent(v[0]+":"+v[2],k->new java.util.HashSet<>()).add(v[4]);
+        }
+        long dl=0,dr=0,di=0;
+        for(java.util.Set<String> v:lm.values()) dl+=(long)v.size()*v.size();
+        for(java.util.Set<String> v:rm.values()) dr+=(long)v.size()*v.size();
+        for(java.util.Set<Integer> v:mult.values()) di+=(long)v.size()*v.size();
+        return new RationalMatrix(new Rational[][]{{Rational.of(c.length),Rational.of(dl),Rational.of(dr),Rational.of(di),Rational.of(dl+dr-di),frobenius(operator.subtract(p)),frobenius(p.subtract(semisimpleBimoduleFirstOrderProjection(p,descriptor)))}});
+    }
+
+    /** Canonical lift on the supplied bifundamental module. Certificate row:
+     * number of active factors, dim complex algebra, dim central potentials,
+     * dim continuous lift kernel, dim compact gauge image, reverse-copy closure,
+     * left faithfulness, right faithfulness. No physical group is selected. */
+    public static RationalMatrix semisimpleBimoduleGaugeCertificate(RationalMatrix descriptor) {
+        int[][] c=bimoduleCoordinates(descriptor);
+        java.util.Map<Integer,Integer> dims=new java.util.TreeMap<>();
+        java.util.Map<Integer,java.util.Set<Integer>> graph=new java.util.HashMap<>();
+        java.util.Map<String,java.util.Set<Integer>> mult=new java.util.HashMap<>();
+        java.util.Set<Integer> left=new java.util.HashSet<>(),right=new java.util.HashSet<>();
+        for(int[] v:c) {
+            dims.put(v[0],Math.max(dims.getOrDefault(v[0],0),v[1]+1));
+            dims.put(v[2],Math.max(dims.getOrDefault(v[2],0),v[3]+1));
+            graph.computeIfAbsent(v[0],k->new java.util.HashSet<>()).add(v[2]);
+            graph.computeIfAbsent(v[2],k->new java.util.HashSet<>()).add(v[0]);
+            mult.computeIfAbsent(v[0]+":"+v[2],k->new java.util.HashSet<>()).add(v[4]);
+            left.add(v[0]);right.add(v[2]);
+        }
+        long algebra=0;for(int n:dims.values()) algebra+=(long)n*n;
+        int components=0;java.util.Set<Integer> seen=new java.util.HashSet<>();
+        for(int v:dims.keySet()) if(seen.add(v)) {
+            components++;java.util.List<Integer> queue=new java.util.ArrayList<>();queue.add(v);
+            for(int k=0;k<queue.size();k++)for(int w:graph.get(queue.get(k)))if(seen.add(w))queue.add(w);
+        }
+        boolean reverse=true;
+        for(int[] v:c) if(!mult.containsKey(v[2]+":"+v[0]) || mult.get(v[0]+":"+v[2]).size()!=mult.get(v[2]+":"+v[0]).size()) reverse=false;
+        return new RationalMatrix(new Rational[][]{{Rational.of(dims.size()),Rational.of(algebra),Rational.of(dims.size()),Rational.of(components),Rational.of(algebra-components),reverse?Rational.ONE:Rational.ZERO,left.size()==dims.size()?Rational.ONE:Rational.ZERO,right.size()==dims.size()?Rational.ONE:Rational.ZERO}});
+    }
+
     private static Rational frobenius(RationalMatrix matrix){
         Rational sum=Rational.ZERO;
         for(int r=0;r<matrix.rows();r++) for(int c=0;c<matrix.columns();c++) sum=sum.add(matrix.get(r,c).multiply(matrix.get(r,c)));

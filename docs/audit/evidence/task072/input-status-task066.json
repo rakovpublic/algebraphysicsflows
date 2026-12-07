@@ -1,0 +1,431 @@
+{
+  "task": "066-071",
+  "repository": "https://github.com/rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "head": "b2709edb3afbeab20546882c22726769e17db559",
+  "parent": "79f31967b187ffe96a9854b90536dad156c14886",
+  "generated_at": "2026-12-07T20:22:00.024251+00:00",
+  "source_status": "Isolated uncommitted extension, no history or remote writes",
+  "hard_core": "chi->1 triggers local asynchronous dimensional reduction; retained physical postulate",
+  "forbidden_branch_swap_used": false,
+  "sm_derived": false,
+  "historical_status": "evidence/task066/input-status-task061.json",
+  "authoritative_report": "TASK066_MATHEMATICAL_RESULTS.md",
+  "layer_contracts": "TASK066_PATHS_LAYERS_AND_GAPS.md",
+  "dependency_graph": "TASK066_PROOF_DEPENDENCIES.json",
+  "evidence": "evidence/task066/verification-summary.json",
+  "final_verification": {
+    "tests": 1424,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 180,
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "maven_runtime": "23:40 min",
+    "finished_at": "2026-12-07T20:21:06Z",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "baseline_verification": {
+    "tests": 1399,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 176,
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "maven_runtime": "23:40 min",
+    "finished_at": "2026-12-07T20:13:10Z",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "python_verification": {
+    "tests": 100,
+    "seconds": 80.046,
+    "exit_status": 0,
+    "failures": 0,
+    "errors": 0,
+    "command": "python3 -m unittest discover -s tools -p 'test_*.py'"
+  },
+  "catalog": {
+    "operations": 2100,
+    "owners": 83,
+    "concepts": 2590,
+    "domains": 112,
+    "extensions": 9,
+    "reference_fixtures": 104
+  },
+  "results": [
+    {
+      "id": "066",
+      "result": "Regular-Mn bimodule first-order classification/projection and full canonical gauge/grading limits",
+      "grade": "P4 theorem/P5 finite n1-3 controls",
+      "implemented": true
+    },
+    {
+      "id": "067",
+      "result": "Transported octonion endpoint projectors; rational mode-removal/restoration counterexamples",
+      "grade": "P4 conditional/P5 finite identities",
+      "implemented": true
+    },
+    {
+      "id": "068",
+      "result": "Exact CFS fixed-moment descent; ten-point old witness is not locally minimal",
+      "grade": "P5 finite/P4 general conditional",
+      "implemented": true
+    },
+    {
+      "id": "069",
+      "result": "General invariant symmetric Weyl mass charge pairing and maximum rank",
+      "grade": "P4 conditional/P5 finite controls",
+      "implemented": true
+    },
+    {
+      "id": "070",
+      "result": "Small-module anomaly lower bounds12/14 and canonical semisimple graph-charge restrictions",
+      "grade": "P4 conditional with independent exact checks",
+      "implemented": false,
+      "scope": "Existing matrix tools used; no new selected matter graph"
+    },
+    {
+      "id": "071",
+      "result": "Exact unique fixed-ten-support weight minimum; improved transition upper bound1.5774902441491958",
+      "grade": "P4 proof and exact independently checked certificate",
+      "implemented": false,
+      "scope": "Not native optimisation; not full-domain global minimum"
+    }
+  ],
+  "six_paths": [
+    {
+      "id": "CDT-DAO",
+      "foundation": "CDT",
+      "algebra": "DAO",
+      "physical_SM": "NOT_DERIVED",
+      "foundation_spinor": "OPEN",
+      "transport_domain": "OPEN",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "physical_chirality": "OPEN",
+      "gauge_group": "OPEN",
+      "hypercharge": "OPEN",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa": "OPEN",
+      "masses_CKM_PMNS": "OPEN",
+      "continuum": "OPEN",
+      "new_finite_constraints": [
+        "067 conditional endpoint transport",
+        "070 small internal module anomaly"
+      ],
+      "shared_conditional_mass_theorem": "069, requires independently supplied states/masses",
+      "proved_transfer": "Identity only on explicitly identical internal objects; no foundation transfer"
+    },
+    {
+      "id": "CDT-TWO_TIER",
+      "foundation": "CDT",
+      "algebra": "TWO_TIER",
+      "physical_SM": "NOT_DERIVED",
+      "foundation_spinor": "OPEN",
+      "transport_domain": "OPEN",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "physical_chirality": "OPEN",
+      "gauge_group": "OPEN",
+      "hypercharge": "OPEN",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa": "OPEN",
+      "masses_CKM_PMNS": "OPEN",
+      "continuum": "OPEN",
+      "new_finite_constraints": [
+        "066 enlarged regular-bimodule constraints"
+      ],
+      "shared_conditional_mass_theorem": "069, requires independently supplied states/masses",
+      "proved_transfer": "Identity only on explicitly identical internal objects; no foundation transfer"
+    },
+    {
+      "id": "CST-DAO",
+      "foundation": "CST",
+      "algebra": "DAO",
+      "physical_SM": "NOT_DERIVED",
+      "foundation_spinor": "OPEN",
+      "transport_domain": "OPEN",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "physical_chirality": "OPEN",
+      "gauge_group": "OPEN",
+      "hypercharge": "OPEN",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa": "OPEN",
+      "masses_CKM_PMNS": "OPEN",
+      "continuum": "OPEN",
+      "new_finite_constraints": [
+        "067 conditional endpoint transport",
+        "070 small internal module anomaly"
+      ],
+      "shared_conditional_mass_theorem": "069, requires independently supplied states/masses",
+      "proved_transfer": "Identity only on explicitly identical internal objects; no foundation transfer"
+    },
+    {
+      "id": "CST-TWO_TIER",
+      "foundation": "CST",
+      "algebra": "TWO_TIER",
+      "physical_SM": "NOT_DERIVED",
+      "foundation_spinor": "OPEN",
+      "transport_domain": "OPEN",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "physical_chirality": "OPEN",
+      "gauge_group": "OPEN",
+      "hypercharge": "OPEN",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa": "OPEN",
+      "masses_CKM_PMNS": "OPEN",
+      "continuum": "OPEN",
+      "new_finite_constraints": [
+        "066 enlarged regular-bimodule constraints"
+      ],
+      "shared_conditional_mass_theorem": "069, requires independently supplied states/masses",
+      "proved_transfer": "Identity only on explicitly identical internal objects; no foundation transfer"
+    },
+    {
+      "id": "CFS-DAO",
+      "foundation": "CFS",
+      "algebra": "DAO",
+      "physical_SM": "NOT_DERIVED",
+      "foundation_spinor": "OPEN",
+      "transport_domain": "OPEN",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "physical_chirality": "OPEN",
+      "gauge_group": "OPEN",
+      "hypercharge": "OPEN",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa": "OPEN",
+      "masses_CKM_PMNS": "OPEN",
+      "continuum": "OPEN",
+      "new_finite_constraints": [
+        "067 conditional endpoint transport",
+        "070 small internal module anomaly",
+        "068 weight descent",
+        "071 fixed-support optimum"
+      ],
+      "shared_conditional_mass_theorem": "069, requires independently supplied states/masses",
+      "proved_transfer": "Identity only on explicitly identical internal objects; no foundation transfer"
+    },
+    {
+      "id": "CFS-TWO_TIER",
+      "foundation": "CFS",
+      "algebra": "TWO_TIER",
+      "physical_SM": "NOT_DERIVED",
+      "foundation_spinor": "OPEN",
+      "transport_domain": "OPEN",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "physical_chirality": "OPEN",
+      "gauge_group": "OPEN",
+      "hypercharge": "OPEN",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa": "OPEN",
+      "masses_CKM_PMNS": "OPEN",
+      "continuum": "OPEN",
+      "new_finite_constraints": [
+        "066 enlarged regular-bimodule constraints",
+        "068 weight descent",
+        "071 fixed-support optimum"
+      ],
+      "shared_conditional_mass_theorem": "069, requires independently supplied states/masses",
+      "proved_transfer": "Identity only on explicitly identical internal objects; no foundation transfer"
+    }
+  ],
+  "layer_substitutions": [
+    {
+      "layer": "foundation swaps",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "internal algebra swap",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "GFT/EPRL/other amplitudes",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "TGFT-RG/AS",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "TN/HaPPY/other encoding",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "CDT+TN/EG",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "spectral/other effective action",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "LGT",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "QCD/AQN",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "RVM/reservoirs",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "evaporation/eternal attractor",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "DCNk>4/Dark-Cone/none",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "layer": "geometric completion and occupancy updates",
+      "status": "FINITE_OR_CONDITIONAL_ONLY_PHYSICAL_MAP_OPEN",
+      "contract_source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    }
+  ],
+  "nine_resolution_directions": [
+    {
+      "id": 1,
+      "status": "INVESTIGATED_CONTRACT_ONLY_NO_NEW_PHYSICAL_COMPLETION",
+      "per_path": {
+        "CDT-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CDT-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION"
+      },
+      "source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "id": 2,
+      "status": "CONDITIONAL_MASS_PAIRING_PROGRESS_PHYSICAL_STATES_OPEN",
+      "per_path": {
+        "CDT-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CDT-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION"
+      },
+      "source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "id": 3,
+      "status": "INVESTIGATED_CONTRACT_ONLY_NO_NEW_PHYSICAL_COMPLETION",
+      "per_path": {
+        "CDT-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CDT-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION"
+      },
+      "source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "id": 4,
+      "status": "INVESTIGATED_CONTRACT_ONLY_NO_NEW_PHYSICAL_COMPLETION",
+      "per_path": {
+        "CDT-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CDT-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION"
+      },
+      "source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "id": 5,
+      "status": "INVESTIGATED_CONTRACT_ONLY_NO_NEW_PHYSICAL_COMPLETION",
+      "per_path": {
+        "CDT-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CDT-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION"
+      },
+      "source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "id": 6,
+      "status": "INVESTIGATED_CONTRACT_ONLY_NO_NEW_PHYSICAL_COMPLETION",
+      "per_path": {
+        "CDT-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CDT-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION"
+      },
+      "source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "id": 7,
+      "status": "INVESTIGATED_CONTRACT_ONLY_NO_NEW_PHYSICAL_COMPLETION",
+      "per_path": {
+        "CDT-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CDT-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION"
+      },
+      "source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "id": 8,
+      "status": "INVESTIGATED_CONTRACT_ONLY_NO_NEW_PHYSICAL_COMPLETION",
+      "per_path": {
+        "CDT-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CDT-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION"
+      },
+      "source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    },
+    {
+      "id": 9,
+      "status": "INVESTIGATED_CONTRACT_ONLY_NO_NEW_PHYSICAL_COMPLETION",
+      "per_path": {
+        "CDT-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CDT-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CST-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-DAO": "OPEN_PHYSICAL_CONSTRUCTION",
+        "CFS-TWO_TIER": "OPEN_PHYSICAL_CONSTRUCTION"
+      },
+      "source": "TASK066_PATHS_LAYERS_AND_GAPS.md"
+    }
+  ],
+  "next_tasks": [
+    "Selected proper spectral algebra/module and simultaneous compact chiral gauge action",
+    "Independent CDT CST CFS physical spin/transport/domain and gamma5 maps",
+    "CFS full-variable/off-support KKT from fixed-support optimum",
+    "Derived scalar/Yukawa and singlet mass connectivity",
+    "Actual layer kernels/RG and continuum maps"
+  ]
+}

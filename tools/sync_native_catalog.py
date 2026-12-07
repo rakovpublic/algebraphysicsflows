@@ -191,9 +191,14 @@ CONDITIONS = {
     "compact-action-fixed-projector": "Orthogonal projector onto the simultaneous kernel of all compact restricted actions; not dimension minus rank of the operator span.",
     "full-multiplication-envelope-certificate": "Reproduced historical full-envelope result with rational factor closures [256,16,2,8192,16384], reusing TwoTierOperatorAlgebra grounding; not a new physical gauge classification.",
     "envelope-supplied-su3": "Explicit arbitrary eight-generator su3 on octonion axes 0,1,2 in every quaternion/crossed block: eight complex triplets plus forty singlets; not fixed-product derivations or selected colour.",
+    "semisimple-bimodule-gauge-certificate": "Canonical bifundamental gauge-image dimension, central-kernel components, reverse-copy closure and left/right faithfulness of a supplied semisimple module. Neither the graph nor a physical gauge group is selected.",
+    "semisimple-bimodule-first-order-projection": "Exact orthogonal first-order projection on a supplied complete rectangular semisimple bimodule descriptor, including multiplicity spaces; not a selected SM algebra or spectrum.",
+    "semisimple-bimodule-first-order-certificate": "Exact complex dimensions of left/right/joint commutants and the full first-order space, residual and idempotence defects for a supplied semisimple bimodule.",
     "regular-bimodule-first-order-factors": "Canonical traceless-left factors A|B of the Hilbert-Schmidt first-order projection on the regular M_n bimodule in row-major coordinates; supplied complex-linear rational-coefficient slice only.",
     "regular-bimodule-first-order-projection": "Exact orthogonal projection onto D(X)=AX+XB, equivalently [[D,L_a],R_b]=0 on the full regular M_n bimodule. Does not select an internal algebra, grading, or physical matter.",
     "octonion-transported-endpoint-projector": "Exact parallel-zero-mode intersection for supplied orthogonal central-complex-linear endpoint transport. Grade-mixing transport can remove equal-sign modes; grade reversal can restore opposite-sign modes. No foundation transport is derived.",
+    "cfs-hermitian-sphere-rotate": "Exact rational Cayley rotation of one Hermitian Pauli support vector, preserving all weights, traces, radii and determinant depths; no minimiser or physical transport inferred.",
+    "cfs-hermitian-sphere-rotation-jets": "Exact right angular action and boundedness derivatives including clipping kinks; a negative derivative certifies feasible position descent at fixed moments, not a global vacuum.",
     "cfs-fixed-moment-weight-descent": "Exact Euclidean projected weight descent preserving volume, integrated trace and determinant depth. Nonzero descent is feasible only after checking positivity/tangent-cone conditions.",
     "cfs-fixed-moment-descent-certificate": "Norm, exact action/cap linear and quadratic coefficients, conservative feasible step, new functionals and constraint rank. A positive nonstationary step disproves local minimality, not global optimality.",
     "conditional-majorana-charge-residual": "Supplied rational singlet charges and symmetric bare mass matrix: residual (y_i+y_j) M_ij for continuous U(1). Does not select neutral states or a scalar sector.",
@@ -2229,6 +2234,12 @@ def record(identifier, owner, concept, paths, operation=None):
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
     if owner == "CCDRFinitePathAlgebra":
+        if operation and "semisimple-bimodule-" in operation["id"]:
+            tests.append("groupimp/src/test/java/mathematics/numbers/SemisimpleBimoduleFirstOrderExactTest.java")
+            paths.append("groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java")
+        if operation and "cfs-hermitian-sphere-" in operation["id"]:
+            tests.append("groupimp/src/test/java/mathematics/numbers/CFSSpherePositionExactTest.java")
+            paths.append("groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java")
         tests += ["groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java", "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java"]
         tests += ["groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java", "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java", "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java", "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java", "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java", "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java", "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java", "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java", "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java", "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java", "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"]

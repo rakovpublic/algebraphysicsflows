@@ -4,6 +4,7 @@ import algebra.concrete.ConcreteMathematics;
 import algebraflow.IAlgebraFlow;
 import mathematics.numbers.DAOJointModuleDecomposition;
 import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
 import java.util.Collections;
 import java.util.List;
 
@@ -14,9 +15,29 @@ public final class DAOModuleFlow {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))
                 .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);
     }
+    public static IAlgebraFlow<RationalMatrix> semisimpleBimoduleGaugeCertificate(ConcreteMathematics math,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor))
+                .performOneOperandOperation("CCDRFinitePath.semisimple-bimodule-gauge-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleBimoduleProjection(ConcreteMathematics math,RationalMatrix operator,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(operator))
+                .performCustomResultOperation("CCDRFinitePath.semisimple-bimodule-first-order-projection",descriptor);
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleBimoduleCertificate(ConcreteMathematics math,RationalMatrix operator,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(operator))
+                .performCustomResultOperation("CCDRFinitePath.semisimple-bimodule-first-order-certificate",descriptor);
+    }
     public static IAlgebraFlow<RationalMatrix> regularBimoduleProjection(ConcreteMathematics math,RationalMatrix operator) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(operator))
                 .performOneOperandOperation("CCDRFinitePath.regular-bimodule-first-order-projection");
+    }
+    public static IAlgebraFlow<mathematics.numbers.FiniteCausalFermionSystem> cfsSphereRotate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure,RationalVector parameters) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName())
+                .performCustomMemberOperation("CCDRFinitePath.cfs-hermitian-sphere-rotate",parameters);
+    }
+    public static IAlgebraFlow<RationalMatrix> cfsSphereRotationJets(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName())
+                .performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-sphere-rotation-jets");
     }
     public static IAlgebraFlow<RationalMatrix> cfsFixedMomentDescent(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName())

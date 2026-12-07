@@ -1,6 +1,16 @@
 # SM_DERIVATION_PROGRESS
 
-## Current Tasks066–071 — input b2709ed, uncommitted isolated extension
+## Current Tasks072–077 — input161e5ad, isolated uncommitted continuation
+
+Current proofs/status/evidence: `docs/audit/TASK072_MATHEMATICAL_RESULTS.md`, `TASK072_PATHS_LAYERS_AND_GAPS.md`, `AUTONOMOUS_RESEARCH_STATUS.json` and `evidence/task072/verification-summary.json`. All609 inherited tested-source hashes match input; eleven old log paths are absent, not production mismatches.
+
+- Five native operations: supplied semisimple-bimodule full first-order projection/dimensions/gauge kernel and CFS support-sphere rotations/right jets.
+- Conditional canonical gauge quotient and scalar endpoint law; minimal reverse-edge opposite grading forces D=0. Proper represented-algebra candidates remain unselected.
+- Every corrected Task071 weight optimum in its stated interval admits position descent. New rotated-family cap1.5774902126335992 is an exact upper bound only; lower bound7/12 unchanged.
+- Independent foundation sign-lift/face contracts; exact spectral compression and global RG obstructions; nonindependent probability bounds; fixed-background general-dimensional shape EL with volume Weyl term.
+- All six physical SM derivations remain open. Complete actual build/check results are in the completed summary, never inferred from expected counts. No history/remote writes; χ→1 hard core unchanged.
+
+## Historical Tasks066–071 — input b2709ed, uncommitted isolated extension
 
 Current proof/status/evidence: `docs/audit/TASK066_MATHEMATICAL_RESULTS.md`, `TASK066_PATHS_LAYERS_AND_GAPS.md`, `AUTONOMOUS_RESEARCH_STATUS.json` and `evidence/task066/verification-summary.json`.
 

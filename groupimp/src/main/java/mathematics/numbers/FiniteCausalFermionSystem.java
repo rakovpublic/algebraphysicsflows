@@ -90,6 +90,46 @@ public final class FiniteCausalFermionSystem implements Serializable {
         }
         return ofHermitian(xs,ws);
     }
+    /** Rational Cayley rotation of one support vector. Parameters [atom,p,q,t],
+     * 0<=p<q<3. Preserves every weight, trace, radius and determinant depth. */
+    public FiniteCausalFermionSystem hermitianSphereRotate(mathematics.linear.RationalVector parameters) {
+        if(parameters.dimension()!=4) throw mathematics.core.MathFailure.invalid("Rotation needs [atom,p,q,t]");
+        int[] indices=new int[3];
+        for(int k=0;k<3;k++) {
+            try {indices[k]=parameters.get(k).numerator().intValueExact();}
+            catch(ArithmeticException ex) {throw mathematics.core.MathFailure.invalid("Rotation index overflow");}
+            if(!parameters.get(k).equals(Rational.of(indices[k]))) throw mathematics.core.MathFailure.invalid("Integer rotation indices required");
+        }
+        int i=indices[0],p=indices[1],q=indices[2];
+        if(i<0||i>=size()||p<0||p>=q||q>=3) throw mathematics.core.MathFailure.invalid("Invalid sphere rotation indices");
+        RationalMatrix original=pauliTable();Rational[][] table=new Rational[size()][5];
+        for(int r=0;r<size();r++)for(int k=0;k<5;k++)table[r][k]=original.get(r,k);
+        Rational t=parameters.get(3),tt=t.multiply(t),den=Rational.ONE.add(tt);
+        Rational x=table[i][2+p],y=table[i][2+q],c=Rational.ONE.subtract(tt),s=t.multiply(Rational.of(2));
+        table[i][2+p]=c.multiply(x).subtract(s.multiply(y)).divide(den);
+        table[i][2+q]=s.multiply(x).add(c.multiply(y)).divide(den);
+        return fromPauliTable(new RationalMatrix(table));
+    }
+    /** Right angular action derivatives including clipping kinks. Rows
+     * [atom,p,q,sign,S'(0+),B'(0+)]. A negative entry is a strict feasible
+     * position descent at fixed all moments; not a full minimiser algorithm. */
+    public RationalMatrix hermitianSphereRotationJets() {
+        RationalMatrix table=pauliTable();Rational[][] jets=new Rational[6*size()][6];int row=0;
+        for(int i=0;i<size();i++)for(int p=0;p<3;p++)for(int q=p+1;q<3;q++)for(int sign:new int[]{-1,1}) {
+            Rational derivative=Rational.ZERO;
+            for(int j=0;j<size();j++)if(i!=j) {
+                Rational dot=table.get(i,1).multiply(table.get(j,1));
+                for(int k=0;k<3;k++)dot=dot.add(table.get(i,2+k).multiply(table.get(j,2+k)));
+                Rational depthProduct=complexDeterminant(hermitianOperator(i)).multiply(complexDeterminant(hermitianOperator(j)));
+                Rational discriminant=dot.multiply(dot).subtract(depthProduct);
+                Rational cross=table.get(i,2+p).multiply(table.get(j,2+q)).subtract(table.get(i,2+q).multiply(table.get(j,2+p)));
+                Rational slope=dot.multiply(cross).multiply(Rational.of(4*sign));
+                if(discriminant.signum()>0 || (discriminant.signum()==0 && slope.signum()>0)) derivative=derivative.add(weight(i).multiply(weight(j)).multiply(slope).multiply(Rational.of(4)));
+            }
+            jets[row++]=new Rational[]{Rational.of(i),Rational.of(p),Rational.of(q),Rational.of(sign),derivative,derivative.multiply(Rational.of(2))};
+        }
+        return new RationalMatrix(jets);
+    }
     public ComplexRationalMatrix hermitianOperator(int index) { return hermitianOperators.get(index); }
     private static Rational complexDeterminant(ComplexRationalMatrix x) {
         RationalComplex d=x.get(0,0).multiply(x.get(1,1)).subtract(x.get(0,1).multiply(x.get(1,0)));
