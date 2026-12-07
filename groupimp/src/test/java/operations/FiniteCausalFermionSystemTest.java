@@ -96,7 +96,8 @@ public final class FiniteCausalFermionSystemTest {
         assertEquals("trace constraint sum_i rho_i tr(x_i)", Rational.of(3, 5),
                 system.traceConstraintValue());
         assertEquals(Rational.of(713, 250), system.action());
-        assertEquals(Rational.of(1354601, 125000), system.boundednessFunctional());
+        // Independently sum (|lambda_1|+|lambda_2|)^2, NOT |lambda_1|^2+|lambda_2|^2.
+        assertEquals(Rational.of(998101, 62500), system.boundednessFunctional());
         assertTrue(system.action().signum() > 0);
         assertEquals(13, system.spacelikePairCount());
         assertEquals(FiniteCausalFermionSystem.CausalType.SPACELIKE, system.causalType(0, 3));

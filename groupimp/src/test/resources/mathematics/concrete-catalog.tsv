@@ -710,6 +710,16 @@ CCDRFinitePath.finite-operator	CCDRFinitePathAlgebra	finite-operator	CCDRFiniteP
 CCDRFinitePath.rg-fixed-points	CCDRFinitePathAlgebra	CCDRFinitePath.rg-fixed-points	SuppliedAffineRGMap	-	Affine(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.rg-jacobian	CCDRFinitePathAlgebra	CCDRFinitePath.rg-jacobian	SuppliedAffineRGMap	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.rg-step	CCDRFinitePathAlgebra	CCDRFinitePath.rg-step	SuppliedAffineRGMap	Vec(Q)	Vec(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+CCDRFinitePath.strip-transfer	CCDRFinitePathAlgebra	CCDRFinitePath.strip-transfer	CDTRootedStripTransfer	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.strip-blocked-transfer	CCDRFinitePathAlgebra	CCDRFinitePath.strip-blocked-transfer	CDTRootedStripTransfer	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.strip-balance-metric	CCDRFinitePathAlgebra	CCDRFinitePath.strip-balance-metric	CDTRootedStripTransfer	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.strip-row-tails	CCDRFinitePathAlgebra	CCDRFinitePath.strip-row-tails	CDTRootedStripTransfer	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.strip-two-step-tail-bounds	CCDRFinitePathAlgebra	CCDRFinitePath.strip-two-step-tail-bounds	CDTRootedStripTransfer	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.strip-one-coupling-residual	CCDRFinitePathAlgebra	CCDRFinitePath.strip-one-coupling-residual	CDTRootedStripTransfer	-	Q	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cst-zeta	CCDRFinitePathAlgebra	CCDRFinitePath.cst-zeta	CSTIncidenceCalculus	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.cst-mobius	CCDRFinitePathAlgebra	CCDRFinitePath.cst-mobius	CSTIncidenceCalculus	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.cfs-operator-first-variation	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-operator-first-variation	CFSOperatorVariation	-	Q	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cfs-operator-second-variation	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-operator-second-variation	CFSOperatorVariation	-	Q	SCALAR	PARTIAL	ITransferOperation
 Q(zeta_12).add	RationalCyclotomicAlgebra	add	Q(zeta_12)	Q(zeta_12)	Q(zeta_12)	SCALAR	TOTAL	IOperation
 Q(zeta_12).subtract	RationalCyclotomicAlgebra	subtract	Q(zeta_12)	Q(zeta_12)	Q(zeta_12)	SCALAR	TOTAL	IOperation
 Q(zeta_12).multiply	RationalCyclotomicAlgebra	multiply	Q(zeta_12)	Q(zeta_12)	Q(zeta_12)	SCALAR	TOTAL	IOperation

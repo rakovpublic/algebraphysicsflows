@@ -1,5 +1,24 @@
 # Mathematical verification ledger
 
+## Current mandate increment at bb4985b8af0776ab3cce6222fe27faa2a4193e85
+
+The older entries below remain historical evidence, not claims about new test execution. Current execution totals are in `GEMMA_PROGRESS.md` and packaged logs/XML. New results:
+
+| ID | Exact statement / assumptions | Source and independent verification | Status / limits |
+|---|---|---|---|
+| M-CDT-1 | Rooted words starting U with l U and m D symbols number binomial(l+m-1,l-1); weight g^(l+m); 0<=g<1, positive lengths and retained cutoff M. | `CDTStripTransfer`; exhaustive word-count oracle and native transfer-flow tests. Proof in `derivations/CDT_DAO/ROOTED_STRIP_TRANSFER.md`. | IMPLEMENTED; TESTED; PROVED for the specified 1+1 causal-word ensemble, not physical 3+1 CDT. |
+| M-CDT-2 | H_ll=1/l gives HT=T^tH; exact finite time blocking is T_M^2. | Exact native matrices, independent count identity and matrix-product oracle. | PROVED finite identities; not a continuum transfer/Hamiltonian derivation. |
+| M-CDT-3 | At M=2, R(T^2)=-2g^10(1+5g^2+9g^4), while R(cT(g'))=0. | Exact Java residual -345/134217728 at g=1/4; independent Fraction checks and polynomial expansion proof. | One-coupling-plus-scale blocking ansatz FALSIFIED for g>0 in that cutoff/basis; no general CDT no-go. |
+| M-CDT-4 | Exact omitted row mass and two-step tail <=a_(M+1)/(1-q_(M+1)) when q_(M+1)<1. | Negative-binomial theorem and monotone ratio proof; longer independent sums; bound rejection case. | PROVED with explicit hypotheses, not a long-time/continuum bound. |
+| M-CST-1 | For a finite nonempty order, (Z-I)^n=0 and mu=sum_(k=0)^(n-1)(I-Z)^k is the two-sided inverse of Z. | `CSTIncidenceCalculus`; all 64 forward-edge generating subsets against interval recurrence, reverse labels and antichains. | IMPLEMENTED; TESTED; PROVED chain-counting identity; empty native matrix representation explicitly unsupported. |
+| M-CFS-1 | B=|xy|^2 differs from A=|(xy)^2|. The boundedness functional must sum B. | `FiniteCausalFermionSystem`; diag(2,-1) gives A=17,B=25 on x*x; every example pair checked against L=A-B/2. | Prior boundedness implementation FALSIFIED and corrected. Example new value 998101/62500, old 1354601/125000. Causal action unchanged. |
+| M-CFS-2 | Fixed-weight symmetric operator-direction derivatives from local quartic discriminant coefficients, with det(x_i)<0 and nonzero active pair discriminants. | `CFSCausalActionVariation`; exact five-point quartic interpolation on noncommuting support, scaling/zero/invalid/branch cases; native flow and item tests. | IMPLEMENTED; TESTED; PROVED smooth-branch formulas. Not constrained EL, a minimizer, or treatment of every nonsmooth stratum. |
+| M-ALG-1 | Ordinary derivations preserve the associator; stabilizers of either multilinear tensor are Lie algebras. | Parenthesis-preserving Leibniz expansion and induced-tensor commutator proof in SM synthesis. Existing binary/ternary solvers stay separate. | PROVED under bilinearity; no equality or gauge classification inferred. |
+
+Adversarial review: all explicit hypotheses are retained; the rooted model permits generalized cellulations and is not silently identified with strict simplicial CDT; zero residual is only a necessary family test; tail rejection is not divergence; spectral-boundary rejection is insufficient certification, not a claim all such derivatives fail to exist; CFS derivatives are unconstrained; shared spacetime code supplies no DA/O–Two-Tier map. No complete physical SM path is asserted.
+
+## Prior finite-mathematics checkpoint
+
 Scope: exact finite calculations over Q, plus explicit guards around missing physics. `MATHEMATICALLY_VERIFIED` here means the stated finite identities have executable exact certificates/checks. It does not mean formal proof-assistant verification, physical interpretation or a continuum theorem. Generated coverage records remain formally UNVERIFIED and human UNREVIEWED.
 
 ## Implemented mathematics and evidence

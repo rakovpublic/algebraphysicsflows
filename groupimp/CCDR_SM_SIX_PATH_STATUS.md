@@ -135,8 +135,8 @@ What exists:
   - \(L=0\) for a complex conjugate pair;
   - \(L=(T^2-4D)/2\) for a real same-sign pair;
   - \(L=T^2/2\) for a real opposite-sign pair.
-- Exact action example \(713/250\), trace constraint \(3/5\), boundedness example \(1354601/125000\).
-- The complex-eigenvalue branch uses \(2D\), not the invalid \(T^2-2D\) shortcut.
+- Exact action example \(713/250\), trace constraint \(3/5\), corrected boundedness example \(998101/62500\). The formerly reported \(1354601/125000\) summed squared eigenvalue moduli rather than the square of the spectral weight; it is not the CFS boundedness functional. See `../docs/derivations/CFS_DAO/FINITE_OPERATOR_VARIATIONS.md`.
+- The sum of squared moduli uses \(2D\) on the complex-eigenvalue branch, not the invalid \(T^2-2D\) shortcut. The boundedness integrand instead uses \(4D\) there.
 - \(2\times2\) data cannot be lightlike; the class reports only spacelike/timelike.
 
 What is missing:

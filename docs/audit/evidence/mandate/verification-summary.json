@@ -1,0 +1,39 @@
+{
+  "baseline_commit": "bb4985b8af0776ab3cce6222fe27faa2a4193e85",
+  "branch": "ccdr-derivation-audit",
+  "maven_result": "BUILD SUCCESS",
+  "maven_command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "maven_full": {
+    "tests": 1219,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "surefire_reports": 145,
+  "focused": {
+    "tests": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "python_tests": 21,
+  "new_java_tests": 8,
+  "new_python_tests": 6,
+  "new_native_operations": 10,
+  "native_operations": 1971,
+  "concrete_owners": 83,
+  "coverage_concepts": 2461,
+  "reference_fixtures": 104,
+  "jdk": "Temurin 17.0.21.1+2",
+  "maven": "3.9.11",
+  "production_class_major_versions": [
+    52
+  ],
+  "completion_utc": "2026-12-06T22:16:50Z",
+  "elapsed": "10:56 min",
+  "completed_physical_sm_paths": 0,
+  "remote_modified": false,
+  "scientific_verdict": "NOT COMPLETE: verified finite-mathematics implementation increment",
+  "patch_applies_to_exact_baseline": true,
+  "patched_source_hashes_verified": 690
+}

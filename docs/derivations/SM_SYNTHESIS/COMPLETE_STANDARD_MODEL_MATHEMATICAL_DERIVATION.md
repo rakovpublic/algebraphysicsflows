@@ -1,0 +1,186 @@
+# Standard Model mathematical derivation — verification synthesis
+
+## Acceptance verdict: NOT COMPLETE
+
+This filename is required by the research mandate. It is **not** a claim that a complete derivation has been obtained. There are **zero completed physical Standard Model derivations among the six paths**. The repository provides substantial exact finite algebra and spacetime machinery; the increment documented here adds proved finite results, native operations, a corrected CFS functional and reproducible tests. It does not derive gauge selection, physical Weyl matter, hypercharge, generations, a Higgs vacuum or continuum dynamics.
+
+Baseline inspected directly: remote `ccdr-derivation-audit`, HEAD `bb4985b8af0776ab3cce6222fe27faa2a4193e85`, fresh clean clone. Earlier audit notes referring to b306bac or 4ea481f are retained as history, not treated as the current baseline. No remote modification, commit or push is claimed. See `docs/audit/GEMMA_PROGRESS.md` and the packaged evidence for commands and actual test results.
+
+## 1. Definitions, explicit premises and independent constructions
+
+### DA/O
+
+The source implements exact rational Cayley octonions and their nonassociative multiplication, norm and associated linear operators. It also supplies `DAOJointModuleDecomposition`, which takes **specified rational generator matrices**. That generator list is an input representation; using the module analyzer does not prove it was canonically selected by octonions or by spacetime.
+
+The existing algorithm solves the actual commutant equations, constructs verified invariant direct-sum blocks when rational commuting-operator eigenspaces split, and gives sufficient irreducibility certificates (dimension one or a full generated associative endomorphism algebra). It is not a complete irreducible decomposition algorithm over Q. A scalar commutant by itself is not accepted as a simplicity theorem. The associated matrix algebra of linear actions must never be identified with octonionic multiplication.
+
+### Two-Tier finite boundary
+
+The source carrier `RationalDixonZ2` is the 128-dimensional rational vector space
+
+\[
+A=(\mathbb Q(i)\otimes\mathbb H(\mathbb Q)\otimes\mathbb O(\mathbb Q))\rtimes_{\alpha}\mathbb Z_2.
+\]
+
+This is a rational form, not literally all real/complex coefficients. Write a+b u, with u^2=1 and alpha fixing the octonion quaternionic subalgebra while negating its complementary graded four-space. Its **actual binary multiplication** is
+
+\[
+(a+bu)(c+du)=(ac+b\alpha(d))+(ad+b\alpha(c))u.
+\]
+
+Products in the coefficient algebra remain nonassociative. Its associator is [a,b,c]=(ab)c-a(bc). The existing operator solver separately imposes the binary Leibniz and ternary associator identities on the full rational endomorphism space. Its recorded computed dimensions are 112 for the associator **image**, 282 for ternary preservers, 26 for ordinary derivations, and 26 for their intersection. These are outputs of exact systems, not definitions of those spaces, not Lie-factor identifications, and not the SM gauge algebra.
+
+### Twisted bulk is a different object
+
+`RationalTwistedHahnSeries` represents a rational-function division subring of H(Q)((Z;sigma,1)), with sigma=Ad(i), central parameter t=i^-1 X and Xq=sigma(q)X. It does not store arbitrary Hahn series.
+
+`RationalTwistedLatticeAlgebra` stores finite supports over lexicographically ordered Z^N. Its multiplication is q_g sigma_g(r_h) tau(g,h) at g+h, where sigma is Ad(i) raised to the parity of the **second, zero-based coordinate g[1]** for rank>1 (identity at rank one), and tau is the central sign from the upper-triangular bilinear form of the configured alternating F2 matrix. This finite-support associative skew group algebra is not the nonassociative boundary A. The implemented parity fold is additive and surjective in its stated rank range, not multiplicative. No equivalence of DA/O and Two-Tier is presumed.
+
+## 2. General structural proofs
+
+### Ordinary derivations preserve the associator
+
+For any bilinear, possibly nonassociative product and an ordinary derivation D, expand D((ab)c) and D(a(bc)) using the Leibniz rule **with the original parentheses**. Subtraction gives
+
+\[
+D[a,b,c]=[Da,b,c]+[a,Db,c]+[a,b,Dc].
+\]
+
+Thus Der(A) is a subspace of the ternary-preserver space. This proves inclusion, not equality, and explains why the intersection may equal the binary space while the ternary space is larger. The two exact systems remain independently calculated.
+
+### Lie closure of tensor derivations
+
+For a fixed multilinear tensor mu, define an induced operator on tensors by
+
+\[
+(L_X\mu)(v_1,...,v_k)=X\mu(v_1,...,v_k)-\sum_j\mu(v_1,...,Xv_j,...,v_k).
+\]
+
+Expanding both compositions shows [L_X,L_Y]=L_[X,Y]; cross-slot terms cancel in pairs. Hence if L_X mu=L_Y mu=0, then L_[X,Y] mu=0. The stabilizer of either the binary product or ternary associator is therefore a Lie algebra, and their intersection is a Lie subalgebra. This proof makes no associative assumption about the product. Exact all-pair bracket tests verify the finite implemented bases separately; closure alone does not classify compact factors or identify physical gauge fields.
+
+### Associative embedding obstruction
+
+Suppose an injective linear multiplicative map f from a nonassociative algebra to an associative algebra existed. Then
+
+\[
+f([a,b,c])=(f(a)f(b))f(c)-f(a)(f(b)f(c))=0.
+\]
+
+Injectivity forces every associator to vanish, a contradiction. Consequently the prior faithful multiplicative octonion-to-associative-target obstruction remains proved under those assumptions. Likewise, a surjective multiplicative map from an associative algebra to the full boundary A would make A associative; the surjective additive parity fold cannot be promoted to such a map.
+
+## 3. New finite spacetime results
+
+### CDT: a specified ensemble, not selected four-dimensional dynamics
+
+For the explicitly rooted 1+1 causal-word strip model,
+
+\[
+T_{lm}=\binom{l+m-1}{l-1}g^{l+m},\quad H_{ll}=1/l,\quad HT=T^tH.
+\]
+
+Finite blocking is the actual composition T_M^2. For M=2,
+
+\[
+2(T_2^2)_{11}(T_2^2)_{22}-3(T_2^2)_{12}(T_2^2)_{21}
+=-2g^{10}(1+5g^2+9g^4)<0\quad(g>0).
+\]
+
+Every cT_2(g') has a zero residual. Thus the one-coupling-plus-normalization closure ansatz is falsified in that state basis and cutoff. Exact one-step tail masses and rigorous geometric-series two-step tail bounds are implemented. Their proofs, assumptions and rejection conditions are in `../CDT_DAO/ROOTED_STRIP_TRANSFER.md`. This does not derive a CDT beta function, critical fixed point or continuum matter action.
+
+### CST: order-theoretic inverse
+
+For the genuine finite order zeta matrix Z=I+C, chain counting proves C^n=0. Therefore
+
+\[
+\mu=\sum_{k=0}^{n-1}(-C)^k,\qquad Z\mu=\mu Z=I.
+\]
+
+This proof and its implementation are valid under arbitrary relabelling. They do not turn a causal order into a triangulation or supply a physical propagator. Details: `../CST_DAO/INCIDENCE_INVERSION.md`.
+
+### CFS: corrected boundedness and actual operator derivatives
+
+For the valid n=1 2x2 support, let Delta=tr(xy)^2-4det(xy). The exact action is L=max(Delta,0)/2. The spectral quantities
+
+\[
+|(xy)^2|=\sum|\lambda|^2,\qquad |xy|^2=(\sum|\lambda|)^2
+\]
+
+are different. The baseline boundedness implementation confused them. It is corrected without changing the legacy spectral-moment method or the action. The supplied example's boundedness changes from the incorrect 1354601/125000 to 998101/62500.
+
+For strictly indefinite support and nonzero pair discriminants, fixed-weight symmetric operator tangents have exact first/second derivatives obtained from degree-four discriminant polynomials. They are implemented and independently checked, including noncommuting support. They are not constrained Euler–Lagrange equations. Details: `../CFS_DAO/FINITE_OPERATOR_VARIATIONS.md`.
+
+## 4. Six independent path records
+
+| Path | Established finite ingredients | Algebraic input and status | First missing physical implication |
+|---|---|---|---|
+| A CDT–DA/O | Finite cochain/Hodge identities; conditional new strip transfer and cutoff bounds | Actual octonions; supplied rational module generators; partial certified decomposition | No derived spacetime-to-DA/O action or canonical physical Weyl module |
+| B CST–DA/O | Validated causal order, intervals/chains/antichains; exact incidence inverse | Same reusable DA/O algorithms, not imported Two-Tier conclusions | No order-derived DA/O matter action or continuum correspondence |
+| C CFS–DA/O | Finite n=1 action; corrected boundedness; weight Hessian; local operator variations | DA/O construction kept separate from CFS spectral data | No constrained minimizing universal measure or CFS-to-DA/O action |
+| D CDT–Two-Tier | CDT calculations as shared spacetime primitives only | Actual crossed product; independent binary/ternary systems and descent checks for supplied maps | No CDT-derived multiplicative/intertwining map selecting a physical boundary representation |
+| E CST–Two-Tier | Finite order calculations as shared spacetime primitives only | Independent Two-Tier boundary and supplied-map kernel tests | No causal-order-derived map preserving the required product/associator and kernel |
+| F CFS–Two-Tier | CFS calculations as shared spacetime primitives only | Independent Two-Tier solver; no generic operator-to-gauge identification | No CFS-derived action descending to the selected Two-Tier representation |
+
+Each path has a separate `PATH_STATUS.md` under its own directory. Shared code avoids six engines; it does not supply six independent mathematical derivations. A finite observable or scalar encoding of geometry into algebra data is not an action/intertwiner theorem.
+
+## 5. Table of Standard Model targets
+
+In the table, "unresolved in all six" refers to a derivation from the project's established premises, not the availability of standard comparison fixtures.
+
+| Target | Derivation status | Precise missing obligation |
+|---|---|---|
+| SU(3) x SU(2) x U(1) Lie algebra as physical gauge algebra | UNRESOLVED in all six | A selection principle/action identifying the relevant operator subalgebra and its physical local role |
+| Compactness and faithful matter action | UNRESOLVED | Derived invariant positive form, real form and actual physical module/kernel |
+| Group-level global quotient | UNRESOLVED | Integrate a selected Lie algebra representation and compute its group kernel/central identifications |
+| Q_L, u_R, d_R, L_L, e_R, optional nu_R | UNRESOLVED | Construct and select a physical complex chiral module rather than insert known Weyl states |
+| Hypercharge and Q=T3+Y | UNRESOLVED | Derived central generator/action and normalization on that module; the electric charge comparison formula is not a derivation |
+| Chirality and multiplicities/generations | UNRESOLVED | A physical spin/Weyl grading and a rule selecting module multiplicity |
+| Higgs doublet, potential and symmetry breaking | UNRESOLVED | Derived scalar object, dynamics and a justified stable vacuum |
+| SU(3)^3, SU(3)^2Y, SU(2)^2Y, Y^3, gravity^2Y anomalies | BLOCKED for a derived spectrum | A derived list of complex left-handed Weyl representations and charges, with conjugation conventions |
+| SU(2) global anomaly | BLOCKED for a derived spectrum | The derived half-integer-isospin representations and multiplicities/global gauge group |
+| Kinetic and interaction terms, Yukawas | UNRESOLVED | Selected physical fields, spacetime differential structure and invariant/dynamical construction |
+| Numerical masses, mixing and couplings | UNRESOLVED | Dynamics, normalization, boundary conditions and a proof of parameter determination |
+
+The repository's `StandardModelWeylGeneration` and anomaly comparison code are **comparison inputs**, not evidence that the six constructions derived that spectrum. Exact traces on arbitrary rational real matrices are not automatically the anomaly coefficients of complex chiral Weyl fermions.
+
+## 6. Logical obstructions versus merely unfinished work
+
+1. **Proved impossibility under stated assumptions:** faithful multiplicative octonions into an associative target; multiplicative surjective parity fold onto the nonassociative boundary; and the specified M=2 rooted-strip one-coupling blocking ansatz.
+2. **Demonstrated implementation error:** the old CFS boundedness quantity. Corrected with explicit counterexamples and the defining spectral identity.
+3. **Underdetermination, not an impossibility theorem for future extensions:** an algebra admits many modules. If V is a module, V direct-sum V is also one; absent a multiplicity-selection premise, the mere existence of V does not fix generations. An unnormalized abelian direction also permits rescaling. These facts prohibit inferring uniqueness solely from existence; they do not prove that a future geometric/dynamical selection rule cannot work.
+4. **Unfinished algorithms:** general rational irreducible module decomposition, Lie-factor classification/global compact orbit uniqueness, constrained/nonsmooth CFS variations, and controlled spacetime continuum limits.
+5. **No exhaustive classification claim:** this increment has not proved that every conceivable six-path continuation is blocked. The mandate's full completion criterion remains unmet. The identified blockers are explicit obligations for the current implementation, not invented no-go theorems for all future mathematics.
+
+## 7. Dependency graph
+
+```text
+Actual native Algebra -> ConcreteAlgebra -> OperationRegistration -> MathTool -> typed flow
+  |
+  +-- Octonions/nonassociative operators -> supplied DAO module analysis -----+
+  |                                                                         |
+  +-- Two-Tier product -> associator -> binary/ternary kernels -> descent ----+ separate
+                                                                            |
+CDT ensemble/geometry -> controlled dynamics/refinement --[MISSING action]---+
+CST order -> incidence/interval operators ----------------[MISSING action]---+
+CFS support/measure -> action -> constrained vacuum -------[MISSING action]---+
+                                                                            v
+                   selected physical complex chiral module and gauge action
+                                   [NOT ESTABLISHED]
+                                         |
+                       hypercharge, multiplicities, global group
+                                         |
+                     anomaly tensors and global anomaly constraints
+                                         |
+                         invariant interactions, Higgs and vacuum
+                                         |
+                      physical parameters and comparative synthesis
+```
+
+Brackets mark missing mathematical implications, not code stubs to fill with constants. Each spacetime-to-algebra arrow must be constructed separately for its algebra and spacetime pair. No arrow is supplied by a matching dimension.
+
+## 8. Reproducibility and adversarial review
+
+`docs/audit/MANDATE_REPRODUCIBILITY.md` lists exact commands, toolchain recovery, source/test mapping and packaged evidence. The native manifest is regenerated by executing `ConcreteAlgebrasExample --catalog`, not guessed from source. All ten new operations have native typed-flow tests. Exact independent Python checks use Fraction/combinatorial oracles and do not substitute for Maven.
+
+Adversarial checks retained: positive/zero/invalid fugacity and cutoff; failure of a necessary closure invariant; tail-bound rejection; arbitrary causal-set labels and an independent interval oracle; old/new CFS quantities compared directly; noncommuting operator variations, scaling, zero tangents, invalid tangents, rank-boundary and uncertified spectral-branch rejection. Existing algebraic falsification tests remain intact. The general proofs above are explicit mathematical arguments, not a claim of formal proof-assistant or independent human review.
+
+**Final scientific conclusion:** finite mathematical progress is real and reproducible, but no complete Standard Model derivation is established. The remaining physical selection, representation, continuum and dynamical obligations must not be hidden by a successful software build.

@@ -10,15 +10,15 @@ Each row is a scoped assessment, not a unit of all known mathematics. No univers
 
 | Measure | Count |
 | --- | --- |
-| Scoped records | 2451 |
-| DIRECTLY_SUPPORTED | 2208 |
+| Scoped records | 2461 |
+| DIRECTLY_SUPPORTED | 2218 |
 | SUPPORTED_WITH_COMPOSITION | 14 |
 | REQUIRES_EXTENSION | 226 |
 | NOT_FAITHFULLY_REPRESENTABLE | 3 |
-| IMPLEMENTED | 2067 |
+| IMPLEMENTED | 2077 |
 | PARTIAL | 68 |
 | CATALOG_ONLY | 316 |
-| MACHINE_TESTED | 2135 |
+| MACHINE_TESTED | 2145 |
 | HUMAN_REVIEWED | 0 |
 | FORMALLY_VERIFIED | 0 |
 
@@ -32,7 +32,7 @@ Each row is a scoped assessment, not a unit of all known mathematics. No univers
 | Calculus | 10 | 2 | 0 | 8 | 0 | 2 | 0 | 0 |
 | Category theory | 17 | 0 | 0 | 17 | 0 | 0 | 0 | 0 |
 | Combinatorics and discrete mathematics | 11 | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
-| Concrete MathTool algebras | 2044 | 2044 | 0 | 0 | 0 | 2044 | 0 | 0 |
+| Concrete MathTool algebras | 2054 | 2054 | 0 | 0 | 0 | 2054 | 0 | 0 |
 | Cross-domain operations | 33 | 16 | 1 | 16 | 0 | 16 | 0 | 0 |
 | Dependent domains | 3 | 0 | 0 | 3 | 0 | 0 | 0 | 0 |
 | Differential equations | 7 | 0 | 0 | 7 | 0 | 0 | 0 | 0 |
@@ -310,12 +310,22 @@ Full invariants, test links, provenance, unresolved obligations, references and 
 | Boolean.xor | DIRECTLY_SUPPORTED | IMPLEMENTED | Boolean truth values, lattice operations, and exact 0/1 scalar encodings; native operation Boolean.xor |
 | Boolean.zero | DIRECTLY_SUPPORTED | IMPLEMENTED | Boolean truth values, lattice operations, and exact 0/1 scalar encodings; native operation Boolean.zero |
 | BooleanAlgebra | DIRECTLY_SUPPORTED | IMPLEMENTED | Boolean truth values, lattice operations, and exact 0/1 scalar encodings |
-| CCDRFinitePath.analyze | DIRECTLY_SUPPORTED | IMPLEMENTED | Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.analyze |
-| CCDRFinitePath.finite-operator | DIRECTLY_SUPPORTED | IMPLEMENTED | Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.finite-operator |
-| CCDRFinitePath.rg-fixed-points | DIRECTLY_SUPPORTED | IMPLEMENTED | Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.rg-fixed-points |
-| CCDRFinitePath.rg-jacobian | DIRECTLY_SUPPORTED | IMPLEMENTED | Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.rg-jacobian |
-| CCDRFinitePath.rg-step | DIRECTLY_SUPPORTED | IMPLEMENTED | Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred; native operation CCDRFinitePath.rg-step |
-| CCDRFinitePathAlgebra | DIRECTLY_SUPPORTED | IMPLEMENTED | Six typed combinations of finite spacetime ingredients and independent algebra inputs; coupling, continuum limit and physical SM derivation unresolved; affine RG maps are supplied, not inferred |
+| CCDRFinitePath.analyze | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.analyze |
+| CCDRFinitePath.cfs-operator-first-variation | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.cfs-operator-first-variation |
+| CCDRFinitePath.cfs-operator-second-variation | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.cfs-operator-second-variation |
+| CCDRFinitePath.cst-mobius | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.cst-mobius |
+| CCDRFinitePath.cst-zeta | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.cst-zeta |
+| CCDRFinitePath.finite-operator | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.finite-operator |
+| CCDRFinitePath.rg-fixed-points | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.rg-fixed-points |
+| CCDRFinitePath.rg-jacobian | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.rg-jacobian |
+| CCDRFinitePath.rg-step | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.rg-step |
+| CCDRFinitePath.strip-balance-metric | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-balance-metric |
+| CCDRFinitePath.strip-blocked-transfer | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-blocked-transfer |
+| CCDRFinitePath.strip-one-coupling-residual | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-one-coupling-residual |
+| CCDRFinitePath.strip-row-tails | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-row-tails |
+| CCDRFinitePath.strip-transfer | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-transfer |
+| CCDRFinitePath.strip-two-step-tail-bounds | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-two-step-tail-bounds |
+| CCDRFinitePathAlgebra | DIRECTLY_SUPPORTED | IMPLEMENTED | Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied |
 | ChainCone.boundary-matrices | DIRECTLY_SUPPORTED | IMPLEMENTED | Integral mapping cones of full simplicial quotient chain maps, with signed block boundaries, constructive homology and cohomology, and exact integral comparison sequences; native operation ChainCone.boundary-matrices |
 | ChainCone.boundary-matrix | DIRECTLY_SUPPORTED | IMPLEMENTED | Integral mapping cones of full simplicial quotient chain maps, with signed block boundaries, constructive homology and cohomology, and exact integral comparison sequences; native operation ChainCone.boundary-matrix |
 | ChainCone.chain-rank | DIRECTLY_SUPPORTED | IMPLEMENTED | Integral mapping cones of full simplicial quotient chain maps, with signed block boundaries, constructive homology and cohomology, and exact integral comparison sequences; native operation ChainCone.chain-rank |

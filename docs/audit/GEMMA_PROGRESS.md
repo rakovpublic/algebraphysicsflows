@@ -1,5 +1,60 @@
 # Implementation handoff / progress checkpoint
 
+## Current mandate delivery — 2026-12-06
+
+### Actual repository state
+
+- Fresh clean clone of remote `ccdr-derivation-audit` at `bb4985b8af0776ab3cce6222fe27faa2a4193e85`; final remote check still reports that commit. Older baseline/push notes below are historical only.
+- Modified only this fresh scratch clone. No commits, pushes, resets or changes to an existing user checkout. The deliverable is a full source ZIP containing the uncommitted increment and evidence, not a remote publication.
+- Initial PATH-only toolchain availability claim was incorrect. The user's correction led to verifying and using the existing `/tmp/ccdr-java-toolchain/jdk` and `/tmp/ccdr-java-toolchain/maven` executables. No toolchain provisioning was needed for this increment.
+
+### Completed implementation and mathematics
+
+- Preserved the native architecture; direct inspection showed the previous refactoring is integrated in current HEAD. Extended the existing `CCDRFinitePathAlgebra` owner with **10 actual native transfers**, no parallel registry or execution engine.
+- New `CDTStripTransfer`: explicit rooted 1+1 causal-word count/weight/transfer, balance metric, actual finite time blocking, exact row tail, rigorous partial two-step error bound. Proved one-coupling-plus-normalization closure false at M=2, g>0. This optional model is not derived 3+1 CDT dynamics.
+- New `CSTIncidenceCalculus`: actual order zeta and two-sided Mobius inverse, with label-independent nilpotent-chain proof.
+- Corrected a genuine CFS boundedness error: sum of squared moduli is not the square of the spectral weight. Retained the legacy moment method, added the correct quantity and updated the functional/incorrect test expectation. Supplied example boundedness is **998101/62500**, action remains 713/250.
+- New `CFSCausalActionVariation`: exact first/second unconstrained operator-direction derivatives for strictly indefinite n=1 support on certified smooth spectral branches; noncommuting-support and failure tests.
+- Added **8 Java tests** in `MandateFiniteDynamicsExactTest`, exercising all new registered operations in typed flows and an item path, plus independent exact/count/negative cases. Retained prior tests, correcting the CFS expectation by the mathematical definition.
+- Added **6 independent Python Fraction/combinatorial tests**, regenerated runtime catalog and synchronized coverage: **1,971 operations, 83 concrete owners, 2,461 scoped concepts**.
+- Added proved finite derivations, six independent path records, a dependency graph/SM target table and an explicitly **NOT COMPLETE** synthesis at the required filename. Ordinary-derivation inclusion/ternary Lie-closure proofs retain nonassociative parentheses.
+
+### Commands and actual results
+
+Toolchain: Temurin JDK 17.0.21.1+2, Maven 3.9.11; source/target 1.8 unchanged.
+
+```sh
+JAVA_HOME=/tmp/ccdr-java-toolchain/jdk MAVEN_OPTS=-Xmx2g \
+ /tmp/ccdr-java-toolchain/maven/bin/mvn -B \
+ -f /tmp/algebraphysicsflows-mandate/groupimp/pom.xml -DskipTests test-compile
+
+JAVA_HOME=/tmp/ccdr-java-toolchain/jdk MAVEN_OPTS=-Xmx2g \
+ /tmp/ccdr-java-toolchain/maven/bin/mvn -B \
+ -f /tmp/algebraphysicsflows-mandate/groupimp/pom.xml \
+ -Dtest=MandateFiniteDynamicsExactTest,FiniteCausalFermionSystemTest -DargLine=-Xmx2g test
+
+JAVA_HOME=/tmp/ccdr-java-toolchain/jdk MAVEN_OPTS=-Xmx2g \
+ /tmp/ccdr-java-toolchain/maven/bin/mvn -B \
+ -f /tmp/algebraphysicsflows-mandate/groupimp/pom.xml -DargLine=-Xmx2g clean verify
+```
+
+- Production/test compilation: **BUILD SUCCESS**.
+- Focused Maven: **13 tests, zero failures/errors/skips; BUILD SUCCESS**.
+- Full authoritative Maven: **1,219 tests, zero failures/errors/skips; BUILD SUCCESS**, elapsed **10:56 min**, completed **2026-12-06 22:16:50 UTC**. Totals independently summed from **145 Surefire XML reports**. Every production class major version is 52 (Java 8 target); no actual JDK8 runtime run is claimed.
+- Python metadata plus independent exact suite: **21 tests, passed**.
+- Native catalog/coverage/fixture checks: passed; **104 independent reference fixtures** checked. `git diff --check`: passed.
+- Existing Log4j API/core fallback warning and expected invalid-member negative-test logging remain visible in full logs. They are not hidden and did not produce test failures.
+
+Actual logs, XML, source inventory/hashes and verification summary are packaged in `docs/audit/evidence/mandate/`. Reproduction instructions: `MANDATE_REPRODUCIBILITY.md`.
+
+### Unfinished mathematics / next task
+
+**Zero complete physical SM derivations.** No missing spacetime-to-algebra action, Weyl module, charge/chirality/generation selection, global gauge quotient, Higgs vacuum, derived-spectrum anomaly cancellation, interaction dynamics or numerical parameter is silently filled. A build is not a physical proof. This delivery is a verified increment, not a claim that every possible future route has been exhausted.
+
+Next concrete task: constraint-compatible CFS variations using the corrected boundedness (volume/trace/boundedness tangents, spectral strata and EL conditions). In parallel, the primary CDT physical ensemble/refinement/action and each of the six independent spacetime-to-algebra maps need justified definitions. Do not promote the conditional strip model or an additive parity encoding into these missing implications.
+
+## Historical checkpoint retained below
+
 ## Repository and safety
 
 - Repository: `https://github.com/rakovpublic/algebraphysicsflows`.

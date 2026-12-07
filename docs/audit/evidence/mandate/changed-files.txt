@@ -1,0 +1,36 @@
+ README.md                                          |   2 +
+ docs/CROSS_DOMAIN_OPERATION_CATALOG.md             |  20 +-
+ docs/MATHEMATICS_COVERAGE.md                       |  32 +-
+ docs/audit/ARCHITECTURE_MAP.md                     |  12 +-
+ docs/audit/GEMMA_PROGRESS.md                       |  55 ++
+ docs/audit/IMPLEMENTATION_BACKLOG.md               |  15 +
+ docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md     |  19 +
+ groupimp/CCDR_SM_DYNAMICS_DERIVATION.md            |   4 +-
+ groupimp/CCDR_SM_SIX_PATH_STATUS.md                |   4 +-
+ groupimp/SM_DERIVATION_ACTION_LEDGER.md            |   4 +-
+ .../algebra/concrete/CCDRFinitePathAlgebra.java    |  18 +
+ .../numbers/FiniteCausalFermionSystem.java         |  16 +-
+ .../operations/FiniteCausalFermionSystemTest.java  |   3 +-
+ .../resources/mathematics/concrete-catalog.tsv     |  10 +
+ mathematics-coverage.json                          | 732 ++++++++++++++++++++-
+ tools/sync_native_catalog.py                       |   2 +-
+ 16 files changed, 917 insertions(+), 31 deletions(-)
+
+New source/documentation files:
+docs/audit/EXECUTIVE_RESEARCH_REPORT.md
+docs/audit/MANDATE_REPRODUCIBILITY.md
+docs/derivations/CDT_DAO/PATH_STATUS.md
+docs/derivations/CDT_DAO/ROOTED_STRIP_TRANSFER.md
+docs/derivations/CDT_TWOTIER/PATH_STATUS.md
+docs/derivations/CFS_DAO/FINITE_OPERATOR_VARIATIONS.md
+docs/derivations/CFS_DAO/PATH_STATUS.md
+docs/derivations/CFS_TWOTIER/PATH_STATUS.md
+docs/derivations/CST_DAO/INCIDENCE_INVERSION.md
+docs/derivations/CST_DAO/PATH_STATUS.md
+docs/derivations/CST_TWOTIER/PATH_STATUS.md
+docs/derivations/SM_SYNTHESIS/COMPLETE_STANDARD_MODEL_MATHEMATICAL_DERIVATION.md
+groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java
+groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java
+groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java
+groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java
+tools/test_mandate_exact.py

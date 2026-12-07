@@ -152,9 +152,9 @@ Exact sample values:
 
 - action \(713/250\);
 - trace constraint \(3/5\);
-- boundedness \(1354601/125000\).
+- corrected boundedness \(998101/62500\).
 
-The complex-eigenvalue branch uses \(2D\), not the invalid \(T^2-2D\) shortcut. The spectral weights are non-negative.
+The previously reported \(1354601/125000\) is the sum of squared moduli, not the CFS boundedness functional. That moment uses \(2D\) on the complex-eigenvalue branch; the square of the spectral weight, required for boundedness, uses \(4D\). See `../docs/derivations/CFS_DAO/FINITE_OPERATOR_VARIATIONS.md` for the correction and defining identity. Both quantities are non-negative.
 
 At \(2\times2\), a non-real conjugate pair always has equal modulus, so lightlike separation cannot occur. The class reports only spacelike/timelike; it does not invent a lightlike branch.
 

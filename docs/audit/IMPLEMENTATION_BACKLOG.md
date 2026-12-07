@@ -1,5 +1,20 @@
 # Implementation backlog
 
+## Current mandate increment and immediate dependencies
+
+Baseline `bb4985b8af0776ab3cce6222fe27faa2a4193e85`. Completed a specified conditional 1+1 rooted-strip transfer/time-blocking calculation, exact tail controls, causal-set incidence inversion, correction of the CFS boundedness functional and smooth-branch operator variations, all as existing native operations. This does **not** complete the physical CDT dynamics/continuum items below. The old CFS operator-variation task is now partial rather than entirely absent: regular unconstrained first/second directional derivatives exist; constrained/nonsmooth variations remain open.
+
+1. **BLOCKED physical selection in all six paths:** construct the missing independent spacetime-to-algebra action and physical complex chiral module. An encoded scalar signature is not an intertwiner or a selection theorem.
+2. **CDT priority:** specify/justify a physical geometric ensemble, allowed moves, measure and refinement. The new word model is an explicit optional model, not a choice inferred from the existing premises. Its M=2 one-coupling closure ansatz is proved false; a faithful coarse-graining needs additional effective couplings or a justified different state transformation.
+3. **CFS priority:** use the corrected boundedness quantity in constraint-compatible volume/trace/boundedness variations. Extend the smooth-branch derivatives to spectral strata and support variations; prove stationarity/sufficiency before any vacuum claim.
+4. **CST priority:** derive a justified order-based dynamical/differential kernel and its continuum control; incidence inversion alone does not select a physical propagator.
+5. **Independent algebra obligations:** complete rational module decomposition and multiplicity selection for DA/O; classify computed Two-Tier Lie factors/real forms and construct descent maps. Preserve the separate algebras and existing multiplicative obstructions.
+6. **Physical targets remain unresolved:** global gauge quotient, physical Weyl/chirality/hypercharge/generations, Higgs, derived-spectrum local/global anomalies, interactions and numerical predictions. See the synthesis table for exact missing implications.
+
+Current tests and packaging evidence are in `GEMMA_PROGRESS.md`; no full SM milestone is marked complete. Next autonomous task: constrained CFS tangent/EL calculation on the corrected finite support, while the independent physical CDT ensemble/action selection remains explicit rather than silently chosen.
+
+## Retained broader backlog
+
 The completed finite mathematics and its tests are recorded in `MATHEMATICAL_VERIFICATION_LEDGER.md`. This is a research backlog, not permission to replace missing derivations with constants or successful empty lists.
 
 | Priority | Concrete unfinished task | Required input / acceptance evidence | Status |

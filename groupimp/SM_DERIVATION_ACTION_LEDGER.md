@@ -1,6 +1,8 @@
 # SM_DERIVATION_ACTION_LEDGER
 
-## AUTHORITATIVE EXECUTION STATE
+> Supersession note, mandate increment based on bb4985b: historical CFS boundedness values below used the wrong spectral quantity. Correct boundedness is 998101/62500 for the supplied example, not 1354601/125000. The old test result is retained as history and is not evidence for the corrected formula. Current execution state, proofs and tests are in `../docs/audit/GEMMA_PROGRESS.md` and `../docs/derivations/CFS_DAO/FINITE_OPERATOR_VARIATIONS.md`.
+
+## HISTORICAL EXECUTION STATE
 
 | Field | Value |
 |---|---|

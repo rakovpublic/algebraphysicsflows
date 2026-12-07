@@ -132,6 +132,20 @@ public final class FiniteCausalFermionSystem implements Serializable {
         return trace.multiply(trace).add(determinant.multiply(Rational.of(2)).negate());
     }
 
+    /** Square of the spectral weight |xy|: (sum_a |lambda_a|)^2.
+     * Distinct from spectralWeightSquared(), which retains the legacy sum of
+     * squared moduli |(xy)^2|. For valid n=1 support det(xy)>=0.
+     */
+    public Rational spectralWeightSumSquared(int i, int j) {
+        RationalMatrix product = operators.get(i).multiply(operators.get(j));
+        Rational traceSquared = product.trace().pow(2);
+        Rational determinant = product.determinant();
+        Rational discriminant = traceSquared.subtract(determinant.multiply(Rational.of(4)));
+        if (discriminant.signum() < 0) return determinant.multiply(Rational.of(4));
+        if (determinant.signum() < 0) return discriminant;
+        return traceSquared;
+    }
+
     /** The causal action for the discrete measure rho = sum_i w_i delta_{x_i}. */
     public Rational action() {
         Rational sum = Rational.ZERO;
@@ -148,7 +162,7 @@ public final class FiniteCausalFermionSystem implements Serializable {
         Rational sum = Rational.ZERO;
         for (int i = 0; i < size(); i++) {
             for (int j = 0; j < size(); j++) {
-                sum = sum.add(weights.get(i).multiply(weights.get(j)).multiply(spectralWeightSquared(i, j)));
+                sum = sum.add(weights.get(i).multiply(weights.get(j)).multiply(spectralWeightSumSquared(i, j)));
             }
         }
         return sum;
