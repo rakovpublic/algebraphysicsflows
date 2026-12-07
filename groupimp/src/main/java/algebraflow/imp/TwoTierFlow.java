@@ -10,6 +10,21 @@ import java.util.Collections;
 /** Uses the existing typed AlgebraFlow; no second engine or DA/O result transfer. */
 public final class TwoTierFlow {
     private TwoTierFlow() { }
+    public static IAlgebraFlow<RationalMatrix> semisimpleChiralAnomalyCoefficients(ConcreteMathematics math,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performOneOperandOperation("CCDRFinitePath.semisimple-chiral-anomaly-coefficients");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleChiralIntersection(ConcreteMathematics math,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performOneOperandOperation("CCDRFinitePath.semisimple-chiral-intersection");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleGradedFirstOrderCertificate(ConcreteMathematics math,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performOneOperandOperation("CCDRFinitePath.semisimple-graded-first-order-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleGradedFirstOrderProjection(ConcreteMathematics math,RationalMatrix operator,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(operator)).performCustomResultOperation("CCDRFinitePath.semisimple-graded-first-order-projection",descriptor);
+    }
+    public static IAlgebraFlow<RationalMatrix> cfsHermitianCoercivityCertificate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-coercivity-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> semisimpleBimoduleGaugeCertificate(ConcreteMathematics math,RationalMatrix descriptor) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor))
                 .performOneOperandOperation("CCDRFinitePath.semisimple-bimodule-gauge-certificate");

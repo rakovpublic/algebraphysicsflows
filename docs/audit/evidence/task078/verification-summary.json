@@ -1,0 +1,190 @@
+{
+  "task": "078-083",
+  "generated_at": "2026-12-07T22:18:00.202759+00:00",
+  "head": "a38c4eccb8737fee926cfa35051178ffa622fa5d",
+  "parent": "161e5ad16011d16ab40b9dffc04d67ebaa085b78",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "LOCAL_UNCOMMITTED_CONTINUATION_NO_HISTORY_OR_REMOTE_WRITES",
+  "remote_head_final_check": {
+    "command": [
+      "git",
+      "ls-remote",
+      "https://github.com/rakovpublic/algebraphysicsflows.git",
+      "refs/heads/ccdr-derivation-audit"
+    ],
+    "exit_status": 0,
+    "stdout": "a38c4eccb8737fee926cfa35051178ffa622fa5d\trefs/heads/ccdr-derivation-audit",
+    "stderr": ""
+  },
+  "toolchain": {
+    "java": "Eclipse Temurin17.0.21.1+2",
+    "maven": "3.9.11",
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "maven_home": "/tmp/ccdr-java-toolchain/maven",
+    "bytecode_major_versions": [
+      52
+    ],
+    "production_class_files": 568,
+    "actual_Java8_runtime_tested": false,
+    "SymPy": "not installed; exact Fraction used"
+  },
+  "baseline": {
+    "tests": 1444,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 182,
+    "build": "SUCCESS",
+    "runtime": "19:26 min",
+    "finished_at": "2026-12-07T21:48:04Z",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "shell_exit_status": "not separately captured; complete success log and all182 XML retained",
+    "before_production_source_edits": true
+  },
+  "focused_final": {
+    "tests": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "build": "SUCCESS",
+    "runtime": "10.350s"
+  },
+  "final": {
+    "tests": 1472,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 185,
+    "build": "SUCCESS",
+    "runtime": "20:30 min",
+    "command": [
+      "mvn",
+      "-B",
+      "-f",
+      "/tmp/ccdr078-native/groupimp/pom.xml",
+      "-DargLine=-Xmx2g",
+      "clean",
+      "verify"
+    ],
+    "started_at": "2026-12-07T21:56:43.156103+00:00",
+    "finished_at": "2026-12-07T22:17:14.547548+00:00",
+    "exit_status": 0
+  },
+  "python": {
+    "tests": 132,
+    "seconds": "120.053",
+    "exit_status": 0,
+    "result": "OK",
+    "new_tests": 18,
+    "preexisting_tests_retained": 114
+  },
+  "extra_checks": [
+    {
+      "command": [
+        "python3",
+        "/tmp/ccdr078-native/tools/generate_reference_fixtures.py",
+        "--check"
+      ],
+      "exit_status": 0,
+      "stdout": "104 independent reference cases verified",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "/tmp/ccdr078-native/tools/sync_native_catalog.py",
+        "--check"
+      ],
+      "exit_status": 0,
+      "stdout": "Synchronized native facts for 2110 operations and 83 algebra builders.",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "/tmp/ccdr078-native/tools/coverage.py",
+        "--check"
+      ],
+      "exit_status": 0,
+      "stdout": "Validated 2600 scoped concepts, 112 domain descriptors, 9 extension proposals.",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "/tmp/ccdr078-native/docs/audit/evidence/task061/check_continuation.py"
+      ],
+      "exit_status": 0,
+      "stdout": "PASS: spectral obstruction; exact ten-family polynomial/root/cap; cubic invariant16; conditional global-kernel congruences (244 cases).",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "/tmp/ccdr078-native/docs/audit/evidence/task072/check_left_unimodularity.py"
+      ],
+      "exit_status": 0,
+      "stdout": "PASS: exact left determinant, kernel shift, all canonical edge charges; 180 general rational phase controls",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "/tmp/ccdr078-native/docs/audit/evidence/task078/check_trace_rg.py"
+      ],
+      "exit_status": 0,
+      "stdout": "PASS: four minimal graphs, exact traces/RG, and failed real-restriction full-left-unimodularity repair",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "/tmp/ccdr078-native/docs/audit/evidence/task078/check_foundation_candidates.py"
+      ],
+      "exit_status": 0,
+      "stdout": "PASS: CDT exact cochain index, CST transitive-zeta grading defect, CFS fixed-trace spin-rank loss",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/tmp/ccdr078-native",
+        "diff",
+        "--check"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "source_integrity": {
+    "historical_task072_manifest_entries_matching_input": 614,
+    "historical_missing": 0,
+    "historical_mismatches": 0,
+    "frozen_source_and_tools_entries": 619,
+    "postverification_mismatches": [],
+    "manifest": "tested-source-manifest.json",
+    "no_native_source_changes_after_final_build_started": true
+  },
+  "catalogue": {
+    "operations": 2110,
+    "builders": 83,
+    "scoped_concepts": 2600,
+    "domains": 112,
+    "extensions": 9,
+    "reference_fixtures": 104
+  },
+  "retained_failures_and_limits": [
+    "First focused22-test run had one new-test error: legacy rank-one factory T>=0. Negative-trace control retained using sign-negated admissible Pauli support; no old test removed or weakened.",
+    "An initial full attempt without explicit exit capture was interrupted; it is not counted. Final clean verify has captured exit0.",
+    "Baseline Maven log/XML show complete BUILD SUCCESS, but shell exit code was not separately captured.",
+    "Log4j fallback and source8 bootstrap-classpath/encoding warnings retained.",
+    "Inherited supplied-data diagnostic regressions run with the suite; their printed phenomenological values are not new empirical derivations.",
+    "The mathematical minimum15 graph is conditional on supplied A4/full-factor/canonical-lift/minimality assumptions. Its minimal real double fails spectral nondegeneracy.",
+    "CFS full-measure existence is fixedH=C2,n1 with standard constraints only; no coupled or continuum SM vacuum identified.",
+    "All six physical SM paths remain open; no completion percentage inferred from software counts."
+  ],
+  "scientific_result": "NOT_DERIVED_STANDARD_MODEL; conditional exact mathematics plus native finite algorithms and scoped analytic existence",
+  "archive_and_patch_integrity": "Recorded separately in DELIVERY_INTEGRITY.json to avoid circular hash dependencies"
+}

@@ -1,5 +1,9 @@
 # CCDR Master Checkpoint
 
+## Current Tasks078–083 — input a38c4ecc; local uncommitted continuation
+
+Current authority: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md`, `AUTONOMOUS_RESEARCH_STATUS.json`, `TASK078_MATHEMATICAL_RESULTS.md`, `TASK078_PATHS_LAYERS_AND_GAPS.md`, `TASK078_PROOF_DEPENDENCIES.json` and completed `evidence/task078/verification-summary.json`. All older current labels below are historical. Fresh1444-test baseline reproduced before source edits; five native additions expose canonical chiral anomalies, complete odd first order/intersection and CFS moment coercivity. Conditional supplied-A4 minimal15 gauge/charge reconstruction does not select native CCDR matter; its minimal30 real spectral double fails rank nondegeneracy. Fixed-C2,n1 full-Borel-measure minimiser existence does not identify an SM/coupled/infinite-H vacuum. Physical spin transport, native selection, scalar/Yukawa/continuum remain open on all six paths. No commit/push/history writes; χ→1 local asynchronous core retained. Resume Task084 using `docs/audit/NEXT_SESSION_CHECKPOINT_TASK078.md`.
+
 ## Current Tasks072–077 — input161e5ad16011d16ab40b9dffc04d67ebaa085b78; uncommitted continuation
 
 Authoritative current ledger/status: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` / `AUTONOMOUS_RESEARCH_STATUS.json`. Proofs: `docs/audit/TASK072_MATHEMATICAL_RESULTS.md`; all six paths, all layers and nine directions: `TASK072_PATHS_LAYERS_AND_GAPS.md`; completed verification/source identity: `docs/audit/evidence/task072/verification-summary.json`.

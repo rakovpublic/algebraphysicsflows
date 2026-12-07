@@ -152,6 +152,30 @@ public final class FiniteCausalFermionSystem implements Serializable {
         }
         return new RationalMatrix(out);
     }
+    /** Full-Hermitian Pauli second-moment coercivity. With u=(a,v),
+     * M=int u u^t, K(x,y)=4 max((u.u')^2,d d') >=4(u.u')^2.
+     * Hence B>=4Tr(M^2)>=(Tr M)^2, with NO fixed-depth/cone restriction.
+     * Row [volume,trace,Tr M,B,4Tr(M^2),B-4Tr(M^2),4Tr(M^2)-(Tr M)^2].
+     * Certifies finite inputs; the associated Borel-measure existence theorem
+     * requires the separate tightness/lower-semicontinuity proof, not this test. */
+    public RationalMatrix hermitianCoercivityCertificate() {
+        RationalMatrix table=pauliTable();Rational[][] m=new Rational[4][4];for(Rational[] row:m)Arrays.fill(row,Rational.ZERO);
+        Rational volume=Rational.ZERO;
+        for(int r=0;r<size();r++) {
+            volume=volume.add(weight(r));
+            for(int i=0;i<4;i++)for(int j=0;j<4;j++)m[i][j]=m[i][j].add(weight(r).multiply(table.get(r,i+1)).multiply(table.get(r,j+1)));
+        }
+        Rational second=Rational.ZERO,square=Rational.ZERO;
+        for(int i=0;i<4;i++) {
+            second=second.add(m[i][i]);
+            for(int j=0;j<4;j++)square=square.add(m[i][j].pow(2));
+        }
+        Rational lower=square.multiply(Rational.of(4)),b=boundednessFunctional();
+        Rational pairResidual=b.subtract(lower),matrixResidual=lower.subtract(second.pow(2));
+        if(pairResidual.signum()<0 || matrixResidual.signum()<0)throw new IllegalStateException("Hermitian coercivity identity failed");
+        return new RationalMatrix(new Rational[][]{{volume,traceConstraintValue(),second,b,lower,pairResidual,matrixResidual}});
+    }
+
     /** Full Hermitian (including indefinite) determinant-depth certificate.
      * A=int a^2, D=int(-det x); requires 0<=D<=A.
      * Columns V,T,A,D,S,lower,variance,mean,isotropy,depth,clipping,residual.

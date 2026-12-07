@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Current Tasks078–083 — input a38c4ecc
+
+Physical SM **NOT DERIVED**. Actual octonion product and CDT finite causal complexes retained. Conditional supplied-complex-bimodule anomalies, minimal15 graph/hypercharge line and graded first-order projection are new; the minimal30-dimensional real double has rank2 intersection and fails stated spectral nondegeneracy. No proper algebra/module is selected from O or CDT. Actual CDT spin transport, both endpoint domains, physical gamma5 and refinement remain open;080 adds the necessary anomaly-free-complement test for any future projection. No CFS minimiser theorem is transferred to CDT. Proofs: ../../audit/TASK078_MATHEMATICAL_RESULTS.md; independent path/layer matrix: ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md; execution evidence: ../../audit/evidence/task078/verification-summary.json. All older active labels below are historical.
+
 ## Active Task058 — input49d4fd8
 
 The supplied actual occupation/J/colour data now satisfy an exact necessary-relation no-go: every nonzero compact colour/J-commuting restriction fails to extend as an ordinary native-product ambient derivation (word spans28 then32, constraint ranks6 then8). This does not classify all derivations or module gauge laws and does not select that module from CDT. CDT cochain data still do not provide a physical spinor bundle, both endpoint maps, chirality, weak/hypercharge or continuum ensemble. The legacy128D real Higgs ansatz has adjoint defect512phi², so its negative quadratic is not a derived self-adjoint Higgs mass. No CFS cap result is transferred to CDT. χ→1 unchanged; all13 physical acceptance items remain incomplete. Proofs ../../audit/TASK058_MATHEMATICAL_RESULTS.md; final evidence ../../audit/evidence/task058/verification-summary.json; next: CDT-specific Clifford/spinor/internal map and physically justified non-derivation action. Earlier active sections are historical.

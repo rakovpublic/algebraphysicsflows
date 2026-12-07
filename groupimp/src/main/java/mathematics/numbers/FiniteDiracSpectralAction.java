@@ -309,6 +309,138 @@ public final class FiniteDiracSpectralAction implements Serializable {
         return new RationalMatrix(new Rational[][]{{Rational.of(dims.size()),Rational.of(algebra),Rational.of(dims.size()),Rational.of(components),Rational.of(algebra-components),reverse?Rational.ONE:Rational.ZERO,left.size()==dims.size()?Rational.ONE:Rational.ZERO,right.size()==dims.size()?Rational.ONE:Rational.ZERO}});
     }
 
+    /** Graded descriptor rows [i,a,j,b,mu,epsilon], epsilon=+/-1.
+     * A supplied grading must be constant on each full simple rectangle.
+     * It is signed Weyl bookkeeping, NOT a foundation-derived chirality. */
+    private static int[][] gradedBimoduleCoordinates(RationalMatrix descriptor) {
+        if(descriptor.columns()!=6) throw mathematics.core.MathFailure.invalid("Graded descriptor needs six columns");
+        Rational[][] plain=new Rational[descriptor.rows()][5];
+        for(int r=0;r<plain.length;r++)for(int k=0;k<5;k++)plain[r][k]=descriptor.get(r,k);
+        int[][] c=bimoduleCoordinates(new RationalMatrix(plain));
+        java.util.Map<String,Rational> signs=new java.util.HashMap<>();
+        for(int r=0;r<c.length;r++) {
+            Rational s=descriptor.get(r,5);
+            if(!s.equals(Rational.ONE) && !s.equals(Rational.of(-1))) throw mathematics.core.MathFailure.invalid("Grading signs must be +/-1");
+            String key=c[r][0]+":"+c[r][2]+":"+c[r][4];
+            if(signs.containsKey(key) && !signs.get(key).equals(s)) throw mathematics.core.MathFailure.invalid("Grading must commute with both full simple actions");
+            signs.put(key,s);
+        }
+        return c;
+    }
+    private static java.util.SortedMap<Integer,Integer> gradedDimensions(int[][] c) {
+        java.util.SortedMap<Integer,Integer> n=new java.util.TreeMap<>();
+        for(int[] v:c) {
+            n.put(v[0],Math.max(n.getOrDefault(v[0],0),v[1]+1));
+            n.put(v[2],Math.max(n.getOrDefault(v[2],0),v[3]+1));
+        }
+        return n;
+    }
+    private static int centralCharge(int[] coordinate,int factor) {
+        return (coordinate[0]==factor?1:0)-(coordinate[2]==factor?1:0);
+    }
+    /** Exact local anomaly polynomial coefficients for supplied graded canonical
+     * complex bifundamentals. Rows [kind,i,j,k,coefficient], labels sorted.
+     * kind 0: coefficient of c_i in Tr Gamma C (j=k=-1).
+     * kind 1: coefficient of c_i c_j c_k in Tr Gamma C^3, i<=j<=k;
+     * includes the 1/3/6 permutation multiplicity, NOT a raw tensor entry.
+     * kind 2: SU(n_i)^2 c_j coefficient with 2T(fund)=1 (k=-1), n_i>=2.
+     * kind 3: SU(n_i)^3, fund index=1 (j=k=-1), n_i>=3.
+     * kind 4: SU(2) global parity, both chiralities counted, j=k=-1.
+     * Spectral J partners are not automatically independent physical Weyl fields.
+     * No selected central subspace, hypercharge, or native algebra is supplied. */
+    public static RationalMatrix semisimpleChiralAnomalyCoefficients(RationalMatrix descriptor) {
+        int[][] c=gradedBimoduleCoordinates(descriptor);
+        java.util.SortedMap<Integer,Integer> dims=gradedDimensions(c);
+        Integer[] ids=dims.keySet().toArray(new Integer[0]);
+        java.util.List<Rational[]> out=new java.util.ArrayList<>();
+        for(int i:ids) {
+            Rational sum=Rational.ZERO;
+            for(int r=0;r<c.length;r++)sum=sum.add(descriptor.get(r,5).multiply(Rational.of(centralCharge(c[r],i))));
+            out.add(new Rational[]{Rational.ZERO,Rational.of(i),Rational.of(-1),Rational.of(-1),sum});
+        }
+        for(int a=0;a<ids.length;a++)for(int b=a;b<ids.length;b++)for(int d=b;d<ids.length;d++) {
+            int i=ids[a],j=ids[b],k=ids[d],multiplicity=a==d?1:(a==b || b==d?3:6);
+            Rational sum=Rational.ZERO;
+            for(int r=0;r<c.length;r++)sum=sum.add(descriptor.get(r,5).multiply(Rational.of((long)multiplicity*centralCharge(c[r],i)*centralCharge(c[r],j)*centralCharge(c[r],k))));
+            out.add(new Rational[]{Rational.ONE,Rational.of(i),Rational.of(j),Rational.of(k),sum});
+        }
+        for(int i:ids)if(dims.get(i)>=2) {
+            for(int j:ids) {
+                Rational sum=Rational.ZERO;
+                for(int r=0;r<c.length;r++) {
+                    int legs=(c[r][0]==i?1:0)+(c[r][2]==i?1:0);
+                    sum=sum.add(descriptor.get(r,5).multiply(Rational.of((long)legs*centralCharge(c[r],j))).divide(Rational.of(dims.get(i))));
+                }
+                out.add(new Rational[]{Rational.of(2),Rational.of(i),Rational.of(j),Rational.of(-1),sum});
+            }
+            Rational cubic=Rational.ZERO,count=Rational.ZERO;
+            for(int r=0;r<c.length;r++) {
+                cubic=cubic.add(descriptor.get(r,5).multiply(Rational.of(centralCharge(c[r],i))).divide(Rational.of(dims.get(i))));
+                int legs=(c[r][0]==i?1:0)+(c[r][2]==i?1:0);
+                count=count.add(Rational.of(legs).divide(Rational.of(dims.get(i))));
+            }
+            if(dims.get(i)>=3)out.add(new Rational[]{Rational.of(3),Rational.of(i),Rational.of(-1),Rational.of(-1),cubic});
+            if(dims.get(i)==2) {
+                if(!count.denominator().equals(java.math.BigInteger.ONE)) throw new IllegalStateException("Noninteger doublet index");
+                out.add(new Rational[]{Rational.of(4),Rational.of(i),Rational.of(-1),Rational.of(-1),Rational.of(count.numerator().mod(java.math.BigInteger.valueOf(2)).longValue())});
+            }
+        }
+        return new RationalMatrix(out.toArray(new Rational[0][]));
+    }
+    /** Rank-one-minimal-projection intersection Q_ij=Tr Gamma L(p_i)R(p_j).
+     * Rows/columns are active simple-factor labels in ascending order. Not the
+     * central-idempotent trace, which has extra n_i n_j factors. */
+    public static RationalMatrix semisimpleChiralIntersection(RationalMatrix descriptor) {
+        int[][] c=gradedBimoduleCoordinates(descriptor);java.util.SortedMap<Integer,Integer> dims=gradedDimensions(c);
+        java.util.List<Integer> ids=new java.util.ArrayList<>(dims.keySet());
+        Rational[][] out=new Rational[ids.size()][ids.size()];for(Rational[] row:out)Arrays.fill(row,Rational.ZERO);
+        for(int r=0;r<c.length;r++) {
+            int i=ids.indexOf(c[r][0]),j=ids.indexOf(c[r][2]);
+            out[i][j]=out[i][j].add(descriptor.get(r,5).divide(Rational.of((long)dims.get(c[r][0])*dims.get(c[r][2]))));
+        }
+        return new RationalMatrix(out);
+    }
+    /** All odd complex-linear first-order operators, rational coefficient slice.
+     * Does not impose a real structure or select a nonzero physical Dirac map. */
+    public static RationalMatrix semisimpleGradedFirstOrderProjection(RationalMatrix operator,RationalMatrix descriptor) {
+        int[][] c=gradedBimoduleCoordinates(descriptor);Rational[][] plain=new Rational[c.length][5];
+        for(int r=0;r<c.length;r++)for(int k=0;k<5;k++)plain[r][k]=Rational.of(c[r][k]);
+        RationalMatrix p=semisimpleBimoduleFirstOrderProjection(operator,new RationalMatrix(plain));
+        Rational[][] out=new Rational[c.length][c.length];
+        for(int r=0;r<c.length;r++)for(int s=0;s<c.length;s++)out[r][s]=descriptor.get(r,5).equals(descriptor.get(s,5))?Rational.ZERO:p.get(r,s);
+        return new RationalMatrix(out);
+    }
+    /** Row [dim H,dim H+,dim H-,dim odd first-order space,opposite-J-closure,
+     * rank minimal-projection intersection]. Dimensions are complex; closure
+     * means existence of a chosen adjoint-exchange J with JGamma=-GammaJ. */
+    public static RationalMatrix semisimpleGradedFirstOrderCertificate(RationalMatrix descriptor) {
+        int[][] c=gradedBimoduleCoordinates(descriptor);java.util.SortedMap<Integer,Integer> dims=gradedDimensions(c);
+        java.util.Map<Integer,long[]> left=new java.util.HashMap<>(),right=new java.util.HashMap<>();
+        java.util.Map<String,int[]> copies=new java.util.HashMap<>();java.util.Set<String> seen=new java.util.HashSet<>();
+        long plus=0,minus=0;
+        for(int r=0;r<c.length;r++) {
+            int[] v=c[r];int sign=descriptor.get(r,5).signum()>0?0:1;
+            if(sign==0)plus++;else minus++;
+            String copy=v[0]+":"+v[2]+":"+v[4];
+            if(seen.add(copy)) {
+                left.computeIfAbsent(v[0],k->new long[2])[sign]+=dims.get(v[2]);
+                right.computeIfAbsent(v[2],k->new long[2])[sign]+=dims.get(v[0]);
+                copies.computeIfAbsent(v[0]+":"+v[2],k->new int[2])[sign]++;
+            }
+        }
+        java.math.BigInteger half=java.math.BigInteger.ZERO;
+        for(long[] v:left.values())half=half.add(java.math.BigInteger.valueOf(v[0]).multiply(java.math.BigInteger.valueOf(v[1])));
+        for(long[] v:right.values())half=half.add(java.math.BigInteger.valueOf(v[0]).multiply(java.math.BigInteger.valueOf(v[1])));
+        boolean closure=true;
+        for(int i:dims.keySet())for(int j:dims.keySet()) {
+            int[] v=copies.getOrDefault(i+":"+j,new int[2]),w=copies.getOrDefault(j+":"+i,new int[2]);
+            half=half.subtract(java.math.BigInteger.valueOf(v[0]).multiply(java.math.BigInteger.valueOf(v[1])));
+            if(v[0]!=w[1] || v[1]!=w[0])closure=false;
+        }
+        Rational dimension=new Rational(half.multiply(java.math.BigInteger.valueOf(2)),java.math.BigInteger.ONE);
+        return new RationalMatrix(new Rational[][]{{Rational.of(c.length),Rational.of(plus),Rational.of(minus),dimension,closure?Rational.ONE:Rational.ZERO,Rational.of(semisimpleChiralIntersection(descriptor).rank())}});
+    }
+
     private static Rational frobenius(RationalMatrix matrix){
         Rational sum=Rational.ZERO;
         for(int r=0;r<matrix.rows();r++) for(int c=0;c<matrix.columns();c++) sum=sum.add(matrix.get(r,c).multiply(matrix.get(r,c)));

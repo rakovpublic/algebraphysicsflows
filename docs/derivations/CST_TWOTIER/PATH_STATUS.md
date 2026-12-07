@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Current Tasks078–083 — input a38c4ecc
+
+Physical SM **NOT DERIVED**. Actual native crossed product and independent causal-order calculus retained. New078/079 supplied-bimodule anomaly/charge/first-order results are internal constraints only; the minimal candidate's rank2 intersection is a scoped spectral obstruction, not selected native matter. CST-derived spin transport, domains, grading and continuum remain independently open. No CDT foliation or CFS vacuum transferred.080/082 constrain future order-boundary maps by discarded-sector anomaly traces. Proofs/matrix/evidence: ../../audit/TASK078_MATHEMATICAL_RESULTS.md, ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md, ../../audit/evidence/task078/verification-summary.json. Earlier active sections are historical.
+
 ## Active Task058 — input49d4fd8
 
 Actual Two-Tier selected binary defects injectively recover all radical-supported End(N), not just individual compact basis elements; binary automorphisms fixing W pointwise are identity. This internal no-go does not exclude mixed operators, replace the nonmultiplicative bulk-boundary fold with an embedding, or import a DA/O representation. CST still needs independent causal-order/manifold/spinor/propagation control and a selected physical Two-Tier module/action. Legacy finite real Higgs direction is skew-adjoint, not an admissible nonzero real Dirac fluctuation. All13 physical acceptance items incomplete, χ→1 unchanged; no CDT continuum transfer. Proofs ../../audit/TASK058_MATHEMATICAL_RESULTS.md; evidence ../../audit/evidence/task058/verification-summary.json. Next: CST-specific spinor/internal construction and mathematically justified mixed operator class. Earlier active sections historical.

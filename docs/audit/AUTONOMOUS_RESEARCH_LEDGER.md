@@ -1,5 +1,24 @@
 # Autonomous CCDR research ledger
 
+## Current Tasks078–083 — input a38c4eccb8737fee926cfa35051178ffa622fa5d
+
+This entry supersedes every older current/authoritative label below without deleting provenance. Input parent161e5ad16011d16ab40b9dffc04d67ebaa085b78; fresh clean isolated clone; all614 Task072 tested-source hashes match committed input. Its formerly uncommitted Task072–077 source is now committed by the repository owner at the live HEAD. This session makes no commits, pushes, merges, resets, remote or history writes.
+
+- Untouched full Maven baseline reproduced **1444 tests/182 suites**, zero failures/errors/skips, BUILD SUCCESS19:26, finished2026-12-07T21:48:04Z, before production source edits. Complete log/XML retained. Java17.0.21.1+2/Maven3.9.11 verified outside PATH with JAVA_HOME set. Source/target1.8 retained, no JDK8 runtime claim.
+-078: generic canonical graded-bimodule anomaly coefficients; full-centre chiral-edge obstruction; three-factor charged colour–weak no-go; conditional supplied A4 minimal15/four labelled quivers and unique effective central charge line/globalZ6 quotient. This is conditional reconstruction, **not native CCDR algebra/module/chirality selection**.
+-079: full odd first-order projection/dimension, minimal-projection intersection and opposite-J closure; conditional30-state real double has72 odd directions but rank2 intersection, failing stated finite spectral nondegeneracy. Full-centre anomaly cancellation plus this complex KO6 condition forces zero intersection. Two independent colour-spectator scalar links do not select one Higgs.
+-080: exact anomaly trace splitting under graded gauge isometries. Spectral exactness and zero leakage do not prevent discarding anomaly cancellation. Separate CDT/CST/CFS physical spin/endpoint maps remain open.
+-081: Pauli moment coercivity B>=4Tr(M²)>=(Tr M)²; standard volume/trace/finite-cap full-Borel-measure minimiser existence in fixed C2,n1 via tightness, first-moment continuity and lsc. Does not locate a physical/coupled/continuum vacuum. Fixed-depth equality is not weakly closed; explicit sequence preserved. Transition bounds unchanged.
+-082: finite composed boundary contract and conditional charge-trace/4D one-loop coefficients. Generation/scalar counts, matching scale, actual action/RG/thresholds remain inputs.
+-083: spectral-phase counterexample to reality/overlap solving strong CP; common PSD density kernel gives CP dephasing, whereas positive pairwise rates alone fail, with exact negative determinant. No physical collapse/QCD model claimed.
+- Five additive registrations in existing FiniteDiracSpectralAction/CFS owners and CCDR builder; both typed facades extended. No new carrier, registry, scalar/matrix library, builder or engine. Three new native suites:17+6+5=28 focused tests passed.18 new independent Fraction tests. Full final build/checks use frozen-source hashes; authoritative completed outcomes are `evidence/task078/verification-summary.json`, not a projected count here.
+- Development failure retained: the first22-test focused run had one error because the inherited rank-one factory requires T>=0. The negative-trace test was retained by constructing and negating an admissible positive-trace Pauli support, rather than weakening the criterion or changing old source. An initial full attempt without shell-exit capture was deliberately interrupted and restarted on unchanged frozen source with explicit capture; that interrupted attempt is not verification.
+- Proofs: TASK078_MATHEMATICAL_RESULTS.md. Six separate paths/all layers/nine directions: TASK078_PATHS_LAYERS_AND_GAPS.md. Graph: TASK078_PROOF_DEPENDENCIES.json. Canonical source hashes unchanged; DES not assigned an invented dark-sector expansion. χ→1 local asynchronous core retained; no oscillating branch or empirical fitting.
+- **Completed final verification:** clean Maven1472 tests/185 suites, zero failures/errors/skips, exit0, BUILD SUCCESS20:30, finished2026-12-07T22:17:14Z. Python132 tests exit0 in120.053s. Fixtures104/catalogue2110/83/coverage2600/112/9 and both historical plus both new evidence checkers PASS. All619 frozen source/tool hashes unchanged. Final remote stilla38c4ecc. No native code changed after the verified source freeze.
+- All six physical SM derivations remain OPEN. Next task084: native-invariant A/real-form/H selection and minimal candidate's spectral-duality/scalar repair; independent foundation spin/transport/domain maps; actual CFS minimiser and coupled-action compactness; actual layer kernels and continuum maps.
+
+---
+
 Current session: **Tasks072–077 at committed input 161e5ad16011d16ab40b9dffc04d67ebaa085b78, plus an isolated uncommitted continuation**. Starting and ending committed HEAD are unchanged; no history or remote writes are authorised. This entry supersedes all older current/authoritative labels. Historical evidence is preserved.
 
 ## Current Tasks072–077 checkpoint

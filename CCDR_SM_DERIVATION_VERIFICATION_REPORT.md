@@ -1,5 +1,9 @@
 # CCDR Standard Model Derivation Verification Report
 
+## Current Tasks078–083 — input a38c4ecc
+
+**The Standard Model is NOT derived.** Current proofs and all separate paths/layers: `docs/audit/TASK078_MATHEMATICAL_RESULTS.md` and `TASK078_PATHS_LAYERS_AND_GAPS.md`. Completed baseline/final execution, failures, independent checks and frozen source hashes: `docs/audit/evidence/task078/verification-summary.json` and `tested-source-manifest.json`. The1444-test baseline was freshly reproduced before native edits; new focused28 passed. Read the completed summary for the final full outcome. Conditional supplied-complex-algebra minimal15 charge reconstruction and fixed-C2,n1 measure-minimiser existence are not native CCDR algebra/matter/physical-vacuum derivations. All subsequent current/source references below describe earlier historical corrections.
+
 ## Active correction — 2026-12-07: NOT COMPLETE
 
 The former report reproduced below is **WITHDRAWN AS A COMPLETION CLAIM** and retained only as historical evidence of documentation drift. Its assertions that a quaternionic slice bypasses the full nonassociative embedding obstruction, that CDT gives a complete SM derivation, and that gauge/matter/Higgs are physically derived are unsupported and superseded. `-DskipTests` compilation is not test verification. Conventional spectrum/anomaly fixtures do not derive a spectrum; a restricted associative slice does not embed the full algebra.

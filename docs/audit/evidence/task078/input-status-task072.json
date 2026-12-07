@@ -1,0 +1,257 @@
+{
+  "task": "072-077",
+  "repository": "https://github.com/rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "head": "161e5ad16011d16ab40b9dffc04d67ebaa085b78",
+  "parent": "b2709edb3afbeab20546882c22726769e17db559",
+  "remote_head_final": "161e5ad16011d16ab40b9dffc04d67ebaa085b78",
+  "source_status": "Isolated uncommitted continuation; no Git history or remote writes",
+  "generated_at": "2026-12-07T21:13:20.711165+00:00",
+  "hard_core": "chi->1 triggers local asynchronous dimensional reduction; retained",
+  "forbidden_branch_swap_used": false,
+  "sm_derived": false,
+  "historical_status": "evidence/task072/input-status-task066.json",
+  "authoritative_report": "TASK072_MATHEMATICAL_RESULTS.md",
+  "layer_contracts": "TASK072_PATHS_LAYERS_AND_GAPS.md",
+  "dependency_graph": "TASK072_PROOF_DEPENDENCIES.json",
+  "evidence": "evidence/task072/verification-summary.json",
+  "final_verification": {
+    "tests": 1444,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 182,
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "runtime": "20:39 min",
+    "finished_at": "2026-12-07T21:13:14Z",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "baseline_verification": {
+    "tests": 1424,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 180,
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "runtime": "24:15 min",
+    "finished_at": "2026-12-07T21:01:33Z",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "checks": [
+    {
+      "command": "python3 -m unittest discover -s tools -p test_*.py",
+      "exit_status": 0,
+      "tail": "..................................................................................................................\n----------------------------------------------------------------------\nRan 114 tests in 138.781s\n\nOK\n"
+    },
+    {
+      "command": "python3 tools/generate_reference_fixtures.py --check",
+      "exit_status": 0,
+      "tail": "104 independent reference cases verified\n"
+    },
+    {
+      "command": "python3 tools/sync_native_catalog.py --check",
+      "exit_status": 0,
+      "tail": "Synchronized native facts for 2105 operations and 83 algebra builders.\n"
+    },
+    {
+      "command": "python3 tools/coverage.py --check",
+      "exit_status": 0,
+      "tail": "Validated 2595 scoped concepts, 112 domain descriptors, 9 extension proposals.\n"
+    },
+    {
+      "command": "python3 docs/audit/evidence/task061/check_continuation.py",
+      "exit_status": 0,
+      "tail": "PASS: spectral obstruction; exact ten-family polynomial/root/cap; cubic invariant16; conditional global-kernel congruences (244 cases).\n"
+    },
+    {
+      "command": "python3 docs/audit/evidence/task072/check_left_unimodularity.py",
+      "exit_status": 0,
+      "tail": "PASS: exact left determinant, kernel shift, all canonical edge charges; 180 general rational phase controls\n"
+    }
+  ],
+  "results": [
+    {
+      "id": "072",
+      "result": "Complete supplied semisimple-bimodule first-order projection and dimensions; conditional J/graded compatibility",
+      "grade": "P4 general theorem/P5 native finite cases",
+      "implemented": true
+    },
+    {
+      "id": "073",
+      "result": "Minimal faithful J-closed modules given A; canonical gauge kernel/Z6, reverse-edge odd-D obstruction, scalar endpoint law, conditional dimension14 bound and automatic full-J unimodularity",
+      "grade": "P4 general proofs/P5 native finite dimensions/equations",
+      "implemented": "Gauge dimensions native; general group and scalar proofs derived, not a physical classifier"
+    },
+    {
+      "id": "074",
+      "result": "CFS radius-preserving angular jets; interval-wide nonstationarity; rotated trial cap1.5774902126335992",
+      "grade": "P4 variation and interval/cap proof/P5 native finite witness",
+      "implemented": "Rotation/jets/witness native; cap polynomial independently certified, not a native optimiser"
+    },
+    {
+      "id": "075",
+      "result": "Conditional central-sign Spin-lift torsor with separate CDT/CST/CFS graph-face examples",
+      "grade": "P4; independent finite F2 ranks",
+      "implemented": false
+    },
+    {
+      "id": "076",
+      "result": "First-order compression theorem/spectral leakage, local-global RG obstruction and probability bounds",
+      "grade": "P4; independent exact controls",
+      "implemented": false
+    },
+    {
+      "id": "077",
+      "result": "Fixed-background closed Euclidean shape EL with volume Weyl term",
+      "grade": "P4 proof; independent sphere scaling checks",
+      "implemented": false
+    }
+  ],
+  "six_paths": [
+    {
+      "id": "CDT-DAO",
+      "foundation": "CDT",
+      "algebra": "DAO",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "real_structure_grading_dirac": "OPEN_PHYSICAL;CONDITIONAL072",
+      "foundation_spin_transport_domain": "OPEN;SEPARATE075_CONTRACT",
+      "chirality": "OPEN",
+      "simultaneous_gauge_action": "OPEN;SUPPLIED073_CANDIDATE_ONLY",
+      "hypercharge_period_global_group": "OPEN_PHYSICAL;CONDITIONAL073_QUOTIENT",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa_masses_mixing": "OPEN;CONDITIONAL073_SCALAR_LINKS",
+      "continuum": "OPEN",
+      "implemented_internal_constraints": [
+        "072 supplied semisimple first-order projection and commutant dimensions",
+        "073 canonical gauge-kernel dimension"
+      ],
+      "new_foundation_result": "075 CDT-specific face/sign-lift contract, no physical transport",
+      "physical_SM": "NOT_DERIVED",
+      "proved_transfer": "Identity on identical specified internal objects only; no foundation geometry/dynamics/domain transfer"
+    },
+    {
+      "id": "CDT-TWO_TIER",
+      "foundation": "CDT",
+      "algebra": "TWO_TIER",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "real_structure_grading_dirac": "OPEN_PHYSICAL;CONDITIONAL072",
+      "foundation_spin_transport_domain": "OPEN;SEPARATE075_CONTRACT",
+      "chirality": "OPEN",
+      "simultaneous_gauge_action": "OPEN;SUPPLIED073_CANDIDATE_ONLY",
+      "hypercharge_period_global_group": "OPEN_PHYSICAL;CONDITIONAL073_QUOTIENT",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa_masses_mixing": "OPEN;CONDITIONAL073_SCALAR_LINKS",
+      "continuum": "OPEN",
+      "implemented_internal_constraints": [
+        "072 supplied semisimple first-order projection and commutant dimensions",
+        "073 canonical gauge-kernel dimension"
+      ],
+      "new_foundation_result": "075 CDT-specific face/sign-lift contract, no physical transport",
+      "physical_SM": "NOT_DERIVED",
+      "proved_transfer": "Identity on identical specified internal objects only; no foundation geometry/dynamics/domain transfer"
+    },
+    {
+      "id": "CST-DAO",
+      "foundation": "CST",
+      "algebra": "DAO",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "real_structure_grading_dirac": "OPEN_PHYSICAL;CONDITIONAL072",
+      "foundation_spin_transport_domain": "OPEN;SEPARATE075_CONTRACT",
+      "chirality": "OPEN",
+      "simultaneous_gauge_action": "OPEN;SUPPLIED073_CANDIDATE_ONLY",
+      "hypercharge_period_global_group": "OPEN_PHYSICAL;CONDITIONAL073_QUOTIENT",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa_masses_mixing": "OPEN;CONDITIONAL073_SCALAR_LINKS",
+      "continuum": "OPEN",
+      "implemented_internal_constraints": [
+        "072 supplied semisimple first-order projection and commutant dimensions",
+        "073 canonical gauge-kernel dimension"
+      ],
+      "new_foundation_result": "075 CST-specific face/sign-lift contract, no physical transport",
+      "physical_SM": "NOT_DERIVED",
+      "proved_transfer": "Identity on identical specified internal objects only; no foundation geometry/dynamics/domain transfer"
+    },
+    {
+      "id": "CST-TWO_TIER",
+      "foundation": "CST",
+      "algebra": "TWO_TIER",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "real_structure_grading_dirac": "OPEN_PHYSICAL;CONDITIONAL072",
+      "foundation_spin_transport_domain": "OPEN;SEPARATE075_CONTRACT",
+      "chirality": "OPEN",
+      "simultaneous_gauge_action": "OPEN;SUPPLIED073_CANDIDATE_ONLY",
+      "hypercharge_period_global_group": "OPEN_PHYSICAL;CONDITIONAL073_QUOTIENT",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa_masses_mixing": "OPEN;CONDITIONAL073_SCALAR_LINKS",
+      "continuum": "OPEN",
+      "implemented_internal_constraints": [
+        "072 supplied semisimple first-order projection and commutant dimensions",
+        "073 canonical gauge-kernel dimension"
+      ],
+      "new_foundation_result": "075 CST-specific face/sign-lift contract, no physical transport",
+      "physical_SM": "NOT_DERIVED",
+      "proved_transfer": "Identity on identical specified internal objects only; no foundation geometry/dynamics/domain transfer"
+    },
+    {
+      "id": "CFS-DAO",
+      "foundation": "CFS",
+      "algebra": "DAO",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "real_structure_grading_dirac": "OPEN_PHYSICAL;CONDITIONAL072",
+      "foundation_spin_transport_domain": "OPEN;SEPARATE075_CONTRACT",
+      "chirality": "OPEN",
+      "simultaneous_gauge_action": "OPEN;SUPPLIED073_CANDIDATE_ONLY",
+      "hypercharge_period_global_group": "OPEN_PHYSICAL;CONDITIONAL073_QUOTIENT",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa_masses_mixing": "OPEN;CONDITIONAL073_SCALAR_LINKS",
+      "continuum": "OPEN",
+      "implemented_internal_constraints": [
+        "072 supplied semisimple first-order projection and commutant dimensions",
+        "073 canonical gauge-kernel dimension"
+      ],
+      "new_foundation_result": "074 base-action position descent and upper bound, no coupled vacuum",
+      "physical_SM": "NOT_DERIVED",
+      "proved_transfer": "Identity on identical specified internal objects only; no foundation geometry/dynamics/domain transfer"
+    },
+    {
+      "id": "CFS-TWO_TIER",
+      "foundation": "CFS",
+      "algebra": "TWO_TIER",
+      "selected_internal_spectral_algebra": "OPEN",
+      "selected_matter": "OPEN",
+      "real_structure_grading_dirac": "OPEN_PHYSICAL;CONDITIONAL072",
+      "foundation_spin_transport_domain": "OPEN;SEPARATE075_CONTRACT",
+      "chirality": "OPEN",
+      "simultaneous_gauge_action": "OPEN;SUPPLIED073_CANDIDATE_ONLY",
+      "hypercharge_period_global_group": "OPEN_PHYSICAL;CONDITIONAL073_QUOTIENT",
+      "derived_spectrum_anomalies": "OPEN",
+      "Higgs_Yukawa_masses_mixing": "OPEN;CONDITIONAL073_SCALAR_LINKS",
+      "continuum": "OPEN",
+      "implemented_internal_constraints": [
+        "072 supplied semisimple first-order projection and commutant dimensions",
+        "073 canonical gauge-kernel dimension"
+      ],
+      "new_foundation_result": "074 base-action position descent and upper bound, no coupled vacuum",
+      "physical_SM": "NOT_DERIVED",
+      "proved_transfer": "Identity on identical specified internal objects only; no foundation geometry/dynamics/domain transfer"
+    }
+  ],
+  "layers_and_nine_directions": "TASK072_PATHS_LAYERS_AND_GAPS.md",
+  "remaining_obstacles": [
+    "Native-invariant selection of proper A,H, real form and multiplicities",
+    "Independent CDT/CST/CFS spin transport, Dirac domain and chirality",
+    "Simultaneous chiral gauge spectrum, hypercharge and physical anomalies",
+    "Actual scalar/Yukawa/mass/mixing maps",
+    "Full-domain/off-support CFS KKT/lower bounds",
+    "Concrete amplitude/RG/encoding and continuum maps",
+    "Coupled nonflat stable fold, occupancy and spin boundary data"
+  ],
+  "next_task_id": 78
+}

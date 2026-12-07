@@ -191,6 +191,11 @@ CONDITIONS = {
     "compact-action-fixed-projector": "Orthogonal projector onto the simultaneous kernel of all compact restricted actions; not dimension minus rank of the operator span.",
     "full-multiplication-envelope-certificate": "Reproduced historical full-envelope result with rational factor closures [256,16,2,8192,16384], reusing TwoTierOperatorAlgebra grounding; not a new physical gauge classification.",
     "envelope-supplied-su3": "Explicit arbitrary eight-generator su3 on octonion axes 0,1,2 in every quaternion/crossed block: eight complex triplets plus forty singlets; not fixed-product derivations or selected colour.",
+    "semisimple-chiral-anomaly-coefficients": "Supplied graded canonical bifundamentals: exact gravitational/cubic central polynomial, mixed and pure SU anomalies and SU2 parity. Does not select Weyl chirality, native algebra or a physical hypercharge subspace.",
+    "semisimple-chiral-intersection": "Minimal-projection signed multiplicity intersection matrix, not the dimension-weighted central trace. Opposite-J closure makes it antisymmetric; nondegeneracy is tested, not assumed.",
+    "semisimple-graded-first-order-certificate": "Exact odd first-order dimension, signed dimensions, opposite-J multiplicity closure and intersection rank for a supplied algebra-compatible grading.",
+    "semisimple-graded-first-order-projection": "Complete orthogonal odd first-order projection on supplied semisimple bimodules; neither a selected Dirac operator nor physical chirality.",
+    "cfs-hermitian-coercivity-certificate": "Exact finite Pauli moment coercivity B>=4Tr(M^2)>=(Tr M)^2 without fixed depth. Supports a separate fixed-C2 Borel-measure existence proof; does not identify a vacuum or coupled minimiser.",
     "semisimple-bimodule-gauge-certificate": "Canonical bifundamental gauge-image dimension, central-kernel components, reverse-copy closure and left/right faithfulness of a supplied semisimple module. Neither the graph nor a physical gauge group is selected.",
     "semisimple-bimodule-first-order-projection": "Exact orthogonal first-order projection on a supplied complete rectangular semisimple bimodule descriptor, including multiplicity spaces; not a selected SM algebra or spectrum.",
     "semisimple-bimodule-first-order-certificate": "Exact complex dimensions of left/right/joint commutants and the full first-order space, residual and idempotence defects for a supplied semisimple bimodule.",
@@ -2234,6 +2239,12 @@ def record(identifier, owner, concept, paths, operation=None):
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
     if owner == "CCDRFinitePathAlgebra":
+        if operation and ("semisimple-chiral-" in operation["id"] or "semisimple-graded-" in operation["id"]):
+            tests.append("groupimp/src/test/java/mathematics/numbers/SemisimpleChiralAnomalyExactTest.java")
+            paths.append("groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java")
+        if operation and "cfs-hermitian-coercivity-certificate" in operation["id"]:
+            tests.append("groupimp/src/test/java/mathematics/numbers/CFSCoercivityExactTest.java")
+            paths.append("groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java")
         if operation and "semisimple-bimodule-" in operation["id"]:
             tests.append("groupimp/src/test/java/mathematics/numbers/SemisimpleBimoduleFirstOrderExactTest.java")
             paths.append("groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java")

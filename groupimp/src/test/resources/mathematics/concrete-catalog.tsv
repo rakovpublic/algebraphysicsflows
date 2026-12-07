@@ -817,6 +817,7 @@ CCDRFinitePath.cfs-rank-one-supporting-potential	CCDRFinitePathAlgebra	CCDRFinit
 CCDRFinitePath.cfs-rank-one-minimum	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-rank-one-minimum	Vec(Q)	-	FiniteCFSMeasure	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.cfs-from-pauli-table	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-from-pauli-table	Mat(Q)	-	FiniteCFSMeasure	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.cfs-pauli-table	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-pauli-table	FiniteCFSMeasure	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.cfs-hermitian-coercivity-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-coercivity-certificate	FiniteCFSMeasure	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.cfs-hermitian-boundedness-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-boundedness-certificate	FiniteCFSMeasure	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.cfs-hermitian-moment-cone	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-moment-cone	FiniteCFSMeasure	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.cfs-hermitian-weight-hessian	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-weight-hessian	FiniteCFSMeasure	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
@@ -829,6 +830,10 @@ CCDRFinitePath.cfs-hermitian-insertion-potentials	CCDRFinitePathAlgebra	CCDRFini
 CCDRFinitePath.cfs-hermitian-weight-kkt	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-weight-kkt	FiniteCFSMeasure	Vec(Q)	Mat(Q)	SCALAR	PARTIAL	IUnsafeOperation
 CCDRFinitePath.conditional-generation-anomalies	CCDRFinitePathAlgebra	CCDRFinitePath.conditional-generation-anomalies	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.conditional-linear-anomaly-charges	CCDRFinitePathAlgebra	CCDRFinitePath.conditional-linear-anomaly-charges	Vec(Q)	-	Vec(Q)	SCALAR	PARTIAL	IOneOperandOperation
+CCDRFinitePath.semisimple-chiral-anomaly-coefficients	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-chiral-anomaly-coefficients	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
+CCDRFinitePath.semisimple-chiral-intersection	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-chiral-intersection	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
+CCDRFinitePath.semisimple-graded-first-order-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-graded-first-order-certificate	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
+CCDRFinitePath.semisimple-graded-first-order-projection	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-graded-first-order-projection	Mat(Q)	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ICustomResultOperation
 CCDRFinitePath.semisimple-bimodule-gauge-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-bimodule-gauge-certificate	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
 CCDRFinitePath.semisimple-bimodule-first-order-projection	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-bimodule-first-order-projection	Mat(Q)	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ICustomResultOperation
 CCDRFinitePath.semisimple-bimodule-first-order-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-bimodule-first-order-certificate	Mat(Q)	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ICustomResultOperation

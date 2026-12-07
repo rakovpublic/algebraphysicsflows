@@ -1,5 +1,9 @@
 # Path D — CDT–Two-Tier
 
+## Current Tasks078–083 — input a38c4ecc
+
+Physical SM **NOT DERIVED**. Native128-rational-dimensional twisted crossed product is unchanged.078 conditionally reconstructs a minimal15-component anomaly-free representation/central line/globalZ6 kernel from supplied M3+M2+C+C and explicit minimality hypotheses, not from native Two-Tier or CDT.079 gives complete graded first-order projection; its minimal real double has72 odd directions but intersection rank2. Actual native real-form/module selection, scalar identification and CDT spin transport/domains/refinement remain open.080/082 add anomaly-complement tests for boundary maps, not physical encodings. Proofs/matrix/evidence: ../../audit/TASK078_MATHEMATICAL_RESULTS.md, ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md, ../../audit/evidence/task078/verification-summary.json. Older active sections are historical.
+
 ## Active Task058 — input49d4fd8
 
 Each of the16 radical axes is a signed binary product of two W axes in the actual128D carrier. Thus selected binary defects recover every radical-supported X (all256 End(N) directions), excluding cancellation among compact64/graded32 candidates. Binary automorphisms fixing W pointwise are identity, including disconnected cases. Mixed N/W action classes remain open; no DA/O colour/J result is used. CDT independently needs a justified spinor/internal map, physical operator covariance, both endpoint conditions, gauge/chiral matter and continuum dynamics. Legacy finite Higgs ansatz fails self-adjointness away fromphi0. All13 physical acceptance items incomplete; χ→1 unchanged. Proofs ../../audit/TASK058_MATHEMATICAL_RESULTS.md; evidence ../../audit/evidence/task058/verification-summary.json. Next: admissible mixed/action-preserving operators plus CDT spinor construction, not reclassification of Der26/ternary282. Earlier active sections historical.

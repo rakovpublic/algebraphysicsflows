@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Current Tasks078–083 — input a38c4ecc
+
+Physical SM **NOT DERIVED**. Actual Cayley algebra and independent causal order/incidence/Mobius structures retained.078/079 constrain only an identical supplied complex bimodule; they select neither O subalgebra nor causal-order matter. The conditional15-component graph has anomaly-selected charge ratios but its minimal real double fails spectral nondegeneracy. CST Hasse versus order-complex spin transport, endpoint domains, physical grading and continuum are independently open; no CDT foliation imported.080 supplies an anomaly-complement condition, not an order-to-spinor map. Proofs/matrix/evidence: ../../audit/TASK078_MATHEMATICAL_RESULTS.md, ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md, ../../audit/evidence/task078/verification-summary.json. Older active sections below are historical.
+
 ## Active Task058 — input49d4fd8
 
 For the specified internal occupation/J/colour inputs, the new native word relations exclude every nonzero compact colour/J-commuting restriction as an ordinary ambient product derivation. This shared algebra theorem supplies no causal-set spinor/internal bridge and imports no CDT foliation/BZ or continuum result. CST order/local finiteness/interval operators still require a manifold/propagation/spinor limit, independently selected internal action and endpoint conditions. Legacy finite real Higgs trace is not a physical self-adjoint fluctuation (defect512phi²). No CFS cap theorem is a CST dynamics theorem. χ→1 unchanged; all13 physical acceptance items incomplete. Proofs ../../audit/TASK058_MATHEMATICAL_RESULTS.md; evidence ../../audit/evidence/task058/verification-summary.json. Next: CST-specific spinor/internal construction and justified larger module action. Earlier active sections historical.

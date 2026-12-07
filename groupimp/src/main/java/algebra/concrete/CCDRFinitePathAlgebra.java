@@ -83,6 +83,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         });
         unary("cfs-from-pauli-table",math.rectangularMatrices.algebra(),cfsMeasures,true,mathematics.numbers.FiniteCausalFermionSystem::fromPauliTable);
         unary("cfs-pauli-table",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::pauliTable);
+        unary("cfs-hermitian-coercivity-certificate",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianCoercivityCertificate);
         unary("cfs-hermitian-boundedness-certificate",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianBoundednessCertificate);
         unary("cfs-hermitian-moment-cone",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMomentConeCertificate);
         unary("cfs-hermitian-weight-hessian",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightHessian);
@@ -95,6 +96,10 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         binary("cfs-hermitian-weight-kkt",cfsMeasures,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightKktResiduals);
         unary("conditional-generation-anomalies",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.StandardModelGaugeModule::conditionalGenerationAnomalies);
         unary("conditional-linear-anomaly-charges",math.finiteVectors.algebra(),math.finiteVectors.algebra(),true,mathematics.numbers.StandardModelGaugeModule::conditionalLinearAnomalyCharges);
+        unary("semisimple-chiral-anomaly-coefficients",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleChiralAnomalyCoefficients);
+        unary("semisimple-chiral-intersection",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleChiralIntersection);
+        unary("semisimple-graded-first-order-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleGradedFirstOrderCertificate);
+        binary("semisimple-graded-first-order-projection",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleGradedFirstOrderProjection);
         unary("semisimple-bimodule-gauge-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleBimoduleGaugeCertificate);
         binary("semisimple-bimodule-first-order-projection",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleBimoduleFirstOrderProjection);
         binary("semisimple-bimodule-first-order-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleBimoduleFirstOrderCertificate);
