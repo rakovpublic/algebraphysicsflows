@@ -1,0 +1,187 @@
+package mathematics.numbers;
+
+import mathematics.linear.RationalHomogeneousSystem;
+import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
+import java.util.*;
+
+/**
+ * Exact Clifford and chirality structure of the octonion left-regular module
+ * {@code O(Q)}.  This is a computational certificate class, not a new carrier:
+ * every operator is the native octonion left multiplication
+ * {@link RationalOctonion#leftMultiplicationMatrix()}.
+ *
+ * <p>Result: the seven left multiplications by the imaginary basis units
+ * {@code i,j,k,l,il,jl,kl} satisfy the {@code Cl(0,7)} relations
+ * {@code {L_i,L_j} = -2 delta_ij}.  Their volume element
+ * {@code omega = L_1 L_2 ... L_7} equals {@code -1}.  The generated algebra is
+ * all of {@code End(O)} (dimension 64 over Q) with one-dimensional commutant,
+ * and the left nucleus is one-dimensional.  Therefore the real octonion
+ * left-regular spinor module is a single irreducible <em>chiral</em> half of
+ * {@code Cl(0,7)}, it carries no non-trivial chirality grading, and no real
+ * complex structure commutes with the octonion Clifford action.  An internal
+ * complex structure and a non-trivial chirality grading therefore cannot both
+ * be supplied by the real octonion Clifford sector; they require the central
+ * complexification and an additional parity or fold structure.
+ *
+ * <p>Nothing here is a physical chirality, Lorentzian spin structure or
+ * Standard Model derivation.
+ */
+public final class OctonionSpinorModule {
+
+    private OctonionSpinorModule() {}
+
+    private static final int DIMENSION = 8;
+
+    private static RationalOctonion basis(int n) {
+        Rational[] coordinates = new Rational[DIMENSION];
+        Arrays.fill(coordinates, Rational.ZERO);
+        coordinates[n] = Rational.ONE;
+        return new RationalOctonion(coordinates);
+    }
+
+    /** The seven imaginary left-multiplication operators {@code L_1..L_7}. */
+    public static List<RationalMatrix> cliffordGenerators() {
+        List<RationalMatrix> out = new ArrayList<RationalMatrix>();
+        for (int i = 1; i < DIMENSION; i++) out.add(basis(i).leftMultiplicationMatrix());
+        return Collections.unmodifiableList(out);
+    }
+
+    /** Rows {@code [i,j,rank({L_i,L_j}+2 delta_ij I)]}; rank zero certifies the
+     * exact {@code Cl(0,7)} anticommutation on every pair. */
+    public static RationalMatrix cliffordResiduals() {
+        List<RationalMatrix> generators = cliffordGenerators();
+        List<Rational[]> rows = new ArrayList<Rational[]>();
+        for (int i = 0; i < generators.size(); i++) {
+            for (int j = 0; j < generators.size(); j++) {
+                RationalMatrix residual = generators.get(i).multiply(generators.get(j))
+                        .add(generators.get(j).multiply(generators.get(i)));
+                if (i == j) {
+                    Rational[][] entries = new Rational[DIMENSION][DIMENSION];
+                    for (int r = 0; r < DIMENSION; r++) for (int c = 0; c < DIMENSION; c++)
+                        entries[r][c] = residual.get(r, c).add(r == c ? Rational.of(2) : Rational.ZERO);
+                    residual = new RationalMatrix(entries);
+                }
+                rows.add(new Rational[]{Rational.of(i + 1), Rational.of(j + 1), Rational.of(residual.rank())});
+            }
+        }
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+
+    /** The volume element {@code omega = L_1 L_2 ... L_7} of the octonion
+     * left-regular representation. */
+    public static RationalMatrix chiralityElement() {
+        List<RationalMatrix> generators = cliffordGenerators();
+        RationalMatrix omega = generators.get(0);
+        for (int i = 1; i < generators.size(); i++) omega = omega.multiply(generators.get(i));
+        return omega;
+    }
+
+    /** Row {@code [omegaIsMinusIdentity, omegaIsPlusIdentity, omegaSquaredIsIdentity,
+     * generatedAlgebraDimension, commutantDimension, commutantSquareIsNegativeIdentity,
+     * octonionLeftNucleusDimension]}.
+     *
+     * <p>The commutant entry is one exactly when the generated span is the full
+     * matrix algebra; then its commutant is the scalar line.  The
+     * {@code commutantSquareIsNegativeIdentity} entry tests whether the scalar
+     * commutant can contain a complex structure, and is zero here: no real
+     * complex structure commutes with {@code Cl(0,7)} on the octonion module.</p> */
+    public static RationalMatrix chiralityCertificate() {
+        List<RationalMatrix> generators = cliffordGenerators();
+        RationalMatrix omega = chiralityElement();
+        boolean minusIdentity = true, plusIdentity = true;
+        for (int r = 0; r < DIMENSION; r++) for (int c = 0; c < DIMENSION; c++) {
+            Rational expectedMinus = r == c ? Rational.of(-1) : Rational.ZERO;
+            Rational expectedPlus = r == c ? Rational.ONE : Rational.ZERO;
+            if (!omega.get(r, c).equals(expectedMinus)) minusIdentity = false;
+            if (!omega.get(r, c).equals(expectedPlus)) plusIdentity = false;
+        }
+        RationalMatrix omegaSquared = omega.multiply(omega);
+        boolean squaredIdentity = true;
+        for (int r = 0; r < DIMENSION; r++) for (int c = 0; c < DIMENSION; c++)
+            if (!omegaSquared.get(r, c).equals(r == c ? Rational.ONE : Rational.ZERO)) squaredIdentity = false;
+        int generated = generatedAlgebraDimension();
+        List<RationalVector> commutant = commutantBasis();
+        int commutantDimension = commutant.size();
+        int negativeSquare = 0;
+        if (commutantDimension == 1) {
+            RationalVector vector = commutant.get(0);
+            Rational[][] entries = new Rational[DIMENSION][DIMENSION];
+            for (int r = 0; r < DIMENSION; r++) for (int c = 0; c < DIMENSION; c++)
+                entries[r][c] = vector.get(r * DIMENSION + c);
+            RationalMatrix square = new RationalMatrix(entries).multiply(new RationalMatrix(entries));
+            boolean scalarNegative = true;
+            for (int r = 0; r < DIMENSION; r++) for (int c = 0; c < DIMENSION; c++) {
+                Rational value = square.get(r, c);
+                if (r == c) { if (value.signum() >= 0) scalarNegative = false; }
+                else if (value.signum() != 0) scalarNegative = false;
+            }
+            negativeSquare = scalarNegative ? 1 : 0;
+        }
+        return new RationalMatrix(new Rational[][]{{minusIdentity ? Rational.ONE : Rational.ZERO,
+                plusIdentity ? Rational.ONE : Rational.ZERO, squaredIdentity ? Rational.ONE : Rational.ZERO,
+                Rational.of(generated), Rational.of(commutantDimension), Rational.of(negativeSquare),
+                Rational.of(octonionLeftNucleusDimension())}});
+    }
+
+    /** Dimension of the associative algebra generated by {@code L_1..L_7},
+     * by exact span closure. */
+    public static int generatedAlgebraDimension() {
+        List<RationalMatrix> generators = cliffordGenerators();
+        RationalHomogeneousSystem span = new RationalHomogeneousSystem(DIMENSION * DIMENSION);
+        List<RationalMatrix> frontier = new ArrayList<RationalMatrix>();
+        for (RationalMatrix generator : generators) if (span.add(flatten(generator))) frontier.add(generator);
+        while (!frontier.isEmpty() && span.rank() < DIMENSION * DIMENSION) {
+            List<RationalMatrix> next = new ArrayList<RationalMatrix>();
+            for (RationalMatrix a : frontier) for (RationalMatrix generator : generators) {
+                for (RationalMatrix product : Arrays.asList(a.multiply(generator), generator.multiply(a))) {
+                    if (span.add(flatten(product))) next.add(product);
+                }
+            }
+            frontier = next;
+        }
+        return span.rank();
+    }
+
+    private static Rational[] flatten(RationalMatrix matrix) {
+        Rational[] out = new Rational[matrix.rows() * matrix.columns()];
+        for (int r = 0; r < matrix.rows(); r++) for (int c = 0; c < matrix.columns(); c++)
+            out[r * matrix.columns() + c] = matrix.get(r, c);
+        return out;
+    }
+
+    private static List<RationalVector> commutantBasis() {
+        List<RationalMatrix> generators = cliffordGenerators();
+        RationalHomogeneousSystem system = new RationalHomogeneousSystem(DIMENSION * DIMENSION);
+        for (RationalMatrix generator : generators) for (int r = 0; r < DIMENSION; r++) for (int c = 0; c < DIMENSION; c++) {
+            Rational[] row = new Rational[DIMENSION * DIMENSION];
+            Arrays.fill(row, Rational.ZERO);
+            for (int k = 0; k < DIMENSION; k++) {
+                row[r * DIMENSION + k] = row[r * DIMENSION + k].add(generator.get(k, c));
+                row[k * DIMENSION + c] = row[k * DIMENSION + c].subtract(generator.get(r, k));
+            }
+            system.add(row);
+        }
+        return system.nullspace();
+    }
+
+    /** Exact dimension of the commutant of the octonion Clifford action. */
+    public static int cliffordCommutantDimension() {
+        return commutantBasis().size();
+    }
+
+    /** Exact dimension of the octonion left nucleus {@code {a : a(xy)=(ax)y}}.
+     * For a division algebra the left nucleus is the scalar line. */
+    public static int octonionLeftNucleusDimension() {
+        int count = 0;
+        for (int m = 0; m < DIMENSION; m++) {
+            boolean ok = true;
+            for (int x = 0; x < DIMENSION && ok; x++) for (int y = 0; y < DIMENSION; y++)
+                if (!basis(m).multiply(basis(x)).multiply(basis(y)).equals(basis(m).multiply(basis(x).multiply(basis(y))))) {
+                    ok = false; break;
+                }
+            if (ok) count++;
+        }
+        return count;
+    }
+}

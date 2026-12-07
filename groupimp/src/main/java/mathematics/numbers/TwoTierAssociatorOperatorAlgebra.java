@@ -448,6 +448,359 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
         return new RationalMatrix(new Rational[][]{{Rational.of(q),Rational.ONE,Rational.of(derived),Rational.of(center),
                 Rational.of(in[0]),Rational.of(in[1]),Rational.of(in[2])}});
     }
+    /** Row [dim,closed,derivedDim,centerDim,killingPositive,killingNegative,killingZero]
+     * for a Lie algebra given by exact structure constants {@code structure[output][i][j]}. */
+    private static RationalMatrix structureCertificate(int q, Rational[][][] structure, boolean closed) {
+        if (!closed) return new RationalMatrix(new Rational[][]{{Rational.of(q), Rational.ZERO, Rational.ZERO, Rational.ZERO,
+                Rational.ZERO, Rational.ZERO, Rational.ZERO}});
+        List<Rational[]> brackets = new ArrayList<>();
+        for (int i = 0; i < q; i++) for (int j = 0; j < q; j++) {
+            Rational[] row = new Rational[q]; boolean nonzero = false;
+            for (int k = 0; k < q; k++) { row[k] = structure[k][i][j]; if (row[k].signum() != 0) nonzero = true; }
+            if (nonzero) brackets.add(row);
+        }
+        int derived = rankOfRows(brackets, q);
+        List<Rational[]> centerRows = new ArrayList<>();
+        for (int j = 0; j < q; j++) for (int k = 0; k < q; k++) {
+            Rational[] row = new Rational[q]; boolean nonzero = false;
+            for (int t = 0; t < q; t++) { row[t] = structure[k][t][j]; if (row[t].signum() != 0) nonzero = true; }
+            if (nonzero) centerRows.add(row);
+        }
+        int center = q - rankOfRows(centerRows, q);
+        Rational[][] killing = new Rational[q][q];
+        for (int a = 0; a < q; a++) for (int b = 0; b < q; b++) {
+            Rational sum = Rational.ZERO;
+            for (int p = 0; p < q; p++) for (int r = 0; r < q; r++) sum = sum.add(structure[p][a][r].multiply(structure[r][b][p]));
+            killing[a][b] = sum;
+        }
+        int[] in = inertia(killing);
+        return new RationalMatrix(new Rational[][]{{Rational.of(q), Rational.ONE, Rational.of(derived), Rational.of(center),
+                Rational.of(in[0]), Rational.of(in[1]), Rational.of(in[2])}});
+    }
+
+    // ------------------------------------------------------------------
+    // Task060: product-compatible module and bimodule endomorphisms
+    //
+    // For a unital algebra A, T(xy) = (Tx)y forces T = L_{T(1)} and T(1) to
+    // lie in the left nucleus.  The classes below are therefore derived from
+    // the native product, not supplied.  Because every basis product is a
+    // signed basis element, all three defining systems are diagonal in the
+    // acting coordinate, so their exact dimensions are counted, not guessed.
+    // ------------------------------------------------------------------
+
+    private static volatile int[] leftAxesCache, rightAxesCache, centralAxesCache, derivationCompatibleAxesCache;
+
+    private static int[] axes(boolean left, boolean right, boolean central) {
+        List<Integer> axes = new ArrayList<>();
+        for (int m = 0; m < TwoTierAlgebra.DIMENSION; m++) {
+            if (left && !TwoTierAlgebra.isLeftNuclearBasisElement(m)) continue;
+            if (right && !TwoTierAlgebra.isRightNuclearBasisElement(m)) continue;
+            if (central && !TwoTierAlgebra.isCentralBasisElement(m)) continue;
+            axes.add(m);
+        }
+        int[] out = new int[axes.size()];
+        for (int i = 0; i < out.length; i++) out[i] = axes.get(i);
+        return out;
+    }
+
+    private static int[] leftAxes() {
+        if (leftAxesCache == null) leftAxesCache = axes(true, false, false);
+        return leftAxesCache;
+    }
+
+    private static int[] rightAxes() {
+        if (rightAxesCache == null) rightAxesCache = axes(false, true, false);
+        return rightAxesCache;
+    }
+
+    private static int[] centralAxes() {
+        if (centralAxesCache == null) centralAxesCache = axes(false, false, true);
+        return centralAxesCache;
+    }
+
+    /** Coordinate axes on which {@code a(xy) = (ax)y + x(ay)} holds for all x,y.
+     * This system is diagonal in the acting coordinate for the same reason as the
+     * nucleus system; its dimension is exact.  Expected dimension is zero. */
+    private static int[] derivationCompatibleAxes() {
+        if (derivationCompatibleAxesCache == null) {
+            List<Integer> axes = new ArrayList<>();
+            for (int m = 0; m < TwoTierAlgebra.DIMENSION; m++) {
+                boolean ok = true;
+                for (int x = 0; x < TwoTierAlgebra.DIMENSION && ok; x++) {
+                    for (int y = 0; y < TwoTierAlgebra.DIMENSION; y++) {
+                        int t = TwoTierAlgebra.productBasisIndex(x, y);
+                        int lhsSign = TwoTierAlgebra.productBasisSign(m, t) * TwoTierAlgebra.productBasisSign(x, y);
+                        int mx = TwoTierAlgebra.productBasisIndex(m, x);
+                        int my = TwoTierAlgebra.productBasisIndex(m, y);
+                        int first = TwoTierAlgebra.productBasisSign(m, x) * TwoTierAlgebra.productBasisSign(mx, y);
+                        int second = TwoTierAlgebra.productBasisSign(m, y) * TwoTierAlgebra.productBasisSign(x, my);
+                        if (lhsSign != first + second) { ok = false; break; }
+                    }
+                }
+                if (ok) axes.add(m);
+            }
+            int[] out = new int[axes.size()];
+            for (int i = 0; i < out.length; i++) out[i] = axes.get(i);
+            derivationCompatibleAxesCache = out;
+        }
+        return derivationCompatibleAxesCache;
+    }
+
+    private static RationalMatrix leftMultiplication(int m) {
+        int n = TwoTierAlgebra.DIMENSION;
+        Rational[][] entries = new Rational[n][n];
+        for (Rational[] row : entries) Arrays.fill(row, Rational.ZERO);
+        for (int c = 0; c < n; c++)
+            entries[TwoTierAlgebra.productBasisIndex(m, c)][c] = Rational.of(TwoTierAlgebra.productBasisSign(m, c));
+        return new RationalMatrix(entries);
+    }
+
+    private static RationalMatrix rightMultiplication(int m) {
+        int n = TwoTierAlgebra.DIMENSION;
+        Rational[][] entries = new Rational[n][n];
+        for (Rational[] row : entries) Arrays.fill(row, Rational.ZERO);
+        for (int c = 0; c < n; c++)
+            entries[TwoTierAlgebra.productBasisIndex(c, m)][c] = Rational.of(TwoTierAlgebra.productBasisSign(c, m));
+        return new RationalMatrix(entries);
+    }
+
+    /** All operators T with T(xy) = (Tx)y.  These are exactly the left
+     * multiplications by left-nuclear coordinates, proved by the unit argument. */
+    public List<RationalMatrix> leftModuleEndomorphisms() {
+        List<RationalMatrix> out = new ArrayList<>();
+        for (int m : leftAxes()) out.add(leftMultiplication(m));
+        return Collections.unmodifiableList(out);
+    }
+
+    /** All operators T with T(xy) = x(Ty); exactly the right multiplications by
+     * right-nuclear coordinates. */
+    public List<RationalMatrix> rightModuleEndomorphisms() {
+        List<RationalMatrix> out = new ArrayList<>();
+        for (int m : rightAxes()) out.add(rightMultiplication(m));
+        return Collections.unmodifiableList(out);
+    }
+
+    /** Operators that are both left and right module endomorphisms.  They are
+     * exactly the multiplications by central elements, so their dimension equals
+     * the centre dimension. */
+    public List<RationalMatrix> bimoduleEndomorphisms() {
+        List<RationalMatrix> out = new ArrayList<>();
+        for (int m : centralAxes()) out.add(leftMultiplication(m));
+        return Collections.unmodifiableList(out);
+    }
+
+    /** Row [leftDim, rightDim, bimoduleDim, leftNucleusDim, rightNucleusDim,
+     * centreDim, derivationDim, leftModuleIntersectionDerivationDim].  Every entry
+     * is computed from the native product; the last entry solves the intersection
+     * of the two diagonal systems and is expected to be zero. */
+    public RationalMatrix moduleEndomorphismCertificate() {
+        int left = leftAxes().length, right = rightAxes().length, central = centralAxes().length;
+        int compatible = derivationCompatibleAxes().length;
+        int intersection = 0;
+        for (int m : leftAxes()) for (int c : derivationCompatibleAxes()) if (m == c) intersection++;
+        return new RationalMatrix(new Rational[][]{{Rational.of(left), Rational.of(right), Rational.of(central),
+                Rational.of(left), Rational.of(right), Rational.of(central), Rational.of(derivationModel().directions.size()),
+                Rational.of(intersection)}});
+    }
+
+    /** Row [dim,closed,derivedDim,centerDim,killingPositive,killingNegative,killingZero]
+     * for the Lie algebra of the left module endomorphisms, using
+     * [L_a,L_b] = L_{ab-ba} and the exact native product. */
+    public RationalMatrix leftModuleLieCertificate() {
+        int[] axes = leftAxes(); int q = axes.length;
+        int[] position = new int[TwoTierAlgebra.DIMENSION]; Arrays.fill(position, -1);
+        for (int k = 0; k < q; k++) position[axes[k]] = k;
+        Rational[][][] structure = new Rational[q][q][q];
+        for (int i = 0; i < q; i++) for (int j = 0; j < q; j++) for (int k = 0; k < q; k++) structure[k][i][j] = Rational.ZERO;
+        boolean closed = true;
+        for (int i = 0; i < q; i++) for (int j = 0; j < q; j++) {
+            int t = TwoTierAlgebra.productBasisIndex(axes[i], axes[j]);
+            int difference = TwoTierAlgebra.productBasisSign(axes[i], axes[j]) - TwoTierAlgebra.productBasisSign(axes[j], axes[i]);
+            int target = position[t];
+            if (target < 0) { if (difference != 0) closed = false; continue; }
+            structure[target][i][j] = structure[target][i][j].add(Rational.of(difference));
+        }
+        return structureCertificate(q, structure, closed);
+    }
+
+    /** Row [dim, compactDim, compactClosed] for the coordinate-skew (compact-type)
+     * part of the left module endomorphism algebra.  The condition
+     * L_a^T = -L_a is the exact sign identity sign(a,a^c) = -sign(a,c) for all c. */
+    public RationalMatrix leftModuleCompactCertificate() {
+        int[] compact = compactLeftAxes();
+        boolean closed = true;
+        for (int i : compact) for (int j : compact) {
+            int t = TwoTierAlgebra.productBasisIndex(i, j);
+            int difference = TwoTierAlgebra.productBasisSign(i, j) - TwoTierAlgebra.productBasisSign(j, i);
+            if (difference != 0 && !contains(compact, t)) closed = false;
+        }
+        return new RationalMatrix(new Rational[][]{{Rational.of(leftAxes().length), Rational.of(compact.length),
+                closed ? Rational.ONE : Rational.ZERO}});
+    }
+
+    private static boolean contains(int[] values, int target) {
+        for (int value : values) if (value == target) return true;
+        return false;
+    }
+
+    private static volatile int[] compactLeftAxesCache;
+
+    private static int[] compactLeftAxes() {
+        if (compactLeftAxesCache == null) {
+            List<Integer> compact = new ArrayList<>();
+            for (int a : leftAxes()) {
+                boolean ok = true;
+                for (int c = 0; c < TwoTierAlgebra.DIMENSION; c++) {
+                    int ac = TwoTierAlgebra.productBasisIndex(a, c);
+                    if (TwoTierAlgebra.productBasisSign(a, ac) != -TwoTierAlgebra.productBasisSign(a, c)) { ok = false; break; }
+                }
+                if (ok) compact.add(a);
+            }
+            int[] out = new int[compact.size()];
+            for (int i = 0; i < out.length; i++) out[i] = compact.get(i);
+            compactLeftAxesCache = out;
+        }
+        return compactLeftAxesCache;
+    }
+
+    /** Row [dim,closed,derivedDim,centerDim,killingPositive,killingNegative,killingZero]
+     * for the compact-type subalgebra of the left module endomorphism algebra. */
+    public RationalMatrix leftModuleCompactLieCertificate() {
+        int[] axes = compactLeftAxes(); int q = axes.length;
+        int[] position = new int[TwoTierAlgebra.DIMENSION]; Arrays.fill(position, -1);
+        for (int k = 0; k < q; k++) position[axes[k]] = k;
+        Rational[][][] structure = new Rational[q][q][q];
+        for (int i = 0; i < q; i++) for (int j = 0; j < q; j++) for (int k = 0; k < q; k++) structure[k][i][j] = Rational.ZERO;
+        boolean closed = true;
+        for (int i = 0; i < q; i++) for (int j = 0; j < q; j++) {
+            int t = TwoTierAlgebra.productBasisIndex(axes[i], axes[j]);
+            int difference = TwoTierAlgebra.productBasisSign(axes[i], axes[j]) - TwoTierAlgebra.productBasisSign(axes[j], axes[i]);
+            int target = position[t];
+            if (target < 0) { if (difference != 0) closed = false; continue; }
+            structure[target][i][j] = structure[target][i][j].add(Rational.of(difference));
+        }
+        return structureCertificate(q, structure, closed);
+    }
+
+    /** Exact membership test for the left module endomorphism class:
+     * {@code T(xy) = (Tx)y} is checked on every native basis pair. */
+    public boolean isLeftModuleElement(RationalMatrix x) {
+        if (x.rows() != TwoTierAlgebra.DIMENSION || x.columns() != TwoTierAlgebra.DIMENSION) return false;
+        for (int c = 0; c < TwoTierAlgebra.DIMENSION; c++) for (int d = 0; d < TwoTierAlgebra.DIMENSION; d++) {
+            int t = TwoTierAlgebra.productBasisIndex(c, d);
+            int s = TwoTierAlgebra.productBasisSign(c, d);
+            for (int r = 0; r < TwoTierAlgebra.DIMENSION; r++) {
+                int shifted = r ^ d;
+                Rational left = s == 1 ? x.get(r, t) : x.get(r, t).negate();
+                Rational right = TwoTierAlgebra.productBasisSign(shifted, d) == 1
+                        ? x.get(shifted, c) : x.get(shifted, c).negate();
+                if (!left.equals(right)) return false;
+            }
+        }
+        return true;
+    }
+
+    /** Exact membership test for the right module endomorphism class:
+     * {@code T(xy) = x(Ty)} is checked on every native basis pair. */
+    public boolean isRightModuleElement(RationalMatrix x) {
+        if (x.rows() != TwoTierAlgebra.DIMENSION || x.columns() != TwoTierAlgebra.DIMENSION) return false;
+        for (int c = 0; c < TwoTierAlgebra.DIMENSION; c++) for (int d = 0; d < TwoTierAlgebra.DIMENSION; d++) {
+            int t = TwoTierAlgebra.productBasisIndex(c, d);
+            int s = TwoTierAlgebra.productBasisSign(c, d);
+            for (int r = 0; r < TwoTierAlgebra.DIMENSION; r++) {
+                int shifted = r ^ c;
+                Rational left = s == 1 ? x.get(r, t) : x.get(r, t).negate();
+                Rational right = TwoTierAlgebra.productBasisSign(c, shifted) == 1
+                        ? x.get(shifted, d) : x.get(shifted, d).negate();
+                if (!left.equals(right)) return false;
+            }
+        }
+        return true;
+    }
+
+    /** The coordinate-skew (compact-type) product-compatible left actions. */
+    public List<RationalMatrix> leftModuleCompactEndomorphisms() {
+        List<RationalMatrix> out = new ArrayList<>();
+        for (int a : compactLeftAxes()) out.add(leftMultiplication(a));
+        return Collections.unmodifiableList(out);
+    }
+
+    private List<RationalMatrix> compactDerivationMatrices() {
+        Model model = derivationModel();
+        Map<Integer, List<Direction>> byShift = new TreeMap<>();
+        for (Direction d : model.directions) byShift.computeIfAbsent(d.shift, k -> new ArrayList<>()).add(d);
+        List<RationalMatrix> out = new ArrayList<>();
+        for (Map.Entry<Integer, List<Direction>> e : byShift.entrySet())
+            for (Rational[] x : skewVectors(e.getKey(), e.getValue())) {
+                Rational[][] entries = new Rational[n][n];
+                for (Rational[] row : entries) Arrays.fill(row, Rational.ZERO);
+                for (int c = 0; c < n; c++) entries[c ^ e.getKey()][c] = x[c];
+                out.add(new RationalMatrix(entries));
+            }
+        return Collections.unmodifiableList(out);
+    }
+
+    private static RationalMatrix columnsOf(List<RationalMatrix> matrices) {
+        if (matrices.isEmpty()) throw mathematics.core.MathFailure.undefined("Empty generator list requires a separate certificate");
+        int rows = matrices.get(0).rows() * matrices.get(0).columns();
+        Rational[][] entries = new Rational[rows][matrices.size()];
+        for (int k = 0; k < matrices.size(); k++) {
+            RationalMatrix m = matrices.get(k);
+            for (int r = 0; r < m.rows(); r++) for (int c = 0; c < m.columns(); c++) entries[r * m.columns() + c][k] = m.get(r, c);
+        }
+        return new RationalMatrix(entries);
+    }
+
+    /** Row [derivationDim, compactDerivationDim, moduleDim, preservesModule,
+     * actionImageRank, fixedSubspaceDimension, generatedSpanRank, commutantDim]
+     * for the action L_a -> L_{Da} of the compact derivations on the left module
+     * endomorphism space.  The commutant entry is one exactly when the generated
+     * span is the full matrix algebra. */
+    public synchronized RationalMatrix derivationModuleActionCertificate() {
+        if (derivationActionCertificateCache != null) return derivationActionCertificateCache;
+        List<RationalMatrix> derivations = ordinaryDerivations();
+        int[] axes = leftAxes(); int q = axes.length;
+        boolean[] inAxes = new boolean[TwoTierAlgebra.DIMENSION];
+        for (int a : axes) inAxes[a] = true;
+        int preserves = 1;
+        for (RationalMatrix d : derivations) for (int a : axes)
+            for (int r = 0; r < TwoTierAlgebra.DIMENSION; r++)
+                if (!inAxes[r] && d.get(r, a).signum() != 0) { preserves = 0; break; }
+        List<RationalMatrix> compact = compactDerivationMatrices();
+        List<RationalMatrix> actions = new ArrayList<>();
+        for (RationalMatrix d : compact) {
+            Rational[][] action = new Rational[q][q];
+            for (int k = 0; k < q; k++) for (int m = 0; m < q; m++) action[m][k] = d.get(axes[m], axes[k]);
+            actions.add(new RationalMatrix(action));
+        }
+        int imageRank = columnsOf(actions).rank();
+        List<RationalMatrix> words = new ArrayList<>(actions);
+        for (RationalMatrix a : actions) for (RationalMatrix b : actions) words.add(a.multiply(b));
+        int spanRank = columnsOf(words).rank();
+        int commutant = spanRank == q * q ? 1 : q * q - commutantRank(actions);
+        derivationActionCertificateCache = new RationalMatrix(new Rational[][]{{Rational.of(derivations.size()),
+                Rational.of(compact.size()), Rational.of(q), Rational.of(preserves), Rational.of(imageRank),
+                Rational.of(q - imageRank), Rational.of(spanRank), Rational.of(commutant)}});
+        return derivationActionCertificateCache;
+    }
+
+    private transient RationalMatrix derivationActionCertificateCache;
+
+    private static int commutantRank(List<RationalMatrix> generators) {
+        int size = generators.get(0).rows();
+        List<Rational[]> rows = new ArrayList<>();
+        for (RationalMatrix g : generators) for (int r = 0; r < size; r++) for (int c = 0; c < size; c++) {
+            Rational[] row = new Rational[size * size];
+            Arrays.fill(row, Rational.ZERO);
+            for (int k = 0; k < size; k++) {
+                row[r * size + k] = row[r * size + k].add(g.get(k, c));
+                row[k * size + c] = row[k * size + c].subtract(g.get(r, k));
+            }
+            rows.add(row);
+        }
+        return rankOfRows(rows, size * size);
+    }
+
     public int getDimension() { return solve().size(); }
     public boolean preservesAssociator(RationalMatrix x) { return contains(associatorModel(),x); }
     public boolean isOrdinaryDerivation(RationalMatrix x) { return contains(derivationModel(),x); }

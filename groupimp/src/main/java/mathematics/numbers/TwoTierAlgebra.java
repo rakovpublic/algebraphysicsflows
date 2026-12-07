@@ -346,6 +346,70 @@ public final class TwoTierAlgebra {
         return count;
     }
 
+    /**
+     * True when the basis element {@code e_m} is <em>left nuclear</em>, i.e.
+     * {@code e_m (x y) = (e_m x) y} for every pair of basis elements.
+     *
+     * <p>Because every basis product is a signed basis element, the linear
+     * system defining the left nucleus is diagonal in the coordinate basis of
+     * the acting element: for a general {@code a = sum a_k e_k} the residual in
+     * coordinate {@code r} involves only {@code a_{r xor (x xor y)}}. Hence the
+     * left nucleus is a coordinate subspace and this elementwise test computes
+     * its exact dimension.</p>
+     */
+    public static boolean isLeftNuclearBasisElement(int m) {
+        for (int x = 0; x < DIMENSION; x++) {
+            for (int y = 0; y < DIMENSION; y++) {
+                int t = PRODUCT_INDEX[x][y];
+                int leftIndex = PRODUCT_INDEX[m][t];
+                int leftSign = PRODUCT_SIGN[m][t] * PRODUCT_SIGN[x][y];
+                int mx = PRODUCT_INDEX[m][x];
+                int rightIndex = PRODUCT_INDEX[mx][y];
+                int rightSign = PRODUCT_SIGN[m][x] * PRODUCT_SIGN[mx][y];
+                if (leftIndex != rightIndex || leftSign != rightSign) return false;
+            }
+        }
+        return true;
+    }
+
+    /** True when {@code (x y) e_m = x (y e_m)} for every pair of basis elements. */
+    public static boolean isRightNuclearBasisElement(int m) {
+        for (int x = 0; x < DIMENSION; x++) {
+            for (int y = 0; y < DIMENSION; y++) {
+                int p = PRODUCT_INDEX[x][y];
+                int leftIndex = PRODUCT_INDEX[p][m];
+                int leftSign = PRODUCT_SIGN[x][y] * PRODUCT_SIGN[p][m];
+                int ym = PRODUCT_INDEX[y][m];
+                int rightIndex = PRODUCT_INDEX[x][ym];
+                int rightSign = PRODUCT_SIGN[y][m] * PRODUCT_SIGN[x][ym];
+                if (leftIndex != rightIndex || leftSign != rightSign) return false;
+            }
+        }
+        return true;
+    }
+
+    /** Exact left-nucleus dimension, counted on the coordinate certificate. */
+    public static int leftNucleusDimension() {
+        int count = 0;
+        for (int m = 0; m < DIMENSION; m++) if (isLeftNuclearBasisElement(m)) count++;
+        return count;
+    }
+
+    /** Exact right-nucleus dimension, counted on the coordinate certificate. */
+    public static int rightNucleusDimension() {
+        int count = 0;
+        for (int m = 0; m < DIMENSION; m++) if (isRightNuclearBasisElement(m)) count++;
+        return count;
+    }
+
+    /** Combined left and right nucleus (the two-sided nucleus) dimension. */
+    public static int twoSidedNucleusDimension() {
+        int count = 0;
+        for (int m = 0; m < DIMENSION; m++)
+            if (isLeftNuclearBasisElement(m) && isRightNuclearBasisElement(m)) count++;
+        return count;
+    }
+
     /** Checks the three nucleus identities for the basis element {@code e_m}. */
     public static boolean isNucleusBasisElement(int m) {
         for (int x = 0; x < DIMENSION; x++) {

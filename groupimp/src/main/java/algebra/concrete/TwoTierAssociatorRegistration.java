@@ -23,5 +23,13 @@ public final class TwoTierAssociatorRegistration extends ConcreteAlgebra<TwoTier
         unary("binary-structure-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::binaryStructureCertificate);
         unary("ternary-structure-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::ternaryStructureCertificate);
         unary("compact-derivation-structure-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactDerivationStructureCertificate);
+        unaryFlat("left-module-endomorphisms",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::leftModuleEndomorphisms);
+        unaryFlat("right-module-endomorphisms",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::rightModuleEndomorphisms);
+        unaryFlat("bimodule-endomorphisms",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::bimoduleEndomorphisms);
+        unary("module-endomorphism-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::moduleEndomorphismCertificate);
+        unary("left-module-lie-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::leftModuleLieCertificate);
+        unary("left-module-compact-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::leftModuleCompactCertificate);
+        unary("left-module-compact-lie-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::leftModuleCompactLieCertificate);
+        unary("derivation-module-action-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::derivationModuleActionCertificate);
     }
 }

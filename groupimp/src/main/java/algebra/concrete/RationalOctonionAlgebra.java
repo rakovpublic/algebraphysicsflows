@@ -36,6 +36,20 @@ public final class RationalOctonionAlgebra extends ConcreteAlgebra<RationalOcton
         unary("left-multiplication-matrix",algebra(),matrices.algebra(),false,RationalOctonion::leftMultiplicationMatrix);
         unaryFlat("su3-stabilizer-derivations",algebra(),matrices.algebra(),false,
                 ignored -> mathematics.numbers.RationalOctonionDerivations.su3StabilizerCandidates());
+        unaryFlat("octonion-clifford-generators",rationals.unit(),matrices.algebra(),false,
+                ignored -> mathematics.numbers.OctonionSpinorModule.cliffordGenerators());
+        unary("octonion-clifford-residuals",rationals.unit(),matrices.algebra(),true,
+                ignored -> mathematics.numbers.OctonionSpinorModule.cliffordResiduals());
+        unary("octonion-chirality-element",rationals.unit(),matrices.algebra(),false,
+                ignored -> mathematics.numbers.OctonionSpinorModule.chiralityElement());
+        unary("octonion-chirality-certificate",rationals.unit(),matrices.algebra(),true,
+                ignored -> mathematics.numbers.OctonionSpinorModule.chiralityCertificate());
+        unary("octonion-clifford-generated-dimension",rationals.unit(),rationals.algebra(),false,
+                ignored -> Rational.of(mathematics.numbers.OctonionSpinorModule.generatedAlgebraDimension()));
+        unary("octonion-clifford-commutant-dimension",rationals.unit(),rationals.algebra(),false,
+                ignored -> Rational.of(mathematics.numbers.OctonionSpinorModule.cliffordCommutantDimension()));
+        unary("octonion-left-nucleus-dimension",rationals.unit(),rationals.algebra(),false,
+                ignored -> Rational.of(mathematics.numbers.OctonionSpinorModule.octonionLeftNucleusDimension()));
         unary("from-left-multiplication-matrix",matrices.algebra(),algebra(),true,RationalOctonion::fromLeftMultiplicationMatrix);
         constant("zero",RationalOctonion.ZERO); constant("one",RationalOctonion.ONE);
         constant("i",RationalOctonion.I); constant("j",RationalOctonion.J); constant("k",RationalOctonion.K);
