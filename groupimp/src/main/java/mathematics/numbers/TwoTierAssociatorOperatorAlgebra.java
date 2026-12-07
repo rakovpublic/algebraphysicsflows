@@ -1,5 +1,6 @@
 package mathematics.numbers;
 
+import mathematics.linear.RationalAffineSpace;
 import mathematics.linear.RationalHomogeneousSystem;
 import mathematics.linear.RationalMatrix;
 import mathematics.linear.RationalVector;
@@ -277,6 +278,175 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
             }
         }
         return new RationalMatrix(out);
+    }
+    /** Rank of the projection of a model onto the mixed N<->W coordinate blocks.
+     * Zero exactly when every operator in the model is block-diagonal for N/W. */
+    private int mixedProjectionRank(Model model) {
+        boolean[] rad=associatorRadicalCoordinates();
+        List<int[]> mixed=new ArrayList<>();
+        for(int s=0;s<n;s++) for(int c=0;c<n;c++) if(rad[c]!=rad[c^s]) mixed.add(new int[]{s,c});
+        if(mixed.isEmpty()) return 0;
+        Rational[][] m=new Rational[mixed.size()][model.directions.size()];
+        for(int r=0;r<mixed.size();r++) for(int k=0;k<model.directions.size();k++) {
+            Direction d=model.directions.get(k);
+            m[r][k]=d.shift==mixed.get(r)[0]?d.values[mixed.get(r)[1]]:Rational.ZERO;
+        }
+        return new RationalMatrix(m).rank();
+    }
+    /** The coordinate-skew subspace of one shift, written as full 128-coordinate
+     * shift vectors x with X[r,c]=x[c] at r=c^shift. The condition is
+     * x[r]+x[r^shift]=0 for every column r. */
+    private List<Rational[]> skewVectors(int shift,List<Direction> dirs) {
+        int d=dirs.size();
+        Rational[][] rows=new Rational[n][d];int rr=0;
+        for(int r=0;r<n;r++) {
+            boolean nz=false;
+            for(int k=0;k<d;k++){rows[rr][k]=dirs.get(k).values[r].add(dirs.get(k).values[r^shift]);if(rows[rr][k].signum()!=0)nz=true;}
+            if(nz)rr++;
+        }
+        List<Rational[]> out=new ArrayList<>();
+        if(rr==0) {
+            for(Direction direction:dirs) out.add(direction.values);
+            return out;
+        }
+        for(RationalVector coefficient:new RationalMatrix(Arrays.copyOf(rows,rr)).nullspace()) {
+            Rational[] x=new Rational[n];Arrays.fill(x,Rational.ZERO);
+            for(int k=0;k<d;k++){Rational t=coefficient.get(k);if(t.signum()!=0)for(int i=0;i<n;i++)x[i]=x[i].add(t.multiply(dirs.get(k).values[i]));}
+            out.add(x);
+        }
+        return out;
+    }
+    /** Dimension of the coordinate-metric skew-adjoint (compact) subspace of a model.
+     * For each shift the condition is x_s[r]+x_s[r^s]=0 on the solution space. */
+    private int skewDimension(Model model) {
+        Map<Integer,List<Direction>> byShift=new TreeMap<>();
+        for(Direction d:model.directions) byShift.computeIfAbsent(d.shift,k->new ArrayList<>()).add(d);
+        int total=0;
+        for(Map.Entry<Integer,List<Direction>> e:byShift.entrySet()) total+=skewVectors(e.getKey(),e.getValue()).size();
+        return total;
+    }
+    /** Row [dim, mixedProjectionRank, coordinateSkewDim] for the binary derivations.
+     * mixedProjectionRank=0 means NO derivation has an N->W or W->N component. */
+    public RationalMatrix binaryStructureCertificate() {
+        Model model=derivationModel();
+        return new RationalMatrix(new Rational[][]{{Rational.of(model.directions.size()),
+                Rational.of(mixedProjectionRank(model)),Rational.of(skewDimension(model))}});
+    }
+    /** Row [dim, mixedProjectionRank, coordinateSkewDim] for the ternary
+     * associator stabilizer. Zero mixed rank means no ternary stabilizer mixes N and W. */
+    public RationalMatrix ternaryStructureCertificate() {
+        Model model=associatorModel();
+        return new RationalMatrix(new Rational[][]{{Rational.of(model.directions.size()),
+                Rational.of(mixedProjectionRank(model)),Rational.of(skewDimension(model))}});
+    }
+    private static int rankOfRows(List<Rational[]> rows,int width) {
+        return rows.isEmpty()?0:new RationalMatrix(rows.toArray(new Rational[0][])).rank();
+    }
+    /** Exact rational congruence inertia (positive,negative,zero) of a symmetric matrix. */
+    private static int[] inertia(Rational[][] source) {
+        int size=source.length;Rational[][] a=new Rational[size][];
+        for(int i=0;i<size;i++) a[i]=source[i].clone();
+        int positive=0,negative=0,zero=0,i=0;
+        while(i<size) {
+            int pivot=-1;
+            for(int r=i;r<size;r++) if(a[r][r].signum()!=0){pivot=r;break;}
+            if(pivot<0) {
+                boolean found=false;
+                for(int r=i;r<size&&!found;r++) for(int c=i;c<size;c++) if(a[r][c].signum()!=0) {
+                    if(r!=i){Rational[] tmp=a[i];a[i]=a[r];a[r]=tmp;for(Rational[] row:a){Rational x=row[i];row[i]=row[r];row[r]=x;}}
+                    if(c!=i){Rational[] tmp=a[i];a[i]=a[c];a[c]=tmp;for(Rational[] row:a){Rational x=row[i];row[i]=row[c];row[c]=x;}}
+                    pivot=i;found=true;break;
+                }
+                if(!found){zero+=size-i;break;}
+            }
+            Rational d=a[i][i];
+            if(d.signum()>0) positive++; else if(d.signum()<0) negative++; else zero++;
+            for(int r=i+1;r<size;r++) if(a[r][i].signum()!=0) {
+                Rational f=a[r][i].divide(d);
+                for(int c=i;c<size;c++) a[r][c]=a[r][c].subtract(f.multiply(a[i][c]));
+            }
+            for(int r=i+1;r<size;r++) for(int c=i+1;c<size;c++) a[c][r]=a[r][c];
+            i++;
+        }
+        return new int[]{positive,negative,zero};
+    }
+    /** Row [dim,closed,derivedDim,centerDim,killingPositive,killingNegative,killingZero]
+     * for the coordinate-skew (compact-type) binary derivation subspace. The structure
+     * constants are recomputed from the native shift formula. For the 128-dimensional
+     * Two-Tier boundary the result is [13,1,12,1,0,12,1]: a closed compact-type Lie
+     * subalgebra of dimension 13 with 12-dimensional negative-definite derived algebra.
+     * Dimension alone then forces the abstract semisimple type su(2)^4, so the result is
+     * u(1)+su(2)^4 abstractly; this is not a physical gauge-group identification. */
+    public RationalMatrix compactDerivationStructureCertificate() {
+        Model model=derivationModel();
+        Map<Integer,List<Direction>> byShift=new TreeMap<>();
+        for(Direction d:model.directions) byShift.computeIfAbsent(d.shift,k->new ArrayList<>()).add(d);
+        Map<Integer,List<Rational[]>> skew=new TreeMap<>();
+        for(Map.Entry<Integer,List<Direction>> e:byShift.entrySet()) {
+            List<Rational[]> value=skewVectors(e.getKey(),e.getValue());
+            if(!value.isEmpty()) skew.put(e.getKey(),value);
+        }
+        List<int[]> index=new ArrayList<>();int[][] position=new int[n][];
+        for(Map.Entry<Integer,List<Rational[]>> e:skew.entrySet()) {
+            position[e.getKey()]=new int[e.getValue().size()];
+            for(int k=0;k<e.getValue().size();k++){position[e.getKey()][k]=index.size();index.add(new int[]{e.getKey(),k});}
+        }
+        int q=index.size();
+        if(q==0) return new RationalMatrix(new Rational[][]{{Rational.ZERO,Rational.ONE,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+        Map<Integer,RationalMatrix> gram=new HashMap<>();
+        for(Map.Entry<Integer,List<Rational[]>> e:skew.entrySet()) {
+            List<Rational[]> basis=e.getValue();int d=basis.size();Rational[][] g=new Rational[d][d];
+            for(int i=0;i<d;i++) for(int j=0;j<d;j++) {
+                Rational sum=Rational.ZERO;
+                for(int c=0;c<n;c++) sum=sum.add(basis.get(i)[c].multiply(basis.get(j)[c]));
+                g[i][j]=sum;
+            }
+            gram.put(e.getKey(),new RationalMatrix(g));
+        }
+        Rational[][][] structure=new Rational[q][q][q];
+        for(int k=0;k<q;k++) for(int i=0;i<q;i++) for(int j=0;j<q;j++) structure[k][i][j]=Rational.ZERO;
+        boolean closed=true;
+        for(int i=0;i<q;i++) for(int j=0;j<q;j++) {
+            int t=index.get(i)[0],ki=index.get(i)[1],u=index.get(j)[0],kj=index.get(j)[1];
+            Rational[] x=skew.get(t).get(ki),y=skew.get(u).get(kj);int w=t^u;
+            Rational[] bracket=new Rational[n];
+            for(int c=0;c<n;c++) bracket[c]=y[c].multiply(x[c^u]).subtract(x[c].multiply(y[c^t]));
+            List<Rational[]> basis=skew.get(w);
+            if(basis==null) {
+                for(int c=0;c<n;c++) if(bracket[c].signum()!=0){closed=false;break;}
+                continue;
+            }
+            int d=basis.size();Rational[] rhs=new Rational[d];
+            for(int k=0;k<d;k++){Rational sum=Rational.ZERO;for(int c=0;c<n;c++)sum=sum.add(basis.get(k)[c].multiply(bracket[c]));rhs[k]=sum;}
+            RationalAffineSpace solution=gram.get(w).solve(new RationalVector(rhs));
+            if(solution.isEmpty()){closed=false;continue;}
+            RationalVector value=solution.particular();
+            for(int k=0;k<d;k++) structure[position[w][k]][i][j]=value.get(k);
+        }
+        if(!closed) return new RationalMatrix(new Rational[][]{{Rational.of(q),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+        List<Rational[]> brackets=new ArrayList<>();
+        for(int i=0;i<q;i++) for(int j=0;j<q;j++) {
+            Rational[] row=new Rational[q];boolean nonzero=false;
+            for(int k=0;k<q;k++){row[k]=structure[k][i][j];if(row[k].signum()!=0)nonzero=true;}
+            if(nonzero) brackets.add(row);
+        }
+        int derived=rankOfRows(brackets,q);
+        List<Rational[]> centerRows=new ArrayList<>();
+        for(int j=0;j<q;j++) for(int k=0;k<q;k++) {
+            Rational[] row=new Rational[q];boolean nonzero=false;
+            for(int t=0;t<q;t++){row[t]=structure[k][t][j];if(row[t].signum()!=0)nonzero=true;}
+            if(nonzero) centerRows.add(row);
+        }
+        int center=q-rankOfRows(centerRows,q);
+        Rational[][] killing=new Rational[q][q];
+        for(int a=0;a<q;a++) for(int b=0;b<q;b++) {
+            Rational sum=Rational.ZERO;
+            for(int p=0;p<q;p++) for(int r=0;r<q;r++) sum=sum.add(structure[p][a][r].multiply(structure[r][b][p]));
+            killing[a][b]=sum;
+        }
+        int[] in=inertia(killing);
+        return new RationalMatrix(new Rational[][]{{Rational.of(q),Rational.ONE,Rational.of(derived),Rational.of(center),
+                Rational.of(in[0]),Rational.of(in[1]),Rational.of(in[2])}});
     }
     public int getDimension() { return solve().size(); }
     public boolean preservesAssociator(RationalMatrix x) { return contains(associatorModel(),x); }

@@ -728,6 +728,9 @@ TwoTierTensorOperators.radical-binary-defect-recovery	TwoTierAssociatorRegistrat
 TwoTierTensorOperators.lie-closed	TwoTierAssociatorRegistration	lie-closed	TwoTierTensorOperators	-	Boolean	SCALAR	TOTAL	ITransferOperation
 TwoTierTensorOperators.associator-radical-projector	TwoTierAssociatorRegistration	associator-radical-projector	TwoTierTensorOperators	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 TwoTierTensorOperators.associator-splitting-certificate	TwoTierAssociatorRegistration	associator-splitting-certificate	TwoTierTensorOperators	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+TwoTierTensorOperators.binary-structure-certificate	TwoTierAssociatorRegistration	binary-structure-certificate	TwoTierTensorOperators	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+TwoTierTensorOperators.ternary-structure-certificate	TwoTierAssociatorRegistration	ternary-structure-certificate	TwoTierTensorOperators	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+TwoTierTensorOperators.compact-derivation-structure-certificate	TwoTierAssociatorRegistration	compact-derivation-structure-certificate	TwoTierTensorOperators	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.analyze	CCDRFinitePathAlgebra	analyze	CCDRFinitePath	-	CCDRFinitePathResult	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.finite-operator	CCDRFinitePathAlgebra	finite-operator	CCDRFinitePath	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.rg-fixed-points	CCDRFinitePathAlgebra	CCDRFinitePath.rg-fixed-points	SuppliedAffineRGMap	-	Affine(Q)	SCALAR	PARTIAL	ITransferOperation
@@ -791,6 +794,7 @@ CCDRFinitePath.cfs-hermitian-boundedness	CCDRFinitePathAlgebra	CCDRFinitePath.cf
 CCDRFinitePath.cfs-hermitian-rank-one-minimum	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-rank-one-minimum	Vec(Q)	-	FiniteCFSMeasure	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.cfs-cyclic-shell	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-cyclic-shell	Vec(Q)	-	FiniteCFSMeasure	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.cfs-cyclic-shell-curve	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-cyclic-shell-curve	Q	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cfs-mixed-rank-one-shell	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-mixed-rank-one-shell	Vec(Q)	-	FiniteCFSMeasure	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect	CCDRFinitePathAlgebra	CCDRFinitePath.finite-dirac-fluctuation-adjoint-defect	Q	-	Q	SCALAR	TOTAL	IOneOperandOperation
 CCDRFinitePath.box-fold-geometry	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-geometry	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-from-self-extent	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-from-self-extent	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation

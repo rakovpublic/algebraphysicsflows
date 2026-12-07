@@ -20,5 +20,8 @@ public final class TwoTierAssociatorRegistration extends ConcreteAlgebra<TwoTier
         unary("lie-closed",algebra(),math.booleans.algebra(),false,TwoTierAssociatorOperatorAlgebra::isLieClosed);
         unary("associator-radical-projector",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::associatorRadicalProjector);
         unary("associator-splitting-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::associatorSplittingCertificate);
+        unary("binary-structure-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::binaryStructureCertificate);
+        unary("ternary-structure-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::ternaryStructureCertificate);
+        unary("compact-derivation-structure-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactDerivationStructureCertificate);
     }
 }

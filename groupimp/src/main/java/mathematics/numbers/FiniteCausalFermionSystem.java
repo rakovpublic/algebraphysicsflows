@@ -192,6 +192,36 @@ public final class FiniteCausalFermionSystem implements Serializable {
         }
         return fromPauliTable(new RationalMatrix(rows));
     }
+    /** Eighteen-point convex mixture of the six Pauli-axis rank-one core and the
+     * twelve-point cyclic shell: six core atoms of weight (1-epsilon)V/6 and twelve
+     * shell atoms of weight epsilon V/12, all with a=(T/V)/2. Requires V>0,
+     * q>=1/2 and 0<=epsilon<=1. This is a variational competitor family, not a
+     * selected CFS vacuum; epsilon=1 recovers {@link #cyclicShellMeasure} and
+     * epsilon=0 the six-point rank-one core. The rational witness
+     * (q,epsilon)=(17/21,14/15) has S=7081/42525 and B=1633738/893025.
+     */
+    public static FiniteCausalFermionSystem mixedRankOneShellMeasure(Rational volume,Rational trace,Rational q,Rational epsilon) {
+        if(volume.signum()<=0 || q.compareTo(Rational.of(1,2))<0
+                || epsilon.signum()<0 || epsilon.compareTo(Rational.ONE)>0)
+            throw mathematics.core.MathFailure.invalid("Require V>0, q>=1/2 and 0<=epsilon<=1");
+        Rational scale=trace.divide(volume);
+        Rational[][] rows=new Rational[18][5];
+        int k=0;
+        Rational coreWeight=volume.multiply(Rational.ONE.subtract(epsilon)).divide(Rational.of(6));
+        for(int axis=0;axis<3;axis++) for(int s:new int[]{-1,1}) {
+            Arrays.fill(rows[k],Rational.ZERO);
+            rows[k][0]=coreWeight; rows[k][1]=scale.divide(Rational.of(2));
+            rows[k][2+axis]=scale.multiply(Rational.of(s,2)); k++;
+        }
+        Rational shellWeight=volume.multiply(epsilon).divide(Rational.of(12));
+        for(int zero=0;zero<3;zero++) for(int s:new int[]{-1,1}) for(int t:new int[]{-1,1}) {
+            Arrays.fill(rows[k],Rational.ZERO);
+            rows[k][0]=shellWeight; rows[k][1]=scale.divide(Rational.of(2));
+            rows[k][2+(zero+1)%3]=scale.multiply(Rational.of(s,2));
+            rows[k][2+(zero+2)%3]=scale.multiply(q).multiply(Rational.of(t)); k++;
+        }
+        return fromPauliTable(new RationalMatrix(rows));
+    }
     /** Exact normalized piecewise shell energy and derivatives; columns
      * [q,S,B,dS/dq,dB/dq,clipped-branch].
      * S=(1/4+q^2)/6+(2/3)max((1/4+q/2)^2-q^4,0), B=2S+4q^4.

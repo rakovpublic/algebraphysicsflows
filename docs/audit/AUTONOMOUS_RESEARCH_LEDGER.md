@@ -1,66 +1,177 @@
-# Autonomous CCDR research ledger — Task058
+# Autonomous CCDR research ledger — Task059
 
 ## Immutable input and rules
 
 - Repository https://github.com/rakovpublic/algebraphysicsflows; branch `ccdr-derivation-audit`.
-- Input/current committed HEAD `49d4fd89723af8c97e63787950e1c48c049aa73b`; parent `714c64dd3fdb2569f063709ce143c49e80a5a93a`.
-- Initial isolated working tree clean. Task058 changes are deliberately uncommitted. No commit, merge, reset, push, remote write or deletion of user work.
-- Retain original χ→1 local asynchronous dimensional reduction as a physical hypothesis, not a code-proved theorem. No oscillating-crystallisation swap.
-- Reuse Algebra→ConcreteAlgebra/OperationRegistration→ConcreteMathematics/MathTool→typed AlgebraFlow. No new registry, carrier, rational/matrix library or parallel engine.
+- Input/current committed HEAD `2ad883f3270054163a491df40c99a50da8938145` (Task058 commit); parent `49d4fd89723af8c97e63787950e1c48c049aa73b`.
+- Task059 changes are deliberately **uncommitted**. No commit, merge, reset, push, remote write or deletion of user work.
+- Retain `chi -> 1` local asynchronous dimensional reduction as a physical hypothesis, not a code-proved theorem. No oscillating-crystallisation swap.
+- Reuse `Algebra -> ConcreteAlgebra/OperationRegistration -> ConcreteMathematics/MathTool -> typed AlgebraFlow`. No new registry, carrier, rational/matrix library or parallel engine.
 
 ## Reconciliation and toolchain
 
-All571 Task057 source-manifest files match committed input. Task057's2042-operation/83-owner runtime catalog was independently reproduced byte-for-byte. Implementation is present at HEAD, not merely documented; do not recover an older archive over it. Untouched Maven baseline completed before source editing:1299 tests, zero failures/errors/skips,157 suites, BUILD SUCCESS. Temurin17.0.21.1+2 and Maven3.9.11 were provisioned outside PATH: JAVA_HOME=/tmp/ccdr-java-toolchain/jdk; prepend its bin and /tmp/ccdr-java-toolchain/maven/bin. Compile target remains1.8; no JDK8 runtime test is claimed.
+- Untouched Maven baseline before editing: 1317 tests, 0 failures/errors/skips, 161 suites, BUILD SUCCESS
+  (log `C:\Users\dmytr\AppData\Local\Temp\opencode\task059-baseline.log`).
+- Java 17.0.4.1, Maven 3.9.11, Python 3.13.12 with numpy 2.4.3. Compile target remains 1.8.
+- Task058 results are committed at HEAD. Earlier ledger text claiming Task058 was uncommitted is stale; this
+  ledger supersedes it.
+- Pre-existing untracked `CCDR_v7_10_EN.docx` is user work and is left untouched.
 
-## Completed mathematical packages
+## Completed Task058 input (condensed; do not repeat)
 
-Read `TASK058_MATHEMATICAL_RESULTS.md` for domains, proofs, operation signatures, negative-result scope, degeneracies and test mapping.
+Read `TASK058_MATHEMATICAL_RESULTS.md` and `TASK058_RESEARCH_REPORT.md`. Committed results used as inputs:
 
-1. **DA/O ambient extension:** actual compact colour/J commutant dimension8. Native product-word ranks (28,6) then (32,8) force every compact restriction coefficient to zero. No nonzero such restriction extends as an ordinary ambient derivation, even with arbitrary complement action. Does not exclude other restrictions, products/modules or admissibility laws. P4 implication/P3 exact certificates.
-2. **Two-Tier radical:** every N-axis is a signed product of two W-axes. Selected-pair binary defect recovers all of End(N), dimension256; no cancellation of nonzero compact64/graded32 combinations. Binary automorphisms fixing W pointwise are identity, including disconnected cases. Mixed N/W actions remain unclassified. P4/P3.
-3. **CFS cyclic-shell family:** exact action/cap formula, real-family cusp minimum at (1+sqrt5)/4, rational witness q=157/200 with S=399406799/2400000000 and B=1111063201/600000000. Exact family crossing polynomial8q^4−4q²−2q+1. Full measure transition and optimal support remain open; global cap bracket[7/12,1111063201/600000000]. P4 restricted theorem/P3 exact evaluation.
-3a. **Continued CFS mixed family (analytical/independent Python, no new Java API/test):** eighteen rational atoms with q=17/21 and shell mass14/15 give S=7081/42525 and B=1633738/893025. Optimized equal-action threshold infimum gives stronger global upper bound(1168+360sqrt5)/1083≈1.8217769824, not a global transition equality. All324 pairs independently checked. Integrate a native regression using the existing general measure carrier next session.
-4. **Spectral-admissibility audit:** actual H=BD is skew-adjoint, H²=−I. Real D+phi H has squared adjoint defect512phi². Negative quadratic−256 is not a physical spectral-action tachyonic mass; matrices remain historical comparison data, misleading comments corrected. No derived Higgs sector. P4/P3.
+1. **DA/O ambient extension no-go:** actual compact colour/`J` commutant dimension 8; every compact
+   restriction coefficient is forced to zero as an ordinary ambient derivation. P4 scoped / P3 exact.
+2. **Two-Tier radical:** binary defects recover all of `End(N)` (dimension 256); binary automorphisms fixing
+   `W` pointwise are identity. `Der(A)` dimension 26, centre 2, four 6-dimensional ideals; ternary associator
+   stabilizer dimension 282 with `gl(16) + Der(A)` splitting. Mixed N/W actions were left open. P4/P3.
+3. **CFS cyclic shell:** exact action/cap formula, cusp at `(1+sqrt5)/4`, rational witness
+   `q = 157/200`, `S = 399406799/2400000000`, `B = 1111063201/600000000`; crossing polynomial
+   `8q^4 - 4q^3 - 2q + 1`. P4 restricted / P3 exact.
+4. **Spectral audit:** `H = BD` is skew-adjoint with `H^2 = -I`; real `D + phi H` has adjoint defect
+   `512 phi^2`; the negative quadratic is not a physical tachyonic Higgs mass. P4/P3.
+
+## Task059 packages
+
+Read `TASK059_MATHEMATICAL_RESULTS.md` for full proofs, scopes and test mapping.
+
+### 059-A. Native eighteen-point mixed CFS measure (priority A / ledger item 4a)
+
+`FiniteCausalFermionSystem.mixedRankOneShellMeasure(V,T,q,epsilon)` builds an 18-atom rational-Hermitian
+measure through the existing carrier: 6 core atoms (weight `(1-epsilon)V/6`) and 12 cyclic-shell atoms
+(weight `epsilon V/12`), all with `a = (T/V)/2`. Registered as
+`CCDRFinitePath.cfs-mixed-rank-one-shell` in the existing `CCDRFinitePathAlgebra`.
+
+Exact normalized action `S` and boundedness `B`:
+
+```
+S = (1-epsilon)^2/6 + 2 epsilon(1-epsilon)(1+q^2)/6 + epsilon^2 S12(q)
+B = 2S + 4 (epsilon q^2)^2
+```
+
+Certified rational witness `V = T = 1`, `q = 17/21`, `epsilon = 14/15`: core weight `1/90`, shell weight
+`7/90`, `S = 7081/42525`, `B = 1633738/893025`, depth `578/945`. Hence `S < 1/6` and
+`B < 1111063201/600000000`, strictly inside this restricted family. All 324 ordered pairs nonnegative;
+ordered cross term `(1-epsilon)epsilon(1+q^2)/6`; weights sum to one; `S -> (T^4/V^2)S`,
+`D -> (epsilon T^2/V)q^2`. Endpoints `epsilon = 0` recover the six-point core, `epsilon = 1` recovers the
+twelve-point cyclic shell.
+
+This is a **variational competitor family**, not a selected vacuum, global optimum or exact transition. The
+Task058 threshold-infimum bound `(1168+360 sqrt5)/1083` is unchanged and not re-derived.
+
+Grade: **P3** exact machine-checked finite evaluation; **P4** only the scoped cap statement.
+
+### 059-D. Compact structure of the Two-Tier operator classes
+
+Task058 left mixed and non-derivation actions open. Task059 classifies the **coordinate-skew
+(compact-type)** subspace `{X : X^T = -X}` of the solved binary derivation and ternary stabilizer spaces,
+and re-certifies the no-mixed property on the derivation subspace.
+
+| operator class | dim | closed | derived | centre | Killing inertia | abstract compact type |
+|---|---|---|---|---|---|---|
+| ordinary `Der(A)` | 26 (058) | yes (058) | not recomputed | 2 (058) | not recomputed | input only |
+| compact-type binary `k` | **13** | **yes** | **12** | **1** | `(0,12,1)` | **`u(1) + su(2)^4`** |
+| ternary stabilizer | 282 (058) | yes (058) | not recomputed | — | — | input only |
+| compact-type ternary | **133** | **yes** | — | — | — | **`so(16) + u(1) + su(2)^4`** |
+
+- The binary certificate row is exactly `[dim, closed, derived, centre, killing+, killing-, killing0] =
+  [13, 1, 12, 1, 0, 12, 1]`.
+- Compact binary derivations are block-diagonal for the associator radical `N` and image `W`
+  (`mixedProjectionRank = 0`); the 133-dimensional compact ternary space is `so(16)` (120) plus these 13.
+- The 12-dimensional derived algebra has negative-definite Killing form; the unique 1-dimensional Killing
+  radical is the centre, so `k = u(1) + [k,k]` with `[k,k]` compact semisimple. Every compact simple Lie
+  algebra of dimension <= 12 has dimension 3, 8 or 10; dimension 12 forces four `su(2)`. Hence the abstract
+  type `u(1) + su(2)^4`.
+- This is an **abstract Lie-algebra type**, not a physical gauge group, complex structure or admissible
+  module action.
+
+Independent cross-checks: structure constants in the engine's 26-dimensional derivation basis and directly
+in the 13-dimensional skew basis with global index mapping both give dim 13, closed, derived 12, centre 1,
+Killing `(0,12,1)`, and reconstruct every expanded bracket. Direct `X + X^T = 0` nullity over the full
+128x128 spaces gives 13 and 133. An earlier scratch modular routine that reported "no nonzero compact binary
+derivations" is superseded; it failed to back-eliminate new pivots, and contradicts no committed result.
+
+Scope: exactly classifies the compact-type part of the solved ordinary-derivation and ternary-stabilizer
+spaces. It does **not** exclude non-derivation module/bimodule actions, non-standard inner products,
+complex-linear/`J`-compatible refinements or larger admissibility laws. The compact derivations are distinct
+from Task058's 64 compact radical operators (32 graded), which are supported on `N` and are not derivations.
+
+Grade: **P3** exact native certificates; **P4** scoped classification and abstract-type deduction.
 
 ## Source and verification state
 
-Eight production Java files modified (including registrations/comments), four new Java test classes (18 methods), one new independent Python verifier, existing catalogue synchronizer extended. Seven new registered operations across existing owners; expected final catalogue2049/83. Existing APIs/products preserved.
+- Production: `FiniteCausalFermionSystem` (new factory), `TwoTierAssociatorOperatorAlgebra` (skew basis,
+  structure certificates, exact rational inertia), `CCDRFinitePathAlgebra` and
+  `TwoTierAssociatorRegistration` (four new registrations).
+- New tests: `CFSMixedMeasureExactTest` (7 methods) and `TwoTierMixedActionNoGoExactTest` (5 methods).
+- New independent oracle: `tools/test_task059_independent.py` (3 methods, exact `Fraction`).
+- `tools/sync_native_catalog.py` extended with the three new certificate/measure conditions; catalogue,
+  manifest and coverage regenerated.
+- Expected runtime catalogue: **2053 operations / 83 owners**; coverage **2543 concepts / 112 domains /
+  9 extensions**; reference fixtures 104; Python discovery 71 tests.
 
-Initial three-package focused run:14 tests passed. Initial auxiliary run:66 Python tests and catalog/coverage/reference checks passed. An initial focused process was interrupted by a240s tool timeout and is NOT claimed successful. The first three-package full clean verify is an intermediate run, not final-source evidence after package4. **FINAL:** focused18 passed; final frozen-source Maven clean verify1317 tests,0 failures/errors/skips,161 suites, BUILD SUCCESS in13:25, finished2026-12-07T13:11:39Z. Final Python68,104 fixtures,catalog2049/83,coverage2539 and all auxiliary/whitespace checks pass. All575 source/test/resource/POM/coverage manifest files and13 tool files match the verified source bytes; production bytecode major52. Exact evidence: `evidence/task058/verification-summary.json`. The continued analytical18-point CFS mixture is independently Fraction-checked but has no dedicated new Java constructor/regression; the Java source freeze was not altered for it.
+FINAL verification numbers, Python results and check exit codes are recorded in
+`AUTONOMOUS_RESEARCH_STATUS.json`. Do not claim the Standard Model is derived. No source file may be edited
+after the final `clean verify`; if any edit is needed, rerun the full sequence.
 
 ## Six independently incomplete paths
 
 | Path | New internal/foundation constraint | Independent physical completion |
 |---|---|---|
-| CDT–DA/O | DA/O compact-extension no-go | Missing CDT spinor/internal map, selected chiral gauge matter, dynamics/continuum |
-| CST–DA/O | Same specified internal no-go, not a CDT→CST transfer | Missing CST spinor/internal map and continuum/matter selection |
-| CFS–DA/O | CFS sharper cap competitor plus specified DA/O no-go | Missing CFS vacuum/continuum coupling and spinor/internal map |
-| CDT–Two-Tier | Radical-supported binary no-go | Missing CDT-to-Two-Tier module/spinor map and physical gauge dynamics |
-| CST–Two-Tier | Independent internal radical no-go | Missing CST-to-Two-Tier module/spinor map and continuum |
-| CFS–Two-Tier | CFS cap competitor plus independent radical no-go | Missing CFS-to-Two-Tier module/spinor map and continuum |
+| CDT -> DA/O | DA/O compact-extension no-go (058) | missing CDT spinor/internal map, chiral matter, dynamics/continuum |
+| CST -> DA/O | same specified internal no-go, not a CDT->CST transfer | missing CST spinor/internal map and continuum/matter selection |
+| CFS -> DA/O | sharper CFS cap competitor (059-A) plus specified DA/O no-go | missing CFS vacuum/continuum coupling and spinor/internal map |
+| CDT -> Two-Tier | radical-supported binary no-go (058) + compact structure (059-D) | missing CDT-to-Two-Tier module/spinor map and physical gauge dynamics |
+| CST -> Two-Tier | independent internal radical no-go + compact structure (059-D) | missing CST-to-Two-Tier module/spinor map and continuum |
+| CFS -> Two-Tier | CFS cap competitor + radical no-go + compact structure (059-D) | missing CFS-to-Two-Tier module/spinor map and continuum |
 
-A shared algebra theorem constrains a supplied internal object; it does not construct six physical couplings. All13 physical acceptance items remain incomplete in every route. J is not gamma5; no physical particle/generation labels or conventional charge tables are promoted.
+A shared algebra theorem constrains a supplied internal object; it does not construct six physical
+couplings. All 13 physical acceptance items remain incomplete on every route. `J` is not `gamma5`; no
+physical particle/generation labels or conventional charge tables are promoted.
 
 ## Layered framework audit
 
-All mandated directions remain in scope, but this session does not implement all their microscopic theories. See Task058 report matrix. GFT action/condensate, EPRL amplitudes, TGFT beta functions, TN state and HaPPY encoding, EG entropy/conservation bridge, AS fixed-point dynamics/scale matching, LGT chiral continuum simulation, RVM conserved pressure-inclusive exchange and nu selection, AQN/DCNk binding/formation, optional Dark-Cone metrics/couplings, evaporation versus attractor selector and all nine canonical resolution mechanisms retain explicit missing inputs. The spectral-action slot receives the new source-specific non-self-adjointness rejection. Foundation alternatives and cross-layer EG are not flattened into interchangeable branches.
+All mandated directions remain in scope but are not microscopically implemented here. See the Task058
+report matrix. GFT action/condensate, EPRL amplitudes, TGFT beta functions, TN state and HaPPy encoding,
+EG entropy/conservation bridge, AS fixed-point dynamics/scale matching, LGT chiral continuum simulation,
+RVM conserved pressure-inclusive exchange and `nu` selection, AQN/DCNk binding/formation, optional
+Dark-Cone metrics/couplings, evaporation versus attractor selector and all nine canonical resolution
+mechanisms retain explicit missing inputs. Foundation alternatives and cross-layer EG are not flattened
+into interchangeable branches.
 
 ## Prioritized continuation — do not repeat completed classifications
 
-1. Specify a **physical admissibility law** beyond ordinary ambient derivations for a module/bimodule action and prove its product/action covariance. Test weak doublet+singlet content, metric/vacuum/J, Lie closure and compact integration. Reject arbitrary GL gauging.
-2. Construct one foundation-specific Lorentzian spinor/Clifford bundle and derive its internal map plus both fold endpoint conditions; then repeat independently for other foundations/algebras. Internal J alone cannot supply chirality.
-3. CFS: solve the full cap-constrained moment/measure problem above7/12. Compare nonuniform weights, unequal traces/radii and supports beyond the cyclic12 family. Do not call its cusp globally optimal.
-4. Two-Tier: classify admissible mixed N/W actions or action-preserving non-derivations; the radical-only class is now excluded. Do not redo Der26, centre2, four6D ideals, ternary282 or gl16+Der split.
-4a. Add a native regression for the analytically verified18-point mixed CFS witness via the existing general weighted measure API; no extra carrier/registry needed.
-5. Spectral slot: establish an actual associative represented finite algebra, adjoint/real/first-order conditions and derived self-adjoint inner fluctuations before interpreting a Higgs mass. Do not use the old negative polynomial coefficient as a tachyonic derivation.
-6. Geometric selector: derive anisotropic occupancy/field constraints from CCDR; do not rerun isotropic box relaxation, which ties axes. No chirality claim before genuine endpoint/spinor proof.
-7. Dynamics frameworks: select a microscopic action/measure and a physical scale map before beta functions, nu_bulk or endpoint predictions; no finite affine map substitute.
+1. Specify a **physical admissibility law** beyond ordinary ambient derivations for a module/bimodule action
+   and prove product/action covariance. Test weak doublet+singlet content, metric/vacuum/`J`, Lie closure and
+   compact integration. Reject arbitrary GL gauging.
+2. Construct one foundation-specific Lorentzian spinor/Clifford bundle and derive its internal map plus both
+   fold endpoint conditions; repeat independently for other foundations/algebras. Internal `J` alone cannot
+   supply chirality.
+3. CFS: solve the full cap-constrained moment/measure problem above `7/12`. Compare nonuniform weights,
+   unequal traces/radii and supports beyond the cyclic 12/18 families. Do not call the cusp globally optimal.
+4. Two-Tier: classify admissible **non-derivation** mixed N/W actions or action-preserving operators; the
+   compact ordinary-derivation and ternary-stabilizer classes are now scoped. Do not redo `Der(A)` 26,
+   centre 2, four 6D ideals, ternary 282, `gl(16)+Der`, or the 059-D compact dimensions except as checks.
+5. Spectral slot: establish an actual associative represented finite algebra, adjoint/real/first-order
+   conditions and derived self-adjoint inner fluctuations before interpreting a Higgs mass.
+6. Geometric selector: derive anisotropic occupancy/field constraints from CCDR; do not rerun isotropic box
+   relaxation, which ties axes. No chirality claim before genuine endpoint/spinor proof.
+7. Dynamics frameworks: select a microscopic action/measure and a physical scale map before beta functions,
+   `nu_bulk` or endpoint predictions; no finite affine map substitute.
 
 ## Exact resume instructions
 
-1. Read this ledger, machine JSON and Task058 mathematical document.
-2. Confirm HEAD/branch and uncommitted changes; preserve all source. Do not commit/push.
-3. Final verification is complete. If recovering an interrupted copy without evidence, inspect external logs `focused-final-maven.log`, `final-frozen-maven.log` and exit files in the delivery folder. Verification source `/tmp/ccdr-task058-final`; intermediate source `/tmp/ccdr-task058-exec`.
-4. Regenerate final runtime catalogue using final Maven classes and synchronize manifest/coverage; final clean verification must include final source/catalogue. Maven only, no manual javac.
-5. Run Python discovery plus all three --check scripts and git diff --check. Sum final Surefire XML, compare source/test/resource/POM hashes with delivered tree, record bytecode version52 and toolchain limitations.
-6. Finish six path/root ledgers and framework/dependency report. Produce complete uncommitted patch including new files, test apply on exact input, ZIP excluding .git/target/caches, separate JAR/report/proof/verification/checksums. Register artifacts. Do not claim SM derived.
+1. Read this ledger, `AUTONOMOUS_RESEARCH_STATUS.json` and `TASK059_MATHEMATICAL_RESULTS.md`; keep
+   `TASK058_MATHEMATICAL_RESULTS.md` for input context.
+2. Confirm branch `ccdr-derivation-audit`, HEAD `2ad883f...`, and the uncommitted Task059 patch. Preserve all
+   source. Do not commit/push/reset.
+3. Final `mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify` passed on the frozen source; evidence in
+   `AUTONOMOUS_RESEARCH_STATUS.json` and the external log `task059-final-maven.log`. If source changed,
+   rerun the full sequence.
+4. Regenerate the runtime catalogue from final Maven classes with `ConcreteAlgebrasExample --catalog`, then
+   `python tools/sync_native_catalog.py` and `python tools/coverage.py`; the `--check` modes must agree.
+5. Run `python -m unittest discover -s tools -p "test_*.py"`, the three `--check` scripts and
+   `git diff --check`. Record exact counts.
+6. Continue with priority 4 (non-derivation module actions), priority 1/2 (spinor map) and priority 3 (full
+   CFS measure). Do not claim SM derivation.
