@@ -1,5 +1,24 @@
 # CCDR Standard Model — Six-Path Status
 
+## Current authoritative reconciliation — input6c307832, task054 (2026-12-07)
+
+All six paths remain physically **UNRESOLVED**, with zero complete SM derivations. Current independent records are docs/derivations/{CDT,CST,CFS}_{DAO,TWOTIER}/PATH_STATUS.md (from repository root); authoritative source/test checkpoint is docs/audit/GEMMA_PROGRESS.md. Older tables below are retained historical audit evidence, not current claims that finite actions/transfer operators or ternary classification are absent.
+
+| Route | Current finite result | Next physical dependency |
+|---|---|---|
+| CDT–DA/O | Own cochain tensor action, strip transfer/tail mathematics, actual octonion products | CDT dynamics/refinement/continuum and selected physical module |
+| CST–DA/O | Own order-link tensor action, incidence inversion, actual octonion products | Order differential/matter dynamics, continuum and chiral selection |
+| CFS–DA/O | Own Hessian tensor action, smooth constraints and new one-sided support/rank/spectral germs | Noncommuting minimizing measure and independent octonionic physical action |
+| CDT–Two-Tier | Own cochain tensor action, actual boundary product, exact binary/ternary splitting | CDT physical action/refinement and admissible boundary module |
+| CST–Two-Tier | Own order-link tensor action, independent boundary tensors | Order-derived physical module/descent and continuum |
+| CFS–Two-Tier | Own Hessian tensor action plus shared new CFS right-germ/minimizer-obstruction theorem | Noncommuting CFS minimum and independent physical boundary action/descent |
+
+The new commuting-support minimizer obstruction applies only to the stated CFS H=C^2,n=1,T!=0 problem; it transfers neither DA/O nor Two-Tier matter conclusions. The old ordinary-Der-only su(3) obstruction is not extended to the282D ternary space, now proved gl16(Q) direct-sum Der(A). Exact native weak tensor actions supersede four-valued signatures as the strongest finite actions, but neither is a physical SM coupling. Full embedding falsifications remain valid. All gauge/global group, physical Weyl spectrum, charges, generations, Higgs, anomalies of a derived spectrum, interactions and physical parameters remain unresolved.
+
+---
+
+## Historical audit below
+
 Status: **all six paths audited. None is complete. CDT-Dixon is `PARTIALLY_IMPLEMENTED`; CST-Dixon and CFS-Dixon are `FINITE_TOY_ONLY`. All three Two-Tier paths now have explicit finite toy bridges (`FINITE_TOY_ONLY`), while the full Tier-1-to-Tier-2 multiplicative embedding remains `FALSIFIED`. The shared Two-Tier derivation algebra carries an exact abstract `su(3)` obstruction: its derived algebra splits into four 6-dimensional ideals, so no non-zero `su(3)` embeds. The earlier `sl_2^8` certificate and the degree-four-field reading of the 12-dimensional block are withdrawn. The shared Two-Tier multiplication-operator algebra is exactly `M_64(Q(i))` (dimension 8192), while its raw 254-dimensional generator span is not Lie closed. No equivalence between any two paths is established.**
 
 The six paths are independent. A result obtained in one path is not attributed to another. The shared algebra is a common carrier, not a common derivation.

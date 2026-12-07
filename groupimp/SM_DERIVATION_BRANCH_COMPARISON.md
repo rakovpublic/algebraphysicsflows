@@ -1,5 +1,7 @@
 # SM_DERIVATION_BRANCH_COMPARISON
 
+> Historical comparison retained. Current six independent records and baseline6c307832 execution are reconciled in CCDR_SM_SIX_PATH_STATUS.md and ../docs/audit/GEMMA_PROGRESS.md. The absence-of-transfer/action/ternary-structure statements below are superseded by the actual finite strip transfer, six weak actions and gl16-plus-Der splitting. Embedding/ordinary-derivation obstructions remain valid with their stated hypotheses. Task054 adds only CFS boundary/minimization prerequisites; it does not equate any physical paths. All six remain physically unresolved.
+
 Six paths are treated independently. No equivalence is asserted between any two paths. The statuses below are supported by the cited tests and source, not by prior reports.
 
 ## Matrix

@@ -30,7 +30,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         cstIncidence=carrier("CSTIncidenceCalculus",mathematics.topology.CSTIncidenceCalculus.class,"Exact finite order incidence and Mobius inverse; no continuum assertion",x->true);
         unary("cst-zeta",cstIncidence,math.rectangularMatrices.algebra(),false,mathematics.topology.CSTIncidenceCalculus::zeta);
         unary("cst-mobius",cstIncidence,math.rectangularMatrices.algebra(),false,mathematics.topology.CSTIncidenceCalculus::mobius);
-        cfsOperatorVariations=carrier("CFSOperatorVariation",mathematics.topology.CFSCausalActionVariation.class,"Fixed-weight unconstrained local operator variations on certified smooth spectral branches",x->true);
+        cfsOperatorVariations=carrier("CFSOperatorVariation",mathematics.topology.CFSCausalActionVariation.class,"Simultaneous exact jets: legacy two-sided smooth chart or explicit right affine germs at spectral/rank/weight boundaries; no minimum inferred",x->true);
         unary("cfs-operator-first-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::firstDerivative);
         unary("cfs-operator-second-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::secondDerivative);
         unary("cfs-boundedness-first-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::boundednessFirstDerivative);
@@ -38,6 +38,9 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("cfs-volume-first-variation",cfsOperatorVariations,math.rationals.algebra(),false,mathematics.topology.CFSCausalActionVariation::volumeFirstDerivative);
         unary("cfs-trace-first-variation",cfsOperatorVariations,math.rationals.algebra(),false,mathematics.topology.CFSCausalActionVariation::traceFirstDerivative);
         unary("cfs-trace-second-variation",cfsOperatorVariations,math.rationals.algebra(),false,mathematics.topology.CFSCausalActionVariation::traceSecondDerivative);
+        unary("cfs-right-functional-polynomials",cfsOperatorVariations,math.rectangularMatrices.algebra(),true,mathematics.topology.CFSCausalActionVariation::rightFunctionalPolynomials);
+        unary("cfs-right-admissible-radius",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::rightAdmissibleRadius);
+        binary("cfs-right-constraint-feasible",cfsOperatorVariations,math.rationals.algebra(),math.booleans.algebra(),true,mathematics.topology.CFSCausalActionVariation::rightConstraintFeasible);
         cfsConstraints=carrier("CFSConstraintAnalysis",mathematics.topology.CFSConstraintAnalysis.class,"Positive fixed-cardinality smooth n=1 chart; exact constrained diagnostics, not a vacuum solver",x->true);
         unary("cfs-constraint-gradients",cfsConstraints,math.rectangularMatrices.algebra(),false,mathematics.topology.CFSConstraintAnalysis::gradients);
         unary("cfs-constraint-jacobian",cfsConstraints,math.rectangularMatrices.algebra(),false,mathematics.topology.CFSConstraintAnalysis::constraintJacobian);

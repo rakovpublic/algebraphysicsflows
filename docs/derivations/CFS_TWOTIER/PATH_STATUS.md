@@ -1,5 +1,11 @@
 # Path F — CFS–Two-Tier
 
+## Current checkpoint — CFS-BOUNDARY-054, input6c307832 (2026-12-07)
+
+Shared **CFS spacetime** progress: explicit right affine spectral/rank/zero-weight boundary variations, complete S/B polynomial germs, rational validity interval and local constraint tests. PROVED: commuting-support measures cannot globally minimize the specified H=C^2,n=1,V>0,T!=0 problem; an explicit rational noncommuting competitor lowers action and boundedness. Proof: ../CFS_DAO/ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md. Its directory does not make this a DA/O algebra theorem. Current executable evidence is in GEMMA_PROGRESS.md.
+
+This path independently still needs a noncommuting minimizing CFS measure and a justified physical action/descent to a selected Two-Tier chiral module. No DA/O module conclusion is transferred. The separate ternary gl16-plus-Der splitting and scoped ordinary-Der-only colour obstruction remain unchanged, not physical gauge selection. All physical SM targets UNRESOLVED; zero complete derivations. Older sections below are superseded only to the finite extent stated here.
+
 ## Active increment — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
 
 Shared CFS spacetime progress: smooth finite simultaneous weight/operator jets, volume/trace/upper-boundedness tangents, KKT sign diagnostics and full Lagrangian Hessian, with proofs and counterexamples in `../CFS_DAO/CONSTRAINED_FINITE_VARIATIONS.md`. Directory location does not transfer a DA/O algebraic conclusion. This is not a full minimizing-measure or nonsmooth/support EL solution.

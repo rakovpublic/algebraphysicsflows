@@ -1,5 +1,15 @@
 # Standard Model mathematical derivation — verification synthesis
 
+## Current increment — CFS-BOUNDARY-054, input6c307832 (2026-12-07)
+
+**NOT COMPLETE: zero physical SM derivations.** Current live input is6c307832a44003bfbb541a4e81dfe8249f75f298, not its parent4e864c3. The prior24-operation increment is already in that HEAD. This session reproduced1232 untouched-baseline Maven tests before source changes; the1219/1232 historical comparison below belongs to the preceding delivery. See the authoritative active GEMMA_PROGRESS.md for current execution.
+
+New mathematical result: under the n=1,H=C^2 volume/trace/upper-boundedness problem with nonzero integrated trace T, any pairwise commuting support satisfies S>=T^4/(4V^2) and B>=T^4/(2V^2). A four-projector rational competitor has S=(481/2500)T^4/V^2 and B=(481/1250)T^4/V^2, ruling out every such commuting-support global minimizer. An explicit feasible insertion/removal curve has S(e)=1/4-(144/625)e(1-e), B=2S. The proof includes the essential T=0 exception and does not claim the competitor is minimizing. This is not a general CFS no-go or a physical matter selection theorem.
+
+Existing native CFS variation machinery now supplies explicit one-sided affine spectral/rank/weight boundary germs, degree-six coefficient matrices, rational validity radii and exact local constraint feasibility. Existing smooth APIs and Hessian meanings are retained. Proof, source/test map and primary-reference scope: [ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md](../CFS_DAO/ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md).
+
+This advances **only CFS spacetime minimization prerequisites**. CFS-DA/O still lacks its own derived physical module/action; CFS-Two-Tier still lacks its independent selected action/descent. CDT/CST dependencies are not solved by this theorem. All six gauge/global/chiral/charge/generation/Higgs/anomaly/interaction/continuum acceptance criteria remain open. The existing six-path dependency graph below is unchanged downstream; a noncommuting minimizing-measure/stability certificate is now the next CFS node. Earlier sections are retained historical finite checkpoints, not conflicting claims of current source provenance.
+
 ## Acceptance verdict: NOT COMPLETE
 
 This filename is required by the research mandate. It is **not** a claim that a complete derivation has been obtained. There are **zero completed physical Standard Model derivations among the six paths**. The repository provides substantial exact finite algebra and spacetime machinery; the increment documented here adds proved finite results, native operations, a corrected CFS functional and reproducible tests. It does not derive gauge selection, physical Weyl matter, hypercharge, generations, a Higgs vacuum or continuum dynamics.

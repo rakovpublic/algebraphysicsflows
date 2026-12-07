@@ -1,5 +1,32 @@
 # Implementation handoff / progress checkpoint
 
+## AUTHORITATIVE ACTIVE CHECKPOINT — 2026-12-07, task CFS-BOUNDARY-054
+
+**Actual input HEAD:** `6c307832a44003bfbb541a4e81dfe8249f75f298`, live `ccdr-derivation-audit`, resolved by ls-remote and freshly cloned. Parent is the mandate's known baseline `4e864c3e8f15de1bc2f0a521cb958c5e8153a214`. The older active headings below are now historical checkpoints, preserved rather than rewritten as current facts. The prior 24-operation increment is already committed in this input HEAD; it was not reimplemented.
+
+Safety: isolated output-folder clone, initially clean; no existing checkout modified, no commit/push/merge/reset/deletion performed. Current changes are uncommitted. Java/Maven were present outside PATH; sourcing tools/java-env.sh successfully activated Temurin17.0.21.1+2 and Maven3.9.11. No installation was needed. Python Fraction exact arithmetic is available; SymPy is not installed and was not needed. No local LLM or proof assistant was used or claimed.
+
+**Untouched baseline reproduced before source edits:** Maven clean verify exit0, **1232 tests, zero failures/errors/skips,147 XML reports**,661.176 seconds. Catalog1995/83 owners, coverage2485, Python26 and104 fixtures all passed. The 1219 count below is the previous session's input, not this session's live baseline. Complete logs/command exit codes are in the delivery's evidence folder. A byte-identical /tmp copy avoids mounted-storage build overhead.
+
+### Completed mathematical increment
+
+- Derived exact one-sided affine CFS germs at zero weights, rank boundaries and zero discriminants, including every insertion cross/self pair. Extended existing CFSCausalActionVariation via explicit rightHanded factory; old constructors retain their two-sided smooth contract.
+- Reused native Polynomial, Rational and RationalMatrix. Added three queries to existing CCDRFinitePathAlgebra: right functional coefficient matrix, certified rational spin/weight/spectral interval, and full-coefficient local V/Trace/B feasibility. No new carrier, registry, rational library, engine or refactoring.
+- Proved: for pairwise commuting Hermitian2x2 n=1 support, V>0,T!=0, S>=T^4/(4V^2), B>=T^4/(2V^2). An explicit rational four-projector competitor has smaller S and B, so **no commuting-support global minimizer** exists for this specified problem whenever a commuting measure is feasible. Not a universal CFS no-go; T=0 is an explicit exception.
+- Constructed a full feasible insertion/removal curve with S(e)=1/4-(144/625)e(1-e), B(e)=2S(e), constant V=Trace=1. Proved boundary directional derivatives need not be linear and first-order feasibility does not imply an affine curve is feasible.
+- Full proof: ../derivations/CFS_DAO/ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md. Primary Bernard-Finster definitions and regular/singular support-variation distinctions checked directly. No claim of literature-wide novelty, global minimum, full critical cone or physical module selection.
+- Focused Maven passed **27 tests** (8 new boundary,6 constrained,8 finite dynamics,5 six-action tests), zero failures/errors/skips. Independent new Fraction suite:6 passed. **FINAL full verification passed: Maven clean verify exit0,1240 tests,0 failures/errors/skips,148 XML reports,553.315 seconds.** All32 Python tests pass;104 reference fixtures, catalog1998/83 owners, scoped coverage2488 and Git whitespace check pass. Executed vs delivered SHA256 identity:569 files,zero mismatches. All562 production classes remain Java major52. No old tests modified or weakened. Exact commands/logs/XML, source manifest and verification-summary.json are preserved in docs/audit/evidence/task054/ and the external delivery evidence archive. The current built JAR is in delivery/task054-groupimp-1.0-SNAPSHOT.jar in the source archive. Patch application and source-archive validation are separately recorded in delivery evidence.
+
+### Continuity and exact next dependency
+
+Zero complete physical SM derivations. All six path statuses remain physically UNRESOLVED; only the CFS spacetime primitive is advanced, not either route's algebraic matter module. The independent Two-Tier radical/image/splitting tests passed again in the untouched baseline (112/282/26/26 and all8 methods); the parenthesis-respecting Lie splitting proof was re-read. Ordinary Der(A)-only colour obstruction remains scoped and unchanged.
+
+Next concrete task: search for a **noncommuting** constrained stationary/minimizing CFS measure with full support/critical-cone or sufficient stability certificates; the affine right-germ solver does not exhaust curved feasible paths. The physical action/module selection remains independent for CFS-DA/O and CFS-Two-Tier. CDT ensemble/refinement/continuum, CST differential/manifold convergence, DA/O chiral/multiplicity selection and Two-Tier compact/global admissibility remain separate open dependencies. Do not repeat the solved commuting ansatz or promote finite weak actions to physical gauge couplings.
+
+---
+
+## HISTORICAL CHECKPOINTS BELOW
+
 ## ACTIVE CHECKPOINT — 2026-12-07
 
 ### Source and provenance (source of truth)

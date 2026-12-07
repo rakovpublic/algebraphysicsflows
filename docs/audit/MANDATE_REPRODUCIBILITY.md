@@ -1,5 +1,20 @@
 # Mandate increment: reproducibility and evidence
 
+## Current reproduction — CFS-BOUNDARY-054, live input6c307832 (2026-12-07)
+
+The preceding delivery's changed source is now committed in6c307832a44003bfbb541a4e81dfe8249f75f298. This session's untouched baseline is1232 tests, not1219. Source tools/java-env.sh successfully activates existing Temurin17.0.21.1+2 and Maven3.9.11; no installation is needed here. tools/bootstrap-java.sh remains the checksum-pinned recovery mechanism for a missing toolchain. Source/target Java8 remains unchanged; no actual JDK8 runtime test is claimed.
+
+From the repository root, run the authoritative sequence in the retained guide below. New focused check:
+
+```bash
+source tools/java-env.sh
+mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g \
+  -Dtest=CFSBoundaryExactTest,CFSConstrainedExactTest,MandateFiniteDynamicsExactTest,FiniteAlgebraFieldActionExactTest test
+python3 -m unittest discover -v -s tools -p 'test_cfs_boundary_exact.py'
+```
+
+New Java class has8 methods; the focused suite contains27 tests. Six independent new Fraction tests evaluate native spectral definitions with one-sided exact interpolation, commuting moment identities, the rational insertion/removal curve, cusp nonlinearity and a second-order constraint counterexample. Full source identities, exact commands, elapsed times, exit codes, baseline/final logs/XML and verification totals are packaged in the delivery evidence folder. The full Maven run uses a byte-identical /tmp source copy for performance; no manual javac replacement. See GEMMA_PROGRESS.md for final execution, not historical counts below.
+
 ## ACTIVE reproducibility guide — 2026-12-07
 
 Current baseline **4e864c3e8f15de1bc2f0a521cb958c5e8153a214**, parent bb4985b8af0776ab3cce6222fe27faa2a4193e85. Older sections below describe historical deliveries. `GEMMA_PROGRESS.md` is the single active source/test checkpoint; `evidence/2026-12-07/` contains current logs, separate baseline/final XML and source hashes.

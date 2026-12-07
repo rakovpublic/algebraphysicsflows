@@ -1,0 +1,67 @@
+[
+  {
+    "command": [
+      "mvn",
+      "-B",
+      "-f",
+      "groupimp/pom.xml",
+      "-DargLine=-Xmx2g",
+      "clean",
+      "verify"
+    ],
+    "cwd": "/tmp/ccdr-dec7-boundary-final",
+    "exit_code": 0,
+    "elapsed_seconds": 553.315,
+    "log": "final-00.log"
+  },
+  {
+    "command": [
+      "python3",
+      "tools/sync_native_catalog.py",
+      "--check"
+    ],
+    "cwd": "/tmp/ccdr-dec7-boundary-final",
+    "exit_code": 0,
+    "elapsed_seconds": 0.402,
+    "log": "final-01.log"
+  },
+  {
+    "command": [
+      "python3",
+      "tools/coverage.py",
+      "--check"
+    ],
+    "cwd": "/tmp/ccdr-dec7-boundary-final",
+    "exit_code": 0,
+    "elapsed_seconds": 1.88,
+    "log": "final-02.log"
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-v",
+      "-s",
+      "tools",
+      "-p",
+      "test_*.py"
+    ],
+    "cwd": "/tmp/ccdr-dec7-boundary-final",
+    "exit_code": 0,
+    "elapsed_seconds": 23.207,
+    "log": "final-03.log"
+  },
+  {
+    "command": [
+      "python3",
+      "tools/generate_reference_fixtures.py",
+      "--check"
+    ],
+    "cwd": "/tmp/ccdr-dec7-boundary-final",
+    "exit_code": 0,
+    "elapsed_seconds": 0.059,
+    "log": "final-04.log"
+  }
+]

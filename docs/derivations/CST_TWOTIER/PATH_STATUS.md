@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Current checkpoint — task054, input6c307832 (2026-12-07)
+
+Existing native order-derived Dixon action and independent Two-Tier binary/ternary certificates were reproduced in the1232-test live baseline. No CFS or DA/O module theorem is imported. This route still needs its own order-specific physical module/descent and continuum/dynamics construction, then admissible compact/global chiral selection. The gl16-plus-Der splitting and scoped ordinary-Der-only colour obstruction are unchanged. Physical SM status UNRESOLVED, zero complete derivations. Current evidence: ../../audit/GEMMA_PROGRESS.md; older hashes below are historical.
+
 ## Active increment — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
 
 IMPLEMENTED independent finite weak action from this causal order's cover-link K=L-L^T to actual Dixon-Z2-valued fields Kf. It is a faithful linear tensor representation, not a multiplicative map from the associative twisted bulk. Product/Leibniz residuals and kernel-invariant linear descent are exact native operations; proof in `../SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md`. Order-specific source data are not replaced with CDT matrices or DA/O conclusions.

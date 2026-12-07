@@ -1,5 +1,13 @@
 # Source-grounded native architecture map
 
+## Current extension — CFS-BOUNDARY-054, input6c307832 (2026-12-07)
+
+Re-inspected final Algebra, final OperationRegistration, ConcreteAlgebra carrier/unary/binary helpers, original IMathToolInitializer initialization and typed flow dispatch. No architectural violation requiring a rewrite was found. Architecture is retained. The prior24 operations are present in this committed baseline and were not reimplemented.
+
+Smallest extension: CFSCausalActionVariation gains an explicit rightHanded factory and exact branch-germ composition using the existing mathematics.calculus.Polynomial, Rational, RationalMatrix and MathFailure. Legacy smooth constructors are unchanged. Three partial queries extend **existing** CCDRFinitePathAlgebra on its **existing** CFSOperatorVariation carrier: cfs-right-functional-polynomials -> Mat(Q), cfs-right-admissible-radius -> Q, and cfs-right-constraint-feasible with Q -> Boolean. Existing first/second-variation queries dispatch on the object's explicitly selected domain. No new owner, carrier, registry, arithmetic or execution engine.
+
+CFSBoundaryExactTest checks new native items and original typed AlgebraFlow, all seven existing jet queries on right-hand inputs, legacy/right agreement on their common smooth domain, rank/discriminant/weight failures and exact support-insertion witnesses. Physical interpretation remains separate from operation registration. Runtime catalog1998 operations/83 owners; actual final test status is in GEMMA_PROGRESS.md. Earlier architecture sections below are retained history.
+
 ## Active checkpoint — 2026-12-07
 
 Source baseline **4e864c3e8f15de1bc2f0a521cb958c5e8153a214**, live `ccdr-derivation-audit`; initial clone clean. All sections below with earlier hashes are historical. `GEMMA_PROGRESS.md` is the active source/test checkpoint.

@@ -727,6 +727,9 @@ CCDRFinitePath.cfs-boundedness-second-variation	CCDRFinitePathAlgebra	CCDRFinite
 CCDRFinitePath.cfs-volume-first-variation	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-volume-first-variation	CFSOperatorVariation	-	Q	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.cfs-trace-first-variation	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-trace-first-variation	CFSOperatorVariation	-	Q	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.cfs-trace-second-variation	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-trace-second-variation	CFSOperatorVariation	-	Q	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.cfs-right-functional-polynomials	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-right-functional-polynomials	CFSOperatorVariation	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cfs-right-admissible-radius	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-right-admissible-radius	CFSOperatorVariation	-	Q	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cfs-right-constraint-feasible	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-right-constraint-feasible	CFSOperatorVariation	Q	Boolean	SCALAR	PARTIAL	IUnsafeOperation
 CCDRFinitePath.cfs-constraint-gradients	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-constraint-gradients	CFSConstraintAnalysis	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.cfs-constraint-jacobian	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-constraint-jacobian	CFSConstraintAnalysis	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.cfs-tangent-projector	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-tangent-projector	CFSConstraintAnalysis	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation

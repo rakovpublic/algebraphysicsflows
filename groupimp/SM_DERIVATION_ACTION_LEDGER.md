@@ -1,5 +1,13 @@
 # SM_DERIVATION_ACTION_LEDGER
 
+## Current action054 — input6c307832 (2026-12-07)
+
+Authoritative active state: ../docs/audit/GEMMA_PROGRESS.md; earlier ledgers below remain historical. Untouched live baseline1232 tests/147 reports reproduced, no failures/errors/skips; Java17.0.21.1+2/Maven3.9.11 activated from provisioned toolchain, no installation needed. Prior24 native operations and ternary splitting are already in this HEAD and were preserved.
+
+Task CFS-BOUNDARY-054 asks whether fixed-support smooth stationarity survives rank/spectral/positivity boundaries. Changed CFSCausalActionVariation (explicit right affine germs, original Polynomial/Rational arithmetic), CCDRFinitePathAlgebra (three registrations on existing carrier), new CFSBoundaryExactTest and independent Fraction tests. No new engine/refactoring. Proved complete coefficient/sign formulas, rational validity interval, full-germ affine feasibility; proved nonzero-trace commuting support cannot globally minimize the stated H=C^2,n=1 constrained problem; supplied a full feasible support insertion/removal curve. Proof/source/test map: ../docs/derivations/CFS_DAO/ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md. Focused27 Java tests and6 independent new Python tests pass; final full outcome is recorded in the active checkpoint. No old tests changed or weakened. No commit/push/reset.
+
+Next: noncommuting CFS minimization/stability and **separate** physical module/action selection for its two algebraic routes. Zero physical SM paths complete. Curved paths/full critical cones and a minimum remain UNRESOLVED, not ruled out.
+
 > Supersession note, mandate increment based on bb4985b: historical CFS boundedness values below used the wrong spectral quantity. Correct boundedness is 998101/62500 for the supplied example, not 1354601/125000. The old test result is retained as history and is not evidence for the corrected formula. Current execution state, proofs and tests are in `../docs/audit/GEMMA_PROGRESS.md` and `../docs/derivations/CFS_DAO/FINITE_OPERATOR_VARIATIONS.md`.
 
 ## HISTORICAL EXECUTION STATE

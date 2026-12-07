@@ -1,5 +1,9 @@
 # SM_DERIVATION_ACTION_LEDGER
 
+## Current action054 — 2026-12-07, input6c307832
+
+This section supersedes the older Current State below. Exact active state is docs/audit/GEMMA_PROGRESS.md. Fresh isolated live branch clone at6c307832a44003bfbb541a4e81dfe8249f75f298; untouched baseline1232 Maven tests reproduced before edits. Implemented explicit right affine CFS boundary/support germs and three native operations in existing owners, with27 focused Java tests and6 independent new Fraction tests passed. Proved a scoped commuting-support global-minimizer obstruction and a genuine feasible insertion/removal descent; proof in docs/derivations/CFS_DAO/ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md. Final regression is recorded in the authoritative checkpoint. Historical evidence retained, no old tests changed, no commit/push/reset. Physical SM status remains UNRESOLVED in all six paths; next CFS task is noncommuting minimization/stability, not repeating the falsified ansatz or importing a conventional spectrum.
+
 ## Current State
 - source_baseline: 4e864c3e8f15de1bc2f0a521cb958c5e8153a214 (live ccdr-derivation-audit, 2026-12-07)
 - current_phase: SHARED_FINITE_MATHEMATICS_AND_SIX_INDEPENDENT_PHYSICAL_ACTIONS

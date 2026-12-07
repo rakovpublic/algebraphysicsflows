@@ -1,5 +1,16 @@
 # Mathematical verification ledger
 
+## Current task CFS-BOUNDARY-054 — input6c307832, 2026-12-07
+
+| ID | Exact question and assumptions | Proof / independent executable evidence | Status and limit |
+|---|---|---|---|
+| M-CFS-7 | Right affine n=1 real-symmetric2x2 germs, nonnegative weights and det<=0; all pair discriminants including zero | Leading-nonzero-coefficient sign proof; native Polynomial composition; seven native evaluations per certified rational interval, legacy agreement, independent one-sided Fraction interpolation | PROVED formula; IMPLEMENTED; focused TESTED. Affine germs are not every curved feasible variation. |
+| M-CFS-8 | Is this entire affine germ locally V/Trace/B-feasible? | All polynomial coefficients checked; exact second-order boundedness and mixed-trace counterexamples falsify first-order-only feasibility | PROVED decision for this germ; no general critical-cone/minimum solver. |
+| M-CFS-9 | Can pairwise commuting Hermitian2x2 support minimize at V>0,T!=0? | Simultaneous-diagonalization moment bounds S>=T^4/(4V^2), B>=T^4/(2V^2), strictly better rational noncommuting four-projector witness;289 independent small diagonal cases and scaling tests | PROVED commuting-support global-minimizer obstruction in the stated problem, not a universal CFS no-go. T=0 exception explicit. |
+| M-CFS-10 | Does zero-weight support insertion give genuine feasible descent? | Full curve S(e)=1/4-(144/625)e(1-e), B=2S<=1/2, V=Trace=1, for0<=e<=1; native rank-one/insertion/removal tests and independent Fraction checks | PROVED exact feasible descent; competitor is NOT claimed globally minimizing. |
+
+Proof/source/test mapping: ../derivations/CFS_DAO/ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md; CFSBoundaryExactTest (8 new methods), tools/test_cfs_boundary_exact.py (6 new independent tests). Current full execution is recorded in GEMMA_PROGRESS.md. Human review UNREVIEWED; proof-assistant verification UNVERIFIED. No physical DA/O/Two-Tier matter selection follows. Older active headings below are historical checkpoints.
+
 ## Active checkpoint — 2026-12-07, source 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
 
 Older checkpoints below are historical. Actual execution results are in `GEMMA_PROGRESS.md` and `evidence/2026-12-07/`; statuses of proofs below concern only their exact mathematical statements.

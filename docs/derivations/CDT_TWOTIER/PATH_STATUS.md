@@ -1,5 +1,9 @@
 # Path D — CDT–Two-Tier
 
+## Current checkpoint — task054, input6c307832 (2026-12-07)
+
+Existing native CDT–Dixon field action and independent Two-Tier binary/ternary certificates were reproduced in the1232-test live baseline. CFS boundary progress supplies no CDT or physical boundary-representation conclusion. This route still needs its own justified CDT dynamics/refinement/continuum and physical module/action selection. The proved gl16-plus-Der splitting is retained; the ordinary-Der-only colour obstruction remains scoped, not a no-go for every enlarged action. Physical SM status UNRESOLVED, zero complete derivations. Current evidence: ../../audit/GEMMA_PROGRESS.md; older hashes below are historical.
+
 ## Active increment — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
 
 IMPLEMENTED finite weak action from this path's CDT cochain Hodge-Dirac K to fields in the **actual** 128D Dixon-Z2 algebra: Kf. This retains the boundary's nonassociative product and is not a twisted-bulk multiplicative map. Native unit/product residuals prove nonzero scalar mixing is not an ordinary or ternary algebra derivation; quotient descent requires the checked invariant kernel. Proofs and the independent six definitions: `../SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md`.

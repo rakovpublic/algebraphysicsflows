@@ -12,7 +12,7 @@ DATE = "2026-12-07"
 OWNERS = {
     "DAOModuleDecompositionAlgebra": ("DAOJointModule", "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved"),
     "TwoTierAssociatorRegistration": ("TwoTierTensorOperators", "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification"),
-    "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved"),
+    "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved"),
     "IntegralConeMapSpaceAlgebra": ("ConeMapSpace", "Additive lattices of retained cone maps and their integral homotopy quotient, with boundary intersection, torsion, class projection and representative squares"),
     "IntegralConeEquivalenceAlgebra": ("ConeEquivalence", "Integral equivalences between retained cones with opposite witnessed squares, both inverse homotopies, bounded retained-inverse solving, composition, typed actions and inverse integral maps"),
     "IntegralConeHomotopyAlgebra": ("ConeHomotopy", "Integral homotopies between retained cone maps, bounded integral solving and complete affine generators, exact witness composition, typed actions and explicit or solved contractions"),
@@ -244,8 +244,11 @@ OWNER_CONDITIONS = {
         "rg-fixed-points": "Requires an explicitly supplied affine map g'=Ag+b and scale-step definition. Fixed points are not a derived CDT RG flow or continuum proof.",
         "rg-jacobian": "Returns A for the supplied affine map only.",
         "rg-step": "Requires the supplied affine map and a vector of matching coupling dimension.",
-        "cfs-boundedness-first-variation": "Simultaneous straight-line weight/operator tangent; strictly indefinite support, nonzero positive-pair discriminants. Correct square of spectral weight.",
-        "cfs-boundedness-second-variation": "Same certified chart; includes weight/operator cross terms, not only a fixed-weight Hessian.",
+        "cfs-boundedness-first-variation": "Legacy two-sided smooth chart, or explicit rightHanded affine germ allowing zero weights and spectral/rank boundaries. Correct square of spectral weight.",
+        "cfs-boundedness-second-variation": "Same selected two-sided/right-handed domain; includes all weight/operator cross terms. A boundary right second derivative is not a Hessian.",
+        "cfs-right-functional-polynomials": "Requires explicit rightHanded factory. Rows S,B,V,Trace are exact right-germ coefficients t^0 through t^6, including zero-weight insertion pairs; not a global polynomial across later strata.",
+        "cfs-right-admissible-radius": "Positive rational radius certifying spin, weights and spectral branch signs through the endpoint. Does not certify volume/trace/boundedness feasibility.",
+        "cfs-right-constraint-feasible": "Exact local feasibility of this right affine germ: all nonconstant volume/trace coefficients vanish and the complete boundedness-minus-bound polynomial has nonpositive right sign. Not a full critical-cone solver.",
         "cfs-volume-first-variation": "Sum of supplied weight tangents; zero weights require zero weight tangent for a two-sided chart.",
         "cfs-trace-first-variation": "Derivative of sum w_i tr(x_i), including both weight and operator terms.",
         "cfs-trace-second-variation": "Twice sum dw_i tr(v_i); need not vanish in simultaneous variations.",
@@ -2177,7 +2180,7 @@ def record(identifier, owner, concept, paths, operation=None):
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
     if owner == "CCDRFinitePathAlgebra":
-        tests += ["groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java", "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java", "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java", "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"]
+        tests += ["groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java", "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java", "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java", "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java", "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java", "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java", "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java", "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java", "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java", "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java", "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"]
     if owner in BOOLEAN_TRANSITION_OWNERS:
         tests.append("groupimp/src/test/java/operations/NativeBooleanTransitionTest.java")

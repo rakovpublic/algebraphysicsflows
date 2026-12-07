@@ -25317,7 +25317,7 @@
       "operation_signature": null,
       "arity": null,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -25343,6 +25343,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -80911,7 +80912,7 @@
       "operation_signature": "CCDRFinitePath -> CCDRFinitePathResult",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.analyze",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.analyze",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80939,6 +80940,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -80991,7 +80993,7 @@
       "operation_signature": "CCDRFinitePath -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.finite-operator",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.finite-operator",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81019,6 +81021,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81071,7 +81074,7 @@
       "operation_signature": "SuppliedAffineRGMap -> Affine(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-fixed-points",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-fixed-points",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81099,6 +81102,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81151,7 +81155,7 @@
       "operation_signature": "SuppliedAffineRGMap -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-jacobian",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-jacobian",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81179,6 +81183,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81231,7 +81236,7 @@
       "operation_signature": "SuppliedAffineRGMap x Vec(Q) -> Vec(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-step",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-step",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81259,6 +81264,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81311,7 +81317,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-transfer",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-transfer",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81338,6 +81344,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81390,7 +81397,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-blocked-transfer",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-blocked-transfer",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81417,6 +81424,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81469,7 +81477,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-balance-metric",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-balance-metric",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81496,6 +81504,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81548,7 +81557,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-row-tails",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-row-tails",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81575,6 +81584,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81627,7 +81637,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-two-step-tail-bounds",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-two-step-tail-bounds",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81654,6 +81664,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81706,7 +81717,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-one-coupling-residual",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-one-coupling-residual",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81733,6 +81744,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81785,7 +81797,7 @@
       "operation_signature": "CSTIncidenceCalculus -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-zeta",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-zeta",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81812,6 +81824,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81864,7 +81877,7 @@
       "operation_signature": "CSTIncidenceCalculus -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-mobius",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-mobius",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81891,6 +81904,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -81943,7 +81957,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-first-variation",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-first-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81970,6 +81984,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82022,7 +82037,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-second-variation",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-second-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82049,6 +82064,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82101,12 +82117,12 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-first-variation",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-first-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
         "Law descriptions and passing tests are not proofs.",
-        "Simultaneous straight-line weight/operator tangent; strictly indefinite support, nonzero positive-pair discriminants. Correct square of spectral weight."
+        "Legacy two-sided smooth chart, or explicit rightHanded affine germ allowing zero weights and spectral/rank boundaries. Correct square of spectral weight."
       ],
       "representation_status": "DIRECTLY_SUPPORTED",
       "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
@@ -82129,6 +82145,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82181,12 +82198,12 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-second-variation",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-second-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
         "Law descriptions and passing tests are not proofs.",
-        "Same certified chart; includes weight/operator cross terms, not only a fixed-weight Hessian."
+        "Same selected two-sided/right-handed domain; includes all weight/operator cross terms. A boundary right second derivative is not a Hessian."
       ],
       "representation_status": "DIRECTLY_SUPPORTED",
       "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
@@ -82209,6 +82226,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82261,7 +82279,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-volume-first-variation",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-volume-first-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82289,6 +82307,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82341,7 +82360,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-first-variation",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-first-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82369,6 +82388,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82421,7 +82441,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-second-variation",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-second-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82449,6 +82469,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82489,6 +82510,249 @@
       "legacy_operation_interface": "ITransferOperation"
     },
     {
+      "id": "concrete-operation.CCDRFinitePath.cfs-right-functional-polynomials",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-right-functional-polynomials",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSOperatorVariation",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "CFSOperatorVariation -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-right-functional-polynomials",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Requires explicit rightHanded factory. Rows S,B,V,Trace are exact right-germ coefficients t^0 through t^6, including zero-weight insertion pairs; not a global polynomial across later strata."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-right-functional-polynomials",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-right-functional-polynomials",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-right-admissible-radius",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-right-admissible-radius",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSOperatorVariation",
+      "domain_B": null,
+      "domain_C": "Q",
+      "operation_signature": "CFSOperatorVariation -> Q",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-right-admissible-radius",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Positive rational radius certifying spin, weights and spectral branch signs through the endpoint. Does not certify volume/trace/boundedness feasibility."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-right-admissible-radius",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-right-admissible-radius",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-right-constraint-feasible",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-right-constraint-feasible",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSOperatorVariation",
+      "domain_B": "Q",
+      "domain_C": "Boolean",
+      "operation_signature": "CFSOperatorVariation x Q -> Boolean",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-right-constraint-feasible",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Exact local feasibility of this right affine germ: all nonconstant volume/trace coefficients vanish and the complete boundedness-minus-bound polynomial has nonpositive right sign. Not a full critical-cone solver."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "IUnsafeOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/MixedOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-right-constraint-feasible",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-right-constraint-feasible",
+      "legacy_operation_interface": "IUnsafeOperation"
+    },
+    {
       "id": "concrete-operation.CCDRFinitePath.cfs-constraint-gradients",
       "mathematical_area": "Concrete MathTool algebras",
       "subfield": "CCDRFinitePathAlgebra",
@@ -82501,7 +82765,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-gradients",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-gradients",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82529,6 +82793,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82581,7 +82846,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-jacobian",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-jacobian",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82609,6 +82874,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82661,7 +82927,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-projector",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-projector",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82689,6 +82955,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82741,7 +83008,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Vec(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-descent-direction",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-descent-direction",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82769,6 +83036,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82821,7 +83089,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Affine(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-stationary-multipliers",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-stationary-multipliers",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82849,6 +83117,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82901,7 +83170,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Boolean",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-regular",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-regular",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82929,6 +83198,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -82981,7 +83251,7 @@
       "operation_signature": "CFSConstraintAnalysis -> List(Vec(Q))",
       "arity": 1,
       "scalar_or_flat": "LIST",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-basis",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-basis",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83010,6 +83280,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83062,7 +83333,7 @@
       "operation_signature": "CFSConstraintAnalysis x Vec(Q) -> Boolean",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-kkt-multiplier",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-kkt-multiplier",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83090,6 +83361,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83142,7 +83414,7 @@
       "operation_signature": "CFSConstraintAnalysis x Vec(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-lagrangian-hessian",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-lagrangian-hessian",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83170,6 +83442,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83222,7 +83495,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-kernel",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-kernel",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83250,6 +83523,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83302,7 +83576,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-leibniz-residuals",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-leibniz-residuals",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83330,6 +83604,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83382,7 +83657,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-product-residuals",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-product-residuals",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83410,6 +83685,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83462,7 +83738,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Boolean",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-unit-preserved",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-unit-preserved",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83490,6 +83766,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83542,7 +83819,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-metric-skew-residual",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-metric-skew-residual",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83570,6 +83847,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83622,7 +83900,7 @@
       "operation_signature": "FiniteAlgebraFieldAction x Mat(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-apply",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-apply",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83650,6 +83928,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83702,7 +83981,7 @@
       "operation_signature": "FiniteAlgebraFieldAction x Mat(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-linear-descent",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-linear-descent",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83730,6 +84009,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -83782,7 +84062,7 @@
       "operation_signature": "FiniteAlgebraFieldAction x Mat(Q) -> FiniteAlgebraFieldAction",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-with-kernel",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-with-kernel",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83810,6 +84090,7 @@
         "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
         "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
@@ -183048,6 +183329,8 @@
         "CCDRFinitePath.cfs-boundedness-second-variation",
         "CCDRFinitePath.cfs-operator-first-variation",
         "CCDRFinitePath.cfs-operator-second-variation",
+        "CCDRFinitePath.cfs-right-admissible-radius",
+        "CCDRFinitePath.cfs-right-constraint-feasible",
         "CCDRFinitePath.cfs-trace-first-variation",
         "CCDRFinitePath.cfs-trace-second-variation",
         "CCDRFinitePath.cfs-volume-first-variation",
@@ -183446,6 +183729,7 @@
         "Boolean.zero",
         "CCDRFinitePath.cfs-constraint-regular",
         "CCDRFinitePath.cfs-kkt-multiplier",
+        "CCDRFinitePath.cfs-right-constraint-feasible",
         "CCDRFinitePath.field-action-unit-preserved",
         "ChainCone.equal",
         "ChainCone.is-acyclic",
@@ -185468,6 +185752,7 @@
         "CCDRFinitePath.cfs-constraint-gradients",
         "CCDRFinitePath.cfs-constraint-jacobian",
         "CCDRFinitePath.cfs-lagrangian-hessian",
+        "CCDRFinitePath.cfs-right-functional-polynomials",
         "CCDRFinitePath.cfs-tangent-projector",
         "CCDRFinitePath.cst-mobius",
         "CCDRFinitePath.cst-zeta",

@@ -1,5 +1,18 @@
 # Implementation backlog
 
+## Current queue — CFS-BOUNDARY-054, input6c307832 (2026-12-07)
+
+Completed since the retained queue: explicit right affine CFS germs permitting zero-weight insertion, determinant/rank boundaries and zero discriminants; exact degree-six S/B coefficient matrices, constructive rational spectral/domain interval and full-coefficient local V/Trace/B feasibility, all in existing owners/types. Proved no commuting-support global minimizer in the specified H=C^2,n=1,T!=0 problem using exact moment bounds and a strictly better rational four-atom competitor. Constructed an exact feasible support insertion/removal curve. This does not establish a minimizing measure or physical module.
+
+1. **CFS next:** noncommuting candidate selection with support variations and sufficient stability/minimum evidence; curved variations and complete critical cones are not exhausted by right affine germs. Do not repeat a commuting-vacuum global-minimum ansatz under the proved hypotheses.
+2. **Six independent physical actions:** still absent as selected chiral matter/gauge constructions. The weak finite tensor actions and new CFS theorem do not close this dependency. Keep both CFS algebraic routes separate.
+3. **CDT:** physically justified ensemble, dynamics, refinement and controlled continuum beyond the optional rooted1+1 model.
+4. **CST:** justified order-derived matter/differential dynamics and manifold/continuum control.
+5. **DA/O / Two-Tier independently:** physical complex chiral/multiplicity selection; admissible compact/global action and quotient. The Two-Tier ternary gl16-plus-Der splitting is already proved; ordinary-Der-only colour obstruction is retained.
+6. **Downstream:** derived spectrum/charges, global group, generations, Higgs/vacuum, full anomalies, interactions and physical parameters remain unresolved in every route.
+
+Authoritative source/test checkpoint: GEMMA_PROGRESS.md. Earlier queues below are historical and superseded only to the finite extent stated above.
+
 ## Active queue — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
 
 The queue below this section is retained as history. Do not restart completed exact finite kernels, CDT strip counts or incidence inversion.
