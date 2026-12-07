@@ -1,0 +1,220 @@
+ M CCDR_MASTER_CHECKPOINT.md
+ M README.md
+ M SM_DERIVATION_ACTION_LEDGER.md
+ M SM_DERIVATION_BRANCH_COMPARISON.md
+ M SM_DERIVATION_PROGRESS.md
+ M SM_DERIVATION_STATUS.json
+ M docs/CONCRETE_ALGEBRAS.md
+ M docs/CROSS_DOMAIN_OPERATION_CATALOG.md
+ M docs/MATHEMATICS_COVERAGE.md
+ M docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md
+ M docs/audit/AUTONOMOUS_RESEARCH_STATUS.json
+ M docs/audit/TASK060_RECONCILIATION.md
+ M docs/audit/TASK060_WORKLOG.md
+ M groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java
+ M groupimp/src/main/java/algebra/concrete/RationalOctonionAlgebra.java
+ M groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java
+ M groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java
+ M groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java
+ M groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java
+ M groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java
+ M groupimp/src/main/java/mathematics/numbers/OctonionSpinorModule.java
+ M groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java
+ M groupimp/src/main/java/mathematics/topology/CCDRBoxFoldGeometry.java
+ M groupimp/src/test/java/mathematics/numbers/ProbeTask060Test.java
+ M groupimp/src/test/java/mathematics/numbers/TwoTierModuleEndomorphismExactTest.java
+ M groupimp/src/test/resources/mathematics/concrete-catalog.tsv
+ M mathematics-coverage.json
+ M tools/sync_native_catalog.py
+?? docs/audit/TASK060_LAYER_CONTRACTS.md
+?? docs/audit/TASK060_MATHEMATICAL_RESULTS.md
+?? docs/audit/evidence/task060/branch-divergence.txt
+?? docs/audit/evidence/task060/cfs-cap-proof-check.json
+?? docs/audit/evidence/task060/changed-files.txt
+?? docs/audit/evidence/task060/changes-since-last-verified-49d4fd8.diff.txt
+?? docs/audit/evidence/task060/changes-since-last-verified-49d4fd8.txt
+?? docs/audit/evidence/task060/compact-actions.json
+?? docs/audit/evidence/task060/latest-commit.diff.txt
+?? docs/audit/evidence/task060/live-head.txt
+?? docs/audit/evidence/task060/live-history.txt
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.CatalogTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.ConcreteAlgebrasTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.CoreTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.DifferentialTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.ExactNumbersTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.FoundationsTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.LegacyAdapterTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.LinearCalculusTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.ProbabilityAppliedTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.AnisotropicCompletionExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.AssociativeClosureExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.CCDRBoxFoldExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.CCDRRelaxationSelectionExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.CFSBoundaryExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.CFSConstrainedExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.CFSCyclicShellExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.CFSHermitianMomentConeExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.CFSMixedMeasureExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.CFSNonuniformExtensionExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.CFSRankOneMinimumExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOActionAuditExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOAmbientExtensionExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOColorU1CentralizerTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOCommutantDerivationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOCommutantStructureTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOComplexModuleExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOGaugeActionAuditTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOIntrinsicSelectionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOJointModuleExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOModuleDecompositionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOModuleDecompositionVerificationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOOccupationComplexExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAOPositiveMetricIrreducibilityExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.DAO_GaugeEmergenceTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.ExactRefactoringPrimitivesTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.FiniteAlgebraConnectionExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.FiniteAlgebraFieldActionExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.FiniteSpacetimeExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.FiniteSpectralAdjointExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.FullTwoTierDerivationAlgebraTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.MandateFiniteDynamicsExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.OctonionGradedDoubleExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.OctonionSpinorModuleExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.PolynomialIrreducibilityTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.ProbeTask060Test.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.RationalOctonionDerivationsTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.SelfAdjointTwoPointSpectralExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.ThreeDimensionalLieAlgebraTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierAssociatorExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierBoundaryFoldTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierCompactRadicalExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierDerivationAlgebraTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierGaugeEmbeddingAnalysisTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierMixedActionNoGoExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierMixedModuleSpectralExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierModuleEndomorphismExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierOperatorAlgebraTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierParityFoldTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.TwoTierRadicalRecoveryExactTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.bridges.CFSTwoTierDerivationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.bridges.CdtTwoTierDerivationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.bridges.CstTwoTierDerivationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.bridges.TwoTierBridgePropertyTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.numbers.bridges.TwoTierBridgeTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-mathematics.topology.FiniteCausalTriangulationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.AssociativeQuotientTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.CCDRDerivationUpgradeTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.CCDRDynamicalDerivationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.CCDRFoldChiralityAuditTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.CCDRGaugeResolutionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.CCDRHistoricalInvarianceTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.CCDRPhysicalDataValidationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.CCDRStandardModelFlowTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.CCDRStandardModelPipelineTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.CkmMixingAuditTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.DixonCommutatorClosureTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.DixonZ2GradingTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.FiniteCausalFermionSystemTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.FiniteCausalSetTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.FiniteDiracZeroModeAuditTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.FinitePropagatorAuditTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.FiniteSpectralActionAuditTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.LeftProjectionIntegrationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeAbelianGroupTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeAbelianHomomorphismTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeAdjunctionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeAdvancedAlgebraExtensionsTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeBooleanTransitionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeCategoryTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeChainEquivalenceConversionsTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeCoconeTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeCohomologicalMayerVietorisTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeConeTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeConstructiveHomologyTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeDixonZ2AlgebraTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeDynamicsTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeEquivalenceTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeExteriorTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeFiniteFunctionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeFlatAndSetTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeFunctorTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeImaginaryAlgebraTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegerLinearTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralChainConeMapTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralChainConeTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralConeElementsTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralConeEquivalenceTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralConeHomotopySolverTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralConeHomotopyTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralConeInverseTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralConeMapArithmeticTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralConeMapSpaceTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeIntegralHomologyTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeLeastSquaresTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeMarkovTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeMayerVietorisTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeMultivariateCalculusTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeNaturalTransformationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeOctonionAlgebraTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeOptimizationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativePermutationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativePolynomialChainsTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativePolynomialFormsTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativePresentedAbelianTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeQuaternionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRationalFunctionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRectangularLinearTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRelationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRelativeCapProductTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRelativeChainTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRelativeCochainTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRelativeHomologyTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRelativeSimplicialMapTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRelativeTripleMapTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeRelativeTripleTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeResidueRingTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialChainEquivalenceTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialChainHomotopySolverTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialChainHomotopyTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialChainInverseTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialChainMapClassTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialChainMapCompositionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialChainMapSpaceTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialChainMapTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialChainTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialCochainTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialCollapseSearchTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialCollapseSequenceTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialCollapseTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialCoverMapTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialHomotopyEquivalenceTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialHomotopyPathTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialHomotopyTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialIsomorphismSearchTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialMapTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialStrongCollapseTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialSubdivisionChainsTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSimplicialSubdivisionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeSpectralLinearTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeStatisticsProbabilityTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeTensorTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeTopologyTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.NativeTwistedHahnMalcevNeumannTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.OctonionDerivationAlgebraTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.OneOperandIntegrationTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.OperandOverloadTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.StandardModelElectroweakSectorTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.StandardModelGaugeModuleTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.StandardModelYukawaSectorTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.TwistedHahnMalcevNeumannStructureTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.TwoTierEmbeddingObstructionTest.xml
+?? docs/audit/evidence/task060/surefire/TEST-operations.TwoTierMultiplicationAlgebraTest.xml
+?? docs/audit/evidence/task060/verification-summary.json
+?? docs/audit/evidence/task060/verified-source-manifest.json
+?? groupimp/src/test/java/mathematics/numbers/AnisotropicCompletionExactTest.java
+?? groupimp/src/test/java/mathematics/numbers/AssociativeClosureExactTest.java
+?? groupimp/src/test/java/mathematics/numbers/CFSNonuniformExtensionExactTest.java
+?? groupimp/src/test/java/mathematics/numbers/OctonionGradedDoubleExactTest.java
+?? groupimp/src/test/java/mathematics/numbers/SelfAdjointTwoPointSpectralExactTest.java
+?? groupimp/src/test/java/mathematics/numbers/TwoTierMixedModuleSpectralExactTest.java
+?? tools/test_task060_independent.py

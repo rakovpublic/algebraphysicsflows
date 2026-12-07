@@ -118,6 +118,58 @@ public final class FiniteDiracSpectralAction implements Serializable {
         RationalMatrix defect=commutator(commutator(dirac,scalar),opposite);
         return frobenius(defect);
     }
+    /** Conditional associative two-point real even spectral model on C^4
+     * (8 real coordinates), not an algebra or matter sector derived from CCDR.
+     * States (l,r) carry pi(a) by the left label and the opposite action by r. */
+    public static RationalMatrix twoPointRepresentation(RationalComplex a,RationalComplex b) {
+        Rational[][] out=smallZero();
+        for(int r=0;r<2;r++)for(int l=0;l<2;l++)putComplex(out,2*r+l,2*r+l,l==0?a:b);
+        return new RationalMatrix(out);
+    }
+    private static Rational[][] smallZero(){Rational[][] a=new Rational[8][8];for(Rational[] row:a)Arrays.fill(row,Rational.ZERO);return a;}
+    private static void putComplex(Rational[][] a,int row,int col,RationalComplex z) {
+        a[2*row][2*col]=z.real;a[2*row][2*col+1]=z.imaginary.negate();
+        a[2*row+1][2*col]=z.imaginary;a[2*row+1][2*col+1]=z.real;
+    }
+    public static RationalMatrix twoPointRealStructure() {
+        Rational[][] a=smallZero();
+        for(int r=0;r<2;r++)for(int l=0;l<2;l++) {
+            int from=2*r+l,to=2*l+r;a[2*to][2*from]=Rational.ONE;a[2*to+1][2*from+1]=Rational.of(-1);
+        }
+        return new RationalMatrix(a);
+    }
+    public static RationalMatrix twoPointGrading() {
+        Rational[][] a=smallZero();
+        for(int r=0;r<2;r++)for(int l=0;l<2;l++)for(int p=0;p<2;p++)a[2*(2*r+l)+p][2*(2*r+l)+p]=Rational.of(l==r?1:-1);
+        return new RationalMatrix(a);
+    }
+    /** D(h)=L(h)+J L(h) J, L(h) changes only the left label.
+     * D(h)^*=D(h) for every Gaussian rational h, unlike the legacy ansatz. */
+    public static RationalMatrix twoPointDirac(RationalComplex h) {
+        Rational[][] a=smallZero();
+        RationalComplex hc=new RationalComplex(h.real,h.imaginary.negate());
+        for(int r=0;r<2;r++){putComplex(a,2*r+1,2*r,h);putComplex(a,2*r,2*r+1,hc);}
+        RationalMatrix left=new RationalMatrix(a),j=twoPointRealStructure();
+        return left.add(j.multiply(left).multiply(j));
+    }
+    /** Row [realDim,orderZeroFailures,firstOrderFailures,selfAdjoint,JD=DJ,
+     * oddGrading,Tr_real(D^2),Tr_real(D^4)]. No orientability, Poincare duality,
+     * weak doublet, CCDR selection or Standard Model claim is made. */
+    public static RationalMatrix twoPointSpectralCertificate(RationalComplex h) {
+        RationalComplex zero=new RationalComplex(Rational.ZERO,Rational.ZERO),one=new RationalComplex(Rational.ONE,Rational.ZERO),i=new RationalComplex(Rational.ZERO,Rational.ONE);
+        RationalMatrix[] algebra={twoPointRepresentation(one,zero),twoPointRepresentation(zero,one),twoPointRepresentation(i,zero),twoPointRepresentation(zero,i)};
+        RationalMatrix j=twoPointRealStructure(),d=twoPointDirac(h),gamma=twoPointGrading();int orderZero=0,firstOrder=0;
+        for(RationalMatrix a:algebra)for(RationalMatrix b:algebra) {
+            RationalMatrix opposite=j.multiply(b.transpose()).multiply(j);
+            if(!commutator(a,opposite).isZero())orderZero++;
+            if(!commutator(commutator(d,a),opposite).isZero())firstOrder++;
+        }
+        RationalMatrix square=d.multiply(d);
+        return new RationalMatrix(new Rational[][]{{Rational.of(8),Rational.of(orderZero),Rational.of(firstOrder),
+                d.equals(d.transpose())?Rational.ONE:Rational.ZERO,j.multiply(d).equals(d.multiply(j))?Rational.ONE:Rational.ZERO,
+                gamma.multiply(d).add(d.multiply(gamma)).isZero()?Rational.ONE:Rational.ZERO,square.trace(),square.multiply(square).trace()}});
+    }
+
     private static Rational frobenius(RationalMatrix matrix){
         Rational sum=Rational.ZERO;
         for(int r=0;r<matrix.rows();r++) for(int c=0;c<matrix.columns();c++) sum=sum.add(matrix.get(r,c).multiply(matrix.get(r,c)));

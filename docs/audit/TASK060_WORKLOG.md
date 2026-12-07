@@ -1,4 +1,10 @@
-# Task060 session worklog (concise, incremental)
+# Task060 session worklog
+
+## Current completed implementation batch at ce5d8c0
+
+Eight result packages, native source/test mapping and limitations are in `TASK060_MATHEMATICAL_RESULTS.md`; layer graph and nine directions in `TASK060_LAYER_CONTRACTS.md`. Current completed execution and failed development runs are in `evidence/task060/verification-summary.json`. The older open queue below is preserved as history, not a statement that current findings are absent. A complete physical SM, physical chirality, global CFS optimum and selected Higgs representation remain unresolved.
+
+## Historical preceding worklog
 
 ## Reconciliation (done)
 - Branch ccdr-derivation-audit @ 707edfc (Task060), 1 commit ahead of checkpoint 1c44b70. Working tree clean.

@@ -754,8 +754,9 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
     /** Row [derivationDim, compactDerivationDim, moduleDim, preservesModule,
      * actionImageRank, fixedSubspaceDimension, generatedSpanRank, commutantDim]
      * for the action L_a -> L_{Da} of the compact derivations on the left module
-     * endomorphism space.  The commutant entry is one exactly when the generated
-     * span is the full matrix algebra. */
+     * endomorphism space. The action-image rank is the dimension of an operator
+     * span, not a vector-space image rank. The fixed dimension is computed from
+     * the joint kernel, and the generated span is closed to stabilization. */
     public synchronized RationalMatrix derivationModuleActionCertificate() {
         if (derivationActionCertificateCache != null) return derivationActionCertificateCache;
         List<RationalMatrix> derivations = ordinaryDerivations();
@@ -774,13 +775,12 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
             actions.add(new RationalMatrix(action));
         }
         int imageRank = columnsOf(actions).rank();
-        List<RationalMatrix> words = new ArrayList<>(actions);
-        for (RationalMatrix a : actions) for (RationalMatrix b : actions) words.add(a.multiply(b));
-        int spanRank = columnsOf(words).rank();
-        int commutant = spanRank == q * q ? 1 : q * q - commutantRank(actions);
+        int spanRank = generatedAssociativeAlgebraDimension(actions);
+        int commutant = commutantBasis(actions).size();
+        int fixed = compactActionFixedProjector().rank();
         derivationActionCertificateCache = new RationalMatrix(new Rational[][]{{Rational.of(derivations.size()),
                 Rational.of(compact.size()), Rational.of(q), Rational.of(preserves), Rational.of(imageRank),
-                Rational.of(q - imageRank), Rational.of(spanRank), Rational.of(commutant)}});
+                Rational.of(fixed), Rational.of(spanRank), Rational.of(commutant)}});
         return derivationActionCertificateCache;
     }
 
@@ -790,8 +790,8 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
     // ------------------------------------------------------------------
 
     /** The 16x16 matrices of the compact derivations acting on the 16-dimensional
-     *  left-module-endomorphism space, {@code D |-> (L_a |-> L_{[D,a]})}.
-     *  This is the action whose image rank is reported by
+     *  left-module-endomorphism space, {@code D |-> (L_a |-> L_{D(a)})}.
+     *  Here [D,L_a]=L_{D(a)}; this is the action whose image rank is reported by
      *  {@link #derivationModuleActionCertificate()}. */
     public List<RationalMatrix> compactActionMatrices() {
         List<RationalMatrix> compact = compactDerivationMatrices();
@@ -815,7 +815,7 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
      *  not merely the span of generators and pairwise products. */
     public static List<RationalMatrix> generatedAssociativeAlgebraBasis(List<RationalMatrix> generators) {
         if (generators.isEmpty()) return Collections.emptyList();
-        int n = generators.get(0).rows();
+        int n = squareDimension(generators);
         RationalHomogeneousSystem span = new RationalHomogeneousSystem(n * n);
         List<RationalMatrix> basis = new ArrayList<RationalMatrix>();
         List<RationalMatrix> work = new ArrayList<RationalMatrix>();
@@ -845,12 +845,14 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
         return generatedAssociativeAlgebraBasis(generators).size();
     }
 
-    /** Kronecker product {@code A (x) B} in the column-major vectorisation
-     *  convention: {@code vec(G X) = (I (x) G) vec(X)} and
-     *  {@code vec(X G) = (G^T (x) I) vec(X)}. */
+    /** Kronecker product; skipped entries must be initialized to rational zero.
+     * Row-major v(X)[r*n+c]=X[r,c] is used everywhere below.
+     * (GX)[r,c]=sum_k G[r,k]X[k,c] implies v(GX)=(G tensor I)v(X).
+     * (XG)[r,c]=sum_k X[r,k]G[k,c] implies v(XG)=(I tensor G^T)v(X). */
     private static RationalMatrix kron(RationalMatrix a, RationalMatrix b) {
         int ar = a.rows(), ac = a.columns(), br = b.rows(), bc = b.columns();
         Rational[][] out = new Rational[ar * br][ac * bc];
+        for (Rational[] row : out) Arrays.fill(row, Rational.ZERO);
         for (int r = 0; r < ar; r++) for (int c = 0; c < ac; c++) {
             Rational av = a.get(r, c);
             if (av.signum() == 0) continue;
@@ -863,58 +865,67 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
     /** Double-centralizer certificate for the given operators.
      *  Returns rows [generatedDim, commutantDim, bicommutantDim, consistent],
      *  where consistent is 1 exactly when the bicommutant equals the generated
-     *  algebra.  Since the generated algebra is always contained in the
-     *  bicommutant, consistency reduces to equality of dimensions plus every
-     *  bicommutant basis element lying in the generated span. */
+     *  algebra (not an error flag). Generated-algebra inclusion is verified by
+     *  exact commutators. Equality then follows precisely from equal dimensions.
+     *  Empty centralizer inputs are rejected because the ambient size is unknown. */
     public static RationalMatrix bicommutantCertificate(List<RationalMatrix> generators) {
-        if (generators.isEmpty()) {
-            return new RationalMatrix(new Rational[][]{{Rational.ZERO, Rational.ZERO, Rational.ZERO, Rational.ZERO}});
-        }
-        int n = generators.get(0).rows();
-        int vars = n * n;
-        // Commutant = nullspace of X |-> GX - XG for every generator G.
-        List<Rational[]> commutantRows = new ArrayList<Rational[]>();
-        RationalMatrix identity = RationalMatrix.identity(n);
-        for (RationalMatrix g : generators) {
-            RationalMatrix left = kron(identity, g);        // vec(G X)
-            RationalMatrix right = kron(g.transpose(), identity); // vec(X G)
-            RationalMatrix diff = left.subtract(right);
-            for (int r = 0; r < diff.rows(); r++) {
-                Rational[] row = new Rational[vars];
-                for (int c = 0; c < vars; c++) row[c] = diff.get(r, c);
-                commutantRows.add(row);
-            }
-        }
-        List<RationalVector> commutant = new RationalMatrix(commutantRows.toArray(new Rational[0][])).nullspace();
-        // Bicommutant = nullspace of Y |-> C Y - Y C for every commutant basis element C.
-        List<Rational[]> bicommutantRows = new ArrayList<Rational[]>();
-        for (RationalVector v : commutant) {
-            RationalMatrix c = matrixFromVector(v, n);
-            RationalMatrix left = kron(identity, c);
-            RationalMatrix right = kron(c.transpose(), identity);
-            RationalMatrix diff = left.subtract(right);
-            for (int r = 0; r < diff.rows(); r++) {
-                Rational[] row = new Rational[vars];
-                for (int cc = 0; cc < vars; cc++) row[cc] = diff.get(r, cc);
-                bicommutantRows.add(row);
-            }
-        }
-        List<RationalVector> bicommutant = new RationalMatrix(bicommutantRows.toArray(new Rational[0][])).nullspace();
+        squareDimension(generators);
         List<RationalMatrix> generated = generatedAssociativeAlgebraBasis(generators);
-        int generatedDim = generated.size();
-        int commutantDim = commutant.size();
-        int bicommutantDim = bicommutant.size();
-        RationalHomogeneousSystem span = new RationalHomogeneousSystem(vars);
-        for (RationalMatrix g : generated) span.add(flatten(g));
-        int spanRank = span.rank();
-        int bicommutantInSpan = 0;
-        for (RationalVector v : bicommutant) {
-            RationalMatrix m = matrixFromVector(v, n);
-            if (!span.add(flatten(m))) bicommutantInSpan++;
+        List<RationalMatrix> commutant = commutantBasis(generators);
+        List<RationalMatrix> bicommutant = commutantBasis(commutant);
+        // Exact inclusion, independent of dimension comparison. A nonunital
+        // generated algebra need not equal its always-unital bicommutant.
+        for (RationalMatrix a : generated) for (RationalMatrix c : commutant)
+            if (!a.multiply(c).equals(c.multiply(a)))
+                throw new IllegalStateException("Generated algebra is not contained in bicommutant");
+        return new RationalMatrix(new Rational[][]{{Rational.of(generated.size()), Rational.of(commutant.size()),
+                Rational.of(bicommutant.size()), generated.size() == bicommutant.size() ? Rational.ONE : Rational.ZERO}});
+    }
+
+    private static int squareDimension(List<RationalMatrix> generators) {
+        if (generators.isEmpty()) throw new IllegalArgumentException("Ambient dimension requires at least one matrix (a zero matrix is allowed)");
+        int size = generators.get(0).rows();
+        for (RationalMatrix g : generators)
+            if (g.rows() != size || g.columns() != size)
+                throw new IllegalArgumentException("Generators must be square and have the same dimension");
+        return size;
+    }
+
+    /** Full centralizer, using the row-major identities documented at kron.
+     * This is also the centralizer of the full generated algebra since
+     * [X,AB]=[X,A]B+A[X,B], by induction on words and linearity. */
+    public static List<RationalMatrix> commutantBasis(List<RationalMatrix> generators) {
+        int size = squareDimension(generators);
+        RationalMatrix identity = RationalMatrix.identity(size);
+        RationalHomogeneousSystem system = new RationalHomogeneousSystem(size * size);
+        for (RationalMatrix g : generators) {
+            RationalMatrix difference = kron(g, identity).subtract(kron(identity, g.transpose()));
+            for (int r = 0; r < difference.rows(); r++) {
+                Rational[] row = new Rational[size * size];
+                for (int c = 0; c < row.length; c++) row[c] = difference.get(r, c);
+                system.add(row);
+            }
         }
-        int consistent = (bicommutantDim == generatedDim && bicommutantInSpan == bicommutantDim && spanRank == generatedDim) ? 1 : 0;
-        return new RationalMatrix(new Rational[][]{
-                {Rational.of(generatedDim), Rational.of(commutantDim), Rational.of(bicommutantDim), Rational.of(consistent)}});
+        List<RationalMatrix> out = new ArrayList<>();
+        for (RationalVector v : system.nullspace()) out.add(matrixFromVector(v, size));
+        return Collections.unmodifiableList(out);
+    }
+
+    /** Orthogonal projector onto the joint kernel, not 16 minus operator-span rank. */
+    public RationalMatrix compactActionFixedProjector() {
+        List<RationalMatrix> actions = compactActionMatrices();
+        int size = actions.get(0).rows();
+        RationalHomogeneousSystem kernel = new RationalHomogeneousSystem(size);
+        for (RationalMatrix a : actions) for (int r = 0; r < size; r++) {
+            Rational[] row = new Rational[size];
+            for (int c = 0; c < size; c++) row[c] = a.get(r, c);
+            kernel.add(row);
+        }
+        List<RationalVector> vectors = kernel.nullspace();
+        if (vectors.isEmpty()) return RationalMatrix.identity(size).scale(Rational.ZERO);
+        Rational[][] entries = new Rational[size][vectors.size()];
+        for (int r = 0; r < size; r++) for (int c = 0; c < vectors.size(); c++) entries[r][c] = vectors.get(c).get(r);
+        return new RationalMatrix(entries).columnProjector();
     }
 
     private static RationalMatrix matrixFromVector(RationalVector v, int n) {
@@ -940,6 +951,59 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
      *  left module: rows [generatedDim, commutantDim, bicommutantDim, consistent]. */
     public RationalMatrix compactActionBicommutantCertificate() {
         return bicommutantCertificate(compactActionMatrices());
+    }
+
+    /** Coefficient-space kernel of [sum c_i X_i,T]=0 for signed-permutation T.
+     * It solves for arbitrary rational combinations, rather than filtering a basis. */
+    private static void constrainCommuting(RationalHomogeneousSystem system,List<RationalMatrix> basis,RationalMatrix target) {
+        int size=target.rows(),q=basis.size();int[] image=new int[size],source=new int[size];
+        Rational[] columnSign=new Rational[size],rowSign=new Rational[size];
+        Arrays.fill(source,-1);
+        for(int c=0;c<size;c++) {
+            image[c]=-1;
+            for(int r=0;r<size;r++) if(target.get(r,c).signum()!=0) {
+                if(image[c]>=0 || source[r]>=0)throw new IllegalArgumentException("Signed permutation target required");
+                image[c]=r;source[r]=c;columnSign[c]=target.get(r,c);rowSign[r]=target.get(r,c);
+            }
+            if(image[c]<0)throw new IllegalArgumentException("Signed permutation target required");
+        }
+        for(int r=0;r<size;r++)for(int c=0;c<size;c++) {
+            Rational[] row=new Rational[q];
+            for(int k=0;k<q;k++)row[k]=basis.get(k).get(r,image[c]).multiply(columnSign[c])
+                    .subtract(rowSign[r].multiply(basis.get(k).get(source[r],c)));
+            system.add(row);
+        }
+    }
+    /** Row [compactLeftDim,JcentralizerDim,gradingCentralizerDim,
+     * DcentralizerDim,realStructureCentralizerDim,jointCentralizerDim].
+     * The central i is a linear complex structure; the spectral real structure
+     * is a different, antilinear map. [X,D]=0 tests the stabilizer of fixed D,
+     * NOT the full fluctuated gauge group. */
+    public RationalMatrix compactLeftSpectralCompatibilityCertificate() {
+        List<RationalMatrix> basis=leftModuleCompactEndomorphisms();int q=basis.size();
+        FiniteDiracSpectralAction spectral=FiniteDiracSpectralAction.model();
+        RationalMatrix[] targets={FiniteDiracSpectralAction.complexScalarMatrix(new RationalComplex(Rational.ZERO,Rational.ONE)),
+                spectral.gamma(),spectral.dirac(),spectral.realStructure()};
+        Rational[] out=new Rational[6];out[0]=Rational.of(q);
+        RationalHomogeneousSystem joint=new RationalHomogeneousSystem(q);
+        for(int i=0;i<targets.length;i++) {
+            RationalHomogeneousSystem system=new RationalHomogeneousSystem(q);
+            constrainCommuting(system,basis,targets[i]);constrainCommuting(joint,basis,targets[i]);
+            out[i+1]=Rational.of(q-system.rank());
+        }
+        out[5]=Rational.of(q-joint.rank());return new RationalMatrix(new Rational[][]{out});
+    }
+
+    /** Compact mixed semidirect algebra Der_skew(A)+L(N_left)_skew.
+     * [D,L_a]=L_{D(a)}; the unit proves the intersection is zero.
+     * Row [derivationDim,leftDim,intersection,preservesCompactLeft,sumDim]. */
+    public RationalMatrix compactMixedActionCertificate() {
+        int[] all=leftAxes(),compact=compactLeftAxes();
+        List<RationalMatrix> actions=compactActionMatrices();int preserves=1;
+        for(RationalMatrix d:actions)for(int c=0;c<all.length;c++)if(contains(compact,all[c]))
+            for(int r=0;r<all.length;r++)if(!contains(compact,all[r]) && d.get(r,c).signum()!=0)preserves=0;
+        return new RationalMatrix(new Rational[][]{{Rational.of(actions.size()),Rational.of(compact.length),Rational.ZERO,
+                Rational.of(preserves),Rational.of(actions.size()+compact.length)}});
     }
 
     private transient RationalMatrix derivationActionCertificateCache;

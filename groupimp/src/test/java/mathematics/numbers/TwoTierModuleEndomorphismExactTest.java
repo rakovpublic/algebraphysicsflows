@@ -48,7 +48,7 @@ public class TwoTierModuleEndomorphismExactTest {
   // Independent operator identity L_a L_b = L_{ab} for the first two axes.
   for(int i=0;i<2;i++) for(int j=0;j<2;j++) {
    int product=TwoTierAlgebra.productBasisIndex(axes[i],axes[j]);
-   RationalMatrix expected=leftMultiplicationForTest(product);
+   RationalMatrix expected=leftMultiplicationForTest(product).scale(Rational.of(TwoTierAlgebra.productBasisSign(axes[i],axes[j])));
    assertEquals(expected,left.get(i).multiply(left.get(j)));
   }
  }
@@ -59,6 +59,23 @@ public class TwoTierModuleEndomorphismExactTest {
   for(int c=0;c<128;c++) entries[TwoTierAlgebra.productBasisIndex(m,c)][c]=
     Rational.of(TwoTierAlgebra.productBasisSign(m,c));
   return new RationalMatrix(entries);
+ }
+
+ @Test public void arbitraryRationalCombinationsAndAllNuclearCompositionSignsAreExact() {
+  List<RationalMatrix> left=MODEL.leftModuleEndomorphisms(),right=MODEL.rightModuleEndomorphisms();
+  RationalMatrix l=left.get(0).scale(Rational.ZERO),r=l;
+  int[] axes=new int[16];int k=0;for(int i=0;i<128;i++)if(TwoTierAlgebra.isLeftNuclearBasisElement(i))axes[k++]=i;
+  for(int i=0;i<16;i++) {
+   Rational coefficient=Rational.of(i%2==0?i+1:-i-1,i+2);
+   l=l.add(left.get(i).scale(coefficient));r=r.add(right.get(i).scale(coefficient));
+  }
+  assertTrue(MODEL.isLeftModuleElement(l));assertTrue(MODEL.isRightModuleElement(r));
+  for(int a:axes)for(int b:axes)for(int c=0;c<128;c++) {
+   int bc=TwoTierAlgebra.productBasisIndex(b,c),ab=TwoTierAlgebra.productBasisIndex(a,b);
+   assertEquals(TwoTierAlgebra.productBasisIndex(a,bc),TwoTierAlgebra.productBasisIndex(ab,c));
+   assertEquals(TwoTierAlgebra.productBasisSign(b,c)*TwoTierAlgebra.productBasisSign(a,bc),
+     TwoTierAlgebra.productBasisSign(a,b)*TwoTierAlgebra.productBasisSign(ab,c));
+  }
  }
 
  @Test public void rightModuleAndBimoduleClassesAreDistinctAndBimodulesEqualTheCentre() {
@@ -100,12 +117,12 @@ public class TwoTierModuleEndomorphismExactTest {
    assertEquals(a.scale(Rational.of(-1)),a.transpose());
  }
 
- @Test public void compactDerivationsPreserveTheLeftModuleButActWithATenDimensionalFixedSpace() {
-  assertEquals(m(new long[][]{{26,13,16,1,6,10,18,24}}),MODEL.derivationModuleActionCertificate());
-  // Action image 6, fixed subspace 16-6=10; the generated algebra is only
-  // 18-dimensional and its commutant is 24-dimensional, so the compact
-  // derivation algebra does not act irreducibly on the module action space.
-  assertEquals(16,6+10);
+ @Test public void compactDerivationsPreserveTheLeftModuleButActWithAFourDimensionalFixedSpace() {
+  assertEquals(m(new long[][]{{26,13,16,1,6,4,18,24}}),MODEL.derivationModuleActionCertificate());
+  // Six is the rank of D -> D|nucleus, NOT the joint vector-image rank.
+  // The joint fixed space has dimension four; the active subspace has dimension twelve.
+  assertEquals(4,MODEL.compactActionFixedProjector().rank());
+  assertEquals(m(new long[][]{{18,24,19,0}}),MODEL.compactActionBicommutantCertificate());
  }
 
  @Test public void everyNewOperationRunsThroughTheNativeTypedEngine() {
@@ -125,5 +142,7 @@ public class TwoTierModuleEndomorphismExactTest {
   RationalMatrix action=math.twoTierOperators.algebra().buildAlgebraItem(MODEL)
     .<RationalMatrix>performAlgebraTransfer("derivation-module-action-certificate").perform().getResult();
   assertEquals(MODEL.derivationModuleActionCertificate(),action);
+  assertEquals(MODEL.compactActionBicommutantCertificate(),algebraflow.imp.TwoTierFlow.compactActionCertificate(math,MODEL).<RationalMatrix>collectAlgebraItems().get(0).getResult());
+  assertEquals(MODEL.compactActionFixedProjector(),algebraflow.imp.TwoTierFlow.compactActionFixedProjector(math,MODEL).<RationalMatrix>collectAlgebraItems().get(0).getResult());
  }
 }

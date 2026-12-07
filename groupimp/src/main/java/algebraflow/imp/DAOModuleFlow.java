@@ -10,6 +10,10 @@ import java.util.List;
 /** Typed entry point delegating execution entirely to the existing AlgebraFlow engine. */
 public final class DAOModuleFlow {
     private DAOModuleFlow() { }
+    public static IAlgebraFlow<RationalMatrix> gradedOctonionDouble(ConcreteMathematics math) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName())
+                .performAlgebraTransfer("O(Q).octonion-graded-complex-double-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> complexification(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metric) {
         return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
                 .performLeftProjectionOperation("complexification-certificate",metric);

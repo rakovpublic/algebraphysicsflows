@@ -1,5 +1,24 @@
 # SM_DERIVATION_PROGRESS
 
+## Authoritative current Task060 status — input ce5d8c0
+
+Source/results: `docs/audit/TASK060_MATHEMATICAL_RESULTS.md`. Framework contracts and nine directions: `docs/audit/TASK060_LAYER_CONTRACTS.md`. Current execution and independent path/layer statuses: `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json`; completed test evidence: `docs/audit/evidence/task060/verification-summary.json`. The older Active status/checklists below are historical.
+
+- [x] Live branch and actual source reconciled; provisioned Temurin17/Maven3.9.11 verified after fixing JAVA_HOME/PATH.
+- [x] Task060 sparse Kronecker/null/vectorisation defects repaired; independent small-matrix and native full-closure/centralizer tests.
+- [x] Fixed-space error corrected: 4, not 10. Nonunital closure/commutant/bicommutant dimensions 18/24/19; identity-adjoined equality is 19/24/19.
+- [x] Native mixed product-compatible action and spectral coefficient-space constraints; scoped mixed-class colour obstruction.
+- [x] Actual octonion opposite-volume graded double and central complexification; no physical chirality claim.
+- [x] Nonuniform CFS descent disproves local optimality of the previous witness; 20-point competitors improve both finite witness functionals and, after continued shell-mass optimization, the full transition upper bound to C20*=1.7857905666... (restricted-family infimum); native rational cap86849579693/48620250000<1.8.
+- [x] Self-adjoint conditional two-point real even spectral example with explicit inner fluctuation and covariance; no SM Higgs claim.
+- [x] Anisotropic weighted-box Euler–Lagrange equations, sharp bound and stability under supplied tensions; no fold-axis claim.
+- [x] Existing native registry/MathTool/typed-flow architecture preserved; 17 additive registrations, 2085 operations/83 owners.
+- [ ] Foundation-selected physical spinors/matter/gauge/global group/chirality/hypercharge and full derived-spectrum anomalies.
+- [ ] Selected SM finite algebra, Higgs doublet/Yukawa/mixing and continuum/gravity/RG/cosmological maps.
+
+**Zero complete physical Standard Model derivations.** Final verification is reported only from completed command logs/XML, not from this checklist.
+
+
 ## Active status — 2026-12-07
 
 Baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214. Baseline 1,219-test Maven verification reproduced. Current exact changes/proofs and final execution are in `docs/audit/GEMMA_PROGRESS.md` (single active checkpoint).

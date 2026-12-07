@@ -17,7 +17,7 @@ import java.util.*;
  * {@code omega = L_1 L_2 ... L_7} equals {@code -1}.  The generated algebra is
  * all of {@code End(O)} (dimension 64 over Q) with one-dimensional commutant,
  * and the left nucleus is one-dimensional.  Therefore the real octonion
- * left-regular spinor module is a single irreducible <em>chiral</em> half of
+ * left-regular spinor module is a single irreducible volume-sign component of
  * {@code Cl(0,7)}, it carries no non-trivial chirality grading, and no real
  * complex structure commutes with the octonion Clifford action.  An internal
  * complex structure and a non-trivial chirality grading therefore cannot both
@@ -141,6 +141,60 @@ public final class OctonionSpinorModule {
             frontier = next;
         }
         return span.rank();
+    }
+
+    /** Opposite-volume graded double G_i=diag(L_i,-L_i), with optional
+     * realification of its central complexification. The latter repeats each
+     * real coordinate as (real,imaginary), without changing octonion products. */
+    public static List<RationalMatrix> gradedDoubleGenerators(boolean complexified) {
+        List<RationalMatrix> out=new ArrayList<>();
+        for(RationalMatrix g:cliffordGenerators()) {
+            Rational[][] a=zeros(16);
+            for(int r=0;r<8;r++)for(int c=0;c<8;c++) {a[r][c]=g.get(r,c);a[r+8][c+8]=g.get(r,c).negate();}
+            out.add(complexified?realify(new RationalMatrix(a)):new RationalMatrix(a));
+        }
+        return Collections.unmodifiableList(out);
+    }
+    public static RationalMatrix gradedDoubleGrading(boolean complexified) {
+        Rational[][] a=zeros(16);
+        for(int i=0;i<8;i++){a[i][i+8]=Rational.ONE;a[i+8][i]=Rational.ONE;}
+        return complexified?realify(new RationalMatrix(a)):new RationalMatrix(a);
+    }
+    /** Central i on the 32-real-dimensional complexified opposite-volume double. */
+    public static RationalMatrix gradedDoubleComplexStructure() {
+        Rational[][] a=zeros(32);
+        for(int i=0;i<16;i++){a[2*i+1][2*i]=Rational.ONE;a[2*i][2*i+1]=Rational.of(-1);}
+        return new RationalMatrix(a);
+    }
+    private static Rational[][] zeros(int n){Rational[][] a=new Rational[n][n];for(Rational[] row:a)Arrays.fill(row,Rational.ZERO);return a;}
+    private static RationalMatrix realify(RationalMatrix g) {
+        Rational[][] a=zeros(2*g.rows());
+        for(int r=0;r<g.rows();r++)for(int c=0;c<g.columns();c++)a[2*r][2*c]=a[2*r+1][2*c+1]=g.get(r,c);
+        return new RationalMatrix(a);
+    }
+    /** Row [realDimension, CliffordFailures, gradingFailures, complexFailures,
+     * volumeMinusRank, volumePlusRank]. This is an algebraic graded module,
+     * NOT a Weyl representation of Lorentz spacetime or a chirality selector. */
+    public static RationalMatrix gradedComplexDoubleCertificate() {
+        List<RationalMatrix> gs=gradedDoubleGenerators(true);int n=32;
+        RationalMatrix identity=RationalMatrix.identity(n),gamma=gradedDoubleGrading(true),j=gradedDoubleComplexStructure();
+        int clifford=0,grading=0,complex=0;
+        if(!gamma.multiply(gamma).equals(identity))grading++;
+        if(!j.multiply(j).equals(identity.scale(Rational.of(-1))))complex++;
+        if(!j.multiply(gamma).equals(gamma.multiply(j)))complex++;
+        RationalMatrix volume=identity;
+        for(int i=0;i<7;i++) {
+            RationalMatrix g=gs.get(i);volume=volume.multiply(g);
+            if(!gamma.multiply(g).add(g.multiply(gamma)).isZero())grading++;
+            if(!j.multiply(g).equals(g.multiply(j)))complex++;
+            for(int k=0;k<7;k++) {
+                RationalMatrix residual=g.multiply(gs.get(k)).add(gs.get(k).multiply(g));
+                if(i==k)residual=residual.add(identity.scale(Rational.of(2)));
+                if(!residual.isZero())clifford++;
+            }
+        }
+        return new RationalMatrix(new Rational[][]{{Rational.of(n),Rational.of(clifford),Rational.of(grading),Rational.of(complex),
+                Rational.of(identity.subtract(volume).rank()),Rational.of(identity.add(volume).rank())}});
     }
 
     private static Rational[] flatten(RationalMatrix matrix) {

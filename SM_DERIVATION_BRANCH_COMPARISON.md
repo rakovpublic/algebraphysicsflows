@@ -1,5 +1,52 @@
 # SM_DERIVATION_BRANCH_COMPARISON.md
 
+## Authoritative Task060 comparison — input ce5d8c0, uncommitted extension
+
+Current ordering is CDT/CST/CFS–DA/O, then CDT/CST/CFS–Two-Tier. All six physical derivations remain **IN_PROGRESS** and incomplete. `TASK060_MATHEMATICAL_RESULTS.md` and `TASK060_LAYER_CONTRACTS.md` give proofs, explicit transfer maps, missing assumptions and evidence. The machine-readable matrix is `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json`. Earlier tables below are historical and retain obsolete numbering/status vocabularies.
+
+| Path | Geometry | Native algebra | Spinor/internal | Gauge/matter/chirality/Y | CFS extension |
+|---|---|---|---|---|---|
+| CDT–DA/O | EXACT_COMPUTATION finite strip, physical limit open | EXACT_COMPUTATION actual O | CONDITIONAL graded complex double, no spacetime map | IN_PROGRESS, not selected | NOT_APPLICABLE |
+| CST–DA/O | EXACT_COMPUTATION finite order, continuum open | EXACT_COMPUTATION actual O | CONDITIONAL same internal object, independent CST map missing | IN_PROGRESS, not selected | NOT_APPLICABLE |
+| CFS–DA/O | EXACT_COMPUTATION finite measure, vacuum open | EXACT_COMPUTATION actual O | CONDITIONAL internal extension, CFS map missing | IN_PROGRESS, not selected | EXACT_COMPUTATION nonuniform descent and 20-point competitor |
+| CDT–Two-Tier | EXACT_COMPUTATION finite strip only | EXACT_COMPUTATION actual 128D product | IN_PROGRESS physical map absent | IN_PROGRESS; Der+left/right-nuclear class OBSTRUCTED for colour | NOT_APPLICABLE |
+| CST–Two-Tier | EXACT_COMPUTATION finite order only | EXACT_COMPUTATION actual 128D product | IN_PROGRESS physical map absent | IN_PROGRESS; same specified internal class OBSTRUCTED | NOT_APPLICABLE |
+| CFS–Two-Tier | EXACT_COMPUTATION finite measure, vacuum open | EXACT_COMPUTATION actual 128D product | IN_PROGRESS physical map absent | IN_PROGRESS; same specified internal class OBSTRUCTED | EXACT_COMPUTATION base-measure result only |
+
+### Layer matrix: quantum geometry, encoding and gravity
+
+CONDITIONAL means a stated contract under additional data, not an implemented positive compatibility theorem. NOT_STARTED means no actual microscopic map/computation was completed. All actual continuum limits remain NOT_STARTED.
+
+| Path | GFT/EPRL/other amplitudes | TGFT-RG | TN/HaPPY | CDT+TN route as named | EG |
+|---|---|---|---|---|---|
+| CDT–DA/O | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_STARTED |
+| CST–DA/O | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_APPLICABLE | NOT_STARTED |
+| CFS–DA/O | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_APPLICABLE | NOT_STARTED |
+| CDT–Two-Tier | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_STARTED |
+| CST–Two-Tier | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_APPLICABLE | NOT_STARTED |
+| CFS–Two-Tier | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_APPLICABLE | NOT_STARTED |
+
+### Layer matrix: effective action, scale, cosmology and optional sectors
+
+| Path | SSM | AS | LGT | RVM | AQN | Evaporation | Eternal attractor | DCNk>4 | Dark-Cone | Geometry completion |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CDT–DA/O | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_STARTED | NOT_STARTED | CONDITIONAL |
+| CST–DA/O | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_STARTED | NOT_STARTED | CONDITIONAL |
+| CFS–DA/O | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_STARTED | NOT_STARTED | CONDITIONAL |
+| CDT–Two-Tier | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_STARTED | NOT_STARTED | CONDITIONAL |
+| CST–Two-Tier | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_STARTED | NOT_STARTED | CONDITIONAL |
+| CFS–Two-Tier | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | CONDITIONAL | NOT_STARTED | NOT_STARTED | CONDITIONAL |
+
+SSM has a newly implemented self-adjoint **supplied C+C control model**, not a derived finite algebra in any row. Geometry has a newly proved weighted-box shape theorem under supplied tensions, not a physical fold selector. No endpoint is selected; the two conditional laws are alternatives, not simultaneous outcomes. The nine resolution directions are separately tracked for every path in the status JSON and individually derived/scoped in `TASK060_LAYER_CONTRACTS.md`.
+
+### Explicit transfer records
+
+1. CDT–DA/O → CST–DA/O / CFS–DA/O: identity on the specified octonion Clifford module only, preserving G_i, Γ, J_C. Foundation spin structure, action and endpoint data change and have **no transfer proof**.
+2. CDT–Two-Tier → CST–Two-Tier / CFS–Two-Tier: identity on the actual internal multiplication table and defining operator equations only; the finite closure/no-go theorem is foundation-independent under those identical hypotheses. No causal geometry/dynamics is transferred.
+3. CFS–DA/O → CFS–Two-Tier (and reverse): identity on the base Hermitian measure preserves S,B,V,T; internal representations/couplings are not preserved or identified. Exact proof is the absence of internal-algebra dependence in those base functionals.
+4. DA/O ↔ Two-Tier: no multiplicative algebra identification; the historical additive fold is not such a map. No matter/spinor conclusion is transported.
+
+
 ## Active comparison — 2026-12-07
 
 Baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214. The table below is historical finite-component classification; its old path numbering is not the mandate's current order. Current ordering is CDT/CST/CFS–DA/O followed by CDT/CST/CFS–Two-Tier.

@@ -1,4 +1,6 @@
-# Autonomous CCDR research ledger — Task059
+# Autonomous CCDR research ledger
+
+Current appended session: **Task060 at ce5d8c0**, see the final section and authoritative status JSON. The Task059 material below is preserved as historical input; its HEAD, source state and resume instructions are not current.
 
 ## Immutable input and rules
 
@@ -175,3 +177,43 @@ into interchangeable branches.
    `git diff --check`. Record exact counts.
 6. Continue with priority 4 (non-derivation module actions), priority 1/2 (spinor map) and priority 3 (full
    CFS measure). Do not claim SM derivation.
+
+---
+
+## Task060 autonomous implementation session — 2026-12-07
+
+### Reconciliation and history corrections
+
+Live branch input/final committed HEAD `ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3`, parent `707edfc11f9594d3df49e6bd2d7ea6f608327234`. Fresh clean isolated clone; own changes deliberately uncommitted. No commit/push/merge/reset/history alteration. Source and reproducible tests supersede stale Task059 status and Task060 print-only claims. Prior Task058/059 classifications are inputs, not new discoveries. The historical line above giving crossing polynomial `8q^4-4q^3-2q+1` is a transcription error; the actual Task058 proof/curve gives `8q^4-4q^2-2q+1`.
+
+Temurin17.0.21.1 and Maven3.9.11 are provisioned; JAVA_HOME/PATH must be set explicitly. Native Java8 compile target retained. Final verification is performed on a byte-identical fast local snapshot because the mounted workspace has high source-open latency; source-hash comparison and exact commands are in the evidence. No manual javac or alternate engine.
+
+### Completed packages
+
+1. **Corrected/reproduced:** rational-zero Kronecker initialization, row-major equations and full closure; actual nonunital algebra/commutant/bicommutant 18/24/19, equality false. Identity-adjoined row 19/24/19/equality true. Fixed space **4**, not the erroneous 10 obtained by subtracting operator-span rank. New fixed projector and independent equations/oracle. P5 finite result.
+2. **New:** compact mixed Der+left-nuclear algebra dimension21, invariant product-compatible class, unit-trivial intersection; extension no-su(3) theorem also covering right nuclear actions under the verified two-sided nucleus equality. P3 certificate/P4 scoped theorem. Does not exclude all non-derivation actions.
+3. **New:** full coefficient-space compact-left centralizers of complex i, grading, fixed Dirac and real structure: 8,8,4,4 with joint3; P5 finite equations. Fixed-D stabilizer is not the full fluctuated gauge group.
+4. **New:** opposite-volume octonion double and 32-real-dimensional central complexification admitting commuting complex structure plus anticommuting grading; exact native/Fano checks. Minimal32 within real Cl(0,7) modules with these structures, not physical Weyl selection.
+5. **New:** exact nonuniform 18-point weight descent with d from the results report, S2=-33853/1764 and B2=2S2. Strict descent of both at the old cap, so that witness is not a local weight minimum. New general Hermitian fixed-support weight jet supports unequal traces/radii.
+6. **New:** 20-point shell+cube competitor first lowers both old witness functionals. Continued shell-mass optimization at e=227/250 gives S=82671739/496125000<1/6 and B=86849579693/48620250000<1.8, improving the old1.82177698 analytical cap upper bound. The exact20-support threshold infimum uses e*=(3697+sqrt24924481)/9572 and C20*=1/3+4(1/12+1009e*/1764)^2≈1.7857905666; hence7/12≤C_transition≤C20*. Native400-pair and independent Fraction checks; not an exact global transition or vacuum.
+7. **New conditional spectral control:** supplied C+C real even first-order model, genuine self-adjoint inner fluctuation D(h), gauge covariance and Tr_real D2=16|h|2, Tr_real D4=64|h|4. Relative U(1) only, singular intersection form, not a CCDR-derived finite algebra or SM Higgs. Legacy non-self-adjoint ansatz not reused.
+8. **New conditional geometry:** weighted-box sharp bound, unique aspect-ratio stationary shape and positive constrained Hessian; physical tensions and fold-axis/chirality selector remain missing.
+9. **Layer audit:** dependency-aware graph, separate foundation contracts and all nine resolution directions, with actual equations and precise missing inputs. Bare-core internal-sector underdetermination and finite-size spectral-dimension obstruction scoped explicitly. These are not implemented GFT/EG/AS/cosmological dynamics.
+
+Full proofs/definitions/limitations/source/test mapping: `TASK060_MATHEMATICAL_RESULTS.md`. Contracts and nine directions: `TASK060_LAYER_CONTRACTS.md`.
+
+### Software and verification record
+
+Seventeen additive registered operations in existing owners; runtime2085 operations/83 owners and coverage2575 concepts/112 domains/9 extensions. Existing Rational, RationalMatrix, homogeneous solver, builders, MathTool and typed facades preserved. Six new test classes; print-only ProbeTask060Test converted to three assertion tests, old module test strengthened with rational combinations, composition signs and new centralizers. Final counts/exits/timings/source hashes are the completed evidence in `evidence/task060/verification-summary.json`; Python discovery78 tests and104 reference fixtures independently checked. Failed development runs are retained, not hidden: unsigned pre-existing nuclear-product assertion, then two A×B→C tests initially calling the A×B→B dispatcher/unqualified operation names, corrected without changing the engine. A full development run1376 tests/2 dispatch errors is preserved; clean flow smoke tests pass, followed by a fresh full clean run. A superseded second full run was interrupted only to add the stronger CFS witness regression; no success is claimed for that interrupted run.
+
+### Scope and independent paths
+
+All six physical paths remain incomplete. Shared internal equations require identical native inputs; no spacetime theorem is transferred between CDT/CST/CFS. New CFS measure results transfer only through identity on the base measure between its DA/O and Two-Tier tensor extensions. The source/status records distinguish every physical acceptance item and framework alternative. χ→1 core retained; forbidden branch substitution unused. No supplied gauge/matter/charge/mixing table is promoted to a derivation.
+
+### Current continuation
+
+Use the Task060 result/status files, not the historical Task059 resume section. Priorities: physical admissibility outside Der+nuclear actions; independent foundation spinor/internal/endpoint maps; CFS nonuniform cap critical-cone/support/operator problem; derived associative finite spectral algebra/matter; physical anisotropy/boundary law; actual amplitude/scale/gravity/cosmological maps. Do not repeat completed classifications or call the Standard Model derived.
+
+### Completed Task060 verification
+
+Native clean verify SUCCESS: 1376 tests, 172 suites,0 failures/errors/skips, runtime17:52 min, completed2026-12-07T17:27:22Z. Python78 and all reference/catalog/coverage checks pass. Source snapshot601/601 identical. See evidence/task060/verification-summary.json; prior development failures remain recorded.

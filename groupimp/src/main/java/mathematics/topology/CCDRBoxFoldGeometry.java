@@ -61,6 +61,27 @@ public final class CCDRBoxFoldGeometry implements Serializable {
         int n=extents.dimension(),m=n-1;Rational[] out=new Rational[n];
         Arrays.fill(out,Rational.of(2*m).pow(m));return new RationalVector(out);
     }
+    /** Supplied positive orientation tensions gamma_i, fixed-volume box family.
+     * F=2V sum_i gamma_i/ell_i; AM-GM proves F^n/V^(n-1)>=(2n)^n prod gamma.
+     * Equality and the log-volume Euler-Lagrange equation hold exactly when
+     * gamma_i/ell_i is constant. This selects aspect ratios, not a fold axis,
+     * and does not derive the supplied tensions from CCDR.
+     * Row [V,F,rootFreeScore,sharpLowerBound,gap,stationary]. */
+    public RationalMatrix anisotropicCompletionCertificate(RationalVector tensions) {
+        int n=extents.dimension();
+        if(tensions.dimension()!=n)throw MathFailure.invalid("One positive tension per extent required");
+        Rational volume=Rational.ONE,sum=Rational.ZERO,product=Rational.ONE,ratio=null;boolean stationary=true;
+        for(int i=0;i<n;i++) {
+            Rational g=tensions.get(i);if(g.signum()<=0)throw MathFailure.invalid("Strictly positive tensions required");
+            Rational q=g.divide(extents.get(i));
+            if(ratio==null)ratio=q;else if(!ratio.equals(q))stationary=false;
+            volume=volume.multiply(extents.get(i));sum=sum.add(q);product=product.multiply(g);
+        }
+        Rational area=volume.multiply(sum).multiply(Rational.of(2));
+        Rational score=area.pow(n).divide(volume.pow(n-1)),lower=Rational.of(2*n).pow(n).multiply(product),gap=score.subtract(lower);
+        if(gap.signum()<0 || (gap.signum()==0)!=stationary)throw new IllegalStateException("Anisotropic AM-GM certificate failed");
+        return new RationalMatrix(new Rational[][]{{volume,area,score,lower,gap,stationary?Rational.ONE:Rational.ZERO}});
+    }
     /** All exact minimizers, including ties, encoded by 0/1 indicators. */
     public RationalVector minimizers() {
         RationalMatrix s=scores(); Rational best=s.get(0,2);

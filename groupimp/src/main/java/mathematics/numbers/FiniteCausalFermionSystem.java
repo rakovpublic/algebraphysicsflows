@@ -170,6 +170,29 @@ public final class FiniteCausalFermionSystem implements Serializable {
         for(int i=0;i<size();i++) for(int j=0;j<size();j++) h[i][j]=lagrangian(i,j).multiply(Rational.of(2));
         return new RationalMatrix(h);
     }
+    /** Exact fixed-support weight polynomial. Rows S,B,V,T; columns t^0,t^1,t^2
+     * for w_i(t)=w_i+t*d_i. Valid for arbitrary Hermitian supports, unequal traces
+     * and radii. Positivity of weights and the cap must be checked separately;
+     * this operation does not claim stationarity or a global minimum. */
+    public RationalMatrix hermitianWeightJet(mathematics.linear.RationalVector direction) {
+        if(direction.dimension()!=size()) throw mathematics.core.MathFailure.invalid("One weight tangent per atom required");
+        Rational[][] out=new Rational[4][3];
+        for(Rational[] row:out) Arrays.fill(row,Rational.ZERO);
+        for(int i=0;i<size();i++) {
+            Rational wi=weight(i),di=direction.get(i),trace=hermitianOperator(i).trace().real;
+            out[2][0]=out[2][0].add(wi);out[2][1]=out[2][1].add(di);
+            out[3][0]=out[3][0].add(wi.multiply(trace));out[3][1]=out[3][1].add(di.multiply(trace));
+            for(int j=0;j<size();j++) {
+                Rational[] coefficients={wi.multiply(weight(j)),di.multiply(weight(j)).add(wi.multiply(direction.get(j))),di.multiply(direction.get(j))};
+                Rational l=lagrangian(i,j),b=spectralWeightSumSquared(i,j);
+                for(int k=0;k<3;k++) {
+                    out[0][k]=out[0][k].add(coefficients[k].multiply(l));
+                    out[1][k]=out[1][k].add(coefficients[k].multiply(b));
+                }
+            }
+        }
+        return new RationalMatrix(out);
+    }
     /** Six Pauli attaining projectors; not full unrestricted global minimization. */
     public static FiniteCausalFermionSystem hermitianRankOneMinimum(Rational volume,Rational trace) {
         if(volume.signum()<=0 || trace.signum()<0) throw mathematics.core.MathFailure.invalid("Require V>0,T>=0");

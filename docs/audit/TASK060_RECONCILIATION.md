@@ -1,4 +1,10 @@
-# Task060 reconciliation (working checkpoint, not a historical report)
+# Task060 reconciliation
+
+## Current reconciled extension
+
+Input/final committed HEAD is `ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3` (parent707edfc); the source extension is deliberately uncommitted. The old707edfc checkpoint below describes the preceding session. Full checked mathematical findings and exact execution are now `TASK060_MATHEMATICAL_RESULTS.md`, `AUTONOMOUS_RESEARCH_STATUS.json` and `evidence/task060/verification-summary.json`. Null Kronecker entries/vectorisation repaired, fixed-space10 corrected to4, closure/centralizer/bicommutant18/24/19 verified, print-only probe replaced, native operations registered. No remote/history writes.
+
+## Historical working checkpoint
 
 ## Branch/HEAD state (verified this session)
 

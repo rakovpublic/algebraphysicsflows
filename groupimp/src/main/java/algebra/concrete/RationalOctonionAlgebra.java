@@ -50,6 +50,16 @@ public final class RationalOctonionAlgebra extends ConcreteAlgebra<RationalOcton
                 ignored -> Rational.of(mathematics.numbers.OctonionSpinorModule.cliffordCommutantDimension()));
         unary("octonion-left-nucleus-dimension",rationals.unit(),rationals.algebra(),false,
                 ignored -> Rational.of(mathematics.numbers.OctonionSpinorModule.octonionLeftNucleusDimension()));
+        unaryFlat("octonion-graded-double-generators",rationals.unit(),matrices.algebra(),false,
+                ignored -> OctonionSpinorModule.gradedDoubleGenerators(false));
+        unaryFlat("octonion-graded-complex-double-generators",rationals.unit(),matrices.algebra(),false,
+                ignored -> OctonionSpinorModule.gradedDoubleGenerators(true));
+        unary("octonion-graded-complex-double-grading",rationals.unit(),matrices.algebra(),false,
+                ignored -> OctonionSpinorModule.gradedDoubleGrading(true));
+        unary("octonion-graded-double-complex-structure",rationals.unit(),matrices.algebra(),false,
+                ignored -> OctonionSpinorModule.gradedDoubleComplexStructure());
+        unary("octonion-graded-complex-double-certificate",rationals.unit(),matrices.algebra(),true,
+                ignored -> OctonionSpinorModule.gradedComplexDoubleCertificate());
         unary("from-left-multiplication-matrix",matrices.algebra(),algebra(),true,RationalOctonion::fromLeftMultiplicationMatrix);
         constant("zero",RationalOctonion.ZERO); constant("one",RationalOctonion.ONE);
         constant("i",RationalOctonion.I); constant("j",RationalOctonion.J); constant("k",RationalOctonion.K);

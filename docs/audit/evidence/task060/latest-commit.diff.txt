@@ -1,0 +1,231 @@
+diff --git a/docs/audit/TASK060_RECONCILIATION.md b/docs/audit/TASK060_RECONCILIATION.md
+new file mode 100644
+index 0000000..24fb88a
+--- /dev/null
++++ b/docs/audit/TASK060_RECONCILIATION.md
+@@ -0,0 +1,28 @@
++# Task060 reconciliation (working checkpoint, not a historical report)
++
++## Branch/HEAD state (verified this session)
++
++- Branch: `ccdr-derivation-audit`, tracked, up to date with `origin/ccdr-derivation-audit`.
++- HEAD: `707edfc11f9594d3df49e6bd2d7ea6f608327234` ("upd"), one commit ahead of the Task059 checkpoint `1c44b70`.
++- Working tree: clean. Nothing committed/uncommitted by this session yet.
++- The Task060 commit `707edfc` added 8 files (+857 lines): `OctonionSpinorModule.java`, `TwoTierAssociatorOperatorAlgebra.java` (+353), `TwoTierAlgebra.java` (+64), `RationalOctonionAlgebra.java` (+14), `TwoTierAssociatorRegistration.java` (+8), plus `OctonionSpinorModuleExactTest.java`, `TwoTierModuleEndomorphismExactTest.java`, `ProbeTask060Test.java`.
++
++## Ledger/status state (STALE)
++
++- `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` and `AUTONOMOUS_RESEARCH_STATUS.json` still record Task059 at HEAD `2ad883f...`. They do NOT reflect `707edfc`/Task060.
++- The historical gauge-audit source classes (`RestrictedColorStabilizer`, `HistoricalWeakSector`, `DiracGaugeCompatibility`, `DerivedGaugeObstruction`, `HistoricalIdealInvariance`, `WittGaugeAction`) and `CCDRGaugeResolutionTest` ARE present and tracked on the current branch (the master audit material is already here); only the report narrative `docs/CCDR_SM_DERIVATION_VERIFICATION_REPORT.md` on `master` at `2dda921` is not merged.
++
++## Task060 open items noted in the source (to be acted on)
++
++1. `ProbeTask060Test` is print-only: convert to assertions or remove.
++2. `derivationModuleActionCertificate()` computes `generatedSpanRank` from generators + pairwise products only (reports 18); the full associative-algebra closure must be computed and checked for stability; the reported commutant (24) is the centralizer of the generators and must be re-checked against the true generated algebra.
++3. No test yet verifies the full linear solution space of the module/bimodule identities for arbitrary linear combinations, closure under composition/commutator beyond the certified rows, invariant subspaces, J-compatible structures, or matter-module compatibility.
++4. No test connects the product-compatible actions to the historical gauge obstructions (weak doublet, singlet, colour/hypercharge, Dirac compatibility, anomalies).
++
++## Decisions for this session
++
++- Preserve the CCDR hard core chi -> 1; no oscillating-crystallisation substitution.
++- Do not repeat Task058/059/060 committed classifications; use them as constraints.
++- Investigate whether Task060 product-compatible actions overcome the historical gauge-audit failures; prove the obstruction if they cannot.
++- Extend the existing Algebra -> registered operation -> MathTool -> typed flow architecture only where genuinely required.
++- Create a Task060 results report; preserve Task059 history.
+diff --git a/docs/audit/TASK060_WORKLOG.md b/docs/audit/TASK060_WORKLOG.md
+new file mode 100644
+index 0000000..cf05862
+--- /dev/null
++++ b/docs/audit/TASK060_WORKLOG.md
+@@ -0,0 +1,22 @@
++# Task060 session worklog (concise, incremental)
++
++## Reconciliation (done)
++- Branch ccdr-derivation-audit @ 707edfc (Task060), 1 commit ahead of checkpoint 1c44b70. Working tree clean.
++- Task060 source committed: OctonionSpinorModule, TwoTierAssociatorOperatorAlgebra (+353), TwoTierAlgebra, RationalOctonionAlgebra, TwoTierAssociatorRegistration + 3 tests.
++- Historical gauge-audit classes present & tracked: RestrictedColorStabilizer, HistoricalWeakSector, DiracGaugeCompatibility, DerivedGaugeObstruction, HistoricalIdealInvariance, WittGaugeAction, CCDRGaugeResolutionTest.
++- Ledger/status JSON still stale (Task059 @ 2ad883f). Must create Task060 report + update status.
++
++## Open item from §6.2 to resolve
++- derivationModuleActionCertificate() reports generatedSpanRank=18 from generators+pairwise products only; full associative-algebra closure must be computed & stabilized; commutant=24 must be re-checked against true generated algebra. (T1)
++
++## Core mathematical priorities
++- T2: compact product-compatible actions -> module decomposition: doublets + singlets + u(1) weights (weak candidate).
++- T3: Dirac compatibility of compact actions with FiniteDiracSpectralAction gamma/D/J (obstruction test).
++- T4: no SU(3) colour in product-compatible actions (u(1)^2+su(2)^2) and none in Der(A) (Task059) => no joint SU(3)xSU(2)xU(1) from Two-Tier alone (obstruction).
++- DA/O: octonion complexification + chirality (volume element sectors), doubled module.
++- CFS: nonuniform/non-cyclic variational extension.
++- ProbeTask060Test: convert print-only to assertions or remove.
++- Ledger: TASK060 report + status update.
++
++## Results (filled in as proved/computed)
++(none yet)
+diff --git a/groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java b/groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java
+index f0786d7..c4a31c7 100644
+--- a/groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java
++++ b/groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java
+@@ -784,6 +784,164 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
+         return derivationActionCertificateCache;
+     }
+ 
++    // ------------------------------------------------------------------
++    // Task060 follow-up: full associative closure and double centralizer
++    // of the compact product-compatible derivation action on the left module.
++    // ------------------------------------------------------------------
++
++    /** The 16x16 matrices of the compact derivations acting on the 16-dimensional
++     *  left-module-endomorphism space, {@code D |-> (L_a |-> L_{[D,a]})}.
++     *  This is the action whose image rank is reported by
++     *  {@link #derivationModuleActionCertificate()}. */
++    public List<RationalMatrix> compactActionMatrices() {
++        List<RationalMatrix> compact = compactDerivationMatrices();
++        int[] axes = leftAxes(); int q = axes.length;
++        boolean[] inAxes = new boolean[TwoTierAlgebra.DIMENSION];
++        for (int a : axes) inAxes[a] = true;
++        List<RationalMatrix> actions = new ArrayList<RationalMatrix>();
++        for (RationalMatrix d : compact) {
++            Rational[][] action = new Rational[q][q];
++            for (int k = 0; k < q; k++) for (int m = 0; m < q; m++)
++                action[m][k] = d.get(axes[m], axes[k]);
++            actions.add(new RationalMatrix(action));
++        }
++        return Collections.unmodifiableList(actions);
++    }
++
++    /** Exact basis, over Q, of the associative algebra generated by the given
++     *  operators under linear span and multiplication (non-unital: the identity
++     *  is included only if it is generated).  Closure is iterated until it
++     *  stabilizes, so the returned dimension is the true generated dimension,
++     *  not merely the span of generators and pairwise products. */
++    public static List<RationalMatrix> generatedAssociativeAlgebraBasis(List<RationalMatrix> generators) {
++        if (generators.isEmpty()) return Collections.emptyList();
++        int n = generators.get(0).rows();
++        RationalHomogeneousSystem span = new RationalHomogeneousSystem(n * n);
++        List<RationalMatrix> basis = new ArrayList<RationalMatrix>();
++        List<RationalMatrix> work = new ArrayList<RationalMatrix>();
++        for (RationalMatrix g : generators) consider(span, basis, work, g);
++        while (!work.isEmpty()) {
++            RationalMatrix m = work.remove(0);
++            int size = basis.size();
++            for (int b = 0; b < size; b++) {
++                RationalMatrix basisElement = basis.get(b);
++                consider(span, basis, work, m.multiply(basisElement));
++                consider(span, basis, work, basisElement.multiply(m));
++            }
++        }
++        return Collections.unmodifiableList(basis);
++    }
++
++    private static void consider(RationalHomogeneousSystem span, List<RationalMatrix> basis,
++            List<RationalMatrix> work, RationalMatrix m) {
++        if (span.add(flatten(m))) {
++            basis.add(m);
++            work.add(m);
++        }
++    }
++
++    /** Dimension of the associative algebra generated by the operators. */
++    public static int generatedAssociativeAlgebraDimension(List<RationalMatrix> generators) {
++        return generatedAssociativeAlgebraBasis(generators).size();
++    }
++
++    /** Kronecker product {@code A (x) B} in the column-major vectorisation
++     *  convention: {@code vec(G X) = (I (x) G) vec(X)} and
++     *  {@code vec(X G) = (G^T (x) I) vec(X)}. */
++    private static RationalMatrix kron(RationalMatrix a, RationalMatrix b) {
++        int ar = a.rows(), ac = a.columns(), br = b.rows(), bc = b.columns();
++        Rational[][] out = new Rational[ar * br][ac * bc];
++        for (int r = 0; r < ar; r++) for (int c = 0; c < ac; c++) {
++            Rational av = a.get(r, c);
++            if (av.signum() == 0) continue;
++            for (int s = 0; s < br; s++) for (int t = 0; t < bc; t++)
++                out[r * br + s][c * bc + t] = av.multiply(b.get(s, t));
++        }
++        return new RationalMatrix(out);
++    }
++
++    /** Double-centralizer certificate for the given operators.
++     *  Returns rows [generatedDim, commutantDim, bicommutantDim, consistent],
++     *  where consistent is 1 exactly when the bicommutant equals the generated
++     *  algebra.  Since the generated algebra is always contained in the
++     *  bicommutant, consistency reduces to equality of dimensions plus every
++     *  bicommutant basis element lying in the generated span. */
++    public static RationalMatrix bicommutantCertificate(List<RationalMatrix> generators) {
++        if (generators.isEmpty()) {
++            return new RationalMatrix(new Rational[][]{{Rational.ZERO, Rational.ZERO, Rational.ZERO, Rational.ZERO}});
++        }
++        int n = generators.get(0).rows();
++        int vars = n * n;
++        // Commutant = nullspace of X |-> GX - XG for every generator G.
++        List<Rational[]> commutantRows = new ArrayList<Rational[]>();
++        RationalMatrix identity = RationalMatrix.identity(n);
++        for (RationalMatrix g : generators) {
++            RationalMatrix left = kron(identity, g);        // vec(G X)
++            RationalMatrix right = kron(g.transpose(), identity); // vec(X G)
++            RationalMatrix diff = left.subtract(right);
++            for (int r = 0; r < diff.rows(); r++) {
++                Rational[] row = new Rational[vars];
++                for (int c = 0; c < vars; c++) row[c] = diff.get(r, c);
++                commutantRows.add(row);
++            }
++        }
++        List<RationalVector> commutant = new RationalMatrix(commutantRows.toArray(new Rational[0][])).nullspace();
++        // Bicommutant = nullspace of Y |-> C Y - Y C for every commutant basis element C.
++        List<Rational[]> bicommutantRows = new ArrayList<Rational[]>();
++        for (RationalVector v : commutant) {
++            RationalMatrix c = matrixFromVector(v, n);
++            RationalMatrix left = kron(identity, c);
++            RationalMatrix right = kron(c.transpose(), identity);
++            RationalMatrix diff = left.subtract(right);
++            for (int r = 0; r < diff.rows(); r++) {
++                Rational[] row = new Rational[vars];
++                for (int cc = 0; cc < vars; cc++) row[cc] = diff.get(r, cc);
++                bicommutantRows.add(row);
++            }
++        }
++        List<RationalVector> bicommutant = new RationalMatrix(bicommutantRows.toArray(new Rational[0][])).nullspace();
++        List<RationalMatrix> generated = generatedAssociativeAlgebraBasis(generators);
++        int generatedDim = generated.size();
++        int commutantDim = commutant.size();
++        int bicommutantDim = bicommutant.size();
++        RationalHomogeneousSystem span = new RationalHomogeneousSystem(vars);
++        for (RationalMatrix g : generated) span.add(flatten(g));
++        int spanRank = span.rank();
++        int bicommutantInSpan = 0;
++        for (RationalVector v : bicommutant) {
++            RationalMatrix m = matrixFromVector(v, n);
++            if (!span.add(flatten(m))) bicommutantInSpan++;
++        }
++        int consistent = (bicommutantDim == generatedDim && bicommutantInSpan == bicommutantDim && spanRank == generatedDim) ? 1 : 0;
++        return new RationalMatrix(new Rational[][]{
++                {Rational.of(generatedDim), Rational.of(commutantDim), Rational.of(bicommutantDim), Rational.of(consistent)}});
++    }
++
++    private static RationalMatrix matrixFromVector(RationalVector v, int n) {
++        Rational[][] entries = new Rational[n][n];
++        for (int r = 0; r < n; r++) for (int c = 0; c < n; c++) entries[r][c] = v.get(r * n + c);
++        return new RationalMatrix(entries);
++    }
++
++    private static Rational[] flatten(RationalMatrix matrix) {
++        Rational[] out = new Rational[matrix.rows() * matrix.columns()];
++        for (int r = 0; r < matrix.rows(); r++) for (int c = 0; c < matrix.columns(); c++)
++            out[r * matrix.columns() + c] = matrix.get(r, c);
++        return out;
++    }
++
++    /** Dimension of the associative algebra generated by the compact derivation
++     *  action on the left module (the 16x16 matrices from {@link #compactActionMatrices()}). */
++    public int compactActionGeneratedAlgebraDimension() {
++        return generatedAssociativeAlgebraDimension(compactActionMatrices());
++    }
++
++    /** Double-centralizer certificate for the compact derivation action on the
++     *  left module: rows [generatedDim, commutantDim, bicommutantDim, consistent]. */
++    public RationalMatrix compactActionBicommutantCertificate() {
++        return bicommutantCertificate(compactActionMatrices());
++    }
++
+     private transient RationalMatrix derivationActionCertificateCache;
+ 
+     private static int commutantRank(List<RationalMatrix> generators) {

@@ -1,0 +1,72 @@
+{
+  "method": "Literal Gaussian-rational orbit-pair sums and Fraction identities; no numerical fitting",
+  "shell_q": "17/21",
+  "cube_coordinate": "1/3",
+  "orbit_sizes": [
+    12,
+    8
+  ],
+  "ordered_mixed_pairs": 400,
+  "S_shell": "1597/10584",
+  "S_cube": "5/27",
+  "S_cross": "15457/63504",
+  "S_coefficients": [
+    "5/27",
+    "3697/31752",
+    "-2393/15876"
+  ],
+  "B_derivative_coefficients": [
+    "199/324",
+    "29021/14406"
+  ],
+  "verified_sample_masses": [
+    {
+      "shell_mass": "0",
+      "S": "5/27",
+      "B": "43/108"
+    },
+    {
+      "shell_mass": "1/2",
+      "S": "1633/7938",
+      "B": "2978081/3111696"
+    },
+    {
+      "shell_mass": "227/250",
+      "S": "82671739/496125000",
+      "B": "86849579693/48620250000"
+    },
+    {
+      "shell_mass": "1851/2000",
+      "S": "3468082669/21168000000",
+      "B": "1897461978989/1037232000000"
+    },
+    {
+      "shell_mass": "1",
+      "S": "1597/10584",
+      "B": "1571095/777924"
+    }
+  ],
+  "root_polynomial_coefficients": [
+    "-588",
+    "-3697",
+    "4786"
+  ],
+  "positive_root": "(3697+sqrt(24924481))/9572",
+  "root_rational_isolating_interval": [
+    "9077979929/10000000000",
+    "907797993/1000000000"
+  ],
+  "cap_infimum_exact": "1/3+4*(1/12+1009/1764*(3697+sqrt(24924481))/9572)^2",
+  "cap_infimum_rational_interval": [
+    "138920934071438965726186321/77792400000000000000000000",
+    "51452197812181356850147/28812000000000000000000"
+  ],
+  "cap_infimum_decimal_illustration": 1.7857905666386729,
+  "strong_rational_witness": {
+    "shell_mass": "227/250",
+    "S": "82671739/496125000",
+    "B": "86849579693/48620250000"
+  },
+  "strict_comparisons": "B(227/250)<9/5<1960/1083<(1168+360sqrt(5))/1083; the last follows from sqrt(5)>11/5",
+  "scope": "Restricted-family threshold infimum implies global transition upper bound, not global optimality. Native regression verifies the rational witness."
+}

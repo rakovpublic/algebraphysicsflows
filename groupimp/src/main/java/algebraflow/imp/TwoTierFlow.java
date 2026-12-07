@@ -16,6 +16,14 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> binaryWitness(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input,RationalMatrix candidate) {
         return math.flow(math.twoTierOperators,Collections.singletonList(input)).performLeftProjectionOperation("binary-leibniz-witness",candidate);
     }
+    public static IAlgebraFlow<RationalMatrix> compactActionCertificate(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input) {
+        return math.flow(math.twoTierOperators,Collections.singletonList(input))
+                .performAlgebraTransfer("compact-action-bicommutant-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> compactActionFixedProjector(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input) {
+        return math.flow(math.twoTierOperators,Collections.singletonList(input))
+                .performAlgebraTransfer("compact-action-fixed-projector");
+    }
     public static IAlgebraFlow<RationalMatrix> execute(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input) {
         return math.flow(math.twoTierOperators,Collections.singletonList(input))
                 .performFlatAlgebraTransfer("associator-preservers");

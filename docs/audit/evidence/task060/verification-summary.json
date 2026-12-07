@@ -1,0 +1,1504 @@
+{
+  "task": "060",
+  "generated_at": "2026-12-07T17:28:58.889014+00:00",
+  "repository": "https://github.com/rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "head": "ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3",
+  "parent": "707edfc11f9594d3df49e6bd2d7ea6f608327234",
+  "remote_at_final_check": "ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3",
+  "working_tree": "Own uncommitted isolated changes; no commit/push/merge/reset/remote history changes",
+  "toolchain": {
+    "java": "Temurin 17.0.21.1+2",
+    "maven": "3.9.11",
+    "java_home": "/tmp/ccdr-java-toolchain/jdk",
+    "compile_source_target": "1.8",
+    "java8_runtime_tested": false
+  },
+  "untouched_live_baseline_run": false,
+  "baseline_note": "Previous Task059 success is historical, not a reproduced live baseline. First development run exposed an old unsigned-product assertion.",
+  "final_maven": {
+    "command": "mvn -B -f /tmp/ccdr060-build/groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "repository_command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "tests": 1376,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 172,
+    "started_at": "2026-12-07T17:09:29Z",
+    "finished_at": "2026-12-07T17:27:22Z",
+    "maven_runtime": "17:52 min",
+    "source_identity": "verified-source-manifest.json: all 601 source/pom/tool files identical",
+    "evidence": "maven-clean-verify.log"
+  },
+  "python": {
+    "command": "python3 -m unittest discover -s /tmp/ccdr060-build/tools -p 'test_*.py'",
+    "tests": 78,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_status": 0,
+    "seconds": 85.456,
+    "task060_tests": 7,
+    "task060_independent_seconds": 1.118
+  },
+  "consistency_checks": [
+    {
+      "command": "python3 tools/generate_reference_fixtures.py --check",
+      "exit_status": 0,
+      "output": "104 independent reference cases verified\n"
+    },
+    {
+      "command": "python3 tools/sync_native_catalog.py --check",
+      "exit_status": 0,
+      "output": "Synchronized native facts for 2085 operations and 83 algebra builders.\n"
+    },
+    {
+      "command": "python3 tools/coverage.py --check",
+      "exit_status": 0,
+      "output": "Validated 2575 scoped concepts, 112 domain descriptors, 9 extension proposals.\n"
+    },
+    {
+      "command": "git diff --check",
+      "exit_status": 0,
+      "output": ""
+    }
+  ],
+  "runtime_catalog": {
+    "operations": 2085,
+    "owners": 83,
+    "concepts": 2575,
+    "domains": 112,
+    "extensions": 9,
+    "reference_fixtures": 104
+  },
+  "development_runs": [
+    {
+      "command": "Focused Maven: AssociativeClosureExactTest, ProbeTask060Test, TwoTierModuleEndomorphismExactTest",
+      "tests": 21,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "exit_status": 1,
+      "runtime": "07:14 min",
+      "cause": "Pre-existing expected nuclear product omitted the native multiplication sign; fixed."
+    },
+    {
+      "command": "Focused local Maven: eight result suites",
+      "tests": 42,
+      "failures": 0,
+      "errors": 2,
+      "skipped": 0,
+      "exit_status": 1,
+      "runtime": "01:44 min",
+      "cause": "Two new A x B -> C tests called A x B -> B dispatch; corrected to existing performAlgebraUnsafe."
+    },
+    {
+      "command": "mvn -B -f /tmp/ccdr060-build/groupimp/pom.xml -DargLine=-Xmx2g clean verify (first full development run)",
+      "tests": 1376,
+      "failures": 0,
+      "errors": 2,
+      "skipped": 0,
+      "exit_status": 1,
+      "runtime": "19:45 min",
+      "cause": "Two A x B -> C tests needed the registered CCDRFinitePath-qualified operation name; all other suites passed. Names corrected, clean smoke8/8 passed, then full clean verify rerun."
+    },
+    {
+      "command": "Second full clean verify",
+      "status": "INTERRUPTED_SUPERSEDED",
+      "exit_status": 143,
+      "cause": "Intentionally stopped only own local process to include the newly stronger CFS cap witness in final regression. No success or complete count claimed."
+    }
+  ],
+  "suites": [
+    {
+      "name": "mathematics.CatalogTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.0
+    },
+    {
+      "name": "mathematics.ConcreteAlgebrasTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.589
+    },
+    {
+      "name": "mathematics.CoreTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.003
+    },
+    {
+      "name": "mathematics.DifferentialTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.01
+    },
+    {
+      "name": "mathematics.ExactNumbersTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.011
+    },
+    {
+      "name": "mathematics.FoundationsTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.108
+    },
+    {
+      "name": "mathematics.LegacyAdapterTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.009
+    },
+    {
+      "name": "mathematics.LinearCalculusTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.018
+    },
+    {
+      "name": "mathematics.ProbabilityAppliedTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.001
+    },
+    {
+      "name": "mathematics.numbers.AnisotropicCompletionExactTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.002
+    },
+    {
+      "name": "mathematics.numbers.AssociativeClosureExactTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.005
+    },
+    {
+      "name": "mathematics.numbers.CCDRBoxFoldExactTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.003
+    },
+    {
+      "name": "mathematics.numbers.CCDRRelaxationSelectionExactTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.002
+    },
+    {
+      "name": "mathematics.numbers.CFSBoundaryExactTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.096
+    },
+    {
+      "name": "mathematics.numbers.CFSConstrainedExactTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.082
+    },
+    {
+      "name": "mathematics.numbers.CFSCyclicShellExactTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.084
+    },
+    {
+      "name": "mathematics.numbers.CFSHermitianMomentConeExactTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.048
+    },
+    {
+      "name": "mathematics.numbers.CFSMixedMeasureExactTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.075
+    },
+    {
+      "name": "mathematics.numbers.CFSNonuniformExtensionExactTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.238
+    },
+    {
+      "name": "mathematics.numbers.CFSRankOneMinimumExactTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.04
+    },
+    {
+      "name": "mathematics.numbers.DAOActionAuditExactTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.104
+    },
+    {
+      "name": "mathematics.numbers.DAOAmbientExtensionExactTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 133.79
+    },
+    {
+      "name": "mathematics.numbers.DAOColorU1CentralizerTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.255
+    },
+    {
+      "name": "mathematics.numbers.DAOCommutantDerivationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.595
+    },
+    {
+      "name": "mathematics.numbers.DAOCommutantStructureTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 26.45
+    },
+    {
+      "name": "mathematics.numbers.DAOComplexModuleExactTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.09
+    },
+    {
+      "name": "mathematics.numbers.DAOGaugeActionAuditTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.125
+    },
+    {
+      "name": "mathematics.numbers.DAOIntrinsicSelectionTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.059
+    },
+    {
+      "name": "mathematics.numbers.DAOJointModuleExactTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.004
+    },
+    {
+      "name": "mathematics.numbers.DAOModuleDecompositionTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 10.733
+    },
+    {
+      "name": "mathematics.numbers.DAOModuleDecompositionVerificationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.029
+    },
+    {
+      "name": "mathematics.numbers.DAOOccupationComplexExactTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 16.38
+    },
+    {
+      "name": "mathematics.numbers.DAOPositiveMetricIrreducibilityExactTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.007
+    },
+    {
+      "name": "mathematics.numbers.DAO_GaugeEmergenceTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.168
+    },
+    {
+      "name": "mathematics.numbers.ExactRefactoringPrimitivesTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.013
+    },
+    {
+      "name": "mathematics.numbers.FiniteAlgebraConnectionExactTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 56.131
+    },
+    {
+      "name": "mathematics.numbers.FiniteAlgebraFieldActionExactTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.045
+    },
+    {
+      "name": "mathematics.numbers.FiniteSpacetimeExactTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.011
+    },
+    {
+      "name": "mathematics.numbers.FiniteSpectralAdjointExactTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.35
+    },
+    {
+      "name": "mathematics.numbers.FullTwoTierDerivationAlgebraTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.021
+    },
+    {
+      "name": "mathematics.numbers.MandateFiniteDynamicsExactTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.018
+    },
+    {
+      "name": "mathematics.numbers.OctonionGradedDoubleExactTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.881
+    },
+    {
+      "name": "mathematics.numbers.OctonionSpinorModuleExactTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.226
+    },
+    {
+      "name": "mathematics.numbers.PolynomialIrreducibilityTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.04
+    },
+    {
+      "name": "mathematics.numbers.ProbeTask060Test",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 29.727
+    },
+    {
+      "name": "mathematics.numbers.RationalOctonionDerivationsTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.045
+    },
+    {
+      "name": "mathematics.numbers.SelfAdjointTwoPointSpectralExactTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.068
+    },
+    {
+      "name": "mathematics.numbers.ThreeDimensionalLieAlgebraTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.001
+    },
+    {
+      "name": "mathematics.numbers.TwoTierAssociatorExactTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 216.726
+    },
+    {
+      "name": "mathematics.numbers.TwoTierBoundaryFoldTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.161
+    },
+    {
+      "name": "mathematics.numbers.TwoTierCompactRadicalExactTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 3.021
+    },
+    {
+      "name": "mathematics.numbers.TwoTierDerivationAlgebraTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 200.905
+    },
+    {
+      "name": "mathematics.numbers.TwoTierGaugeEmbeddingAnalysisTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.362
+    },
+    {
+      "name": "mathematics.numbers.TwoTierMixedActionNoGoExactTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 68.485
+    },
+    {
+      "name": "mathematics.numbers.TwoTierMixedModuleSpectralExactTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 93.424
+    },
+    {
+      "name": "mathematics.numbers.TwoTierModuleEndomorphismExactTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 31.249
+    },
+    {
+      "name": "mathematics.numbers.TwoTierOperatorAlgebraTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 35.273
+    },
+    {
+      "name": "mathematics.numbers.TwoTierParityFoldTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.337
+    },
+    {
+      "name": "mathematics.numbers.TwoTierRadicalRecoveryExactTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.071
+    },
+    {
+      "name": "mathematics.numbers.bridges.CFSTwoTierDerivationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.706
+    },
+    {
+      "name": "mathematics.numbers.bridges.CdtTwoTierDerivationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.016
+    },
+    {
+      "name": "mathematics.numbers.bridges.CstTwoTierDerivationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.011
+    },
+    {
+      "name": "mathematics.numbers.bridges.TwoTierBridgePropertyTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.001
+    },
+    {
+      "name": "mathematics.numbers.bridges.TwoTierBridgeTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.0
+    },
+    {
+      "name": "mathematics.topology.FiniteCausalTriangulationTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.001
+    },
+    {
+      "name": "operations.AssociativeQuotientTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.01
+    },
+    {
+      "name": "operations.CCDRDerivationUpgradeTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 3.386
+    },
+    {
+      "name": "operations.CCDRDynamicalDerivationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 5.817
+    },
+    {
+      "name": "operations.CCDRFoldChiralityAuditTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.006
+    },
+    {
+      "name": "operations.CCDRGaugeResolutionTest",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 41.504
+    },
+    {
+      "name": "operations.CCDRHistoricalInvarianceTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.25
+    },
+    {
+      "name": "operations.CCDRPhysicalDataValidationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.008
+    },
+    {
+      "name": "operations.CCDRStandardModelFlowTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.014
+    },
+    {
+      "name": "operations.CCDRStandardModelPipelineTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.123
+    },
+    {
+      "name": "operations.CkmMixingAuditTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.0
+    },
+    {
+      "name": "operations.DixonCommutatorClosureTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 5.79
+    },
+    {
+      "name": "operations.DixonZ2GradingTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.255
+    },
+    {
+      "name": "operations.FiniteCausalFermionSystemTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.002
+    },
+    {
+      "name": "operations.FiniteCausalSetTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.0
+    },
+    {
+      "name": "operations.FiniteDiracZeroModeAuditTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.487
+    },
+    {
+      "name": "operations.FinitePropagatorAuditTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.203
+    },
+    {
+      "name": "operations.FiniteSpectralActionAuditTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.855
+    },
+    {
+      "name": "operations.LeftProjectionIntegrationTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.002
+    },
+    {
+      "name": "operations.NativeAbelianGroupTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.079
+    },
+    {
+      "name": "operations.NativeAbelianHomomorphismTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.06
+    },
+    {
+      "name": "operations.NativeAdjunctionTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.195
+    },
+    {
+      "name": "operations.NativeAdvancedAlgebraExtensionsTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.98
+    },
+    {
+      "name": "operations.NativeBooleanTransitionTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.065
+    },
+    {
+      "name": "operations.NativeCategoryTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.055
+    },
+    {
+      "name": "operations.NativeChainEquivalenceConversionsTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.1
+    },
+    {
+      "name": "operations.NativeCoconeTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.315
+    },
+    {
+      "name": "operations.NativeCohomologicalMayerVietorisTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.657
+    },
+    {
+      "name": "operations.NativeConeTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.947
+    },
+    {
+      "name": "operations.NativeConstructiveHomologyTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.116
+    },
+    {
+      "name": "operations.NativeDixonZ2AlgebraTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.01
+    },
+    {
+      "name": "operations.NativeDynamicsTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.005
+    },
+    {
+      "name": "operations.NativeEquivalenceTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.161
+    },
+    {
+      "name": "operations.NativeExteriorTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.136
+    },
+    {
+      "name": "operations.NativeFiniteFunctionTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.052
+    },
+    {
+      "name": "operations.NativeFlatAndSetTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.048
+    },
+    {
+      "name": "operations.NativeFunctorTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.04
+    },
+    {
+      "name": "operations.NativeImaginaryAlgebraTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.004
+    },
+    {
+      "name": "operations.NativeIntegerLinearTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.129
+    },
+    {
+      "name": "operations.NativeIntegralChainConeMapTest",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.123
+    },
+    {
+      "name": "operations.NativeIntegralChainConeTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.71
+    },
+    {
+      "name": "operations.NativeIntegralConeElementsTest",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.569
+    },
+    {
+      "name": "operations.NativeIntegralConeEquivalenceTest",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.371
+    },
+    {
+      "name": "operations.NativeIntegralConeHomotopySolverTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.518
+    },
+    {
+      "name": "operations.NativeIntegralConeHomotopyTest",
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.573
+    },
+    {
+      "name": "operations.NativeIntegralConeInverseTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.594
+    },
+    {
+      "name": "operations.NativeIntegralConeMapArithmeticTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.671
+    },
+    {
+      "name": "operations.NativeIntegralConeMapSpaceTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.321
+    },
+    {
+      "name": "operations.NativeIntegralHomologyTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.092
+    },
+    {
+      "name": "operations.NativeLeastSquaresTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.175
+    },
+    {
+      "name": "operations.NativeMarkovTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.217
+    },
+    {
+      "name": "operations.NativeMayerVietorisTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.423
+    },
+    {
+      "name": "operations.NativeMultivariateCalculusTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.525
+    },
+    {
+      "name": "operations.NativeNaturalTransformationTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.073
+    },
+    {
+      "name": "operations.NativeOctonionAlgebraTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.005
+    },
+    {
+      "name": "operations.NativeOptimizationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.006
+    },
+    {
+      "name": "operations.NativePermutationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.042
+    },
+    {
+      "name": "operations.NativePolynomialChainsTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.812
+    },
+    {
+      "name": "operations.NativePolynomialFormsTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.736
+    },
+    {
+      "name": "operations.NativePresentedAbelianTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.174
+    },
+    {
+      "name": "operations.NativeQuaternionTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.424
+    },
+    {
+      "name": "operations.NativeRationalFunctionTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.043
+    },
+    {
+      "name": "operations.NativeRectangularLinearTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.124
+    },
+    {
+      "name": "operations.NativeRelationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.047
+    },
+    {
+      "name": "operations.NativeRelativeCapProductTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.276
+    },
+    {
+      "name": "operations.NativeRelativeChainTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.319
+    },
+    {
+      "name": "operations.NativeRelativeCochainTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.518
+    },
+    {
+      "name": "operations.NativeRelativeHomologyTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.343
+    },
+    {
+      "name": "operations.NativeRelativeSimplicialMapTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.418
+    },
+    {
+      "name": "operations.NativeRelativeTripleMapTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.413
+    },
+    {
+      "name": "operations.NativeRelativeTripleTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.48
+    },
+    {
+      "name": "operations.NativeResidueRingTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.048
+    },
+    {
+      "name": "operations.NativeSimplicialChainEquivalenceTest",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.663
+    },
+    {
+      "name": "operations.NativeSimplicialChainHomotopySolverTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.472
+    },
+    {
+      "name": "operations.NativeSimplicialChainHomotopyTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.86
+    },
+    {
+      "name": "operations.NativeSimplicialChainInverseTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.602
+    },
+    {
+      "name": "operations.NativeSimplicialChainMapClassTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.436
+    },
+    {
+      "name": "operations.NativeSimplicialChainMapCompositionTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.355
+    },
+    {
+      "name": "operations.NativeSimplicialChainMapSpaceTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.535
+    },
+    {
+      "name": "operations.NativeSimplicialChainMapTest",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.562
+    },
+    {
+      "name": "operations.NativeSimplicialChainTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.551
+    },
+    {
+      "name": "operations.NativeSimplicialCochainTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.443
+    },
+    {
+      "name": "operations.NativeSimplicialCollapseSearchTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 3.067
+    },
+    {
+      "name": "operations.NativeSimplicialCollapseSequenceTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.115
+    },
+    {
+      "name": "operations.NativeSimplicialCollapseTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.25
+    },
+    {
+      "name": "operations.NativeSimplicialCoverMapTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.396
+    },
+    {
+      "name": "operations.NativeSimplicialHomotopyEquivalenceTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 3.331
+    },
+    {
+      "name": "operations.NativeSimplicialHomotopyPathTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 6.084
+    },
+    {
+      "name": "operations.NativeSimplicialHomotopyTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.237
+    },
+    {
+      "name": "operations.NativeSimplicialIsomorphismSearchTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 5.713
+    },
+    {
+      "name": "operations.NativeSimplicialMapTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.297
+    },
+    {
+      "name": "operations.NativeSimplicialStrongCollapseTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 3.038
+    },
+    {
+      "name": "operations.NativeSimplicialSubdivisionChainsTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.772
+    },
+    {
+      "name": "operations.NativeSimplicialSubdivisionTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.089
+    },
+    {
+      "name": "operations.NativeSpectralLinearTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.13
+    },
+    {
+      "name": "operations.NativeStatisticsProbabilityTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.009
+    },
+    {
+      "name": "operations.NativeTensorTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.092
+    },
+    {
+      "name": "operations.NativeTopologyTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.033
+    },
+    {
+      "name": "operations.NativeTwistedHahnMalcevNeumannTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.002
+    },
+    {
+      "name": "operations.OctonionDerivationAlgebraTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.074
+    },
+    {
+      "name": "operations.OneOperandIntegrationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.002
+    },
+    {
+      "name": "operations.OperandOverloadTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.003
+    },
+    {
+      "name": "operations.StandardModelElectroweakSectorTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.001
+    },
+    {
+      "name": "operations.StandardModelGaugeModuleTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 4.444
+    },
+    {
+      "name": "operations.StandardModelYukawaSectorTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.0
+    },
+    {
+      "name": "operations.TwistedHahnMalcevNeumannStructureTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.202
+    },
+    {
+      "name": "operations.TwoTierEmbeddingObstructionTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.0
+    },
+    {
+      "name": "operations.TwoTierMultiplicationAlgebraTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.235
+    }
+  ],
+  "sm_derived": false,
+  "scope": "Exact finite mathematics; no foundation-specific physical spinor/internal map, full SM representation or continuum limit.",
+  "delivery_note": "Final Maven runs in a byte-identical local snapshot due workspace filesystem latency. Entire delivered source plus exact reproducibility evidence are included.",
+  "focused_final_native_flow": {
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_status": 0,
+    "runtime": "12.553 s",
+    "command": "mvn -B -f /tmp/ccdr060-smoke/groupimp/pom.xml -DargLine=-Xmx2g -Dtest=CFSNonuniformExtensionExactTest,AnisotropicCompletionExactTest clean test"
+  }
+}

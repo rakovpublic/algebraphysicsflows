@@ -31,5 +31,11 @@ public final class TwoTierAssociatorRegistration extends ConcreteAlgebra<TwoTier
         unary("left-module-compact-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::leftModuleCompactCertificate);
         unary("left-module-compact-lie-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::leftModuleCompactLieCertificate);
         unary("derivation-module-action-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::derivationModuleActionCertificate);
+        unary("compact-mixed-action-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactMixedActionCertificate);
+        unary("compact-left-spectral-compatibility",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactLeftSpectralCompatibilityCertificate);
+        unaryFlat("compact-action-matrices",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactActionMatrices);
+        unary("compact-action-generated-algebra-dimension",algebra(),math.rationals.algebra(),true,x->mathematics.numbers.Rational.of(x.compactActionGeneratedAlgebraDimension()));
+        unary("compact-action-bicommutant-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactActionBicommutantCertificate);
+        unary("compact-action-fixed-projector",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactActionFixedProjector);
     }
 }

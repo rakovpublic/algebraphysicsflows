@@ -86,6 +86,11 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("cfs-hermitian-boundedness-certificate",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianBoundednessCertificate);
         unary("cfs-hermitian-moment-cone",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMomentConeCertificate);
         unary("cfs-hermitian-weight-hessian",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightHessian);
+        binary("cfs-hermitian-weight-jet",cfsMeasures,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightJet);
+        unary("conditional-two-point-dirac",math.complexRationals.algebra(),math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteDiracSpectralAction::twoPointDirac);
+        unary("conditional-two-point-spectral-certificate",math.complexRationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::twoPointSpectralCertificate);
+        unary("conditional-two-point-real-structure",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.numbers.FiniteDiracSpectralAction.twoPointRealStructure());
+        unary("conditional-two-point-grading",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.numbers.FiniteDiracSpectralAction.twoPointGrading());
         unary("cfs-hermitian-action",cfsMeasures,math.rationals.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::action);
         unary("cfs-hermitian-boundedness",cfsMeasures,math.rationals.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::boundednessFunctional);
         unary("cfs-hermitian-rank-one-minimum",math.finiteVectors.algebra(),cfsMeasures,true,v->{
@@ -108,6 +113,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("box-fold-scores",boxFoldGeometries,math.rectangularMatrices.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::scores);
         unary("box-fold-isotropic-relaxation-scores",boxFoldGeometries,math.finiteVectors.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::isotropicRelaxationScores);
         unary("box-fold-minimizers",boxFoldGeometries,math.finiteVectors.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::minimizers);
+        binary("box-anisotropic-completion-certificate",boxFoldGeometries,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.CCDRBoxFoldGeometry::anisotropicCompletionCertificate);
         binary("box-fold-occupancy-comparison",boxFoldGeometries,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.CCDRBoxFoldGeometry::occupancyComparison);
         law("Each path evaluates its own finite spacetime data and independent algebra input; no spacetime-to-gauge map or continuum limit is inferred.");
         law("Rooted strip transfer entries count explicit causal words; finite time blocking need not close in the original one-coupling family.");
