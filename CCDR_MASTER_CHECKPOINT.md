@@ -1,6 +1,12 @@
 # CCDR Master Checkpoint
 
-## Current Task061–065 — committed input79f31967b187ffe96a9854b90536dad156c14886, uncommitted extension
+## Current Tasks066–071 — input b2709edb3afbeab20546882c22726769e17db559, uncommitted extension
+
+Authoritative current ledger/status: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` and `AUTONOMOUS_RESEARCH_STATUS.json`. Proofs: `docs/audit/TASK066_MATHEMATICAL_RESULTS.md`; six paths/all layers/nine directions: `TASK066_PATHS_LAYERS_AND_GAPS.md`; completed execution/source identity: `docs/audit/evidence/task066/verification-summary.json`. All older current/authoritative headings are historical.
+
+All604 Task061 tested-source hashes now match committed input, despite historical uncommitted wording. New regular-bimodule first-order classification, transported endpoint counterexamples, strict ten-point CFS weight descent, general Majorana charge pairing and small-module anomaly obstruction are scoped finite progress. Exact fixed-support weight optimisation improves the transition upper bound to1.5774902441491958, not a global CFS minimum. Seven additive native operations, no new engine/carriers. Zero complete physical SM derivations; local asynchronous χ→1 retained; no forbidden branch or Git history/remote writes.
+
+## Historical Task061–065 — committed input79f31967b187ffe96a9854b90536dad156c14886, uncommitted extension
 
 Current reports: `docs/audit/TASK061_MATHEMATICAL_RESULTS.md`, `TASK061_SYNTHESIS_CONSTRAINTS.md`, `TASK061_LAYER_AND_PATH_STATUS.md`. Current ledger/status: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` / `AUTONOMOUS_RESEARCH_STATUS.json`; actual completed build/test/source evidence: `docs/audit/evidence/task061/verification-summary.json`. Every older Current/Authoritative heading below is historical.
 

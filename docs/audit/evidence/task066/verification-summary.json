@@ -1,0 +1,104 @@
+{
+  "task": "066-071",
+  "generated_at": "2026-12-07T20:22:00.024251+00:00",
+  "repository": "https://github.com/rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "starting_head": "b2709edb3afbeab20546882c22726769e17db559",
+  "starting_parent": "79f31967b187ffe96a9854b90536dad156c14886",
+  "final_head": "b2709edb3afbeab20546882c22726769e17db559",
+  "remote_head_at_final_check": "b2709edb3afbeab20546882c22726769e17db559",
+  "remote_unchanged": true,
+  "source_status": "Isolated uncommitted extension, no history or remote writes",
+  "toolchain": {
+    "java": "Temurin17.0.21.1+2",
+    "maven": "3.9.11",
+    "java8_runtime_tested": false,
+    "JAVA_HOME_required": true,
+    "evidence": "toolchain.log"
+  },
+  "reconciliation": {
+    "historical_task061_manifest_entries": 604,
+    "mismatches": 0,
+    "conclusion": "Source additions are actually committed at live b2709ed; no old patch applied"
+  },
+  "baseline_maven": {
+    "tests": 1399,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 176,
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "maven_runtime": "23:40 min",
+    "finished_at": "2026-12-07T20:13:10Z",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "final_maven": {
+    "tests": 1424,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 180,
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "maven_runtime": "23:40 min",
+    "finished_at": "2026-12-07T20:21:06Z",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "new_java_tests": 25,
+  "new_java_suites": 4,
+  "focused_maven": {
+    "tests": 25,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_status": 0
+  },
+  "baseline_python": {
+    "tests": 87,
+    "seconds": 99.841,
+    "exit_status": 0,
+    "failures": 0,
+    "errors": 0,
+    "command": "python3 -m unittest discover -s tools -p 'test_*.py'"
+  },
+  "final_python": {
+    "tests": 100,
+    "seconds": 80.046,
+    "exit_status": 0,
+    "failures": 0,
+    "errors": 0,
+    "command": "python3 -m unittest discover -s tools -p 'test_*.py'"
+  },
+  "new_python_tests": 13,
+  "fast_checks": {
+    "fixtures": 0,
+    "catalog": 0,
+    "coverage": 0,
+    "historical-continuation": 0,
+    "whitespace": 0
+  },
+  "catalog": {
+    "operations": 2100,
+    "owners": 83,
+    "concepts": 2590,
+    "domains": 112,
+    "extensions": 9,
+    "reference_fixtures": 104
+  },
+  "source_identity": {
+    "manifest": "tested-source-manifest.json",
+    "files": 609,
+    "sha256": "0394fdf6b450ee76374ae632ec9a1f560e2c8311abdee4f3c59fdb8f3d2b6a1c",
+    "post_verification_mismatches": []
+  },
+  "sm_derived": false,
+  "physical_validation_claimed": false,
+  "github_actions_run_claimed": false,
+  "limitations": [
+    "No selected physical matter/gauge/hypercharge/Higgs/Yukawa/continuum",
+    "Task071 full affine optimum is Python-certified, not a new native minimisation operation",
+    "All six physical paths remain incomplete",
+    "CFS bound is an upper bound, not a global minimum or physical vacuum"
+  ]
+}

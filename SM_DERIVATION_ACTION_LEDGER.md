@@ -1,6 +1,12 @@
 # SM_DERIVATION_ACTION_LEDGER
 
-## CURRENT actions061–065 — input79f31967b187ffe96a9854b90536dad156c14886
+## CURRENT actions066–071 — input b2709edb3afbeab20546882c22726769e17db559
+
+Six scoped batches: regular-bimodule first-order classification and gauge/grading limits; transported endpoint projectors/counterexamples; CFS fixed-moment weight nonminimality; multi-singlet mass charge-pairing/rank; conditional small-module anomaly/graph-charge constraints; exact fixed-support weight minimum and cap upper bound1.5774902441491958. Seven new registered operations, four existing mathematical owners, two builders and two thin facades. No new arithmetic/carriers/engine, commits, pushes or unrelated work changes.
+
+Current proofs: `docs/audit/TASK066_MATHEMATICAL_RESULTS.md`; all paths/layers/nine directions: `TASK066_PATHS_LAYERS_AND_GAPS.md`; completed verification/source identity: `evidence/task066/verification-summary.json`; durable status: `AUTONOMOUS_RESEARCH_STATUS.json`. Historical Task061 hashes604/604 match committed source; its uncommitted wording is not current branch truth. All older current/authoritative headings are historical. Zero complete physical SM derivations. χ→1 retained locally/asynchronously.
+
+## HISTORICAL actions061–065 — input79f31967b187ffe96a9854b90536dad156c14886
 
 Five completed scoped batches: source/Task060 hash and clean-baseline reconciliation; rational full-envelope reproduction plus supplied su3/product/cubic/spectral-obstruction analysis; matched/opposite endpoint octonion projector and odd-Clifford leakage; full-Hermitian insertion/KKT and new non-cyclic10-point CFS competitor; complete conditional anomaly branches and46 canonical Synthesis restrictions with independent six-path/layer tracking. Production uses eight new registered operations in existing owners, no new engine/carrier.
 

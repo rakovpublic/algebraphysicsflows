@@ -165,6 +165,52 @@ public final class FiniteCausalFermionSystem implements Serializable {
         if(depth.signum()<0 || residual.signum()!=0 || relation.signum()!=0) throw new IllegalStateException("Full Hermitian boundedness certificate failed");
         return new RationalMatrix(new Rational[][]{{c.get(0,0),c.get(0,1),a,d,s,b,lower,variance,mean,iso,depth,clip,residual,relation}});
     }
+    /** Steepest Euclidean weight descent preserving volume, integrated trace,
+     * and integrated determinant depth. Their constraint rows can be dependent.
+     * For d=-P grad S, S'=-||d||^2 and B'=2S'. At a weight boundary this
+     * linear direction need not lie in the positive-measure tangent cone. */
+    public mathematics.linear.RationalVector hermitianFixedMomentWeightDescent() {
+        RationalMatrix table=pauliTable();
+        Rational[][] constraints=new Rational[3][size()];
+        Rational[] gradient=new Rational[size()];
+        for(int i=0;i<size();i++) {
+            constraints[0][i]=Rational.ONE;
+            constraints[1][i]=table.get(i,1).multiply(Rational.of(2));
+            constraints[2][i]=complexDeterminant(hermitianOperator(i)).negate();
+            gradient[i]=Rational.ZERO;
+            for(int j=0;j<size();j++) gradient[i]=gradient[i].add(lagrangian(i,j).multiply(weight(j)).multiply(Rational.of(2)));
+        }
+        RationalMatrix c=new RationalMatrix(constraints);
+        return RationalMatrix.identity(size()).subtract(c.rowProjector())
+                .multiply(new mathematics.linear.RationalVector(gradient)).scale(Rational.of(-1));
+    }
+    /** Exact descent witness [||d||^2,S',S2,B',B2,t,S(t),B(t),rank C].
+     * A positive t is selected conservatively using weight positivity and the
+     * exact quadratic. If a zero-weight atom points outward t=0: no feasibility
+     * claim. If ||d||>0 and t>0 both S and B decrease, disproving local minimality
+     * at every cap that admits the input measure. No global solver is asserted. */
+    public RationalMatrix hermitianFixedMomentDescentCertificate() {
+        mathematics.linear.RationalVector d=hermitianFixedMomentWeightDescent();
+        RationalMatrix jet=hermitianWeightJet(d);
+        Rational norm=d.dot(d),step=Rational.ONE;
+        for(int i=0;i<size();i++) if(d.get(i).signum()<0) {
+            Rational limit=weight(i).divide(d.get(i).negate().multiply(Rational.of(2)));
+            if(limit.compareTo(step)<0) step=limit;
+        }
+        if(jet.get(0,2).signum()>0 && norm.signum()>0) {
+            Rational limit=norm.divide(jet.get(0,2).multiply(Rational.of(2)));
+            if(limit.compareTo(step)<0) step=limit;
+        }
+        if(!jet.get(0,1).equals(norm.negate()) || !jet.get(1,1).equals(jet.get(0,1).multiply(Rational.of(2)))
+                || !jet.get(1,2).equals(jet.get(0,2).multiply(Rational.of(2))))
+            throw new IllegalStateException("Fixed-moment descent identities failed");
+        RationalMatrix table=pauliTable();Rational[][] constraints=new Rational[3][size()];
+        for(int i=0;i<size();i++) {constraints[0][i]=Rational.ONE;constraints[1][i]=table.get(i,1).multiply(Rational.of(2));constraints[2][i]=complexDeterminant(hermitianOperator(i)).negate();}
+        Rational s=jet.get(0,0).add(step.multiply(jet.get(0,1))).add(step.pow(2).multiply(jet.get(0,2)));
+        Rational b=jet.get(1,0).add(step.multiply(jet.get(1,1))).add(step.pow(2).multiply(jet.get(1,2)));
+        return new RationalMatrix(new Rational[][]{{norm,jet.get(0,1),jet.get(0,2),jet.get(1,1),jet.get(1,2),step,s,b,Rational.of(new RationalMatrix(constraints).rank())}});
+    }
+
     public RationalMatrix hermitianWeightHessian() {
         Rational[][] h=new Rational[size()][size()];
         for(int i=0;i<size();i++) for(int j=0;j<size();j++) h[i][j]=lagrangian(i,j).multiply(Rational.of(2));

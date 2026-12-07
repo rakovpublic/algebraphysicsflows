@@ -170,6 +170,47 @@ public final class FiniteDiracSpectralAction implements Serializable {
                 gamma.multiply(d).add(d.multiply(gamma)).isZero()?Rational.ONE:Rational.ZERO,square.trace(),square.multiply(square).trace()}});
     }
 
+    /** Canonical factors [A|B] for the Hilbert-Schmidt projection of a supplied
+     * operator on M_n(Q) onto D(X)=AX+XB. Vectorization is row-major (r*n+c).
+     * tr(A)=0 fixes the scalar ambiguity. After complex extension these are
+     * precisely the complex-linear first-order operators on the regular
+     * M_n(C) bimodule. No algebra/module selection or spectral axiom is assumed.
+     * This works on n^2 coordinates, NOT on an arbitrary n-dimensional module. */
+    public static RationalMatrix regularBimoduleFirstOrderFactors(RationalMatrix operator) {
+        int n=regularBimoduleSize(operator);
+        Rational[][] factors=new Rational[n][2*n];
+        Rational scalar=operator.trace().divide(Rational.of((long)n*n));
+        for(int r=0;r<n;r++) for(int c=0;c<n;c++) {
+            Rational left=Rational.ZERO,right=Rational.ZERO;
+            for(int j=0;j<n;j++) {
+                left=left.add(operator.get(r*n+j,c*n+j));
+                right=right.add(operator.get(j*n+c,j*n+r));
+            }
+            factors[r][c]=left.divide(Rational.of(n)).subtract(r==c?scalar:Rational.ZERO);
+            factors[r][n+c]=right.divide(Rational.of(n));
+        }
+        return new RationalMatrix(factors);
+    }
+    private static int regularBimoduleSize(RationalMatrix operator) {
+        if(operator.rows()!=operator.columns()) throw mathematics.core.MathFailure.invalid("Square operator on M_n required");
+        int n=(int)Math.sqrt(operator.rows());
+        if(n*n!=operator.rows()) throw mathematics.core.MathFailure.invalid("Operator dimension must be n squared");
+        return n;
+    }
+    /** Orthogonal projection onto all regular-bimodule first-order operators.
+     * Fixed points, and only fixed points, satisfy [[D,L_a],R_b]=0 for all a,b.
+     * Rational coefficients specify a real-coefficient slice; the proof extends
+     * complex-linearly and does not test arbitrary anti-linear operators. */
+    public static RationalMatrix regularBimoduleFirstOrderProjection(RationalMatrix operator) {
+        int n=regularBimoduleSize(operator);
+        RationalMatrix f=regularBimoduleFirstOrderFactors(operator);
+        Rational[][] projected=new Rational[n*n][n*n];
+        for(int r=0;r<n;r++) for(int c=0;c<n;c++) for(int k=0;k<n;k++) for(int l=0;l<n;l++)
+            projected[r*n+c][k*n+l]=(c==l?f.get(r,k):Rational.ZERO)
+                    .add(r==k?f.get(l,n+c):Rational.ZERO);
+        return new RationalMatrix(projected);
+    }
+
     private static Rational frobenius(RationalMatrix matrix){
         Rational sum=Rational.ZERO;
         for(int r=0;r<matrix.rows();r++) for(int c=0;c<matrix.columns();c++) sum=sum.add(matrix.get(r,c).multiply(matrix.get(r,c)));

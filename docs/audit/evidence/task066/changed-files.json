@@ -1,0 +1,4562 @@
+[
+  {
+    "path": "CCDR_MASTER_CHECKPOINT.md",
+    "status": "modified",
+    "baseline_sha256": "30160c191f473d23a65932397a27217b0a1f9628fd2a51aa517015e32b1efa8c",
+    "final_sha256": "ae2e2d83ef9a0ce6843a10f960383ece3d999fdad32a87f427ce6525b5a00b72"
+  },
+  {
+    "path": "SM_DERIVATION_ACTION_LEDGER.md",
+    "status": "modified",
+    "baseline_sha256": "52683f66c945d3198a275079b40b2721bc9b6ede74bfa0e4e7a0555230906f42",
+    "final_sha256": "73a90d2d4ff9e2ebb100f6c13daf48dbf8b8def773c158671e6229dcb3618d38"
+  },
+  {
+    "path": "SM_DERIVATION_PROGRESS.md",
+    "status": "modified",
+    "baseline_sha256": "c3237aedfb1e91994a61b25075b935aefdd55742b8478f315eedc40297dc1502",
+    "final_sha256": "14d6e0777d94fee4569db451c438ff43743d7947c33d73e7fbd989a503dbd473"
+  },
+  {
+    "path": "SM_DERIVATION_STATUS.json",
+    "status": "modified",
+    "baseline_sha256": "e1cf394e15bc27e8a77c8575119dbbc0ff2b58c43b9186a58ba1991d7bf89124",
+    "final_sha256": "4b59d167105b51323511593513924c459fb215b6225fd7a3bfd64e1434449b82"
+  },
+  {
+    "path": "docs/CROSS_DOMAIN_OPERATION_CATALOG.md",
+    "status": "modified",
+    "baseline_sha256": "8ea0cbec1496451a34382dd86dc63cb482313ca42bb34d15d5ef19cc1eb625b2",
+    "final_sha256": "836c7708f3aead740083ef0492a4e78eb078f03e1085b89cfcb06e002a9e6473"
+  },
+  {
+    "path": "docs/MATHEMATICS_COVERAGE.md",
+    "status": "modified",
+    "baseline_sha256": "f8195deade7d43a40c8b800eb71c487b132206c0454f5641cd98960253adfbb8",
+    "final_sha256": "3258c22c4c4e247c37359ac52514c96cf973206d2c94406c397c8e37354a7b16"
+  },
+  {
+    "path": "docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md",
+    "status": "modified",
+    "baseline_sha256": "b6fcb5ab86d27e1240af43c3fe6b51385ca1a080881c866b25ea8669c3e931ef",
+    "final_sha256": "37bb83d42aa78b1a1340448e94058def004ff4b97df49ff39b6e05005b49b1a7"
+  },
+  {
+    "path": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
+    "status": "modified",
+    "baseline_sha256": "de2324d46b16231295c0a6db92a4436e4e4850865fb8e7e2be34f5d6f69c4ef2",
+    "final_sha256": "71e022a40bee2f12ced6da0029fd5fce76daf2a094a5d82d362afb128c175369"
+  },
+  {
+    "path": "docs/audit/TASK066_MATHEMATICAL_RESULTS.md",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c87edaa58086d621ea78f4b3273bcb76f9cd25049057039def5dee98cc1bb8f3"
+  },
+  {
+    "path": "docs/audit/TASK066_PATHS_LAYERS_AND_GAPS.md",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "555cc989bf2f23da14f33a3e92a478cd48d70fac6258658967b46c56619717b1"
+  },
+  {
+    "path": "docs/audit/TASK066_PROOF_DEPENDENCIES.json",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "475cd825282d5320ef7fb200a15fdc1b3bc51aecdfd2dcd061dc2492296ae03f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/BASE_HEAD.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2139fc551c4524138d364b8477c7f54ff30126a133f6844e5945c05005c165b2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/README.md",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7a77eb5fb16d649c32e0cb18d7692a0c32b62d20f1d14a27908e1c59a85a6070"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-maven-clean-verify.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9efcf3c6f0cf13da83459c646cdf88c79168567f2cac36f6f250154f5263ca2d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.CatalogTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "30e0cdc197651b36e8139839e685dc5df4ade99be91977f228bc1655537b4cfa"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.ConcreteAlgebrasTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bfbc642ed5fb6f8642811e0c921e11835a40acdeeeda52ebb29ca04261aab7b8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.CoreTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8aaafc893f8505b2806cd5030ebcba63f85e489d938c548356df90d7291bf59a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.DifferentialTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3e1229759b729341034113b6e72167cc1c7d6acc7b5c2b10b191bf51e09451ff"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.ExactNumbersTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "27b777e10fa5e96b1ddf8b0c286948c4b73d14997dbd8b12aa461b6196f7eafa"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.FoundationsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3a47c7ee04090e3225ea0406320287183ce46eb6192910f8e1b6d25ce44a8980"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.LegacyAdapterTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3a54a25132aed4890a30a826a545bb940453563cb28abeeb8acfda91ac623e45"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.LinearCalculusTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "73a2632785f828fa56fb6828147d612e7c7750b5dd80e5db5944302b19e80c70"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.ProbabilityAppliedTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fd44ffdbc27b816c5ffd0029f2b3555dad1473229fa58b64460e194cf5371594"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.AnisotropicCompletionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "35cee9c2d4087fd14d80ef3ff859db43bac7bb1196ab1bfa63740cc5d78e21c2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.AssociativeClosureExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4f759ab9e64e1da201b8059781d4f81975677a605d17d483e1a7eac7fce2d492"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CCDRBoxFoldExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3b0c67c2ce0893eb97e8c3075334db8343a3c59fb6f6dac7069de0e0333ae678"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CCDRRelaxationSelectionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a181ba672318050ed4c05b38478aa6ea0e8e125e0e015d8b65c133e59157426a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CFSBoundaryExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "61dbb6fa281f7e4fb0ccdf8440f70b98bca56bea323c689dc432e9de43e8c276"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CFSConstrainedExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "50aa1b6d29a0d1cb58dcd44bb0b8f73407a19dc68f66410ecf6e6c2452bf3d1e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CFSCyclicShellExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9d7fe3004f3705b2abdd229f9efea1515f0d0c71b7921a51704a4bc10809b7a1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CFSHermitianMomentConeExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "52770310fbd0bc2648c73bce36198d45b8a4b16d6d1113858431a60ae36a9d74"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CFSInsertionKktExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3e21a5cd4aff8f0f759131a0d01b62f2d341fb066681a46bb42f75521db9a49f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CFSMixedMeasureExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7df558531bb33869a58a7229b53218b3bdb6d9e6a1383a5d7c5ddcc0a38fa146"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CFSNonuniformExtensionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1869a396569f211d030ba28774c964275689532a55cde93b8da72ec8d6b433e5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.CFSRankOneMinimumExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "43ebb641a3ac130895fddaa98cce1527b49c6ffc9511cf89b11dd51cd5865be0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.ConditionalHyperchargeBranchesExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "04bc659785cc36dcf2c4a3e506d6f5ef8e3e96bf3d7e288a62ea13a2609d6616"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOActionAuditExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bb26ef0f077eb00f8e41a5b25ff6c93d9b845c7d99d3b1b9bbc8e2e6dc7999a5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOAmbientExtensionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "60e9f181b194a2bebfcf976bdf59b2d1ad4d9732f9cdbd5b7fd1e84b38b0542f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOColorU1CentralizerTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "47dc0a6afa17ad95c4aab1c1ce3f889e102f7edcaeabbdfa3af92703736ff6d8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOCommutantDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2f78b1c9d0ec9a083a12638aac36b46f242854045f348171ffb449ec8b2ce59a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOCommutantStructureTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e62b6fd48ceeec5605ce7d9357ccc319fe995108e17d7179bd46becbde28d554"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOComplexModuleExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8be43b38441a63edadb6015c48eff355b6710ff488920c3f3252169f01e5b553"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOGaugeActionAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "87d31f669af421f5d193a3c6fe2aac9acb2034f6749116b6624ab859754402f6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOIntrinsicSelectionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "06c9fefbcdec90e132d277861604c23635b0ff7c586553476f8dfcd6cdb95983"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOJointModuleExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b74cf1197f3e071eaa4aad7af961d3fbe781a6a44d1c3b73025460910fc139fc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOModuleDecompositionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "36380b442a6353578bb8d687e646f50b2b8c5b1b62be40e21e36272d4f42d198"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOModuleDecompositionVerificationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "77920e8df85b55f184284c6f9a4da0ab3f2bd34d427f742258dcf50c2b97ceee"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOOccupationComplexExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cd49df63aea66a885b45a79abf2fa24307d24324170c0dcef51521c5db9df1cd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAOPositiveMetricIrreducibilityExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d7a60bd148e383c7c9b6b1f87c5807a0ff227605d7fa0f5dc64cf10caa7543fe"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.DAO_GaugeEmergenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "996ebf01301a2f19a1bf37ed196fd9a06911d76aac1bad7c7eaff6fefe5e772c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.ExactRefactoringPrimitivesTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "85a4094ef76e3ef7bfcfc35ff4e76bd8c7e9c914c8c6d757b4bf1bf7868c794b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.FiniteAlgebraConnectionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0818065fbea137e4eb37424eabbdf9ce6e648b25e5f18244bb600f6a070008c2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.FiniteAlgebraFieldActionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f9b38bb279d3d710273643de5778c24bb503aae79ea3ce8cdcb9a7d499dee45f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.FiniteSpacetimeExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8e4630e03f303ba97f1fcfe25e837c84dee53e58fa70f36ee5278dc5d87673d7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.FiniteSpectralAdjointExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "73274f32cd75b1676461c28c8865ffa3d92809d2d1cbf5ab85f421bb867b8f78"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.FullTwoTierDerivationAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "324117a68c43e56bbad7bd54bcf98479002ec9d92be510dad2deed35eea96d3f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.MandateFiniteDynamicsExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b89bacdbdcca80618a37b2904690837130f3ccfc214fc06ed1bfaedf3e9dc294"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.OctonionEndpointParityExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7dd109c426f5ed07c69e174fc9fef699f5fa1f88a63865625629e682842202ba"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.OctonionGradedDoubleExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "40454cab6267124c87f7b0d610070979de31dbfa2e3cada07652fd0338194edc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.OctonionSpinorModuleExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "85e5502b8b9b2724ce5fcb94924d041e0418afaadb63ecf22d004962861ab46d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.PolynomialIrreducibilityTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0944e4539455a7cbebc9f76bf21336f6c0507843ef4860ec18e8ce15aebc4d86"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.ProbeTask060Test.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "da32f86cc6cdf017eb58cc64b7e016abed0994af87a72a7e1d48252f6a409ebf"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.RationalOctonionDerivationsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9c9be6dd4a2ccbe88a813e9fe9fe3a4945183dec972fae1f55f759780c8fba12"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.SelfAdjointTwoPointSpectralExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bb75bb7fc93d65bb106b73549e07f227288852eb360a05bc216c82b92f4c996e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.ThreeDimensionalLieAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f7401bf17b6f6ff10132bb56aff7fa29f8d61c1b41885f1c0ae6ecd4b0729dce"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierAssociatorExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "63784822f5f11023ce7d5efc8fe9280c4dd11eda556ed5ad5f2450548991c300"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierBoundaryFoldTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9720b818422fe0dda68ee1142927c6e4abf7631cbebfbe1602eb909148198862"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierCompactRadicalExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4eb980fbd60da4b6975c67d2d481d8778a688be472688bdbf51fa382a9e68dba"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierDerivationAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d22f4f9870b3c1ca72713c1a4ca73575e9d69b9364ad24c7956f5b7d96517f95"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierFullEnvelopeExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8446905ab895251b67426f5a69d1c3f4fb660008bcfcb429c40f20e9cd47f556"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierGaugeEmbeddingAnalysisTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "84039960a8b379a0500147296e3e449fe79a26d9b516bebc491f24d5328cf981"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierMixedActionNoGoExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a052377e592e73ce2eb9ab187bf8f3677a0b40031791355f5e89377f978a6c90"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierMixedModuleSpectralExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "66d16e37b6810fe5f6de2cc07ca6b00508d7b4e82ba289090c5ee1f07a79d4bf"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierModuleEndomorphismExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ce511dcbb0671584af232b17b8d4b13cb9890702238c2e2bae494b5ca829217a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierOperatorAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cbae09252938db9cfd457faf3fd0296adf32af51cffdce173ccafaf7e337e537"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierParityFoldTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "84ef34cef273e813b347b76103c9ff573a9951d97ba6df10bd5d93963ed1ff82"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.TwoTierRadicalRecoveryExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "da052e31807ca86529e6907f17108704f807c9abbe0aab36f7039b97828a4e29"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.bridges.CFSTwoTierDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d85234ef1f49eaa8fda329a416c0a7ef9bb71ea9ecb66559e5dc9c98e5b729bd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.bridges.CdtTwoTierDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "884b16029fd7bc05ae4bfa2bcd9d0c0aabc8a4ece72242e2a62037737e4a20b0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.bridges.CstTwoTierDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2ef7e67259b7a3b14162501462b4b360081e7b1d8dd41fd10f0aacc68736b239"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.bridges.TwoTierBridgePropertyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4a1ed71a3bb461be5519568b72a3c7582d566b40f897ebcf5f7949350dd347ef"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.numbers.bridges.TwoTierBridgeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "739728f0b770d7d5752d5b183f7b20143f3c94174db753debcd01184d8eb9568"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-mathematics.topology.FiniteCausalTriangulationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "914021523f63f84fe428ee3691878b38f920ea6a9b75c230cc10222aac1fc95b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.AssociativeQuotientTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "78531d9415e1778c02d4d68ee4b4b5285d2c1d570201230c2854e09818af85a7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.CCDRDerivationUpgradeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "53b5754cfa25bc7fe0acbfc61b8194e0b62b1df48db924ccf453e1e096f6326d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.CCDRDynamicalDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "053eba11c1bf6b74f07e9e17a0180f22f3affe4ba41b5a04769fc71df64a3de3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.CCDRFoldChiralityAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8894c7c353e931810bccb035d9e46c1f9ae494bb8d51a5a2d4d9b821c9a4e47d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.CCDRGaugeResolutionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cfe60cd4030aa919497c633cb3c71a45cf382bd6d3b22f69265f919492db5290"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.CCDRHistoricalInvarianceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "09aeee37f9861b5680b5286c5bb2424dfa18ac5716cf5417a5ea403f3421c1f8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.CCDRPhysicalDataValidationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a9e9ed470a62b681a4c0e78ffbca1fb4667d8de874e403f0bf02ff099301f0e8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.CCDRStandardModelFlowTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a08c0f5325f9875b88ab91f7140c95ef79e37f75c3c49ab10356078d1072d5c7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.CCDRStandardModelPipelineTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d2e5b2fc2d895813ce246dbcd4656c4bc63f4d8174b649875ccb8734bce70de3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.CkmMixingAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9935b8820b9de2f8dae53abb3b2385f2f468a1eca628bae5652373d9fcd4c1ce"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.DixonCommutatorClosureTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cddd00600e35aa2d60a42e613b70b6aa5c555eacdeb3c1b5d3abe657214b7af3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.DixonZ2GradingTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "68bbb76bbdfeece05aa087016178e9e7a896a848a9c18e91b109741452322374"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.FiniteCausalFermionSystemTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "017bb37db584a5600c3114d9b703cf3a5b71be67881693b0999eb605692205b1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.FiniteCausalSetTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d248c400e92a447ddff8e117eeef4b1becec35a9f7d3bbe143f7abfc65e264af"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.FiniteDiracZeroModeAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "739f7bcb8d7ff2245e8f096807b803a4684e7078f0945155d1ded6f3c5a84a70"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.FinitePropagatorAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b39eea4ac51e3f7180ba896e66047841c397437ec9803c14cadcd2032de53a71"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.FiniteSpectralActionAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2995c7af1dfa534f132952a399003cbcdf8f155d50a270bf35fa876c3c5c4e14"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.LeftProjectionIntegrationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "19428b3b7914ad8da3a5ea6bea718ebd4009682ecf103597681e66bfc267c3f5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeAbelianGroupTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5b9bc8bdf7fdbbaee70116f846811d98a4e5f47761404a4393b255e8dff1d76c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeAbelianHomomorphismTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f647637819e7c38c3f10266fc4d5ca32c45a1862a44a0f2e93e6e08177e29350"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeAdjunctionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "aeb8f9ab43d23b30f9ebbf8e6d5d668b09d5ce157bebd8757cfda1752bc34036"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeAdvancedAlgebraExtensionsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "76ba6b1d71b059e97b1158fc8eda56f0a66f7773b67e973fda651be2f0a232dc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeBooleanTransitionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6e0ef2b39bc3780976acbd5050a52e6844cbb8793f367152ca4bb532ddc30782"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeCategoryTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bd042855c7354e521727ac9335d18982199a622ee59c7e831ddc2c0e95dfe288"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeChainEquivalenceConversionsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d49f2dedfca58aaaf02d2f12510493e59f499a64e0715fedf8a1de83cd9d7c90"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeCoconeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e6ee4acf697e689cd7669e53f8d63bffaf35da258a281fa0de936f9447815787"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeCohomologicalMayerVietorisTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0253efef6b276f4079bef2a6d89c184ad4f52972babba33ae43466dac7b193a2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeConeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a8b5c37ca04bf7e7ab3312c0fa1de87a66d06cb4ce4ce2d56fa654ede1370772"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeConstructiveHomologyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2c090507aa79cef54c3994b403813a4da9dee623fd525bf1b9dee3b6f5b1d423"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeDixonZ2AlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "088543fc71ca899b27f72865a3fa47d5b6b7711f0afa51db6ba6ab85f21d83e2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeDynamicsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8ab13a2f0e72da696f9d2dc03dd4e5740b8f61898a10686a7440e21acf09d8a9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeEquivalenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "26785e816d3465d6bdecc40c203e4ab94d19892e02c10d208cb654c9166e8cbe"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeExteriorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8adb456a66998c5d81d95f5bff0239a205ef08a03915c13f4b42b01fae429ef8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeFiniteFunctionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6ba565b22ad73260210faa50c540e2b52488e0b460a02c8569318bf69c72d90c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeFlatAndSetTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a490dd84f58f1a1d63cc3980d1fc9da2cb64042343574eb9bc66da4a384abd58"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeFunctorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "60caf66ccbf38d6b3e8137d648ecf03a08fdc1acd618106617b6c1399a437f20"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeImaginaryAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "484ab4ffd5c5a25679918133c6bbfa44fe0eaea618559461182eb2d6595dcc2f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegerLinearTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "836dd3fcbaecd0d8ca3bcd3bcbb12f18f9394ece5005a51cad0f5b914bc0f480"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralChainConeMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e708b0472d0943341ebd4642bc9a2167e801cbd1473c24481f05f80aebbef38e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralChainConeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b768f4c8955dd2c0ea87700d46dfe6dcef00d192750b9fb0cae9332b601991a1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralConeElementsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "53b57f43d0b282d5ef007f3bf91548cdc967693d6b816c151f27f49063843260"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralConeEquivalenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8bf61f3b55c86016c002ee6baba1bd9926405c70689bf7ff437873433b10c5e3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralConeHomotopySolverTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "09524fbd85bf3a3d669f1b63252835e1362d9a2a0c7b07a1a8223ec7ff49ef33"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralConeHomotopyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ccddd186082733c0897ed676b2266200228994bb9f9c2bd22fb9337a16613eb8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralConeInverseTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ed58c44a35dabbfeef5f464fbdf39a8625c4bd29b4c8eb0e6bf580e1c2a511c5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralConeMapArithmeticTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "56efd7cf510f5a339408cd281d2c252700462319f80003776f8e2dbe7f8220c3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralConeMapSpaceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ee5a6bf40fa381ad65d55d9ed0870132426d3a36ce9237baa2a6afe76ef28509"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeIntegralHomologyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "21f9d2e6619e4aa1c6e70e52e1c245f52cc20d359bc9ae5d34d89b042914a915"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeLeastSquaresTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f3eeb9f8c3a87fd86071139f8c11553b6072c718337ca5ff5698f035d4f29d13"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeMarkovTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e6edbfec8aaae45312363cd9f3115cd800a63fcc92fa343c5671e9a430537f4e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeMayerVietorisTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "62dab66a0b1355b44c14024394953029838ef3461215e810838e98a2b5d2336e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeMultivariateCalculusTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "614fa0462243a065eeedb8d51b805a894223eb80cf8a12425fd9798960a836b7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeNaturalTransformationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "897df3a21104521552b49ee9d20423189841910166eeb6946b2ec06bb2c19577"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeOctonionAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ca967ecebf2565213c41b0601bf7a0bd31895f9df617dd65eecb9810c7cc7edb"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeOptimizationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "282f6605a2310a58e7c8b6280e2ee52c29111355635a9cd02b6a3adef5fd4e6d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativePermutationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2067f579678f793801efdf5a99f0bd61f63b0e22cb24a735e97766d70bedcd3d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativePolynomialChainsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8430d5227a45ea8dd835ece6cfad6569c3b095f207ec98437d20507c0bd3ff31"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativePolynomialFormsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fee88cdaa09429eab8129369a0758efcb6364138326bcf456535050efc9c6ada"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativePresentedAbelianTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d919cb300d137a626423cca3d202e571f6e7412c3b72686c4f1fa1943aebdf0d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeQuaternionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4c2de881b1f6f16d0bdf4c55e806225ecda9a37a6e308d3f5c898f9150c32a1d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRationalFunctionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9db0ff7eabc8737a48e44b4074f6a8f602c44df0dbebc0da75a3906494af049d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRectangularLinearTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f27ed9e44da2b471dfb8384cb8277e155d055653014dab4f6505edbfd6b01551"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRelationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1ecb378a102849fe0207f44f4703537a46727fd1bcf3bbc2ac24f19644c4c52e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRelativeCapProductTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2f7075e674422e9a38b3e86e7f93ae4bead3965054891a1d85dd64386d6057a8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRelativeChainTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2aba43d3145ac7b4ddb5debbfefe278beb17ed98a642dcc14fc2c8dec0816b96"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRelativeCochainTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9aac0bb44c0472ecf96d21d4112a9ba9225526b8a843e1aa679195aee19dcb2c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRelativeHomologyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ec89f5cc2d372b23135d1f6b8f6051e81b888981cb9f24152c16ad91027d9cb9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRelativeSimplicialMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6bfa6e32ec36474f62a83ccc255f8a972f2a4474d984ef2cfef6caebac29d7b9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRelativeTripleMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "df623551e0a5d43370d2d7a8b5ee61d235e2181f95872d71bff872ea123ece59"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeRelativeTripleTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "dda70a42dc38aa524d73bf1fe37762e516bc3f8d88f68f3b007308619b5cd1db"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeResidueRingTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1b2cfb36f111b7f3d81fe921fe63a8e455827b58f27512681cc26ffcfbac58de"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialChainEquivalenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "350b0c07c415290205f1bf0cc8179334b3ee3f747a890fcc5eae4fd6e52f3f97"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialChainHomotopySolverTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "18dd266dae8941ad3f9b67669d36c48b89d2734b4f55f845663651422d41cf67"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialChainHomotopyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "03e2d53e0bf1f18226bbef5d23ecfee413323435e5f202b59735be428eb840ff"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialChainInverseTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1a2b9e56910dacfab2c0171f401da4f367f7c8465e68c92bf99a58b4c8ddd88f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialChainMapClassTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "843f2829126dc74d8a472b0528e190de6f0e07cf279b3bb9630f66c4b9135039"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialChainMapCompositionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "674290716fc3d2be8d71b4b2506ee9b319f1c1f58ced78a2a90aae3fa81b84ab"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialChainMapSpaceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "dc6764e175e7445a6c94c16033ac7c9654c495e3f2f84ef0858f993e4a80796a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialChainMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "50febcdfaca1803bdeb7d6c5ec76ef812436d773399bb419e3502c071ae7e3b4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialChainTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f71e0e079cfa0d9b78385abb1fb0df461c65e7ce8c861049634c5f29b1309502"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialCochainTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e3c4d1e6a3b15abe1daf76ff137c7f488b365c6da8545481ec5f24585ec972a0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialCollapseSearchTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "141fbe8fd68013e38d569d6bf63662ca4908c86a8b3e7306eae4d312a4df3d80"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialCollapseSequenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0f1f39fc08f55891ce6f454103edb246c8ff8fefe99dee37c82e176d3f38b0f9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialCollapseTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0c839265ecff502e5728453259939e08066bfc4f10c274d53b20d0d8f8e99d5a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialCoverMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "56543b160ec4cd5514cbdeacfb6ab87852e5a99b8a43f39fce51c48bbc50e681"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialHomotopyEquivalenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e3c8b26311ceb79a46e7b1b0a45cf69e680d0bec7569efda07c143cd84916dc9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialHomotopyPathTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f0a404a96a3d619493ef12d1fee1fa2d6bf8e23c2c97b3ccf33f16ee6d085f3e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialHomotopyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e0ac250da193716b87c276d6d5a1d69c7d1c8535793091739067ef101489fe13"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialIsomorphismSearchTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "50d96ffd42ed36f304481f5df5dfb82a0b2b670fe1c012a6875e20f8a29fbbce"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f88e1f57a49cdce56c81488677ed5b25860d6d1a875a0166a7d3a62d0e6ae679"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialStrongCollapseTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c7ab86953b81db6762aabe6bd8f0a97dd07afe40ef0cbadefc3ed825fceffad3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialSubdivisionChainsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b0a81c5ff2383bf99aff5ea892919a73084cae4ec92397eb7ebc3bc6cb4d36b0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSimplicialSubdivisionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fa7e5dd8f5173768d1f6dfe3d2a6a2ce02807cb985910631e2754e5bfc2a75ab"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeSpectralLinearTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0b21e00b76c8b8f2370c52fa4540a849f013e27955625d3f3cddc62714a3e325"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeStatisticsProbabilityTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "948a5f140c6533a6ae076ba2bb012c52faba504afacaf17d5db1cfe4bb6e222b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeTensorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6d6cf700ba7a2eb5b5ee1f2d09f05c39f888be0a7bb4b5ec72a79dab9507719e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeTopologyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b6102215ae6b53576a256eafb88a89eb7ba03a8660d4813cfc6ba7f3e972a687"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.NativeTwistedHahnMalcevNeumannTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "eae6cafae18bc42e35e7cdd31386ee941299f1e8171cc6ac7fa1cabf72ac1dd5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.OctonionDerivationAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "65a042ccea6d02e4990f380f20821045e8c3f707b8528ff92f5bcc55418b5f95"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.OneOperandIntegrationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9ff58526f75c555fbf4b81f3d5452ba6b71c406177c2e536ca6809c68fd2e2c2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.OperandOverloadTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3b13a9aab3a039b56ef34ce4011385639c79a97b76846d203eed597668561d79"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.StandardModelElectroweakSectorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "294cc606ab975261cb7179c15d6532197db1fc71b010c591d1ce5d15d5157fd8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.StandardModelGaugeModuleTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c562057c43edbe780c5d0cefab1375d541b4f4814d5ed14e8fd895ca003c6605"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.StandardModelYukawaSectorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a74dffb7d800850c10227b14659a8994d97754d6bbb5a467d6aae73f9162f4dd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.TwistedHahnMalcevNeumannStructureTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e1b5d52d2a81023cc00981a5f0cd74d31035c0ad1cd759b17002b2b3ba45c535"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.TwoTierEmbeddingObstructionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "48deadf11818d0ce2c155bacdb06178c714bba038c0a47d4ef6005b6558d1421"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/TEST-operations.TwoTierMultiplicationAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "adcb621d25dcab7f753e8d13f1a9426fe2f7db1445c69ef3a49a42895ffcd6b7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.CatalogTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e37ecda0c3789a9b902fede4d41e42e2853d150ba97130c290ea953ee9c5aa3e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.ConcreteAlgebrasTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4439056d44ccc80ad8faebac2629517ba1f8cba0ec568c8844664a615c700711"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.CoreTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d84ac44b86347f4dc2b35cf89f441ba15c9ce5fbb14f7ceecfbe3c9dc5150b15"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.DifferentialTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f84e0a8e2276c98a7e47bb02d75d9fbce7d5406a378b349a92b30e1b977ad4fc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.ExactNumbersTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4285b01e1672e2a3cd13b4bbf16bf5441ca7879017cd31f775c00c68b2890a7b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.FoundationsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b03c7c2b850300060332536fd2c5092bf3097f7c38ceca1e2d3df60123bf1fc7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.LegacyAdapterTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "44507eb2dafade60271c247e1ea21c8cb1cb69220d3a4fb276c2f49b778a41bd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.LinearCalculusTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3ef8320fa73777ca08d4d8a9eed5caba7816985af5d64eaf7880946d27f10a28"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.ProbabilityAppliedTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "31b782efa5cf8e35e44ba2f8a66d19a38db3b4d2f59c2198547b3386fd5013f6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.AnisotropicCompletionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f88ec02af57c01c50d77d8de12701bee5860c7865f2e611006ec4f11080d3bb6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.AssociativeClosureExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3d7367afc34c0b1927f9c31e256bd83dbf0c0b70d50951bd82c112aa8a8d5096"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CCDRBoxFoldExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "dd65b4d7c89d94ae3ea27d2f51599bf44bbe380a8d6c2102bbb74e52f4859090"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CCDRRelaxationSelectionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b7aaeea915a69f77d5e1e8844c3be9e715f87d72b4c24a04b537dddd720d7915"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CFSBoundaryExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4b759a84e838a9f2d9eaaeb8db3d36fd5305fcf2a6234741666cc335c3e762ea"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CFSConstrainedExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f3df167a627e6c628fb86b624e4b0530801e719bab0ca1fb5c3d2fd6ba7bb72a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CFSCyclicShellExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2984363ef063d41e88adec57a0eb849a5524e7842b32daaf70451d982d5f171a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CFSHermitianMomentConeExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9c4a78a75a20c7e415812afc045992c23880234b13df895c04448b20a746c49d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CFSInsertionKktExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3903ca5bfab97bc51a601bb6cd942f589d77758983cbf8c6c374227f062b068d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CFSMixedMeasureExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "61bff75205901e8e73970e154ccec262f68bd753ac7490bcbe88d422515fddc2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CFSNonuniformExtensionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a2805d05231567c810b47c28ec14ef3d77bc3cbb9898d6013774923ecc9184e3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.CFSRankOneMinimumExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "98a51dfa86acc0cc8599d25ae8533eb2e3b596adf6aa9f653ce2b588c6f877e1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.ConditionalHyperchargeBranchesExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f988fc4a0eb63c4c73610e6563b4caff8c62bca6588721bbd2bec8d8cacc4e36"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOActionAuditExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d4a416bdcd8a294ce5eb69ac54f58abf00d2d60a9e5092184e629906b6cb9130"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOAmbientExtensionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c9a6d4f68e3b9b4c6a0399a3607fab0e9ca8212fa760cbb4715fb41bc9815954"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOColorU1CentralizerTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "689069f462c0878770ec25294a7510798b6f7ad49abc11218c0e35151838eafa"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOCommutantDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4df680848c29c1b49fb5ab02eb40d77cf0cd6277bce822998713444ab1c31d33"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOCommutantStructureTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "588aaf4b51b2dff250fdf943d0f203406babe282ce23c263f61ba4be02edc648"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOComplexModuleExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ed844745f783bc44b887cbe541a555e7165321790ac0133858aedef951cc6c2c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOGaugeActionAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "971824493af15daf0d543f9343ea6e9e3da836ac9a52a21aad0b80c33f702c05"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOIntrinsicSelectionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8a33de7e61b086725cce23b8eec6d633caf2eb03fdc26d0b596f2a0ff97b97d5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOJointModuleExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8c656e51d2f7ad51349b818474738577ff3ceb1390217d2deb526953d5243964"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOModuleDecompositionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "428299519c345a8df003d610ce3589615423bb6cc679bf5b5af54f93c17f6669"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOModuleDecompositionVerificationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b17e0cac3526267dd11c65b431e6ed93982c932cca22ec5199131c1b18fa87c5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOOccupationComplexExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0e6b47b833d311fda513e548b50693ed1410009f847ec16f1a94fc3657648f52"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAOPositiveMetricIrreducibilityExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a8e4b9ab7ab76235f619f015bc72cf201edf314521e1cc3f5275a8374434da09"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.DAO_GaugeEmergenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b42c33f97fac62badddda9a0141256cc78442d1815fe920fb75e3edc513a4927"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.ExactRefactoringPrimitivesTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5507a62cd55d82ec3ff8a6c87eb1895db62ada7f5268be59eef94fd70e3eb0e7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.FiniteAlgebraConnectionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7d79e155a2cc5b7247dd7727f8a07342d8f301b914085810922a89b3c1cabd8e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.FiniteAlgebraFieldActionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "84f0c9aa96fa71e0ec446714d9fe55a5471eaecaaef016ce2ed6390c2eef0d56"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.FiniteSpacetimeExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "13676916de50b0278acae4b465ef063b1e4e101f9c5926fda5d7a3b2cdf58ca6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.FiniteSpectralAdjointExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "62b6b79ce8a8e1eb53ac138a438aabb60258ef9f414e6bd5ce2ac98e4c2f4977"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.FullTwoTierDerivationAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f481403f36918dc89449855420f174eae2cbc8c54ab4efcd4f93c30386763c05"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.MandateFiniteDynamicsExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d8701813ae0e65c02bdab89abad80d028d1e00b433d37cf4b64e8ad70784dd68"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.OctonionEndpointParityExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "817f3a8c06d637b9aaa10a2d036df813156ba0ab5a8cf48ac3f1a73d87a60f27"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.OctonionGradedDoubleExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "75b9bad02789bb6cbfa76813cf42181dc0749f1c3b9f6f914453d728e0f8470f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.OctonionSpinorModuleExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6f6aa12fc67e2e5e735ea4ab0b44bf9668e54523a30efd45a26d10cb84ff8cc2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.PolynomialIrreducibilityTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5bc6fba4c568d90253ae0b3e2cade5d65c89801e390138cf4a1d292ad2241668"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.ProbeTask060Test.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "87bf9eeffe8f1f897be41017ad037e0d7534de3c21293794bcb9c8ac38b00620"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.RationalOctonionDerivationsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1d0b0d340797164347fd3a111bf0816e3afc5f25d5fa9468c39aa220003f4024"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.SelfAdjointTwoPointSpectralExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ed61c9c2bc90861877f2b09ab776dd0010ea18ca575712e6936ecc34b3b2bf45"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.ThreeDimensionalLieAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3969247c5dbcb4fc20184903de863849643735190ec4db5aa8fa68c4e2b0808f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierAssociatorExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7a699e6990ac9b8bdbcfa0fc6e634b000a63c3f5348892883d860d6d02ace2e8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierBoundaryFoldTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3ec7bdd9edbd7a5d95bd9d13dea7719307648fe1c01e7d9934bd1a799caf0848"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierCompactRadicalExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "351506befbc8dcbba7ef34c44d45b79c9374d5b7d537d39f1cf4fd13903914cf"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierDerivationAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "999d70750b6853248c684005554efcb8e9eb93547263864f1f75306ebf612761"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierFullEnvelopeExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9acd44a561bcf7d14369577255f1494f5561ceff4947432e17c4110730a039e8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierGaugeEmbeddingAnalysisTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8b9c28f0cadf83cd45fb6a865fbf2fe2c9c888c2235bca3a42169a2901ec0653"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierMixedActionNoGoExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ae7368f73a7e2707dfbf75615e8fa01409ec158a0e42d17a723e4d063284c752"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierMixedModuleSpectralExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ecf949445e247b87dc49f4b142e8872f92d4520672ab85b825b81fe3f44d734f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierModuleEndomorphismExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9acbac5b40f9a9daad96f138e27737434fd8a46e0a394014580660f1ed62aca2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierOperatorAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fd49b07659a11c2dcfbecaaac5bf90c9b9e669384da09cf32c8e7528e2033017"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierParityFoldTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5a69f2d9d62775696b49bea75fc8cef9dcbd50a2cd6a89b6cc5b3096c492257b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.TwoTierRadicalRecoveryExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "010379a37bf478d8532ce491866224a89aff162cc4a6b1a6a376213b4e6e4a28"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.bridges.CFSTwoTierDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3af5c151a682c9bcad47326db753ee509ac2eb051cf69da4a2dfe223850a1684"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.bridges.CdtTwoTierDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6eaeef795b4b67de056e82b17266ccd13778fe1113a52ef2e60c6c321cd8eb87"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.bridges.CstTwoTierDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "465d0b98fe445137b85ee9bee3ecc79c2b4d2fcf89e770480afdad9559b74e49"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.bridges.TwoTierBridgePropertyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "be693f4f453e4e17768c5a0f6bf2903b2f79e4198f4c6451a6e3f17d6c449851"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.numbers.bridges.TwoTierBridgeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "07923a20cb4e161fb0fe7a89ce64f9767229edf93f68d4c02d3b06adc1a408bf"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/mathematics.topology.FiniteCausalTriangulationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0dc166e8ba505c9792dc0278fa6645b214e3150f0d6db2661b8d1a3669d6606a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.AssociativeQuotientTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "952e50bf0315233733708fdd2f760e629d215bd7f8ec369a214a515458cf9ba5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.CCDRDerivationUpgradeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ab6c5235a19ed806b5d014dac1c9facef0dd6d6e00bcefdff1cc18b529a28289"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.CCDRDynamicalDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fe46ffd2c25e9c52d569625dafc15efd6079b86559229e9d162065af50b34bb1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.CCDRFoldChiralityAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "462f23115b3c50de3f155468404f0a3dcfc1477e6194aa38235e3bb9ecf0469b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.CCDRGaugeResolutionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "16b1d5d55e37f9313d2f7f5263e32826e78c94d78ced55baab386acbde57eddc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.CCDRHistoricalInvarianceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c948dd1a390db2a1d23125d1197857de05f0a5082e5dc55efb0acdfc08515eb6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.CCDRPhysicalDataValidationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "256d1d0740e665aa6ef851b7365c3120abcb6f59db103862268669fcb0659f60"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.CCDRStandardModelFlowTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "237ef77541ad9265c75688f1055df1442cd00a86f889d0a4c11a2b05b664f509"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.CCDRStandardModelPipelineTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f4cb645c0d7f0720e42e80b3db82f8e4a6faab665fa602ff17ef96ef068db015"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.CkmMixingAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c5025aeafda93951f364154839fe84d0c7dfefa39967b45a796502dfbe6637d4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.DixonCommutatorClosureTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7619eb555c0867af515f5ce14cd47aaa90f4aae9a5d28288cb1f767bb81df624"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.DixonZ2GradingTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ad2534d14325e9c296ec9dabf4fdb7bd40b9e8e1b638fd6a5a0f0518a95a6e45"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.FiniteCausalFermionSystemTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bb83bb072174f41a44144df46db8342505e08ebc3d008b3a2429e4a8f6da210c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.FiniteCausalSetTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "78ad08d2cf5a61cfe97287a362f93311ea409b0ce58f7d57e1bcb633b9b2f21e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.FiniteDiracZeroModeAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "da4f5b9e7b0bc60a9de82fb483b71a0e3197e0e186eada18aea59d409d47ec5f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.FinitePropagatorAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5a113bd4095b1edd2b8d0b189fe854fdbf366cdfecc0f8ca284444d05f539604"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.FiniteSpectralActionAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "34b6abb3aebe8d7aec7a7350c8f8e5f49d0cddf81382d4359c6268ebc69d08ca"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.LeftProjectionIntegrationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f5236571fadcdfae5499087c0b559fdd5608a3f6f1b1c5ba9504f0781f222f5c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeAbelianGroupTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9ec1fe190acbe71e92dd73e0b00501fd2c8e7d4f303dfdfc616fa9a96a3dc680"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeAbelianHomomorphismTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2f59a9a1f59e84b7eef09d9437226f027a44e979aef697955b6af78aac1a3ea8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeAdjunctionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6480bbaba42b458f031303e083dd85cd7a7e44fc96c05f1cb883660f8073c592"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeAdvancedAlgebraExtensionsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2bb90577b1997b9a7c92bf89d42f8929f86876cc1b37eda34c8a11c60b084aff"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeBooleanTransitionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "37a5defe3274aa532fd844e9c85da4b305006988bcd937d5c2bec406ea288b42"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeCategoryTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "505fd8657034d2abe9923d16edc45a7a87f753393c1b00106db461e03787b181"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeChainEquivalenceConversionsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4b6fe4e1e017c99c6c2d2f69ab7fbe7988e4dc122d54f7d6d0b3966ad4ccbf22"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeCoconeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2ace163c7825a351de879d4754b49f9317fb5086bd9acdbc20d12c1f8d70a6e5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeCohomologicalMayerVietorisTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b5fbd4fa58b66ce99cf3f99b73a1ed9e0af79cbcd4c9c72b9837dee4e0e81d85"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeConeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7ecbaa635109ecbffe0c4b596240fbe699ddfcd0642ab2a8eb71a91f713cd686"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeConstructiveHomologyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4dfcfda5a12cdc07881879e79866021ec112b2f480c2ff36ac4b169fa4527631"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeDixonZ2AlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b5c68fe3a7268c78b3cfb65fcba895e5ebfa7ec4265e4bb997d3d5662cc95fcf"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeDynamicsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1f697243d84b4b91c70602b580dadb0b88d4b070c31b5e1f1fa5fb9ab35ffe6f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeEquivalenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fe9a2b766eb1fa5adfe7a71feceacfb1294d630fd7469f5939b695d23f8f4d65"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeExteriorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "94825e44299662bc4507edcb67c22d1c6baf1d7120595c8386ad119f899fcd11"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeFiniteFunctionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b30a4845afd20ce4ce79547d7087c1227db0f67da3628c07c474d45d9ed31d5d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeFlatAndSetTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "518815a615357495d3176eb502c37295eddc09be0bd38f70c83ad5c0c2846f81"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeFunctorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9201a6f6a9045550982b376664873350ded5f13da9b73b606d55da99bb5c0bda"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeImaginaryAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3d3cea113dfc78522b407054a7e2b418f2f4e7ea1755559d39299befa715e5c7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegerLinearTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cb21059469add9ab6f0aa12c18876de175b80d8a2b770e2672f5fc9a0805bbf5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralChainConeMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5d01e2b78264622aa678f24d2576c7a1af5e85eeac9b68ab647f583e54e4d7bd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralChainConeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ef8cbc2f91f9dc9c1125ba5b4e7e04d93e4ff8d86a6ce4ae5cbb3a84f590d56f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralConeElementsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1e3bdd482b65c38adf0c15d5f66793b34b556489a35f3f73eadd56d10dec3ae5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralConeEquivalenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0199f4fadb5aa67ff52a8475f2bd9f9770ad40065f676b4b645932a550dab20b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralConeHomotopySolverTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ebeef577c415c002259bf586b1088b8590953be8bf4ef311e1bceee67ba35d2e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralConeHomotopyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "be69a1e72dde0760e8734155e726ca42a4d1318a0d7de85b0b015f7446fcbf18"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralConeInverseTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e919a43b5716a38fcc14cc4be9b43b5a4b37fa1a09ee60828f9029b040975fd2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralConeMapArithmeticTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "327b265d3eb7815647c0a6c288a0a2fb5ecf572948ed2ad840c102dacd16b75e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralConeMapSpaceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3f3c63669a4f8629a5818d275fe5771209b4d57d69bb80235a9fec42fae2d0cb"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeIntegralHomologyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "aa8086c513828f60a135ddadca153fc0c848c8f3b2962563b0ef18c387d97f15"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeLeastSquaresTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "68f75c3bd223ba531407e0b017fba1a806c6968daa0e5a4e7ef2e79aa8e1db6a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeMarkovTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "670236cd61c9a046d369531bf44d112f8a2b47de7f944d6ab352724e326f4ad8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeMayerVietorisTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a9be342d6adb27993ff519a1b2acf5dc028cc594ab2d9320aa64490c54d0b7c4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeMultivariateCalculusTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "92984b7490584ed749d5c7660b9ec329c8a0bf3ffc37cf34fc7f4f115eb514a2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeNaturalTransformationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "44e895694a0c4fe3b57a866bdcebd4acd6031f6eb3f84f2a8a971c4d9692cf38"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeOctonionAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4284130c5c89e0dbe322e0c77741d1e9560ef59c8ea6d8f4161b6e62ee43ccee"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeOptimizationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "643e17b61d93e4f1cd10eb16b823e320719a8ae6c47aa8679b5c9fc21cff5ecc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativePermutationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "54ee12b41b882a0a4f53969b0f5acd620a6ceca30d1b4ab0e4c8239d25bb0c71"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativePolynomialChainsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1898d19474384c106b6910353e1813a29f345df331f85bca01020b3a95af28db"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativePolynomialFormsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e08250ab603f743c4cda87bb7733473f8aedf4446da05a048cfbcfa2a90049fe"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativePresentedAbelianTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "61ed5f07e152d8e711defcbc06c1bf3b80da1cc8cb8580cbd863a9285fe9cf28"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeQuaternionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "47e9000a36b67431a3d1e90a673341020785780d408334e0c2b57fe80a1b2782"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRationalFunctionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6bcd19307c42de6f3423bf7df7f22a5fc1a610a6a6b11672f1c99f955c538c03"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRectangularLinearTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fc6a8eb792407d7ab8156987519faac4a2872a75ef7ece4a01485b8b6942ddd6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRelationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7da17a29a7c991f8291a61599e72c519a6bb138ca73af07b10e87e6771b98dd6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRelativeCapProductTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c021675846d498b6a318a0a957546f0ea8ae0fc5582293edc1cba7ecb3b42415"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRelativeChainTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1c904e3dc15e312ca64bb8cfe5a689ae93551ae2ea7c7b72d4e94667ff10950d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRelativeCochainTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7f39f5f74bebb70d3c84b00fa2631a49e78f29cb9491179ebc88228da03b189e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRelativeHomologyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fa1d36418b282977906cd6541c109a032c80c980a74972188b6f13269105a5c2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRelativeSimplicialMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "65df1323d42bdb347759d5cf71d95f6d270e1f0902e9112ba22417c25e17e09d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRelativeTripleMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6b2ab7ed48be03537261cb4c82b33d132116b728573b7bab6a2b99d55d1e4c5f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeRelativeTripleTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cb506d1d6cb817727bc673fb204bd013218291e2bf24db2edf40a5bfe3ca171a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeResidueRingTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a320f1e936a968c28c6fcc685ca51a9e4d617d012ae4a4c1a87eaab5f03a6f9e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialChainEquivalenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "eeef05ddd2e0c5127c921ebe5417295005b3becbaffce057f422e0a4f595789f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialChainHomotopySolverTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4e3bde5ec879bafd7134c862d387e3ba1b147557255be3c90ebefce74484fd0b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialChainHomotopyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "06e020d89991af631b6045de0e4cf784c9de762d83f671ba02a4a143420a77a0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialChainInverseTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "12e44e2554a59c960eaa0d5b96334b68e02222b1a43663e1f4bbe88dbf82d640"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialChainMapClassTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ce65c430ce44a1d48b4513866644948118351703d6dbea8881ee370e0cc72fd6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialChainMapCompositionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8d29a8fe6725f44d5e1cbc32585ae8073e92127aaf5d2dcee87638e7827b27be"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialChainMapSpaceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "553cc6560791f5cbbd2954a62a94dd87929149920085118f0e7a4cef709c9cbb"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialChainMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b9130711f100e301c5ccc60ff0d56c2afd19889180539ffe3105b3c1a350b0d2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialChainTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "70c943343df9c4e60b2a0ba310ad96d409d395a741eb7c7176030b20fba99142"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialCochainTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f30071327667bf13e527af36e8100f5b1284528a1efb995aaaf97ae943cdc619"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialCollapseSearchTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d211574ecf2449f9c001ea548ce9b1ee91bcd7ecb8fd27bd5c45e04c5bf25212"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialCollapseSequenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1c6fcbdef5379802a40f32e61600c3e18a2a24c8be687c30ebbbff3a09e911b1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialCollapseTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "167e5a2a4317e2b2c9e7a890753bf7e48697760c225a9d3621bc6dc434fa74b1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialCoverMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "02692a9254da08b02a35955297042eb71d4f0673df0e47c6ffb034cea8f015b8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialHomotopyEquivalenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "010ca58b46852f687af006af127658124fe1c56fe598f77317287fdf412300bc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialHomotopyPathTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d36e5462c09f00a310f18582093fac8a2f60beca0a25521bb1a988337608b3af"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialHomotopyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6f62f185089b5d01af3b937c0ed9200e20696bac73fa479cede5aa20864d3d55"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialIsomorphismSearchTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9493072355dfc17cfee912a3b560abd599f5a54ab6406865128f3e6df9145727"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "171911bc6e1198d6cda82f153e03ca5065faca0ae6c231d4f4483d29f02e43a6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialStrongCollapseTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "333e92e727a08d34429b1f64432d31a6ae5c8aa37348cd913b807bf2e24e6cc9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialSubdivisionChainsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ef076772fe3f1c1412d8a216d438c6d1791c54e90b3cafa94a273230deb7b5bc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSimplicialSubdivisionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "06ca86c4dc70823e953873a78bf15da6d827a2b9399f1081dc8c093c3772980c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeSpectralLinearTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "49286797387cc5c8892c9e66de74aab7e88c22fe40d4cceab865ad411df073d1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeStatisticsProbabilityTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "93216f8f8e039c7711f32fb460e76e5c003d6f59df5e645f5471459b567daa93"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeTensorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "aa179dfe6ee924f7e1f2643953c0dbc633e0a88932f21ec1502ae969deb57587"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeTopologyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0b7cfbdb0ae944a4a28e5e4d473af2cd4e0e0ff5dc7713f08b4da81542373157"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.NativeTwistedHahnMalcevNeumannTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ef3e48713f41b29e96ddb814d430fadfa996640141a413b52e75f9d296250ae4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.OctonionDerivationAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4fe86b2d7f3e6093b87effc52c8df8b3d6b93d81e42fe10126115d1e0ee8b686"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.OneOperandIntegrationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a1fc35391c4a298487d403beb4768550e6816b641f00da6278323d1f3b3516ac"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.OperandOverloadTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7bafeec802a868c647db46a3ee5646e8ccc249b740405dd8e9ff4232ce0618a5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.StandardModelElectroweakSectorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a77aae7b4c0e9c0eed92cbac4a5037827af33341eecc57d96f2f65cdeb33bca2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.StandardModelGaugeModuleTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fe85237a724d561d92db107b6e06d2df6b6e74285e9db32a6a3011be8a8de97d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.StandardModelYukawaSectorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "394860c39ba28f931508c43f5c456501ecf2ba97c119e1515f1e3eeb39e28e74"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.TwistedHahnMalcevNeumannStructureTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "27c9d2ea2b061b319ac707d89ca14e996097100142e32287555ab8c76203fff4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.TwoTierEmbeddingObstructionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1e01d5d175bc30ea9e29e2b787bd6708594df4794150071ea9b14163b37a89a8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/baseline-surefire/operations.TwoTierMultiplicationAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "170c3f43c56660ca0bac4baa15b9e45047cadbca02e779a1968172d268dded32"
+  },
+  {
+    "path": "docs/audit/evidence/task066/canonical-sources.json",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c8f7e0eaab8ec5763ed894af16d54815307454db42978bf35fd9a94a81caf62a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/catalog.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "57ac91fdf48d226bfd0c2b2880384f85deea8c2335acea485db3962a0d4b833f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/coverage.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "35bf2aeb6622bd4074c40c95ea215c8cf950eb07d249906b5fabb3931a71965c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-maven-clean-verify.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6691cda9307d89c26d594d87e454c8531d9a554a8252a4e0353b7ac57234bc69"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.CatalogTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0f49dc3a72d219aebeea2e15750bd465a5ac8275fe183f80eb873dac44cb23aa"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.ConcreteAlgebrasTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ac511cff07ff4d44d1355a54d5c01d5f1055b9ca4c501aeb769047bdccae3dfa"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.CoreTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bbd1aa17472fa12ff8606e183861952ed90015ebd6e32231705929ad708ededd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.DifferentialTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e90966123f625ed9c6dd78bcee2edc822a7e443ce4d854b95092cf82ab563aae"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.ExactNumbersTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "71dfdd7325a97ffa7936d52b0ea3dd603f404c17936a4ae74154610594f9fc3c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.FoundationsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d9a3ee0f2d1140b33b39e5a26e648e08110d43af82df89615a19c343a3f9b5e9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.LegacyAdapterTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d6586e67c77219b85259369dd3e1a1ac1ea8579c7b619abca9e04a61fe610e1d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.LinearCalculusTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "089f6a2305bc2cef0a4f2915fa06418bb9361484ad444f7a17962581bd83bbb6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.ProbabilityAppliedTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "665c5470bee9ee2ff984e9580ad9fa979948cea53a548222322089790ae00a48"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.AnisotropicCompletionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "be0ec01ebad109865cde76dcce4059044f51775d5d83308902a732670464356a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.AssociativeClosureExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "efb180aab44d6727b4529c7afedc3c08c096534718fda23ce964d1dad5a7bb72"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CCDRBoxFoldExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d4d29838687de60676c06cd9bc93fbecc8f16a9eca4c8de197adc7e325e7f639"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CCDRRelaxationSelectionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "728cbc3aefec4b2e8a27c0ddf42d2ae9570cbfc508c477d77be4e7c109b4a273"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CFSBoundaryExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "85958537390be10de8847ac57117e3f9d1325a0eb0972379d9dd9c9d41b66aae"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CFSConstrainedExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e64cd81d9efafb23f061c5b2269914eeda988b3391f5c484dbebdfe00e2892f9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CFSCyclicShellExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b400dbde399e9427c02ab69b6c36c600325ff123fb8efe1f7252f42a7a406ba8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CFSFixedMomentDescentExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2a4b9686d6926ef4480ba0b72d108b35cdcd43de104847b24d3d2ee467a58c7e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CFSHermitianMomentConeExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b5d2984021e0aa217ca322ffe354f5a860d06686a43bd60a59f91f7de5831728"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CFSInsertionKktExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0cbec2c72c7bf463543aabdf57e50927327a9698e1b44cfcce9a8128556f8ff2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CFSMixedMeasureExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "27c629c47978e81c3feac673ac37fff96831b815b1392a7cc4627e6b38577e58"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CFSNonuniformExtensionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "236827c992b4b6168748ff603ec9b341ecdb43141614f875b524d14907f45aa9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.CFSRankOneMinimumExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b06e97143fa4356c04761b649acc475e73eeed6b6b4af7a92a127ee888c6e876"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.ConditionalHyperchargeBranchesExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "15ad6b79b262b2dda246e103d1378c09e0ff8ea906e913459c1646e3b76f5b6e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOActionAuditExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3f6d1372432905fbe180e14434cb0d59c9416b7d4a4eadae238b97ecb6df4bda"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOAmbientExtensionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "efefb005337b3018165fa585118d92aa9a60c4f8b4db74fb30ddf14efeb9e139"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOColorU1CentralizerTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0b8b1a468e36abf89a7582fd39666324c7a361623246593b1f66163745ae3f16"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOCommutantDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "445b8c4da8f4e6570faf3cb4bf19d264d83b4ea8a556bdb6ce623041a92bfdf8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOCommutantStructureTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c57fb54ed4b0b6885a7d8619d0be292e32459284e2d9a33d3428d11c9875b9f1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOComplexModuleExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ae31609b4f4a99141e805983c1c4b07c1aca93ccf5e3a825afd9eff150e1ccc2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOGaugeActionAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cd39219312d04eb936854502beaaab4d6b9ace15a67e91084de8db0845bfc8fb"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOIntrinsicSelectionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5b6b788935916679d3279544c64c1d9257be7f7f3478525e9bc64be50a4b5c01"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOJointModuleExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "eb91ebc6076675c3097a2a513f08db17f0f23547c223d1b4e41c74a3f3593554"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOModuleDecompositionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "77b9aa6e439657a086d9929dba5997f7fcc613199dd034dfab801eb7ab586e99"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOModuleDecompositionVerificationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c70e095dd73878c1c8de501ab51cef34d8af2e1d6f19a7773860c2afb220afe5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOOccupationComplexExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "523e18bafe223b30cc3bae3e5f207e22ff8aa879ef287a2bc5b08faa62933ef4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAOPositiveMetricIrreducibilityExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a39eea4d487c5f65c7a5b2e58a6f18365c28071e32be334fd4b2fe7e6c2843bc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.DAO_GaugeEmergenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e9ee659a3ef96a7146656edf7ed8a345763a41ba8420132bda30fdd19728a720"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.ExactRefactoringPrimitivesTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ebfcdace8028e2401c15708022fa4a339bbbc20563cde9997191a4df001c1833"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.FiniteAlgebraConnectionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "88f0d7955aacc00fae606f9a127c2bcdc5d56a2658a0b42ce2cf28a8ad19a6df"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.FiniteAlgebraFieldActionExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b9cdce2d9797a5a3b12cbc56f5ea6a1e45094441f95662f5dfabd91639f5ee46"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.FiniteSpacetimeExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "589d18f4465edd1dc2e753ef4750a0443bd18ec9be5c9657286e2750a9b53b39"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.FiniteSpectralAdjointExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c2fcfee6ae90837dc40c8708f09070069854b6ea4749ec5959a6cbe3c8ea1d86"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.FullTwoTierDerivationAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b0c163e8a42f12d07c22e9f48196c37a4b7ec8d6aaa9abb7c16ec75db9552ae3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.MajoranaChargePairingExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "96b88e125c6f199c76570cc40a824b8642388e8b69fd5c59e2e3ba934be8da33"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.MandateFiniteDynamicsExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9ebef7ef80efd75cba7b9e52f3e9dcad028abb1544d9eb14fe7c17d406e441e7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.OctonionEndpointParityExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "60d831d2c17c595939c6cd418df130ce79b1c0a83e105589d2cc2ca5aecebf33"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.OctonionGradedDoubleExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "84cece5d66beb9251a3e1a70302e69e198eeda84ff03f0b97829f70ab3840439"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.OctonionSpinorModuleExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "47a495c0e05517b0492283f8ab4141aaa5b0ec1597e2f0a6782e965a7da3bce8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.PolynomialIrreducibilityTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cc8d27347d33d995ad0ea8b7220cc0a49e6bfa35f091a95248a4a8809aaf619b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.ProbeTask060Test.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "54649005bd6c5ff341e9c2fe790d48b4f59844f2bef44fd21bfb541aba1d97da"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.RationalOctonionDerivationsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ecb218751f6dd6475676f3e2ced62d5f0985ae780ad1ca1028ae403016873a2e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.RegularBimoduleFirstOrderExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e14e8904755982aea419f60aa27a40f6bfa7d085b2638f6a5aadeed16d49209a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.SelfAdjointTwoPointSpectralExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b6b5ccb472f5117aa00ed978bf365b9c2028e477b5c5463c34eae4e204dec33b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.ThreeDimensionalLieAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f26619eb5d1ca8424fa990c0c84ffbb27a4853beb6945ce3ef5025a3b0e08f42"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TransportedOctonionEndpointsExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "50d8a4884382a62845cbb676d0cfb2ba8c35a0ce6d18ff8cdf9007bc75a15e7f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierAssociatorExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3be5eb543dd2fffaed57c7eded6b8cce94504ad23f67f53a1d1105c7f3509375"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierBoundaryFoldTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1005013430c678ec18ab752b4f4c81e99cfa208396e7e3c05cbd73ce75360903"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierCompactRadicalExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5f7a011a79ca964d8d92b1ac19d5e1dfedec5f39dae08f36c24aedee36e3104e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierDerivationAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f7040f2011b1b5220556ab59810ae4e4b718a29ecdfb4b8ddcb032c6c743a614"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierFullEnvelopeExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "17da9b89d978e0a38f072d23ae014d160286d59d5548fc1f42b1435980cea83b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierGaugeEmbeddingAnalysisTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "346de6dc5af3496bd33749f36923c26398056d55ffba86934e24a541abe9e5a5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierMixedActionNoGoExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "068e15c3822cf03b7fd772cee3987a8f9ece2989145d317bacd59b8b6800c277"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierMixedModuleSpectralExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a9e8b3e2e0eb10ab29414c5dc0f1ed5cdac1ad33476a555c18d251593833ad9d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierModuleEndomorphismExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9cc56e206d95f42ac2178b550d4ed03749ec5bd1d69ab3b6c64e818c377bfd35"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierOperatorAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "93d0a30835180bce9574a1d6ad813434a92a2ec4d1cdd0595e941240ac45aa59"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierParityFoldTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f0b47a4864661e711d36cc8f2dad5242b81573e8716d3d2b97ffe8f9de5d653b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.TwoTierRadicalRecoveryExactTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1cb4765662093056c8e2cfcce27adf3fd2a1ed4aca6d6aac33103b1d68db7de3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.bridges.CFSTwoTierDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0d87421ff9783378ea0af7bdc79750e9240e5a44d0ee8b46a7330b8dde4ab10f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.bridges.CdtTwoTierDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "69d57630db3fd27434f998fe02fe75f3cfb5ec9e5a102d5f1bad520178a9aa2a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.bridges.CstTwoTierDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6f445aec5b1705701bdf6b7c51c5ee91b1d31e2582b0a90677a9caf1745d4f13"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.bridges.TwoTierBridgePropertyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0cf4b0316d17b71ed3c25612ef972efa122465a5d426ac9143075db5d094a816"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.numbers.bridges.TwoTierBridgeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "24fa8417abe04b481b3cc0a5c1a94a9282ee04517cfde6d5f438b0c8eba7bd11"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-mathematics.topology.FiniteCausalTriangulationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "86f0f7c55a4521201cd6f675c2d0a0475c8899bd0795d42334e6eebec5e3b59e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.AssociativeQuotientTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3bfddc7d09b001a0dc911bf77afe901f84d508cfcea52bc7983e80f5390457e4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.CCDRDerivationUpgradeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9217ca84441f7bcf1ef4f289b80b56cadbffbc26db0df69cb00dc42138d70df3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.CCDRDynamicalDerivationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1c6b570f56d96bc11b00b94e6a5009ff2669888ce44ead3af0b1caea56b08aa2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.CCDRFoldChiralityAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f6fdf800754a16622d932736f060b52972fb7eee786cc9328638badf1d305a83"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.CCDRGaugeResolutionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "226f88d565be71a01f46bbdaff3f048790c5edfb20a7d3d150f46ca095236cd7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.CCDRHistoricalInvarianceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ec0f9999a4a61c7772942c750abed56d8a3aa65a3bcca0c216987a693e1fde3a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.CCDRPhysicalDataValidationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "dbcd1c7fd044ee00422b3da7e1ca14d8ca554e45d549b8bf6897d55caf3b1a60"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.CCDRStandardModelFlowTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "441d51db071304024f6e346ee9a93e6d59a15871280235c91238b0a4dae04041"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.CCDRStandardModelPipelineTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "382feaa5f5bcd03d87b09f1ee13f09cdf11fdf2b2f4362fb3a56d2386ab015bb"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.CkmMixingAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "dc4f6debb2210980dd6e409a14f3316dcc492f07075d75a4afdf8238d9c0b9e6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.DixonCommutatorClosureTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "39728fde3f2ae0eb979fa9aea1c5eee49f2b6a70449cd8443ca6910b8fe2977d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.DixonZ2GradingTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "dd43688e9b0be7066d52481ea7b7e6845f2a13a6649a89e5228ba0649b42cdd4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.FiniteCausalFermionSystemTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6568efcae7901415c981dc6238a47af0bdfeb7b3b40791b87e5b39884fe2ca30"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.FiniteCausalSetTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3cbbc716da03dd89bc9fd12de0f79039f170aedd0676208b44e70797b899fc73"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.FiniteDiracZeroModeAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c9f5d35dcebcf9fa0d18dc3668878ec4c8597d5ab382edbf2c6a5776cd0f5199"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.FinitePropagatorAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bf376e600e8844a92659eea2ceaacbab595436bc636d34f3c36ff8837bee2be2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.FiniteSpectralActionAuditTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "370cc5706836a14dece2ec39665196506ed10201a820eca09ec2b4b1c3d1f951"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.LeftProjectionIntegrationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "81246791a75e35bf9007601ebbf4ef1a15bb4ae02e42ed0e41bf716b7a427ec1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeAbelianGroupTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d021ec9edcfe60e4cd4c3afe5d7b7bdf8849770500a3c882bf66cc8533b21718"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeAbelianHomomorphismTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c993c0ff7dae8f107aa6b2861c24f084b2a0684ce5770da5d4a3af98c1f474f4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeAdjunctionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e174946c8aa0bebc3221b4502e8f7c276233a9459ba8c980d8f583ab67d16cca"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeAdvancedAlgebraExtensionsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3e1e51cd813cd277ddd7a21d98df3a746ca72dd51acb342918271e2772c6f23f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeBooleanTransitionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c48eaf2d6d64d7e7a9713db8fe74e4f5609c04eb63c0ec3ced9d0d295b5805a6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeCategoryTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ea1a7c748c8a6850a992f917146b1be7967a8e4103f2cffaa397d4763eee94e2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeChainEquivalenceConversionsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "569adff9f36a9e0f860bdebf67b090331887fdbf5dc788a5732bc3b916aa4eb6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeCoconeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "907f27bda1c165bd7952b378bdca85580e7ffa693ba684c44eaeb67218f88e07"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeCohomologicalMayerVietorisTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e36caedd63dfca937b614fd9ef729f545f9657b6b312d0bb7e6a6230634b4b8f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeConeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "09f52dbb726c80830cfde2413435d0e8e403eb4ffd21a01939664989fe071531"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeConstructiveHomologyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cfb0387d40d1eb1551e4a47c1e957487785ca157981161f1ec7964cfaa451ce0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeDixonZ2AlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3cd7ab469bacf10bb7e1fb665c81c93e5071b2831139219158a19035d0ee8801"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeDynamicsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "20635767fe7357ff1e1bcdf6e4ce2cc3dcd62c5ccfb2277f4d268c94e5cecf39"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeEquivalenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "90a881e897176d34f5012c57166e72a734081480352fc55bcdd7a83f3c3b35d6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeExteriorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "24a23c323ae0c7ee8111cde8b5e59f45d4b4a0e821c6f15803c5dc83e3e65bf6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeFiniteFunctionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "601e08fcc76f95d00e9399f481680cd1028014489988e80ccd6cacc82d296aa7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeFlatAndSetTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cfa9499b4fca9cccd0be763933c99da95c479bbc46bb2c4bcb6551cf36d1b123"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeFunctorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c1f34aabcfe11f2902d604e011e0c34a3f390f5585f548f50d18dc36d779d435"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeImaginaryAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "073b16a3af87f293567e5d20ed18b3ae71f181b855079baef39b6c54343d8343"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegerLinearTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9a56f3fe97a6b1d63053f1c8293b9aa1bf6b3aca48ff756f55d8681f1fe1665a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralChainConeMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "88ad5be511558e208c50f9564670ffbd8a5a7c780ecf0a96a6ac9717b76a73c4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralChainConeTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0f36c64e08e16a9b50fc5edea0effd8e7188d3a2f2a7dd1d9e4a563013e31f7c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralConeElementsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "91db6fd1e4c017a797e89150b909ceb2f869d4676e381a501a5c7469c31f3ba9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralConeEquivalenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bf23c68252384dceb023cff9caaac4c16cf4f884f15658bebf644f543225dab6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralConeHomotopySolverTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f91a4defb914846ae3099a4b241c5197eaeff239045e26a4fca955900018b04d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralConeHomotopyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ac98df7c62b569eaeb13c53518b10d3b484c8b02ae9ed08dea0a28303d9bd0a4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralConeInverseTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "05f32a1d00d2cd6ac9b5b78b487968dfcbdeed6b156ac076659ce3807ec9bd53"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralConeMapArithmeticTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ddbaaef630712fbb7a92a01a1c2d81b0de1e6d3036b5694b36c39b318c4d50f4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralConeMapSpaceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2224022d5291aeb1845b8bee5f94fe6a4ed0f3276755a5ac64aaee3e3f650ae2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeIntegralHomologyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "57d161299fd56b81f8a57a97213fd7d49e08e720052ee7d50940433389a0be54"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeLeastSquaresTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d23cfc061cf2ed41ff49af78ad95c89dcbdb50543f8e4258fe959bdb0d5578e0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeMarkovTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5a96436fb25ec8a8a09a9098331b40a6908ce36c43af3a7faac5ee1e1f6654ca"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeMayerVietorisTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1fcbdc06cc12784cc780184a194720dc313a4cdbc8284de3e4d5f886ab10879d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeMultivariateCalculusTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "05ac5a562bb0710176cc19f84b075a1350a57b2eca2df06344ab6f9d1064f46a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeNaturalTransformationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fdfa90a83e8eed4b2fb5c2b9088299930ad115010b4c4c99497c4ab6f4229d30"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeOctonionAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9893697f8b8892f43c40bd13f07118fecd7018794bf738cbfadf4e96b1b8e083"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeOptimizationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1e2b6eb024b9df5308c34edd6e1e7171d06609d4ac41b44519f085399a2a3c1a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativePermutationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "755ae8620e6c7064e9e1f0574e9d8500b89ce28bbf6fcf7a7d96aecee0908ffe"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativePolynomialChainsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "27eaade23d0d8e26c778930464e0014dabea6aa11aa2aa3e0eefcf592e312aaa"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativePolynomialFormsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8efd464d6a5d754de92631fdc66c48c23300cc407f221075c51b8da279a6f88e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativePresentedAbelianTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a24050733bbaeff99c1421c1f4dba55ab4b5a926318b538ae08f7419b231c7ab"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeQuaternionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ae5f922d00f2cf16a9fcad38d294de6f3a6d70220d354fa24c3332fee4f38ae7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRationalFunctionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9bae0d22a3c2ea4d5336640ec761e8fcfc7c8107674e5c0bf62234e5292bb02b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRectangularLinearTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9b8c4fde00f13aa8def47e081d40af672851cbc2b532ccabafe1b012dc2c8591"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRelationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9d0f151ed34c3ef5413df2d886a4e0993d611dd3da90e085c8cf58aa4430d289"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRelativeCapProductTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ebbf72aa4327544978dc5c5ce43f118ab03795f41d461c6b81056ec3c7b83d02"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRelativeChainTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ce1aa09e06fc8437d3009fe14a97266a948fd75b3544f27234b1229b61fa2099"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRelativeCochainTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7ac4ba5c4490e3c44d74dc9b74590fffd3f1daa4f0a7a469b4577d1ae8818d78"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRelativeHomologyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "df6f670f6d09fe47a8ef994c0e48c293ca3acdcd3ea9efad846d5e5d2ea8ff24"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRelativeSimplicialMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9757f4b3c44f00f4efd405fa28bb7686abdf74f241b3bfcd4dbd2766226bb005"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRelativeTripleMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0d94be20e99f75494358c9c9ab7e0d1faa71df563cd8351de333237d01fa5b5a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeRelativeTripleTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "849235726cf8a84fac747988f21a94cdaf30fb5acf4550c7acf5d147094edc4c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeResidueRingTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "23bc91672dd8a825630ed6e126f90b0c1dd0a47babd34048fcb8b1b595066130"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialChainEquivalenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "42ee8bf0cd6a452646dc18e186df06c43648e18fb91eebf195085d9410ca7d91"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialChainHomotopySolverTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2c72ec2bd6287b7aa26eb4900f3ff1e844c56ad85dadee749897ec25c41c8d25"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialChainHomotopyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "534a6e49c54d2ccac11d4f9a85c32b43d9c56fc55b99a2e0e729d96e003eb72f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialChainInverseTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "949ea1db2871f0b3d6bb720ce93ccf0f5a8ee75da4175c209789c6e90c744acb"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialChainMapClassTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "60e5c5e8583f744a48e98aad583608193c02690e2436e45979c5c13bc388d9cd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialChainMapCompositionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "720f99d9ece0f54398d5d3253ca6d295289db989d640a307bfb704730e791fbd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialChainMapSpaceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a3935c3e28739c148fc5d7dbcf35116337ab3501c9e06d486063dff2779efdf4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialChainMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5ffd0f68dc715a01197806ed480112fab348f042cbf8a061c0d05b66ee7231ae"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialChainTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "43c6035e7c87e3ed53d8a86c67ca98dbb89d1a3f509548e77aae1388b7ae858d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialCochainTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "db3b432258c6a215366dd1c8e482af1aaf82d2818cdf38764979d0151425ddc9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialCollapseSearchTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "26108886ce2d66efe619ba0aa177e4ee49efb6275152f4be482dcf9953cf8137"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialCollapseSequenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "71bffe7a4a6417b350a268b747bc988cf5b80cffa31898142cffffaea32e6ea5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialCollapseTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "69856d88115a9495099f4208c906cecfd86383a378fb6bb6530209dca4610b1c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialCoverMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7603f2c5cedccc8ae6922e68e24b82ca24250e9ab598bd421e5df8f8daa4a7c1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialHomotopyEquivalenceTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fc8c2a8960ba95e2a943d5a344716b2ef3bd0ed0fd1421be3242b0fd91e8b155"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialHomotopyPathTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "760fadf7d7da1d0e90cbf8c5f9b473b22df42851d5a0050eda83c974fd795a8d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialHomotopyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d14306b00e36411efa60f669fe9b4f33acdf1384352663cdeab31e6ec7d64816"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialIsomorphismSearchTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3674d733524d095049e005f290e8af195a9fc966d99e39f35646bfa6946879c6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialMapTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "867652fef1457544918b8bb64ee1dcec33f3b4e9503f52adf5a4e076d258cdb0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialStrongCollapseTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "63ec86724bce71c7084dd88023d9411d9846a09aa8cefb2a8e0913a62d4123ad"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialSubdivisionChainsTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7b17486db6b543eeaf322d96ae84e8dd04bcf963287588aa7cfb7e37adcf00d2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSimplicialSubdivisionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9b01521c9c838d60209be8d95d9793acebddf2b47cc0164f22326f59e15ffc77"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeSpectralLinearTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e61ae5cee489764b87ae6f6d8407640a4a3a5efe902f896bd0b4c6967015609a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeStatisticsProbabilityTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cb8010e5061feaaef6510904658ad77f09b9a39b4a0fc6cafadf3588a37644ec"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeTensorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "279b277bed828ee67795a032ab082a46b2a902ba108168fbcbb422abce91daf9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeTopologyTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "80f294bccd2d17becd8a974350eb9dd6d5b59053fa4a99cde3101fff9ebb24cf"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.NativeTwistedHahnMalcevNeumannTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e32ded3af3b65247d481a2f89fe798c3580c3d7cdf3e0e8948017644d75c7e0f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.OctonionDerivationAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5462173a35e080782b9231eede4b3f4047cc970851314934c4fe2831b16b0b3d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.OneOperandIntegrationTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f992735272cce711f141cbda1499a95cb5d4298355b84f5f2acd34972a083660"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.OperandOverloadTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "92bfe8c61841ac6fd5ec65574902ba45cc5a7d3c13eeb7299719a4e1979b30f3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.StandardModelElectroweakSectorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f8992963155d5754476434ff345d78dfc9d93af0d25f79909e902cb4d5bcd27d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.StandardModelGaugeModuleTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "29404b6615795bea180f3c91ba754da3ad54e071dc2d0a53376c06858405040c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.StandardModelYukawaSectorTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "81b4a2e6cdcd1a1a170f09c0b145b0c2edabd8f831bc9faf262b2ca6ed9c8b63"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.TwistedHahnMalcevNeumannStructureTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "99c585746cbf6a3b3b84d2779fe281610a242434750ab1da05301e92ea543a60"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.TwoTierEmbeddingObstructionTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7910b71b29add32a882e76f31de02f368a8009b9dd05fe9428c2935ff63ac8ad"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/TEST-operations.TwoTierMultiplicationAlgebraTest.xml",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ad6976492b0585a2588fe9e90e424c847f568add9ed3b4df0bd8574ff9319cf6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.CatalogTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e37ecda0c3789a9b902fede4d41e42e2853d150ba97130c290ea953ee9c5aa3e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.ConcreteAlgebrasTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f1a45e22a574d6a983cd9bb210728e802326984daf2d0b7ba5fec9fc2ba4d7c8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.CoreTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d84ac44b86347f4dc2b35cf89f441ba15c9ce5fbb14f7ceecfbe3c9dc5150b15"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.DifferentialTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4a1d10910e952ab0282ec5528ccd0436886a88bb6e648712145224707fa21272"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.ExactNumbersTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4285b01e1672e2a3cd13b4bbf16bf5441ca7879017cd31f775c00c68b2890a7b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.FoundationsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "58364decf15dc4674cb298155c581695c912633a16a1ee57d92e04601589c8c6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.LegacyAdapterTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bbc37991e82cb3a295cf513f5eadf80cfcf6c1a7d6ff4fd515cc05c6bc662ee2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.LinearCalculusTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f302f322530a70b585c12a7d99079434636ff29b0e6c666633e04ec452609f4e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.ProbabilityAppliedTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0c95893370bb22865fcef068716211f420f070c10199cc2ac84030c32cce4ce7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.AnisotropicCompletionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e30a17dadb16da64cd768b9db7f8f2aeb9e2cc528df55fad4fef82aafe7cbde9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.AssociativeClosureExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a806be97d7cb2c438991e292c5b0d1cda15e1aa90ba457d2ec06f94b5a0ad779"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CCDRBoxFoldExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e4e9f43f81026141ddd4da909eea0bc8ae31d9f9660b29fa15f3d49eb45c55cb"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CCDRRelaxationSelectionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "439e977559fb09081df8e769a81fc171e22550d13ea21a8d1ca99e4786f4487b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CFSBoundaryExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2323c4e7b1bbdfde5605a3c2b7f23c146e1421b4c5b8d7bbb0cb0f1ee41a1b01"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CFSConstrainedExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ff03514ffbed0b7f33bf3065997f54abad717bd018391565c02afa3bbcb09a31"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CFSCyclicShellExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "be8e276e2387d6c8cb6cd9854fb33b882566e596870be2630fc5e4c7e8a4f316"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CFSFixedMomentDescentExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "50256a20ed986c4932973bdf2deb6ba003c44cb252cc42ea8bb731b7418fc9b8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CFSHermitianMomentConeExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "17468429e430e2e5f18805cf44f4464d774e09120464081f9af5cefb48f51fb9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CFSInsertionKktExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9c2782d01437dba04a36b45885837f183a6bc61da0486a100791d5ab28ef683a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CFSMixedMeasureExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8ef7fcf624429599d7092362a68b3b334a94bbe34a676bf858b41302b9890824"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CFSNonuniformExtensionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a2805d05231567c810b47c28ec14ef3d77bc3cbb9898d6013774923ecc9184e3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.CFSRankOneMinimumExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4e810893f481f4e3e0065c70dc3e7fedcf9bc79f890d44dea484efe58cbe9393"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.ConditionalHyperchargeBranchesExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5f73403ff0bc6771b5d359b5cf6c138bf325b1809baa78d2f5566df49b44e2de"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOActionAuditExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a6f10c6851da8567c66a345f401616a63dc09f310b970300881e24fc5bffae69"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOAmbientExtensionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "33cbe65f96fee29e795a66535f9b92eab69bb038cb226a38b39a61893cf0c481"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOColorU1CentralizerTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bc9b34453cdab5cc6dd366dd8ae482cecdccdef5851da32ac137e769c172b143"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOCommutantDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0827ccd075d53da60043b547855624ca242f44dfd5e02ab90eba40b90155f4df"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOCommutantStructureTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d54796f408f96fb65d3af67700a61437d6c00aafdee41656889c96bff2f445f2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOComplexModuleExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "710ea6e81c6279b66ce1cd23d69d8c2ce264aff8c6820a030069b1a793ae3a55"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOGaugeActionAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3466f841a3f88b661888077a2d9a1aa937e9b18d115c456b35b45fb1c605b191"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOIntrinsicSelectionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "20813d6ee8d9160344ac3e4a22899598c3dd7fa678478b2cf8ee99d4a2f87f24"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOJointModuleExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8c656e51d2f7ad51349b818474738577ff3ceb1390217d2deb526953d5243964"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOModuleDecompositionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "636d96c54fa386c9dccc5d52b6985d18223a813ab2da7ce3300395c3cf63bf38"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOModuleDecompositionVerificationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "83cdc3d9d07cec8b36d5fb5c00ebf1fe9fbe93ed4b441c75bcd22420dd7e6d7c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOOccupationComplexExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8fbd0e3aef56e8d405291c7adbfaec6fe7b14a3efa16d06011781ebcdf3435ea"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAOPositiveMetricIrreducibilityExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b137adc6601d3170c4bebf8d93f9ccb79584cc84d0e55bd263f7ae36529a4a74"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.DAO_GaugeEmergenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4fce8a6c3da1f632be635ab122bee8884dde3df1ec1983696e63083716bff943"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.ExactRefactoringPrimitivesTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5507a62cd55d82ec3ff8a6c87eb1895db62ada7f5268be59eef94fd70e3eb0e7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.FiniteAlgebraConnectionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1c36bb0265c93a3d2908513c50285dfec1b01eb4854d1acd979c2d395fb30a56"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.FiniteAlgebraFieldActionExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "84f0c9aa96fa71e0ec446714d9fe55a5471eaecaaef016ce2ed6390c2eef0d56"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.FiniteSpacetimeExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "13676916de50b0278acae4b465ef063b1e4e101f9c5926fda5d7a3b2cdf58ca6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.FiniteSpectralAdjointExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8bfb43ee24f1180c7019563384a3d2de5ca693771f6070cb14665c6567a4d08a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.FullTwoTierDerivationAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e1a439514e8c08649039c556531422ab96ad73305c05560a672a3e10afd92e52"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.MajoranaChargePairingExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "29f7418b34b3235e04fcd4cf5b37cfe6000aa8e44ef8a0ce30844329d49b16b1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.MandateFiniteDynamicsExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d53df456d6feca12ad1bde14a71401a4f89f8942966b08421d995623450d7fcd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.OctonionEndpointParityExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e61c76116ead21efecd79d5ea036d09533ff0dd0f48cc4758667176ac634a554"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.OctonionGradedDoubleExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c1940d4714ba3bbe9b28b325bba3a523c192df3944ad249c92923b6128359cc9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.OctonionSpinorModuleExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "87aad72fc127fe45e08b96f60ec31d265b36d1a0fe3568925dd9ec9207551472"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.PolynomialIrreducibilityTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f8c22f14075ac555ad5348086710bdf261411f1209fb6370fbcc19b49ea6d286"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.ProbeTask060Test.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "334ad5db9258e47b7eedd3d074b8b3ad35d5dace8dd045d73fbf438a03ae7a6d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.RationalOctonionDerivationsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "017f58699c66b782f6b4c280201d3ee7861880b93fbbecbb8020c1c3db82aa2a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.RegularBimoduleFirstOrderExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0b38d23646153f59eced3e265a8aead358898f22db042224d3a216be0450dbe9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.SelfAdjointTwoPointSpectralExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1263db3ece5074eb1adad7d2ce184c8d1148e56adcf89c42d32d9ff44a671084"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.ThreeDimensionalLieAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3969247c5dbcb4fc20184903de863849643735190ec4db5aa8fa68c4e2b0808f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TransportedOctonionEndpointsExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9db86bca74d772de39b4cec532fa8e41f8a41867f7cedfea6deeaa0e39d98d93"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierAssociatorExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c55d1b6e31f53b343fded551cd687ae23695801d35d2f273d747f54f965b43c5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierBoundaryFoldTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "de792fdfdb1f2a9be1b528ad21f1ce6e2fccc54bf3f8fa991671bfd691c4dea0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierCompactRadicalExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fc41655663f3713776f11d9d2cfe2cfadc874362d722e478254715e495bad9c9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierDerivationAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b0956883e2448c160c8a4e7e18c938cbe3f2cf57ca6c3f826deab23106b0d411"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierFullEnvelopeExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "fb08f5f9407bff637e6b04ffd451fdd3ee1a26d12f97a6e04940bc195ad8db1f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierGaugeEmbeddingAnalysisTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6e10201140ce71307f2ce4402c92d907e2e22ae506210cdc942d5ce3ddd2e9f9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierMixedActionNoGoExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7f96bce1df0d403a9f78469cbaa74959663d0ebf3e0a3ae98a7f061f81a8d79e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierMixedModuleSpectralExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "899be65ab2c347c4b493987ca366f3147595c1033b675f708e5528e195562b7c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierModuleEndomorphismExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "40bd0cd11cf0071c2a44551c973df806cb7fc27b271fa217e73bcaa88b7ae6b2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierOperatorAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b9c73932f55da5680b089538006d65c197609bfd0f04085648f3bfcd6c3b3b39"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierParityFoldTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "609bb4d27d1f05f3679e7a77b329e7b9762c160db0b0ea9b3bbe479a97a74c07"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.TwoTierRadicalRecoveryExactTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d4b8cb1942540c7e490796cd87ecbe01369390fb9fa2cbeae547edb7d8bd34df"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.bridges.CFSTwoTierDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ace2261ecabede3fab65fdcc51c020ecffc5eed555c22f84c02b76776c86e12f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.bridges.CdtTwoTierDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0e45bea60bc679e44f972d5c8ab874c2630bddda2e934a81b33e628d4821bea6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.bridges.CstTwoTierDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "533757e2d964783aa742c2b3b8b8785f5ce3149c1971569337bb2047da697e6d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.bridges.TwoTierBridgePropertyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "be693f4f453e4e17768c5a0f6bf2903b2f79e4198f4c6451a6e3f17d6c449851"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.numbers.bridges.TwoTierBridgeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "07923a20cb4e161fb0fe7a89ce64f9767229edf93f68d4c02d3b06adc1a408bf"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/mathematics.topology.FiniteCausalTriangulationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0dc166e8ba505c9792dc0278fa6645b214e3150f0d6db2661b8d1a3669d6606a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.AssociativeQuotientTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "952e50bf0315233733708fdd2f760e629d215bd7f8ec369a214a515458cf9ba5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.CCDRDerivationUpgradeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ae15adfec5c928b57dc08a37160e477c8707874d41f971493bb754892acb2dc6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.CCDRDynamicalDerivationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "74044672d6594b2ba23161ec14d13c1682e5b77aa0664e6263f668ac79516ed1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.CCDRFoldChiralityAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "375693c4e9d105797796e16f2addeec297322ffd8ce0128b1290c045f7ecfeb2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.CCDRGaugeResolutionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4c79056d4111a3758648a9e25ef5a3cc892d100719648bc049540c3b38fa38fa"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.CCDRHistoricalInvarianceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1043322bd2227242c7ff16d5b3e989239996e5a8cff04a2cdd6628d5a46b10a4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.CCDRPhysicalDataValidationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e07b55838e9cde379f139eaa601a50305615db2975ff9bbcd93a2c174a24878b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.CCDRStandardModelFlowTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c4b05a94bc21bcd0c950904bbdafd065ff5f2a01c56b7b0d4459de39ccfcb239"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.CCDRStandardModelPipelineTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "eb26e74388579a77df10d83435c6263a1c5f4f1c2a28686eb35897a66ffa9d6c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.CkmMixingAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "c5025aeafda93951f364154839fe84d0c7dfefa39967b45a796502dfbe6637d4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.DixonCommutatorClosureTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "eb26dc0d056e6de46ac1a4cf37253d5a5817137b16fa0ef0b4b2e1124bb5ca25"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.DixonZ2GradingTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2db2232c8babec0fb6f2fc41180650048e25211c5aba80cbcc923d9d42c72bf2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.FiniteCausalFermionSystemTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3e1edc37eaf59331f53c41bcb637ac42687457d75e82d9e96538e808f54fc11c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.FiniteCausalSetTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5c6f004217e7c19343665a3948c6fe684297298541e8d2fa9369a5b76686eb0b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.FiniteDiracZeroModeAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ea07ae57c5bbaac80e1699350ba91ecbffe637a9b0d2f4d8db5a9a06bb4d5616"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.FinitePropagatorAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9bb534b29eec317de7d2b101b30bd451b0ab746667b47575b2cb353f8ce273bc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.FiniteSpectralActionAuditTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a1422f76f68231ade244c3f022f76c84395bc3f9142cb09e9f33594b25064b8b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.LeftProjectionIntegrationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f5236571fadcdfae5499087c0b559fdd5608a3f6f1b1c5ba9504f0781f222f5c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeAbelianGroupTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bc02dc6698fc031834a77f254b7b9cbb2dc6ee6697e4e46d264fd993cf389c11"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeAbelianHomomorphismTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "49157b5bdb855638fc42823ac60ab462fda68a1b8d2ad404aebc630e078cb430"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeAdjunctionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "442e3b9a68d966f2f27ece8152ef8f309c547b7c29838f7b163d37347c084728"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeAdvancedAlgebraExtensionsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f828e321c993668629b12a350df117f26513739a34146dde63911f3413e0c28b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeBooleanTransitionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "13251642e7acbfc0075e9ac368a5fd35275a8987630c536d8db685912b5a3a5f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeCategoryTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0de11d7209266b381f56e2d5f82eef4a37e77978c80113678d7f68f99ddf4acb"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeChainEquivalenceConversionsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b1dca361100deee958cc6cff6b785f52fa8f87288bb0c7fb87406daeb97bb450"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeCoconeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "501bc47e6d69161ac119b7d0d3f14898126b28e6ff4f406f2dea289078eff026"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeCohomologicalMayerVietorisTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "eaf5a11b956c896a53027549bf64836aa24970ec8f2003f511fee6d310254c17"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeConeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "117081e16cee7abb556a17ca1828f71966ed3fe804a6c37445a1240480f26b8f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeConstructiveHomologyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ea0742c7d54ea4f2bf0b029a3757c527efc858807aa23f81ca981c5f98f9e435"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeDixonZ2AlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "545770d11a3d42456fad386c384e0da4a8462ffe1a23ab9b514d64734bcda3b6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeDynamicsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1f697243d84b4b91c70602b580dadb0b88d4b070c31b5e1f1fa5fb9ab35ffe6f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeEquivalenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b1b18d8dec2df529ebebd92e53f590c72fd8eefabca59d3f6b7300cddcc08c9e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeExteriorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4f7d5835d738036ae3ed83998c9c840c3e5b2913cdd637f926591f159d799030"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeFiniteFunctionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8867379f918b62ccc5c7e2fe803243b3aec77e6dbaa160d78bb995314d0ef085"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeFlatAndSetTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2326b2298a8666a55efa278029d270ee0411e733fd48362dbfbf1da1a132a579"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeFunctorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "04f604a95630bf6aeea129a206c0036b34a528c8c6201a8238c5948da98486d8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeImaginaryAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3d3cea113dfc78522b407054a7e2b418f2f4e7ea1755559d39299befa715e5c7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegerLinearTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6914646c78089f9b0c804aba28a97d662deec3ee097593a3a2e5e9a9c7f72307"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralChainConeMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5aa13c6b60a93d09505bdcba9b0d2f5e2f5c94cd46e9f237ecc758ede482635a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralChainConeTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ba8a53b86fd9a0a38ed826abe8a586a03dc24c7f55bee3710d237305ae01c2e7"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralConeElementsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ffbbfaf7526cccda92109bfef797f87ae425c5abf067c8c3abfd9b6b40f84d9d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralConeEquivalenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4a502231b30be84c95b8789a98d0e76903e301d7bc485c67cb5d1b261d8c5d9e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralConeHomotopySolverTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "aa1dfa49f7c6c5ff858a692d5937467b40496c985861272e1ae9a63c0658707f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralConeHomotopyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a0f0136e3f68ab9b81320f5fda80d65913a31346df96658c554308bb985d2169"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralConeInverseTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d3917d6fc341670ecbef54f4043fe84eeebc51d8543015d990f2825b3ce265f2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralConeMapArithmeticTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "868d684857643d6ad39c75450294e93a8b0655047266b95465f755943ce5f8d2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralConeMapSpaceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "44dcaaa2fee2c1e18a1772e3888bbacfdcd58ddab56e197828ae621c0dea69ed"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeIntegralHomologyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "efaa0b4e6ee1eaaa280d7d52ca735d34cfacbcb012b172c08115931ef4bec206"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeLeastSquaresTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "9c10049d182c2c78cdb90a023686ec31e57683cd2489692cba46484f8721c322"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeMarkovTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f97672f086d44bd36f9f26a7a20b7a4efe5c9ca97f28d2d5c58865c7a0a843c3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeMayerVietorisTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "799679b62cdcac23347f15814cf7e6b69675c597ed19818e47be2aba7d6597d9"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeMultivariateCalculusTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "76fac32477b72140e4380880ab1e5e9beeddc3e94bd3bb3e2e165e49ffbc0b6f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeNaturalTransformationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "44e895694a0c4fe3b57a866bdcebd4acd6031f6eb3f84f2a8a971c4d9692cf38"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeOctonionAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4284130c5c89e0dbe322e0c77741d1e9560ef59c8ea6d8f4161b6e62ee43ccee"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeOptimizationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d2538b15e1ef1d2798984145dd7865e4fb045aa2806139da7c73941b3243dca0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativePermutationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "8a56ee75e0f42dc635025c8cd114e9c5c44c897a10a8f3cf1308dbebe07b7607"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativePolynomialChainsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ed1bfc06b25793514da72087f43c805a0e174d1d8af3f49e8cfa387d4a24f1cd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativePolynomialFormsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "927db422276e455145c7097da38e7f21d1c819073cddbeac0dfb462c57f1be08"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativePresentedAbelianTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "568dd1fe5cafaf7f5db8980ddd762d05fbf8fd7185ab10060582461fd59ed95e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeQuaternionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "a41acbbf03fa0aa417334011170178db8bde941a26cab2b0e24ff210317cee6f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRationalFunctionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "68690a5a56af5cffa480ce0fa3b41c2d28be5d163bbe27ad11fed1a74fd3b64a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRectangularLinearTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5ec8516a115274fe842ee8387270348ac9ed2ca9834f07dab2fb5de7ffbcef68"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRelationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "888d1aba1ecbabacaa491afaa5804b6078d56e6a29d92966a7ec86baa4844aed"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRelativeCapProductTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0970300ace32c82604d31e2432e0481c2673e69b472e49b9a7a9f9be51c7f55a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRelativeChainTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "540b16e688232eb9fa957502d67199f7e85be226321db626e0bb9031bb4b4bb6"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRelativeCochainTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1fcea8810e1e4c81c8d41cc8e37e7bd12572bf42658e398ea777729fbeedc9f4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRelativeHomologyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "06627d98d73c7f4000d5d9af6cdfab20a6abed5cce2f18ab5f0b671dd19ea253"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRelativeSimplicialMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "08d2a6e8b3cd9ca058d7b0ae350169247b417944f4a20310763cfdfe6cb1224e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRelativeTripleMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5c9e3e7cea80c88732980d0794404733effc1797248111701256c5f711cd481a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeRelativeTripleTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "3247b0fdd86f503bf966e8e3cbf07cc3d33cc06d92c7c4b315c6796daa9f26cf"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeResidueRingTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5e1020e2ff357deda63ed971dd0950ba693c3719f691c4dc64c59efbc3dd6352"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialChainEquivalenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "66727b7798779dc0f378a417cb8a9fab4a1aacc673317a250a880a9cd655e9ea"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialChainHomotopySolverTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "316421f2b6bd795bbf6c83018b44916318ef808d7fbf9ab4f16b142594916609"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialChainHomotopyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b018cd81bc62127fc88e73a6230da2f28c94ca919e723d7f6148f0ceaa725f31"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialChainInverseTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "16af4443da66817ba826a7b23746c85c23d49a4105d11e3bd172aa16b9d72b86"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialChainMapClassTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "04f4002754754ac2dd543f31e832e5b1349df55b64430ccfa8b26c4e430104e4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialChainMapCompositionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "21ce1213dd208289fae37b13f3767ce0d969034c71a04da7f92d7fcb406279fd"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialChainMapSpaceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "553cc6560791f5cbbd2954a62a94dd87929149920085118f0e7a4cef709c9cbb"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialChainMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b9130711f100e301c5ccc60ff0d56c2afd19889180539ffe3105b3c1a350b0d2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialChainTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "d043f27dcc6c9c623185e355742708cefb6bb4177203a59f84672df5137bd4d3"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialCochainTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "16d84f139096c05efc0e223d34dc5ff14e66713f0fe723fbab5251d33f427405"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialCollapseSearchTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e5f1e9efdd618451ae43818f23603baa12dce165df8ee5f07bc03eacfd9e0b6c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialCollapseSequenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "083df6eb1a11b07d9e8f194703e47dabc4501e1bbde65cd4b9536777d6bad0fc"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialCollapseTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "167e5a2a4317e2b2c9e7a890753bf7e48697760c225a9d3621bc6dc434fa74b1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialCoverMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "02692a9254da08b02a35955297042eb71d4f0673df0e47c6ffb034cea8f015b8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialHomotopyEquivalenceTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "abe7641e94007f50728431b83f1f934b0129f5eaa7f78e19dbcb43e3405b4e06"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialHomotopyPathTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "747edf6c346cd4dee663328c44d4614f75f04962fb1a57becc3fb542f9e730b1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialHomotopyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "619d92a43069272dc8d8e14ea53edd636899e70cac686ae6294c64ad86767583"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialIsomorphismSearchTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7567f3a6ff0a0f59e20341a4286ef797e7abff40e4915587363dec9e4b1d6525"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialMapTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "2a69c676b511756cb5895165a6c0619e0dba196ab86ce938fe404c3729999f48"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialStrongCollapseTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0fe7c1419ddfbb85e545637cf8daad2f88bb74fe78cd49174c9d62a358431456"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialSubdivisionChainsTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "80ef338c5c3b399dab3d8f5b3101c429df70594e409fdec2b8760751614dc2b0"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSimplicialSubdivisionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "eb3944d032b911fc04ea63eb16f056bcceed5190f7d32d2f831b0f259851bc52"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeSpectralLinearTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e9f80bfe783b82d72ca5bf1209db397655bd9df0910916ee8bc5764dd0fccfa4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeStatisticsProbabilityTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cd8ec179104f1e07817c37af37f25cae008b1ac44472319c31588e2200c3648e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeTensorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0f2ff4d09f07afcc0755d7cc351275099c684e61031c0811bff6f1f0db695d9b"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeTopologyTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6080656d716cba1d2c5cc181a9daaa3c107a73323d2a6b79a77bf6e976b32519"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.NativeTwistedHahnMalcevNeumannTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ef3e48713f41b29e96ddb814d430fadfa996640141a413b52e75f9d296250ae4"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.OctonionDerivationAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4fe86b2d7f3e6093b87effc52c8df8b3d6b93d81e42fe10126115d1e0ee8b686"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.OneOperandIntegrationTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "683f5e2c1f58be2fddbb99861cf664b442ec153e9d9176e4d832ca70c1b16b2f"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.OperandOverloadTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7bafeec802a868c647db46a3ee5646e8ccc249b740405dd8e9ff4232ce0618a5"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.StandardModelElectroweakSectorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "75ffaac0e5291d436850f04ee0855c535783c7ee655ea1a6aea557adf23abcc2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.StandardModelGaugeModuleTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6e3c6c7f9bebb6e37826eb458d0fc27072ffff9aa97302e12fb38da6eb2facc1"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.StandardModelYukawaSectorTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "394860c39ba28f931508c43f5c456501ecf2ba97c119e1515f1e3eeb39e28e74"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.TwistedHahnMalcevNeumannStructureTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b5fc8f7ff733ea4d1909601eb44046a24572375bb7e918af5fa9fd09395ab65d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.TwoTierEmbeddingObstructionTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "1e01d5d175bc30ea9e29e2b787bd6708594df4794150071ea9b14163b37a89a8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/final-surefire/operations.TwoTierMultiplicationAlgebraTest.txt",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "cbc6ee3811c0a8b30a4cd3b2fc90f43edc9c4d21bda2e272cdba96d71fb99b9c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/fixed-ten-support-optimum.json",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7d83c9b6a4043c5fbc9dee59e7c1d466eb3d9d32278952317b4c020a0d52e719"
+  },
+  {
+    "path": "docs/audit/evidence/task066/fixtures.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f902b5a0258c949cb2cc9f23bf7baec19a0c7e3e7a80ead883a56d0b4f9fa013"
+  },
+  {
+    "path": "docs/audit/evidence/task066/focused-maven.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5c7f3a0da70b2ef52e680a9c669670e31a14fb0834891b68a5654f5bdbf5bb7e"
+  },
+  {
+    "path": "docs/audit/evidence/task066/historical-continuation.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "dba21610eab3d639c8e10e3416b2e56cffbb9f92069b882c9e439a6ae2a15942"
+  },
+  {
+    "path": "docs/audit/evidence/task066/input-status-task061.json",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "de2324d46b16231295c0a6db92a4436e4e4850865fb8e7e2be34f5d6f69c4ef2"
+  },
+  {
+    "path": "docs/audit/evidence/task066/live-source-reconciliation.json",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "b4763361ebae39da5a261084e4ab4a943bce406e3bef5191a3f708bacbee7349"
+  },
+  {
+    "path": "docs/audit/evidence/task066/new-operations.json",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "6d11ccb946b712513af6e071f6675aa00fcef8e5e5e1b3b7795424714be27c9a"
+  },
+  {
+    "path": "docs/audit/evidence/task066/python-baseline.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "4daea19f84b2903c62c70c49df3608aa6a11512f1243993b53514591e27d3f8c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/python-final.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "ccc3f10335bf2f180860515779b137555c5f3f4948a67a9f2b1a36ed9d981a34"
+  },
+  {
+    "path": "docs/audit/evidence/task066/ten-point-descent.json",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0818616d26e2ce6d2cf52fe609677175c69b7b63adb9637f8b4e54d812fc5c97"
+  },
+  {
+    "path": "docs/audit/evidence/task066/tested-source-manifest.json",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0394fdf6b450ee76374ae632ec9a1f560e2c8311abdee4f3c59fdb8f3d2b6a1c"
+  },
+  {
+    "path": "docs/audit/evidence/task066/toolchain.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "5372ad1c2fa3aeaf5b7acae2f1dbf3c942369fa9801b28f3dc7d00c02e72f2e8"
+  },
+  {
+    "path": "docs/audit/evidence/task066/verification-summary.json",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "7dcfb049cc3617355f9a6170689c532f9ba85008a93ed697086de35da8aea86d"
+  },
+  {
+    "path": "docs/audit/evidence/task066/whitespace.log",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+    "status": "modified",
+    "baseline_sha256": "82ea805c9e205dca978d01aeebe8241d8486406bcbda5207680bd88e53089f32",
+    "final_sha256": "9051ca82ada1db77e6502c60535568435f81c147eaf6b2ec18f048b4a9f9664c"
+  },
+  {
+    "path": "groupimp/src/main/java/algebra/concrete/RationalOctonionAlgebra.java",
+    "status": "modified",
+    "baseline_sha256": "78e7bb7512da31a7cbed461664a9bdc06ac79464d394c5d4a6cf0d436c576a64",
+    "final_sha256": "b1c6426c8073b05963fa252cfd75a3313b265a2de077a895e26a3e9585686862"
+  },
+  {
+    "path": "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+    "status": "modified",
+    "baseline_sha256": "a2884c18d51107aa7977d655c26c6d080057d2d1c53ba044b241b6519fb0341d",
+    "final_sha256": "8d327f827ed84d86962e6ae8926acd58296856a65765acfee1edddab3dcdaf04"
+  },
+  {
+    "path": "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java",
+    "status": "modified",
+    "baseline_sha256": "b34b92fc2c690b3c4540191c566c6e92f06d4d3027348e8df3258cfd1fdd42e9",
+    "final_sha256": "bf2e56967d5e840cb2e01bdcfc14f886199da37ae331fbc2ffd2acadaeb4c5e9"
+  },
+  {
+    "path": "groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java",
+    "status": "modified",
+    "baseline_sha256": "1a0b3e0388c69a620fc7b22add1ae1304a3300a18fd761b7587c633e5b7ae6b5",
+    "final_sha256": "1033959d334bdeb2878053fadff2977573a7f4a98b9f9d80574662c1e072ea1a"
+  },
+  {
+    "path": "groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java",
+    "status": "modified",
+    "baseline_sha256": "376d92753190460c68f287af5ac2eb50744e0ecb5be8875f6c0fcd8d478771f6",
+    "final_sha256": "f9db9f48bcff2bf7f69e902687f65b62bcbaa6325966e8c4cd57d5be77c5e740"
+  },
+  {
+    "path": "groupimp/src/main/java/mathematics/numbers/OctonionSpinorModule.java",
+    "status": "modified",
+    "baseline_sha256": "354076b87e5fa5fdc95cabc0326f4a16edcc71b756c7f7daedeee99ea9bd4da6",
+    "final_sha256": "24df1e41a3069ef0ef2f90d1e2cbaea23b14e24107f95431dce68a7b9f8a855e"
+  },
+  {
+    "path": "groupimp/src/main/java/mathematics/numbers/StandardModelYukawaSector.java",
+    "status": "modified",
+    "baseline_sha256": "50df2347ee712ee495e9f6ff74a7d2f7c2ccb78e1a4f3ab9ec0754c9fa6e8cdf",
+    "final_sha256": "c6b7c90b61095152e1e4b7b5bf6288fa8bfea1445a38890068ce7e1728df29dc"
+  },
+  {
+    "path": "groupimp/src/test/java/mathematics/numbers/CFSFixedMomentDescentExactTest.java",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "bd65995d0560b827137405c79fab5cfb6c5f339152a0f31367f214293fc3a8ae"
+  },
+  {
+    "path": "groupimp/src/test/java/mathematics/numbers/MajoranaChargePairingExactTest.java",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "0e3d3c3b24dd8f66ce308686276aa1c7d4e4a93fc0bac7202a8ba04a83266cdf"
+  },
+  {
+    "path": "groupimp/src/test/java/mathematics/numbers/RegularBimoduleFirstOrderExactTest.java",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f78eec905bac4afe80c4debecb5bc8dda131018c913551442689cf6570bb1d12"
+  },
+  {
+    "path": "groupimp/src/test/java/mathematics/numbers/TransportedOctonionEndpointsExactTest.java",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "f691373fa716b00951b86a9de65dd3c1be97a59e5aa94508457b65eec0948694"
+  },
+  {
+    "path": "groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+    "status": "modified",
+    "baseline_sha256": "4d4ef35f6f88e2c1b85294d0c66e74bd2c27ab9ff5c9181544e22c1e701cc918",
+    "final_sha256": "dc072e62e298f995811128f62bbac1827f52f4bd3dbcb1d5b8ebbc5e95d66f07"
+  },
+  {
+    "path": "mathematics-coverage.json",
+    "status": "modified",
+    "baseline_sha256": "fd5f4a5a3a4e2292afe13c0c3c7326e0dfaa0884333a9df020d0876a8ef464ee",
+    "final_sha256": "36a6801d9638215c95172537b6043708b39b95a2b60a152243fc0ee2b2d2e56e"
+  },
+  {
+    "path": "tools/sync_native_catalog.py",
+    "status": "modified",
+    "baseline_sha256": "b1e6689edd5812c3fb421d52750b2c05f09cc8cfd22745d2b522e6fd3fe3efdd",
+    "final_sha256": "3187ddd951cd99be4dd9ac90831d0f21459710c891ca520028967de23d98982c"
+  },
+  {
+    "path": "tools/test_task066_independent.py",
+    "status": "added",
+    "baseline_sha256": null,
+    "final_sha256": "e0ce88c2494bb11d9d48994535bd806c33476a03684cd8de3a78f4c12b50290f"
+  }
+]

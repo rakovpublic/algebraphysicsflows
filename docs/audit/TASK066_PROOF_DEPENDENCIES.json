@@ -1,0 +1,51 @@
+{
+  "scope": "Finite and conditional mathematical dependencies; no completed physical SM path",
+  "nodes": [
+    {"id":"native_O", "status":"HISTORICAL_VERIFIED"},
+    {"id":"native_TwoTier", "status":"HISTORICAL_VERIFIED"},
+    {"id":"CFS_pair_kernel", "status":"HISTORICAL_VERIFIED"},
+    {"id":"regular_Mn_bimodule_choice", "status":"SUPPLIED_ASSUMPTION"},
+    {"id":"066_first_order_projection", "status":"P4_THEOREM_P5_FINITE_CONTROLS"},
+    {"id":"066_full_gauge_adjoint_limit", "status":"P4_CONDITIONAL"},
+    {"id":"067_transport_and_endpoints", "status":"SUPPLIED_ASSUMPTIONS"},
+    {"id":"067_kernel_projector", "status":"P4_THEOREM_P5_FINITE_CONTROLS"},
+    {"id":"068_fixed_moment_descent", "status":"P5_FINITE_CONSTRAINED_DESCENT"},
+    {"id":"069_supplied_charges_mass", "status":"SUPPLIED_ASSUMPTIONS"},
+    {"id":"069_pairing_rank", "status":"P4_THEOREM_P5_FINITE_CONTROLS"},
+    {"id":"070_small_module_anomaly", "status":"P4_CONDITIONAL"},
+    {"id":"070_supplied_bimodule_graph", "status":"SUPPLIED_ASSUMPTION"},
+    {"id":"070_charge_coboundary", "status":"P4_CONDITIONAL"},
+    {"id":"071_fixed_support_weight_optimum", "status":"P4_EXACT_CERTIFICATE_NOT_NATIVE_OPTIMISER"},
+    {"id":"071_transition_upper_bound", "status":"P4_UPPER_BOUND_NOT_GLOBAL_OPTIMUM"},
+    {"id":"selected_internal_algebra_matter", "status":"OPEN"},
+    {"id":"CDT_physical_spinor_transport", "status":"OPEN"},
+    {"id":"CST_physical_spinor_transport", "status":"OPEN"},
+    {"id":"CFS_physical_spinor_transport", "status":"OPEN"},
+    {"id":"physical_chirality_gauge_hypercharge", "status":"OPEN"},
+    {"id":"physical_SM_Higgs_Yukawa_continuum", "status":"OPEN"}
+  ],
+  "edges": [
+    ["regular_Mn_bimodule_choice","066_first_order_projection"],
+    ["regular_Mn_bimodule_choice","066_full_gauge_adjoint_limit"],
+    ["native_O","067_kernel_projector"],
+    ["067_transport_and_endpoints","067_kernel_projector"],
+    ["CFS_pair_kernel","068_fixed_moment_descent"],
+    ["069_supplied_charges_mass","069_pairing_rank"],
+    ["067_kernel_projector","070_small_module_anomaly"],
+    ["070_supplied_bimodule_graph","070_charge_coboundary"],
+    ["CFS_pair_kernel","071_fixed_support_weight_optimum"],
+    ["071_fixed_support_weight_optimum","071_transition_upper_bound"],
+    ["selected_internal_algebra_matter","physical_chirality_gauge_hypercharge"],
+    ["CDT_physical_spinor_transport","physical_chirality_gauge_hypercharge"],
+    ["CST_physical_spinor_transport","physical_chirality_gauge_hypercharge"],
+    ["CFS_physical_spinor_transport","physical_chirality_gauge_hypercharge"],
+    ["physical_chirality_gauge_hypercharge","physical_SM_Higgs_Yukawa_continuum"]
+  ],
+  "forbidden_inferences": [
+    "Do not infer native product automorphisms from envelope gauge matrices",
+    "Do not infer physical foundation transport from a supplied endpoint matrix",
+    "Do not infer a CFS vacuum or global optimum from a transition upper bound",
+    "Do not infer selected matter or hypercharge from a supplied spectral graph",
+    "Do not infer six completed paths from a shared internal identity"
+  ]
+}

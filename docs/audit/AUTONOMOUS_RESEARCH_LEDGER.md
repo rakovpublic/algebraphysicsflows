@@ -1,8 +1,23 @@
 # Autonomous CCDR research ledger
 
-Current session: **Task061–065 at committed input 79f31967b187ffe96a9854b90536dad156c14886, plus uncommitted verified extension**. This entry supersedes all earlier current/authoritative labels without deleting historical evidence.
+Current session: **Tasks066–071 at committed input b2709edb3afbeab20546882c22726769e17db559, plus an isolated uncommitted extension**. This entry supersedes all older current/authoritative labels. Historical checkpoints and their original evidence remain below.
 
-## Current Task061–065 checkpoint
+## Current Tasks066–071 checkpoint
+
+- Parent79f31967b187ffe96a9854b90536dad156c14886. Fresh live checkout clean. Contrary to the anticipated issue, all604 Task061 tested-source hashes match this committed source; the old uncommitted README is stale for the live commit. No patch restoration was needed.
+- Java17.0.21.1+2/Maven3.9.11 verified in the existing provisioned toolchain after setting JAVA_HOME. No manual javac, package installation, Git commit/push/merge/reset/history rewrite or unrelated user-work modification.
+- Task066: complete regular-Mn-bimodule first-order classification/projection; enlarged order-zero alternative still has scalar minimal grading and canonical PU(n)/adjoint gauge content, not selected SM.
+- Task067: transported endpoint zero modes depend on actual U. Rational complex-linear orthogonal rotations remove matched modes; grade reversal restores opposite-sign modes. Physical foundation transport remains unconstructed.
+- Task068: exact fixed-volume/trace/depth weight descent; old ten-point CFS witness is not a local minimum at any admitting cap.
+- Task069: general symmetric Weyl bare-mass charge pairing/rank theorem; invertible multi-singlet mass need not force every charge to zero.
+- Task070: conditional anomaly lower bounds12/14 exclude a complete same-handed required spectrum on the eight-complex-dimensional endpoint sector; canonical semisimple edge charges obey incidence/cycle restrictions. No supplied matter graph is called selected.
+- Task071: exact positive-definite fixed-ten-support weight Hessian, unique affine optimal weights, transition upper bound1.5774902441491958. This is not full-domain position stationarity, a global CFS minimum or a physical vacuum. Exact optimum is independently Python-certified, not newly implemented as a native minimisation operation.
+- Seven additive registered operations; runtime catalogue2100/83, coverage2590/112/9. New focused Maven25 tests passed. Final completed baseline/full/Python/check outcomes and source identity: `evidence/task066/verification-summary.json`. Do not infer a completed run from this ledger's planned counts.
+- Proof/source details: `TASK066_MATHEMATICAL_RESULTS.md`; all six paths/layers/nine directions: `TASK066_PATHS_LAYERS_AND_GAPS.md`; code/Python/resource hashes: `evidence/task066/tested-source-manifest.json`.
+- All six physical SM derivations remain incomplete. χ→1 local asynchronous reduction unchanged; no forbidden oscillating branch. No physical validation or GitHub Actions success is claimed.
+- Next: selected proper spectral algebra/bimodule and simultaneous chiral gauge matter; independent CDT/CST/CFS physical spin/transport/domain maps; full-variable/off-support CFS KKT from the corrected optimum; derived scalar/Yukawa connectivity; actual layer kernels/regulators/continuum maps.
+
+## Historical Task061–065 checkpoint
 
 - Reconciled all601 historical Task060 source/POM/tool hashes byte-for-byte with input79f3196; clean untouched baseline Maven1376/172 reproduced this session. Task060's stale ce5d8c0 metadata is preserved historically, not trusted as current HEAD. GitHub Actions has zero runs for input HEAD; no remote success fabricated.
 - Actual Temurin17.0.21.1+2 and Maven3.9.11 verified outside PATH. Corrected only future clone author configuration, no commits or history writes.

@@ -1,6 +1,16 @@
 # SM_DERIVATION_PROGRESS
 
-## Current Task061–065 — input79f3196 plus uncommitted extension
+## Current Tasks066–071 — input b2709ed, uncommitted isolated extension
+
+Current proof/status/evidence: `docs/audit/TASK066_MATHEMATICAL_RESULTS.md`, `TASK066_PATHS_LAYERS_AND_GAPS.md`, `AUTONOMOUS_RESEARCH_STATUS.json` and `evidence/task066/verification-summary.json`.
+
+- Reconciled604 Task061 source hashes with the actual committed source; no missing patch restored.
+- Implemented seven native operations: full regular-bimodule first-order factors/projection, transported octonion endpoint projector, fixed-moment CFS descent/certificate and general singlet Majorana charge residual/certificate.
+- Proved old ten-point CFS witness is not locally minimal; independently solved its full fixed-support weight minimum and improved the transition upper bound to1.5774902441491958, not a physical vacuum/global optimum.
+- Derived scoped small-module anomaly and canonical spectral graph-charge constraints; no selected SM table/algebra or physical chirality.
+- Complete current test results are taken from completed logs, not old counts. All six physical SM paths remain incomplete; all previous current labels below are historical.
+
+## Historical Task061–065 — input79f3196 plus uncommitted extension
 
 - [x] All601 Task060 tested-source hashes reconciled with committed HEAD; untouched Maven1376/172 clean baseline reproduced this session; future clone identity fixed, no history rewrite; no Actions success claimed.
 - [x] Canonical complete Synthesis v3.9 and actual CCDR v7.10 pinned at current theory master;46 mathematical restrictions/links audited including §§21.5/21.9.

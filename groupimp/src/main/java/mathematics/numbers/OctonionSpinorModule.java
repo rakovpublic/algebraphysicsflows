@@ -222,6 +222,32 @@ public final class OctonionSpinorModule {
                 Rational.of(p.multiply(g).multiply(p).rank()),Rational.of(identity.subtract(p).multiply(g).multiply(p).rank())}});
     }
 
+    /** Conditional parallel-zero-mode projector with supplied endpoint transport U.
+     * Intersects ker(I-eta0 Gamma) with ker((I-eta1 Gamma) U). U must be
+     * orthogonal and central-complex-linear; it need not preserve Gamma.
+     * This is not a construction of CDT/CST/CFS spin transport. */
+    public static RationalMatrix transportedEndpointProjector(RationalVector signs,RationalMatrix transport) {
+        // Reuse the existing exact parity/domain validation.
+        orbifoldConstantModeProjector(signs);
+        if(transport.rows()!=32 || transport.columns()!=32)
+            throw mathematics.core.MathFailure.invalid("32 by 32 endpoint transport required");
+        RationalMatrix identity=RationalMatrix.identity(32),gamma=gradedDoubleGrading(true),j=gradedDoubleComplexStructure();
+        if(!transport.transpose().multiply(transport).equals(identity))
+            throw mathematics.core.MathFailure.invalid("Orthogonal endpoint transport required");
+        if(!transport.multiply(j).equals(j.multiply(transport)))
+            throw mathematics.core.MathFailure.invalid("Central-complex-linear transport required");
+        RationalMatrix first=identity.subtract(gamma.scale(signs.get(0)));
+        RationalMatrix second=identity.subtract(gamma.scale(signs.get(1))).multiply(transport);
+        Rational[][] equations=new Rational[64][32];
+        for(int r=0;r<32;r++) for(int c=0;c<32;c++) {equations[r][c]=first.get(r,c);equations[r+32][c]=second.get(r,c);}
+        List<RationalVector> kernel=new RationalMatrix(equations).nullspace();
+        if(kernel.isEmpty()) return identity.scale(Rational.ZERO);
+        Rational[][] columns=new Rational[32][kernel.size()];
+        for(int r=0;r<32;r++) for(int c=0;c<kernel.size();c++) columns[r][c]=kernel.get(c).get(r);
+        RationalMatrix q=new RationalMatrix(columns),qt=q.transpose();
+        return q.multiply(qt.multiply(q).inverse()).multiply(qt);
+    }
+
     private static Rational[] flatten(RationalMatrix matrix) {
         Rational[] out = new Rational[matrix.rows() * matrix.columns()];
         for (int r = 0; r < matrix.rows(); r++) for (int c = 0; c < matrix.columns(); c++)
