@@ -1,0 +1,105 @@
+# Tasks084–090 — six paths, layers and nine directions
+
+**No physical Standard Model path is complete.** Shared supplied-data theorems are not foundation maps. P1=CDT–DA/O, P2=CST–DA/O, P3=CFS–DA/O, P4=CDT–Two-Tier, P5=CST–Two-Tier, P6=CFS–Two-Tier. DA/O uses the actual8-coordinate rational Cayley product; Two-Tier uses the actual128-coordinate rational Dixon/Z2 product inside the retained twisted/boundary programme. Neither is replaced by its associative operator envelope.
+
+Status abbreviations in the tables: **OPEN**=physical dependency not derived; **C**=conditional on supplied objects; **EF**=exact finite result; **AT**=analytic theorem under stated restricted hypotheses; **B**=obstructed under stated hypotheses; **IT**=implemented/tested only where the verification summary confirms the completed run. A report's algebraic EF/AT is not automatically IT.
+
+## 1. Six-path status matrix
+
+| Requirement | P1 CDT–DA/O | P2 CST–DA/O | P3 CFS–DA/O | P4 CDT–Two-Tier | P5 CST–Two-Tier | P6 CFS–Two-Tier |
+|---|---|---|---|---|---|---|
+| Native foundation | EF retained causal strip/cochains; Lorentzian4D refinement OPEN | EF independent poset/order incidence; order-to-manifold OPEN | AT086 fixed-C² marginal CFS×compact native sphere minimiser | EF same CDT base, separate native fibre | EF same CST order, separate native fibre | AT086 same marginal CFS×compact128-coordinate sphere |
+| Native algebra | Actual O product/associator retained | Actual O product/associator retained | Actual O product in086 potential | Actual Dixon/Z2 twist/product/associator retained | Actual Dixon/Z2 product retained | Actual Dixon/Z2 product in086 potential |
+| Represented internal A selection | OPEN;084 rules out retained all-complex repair | OPEN; same conditional theorem, not an order selector | OPEN;086 constant-fibre minimisers degenerate | OPEN; ordinary Der-only colour obstruction retained | OPEN; no order-native selector | OPEN;086 coupling does not select a proper algebra |
+| Actual matter module | OPEN; supplied canonical comparison only | OPEN; no order-derived Weyl sector | OPEN; support ranges not a module selector | OPEN; no native selected H | OPEN; no order-to-native matter map | OPEN; no selected coupled fermionic projector |
+| Simultaneous gauge action | OPEN physical; previous conditional15/Z6 preserved | OPEN; no CDT gauge transfer | OPEN; no gauge from existence | OPEN; associative comparison not native automorphisms | OPEN; no supplied matrix replacement | OPEN; no gauge from scalar marginal |
+| Physical chirality | OPEN spin/frame/two endpoint domains; cochain parity not γ5 | OPEN order-spin/domain reconstruction; Hasse/transitive distinction retained | OPEN;086 range projectors are not chiral projectors | OPEN CDT plus independent128-fibre map | OPEN CST plus independent128-fibre map | OPEN CFS chiral projector/native action |
+| Dirac operator | C085 explicit nonzero30-state spectral control, not selected CDT D | C085 same supplied internal D only, not order D | OPEN measure-derived physical D; explicit spin ranges only | C085 internal control, physical CDT coupling OPEN | C085 internal control, physical order coupling OPEN | OPEN selected spin/Dirac/native coupling |
+| Hypercharge/global quotient | C prior line/Z6; native selection OPEN | C identity on same supplied H only | OPEN measure-selected line | C prior line/Z6 only after supplied A,H | C same internal theorem only | OPEN native charge selection |
+| Local/global anomalies | EF084 general four-factor rank obstruction and restricted tensors | EF084 same supplied-data no-go; actual order spectrum OPEN | EF086 potential selects no chiral content; anomaly OPEN | EF084 applies only to supplied associative candidate | EF084 not an identification of native product | OPEN physical spectrum; any compression needs complement trace |
+| Intersection/nondegeneracy | B084 all canonical module sizes in stated four-complex-factor class | Same B only after supplying that spectral class | Same B for a proposed supplied candidate, not all CFS | Same B, real-form escape still unproved | Same B, not native no-go | Same B, not CFS/Two-Tier universal no-go |
+| Higgs/scalar | C085 actual Ω dim4 or8 on supplied D; no unique physical Higgs | C same Ω, independent order calculus OPEN | OPEN coupled scalar action | C085 two independent endpoint doublets; no conjugate identification | C same algebra lemma only | OPEN physical scalar calculus |
+| Yukawa/mass | EF085 Schur/C3 degeneracy; physical values OPEN | Same C, no order-flavour map | Same C, no measure-flavour map | Same C, native masses OPEN | Same C, native masses OPEN | Same C, native masses OPEN |
+| Generation count | OPEN; C3 alone insufficient | OPEN | OPEN | OPEN | OPEN | OPEN |
+| Spectral action | OPEN actual CDT `(A,H,D,J,Γ)`; B084 candidate | OPEN actual order spectral data | OPEN actual measure-derived selected data | OPEN CDT/native action, B084 candidate | OPEN order/native action | OPEN coupled native spectral data |
+| RG dynamics | EF087 specified finite Z2 singlet model, no CDT map | EF087 finite model, no order map | EF087 finite model, no measure map | EF087 finite model, no128-fibre matter map | Same separate map OPEN | Same separate map OPEN |
+| Continuum limit | OPEN CDT refinement/spin/anomaly | OPEN independent CST reconstruction | OPEN infinite-H/native dynamics;086 fixed-H only | OPEN CDT/native continuum | OPEN CST/native continuum | OPEN CFS/native continuum |
+| Empirical input | No new fitting or empirical validation | None | None | None | None | None |
+| All layer substitutions | Separate entries below; none automatic | Separate order interfaces below | Separate measure interfaces below | Separate native128 interfaces below | Separate order/native128 interfaces below | Separate measure/native128 interfaces below |
+
+A post-freeze **analytic supplied six-factor comparison** (084.2, not native selection) adds scalar edges2→4 and3→5:17 Weyl/34 J-double, detQ=1 and84 odd first-order directions. It repairs the intersection after changing the factor set, but anomalies allow an extra U1_X and the apparently charge-allowed extra-pair mass is first-order obstructed. This conditional comparison applies identically only when the same supplied data are adopted; it does not change any of the six physical OPEN statuses or establish a new native Java regression.
+
+Strongest path-specific new result: P1/P2/P4/P5 each execute the new **actual native commutator potential on their own finite base fields**; this is kinematic and not a physical gauge selection. P3/P6 additionally have the new086 **compact-native-fibre full-measure existence and exact nonselection theorem**, plus actual measure-derived support-projector calculations. All six are constrained by084 only if they adopt its supplied complex spectral class.
+
+## 2. Common interface contracts, with actual failures
+
+For a finite isometry V, P=VV†, require left and opposite-action intertwiners, J/Γ compatibility, gauge covariance, a D-reducing range `(1−P)DV=0`, operator domains/endpoints where applicable, and an anomaly-free discarded complement or explicitly constructed inflow. Composition requires matching intermediate spaces and structures, not merely multiplication of matrices. The leakage identity `V†D(1−P)DV≥0` and the anomalous-complement negative control remain authoritative.
+
+A native algebra substitution must additionally preserve unit, multiplication, associator and involution, and the module metric/real/grade/Dirac action. No dimension-changing O↔Dixon/Z2 isomorphism is asserted. CDT↔CST↔CFS requires actual geometry/spin/transport/dynamics/continuum maps, not a shared scalar formula.
+
+## 3. Actual branch objects and invariant equations
+
+| ID / layer | Object supplied or computed in this batch | Preserved interface / invariant | What fails or remains absent | Status |
+|---|---|---|---|---|
+| G / GFT field layer | G=Z2,r=3, Haar closure P onR8, rank4; real singlet φ, orbit variables x, m²I, quartic norm and Lebesgue measure | P²=P; closure invariance; nonnegative quartic; exact native projector | No selected native H_int, no gravitational group or foundation map | EF; native finite operation |
+| E / EPRL amplitude layer | Euclidean γ1/3,j3/2→(1,1/2) explicit Y and Gram metrics | Y*GY=G3; diagonal sl2 covariance; edge projector gluing P²=P | Not full Spin4 intertwiner; no vertex/face weights or Lorentzian integral; no χ/ν relation | EF edge/simplicity only; Python |
+| R / TGFT-RG layer | Concrete finite G model; R_k=k²I4; full radial Hessian; quartic projected μ,g betas | Exact projected fixed points/Jacobians; regular domain μ>−1,g≥0 | Generated sextic nonzero; quartic truncation not invariant; no chiral matter contribution | EF projection; native finite beta operation |
+| A / AS comparison | C1 RG map/time relation tested at linearization | Stability conjugacy up to positive scale; stable/unstable counts | Finite saddle cannot map to an all-attractive2D point; no actual physical AS regulator/observable map | B for that proposed comparison; otherwise OPEN |
+| B / blocking layer | Normalized Z2 face kernel K_u and Haar convolution, u→u² | K_uK_v=K_uv; constant/character boundary modes | Not gravitational Bahr–Steinhaus EPRL RG; no bulk-parameter derivation | EF alternative finite amplitude |
+| T / general TN | Existing reducing/anomaly intertwiners; actual code obstruction088 | Algebra/J/Γ/Dirac/anomaly complement separately | Spectral exactness still does not preserve anomalies automatically | C contract, no six-path encoding |
+| H / HaPPY-specific tensor | Six-leg five-qubit-code stabilizer perfect tensor, all ≤3 marginals maximally mixed | Exact erasure correction / perfect-tensor identities | No full hyperbolic graph; exact onsite continuous nontrivial logical gauge action obstructed | EF local tensor, B onsite continuous encoding |
+| V / EG vs CDT+TN gravity | No continuum metric/stress/horizon selected | Need conserved stress, metric/source map, entropy-area coefficient and δQ=TδS | Finite code entropies do not derive Einstein response; no horizon/entropy coefficient | OPEN, not an additional foundation |
+| S / SSM spectral layer | Actual supplied30-state D2,D3 and Ω ranks0/4/8; theorem084 | Order1/J/odd/self-adjoint checks on controls; one-form span | All-size retained four-complex-factor duality obstruction; no unique Higgs, Yukawa or native selection | EF/C and B, not physical SM |
+| L / LGT/overlap regulator | Schur mass determinant matching; retained GW/even-spectrum phase controls | Chiral anomaly and determinant phase must survive heavy thresholds | GW/reality alone does not enforce θbar0; physical gauge links/measure missing | EF phase obstruction; regulator OPEN |
+| Vx / RVM exchange | Specified FLRW ρv=C0+3νM²H² with pressure-inclusive source equation | Bianchi total energy exchange; local χ trigger retained | No closed bulk reservoir law or ν selection | AT conditional equations |
+| Q / AQN/PQ/QCD | Explicit comparison3+bar3 PQ charges, Sψψc; conditional cos potential; nugget E(R) | Gauge cubic cancellation; PQ-colour anomaly; conserved Q; radius stationarity | Native colour/PQ/S/χ_top, confinement and abundance not selected | C sector, not native derivation |
+| D / optional DCN(k>4) | d-dimensional Fermi/surface/bulk energy with supplied conserved Q | For Δρ≥0 positive σ, unique global radius minimum | Negative bulk density loses global stability; charges/sector not selected | AT conditional stability only |
+| C / Dark-Cone layer | Two explicit flat cone metrics and local scalar coupling | Common time dt; time-translation energy | Different characteristics; a visible-superluminal dark cone conflicts with retained no-FTL if observable | EF/C comparison, no native selection |
+| X / endpoint layer | Explicit polynomial/exponential approach ODEs and singular trajectory map | Local orbit map derived | No regular time-preserving C1 conjugacy at endpoint; no global onto equivalence | B for that equivalence; physical endpoint OPEN |
+| F / shape layer | Canonical bulk-Weyl term retained; round-sphere full normal Hessian | Fixed-volume stability, translation zero modes, positive ℓ≥2 modes | Rotational/fold degeneracy; no tidal/native/spin-boundary completion | AT089 restricted shape theorem |
+
+## 4. Six-by-layer substitution matrix
+
+Each cell names the missing **specific** construction/map, not merely a framework label. G/E/R/B/H finite objects above are constructed; **none** has an established physical foundation/native-matter map. “C:” means transfer only if that displayed map and §2 invariants are proved.
+
+| Layer | P1 CDT–DA/O | P2 CST–DA/O | P3 CFS–DA/O | P4 CDT–Two-Tier | P5 CST–Two-Tier | P6 CFS–Two-Tier |
+|---|---|---|---|---|---|---|
+| GFT G | C: strip boundary→4 orbit modes + selected O module | C: order boundary→orbit modes + O module | C: measure spin ranges→orbit modes + O module | C: CDT boundary→orbit modes +128-module | C: order boundary→orbit modes +128-module | C: CFS spin ranges→orbit modes +128-module |
+| EPRL/alternatives E | OPEN CDT spin boundary→Y_j and O matter intertwiner | OPEN independent order-spin→Y boundary | OPEN measure-spin→Y boundary | OPEN CDT-spin→Y preserving native128 action | OPEN order-spin→Y preserving native128 action | OPEN measure-spin→Y preserving native128 action |
+| TGFT-RG R | OPEN CDT observable/regulator map to finite Hessian | OPEN CST Hessian/observable map, no CDT time | OPEN CFS measure/Hessian map | OPEN CDT/128 matter Hessian and projection | OPEN CST/128 Hessian and projection | OPEN CFS/128 Hessian and projection |
+| AS A | OPEN physical CDT beta fields and invertible h | OPEN order beta fields and h | OPEN measure beta fields and h | OPEN native128/CDT beta fields and h | OPEN native128/CST beta fields and h | OPEN native128/CFS beta fields and h |
+| Bahr–Steinhaus B | EF K_u only for Z2 boundary; OPEN gravity+O map | EF K_u finite alternative; OPEN order boundary map | EF K_u finite alternative; OPEN spin-measure boundary map | OPEN gravity+128 matter map to kernel | OPEN order+128 boundary map | OPEN CFS+128 boundary map |
+| General TN T | C: selected CDT/O bulk→V with complement anomaly | C: order/O bulk→V with independent domains | C: measure/O spin bulk→V, rank continuity required | C: CDT/128 bulk→V with product/J intertwiners | C: order/128 bulk→V with same separate checks | C: measure/128 bulk→V with rank/anomaly checks |
+| HaPPY tensor H | B exact finite onsite SM encoding; nonlocal/approx repair OPEN | Same B, no order code/graph | Same B, no measure code/graph | Same B, actual128 observable reconstruction OPEN | Same B, order/128 code OPEN | Same B, measure/128 code OPEN |
+| EG vs CDT+TN V | OPEN effective CDT/TN metric, stress and entropy | OPEN independent CST metric/source/entropy analogue | OPEN independent CFS metric/source/entropy analogue | OPEN CDT/native128 stress/metric/horizon | OPEN CST/native128 stress/metric/horizon | OPEN CFS/native128 stress/metric/horizon |
+| SSM S | C085 finite D/Ω, B084; OPEN native CDT data | C085/B084 only for supplied internal data; order spin OPEN | OPEN selected measure spectral data;086 ranges not γ5 | C085/B084; native proper real form OPEN | C085/B084; native order spectral data OPEN | OPEN measure/native spectral action |
+| LGT/overlap L | OPEN CDT spin links/chiral measure/theta matching | OPEN order-derived regulator and measure | OPEN CFS regulator and chiral measure | OPEN CDT/128 link representation and measure | OPEN CST/128 link representation and measure | OPEN CFS/128 link representation and measure |
+| RVM Vx | C specified FLRW from CDT continuum stress | C separate order-to-FLRW source map | C separate measure-to-FLRW source map | C CDT/128 conserved stress and reservoir | C CST/128 conserved stress and reservoir | C CFS/128 conserved stress and reservoir |
+| AQN/PQ Q | C derived O colour/PQ→comparison sector, not supplied cancellation | C independent order/O colour/PQ dynamics | C measure/O colour/PQ/confinement dynamics | C actual128 colour/PQ sector selection | C order/128 colour/PQ selection | C measure/128 colour/PQ selection |
+| DCN D | C selected Q,σ,Δρ from CDT/O matter | C selected charges/energy from CST/O | C selected charges/energy from CFS/O | C selected native128 Q and interface | C selected order/native128 Q and interface | C selected measure/native128 Q and interface |
+| Dark-Cone C | C CDT/O effective two-metric/source map; no-FTL check | C order/O common-time reconstruction | C measure/O common-time reconstruction | C CDT/128 cone and conserved coupling | C CST/128 cone and conserved coupling | C CFS/128 cone and conserved coupling |
+| Endpoint X | OPEN CDT/O reservoir ODE and endpoint domain | OPEN independent order/O reservoir map | OPEN independent measure/O endpoint law | OPEN CDT/128 reservoir law | OPEN order/128 reservoir law | OPEN measure/128 reservoir law |
+| Shape F | AT089 isotropic shape; OPEN CDT/O stress/spin endpoints | AT089 fixed Euclidean geometry only; order shape map OPEN | AT089 fixed geometry only; measure shape map OPEN | AT089 fixed geometry; native128 stress coupling OPEN | AT089 fixed geometry; order/128 stress OPEN | AT089 fixed geometry; measure/128 stress OPEN |
+
+## 5. Nine-direction coverage matrix
+
+| Direction | Concrete new result/test | Connection to all six paths | Remaining dependency / SM effect |
+|---|---|---|---|
+| 1 Swampland timing | Species cutoff solved `Λ^(D−2+p)=M^(D−2)m^p`; range and conditional e-fold bounds | Needs separate CDT scalar/refinement, CST scalar/order and CFS scalar/measure clocks for each native module | Conjectural cutoff and dynamical clock supplied; no physical cascade duration |
+| 2 Flavour/seesaw | C3 Majorana/Schur double degeneracy, exact native Schur operation | Internal conditional theorem on either fibre only after supplied generation action; no foundation-derived C3 | Exact C3 alone cannot select generic mass hierarchy/mixing |
+| 3 CC endpoint | Poisson overlap covariance; exp(+A/Λ)dΛ nonnormalisable at0 | Counting natural only after CST Poisson law; CDT ensemble and CFS count law separate | No sign/mean/HH contour/unimodular state selector |
+| 4 Strong CP | Exact Schur determinant phase accounting; real negative determinant control; explicit conditional PQ sector | All six require physical spin/gauge measure and protected theta matching independently | GW/reality insufficient; protection and χ_top absent |
+| 5 DP measurement | Common PSD density kernel survives stochastic averaging; exact CND proof | Each foundation/native route needs its own density/Green observable map | CP dephasing not a selected physical collapse/Born law |
+| 6 Spin-foam RG | Actual Y edge projector and K_u convolution/blocking composition | Six boundary/native matter maps remain unconstructed; singlet finite models do not supply them | Not EPRL vertex/Bahr–Steinhaus continuum/ν_bulk |
+| 7 Bootstrap/CDT IR | Exact crossing family plus finite-graph ds endpoint obstruction | Distinct CDT refinement, CST order continuum, CFS infinite-H scaling | No selected CFT/OPE/unitarity/scaling limit |
+| 8 Quantum simulator | Two-qubit H, exact transport probability, finite crossover nonsingularity | Finite control analogue only; six native/foundation simulator encodings absent | Not χ-trigger or physical dimension count |
+| 9 Coherence volume | Gaussian Newton self-energy and existence threshold for d_coh; CP-compatible rate | Six separate density/length/clock maps needed; no ν_bulk derived | Coherence loss not occupancy/event probability; correlation law missing |
+
+## 6. Next priorities, without reopening disproved routes
+
+1. **Task091:** leave the now-obstructed canonical four-complex-factor module-enlargement route unless its precise hypotheses change. The explicit six-factor17-Weyl comparison repairs Q but retains U1_X and a first-order sterile-mass obstruction; test actual scalar breaking and its native selector, or a justified real form/noncanonical representation/lift with anomalies, Q and Ω¹ computed together.
+2. Add internal CFS dynamics that lift the constant-fibre degeneracy without losing compactness/coercivity; locate actual base minimisers rather than calling existence a vacuum selection.
+3. Construct foundation-specific physical spin/frame transport, both endpoint domains and chiral anomaly-preserving maps independently; actual support ranges and finite cochain parity do not suffice.
+4. Extend actual finite GFT/simplicity/blocking constructions to a selected native matter representation, specified vertex amplitudes and a controlled larger truncation. Preserve sextic-generation and anomalous-complement controls.
+5. Build a full code graph if needed, but do not assume exact finite onsite continuous gauge covariance can coexist with individual-erasure correction. Derive allowed nonlocal/approximate alternatives.
+6. Couple shape Hessians to real anisotropic stress and spin/endpoint conditions before inferring an axis or orientation. Retain all earlier occupancy/fold counterexamples.

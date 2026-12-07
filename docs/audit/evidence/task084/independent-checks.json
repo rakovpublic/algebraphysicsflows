@@ -1,0 +1,100 @@
+[
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/tmp/ccdr084-build/tools",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_status": 0,
+    "seconds": 64.72136378288269,
+    "log": "check-00.log",
+    "stdout": "",
+    "stderr": "ependent.GroupFieldAndLayers.test_projected_frg_fixed_point_and_stability) ... ok\ntest_round_sphere_hessian_eigenvalues (test_task084_independent.GroupFieldAndLayers.test_round_sphere_hessian_eigenvalues) ... ok\ntest_z2_amplitude_pushforwards_compose (test_task084_independent.GroupFieldAndLayers.test_z2_amplitude_pushforwards_compose) ... ok\ntest_z2_rank_three_closure_has_four_modes (test_task084_independent.GroupFieldAndLayers.test_z2_rank_three_closure_has_four_modes) ... ok\ntest_crossing_does_not_choose_a_unique_scaling_dimension (test_task084_independent.ResolutionDirections.test_crossing_does_not_choose_a_unique_scaling_dimension) ... ok\ntest_dark_cones_share_time_but_not_the_same_characteristics (test_task084_independent.ResolutionDirections.test_dark_cones_share_time_but_not_the_same_characteristics) ... ok\ntest_gaussian_dp_limits_and_dimensions (test_task084_independent.ResolutionDirections.test_gaussian_dp_limits_and_dimensions) ... ok\ntest_poisson_overlapping_count_covariance (test_task084_independent.ResolutionDirections.test_poisson_overlapping_count_covariance) ... ok\ntest_positive_surface_and_bulk_energy_unique_radius (test_task084_independent.ResolutionDirections.test_positive_surface_and_bulk_energy_unique_radius) ... ok\ntest_psd_kernel_rates_survive_probability_coarse_graining (test_task084_independent.ResolutionDirections.test_psd_kernel_rates_survive_probability_coarse_graining) ... ok\ntest_rvm_pressure_inclusive_exchange (test_task084_independent.ResolutionDirections.test_rvm_pressure_inclusive_exchange) ... ok\ntest_schur_determinant_and_heavy_threshold_phase_control (test_task084_independent.ResolutionDirections.test_schur_determinant_and_heavy_threshold_phase_control) ... ok\ntest_two_site_quantum_analogue_has_no_critical_singularity (test_task084_independent.ResolutionDirections.test_two_site_quantum_analogue_has_no_critical_singularity) ... ok\n\n----------------------------------------------------------------------\nRan 154 tests in 64.245s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr084-build/tools/generate_reference_fixtures.py",
+      "--check"
+    ],
+    "exit_status": 0,
+    "seconds": 0.08002758026123047,
+    "log": "check-01.log",
+    "stdout": "104 independent reference cases verified\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr084-build/tools/sync_native_catalog.py",
+      "--check"
+    ],
+    "exit_status": 0,
+    "seconds": 0.4119880199432373,
+    "log": "check-02.log",
+    "stdout": "Synchronized native facts for 2117 operations and 83 algebra builders.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr084-build/tools/coverage.py",
+      "--check"
+    ],
+    "exit_status": 0,
+    "seconds": 2.0945332050323486,
+    "log": "check-03.log",
+    "stdout": "Validated 2607 scoped concepts, 112 domain descriptors, 9 extension proposals.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr084-build/docs/audit/evidence/task061/check_continuation.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.2080831527709961,
+    "log": "check-04.log",
+    "stdout": "PASS: spectral obstruction; exact ten-family polynomial/root/cap; cubic invariant16; conditional global-kernel congruences (244 cases).\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr084-build/docs/audit/evidence/task072/check_left_unimodularity.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.034398794174194336,
+    "log": "check-05.log",
+    "stdout": "PASS: exact left determinant, kernel shift, all canonical edge charges; 180 general rational phase controls\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr084-build/docs/audit/evidence/task078/check_trace_rg.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.12665700912475586,
+    "log": "check-06.log",
+    "stdout": "PASS: four minimal graphs, exact traces/RG, and failed real-restriction full-left-unimodularity repair\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr084-build/docs/audit/evidence/task078/check_foundation_candidates.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.06720256805419922,
+    "log": "check-07.log",
+    "stdout": "PASS: CDT exact cochain index, CST transitive-zeta grading defect, CFS fixed-trace spin-rank loss\n",
+    "stderr": ""
+  }
+]

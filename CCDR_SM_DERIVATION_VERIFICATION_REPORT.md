@@ -1,5 +1,10 @@
 # CCDR Standard Model Derivation Verification Report
 
+## Current Tasks084–090 — input f1a50a4f
+
+The Standard Model is NOT derived. Current proofs/matrices/source audit and authoritative completed verification are docs/audit/TASK084_PLUS_MATHEMATICAL_RESULTS.md, TASK084_PLUS_PATHS_LAYERS_AND_GAPS.md, TASK084_PLUS_SOURCE_AUDIT.md and TASK084_PLUS_VERIFICATION_SUMMARY.json. Untouched full baseline1472/185 exit0 was executed before Java changes. Seven additive operations and22 focused tests pass; the frozen clean final outcome must be read from the completed summary, not inferred from historical logs. All619 old manifest entries match committed input; current work is uncommitted on research/task084-plus, no push. All following current labels are historical.
+
+
 ## Current Tasks078–083 — input a38c4ecc
 
 **The Standard Model is NOT derived.** Current proofs and all separate paths/layers: `docs/audit/TASK078_MATHEMATICAL_RESULTS.md` and `TASK078_PATHS_LAYERS_AND_GAPS.md`. Completed baseline/final execution, failures, independent checks and frozen source hashes: `docs/audit/evidence/task078/verification-summary.json` and `tested-source-manifest.json`. The1444-test baseline was freshly reproduced before native edits; new focused28 passed. Read the completed summary for the final full outcome. Conditional supplied-complex-algebra minimal15 charge reconstruction and fixed-C2,n1 measure-minimiser existence are not native CCDR algebra/matter/physical-vacuum derivations. All subsequent current/source references below describe earlier historical corrections.

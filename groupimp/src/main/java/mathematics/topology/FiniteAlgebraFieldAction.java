@@ -61,6 +61,50 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         }
         return new RationalMatrix(result);
     }
+    /** Pair potential W_ij=||f_i f_j-f_j f_i||^2 in the declared coordinate
+     * metric, using the ACTUAL native product. Nonnegative, symmetric, zero
+     * diagonal; constant fields have zero energy and do not select a vacuum. */
+    public RationalMatrix nativeCommutatorPotential(RationalMatrix f) {
+        field(f);int n=f.rows(),d=algebraDimension();Rational[][] out=new Rational[n][n];
+        for(int i=0;i<n;i++)for(int j=0;j<n;j++) {
+            RationalVector comm;
+            if(route==CCDRFinitePath.AlgebraicRoute.DAO) {
+                Rational[] x=new Rational[d],y=new Rational[d];for(int k=0;k<d;k++){x[k]=f.get(i,k);y[k]=f.get(j,k);}
+                RationalOctonion a=new RationalOctonion(x),b=new RationalOctonion(y);
+                RationalOctonion ab=a.multiply(b),ba=b.multiply(a);Rational[] v=new Rational[d];
+                for(int k=0;k<d;k++)v[k]=ab.coordinate(k).subtract(ba.coordinate(k));comm=new RationalVector(v);
+            } else {
+                RationalDixonZ2 a=RationalDixonZ2.fromVector(f.row(i)),b=RationalDixonZ2.fromVector(f.row(j));
+                RationalVector ab=a.multiply(b).toVector(),ba=b.multiply(a).toVector();
+                comm=ab.add(ba.scale(Rational.of(-1)));
+            }
+            out[i][j]=comm.dot(comm);
+        }
+        return new RationalMatrix(out);
+    }
+    /** Concrete finite GFT: real field on Z2^3, normalized Haar closure under
+     * simultaneous diagonal translation. Four orbit modes, no native matter
+     * or quantum-gravity continuum map is claimed. */
+    public static RationalMatrix z2RankThreeClosureProjector() {
+        Rational[][] p=new Rational[8][8];
+        for(int i=0;i<8;i++)for(int j=0;j<8;j++)p[i][j]=(i==j||(i^7)==j)?Rational.of(1,2):Rational.ZERO;
+        return new RationalMatrix(p);
+    }
+    /** Specified four-real-mode GFT quartic local-potential FRG projection.
+     * Input [mu=m^2/k^2,g=lambda/k^4], R_k=k^2 I, t=log k.
+     * Output row0 beta(mu,g), rows1-2 Jacobian. A nonzero sextic is generated,
+     * so these are projected betas, NOT an exact full-flow or AS fixed point. */
+    public static RationalMatrix z2QuarticFrgJet(RationalVector parameters) {
+        if(parameters.dimension()!=2)throw MathFailure.invalid("Supply [mu,g]");
+        Rational mu=parameters.get(0),g=parameters.get(1),a=Rational.ONE.add(mu);
+        if(a.signum()<=0||g.signum()<0)throw MathFailure.invalid("Regular stable truncation requires mu>-1,g>=0");
+        Rational bmu=mu.multiply(Rational.of(-2)).subtract(g.multiply(Rational.of(12)).divide(a.pow(2)));
+        Rational bg=g.multiply(Rational.of(-4)).add(g.pow(2).multiply(Rational.of(48)).divide(a.pow(3)));
+        return new RationalMatrix(new Rational[][]{{bmu,bg},
+            {Rational.of(-2).add(g.multiply(Rational.of(24)).divide(a.pow(3))),Rational.of(-12).divide(a.pow(2))},
+            {g.pow(2).multiply(Rational.of(-144)).divide(a.pow(4)),Rational.of(-4).add(g.multiply(Rational.of(96)).divide(a.pow(3)))}});
+    }
+
     /** All coefficients of rho(K)(e_s e_t)-rho(K)e_s e_t-e_s rho(K)e_t.
      * e_s is the site's algebra unit. Columns are ordered (s,t).
      * Vanishes iff K=0; the unit witnesses are complete for this scalar lift.

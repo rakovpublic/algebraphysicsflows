@@ -142,6 +142,27 @@ public final class FiniteCausalFermionSystem implements Serializable {
         return t.real;
     }
     private Rational pairDeterminant(int i,int j) { return complexDeterminant(hermitianOperator(i)).multiply(complexDeterminant(hermitianOperator(j))); }
+    /** Actual Euclidean support projectors, NOT physical chiral projectors.
+     * Rows [weight,complex rank,Pauli a,Pauli vx,Pauli vy,Pauli vz] of P_x.
+     * Rank2 gives I, rank1 gives x/tr(x), and x=0 gives the zero projector.
+     * Rank-loss discontinuity is retained, not regularised away. */
+    public RationalMatrix hermitianSpinProjectors() {
+        RationalMatrix table=pauliTable();Rational[][] out=new Rational[size()][6];
+        for(int i=0;i<size();i++) {
+            Arrays.fill(out[i],Rational.ZERO);out[i][0]=weight(i);
+            if(complexDeterminant(hermitianOperator(i)).signum()<0) {
+                out[i][1]=Rational.of(2);out[i][2]=Rational.ONE;
+            } else {
+                boolean nonzero=false;for(int k=1;k<5;k++)if(table.get(i,k).signum()!=0)nonzero=true;
+                if(nonzero) {
+                    out[i][1]=Rational.ONE;Rational trace=table.get(i,1).multiply(Rational.of(2));
+                    for(int k=1;k<5;k++)out[i][k+1]=table.get(i,k).divide(trace);
+                }
+            }
+        }
+        return new RationalMatrix(out);
+    }
+
     public RationalMatrix pauliTable() {
         Rational[][] out=new Rational[size()][5];
         for(int k=0;k<size();k++) {

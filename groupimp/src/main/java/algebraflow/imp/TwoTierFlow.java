@@ -10,6 +10,27 @@ import java.util.Collections;
 /** Uses the existing typed AlgebraFlow; no second engine or DA/O result transfer. */
 public final class TwoTierFlow {
     private TwoTierFlow() { }
+    public static IAlgebraFlow<RationalMatrix> restrictedAnomalies(ConcreteMathematics math,RationalMatrix descriptor,RationalMatrix potentials) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performCustomResultOperation("CCDRFinitePath.semisimple-restricted-anomaly-coefficients",potentials);
+    }
+    public static IAlgebraFlow<RationalMatrix> innerOneForms(ConcreteMathematics math,RationalMatrix operator,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(operator)).performCustomResultOperation("CCDRFinitePath.semisimple-inner-one-form-basis",descriptor);
+    }
+    public static IAlgebraFlow<RationalMatrix> seesawSchur(ConcreteMathematics math,RationalMatrix dirac,RationalMatrix heavy) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(dirac)).performCustomResultOperation("CCDRFinitePath.conditional-seesaw-schur",heavy);
+    }
+    public static IAlgebraFlow<RationalMatrix> cfsSpinProjectors(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-spin-projectors");
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeCommutatorPotential(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-commutator-potential",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> finiteZ2GftClosure(ConcreteMathematics math) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.finite-z2-gft-closure-projector");
+    }
+    public static IAlgebraFlow<RationalMatrix> finiteZ2GftFrg(ConcreteMathematics math,RationalVector parameters) {
+        return math.flow(math.finiteVectors,Collections.singletonList(parameters)).performAlgebraTransfer("CCDRFinitePath.finite-z2-gft-quartic-frg");
+    }
     public static IAlgebraFlow<RationalMatrix> semisimpleChiralAnomalyCoefficients(ConcreteMathematics math,RationalMatrix descriptor) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performOneOperandOperation("CCDRFinitePath.semisimple-chiral-anomaly-coefficients");
     }

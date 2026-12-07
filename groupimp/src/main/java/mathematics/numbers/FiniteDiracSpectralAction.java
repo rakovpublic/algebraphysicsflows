@@ -441,6 +441,75 @@ public final class FiniteDiracSpectralAction implements Serializable {
         return new RationalMatrix(new Rational[][]{{Rational.of(c.length),Rational.of(plus),Rational.of(minus),dimension,closure?Rational.ONE:Rational.ZERO,Rational.of(semisimpleChiralIntersection(descriptor).rank())}});
     }
 
+    /** Pull back canonical anomalies to a SUPPLIED central subspace. Rows of
+     * potentials are active factors in ascending label order; columns are its
+     * abelian generators. Output uses the unrestricted coefficient convention,
+     * but abelian indices now refer to columns. This selects no hypercharge. */
+    public static RationalMatrix semisimpleRestrictedAnomalyCoefficients(RationalMatrix descriptor,RationalMatrix potentials) {
+        int[][] c=gradedBimoduleCoordinates(descriptor);
+        java.util.SortedMap<Integer,Integer> dims=gradedDimensions(c);
+        java.util.List<Integer> ids=new java.util.ArrayList<>(dims.keySet());
+        if(potentials.rows()!=ids.size())throw mathematics.core.MathFailure.invalid("One potential row per active factor required");
+        int s=potentials.columns();Rational[][] charges=new Rational[c.length][s];
+        for(int r=0;r<c.length;r++)for(int a=0;a<s;a++)charges[r][a]=potentials.get(ids.indexOf(c[r][0]),a).subtract(potentials.get(ids.indexOf(c[r][2]),a));
+        java.util.List<Rational[]> out=new java.util.ArrayList<>();
+        for(int a=0;a<s;a++) {
+            Rational value=Rational.ZERO;
+            for(int r=0;r<c.length;r++)value=value.add(descriptor.get(r,5).multiply(charges[r][a]));
+            out.add(new Rational[]{Rational.ZERO,Rational.of(a),Rational.of(-1),Rational.of(-1),value});
+        }
+        for(int a=0;a<s;a++)for(int b=a;b<s;b++)for(int d=b;d<s;d++) {
+            Rational value=Rational.ZERO;
+            for(int r=0;r<c.length;r++)value=value.add(descriptor.get(r,5).multiply(charges[r][a]).multiply(charges[r][b]).multiply(charges[r][d]));
+            int mult=a==d?1:(a==b||b==d?3:6);
+            out.add(new Rational[]{Rational.ONE,Rational.of(a),Rational.of(b),Rational.of(d),value.multiply(Rational.of(mult))});
+        }
+        for(int i:ids)if(dims.get(i)>=2)for(int a=0;a<s;a++) {
+            Rational value=Rational.ZERO;
+            for(int r=0;r<c.length;r++) {
+                int legs=(c[r][0]==i?1:0)+(c[r][2]==i?1:0);
+                value=value.add(descriptor.get(r,5).multiply(charges[r][a]).multiply(Rational.of(legs)).divide(Rational.of(dims.get(i))));
+            }
+            out.add(new Rational[]{Rational.of(2),Rational.of(i),Rational.of(a),Rational.of(-1),value});
+        }
+        RationalMatrix full=semisimpleChiralAnomalyCoefficients(descriptor);
+        for(int r=0;r<full.rows();r++)if(full.get(r,0).compareTo(Rational.of(3))>=0) {
+            Rational[] row=new Rational[5];for(int a=0;a<5;a++)row[a]=full.get(r,a);out.add(row);
+        }
+        return new RationalMatrix(out.toArray(new Rational[0][]));
+    }
+
+    /** Actual represented span L(a)[D,L(b)] for supplied semisimple left data.
+     * descriptor has five columns. Output columns are row-major flattened
+     * operators. A zero space is one zero column (rank0), since the existing
+     * matrix carrier requires positive dimensions. No first-order/J/physical
+     * scalar constraints are silently imposed. Rational slice, complex span. */
+    public static RationalMatrix semisimpleInnerOneFormBasis(RationalMatrix operator,RationalMatrix descriptor) {
+        int[][] c=bimoduleCoordinates(descriptor);int n=c.length;
+        if(operator.rows()!=n||operator.columns()!=n)throw mathematics.core.MathFailure.invalid("Operator/module shape mismatch");
+        java.util.SortedMap<Integer,Integer> dims=gradedDimensions(c);
+        java.util.List<RationalMatrix> actions=new java.util.ArrayList<>();
+        for(int factor:dims.keySet())for(int a=0;a<dims.get(factor);a++)for(int b=0;b<dims.get(factor);b++) {
+            Rational[][] x=new Rational[n][n];for(Rational[] row:x)Arrays.fill(row,Rational.ZERO);
+            for(int r=0;r<n;r++)for(int t=0;t<n;t++)if(c[r][0]==factor&&c[t][0]==factor&&c[r][1]==a&&c[t][1]==b&&c[r][2]==c[t][2]&&c[r][3]==c[t][3]&&c[r][4]==c[t][4])x[r][t]=Rational.ONE;
+            actions.add(new RationalMatrix(x));
+        }
+        mathematics.linear.RationalHomogeneousSystem span=new mathematics.linear.RationalHomogeneousSystem(n*n);
+        java.util.List<Rational[]> basis=new java.util.ArrayList<>();
+        for(RationalMatrix b:actions) {
+            RationalMatrix db=commutator(operator,b);if(db.isZero())continue;
+            for(RationalMatrix a:actions) {
+                RationalMatrix form=a.multiply(db);Rational[] flat=new Rational[n*n];
+                for(int r=0;r<n;r++)for(int t=0;t<n;t++)flat[r*n+t]=form.get(r,t);
+                if(span.add(flat))basis.add(flat);
+            }
+        }
+        Rational[][] out=new Rational[n*n][Math.max(1,basis.size())];
+        for(Rational[] row:out)Arrays.fill(row,Rational.ZERO);
+        for(int a=0;a<basis.size();a++)for(int r=0;r<n*n;r++)out[r][a]=basis.get(a)[r];
+        return new RationalMatrix(out);
+    }
+
     private static Rational frobenius(RationalMatrix matrix){
         Rational sum=Rational.ZERO;
         for(int r=0;r<matrix.rows();r++) for(int c=0;c<matrix.columns();c++) sum=sum.add(matrix.get(r,c).multiply(matrix.get(r,c)));

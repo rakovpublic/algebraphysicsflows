@@ -98,6 +98,15 @@ public final class StandardModelYukawaSector implements Serializable {
                 Rational.of(new mathematics.linear.RationalMatrix(allowed).rank()),Rational.of(max),Rational.of(n-max),norm,sum,cubic}});
     }
 
+    /** Exact zero-momentum Schur complement -D M_R^-1 D^t. Both blocks are
+     * supplied rational slices; M_R must be symmetric and invertible. This is
+     * not an exact light-pole spectrum without a controlled heavy-gap expansion. */
+    public static mathematics.linear.RationalMatrix seesawSchurComplement(mathematics.linear.RationalMatrix dirac,mathematics.linear.RationalMatrix heavy) {
+        if(heavy.rows()!=heavy.columns()||dirac.columns()!=heavy.rows())throw mathematics.core.MathFailure.invalid("Aligned Dirac and square heavy blocks required");
+        if(!heavy.equals(heavy.transpose()))throw mathematics.core.MathFailure.invalid("Symmetric heavy Majorana block required");
+        return dirac.multiply(heavy.inverse()).multiply(dirac.transpose()).scale(Rational.of(-1));
+    }
+
     public double mass(Rational yukawa) {
         Rational squared = massSquared(yukawa);
         return Math.sqrt(squared.numerator().doubleValue() / squared.denominator().doubleValue());
