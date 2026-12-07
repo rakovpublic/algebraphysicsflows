@@ -1,5 +1,15 @@
 # Algebra Physics six-path research delivery — 2026-12-07
 
+## AUTHORITATIVE current increment — task055, live input11544d1
+
+**Verified finite progress, NOT a physical SM derivation.** Current HEAD11544d1be9db1e5daaa65172e943c13a106f6aba has parent6c307832; it already commits task054, including mathematical source changes. Baseline reproduced1240 Maven tests with zero failures/errors/skips,32 Python tests,104 fixtures, catalog1998 and coverage2488. Existing Temurin17.0.21.1+2/Maven3.9.11 activated by tools/java-env.sh; nothing needed installing. No commit/push/merge/reset or user-checkout overwrite performed.
+
+Implemented14 new native operations through existing owners and original typed flows, with16 new Java and6 independent Fraction tests. Three rigorous increments: (i) actual scalar-base graph connections for each independently instantiated finite route, with covariance, exact linear matrix/kernel and separate binary-product compatibility rather than a renamed site-mixing derivation; (ii) exact noncommuting real-PSD-rank<=1 CFS minimum S=3T^4/(16V^2), plus a full-real-admissible-support first-variation inequality, not a full complex/indefinite minimum; (iii) a positive-metric self-adjoint-commutant sufficient irreducibility theorem, certifying complex/quaternionic commutant examples without the invalid scalar-commutant shortcut.
+
+Source proofs are in ../derivations/SM_SYNTHESIS/GRAPH_CONNECTIONS_AND_SELECTION_055.md, POSITIVE_METRIC_MODULE_CERTIFICATE_055.md and ../derivations/CFS_DAO/RANK_ONE_MINIMUM_AND_EL_055.md. Current full test results/evidence: GEMMA_PROGRESS.md and evidence/task055/. Catalog2012/83 owners and scoped coverage2502. Physically selected matter, compact/global gauge group, chirality, generations, charges, Higgs/interactions/anomalies and continuum control remain unresolved in all six paths. General GL frame covariance does not derive a physically admissible enlarged Two-Tier gauge action; imposing binary-product automorphisms preserves the scoped ordinary-Der colour obstruction.
+
+All older baseline/execution sections below are retained historical reports, not current source claims.
+
 ## Latest continuation — CFS-BOUNDARY-054
 
 The input live branch is now6c307832a44003bfbb541a4e81dfe8249f75f298, containing the preceding24-operation delivery described below. This session reproduced1232 untouched-baseline tests before source edits and extended the existing CFS variation owner with explicit one-sided affine germs at zero weights and rank/discriminant boundaries. Three new native queries reuse existing Polynomial/Rational/Mathematics/flow contracts; no refactoring, new registry or new carrier.

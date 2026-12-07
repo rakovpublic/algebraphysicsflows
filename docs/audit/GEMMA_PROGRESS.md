@@ -1,5 +1,36 @@
 # Implementation handoff / progress checkpoint
 
+## AUTHORITATIVE ACTIVE CHECKPOINT — 2026-12-07, task055
+
+**Live input/current Git HEAD:**11544d1be9db1e5daaa65172e943c13a106f6aba, parent6c307832a44003bfbb541a4e81dfe8249f75f298. Fresh isolated clone initially clean. HEAD11544d1 itself commits task054 mathematical source/test changes, so6c307832 is the prior checkpoint's input, not today's latest mathematical source. All older active headings below are historical. No commit/push/merge/reset/deletion or prior-user-checkout modification performed; current increment is uncommitted and delivered as source snapshot/patch.
+
+### Baseline and toolchain, actually executed before source edits
+
+Existing executables outside PATH activated by tools/java-env.sh: Temurin17.0.21.1+2 and Maven3.9.11; no installation needed. Untouched Maven clean verify completed09:26:10 UTC,11:04 min, BUILD SUCCESS: **1240 tests,0 failures/errors/skips,148 XML reports**. Catalog1998/83 owners, coverage2488, Python32 and104 fixtures passed. Maven execution uses a byte-identical /tmp/ccdr-task055 source copy to avoid mounted-storage overhead; baseline logs/XML preserved before changing it. Architecture source audit found no gap requiring a rewrite.
+
+### Completed mathematics, with exact scope
+
+- **055-A, all six independently instantiated finite routes:** genuine scalar-base B=Q^N first-order graph calculus/right connection on their own actual K and O(Q) or RationalDixonZ2 fields. Exact connection matrix/kernel, supplied-frame covariance, relabelling, positive-coordinate energy conditions and two-path curvature. Product compatibility is separately checked against all native basis pairs and holds iff active links are binary automorphisms; arbitrary GL covariance is not physical gauge selection. It is not the obstructed ordinary site-mixing derivation. Proof GRAPH_CONNECTIONS_AND_SELECTION_055.md.
+- **055-B/C, CFS real domain:** exact restricted global minimum S=3T^4/(16V^2), B=2S for real PSD rank<=1 support, attained by four rational noncommuting projectors; complete SOS gap certificate including variable traces/zero-weight atoms. Normalized attaining measure satisfies the full-real-support insertion inequality ell(x)=3(tr x-1)^2/16-det x/4>=0. Not a full complex/indefinite minimum or sufficient second-order stability.
+- **055-E/F, continuing beyond the real result:** explicit *complex* support insertion into that real measure gives S(e)=3/16-e/8+3e^2/16, feasible V=T=1 and B=2S, so the real candidate is not stationary in full H=C^2. At e=1/3 the six equal Pauli projectors attain the complex rank-one restricted minimum1/6. Their full-Hermitian supporting EL inequality is ell_6(x)=((tr x-1)^2-det x)/6>=0. Proved and independently Fraction/Pauli verified; **not claimed as native Java complex-measure integration**. Full complex second-order/global minimization remains unresolved. Proof RANK_ONE_MINIMUM_AND_EL_055.md.
+- **055-D, DA/O supplied modules only:** positive metric plus adjoint-stable generator span and1D self-adjoint part of commutant suffice for real/rational irreducibility. Certifies rotation/quaternion modules with commutant dimensions2/4; does not infer complex irreducibility or use scalar commutant alone. Existing analyzer uses inherited W^T W and retains old sufficient tests/Schurian negative fixture. General rational decomposition and physical module selection remain unresolved. Proof POSITIVE_METRIC_MODULE_CERTIFICATE_055.md.
+
+### Native changes and verification
+
+One genuinely new connection object integrated through original ConcreteAlgebra supporting carrier, no new engine/registry/scalar/matrix library. Existing FiniteCausalFermionSystem and DAOJointModuleDecomposition extended; existing CCDRFinitePathAlgebra adds13 registrations and existing DAOModuleDecompositionAlgebra adds1. Existing mathematical CFS object newly exposed by an original-framework supporting carrier, not duplicated. All14 registrations exercised through actual native typed flows. Added16 Java test methods and6 independent Python tests; no old test weakened/deleted. Native catalog2012 operations/83 owners; scoped coverage2502.
+
+**FINAL verified:** Maven clean verify exit0, BUILD SUCCESS, **1256 tests,0 failures/errors/skips,151 XML reports**, completed2026-12-07 09:47:52 UTC,10:43 min. Focused25-test and subsequent21-test runs also passed. Final Python38 tests,104 fixtures, catalog2012/83 owners and scoped coverage2502 checks pass. All574 production/test/resource/POM/tool/coverage SHA256 hashes match between executed and delivered files; all563 production class files remain Java major52. An initial execution-copy coverage check found two stale generated Markdown reports; the delivered reports were current, and copying them to the execution copy followed by rerunning both checks passed. That initial failure is retained in evidence. No mathematical test failed, was weakened or skipped. Logs/XML/toolchain/source manifest/summary are in docs/audit/evidence/task055/. JAR in delivery/task055-groupimp-1.0-SNAPSHOT.jar. Packaging/patch validation is separately recorded; no new Git commit is claimed.
+
+### Continuity / next exact dependencies
+
+**Zero complete physical SM derivations.** The six connections are admissible kinematics conditional on supplied K/trivialization/links, not physically selected complex chiral matter. General GL links do not solve Two-Tier colour selection; product-compatible infinitesimal links remain under the ordinary-Der obstruction. CDT physical3+1 ensemble/refinement/matter selection remains primary; CST Lorentzian order/manifold/propagation convergence remains independent. CFS full-complex critical-cone/second-order/global minimization and native complex-measure integration are next, not the already falsified real-four-projector full-complex ansatz. DA/O general rational decomposition and spacetime-derived generators/J/chirality/multiplicity remain separate.
+
+Read TASK055_LEDGER_AND_REPRODUCIBILITY.md for contracts, native operation list, source-to-proof/test map, actual commands and exact next tasks. No gauge/global group, charges, generations, Higgs, anomaly cancellation of a derived spectrum, continuum limit or numerical physical parameter is inferred. No second model, proof assistant or independent human review was used or claimed.
+
+---
+
+## HISTORICAL CHECKPOINTS BELOW (including their original active headings)
+
 ## AUTHORITATIVE ACTIVE CHECKPOINT — 2026-12-07, task CFS-BOUNDARY-054
 
 **Actual input HEAD:** `6c307832a44003bfbb541a4e81dfe8249f75f298`, live `ccdr-derivation-audit`, resolved by ls-remote and freshly cloned. Parent is the mandate's known baseline `4e864c3e8f15de1bc2f0a521cb958c5e8153a214`. The older active headings below are now historical checkpoints, preserved rather than rewritten as current facts. The prior 24-operation increment is already committed in this input HEAD; it was not reimplemented.

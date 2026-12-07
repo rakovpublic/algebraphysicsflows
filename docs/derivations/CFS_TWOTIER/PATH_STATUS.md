@@ -1,5 +1,20 @@
 # Path F — CFS–Two-Tier
 
+## Active checkpoint — CONNECTION/CFS-RANKONE-055, live input11544d1
+
+1. **Spacetime:** shared CFS primitive now has exact real-PSD-rank<=1 minimum 3T^4/(16V^2) with rational noncommuting attainment, plus normalized full real-symmetric support-insertion EL inequality. This is not a full indefinite/complex minimizer or sufficient second-order stability. Proof: ../CFS_DAO/RANK_ONE_MINIMUM_AND_EL_055.md; directory placement does not make it a DA/O representation theorem.
+2. **Algebra:** actual independent Dixon-Z2 boundary, distinct associative bulk and additive fold. Binary/ternary splitting/obstructions preserved.
+3. **Action/module:** IMPLEMENTED scalar-base right graph connection on actual Dixon fields using this route's own CFS weight-Hessian K, with native exact matrix/Leibniz/covariance and separate product compatibility. A restricted attaining measure is an optional finite input, not a derived physical matter selection.
+4. **Gauge/group:** supplied GL links are not automatically admissible gauge generators. Product-automorphism links do not remove the ordinary-Der-only colour obstruction. Selected enlargement/compact/global integration UNRESOLVED.
+5. **Chiral matter:** UNRESOLVED, with no DA/O module inference.
+6. **Hypercharge:** UNRESOLVED.
+7. **Higgs/interactions:** UNRESOLVED.
+8. **Anomalies:** blocked on a derived spectrum.
+9. **Continuum:** finite variational/relabelling statements only; physical CFS regularization/continuum UNRESOLVED.
+10. **Continued complex result/next:** exact complex support insertion falsifies full-complex stationarity of the real four-projector candidate; six Pauli projectors attain complex rank-one minimum1/6 and satisfy full-Hermitian supporting EL ell=((tr x-1)^2-det x)/6>=0. Proof and independent Fraction fixtures only for this complex extension, not native Java complex-measure integration. Next: full CFS second-order/critical-cone/global minimization and an independently selected admissible boundary representation/transport.
+
+Connection proof: ../SM_SYNTHESIS/GRAPH_CONNECTIONS_AND_SELECTION_055.md. **Zero complete physical SM derivations.** Evidence: ../../audit/GEMMA_PROGRESS.md. Older checkpoint sections below are historical.
+
 ## Current checkpoint — CFS-BOUNDARY-054, input6c307832 (2026-12-07)
 
 Shared **CFS spacetime** progress: explicit right affine spectral/rank/zero-weight boundary variations, complete S/B polynomial germs, rational validity interval and local constraint tests. PROVED: commuting-support measures cannot globally minimize the specified H=C^2,n=1,V>0,T!=0 problem; an explicit rational noncommuting competitor lowers action and boundedness. Proof: ../CFS_DAO/ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md. Its directory does not make this a DA/O algebra theorem. Current executable evidence is in GEMMA_PROGRESS.md.

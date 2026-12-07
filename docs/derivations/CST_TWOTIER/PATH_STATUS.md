@@ -1,5 +1,20 @@
 # Path E — CST–Two-Tier
 
+## Active checkpoint — CONNECTION-055, live input11544d1 (2026-12-07)
+
+1. **Spacetime:** actual order-derived K=L-L^T and its cover-link support, independent of CDT/CFS.
+2. **Algebra:** actual RationalDixonZ2; associative bulk remains separate and parity fold additive only.
+3. **Action/module:** IMPLEMENTED scalar-base graph calculus/right connection on actual Dixon fields, exact kernel matrix, supplied-frame covariance and separate native binary-product compatibility. It is an admissible finite connection, not a selected physical chiral boundary representation.
+4. **Gauge/group:** GL covariance does not select an admissible compact/global gauge group. Restricting to automorphism links leaves the scoped ordinary-Der colour obstruction intact. Enlarged physical representation selection UNRESOLVED.
+5. **Chiral matter:** UNRESOLVED, without copying DA/O irreducibility applications.
+6. **Hypercharge:** UNRESOLVED.
+7. **Higgs/interactions:** UNRESOLVED; cover-link calculus is not already a Lorentzian propagator.
+8. **Anomalies:** blocked on a derived spectrum.
+9. **Continuum:** exact relabelling, but order-manifold/refinement convergence UNRESOLVED.
+10. **Next:** independently derive order-specific matter/transport data and their boundary compatibility and continuum meaning.
+
+Proof: ../SM_SYNTHESIS/GRAPH_CONNECTIONS_AND_SELECTION_055.md. Existing gl16-plus-Der splitting is preserved and not identified with the physical gauge algebra. **Zero complete physical SM derivations.** Evidence: ../../audit/GEMMA_PROGRESS.md. Earlier checkpoint sections below are historical.
+
 ## Current checkpoint — task054, input6c307832 (2026-12-07)
 
 Existing native order-derived Dixon action and independent Two-Tier binary/ternary certificates were reproduced in the1232-test live baseline. No CFS or DA/O module theorem is imported. This route still needs its own order-specific physical module/descent and continuum/dynamics construction, then admissible compact/global chiral selection. The gl16-plus-Der splitting and scoped ordinary-Der-only colour obstruction are unchanged. Physical SM status UNRESOLVED, zero complete derivations. Current evidence: ../../audit/GEMMA_PROGRESS.md; older hashes below are historical.

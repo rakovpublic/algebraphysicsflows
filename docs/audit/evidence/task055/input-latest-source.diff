@@ -1,0 +1,377 @@
+commit 11544d1be9db1e5daaa65172e943c13a106f6aba
+Author:     dmytro <dmytro.rakovskyi@reality.co>
+AuthorDate: Mon Dec 7 11:09:59 2026 +0200
+Commit:     dmytro <dmytro.rakovskyi@reality.co>
+CommitDate: Mon Dec 7 11:09:59 2026 +0200
+
+    upd
+
+diff --git a/groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java b/groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java
+index f8225c9..ceac1a2 100644
+--- a/groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java
++++ b/groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java
+@@ -30,7 +30,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
+         cstIncidence=carrier("CSTIncidenceCalculus",mathematics.topology.CSTIncidenceCalculus.class,"Exact finite order incidence and Mobius inverse; no continuum assertion",x->true);
+         unary("cst-zeta",cstIncidence,math.rectangularMatrices.algebra(),false,mathematics.topology.CSTIncidenceCalculus::zeta);
+         unary("cst-mobius",cstIncidence,math.rectangularMatrices.algebra(),false,mathematics.topology.CSTIncidenceCalculus::mobius);
+-        cfsOperatorVariations=carrier("CFSOperatorVariation",mathematics.topology.CFSCausalActionVariation.class,"Fixed-weight unconstrained local operator variations on certified smooth spectral branches",x->true);
++        cfsOperatorVariations=carrier("CFSOperatorVariation",mathematics.topology.CFSCausalActionVariation.class,"Simultaneous exact jets: legacy two-sided smooth chart or explicit right affine germs at spectral/rank/weight boundaries; no minimum inferred",x->true);
+         unary("cfs-operator-first-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::firstDerivative);
+         unary("cfs-operator-second-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::secondDerivative);
+         unary("cfs-boundedness-first-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::boundednessFirstDerivative);
+@@ -38,6 +38,9 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
+         unary("cfs-volume-first-variation",cfsOperatorVariations,math.rationals.algebra(),false,mathematics.topology.CFSCausalActionVariation::volumeFirstDerivative);
+         unary("cfs-trace-first-variation",cfsOperatorVariations,math.rationals.algebra(),false,mathematics.topology.CFSCausalActionVariation::traceFirstDerivative);
+         unary("cfs-trace-second-variation",cfsOperatorVariations,math.rationals.algebra(),false,mathematics.topology.CFSCausalActionVariation::traceSecondDerivative);
++        unary("cfs-right-functional-polynomials",cfsOperatorVariations,math.rectangularMatrices.algebra(),true,mathematics.topology.CFSCausalActionVariation::rightFunctionalPolynomials);
++        unary("cfs-right-admissible-radius",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::rightAdmissibleRadius);
++        binary("cfs-right-constraint-feasible",cfsOperatorVariations,math.rationals.algebra(),math.booleans.algebra(),true,mathematics.topology.CFSCausalActionVariation::rightConstraintFeasible);
+         cfsConstraints=carrier("CFSConstraintAnalysis",mathematics.topology.CFSConstraintAnalysis.class,"Positive fixed-cardinality smooth n=1 chart; exact constrained diagnostics, not a vacuum solver",x->true);
+         unary("cfs-constraint-gradients",cfsConstraints,math.rectangularMatrices.algebra(),false,mathematics.topology.CFSConstraintAnalysis::gradients);
+         unary("cfs-constraint-jacobian",cfsConstraints,math.rectangularMatrices.algebra(),false,mathematics.topology.CFSConstraintAnalysis::constraintJacobian);
+diff --git a/groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java b/groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java
+index dc16646..3a46a7d 100644
+--- a/groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java
++++ b/groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java
+@@ -14,6 +14,8 @@ import java.util.Objects;
+  * x_i(t)=x_i+t*v_i, w_i(t)=w_i+t*dw_i; the two-argument constructor fixes weights.
+  * Restricted to strictly indefinite operators and nonzero spectral discriminants
+  * on every positive-weight pair. Zero weights must have zero weight tangent.
++ * The explicit rightHanded factory instead certifies one-sided affine germs at
++ * zero weights and spectral/rank boundaries. Existing constructors are unchanged.
+  * These are local jets, not a vacuum or full minimizing-measure EL solver.
+  */
+ public final class CFSCausalActionVariation implements Serializable {
+@@ -21,18 +23,24 @@ public final class CFSCausalActionVariation implements Serializable {
+     private final FiniteCausalFermionSystem system;
+     private final List<RationalMatrix> directions;
+     private final List<Rational> weightDirections;
++    private final boolean rightHanded;
+     public CFSCausalActionVariation(FiniteCausalFermionSystem system,List<RationalMatrix> directions) {
+         this(system,directions,Collections.nCopies(system.size(),Rational.ZERO));
+     }
+     /** Simultaneous straight-line weight and symmetric-operator variation. */
+     public CFSCausalActionVariation(FiniteCausalFermionSystem system,List<RationalMatrix> directions,
+             List<Rational> weightDirections) {
++        this(system,directions,weightDirections,false);
++    }
++    private CFSCausalActionVariation(FiniteCausalFermionSystem system,List<RationalMatrix> directions,
++            List<Rational> weightDirections,boolean rightHanded) {
+         this.system=Objects.requireNonNull(system);
++        this.rightHanded=rightHanded;
+         if(weightDirections.size()!=system.size()) throw MathFailure.invalid("One weight direction per atom required");
+         List<Rational> dw=new ArrayList<>();
+         for(int i=0;i<system.size();i++) {
+             Rational value=Objects.requireNonNull(weightDirections.get(i));
+-            if(system.weight(i).signum()==0 && value.signum()!=0)
++            if(!rightHanded && system.weight(i).signum()==0 && value.signum()!=0)
+                 throw MathFailure.undefined("Two-sided weight variation at a zero atom is not certified");
+             dw.add(value);
+         }
+@@ -43,11 +51,12 @@ public final class CFSCausalActionVariation implements Serializable {
+             RationalMatrix v=Objects.requireNonNull(directions.get(i));
+             if(v.rows()!=2 || v.columns()!=2 || !v.equals(v.transpose()))
+                 throw MathFailure.invalid("Tangents must be symmetric 2 by 2 matrices");
+-            if(system.operator(i).determinant().signum()>=0)
++            if(!rightHanded && system.operator(i).determinant().signum()>=0)
+                 throw MathFailure.undefined("Strictly indefinite support required for an open admissible neighborhood");
+             copy.add(v);
+         }
+         this.directions=Collections.unmodifiableList(copy);
++        if(rightHanded) validateRightDomain();
+     }
+     /** Coefficients of det(x+t*v), in ascending order. */
+     private static Rational[] determinantJet(RationalMatrix x,RationalMatrix v) {
+@@ -58,6 +67,10 @@ public final class CFSCausalActionVariation implements Serializable {
+     }
+     /** Coefficients through t^2 of either S(t) or the corrected B(t). */
+     private Rational[] jet(boolean boundedness) {
++        if(rightHanded) {
++            RationalMatrix p=rightFunctionalPolynomials(); int row=boundedness?1:0;
++            return new Rational[]{p.get(row,0),p.get(row,1),p.get(row,2)};
++        }
+         Rational[] result={Rational.ZERO,Rational.ZERO,Rational.ZERO};
+         for(int i=0;i<system.size();i++) for(int j=0;j<system.size();j++) {
+             Rational w=system.weight(i).multiply(system.weight(j));
+@@ -90,6 +103,96 @@ public final class CFSCausalActionVariation implements Serializable {
+         if(!result[0].equals(expected)) throw new IllegalStateException("Spectral jet disagrees with native functional");
+         return result;
+     }
++    /** Explicit right affine germ; existing constructors retain their two-sided domain. */
++    public static CFSCausalActionVariation rightHanded(FiniteCausalFermionSystem system,
++            List<RationalMatrix> directions,List<Rational> weightDirections) {
++        return new CFSCausalActionVariation(system,directions,weightDirections,true);
++    }
++    private void requireRightHanded() {
++        if(!rightHanded) throw MathFailure.undefined("This query requires the explicit right-handed constructor");
++    }
++    private static mathematics.calculus.Polynomial determinantPolynomial(RationalMatrix x,RationalMatrix u) {
++        return new mathematics.calculus.Polynomial(determinantJet(x,u));
++    }
++    /** Sign on a punctured right neighborhood, including the identically zero case. */
++    private static int rightSign(mathematics.calculus.Polynomial p) {
++        for(int k=0;k<=p.degree();k++) if(p.coefficient(k).signum()!=0) return p.coefficient(k).signum();
++        return 0;
++    }
++    private void validateRightDomain() {
++        for(int i=0;i<system.size();i++) {
++            if(rightSign(new mathematics.calculus.Polynomial(system.weight(i),weightDirections.get(i)))<0)
++                throw MathFailure.undefined("Weight becomes negative to the right of zero");
++            if(rightSign(determinantPolynomial(system.operator(i),directions.get(i)))>0)
++                throw MathFailure.undefined("Affine operator germ violates spin dimension to the right");
++        }
++    }
++    private mathematics.calculus.Polynomial discriminant(int i,int j) {
++        RationalMatrix x=system.operator(i),y=system.operator(j),u=directions.get(i),v=directions.get(j);
++        mathematics.calculus.Polynomial trace=new mathematics.calculus.Polynomial(
++                x.multiply(y).trace(),u.multiply(y).add(x.multiply(v)).trace(),u.multiply(v).trace());
++        return trace.multiply(trace).subtract(determinantPolynomial(x,u).multiply(determinantPolynomial(y,v)).scale(Rational.of(4)));
++    }
++    /** Rows S,B,V,Trace, coefficients t^0 through t^6. A local RIGHT germ only. */
++    public RationalMatrix rightFunctionalPolynomials() {
++        requireRightHanded();
++        mathematics.calculus.Polynomial s=mathematics.calculus.Polynomial.ZERO,b=s,volume=s,trace=s;
++        for(int i=0;i<system.size();i++) {
++            mathematics.calculus.Polynomial wi=new mathematics.calculus.Polynomial(system.weight(i),weightDirections.get(i));
++            volume=volume.add(wi);
++            trace=trace.add(wi.multiply(new mathematics.calculus.Polynomial(system.operator(i).trace(),directions.get(i).trace())));
++            for(int j=0;j<system.size();j++) {
++                mathematics.calculus.Polynomial delta=discriminant(i,j);
++                mathematics.calculus.Polynomial fourDet=determinantPolynomial(system.operator(i),directions.get(i))
++                        .multiply(determinantPolynomial(system.operator(j),directions.get(j))).scale(Rational.of(4));
++                mathematics.calculus.Polynomial weight=wi.multiply(new mathematics.calculus.Polynomial(system.weight(j),weightDirections.get(j)));
++                boolean positive=rightSign(delta)>0;
++                if(positive) s=s.add(weight.multiply(delta).scale(Rational.of(1,2)));
++                b=b.add(weight.multiply(positive?fourDet.add(delta):fourDet));
++            }
++        }
++        if(!s.coefficient(0).equals(system.action()) || !b.coefficient(0).equals(system.boundednessFunctional()))
++            throw new IllegalStateException("Right germ disagrees with native functionals at zero");
++        mathematics.calculus.Polynomial[] ps={s,b,volume,trace}; Rational[][] rows=new Rational[4][7];
++        for(int i=0;i<4;i++) for(int k=0;k<7;k++) rows[i][k]=ps[i].coefficient(k);
++        return new RationalMatrix(rows);
++    }
++    private static Rational signRadius(mathematics.calculus.Polynomial p) {
++        int k=0; while(k<=p.degree() && p.coefficient(k).signum()==0) k++;
++        if(k>p.degree()) return Rational.ONE;
++        Rational tail=Rational.ZERO;
++        for(int j=k+1;j<=p.degree();j++) tail=tail.add(p.coefficient(j).signum()<0?p.coefficient(j).negate():p.coefficient(j));
++        if(tail.signum()==0) return Rational.ONE;
++        Rational lead=p.coefficient(k).signum()<0?p.coefficient(k).negate():p.coefficient(k);
++        Rational radius=lead.divide(tail.multiply(Rational.of(2)));
++        return radius.compareTo(Rational.ONE)<0?radius:Rational.ONE;
++    }
++    /** Conservative rational radius for spin, weights and spectral branches,
++     * INCLUDING the endpoint; not for volume/trace/boundedness feasibility. */
++    public Rational rightAdmissibleRadius() {
++        requireRightHanded(); Rational radius=Rational.ONE;
++        for(int i=0;i<system.size();i++) {
++            List<mathematics.calculus.Polynomial> ps=new ArrayList<>();
++            ps.add(new mathematics.calculus.Polynomial(system.weight(i),weightDirections.get(i)));
++            ps.add(determinantPolynomial(system.operator(i),directions.get(i)));
++            for(int j=0;j<system.size();j++) ps.add(discriminant(i,j));
++            for(mathematics.calculus.Polynomial p:ps) {
++                Rational r=signRadius(p); if(r.compareTo(radius)<0) radius=r;
++            }
++        }
++        return radius;
++    }
++    /** Exact local feasibility of THIS affine germ, not all curved feasible paths.
++     * All coefficients are checked; first-order tangent conditions are insufficient. */
++    public boolean rightConstraintFeasible(Rational upperBound) {
++        requireRightHanded(); Objects.requireNonNull(upperBound);
++        RationalMatrix rows=rightFunctionalPolynomials();
++        if(upperBound.compareTo(rows.get(1,0))<0) return false;
++        for(int k=1;k<7;k++) if(rows.get(2,k).signum()!=0 || rows.get(3,k).signum()!=0) return false;
++        Rational[] b=new Rational[7]; for(int k=0;k<7;k++) b[k]=rows.get(1,k);
++        b[0]=b[0].subtract(upperBound);
++        return rightSign(new mathematics.calculus.Polynomial(b))<=0;
++    }
+     public Rational firstDerivative() { return jet(false)[1]; }
+     public Rational secondDerivative() { return jet(false)[2].multiply(Rational.of(2)); }
+     public Rational boundednessFirstDerivative() { return jet(true)[1]; }
+diff --git a/groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java b/groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java
+new file mode 100644
+index 0000000..697694b
+--- /dev/null
++++ b/groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java
+@@ -0,0 +1,143 @@
++package mathematics.numbers;
++
++import algebra.concrete.ConcreteMathematics;
++import algebraflow.imp.AlgebraFlow;
++import algebraflow.imp.ListAlgebraInput;
++import mathematics.core.MathFailure;
++import mathematics.linear.RationalMatrix;
++import mathematics.topology.CFSCausalActionVariation;
++import org.junit.Test;
++import java.util.*;
++import static org.junit.Assert.*;
++
++/** Native exact boundary tests; no replacement arithmetic or approximate derivatives. */
++public class CFSBoundaryExactTest {
++    private static RationalMatrix m(long a,long b,long d) {
++        return new RationalMatrix(new Rational[][]{{Rational.of(a),Rational.of(b)},{Rational.of(b),Rational.of(d)}});
++    }
++    private static List<RationalMatrix> projectors() {
++        return Arrays.asList(m(1,0,0),m(0,0,1),m(9,12,16).scale(Rational.of(1,25)),m(16,-12,9).scale(Rational.of(1,25)));
++    }
++    private static List<RationalMatrix> zeros(int n) { return Collections.nCopies(n,m(0,0,0)); }
++    private static List<Rational> ws(Rational... a) { return Arrays.asList(a); }
++    private static FiniteCausalFermionSystem base() {
++        return FiniteCausalFermionSystem.of(projectors(),ws(Rational.of(1,2),Rational.of(1,2),Rational.ZERO,Rational.ZERO));
++    }
++    private static List<Rational> insertion() { return ws(Rational.of(-1,2),Rational.of(-1,2),Rational.of(1,2),Rational.of(1,2)); }
++    private static FiniteCausalFermionSystem shift(FiniteCausalFermionSystem s,List<RationalMatrix> us,List<Rational> dw,Rational t) {
++        List<RationalMatrix> xs=new ArrayList<>(); List<Rational> weights=new ArrayList<>();
++        for(int i=0;i<s.size();i++) { xs.add(s.operator(i).add(us.get(i).scale(t))); weights.add(s.weight(i).add(dw.get(i).multiply(t))); }
++        return FiniteCausalFermionSystem.of(xs,weights);
++    }
++    private static Rational evaluate(RationalMatrix p,int row,Rational t) {
++        Rational r=Rational.ZERO; for(int k=p.columns()-1;k>=0;k--) r=r.multiply(t).add(p.get(row,k)); return r;
++    }
++    private static void nativePolynomialCheck(FiniteCausalFermionSystem s,List<RationalMatrix> us,List<Rational> dw) {
++        CFSCausalActionVariation j=CFSCausalActionVariation.rightHanded(s,us,dw);
++        Rational r=j.rightAdmissibleRadius(); assertTrue(r.signum()>0);
++        RationalMatrix p=j.rightFunctionalPolynomials(); assertEquals(4,p.rows()); assertEquals(7,p.columns());
++        for(int k=0;k<=6;k++) {
++            Rational t=r.multiply(Rational.of(k,6)); FiniteCausalFermionSystem shifted=shift(s,us,dw,t);
++            assertEquals(shifted.action(),evaluate(p,0,t)); assertEquals(shifted.boundednessFunctional(),evaluate(p,1,t));
++            Rational volume=Rational.ZERO; for(Rational w:shifted.weights()) volume=volume.add(w);
++            assertEquals(volume,evaluate(p,2,t)); assertEquals(shifted.traceConstraintValue(),evaluate(p,3,t));
++        }
++        assertEquals(p.get(0,1),j.firstDerivative()); assertEquals(p.get(0,2).multiply(Rational.of(2)),j.secondDerivative());
++        assertEquals(p.get(1,1),j.boundednessFirstDerivative()); assertEquals(p.get(1,2).multiply(Rational.of(2)),j.boundednessSecondDerivative());
++    }
++    @Test public void insertionAtZeroWeightsIsExactFeasibleDescentWithBothCrossAndSelfTerms() {
++        FiniteCausalFermionSystem s=base(); CFSCausalActionVariation j=CFSCausalActionVariation.rightHanded(s,zeros(4),insertion());
++        assertEquals(Rational.of(1,4),s.action()); assertEquals(Rational.of(1,2),s.boundednessFunctional());
++        assertEquals(Rational.of(-144,625),j.firstDerivative()); assertEquals(Rational.of(288,625),j.secondDerivative());
++        assertEquals(Rational.of(-288,625),j.boundednessFirstDerivative()); assertEquals(Rational.of(576,625),j.boundednessSecondDerivative());
++        assertTrue(j.rightConstraintFeasible(Rational.of(1,2))); assertFalse(j.rightConstraintFeasible(Rational.ZERO));
++        nativePolynomialCheck(s,zeros(4),insertion());
++        FiniteCausalFermionSystem midpoint=shift(s,zeros(4),insertion(),Rational.of(1,2));
++        assertEquals(Rational.of(481,2500),midpoint.action()); assertEquals(Rational.of(481,1250),midpoint.boundednessFunctional());
++        FiniteCausalFermionSystem removed=shift(s,zeros(4),insertion(),Rational.ONE);
++        assertEquals(Rational.ZERO,removed.weight(0)); assertEquals(Rational.ZERO,removed.weight(1));
++        assertEquals(s.action(),removed.action()); assertEquals(s.traceConstraintValue(),removed.traceConstraintValue());
++    }
++    @Test public void discriminantBoundaryHasRightJetsButNotAnOrdinaryHessian() {
++        FiniteCausalFermionSystem s=FiniteCausalFermionSystem.of(Arrays.asList(m(1,0,-1),m(2,1,0)),ws(Rational.of(1,2),Rational.of(1,2)));
++        List<Rational> dw=ws(Rational.ZERO,Rational.ZERO);
++        List<RationalMatrix> plus=Arrays.asList(m(0,0,0),m(1,0,0)),minus=Arrays.asList(m(0,0,0),m(-1,0,0));
++        CFSCausalActionVariation p=CFSCausalActionVariation.rightHanded(s,plus,dw),q=CFSCausalActionVariation.rightHanded(s,minus,dw);
++        assertEquals(Rational.ONE,p.firstDerivative().add(q.firstDerivative()));
++        assertThrows(MathFailure.class,()->new CFSCausalActionVariation(s,plus,dw).firstDerivative());
++        nativePolynomialCheck(s,plus,dw); nativePolynomialCheck(s,minus,dw);
++    }
++    @Test public void rankZeroAndSecondOrderSpectralOpeningAreIncluded() {
++        FiniteCausalFermionSystem s=FiniteCausalFermionSystem.of(Arrays.asList(m(0,0,0),m(2,0,-1)),ws(Rational.ZERO,Rational.ONE));
++        nativePolynomialCheck(s,Arrays.asList(m(1,0,-1),m(0,0,0)),ws(Rational.ONE,Rational.ZERO));
++        FiniteCausalFermionSystem fixedWeights=FiniteCausalFermionSystem.of(s.operators(),ws(Rational.of(1,2),Rational.of(1,2)));
++        CFSCausalActionVariation j=CFSCausalActionVariation.rightHanded(fixedWeights,Arrays.asList(m(1,0,-1),m(0,0,0)),ws(Rational.ZERO,Rational.ZERO));
++        assertEquals(Rational.ZERO,j.firstDerivative()); assertTrue(j.secondDerivative().signum()>0);
++        nativePolynomialCheck(fixedWeights,Arrays.asList(m(1,0,-1),m(0,0,0)),ws(Rational.ZERO,Rational.ZERO));
++    }
++    @Test public void invalidAffineGermsFailAndLegacyTwoSidedContractIsUnchanged() {
++        FiniteCausalFermionSystem s=base();
++        assertThrows(MathFailure.class,()->new CFSCausalActionVariation(s,zeros(4),insertion()));
++        assertThrows(MathFailure.class,()->CFSCausalActionVariation.rightHanded(s,zeros(4),ws(Rational.ZERO,Rational.ZERO,Rational.of(-1),Rational.ONE)));
++        FiniteCausalFermionSystem one=FiniteCausalFermionSystem.of(Collections.singletonList(m(1,0,0)),Collections.singletonList(Rational.ONE));
++        assertThrows(MathFailure.class,()->CFSCausalActionVariation.rightHanded(one,Collections.singletonList(m(0,0,1)),Collections.singletonList(Rational.ZERO)));
++        nativePolynomialCheck(one,Collections.singletonList(m(0,1,0)),Collections.singletonList(Rational.ZERO)); // det=-t^2
++        FiniteCausalFermionSystem zero=FiniteCausalFermionSystem.of(Collections.singletonList(m(0,0,0)),Collections.singletonList(Rational.ONE));
++        assertThrows(MathFailure.class,()->CFSCausalActionVariation.rightHanded(zero,Collections.singletonList(m(1,0,1)),Collections.singletonList(Rational.ZERO)));
++        assertThrows(MathFailure.class,()->CFSCausalActionVariation.rightHanded(s,zeros(1),insertion()));
++        FiniteCausalFermionSystem smooth=FiniteCausalFermionSystem.of(Collections.singletonList(m(2,0,-1)),Collections.singletonList(Rational.ONE));
++        CFSCausalActionVariation old=new CFSCausalActionVariation(smooth,zeros(1));
++        assertThrows(MathFailure.class,old::rightFunctionalPolynomials); assertThrows(MathFailure.class,old::rightAdmissibleRadius);
++        assertThrows(MathFailure.class,()->old.rightConstraintFeasible(Rational.of(100)));
++    }
++    @Test public void firstOrderConstraintTestsCannotReplaceFullGermFeasibility() {
++        FiniteCausalFermionSystem s=FiniteCausalFermionSystem.of(Collections.singletonList(m(1,0,-1)),Collections.singletonList(Rational.ONE));
++        CFSCausalActionVariation j=CFSCausalActionVariation.rightHanded(s,Collections.singletonList(m(0,1,0)),Collections.singletonList(Rational.ZERO));
++        assertEquals(Rational.ZERO,j.boundednessFirstDerivative()); assertEquals(Rational.of(16),j.boundednessSecondDerivative());
++        assertFalse(j.rightConstraintFeasible(Rational.of(4))); assertTrue(j.rightConstraintFeasible(Rational.of(5)));
++        nativePolynomialCheck(s,Collections.singletonList(m(0,1,0)),Collections.singletonList(Rational.ZERO));
++        FiniteCausalFermionSystem pair=FiniteCausalFermionSystem.of(Arrays.asList(m(1,0,0),m(0,0,1)),ws(Rational.of(1,2),Rational.of(1,2)));
++        CFSCausalActionVariation mixed=CFSCausalActionVariation.rightHanded(pair,Arrays.asList(m(1,0,0),m(-1,0,0)),ws(Rational.ONE,Rational.of(-1)));
++        assertEquals(Rational.ZERO,mixed.traceFirstDerivative()); assertEquals(Rational.of(4),mixed.traceSecondDerivative());
++        assertFalse(mixed.rightConstraintFeasible(Rational.of(100)));
++    }
++    @Test public void rightJetsAgreeWithLegacyJetsOnTheirCommonSmoothDomain() {
++        FiniteCausalFermionSystem s=FiniteCausalFermionSystem.of(Arrays.asList(m(2,0,-1),m(3,1,-1)),ws(Rational.of(1,3),Rational.of(2,3)));
++        List<RationalMatrix> us=Arrays.asList(m(1,1,0),m(0,1,-1)); List<Rational> dw=ws(Rational.ONE,Rational.of(-1));
++        CFSCausalActionVariation old=new CFSCausalActionVariation(s,us,dw),right=CFSCausalActionVariation.rightHanded(s,us,dw);
++        assertEquals(old.firstDerivative(),right.firstDerivative()); assertEquals(old.secondDerivative(),right.secondDerivative());
++        assertEquals(old.boundednessFirstDerivative(),right.boundednessFirstDerivative()); assertEquals(old.boundednessSecondDerivative(),right.boundednessSecondDerivative());
++        assertEquals(old.traceFirstDerivative(),right.traceFirstDerivative()); assertEquals(old.traceSecondDerivative(),right.traceSecondDerivative());
++        nativePolynomialCheck(s,us,dw);
++    }
++    @Test public void commutingMomentBoundsAndNoncommutingCompetitorHaveIndependentNativeChecks() {
++        List<RationalMatrix> diagonal=new ArrayList<>(); for(int a=-2;a<=2;a++) for(int d=-2;d<=2;d++) if(a*d<=0) diagonal.add(m(a,0,d));
++        for(RationalMatrix x:diagonal) for(RationalMatrix y:diagonal) {
++            FiniteCausalFermionSystem s=FiniteCausalFermionSystem.of(Arrays.asList(x,y),ws(Rational.of(1,3),Rational.of(2,3)));
++            Rational t=s.traceConstraintValue();
++            assertTrue(s.action().compareTo(t.pow(4).divide(Rational.of(4)))>=0);
++            assertTrue(s.boundednessFunctional().compareTo(t.pow(4).divide(Rational.of(2)))>=0);
++        }
++        assertFalse(projectors().get(0).multiply(projectors().get(2)).equals(projectors().get(2).multiply(projectors().get(0))));
++        for(Rational scale:ws(Rational.of(-2),Rational.of(3,2))) {
++            List<RationalMatrix> xs=new ArrayList<>(); for(RationalMatrix p:projectors()) xs.add(p.scale(scale));
++            FiniteCausalFermionSystem s=FiniteCausalFermionSystem.of(xs,Collections.nCopies(4,Rational.of(3,4)));
++            Rational factor=s.traceConstraintValue().pow(4).divide(Rational.of(9));
++            assertEquals(factor.multiply(Rational.of(481,2500)),s.action());
++            assertEquals(factor.multiply(Rational.of(481,1250)),s.boundednessFunctional());
++        }
++    }
++    private static AlgebraFlow<CFSCausalActionVariation> flow(ConcreteMathematics math,CFSCausalActionVariation j) {
++        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsOperatorVariations,Collections.singletonList(j)),math,"CFSOperatorVariation");
++    }
++    @Test public void allNewQueriesAndExistingJetsExecuteThroughOriginalMathToolAndTypedFlow() {
++        ConcreteMathematics math=new ConcreteMathematics(); CFSCausalActionVariation j=CFSCausalActionVariation.rightHanded(base(),zeros(4),insertion());
++        assertEquals(j.rightFunctionalPolynomials(),flow(math,j).<RationalMatrix>performAlgebraTransfer("CCDRFinitePath.cfs-right-functional-polynomials").<RationalMatrix>collectAlgebraItems().get(0).getResult());
++        assertEquals(j.rightAdmissibleRadius(),flow(math,j).<Rational>performAlgebraTransfer("CCDRFinitePath.cfs-right-admissible-radius").<Rational>collectAlgebraItems().get(0).getResult());
++        assertEquals(Boolean.TRUE,flow(math,j).<Boolean,Rational>performAlgebraUnsafe("CCDRFinitePath.cfs-right-constraint-feasible",Rational.of(1,2)).<Boolean>collectAlgebraItems().get(0).getResult());
++        assertEquals(j.rightFunctionalPolynomials(),math.ccdrFinitePaths.cfsOperatorVariations.buildAlgebraItem(j).<RationalMatrix>performAlgebraTransfer("CCDRFinitePath.cfs-right-functional-polynomials").perform().getResult());
++        String[] names={"cfs-operator-first-variation","cfs-operator-second-variation","cfs-boundedness-first-variation","cfs-boundedness-second-variation","cfs-volume-first-variation","cfs-trace-first-variation","cfs-trace-second-variation"};
++        Rational[] expected={j.firstDerivative(),j.secondDerivative(),j.boundednessFirstDerivative(),j.boundednessSecondDerivative(),j.volumeFirstDerivative(),j.traceFirstDerivative(),j.traceSecondDerivative()};
++        for(int k=0;k<names.length;k++) assertEquals(expected[k],flow(math,j).<Rational>performAlgebraTransfer("CCDRFinitePath."+names[k]).<Rational>collectAlgebraItems().get(0).getResult());
++    }
++}
+diff --git a/tools/sync_native_catalog.py b/tools/sync_native_catalog.py
+index 3ea62ef..cea0997 100644
+--- a/tools/sync_native_catalog.py
++++ b/tools/sync_native_catalog.py
+@@ -12,7 +12,7 @@ DATE = "2026-12-07"
+ OWNERS = {
+     "DAOModuleDecompositionAlgebra": ("DAOJointModule", "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved"),
+     "TwoTierAssociatorRegistration": ("TwoTierTensorOperators", "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification"),
+-    "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved"),
++    "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets, explicit one-sided boundary/support affine germs and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved"),
+     "IntegralConeMapSpaceAlgebra": ("ConeMapSpace", "Additive lattices of retained cone maps and their integral homotopy quotient, with boundary intersection, torsion, class projection and representative squares"),
+     "IntegralConeEquivalenceAlgebra": ("ConeEquivalence", "Integral equivalences between retained cones with opposite witnessed squares, both inverse homotopies, bounded retained-inverse solving, composition, typed actions and inverse integral maps"),
+     "IntegralConeHomotopyAlgebra": ("ConeHomotopy", "Integral homotopies between retained cone maps, bounded integral solving and complete affine generators, exact witness composition, typed actions and explicit or solved contractions"),
+@@ -244,8 +244,11 @@ OWNER_CONDITIONS = {
+         "rg-fixed-points": "Requires an explicitly supplied affine map g'=Ag+b and scale-step definition. Fixed points are not a derived CDT RG flow or continuum proof.",
+         "rg-jacobian": "Returns A for the supplied affine map only.",
+         "rg-step": "Requires the supplied affine map and a vector of matching coupling dimension.",
+-        "cfs-boundedness-first-variation": "Simultaneous straight-line weight/operator tangent; strictly indefinite support, nonzero positive-pair discriminants. Correct square of spectral weight.",
+-        "cfs-boundedness-second-variation": "Same certified chart; includes weight/operator cross terms, not only a fixed-weight Hessian.",
++        "cfs-boundedness-first-variation": "Legacy two-sided smooth chart, or explicit rightHanded affine germ allowing zero weights and spectral/rank boundaries. Correct square of spectral weight.",
++        "cfs-boundedness-second-variation": "Same selected two-sided/right-handed domain; includes all weight/operator cross terms. A boundary right second derivative is not a Hessian.",
++        "cfs-right-functional-polynomials": "Requires explicit rightHanded factory. Rows S,B,V,Trace are exact right-germ coefficients t^0 through t^6, including zero-weight insertion pairs; not a global polynomial across later strata.",
++        "cfs-right-admissible-radius": "Positive rational radius certifying spin, weights and spectral branch signs through the endpoint. Does not certify volume/trace/boundedness feasibility.",
++        "cfs-right-constraint-feasible": "Exact local feasibility of this right affine germ: all nonconstant volume/trace coefficients vanish and the complete boundedness-minus-bound polynomial has nonpositive right sign. Not a full critical-cone solver.",
+         "cfs-volume-first-variation": "Sum of supplied weight tangents; zero weights require zero weight tangent for a two-sided chart.",
+         "cfs-trace-first-variation": "Derivative of sum w_i tr(x_i), including both weight and operator terms.",
+         "cfs-trace-second-variation": "Twice sum dw_i tr(v_i); need not vanish in simultaneous variations.",
+@@ -2177,7 +2180,7 @@ def record(identifier, owner, concept, paths, operation=None):
+         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"]
+         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
+     if owner == "CCDRFinitePathAlgebra":
+-        tests += ["groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java", "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java", "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java", "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"]
++        tests += ["groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java", "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java", "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java", "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java", "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"]
+         paths += ["groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java", "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java", "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java", "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java", "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java", "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java", "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"]
+     if owner in BOOLEAN_TRANSITION_OWNERS:
+         tests.append("groupimp/src/test/java/operations/NativeBooleanTransitionTest.java")

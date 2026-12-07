@@ -1,5 +1,19 @@
 # Implementation backlog
 
+## AUTHORITATIVE current queue — task055, input11544d1
+
+Completed finite increments: genuine scalar-base graph connections beyond the internal-derivation ansatz; exact real rank-one noncommuting CFS minimum and supporting EL; complex-support descent proving the real candidate is not stationary in full H=C^2, then a six-Pauli full-Hermitian supporting EL certificate (independent Fraction fixture); sufficient positive-metric module irreducibility with complex/quaternionic commutants. Do not repeat these as absent. Proofs/contracts/tests and exact next dependencies: TASK055_LEDGER_AND_REPRODUCIBILITY.md; actual execution: GEMMA_PROGRESS.md.
+
+1. **Primary CDT:** physical ensemble,3+1 dynamics, refinement/convergence and selected spin/matter transport, not merely the new cochain-graph connection.
+2. **Six selected physical modules:** finite connection existence is proved, but supplied K/links/trivialization are not variationally selected complex chiral matter. Preserve each spacetime/algebra route independently.
+3. **CFS:** full complex/indefinite second-order critical-cone and minimizing-measure certificate; native complex-measure integration. Neither commuting support nor the real-four-projector full-complex stationary ansatz survives the proved counterexamples. Six-Pauli first-variation EL does not prove full global minimality.
+4. **CST:** causal-order-to-Lorentzian matter propagation/continuum theorem; relabelling covariance is not that theorem.
+5. **DA/O:** general rational decomposition, generators from foundations, physical complex/chiral/multiplicity selection. New sufficient real certificate is not complex irreducibility.
+6. **Two-Tier:** admissible physically selected enlarged representation, compact/global action and charge lattice. GL frame covariance alone is insufficient; product-compatible infinitesimal links retain ordinary-Der colour obstruction. Ternary gl16-plus-Der theorem is complete, not missing.
+7. **Downstream:** spectrum, charges, generations, Higgs/interactions, derived-spectrum anomalies and continuum/parameters remain unresolved in every path. No conventional comparison spectrum substitutes for them.
+
+Older queues below are historical and superseded only to the stated finite extent.
+
 ## Current queue — CFS-BOUNDARY-054, input6c307832 (2026-12-07)
 
 Completed since the retained queue: explicit right affine CFS germs permitting zero-weight insertion, determinant/rank boundaries and zero discriminants; exact degree-six S/B coefficient matrices, constructive rational spectral/domain interval and full-coefficient local V/Trace/B feasibility, all in existing owners/types. Proved no commuting-support global minimizer in the specified H=C^2,n=1,T!=0 problem using exact moment bounds and a strictly better rational four-atom competitor. Constructed an exact feasible support insertion/removal curve. This does not establish a minimizing measure or physical module.

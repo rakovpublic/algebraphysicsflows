@@ -1,5 +1,20 @@
 # Path C — CFS–DA/O
 
+## Active checkpoint — CONNECTION/CFS-RANKONE/DAO-METRIC-055, input11544d1
+
+1. **Spacetime:** PROVED exact minimum 3T^4/(16V^2) for real PSD rank<=1 support, attained by four rational noncommuting projectors. PROVED full real-symmetric support-insertion EL inequality for the normalized attaining measure. Neither is a full complex/indefinite global CFS minimum or second-order critical-cone certificate. Proof: RANK_ONE_MINIMUM_AND_EL_055.md.
+2. **Algebra:** actual O(Q); positive-metric self-adjoint-commutant criterion advances supplied-module irreducibility but does not derive its generators from CFS.
+3. **Action/module:** IMPLEMENTED scalar-base right graph connection using this measure's actual weight-Hessian K and octonion fibre. Exact Leibniz/covariance/product tests do not select a physical CFS-to-octonion module. A choice of the new restricted minimum can be supplied but is not forced in the full theory.
+4. **Gauge/group:** physical compact/global selection UNRESOLVED.
+5. **Chiral matter:** complex structure, chirality and generations UNRESOLVED.
+6. **Hypercharge:** UNRESOLVED.
+7. **Higgs/interactions:** UNRESOLVED.
+8. **Anomalies:** blocked on a derived spectrum.
+9. **Continuum:** support variational progress is finite; regularization/continuum convergence UNRESOLVED.
+10. **Continued complex result/next:** an explicit feasible complex insertion gives S(e)=3/16-e/8+3e^2/16, excluding the real four-projector measure as a full-Hermitian stationary candidate. Six equal Pauli projectors attain the complex rank-one bound1/6 and satisfy full-Hermitian supporting EL ell=((tr x-1)^2-det x)/6>=0. These complex results are proved/Fraction-verified, not native Java complex-measure integration. Next: full complex/indefinite second-order/global-minimum certificate, curved critical-cone stability and independent physical octonion matter/link selection.
+
+Connection/module proofs: ../SM_SYNTHESIS/GRAPH_CONNECTIONS_AND_SELECTION_055.md and POSITIVE_METRIC_MODULE_CERTIFICATE_055.md. No Two-Tier representation conclusion transferred. **Zero complete physical SM derivations.** Evidence: ../../audit/GEMMA_PROGRESS.md. Older checkpoint sections below are historical.
+
 ## Current checkpoint — CFS-BOUNDARY-054, input6c307832 (2026-12-07)
 
 IMPLEMENTED one-sided affine CFS variations at zero weights, rank and spectral boundaries, with exact functional polynomials, rational validity interval and full-coefficient local constraint tests. PROVED commuting-support global-minimizer obstruction for H=C^2,n=1,V>0,T!=0 and a complete feasible rational insertion/removal counterexample; see ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md. The result is a CFS spacetime theorem, **not a DA/O representation theorem**. Legacy smooth jets remain unchanged. New native CFSBoundaryExactTest and independent Fraction checks provide executable evidence; current full results are in GEMMA_PROGRESS.md.

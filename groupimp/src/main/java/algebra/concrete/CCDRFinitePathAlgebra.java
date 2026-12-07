@@ -11,6 +11,8 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
     public final algebra.imp.Algebra<mathematics.topology.CFSCausalActionVariation> cfsOperatorVariations;
     public final algebra.imp.Algebra<mathematics.topology.CFSConstraintAnalysis> cfsConstraints;
     public final algebra.imp.Algebra<mathematics.topology.FiniteAlgebraFieldAction> fieldActions;
+    public final algebra.imp.Algebra<mathematics.topology.FiniteAlgebraConnection> fieldConnections;
+    public final algebra.imp.Algebra<mathematics.numbers.FiniteCausalFermionSystem> cfsMeasures;
     public CCDRFinitePathAlgebra(ConcreteMathematics math) {
         super(carrier("CCDRFinitePath",CCDRFinitePath.class,"Typed finite spacetime/algebra inputs; continuum and coupling unresolved",x->true),math.unit);
         algebra.imp.Algebra<CCDRFinitePath.Result> result=carrier("CCDRFinitePathResult",CCDRFinitePath.Result.class,"Computed finite ingredients, not an SM derivation",x->x.finiteObservables!=null);
@@ -60,6 +62,24 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         binary("field-action-apply",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::apply);
         binary("field-action-linear-descent",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::inducedKernel);
         binary("field-action-with-kernel",fieldActions,math.rectangularMatrices.algebra(),fieldActions,true,mathematics.topology.FiniteAlgebraFieldAction::withKernel);
+        fieldConnections=carrier("FiniteAlgebraConnection",mathematics.topology.FiniteAlgebraConnection.class,"Scalar-base graph connection on actual fibres; supplied GL links, separately checked product compatibility; no physical gauge selection",x->true);
+        unary("field-flat-connection",fieldActions,fieldConnections,false,mathematics.topology.FiniteAlgebraConnection::new);
+        unary("connection-incidence",fieldConnections,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraConnection::incidence);
+        unary("connection-matrix",fieldConnections,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraConnection::matrix);
+        unary("connection-links",fieldConnections,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraConnection::linkTable);
+        unary("connection-product-compatible",fieldConnections,math.booleans.algebra(),false,mathematics.topology.FiniteAlgebraConnection::productCompatible);
+        binary("connection-apply",fieldConnections,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraConnection::apply);
+        binary("connection-with-links",fieldConnections,math.rectangularMatrices.algebra(),fieldConnections,true,mathematics.topology.FiniteAlgebraConnection::withLinks);
+        binary("connection-gauge-transform",fieldConnections,math.rectangularMatrices.algebra(),fieldConnections,true,mathematics.topology.FiniteAlgebraConnection::gaugeTransform);
+        binary("connection-coordinate-energy",fieldConnections,math.rectangularMatrices.algebra(),math.rationals.algebra(),true,mathematics.topology.FiniteAlgebraConnection::coordinateEnergy);
+        binary("connection-triangle-curvature",fieldConnections,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraConnection::triangleCurvature);
+        cfsMeasures=carrier("FiniteCFSMeasure",mathematics.numbers.FiniteCausalFermionSystem.class,"Actual finite real-symmetric n=1 measure, not a derived physical vacuum",x->true);
+        unary("cfs-rank-one-moments",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::rankOneMomentCertificate);
+        binary("cfs-rank-one-supporting-potential",cfsMeasures,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::rankOneSupportingPotential);
+        unary("cfs-rank-one-minimum",math.finiteVectors.algebra(),cfsMeasures,true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply Vec(Q) [volume,integrated trace]");
+            return mathematics.numbers.FiniteCausalFermionSystem.rankOneMinimum(v.get(0),v.get(1));
+        });
         law("Each path evaluates its own finite spacetime data and independent algebra input; no spacetime-to-gauge map or continuum limit is inferred.");
         law("Rooted strip transfer entries count explicit causal words; finite time blocking need not close in the original one-coupling family.");
         law("Finite causal-set Mobius matrices invert their own order zeta matrices; CFS variations differentiate the actual n=1 action on smooth spectral branches.");

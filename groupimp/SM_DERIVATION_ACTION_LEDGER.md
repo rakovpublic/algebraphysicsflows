@@ -1,5 +1,9 @@
 # SM_DERIVATION_ACTION_LEDGER
 
+## AUTHORITATIVE current action055 — live input11544d1
+
+Current ledger: ../docs/audit/TASK055_LEDGER_AND_REPRODUCIBILITY.md; current tests: ../docs/audit/GEMMA_PROGRESS.md. New native scalar-base graph connections in all six finite routes, real rank-one noncommuting CFS minima/support EL, and positive-metric supplied-module irreducibility. Exact complex support descent excludes the real CFS candidate as a full-complex stationary point; six-Pauli full-Hermitian supporting EL is proved and independently Fraction-verified, not claimed as native Java complex-CFS integration. All14 native operations use existing owners, original MathTool/typed flows and native arithmetic. No physical SM path complete, no remote write or history rewrite. Older active sections below are historical.
+
 ## Current action054 — input6c307832 (2026-12-07)
 
 Authoritative active state: ../docs/audit/GEMMA_PROGRESS.md; earlier ledgers below remain historical. Untouched live baseline1232 tests/147 reports reproduced, no failures/errors/skips; Java17.0.21.1+2/Maven3.9.11 activated from provisioned toolchain, no installation needed. Prior24 native operations and ternary splitting are already in this HEAD and were preserved.

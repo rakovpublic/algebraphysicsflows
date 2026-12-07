@@ -175,6 +175,68 @@ public final class FiniteCausalFermionSystem implements Serializable {
         return sum;
     }
 
+    /** Exact PSD rank<=1 moment lower bound; see RANK_ONE_MINIMUM_AND_EL_055.md.
+     * Columns: V,T,M,S,lower,traceVarianceGap,firstMomentGap,isotropyGap,residual.
+     * Zero-mass atoms do not restrict the measure's support subclass.
+     */
+    public RationalMatrix rankOneMomentCertificate() {
+        Rational v=Rational.ZERO,t=Rational.ZERO,mass2=Rational.ZERO;
+        Rational m1=Rational.ZERO,m2=Rational.ZERO,q11=Rational.ZERO,q12=Rational.ZERO,q22=Rational.ZERO;
+        for(int i=0;i<size();i++) {
+            Rational w=weight(i); if(w.signum()==0) continue;
+            RationalMatrix x=operator(i); Rational ti=x.trace();
+            if(x.determinant().signum()!=0 || ti.signum()<0)
+                throw mathematics.core.MathFailure.invalid("Certificate requires PSD rank<=1 positive-weight support");
+            Rational a=x.get(0,0).subtract(x.get(1,1)),b=x.get(0,1).multiply(Rational.of(2));
+            v=v.add(w); t=t.add(w.multiply(ti)); mass2=mass2.add(w.multiply(ti.pow(2)));
+            m1=m1.add(w.multiply(ti).multiply(a)); m2=m2.add(w.multiply(ti).multiply(b));
+            q11=q11.add(w.multiply(a.pow(2))); q12=q12.add(w.multiply(a).multiply(b)); q22=q22.add(w.multiply(b.pow(2)));
+        }
+        Rational lower=t.pow(4).divide(v.pow(2)).multiply(Rational.of(3,16));
+        Rational variance=mass2.pow(2).subtract(t.pow(4).divide(v.pow(2))).multiply(Rational.of(3,16));
+        Rational mean=m1.pow(2).add(m2.pow(2)).divide(Rational.of(4));
+        Rational half=mass2.divide(Rational.of(2));
+        Rational iso=q11.subtract(half).pow(2).add(q22.subtract(half).pow(2)).add(q12.pow(2).multiply(Rational.of(2))).divide(Rational.of(8));
+        Rational s=action(),residual=s.subtract(lower).subtract(variance).subtract(mean).subtract(iso);
+        if(residual.signum()!=0 || variance.signum()<0 || mean.signum()<0 || iso.signum()<0)
+            throw new IllegalStateException("Rank-one moment identity failed");
+        return new RationalMatrix(new Rational[][]{{v,t,mass2,s,lower,variance,mean,iso,residual}});
+    }
+
+    /** Four rational noncommuting projectors attain the real rank-one bound.
+     * V>0,T>=0; this does NOT assert a full indefinite/complex CFS minimum.
+     */
+    public static FiniteCausalFermionSystem rankOneMinimum(Rational volume,Rational trace) {
+        if(volume.signum()<=0 || trace.signum()<0)
+            throw mathematics.core.MathFailure.invalid("Require V>0,T>=0");
+        Rational scale=trace.divide(volume),h=scale.divide(Rational.of(2)),z=Rational.ZERO;
+        List<RationalMatrix> xs=Arrays.asList(
+            new RationalMatrix(new Rational[][]{{scale,z},{z,z}}),
+            new RationalMatrix(new Rational[][]{{z,z},{z,scale}}),
+            new RationalMatrix(new Rational[][]{{h,h},{h,h}}),
+            new RationalMatrix(new Rational[][]{{h,h.negate()},{h.negate(),h}}));
+        return of(xs,Arrays.asList(volume.divide(Rational.of(4)),volume.divide(Rational.of(4)),volume.divide(Rational.of(4)),volume.divide(Rational.of(4))));
+    }
+
+    /** For a normalized rank-one minimum (V=T=1), evaluate [U(x),ell(x),SOS residual]
+     * on ANY real-symmetric admissible n=1 insertion. First variation, not full stability.
+     */
+    public RationalMatrix rankOneSupportingPotential(RationalMatrix x) {
+        RationalMatrix cert=rankOneMomentCertificate();
+        if(!cert.get(0,0).equals(Rational.ONE) || !cert.get(0,1).equals(Rational.ONE)
+                || !cert.get(0,3).equals(cert.get(0,4)))
+            throw mathematics.core.MathFailure.invalid("Supporting potential requires normalized attaining rank-one measure");
+        List<RationalMatrix> xs=new ArrayList<>(operators); xs.add(x);
+        List<Rational> ws=new ArrayList<>(weights); ws.add(Rational.ZERO);
+        FiniteCausalFermionSystem extended=of(xs,ws); Rational u=Rational.ZERO;
+        for(int i=0;i<size();i++) u=u.add(weight(i).multiply(extended.lagrangian(i,size())));
+        Rational ell=u.subtract(x.trace().multiply(Rational.of(3,8))).add(Rational.of(3,16));
+        Rational sos=x.trace().subtract(Rational.ONE).pow(2).multiply(Rational.of(3,16)).subtract(x.determinant().divide(Rational.of(4)));
+        Rational residual=ell.subtract(sos);
+        if(residual.signum()!=0 || ell.signum()<0) throw new IllegalStateException("Supporting EL identity failed");
+        return new RationalMatrix(new Rational[][]{{u,ell,residual}});
+    }
+
     public boolean everyTermIsNonNegative() {
         for (int i = 0; i < size(); i++) {
             for (int j = 0; j < size(); j++) {

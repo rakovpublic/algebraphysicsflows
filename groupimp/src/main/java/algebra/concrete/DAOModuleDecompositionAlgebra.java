@@ -15,6 +15,7 @@ public final class DAOModuleDecompositionAlgebra extends ConcreteAlgebra<DAOJoin
         unary("analyze",algebra(),results,false,DAOJointModuleDecomposition::analyze);
         unaryFlat("commutant",algebra(),math.rectangularMatrices.algebra(),false,DAOJointModuleDecomposition::commutant);
         unaryFlat("invariant-subspaces",algebra(),math.rectangularMatrices.algebra(),false,DAOJointModuleDecomposition::decompose);
+        binary("positive-metric-irreducibility-certificate",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,DAOJointModuleDecomposition::positiveMetricIrreducibilityCertificate);
         compactFactors=carrier("DAOCompactFactorSelection",mathematics.numbers.DAOCompactFactorSelection.class,"Actual finite module-preservation tests; global uniqueness unresolved",x->true);
         binary("factor-preserves-metric",compactFactors,math.naturals.algebra(),math.booleans.algebra(),true,(x,i)->x.factorPreservesMetric(i.intValueExact()));
         binary("factor-preserves-complex-structure",compactFactors,math.naturals.algebra(),math.booleans.algebra(),true,(x,i)->x.factorPreservesComplexStructure(i.intValueExact()));

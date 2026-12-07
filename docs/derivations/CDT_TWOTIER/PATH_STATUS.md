@@ -1,5 +1,20 @@
 # Path D — CDT–Two-Tier
 
+## Active checkpoint — CONNECTION-055, live input11544d1 (2026-12-07)
+
+1. **Spacetime:** this route's own CDT cochain Hodge–Dirac supplies K; cochains are not spinors. Physical ensemble/dynamics remain unresolved.
+2. **Algebra:** actual 128D RationalDixonZ2, not its distinct associative bulk. Existing gl16-plus-Der splitting is retained.
+3. **Action/module:** IMPLEMENTED scalar-base right graph connection on actual Dixon fields, with exact connection matrix, supplied-frame covariance and a separate exhaustive native binary-product-compatibility predicate. This is admissible kinematics, not a physically selected chiral boundary module.
+4. **Gauge/group:** general GL links need not preserve the product; product-compatible infinitesimal links return to ordinary derivations and do not remove the scoped colour obstruction. A selected admissible enlargement/global group remains UNRESOLVED.
+5. **Chiral matter:** UNRESOLVED; 128 rational coordinates are not assumed Weyl states.
+6. **Hypercharge:** UNRESOLVED.
+7. **Higgs/interactions:** UNRESOLVED; positive coordinate energy is not a physical CDT action.
+8. **Anomalies:** blocked on a derived spectrum.
+9. **Continuum:** exact relabelling naturality; physical refinement/continuum convergence UNRESOLVED.
+10. **Next:** select links/matter from CDT dynamics with independently justified Two-Tier admissibility beyond an arbitrary GL choice.
+
+Proof: ../SM_SYNTHESIS/GRAPH_CONNECTIONS_AND_SELECTION_055.md. Shared theorem has separately instantiated hypotheses; no DA/O module theorem or CFS minimizer result supplies this path's physics. **Zero complete physical SM derivations.** Current tests: ../../audit/GEMMA_PROGRESS.md. Older checkpoint sections below are historical.
+
 ## Current checkpoint — task054, input6c307832 (2026-12-07)
 
 Existing native CDT–Dixon field action and independent Two-Tier binary/ternary certificates were reproduced in the1232-test live baseline. CFS boundary progress supplies no CDT or physical boundary-representation conclusion. This route still needs its own justified CDT dynamics/refinement/continuum and physical module/action selection. The proved gl16-plus-Der splitting is retained; the ordinary-Der-only colour obstruction remains scoped, not a no-go for every enlarged action. Physical SM status UNRESOLVED, zero complete derivations. Current evidence: ../../audit/GEMMA_PROGRESS.md; older hashes below are historical.

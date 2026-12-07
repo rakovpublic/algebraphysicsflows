@@ -1,5 +1,20 @@
 # Path B — CST–DA/O
 
+## Active checkpoint — CONNECTION-055, live input11544d1 (2026-12-07)
+
+1. **Spacetime:** this causal order's own cover-link skew operator supplies K; no CDT kernel is borrowed.
+2. **Algebra:** actual O(Q). New positive-metric irreducibility certificate applies only to supplied rational generators with verified hypotheses.
+3. **Action/module:** IMPLEMENTED scalar-base graph first-order calculus and right connection on octonion fields, using its order-link support. Exact Leibniz, kernel, product-compatibility and supplied-frame covariance are verified. No physical order-to-Weyl-module selection follows.
+4. **Gauge/group:** UNRESOLVED; frame covariance is not compact/global physical selection.
+5. **Chiral matter:** complex structure, chirality and multiplicities UNRESOLVED.
+6. **Hypercharge:** UNRESOLVED.
+7. **Higgs/interactions:** UNRESOLVED; no physical propagator is inferred from cover links.
+8. **Anomalies:** blocked on a derived spectrum.
+9. **Continuum:** relabelling covariance proved, manifold/metric approximation and propagation convergence UNRESOLVED.
+10. **Next:** derive a Lorentzian order-specific differential/matter dynamics and select octonionic representation data.
+
+Proofs: ../SM_SYNTHESIS/GRAPH_CONNECTIONS_AND_SELECTION_055.md and POSITIVE_METRIC_MODULE_CERTIFICATE_055.md. No Two-Tier or CDT physical implication transferred. **Zero complete physical SM derivations.** Current evidence: ../../audit/GEMMA_PROGRESS.md. Earlier checkpoint sections below are historical.
+
 ## Current checkpoint — task054, input6c307832 (2026-12-07)
 
 Existing native order-derived octonion action and incidence identities were reproduced in the1232-test live baseline. New CFS boundary mathematics supplies no CST dynamical/module theorem. This route independently still needs order-specific differential/matter dynamics, manifold/continuum control and physical complex chiral selection. Physical SM status UNRESOLVED, zero complete derivations. Latest execution/provenance: ../../audit/GEMMA_PROGRESS.md; older baseline hashes below are historical.

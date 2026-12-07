@@ -1,5 +1,20 @@
 # Path A — CDT–DA/O
 
+## Active checkpoint — CONNECTION-055, live input11544d1 (2026-12-07)
+
+1. **Spacetime:** its actual triangulation cochain Hodge–Dirac supplies K; indices are cochains, not spinors. CDT dynamics/refinement remain unselected.
+2. **Algebra:** actual O(Q), independent of Two-Tier. New positive-metric self-adjoint-commutant certificates strengthen supplied-module analysis, including complex/quaternionic commutants, without inferring generators.
+3. **Action/module:** IMPLEMENTED scalar-base right graph connection K_rs(U_rs psi_s-psi_r) on its octonion fields, with separately verified product compatibility, exact kernel matrix and supplied-frame covariance. This is a kinematic admissible connection, not a selected physical matter module.
+4. **Gauge/group:** frame covariance does not select a physical gauge Lie algebra/global group.
+5. **Chiral matter:** complex structure, chirality and generations UNRESOLVED.
+6. **Hypercharge:** UNRESOLVED; no comparison charges inserted.
+7. **Higgs/interactions:** UNRESOLVED; coordinate edge energy is not a derived Lorentzian action.
+8. **Anomalies:** blocked on an independently derived spectrum.
+9. **Continuum:** relabelling theorem proved; nonbijective refinement and continuum convergence UNRESOLVED.
+10. **Next:** justify physical CDT refinement/dynamics and octonionic module/link selection. Graph connections do not defeat internal-derivation obstructions by renaming them.
+
+Proofs: ../SM_SYNTHESIS/GRAPH_CONNECTIONS_AND_SELECTION_055.md and POSITIVE_METRIC_MODULE_CERTIFICATE_055.md. All six routes separately tested; no CFS or Two-Tier physical conclusion transferred. **Zero complete physical SM derivations.** Current execution: ../../audit/GEMMA_PROGRESS.md. Earlier checkpoint sections below are historical.
+
 ## Current checkpoint — task054, input6c307832 (2026-12-07)
 
 Existing native finite CDT–octonion action and its exact obstructions were reproduced in the1232-test live baseline. No CDT mathematical conclusion is imported from the new CFS boundary/minimizer result. This route still independently needs justified CDT dynamics/refinement/continuum and an octonionic physical complex chiral module/action. Physical SM status UNRESOLVED, zero complete derivations. Latest execution/provenance: ../../audit/GEMMA_PROGRESS.md; earlier baseline hashes below are historical.

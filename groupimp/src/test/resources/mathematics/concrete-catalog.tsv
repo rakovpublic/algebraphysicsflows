@@ -693,6 +693,7 @@ FiniteCocone.opposite-cone	FiniteCoconeAlgebra	FiniteCocone.opposite-cone	Finite
 DAOJointModule.analyze	DAOModuleDecompositionAlgebra	analyze	DAOJointModule	-	DAOJointModuleResult	SCALAR	TOTAL	ITransferOperation
 DAOJointModule.commutant	DAOModuleDecompositionAlgebra	commutant	DAOJointModule	-	Mat(Q)	LIST	TOTAL	ITransferFlatOperation
 DAOJointModule.invariant-subspaces	DAOModuleDecompositionAlgebra	invariant-subspaces	DAOJointModule	-	Mat(Q)	LIST	TOTAL	ITransferFlatOperation
+DAOJointModule.positive-metric-irreducibility-certificate	DAOModuleDecompositionAlgebra	positive-metric-irreducibility-certificate	DAOJointModule	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 DAOJointModule.factor-preserves-metric	DAOModuleDecompositionAlgebra	DAOJointModule.factor-preserves-metric	DAOCompactFactorSelection	N	Boolean	SCALAR	PARTIAL	IUnsafeOperation
 DAOJointModule.factor-preserves-complex-structure	DAOModuleDecompositionAlgebra	DAOJointModule.factor-preserves-complex-structure	DAOCompactFactorSelection	N	Boolean	SCALAR	PARTIAL	IUnsafeOperation
 DAOJointModule.factor-preserves-singlet	DAOModuleDecompositionAlgebra	DAOJointModule.factor-preserves-singlet	DAOCompactFactorSelection	N	Boolean	SCALAR	PARTIAL	IUnsafeOperation
@@ -747,6 +748,19 @@ CCDRFinitePath.field-action-metric-skew-residual	CCDRFinitePathAlgebra	CCDRFinit
 CCDRFinitePath.field-action-apply	CCDRFinitePathAlgebra	CCDRFinitePath.field-action-apply	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 CCDRFinitePath.field-action-linear-descent	CCDRFinitePathAlgebra	CCDRFinitePath.field-action-linear-descent	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 CCDRFinitePath.field-action-with-kernel	CCDRFinitePathAlgebra	CCDRFinitePath.field-action-with-kernel	FiniteAlgebraFieldAction	Mat(Q)	FiniteAlgebraFieldAction	SCALAR	PARTIAL	ICustomMemberOperation
+CCDRFinitePath.field-flat-connection	CCDRFinitePathAlgebra	CCDRFinitePath.field-flat-connection	FiniteAlgebraFieldAction	-	FiniteAlgebraConnection	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.connection-incidence	CCDRFinitePathAlgebra	CCDRFinitePath.connection-incidence	FiniteAlgebraConnection	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.connection-matrix	CCDRFinitePathAlgebra	CCDRFinitePath.connection-matrix	FiniteAlgebraConnection	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.connection-links	CCDRFinitePathAlgebra	CCDRFinitePath.connection-links	FiniteAlgebraConnection	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.connection-product-compatible	CCDRFinitePathAlgebra	CCDRFinitePath.connection-product-compatible	FiniteAlgebraConnection	-	Boolean	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.connection-apply	CCDRFinitePathAlgebra	CCDRFinitePath.connection-apply	FiniteAlgebraConnection	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+CCDRFinitePath.connection-with-links	CCDRFinitePathAlgebra	CCDRFinitePath.connection-with-links	FiniteAlgebraConnection	Mat(Q)	FiniteAlgebraConnection	SCALAR	PARTIAL	ICustomMemberOperation
+CCDRFinitePath.connection-gauge-transform	CCDRFinitePathAlgebra	CCDRFinitePath.connection-gauge-transform	FiniteAlgebraConnection	Mat(Q)	FiniteAlgebraConnection	SCALAR	PARTIAL	ICustomMemberOperation
+CCDRFinitePath.connection-coordinate-energy	CCDRFinitePathAlgebra	CCDRFinitePath.connection-coordinate-energy	FiniteAlgebraConnection	Mat(Q)	Q	SCALAR	PARTIAL	IUnsafeOperation
+CCDRFinitePath.connection-triangle-curvature	CCDRFinitePathAlgebra	CCDRFinitePath.connection-triangle-curvature	FiniteAlgebraConnection	Vec(Q)	Mat(Q)	SCALAR	PARTIAL	IUnsafeOperation
+CCDRFinitePath.cfs-rank-one-moments	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-rank-one-moments	FiniteCFSMeasure	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cfs-rank-one-supporting-potential	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-rank-one-supporting-potential	FiniteCFSMeasure	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+CCDRFinitePath.cfs-rank-one-minimum	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-rank-one-minimum	Vec(Q)	-	FiniteCFSMeasure	SCALAR	PARTIAL	ITransferOperation
 Q(zeta_12).add	RationalCyclotomicAlgebra	add	Q(zeta_12)	Q(zeta_12)	Q(zeta_12)	SCALAR	TOTAL	IOperation
 Q(zeta_12).subtract	RationalCyclotomicAlgebra	subtract	Q(zeta_12)	Q(zeta_12)	Q(zeta_12)	SCALAR	TOTAL	IOperation
 Q(zeta_12).multiply	RationalCyclotomicAlgebra	multiply	Q(zeta_12)	Q(zeta_12)	Q(zeta_12)	SCALAR	TOTAL	IOperation

@@ -80,6 +80,10 @@ public final class DAOJointModuleDecomposition implements Serializable {
             List<RationalMatrix> local=restricted(w);
             // Full matrix algebra generation is a sufficient, field-explicit simplicity certificate.
             boolean simple=w.columns()==1 || (commutant(local).size()==1 && generatesFullMatrixAlgebra(local));
+            // A positive adjoint argument can also certify real/rational simplicity
+            // when the commutant is C or H rather than scalar. False is inconclusive.
+            if(!simple) simple=new DAOJointModuleDecomposition(local)
+                    .positiveMetricIrreducibilityCertificate(w.transpose().multiply(w)).get(0,2).equals(Rational.ONE);
             statuses.add(simple?Status.MATHEMATICALLY_VERIFIED:Status.UNRESOLVED);
         }
         RationalMatrix all=concatenate(spaces);
@@ -105,6 +109,40 @@ public final class DAOJointModuleDecomposition implements Serializable {
         RationalMatrix left=leftInverse(w); List<RationalMatrix> result=new ArrayList<>();
         for(RationalMatrix g:generators) result.add(left.multiply(g).multiply(w));
         return result;
+    }
+    /** Sufficient positive-form certificate, not a scalar-commutant shortcut.
+     * G must be rational symmetric positive definite (exact Sylvester test).
+     * Columns: adjoint-stable unital generator span, self-adjoint commutant
+     * dimension, sufficient irreducibility. A zero last entry is INCONCLUSIVE.
+     * A transpose-stable generated algebra would suffice; span stability is the
+     * deliberately stronger executable hypothesis, avoiding a complete algebra solve.
+     */
+    public RationalMatrix positiveMetricIrreducibilityCertificate(RationalMatrix metric) {
+        int n=dimension;
+        if(metric.rows()!=n || metric.columns()!=n || !metric.equals(metric.transpose()))
+            throw mathematics.core.MathFailure.invalid("Symmetric metric of the representation dimension required");
+        for(int k=1;k<=n;k++) {
+            Rational[][] leading=new Rational[k][k];
+            for(int i=0;i<k;i++) for(int j=0;j<k;j++) leading[i][j]=metric.get(i,j);
+            if(new RationalMatrix(leading).determinant().signum()<=0)
+                throw mathematics.core.MathFailure.invalid("Positive definite rational metric required");
+        }
+        List<RationalVector> span=new ArrayList<>(); span.add(flatten(RationalMatrix.identity(n)));
+        for(RationalMatrix g:generators) span.add(flatten(g));
+        int rank=columns(span).rank(); RationalMatrix inverse=metric.inverse(); boolean stable=true;
+        for(RationalMatrix g:generators) {
+            List<RationalVector> augmented=new ArrayList<>(span);
+            augmented.add(flatten(inverse.multiply(g.transpose()).multiply(metric)));
+            if(columns(augmented).rank()!=rank) stable=false;
+        }
+        List<RationalMatrix> cs=commutant(); Rational[][] eq=new Rational[n*n][cs.size()];
+        for(int j=0;j<cs.size();j++) {
+            RationalMatrix skew=metric.multiply(cs.get(j)).subtract(cs.get(j).transpose().multiply(metric));
+            for(int r=0;r<n;r++) for(int c=0;c<n;c++) eq[r*n+c][j]=skew.get(r,c);
+        }
+        int symmetricDimension=cs.size()-new RationalMatrix(eq).rank();
+        boolean sufficient=stable && symmetricDimension==1;
+        return new RationalMatrix(new Rational[][]{{stable?Rational.ONE:Rational.ZERO,Rational.of(symmetricDimension),sufficient?Rational.ONE:Rational.ZERO}});
     }
     private static RationalMatrix leftInverse(RationalMatrix w) { return w.transpose().multiply(w).inverse().multiply(w.transpose()); }
     private void split(RationalMatrix w,List<RationalMatrix> result) {
