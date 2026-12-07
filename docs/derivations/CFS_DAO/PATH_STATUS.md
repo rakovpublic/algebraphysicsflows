@@ -1,5 +1,9 @@
 # Path C — CFS–DA/O
 
+## Active Task057 — input714c64d, P3
+
+Native full Hermitian C2,n1 integration now proves B>=T^4/(3V^2) without a determinant-depth cap; for B_min<=C_bound<=7T^4/(12V^2), full-domain constrained global S=T^4/(6V^2). Twelve rational indefinite support points give normalized S=233/1536<1/6 at B=100595/49152; the unrestricted rank-one extension is FALSIFIED. For D<=A, the exact nonnegative action gap proves a local full-support minimum in second-moment topology at rank-one isotropic measures. General optimum above the proven interval, physical vacuum/Hilbert dimension and continuum remain open. Separate DA/O W+W+1+1 is not selected by that CFS theorem. No CDT fold map or Two-Tier spectrum transfer. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.
+
 ## Active Task056 — input c33c22e, P3
 
 DA/O conditional complexification/chosen-J tools and actual selected-e4 complement do not construct a CFS-vacuum-derived complex module. Full complex/indefinite CFS minimization, second-order stability and native complex-measure integration are not advanced here; real-rank-one bounds are not re-proved or promoted. No CDT axis/foliation map is borrowed. Full physical SM derivation NOT COMPLETE. Proofs/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Earlier headings below are historical.

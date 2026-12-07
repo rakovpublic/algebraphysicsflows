@@ -1,0 +1,133 @@
+{
+  "input": {
+    "repository": "https://github.com/rakovpublic/algebraphysicsflows.git",
+    "branch": "ccdr-derivation-audit",
+    "head": "714c64dd3fdb2569f063709ce143c49e80a5a93a",
+    "parent": "c33c22e3f209dfabb75310bc716f532045cccd3d",
+    "task056_committed_at_input": true,
+    "older_dirty_checkout_preserved": true,
+    "remote_writes": false,
+    "commits_made": false
+  },
+  "toolchain": {
+    "java": "Temurin17.0.21.1+2",
+    "maven": "3.9.11",
+    "java8_source_target": true,
+    "jdk8_runtime_tested": false,
+    "class_file_checks": {
+      "classes": {
+        "class_files": 564,
+        "major_versions": [
+          52
+        ]
+      },
+      "test-classes": {
+        "class_files": 165,
+        "major_versions": [
+          52
+        ]
+      }
+    }
+  },
+  "baseline": {
+    "tests": 1271,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 153,
+    "exit": 0
+  },
+  "final": {
+    "tests": 1299,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 157,
+    "exit": 0
+  },
+  "intermediate_full": {
+    "tests": 1297,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0
+  },
+  "new_java_tests": 28,
+  "python": {
+    "tests": 60,
+    "new_tests": 13,
+    "failures": 0,
+    "errors": 0,
+    "exit": 0
+  },
+  "auxiliary_checks": {
+    "python-tests": {
+      "exit": 0,
+      "seconds": 33.20290970802307
+    },
+    "catalog-check": {
+      "exit": 0,
+      "seconds": 0.3995394706726074
+    },
+    "coverage-check": {
+      "exit": 0,
+      "seconds": 2.0159013271331787
+    },
+    "reference-check": {
+      "exit": 0,
+      "seconds": 0.06090855598449707
+    }
+  },
+  "reference_fixtures": 104,
+  "runtime_catalog": {
+    "operations": 2042,
+    "owners": 83,
+    "new_operations": 20,
+    "matches_final_runtime": true
+  },
+  "coverage": {
+    "scoped_concepts": 2532,
+    "domain_descriptors": 112,
+    "extension_proposals": 9
+  },
+  "source_integrity": {
+    "byte_identical_files": 571,
+    "additional_byte_identical_python_files": 10,
+    "python_manifest": "verified-python-inputs-sha256.json",
+    "manifest": "verified-source-sha256.json",
+    "verification_copy": "/tmp/ccdr-task057-dev",
+    "final_source_frozen_before_final_build": true
+  },
+  "procedural_deviation": "Baseline compiled untouched source before edits; initial edits began while its tests were still running, not after baseline completion. No modified class was executed by baseline.",
+  "warnings": [
+    "JDK17 source8 bootstrap-classpath warning",
+    "platform-default UTF-8",
+    "legacy unchecked/deprecated APIs",
+    "Log4j fallback implementation"
+  ],
+  "mathematics": {
+    "occupation_complex_module": "W+W+1+1; repeated equivalent, not conjugate, triplets",
+    "occupation_product_nonclosure": "96/256 basis pairs",
+    "complex_cubic_trace": "96i",
+    "cfs_global_B_min": "T^4/(3V^2)",
+    "cfs_global_S_interval": "T^4/(3V^2)<=C_bound<=7T^4/(12V^2)",
+    "cfs_S_min_in_interval": "T^4/(6V^2)",
+    "cfs_loose_bound_counterexample": {
+      "V": "1",
+      "T": "1",
+      "S": "233/1536",
+      "B": "100595/49152",
+      "points": 12
+    },
+    "cfs_general_optimum_above_interval": "OPEN",
+    "two_tier_compact_radical_dimensions": [
+      64,
+      32
+    ],
+    "box_relaxation": "all axes tied at (2m)^m"
+  },
+  "physical_SM_complete": false,
+  "P5_awards": 0,
+  "preserved_hard_core": "local asynchronous chi->1 reduction",
+  "excluded_branch_used": false
+}

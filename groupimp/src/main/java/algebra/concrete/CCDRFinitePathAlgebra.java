@@ -74,17 +74,29 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         binary("connection-gauge-transform",fieldConnections,math.rectangularMatrices.algebra(),fieldConnections,true,mathematics.topology.FiniteAlgebraConnection::gaugeTransform);
         binary("connection-coordinate-energy",fieldConnections,math.rectangularMatrices.algebra(),math.rationals.algebra(),true,mathematics.topology.FiniteAlgebraConnection::coordinateEnergy);
         binary("connection-triangle-curvature",fieldConnections,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraConnection::triangleCurvature);
-        cfsMeasures=carrier("FiniteCFSMeasure",mathematics.numbers.FiniteCausalFermionSystem.class,"Actual finite real-symmetric n=1 measure, not a derived physical vacuum",x->true);
+        cfsMeasures=carrier("FiniteCFSMeasure",mathematics.numbers.FiniteCausalFermionSystem.class,"Actual finite rational-Hermitian n=1 measure; legacy real chart explicit, no physical vacuum selection",x->true);
         unary("cfs-rank-one-moments",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::rankOneMomentCertificate);
         binary("cfs-rank-one-supporting-potential",cfsMeasures,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::rankOneSupportingPotential);
         unary("cfs-rank-one-minimum",math.finiteVectors.algebra(),cfsMeasures,true,v->{
             if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply Vec(Q) [volume,integrated trace]");
             return mathematics.numbers.FiniteCausalFermionSystem.rankOneMinimum(v.get(0),v.get(1));
         });
+        unary("cfs-from-pauli-table",math.rectangularMatrices.algebra(),cfsMeasures,true,mathematics.numbers.FiniteCausalFermionSystem::fromPauliTable);
+        unary("cfs-pauli-table",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::pauliTable);
+        unary("cfs-hermitian-boundedness-certificate",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianBoundednessCertificate);
+        unary("cfs-hermitian-moment-cone",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMomentConeCertificate);
+        unary("cfs-hermitian-weight-hessian",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightHessian);
+        unary("cfs-hermitian-action",cfsMeasures,math.rationals.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::action);
+        unary("cfs-hermitian-boundedness",cfsMeasures,math.rationals.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::boundednessFunctional);
+        unary("cfs-hermitian-rank-one-minimum",math.finiteVectors.algebra(),cfsMeasures,true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [V,T]");
+            return mathematics.numbers.FiniteCausalFermionSystem.hermitianRankOneMinimum(v.get(0),v.get(1));
+        });
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);
         unary("box-fold-scores",boxFoldGeometries,math.rectangularMatrices.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::scores);
+        unary("box-fold-isotropic-relaxation-scores",boxFoldGeometries,math.finiteVectors.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::isotropicRelaxationScores);
         unary("box-fold-minimizers",boxFoldGeometries,math.finiteVectors.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::minimizers);
         binary("box-fold-occupancy-comparison",boxFoldGeometries,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.CCDRBoxFoldGeometry::occupancyComparison);
         law("Each path evaluates its own finite spacetime data and independent algebra input; no spacetime-to-gauge map or continuum limit is inferred.");

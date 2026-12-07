@@ -132,6 +132,42 @@ public final class DAOModuleDecomposition {
         this.colourCasimirEigenvalues = Collections.unmodifiableList(colourCasimirEigenvalues);
     }
 
+    /** Exhaustive native-product closure residual norms on the occupation span.
+     * This span is not an internal algebra; projection would change multiplication.
+     * Only the even C tensor H tensor O product is sampled, not a transfer of the
+     * Two-Tier crossed-product derivation classification.
+     */
+    public static RationalMatrix occupationProductClosureResiduals() {
+        HistoricalIdealInvariance h=HistoricalIdealInvariance.model();RationalMatrix b=h.basis(),left=h.gramInverse().multiply(b.transpose());
+        Rational[][] out=new Rational[16][16];
+        for(int i=0;i<16;i++) for(int j=0;j<16;j++) {
+            RationalVector p=RationalDixonZ2.fromVector(b.column(i)).multiply(RationalDixonZ2.fromVector(b.column(j))).toVector();
+            RationalVector error=p.add(b.multiply(left.multiply(p)).scale(Rational.of(-1)));Rational norm=Rational.ZERO;
+            for(int r=0;r<128;r++) norm=norm.add(error.get(r).pow(2));out[i][j]=norm;
+        }
+        return new RationalMatrix(out);
+    }
+    /** Compact colour/J commutant fixing the selected Witt vacuum. Necessary
+     * for ambient unital automorphisms fixing i_C and e4, not sufficient for
+     * product covariance. No particle charge enters the linear system.
+     */
+    public static List<RationalMatrix> occupationCompactVacuumStabilizer() {
+        HistoricalIdealInvariance h=HistoricalIdealInvariance.model();RationalMatrix b=h.basis(),g=b.transpose().multiply(b),j=h.complexStructureCoordinates();
+        List<RationalMatrix> gs=new ArrayList<>(RestrictedColorStabilizer.model().generators());gs.add(j);
+        List<RationalMatrix> cs=DAOJointModuleDecomposition.commutant(gs);
+        RationalVector vacuum=h.gramInverse().multiply(b.transpose()).multiply(DixonMinimalLeftIdeal.wittVacuum().toVector());
+        Rational[][] eq=new Rational[272][cs.size()];
+        for(int k=0;k<cs.size();k++) {
+            RationalMatrix a=cs.get(k),skew=a.transpose().multiply(g).add(g.multiply(a));RationalVector v=a.multiply(vacuum);
+            for(int r=0;r<16;r++){eq[256+r][k]=v.get(r);for(int c=0;c<16;c++)eq[r*16+c][k]=skew.get(r,c);}
+        }
+        List<RationalMatrix> result=new ArrayList<>();
+        for(RationalVector v:new RationalMatrix(eq).nullspace()) {
+            RationalMatrix a=RationalMatrix.identity(16).scale(Rational.ZERO);for(int k=0;k<cs.size();k++)a=a.add(cs.get(k).scale(v.get(k)));result.add(a);
+        }
+        return Collections.unmodifiableList(result);
+    }
+
     public static DAOModuleDecomposition model() {
         return MODEL;
     }

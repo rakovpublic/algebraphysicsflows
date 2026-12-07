@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Active Task057 — input714c64d, P5
+
+Actual Two-Tier compact radical J-linear/graded bases64/32 and exact binary candidate defects are native independent algebra results, not DA/O transfer or physical gauge selection. Order-to-boundary action, Lorentzian approximation, matter/spinor selection and continuum remain unresolved. No CDT fold/phase assumptions imported. Full physical SM NOT COMPLETE. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.
+
 ## Active Task056 — input c33c22e, P5
 
 Native Two-Tier product, ideal decomposition and scoped ordinary-Der colour obstruction remain unchanged and regressed. No octonionic triplet, selected J or CDT fold mechanism is imported. This route independently lacks a causal-order-to-boundary physical action/module map and controlled Lorentzian continuum. Full physical SM derivation NOT COMPLETE. Current proof/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Older headings below are historical.

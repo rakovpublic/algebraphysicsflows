@@ -12,6 +12,9 @@ public final class TwoTierAssociatorRegistration extends ConcreteAlgebra<TwoTier
         unaryFlat("ordinary-derivations",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::ordinaryDerivations);
         unaryFlat("intersection",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::intersectWithDerivations);
         unaryFlat("associator-image",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::getAssociatorBasis);
+        unaryFlat("compact-radical-j-linear",algebra(),math.rectangularMatrices.algebra(),true,x->x.compactRadicalOperators(false));
+        unaryFlat("compact-radical-j-graded",algebra(),math.rectangularMatrices.algebra(),true,x->x.compactRadicalOperators(true));
+        binary("binary-leibniz-witness",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::firstBinaryLeibnizDefect);
         unary("lie-closed",algebra(),math.booleans.algebra(),false,TwoTierAssociatorOperatorAlgebra::isLieClosed);
         unary("associator-radical-projector",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::associatorRadicalProjector);
         unary("associator-splitting-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::associatorSplittingCertificate);

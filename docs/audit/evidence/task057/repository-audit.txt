@@ -1,0 +1,38 @@
+Observed input branch: ccdr-derivation-audit
+HEAD=714c64dd3fdb2569f063709ce143c49e80a5a93a
+parent=c33c22e3f209dfabb75310bc716f532045cccd3d
+Initial isolated clone was observed clean before work. Current state below is uncommitted Task057 work; no commit or remote write.
+ M docs/CROSS_DOMAIN_OPERATION_CATALOG.md
+ M docs/MATHEMATICS_COVERAGE.md
+ M docs/audit/ARCHITECTURE_MAP.md
+ M docs/audit/GEMMA_PROGRESS.md
+ M docs/derivations/CDT_DAO/PATH_STATUS.md
+ M docs/derivations/CDT_TWOTIER/PATH_STATUS.md
+ M docs/derivations/CFS_DAO/PATH_STATUS.md
+ M docs/derivations/CFS_TWOTIER/PATH_STATUS.md
+ M docs/derivations/CST_DAO/PATH_STATUS.md
+ M docs/derivations/CST_TWOTIER/PATH_STATUS.md
+ M docs/derivations/SM_SYNTHESIS/COMPLETE_STANDARD_MODEL_MATHEMATICAL_DERIVATION.md
+ M groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java
+ M groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java
+ M groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java
+ M groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java
+ M groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java
+ M groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java
+ M groupimp/src/main/java/mathematics/numbers/DAOModuleDecomposition.java
+ M groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java
+ M groupimp/src/main/java/mathematics/numbers/FiniteSpectralActionAudit.java
+ M groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java
+ M groupimp/src/main/java/mathematics/topology/CCDRBoxFoldGeometry.java
+ M groupimp/src/test/resources/mathematics/concrete-catalog.tsv
+ M mathematics-coverage.json
+ M tools/sync_native_catalog.py
+?? docs/audit/ARCHITECTURE_057.md
+?? docs/audit/TASK057_LEDGER_AND_REPRODUCIBILITY.md
+?? docs/audit/TASK057_MATHEMATICAL_RESULTS.md
+?? docs/audit/evidence/task057/
+?? groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java
+?? groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java
+?? groupimp/src/test/java/mathematics/numbers/DAOOccupationComplexExactTest.java
+?? groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java
+?? tools/test_task057_independent.py

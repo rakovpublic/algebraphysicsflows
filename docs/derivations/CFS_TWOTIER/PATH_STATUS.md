@@ -1,5 +1,9 @@
 # Path F — CFS–Two-Tier
 
+## Active Task057 — input714c64d, P6
+
+C2,n1 Hermitian CFS global boundedness and global action theorem for B_min<=C_bound<=7T^4/(12V^2), plus local moment-cone stability are independent foundational primitives; they do not select a physical Two-Tier fibre. Two-Tier compact radical J-linear64/graded32 candidates have native binary defects. No DA/O spectrum transferred and no vacuum-to-boundary coupling proved. A separate twelve-point rational CFS measure has normalized S=233/1536<1/6 at B=100595/49152; no physical Two-Tier coupling follows. General optimum above the proven interval, physical Hilbert space/vacuum, admissible gauge dynamics and continuum remain open. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.
+
 ## Active Task056 — input c33c22e, P6
 
 CFS vacuum-to-boundary action and physically admissible Two-Tier module selection remain independent missing implications. DA/O complex certificates/triplet are not a derivation on this algebra; no new complex CFS measure integration or global minimum is claimed. Exact ordinary/ternary Two-Tier results and restricted CFS bounds retained. Full physical SM derivation NOT COMPLETE. Current proof/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Older headings below are historical.

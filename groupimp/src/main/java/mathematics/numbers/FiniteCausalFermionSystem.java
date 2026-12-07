@@ -1,6 +1,7 @@
 package mathematics.numbers;
 
 import mathematics.linear.RationalMatrix;
+import mathematics.linear.ComplexRationalMatrix;
 
 import java.io.Serializable;
 import java.util.ArrayList;
@@ -45,12 +46,135 @@ public final class FiniteCausalFermionSystem implements Serializable {
     private final int spinDimension;
     private final List<RationalMatrix> operators;
     private final List<Rational> weights;
+    private final List<ComplexRationalMatrix> hermitianOperators;
 
     private FiniteCausalFermionSystem(int spinDimension, List<RationalMatrix> operators,
             List<Rational> weights) {
         this.spinDimension = spinDimension;
         this.operators = Collections.unmodifiableList(operators);
         this.weights = Collections.unmodifiableList(weights);
+        List<ComplexRationalMatrix> hs=new ArrayList<>();
+        for(RationalMatrix x:operators) hs.add(ComplexRationalMatrix.real(x));
+        this.hermitianOperators=Collections.unmodifiableList(hs);
+    }
+
+    private FiniteCausalFermionSystem(List<ComplexRationalMatrix> xs,List<Rational> ws) {
+        spinDimension=1; operators=null;
+        hermitianOperators=Collections.unmodifiableList(new ArrayList<>(xs));
+        weights=Collections.unmodifiableList(new ArrayList<>(ws));
+    }
+    /** Full rational-Hermitian C^2 support, reusing the existing complex matrix type. */
+    public static FiniteCausalFermionSystem ofHermitian(List<ComplexRationalMatrix> xs,List<Rational> ws) {
+        if(xs==null || ws==null || xs.isEmpty() || xs.size()!=ws.size()) throw new IllegalArgumentException("Nonempty aligned support and weights required");
+        Rational volume=Rational.ZERO;
+        for(int k=0;k<xs.size();k++) {
+            ComplexRationalMatrix x=xs.get(k);
+            if(x==null || x.rows()!=2 || x.columns()!=2 || !x.isHermitian() || complexDeterminant(x).signum()>0)
+                throw new IllegalArgumentException("Hermitian 2x2 det<=0 operators required");
+            if(ws.get(k)==null || ws.get(k).signum()<0) throw new IllegalArgumentException("Nonnegative weights required");
+            volume=volume.add(ws.get(k));
+        }
+        if(volume.signum()<=0) throw new IllegalArgumentException("Positive volume required");
+        return new FiniteCausalFermionSystem(xs,ws);
+    }
+    /** Rows [weight,a,v_x,v_y,v_z], x=a I+v.sigma. */
+    public static FiniteCausalFermionSystem fromPauliTable(RationalMatrix table) {
+        if(table.columns()!=5) throw mathematics.core.MathFailure.invalid("Rows [weight,a,vx,vy,vz] required");
+        List<ComplexRationalMatrix> xs=new ArrayList<>(); List<Rational> ws=new ArrayList<>();
+        for(int k=0;k<table.rows();k++) {
+            Rational a=table.get(k,1),x=table.get(k,2),y=table.get(k,3),z=table.get(k,4);
+            xs.add(new ComplexRationalMatrix(new RationalMatrix(new Rational[][]{{a.add(z),x},{x,a.subtract(z)}}),
+                    new RationalMatrix(new Rational[][]{{Rational.ZERO,y.negate()},{y,Rational.ZERO}})));
+            ws.add(table.get(k,0));
+        }
+        return ofHermitian(xs,ws);
+    }
+    public ComplexRationalMatrix hermitianOperator(int index) { return hermitianOperators.get(index); }
+    private static Rational complexDeterminant(ComplexRationalMatrix x) {
+        RationalComplex d=x.get(0,0).multiply(x.get(1,1)).subtract(x.get(0,1).multiply(x.get(1,0)));
+        if(d.imaginary.signum()!=0) throw new IllegalStateException("Expected real determinant");
+        return d.real;
+    }
+    private Rational pairTrace(int i,int j) {
+        RationalComplex t=hermitianOperator(i).multiply(hermitianOperator(j)).trace();
+        if(t.imaginary.signum()!=0) throw new IllegalStateException("Expected real pair trace");
+        return t.real;
+    }
+    private Rational pairDeterminant(int i,int j) { return complexDeterminant(hermitianOperator(i)).multiply(complexDeterminant(hermitianOperator(j))); }
+    public RationalMatrix pauliTable() {
+        Rational[][] out=new Rational[size()][5];
+        for(int k=0;k<size();k++) {
+            ComplexRationalMatrix x=hermitianOperator(k);
+            out[k][0]=weight(k); out[k][1]=x.trace().real.divide(Rational.of(2));
+            out[k][2]=x.get(0,1).real; out[k][3]=x.get(1,0).imaginary;
+            out[k][4]=x.get(0,0).real.subtract(x.get(1,1).real).divide(Rational.of(2));
+        }
+        return new RationalMatrix(out);
+    }
+    /** Full Hermitian (including indefinite) determinant-depth certificate.
+     * A=int a^2, D=int(-det x); requires 0<=D<=A.
+     * Columns V,T,A,D,S,lower,variance,mean,isotropy,depth,clipping,residual.
+     * Restricted global bound; full-complex local minimum in second-moment topology
+     * at rank-one attaining measures with T!=0. Not unrestricted global minimization.
+     */
+    public RationalMatrix hermitianMomentConeCertificate() { return hermitianMomentCertificate(true); }
+    private RationalMatrix hermitianMomentCertificate(boolean requireCone) {
+        RationalMatrix table=pauliTable();
+        Rational v=Rational.ZERO,t=Rational.ZERO,a2=Rational.ZERO,r2=Rational.ZERO;
+        Rational[] m={Rational.ZERO,Rational.ZERO,Rational.ZERO};
+        Rational[][] mm=new Rational[3][3]; for(Rational[] row:mm) Arrays.fill(row,Rational.ZERO);
+        for(int k=0;k<size();k++) {
+            Rational w=weight(k),a=table.get(k,1); v=v.add(w);t=t.add(w.multiply(a).multiply(Rational.of(2)));a2=a2.add(w.multiply(a.pow(2)));
+            for(int i=0;i<3;i++) {
+                Rational x=table.get(k,i+2);r2=r2.add(w.multiply(x.pow(2)));m[i]=m[i].add(w.multiply(a).multiply(x));
+                for(int j=0;j<3;j++) mm[i][j]=mm[i][j].add(w.multiply(x).multiply(table.get(k,j+2)));
+            }
+        }
+        Rational d=r2.subtract(a2);
+        if(d.signum()<0) throw new IllegalStateException("Admissible support must have nonnegative determinant depth");
+        if(requireCone && d.compareTo(a2)>0) throw mathematics.core.MathFailure.invalid("Moment-cone theorem requires 0<=D<=A; outside is inconclusive");
+        Rational mean=Rational.ZERO,iso=Rational.ZERO;
+        for(int i=0;i<3;i++) {
+            mean=mean.add(m[i].pow(2).multiply(Rational.of(4)));
+            for(int j=0;j<3;j++) iso=iso.add(mm[i][j].subtract(i==j?r2.divide(Rational.of(3)):Rational.ZERO).pow(2).multiply(Rational.of(2)));
+        }
+        Rational lower=t.pow(4).divide(v.pow(2)).divide(Rational.of(6));
+        Rational variance=a2.pow(2).multiply(Rational.of(8,3)).subtract(lower);
+        Rational depth=d.multiply(a2.subtract(d)).multiply(Rational.of(4,3));
+        Rational raw=mean.add(iso).add(a2.pow(2).multiply(Rational.of(8,3))).add(depth);
+        Rational s=action(),clip=s.subtract(raw),res=s.subtract(lower).subtract(variance).subtract(mean).subtract(iso).subtract(depth).subtract(clip);
+        if(variance.signum()<0 || (requireCone && depth.signum()<0) || clip.signum()<0 || res.signum()!=0) throw new IllegalStateException("Hermitian moment identity failed");
+        return new RationalMatrix(new Rational[][]{{v,t,a2,d,s,lower,variance,mean,iso,depth,clip,res}});
+    }
+    /** Full-Hermitian global boundedness minimum, with NO determinant-depth cap.
+     * B=2S+4D^2 >= T^4/(3V^2). At equality all positive-weight support is
+     * constant-trace rank one (zero if T=0), and S=T^4/(6V^2).
+     * Thus C<B_min is infeasible; C=B_min gives a full-domain constrained
+     * global action minimum. Together with D<=A this also proves the same
+     * action minimum for B_min<=C<=7*T^4/(12*V^2): D>A would force B above
+     * that upper threshold. For sufficiently loose C, a rational twelve-point
+     * indefinite support has smaller S; the general optimum remains open.
+     * Columns V,T,A,D,S,B,Bmin,variance,mean,isotropy,depth,clipping,residual,relationResidual.
+     */
+    public RationalMatrix hermitianBoundednessCertificate() {
+        RationalMatrix c=hermitianMomentCertificate(false);Rational a=c.get(0,2),d=c.get(0,3),s=c.get(0,4),b=boundednessFunctional();
+        Rational lower=c.get(0,5).multiply(Rational.of(2)),variance=c.get(0,6).multiply(Rational.of(2)),mean=c.get(0,7).multiply(Rational.of(2)),iso=c.get(0,8).multiply(Rational.of(2));
+        Rational depth=a.multiply(d).multiply(Rational.of(8,3)).add(d.pow(2).multiply(Rational.of(4,3))),clip=c.get(0,10).multiply(Rational.of(2));
+        Rational residual=b.subtract(lower).subtract(variance).subtract(mean).subtract(iso).subtract(depth).subtract(clip),relation=b.subtract(s.multiply(Rational.of(2))).subtract(d.pow(2).multiply(Rational.of(4)));
+        if(depth.signum()<0 || residual.signum()!=0 || relation.signum()!=0) throw new IllegalStateException("Full Hermitian boundedness certificate failed");
+        return new RationalMatrix(new Rational[][]{{c.get(0,0),c.get(0,1),a,d,s,b,lower,variance,mean,iso,depth,clip,residual,relation}});
+    }
+    public RationalMatrix hermitianWeightHessian() {
+        Rational[][] h=new Rational[size()][size()];
+        for(int i=0;i<size();i++) for(int j=0;j<size();j++) h[i][j]=lagrangian(i,j).multiply(Rational.of(2));
+        return new RationalMatrix(h);
+    }
+    /** Six Pauli attaining projectors; not full unrestricted global minimization. */
+    public static FiniteCausalFermionSystem hermitianRankOneMinimum(Rational volume,Rational trace) {
+        if(volume.signum()<=0 || trace.signum()<0) throw mathematics.core.MathFailure.invalid("Require V>0,T>=0");
+        Rational[][] a=new Rational[6][5]; Rational h=trace.divide(volume).divide(Rational.of(2));
+        for(int k=0;k<6;k++) { Arrays.fill(a[k],Rational.ZERO);a[k][0]=volume.divide(Rational.of(6));a[k][1]=h;a[k][2+k/2]=(k%2==0?h:h.negate()); }
+        return fromPauliTable(new RationalMatrix(a));
     }
 
     public static FiniteCausalFermionSystem model() { return MODEL; }
@@ -92,18 +216,26 @@ public final class FiniteCausalFermionSystem implements Serializable {
     }
 
     public int spinDimension() { return spinDimension; }
-    public List<RationalMatrix> operators() { return operators; }
+    public List<RationalMatrix> operators() {
+        if(operators!=null) return operators;
+        List<RationalMatrix> real=new ArrayList<>(); for(int i=0;i<size();i++) real.add(operator(i));
+        return Collections.unmodifiableList(real);
+    }
     public List<Rational> weights() { return weights; }
-    public int size() { return operators.size(); }
+    public int size() { return hermitianOperators.size(); }
 
-    public RationalMatrix operator(int index) { return operators.get(index); }
+    public RationalMatrix operator(int index) {
+        if(operators!=null) return operators.get(index);
+        ComplexRationalMatrix x=hermitianOperator(index);
+        if(!x.imaginaryPart().isZero()) throw mathematics.core.MathFailure.invalid("Real-symmetric API cannot discard imaginary support; use Hermitian API");
+        return x.realPart();
+    }
     public Rational weight(int index) { return weights.get(index); }
 
     /** Exact causal Lagrangian L(x_i,x_j) for n = 1. */
     public Rational lagrangian(int i, int j) {
-        RationalMatrix product = operators.get(i).multiply(operators.get(j));
-        Rational trace = product.trace();
-        Rational determinant = product.determinant();
+        Rational trace = pairTrace(i,j);
+        Rational determinant = pairDeterminant(i,j);
         Rational discriminant = trace.multiply(trace)
                 .add(determinant.multiply(Rational.of(4)).negate());
         if (discriminant.signum() < 0) return Rational.ZERO;
@@ -123,9 +255,8 @@ public final class FiniteCausalFermionSystem implements Serializable {
      * a negative and therefore meaningless value.</p>
      */
     public Rational spectralWeightSquared(int i, int j) {
-        RationalMatrix product = operators.get(i).multiply(operators.get(j));
-        Rational trace = product.trace();
-        Rational determinant = product.determinant();
+        Rational trace = pairTrace(i,j);
+        Rational determinant = pairDeterminant(i,j);
         Rational discriminant = trace.multiply(trace)
                 .add(determinant.multiply(Rational.of(4)).negate());
         if (discriminant.signum() < 0) return determinant.multiply(Rational.of(2));
@@ -137,9 +268,8 @@ public final class FiniteCausalFermionSystem implements Serializable {
      * squared moduli |(xy)^2|. For valid n=1 support det(xy)>=0.
      */
     public Rational spectralWeightSumSquared(int i, int j) {
-        RationalMatrix product = operators.get(i).multiply(operators.get(j));
-        Rational traceSquared = product.trace().pow(2);
-        Rational determinant = product.determinant();
+        Rational traceSquared = pairTrace(i,j).pow(2);
+        Rational determinant = pairDeterminant(i,j);
         Rational discriminant = traceSquared.subtract(determinant.multiply(Rational.of(4)));
         if (discriminant.signum() < 0) return determinant.multiply(Rational.of(4));
         if (determinant.signum() < 0) return discriminant;
@@ -171,7 +301,7 @@ public final class FiniteCausalFermionSystem implements Serializable {
     /** The trace constraint integrand sum_i w_i tr(x_i). */
     public Rational traceConstraintValue() {
         Rational sum = Rational.ZERO;
-        for (int i = 0; i < size(); i++) sum = sum.add(weights.get(i).multiply(operators.get(i).trace()));
+        for (int i = 0; i < size(); i++) sum = sum.add(weights.get(i).multiply(hermitianOperator(i).trace().real));
         return sum;
     }
 
@@ -226,7 +356,7 @@ public final class FiniteCausalFermionSystem implements Serializable {
         if(!cert.get(0,0).equals(Rational.ONE) || !cert.get(0,1).equals(Rational.ONE)
                 || !cert.get(0,3).equals(cert.get(0,4)))
             throw mathematics.core.MathFailure.invalid("Supporting potential requires normalized attaining rank-one measure");
-        List<RationalMatrix> xs=new ArrayList<>(operators); xs.add(x);
+        List<RationalMatrix> xs=new ArrayList<>(operators()); xs.add(x);
         List<Rational> ws=new ArrayList<>(weights); ws.add(Rational.ZERO);
         FiniteCausalFermionSystem extended=of(xs,ws); Rational u=Rational.ZERO;
         for(int i=0;i<size();i++) u=u.add(weight(i).multiply(extended.lagrangian(i,size())));
@@ -301,7 +431,7 @@ public final class FiniteCausalFermionSystem implements Serializable {
     /** Exposed for diagnostics. */
     public List<String> descriptions() {
         List<String> result = new ArrayList<String>();
-        for (RationalMatrix operator : operators) {
+        for (RationalMatrix operator : operators()) {
             result.add("tr=" + operator.trace() + ", det=" + operator.determinant());
         }
         return Collections.unmodifiableList(result);

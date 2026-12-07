@@ -22,6 +22,14 @@ public final class DAOModuleFlow {
         return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
                 .performLeftProjectionOperation("complex-eigenprojector",metricAndJ);
     }
+    public static IAlgebraFlow<RationalMatrix> complexProjectors(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metricAndJ) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionFlatOperation("complex-primitive-projectors",metricAndJ);
+    }
+    public static IAlgebraFlow<RationalMatrix> complexHermitianCommutant(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metricAndJ) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionFlatOperation("complex-hermitian-commutant",metricAndJ);
+    }
     public static IAlgebraFlow<DAOJointModuleDecomposition.Result> execute(ConcreteMathematics math,List<RationalMatrix> generators) {
         return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
                 .performAlgebraTransfer("analyze");

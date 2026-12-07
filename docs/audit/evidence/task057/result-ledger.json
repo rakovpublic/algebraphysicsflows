@@ -1,0 +1,115 @@
+{
+  "results": [
+    {
+      "id": "DAO-COMPLEX-057",
+      "claim": "actual chosen-J W+W+1+1 decomposition",
+      "proof_grade": "P4",
+      "status": "PROVED",
+      "scope": "selected native module/J/stabilizer; not spacetime selection",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "DAO-COMPACT-057",
+      "claim": "u2+u2 kinematic multiplicities and scoped vacuum/weak restrictions",
+      "proof_grade": "P4",
+      "status": "CONDITIONAL",
+      "scope": "product covariance not implied; vacuum-fixing assumptions explicit",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "DAO-PRODUCT-057",
+      "claim": "96/256 native products leave occupation span",
+      "proof_grade": "P3",
+      "status": "VERIFIED",
+      "scope": "finite exact actual native basis/product and independent Fano multiplication",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "DAO-CUBIC-057",
+      "claim": "Tr_C T0^3=96i; uniform-left cancellation impossible",
+      "proof_grade": "P4",
+      "status": "CONDITIONAL",
+      "scope": "internal invariant exact; all-left Weyl assignment is not derived",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "CFS-MOMENT-057",
+      "claim": "action moment-cone gap and full-support local minimum",
+      "proof_grade": "P4",
+      "status": "PROVED",
+      "scope": "Hilbert C2,n1,V>0; D<=A; second-moment topology,T!=0 for locality",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "CFS-BOUNDEDNESS-057",
+      "claim": "global B_min=T^4/(3V^2)",
+      "proof_grade": "P4",
+      "status": "PROVED",
+      "scope": "full admissible Hermitian C2,n1 domain, finite required moments",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "CFS-SHARP-ACTION-057",
+      "claim": "global S=T^4/(6V^2) at C_bound=B_min",
+      "proof_grade": "P4",
+      "status": "PROVED",
+      "scope": "sharp threshold case; the extended finite-cap theorem and loose-cap counterexample are recorded separately",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "TWOTIER-COMPACT-057",
+      "claim": "compact radical u8/graded u4+u4,64/32",
+      "proof_grade": "P4",
+      "status": "PROVED",
+      "scope": "ternary equation, coordinate metric, central J, crossed grading; not product gauge",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "TWOTIER-BINARY-057",
+      "claim": "each of32 supplied graded candidates has binary defect",
+      "proof_grade": "P3",
+      "status": "VERIFIED",
+      "scope": "finite basis candidates; no unsupported inference about all combinations",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "FOLD-RELAX-057",
+      "claim": "fully isotropic residual-box relaxation ties all axes",
+      "proof_grade": "P4",
+      "status": "PROVED",
+      "scope": "positive residual boxes, volume-preserving independent relaxation; not gravitational field equations",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "CFS-GLOBAL-INTERVAL-057",
+      "claim": "Smin=T^4/(6V^2) for Bmin<=C_bound<=7T^4/(12V^2)",
+      "proof_grade": "P4",
+      "status": "PROVED",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    },
+    {
+      "id": "CFS-UNRESTRICTED-RANKONE-057",
+      "claim": "universal rank-one action bound above proven cap interval",
+      "proof_grade": "P4",
+      "status": "FALSIFIED",
+      "counterexample": "cfs-twelve-point-counterexample.json",
+      "independent_exact_checks": true,
+      "physical_establishment": false
+    }
+  ],
+  "physical_sm_complete": false,
+  "P5_awards": 0,
+  "core_preserved": true,
+  "excluded_branch_used": false
+}

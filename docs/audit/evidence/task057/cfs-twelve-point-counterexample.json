@@ -1,0 +1,114 @@
+{
+  "domain": "Hilbert C2,spin dimension1,positive finite measure; x=aI+v.sigma",
+  "columns": [
+    "weight",
+    "a",
+    "vx",
+    "vy",
+    "vz"
+  ],
+  "pauli_table": [
+    [
+      "1/12",
+      "1/2",
+      "0",
+      "-1/2",
+      "-13/16"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "0",
+      "-1/2",
+      "13/16"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "0",
+      "1/2",
+      "-13/16"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "0",
+      "1/2",
+      "13/16"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "-13/16",
+      "0",
+      "-1/2"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "13/16",
+      "0",
+      "-1/2"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "-13/16",
+      "0",
+      "1/2"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "13/16",
+      "0",
+      "1/2"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "-1/2",
+      "-13/16",
+      "0"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "-1/2",
+      "13/16",
+      "0"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "1/2",
+      "-13/16",
+      "0"
+    ],
+    [
+      "1/12",
+      "1/2",
+      "1/2",
+      "13/16",
+      "0"
+    ]
+  ],
+  "volume": "1",
+  "trace": "1",
+  "radius_squared": "233/256",
+  "determinant_each": "-169/256",
+  "action": "233/1536",
+  "rank_one_action_bound": "1/6",
+  "action_gap": "-23/1536",
+  "boundedness": "100595/49152",
+  "off_diagonal_lagrangians": "0",
+  "diagonal_lagrangians": "233/128",
+  "native_registered_operations": [
+    "CCDRFinitePath.cfs-from-pauli-table",
+    "CCDRFinitePath.cfs-hermitian-action",
+    "CCDRFinitePath.cfs-hermitian-boundedness",
+    "CCDRFinitePath.cfs-hermitian-boundedness-certificate"
+  ],
+  "native_test": "CFSHermitianMomentConeExactTest.twelveRationalIndefinitePointsStrictlyBeatTheRankOneActionAtALooseBound",
+  "interpretation": "Falsifies universal full-Hermitian rank-one action bound when cap admits this measure; does not determine global optimum"
+}

@@ -209,6 +209,108 @@ public final class DAOJointModuleDecomposition implements Serializable {
             throw mathematics.core.MathFailure.invalid("J must commute with every supplied generator");
         return new RationalMatrix[]{g,j};
     }
+    /** Exact real basis of the J-linear Hermitian joint commutant. */
+    public List<RationalMatrix> complexHermitianCommutant(RationalMatrix metricAndJ) {
+        RationalMatrix[] pair=checkedMetricAndComplexStructure(metricAndJ);
+        List<RationalMatrix> gs=new ArrayList<>(generators); gs.add(pair[1]);
+        List<RationalMatrix> cs=commutant(gs);
+        Rational[][] eq=new Rational[dimension*dimension][cs.size()];
+        for(int k=0;k<cs.size();k++) {
+            RationalMatrix a=pair[0].multiply(cs.get(k)).subtract(cs.get(k).transpose().multiply(pair[0]));
+            for(int r=0;r<dimension;r++) for(int c=0;c<dimension;c++) eq[r*dimension+c][k]=a.get(r,c);
+        }
+        List<RationalMatrix> result=new ArrayList<>();
+        for(RationalVector v:new RationalMatrix(eq).nullspace()) {
+            RationalMatrix a=RationalMatrix.identity(dimension).scale(Rational.ZERO);
+            for(int k=0;k<cs.size();k++) a=a.add(cs.get(k).scale(v.get(k)));
+            result.add(a);
+        }
+        return Collections.unmodifiableList(result);
+    }
+    /** Rational orthogonal primitive projectors, ONLY when recursive Hermitian
+     * splitting and the chosen-J irreducibility certificates exhaust the module.
+     * Does not pretend every real/complex module admits rational primitive projectors.
+     */
+    public List<RationalMatrix> complexPrimitiveProjectors(RationalMatrix metricAndJ) {
+        RationalMatrix[] pair=checkedMetricAndComplexStructure(metricAndJ);
+        List<RationalMatrix> spaces=new ArrayList<>();
+        splitComplex(RationalMatrix.identity(dimension),pair[0],pair[1],spaces);
+        List<RationalMatrix> result=new ArrayList<>();
+        RationalMatrix sum=RationalMatrix.identity(dimension).scale(Rational.ZERO);
+        for(RationalMatrix w:spaces) {
+            RationalMatrix p=w.multiply(w.transpose().multiply(pair[0]).multiply(w).inverse()).multiply(w.transpose()).multiply(pair[0]);
+            if(!p.multiply(p).equals(p) || !p.multiply(pair[1]).equals(pair[1].multiply(p))
+                    || !p.transpose().multiply(pair[0]).equals(pair[0].multiply(p)))
+                throw new IllegalStateException("Complex projector identity failed");
+            for(RationalMatrix a:generators) if(!p.multiply(a).equals(a.multiply(p))) throw new IllegalStateException("Projector is not invariant");
+            for(RationalMatrix q:result) if(!p.multiply(q).isZero() || !q.multiply(p).isZero()) throw new IllegalStateException("Projectors overlap");
+            result.add(p); sum=sum.add(p);
+        }
+        if(!sum.equals(RationalMatrix.identity(dimension))) throw new IllegalStateException("Projectors incomplete");
+        return Collections.unmodifiableList(result);
+    }
+    private void splitComplex(RationalMatrix w,RationalMatrix g,RationalMatrix j,List<RationalMatrix> result) {
+        RationalMatrix left=leftInverse(w),gw=w.transpose().multiply(g).multiply(w),jw=left.multiply(j).multiply(w);
+        DAOJointModuleDecomposition local=new DAOJointModuleDecomposition(restricted(w));
+        RationalMatrix stacked=stack(gw,jw);
+        if(local.complexModuleCertificate(stacked).get(0,3).equals(Rational.ONE)) { result.add(w); return; }
+        for(RationalMatrix a:local.complexHermitianCommutant(stacked)) {
+            List<RationalMatrix> pieces=new ArrayList<>(); int count=0;
+            for(Rational lambda:a.rationalEigenvalues()) {
+                List<RationalVector> eig=a.eigenspace(lambda);
+                if(!eig.isEmpty()) { RationalMatrix b=columns(eig); pieces.add(b); count+=b.columns(); }
+            }
+            if(pieces.size()>1 && count==w.columns() && concatenate(pieces).rank()==count) {
+                for(RationalMatrix b:pieces) splitComplex(w.multiply(b),g,j,result);
+                return;
+            }
+        }
+        throw mathematics.core.MathFailure.undefined("Rational Hermitian splitting or irreducibility certificate not complete");
+    }
+    public List<RationalMatrix> complexSelfIntertwiners(RationalMatrix metricAndJ,boolean anti) {
+        RationalMatrix j=checkedMetricAndComplexStructure(metricAndJ)[1];
+        return complexIntertwiners(generators,j,j,anti);
+    }
+    /** Complete rational intertwiner space T: source -> target. For anti=true,
+     * T J_source = -J_target T; this is an antilinear map for the chosen structures.
+     * Returning an empty basis certifies inequivalence, not an unknown result.
+     */
+    public List<RationalMatrix> complexIntertwiners(List<RationalMatrix> target,RationalMatrix sourceJ,RationalMatrix targetJ,boolean anti) {
+        if(target==null || target.size()!=generators.size()) throw mathematics.core.MathFailure.invalid("Aligned generator lists required");
+        int m=target.get(0).rows(),n=dimension;
+        List<RationalMatrix> src=new ArrayList<>(generators),dst=new ArrayList<>(target);
+        src.add(sourceJ); dst.add(targetJ.scale(anti?Rational.of(-1):Rational.ONE));
+        if(sourceJ.rows()!=n || sourceJ.columns()!=n || targetJ.rows()!=m || targetJ.columns()!=m)
+            throw mathematics.core.MathFailure.invalid("Complex structure shapes differ");
+        if(!sourceJ.multiply(sourceJ).equals(RationalMatrix.identity(n).scale(Rational.of(-1)))
+                || !targetJ.multiply(targetJ).equals(RationalMatrix.identity(m).scale(Rational.of(-1))))
+            throw mathematics.core.MathFailure.invalid("Complex structures must square to -I");
+        Rational[][] eq=new Rational[src.size()*m*n][m*n]; int row=0;
+        for(int z=0;z<src.size();z++) {
+            RationalMatrix a=src.get(z),b=dst.get(z);
+            if(b.rows()!=m || b.columns()!=m) throw mathematics.core.MathFailure.invalid("Target shapes differ");
+            if(z<generators.size() && (!a.multiply(sourceJ).equals(sourceJ.multiply(a)) || !b.multiply(targetJ).equals(targetJ.multiply(b))))
+                throw mathematics.core.MathFailure.invalid("Generators must be complex linear");
+            for(int r=0;r<m;r++) for(int c=0;c<n;c++) {
+                Rational[] e=eq[row++]; Arrays.fill(e,Rational.ZERO);
+                for(int k=0;k<n;k++) e[r*n+k]=e[r*n+k].add(a.get(k,c));
+                for(int k=0;k<m;k++) e[k*n+c]=e[k*n+c].subtract(b.get(r,k));
+            }
+        }
+        List<RationalMatrix> result=new ArrayList<>();
+        for(RationalVector v:new RationalMatrix(eq).nullspace()) {
+            Rational[][] a=new Rational[m][n]; for(int r=0;r<m;r++) for(int c=0;c<n;c++) a[r][c]=v.get(r*n+c);
+            RationalMatrix t=new RationalMatrix(a);
+            for(int z=0;z<src.size();z++) if(!t.multiply(src.get(z)).equals(dst.get(z).multiply(t))) throw new IllegalStateException("Intertwiner verification failed");
+            result.add(t);
+        }
+        return Collections.unmodifiableList(result);
+    }
+    private static RationalMatrix stack(RationalMatrix a,RationalMatrix b) {
+        Rational[][] out=new Rational[2*a.rows()][a.columns()];
+        for(int r=0;r<a.rows();r++) for(int c=0;c<a.columns();c++) { out[r][c]=a.get(r,c); out[r+a.rows()][c]=b.get(r,c); }
+        return new RationalMatrix(out);
+    }
     private static RationalMatrix leftInverse(RationalMatrix w) { return w.transpose().multiply(w).inverse().multiply(w.transpose()); }
     private void split(RationalMatrix w,List<RationalMatrix> result) {
         if(w.columns()==1) { result.add(w); return; }

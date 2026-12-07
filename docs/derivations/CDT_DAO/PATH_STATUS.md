@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Active Task057 — input714c64d, P1
+
+Actual chosen-J occupation decomposition W+W+1+1, primitive projectors, intertwiner/compact multiplicities and scoped product/vacuum/anomaly obstructions are native internal results. They do not select e4/J from CDT, supply Weyl chirality or derive weak/hypercharge. Volume-preserving residual-box relaxation ties every axis; this is not a CDT ensemble theorem. Physical3+1/refinement/spinor/module/action bridge remains open. χ->1 unchanged; no CST/CFS continuum transfer. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.
+
 ## Active Task056 — input c33c22e, P1
 
 Conditional complexification/chosen-J module certificates and actual selected-e4 octonionic6D complement are now native: real commutant2/self-adjoint part1, chosen complex dimension3 irreducible, complexification splits into conjugate3D pieces. This does not select e4/J/W from CDT or identify Weyl chirality. The optional shortest-axis/isoperimetric bridge needs more than cg>0; exact box counterexample retained. CDT ensemble/refinement/spinor/physical module map remain missing. No CFS/CST result transferred; full physical SM derivation NOT COMPLETE. Current proofs/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Earlier active headings below are historical.

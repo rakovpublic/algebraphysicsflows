@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Active Task057 — input714c64d, P2
+
+The actual supplied DA/O occupation module has W+W+1+1 with exact projectors/intertwiners and scoped compact/product/anomaly obstructions. This is an unchanged algebra input, not a CST-derived selection. Order-to-Lorentzian/spinor/module/continuum maps remain independent missing obligations; no CDT fold/ensemble imported. Full physical SM NOT COMPLETE. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.
+
 ## Active Task056 — input c33c22e, P2
 
 DA/O conditional complexification/chosen-J tools and the native selected-e4 octonionic complement are available as algebraic primitives only. No causal-order-to-J/W/spinor map is supplied, and no CDT fold/chirality conclusion is transferred. Order-to-Lorentzian-manifold convergence, physical matter selection and continuum dynamics remain independent obligations. Full physical SM derivation NOT COMPLETE. Proofs/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Earlier headings below are historical.

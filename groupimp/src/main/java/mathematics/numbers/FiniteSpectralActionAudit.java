@@ -16,16 +16,17 @@ import java.util.List;
  *   Tr(e^{-t D^2}) = Tr(e^{-t} I) = 128 e^{-t}
  *                  = 128 sum_{n>=0} (-t)^n / n!.
  * </pre>
- * <p>So the Seeley-DeWitt coefficients are {@code a_{2n} = 128} for every {@code n}, and
- * for a polynomial cutoff {@code f(x) = sum_k f_k x^k} the spectral action is</p>
+ * <p>The unweighted even spectral moments are 128; the actual Taylor coefficient
+ * is {@code 128*(-1)^n/n!}, not a continuum Seeley-DeWitt coefficient. For a polynomial cutoff {@code f(x) = sum_k f_k x^k} the spectral action is</p>
  * <pre>
  *   Tr f(D^2 / Lambda^2) = 128 sum_k f_k Lambda^{-2k}.
  * </pre>
  *
  * <p>These are exact statements about this finite triple. They are <em>not</em> a
- * continuum heat-kernel expansion: with a finite-dimensional carrier the series
- * terminates in the sense that every power has the same trace, so no curvature
- * invariants are recovered. Orientability (a Hochschild cycle) and Poincar&eacute;
+ * continuum heat-kernel expansion: the finite-dimensional heat trace is analytic
+ * at zero (the series does not terminate), and its fixed-size four-dimensional
+ * leading limit t^2 Tr(exp(-t D^2)) is zero. No continuum curvature invariants
+ * are recovered without an additional refinement/scaling theorem. Orientability (a Hochschild cycle) and Poincar&eacute;
  * duality are not established by this class and are recorded as unimplemented in the
  * programme status rather than inferred from a green build.</p>
  */
@@ -103,9 +104,11 @@ public final class FiniteSpectralActionAudit implements Serializable {
     }
 
     /**
-     * The finite Seeley-DeWitt coefficient multiplying {@code t^n}; all equal 128 because
-     * every even power of D has trace 128.
+     * Legacy name: returns the unweighted moment Tr(D^(2n)), NOT a Taylor or
+     * continuum Seeley-DeWitt coefficient. Kept unchanged for API compatibility.
+     * Use heatTraceSeriesCoefficient for the finite Taylor coefficient.
      */
+    @Deprecated
     public Rational seeleyDeWittCoefficient(int n) {
         if (n < 0) throw new IllegalArgumentException("n must be non-negative");
         return Rational.of(dimension);

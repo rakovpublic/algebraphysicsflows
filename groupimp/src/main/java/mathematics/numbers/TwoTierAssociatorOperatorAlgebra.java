@@ -190,6 +190,50 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
                 {Rational.of(rdim),Rational.of(wdim),Rational.of(rdim*rdim),Rational.of(ternary)},
                 {Rational.of(dim),Rational.of(rank.rank()),Rational.of(rdim+wdim),Rational.of(rdim*rdim+dim)}});
     }
+    /** Compact coordinate-metric, central-J-linear operators on the common
+     * associator radical, zero on its complementary image. If graded=true,
+     * also preserve the crossed-product even/odd grading. These are ternary
+     * symmetries, NOT binary-product symmetries or selected gauge generators.
+     * The basis is u(r/2), or u(r_even/2)+u(r_odd/2), after real extension.
+     */
+    public List<RationalMatrix> compactRadicalOperators(boolean graded) {
+        boolean[] rad=associatorRadicalCoordinates();
+        List<Integer> axes=new ArrayList<>();
+        for(int i=0;i<n;i+=2) {
+            if(rad[i]!=rad[i+1]) throw new IllegalStateException("Central complex phase does not preserve radical");
+            if(rad[i]) axes.add(i);
+        }
+        // No nonzero associator output may lie in N; verify the support theorem.
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) for(int k=0;k<n;k++)
+            if(a(i,j,k)!=0 && rad[i^j^k]) throw new IllegalStateException("Associator image meets radical");
+        List<RationalMatrix> out=new ArrayList<>();
+        for(int a:axes) {
+            Rational[][] phase=blank();phase[a+1][a]=Rational.ONE;phase[a][a+1]=Rational.of(-1);out.add(new RationalMatrix(phase));
+        }
+        for(int a:axes) for(int b:axes) if(a<b && (!graded || a/64==b/64)) {
+            Rational[][] x=blank(),y=blank();
+            x[a][b]=Rational.ONE;x[a+1][b+1]=Rational.ONE;x[b][a]=Rational.of(-1);x[b+1][a+1]=Rational.of(-1);
+            y[a+1][b]=Rational.ONE;y[a][b+1]=Rational.of(-1);y[b+1][a]=Rational.ONE;y[b][a+1]=Rational.of(-1);
+            out.add(new RationalMatrix(x));out.add(new RationalMatrix(y));
+        }
+        return Collections.unmodifiableList(out);
+    }
+    private Rational[][] blank() { Rational[][] a=new Rational[n][n];for(Rational[] r:a) Arrays.fill(r,Rational.ZERO);return a; }
+    /** First exact native binary Leibniz witness [input_i,input_j,output,residual].
+     * [-1,-1,-1,0] means all native basis pairs passed, not an unchecked assertion.
+     */
+    public RationalMatrix firstBinaryLeibnizDefect(RationalMatrix x) {
+        prepare();
+        if(x.rows()!=n || x.columns()!=n) throw mathematics.core.MathFailure.invalid("128x128 operator required");
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) for(int r=0;r<n;r++) {
+            Rational v=x.get(r,i^j).multiply(Rational.of(sign(i,j)));
+            // XOR multiplication determines the unique potentially contributing coordinate.
+            int k=r^j;v=v.subtract(x.get(k,i).multiply(Rational.of(sign(k,j))));
+            k=r^i;v=v.subtract(x.get(k,j).multiply(Rational.of(sign(i,k))));
+            if(v.signum()!=0) return new RationalMatrix(new Rational[][]{{Rational.of(i),Rational.of(j),Rational.of(r),v}});
+        }
+        return new RationalMatrix(new Rational[][]{{Rational.of(-1),Rational.of(-1),Rational.of(-1),Rational.ZERO}});
+    }
     public int getDimension() { return solve().size(); }
     public boolean preservesAssociator(RationalMatrix x) { return contains(associatorModel(),x); }
     public boolean isOrdinaryDerivation(RationalMatrix x) { return contains(derivationModel(),x); }

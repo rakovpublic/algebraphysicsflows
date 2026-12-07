@@ -51,6 +51,16 @@ public final class CCDRBoxFoldGeometry implements Serializable {
         }
         return new RationalMatrix(out);
     }
+    /** Limit of volume-preserving isotropisation of each residual box.
+     * For log-lengths x_j(s)=mean(x)+s(x_j-mean(x)), s decreasing 1->0,
+     * the normalized ratio decreases to 2m independently of the removed axis.
+     * Returns I^m=(2m)^m for every axis. Thus unrestricted shape relaxation
+     * erases axis selection; it does not restore least-occupancy uniqueness.
+     */
+    public RationalVector isotropicRelaxationScores() {
+        int n=extents.dimension(),m=n-1;Rational[] out=new Rational[n];
+        Arrays.fill(out,Rational.of(2*m).pow(m));return new RationalVector(out);
+    }
     /** All exact minimizers, including ties, encoded by 0/1 indicators. */
     public RationalVector minimizers() {
         RationalMatrix s=scores(); Rational best=s.get(0,2);

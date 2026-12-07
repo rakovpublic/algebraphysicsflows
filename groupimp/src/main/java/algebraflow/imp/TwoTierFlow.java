@@ -9,6 +9,13 @@ import java.util.Collections;
 /** Uses the existing typed AlgebraFlow; no second engine or DA/O result transfer. */
 public final class TwoTierFlow {
     private TwoTierFlow() { }
+    public static IAlgebraFlow<RationalMatrix> compactRadical(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input,boolean graded) {
+        return math.flow(math.twoTierOperators,Collections.singletonList(input))
+                .performFlatAlgebraTransfer(graded?"compact-radical-j-graded":"compact-radical-j-linear");
+    }
+    public static IAlgebraFlow<RationalMatrix> binaryWitness(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input,RationalMatrix candidate) {
+        return math.flow(math.twoTierOperators,Collections.singletonList(input)).performLeftProjectionOperation("binary-leibniz-witness",candidate);
+    }
     public static IAlgebraFlow<RationalMatrix> execute(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input) {
         return math.flow(math.twoTierOperators,Collections.singletonList(input))
                 .performFlatAlgebraTransfer("associator-preservers");
