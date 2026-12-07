@@ -1,5 +1,13 @@
 # Path F — CFS–Two-Tier
 
+## Active increment — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
+
+Shared CFS spacetime progress: smooth finite simultaneous weight/operator jets, volume/trace/upper-boundedness tangents, KKT sign diagnostics and full Lagrangian Hessian, with proofs and counterexamples in `../CFS_DAO/CONSTRAINED_FINITE_VARIATIONS.md`. Directory location does not transfer a DA/O algebraic conclusion. This is not a full minimizing-measure or nonsmooth/support EL solution.
+
+IMPLEMENTED independent finite weak action: K is evaluated from this CFS system's actual fixed-support weight Hessian and acts by Kf on the actual nonassociative Dixon-Z2 fields. Exact action/quotient/product obstructions are in `../SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md`. Neither a CFS vacuum nor a physical boundary/chiral representation is selected by this tensor lift.
+
+The existing ordinary-binary four-6D-ideal obstruction excludes su(3) in Der(A) alone; the new independent-solver cross-certificate identifies the same binary space. The 282D ternary space is not identified with it: continued exact work proves it splits as gl_16(Q) direct-sum the ordinary algebra via a16D common radical and112D image. The proof and independent native certificate are in `../SM_SYNTHESIS/TWOTIER_TERNARY_LIE_SPLITTING.md`; physical compact/global selection is still not established. Next: nonsmooth/support-constrained CFS measures, physical module/descent beyond scalar lifts, operator classification and continuum control. Zero complete SM derivations; older missing-map/constraint statements are superseded only to this finite extent.
+
 CFS means Causal Fermion Systems.
 
 - **Premises:** finite n=1 CFS spectral/operator/measure inputs and the independent nonassociative Dixon–Z2 boundary, with its actual twist and grading.

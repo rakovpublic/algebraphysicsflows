@@ -1,5 +1,19 @@
 # SM_DERIVATION_PROGRESS
 
+## Active status — 2026-12-07
+
+Baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214. Baseline 1,219-test Maven verification reproduced. Current exact changes/proofs and final execution are in `docs/audit/GEMMA_PROGRESS.md` (single active checkpoint).
+
+- [x] Live source/architecture/toolchain inspected in an isolated clean clone; no remote modification.
+- [x] Constraint-compatible smooth finite CFS jets, KKT-sign diagnostics, tangent/projector/descent and Hessian implemented natively.
+- [x] Explicit finite linear tensor actions on six actual algebra-valued field spaces, with kernel/image/quotient proofs and scoped compatibility obstructions.
+- [x] Existing ordinary Two-Tier ideal obstruction independently cross-certified; separate ternary Lie algebra split as gl_16(Q) plus ordinary Der(A) using radical/image/restriction certificates. Physical compact/global selection remains open.
+- [x] Historical completion claims explicitly superseded without deleting historical evidence.
+- [ ] Six physical spacetime-to-complex-chiral-matter actions, selected gauge/global groups and continuum limits.
+- [ ] Derived spectrum/charges/chirality/generations, Higgs/vacuum, derived-spectrum full anomalies, interactions and predictions.
+
+**NOT COMPLETE.** The legacy checklist below is a retained milestone template, not an independent current ledger or evidence of completion.
+
 ## Phase A: Repository and Architecture Audit
 - [ ] Repository and Git state established
 - [ ] Maven structure and build configuration understood

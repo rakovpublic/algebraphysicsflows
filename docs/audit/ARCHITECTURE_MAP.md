@@ -1,5 +1,13 @@
 # Source-grounded native architecture map
 
+## Active checkpoint — 2026-12-07
+
+Source baseline **4e864c3e8f15de1bc2f0a521cb958c5e8153a214**, live `ccdr-derivation-audit`; initial clone clean. All sections below with earlier hashes are historical. `GEMMA_PROGRESS.md` is the active source/test checkpoint.
+
+No architecture gap requiring a rewrite was found. The current increment extends the same `CCDRFinitePathAlgebra` owner with 22 operations: 14 simultaneous CFS jet/constraint queries and 8 finite field-action queries. A further two operations extend the existing `TwoTierAssociatorRegistration`: common-radical projector and checked ternary splitting certificate, returning Mat(Q). Total added native queries: 24, with no additional owner or execution layer. New supporting carriers `CFSConstraintAnalysis` and `FiniteAlgebraFieldAction` are constructed by the original carrier helper and installed in the original MathTool. Scalar, flat, custom-member, second-result and mixed-result operations use the existing registration helpers/interfaces and typed AlgebraFlow. Results reuse Q, Vec(Q), Mat(Q), Affine(Q), Boolean; native O(Q)/Dixon products and RationalOperatorDescent remain authoritative.
+
+The tensor action is an explicit **linear** action on actual algebra-valued fields, not a second mathematical framework or a physical gauge derivation. Constraint diagnostics do not claim a minimizing CFS universal measure. Focused tests exercise every new native query; the original catalog/registration tests remain intact.
+
 ## Current mandate increment
 
 Current source baseline: remote `ccdr-derivation-audit` at `bb4985b8af0776ab3cce6222fe27faa2a4193e85`, inspected in a fresh clean clone. The older baseline below is historical. Direct source inspection confirmed the existing native integration; another framework/refactoring layer was neither needed nor introduced.

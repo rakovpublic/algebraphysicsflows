@@ -496,7 +496,9 @@ public class ConcreteAlgebrasTest {
             }
             if(algebra==math.daoModules || algebra==math.twoTierOperators || algebra==math.ccdrFinitePaths) {
                 count+=algebra.operations().size();
-                continue; // All newly added operations are exercised by DAOJointModuleExactTest, TwoTierAssociatorExactTest and FiniteSpacetimeExactTest.
+                continue; // Focused complete examples: DAOJointModuleExactTest, TwoTierAssociatorExactTest,
+                // FiniteSpacetimeExactTest, MandateFiniteDynamicsExactTest, CFSConstrainedExactTest,
+                // FiniteAlgebraFieldActionExactTest. Every added operation has native item/flow coverage.
             }
             if(algebra==math.octonions || algebra==math.quaternions || algebra==math.twistedLattice || algebra==math.cyclotomics) {
                 count+=algebra.operations().size();

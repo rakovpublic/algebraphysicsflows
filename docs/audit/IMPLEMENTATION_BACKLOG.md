@@ -1,5 +1,21 @@
 # Implementation backlog
 
+## Active queue — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
+
+The queue below this section is retained as history. Do not restart completed exact finite kernels, CDT strip counts or incidence inversion.
+
+Completed this session: simultaneous CFS weight/operator S,B,V,T jets; active-constraint Jacobian, exact tangent/projector/descent, sign-aware KKT and full Lagrangian Hessian; weak tensor actions on the actual six finite field spaces, exact unit/product/Leibniz obstructions and supplied-map descent; cross-certification of the two ordinary Two-Tier solvers; structural splitting of the 282D ternary algebra as gl_16(Q) plus ordinary Der(A) using the 16D radical/112D image/faithful-restriction certificates; portable checksum-pinned JDK17/Maven bootstrap and environment entrypoint.
+
+1. **Primary CDT:** justify a physical ensemble, dynamics and refinement beyond the optional 1+1 strip model. The finite cochain tensor action is explicit but not physical Weyl matter or a controlled spinor/continuum action.
+2. **Six physical actions:** choose and derive a nontrivial module/connection or other structure beyond scalar tensor lifts. The proved sitewise-derivation obstruction excludes naive identification of nonzero geometric mixing with internal ordinary derivations of a pointwise algebra. No all-constructions no-go is claimed.
+3. **CFS next concrete computation:** extend the constrained finite analysis to discriminant/rank strata and one-sided atom insertion/removal, then search for a constrained stationary/minimizing measure with valid critical-cone and support tests. Current smooth positive chart is not a vacuum solver; equality stationarity can fail kappa>=0.
+4. **CST:** order-specific differential/dynamical kernel selection, manifold approximation and continuum control remain open; skew-link tensor action does not select them.
+5. **Two-Tier:** do not repeat already existing ordinary binary ideal decomposition. New cross-certificate ties it to the independent full binary kernel. Gauge selection inside Der(A) alone cannot supply su(3). The **282D ternary** space is now structurally split as gl_16(Q) direct-sum the ordinary 26D algebra; see `TWOTIER_TERNARY_LIE_SPLITTING.md`. Remaining: derive admissible metric/complex/grading constraints and physical compact/global representation selection. Its free gl_16 block is not automatically a gauge group or a Weyl generation.
+6. **DA/O:** complete rational module decomposition/multiplicity selection and physical complex chiral structure. The kinematic O(Q)^N field space does not select the familiar SM generation.
+7. **Downstream physics:** all six paths still lack a derived physical spectrum/charges/chirality, generations, global gauge group, Higgs/vacuum, full derived-spectrum anomaly tensors, interactions and parameter predictions. Do not insert comparison spectra to fill these gaps.
+
+Current build/test evidence and exact resume files: `GEMMA_PROGRESS.md`. Source/toolchain operations remain native; no remote actions are authorized or performed.
+
 ## Current mandate increment and immediate dependencies
 
 Baseline `bb4985b8af0776ab3cce6222fe27faa2a4193e85`. Completed a specified conditional 1+1 rooted-strip transfer/time-blocking calculation, exact tail controls, causal-set incidence inversion, correction of the CFS boundedness functional and smooth-branch operator variations, all as existing native operations. This does **not** complete the physical CDT dynamics/continuum items below. The old CFS operator-variation task is now partial rather than entirely absent: regular unconstrained first/second directional derivatives exist; constrained/nonsmooth variations remain open.

@@ -1,5 +1,11 @@
 # Path D — CDT–Two-Tier
 
+## Active increment — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
+
+IMPLEMENTED finite weak action from this path's CDT cochain Hodge-Dirac K to fields in the **actual** 128D Dixon-Z2 algebra: Kf. This retains the boundary's nonassociative product and is not a twisted-bulk multiplicative map. Native unit/product residuals prove nonzero scalar mixing is not an ordinary or ternary algebra derivation; quotient descent requires the checked invariant kernel. Proofs and the independent six definitions: `../SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md`.
+
+Documentation correction: existing binary Lie analysis already gives a 2D centre plus four 6D ideals, excluding su(3) inside ordinary Der(A); the new independent-solver cross-certificate ties that result to the full binary kernel. A further independent tensor calculation now splits the 282D ternary space as gl_16(Q) direct-sum the ordinary algebra, using the exact 16D radical/112D image and faithful-restriction certificate. Proof/native evidence: `../SM_SYNTHESIS/TWOTIER_TERNARY_LIE_SPLITTING.md`. This is not compact/global physical selection or a derived Weyl representation. Next: justify CDT dynamics/refinement and a selected physical module/action beyond kinematic tensoring, while classifying admissible enlarged operator structures separately. No DA/O matter result is transferred. Zero complete SM derivations; older missing-map statements concern the physical action, not this finite weak lift.
+
 - **Premises:** actual finite CDT inputs and the independently defined nonassociative Dixon–Z2 boundary. The associative twisted bulk and additive boundary fold remain distinct.
 - **Completed finite mathematics:** separate exact binary/ternary operator constraints, intersection, bracket closure and supplied-quotient descent; finite CDT cochain identities. New rooted-strip dynamics are a shared **spacetime** primitive, proved in `../CDT_DAO/ROOTED_STRIP_TRANSFER.md`; that directory location does not make them a DA/O algebra theorem or transfer an algebraic representation.
 - **Implementation:** `RationalDixonZ2`, `TwoTierAssociatorOperatorAlgebra`, `RationalOperatorDescent`, `CDTStripTransfer`, existing `TwoTierAssociatorRegistration` and `CCDRFinitePathAlgebra`.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "AlgebraPhysicsFlows mathematical coverage",
   "baseline_commit": "ef1a9a548aea4ea75fc98d6798952f373de48da9",
-  "survey_date": "2026-12-06",
+  "survey_date": "2026-12-07",
   "scope": "An initial, explicitly scoped survey and tested implementation. Not a census of all mathematics and not a proof of universality.",
   "classification_basis": "Representation status applies only to each record's explicit scope. Catalog-only rows are initial triage, not established minimality results. Native registrations use Algebra and the existing operations interfaces; the optional Domain/Structure prototype does not execute those registrations. Implementation, empirical testing and mathematical proof are independent axes.",
   "sources": [
@@ -25317,7 +25317,7 @@
       "operation_signature": null,
       "arity": null,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -25329,13 +25329,21 @@
       "implementation_paths": [
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -25361,7 +25369,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -80751,6 +80759,146 @@
       "legacy_operation_interface": "ITransferOperation"
     },
     {
+      "id": "concrete-operation.TwoTierTensorOperators.associator-radical-projector",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierTensorOperators.associator-radical-projector",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "TwoTierTensorOperators",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "TwoTierTensorOperators -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification; native operation TwoTierTensorOperators.associator-radical-projector",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Exact common all-slot radical of the ternary tensor. XOR support proves completeness; the result is the coordinate projector, not a physical matter projection."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "TwoTierTensorOperators.associator-radical-projector",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "associator-radical-projector",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.TwoTierTensorOperators.associator-splitting-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "TwoTierAssociatorRegistration",
+      "concept": "TwoTierTensorOperators.associator-splitting-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "TwoTierTensorOperators",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "TwoTierTensorOperators -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification; native operation TwoTierTensorOperators.associator-splitting-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Requires radical/image complement, faithful ordinary restriction to the image and ternaryDim=radDim^2+ordinaryDim. Checked outputs certify gl(radical) plus the restricted ordinary Lie algebra; no gauge selection or global compact group follows."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java",
+        "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/TwoTierAssociatorRegistration.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "TwoTierTensorOperators.associator-splitting-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "associator-splitting-certificate",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
       "id": "concrete-operation.CCDRFinitePath.analyze",
       "mathematical_area": "Concrete MathTool algebras",
       "subfield": "CCDRFinitePathAlgebra",
@@ -80763,7 +80911,7 @@
       "operation_signature": "CCDRFinitePath -> CCDRFinitePathResult",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.analyze",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.analyze",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80777,13 +80925,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -80809,7 +80965,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -80835,7 +80991,7 @@
       "operation_signature": "CCDRFinitePath -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.finite-operator",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.finite-operator",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80849,13 +81005,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -80881,7 +81045,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -80907,7 +81071,7 @@
       "operation_signature": "SuppliedAffineRGMap -> Affine(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.rg-fixed-points",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-fixed-points",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80921,13 +81085,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -80953,7 +81125,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -80979,7 +81151,7 @@
       "operation_signature": "SuppliedAffineRGMap -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.rg-jacobian",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-jacobian",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80993,13 +81165,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81025,7 +81205,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81051,7 +81231,7 @@
       "operation_signature": "SuppliedAffineRGMap x Vec(Q) -> Vec(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.rg-step",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-step",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81065,13 +81245,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81097,7 +81285,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81123,7 +81311,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-transfer",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-transfer",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81136,13 +81324,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81168,7 +81364,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81194,7 +81390,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-blocked-transfer",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-blocked-transfer",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81207,13 +81403,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81239,7 +81443,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81265,7 +81469,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-balance-metric",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-balance-metric",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81278,13 +81482,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81310,7 +81522,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81336,7 +81548,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-row-tails",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-row-tails",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81349,13 +81561,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81381,7 +81601,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81407,7 +81627,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-two-step-tail-bounds",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-two-step-tail-bounds",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81420,13 +81640,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81452,7 +81680,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81478,7 +81706,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.strip-one-coupling-residual",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-one-coupling-residual",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81491,13 +81719,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81523,7 +81759,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81549,7 +81785,7 @@
       "operation_signature": "CSTIncidenceCalculus -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.cst-zeta",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-zeta",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81562,13 +81798,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81594,7 +81838,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81620,7 +81864,7 @@
       "operation_signature": "CSTIncidenceCalculus -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.cst-mobius",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-mobius",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81633,13 +81877,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81665,7 +81917,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81691,7 +81943,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.cfs-operator-first-variation",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-first-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81704,13 +81956,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81736,7 +81996,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81762,7 +82022,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied; native operation CCDRFinitePath.cfs-operator-second-variation",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-second-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81775,13 +82035,21 @@
         "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
         "groupimp/src/main/java/operations/simple/TransferOperation.java",
         "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
-        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
       ],
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
         "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
-        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -81807,7 +82075,7 @@
         "generated_by_model": "GPT-6.1 Sol",
         "reviewed_by": null,
         "version": "2",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "assumptions": [
           "Classification is scoped; passing tests do not prove laws."
         ],
@@ -81819,6 +82087,1767 @@
       "runtime_catalog": "ConcreteMathematics",
       "legacy_operation_name": "CCDRFinitePath.cfs-operator-second-variation",
       "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-boundedness-first-variation",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-boundedness-first-variation",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSOperatorVariation",
+      "domain_B": null,
+      "domain_C": "Q",
+      "operation_signature": "CFSOperatorVariation -> Q",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-first-variation",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Simultaneous straight-line weight/operator tangent; strictly indefinite support, nonzero positive-pair discriminants. Correct square of spectral weight."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-boundedness-first-variation",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-boundedness-first-variation",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-boundedness-second-variation",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-boundedness-second-variation",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSOperatorVariation",
+      "domain_B": null,
+      "domain_C": "Q",
+      "operation_signature": "CFSOperatorVariation -> Q",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-second-variation",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Same certified chart; includes weight/operator cross terms, not only a fixed-weight Hessian."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-boundedness-second-variation",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-boundedness-second-variation",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-volume-first-variation",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-volume-first-variation",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSOperatorVariation",
+      "domain_B": null,
+      "domain_C": "Q",
+      "operation_signature": "CFSOperatorVariation -> Q",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-volume-first-variation",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Sum of supplied weight tangents; zero weights require zero weight tangent for a two-sided chart."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-volume-first-variation",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-volume-first-variation",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-trace-first-variation",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-trace-first-variation",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSOperatorVariation",
+      "domain_B": null,
+      "domain_C": "Q",
+      "operation_signature": "CFSOperatorVariation -> Q",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-first-variation",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Derivative of sum w_i tr(x_i), including both weight and operator terms."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-trace-first-variation",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-trace-first-variation",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-trace-second-variation",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-trace-second-variation",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSOperatorVariation",
+      "domain_B": null,
+      "domain_C": "Q",
+      "operation_signature": "CFSOperatorVariation -> Q",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-second-variation",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Twice sum dw_i tr(v_i); need not vanish in simultaneous variations."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-trace-second-variation",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-trace-second-variation",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-constraint-gradients",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-constraint-gradients",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSConstraintAnalysis",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "CFSConstraintAnalysis -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-gradients",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Rows dS,dVolume,dTrace,dBoundedness in per-atom (weight,x00,x01=x10,x11) coordinates. Positive weights, indefinite operators, nonzero pair discriminants, feasible supplied bound."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-constraint-gradients",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-constraint-gradients",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-constraint-jacobian",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-constraint-jacobian",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSConstraintAnalysis",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "CFSConstraintAnalysis -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-jacobian",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Volume/trace rows, plus boundedness only when its upper bound is active. Not the full inequality tangent cone."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-constraint-jacobian",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-constraint-jacobian",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-tangent-projector",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-tangent-projector",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSConstraintAnalysis",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "CFSConstraintAnalysis -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-projector",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "I-C^+ C in the declared coordinate metric. Linearized two-sided tangent; straight lines need not be feasible curves."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-tangent-projector",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-tangent-projector",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-descent-direction",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-descent-direction",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSConstraintAnalysis",
+      "domain_B": null,
+      "domain_C": "Vec(Q)",
+      "operation_signature": "CFSConstraintAnalysis -> Vec(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-descent-direction",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Minus the tangent-projected action gradient; feasible curve descent follows only with independent active constraint gradients."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-descent-direction",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-descent-direction",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-stationary-multipliers",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-stationary-multipliers",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSConstraintAnalysis",
+      "domain_B": null,
+      "domain_C": "Affine(Q)",
+      "operation_signature": "CFSConstraintAnalysis -> Affine(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-stationary-multipliers",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Full affine solution set C^T lambda=-grad S. Empty is nonstationarity. Active boundedness multiplier sign must be checked separately."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-stationary-multipliers",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-stationary-multipliers",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-constraint-regular",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-constraint-regular",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSConstraintAnalysis",
+      "domain_B": null,
+      "domain_C": "Boolean",
+      "operation_signature": "CFSConstraintAnalysis -> Boolean",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-regular",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Full row rank of active constraint Jacobian (LICQ), not Bernard-Finster's different regular-measure definition."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-constraint-regular",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-constraint-regular",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-tangent-basis",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-tangent-basis",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSConstraintAnalysis",
+      "domain_B": null,
+      "domain_C": "Vec(Q)",
+      "operation_signature": "CFSConstraintAnalysis -> List(Vec(Q))",
+      "arity": 1,
+      "scalar_or_flat": "LIST",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-basis",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Complete finite rational basis of ker C, preserving ordered vector-list semantics, including empty lists.",
+        "Finite ordered wrapped results; duplicates and empty lists are retained."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferFlatOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/flat/TransferFlatOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-tangent-basis",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-tangent-basis",
+      "legacy_operation_interface": "ITransferFlatOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-kkt-multiplier",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-kkt-multiplier",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSConstraintAnalysis",
+      "domain_B": "Vec(Q)",
+      "domain_C": "Boolean",
+      "operation_signature": "CFSConstraintAnalysis x Vec(Q) -> Boolean",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-kkt-multiplier",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Checks exact stationarity, multiplier dimension and active upper-bound kappa>=0. Not sufficiency or full measure/support stationarity."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "IUnsafeOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/MixedOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-kkt-multiplier",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-kkt-multiplier",
+      "legacy_operation_interface": "IUnsafeOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cfs-lagrangian-hessian",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cfs-lagrangian-hessian",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CFSConstraintAnalysis",
+      "domain_B": "Vec(Q)",
+      "domain_C": "Mat(Q)",
+      "operation_signature": "CFSConstraintAnalysis x Vec(Q) -> Mat(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-lagrangian-hessian",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Full Hessian of S+lambdaV V+lambdaT Trace+kappa B by exact polarization, for any correctly sized multiplier. Minimum interpretation needs KKT/qualification and critical-cone checks."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "IUnsafeOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/MixedOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cfs-lagrangian-hessian",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cfs-lagrangian-hessian",
+      "legacy_operation_interface": "IUnsafeOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.field-action-kernel",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.field-action-kernel",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "FiniteAlgebraFieldAction",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-kernel",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "CDT cochain Hodge-Dirac, CST skew link, or CFS fixed-support weight Hessian. Distinct source objects; no physical selection theorem."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.field-action-kernel",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.field-action-kernel",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.field-action-leibniz-residuals",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.field-action-leibniz-residuals",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "FiniteAlgebraFieldAction",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-leibniz-residuals",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "All site-unit Leibniz residuals of K tensor id_A. Their vanishing is equivalent to K=0, not an approximate test."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.field-action-leibniz-residuals",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.field-action-leibniz-residuals",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.field-action-product-residuals",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.field-action-product-residuals",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "FiniteAlgebraFieldAction",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-product-residuals",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "All site-unit multiplicativity residuals. Vanishing iff each row is zero or selects one input coordinate with coefficient one."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.field-action-product-residuals",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.field-action-product-residuals",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.field-action-unit-preserved",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.field-action-unit-preserved",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "FiniteAlgebraFieldAction",
+      "domain_B": null,
+      "domain_C": "Boolean",
+      "operation_signature": "FiniteAlgebraFieldAction -> Boolean",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-unit-preserved",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Every kernel row sums to one. Separate from multiplicativity, invertibility and physical gauge interpretation."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.field-action-unit-preserved",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.field-action-unit-preserved",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.field-action-metric-skew-residual",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.field-action-metric-skew-residual",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "FiniteAlgebraFieldAction",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-metric-skew-residual",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "K+K^T for the declared standard coordinate metric, not a derived physical inner product."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.field-action-metric-skew-residual",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.field-action-metric-skew-residual",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.field-action-apply",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.field-action-apply",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "FiniteAlgebraFieldAction",
+      "domain_B": "Mat(Q)",
+      "domain_C": "Mat(Q)",
+      "operation_signature": "FiniteAlgebraFieldAction x Mat(Q) -> Mat(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-apply",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "N by 8 octonion or N by 128 actual Dixon-Z2 field coordinates. Linear action Kf is NOT octonion/Dixon multiplication."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ILeftProjectionOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.field-action-apply",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.field-action-apply",
+      "legacy_operation_interface": "ILeftProjectionOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.field-action-linear-descent",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.field-action-linear-descent",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "FiniteAlgebraFieldAction",
+      "domain_B": "Mat(Q)",
+      "domain_C": "Mat(Q)",
+      "operation_signature": "FiniteAlgebraFieldAction x Mat(Q) -> Mat(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-linear-descent",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "F must have matching source dimension; existing exact solver enforces FX ker F=0 and barX F=FX. Unique only if F is surjective; F need not preserve products."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ILeftProjectionOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.field-action-linear-descent",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.field-action-linear-descent",
+      "legacy_operation_interface": "ILeftProjectionOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.field-action-with-kernel",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.field-action-with-kernel",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "FiniteAlgebraFieldAction",
+      "domain_B": "Mat(Q)",
+      "domain_C": "FiniteAlgebraFieldAction",
+      "operation_signature": "FiniteAlgebraFieldAction x Mat(Q) -> FiniteAlgebraFieldAction",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-with-kernel",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Supplied square replacement kernel of identical dimension and retained path/algebra context. Does not derive a new geometric operator."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ICustomMemberOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/CustomMemberOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.field-action-with-kernel",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.field-action-with-kernel",
+      "legacy_operation_interface": "ICustomMemberOperation"
     },
     {
       "id": "concrete-operation.Q(zeta_12).add",
@@ -181015,8 +183044,13 @@
       ],
       "supported_operations": [
         "Boolean.to-rational",
+        "CCDRFinitePath.cfs-boundedness-first-variation",
+        "CCDRFinitePath.cfs-boundedness-second-variation",
         "CCDRFinitePath.cfs-operator-first-variation",
         "CCDRFinitePath.cfs-operator-second-variation",
+        "CCDRFinitePath.cfs-trace-first-variation",
+        "CCDRFinitePath.cfs-trace-second-variation",
+        "CCDRFinitePath.cfs-volume-first-variation",
         "CCDRFinitePath.strip-one-coupling-residual",
         "DixonZ2(Q).embed-rational",
         "DixonZ2(Q).to-rational",
@@ -181410,6 +183444,9 @@
         "Boolean.to-twisted-lattice",
         "Boolean.xor",
         "Boolean.zero",
+        "CCDRFinitePath.cfs-constraint-regular",
+        "CCDRFinitePath.cfs-kkt-multiplier",
+        "CCDRFinitePath.field-action-unit-preserved",
         "ChainCone.equal",
         "ChainCone.is-acyclic",
         "ChainConeMap.equal",
@@ -183328,6 +185365,10 @@
         "Affine(Q).minimum-norm",
         "Affine(Q).particular",
         "Affine(Q).solve",
+        "CCDRFinitePath.cfs-descent-direction",
+        "CCDRFinitePath.cfs-kkt-multiplier",
+        "CCDRFinitePath.cfs-lagrangian-hessian",
+        "CCDRFinitePath.cfs-tangent-basis",
         "CCDRFinitePath.rg-step",
         "DixonZ2(Q).from-vector",
         "DixonZ2(Q).to-vector",
@@ -183424,8 +185465,19 @@
       "supported_operations": [
         "Affine(Q).least-squares",
         "Affine(Q).solve",
+        "CCDRFinitePath.cfs-constraint-gradients",
+        "CCDRFinitePath.cfs-constraint-jacobian",
+        "CCDRFinitePath.cfs-lagrangian-hessian",
+        "CCDRFinitePath.cfs-tangent-projector",
         "CCDRFinitePath.cst-mobius",
         "CCDRFinitePath.cst-zeta",
+        "CCDRFinitePath.field-action-apply",
+        "CCDRFinitePath.field-action-kernel",
+        "CCDRFinitePath.field-action-leibniz-residuals",
+        "CCDRFinitePath.field-action-linear-descent",
+        "CCDRFinitePath.field-action-metric-skew-residual",
+        "CCDRFinitePath.field-action-product-residuals",
+        "CCDRFinitePath.field-action-with-kernel",
         "CCDRFinitePath.finite-operator",
         "CCDRFinitePath.rg-jacobian",
         "CCDRFinitePath.strip-balance-metric",
@@ -183508,6 +185560,8 @@
         "Tensor(Q).to-matrix",
         "TwoTierTensorOperators.associator-image",
         "TwoTierTensorOperators.associator-preservers",
+        "TwoTierTensorOperators.associator-radical-projector",
+        "TwoTierTensorOperators.associator-splitting-certificate",
         "TwoTierTensorOperators.intersection",
         "TwoTierTensorOperators.ordinary-derivations"
       ],
@@ -183562,6 +185616,7 @@
         "Affine(Q).minimum-norm",
         "Affine(Q).particular",
         "Affine(Q).solve",
+        "CCDRFinitePath.cfs-stationary-multipliers",
         "CCDRFinitePath.rg-fixed-points"
       ],
       "invariants": [

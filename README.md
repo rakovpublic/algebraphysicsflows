@@ -1,4 +1,14 @@
-> **SM mandate delivery:** see the [executive research report](docs/audit/EXECUTIVE_RESEARCH_REPORT.md), [current reproducibility guide](docs/audit/MANDATE_REPRODUCIBILITY.md), and [six-path mathematical synthesis](docs/derivations/SM_SYNTHESIS/COMPLETE_STANDARD_MODEL_MATHEMATICAL_DERIVATION.md). Full Maven verification: **1,219 tests, zero failures/errors/skips**. This is a verified finite-mathematics increment, **not a complete Standard Model derivation**. The CFS boundedness correction supersedes historical numerical values in older records.
+> **Current SM research delivery — 2026-12-07:** baseline `4e864c3e8f15de1bc2f0a521cb958c5e8153a214`; final Maven **1,232 tests, zero failures/errors/skips** (147 reports), Python26 passed. The historical1,219-test baseline was independently reproduced. See the [executive report](docs/audit/EXECUTIVE_RESEARCH_REPORT.md), [reproduction guide](docs/audit/MANDATE_REPRODUCIBILITY.md), [current checkpoint](docs/audit/GEMMA_PROGRESS.md), and [six-path synthesis](docs/derivations/SM_SYNTHESIS/COMPLETE_STANDARD_MODEL_MATHEMATICAL_DERIVATION.md). **NOT COMPLETE:** exact finite progress is not a physical Standard Model derivation. New work: constrained CFS diagnostics, six weak tensor actions and product obstructions, and the proved Two-Tier ternary Lie splitting `gl_16(Q) direct-sum Der(A)`.
+
+### Reproducible Java/Maven toolchain (Linux x86_64)
+
+```bash
+bash tools/bootstrap-java.sh  # checksum-pinned Temurin17.0.21.1+2 and Maven3.9.11
+source tools/java-env.sh      # sets JAVA_HOME and PATH explicitly
+mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify
+```
+
+The source ZIP includes the bootstrap, source patch, verified built JAR and evidence, not downloaded JDK/Maven binaries. Default executable runtime location is `/tmp/ccdr-java-toolchain`; override CCDR_TOOLCHAIN_HOME if needed. Network access is needed only to provision missing tools/dependencies. Java8 bytecode target is retained; runtime testing used JDK17. Historical scientific completion claims in older reports are explicitly withdrawn/superseded by the current NOT COMPLETE synthesis.
 
 This framework designed for math modelling and analysis. It's based on group theory (https://en.wikipedia.org/wiki/Group_theory) and my expirience with big data tools. You can read about key concepts and how to use in manual.
 

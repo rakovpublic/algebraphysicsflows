@@ -1,5 +1,65 @@
 # Implementation handoff / progress checkpoint
 
+## ACTIVE CHECKPOINT — 2026-12-07
+
+### Source and provenance (source of truth)
+
+- Repository: https://github.com/rakovpublic/algebraphysicsflows; live target branch `ccdr-derivation-audit` verified by `git ls-remote`.
+- Input/current Git HEAD: **4e864c3e8f15de1bc2f0a521cb958c5e8153a214**; parent bb4985b8af0776ab3cce6222fe27faa2a4193e85. Initial fresh clone clean. This HEAD contains the parent's previously delivered increment; old bb4985b baseline references describe that historical input, not today's HEAD.
+- Work is isolated in the output-folder clone; no user checkout overwritten, no commit, push, merge, reset or remote change performed. Source changes are uncommitted. The ZIP is a full snapshot of this baseline plus local changes, not a newly committed release.
+- Baseline Maven was launched before source edits; its production/test compilation used the unchanged baseline. It reproduced **1,219 tests, 0 failures/errors/skips, 145 XML reports**, `BUILD SUCCESS`, 14:09 min, completed 2026-12-07 07:02:37 UTC. Baseline log/XML are preserved separately before changed-source execution.
+
+### Current mathematical implementation (not physical completion)
+
+1. Extended `CFSCausalActionVariation` to simultaneous weight/operator S,B,V,T jets with mixed terms, retaining fixed-weight API.
+2. Added `CFSConstraintAnalysis`: active Jacobian, exact complete tangent/projector/descent, affine stationary multipliers, sign-aware upper-bound KKT test, full polarized Lagrangian Hessian. Smooth positive-weight chart only; no minimizer/continuum/support-insertion claim.
+3. Added `FiniteAlgebraFieldAction`: explicit finite weak tensor actions on O(Q) or actual Dixon-Z2 fields using each path's CDT cochain, CST order-link or CFS weight-Hessian source. All product/Leibniz unit residuals, metric-skew residual, exact scalar action and kernel-invariant supplied-map descent execute natively.
+4. Proved a precise obstruction: nonzero scalar mixing is not an ordinary derivation of the pointwise field algebra; actual nonzero associator witnesses similarly exclude scalar ternary derivations. Multiplicative unital invertible scalar lifts are only permutations. These are not global no-go theorems for all six paths.
+5. Added independent-kernel cross-certificate to `TwoTierAssociatorExactTest`: presentation-based ordinary basis lies in the full binary kernel, is independent and has equal dimension. Existing four-6D-ideal obstruction consequently applies to that same binary space; no ternary classification inferred.
+6. Continued to the next independent algebra task: computed the 16D common associator radical N complementary to the 112D image W, checked faithful 26D ordinary restriction to W and the 282=256+26 dimension certificate, proving the ternary Lie algebra is gl_16(Q) direct-sum the ordinary derivation algebra. New native projector/splitting queries and exhaustive block/radical/negative checks are in `TwoTierAssociatorExactTest`; proof in `TWOTIER_TERNARY_LIE_SPLITTING.md`. This does not select a compact physical gauge algebra.
+7. All **24** added queries use existing `CCDRFinitePathAlgebra` (22) and `TwoTierAssociatorRegistration` (2), original carrier/registration/MathTool/typed-flow contracts and existing rational types. No second registry/executor or replacement native algebra introduced.
+8. Reconciled withdrawn historical physical-completion report and old action queue; updated six independent status records and synthesis. Full required synthesis remains **NOT COMPLETE**.
+
+### Toolchain
+
+Temurin JDK **17.0.21.1+2**, Maven **3.9.11** found and executed at `/tmp/ccdr-java-toolchain/{jdk,maven}`. JAVA_HOME and PATH are explicitly set, not assumed. Added pinned checksum-verified `tools/bootstrap-java.sh` and sourceable `tools/java-env.sh`. Persistent sandbox setup is recorded by `cos-install manual` in `apps/ccdr-research-toolchain/setup/install.sh` and reruns on new sandboxes. Workspace storage is noexec, so runtimes deliberately execute in /tmp; portable scripts survive and recreate them. No system packages or manual javac replacement. Source/target Java8 unchanged; tests run JDK17, not actual JDK8.
+
+### Changed-source verification
+
+**FINAL clean verify: BUILD SUCCESS, exit0; 1,232 tests, 0 failures, 0 errors, 0 skipped across147 Surefire XML reports.** Completed2026-12-07 07:31:27 UTC, elapsed09:28. This includes13 added Java methods (6 CFS,5 field-action,2 Two-Tier cross/splitting checks); the TwoTierAssociatorExactTest's8 methods all passed. Native runtime catalog1995 operations/83 owners; scoped coverage2485 concepts. Python26 tests passed;104 independent reference fixtures passed. Catalog/coverage checks and Git whitespace check passed.
+
+The final full run used `/tmp/ccdr-current-verification/groupimp/pom.xml` to avoid slow mounted-storage compilation. SHA256 comparisons of **568 production/test/resource/POM/tool/metadata files** show zero mismatches with the delivered source, including the exact runtime manifest. All562 production class files have Java major52. The built JAR is included under `delivery/`; all final logs/XML and the source-identity manifest are in `docs/audit/evidence/2026-12-07/`.
+
+Actual authoritative commands:
+
+```bash
+source tools/java-env.sh
+mvn -B -f /tmp/ccdr-current-verification/groupimp/pom.xml -DargLine=-Xmx2g clean verify
+python3 /tmp/ccdr-current-verification/tools/sync_native_catalog.py --check
+python3 /tmp/ccdr-current-verification/tools/coverage.py --check
+python3 -m unittest discover -v -s /tmp/ccdr-current-verification/tools -p 'test_*.py'
+python3 /tmp/ccdr-current-verification/tools/generate_reference_fixtures.py --check
+git diff --check
+```
+
+Focused corrected CFS/field-action/legacy tests:19 passed before the final two ternary operations were added; final full execution covers all24 new operations. An initial focused failure exposed incorrect use of the native octonion pure-imaginary7-vector conversion for full8-coordinate fields; it was fixed using the existing constructor/accessors and the failure retained in evidence. Workspace development attempts interrupted by time limits and an obsolete intermediate full run superseded by the final ternary increment are clearly labelled, not claimed as successful builds. Existing Log4j mismatch warnings/legacy fixture output remain visible; none establishes new physical predictions. No tests weakened or deleted.
+
+### Durable resume point / blockers
+
+Zero physical SM derivations complete. Read first:
+
+- `docs/derivations/SM_SYNTHESIS/COMPLETE_STANDARD_MODEL_MATHEMATICAL_DERIVATION.md` and `FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md`;
+- `docs/derivations/CFS_DAO/CONSTRAINED_FINITE_VARIATIONS.md`;
+- production `CFSCausalActionVariation`, `CFSConstraintAnalysis`, `FiniteAlgebraFieldAction`, native `CCDRFinitePathAlgebra`;
+- tests `CFSConstrainedExactTest`, `FiniteAlgebraFieldActionExactTest`, cross-certificate in `TwoTierAssociatorExactTest`;
+- this checkpoint's current evidence and `IMPLEMENTATION_BACKLOG.md`.
+
+Next concrete mathematics: primary CDT physical ensemble/dynamics/refinement selection; CFS nonsmooth spectral/rank strata and one-sided support insertion/removal, constrained stationarity/critical cones and a validated minimizing measure; physical representation/module/connection selection beyond scalar lifts separately for all six routes. CST continuum/differential kernel, DA/O decomposition/multiplicities and Two-Tier admissible compact/global physical selection remain unresolved. The finite ternary Lie splitting itself is now proved from checked radical/image/restriction certificates; do not restart it as absent. The existing ordinary Two-Tier su(3) obstruction must not be forgotten or reversed. Missing spectrum, hypercharge/chirality/generations/Higgs/anomalies/interactions/parameters cannot be inferred from successful finite tests. Not all possible future continuations have been exhausted or proved impossible.
+
+---
+
+## HISTORICAL RECORDS BELOW (not current source/test claims)
+
 ## Current mandate delivery — 2026-12-06
 
 ### Actual repository state

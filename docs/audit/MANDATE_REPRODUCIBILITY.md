@@ -1,5 +1,51 @@
 # Mandate increment: reproducibility and evidence
 
+## ACTIVE reproducibility guide — 2026-12-07
+
+Current baseline **4e864c3e8f15de1bc2f0a521cb958c5e8153a214**, parent bb4985b8af0776ab3cce6222fe27faa2a4193e85. Older sections below describe historical deliveries. `GEMMA_PROGRESS.md` is the single active source/test checkpoint; `evidence/2026-12-07/` contains current logs, separate baseline/final XML and source hashes.
+
+From the extracted project root, in bash on Linux x86_64:
+
+```bash
+bash tools/bootstrap-java.sh
+source tools/java-env.sh
+java -version
+mvn -version
+MAVEN_OPTS=-Xmx2g mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify
+python3 tools/sync_native_catalog.py --check
+python3 tools/coverage.py --check
+python3 -m unittest discover -s tools -p 'test_*.py'
+python3 tools/generate_reference_fixtures.py --check
+git diff --check  # in a Git checkout; ZIP intentionally omits .git
+```
+
+The bootstrap pins Temurin17.0.21.1+2 and Maven3.9.11 with embedded official SHA256/SHA512 digests; downloads require public HTTPS/network access. Runtime binaries are **not bundled** in the source ZIP. Set CCDR_TOOLCHAIN_HOME to choose a runtime location; default /tmp/ccdr-java-toolchain avoids this sandbox's noexec workspace. Existing verified executables are reused. The sandbox also records this setup through `cos-install manual` for restoration. Source/target1.8 remains unchanged; JDK8 runtime compatibility is not asserted.
+
+Focused tests:
+
+```bash
+mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g \
+ -Dtest=CFSConstrainedExactTest,FiniteAlgebraFieldActionExactTest,MandateFiniteDynamicsExactTest test
+```
+
+The full Two-Tier exact tests can take more than ten minutes. Source verification may use a byte-identical /tmp copy to avoid slow mounted-storage compilation; evidence includes a hash equality check against the deliverable production/test sources, POM and runtime manifest. Do not treat partially compiled or interrupted runs as successes. Baseline 1,219 tests were preserved separately before any report overwrite.
+
+New source/test map:
+
+| Production | Independent/native checks |
+|---|---|
+| Extended CFSCausalActionVariation | CFSConstrainedExactTest degree-six interpolation on both spectral branches; legacy MandateFiniteDynamicsExactTest retained |
+| CFSConstraintAnalysis | Active/slack bounds, exact tangent/projector/descent, multiplier sign counterexample, Hessian polarization, invalid chart/dimensions and native queries |
+| FiniteAlgebraFieldAction | Six route-specific sources, actual O/Dixon products/nonassociativity, complete unit residuals, 81 small scalar kernels, good/bad quotient descent, original MathTool/flows |
+| Existing binary Two-Tier algorithms | New basis-inclusion/independence/equal-dimension cross-certificate in TwoTierAssociatorExactTest |
+| TwoTierAssociatorOperatorAlgebra | New exact common-radical projector and checked gl_16(Q)-plus-ordinary Lie splitting; native operations and full radical-slot/operator-block/negative checks |
+
+`tools/test_constrained_actions_exact.py` adds independent Fraction checks without replacing Java/Maven. Generated catalogs/coverage retain UNREVIEWED/UNVERIFIED human/formal status. Exact elementary proofs are in the two new derivation documents; neither tests nor metadata prove physical Standard Model selection.
+
+---
+
+## Historical guide retained below
+
 ## Provenance and safety
 
 - Repository: https://github.com/rakovpublic/algebraphysicsflows

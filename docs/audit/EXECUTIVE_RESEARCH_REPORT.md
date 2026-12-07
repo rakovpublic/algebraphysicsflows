@@ -1,78 +1,83 @@
-# Algebra Physics SM mandate — executive research report
+# Algebra Physics six-path research delivery — 2026-12-07
 
 ## Verdict
 
-**A verified implementation increment is delivered, not a complete Standard Model derivation.** None of the six paths presently meets the mandate's physical derivation acceptance criteria. Missing implications are explicitly recorded rather than replaced by familiar SM inputs or successful placeholder checks.
+**Implemented mathematical progress; Standard Model derivation NOT COMPLETE.** The project contains actual Java changes, exact proofs, native integrations, tests and toolchain entrypoints. It does not claim six physical Standard Model derivations or that every future mathematical continuation has been ruled out.
 
-## Repository and build
+## Source and provenance
 
-- Source inspected directly: `rakovpublic/algebraphysicsflows`, branch `ccdr-derivation-audit`, HEAD **bb4985b8af0776ab3cce6222fe27faa2a4193e85**. Fresh clone initially clean; final remote check showed the same commit.
-- Existing native architecture was already integrated. The increment extends the original `Algebra -> concrete construction -> OperationRegistration -> MathTool -> typed flow` chain. It introduces no parallel framework, registry or flow engine.
-- No commit, push or remote modification was performed. The ZIP is a complete source snapshot containing the uncommitted increment, mathematical records and actual verification evidence.
-- **Toolchain correction:** Java/Maven were initially reported absent after checking PATH only. The previous chat's executables were still present outside PATH and were used successfully: Temurin 17.0.21.1+2 and Maven 3.9.11. No installation was needed.
+The live `ccdr-derivation-audit` branch was inspected and cloned at **4e864c3e8f15de1bc2f0a521cb958c5e8153a214**, parent bb4985b8af0776ab3cce6222fe27faa2a4193e85. The old reports named their input baseline; the newer commit contains that increment. Current source, historical reports, baseline execution and changed-source execution are now explicitly separated.
 
-## Actual verification
+Only an isolated fresh clone was changed. No commit, push, merge, reset or remote update was performed. The project ZIP is a complete source snapshot with uncommitted local changes, proof documents, source patch and actual execution evidence. It omits `.git`, build scratch/cache and downloaded runtime binaries.
 
-| Verification | Result |
+## Four connected research increments
+
+### 1. Constrained finite Causal Fermion Systems
+
+Extended the actual n=1 finite action derivatives to simultaneous weights and symmetric operator directions, including all cross terms in S, corrected boundedness B, volume and integrated trace. Added exact active Jacobians, tangent basis/projector, descent directions, affine stationary multipliers with upper-bound KKT-sign checks and full polarized Lagrangian Hessians.
+
+The calculation exposes a false-vacuum shortcut: one atom `w=1, x=diag(2,-1), B=C=25` is stationary for the active **equality** constraints but has the wrong boundedness multiplier sign, kappa=-1/10. Zero projected gradient therefore does not certify a constrained minimum.
+
+Proof scope: positive weights, strictly indefinite real-symmetric 2x2 operators, nonzero pair discriminants and fixed atom count. Nonsmooth strata, atom insertion/removal, full complex directions, minimizing universal measures and continuum control remain open. Bernard–Finster's primary paper was read directly to check the constraint/sign definitions and the boundary between these finite diagnostics and full measure EL results.
+
+### 2. Explicit finite weak actions in all six paths
+
+Each route now has an explicit linear tensor action on fields valued in its **actual** algebra, O(Q) or RationalDixonZ2. CDT uses its cochain Hodge-Dirac; CST its own order-link skew operator; CFS its own fixed-support causal-action weight Hessian. Action, kernel, image, invariants, metric condition and supplied-map quotient/intertwiner are explicit.
+
+These are faithful linear representations, not multiplicative spacetime-to-boundary maps or selected physical chiral modules. Proved obstruction: every ordinary derivation of a pointwise finite algebra field is sitewise, so nonzero scalar geometric mixing cannot itself be an internal product derivation. The actual nonzero associators also exclude nonzero scalar ternary derivations. Multiplicative unital invertible scalar lifts are only permutations. This excludes a precise naive construction, not all possible connections/modules/continuum theories.
+
+### 3. Recovered and cross-certified existing ordinary Two-Tier structure
+
+The repository already has more binary Lie structure than the newer audit prose acknowledged. Its 26D ordinary algebra has a 2D centre and four commuting 6D ideals, excluding su(3) inside ordinary derivations alone. A new direct cross-certificate identifies that presentation-based basis with the independent full binary kernel by inclusion, independent rank and equal dimension.
+
+This scoped su(3) obstruction applies to all three Two-Tier routes **under an ordinary-derivation-only gauge assumption**. It does not exclude every enlarged operator construction.
+
+### 4. Classified the extra ternary degrees of freedom
+
+Continued to the next independent dependency rather than stopping after the CFS increment. Computed the common associator radical N (dimension16) and complementary image W (dimension112), checked the ordinary algebra's faithful restriction to W, and verified the full dimension relation282=256+26. A block-invariance proof then gives the exact rational Lie splitting
+
+`ternary stabilizer = gl_16(Q) direct-sum Der_Q(A)`.
+
+The 256 extra dimensions are free radical endomorphisms because the associator tensor does not see its radical. They are not derived physical gauge bosons; the16 rational radical coordinates are not a16-state complex chiral generation. Compact/global/metric/complex/grading admissibility and physical selection remain unresolved.
+
+## Native architecture and toolchain
+
+All **24 new operations** extend existing owners:22 in `CCDRFinitePathAlgebra`,2 in `TwoTierAssociatorRegistration`. They use the original Algebra/concrete/operation registration/MathTool/typed AlgebraFlow chain and existing rational, vector, matrix and affine carriers. No parallel framework, registry, engine or rational arithmetic implementation was introduced. Native actual O(Q)/Dixon multiplication and existing exact descent/linear algebra are reused.
+
+Java and Maven were verified, not assumed: Temurin **17.0.21.1+2**, Maven **3.9.11**, initially outside PATH. Added portable checksum-pinned `tools/bootstrap-java.sh` and sourceable `tools/java-env.sh`; sandbox setup is also recorded through `cos-install manual`. The noexec workspace requires executable runtime files under /tmp. Source/target1.8 is preserved; actual runtime tests use JDK17, not JDK8. The ZIP bootstraps public runtime downloads rather than bundling their binaries.
+
+## Execution evidence
+
+| Check | Actual result |
 |---|---|
-| Maven production/test compilation | BUILD SUCCESS |
-| Focused new/CFS Maven tests | 13 tests, 0 failures/errors/skips |
-| Full Maven `clean verify` | **1,219 tests, 0 failures/errors/skips; BUILD SUCCESS** |
-| Independent sum of Surefire XML | 145 reports; confirms the full totals |
-| Full verification completion | 2026-12-06 22:16:50 UTC; elapsed 10:56 |
-| Python metadata and independent exact tests | **21 passed**, including 6 new Fraction/combinatorial checks |
-| Native registration and coverage checks | Passed; 1,971 operations, 83 owners, 2,461 scoped concepts |
-| Independent reference fixtures | 104 checked |
-| Production Java class targets | All major version 52; actual runtime testing used JDK17, not JDK8 |
-| Git whitespace/error check | Passed |
+| Live baseline Maven clean verify | **1,219 tests; zero failures/errors/skips**,145 XML reports |
+| Final changed-source Maven clean verify | **1,232 tests; zero failures/errors/skips**,147 XML reports; BUILD SUCCESS, exit0 |
+| Final completion / duration | 2026-12-07 07:31:27 UTC /09:28 |
+| Added Java test methods |13; all included in full regression |
+| Independent Python regression |26 passed |
+| Catalog / scoped coverage |1995 native operations,83 owners,2485 scoped concepts; checks passed |
+| Independent reference fixtures |104 verified |
+| Delivered source vs executed source |568 SHA256 comparisons; zero mismatches |
+| Production class files |562, all Java major52; JDK17 runtime tested |
+| Git whitespace validation |Passed |
 
-Existing logging dependency warnings remain in the logs; they were not concealed. Maven, not manually invoked javac, was authoritative.
+The final authoritative run used a byte-identical local `/tmp/ccdr-current-verification` source copy to avoid slow mounted-storage compilation. Its code/POM/resources/tools/metadata hashes are compared with the deliverable in `verified-source-sha256.json`; final logs and147 XML reports are packaged. The actual built JAR is included in `delivery/`. Runtime catalog was generated by the Maven-built native example, not guessed from source. The patch is checked against the exact input Git baseline before packaging.
 
-## Mathematical and implementation progress
+The baseline log and145 XML reports are preserved independently of changed-source reports. An initial focused failure caught a real API misuse: native octonion `toVector/fromVector` mean **seven imaginary coordinates**, not the full eight. The implementation was corrected to use the existing eight-coordinate constructor/accessors. That failure is retained, along with corrected successful tests. Interrupted/obsolete development runs are not counted as successful verification.
 
-### 1. Corrected a genuine Causal Fermion Systems error
+## Scientific acceptance boundary
 
-The baseline boundedness functional summed `sum |lambda|^2` instead of the required `(sum |lambda|)^2`. These differ: for `xy=diag(4,1)`, the two values are 17 and 25. The correction preserves the legacy spectral-moment method while adding the correct squared spectral weight and using it in boundedness.
+There are **zero complete physical Standard Model derivations**. The finite actions do not select physical complex chiral matter, a global gauge group, hypercharge, chirality, generations, a Higgs vacuum, interactions or coupling values. Full local/global anomalies remain blocked for an independently derived spectrum; conventional SM comparison inputs are not substituted. No numerical physical prediction is fabricated.
 
-For the supplied finite example, the correct boundedness is **998101/62500**, replacing the incorrect **1354601/125000**. The causal action remains **713/250**. New tests check the defining Lagrangian identity on every support pair, not merely the revised example value.
+The ordinary Two-Tier gauge obstruction and scalar-mixing obstruction have precise stated hypotheses. They do not constitute an exhaustive proof that all six research programs are impossible. A genuinely justified physical module/action/connection and continuum/dynamical selection remain necessary.
 
-### 2. Implemented actual CFS operator variations
+## Read first / durable continuation
 
-Exact first and second fixed-weight operator-direction derivatives now come from the actual n=1 causal action's local quartic spectral discriminants. Tests include noncommuting operators, exact polynomial derivative stencils, scaling, zero tangents and explicit rejection of uncertified spectral/rank boundaries.
+- `docs/derivations/SM_SYNTHESIS/COMPLETE_STANDARD_MODEL_MATHEMATICAL_DERIVATION.md` — required synthesis, explicitly NOT COMPLETE, independent paths and missing acceptance criteria.
+- `docs/derivations/SM_SYNTHESIS/TWOTIER_TERNARY_LIE_SPLITTING.md` — radical/image/faithful restriction theorem and limits.
+- `docs/derivations/SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md` — six finite actions and complete scoped compatibility proofs.
+- `docs/derivations/CFS_DAO/CONSTRAINED_FINITE_VARIATIONS.md` — exact constraint/jet/KKT/Hessian derivation and primary reference.
+- `docs/audit/GEMMA_PROGRESS.md` — single active checkpoint, source state, results, exact resume files and next dependencies.
+- `docs/audit/MANDATE_REPRODUCIBILITY.md` and `docs/audit/evidence/2026-12-07/` — commands, source/test mapping, logs/XML, source hashes and inventory.
 
-These are smooth-branch **unconstrained** variations, not a constrained vacuum or a continuum CFS derivation.
-
-### 3. Added a specified CDT transfer calculation and proved a closure obstruction
-
-An explicitly chosen rooted 1+1 causal-word strip model now computes exact counts, transfer entries, a balance metric, finite time blocking and controlled cutoff tails. Its dimension, rooting, measure, fugacity, generalized-cellulation convention and cutoff are declared inputs, not inferred physical assumptions.
-
-At two retained lengths, exact blocking fails a necessary identity of every scaled one-coupling transfer matrix:
-
-`R(T^2) = -2 g^10 (1 + 5 g^2 + 9 g^4) < 0` for `g > 0`.
-
-Thus that specific one-coupling closure ansatz is falsified. No beta function, fixed point or continuum limit is fabricated from it. The model is not silently identified with four-dimensional CDT or the strict simplicial carrier.
-
-### 4. Added independent causal-set incidence mathematics
-
-The new causal-set operation constructs the actual order zeta matrix and its exact two-sided Mobius inverse, using nilpotency of strict-chain incidence. Tests cover every four-label forward-edge generating subset, an independent interval-recurrence oracle and unsorted labels. This remains order-theoretic mathematics, not relabelled CDT geometry.
-
-### 5. Integrated and documented the results
-
-Ten new operations are registered in the existing native owner and exercised through actual typed flows. Three mathematical source classes, eight new Java test methods and six independent Python tests were added. Existing finite DA/O and Two-Tier calculations remain separate, including binary versus ternary derivation spaces and the preserved multiplicative embedding/parity-fold falsifications.
-
-The four required audit ledgers are updated. Each of the six routes has a separate status record. The required synthesis filename is present with an explicit **NOT COMPLETE** verdict, proofs, equations, dependency graph, target-status table, falsifications and source/test links.
-
-## What remains unproved
-
-The current premises do not yet supply six independently derived spacetime-to-algebra actions selecting physical complex chiral matter. Consequently physical gauge selection/global quotient, hypercharge, chirality, generations, Higgs dynamics, anomalies of a genuinely derived spectrum, interactions and numerical parameters remain unresolved. Existing SM comparison spectra are not relabelled as derived outputs.
-
-The exact finite results above are justified under their declared assumptions. They neither establish a complete physical theory nor prove that all future continuations are impossible.
-
-## Where to start inside the ZIP
-
-- `docs/derivations/SM_SYNTHESIS/COMPLETE_STANDARD_MODEL_MATHEMATICAL_DERIVATION.md` — acceptance verdict, mathematics, six-path comparison and missing implications.
-- `docs/audit/GEMMA_PROGRESS.md` — current source state, commands, results and next task, with older history explicitly separated.
-- `docs/audit/MANDATE_REPRODUCIBILITY.md` — reproduction guide and source-to-test mapping.
-- `docs/audit/evidence/mandate/` — actual build logs, all final Surefire XML reports, independent Python output, metadata checks, source hashes and changed-file inventory.
-
-**Next mathematical dependency:** constraint-compatible CFS variations using the corrected boundedness, while the primary physical CDT ensemble/refinement and the six independent representation maps remain explicit open obligations.
+Next priorities: primary CDT physical ensemble/dynamics/refinement; CFS nonsmooth/support-constrained measure analysis; independent physical module/connection selection beyond scalar lifts; admissible compact/global representation selection inside the now structurally understood Two-Tier ternary algebra. Preserve all proved finite results and obstructions when resuming.

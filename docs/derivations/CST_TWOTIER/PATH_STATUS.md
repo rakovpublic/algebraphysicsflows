@@ -1,5 +1,11 @@
 # Path E — CST–Two-Tier
 
+## Active increment — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
+
+IMPLEMENTED independent finite weak action from this causal order's cover-link K=L-L^T to actual Dixon-Z2-valued fields Kf. It is a faithful linear tensor representation, not a multiplicative map from the associative twisted bulk. Product/Leibniz residuals and kernel-invariant linear descent are exact native operations; proof in `../SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md`. Order-specific source data are not replaced with CDT matrices or DA/O conclusions.
+
+The ordinary binary Two-Tier algebra's existing four-6D-ideal decomposition excludes an internal su(3) **within ordinary derivations**; the new independent-solver cross-certificate identifies that same kernel. The ternary space is a distinct tensor problem; continued exact work now proves its gl_16(Q)-plus-ordinary Lie splitting (16D radical,112D image, faithful26D restriction). See `../SM_SYNTHESIS/TWOTIER_TERNARY_LIE_SPLITTING.md`. Admissible compact/global physical selection still remains unresolved; the free radical endomorphisms are not automatically gauge generators. Physical order-to-chiral-matter action, continuum approximation and SM targets remain UNRESOLVED. Older missing-map statements below now mean the selected physical action beyond the finite tensor lift. Zero complete SM derivations.
+
 - **Premises:** a genuine finite causal order and the actual independent Dixon–Z2 product, not a triangulation with a CST label.
 - **Completed finite mathematics:** causal-order observables; new incidence inversion (shared order primitive, see `../CST_DAO/INCIDENCE_INVERSION.md`); independent Two-Tier binary/ternary constraints, intersection, closure and supplied-map descent.
 - **Implementation:** `FiniteCausalSet`, `CSTIncidenceCalculus`, `RationalDixonZ2`, `TwoTierAssociatorOperatorAlgebra`, `RationalOperatorDescent`; native owner registrations only.

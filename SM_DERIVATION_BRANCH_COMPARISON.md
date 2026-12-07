@@ -1,5 +1,13 @@
 # SM_DERIVATION_BRANCH_COMPARISON.md
 
+## Active comparison — 2026-12-07
+
+Baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214. The table below is historical finite-component classification; its old path numbering is not the mandate's current order. Current ordering is CDT/CST/CFS–DA/O followed by CDT/CST/CFS–Two-Tier.
+
+All six now have explicit **finite weak tensor actions** on O(Q)-valued or actual Dixon-Z2-valued fields with their own CDT cochain, CST order-link or CFS weight-Hessian source. These are not independently selected physical matter couplings. See `docs/derivations/SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md` for the six separate definitions, faithful linear representation, exact quotient condition and proofs excluding nonzero scalar mixing as a pointwise-product derivation. CFS constrained smooth-chart diagnostics are a shared spacetime result, not a DA/O–Two-Tier identification. The three Two-Tier paths additionally cannot obtain su(3) from the ordinary 26D derivations alone; the larger ternary space is separately split by the new exact radical/image certificate as gl_16(Q) plus ordinary Der(A), but its physical compact/global gauge selection remains unresolved.
+
+**Zero complete physical SM derivations; no cross-path equivalence inferred.**
+
 ## Overview
 This document compares the six independent derivation paths for the Standard Model within the Algebra Physics Flow Architecture.
 

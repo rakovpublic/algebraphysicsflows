@@ -1,6 +1,28 @@
 # Mathematical verification ledger
 
-## Current mandate increment at bb4985b8af0776ab3cce6222fe27faa2a4193e85
+## Active checkpoint — 2026-12-07, source 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
+
+Older checkpoints below are historical. Actual execution results are in `GEMMA_PROGRESS.md` and `evidence/2026-12-07/`; statuses of proofs below concern only their exact mathematical statements.
+
+| ID | Statement / assumptions | Implementation and independent evidence | Scope/status |
+|---|---|---|---|
+| M-CFS-3 | Simultaneous positive-weight/strictly-indefinite operator jets for S,B,V,T on nonzero pair-discriminant branches include every weight/operator cross term. | Extended `CFSCausalActionVariation`; exact degree-six interpolation of native functionals, both spectral branches, independent Python Fraction checks. | IMPLEMENTED; polynomial formulas PROVED. No nonsmooth/support-insertion or continuum claim. |
+| M-CFS-4 | P=I-C^+C projects onto the active-equality tangent; d=-P grad S obeys C d=0 and grad S dot d=-norm(d)^2. Nonzero d plus LICQ implies a real feasible descent curve. | `CFSConstraintAnalysis`, original rational pseudoinverse; exact projector/rank/norm checks. Proof in `../derivations/CFS_DAO/CONSTRAINED_FINITE_VARIATIONS.md`. | IMPLEMENTED; finite identities and conditional IFT implication PROVED. LICQ is not inferred from a test fixture for arbitrary inputs. |
+| M-CFS-5 | Equality stationary multipliers are not automatically KKT: one atom diag(2,-1), w=1, bound25 has unique kappa=-1/10. | Exact affine solve and independent trace/radial calculation; negative-sign and feasible-lowering examples. | This proposed constrained vacuum FALSIFIED. No global absence of CFS vacua claimed. |
+| M-CFS-6 | Polarization reconstructs full coordinate Hessian S+lambdaV V+lambdaT T+kappa B, including simultaneous trace/weight terms. | `CFSConstraintAnalysis.lagrangianHessian`; directional interpolation and symmetry checks. | IMPLEMENTED; formula PROVED. PSD/sufficiency/global minimum remain UNRESOLVED. |
+| M-ACT-1 | rho_A(K)f=Kf is a faithful representation M_N(Q)->End_Q(A^N), A actual O(Q) or RationalDixonZ2. | `FiniteAlgebraFieldAction`, separate CDT cochain/CST link/CFS weight-Hessian sources, all six route tests. | IMPLEMENTED; representation/kernel/image/invariant-subspace statements PROVED. Weak kinematic lift, not selected physical matter. |
+| M-ACT-2 | Scalar lift satisfies ordinary Leibniz iff K=0; every derivation of pointwise A^N is sitewise. For either actual nonassociative A the scalar ternary-associator derivation also requires K=0. | All site-unit residuals, native products/nonzero associator witnesses, exhaustive 81 small matrices; component proofs in SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md. | PROVED scoped obstruction; no general six-path impossibility theorem. |
+| M-ACT-3 | Scalar lift multiplicative iff each row is zero or a single 1; unit preservation separate; invertible unital such lifts are permutations. | Exact complete site-unit residuals and negative/positive tests. | PROVED for pointwise field product; geometric relabelling is not an internal gauge group. |
+| M-ACT-4 | Field quotient F tensor id_A is well-defined for K iff FK ker F=0, with barK F=FK. | Original `RationalOperatorDescent`, exact good/bad kernels and native second-result flows. | PROVED finite linear descent, not product quotient or physical representation selection. |
+| M-ALG-2 | Presentation-based 26D ordinary basis and full streamed binary kernel agree by inclusion, independent-generator rank and equal dimension. | Added cross-certificate to `TwoTierAssociatorExactTest`; existing four commuting 6D-ideal analysis then concerns this same binary space. | Exact finite cross-check; no classification of the 282D ternary space inferred. |
+
+**Documentation correction:** earlier prose below saying all Two-Tier binary Lie classification is absent was too broad. Existing `TwoTierGaugeEmbeddingAnalysis` already supplies a 2D centre plus four 6D ideals and an su(3) obstruction. The new exact ternary result below now resolves its finite structural splitting; real/global integration details and physical operator selection remain open. A 6D-ideal decomposition (preserved under real extension) alone suffices to exclude a real simple 8D su(3) subalgebra by projection; no dimension-only gauge identification is made.
+
+### M-ALG-3 — Ternary Lie splitting (continued current increment)
+
+The actual common three-slot radical has dimension 16 and complements the 112D associator image. Every tensor derivation preserves both. On the radical all 16x16 endomorphisms are free. The ordinary 26D algebra restricts injectively to the image (rank26), and full ternary dimension282 leaves image-stabilizer dimension26. Therefore **h = gl_16(Q) direct-sum Der_Q(A)** as Lie algebras, with the ordinary factor represented purely on the image. Source: `TwoTierAssociatorOperatorAlgebra.associatorRadicalProjector/associatorSplittingCertificate`; original native registrations; `TwoTierAssociatorExactTest` checks all radical-slot triples and all off-diagonal blocks of every ternary basis operator. A radical projector is an explicit ternary-but-not-binary negative witness. Theorems/hypotheses/proof and physical limitations: `../derivations/SM_SYNTHESIS/TWOTIER_TERNARY_LIE_SPLITTING.md`. IMPLEMENTED; splitting implication PROVED; executed certificate status in current progress/evidence. The 16 radical coordinates are not a derived Weyl generation, and gl_16 is not a selected gauge group.
+
+## Historical mandate increment at bb4985b8af0776ab3cce6222fe27faa2a4193e85
 
 The older entries below remain historical evidence, not claims about new test execution. Current execution totals are in `GEMMA_PROGRESS.md` and packaged logs/XML. New results:
 

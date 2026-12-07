@@ -1,4 +1,14 @@
-# CCDR Standard Model Derivation Final Report
+# CCDR Standard Model Derivation Verification Report
+
+## Active correction — 2026-12-07: NOT COMPLETE
+
+The former report reproduced below is **WITHDRAWN AS A COMPLETION CLAIM** and retained only as historical evidence of documentation drift. Its assertions that a quaternionic slice bypasses the full nonassociative embedding obstruction, that CDT gives a complete SM derivation, and that gauge/matter/Higgs are physically derived are unsupported and superseded. `-DskipTests` compilation is not test verification. Conventional spectrum/anomaly fixtures do not derive a spectrum; a restricted associative slice does not embed the full algebra.
+
+Current source baseline: **4e864c3e8f15de1bc2f0a521cb958c5e8153a214**, branch `ccdr-derivation-audit`. The authoritative scientific synthesis is `docs/derivations/SM_SYNTHESIS/COMPLETE_STANDARD_MODEL_MATHEMATICAL_DERIVATION.md`, explicitly **NOT COMPLETE**. Current source/test checkpoint is `docs/audit/GEMMA_PROGRESS.md`; actual logs/XML are under `docs/audit/evidence/2026-12-07/`. There are zero completed physical derivations. This session adds exact constrained finite CFS diagnostics, weak tensor actions and precise compatibility obstructions, not a complete physical theory.
+
+---
+
+## Historical report (claims below superseded; not current evidence)
 
 ## 1. Repository and Architecture Findings
 The repository implements a multi-tier algebraic architecture designed to derive Standard Model physics from geometric foundations.

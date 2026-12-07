@@ -1,5 +1,13 @@
 # Path C — CFS–DA/O
 
+## Active increment — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
+
+IMPLEMENTED smooth finite constrained diagnostics: simultaneous weight/operator jets of S,B,V,Trace; active Jacobian, tangent basis/projector/descent, affine stationary multipliers with sign-aware KKT checks, and full polarized Lagrangian Hessian. Exact proofs, qualification hypotheses and negative-kappa counterexample: `CONSTRAINED_FINITE_VARIATIONS.md`. These are not a minimizing universal measure, full support variations or complete CFS EL equations.
+
+IMPLEMENTED finite weak action: this CFS measure/operator support defines its fixed-support weight Hessian K, acting on O(Q)^N by Kf. Domain, kernel/image, product obstruction and exact supplied-map descent are in `../SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md`. This action is not automatically selected by a constrained CFS vacuum. No Two-Tier physical conclusion follows.
+
+Next: nonsmooth/rank strata and support insertion/removal, valid constrained stationarity/critical-cone/vacuum checks, then a physical CFS–octonion chiral representation and continuum control. Zero complete SM derivations. The older missing-map/constraint descriptions below are superseded to the stated finite extent only.
+
 CFS means Causal Fermion Systems.
 
 - **Premises:** the supplied atomic universal measure on the exact n=1, 2x2 symmetric-operator subclass, together with an independently specified DA/O module action.

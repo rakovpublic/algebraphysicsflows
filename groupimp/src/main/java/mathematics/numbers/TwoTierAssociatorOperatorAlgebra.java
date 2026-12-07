@@ -140,6 +140,56 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
         }
         return Collections.unmodifiableList(result);
     }
+    /** Common radical of the ternary tensor: associator vanishes with this vector
+     * in ANY slot. XOR support makes distinct input coordinates independent for
+     * each fixed pair, so checking each basis coordinate is complete over Q.
+     */
+    private boolean[] associatorRadicalCoordinates() {
+        prepare(); boolean[] radical=new boolean[n]; Arrays.fill(radical,true);
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) for(int k=0;k<n;k++) if(a(i,j,k)!=0) {
+            radical[i]=false; radical[j]=false; radical[k]=false;
+        }
+        return radical;
+    }
+    public RationalMatrix associatorRadicalProjector() {
+        boolean[] radical=associatorRadicalCoordinates(); Rational[][] p=new Rational[n][n];
+        for(Rational[] row:p) Arrays.fill(row,Rational.ZERO);
+        for(int i=0;i<n;i++) if(radical[i]) p[i][i]=Rational.ONE;
+        return new RationalMatrix(p);
+    }
+    /** Exact finite certificate for stab(associator) = gl(radical) direct-sum
+     * the restriction of ordinary Der(A) to the associator image.
+     * Does not assume a radical or a stabilizer dimension in advance.
+     * Returns rows [radDim,imageDim,radDim^2,ternaryDim] and
+     * [ordinaryDim,restrictionRank,radDim+imageDim,radDim^2+ordinaryDim].
+     * Fails rather than naming a Lie decomposition if any hypothesis is false.
+     */
+    public RationalMatrix associatorSplittingCertificate() {
+        boolean[] radical=associatorRadicalCoordinates(),image=new boolean[n];
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) for(int k=0;k<n;k++) if(a(i,j,k)!=0) image[i^j^k]=true;
+        int rdim=0,wdim=0;
+        for(int i=0;i<n;i++) {
+            if(radical[i]==image[i]) throw mathematics.core.MathFailure.undefined("Radical and image do not give complementary coordinate spaces");
+            if(radical[i]) rdim++; if(image[i]) wdim++;
+        }
+        Model ordinary=derivationModel(); int dim=ordinary.directions.size();
+        if(dim==0) throw mathematics.core.MathFailure.undefined("Zero ordinary space requires a separate zero-column certificate");
+        RationalHomogeneousSystem rank=new RationalHomogeneousSystem(dim);
+        outer:for(int c=0;c<n;c++) if(image[c]) for(int r=0;r<n;r++) if(image[r]) {
+            Rational[] row=new Rational[dim];
+            for(int k=0;k<dim;k++) { Direction d=ordinary.directions.get(k); row[k]=(c^d.shift)==r?d.values[c]:Rational.ZERO; }
+            rank.add(row); if(rank.rank()==dim) break outer;
+        }
+        int ternary=solve().size();
+        if(rank.rank()!=dim || ternary!=rdim*rdim+dim)
+            throw mathematics.core.MathFailure.undefined("Restriction faithfulness or complementary stabilizer dimension failed");
+        // Image and common radical are characteristic for tensor derivations.
+        // On the radical every endomorphism is free; ordinary derivations restrict
+        // injectively to the image. Equal dimensions prove surjectivity there.
+        return new RationalMatrix(new Rational[][]{
+                {Rational.of(rdim),Rational.of(wdim),Rational.of(rdim*rdim),Rational.of(ternary)},
+                {Rational.of(dim),Rational.of(rank.rank()),Rational.of(rdim+wdim),Rational.of(rdim*rdim+dim)}});
+    }
     public int getDimension() { return solve().size(); }
     public boolean preservesAssociator(RationalMatrix x) { return contains(associatorModel(),x); }
     public boolean isOrdinaryDerivation(RationalMatrix x) { return contains(derivationModel(),x); }

@@ -8,11 +8,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATABASE = ROOT / "mathematics-coverage.json"
 MANIFEST = ROOT / "groupimp/src/test/resources/mathematics/concrete-catalog.tsv"
-DATE = "2026-12-06"
+DATE = "2026-12-07"
 OWNERS = {
     "DAOModuleDecompositionAlgebra": ("DAOJointModule", "Supplied rational representation: exact commutant, invariant direct-sum blocks, sufficient irreducibility certificates and finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved"),
     "TwoTierAssociatorRegistration": ("TwoTierTensorOperators", "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification"),
-    "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six finite spacetime/algebra combinations plus an explicitly supplied 1+1 rooted-strip ensemble with exact blocking and tail bounds, causal-set incidence inversion and smooth-branch CFS operator variations; coupling, continuum and SM derivation unresolved; affine RG maps are supplied"),
+    "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six finite combinations, rooted-strip dynamics, incidence inversion, simultaneous CFS jets and local constraint/KKT diagnostics, plus weak tensor actions on actual octonion/Dixon fields and exact product/descent obstructions; physical gauge selection, continuum and SM derivation unresolved"),
     "IntegralConeMapSpaceAlgebra": ("ConeMapSpace", "Additive lattices of retained cone maps and their integral homotopy quotient, with boundary intersection, torsion, class projection and representative squares"),
     "IntegralConeEquivalenceAlgebra": ("ConeEquivalence", "Integral equivalences between retained cones with opposite witnessed squares, both inverse homotopies, bounded retained-inverse solving, composition, typed actions and inverse integral maps"),
     "IntegralConeHomotopyAlgebra": ("ConeHomotopy", "Integral homotopies between retained cone maps, bounded integral solving and complete affine generators, exact witness composition, typed actions and explicit or solved contractions"),
@@ -234,14 +234,38 @@ OWNER_CONDITIONS = {
         "ordinary-derivations": "Solves the binary Leibniz identity, distinct from the ternary associator identity.",
         "intersection": "Solves the combined binary and ternary system; no hardcoded dimension.",
         "associator-image": "Basis of the image span of all associators in the algebra, not an operator-space basis.",
-        "lie-closed": "Every pairwise operator bracket is tested for membership in the solved exact space."
+        "lie-closed": "Every pairwise operator bracket is tested for membership in the solved exact space.",
+        "associator-radical-projector": "Exact common all-slot radical of the ternary tensor. XOR support proves completeness; the result is the coordinate projector, not a physical matter projection.",
+        "associator-splitting-certificate": "Requires radical/image complement, faithful ordinary restriction to the image and ternaryDim=radDim^2+ordinaryDim. Checked outputs certify gl(radical) plus the restricted ordinary Lie algebra; no gauge selection or global compact group follows."
     },
     "CCDRFinitePathAlgebra": {
         "analyze": "Typed finite CDT/CST/CFS data plus exactly one independent algebra input. Does not derive a coupling or continuum limit.",
         "finite-operator": "CDT uses finite cochain Hodge-Dirac with positive boundary sizes; CST uses skew link operator on a nonempty order; CFS uses a weight Hessian at fixed support. These operators are not identified across paths.",
         "rg-fixed-points": "Requires an explicitly supplied affine map g'=Ag+b and scale-step definition. Fixed points are not a derived CDT RG flow or continuum proof.",
         "rg-jacobian": "Returns A for the supplied affine map only.",
-        "rg-step": "Requires the supplied affine map and a vector of matching coupling dimension."
+        "rg-step": "Requires the supplied affine map and a vector of matching coupling dimension.",
+        "cfs-boundedness-first-variation": "Simultaneous straight-line weight/operator tangent; strictly indefinite support, nonzero positive-pair discriminants. Correct square of spectral weight.",
+        "cfs-boundedness-second-variation": "Same certified chart; includes weight/operator cross terms, not only a fixed-weight Hessian.",
+        "cfs-volume-first-variation": "Sum of supplied weight tangents; zero weights require zero weight tangent for a two-sided chart.",
+        "cfs-trace-first-variation": "Derivative of sum w_i tr(x_i), including both weight and operator terms.",
+        "cfs-trace-second-variation": "Twice sum dw_i tr(v_i); need not vanish in simultaneous variations.",
+        "cfs-constraint-gradients": "Rows dS,dVolume,dTrace,dBoundedness in per-atom (weight,x00,x01=x10,x11) coordinates. Positive weights, indefinite operators, nonzero pair discriminants, feasible supplied bound.",
+        "cfs-constraint-jacobian": "Volume/trace rows, plus boundedness only when its upper bound is active. Not the full inequality tangent cone.",
+        "cfs-tangent-projector": "I-C^+ C in the declared coordinate metric. Linearized two-sided tangent; straight lines need not be feasible curves.",
+        "cfs-descent-direction": "Minus the tangent-projected action gradient; feasible curve descent follows only with independent active constraint gradients.",
+        "cfs-stationary-multipliers": "Full affine solution set C^T lambda=-grad S. Empty is nonstationarity. Active boundedness multiplier sign must be checked separately.",
+        "cfs-constraint-regular": "Full row rank of active constraint Jacobian (LICQ), not Bernard-Finster's different regular-measure definition.",
+        "cfs-tangent-basis": "Complete finite rational basis of ker C, preserving ordered vector-list semantics, including empty lists.",
+        "cfs-kkt-multiplier": "Checks exact stationarity, multiplier dimension and active upper-bound kappa>=0. Not sufficiency or full measure/support stationarity.",
+        "cfs-lagrangian-hessian": "Full Hessian of S+lambdaV V+lambdaT Trace+kappa B by exact polarization, for any correctly sized multiplier. Minimum interpretation needs KKT/qualification and critical-cone checks.",
+        "field-action-kernel": "CDT cochain Hodge-Dirac, CST skew link, or CFS fixed-support weight Hessian. Distinct source objects; no physical selection theorem.",
+        "field-action-leibniz-residuals": "All site-unit Leibniz residuals of K tensor id_A. Their vanishing is equivalent to K=0, not an approximate test.",
+        "field-action-product-residuals": "All site-unit multiplicativity residuals. Vanishing iff each row is zero or selects one input coordinate with coefficient one.",
+        "field-action-unit-preserved": "Every kernel row sums to one. Separate from multiplicativity, invertibility and physical gauge interpretation.",
+        "field-action-metric-skew-residual": "K+K^T for the declared standard coordinate metric, not a derived physical inner product.",
+        "field-action-apply": "N by 8 octonion or N by 128 actual Dixon-Z2 field coordinates. Linear action Kf is NOT octonion/Dixon multiplication.",
+        "field-action-linear-descent": "F must have matching source dimension; existing exact solver enforces FX ker F=0 and barX F=FX. Unique only if F is surjective; F need not preserve products.",
+        "field-action-with-kernel": "Supplied square replacement kernel of identical dimension and retained path/algebra context. Does not derive a new geometric operator."
     },
     "IntegralConeMapSpaceAlgebra": {
         "from-cones": "Retain the exact full source and target defining cones without eager reduction or Hom-rank checks. Algebraic queries impose their resource bounds separately.",
@@ -2153,8 +2177,8 @@ def record(identifier, owner, concept, paths, operation=None):
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
     if owner == "CCDRFinitePathAlgebra":
-        tests += ["groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java"]
-        paths += ["groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java", "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java"]
+        tests += ["groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java", "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java", "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java", "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"]
+        paths += ["groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java", "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java", "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java", "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java", "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java", "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java", "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"]
     if owner in BOOLEAN_TRANSITION_OWNERS:
         tests.append("groupimp/src/test/java/operations/NativeBooleanTransitionTest.java")
     if owner in ("IntegralChainConeMapAlgebra", "IntegralConeHomotopyAlgebra", "IntegralConeEquivalenceAlgebra") and (not operation or operation["id"] in (

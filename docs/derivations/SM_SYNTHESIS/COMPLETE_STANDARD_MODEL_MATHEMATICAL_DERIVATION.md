@@ -4,7 +4,33 @@
 
 This filename is required by the research mandate. It is **not** a claim that a complete derivation has been obtained. There are **zero completed physical Standard Model derivations among the six paths**. The repository provides substantial exact finite algebra and spacetime machinery; the increment documented here adds proved finite results, native operations, a corrected CFS functional and reproducible tests. It does not derive gauge selection, physical Weyl matter, hypercharge, generations, a Higgs vacuum or continuum dynamics.
 
-Baseline inspected directly: remote `ccdr-derivation-audit`, HEAD `bb4985b8af0776ab3cce6222fe27faa2a4193e85`, fresh clean clone. Earlier audit notes referring to b306bac or 4ea481f are retained as history, not treated as the current baseline. No remote modification, commit or push is claimed. See `docs/audit/GEMMA_PROGRESS.md` and the packaged evidence for commands and actual test results.
+**Active baseline inspected directly (2026-12-07):** live `ccdr-derivation-audit`, HEAD `4e864c3e8f15de1bc2f0a521cb958c5e8153a214`, parent `bb4985b8af0776ab3cce6222fe27faa2a4193e85`, fresh initially clean isolated clone. The parent's reported 1,219-test increment was committed in 4e864c3; earlier reports still name their input baseline, not the current source HEAD. Those reports and older notes are retained as history. Current baseline Maven `clean verify` independently reproduced **1,219 tests, zero failures/errors/skips** (145 reports); changed-source execution is separately recorded in `../../audit/GEMMA_PROGRESS.md` and `../../audit/evidence/2026-12-07/`. No commit, push or remote modification is claimed.
+
+## 0. Current research increment — exact scope and unmet criteria
+
+### Constrained finite CFS, not a vacuum derivation
+
+The current source extends fixed-weight derivatives to **simultaneous** weight/operator jets of S, corrected boundedness B, volume V and integrated trace T. It includes mixed terms, active gradients, exact tangent basis/projector, linearized descent certificates with LICQ/implicit-function-theorem hypotheses, affine stationary multipliers, upper-bound multiplier signs and a full polarized Lagrangian Hessian. The positive smooth chart excludes rank/spectral boundaries, atom insertion and full measure variations.
+
+A proposed one-atom stationary vacuum is falsified: `w=1, x=diag(2,-1), B=C=25` has zero active-equality projected gradient but unique `kappa=-1/10`, incompatible with upper-bound KKT. This is not a no-go for CFS vacua. Full proofs, native source/tests and the directly inspected Bernard–Finster primary reference are in [CONSTRAINED_FINITE_VARIATIONS.md](../CFS_DAO/CONSTRAINED_FINITE_VARIATIONS.md).
+
+### Six explicit finite weak actions and product obstructions
+
+For each actual finite geometric kernel K, `rho_A(K)f=Kf` is an explicit faithful **linear tensor representation** on fields valued in actual O(Q) or actual RationalDixonZ2. CDT uses its cochain Hodge-Dirac, CST its order-link skew operator, CFS its fixed-support action weight Hessian. The source objects remain separate. The representation kernel is zero, its image is the scalar-block operators, invariant subspaces lift by tensoring, and `F tensor id_A` descent is enforced by `FK ker F=0` and the intertwining equation. Intrinsic gradings commute kinematically; no physical chirality follows.
+
+Every ordinary derivation of the pointwise field algebra preserves each site. A scalar tensor lift is consequently an ordinary derivation iff K=0. For either nonassociative target a nonzero associator witness also forces K=0 for the corresponding ternary derivation condition. Multiplicative scalar lifts have at most one nonzero entry per row, equal to one; invertible unital examples are permutations. Exact proofs, six definitions, native products, negative tests and quotient conditions are in [FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md](FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md).
+
+This advances scalar signatures to explicit actions with compatibility equations, but **does not select physical complex chiral matter or complete Milestone D**. A weak kinematic tensor lift is not a physical Standard Model coupling.
+
+### Existing binary Two-Tier classification recovered
+
+The source already contains a presentation-based ordinary derivation calculation: 26D, a 2D centre plus four commuting 6D ideals. Earlier audit prose saying all binary Lie-factor work is absent was too broad. A new cross-certificate checks that basis against the separate full binary kernel by inclusion, independence and equal dimension. The decomposition excludes real su(3) in ordinary Der(A) after real extension: every component of a homomorphism into a 6D ideal vanishes by simplicity/dimension. Thus all three Two-Tier paths are obstructed **if** physical gauge generators are required to be ordinary derivations alone. Continued work now resolves the ternary space's finite structural splitting: its common radical N has dimension16 and complements the 112D image W. Every ternary operator is block diagonal; End(N) is entirely free; the ordinary algebra restricts faithfully to W with rank26. Independent ternary dimension282 then proves **h = gl_16(Q) direct-sum Der_Q(A)**. The native projector, exact rank/dimension certificate, all-radical-slot/all-operator-block tests, proof and limits are in [TWOTIER_TERNARY_LIE_SPLITTING.md](TWOTIER_TERNARY_LIE_SPLITTING.md). This explains the extra256 operators; it does not select a compact physical gauge group, chiral matter or a16-state Weyl generation. Other admissibility/metric/complex/grading/global/physical selections remain unresolved.
+
+### Acceptance boundary
+
+Criteria 1–4 and 14–16 receive additional explicit finite definitions, proofs and native independent checks, but remain physically incomplete. Criteria 5–12 (selected gauge/global group, chiral matter/charges, chirality/generations, Higgs/vacuum, interactions and full anomalies of a derived spectrum) remain UNRESOLVED or BLOCKED in **every** route. Criterion 13 retains free physical choices; criterion 17 is an adversarial self-review, not independent expert review. No derived-spectrum anomaly cancellation or numerical prediction is claimed. Not all possible future continuations have been proved impossible. The full mandate is **NOT COMPLETE**.
+
+The retained sections below describe the earlier finite checkpoint; missing-action statements there mean the missing **selected physical action**, beyond the new weak tensor lift. The older CFS constraint limitation is superseded only on the newly certified finite smooth chart.
 
 ## 1. Definitions, explicit premises and independent constructions
 

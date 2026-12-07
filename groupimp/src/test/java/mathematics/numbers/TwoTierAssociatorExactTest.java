@@ -52,6 +52,47 @@ public class TwoTierAssociatorExactTest {
         System.out.println("EXACT_ORDINARY_DERIVATION_DIMENSION="+ds.size());
         System.out.println("EXACT_INTERSECTION_DIMENSION="+intersection.size());
     }
+    @Test public void independentlyComputedFullDerivationsSpanTheSameBinaryKernel() {
+        List<RationalMatrix> basis=FullTwoTierDerivationAlgebra.model().basis();
+        assertEquals(MODEL.ordinaryDerivations().size(),basis.size());
+        for(RationalMatrix d:basis) assertTrue(MODEL.isOrdinaryDerivation(d));
+        mathematics.linear.RationalHomogeneousSystem rank=new mathematics.linear.RationalHomogeneousSystem(basis.size());
+        outer:for(int r=0;r<128;r++) for(int c=0;c<128;c++) {
+            Rational[] row=new Rational[basis.size()];
+            for(int k=0;k<row.length;k++) row[k]=basis.get(k).get(r,c);
+            rank.add(row); if(rank.rank()==basis.size()) break outer;
+        }
+        assertEquals(basis.size(),rank.rank());
+        // Inclusion, equal dimension and independence identify the two exact spaces.
+        // The previously computed four-ideal obstruction therefore concerns this
+        // same binary kernel, NOT the separate 282-dimensional ternary kernel.
+        assertEquals(GaugeEmbeddingStatus.FALSIFIED,TwoTierGaugeEmbeddingAnalysis.model().abstractSu3Status());
+    }
+    @Test public void ternaryStabilizerSplitsIntoFreeRadicalEndomorphismsAndBinaryImageAction() {
+        RationalMatrix p=MODEL.associatorRadicalProjector();
+        assertEquals(16,p.rank()); assertEquals(p,p.multiply(p)); assertEquals(p,p.transpose());
+        RationalMatrix cert=MODEL.associatorSplittingCertificate();
+        assertEquals(new RationalMatrix(new Rational[][]{
+                {Rational.of(16),Rational.of(112),Rational.of(256),Rational.of(282)},
+                {Rational.of(26),Rational.of(26),Rational.of(128),Rational.of(282)}}),cert);
+        // Directly check that every returned ternary operator is block diagonal.
+        for(RationalMatrix x:MODEL.solve()) for(int r=0;r<128;r++) for(int c=0;c<128;c++)
+            if(!p.get(r,r).equals(p.get(c,c))) assertEquals(Rational.ZERO,x.get(r,c));
+        // Every radical coordinate annihilates the native associator in all slots.
+        for(int r=0;r<128;r++) if(p.get(r,r).equals(Rational.ONE))
+            for(int j=0;j<128;j++) for(int k=0;k<128;k++) {
+                assertTrue(TwoTierAlgebra.basisAssociatorIsZero(r,j,k));
+                assertTrue(TwoTierAlgebra.basisAssociatorIsZero(j,r,k));
+                assertTrue(TwoTierAlgebra.basisAssociatorIsZero(j,k,r));
+            }
+        // An explicit radical endomorphism is ternary, but not an ordinary derivation.
+        assertTrue(MODEL.preservesAssociator(p)); assertFalse(MODEL.isOrdinaryDerivation(p));
+        ConcreteMathematics math=new ConcreteMathematics();
+        assertEquals(p,math.twoTierOperators.algebra().buildAlgebraItem(MODEL).<RationalMatrix>performAlgebraTransfer("associator-radical-projector").perform().getResult());
+        assertEquals(cert,math.twoTierOperators.algebra().buildAlgebraItem(MODEL).<RationalMatrix>performAlgebraTransfer("associator-splitting-certificate").perform().getResult());
+        assertEquals(p,math.flow(math.twoTierOperators,Collections.singletonList(MODEL)).<RationalMatrix>performAlgebraTransfer("associator-radical-projector").<RationalMatrix>collectAlgebraItems().get(0).getResult());
+        assertEquals(cert,math.flow(math.twoTierOperators,Collections.singletonList(MODEL)).<RationalMatrix>performAlgebraTransfer("associator-splitting-certificate").<RationalMatrix>collectAlgebraItems().get(0).getResult());
+    }
     @Test public void nativeTypedFlowReturnsTheComputedOperatorBasis() {
         ConcreteMathematics math=new ConcreteMathematics();
         List<algebra.IAlgebraItem<RationalMatrix>> result=TwoTierFlow.execute(math,MODEL).collectAlgebraItems();

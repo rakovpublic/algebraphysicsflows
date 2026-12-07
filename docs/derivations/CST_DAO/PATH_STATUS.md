@@ -1,5 +1,11 @@
 # Path B — CST–DA/O
 
+## Active increment — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
+
+IMPLEMENTED finite weak action: this causal order defines K=L-L^T from its own cover links, acting as Kf on O(Q)^N. It is coordinate-skew, faithful as a tensor representation of M_N(Q), but not a nonzero ordinary or ternary derivation of the pointwise octonionic product. Actual product/quotient/intertwiner equations and proofs are in `../SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md`; tests exercise this order-derived action independently of CDT. Coordinate skewness does not select a physical compact gauge algebra.
+
+The physical order-derived chiral module/action, differential kernel selection and continuum limit remain UNRESOLVED. No Two-Tier or CDT conclusion is imported. The older missing-map statements below refer now to physical selection beyond this explicit kinematic lift, not to its absence. Zero complete physical SM derivations.
+
 - **Premises:** a validated locally finite (here finite) partial order, actual rational octonions and an independently supplied rational module action.
 - **Completed finite mathematics:** intervals, links, longest chains and maximum antichains; new label-independent incidence zeta and Mobius inverse with a nilpotent-chain proof in `INCIDENCE_INVERSION.md`. Existing DA/O module calculations retain their input-action scope.
 - **Native implementation:** `FiniteCausalSet`, `CSTInvariantExpansion`, `CSTDiscreteOperator`, `CSTIncidenceCalculus`, `DAOJointModuleDecomposition`, registrations in `CCDRFinitePathAlgebra`.
