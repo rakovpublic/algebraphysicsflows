@@ -691,9 +691,14 @@ FiniteCocone.from-transformation	FiniteCoconeAlgebra	FiniteCocone.from-transform
 FiniteCocone.opposite	FiniteCoconeAlgebra	opposite	FiniteCocone	-	FiniteCone	SCALAR	TOTAL	ITransferOperation
 FiniteCocone.opposite-cone	FiniteCoconeAlgebra	FiniteCocone.opposite-cone	FiniteCone	-	FiniteCocone	SCALAR	TOTAL	ITransferOperation
 DAOJointModule.analyze	DAOModuleDecompositionAlgebra	analyze	DAOJointModule	-	DAOJointModuleResult	SCALAR	TOTAL	ITransferOperation
+DAOJointModule.octonion-stabilizer-complement	DAOModuleDecompositionAlgebra	DAOJointModule.octonion-stabilizer-complement	Unit	-	DAOJointModule	SCALAR	TOTAL	ITransferOperation
+DAOJointModule.octonion-stabilizer-complex-structure	DAOModuleDecompositionAlgebra	DAOJointModule.octonion-stabilizer-complex-structure	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 DAOJointModule.commutant	DAOModuleDecompositionAlgebra	commutant	DAOJointModule	-	Mat(Q)	LIST	TOTAL	ITransferFlatOperation
 DAOJointModule.invariant-subspaces	DAOModuleDecompositionAlgebra	invariant-subspaces	DAOJointModule	-	Mat(Q)	LIST	TOTAL	ITransferFlatOperation
 DAOJointModule.positive-metric-irreducibility-certificate	DAOModuleDecompositionAlgebra	positive-metric-irreducibility-certificate	DAOJointModule	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+DAOJointModule.complexification-certificate	DAOModuleDecompositionAlgebra	complexification-certificate	DAOJointModule	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+DAOJointModule.complex-module-certificate	DAOModuleDecompositionAlgebra	complex-module-certificate	DAOJointModule	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+DAOJointModule.complex-eigenprojector	DAOModuleDecompositionAlgebra	complex-eigenprojector	DAOJointModule	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 DAOJointModule.factor-preserves-metric	DAOModuleDecompositionAlgebra	DAOJointModule.factor-preserves-metric	DAOCompactFactorSelection	N	Boolean	SCALAR	PARTIAL	IUnsafeOperation
 DAOJointModule.factor-preserves-complex-structure	DAOModuleDecompositionAlgebra	DAOJointModule.factor-preserves-complex-structure	DAOCompactFactorSelection	N	Boolean	SCALAR	PARTIAL	IUnsafeOperation
 DAOJointModule.factor-preserves-singlet	DAOModuleDecompositionAlgebra	DAOJointModule.factor-preserves-singlet	DAOCompactFactorSelection	N	Boolean	SCALAR	PARTIAL	IUnsafeOperation
@@ -761,6 +766,11 @@ CCDRFinitePath.connection-triangle-curvature	CCDRFinitePathAlgebra	CCDRFinitePat
 CCDRFinitePath.cfs-rank-one-moments	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-rank-one-moments	FiniteCFSMeasure	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.cfs-rank-one-supporting-potential	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-rank-one-supporting-potential	FiniteCFSMeasure	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 CCDRFinitePath.cfs-rank-one-minimum	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-rank-one-minimum	Vec(Q)	-	FiniteCFSMeasure	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.box-fold-geometry	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-geometry	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.box-fold-from-self-extent	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-from-self-extent	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.box-fold-scores	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-scores	CCDRBoxFoldGeometry	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.box-fold-minimizers	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-minimizers	CCDRBoxFoldGeometry	-	Vec(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.box-fold-occupancy-comparison	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-occupancy-comparison	CCDRBoxFoldGeometry	Vec(Q)	Mat(Q)	SCALAR	PARTIAL	IUnsafeOperation
 Q(zeta_12).add	RationalCyclotomicAlgebra	add	Q(zeta_12)	Q(zeta_12)	Q(zeta_12)	SCALAR	TOTAL	IOperation
 Q(zeta_12).subtract	RationalCyclotomicAlgebra	subtract	Q(zeta_12)	Q(zeta_12)	Q(zeta_12)	SCALAR	TOTAL	IOperation
 Q(zeta_12).multiply	RationalCyclotomicAlgebra	multiply	Q(zeta_12)	Q(zeta_12)	Q(zeta_12)	SCALAR	TOTAL	IOperation

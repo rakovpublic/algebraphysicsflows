@@ -1,0 +1,86 @@
+{
+  "task": "056",
+  "input_branch": "ccdr-derivation-audit",
+  "input_head": "c33c22e3f209dfabb75310bc716f532045cccd3d",
+  "toolchain": {
+    "java": "Temurin17.0.21.1+2",
+    "maven": "3.9.11",
+    "initial_PATH_executables": false,
+    "installation_needed": false,
+    "compiler_target": "1.8",
+    "actual_JDK8_runtime_test": false
+  },
+  "canonical_synthesis_sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+  "baseline": {
+    "tests": 1256,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xml_reports": 151
+  },
+  "final_maven": {
+    "tests": 1271,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xml_reports": 153,
+    "build_result": "BUILD SUCCESS",
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "execution_copy": "/tmp/ccdr-task056-dev",
+    "completion_line": "[INFO] Finished at: 2026-12-07T10:46:21Z",
+    "elapsed_line": "[INFO] Total time:  12:27 min"
+  },
+  "focused_maven": {
+    "tests": 19,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0
+  },
+  "python_unittest": {
+    "tests": 47,
+    "exit": 0,
+    "new_independent_tests": 9
+  },
+  "reference_fixtures": {
+    "cases": 104,
+    "exit": 0
+  },
+  "native_catalog": {
+    "operations": 2022,
+    "owners": 83,
+    "check_exit": 0
+  },
+  "scoped_coverage": {
+    "concepts": 2512,
+    "check_exit": 0
+  },
+  "executed_delivered_source_identity": {
+    "files": 578,
+    "mismatches": [],
+    "manifest": "docs/audit/evidence/task056/executed-source-sha256.json"
+  },
+  "production_bytecode_majors": {
+    "52": 564
+  },
+  "new_java_tests": 15,
+  "new_registered_operations": 10,
+  "new_production_files": 1,
+  "modified_production_files": 5,
+  "physical_SM_complete_paths": 0,
+  "remote_writes": false,
+  "limitations": [
+    "No full physical Standard Model derivation",
+    "Selected octonion unit e4 is not spacetime-derived",
+    "Internal J projectors are not physical Weyl chirality",
+    "Box counterexample concerns positive-cg sufficiency, not all self-gravitating folds",
+    "No full complex CFS minimum or native complex-measure integration",
+    "No external independent human/model/proof-assistant review"
+  ],
+  "operational_notes": [
+    "One source-synchronization command exceeded120s on mounted storage; no mathematical test failed. Efficient synchronization completed before final run.",
+    "Full Maven builds launched in background; success is established by completed BUILD SUCCESS logs and final XML, not an independently captured shell exit code.",
+    "Existing Log4j/encoding/Java8 bootstrap-classpath warnings retained."
+  ],
+  "archive_validation": "See standalone verification-summary.json for outer ZIP validation."
+}

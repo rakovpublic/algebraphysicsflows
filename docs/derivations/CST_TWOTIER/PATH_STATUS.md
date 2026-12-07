@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Active Task056 — input c33c22e, P5
+
+Native Two-Tier product, ideal decomposition and scoped ordinary-Der colour obstruction remain unchanged and regressed. No octonionic triplet, selected J or CDT fold mechanism is imported. This route independently lacks a causal-order-to-boundary physical action/module map and controlled Lorentzian continuum. Full physical SM derivation NOT COMPLETE. Current proof/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Older headings below are historical.
+
 ## Active checkpoint — CONNECTION-055, live input11544d1 (2026-12-07)
 
 1. **Spacetime:** actual order-derived K=L-L^T and its cover-link support, independent of CDT/CFS.

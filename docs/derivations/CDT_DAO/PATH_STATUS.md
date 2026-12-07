@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Active Task056 — input c33c22e, P1
+
+Conditional complexification/chosen-J module certificates and actual selected-e4 octonionic6D complement are now native: real commutant2/self-adjoint part1, chosen complex dimension3 irreducible, complexification splits into conjugate3D pieces. This does not select e4/J/W from CDT or identify Weyl chirality. The optional shortest-axis/isoperimetric bridge needs more than cg>0; exact box counterexample retained. CDT ensemble/refinement/spinor/physical module map remain missing. No CFS/CST result transferred; full physical SM derivation NOT COMPLETE. Current proofs/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Earlier active headings below are historical.
+
 ## Active checkpoint — CONNECTION-055, live input11544d1 (2026-12-07)
 
 1. **Spacetime:** its actual triangulation cochain Hodge–Dirac supplies K; indices are cochains, not spinors. CDT dynamics/refinement remain unselected.

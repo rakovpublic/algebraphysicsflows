@@ -25317,7 +25317,7 @@
       "operation_signature": null,
       "arity": null,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -25391,7 +25391,7 @@
       "operation_signature": null,
       "arity": null,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -79698,7 +79698,7 @@
       "operation_signature": "DAOJointModule -> DAOJointModuleResult",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.analyze",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.analyze",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -79758,6 +79758,148 @@
       "legacy_operation_interface": "ITransferOperation"
     },
     {
+      "id": "concrete-operation.DAOJointModule.octonion-stabilizer-complement",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.octonion-stabilizer-complement",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Unit",
+      "domain_B": null,
+      "domain_C": "DAOJointModule",
+      "operation_signature": "Unit -> DAOJointModule",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.octonion-stabilizer-complement",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "DAOJointModule.octonion-stabilizer-complement",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.octonion-stabilizer-complement",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.octonion-stabilizer-complex-structure",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.octonion-stabilizer-complex-structure",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Unit",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Unit -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.octonion-stabilizer-complex-structure",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "DAOJointModule.octonion-stabilizer-complex-structure",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "DAOJointModule.octonion-stabilizer-complex-structure",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
       "id": "concrete-operation.DAOJointModule.commutant",
       "mathematical_area": "Concrete MathTool algebras",
       "subfield": "DAOModuleDecompositionAlgebra",
@@ -79770,7 +79912,7 @@
       "operation_signature": "DAOJointModule -> List(Mat(Q))",
       "arity": 1,
       "scalar_or_flat": "LIST",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.commutant",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.commutant",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -79843,7 +79985,7 @@
       "operation_signature": "DAOJointModule -> List(Mat(Q))",
       "arity": 1,
       "scalar_or_flat": "LIST",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.invariant-subspaces",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.invariant-subspaces",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -79916,7 +80058,7 @@
       "operation_signature": "DAOJointModule x Mat(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.positive-metric-irreducibility-certificate",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.positive-metric-irreducibility-certificate",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -79975,6 +80117,222 @@
       "legacy_operation_interface": "ILeftProjectionOperation"
     },
     {
+      "id": "concrete-operation.DAOJointModule.complexification-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.complexification-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOJointModule",
+      "domain_B": "Mat(Q)",
+      "domain_C": "Mat(Q)",
+      "operation_signature": "DAOJointModule x Mat(Q) -> Mat(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.complexification-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Supplied rational symmetric positive definite metric; complexification answer is conditional on checked adjoint stability, -1 denotes inconclusive."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ILeftProjectionOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "DAOJointModule.complexification-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "complexification-certificate",
+      "legacy_operation_interface": "ILeftProjectionOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.complex-module-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.complex-module-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOJointModule",
+      "domain_B": "Mat(Q)",
+      "domain_C": "Mat(Q)",
+      "operation_signature": "DAOJointModule x Mat(Q) -> Mat(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.complex-module-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Stack G then J; G positive definite, J^2=-I, J orthogonal and commuting with every generator; -1 denotes missing adjoint stability, not irreducibility."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ILeftProjectionOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "DAOJointModule.complex-module-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "complex-module-certificate",
+      "legacy_operation_interface": "ILeftProjectionOperation"
+    },
+    {
+      "id": "concrete-operation.DAOJointModule.complex-eigenprojector",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "DAOModuleDecompositionAlgebra",
+      "concept": "DAOJointModule.complex-eigenprojector",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "DAOJointModule",
+      "domain_B": "Mat(Q)",
+      "domain_C": "Mat(Q)",
+      "operation_signature": "DAOJointModule x Mat(Q) -> Mat(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.complex-eigenprojector",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Same checked stacked G,J; output is realification of (I-iJ)/2 on the complexification, not a physical Weyl projector."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ILeftProjectionOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "groupimp/src/main/java/operations/simple/SecondResultOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java",
+        "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/DAOModuleDecompositionAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "DAOJointModule.complex-eigenprojector",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "complex-eigenprojector",
+      "legacy_operation_interface": "ILeftProjectionOperation"
+    },
+    {
       "id": "concrete-operation.DAOJointModule.factor-preserves-metric",
       "mathematical_area": "Concrete MathTool algebras",
       "subfield": "DAOModuleDecompositionAlgebra",
@@ -79987,7 +80345,7 @@
       "operation_signature": "DAOCompactFactorSelection x N -> Boolean",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.factor-preserves-metric",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.factor-preserves-metric",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80059,7 +80417,7 @@
       "operation_signature": "DAOCompactFactorSelection x N -> Boolean",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.factor-preserves-complex-structure",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.factor-preserves-complex-structure",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80131,7 +80489,7 @@
       "operation_signature": "DAOCompactFactorSelection x N -> Boolean",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.factor-preserves-singlet",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.factor-preserves-singlet",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80203,7 +80561,7 @@
       "operation_signature": "DAOGaugeActionAudit -> Boolean",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.gauge-lie-closed",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.gauge-lie-closed",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80274,7 +80632,7 @@
       "operation_signature": "DAOGaugeActionAudit -> Boolean",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.gauge-direct-sum",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.gauge-direct-sum",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80345,7 +80703,7 @@
       "operation_signature": "DAOGaugeActionAudit -> Boolean",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.gauge-formal-faithful",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.gauge-formal-faithful",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80416,7 +80774,7 @@
       "operation_signature": "DAOAnomalyTraceAudit -> List(DAOAnomalyTraceResult)",
       "arity": 1,
       "scalar_or_flat": "LIST",
-      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved; native operation DAOJointModule.anomaly-traces",
+      "representation_scope": "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved; native operation DAOJointModule.anomaly-traces",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -80983,7 +81341,7 @@
       "operation_signature": "CCDRFinitePath -> CCDRFinitePathResult",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.analyze",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.analyze",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81064,7 +81422,7 @@
       "operation_signature": "CCDRFinitePath -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.finite-operator",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.finite-operator",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81145,7 +81503,7 @@
       "operation_signature": "SuppliedAffineRGMap -> Affine(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-fixed-points",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-fixed-points",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81226,7 +81584,7 @@
       "operation_signature": "SuppliedAffineRGMap -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-jacobian",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-jacobian",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81307,7 +81665,7 @@
       "operation_signature": "SuppliedAffineRGMap x Vec(Q) -> Vec(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-step",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.rg-step",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81388,7 +81746,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-transfer",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-transfer",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81468,7 +81826,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-blocked-transfer",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-blocked-transfer",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81548,7 +81906,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-balance-metric",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-balance-metric",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81628,7 +81986,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-row-tails",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-row-tails",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81708,7 +82066,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-two-step-tail-bounds",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-two-step-tail-bounds",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81788,7 +82146,7 @@
       "operation_signature": "CDTRootedStripTransfer -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-one-coupling-residual",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.strip-one-coupling-residual",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81868,7 +82226,7 @@
       "operation_signature": "CSTIncidenceCalculus -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-zeta",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-zeta",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -81948,7 +82306,7 @@
       "operation_signature": "CSTIncidenceCalculus -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-mobius",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cst-mobius",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82028,7 +82386,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-first-variation",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-first-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82108,7 +82466,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-second-variation",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-operator-second-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82188,7 +82546,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-first-variation",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-first-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82269,7 +82627,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-second-variation",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-boundedness-second-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82350,7 +82708,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-volume-first-variation",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-volume-first-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82431,7 +82789,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-first-variation",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-first-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82512,7 +82870,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-second-variation",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-trace-second-variation",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82593,7 +82951,7 @@
       "operation_signature": "CFSOperatorVariation -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-right-functional-polynomials",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-right-functional-polynomials",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82674,7 +83032,7 @@
       "operation_signature": "CFSOperatorVariation -> Q",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-right-admissible-radius",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-right-admissible-radius",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82755,7 +83113,7 @@
       "operation_signature": "CFSOperatorVariation x Q -> Boolean",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-right-constraint-feasible",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-right-constraint-feasible",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82836,7 +83194,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-gradients",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-gradients",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82917,7 +83275,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-jacobian",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-jacobian",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -82998,7 +83356,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-projector",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-projector",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83079,7 +83437,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Vec(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-descent-direction",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-descent-direction",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83160,7 +83518,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Affine(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-stationary-multipliers",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-stationary-multipliers",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83241,7 +83599,7 @@
       "operation_signature": "CFSConstraintAnalysis -> Boolean",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-regular",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-constraint-regular",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83322,7 +83680,7 @@
       "operation_signature": "CFSConstraintAnalysis -> List(Vec(Q))",
       "arity": 1,
       "scalar_or_flat": "LIST",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-basis",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-tangent-basis",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83404,7 +83762,7 @@
       "operation_signature": "CFSConstraintAnalysis x Vec(Q) -> Boolean",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-kkt-multiplier",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-kkt-multiplier",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83485,7 +83843,7 @@
       "operation_signature": "CFSConstraintAnalysis x Vec(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-lagrangian-hessian",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-lagrangian-hessian",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83566,7 +83924,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-kernel",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-kernel",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83647,7 +84005,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-leibniz-residuals",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-leibniz-residuals",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83728,7 +84086,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-product-residuals",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-product-residuals",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83809,7 +84167,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Boolean",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-unit-preserved",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-unit-preserved",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83890,7 +84248,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-metric-skew-residual",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-metric-skew-residual",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -83971,7 +84329,7 @@
       "operation_signature": "FiniteAlgebraFieldAction x Mat(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-apply",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-apply",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84052,7 +84410,7 @@
       "operation_signature": "FiniteAlgebraFieldAction x Mat(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-linear-descent",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-linear-descent",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84133,7 +84491,7 @@
       "operation_signature": "FiniteAlgebraFieldAction x Mat(Q) -> FiniteAlgebraFieldAction",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-with-kernel",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-action-with-kernel",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84214,7 +84572,7 @@
       "operation_signature": "FiniteAlgebraFieldAction -> FiniteAlgebraConnection",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-flat-connection",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.field-flat-connection",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84294,7 +84652,7 @@
       "operation_signature": "FiniteAlgebraConnection -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-incidence",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-incidence",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84374,7 +84732,7 @@
       "operation_signature": "FiniteAlgebraConnection -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-matrix",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-matrix",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84454,7 +84812,7 @@
       "operation_signature": "FiniteAlgebraConnection -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-links",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-links",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84534,7 +84892,7 @@
       "operation_signature": "FiniteAlgebraConnection -> Boolean",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-product-compatible",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-product-compatible",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84614,7 +84972,7 @@
       "operation_signature": "FiniteAlgebraConnection x Mat(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-apply",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-apply",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84694,7 +85052,7 @@
       "operation_signature": "FiniteAlgebraConnection x Mat(Q) -> FiniteAlgebraConnection",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-with-links",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-with-links",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84774,7 +85132,7 @@
       "operation_signature": "FiniteAlgebraConnection x Mat(Q) -> FiniteAlgebraConnection",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-gauge-transform",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-gauge-transform",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84854,7 +85212,7 @@
       "operation_signature": "FiniteAlgebraConnection x Mat(Q) -> Q",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-coordinate-energy",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-coordinate-energy",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -84934,7 +85292,7 @@
       "operation_signature": "FiniteAlgebraConnection x Vec(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-triangle-curvature",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.connection-triangle-curvature",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -85014,7 +85372,7 @@
       "operation_signature": "FiniteCFSMeasure -> Mat(Q)",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-rank-one-moments",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-rank-one-moments",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -85094,7 +85452,7 @@
       "operation_signature": "FiniteCFSMeasure x Mat(Q) -> Mat(Q)",
       "arity": 2,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-rank-one-supporting-potential",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-rank-one-supporting-potential",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -85174,7 +85532,7 @@
       "operation_signature": "Vec(Q) -> FiniteCFSMeasure",
       "arity": 1,
       "scalar_or_flat": "SCALAR",
-      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-rank-one-minimum",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cfs-rank-one-minimum",
       "required_invariants": [
         "Operands and results satisfy membership in the actual Algebra instances.",
         "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
@@ -85240,6 +85598,409 @@
       "runtime_catalog": "ConcreteMathematics",
       "legacy_operation_name": "CCDRFinitePath.cfs-rank-one-minimum",
       "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.box-fold-geometry",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.box-fold-geometry",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "CCDRBoxFoldGeometry",
+      "operation_signature": "Vec(Q) -> CCDRBoxFoldGeometry",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.box-fold-geometry",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "At least three strictly positive rational spatial extents; finite box coordinate quotient only."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.box-fold-geometry",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.box-fold-geometry",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.box-fold-from-self-extent",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.box-fold-from-self-extent",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "CCDRBoxFoldGeometry",
+      "operation_signature": "Vec(Q) -> CCDRBoxFoldGeometry",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.box-fold-from-self-extent",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Vec [ell0,cg,U0,occupancies...], first three strictly positive and at least three nonnegative occupancies."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.box-fold-from-self-extent",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.box-fold-from-self-extent",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.box-fold-scores",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.box-fold-scores",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CCDRBoxFoldGeometry",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "CCDRBoxFoldGeometry -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.box-fold-scores",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.box-fold-scores",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.box-fold-scores",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.box-fold-minimizers",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.box-fold-minimizers",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CCDRBoxFoldGeometry",
+      "domain_B": null,
+      "domain_C": "Vec(Q)",
+      "operation_signature": "CCDRBoxFoldGeometry -> Vec(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.box-fold-minimizers",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "TOTAL",
+      "runtime_operation_id": "CCDRFinitePath.box-fold-minimizers",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.box-fold-minimizers",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.box-fold-occupancy-comparison",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.box-fold-occupancy-comparison",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "CCDRBoxFoldGeometry",
+      "domain_B": "Vec(Q)",
+      "domain_C": "Mat(Q)",
+      "operation_signature": "CCDRBoxFoldGeometry x Vec(Q) -> Mat(Q)",
+      "arity": 2,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.box-fold-occupancy-comparison",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "One nonnegative occupancy per box extent; returns all occupancy and normalized-isoperimetric minimizer indicators including ties."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "IUnsafeOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/MixedOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-07",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.box-fold-occupancy-comparison",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.box-fold-occupancy-comparison",
+      "legacy_operation_interface": "IUnsafeOperation"
     },
     {
       "id": "concrete-operation.Q(zeta_12).add",
@@ -185082,6 +185843,8 @@
         "AbelianGroupType.zero",
         "Boolean.one",
         "Boolean.zero",
+        "DAOJointModule.octonion-stabilizer-complement",
+        "DAOJointModule.octonion-stabilizer-complex-structure",
         "DixonZ2(Q).group-generator",
         "DixonZ2(Q).group-idempotent-minus",
         "DixonZ2(Q).group-idempotent-minus-left-projector",
@@ -186762,6 +187525,10 @@
         "Affine(Q).minimum-norm",
         "Affine(Q).particular",
         "Affine(Q).solve",
+        "CCDRFinitePath.box-fold-from-self-extent",
+        "CCDRFinitePath.box-fold-geometry",
+        "CCDRFinitePath.box-fold-minimizers",
+        "CCDRFinitePath.box-fold-occupancy-comparison",
         "CCDRFinitePath.cfs-descent-direction",
         "CCDRFinitePath.cfs-kkt-multiplier",
         "CCDRFinitePath.cfs-lagrangian-hessian",
@@ -186864,6 +187631,8 @@
       "supported_operations": [
         "Affine(Q).least-squares",
         "Affine(Q).solve",
+        "CCDRFinitePath.box-fold-occupancy-comparison",
+        "CCDRFinitePath.box-fold-scores",
         "CCDRFinitePath.cfs-constraint-gradients",
         "CCDRFinitePath.cfs-constraint-jacobian",
         "CCDRFinitePath.cfs-lagrangian-hessian",
@@ -186896,7 +187665,11 @@
         "CCDRFinitePath.strip-transfer",
         "CCDRFinitePath.strip-two-step-tail-bounds",
         "DAOJointModule.commutant",
+        "DAOJointModule.complex-eigenprojector",
+        "DAOJointModule.complex-module-certificate",
+        "DAOJointModule.complexification-certificate",
         "DAOJointModule.invariant-subspaces",
+        "DAOJointModule.octonion-stabilizer-complex-structure",
         "DAOJointModule.positive-metric-irreducibility-certificate",
         "DixonZ2(Q).from-left-multiplication-matrix",
         "DixonZ2(Q).group-idempotent-minus-left-projector",

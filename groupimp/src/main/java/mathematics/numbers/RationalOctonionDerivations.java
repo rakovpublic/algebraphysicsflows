@@ -39,6 +39,29 @@ public final class RationalOctonionDerivations {
         if(selected.size()!=8)throw new IllegalStateException("Expected an 8-dimensional stabilizer of l; computed rank="+selected.size());
         return Collections.unmodifiableList(selected);
     }
+    /** Restriction to W=(span{1,e4})^perp; the unit e4 is selected data,
+     * not a physically derived colour direction. Basis e1,e2,e3,e5,e6,e7.
+     */
+    public static List<RationalMatrix> stabilizerComplementGenerators() {
+        int[] indices={1,2,3,5,6,7}; List<RationalMatrix> out=new ArrayList<>();
+        for(RationalMatrix a:su3StabilizerCandidates()) {
+            Rational[][] restricted=new Rational[6][6];
+            for(int r=0;r<6;r++) for(int c=0;c<6;c++) restricted[r][c]=a.get(indices[r],indices[c]);
+            for(int c:indices) if(a.get(0,c).signum()!=0 || a.get(4,c).signum()!=0)
+                throw new IllegalStateException("Stabilizer does not preserve octonionic complement");
+            out.add(new RationalMatrix(restricted));
+        }
+        return Collections.unmodifiableList(out);
+    }
+    /** Actual octonionic left multiplication by e4 restricted to W, not an
+     * associative surrogate for the octonion product. J^2=-I follows by alternativity.
+     */
+    public static RationalMatrix stabilizerComplementComplexStructure() {
+        int[] indices={1,2,3,5,6,7}; RationalMatrix left=operator(basis(4),true);
+        Rational[][] out=new Rational[6][6];
+        for(int r=0;r<6;r++) for(int c=0;c<6;c++) out[r][c]=left.get(indices[r],indices[c]);
+        return new RationalMatrix(out);
+    }
     private static List<Rational[]> nullspace(Rational[][] input){
         int rows=input.length,cols=input[0].length;Rational[][] a=new Rational[rows][cols];for(int r=0;r<rows;r++)a[r]=input[r].clone();
         List<Integer> pivots=new ArrayList<>();int pivotRow=0;

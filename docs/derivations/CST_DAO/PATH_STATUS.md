@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Active Task056 — input c33c22e, P2
+
+DA/O conditional complexification/chosen-J tools and the native selected-e4 octonionic complement are available as algebraic primitives only. No causal-order-to-J/W/spinor map is supplied, and no CDT fold/chirality conclusion is transferred. Order-to-Lorentzian-manifold convergence, physical matter selection and continuum dynamics remain independent obligations. Full physical SM derivation NOT COMPLETE. Proofs/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Earlier headings below are historical.
+
 ## Active checkpoint — CONNECTION-055, live input11544d1 (2026-12-07)
 
 1. **Spacetime:** this causal order's own cover-link skew operator supplies K; no CDT kernel is borrowed.

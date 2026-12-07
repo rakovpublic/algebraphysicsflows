@@ -1,5 +1,9 @@
 # Path D — CDT–Two-Tier
 
+## Active Task056 — input c33c22e, P4
+
+Two-Tier128D native product, ordinary26D colour obstruction, old12D ideal split and ternary gl16-plus-ordinary theorem are retained, not repeated. DA/O complex-triplet result is NOT transferred. Optional geometric shortest-axis equivalence is not implied by cg>0 alone, as the exact box counterexample shows; it is not a no-go for a constrained physical fold. CDT-derived admissible boundary representation, spin/chirality, dynamics and continuum remain open. Full physical SM derivation NOT COMPLETE. Current proof/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Older headings below are historical.
+
 ## Active checkpoint — CONNECTION-055, live input11544d1 (2026-12-07)
 
 1. **Spacetime:** this route's own CDT cochain Hodge–Dirac supplies K; cochains are not spinors. Physical ensemble/dynamics remain unresolved.

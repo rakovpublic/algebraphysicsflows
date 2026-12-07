@@ -144,6 +144,71 @@ public final class DAOJointModuleDecomposition implements Serializable {
         boolean sufficient=stable && symmetricDimension==1;
         return new RationalMatrix(new Rational[][]{{stable?Rational.ONE:Rational.ZERO,Rational.of(symmetricDimension),sufficient?Rational.ONE:Rational.ZERO}});
     }
+    /** Field-extension diagnostic under the same positive adjoint-stable span hypothesis.
+     * Columns: stable, real commutant dimension, self-adjoint commutant dimension,
+     * real irreducible, complexification irreducible (1=yes,0=no,-1=inconclusive).
+     * Complexification is not the choice of a complex structure on the real space.
+     */
+    public RationalMatrix complexificationCertificate(RationalMatrix metric) {
+        RationalMatrix real=positiveMetricIrreducibilityCertificate(metric);
+        int c=commutant().size(); boolean stable=real.get(0,0).equals(Rational.ONE);
+        return new RationalMatrix(new Rational[][]{{real.get(0,0),Rational.of(c),real.get(0,1),real.get(0,2),
+                stable?(c==1?Rational.ONE:Rational.ZERO):Rational.of(-1)}});
+    }
+    /** Stack G then J (2n by n): G>0, J^2=-I, J^t G J=G and [J,g_i]=0.
+     * Columns: original span adjoint-stable, real dimension of End_(g,J),
+     * Hermitian part dimension, complex irreducible (1/0, or -1 if inconclusive).
+     * No J, chirality or physical representation is selected by this operation.
+     */
+    public RationalMatrix complexModuleCertificate(RationalMatrix metricAndJ) {
+        RationalMatrix[] pair=checkedMetricAndComplexStructure(metricAndJ);
+        RationalMatrix metric=pair[0], j=pair[1];
+        boolean stable=positiveMetricIrreducibilityCertificate(metric).get(0,0).equals(Rational.ONE);
+        List<RationalMatrix> extended=new ArrayList<>(generators); extended.add(j);
+        List<RationalMatrix> cs=commutant(extended);
+        Rational[][] eq=new Rational[dimension*dimension][cs.size()];
+        for(int k=0;k<cs.size();k++) {
+            RationalMatrix skew=metric.multiply(cs.get(k)).subtract(cs.get(k).transpose().multiply(metric));
+            for(int r=0;r<dimension;r++) for(int c=0;c<dimension;c++) eq[r*dimension+c][k]=skew.get(r,c);
+        }
+        int hermitian=cs.size()-new RationalMatrix(eq).rank();
+        return new RationalMatrix(new Rational[][]{{stable?Rational.ONE:Rational.ZERO,Rational.of(cs.size()),
+                Rational.of(hermitian),stable?(hermitian==1?Rational.ONE:Rational.ZERO):Rational.of(-1)}});
+    }
+    /** Realification of P_+=(I-iJ)/2 on V tensor_Q C, not a Weyl projector.
+     * Complement I-P_+ is P_-. Each has complex rank n/2, realified rank n.
+     * Uses the existing rational matrix type rather than a second complex library.
+     */
+    public RationalMatrix complexEigenprojector(RationalMatrix metricAndJ) {
+        RationalMatrix j=checkedMetricAndComplexStructure(metricAndJ)[1];
+        Rational half=Rational.ONE.divide(Rational.of(2));
+        Rational[][] out=new Rational[2*dimension][2*dimension];
+        for(int r=0;r<dimension;r++) for(int c=0;c<dimension;c++) {
+            Rational id=r==c?half:Rational.ZERO, v=j.get(r,c).multiply(half);
+            out[r][c]=id; out[r][dimension+c]=v;
+            out[dimension+r][c]=v.negate(); out[dimension+r][dimension+c]=id;
+        }
+        RationalMatrix p=new RationalMatrix(out);
+        if(!p.multiply(p).equals(p) || p.rank()!=dimension)
+            throw new IllegalStateException("Complex eigenspace projector certificate failed");
+        return p;
+    }
+    private RationalMatrix[] checkedMetricAndComplexStructure(RationalMatrix stacked) {
+        int n=dimension;
+        if(stacked.rows()!=2*n || stacked.columns()!=n)
+            throw mathematics.core.MathFailure.invalid("Supply stacked positive metric G and commuting orthogonal complex structure J");
+        Rational[][] ga=new Rational[n][n], ja=new Rational[n][n];
+        for(int r=0;r<n;r++) for(int c=0;c<n;c++) { ga[r][c]=stacked.get(r,c); ja[r][c]=stacked.get(n+r,c); }
+        RationalMatrix g=new RationalMatrix(ga), j=new RationalMatrix(ja);
+        positiveMetricIrreducibilityCertificate(g); // exact metric validation, no inferred simplicity
+        if(!j.multiply(j).equals(RationalMatrix.identity(n).scale(Rational.of(-1))))
+            throw mathematics.core.MathFailure.invalid("J squared must equal minus identity");
+        if(!j.transpose().multiply(g).multiply(j).equals(g))
+            throw mathematics.core.MathFailure.invalid("J must be orthogonal for the supplied metric");
+        for(RationalMatrix a:generators) if(!j.multiply(a).equals(a.multiply(j)))
+            throw mathematics.core.MathFailure.invalid("J must commute with every supplied generator");
+        return new RationalMatrix[]{g,j};
+    }
     private static RationalMatrix leftInverse(RationalMatrix w) { return w.transpose().multiply(w).inverse().multiply(w.transpose()); }
     private void split(RationalMatrix w,List<RationalMatrix> result) {
         if(w.columns()==1) { result.add(w); return; }

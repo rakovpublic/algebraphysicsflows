@@ -10,6 +10,18 @@ import java.util.List;
 /** Typed entry point delegating execution entirely to the existing AlgebraFlow engine. */
 public final class DAOModuleFlow {
     private DAOModuleFlow() { }
+    public static IAlgebraFlow<RationalMatrix> complexification(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metric) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionOperation("complexification-certificate",metric);
+    }
+    public static IAlgebraFlow<RationalMatrix> complexModule(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metricAndJ) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionOperation("complex-module-certificate",metricAndJ);
+    }
+    public static IAlgebraFlow<RationalMatrix> complexEigenprojector(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metricAndJ) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionOperation("complex-eigenprojector",metricAndJ);
+    }
     public static IAlgebraFlow<DAOJointModuleDecomposition.Result> execute(ConcreteMathematics math,List<RationalMatrix> generators) {
         return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
                 .performAlgebraTransfer("analyze");

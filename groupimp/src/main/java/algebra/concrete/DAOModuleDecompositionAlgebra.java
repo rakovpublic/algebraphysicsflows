@@ -13,9 +13,14 @@ public final class DAOModuleDecompositionAlgebra extends ConcreteAlgebra<DAOJoin
         algebra.imp.Algebra<DAOJointModuleDecomposition.Result> results=carrier("DAOJointModuleResult",DAOJointModuleDecomposition.Result.class,"Verified subspaces with separate irreducibility status",x->x.invarianceVerified && x.directSumVerified);
         law("Returned subspace bases W satisfy G_i W = W R_i; commutant operators separately satisfy D G_i = G_i D. Irreducibility requires its own certificate.");
         unary("analyze",algebra(),results,false,DAOJointModuleDecomposition::analyze);
+        unary("octonion-stabilizer-complement",math.unit,algebra(),false,u->new DAOJointModuleDecomposition(mathematics.numbers.RationalOctonionDerivations.stabilizerComplementGenerators()));
+        unary("octonion-stabilizer-complex-structure",math.unit,math.rectangularMatrices.algebra(),false,u->mathematics.numbers.RationalOctonionDerivations.stabilizerComplementComplexStructure());
         unaryFlat("commutant",algebra(),math.rectangularMatrices.algebra(),false,DAOJointModuleDecomposition::commutant);
         unaryFlat("invariant-subspaces",algebra(),math.rectangularMatrices.algebra(),false,DAOJointModuleDecomposition::decompose);
         binary("positive-metric-irreducibility-certificate",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,DAOJointModuleDecomposition::positiveMetricIrreducibilityCertificate);
+        binary("complexification-certificate",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,DAOJointModuleDecomposition::complexificationCertificate);
+        binary("complex-module-certificate",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,DAOJointModuleDecomposition::complexModuleCertificate);
+        binary("complex-eigenprojector",algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,DAOJointModuleDecomposition::complexEigenprojector);
         compactFactors=carrier("DAOCompactFactorSelection",mathematics.numbers.DAOCompactFactorSelection.class,"Actual finite module-preservation tests; global uniqueness unresolved",x->true);
         binary("factor-preserves-metric",compactFactors,math.naturals.algebra(),math.booleans.algebra(),true,(x,i)->x.factorPreservesMetric(i.intValueExact()));
         binary("factor-preserves-complex-structure",compactFactors,math.naturals.algebra(),math.booleans.algebra(),true,(x,i)->x.factorPreservesComplexStructure(i.intValueExact()));

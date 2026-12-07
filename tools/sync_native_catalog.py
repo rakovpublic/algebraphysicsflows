@@ -10,9 +10,9 @@ DATABASE = ROOT / "mathematics-coverage.json"
 MANIFEST = ROOT / "groupimp/src/test/resources/mathematics/concrete-catalog.tsv"
 DATE = "2026-12-07"
 OWNERS = {
-    "DAOModuleDecompositionAlgebra": ("DAOJointModule", "Supplied rational representation: exact commutant, invariant blocks, full-matrix and positive-metric self-adjoint-commutant sufficient irreducibility certificates, plus finite action/trace diagnostics; physical Weyl matching and global factor uniqueness unresolved"),
+    "DAOModuleDecompositionAlgebra": ("DAOJointModule", "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved"),
     "TwoTierAssociatorRegistration": ("TwoTierTensorOperators", "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction; no physical gauge identification"),
-    "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; physical selection, continuum and SM derivation unresolved"),
+    "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; optional occupancy-axis claim tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved"),
     "IntegralConeMapSpaceAlgebra": ("ConeMapSpace", "Additive lattices of retained cone maps and their integral homotopy quotient, with boundary intersection, torsion, class projection and representative squares"),
     "IntegralConeEquivalenceAlgebra": ("ConeEquivalence", "Integral equivalences between retained cones with opposite witnessed squares, both inverse homotopies, bounded retained-inverse solving, composition, typed actions and inverse integral maps"),
     "IntegralConeHomotopyAlgebra": ("ConeHomotopy", "Integral homotopies between retained cone maps, bounded integral solving and complete affine generators, exact witness composition, typed actions and explicit or solved contractions"),
@@ -185,6 +185,12 @@ EXTRA_TESTS = {
     "ResidueRing": "NativeResidueRingTest",
 }
 CONDITIONS = {
+    "complexification-certificate": "Supplied rational symmetric positive definite metric; complexification answer is conditional on checked adjoint stability, -1 denotes inconclusive.",
+    "complex-module-certificate": "Stack G then J; G positive definite, J^2=-I, J orthogonal and commuting with every generator; -1 denotes missing adjoint stability, not irreducibility.",
+    "complex-eigenprojector": "Same checked stacked G,J; output is realification of (I-iJ)/2 on the complexification, not a physical Weyl projector.",
+    "box-fold-geometry": "At least three strictly positive rational spatial extents; finite box coordinate quotient only.",
+    "box-fold-from-self-extent": "Vec [ell0,cg,U0,occupancies...], first three strictly positive and at least three nonnegative occupancies.",
+    "box-fold-occupancy-comparison": "One nonnegative occupancy per box extent; returns all occupancy and normalized-isoperimetric minimizer indicators including ties.",
     "divide": "The divisor must be nonzero.",
     "divide-rational": "The divisor must be nonzero.",
     "quotient": "The divisor must be nonzero; the quotient truncates toward zero.",
