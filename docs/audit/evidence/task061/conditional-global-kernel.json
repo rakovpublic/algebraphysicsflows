@@ -1,0 +1,10 @@
+{
+  "assumptions": "All six explicitly supplied Q,U,D,L,E,N representation types; integer U1 weights with chosen period; linear anomaly charges [q,-q+s,-q-s,-3q,6q-n,n]",
+  "kernel_order_formula": "gcd(2*s,3*q+s,n)",
+  "kernel_type": "cyclic finite kernel for any nonzero charge vector; full U1 if all charges vanish",
+  "exact_phase_enumeration_cases": 244,
+  "primitive_generic_anomaly_free_checks": 156,
+  "primitive_generic_result": "gcd(q,n)=1 and s=+/- (3q-n) imply kernel order gcd(6,n), hence1,2,3 or6",
+  "q_zero_primitive_exception": "kernel trivial",
+  "physical_SM_global_group_selected": false
+}

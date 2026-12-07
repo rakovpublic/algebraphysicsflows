@@ -135,6 +135,8 @@ O(Q).octonion-graded-complex-double-generators	RationalOctonionAlgebra	O(Q).octo
 O(Q).octonion-graded-complex-double-grading	RationalOctonionAlgebra	O(Q).octonion-graded-complex-double-grading	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 O(Q).octonion-graded-double-complex-structure	RationalOctonionAlgebra	O(Q).octonion-graded-double-complex-structure	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 O(Q).octonion-graded-complex-double-certificate	RationalOctonionAlgebra	O(Q).octonion-graded-complex-double-certificate	Unit	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+O(Q).octonion-conditional-orbifold-projector	RationalOctonionAlgebra	O(Q).octonion-conditional-orbifold-projector	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+O(Q).octonion-conditional-orbifold-certificate	RationalOctonionAlgebra	O(Q).octonion-conditional-orbifold-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 O(Q).from-left-multiplication-matrix	RationalOctonionAlgebra	O(Q).from-left-multiplication-matrix	Mat(Q)	-	O(Q)	SCALAR	PARTIAL	ITransferOperation
 O(Q).zero	RationalOctonionAlgebra	O(Q).zero	Unit	-	O(Q)	SCALAR	TOTAL	ITransferOperation
 O(Q).one	RationalOctonionAlgebra	O(Q).one	Unit	-	O(Q)	SCALAR	TOTAL	ITransferOperation
@@ -757,6 +759,8 @@ TwoTierTensorOperators.compact-action-matrices	TwoTierAssociatorRegistration	com
 TwoTierTensorOperators.compact-action-generated-algebra-dimension	TwoTierAssociatorRegistration	compact-action-generated-algebra-dimension	TwoTierTensorOperators	-	Q	SCALAR	PARTIAL	ITransferOperation
 TwoTierTensorOperators.compact-action-bicommutant-certificate	TwoTierAssociatorRegistration	compact-action-bicommutant-certificate	TwoTierTensorOperators	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 TwoTierTensorOperators.compact-action-fixed-projector	TwoTierAssociatorRegistration	compact-action-fixed-projector	TwoTierTensorOperators	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+TwoTierTensorOperators.full-multiplication-envelope-certificate	TwoTierAssociatorRegistration	full-multiplication-envelope-certificate	TwoTierTensorOperators	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+TwoTierTensorOperators.envelope-supplied-su3	TwoTierAssociatorRegistration	envelope-supplied-su3	TwoTierTensorOperators	-	Mat(Q)	LIST	TOTAL	ITransferFlatOperation
 CCDRFinitePath.analyze	CCDRFinitePathAlgebra	analyze	CCDRFinitePath	-	CCDRFinitePathResult	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.finite-operator	CCDRFinitePathAlgebra	finite-operator	CCDRFinitePath	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.rg-fixed-points	CCDRFinitePathAlgebra	CCDRFinitePath.rg-fixed-points	SuppliedAffineRGMap	-	Affine(Q)	SCALAR	PARTIAL	ITransferOperation
@@ -816,6 +820,10 @@ CCDRFinitePath.cfs-hermitian-boundedness-certificate	CCDRFinitePathAlgebra	CCDRF
 CCDRFinitePath.cfs-hermitian-moment-cone	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-moment-cone	FiniteCFSMeasure	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.cfs-hermitian-weight-hessian	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-weight-hessian	FiniteCFSMeasure	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.cfs-hermitian-weight-jet	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-weight-jet	FiniteCFSMeasure	Vec(Q)	Mat(Q)	SCALAR	PARTIAL	IUnsafeOperation
+CCDRFinitePath.cfs-hermitian-insertion-potentials	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-insertion-potentials	FiniteCFSMeasure	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+CCDRFinitePath.cfs-hermitian-weight-kkt	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-weight-kkt	FiniteCFSMeasure	Vec(Q)	Mat(Q)	SCALAR	PARTIAL	IUnsafeOperation
+CCDRFinitePath.conditional-generation-anomalies	CCDRFinitePathAlgebra	CCDRFinitePath.conditional-generation-anomalies	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.conditional-linear-anomaly-charges	CCDRFinitePathAlgebra	CCDRFinitePath.conditional-linear-anomaly-charges	Vec(Q)	-	Vec(Q)	SCALAR	PARTIAL	IOneOperandOperation
 CCDRFinitePath.conditional-two-point-dirac	CCDRFinitePathAlgebra	CCDRFinitePath.conditional-two-point-dirac	Q(i)	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.conditional-two-point-spectral-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.conditional-two-point-spectral-certificate	Q(i)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.conditional-two-point-real-structure	CCDRFinitePathAlgebra	CCDRFinitePath.conditional-two-point-real-structure	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation

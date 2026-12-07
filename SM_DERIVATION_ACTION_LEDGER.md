@@ -1,5 +1,13 @@
 # SM_DERIVATION_ACTION_LEDGER
 
+## CURRENT actions061–065 — input79f31967b187ffe96a9854b90536dad156c14886
+
+Five completed scoped batches: source/Task060 hash and clean-baseline reconciliation; rational full-envelope reproduction plus supplied su3/product/cubic/spectral-obstruction analysis; matched/opposite endpoint octonion projector and odd-Clifford leakage; full-Hermitian insertion/KKT and new non-cyclic10-point CFS competitor; complete conditional anomaly branches and46 canonical Synthesis restrictions with independent six-path/layer tracking. Production uses eight new registered operations in existing owners, no new engine/carrier.
+
+Current CFS global transition **upper bound only**: C10*=1.5774902757976045... (exact restricted-family infimum); native rational witness cap1.5775048777668248 with S<1/6. New20-point descent gives S2=−119527/3969 at fixed V,T,depth. Full M64(C) on its defining native C64 cannot satisfy real order zero; proper subalgebras/enlarged bimodules remain open. The supplied8-triplet complex module has cubic invariant16, so a single same-handed physical interpretation is anomalous; no physical spectrum selected.
+
+Reports: `docs/audit/TASK061_MATHEMATICAL_RESULTS.md`, `TASK061_SYNTHESIS_CONSTRAINTS.md`, `TASK061_LAYER_AND_PATH_STATUS.md`. Exact completed verification and source identity: `docs/audit/evidence/task061/verification-summary.json`; current matrix: `AUTONOMOUS_RESEARCH_STATUS.json`. Historical Task060 evidence is preserved; all601 recorded source hashes match committed input. No GitHub Actions run exists for it. No commits/pushes/history writes; all session changes uncommitted. Zero complete physical SM paths. All older AUTHORITATIVE headings below are historical.
+
 ## AUTHORITATIVE action060 — input ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3
 
 Uncommitted isolated extension, no history/remote writes. Repaired null Kronecker entries, row-major equations, full closure and faulty fixed-space inference; actual action row is [26,13,16,1,6,4,18,24], nonunital bicommutant [18,24,19,0], unital [19,24,19,1]. Replaced print-only probe with assertions and repaired a pre-existing unsigned nuclear-product test. Continued through mixed derivation+nuclear-action no-colour theorem (21D compact mixed space), full J/grading/fixed-D/real-structure intersections [8,8,8,4,4,3], graded complex octonion double/minimality, exact nonuniform CFS descent, 20-point unequal-radius competitor, a genuine self-adjoint conditional two-point spectral model/inner fluctuation, and sharp anisotropic fixed-volume box completion. Seventeen operations in existing owners; 2085 runtime operations/83 owners, 2575 scoped concepts.

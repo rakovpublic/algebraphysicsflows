@@ -10,6 +10,10 @@ import java.util.List;
 /** Typed entry point delegating execution entirely to the existing AlgebraFlow engine. */
 public final class DAOModuleFlow {
     private DAOModuleFlow() { }
+    public static IAlgebraFlow<RationalMatrix> conditionalOrbifold(ConcreteMathematics math,mathematics.linear.RationalVector signs) {
+        return math.flow(math.finiteVectors,Collections.singletonList(signs))
+                .performAlgebraTransfer("O(Q).octonion-conditional-orbifold-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> gradedOctonionDouble(ConcreteMathematics math) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName())
                 .performAlgebraTransfer("O(Q).octonion-graded-complex-double-certificate");

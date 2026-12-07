@@ -193,6 +193,55 @@ public final class FiniteCausalFermionSystem implements Serializable {
         }
         return new RationalMatrix(out);
     }
+    /** Exact first-order insertion potentials on arbitrary admissible Hermitian
+     * probes, including unequal trace/radius and points outside current support.
+     * Input rows [a,vx,vy,vz]. Output [tr(x),-det(x),2 int L(x,y),
+     * 2 int |xy|^2,L(x,x),|xx|^2]. These are diagnostics, not an assertion of
+     * a global supporting inequality. Zero-weight probes are genuine insertions. */
+    public RationalMatrix hermitianInsertionPotentials(RationalMatrix probes) {
+        if(probes.columns()!=4)throw mathematics.core.MathFailure.invalid("Probe rows [a,vx,vy,vz] required");
+        RationalMatrix own=pauliTable();Rational[][] combined=new Rational[size()+probes.rows()][5];
+        for(int i=0;i<size();i++)for(int j=0;j<5;j++)combined[i][j]=own.get(i,j);
+        for(int i=0;i<probes.rows();i++) {
+            combined[size()+i][0]=Rational.ZERO;
+            for(int j=0;j<4;j++)combined[size()+i][j+1]=probes.get(i,j);
+        }
+        FiniteCausalFermionSystem enlarged=fromPauliTable(new RationalMatrix(combined));
+        Rational[][] out=new Rational[probes.rows()][6];
+        for(int i=0;i<probes.rows();i++) {
+            int k=size()+i;Rational s=Rational.ZERO,b=Rational.ZERO;
+            for(int j=0;j<size();j++) {
+                s=s.add(weight(j).multiply(enlarged.lagrangian(k,j)).multiply(Rational.of(2)));
+                b=b.add(weight(j).multiply(enlarged.spectralWeightSumSquared(k,j)).multiply(Rational.of(2)));
+            }
+            out[i]=new Rational[]{enlarged.hermitianOperator(k).trace().real,
+                    complexDeterminant(enlarged.hermitianOperator(k)).negate(),s,b,
+                    enlarged.lagrangian(k,k),enlarged.spectralWeightSumSquared(k,k)};
+        }
+        return new RationalMatrix(out);
+    }
+    /** Finite-support cap-constrained KKT residuals for supplied multipliers
+     * [eta,alpha,beta,cap], eta>=0, Lagrangian S+eta(B-cap)-alpha(V-V0)-beta(T-T0).
+     * Rows [w_i,r_i,w_i*r_i,cap-B,eta*(B-cap)], where
+     * r_i=2[(K+eta H)w]_i-alpha-beta*tr(x_i).
+     * Necessity requires nonnegative r_i, zero products, cap feasibility and
+     * complementarity, under an appropriate constraint qualification. No
+     * sufficiency or support-position/global inequality is inferred. */
+    public RationalMatrix hermitianWeightKktResiduals(mathematics.linear.RationalVector multipliers) {
+        if(multipliers.dimension()!=4 || multipliers.get(0).signum()<0)
+            throw mathematics.core.MathFailure.invalid("Require [eta>=0,alpha,beta,cap]");
+        Rational eta=multipliers.get(0),alpha=multipliers.get(1),beta=multipliers.get(2),cap=multipliers.get(3);
+        Rational b=boundednessFunctional(),slack=cap.subtract(b),comp=eta.multiply(b.subtract(cap));
+        Rational[][] out=new Rational[size()][5];
+        for(int i=0;i<size();i++) {
+            Rational residual=alpha.negate().subtract(beta.multiply(hermitianOperator(i).trace().real));
+            for(int j=0;j<size();j++)residual=residual.add(weight(j).multiply(lagrangian(i,j)
+                    .add(eta.multiply(spectralWeightSumSquared(i,j)))).multiply(Rational.of(2)));
+            out[i]=new Rational[]{weight(i),residual,weight(i).multiply(residual),slack,comp};
+        }
+        return new RationalMatrix(out);
+    }
+
     /** Six Pauli attaining projectors; not full unrestricted global minimization. */
     public static FiniteCausalFermionSystem hermitianRankOneMinimum(Rational volume,Rational trace) {
         if(volume.signum()<=0 || trace.signum()<0) throw mathematics.core.MathFailure.invalid("Require V>0,T>=0");

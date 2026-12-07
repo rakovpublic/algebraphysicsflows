@@ -37,5 +37,7 @@ public final class TwoTierAssociatorRegistration extends ConcreteAlgebra<TwoTier
         unary("compact-action-generated-algebra-dimension",algebra(),math.rationals.algebra(),true,x->mathematics.numbers.Rational.of(x.compactActionGeneratedAlgebraDimension()));
         unary("compact-action-bicommutant-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactActionBicommutantCertificate);
         unary("compact-action-fixed-projector",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::compactActionFixedProjector);
+        unary("full-multiplication-envelope-certificate",algebra(),math.rectangularMatrices.algebra(),true,TwoTierAssociatorOperatorAlgebra::fullMultiplicationEnvelopeCertificate);
+        unaryFlat("envelope-supplied-su3",algebra(),math.rectangularMatrices.algebra(),false,TwoTierAssociatorOperatorAlgebra::envelopeSu3Candidates);
     }
 }

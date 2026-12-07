@@ -24,6 +24,14 @@ public final class TwoTierFlow {
         return math.flow(math.twoTierOperators,Collections.singletonList(input))
                 .performAlgebraTransfer("compact-action-fixed-projector");
     }
+    public static IAlgebraFlow<RationalMatrix> multiplicationEnvelope(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input) {
+        return math.flow(math.twoTierOperators,Collections.singletonList(input))
+                .performAlgebraTransfer("full-multiplication-envelope-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> suppliedEnvelopeSu3(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input) {
+        return math.flow(math.twoTierOperators,Collections.singletonList(input))
+                .performFlatAlgebraTransfer("envelope-supplied-su3");
+    }
     public static IAlgebraFlow<RationalMatrix> execute(ConcreteMathematics math,TwoTierAssociatorOperatorAlgebra input) {
         return math.flow(math.twoTierOperators,Collections.singletonList(input))
                 .performFlatAlgebraTransfer("associator-preservers");

@@ -1,6 +1,21 @@
 # Autonomous CCDR research ledger
 
-Current appended session: **Task060 at ce5d8c0**, see the final section and authoritative status JSON. The Task059 material below is preserved as historical input; its HEAD, source state and resume instructions are not current.
+Current session: **Task061–065 at committed input 79f31967b187ffe96a9854b90536dad156c14886, plus uncommitted verified extension**. This entry supersedes all earlier current/authoritative labels without deleting historical evidence.
+
+## Current Task061–065 checkpoint
+
+- Reconciled all601 historical Task060 source/POM/tool hashes byte-for-byte with input79f3196; clean untouched baseline Maven1376/172 reproduced this session. Task060's stale ce5d8c0 metadata is preserved historically, not trusted as current HEAD. GitHub Actions has zero runs for input HEAD; no remote success fabricated.
+- Actual Temurin17.0.21.1+2 and Maven3.9.11 verified outside PATH. Corrected only future clone author configuration, no commits or history writes.
+- Five new batches: (061) reproduced historical8192 envelope via exact256×16×2 factors, supplied eight-triplet su3 beyond nuclear class with fixed-product defect/cubic anomaly invariant16, and new full-matrix defining-module spectral order-zero/grading obstruction; (062) conditional two-endpoint octonion projector/odd leakage; (063) arbitrary-Hermitian insertion/KKT,20-point negative weight direction, radius improvement and non-cyclic10-point cap witness; (064) complete assumed-representation rational anomaly branches and conditional global kernel μ_g, g=gcd(2s,3q+s,n); (065)46 canonical Synthesis constraints and separate six-path/layer/nine-direction contracts.
+- New10-point rational cap1.5775048777668248 with S<1/6; exact restricted10-support transition upper bound1.5774902757976045. Neither is a global minimum. Earlier C20*1.7857905666 remains historical input, not the best current bound.
+- Eight additive operations in existing owners; runtime catalog2093/83, coverage2583/112/9,104 reference fixtures. New focused33 tests passed; full Python87 passed. Final clean Maven and exact command/source identity records: `evidence/task061/verification-summary.json` (completed logs/XML only).
+- Main proof/source/test map: `TASK061_MATHEMATICAL_RESULTS.md`; complete canonical extraction: `TASK061_SYNTHESIS_CONSTRAINTS.md`; six paths/substitution graph/all nine directions: `TASK061_LAYER_AND_PATH_STATUS.md`; current machine-readable matrix: `AUTONOMOUS_RESEARCH_STATUS.json`.
+- No physical SM derivation, selected physical matter/Y/chirality/Higgs/Yukawa or continuum completion. χ→1 local asynchronous reduction retained; forbidden oscillating branch not used. No commit/push/merge/reset/delete or user-work overwrite.
+- Next: off-support/full-variable CFS KKT and lower bounds from the10-point support; selected proper spectral subalgebra/bimodule; six independent foundation spinor/fold maps; actual layer kernels/regulators/encodings. Do not repeat historical envelope classification or choose an SM table and call it a derivation.
+
+## Historical sessions below
+
+Task060 at ce5d8c0 and Task059 records below are preserved historical input; their HEAD, source state and resume instructions are not current.
 
 ## Immutable input and rules
 

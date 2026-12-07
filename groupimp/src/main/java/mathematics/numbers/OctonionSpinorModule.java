@@ -197,6 +197,31 @@ public final class OctonionSpinorModule {
                 Rational.of(identity.subtract(volume).rank()),Rational.of(identity.add(volume).rank())}});
     }
 
+    /** Conditional constant-mode orbifold projector using the supplied internal
+     * grading as a proposed image of spacetime gamma5. Both endpoint signs are
+     * required; matching endpoints retain one sector, opposite endpoints none.
+     * This operation does not identify an internal grading with spacetime
+     * chirality and supplies no foundation spinor reconstruction. */
+    public static RationalMatrix orbifoldConstantModeProjector(RationalVector signs) {
+        if(signs.dimension()!=2)throw mathematics.core.MathFailure.invalid("Two endpoint parities required");
+        for(int i=0;i<2;i++)if(!signs.get(i).equals(Rational.ONE) && !signs.get(i).equals(Rational.of(-1)))
+            throw mathematics.core.MathFailure.invalid("Endpoint parities must be +1 or -1");
+        RationalMatrix identity=RationalMatrix.identity(32),gamma=gradedDoubleGrading(true);
+        return identity.add(gamma.scale(signs.get(0))).multiply(identity.add(gamma.scale(signs.get(1))))
+                .scale(Rational.of(1,4));
+    }
+    /** Columns [realDimension,constantModeRank,projectorDefectRank,
+     * centralComplexCommutatorRank,oddCompressedRank,oddLeakageRank].
+     * The last column demonstrates that a retained sector is not a module for
+     * the full odd internal Clifford action, though its even action descends. */
+    public static RationalMatrix orbifoldConstantModeCertificate(RationalVector signs) {
+        RationalMatrix p=orbifoldConstantModeProjector(signs),g=gradedDoubleGenerators(true).get(0);
+        RationalMatrix j=gradedDoubleComplexStructure(),identity=RationalMatrix.identity(32);
+        return new RationalMatrix(new Rational[][]{{Rational.of(32),Rational.of(p.rank()),
+                Rational.of(p.multiply(p).subtract(p).rank()),Rational.of(p.multiply(j).subtract(j.multiply(p)).rank()),
+                Rational.of(p.multiply(g).multiply(p).rank()),Rational.of(identity.subtract(p).multiply(g).multiply(p).rank())}});
+    }
+
     private static Rational[] flatten(RationalMatrix matrix) {
         Rational[] out = new Rational[matrix.rows() * matrix.columns()];
         for (int r = 0; r < matrix.rows(); r++) for (int c = 0; c < matrix.columns(); c++)

@@ -432,6 +432,32 @@ public final class StandardModelGaugeModule implements Serializable {
         return result;
     }
 
+    /** Conditional anomaly equations on SUPPLIED representation types
+     * Q=(3,2), U,D=(bar3,1), L=(1,2), E,N=(1,1), all left-handed.
+     * Input [q,u,d,l,e,n]. Output [SU3^3,SU3^2Y,SU2^2Y,grav^2Y,Y^3,Witten].
+     * Common Dynkin 1/2 factors omitted in mixed rows. Representation content
+     * is an explicit hypothesis, not derived by this calculation. n=0 also
+     * gives the minimal-SM equations with an absent or neutral N. */
+    public static mathematics.linear.RationalMatrix conditionalGenerationAnomalies(mathematics.linear.RationalVector charges) {
+        if(charges.dimension()!=6)throw mathematics.core.MathFailure.invalid("Charges [q,u,d,l,e,n] required");
+        Rational q=charges.get(0),u=charges.get(1),d=charges.get(2),l=charges.get(3),e=charges.get(4),n=charges.get(5);
+        Rational gravity=q.multiply(Rational.of(6)).add(u.add(d).multiply(Rational.of(3))).add(l.multiply(Rational.of(2))).add(e).add(n);
+        Rational cubic=q.pow(3).multiply(Rational.of(6)).add(u.pow(3).add(d.pow(3)).multiply(Rational.of(3)))
+                .add(l.pow(3).multiply(Rational.of(2))).add(e.pow(3)).add(n.pow(3));
+        return new mathematics.linear.RationalMatrix(new Rational[][]{{Rational.ZERO,q.multiply(Rational.of(2)).add(u).add(d),
+                q.multiply(Rational.of(3)).add(l),gravity,cubic,Rational.ZERO}});
+    }
+    /** Solve the linear anomaly constraints, retaining free [q,n,s].
+     * Returns [q,-q+s,-q-s,-3q,6q-n,n]; cubic anomaly is exactly
+     * 18*q*((3*q-n)^2-s^2). Thus q=0 is a separate branch; for q!=0,
+     * s=+/- (3q-n). This is charge freedom on assumed matter, not Y selection. */
+    public static mathematics.linear.RationalVector conditionalLinearAnomalyCharges(mathematics.linear.RationalVector parameters) {
+        if(parameters.dimension()!=3)throw mathematics.core.MathFailure.invalid("Parameters [q,n,s] required");
+        Rational q=parameters.get(0),n=parameters.get(1),s=parameters.get(2);
+        return new mathematics.linear.RationalVector(q,q.negate().add(s),q.negate().subtract(s),q.multiply(Rational.of(-3)),
+                q.multiply(Rational.of(6)).subtract(n),n);
+    }
+
     public boolean allAnomalyCoefficientsVanish() {
         if (hyperchargeTrace().signum() != 0) return false;
         if (cubicHyperchargeTrace().signum() != 0) return false;

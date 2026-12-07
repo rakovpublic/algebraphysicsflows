@@ -1,5 +1,21 @@
 # SM_DERIVATION_PROGRESS
 
+## Current Task061–065 — input79f3196 plus uncommitted extension
+
+- [x] All601 Task060 tested-source hashes reconciled with committed HEAD; untouched Maven1376/172 clean baseline reproduced this session; future clone identity fixed, no history rewrite; no Actions success claimed.
+- [x] Canonical complete Synthesis v3.9 and actual CCDR v7.10 pinned at current theory master;46 mathematical restrictions/links audited including §§21.5/21.9.
+- [x] Historical full envelope reproduced by rational factor closures (not a new classification); explicit supplied su3 module, native fixed-product failure, nonzero complex cubic invariant and new scoped real-spectral module obstruction.
+- [x] Native conditional two-endpoint octonion projector and exact odd-Clifford leakage, not selected physical Weyl matter.
+- [x] General Hermitian insertion potentials and finite-weight KKT diagnostics; new20-point descent and non-cyclic10-point strict competitor.
+- [x] Best current transition upper bound C10*=1.5774902757976045...; native rational cap1.5775048777668248. Neither a global optimum nor selected CFS vacuum.
+- [x] Arbitrary six-charge conditional anomaly solver; complete cubic branches including q=0 and charged-neutrino freedom, plus complete conditional global kernel μ_g with g=gcd(2s,3q+s,n). Neither matter/Y nor physical global quotient selected.
+- [x] Eight additive registrations, catalog2093/83, coverage2583/112/9; focused33 and independent Python87 passed. Final full-clean result/checks/source hashes are recorded from completed evidence in `docs/audit/evidence/task061/verification-summary.json`.
+- [x] Six independent paths, every requested substitution layer and all nine resolution directions tracked with explicit assumptions/maps/missing constructions.
+- [ ] Foundation-selected spinors, physical gauge/global group/matter/chirality/Y and full derived-spectrum anomalies.
+- [ ] Selected finite SM algebra, genuine Higgs/Yukawa/masses/mixing and physical RG/continuum/gravity maps.
+
+Current proofs: `docs/audit/TASK061_MATHEMATICAL_RESULTS.md`; canonical extraction: `TASK061_SYNTHESIS_CONSTRAINTS.md`; path/layer contracts: `TASK061_LAYER_AND_PATH_STATUS.md`; matrix: `AUTONOMOUS_RESEARCH_STATUS.json`. **Zero complete physical SM derivations.** Earlier current/authoritative labels below are historical.
+
 ## Authoritative current Task060 status — input ce5d8c0
 
 Source/results: `docs/audit/TASK060_MATHEMATICAL_RESULTS.md`. Framework contracts and nine directions: `docs/audit/TASK060_LAYER_CONTRACTS.md`. Current execution and independent path/layer statuses: `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json`; completed test evidence: `docs/audit/evidence/task060/verification-summary.json`. The older Active status/checklists below are historical.

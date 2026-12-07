@@ -1,0 +1,228 @@
+{
+  "task": "061",
+  "batches": [
+    "061",
+    "062",
+    "063",
+    "064",
+    "065"
+  ],
+  "generated_at": "2026-12-07T18:29:50.064048+00:00",
+  "repository": "https://github.com/rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "head": "79f31967b187ffe96a9854b90536dad156c14886",
+  "parent": "ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3",
+  "remote_at_final_check": "79f31967b187ffe96a9854b90536dad156c14886",
+  "remote_changed_during_session": false,
+  "working_tree": "Own uncommitted isolated extension; no commit/push/merge/reset/history rewrite/remote write; no unrelated user work modified",
+  "toolchain": {
+    "java": "Temurin 17.0.21.1+2",
+    "maven": "3.9.11",
+    "java_home": "/tmp/ccdr-java-toolchain/jdk",
+    "compile_source_target": "1.8",
+    "java8_runtime_tested": false,
+    "evidence": [
+      "java-version.log",
+      "maven-version.log"
+    ]
+  },
+  "historical_task060_reconciliation": {
+    "head": "79f31967b187ffe96a9854b90536dad156c14886",
+    "historical_manifest_entries": 601,
+    "mismatches": [],
+    "all_equal": true
+  },
+  "baseline_source_identity": {
+    "baseline_checkout_matches_committed_input_source": true,
+    "tracked_source_files_compared": 599,
+    "missing": [],
+    "different": [],
+    "method": "Compare each baseline source file Git blob SHA1 against HEAD:path; no modifications to source or history",
+    "historical_manifest_files_compared": 601,
+    "historical_tested_snapshot_matches_baseline": true,
+    "historical_mismatches": []
+  },
+  "untouched_live_baseline_run": true,
+  "baseline_maven": {
+    "tests": 1376,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 172,
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "finished_at": "2026-12-07T18:03:38Z",
+    "maven_runtime": "14:18 min",
+    "evidence": "baseline.log"
+  },
+  "final_maven": {
+    "tests": 1399,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 176,
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "exit_status": 0,
+    "build": "SUCCESS",
+    "finished_at": "2026-12-07T18:29:37Z",
+    "maven_runtime": "27:14 min",
+    "evidence": "maven-clean-verify.log",
+    "started_at": "2026-12-07T18:02:21.994469+00:00"
+  },
+  "focused_maven": {
+    "tests": 33,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 5,
+    "exit_status": 0,
+    "evidence": "focused3.log",
+    "repository_equivalent_command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g -Dtest=AssociativeClosureExactTest,OctonionEndpointParityExactTest,CFSInsertionKktExactTest,ConditionalHyperchargeBranchesExactTest,TwoTierFullEnvelopeExactTest test"
+  },
+  "python": {
+    "command": "python3 -m unittest discover -s tools -p \"test_*.py\"",
+    "tests": 87,
+    "new_tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 41.775,
+    "exit_status": 0,
+    "evidence": "python.log"
+  },
+  "consistency_checks": [
+    {
+      "command": "python3 tools/generate_reference_fixtures.py --check",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:12:17.495893+00:00",
+      "finished_at": "2026-12-07T18:12:17.553086+00:00",
+      "log": "fixtures-check.log"
+    },
+    {
+      "command": "python3 tools/sync_native_catalog.py --check",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:12:17.553149+00:00",
+      "finished_at": "2026-12-07T18:12:17.951111+00:00",
+      "log": "catalog-check.log"
+    },
+    {
+      "command": "python3 tools/coverage.py --check",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:12:17.951173+00:00",
+      "finished_at": "2026-12-07T18:12:19.941244+00:00",
+      "log": "coverage-check.log"
+    },
+    {
+      "command": "python3 docs/audit/evidence/task061/check_continuation.py",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:12:19.941288+00:00",
+      "finished_at": "2026-12-07T18:12:20.086218+00:00",
+      "log": "continuation-check.log"
+    },
+    {
+      "command": "git diff --check",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:12:20.086268+00:00",
+      "finished_at": "2026-12-07T18:12:20.436753+00:00",
+      "log": "whitespace-check.log"
+    },
+    {
+      "command": "python3 docs/audit/evidence/task061/check_continuation.py",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:28:01.910577+00:00",
+      "finished_at": "2026-12-07T18:28:02.118098+00:00",
+      "log": "continuation-final-check.log",
+      "scope": "Final analytic continuation including244 global-kernel cases,156 primitive branches and49 Yukawa/Majorana controls"
+    },
+    {
+      "command": "python3 tools/generate_reference_fixtures.py --check",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:30:42.087062+00:00",
+      "finished_at": "2026-12-07T18:30:42.144953+00:00",
+      "log": "fixtures-final-check.log"
+    },
+    {
+      "command": "python3 tools/sync_native_catalog.py --check",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:30:42.144999+00:00",
+      "finished_at": "2026-12-07T18:30:42.548898+00:00",
+      "log": "catalog-final-check.log"
+    },
+    {
+      "command": "python3 tools/coverage.py --check",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:30:42.548944+00:00",
+      "finished_at": "2026-12-07T18:30:44.604812+00:00",
+      "log": "coverage-final-check.log"
+    },
+    {
+      "command": "git diff --check",
+      "exit_status": 0,
+      "started_at": "2026-12-07T18:30:44.604854+00:00",
+      "finished_at": "2026-12-07T18:30:44.851229+00:00",
+      "log": "whitespace-final-check.log"
+    }
+  ],
+  "catalog": {
+    "operations": 2093,
+    "owners": 83,
+    "concepts": 2583,
+    "domains": 112,
+    "extensions": 9,
+    "reference_fixtures": 104
+  },
+  "source_identity": {
+    "tested_source_files": 604,
+    "all_equal": true,
+    "mismatches": [],
+    "missing_or_added_source_files": [],
+    "checked_at": "2026-12-07T18:29:50.064048+00:00",
+    "manifest_sha256": "3700d2d4e1ba73787473bdd3d6abc42cf1af95b0d4490f47433b5d9634e190f2"
+  },
+  "github_actions": {
+    "url": "https://api.github.com/repos/rakovpublic/algebraphysicsflows/actions/runs?head_sha=79f31967b187ffe96a9854b90536dad156c14886&per_page=10",
+    "checked_at": "2026-12-07T18:29:50.011121+00:00",
+    "total_count": 0,
+    "runs": []
+  },
+  "development_failures": [
+    {
+      "log": "focused-attempt1.log",
+      "exit_status": 1,
+      "reason": "Algebra supplied instead of ConcreteAlgebra owner to existing flow; corrected"
+    },
+    {
+      "log": "focused2.log",
+      "exit_status": 1,
+      "reason": "Same-carrier unary mistakenly requested as transfer; corrected to existing unary flow dispatch"
+    }
+  ],
+  "new_java_test_classes": 4,
+  "new_java_tests": 23,
+  "sm_derived": false,
+  "hard_core": "chi->1 local asynchronous dimensional reduction retained",
+  "forbidden_branch_swap_used": false,
+  "key_results": {
+    "cfs_rational_cap": "943569290057064134581411/598140331200000000000000",
+    "cfs_rational_cap_decimal": "1.5775048777668248",
+    "cfs_transition_upper_bound": "1.57749027579760454445641627169678868357242327951046731896966",
+    "global_cfs_minimum_proved": false,
+    "two_tier_full_envelope_novelty": "Historical Action052 reproduced, not new classification",
+    "supplied_su3_complex_cubic_invariant": 16,
+    "full_M64_on_C64_real_order_zero": "OBSTRUCTED under stated theorem hypotheses",
+    "conditional_hypercharge_selection": false
+  },
+  "limitations": [
+    "No complete physical Standard Model path",
+    "No selected physical spinor/chirality/matter/hypercharge/Higgs/Yukawa or continuum",
+    "No global CFS minimum",
+    "No actual GFT/EPRL kernel, TGFT/AS matching, TN encoding or EG construction derived in this session",
+    "Java8 runtime not tested"
+  ],
+  "historical_evidence_preserved": true,
+  "status_schema_check": "status-schema-check.json",
+  "conditional_global_kernel": "conditional-global-kernel.json",
+  "conditional_yukawa_majorana": "conditional-yukawa-majorana.json",
+  "changed_files": "changed-files.json"
+}

@@ -822,12 +822,11 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
         for (RationalMatrix g : generators) consider(span, basis, work, g);
         while (!work.isEmpty()) {
             RationalMatrix m = work.remove(0);
-            int size = basis.size();
-            for (int b = 0; b < size; b++) {
-                RationalMatrix basisElement = basis.get(b);
-                consider(span, basis, work, m.multiply(basisElement));
-                consider(span, basis, work, basisElement.multiply(m));
-            }
+            // Every positive word is obtained by right-appending one generator.
+            // Testing basis-by-basis products is unnecessary: right stability
+            // and induction on word length prove the same associative closure.
+            for (RationalMatrix generator : generators)
+                consider(span, basis, work, m.multiply(generator));
         }
         return Collections.unmodifiableList(basis);
     }
@@ -1021,6 +1020,57 @@ public final class TwoTierAssociatorOperatorAlgebra implements Serializable {
             rows.add(row);
         }
         return rankOfRows(rows, size * size);
+    }
+
+    /** Native O crossed C2 factor, embedded by real q=1 coordinates. This is
+     * restriction of actual left/right multiplications, not a new product. */
+    public static List<RationalMatrix> crossedOctonionEnvelopeGenerators() {
+        TwoTierOperatorAlgebra existing=TwoTierOperatorAlgebra.model();
+        List<RationalMatrix> out=new ArrayList<>();
+        // Reuse the established multiplication-factor owner, not a parallel product.
+        for(int i=1;i<=7;i++)out.add(existing.coreLeftMultiplication(i));
+        out.add(existing.coreRightMultiplication(4));out.add(existing.coreRightMultiplication(8));
+        return Collections.unmodifiableList(out);
+    }
+    /** Exact associative multiplication-envelope certificate, not a gauge selection.
+     * Columns [dim M(O crossed C2), dim M(H), central scalar dimension,
+     * dim M(A), dim End_R(A)]. Proof uses the independently generated factors
+     * and central-complex linearity: M(A)=End_C(C^64), real dimension 8192.
+     * This changes the action class beyond nuclear multiplications/derivations. */
+    public RationalMatrix fullMultiplicationEnvelopeCertificate() {
+        int crossed=generatedAssociativeAlgebraDimension(crossedOctonionEnvelopeGenerators());
+        List<RationalMatrix> hs=new ArrayList<>();TwoTierOperatorAlgebra existing=TwoTierOperatorAlgebra.model();
+        for(int g=1;g<4;g++) {hs.add(existing.quaternionLeftMultiplication(g));hs.add(existing.quaternionRightMultiplication(g));}
+        int quaternion=generatedAssociativeAlgebraDimension(hs);
+        if(crossed!=256 || quaternion!=16)throw new IllegalStateException("Full-factor closure failed");
+        return new RationalMatrix(new Rational[][]{{Rational.of(crossed),Rational.of(quaternion),Rational.of(2),
+                Rational.of(2*crossed*quaternion),Rational.of(n*n)}});
+    }
+    /** An explicit, SUPPLIED su(3) in the full multiplication envelope. It acts
+     * on octonion coordinates 0,1,2 in each quaternion/crossed block: eight
+     * triplets plus forty complex singlets. The choice is arbitrary, not colour
+     * selected by CCDR, and these operators are not binary derivations. */
+    public List<RationalMatrix> envelopeSu3Candidates() {
+        List<RationalMatrix> out=new ArrayList<>();
+        for(int i=0;i<3;i++)for(int j=i+1;j<3;j++)for(boolean imaginary:new boolean[]{false,true}) {
+            Rational[][] a=blank();
+            for(int block=0;block<2;block++)for(int q=0;q<4;q++) {
+                int x=64*block+16*q+2*i,y=64*block+16*q+2*j;
+                if(!imaginary){a[x][y]=a[x+1][y+1]=Rational.ONE;a[y][x]=a[y+1][x+1]=Rational.of(-1);}
+                else {a[x+1][y]=a[y+1][x]=Rational.ONE;a[x][y+1]=a[y][x+1]=Rational.of(-1);}
+            }
+            out.add(new RationalMatrix(a));
+        }
+        for(int j=1;j<3;j++) {
+            Rational[][] a=blank();
+            for(int block=0;block<2;block++)for(int q=0;q<4;q++) {
+                int x=64*block+16*q,y=x+2*j;
+                a[x+1][x]=Rational.ONE;a[x][x+1]=Rational.of(-1);
+                a[y+1][y]=Rational.of(-1);a[y][y+1]=Rational.ONE;
+            }
+            out.add(new RationalMatrix(a));
+        }
+        return Collections.unmodifiableList(out);
     }
 
     public int getDimension() { return solve().size(); }

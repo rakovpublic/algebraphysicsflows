@@ -60,6 +60,8 @@ public final class RationalOctonionAlgebra extends ConcreteAlgebra<RationalOcton
                 ignored -> OctonionSpinorModule.gradedDoubleComplexStructure());
         unary("octonion-graded-complex-double-certificate",rationals.unit(),matrices.algebra(),true,
                 ignored -> OctonionSpinorModule.gradedComplexDoubleCertificate());
+        unary("octonion-conditional-orbifold-projector",vectors.algebra(),matrices.algebra(),true,OctonionSpinorModule::orbifoldConstantModeProjector);
+        unary("octonion-conditional-orbifold-certificate",vectors.algebra(),matrices.algebra(),true,OctonionSpinorModule::orbifoldConstantModeCertificate);
         unary("from-left-multiplication-matrix",matrices.algebra(),algebra(),true,RationalOctonion::fromLeftMultiplicationMatrix);
         constant("zero",RationalOctonion.ZERO); constant("one",RationalOctonion.ONE);
         constant("i",RationalOctonion.I); constant("j",RationalOctonion.J); constant("k",RationalOctonion.K);

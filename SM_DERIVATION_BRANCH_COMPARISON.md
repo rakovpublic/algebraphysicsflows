@@ -1,5 +1,20 @@
 # SM_DERIVATION_BRANCH_COMPARISON.md
 
+## Current Task061–065 comparison — input79f3196, uncommitted extension
+
+All six physical SM paths remain IN_PROGRESS. The complete current independent component/layer/nine-direction matrix is `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json`; proofs and transfer contracts are `TASK061_MATHEMATICAL_RESULTS.md` and `TASK061_LAYER_AND_PATH_STATUS.md`. Earlier authoritative labels below are historical.
+
+| Path | New applicable mathematics | What is not transferred/derived |
+|---|---|---|
+| CDT–DA/O | Specified internal two-endpoint projector, rank16/0 and odd leakage | CDT Spin/continuum/physical γ5 map, endpoint sign and weak/matter selection |
+| CST–DA/O | Same internal identity on identical module only | Independent CST spin/transport map; no CDT geometry transfer |
+| CFS–DA/O | New10-point transition upper bound1.5774902758 plus insertion/KKT; internal projector | Selected CFS vacuum/spin spaces/continuum and actual O coupling |
+| CDT–Two-Tier | Larger supplied envelope su3, fixed-product/cubic anomaly/spectral-admissibility obstructions | No selected colour, physical matter or CDT spinor map |
+| CST–Two-Tier | Same scoped native internal constraints | No CST continuum/transport or physical gauge transfer |
+| CFS–Two-Tier | Same native internal constraints plus algebra-independent CFS cap improvement | No selected coupled vacuum/module/continuum |
+
+The full8192 envelope was already Action052; new rational reproduction and its explicit supplied module do not select colour. Interpreted as one same-handed Weyl module its eight triplets are anomalous; full M64(C) cannot satisfy real order zero on native C64. Proper subalgebras/enlarged modules remain open. The conditional arbitrary-charge anomaly family is not a derived matter table in any row. GFT/EPRL, TGFT-RG, TN/HaPPY, EG, SSM, AS, LGT, RVM/AQN, both endpoints and optional dark sectors retain separate contracts and missing maps. All601 historical source hashes reconcile with committed HEAD; exact current local verification is in `evidence/task061/verification-summary.json`, not a GitHub Actions run.
+
 ## Authoritative Task060 comparison — input ce5d8c0, uncommitted extension
 
 Current ordering is CDT/CST/CFS–DA/O, then CDT/CST/CFS–Two-Tier. All six physical derivations remain **IN_PROGRESS** and incomplete. `TASK060_MATHEMATICAL_RESULTS.md` and `TASK060_LAYER_CONTRACTS.md` give proofs, explicit transfer maps, missing assumptions and evidence. The machine-readable matrix is `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json`. Earlier tables below are historical and retain obsolete numbering/status vocabularies.

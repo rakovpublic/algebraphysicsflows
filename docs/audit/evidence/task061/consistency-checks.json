@@ -1,0 +1,73 @@
+[
+  {
+    "command": "python3 tools/generate_reference_fixtures.py --check",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:12:17.495893+00:00",
+    "finished_at": "2026-12-07T18:12:17.553086+00:00",
+    "log": "fixtures-check.log"
+  },
+  {
+    "command": "python3 tools/sync_native_catalog.py --check",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:12:17.553149+00:00",
+    "finished_at": "2026-12-07T18:12:17.951111+00:00",
+    "log": "catalog-check.log"
+  },
+  {
+    "command": "python3 tools/coverage.py --check",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:12:17.951173+00:00",
+    "finished_at": "2026-12-07T18:12:19.941244+00:00",
+    "log": "coverage-check.log"
+  },
+  {
+    "command": "python3 docs/audit/evidence/task061/check_continuation.py",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:12:19.941288+00:00",
+    "finished_at": "2026-12-07T18:12:20.086218+00:00",
+    "log": "continuation-check.log"
+  },
+  {
+    "command": "git diff --check",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:12:20.086268+00:00",
+    "finished_at": "2026-12-07T18:12:20.436753+00:00",
+    "log": "whitespace-check.log"
+  },
+  {
+    "command": "python3 docs/audit/evidence/task061/check_continuation.py",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:28:01.910577+00:00",
+    "finished_at": "2026-12-07T18:28:02.118098+00:00",
+    "log": "continuation-final-check.log",
+    "scope": "Final analytic continuation including244 global-kernel cases,156 primitive branches and49 Yukawa/Majorana controls"
+  },
+  {
+    "command": "python3 tools/generate_reference_fixtures.py --check",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:30:42.087062+00:00",
+    "finished_at": "2026-12-07T18:30:42.144953+00:00",
+    "log": "fixtures-final-check.log"
+  },
+  {
+    "command": "python3 tools/sync_native_catalog.py --check",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:30:42.144999+00:00",
+    "finished_at": "2026-12-07T18:30:42.548898+00:00",
+    "log": "catalog-final-check.log"
+  },
+  {
+    "command": "python3 tools/coverage.py --check",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:30:42.548944+00:00",
+    "finished_at": "2026-12-07T18:30:44.604812+00:00",
+    "log": "coverage-final-check.log"
+  },
+  {
+    "command": "git diff --check",
+    "exit_status": 0,
+    "started_at": "2026-12-07T18:30:44.604854+00:00",
+    "finished_at": "2026-12-07T18:30:44.851229+00:00",
+    "log": "whitespace-final-check.log"
+  }
+]

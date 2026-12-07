@@ -1,5 +1,15 @@
 # CCDR Master Checkpoint
 
+## Current Task061–065 — committed input79f31967b187ffe96a9854b90536dad156c14886, uncommitted extension
+
+Current reports: `docs/audit/TASK061_MATHEMATICAL_RESULTS.md`, `TASK061_SYNTHESIS_CONSTRAINTS.md`, `TASK061_LAYER_AND_PATH_STATUS.md`. Current ledger/status: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` / `AUTONOMOUS_RESEARCH_STATUS.json`; actual completed build/test/source evidence: `docs/audit/evidence/task061/verification-summary.json`. Every older Current/Authoritative heading below is historical.
+
+All601 historical Task060 manifest files match the committed input; untouched clean baseline1376 tests/172 suites reproduced this session. Actual Java17.0.21.1+2/Maven3.9.11 verified; Python87 and focused33 pass. Eight additive native registrations yield2093 operations/83 owners and2583 coverage concepts. No GitHub Actions run exists for input HEAD; no fabricated remote verification, commits, pushes or history writes.
+
+New non-cyclic10-point rational CFS witness has S<1/6 at cap1.5775048777668248; exact fixed-support family gives global transition upper bound C10*=1.5774902757976045..., not a global minimum. New arbitrary insertion/KKT diagnostics and20-point nonuniform saddle; conditional octonion two-endpoint projector/odd leakage; complete arbitrary-charge anomaly branches; supplied Two-Tier envelope su3 with nonzero complex cubic invariant16, and full M64(C)/native C64 real-order-zero obstruction. Full envelope8192 is historical Action052 reproduced, not a new classification.
+
+Complete canonical Synthesis v3.9 adds genuine constraints beyond bare χ but explicitly leaves finite-algebra selection open (§21.5); invalid literal finite-subgroup/Koide/fold implications are scoped separately. Physical SM, foundation spinors/chirality, actual matter/Y/Higgs/Yukawa and continuum remain unresolved independently on all six paths. Local asynchronous χ→1 retained; no oscillating-crystallisation branch. Resume from10-point full-domain KKT, selected proper spectral subalgebra/bimodule and independent foundation spinor/fold maps, not old classifications.
+
 ## Current Task060 checkpoint — ce5d8c0 plus uncommitted verified extension
 
 Authoritative current report: `docs/audit/TASK060_MATHEMATICAL_RESULTS.md`; ledger/status: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` and `AUTONOMOUS_RESEARCH_STATUS.json`; exact completed execution/source-hash evidence: `docs/audit/evidence/task060/verification-summary.json`. The dated material below is historical.
