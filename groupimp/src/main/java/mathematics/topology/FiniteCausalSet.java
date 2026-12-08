@@ -118,6 +118,80 @@ public final class FiniteCausalSet implements Serializable {
         return fromStrictRelations(points.size(), pairs.toArray(new int[0][]));
     }
 
+    /**
+     * Task113/P2,P5: rational Betti numbers of the ORDER COMPLEX (nerve of the
+     * strict order: k-simplices are (k+1)-element chains). This is a native
+     * order-theoretic object; no CDT foliation or cell structure is imported.
+     * Entry k is dim H_k(Delta(C);Q), for k up to the longest chain length minus one.
+     */
+    public int[] orderComplexBettiNumbers() {
+        List<List<int[]>> simplices = new ArrayList<List<int[]>>();
+        List<int[]> current = new ArrayList<int[]>();
+        for (int a = 0; a < size; a++) current.add(new int[]{a});
+        while (!current.isEmpty()) {
+            simplices.add(current);
+            List<int[]> next = new ArrayList<int[]>();
+            for (int[] chain : current) for (int b = 0; b < size; b++) if (precedes(chain[chain.length - 1], b)) {
+                int[] longer = Arrays.copyOf(chain, chain.length + 1); longer[chain.length] = b; next.add(longer);
+            }
+            current = next;
+        }
+        int top = simplices.size();
+        int[] ranks = new int[top + 1];
+        for (int k = 1; k < top; k++) {
+            List<int[]> rows = simplices.get(k - 1), cols = simplices.get(k);
+            java.util.Map<String, Integer> index = new java.util.HashMap<String, Integer>();
+            for (int i = 0; i < rows.size(); i++) index.put(Arrays.toString(rows.get(i)), i);
+            Rational[][] m = new Rational[rows.size()][cols.size()];
+            for (Rational[] row : m) Arrays.fill(row, Rational.ZERO);
+            for (int c = 0; c < cols.size(); c++) {
+                int[] chain = cols.get(c);
+                for (int omit = 0; omit < chain.length; omit++) {
+                    int[] face = new int[chain.length - 1]; int cursor = 0;
+                    for (int v = 0; v < chain.length; v++) if (v != omit) face[cursor++] = chain[v];
+                    m[index.get(Arrays.toString(face))][c] = Rational.of(omit % 2 == 0 ? 1 : -1);
+                }
+            }
+            ranks[k] = new mathematics.linear.RationalMatrix(m).rank();
+        }
+        int[] betti = new int[top];
+        for (int k = 0; k < top; k++) betti[k] = simplices.get(k).size() - ranks[k] - ranks[k + 1];
+        return betti;
+    }
+
+    /**
+     * Task117/P2,P5: the 2-dimensional order of a permutation (a sprinkling into a 1+1
+     * causal diamond written in light-cone coordinates (i, p[i])): i precedes j iff
+     * i &lt; j and p[i] &lt; p[j]. Strict, transitive by construction.
+     */
+    public static FiniteCausalSet twoDimensionalOrder(int[] permutation) {
+        int n=permutation.length; boolean[] seen=new boolean[n];
+        for(int x:permutation) { if(x<0 || x>=n || seen[x]) throw new IllegalArgumentException("permutation of 0..n-1 required"); seen[x]=true; }
+        List<int[]> pairs=new ArrayList<int[]>();
+        for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(permutation[i]<permutation[j]) pairs.add(new int[]{i,j});
+        return fromStrictRelations(n,pairs.toArray(new int[0][]));
+    }
+
+    /**
+     * Task117: f-vector of the order complex; entry k is the number of (k+1)-element
+     * chains. With a uniform on-site fibre of multiplicity m the chain-parity index of any
+     * odd operator is m * sum_k (-1)^k c_k = m * chi(Delta(C)) (rank-nullity).
+     */
+    public long[] orderComplexChainCounts() {
+        long[] current=new long[size]; Arrays.fill(current,1L);
+        List<Long> counts=new ArrayList<Long>();
+        while(true) {
+            long total=0; for(long x:current) total+=x;
+            if(total==0) break;
+            counts.add(total);
+            long[] next=new long[size];
+            for(int a=0;a<size;a++) if(current[a]!=0) for(int b=0;b<size;b++) if(precedes(a,b)) next[b]=Math.addExact(next[b],current[a]);
+            current=next;
+        }
+        long[] out=new long[counts.size()]; for(int k=0;k<out.length;k++) out[k]=counts.get(k);
+        return out;
+    }
+
     public int size() { return size; }
 
     /** Non-strict order, including equality. */

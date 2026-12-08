@@ -1,0 +1,72 @@
+{
+ "input_head": "d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4",
+ "tasks": [
+  114,
+  115,
+  117,
+  118
+ ],
+ "physical_SM_derived": false,
+ "paths": {
+  "P1": {
+   "route": "CDT-DA/O",
+   "status": "OPEN",
+   "SM_derived": false,
+   "task114_118": [
+    "T114.1 index rigidity under non-flat colour transport (P4,P5)",
+    "Cor114.3: CDT cylinder chi=0 => every on-site index zero, any transport (P4)",
+    "Cor114.4: SM mixed-sign virtual index impossible for uniform fibre, Dirac convention (P4)",
+    "T115.1 refinement stability forces uniform fibres (P4,P5)"
+   ],
+   "blocker": "chirality from cochain parity + on-site symmetry is identically vector-like on the CDT topology; needs non-parity grading (spin structure), non-on-site symmetry or Gamma-odd complex structure"
+  },
+  "P2": {
+   "route": "CST-DA/O",
+   "status": "OPEN",
+   "SM_derived": false,
+   "task114_118": [
+    "T117.1 2D orders realise all spheres S^{k-1} (P4,P5)",
+    "T117.2 E[chi]=1-L_N(1) (P4; exhaustive N<=6)",
+    "numerical: chi SD grows 1.1->2.9 (N=8->20): index not self-averaging"
+   ],
+   "blocker": "chain-parity index random or trivially fixed by tips; CST-native non-parity Dirac operator OPEN"
+  },
+  "P3": {
+   "route": "CFS-DA/O",
+   "status": "OPEN",
+   "SM_derived": false,
+   "task114_118": [
+    "T118.1 CFS action invariant under complex conjugation; Im tr(xyz) odd (P4 any n; P5 n=1)",
+    "certified minimisers/competitors achiral"
+   ],
+   "blocker": "orientation datum carried but never selected (Z2); spinor/Dirac structure OPEN"
+  },
+  "P4": {
+   "route": "CDT-Two-Tier",
+   "status": "OPEN",
+   "SM_derived": false,
+   "task114_118": [
+    "T114.1/114.2/115.1 apply verbatim to the 128-dim Dixon fibre (shared counting identity only)"
+   ],
+   "blocker": "same index obstruction as P1; Dixon module selection OPEN; fold not multiplicative"
+  },
+  "P5": {
+   "route": "CST-Two-Tier",
+   "status": "OPEN",
+   "SM_derived": false,
+   "task114_118": [
+    "T117.1/117.2 apply (fibre-independent)"
+   ],
+   "blocker": "as P2 plus odd-cover-cycle obstruction (preserved)"
+  },
+  "P6": {
+   "route": "CFS-Two-Tier",
+   "status": "OPEN",
+   "SM_derived": false,
+   "task114_118": [
+    "T118.1 applies to the CFS layer; Two-Tier carrier is real, orientation needs internal J (unselected, Task110)"
+   ],
+   "blocker": "no native complex structure selected; noncommuting minimisers OPEN"
+  }
+ }
+}

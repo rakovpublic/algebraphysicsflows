@@ -1,0 +1,46 @@
+{
+ "seed": 11,
+ "method": "random permutation orders, Betti via ranks mod 2^31-1",
+ "sizes": {
+  "8": {
+   "trials": 200,
+   "chi_mean": 0.915,
+   "chi_sd": 1.1215056843369096,
+   "chi_min": -3,
+   "chi_max": 5,
+   "fraction_chi_not_1": 0.49,
+   "fraction_capacity_bev_or_bodd_ge_2": 0.39,
+   "max_homology_degree": 2
+  },
+  "12": {
+   "trials": 200,
+   "chi_mean": 0.42,
+   "chi_sd": 1.6412190591142914,
+   "chi_min": -7,
+   "chi_max": 7,
+   "fraction_chi_not_1": 0.6,
+   "fraction_capacity_bev_or_bodd_ge_2": 0.485,
+   "max_homology_degree": 2
+  },
+  "16": {
+   "trials": 200,
+   "chi_mean": 0.76,
+   "chi_sd": 2.18,
+   "chi_min": -6,
+   "chi_max": 9,
+   "fraction_chi_not_1": 0.67,
+   "fraction_capacity_bev_or_bodd_ge_2": 0.605,
+   "max_homology_degree": 3
+  },
+  "20": {
+   "trials": 80,
+   "chi_mean": 1.15,
+   "chi_sd": 2.881405906844782,
+   "chi_min": -5,
+   "chi_max": 17,
+   "fraction_chi_not_1": 0.6625,
+   "fraction_capacity_bev_or_bodd_ge_2": 0.675,
+   "max_homology_degree": 3
+  }
+ }
+}

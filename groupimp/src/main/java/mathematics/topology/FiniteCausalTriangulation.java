@@ -226,6 +226,70 @@ public final class FiniteCausalTriangulation implements Serializable {
         return of(times, triangles.toArray(new int[0][]));
     }
 
+    /**
+     * Task113/P1: the standard 2D CDT topology S^1 x [0,T]. Every layer is a
+     * spatial CYCLE of at least three vertices and adjacent cycles are joined by a
+     * monotone periodic strip, giving layerSizes[t]+layerSizes[t+1] triangles.
+     * The result is validated as a combinatorial cylinder (every edge in at most
+     * two triangles, each layer's spatial edges a single cycle). Time is NOT
+     * periodic: a closed timelike loop would contradict the causal order.
+     */
+    public static FiniteCausalTriangulation fromPeriodicLayers(int[] layerSizes) {
+        if (layerSizes == null || layerSizes.length < 2) {
+            throw new IllegalArgumentException("at least two time layers are required");
+        }
+        int total = 0;
+        for (int size : layerSizes) {
+            if (size < 3) throw new IllegalArgumentException("a simplicial spatial cycle needs at least three vertices");
+            total += size;
+        }
+        int[] times = new int[total];
+        int[][] layerVertices = new int[layerSizes.length][];
+        int next = 0;
+        for (int layer = 0; layer < layerSizes.length; layer++) {
+            layerVertices[layer] = new int[layerSizes[layer]];
+            for (int i = 0; i < layerSizes[layer]; i++) {
+                layerVertices[layer][i] = next;
+                times[next] = layer;
+                next++;
+            }
+        }
+        List<int[]> triangles = new ArrayList<int[]>();
+        for (int layer = 0; layer + 1 < layerSizes.length; layer++) {
+            int[] bottom = layerVertices[layer];
+            int[] top = layerVertices[layer + 1];
+            int m = bottom.length, n = top.length, i = 0, j = 0;
+            while (i < m || j < n) {
+                boolean advanceBottom = j == n || (i < m && (long) (i + 1) * n <= (long) (j + 1) * m);
+                if (advanceBottom) {
+                    triangles.add(new int[]{bottom[i % m], bottom[(i + 1) % m], top[j % n]});
+                    i++;
+                } else {
+                    triangles.add(new int[]{bottom[i % m], top[(j + 1) % n], top[j % n]});
+                    j++;
+                }
+            }
+        }
+        FiniteCausalTriangulation result = of(times, triangles.toArray(new int[0][]));
+        java.util.Map<Long, Integer> use = new java.util.HashMap<Long, Integer>();
+        java.util.Set<String> faces = new java.util.HashSet<String>();
+        for (int[] tri : result.triangles) {
+            int[] c = tri.clone(); Arrays.sort(c);
+            if (!faces.add(Arrays.toString(c))) throw new IllegalStateException("duplicate periodic triangle");
+            for (int a = 0; a < 3; a++) for (int b = a + 1; b < 3; b++) {
+                long key = (long) c[a] * total + c[b];
+                Integer old = use.get(key); use.put(key, old == null ? 1 : old + 1);
+            }
+        }
+        for (int count : use.values()) if (count > 2) throw new IllegalStateException("periodic strip is not a surface");
+        for (int layer = 0; layer < layerSizes.length; layer++) {
+            int spatial = 0;
+            for (int[] e : result.edges) if (times[e[0]] == layer && times[e[1]] == layer) spatial++;
+            if (spatial != layerSizes[layer]) throw new IllegalStateException("spatial slice is not a single cycle");
+        }
+        return result;
+    }
+
     /** Number of vertices. */
     public int vertexCount() { return times.length; }
 

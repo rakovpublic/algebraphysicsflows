@@ -1,16 +1,18 @@
 {
  "task_range": [
-  103,
-  107
+  114,
+  118
  ],
- "last_completed_task": 107,
- "next_task": 108,
- "input_head": "447e285a9dbb9e91296d47f46fada13703e03c59",
- "branch": "research/task103-plus",
- "committed_head": "447e285a9dbb9e91296d47f46fada13703e03c59",
- "working_tree": "UNCOMMITTED;no commit/push/history rewrite",
- "verification": "TASK103_PLUS_VERIFICATION_SUMMARY.json",
- "manifest": "evidence/task103/tested-source-manifest.json",
+ "last_completed_task": 118,
+ "next_task": 119,
+ "input_head": "d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4",
+ "branch": "ccdr-derivation-audit",
+ "committed_head": "d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4",
+ "working_tree": "UNCOMMITTED (Task113 re-applied + Tasks114-118); no commit/push/history rewrite",
+ "verification": "TASK114_PLUS_VERIFICATION_SUMMARY.json",
+ "manifest": "evidence/task114/tested-source-manifest.json",
+ "proofs": "TASK114_PLUS_MATHEMATICAL_RESULTS.md",
+ "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK119_PLUS.md",
  "physical_SM_derived": false,
  "six_physical_paths": {
   "P1": "OPEN",
@@ -20,57 +22,41 @@
   "P5": "OPEN",
   "P6": "OPEN"
  },
- "six_path_matrix": "TASK103_PLUS_SIX_PATH_MATRIX.json",
- "six_by_layer_matrix": "TASK103_PLUS_SIX_BY_LAYER_MATRIX.json",
- "proof_graph": "TASK103_PLUS_PROOF_DEPENDENCIES.json",
- "substitution_graph": "TASK103_PLUS_SUBSTITUTION_GRAPH.json",
- "proofs": "TASK103_PLUS_MATHEMATICAL_RESULTS.md",
- "source_audit": "TASK103_PLUS_SOURCE_AUDIT.md",
- "baseline": {
-  "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
-  "tree": "fresh untouched clone at input head",
-  "tests": 1539,
-  "failures": 0,
-  "errors": 0,
-  "skipped": 0,
-  "result": "BUILD SUCCESS",
-  "total_time": "15:50 min",
-  "exit_status": 0,
-  "wall_seconds": 951,
-  "log": "evidence/task103/baseline-full-verify.txt"
- },
  "final": {
-  "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
-  "tests": 1556,
-  "suites": 197,
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "maven_tests": 1590,
+  "suites": 202,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "BUILD SUCCESS",
-  "total_time": "15:53 min",
-  "finished_at": "2026-12-08T09:30:27Z",
   "exit_status": 0,
-  "wall_seconds": 955,
-  "log": "evidence/task103/final-full-verify.txt",
-  "surefire_xml": "evidence/task103/final-surefire/"
+  "wall_seconds": 1200,
+  "python_command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+  "python_tests": 232,
+  "python_result": "OK",
+  "python_seconds": 147,
+  "catalog": "sync_native_catalog.py --check and coverage.py --check pass; 2151 operations, 83 builders, 2641 concepts",
+  "logs": [
+   "evidence/task113/final-maven-clean-verify.txt",
+   "evidence/task113/final-python.txt"
+  ]
  },
- "independent_tests": 12,
- "strongest_new_results": [
-  "Involution penalty equals native trace potential (P4/P5)",
-  "Dixon self-adjoint CFS gap <=4/9 exact witness; Motzkin-Straus basis-diagonal theorem; global 4/9 numerical",
-  "Native Cl(9,0) system on Dixon carrier, R^128=8x16",
-  "Centraliser of native R_{e4} in so(9) = su(3)+su(2)+u(1), |Y| ratio 3, vector-like, J not selected",
-  "DA/O: su(3)+u(1) for all R_{e_b}, no su(2)"
+ "historical_previous_status": {
+  "task_range": [
+   103,
+   107
+  ],
+  "input_head": "447e285a9dbb9e91296d47f46fada13703e03c59",
+  "verification": "TASK103_PLUS_VERIFICATION_SUMMARY.json",
+  "proofs": "TASK103_PLUS_MATHEMATICAL_RESULTS.md"
+ },
+ "pending_tasks": [
+  116
  ],
- "mandatory_missing": [
-  "native algebra/real-form/module selector",
-  "physical chirality/spin/two-endpoint domains independently forCDT,CST,CFS andboth algebras",
-  "nondegenerate spectral/scalar/Yukawa/generation completion",
-  "full anomalies/global matching/chiral amplitudes/controlledRG/continuum"
- ],
- "hard_core": "local asynchronous chi->1 retained",
- "excluded_substitution": "not investigated",
- "historical_status": "evidence/task103/input-AUTONOMOUS_RESEARCH_STATUS.json (Task091 status as found at input; Tasks100-102 had not updated this file)",
- "generated_at": "2026-12-08T09:31:26.007540+00:00",
- "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK103_PLUS.md"
+ "six_path_matrix": "TASK114_PLUS_SIX_PATH_MATRIX.json",
+ "six_by_layer_matrix": "TASK114_PLUS_SIX_BY_LAYER_MATRIX.json",
+ "proof_graph": "TASK114_PLUS_PROOF_DEPENDENCIES.json",
+ "substitution_graph": "TASK114_PLUS_SUBSTITUTION_GRAPH.json",
+ "source_audit": "TASK114_PLUS_SOURCE_AUDIT.md"
 }

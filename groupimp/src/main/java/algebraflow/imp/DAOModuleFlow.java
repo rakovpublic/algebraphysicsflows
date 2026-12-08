@@ -190,4 +190,20 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> dixonHermitianCliqueProfile(ConcreteMathematics math) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.dixon-hermitian-clique-profile");
     }
+    /** Task113/P1 facade: [u_0..u_7, periodic 0/1, layer sizes...]. */
+    public static IAlgebraFlow<RationalMatrix> octonionCdtChiralKernelCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-cdt-chiral-kernel-certificate");
+    }
+    /** Task114/P1 facade: [u_0..u_7, periodic 0/1, layer sizes...]; non-flat colour transport, index rigidity. */
+    public static IAlgebraFlow<RationalMatrix> octonionCdtTwistedChiralIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-cdt-twisted-chiral-index-certificate");
+    }
+    /** Task115 facade: [m0,m1,m2, periodic 0/1, layer sizes...]; on-site chiral index law on a native CDT strip. */
+    public static IAlgebraFlow<RationalMatrix> cdtOnSiteIndexLaw(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-on-site-index-law");
+    }
+    /** Task118 facade: complex-conjugation mirror certificate of the actual n=1 CFS action. */
+    public static IAlgebraFlow<RationalMatrix> hermitianMirrorCertificate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-mirror-certificate");
+    }
 }

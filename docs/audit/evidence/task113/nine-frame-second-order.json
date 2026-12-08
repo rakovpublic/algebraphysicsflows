@@ -1,0 +1,206 @@
+{
+  "epistemic_status": "NUMERICAL float64 EVIDENCE; exact parts are in Java/Python exact tests",
+  "Q_M0": 0.4444444444444444,
+  "Z_eigenvalues": [
+    0.0,
+    1.777777778,
+    3.555555556,
+    5.333333333,
+    7.111111111
+  ],
+  "critical_cone_dimension": 539,
+  "hessian_without_sigma_min": -32.00000000000002,
+  "hessian_with_sigma_min": -4.3520742565306136e-14,
+  "hessian_with_sigma_kernel_1e-8": 13,
+  "hessian_with_sigma_smallest_positive": 3.9999999999999987,
+  "first_order_spin_frame_deformations": 13,
+  "isometric_derivation_dimension": 13,
+  "derivation_orbit_tangent_rank": 7,
+  "integration": [
+    {
+      "direction": 0,
+      "eps": 0.1,
+      "residual": 5.884726592259225e-16,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 0.9954125764426255
+    },
+    {
+      "direction": 0,
+      "eps": 0.01,
+      "residual": 4.440964105477634e-16,
+      "Q": 0.4444444444444445,
+      "projected_displacement_over_eps": 0.9999748388661234
+    },
+    {
+      "direction": 1,
+      "eps": 0.1,
+      "residual": 3.3805910632404586e-16,
+      "Q": 0.4444444444444444,
+      "projected_displacement_over_eps": 1.0040737145371408
+    },
+    {
+      "direction": 1,
+      "eps": 0.01,
+      "residual": 1.222540185338997e-18,
+      "Q": 0.4444444444444444,
+      "projected_displacement_over_eps": 0.8901050482198851
+    },
+    {
+      "direction": 2,
+      "eps": 0.1,
+      "residual": 3.1519301679139756e-16,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 0.9926530682850416
+    },
+    {
+      "direction": 2,
+      "eps": 0.01,
+      "residual": 2.4238786167961756e-18,
+      "Q": 0.4444444444444445,
+      "projected_displacement_over_eps": 1.0008566124453404
+    },
+    {
+      "direction": 3,
+      "eps": 0.1,
+      "residual": 3.156805448487376e-16,
+      "Q": 0.4444444444444445,
+      "projected_displacement_over_eps": 0.9943089983281611
+    },
+    {
+      "direction": 3,
+      "eps": 0.01,
+      "residual": 3.1402360911720485e-16,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 0.9999825721426211
+    },
+    {
+      "direction": 4,
+      "eps": 0.1,
+      "residual": 3.1655070233029566e-16,
+      "Q": 0.4444444444444444,
+      "projected_displacement_over_eps": 0.9313735853512173
+    },
+    {
+      "direction": 4,
+      "eps": 0.01,
+      "residual": 3.140677267791796e-16,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 0.8523936773121986
+    },
+    {
+      "direction": 5,
+      "eps": 0.1,
+      "residual": 2.2599545804904665e-16,
+      "Q": 0.4444444444444444,
+      "projected_displacement_over_eps": 0.9969179687963917
+    },
+    {
+      "direction": 5,
+      "eps": 0.01,
+      "residual": 2.35412146446673e-18,
+      "Q": 0.4444444444444443,
+      "projected_displacement_over_eps": 1.000197507239709
+    },
+    {
+      "direction": 6,
+      "eps": 0.1,
+      "residual": 4.972906462807975e-16,
+      "Q": 0.4444444444444444,
+      "projected_displacement_over_eps": 1.001289076403984
+    },
+    {
+      "direction": 6,
+      "eps": 0.01,
+      "residual": 2.220731250990381e-16,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 0.99989039219513
+    },
+    {
+      "direction": 7,
+      "eps": 0.1,
+      "residual": 3.1589301379425553e-16,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 1.0006122123211592
+    },
+    {
+      "direction": 7,
+      "eps": 0.01,
+      "residual": 2.2206063741970884e-16,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 0.9996513441248331
+    },
+    {
+      "direction": 8,
+      "eps": 0.1,
+      "residual": 3.504682756119812e-17,
+      "Q": 0.4444444444444444,
+      "projected_displacement_over_eps": 0.7986644917607958
+    },
+    {
+      "direction": 8,
+      "eps": 0.01,
+      "residual": 3.14031978400749e-16,
+      "Q": 0.4444444444444444,
+      "projected_displacement_over_eps": 0.7342437714453878
+    },
+    {
+      "direction": 9,
+      "eps": 0.1,
+      "residual": 2.2376089418657125e-16,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 0.9752767285090445
+    },
+    {
+      "direction": 9,
+      "eps": 0.01,
+      "residual": 1.7034729834879109e-18,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 0.9988054408919127
+    },
+    {
+      "direction": 10,
+      "eps": 0.1,
+      "residual": 1.8257736284223104e-17,
+      "Q": 0.4444444444444444,
+      "projected_displacement_over_eps": 1.0106935994112565
+    },
+    {
+      "direction": 10,
+      "eps": 0.01,
+      "residual": 3.2232967898393987e-16,
+      "Q": 0.44444444444444453,
+      "projected_displacement_over_eps": 0.9993150185387649
+    },
+    {
+      "direction": 11,
+      "eps": 0.1,
+      "residual": 2.2330331206277606e-16,
+      "Q": 0.4444444444444445,
+      "projected_displacement_over_eps": 0.9852677708761001
+    },
+    {
+      "direction": 11,
+      "eps": 0.01,
+      "residual": 2.255505202474045e-18,
+      "Q": 0.4444444444444445,
+      "projected_displacement_over_eps": 0.9999701995809778
+    },
+    {
+      "direction": 12,
+      "eps": 0.1,
+      "residual": 3.1511301648811284e-16,
+      "Q": 0.4444444444444445,
+      "projected_displacement_over_eps": 0.7325906823784973
+    },
+    {
+      "direction": 12,
+      "eps": 0.01,
+      "residual": 2.2207369642589567e-16,
+      "Q": 0.4444444444444444,
+      "projected_displacement_over_eps": 0.7428402972745423
+    }
+  ],
+  "max_integration_residual": 5.884726592259225e-16,
+  "max_abs_Q_minus_4_9": 1.1102230246251565e-16,
+  "wall_seconds": 274.7367912530026
+}

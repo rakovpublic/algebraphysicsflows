@@ -1,6 +1,27 @@
 # Autonomous CCDR research ledger
 
-## Current Tasks103–107 — live input447e285a9dbb9e91296d47f46fada13703e03c59
+## Current Tasks114–118 — live input d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4
+
+Live HEAD `d4fa528c` commits Tasks108–112 (byte-identical to the session-13 deliverable); Task113 re-applied as an additive delta. UNCOMMITTED; no commit/push/reset.
+- 114 (P1; counting shared with P4): index rigidity under arbitrary non-flat transport (rank–nullity); isotypic law Ind=chi[W]; CDT cylinder => identically vector-like; SM mixed-sign index impossible (Dirac convention). Native non-flat colour Cayley transport certificate.
+- 115 (P1,P4): on-site index law chi m0 + F(m0-3m1+2m2)/2 + E_bd(m0-m1)/2; refinement stability forces uniform fibres.
+- 116: NOT attempted (pending).
+- 117 (P2,P5): 2D orders realise every sphere; E[chi]=1-L_N(1) (exhaustive N<=6); numerical SD growth (non-self-averaging index).
+- 118 (P3,P6): CFS action complex-conjugation invariant; Im tr(xyz) odd; certified minimisers achiral; orientation never selected.
+- All six physical paths remain OPEN; SM NOT derived. Continue via NEXT_SESSION_CHECKPOINT_TASK119_PLUS.md.
+
+## Historical Tasks108–113 — live input a4642d093af903b55ae975acf5c7db7ad3d61bab
+
+This entry supersedes older current labels without rewriting historical evidence. The live `ccdr-derivation-audit` HEAD `a4642d09` (parent `447e285a`, Tasks100–107 committed) was unchanged at session start. Tasks108–112 were recovered from an interrupted session (workspace mount loss), re-applied to a fresh clone and re-verified. Task113 is new. Everything is UNCOMMITTED; no commit/push/reset.
+- 108 (P1): Spin(7) internal transport vs G2 product transport; 2^β graph lift-sign sectors (not spin structures); holonomy fixed spaces 7/3/1/0; positive constrained axis Hessian (not a Higgs); real colour commutant dimension 6 vs J-linear 4; compact colour/J commutant u(1)+u(1). Dixon: Q>=4/r proves 4/9 for rank<=9; unrestricted lower bound 1/16.
+- 109: exact rank<=9 penalised law 2λ−9λ²/4 (λ<=4/9), then 4/9, attained by native nucleus conjugation; unrestricted rank OPEN.
+- 110: compatibility selector constant on O and disfavours e4 on Dixon; rejected.
+- 111: no extension of the old nine; distinct native Cl(10,0)/Cl(11,0) frames; centralisers A1^3+u1, A1^4+u1, no colour; grading incompatible with R_e4.
+- 112: (V9,R_e4) compact centraliser (SU3xSU2xU1)/Z6, connected; vector-like.
+- 113: periodic-slice CDT; exact chiral-kernel lemma; native CDT (b_ev,b_odd) (1,0)/(1,1) ⇒ no one-chirality colour-commuting su(2); locality ⇒ u(1)+u(1); multiplicity u(m) only from triangulation symmetry; CST order-complex homology (cone ⇒ contractible; S²-type orders have b_ev=2); Dixon nine-frame exact all-rank KKT with strict complementarity, 13 exact first-order deformations, numerical Morse–Bott local minimum; global all-rank bound OPEN.
+- Preserved: all earlier negative results and withdrawn claims; no SM data inserted; no audited P1 effort percentage. All six physical paths remain OPEN. Continue at Task114 via NEXT_SESSION_CHECKPOINT_TASK114_PLUS.md.
+
+## Historical Tasks103–107 — live input447e285a9dbb9e91296d47f46fada13703e03c59
 
 This entry supersedes older current labels without rewriting historical evidence. Live `ccdr-derivation-audit` at `447e285a` (Tasks100–102 committed), local `research/task103-plus`, UNCOMMITTED; no commit/push/reset. Untouched-clone baseline Maven 1539 tests, 0 failures/errors/skips, 15:50 min. Final clean Maven 1556 tests/197 suites, 0 failures/errors/skips, exit 0, 15:53 min. Focused 17/17. Independent Python 12/12. Catalog/coverage check OK (2133 ops/83 builders). JDK 17.0.21.1+2/Maven 3.9.11 outside PATH; source/target 1.8.
 - 103: \|x-x*\|^2=2(\|x\|^2-tau(x^2)) on both carriers (P4/P5). The involution penalty is the native trace potential. Unit nilpotents have defect exactly 2. Trace signatures (1,7)/(64,64). Exact O penalised fibre min(4,4/7+4 lambda), first-order switch at 6/7 (selects the trivial real line: negative).

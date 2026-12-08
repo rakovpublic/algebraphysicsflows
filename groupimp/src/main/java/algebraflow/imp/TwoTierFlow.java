@@ -181,4 +181,16 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> dixonHermitianCliqueProfile(ConcreteMathematics math) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.dixon-hermitian-clique-profile");
     }
+    /** Task108 all-rank first-order (KKT) certificate at the retained nine-frame. */
+    public static IAlgebraFlow<RationalMatrix> dixonNineFrameKktCertificate(ConcreteMathematics math) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.dixon-nine-frame-kkt-certificate");
+    }
+    /** Task115 facade: [m0,m1,m2, periodic 0/1, layer sizes...]; on-site chiral index law on a native CDT strip. */
+    public static IAlgebraFlow<RationalMatrix> cdtOnSiteIndexLaw(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-on-site-index-law");
+    }
+    /** Task118 facade: complex-conjugation mirror certificate of the actual n=1 CFS action. */
+    public static IAlgebraFlow<RationalMatrix> hermitianMirrorCertificate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-mirror-certificate");
+    }
 }

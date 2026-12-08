@@ -696,6 +696,285 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         return new RationalMatrix(new Rational[][]{{Rational.of(z.size()),Rational.of(colour.size()),Rational.of(8-stackRows(colour).rank()),
             Rational.of(DAOJointModuleDecomposition.commutant(colour).size()),Rational.of(DAOJointModuleDecomposition.commutant(targets).size()),Rational.of(compact.size()),residual}});
     }
+    /** Native colour generators [z_spin7(R_u),z_spin7(R_u)] followed by J=R_u as the LAST entry. */
+    private static List<RationalMatrix> octonionColourAndJ(RationalVector u) {
+        if(u.dimension()!=8 || u.get(0).signum()!=0 || !u.dot(u).equals(Rational.ONE))
+            throw MathFailure.invalid("Supply a unit imaginary octonion");
+        List<RationalMatrix> left=new ArrayList<>(),spin=new ArrayList<>();
+        for(int i=1;i<8;i++) left.add(carrierMultiplicationMatrix(CCDRFinitePath.AlgebraicRoute.DAO,unitVector(8,i),true));
+        for(int i=0;i<7;i++) for(int j=i+1;j<7;j++) spin.add(sparseMultiply(left.get(i),left.get(j)).scale(Rational.of(1,2)));
+        RationalMatrix j=carrierMultiplicationMatrix(CCDRFinitePath.AlgebraicRoute.DAO,u,false);
+        List<RationalMatrix> z=linearCentraliser(spin,Collections.singletonList(j)),brackets=new ArrayList<>();
+        for(int a=0;a<z.size();a++) for(int b=a+1;b<z.size();b++) brackets.add(sparseMultiply(z.get(a),z.get(b)).subtract(sparseMultiply(z.get(b),z.get(a))));
+        List<RationalMatrix> out=new ArrayList<>();
+        for(int pivot:flattenColumns(brackets).pivotColumns()) out.add(brackets.get(pivot));
+        out.add(j); return out;
+    }
+    /** Task113/P1-C,F,G: chiral-kernel audit of the ACTUAL CDT cochain Hodge-Dirac
+     * D=d+d^T (the field-action kernel) tensored with the octonion fibre, flat links.
+     * Gamma is cochain-degree parity. Rows:
+     * 0: [V,E,F,b0,b1,b2];
+     * 1: [even kernel, odd kernel, even-odd (Euler index), massive pairing identity 1/0,
+     *     {D,Gamma}=0 flag, D symmetric flag];
+     * 2: [dim_Q comm{D,Gamma}, kernel part b_ev^2+b_odd^2, massive (vector-like) part,
+     *     one-chirality nonabelian capacity flag (b_ev>=2 or b_odd>=2), max(b_ev,b_odd), 0];
+     * 3: [dim End_{colour,J}(O), compact dim of the maximal colour/J/D/Gamma kernel
+     *     symmetry 2(b_ev^2+b_odd^2), dim of CELL-LOCAL colour/J commutant of D(x)I,
+     *     its compact dimension, max bracket norm among compact local generators,
+     *     number of connected D-support components].
+     * Lemma (exact): any operator commuting with D and Gamma intertwines H+_lambda and
+     * H-_lambda for lambda!=0 through D, so every chiral asymmetry lives on ker D.
+     * The kernel symmetry is NONLOCAL; the cell-local one is abelian on connected
+     * complexes (the single-carrier obstruction propagates). Not a gauge theory,
+     * spacetime spinor bundle or SM chirality. */
+    public static RationalMatrix octonionChiralKernelCertificate(FiniteCausalTriangulation t,RationalVector u) {
+        List<RationalMatrix> b=new CDTGeometryInvariants(t).getIncidenceMatrices();
+        int v=b.get(0).rows(),e=b.get(0).columns(),f=b.get(1).columns(),n=v+e+f;
+        RationalMatrix d=new CDTSpectralOperator(b).getDiracOperator();
+        int r1=b.get(0).rank(),r2=b.get(1).rank(),b0=v-r1,b1=e-r1-r2,b2=f-r2,ev=b0+b2,od=b1;
+        Rational[][] gamma=new Rational[n][n]; for(Rational[] row:gamma) Arrays.fill(row,Rational.ZERO);
+        for(int i=0;i<n;i++) gamma[i][i]=Rational.of(i>=v && i<v+e?-1:1);
+        RationalMatrix g=new RationalMatrix(gamma);
+        boolean anti=d.multiply(g).add(g.multiply(d)).isZero(),sym=d.equals(d.transpose());
+        // D_{-+}: even (C0+C2) -> odd (C1)
+        Rational[][] dm=new Rational[e][v+f];
+        for(int i=0;i<e;i++) { for(int a=0;a<v;a++) dm[i][a]=d.get(v+i,a); for(int a=0;a<f;a++) dm[i][v+a]=d.get(v+i,v+e+a); }
+        RationalMatrix a=new RationalMatrix(dm);
+        mathematics.calculus.Polynomial pe=a.transpose().multiply(a).characteristicPolynomial(),po=a.multiply(a.transpose()).characteristicPolynomial();
+        mathematics.calculus.Polynomial xe=xPower(e),xo=xPower(v+f);
+        boolean pairing=pe.multiply(xe).equals(po.multiply(xo));
+        int comm=gradedCommutantDimension(a);
+        // fibre and cell-local commutant
+        List<RationalMatrix> cj=octonionColourAndJ(u);
+        List<RationalMatrix> fibre=DAOJointModuleDecomposition.commutant(cj);
+        int k=fibre.size(); List<Rational[]> eq=new ArrayList<>();
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(i!=j && d.get(i,j).signum()!=0) for(int c=0;c<k;c++) {
+            Rational[] row=new Rational[n*k]; Arrays.fill(row,Rational.ZERO);
+            row[j*k+c]=d.get(i,j); row[i*k+c]=d.get(i,j).negate(); eq.add(row);
+        }
+        int local=eq.isEmpty()?n*k:n*k-new RationalMatrix(eq.toArray(new Rational[0][])).rank();
+        List<RationalMatrix> skew=new ArrayList<>();
+        for(RationalVector w:flattenColumns(symmetricParts(fibre)).nullspace()) {
+            RationalMatrix x=zero(8); for(int c=0;c<k;c++) if(w.get(c).signum()!=0) x=x.add(fibre.get(c).scale(w.get(c))); skew.add(x);
+        }
+        int components=k==0?0:local/k; Rational residual=Rational.ZERO;
+        for(RationalMatrix x:skew) for(RationalMatrix y:skew) residual=max(residual,squaredFrobenius(sparseMultiply(x,y).subtract(sparseMultiply(y,x))));
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(v),Rational.of(e),Rational.of(f),Rational.of(b0),Rational.of(b1),Rational.of(b2)},
+            {Rational.of(ev),Rational.of(od),Rational.of(ev-od),flag(pairing),flag(anti),flag(sym)},
+            {Rational.of(comm),Rational.of(ev*ev+od*od),Rational.of(comm-ev*ev-od*od),flag(ev>=2||od>=2),Rational.of(Math.max(ev,od)),Rational.ZERO},
+            {Rational.of(k),Rational.of(2*(ev*ev+od*od)),Rational.of(local),Rational.of(components*skew.size()),residual,Rational.of(components)}});
+    }
+    /** Task113/P1-J: multiplicity (site) weak candidates. For the field-action kernel K
+     * (symmetric), returns [N, number of distinct eigenvalues = deg squarefree(charpoly),
+     * dim_Q comm(K)=sum m^2, nonabelian flag (comm>N), max rational-eigenvalue multiplicity,
+     * compact dim of colour/J commutant on O^N = 2 sum m^2]. A degenerate eigenvalue gives a
+     * colour-commuting u(m) on that eigenspace; it is GLOBAL (nonlocal) and, for a
+     * scalar kinetic operator, vector-like. */
+    public RationalMatrix kineticMultiplicityCertificate() {
+        if(!kernel.equals(kernel.transpose())) throw MathFailure.invalid("Symmetric kinetic operator required");
+        int n=kernel.rows(); mathematics.calculus.Polynomial p=kernel.characteristicPolynomial();
+        mathematics.calculus.Polynomial gg=p.gcd(p.derivative()); int distinct=p.degree()-(gg.degree()<=0?0:gg.degree());
+        int comm=commutantDimension(Collections.singletonList(kernel),n),maxMult=1;
+        for(Rational mu:kernel.rationalEigenvalues()) maxMult=Math.max(maxMult,kernel.eigenvalueMultiplicity(mu));
+        return new RationalMatrix(new Rational[][]{{Rational.of(n),Rational.of(distinct),Rational.of(comm),flag(comm>n),Rational.of(maxMult),Rational.of(2*comm)}});
+    }
+    /** Task108 (all ranks, LOCAL): exact first-order (KKT) certificate at the retained
+     * nine-frame moment M0=P_V/9 of min Q(M) over PSD trace-one self-adjoint moments.
+     * G=grad Q(M0)=2 sum_k C_k M0 C_k (C_k = k-th self-adjoint coordinate of the native
+     * anticommutator), Z=G-2Q(M0)I. Rows:
+     * 0: [Q(M0), ||Z M0||^2, rank Z, nullity Z, Z symmetric-and-diagonal flag, number of eigen rows];
+     * 1..: [eigenvalue of Z, multiplicity, 0,0,0,0];
+     * last: [dim of first-order spin-frame deformations A:V->V^perp with
+     *        {a_i,Aa_j}+{Aa_i,a_j} scalar, 9*55, 0,0,0,0].
+     * Z>=0 with ker Z=V is exact KKT with strict complementarity for ALL ranks.
+     * It is first-order information: it does not by itself prove a local or global
+     * minimum. Second-order/Morse-Bott data are reported separately and are numerical. */
+    public static RationalMatrix dixonNineFrameKktCertificate() {
+        CCDRFinitePath.AlgebraicRoute r=CCDRFinitePath.AlgebraicRoute.TWO_TIER;
+        List<Integer> h=new ArrayList<>();
+        for(int k=0;k<128;k++) { RationalVector e=unitVector(128,k); if(RationalDixonZ2.fromVector(e).conjugate().toVector().equals(e)) h.add(k); }
+        int m=h.size(); int[] nine={3,5,7,9,121,105,26,28,30}; int[] pos=new int[9];
+        for(int a=0;a<9;a++) { pos[a]=h.indexOf(nine[a]); if(pos[a]<0) throw new IllegalStateException("Nine-frame coordinate is not self-adjoint"); }
+        Rational[][][] w=new Rational[m][m][];
+        for(int i=0;i<m;i++) for(int j=i;j<m;j++) {
+            RationalVector x=anticommutator(r,unitVector(128,h.get(i)),unitVector(128,h.get(j)));
+            Rational[] y=new Rational[m]; for(int k=0;k<m;k++) y[k]=x.get(h.get(k));
+            for(int k=0;k<128;k++) if(!h.contains(k) && x.get(k).signum()!=0) throw new IllegalStateException("Self-adjoint anticommutator left the locus");
+            w[i][j]=y; w[j][i]=y;
+        }
+        Rational q0=Rational.ZERO;
+        for(int a:pos) for(int b:pos) for(Rational x:w[a][b]) q0=q0.add(x.pow(2));
+        q0=q0.multiply(Rational.of(1,81));
+        Rational[][] z=new Rational[m][m];
+        for(int i=0;i<m;i++) for(int j=0;j<m;j++) {
+            Rational t=Rational.ZERO;
+            for(int a:pos) for(int k=0;k<m;k++) { Rational x=w[i][a][k]; if(x.signum()!=0) t=t.add(x.multiply(w[j][a][k])); }
+            z[i][j]=t.multiply(Rational.of(2,9)).subtract(i==j?q0.multiply(Rational.of(2)):Rational.ZERO);
+        }
+        RationalMatrix zm=new RationalMatrix(z); Rational[][] m0=new Rational[m][m]; for(Rational[] row:m0) Arrays.fill(row,Rational.ZERO);
+        for(int a:pos) m0[a][a]=Rational.of(1,9);
+        Rational zres=squaredFrobenius(zm.multiply(new RationalMatrix(m0))); int rank=zm.rank();
+        // Z is checked to be DIAGONAL in the native self-adjoint basis, so its spectrum is its diagonal.
+        Rational off=Rational.ZERO; TreeMap<Rational,Integer> eig=new TreeMap<>();
+        for(int i=0;i<m;i++) { eig.merge(z[i][i],1,Integer::sum); for(int j=0;j<m;j++) if(i!=j) off=off.add(z[i][j].pow(2)); }
+        List<Rational[]> out=new ArrayList<>();
+        out.add(new Rational[]{q0,zres,Rational.of(rank),Rational.of(m-rank),flag(zm.equals(zm.transpose()) && off.signum()==0),Rational.of(eig.size())});
+        for(Map.Entry<Rational,Integer> x:eig.entrySet()) out.add(new Rational[]{x.getKey(),Rational.of(x.getValue()),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO});
+        List<Integer> perp=new ArrayList<>(); for(int i=0;i<m;i++) { boolean in=false; for(int a:pos) in|=a==i; if(!in) perp.add(i); }
+        int p=perp.size(); List<Rational[]> eq=new ArrayList<>();
+        for(int i=0;i<9;i++) for(int j=i;j<9;j++) for(int k=1;k<m;k++) {
+            Rational[] row=new Rational[9*p]; Arrays.fill(row,Rational.ZERO); boolean nz=false;
+            for(int c=0;c<p;c++) {
+                Rational x=w[pos[i]][perp.get(c)][k]; if(x.signum()!=0) { row[j*p+c]=row[j*p+c].add(x); nz=true; }
+                Rational y=w[perp.get(c)][pos[j]][k]; if(y.signum()!=0) { row[i*p+c]=row[i*p+c].add(y); nz=true; }
+            }
+            if(nz) eq.add(row);
+        }
+        int deform=9*p-new RationalMatrix(eq.toArray(new Rational[0][])).rank();
+        out.add(new Rational[]{Rational.of(deform),Rational.of(9*p),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO});
+        return new RationalMatrix(out.toArray(new Rational[0][]));
+    }
+    /** Task114/P1: chiral-index RIGIDITY of the CDT cochain Hodge-Dirac operator under
+     * NON-FLAT octonion transport. Edge/face transports are rational Cayley transforms
+     * U=(I+X/2)(I-X/2)^{-1} of two NON-commuting native colour generators X (taken from the
+     * colour/J centraliser of the actual octonion action); they are orthogonal, commute with
+     * J=R_u and fix e_0 and u. The transport assignment (edge k: U_1 for even k, U_2 for odd k
+     * on the positively oriented endpoint; face k: U_2U_1 on its first edge for even k) is
+     * SELECTED INPUT DATA, not a derived connection. The twisted operator
+     * D=[[0,A^T],[A,0]], A=[d0_nabla | d1_nabla^T]: (C0+C2)(x)O -> C1(x)O, is odd for
+     * cochain parity and symmetric. Rows:
+     * 0: [V,E,F,chi, flat flag (d1_nabla d0_nabla=0), transports orthogonal+J-commuting+fix(e0,u) flag];
+     * 1: [ker_ev, ker_odd, ker_ev-ker_odd, 8 chi, flat ker_ev, flat ker_odd];
+     * 2: [singlet ker_ev, singlet ker_odd, 2 chi, triplet ker_ev, triplet ker_odd, 6 chi];
+     * 3: [||[U1,U2]||^2, ||[X1,X2]||^2, 0,0,0,0].
+     * Theorem (exact, rank-nullity): for ANY linear A, ker_ev-ker_odd = dim(C_ev(x)W)-dim(C_odd(x)W)
+     * = rank(W) chi, for every transport-invariant fibre summand W. Transport can create or
+     * remove vector-like kernel pairs but cannot change the chiral index; every invariant
+     * summand carries index of the SAME sign. Not a gauge theory or an SM spectrum. */
+    public static RationalMatrix octonionTwistedChiralIndexCertificate(FiniteCausalTriangulation t,RationalVector u) {
+        List<RationalMatrix> b=new CDTGeometryInvariants(t).getIncidenceMatrices();
+        RationalMatrix b0=b.get(0),b1=b.get(1);
+        int v=b0.rows(),e=b0.columns(),f=b1.columns(),chi=v-e+f;
+        List<RationalMatrix> cj=octonionColourAndJ(u); RationalMatrix j=cj.get(cj.size()-1);
+        RationalMatrix x1=cj.get(0),x2=null;
+        for(int k=1;k+1<cj.size() && x2==null;k++) if(!sparseMultiply(x1,cj.get(k)).subtract(sparseMultiply(cj.get(k),x1)).isZero()) x2=cj.get(k);
+        if(x2==null) throw new IllegalStateException("colour generators unexpectedly commute");
+        RationalMatrix u1=cayley(x1),u2=cayley(x2),u21=u2.multiply(u1),id=RationalMatrix.identity(8);
+        RationalMatrix e0c=column(unitVector(8,0)),uc=column(u);
+        boolean ok=true;
+        for(RationalMatrix x:Arrays.asList(u1,u2)) {
+            ok&=x.transpose().multiply(x).equals(id) && x.multiply(j).equals(j.multiply(x));
+            ok&=x.multiply(e0c).equals(e0c) && x.multiply(uc).equals(uc);
+        }
+        RationalMatrix[] edgeT=new RationalMatrix[e]; for(int k=0;k<e;k++) edgeT[k]=k%2==0?u1:u2;
+        RationalMatrix[] faceT=new RationalMatrix[f]; for(int k=0;k<f;k++) faceT[k]=k%2==0?u21:id;
+        RationalMatrix a=twistedEvenToOdd(b0,b1,edgeT,faceT),flatA=twistedEvenToOdd(b0,b1,null,null);
+        boolean flat=twistedSquareVanishes(a,v,e,f);
+        int r=a.rank(),rf=flatA.rank();
+        Rational[][] sb=new Rational[8][2]; for(int i=0;i<8;i++) { sb[i][0]=unitVector(8,0).get(i); sb[i][1]=u.get(i); }
+        RationalMatrix sBasis=new RationalMatrix(sb);
+        List<RationalVector> tv=sBasis.transpose().nullspace();
+        Rational[][] tb=new Rational[8][tv.size()]; for(int c=0;c<tv.size();c++) for(int i=0;i<8;i++) tb[i][c]=tv.get(c).get(i);
+        RationalMatrix tBasis=new RationalMatrix(tb);
+        int[] s=sectorKernels(a,sBasis,v+f,e),tt=sectorKernels(a,tBasis,v+f,e);
+        Rational comU=squaredFrobenius(u1.multiply(u2).subtract(u2.multiply(u1))),comX=squaredFrobenius(x1.multiply(x2).subtract(x2.multiply(x1)));
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(v),Rational.of(e),Rational.of(f),Rational.of(chi),flag(flat),flag(ok)},
+            {Rational.of(8*(v+f)-r),Rational.of(8*e-r),Rational.of(8*(v+f)-8*e),Rational.of(8*chi),Rational.of(8*(v+f)-rf),Rational.of(8*e-rf)},
+            {Rational.of(s[0]),Rational.of(s[1]),Rational.of(2*chi),Rational.of(tt[0]),Rational.of(tt[1]),Rational.of(6*chi)},
+            {comU,comX,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
+    /** Task115/P1,P4: on-site index law on a native CDT strip with DEGREE-DEPENDENT fibre
+     * multiplicities m_k of one irrep pi on k-cells. Row [V,E,F,E_boundary,chi,
+     * ind=V m0-E m1+F m2, chi m0+F(m0-3m1+2m2)/2+E_bd(m0-m1)/2, equality flag].
+     * The identity uses only 3F=2E-E_bd and V-E+F=chi (every edge in one or two triangles).
+     * Consequence: an index independent of BOTH bulk (F) and slice (E_bd) refinement forces
+     * m0=m1=m2, hence ind=chi m(pi) with the same sign for every irrep. */
+    public static RationalMatrix cdtOnSiteIndexLaw(FiniteCausalTriangulation t,int m0,int m1,int m2) {
+        int v=t.vertexCount(),e=t.edgeCount(),f=t.triangleCount(),bd=t.boundaryEdgeCount(),chi=v-e+f;
+        if(3*f!=2*e-bd) throw new IllegalStateException("not a pure 2-complex with edges in one or two triangles");
+        Rational ind=Rational.of((long)v*m0-(long)e*m1+(long)f*m2);
+        Rational law=Rational.of((long)chi*m0).add(Rational.of((long)f*(m0-3L*m1+2L*m2),2)).add(Rational.of((long)bd*(m0-m1),2));
+        return new RationalMatrix(new Rational[][]{{Rational.of(v),Rational.of(e),Rational.of(f),Rational.of(bd),Rational.of(chi),ind,law,flag(ind.equals(law))}});
+    }
+    private static RationalMatrix column(RationalVector x) {
+        Rational[][] m=new Rational[x.dimension()][1]; for(int i=0;i<x.dimension();i++) m[i][0]=x.get(i); return new RationalMatrix(m);
+    }
+    private static RationalMatrix cayley(RationalMatrix x) {
+        RationalMatrix id=RationalMatrix.identity(x.rows()),h=x.scale(Rational.of(1,2));
+        return id.add(h).multiply(id.subtract(h).inverse());
+    }
+    /** A=[d0_nabla | d1_nabla^T] with 8x8 blocks; null transports give the flat operator. */
+    private static RationalMatrix twistedEvenToOdd(RationalMatrix b0,RationalMatrix b1,RationalMatrix[] edgeT,RationalMatrix[] faceT) {
+        int v=b0.rows(),e=b0.columns(),f=b1.columns();
+        Rational[][] m=new Rational[8*e][8*(v+f)]; for(Rational[] row:m) Arrays.fill(row,Rational.ZERO);
+        RationalMatrix id=RationalMatrix.identity(8);
+        for(int k=0;k<e;k++) for(int a=0;a<v;a++) { Rational s=b0.get(a,k); if(s.signum()==0) continue;
+            RationalMatrix blk=(edgeT!=null && s.signum()>0)?edgeT[k]:id; putBlock(m,8*k,8*a,blk.scale(s)); }
+        for(int g=0;g<f;g++) { int first=-1; for(int k=0;k<e;k++) { Rational s=b1.get(k,g); if(s.signum()==0) continue;
+            if(first<0) first=k; RationalMatrix blk=(faceT!=null && first==k)?faceT[g]:id;
+            putBlock(m,8*k,8*(v+g),blk.transpose().scale(s)); } }
+        return new RationalMatrix(m);
+    }
+    /** d1_nabla d0_nabla = 0 test, with d0 the first 8V columns of A and d1^T the last 8F columns. */
+    private static boolean twistedSquareVanishes(RationalMatrix a,int v,int e,int f) {
+        for(int g=0;g<8*f;g++) for(int c=0;c<8*v;c++) { Rational s=Rational.ZERO;
+            for(int k=0;k<8*e;k++) { Rational x=a.get(k,8*v+g); if(x.signum()!=0) { Rational y=a.get(k,c); if(y.signum()!=0) s=s.add(x.multiply(y)); } }
+            if(s.signum()!=0) return false; }
+        return true;
+    }
+    private static void putBlock(Rational[][] m,int r,int c,RationalMatrix blk) {
+        for(int i=0;i<blk.rows();i++) for(int j=0;j<blk.columns();j++) m[r+i][c+j]=blk.get(i,j);
+    }
+    /** [even kernel, odd kernel] of A restricted to the invariant fibre sector spanned by basis columns. */
+    private static int[] sectorKernels(RationalMatrix a,RationalMatrix basis,int evenCells,int oddCells) {
+        int w=basis.columns();
+        return new int[]{w*evenCells-a.multiply(kronIdentity(evenCells,basis)).rank(),w*oddCells-a.transpose().multiply(kronIdentity(oddCells,basis)).rank()};
+    }
+    private static RationalMatrix kronIdentity(int n,RationalMatrix basis) {
+        int r=basis.rows(),c=basis.columns(); Rational[][] m=new Rational[n*r][n*c]; for(Rational[] row:m) Arrays.fill(row,Rational.ZERO);
+        for(int k=0;k<n;k++) putBlock(m,k*r,k*c,basis);
+        return new RationalMatrix(m);
+    }
+    private static Rational flag(boolean b) { return b?Rational.ONE:Rational.ZERO; }
+    private static mathematics.calculus.Polynomial xPower(int k) {
+        Rational[] c=new Rational[k+1]; Arrays.fill(c,Rational.ZERO); c[k]=Rational.ONE; return new mathematics.calculus.Polynomial(c);
+    }
+    private static List<RationalMatrix> symmetricParts(List<RationalMatrix> ms) {
+        List<RationalMatrix> out=new ArrayList<>(); for(RationalMatrix m:ms) out.add(m.add(m.transpose())); return out;
+    }
+    /** dim_Q comm{D,Gamma} for D=[[0,A^T],[A,0]] in the Gamma eigenbasis: X=diag(P,R) with
+     * R A = A P and P A^T = A^T R (A is odd-by-even). Exact; equivalent to the full commutant. */
+    private static int gradedCommutantDimension(RationalMatrix a) {
+        int no=a.rows(),ne=a.columns(),unknowns=ne*ne+no*no; List<Rational[]> eq=new ArrayList<>();
+        for(int i=0;i<no;i++) for(int j=0;j<ne;j++) { // (R A - A P)_{ij}
+            Rational[] row=new Rational[unknowns]; Arrays.fill(row,Rational.ZERO); boolean nz=false;
+            for(int l=0;l<no;l++) { Rational x=a.get(l,j); if(x.signum()!=0) { row[ne*ne+i*no+l]=row[ne*ne+i*no+l].add(x); nz=true; } }
+            for(int l=0;l<ne;l++) { Rational y=a.get(i,l); if(y.signum()!=0) { row[l*ne+j]=row[l*ne+j].subtract(y); nz=true; } }
+            if(nz) eq.add(row);
+        }
+        for(int i=0;i<ne;i++) for(int j=0;j<no;j++) { // (P A^T - A^T R)_{ij}
+            Rational[] row=new Rational[unknowns]; Arrays.fill(row,Rational.ZERO); boolean nz=false;
+            for(int l=0;l<ne;l++) { Rational x=a.get(j,l); if(x.signum()!=0) { row[i*ne+l]=row[i*ne+l].add(x); nz=true; } }
+            for(int l=0;l<no;l++) { Rational y=a.get(l,i); if(y.signum()!=0) { row[ne*ne+l*no+j]=row[ne*ne+l*no+j].subtract(y); nz=true; } }
+            if(nz) eq.add(row);
+        }
+        return eq.isEmpty()?unknowns:unknowns-new RationalMatrix(eq.toArray(new Rational[0][])).rank();
+    }
+    /** dim_Q of {X in M_n(Q): X A = A X for all A}, exact. */
+    private static int commutantDimension(List<RationalMatrix> as,int n) {
+        List<Rational[]> eq=new ArrayList<>();
+        for(RationalMatrix a:as) for(int i=0;i<n;i++) for(int j=0;j<n;j++) {
+            Rational[] row=new Rational[n*n]; Arrays.fill(row,Rational.ZERO); boolean nz=false;
+            for(int l=0;l<n;l++) {
+                Rational x=a.get(l,j); if(x.signum()!=0) { row[i*n+l]=row[i*n+l].add(x); nz=true; }
+                Rational y=a.get(i,l); if(y.signum()!=0) { row[l*n+j]=row[l*n+j].subtract(y); nz=true; }
+            }
+            if(nz) eq.add(row);
+        }
+        return eq.isEmpty()?n*n:n*n-new RationalMatrix(eq.toArray(new Rational[0][])).rank();
+    }
     private static List<RationalMatrix> linearCentraliser(List<RationalMatrix> ambient,List<RationalMatrix> targets) {
         int d=ambient.get(0).rows(),n=ambient.size(); Rational[][] equations=new Rational[targets.size()*d*d][n];
         for(int t=0;t<targets.size();t++) for(int a=0;a<n;a++) {

@@ -862,6 +862,15 @@ CCDRFinitePath.octonion-left-spin-centraliser-profile	CCDRFinitePathAlgebra	CCDR
 CCDRFinitePath.octonion-full-orthogonal-centraliser-profile	CCDRFinitePathAlgebra	CCDRFinitePath.octonion-full-orthogonal-centraliser-profile	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
 CCDRFinitePath.octonion-spin-transport-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.octonion-spin-transport-certificate	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
 CCDRFinitePath.octonion-colour-weak-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.octonion-colour-weak-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.octonion-cdt-chiral-kernel-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.octonion-cdt-chiral-kernel-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.octonion-cdt-twisted-chiral-index-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.octonion-cdt-twisted-chiral-index-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cdt-on-site-index-law	CCDRFinitePathAlgebra	CCDRFinitePath.cdt-on-site-index-law	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cfs-hermitian-mirror-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-mirror-certificate	FiniteCFSMeasure	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cst-order-complex-chain-counts	CCDRFinitePathAlgebra	CCDRFinitePath.cst-order-complex-chain-counts	Mat(Q)	-	Vec(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cst-two-dimensional-order-betti	CCDRFinitePathAlgebra	CCDRFinitePath.cst-two-dimensional-order-betti	Mat(Q)	-	Vec(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.field-kinetic-multiplicity-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.field-kinetic-multiplicity-certificate	FiniteAlgebraFieldAction	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.dixon-nine-frame-kkt-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.dixon-nine-frame-kkt-certificate	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
+CCDRFinitePath.cst-order-complex-betti	CCDRFinitePathAlgebra	CCDRFinitePath.cst-order-complex-betti	Mat(Q)	-	Vec(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.dixon-hermitian-clique-profile	CCDRFinitePathAlgebra	CCDRFinitePath.dixon-hermitian-clique-profile	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.field-native-order-three-automorphism	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-order-three-automorphism	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 CCDRFinitePath.finite-z2-gft-closure-projector	CCDRFinitePathAlgebra	CCDRFinitePath.finite-z2-gft-closure-projector	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation

@@ -1,6 +1,35 @@
 # Mathematical verification ledger
 
-## Current tasks 100–102 — input 413c5a38, 2026-12-08
+## Current tasks 114–118 — input d4fa528c, 2026-12-08
+
+| ID | Exact question and assumptions | Proof / independent executable evidence | Status and limit |
+|---|---|---|---|
+| M-T114-1 | Can transport change the parity index of a Gamma-odd D? | rank–nullity; `Task114To118IndexMirrorExactTest`; random O(8) transports in `test_task114_independent.py` | PROVED (any finite complex, any transport) |
+| M-T114-2 | Isotypic index with on-site compact symmetry | Schur + rank–nullity over End_G(pi) | PROVED; Ind=chi[W] for uniform fibre |
+| M-T114-3 | Native non-flat colour transport kernels | exact Cayley transforms, d1d0!=0, sector kernels | PROVED on listed strips (finite exact) |
+| M-T114-4 | SM virtual index from uniform fibre | mixed signs vs chi[W] | PROVED under Dirac convention; escape routes OPEN |
+| M-T115-1 | Degree-dependent fibre index on CDT strips | 3F=2E-E_bd identity; Java + Python | PROVED; refinement-stable iff uniform |
+| M-T117-1 | Sphere orders | join of S^0; exact Betti Java + Python | PROVED |
+| M-T117-2 | E[chi] of random 2D orders | linearity of expectation; exhaustive N<=6 Java + Python | PROVED |
+| M-T117-3 | Fluctuations of chi | seeded sampling, mod-p ranks | NUMERICAL only |
+| M-T118-1 | CFS conjugation symmetry | spectrum argument; n=1 exact certificate; numpy random control | PROVED (general n); orientation unselected |
+
+## Historical tasks 108–113 — input a4642d09, 2026-12-08
+
+| ID | Exact question and assumptions | Proof / independent executable evidence | Status and limit |
+|---|---|---|---|
+| M-T108-1 | Does Q>=4/9 hold for self-adjoint Dixon moments? | SOS Q=4tr(M²)+R; tr(M²)>=1/r; `Task109To112DixonExactTest`, `test_task108_independent.py` | PROVED for rank<=9; unrestricted OPEN (certified >=1/16) |
+| M-T109-1 | Penalised optimum on rank<=9 | Q>=4τ²/r Cauchy–Schwarz; nucleus-conjugation family attains | PROVED on rank<=9 |
+| M-T111-1 | Can a tenth operator extend the old nine? | odd volume ±I forces X=0 | PROVED; different Cl(10)/Cl(11) frames exist (exact) |
+| M-T112-1 | Global group of (V9,R_e4) centraliser | kernel Z6, normaliser witness w | PROVED conditional on supplied pair |
+| M-T113-1 | Chirality of symmetries commuting with odd D | D: E+_λ→E−_λ intertwines; `Task113ChiralKernelAndKktExactTest` | PROVED (general finite lemma) |
+| M-T113-2 | Native CDT kernel parities (flat octonion fibre) | Betti ranks, exact graded commutant; independent formula check in `test_task113_independent.py` | PROVED on tested disks/cylinders; 2D corollary by topology |
+| M-T113-3 | Cell-local colour/J symmetries of D⊗I | constancy on connected support | PROVED (flat links) |
+| M-T113-4 | Order-complex homology of CST orders | `FiniteCausalSet.orderComplexBettiNumbers`, independent Python | PROVED for listed orders; cone ⇒ contractible |
+| M-T113-5 | KKT at nine-frame for all ranks | Z diagonal, exact spectrum, ZM0=0, ker Z=V; Java + Python integer/Fraction | PROVED (first order only) |
+| M-T113-6 | Local minimality across ranks | 13 exact first-order deformations; numerical Hessian+σ PSD, kernel 13; numerical integration | NUMERICAL (Morse–Bott); exact local theorem OPEN |
+
+## Historical tasks 100–102 — input 413c5a38, 2026-12-08
 
 | ID | Exact question and assumptions | Proof / independent executable evidence | Status and limit |
 |---|---|---|---|

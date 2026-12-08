@@ -1,6 +1,7 @@
 package algebra.concrete;
 
 import mathematics.numbers.CCDRFinitePath;
+import mathematics.numbers.Rational;
 
 /** Registers six finite input combinations in the EXISTING engine. No coupling is invented. */
 public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath> {
@@ -128,6 +129,49 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("octonion-full-orthogonal-centraliser-profile",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionFullOrthogonalCentraliserProfile);
         unary("octonion-spin-transport-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionSpinTransportCertificate);
         unary("octonion-colour-weak-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionColourWeakCertificate);
+        unary("octonion-cdt-chiral-kernel-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<11) throw mathematics.core.MathFailure.invalid("Supply [u_0..u_7, periodic 0/1, layer sizes...]");
+            Rational[] u=new Rational[8]; for(int k=0;k<8;k++) u[k]=v.get(k);
+            int[] layers=new int[v.dimension()-9];
+            for(int k=0;k<layers.length;k++) { Rational x=v.get(9+k); if(!x.denominator().equals(java.math.BigInteger.ONE)) throw mathematics.core.MathFailure.invalid("Integer layer sizes required"); layers[k]=x.numerator().intValueExact(); }
+            Rational flag=v.get(8); if(!flag.equals(Rational.ZERO) && !flag.equals(Rational.ONE)) throw mathematics.core.MathFailure.invalid("Periodic flag must be 0 or 1");
+            mathematics.topology.FiniteCausalTriangulation t=flag.equals(Rational.ONE)?mathematics.topology.FiniteCausalTriangulation.fromPeriodicLayers(layers):mathematics.topology.FiniteCausalTriangulation.fromLayers(layers);
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionChiralKernelCertificate(t,new mathematics.linear.RationalVector(u));
+        });
+        unary("octonion-cdt-twisted-chiral-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<11) throw mathematics.core.MathFailure.invalid("Supply [u_0..u_7, periodic 0/1, layer sizes...]");
+            Rational[] u=new Rational[8]; for(int k=0;k<8;k++) u[k]=v.get(k);
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionTwistedChiralIndexCertificate(task114Strip(v,8),new mathematics.linear.RationalVector(u));
+        });
+        unary("cdt-on-site-index-law",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<6) throw mathematics.core.MathFailure.invalid("Supply [m0,m1,m2, periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOnSiteIndexLaw(task114Strip(v,3),task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)));
+        });
+        unary("cfs-hermitian-mirror-certificate",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMirrorCertificate);
+        unary("cst-order-complex-chain-counts",math.rectangularMatrices.algebra(),math.finiteVectors.algebra(),true,m->{
+            long[] c=task117Order(m).orderComplexChainCounts();
+            Rational[] out=new Rational[c.length]; for(int k=0;k<c.length;k++) out[k]=Rational.of(c[k]);
+            return new mathematics.linear.RationalVector(out);
+        });
+        unary("cst-two-dimensional-order-betti",math.rectangularMatrices.algebra(),math.finiteVectors.algebra(),true,v->{
+            if(v.rows()!=1) throw mathematics.core.MathFailure.invalid("Supply the permutation as one row");
+            int[] p=new int[v.columns()]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(0,k));
+            int[] b=mathematics.topology.FiniteCausalSet.twoDimensionalOrder(p).orderComplexBettiNumbers();
+            Rational[] out=new Rational[b.length]; for(int k=0;k<b.length;k++) out[k]=Rational.of(b[k]);
+            return new mathematics.linear.RationalVector(out);
+        });
+        unary("field-kinetic-multiplicity-certificate",fieldActions,math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::kineticMultiplicityCertificate);
+        unary("dixon-nine-frame-kkt-certificate",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonNineFrameKktCertificate());
+        unary("cst-order-complex-betti",math.rectangularMatrices.algebra(),math.finiteVectors.algebra(),true,m->{
+            if(m.rows()!=m.columns()) throw mathematics.core.MathFailure.invalid("Square strict-order 0/1 matrix required");
+            java.util.List<int[]> pairs=new java.util.ArrayList<>();
+            for(int i=0;i<m.rows();i++) for(int j=0;j<m.columns();j++) {
+                Rational x=m.get(i,j); if(x.equals(Rational.ONE)) pairs.add(new int[]{i,j}); else if(x.signum()!=0) throw mathematics.core.MathFailure.invalid("Entries must be 0 or 1");
+            }
+            int[] b=mathematics.topology.FiniteCausalSet.fromStrictRelations(m.rows(),pairs.toArray(new int[0][])).orderComplexBettiNumbers();
+            Rational[] out=new Rational[b.length]; for(int k=0;k<b.length;k++) out[k]=Rational.of(b[k]);
+            return new mathematics.linear.RationalVector(out);
+        });
         unary("dixon-hermitian-clique-profile",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonHermitianCliqueProfile());
         binary("field-native-order-three-automorphism",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeOrderThreeAutomorphism);
         unary("finite-z2-gft-closure-projector",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.z2RankThreeClosureProjector());
@@ -175,5 +219,23 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         law("Each path evaluates its own finite spacetime data and independent algebra input; no spacetime-to-gauge map or continuum limit is inferred.");
         law("Rooted strip transfer entries count explicit causal words; finite time blocking need not close in the original one-coupling family.");
         law("Finite causal-set Mobius matrices invert their own order zeta matrices; CFS variations differentiate the actual n=1 action on smooth spectral branches.");
+    }
+    private static int task114Int(Rational x) {
+        if(!x.denominator().equals(java.math.BigInteger.ONE)) throw mathematics.core.MathFailure.invalid("Integer entry required");
+        return x.numerator().intValueExact();
+    }
+    /** [prefix..., periodic 0/1, layer sizes...] with the flag at position offset. */
+    private static mathematics.topology.FiniteCausalTriangulation task114Strip(mathematics.linear.RationalVector v,int offset) {
+        Rational flag=v.get(offset); if(!flag.equals(Rational.ZERO) && !flag.equals(Rational.ONE)) throw mathematics.core.MathFailure.invalid("Periodic flag must be 0 or 1");
+        int[] layers=new int[v.dimension()-offset-1]; for(int k=0;k<layers.length;k++) layers[k]=task114Int(v.get(offset+1+k));
+        return flag.equals(Rational.ONE)?mathematics.topology.FiniteCausalTriangulation.fromPeriodicLayers(layers):mathematics.topology.FiniteCausalTriangulation.fromLayers(layers);
+    }
+    private static mathematics.topology.FiniteCausalSet task117Order(mathematics.linear.RationalMatrix m) {
+        if(m.rows()!=m.columns()) throw mathematics.core.MathFailure.invalid("Square strict-order 0/1 matrix required");
+        java.util.List<int[]> pairs=new java.util.ArrayList<>();
+        for(int i=0;i<m.rows();i++) for(int j=0;j<m.columns();j++) {
+            Rational x=m.get(i,j); if(x.equals(Rational.ONE)) pairs.add(new int[]{i,j}); else if(x.signum()!=0) throw mathematics.core.MathFailure.invalid("Entries must be 0 or 1");
+        }
+        return mathematics.topology.FiniteCausalSet.fromStrictRelations(m.rows(),pairs.toArray(new int[0][]));
     }
 }

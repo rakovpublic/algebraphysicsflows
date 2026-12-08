@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-08",
+ "input_head": "d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4",
+ "branch": "ccdr-derivation-audit",
+ "toolchain": {
+  "java": "Temurin OpenJDK 17.0.21.1+2 (/tmp/ccdr-java-toolchain/jdk)",
+  "maven": "Apache Maven 3.9.11 (/tmp/ccdr-java-toolchain/maven)",
+  "bytecode_target": "Java 8 (pom source/target); JDK 8 runtime NOT exercised"
+ },
+ "baseline": {
+  "tree": "fresh untouched clone at d4fa528",
+  "command": "mvn -B -o -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tests": 1584,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "time": "21:57 min",
+  "finished": "2026-12-08T13:30:01Z"
+ },
+ "final": {
+  "tree": "d4fa528 + Task113 delta + Tasks114-118 (uncommitted)",
+  "command": "mvn -B -o -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tests": 1596,
+  "suites": 203,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "time": "16:48 min",
+  "finished": "2026-12-08T13:47:14Z",
+  "new_tests": {
+   "Task113ChiralKernelAndKktExactTest": 6,
+   "Task114To118IndexMirrorExactTest": 6
+  }
+ },
+ "python": {
+  "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+  "tests": 239,
+  "result": "OK",
+  "new": "tools/test_task114_independent.py (7)"
+ },
+ "catalog": {
+  "sync_native_catalog_check": "OK (2156 operations, 83 builders)",
+  "coverage_check": "OK (2646 concepts, 112 domains, 9 extensions)",
+  "catalog_tsv": "regenerated from live registry via ConcreteAlgebrasExample.catalogManifest; ConcreteAlgebrasTest passes"
+ },
+ "numerical_evidence": {
+  "file": "docs/audit/evidence/task114/sprinkling-euler-stats.json",
+  "command": "python3 tools/task117_sprinkling_euler_stats.py --output ...",
+  "seed": 11,
+  "label": "NUMERICAL, not a proof"
+ },
+ "offline_flag_note": "-o (offline) used because the local repository already holds all plugins/dependencies; otherwise identical to the mandated command",
+ "manifest": "evidence/task114/tested-source-manifest.json",
+ "no_commit_push": true,
+ "physical_SM_derived": false
+}

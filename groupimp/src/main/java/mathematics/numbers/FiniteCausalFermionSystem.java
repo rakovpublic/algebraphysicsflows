@@ -103,6 +103,50 @@ public final class FiniteCausalFermionSystem implements Serializable {
         }
         return new RationalMatrix(table);
     }
+    /** Task118/P3,P6: the antiunitary complex conjugate measure (x_i -> conj x_i, same weights). */
+    public FiniteCausalFermionSystem hermitianComplexConjugate() {
+        if(operators!=null) throw mathematics.core.MathFailure.invalid("Rational-Hermitian C2 support required");
+        List<ComplexRationalMatrix> xs=new ArrayList<>();
+        for(ComplexRationalMatrix x:hermitianOperators) xs.add(new ComplexRationalMatrix(x.realPart(),x.imaginaryPart().scale(Rational.of(-1))));
+        return ofHermitian(xs,weights);
+    }
+    /** Task118/P3,P6: MIRROR certificate for the actual n=1 CFS action.
+     * Row 0: [S(rho), S(conj rho), B(rho), B(conj rho), T(rho), T(conj rho)];
+     * row 1: [number of ordered pairs with L(x_i,x_j) != L(conj x_i,conj x_j),
+     *         number of ordered triples with Im tr(x_i x_j x_k) + Im tr(conj ...) != 0,
+     *         number of ordered triples with Im tr != 0,
+     *         Bloch flag: Im tr(x_i x_j x_k) = 2 v_i.(v_j x v_k) for every triple,
+     *         achiral flag: conj rho equals rho as a weighted multiset,
+     *         number of ordered triples with Re tr changed].
+     * Theorem (exact): L, |xy|^2 and the trace depend only on the spectrum of x_i x_j up to
+     * complex conjugation, so S, B, T and every scalar jet are invariant under x -> conj x,
+     * whereas the oriented triple invariant Im tr(xyz) changes sign. The CFS action therefore
+     * cannot select the sign of this orientation datum; any chiral minimiser has an
+     * equal-action mirror minimiser. This is not a spacetime chirality. */
+    public RationalMatrix hermitianMirrorCertificate() {
+        FiniteCausalFermionSystem c=hermitianComplexConjugate();
+        int n=size(),lag=0,odd=0,nonzero=0,re=0; boolean bloch=true;
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(!lagrangian(i,j).equals(c.lagrangian(i,j))) lag++;
+        Rational[][] v=new Rational[n][3];
+        for(int i=0;i<n;i++) { ComplexRationalMatrix x=hermitianOperator(i);
+            v[i][0]=x.realPart().get(0,1); v[i][1]=x.imaginaryPart().get(1,0); v[i][2]=x.realPart().get(0,0).subtract(x.realPart().get(1,1)).divide(Rational.of(2)); }
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) for(int k=0;k<n;k++) {
+            RationalComplex t=hermitianOperator(i).multiply(hermitianOperator(j)).multiply(hermitianOperator(k)).trace();
+            RationalComplex s=c.hermitianOperator(i).multiply(c.hermitianOperator(j)).multiply(c.hermitianOperator(k)).trace();
+            if(t.imaginary.add(s.imaginary).signum()!=0) odd++;
+            if(!t.real.equals(s.real)) re++;
+            if(t.imaginary.signum()!=0) nonzero++;
+            Rational det=v[i][0].multiply(v[j][1].multiply(v[k][2]).subtract(v[j][2].multiply(v[k][1])))
+                .subtract(v[i][1].multiply(v[j][0].multiply(v[k][2]).subtract(v[j][2].multiply(v[k][0]))))
+                .add(v[i][2].multiply(v[j][0].multiply(v[k][1]).subtract(v[j][1].multiply(v[k][0]))));
+            bloch&=t.imaginary.equals(det.multiply(Rational.of(2)));
+        }
+        java.util.Map<ComplexRationalMatrix,Rational> mine=new java.util.HashMap<>(),theirs=new java.util.HashMap<>();
+        for(int i=0;i<n;i++) { mine.merge(hermitianOperator(i),weight(i),Rational::add); theirs.merge(c.hermitianOperator(i),c.weight(i),Rational::add); }
+        return new RationalMatrix(new Rational[][]{
+            {action(),c.action(),boundednessFunctional(),c.boundednessFunctional(),traceConstraintValue(),c.traceConstraintValue()},
+            {Rational.of(lag),Rational.of(odd),Rational.of(nonzero),bloch?Rational.ONE:Rational.ZERO,mine.equals(theirs)?Rational.ONE:Rational.ZERO,Rational.of(re)}});
+    }
     /** Rational Cayley rotation of one support vector. Parameters [atom,p,q,t],
      * 0<=p<q<3. Preserves every weight, trace, radius and determinant depth. */
     public FiniteCausalFermionSystem hermitianSphereRotate(mathematics.linear.RationalVector parameters) {
