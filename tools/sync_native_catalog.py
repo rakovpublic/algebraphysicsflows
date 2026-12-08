@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATABASE = ROOT / "mathematics-coverage.json"
 MANIFEST = ROOT / "groupimp/src/test/resources/mathematics/concrete-catalog.tsv"
-DATE = "2026-12-07"
+DATE = "2026-12-08"
 OWNERS = {
     "DAOModuleDecompositionAlgebra": ("DAOJointModule", "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, rational chosen-J primitive projectors, linear/antilinear intertwiners and actual occupation product/vacuum residuals, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved"),
     "TwoTierAssociatorRegistration": ("TwoTierTensorOperators", "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction and compact radical J-linear/graded operators tested separately against the actual binary Leibniz equation; no physical gauge identification"),
@@ -302,6 +302,20 @@ OWNER_CONDITIONS = {
         "associator-splitting-certificate": "Requires radical/image complement, faithful ordinary restriction to the image and ternaryDim=radDim^2+ordinaryDim. Checked outputs certify gl(radical) plus the restricted ordinary Lie algebra; no gauge selection or global compact group follows."
     },
     "CCDRFinitePathAlgebra": {
+        "connection-octonion-parallel-imaginary-projector": "Exact projector onto parallel imaginary O-sections, including scalar leakage constraints. Supplied links, not a derived complex-axis or physical spin selector. Rejects Dixon.",
+        "carrier-native-moment-energy-certificate": "Nonzero actual O/Dixon row factor defines a trace-normalized PSD moment. Self-adjoint purity/rank bounds require the emitted flag; scalar trace/rank bound is universal. No arbitrary-rank 4/9 claim.",
+        "dixon-extended-clifford-frame": "Size 10 or 11; different native left/right-nucleus operator frame on the same 128-real carrier, replacing the old ninth generator. Does not extend all nine original operators or select physical chirality.",
+        "dixon-extended-clifford-certificate": "Exact positive Clifford, adjoint, central complex-phase, volume and internal grading residuals; native grading fails compatibility with the old R_e4 complex structure. No physical Weyl identification.",
+        "dixon-extended-spin-profile": "Input [10 or 11,grading flag 0 or 1]. Exact brackets give A1^3 plus u(1), A1^4 plus u(1), and A1^3 plus u(1) in the tested cases. Dimensions 10/13 must not be misread as colour-plus-weak types.",
+        "dixon-clifford-nucleus-boost": "Rational parameter s != +/-1. Actual nucleus conjugation of nine native Clifford elements. Proves the penalised optimum only in the rank<=9 moment class; arbitrary-rank optimum remains open.",
+        "octonion-left-spin-centraliser-profile": "Alternative left complex structure within the supplied native spin(7); not a physical weak action or a classified arbitrary endomorphism complex structure.",
+        "octonion-full-orthogonal-centraliser-profile": "Adds the seven native L_ei to form so(8); u(4) centraliser does not provide a colour-commuting su(2) on one O carrier.",
+        "octonion-colour-weak-certificate": "Requires a unit imaginary octonion. Distinguishes real commutant dimension six from J-linear dimension four; compact colour/J commutant is abelian dimension two. Multiplicity extensions are not excluded.",
+        "octonion-spin-transport-certificate": "Invertible eight-dimensional transport. Separately checks metric, induced Cl(0,7) vector covariance and native product compatibility. Internal Spin(7) is not Lorentzian CDT spin transport; lift signs remain supplied.",
+        "carrier-odd-clifford-volume-certificate": "Exact left operator Clifford and scalar-volume residuals. Flag excludes any anticommuting extension of this odd system on this carrier, not different embeddings or enlarged modules.",
+        "carrier-spin-vector-centre-certificate": "Nine Dixon Clifford rows plus supplied J. Exact vector/spin centre spectra and selected-pair normalizer witness. Global quotient theorem requires the separately verified Clifford representation; no physical gauge selection.",
+        "carrier-spin-right-complex-compatibility-form": "Quadratic commutator functional over every embedded imaginary-octonion right complex axis for a supplied frame. Tested native functional, not a derived physical action; it disfavors e4 in the Dixon example.",
+        "cfs-hermitian-triple-traces": "Ordered complex closed-chain triple traces of actual Hermitian CFS supports. Exposes information lost by the scalar weight Hessian, not spacetime chirality, a vacuum or an internal complex selector.",
         "analyze": "Typed finite CDT/CST/CFS data plus exactly one independent algebra input. Does not derive a coupling or continuum limit.",
         "finite-operator": "CDT uses finite cochain Hodge-Dirac with positive boundary sizes; CST uses skew link operator on a nonempty order; CFS uses a weight Hessian at fixed support. These operators are not identified across paths.",
         "rg-fixed-points": "Requires an explicitly supplied affine map g'=Ag+b and scale-step definition. Fixed points are not a derived CDT RG flow or continuum proof.",
@@ -2243,7 +2257,21 @@ def record(identifier, owner, concept, paths, operation=None):
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
     if owner == "CCDRFinitePathAlgebra":
-        if operation and operation["id"].endswith("semisimple-odd-scalar-channels"):
+        if operation and operation["id"].split(".")[-1] in (
+                "connection-octonion-parallel-imaginary-projector", "carrier-native-moment-energy-certificate",
+                "dixon-clifford-nucleus-boost", "octonion-left-spin-centraliser-profile",
+                "octonion-full-orthogonal-centraliser-profile", "octonion-colour-weak-certificate",
+                "octonion-spin-transport-certificate", "carrier-odd-clifford-volume-certificate",
+                "carrier-spin-vector-centre-certificate", "carrier-spin-right-complex-compatibility-form",
+                "cfs-hermitian-triple-traces", "dixon-extended-clifford-frame",
+                "dixon-extended-clifford-certificate", "dixon-extended-spin-profile"):
+            tests += ["groupimp/src/test/java/mathematics/numbers/Task108P1OctonionTransportExactTest.java",
+                      "groupimp/src/test/java/mathematics/numbers/Task108SixFoundationObstructionsExactTest.java",
+                      "groupimp/src/test/java/mathematics/numbers/Task109To112DixonExactTest.java",
+                      "groupimp/src/test/java/mathematics/numbers/Task111NativeExtendedCliffordExactTest.java"]
+            paths += ["groupimp/src/main/java/mathematics/topology/FiniteAlgebraConnection.java",
+                      "groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java"]
+        if operation and operation["id"].endswith("semisimple-odd-scalar-channels"): 
             tests.append("groupimp/src/test/java/mathematics/numbers/Task091SixFactorExactTest.java")
             paths.append("groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java")
         if operation and operation["id"].split(".")[-1] in ("field-native-anticommutator-potential", "field-native-order-three-automorphism", "finite-z2-gft-sextic-frg"):

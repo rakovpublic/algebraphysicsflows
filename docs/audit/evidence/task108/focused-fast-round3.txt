@@ -1,0 +1,57 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.rakovpublic:groupimp >----------------------
+[INFO] Building groupimp 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ groupimp ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---
+[INFO] Recompiling the module because of changed source code.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 409 source files with javac [debug target 1.8] to target/classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[INFO] /tmp/ccdr108-fast/groupimp/src/main/java/algebra/imp/Algebra.java: Some input files use unchecked or unsafe operations.
+[INFO] /tmp/ccdr108-fast/groupimp/src/main/java/algebra/imp/Algebra.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ groupimp ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 3 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ groupimp ---
+[INFO] Recompiling the module because of changed dependency.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 201 source files with javac [debug target 1.8] to target/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[INFO] /tmp/ccdr108-fast/groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java: Some input files use or override a deprecated API.
+[INFO] /tmp/ccdr108-fast/groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] /tmp/ccdr108-fast/groupimp/src/test/java/operations/NativeAbelianHomomorphismTest.java: Some input files use unchecked or unsafe operations.
+[INFO] /tmp/ccdr108-fast/groupimp/src/test/java/operations/NativeAbelianHomomorphismTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ groupimp ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running mathematics.numbers.Task108P1OctonionTransportExactTest
+ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.493 s -- in mathematics.numbers.Task108P1OctonionTransportExactTest
+[INFO] Running mathematics.numbers.Task109To112DixonExactTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 45.05 s -- in mathematics.numbers.Task109To112DixonExactTest
+[INFO] Running mathematics.numbers.Task108SixFoundationObstructionsExactTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in mathematics.numbers.Task108SixFoundationObstructionsExactTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  59.764 s
+[INFO] Finished at: 2026-12-08T10:23:02Z
+[INFO] ------------------------------------------------------------------------

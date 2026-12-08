@@ -1,0 +1,76 @@
+{
+ "task_range": [
+  103,
+  107
+ ],
+ "last_completed_task": 107,
+ "next_task": 108,
+ "input_head": "447e285a9dbb9e91296d47f46fada13703e03c59",
+ "branch": "research/task103-plus",
+ "committed_head": "447e285a9dbb9e91296d47f46fada13703e03c59",
+ "working_tree": "UNCOMMITTED;no commit/push/history rewrite",
+ "verification": "TASK103_PLUS_VERIFICATION_SUMMARY.json",
+ "manifest": "evidence/task103/tested-source-manifest.json",
+ "physical_SM_derived": false,
+ "six_physical_paths": {
+  "P1": "OPEN",
+  "P2": "OPEN",
+  "P3": "OPEN",
+  "P4": "OPEN",
+  "P5": "OPEN",
+  "P6": "OPEN"
+ },
+ "six_path_matrix": "TASK103_PLUS_SIX_PATH_MATRIX.json",
+ "six_by_layer_matrix": "TASK103_PLUS_SIX_BY_LAYER_MATRIX.json",
+ "proof_graph": "TASK103_PLUS_PROOF_DEPENDENCIES.json",
+ "substitution_graph": "TASK103_PLUS_SUBSTITUTION_GRAPH.json",
+ "proofs": "TASK103_PLUS_MATHEMATICAL_RESULTS.md",
+ "source_audit": "TASK103_PLUS_SOURCE_AUDIT.md",
+ "baseline": {
+  "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tree": "fresh untouched clone at input head",
+  "tests": 1539,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "total_time": "15:50 min",
+  "exit_status": 0,
+  "wall_seconds": 951,
+  "log": "evidence/task103/baseline-full-verify.txt"
+ },
+ "final": {
+  "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tests": 1556,
+  "suites": 197,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "total_time": "15:53 min",
+  "finished_at": "2026-12-08T09:30:27Z",
+  "exit_status": 0,
+  "wall_seconds": 955,
+  "log": "evidence/task103/final-full-verify.txt",
+  "surefire_xml": "evidence/task103/final-surefire/"
+ },
+ "independent_tests": 12,
+ "strongest_new_results": [
+  "Involution penalty equals native trace potential (P4/P5)",
+  "Dixon self-adjoint CFS gap <=4/9 exact witness; Motzkin-Straus basis-diagonal theorem; global 4/9 numerical",
+  "Native Cl(9,0) system on Dixon carrier, R^128=8x16",
+  "Centraliser of native R_{e4} in so(9) = su(3)+su(2)+u(1), |Y| ratio 3, vector-like, J not selected",
+  "DA/O: su(3)+u(1) for all R_{e_b}, no su(2)"
+ ],
+ "mandatory_missing": [
+  "native algebra/real-form/module selector",
+  "physical chirality/spin/two-endpoint domains independently forCDT,CST,CFS andboth algebras",
+  "nondegenerate spectral/scalar/Yukawa/generation completion",
+  "full anomalies/global matching/chiral amplitudes/controlledRG/continuum"
+ ],
+ "hard_core": "local asynchronous chi->1 retained",
+ "excluded_substitution": "not investigated",
+ "historical_status": "evidence/task103/input-AUTONOMOUS_RESEARCH_STATUS.json (Task091 status as found at input; Tasks100-102 had not updated this file)",
+ "generated_at": "2026-12-08T09:31:26.007540+00:00",
+ "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK103_PLUS.md"
+}

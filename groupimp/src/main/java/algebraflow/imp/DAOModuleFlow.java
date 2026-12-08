@@ -160,6 +160,33 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> spinCentraliserProfile(ConcreteMathematics math,RationalMatrix elements) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-spin-centraliser-profile");
     }
+    public static IAlgebraFlow<RationalMatrix> oddCliffordVolumeCertificate(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-odd-clifford-volume-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> hermitianTripleTraceTable(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-triple-traces");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionParallelImaginaryProjector(ConcreteMathematics math,mathematics.topology.FiniteAlgebraConnection connection) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldConnections,Collections.singletonList(connection)),math,math.ccdrFinitePaths.fieldConnections.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.connection-octonion-parallel-imaginary-projector");
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeMomentEnergyCertificate(ConcreteMathematics math,RationalMatrix factor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(factor)).performOneOperandOperation("CCDRFinitePath.carrier-native-moment-energy-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> spinRightComplexCompatibilityForm(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-spin-right-complex-compatibility-form");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionSpinTransportCertificate(ConcreteMathematics math,RationalMatrix transport) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(transport)).performOneOperandOperation("CCDRFinitePath.octonion-spin-transport-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionLeftSpinCentraliserProfile(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.octonion-left-spin-centraliser-profile");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionFullOrthogonalCentraliserProfile(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.octonion-full-orthogonal-centraliser-profile");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionColourWeakCertificate(ConcreteMathematics math,RationalVector unit) {
+        return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.octonion-colour-weak-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> dixonHermitianCliqueProfile(ConcreteMathematics math) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.dixon-hermitian-clique-profile");
     }

@@ -90,6 +90,19 @@ public final class FiniteCausalFermionSystem implements Serializable {
         }
         return ofHermitian(xs,ws);
     }
+    /** Task108/P3: ordered triple closed-chain traces on the ACTUAL CFS support.
+     * Rows [i,j,k,Re tr(x_i x_j x_k),Im tr(x_i x_j x_k)], lexicographic order.
+     * Simultaneous-unitary invariant, with imaginary part reversed by complex
+     * conjugation. The scalar weight Hessian can lose this information. This is
+     * not a spacetime chirality, a causal spin connection or a selected Dixon J. */
+    public RationalMatrix hermitianTripleTraceTable() {
+        int n=size(); Rational[][] table=new Rational[n*n*n][5]; int row=0;
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) for(int k=0;k<n;k++) {
+            RationalComplex t=hermitianOperator(i).multiply(hermitianOperator(j)).multiply(hermitianOperator(k)).trace();
+            table[row++]=new Rational[]{Rational.of(i),Rational.of(j),Rational.of(k),t.real,t.imaginary};
+        }
+        return new RationalMatrix(table);
+    }
     /** Rational Cayley rotation of one support vector. Parameters [atom,p,q,t],
      * 0<=p<q<3. Preserves every weight, trace, radius and determinant depth. */
     public FiniteCausalFermionSystem hermitianSphereRotate(mathematics.linear.RationalVector parameters) {

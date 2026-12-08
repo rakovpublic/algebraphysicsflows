@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/sprite/workspace/co-scientist-outputs/12 check that maven and java on tool chain implement prompt and provide zip as deliverable/algebraphysicsflows/tools/task108_moment_search.py", line 35, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/sprite/workspace/co-scientist-outputs/12 check that maven and java on tool chain implement prompt and provide zip as deliverable/algebraphysicsflows/tools/task108_moment_search.py", line 22, in main
+    rng=np.random.default_rng(108112);z=rng.normal(size=d*10);f,g=energy(z,10);errors=[]
+                                                                  ~~~~~~^^^^^^
+  File "/home/sprite/workspace/co-scientist-outputs/12 check that maven and java on tool chain implement prompt and provide zip as deliverable/algebraphysicsflows/tools/task108_moment_search.py", line 18, in energy
+    Y=y.reshape(d,rank);s=np.sum(Y*Y);CY=C@Y;B=np.einsum('ar,kas->krs',Y,CY,optimize=True)
+                                               ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/cos/kernel/lib/python3.14/site-packages/numpy/_core/einsumfunc.py", line 1618, in einsum
+    operands, contraction_list = einsum_path(*operands, optimize=optimize,
+                                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                             einsum_call=True)
+                                             ^^^^^^^^^^^^^^^^^
+  File "/opt/cos/kernel/lib/python3.14/site-packages/numpy/_core/einsumfunc.py", line 804, in einsum_path
+    raise ValueError(f"Size of label {char!r} for "
+                     f"operand {tnum} ({dimension_dict[char]}) "
+                     f"does not match previous terms ({dim}).")
+ValueError: Size of label 'a' for operand 1 (64) does not match previous terms (128).

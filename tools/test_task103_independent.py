@@ -241,7 +241,9 @@ class Task106Centraliser(unittest.TestCase):
         J = self.T[:, :, 8].astype(float)
         gens = [g.astype(float) / 2 for g in self.gens]
         A = np.array([(g @ J - J @ g).ravel() for g in gens]).T
-        u, s, vt = np.linalg.svd(A, full_matrices=True)
+        # A is tall (16384x36); the unused full U would allocate >2 GiB.
+        # Reduced SVD retains the SAME complete 36x36 V^t and its nullspace.
+        u, s, vt = np.linalg.svd(A, full_matrices=False)
         null = vt[np.sum(s > 1e-8):]
         Cb = [sum(c * g for c, g in zip(v, gens)) for v in null]
         n = len(Cb); self.assertEqual(n, 12)

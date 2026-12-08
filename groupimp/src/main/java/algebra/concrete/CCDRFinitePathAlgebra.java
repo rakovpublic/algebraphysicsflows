@@ -67,6 +67,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("field-flat-connection",fieldActions,fieldConnections,false,mathematics.topology.FiniteAlgebraConnection::new);
         unary("connection-incidence",fieldConnections,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraConnection::incidence);
         unary("connection-matrix",fieldConnections,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraConnection::matrix);
+        unary("connection-octonion-parallel-imaginary-projector",fieldConnections,math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraConnection::octonionParallelImaginaryProjector);
         unary("connection-links",fieldConnections,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraConnection::linkTable);
         unary("connection-product-compatible",fieldConnections,math.booleans.algebra(),false,mathematics.topology.FiniteAlgebraConnection::productCompatible);
         binary("connection-apply",fieldConnections,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraConnection::apply);
@@ -101,6 +102,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         binary("semisimple-odd-scalar-channels",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleOddScalarChannels);
         binary("conditional-seesaw-schur",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.StandardModelYukawaSector::seesawSchurComplement);
         unary("cfs-hermitian-spin-projectors",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianSpinProjectors);
+        unary("cfs-hermitian-triple-traces",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianTripleTraceTable);
         binary("field-native-commutator-potential",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeCommutatorPotential);
         binary("field-native-anticommutator-potential",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeAnticommutatorPotential);
         binary("field-native-involution-defects",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeInvolutionDefects(field));
@@ -114,6 +116,18 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("carrier-anticommutation-graph",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::anticommutationGraph);
         unary("carrier-clifford-system-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::cliffordSystemCertificate);
         unary("carrier-spin-centraliser-profile",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::spinCentraliserProfile);
+        unary("carrier-native-moment-energy-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeMomentEnergyCertificate);
+        unary("carrier-spin-right-complex-compatibility-form",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::spinRightComplexCompatibilityForm);
+        unary("carrier-odd-clifford-volume-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::oddCliffordVolumeCertificate);
+        unary("carrier-spin-vector-centre-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::spinVectorCentreCertificate);
+        unary("dixon-extended-clifford-frame",math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonExtendedCliffordFrame);
+        unary("dixon-extended-clifford-certificate",math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonExtendedCliffordCertificate);
+        unary("dixon-extended-spin-profile",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonExtendedSpinProfile);
+        unary("dixon-clifford-nucleus-boost",math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonCliffordBoost);
+        unary("octonion-left-spin-centraliser-profile",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionLeftSpinCentraliserProfile);
+        unary("octonion-full-orthogonal-centraliser-profile",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionFullOrthogonalCentraliserProfile);
+        unary("octonion-spin-transport-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionSpinTransportCertificate);
+        unary("octonion-colour-weak-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionColourWeakCertificate);
         unary("dixon-hermitian-clique-profile",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonHermitianCliqueProfile());
         binary("field-native-order-three-automorphism",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeOrderThreeAutomorphism);
         unary("finite-z2-gft-closure-projector",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.z2RankThreeClosureProjector());

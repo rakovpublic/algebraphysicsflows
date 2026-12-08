@@ -101,6 +101,34 @@ public final class FiniteAlgebraConnection implements Serializable {
         for(int i=0;i<value.rows();i++) for(int j=0;j<d;j++) out=out.add(value.get(i,j).pow(2));
         return out;
     }
+    /** Task108/P1: orthogonal projector onto parallel imaginary O-sections.
+     * Coordinates are (site, imaginary coordinate 1..7). Every active directed
+     * edge imposes all EIGHT equations U_rs u_s=u_r; scalar leakage is not dropped.
+     * No product compatibility, orthogonality, spin lift or unit section is assumed.
+     * On a connected graph with orthogonal product-compatible links the real unit
+     * sections form a sphere in the holonomy-fixed space. A one-dimensional space
+     * selects only an unoriented axis, never a preferred sign. DAO only. */
+    public RationalMatrix octonionParallelImaginaryProjector() {
+        if(d!=8 || action.route()!=CCDRFinitePath.AlgebraicRoute.DAO)
+            throw MathFailure.invalid("Parallel imaginary-unit audit is specific to the actual octonion route");
+        int edges=0;
+        for(int r=0;r<n;r++) for(int s=0;s<n;s++) if(active(r,s)) edges++;
+        Rational[][] equations=zeros(Math.max(1,edges*8),n*7); int row=0;
+        for(int r=0;r<n;r++) for(int s=0;s<n;s++) if(active(r,s)) {
+            RationalMatrix u=links.get(r*n+s);
+            for(int i=0;i<8;i++) {
+                for(int j=1;j<8;j++) equations[row][s*7+j-1]=u.get(i,j);
+                if(i>0) equations[row][r*7+i-1]=equations[row][r*7+i-1].subtract(Rational.ONE);
+                row++;
+            }
+        }
+        List<RationalVector> basis=new RationalMatrix(equations).nullspace();
+        if(basis.isEmpty()) return new RationalMatrix(zeros(n*7,n*7));
+        Rational[][] values=zeros(n*7,basis.size());
+        for(int j=0;j<basis.size();j++) for(int i=0;i<n*7;i++) values[i][j]=basis.get(j).get(i);
+        RationalMatrix b=new RationalMatrix(values);
+        return b.multiply(b.transpose().multiply(b).inverse()).multiply(b.transpose());
+    }
     /** N stacked invertible d-by-d site frames. U'=G_r U G_s^-1. */
     public FiniteAlgebraConnection gaugeTransform(RationalMatrix frames) {
         if(frames.rows()!=n*d || frames.columns()!=d) throw MathFailure.invalid("Frames must be (N d)-by-d");

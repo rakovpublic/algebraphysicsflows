@@ -5,6 +5,7 @@ import algebraflow.IAlgebraFlow;
 import mathematics.linear.RationalMatrix;
 import mathematics.linear.RationalVector;
 import mathematics.numbers.TwoTierAssociatorOperatorAlgebra;
+import mathematics.numbers.Rational;
 import java.util.Collections;
 
 /** Uses the existing typed AlgebraFlow; no second engine or DA/O result transfer. */
@@ -149,6 +150,33 @@ public final class TwoTierFlow {
     }
     public static IAlgebraFlow<RationalMatrix> spinCentraliserProfile(ConcreteMathematics math,RationalMatrix elements) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-spin-centraliser-profile");
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeMomentEnergyCertificate(ConcreteMathematics math,RationalMatrix factor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(factor)).performOneOperandOperation("CCDRFinitePath.carrier-native-moment-energy-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> spinRightComplexCompatibilityForm(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-spin-right-complex-compatibility-form");
+    }
+    public static IAlgebraFlow<RationalMatrix> dixonExtendedCliffordFrame(ConcreteMathematics math,Rational size) {
+        return math.flow(math.rationals,Collections.singletonList(size)).performAlgebraTransfer("CCDRFinitePath.dixon-extended-clifford-frame");
+    }
+    public static IAlgebraFlow<RationalMatrix> dixonExtendedCliffordCertificate(ConcreteMathematics math,Rational size) {
+        return math.flow(math.rationals,Collections.singletonList(size)).performAlgebraTransfer("CCDRFinitePath.dixon-extended-clifford-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> dixonExtendedSpinProfile(ConcreteMathematics math,RationalVector parameters) {
+        return math.flow(math.finiteVectors,Collections.singletonList(parameters)).performAlgebraTransfer("CCDRFinitePath.dixon-extended-spin-profile");
+    }
+    public static IAlgebraFlow<RationalMatrix> dixonCliffordBoost(ConcreteMathematics math,Rational parameter) {
+        return math.flow(math.rationals,Collections.singletonList(parameter)).performAlgebraTransfer("CCDRFinitePath.dixon-clifford-nucleus-boost");
+    }
+    public static IAlgebraFlow<RationalMatrix> oddCliffordVolumeCertificate(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-odd-clifford-volume-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> spinVectorCentreCertificate(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-spin-vector-centre-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> hermitianTripleTraceTable(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-triple-traces");
     }
     public static IAlgebraFlow<RationalMatrix> dixonHermitianCliqueProfile(ConcreteMathematics math) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.dixon-hermitian-clique-profile");
