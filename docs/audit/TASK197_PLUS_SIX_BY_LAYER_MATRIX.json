@@ -1,0 +1,76 @@
+{
+ "input_head": "420f1939f7266b68e659792dd1e22cb531b5556b",
+ "layers": [
+  "foundation",
+  "algebra",
+  "spinor/chirality",
+  "gauge",
+  "matter",
+  "Higgs/Yukawa",
+  "continuum/action",
+  "optional"
+ ],
+ "paths": {
+  "P1 CDT-DA/O": {
+   "foundation": "CDT: rank theorem P4/P5; ergodicity type-level P2",
+   "algebra": "DA/O: su(2) certificate P4/P5",
+   "spinor/chirality": "overlap 2D P5 / 4D P1; minimal structure spin+Clifford P3",
+   "gauge": "Wilson exact; ordering average P4",
+   "matter": "vector-like; no doublet",
+   "Higgs/Yukawa": "P0",
+   "continuum/action": "continuum obstructed P3",
+   "optional": "n/a"
+  },
+  "P2 CST-DA/O": {
+   "foundation": "2D orders: census P2 to N=12; twin lemma P4",
+   "algebra": "shared",
+   "spinor/chirality": "parity P4 non-topological",
+   "gauge": "U(1) links exact P5",
+   "matter": "P0",
+   "Higgs/Yukawa": "P0",
+   "continuum/action": "large-N P0",
+   "optional": "n/a"
+  },
+  "P3 CFS-DA/O": {
+   "foundation": "n=1 C^2 measures",
+   "algebra": "shared",
+   "spinor/chirality": "mirror lemma P4/P5; Q_B=2Q_S P4/P5",
+   "gauge": "P0",
+   "matter": "P0",
+   "Higgs/Yukawa": "P0",
+   "continuum/action": "P0",
+   "optional": "n/a"
+  },
+  "P4 CDT-Two-Tier": {
+   "foundation": "shared CDT combinatorics",
+   "algebra": "Dixon boundary nonassociative; additive fold",
+   "spinor/chirality": "shared (algebra-blind)",
+   "gauge": "shared",
+   "matter": "(1,2)+(3,2) counting on boundary P3",
+   "Higgs/Yukawa": "P0",
+   "continuum/action": "P0",
+   "optional": "n/a"
+  },
+  "P5 CST-Two-Tier": {
+   "foundation": "shared",
+   "algebra": "Dixon boundary",
+   "spinor/chirality": "shared parity",
+   "gauge": "shared",
+   "matter": "P0",
+   "Higgs/Yukawa": "P0",
+   "continuum/action": "P0",
+   "optional": "n/a"
+  },
+  "P6 CFS-Two-Tier": {
+   "foundation": "n=1",
+   "algebra": "Dixon boundary",
+   "spinor/chirality": "conj-odd additive functional unique up to scale P4; coefficient free",
+   "gauge": "P0",
+   "matter": "P0",
+   "Higgs/Yukawa": "P0",
+   "continuum/action": "P0",
+   "optional": "n/a"
+  }
+ },
+ "note": "shared = same finite identity through both facades; not path-specific evidence"
+}

@@ -1,0 +1,59 @@
+{
+ "input_head": "420f1939f7266b68e659792dd1e22cb531b5556b",
+ "tasks": [
+  197,
+  241
+ ],
+ "legend": "OPEN = gate not satisfied; entries give the strongest Session 18 result and its grade. No gate is satisfied on any path.",
+ "paths": {
+  "P1 CDT-DA/O": {
+   "N1": "OPEN: needs spin structure/frame + Clifford fibre for a chiral index (T212 P3 minimal structure); 2D exact overlap index P5 (T198), 4D P1",
+   "N2": "OPEN: explicit su(3)+su(2)+2 u(1) on so(8)-g2 with Casimirs 4/9, 3/8 (T224 P4/P5); hypercharge 2 free parameters; no lepton doublet",
+   "N3": "OPEN: gauge-blindness theorem for continuous gradings (T197 P4); overlap index = -Q exact 2D (P5), 4D C-even (P1); native eps taste-non-singlet (T212 P3); range r=4 no generic chirality (T211 P2)",
+   "N4": "OPEN: no complete matter representation (T226)",
+   "N5": "OPEN: no derived fermion operator (T228)",
+   "N6": "OPEN: ordering-averaged Wilson weights 1+7n_f/20 in 4D, coupled to deficit angle (T204 P4); continuum YM obstructed (T206 P3)"
+  },
+  "P2 CST-DA/O": {
+   "N1": "OPEN",
+   "N2": "OPEN: U(1)-linked Pauli-Jordan gauge invariant exactly (T215 P5)",
+   "N3": "OPEN: parity sign det(iK_U) = spectral-flow parity, non-topological (T216 P4); twin lemma P4; census exact to N=12 (P2); Catalan general P0",
+   "N4": "OPEN",
+   "N5": "OPEN",
+   "N6": "OPEN: large-N P0 (T217)"
+  },
+  "P3 CFS-DA/O": {
+   "N1": "OPEN",
+   "N2": "OPEN",
+   "N3": "OPEN: Q_S<=0 at minimisers, strict iff Q_S<0 (P4/P5); Q_B = 2 Q_S exactly for n=1 (C2, P4/P5); active boundedness penalises the mixture exactly in the chiral case",
+   "N4": "OPEN",
+   "N5": "OPEN",
+   "N6": "OPEN"
+  },
+  "P4 CDT-Two-Tier": {
+   "N1": "OPEN: Dixon carrier contains (1,2)+(3,2) by counting but on the nonassociative boundary; additive fold only (T225 P3)",
+   "N2": "OPEN",
+   "N3": "OPEN: overlap index shared spinor-fibre statement (algebra-blind), not Two-Tier-specific",
+   "N4": "OPEN",
+   "N5": "OPEN",
+   "N6": "OPEN: shared Wilson combinatorics only"
+  },
+  "P5 CST-Two-Tier": {
+   "N1": "OPEN",
+   "N2": "OPEN",
+   "N3": "OPEN: shared Pfaffian identities only",
+   "N4": "OPEN",
+   "N5": "OPEN",
+   "N6": "OPEN"
+  },
+  "P6 CFS-Two-Tier": {
+   "N1": "OPEN",
+   "N2": "OPEN",
+   "N3": "OPEN: unique G2xSU(2)-invariant conj-odd additive boundary functional Im_C x Re_H x Re_O; coefficient free (T222 P4)",
+   "N4": "OPEN",
+   "N5": "OPEN",
+   "N6": "OPEN"
+  }
+ },
+ "SM_derived": false
+}

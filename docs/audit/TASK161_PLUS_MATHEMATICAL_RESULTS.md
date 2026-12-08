@@ -249,7 +249,7 @@ congruence, P4). The trivialisation conclusion is unchanged.
 
 **T183 (P4 CFS erratum + P1).** From S(½(μ+μ̄)) = ½S(μ) + ½S(μ̄) − ¼Q, Q = S(μ − μ̄): if μ minimises S over a convex class containing the mixture
 and S(μ) = S(μ̄), then S(mix) ≥ S(μ) forces **Q ≤ 0**, and strict energetic chirality (mixture strictly worse) holds iff **Q < 0**. Session 16's
-"Q ≥ 0 / Q > 0" has the wrong sign. The mixture is admissible because the boundedness kernel tr(x²y²) is PSD. Float survey (fraction with Q < 0):
+"Q ≥ 0 / Q > 0" has the wrong sign. The mixture is admissible because the boundedness kernel tr(x²y²) is PSD. **[Session 18 erratum: false for the native functional. For n = 1, Q_B = 2Q_S exactly (TASK197_PLUS_MATHEMATICAL_RESULTS.md, C2), so the mixture increases the boundedness functional exactly when Q_S < 0; the lemma holds for the κ-action or an inactive constraint. Also: the C-even overlap no-go of T169 obstructs 2D only — the 4D instanton number is C-even (T199).]** Float survey (fraction with Q < 0):
 n=1,f=2: 9/400; n=1,f=3: 16/400; n=2,f=4: 0/400. Global higher-rank minimisers: P0.
 
 **T184 (P4 selector no-go).** The CFS action is invariant under the antiunitary conjugation; minimisers come in mirror pairs. A selector

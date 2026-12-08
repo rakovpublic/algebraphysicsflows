@@ -832,8 +832,16 @@ public final class FiniteCausalFermionSystem implements Serializable {
      * For any quadratic functional F(rho)=iint K drho drho: F((rho+conj rho)/2) = F(rho)/2+F(conj rho)/2 - Q_F/4 with
      * Q_F = iint K d(rho-conj rho)^2 = 2F(rho)+2F(conj rho)-4F(mix). Since L and |xy|^2 are conjugation invariant
      * (spectrum of conj(x)conj(y) is the conjugate spectrum), F(conj rho)=F(rho) for EVERY spin dimension.
-     * Lemma (P4): at a global minimiser rho with feasible mixture, Q_S >= 0, and the minimiser is ENERGETICALLY chiral
-     * (strict Z2 breaking) iff Q_S(rho-conj rho) > 0. Rows: [S, S(conj), S(mix), Q_S, flag S=S(conj)];
+     * Definition (unchanged sign convention): Q_S = 2S(rho)+2S(conj rho)-4S(mix) = S(rho-conj rho), mix=(rho+conj rho)/2.
+     * Lemma (P4, corrected in Sessions 17/18): if rho minimises S over a convex admissible class containing mix and S(rho)=S(conj rho),
+     * then S(mix) >= S(rho) gives Q_S = 4(S(rho)-S(mix)) <= 0; the minimiser is ENERGETICALLY chiral (the mirror mixture is strictly
+     * worse, strict Z2 breaking) iff Q_S < 0; Q_S = 0 is the degenerate case (e.g. conj rho = rho). Any rho with Q_S > 0 is NOT a
+     * minimiser in such a class (its mirror mixture has strictly lower action). Boundedness compatibility (Session 18, P4 for this
+     * n=1 C^2 implementation): pairwise B(x,y)-B(x,conj y) = 2[L(x,y)-L(x,conj y)], hence Q_B = 2 Q_S EXACTLY and
+     * B(mix) = B - Q_S/2. So the mixture is admissible under an ACTIVE boundedness constraint iff Q_S >= 0: the Session 17 claim
+     * "the boundedness kernel is PSD, so the mixture is admissible" is false exactly in the chiral case Q_S < 0. With a Lagrange
+     * multiplier (kappa-action S + kappa B, no constraint) Q = (1+2 kappa) Q_S and the lemma applies unchanged.
+     * (Session 16 stated "Q_S >= 0 / Q_S > 0"; that sign was wrong.) Rows: [S, S(conj), S(mix), Q_S, flag S=S(conj)];
      * [B, B(conj), B(mix), Q_B, flag B=B(conj)]. */
     public RationalMatrix hermitianMirrorEnergyGap() {
         FiniteCausalFermionSystem c=hermitianComplexConjugate();

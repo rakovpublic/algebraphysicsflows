@@ -282,4 +282,28 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> octonionColourCommutantModuleCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-colour-commutant-module-certificate");
     }
+    /** Task198-202 facade: [L, Q, q, mode, seed]; exact overlap index -sig(gamma5(D_W-1))/2 with the orientation-odd Clifford grading on the periodic square torus (shared spinor-fibre statement; not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtWilsonOverlapIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-wilson-overlap-index-certificate");
+    }
+    /** Task203/204 facade: [variant]; exact distribution of the Wilson multiplicity mu_f over all vertex orderings (algebra-blind combinatorics). */
+    public static IAlgebraFlow<RationalMatrix> wilsonOrderingAverageCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.wilson-ordering-average-certificate");
+    }
+    /** Task207/208 facade: [d]; rank M_d = floor(d/2)+floor((d-1)^2/4) = floor(d^2/4) with the sigma-eigenspace certificate (algebra-blind). */
+    public static IAlgebraFlow<RationalMatrix> cdtFoliatedMoveRankTheorem(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-foliated-move-rank-theorem");
+    }
+    /** Task224 facade: [1]; explicit su(2)/su(3) bases, Killing forms and Casimirs on so(8) minus g2 (DA/O only). */
+    public static IAlgebraFlow<RationalMatrix> octonionColourSu2RepresentationCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-colour-su2-representation-certificate");
+    }
+    /** Task213/214 facade: [N]; certified exact census of Pf(C-C^T) over all 2D orders and the twin lemma (linear algebra shared by both routes). */
+    public static IAlgebraFlow<RationalMatrix> cstTwoOrderPfaffianModularCensus(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-two-order-pfaffian-modular-census");
+    }
+    /** Task215/216 facade: [seed, steps, permutation...]; exact Pf(A_U)=det(iK_U) with Gaussian-rational links, gauge invariance and wall scan. */
+    public static IAlgebraFlow<RationalMatrix> cstU1GaugedPauliJordanCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-u1-gauged-pauli-jordan-certificate");
+    }
 }

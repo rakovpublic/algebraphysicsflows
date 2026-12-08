@@ -1,0 +1,74 @@
+{
+ "input_head": "420f1939f7266b68e659792dd1e22cb531b5556b",
+ "tree_state": "420f1939 + uncommitted Session 18 delta (session18.patch)",
+ "remote_ci": "not observed; all results are local",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "3.9.11 offline"
+ },
+ "baseline_unmodified_head": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "exit": 0,
+  "tests": 1615,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0
+ },
+ "final": [
+  {
+   "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+   "exit": 0,
+   "tests": 1624,
+   "suites": 207,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "started": "2026-12-08T18:58:11Z",
+   "finished": "2026-12-08T19:20:42Z"
+  },
+  {
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+   "exit": 0,
+   "tests": 275,
+   "seconds": 420.8
+  },
+  {
+   "command": "python3 tools/sync_native_catalog.py --check",
+   "exit": 0,
+   "result": "2182 operations / 83 builders"
+  },
+  {
+   "command": "python3 tools/coverage.py --check",
+   "exit": 0,
+   "result": "2672 concepts / 112 domains / 9 extensions"
+  }
+ ],
+ "focused": {
+  "Task197To241CampaignExactTest": {
+   "tests": 9,
+   "failures": 0
+  },
+  "tools/test_task197_plus_independent.py": {
+   "tests": 9,
+   "failures": 0,
+   "seconds": 141
+  }
+ },
+ "tested_tree_sha256_of_sorted_file_hashes": "91cd90e40c18a01a4f44afc54ca1330abbf22d3347dc6a31a0184eb0fff28a84",
+ "tested_tree_scope": "groupimp/src/**, tools/*.py, mathematics-coverage.json, docs/CROSS_DOMAIN_OPERATION_CATALOG.md, docs/MATHEMATICS_COVERAGE.md (tracked + untracked)",
+ "tested_tree_identity": "hash recomputed after the Maven run and after the final Python/catalog/coverage run: identical; no source/test/generated file changed after verification (docs/audit and evidence only)",
+ "changed_source_test_generated_sha256": {
+  "docs/CROSS_DOMAIN_OPERATION_CATALOG.md": "da61d74deb581f99c577fd20b31d7fed8f5bd2f19e77c8f16ae89386ec4e0832",
+  "docs/MATHEMATICS_COVERAGE.md": "f5146026dc9f4b7528507fd1af8570b3d055fe6f25b3613de801b5a3a4f4c891",
+  "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java": "5b261e4742c8f844306b2c897922a610e534b883444b972a6cf9ce0ab92ca7ee",
+  "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java": "dc4ff6c9d1f8205d701a20d2abfc46f0689b44956b9f90b0e6adf640798a6975",
+  "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java": "9741766e3807247aa07f8cb19aa73723b03279e2b6443b78c7c3125e95c24a7f",
+  "groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java": "f1a156c0a10f9cd8153f534c9180ef1034c8de1435f554fa43e1037231230729",
+  "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java": "68b2a1fb0ad494e33cefec4f01787358435c6bc9ad57252be9f5381faf8e158c",
+  "groupimp/src/main/java/mathematics/topology/FiniteCausalSet.java": "96c7053a6ab026024292cc2aa31d1f1e495e9feaebb785ad7affbfa6516d635c",
+  "groupimp/src/test/java/mathematics/numbers/Task197To241CampaignExactTest.java": "53c15910f4cda992bd19f41e2b129d96786c153bca13fe2ad7fe07e89adb0716",
+  "groupimp/src/test/resources/mathematics/concrete-catalog.tsv": "c30751fe5528751dd79892b81c46dc9a6ef8a64bab852ff915ffc5a1a2b1a6a2",
+  "mathematics-coverage.json": "87cb5760e0051e82aa845224f9106bc50f40fcb44371fa77fce36551b943af6a",
+  "tools/test_task197_plus_independent.py": "545ae1ba38a51f9dc8fbc6cd7d3cff95216d2e1617c050230e37bcbb0b99e466"
+ }
+}

@@ -47,7 +47,7 @@ Session 16 registered **9** operations (the report said 10 but listed nine). Man
 | cdt-gauged-wilson-trace-certificate | yes | Vec(Q) → Mat(Q) | yes | yes | yes | yes |
 | octonion-colour-centraliser-certificate | yes | Vec(Q) → Mat(Q) | yes | no (DA/O only, correct) | yes | yes |
 | cst-pauli-jordan-pfaffian-distribution | yes | Vec(Q) → Mat(Q) | yes | yes | exhaustive enumeration | yes |
-| cfs-hermitian-mirror-energy-gap | yes | FiniteCFSMeasure → Mat(Q) | yes | yes | yes; **documentation sign error** (Q ≥ 0 should be Q ≤ 0, T183) | yes |
+| cfs-hermitian-mirror-energy-gap | yes | FiniteCFSMeasure → Mat(Q) | yes | yes | yes; **documentation sign error** (Q ≥ 0 should be Q ≤ 0, T183) — Javadoc fixed in Session 18 (T218) | yes |
 
 Session 17 additions (existing owners only; no new engine/registry/dispatcher):
 `cdt-foliated-move-law-general`, `simplicial-wilson-trace-certificate`, `cdt-doubled-grading-trace-certificate`,

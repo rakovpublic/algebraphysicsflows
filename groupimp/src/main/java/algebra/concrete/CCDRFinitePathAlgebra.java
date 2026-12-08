@@ -241,6 +241,32 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         });
         unary("octonion-left-multiplication-trace-law",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,
             mathematics.topology.FiniteAlgebraFieldAction::octonionLeftMultiplicationTraceLaw);
+        // Session 18 (Tasks197-241)
+        unary("cdt-wilson-overlap-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [L, Q, q, mode 0|1, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtWilsonOverlapIndexCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("wilson-ordering-average-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0..5]");
+            return mathematics.topology.FiniteAlgebraFieldAction.wilsonOrderingAverageCertificate(task114Int(v.get(0)));
+        });
+        unary("cdt-foliated-move-rank-theorem",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [d]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtFoliatedMoveRankTheorem(task114Int(v.get(0)));
+        });
+        unary("octonion-colour-su2-representation-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1 || task114Int(v.get(0))!=1) throw mathematics.core.MathFailure.invalid("Supply [1] (module so(8) minus g2)");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionColourSu2RepresentationCertificate();
+        });
+        unary("cst-two-order-pfaffian-modular-census",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [N]");
+            return mathematics.topology.FiniteCausalSet.pauliJordanModularCensus(task114Int(v.get(0)));
+        });
+        unary("cst-u1-gauged-pauli-jordan-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [seed, steps, permutation...]");
+            int[] p=new int[v.dimension()-2]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+2));
+            return mathematics.topology.FiniteCausalSet.u1GaugedPauliJordanCertificate(p,task114Int(v.get(0)),task114Int(v.get(1)));
+        });
         unary("dixon-hermitian-clique-profile",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonHermitianCliqueProfile());
         binary("field-native-order-three-automorphism",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeOrderThreeAutomorphism);
         unary("finite-z2-gft-closure-projector",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.z2RankThreeClosureProjector());

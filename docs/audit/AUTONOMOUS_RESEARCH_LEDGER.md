@@ -395,3 +395,19 @@ Native clean verify SUCCESS: 1376 tests, 172 suites,0 failures/errors/skips, run
 - Rank ⌊d²/4⌋ for all d; ergodicity of foliated moves; 2/(N+2) for all even N; μ-isotropy under refinement; range r = 4; orientation-odd local W.
 
 ### Next task: 197. Checkpoint: `NEXT_SESSION_CHECKPOINT_TASK197_PLUS.md`.
+
+## Session 18 — Tasks 197–241 (input 420f1939; uncommitted delta)
+### Actions
+- Reconciled HEAD 420f1939 (parent f78de6d); reproduced baseline Maven verify (1 615 tests, 0 failures) on the unmodified tree.
+- Fixed CFS Javadoc sign; falsified S17 "PSD boundedness kernel" claim (Q_B = 2Q_S); certified N = 10 and N = 12 censuses exactly.
+- Added 6 registered operations (+6 DAO facades, +5 Two-Tier facades), regenerated manifest/catalog/coverage, 9 JUnit + 9 independent controls.
+### Results
+- T197 gauge-blindness of continuous gradings (P4); exact 2D overlap index = −Q with orientation-odd γ5 (P5); 4D index = −Q, C-even (P1).
+- T203/T204 ordering averages: 3D isotropic mean 3/2, 4D 1 + 7n_f/20 (coordination/deficit coupling) (P4/P5).
+- T207 rank ⌊d²/4⌋ proved for all d (P4), certified d ≤ 16, independent d ≤ 9; move lattice unimodular d ≤ 9 (P2).
+- T211 r = 4 certified; no extra directions on the automorphism-free control.
+- T213 twin lemma (P4); T216 parity walls (P4); T224 explicit su(2)/su(3) Casimirs (P4/P5).
+### Failed constructions / obstructions
+- Primal-cochain Hodge-star grading (f_k ≠ f_{d−k}); native ε (taste non-singlet) gives zero overlap index; continuous gradings are blind.
+- Ordering averaging does not isotropise 4D Wilson weights.
+### Next task: 242 (carry-over list in `NEXT_SESSION_CHECKPOINT_TASK242_PLUS.md`).

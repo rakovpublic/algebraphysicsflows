@@ -1,18 +1,18 @@
 {
  "task_range": [
-  161,
-  196
+  197,
+  241
  ],
- "last_completed_task": 196,
- "next_task": 197,
- "input_head": "f78de6d58624809145233a05e132f5e6800234b2",
+ "last_completed_task": 241,
+ "next_task": 242,
+ "input_head": "420f1939f7266b68e659792dd1e22cb531b5556b",
  "branch": "ccdr-derivation-audit",
- "committed_head": "f78de6d58624809145233a05e132f5e6800234b2",
- "working_tree": "Session 17 delta against f78de6d delivered as session17.patch; no commit/push/history rewrite by the agent",
- "verification": "TASK161_PLUS_VERIFICATION_SUMMARY.json",
- "manifest": "TASK161_PLUS_CHANGED_FILES.txt",
- "proofs": "TASK161_PLUS_MATHEMATICAL_RESULTS.md",
- "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK197_PLUS.md",
+ "committed_head": "420f1939f7266b68e659792dd1e22cb531b5556b",
+ "working_tree": "Session 18 delta against 420f1939 delivered as session18.patch; uncommitted (placeholder identity refused); no push/history rewrite",
+ "verification": "TASK197_PLUS_VERIFICATION_SUMMARY.json",
+ "manifest": "TASK197_PLUS_CHANGED_FILES.txt",
+ "proofs": "TASK197_PLUS_MATHEMATICAL_RESULTS.md",
+ "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK242_PLUS.md",
  "physical_SM_derived": false,
  "six_physical_paths": {
   "P1": "OPEN",
@@ -21,22 +21,6 @@
   "P4": "OPEN",
   "P5": "OPEN",
   "P6": "OPEN"
- },
- "final": {
-  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
-  "tests": 1615,
-  "suites": 206,
-  "failures": 0,
-  "errors": 0,
-  "skipped": 0,
-  "result": "BUILD SUCCESS",
-  "exit_status": 0,
-  "wall": "25:48 min",
-  "python_tests": 266,
-  "python_result": "OK",
-  "python_seconds": 535,
-  "catalog": "sync OK 2176 ops/83 builders",
-  "coverage": "OK 2666 concepts/112 domains/9 extensions"
  },
  "historical_previous_status": {
   "note": "S16 never updated this file; previous values were from Session 15",
@@ -51,12 +35,44 @@
    "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK123_PLUS.md"
   }
  },
- "pending_tasks": [
-  "197+: see checkpoint"
- ],
- "six_path_matrix": "TASK161_PLUS_SIX_PATH_MATRIX.json",
- "six_by_layer_matrix": "TASK161_PLUS_SIX_BY_LAYER_MATRIX.json",
- "proof_graph": "TASK161_PLUS_PROOF_DEPENDENCIES.json",
- "substitution_graph": "TASK161_PLUS_SUBSTITUTION_GRAPH.json",
- "source_audit": "TASK161_PLUS_SOURCE_AUDIT.md"
+ "pending_tasks": "see open_carry_over and NEXT_SESSION_CHECKPOINT_TASK242_PLUS.md",
+ "six_path_matrix": "TASK197_PLUS_SIX_PATH_MATRIX.json",
+ "six_by_layer_matrix": "TASK197_PLUS_SIX_BY_LAYER_MATRIX.json",
+ "proof_graph": "TASK197_PLUS_PROOF_DEPENDENCIES.json",
+ "substitution_graph": "TASK197_PLUS_SUBSTITUTION_GRAPH.json",
+ "source_audit": "TASK197_PLUS_SOURCE_AUDIT.md",
+ "previous_session": {
+  "task_range": [
+   161,
+   196
+  ],
+  "last_completed_task": 196,
+  "next_task": 197,
+  "input_head": "f78de6d58624809145233a05e132f5e6800234b2",
+  "committed_head": "f78de6d58624809145233a05e132f5e6800234b2",
+  "working_tree": "Session 17 delta against f78de6d delivered as session17.patch; no commit/push/history rewrite by the agent"
+ },
+ "open_carry_over": [
+  213,
+  212,
+  210,
+  209,
+  219,
+  220,
+  223,
+  217,
+  225,
+  226,
+  227,
+  228,
+  205,
+  206,
+  235,
+  230,
+  233,
+  237,
+  239,
+  240,
+  241
+ ]
 }

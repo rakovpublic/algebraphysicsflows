@@ -1914,4 +1914,338 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         Rational t3=L[0].multiply(L[1]).multiply(L[2]).trace(),r3=o[0].multiply(o[1]).multiply(o[2]).realPart().multiply(eight),ph=o[3].multiply(o[4]).multiply(o[5]).realPart().multiply(eight);
         return new RationalMatrix(new Rational[][]{{t2,r2,t3,r3,ph,flag(t2.equals(r2)),flag(t3.equals(r3.subtract(ph)))}});
     }
+
+    // ===================== Session 18 (Tasks197-241): Wilson-Dirac overlap index, ordering-averaged Wilson weights, foliated rank theorem, octonion su(2) =====================
+    // Gaussian rationals are represented as Rational[]{re,im}.
+    private static Rational[] gq(Rational re,Rational im) { return new Rational[]{re,im}; }
+    private static Rational[] gmul(Rational[] a,Rational[] b) { return gq(a[0].multiply(b[0]).subtract(a[1].multiply(b[1])),a[0].multiply(b[1]).add(a[1].multiply(b[0]))); }
+    private static Rational[] gadd(Rational[] a,Rational[] b) { return gq(a[0].add(b[0]),a[1].add(b[1])); }
+    private static Rational[] gconj(Rational[] a) { return gq(a[0],a[1].negate()); }
+    private static Rational[][][] gmatMul(Rational[][][] a,Rational[][][] b) { int n=a.length; Rational[][][] c=new Rational[n][n][];
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Rational[] s=gq(Rational.ZERO,Rational.ZERO); for(int k=0;k<n;k++) s=gadd(s,gmul(a[i][k],b[k][j])); c[i][j]=s; } return c; }
+    private static Rational[][][] gmatAdj(Rational[][][] a) { int n=a.length; Rational[][][] c=new Rational[n][n][]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) c[i][j]=gconj(a[j][i]); return c; }
+    private static Rational[][][] gmatId(int n) { Rational[][][] c=new Rational[n][n][]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) c[i][j]=gq(i==j?Rational.ONE:Rational.ZERO,Rational.ZERO); return c; }
+    /** Exact unit Gaussian rational (1-t^2+2it)/(1+t^2) (inverse stereographic projection). */
+    private static Rational[] unitPoint(Rational t) { Rational den=Rational.ONE.add(t.multiply(t)); return gq(Rational.ONE.subtract(t.multiply(t)).divide(den),t.multiply(Rational.of(2)).divide(den)); }
+    /** Exact rational point of U(1) approximating exp(i theta) (|theta|<=2pi/3 directly, otherwise through -exp(i(theta-+pi))). */
+    private static Rational[] rationalPhase(double theta,int den) {
+        double th=Math.IEEEremainder(theta,2*Math.PI);
+        if(Math.abs(th)<=2*Math.PI/3) return unitPoint(Rational.of(Math.round(Math.tan(th/2)*den),den));
+        Rational[] p=unitPoint(Rational.of(Math.round(Math.tan((th-Math.signum(th)*Math.PI)/2)*den),den)); return gq(p[0].negate(),p[1].negate());
+    }
+    /** Exact rational SU(2) element from t in Q^3 (inverse stereographic projection onto S^3). */
+    private static Rational[][][] rationalSu2(Rational t1,Rational t2,Rational t3) {
+        Rational n=t1.multiply(t1).add(t2.multiply(t2)).add(t3.multiply(t3)),den=Rational.ONE.add(n),two=Rational.of(2);
+        Rational a=Rational.ONE.subtract(n).divide(den),b=t1.multiply(two).divide(den),c=t2.multiply(two).divide(den),d=t3.multiply(two).divide(den);
+        return new Rational[][][]{{gq(a,b),gq(c,d)},{gq(c.negate(),d),gq(a,b.negate())}};
+    }
+    /** Hermitian Wilson-Dirac kernel H=gamma5(D_W-m) on the L x L periodic square torus (the cubical closed oriented carrier,
+     * equivalently a triangulated torus with its coordinate frame), r=1, gamma1=sigma1, gamma2=sigma2, gamma5=sigma3=-i gamma1 gamma2.
+     * Link field U[mu][x*L+y] is an N x N Gaussian-rational unitary. Returned as [Re, Im] (n=2 N L^2). */
+    private static RationalMatrix[] wilsonDiracKernel(int L,int N,Rational[][][][][] U,Rational m) {
+        int n=2*N*L*L; Rational[][] re=new Rational[n][n],im=new Rational[n][n]; for(Rational[] r:re) Arrays.fill(r,Rational.ZERO); for(Rational[] r:im) Arrays.fill(r,Rational.ZERO);
+        Rational half=Rational.of(1,2);
+        Rational[][][][] gam=new Rational[2][][][];
+        gam[0]=new Rational[][][]{{gq(Rational.ZERO,Rational.ZERO),gq(Rational.ONE,Rational.ZERO)},{gq(Rational.ONE,Rational.ZERO),gq(Rational.ZERO,Rational.ZERO)}};
+        gam[1]=new Rational[][][]{{gq(Rational.ZERO,Rational.ZERO),gq(Rational.ZERO,Rational.of(-1))},{gq(Rational.ZERO,Rational.ONE),gq(Rational.ZERO,Rational.ZERO)}};
+        int[] g5={1,-1};
+        for(int x=0;x<L;x++) for(int y=0;y<L;y++) { int s=x*L+y;
+            for(int a=0;a<2;a++) for(int c=0;c<N;c++) { int i=(s*2+a)*N+c; re[i][i]=re[i][i].add(Rational.of(2).subtract(m).multiply(Rational.of(g5[a]))); }
+            for(int mu=0;mu<2;mu++) { int t=mu==0?((x+1)%L)*L+y:x*L+(y+1)%L; Rational[][][] u=U[mu][s],ud=gmatAdj(u);
+                for(int a=0;a<2;a++) for(int b=0;b<2;b++) {
+                    Rational[] minus=gadd(gam[mu][a][b],gq(a==b?Rational.of(-1):Rational.ZERO,Rational.ZERO)),plus=gadd(gam[mu][a][b],gq(a==b?Rational.ONE:Rational.ZERO,Rational.ZERO));
+                    Rational[] fwd=gq(minus[0].multiply(half).multiply(Rational.of(g5[a])),minus[1].multiply(half).multiply(Rational.of(g5[a])));
+                    Rational[] bwd=gq(plus[0].multiply(half).multiply(Rational.of(-g5[a])),plus[1].multiply(half).multiply(Rational.of(-g5[a])));
+                    for(int c=0;c<N;c++) for(int e=0;e<N;e++) {
+                        Rational[] f=gmul(fwd,u[c][e]); int i=(s*2+a)*N+c,j=(t*2+b)*N+e; re[i][j]=re[i][j].add(f[0]); im[i][j]=im[i][j].add(f[1]);
+                        Rational[] w=gmul(bwd,ud[c][e]); int i2=(t*2+a)*N+c,j2=(s*2+b)*N+e; re[i2][j2]=re[i2][j2].add(w[0]); im[i2][j2]=im[i2][j2].add(w[1]); } } } }
+        return new RationalMatrix[]{new RationalMatrix(re),new RationalMatrix(im)};
+    }
+    /** Exact overlap index -sig(H)/2 from the Sylvester inertia of the realified Hermitian kernel: returns {index, n_0(H)}. */
+    private static int[] hermitianOverlapIndex(RationalMatrix[] h) {
+        int[] in=exactHermitianInertia(h[0],h[1]); return new int[]{-(in[0]-in[1])/2,in[2]};
+    }
+    /** Exact Sylvester inertia [n_+, n_-, n_0] of a Gaussian-rational Hermitian matrix A+iB by Hermitian congruence
+     * (diagonal pivots; a zero diagonal is repaired by row_i += conj(h_ji) row_j, column likewise, giving the pivot 2|h_ij|^2 > 0). */
+    public static int[] exactHermitianInertia(RationalMatrix re,RationalMatrix im) {
+        int n=re.rows(); Rational[][] a=new Rational[n][n],b=new Rational[n][n];
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) { a[i][j]=re.get(i,j); b[i][j]=im.get(i,j); }
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(!a[i][j].equals(a[j][i]) || !b[i][j].equals(b[j][i].negate())) throw MathFailure.invalid("Hermitian matrix required");
+        boolean[] done=new boolean[n]; int pos=0,neg=0;
+        while(true) {
+            int p=-1; for(int i=0;i<n && p<0;i++) if(!done[i] && a[i][i].signum()!=0) p=i;
+            if(p<0) {
+                int pi=-1,pj=-1;
+                for(int i=0;i<n && pi<0;i++) if(!done[i]) for(int j=0;j<n;j++) if(j!=i && !done[j] && (a[i][j].signum()!=0 || b[i][j].signum()!=0)) { pi=i; pj=j; break; }
+                if(pi<0) break;
+                // c = conj(h_{pj,pi}) = h_{pi,pj}; row_pi += c row_pj ; col_pi += conj(c) col_pj
+                Rational cr=a[pi][pj],ci=b[pi][pj];
+                for(int k=0;k<n;k++) { Rational xr=cr.multiply(a[pj][k]).subtract(ci.multiply(b[pj][k])),xi=cr.multiply(b[pj][k]).add(ci.multiply(a[pj][k])); a[pi][k]=a[pi][k].add(xr); b[pi][k]=b[pi][k].add(xi); }
+                for(int k=0;k<n;k++) { Rational xr=a[k][pj].multiply(cr).add(b[k][pj].multiply(ci)),xi=b[k][pj].multiply(cr).subtract(a[k][pj].multiply(ci)); a[k][pi]=a[k][pi].add(xr); b[k][pi]=b[k][pi].add(xi); }
+                p=pi;
+            }
+            Rational piv=a[p][p]; if(piv.signum()>0) pos++; else neg++; done[p]=true;
+            Rational[] colR=new Rational[n],colI=new Rational[n]; for(int i=0;i<n;i++) { colR[i]=a[i][p]; colI[i]=b[i][p]; }
+            for(int i=0;i<n;i++) if(!done[i] && (colR[i].signum()!=0 || colI[i].signum()!=0)) { Rational fr=colR[i].divide(piv),fi=colI[i].divide(piv);
+                // h_ik -= (h_ip/piv) h_pk, with h_pk = conj(h_kp)
+                for(int k=0;k<n;k++) if(!done[k] && (colR[k].signum()!=0 || colI[k].signum()!=0)) {
+                    Rational hr=colR[k],hi=colI[k].negate();
+                    a[i][k]=a[i][k].subtract(fr.multiply(hr).subtract(fi.multiply(hi))); b[i][k]=b[i][k].subtract(fr.multiply(hi).add(fi.multiply(hr))); } }
+        }
+        return new int[]{pos,neg,n-pos-neg};
+    }
+    private static double topologicalCharge(int L,Rational[][][][][] U) {
+        double q=0;
+        for(int x=0;x<L;x++) for(int y=0;y<L;y++) { int s=x*L+y,sx=((x+1)%L)*L+y,sy=x*L+(y+1)%L;
+            Rational[][][] p=gmatMul(gmatMul(U[0][s],U[1][sx]),gmatMul(gmatAdj(U[0][sy]),gmatAdj(U[1][s])));
+            Rational[] det=p.length==1?p[0][0]:gadd(gmul(p[0][0],p[1][1]),gmul(gq(Rational.of(-1),Rational.ZERO),gmul(p[0][1],p[1][0])));
+            q+=Math.atan2(det[1].numerator().doubleValue()/det[1].denominator().doubleValue(),det[0].numerator().doubleValue()/det[0].denominator().doubleValue()); }
+        return q/(2*Math.PI);
+    }
+    /** Task198-202/212 (P1, P5 in 2D): EXACT finite Ginsparg-Wilson/overlap index with an ORIENTATION-ODD grading.
+     * Carrier: L x L periodic square torus (closed, oriented; the cubical carrier, equivalently a triangulated torus with coordinate frame).
+     * Spinor fibre C^2 with gamma5 = -i gamma1 gamma2 (the Clifford volume form: orientation-odd and NOT real). Overlap D_ov=1+gamma5 sign(H),
+     * H=gamma5(D_W-m), GW relation gamma5 D_ov + D_ov gamma5 = D_ov gamma5 D_ov, Ind(D_ov) = -sig(H)/2 = -(1/2) tr Gamma_hat, Gamma_hat=gamma5(1-D_ov).
+     * The sign function is never formed: the index is the exact Sylvester inertia of the Gaussian-rational kernel, so no irrational step occurs.
+     * Gauge field: exact rational unitary links approximating the constant-curvature U(1) field of charge Q (stereographic rational points,
+     * denominator 16); mode 0 = U(1) with charge-q representation u^q; mode 1 = U(2) links diag(u,1) followed by a rational SU(2) gauge rotation.
+     * Rows: 0 [L, N, Q target, Q measured (sum of plaquette arguments / 2 pi, rounded), q, seed];
+     * 1 [Ind(U), n_0(H(U)), Ind(U^g) (random rational gauge transform), Ind(conj U), Ind(reflected U), Q(reflected U)];
+     * 2 [flag Ind = -Q_measured with Q_measured = q Q (mode 0) or Q (mode 1) and H invertible, flag H Hermitian, flag H(U^g) = Omega H(U) Omega^* EXACTLY, flag C-odd Ind(conj U)=-Ind(U), flag orientation-odd, Ind at m=3 (doubler window)]. */
+    public static RationalMatrix cdtWilsonOverlapIndexCertificate(int L,int Q,int q,int mode,int seed) {
+        if(L<2 || L>6 || q<1 || q>3 || mode<0 || mode>1) throw MathFailure.invalid("2<=L<=6, 1<=q<=3, mode 0 (U(1)) or 1 (U(2))");
+        int N=mode==0?1:2,V=L*L; Rational[][][][][] U=new Rational[2][V][][][];
+        for(int x=0;x<L;x++) for(int y=0;y<L;y++) { int s=x*L+y;
+            Rational[] ux=rationalPhase(x==L-1?-2*Math.PI*Q*y/L:0,16),uy=rationalPhase(2*Math.PI*Q*x/(double)(L*L),16);
+            Rational[] px=gq(Rational.ONE,Rational.ZERO),py=gq(Rational.ONE,Rational.ZERO); for(int k=0;k<(mode==0?q:1);k++) { px=gmul(px,ux); py=gmul(py,uy); }
+            for(int mu=0;mu<2;mu++) { Rational[][][] u=gmatId(N); u[0][0]=mu==0?px:py; U[mu][s]=u; } }
+        Random rng=new Random(seed); Rational[][][][] g=new Rational[V][][][];
+        for(int s=0;s<V;s++) g[s]=N==1?new Rational[][][]{{unitPoint(Rational.of(rng.nextInt(9)-4,1+rng.nextInt(3)))}}
+            :rationalSu2(Rational.of(rng.nextInt(5)-2,1+rng.nextInt(2)),Rational.of(rng.nextInt(5)-2,1+rng.nextInt(2)),Rational.of(rng.nextInt(5)-2,1+rng.nextInt(2)));
+        if(mode==1) U=gaugeTransform(L,U,g);   // the U(2) background is a gauge-rotated (hence non-diagonal) field
+        Rational[][][][] g2=new Rational[V][][][]; for(int s=0;s<V;s++) g2[s]=N==1?new Rational[][][]{{unitPoint(Rational.of(rng.nextInt(7)-3,1+rng.nextInt(4)))}}:rationalSu2(Rational.of(rng.nextInt(3)-1),Rational.of(rng.nextInt(5)-2,2),Rational.ONE);
+        Rational[][][][][] Ug=gaugeTransform(L,U,g2),Uc=new Rational[2][V][][][],Ur=new Rational[2][V][][][];
+        for(int mu=0;mu<2;mu++) for(int s=0;s<V;s++) { Rational[][][] u=U[mu][s],c=new Rational[N][N][]; for(int i=0;i<N;i++) for(int j=0;j<N;j++) c[i][j]=gconj(u[i][j]); Uc[mu][s]=c; }
+        for(int x=0;x<L;x++) for(int y=0;y<L;y++) { int s=x*L+y,rx=L-1-x; Ur[0][s]=gmatAdj(U[0][Math.floorMod(rx-1,L)*L+y]); Ur[1][s]=U[1][rx*L+y]; }
+        Rational one=Rational.ONE; RationalMatrix[] h=wilsonDiracKernel(L,N,U,one),hg=wilsonDiracKernel(L,N,Ug,one);
+        int[] i0=hermitianOverlapIndex(h),ig=hermitianOverlapIndex(hg),ic=hermitianOverlapIndex(wilsonDiracKernel(L,N,Uc,one)),ir=hermitianOverlapIndex(wilsonDiracKernel(L,N,Ur,one)),i3=hermitianOverlapIndex(wilsonDiracKernel(L,N,U,Rational.of(3)));
+        // exact covariance: H(U^g) = Omega H(U) Omega^*, Omega = diag_x(1_spin (x) g2(x))
+        int n=2*N*V; boolean cov=true;
+        for(int si=0;si<V && cov;si++) for(int sj=0;sj<V && cov;sj++) for(int a=0;a<2 && cov;a++) for(int b=0;b<2 && cov;b++) {
+            Rational[][][] blk=new Rational[N][N][]; for(int c=0;c<N;c++) for(int e=0;e<N;e++) { int i=(si*2+a)*N+c,j=(sj*2+b)*N+e; blk[c][e]=gq(h[0].get(i,j),h[1].get(i,j)); }
+            Rational[][][] tr=gmatMul(gmatMul(g2[si],blk),gmatAdj(g2[sj]));
+            for(int c=0;c<N && cov;c++) for(int e=0;e<N && cov;e++) { int i=(si*2+a)*N+c,j=(sj*2+b)*N+e; cov=tr[c][e][0].equals(hg[0].get(i,j)) && tr[c][e][1].equals(hg[1].get(i,j)); } }
+        boolean herm=h[0].equals(h[0].transpose()) && h[1].add(h[1].transpose()).isZero();
+        long qm=Math.round(topologicalCharge(L,U)),qr=Math.round(topologicalCharge(L,Ur)); int qq=mode==0?q:1;
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(L),Rational.of(N),Rational.of(Q),Rational.of(qm),Rational.of(q),Rational.of(seed)},
+            {Rational.of(i0[0]),Rational.of(i0[1]),Rational.of(ig[0]),Rational.of(ic[0]),Rational.of(ir[0]),Rational.of(qr)},
+            {flag(i0[0]==-qm && qm==(long)qq*Q && i0[1]==0),flag(herm),flag(cov),flag(ic[0]==-i0[0]),flag(ir[0]==-i0[0] && qr==-qm),Rational.of(i3[0])}});
+    }
+    private static Rational[][][][][] gaugeTransform(int L,Rational[][][][][] U,Rational[][][][] g) {
+        int V=L*L; Rational[][][][][] out=new Rational[2][V][][][];
+        for(int x=0;x<L;x++) for(int y=0;y<L;y++) { int s=x*L+y,sx=((x+1)%L)*L+y,sy=x*L+(y+1)%L;
+            out[0][s]=gmatMul(gmatMul(g[s],U[0][s]),gmatAdj(g[sx])); out[1][s]=gmatMul(gmatMul(g[s],U[1][s]),gmatAdj(g[sy])); }
+        return out;
+    }
+    /** Closed simplicial carriers for Task203/204: 0 = dDelta^3 (S^2), 1 = dDelta^4 (S^3), 2 = dDelta^4 with one facet stellarly subdivided (S^3),
+     * 3 = dDelta^5 (S^4), 4 = dDelta^5 with one facet stellarly subdivided (S^4, triangle coordinations 3 and 4), 5 = boundary of the 4-cross-polytope (S^3). */
+    private static List<int[]> orderingCarrierFacets(int variant) {
+        List<int[]> fac=new ArrayList<>();
+        int[] dims={2,3,3,4,4,3}; if(variant<0 || variant>5) throw MathFailure.invalid("variant 0..5"); int d=dims[variant];
+        if(variant==5) { for(int m=0;m<16;m++) { int[] f=new int[4]; for(int k=0;k<4;k++) f[k]=2*k+((m>>k)&1); fac.add(f); } return fac; }
+        int nv=d+2; for(int skip=0;skip<nv;skip++) { int[] f=new int[d+1]; for(int v=0,p=0;v<nv;v++) if(v!=skip) f[p++]=v; fac.add(f); }
+        if(variant==2 || variant==4) { int[] big=fac.remove(0); int apex=nv;
+            for(int k=0;k<big.length;k++) { int[] f=new int[d+1]; for(int j=0,p=0;j<big.length;j++) if(j!=k) f[p++]=big[j]; f[d]=apex; fac.add(f); } }
+        return fac;
+    }
+    /** Task203/204 (P4 formula, P2/P5 exact enumeration): distribution of the Wilson multiplicity mu_f over ALL vertex orderings.
+     * mu_f = #{tau in lk(f) u {empty} : every vertex of tau lies above max f}, so under a uniform ordering
+     * E mu_f = sum_{tau in lk f u {empty}} 1/C(|tau|+3,3) and E mu_f^2 = sum_{tau,tau'} 1/C(|tau u tau'|+3,3).
+     * Corollaries: (i) sum_f mu_f = sum_{k>=2} f_k(K) for EVERY ordering (each simplex of dim>=2 has a unique lowest triangle);
+     * (ii) d=2: mu=1; closed 3-manifolds: lk f = S^0, E mu_f = 3/2 for every face (isotropic mean), Var = 1/4... (computed);
+     * closed 4-manifolds: lk f = n_f-gon, E mu_f = 1 + 7 n_f/20 (coordination-dependent: anisotropic unless n_f is constant).
+     * Rows: 0 [d, V, #triangles, sum_{k>=2} f_k, flag (i) for every ordering, flag formula mean = enumerated mean for every face];
+     * 1 [flag formula second moment = enumerated, min E mu, max E mu, min Var mu, max Var mu, flag dimension law (d=2: 1; d=3: 3/2; d=4: 1+7n_f/20)];
+     * 2 [min Cov(mu_f,mu_g) over f!=g, max Cov, #distinct coordinations n_f (number of facets containing f), min n_f, max n_f, number of orderings]. */
+    public static RationalMatrix wilsonOrderingAverageCertificate(int variant) {
+        List<int[]> facets=orderingCarrierFacets(variant); int d=facets.get(0).length-1;
+        Set<Integer> simp=new TreeSet<>(); int V=0;
+        for(int[] f:facets) { int mask=0; for(int v:f) { mask|=1<<v; V=Math.max(V,v+1); } for(int sub=mask;sub>0;sub=(sub-1)&mask) simp.add(sub); }
+        List<Integer> tri=new ArrayList<>(); long high=0; for(int s:simp) { if(Integer.bitCount(s)==3) tri.add(s); if(Integer.bitCount(s)>=3) high++; }
+        int T=tri.size(); List<List<Integer>> links=new ArrayList<>(); int[] coord=new int[T];
+        for(int k=0;k<T;k++) { int f=tri.get(k); List<Integer> lk=new ArrayList<>(); lk.add(0);
+            for(int s:simp) if((s&f)==0 && simp.contains(s|f)) lk.add(s);
+            links.add(lk); for(int[] fc:facets) { int m=0; for(int v:fc) m|=1<<v; if((m&f)==f) coord[k]++; } }
+        Rational[] mean=new Rational[T],second=new Rational[T];
+        for(int k=0;k<T;k++) { Rational e=Rational.ZERO,e2=Rational.ZERO; List<Integer> lk=links.get(k);
+            for(int a:lk) e=e.add(Rational.of(1,binomS17(Integer.bitCount(a)+3,3)));
+            for(int a:lk) for(int b:lk) e2=e2.add(Rational.of(1,binomS17(Integer.bitCount(a|b)+3,3)));
+            mean[k]=e; second[k]=e2; }
+        // exact enumeration over all V! orderings (rank[v] = position of vertex v)
+        long[] sum=new long[T]; long[][] sum2=new long[T][T]; long count=0; boolean totalInvariant=true;
+        int[] perm=new int[V]; for(int i=0;i<V;i++) perm[i]=i;
+        do { int[] mu=new int[T]; long tot=0;
+            for(int k=0;k<T;k++) { int f=tri.get(k),mx=-1; for(int v=0;v<V;v++) if((f>>v&1)==1) mx=Math.max(mx,perm[v]);
+                for(int a:links.get(k)) { boolean above=true; for(int v=0;v<V && above;v++) if((a>>v&1)==1 && perm[v]<mx) above=false; if(above) mu[k]++; }
+                tot+=mu[k]; sum[k]+=mu[k]; }
+            for(int a=0;a<T;a++) for(int b=0;b<T;b++) sum2[a][b]+=(long)mu[a]*mu[b];
+            totalInvariant&=tot==high; count++;
+        } while(nextPermutationS18(perm));
+        boolean meanOk=true,secOk=true,law=true; Rational minE=null,maxE=null,minV=null,maxV=null,minC=null,maxC=null; Set<Integer> cs=new TreeSet<>();
+        for(int k=0;k<T;k++) { Rational em=Rational.of(sum[k],count),e2=Rational.of(sum2[k][k],count),var=e2.subtract(em.multiply(em));
+            meanOk&=em.equals(mean[k]); secOk&=e2.equals(second[k]); cs.add(coord[k]);
+            if(minE==null || em.compareTo(minE)<0) minE=em; if(maxE==null || em.compareTo(maxE)>0) maxE=em;
+            if(minV==null || var.compareTo(minV)<0) minV=var; if(maxV==null || var.compareTo(maxV)>0) maxV=var;
+            Rational expect=d==2?Rational.ONE:d==3?Rational.of(3,2):d==4?Rational.ONE.add(Rational.of(7*coord[k],20)):em; law&=em.equals(expect);
+            for(int j=0;j<T;j++) if(j!=k) { Rational c=Rational.of(sum2[k][j],count).subtract(em.multiply(Rational.of(sum[j],count)));
+                if(minC==null || c.compareTo(minC)<0) minC=c; if(maxC==null || c.compareTo(maxC)>0) maxC=c; } }
+        int cmin=Integer.MAX_VALUE,cmax=0; for(int c:coord) { cmin=Math.min(cmin,c); cmax=Math.max(cmax,c); }
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(d),Rational.of(V),Rational.of(T),Rational.of(high),flag(totalInvariant),flag(meanOk)},
+            {flag(secOk),minE,maxE,minV,maxV,flag(law)},
+            {minC,maxC,Rational.of(cs.size()),Rational.of(cmin),Rational.of(cmax),Rational.of(count)}});
+    }
+    private static boolean nextPermutationS18(int[] p) {
+        int i=p.length-2; while(i>=0 && p[i]>=p[i+1]) i--; if(i<0) return false;
+        int j=p.length-1; while(p[j]<=p[i]) j--; int t=p[i]; p[i]=p[j]; p[j]=t;
+        for(int a=i+1,b=p.length-1;a<b;a++,b--) { t=p[a]; p[a]=p[b]; p[b]=t; } return true;
+    }
+    /** Task207/208 (P4 theorem, P5 certificate): rank of the generated foliated move matrix in every dimension.
+     * Theorem T207: rank M_d = floor(d/2) + floor((d-1)^2/4) = floor(d^2/4).
+     * Proof sketch (full proof in TASK197_PLUS_MATHEMATICAL_RESULTS.md): the cone rows are sum_k Delta_k (-1)^{k-1}(e_{s_k}-e_{(k,1)}-e_{(1,k)})
+     * with slice f-polynomial deltas P_a(t)=t^b(1+t)^a-t^a(1+t)^b (lowest term -t^a for a<b), rank floor(d/2); they are the only rows with
+     * spatial components, so the two row spaces intersect trivially; the timelike rows are F_{A,B}-F_{B,A} with
+     * F_{A,B}=x^{a1}y^{a2}(1+x)^{b1}(1+y)^{b2}, whose span is the (-(-1)^d)-eigenspace of sigma:(x,y)->(-1-x,-1-y) on
+     * W=xy(1+x)(1+y)P_{d-2}, of dimension floor((d-1)^2/4).
+     * This operation recomputes both pieces independently: the generated timelike rows, and the sigma-eigenspace image (1-(-1)^d sigma)W
+     * built from the monomial basis, and checks that the two spans coincide.
+     * Rows: 0 [d, #types, #moves (= d + C(d+1,3)), rank cone, rank timelike, rank all];
+     * 1 [flag rank cone = floor(d/2), flag rank TL = floor((d-1)^2/4), flag rank all = floor(d^2/4), dim sigma-image, flag span(TL) = sigma-image,
+     *    typed-invariant dimension = d + d(d+1)/2 - floor(d^2/4)]. */
+    public static RationalMatrix cdtFoliatedMoveRankTheorem(int d) {
+        if(d<2 || d>16) throw MathFailure.invalid("2<=d<=16");
+        Map<String,Integer> ix=new HashMap<>(); int nt=0;
+        for(int k=1;k<=d;k++) ix.put("s"+k,nt++);
+        for(int i=1;i<=d;i++) for(int j=1;i+j<=d+1;j++) ix.put("m"+i+","+j,nt++);
+        List<Rational[]> cone=new ArrayList<>(),tl=new ArrayList<>();
+        for(int a=1;a<=d;a++) { int b=d+1-a; long[] dl=new long[nt];
+            for(int pass=0;pass<2;pass++) { int X=pass==0?a:b,Y=pass==0?b:a; long sg=pass==0?-1:1;
+                for(int p=0;p<X;p++) { long c=binomS17(X,p); int k=p+Y; dl[ix.get("s"+k)]+=sg*c; dl[ix.get("m"+k+",1")]+=sg*c; dl[ix.get("m1,"+k)]+=sg*c; } }
+            cone.add(signedTypeRow(dl,ix,d,nt)); }
+        int nv=d+2;
+        for(int a=2;a<=nv-2;a++) { int b=nv-a;
+            for(int alo=1;alo<a;alo++) for(int blo=1;blo<b;blo++) { int ahi=a-alo,bhi=b-blo; long[] dl=new long[nt];
+                for(int p=0;p<=alo;p++) for(int q=0;q<=ahi;q++) { if(p==alo && q==ahi) continue; dl[typeIndex(ix,p+blo,q+bhi)]-=binomS17(alo,p)*binomS17(ahi,q); }
+                for(int p=0;p<=blo;p++) for(int q=0;q<=bhi;q++) { if(p==blo && q==bhi) continue; dl[typeIndex(ix,alo+p,ahi+q)]+=binomS17(blo,p)*binomS17(bhi,q); }
+                tl.add(signedTypeRow(dl,ix,d,nt)); } }
+        int rc=rowRank(cone),rt=rowRank(tl); List<Rational[]> all=new ArrayList<>(cone); all.addAll(tl); int ra=rowRank(all);
+        // sigma-eigenspace image: for each monomial x^i y^j (i+j<=d-2) of P_{d-2}, P=xy(1+x)(1+y)x^i y^j, image P - (-1)^d P(-1-x,-1-y)
+        List<Rational[]> img=new ArrayList<>(); int D=d+3;
+        for(int i=0;i+0<=d-2;i++) for(int j=0;i+j<=d-2;j++) {
+            long[][] p=new long[D][D]; for(int u=0;u<=1;u++) for(int w=0;w<=1;w++) p[1+i+u][1+j+w]+=1;
+            long[][] s=sigmaPoly(p,D); long[] dl=new long[nt]; boolean top=false; int sg=d%2==0?1:-1;
+            for(int u=0;u<D;u++) for(int w=0;w<D;w++) { long c=p[u][w]-sg*s[u][w]; if(c==0) continue;
+                if(u+w>d+1 || u==0 || w==0) { top=true; continue; } dl[ix.get("m"+u+","+w)]+=c; }
+            if(top) throw MathFailure.invalid("unexpected top-degree term");
+            img.add(signedTypeRow(dl,ix,d,nt)); }
+        int ri=rowRank(img); List<Rational[]> both=new ArrayList<>(tl); both.addAll(img); boolean same=rowRank(both)==rt && rt==ri;
+        int moves=cone.size()+tl.size();
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(d),Rational.of(nt),Rational.of(moves),Rational.of(rc),Rational.of(rt),Rational.of(ra)},
+            {flag(rc==d/2),flag(rt==(d-1)*(d-1)/4),flag(ra==d*d/4),Rational.of(ri),flag(same),Rational.of(nt-ra)}});
+    }
+    private static Rational[] signedTypeRow(long[] dl,Map<String,Integer> ix,int d,int nt) {
+        Rational[] r=new Rational[nt];
+        for(Map.Entry<String,Integer> e:ix.entrySet()) { String k=e.getKey(); int dim;
+            if(k.startsWith("s")) dim=Integer.parseInt(k.substring(1))-1; else { String[] ij=k.substring(1).split(","); dim=Integer.parseInt(ij[0])+Integer.parseInt(ij[1])-1; }
+            r[e.getValue()]=Rational.of((dim%2==0?1:-1)*dl[e.getValue()]); }
+        return r;
+    }
+    private static int rowRank(List<Rational[]> rows) { return rows.isEmpty()?0:new RationalMatrix(rows.toArray(new Rational[0][])).rank(); }
+    /** P(x,y) -> P(-1-x,-1-y) on integer coefficient arrays. */
+    private static long[][] sigmaPoly(long[][] p,int D) {
+        long[][] out=new long[D][D];
+        for(int u=0;u<D;u++) for(int w=0;w<D;w++) { long c=p[u][w]; if(c==0) continue;
+            // (-1-x)^u (-1-y)^w = (-1)^{u+w} (1+x)^u (1+y)^w
+            long sg=((u+w)%2==0)?1:-1;
+            for(int a=0;a<=u;a++) for(int b=0;b<=w;b++) out[a][b]+=sg*c*binomS17(u,a)*binomS17(w,b); }
+        return out;
+    }
+    /** Task224 (P4/P5, DA/O only): explicit exact bases and representation certificate for the canonical colour-commuting su(2)
+     * on N = so(8) minus g2 (14-dim). Computes su(3)=Stab_{g2}(e7) acting by commutators, its compact commutant, the derived su(2)
+     * with an explicit 3-element basis, its structure constants and Killing form, the Killing-normalised Casimirs of su(2) and su(3),
+     * and the centre of the compact commutant restricted to the coloured and singlet subspaces.
+     * Rows: 0 [dim N, dim su3, dim compact commutant, dim derived, dim centre of compact commutant, flag [su2,su3]=0];
+     * 1 [negative index of the su(2) Killing form (3 = compact), rank Casimir_su2, flag C2(C2-3/8)=0 (pure doublets), rank Casimir_su3,
+     *    flag C3(C3-4/9)=0 (pure triplets/antitriplets + singlets), flag ker C2 = ker C3];
+     * 2 [dim of centre restricted to the coloured subspace, dim of centre restricted to the singlets, flag some centre element squares to
+     *    a negative multiple of the coloured projector (complex structure -> complex (3,2)), dim su(2)-invariants, structure-constant flag
+     *    [T_a,T_b] in span(T), trace of C2]. */
+    public static RationalMatrix octonionColourSu2RepresentationCertificate() {
+        List<RationalMatrix> g2=octonionDerivations(),su3=new ArrayList<>();
+        Rational[][] eq=new Rational[8][g2.size()]; for(int i=0;i<8;i++) for(int a=0;a<g2.size();a++) eq[i][a]=g2.get(a).get(i,7);
+        for(RationalVector x:new RationalMatrix(eq).nullspace()) { RationalMatrix s=zero(8); for(int a=0;a<g2.size();a++) if(x.get(a).signum()!=0) s=s.add(g2.get(a).scale(x.get(a))); su3.add(s); }
+        List<RationalMatrix> so8=new ArrayList<>();
+        for(int i=0;i<8;i++) for(int j=i+1;j<8;j++) { Rational[][] m=new Rational[8][8]; for(Rational[] r:m) Arrays.fill(r,Rational.ZERO); m[i][j]=Rational.ONE; m[j][i]=Rational.of(-1); so8.add(new RationalMatrix(m)); }
+        Rational[][] oe=new Rational[g2.size()][so8.size()]; for(int a=0;a<g2.size();a++) for(int b=0;b<so8.size();b++) oe[a][b]=frob2(g2.get(a),so8.get(b));
+        List<RationalMatrix> comp=new ArrayList<>();
+        for(RationalVector x:new RationalMatrix(oe).nullspace()) { RationalMatrix s=zero(8); for(int b=0;b<so8.size();b++) if(x.get(b).signum()!=0) s=s.add(so8.get(b).scale(x.get(b))); comp.add(s); }
+        int m=comp.size(); Rational[][] gm=new Rational[m][m]; for(int a=0;a<m;a++) for(int b=0;b<m;b++) gm[a][b]=frob2(comp.get(a),comp.get(b));
+        RationalMatrix gram=new RationalMatrix(gm),gi=gram.inverse(); List<RationalMatrix> acts=new ArrayList<>();
+        for(RationalMatrix g:su3) { Rational[][] am=new Rational[m][m];
+            for(int b=0;b<m;b++) { RationalMatrix br=g.multiply(comp.get(b)).subtract(comp.get(b).multiply(g)); Rational[] pr=new Rational[m];
+                for(int a=0;a<m;a++) pr[a]=frob2(comp.get(a),br);
+                RationalVector c=gi.multiply(new RationalVector(pr)); for(int a=0;a<m;a++) am[a][b]=c.get(a); }
+            acts.add(new RationalMatrix(am)); }
+        int N=m; List<RationalMatrix> gl=new ArrayList<>();
+        for(int i=0;i<N;i++) for(int j=0;j<N;j++) { Rational[][] e=new Rational[N][N]; for(Rational[] r:e) Arrays.fill(r,Rational.ZERO); e[i][j]=Rational.ONE; gl.add(new RationalMatrix(e)); }
+        List<RationalMatrix> cent=linearCentraliser(gl,acts);
+        Rational[][] ce=new Rational[N*N][cent.size()];
+        for(int c=0;c<cent.size();c++) { RationalMatrix y=cent.get(c).transpose().multiply(gram).add(gram.multiply(cent.get(c))); for(int i=0;i<N;i++) for(int j=0;j<N;j++) ce[i*N+j][c]=y.get(i,j); }
+        List<RationalMatrix> cpt=new ArrayList<>();
+        for(RationalVector x:new RationalMatrix(ce).nullspace()) { RationalMatrix s=zero(N); for(int c=0;c<cent.size();c++) if(x.get(c).signum()!=0) s=s.add(cent.get(c).scale(x.get(c))); cpt.add(s); }
+        // explicit derived basis: greedy independent commutators
+        List<RationalMatrix> T=new ArrayList<>(); List<RationalVector> tv=new ArrayList<>();
+        for(int a=0;a<cpt.size();a++) for(int b=a+1;b<cpt.size();b++) { RationalMatrix x=cpt.get(a).multiply(cpt.get(b)).subtract(cpt.get(b).multiply(cpt.get(a)));
+            if(x.isZero()) continue; List<RationalVector> trial=new ArrayList<>(tv); trial.add(flatten(x)); if(rankOf(trial,null)>tv.size()) { T.add(x); tv.add(flatten(x)); } }
+        int k=T.size(); boolean closed=true,commutes=true; Rational[][][] f=new Rational[k][k][];
+        Rational[][] basis=new Rational[N*N][k]; for(int c=0;c<k;c++) for(int i=0;i<N*N;i++) basis[i][c]=tv.get(c).get(i);
+        RationalMatrix B=new RationalMatrix(basis),Bt=B.transpose(),proj=k==0?null:Bt.multiply(B).inverse().multiply(Bt);
+        for(int a=0;a<k;a++) for(int b=0;b<k;b++) { RationalMatrix x=T.get(a).multiply(T.get(b)).subtract(T.get(b).multiply(T.get(a)));
+            RationalVector c=proj.multiply(flatten(x)); f[a][b]=new Rational[k]; for(int e=0;e<k;e++) f[a][b][e]=c.get(e);
+            RationalVector back=B.multiply(c),fx=flatten(x); for(int i=0;i<N*N;i++) closed&=back.get(i).equals(fx.get(i)); }
+        for(RationalMatrix t:T) for(RationalMatrix g:acts) commutes&=t.multiply(g).equals(g.multiply(t));
+        // Killing form kappa_ab = sum_{c,e} f_{a c}^e f_{b e}^c
+        Rational[][] kap=new Rational[k][k];
+        for(int a=0;a<k;a++) for(int b=0;b<k;b++) { Rational s=Rational.ZERO; for(int c=0;c<k;c++) for(int e=0;e<k;e++) s=s.add(f[a][c][e].multiply(f[b][e][c])); kap[a][b]=s; }
+        RationalMatrix K2=new RationalMatrix(kap); int[] kin=exactInertia(K2); RationalMatrix K2i=K2.inverse();
+        RationalMatrix C2=zero(N); for(int a=0;a<k;a++) for(int b=0;b<k;b++) if(K2i.get(a,b).signum()!=0) C2=C2.add(T.get(a).multiply(T.get(b)).scale(K2i.get(a,b)));
+        // su(3) Killing form on the module action: kappa3_ab = tr(ad a ad b) computed in the 8-dim su3 (as derivations of O)
+        int k3=su3.size(); List<RationalVector> s3v=new ArrayList<>(); for(RationalMatrix s:su3) s3v.add(flatten(s));
+        Rational[][] b3=new Rational[64][k3]; for(int c=0;c<k3;c++) for(int i=0;i<64;i++) b3[i][c]=s3v.get(c).get(i);
+        RationalMatrix B3=new RationalMatrix(b3),B3t=B3.transpose(),P3=B3t.multiply(B3).inverse().multiply(B3t);
+        Rational[][][] f3=new Rational[k3][k3][];
+        for(int a=0;a<k3;a++) for(int b=0;b<k3;b++) { RationalVector c=P3.multiply(flatten(su3.get(a).multiply(su3.get(b)).subtract(su3.get(b).multiply(su3.get(a))))); f3[a][b]=new Rational[k3]; for(int e=0;e<k3;e++) f3[a][b][e]=c.get(e); }
+        Rational[][] kap3=new Rational[k3][k3];
+        for(int a=0;a<k3;a++) for(int b=0;b<k3;b++) { Rational s=Rational.ZERO; for(int c=0;c<k3;c++) for(int e=0;e<k3;e++) s=s.add(f3[a][c][e].multiply(f3[b][e][c])); kap3[a][b]=s; }
+        RationalMatrix K3i=new RationalMatrix(kap3).inverse(),C3=zero(N);
+        for(int a=0;a<k3;a++) for(int b=0;b<k3;b++) if(K3i.get(a,b).signum()!=0) C3=C3.add(acts.get(a).multiply(acts.get(b)).scale(K3i.get(a,b)));
+        RationalMatrix I=RationalMatrix.identity(N);
+        boolean c2pure=C2.multiply(C2.subtract(I.scale(Rational.of(3,8)))).isZero(),c3pure=C3.multiply(C3.subtract(I.scale(Rational.of(4,9)))).isZero();
+        List<RationalVector> k2=C2.nullspace(),k3n=C3.nullspace(); boolean sameKer=k2.size()==k3n.size() && rankOf(k2,k3n)==k2.size();
+        // centre of the compact commutant and its restrictions
+        List<RationalMatrix> centre=linearCentraliser(cpt,cpt); List<RationalMatrix> centreIn=new ArrayList<>();
+        for(RationalMatrix z:centre) { boolean in=false; List<RationalVector> trial=new ArrayList<>(); for(RationalMatrix c:cpt) trial.add(flatten(c)); int r0=rankOf(trial,null); trial.add(flatten(z)); in=rankOf(trial,null)==r0; if(in) centreIn.add(z); }
+        RationalMatrix Pcol=C2.scale(Rational.of(8,3)),Psing=I.subtract(Pcol);
+        List<RationalVector> zc=new ArrayList<>(),zs=new ArrayList<>(); boolean cplx=false;
+        for(RationalMatrix z:centreIn) { RationalMatrix a=z.multiply(Pcol),b=z.multiply(Psing); if(!a.isZero()) zc.add(flatten(a)); if(!b.isZero()) zs.add(flatten(b));
+            RationalMatrix a2=a.multiply(a); for(Rational lam:new Rational[]{Rational.ONE}) { Rational t=a2.trace(); if(t.signum()<0) { RationalMatrix test=a2.subtract(Pcol.scale(t.divide(Pcol.trace()))); cplx|=test.isZero(); } } }
+        int inv2=0; { Rational[][] ie=new Rational[k*N][N]; for(int a=0;a<k;a++) for(int i=0;i<N;i++) for(int j=0;j<N;j++) ie[a*N+i][j]=T.get(a).get(i,j); inv2=new RationalMatrix(ie).nullspace().size(); }
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(N),Rational.of(su3.size()),Rational.of(cpt.size()),Rational.of(k),Rational.of(centreIn.size()),flag(commutes)},
+            {Rational.of(kin[1]),Rational.of(N-k2.size()),flag(c2pure),Rational.of(N-k3n.size()),flag(c3pure),flag(sameKer)},
+            {Rational.of(zc.isEmpty()?0:rankOf(zc,null)),Rational.of(zs.isEmpty()?0:rankOf(zs,null)),flag(cplx),Rational.of(inv2),flag(closed),C2.trace()}});
+    }
+    private static RationalVector flatten(RationalMatrix x) { int r=x.rows(),c=x.columns(); Rational[] v=new Rational[r*c]; for(int i=0;i<r;i++) for(int j=0;j<c;j++) v[i*c+j]=x.get(i,j); return new RationalVector(v); }
 }

@@ -1,0 +1,187 @@
+{
+ "input_head": "420f1939f7266b68e659792dd1e22cb531b5556b",
+ "policy": "layer-specific contracts; no theorem transferred to all six paths; oscillating-crystallisation swap excluded",
+ "foundation": [
+  {
+   "from": "CDT",
+   "to": "CST",
+   "map": "transitive closure of upward vertex order",
+   "inverse": "none canonical",
+   "preserves": [
+    "vertex causal order"
+   ],
+   "loses": [
+    "cochain parity",
+    "spin fibre",
+    "orientation",
+    "cell measure",
+    "overlap index"
+   ],
+   "grade": "P4 map",
+   "native": "S17 examples",
+   "paths": [
+    "P1->P2",
+    "P4->P5"
+   ]
+  },
+  {
+   "from": "CST",
+   "to": "CFS",
+   "map": "Sorkin-Johnston positive part of i*Delta",
+   "inverse": "partial (causal relation, transitive closure if acyclic)",
+   "preserves": [
+    "causal order up to closure"
+   ],
+   "loses": [
+    "labels",
+    "sign of Pf"
+   ],
+   "grade": "P3",
+   "native": "no",
+   "paths": [
+    "P2->P3",
+    "P5->P6"
+   ]
+  },
+  {
+   "from": "CDT",
+   "to": "CFS",
+   "map": "regularised Dirac sea on cochain/spinor carrier",
+   "inverse": "spectral causal relation (partial)",
+   "preserves": [
+    "spinor fibre (direct map only)"
+   ],
+   "loses": [
+    "eps grading",
+    "Z index"
+   ],
+   "grade": "P3",
+   "native": "no",
+   "paths": [
+    "P1->P3",
+    "P4->P6"
+   ]
+  },
+  {
+   "from": "CDT->CST->CFS",
+   "to": "CDT->CFS",
+   "map": "composition vs direct (T229)",
+   "inverse": "none",
+   "preserves": [
+    "vertex causal relation after projection"
+   ],
+   "loses": [
+    "Hilbert-space dimension mismatch: #vertices vs #cells x fibre"
+   ],
+   "grade": "P3: maps do not commute",
+   "native": "no",
+   "paths": [
+    "all foundation"
+   ]
+  }
+ ],
+ "layer": [
+  {
+   "from": "SSM",
+   "to": "LGT/overlap",
+   "map": "Wilson-Dirac + overlap on frame torus (T198)",
+   "inverse": "none",
+   "preserves": [
+    "topological index (2D exact, 4D P1)",
+    "gauge covariance"
+   ],
+   "loses": [
+    "finite algebra content",
+    "spectral action a4 identification (needs T205)"
+   ],
+   "grade": "P3 contract; P5 2D index",
+   "native": "yes (index op)",
+   "paths": [
+    "P1",
+    "P4 shared"
+   ]
+  },
+  {
+   "from": "LGT",
+   "to": "spectral action",
+   "map": "Tr D_U^4 Wilson identity (S17) + ordering average (T203/204)",
+   "inverse": "none",
+   "preserves": [
+    "plaquette action up to weights"
+   ],
+   "loses": [
+    "isotropy in 4D"
+   ],
+   "grade": "P4 finite / P3 continuum",
+   "native": "yes",
+   "paths": [
+    "P1",
+    "P4 shared"
+   ]
+  },
+  {
+   "from": "TGFT-RG",
+   "to": "asymptotic safety",
+   "map": "valence rule a,b->a+b-4",
+   "inverse": "none",
+   "preserves": [],
+   "loses": [
+    "closure for v>4 (T231 P4)"
+   ],
+   "grade": "P4 closure no-go",
+   "native": "S17 FRG jets",
+   "paths": [
+    "all (optional layer)"
+   ]
+  },
+  {
+   "from": "tensor networks",
+   "to": "HaPPY",
+   "map": "none from bounded slices (T232)",
+   "inverse": "n/a",
+   "preserves": [],
+   "loses": [
+    "exponential growth"
+   ],
+   "grade": "P4 no-go for bounded slices",
+   "native": "no",
+   "paths": [
+    "optional"
+   ]
+  },
+  {
+   "from": "geometry",
+   "to": "compactification",
+   "map": "E(r)=c r^-k + sigma A - P V (T234)",
+   "inverse": "n/a",
+   "preserves": [],
+   "loses": [
+    "sign of c is input"
+   ],
+   "grade": "P4 toy",
+   "native": "no",
+   "paths": [
+    "optional"
+   ]
+  },
+  {
+   "from": "GFT",
+   "to": "EPRL",
+   "map": "not constructed (T230)",
+   "grade": "P0"
+  },
+  {
+   "from": "entanglement",
+   "to": "CDT+TN",
+   "map": "not constructed (T233)",
+   "grade": "P0"
+  },
+  {
+   "from": "RVM/AQN/PQ/DCN/Dark-Cone",
+   "to": "(separate)",
+   "map": "no merge; nu=0.00508+-0.0012 kept",
+   "grade": "P0",
+   "excluded": "oscillating-crystallisation swap"
+  }
+ ]
+}

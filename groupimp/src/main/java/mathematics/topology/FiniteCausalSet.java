@@ -8,6 +8,7 @@ import java.util.Arrays;
 import java.util.BitSet;
 import java.util.Collections;
 import java.util.List;
+import java.util.Random;
 import java.util.function.BiFunction;
 
 /**
@@ -418,4 +419,121 @@ public final class FiniteCausalSet implements Serializable {
         int j=p.length-1; while(p[j]<=p[i]) j--; int t=p[i]; p[i]=p[j]; p[j]=t;
         for(int a=i+1,b=p.length-1;a<b;a++,b--) { t=p[a]; p[a]=p[b]; p[b]=t; } return true;
     }
+    // ===================== Session 18 (Tasks213-216): certified census, twin lemma, exact U(1)-gauged Pfaffian identity =====================
+    private static final long PF_PRIME=2147483629L;
+    private static long modInverse(long a) { long r=1,b=Math.floorMod(a,PF_PRIME),e=PF_PRIME-2; while(e>0) { if((e&1)==1) r=r*b%PF_PRIME; b=b*b%PF_PRIME; e>>=1; } return r; }
+    /** Pf(C - C^T) of the 2D order of the permutation, modulo PF_PRIME, lifted to (-p/2,p/2).
+     * Exact because |Pf|^2 = |det| <= (N-1)^{N/2} (Hadamard) < (p/2)^2 for N <= 40. */
+    static long modularTwoOrderPfaffian(int[] perm) {
+        int n=perm.length; if(n%2==1) return 0; long[][] a=new long[n][n];
+        for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(perm[i]<perm[j]) { a[i][j]=1; a[j][i]=PF_PRIME-1; }
+        long pf=1;
+        for(int k=0;k<n;k+=2) {
+            int j=-1; for(int c=k+1;c<n;c++) if(a[k][c]!=0) { j=c; break; }
+            if(j<0) return 0;
+            if(j!=k+1) { long[] t=a[j]; a[j]=a[k+1]; a[k+1]=t; for(long[] r:a) { long x=r[j]; r[j]=r[k+1]; r[k+1]=x; } pf=(PF_PRIME-pf)%PF_PRIME; }
+            long piv=a[k][k+1]; pf=pf*piv%PF_PRIME; long pinv=modInverse(piv);
+            for(int i=k+2;i<n;i++) { long x1=a[k+1][i],x0=a[k][i]; if(x1==0 && x0==0) continue;
+                for(int c=k+2;c<n;c++) { long v=Math.floorMod(x1*a[k][c]-x0*a[k+1][c],PF_PRIME); if(v!=0) a[i][c]=(a[i][c]+v*pinv)%PF_PRIME; } }
+        }
+        return pf>PF_PRIME/2?pf-PF_PRIME:pf;
+    }
+    /** Task213/214 (P2 certified exact census + P4 twin lemma). For all N! permutations (uniform 2D orders, natural labelling):
+     * exact Pf(A), A = C - C^T, by modular skew elimination with the Hadamard lift (no floating point).
+     * Twin lemma (P4): if positions i,i+1 carry consecutive values p_{i+1}=p_i-1 (incomparable twins) the two rows of A coincide and Pf=0;
+     * if p_{i+1}=p_i+1 (comparable twins) then row_i - row_{i+1} is the unit vector e_{i+1}, so Pf(A)=Pf(A with i,i+1 deleted) exactly.
+     * Rows: [N, #Pf=+1, #Pf=-1, #Pf=0, flag #invertible = C_k (k!)^2 (N=2k; 0 for odd N), flag sum Pf = N!/2^k,
+     *        flag Pf in {-1,0,1}, flag descent-twin => Pf=0, flag ascent-twin reduction exact, #permutations with no twin pair]. */
+    public static mathematics.linear.RationalMatrix pauliJordanModularCensus(int n) {
+        if(n<1 || n>11) throw new IllegalArgumentException("1<=N<=11");
+        long plus=0,minus=0,zero=0; boolean unit=true,desc=true,asc=true; long noTwin=0;
+        int[] p=new int[n]; for(int i=0;i<n;i++) p[i]=i;
+        do { long pf=modularTwoOrderPfaffian(p);
+            if(pf==1) plus++; else if(pf==-1) minus++; else if(pf==0) zero++; else unit=false;
+            boolean twin=false;
+            for(int i=0;i+1<n;i++) {
+                if(p[i+1]==p[i]-1) { twin=true; desc&=pf==0; }
+                if(p[i+1]==p[i]+1) { twin=true; int[] r=new int[n-2]; for(int j=0,q=0;j<n;j++) if(j!=i && j!=i+1) r[q++]=p[j]>p[i+1]?p[j]-2:p[j]; asc&=modularTwoOrderPfaffian(r)==pf; }
+            }
+            if(!twin) noTwin++;
+        } while(nextPermutation(p));
+        long fact=1; for(int i=2;i<=n;i++) fact*=i;
+        boolean count,mean;
+        if(n%2==0) { int k=n/2; long kf=1; for(int i=2;i<=k;i++) kf*=i; long cat=binomial(2*k,k)/(k+1); count=plus+minus==cat*kf*kf; mean=(plus-minus)*(1L<<k)==fact; }
+        else { count=plus+minus==0; mean=plus==minus; }
+        Rational one=Rational.ONE,z=Rational.ZERO;
+        return new mathematics.linear.RationalMatrix(new Rational[][]{{Rational.of(n),Rational.of(plus),Rational.of(minus),Rational.of(zero),count?one:z,mean?one:z,unit?one:z,desc?one:z,asc?one:z,Rational.of(noTwin)}});
+    }
+    private static long binomial(int n,int k) { long r=1; for(int i=1;i<=k;i++) r=r*(n-k+i)/i; return r; }
+    /** Exact determinant of a Gaussian-rational square matrix given as [Re, Im] (fraction Gaussian elimination). Returns {Re, Im}. */
+    static Rational[] gaussianDeterminant(Rational[][] re,Rational[][] im) {
+        int n=re.length; Rational[][] a=new Rational[n][],b=new Rational[n][]; for(int i=0;i<n;i++) { a[i]=re[i].clone(); b[i]=im[i].clone(); }
+        Rational dr=Rational.ONE,di=Rational.ZERO;
+        for(int c=0;c<n;c++) {
+            int p=-1; for(int r=c;r<n;r++) if(a[r][c].signum()!=0 || b[r][c].signum()!=0) { p=r; break; }
+            if(p<0) return new Rational[]{Rational.ZERO,Rational.ZERO};
+            if(p!=c) { Rational[] t=a[p]; a[p]=a[c]; a[c]=t; t=b[p]; b[p]=b[c]; b[c]=t; dr=dr.negate(); di=di.negate(); }
+            Rational pr=a[c][c],pi=b[c][c]; Rational ndr=dr.multiply(pr).subtract(di.multiply(pi)),ndi=dr.multiply(pi).add(di.multiply(pr)); dr=ndr; di=ndi;
+            Rational nrm=pr.multiply(pr).add(pi.multiply(pi)),ir=pr.divide(nrm),ii=pi.negate().divide(nrm);
+            for(int r=c+1;r<n;r++) { if(a[r][c].signum()==0 && b[r][c].signum()==0) continue;
+                Rational fr=a[r][c].multiply(ir).subtract(b[r][c].multiply(ii)),fi=a[r][c].multiply(ii).add(b[r][c].multiply(ir));
+                for(int k=c;k<n;k++) { Rational xr=fr.multiply(a[c][k]).subtract(fi.multiply(b[c][k])),xi=fr.multiply(b[c][k]).add(fi.multiply(a[c][k]));
+                    a[r][k]=a[r][k].subtract(xr); b[r][k]=b[r][k].subtract(xi); } } }
+        return new Rational[]{dr,di};
+    }
+    /** Task215/216 (P2 exact, P5): U(1)-gauged Pauli-Jordan operator with EXACT Gaussian-rational links on the relations of a 2D order.
+     * K_U[i][j] = u_ij, K_U[j][i] = -conj(u_ij) for i precedes j (u_ij = (1-t^2+2it)/(1+t^2), t rational from the seed);
+     * realification in the interleaved (i,a) basis: A_U block (2i,2j) = [[Re u, -Im u],[Im u, Re u]], A_U skew.
+     * Identity checked exactly: Pf(A_U) = det(i K_U) (iK_U Hermitian, det real). Gauge transformation K -> G K G^*, G diagonal unitary
+     * rational, leaves det invariant exactly. Wall scan: links u_ij(s) built from s*t_ij/S (s=0..S) — the sign of det(iK_U(s)) changes
+     * when an eigenvalue of iK_U crosses zero (spectral flow); sign det = (-1)^{n_-(iK_U)} (exact inertia).
+     * Rows: 0 [N, #relations, Pf(A_U), Re det(iK_U), Im det(iK_U), flag Pf = det];
+     * 1 [det(iK_U^G), flag gauge invariant, Pf at trivial links, n_-(iK_U), flag sign det = (-1)^{n_-}, sign changes along the path s=0..S];
+     * 2 [first s with det(iK(s))=0 or -1, number of independent cycles of the comparability graph (relations - N + components),
+     * flag (forest => det(iK_U) = det at trivial links and no sign change: the links gauge away), S, 0, 0]. */
+    public static mathematics.linear.RationalMatrix u1GaugedPauliJordanCertificate(int[] perm,int seed,int steps) {
+        int n=perm.length; if(n<1 || n>10 || steps<1 || steps>16) throw new IllegalArgumentException("1<=N<=10, 1<=steps<=16");
+        Random rng=new Random(seed); Rational[][] t=new Rational[n][n]; int rel=0;
+        for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(perm[i]<perm[j]) { t[i][j]=Rational.of(rng.nextInt(13)-6,1+rng.nextInt(3)); rel++; }
+        Rational[][] gt=new Rational[n][]; Rational[] gs=new Rational[n]; for(int i=0;i<n;i++) gs[i]=Rational.of(rng.nextInt(9)-4,1+rng.nextInt(2));
+        Rational[] path=new Rational[steps+1]; int changes=0,firstWall=-1; Rational prev=null;
+        Rational pfU=null,detRe=null,detIm=null,detG=null,pf0=null; int nminus=0;
+        for(int s=0;s<=steps;s++) {
+            Rational lam=Rational.of(s,steps); Rational[][] kr=new Rational[n][n],ki=new Rational[n][n],ar=new Rational[2*n][2*n];
+            for(Rational[] r:kr) Arrays.fill(r,Rational.ZERO); for(Rational[] r:ki) Arrays.fill(r,Rational.ZERO); for(Rational[] r:ar) Arrays.fill(r,Rational.ZERO);
+            for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(t[i][j]!=null) { Rational tt=t[i][j].multiply(lam),den=Rational.ONE.add(tt.multiply(tt));
+                Rational ur=Rational.ONE.subtract(tt.multiply(tt)).divide(den),ui=tt.multiply(Rational.of(2)).divide(den);
+                kr[i][j]=ur; ki[i][j]=ui; kr[j][i]=ur.negate(); ki[j][i]=ui;
+                ar[2*i][2*j]=ur; ar[2*i][2*j+1]=ui.negate(); ar[2*i+1][2*j]=ui; ar[2*i+1][2*j+1]=ur;
+                ar[2*j][2*i]=ur.negate(); ar[2*j][2*i+1]=ui.negate(); ar[2*j+1][2*i]=ui; ar[2*j+1][2*i+1]=ur.negate(); }
+            // iK: Re(iK) = -Im K, Im(iK) = Re K
+            Rational[][] hr=new Rational[n][n],hi=new Rational[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) { hr[i][j]=ki[i][j].negate(); hi[i][j]=kr[i][j]; }
+            Rational[] det=gaussianDeterminant(hr,hi);
+            if(s==0) pf0=skewPfaffian(new mathematics.linear.RationalMatrix(ar));
+            if(s==steps) { pfU=skewPfaffian(new mathematics.linear.RationalMatrix(ar)); detRe=det[0]; detIm=det[1];
+                // gauge transform G=diag(g_i): (iK)_ij -> g_i (iK)_ij conj(g_j)
+                Rational[][] gr=new Rational[n][n],gi=new Rational[n][n]; Rational[][] g=new Rational[n][];
+                for(int i=0;i<n;i++) { Rational den=Rational.ONE.add(gs[i].multiply(gs[i])); g[i]=new Rational[]{Rational.ONE.subtract(gs[i].multiply(gs[i])).divide(den),gs[i].multiply(Rational.of(2)).divide(den)}; }
+                for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Rational xr=g[i][0].multiply(hr[i][j]).subtract(g[i][1].multiply(hi[i][j])),xi=g[i][0].multiply(hi[i][j]).add(g[i][1].multiply(hr[i][j]));
+                    gr[i][j]=xr.multiply(g[j][0]).add(xi.multiply(g[j][1])); gi[i][j]=xi.multiply(g[j][0]).subtract(xr.multiply(g[j][1])); }
+                detG=gaussianDeterminant(gr,gi)[0];
+                Rational[][] real=new Rational[2*n][2*n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) { real[i][j]=hr[i][j]; real[i][n+j]=hi[i][j].negate(); real[n+i][j]=hi[i][j]; real[n+i][n+j]=hr[i][j]; }
+                nminus=mathematics.topology.FiniteAlgebraFieldAction.exactInertia(new mathematics.linear.RationalMatrix(real))[1]/2; }
+            if(prev!=null && det[0].signum()*prev.signum()<0) changes++;
+            if(firstWall<0 && det[0].signum()==0) firstWall=s;
+            if(det[0].signum()!=0) prev=det[0];
+        }
+        // cycle rank of the comparability graph
+        int[] parent=new int[n]; for(int i=0;i<n;i++) parent[i]=i; int comps=n;
+        for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(t[i][j]!=null) { int a=find(parent,i),b=find(parent,j); if(a!=b) { parent[a]=b; comps--; } }
+        int cyc=rel-n+comps;
+        Rational one=Rational.ONE,z=Rational.ZERO;
+        int sgn=detRe.signum(); boolean parity=sgn!=0 && sgn==(nminus%2==0?1:-1);
+        return new mathematics.linear.RationalMatrix(new Rational[][]{
+            {Rational.of(n),Rational.of(rel),pfU,detRe,detIm,pfU.equals(detRe) && detIm.signum()==0?one:z},
+            {detG,detG.equals(detRe)?one:z,pf0,Rational.of(nminus),parity?one:z,Rational.of(changes)},
+            {Rational.of(firstWall),Rational.of(cyc),flag18(cyc>0 || (detRe.equals(pf0) && changes==0)),Rational.of(steps),z,z}});
+    }
+    private static Rational flag18(boolean b) { return b?Rational.ONE:Rational.ZERO; }
+    private static int find(int[] p,int x) { while(p[x]!=x) x=p[x]=p[p[x]]; return x; }
 }

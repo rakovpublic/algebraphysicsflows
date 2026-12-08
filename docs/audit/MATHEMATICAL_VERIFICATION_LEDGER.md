@@ -174,3 +174,14 @@ These 28 new test methods are identity/negative/integration tests, not merely co
   Bareiss determinants, brute-force automorphisms; float only in the labelled C-evenness identity).
 - Evidence (not proof): `tools/session17_evidence/` (torus overlap P1, CFS Q survey P1, CST sampling N ≥ 12 P1, U(1) Pfaffian P1).
 - Full verification on the final tree: `TASK161_PLUS_VERIFICATION_SUMMARY.json`.
+
+## Session 18 (Tasks 197–241)
+- New native ops (6): cdt-wilson-overlap-index-certificate, wilson-ordering-average-certificate, cdt-foliated-move-rank-theorem,
+  octonion-colour-su2-representation-certificate (DA/O only), cst-two-order-pfaffian-modular-census, cst-u1-gauged-pauli-jordan-certificate.
+- New JUnit: Task197To241CampaignExactTest (9; every new op through DAOModuleFlow and, where applicable, TwoTierFlow; CFS sign regression).
+- Independent: `tools/test_task197_plus_independent.py` (9; realified Fraction-LDL overlap inertia, lowest-triangle μ_f counting,
+  explicit vertex-set moves d = 7–9, perfect-matching Pfaffians and int64 Bareiss over all 10! orders, Leibniz det(iK_U), CFS trace/det
+  case split, own-Fano octonion Casimirs).
+- Evidence (not proof): `tools/session18_evidence/` (4D overlap P1, locality P1, range r = 4 certification scripts, N = 12 census runner,
+  move-lattice SNF).
+- Full verification on the final tree: `TASK197_PLUS_VERIFICATION_SUMMARY.json`.
