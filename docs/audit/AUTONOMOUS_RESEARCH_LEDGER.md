@@ -1,6 +1,16 @@
 # Autonomous CCDR research ledger
 
-## Current Tasks091–099 — live input8b82426a7495f52d3b8c828ab8704a1429e0f4e9
+## Current Tasks100–102 — live input413c5a3805a7825015f29f8a4657b9d8c49f6056
+
+This entry supersedes older current labels without rewriting historical evidence. Live branch `ccdr-derivation-audit` at `413c5a38`, parent `8b82426a`; UNCOMMITTED research extension; no commit/push/reset/history rewrite. At session start all626 Task091 tested-source entries matched the committed input. Final clean Maven1539 tests/192 suites,0 failures/errors/skips,exit0,12:29min;focused19/19;independent Python14+7,exit0;final tested-source manifest631=629 unchanged+2 expected added,0 changed,0 removed. Runtime Oracle JDK17.0.4.1/Maven3.9.11;source/target1.8;not JDK8 runtime.
+
+-100: native crossed-product involution on the actual128-real Dixon/Z2 carrier and native octonion conjugation implemented in existing owners/registry/both typed facades. Proved/tested anti-multiplicative,isometric,adjoint identity L_x^T=L_{x*};no nonzero self-adjoint or anti-self-adjoint nilpotent;locus dimensions64/64 (Dixon) and1/7 (O);Task099 unit nilpotent has both defects2 and lies in neither locus. Restricted CFS: compact self-adjoint/anti-self-adjoint unit fibre has an attained strictly positive anticommutator minimum;O m_+=4,m_-=4/7;Dixon0<m_+<=4/3. Unrestricted Task099 full-128 minimum0 preserved;the restriction is a domain change,not a physical derivation.
+-101: P4 odd-factor parity:any antisymmetric chiral intersection form on an odd number of active simple factors is singular(det0,even rank,odd nullity>=1). Actual locked A5 rank4/nullity1 is parity-forced,not an edge-list accident;actual A6 det1/rank6/Pfaffian-1.
+-102: all63 principal subforms of the supplied A6 intersection classified exactly:size1 0:6;size2 0:8,2:7;size3 0:3,2:17;size4 2:9,4:6;size5 4:6;size6 6:1. Nondegenerate subsets are exactly the7 edges,6 quartets and the full set;nondegeneracy is not monotone. No physical factor set selected.
+- Preserved negative controls:the Task099 full-128 zero-energy measure is not withdrawn;the five-factor rank4 obstruction is explained but not repaired;no SM algebra/charges/Higgs/generations inserted;no extra U(1) suppressed by fiat;the oscillating-crystallisation branch swap is not investigated or restored.
+- Proofs,matrices,candidate table,substitution/dependency graphs and source audit are TASK100_PLUS_*. Final XML/logs/exits/hashes are authoritative in TASK100_PLUS_VERIFICATION_SUMMARY.json. All six physical SM paths remain OPEN. Continue Task103 via NEXT_SESSION_CHECKPOINT_TASK100_PLUS.md.
+
+## Historical Tasks091–099 — live input8b82426a7495f52d3b8c828ab8704a1429e0f4e9
 
 This entry supersedes older current labels without rewriting historical evidence. Isolated clean full clone,local research/task091-plus;no commit/push/reset. Actual live parentf1a50a4f.623/623 historical native hashes and all11 parent-diff source/tool/resource paths match; both old supplementary checks match too. The old remote-final metadata itself is NOT verification of8b82426a. Fresh clean untouched Maven1494 tests/187 suites,0 failures/errors/skips,exit0,1494.642s precedes edits. Canonical DOCX identity/operative text checked. Sequential coordinated workstreams,no general research-agent parallelism claimed. JDK17.0.21.1+2/Maven3.9.11 outside PATH;source/target1.8,not JDK8 runtime.
 

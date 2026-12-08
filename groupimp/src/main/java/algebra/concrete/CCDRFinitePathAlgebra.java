@@ -103,6 +103,12 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("cfs-hermitian-spin-projectors",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianSpinProjectors);
         binary("field-native-commutator-potential",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeCommutatorPotential);
         binary("field-native-anticommutator-potential",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeAnticommutatorPotential);
+        binary("field-native-involution-defects",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeInvolutionDefects(field));
+        binary("field-native-hermitian-projection",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeHermitianProjection(field));
+        binary("field-native-null-product-certificate",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeNullProductCertificate(field));
+        binary("field-native-hermitian-anticommutator-potential",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeHermitianAnticommutatorPotential(field));
+        binary("field-native-involution-certificate",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeInvolutionCertificate(field));
+        binary("field-native-adjoint-certificate",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeAdjointCertificate(field));
         binary("field-native-order-three-automorphism",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeOrderThreeAutomorphism);
         unary("finite-z2-gft-closure-projector",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.z2RankThreeClosureProjector());
         unary("finite-z2-gft-quartic-frg",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::z2QuarticFrgJet);

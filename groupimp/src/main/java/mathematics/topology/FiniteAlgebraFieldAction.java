@@ -73,6 +73,121 @@ public final class FiniteAlgebraFieldAction implements Serializable {
     public RationalMatrix nativeAnticommutatorPotential(RationalMatrix f) {
         return nativePairPotential(f,true);
     }
+    /** Native *-involution of one row: octonion conjugation on the DA/O carrier, the
+     * crossed-product conjugate (u*=u, odd block alpha(b*)) on Dixon-Z2. */
+    private RationalVector involution(RationalVector row) {
+        int d=algebraDimension();
+        if(route==CCDRFinitePath.AlgebraicRoute.DAO) {
+            Rational[] x=new Rational[d];
+            for(int k=0;k<d;k++) x[k]=row.get(k);
+            RationalOctonion c=new RationalOctonion(x).conjugate();
+            Rational[] v=new Rational[d];
+            for(int k=0;k<d;k++) v[k]=c.coordinate(k);
+            return new RationalVector(v);
+        }
+        return RationalDixonZ2.fromVector(row).conjugate().toVector();
+    }
+    /** Native product of two algebra-valued rows in the declared carrier. */
+    private RationalVector algebraProduct(RationalVector x,RationalVector y) {
+        if(route==CCDRFinitePath.AlgebraicRoute.DAO) {
+            Rational[] a=new Rational[8],b=new Rational[8];
+            for(int k=0;k<8;k++) { a[k]=x.get(k); b[k]=y.get(k); }
+            RationalOctonion value=new RationalOctonion(a).multiply(new RationalOctonion(b));
+            Rational[] v=new Rational[8];
+            for(int k=0;k<8;k++) v[k]=value.coordinate(k);
+            return new RationalVector(v);
+        }
+        return RationalDixonZ2.fromVector(x).multiply(RationalDixonZ2.fromVector(y)).toVector();
+    }
+    /** Row [||x-x*||^2, ||x+x*||^2] per field component. The first entry is the
+     * Hermitian defect; it vanishes exactly on the self-adjoint locus, the second
+     * exactly on the anti-self-adjoint locus. Native involution, no matrix model. */
+    public RationalMatrix nativeInvolutionDefects(RationalMatrix f) {
+        field(f); int n=f.rows(); Rational[][] out=new Rational[n][2];
+        for(int i=0;i<n;i++) {
+            RationalVector x=f.row(i),xs=involution(x);
+            RationalVector d=x.add(xs.scale(Rational.of(-1))),s=x.add(xs);
+            out[i][0]=d.dot(d); out[i][1]=s.dot(s);
+        }
+        return new RationalMatrix(out);
+    }
+    /** (x+x*)/2 in the actual carrier. Projects the field to the self-adjoint locus;
+     * this is a domain restriction, not a gauge choice. */
+    public RationalMatrix nativeHermitianProjection(RationalMatrix f) {
+        field(f); int n=f.rows(),d=algebraDimension(); Rational[][] out=new Rational[n][d];
+        for(int i=0;i<n;i++) {
+            RationalVector h=f.row(i).add(involution(f.row(i))).scale(Rational.of(1,2));
+            for(int k=0;k<d;k++) out[i][k]=h.get(k);
+        }
+        return new RationalMatrix(out);
+    }
+    /** Row [||x^2||^2, ||x-x*||^2, ||x+x*||^2]. A zero first entry (a null-product
+     * or nilpotent field) forces a STRICTLY positive involution defect in the native
+     * Dixon-Z2 algebra: no nonzero self-adjoint or anti-self-adjoint square-zero
+     * element exists. This is the explicit Task100 test against the Task099 plane. */
+    public RationalMatrix nativeNullProductCertificate(RationalMatrix f) {
+        field(f); int n=f.rows(); Rational[][] out=new Rational[n][3];
+        for(int i=0;i<n;i++) {
+            RationalVector x=f.row(i),xs=involution(x);
+            RationalVector sq=algebraProduct(x,x);
+            RationalVector d=x.add(xs.scale(Rational.of(-1))),s=x.add(xs);
+            out[i][0]=sq.dot(sq); out[i][1]=d.dot(d); out[i][2]=s.dot(s);
+        }
+        return new RationalMatrix(out);
+    }
+    /** Pair anticommutator potential of the SELF-ADJOINT projections of the supplied
+     * field rows. On the self-adjoint locus the Task099 null-product measures are
+     * absent, and the centred energy is strictly bounded below (Task100). */
+    public RationalMatrix nativeHermitianAnticommutatorPotential(RationalMatrix f) {
+        return nativePairPotential(nativeHermitianProjection(f),true);
+    }
+    /** One row of exact residuals over the supplied rows: [max ||(xy)*-y*x*||^2,
+     * max (|<x*,y*> - <x,y>|)^2, max ||x**-x||^2]. Verifies that the native
+     * involution is an anti-automorphism and an isometry on the actual carrier. */
+    public RationalMatrix nativeInvolutionCertificate(RationalMatrix f) {        field(f); int n=f.rows(),d=algebraDimension();
+        Rational worstAnti=Rational.ZERO,worstIso=Rational.ZERO,worstStar=Rational.ZERO;
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) {
+            RationalVector x=f.row(i),y=f.row(j);
+            RationalVector xs=involution(x),ys=involution(y);
+            RationalVector r=involution(algebraProduct(x,y)).add(algebraProduct(ys,xs).scale(Rational.of(-1)));
+            Rational anti=r.dot(r);
+            if(anti.compareTo(worstAnti)>0) worstAnti=anti;
+            Rational diff=xs.dot(ys).subtract(x.dot(y)),iso=diff.multiply(diff);
+            if(iso.compareTo(worstIso)>0) worstIso=iso;
+            RationalVector s=involution(xs).add(x.scale(Rational.of(-1)));
+            Rational star=s.dot(s);
+            if(star.compareTo(worstStar)>0) worstStar=star;
+        }
+        return new RationalMatrix(new Rational[][]{{worstAnti,worstIso,worstStar}});
+    }
+    /** One row [max ||L_x^T - L_{x*}||_F^2] over the supplied rows. This is the
+     * exact adjoint identity <xy,z>=<y,x*z> used in the nilpotent exclusion:
+     * L_x^T = L_{x*} for the declared coordinate inner product. */
+    public RationalMatrix nativeAdjointCertificate(RationalMatrix f) {
+        field(f); int n=f.rows(); Rational worst=Rational.ZERO;
+        for(int i=0;i<n;i++) {
+            RationalVector x=f.row(i);
+            RationalMatrix residual=leftMultiplicationMatrix(x).transpose()
+                    .subtract(leftMultiplicationMatrix(involution(x)));
+            Rational value=squaredFrobenius(residual);
+            if(value.compareTo(worst)>0) worst=value;
+        }
+        return new RationalMatrix(new Rational[][]{{worst}});
+    }
+    private RationalMatrix leftMultiplicationMatrix(RationalVector x) {
+        if(route==CCDRFinitePath.AlgebraicRoute.DAO) {
+            Rational[] v=new Rational[8]; for(int k=0;k<8;k++) v[k]=x.get(k);
+            return new RationalOctonion(v).leftMultiplicationMatrix();
+        }
+        return RationalDixonZ2.fromVector(x).leftMultiplicationMatrix();
+    }
+    private static Rational squaredFrobenius(RationalMatrix m) {
+        Rational total=Rational.ZERO;
+        for(int r=0;r<m.rows();r++) for(int c=0;c<m.columns();c++) {
+            Rational value=m.get(r,c); total=total.add(value.multiply(value));
+        }
+        return total;
+    }
     private RationalMatrix nativePairPotential(RationalMatrix f,boolean plus) {
         field(f);int n=f.rows(),d=algebraDimension();Rational[][] out=new Rational[n][n];
         for(int i=0;i<n;i++)for(int j=0;j<n;j++) {

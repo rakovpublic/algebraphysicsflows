@@ -1,0 +1,142 @@
+{
+  "task_range": [
+    100,
+    102
+  ],
+  "historical_graph": "TASK091_PLUS_PROOF_DEPENDENCIES.json",
+  "input_head": "413c5a3805a7825015f29f8a4657b9d8c49f6056",
+  "parent_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "nodes": [
+    {
+      "id": "100_involution_certificate",
+      "grade": "P2/P5 finite, P4 identity",
+      "status": "PROVED_AND_TESTED_ON_NATIVE_CARRIER",
+      "result": "Real-linear C-antilinear anti-multiplicative isometric involution; L_x^T=L_{x*} on the actual 128-real Dixon/Z2 and 8-real O carriers"
+    },
+    {
+      "id": "100_nilpotent_exclusion",
+      "grade": "P4",
+      "status": "PROVED",
+      "result": "No nonzero self-adjoint or anti-self-adjoint nilpotent; Task099 a has defects 2 and lies in neither locus"
+    },
+    {
+      "id": "100_locus_dimensions",
+      "grade": "P2/P5",
+      "status": "PROVED_AND_TESTED",
+      "result": "Dixon S_+/S_- both dimension 64, direct sum 128, orthogonal; O S_+=R dimension 1, S_-=Im O dimension 7"
+    },
+    {
+      "id": "100_restricted_CFS_gap",
+      "grade": "P3/P4",
+      "status": "PROVED_ON_RESTRICTED_DOMAIN",
+      "result": "On compact self-adjoint/anti-self-adjoint unit fibres, the anticommutator energy has a strictly positive attained minimum; O exact m_+=4, m_-=4/7; Dixon 0<m_+<=4/3, exact value OPEN"
+    },
+    {
+      "id": "100_selection_scope",
+      "grade": "P4 scope",
+      "status": "CONDITIONAL_NOT_PHYSICAL",
+      "result": "Restriction excludes the Task099 null circle; unrestricted minimum 0 preserved; physical justification of the restriction OPEN"
+    },
+    {
+      "id": "101_odd_parity",
+      "grade": "P4",
+      "status": "PROVED",
+      "result": "Odd-dimensional antisymmetric Q is singular with even rank and odd nullity >=1; actual A5 rank4/nullity1; actual A6 det1/rank6/Pfaffian -1"
+    },
+    {
+      "id": "102_subset_classification",
+      "grade": "P2/P5 finite",
+      "status": "EXACT_FINITE_ON_SUPPLIED_A6",
+      "result": "All 63 principal subforms: size1 rank0x6; size2 rank0x8,rank2x7; size3 rank0x3,rank2x17; size4 rank2x9,rank4x6; size5 rank4x6; size6 rank6x1. Nondegenerate: 7 edges, 6 quartets, full set"
+    },
+    {
+      "id": "selected_native_A_H",
+      "grade": "P0",
+      "status": "OPEN",
+      "result": "Native admissibility/selection law; the involution restriction is not yet derived"
+    },
+    {
+      "id": "physical_CDT_spin",
+      "grade": "P0",
+      "status": "OPEN",
+      "result": "Both native routes independently"
+    },
+    {
+      "id": "physical_CST_spin",
+      "grade": "P0",
+      "status": "OPEN",
+      "result": "Both routes, no imported foliation"
+    },
+    {
+      "id": "physical_CFS_spin",
+      "grade": "P0",
+      "status": "OPEN",
+      "result": "Both routes, rank/continuum/transport"
+    },
+    {
+      "id": "physical_SM",
+      "grade": "none",
+      "status": "NOT_DERIVED",
+      "result": "Zero completed physical paths"
+    }
+  ],
+  "edges": [
+    {
+      "from": "100_involution_certificate",
+      "to": "100_nilpotent_exclusion",
+      "relation": "adjoint identity and positive definiteness"
+    },
+    {
+      "from": "100_nilpotent_exclusion",
+      "to": "100_restricted_CFS_gap",
+      "relation": "pointwise no-zero plus compactness of measures"
+    },
+    {
+      "from": "100_locus_dimensions",
+      "to": "100_restricted_CFS_gap",
+      "relation": "compact unit fibres"
+    },
+    {
+      "from": "100_restricted_CFS_gap",
+      "to": "100_selection_scope",
+      "relation": "restricted-domain interpretation"
+    },
+    {
+      "from": "101_odd_parity",
+      "to": "102_subset_classification",
+      "relation": "parity check on every induced subform"
+    },
+    {
+      "from": "100_selection_scope",
+      "to": "selected_native_A_H",
+      "relation": "physical justification remains mandatory"
+    },
+    {
+      "from": "102_subset_classification",
+      "to": "physical_SM",
+      "relation": "finite supplied-data classification, not a physical selector"
+    },
+    {
+      "from": "selected_native_A_H",
+      "to": "physical_SM",
+      "relation": "unresolved mandatory dependency"
+    },
+    {
+      "from": "physical_CDT_spin",
+      "to": "physical_SM",
+      "relation": "unresolved mandatory dependency"
+    },
+    {
+      "from": "physical_CST_spin",
+      "to": "physical_SM",
+      "relation": "unresolved mandatory dependency"
+    },
+    {
+      "from": "physical_CFS_spin",
+      "to": "physical_SM",
+      "relation": "unresolved mandatory dependency"
+    }
+  ],
+  "next_task": 103,
+  "physical_SM_derived": false
+}

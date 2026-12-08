@@ -1,0 +1,44 @@
+# Tasks100-102 changed and added files
+
+Input head: 413c5a3805a7825015f29f8a4657b9d8c49f6056
+Working tree: UNCOMMITTED research extension; no commit/push/reset/history rewrite.
+
+## Modified tracked source/test/resource files (6)
+
+- M `groupimp/src/main/java/mathematics/numbers/RationalDixonZ2.java` - +34 native involution/projection/defect methods
+- M `groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java` - +115 native involution helpers and six registered operations
+- M `groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java` - +6 operation registrations in the existing fieldActions algebra
+- M `groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java` - +18 typed DA/O facades
+- M `groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java` - +18 typed Two-Tier facades
+- M `groupimp/src/test/resources/mathematics/concrete-catalog.tsv` - +6 regenerated catalog rows; UTF-8 no BOM, LF, 2128 lines
+
+## Added research files
+
+- A `groupimp/src/test/java/mathematics/numbers/Task100HermitianSelectorExactTest.java`
+- A `groupimp/src/test/java/mathematics/numbers/Task101OddFactorParityExactTest.java`
+- A `groupimp/src/test/java/mathematics/numbers/Task102FactorSubsetParityExactTest.java`
+- A `tools/test_task100_independent.py`
+- A `tools/test_task102_independent.py`
+- A `docs/audit/TASK100_PLUS_MATHEMATICAL_RESULTS.md`
+- A `docs/audit/TASK100_PLUS_PATHS_LAYERS_AND_GAPS.md`
+- A `docs/audit/TASK100_PLUS_SIX_PATH_MATRIX.json`
+- A `docs/audit/TASK100_PLUS_SIX_BY_LAYER_MATRIX.json`
+- A `docs/audit/TASK100_PLUS_SUBSTITUTION_GRAPH.json`
+- A `docs/audit/TASK100_PLUS_PROOF_DEPENDENCIES.json`
+- A `docs/audit/TASK100_PLUS_CANDIDATE_COMPARISON.json`
+- A `docs/audit/TASK100_PLUS_SOURCE_AUDIT.md`
+- A `docs/audit/TASK100_PLUS_VERIFICATION_SUMMARY.json`
+- A `docs/audit/TASK100_PLUS_CHANGED_FILES.txt`
+- A `docs/audit/NEXT_SESSION_CHECKPOINT_TASK100_PLUS.md`
+- A `docs/audit/evidence/task100/`
+
+## Updated status documents
+
+- U `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md`
+- U `docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md`
+- U `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json`
+- U `SM_DERIVATION_STATUS.json`
+- U `CCDR_MASTER_CHECKPOINT.md`
+- U `README.md`
+
+No file was deleted. No prior result, negative control or test was removed or weakened.

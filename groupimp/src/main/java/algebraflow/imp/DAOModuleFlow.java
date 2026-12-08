@@ -21,6 +21,24 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> nativeAnticommutatorPotential(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-anticommutator-potential",field);
     }
+    public static IAlgebraFlow<RationalMatrix> nativeInvolutionDefects(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-involution-defects",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeHermitianProjection(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-hermitian-projection",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeNullProductCertificate(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-null-product-certificate",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeHermitianAnticommutatorPotential(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-hermitian-anticommutator-potential",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeInvolutionCertificate(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-involution-certificate",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeAdjointCertificate(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-adjoint-certificate",field);
+    }
     public static IAlgebraFlow<RationalMatrix> nativeOrderThreeAutomorphism(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-order-three-automorphism",field);
     }

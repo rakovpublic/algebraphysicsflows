@@ -1,5 +1,15 @@
 # Mathematical verification ledger
 
+## Current tasks 100–102 — input 413c5a38, 2026-12-08
+
+| ID | Exact question and assumptions | Proof / independent executable evidence | Status and limit |
+|---|---|---|---|
+| M-T100-1 | Is the native crossed-product \(*\) on the actual 128-real Dixon/Z2 carrier and the octonion conjugation anti-multiplicative, isometric and the adjoint of left multiplication? | `Task100HermitianSelectorExactTest` checks all 64 complex basis vectors and all \(64^2\) products, plus \(L_x^{\mathsf T}=L_{x^*}\); `tools/test_task100_independent.py` rebuilds the Cayley–Dickson carrier and repeats the checks with exact fractions | PROVED for the native structure constants; IMPLEMENTED; focused TESTED. Not a physical selection theorem. |
+| M-T100-2 | Does \(x^*=\pm x\) and \(x^2=0\) force \(x=0\) on the native carrier? | Adjoint identity plus positive definiteness: \(\langle x,x\rangle=\langle1,x^*x\rangle=0\). Exact Task099 nilpotent has both defects \(2\) and is neither self-adjoint nor anti-self-adjoint | PROVED P4; finite controls TESTED. Uses no associativity. |
+| M-T100-3 | On the compact self-adjoint or anti-self-adjoint unit fibre, is the centred anticommutator energy uniformly positive? | Lemma 100.2 excludes a zero measure; compactness of the probability-measure space and continuity of the energy give an attained positive minimum. DA/O exact gaps \(m_+=4\), \(m_-=4/7\); Dixon \(0<m_+\le4/3\) | PROVED P3/P4 on the restricted domain; exact Dixon value OPEN. The hard self-adjoint restriction is not physically justified. |
+| M-T101-1 | Is every antisymmetric chiral intersection form on an odd number of active simple factors singular? | \(\det Q=\det(-Q)=(-1)^n\det Q\); even rank; odd nullity. Actual A5 rank4/nullity1; actual A6 det1/rank6/Pfaffian \(-1\) | PROVED P4; finite controls TESTED. Does not select a physical factor set or repair the five-factor form. |
+| M-T102-1 | What are the exact ranks of all principal subforms of the supplied A6 intersection? | `Task102FactorSubsetParityExactTest` and `tools/test_task102_independent.py` enumerate all 63 subsets with exact rational arithmetic: size1 \(0:6\); size2 \(0:8,2:7\); size3 \(0:3,2:17\); size4 \(2:9,4:6\); size5 \(4:6\); size6 \(6:1\) | P2/P5 exact finite computation on the supplied descriptor only. Nondegenerate subsets: seven edges, six quartets, full set. No physical selection. |
+
 ## Current task CFS-BOUNDARY-054 — input6c307832, 2026-12-07
 
 | ID | Exact question and assumptions | Proof / independent executable evidence | Status and limit |

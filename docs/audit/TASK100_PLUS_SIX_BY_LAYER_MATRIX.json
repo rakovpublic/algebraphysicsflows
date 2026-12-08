@@ -1,0 +1,1051 @@
+{
+  "paths": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "layers": {
+    "GFT": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Z2 rank3,4 orbit fields in actual O or Dixon; nontrivial native C3,positive norm/native product quartics",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to GFT map",
+        "preserved_invariants": "Closure, native C3,integrability",
+        "failures": "Bosonic comparison only; no selected chiral fermions/full gravitational action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "native potential/C3 operations; Task092NativeMatterExactTest",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Z2 rank3,4 orbit fields in actual O or Dixon; nontrivial native C3,positive norm/native product quartics",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to GFT map",
+        "preserved_invariants": "Closure, native C3,integrability",
+        "failures": "Bosonic comparison only; no selected chiral fermions/full gravitational action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "native potential/C3 operations; Task092NativeMatterExactTest",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Z2 rank3,4 orbit fields in actual O or Dixon; nontrivial native C3,positive norm/native product quartics",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to GFT map",
+        "preserved_invariants": "Closure, native C3,integrability",
+        "failures": "Bosonic comparison only; no selected chiral fermions/full gravitational action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "native potential/C3 operations; Task092NativeMatterExactTest",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Z2 rank3,4 orbit fields in actual O or Dixon; nontrivial native C3,positive norm/native product quartics",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to GFT map",
+        "preserved_invariants": "Closure, native C3,integrability",
+        "failures": "Bosonic comparison only; no selected chiral fermions/full gravitational action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "native potential/C3 operations; Task092NativeMatterExactTest",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Z2 rank3,4 orbit fields in actual O or Dixon; nontrivial native C3,positive norm/native product quartics",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to GFT map",
+        "preserved_invariants": "Closure, native C3,integrability",
+        "failures": "Bosonic comparison only; no selected chiral fermions/full gravitational action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "native potential/C3 operations; Task092NativeMatterExactTest",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Z2 rank3,4 orbit fields in actual O or Dixon; nontrivial native C3,positive norm/native product quartics",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to GFT map",
+        "preserved_invariants": "Closure, native C3,integrability",
+        "failures": "Bosonic comparison only; no selected chiral fermions/full gravitational action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "native potential/C3 operations; Task092NativeMatterExactTest",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "EPRL and alternative spin foams": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained Euclidean Y edge tensor identity on native fibre",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to EPRL and alternative spin foams map",
+        "preserved_invariants": "Gram isometry,diagonal covariance,edge gluing",
+        "failures": "Full vertex/face,Lorentzian,matter measure not built",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "analytic Y tensor I; prior rational Y checker retained",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained Euclidean Y edge tensor identity on native fibre",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to EPRL and alternative spin foams map",
+        "preserved_invariants": "Gram isometry,diagonal covariance,edge gluing",
+        "failures": "Full vertex/face,Lorentzian,matter measure not built",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "analytic Y tensor I; prior rational Y checker retained",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained Euclidean Y edge tensor identity on native fibre",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to EPRL and alternative spin foams map",
+        "preserved_invariants": "Gram isometry,diagonal covariance,edge gluing",
+        "failures": "Full vertex/face,Lorentzian,matter measure not built",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "analytic Y tensor I; prior rational Y checker retained",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained Euclidean Y edge tensor identity on native fibre",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to EPRL and alternative spin foams map",
+        "preserved_invariants": "Gram isometry,diagonal covariance,edge gluing",
+        "failures": "Full vertex/face,Lorentzian,matter measure not built",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "analytic Y tensor I; prior rational Y checker retained",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained Euclidean Y edge tensor identity on native fibre",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to EPRL and alternative spin foams map",
+        "preserved_invariants": "Gram isometry,diagonal covariance,edge gluing",
+        "failures": "Full vertex/face,Lorentzian,matter measure not built",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "analytic Y tensor I; prior rational Y checker retained",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained Euclidean Y edge tensor identity on native fibre",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to EPRL and alternative spin foams map",
+        "preserved_invariants": "Gram isometry,diagonal covariance,edge gluing",
+        "failures": "Full vertex/face,Lorentzian,matter measure not built",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "analytic Y tensor I; prior rational Y checker retained",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "TGFT-RG": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Specified4-real-mode sextic radial projection; NOT32/512-mode matter flow",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to TGFT-RG map",
+        "preserved_invariants": "Exact beta/Jacobian; fixedpoint/stability classification",
+        "failures": "Generated octic nonzero; no controlled full-flow closure",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "registered sextic jet; Hessian inverse-series/dual oracle",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Specified4-real-mode sextic radial projection; NOT32/512-mode matter flow",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to TGFT-RG map",
+        "preserved_invariants": "Exact beta/Jacobian; fixedpoint/stability classification",
+        "failures": "Generated octic nonzero; no controlled full-flow closure",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "registered sextic jet; Hessian inverse-series/dual oracle",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Specified4-real-mode sextic radial projection; NOT32/512-mode matter flow",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to TGFT-RG map",
+        "preserved_invariants": "Exact beta/Jacobian; fixedpoint/stability classification",
+        "failures": "Generated octic nonzero; no controlled full-flow closure",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "registered sextic jet; Hessian inverse-series/dual oracle",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Specified4-real-mode sextic radial projection; NOT32/512-mode matter flow",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to TGFT-RG map",
+        "preserved_invariants": "Exact beta/Jacobian; fixedpoint/stability classification",
+        "failures": "Generated octic nonzero; no controlled full-flow closure",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "registered sextic jet; Hessian inverse-series/dual oracle",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Specified4-real-mode sextic radial projection; NOT32/512-mode matter flow",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to TGFT-RG map",
+        "preserved_invariants": "Exact beta/Jacobian; fixedpoint/stability classification",
+        "failures": "Generated octic nonzero; no controlled full-flow closure",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "registered sextic jet; Hessian inverse-series/dual oracle",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Specified4-real-mode sextic radial projection; NOT32/512-mode matter flow",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to TGFT-RG map",
+        "preserved_invariants": "Exact beta/Jacobian; fixedpoint/stability classification",
+        "failures": "Generated octic nonzero; no controlled full-flow closure",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "registered sextic jet; Hessian inverse-series/dual oracle",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "AS": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Necessary positive-time stability similarity contract",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to AS map",
+        "preserved_invariants": "Stable/unstable dimensions and eigenvalue ratios",
+        "failures": "No actual physical AS beta/regulator/Hessian/observable map",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "analytic contract; no equivalence API",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Necessary positive-time stability similarity contract",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to AS map",
+        "preserved_invariants": "Stable/unstable dimensions and eigenvalue ratios",
+        "failures": "No actual physical AS beta/regulator/Hessian/observable map",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "analytic contract; no equivalence API",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Necessary positive-time stability similarity contract",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to AS map",
+        "preserved_invariants": "Stable/unstable dimensions and eigenvalue ratios",
+        "failures": "No actual physical AS beta/regulator/Hessian/observable map",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "analytic contract; no equivalence API",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Necessary positive-time stability similarity contract",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to AS map",
+        "preserved_invariants": "Stable/unstable dimensions and eigenvalue ratios",
+        "failures": "No actual physical AS beta/regulator/Hessian/observable map",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "analytic contract; no equivalence API",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Necessary positive-time stability similarity contract",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to AS map",
+        "preserved_invariants": "Stable/unstable dimensions and eigenvalue ratios",
+        "failures": "No actual physical AS beta/regulator/Hessian/observable map",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "analytic contract; no equivalence API",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Necessary positive-time stability similarity contract",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to AS map",
+        "preserved_invariants": "Stable/unstable dimensions and eigenvalue ratios",
+        "failures": "No actual physical AS beta/regulator/Hessian/observable map",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "analytic contract; no equivalence API",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "Bahr-Steinhaus": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "K_u tensor native identity; K_u K_v=K_uv",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to Bahr-Steinhaus map",
+        "preserved_invariants": "Normalized boundary composition and C3",
+        "failures": "Finite gauge kernel not gravitational Bahr-Steinhaus bulk flow",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "analytic tensor identity; prior kernel checker",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "K_u tensor native identity; K_u K_v=K_uv",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to Bahr-Steinhaus map",
+        "preserved_invariants": "Normalized boundary composition and C3",
+        "failures": "Finite gauge kernel not gravitational Bahr-Steinhaus bulk flow",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "analytic tensor identity; prior kernel checker",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "K_u tensor native identity; K_u K_v=K_uv",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to Bahr-Steinhaus map",
+        "preserved_invariants": "Normalized boundary composition and C3",
+        "failures": "Finite gauge kernel not gravitational Bahr-Steinhaus bulk flow",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "analytic tensor identity; prior kernel checker",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "K_u tensor native identity; K_u K_v=K_uv",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to Bahr-Steinhaus map",
+        "preserved_invariants": "Normalized boundary composition and C3",
+        "failures": "Finite gauge kernel not gravitational Bahr-Steinhaus bulk flow",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "analytic tensor identity; prior kernel checker",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "K_u tensor native identity; K_u K_v=K_uv",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to Bahr-Steinhaus map",
+        "preserved_invariants": "Normalized boundary composition and C3",
+        "failures": "Finite gauge kernel not gravitational Bahr-Steinhaus bulk flow",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "analytic tensor identity; prior kernel checker",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "K_u tensor native identity; K_u K_v=K_uv",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to Bahr-Steinhaus map",
+        "preserved_invariants": "Normalized boundary composition and C3",
+        "failures": "Finite gauge kernel not gravitational Bahr-Steinhaus bulk flow",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "analytic tensor identity; prior kernel checker",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "general TN": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Explicit W U Wdagger + I-P nonlocal covariant lift",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to general TN map",
+        "preserved_invariants": "Isometry,logical gauge action,trivial discarded gauge anomaly,reducing D when supplied",
+        "failures": "Nonlocal action; physical left/opposite/J/Gamma/domains need explicit extensions",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "exact integer two-node code and covariance checker",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Explicit W U Wdagger + I-P nonlocal covariant lift",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to general TN map",
+        "preserved_invariants": "Isometry,logical gauge action,trivial discarded gauge anomaly,reducing D when supplied",
+        "failures": "Nonlocal action; physical left/opposite/J/Gamma/domains need explicit extensions",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "exact integer two-node code and covariance checker",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Explicit W U Wdagger + I-P nonlocal covariant lift",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to general TN map",
+        "preserved_invariants": "Isometry,logical gauge action,trivial discarded gauge anomaly,reducing D when supplied",
+        "failures": "Nonlocal action; physical left/opposite/J/Gamma/domains need explicit extensions",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "exact integer two-node code and covariance checker",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Explicit W U Wdagger + I-P nonlocal covariant lift",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to general TN map",
+        "preserved_invariants": "Isometry,logical gauge action,trivial discarded gauge anomaly,reducing D when supplied",
+        "failures": "Nonlocal action; physical left/opposite/J/Gamma/domains need explicit extensions",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "exact integer two-node code and covariance checker",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Explicit W U Wdagger + I-P nonlocal covariant lift",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to general TN map",
+        "preserved_invariants": "Isometry,logical gauge action,trivial discarded gauge anomaly,reducing D when supplied",
+        "failures": "Nonlocal action; physical left/opposite/J/Gamma/domains need explicit extensions",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "exact integer two-node code and covariance checker",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Explicit W U Wdagger + I-P nonlocal covariant lift",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to general TN map",
+        "preserved_invariants": "Isometry,logical gauge action,trivial discarded gauge anomaly,reducing D when supplied",
+        "failures": "Nonlocal action; physical left/opposite/J/Gamma/domains need explicit extensions",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "exact integer two-node code and covariance checker",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "HaPPY": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Two six-leg perfect-code vertices,one bond2,nine boundary qubits",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to HaPPY map",
+        "preserved_invariants": "Single-boundary erasure correction and exact isometry",
+        "failures": "Tree graph not hyperbolic tiling/native SM bulk/local continuous action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "integer code construction in test_task091_independent.py",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Two six-leg perfect-code vertices,one bond2,nine boundary qubits",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to HaPPY map",
+        "preserved_invariants": "Single-boundary erasure correction and exact isometry",
+        "failures": "Tree graph not hyperbolic tiling/native SM bulk/local continuous action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "integer code construction in test_task091_independent.py",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Two six-leg perfect-code vertices,one bond2,nine boundary qubits",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to HaPPY map",
+        "preserved_invariants": "Single-boundary erasure correction and exact isometry",
+        "failures": "Tree graph not hyperbolic tiling/native SM bulk/local continuous action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "integer code construction in test_task091_independent.py",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Two six-leg perfect-code vertices,one bond2,nine boundary qubits",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to HaPPY map",
+        "preserved_invariants": "Single-boundary erasure correction and exact isometry",
+        "failures": "Tree graph not hyperbolic tiling/native SM bulk/local continuous action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "integer code construction in test_task091_independent.py",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Two six-leg perfect-code vertices,one bond2,nine boundary qubits",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to HaPPY map",
+        "preserved_invariants": "Single-boundary erasure correction and exact isometry",
+        "failures": "Tree graph not hyperbolic tiling/native SM bulk/local continuous action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "integer code construction in test_task091_independent.py",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Two six-leg perfect-code vertices,one bond2,nine boundary qubits",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to HaPPY map",
+        "preserved_invariants": "Single-boundary erasure correction and exact isometry",
+        "failures": "Tree graph not hyperbolic tiling/native SM bulk/local continuous action",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "integer code construction in test_task091_independent.py",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "EG versus CDT+TN": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Finite entanglement first law and area-rescaling underdetermination",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to EG versus CDT+TN map",
+        "preserved_invariants": "Entropy response for supplied full-rank rho",
+        "failures": "No metric/stress/horizon/area coefficient/Einstein response",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "analytic response theorem; no fake gravity API",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Finite entanglement first law and area-rescaling underdetermination",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to EG versus CDT+TN map",
+        "preserved_invariants": "Entropy response for supplied full-rank rho",
+        "failures": "No metric/stress/horizon/area coefficient/Einstein response",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "analytic response theorem; no fake gravity API",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Finite entanglement first law and area-rescaling underdetermination",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to EG versus CDT+TN map",
+        "preserved_invariants": "Entropy response for supplied full-rank rho",
+        "failures": "No metric/stress/horizon/area coefficient/Einstein response",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "analytic response theorem; no fake gravity API",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Finite entanglement first law and area-rescaling underdetermination",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to EG versus CDT+TN map",
+        "preserved_invariants": "Entropy response for supplied full-rank rho",
+        "failures": "No metric/stress/horizon/area coefficient/Einstein response",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "analytic response theorem; no fake gravity API",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Finite entanglement first law and area-rescaling underdetermination",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to EG versus CDT+TN map",
+        "preserved_invariants": "Entropy response for supplied full-rank rho",
+        "failures": "No metric/stress/horizon/area coefficient/Einstein response",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "analytic response theorem; no fake gravity API",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Finite entanglement first law and area-rescaling underdetermination",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to EG versus CDT+TN map",
+        "preserved_invariants": "Entropy response for supplied full-rank rho",
+        "failures": "No metric/stress/horizon/area coefficient/Einstein response",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "analytic response theorem; no fake gravity API",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "SSM": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Supplied34-state S block;TrD2=4|S|2,TrD4=4|S|4",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to SSM map",
+        "preserved_invariants": "Self-adjoint,J-real,odd,first-order on supplied comparison",
+        "failures": "Native selection,full scalar potential,intersection and continuum incomplete; Task100 self-adjoint selector excludes the Task099 null circle only on a restricted domain and is not physically justified; Task101 proves the five-factor locked intersection is parity-forced singular; Task102 classifies all 63 supplied A6 principal subforms but selects no physical factor set; exact Two-Tier gap m_+ and full minimiser classification remain open",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO; TASK100_PLUS_MATHEMATICAL_RESULTS.md sections 1-3",
+        "implementation": "actual trace/Omega Java tests",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner; native justification of the involution restriction/penalty, exact m_+, full K_+ minimisers, even-active-factor or non-antisymmetric intersection repair, and all six independent physical maps",
+        "task100_plus_status": "CONDITIONAL: native finite selector/parity results, no physical SM derivation"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Supplied34-state S block;TrD2=4|S|2,TrD4=4|S|4",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to SSM map",
+        "preserved_invariants": "Self-adjoint,J-real,odd,first-order on supplied comparison",
+        "failures": "Native selection,full scalar potential,intersection and continuum incomplete; Task100 self-adjoint selector excludes the Task099 null circle only on a restricted domain and is not physically justified; Task101 proves the five-factor locked intersection is parity-forced singular; Task102 classifies all 63 supplied A6 principal subforms but selects no physical factor set; exact Two-Tier gap m_+ and full minimiser classification remain open",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO; TASK100_PLUS_MATHEMATICAL_RESULTS.md sections 1-3",
+        "implementation": "actual trace/Omega Java tests",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner; native justification of the involution restriction/penalty, exact m_+, full K_+ minimisers, even-active-factor or non-antisymmetric intersection repair, and all six independent physical maps",
+        "task100_plus_status": "CONDITIONAL: native finite selector/parity results, no physical SM derivation"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Supplied34-state S block;TrD2=4|S|2,TrD4=4|S|4",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to SSM map",
+        "preserved_invariants": "Self-adjoint,J-real,odd,first-order on supplied comparison",
+        "failures": "Native selection,full scalar potential,intersection and continuum incomplete; Task100 self-adjoint selector excludes the Task099 null circle only on a restricted domain and is not physically justified; Task101 proves the five-factor locked intersection is parity-forced singular; Task102 classifies all 63 supplied A6 principal subforms but selects no physical factor set; exact Two-Tier gap m_+ and full minimiser classification remain open",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO; TASK100_PLUS_MATHEMATICAL_RESULTS.md sections 1-3",
+        "implementation": "actual trace/Omega Java tests",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner; native justification of the involution restriction/penalty, exact m_+, full K_+ minimisers, even-active-factor or non-antisymmetric intersection repair, and all six independent physical maps",
+        "task100_plus_status": "CONDITIONAL: native finite selector/parity results, no physical SM derivation"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Supplied34-state S block;TrD2=4|S|2,TrD4=4|S|4",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to SSM map",
+        "preserved_invariants": "Self-adjoint,J-real,odd,first-order on supplied comparison",
+        "failures": "Native selection,full scalar potential,intersection and continuum incomplete; Task100 self-adjoint selector excludes the Task099 null circle only on a restricted domain and is not physically justified; Task101 proves the five-factor locked intersection is parity-forced singular; Task102 classifies all 63 supplied A6 principal subforms but selects no physical factor set; exact Two-Tier gap m_+ and full minimiser classification remain open",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER; TASK100_PLUS_MATHEMATICAL_RESULTS.md sections 1-3",
+        "implementation": "actual trace/Omega Java tests",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner; native justification of the involution restriction/penalty, exact m_+, full K_+ minimisers, even-active-factor or non-antisymmetric intersection repair, and all six independent physical maps",
+        "task100_plus_status": "CONDITIONAL: native finite selector/parity results, no physical SM derivation"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Supplied34-state S block;TrD2=4|S|2,TrD4=4|S|4",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to SSM map",
+        "preserved_invariants": "Self-adjoint,J-real,odd,first-order on supplied comparison",
+        "failures": "Native selection,full scalar potential,intersection and continuum incomplete; Task100 self-adjoint selector excludes the Task099 null circle only on a restricted domain and is not physically justified; Task101 proves the five-factor locked intersection is parity-forced singular; Task102 classifies all 63 supplied A6 principal subforms but selects no physical factor set; exact Two-Tier gap m_+ and full minimiser classification remain open",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER; TASK100_PLUS_MATHEMATICAL_RESULTS.md sections 1-3",
+        "implementation": "actual trace/Omega Java tests",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner; native justification of the involution restriction/penalty, exact m_+, full K_+ minimisers, even-active-factor or non-antisymmetric intersection repair, and all six independent physical maps",
+        "task100_plus_status": "CONDITIONAL: native finite selector/parity results, no physical SM derivation"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Supplied34-state S block;TrD2=4|S|2,TrD4=4|S|4",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to SSM map",
+        "preserved_invariants": "Self-adjoint,J-real,odd,first-order on supplied comparison",
+        "failures": "Native selection,full scalar potential,intersection and continuum incomplete; Task100 self-adjoint selector excludes the Task099 null circle only on a restricted domain and is not physically justified; Task101 proves the five-factor locked intersection is parity-forced singular; Task102 classifies all 63 supplied A6 principal subforms but selects no physical factor set; exact Two-Tier gap m_+ and full minimiser classification remain open",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER; TASK100_PLUS_MATHEMATICAL_RESULTS.md sections 1-3",
+        "implementation": "actual trace/Omega Java tests",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner; native justification of the involution restriction/penalty, exact m_+, full K_+ minimisers, even-active-factor or non-antisymmetric intersection repair, and all six independent physical maps",
+        "task100_plus_status": "CONDITIONAL: native finite selector/parity results, no physical SM derivation"
+      }
+    },
+    "LGT/overlap": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained GW/phase controls;positive seesaw kinetic normalization",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to LGT/overlap map",
+        "preserved_invariants": "Determinant phase retained at thresholds",
+        "failures": "No selected links/chiral measure/strongCP protection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "old negative controls plus analytic threshold bound",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained GW/phase controls;positive seesaw kinetic normalization",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to LGT/overlap map",
+        "preserved_invariants": "Determinant phase retained at thresholds",
+        "failures": "No selected links/chiral measure/strongCP protection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "old negative controls plus analytic threshold bound",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained GW/phase controls;positive seesaw kinetic normalization",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to LGT/overlap map",
+        "preserved_invariants": "Determinant phase retained at thresholds",
+        "failures": "No selected links/chiral measure/strongCP protection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "old negative controls plus analytic threshold bound",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained GW/phase controls;positive seesaw kinetic normalization",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to LGT/overlap map",
+        "preserved_invariants": "Determinant phase retained at thresholds",
+        "failures": "No selected links/chiral measure/strongCP protection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "old negative controls plus analytic threshold bound",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained GW/phase controls;positive seesaw kinetic normalization",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to LGT/overlap map",
+        "preserved_invariants": "Determinant phase retained at thresholds",
+        "failures": "No selected links/chiral measure/strongCP protection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "old negative controls plus analytic threshold bound",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Retained GW/phase controls;positive seesaw kinetic normalization",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to LGT/overlap map",
+        "preserved_invariants": "Determinant phase retained at thresholds",
+        "failures": "No selected links/chiral measure/strongCP protection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "old negative controls plus analytic threshold bound",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "RVM": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Pressure-inclusive first laws and specified two-reservoir exchange",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to RVM map",
+        "preserved_invariants": "Total energy at fixed volume,positive simplex,exact attractor",
+        "failures": "No native nu/bulk C0/physical clock/expanding gravitational law",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "analytic2x2 dynamics and exact rational control",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Pressure-inclusive first laws and specified two-reservoir exchange",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to RVM map",
+        "preserved_invariants": "Total energy at fixed volume,positive simplex,exact attractor",
+        "failures": "No native nu/bulk C0/physical clock/expanding gravitational law",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "analytic2x2 dynamics and exact rational control",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Pressure-inclusive first laws and specified two-reservoir exchange",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to RVM map",
+        "preserved_invariants": "Total energy at fixed volume,positive simplex,exact attractor",
+        "failures": "No native nu/bulk C0/physical clock/expanding gravitational law",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "analytic2x2 dynamics and exact rational control",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Pressure-inclusive first laws and specified two-reservoir exchange",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to RVM map",
+        "preserved_invariants": "Total energy at fixed volume,positive simplex,exact attractor",
+        "failures": "No native nu/bulk C0/physical clock/expanding gravitational law",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "analytic2x2 dynamics and exact rational control",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Pressure-inclusive first laws and specified two-reservoir exchange",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to RVM map",
+        "preserved_invariants": "Total energy at fixed volume,positive simplex,exact attractor",
+        "failures": "No native nu/bulk C0/physical clock/expanding gravitational law",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "analytic2x2 dynamics and exact rational control",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Pressure-inclusive first laws and specified two-reservoir exchange",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to RVM map",
+        "preserved_invariants": "Total energy at fixed volume,positive simplex,exact attractor",
+        "failures": "No native nu/bulk C0/physical clock/expanding gravitational law",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "analytic2x2 dynamics and exact rational control",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "AQN/PQ/QCD": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Conditional surface/Coulomb equal-fragment fission threshold",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to AQN/PQ/QCD map",
+        "preserved_invariants": "Conserved suppliedQ,explicit energy comparison",
+        "failures": "Colour/PQ/confinement/wall potential and charges not selected",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "independent energy-threshold controls",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Conditional surface/Coulomb equal-fragment fission threshold",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to AQN/PQ/QCD map",
+        "preserved_invariants": "Conserved suppliedQ,explicit energy comparison",
+        "failures": "Colour/PQ/confinement/wall potential and charges not selected",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "independent energy-threshold controls",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Conditional surface/Coulomb equal-fragment fission threshold",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to AQN/PQ/QCD map",
+        "preserved_invariants": "Conserved suppliedQ,explicit energy comparison",
+        "failures": "Colour/PQ/confinement/wall potential and charges not selected",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "independent energy-threshold controls",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Conditional surface/Coulomb equal-fragment fission threshold",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to AQN/PQ/QCD map",
+        "preserved_invariants": "Conserved suppliedQ,explicit energy comparison",
+        "failures": "Colour/PQ/confinement/wall potential and charges not selected",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "independent energy-threshold controls",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Conditional surface/Coulomb equal-fragment fission threshold",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to AQN/PQ/QCD map",
+        "preserved_invariants": "Conserved suppliedQ,explicit energy comparison",
+        "failures": "Colour/PQ/confinement/wall potential and charges not selected",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "independent energy-threshold controls",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Conditional surface/Coulomb equal-fragment fission threshold",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to AQN/PQ/QCD map",
+        "preserved_invariants": "Conserved suppliedQ,explicit energy comparison",
+        "failures": "Colour/PQ/confinement/wall potential and charges not selected",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "independent energy-threshold controls",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "optional DCN(k>4)": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Only conditional charge/interface stability constraints;undefined sector not invented",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to optional DCN(k>4) map",
+        "preserved_invariants": "No arbitrary anomaly-repair species added",
+        "failures": "Authoritative native sector/charges/dynamics absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "NO new physical sector/API",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Only conditional charge/interface stability constraints;undefined sector not invented",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to optional DCN(k>4) map",
+        "preserved_invariants": "No arbitrary anomaly-repair species added",
+        "failures": "Authoritative native sector/charges/dynamics absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "NO new physical sector/API",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Only conditional charge/interface stability constraints;undefined sector not invented",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to optional DCN(k>4) map",
+        "preserved_invariants": "No arbitrary anomaly-repair species added",
+        "failures": "Authoritative native sector/charges/dynamics absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "NO new physical sector/API",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Only conditional charge/interface stability constraints;undefined sector not invented",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to optional DCN(k>4) map",
+        "preserved_invariants": "No arbitrary anomaly-repair species added",
+        "failures": "Authoritative native sector/charges/dynamics absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "NO new physical sector/API",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Only conditional charge/interface stability constraints;undefined sector not invented",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to optional DCN(k>4) map",
+        "preserved_invariants": "No arbitrary anomaly-repair species added",
+        "failures": "Authoritative native sector/charges/dynamics absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "NO new physical sector/API",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Only conditional charge/interface stability constraints;undefined sector not invented",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to optional DCN(k>4) map",
+        "preserved_invariants": "No arbitrary anomaly-repair species added",
+        "failures": "Authoritative native sector/charges/dynamics absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "NO new physical sector/API",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "Dark-Cone": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Actual2x2 mixed scalar principal symbol",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to Dark-Cone map",
+        "preserved_invariants": "Common-time positivity and explicit Loewner no-FTL bound",
+        "failures": "Kinetic mixing may widen visible cone; no native effective metrics",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "exact determinant/numerical characteristic negative control",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Actual2x2 mixed scalar principal symbol",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to Dark-Cone map",
+        "preserved_invariants": "Common-time positivity and explicit Loewner no-FTL bound",
+        "failures": "Kinetic mixing may widen visible cone; no native effective metrics",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "exact determinant/numerical characteristic negative control",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Actual2x2 mixed scalar principal symbol",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to Dark-Cone map",
+        "preserved_invariants": "Common-time positivity and explicit Loewner no-FTL bound",
+        "failures": "Kinetic mixing may widen visible cone; no native effective metrics",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "exact determinant/numerical characteristic negative control",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Actual2x2 mixed scalar principal symbol",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to Dark-Cone map",
+        "preserved_invariants": "Common-time positivity and explicit Loewner no-FTL bound",
+        "failures": "Kinetic mixing may widen visible cone; no native effective metrics",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "exact determinant/numerical characteristic negative control",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Actual2x2 mixed scalar principal symbol",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to Dark-Cone map",
+        "preserved_invariants": "Common-time positivity and explicit Loewner no-FTL bound",
+        "failures": "Kinetic mixing may widen visible cone; no native effective metrics",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "exact determinant/numerical characteristic negative control",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Actual2x2 mixed scalar principal symbol",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to Dark-Cone map",
+        "preserved_invariants": "Common-time positivity and explicit Loewner no-FTL bound",
+        "failures": "Kinetic mixing may widen visible cone; no native effective metrics",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "exact determinant/numerical characteristic negative control",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "evaporation versus eternal attractor": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Fixed-volume exchange a>0,b>=0,exact stationary fraction",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to evaporation versus eternal attractor map",
+        "preserved_invariants": "Positive invariant set,total energy,basin",
+        "failures": "Return rate/model supplied;no smooth-conjugacy endpoint selection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "analytic invariant-set/eigenvalue theorem",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Fixed-volume exchange a>0,b>=0,exact stationary fraction",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to evaporation versus eternal attractor map",
+        "preserved_invariants": "Positive invariant set,total energy,basin",
+        "failures": "Return rate/model supplied;no smooth-conjugacy endpoint selection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "analytic invariant-set/eigenvalue theorem",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Fixed-volume exchange a>0,b>=0,exact stationary fraction",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to evaporation versus eternal attractor map",
+        "preserved_invariants": "Positive invariant set,total energy,basin",
+        "failures": "Return rate/model supplied;no smooth-conjugacy endpoint selection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "analytic invariant-set/eigenvalue theorem",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Fixed-volume exchange a>0,b>=0,exact stationary fraction",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to evaporation versus eternal attractor map",
+        "preserved_invariants": "Positive invariant set,total energy,basin",
+        "failures": "Return rate/model supplied;no smooth-conjugacy endpoint selection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "analytic invariant-set/eigenvalue theorem",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Fixed-volume exchange a>0,b>=0,exact stationary fraction",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to evaporation versus eternal attractor map",
+        "preserved_invariants": "Positive invariant set,total energy,basin",
+        "failures": "Return rate/model supplied;no smooth-conjugacy endpoint selection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "analytic invariant-set/eigenvalue theorem",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Fixed-volume exchange a>0,b>=0,exact stationary fraction",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to evaporation versus eternal attractor map",
+        "preserved_invariants": "Positive invariant set,total energy,basin",
+        "failures": "Return rate/model supplied;no smooth-conjugacy endpoint selection",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "analytic invariant-set/eigenvalue theorem",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    },
+    "geometry/shape/compactification": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "actual_object": "Radial nonconstant volume-Weyl Hessian;quadrupole response;axis Rayleigh Hessian",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to geometry/shape/compactification map",
+        "preserved_invariants": "Correct volume derivative,mode stability,parity degeneracy",
+        "failures": "Actual native stress,Weyl metric,occupancy correlation,spin endpoint domains absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and DAO",
+        "implementation": "analytic restricted shape theorem and rational controls",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "actual_object": "Radial nonconstant volume-Weyl Hessian;quadrupole response;axis Rayleigh Hessian",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to geometry/shape/compactification map",
+        "preserved_invariants": "Correct volume derivative,mode stability,parity degeneracy",
+        "failures": "Actual native stress,Weyl metric,occupancy correlation,spin endpoint domains absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and DAO",
+        "implementation": "analytic restricted shape theorem and rational controls",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "actual_object": "Radial nonconstant volume-Weyl Hessian;quadrupole response;axis Rayleigh Hessian",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to geometry/shape/compactification map",
+        "preserved_invariants": "Correct volume derivative,mode stability,parity degeneracy",
+        "failures": "Actual native stress,Weyl metric,occupancy correlation,spin endpoint domains absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and DAO",
+        "implementation": "analytic restricted shape theorem and rational controls",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual DAO module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "actual_object": "Radial nonconstant volume-Weyl Hessian;quadrupole response;axis Rayleigh Hessian",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical triangulation spin/frame/refinement boundary to geometry/shape/compactification map",
+        "preserved_invariants": "Correct volume derivative,mode stability,parity degeneracy",
+        "failures": "Actual native stress,Weyl metric,occupancy correlation,spin endpoint domains absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CDT and TWO_TIER",
+        "implementation": "analytic restricted shape theorem and rational controls",
+        "remaining_dependencies": "triangulation spin/frame/refinement boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "actual_object": "Radial nonconstant volume-Weyl Hessian;quadrupole response;axis Rayleigh Hessian",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical independent order-spin/domain boundary,not CDT foliation to geometry/shape/compactification map",
+        "preserved_invariants": "Correct volume derivative,mode stability,parity degeneracy",
+        "failures": "Actual native stress,Weyl metric,occupancy correlation,spin endpoint domains absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CST and TWO_TIER",
+        "implementation": "analytic restricted shape theorem and rational controls",
+        "remaining_dependencies": "independent order-spin/domain boundary,not CDT foliation; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "actual_object": "Radial nonconstant volume-Weyl Hessian;quadrupole response;axis Rayleigh Hessian",
+        "actual_map": "Internal supplied-object maps stated above ONLY; no physical measure-spin ranges with rank/gap control and infinite-H boundary to geometry/shape/compactification map",
+        "preserved_invariants": "Correct volume derivative,mode stability,parity degeneracy",
+        "failures": "Actual native stress,Weyl metric,occupancy correlation,spin endpoint domains absent",
+        "mathematical_evidence": "TASK091_PLUS_MATHEMATICAL_RESULTS.md; separate hypotheses for CFS and TWO_TIER",
+        "implementation": "analytic restricted shape theorem and rational controls",
+        "remaining_dependencies": "measure-spin ranges with rank/gap control and infinite-H boundary; actual TWO_TIER module/product,involution,J,Gamma,D,observables,anomaly complement,dynamics and continuum intertwiner"
+      }
+    }
+  },
+  "completed_physical_layer_substitutions": 0,
+  "input_head": "413c5a3805a7825015f29f8a4657b9d8c49f6056",
+  "task_range": [
+    100,
+    102
+  ],
+  "task100_plus": {
+    "task": "TASK100_PLUS",
+    "task_range": [
+      100,
+      102
+    ],
+    "input_head": "413c5a3805a7825015f29f8a4657b9d8c49f6056",
+    "parent_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+    "uncommitted_extension": true,
+    "sm_derived": false,
+    "headline": "Native involution selector, odd-factor parity, factor-subset classification; physical SM not derived."
+  },
+  "task100_plus_layer_updates": {
+    "updated_layers": [
+      "SSM"
+    ],
+    "unchanged_layers": [
+      "GFT",
+      "EPRL and alternative spin foams",
+      "TGFT-RG",
+      "AS",
+      "Bahr-Steinhaus",
+      "general TN",
+      "HaPPY",
+      "EG versus CDT+TN",
+      "LGT/overlap",
+      "RVM",
+      "AQN/PQ/QCD",
+      "optional DCN(k>4)",
+      "Dark-Cone",
+      "evaporation versus eternal attractor",
+      "geometry/shape/compactification"
+    ],
+    "note": "Task100-102 add a native involution selector, an odd-factor parity theorem and a finite factor-subset classification. They change the SSM/native-intersection cells only; all other physical layers retain their prior Tasks091-099 status and dependencies. No new physical layer map is claimed."
+  }
+}
