@@ -100,6 +100,21 @@ def exact_rank(rows):
     return rank
 
 
+
+def _exact_rank_q(rows):
+    from fractions import Fraction as Fr
+    A = [[Fr(int(x)) for x in r] for r in rows]; r = 0
+    for c in range(len(A[0]) if A else 0):
+        p = next((i for i in range(r, len(A)) if A[i][c] != 0), None)
+        if p is None: continue
+        A[r], A[p] = A[p], A[r]
+        for i in range(len(A)):
+            if i != r and A[i][c] != 0:
+                f = A[i][c] / A[r][c]; A[i] = [a - f * b for a, b in zip(A[i], A[r])]
+        r += 1
+    return r
+
+
 class Task103TraceForm(unittest.TestCase):
     def test_dixon_identity_on_random_rational_elements(self):
         random.seed(103)
@@ -224,7 +239,8 @@ class Task106Centraliser(unittest.TestCase):
         A = np.array([(g @ J - J @ g).ravel() for g in self.gens], dtype=np.int64).T
         nz = np.nonzero(np.any(A != 0, axis=1))[0]; A = A[nz]
         r1 = rank_mod_p(A, 1000003); r2 = rank_mod_p(A, 998244353)
-        rf = np.linalg.matrix_rank(A.astype(float))
+        G = A.T.astype(object) @ A.astype(object)      # exact integer Gram matrix; rank(A) = rank(A^T A) over Q
+        rf = _exact_rank_q(G.tolist())                   # session 16 audit: was float matrix_rank
         self.assertEqual(r1, r2); self.assertEqual(r1, rf)
         return 36 - r1, J
 
@@ -262,6 +278,8 @@ class Task106Centraliser(unittest.TestCase):
         y2 = np.round(np.linalg.eigvalsh(-(Y @ Y)) / np.min(np.linalg.eigvalsh(-(Y @ Y))), 6)
         vals, cnt = np.unique(y2, return_counts=True)
         self.assertEqual(list(vals), [1.0, 9.0]); self.assertEqual(list(cnt), [96, 32])
+        # NUMERICAL (P1): su3 here comes from a float Killing-form eigendecomposition; the exact colour kernel
+        # is certified natively (Java exact tests). This float rank is evidence only, not a certificate.
         colour_kernel = 128 - np.linalg.matrix_rank(np.vstack(su3), tol=1e-8)
         self.assertEqual(colour_kernel, 32)
         H = J @ Y

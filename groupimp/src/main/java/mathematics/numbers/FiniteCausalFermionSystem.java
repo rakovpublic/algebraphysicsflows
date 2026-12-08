@@ -828,4 +828,22 @@ public final class FiniteCausalFermionSystem implements Serializable {
     static List<Rational> weightsOf(Rational... values) {
         return Collections.unmodifiableList(Arrays.asList(values));
     }
+    /** Session 16, Tasks142/143/145 (P3,P6): MIRROR-MIXTURE ENERGY GAP of the actual n=1 Hermitian measure.
+     * For any quadratic functional F(rho)=iint K drho drho: F((rho+conj rho)/2) = F(rho)/2+F(conj rho)/2 - Q_F/4 with
+     * Q_F = iint K d(rho-conj rho)^2 = 2F(rho)+2F(conj rho)-4F(mix). Since L and |xy|^2 are conjugation invariant
+     * (spectrum of conj(x)conj(y) is the conjugate spectrum), F(conj rho)=F(rho) for EVERY spin dimension.
+     * Lemma (P4): at a global minimiser rho with feasible mixture, Q_S >= 0, and the minimiser is ENERGETICALLY chiral
+     * (strict Z2 breaking) iff Q_S(rho-conj rho) > 0. Rows: [S, S(conj), S(mix), Q_S, flag S=S(conj)];
+     * [B, B(conj), B(mix), Q_B, flag B=B(conj)]. */
+    public RationalMatrix hermitianMirrorEnergyGap() {
+        FiniteCausalFermionSystem c=hermitianComplexConjugate();
+        List<ComplexRationalMatrix> xs=new ArrayList<>(); List<Rational> ws=new ArrayList<>();
+        for(int k=0;k<size();k++) { xs.add(hermitianOperator(k)); ws.add(weight(k).divide(Rational.of(2))); }
+        for(int k=0;k<c.size();k++) { xs.add(c.hermitianOperator(k)); ws.add(c.weight(k).divide(Rational.of(2))); }
+        FiniteCausalFermionSystem mix=ofHermitian(xs,ws);
+        Rational s=action(),sc=c.action(),sm=mix.action(),b=boundednessFunctional(),bc=c.boundednessFunctional(),bm=mix.boundednessFunctional(),two=Rational.of(2),four=Rational.of(4);
+        return new RationalMatrix(new Rational[][]{
+            {s,sc,sm,s.multiply(two).add(sc.multiply(two)).subtract(sm.multiply(four)),s.equals(sc)?Rational.ONE:Rational.ZERO},
+            {b,bc,bm,b.multiply(two).add(bc.multiply(two)).subtract(bm.multiply(four)),b.equals(bc)?Rational.ONE:Rational.ZERO}});
+    }
 }

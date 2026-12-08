@@ -226,4 +226,40 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> octonionComplexStructurePencil(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-complex-structure-pencil");
     }
+    /** Task123 facade: [periodic 0/1, layers...]; primal+dual doubled Kaehler-Dirac complex and Hodge grading (index identically 0). */
+    public static IAlgebraFlow<RationalMatrix> cdtDoubledHodgeKahlerDiracCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-doubled-hodge-kahler-dirac-certificate");
+    }
+    /** Task124/127/128 facade: [m,q,s,periodic,layers...]; exact Z4-gauged Ginsparg-Wilson/overlap indices via Sylvester inertia. */
+    public static IAlgebraFlow<RationalMatrix> cdtGaugedOverlapIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-gauged-overlap-index-certificate");
+    }
+    /** Task125 facade: [d], d=2,3; causal-type fibre index law under CDT foliation-preserving moves. */
+    public static IAlgebraFlow<RationalMatrix> cdtFoliatedMoveIndexLaw(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-foliated-move-index-law");
+    }
+    /** Task125 facade: [m_v,m_s,m_t,m21,m12,periodic,layers...]; typed-fibre index on an actual strip. */
+    public static IAlgebraFlow<RationalMatrix> cdtTypedFibreIndex(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-typed-fibre-index");
+    }
+    /** Task126 facade: [r,periodic,layers...]; support-radius-r commutant/anticommutant versus native word span. */
+    public static IAlgebraFlow<RationalMatrix> cdtRangeChiralityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-range-chirality-certificate");
+    }
+    /** Task137 facade: [q,s,periodic,layers...]; exact tr D_U^2, tr D_U^4 and the induced Wilson plaquette action. */
+    public static IAlgebraFlow<RationalMatrix> cdtGaugedWilsonTraceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-gauged-wilson-trace-certificate");
+    }
+    /** Task140/141 facade: [N_max<=8]; exact Pauli-Jordan Pfaffian distribution over random 2D orders. */
+    public static IAlgebraFlow<RationalMatrix> cstPauliJordanPfaffianDistribution(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-pauli-jordan-pfaffian-distribution");
+    }
+    /** Task129/131/132 facade: [copies]; su(3)-centraliser on O(Q)^n (DA/O only). */
+    public static IAlgebraFlow<RationalMatrix> octonionColourCentraliserCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-colour-centraliser-certificate");
+    }
+    /** Task142/143/145 facade: mirror-mixture energy gap Q_S, Q_B of an n=1 Hermitian CFS measure. */
+    public static IAlgebraFlow<RationalMatrix> hermitianMirrorEnergyGap(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-mirror-energy-gap");
+    }
 }

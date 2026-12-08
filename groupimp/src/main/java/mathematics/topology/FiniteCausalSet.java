@@ -365,4 +365,57 @@ public final class FiniteCausalSet implements Serializable {
     public void setDynamicsRule(BiFunction<Integer, Integer, Integer> rule) {
         // Placeholder for future dynamics rules
     }
+    // ===================== Session 16 (Tasks140/141): Pauli-Jordan / Johnston Z2 index on 2D orders =====================
+    /** Skew Pauli-Jordan matrix A=C-C^T, C the causal matrix (C_xy=1 iff x precedes y). In 1+1 dimensions
+     * Johnston's retarded propagator is K_R=C/2, so i Delta = i(K_R-K_A) = (i/2) A. */
+    public mathematics.linear.RationalMatrix pauliJordanSkewMatrix() {
+        Rational[][] a=new Rational[size][size];
+        for(int i=0;i<size;i++) for(int j=0;j<size;j++) a[i][j]=precedes(i,j)?Rational.ONE:(precedes(j,i)?Rational.of(-1):Rational.ZERO);
+        return new mathematics.linear.RationalMatrix(a);
+    }
+    /** Exact Pfaffian of A (0 for odd size): the Z2 class-D index candidate sign Pf(i Delta). Recursive skew Schur
+     * complement Pf(A)=a_{01} Pf(A_22 - A_21 A_11^{-1} A_12) with a pivot swap (sign change). */
+    public Rational pauliJordanPfaffian() { return skewPfaffian(pauliJordanSkewMatrix()); }
+    public static Rational skewPfaffian(mathematics.linear.RationalMatrix m) {
+        int n=m.rows(); if(n%2==1) return Rational.ZERO;
+        Rational[][] a=new Rational[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) a[i][j]=m.get(i,j);
+        Rational pf=Rational.ONE;
+        for(int k=0;k<n;k+=2) {
+            int p=-1; for(int j=k+1;j<n;j++) if(a[k][j].signum()!=0) { p=j; break; }
+            if(p<0) return Rational.ZERO;
+            if(p!=k+1) { Rational[] t=a[p]; a[p]=a[k+1]; a[k+1]=t; for(Rational[] r:a) { Rational x=r[p]; r[p]=r[k+1]; r[k+1]=x; } pf=pf.negate(); }
+            Rational piv=a[k][k+1]; pf=pf.multiply(piv);
+            for(int i=k+2;i<n;i++) for(int j=k+2;j<n;j++) {
+                Rational corr=a[i][k+1].multiply(a[k][j]).subtract(a[i][k].multiply(a[k+1][j]));
+                if(corr.signum()!=0) a[i][j]=a[i][j].subtract(corr.divide(piv)); }
+        }
+        return pf;
+    }
+    /** Task140/141 (P2 exact enumeration, N<=8): distribution of Pf(A) and dim ker A over ALL N! uniformly random 2D orders.
+     * Rows [N, #Pf=+1, #Pf=-1, #Pf=0, E Pf, E dim ker A, flag E Pf = 2^{-N/2} (even N; E Pf = 0 for odd N),
+     *       flag P(Pf != 0) = 2/(N+2) (even N; = 0 for odd N), flag Pf in {-1,0,1} for every order].
+     * Theorem T140.1 (P4): E Pf = 2^{-N/2} for even N (each perfect matching survives iff its N/2 disjoint pairs are all
+     * increasing, probability 2^{-N/2} independently, and the all-ones Pfaffian is 1). P(invertible)=2/(N+2) is a P2 conjecture. */
+    public static mathematics.linear.RationalMatrix pauliJordanPfaffianDistribution(int nMax) {
+        if(nMax<1 || nMax>8) throw new IllegalArgumentException("1<=N<=8");
+        Rational[][] out=new Rational[nMax][9];
+        for(int n=1;n<=nMax;n++) {
+            long[] c=new long[3]; long kerSum=0,total=0; boolean unit=true;
+            int[] p=new int[n]; for(int i=0;i<n;i++) p[i]=i;
+            do { FiniteCausalSet s=twoDimensionalOrder(p); mathematics.linear.RationalMatrix a=s.pauliJordanSkewMatrix(); Rational pf=skewPfaffian(a);
+                 if(pf.equals(Rational.ONE)) c[0]++; else if(pf.equals(Rational.of(-1))) c[1]++; else if(pf.signum()==0) c[2]++; else unit=false;
+                 kerSum+=(pf.signum()!=0)?0:(n-a.rank()); total++;
+            } while(nextPermutation(p));
+            Rational ePf=Rational.of(c[0]-c[1],total),eKer=Rational.of(kerSum,total);
+            boolean mean=n%2==0?ePf.equals(new Rational(java.math.BigInteger.ONE,java.math.BigInteger.valueOf(2).pow(n/2))):ePf.signum()==0;
+            boolean inv=n%2==0?Rational.of(c[0]+c[1],total).equals(Rational.of(2,n+2)):(c[0]+c[1]==0);
+            out[n-1]=new Rational[]{Rational.of(n),Rational.of(c[0]),Rational.of(c[1]),Rational.of(c[2]),ePf,eKer,mean?Rational.ONE:Rational.ZERO,inv?Rational.ONE:Rational.ZERO,unit?Rational.ONE:Rational.ZERO};
+        }
+        return new mathematics.linear.RationalMatrix(out);
+    }
+    private static boolean nextPermutation(int[] p) {
+        int i=p.length-2; while(i>=0 && p[i]>=p[i+1]) i--; if(i<0) return false;
+        int j=p.length-1; while(p[j]<=p[i]) j--; int t=p[i]; p[i]=p[j]; p[j]=t;
+        for(int a=i+1,b=p.length-1;a<b;a++,b--) { t=p[a]; p[a]=p[b]; p[b]=t; } return true;
+    }
 }

@@ -109,6 +109,22 @@ def dirac(layers, periodic):
     return D, G, (V, E, Fc)
 
 
+def exact_rank(rows):
+    """Exact rank over Q by Fraction Gaussian elimination (session 16 audit: replaces float matrix_rank)."""
+    A = [[F(x) for x in r] for r in rows]; r = 0
+    if not A: return 0
+    for c in range(len(A[0])):
+        p = next((i for i in range(r, len(A)) if A[i][c] != 0), None)
+        if p is None: continue
+        A[r], A[p] = A[p], A[r]
+        for i in range(len(A)):
+            if i != r and A[i][c] != 0:
+                f = A[i][c] / A[r][c]; A[i] = [a - f * b for a, b in zip(A[i], A[r])]
+        r += 1
+        if r == len(A): break
+    return r
+
+
 def supported(D, support, sign):
     N = D.shape[0]; var = sorted(support); ix = {p: k for k, p in enumerate(var)}; rows = []
     for a in range(N):
@@ -133,7 +149,7 @@ def task119(layers, periodic):
     def coords(X): return [X[i, j] for (i, j) in var]
     anti = [coords(G), coords(G @ D), coords(Y)]
     comm = [coords(np.eye(N, dtype=np.int64)), coords(D), coords(G @ Y)]
-    rk = lambda rows: np.linalg.matrix_rank(np.array([[float(x) for x in r] for r in rows]))
+    rk = exact_rank  # session 16: exact rational rank (was numpy.linalg.matrix_rank on floats)
     ix = {p: k for k, p in enumerate(var)}
     skew = [[(v[k] - v[ix[(j, i)]]) / 2 for k, (i, j) in enumerate(var)] for v in c1]
     return dict(VEF=(V, E, Fc), onsite=len(a0), range1=len(a1), anti_union=rk(anti + [list(v) for v in a1]), anti3=rk(anti),

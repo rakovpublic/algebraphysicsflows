@@ -187,6 +187,41 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [d]");
             return mathematics.topology.FiniteAlgebraFieldAction.pachnerIndexLaw(task114Int(v.get(0)));
         });
+        // Session 16 (Tasks123-145)
+        unary("cdt-doubled-hodge-kahler-dirac-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtDoubledHodgeKahlerDiracCertificate(task114Strip(v,0));
+        });
+        unary("cdt-gauged-overlap-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<6) throw mathematics.core.MathFailure.invalid("Supply [m, q, s, periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtGaugedOverlapIndexCertificate(task114Strip(v,3),v.get(0),task114Int(v.get(1)),task114Int(v.get(2)));
+        });
+        unary("cdt-foliated-move-index-law",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [d]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtFoliatedMoveIndexLaw(task114Int(v.get(0)));
+        });
+        unary("cdt-typed-fibre-index",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<8) throw mathematics.core.MathFailure.invalid("Supply [m_v,m_s,m_t,m21,m12, periodic 0/1, layer sizes...]");
+            Rational[] m=new Rational[5]; for(int k=0;k<5;k++) m[k]=v.get(k);
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtTypedFibreIndex(task114Strip(v,5),new mathematics.linear.RationalVector(m));
+        });
+        unary("cdt-range-chirality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<4) throw mathematics.core.MathFailure.invalid("Supply [r, periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtRangeChiralityCertificate(task114Strip(v,1),task114Int(v.get(0)));
+        });
+        unary("cdt-gauged-wilson-trace-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<5) throw mathematics.core.MathFailure.invalid("Supply [q, s, periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtGaugedWilsonTraceCertificate(task114Strip(v,2),task114Int(v.get(0)),task114Int(v.get(1)));
+        });
+        unary("octonion-colour-centraliser-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [copies]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionColourCentraliserCertificate(task114Int(v.get(0)));
+        });
+        unary("cst-pauli-jordan-pfaffian-distribution",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [N_max]");
+            return mathematics.topology.FiniteCausalSet.pauliJordanPfaffianDistribution(task114Int(v.get(0)));
+        });
+        unary("cfs-hermitian-mirror-energy-gap",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMirrorEnergyGap);
         unary("dixon-hermitian-clique-profile",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonHermitianCliqueProfile());
         binary("field-native-order-three-automorphism",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeOrderThreeAutomorphism);
         unary("finite-z2-gft-closure-projector",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.z2RankThreeClosureProjector());
