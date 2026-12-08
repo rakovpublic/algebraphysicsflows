@@ -1,0 +1,10 @@
+N=2: det values {0: 1, 1: 1}; P(invertible)=1/2 vs 2/(N+2)=1/2
+N=4: det values {0: 16, 1: 8}; P(invertible)=1/3 vs 2/(N+2)=1/3
+N=6: det values {0: 540, 1: 180}; P(invertible)=1/4 vs 2/(N+2)=1/4
+N=8: det values {0: 32256, 1: 8064}; P(invertible)=1/5 vs 2/(N+2)=1/5
+N=10: det values {0: 3024000, 1: 604800}; P(invertible)=1/6 vs 2/(N+2)=1/6
+N=12: sampled P=0.14310 +- 0.00025 vs 2/(N+2)=0.14286; det values seen [0, 1]
+N=14: sampled P=0.12471 +- 0.00023 vs 2/(N+2)=0.12500; det values seen [0, 1]
+N=16: sampled P=0.11206 +- 0.00045 vs 2/(N+2)=0.11111; det values seen [0, 1]
+N=20: sampled P=0.09088 +- 0.00041 vs 2/(N+2)=0.09091; det values seen [0, 1]
+EXIT=0 seconds=33

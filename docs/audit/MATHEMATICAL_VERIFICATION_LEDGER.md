@@ -164,3 +164,13 @@ These 28 new test methods are identity/negative/integration tests, not merely co
 - Independent: `tools/test_task103_independent.py` (12, Java-independent Cayley–Dickson code, exact Fractions/GF(p), floating only for the labelled centraliser checks).
 - Full clean verify: 1556 tests, 0 failures/errors/skips. See TASK103_PLUS_VERIFICATION_SUMMARY.json.
 - Floating evidence (not proof): global m_+=4/9, the penalised Dixon curve, vector-likeness and the complex-structure scan.
+
+## Tasks 161–196 verification record (input f78de6d)
+
+- New native ops (exact): cdt-foliated-move-law-general, simplicial-wilson-trace-certificate, cdt-doubled-grading-trace-certificate,
+  octonion-colour-commutant-module-certificate (DA/O only), octonion-left-multiplication-trace-law.
+- New JUnit: Task123To160CampaignExactTest (8; covers all 9 S16 public ops through typed flows), Task161To196CampaignExactTest (5).
+- Independent: `tools/test_task161_plus_independent.py` (9; own move generator, Cayley-transform U(2) Wilson check, alternative Fano table,
+  Bareiss determinants, brute-force automorphisms; float only in the labelled C-evenness identity).
+- Evidence (not proof): `tools/session17_evidence/` (torus overlap P1, CFS Q survey P1, CST sampling N ≥ 12 P1, U(1) Pfaffian P1).
+- Full verification on the final tree: `TASK161_PLUS_VERIFICATION_SUMMARY.json`.

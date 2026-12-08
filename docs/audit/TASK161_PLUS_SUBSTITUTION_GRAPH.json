@@ -1,0 +1,120 @@
+{
+ "foundation": [
+  {
+   "from": "CDT",
+   "to": "CST",
+   "map": "transitive closure of upward timelike edges",
+   "type": "projection (non-injective)",
+   "grade": "P4 map / P2 examples",
+   "loses": [
+    "cochain parity",
+    "Kahler-Dirac index"
+   ],
+   "examples": {
+    "P(3,3,3)": "N=9, 21 rel, Pf=0",
+    "[3,4,3]": "N=10, Pf=-1",
+    "[3,5,4]": "N=12, Pf=1"
+   }
+  },
+  {
+   "from": "CST",
+   "to": "CDT",
+   "map": "none canonical (needs antichain foliation + filling)",
+   "type": "no-go for canonical functor",
+   "grade": "P3"
+  },
+  {
+   "from": "CDT",
+   "to": "CFS",
+   "map": "regularised Dirac sea F(x)=psi(x)psi(x)*",
+   "type": "construction",
+   "grade": "P3",
+   "loses": [
+    "epsilon grading",
+    "Z index"
+   ]
+  },
+  {
+   "from": "CFS",
+   "to": "CDT",
+   "map": "spectral causal relation",
+   "type": "partial (to causal graph)",
+   "grade": "P3"
+  },
+  {
+   "from": "CST",
+   "to": "CFS",
+   "map": "Sorkin-Johnston positive part of i*Delta",
+   "type": "canonical construction",
+   "grade": "P3"
+  },
+  {
+   "from": "CFS",
+   "to": "CST",
+   "map": "causal relation + transitive closure if acyclic",
+   "type": "partial",
+   "grade": "P3"
+  }
+ ],
+ "layer": [
+  {
+   "pair": "GFT->EPRL",
+   "type": "projection (choose kernel)",
+   "grade": "P3"
+  },
+  {
+   "pair": "EPRL->GFT",
+   "type": "embedding of perturbative amplitudes",
+   "grade": "P3"
+  },
+  {
+   "pair": "TGFT-RG->AS",
+   "type": "truncation not closed (a+b-4)",
+   "grade": "P3"
+  },
+  {
+   "pair": "AS->TGFT-RG",
+   "type": "P0"
+  },
+  {
+   "pair": "TN->HaPPY",
+   "type": "requires AME tensors + hyperbolic layout",
+   "grade": "P3"
+  },
+  {
+   "pair": "HaPPY->TN",
+   "type": "inclusion",
+   "grade": "P4"
+  },
+  {
+   "pair": "EntGeom->CDT+TN",
+   "type": "requires growing slices",
+   "grade": "P3"
+  },
+  {
+   "pair": "CDT+TN->EntGeom",
+   "type": "P0"
+  },
+  {
+   "pair": "SSM->LGT/overlap",
+   "type": "fixed-grading index = tr G (gauge-blind)",
+   "grade": "P4"
+  },
+  {
+   "pair": "LGT/overlap->SSM",
+   "type": "C-even no-go for real W",
+   "grade": "P4"
+  },
+  {
+   "pair": "Geometry<->compactification",
+   "type": "thin-wall critical radius unstable",
+   "grade": "P3"
+  },
+  {
+   "pair": "RVM/AQN/DCN<->SM",
+   "type": "not logically required; untouched",
+   "grade": "P0"
+  }
+ ],
+ "excluded": "oscillating-crystallisation branch swap (not performed)"
+}

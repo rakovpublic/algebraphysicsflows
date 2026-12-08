@@ -245,4 +245,20 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> hermitianMirrorEnergyGap(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-mirror-energy-gap");
     }
+    /** Task166/167 facade: [d]; generated foliated CDT move set, typed-invariant fibres and the periodic product index (zero for even d). */
+    public static IAlgebraFlow<RationalMatrix> cdtFoliatedMoveLawGeneral(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-foliated-move-law-general");
+    }
+    /** Task170 facade: [d, seed]; exact fourth-moment Wilson identity with order-dependent plaquette multiplicities on the d-sphere. */
+    public static IAlgebraFlow<RationalMatrix> simplicialWilsonTraceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-wilson-trace-certificate");
+    }
+    /** Task164/165 facade: [periodic, layers...]; Ind(D,G)=tr G for four gradings of the single and doubled complex. */
+    public static IAlgebraFlow<RationalMatrix> cdtDoubledGradingTraceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-doubled-grading-trace-certificate");
+    }
+    /** Task180 facade: [a,b,c] (24 coordinates); tr(L_aL_bL_c)=8[Re((ab)c)-Re((a'b')c')]. */
+    public static IAlgebraFlow<RationalMatrix> octonionLeftMultiplicationTraceLaw(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-left-multiplication-trace-law");
+    }
 }

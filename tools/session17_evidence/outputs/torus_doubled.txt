@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/s17/drv/torus_doubled.py", line 28, in <module>
+    run(int(sys.argv[1]),int(sys.argv[2]),rough=float(sys.argv[3]) if len(sys.argv)>3 else 0.0)
+            ~~~~~~~~^^^
+IndexError: list index out of range
+EXIT=1 seconds=0

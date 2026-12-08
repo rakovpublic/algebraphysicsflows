@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/s17/drv/torus_overlap.py", line 49, in <module>
+    L,T=int(sys.argv[1]),int(sys.argv[2]); V,tris=torus(L,T); E,F=complex_(V,tris); o=orientation(tris)
+            ~~~~~~~~^^^
+IndexError: list index out of range
+EXIT=1 seconds=0

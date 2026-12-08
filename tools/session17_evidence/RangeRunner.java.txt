@@ -1,0 +1,8 @@
+import mathematics.topology.*;
+public class R { public static void main(String[] a) throws Exception {
+  String[] specs=a[0].split(";");
+  int rmin=Integer.parseInt(a[1]), rmax=Integer.parseInt(a[2]);
+  for(String s:specs){ String[] p=s.split(","); int[] L=new int[p.length]; for(int i=0;i<p.length;i++) L[i]=Integer.parseInt(p[i]);
+    FiniteCausalTriangulation t=FiniteCausalTriangulation.fromPeriodicLayers(L);
+    for(int r=rmin;r<=rmax;r++){ long t0=System.currentTimeMillis(); System.out.println(s+" r="+r+" "+FiniteAlgebraFieldAction.cdtRangeChiralityCertificate(t,r)+" ms="+(System.currentTimeMillis()-t0)); }
+  }}}

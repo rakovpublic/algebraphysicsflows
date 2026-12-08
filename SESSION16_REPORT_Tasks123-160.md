@@ -98,3 +98,19 @@ No commit was made, and no authorship was changed.
 4. Update the ledgers, the six-path and six-by-layer matrices, the substitution and proof-dependency graphs, and `AUTONOMOUS_RESEARCH_STATUS.json`. Correct the stale "UNCOMMITTED" note.
 5. Run range 3 on [3,5,4] (prediction: 0 new directions).
 6. Typed 4D CDT moves; Task 139; C⁴ support for CFS n ≥ 2.
+
+---
+
+## Errata (added in Session 17; history not rewritten)
+
+1. **Commit status.** "No commit was made" described the pre-commit snapshot. The source patch was later committed as `f78de6d` together with this
+   report; the 10 committed source/test files are byte-identical to the tested working tree.
+2. **Operation count.** Nine operations were registered, not ten.
+3. **Catalog.** The native manifest `concrete-catalog.tsv` was not regenerated; `f78de6d` fails
+   `ConcreteAlgebrasTest.runtimeRegistrationsMatchTheCoverageManifest`. Fixed in Session 17.
+4. **Verification.** The full `mvn clean verify` of Session 16 did not complete (sandbox outage). Completed in Session 17 on the final tree.
+5. **CFS sign.** For the mirror-mixture lemma the minimiser condition is **Q ≤ 0**, and strict energetic chirality holds iff **Q < 0** (not Q ≥ 0 / Q > 0).
+6. **Pfaffian ordering.** Pf(A⊗I_m) = Pf(A)^m holds in block ordering; in Kronecker (i,a) ordering there is a constant sign (−1)^{(N/2)m(m−1)/2}.
+   The trivialisation conclusion is unchanged.
+7. **Scope of Task 123.** The zero index is not specific to the strip: Ind(D,G) = tr G for every finite anticommuting pair (Session 17, T164.1).
+8. **Foliated tables.** `cdt-foliated-move-index-law` uses hard-coded move tables; Session 17 reproduces them with a generated move set.

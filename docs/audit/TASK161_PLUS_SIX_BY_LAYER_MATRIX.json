@@ -1,0 +1,61 @@
+{
+ "rows": {
+  "P1": {
+   "GFT<->EPRL": "T187 P3: partial equivalence (perturbative); factorised vertices only",
+   "TGFT-RG<->AS": "T188 P3: valence a+b-4, closure only for max valence<=4; relevance P0",
+   "TN<->HaPPY": "T189 P3: needs exponential slice growth + AME tensors; native strips flat",
+   "EntGeom<->CDT+TN": "T189 P3: no hyperbolic growth natively; reconstruction P0",
+   "SSM<->LGT/overlap": "T164/T169 P4: fixed-grading indices gauge-blind; real-W overlap C-even",
+   "Geometry/compactification": "T190 P3: sigma A - P V has unstable critical radius; stabiliser not derived",
+   "RVM/AQN/PQ/DCN/Dark-Cone": "T191 P0/P3: phenomenological interfaces; nu fixed"
+  },
+  "P2": {
+   "GFT<->EPRL": "T187 P3: partial equivalence (perturbative); factorised vertices only",
+   "TGFT-RG<->AS": "T188 P3: valence a+b-4, closure only for max valence<=4; relevance P0",
+   "TN<->HaPPY": "not applicable without foliation (P3)",
+   "EntGeom<->CDT+TN": "T189 P3: no hyperbolic growth natively; reconstruction P0",
+   "SSM<->LGT/overlap": "T182: no cochain grading; Pfaffian parity only",
+   "Geometry/compactification": "T190 P3: sigma A - P V has unstable critical radius; stabiliser not derived",
+   "RVM/AQN/PQ/DCN/Dark-Cone": "T191 P0/P3: phenomenological interfaces; nu fixed"
+  },
+  "P3": {
+   "GFT<->EPRL": "no CFS map (P0)",
+   "TGFT-RG<->AS": "T188 P3: valence a+b-4, closure only for max valence<=4; relevance P0",
+   "TN<->HaPPY": "T189 P3: needs exponential slice growth + AME tensors; native strips flat",
+   "EntGeom<->CDT+TN": "T189 P3: no hyperbolic growth natively; reconstruction P0",
+   "SSM<->LGT/overlap": "no grading; mirror gap only (T183/T184)",
+   "Geometry/compactification": "T190 P3: sigma A - P V has unstable critical radius; stabiliser not derived",
+   "RVM/AQN/PQ/DCN/Dark-Cone": "T191 P0/P3: phenomenological interfaces; nu fixed"
+  },
+  "P4": {
+   "GFT<->EPRL": "T187 P3: partial equivalence (perturbative); factorised vertices only",
+   "TGFT-RG<->AS": "T188 P3: valence a+b-4, closure only for max valence<=4; relevance P0",
+   "TN<->HaPPY": "T189 P3: needs exponential slice growth + AME tensors; native strips flat",
+   "EntGeom<->CDT+TN": "T189 P3: no hyperbolic growth natively; reconstruction P0",
+   "SSM<->LGT/overlap": "T164/T169 P4: fixed-grading indices gauge-blind; real-W overlap C-even",
+   "Geometry/compactification": "T190 P3: sigma A - P V has unstable critical radius; stabiliser not derived",
+   "RVM/AQN/PQ/DCN/Dark-Cone": "T191 P0/P3: phenomenological interfaces; nu fixed",
+   "algebra_note": "Two-Tier: only matrix-level transfer; fold additive (T180)"
+  },
+  "P5": {
+   "GFT<->EPRL": "T187 P3: partial equivalence (perturbative); factorised vertices only",
+   "TGFT-RG<->AS": "T188 P3: valence a+b-4, closure only for max valence<=4; relevance P0",
+   "TN<->HaPPY": "not applicable without foliation (P3)",
+   "EntGeom<->CDT+TN": "T189 P3: no hyperbolic growth natively; reconstruction P0",
+   "SSM<->LGT/overlap": "T182: no cochain grading; Pfaffian parity only",
+   "Geometry/compactification": "T190 P3: sigma A - P V has unstable critical radius; stabiliser not derived",
+   "RVM/AQN/PQ/DCN/Dark-Cone": "T191 P0/P3: phenomenological interfaces; nu fixed",
+   "algebra_note": "Two-Tier: only matrix-level transfer; fold additive (T180)"
+  },
+  "P6": {
+   "GFT<->EPRL": "no CFS map (P0)",
+   "TGFT-RG<->AS": "T188 P3: valence a+b-4, closure only for max valence<=4; relevance P0",
+   "TN<->HaPPY": "T189 P3: needs exponential slice growth + AME tensors; native strips flat",
+   "EntGeom<->CDT+TN": "T189 P3: no hyperbolic growth natively; reconstruction P0",
+   "SSM<->LGT/overlap": "no grading; mirror gap only (T183/T184)",
+   "Geometry/compactification": "T190 P3: sigma A - P V has unstable critical radius; stabiliser not derived",
+   "RVM/AQN/PQ/DCN/Dark-Cone": "T191 P0/P3: phenomenological interfaces; nu fixed",
+   "algebra_note": "Two-Tier: only matrix-level transfer; fold additive (T180)"
+  }
+ }
+}

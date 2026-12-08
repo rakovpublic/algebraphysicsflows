@@ -222,6 +222,25 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             return mathematics.topology.FiniteCausalSet.pauliJordanPfaffianDistribution(task114Int(v.get(0)));
         });
         unary("cfs-hermitian-mirror-energy-gap",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMirrorEnergyGap);
+        // Session 17 (Tasks161-196)
+        unary("cdt-foliated-move-law-general",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [d]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtFoliatedMoveLawGeneral(task114Int(v.get(0)));
+        });
+        unary("simplicial-wilson-trace-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [d, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.simplicialWilsonTraceCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
+        });
+        unary("cdt-doubled-grading-trace-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtDoubledGradingTraceCertificate(task114Strip(v,0));
+        });
+        unary("octonion-colour-commutant-module-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [module 0|1]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionColourCommutantModuleCertificate(task114Int(v.get(0)));
+        });
+        unary("octonion-left-multiplication-trace-law",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,
+            mathematics.topology.FiniteAlgebraFieldAction::octonionLeftMultiplicationTraceLaw);
         unary("dixon-hermitian-clique-profile",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonHermitianCliqueProfile());
         binary("field-native-order-three-automorphism",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeOrderThreeAutomorphism);
         unary("finite-z2-gft-closure-projector",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.z2RankThreeClosureProjector());

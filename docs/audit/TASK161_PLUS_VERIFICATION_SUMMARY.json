@@ -1,0 +1,40 @@
+{
+ "input_head": "f78de6d58624809145233a05e132f5e6800234b2",
+ "environment": {
+  "java": "Temurin OpenJDK 17.0.21.1 (/tmp/ccdr-java-toolchain/jdk)",
+  "maven": "Apache Maven 3.9.11 offline (-o)",
+  "python": "python3, OPENBLAS_NUM_THREADS=1"
+ },
+ "maven": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tests": 1615,
+  "suites": 206,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "exit_status": 0,
+  "total_time": "25:48 min",
+  "finished_at": "2026-12-08T17:27:26Z"
+ },
+ "python": {
+  "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+  "tests": 266,
+  "result": "OK",
+  "exit_status": 0,
+  "seconds": 535.4
+ },
+ "catalog_check": "python3 tools/sync_native_catalog.py --check: OK, 2176 operations / 83 builders",
+ "coverage_check": "python3 tools/coverage.py --check: OK, 2666 concepts / 112 domains / 9 extensions",
+ "focused": {
+  "Task123To160CampaignExactTest": "8 tests pass",
+  "Task161To196CampaignExactTest": "5 tests pass",
+  "test_task161_plus_independent.py": "9 tests OK"
+ },
+ "baseline_f78de6d": {
+  "ConcreteAlgebrasTest": "FAILS runtimeRegistrationsMatchTheCoverageManifest (stale manifest)"
+ },
+ "tested_vs_final": "verified snapshot = final tree for every source/test/generated file; final tree adds only Markdown/JSON docs and non-test evidence scripts (tools/session17_evidence, not matched by test_*.py); both --checks and the Python control rerun on the final tree",
+ "remote_ci": "none observed; none claimed",
+ "source_manifest": "TASK161_PLUS_CHANGED_FILES.txt"
+}

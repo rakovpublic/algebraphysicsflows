@@ -370,3 +370,28 @@ Use the Task060 result/status files, not the historical Task059 resume section. 
 ### Completed Task060 verification
 
 Native clean verify SUCCESS: 1376 tests, 172 suites,0 failures/errors/skips, runtime17:52 min, completed2026-12-07T17:27:22Z. Python78 and all reference/catalog/coverage checks pass. Source snapshot601/601 identical. See evidence/task060/verification-summary.json; prior development failures remain recorded.
+
+## Session 17 — Tasks 161–196 (input f78de6d)
+
+### Reconciliation
+- f78de6d = S16 tested tree + report; S16 report described the pre-commit snapshot; 9 (not 10) ops; manifest stale ⇒ f78de6d fails
+  ConcreteAlgebrasTest; S16 full Maven verify never completed. Errata appended to the S16 report.
+
+### Completed derivations
+- T164 trace theorem Ind = tr G (P4) and gauge-blindness corollary; T165 grading classification (P4).
+- T166/167 generated foliated move law, rank ⌊d²/4⌋ (d ≤ 9, P2); 4D typed-invariant dim 10; closed periodic index 0 for even d.
+- T168 range-3 on automorphism-free [3,5,4], [3,4,3]: no extra directions (P2).
+- T169 C-evenness of real overlap indices (P4); torus evidence (P1).
+- T170 Wilson identity on general simplicial complexes with multiplicity μ_f (P4/P5); T171 higher moments (P2); T172 continuum obstruction (P3).
+- T173 canonical su(2) on so(8) ⊖ g₂ and lepton-doublet no-go (P4/P5); T174 Z₆ automatic (P4); T175–T178 synthesis; T178.1 conditional 2:3 coupling ratio.
+- T179–T186 other paths (P4 algebra-blindness, octonion triple trace, 2/(N+2) exact N ≤ 10, U(1) Pfaffian parity, CFS sign erratum, selector no-go).
+- Foundation substitutions (6) and layer substitutions/directions T187–T196 (P3/P4 restricted results).
+
+### Failed constructions / obstructions
+- Doubled gradings (Γ⋆, iΓ⋆K) — zero by T164.2. Real W overlap — C-even. 4D foliated index — zero. Canonical octonion lepton doublet — impossible.
+- Even real fibres in CST/Two-Tier — trivial Pfaffian sign. CFS native selector — none.
+
+### Open lemmas
+- Rank ⌊d²/4⌋ for all d; ergodicity of foliated moves; 2/(N+2) for all even N; μ-isotropy under refinement; range r = 4; orientation-odd local W.
+
+### Next task: 197. Checkpoint: `NEXT_SESSION_CHECKPOINT_TASK197_PLUS.md`.
