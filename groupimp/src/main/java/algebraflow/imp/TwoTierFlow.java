@@ -193,4 +193,24 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> hermitianMirrorCertificate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
         return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-mirror-certificate");
     }
+    /** Task116: exact second-order (sigma-term) certificate on the 539-dim critical cone at the nine-frame, plus exact great circles. */
+    public static IAlgebraFlow<RationalMatrix> dixonNineFrameSecondOrderCertificate(ConcreteMathematics math) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.dixon-nine-frame-second-order-certificate");
+    }
+    /** Task119 facade: [periodic 0/1, layer sizes...]; Kaehler-Dirac/staggered local chirality audit of the CDT cochain operator. */
+    public static IAlgebraFlow<RationalMatrix> cdtKahlerDiracChiralityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-kahler-dirac-chirality-certificate");
+    }
+    /** Task121 facade: [N_max]; exact E chi, E chi^2, Var chi of random 2D-order complexes. */
+    public static IAlgebraFlow<RationalMatrix> cstRandomOrderEulerMoments(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-random-order-euler-moments");
+    }
+    /** Task122 facade: exact O(3) chirality decision of an n=1 Hermitian CFS measure and its mirror mixture. */
+    public static IAlgebraFlow<RationalMatrix> hermitianChiralityCertificate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-chirality-certificate");
+    }
+    /** Direction 7 facade: [d]; Pachner-invariant on-site index law Ind = chi m_0. */
+    public static IAlgebraFlow<RationalMatrix> pachnerIndexLaw(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.pachner-index-law");
+    }
 }

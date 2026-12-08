@@ -1,18 +1,18 @@
 {
  "task_range": [
-  114,
-  118
+  116,
+  122
  ],
- "last_completed_task": 118,
- "next_task": 119,
- "input_head": "d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4",
+ "last_completed_task": 122,
+ "next_task": 123,
+ "input_head": "c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015",
  "branch": "ccdr-derivation-audit",
- "committed_head": "d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4",
- "working_tree": "UNCOMMITTED (Task113 re-applied + Tasks114-118); no commit/push/history rewrite",
- "verification": "TASK114_PLUS_VERIFICATION_SUMMARY.json",
- "manifest": "evidence/task114/tested-source-manifest.json",
- "proofs": "TASK114_PLUS_MATHEMATICAL_RESULTS.md",
- "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK119_PLUS.md",
+ "committed_head": "c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015",
+ "working_tree": "UNCOMMITTED session-15 delta against c094ed4; no commit/push/history rewrite",
+ "verification": "TASK119_PLUS_VERIFICATION_SUMMARY.json",
+ "manifest": "evidence/task119/tested-source-manifest.json",
+ "proofs": "TASK119_PLUS_MATHEMATICAL_RESULTS.md",
+ "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK123_PLUS.md",
  "physical_SM_derived": false,
  "six_physical_paths": {
   "P1": "OPEN",
@@ -24,39 +24,47 @@
  },
  "final": {
   "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
-  "maven_tests": 1590,
-  "suites": 202,
+  "maven_tests": 1602,
+  "suites": 204,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
   "result": "BUILD SUCCESS",
   "exit_status": 0,
-  "wall_seconds": 1200,
+  "wall_seconds": 1077,
   "python_command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
-  "python_tests": 232,
+  "python_tests": 247,
   "python_result": "OK",
-  "python_seconds": 147,
-  "catalog": "sync_native_catalog.py --check and coverage.py --check pass; 2151 operations, 83 builders, 2641 concepts",
-  "logs": [
+  "python_seconds": 355,
+  "catalog": "sync OK 2162 ops/83 builders",
+  "coverage": "OK 2652 concepts/112 domains/9 extensions"
+ },
+ "historical_previous_status": {
+  "task_range": [
+   114,
+   118
+  ],
+  "input_head": "d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4",
+  "verification": "TASK114_PLUS_VERIFICATION_SUMMARY.json",
+  "proofs": "TASK114_PLUS_MATHEMATICAL_RESULTS.md",
+  "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK119_PLUS.md",
+  "final_corrected": {
+   "maven_tests": 1596,
+   "suites": 203,
+   "python_tests": 239,
+   "ops": 2156,
+   "concepts": 2646,
+   "note": "original 'final' block (1590/202/232/2151/2641) was a stale copy of the Task108-113 tree; corrected in session 15 by re-measurement on c094ed4"
+  },
+  "missing_references": [
    "evidence/task113/final-maven-clean-verify.txt",
    "evidence/task113/final-python.txt"
   ]
  },
- "historical_previous_status": {
-  "task_range": [
-   103,
-   107
-  ],
-  "input_head": "447e285a9dbb9e91296d47f46fada13703e03c59",
-  "verification": "TASK103_PLUS_VERIFICATION_SUMMARY.json",
-  "proofs": "TASK103_PLUS_MATHEMATICAL_RESULTS.md"
- },
- "pending_tasks": [
-  116
- ],
- "six_path_matrix": "TASK114_PLUS_SIX_PATH_MATRIX.json",
- "six_by_layer_matrix": "TASK114_PLUS_SIX_BY_LAYER_MATRIX.json",
- "proof_graph": "TASK114_PLUS_PROOF_DEPENDENCIES.json",
- "substitution_graph": "TASK114_PLUS_SUBSTITUTION_GRAPH.json",
- "source_audit": "TASK114_PLUS_SOURCE_AUDIT.md"
+ "pending_tasks": [],
+ "six_path_matrix": "TASK119_PLUS_SIX_PATH_MATRIX.json",
+ "six_by_layer_matrix": "TASK119_PLUS_SIX_BY_LAYER_MATRIX.json",
+ "proof_graph": "TASK119_PLUS_PROOF_DEPENDENCIES.json",
+ "substitution_graph": "TASK119_PLUS_SUBSTITUTION_GRAPH.json",
+ "source_audit": "TASK119_PLUS_SOURCE_AUDIT.md"
 }

@@ -1,6 +1,18 @@
 # Autonomous CCDR research ledger
 
-## Current Tasks114–118 — live input d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4
+## Current session 15 — Tasks116, 119–122 — live input c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015
+
+Live HEAD `c094ed4` (parent `d4fa528c`) commits Task113 + Tasks114–118; the "UNCOMMITTED against d4fa528" wording below is superseded (commit is unsigned, author placeholder `Your Name <you@example.com>`; no CI runs). All 34 Task114 manifest entries hash-match `c094ed4`. STATUS `final` counters 1590/202/232/2151/2641 were stale Task108–113 values; the `c094ed4` tree is 1596/203/239/2156/2646 (re-measured: baseline Maven 1596 tests/203 suites, 0 F/E/S, 24:30 min). This session's work is an UNCOMMITTED delta; no commit/push/reset.
+- 116 (Two-Tier boundary): second-order form exactly PSD on the 539-dim critical cone, rank 526, kernel 13 = first-order directions, each an exact great circle of nine-frames; product parametrisation false; local minimality, manifold structure and the global all-rank bound OPEN.
+- 119 (P1; carrier shared with P4): on native strips the range-≤1 anticommutant of d+dᵀ is span{Γ,ΓD,d−δ}; the only involution is ±Γ (staggered taste non-singlet); no local skew commutant; trace rigidity Ind=tr Γ′ for any anticommuting involution; grade-reversal needs V=F; Hodge Γ gives 0; overlap on parity gives χ·rank. Minimal escape (doubled complex + Hodge-γ5 overlap) OPEN.
+- 120 (P1): J=L_x+R_y is a complex structure iff it lies on one of two S⁶ families exchanged by conjugation; no unique selector (G₂-transitive); stabiliser su(3), commutant u(4); Γ-odd J′ forces index 0; spectrum χ(1+3), no doublets.
+- 121 (P2,P5): exact E[χ²] generating function; E[χ²]=L_N(2−√5)/√5+O(1); Var χ→∞ stretched-exponentially: non-self-averaging PROVED.
+- 122 (P3,P6): ∭Im tr(xyz)≡0; n=1 minimiser set = isotropic rank-one 2-designs (convex, conjugation-invariant); exact chiral 9-atom global minimiser; chirality is a flat modulus — no energetic SSB. Task118 achiral flag corrected (basis-dependent).
+- Direction 7: Pachner-invariant fibres ⇒ Ind=χ(M)m₀ on closed PL d-manifolds.
+- Directions 1–3 minor exact notes (see results §7); GFT/EPRL, TGFT-RG, TN, geometry, RVM/AQN/DCN/Dark-Cone and Directions 4,5,6,8,9 NOT advanced.
+- All six physical paths remain OPEN; SM NOT derived. Continue via NEXT_SESSION_CHECKPOINT_TASK123_PLUS.md.
+
+## Historical Tasks114–118 (committed as c094ed4) — live input d4fa528c1b65fd9d64ba6c039a52ab5bfc40c2d4
 
 Live HEAD `d4fa528c` commits Tasks108–112 (byte-identical to the session-13 deliverable); Task113 re-applied as an additive delta. UNCOMMITTED; no commit/push/reset.
 - 114 (P1; counting shared with P4): index rigidity under arbitrary non-flat transport (rank–nullity); isotypic law Ind=chi[W]; CDT cylinder => identically vector-like; SM mixed-sign index impossible (Dirac convention). Native non-flat colour Cayley transport certificate.

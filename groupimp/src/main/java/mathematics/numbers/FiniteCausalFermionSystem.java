@@ -230,6 +230,64 @@ public final class FiniteCausalFermionSystem implements Serializable {
         }
         return new RationalMatrix(out);
     }
+    /** Task122/P3,P6: EXACT O(3) chirality decision for the actual n=1 Hermitian measure.
+     * The n=1 action, B and T depend only on (a, |v|, v.v'), so their symmetry group is O(3)
+     * acting on the Bloch vectors (complex conjugation = a reflection). rho is ACHIRAL iff some
+     * improper orthogonal R maps the weighted support {(w,a,v)} onto itself; coplanar Bloch
+     * supports are achiral (reflection in their plane). Candidate R are generated exactly from
+     * images of one non-coplanar reference triple (equal weights, traces, Gram matrix).
+     * Row 0: [S, B, T, number of improper symmetries, number of proper symmetries, achiral flag];
+     * row 1: [S(conj rho), S of the mirror mixture (rho+conj rho)/2, improper symmetries of the
+     *         mixture, mixture achiral flag, 0, 0].
+     * This corrects the Task118 'achiral' flag, which compared conj rho with rho in a FIXED basis
+     * and is not rotation invariant ({e_x,e_y,e_z} is O(3)-achiral). */
+    public RationalMatrix hermitianChiralityCertificate() {
+        int[] me=symmetryCounts(pauliTable());
+        FiniteCausalFermionSystem c=hermitianComplexConjugate();
+        List<ComplexRationalMatrix> xs=new ArrayList<>(); List<Rational> ws=new ArrayList<>();
+        for(int k=0;k<size();k++) { xs.add(hermitianOperator(k)); ws.add(weight(k).divide(Rational.of(2))); }
+        for(int k=0;k<c.size();k++) { xs.add(c.hermitianOperator(k)); ws.add(c.weight(k).divide(Rational.of(2))); }
+        FiniteCausalFermionSystem mix=ofHermitian(xs,ws); int[] mm=symmetryCounts(mix.pauliTable());
+        return new RationalMatrix(new Rational[][]{
+            {action(),boundednessFunctional(),traceConstraintValue(),Rational.of(me[0]),Rational.of(me[1]),me[0]>0?Rational.ONE:Rational.ZERO},
+            {c.action(),mix.action(),Rational.of(mm[0]),mm[0]>0?Rational.ONE:Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
+    /** [improper, proper] orthogonal symmetries of a weighted Pauli table (merged duplicate atoms). */
+    private static int[] symmetryCounts(RationalMatrix table) {
+        java.util.Map<List<Rational>,Rational> pts=new java.util.LinkedHashMap<>();
+        for(int k=0;k<table.rows();k++) { if(table.get(k,0).signum()==0) continue;
+            List<Rational> key=Arrays.asList(table.get(k,1),table.get(k,2),table.get(k,3),table.get(k,4));
+            Rational old=pts.get(key); pts.put(key,old==null?table.get(k,0):old.add(table.get(k,0))); }
+        List<List<Rational>> keys=new ArrayList<>(pts.keySet()); int n=keys.size(); int[] base=null;
+        for(int i=0;i<n && base==null;i++) for(int j=i+1;j<n && base==null;j++) for(int k=j+1;k<n && base==null;k++)
+            if(det3(vec(keys.get(i)),vec(keys.get(j)),vec(keys.get(k))).signum()!=0) base=new int[]{i,j,k};
+        if(base==null) return new int[]{1,1}; // coplanar Bloch support: reflection in the plane (counted once)
+        Rational[][] x=new Rational[3][3]; for(int c=0;c<3;c++) { Rational[] v=vec(keys.get(base[c])); for(int r=0;r<3;r++) x[r][c]=v[r]; }
+        RationalMatrix xinv=new RationalMatrix(x).inverse(); int improper=0,proper=0;
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) for(int k=0;k<n;k++) {
+            if(i==j||j==k||i==k) continue; int[] t={i,j,k}; boolean ok=true;
+            for(int a=0;a<3 && ok;a++) { ok=pts.get(keys.get(t[a])).equals(pts.get(keys.get(base[a]))) && keys.get(t[a]).get(0).equals(keys.get(base[a]).get(0));
+                for(int b=0;b<3 && ok;b++) ok=dot3(vec(keys.get(t[a])),vec(keys.get(t[b]))).equals(dot3(vec(keys.get(base[a])),vec(keys.get(base[b])))); }
+            if(!ok) continue;
+            Rational[][] y=new Rational[3][3]; for(int c=0;c<3;c++) { Rational[] v=vec(keys.get(t[c])); for(int r=0;r<3;r++) y[r][c]=v[r]; }
+            RationalMatrix rm=new RationalMatrix(y).multiply(xinv);
+            if(!rm.transpose().multiply(rm).equals(RationalMatrix.identity(3))) continue;
+            boolean maps=true;
+            for(List<Rational> key:keys) { Rational[] v=vec(key); Rational[] img=new Rational[3];
+                for(int r=0;r<3;r++) img[r]=rm.get(r,0).multiply(v[0]).add(rm.get(r,1).multiply(v[1])).add(rm.get(r,2).multiply(v[2]));
+                Rational w=pts.get(Arrays.asList(key.get(0),img[0],img[1],img[2])); if(w==null || !w.equals(pts.get(key))) { maps=false; break; } }
+            if(!maps) continue;
+            if(rm.determinant().signum()<0) improper++; else proper++;
+        }
+        return new int[]{improper,proper};
+    }
+    private static Rational[] vec(List<Rational> key) { return new Rational[]{key.get(1),key.get(2),key.get(3)}; }
+    private static Rational dot3(Rational[] a,Rational[] b) { return a[0].multiply(b[0]).add(a[1].multiply(b[1])).add(a[2].multiply(b[2])); }
+    private static Rational det3(Rational[] a,Rational[] b,Rational[] c) {
+        return a[0].multiply(b[1].multiply(c[2]).subtract(b[2].multiply(c[1])))
+              .subtract(a[1].multiply(b[0].multiply(c[2]).subtract(b[2].multiply(c[0]))))
+              .add(a[2].multiply(b[0].multiply(c[1]).subtract(b[1].multiply(c[0]))));
+    }
     /** Full-Hermitian Pauli second-moment coercivity. With u=(a,v),
      * M=int u u^t, K(x,y)=4 max((u.u')^2,d d') >=4(u.u')^2.
      * Hence B>=4Tr(M^2)>=(Tr M)^2, with NO fixed-depth/cone restriction.

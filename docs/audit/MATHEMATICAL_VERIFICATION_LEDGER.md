@@ -1,6 +1,22 @@
 # Mathematical verification ledger
 
-## Current tasks 114–118 — input d4fa528c, 2026-12-08
+## Current session 15 — Tasks116, 119–122 — input c094ed4, 2026-12-08
+
+| ID | Exact question and assumptions | Proof / independent executable evidence | Status and limit |
+|---|---|---|---|
+| M-T116-1 | Second-order (σ-term) form on the critical cone at the nine-frame M0=P_V/9 | exact block LDLᵀ in Java (`dixonNineFrameSecondOrderCertificate`) and Python (`test_task119_plus_independent`) | PROVED PSD, rank 526, nullity 13 (not strict) |
+| M-T116-2 | Are the 13 first-order directions frame curves? | exact Clifford/orthogonality equations per basis direction | PROVED: 13 exact great circles; span ker h |
+| M-T116-3 | Product parametrisation by exp of generators | numerical composition residual ≈1 | FALSE (counterexample); manifold structure OPEN |
+| M-T119-1 | Local (range ≤1) involutions anticommuting with D_K=d+dᵀ on native strips | exact null spaces (Java+Python), X²-identity | PROVED only ±Γ (staggered ε) on 5 strips; general strips need Δ|C0,Δ|C2≠0 |
+| M-T119-2 | Index of any involution anticommuting with self-adjoint D | spectral pairing | PROVED Ind=tr Γ′ (any finite complex) |
+| M-T120-1 | Complex structures in the pencil L_x+R_y on O(ℚ) | exact proof + Java + own Cayley–Dickson in Python | PROVED two S⁶ families, exchanged by conjugation; no unique selector |
+| M-T121-1 | E[χ²] for random 2D orders | generating function proof; exhaustive N≤9 (Python), N≤6 via native orders (Java) | PROVED exact |
+| M-T121-2 | Asymptotics / self-averaging | pole + cut analysis, Szegő bound; numerics N≤1280 | PROVED Var→∞, not self-averaging |
+| M-T122-1 | Is the triple-trace order parameter informative? | x↔z relabelling | PROVED ≡0 for all measures |
+| M-T122-2 | Chiral global minimisers, n=1, B_min≤C<7T⁴/(12V²) | boundedness theorem + exact 9-atom design + exact O(3) search | PROVED exist; set convex & conjugation-invariant ⇒ no energetic SSB |
+| M-P-1 | Pachner-invariant fibres in dimension d | f-vector deltas (closed form d≤7), sphere check d≤12, Dehn–Sommerville | PROVED Ind=χ(M)m₀ on closed PL manifolds |
+
+## Historical tasks 114–118 (committed as c094ed4) — input d4fa528c, 2026-12-08
 
 | ID | Exact question and assumptions | Proof / independent executable evidence | Status and limit |
 |---|---|---|---|

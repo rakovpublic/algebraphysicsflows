@@ -898,6 +898,275 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         Rational law=Rational.of((long)chi*m0).add(Rational.of((long)f*(m0-3L*m1+2L*m2),2)).add(Rational.of((long)bd*(m0-m1),2));
         return new RationalMatrix(new Rational[][]{{Rational.of(v),Rational.of(e),Rational.of(f),Rational.of(bd),Rational.of(chi),ind,law,flag(ind.equals(law))}});
     }
+    // ------------------------------------------------------------------
+    // Tasks116/119/120 (session 15). Exact certificates in the EXISTING owner.
+    // ------------------------------------------------------------------
+    /** Task116 (all ranks, LOCAL, exact second order) at the retained nine-frame M0=P_V/9.
+     * Critical cone C={Delta=Delta^T, Delta_{perp,perp}=0, tr Delta=0} (dimension 9*55+44=539).
+     * Second-order form h(Delta)=Q(Delta)+9 tr(Z Delta P_V Delta) (Q quadratic; Shapiro sigma term
+     * of the PSD cone at M0 with multiplier Z>=0). h is assembled exactly (integer 162*h) in a
+     * sparse native basis, split into connected blocks and tested for PSD by exact elimination.
+     * Rows:
+     * 0: [dim C, number of blocks, largest block, rank h, nullity h, PSD flag];
+     * 1: [dim first-order deformation space (rref basis), basis vectors in ker h,
+     *     basis vectors that are EXACT great circles of Clifford nine-frames, 0,0,0].
+     * A basis vector A is an exact circle iff b_i=A a_i are orthonormal (or zero), orthogonal
+     * to V, {b_i,b_j}=2<b_i,b_j>1 and {a_i,b_j}+{b_i,a_j}=0; then a_i(t)=cos t a_i+sin t b_i is a
+     * Clifford nine-frame (Q=4/9) for EVERY t. Exact second-order data are NOT a global bound
+     * and, without a proof that the minimiser set is a 13-manifold, not a local-minimum proof. */
+    public static RationalMatrix dixonNineFrameSecondOrderCertificate() {
+        CCDRFinitePath.AlgebraicRoute r=CCDRFinitePath.AlgebraicRoute.TWO_TIER;
+        List<Integer> h=new ArrayList<>();
+        for(int k=0;k<128;k++) { RationalVector e=unitVector(128,k); if(RationalDixonZ2.fromVector(e).conjugate().toVector().equals(e)) h.add(k); }
+        int m=h.size(); int[] nine={3,5,7,9,121,105,26,28,30}; int[] pos=new int[9]; boolean[] inV=new boolean[m];
+        for(int a=0;a<9;a++) { pos[a]=h.indexOf(nine[a]); if(pos[a]<0) throw new IllegalStateException("Nine-frame coordinate is not self-adjoint"); inV[pos[a]]=true; }
+        long[][][] w=new long[m][m][m]; int unit=h.indexOf(0);
+        if(unit<0) throw new IllegalStateException("unit is not self-adjoint");
+        for(int i=0;i<m;i++) for(int j=i;j<m;j++) {
+            RationalVector x=anticommutator(r,unitVector(128,h.get(i)),unitVector(128,h.get(j)));
+            for(int k=0;k<m;k++) { Rational y=x.get(h.get(k)); if(!y.denominator().equals(java.math.BigInteger.ONE)) throw new IllegalStateException("non-integral structure constant"); w[i][j][k]=y.numerator().longValueExact(); w[j][i][k]=w[i][j][k]; }
+        }
+        // 81 Z (diagonal; verified in dixonNineFrameKktCertificate): 81Z_ii = 18 sum_a sum_k w[i][a][k]^2 - 162 q0, q0=4/9
+        long[] z81=new long[m];
+        for(int i=0;i<m;i++) { long t=0; for(int a:pos) for(int k=0;k<m;k++) t+=w[i][a][k]*w[i][a][k]; z81[i]=18*t-72; }
+        List<Integer> perp=new ArrayList<>(); for(int i=0;i<m;i++) if(!inV[i]) perp.add(i);
+        // critical-cone basis: each element is a list of (row,col,coefficient)
+        List<int[][]> basis=new ArrayList<>();
+        for(int a=0;a<8;a++) basis.add(new int[][]{{pos[a],pos[a],1},{pos[8],pos[8],-1}});
+        for(int a=0;a<9;a++) for(int b=a+1;b<9;b++) basis.add(new int[][]{{pos[a],pos[b],1},{pos[b],pos[a],1}});
+        Map<Long,Integer> offIndex=new HashMap<>();
+        for(int a=0;a<9;a++) for(int c:perp) { offIndex.put((long)pos[a]*m+c,basis.size()); basis.add(new int[][]{{pos[a],c,1},{c,pos[a],1}}); }
+        int n=basis.size(); long[][] h162=new long[n][n];
+        for(int i=0;i<n;i++) for(int j=i;j<n;j++) {
+            long q=0,s=0;
+            for(int[] e:basis.get(i)) for(int[] f:basis.get(j)) {
+                int p0=e[0],q0=e[1],r0=f[0],s0=f[1]; long sg=(long)e[2]*f[2];
+                long dot=0; long[] x=w[q0][r0],y=w[s0][p0]; for(int k=0;k<m;k++) if(x[k]!=0 && y[k]!=0) dot+=x[k]*y[k];
+                q+=sg*dot;
+                if(q0==r0 && inV[q0] && s0==p0) s+=sg*z81[p0];
+                if(s0==p0 && inV[s0] && q0==r0) s+=sg*z81[q0];
+            }
+            h162[i][j]=162*q+9*s; h162[j][i]=h162[i][j];
+        }
+        // connected blocks and exact PSD elimination
+        int[] comp=new int[n]; Arrays.fill(comp,-1); int blocks=0,largest=0,rank=0,nullity=0; boolean psd=true;
+        for(int s0=0;s0<n;s0++) if(comp[s0]<0) {
+            List<Integer> c=new ArrayList<>(); Deque<Integer> st=new ArrayDeque<>(); st.push(s0); comp[s0]=blocks;
+            while(!st.isEmpty()) { int x=st.pop(); c.add(x); for(int y=0;y<n;y++) if(comp[y]<0 && h162[x][y]!=0) { comp[y]=blocks; st.push(y); } }
+            blocks++; largest=Math.max(largest,c.size());
+            int b=c.size(); Rational[][] a=new Rational[b][b];
+            for(int i=0;i<b;i++) for(int j=0;j<b;j++) a[i][j]=Rational.of(h162[c.get(i)][c.get(j)]);
+            for(int k=0;k<b;k++) {
+                Rational piv=a[k][k];
+                if(piv.signum()<0) { psd=false; break; }
+                if(piv.signum()==0) { for(int j=k+1;j<b;j++) if(a[k][j].signum()!=0) psd=false; nullity++; continue; }
+                rank++;
+                for(int i=k+1;i<b;i++) if(a[i][k].signum()!=0) { Rational f=a[i][k].divide(piv); for(int j=k;j<b;j++) a[i][j]=a[i][j].subtract(f.multiply(a[k][j])); }
+            }
+        }
+        // first-order deformations (same equations as the Task108 KKT certificate), rref basis
+        int p=perp.size(); List<Rational[]> eq=new ArrayList<>();
+        for(int i=0;i<9;i++) for(int j=i;j<9;j++) for(int k=0;k<m;k++) { if(k==unit) continue;
+            Rational[] row=new Rational[9*p]; Arrays.fill(row,Rational.ZERO); boolean nz=false;
+            for(int c=0;c<p;c++) {
+                long x=w[pos[i]][perp.get(c)][k]; if(x!=0) { row[j*p+c]=row[j*p+c].add(Rational.of(x)); nz=true; }
+                long y=w[perp.get(c)][pos[j]][k]; if(y!=0) { row[i*p+c]=row[i*p+c].add(Rational.of(y)); nz=true; }
+            }
+            if(nz) eq.add(row);
+        }
+        List<RationalVector> dirs=new RationalMatrix(eq.toArray(new Rational[0][])).nullspace();
+        int inKernel=0,circles=0;
+        for(RationalVector v:dirs) {
+            Rational[] coeff=new Rational[n]; Arrays.fill(coeff,Rational.ZERO);
+            for(int i=0;i<9;i++) for(int c=0;c<p;c++) { Rational x=v.get(i*p+c); if(x.signum()!=0) { int idx=offIndex.get((long)pos[i]*m+perp.get(c)); coeff[idx]=coeff[idx].add(x); } }
+            boolean ker=true;
+            for(int i=0;i<n && ker;i++) { Rational t=Rational.ZERO; for(int j=0;j<n;j++) if(coeff[j].signum()!=0 && h162[i][j]!=0) t=t.add(coeff[j].multiply(Rational.of(h162[i][j]))); ker=t.signum()==0; }
+            if(ker) inKernel++;
+            // b_i in coordinates of the self-adjoint basis
+            Rational[][] b=new Rational[9][m]; for(Rational[] row:b) Arrays.fill(row,Rational.ZERO);
+            for(int i=0;i<9;i++) for(int c=0;c<p;c++) b[i][perp.get(c)]=v.get(i*p+c);
+            boolean ok=true;
+            for(int i=0;i<9 && ok;i++) for(int j=0;j<9 && ok;j++) {
+                Rational ip=Rational.ZERO; for(int k=0;k<m;k++) ip=ip.add(b[i][k].multiply(b[j][k]));
+                boolean zi=true; for(Rational x:b[i]) zi&=x.signum()==0;
+                if(!(i==j?(zi||ip.equals(Rational.ONE)):ip.signum()==0)) ok=false;
+                for(int k=0;k<m && ok;k++) {
+                    Rational bb=Rational.ZERO,ab=Rational.ZERO;
+                    for(int x=0;x<m;x++) if(b[i][x].signum()!=0) {
+                        for(int y=0;y<m;y++) if(b[j][y].signum()!=0 && w[x][y][k]!=0) bb=bb.add(b[i][x].multiply(b[j][y]).multiply(Rational.of(w[x][y][k])));
+                        if(w[x][pos[j]][k]!=0) ab=ab.add(b[i][x].multiply(Rational.of(w[x][pos[j]][k])));
+                    }
+                    for(int y=0;y<m;y++) if(b[j][y].signum()!=0 && w[pos[i]][y][k]!=0) ab=ab.add(b[j][y].multiply(Rational.of(w[pos[i]][y][k])));
+                    Rational target=k==unit?ip.multiply(Rational.of(2)):Rational.ZERO;
+                    if(!bb.equals(target) || ab.signum()!=0) ok=false;
+                }
+            }
+            if(ok) circles++;
+        }
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(n),Rational.of(blocks),Rational.of(largest),Rational.of(rank),Rational.of(nullity),flag(psd)},
+            {Rational.of(dirs.size()),Rational.of(inKernel),Rational.of(circles),Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
+    /** Task119/P1: Kaehler-Dirac / staggered chirality audit of the ACTUAL CDT cochain operator
+     * D=d+d^T on C0+C1+C2 (flat, rational). Gamma = cochain-degree parity (the staggered epsilon,
+     * i.e. a taste NON-singlet), Y=d-d^T. Rows:
+     * 0: [V,E,F,chi,V-F (a grade-reversing involution C0<->C2 needs V=F), connected components of D];
+     * 1: [dim of ON-SITE (diagonal) anticommutant of D, dim of RANGE-1 anticommutant
+     *     (support: diagonal + support of D), rank span{Gamma,Gamma D,Y}, rank of their union with
+     *     the range-1 anticommutant, flag all three anticommute with D, 0];
+     * 2: [dim range-1 commutant, rank span{I,D,Gamma Y}, rank of union, dim of skew-symmetric
+     *     range-1 commutant elements, Delta|C0 nonzero flag, Delta|C2 nonzero flag];
+     * 3: [tr Gamma, chi, tr Gamma==chi flag, 0,0,0].
+     * Theorems (session 15): any involution Gamma' anticommuting with self-adjoint D has
+     * index tr(Gamma'|ker D)=tr Gamma' (nonzero modes pair); with the range-1 anticommutant equal to
+     * span{Gamma,Gamma D,Y}, X^2=1 forces X=+-Gamma when Delta|C0 and Delta|C2 are nonzero; no
+     * range-1 skew commutant element exists, so no local cochain complex structure commutes with D.
+     * This is a finite lattice statement, not a continuum or physical-spinor theorem. */
+    public static RationalMatrix cdtKahlerDiracChiralityCertificate(FiniteCausalTriangulation t) {
+        List<RationalMatrix> bs=new CDTGeometryInvariants(t).getIncidenceMatrices();
+        int v=bs.get(0).rows(),e=bs.get(0).columns(),f=bs.get(1).columns(),n=v+e+f;
+        RationalMatrix d=new CDTSpectralOperator(bs).getDiracOperator();
+        int[] deg=new int[n]; for(int i=0;i<n;i++) deg[i]=i<v?0:(i<v+e?1:2);
+        Rational[][] gm=new Rational[n][n],ym=new Rational[n][n];
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) { gm[i][j]=i==j?Rational.of(deg[i]==1?-1:1):Rational.ZERO;
+            Rational x=d.get(i,j); ym[i][j]=x.signum()==0?Rational.ZERO:(deg[i]==deg[j]+1?x:(deg[i]+1==deg[j]?x.negate():Rational.ZERO)); }
+        RationalMatrix g=new RationalMatrix(gm),y=new RationalMatrix(ym),gd=g.multiply(d),gy=g.multiply(y),id=RationalMatrix.identity(n);
+        boolean anti=gd.multiply(d).add(d.multiply(gd)).isZero() && g.multiply(d).add(d.multiply(g)).isZero() && y.multiply(d).add(d.multiply(y)).isZero();
+        // components of the D graph
+        int[] comp=new int[n]; Arrays.fill(comp,-1); int comps=0;
+        for(int s0=0;s0<n;s0++) if(comp[s0]<0) { Deque<Integer> st=new ArrayDeque<>(); st.push(s0); comp[s0]=comps;
+            while(!st.isEmpty()) { int x=st.pop(); for(int z=0;z<n;z++) if(comp[z]<0 && d.get(x,z).signum()!=0) { comp[z]=comps; st.push(z); } } comps++; }
+        List<int[]> onsite=new ArrayList<>(),range1=new ArrayList<>();
+        for(int i=0;i<n;i++) { onsite.add(new int[]{i,i}); range1.add(new int[]{i,i}); for(int j=0;j<n;j++) if(d.get(i,j).signum()!=0) range1.add(new int[]{i,j}); }
+        List<RationalVector> a0=supportedSolutions(d,onsite,true),a1=supportedSolutions(d,range1,true),c1=supportedSolutions(d,range1,false);
+        int anti3=supportRank(range1,Arrays.asList(g,gd,y),null),antiUnion=supportRank(range1,Arrays.asList(g,gd,y),a1);
+        int comm3=supportRank(range1,Arrays.asList(id,d,gy),null),commUnion=supportRank(range1,Arrays.asList(id,d,gy),c1);
+        // skew part of the range-1 commutant
+        Map<Long,Integer> where=new HashMap<>(); for(int k=0;k<range1.size();k++) where.put((long)range1.get(k)[0]*n+range1.get(k)[1],k);
+        List<Rational[]> skewRows=new ArrayList<>();
+        for(RationalVector s:c1) { Rational[] row=new Rational[range1.size()];
+            for(int k=0;k<range1.size();k++) { int[] ij=range1.get(k); Integer tk=where.get((long)ij[1]*n+ij[0]); row[k]=s.get(k).subtract(tk==null?Rational.ZERO:s.get(tk)).multiply(Rational.of(1,2)); }
+            skewRows.add(row); }
+        int skew=skewRows.isEmpty()?0:new RationalMatrix(skewRows.toArray(new Rational[0][])).rank();
+        RationalMatrix lap=d.multiply(d); boolean l0=false,l2=false;
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(lap.get(i,j).signum()!=0) { if(deg[i]==0 && deg[j]==0) l0=true; if(deg[i]==2 && deg[j]==2) l2=true; }
+        int chi=v-e+f; Rational trG=g.trace();
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(v),Rational.of(e),Rational.of(f),Rational.of(chi),Rational.of(v-f),Rational.of(comps)},
+            {Rational.of(a0.size()),Rational.of(a1.size()),Rational.of(anti3),Rational.of(antiUnion),flag(anti),Rational.ZERO},
+            {Rational.of(c1.size()),Rational.of(comm3),Rational.of(commUnion),Rational.of(skew),flag(l0),flag(l2)},
+            {trG,Rational.of(chi),flag(trG.equals(Rational.of(chi))),Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
+    /** Solutions X supported on the given entries of XD+DX=0 (anti) or XD-DX=0. */
+    private static List<RationalVector> supportedSolutions(RationalMatrix d,List<int[]> support,boolean anti) {
+        int n=d.rows(); Map<Long,Integer> ix=new HashMap<>(); for(int k=0;k<support.size();k++) ix.put((long)support.get(k)[0]*n+support.get(k)[1],k);
+        List<List<int[]>> nzCol=new ArrayList<>(),nzRow=new ArrayList<>();
+        for(int i=0;i<n;i++) { nzCol.add(new ArrayList<>()); nzRow.add(new ArrayList<>()); }
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(d.get(i,j).signum()!=0) { nzCol.get(j).add(new int[]{i}); nzRow.get(i).add(new int[]{j}); }
+        Set<RationalVector> rows=new LinkedHashSet<>(); Rational sign=anti?Rational.ONE:Rational.of(-1);
+        for(int a=0;a<n;a++) for(int b=0;b<n;b++) {
+            Rational[] row=new Rational[support.size()]; Arrays.fill(row,Rational.ZERO); boolean nz=false;
+            for(int[] c:nzCol.get(b)) { Integer k=ix.get((long)a*n+c[0]); if(k!=null) { row[k]=row[k].add(d.get(c[0],b)); nz=true; } }
+            for(int[] c:nzRow.get(a)) { Integer k=ix.get((long)c[0]*n+b); if(k!=null) { row[k]=row[k].add(d.get(a,c[0]).multiply(sign)); nz=true; } }
+            if(nz) { boolean any=false; for(Rational x:row) any|=x.signum()!=0; if(any) rows.add(new RationalVector(row)); }
+        }
+        if(rows.isEmpty()) { List<RationalVector> all=new ArrayList<>(); for(int k=0;k<support.size();k++) all.add(unitVector(support.size(),k)); return all; }
+        Rational[][] m=new Rational[rows.size()][]; int r=0; for(RationalVector x:rows) { m[r]=new Rational[support.size()]; for(int k=0;k<support.size();k++) m[r][k]=x.get(k); r++; }
+        return new RationalMatrix(m).nullspace();
+    }
+    /** Rank of the given matrices (restricted to the support; must vanish off it) together with extra vectors. */
+    private static int supportRank(List<int[]> support,List<RationalMatrix> ms,List<RationalVector> extra) {
+        List<Rational[]> rows=new ArrayList<>(); int n=ms.get(0).rows(); Set<Long> sup=new HashSet<>();
+        for(int[] ij:support) sup.add((long)ij[0]*n+ij[1]);
+        for(RationalMatrix x:ms) { for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(x.get(i,j).signum()!=0 && !sup.contains((long)i*n+j)) throw new IllegalStateException("operator leaves the declared support");
+            Rational[] row=new Rational[support.size()]; for(int k=0;k<support.size();k++) row[k]=x.get(support.get(k)[0],support.get(k)[1]); rows.add(row); }
+        if(extra!=null) for(RationalVector v:extra) { Rational[] row=new Rational[support.size()]; for(int k=0;k<support.size();k++) row[k]=v.get(k); rows.add(row); }
+        return new RationalMatrix(rows.toArray(new Rational[0][])).rank();
+    }
+    /** Task120/P1: native complex-structure pencil J=L_x+R_y on the ACTUAL O(Q), x,y imaginary.
+     * Input [x_1..x_7,y_1..y_7]. Rows:
+     * 0: [|x|^2,|y|^2, flag L_xR_y+R_yL_x is scalar, J^2+(|x|^2+|y|^2)I - (L_xR_y+R_yL_x) zero flag,
+     *     flag J^2=-I, flag J skew];
+     * 1: [dim so(8)-commutant of J, dim of derivations of O commuting with J (stabiliser),
+     *     dim Der(O), flag C L_x C = -R_x (conjugation intertwines the L and R families),
+     *     ||(L_xR_y+R_yL_x)1 - 2xy||^2 (equals 0), 0].
+     * Theorem: J^2=-I iff (x=0,|y|=1) or (y=0,|x|=1): evaluating L_xR_y+R_yL_x at 1 gives 2xy, which
+     * is scalar only for y parallel to x, and then 2 lambda L_xR_x has eigenvalues of both signs. */
+    public static RationalMatrix octonionComplexStructurePencil(RationalVector xy) {
+        if(xy.dimension()!=14) throw MathFailure.invalid("Supply [x_1..x_7,y_1..y_7]");
+        Rational[] xa=new Rational[8],ya=new Rational[8]; xa[0]=Rational.ZERO; ya[0]=Rational.ZERO;
+        for(int k=0;k<7;k++) { xa[k+1]=xy.get(k); ya[k+1]=xy.get(7+k); }
+        RationalVector x=new RationalVector(xa),y=new RationalVector(ya);
+        CCDRFinitePath.AlgebraicRoute r=CCDRFinitePath.AlgebraicRoute.DAO;
+        RationalMatrix lx=carrierMultiplicationMatrix(r,x,true),ry=carrierMultiplicationMatrix(r,y,false),rx=carrierMultiplicationMatrix(r,x,false),id=RationalMatrix.identity(8);
+        RationalMatrix s=lx.multiply(ry).add(ry.multiply(lx)),j=lx.add(ry),j2=j.multiply(j);
+        Rational nx=x.dot(x),ny=y.dot(y),c=s.get(0,0);
+        boolean scalar=s.subtract(id.scale(c)).isZero();
+        boolean expand=j2.add(id.scale(nx.add(ny))).subtract(s).isZero();
+        boolean cs=j2.add(id).isZero(),skew=j.add(j.transpose()).isZero();
+        Rational[][] cm=new Rational[8][8]; for(int i=0;i<8;i++) for(int k=0;k<8;k++) cm[i][k]=i==k?Rational.of(i==0?1:-1):Rational.ZERO;
+        RationalMatrix conj=new RationalMatrix(cm);
+        boolean inter=conj.multiply(lx).multiply(conj).add(rx).isZero();
+        RationalVector prod=carrierProduct(r,x,y).scale(Rational.of(2)); Rational res=Rational.ZERO;
+        for(int k=0;k<8;k++) res=res.add(s.get(k,0).subtract(prod.get(k)).pow(2));
+        // so(8) commutant of J
+        List<RationalMatrix> so8=new ArrayList<>();
+        for(int a=0;a<8;a++) for(int b=a+1;b<8;b++) { Rational[][] e=new Rational[8][8]; for(Rational[] row:e) Arrays.fill(row,Rational.ZERO); e[a][b]=Rational.ONE; e[b][a]=Rational.of(-1); so8.add(new RationalMatrix(e)); }
+        int comm=linearCentraliser(so8,Collections.singletonList(j)).size();
+        List<RationalMatrix> der=octonionDerivations(),stab=der.isEmpty()?der:linearCentraliser(der,Collections.singletonList(j));
+        return new RationalMatrix(new Rational[][]{
+            {nx,ny,flag(scalar),flag(expand),flag(cs),flag(skew)},
+            {Rational.of(comm),Rational.of(stab.size()),Rational.of(der.size()),flag(inter),res,Rational.ZERO}});
+    }
+    /** Basis of Der(O(Q)) = g2, solved exactly from D(ab)=D(a)b+aD(b) on basis elements. */
+    private static List<RationalMatrix> octonionDerivations() {
+        CCDRFinitePath.AlgebraicRoute r=CCDRFinitePath.AlgebraicRoute.DAO;
+        RationalVector[][] prod=new RationalVector[8][8];
+        for(int a=0;a<8;a++) for(int b=0;b<8;b++) prod[a][b]=carrierProduct(r,unitVector(8,a),unitVector(8,b));
+        List<Rational[]> eq=new ArrayList<>();
+        for(int a=0;a<8;a++) for(int b=0;b<8;b++) for(int k=0;k<8;k++) {
+            Rational[] row=new Rational[64]; Arrays.fill(row,Rational.ZERO);
+            for(int c=0;c<8;c++) { Rational p=prod[a][b].get(c); if(p.signum()!=0) row[k*8+c]=row[k*8+c].add(p); }
+            for(int c=0;c<8;c++) { Rational p=prod[c][b].get(k); if(p.signum()!=0) row[c*8+a]=row[c*8+a].subtract(p);
+                                   Rational q=prod[a][c].get(k); if(q.signum()!=0) row[c*8+b]=row[c*8+b].subtract(q); }
+            eq.add(row);
+        }
+        List<RationalMatrix> out=new ArrayList<>();
+        for(RationalVector v:new RationalMatrix(eq.toArray(new Rational[0][])).nullspace()) {
+            Rational[][] m=new Rational[8][8]; for(int i=0;i<8;i++) for(int c=0;c<8;c++) m[i][c]=v.get(i*8+c); out.add(new RationalMatrix(m)); }
+        return out;
+    }
+    /** Task115 generalisation (session 15, Direction 7): Pachner-move index law in dimension d.
+     * Pachner move (i,d+2-i), i=1..d+1, replaces A*dB by dA*B in the boundary of a (d+1)-simplex,
+     * |A|=i. Rows 0..d: the f-vector change of move i; last row: [dim of fibre vectors m with
+     * sum_k (-1)^k m_k Delta f_k = 0 for ALL moves, flag Ind(dDelta^{d+1}) = chi(S^d) m_0 on that
+     * subspace, chi(S^d), 0...]. With Klee's Dehn-Sommerville dimension count and additivity under
+     * disjoint union this gives Ind_pi = chi(M) m_0(pi) on every closed PL d-manifold for
+     * Pachner-invariant on-site fibres: the sign is that of chi, never mixed, and odd d gives 0. */
+    public static RationalMatrix pachnerIndexLaw(int d) {
+        if(d<2 || d>8) throw MathFailure.invalid("2<=d<=8 supported");
+        Rational[][] out=new Rational[d+2][d+1];
+        for(int i=1;i<=d+1;i++) {
+            long[] df=new long[d+1];
+            // faces of A*dB removed (those containing all of A, missing >=1 of B... interior), dA*B added
+            int na=i,nb=d+2-i;
+            for(int k=0;k<=d;k++) { long removed=0,added=0;
+                // a k-face of the old ball is interior iff it contains A entirely and misses at least one
+                // vertex of B... counted as C(nb, k+1-na) minus the full-B case excluded automatically
+                int fromB=k+1-na; if(fromB>=0 && fromB<nb) removed=binom(nb,fromB);
+                int fromA=k+1-nb; if(fromA>=0 && fromA<na) added=binom(na,fromA);
+                df[k]=added-removed; }
+            for(int k=0;k<=d;k++) out[i-1][k]=Rational.of(df[k]);
+        }
+        Rational[][] eq=new Rational[d+1][d+1];
+        for(int i=0;i<=d;i++) for(int k=0;k<=d;k++) eq[i][k]=out[i][k].multiply(Rational.of(k%2==0?1:-1));
+        List<RationalVector> inv=new RationalMatrix(eq).nullspace();
+        int chi=d%2==0?2:0; boolean law=true;
+        for(RationalVector m:inv) { Rational ind=Rational.ZERO; for(int k=0;k<=d;k++) ind=ind.add(Rational.of((k%2==0?1:-1)*binom(d+2,k+1)).multiply(m.get(k))); law&=ind.equals(m.get(0).multiply(Rational.of(chi))); }
+        Arrays.fill(out[d+1],Rational.ZERO); out[d+1][0]=Rational.of(inv.size()); out[d+1][1]=flag(law); out[d+1][2]=Rational.of(chi);
+        return new RationalMatrix(out);
+    }
+    private static long binom(int n,int k) { if(k<0||k>n) return 0; long r=1; for(int j=1;j<=k;j++) r=r*(n-k+j)/j; return r; }
     private static RationalMatrix column(RationalVector x) {
         Rational[][] m=new Rational[x.dimension()][1]; for(int i=0;i<x.dimension();i++) m[i][0]=x.get(i); return new RationalMatrix(m);
     }

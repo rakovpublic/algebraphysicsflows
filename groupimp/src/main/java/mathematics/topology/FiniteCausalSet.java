@@ -192,6 +192,41 @@ public final class FiniteCausalSet implements Serializable {
         return out;
     }
 
+    /**
+     * Task121/P2,P5: EXACT first and second moments of chi(Delta(P)) for the uniformly random
+     * permutation (2-dimensional) order on N elements, N=1..nMax. Rows [N, E chi, E chi^2, Var chi, a_N].
+     * Derivation: E chi^2 = sum_{S,T chains} (-1)^{|S|+|T|} P(S,T both chains). For U=S cup T with
+     * |U|=u, label each element S-only, T-only or both; the union of the two chains is two chains
+     * glued at the common elements, so its linear extensions number prod_i C(a_i+b_i,a_i) over the
+     * segments between common elements. Hence E chi^2 = sum_u C(N,u) a_u/u! with
+     * sum_u a_u x^u = s/(1-x s) - 2/(1+x) + 1, s=(1+4x)^{-1/2} = sum_k (-1)^k C(2k,k) x^k.
+     * Coefficients are computed by the exact recurrence A_u = s_u + sum_k s_k A_{u-1-k}.
+     * Asymptotics (proved in TASK119_PLUS_MATHEMATICAL_RESULTS.md, not used here):
+     * E chi^2 = L_N(2-sqrt5)/sqrt5 + O(1), so Var chi grows like N^{-1/4} exp(2 sqrt((sqrt5-2)N)).
+     */
+    public static mathematics.linear.RationalMatrix randomOrderEulerMoments(int nMax) {
+        if(nMax<1) throw new IllegalArgumentException("nMax >= 1 required");
+        java.math.BigInteger[] sk=new java.math.BigInteger[nMax+1],big=new java.math.BigInteger[nMax+1],a=new java.math.BigInteger[nMax+1];
+        java.math.BigInteger c=java.math.BigInteger.ONE;
+        for(int k=0;k<=nMax;k++) { sk[k]=(k%2==0)?c:c.negate(); c=c.multiply(java.math.BigInteger.valueOf(2L*(2*k+1))).divide(java.math.BigInteger.valueOf(k+1)); }
+        for(int u=0;u<=nMax;u++) { java.math.BigInteger t=sk[u]; for(int k=0;k<u;k++) t=t.add(sk[k].multiply(big[u-1-k])); big[u]=t;
+            a[u]=t.subtract(java.math.BigInteger.valueOf(u%2==0?2:-2)); if(u==0) a[u]=a[u].add(java.math.BigInteger.ONE); }
+        Rational[][] out=new Rational[nMax][5];
+        for(int n=1;n<=nMax;n++) {
+            Rational e1=Rational.ZERO,e2=Rational.ZERO; java.math.BigInteger binom=java.math.BigInteger.ONE,fact=java.math.BigInteger.ONE;
+            for(int u=1;u<=n;u++) {
+                binom=binom.multiply(java.math.BigInteger.valueOf(n-u+1)).divide(java.math.BigInteger.valueOf(u)); fact=fact.multiply(java.math.BigInteger.valueOf(u));
+                Rational term=new Rational(binom,fact);
+                e1=(u%2==1)?e1.add(term):e1.subtract(term);
+                e2=e2.add(term.multiply(Rational.of(a[u])));
+            }
+            out[n-1]=new Rational[]{Rational.of(n),e1,e2,e2.subtract(e1.multiply(e1)),Rational.of(a[n])};
+        }
+        return new mathematics.linear.RationalMatrix(out);
+    }
+    /** Task121 control: chi(Delta) of this order from its own chain counts. */
+    public long orderComplexEuler() { long[] c=orderComplexChainCounts(); long chi=0; for(int k=0;k<c.length;k++) chi+=(k%2==0?1:-1)*c[k]; return chi; }
+
     public int size() { return size; }
 
     /** Non-strict order, including equality. */

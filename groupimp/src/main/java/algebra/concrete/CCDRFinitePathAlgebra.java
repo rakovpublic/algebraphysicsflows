@@ -172,6 +172,21 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             Rational[] out=new Rational[b.length]; for(int k=0;k<b.length;k++) out[k]=Rational.of(b[k]);
             return new mathematics.linear.RationalVector(out);
         });
+        unary("dixon-nine-frame-second-order-certificate",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonNineFrameSecondOrderCertificate());
+        unary("cdt-kahler-dirac-chirality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtKahlerDiracChiralityCertificate(task114Strip(v,0));
+        });
+        unary("octonion-complex-structure-pencil",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionComplexStructurePencil);
+        unary("cst-random-order-euler-moments",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [N_max]");
+            return mathematics.topology.FiniteCausalSet.randomOrderEulerMoments(task114Int(v.get(0)));
+        });
+        unary("cfs-hermitian-chirality-certificate",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianChiralityCertificate);
+        unary("pachner-index-law",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [d]");
+            return mathematics.topology.FiniteAlgebraFieldAction.pachnerIndexLaw(task114Int(v.get(0)));
+        });
         unary("dixon-hermitian-clique-profile",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonHermitianCliqueProfile());
         binary("field-native-order-three-automorphism",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeOrderThreeAutomorphism);
         unary("finite-z2-gft-closure-projector",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.z2RankThreeClosureProjector());

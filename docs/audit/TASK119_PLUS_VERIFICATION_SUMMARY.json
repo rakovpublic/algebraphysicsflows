@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-08",
+ "input_head": "c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015",
+ "branch": "ccdr-derivation-audit",
+ "toolchain": {
+  "java": "Temurin OpenJDK 17.0.21.1+2 (/tmp/ccdr-java-toolchain/jdk)",
+  "maven": "Apache Maven 3.9.11 (/tmp/ccdr-java-toolchain/maven)",
+  "bytecode_target": "Java 8 (pom source/target); JDK 8 runtime NOT exercised"
+ },
+ "baseline": {
+  "tree": "fresh untouched clone at c094ed4",
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tests": 1596,
+  "suites": 203,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "time": "24:30 min",
+  "finished": "2026-12-08T14:25:20Z"
+ },
+ "final": {
+  "tree": "c094ed4 + session-15 delta (uncommitted)",
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tests": 1602,
+  "suites": 204,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "exit_status": 0,
+  "time": "17:56 min",
+  "started": "2026-12-08T14:46:43Z",
+  "finished": "2026-12-08T15:04:40Z",
+  "new_tests": {
+   "Task116To122CampaignExactTest": 6
+  }
+ },
+ "python": {
+  "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+  "tests": 247,
+  "result": "OK",
+  "seconds": 355,
+  "new": "tools/test_task119_plus_independent.py (8)"
+ },
+ "catalog": {
+  "sync_native_catalog_check": "OK (2162 operations, 83 builders)",
+  "coverage_check": "OK (2652 concepts, 112 domains, 9 extensions)",
+  "catalog_tsv": "regenerated from live registry via ConcreteAlgebrasExample --catalog"
+ },
+ "new_operations": [
+  "CCDRFinitePath.dixon-nine-frame-second-order-certificate",
+  "CCDRFinitePath.cdt-kahler-dirac-chirality-certificate",
+  "CCDRFinitePath.octonion-complex-structure-pencil",
+  "CCDRFinitePath.cst-random-order-euler-moments",
+  "CCDRFinitePath.cfs-hermitian-chirality-certificate",
+  "CCDRFinitePath.pachner-index-law"
+ ],
+ "reconciliation": {
+  "c094ed4_counters": {
+   "maven": 1596,
+   "suites": 203,
+   "python": 239,
+   "ops": 2156,
+   "concepts": 2646
+  },
+  "stale_status_counters_from_task108_113_tree": {
+   "maven": 1590,
+   "suites": 202,
+   "python": 232,
+   "ops": 2151,
+   "concepts": 2641
+  },
+  "task114_manifest": "34/34 hash-match c094ed4; 7 post-test evidence files not listed",
+  "missing_files_referenced_by_old_status": [
+   "evidence/task113/final-maven-clean-verify.txt",
+   "evidence/task113/final-python.txt"
+  ],
+  "commit_metadata": "unsigned, placeholder author 'Your Name <you@example.com>'",
+  "remote_ci": "none"
+ },
+ "remote_ci": "NONE \u2014 local evidence only",
+ "physical_SM_derived": false
+}
