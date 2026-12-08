@@ -188,6 +188,269 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         }
         return total;
     }
+    // ------------------------------------------------------------------
+    // Task103: native trace form tau(y)=<1,y> and the Hermitian defect identity.
+    // ------------------------------------------------------------------
+    /** Row [||x||^2, tau(x^2), ||x-x*||^2, ||x+x*||^2, r_-, r_+] per field component,
+     * where tau(y)=<1,y> is the coefficient of the native unit and
+     * r_-=||x-x*||^2-2(||x||^2-tau(x^2)), r_+=||x+x*||^2-2(||x||^2+tau(x^2)).
+     * Both residuals vanish identically on both carriers (Task103): the involution
+     * penalty is the native trace potential -2 tau(x^2) on the unit sphere. */
+    public RationalMatrix nativeTraceFormCertificate(RationalMatrix f) {
+        field(f); int n=f.rows(); Rational[][] out=new Rational[n][6]; Rational two=Rational.of(2);
+        for(int i=0;i<n;i++) {
+            RationalVector x=f.row(i),xs=involution(x);
+            RationalVector d=x.add(xs.scale(Rational.of(-1))),s=x.add(xs);
+            Rational norm=x.dot(x),tau=algebraProduct(x,x).get(0),dm=d.dot(d),dp=s.dot(s);
+            out[i][0]=norm; out[i][1]=tau; out[i][2]=dm; out[i][3]=dp;
+            out[i][4]=dm.subtract(two.multiply(norm.subtract(tau)));
+            out[i][5]=dp.subtract(two.multiply(norm.add(tau)));
+        }
+        return new RationalMatrix(out);
+    }
+    /** One row [E, mean ||x-x*||^2, mean tau(x^2), mean ||x||^2] for the UNIFORM
+     * probability measure on the supplied rows, with E=(1/N^2) sum ||x_i x_j+x_j x_i||^2.
+     * The penalised Task103 functional is E+lambda*(mean defect); lambda is left to
+     * the caller so that no coupling is inserted here. */
+    public RationalMatrix nativeUniformMeasureEnergies(RationalMatrix f) {
+        RationalMatrix w=nativePairPotential(f,true); int n=f.rows();
+        Rational e=Rational.ZERO,d=Rational.ZERO,t=Rational.ZERO,q=Rational.ZERO;
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) e=e.add(w.get(i,j));
+        RationalMatrix c=nativeTraceFormCertificate(f);
+        for(int i=0;i<n;i++) { q=q.add(c.get(i,0)); t=t.add(c.get(i,1)); d=d.add(c.get(i,2)); }
+        Rational inv=Rational.of(1,n);
+        return new RationalMatrix(new Rational[][]{{e.multiply(inv).multiply(inv),d.multiply(inv),t.multiply(inv),q.multiply(inv)}});
+    }
+    // ------------------------------------------------------------------
+    // Task104-106: carrier-level operations on lists of algebra elements.
+    // Rows are elements; 8 columns = O(Q), 128 columns = Dixon-Z2 real form.
+    // ------------------------------------------------------------------
+    private static CCDRFinitePath.AlgebraicRoute carrierRoute(RationalMatrix rows) {
+        if(rows.columns()==8) return CCDRFinitePath.AlgebraicRoute.DAO;
+        if(rows.columns()==128) return CCDRFinitePath.AlgebraicRoute.TWO_TIER;
+        throw MathFailure.invalid("Element rows must have 8 (O(Q)) or 128 (Dixon-Z2) coordinates");
+    }
+    private static RationalVector carrierProduct(CCDRFinitePath.AlgebraicRoute r,RationalVector x,RationalVector y) {
+        if(r==CCDRFinitePath.AlgebraicRoute.DAO) {
+            Rational[] a=new Rational[8],b=new Rational[8];
+            for(int k=0;k<8;k++) { a[k]=x.get(k); b[k]=y.get(k); }
+            RationalOctonion value=new RationalOctonion(a).multiply(new RationalOctonion(b));
+            Rational[] v=new Rational[8]; for(int k=0;k<8;k++) v[k]=value.coordinate(k);
+            return new RationalVector(v);
+        }
+        return RationalDixonZ2.fromVector(x).multiply(RationalDixonZ2.fromVector(y)).toVector();
+    }
+    private static RationalVector unitVector(int d,int k) {
+        Rational[] v=new Rational[d]; Arrays.fill(v,Rational.ZERO); v[k]=Rational.ONE; return new RationalVector(v);
+    }
+    /** Matrix of z -> x z (left) or z -> z x (right) in the declared basis, from the native product. */
+    private static RationalMatrix carrierMultiplicationMatrix(CCDRFinitePath.AlgebraicRoute r,RationalVector x,boolean left) {
+        int d=x.dimension(); Rational[][] m=new Rational[d][d];
+        for(int c=0;c<d;c++) {
+            RationalVector z=unitVector(d,c),p=left?carrierProduct(r,x,z):carrierProduct(r,z,x);
+            for(int k=0;k<d;k++) m[k][c]=p.get(k);
+        }
+        return new RationalMatrix(m);
+    }
+    /** Zero-skipping exact product; the regular-representation matrices are signed-permutation sparse. */
+    private static RationalMatrix sparseMultiply(RationalMatrix a,RationalMatrix b) {
+        int n=a.rows(),k=a.columns(),m=b.columns(); Rational[][] out=new Rational[n][m];
+        for(Rational[] row:out) Arrays.fill(row,Rational.ZERO);
+        for(int i=0;i<n;i++) for(int l=0;l<k;l++) {
+            Rational av=a.get(i,l); if(av.signum()==0) continue;
+            for(int j=0;j<m;j++) { Rational bv=b.get(l,j); if(bv.signum()!=0) out[i][j]=out[i][j].add(av.multiply(bv)); }
+        }
+        return new RationalMatrix(out);
+    }
+    private static RationalVector anticommutator(CCDRFinitePath.AlgebraicRoute r,RationalVector x,RationalVector y) {
+        return carrierProduct(r,x,y).add(carrierProduct(r,y,x));
+    }
+    /** N x N 0/1 matrix: entry 1 iff i != j and x_i x_j + x_j x_i = 0 in the actual product. */
+    public static RationalMatrix anticommutationGraph(RationalMatrix rows) {
+        CCDRFinitePath.AlgebraicRoute r=carrierRoute(rows); int n=rows.rows(); Rational[][] out=new Rational[n][n];
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++)
+            out[i][j]=(i!=j && isZeroVector(anticommutator(r,rows.row(i),rows.row(j))))?Rational.ONE:Rational.ZERO;
+        return new RationalMatrix(out);
+    }
+    /** One row [max_ij ||L_xi L_xj + L_xj L_xi - 2<xi,xj> I||_F^2,
+     *           max_ij ||R_xi R_xj + R_xj R_xi - 2<xi,xj> I||_F^2,
+     *           max_ij ||xi xj + xj xi - 2<xi,xj> 1||^2].
+     * All three vanish iff the rows span a spin factor whose left and right regular
+     * actions are genuine (associative) Clifford representations. */
+    public static RationalMatrix cliffordSystemCertificate(RationalMatrix rows) {
+        CCDRFinitePath.AlgebraicRoute r=carrierRoute(rows); int n=rows.rows(),d=rows.columns();
+        List<RationalMatrix> l=new ArrayList<>(),rr=new ArrayList<>();
+        for(int i=0;i<n;i++) { l.add(carrierMultiplicationMatrix(r,rows.row(i),true)); rr.add(carrierMultiplicationMatrix(r,rows.row(i),false)); }
+        Rational wl=Rational.ZERO,wr=Rational.ZERO,ws=Rational.ZERO; RationalMatrix id=RationalMatrix.identity(d);
+        for(int i=0;i<n;i++) for(int j=i;j<n;j++) {
+            Rational two=Rational.of(2).multiply(rows.row(i).dot(rows.row(j)));
+            RationalMatrix a=sparseMultiply(l.get(i),l.get(j)).add(sparseMultiply(l.get(j),l.get(i))).subtract(id.scale(two));
+            RationalMatrix b=sparseMultiply(rr.get(i),rr.get(j)).add(sparseMultiply(rr.get(j),rr.get(i))).subtract(id.scale(two));
+            RationalVector s=anticommutator(r,rows.row(i),rows.row(j)).add(unitVector(d,0).scale(two.negate()));
+            wl=max(wl,squaredFrobenius(a)); wr=max(wr,squaredFrobenius(b)); ws=max(ws,s.dot(s));
+        }
+        return new RationalMatrix(new Rational[][]{{wl,wr,ws}});
+    }
+    private static boolean isZeroVector(RationalVector v) { for(int k=0;k<v.dimension();k++) if(v.get(k).signum()!=0) return false; return true; }
+    private static Rational max(Rational a,Rational b) { return a.compareTo(b)>=0?a:b; }
+    /** The 64 real basis vectors of the Dixon-Z2 real form fixed by the native involution. */
+    public static RationalMatrix dixonHermitianBasis() {
+        List<Rational[]> out=new ArrayList<>();
+        for(int k=0;k<128;k++) {
+            RationalVector e=unitVector(128,k);
+            if(RationalDixonZ2.fromVector(e).conjugate().toVector().equals(e)) {
+                Rational[] row=new Rational[128]; for(int c=0;c<128;c++) row[c]=e.get(c); out.add(row);
+            }
+        }
+        return new RationalMatrix(out.toArray(new Rational[0][]));
+    }
+    /** Rows [size, number of maximal cliques] of the exact anticommutation graph on
+     * the 64 self-adjoint Dixon basis units (Bron-Kerbosch with pivoting). The
+     * clique number is the Motzkin-Straus denominator of Task104. */
+    public static RationalMatrix dixonHermitianCliqueProfile() {
+        RationalMatrix g=anticommutationGraph(dixonHermitianBasis()); int n=g.rows();
+        List<BitSet> adj=new ArrayList<>();
+        for(int i=0;i<n;i++) { BitSet b=new BitSet(n); for(int j=0;j<n;j++) if(g.get(i,j).signum()!=0) b.set(j); adj.add(b); }
+        TreeMap<Integer,Integer> counts=new TreeMap<>();
+        BitSet all=new BitSet(n); all.set(0,n);
+        bronKerbosch(0,all,new BitSet(n),adj,counts);
+        Rational[][] out=new Rational[counts.size()][2]; int i=0;
+        for(Map.Entry<Integer,Integer> e:counts.entrySet()) { out[i][0]=Rational.of(e.getKey()); out[i][1]=Rational.of(e.getValue()); i++; }
+        return new RationalMatrix(out);
+    }
+    private static void bronKerbosch(int size,BitSet p,BitSet x,List<BitSet> adj,Map<Integer,Integer> counts) {
+        if(p.isEmpty() && x.isEmpty()) { counts.merge(size,1,Integer::sum); return; }
+        BitSet px=(BitSet)p.clone(); px.or(x); int pivot=-1,best=-1;
+        for(int u=px.nextSetBit(0);u>=0;u=px.nextSetBit(u+1)) { BitSet t=(BitSet)p.clone(); t.and(adj.get(u)); if(t.cardinality()>best) { best=t.cardinality(); pivot=u; } }
+        BitSet cand=(BitSet)p.clone(); cand.andNot(adj.get(pivot));
+        for(int v=cand.nextSetBit(0);v>=0;v=cand.nextSetBit(v+1)) {
+            BitSet np=(BitSet)p.clone(); np.and(adj.get(v)); BitSet nx=(BitSet)x.clone(); nx.and(adj.get(v));
+            bronKerbosch(size+1,np,nx,adj,counts); p.clear(v); x.set(v);
+        }
+    }
+    /** Task106. Rows 0..k-2 are a Clifford system (certified separately); the last row b
+     * defines the native complex structure J=R_b (right multiplication). Returns:
+     *  row 0: [k-1, dim span{L_a L_c/2}, dim z(J), dim centre, dim derived algebra, ||J^2+I||_F^2]
+     *  rows 1..: [phi, multiplicity, dim common kernel on the carrier, 0,0,0] for each rational
+     *            eigenvalue phi of G^{-1}K (K Killing form, G trace form) on z(J);
+     *  then rows [mu, multiplicity of mu as eigenvalue of Y^2, dim(E_mu cap colour kernel), -1,0,0]
+     *            where Y spans the centre (when it is one-dimensional) and the colour kernel
+     *            is the common kernel of the largest Killing eigen-ideal.
+     * Everything is exact rational linear algebra on the native regular representation;
+     * nothing about the Standard Model is inserted. */
+    public static RationalMatrix spinCentraliserProfile(RationalMatrix rows) {
+        CCDRFinitePath.AlgebraicRoute r=carrierRoute(rows); int k=rows.rows()-1,d=rows.columns();
+        if(k<2) throw MathFailure.invalid("At least two Clifford rows and one complex-structure row are required");
+        List<RationalMatrix> l=new ArrayList<>();
+        for(int i=0;i<k;i++) l.add(carrierMultiplicationMatrix(r,rows.row(i),true));
+        RationalMatrix j=carrierMultiplicationMatrix(r,rows.row(k),false);
+        List<RationalMatrix> gens=new ArrayList<>();
+        for(int a=0;a<k;a++) for(int c=a+1;c<k;c++) gens.add(sparseMultiply(l.get(a),l.get(c)).scale(Rational.of(1,2)));
+        int g=gens.size();
+        int soDim=flattenColumns(gens).rank();
+        List<RationalMatrix> comm=new ArrayList<>();
+        for(RationalMatrix x:gens) comm.add(sparseMultiply(x,j).subtract(sparseMultiply(j,x)));
+        List<RationalVector> null_=flattenColumns(comm).nullspace();
+        List<RationalMatrix> z=new ArrayList<>();
+        for(RationalVector v:null_) { RationalMatrix m=zero(d); for(int t=0;t<g;t++) if(v.get(t).signum()!=0) m=m.add(gens.get(t).scale(v.get(t))); z.add(m); }
+        int n=z.size();
+        Rational[][] gram=new Rational[n][n];
+        for(int a=0;a<n;a++) for(int c=0;c<n;c++) gram[a][c]=frobenius(z.get(a),z.get(c));
+        RationalMatrix gm=new RationalMatrix(gram),gi=gm.inverse();
+        // structure constants [z_a,z_c]=sum_e s[a][c][e] z_e
+        Rational[][][] s=new Rational[n][n][];
+        for(int a=0;a<n;a++) for(int c=0;c<n;c++) {
+            if(c<a) { s[a][c]=new Rational[n]; for(int e=0;e<n;e++) s[a][c][e]=s[c][a][e].negate(); continue; }
+            RationalMatrix br=sparseMultiply(z.get(a),z.get(c)).subtract(sparseMultiply(z.get(c),z.get(a)));
+            Rational[] rhs=new Rational[n]; for(int e=0;e<n;e++) rhs[e]=frobenius(z.get(e),br);
+            RationalVector co=gi.multiply(new RationalVector(rhs)); s[a][c]=new Rational[n]; for(int e=0;e<n;e++) s[a][c][e]=co.get(e);
+        }
+        // centre and derived algebra
+        Rational[][] cen=new Rational[n*n][n];
+        for(int c=0;c<n;c++) for(int e=0;e<n;e++) for(int a=0;a<n;a++) cen[c*n+e][a]=s[a][c][e];
+        List<RationalVector> centre=n==0?new ArrayList<>():new RationalMatrix(cen).nullspace();
+        Rational[][] der=new Rational[Math.max(1,n*n)][Math.max(1,n)];
+        for(Rational[] row:der) Arrays.fill(row,Rational.ZERO);
+        for(int a=0;a<n;a++) for(int c=0;c<n;c++) for(int e=0;e<n;e++) der[a*n+c][e]=s[a][c][e];
+        int derived=n==0?0:new RationalMatrix(der).rank();
+        // Killing form and phi=G^{-1}K
+        List<RationalMatrix> ad=new ArrayList<>();
+        for(int a=0;a<n;a++) { Rational[][] m=new Rational[n][n]; for(int c=0;c<n;c++) for(int e=0;e<n;e++) m[e][c]=s[a][c][e]; ad.add(new RationalMatrix(m)); }
+        Rational[][] kill=new Rational[n][n];
+        for(int a=0;a<n;a++) for(int c=0;c<n;c++) kill[a][c]=ad.get(a).multiply(ad.get(c)).trace();
+        List<Rational[]> out=new ArrayList<>();
+        out.add(new Rational[]{Rational.of(k),Rational.of(soDim),Rational.of(n),Rational.of(centre.size()),Rational.of(derived),squaredFrobenius(sparseMultiply(j,j).add(RationalMatrix.identity(d)))});
+        if(n==0) return new RationalMatrix(out.toArray(new Rational[0][]));
+        RationalMatrix phi=gi.multiply(new RationalMatrix(kill));
+        List<Rational> eig=new ArrayList<>(new TreeSet<>(phi.rationalEigenvalues()));
+        List<RationalMatrix> colour=null; int colourMult=-1;
+        for(Rational mu:eig) {
+            List<RationalVector> space=phi.eigenspace(mu); List<RationalMatrix> ideal=new ArrayList<>();
+            for(RationalVector v:space) { RationalMatrix m=zero(d); for(int a=0;a<n;a++) if(v.get(a).signum()!=0) m=m.add(z.get(a).scale(v.get(a))); ideal.add(m); }
+            int ker=d-stackRows(ideal).rank();
+            out.add(new Rational[]{mu,Rational.of(space.size()),Rational.of(ker),Rational.ZERO,Rational.ZERO,Rational.ZERO});
+            if(mu.signum()!=0 && space.size()>colourMult) { colourMult=space.size(); colour=ideal; }
+        }
+        if(centre.size()==1 && colour!=null) {
+            RationalMatrix y=zero(d); RationalVector v=centre.get(0);
+            for(int a=0;a<n;a++) if(v.get(a).signum()!=0) y=y.add(z.get(a).scale(v.get(a)));
+            RationalMatrix y2=sparseMultiply(y,y);
+            for(Rational mu:quadraticRoots(y2)) {
+                RationalMatrix shifted=y2.subtract(RationalMatrix.identity(d).scale(mu));
+                int mult=d-shifted.rank();
+                List<RationalMatrix> withColour=new ArrayList<>(colour); withColour.add(shifted);
+                int inter=d-stackRows(withColour).rank();
+                out.add(new Rational[]{mu,Rational.of(mult),Rational.of(inter),Rational.of(-1),Rational.ZERO,Rational.ZERO});
+            }
+        }
+        return new RationalMatrix(out.toArray(new Rational[0][]));
+    }
+    /** Rational roots of the minimal polynomial of m when it has degree <= 2 (Krylov on e_0..); empty otherwise. */
+    private static List<Rational> quadraticRoots(RationalMatrix m) {
+        int d=m.rows(); List<Rational> roots=new ArrayList<>();
+        // minimal polynomial of a diagonalisable symmetric-square operator: test degree 1, then 2, on the whole matrix
+        RationalMatrix id=RationalMatrix.identity(d),m2=sparseMultiply(m,m);
+        Rational tr=m.trace().multiply(Rational.of(1,d));
+        if(m.subtract(id.scale(tr)).isZero()) { roots.add(tr); return roots; }
+        // solve m^2 = p m + q I using two independent entries
+        Rational[][] a=new Rational[d*d][2]; Rational[] rhs=new Rational[d*d];
+        for(int i=0;i<d;i++) for(int c=0;c<d;c++) { a[i*d+c][0]=m.get(i,c); a[i*d+c][1]=i==c?Rational.ONE:Rational.ZERO; rhs[i*d+c]=m2.get(i,c); }
+        RationalVector pq=new RationalMatrix(a).minimumNormLeastSquares(new RationalVector(rhs));
+        Rational p=pq.get(0),q=pq.get(1);
+        if(!m2.subtract(m.scale(p)).subtract(id.scale(q)).isZero()) return roots;
+        // x^2 - p x - q = 0 ; rational roots only
+        Rational disc=p.multiply(p).add(Rational.of(4).multiply(q));
+        Rational sq=rationalSqrt(disc); if(sq==null) return roots;
+        roots.add(p.add(sq).multiply(Rational.of(1,2))); roots.add(p.subtract(sq).multiply(Rational.of(1,2)));
+        Collections.sort(roots); return roots;
+    }
+    private static Rational rationalSqrt(Rational x) {
+        if(x.signum()<0) return null; if(x.signum()==0) return Rational.ZERO;
+        java.math.BigInteger n=x.numerator(),dd=x.denominator(),rn=isqrt(n),rd=isqrt(dd);
+        if(rn.multiply(rn).equals(n) && rd.multiply(rd).equals(dd)) return Rational.of(rn).divide(Rational.of(rd));
+        return null;
+    }
+    private static java.math.BigInteger isqrt(java.math.BigInteger n) {
+        java.math.BigInteger x=java.math.BigInteger.ONE.shiftLeft(n.bitLength()/2+1);
+        while(true) { java.math.BigInteger y=x.add(n.divide(x)).shiftRight(1); if(y.compareTo(x)>=0) return x; x=y; }
+    }
+    private static RationalMatrix zero(int d) { Rational[][] m=new Rational[d][d]; for(Rational[] row:m) Arrays.fill(row,Rational.ZERO); return new RationalMatrix(m); }
+    private static Rational frobenius(RationalMatrix a,RationalMatrix b) {
+        Rational t=Rational.ZERO;
+        for(int i=0;i<a.rows();i++) for(int c=0;c<a.columns();c++) { Rational x=a.get(i,c); if(x.signum()!=0) { Rational y=b.get(i,c); if(y.signum()!=0) t=t.add(x.multiply(y)); } }
+        return t;
+    }
+    /** Columns = flattened matrices. */
+    private static RationalMatrix flattenColumns(List<RationalMatrix> ms) {
+        int d=ms.get(0).rows(),e=ms.get(0).columns(); Rational[][] out=new Rational[d*e][ms.size()];
+        for(int t=0;t<ms.size();t++) for(int i=0;i<d;i++) for(int c=0;c<e;c++) out[i*e+c][t]=ms.get(t).get(i,c);
+        return new RationalMatrix(out);
+    }
+    private static RationalMatrix stackRows(List<RationalMatrix> ms) {
+        int d=ms.get(0).columns(); List<Rational[]> rows=new ArrayList<>();
+        for(RationalMatrix m:ms) for(int i=0;i<m.rows();i++) { Rational[] row=new Rational[d]; for(int c=0;c<d;c++) row[c]=m.get(i,c); rows.add(row); }
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
     private RationalMatrix nativePairPotential(RationalMatrix f,boolean plus) {
         field(f);int n=f.rows(),d=algebraDimension();Rational[][] out=new Rational[n][n];
         for(int i=0;i<n;i++)for(int j=0;j<n;j++) {

@@ -145,4 +145,22 @@ public final class DAOModuleFlow {
         return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
                 .performAlgebraTransfer("analyze");
     }
+    public static IAlgebraFlow<RationalMatrix> nativeTraceFormCertificate(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-trace-form-certificate",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeUniformMeasureEnergies(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-uniform-measure-energies",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> anticommutationGraph(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-anticommutation-graph");
+    }
+    public static IAlgebraFlow<RationalMatrix> cliffordSystemCertificate(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-clifford-system-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> spinCentraliserProfile(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-spin-centraliser-profile");
+    }
+    public static IAlgebraFlow<RationalMatrix> dixonHermitianCliqueProfile(ConcreteMathematics math) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.dixon-hermitian-clique-profile");
+    }
 }

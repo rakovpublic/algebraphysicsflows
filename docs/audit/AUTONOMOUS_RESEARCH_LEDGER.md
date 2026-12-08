@@ -1,6 +1,16 @@
 # Autonomous CCDR research ledger
 
-## Current Tasks100–102 — live input413c5a3805a7825015f29f8a4657b9d8c49f6056
+## Current Tasks103–107 — live input447e285a9dbb9e91296d47f46fada13703e03c59
+
+This entry supersedes older current labels without rewriting historical evidence. Live `ccdr-derivation-audit` at `447e285a` (Tasks100–102 committed), local `research/task103-plus`, UNCOMMITTED; no commit/push/reset. Untouched-clone baseline Maven 1539 tests, 0 failures/errors/skips, 15:50 min. Final clean Maven 1556 tests/197 suites, 0 failures/errors/skips, exit 0, 15:53 min. Focused 17/17. Independent Python 12/12. Catalog/coverage check OK (2133 ops/83 builders). JDK 17.0.21.1+2/Maven 3.9.11 outside PATH; source/target 1.8.
+- 103: \|x-x*\|^2=2(\|x\|^2-tau(x^2)) on both carriers (P4/P5). The involution penalty is the native trace potential. Unit nilpotents have defect exactly 2. Trace signatures (1,7)/(64,64). Exact O penalised fibre min(4,4/7+4 lambda), first-order switch at 6/7 (selects the trivial real line: negative).
+- 104: corrects Task100's bound: Dixon m_+<=4/9 by a native 9-clique of anticommuting self-adjoint involutions. Clique profile {1:1,3:165,5:1152,7:1616,9:80}. Basis-diagonal minimum exactly 4/9 (Motzkin–Straus). Global 4/9 numerical only (Conj 104.C). Penalised curve numerically 2l-9l^2/4 (l<=4/9). Complexified spin factor provably >=4/9.
+- 105: exact native Cl(9,0) by left and right multiplication. Volume ±I; R^128=8x16 isotypic; V9 maximal spin factor.
+- 106: centraliser of R_{e4} in native so(9) is su(3)+su(2)+u(1) (exact). Y^2=-9/4 on 32 colour singlets, -1/4 on 96: ratio 3. All weak doublets; vector-like (numerical). Krasnov's Spin(9) mechanism, realised natively. R_{e1} gives 10 dimensions: J not selected.
+- 107 (DA/O): Cl(0,7)/so(7); centraliser of every R_{e_b} is su(3)+u(1); no su(2).
+- Preserved: Task099 unrestricted 0; Tasks100–102 parity/A6 results; no SM data inserted; the multiplicity 8 is not a generation count; the oscillating-crystallisation swap was not investigated; local async chi->1 core kept. All six paths remain OPEN. Continue at Task108 via NEXT_SESSION_CHECKPOINT_TASK103_PLUS.md.
+
+## Historical Tasks100–102 — live input413c5a3805a7825015f29f8a4657b9d8c49f6056
 
 This entry supersedes older current labels without rewriting historical evidence. Live branch `ccdr-derivation-audit` at `413c5a38`, parent `8b82426a`; UNCOMMITTED research extension; no commit/push/reset/history rewrite. At session start all626 Task091 tested-source entries matched the committed input. Final clean Maven1539 tests/192 suites,0 failures/errors/skips,exit0,12:29min;focused19/19;independent Python14+7,exit0;final tested-source manifest631=629 unchanged+2 expected added,0 changed,0 removed. Runtime Oracle JDK17.0.4.1/Maven3.9.11;source/target1.8;not JDK8 runtime.
 

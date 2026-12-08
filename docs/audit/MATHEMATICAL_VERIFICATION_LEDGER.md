@@ -112,3 +112,10 @@ For each shift, every basis pair/triple constraint is evaluated. An equation may
 - `DAOActionAuditExactTest`: 4 tests.
 
 These 28 new test methods are identity/negative/integration tests, not merely construction checks. Existing invalid DAO test source was repaired against the real JUnit4/API contracts; existing catalog/law tests were retained. See `GEMMA_PROGRESS.md` for final Maven totals and commands.
+
+## Tasks103–107 verification record (input 447e285a)
+
+- New exact JUnit: Task103TraceFormPenaltyExactTest (4), Task104DixonHermitianGapExactTest (5), Task105CliffordNineExactTest (4), Task106SpinCentraliserExactTest (2), Task107OctonionSpinSevenExactTest (2).
+- Independent: `tools/test_task103_independent.py` (12, Java-independent Cayley–Dickson code, exact Fractions/GF(p), floating only for the labelled centraliser checks).
+- Full clean verify: 1556 tests, 0 failures/errors/skips. See TASK103_PLUS_VERIFICATION_SUMMARY.json.
+- Floating evidence (not proof): global m_+=4/9, the penalised Dixon curve, vector-likeness and the complex-structure scan.

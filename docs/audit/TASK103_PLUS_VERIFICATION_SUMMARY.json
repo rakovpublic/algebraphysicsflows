@@ -1,0 +1,78 @@
+{
+ "task_range": [
+  103,
+  107
+ ],
+ "input_head": "447e285a9dbb9e91296d47f46fada13703e03c59",
+ "parent_head": "413c5a3805a7825015f29f8a4657b9d8c49f6056",
+ "branch": "research/task103-plus (local, uncommitted)",
+ "toolchain": {
+  "jdk": "Temurin 17.0.21.1+2 (/tmp/ccdr-java-toolchain/jdk, not on PATH)",
+  "maven": "3.9.11",
+  "source_target": "1.8"
+ },
+ "baseline": {
+  "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tree": "fresh untouched clone at input head",
+  "tests": 1539,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "total_time": "15:50 min",
+  "exit_status": 0,
+  "wall_seconds": 951,
+  "log": "evidence/task103/baseline-full-verify.txt"
+ },
+ "final": {
+  "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tests": 1556,
+  "suites": 197,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "total_time": "15:53 min",
+  "finished_at": "2026-12-08T09:30:27Z",
+  "exit_status": 0,
+  "wall_seconds": 955,
+  "log": "evidence/task103/final-full-verify.txt",
+  "surefire_xml": "evidence/task103/final-surefire/"
+ },
+ "focused_new_junit": {
+  "Task103TraceFormPenaltyExactTest": 4,
+  "Task104DixonHermitianGapExactTest": 5,
+  "Task105CliffordNineExactTest": 4,
+  "Task106SpinCentraliserExactTest": 2,
+  "Task107OctonionSpinSevenExactTest": 2,
+  "total": 17,
+  "all_passed_in_final": true
+ },
+ "independent_python": {
+  "command": "python3 tools/test_task103_independent.py -v",
+  "tests": 12,
+  "result": "OK",
+  "exit_status": 0,
+  "log": "evidence/task103/python-final.txt"
+ },
+ "catalog_coverage": {
+  "command": "python3 tools/sync_native_catalog.py --check",
+  "operations": 2133,
+  "builders": 83,
+  "exit_status": 0,
+  "catalog_rows": 2134
+ },
+ "numerical_evidence_not_proof": [
+  "evidence/task103/numeric-selfadjoint-minimisation.txt",
+  "evidence/task103/numeric-penalised-curve.txt",
+  "evidence/task103/numeric-centraliser-scan.txt",
+  "evidence/task103/numeric-centraliser-module.txt"
+ ],
+ "tested_source_manifest": "evidence/task103/tested-source-manifest.json",
+ "development_failures": [
+  "complexified spin-factor witness expected E=196/5625, native gave 4/9; claim withdrawn, test replaced by sector bound",
+  "conjecture m^D(lambda)=min(2 lambda,4/9) refuted numerically"
+ ],
+ "ci": "no CI evidence; local runs only",
+ "generated_at": "2026-12-08T09:31:26.007540+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "task_range": [
+    91,
+    99
+  ],
+  "last_completed_task": 99,
+  "next_task": 100,
+  "input_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "branch": "research/task091-plus",
+  "committed_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "working_tree": "UNCOMMITTED;no commit/push/history rewrite",
+  "verification": "TASK091_PLUS_VERIFICATION_SUMMARY.json",
+  "manifest": "evidence/task091/tested-source-manifest.json",
+  "physical_SM_derived": false,
+  "six_physical_paths": {
+    "P1": "OPEN",
+    "P2": "OPEN",
+    "P3": "OPEN",
+    "P4": "OPEN",
+    "P5": "OPEN",
+    "P6": "OPEN"
+  },
+  "six_path_matrix": "TASK091_PLUS_SIX_PATH_MATRIX.json",
+  "six_by_layer_matrix": "TASK091_PLUS_SIX_BY_LAYER_MATRIX.json",
+  "candidate_comparison": "TASK091_PLUS_CANDIDATE_COMPARISON.json",
+  "proof_graph": "TASK091_PLUS_PROOF_DEPENDENCIES.json",
+  "substitution_graph": "TASK091_PLUS_SUBSTITUTION_GRAPH.json",
+  "proofs": "TASK091_PLUS_MATHEMATICAL_RESULTS.md",
+  "source_audit": "TASK091_PLUS_SOURCE_AUDIT.md",
+  "baseline": {
+    "exit_status": 0,
+    "seconds": 1494.641634464264,
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "execution_tree": "/tmp/ccdr091-base",
+    "suites": 187,
+    "tests": 1494,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "manifest_entries": 623,
+    "source_mismatches": []
+  },
+  "final": {
+    "exit_status": 0,
+    "seconds": 1462.9413628578186,
+    "suites": 189,
+    "tests": 1520,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "post_run_source_mismatches": []
+  },
+  "independent_tests": 178,
+  "native_source_freeze_entries": 626,
+  "postfreeze_Task099": {
+    "scope": "additional analytic theorem with separate exact native structure-constant certificate;no extra JUnit/P5 claim",
+    "script": "evidence/task091/check_centered_dixon_nilpotent.py",
+    "script_sha256": "9527a3bbf30a0593bbc60eae7d37890e51cff244dd29857499b27cd63ffb97f0",
+    "result": "evidence/task091/centered-dixon-nilpotent.json",
+    "result_sha256": "79754090cf9a4da80e9954bc96d589c71f389fcf59379806e8e606bd81584a80",
+    "exit_status": 0
+  },
+  "strongest_new_results": [
+    "ConditionalA6 scalar re-embedding with remaining light rank4 obstruction",
+    "Centered imaginaryO global fibre moment minimum4/7",
+    "Centered full128Dixon unit-fibre zero minimum with native nilpotent witness",
+    "NativeC3 non-singlet finite bosonic field model,sextic nonclosure,integer two-node code/nonlocal covariance",
+    "Nine-direction,volume-Weyl/axis/endpoint/adjacent-sector scoped identities"
+  ],
+  "mandatory_missing": [
+    "native algebra/real-form/module selector",
+    "physical chirality/spin/two-endpoint domains independently forCDT,CST,CFS andboth algebras",
+    "nondegenerate spectral/scalar/Yukawa/generation completion",
+    "full anomalies/global matching/chiral amplitudes/controlledRG/continuum"
+  ],
+  "hard_core": "local asynchronous chi->1 retained",
+  "excluded_substitution": "not investigated",
+  "historical_status": "evidence/task091/input-AUTONOMOUS_RESEARCH_STATUS.json",
+  "generated_at": "2026-12-08T00:54:11.490927+00:00"
+}

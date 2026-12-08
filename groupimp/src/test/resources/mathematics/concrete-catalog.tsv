@@ -843,6 +843,12 @@ CCDRFinitePath.field-native-null-product-certificate	CCDRFinitePathAlgebra	CCDRF
 CCDRFinitePath.field-native-hermitian-anticommutator-potential	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-hermitian-anticommutator-potential	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 CCDRFinitePath.field-native-involution-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-involution-certificate	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 CCDRFinitePath.field-native-adjoint-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-adjoint-certificate	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+CCDRFinitePath.field-native-trace-form-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-trace-form-certificate	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+CCDRFinitePath.field-native-uniform-measure-energies	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-uniform-measure-energies	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+CCDRFinitePath.carrier-anticommutation-graph	CCDRFinitePathAlgebra	CCDRFinitePath.carrier-anticommutation-graph	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
+CCDRFinitePath.carrier-clifford-system-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.carrier-clifford-system-certificate	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
+CCDRFinitePath.carrier-spin-centraliser-profile	CCDRFinitePathAlgebra	CCDRFinitePath.carrier-spin-centraliser-profile	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
+CCDRFinitePath.dixon-hermitian-clique-profile	CCDRFinitePathAlgebra	CCDRFinitePath.dixon-hermitian-clique-profile	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.field-native-order-three-automorphism	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-order-three-automorphism	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 CCDRFinitePath.finite-z2-gft-closure-projector	CCDRFinitePathAlgebra	CCDRFinitePath.finite-z2-gft-closure-projector	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.finite-z2-gft-quartic-frg	CCDRFinitePathAlgebra	CCDRFinitePath.finite-z2-gft-quartic-frg	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
