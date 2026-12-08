@@ -411,3 +411,20 @@ Native clean verify SUCCESS: 1376 tests, 172 suites,0 failures/errors/skips, run
 - Primal-cochain Hodge-star grading (f_k ≠ f_{d−k}); native ε (taste non-singlet) gives zero overlap index; continuous gradings are blind.
 - Ordering averaging does not isotropise 4D Wilson weights.
 ### Next task: 242 (carry-over list in `NEXT_SESSION_CHECKPOINT_TASK242_PLUS.md`).
+
+## Session 19 — Tasks 242–305 (input b57e61f; uncommitted delta)
+### Actions
+- Verified that b57e61f = 420f1939 + session18.patch verbatim (tree 0f50791b); reproduced baseline Maven (1 624 tests, 0 failures).
+- Corrected Session 18 errata in source and docs; added 6 registered operations (+6 DA/O facades, +5 Two-Tier facades), regenerated
+  catalog (2 188 ops) and coverage, 12 JUnit + 14 independent controls.
+### Results
+- Exact principal-argument charge and Ind = −Q as an equality of certified integers (U(1) q ≤ 3, U(2), U(3)) (P5).
+- A-posteriori sign(H) enclosure theorem T245.1 (P4) with exact GW identity for the candidate; finite locality bound (non-informative at L ≤ 5).
+- Exact 4D overlap index on 3×3×2×2 tori (P2/P5); 2⁴ exception.
+- Cubical ≠ simplicial Kähler–Dirac (no isometric intertwiner; DEC star singular) (P4).
+- DA/O module (conditional on chosen V): Cl(8) doubling, anomaly cubic 18 y_Q ℓ₂ℓ₃, Y_SM via y_ν = 0, Z₆, Higgs as L→R intertwiners, Q = T₃+Y.
+- CST: perfect-2-matching support/sign theorem T216.1′ (P4/P5); quaternionic/real fibres have no parity walls (P4).
+### Failed constructions / obstructions
+- No isometric cubical→simplicial overlap transfer; KD ε-index ≡ rank·χ = 0; V ≇ V̄ (real structure needs V ⊕ V̄); generations unconstrained;
+  admissibility violations at plaquette defect 1–2 break Ind = −Q.
+### Next task: 306 (carry-over list in `NEXT_SESSION_CHECKPOINT_TASK306_PLUS.md`). N1–N6: none satisfied.

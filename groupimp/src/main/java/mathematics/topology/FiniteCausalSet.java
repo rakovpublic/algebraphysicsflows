@@ -421,11 +421,16 @@ public final class FiniteCausalSet implements Serializable {
     }
     // ===================== Session 18 (Tasks213-216): certified census, twin lemma, exact U(1)-gauged Pfaffian identity =====================
     private static final long PF_PRIME=2147483629L;
+    /** Largest N for which the Hadamard bound (N-1)^{N/4} < PF_PRIME/2 certifies the symmetric lift (Session 19 correction of the stale 'N <= 40'). */
+    public static final int PF_MAX_N=25;
     private static long modInverse(long a) { long r=1,b=Math.floorMod(a,PF_PRIME),e=PF_PRIME-2; while(e>0) { if((e&1)==1) r=r*b%PF_PRIME; b=b*b%PF_PRIME; e>>=1; } return r; }
     /** Pf(C - C^T) of the 2D order of the permutation, modulo PF_PRIME, lifted to (-p/2,p/2).
-     * Exact because |Pf|^2 = |det| <= (N-1)^{N/2} (Hadamard) < (p/2)^2 for N <= 40. */
-    static long modularTwoOrderPfaffian(int[] perm) {
-        int n=perm.length; if(n%2==1) return 0; long[][] a=new long[n][n];
+     * Exact lift (Session 19, Task242 correction): Hadamard gives |Pf A| = |det A|^{1/2} <= (N-1)^{N/4} (rows have N-1 entries of modulus 1),
+     * and (N-1)^{N/4} < p/2 = 1073741814.5 holds for every even N <= 24 (23^6 = 148035889) but FAILS at N = 26 (25^{6.5} = 1220703125).
+     * Odd N give Pf = 0 trivially, so the certified range is N <= 25; larger inputs are rejected (PF_MAX_N). The census itself uses N <= 11. */
+    public static long modularTwoOrderPfaffian(int[] perm) {
+        int n=perm.length; if(n>PF_MAX_N) throw new IllegalArgumentException("modular Pfaffian lift certified only for N <= "+PF_MAX_N+" ((N-1)^{N/4} < p/2)");
+        if(n%2==1) return 0; long[][] a=new long[n][n];
         for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(perm[i]<perm[j]) { a[i][j]=1; a[j][i]=PF_PRIME-1; }
         long pf=1;
         for(int k=0;k<n;k+=2) {
@@ -490,7 +495,11 @@ public final class FiniteCausalSet implements Serializable {
      * Rows: 0 [N, #relations, Pf(A_U), Re det(iK_U), Im det(iK_U), flag Pf = det];
      * 1 [det(iK_U^G), flag gauge invariant, Pf at trivial links, n_-(iK_U), flag sign det = (-1)^{n_-}, sign changes along the path s=0..S];
      * 2 [first s with det(iK(s))=0 or -1, number of independent cycles of the comparability graph (relations - N + components),
-     * flag (forest => det(iK_U) = det at trivial links and no sign change: the links gauge away), S, 0, 0]. */
+     * flag (forest => det(iK_U) = det at trivial links and no sign change: the links gauge away), S, 0, 0].
+     * Session 19 correction (Task242/2.4): the flag in row 2 only certifies the implication "forest => gauge-trivial". The Session 18 converse
+     * ("every cyclic comparability graph gives a nonconstant determinant whose sign changes") is FALSE: p = (3,0,1,2) has an isolated vertex
+     * and det(iK_U) = 0 identically although the graph contains a triangle. The correct support/sign theorem is
+     * {@link #gaugedPauliJordanSupportTheorem(int[],int)}. */
     public static mathematics.linear.RationalMatrix u1GaugedPauliJordanCertificate(int[] perm,int seed,int steps) {
         int n=perm.length; if(n<1 || n>10 || steps<1 || steps>16) throw new IllegalArgumentException("1<=N<=10, 1<=steps<=16");
         Random rng=new Random(seed); Rational[][] t=new Rational[n][n]; int rel=0;
@@ -536,4 +545,91 @@ public final class FiniteCausalSet implements Serializable {
     }
     private static Rational flag18(boolean b) { return b?Rational.ONE:Rational.ZERO; }
     private static int find(int[] p,int x) { while(p[x]!=x) x=p[x]=p[p[x]]; return x; }
+
+    // ===================== Session 19 (Task242 / prompt 2.4): exact support and sign theorem for the U(1)-gauged Pauli-Jordan determinant =====================
+    /** Task242/T216.1' (P4 theorem, P2 exact certificate, P5 with the independent Python control). For the comparability graph G of a 2D order
+     * and K_U (K_ij = u_e for i<j related, K_ji = -conj u_e), expand det(iK_U) = i^N sum_sigma sgn(sigma) prod K_{i sigma(i)} over cycle covers
+     * of G (permutations without fixed points supported on edges). A 2-cycle contributes K_ij K_ji = -1 (no link dependence), a directed cycle
+     * of length >= 3 contributes a nontrivial character of U(1)^E; distinct vertex-disjoint oriented long-cycle families give distinct characters
+     * (the exponent vector determines the union of cycles and the orientation). Within one family every completion by a perfect matching of
+     * G - V(cycles) has the same sign. Hence
+     * (a) det(iK_U) is not identically 0  <=>  G has a perfect 2-matching (cycle cover by edges and cycles) <=> |N(A)| >= |A| for every
+     *     independent set A (Tutte); an isolated vertex kills it (counterexample (3,0,1,2) to the Session 18 cycle-rank claim);
+     * (b) the coefficient of the character of a long-cycle family C has modulus #PM(G - V(C)) (exact, no cancellation);
+     * (c) det(iK_U) is nonconstant <=> some perfect 2-matching has a cycle of length >= 3;
+     * (d) if det is nonconstant and #PM(G) = 0 (always for odd N) the torus mean (= constant term) vanishes, so det takes both signs: a sign
+     *     change (spectral wall) is forced;
+     * (e) if G is bipartite (height <= 2), iK_U = [[0, iX],[-iX^*, 0]] up to permutation and det(iK_U) = (-1)^{N/2} |det X|^2 never changes sign.
+     * Even N, non-bipartite, #PM(G) > 0 is NOT decided by (a)-(e) (open; the Session 19 census found no sign change there).
+     * Rows: 0 [N, #edges, cycle rank, flag perfect 2-matching exists (bipartite double cover matching), #PM(G), flag bipartite];
+     * 1 [#nonzero characters, flag expansion = exact Gaussian elimination determinant at all sample links, flag |coefficient| = #PM(G - V(C)) for all C,
+     *    constant term (real part), flag (det not identically 0 <=> perfect 2-matching), flag (nonconstant <=> a cover with a long cycle exists)];
+     * 2 [#samples with det > 0, #samples with det < 0, flag (forced sign change => both signs found), flag (bipartite => (-1)^{N/2} det >= 0 on all samples),
+     *    #samples, flag (isolated vertex => det identically 0)]. */
+    public static mathematics.linear.RationalMatrix gaugedPauliJordanSupportTheorem(int[] perm,int seed) {
+        int n=perm.length; if(n<1 || n>8) throw new IllegalArgumentException("1<=N<=8");
+        boolean[][] adj=new boolean[n][n]; int[][] eid=new int[n][n]; int m=0;
+        for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(perm[i]<perm[j]) { adj[i][j]=adj[j][i]=true; eid[i][j]=eid[j][i]=m++; }
+        int[] parent=new int[n]; for(int i=0;i<n;i++) parent[i]=i; int comps=n;
+        for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(adj[i][j]) { int a=find(parent,i),b=find(parent,j); if(a!=b) { parent[a]=b; comps--; } }
+        // perfect 2-matching <=> perfect matching of the bipartite double cover (Kuhn augmenting paths)
+        int[] matchR=new int[n]; Arrays.fill(matchR,-1); int matched=0;
+        for(int i=0;i<n;i++) if(augment(i,adj,matchR,new boolean[n])) matched++;
+        boolean p2m=matched==n;
+        int[] color=new int[n]; Arrays.fill(color,-1); boolean bip=true;
+        for(int s=0;s<n;s++) if(color[s]<0) { color[s]=0; java.util.ArrayDeque<Integer> q=new java.util.ArrayDeque<>(); q.add(s);
+            while(!q.isEmpty()) { int v=q.poll(); for(int w=0;w<n;w++) if(adj[v][w]) { if(color[w]<0) { color[w]=1-color[v]; q.add(w); } else if(color[w]==color[v]) bip=false; } } }
+        // cycle-cover expansion: character (exponent vector) -> Gaussian integer coefficient, and long-cycle vertex set per character
+        java.util.Map<String,long[]> coeff=new java.util.HashMap<>(); java.util.Map<String,int[]> expOf=new java.util.HashMap<>(); java.util.Map<String,Integer> longSet=new java.util.HashMap<>();
+        boolean[] anyLong={false};
+        enumerateCovers(0,new int[n],new boolean[n],adj,eid,m,n,coeff,expOf,longSet,anyLong);
+        int nchar=0; for(long[] c:coeff.values()) if(c[0]!=0 || c[1]!=0) nchar++;
+        boolean mag=true; long constant=0;
+        for(java.util.Map.Entry<String,long[]> e:coeff.entrySet()) { long[] c=e.getValue(); if(c[0]==0 && c[1]==0) continue;
+            int mask=longSet.get(e.getKey()); long pm=perfectMatchings(adj,n,mask); mag&=c[0]*c[0]+c[1]*c[1]==pm*pm;
+            boolean triv=true; for(int x:expOf.get(e.getKey())) triv&=x==0; if(triv) constant=c[0]; }
+        long pmG=perfectMatchings(adj,n,0);
+        Random rng=new Random(seed); int pos=0,neg=0,samples=40; boolean expOk=true,bipOk=true;
+        for(int s=0;s<samples;s++) {
+            Rational[][] u=new Rational[m][]; for(int e=0;e<m;e++) { Rational t=Rational.of(rng.nextInt(17)-8,1+rng.nextInt(4)),den=Rational.ONE.add(t.multiply(t)); u[e]=new Rational[]{Rational.ONE.subtract(t.multiply(t)).divide(den),t.multiply(Rational.of(2)).divide(den)}; }
+            Rational[][] hr=new Rational[n][n],hi=new Rational[n][n]; for(Rational[] r:hr) Arrays.fill(r,Rational.ZERO); for(Rational[] r:hi) Arrays.fill(r,Rational.ZERO);
+            for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(adj[i][j]) { Rational[] x=u[eid[i][j]]; // iK: (iK)_ij = i u, (iK)_ji = -i conj u
+                hr[i][j]=x[1].negate(); hi[i][j]=x[0]; hr[j][i]=x[1].negate(); hi[j][i]=x[0].negate(); }
+            Rational[] det=gaussianDeterminant(hr,hi);
+            Rational er=Rational.ZERO,ei=Rational.ZERO;
+            for(java.util.Map.Entry<String,long[]> e:coeff.entrySet()) { long[] c=e.getValue(); if(c[0]==0 && c[1]==0) continue; int[] ex=expOf.get(e.getKey());
+                Rational mr=Rational.ONE,mi=Rational.ZERO;
+                for(int k=0;k<m;k++) for(int r=0;r<Math.abs(ex[k]);r++) { Rational ar=u[k][0],ai=ex[k]>0?u[k][1]:u[k][1].negate(); Rational nr=mr.multiply(ar).subtract(mi.multiply(ai)),ni=mr.multiply(ai).add(mi.multiply(ar)); mr=nr; mi=ni; }
+                er=er.add(mr.multiply(Rational.of(c[0]))).subtract(mi.multiply(Rational.of(c[1]))); ei=ei.add(mr.multiply(Rational.of(c[1]))).add(mi.multiply(Rational.of(c[0]))); }
+            expOk&=er.equals(det[0]) && ei.equals(det[1]) && det[1].signum()==0;
+            if(det[0].signum()>0) pos++; else if(det[0].signum()<0) neg++;
+            if(bip && n%2==0) bipOk&=det[0].multiply(Rational.of((n/2)%2==0?1:-1)).signum()>=0; }
+        boolean isolated=false; for(int i=0;i<n;i++) { boolean any=false; for(int j=0;j<n;j++) any|=adj[i][j]; isolated|=!any; }
+        boolean forced=nchar>1 && pmG==0;
+        Rational one=Rational.ONE,z=Rational.ZERO;
+        return new mathematics.linear.RationalMatrix(new Rational[][]{
+            {Rational.of(n),Rational.of(m),Rational.of(m-n+comps),p2m?one:z,Rational.of(pmG),bip?one:z},
+            {Rational.of(nchar),expOk?one:z,mag?one:z,Rational.of(constant),((nchar>0)==p2m)?one:z,((nchar>1)==anyLong[0])?one:z},
+            {Rational.of(pos),Rational.of(neg),(!forced || (pos>0 && neg>0))?one:z,bipOk?one:z,Rational.of(samples),(!isolated || nchar==0)?one:z}});
+    }
+    private static boolean augment(int v,boolean[][] adj,int[] matchR,boolean[] seen) {
+        for(int w=0;w<adj.length;w++) if(adj[v][w] && !seen[w]) { seen[w]=true; if(matchR[w]<0 || augment(matchR[w],adj,matchR,seen)) { matchR[w]=v; return true; } }
+        return false;
+    }
+    /** Number of perfect matchings of G minus the vertex set in mask (exact recursion on the lowest free vertex). */
+    static long perfectMatchings(boolean[][] adj,int n,int mask) {
+        int v=-1; for(int i=0;i<n;i++) if((mask>>i&1)==0) { v=i; break; } if(v<0) return 1;
+        long c=0; for(int w=v+1;w<n;w++) if((mask>>w&1)==0 && adj[v][w]) c+=perfectMatchings(adj,n,mask|1<<v|1<<w); return c;
+    }
+    private static void enumerateCovers(int i,int[] sigma,boolean[] used,boolean[][] adj,int[][] eid,int m,int n,java.util.Map<String,long[]> coeff,java.util.Map<String,int[]> expOf,java.util.Map<String,Integer> longSet,boolean[] anyLong) {
+        if(i==n) {
+            int[] ex=new int[m]; int rev=0; boolean[] seen=new boolean[n]; int cycles=0,longMask=0;
+            for(int a=0;a<n;a++) { int b=sigma[a]; if(a<b) ex[eid[a][b]]++; else { ex[eid[a][b]]--; rev++; } }
+            for(int a=0;a<n;a++) if(!seen[a]) { int len=0,mask=0,x=a; while(!seen[x]) { seen[x]=true; mask|=1<<x; x=sigma[x]; len++; } cycles++; if(len>=3) longMask|=mask; }
+            if(longMask!=0) anyLong[0]=true;
+            int sgn=((n-cycles)%2==0?1:-1)*(rev%2==0?1:-1); long[] ipow={1,0}; for(int k=0;k<n;k++) ipow=new long[]{-ipow[1],ipow[0]};
+            String key=Arrays.toString(ex); long[] c=coeff.computeIfAbsent(key,kk->new long[2]); c[0]+=sgn*ipow[0]; c[1]+=sgn*ipow[1]; expOf.put(key,ex); longSet.put(key,longMask);
+            return; }
+        for(int j=0;j<n;j++) if(!used[j] && adj[i][j]) { used[j]=true; sigma[i]=j; enumerateCovers(i+1,sigma,used,adj,eid,m,n,coeff,expOf,longSet,anyLong); used[j]=false; }
+    }
 }

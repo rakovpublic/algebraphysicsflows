@@ -1,0 +1,97 @@
+{
+  "session": 19,
+  "input_head": "b57e61f86faaa5bd1d844f915c2f9c46e594f4ff",
+  "gates_satisfied": {
+    "P1 CDT-DA/O": [],
+    "P2 CST-DA/O": [],
+    "P3 CFS-DA/O": [],
+    "P4 CDT-Two-Tier": [],
+    "P5 CST-Two-Tier": [],
+    "P6 CFS-Two-Tier": []
+  },
+  "summary": "No N1-N6 gate is satisfied on any path.",
+  "paths": {
+    "P1 CDT-DA/O": {
+      "N1": "partial: framed square/hypercubic torus only; native simplicial overlap blocked (T247)",
+      "N2": "partial (conditional): su(3), J derived; O^2 minimal extension chosen (T261/T262)",
+      "N3": "partial: certified overlap D_ov on spinor fibre (T245); real structure needs V+Vbar (T257)",
+      "N4": "partial (conditional): Y_SM selected by anomalies + y_nu=0, Z6 on full module; chirality chosen; generations free (T263-T265)",
+      "N5": "partial (conditional): Higgs = colour-commuting L->R intertwiners, Yukawa spaces, stabiliser Q=T3+Y (T267-T269)",
+      "N6": "partial: anomaly identities exact on V; finite spectral moments only (T264,T270)"
+    },
+    "P2 CST-DA/O": {
+      "N1": "partial: exact causal-set carrier",
+      "N2": "open",
+      "N3": "open: Pauli-Jordan parity is not an index; SU(2) fibres have no walls (T275)",
+      "N4": "open",
+      "N5": "open",
+      "N6": "open"
+    },
+    "P3 CFS-DA/O": {
+      "N1": "partial: n=1 C^2 support only",
+      "N2": "open",
+      "N3": "open",
+      "N4": "open",
+      "N5": "open",
+      "N6": "open (n=2 not done, T278)"
+    },
+    "P4 CDT-Two-Tier": {
+      "N1": "partial: shared framed carrier only",
+      "N2": "open (Dixon carrier exists natively from earlier sessions; no module derivation)",
+      "N3": "open",
+      "N4": "open",
+      "N5": "open",
+      "N6": "open"
+    },
+    "P5 CST-Two-Tier": {
+      "N1": "partial",
+      "N2": "open",
+      "N3": "partial: H-bulk links give no parity walls (T277, shared fibre classification)",
+      "N4": "open",
+      "N5": "open",
+      "N6": "open"
+    },
+    "P6 CFS-Two-Tier": {
+      "N1": "partial",
+      "N2": "open",
+      "N3": "open",
+      "N4": "open",
+      "N5": "open",
+      "N6": "open: boundary functional coefficient free (T280)"
+    }
+  },
+  "labels": {
+    "DA/O-native": [
+      "T249",
+      "T257",
+      "T261",
+      "T262",
+      "T263",
+      "T264",
+      "T265",
+      "T266",
+      "T267",
+      "T268",
+      "T269",
+      "T270"
+    ],
+    "Two-Tier-native": [
+      "T280 (doc-level)"
+    ],
+    "shared finite identities": [
+      "T216.1' support theorem",
+      "T243 exact winding",
+      "T245 sign enclosure",
+      "T246/T250/T252 overlap certificates",
+      "T247 KD obstruction",
+      "T275/T277 fibre classification"
+    ],
+    "conditional transfers": [
+      "T277: H-bulk factor of Two-Tier inherits the quaternionic no-wall theorem (associative fibre only)"
+    ],
+    "unproved transfers": [
+      "any DA/O module result to Two-Tier",
+      "CDT overlap to CST/CFS beyond T288 index-as-rank"
+    ]
+  }
+}

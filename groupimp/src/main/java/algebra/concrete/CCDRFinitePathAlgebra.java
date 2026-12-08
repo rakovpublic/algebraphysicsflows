@@ -267,6 +267,32 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             int[] p=new int[v.dimension()-2]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+2));
             return mathematics.topology.FiniteCausalSet.u1GaugedPauliJordanCertificate(p,task114Int(v.get(0)),task114Int(v.get(1)));
         });
+        // Session 19 (Tasks242-305)
+        unary("cdt-overlap-exact-charge-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [L, Q, q, mode 0|1|2, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapExactChargeCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("cdt-overlap-sign-enclosure-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=4) throw mathematics.core.MathFailure.invalid("Supply [L, Q, mode 0|1, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapSignEnclosureCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)));
+        });
+        unary("cdt-overlap-4d-exact-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=7) throw mathematics.core.MathFailure.invalid("Supply [L0, L1, L2, L3, Q12, Q34, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlap4dExactIndexCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)),task114Int(v.get(5)),task114Int(v.get(6)));
+        });
+        unary("cubical-simplicial-kahler-dirac-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [L]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cubicalSimplicialKahlerDiracCertificate(task114Int(v.get(0)));
+        });
+        unary("octonion-chiral-module-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0 (with nu_R) | 1 (without nu_R)]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionChiralModuleCertificate(task114Int(v.get(0)));
+        });
+        unary("cst-gauged-pauli-jordan-support-theorem",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<2) throw mathematics.core.MathFailure.invalid("Supply [seed, permutation...]");
+            int[] p=new int[v.dimension()-1]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+1));
+            return mathematics.topology.FiniteCausalSet.gaugedPauliJordanSupportTheorem(p,task114Int(v.get(0)));
+        });
         unary("dixon-hermitian-clique-profile",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonHermitianCliqueProfile());
         binary("field-native-order-three-automorphism",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeOrderThreeAutomorphism);
         unary("finite-z2-gft-closure-projector",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.z2RankThreeClosureProjector());

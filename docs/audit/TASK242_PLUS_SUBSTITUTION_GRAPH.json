@@ -1,0 +1,304 @@
+{
+  "session": 19,
+  "edges": [
+    {
+      "source": "CDT",
+      "target": "CST",
+      "map": "transitive closure of future timelike edges",
+      "reverse": "CST->CDT noncanonical",
+      "preserved": "order",
+      "lost": "incidence, orientation, spinors",
+      "grade": "P4",
+      "paths": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "assumptions": "foliated CDT"
+    },
+    {
+      "source": "CST",
+      "target": "CDT",
+      "map": "antichain slicing + triangulation",
+      "reverse": "partial (CDT->CST)",
+      "preserved": "order (if slicing respects it)",
+      "lost": "canonicity: height vs depth slicing differ",
+      "grade": "P4 no-go (canonicity)",
+      "paths": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "assumptions": "slicing, spatial topology, triangulation choices"
+    },
+    {
+      "source": "CST",
+      "target": "CFS",
+      "map": "Sorkin-Johnston positive part of iDelta",
+      "reverse": "CFS->CST (open)",
+      "preserved": "Pauli-Jordan spectrum",
+      "lost": "order after truncation; rationality of projectors",
+      "grade": "P3",
+      "paths": [
+        "P2",
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "assumptions": "finite N"
+    },
+    {
+      "source": "CFS",
+      "target": "CST",
+      "map": "CFS causal relation",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "transitivity not established",
+      "grade": "P0",
+      "paths": [
+        "P2",
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "assumptions": "-"
+    },
+    {
+      "source": "CDT",
+      "target": "CFS",
+      "map": "negative spectral projector of overlap H (certified)",
+      "reverse": "CFS->CDT no-go",
+      "preserved": "index = n/2 - rank P+",
+      "lost": "cochain grading, taste",
+      "grade": "P4 finite",
+      "paths": [
+        "P1",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "assumptions": "certified gap"
+    },
+    {
+      "source": "CFS",
+      "target": "CDT",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "incidence/foliation not recoverable",
+      "grade": "P4 no-go",
+      "paths": [
+        "P1",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "assumptions": "extra incidence data required"
+    },
+    {
+      "source": "GFT",
+      "target": "EPRL",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "-",
+      "grade": "P0",
+      "paths": [
+        "P1-P6"
+      ],
+      "assumptions": "S17 factorisation condition"
+    },
+    {
+      "source": "EPRL",
+      "target": "GFT",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "-",
+      "grade": "P0",
+      "paths": [
+        "P1-P6"
+      ],
+      "assumptions": "-"
+    },
+    {
+      "source": "TGFT-RG",
+      "target": "AS",
+      "map": "melonic contraction (a,b)->a+b-4",
+      "reverse": "partial",
+      "preserved": "scaling of melonic invariants",
+      "lost": "non-melonic generated operators",
+      "grade": "P3",
+      "paths": [
+        "P1",
+        "P4"
+      ],
+      "assumptions": "S17 assumptions"
+    },
+    {
+      "source": "AS",
+      "target": "TGFT-RG",
+      "map": "tensor-invariant operators only",
+      "reverse": "-",
+      "preserved": "tensor invariants",
+      "lost": "non-tensor operators",
+      "grade": "P3",
+      "paths": [
+        "P1",
+        "P4"
+      ],
+      "assumptions": "-"
+    },
+    {
+      "source": "TGFT-RG",
+      "target": "TN",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "-",
+      "grade": "P0",
+      "paths": [
+        "P1",
+        "P4"
+      ],
+      "assumptions": "-"
+    },
+    {
+      "source": "TN",
+      "target": "TGFT-RG",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "-",
+      "grade": "P0",
+      "paths": [
+        "P1",
+        "P4"
+      ],
+      "assumptions": "-"
+    },
+    {
+      "source": "TN",
+      "target": "HaPPY",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "bounded-slice obstruction",
+      "grade": "P4 no-go (S18)",
+      "paths": [
+        "P1",
+        "P4"
+      ],
+      "assumptions": "exponential layer growth required"
+    },
+    {
+      "source": "HaPPY",
+      "target": "TN",
+      "map": "forget code structure",
+      "reverse": "-",
+      "preserved": "contractions",
+      "lost": "perfect-tensor/recovery data",
+      "grade": "P3",
+      "paths": [
+        "P1",
+        "P4"
+      ],
+      "assumptions": "-"
+    },
+    {
+      "source": "EntGeom",
+      "target": "CDT+TN",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "-",
+      "grade": "P0",
+      "paths": [
+        "P1",
+        "P4"
+      ],
+      "assumptions": "-"
+    },
+    {
+      "source": "CDT+TN",
+      "target": "EntGeom",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "-",
+      "grade": "P0",
+      "paths": [
+        "P1",
+        "P4"
+      ],
+      "assumptions": "no RT assumed"
+    },
+    {
+      "source": "SSM",
+      "target": "LGT/overlap",
+      "map": "unitary group of A_F -> U(1)xU(2)xU(3) links; module V on fibre",
+      "reverse": "LGT->SSM blocked",
+      "preserved": "representation content; 2D index sum vanishes",
+      "lost": "real structure, first order",
+      "grade": "P3 (2D)",
+      "paths": [
+        "P1"
+      ],
+      "assumptions": "chosen module V"
+    },
+    {
+      "source": "LGT/overlap",
+      "target": "SSM",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "A, H, J not determined by links",
+      "grade": "P4 no-go",
+      "paths": [
+        "P1"
+      ],
+      "assumptions": "-"
+    },
+    {
+      "source": "Geometry",
+      "target": "Compactification",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "c r^-k source not algebraic",
+      "grade": "P0",
+      "paths": [
+        "P1-P6"
+      ],
+      "assumptions": "external term"
+    },
+    {
+      "source": "Compactification",
+      "target": "Geometry",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "-",
+      "grade": "P0",
+      "paths": [
+        "P1-P6"
+      ],
+      "assumptions": "-"
+    },
+    {
+      "source": "Optional",
+      "target": "Optional",
+      "map": "-",
+      "reverse": "-",
+      "preserved": "-",
+      "lost": "-",
+      "grade": "P0",
+      "paths": [
+        "-"
+      ],
+      "assumptions": "nu=0.00508+-0.0012 unchanged; oscillating-crystallisation swap excluded"
+    }
+  ]
+}

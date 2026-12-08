@@ -117,7 +117,7 @@ A continuum locality theorem is not claimed.
 **Theorem 203.1.** Under the uniform vertex ordering: `E μ_f = Σ_{τ ∈ lk f ∪ ∅} 1/C(|τ|+3, 3)`, `E μ_f² = Σ_{τ,τ'} 1/C(|τ∪τ'|+3, 3)`; and
 `Σ_f μ_f = Σ_{k≥2} f_k(K)` for **every** ordering. Corollaries (closed d-manifolds, lk f a (d−3)-sphere):
 d = 2: μ ≡ 1. d = 3: lk f = S⁰ ⇒ E μ_f = 3/2, Var μ_f = 9/20 for **every** face of every closed 3-manifold (isotropic in mean; nonzero
-covariances, e.g. ∂Δ⁴: −1/4…1/20; cross-polytope: −13/112…19/60). d = 4: lk f = n_f-gon ⇒ **E μ_f = 1 + 7n_f/20**
+covariances (3D closed: Var μ_f = 9/20 exactly — the source comment "Var = 1/4…" was stale and is corrected in Session 19), e.g. ∂Δ⁴: −1/4…1/20; cross-polytope: −13/112…19/60). d = 4: lk f = n_f-gon ⇒ **E μ_f = 1 + 7n_f/20**
 (n_f = 3: 41/20, Var 939/400; n_f = 4: 12/5, Var 622/175).
 **Theorem 204.1 (isotropisation / obstruction).** Ensemble: uniform random vertex ordering on a fixed complex. d ≤ 3: the ordering-averaged
 identity is `E[tr D_U⁴ − tr D⁴] = 8 c_d Σ_f (N − Re tr hol_f)` with c₂ = 1, c₃ = 3/2 — an isotropic (unweighted) Wilson action in mean,
@@ -212,7 +212,11 @@ Exact checks: Pf(A_U) = det(iK_U) (real) for every tested order/seed; gauge inva
 (exact inertia). **Theorem 216.1 (P4).** (i) sign det(iK_U) = (−1)^{n₋(iK_U)}; (ii) it is gauge invariant; (iii) if the comparability graph is
 a forest all links gauge away and det(iK_U) = det(iK) for every U; (iv) otherwise det(iK_U) is a non-constant real-analytic function on the
 connected link torus and changes sign across the real hypersurface {det = 0} (codimension 1, an eigenvalue crossing zero) — e.g. the
-6-chain (10 independent cycles) changes sign 3 times along a rational path. Hence a spectral-flow parity, **not** a topological index.
+6-chain (10 independent cycles) changes sign 3 times along a rational path.
+**[Session 19 erratum: (iv) is FALSE as stated.** p = (3,0,1,2) has a triangle plus an isolated vertex and det(iK_U) ≡ 0; bipartite
+comparability graphs (e.g. p = (1,0,3,2)) give a nonconstant det that never changes sign. Corrected theorem T216.1′ (support ⇔ perfect
+2-matching; nonconstant ⇔ a perfect 2-matching with a cycle of length ≥ 3; sign change forced when additionally #PM(G) = 0): see
+`TASK242_PLUS_MATHEMATICAL_RESULTS.md`, op `cst-gauged-pauli-jordan-support-theorem`.**] Hence a spectral-flow parity, **not** a topological index.
 Odd N: trivial links force det = 0, U(1) links need not (e.g. p = 0 2 1 3 4). Independent: perfect-matching Pfaffian vs Leibniz determinant
 in Fractions (`GaugedPfaffianControl`).
 

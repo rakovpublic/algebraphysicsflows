@@ -1,5 +1,15 @@
 # Next-session checkpoint — Task 242+ (written at the end of Session 18)
 
+> **Session 19 provenance correction (2026-12-08).** The statement below that Session 18 is an uncommitted delta is superseded. The live branch
+> head `b57e61f86faaa5bd1d844f915c2f9c46e594f4ff` (tree `0f50791b4111fc7ea25eb505cfff9cd2d7247409`, parent `420f1939`, author placeholder
+> `Your Name <you@example.com>`, unsigned, message "upd") contains the Session 18 delta. Applying `session18.patch` to `420f1939` reproduces
+> tree `0f50791…` **byte-for-byte**, so the patch was committed verbatim and contains nothing that is not committed; it must not be re-applied.
+> No remote CI run or status check exists for either commit; all verification figures are local. Session 18 mathematical errata are listed in
+> `docs/audit/TASK242_PLUS_MATHEMATICAL_RESULTS.md` (T242: Theorem 216.1(iv), modular-lift range, Wilson variance comment, overlap charge status).
+
+> Superseded by `NEXT_SESSION_CHECKPOINT_TASK306_PLUS.md`.
+
+
 ## State
 - Committed HEAD: `420f1939f7266b68e659792dd1e22cb531b5556b` (branch `ccdr-derivation-audit`). Session 18 did **not** commit: the only available
   identity is the placeholder `Your Name <you@example.com>`. The Session 18 work is the uncommitted delta delivered as `session18.patch`

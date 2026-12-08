@@ -185,3 +185,15 @@ These 28 new test methods are identity/negative/integration tests, not merely co
 - Evidence (not proof): `tools/session18_evidence/` (4D overlap P1, locality P1, range r = 4 certification scripts, N = 12 census runner,
   move-lattice SNF).
 - Full verification on the final tree: `TASK197_PLUS_VERIFICATION_SUMMARY.json`.
+
+## Session 19 (Tasks 242–305, input b57e61f; uncommitted delta)
+- New native ops (6): cdt-overlap-exact-charge-certificate, cdt-overlap-sign-enclosure-certificate, cdt-overlap-4d-exact-index-certificate,
+  cubical-simplicial-kahler-dirac-certificate, octonion-chiral-module-certificate (DA/O only), cst-gauged-pauli-jordan-support-theorem.
+- New JUnit: Task242To305CampaignExactTest (12; every new op through DAOModuleFlow and, where shared, TwoTierFlow; PF_MAX_N guard; Var 9/20;
+  T216.1(iv) counterexample regression).
+- Independent: `tools/test_task242_plus_independent.py` (14; rational interval Arg enclosures, realified Fraction LDL inertia, Kronecker-built
+  4D gamma matrices, Tutte/Leibniz brute force, vertex-triple simplicial complex + Fourier spectra, own-Fano commutants via tensor identities,
+  Dynkin-index anomaly sums, constituent counting).
+- Evidence (not proof, P1): float sign-function Newton and SU(2)/real-fibre causal-set determinant census (no sign change, N ≤ 5).
+- Errata recorded: Pfaffian lift N ≤ 25 (was "N ≤ 40"); Var μ_f = 9/20; T216.1(iv) false → T216.1′.
+- Full verification on the final tree: `TASK242_PLUS_VERIFICATION_SUMMARY.json` (Maven 1 636 / 0 failures; Python 289 OK).

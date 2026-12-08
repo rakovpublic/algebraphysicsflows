@@ -281,4 +281,24 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> cstU1GaugedPauliJordanCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-u1-gauged-pauli-jordan-certificate");
     }
+    /** Task243/246/252/253 facade: [L, Q, q, mode, seed]; exact overlap index versus the EXACTLY certified winding charge, gauge/C/reflection/spin-sector laws (shared spinor-fibre statement on the framed square torus; not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapExactChargeCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-exact-charge-certificate");
+    }
+    /** Task245/254 facade: [L, Q, mode, seed]; certified enclosure of sign(H), Ginsparg-Wilson identity and locality bounds (shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapSignEnclosureCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-sign-enclosure-certificate");
+    }
+    /** Task250/251 facade: [L0..L3, Q12, Q34, seed]; exact 4D overlap index versus exact charge Q12*Q34 (shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlap4dExactIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-4d-exact-index-certificate");
+    }
+    /** Task247 facade: [L]; cochain map and Kaehler-Dirac obstruction between the framed cubical torus and its triangulation (shared, algebra-blind). */
+    public static IAlgebraFlow<RationalMatrix> cubicalSimplicialKahlerDiracCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cubical-simplicial-kahler-dirac-certificate");
+    }
+    /** Task242 (2.4) facade: [seed, permutation...]; perfect-2-matching support and cycle-cover sign theorem for det(iK_U) (shared U(1)-fibre linear algebra; not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cstGaugedPauliJordanSupportTheorem(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-gauged-pauli-jordan-support-theorem");
+    }
 }
