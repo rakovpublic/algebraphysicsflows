@@ -1,6 +1,14 @@
 # CCDR Master Checkpoint
 
-## Current Tasks084–090 — input f1a50a4f; uncommitted research/task084-plus
+## Current Tasks091–099 — live input8b82426a; uncommitted research/task091-plus
+
+Current authority: docs/audit/TASK091_PLUS_MATHEMATICAL_RESULTS.md, TASK091_PLUS_PATHS_LAYERS_AND_GAPS.md, TASK091_PLUS_SOURCE_AUDIT.md, TASK091_PLUS_VERIFICATION_SUMMARY.json and NEXT_SESSION_CHECKPOINT_TASK091_PLUS.md. All older current labels below are historical. All623 Task084 hashes match committed8b82426a, including every one of11 source/test/tool/resource changes in its parent diff; the old remote metadata itself did not verify this new HEAD. Fresh untouched1494-test baseline was reproduced before edits. Runtime Temurin17.0.21.1+2/Maven3.9.11,Java8 bytecode target,not JDK8 runtime.
+
+Tasks091–099 derive the supplied A6 scalar channel/re-embedding/threshold matching and remaining rank4 low-energy obstruction; native algebra/real-form selector limitations; centered O full-measure minimum4/7 and distinct full-Dixon centered nilpotent minimum0; native C3 non-singlet finite bosonic GFT,sextic RG with nonzero octic,two-node code/nonlocal gauge escape,all-nine-direction and nonconstant-Weyl/endpoint/adjacent-sector results. Four registered operations in existing owners/both facades,26 new JUnit and24 independent controls; source manifest626. Task099 is separately evidenced post-freeze analysis,not an additional JUnit/P5 claim. Read the completed verification summary for actual final clean counts/exits/runtime/hash/bytecode results.
+
+**All six physical SM paths remain OPEN.** No selected native finite algebra,physical Weyl chirality/single Higgs/continuum or empirical prediction. No commit/push/history rewrite; χ→1 retained locally/asynchronously; excluded substitution remains excluded. Resume Task100 with native correlated/selector dynamics respecting the explicit O/Dixon counterexamples and independent foundation spin/endpoint maps.
+
+## Historical Tasks084–090 — input f1a50a4f; then-uncommitted research/task084-plus
 
 Authority: docs/audit/TASK084_PLUS_MATHEMATICAL_RESULTS.md, TASK084_PLUS_PATHS_LAYERS_AND_GAPS.md, TASK084_PLUS_PROOF_DEPENDENCIES.json, TASK084_PLUS_SOURCE_AUDIT.md and TASK084_PLUS_VERIFICATION_SUMMARY.json. All older current labels below are historical. All619 prior tested-source entries match the live committed input. Fresh untouched Maven1472/185 exit0 precedes Java edits. Seven registered native operations extend existing spectral/Yukawa/CFS/field owners and both facades;22 new Java/22 independent Python controls pass; final frozen clean build1494 tests/187 suites,zero failures/errors/skips,exit0,1029.315s and Python154 exit0 are recorded in the verification summary;623 hashes unchanged.
 

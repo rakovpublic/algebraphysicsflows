@@ -479,6 +479,31 @@ public final class FiniteDiracSpectralAction implements Serializable {
         return new RationalMatrix(out.toArray(new Rational[0][]));
     }
 
+    /** Factor-changing odd first-order scalar channels of a SUPPLIED graded
+     * complex bimodule. Rows [i,k,j,mu_i,mu_k,epsilon_i,n_i,n_k,n_i*n_k,q_0,...],
+     * i<k, common right spectator j; the block has identity on that spectator.
+     * This is not the actual Omega rank or a list of same-factor adjoint blocks.
+     * No channels: one zero row with i=k=j=-1, dimension0 (carrier sentinel).
+     * Potentials are supplied active-factor rows, not a derived hypercharge. */
+    public static RationalMatrix semisimpleOddScalarChannels(RationalMatrix descriptor,RationalMatrix potentials) {
+        int[][] c=gradedBimoduleCoordinates(descriptor);
+        java.util.SortedMap<Integer,Integer> dims=gradedDimensions(c);
+        java.util.List<Integer> ids=new java.util.ArrayList<>(dims.keySet());
+        if(potentials.rows()!=ids.size())throw mathematics.core.MathFailure.invalid("One potential row per active factor required");
+        java.util.List<Integer> copies=new java.util.ArrayList<>();java.util.Set<String> seen=new java.util.HashSet<>();
+        for(int r=0;r<c.length;r++)if(seen.add(c[r][0]+":"+c[r][2]+":"+c[r][4]))copies.add(r);
+        java.util.List<Rational[]> out=new java.util.ArrayList<>();
+        for(int r:copies)for(int s:copies)if(c[r][0]<c[s][0]&&c[r][2]==c[s][2]&&!descriptor.get(r,5).equals(descriptor.get(s,5))) {
+            int i=c[r][0],k=c[s][0],ni=dims.get(i),nk=dims.get(k);Rational[] row=new Rational[9+potentials.columns()];
+            row[0]=Rational.of(i);row[1]=Rational.of(k);row[2]=Rational.of(c[r][2]);row[3]=Rational.of(c[r][4]);row[4]=Rational.of(c[s][4]);
+            row[5]=descriptor.get(r,5);row[6]=Rational.of(ni);row[7]=Rational.of(nk);row[8]=Rational.of((long)ni*nk);
+            for(int a=0;a<potentials.columns();a++)row[9+a]=potentials.get(ids.indexOf(i),a).subtract(potentials.get(ids.indexOf(k),a));
+            out.add(row);
+        }
+        if(out.isEmpty()){Rational[] row=new Rational[9+potentials.columns()];Arrays.fill(row,Rational.ZERO);row[0]=row[1]=row[2]=Rational.of(-1);out.add(row);}
+        return new RationalMatrix(out.toArray(new Rational[0][]));
+    }
+
     /** Actual represented span L(a)[D,L(b)] for supplied semisimple left data.
      * descriptor has five columns. Output columns are row-major flattened
      * operators. A zero space is one zero column (rank0), since the existing

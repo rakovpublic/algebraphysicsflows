@@ -1,0 +1,566 @@
+{
+  "input_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "path_order": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "paths": [
+    {
+      "id": "P1",
+      "foundation": "CDT",
+      "algebra": "DAO"
+    },
+    {
+      "id": "P2",
+      "foundation": "CST",
+      "algebra": "DAO"
+    },
+    {
+      "id": "P3",
+      "foundation": "CFS",
+      "algebra": "DAO"
+    },
+    {
+      "id": "P4",
+      "foundation": "CDT",
+      "algebra": "TWO_TIER"
+    },
+    {
+      "id": "P5",
+      "foundation": "CST",
+      "algebra": "TWO_TIER"
+    },
+    {
+      "id": "P6",
+      "foundation": "CFS",
+      "algebra": "TWO_TIER"
+    }
+  ],
+  "sm_derived": false,
+  "rows": {
+    "native foundation": {
+      "P1": {
+        "status": "EXACT FINITE RESULT",
+        "detail": "Actual causal strip/cochains; physical4D refinement remains OPEN"
+      },
+      "P2": {
+        "status": "EXACT FINITE RESULT",
+        "detail": "Actual partial order; Hasse and transitive diffusion are non-equivalent"
+      },
+      "P3": {
+        "status": "EXACT FINITE RESULT",
+        "detail": "Actual fixed-C2,n1 measure domain; infinite-H remains OPEN"
+      },
+      "P4": {
+        "status": "EXACT FINITE RESULT",
+        "detail": "Actual causal strip/cochains; physical4D refinement remains OPEN"
+      },
+      "P5": {
+        "status": "EXACT FINITE RESULT",
+        "detail": "Actual partial order; Hasse and transitive diffusion are non-equivalent"
+      },
+      "P6": {
+        "status": "EXACT FINITE RESULT",
+        "detail": "Actual fixed-C2,n1 measure domain; infinite-H remains OPEN"
+      }
+    },
+    "native algebra": {
+      "P1": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Actual 8-coordinate Cayley product; C3 product automorphism and native anticommutator evaluated, not an algebra substitution"
+      },
+      "P2": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Actual 8-coordinate Cayley product; C3 product automorphism and native anticommutator evaluated, not an algebra substitution"
+      },
+      "P3": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Actual 8-coordinate Cayley product; C3 product automorphism and native anticommutator evaluated, not an algebra substitution"
+      },
+      "P4": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Actual 128-coordinate twisted Dixon/Z2 product; C3 product automorphism and native anticommutator evaluated, not an algebra substitution"
+      },
+      "P5": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Actual 128-coordinate twisted Dixon/Z2 product; C3 product automorphism and native anticommutator evaluated, not an algebra substitution"
+      },
+      "P6": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Actual 128-coordinate twisted Dixon/Z2 product; C3 product automorphism and native anticommutator evaluated, not an algebra substitution"
+      }
+    },
+    "represented algebra selection": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "CDT / DAO: represented algebra selection not selected by the supplied finite comparisons"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "CST / DAO: represented algebra selection not selected by the supplied finite comparisons"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "CFS / DAO: represented algebra selection not selected by the supplied finite comparisons"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "CDT / TWO_TIER: represented algebra selection not selected by the supplied finite comparisons"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "CST / TWO_TIER: represented algebra selection not selected by the supplied finite comparisons"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "CFS / TWO_TIER: represented algebra selection not selected by the supplied finite comparisons"
+      }
+    },
+    "actual matter module": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "CDT / DAO: actual matter module not selected by the supplied finite comparisons"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "CST / DAO: actual matter module not selected by the supplied finite comparisons"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "CFS / DAO: actual matter module not selected by the supplied finite comparisons"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "CDT / TWO_TIER: actual matter module not selected by the supplied finite comparisons"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "CST / TWO_TIER: actual matter module not selected by the supplied finite comparisons"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "CFS / TWO_TIER: actual matter module not selected by the supplied finite comparisons"
+      }
+    },
+    "simultaneous physical gauge action": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "CDT / DAO: simultaneous physical gauge action not selected by the supplied finite comparisons"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "CST / DAO: simultaneous physical gauge action not selected by the supplied finite comparisons"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "CFS / DAO: simultaneous physical gauge action not selected by the supplied finite comparisons"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "CDT / TWO_TIER: simultaneous physical gauge action not selected by the supplied finite comparisons"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "CST / TWO_TIER: simultaneous physical gauge action not selected by the supplied finite comparisons"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "CFS / TWO_TIER: simultaneous physical gauge action not selected by the supplied finite comparisons"
+      }
+    },
+    "physical chirality": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "CDT / DAO: physical chirality not selected by the supplied finite comparisons"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "CST / DAO: physical chirality not selected by the supplied finite comparisons"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "CFS / DAO: physical chirality not selected by the supplied finite comparisons"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "CDT / TWO_TIER: physical chirality not selected by the supplied finite comparisons"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "CST / TWO_TIER: physical chirality not selected by the supplied finite comparisons"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "CFS / TWO_TIER: physical chirality not selected by the supplied finite comparisons"
+      }
+    },
+    "physical Dirac operator": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "CDT / DAO: physical Dirac operator not selected by the supplied finite comparisons"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "CST / DAO: physical Dirac operator not selected by the supplied finite comparisons"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "CFS / DAO: physical Dirac operator not selected by the supplied finite comparisons"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "CDT / TWO_TIER: physical Dirac operator not selected by the supplied finite comparisons"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "CST / TWO_TIER: physical Dirac operator not selected by the supplied finite comparisons"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "CFS / TWO_TIER: physical Dirac operator not selected by the supplied finite comparisons"
+      }
+    },
+    "generation count": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "CDT / DAO: generation count not selected by the supplied finite comparisons"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "CST / DAO: generation count not selected by the supplied finite comparisons"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "CFS / DAO: generation count not selected by the supplied finite comparisons"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "CDT / TWO_TIER: generation count not selected by the supplied finite comparisons"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "CST / TWO_TIER: generation count not selected by the supplied finite comparisons"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "CFS / TWO_TIER: generation count not selected by the supplied finite comparisons"
+      }
+    },
+    "physical spectral action": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "CDT / DAO: physical spectral action not selected by the supplied finite comparisons"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "CST / DAO: physical spectral action not selected by the supplied finite comparisons"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "CFS / DAO: physical spectral action not selected by the supplied finite comparisons"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "CDT / TWO_TIER: physical spectral action not selected by the supplied finite comparisons"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "CST / TWO_TIER: physical spectral action not selected by the supplied finite comparisons"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "CFS / TWO_TIER: physical spectral action not selected by the supplied finite comparisons"
+      }
+    },
+    "physical RG dynamics": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "CDT / DAO: physical RG dynamics not selected by the supplied finite comparisons"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "CST / DAO: physical RG dynamics not selected by the supplied finite comparisons"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "CFS / DAO: physical RG dynamics not selected by the supplied finite comparisons"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "CDT / TWO_TIER: physical RG dynamics not selected by the supplied finite comparisons"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "CST / TWO_TIER: physical RG dynamics not selected by the supplied finite comparisons"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "CFS / TWO_TIER: physical RG dynamics not selected by the supplied finite comparisons"
+      }
+    },
+    "continuum limit": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "CDT / DAO: continuum limit not selected by the supplied finite comparisons"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "CST / DAO: continuum limit not selected by the supplied finite comparisons"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "CFS / DAO: continuum limit not selected by the supplied finite comparisons"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "CDT / TWO_TIER: continuum limit not selected by the supplied finite comparisons"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "CST / TWO_TIER: continuum limit not selected by the supplied finite comparisons"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "CFS / TWO_TIER: continuum limit not selected by the supplied finite comparisons"
+      }
+    },
+    "intersection/nondegeneracy": {
+      "P1": {
+        "status": "OBSTRUCTED UNDER SPECIFIED HYPOTHESES",
+        "detail": "Supplied A6 double:det1/rank6; after scalar locking/removing massive pair, active A5 rank4; this is not a universal native no-go"
+      },
+      "P2": {
+        "status": "OBSTRUCTED UNDER SPECIFIED HYPOTHESES",
+        "detail": "Supplied A6 double:det1/rank6; after scalar locking/removing massive pair, active A5 rank4; this is not a universal native no-go"
+      },
+      "P3": {
+        "status": "OBSTRUCTED UNDER SPECIFIED HYPOTHESES",
+        "detail": "Supplied A6 double:det1/rank6; after scalar locking/removing massive pair, active A5 rank4; this is not a universal native no-go"
+      },
+      "P4": {
+        "status": "OBSTRUCTED UNDER SPECIFIED HYPOTHESES",
+        "detail": "Supplied A6 double:det1/rank6; after scalar locking/removing massive pair, active A5 rank4; this is not a universal native no-go"
+      },
+      "P5": {
+        "status": "OBSTRUCTED UNDER SPECIFIED HYPOTHESES",
+        "detail": "Supplied A6 double:det1/rank6; after scalar locking/removing massive pair, active A5 rank4; this is not a universal native no-go"
+      },
+      "P6": {
+        "status": "OBSTRUCTED UNDER SPECIFIED HYPOTHESES",
+        "detail": "Supplied A6 double:det1/rank6; after scalar locking/removing massive pair, active A5 rank4; this is not a universal native no-go"
+      }
+    },
+    "hypercharge/global quotient": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "detail": "A6 two-dimensional anomaly plane; nonzero S re-embeds x=-6t, leaving conditional15-state canonical [SU3xSU2xU1]/Z6; native selection absent"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "detail": "A6 two-dimensional anomaly plane; nonzero S re-embeds x=-6t, leaving conditional15-state canonical [SU3xSU2xU1]/Z6; native selection absent"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "detail": "A6 two-dimensional anomaly plane; nonzero S re-embeds x=-6t, leaving conditional15-state canonical [SU3xSU2xU1]/Z6; native selection absent"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "detail": "A6 two-dimensional anomaly plane; nonzero S re-embeds x=-6t, leaving conditional15-state canonical [SU3xSU2xU1]/Z6; native selection absent"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "detail": "A6 two-dimensional anomaly plane; nonzero S re-embeds x=-6t, leaving conditional15-state canonical [SU3xSU2xU1]/Z6; native selection absent"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "detail": "A6 two-dimensional anomaly plane; nonzero S re-embeds x=-6t, leaving conditional15-state canonical [SU3xSU2xU1]/Z6; native selection absent"
+      }
+    },
+    "local anomalies": {
+      "P1": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "All mixed t,x cubic, gravitational and nonabelian coefficients vanish for supplied17-Weyl candidate; massive complement vanishes only on unbroken line; local WZ identity analytic"
+      },
+      "P2": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "All mixed t,x cubic, gravitational and nonabelian coefficients vanish for supplied17-Weyl candidate; massive complement vanishes only on unbroken line; local WZ identity analytic"
+      },
+      "P3": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "All mixed t,x cubic, gravitational and nonabelian coefficients vanish for supplied17-Weyl candidate; massive complement vanishes only on unbroken line; local WZ identity analytic"
+      },
+      "P4": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "All mixed t,x cubic, gravitational and nonabelian coefficients vanish for supplied17-Weyl candidate; massive complement vanishes only on unbroken line; local WZ identity analytic"
+      },
+      "P5": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "All mixed t,x cubic, gravitational and nonabelian coefficients vanish for supplied17-Weyl candidate; massive complement vanishes only on unbroken line; local WZ identity analytic"
+      },
+      "P6": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "All mixed t,x cubic, gravitational and nonabelian coefficients vanish for supplied17-Weyl candidate; massive complement vanishes only on unbroken line; local WZ identity analytic"
+      }
+    },
+    "global anomalies": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "detail": "Candidate Witten parity and canonical finite kernel checked; no complete foundation/global-cobordism anomaly theorem"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "detail": "Candidate Witten parity and canonical finite kernel checked; no complete foundation/global-cobordism anomaly theorem"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "detail": "Candidate Witten parity and canonical finite kernel checked; no complete foundation/global-cobordism anomaly theorem"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "detail": "Candidate Witten parity and canonical finite kernel checked; no complete foundation/global-cobordism anomaly theorem"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "detail": "Candidate Witten parity and canonical finite kernel checked; no complete foundation/global-cobordism anomaly theorem"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "detail": "Candidate Witten parity and canonical finite kernel checked; no complete foundation/global-cobordism anomaly theorem"
+      }
+    },
+    "Higgs/scalar": {
+      "P1": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Supplied34-state S-only Omega2; generic colour-preserving Omega18; low-energy30-state Omega12, not one selected Higgs"
+      },
+      "P2": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Supplied34-state S-only Omega2; generic colour-preserving Omega18; low-energy30-state Omega12, not one selected Higgs"
+      },
+      "P3": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Supplied34-state S-only Omega2; generic colour-preserving Omega18; low-energy30-state Omega12, not one selected Higgs"
+      },
+      "P4": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Supplied34-state S-only Omega2; generic colour-preserving Omega18; low-energy30-state Omega12, not one selected Higgs"
+      },
+      "P5": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Supplied34-state S-only Omega2; generic colour-preserving Omega18; low-energy30-state Omega12, not one selected Higgs"
+      },
+      "P6": {
+        "status": "IMPLEMENTED AND TESTED",
+        "detail": "Supplied34-state S-only Omega2; generic colour-preserving Omega18; low-energy30-state Omega12, not one selected Higgs"
+      }
+    },
+    "Yukawa/mass": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "detail": "Direct extra-pair mass remains first-order forbidden; S pairs original23 with new35; remaining light charges match prior15 comparison; no masses/mixing selected"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "detail": "Direct extra-pair mass remains first-order forbidden; S pairs original23 with new35; remaining light charges match prior15 comparison; no masses/mixing selected"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "detail": "Direct extra-pair mass remains first-order forbidden; S pairs original23 with new35; remaining light charges match prior15 comparison; no masses/mixing selected"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "detail": "Direct extra-pair mass remains first-order forbidden; S pairs original23 with new35; remaining light charges match prior15 comparison; no masses/mixing selected"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "detail": "Direct extra-pair mass remains first-order forbidden; S pairs original23 with new35; remaining light charges match prior15 comparison; no masses/mixing selected"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "detail": "Direct extra-pair mass remains first-order forbidden; S pairs original23 with new35; remaining light charges match prior15 comparison; no masses/mixing selected"
+      }
+    },
+    "empirical/observational dependencies": {
+      "P1": {
+        "status": "OPEN",
+        "detail": "No new fit or empirical observable prediction; matching scales, clocks and continuum missing"
+      },
+      "P2": {
+        "status": "OPEN",
+        "detail": "No new fit or empirical observable prediction; matching scales, clocks and continuum missing"
+      },
+      "P3": {
+        "status": "OPEN",
+        "detail": "No new fit or empirical observable prediction; matching scales, clocks and continuum missing"
+      },
+      "P4": {
+        "status": "OPEN",
+        "detail": "No new fit or empirical observable prediction; matching scales, clocks and continuum missing"
+      },
+      "P5": {
+        "status": "OPEN",
+        "detail": "No new fit or empirical observable prediction; matching scales, clocks and continuum missing"
+      },
+      "P6": {
+        "status": "OPEN",
+        "detail": "No new fit or empirical observable prediction; matching scales, clocks and continuum missing"
+      }
+    },
+    "layer compatibility": {
+      "P1": {
+        "status": "CONDITIONAL",
+        "detail": "Separate CDT/DAO boundary/module/observable/domain/anomaly maps required; see complete layer matrix"
+      },
+      "P2": {
+        "status": "CONDITIONAL",
+        "detail": "Separate CST/DAO boundary/module/observable/domain/anomaly maps required; see complete layer matrix"
+      },
+      "P3": {
+        "status": "CONDITIONAL",
+        "detail": "Separate CFS/DAO boundary/module/observable/domain/anomaly maps required; see complete layer matrix"
+      },
+      "P4": {
+        "status": "CONDITIONAL",
+        "detail": "Separate CDT/TWO_TIER boundary/module/observable/domain/anomaly maps required; see complete layer matrix"
+      },
+      "P5": {
+        "status": "CONDITIONAL",
+        "detail": "Separate CST/TWO_TIER boundary/module/observable/domain/anomaly maps required; see complete layer matrix"
+      },
+      "P6": {
+        "status": "CONDITIONAL",
+        "detail": "Separate CFS/TWO_TIER boundary/module/observable/domain/anomaly maps required; see complete layer matrix"
+      }
+    },
+    "centered CFS fibre minimum": {
+      "P1": {
+        "status": "ANALYTIC THEOREM UNDER SPECIFIED HYPOTHESES",
+        "detail": "CFS result is NOT a CDT foundation map; finite native evaluations only"
+      },
+      "P2": {
+        "status": "ANALYTIC THEOREM UNDER SPECIFIED HYPOTHESES",
+        "detail": "CFS result is NOT a CST foundation map; finite native evaluations only"
+      },
+      "P3": {
+        "status": "ANALYTIC THEOREM UNDER SPECIFIED HYPOTHESES",
+        "detail": "Task092: compact imaginary O unit fibre, centered,isotropic second moment gives4 eta V^2/7 abovebase"
+      },
+      "P4": {
+        "status": "ANALYTIC THEOREM UNDER SPECIFIED HYPOTHESES",
+        "detail": "CFS result is NOT a CDT foundation map; finite native evaluations only"
+      },
+      "P5": {
+        "status": "ANALYTIC THEOREM UNDER SPECIFIED HYPOTHESES",
+        "detail": "CFS result is NOT a CST foundation map; finite native evaluations only"
+      },
+      "P6": {
+        "status": "ANALYTIC THEOREM UNDER SPECIFIED HYPOTHESES",
+        "detail": "Task099: full128-unit fibre, centered nilpotent antipodal measure gives zero fibre minimum"
+      }
+    }
+  }
+}

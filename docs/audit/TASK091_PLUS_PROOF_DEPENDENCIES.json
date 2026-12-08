@@ -1,0 +1,179 @@
+{
+  "task_range": [
+    91,
+    99
+  ],
+  "historical_graph": "TASK084_PLUS_PROOF_DEPENDENCIES.json",
+  "input_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "nodes": [
+    {
+      "id": "091_scalar_channels",
+      "grade": "P4; P5 finite channel/one-form controls",
+      "status": "PROVED_FOR_SUPPLIED_COMPLEX_BIMODULE",
+      "result": "Common-right odd blocks, no pure-X singlet"
+    },
+    {
+      "id": "091_scalar_reembedding",
+      "grade": "P4/P2; native constituent controls",
+      "status": "CONDITIONAL_CONSTRUCTION",
+      "result": "x=-6t, vectorlike original23+new35 removed,15 light/Z6,remainingQ rank4"
+    },
+    {
+      "id": "091_unimodularity_kernel",
+      "grade": "P4 application of073; P2 coefficients",
+      "status": "CONDITIONAL",
+      "result": "16t on z0=0;34c+16t has kernel repair c=-8t/17; no universal complex determinant no-go"
+    },
+    {
+      "id": "091_WZ_matching",
+      "grade": "P4 local perturbative",
+      "status": "PROVED_UNDER_SPECIFIED_DESCENT",
+      "result": "I6heavy=f_B X4; Goldstone phase variation cancels retained anomaly;global completion open"
+    },
+    {
+      "id": "092_native_selector",
+      "grade": "P4",
+      "status": "SCOPED_OBSTRUCTIONS",
+      "result": "No faithful A6 on8/16-real O/occupation carrier;quaternion orbit/envelope nonuniqueness"
+    },
+    {
+      "id": "092_centered_O_CFS",
+      "grade": "P3 existence/P4 moment theorem",
+      "status": "PROVED_SPECIFIED_FIXED_H_DOMAIN",
+      "result": "minS+4etaV2/7;centered isotropic fibres nonunique"
+    },
+    {
+      "id": "093_foundations",
+      "grade": "P4/P2",
+      "status": "SCOPED_FINITE_CONSTRAINTS",
+      "result": "Balanced finite odd index0;CST transitive versus Hasse diffusion non-equivalence"
+    },
+    {
+      "id": "094_native_GFT",
+      "grade": "P4 invariant finite model/P2 exact products",
+      "status": "CONSTRUCTED_SUPPLIED_MODEL",
+      "result": "Non-singlet32/512-real-mode native bosonic finite GFT,not physical chiral matter"
+    },
+    {
+      "id": "094_sextic_RG",
+      "grade": "P4;P5 finite jet controls",
+      "status": "PROJECTION_ONLY",
+      "result": "Positive sextic fixedpoint/stability;generated octic obstructs full-flow interpretation"
+    },
+    {
+      "id": "095_code_graph",
+      "grade": "P2 integer/P4 covariance theorem",
+      "status": "CONSTRUCTED_NONLOCAL_CONTROL",
+      "result": "Actual two-node9-boundary graph;nonlocal continuous gauge action,not hyperbolic HaPPY"
+    },
+    {
+      "id": "096_nine_directions",
+      "grade": "P3/P4 scoped/P2 controls",
+      "status": "CONDITIONAL_RESULTS",
+      "result": "Metric-dependent distance,controlled poles,nestedPoisson,phase,unravelings,RG,heat scaling,ladder,volume homogeneity"
+    },
+    {
+      "id": "097_geometry_sectors",
+      "grade": "P3/P4/P2",
+      "status": "CONDITIONAL_RESULTS",
+      "result": "Radial Weyl Hessian,even-axis sign no-go,reservoir,fission,mixedcone"
+    },
+    {
+      "id": "098_native_freeze",
+      "grade": "execution",
+      "status": "COMPLETED_FOCUSED_FINAL_IN_SUMMARY",
+      "result": "626-entry source freeze;no new engine/carriers"
+    },
+    {
+      "id": "099_Dixon_centered_CFS",
+      "grade": "P3/P4;P2 independent;NO extra JUnit/P5 claim",
+      "status": "POST_FREEZE_ANALYTIC_RESULT",
+      "result": "Full128 sphere centered nilpotent fibre has0energy;embedded complex-H null-product classification"
+    },
+    {
+      "id": "099_mixed_potential_classification",
+      "grade": "P4;separate post-freeze P2 witnesses;no extra JUnit/P5 claim",
+      "status": "PROVED_UNDER_SPECIFIED_HYPOTHESES",
+      "result": "ImaginaryO centered-unit mixed commutator/anticommutator minimum:4(eta_plus+6eta_minus)/7 if eta_plus>=eta_minus,4eta_plus otherwise;isotropic/rank1/arbitrary regimes. Full128Dixon minimum0 for all nonnegative pairs. Product-only squared-word penalties also vanish on native null-product circle;involution/transport explicitly excluded."
+    },
+    {
+      "id": "selected_native_A_H",
+      "grade": "P0",
+      "status": "OPEN",
+      "result": "Native admissibility/selection law"
+    },
+    {
+      "id": "physical_CDT_spin",
+      "grade": "P0",
+      "status": "OPEN",
+      "result": "Both native routes independently"
+    },
+    {
+      "id": "physical_CST_spin",
+      "grade": "P0",
+      "status": "OPEN",
+      "result": "Both routes,no imported foliation"
+    },
+    {
+      "id": "physical_CFS_spin",
+      "grade": "P0",
+      "status": "OPEN",
+      "result": "Both routes,rank/continuum/transport"
+    },
+    {
+      "id": "physical_SM",
+      "grade": "none",
+      "status": "NOT_DERIVED",
+      "result": "Zero completed physical paths"
+    }
+  ],
+  "edges": [
+    {
+      "from": "091_scalar_channels",
+      "to": "091_scalar_reembedding",
+      "relation": "necessary scalar mechanism"
+    },
+    {
+      "from": "091_scalar_reembedding",
+      "to": "091_WZ_matching",
+      "relation": "threshold anomaly matching"
+    },
+    {
+      "from": "094_native_GFT",
+      "to": "094_sextic_RG",
+      "relation": "NON_EQUIVALENT_MODELS_DO_NOT_TRANSFER_BETAS"
+    },
+    {
+      "from": "092_centered_O_CFS",
+      "to": "099_Dixon_centered_CFS",
+      "relation": "ALGEBRA_SUBSTITUTION_FAILS_MOMENT_BOUND"
+    },
+    {
+      "from": "095_code_graph",
+      "to": "physical_SM",
+      "relation": "requires local native encoding,not supplied"
+    },
+    {
+      "from": "selected_native_A_H",
+      "to": "physical_SM",
+      "relation": "unresolved mandatory dependency"
+    },
+    {
+      "from": "physical_CDT_spin",
+      "to": "physical_SM",
+      "relation": "unresolved mandatory dependency"
+    },
+    {
+      "from": "physical_CST_spin",
+      "to": "physical_SM",
+      "relation": "unresolved mandatory dependency"
+    },
+    {
+      "from": "physical_CFS_spin",
+      "to": "physical_SM",
+      "relation": "unresolved mandatory dependency"
+    }
+  ],
+  "next_task": 100,
+  "physical_SM_derived": false
+}

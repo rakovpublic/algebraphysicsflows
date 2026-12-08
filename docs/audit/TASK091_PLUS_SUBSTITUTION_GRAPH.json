@@ -1,0 +1,167 @@
+{
+  "nodes": [
+    {
+      "id": "CDT",
+      "layer": "foundation"
+    },
+    {
+      "id": "CST",
+      "layer": "foundation"
+    },
+    {
+      "id": "CFS",
+      "layer": "foundation"
+    },
+    {
+      "id": "DAO",
+      "layer": "native algebra"
+    },
+    {
+      "id": "TWO_TIER",
+      "layer": "native algebra"
+    },
+    {
+      "id": "GFT",
+      "layer": "GFT"
+    },
+    {
+      "id": "EPRL and alternative spin foams",
+      "layer": "EPRL and alternative spin foams"
+    },
+    {
+      "id": "TGFT-RG",
+      "layer": "TGFT-RG"
+    },
+    {
+      "id": "AS",
+      "layer": "AS"
+    },
+    {
+      "id": "Bahr-Steinhaus",
+      "layer": "Bahr-Steinhaus"
+    },
+    {
+      "id": "general TN",
+      "layer": "general TN"
+    },
+    {
+      "id": "HaPPY",
+      "layer": "HaPPY"
+    },
+    {
+      "id": "EG versus CDT+TN",
+      "layer": "EG versus CDT+TN"
+    },
+    {
+      "id": "SSM",
+      "layer": "SSM"
+    },
+    {
+      "id": "LGT/overlap",
+      "layer": "LGT/overlap"
+    },
+    {
+      "id": "RVM",
+      "layer": "RVM"
+    },
+    {
+      "id": "AQN/PQ/QCD",
+      "layer": "AQN/PQ/QCD"
+    },
+    {
+      "id": "optional DCN(k>4)",
+      "layer": "optional DCN(k>4)"
+    },
+    {
+      "id": "Dark-Cone",
+      "layer": "Dark-Cone"
+    },
+    {
+      "id": "evaporation versus eternal attractor",
+      "layer": "evaporation versus eternal attractor"
+    },
+    {
+      "id": "geometry/shape/compactification",
+      "layer": "geometry/shape/compactification"
+    }
+  ],
+  "edges": [
+    {
+      "from": "CDT",
+      "to": "CST",
+      "type": "foundation substitution",
+      "status": "NO_PROVEN_PHYSICAL_EQUIVALENCE",
+      "required": "state/observable,spinor,grading,transport,D,endpoints,gauge/anomaly,action,boundary,continuum maps"
+    },
+    {
+      "from": "CDT",
+      "to": "CFS",
+      "type": "foundation substitution",
+      "status": "NO_PROVEN_PHYSICAL_EQUIVALENCE",
+      "required": "state/observable,spinor,grading,transport,D,endpoints,gauge/anomaly,action,boundary,continuum maps"
+    },
+    {
+      "from": "CST",
+      "to": "CFS",
+      "type": "foundation substitution",
+      "status": "NO_PROVEN_PHYSICAL_EQUIVALENCE",
+      "required": "state/observable,spinor,grading,transport,D,endpoints,gauge/anomaly,action,boundary,continuum maps"
+    },
+    {
+      "from": "DAO",
+      "to": "TWO_TIER",
+      "type": "algebra substitution",
+      "status": "NON_EQUIVALENT; no product-involutive isomorphism",
+      "required": "multiplication/associator/involution,module/operator intertwiners;Task099 disproves transfer of O moment bound"
+    },
+    {
+      "from": "GFT",
+      "to": "EPRL and alternative spin foams",
+      "type": "field to amplitude interface",
+      "status": "NOT_SYNONYMS; only finite matter-labelled edge identity"
+    },
+    {
+      "from": "TGFT-RG",
+      "to": "AS",
+      "type": "RG comparison",
+      "status": "NO_EQUIVALENCE",
+      "required": "beta/regulator/Hessian/observable/domain/time maps"
+    },
+    {
+      "from": "general TN",
+      "to": "HaPPY",
+      "type": "specific encoding construction",
+      "status": "TREE_GRAPH_CONSTRUCTED_NOT_HYPERBOLIC_TILING"
+    },
+    {
+      "from": "SSM",
+      "to": "LGT/overlap",
+      "type": "spectral/regulator interface",
+      "status": "NO_PHYSICAL_CONTINUUM_MAP"
+    },
+    {
+      "from": "geometry/shape/compactification",
+      "to": "evaporation versus eternal attractor",
+      "type": "geometry/endpoint interface",
+      "status": "SPINOR_DOMAINS_AND_RESERVOIR_NOT_SELECTED"
+    }
+  ],
+  "commuting_squares": [
+    {
+      "maps": [
+        "scalar site closure P tensor I",
+        "I tensor native C3"
+      ],
+      "status": "EXACT_FINITE_COMMUTATION",
+      "does_not_imply": "physical foundation/algebra equivalence"
+    },
+    {
+      "maps": [
+        "Y tensor I native",
+        "I tensor C3"
+      ],
+      "status": "EXACT_FINITE_EDGE_COMMUTATION",
+      "does_not_imply": "full EPRL vertex/matter dynamics"
+    }
+  ]
+}

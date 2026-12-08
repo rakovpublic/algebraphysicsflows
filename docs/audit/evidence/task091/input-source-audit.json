@@ -1,0 +1,35 @@
+{
+  "head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "prior_head_changed_paths": 412,
+  "changed_source_tool_resource_paths": [
+    "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+    "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+    "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java",
+    "groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java",
+    "groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java",
+    "groupimp/src/main/java/mathematics/numbers/StandardModelYukawaSector.java",
+    "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
+    "groupimp/src/test/java/mathematics/numbers/Task084SpectralExtensionExactTest.java",
+    "groupimp/src/test/java/mathematics/numbers/Task086NativeLayersExactTest.java",
+    "groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+    "tools/test_task084_independent.py"
+  ],
+  "changed_relevant_paths_outside_historical_manifest": [],
+  "supplementary_script_checks": [
+    {
+      "path": "docs/audit/evidence/task084/check_six_factor_extension.py",
+      "matches": true,
+      "sha256": "7edec84633c39fefc795d4159bd18e0d85b544d7f062706a41124a41928b09e0"
+    },
+    {
+      "path": "docs/audit/evidence/task084/check_frg_hessian.py",
+      "matches": true,
+      "sha256": "6651dfe8fb05446fabcfb92f4bd01440509b43dd1b30e42507acc464bffdb9ad"
+    }
+  ],
+  "branch_public_protected_flag": false,
+  "protection_details": "HTTP401;not inspectable without credentials",
+  "CI_status_count": 0,
+  "check_runs": 0,
+  "workflow_runs": 0
+}

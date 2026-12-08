@@ -1,6 +1,12 @@
 # CCDR Standard Model Derivation Verification Report
 
-## Current Tasks084–090 — input f1a50a4f
+## Current Tasks091–099 — live input8b82426a7495f52d3b8c828ab8704a1429e0f4e9
+
+**The Standard Model is NOT derived; P1–P6 all OPEN.** Authoritative new proofs,matrices,source reconciliation and actual completed execution evidence are docs/audit/TASK091_PLUS_MATHEMATICAL_RESULTS.md, TASK091_PLUS_PATHS_LAYERS_AND_GAPS.md, TASK091_PLUS_SOURCE_AUDIT.md and TASK091_PLUS_VERIFICATION_SUMMARY.json. All623 inherited native snapshot hashes match8b82426a; the fresh untouched1494/187 baseline passed before edits. Four additive registered operations expose actual scalar channels,native anticommutator/native C3,sextic projected FRG through both existing facades.26 new Java tests and178 total independent Python tests passed; read the final summary for the full final clean build,source identity and runtime. All old tests remain. Task099 is separate post-freeze analytic/independent native evidence,not another JUnit/P5 claim.
+
+The conditional six-factor scalar escape leaves a low-energy spectral rank defect and unselected Higgs/native algebra. Centered CFS O and full-Dixon fibres have provably different degenerate minima; neither is physical SM selection. Actual runtime JDK17,Java8 class target; no JDK8-runtime claim. Source is uncommitted on research/task091-plus; no commit/push. Every subsequent current label is historical,not current provenance.
+
+## Historical Tasks084–090 — input f1a50a4f
 
 The Standard Model is NOT derived. Current proofs/matrices/source audit and authoritative completed verification are docs/audit/TASK084_PLUS_MATHEMATICAL_RESULTS.md, TASK084_PLUS_PATHS_LAYERS_AND_GAPS.md, TASK084_PLUS_SOURCE_AUDIT.md and TASK084_PLUS_VERIFICATION_SUMMARY.json. Untouched full baseline1472/185 exit0 was executed before Java changes. Seven additive operations and22 focused tests pass; the frozen clean final outcome must be read from the completed summary, not inferred from historical logs. All619 old manifest entries match committed input; current work is uncommitted on research/task084-plus, no push. All following current labels are historical.
 

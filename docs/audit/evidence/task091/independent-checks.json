@@ -1,0 +1,102 @@
+[
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/tmp/ccdr091-final/tools",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_status": 0,
+    "seconds": 238.3302662372589,
+    "log": "independent-00.log"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr091-final/tools/generate_reference_fixtures.py",
+      "--check"
+    ],
+    "exit_status": 0,
+    "seconds": 0.06542468070983887,
+    "log": "independent-01.log"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr091-final/tools/sync_native_catalog.py",
+      "--check"
+    ],
+    "exit_status": 0,
+    "seconds": 0.41442322731018066,
+    "log": "independent-02.log"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr091-final/tools/coverage.py",
+      "--check"
+    ],
+    "exit_status": 0,
+    "seconds": 2.080915689468384,
+    "log": "independent-03.log"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr091-final/docs/audit/evidence/task061/check_continuation.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.21030259132385254,
+    "log": "independent-04.log"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr091-final/docs/audit/evidence/task072/check_left_unimodularity.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.03527212142944336,
+    "log": "independent-05.log"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr091-final/docs/audit/evidence/task078/check_trace_rg.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.13181662559509277,
+    "log": "independent-06.log"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr091-final/docs/audit/evidence/task078/check_foundation_candidates.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.06699538230895996,
+    "log": "independent-07.log"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr091-final/docs/audit/evidence/task084/check_six_factor_extension.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.036839962005615234,
+    "log": "independent-08.log"
+  },
+  {
+    "command": [
+      "python3",
+      "/tmp/ccdr091-final/docs/audit/evidence/task084/check_frg_hessian.py"
+    ],
+    "exit_status": 0,
+    "seconds": 0.02896595001220703,
+    "log": "independent-09.log"
+  }
+]

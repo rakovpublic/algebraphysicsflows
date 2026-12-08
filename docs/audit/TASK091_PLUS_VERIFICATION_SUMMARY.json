@@ -1,0 +1,271 @@
+{
+  "task_range": [
+    91,
+    99
+  ],
+  "input_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "input_parent": "f1a50a4f27a65bf49158bee02c7b92b7b38a53a1",
+  "actual_final_committed_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "working_branch": "research/task091-plus",
+  "commits_or_pushes": false,
+  "source_uncommitted": true,
+  "generated_at": "2026-12-08T00:54:11.490927+00:00",
+  "canonical_documents": {
+    "CCDR_v7_10_EN.docx": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+    "Synthesis_v3_9_EN.docx": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6"
+  },
+  "historical_snapshot": {
+    "head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+    "historical_entries": 623,
+    "mismatches": {},
+    "initial_status": "",
+    "utc": "2026-12-07T23:56:05.793165+00:00"
+  },
+  "input_source_audit": {
+    "head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+    "prior_head_changed_paths": 412,
+    "changed_source_tool_resource_paths": [
+      "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+      "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+      "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java",
+      "groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java",
+      "groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java",
+      "groupimp/src/main/java/mathematics/numbers/StandardModelYukawaSector.java",
+      "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
+      "groupimp/src/test/java/mathematics/numbers/Task084SpectralExtensionExactTest.java",
+      "groupimp/src/test/java/mathematics/numbers/Task086NativeLayersExactTest.java",
+      "groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+      "tools/test_task084_independent.py"
+    ],
+    "changed_relevant_paths_outside_historical_manifest": [],
+    "supplementary_script_checks": [
+      {
+        "path": "docs/audit/evidence/task084/check_six_factor_extension.py",
+        "matches": true,
+        "sha256": "7edec84633c39fefc795d4159bd18e0d85b544d7f062706a41124a41928b09e0"
+      },
+      {
+        "path": "docs/audit/evidence/task084/check_frg_hessian.py",
+        "matches": true,
+        "sha256": "6651dfe8fb05446fabcfb92f4bd01440509b43dd1b30e42507acc464bffdb9ad"
+      }
+    ],
+    "branch_public_protected_flag": false,
+    "protection_details": "HTTP401;not inspectable without credentials",
+    "CI_status_count": 0,
+    "check_runs": 0,
+    "workflow_runs": 0
+  },
+  "toolchain": {
+    "java_home": "/tmp/ccdr-java-toolchain/jdk",
+    "java": "Temurin17.0.21.1+2",
+    "maven_home": "/tmp/ccdr-java-toolchain/maven",
+    "maven": "3.9.11",
+    "actual_JDK8_runtime_tested": false,
+    "source_target": "1.8",
+    "production_class_count": 568,
+    "class_major_versions": [
+      52
+    ]
+  },
+  "repository_command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "untouched_baseline": {
+    "exit_status": 0,
+    "seconds": 1494.641634464264,
+    "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "execution_tree": "/tmp/ccdr091-base",
+    "suites": 187,
+    "tests": 1494,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "manifest_entries": 623,
+    "source_mismatches": []
+  },
+  "focused": {
+    "exit_status": 0,
+    "seconds": 19.82816791534424,
+    "tests": 26,
+    "suites": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "Maven_seconds": 17.772
+  },
+  "final": {
+    "exit_status": 0,
+    "seconds": 1462.9413628578186,
+    "suites": 189,
+    "tests": 1520,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "post_run_source_mismatches": [],
+    "execution_tree": "/tmp/ccdr091-final",
+    "log": "evidence/task091/final-maven.log",
+    "surefire_XML_directory": "evidence/task091/final-surefire"
+  },
+  "independent_tests": {
+    "tests": 178,
+    "new_tests": 24,
+    "unittest_seconds": 237.991,
+    "process_seconds": 238.3302662372589,
+    "exit_status": 0,
+    "checks": [
+      {
+        "command": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/ccdr091-final/tools",
+          "-p",
+          "test_*.py",
+          "-v"
+        ],
+        "exit_status": 0,
+        "seconds": 238.3302662372589,
+        "log": "independent-00.log"
+      },
+      {
+        "command": [
+          "python3",
+          "/tmp/ccdr091-final/tools/generate_reference_fixtures.py",
+          "--check"
+        ],
+        "exit_status": 0,
+        "seconds": 0.06542468070983887,
+        "log": "independent-01.log"
+      },
+      {
+        "command": [
+          "python3",
+          "/tmp/ccdr091-final/tools/sync_native_catalog.py",
+          "--check"
+        ],
+        "exit_status": 0,
+        "seconds": 0.41442322731018066,
+        "log": "independent-02.log"
+      },
+      {
+        "command": [
+          "python3",
+          "/tmp/ccdr091-final/tools/coverage.py",
+          "--check"
+        ],
+        "exit_status": 0,
+        "seconds": 2.080915689468384,
+        "log": "independent-03.log"
+      },
+      {
+        "command": [
+          "python3",
+          "/tmp/ccdr091-final/docs/audit/evidence/task061/check_continuation.py"
+        ],
+        "exit_status": 0,
+        "seconds": 0.21030259132385254,
+        "log": "independent-04.log"
+      },
+      {
+        "command": [
+          "python3",
+          "/tmp/ccdr091-final/docs/audit/evidence/task072/check_left_unimodularity.py"
+        ],
+        "exit_status": 0,
+        "seconds": 0.03527212142944336,
+        "log": "independent-05.log"
+      },
+      {
+        "command": [
+          "python3",
+          "/tmp/ccdr091-final/docs/audit/evidence/task078/check_trace_rg.py"
+        ],
+        "exit_status": 0,
+        "seconds": 0.13181662559509277,
+        "log": "independent-06.log"
+      },
+      {
+        "command": [
+          "python3",
+          "/tmp/ccdr091-final/docs/audit/evidence/task078/check_foundation_candidates.py"
+        ],
+        "exit_status": 0,
+        "seconds": 0.06699538230895996,
+        "log": "independent-07.log"
+      },
+      {
+        "command": [
+          "python3",
+          "/tmp/ccdr091-final/docs/audit/evidence/task084/check_six_factor_extension.py"
+        ],
+        "exit_status": 0,
+        "seconds": 0.036839962005615234,
+        "log": "independent-08.log"
+      },
+      {
+        "command": [
+          "python3",
+          "/tmp/ccdr091-final/docs/audit/evidence/task084/check_frg_hessian.py"
+        ],
+        "exit_status": 0,
+        "seconds": 0.02896595001220703,
+        "log": "independent-09.log"
+      }
+    ]
+  },
+  "fixtures": 104,
+  "runtime_catalogue": {
+    "operations": 2121,
+    "builders": 83
+  },
+  "coverage": {
+    "concepts": 2611,
+    "domains": 112,
+    "extension_proposals": 9
+  },
+  "source_identity": {
+    "manifest": "evidence/task091/tested-source-manifest.json",
+    "manifest_sha256": "fcc860d4d2d72457f127871c3932b4ba166a2b3264a33fc69416e4644701d713",
+    "entries": 626,
+    "workspace_mismatches": {},
+    "fast_execution_mismatches": [],
+    "post_run_mismatches": []
+  },
+  "post_freeze_Task099": {
+    "scope": "additional analytic theorem with separate exact native structure-constant certificate;no extra JUnit/P5 claim",
+    "script": "evidence/task091/check_centered_dixon_nilpotent.py",
+    "script_sha256": "9527a3bbf30a0593bbc60eae7d37890e51cff244dd29857499b27cd63ffb97f0",
+    "result": "evidence/task091/centered-dixon-nilpotent.json",
+    "result_sha256": "79754090cf9a4da80e9954bc96d589c71f389fcf59379806e8e606bd81584a80",
+    "exit_status": 0
+  },
+  "final_remote_resolution": {
+    "branch": "ccdr-derivation-audit",
+    "sha": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+    "still_input_head": true,
+    "checked_at": "2026-12-08T00:54:11.490927+00:00"
+  },
+  "CI": {
+    "public_branch_protected": false,
+    "protection_details_HTTP": 401,
+    "statuses": 0,
+    "checks": 0,
+    "workflow_runs": 0,
+    "note": "retained public API snapshot for inputSHA;no CI-success claim"
+  },
+  "physical_SM_paths_completed": 0,
+  "next_task": 100,
+  "execution_failures_retained": [
+    "unavailable /usr/bin/time baseline launcher:no Maven run",
+    "cross-filesystem hardlink clone failure,corrected --no-hardlinks",
+    "independent expected left-determinant typo6 instead16 exposed and fixed;original failing log retained"
+  ],
+  "build_warnings": [
+    "Java8 bootstrap path with JDK17",
+    "platform encoding/old POM warnings",
+    "Log4j API fallback implementation",
+    "Legacy stdout window=FAIL_3SIGMA/Jinside=false/Qinside=false is not a JUnit failure or empirical agreement;green execution verifies actual assertions only"
+  ],
+  "delivery_integrity": "Outer DELIVERY_INTEGRITY.json independently records patch replay and ZIP CRC/member hashes"
+}

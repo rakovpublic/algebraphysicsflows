@@ -185,6 +185,10 @@ EXTRA_TESTS = {
     "ResidueRing": "NativeResidueRingTest",
 }
 CONDITIONS = {
+    "semisimple-odd-scalar-channels": "Supplied graded complex bimodule and central potentials: factor-changing odd first-order channels with common right spectator, copy labels, block dimensions and all central charges. Not actual Omega rank, same-factor adjoint classification, native selection or physical chirality; empty channel list uses an explicit -1 sentinel.",
+    "field-native-anticommutator-potential": "Actual O or Dixon/Z2 product in the declared coordinate metric: ||ab+ba||^2. Diagonal generally nonzero; the imaginary-O isotropic-moment theorem does not extend to the full128-coordinate fibre.",
+    "field-native-order-three-automorphism": "Actual norm-preserving native order3 product automorphism cycling i,j,k and il,jl,kl in every coefficient block. Commutes with Dixon twist; no selected physical flavour or weak action.",
+    "finite-z2-gft-sextic-frg": "Specified four-real-mode radial GFT sextic projection at mu>-1,g,h>=0: three betas, complete Jacobian and generated octic. Not a closed full flow, AS equivalence or the flow of the larger native-matter model.",
     "compact-action-matrices": "Actual compact derivations restricted to the native left nucleus; matrices are not physical matter representations.",
     "compact-action-generated-algebra-dimension": "Exact positive-word associative closure without adjoining identity; actual result 18 is not the unital dimension 19.",
     "compact-action-bicommutant-certificate": "Row [nonunitalGeneratedDim,commutantDim,bicommutantDim,equality]; row-major vectorisation, exact inclusion. Equality=0 can be correct, not a failed computation.",
@@ -2239,6 +2243,11 @@ def record(identifier, owner, concept, paths, operation=None):
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
     if owner == "CCDRFinitePathAlgebra":
+        if operation and operation["id"].endswith("semisimple-odd-scalar-channels"):
+            tests.append("groupimp/src/test/java/mathematics/numbers/Task091SixFactorExactTest.java")
+            paths.append("groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java")
+        if operation and operation["id"].split(".")[-1] in ("field-native-anticommutator-potential", "field-native-order-three-automorphism", "finite-z2-gft-sextic-frg"):
+            tests.append("groupimp/src/test/java/mathematics/numbers/Task092NativeMatterExactTest.java")
         if operation and ("semisimple-chiral-" in operation["id"] or "semisimple-graded-" in operation["id"]):
             tests.append("groupimp/src/test/java/mathematics/numbers/SemisimpleChiralAnomalyExactTest.java")
             paths.append("groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java")

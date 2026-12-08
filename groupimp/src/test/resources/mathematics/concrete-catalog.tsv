@@ -832,11 +832,15 @@ CCDRFinitePath.conditional-generation-anomalies	CCDRFinitePathAlgebra	CCDRFinite
 CCDRFinitePath.conditional-linear-anomaly-charges	CCDRFinitePathAlgebra	CCDRFinitePath.conditional-linear-anomaly-charges	Vec(Q)	-	Vec(Q)	SCALAR	PARTIAL	IOneOperandOperation
 CCDRFinitePath.semisimple-restricted-anomaly-coefficients	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-restricted-anomaly-coefficients	Mat(Q)	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ICustomResultOperation
 CCDRFinitePath.semisimple-inner-one-form-basis	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-inner-one-form-basis	Mat(Q)	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ICustomResultOperation
+CCDRFinitePath.semisimple-odd-scalar-channels	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-odd-scalar-channels	Mat(Q)	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ICustomResultOperation
 CCDRFinitePath.conditional-seesaw-schur	CCDRFinitePathAlgebra	CCDRFinitePath.conditional-seesaw-schur	Mat(Q)	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ICustomResultOperation
 CCDRFinitePath.cfs-hermitian-spin-projectors	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-hermitian-spin-projectors	FiniteCFSMeasure	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.field-native-commutator-potential	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-commutator-potential	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+CCDRFinitePath.field-native-anticommutator-potential	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-anticommutator-potential	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
+CCDRFinitePath.field-native-order-three-automorphism	CCDRFinitePathAlgebra	CCDRFinitePath.field-native-order-three-automorphism	FiniteAlgebraFieldAction	Mat(Q)	Mat(Q)	SCALAR	PARTIAL	ILeftProjectionOperation
 CCDRFinitePath.finite-z2-gft-closure-projector	CCDRFinitePathAlgebra	CCDRFinitePath.finite-z2-gft-closure-projector	Unit	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
 CCDRFinitePath.finite-z2-gft-quartic-frg	CCDRFinitePathAlgebra	CCDRFinitePath.finite-z2-gft-quartic-frg	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.finite-z2-gft-sextic-frg	CCDRFinitePathAlgebra	CCDRFinitePath.finite-z2-gft-sextic-frg	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.semisimple-chiral-anomaly-coefficients	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-chiral-anomaly-coefficients	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
 CCDRFinitePath.semisimple-chiral-intersection	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-chiral-intersection	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
 CCDRFinitePath.semisimple-graded-first-order-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.semisimple-graded-first-order-certificate	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation

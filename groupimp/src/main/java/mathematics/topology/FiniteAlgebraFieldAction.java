@@ -65,6 +65,15 @@ public final class FiniteAlgebraFieldAction implements Serializable {
      * metric, using the ACTUAL native product. Nonnegative, symmetric, zero
      * diagonal; constant fields have zero energy and do not select a vacuum. */
     public RationalMatrix nativeCommutatorPotential(RationalMatrix f) {
+        return nativePairPotential(f,false);
+    }
+    /** W_ij=||f_i f_j+f_j f_i||^2, actual native product, declared coordinate
+     * metric. Unlike commutators the diagonal generally is nonzero. The
+     * imaginary-octonion moment theorem does NOT extend to all Dixon fibres. */
+    public RationalMatrix nativeAnticommutatorPotential(RationalMatrix f) {
+        return nativePairPotential(f,true);
+    }
+    private RationalMatrix nativePairPotential(RationalMatrix f,boolean plus) {
         field(f);int n=f.rows(),d=algebraDimension();Rational[][] out=new Rational[n][n];
         for(int i=0;i<n;i++)for(int j=0;j<n;j++) {
             RationalVector comm;
@@ -72,16 +81,30 @@ public final class FiniteAlgebraFieldAction implements Serializable {
                 Rational[] x=new Rational[d],y=new Rational[d];for(int k=0;k<d;k++){x[k]=f.get(i,k);y[k]=f.get(j,k);}
                 RationalOctonion a=new RationalOctonion(x),b=new RationalOctonion(y);
                 RationalOctonion ab=a.multiply(b),ba=b.multiply(a);Rational[] v=new Rational[d];
-                for(int k=0;k<d;k++)v[k]=ab.coordinate(k).subtract(ba.coordinate(k));comm=new RationalVector(v);
+                for(int k=0;k<d;k++)v[k]=plus?ab.coordinate(k).add(ba.coordinate(k)):ab.coordinate(k).subtract(ba.coordinate(k));comm=new RationalVector(v);
             } else {
                 RationalDixonZ2 a=RationalDixonZ2.fromVector(f.row(i)),b=RationalDixonZ2.fromVector(f.row(j));
                 RationalVector ab=a.multiply(b).toVector(),ba=b.multiply(a).toVector();
-                comm=ab.add(ba.scale(Rational.of(-1)));
+                comm=ab.add(ba.scale(plus?Rational.ONE:Rational.of(-1)));
             }
             out[i][j]=comm.dot(comm);
         }
         return new RationalMatrix(out);
     }
+    /** Native order3 product automorphism i->j->k, il->jl->kl, fixing1,l.
+     * On Dixon this acts in each quaternion/complex/crossed block; it commutes
+     * with the actual twist alpha. It selects no physical weak/flavour action. */
+    public RationalMatrix nativeOrderThreeAutomorphism(RationalMatrix f) {
+        field(f);int[] p={0,2,3,1,4,6,7,5};Rational[][] out=new Rational[f.rows()][algebraDimension()];
+        for(int r=0;r<f.rows();r++)for(int k=0;k<algebraDimension();k++) {
+            int target;
+            if(route==CCDRFinitePath.AlgebraicRoute.DAO)target=p[k];
+            else {int complex=k/2;target=2*((complex/8)*8+p[complex%8])+k%2;}
+            out[r][target]=f.get(r,k);
+        }
+        return new RationalMatrix(out);
+    }
+
     /** Concrete finite GFT: real field on Z2^3, normalized Haar closure under
      * simultaneous diagonal translation. Four orbit modes, no native matter
      * or quantum-gravity continuum map is claimed. */
@@ -103,6 +126,25 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         return new RationalMatrix(new Rational[][]{{bmu,bg},
             {Rational.of(-2).add(g.multiply(Rational.of(24)).divide(a.pow(3))),Rational.of(-12).divide(a.pow(2))},
             {g.pow(2).multiply(Rational.of(-144)).divide(a.pow(4)),Rational.of(-4).add(g.multiply(Rational.of(96)).divide(a.pow(3)))}});
+    }
+
+    /** Enlarged N=4 radial finite-GFT projection with U=m^2 s/2+lambda s^2/4+kappa s^3/6.
+     * Input [mu,g,h], mu>-1,g,h>=0. Row0 three betas, rows1..3 Jacobian,
+     * row4 [generated dimensionless s^4 coefficient,0,0]. This is NOT a closed
+     * full flow, nor the beta system of the larger native-matter field model. */
+    public static RationalMatrix z2SexticFrgJet(RationalVector parameters) {
+        if(parameters.dimension()!=3)throw MathFailure.invalid("Supply [mu,g,h]");
+        Rational mu=parameters.get(0),g=parameters.get(1),h=parameters.get(2),a=Rational.ONE.add(mu);
+        if(a.signum()<=0||g.signum()<0||h.signum()<0)throw MathFailure.invalid("Require mu>-1,g,h>=0");
+        Rational bmu=mu.multiply(Rational.of(-2)).subtract(g.multiply(Rational.of(12)).divide(a.pow(2)));
+        Rational bg=g.multiply(Rational.of(-4)).add(g.pow(2).multiply(Rational.of(48)).divide(a.pow(3))).subtract(h.multiply(Rational.of(32)).divide(a.pow(2)));
+        Rational bh=h.multiply(Rational.of(-6)).add(g.multiply(h).multiply(Rational.of(216)).divide(a.pow(3))).subtract(g.pow(3).multiply(Rational.of(180)).divide(a.pow(4)));
+        Rational octic=g.pow(4).multiply(Rational.of(84)).divide(a.pow(5)).subtract(g.pow(2).multiply(h).multiply(Rational.of(144)).divide(a.pow(4))).add(h.pow(2).multiply(Rational.of(28)).divide(a.pow(3)));
+        return new RationalMatrix(new Rational[][]{{bmu,bg,bh},
+            {Rational.of(-2).add(g.multiply(Rational.of(24)).divide(a.pow(3))),Rational.of(-12).divide(a.pow(2)),Rational.ZERO},
+            {g.pow(2).multiply(Rational.of(-144)).divide(a.pow(4)).add(h.multiply(Rational.of(64)).divide(a.pow(3))),Rational.of(-4).add(g.multiply(Rational.of(96)).divide(a.pow(3))),Rational.of(-32).divide(a.pow(2))},
+            {g.multiply(h).multiply(Rational.of(-648)).divide(a.pow(4)).add(g.pow(3).multiply(Rational.of(720)).divide(a.pow(5))),h.multiply(Rational.of(216)).divide(a.pow(3)).subtract(g.pow(2).multiply(Rational.of(540)).divide(a.pow(4))),Rational.of(-6).add(g.multiply(Rational.of(216)).divide(a.pow(3)))},
+            {octic,Rational.ZERO,Rational.ZERO}});
     }
 
     /** All coefficients of rho(K)(e_s e_t)-rho(K)e_s e_t-e_s rho(K)e_t.

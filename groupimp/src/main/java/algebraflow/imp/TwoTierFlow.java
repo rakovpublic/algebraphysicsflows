@@ -10,6 +10,18 @@ import java.util.Collections;
 /** Uses the existing typed AlgebraFlow; no second engine or DA/O result transfer. */
 public final class TwoTierFlow {
     private TwoTierFlow() { }
+    public static IAlgebraFlow<RationalMatrix> oddScalarChannels(ConcreteMathematics math,RationalMatrix descriptor,RationalMatrix potentials) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performCustomResultOperation("CCDRFinitePath.semisimple-odd-scalar-channels",potentials);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeAnticommutatorPotential(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-anticommutator-potential",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeOrderThreeAutomorphism(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-order-three-automorphism",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> finiteZ2GftSexticFrg(ConcreteMathematics math,RationalVector parameters) {
+        return math.flow(math.finiteVectors,Collections.singletonList(parameters)).performAlgebraTransfer("CCDRFinitePath.finite-z2-gft-sextic-frg");
+    }
     public static IAlgebraFlow<RationalMatrix> restrictedAnomalies(ConcreteMathematics math,RationalMatrix descriptor,RationalMatrix potentials) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performCustomResultOperation("CCDRFinitePath.semisimple-restricted-anomaly-coefficients",potentials);
     }
