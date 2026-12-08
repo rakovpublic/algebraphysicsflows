@@ -25,3 +25,12 @@ T284/T285/T288/T289 (P4), T216.1′ correction (P4/P5). Details: `TASK242_PLUS_M
 7. Larger exact 4D tori (3⁴) and SU(2) instanton-type exact fields; T254 sharper constants.
 8. T287, T290–T305 open edges (see substitution graph). Oscillating-crystallisation swap remains excluded. ν unchanged.
 SM gates N1–N6: none satisfied on any path.
+
+
+---
+## Provenance correction (appended in Session 20, 2026-12-08)
+The statement above that Session 19 is "uncommitted" is **out of date**. The live branch `ccdr-derivation-audit` contains commit
+`a0f6a28bf5aa5066f4da9cbc4d3d8f8fa0219343` (parent b57e61f, tree f00a08a6eb31dfe742d48fefe33e2ebb6a76a43b, author/committer the placeholder
+identity `Your Name <you@example.com>`, 2026-12-08 23:02:21 +0200, message "upd"). It equals b57e61f + `session19.patch` byte-exactly and all
+Session 19 file hashes match. **Do not re-apply `session19.patch`.** Session 19's scientific content is unchanged by this note.
+See `docs/audit/TASK306_PLUS_SOURCE_AUDIT.md`.

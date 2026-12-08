@@ -854,4 +854,111 @@ public final class FiniteCausalFermionSystem implements Serializable {
             {s,sc,sm,s.multiply(two).add(sc.multiply(two)).subtract(sm.multiply(four)),s.equals(sc)?Rational.ONE:Rational.ZERO},
             {b,bc,bm,b.multiply(two).add(bc.multiply(two)).subtract(bm.multiply(four)),b.equals(bc)?Rational.ONE:Rational.ZERO}});
     }
+
+    // ===================== Session 20 Task373-377 (P3/P6 shared CFS identity): split n = 2 support on C^4 = C^2 + C^2 =====================
+    /** Exact square root of a non-negative rational, or null if it is not a rational square. */
+    private static Rational exactRationalSqrtS20(Rational x) {
+        if(x.signum()<0) return null; if(x.signum()==0) return Rational.ZERO;
+        java.math.BigInteger a=isqrtS20(x.numerator()),b=isqrtS20(x.denominator());
+        return a.multiply(a).equals(x.numerator()) && b.multiply(b).equals(x.denominator())?Rational.of(a).divide(Rational.of(b)):null;
+    }
+    private static java.math.BigInteger isqrtS20(java.math.BigInteger n) {
+        if(n.signum()<=0) return java.math.BigInteger.ZERO; java.math.BigInteger x=java.math.BigInteger.ONE.shiftLeft(n.bitLength()/2+1);
+        while(true) { java.math.BigInteger y=x.add(n.divide(x)).shiftRight(1); if(y.compareTo(x)>=0) return x; x=y; }
+    }
+    /** Spectral data of one 2 x 2 closed-chain block (x Hermitian [[a,b+ic],[b-ic,d]] with det <= 0): returns {S (spectral weight, or null if
+     * irrational), a = sum |lambda|^2, S^2}. T = tr(xy) = aa'+dd'+2bb'+2cc' (mirror: c' -> -c'), D = det x det y >= 0. */
+    private static Rational[] splitBlockS20(Rational[] x,Rational[] y,boolean mirror) {
+        Rational T=x[0].multiply(y[0]).add(x[3].multiply(y[3])).add(Rational.of(2).multiply(x[1].multiply(y[1]))).add(Rational.of(mirror?-2:2).multiply(x[2].multiply(y[2])));
+        Rational dx=x[0].multiply(x[3]).subtract(x[1].pow(2)).subtract(x[2].pow(2)),dy=y[0].multiply(y[3]).subtract(y[1].pow(2)).subtract(y[2].pow(2)),D=dx.multiply(dy);
+        Rational disc=T.multiply(T).subtract(D.multiply(Rational.of(4)));
+        if(disc.signum()>=0) return new Rational[]{T.signum()<0?T.negate():T,T.multiply(T).subtract(D.multiply(Rational.of(2))),T.multiply(T)};
+        Rational r=exactRationalSqrtS20(D); return new Rational[]{r==null?null:r.multiply(Rational.of(2)),D.multiply(Rational.of(2)),D.multiply(Rational.of(4))};
+    }
+    /** Task373-377 (P4 theorem T374 + P2 exact certificate; P5 with flow test and independent control). Split n = 2 CFS support: x = x_1 + x_2
+     * on C^4 = C^2 + C^2, every block Hermitian with det <= 0 (so x has at most 2 positive and 2 negative eigenvalues -- an admissible n = 2
+     * operator; the split class is a STRICT subclass of the n = 2 support). Closed chains are block-diagonal, so the spectrum of xy is the union
+     * of the block spectra. With S_k the block spectral weights, a_k = sum_block |lambda|^2, n-dimensional Lagrangian
+     * L = sum a_k - (1/2n)(sum S_k)^2 and boundedness kernel B = (sum S_k)^2.
+     * THEOREM T374 (split class, any n): for every pair, B(x,y) - B(x,ybar) = (2n/(2n-1)) [ (L(x,y) - L(x,ybar)) + (C(x,y) - C(x,ybar)) ],
+     * C = 2 sum_{j<k} S_j S_k. Proof: the n = 1 identity (T218/C2) gives Delta a_k = Delta S_k^2 blockwise; eliminate sum Delta S_k^2.
+     * Hence Q_B = (2n/(2n-1))(Q_S + Q_C); for n = 1 (C = 0) this is Q_B = 2 Q_S; for n = 2 it is Q_B = (4/3)(Q_S + Q_C) and the Session 18
+     * relation Q_B = 2 Q_S FAILS (exact counterexamples; Q_B / Q_S is not a universal constant). Also L_{n=2} is not the sum of the two n = 1
+     * block Lagrangians (cross term -(1/2) S_1 S_2 and the 1/4 normalisation).
+     * Input [seed, samples (1..400)]. Pairs whose block weights are irrational are skipped (counted). Rows (width 8):
+     * 0 [#pairs, #rational pairs, #pairs with Delta B = 2 Delta L, flag T374 identity on all rational pairs, #pairs with Delta C != 0, flag some pair violates Delta B = 2 Delta L,
+     *    #pairs with L_{n=2} != L_1 + L_2, 0];
+     * 1 [#two-atom measures (all four pairs rational), #with Q_S < 0, #Q_S = 0, #Q_S > 0, flag Q_B = (4/3)(Q_S+Q_C) for all, flag two measures with Q_S != 0 and different Q_B/Q_S,
+     *    flag some measure with Q_B != 2 Q_S, 0]. */
+    public static RationalMatrix splitSpinTwoMirrorCertificate(int seed,int samples) {
+        if(samples<1 || samples>400) throw new IllegalArgumentException("1<=samples<=400");
+        java.util.Random rng=new java.util.Random(seed); int pairs=0,rat=0,two=0,cross=0,nonsum=0; boolean id=true,viol=false;
+        int meas=0,neg=0,zer=0,pos=0; boolean mid=true,ratioDiff=false,mviol=false; Rational ratio=null;
+        for(int s=0;s<samples;s++) {
+            Rational[][] x=randomSplitS20(rng),y=randomSplitS20(rng);
+            Rational[][][] atoms={x,y}; Rational[][] dL=new Rational[2][2],dB=new Rational[2][2],dC=new Rational[2][2]; boolean allRat=true;
+            for(int i=0;i<2;i++) for(int j=0;j<2;j++) { Rational[] d=splitPairS20(atoms[i],atoms[j]); pairs++;
+                if(d==null) { allRat=false; continue; } rat++; dL[i][j]=d[0]; dB[i][j]=d[1]; dC[i][j]=d[2];
+                if(d[1].equals(d[0].multiply(Rational.of(2)))) two++; else viol=true;
+                id&=d[1].equals(d[0].add(d[2]).multiply(Rational.of(4,3))); if(d[2].signum()!=0) cross++; if(d[3].signum()!=0) nonsum++; }
+            if(!allRat) continue; meas++;
+            Rational w0=Rational.of(1+rng.nextInt(3)),w1=Rational.of(1+rng.nextInt(3)); Rational[] w={w0,w1};
+            Rational qs=Rational.ZERO,qb=Rational.ZERO,qc=Rational.ZERO;
+            for(int i=0;i<2;i++) for(int j=0;j<2;j++) { Rational ww=w[i].multiply(w[j]).multiply(Rational.of(2)); qs=qs.add(ww.multiply(dL[i][j])); qb=qb.add(ww.multiply(dB[i][j])); qc=qc.add(ww.multiply(dC[i][j])); }
+            if(qs.signum()<0) neg++; else if(qs.signum()==0) zer++; else pos++;
+            mid&=qb.equals(qs.add(qc).multiply(Rational.of(4,3))); if(!qb.equals(qs.multiply(Rational.of(2)))) mviol=true;
+            if(qs.signum()!=0) { Rational r=qb.divide(qs); if(ratio==null) ratio=r; else if(!r.equals(ratio)) ratioDiff=true; } }
+        Rational one=Rational.ONE,z=Rational.ZERO;
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(pairs),Rational.of(rat),Rational.of(two),id?one:z,Rational.of(cross),viol?one:z,Rational.of(nonsum),z},
+            {Rational.of(meas),Rational.of(neg),Rational.of(zer),Rational.of(pos),mid?one:z,ratioDiff?one:z,mviol?one:z,z}});
+    }
+    private static Rational[][] randomSplitS20(java.util.Random rng) {
+        Rational[][] x=new Rational[2][];
+        for(int k=0;k<2;k++) { Rational[] b; do { b=new Rational[]{Rational.of(rng.nextInt(7)-3),Rational.of(rng.nextInt(7)-3),Rational.of(rng.nextInt(7)-3),Rational.of(rng.nextInt(7)-3)}; }
+            while(b[0].multiply(b[3]).subtract(b[1].pow(2)).subtract(b[2].pow(2)).signum()>0); x[k]=b; }
+        return x;
+    }
+    /** {Delta L, Delta B, Delta C, L_{n=2} - (L_1 + L_2)} for the pair (x, y) versus (x, ybar), or null when a block weight is irrational. */
+    private static Rational[] splitPairS20(Rational[][] x,Rational[][] y) {
+        Rational[][] v=new Rational[2][3]; Rational l12=null;
+        for(int m=0;m<2;m++) { Rational[] b1=splitBlockS20(x[0],y[0],m==1),b2=splitBlockS20(x[1],y[1],m==1); if(b1[0]==null || b2[0]==null) return null;
+            Rational S=b1[0].add(b2[0]); Rational L=b1[1].add(b2[1]).subtract(S.multiply(S).multiply(Rational.of(1,4)));
+            v[m][0]=L; v[m][1]=S.multiply(S); v[m][2]=b1[0].multiply(b2[0]).multiply(Rational.of(2));
+            if(m==0) { Rational L1=b1[1].subtract(b1[2].multiply(Rational.of(1,2))),L2=b2[1].subtract(b2[2].multiply(Rational.of(1,2))); l12=L.subtract(L1.add(L2)); } }
+        return new Rational[]{v[0][0].subtract(v[1][0]),v[0][1].subtract(v[1][1]),v[0][2].subtract(v[1][2]),l12};
+    }
+
+    // ===================== Session 20 Task403 (foundation swap CFS -> CST; algebra-blind) =====================
+    /** Task403 (P4 theorem T403 + P2 exact certificate; P5 with flow test and independent control). CFS -> CST.
+     * The native n = 1 spectral causal relation (x, y timelike <=> L(x,y) > 0, {@link #causalType(int,int)}) is symmetric. A causal set needs a
+     * partial order whose comparability graph is the relation. THEOREM T403: there are finite native CFS (five real 2 x 2 operators with
+     * det <= 0) whose timelike graph is an induced 5-cycle; an induced odd cycle of length >= 5 is not a comparability graph (Gallai), so NO
+     * choice of time orientation turns the CFS causal relation into a causal order; every CST built from it must add relations (transitive
+     * closure) -- the CFS -> CST map is not relation-preserving and has no canonical form. Input: flattened [a, b, d] per operator
+     * [[a, b],[b, d]] (2 <= k <= 6 operators, unit weights). Rows (width 8): [k, #timelike pairs (distinct points), flag a transitive orientation
+     * exists (exhaustive), flag the symmetric relation is transitive, #paths x~y~z with x, z spacelike, flag an induced C5 exists,
+     * minimum over all orientations of #relations added by the transitive closure, #orientations checked]. */
+    public static RationalMatrix cfsTimelikeComparabilityCertificate(List<Rational> entries) {
+        if(entries.size()%3!=0 || entries.size()<6 || entries.size()>18) throw new IllegalArgumentException("2..6 operators, [a,b,d] each");
+        int k=entries.size()/3; List<RationalMatrix> ops=new ArrayList<>(); List<Rational> w=new ArrayList<>();
+        for(int i=0;i<k;i++) { Rational a=entries.get(3*i),b=entries.get(3*i+1),d=entries.get(3*i+2); ops.add(new RationalMatrix(new Rational[][]{{a,b},{b,d}})); w.add(Rational.ONE); }
+        FiniteCausalFermionSystem cfs=of(ops,w); boolean[][] adj=new boolean[k][k]; List<int[]> edges=new ArrayList<>();
+        for(int i=0;i<k;i++) for(int j=i+1;j<k;j++) if(cfs.causalType(i,j)==CausalType.TIMELIKE) { adj[i][j]=adj[j][i]=true; edges.add(new int[]{i,j}); }
+        int nonTrans=0; for(int y=0;y<k;y++) for(int x=0;x<k;x++) for(int z=x+1;z<k;z++) if(x!=y && z!=y && adj[x][y] && adj[y][z] && !adj[x][z]) nonTrans++;
+        boolean c5=false; for(int m=0;m<(1<<k) && !c5;m++) if(Integer.bitCount(m)==5) { int[] v=new int[5]; int t=0; for(int i=0;i<k;i++) if((m>>i&1)!=0) v[t++]=i;
+            boolean reg=true; for(int a=0;a<5;a++) { int dg=0; for(int b=0;b<5;b++) if(a!=b && adj[v[a]][v[b]]) dg++; reg&=dg==2; }
+            if(reg) { boolean[] seen=new boolean[5]; java.util.ArrayDeque<Integer> st=new java.util.ArrayDeque<>(); st.push(0); seen[0]=true; int cnt=1;
+                while(!st.isEmpty()) { int a=st.pop(); for(int b=0;b<5;b++) if(!seen[b] && adj[v[a]][v[b]]) { seen[b]=true; cnt++; st.push(b); } } c5=cnt==5; } }
+        int E=edges.size(); boolean trans=false; int minAdd=Integer.MAX_VALUE; long checked=0;
+        for(long o=0;o<(1L<<E);o++) { checked++; boolean[][] r=new boolean[k][k];
+            for(int e=0;e<E;e++) { int[] ed=edges.get(e); if((o>>e&1)==0) r[ed[0]][ed[1]]=true; else r[ed[1]][ed[0]]=true; }
+            boolean[][] c=new boolean[k][k]; for(int i=0;i<k;i++) c[i]=r[i].clone();
+            for(int m=0;m<k;m++) for(int i=0;i<k;i++) if(c[i][m]) for(int j=0;j<k;j++) if(c[m][j]) c[i][j]=true;
+            boolean acyclic=true; for(int i=0;i<k;i++) acyclic&=!c[i][i]; if(!acyclic) continue;
+            int add=0; for(int i=0;i<k;i++) for(int j=0;j<k;j++) if(c[i][j] && !r[i][j]) add++;
+            if(add==0) trans=true; minAdd=Math.min(minAdd,add); }
+        Rational one=Rational.ONE,z=Rational.ZERO;
+        return new RationalMatrix(new Rational[][]{{Rational.of(k),Rational.of(E),trans?one:z,nonTrans==0?one:z,Rational.of(nonTrans),c5?one:z,Rational.of(minAdd==Integer.MAX_VALUE?-1:minAdd),Rational.of(checked)}});
+    }
 }

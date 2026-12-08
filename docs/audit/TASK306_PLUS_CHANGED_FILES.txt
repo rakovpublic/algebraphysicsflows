@@ -1,0 +1,32 @@
+# Session 20 (Tasks 306-439) changed files against a0f6a28bf5aa5066f4da9cbc4d3d8f8fa0219343 (uncommitted; delivered as session20.patch)
+## native code
+M groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java   (ops: simplicial frame overlap, octonion selection/chirality, admissibility bound T335, SU(N) fibre walls T369, Two-Tier crossed derivations T382)
+M groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java    (ops: split n=2 mirror T374, timelike comparability T403)
+M groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java          (7 registrations)
+M groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java                   (6 facades; no Two-Tier-only op)
+M groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java                     (6 facades; no DA/O-only op)
+## tests
+A groupimp/src/test/java/mathematics/numbers/Task306To439CampaignExactTest.java  (9 JUnit tests through the typed flows)
+A tools/test_task306_plus_independent.py                                         (12 independent Python controls)
+## generated catalogue / coverage
+M groupimp/src/test/resources/mathematics/concrete-catalog.tsv   (2188 -> 2195 operations)
+M docs/CROSS_DOMAIN_OPERATION_CATALOG.md
+M docs/MATHEMATICS_COVERAGE.md
+M mathematics-coverage.json                                      (2678 -> 2685 concepts)
+## audit documents
+A docs/audit/TASK306_PLUS_MATHEMATICAL_RESULTS.md
+A docs/audit/TASK306_PLUS_SOURCE_AUDIT.md
+A docs/audit/TASK306_PLUS_SIX_PATH_MATRIX.json
+A docs/audit/TASK306_PLUS_SIX_BY_LAYER_MATRIX.json
+A docs/audit/TASK306_PLUS_PROOF_DEPENDENCIES.json
+A docs/audit/TASK306_PLUS_SUBSTITUTION_GRAPH.json
+A docs/audit/TASK306_PLUS_VERIFICATION_SUMMARY.json
+A docs/audit/TASK306_PLUS_CHANGED_FILES.txt
+A docs/audit/NEXT_SESSION_CHECKPOINT_TASK440_PLUS.md
+M docs/audit/AUTONOMOUS_RESEARCH_STATUS.json
+## provenance correction blocks (appended only)
+M SESSION19_REPORT_Tasks242-305.md
+M docs/audit/NEXT_SESSION_CHECKPOINT_TASK306_PLUS.md
+M docs/audit/TASK242_PLUS_SOURCE_AUDIT.md
+## report
+A SESSION20_REPORT_Tasks306-439.md

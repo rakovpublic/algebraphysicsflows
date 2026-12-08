@@ -1,0 +1,267 @@
+{
+  "session": 20,
+  "edges": [
+    {
+      "source": "CDT",
+      "target": "CST",
+      "map": "transitive closure of future timelike edges",
+      "reverse": "CST->CDT noncanonical",
+      "preserved": "order, slices as antichains",
+      "lost": "incidence, orientation, spin structure (2 genuine classes of T317 invisible)",
+      "grade": "P4",
+      "paths": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "assumptions": "foliated CDT",
+      "session20_change": "spin-class loss made explicit"
+    },
+    {
+      "source": "CST",
+      "target": "CDT",
+      "map": "antichain slicing + triangulation",
+      "reverse": "partial (CDT->CST)",
+      "preserved": "order if slicing respects it",
+      "lost": "canonicity (height vs depth slicing)",
+      "grade": "P4 no-go (canonicity)",
+      "paths": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "assumptions": "choice of slicing",
+      "session20_change": false
+    },
+    {
+      "source": "CST",
+      "target": "CFS",
+      "map": "Sorkin-Johnston: positive part of i Delta",
+      "reverse": "CFS->CST blocked",
+      "preserved": "order encoded in i Delta",
+      "lost": "order lost in positive part",
+      "grade": "P3",
+      "paths": [
+        "P2",
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "assumptions": "finite causal set",
+      "session20_change": false
+    },
+    {
+      "source": "CFS",
+      "target": "CST",
+      "map": "none relation-preserving",
+      "reverse": "CST->CFS (SJ)",
+      "preserved": "-",
+      "lost": "T403: timelike graph can be an induced C5 -> no causal-order orientation; every orientation's closure adds relations",
+      "grade": "P4/P5 no-go",
+      "paths": [
+        "P2",
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "assumptions": "native n=1 spectral causal relation",
+      "session20_change": true
+    },
+    {
+      "source": "CDT",
+      "target": "CFS",
+      "map": "Dirac sea = negative spectral projector of overlap H",
+      "reverse": "CFS->CDT no-go",
+      "preserved": "index Ind = n/2 - rank P+",
+      "lost": "cochain grading, taste, incidence",
+      "grade": "P4 finite",
+      "paths": [
+        "P1",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "assumptions": "certified gap",
+      "session20_change": "now also on native simplicial carriers"
+    },
+    {
+      "source": "CFS",
+      "target": "CDT",
+      "map": "none canonical",
+      "reverse": "CDT->CFS",
+      "preserved": "-",
+      "lost": "incidence/foliation not recoverable (relabelling)",
+      "grade": "P4 no-go",
+      "paths": [
+        "P1",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "assumptions": "finite weighted operator set",
+      "session20_change": false
+    },
+    {
+      "source": "GFT",
+      "target": "EPRL",
+      "status": "open",
+      "grade": "P0",
+      "note": "S17 factorisation condition retained; no map derived",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "EPRL",
+      "target": "GFT",
+      "status": "open",
+      "grade": "P0",
+      "note": "reconstruction not derived",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "TGFT-RG",
+      "target": "AS",
+      "status": "partial",
+      "grade": "P3",
+      "note": "restricted melonic rule (a,b)->a+b-4 only; closure not established",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "AS",
+      "target": "TGFT-RG",
+      "status": "partial",
+      "grade": "P3",
+      "note": "tensor-invariant sector only; non-tensorial operators lost",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "TGFT-RG",
+      "target": "TN",
+      "status": "open",
+      "grade": "P0",
+      "note": "no RG-step network derived",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "TN",
+      "target": "TGFT-RG",
+      "status": "open",
+      "grade": "P0",
+      "note": "-",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "TN",
+      "target": "HaPPY",
+      "status": "blocked",
+      "grade": "P4",
+      "note": "S18 bounded-slice obstruction; no growing-slice family constructed",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "HaPPY",
+      "target": "TN",
+      "status": "forgetful",
+      "grade": "P3",
+      "note": "code space, perfect-tensor and recovery data lost",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "EG",
+      "target": "CDT+TN",
+      "status": "open",
+      "grade": "P0",
+      "note": "RT not assumed; no map",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "CDT+TN",
+      "target": "EG",
+      "status": "open",
+      "grade": "P0",
+      "note": "no entanglement metric derived",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "SSM",
+      "target": "LGT/overlap",
+      "status": "partial",
+      "grade": "P3/P4",
+      "note": "2D module-to-link; now admissibility-controlled for eps<1/7 (T335, square torus) and native simplicial index (T324)",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "LGT/overlap",
+      "target": "SSM",
+      "status": "blocked",
+      "grade": "P4",
+      "note": "links do not determine A,H,J; even with V fixed J and KO-dim undetermined (T348,T364)",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "Geometry",
+      "target": "Compactification",
+      "status": "open",
+      "grade": "P0",
+      "note": "c r^-k term not derived",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "Compactification",
+      "target": "Geometry",
+      "status": "open",
+      "grade": "P0",
+      "note": "inverse non-unique (not quantified)",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "Endpoint",
+      "target": "Geometry",
+      "status": "open",
+      "grade": "P0",
+      "note": "-",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    },
+    {
+      "source": "Geometry",
+      "target": "Endpoint",
+      "status": "open",
+      "grade": "P0",
+      "note": "no canonical endpoint",
+      "layer": true,
+      "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+    }
+  ],
+  "optional_branches": {
+    "RVM": "open",
+    "AQN": "open",
+    "PQ/QCD": "open",
+    "DCN": "open",
+    "Dark-Cone": "open",
+    "nu": "0.00508 +- 0.0012 unchanged",
+    "oscillating_crystallisation": "EXCLUDED (not investigated, not an active route)"
+  },
+  "commuting_diagrams": [
+    {
+      "diagram": "CDT->CFS vs CDT->CST->CFS",
+      "result": "does not commute: first keeps the index (T404), second loses spin data (T400) and CST->CFS positive part loses order",
+      "grade": "P3"
+    }
+  ]
+}

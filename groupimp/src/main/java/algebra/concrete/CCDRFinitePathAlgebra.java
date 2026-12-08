@@ -288,6 +288,38 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0 (with nu_R) | 1 (without nu_R)]");
             return mathematics.topology.FiniteAlgebraFieldAction.octonionChiralModuleCertificate(task114Int(v.get(0)));
         });
+        // Session 20 (Tasks306-439)
+        unary("cdt-simplicial-frame-overlap-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<6) throw mathematics.core.MathFailure.invalid("Supply [shape 0|1, Q, sector 0..4, seed, layer sizes... (>= 2 layers)]");
+            int[] layers=new int[v.dimension()-4]; for(int k=0;k<layers.length;k++) layers[k]=task114Int(v.get(k+4));
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtSimplicialFrameOverlapCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),layers);
+        });
+        unary("octonion-selection-chirality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionSelectionChiralityCertificate(task114Int(v.get(0)));
+        });
+        unary("cdt-overlap-admissibility-bound-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [L, Q, mode 0|1, perturbation denominator, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapAdmissibilityBoundCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("cst-sun-fibre-parity-wall-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [seed, permutation...]");
+            int[] p=new int[v.dimension()-1]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+1));
+            return mathematics.topology.FiniteAlgebraFieldAction.cstSunFibreParityWallCertificate(p,task114Int(v.get(0)));
+        });
+        unary("cfs-split-spin-two-mirror-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [seed, samples]");
+            return mathematics.numbers.FiniteCausalFermionSystem.splitSpinTwoMirrorCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
+        });
+        unary("two-tier-crossed-derivation-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.twoTierCrossedDerivationCertificate(task114Int(v.get(0)));
+        });
+        unary("cfs-timelike-comparability-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()%3!=0 || v.dimension()<6 || v.dimension()>18) throw mathematics.core.MathFailure.invalid("Supply [a,b,d] for 2..6 real 2x2 operators");
+            java.util.List<Rational> e=new java.util.ArrayList<>(); for(int k=0;k<v.dimension();k++) e.add(v.get(k));
+            return mathematics.numbers.FiniteCausalFermionSystem.cfsTimelikeComparabilityCertificate(e);
+        });
         unary("cst-gauged-pauli-jordan-support-theorem",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
             if(v.dimension()<2) throw mathematics.core.MathFailure.invalid("Supply [seed, permutation...]");
             int[] p=new int[v.dimension()-1]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+1));

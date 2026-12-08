@@ -1,0 +1,113 @@
+{
+  "session": 20,
+  "input_head": "a0f6a28bf5aa5066f4da9cbc4d3d8f8fa0219343",
+  "input_tree": "f00a08a6eb31dfe742d48fefe33e2ebb6a76a43b",
+  "committed": false,
+  "remote_ci": "none exists; all results local",
+  "toolchain": "Temurin 17.0.21.1, Maven 3.9.11 offline (source/target 8)",
+  "provenance": "a0f6a28 = b57e61f + session19.patch byte-exact; all S19 hashes match",
+  "baseline_unmodified_a0f6a28": {
+    "maven": {
+      "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+      "exit": 0,
+      "tests": 1636,
+      "suites": 208,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2272,
+      "build_success": true
+    },
+    "python": {
+      "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+      "exit": 0,
+      "tests": 289,
+      "seconds": 656,
+      "ok": true
+    },
+    "catalog": {
+      "exit": 0,
+      "operations": 2188,
+      "builders": 83
+    },
+    "coverage": {
+      "exit": 0,
+      "concepts": 2678,
+      "domains": 112,
+      "extensions": 9
+    }
+  },
+  "final": {
+    "maven": {
+      "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+      "exit": 0,
+      "tests": 1645,
+      "suites": 209,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1246,
+      "build_success": true,
+      "new_suite": "Task306To439CampaignExactTest: 9 tests, 55.25 s"
+    },
+    "python": {
+      "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+      "exit": 0,
+      "tests": 301,
+      "seconds": 445,
+      "ok": true
+    },
+    "catalog": {
+      "command": "python3 tools/sync_native_catalog.py --check",
+      "exit": 0,
+      "output": "Synchronized native facts for 2195 operations and 83 algebra builders."
+    },
+    "coverage": {
+      "command": "python3 tools/coverage.py --check",
+      "exit": 0,
+      "output": "Validated 2685 scoped concepts, 112 domain descriptors, 9 extension proposals."
+    },
+    "git_diff_check": {
+      "exit": 0,
+      "output": ""
+    }
+  },
+  "move_sequence_evidence": "Q=2, sectors 0/1, layers [3,3,3,3]->[3,4,3,3]->[4,4,3,3]->[4,4,4,3]->[4,4,4,4]: Ind=2=-Q_exact at every step (logs/moves.log)",
+  "changed_files": [
+    "SESSION19_REPORT_Tasks242-305.md",
+    "SESSION20_REPORT_Tasks306-439.md",
+    "docs/CROSS_DOMAIN_OPERATION_CATALOG.md",
+    "docs/MATHEMATICS_COVERAGE.md",
+    "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
+    "docs/audit/NEXT_SESSION_CHECKPOINT_TASK306_PLUS.md",
+    "docs/audit/NEXT_SESSION_CHECKPOINT_TASK440_PLUS.md",
+    "docs/audit/TASK242_PLUS_SOURCE_AUDIT.md",
+    "docs/audit/TASK306_PLUS_CHANGED_FILES.txt",
+    "docs/audit/TASK306_PLUS_MATHEMATICAL_RESULTS.md",
+    "docs/audit/TASK306_PLUS_PROOF_DEPENDENCIES.json",
+    "docs/audit/TASK306_PLUS_SIX_BY_LAYER_MATRIX.json",
+    "docs/audit/TASK306_PLUS_SIX_PATH_MATRIX.json",
+    "docs/audit/TASK306_PLUS_SOURCE_AUDIT.md",
+    "docs/audit/TASK306_PLUS_SUBSTITUTION_GRAPH.json",
+    "docs/audit/TASK306_PLUS_VERIFICATION_SUMMARY.json",
+    "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+    "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+    "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java",
+    "groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java",
+    "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
+    "groupimp/src/test/java/mathematics/numbers/Task306To439CampaignExactTest.java",
+    "groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+    "mathematics-coverage.json",
+    "tools/test_task306_plus_independent.py"
+  ],
+  "changed_code_sha256": {
+    "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java": "10270ff3928c114fbac404bdcac2e4f8721c45ba1b508ec8f726557a4b8c1f2a",
+    "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java": "a04f782de9e1d954c2d60be94f954191c71b0b2ee129d7b43e9cf583c84e791e",
+    "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java": "a51b2249a614945eb43cf52ebad58f2d42a8a0d6ec31c47de3162325009b764c",
+    "groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java": "31e32cbe398ba2b09319c55870457b340954e788578a32062e7681e32146efbc",
+    "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java": "d4ccc2c18c7dba206c103df00499fb74966a4d71660a9e356f7c6f5272e2cb2b",
+    "groupimp/src/test/java/mathematics/numbers/Task306To439CampaignExactTest.java": "76bf531ecfcf01b51d0b379569300c32866668f4bd18d841e21833334595785b",
+    "groupimp/src/test/resources/mathematics/concrete-catalog.tsv": "bc4b5adf11b686fe73d1eeaa1e37536d8885686c1fa410f7694ac13e1abee360",
+    "tools/test_task306_plus_independent.py": "95220401ecf98568c468b5765cad4176835759452d579458ff87cdf062dfb810"
+  }
+}

@@ -301,4 +301,28 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> cstGaugedPauliJordanSupportTheorem(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-gauged-pauli-jordan-support-theorem");
     }
+    /** Task314-330 facade: [shape, Q, sector, seed, layers...]; native simplicial CDT spinor/overlap index on the spinor fibre (shared, algebra-blind; no Dixon-boundary statement). */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplicialFrameOverlapCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplicial-frame-overlap-certificate");
+    }
+    /** Task334/335 facade: [L, Q, mode, den, seed]; theorem T335 (shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapAdmissibilityBoundCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-admissibility-bound-certificate");
+    }
+    /** Task369/370 facade: [seed, permutation...]; fibre parity walls (shared; P5 use: the associative H factor gives SU(2) fibres without walls). */
+    public static IAlgebraFlow<RationalMatrix> cstSunFibreParityWallCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-sun-fibre-parity-wall-certificate");
+    }
+    /** Task373-377 facade: [seed, samples]; split n = 2 CFS mirror identity (shared CFS identity; P6 use). */
+    public static IAlgebraFlow<RationalMatrix> cfsSplitSpinTwoMirrorCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-split-spin-two-mirror-certificate");
+    }
+    /** Task382/384 facade (TWO-TIER ONLY): [0]; exact octonion-factor derivations of the actual crossed product (Q(i) H O) x| Z2 = Cent_g2(alpha) = so(4); no su(3). */
+    public static IAlgebraFlow<RationalMatrix> twoTierCrossedDerivationCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.two-tier-crossed-derivation-certificate");
+    }
+    /** Task403 facade: [a,b,d]...; CFS -> CST: the native timelike relation can be an induced C5, hence admits no causal-order orientation (foundation swap, algebra-blind). */
+    public static IAlgebraFlow<RationalMatrix> cfsTimelikeComparabilityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-timelike-comparability-certificate");
+    }
 }
