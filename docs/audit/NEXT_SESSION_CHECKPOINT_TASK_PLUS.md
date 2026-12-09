@@ -1,51 +1,48 @@
-# Next-session checkpoint (Tasks 719+)
+# Session 23 checkpoint — continue at Task 733
 
-**Baseline.** `98a2e3f2fb567422d829b10702c3325ddd0cd193` (tree
-`e044961376ca3a5975a8340ceff048fb2e5b46d5`).  Session 22 delta is uncommitted; see
-`TASK714_PLUS_CHANGED_FILES.txt` and the patch hash manifest.
+## Provenance (authoritative over historical Session 22 delivery prose)
 
-**Status.** No Standard Model derivation; no N1-N6 gate passes (36/36).  P1 remains
-the lead path, entirely conditional on H1-H8.
+Branch `ccdr-derivation-audit`, starting/committed HEAD `f15b95ceef377cc1d01d3da0138c60a44bd77cfe`, parent `98a2e3f2fb567422d829b10702c3325ddd0cd193`, tree `59556775bd5ea33ebb8ce65f551747d67f3d62d1`.
+Session 22's 36-file delta is already committed with `Your Name <you@example.com>` metadata. No old patch was reapplied, no new commit was created, no history was rewritten and nothing was pushed. This session's continuation is an uncommitted patch against f15b95c. Re-read the actual checkout and reconcile any later commit before applying anything.
 
-## Priority queue
+The historical T714 verification summary and changed-files manifest do NOT exist in the input commit. Do not reconstruct historical test results from prose. See `TASK719_PLUS_VERIFICATION_SUMMARY.json` for the actual current local commands/results and `TASK719_PLUS_CHANGED_FILES.txt` for this continuation. CI is not verified.
 
-1. **T716 sharp constant.**  Prove or refute `P >= -eps_p` for unitary U(1) and SU(2)
-   links.  The exact identity and the uniform-flux asymptotic family are in place.
-   A proof would give `H^2 >= 1-eps` (2D) and `1-6 eps` (4D); a single
-   counterexample would demote the conjecture and restore the T491 constants.
-2. **T714 split uniqueness.**  Determine whether every order-zero bimodule on the
-   six-sector module is equivalent to the exhibited `rho/sigma` split.  The current
-   certificate proves only that the diagonal fails and that one split commutes.
-3. **T718/H1.**  Look for a larger structure (split bimodule, two-tier crossed
-   product) in which a Clifford-equivariant H1 channel exists.  The octonion
-   `Cl(0,7)` sector alone is a no-go.
-4. **T717 `H_triality`.**  Try to derive the slot-permutation action from an
-   independent native structure.  If it cannot be derived, keep `N_g = 3` as a
-   hypothesis and do not report it as a result.
-5. **T715/H7.**  Find a native argument that excludes `Pi_0` (left-blind plane)
-   without assuming H7.  The anomaly and Z6 parts are settled.
-6. **T491 extension.**  Simplicial and uniform-in-refinement versions of the pairwise
-   identity and bound; currently only hypercubic 2D/4D.
-7. **P4 audit.**  Re-examine the T590-T592 "full Der = 26" claim beyond the
-   block-diagonal C/H-trivial ansatz; record whether the restriction is complete.
-8. **CST/CFS.**  Overlap-type index (T553), weaker CFS->CST reconstruction, and the
-   orientation no-go (T571) remain open; no Session 22 result transfers.
-9. **Layer swaps.**  No new maps.  Keep foundation and construction swaps separate;
-   do not call a forgetful map an equivalence.
+## Current task and strongest results
 
-## Do not repeat
+Last completed mathematical task: **T732**. Next new task: **733**. Full native-layer targets in T728/T730 remain partially open, not completed merely by writing status files.
 
-- Do not re-apply `session19.patch`, `session20.patch` or `session21.patch`.
-- Do not re-run the old T716 ratio scans that ignored the corner plaquette; they are
-  invalid.
-- Do not report `c = 1`, `N_g = 3`, H1, or split uniqueness as derived.
-- Do not use the oscillating-crystallisation branch swap.  `nu = 0.00508 +- 0.0012`
-  is unchanged.
-- Do not transfer DA/O-only results to the Two-Tier construction.
+- T719: all seven faithful commuting right-action classes for the specified left `M2+C+C` module and right `C+M3`; order zero alone is not unique. Correct opposite-module typing.
+- T720: first order forces odd maps to be right-linear for this block grading; an invertible such map selects the natural split uniquely among seven. Full rank is an extra assumption. Yukawa Hom space M2+M2, coefficients free.
+- T721: actual Java sparse symbolic anomaly expansion; explicit left-blind commuting-generator countermodel. Bilinear versus Hermitian equations distinguished.
+- T722: all 64 subset kernels on a fixed integral lattice, determinant-divisor computation plus independent Smith form. Neutral-only kernel is the entire continuous group, NOT Z36.
+- T723: faithful C3 action need not be free; `(123)(4)` refutes the old generation divisibility claim. Free action and minimality are extra assumptions.
+- T724: left/right octonion conjugation relation and opposite volumes; abstract odd Clifford algebra has two M8 summands, its represented image is one. Combined left/right multiplication does not enlarge that image.
+- T725: actual native Dixon implementation already exhausts all 128 weights. Independent exact Fraction elimination, brackets and Killing signs confirm dimension26 and the compact-su3 derivation/connected-automorphism no-go on the specified finite boundary. Non-derivation module gauge actions remain possible, unselected. No extension to full Hahn completion.
+- T726: labelled SJ recovers Delta, not automatically a causal set/CFS functor. Positive-support order requires explicit assumptions. Exact C5 comparability no-go survives time reversal. Periodic future cycles cannot be mapped to a strict order by closure without a cut/lift.
+- T727: graph grading iff a root involution has the required even/odd holonomy commutation; doubling manufactures grading but zero index.
+- T728: 2100 random U1/SU2 configurations plus two differential-evolution searches found no counterexample, best ratio ~0.966529; NUMERICAL only. Sharp constant1 and simplicial/refinement statements remain open.
+- T729: the two unequal split algebra images cannot already be exchanged by a same-algebra J on the 16-space. Fixed labelled support needs at least the 32-dimensional conjugate-transpose real completion. Existing native graded-first-order/J-closure operation tested on both descriptors.
+- T730: exact restricted-sector closure/reconstruction criteria, but no missing full construction swap invented. All 22 directed edges accounted separately.
+- T731: symmetric Majorana form space N(N+1)/2 is a natural nonhomogeneous invariant; it still does not select N=3. All-bilinear N² count remains valid only without symmetry restriction.
+- **T732:** canonical centre-character gauge lift of the natural completed rectangular bimodule has rank4, not the full diagonal commutant6. Mixed anomalies reduce it to the SM plane; neutral nu reduces it to one nonzero SM-like ray. **H7 is no longer independent in this conditional chain.** The left-blind T721 countermodel is not a lifted central gauge generator. Antecedent module/real/gauge-lift selection and neutrality remain unresolved native inputs.
 
-## Verification commands
+No Standard Model derivation. Zero N1–N6 PASS gates. A route-specific no-go is not treated as failure of every route on a path.
+
+## Architecture and changed source
+
+Six new operations in the existing `FiniteAlgebraFieldAction` owner, registered in `CCDRFinitePathAlgebra`, with proper native typed-flow dispatch. Same-carrier Mat(Q) operations must use `performOneOperandOperation`, NOT algebra transfer. Generic associative descriptor operations do not replace nonassociative Dixon. DA/O-specific anomaly/kernel/Clifford operations are not exposed on TwoTierFlow.
+
+Source/test/generator changes and independent scripts are listed in the final changed-files manifest. Tests are through typed flows; no manual javac substitute. T725/T729/T732 reuse the existing registered semisimple/derivation operations instead of adding redundant wrappers.
+
+## Verification discipline
+
+Actual commands, environment, counts, exit codes and development failures are in `TASK719_PLUS_VERIFICATION_SUMMARY.json` and the delivered verification logs. The first clean-clone Maven compiled the input baseline and passed 1656 tests. Its later Python discovery ran against evolving continuation sources, not a pristine baseline. A first targeted native run had five same-carrier dispatch errors; these were fixed and rerun. A final full Maven attempt was deliberately interrupted to integrate T732; it is not a pass. The restarted final full actual-checkout run PASSED:1666 tests in212 suites,0 failures/errors/skips,exit0. Final actual-checkout Python discovery PASSED335 tests,exit0. Catalog/coverage/diff freshness checks all exited0. All751 frozen source/resource/tool hashes match. Separate local snapshots also passed1666 Maven and335 Python tests. Check the completed summary, not a live log fragment.
+
+Java/Maven are provisioned outside initial PATH:
 
 ```
+export JAVA_HOME=/tmp/ccdr-java-toolchain/jdk
+export PATH="$JAVA_HOME/bin:/tmp/ccdr-java-toolchain/maven/bin:$PATH"
 mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify
 OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'
 python3 tools/sync_native_catalog.py --check
@@ -53,15 +50,18 @@ python3 tools/coverage.py --check
 git diff --check
 ```
 
-## Deliverables of Session 22
+SymPy was initially missing and installed through `cos-install` using the existing `ccdr-research-toolchain` environment. Do not infer unavailable Java/Maven merely from initial PATH. Use Maven, not manual javac.
 
-- `SESSION22_REPORT_Tasks714_PLUS.md`
-- `docs/audit/TASK714_PLUS_MATHEMATICAL_RESULTS.md`
-- `docs/audit/TASK714_PLUS_PROOF_DEPENDENCIES.json`
-- `docs/audit/TASK714_PLUS_SIX_PATH_MATRIX.json`
-- `docs/audit/TASK714_PLUS_SIX_BY_LAYER_MATRIX.json`
-- `docs/audit/TASK714_PLUS_SUBSTITUTION_GRAPH.json`
-- `docs/audit/TASK714_PLUS_VERIFICATION_SUMMARY.json`
-- `docs/audit/TASK714_PLUS_SOURCE_AUDIT.md`
-- `docs/audit/TASK714_PLUS_CHANGED_FILES.txt`
-- this checkpoint
+## Highest-value next tasks
+
+1. **T733:** derive the specified A_left/B_right and natural multiplicities from a genuinely native CDT–octonion structure, or prove the precise functorial selection obstruction. T719–T732 reduce hypotheses but do not derive these algebras/modules.
+2. Derive a nondegenerate odd first-order principle rather than inserting full rank. Determine whether a weaker rank/irreducibility condition still eliminates all six alternatives without assuming a neutrino mass.
+3. Derive the neutral **rank-one symmetric** Majorana channel (or classify it without naming nu), then use T732 to avoid independent H7. Do not confuse charged opposite-pair Dirac channels with a rank-one Majorana form.
+4. Classify compatible real structures/KO signs on the selected completion, not just a commuting pair of different algebras. Check all first-order/real/grading and intersection constraints.
+5. Find a native nonhomogeneous N-selecting invariant; freeness, minimality or a target value of N(N+1)/2 are not derivations.
+6. Prove/refute universal overlap c=1; promote a numerical counterexample only after exact certification. Extend to native simplicial CDT and uniform refinement before closing N1.
+7. For P2/P5 derive native nonflat fibre/overlap index rather than manufacture equal doubling. For P3/P6 investigate weaker edge-changing order reconstruction while preserving the exact C5 no-go scope.
+8. For P4/P5/P6 classify canonical non-derivation module gauge mechanisms. Do not reopen the already-complete finite 26-dimensional derivation calculation as though it were only block diagonal; the full Hahn-completion problem is separate.
+9. Derive actual native maps/closure in each of the still-open construction-layer directions. T730 abstract projection criteria are not those missing maps.
+
+Keep `nu=0.00508±0.0012` fixed; keep CFS distinct from CFT. Do not use the excluded oscillating-crystallisation branch. Do not convert any conditional representation reconstruction into an unconditional CCDR→SM claim.

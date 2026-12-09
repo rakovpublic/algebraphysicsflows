@@ -1,0 +1,354 @@
+{
+  "session": 23,
+  "input_head": "f15b95ceef377cc1d01d3da0138c60a44bd77cfe",
+  "gates_passed": 0,
+  "gate_combinations": 36,
+  "physical_SM_derived": false,
+  "paths": {
+    "P1 CDT-DA/O": {
+      "N1": {
+        "status": "PARTIAL",
+        "reason": "Native CDT carrier/overlap; T728 search leaves c=1 conjectural and simplicial/refinement theorem open.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N2": {
+        "status": "PARTIAL",
+        "reason": "T724 opposite-action relation and G2 orbit no-selection; least-breaking functional still input.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N3": {
+        "status": "PARTIAL",
+        "reason": "T719 seven split classes; T720 unique under extra full-rank first-order assumption; T729 requires real completion. Chiral modules/grading are inputs.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N4": {
+        "status": "PARTIAL",
+        "reason": "T721 symbolic anomaly variety; T732 central gauge lift plus mixed anomalies and neutral nu selects SM ray without independent H7. T722 exact fixed-lattice kernel. Module, real completion, lift identification and neutrality remain conditional.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N5": {
+        "status": "PARTIAL",
+        "reason": "T720 conditional M2+M2 Yukawa shape; free coefficients; symmetric Majorana dimensions T731. T732 rank-one symmetric channel would select neutral ray up to right-branch exchange, but its existence is not forced.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N6": {
+        "status": "PARTIAL",
+        "reason": "T723 faithfulness does not select generations; T731 symmetric forms nonhomogeneous but no N=3 selection; continuum action open.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      }
+    },
+    "P2 CST-DA/O": {
+      "N1": {
+        "status": "PARTIAL",
+        "reason": "Existing exact CST carrier; T726 labelled support reconstruction only under stated propagator assumptions.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N2": {
+        "status": "OPEN",
+        "reason": "No native DA/O complex-structure selection from causal order.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N3": {
+        "status": "PARTIAL",
+        "reason": "T727 holonomy criterion; equal doubling index zero; grading and nonflat fibres inputs.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N4": {
+        "status": "OPEN",
+        "reason": "No native CST matter/hypercharge module; P1 symbolic theorem is not transferred.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N5": {
+        "status": "OPEN",
+        "reason": "No native CST Yukawa/Majorana derivation.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N6": {
+        "status": "OPEN",
+        "reason": "CST overlap-type topological index and generation selection remain missing.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      }
+    },
+    "P3 CFS-DA/O": {
+      "N1": {
+        "status": "PARTIAL",
+        "reason": "Existing finite n=1 CFS and split n=2 subclass; no full boundary/limit theorem.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N2": {
+        "status": "OPEN",
+        "reason": "No selected internal DA/O complex structure from CFS.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N3": {
+        "status": "PARTIAL",
+        "reason": "Conjugation-symmetric action cannot select orientation; T726 exact C5 obstruction survives time reversal. These are route-specific NO-GOs, not a theorem excluding all gradings.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N4": {
+        "status": "OPEN",
+        "reason": "No CFS-native SM matter/charge selection.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N5": {
+        "status": "OPEN",
+        "reason": "No CFS-native Higgs/Yukawa maps.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N6": {
+        "status": "OPEN",
+        "reason": "No CFS-native limiting chiral action or generation selection.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      }
+    },
+    "P4 CDT-Two-Tier": {
+      "N1": {
+        "status": "PARTIAL",
+        "reason": "CDT carrier and shared overlap; T728 c=1 remains conjectural.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N2": {
+        "status": "PARTIAL",
+        "reason": "T725 removes stale ansatz caveat: all finite Dixon derivations classified, dimension26; full Hahn completion not classified.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N3": {
+        "status": "OPEN",
+        "reason": "No derived Two-Tier physical chiral module/real structure.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N4": {
+        "status": "PARTIAL",
+        "reason": "T725 NO-GO only for compact su3 by finite-product derivations/connected automorphisms; non-derivation module gauge route OPEN.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N5": {
+        "status": "OPEN",
+        "reason": "No native Two-Tier Higgs/Yukawa selection.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N6": {
+        "status": "OPEN",
+        "reason": "No full limiting action or generation selection.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      }
+    },
+    "P5 CST-Two-Tier": {
+      "N1": {
+        "status": "PARTIAL",
+        "reason": "Own CST carrier; no identification with CDT incidence.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N2": {
+        "status": "PARTIAL",
+        "reason": "T725 exact finite Dixon algebra result applies to this identical specified internal boundary, not a transferred CST geometry.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N3": {
+        "status": "PARTIAL",
+        "reason": "T727 graph holonomy criterion on supplied CST links; equal doubling has zero index.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N4": {
+        "status": "PARTIAL",
+        "reason": "Finite Dixon derivation su3 route NO-GO (T725); non-derivation module route open.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N5": {
+        "status": "OPEN",
+        "reason": "No CST-Two-Tier Yukawa/Majorana chain.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N6": {
+        "status": "OPEN",
+        "reason": "No CST-Two-Tier SM limit or generation selection.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      }
+    },
+    "P6 CFS-Two-Tier": {
+      "N1": {
+        "status": "PARTIAL",
+        "reason": "Own finite CFS identities; no continuum theorem.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N2": {
+        "status": "PARTIAL",
+        "reason": "T725 all derivations of identical finite internal Dixon boundary; full completion not covered.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N3": {
+        "status": "PARTIAL",
+        "reason": "CFS orientation selection route NO-GO, and C5 relation-preserving order reconstruction impossible even up to reversal (T726); no total grading impossibility claimed.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N4": {
+        "status": "PARTIAL",
+        "reason": "T725 finite-product derivation route NO-GO; larger module operator actions not excluded.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N5": {
+        "status": "OPEN",
+        "reason": "No CFS-Two-Tier Higgs/Yukawa chain.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      },
+      "N6": {
+        "status": "OPEN",
+        "reason": "No full limiting action or generation selection.",
+        "scope": "native or identical specified input only; no unproved foundation/module transfer",
+        "proof_references": [
+          "TASK719_PLUS_MATHEMATICAL_RESULTS.md",
+          "TASK714_PLUS_SIX_PATH_MATRIX.json (historical baseline, superseded where corrected)"
+        ]
+      }
+    }
+  },
+  "rule": "NO-GO for a selected route is not a NO-GO for the entire gate. No gate promoted on analogy.",
+  "gates_satisfied": {
+    "P1 CDT-DA/O": [],
+    "P2 CST-DA/O": [],
+    "P3 CFS-DA/O": [],
+    "P4 CDT-Two-Tier": [],
+    "P5 CST-Two-Tier": [],
+    "P6 CFS-Two-Tier": []
+  }
+}

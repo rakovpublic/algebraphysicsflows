@@ -1,5 +1,7 @@
 # Session 22: mathematical results for Tasks 714+
 
+> **Session 23 superseding corrections.** Read `TASK719_PLUS_MATHEMATICAL_RESULTS.md` before relying on the following historical claims. T714's `Hom_A(V,V^T)` is ill-typed: transpose is an opposite action; for specified split algebras order zero has seven classes (T719), unique only after an added invertible odd first-order hypothesis (T720). Bilinear invariance is `X^T B+B X=0` for Lie generators, not Hermitian invariance. T715's neutral-only Z36 claim mistakes a sixth-root sample for the continuous kernel; the true kernel there is the entire group (T722). T717's faithfulness implication is false: `(123)(4)` is faithful; free action and minimality are stronger assumptions (T723). Symmetric Majorana forms scale as N(N+1)/2, not N² (T731). T718 represents one quotient summand of Cl(0,7); the abstract algebra is a sum of two matrix algebras, and real origin is needed in the branching argument (T724). These are mathematical corrections, not claims of SM completion.
+
 **Input baseline.** `98a2e3f2fb567422d829b10702c3325ddd0cd193` on `ccdr-derivation-audit`
 (tree `e044961376ca3a5975a8340ceff048fb2e5b46d5`, parent `f89f617`).  The Session 21
 tree is the starting point; no earlier patch is re-applied.

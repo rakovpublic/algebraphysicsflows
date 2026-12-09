@@ -1,11 +1,12 @@
 # Session 22 report: Tasks 714+
 
+> **Session 23 provenance and mathematical erratum.** This report is a historical record, not current verification evidence. Session 22's 36-file delta IS committed as `f15b95ceef377cc1d01d3da0138c60a44bd77cfe` (parent `98a2e3f2fb567422d829b10702c3325ddd0cd193`, tree `59556775bd5ea33ebb8ce65f551747d67f3d62d1`), with author/committer `Your Name <you@example.com>`. Its uncommitted/no-placeholder claims below are contradicted by the observed commit. No session19–22 patch was reapplied in Session 23. The referenced T714 verification summary and changed-files manifest are absent from that committed tree and are NOT reconstructed as historical test evidence. Consult `TASK719_PLUS_VERIFICATION_SUMMARY.json` for newly executed local checks, not CI. T719–731 additionally correct the ill-typed transpose Hom, mixed charge-row signs, continuous neutral-only kernel, faithfulness/freeness distinction, abstract Clifford versus its image, and the stale Two-Tier ansatz caveat. These corrections supersede the affected claims below.
+
 **Context.**
 - Branch: `ccdr-derivation-audit`.
 - Input: HEAD `98a2e3f2fb567422d829b10702c3325ddd0cd193` (tree
   `e044961376ca3a5975a8340ceff048fb2e5b46d5`, parent `f89f617`).
-- Delivery: uncommitted delta against `98a2e3f`.  No placeholder identity, no push,
-  no history rewrite, and no re-application of the Session 19/20/21 patches.
+- Historical intended delivery: delta against `98a2e3f`. Actual current provenance: committed as `f15b95c` under the placeholder identity; remote origin of that commit is not attributed by Session 23. No current history rewrite, push, or old patch reapplication.
 
 ## 1. Headline
 
@@ -89,10 +90,10 @@ Session 22 sharpens five specific points rather than adding breadth:
 
 | check | result |
 |---|---|
-| `mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify` | see `TASK714_PLUS_VERIFICATION_SUMMARY.json` |
+| `mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify` | historical summary absent; not independently evidenced by this report |
 | `OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'` | 318 tests OK |
-| `python3 tools/sync_native_catalog.py --check` | see summary |
-| `python3 tools/coverage.py --check` | see summary |
+| `python3 tools/sync_native_catalog.py --check` | historical summary absent |
+| `python3 tools/coverage.py --check` | historical summary absent |
 | `git diff --check` | clean (line-ending warnings only) |
 
 ## 6. Defects corrected during the session

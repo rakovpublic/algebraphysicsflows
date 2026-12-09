@@ -1,0 +1,288 @@
+{
+  "session": 23,
+  "input_head": "f15b95ceef377cc1d01d3da0138c60a44bd77cfe",
+  "physical_SM_derived": false,
+  "results": {
+    "T719": {
+      "title": "specified semisimple order-zero classification",
+      "statuses": [
+        "PROVED UNDER ASSUMPTIONS",
+        "EXACT FINITE"
+      ],
+      "paths": [
+        "P1"
+      ],
+      "dependencies": [
+        "specified A,B,V",
+        "Schur lemma",
+        "finite-dimensional semisimple module theorem"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t719",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T720": {
+      "title": "full-rank first-order conditional split uniqueness",
+      "statuses": [
+        "PROVED UNDER ASSUMPTIONS"
+      ],
+      "paths": [
+        "P1"
+      ],
+      "dependencies": [
+        "T719",
+        "chosen grading",
+        "first order",
+        "extra full-rank selection"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t720",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T721": {
+      "title": "symbolic anomaly ideal and left-blind countermodel",
+      "statuses": [
+        "PROVED",
+        "PROVED UNDER ASSUMPTIONS",
+        "NO-GO"
+      ],
+      "paths": [
+        "P1"
+      ],
+      "dependencies": [
+        "supplied six-sector content",
+        "signed chiral multiplicities",
+        "neutral singlet input"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t721",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T722": {
+      "title": "continuous kernel on fixed lattice, all subsets",
+      "statuses": [
+        "PROVED UNDER ASSUMPTIONS",
+        "EXACT FINITE"
+      ],
+      "paths": [
+        "P1"
+      ],
+      "dependencies": [
+        "specified compact group",
+        "fixed integral lattice",
+        "Smith determinantal divisor theorem"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t722",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T723": {
+      "title": "faithful triality divisibility refuted",
+      "statuses": [
+        "PROVED",
+        "NO-GO"
+      ],
+      "paths": [
+        "P1"
+      ],
+      "dependencies": [
+        "C3 cycle decomposition",
+        "existing Albert cyclic action"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t723",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T724": {
+      "title": "opposite octonion actions and Clifford image",
+      "statuses": [
+        "PROVED",
+        "EXACT FINITE",
+        "NO-GO"
+      ],
+      "paths": [
+        "P1"
+      ],
+      "dependencies": [
+        "native octonion conjugation",
+        "alternativity",
+        "Clifford classification",
+        "compact SU3 representation theory"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t724",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T725": {
+      "title": "complete finite Dixon derivation algebra",
+      "statuses": [
+        "PROVED",
+        "EXACT FINITE",
+        "NO-GO"
+      ],
+      "paths": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "dependencies": [
+        "actual RationalDixonZ2 product",
+        "all E7 grading shifts",
+        "exact rational nullspaces",
+        "Killing form and compactness"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t725",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T726": {
+      "title": "labelled SJ support and foundation reconstruction scope",
+      "statuses": [
+        "PROVED UNDER ASSUMPTIONS",
+        "NO-GO"
+      ],
+      "paths": [
+        "P2",
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "dependencies": [
+        "labelled real skew Delta",
+        "PSD square root",
+        "transitive positive support",
+        "existing native C5 example",
+        "acyclic CDT future graph"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t726",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T727": {
+      "title": "CST holonomy grading criterion and doubling index",
+      "statuses": [
+        "PROVED UNDER ASSUMPTIONS",
+        "NO-GO"
+      ],
+      "paths": [
+        "P2",
+        "P5"
+      ],
+      "dependencies": [
+        "specified unitary graph links",
+        "site-local Hermitian involutions",
+        "rank-nullity"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t727",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T728": {
+      "title": "sharp overlap search",
+      "statuses": [
+        "NUMERICAL",
+        "CONJECTURE",
+        "OPEN"
+      ],
+      "paths": [
+        "P1",
+        "P4"
+      ],
+      "dependencies": [
+        "T491 Wilson identity",
+        "hypercubic periodic links",
+        "seed719 random search and differential evolution"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t728",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T729": {
+      "title": "real-structure obstruction and minimal completion",
+      "statuses": [
+        "PROVED UNDER ASSUMPTIONS",
+        "NO-GO"
+      ],
+      "paths": [
+        "P1"
+      ],
+      "dependencies": [
+        "T719 specified envelopes",
+        "same-algebra opposite action",
+        "labelled five-factor algebra",
+        "retained original bimodule"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t729",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T730": {
+      "title": "restricted reconstruction and closure criteria",
+      "statuses": [
+        "PROVED UNDER ASSUMPTIONS",
+        "OPEN"
+      ],
+      "paths": [],
+      "dependencies": [
+        "specified projection or sector",
+        "specified contraction",
+        "no RT assumption"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T731": {
+      "title": "symmetric Majorana nonhomogeneous dimensions",
+      "statuses": [
+        "PROVED UNDER ASSUMPTIONS",
+        "NO-GO"
+      ],
+      "paths": [
+        "P1"
+      ],
+      "dependencies": [
+        "specified one-generation symmetric invariant pairing",
+        "generation amplification"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t731",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    },
+    "T732": {
+      "title": "central gauge lift conditionally removes independent H7",
+      "statuses": [
+        "PROVED UNDER ASSUMPTIONS"
+      ],
+      "paths": [
+        "P1"
+      ],
+      "dependencies": [
+        "T719",
+        "T720",
+        "T729",
+        "canonical unitary bimodule gauge lift",
+        "mixed anomalies",
+        "neutral singlet",
+        "nonzero effective U1"
+      ],
+      "proof_reference": "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t732",
+      "independent_control": "tools/test_task719_plus_independent.py",
+      "native_selection": false
+    }
+  },
+  "unresolved_obligations": {
+    "H1": "OPEN natively; see mathematical results synthesis",
+    "H2": "OPEN natively; see mathematical results synthesis",
+    "H3": "OPEN natively; see mathematical results synthesis",
+    "H4": "OPEN natively; see mathematical results synthesis",
+    "H5": "OPEN natively; see mathematical results synthesis",
+    "H6": "OPEN natively; see mathematical results synthesis",
+    "H7": "OPEN natively; see mathematical results synthesis",
+    "H8": "OPEN natively; see mathematical results synthesis"
+  },
+  "conditional_dependency_reduction": {
+    "H7": "T732 removes independent H7 within the specified split real-bimodule central gauge-lift chain; antecedents and neutral singlet remain native obligations."
+  },
+  "scope": "Conditional internal algebra statements are not foundation/module transfer maps. Status labels are separate axes."
+}

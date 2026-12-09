@@ -1,5 +1,7 @@
 # Session 22: source audit for Tasks 714+
 
+> **Authoritative correction from Session 23.** The input below was `98a2e3f`, but the actual Session 23 starting commit is `f15b95c`, parent `98a2e3f`, containing all 36 files of the Session 22 delta. Both author and committer are `Your Name <you@example.com>`. No `session22.patch` is present; the only patch-like tracked file found is the older `docs/audit/evidence/mandate/implementation.patch`, not a Session 22 delivery. The historical T714 verification summary/changed-files manifest do not exist in this tree. No historical test artefacts are invented. See the new T719 source audit and verification summary for observed local evidence. The block-diagonal caveat is not accurate for the actual all-128-weight native Two-Tier implementation; T725 rechecks completeness independently in exact rationals.
+
 ## 1. Provenance
 
 **Input commit.** HEAD `98a2e3f2fb567422d829b10702c3325ddd0cd193`, tree
@@ -11,10 +13,7 @@ re-applied.
 **Toolchain.** Java 17.0.4.1, Maven 3.9.11 (offline), Python 3.13.12, numpy 2.4.3,
 sympy available for the independent controls.
 
-**This session.** The Session 22 delta is delivered as an uncommitted patch against
-`98a2e3f`.  No commit was made with a placeholder identity and nothing was pushed.
-If a real commit identity is available, the delta is committed locally; otherwise
-the patch plus the SHA-256 manifest is the deliverable.
+**Historical delivery claim, corrected.** Session 22 is committed in the current branch as `f15b95c` under placeholder metadata. The previous uncommitted/no-placeholder statement was false for the observed branch. Session 23 neither creates another such commit nor rewrites/pushes history.
 
 ## 2. Code changes
 
@@ -98,8 +97,7 @@ does not reuse the native octonion table, the native nullspace solver or the nat
 
 ## 6. Verification
 
-The final tree is verified by the five mandated commands; exact counts are in
-`TASK714_PLUS_VERIFICATION_SUMMARY.json`.  During development the following
+The former final-verification pointer is not supported by a file in the committed tree: `TASK714_PLUS_VERIFICATION_SUMMARY.json` is absent. Historical final commands/counts are therefore not certified by that missing artefact. Session 23 reruns are separately recorded.  During development the following
 non-final runs were observed and are retained as development evidence, not as
 success claims:
 

@@ -470,5 +470,29 @@ Session 22 entry is appended here without rewriting the history.
 - T718: no H1 channel inside Cl(0,7) on O.
 - P2-P6: no Session 22 transfer; T590-T592 completeness caveat unchanged.
 
-### Next task: 719 (priority queue in `NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`).
+### Next task: 719 (historical Session 22 entry, superseded below).
 N1-N6: none satisfied (36/36 not PASS). No physical Standard Model derived.
+
+## Session 23 — Tasks 719–732 (input f15b95c; uncommitted continuation)
+
+### Provenance correction
+Actual input HEAD f15b95ceef377cc1d01d3da0138c60a44bd77cfe, parent98a2e3f, tree59556775bd5ea33ebb8ce65f551747d67f3d62d1. Its36-file committed delta IS Session22 and its author/committer metadata IS Your Name <you@example.com>. Historical uncommitted/no-placeholder statements are not accurate for this branch. The historical T714 verification summary and changed-file manifest are absent; no historical tests are invented. No earlier patch reapplied, no new commit/push/history rewrite. Current evidence is TASK719_PLUS_VERIFICATION_SUMMARY.json.
+
+### Mathematical work
+- T719 classifies all seven faithful order-zero right C+M3 actions for the specified M2+C+C left module; fixes ill-typed transpose Hom notation.
+- T720 proves unique natural split only after invertible odd first order is imposed; maximal-rank formula and M2+M2 Yukawa Hom space, coefficients free.
+- T721 native symbolic coefficient expansion, anomaly ideal, explicit left-blind commuting-generator countermodel. T722 actual continuous kernel for all64 subsets on fixed lattice: neutral-only kernel is the whole group, NOT Z36.
+- T723 refutes faithfulness=>free C3 or3|N via(123)(4); free action/minimality remain inputs. T731 symmetric Majorana dimension N(N+1)/2 is nonhomogeneous but does not select3.
+- T724 opposite octonion actions and Clifford volumes; abstract Cl(0,7) has twoM8 summands while the represented image is one. Combining right multiplication does not enlarge M8.
+- T725 source is already complete on all128 graded weights, NOT a block-diagonal ansatz. Independent Fraction nullspaces/brackets/Killing forms confirm finite Dixon Der dimension26, two12-dimensional ideals of Killing inertia(6,6), central2; compact-su3 derivation/connected-product-automorphism route NO-GO. Non-derivation module symmetries/full Hahn completion not ruled out.
+- T726 labelled SJ identity/support map and precise C5 obstruction even up to reversal; future directed periodic loops cannot become strict posets by closure. T727 graph-holonomy grading criterion; equal doubling gives zero finite index.
+- T728 numerical2100 random fields and two evolutionary searches find no c=1 counterexample; universal/simplicial/refinement theorem remains OPEN.
+- T729 unequal split images cannot supply same-algebraJ on16-space; specified support requires minimal32-dimensional conjugate-transpose completion, tested with the existing graded-first-order/J-closure operation.
+- T730 restricted closure/reconstruction theorems, but actual missing construction-layer maps remain OPEN; all6 foundation and16 construction directions individually accounted.
+- T732 canonical central gauge lift of natural rectangular real bimodule has four effective abelian directions. Mixed anomalies give the SM plane; neutral nu gives the unique nonzero SM-like ray. H7 is redundant WITHIN this conditional chain; deriving its antecedent module/real/lift/neutrality data remains OPEN.
+
+### Implementation and verification
+Six additive registered operations, existing owner/builder/MathTool/facades; new tests use actual typed-flow dispatch. Generic associative descriptors are not a replacement of Dixon's nonassociative product. Existing operations reused for T725,T729,T732. Catalog/coverage regenerated through actual Maven-compiled registrations and existing generators. Initial clean-clone Maven passed1656 tests. Development dispatch/Smith-expectation/import/serialization failures are retained and corrected; one intermediate final Maven was deliberately interrupted to integrate T732. Final actual-checkout full offline Maven clean verify PASSED1666 tests in212 suites,0 failures/errors/skips; final full Python PASSED335 tests. Catalog,coverage,diff checks all exit0; all751 frozen source/resource/tool hashes unchanged. Separate local snapshots also passed1666 Maven and335 Python tests. Final summary/logs establish these counts. No CI result claimed.
+
+### Completion and continuation
+No N1–N6 PASS gate on any path. No Standard Model derivation. P1 is the dominant research block; CST/CFS receive their own restricted interfaces/holonomy/reconstruction results, and all Two-Tier paths the exact finite algebra audit, without unproved foundation transfer. Next Task733; consult NEXT_SESSION_CHECKPOINT_TASK_PLUS.md and TASK719_PLUS_MATHEMATICAL_RESULTS.md.

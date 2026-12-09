@@ -374,7 +374,31 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cfsConjugationOrientationCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-conjugation-orientation-certificate");
     }
-    /** Task714+ facade (DA/O ONLY): [0]; exact order-zero bimodule structure, derived Majorana channel and H8 split. */
+    /** T720: maximum odd right-linear map rank for supplied graded multiplicities. */
+    public static IAlgebraFlow<RationalMatrix> semisimpleOddIntertwinerRank(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.semisimple-odd-intertwiner-rank");
+    }
+    /** T719: supplied semisimple algebras, complete commuting right-action multiplicities; no algebra selection. */
+    public static IAlgebraFlow<RationalMatrix> semisimpleCommutingRightActions(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.semisimple-commuting-right-actions");
+    }
+    /** T721: symbolic anomalies for six supplied linear charge forms. */
+    public static IAlgebraFlow<RationalMatrix> sixSectorAnomalyPolynomial(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.six-sector-anomaly-polynomial");
+    }
+    /** T722: all subset kernels on a fixed integral charge lattice; includes continuous kernels. */
+    public static IAlgebraFlow<RationalMatrix> sixSectorContinuousKernel(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.six-sector-continuous-kernel");
+    }
+    /** T724: actual octonion opposite/Clifford relation, DA/O only. */
+    public static IAlgebraFlow<RationalMatrix> octonionOppositeCliffordCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-opposite-clifford-certificate");
+    }
+    /** T726: restricted labelled skew-support order reconstruction, shared linear algebra only. */
+    public static IAlgebraFlow<RationalMatrix> labelledSkewOrder(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.labelled-skew-order");
+    }
+    /** Task714+ facade (DA/O ONLY): [0]; order-zero obstruction and one split, not a derivation of H8. */
     public static IAlgebraFlow<RationalMatrix> octonionBimoduleOrderZeroCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-bimodule-order-zero-certificate");
     }

@@ -28,8 +28,8 @@ public class Task714PlusSession22Test {
         try { flow.getMethod(method,ConcreteMathematics.class,RationalVector.class); fail(method+" exposed on "+flow.getSimpleName()); } catch(NoSuchMethodException expected) {}
     }
 
-    /** T714: the transpose module is not A-linearly isomorphic to V (Hom = 0); the 16-dim SM module has commutant
-     * C^6, one invariant bilinear form supported exactly on nu (derived Majorana channel), diagonal order zero
+    /** T714: the transpose intertwining EQUATIONS have zero solution (not a well-typed left-module Hom); the SM module has commutant
+     * C^6, one invariant bilinear form supported exactly on nu (nonzero Majorana coefficient not forced), diagonal order zero
      * fails and the split rho/sigma bimodule holds. */
     @Test public void task714OrderZeroBimodule() {
         RationalMatrix c=viaFlow(true,"octonionBimoduleOrderZeroCertificate",vec(0));
@@ -44,7 +44,7 @@ public class Task714PlusSession22Test {
     @Test public void task715AnomalyGlobalForm() {
         RationalMatrix c=viaFlow(true,"anomalyGlobalFormNeutralSingletCertificate",vec(0));
         row(c,0,6,3,3,1,1,1,1,1);
-        row(c,1,1,-3,-4,2,0,6,1,0);
+        row(c,1,1,-3,4,-2,0,-6,1,0);
         row(c,2,6,6,1,1,1,1,6,6);
         row(c,3,1,1,1,1,1,1,0,0);
         notExposed(TwoTierFlow.class,"anomalyGlobalFormNeutralSingletCertificate");

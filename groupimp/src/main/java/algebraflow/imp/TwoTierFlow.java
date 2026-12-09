@@ -341,6 +341,18 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> cfsConjugationOrientationCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-conjugation-orientation-certificate");
     }
+    /** T720: generic graded module map rank; does not identify Dixon with an associative algebra. */
+    public static IAlgebraFlow<RationalMatrix> semisimpleOddIntertwinerRank(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.semisimple-odd-intertwiner-rank");
+    }
+    /** T719: generic semisimple representation classification, not a replacement of the Dixon product. */
+    public static IAlgebraFlow<RationalMatrix> semisimpleCommutingRightActions(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.semisimple-commuting-right-actions");
+    }
+    /** T726: restricted labelled skew-support order reconstruction, algebra independent. */
+    public static IAlgebraFlow<RationalMatrix> labelledSkewOrder(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.labelled-skew-order");
+    }
     /** Task716+ facade: [L, Q, den, seed]; sharp 2D per-pair constant, exact identity and P + eps PSD (shared CDT overlap). */
     public static IAlgebraFlow<RationalMatrix> cdtOverlapSharpConstantCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-sharp-constant-certificate");

@@ -185,6 +185,17 @@ EXTRA_TESTS = {
     "ResidueRing": "NativeResidueRingTest",
 }
 CONDITIONS = {
+    "octonion-bimodule-order-zero-certificate": "Supplied six-sector SM module: exact commutant and bilinear equations, diagonal order-zero failure and one commuting split. Transpose is an opposite action, so the old Hom_A(V,V^T) notation was ill-typed; split uniqueness requires extra assumptions (T719-T720).",
+    "anomaly-global-form-neutral-singlet-certificate": "Supplied six-sector charges: symbolic anomaly cubic, conditional neutral ray and legacy sixth-root census. The neutral-only count 36 is NOT its continuous group kernel. Use six-sector-continuous-kernel for a fixed lattice (T722).",
+    "generation-triality-no-go-certificate": "Albert cyclic automorphism and all-bilinear N^2 amplification. Permutation divisibility is checked for FREE actions, not merely faithful ones; selecting minimal N=3 is extra input. Symmetric Majorana forms have dimension N(N+1)/2 (T731).",
+    "complex-octonion-clifford-h1-certificate": "Irreducible nonfaithful Cl(0,7) octonion module: represented image M8, abstract Clifford algebra has two M8 summands. SU3 branching uses standard compact representation theory. Scalar commutant does not supply physical chirality.",
+    "two-tier-full-derivation-certificate": "Complete ALL-128-weight derivation calculation for the actual finite nonassociative Dixon-Z2 boundary: rational lifts attain the modular upper bound 26. Independently rechecked by exact rational elimination (T725). No compact su3 by product derivations; non-derivation module symmetries and the full Hahn completion are not ruled out.",
+    "semisimple-commuting-right-actions": "Complete unitary-equivalence multiplicity classification of faithful commuting C+M_d(C) right actions for a SUPPLIED left semisimple module. Finite integer input limits; seven cases on the specified 16-dimensional split. Does not select algebras or identify Dixon with an associative algebra.",
+    "semisimple-odd-intertwiner-rank": "Maximum rank and complex Hom dimension of an odd right-linear map for SUPPLIED graded C+M_d multiplicities. Full-rank selection is an additional assumption, not inferred from first order or CCDR.",
+    "six-sector-anomaly-polynomial": "Exact multivariate polynomial expansion for six SUPPLIED linear charge forms with signed multiplicities +6,+2,-3,-3,-1,-1. Does not derive matter content or select a hypercharge plane.",
+    "six-sector-continuous-kernel": "All 64 retained-sector central kernels on a FIXED supplied integral lattice, by determinantal divisors; centre dimension/components and full Lie-kernel dimension. Noncentral inactive factors explicit; not a finite root census or gauge-group selection.",
+    "octonion-opposite-clifford-certificate": "Actual octonion conjugation exchanges left and conjugated right multiplication, opposite Clifford volumes and exact rank-64 represented image. Abstract Cl(0,7) has two M8 summands; physical chirality is not selected.",
+    "labelled-skew-order": "Partial labelled reconstruction: positive support of a SUPPLIED real skew matrix, required to be transitive. Rejects cycles and nontransitivity. Not an order reconstruction from arbitrary unlabelled CFS data or a full SJ-to-CFS functor.",
     "semisimple-odd-scalar-channels": "Supplied graded complex bimodule and central potentials: factor-changing odd first-order channels with common right spectator, copy labels, block dimensions and all central charges. Not actual Omega rank, same-factor adjoint classification, native selection or physical chirality; empty channel list uses an explicit -1 sentinel.",
     "field-native-anticommutator-potential": "Actual O or Dixon/Z2 product in the declared coordinate metric: ||ab+ba||^2. Diagonal generally nonzero; the imaginary-O isotropic-moment theorem does not extend to the full128-coordinate fibre.",
     "field-native-order-three-automorphism": "Actual norm-preserving native order3 product automorphism cycling i,j,k and il,jl,kl in every coefficient block. Commutes with Dixon twist; no selected physical flavour or weak action.",
@@ -2257,6 +2268,20 @@ def record(identifier, owner, concept, paths, operation=None):
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
     if owner == "CCDRFinitePathAlgebra":
+        if operation and operation["id"].split(".")[-1] in (
+                "semisimple-commuting-right-actions", "semisimple-odd-intertwiner-rank",
+                "six-sector-anomaly-polynomial", "six-sector-continuous-kernel",
+                "octonion-opposite-clifford-certificate", "labelled-skew-order",
+                "two-tier-full-derivation-certificate", "semisimple-graded-first-order-certificate",
+                "semisimple-chiral-anomaly-coefficients", "semisimple-restricted-anomaly-coefficients",
+                "semisimple-bimodule-gauge-certificate"):
+            tests += ["groupimp/src/test/java/mathematics/numbers/Task719PlusSession23Test.java", "tools/test_task719_plus_independent.py"]
+            paths += ["groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java", "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java"]
+        if operation and operation["id"].split(".")[-1] in (
+                "octonion-bimodule-order-zero-certificate", "anomaly-global-form-neutral-singlet-certificate",
+                "cdt-overlap-sharp-constant-certificate", "generation-triality-no-go-certificate",
+                "complex-octonion-clifford-h1-certificate"):
+            tests += ["groupimp/src/test/java/mathematics/numbers/Task714PlusSession22Test.java", "tools/test_task714_plus_independent.py"]
         if operation and operation["id"].split(".")[-1] in (
                 "connection-octonion-parallel-imaginary-projector", "carrier-native-moment-energy-certificate",
                 "dixon-clifford-nucleus-boost", "octonion-left-spin-centraliser-profile",
