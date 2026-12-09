@@ -430,6 +430,18 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cdtLayeredSphereCircleEulerIndex(ConcreteMathematics math,RationalVector k) {
         return math.flow(math.finiteVectors,Collections.singletonList(k)).performAlgebraTransfer("CCDRFinitePath.cdt-layered-sphere-circle-euler-index");
     }
+    /** T778 (DA/O ONLY): full-carrier audit of j = r(n) x sigma on Lambda x O (128 real dims); j swaps T+ x W and T- x W. */
+    public static IAlgebraFlow<RationalMatrix> cdtQuaternionicStructureFullCarrierAudit(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-quaternionic-structure-full-carrier-audit");
+    }
+    /** T779 (DA/O ONLY): Goursat decomposition and general maximality bound of K_M (same-carrier Mat to Mat). */
+    public static IAlgebraFlow<RationalMatrix> majoranaFirstOrderGoursatCertificate(ConcreteMathematics math,RationalMatrix channel) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(channel)).performOneOperandOperation("CCDRFinitePath.majorana-first-order-goursat-certificate");
+    }
+    /** T783 (DA/O ONLY): Higgs fluctuation rank for a supplied complex Yukawa pair, with the closed-form rank predictions. */
+    public static IAlgebraFlow<RationalMatrix> higgsYukawaFluctuationRankCertificate(ConcreteMathematics math,RationalVector yukawa) {
+        return math.flow(math.finiteVectors,Collections.singletonList(yukawa)).performAlgebraTransfer("CCDRFinitePath.higgs-yukawa-fluctuation-rank-certificate");
+    }
     /** T726: restricted labelled skew-support order reconstruction, shared linear algebra only. */
     public static IAlgebraFlow<RationalMatrix> labelledSkewOrder(ConcreteMathematics math,RationalMatrix input) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.labelled-skew-order");

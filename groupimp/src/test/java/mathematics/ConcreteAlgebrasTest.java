@@ -500,6 +500,10 @@ public class ConcreteAlgebrasTest {
                 // FiniteSpacetimeExactTest, MandateFiniteDynamicsExactTest, CFSConstrainedExactTest,
                 // FiniteAlgebraFieldActionExactTest. Every added operation has native item/flow coverage.
             }
+            if(algebra==math.crystalLattices || algebra==math.crystalSymmetry || algebra==math.crystalPhysics) {
+                count+=algebra.operations().size();
+                continue; // Crystallography operations: CrystallographyExactTest and CrystallographyNativeTest (every operation natively dispatched).
+            }
             if(algebra==math.octonions || algebra==math.quaternions || algebra==math.twistedLattice || algebra==math.cyclotomics) {
                 count+=algebra.operations().size();
                 continue; // These newer derivation, lattice and cyclotomic operations have focused tests.

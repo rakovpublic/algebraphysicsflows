@@ -1,7 +1,29 @@
+# Next session checkpoint — after Session 26 (resume at T789)
+
+Branch `ccdr-derivation-audit`, input/committed HEAD `affd74188a42c7ca7c574fd5e528fdf97a10ad54` (= 744a759 + Session 25 verbatim, author dmytro). Session 26 is an uncommitted working-tree patch against affd741 (`SESSION26_delta_against_affd741.patch.txt`). No commit or push. CI not verified (no Actions run).
+
+Done in Session 26: T778 (global W_Q REFUTED; Q_T), T779 (maximality PROVED, all ranks), T780 (equivalence to colour-singlet axiom), T781 (category scope), T782 (A = U functionals, Z6 recomputed), T783 (rank law), T784.1, T785.1, T787 table, T788 (commutant M8(R)). See `TASK778_PLUS_MATHEMATICAL_RESULTS.md`.
+
+Resume order:
+1. **T789** — real structure, order zero, first order on Λ⊗D (P4); check the T778 phenomenon on the Dixon carrier.
+2. T790 — Hahn completion of the T788 commutant classification.
+3. T785 — native γ-even Wilson term not commuting with D; locality; index on layered S³×S¹.
+4. T786 — sharp constant for ε < 1 (exact, not random search).
+5. T784 — holonomy of the native spin/taste/octonion bundle; triality on decorated complexes.
+6. T780/T781 — native reason for the colour-singlet axiom; enlarged representation classes (multiplicity, non-native, off-diagonal).
+7. T791–T794, then T795–T816, then T817.
+
+Constraints unchanged: ν = 0.00508 ± 0.0012; CFS ≠ CFT; no oscillating-crystallisation swap; DA/O and Two-Tier separate; 46 truncated duplicates untouched; no gate promotion (0 PASS).
+
+---
+
 # Session 25 checkpoint — continue at Task 778 (carry-over first)
 
 ## Provenance
 Branch `ccdr-derivation-audit`, input/committed HEAD `744a75986595b2916ede70ba5a977ee45e681108` (= 8920636 + Session 24 verbatim, author dmytro). Session 25 is an uncommitted working-tree patch against 744a759. No commit or push, nothing reapplied. The 46 truncated duplicates are verified byte-identical; the separate `cleanup_46_truncated_duplicates.patch` was not applied. Re-read the live branch before applying anything.
+
+**Provenance update (Session 26, 2026-12-09):** Session 25's input HEAD was `744a759`. Its changes are now committed in `affd74188a42c7ca7c574fd5e528fdf97a10ad54` (parent `744a759`, tree `73acacd`; applying the delivered Session 25 patch to `744a759` reproduces that tree exactly). `affd741` is the HEAD at the start of Session 26. The Session 25 verification reported here was run on its working tree, whose source is identical to the committed tree; it was not rerun on the commit object by Session 25. No GitHub Actions run exists for `affd741` (commit status: pending, 0 statuses), so CI is not verified. Historical text below is unchanged.
+
 
 ## Last task range: T749–T777 (scopes in `AUTONOMOUS_RESEARCH_STATUS.json`). Next: carry-over below, then **T778**.
 

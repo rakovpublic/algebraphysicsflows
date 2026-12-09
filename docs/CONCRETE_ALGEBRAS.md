@@ -4,7 +4,9 @@
 
 `new ConcreteMathematics(3, 5, 7)` instead uses dimension three and includes both prime fields. Dimension must be positive for the matrix algebra. Each prime is checked exactly; composite or duplicate field parameters are rejected.
 
-The default initializer currently installs **2085 native operations from 83 algebra builders** (Task060 runtime manifest). Historical counts in dated sections are not current.
+The default initializer currently installs **2436 native operations from 86 algebra builders** (crystallography runtime manifest). Historical counts in dated sections are not current.
+
+Crystallography and solid-state mathematics (`CrystalLatticeAlgebra`, `CrystalSymmetryAlgebra`, `CrystalPhysicsAlgebra`; 210 operations) are documented in [crystallography](CRYSTALLOGRAPHY.md).
 
 Boolean has the usual six additional derived operations: `nand`, `nor`, `equivalent`, `difference`, `less-or-equal`, and `greater-or-equal`. It also encodes `false` and `true` as the distinguished `0` and `1` values of N, Z, Q, Q(i), H(Q), O(Q), `DixonZ2(Q)`, `HMN(H(Q);Z,sigma,1)`, Q[x], Q(x), Tensor(Q), Mat2(Q), Z/6Z, and each configured prime field. The `iQ` exception is intentional: it encodes `false` as `0i` and `true` as the selected generator `i`, because pure imaginaries have no multiplicative identity. Each reverse `to-boolean` transition is partial and accepts exactly those two values; it rejects all other values rather than assigning a generic truth value. For tensors this means scalar tensors, and for matrices it means the zero and identity matrices.
 

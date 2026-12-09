@@ -95,6 +95,9 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final DAOModuleDecompositionAlgebra daoModules;
     public final TwoTierAssociatorRegistration twoTierOperators;
     public final CCDRFinitePathAlgebra ccdrFinitePaths;
+    public final CrystalLatticeAlgebra crystalLattices;
+    public final CrystalSymmetryAlgebra crystalSymmetry;
+    public final CrystalPhysicsAlgebra crystalPhysics;
     public final MathTool mathTool=new MathTool("concrete-mathematics");
     private final List<ConcreteAlgebra<?>> algebras;
     private final Map<String,OperationRegistration> operations=new LinkedHashMap<>();
@@ -214,6 +217,8 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         values.add(coneHomotopies);
         values.add(coneEquivalences);
         values.add(coneMapSpaces);
+        crystalLattices=new CrystalLatticeAlgebra(this); crystalSymmetry=new CrystalSymmetryAlgebra(this,crystalLattices); crystalPhysics=new CrystalPhysicsAlgebra(this,crystalLattices,crystalSymmetry);
+        values.add(crystalLattices); values.add(crystalSymmetry); values.add(crystalPhysics);
         values.addAll(fields); algebras=Collections.unmodifiableList(values);
         for(ConcreteAlgebra<?> algebra : algebras) {
             algebra.register(mathTool);

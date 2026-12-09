@@ -2,6 +2,9 @@
 
 Branch `ccdr-derivation-audit`. Input (live) HEAD `744a75986595b2916ede70ba5a977ee45e681108` (= `8920636` + Session 24, committed verbatim; see `TASK749_PLUS_SOURCE_AUDIT.md`). Session 25 is an uncommitted working-tree continuation.
 
+**Provenance update (Session 26, 2026-12-09):** Session 25's input HEAD was `744a759`. Its changes are now committed in `affd74188a42c7ca7c574fd5e528fdf97a10ad54` (parent `744a759`, tree `73acacd`; applying the delivered Session 25 patch to `744a759` reproduces that tree exactly). `affd741` is the HEAD at the start of Session 26. The Session 25 verification reported here was run on its working tree, whose source is identical to the committed tree; it was not rerun on the commit object by Session 25. No GitHub Actions run exists for `affd741` (commit status: pending, 0 statuses), so CI is not verified. Historical text below is unchanged.
+
+
 Status vocabulary. Mathematics: PROVED, PROVED_UNDER_ASSUMPTIONS, EXACT_FINITE, NUMERICAL, CONJECTURE, OPEN, REFUTED, NO_GO. Implementation: IMPLEMENTED, TESTED, INDEPENDENTLY_VERIFIED, NOT_IMPLEMENTED. A passing test is implementation evidence, not a proof.
 
 **Gate status: 0/36 N1–N6 PASS (unchanged). No Standard Model derivation is claimed.**

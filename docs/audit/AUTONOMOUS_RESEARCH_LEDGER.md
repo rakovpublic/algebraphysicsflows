@@ -516,6 +516,8 @@ Live HEAD 89206364049bc3dc822efe4810c5fca99a9ef735 = f15b95c + Session23 delta c
 
 ## Session 25 — Tasks 749– (input 744a759; uncommitted continuation)
 
+**Provenance update (Session 26, 2026-12-09):** Session 25's input HEAD was `744a759`. Its changes are now committed in `affd74188a42c7ca7c574fd5e528fdf97a10ad54` (parent `744a759`, tree `73acacd`; applying the delivered Session 25 patch to `744a759` reproduces that tree exactly). `affd741` is the HEAD at the start of Session 26. The Session 25 verification reported here was run on its working tree, whose source is identical to the committed tree; it was not rerun on the commit object by Session 25. No GitHub Actions run exists for `affd741` (commit status: pending, 0 statuses), so CI is not verified. Historical text below is unchanged.
+
 ### Provenance
 Live HEAD 744a75986595b2916ede70ba5a977ee45e681108 ("upd", dmytro, tree a95ced9e) = 8920636 + Session 24 delta, byte-identical to the delivered Session 24 patch (hash-verified); Session 24 not reapplied. Session 24 input 8920636 vs current HEAD 744a recorded; Session 24 working-tree results were on identical tree content (not CI). All 46 truncated duplicates re-verified byte-identical; separate cleanup patch delivered, not applied. Toolchain: Java 17.0.21.1, Maven 3.9.11 at /tmp/ccdr-java-toolchain.
 
@@ -536,3 +538,20 @@ Six registered operations in FiniteAlgebraFieldAction/CCDRFinitePathAlgebra with
 
 ### Completion
 0/36 N-gates PASS. No Standard Model derived. Next: T750-general (first-order maximality bound), then T752 alternative multi-fibre mechanisms, T753 simplicial overlap, T754, T759 full classification, T760 real structure, T763/T765 and swaps.
+
+## Session 26 — Tasks 778– (input affd741; uncommitted continuation)
+
+Live HEAD affd74188a42c7ca7c574fd5e528fdf97a10ad54 ("upd", dmytro, unsigned, tree 73acacd, parent 744a759) = 744a759 + Session 25, tree-identical to the delivered Session 25 patch applied to 744a759. Session 25 not reapplied. Branch unprotected; commit status pending with 0 statuses; 0 Actions runs (CI not verified). Toolchain: Temurin 17.0.21.1 + Maven 3.9.11 at /tmp/ccdr-java-toolchain (off PATH).
+
+* T778 (P1): j = r(n)⊗σ anticommutes with ω_R⊗1; commutes with Γ = ω_R⊗L_u on Λ⊗span(1,u) and anticommutes on Λ⊗W (swaps T+⊗W ↔ T−⊗W). Global quaternionic structure on V: REFUTED; full j-commutant of the compact taste algebra = vectorial su(2)_n (dim 3). W_Q survives under Q_T (taste-factor form); T756/T757 numbers unchanged; T758's Q replaced by Q_T. W_U unaffected.
+* T779 (P1): Goursat bound PROVED for all ranks, complex-symmetric and Hermitian domains: W_U ≤ 32, W_Q ≤ 24, equality iff chirality-pure colour-singlet rank one; otherwise ≤ 28 / ≤ 23 (attained).
+* T780: maximality ⇔ colour-singlet axiom + KO-6 purity (PROVED); the axiom stays an input.
+* T781: T755 is a classification of the native-placement category (PROVED); multiplicity/non-native/off-diagonal classes OPEN.
+* T782: W_Q anomaly and unimodularity functionals both 4(θ+3ψ) (equal subspaces, PROVED); ray (1,−3,4,−2,0,−6); Z6 recomputed from the derived ray.
+* T783: dim F_U = 4(ρ1+ρ2); dim F_Q ∈ {4,8}, 4 iff IY = Y h0 (gauge-invariant, codim 6). Y_C is a genuine but non-derived condition.
+* T784.1: local systems and free C3 (lens) quotients give no native N = 3 (NO_GO, scoped).
+* T785.1: any overlap from a γ-odd self-adjoint D with D-commuting Wilson term has GW and index χ(K), background independent.
+* T788 (P4): Session 25 module axiom = commutant C ≅ M8(R) of the actual Dixon carrier operators; colour actions: 3 conjugacy classes, coefficientwise one unique up to C^× conjugacy; not a Dixon bimodule.
+* Not advanced: T786, T789–T817 (except T811 note).
+* New ops: cdt-quaternionic-structure-full-carrier-audit, majorana-first-order-goursat-certificate, higgs-yukawa-fluctuation-rank-certificate, dixon-module-axiom-commutant-certificate. Defect fixed during development: 7-dimensional imaginary-part vector used where an 8-vector was needed (replaced by s24ColourDerivations).
+* Gates: 0 PASS; all 36 unchanged. Next: T789.

@@ -4380,7 +4380,9 @@ public final class FiniteAlgebraFieldAction implements Serializable {
      *  j commutes with L_u boosts, j commutes with omega_R tensor L_u];
      * [j-commuting compact dim, its derived dim, boosts square to positive scalars, Wick Gram equals Cartan Gram G_n, G_n n+,
      *  sigma anticommutes with L_u on span(1,u), sigma commutes with L_u on the complement W, sign det G].
-     * The positive form is P_n if q>0 (Lorentzian) and B_G otherwise; j = r(n) tensor sigma. No Hermitian form is supplied externally. */
+     * The positive form is P_n if q>0 (Lorentzian) and B_G otherwise; j = r(n) tensor sigma. No Hermitian form is supplied externally.
+     * SCOPE (Session 26, T778): the j rows are computed on the colour-singlet LINE model only. On Lambda (x) W the operator j is complex linear
+     * and anticommutes with omega_R (x) L_u, i.e. it swaps T+ (x) W and T- (x) W; see cdtQuaternionicStructureFullCarrierAudit. */
     public static RationalMatrix cdtFoliationCompactRealFormCertificate(int kind,int v,Rational t2) {
         RationalMatrix g=cdtSimplexVertexGram(kind,v,t2); int[] slice=kind==41?new int[]{0,0,0,0,1}:new int[]{0,0,0,1,1};
         int[] o=new int[4]; for(int w=0,k=0;w<5;w++) if(w!=v) o[k++]=w;
@@ -4646,6 +4648,242 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         return new RationalMatrix(new Rational[][]{
             {Rational.of(k),f[0],f[1],f[2],f[3],f[4],Rational.of(cx.eulerCharacteristic()),Rational.of(kd)},
             {b[0],b[1],b[2],b[3],b[4],flag(tf),Rational.of(t41),Rational.of(t32)}});
+    }
+    // ===================== Session 26: T778 (full-carrier j audit), T779 (Goursat bound of K_M), T783 (Yukawa fluctuation rank) =====================
+    /** T778 (P1). Full-carrier audit of the Session 25 operator j = r(n) (x) sigma on the ACTUAL real carrier Lambda (x) O (16 x 8 = 128 real
+     * dimensions, u = e7, sigma = octonion conjugation, L_u = actual left multiplication; colour singlet line span(e0,e7), W = span(e1..e6)).
+     * The T733/T734 taste grading on V = T (x)_C O_u is Gamma = omega_R (x) L_u (gamma_T = omega_R/s with s^2 = det G < 0 and i realised by L_u).
+     * Rows: [q, j^2=-q on Lambda(x)O, {j, omega_R (x) 1}=0, [j,Gamma]=0 on Lambda(x)line, {j,Gamma}=0 on Lambda(x)W, [j,Gamma]=0 on the full carrier,
+     *  j anticommutes with 1(x)L_u on the line (antilinear), j commutes with 1(x)L_u on W (complex linear)];
+     * [dim P_n-compact part of Cl_R^0 (x) span(1,L_u) on the full carrier, j-commuting compact dim restricted to the line block, its derived dim,
+     *  same on the W block, its derived dim, j-commuting compact dim on the FULL carrier, its derived dim, full commutant = rotations about n (x) 1 (vectorial)];
+     * [dim su3_u, real dim of L_u-antilinear su3_u-equivariant maps on O, all of them vanish on W, line commutant is sp(1)+sp(1) (6/6), 0,0,0,0].
+     * Conclusion encoded: j preserves T(+-)(x)1 but swaps T+(x)W with T-(x)W; it is not a quaternionic structure on V and the j-commuting compact
+     * taste algebra on V is only the vectorial su(2)_n. No colour-equivariant antilinear structure is nonzero on T(x)W. */
+    public static RationalMatrix cdtQuaternionicStructureFullCarrierAudit(int kind,int v,Rational t2) {
+        RationalMatrix g=cdtSimplexVertexGram(kind,v,t2); int[] slice=kind==41?new int[]{0,0,0,0,1}:new int[]{0,0,0,1,1};
+        int[] o=new int[4]; for(int w=0,k=0;w<5;w++) if(w!=v) o[k++]=w;
+        List<Rational[]> diffs=new ArrayList<>();
+        for(int p=0;p<5;p++) for(int q=p+1;q<5;q++) if(slice[p]==slice[q]) { Rational[] x=new Rational[4]; Arrays.fill(x,Rational.ZERO);
+            for(int a=0;a<4;a++) { if(o[a]==p) x[a]=x[a].add(Rational.ONE); if(o[a]==q) x[a]=x[a].subtract(Rational.ONE); } diffs.add(x); }
+        List<RationalVector> ns=new RationalMatrix(diffs.toArray(new Rational[0][])).multiply(g).nullspace();
+        if(ns.size()!=1) throw MathFailure.undefined("slice normal is not unique");
+        RationalVector n=ns.get(0); Rational tau=Rational.ZERO; for(int a=0;a<4;a++) tau=tau.add(n.get(a).multiply(Rational.of(slice[o[a]]-slice[v])));
+        if(tau.signum()<0) n=n.scale(Rational.of(-1)); RationalVector gn=g.multiply(n); Rational q=Rational.ZERO; for(int a=0;a<4;a++) q=q.subtract(n.get(a).multiply(gn.get(a)));
+        if(q.signum()<=0) throw MathFailure.undefined("Lorentzian (timelike slice normal) data required");
+        RationalMatrix[] eps=new RationalMatrix[4],r=new RationalMatrix[4]; for(int a=0;a<4;a++) eps[a]=s24Creation(a);
+        Rational[][] gd=new Rational[16][16]; for(int i=0;i<16;i++) for(int j=0;j<16;j++) gd[i][j]=i==j?(Integer.bitCount(i)%2==0?Rational.ONE:Rational.of(-1)):Rational.ZERO;
+        RationalMatrix deg=new RationalMatrix(gd),id=RationalMatrix.identity(16);
+        for(int a=0;a<4;a++) { RationalMatrix iota=zero(16); for(int b=0;b<4;b++) if(g.get(a,b).signum()!=0) iota=iota.add(eps[b].transpose().scale(g.get(a,b))); r[a]=eps[a].subtract(iota).multiply(deg); }
+        Rational[][] rn=new Rational[4][4]; for(int i=0;i<4;i++) for(int j=0;j<4;j++) rn[i][j]=(i==j?Rational.ONE:Rational.ZERO).add(Rational.of(2).multiply(n.get(i)).multiply(gn.get(j)).divide(q));
+        RationalMatrix pn=s25Exterior(g).multiply(s25Exterior(new RationalMatrix(rn)));
+        RationalMatrix wr=s24Volume(r),lu=s24OctUnit(7).leftMultiplicationMatrix(),i8=RationalMatrix.identity(8);
+        Rational[][] cj=new Rational[8][8]; for(int a=0;a<8;a++) for(int b=0;b<8;b++) cj[a][b]=a==b?(a==0?Rational.ONE:Rational.of(-1)):Rational.ZERO; RationalMatrix sigma=new RationalMatrix(cj);
+        RationalMatrix rnOp=zero(16); for(int a=0;a<4;a++) if(n.get(a).signum()!=0) rnOp=rnOp.add(r[a].scale(n.get(a)));
+        RationalMatrix j=s25Kron(rnOp,sigma),gam=s25Kron(wr,lu),l1=s25Kron(id,lu),w1=s25Kron(wr,i8);
+        int[] line={0,7},wb={1,2,3,4,5,6};
+        boolean jsq=j.multiply(j).equals(RationalMatrix.identity(128).scale(q.negate()));
+        boolean antiW1=j.multiply(w1).add(w1.multiply(j)).isZero();
+        RationalMatrix cg=j.multiply(gam).subtract(gam.multiply(j)),ag=j.multiply(gam).add(gam.multiply(j));
+        RationalMatrix cl=j.multiply(l1).subtract(l1.multiply(j)),al=j.multiply(l1).add(l1.multiply(j));
+        List<RationalMatrix> even=new ArrayList<>(); for(int s=0;s<16;s++) if(Integer.bitCount(s)%2==0) { RationalMatrix y=id; for(int a=0;a<4;a++) if((s&(1<<a))!=0) y=y.multiply(r[a]); even.add(y); }
+        List<RationalMatrix> big=new ArrayList<>(); for(RationalMatrix x:even) big.add(s25Kron(x,i8)); for(RationalMatrix x:even) big.add(s25Kron(x,lu));
+        RationalMatrix pb=s25Kron(pn,i8); List<RationalVector> im=new ArrayList<>(); for(RationalMatrix x:big) im.add(s24Flat(x.transpose().multiply(pb).add(pb.multiply(x))));
+        List<RationalMatrix> comp=new ArrayList<>(); for(RationalVector cv:s25Kernel(im)) comp.add(s25Combine(big,cv));
+        int[] jdim=new int[3],jder=new int[3]; List<RationalMatrix> full=new ArrayList<>();
+        for(int mode=0;mode<3;mode++) { List<RationalVector> im2=new ArrayList<>();
+            for(RationalMatrix x:comp) { RationalMatrix c=j.multiply(x).subtract(x.multiply(j)); im2.add(s24Flat(mode==2?c:s26Block(c,mode==0?line:wb))); }
+            List<RationalMatrix> jc=new ArrayList<>(); for(RationalVector cv:s25Kernel(im2)) jc.add(s25Combine(comp,cv));
+            jdim[mode]=jc.size(); jder[mode]=jc.isEmpty()?0:s25DerivedDim(jc); if(mode==2) full=jc; }
+        List<RationalMatrix> rot=new ArrayList<>(); List<RationalMatrix> sp=new ArrayList<>();
+        for(Rational[] d:diffs) { RationalMatrix x=zero(16); for(int a=0;a<4;a++) if(d[a].signum()!=0) x=x.add(r[a].scale(d[a])); sp.add(x); }
+        for(RationalMatrix x:sp) for(RationalMatrix y:sp) rot.add(s25Kron(x.multiply(y).subtract(y.multiply(x)),i8));
+        List<RationalVector> rv=new ArrayList<>(),both=new ArrayList<>(); for(RationalMatrix x:rot) { rv.add(s24Flat(x)); both.add(s24Flat(x)); } for(RationalMatrix x:full) both.add(s24Flat(x));
+        boolean vectorial=!full.isEmpty() && rankOf(rv,null)==full.size() && rankOf(both,null)==full.size();
+        for(RationalMatrix x:full) vectorial&=x.multiply(gam).equals(gam.multiply(x));
+        List<RationalMatrix> su3=s24ColourDerivations(7);
+        List<RationalVector> eq=new ArrayList<>();
+        for(int k=0;k<64;k++) { Rational[][] e=new Rational[8][8]; for(Rational[] row:e) Arrays.fill(row,Rational.ZERO); e[k/8][k%8]=Rational.ONE; RationalMatrix em=new RationalMatrix(e);
+            List<RationalVector> parts=new ArrayList<>(); parts.add(s24Flat(em.multiply(lu).add(lu.multiply(em)))); for(RationalMatrix d:su3) parts.add(s24Flat(em.multiply(d).subtract(d.multiply(em))));
+            eq.add(s25Cat(parts.toArray(new RationalVector[0]))); }
+        List<RationalVector> anti=s25Kernel(eq); boolean vanishW=true; for(RationalVector cv:anti) for(int a=0;a<8;a++) for(int b:wb) vanishW&=cv.get(a*8+b).signum()==0;
+        return new RationalMatrix(new Rational[][]{
+            {q,flag(jsq),flag(antiW1),flag(s26Block(cg,line).isZero()),flag(s26Block(ag,wb).isZero()),flag(cg.isZero()),flag(s26Block(al,line).isZero()),flag(s26Block(cl,wb).isZero())},
+            {Rational.of(comp.size()),Rational.of(jdim[0]),Rational.of(jder[0]),Rational.of(jdim[1]),Rational.of(jder[1]),Rational.of(jdim[2]),Rational.of(jder[2]),flag(vectorial)},
+            {Rational.of(su3.size()),Rational.of(anti.size()),flag(vanishW),flag(jdim[0]==6 && jder[0]==6),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
+    /** Restriction of a 128x128 operator on Lambda (x) O (index 8a+s) to the Lambda (x) span(octonion indices) block. */
+    private static RationalMatrix s26Block(RationalMatrix m,int[] oct) {
+        int k=16*oct.length; int[] ix=new int[k]; for(int a=0,p=0;a<16;a++) for(int s:oct) ix[p++]=8*a+s;
+        Rational[][] b=new Rational[k][k]; for(int i=0;i<k;i++) for(int t=0;t<k;t++) b[i][t]=m.get(ix[i],ix[t]); return new RationalMatrix(b);
+    }
+    /** T779 (P1). Goursat decomposition of the first-order algebra K_M of a SUPPLIED nonzero real symmetric 16x16 channel M (index 4m+o as in T750).
+     * N_A = {a : M pi_V(a) = 0}, N_B = {b : pi_Vbar(b) M = 0}; Goursat: dim K = dim p_A(K) + dim N_B = dim p_B(K) + dim N_A.
+     * Theorem T779.1: dim_R K_U <= 32 and dim_R K_Q <= 24 with equality iff M = c phi phi^T, phi in T+(x)1 or T-(x)1; otherwise K_U <= 28, K_Q <= 23.
+     * Rows (mode U then Q): [dim K, dim p_A(K), dim N_A, dim p_B(K), dim N_B, Goursat identities hold, N_A equals its predicted value, N_B equals its predicted value];
+     * last row: [u1 = dim of the singlet projection of the octonion support of Im M, uW = dim of its W projection, dim(K_T cap T+), dim(K_T cap T-),
+     *  M is a chirality-pure colour-singlet rank-one (Segre) channel, theorem bound respected for W_U, theorem bound respected for W_Q, rank M]. */
+    public static RationalMatrix majoranaFirstOrderGoursatCertificate(RationalMatrix mm) {
+        if(mm.rows()!=16 || mm.columns()!=16) throw MathFailure.invalid("16x16 Majorana channel required");
+        if(!mm.transpose().equals(mm)) throw MathFailure.invalid("Majorana channel must be symmetric"); if(mm.isZero()) throw MathFailure.invalid("Majorana channel must be nonzero");
+        Rational[][][] m=s25Real(mm);
+        // octonion support of Im M: projections onto the singlet coordinate and onto W
+        List<RationalVector> s1=new ArrayList<>(),sw=new ArrayList<>();
+        for(int col=0;col<16;col++) { Rational[] a=new Rational[4],b=new Rational[12]; for(int t=0;t<4;t++) { a[t]=mm.get(4*t,col); for(int w=1;w<4;w++) b[3*t+w-1]=mm.get(4*t+w,col); }
+            s1.add(new RationalVector(a)); sw.add(new RationalVector(b)); }
+        int u1=Math.min(1,rankOf(s1,null)); int uW=s26OctRank(mm);
+        // K_T = {t in T : t (x) o in ker M for all o}; split dimensions
+        int kp=s26KernelSplit(mm,0),km=s26KernelSplit(mm,1);
+        boolean segre=mm.rank()==1 && uW==0 && (s26ChiralSupport(mm)==1);
+        int[][] rows=new int[2][]; boolean[] bound=new boolean[2];
+        for(int mode=0;mode<2;mode++) { boolean cx=mode==0; List<Rational[][][][]> pairs=s25Pairs(cx); int na=cx?16:8;
+            List<RationalVector> k=s25FirstOrder(pairs,m,false);
+            List<RationalVector> pa=new ArrayList<>(),pbv=new ArrayList<>();
+            for(RationalVector c:k) { Rational[] x=new Rational[na],y=new Rational[pairs.size()-na]; for(int t=0;t<pairs.size();t++) { if(t<na) x[t]=c.get(t); else y[t-na]=c.get(t); } pa.add(new RationalVector(x)); pbv.add(new RationalVector(y)); }
+            int dpa=k.isEmpty()?0:rankOf(pa,null),dpb=k.isEmpty()?0:rankOf(pbv,null);
+            int nA=s25FirstOrder(pairs.subList(0,na),m,false).size(),nB=s25FirstOrder(pairs.subList(na,pairs.size()),m,false).size();
+            boolean gour=k.size()==dpa+nB && k.size()==dpb+nA;
+            int predA=cx?4*(kp+km):4*((kp==2?1:0)+(km==2?1:0)); int predB=2*((1-u1)+3*(3-uW));
+            rows[mode]=new int[]{k.size(),dpa,nA,dpb,nB,gour?1:0,nA==predA?1:0,nB==predB?1:0};
+            bound[mode]=segre?k.size()==(cx?32:24):k.size()<=(cx?28:23); }
+        Rational[][] out=new Rational[3][8]; for(int mode=0;mode<2;mode++) for(int t=0;t<8;t++) out[mode][t]=Rational.of(rows[mode][t]);
+        out[2]=new Rational[]{Rational.of(u1),Rational.of(uW),Rational.of(kp),Rational.of(km),flag(segre),flag(bound[0]),flag(bound[1]),Rational.of(mm.rank())};
+        return new RationalMatrix(out);
+    }
+    /** dim of the W-projection of the octonion support of Im M: rank of the 3 x (16*4) matrix collecting the W components over taste index and column. */
+    private static int s26OctRank(RationalMatrix mm) {
+        Rational[][] a=new Rational[3][64]; for(int w=1;w<4;w++) for(int t=0;t<4;t++) for(int col=0;col<16;col++) a[w-1][t*16+col]=mm.get(4*t+w,col);
+        return new RationalMatrix(a).rank();
+    }
+    /** dim(K_T cap T_+) (chir=0) or dim(K_T cap T_-) (chir=1), K_T = {t : M (t (x) e_o) = 0 for every octonion index o}. */
+    private static int s26KernelSplit(RationalMatrix mm,int chir) {
+        Rational[][] a=new Rational[64][2]; for(int o=0;o<4;o++) for(int i=0;i<16;i++) for(int t=0;t<2;t++) a[o*16+i][t]=mm.get(i,4*(2*chir+t)+o);
+        return new RationalMatrix(a).nullspace().size();
+    }
+    /** 1 if M is supported in exactly one chirality block, 0 otherwise. */
+    private static int s26ChiralSupport(RationalMatrix mm) {
+        boolean plus=false,minus=false,mixed=false; for(int i=0;i<16;i++) for(int j=0;j<16;j++) if(mm.get(i,j).signum()!=0) { if((i<8)!=(j<8)) mixed=true; else if(i<8) plus=true; else minus=true; }
+        return !mixed && plus!=minus?1:0;
+    }
+    /** T783 (P1). Inner-fluctuation (Higgs) space F = span_R{P_- a [D_Y, b] P_+ : a, b in pi_V(K*_M) + R 1} for the Segre channel (t-)(x)1 and a SUPPLIED
+     * complex Yukawa pair: input 16 rationals = Re Y_l (2x2, row major), Im Y_l, Re Y_q, Im Y_q, Y : T+ -> T- (rows t-, t-perp), D_Y = Y_l (x) P_1 + Y_q (x) P_W + h.c.
+     * Theorem T783.1: dim F_U = 4 (rho_1 + rho_2), rho_k = complex rank of [row k of Y_l ; row k of Y_q];
+     * dim F_Q = 8, dropping to 4 iff there is h0 in H with I Y = Y h0 (I = diag(i,-i) on T-), i.e. Y is in the SU(2)_{T+}-orbit of the Cartan-commuting locus.
+     * Row: [dim F_U, predicted 4(rho_1+rho_2), dim F_Q, predicted (4 or 8 from the linear h0 system), rho_1, rho_2, h0 system solvable, Y nonzero]. */
+    public static RationalMatrix higgsYukawaFluctuationRankCertificate(RationalVector y) {
+        if(y.dimension()!=16) throw MathFailure.invalid("16 rationals: Re Yl, Im Yl, Re Yq, Im Yq (each 2x2 row major)");
+        Rational[][][] yl=new Rational[2][2][],yq=new Rational[2][2][]; boolean nz=false;
+        for(int i=0;i<2;i++) for(int k=0;k<2;k++) { yl[i][k]=gq(y.get(2*i+k),y.get(4+2*i+k)); yq[i][k]=gq(y.get(8+2*i+k),y.get(12+2*i+k));
+            nz|=y.get(2*i+k).signum()!=0||y.get(4+2*i+k).signum()!=0||y.get(8+2*i+k).signum()!=0||y.get(12+2*i+k).signum()!=0; }
+        if(!nz) throw MathFailure.invalid("Yukawa pair must be nonzero");
+        Rational[][][] d=gzeroM(16);
+        for(int i=0;i<2;i++) for(int k=0;k<2;k++) for(int o=0;o<4;o++) d[(2+i)*4+o][k*4+o]=o==0?yl[i][k]:yq[i][k];
+        d=gaddM(d,gmatAdj(d));
+        int fu=s26Fluct(s26Left(true),d),fq=s26Fluct(s26Left(false),d);
+        int[] rho=new int[2]; for(int kk=0;kk<2;kk++) rho[kk]=s26ComplexRank2(yl[kk],yq[kk]);
+        boolean solv=s26H0Solvable(yl,yq);
+        return new RationalMatrix(new Rational[][]{{Rational.of(fu),Rational.of(4*(rho[0]+rho[1])),Rational.of(fq),Rational.of(solv?4:8),Rational.of(rho[0]),Rational.of(rho[1]),flag(solv),flag(nz)}});
+    }
+    private static List<Rational[][][]> s26Left(boolean complex) {
+        Rational[][][] m=gzeroM(16); m[8][8]=gq(Rational.ONE,Rational.ZERO);
+        List<Rational[][][][]> pairs=s25Pairs(complex); List<RationalVector> ks=s25FirstOrder(pairs,m,true);
+        List<Rational[][][]> left=new ArrayList<>(); left.add(gmatId(16)); List<Rational[][][]> a=new ArrayList<>(); for(Rational[][][][] p:pairs) a.add(p[0]);
+        for(RationalVector c:ks) left.add(s25Comb(a,c)); return left;
+    }
+    private static int s26Fluct(List<Rational[][][]> left,Rational[][][] d) {
+        List<RationalVector> fl=new ArrayList<>();
+        for(Rational[][][] a:left) for(Rational[][][] b:left) { Rational[][][] x=gmatMul(a,s25Sub(gmatMul(d,b),gmatMul(b,d))); Rational[][][] blk=gzeroM(16);
+            for(int i=8;i<16;i++) for(int j=0;j<8;j++) blk[i][j]=x[i][j]; fl.add(s24RealFlat(blk)); }
+        return rankOf(fl,null);
+    }
+    /** complex rank of the 2x2 matrix with rows p and q (each a complex row vector of length 2). */
+    private static int s26ComplexRank2(Rational[][] p,Rational[][] q) {
+        boolean pz=p[0][0].signum()==0&&p[0][1].signum()==0&&p[1][0].signum()==0&&p[1][1].signum()==0,qz=q[0][0].signum()==0&&q[0][1].signum()==0&&q[1][0].signum()==0&&q[1][1].signum()==0;
+        Rational[] det=gadd(gmul(p[0],q[1]),gmul(gq(Rational.of(-1),Rational.ZERO),gmul(p[1],q[0])));
+        if(det[0].signum()!=0||det[1].signum()!=0) return 2; return pz&&qz?0:1;
+    }
+    /** Is there a quaternion h0 = [[al, be],[-conj be, conj al]] with I Y = Y h0 for Y = (Y_l, Y_q), I = diag(i,-i)? Linear in (Re al, Im al, Re be, Im be). */
+    private static boolean s26H0Solvable(Rational[][][] yl,Rational[][][] yq) {
+        Rational z=Rational.ZERO,one=Rational.ONE,mo=Rational.of(-1);
+        Rational[][][][] basis=new Rational[4][][][]; // h0 basis: 1, i-diag, j, k
+        basis[0]=new Rational[][][]{{gq(one,z),gq(z,z)},{gq(z,z),gq(one,z)}}; basis[1]=new Rational[][][]{{gq(z,one),gq(z,z)},{gq(z,z),gq(z,mo)}};
+        basis[2]=new Rational[][][]{{gq(z,z),gq(one,z)},{gq(mo,z),gq(z,z)}}; basis[3]=new Rational[][][]{{gq(z,z),gq(z,one)},{gq(z,one),gq(z,z)}};
+        Rational[][] a=new Rational[16][4]; Rational[] rhs=new Rational[16];
+        Rational[][][][] ys={yl,yq};
+        for(int blk=0;blk<2;blk++) for(int i=0;i<2;i++) for(int k=0;k<2;k++) { int row=blk*8+(2*i+k)*2;
+            Rational[] lhs=gmul(i==0?gq(z,one):gq(z,mo),ys[blk][i][k]); rhs[row]=lhs[0]; rhs[row+1]=lhs[1];
+            for(int t=0;t<4;t++) { Rational[] s=gq(z,z); for(int l=0;l<2;l++) s=gadd(s,gmul(ys[blk][i][l],basis[t][l][k])); a[row][t]=s[0]; a[row+1][t]=s[1]; } }
+        Rational[][] aug=new Rational[16][5]; for(int i=0;i<16;i++) { for(int t=0;t<4;t++) aug[i][t]=a[i][t]; aug[i][4]=rhs[i]; }
+        return new RationalMatrix(a).rank()==new RationalMatrix(aug).rank();
+    }
+    /** T788 (P4, Two-Tier ONLY, actual RationalDixonZ2). Classification of ALL linear actions satisfying the Session 25 module axiom
+     * (commute with R_u, R_U, i = left complex scalar, kappa, L_H, R_H) for an alpha-odd unit u in 4..7. Carrier index 2*(blk*32+q*8+o)+part.
+     * The eight operators L_H, R_H, i, kappa act as 1 (x) a on the (q,part) factor and generate M8(R) there, so by the double commutant theorem every
+     * axiom-compatible operator is y (x) 1 with y in the commutant C of the reduced (blk,o) operators r_u, r_U (16 x 16).
+     * Rows: [envelope dim of L_H,R_H,i,kappa on the (q,part) factor, these eight are of form 1(x)a, R_u/R_U/colour are of form y(x)1, dim C, dim centre(C),
+     *  dim C cap commutant of the Z2 grading, coefficientwise colour lies in C, envelope dim of {r_u, r_U}];
+     * [r_u^2 = -1, sign of r_U^2 (+1/-1/0 if not scalar), r_u r_U = -r_U r_u, dim of su3_u-fixed vectors on R^16, dim of the centraliser of su3_u in C,
+     *  colour generators that are derivations of the Dixon product (from T745 count: 8 - fail), 0, 0]. */
+    public static RationalMatrix dixonModuleAxiomCommutantCertificate(int u) {
+        if(u<4 || u>7) throw MathFailure.invalid("u must be an alpha-odd octonion unit 4..7");
+        RationalMatrix ru=s24DixonRight(RationalDixonZ2.basis(0,u)),rU=s24DixonRight(RationalDixonZ2.U);
+        RationalMatrix j0=RationalDixonZ2.scalar(new RationalComplex(Rational.ZERO,Rational.ONE)).leftMultiplicationMatrix();
+        Rational[][] kap=new Rational[128][128]; for(int i=0;i<128;i++) for(int j=0;j<128;j++) kap[i][j]=i==j?(i%2==0?Rational.ONE:Rational.of(-1)):Rational.ZERO;
+        List<RationalMatrix> axA=new ArrayList<>(); axA.add(j0); axA.add(new RationalMatrix(kap));
+        for(int q=1;q<4;q++) { axA.add(RationalDixonZ2.basis(q,0).leftMultiplicationMatrix()); axA.add(s24DixonRight(RationalDixonZ2.basis(q,0))); }
+        boolean aForm=true; List<RationalMatrix> aRed=new ArrayList<>(); for(RationalMatrix x:axA) { RationalMatrix a=s26FactorA(x); aForm&=a!=null; if(a!=null) aRed.add(a); }
+        int envA=aForm?s24EnvelopeDimension(aRed,8):0;
+        List<RationalMatrix> su3=s24ColourDerivations(u);
+        List<RationalMatrix> colour=new ArrayList<>(); for(RationalMatrix d:su3) { Rational[][] m=new Rational[16][16]; for(Rational[] row:m) Arrays.fill(row,Rational.ZERO);
+            for(int blk=0;blk<2;blk++) for(int o=0;o<8;o++) for(int o2=0;o2<8;o2++) m[blk*8+o2][blk*8+o]=d.get(o2,o); colour.add(new RationalMatrix(m)); }
+        RationalMatrix yu=s26FactorY(ru),yU=s26FactorY(rU); boolean yForm=yu!=null && yU!=null;
+        for(RationalMatrix c:colour) yForm&=s26FactorY(s26Lift(c))!=null && s26FactorY(s26Lift(c)).equals(c);
+        if(!yForm) return new RationalMatrix(new Rational[][]{{Rational.of(envA),flag(aForm),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO},{Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+        List<RationalMatrix> comm=s26Commutant(Arrays.asList(yu,yU),16);
+        List<RationalMatrix> centre=s26CommutantWithin(comm,comm);
+        Rational[][] gz=new Rational[16][16]; for(int i=0;i<16;i++) for(int j=0;j<16;j++) gz[i][j]=i==j?(i<8?Rational.ONE:Rational.of(-1)):Rational.ZERO;
+        List<RationalMatrix> graded=s26CommutantWithin(comm,Collections.singletonList(new RationalMatrix(gz)));
+        boolean colIn=true; for(RationalMatrix c:colour) colIn&=c.multiply(yu).equals(yu.multiply(c)) && c.multiply(yU).equals(yU.multiply(c));
+        RationalMatrix id=RationalMatrix.identity(16); RationalMatrix u2=yU.multiply(yU); int sgn=u2.equals(id)?1:(u2.equals(id.scale(Rational.of(-1)))?-1:0);
+        List<RationalVector> fx=new ArrayList<>(); for(RationalMatrix c:colour) for(int i=0;i<16;i++) { Rational[] row=new Rational[16]; for(int j=0;j<16;j++) row[j]=c.get(i,j); fx.add(new RationalVector(row)); }
+        Rational[][] fm=new Rational[fx.size()][]; for(int i=0;i<fx.size();i++) { fm[i]=new Rational[16]; for(int j=0;j<16;j++) fm[i][j]=fx.get(i).get(j); }
+        int fixed=new RationalMatrix(fm).nullspace().size();
+        int cent=s26CommutantWithin(comm,colour).size();
+        RationalMatrix t745=dixonColourConjugateCompletionCertificate(u,1);
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(envA),flag(aForm),flag(yForm),Rational.of(comm.size()),Rational.of(centre.size()),Rational.of(graded.size()),flag(colIn),Rational.of(s24EnvelopeDimension(Arrays.asList(yu,yU),16))},
+            {flag(yu.multiply(yu).equals(id.scale(Rational.of(-1)))),Rational.of(sgn),flag(yu.multiply(yU).add(yU.multiply(yu)).isZero()),Rational.of(fixed),Rational.of(cent),Rational.of(8).subtract(t745.get(1,5)),Rational.ZERO,Rational.ZERO}});
+    }
+    private static int s26Ix(int blk,int q,int o,int part) { return 2*(blk*32+q*8+o)+part; }
+    /** If x = 1_{(blk,o)} (x) a_{(q,part)} return the 8x8 a, else null. */
+    private static RationalMatrix s26FactorA(RationalMatrix x) {
+        Rational[][] a=new Rational[8][8]; for(int q=0;q<4;q++) for(int p=0;p<2;p++) for(int q2=0;q2<4;q2++) for(int p2=0;p2<2;p2++) a[2*q+p][2*q2+p2]=x.get(s26Ix(0,q,0,p),s26Ix(0,q2,0,p2));
+        for(int b=0;b<2;b++) for(int o=0;o<8;o++) for(int b2=0;b2<2;b2++) for(int o2=0;o2<8;o2++) for(int q=0;q<4;q++) for(int p=0;p<2;p++) for(int q2=0;q2<4;q2++) for(int p2=0;p2<2;p2++) {
+            Rational want=(b==b2 && o==o2)?a[2*q+p][2*q2+p2]:Rational.ZERO; if(!x.get(s26Ix(b,q,o,p),s26Ix(b2,q2,o2,p2)).equals(want)) return null; }
+        return new RationalMatrix(a);
+    }
+    /** If x = y_{(blk,o)} (x) 1_{(q,part)} return the 16x16 y, else null. */
+    private static RationalMatrix s26FactorY(RationalMatrix x) {
+        Rational[][] y=new Rational[16][16]; for(int b=0;b<2;b++) for(int o=0;o<8;o++) for(int b2=0;b2<2;b2++) for(int o2=0;o2<8;o2++) y[8*b+o][8*b2+o2]=x.get(s26Ix(b,0,o,0),s26Ix(b2,0,o2,0));
+        for(int b=0;b<2;b++) for(int o=0;o<8;o++) for(int b2=0;b2<2;b2++) for(int o2=0;o2<8;o2++) for(int q=0;q<4;q++) for(int p=0;p<2;p++) for(int q2=0;q2<4;q2++) for(int p2=0;p2<2;p2++) {
+            Rational want=(q==q2 && p==p2)?y[8*b+o][8*b2+o2]:Rational.ZERO; if(!x.get(s26Ix(b,q,o,p),s26Ix(b2,q2,o2,p2)).equals(want)) return null; }
+        return new RationalMatrix(y);
+    }
+    private static RationalMatrix s26Lift(RationalMatrix y) { Rational[][] m=new Rational[128][128]; for(Rational[] row:m) Arrays.fill(row,Rational.ZERO);
+        for(int b=0;b<2;b++) for(int o=0;o<8;o++) for(int b2=0;b2<2;b2++) for(int o2=0;o2<8;o2++) { Rational v=y.get(8*b+o,8*b2+o2); if(v.signum()==0) continue; for(int q=0;q<4;q++) for(int p=0;p<2;p++) m[s26Ix(b,q,o,p)][s26Ix(b2,q,o2,p)]=v; }
+        return new RationalMatrix(m); }
+    /** Basis of the commutant of gens in M_n(Q). */
+    private static List<RationalMatrix> s26Commutant(List<RationalMatrix> gens,int n) {
+        List<Rational[]> rows=new ArrayList<>();
+        for(RationalMatrix g:gens) for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Rational[] row=new Rational[n*n]; Arrays.fill(row,Rational.ZERO);
+            for(int k=0;k<n;k++) { row[i*n+k]=row[i*n+k].add(g.get(k,j)); row[k*n+j]=row[k*n+j].subtract(g.get(i,k)); } rows.add(row); }
+        List<RationalMatrix> out=new ArrayList<>(); for(RationalVector v:new RationalMatrix(rows.toArray(new Rational[0][])).nullspace()) { Rational[][] m=new Rational[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) m[i][j]=v.get(i*n+j); out.add(new RationalMatrix(m)); }
+        return out;
+    }
+    /** Elements of span(space) commuting with every element of others. */
+    private static List<RationalMatrix> s26CommutantWithin(List<RationalMatrix> space,List<RationalMatrix> others) {
+        List<RationalVector> im=new ArrayList<>(); for(RationalMatrix x:space) { List<RationalVector> parts=new ArrayList<>(); for(RationalMatrix y:others) parts.add(s24Flat(x.multiply(y).subtract(y.multiply(x)))); im.add(s25Cat(parts.toArray(new RationalVector[0]))); }
+        List<RationalMatrix> out=new ArrayList<>(); for(RationalVector c:s25Kernel(im)) out.add(s25Combine(space,c)); return out;
     }
     private static RationalOctonion[][] toMat(RationalOctonion[] flat) { RationalOctonion[][] A=new RationalOctonion[3][3]; for(int i=0;i<3;i++) for(int j=0;j<3;j++) A[i][j]=flat[i*3+j]; return A; }
 }

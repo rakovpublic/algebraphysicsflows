@@ -357,6 +357,10 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> dixonColourConjugateCompletionCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-colour-conjugate-completion-certificate");
     }
+    /** T788 (Two-Tier ONLY): every linear action satisfying the Session 25 module axiom on the actual Dixon carrier, as the commutant algebra C. */
+    public static IAlgebraFlow<RationalMatrix> dixonModuleAxiomCommutantCertificate(ConcreteMathematics math,RationalVector unit) {
+        return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.dixon-module-axiom-commutant-certificate");
+    }
     /** T751/T759 (shared octonion unit, Two-Tier view): alpha parity of u and the actual Dixon relation U u = alpha(u) U. */
     public static IAlgebraFlow<RationalMatrix> octonionUnitSelectorOrbitCertificate(ConcreteMathematics math,RationalVector unit) {
         return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.octonion-unit-selector-orbit-certificate");

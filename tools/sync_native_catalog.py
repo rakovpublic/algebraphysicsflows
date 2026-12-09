@@ -9,10 +9,18 @@ ROOT = Path(__file__).resolve().parents[1]
 DATABASE = ROOT / "mathematics-coverage.json"
 MANIFEST = ROOT / "groupimp/src/test/resources/mathematics/concrete-catalog.tsv"
 DATE = "2026-12-08"
+CRYSTALLOGRAPHY_SOURCES = {
+    "CrystalLatticeAlgebra": ("Cx", "Lattice", "BravaisType", "MillerIndex", "VoronoiCell", "Diffraction", "CrystalStructure"),
+    "CrystalSymmetryAlgebra": ("Cx", "SymmetryOperation", "PointGroup", "SpaceGroup", "CrystalStructure", "Diffraction", "Representation", "PeriodicField"),
+    "CrystalPhysicsAlgebra": ("Cx", "MaterialTensor", "PeriodicField", "Phonons", "RealRoots", "Rotations", "Lattice", "SpaceGroup"),
+}
 OWNERS = {
     "DAOModuleDecompositionAlgebra": ("DAOJointModule", "Supplied rational representation: exact commutant, invariant blocks, positive-metric real/complexification and chosen-complex-module certificates, conjugate complex eigenspace projectors, rational chosen-J primitive projectors, linear/antilinear intertwiners and actual occupation product/vacuum residuals, plus finite action/trace diagnostics; J and physical Weyl matching remain inputs or unresolved"),
     "TwoTierAssociatorRegistration": ("TwoTierTensorOperators", "Exact binary and ternary tensor-derivation equations on the actual 128-dimensional rational boundary, with verified grading reduction and compact radical J-linear/graded operators tested separately against the actual binary Leibniz equation; no physical gauge identification"),
     "CCDRFinitePathAlgebra": ("CCDRFinitePath", "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved"),
+    "CrystalLatticeAlgebra": ("Lattice3", "Exact rational-metric 3D lattices: reciprocal (cycles convention), LLL reduction, exact holohedry, Bravais classification with integral conventional cells, Miller indices/zones and exact Voronoi, Wigner-Seitz and Brillouin cells with face/edge/vertex data"),
+    "CrystalSymmetryAlgebra": ("SpaceGroup3", "Affine symmetry operations, generated point groups and the 32 crystal classes, space groups modulo Z^3 with Smith symmorphy test, factor systems, H^1 extension classes, orbits/site symmetry/absences, crystal structures, exact cyclotomic structure factors, diffraction geometry and rational point-group representations; no full 230-group or Wyckoff catalogue"),
+    "CrystalPhysicsAlgebra": ("MaterialTensor3", "Symmetry-aware material tensors and exact elasticity, finite-grid Fourier analysis, harmonic lattice dynamics with certified Sturm spectra, finite-order anharmonic coefficients, rational orientations, coincidence-site/DSC lattices and dislocation geometry"),
     "IntegralConeMapSpaceAlgebra": ("ConeMapSpace", "Additive lattices of retained cone maps and their integral homotopy quotient, with boundary intersection, torsion, class projection and representative squares"),
     "IntegralConeEquivalenceAlgebra": ("ConeEquivalence", "Integral equivalences between retained cones with opposite witnessed squares, both inverse homotopies, bounded retained-inverse solving, composition, typed actions and inverse integral maps"),
     "IntegralConeHomotopyAlgebra": ("ConeHomotopy", "Integral homotopies between retained cone maps, bounded integral solving and complete affine generators, exact witness composition, typed actions and explicit or solved contractions"),
@@ -185,10 +193,14 @@ EXTRA_TESTS = {
     "ResidueRing": "NativeResidueRingTest",
 }
 CONDITIONS = {
-    "cdt-foliation-compact-real-form-certificate": "CDT slice normal n (G-orthogonal to same-slice edges, future-oriented), induced B_G on Lambda*(E_v), Cartan form P_n=B_G Lambda(R_n), compact parts of Cl_R^0 and Cl_R^0 x span(1,L_u), native j=r(n) x sigma. Uses the line model span(1,u) checked on the actual octonions; the foliation is CDT data, the Q principle (commute with j) is an input (T749).",
-    "majorana-first-order-subalgebra-certificate": "SUPPLIED real symmetric 16x16 Majorana channel on V=T x O_u: KO-6/KO-0 compatibility, associative first-order subalgebra K_M={x: M pi_V(x)=pi_Vbar(x) M} for W_U and W_Q (with star closure) and Lie stabilisers. Maximality of K_M is an input principle; general higher-rank bound is EXACT_FINITE only (T750).",
+    "cdt-foliation-compact-real-form-certificate": "CDT slice normal n (G-orthogonal to same-slice edges, future-oriented), induced B_G on Lambda*(E_v), Cartan form P_n=B_G Lambda(R_n), compact parts of Cl_R^0 and Cl_R^0 x span(1,L_u), native j=r(n) x sigma. LINE MODEL ONLY (Lambda x span(1,u)): the j rows certify the colour-singlet line, not the full carrier; on Lambda x W, j is complex linear and swaps T+ and T- (T778, see cdt-quaternionic-structure-full-carrier-audit). W_Q is a taste-factor real form under principle Q_T, not a global j-symmetry (T749/T778).",
+    "cdt-quaternionic-structure-full-carrier-audit": "Full real carrier Lambda x O (128 real dims, actual octonion L_u and conjugation, u=e7): j=r(n) x sigma squares to -q, preserves T+-(x)1 but anticommutes with the grading omega_R x L_u on Lambda x W (swaps T+ x W and T- x W); j-commuting compact taste algebra is sp(1)+sp(1) on the line, su(2)+u(1) on W and only the vectorial su(2)_n on the full carrier; no su3_u-equivariant antilinear map is nonzero on W. NO_GO for a global quaternionic W_Q from j (T778).",
+    "dixon-module-axiom-commutant-certificate": "Actual RationalDixonZ2 carrier (128 real dims), alpha-odd unit u: the Session 25 module axiom (commute with R_u, R_U, i, kappa, L_H, R_H) is reduced by the double commutant theorem to the commutant C of two 16x16 operators; reports dim C, centre, graded part, the algebra generated by r_u, r_U and where coefficientwise colour sits. This classifies axiom-compatible LINEAR actions; it is not an Eilenberg bimodule or derivation statement (T788).",
+    "majorana-first-order-goursat-certificate": "SUPPLIED nonzero real symmetric 16x16 channel: Goursat data (p_A, N_A, p_B, N_B) of K_M for W_U and W_Q, closed-form predictions of N_A and N_B from the kernel/support of M, and the T779 theorem bound (32/24 iff chirality-pure colour-singlet rank one; otherwise <=28/<=23). The bound is proved in the results document for complex-symmetric and Hermitian M; the code checks real symmetric inputs (T779).",
+    "higgs-yukawa-fluctuation-rank-certificate": "SUPPLIED complex Yukawa pair (Y_l, Y_q): exact real dimension of the inner-fluctuation space on K*_M of the Segre channel for W_U and W_Q and the closed-form predictions dim F_U=4(rho1+rho2), dim F_Q in {4,8} with 4 iff I Y = Y h0 for some quaternion h0. Yukawa coefficients are inputs, not derived (T783).",
+    "majorana-first-order-subalgebra-certificate": "SUPPLIED real symmetric 16x16 Majorana channel on V=T x O_u: KO-6/KO-0 compatibility, associative first-order subalgebra K_M={x: M pi_V(x)=pi_Vbar(x) M} for W_U and W_Q (with star closure) and Lie stabilisers. Maximality of K_M is an input principle; the general bound (32/24 iff Segre singlet, all ranks) is PROVED in T779 (majorana-first-order-goursat-certificate) (T750/T779).",
     "connes-order-zero-representation-classification": "Enumerates the 256 placements of the four simple summands of A+B on V+Vbar by native operators; unital faithful direct-sum representations and Connes order zero with J(v,w)=(conj w,conj v). Classification is within native-operator placements only (T755).",
-    "native-hypercharge-unimodularity-certificate": "Centre of u(K*_M) for the Segre channel (t-)x1: six-sector charges, linear anomaly and unimodularity subspaces, unique primitive ray when it exists, cubic check and Higgs fluctuation dimensions for fixed rational Yukawa blocks. Conditional on W, H2, pi_C and the K_M maximality principle (T756-T757).",
+    "native-hypercharge-unimodularity-certificate": "Centre of u(K*_M) for the Segre channel (t-)x1: six-sector charges, linear anomaly and unimodularity subspaces, unique primitive ray when it exists, cubic check and Higgs fluctuation dimensions for fixed rational Yukawa blocks. Conditional on W, H2, pi_C and the K_M maximality principle; mode 1 (H+H) is the taste-factor real form W_Q under principle Q_T, not a global j-symmetry (T778). Higgs dimensions here are for two fixed blocks; the general rank law is higgs-yukawa-fluctuation-rank-certificate (T756-T757/T783).",
     "octonion-unit-selector-orbit-certificate": "Supplied unit imaginary octonion u: G2 and so(4)_alpha fixed vectors, su3_u and envelope dimensions, orbit tangent dimensions, alpha parity and the actual RationalDixonZ2 relation U u = alpha(u) U. Shows no G2-equivariant selector; does not select u (T751).",
     "cdt-layered-sphere-circle-euler-index": "Layered CDT triangulation of S^3 x S^1 (boundary-of-4-simplex slices, staircase prisms giving (4,1)/(3,2) types): f-vector, Euler characteristic, Kaehler-Dirac index and integral homology. Specific minimal triangulation; general statements are proved in the results document (T752-T753).",
     "cdt-simplex-vertex-gram": "Exact Gram matrix of the four edge vectors at one vertex of a CDT (4,1) or (3,2) simplex, spatial squared length 1 and supplied nonzero timelike squared length; simplex geometry only, no spinor, gauge or matter datum (T733).",
@@ -2277,12 +2289,21 @@ def record(identifier, owner, concept, paths, operation=None):
     if owner == "TwoTierAssociatorRegistration":
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
+    if owner in ("CrystalLatticeAlgebra", "CrystalSymmetryAlgebra", "CrystalPhysicsAlgebra"):
+        tests += ["groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
+                  "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"]
+        paths += ["groupimp/src/main/java/mathematics/crystallography/" + name + ".java" for name in CRYSTALLOGRAPHY_SOURCES[owner]]
     if owner == "CCDRFinitePathAlgebra":
         if operation and operation["id"].split(".")[-1] in (
                 "cdt-foliation-compact-real-form-certificate", "majorana-first-order-subalgebra-certificate",
                 "connes-order-zero-representation-classification", "native-hypercharge-unimodularity-certificate",
                 "octonion-unit-selector-orbit-certificate", "cdt-layered-sphere-circle-euler-index"):
             tests += ["groupimp/src/test/java/mathematics/numbers/Task749PlusSession25Test.java", "tools/test_task749_plus_independent.py"]
+            paths += ["groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java", "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java"]
+        if operation and operation["id"].split(".")[-1] in (
+                "cdt-quaternionic-structure-full-carrier-audit", "majorana-first-order-goursat-certificate",
+                "higgs-yukawa-fluctuation-rank-certificate", "dixon-module-axiom-commutant-certificate"):
+            tests += ["groupimp/src/test/java/mathematics/numbers/Task778PlusSession26Test.java", "tools/test_task778_plus_independent.py"]
             paths += ["groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java", "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java"]
         if operation and operation["id"].split(".")[-1] in (
                 "cdt-simplex-vertex-gram", "cdt-octonion-vertex-fibre-certificate",
@@ -2900,6 +2921,13 @@ def record(identifier, owner, concept, paths, operation=None):
     if owner == "ResidueRing":
         value["known_limitations"].append("Only fixed moduli greater than one are supported. Enumeration and congruence solution lists are capped at 10000 outputs; exceeding the cap is IMPLEMENTATION_FAILURE, not mathematical nonexistence.")
         value["references"].append("https://doc.sagemath.org/html/en/reference/finite_rings/sage/rings/finite_rings/integer_mod.html")
+    if owner in ("CrystalLatticeAlgebra", "CrystalSymmetryAlgebra", "CrystalPhysicsAlgebra"):
+        value["provenance"]["implemented_by"] = "Academia Co-scientist"
+        value["known_limitations"].append("Exact rational/cyclotomic computation only; irrational quantities are reported as certified rational intervals or as MathFailure. "
+                                          "Not implemented: the full 230 space-group and Wyckoff catalogue, space-group irreps/little-group projective representations, "
+                                          "Burnside-Dixon character tables, X-ray Gaussian form factors, Lorentz-polarisation/Debye-Waller factors, exact eigenvectors for "
+                                          "phases outside Q(i), symmetry-tracked branch connectivity, many-body anharmonic dynamics and incommensurate interfaces. See docs/CRYSTALLOGRAPHY.md.")
+        value["references"].append("https://onlinelibrary.wiley.com/doi/book/10.1107/97809553602060000114")
     if owner in ("DAOModuleDecompositionAlgebra", "TwoTierAssociatorRegistration", "CCDRFinitePathAlgebra"):
         value["provenance"]["implemented_by"] = "Academia Co-scientist"
         value["provenance"]["generated_by_model"] = "GPT-6.1 Sol"
@@ -3123,6 +3151,50 @@ def synchronize(data, rows):
          ["Finite membership; every member belongs to the registered integer Algebra"], ["Z"]),
         ("Sample(Q)", "Finite rational samples", "mathematics.statistics.RationalSample",
          ["Ordered finite list of rational observations; duplicates retained"], ["Q"]),
+        ('Lattice3', 'Full-rank three-dimensional lattices with exact metric', 'mathematics.crystallography.Lattice',
+         ['Symmetric positive-definite rational 3x3 metric (Sylvester leading minors)', 'Optional rational Cartesian basis with B^T B = G', 'Reciprocal metric G^-1 in the cycles convention; the (2 pi)^2 factor is stated, never approximated'], ['Mat(Q)', 'Vec(Q)', 'Q', 'N', 'Z', 'Boolean']),
+        ('BravaisType', 'Bravais types from exact holohedry', 'mathematics.crystallography.BravaisType',
+         ['One of the 14 symbols aP..cF, ordered as BravaisType.ALL_SYMBOLS', 'Integral conventional basis whose determinant is the centring multiplicity', 'Holohedry order consistent with the crystal family'], ['Lattice3', 'Mat(Q)', 'Q', 'N']),
+        ('MillerIndex', 'Primitive Miller indices', 'mathematics.crystallography.MillerIndex',
+         ['Nonzero primitive integral reciprocal row vector', 'Attached lattice used for d-spacings, normals and zone geometry'], ['Lattice3', 'Vec(Q)', 'Q', 'Boolean']),
+        ('VoronoiCell3', 'Exact Voronoi, Wigner-Seitz and Brillouin cells', 'mathematics.crystallography.VoronoiCell',
+         ['Relevant (Voronoi) vectors determined exactly by short-vector enumeration', 'Vertices as exact fractional coordinates; V - E + F = 2 and fractional volume 1'], ['Lattice3', 'Vec(Q)', 'Mat(Q)', 'Q', 'N', 'Boolean']),
+        ('SymOp3', 'Affine crystallographic symmetry operations', 'mathematics.crystallography.SymmetryOperation',
+         ['Integral linear part with determinant +-1 and finite order', 'Rational translation part in fractional coordinates'], ['Mat(Q)', 'Vec(Q)', 'Lattice3', 'N', 'Z', 'Boolean']),
+        ('PointGroup3', 'Finite integral point groups', 'mathematics.crystallography.PointGroup',
+         ['Closed finite set of integral 3x3 matrices containing the identity, order at most 48', 'The 32 crystal classes generated from Hermann-Mauguin generators and identified by element-type census'], ['Mat(Q)', 'Vec(Q)', 'Lattice3', 'MillerIndex', 'N', 'Boolean']),
+        ('SpaceGroup3', 'Space groups as coset representatives modulo Z^3', 'mathematics.crystallography.SpaceGroup',
+         ['Finite set of affine operations closed modulo the translation lattice including centring', 'Quotient by translations is the point group; factor-system cocycle identity holds'], ['SymOp3', 'PointGroup3', 'Lattice3', 'Mat(Q)', 'Vec(Q)', 'N', 'Boolean']),
+        ('CrystalStructure', 'Finite crystal structures', 'mathematics.crystallography.CrystalStructure',
+         ['Lattice plus nonempty finite motif', 'Sites carry species label, fractional position reduced modulo Z^3 and occupancy in (0,1]'], ['Lattice3', 'SpaceGroup3', 'Mat(Q)', 'Vec(Q)', 'N', 'Boolean']),
+        ('ScatteringModel', 'Exact scattering-weight models', 'mathematics.crystallography.Diffraction.ScatteringModel',
+         ['Modality X-ray, neutron or electron', 'Per-species weights as rational polynomials in s^2 (constant for neutrons)'], ['Q[x]', 'Q']),
+        ('DiffractionExperiment', 'Structure plus scattering model', 'mathematics.crystallography.Diffraction.Experiment',
+         ['Every species in the structure has a weight'], ['CrystalStructure', 'ScatteringModel', 'Q(zeta_n)', 'Mat(Q)', 'Vec(Q)', 'Q']),
+        ('DiffractionGeometry', 'Exact diffraction geometry', 'mathematics.crystallography.Diffraction.Geometry',
+         ['Lattice with positive rational wavelength squared', 'Optional incident wavevector with |k0|^2 = 1/lambda^2 in the cycles convention'], ['Lattice3', 'Vec(Q)', 'Q', 'Boolean']),
+        ('Q(zeta_n)', 'Cyclotomic values of variable order', 'mathematics.numbers.RationalCyclotomic',
+         ['Exact element of Q(zeta_n) for n in 1..4096', 'Arithmetic requires equal order; phase sums are embedded into a common order'], ['Q', 'N', 'Boolean']),
+        ('PointGroupRep(Q)', 'Rational point-group representations', 'mathematics.crystallography.Representation',
+         ['One rational matrix per group element, homomorphism property checked', 'Characters, intertwiners and projectors are exact over Q'], ['PointGroup3', 'SpaceGroup3', 'Mat(Q)', 'Vec(Q)', 'Q', 'N', 'Boolean']),
+        ('MaterialTensor3', 'Symmetry-aware material property tensors', 'mathematics.crystallography.MaterialTensor',
+         ['Declared kind fixes rank, variance (co/contra) and polar/axial parity', 'Intrinsic index symmetries of the kind hold exactly; frame metric retained'], ['Tensor(Q)', 'PointGroup3', 'Mat(Q)', 'Vec(Q)', 'Q', 'N', 'Boolean']),
+        ('PeriodicField', 'Fields on finite periodic grids', 'mathematics.crystallography.PeriodicField',
+         ['Grid Z^3/diag(n)Z^3 with at most 4096 points', 'Values in Q(zeta_lcm(n)); a finite-supercell model, not a continuum field'], ['Q(zeta_n)', 'Vec(Q)', 'Mat(Q)', 'N']),
+        ('ForceConstantModel', 'Finite-range harmonic force constants', 'mathematics.crystallography.Phonons.ForceConstantModel',
+         ['Positive site masses and finitely many 3x3 rational blocks', 'Phi(j,i,-R) = Phi(i,j,R)^T; optional fractional site positions'], ['Lattice3', 'SpaceGroup3', 'Vec(Q)', 'Mat(Q)', 'Boolean']),
+        ('PhononWavevector', 'Force-constant model at a rational wavevector', 'mathematics.crystallography.Phonons.Wavevector',
+         ['Rational reciprocal fractional q with three components'], ['ForceConstantModel']),
+        ('DynamicalMatrix', 'Exact dynamical matrices', 'mathematics.crystallography.Phonons.DynamicalMatrix',
+         ['Entries in Q(zeta_N) with N the common denominator of q', 'Mass matrix diag(m) tensor G; characteristic polynomial computed exactly'], ['PhononWavevector', 'Q[x]', 'CertifiedRealRoots', 'Q', 'Vec(Q)', 'Boolean']),
+        ('CertifiedRealRoots', 'Certified real-root isolation', 'mathematics.crystallography.RealRoots',
+         ['Exact multiplicities from square-free factorisation', 'Disjoint rational isolating intervals no wider than the tolerance; rational roots reported exactly'], ['Q[x]', 'Mat(Q)', 'Q', 'N']),
+        ('AnharmonicExpansion', 'Finite-order anharmonic Taylor coefficients', 'mathematics.crystallography.Phonons.AnharmonicExpansion',
+         ['Fully symmetric rational tensors of orders 2, 3 and 4 on the same 1..12 dimensional space'], ['Tensor(Q)', 'Vec(Q)', 'Mat(Q)', 'Q', 'Boolean']),
+        ('Bicrystal', 'Commensurate bicrystals', 'mathematics.crystallography.Rotations.Bicrystal',
+         ['Lattice with rational Cartesian basis', 'Rational proper rotation; CSL and DSC computed exactly'], ['Lattice3', 'Mat(Q)', 'Vec(Q)', 'N']),
+        ('Dislocation', 'Dislocation line geometry', 'mathematics.crystallography.Rotations.Dislocation',
+         ['Rational Burgers vector and nonzero line direction in lattice coordinates'], ['Lattice3', 'Mat(Q)', 'Vec(Q)', 'Q', 'N', 'Boolean']),
         ("FiniteDistribution(Z)", "Finite integer distributions", "mathematics.probability.FiniteDistribution<BigInteger>",
          ["Same outcome Algebra identity", "Finite support with nonnegative rational masses summing exactly to one"],
          ["Z", "Q", "FiniteSet(Z)"]),
