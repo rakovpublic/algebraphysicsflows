@@ -341,4 +341,8 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> cfsConjugationOrientationCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-conjugation-orientation-certificate");
     }
+    /** Task716+ facade: [L, Q, den, seed]; sharp 2D per-pair constant, exact identity and P + eps PSD (shared CDT overlap). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapSharpConstantCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-sharp-constant-certificate");
+    }
 }

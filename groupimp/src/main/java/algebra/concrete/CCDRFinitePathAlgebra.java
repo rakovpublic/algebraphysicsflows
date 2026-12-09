@@ -346,6 +346,27 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [seed, samples]");
             return mathematics.topology.FiniteAlgebraFieldAction.cfsConjugationOrientationCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
         });
+        // Session 22 (Tasks714+)
+        unary("octonion-bimodule-order-zero-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionBimoduleOrderZeroCertificate(task114Int(v.get(0)));
+        });
+        unary("anomaly-global-form-neutral-singlet-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.anomalyGlobalFormNeutralSingletCertificate(task114Int(v.get(0)));
+        });
+        unary("cdt-overlap-sharp-constant-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=4) throw mathematics.core.MathFailure.invalid("Supply [L 3|4, Q 0..2, den, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapSharpConstantCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)));
+        });
+        unary("generation-triality-no-go-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.generationTrialityNoGoCertificate(task114Int(v.get(0)));
+        });
+        unary("complex-octonion-clifford-h1-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.complexOctonionCliffordH1Certificate(task114Int(v.get(0)));
+        });
         unary("cst-gauged-pauli-jordan-support-theorem",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
             if(v.dimension()<2) throw mathematics.core.MathFailure.invalid("Supply [seed, permutation...]");
             int[] p=new int[v.dimension()-1]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+1));

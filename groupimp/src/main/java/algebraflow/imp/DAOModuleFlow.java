@@ -374,4 +374,24 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cfsConjugationOrientationCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-conjugation-orientation-certificate");
     }
+    /** Task714+ facade (DA/O ONLY): [0]; exact order-zero bimodule structure, derived Majorana channel and H8 split. */
+    public static IAlgebraFlow<RationalMatrix> octonionBimoduleOrderZeroCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-bimodule-order-zero-certificate");
+    }
+    /** Task715+ facade (DA/O ONLY): [0]; anomaly variety, neutral-singlet selection and the Z6 global form. */
+    public static IAlgebraFlow<RationalMatrix> anomalyGlobalFormNeutralSingletCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.anomaly-global-form-neutral-singlet-certificate");
+    }
+    /** Task716+ facade: [L, Q, den, seed]; sharp 2D per-pair constant, exact identity and P + eps PSD (shared CDT overlap). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapSharpConstantCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-sharp-constant-certificate");
+    }
+    /** Task717+ facade (DA/O ONLY): [0]; N_g multiplicity no-go and the J3(O) triality conditional N_g = 3. */
+    public static IAlgebraFlow<RationalMatrix> generationTrialityNoGoCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.generation-triality-no-go-certificate");
+    }
+    /** Task718+ facade: [0]; complexified octonion Clifford module, su(3) content 1+1+3+3bar and the H1 no-go. */
+    public static IAlgebraFlow<RationalMatrix> complexOctonionCliffordH1Certificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.complex-octonion-clifford-h1-certificate");
+    }
 }

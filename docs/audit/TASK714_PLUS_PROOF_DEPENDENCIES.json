@@ -1,0 +1,63 @@
+{
+  "session": 22,
+  "input_head": "98a2e3f2fb567422d829b10702c3325ddd0cd193",
+  "dependencies": {
+    "T714": [
+      "native complex matrix algebra M_n(C) for n=2,3",
+      "Connes right action pi^o(b) = J pi(b*) J = pi(b)^T",
+      "Schur lemma: pi(A)' = C I",
+      "16-dim six-sector module and SM gauge action (INPUT)",
+      "exact nullspace of the commutant and invariant-form systems"
+    ],
+    "T715": [
+      "T507 charge conventions",
+      "T509 Majorana and not-left-blind inputs (still inputs)",
+      "globalQuotientOrder (S21 native Z6 census)",
+      "exact polynomial expansion of the cubic anomaly"
+    ],
+    "T716": [
+      "T491 Wilson kernel r=1, m=1 and identity H^2 = I + sum P",
+      "unitary links: a^2+s^2 = 2a",
+      "exact Hermitian inertia over Q",
+      "rational bisection for the ratio interval",
+      "uniform-flux 2D family and plaquette-defect maximum"
+    ],
+    "T717": [
+      "J3(O) basis and symmetrized Jordan product",
+      "simultaneous cyclic entry shift sigma(A)[i][j] = A[(i+1)%3][(j+1)%3]",
+      "exact orbit and fixed-space rank computation",
+      "N_g-homogeneity of the anomaly and dimension functionals",
+      "H_triality: generation symmetry permutes the three slots faithfully (INPUT)"
+    ],
+    "T718": [
+      "RationalOctonion left multiplication matrices",
+      "Cl(0,7) relations and omega = L_1...L_7 = -I",
+      "g2 = Der(O) exact nullspace; su(3) = Stab_{g2}(e7)",
+      "exact commutant and invariant-bilinear nullspaces",
+      "standard su(3) branching: 6 with commutant C^2 is 3 + 3bar"
+    ]
+  },
+  "sharpened": {
+    "H1": "T718 NO-GO: H1 is not derived from the octonion Cl(0,7) sector on O; remains an input or requires a larger structure",
+    "H6": "T714 derives existence and uniqueness of the invariant bilinear form on nu; the physical Majorana channel remains an input",
+    "H7": "T715 shows the neutral-singlet condition is left-blind on Pi_0; H7 is still needed to exclude Pi_0",
+    "H8": "T714 excludes the diagonal action and exhibits a commuting split; uniqueness of the split is OPEN, so H8 is sharpened, not derived",
+    "T491 constants": "T716 identity exact; sharp c=1 is a CONJECTURE; 5 and 2+sqrt2 are superseded only conditionally",
+    "T525 N_g": "T717 no-go for the existing N_g-homogeneous functionals; N_g=3 only under H_triality",
+    "T507/T509": "T715 adds the Z6 global form and the neutral-singlet ray; does not remove H7 or the Majorana input"
+  },
+  "supersedes": {
+    "checkpoint H8 wording 'derived'": "corrected to 'diagonal excluded; split exhibited; uniqueness OPEN'",
+    "checkpoint neutral-singlet u/d values": "corrected to u=4Q, d=-2Q (was u=-2Q, d=4Q)",
+    "S21 T491 constants 5 and 2+sqrt2": "kept as PROVED bounds; sharp c=1 remains a CONJECTURE"
+  },
+  "not_derived": [
+    "physical Standard Model",
+    "any N1-N6 gate",
+    "sharp overlap constant c=1",
+    "uniqueness of the order-zero split bimodule",
+    "N_g=3 without H_triality",
+    "H1 from Cl(0,7) on O",
+    "transfer of DA/O results to Two-Tier"
+  ]
+}

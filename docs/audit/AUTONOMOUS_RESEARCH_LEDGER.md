@@ -428,3 +428,47 @@ Native clean verify SUCCESS: 1376 tests, 172 suites,0 failures/errors/skips, run
 - No isometric cubical→simplicial overlap transfer; KD ε-index ≡ rank·χ = 0; V ≇ V̄ (real structure needs V ⊕ V̄); generations unconstrained;
   admissibility violations at plaquette defect 1–2 break Ind = −Q.
 ### Next task: 306 (carry-over list in `NEXT_SESSION_CHECKPOINT_TASK306_PLUS.md`). N1–N6: none satisfied.
+
+## Session 22 - Tasks 714-718 (input 98a2e3f; uncommitted delta)
+
+Note: Sessions 20 and 21 were recorded in their reports and in
+`AUTONOMOUS_RESEARCH_STATUS.json`; this ledger was not updated at those times. The
+Session 22 entry is appended here without rewriting the history.
+
+### Actions
+- Reconciled HEAD 98a2e3f (tree e0449613, parent f89f617); Session 21 is committed; no
+  old patch was re-applied.
+- Added five registered operations (+5 DA/O facades, +1 shared Two-Tier facade),
+  one JUnit class (5 tests) and six independent Python controls.
+- Corrected the T716 link indexing and the defect definition, the T718 su(3)
+  commutant comparison, the T717 triality convention, and the T715 u/d Javadoc.
+
+### Results
+- T714 (EXACT FINITE + PROVED UNDER ASSUMPTIONS): M_n(C) faithful irreducibles
+  cannot satisfy order zero; Hom_A(V,V^T)=0; six-sector commutant C^6; the unique
+  invariant form is supported on nu; the diagonal fails and the split rho/sigma
+  commutes. H6 existence derived; H8 diagonal excluded but split uniqueness OPEN.
+- T715 (PROVED / EXACT FINITE): linear anomaly 0, cubic 18 Q (b^2-a^2); three planes;
+  neutral singlet a=3Q, e=-6Q, u=4Q, d=-2Q; global form Z6, Z36 only when all
+  charged sectors are removed.
+- T716 (EXACT FINITE + CONJECTURE): identity H^2 = 1 + sum P exact; with the
+  plaquette defect the uniform-flux ratio is 0.920/0.966/0.982 at L=4/6/8; no random
+  counterexample to P >= -eps; sharp c=1 is a CONJECTURE.
+- T717 (PROVED + CONDITIONAL): all existing selection functionals are N_g-
+  homogeneous (no-go); the cyclic entry shift is an order-3 J3(O) automorphism with
+  fixed dimension 9 and 9 signed orbits of size 3; H_triality forces 3 | N_g and
+  gives the minimal N_g=3.
+- T718 (EXACT FINITE + NO-GO): C(x)O is the irreducible Cl(0,7) module with
+  commutant C; su(3) content 1+1+3+3bar; no Clifford-equivariant H1 channel, so H1
+  is not derived from the octonion Clifford sector.
+
+### Failed constructions / obstructions
+- T716: P >= -eps is not proved; only exact sample inertia and a certified ratio
+  interval below 1.
+- T714: no uniqueness proof for the split bimodule.
+- T717: no derivation of N_g=3 without H_triality.
+- T718: no H1 channel inside Cl(0,7) on O.
+- P2-P6: no Session 22 transfer; T590-T592 completeness caveat unchanged.
+
+### Next task: 719 (priority queue in `NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`).
+N1-N6: none satisfied (36/36 not PASS). No physical Standard Model derived.

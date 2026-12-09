@@ -1,0 +1,78 @@
+{
+  "session": 22,
+  "input_head": "98a2e3f2fb567422d829b10702c3325ddd0cd193",
+  "gates_satisfied": {
+    "P1 CDT-DA/O": [],
+    "P2 CST-DA/O": [],
+    "P3 CFS-DA/O": [],
+    "P4 CDT-Two-Tier": [],
+    "P5 CST-Two-Tier": [],
+    "P6 CFS-Two-Tier": []
+  },
+  "summary": "No N1-N6 gate is satisfied on any path (36/36 not PASS). P1 advanced on N1, N3 and N4, and P4 on N1, through T714-T718. T716 is the only shared operation; T714/T715/T717/T718 are DA/O-only and are not transferred to Two-Tier. The sharp overlap constant c=1 is a CONJECTURE, not a proof.",
+  "paths": {
+    "P1 CDT-DA/O": {
+      "N1": "partial: native simplicial CDT carrier (S20); T491 exact pairwise identity d=2,4; T716 exact identity on the uniform-flux family and exact inertia P+eps PSD, with a certified ratio interval below 1; sharp c=1 is a CONJECTURE; no simplicial/uniform/continuum statement",
+      "N2": "partial (PROVED UNDER ASSUMPTIONS): complex-structure orbit selected by least G2-breaking (T441'); point is gauge (T442'); orientation a convention, NO-GO for any g2-built functional (T443)",
+      "N3": "partial: chiral protection forces the SM doublet pattern up to convention (T460); order zero needs a split bimodule (T476); T714 excludes the diagonal, exhibits a commuting split and derives the invariant form on nu; H6/H8 remain inputs; T718 proves H1 is NOT derivable from the octonion Cl(0,7) sector",
+      "N4": "partial (PROVED UNDER ASSUMPTIONS): anomaly variety = three planes (T507); neutral singlet selects a=3Q with e=-6Q, u=4Q, d=-2Q (T715); global form Z6, stable under removal of any single sector (T715); N_g not selected by the existing axioms (T717); Y_SM still requires H7 and the Majorana input",
+      "N5": "partial: Yukawa block M2(C) x 1_3 + M2(C) (T478), coefficients free; Majorana only nu nu at KO6 (T509); T714 identifies the unique invariant form on nu",
+      "N6": "partial: all anomalies cancel on Pi_SM; KO6 forced for odd N_g (T660); T717 proves the existing selection functionals are N_g-homogeneous, so N_g=3 is not selected; limiting action open"
+    },
+    "P2 CST-DA/O": {
+      "N1": "partial: exact causal-set carrier",
+      "N2": "open",
+      "N3": "partial: site-local grading iff height <= 2 (T551); U(2) fibres lift (T552); index is counting only (T553)",
+      "N4": "open; no Session 22 transfer",
+      "N5": "open; no Session 22 transfer",
+      "N6": "open; no Session 22 transfer"
+    },
+    "P3 CFS-DA/O": {
+      "N1": "partial: n=1 exact; n=2 split subclass (T374)",
+      "N2": "open",
+      "N3": "NO-GO for orientation selection by the CFS action (T571)",
+      "N4": "open; no Session 22 transfer",
+      "N5": "open; no Session 22 transfer",
+      "N6": "open; no Session 22 transfer"
+    },
+    "P4 CDT-Two-Tier": {
+      "N1": "shared CDT carrier + T491; T716 exact identity and sharp-constant CONJECTURE apply to the shared overlap layer",
+      "N2": "partial: Der = 26 = A_O + B_H + Z claimed (T590), no su(3); the native completeness check is restricted to the block-diagonal C/H-trivial ansatz and remains to be audited",
+      "N3": "open; T714/T718 are DA/O-only and are not transferred",
+      "N4": "NO-GO for su(3) by derivations of the full crossed product (T592), subject to the same ansatz caveat",
+      "N5": "open",
+      "N6": "open"
+    },
+    "P5 CST-Two-Tier": {
+      "N1": "partial: causal-set carrier",
+      "N2": "partial: fibre classification (S19/S20)",
+      "N3": "partial: shared T551-T553",
+      "N4": "open (T592 applies to the algebra)",
+      "N5": "open",
+      "N6": "open"
+    },
+    "P6 CFS-Two-Tier": {
+      "N1": "partial: shared CFS identities",
+      "N2": "open",
+      "N3": "NO-GO for orientation selection (T571, shared)",
+      "N4": "open (T592)",
+      "N5": "open",
+      "N6": "open"
+    }
+  },
+  "session22_operations_by_path": {
+    "T714 octonion-bimodule-order-zero-certificate": "P1 only (DA/O); not exposed on TwoTierFlow",
+    "T715 anomaly-global-form-neutral-singlet-certificate": "P1 only (DA/O); not exposed on TwoTierFlow",
+    "T716 cdt-overlap-sharp-constant-certificate": "shared P1/P4 (both facades); algebra-blind overlap identity, sharp constant a conjecture",
+    "T717 generation-triality-no-go-certificate": "P1 only (DA/O); not exposed on TwoTierFlow",
+    "T718 complex-octonion-clifford-h1-certificate": "P1 only (DA/O); not exposed on TwoTierFlow"
+  },
+  "grades": {
+    "P1": "P1 evidence grade unchanged: conditional synthesis T680 under H1-H8; no gate",
+    "P2": "P0/P1 partial carrier only",
+    "P3": "P0/P1 with orientation NO-GO",
+    "P4": "P1 partial (shared overlap), algebra status under caveat",
+    "P5": "P0/P1 partial",
+    "P6": "P0/P1 partial with orientation NO-GO"
+  }
+}
