@@ -185,6 +185,12 @@ EXTRA_TESTS = {
     "ResidueRing": "NativeResidueRingTest",
 }
 CONDITIONS = {
+    "cdt-foliation-compact-real-form-certificate": "CDT slice normal n (G-orthogonal to same-slice edges, future-oriented), induced B_G on Lambda*(E_v), Cartan form P_n=B_G Lambda(R_n), compact parts of Cl_R^0 and Cl_R^0 x span(1,L_u), native j=r(n) x sigma. Uses the line model span(1,u) checked on the actual octonions; the foliation is CDT data, the Q principle (commute with j) is an input (T749).",
+    "majorana-first-order-subalgebra-certificate": "SUPPLIED real symmetric 16x16 Majorana channel on V=T x O_u: KO-6/KO-0 compatibility, associative first-order subalgebra K_M={x: M pi_V(x)=pi_Vbar(x) M} for W_U and W_Q (with star closure) and Lie stabilisers. Maximality of K_M is an input principle; general higher-rank bound is EXACT_FINITE only (T750).",
+    "connes-order-zero-representation-classification": "Enumerates the 256 placements of the four simple summands of A+B on V+Vbar by native operators; unital faithful direct-sum representations and Connes order zero with J(v,w)=(conj w,conj v). Classification is within native-operator placements only (T755).",
+    "native-hypercharge-unimodularity-certificate": "Centre of u(K*_M) for the Segre channel (t-)x1: six-sector charges, linear anomaly and unimodularity subspaces, unique primitive ray when it exists, cubic check and Higgs fluctuation dimensions for fixed rational Yukawa blocks. Conditional on W, H2, pi_C and the K_M maximality principle (T756-T757).",
+    "octonion-unit-selector-orbit-certificate": "Supplied unit imaginary octonion u: G2 and so(4)_alpha fixed vectors, su3_u and envelope dimensions, orbit tangent dimensions, alpha parity and the actual RationalDixonZ2 relation U u = alpha(u) U. Shows no G2-equivariant selector; does not select u (T751).",
+    "cdt-layered-sphere-circle-euler-index": "Layered CDT triangulation of S^3 x S^1 (boundary-of-4-simplex slices, staircase prisms giving (4,1)/(3,2) types): f-vector, Euler characteristic, Kaehler-Dirac index and integral homology. Specific minimal triangulation; general statements are proved in the results document (T752-T753).",
     "cdt-simplex-vertex-gram": "Exact Gram matrix of the four edge vectors at one vertex of a CDT (4,1) or (3,2) simplex, spatial squared length 1 and supplied nonzero timelike squared length; simplex geometry only, no spinor, gauge or matter datum (T733).",
     "cdt-octonion-vertex-fibre-certificate": "Native vertex fibre Lambda*(edges) tensor O from a SUPPLIED nondegenerate Gram: commuting spin/taste Clifford actions, chirality locking on even forms, algebra dimensions, and octonion colour envelope/commutants for the SELECTED unit e7 (H2). Does not select the Gamma_deg sector, mirror-freeness or generations (T733-T734).",
     "pati-salam-majorana-stabilizer-certificate": "Stabiliser of a SUPPLIED rank-one symmetric form inside the native u(T+)+u(T-)+u(O_u) algebra on V=M tensor O_u: dimensions, neutrality, commutant and block-phase rank. Selecting the maximal-stabiliser orbit is hypothesis H6'; anomaly cancellation is still needed for the hypercharge ray (T736-T739).",
@@ -2272,6 +2278,12 @@ def record(identifier, owner, concept, paths, operation=None):
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
     if owner == "CCDRFinitePathAlgebra":
+        if operation and operation["id"].split(".")[-1] in (
+                "cdt-foliation-compact-real-form-certificate", "majorana-first-order-subalgebra-certificate",
+                "connes-order-zero-representation-classification", "native-hypercharge-unimodularity-certificate",
+                "octonion-unit-selector-orbit-certificate", "cdt-layered-sphere-circle-euler-index"):
+            tests += ["groupimp/src/test/java/mathematics/numbers/Task749PlusSession25Test.java", "tools/test_task749_plus_independent.py"]
+            paths += ["groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java", "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java"]
         if operation and operation["id"].split(".")[-1] in (
                 "cdt-simplex-vertex-gram", "cdt-octonion-vertex-fibre-certificate",
                 "pati-salam-majorana-stabilizer-certificate", "dixon-colour-conjugate-completion-certificate"):

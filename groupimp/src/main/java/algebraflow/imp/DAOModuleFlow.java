@@ -406,6 +406,30 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> patiSalamMajoranaStabilizerCertificate(ConcreteMathematics math,RationalVector phi) {
         return math.flow(math.finiteVectors,Collections.singletonList(phi)).performAlgebraTransfer("CCDRFinitePath.pati-salam-majorana-stabilizer-certificate");
     }
+    /** T749 (DA/O ONLY; also feeds T764/T768): compact real form from the CDT foliation, Cartan form P_n and native j=r(n) x sigma. */
+    public static IAlgebraFlow<RationalMatrix> cdtFoliationCompactRealFormCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-foliation-compact-real-form-certificate");
+    }
+    /** T750 (DA/O ONLY): associative first-order subalgebra K_M of a Majorana channel M (same-carrier Mat to Mat). */
+    public static IAlgebraFlow<RationalMatrix> majoranaFirstOrderSubalgebraCertificate(ConcreteMathematics math,RationalMatrix channel) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(channel)).performOneOperandOperation("CCDRFinitePath.majorana-first-order-subalgebra-certificate");
+    }
+    /** T755 (DA/O ONLY): classification of native unital faithful order-zero representations pi_C. */
+    public static IAlgebraFlow<RationalMatrix> connesOrderZeroRepresentationClassification(ConcreteMathematics math,RationalVector mode) {
+        return math.flow(math.finiteVectors,Collections.singletonList(mode)).performAlgebraTransfer("CCDRFinitePath.connes-order-zero-representation-classification");
+    }
+    /** T756/T757 (DA/O ONLY): charges, anomaly/unimodularity subspaces and Higgs fluctuation dimensions on K*_M. */
+    public static IAlgebraFlow<RationalMatrix> nativeHyperchargeUnimodularityCertificate(ConcreteMathematics math,RationalVector mode) {
+        return math.flow(math.finiteVectors,Collections.singletonList(mode)).performAlgebraTransfer("CCDRFinitePath.native-hypercharge-unimodularity-certificate");
+    }
+    /** T751 (shared octonion unit, P1 view): G2 / so(4)_alpha orbit data of a unit imaginary octonion. */
+    public static IAlgebraFlow<RationalMatrix> octonionUnitSelectorOrbitCertificate(ConcreteMathematics math,RationalVector unit) {
+        return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.octonion-unit-selector-orbit-certificate");
+    }
+    /** T752/T753 (CDT geometry, algebra independent): layered S^3 x S^1 CDT triangulation, Euler/KD index and homology. */
+    public static IAlgebraFlow<RationalMatrix> cdtLayeredSphereCircleEulerIndex(ConcreteMathematics math,RationalVector k) {
+        return math.flow(math.finiteVectors,Collections.singletonList(k)).performAlgebraTransfer("CCDRFinitePath.cdt-layered-sphere-circle-euler-index");
+    }
     /** T726: restricted labelled skew-support order reconstruction, shared linear algebra only. */
     public static IAlgebraFlow<RationalMatrix> labelledSkewOrder(ConcreteMathematics math,RationalMatrix input) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.labelled-skew-order");

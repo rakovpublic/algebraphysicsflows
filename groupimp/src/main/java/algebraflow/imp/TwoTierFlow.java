@@ -357,6 +357,14 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> dixonColourConjugateCompletionCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-colour-conjugate-completion-certificate");
     }
+    /** T751/T759 (shared octonion unit, Two-Tier view): alpha parity of u and the actual Dixon relation U u = alpha(u) U. */
+    public static IAlgebraFlow<RationalMatrix> octonionUnitSelectorOrbitCertificate(ConcreteMathematics math,RationalVector unit) {
+        return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.octonion-unit-selector-orbit-certificate");
+    }
+    /** T752/T753 (CDT geometry, algebra independent; P4 foundation): layered S^3 x S^1 CDT triangulation, Euler/KD index and homology. */
+    public static IAlgebraFlow<RationalMatrix> cdtLayeredSphereCircleEulerIndex(ConcreteMathematics math,RationalVector k) {
+        return math.flow(math.finiteVectors,Collections.singletonList(k)).performAlgebraTransfer("CCDRFinitePath.cdt-layered-sphere-circle-euler-index");
+    }
     /** T726: restricted labelled skew-support order reconstruction, algebra independent. */
     public static IAlgebraFlow<RationalMatrix> labelledSkewOrder(ConcreteMathematics math,RationalMatrix input) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.labelled-skew-order");

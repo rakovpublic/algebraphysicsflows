@@ -65,5 +65,11 @@
   "tools/sync_native_catalog.py": "9d60772f582a2c914b3152ded3622b75db360c96c93b5cb23ff9caa7e4a80de5",
   "tools/test_task733_plus_independent.py": "8966e7b848445fdb60c123b065da671ea463f6ca5d4d003f1ab0a29b391eebe6"
  },
- "note": "Passing tests do not prove theorems; mathematical statuses are in TASK733_PLUS_MATHEMATICAL_RESULTS.md."
+ "note": "Passing tests do not prove theorems; mathematical statuses are in TASK733_PLUS_MATHEMATICAL_RESULTS.md.",
+ "session25_provenance_update": {
+  "committed_as": "744a75986595b2916ede70ba5a977ee45e681108",
+  "tree": "a95ced9ec34973cbe037cdf5eaf22db13d111480",
+  "identical_to_working_tree_tested_here": true,
+  "note": "The Session 24 results above were obtained on a working tree byte-identical to commit 744a759 (input 8920636). Not CI. Session 25 reran the full suite on a pristine 744a759 worktree; see TASK749_PLUS_VERIFICATION_SUMMARY.json."
+ }
 }

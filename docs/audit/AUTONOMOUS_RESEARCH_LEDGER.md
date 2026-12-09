@@ -513,3 +513,26 @@ Live HEAD 89206364049bc3dc822efe4810c5fca99a9ef735 = f15b95c + Session23 delta c
 
 ### Completion
 0/36 N-gates PASS. No Standard Model derived. Next: T749.
+
+## Session 25 — Tasks 749– (input 744a759; uncommitted continuation)
+
+### Provenance
+Live HEAD 744a75986595b2916ede70ba5a977ee45e681108 ("upd", dmytro, tree a95ced9e) = 8920636 + Session 24 delta, byte-identical to the delivered Session 24 patch (hash-verified); Session 24 not reapplied. Session 24 input 8920636 vs current HEAD 744a recorded; Session 24 working-tree results were on identical tree content (not CI). All 46 truncated duplicates re-verified byte-identical; separate cleanup patch delivered, not applied. Toolchain: Java 17.0.21.1, Maven 3.9.11 at /tmp/ccdr-java-toolchain.
+
+### Mathematical work
+- T749 W: CDT foliation normal n is timelike on all 20 vertex types; Cartan form P_n = B_G Lambda(R_n) positive definite; P_n-compact part of Cl_R^0 tensor span(1,L_u) is u(2)+u(2) = u(T+)+u(T-): W_U derived (foliation, H2). No positive form invariant under spin(3,1) boosts (NO_GO without foliation). Native quaternionic j = r(n) x sigma, j^2=-q, gives W_Q = sp(1)+sp(1) under principle Q. Wick rotation is not the Cartan form. B_G has signature (8,8).
+- T750 H6': T736 Lie criterion ties rank one and rank two (audit correction). KO-6 forces chirality-pure Majorana (PROVED). Associative first-order subalgebra K_M: Segre singlet uniquely maximal on all tested families (32/30/24/24), giving K*_U = M2+C+C+M3, K*_Q = H+C+M3; maximality principle is an input; general bound OPEN.
+- T751 H2: no G2-equivariant selector (NO_GO); all outputs conjugate for different u, so H2 carries no content; Two-Tier alpha forces alpha-odd u for colour/anticolour, proof from U u = alpha(u) U.
+- T752/T753: KD zero modes = Betti numbers; S^3 x S^1 gives (1,1,0,1,1); 3 only if b1(Sigma)=2 inserted (NO_GO); native gradings have index chi = 0 (NO_GO); existing Ind=-Q overlap reused.
+- T754: P >= -1 always; conjecture unchanged (CONJECTURE).
+- T755: pi_C unique up to J-mirror among 256 native placements; pi_C and Sigma collapse to Sigma.
+- T756/T757: W_Q: A <=> unimodularity, ray (1,-3,4,-2,0,-6); W_U: unimodularity vacuous, A needed; nu neutral. Higgs fluctuations W_U 16/8, W_Q 8/4: single doublet iff W_Q and Y_C.
+- T758: P1 conditional partial derivation with reduced assumption set {foliation (native), Q, first-order maximality, Sigma, U-or-A, Y_C}; generations and index open.
+- T759/T761 (P4): coefficientwise-lift Leibniz defect a[D,sigma_g](b) tau gh for any twisted group/Hahn algebra; Dixon colour derivations = su3_u cap so(4)_alpha; finite action extends to completions. T760: Lambda x Dixon keeps nonassociativity in the Dixon factor and admits chiral weak (taste) + non-derivation colour; real structure OPEN.
+- T762 (P2): order-native symmetric forms have non-uniform signatures (EXACT_FINITE). T764 (P3): (8,8) spin space with Cl x Cl attains n=8; minimiser OPEN. T768 CDT->CFS fibre map. Other swaps and T763/T765 not advanced.
+
+### Implementation and verification
+Six registered operations in FiniteAlgebraFieldAction/CCDRFinitePathAlgebra with DAOModuleFlow/TwoTierFlow facades; Task749PlusSession25Test (7 tests) through typed flows; independent Fraction controls tools/session25_controls.py and test_task749_plus_independent.py (9 tests). One development failure (Smith-form work budget in the Betti computation) fixed by rational boundary ranks. Final counts in TASK749_PLUS_VERIFICATION_SUMMARY.json. No CI claimed.
+
+### Completion
+0/36 N-gates PASS. No Standard Model derived. Next: T750-general (first-order maximality bound), then T752 alternative multi-fibre mechanisms, T753 simplicial overlap, T754, T759 full classification, T760 real structure, T763/T765 and swaps.

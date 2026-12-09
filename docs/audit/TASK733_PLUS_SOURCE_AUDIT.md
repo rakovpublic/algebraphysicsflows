@@ -23,3 +23,6 @@
 
 ## Independent controls
 `tools/session24_core.py` (Fraction linear algebra, Cayley–Dickson), `session24_cdt_fibre.py`, `session24_majorana.py` (sympy QQ_I) and `session24_dixon.py` (independent Dixon Z2 product) share no Java code. Tests: `tools/test_task733_plus_independent.py`.
+
+## Session 25 provenance note (appended; historical text above unchanged)
+The Session 24 working-tree patch described above as "uncommitted against 8920636" is now committed as `744a75986595b2916ede70ba5a977ee45e681108` (tree `a95ced9e…`, byte-identical to 8920636 + the delivered Session 24 patch). Input commit of Session 24: `8920636`; current branch HEAD at the start of Session 25: `744a759`. The 46 duplicates were re-verified byte-identical in Session 25; a separate cleanup patch is provided (see `TASK749_PLUS_SOURCE_AUDIT.md`).

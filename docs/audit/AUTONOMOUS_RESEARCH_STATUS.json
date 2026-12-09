@@ -1,15 +1,15 @@
 {
  "task_range": [
-  733,
-  748
+  749,
+  777
  ],
- "last_completed_task": 748,
- "next_task": 749,
- "input_head": "89206364049bc3dc822efe4810c5fca99a9ef735",
+ "last_completed_task": 777,
+ "next_task": 778,
+ "input_head": "744a75986595b2916ede70ba5a977ee45e681108",
  "branch": "ccdr-derivation-audit",
- "committed_head": "89206364049bc3dc822efe4810c5fca99a9ef735",
- "working_tree": "Uncommitted Session24 continuation against 89206364 (which already contains Session23, committed under placeholder identity). No reapplication, commit, push or history rewrite. 46 truncated-name duplicate files in 89206364 reported, not deleted.",
- "verification": "TASK733_PLUS_VERIFICATION_SUMMARY.json",
+ "committed_head": "744a75986595b2916ede70ba5a977ee45e681108",
+ "working_tree": "Uncommitted Session25 continuation against 744a759 (= 8920636 + Session24, committed verbatim by dmytro). No reapplication, commit, push or history rewrite. 46 truncated-name duplicates re-verified byte-identical; separate cleanup patch, not applied.",
+ "verification": "TASK749_PLUS_VERIFICATION_SUMMARY.json",
  "final_local_verification": {
   "actual_checkout_maven_clean_verify_exit_code": 0,
   "maven_tests": 1666,
@@ -29,8 +29,8 @@
   "frozen_source_resource_tool_hashes_matched": 751,
   "CI": "NOT VERIFIED"
  },
- "manifest": "TASK733_PLUS_CHANGED_FILES.txt",
- "proofs": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+ "manifest": "TASK749_PLUS_CHANGED_FILES.txt",
+ "proofs": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
  "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
  "physical_SM_derived": false,
  "six_physical_paths": {
@@ -42,36 +42,59 @@
   "P6": "OPEN"
  },
  "historical_previous_status": {
-  "session": 23,
-  "task_range": [
-   719,
-   732
-  ],
-  "last_completed_task": 732
+  "session24": {
+   "session": 24,
+   "task_range": [
+    733,
+    748
+   ],
+   "last_completed_task": 748,
+   "next_task": 749,
+   "input_head": "89206364049bc3dc822efe4810c5fca99a9ef735",
+   "committed_head": "89206364049bc3dc822efe4810c5fca99a9ef735",
+   "working_tree": "Uncommitted Session24 continuation against 89206364 (which already contains Session23, committed under placeholder identity). No reapplication, commit, push or history rewrite. 46 truncated-name duplicate files in 89206364 reported, not deleted.",
+   "verification": "TASK733_PLUS_VERIFICATION_SUMMARY.json",
+   "manifest": "TASK733_PLUS_CHANGED_FILES.txt",
+   "proofs": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "task_completion_scope": "T733-T741,T744-T748 executed at stated scopes; T742 not advanced; T743 partial."
+  },
+  "older": {
+   "session": 23,
+   "task_range": [
+    719,
+    732
+   ],
+   "last_completed_task": 732
+  }
  },
  "pending_tasks": [
-  749,
-  750
+  "T750-general: prove dim K_M < 32 for every symmetric M other than the Segre singlet (or find a counterexample)",
+  "T752: other multi-fibre generation mechanisms (free C3 actions, non-product topologies)",
+  "T753: simplicial Ginsparg-Wilson overlap on CDT with locality",
+  "T754: c=1 overlap inequality for eps<1",
+  "T759: classification of all su(3) module actions on Dixon completions",
+  "T760: real structure / order zero / first order on Lambda x Dixon",
+  "T763: CST-native carrier for the Two-Tier algebra",
+  "T765: CFS spin space carrying the Dixon module",
+  "Swaps T766, T767, T769-T773, T775, T776"
  ],
- "six_path_matrix": "TASK733_PLUS_SIX_PATH_MATRIX.json",
- "six_by_layer_matrix": "TASK733_PLUS_SIX_BY_LAYER_MATRIX.json",
- "proof_graph": "TASK733_PLUS_PROOF_DEPENDENCIES.json",
- "substitution_graph": "TASK733_PLUS_SUBSTITUTION_GRAPH.json",
- "source_audit": "TASK733_PLUS_SOURCE_AUDIT.md",
- "previous_session": "SESSION23_REPORT_Tasks719_PLUS.md",
- "open_carry_over": [
-  "H2 colour unit selection",
-  "W compact real form",
-  "H6prime minimal-orbit Majorana",
-  "pi_C order-zero representation",
-  "Sigma mirror sector",
-  "A anomaly cancellation",
-  "generation multiplicity (single-fibre NO-GO)",
-  "nonzero chiral index / T742 c=1 / T743 overlap",
-  "single Higgs doublet",
-  "13 construction swaps and 4 foundation edges not advanced"
- ],
- "session": 24,
+ "six_path_matrix": "TASK749_PLUS_SIX_PATH_MATRIX.json",
+ "six_by_layer_matrix": "TASK749_PLUS_SIX_BY_LAYER_MATRIX.json",
+ "proof_graph": "TASK749_PLUS_PROOF_DEPENDENCIES.json",
+ "substitution_graph": "TASK749_PLUS_SUBSTITUTION_GRAPH.json",
+ "source_audit": "TASK749_PLUS_SOURCE_AUDIT.md",
+ "previous_session": "SESSION24_REPORT_Tasks733_PLUS.md",
+ "open_carry_over": {
+  "Q": "quaternionic-commutation principle for W_Q",
+  "first_order_maximality": "replaces H6prime; general bound OPEN",
+  "Sigma": "mirror choice (pi_C derived up to it)",
+  "A_or_U": "A in W_U; U (equivalent to A) in W_Q",
+  "Y_C": "single Higgs doublet alignment",
+  "N3gen": "NO_GO single fibre and KD zero modes on Sigma x S^1",
+  "index": "native gradings give zero index; simplicial overlap OPEN",
+  "T754": "CONJECTURE"
+ },
+ "session": 25,
  "session21_new_operations": [
   "octonion-complex-structure-selection-certificate",
   "octonion-chiral-protection-hypercharge-certificate",
@@ -96,11 +119,19 @@
   "octonion-opposite-clifford-certificate",
   "labelled-skew-order"
  ],
- "task_completion_scope": "T733-T741,T744-T748 executed at stated scopes; T742 not advanced; T743 partial.",
+ "task_completion_scope": "T749-T753, T755-T762, T764, T768, T774, T777 executed at stated scopes; T754 only the P>=-1 lemma; T763, T765 and the remaining swap edges (T766, T767, T769-T773, T775, T776) not advanced.",
  "session24_new_operations": [
   "cdt-simplex-vertex-gram",
   "cdt-octonion-vertex-fibre-certificate",
   "pati-salam-majorana-stabilizer-certificate",
   "dixon-colour-conjugate-completion-certificate"
+ ],
+ "session25_new_operations": [
+  "cdt-foliation-compact-real-form-certificate",
+  "majorana-first-order-subalgebra-certificate",
+  "connes-order-zero-representation-classification",
+  "native-hypercharge-unimodularity-certificate",
+  "octonion-unit-selector-orbit-certificate",
+  "cdt-layered-sphere-circle-euler-index"
  ]
 }

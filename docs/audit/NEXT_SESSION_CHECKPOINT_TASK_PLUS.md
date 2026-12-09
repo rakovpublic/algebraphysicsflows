@@ -1,3 +1,35 @@
+# Session 25 checkpoint — continue at Task 778 (carry-over first)
+
+## Provenance
+Branch `ccdr-derivation-audit`, input/committed HEAD `744a75986595b2916ede70ba5a977ee45e681108` (= 8920636 + Session 24 verbatim, author dmytro). Session 25 is an uncommitted working-tree patch against 744a759. No commit or push, nothing reapplied. The 46 truncated duplicates are verified byte-identical; the separate `cleanup_46_truncated_duplicates.patch` was not applied. Re-read the live branch before applying anything.
+
+## Last task range: T749–T777 (scopes in `AUTONOMOUS_RESEARCH_STATUS.json`). Next: carry-over below, then **T778**.
+
+### Strongest results (`TASK749_PLUS_MATHEMATICAL_RESULTS.md`)
+- T749: W_U derived from the CDT foliation (Cartan form P_n positive on all vertex types). No compact form exists without a timelike choice. Native quaternionic j = r(n)⊗σ. W_Q needs principle Q.
+- T750: T736 rank-one presupposition exposed. KO-6 forces chirality purity. First-order maximality selects the Segre singlet on all tested families: K*_U = M2+C+C+M3, K*_Q = H+C+M3. The general bound is OPEN.
+- T751: H2 carries no content (conjugacy), and no selector exists. Two-Tier colour/anticolour forces an α-odd u (proved from U u = α(u) U).
+- T752/T753: no native N=3 from KD zero modes on Σ×S¹. Native gradings have index 0.
+- T755: π_C is unique up to the J-mirror, so π_C and Σ reduce to Σ.
+- T756/T757: in W_Q, A ⇔ unimodularity. A single Higgs doublet arises iff W_Q + Y_C.
+- T759–T761: the coefficientwise-lift defect theorem. Λ⊗Dixon gives a chiral weak action (taste) together with non-derivation colour.
+- T762: CST order forms have non-uniform signatures. T764: the algebraic (8,8) spin space attains n=8.
+
+### Remaining inputs on P1
+Q, first-order maximality (general bound), Σ, A (W_U) or U (W_Q), Y_C, generation multiplicity, nonzero index.
+
+### Next tasks (in order)
+1. T750-general: prove dim K_M < 32 for all symmetric M ≠ Segre singlet, or refute.
+2. T752: other multi-fibre generation mechanisms (free C3 actions, non-product spatial topologies).
+3. T753: a simplicial Ginsparg–Wilson overlap on CDT with proved locality.
+4. T754: c=1 inequality for ε<1.
+5. T759: full classification of su(3) module actions on Dixon completions. T760: real structure, order zero and first order on Λ⊗Dixon.
+6. T763, T765, and the remaining swap edges T766, T767, T769–T773, T775, T776.
+
+0/36 N-gates PASS. No Standard Model derived.
+
+---
+## Previous checkpoint (Session 24)
 # Session 24 checkpoint — continue at Task 749
 
 ## Provenance

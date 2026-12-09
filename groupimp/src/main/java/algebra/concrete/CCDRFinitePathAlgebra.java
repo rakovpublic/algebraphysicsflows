@@ -427,6 +427,24 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd octonion unit 4..7, quaternion unit 1..3]");
             return mathematics.topology.FiniteAlgebraFieldAction.dixonColourConjugateCompletionCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
         });
+        unary("cdt-foliation-compact-real-form-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [kind 41|32, vertex 0..4, timelike squared length]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtFoliationCompactRealFormCertificate(task114Int(v.get(0)),task114Int(v.get(1)),v.get(2));
+        });
+        unary("majorana-first-order-subalgebra-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::majoranaFirstOrderSubalgebraCertificate);
+        unary("connes-order-zero-representation-classification",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [mode 0 (M2+M2) | 1 (H+H)]");
+            return mathematics.topology.FiniteAlgebraFieldAction.connesOrderZeroRepresentationClassification(task114Int(v.get(0)));
+        });
+        unary("native-hypercharge-unimodularity-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [mode 0 (W_U) | 1 (W_Q)]");
+            return mathematics.topology.FiniteAlgebraFieldAction.nativeHyperchargeUnimodularityCertificate(task114Int(v.get(0)));
+        });
+        unary("octonion-unit-selector-orbit-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionUnitSelectorOrbitCertificate);
+        unary("cdt-layered-sphere-circle-euler-index",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [number of time slices k, 3..8]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtLayeredSphereCircleEulerIndex(task114Int(v.get(0)));
+        });
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);
