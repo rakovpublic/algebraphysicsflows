@@ -25415,7 +25415,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -25486,7 +25487,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -25557,7 +25559,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -102237,6 +102240,354 @@
       "runtime_operation_id": "CCDRFinitePath.dixon-module-axiom-commutant-certificate",
       "runtime_catalog": "ConcreteMathematics",
       "legacy_operation_name": "CCDRFinitePath.dixon-module-axiom-commutant-certificate",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.two-tier-dixon-real-structure-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.two-tier-dixon-real-structure-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Vec(Q) -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.two-tier-dixon-real-structure-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "Actual RationalDixonZ2 product (T789, Two-Tier ONLY): nucleus/centre dimensions from the exact basis associator table, the native *-anti-automorphisms and their colour non-equivariance, the colour-equivariant antilinear involutions Y1=kappa o coefficientwise conjugation and Y3=Y1 o theta, KO-6 signs for Gamma=R_U, J=Y3, order zero of R(N), chiral weak R(ImH P+), and the chirality-projector lemma (R(P+) in A and J Gamma=-Gamma J force every odd first-order D to vanish). Lambda-factor KO signs for J=r_s x Y3 with a CHOSEN spacelike edge s. No Standard Model content is derived."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+        "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/Task789PlusSession27Test.java",
+        "tools/test_task789_plus_independent.py",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-08",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.two-tier-dixon-real-structure-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.two-tier-dixon-real-structure-certificate",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.dixon-hahn-completion-commutant-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.dixon-hahn-completion-commutant-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Vec(Q) -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.dixon-hahn-completion-commutant-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "T790 (Two-Tier ONLY): the T788 module-axiom commutant on a degree window of D((G;sigma,tau)) for sigma trivial, alpha-parity or quaternion Ad(i): degreewise commutant K*64, right-translation equivariant commutant M8(R), two-sided commutant M8(R) or (alpha twist) M4(R)+M4(R), where no nontrivial real su(3) action survives. Finite windows only; the completion theorem is proved in TASK789_PLUS_MATHEMATICAL_RESULTS.md."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+        "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/Task789PlusSession27Test.java",
+        "tools/test_task789_plus_independent.py",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-08",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.dixon-hahn-completion-commutant-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.dixon-hahn-completion-commutant-certificate",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.simplicial-euler-overlap-index-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.simplicial-euler-overlap-index-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Vec(Q) -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.simplicial-euler-overlap-index-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "T785.2 (shared CDT kernel): exact Q(i) Hermitian inertia of H=gamma(iD+W-m) for the U(1)-twisted simplicial Kaehler-Dirac operator with Euler grading gamma=(-1)^deg on the octahedron or a triangulated torus, Gaussian-rational links, W=D^2 or the non-D-commuting twisted Hodge Laplacian. Smooth links give index chi(K); rough links can give other values. Not a flux-proportional chiral index."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+        "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/Task789PlusSession27Test.java",
+        "tools/test_task789_plus_independent.py",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-08",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.simplicial-euler-overlap-index-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.simplicial-euler-overlap-index-certificate",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.cdt-simplex-local-symmetry-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.cdt-simplex-local-symmetry-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Vec(Q) -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.cdt-simplex-local-symmetry-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs.",
+        "T820 (shared CDT geometry, crystallography-assisted): slice- and Gram-preserving automorphism group of a CDT 4-simplex at a vertex acting on the edge space E_v, invariant vectors, invariant symmetric forms, the slice-normal test for a unique invariant line and Lambda^k invariant dimensions. The group acts trivially on the octonion factor."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+        "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/Task789PlusSession27Test.java",
+        "tools/test_task789_plus_independent.py",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-08",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.cdt-simplex-local-symmetry-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.cdt-simplex-local-symmetry-certificate",
       "legacy_operation_interface": "ITransferOperation"
     },
     {
@@ -200827,7 +201178,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -200903,7 +201255,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -200979,7 +201332,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201055,7 +201409,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201131,7 +201486,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201207,7 +201563,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201283,7 +201640,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201359,7 +201717,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201435,7 +201794,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201511,7 +201871,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201587,7 +201948,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201664,7 +202026,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201740,7 +202103,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201816,7 +202180,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201892,7 +202257,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -201968,7 +202334,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202044,7 +202411,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202120,7 +202488,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202196,7 +202565,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202272,7 +202642,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202348,7 +202719,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202424,7 +202796,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202500,7 +202873,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202577,7 +202951,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202653,7 +203028,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202729,7 +203105,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202805,7 +203182,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202881,7 +203259,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -202957,7 +203336,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203033,7 +203413,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203109,7 +203490,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203185,7 +203567,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203261,7 +203644,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203337,7 +203721,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203413,7 +203798,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203489,7 +203875,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203565,7 +203952,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203641,7 +204029,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203717,7 +204106,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203793,7 +204183,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203869,7 +204260,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -203945,7 +204337,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204021,7 +204414,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204097,7 +204491,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204173,7 +204568,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204249,7 +204645,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204326,7 +204723,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204403,7 +204801,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204479,7 +204878,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204555,7 +204955,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204631,7 +205032,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204708,7 +205110,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204785,7 +205188,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204862,7 +205266,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -204939,7 +205344,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205016,7 +205422,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205093,7 +205500,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205170,7 +205578,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205247,7 +205656,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205324,7 +205734,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205401,7 +205812,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205478,7 +205890,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205555,7 +205968,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205632,7 +206046,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205709,7 +206124,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205786,7 +206202,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205863,7 +206280,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -205940,7 +206358,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206018,7 +206437,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206095,7 +206515,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206172,7 +206593,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206249,7 +206671,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206326,7 +206749,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206403,7 +206827,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206481,7 +206906,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206559,7 +206985,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206636,7 +207063,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206713,7 +207141,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206790,7 +207219,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206868,7 +207298,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -206946,7 +207377,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207023,7 +207455,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207100,7 +207533,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207178,7 +207612,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207255,7 +207690,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207332,7 +207768,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207410,7 +207847,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207487,7 +207925,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207564,7 +208003,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207641,7 +208081,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207718,7 +208159,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207795,7 +208237,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207873,7 +208316,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -207950,7 +208394,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208028,7 +208473,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208105,7 +208551,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208184,7 +208631,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208261,7 +208709,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208339,7 +208788,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208416,7 +208866,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208494,7 +208945,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208571,7 +209023,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208648,7 +209101,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208725,7 +209179,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208802,7 +209257,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208879,7 +209335,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -208956,7 +209413,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209033,7 +209491,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209110,7 +209569,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209187,7 +209647,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209264,7 +209725,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209341,7 +209803,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209418,7 +209881,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209495,7 +209959,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209572,7 +210037,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209649,7 +210115,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209727,7 +210194,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209804,7 +210272,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209881,7 +210350,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -209958,7 +210428,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210035,7 +210506,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210112,7 +210584,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210189,7 +210662,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210266,7 +210740,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210343,7 +210818,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210420,7 +210896,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210497,7 +210974,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210574,7 +211052,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210651,7 +211130,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210728,7 +211208,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210805,7 +211286,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210883,7 +211365,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -210960,7 +211443,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211037,7 +211521,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211114,7 +211599,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211191,7 +211677,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211269,7 +211756,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211346,7 +211834,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211423,7 +211912,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211500,7 +211990,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211577,7 +212068,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211654,7 +212146,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211731,7 +212224,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211809,7 +212303,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211886,7 +212381,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -211963,7 +212459,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212040,7 +212537,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212117,7 +212615,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212194,7 +212693,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212271,7 +212771,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212348,7 +212849,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212425,7 +212927,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212502,7 +213005,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212579,7 +213083,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212656,7 +213161,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212733,7 +213239,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212810,7 +213317,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212887,7 +213395,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -212964,7 +213473,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213041,7 +213551,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213118,7 +213629,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213195,7 +213707,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213272,7 +213785,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213349,7 +213863,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213426,7 +213941,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213503,7 +214019,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213580,7 +214097,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213657,7 +214175,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213734,7 +214253,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213812,7 +214332,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213889,7 +214410,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -213966,7 +214488,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214043,7 +214566,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214120,7 +214644,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214197,7 +214722,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214274,7 +214800,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214351,7 +214878,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214428,7 +214956,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214505,7 +215034,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214582,7 +215112,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214659,7 +215190,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214736,7 +215268,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214813,7 +215346,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214890,7 +215424,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -214967,7 +215502,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215045,7 +215581,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215122,7 +215659,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215199,7 +215737,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215276,7 +215815,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215353,7 +215893,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215430,7 +215971,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215507,7 +216049,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215584,7 +216127,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215661,7 +216205,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215738,7 +216283,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215815,7 +216361,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215892,7 +216439,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -215969,7 +216517,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216046,7 +216595,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216123,7 +216673,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216200,7 +216751,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216277,7 +216829,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216354,7 +216907,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216431,7 +216985,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216508,7 +217063,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216585,7 +217141,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216662,7 +217219,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216739,7 +217297,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216816,7 +217375,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -216893,7 +217453,8 @@
       "tests": [
         "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
         "groupimp/src/test/java/mathematics/crystallography/CrystallographyNativeTest.java",
-        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java"
+        "groupimp/src/test/java/mathematics/crystallography/CrystallographyExactTest.java",
+        "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java"
       ],
       "machine_tested": true,
       "human_review_status": "UNREVIEWED",
@@ -220634,6 +221195,7 @@
         "CCDRFinitePath.cdt-overlap-sign-enclosure-certificate",
         "CCDRFinitePath.cdt-quaternionic-structure-full-carrier-audit",
         "CCDRFinitePath.cdt-range-chirality-certificate",
+        "CCDRFinitePath.cdt-simplex-local-symmetry-certificate",
         "CCDRFinitePath.cdt-simplex-vertex-gram",
         "CCDRFinitePath.cdt-simplicial-frame-overlap-certificate",
         "CCDRFinitePath.cdt-typed-fibre-index",
@@ -220671,6 +221233,7 @@
         "CCDRFinitePath.cubical-simplicial-kahler-dirac-certificate",
         "CCDRFinitePath.dixon-colour-conjugate-completion-certificate",
         "CCDRFinitePath.dixon-extended-spin-profile",
+        "CCDRFinitePath.dixon-hahn-completion-commutant-certificate",
         "CCDRFinitePath.dixon-module-axiom-commutant-certificate",
         "CCDRFinitePath.finite-z2-gft-quartic-frg",
         "CCDRFinitePath.finite-z2-gft-sextic-frg",
@@ -220695,9 +221258,11 @@
         "CCDRFinitePath.pachner-index-law",
         "CCDRFinitePath.pati-salam-majorana-stabilizer-certificate",
         "CCDRFinitePath.rg-step",
+        "CCDRFinitePath.simplicial-euler-overlap-index-certificate",
         "CCDRFinitePath.simplicial-wilson-trace-certificate",
         "CCDRFinitePath.six-sector-continuous-kernel",
         "CCDRFinitePath.two-tier-crossed-derivation-certificate",
+        "CCDRFinitePath.two-tier-dixon-real-structure-certificate",
         "CCDRFinitePath.two-tier-full-derivation-certificate",
         "CCDRFinitePath.wilson-ordering-average-certificate",
         "DixonZ2(Q).from-vector",
@@ -220883,6 +221448,7 @@
         "CCDRFinitePath.cdt-overlap-sign-enclosure-certificate",
         "CCDRFinitePath.cdt-quaternionic-structure-full-carrier-audit",
         "CCDRFinitePath.cdt-range-chirality-certificate",
+        "CCDRFinitePath.cdt-simplex-local-symmetry-certificate",
         "CCDRFinitePath.cdt-simplex-vertex-gram",
         "CCDRFinitePath.cdt-simplicial-frame-overlap-certificate",
         "CCDRFinitePath.cdt-typed-fibre-index",
@@ -220951,6 +221517,7 @@
         "CCDRFinitePath.dixon-extended-clifford-certificate",
         "CCDRFinitePath.dixon-extended-clifford-frame",
         "CCDRFinitePath.dixon-extended-spin-profile",
+        "CCDRFinitePath.dixon-hahn-completion-commutant-certificate",
         "CCDRFinitePath.dixon-hermitian-clique-profile",
         "CCDRFinitePath.dixon-module-axiom-commutant-certificate",
         "CCDRFinitePath.dixon-nine-frame-kkt-certificate",
@@ -221019,6 +221586,7 @@
         "CCDRFinitePath.semisimple-odd-intertwiner-rank",
         "CCDRFinitePath.semisimple-odd-scalar-channels",
         "CCDRFinitePath.semisimple-restricted-anomaly-coefficients",
+        "CCDRFinitePath.simplicial-euler-overlap-index-certificate",
         "CCDRFinitePath.simplicial-wilson-trace-certificate",
         "CCDRFinitePath.six-sector-anomaly-polynomial",
         "CCDRFinitePath.six-sector-continuous-kernel",
@@ -221028,6 +221596,7 @@
         "CCDRFinitePath.strip-transfer",
         "CCDRFinitePath.strip-two-step-tail-bounds",
         "CCDRFinitePath.two-tier-crossed-derivation-certificate",
+        "CCDRFinitePath.two-tier-dixon-real-structure-certificate",
         "CCDRFinitePath.two-tier-full-derivation-certificate",
         "CCDRFinitePath.wilson-ordering-average-certificate",
         "DAOJointModule.commutant",

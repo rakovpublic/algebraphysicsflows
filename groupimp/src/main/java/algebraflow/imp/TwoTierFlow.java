@@ -377,4 +377,20 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> cdtOverlapSharpConstantCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-sharp-constant-certificate");
     }
+    /** T789 (Two-Tier ONLY): real structure, grading, order zero and the chirality-projector first-order lemma on the actual Dixon carrier. */
+    public static IAlgebraFlow<RationalMatrix> twoTierDixonRealStructureCertificate(ConcreteMathematics math,RationalVector unit) {
+        return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.two-tier-dixon-real-structure-certificate");
+    }
+    /** T790 (Two-Tier ONLY): T788 module-axiom commutant on a degree window of the twisted Hahn completion D((G;sigma,tau)). */
+    public static IAlgebraFlow<RationalMatrix> dixonHahnCompletionCommutantCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-hahn-completion-commutant-certificate");
+    }
+    /** T785.2 (shared CDT kernel): exact overlap index of the Euler-graded twisted Kaehler-Dirac operator with a non-D-commuting Wilson term. */
+    public static IAlgebraFlow<RationalMatrix> simplicialEulerOverlapIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-euler-overlap-index-certificate");
+    }
+    /** T820 (shared CDT geometry): local simplex automorphism group, invariant edge vectors and Lambda^k invariants. */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplexLocalSymmetryCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-local-symmetry-certificate");
+    }
 }

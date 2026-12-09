@@ -455,6 +455,23 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd octonion unit 4..7]");
             return mathematics.topology.FiniteAlgebraFieldAction.dixonModuleAxiomCommutantCertificate(task114Int(v.get(0)));
         });
+        // Session 27 (T785, T789, T790, T820)
+        unary("two-tier-dixon-real-structure-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd octonion unit 4..7]");
+            return mathematics.topology.FiniteAlgebraFieldAction.twoTierDixonRealStructureCertificate(task114Int(v.get(0)));
+        });
+        unary("dixon-hahn-completion-commutant-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd unit 4..7, twist mode 0..2, window 1..64]");
+            return mathematics.topology.FiniteAlgebraFieldAction.dixonHahnCompletionCommutantCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)));
+        });
+        unary("simplicial-euler-overlap-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [surface 0..2, seed, roughness -1|0|>=2, mass>0, wilson 0|1]");
+            return mathematics.topology.FiniteAlgebraFieldAction.simplicialEulerOverlapIndexCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),v.get(3),task114Int(v.get(4)));
+        });
+        unary("cdt-simplex-local-symmetry-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [kind 41|32, vertex 0..4, timelike squared length t2]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtSimplexLocalSymmetryCertificate(task114Int(v.get(0)),task114Int(v.get(1)),v.get(2));
+        });
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

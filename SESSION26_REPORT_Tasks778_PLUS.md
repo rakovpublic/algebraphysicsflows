@@ -1,5 +1,8 @@
 # Session 26 report — Tasks T778– (CCDR → SM, six paths)
 
+> **Provenance update (Session 27, 2026-12-09):** Session 26's input was `affd741`. Its changes, together with the separately developed crystallography domain, are committed in `578afe81c340fad25239e8efc453500bdbb31beb` (parent `affd741`, tree `11e0dcd`, author placeholder `Your Name <you@example.com>`, unsigned). The Session 26 test count (1683) predates crystallography; Session 27 re-ran a baseline on a pristine copy of 578afe8. CI not verified. Historical text below is unchanged.
+
+
 ## 1. Branch and HEAD
 - Branch `ccdr-derivation-audit`; start HEAD = live ref `affd74188a42c7ca7c574fd5e528fdf97a10ad54` (expected value confirmed). End HEAD: unchanged (no commit, no push). Session 26 = uncommitted working tree on `affd741`, delivered as `SESSION26_delta_against_affd741.patch.txt`.
 

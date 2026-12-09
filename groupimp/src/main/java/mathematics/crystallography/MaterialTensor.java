@@ -59,7 +59,10 @@ public final class MaterialTensor implements Serializable {
     /** Tensor transformed by x -> W x (W invertible rational); the frame metric becomes W^-T G W^-1. */
     public MaterialTensor transform(RationalMatrix w) { Rational[][] m=Cx.arr(w); Cx.requireSquare(m,3,"transformation"); Rational[][] wi=Cx.inv(m);
         return new MaterialTensor(kind,Cx.mul(Cx.mul(Cx.t(wi),metric),wi),Cx.mul(actionMatrix(m),c),null); }
-    public boolean isInvariantUnder(PointGroup g) { for(Rational[][] w:g.els()) if(!Arrays.equals(Cx.mul(actionMatrix(w),c),c)) return false; return true; }
+    /** True iff g preserves the frame metric and fixes the tensor. Session 27 (T818): a group that does not preserve the frame
+     * metric is not a symmetry of the frame, consistent with symmetrize/invariantBasis (which reject it); the predicate stays total
+     * and returns false instead of reporting a merely formal coordinate invariance. */
+    public boolean isInvariantUnder(PointGroup g) { if(!g.preservesMetric(Lattice.of(metric))) return false; for(Rational[][] w:g.els()) if(!Arrays.equals(Cx.mul(actionMatrix(w),c),c)) return false; return true; }
     /** Reynolds projection (1/|G|) sum_g g.T onto the invariant subspace. */
     public MaterialTensor symmetrize(PointGroup g) { checkGroup(g); Rational[] s=new Rational[c.length]; Arrays.fill(s,Rational.ZERO); for(Rational[][] w:g.els()) s=Cx.add(s,Cx.mul(actionMatrix(w),c)); return new MaterialTensor(kind,metric,Cx.scale(s,Rational.of(1,g.order())),null); }
     private void checkGroup(PointGroup g) { if(!g.preservesMetric(Lattice.of(metric))) throw MathFailure.undefined("point group does not preserve the frame metric"); }

@@ -466,4 +466,12 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> complexOctonionCliffordH1Certificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.complex-octonion-clifford-h1-certificate");
     }
+    /** T785.2 (shared CDT kernel): exact overlap index of the Euler-graded twisted Kaehler-Dirac operator with a non-D-commuting Wilson term. */
+    public static IAlgebraFlow<RationalMatrix> simplicialEulerOverlapIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-euler-overlap-index-certificate");
+    }
+    /** T820 (shared CDT geometry): local simplex automorphism group, invariant edge vectors and Lambda^k invariants. */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplexLocalSymmetryCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-local-symmetry-certificate");
+    }
 }

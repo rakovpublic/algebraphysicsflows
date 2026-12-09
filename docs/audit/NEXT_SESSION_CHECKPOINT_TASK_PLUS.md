@@ -1,3 +1,30 @@
+# Next session checkpoint — after Session 27 (resume at T826)
+
+Branch `ccdr-derivation-audit`, input/committed HEAD `578afe81c340fad25239e8efc453500bdbb31beb` (= affd741 + Session 26 + crystallography; placeholder author; unsigned). Session 27 is an uncommitted working-tree patch against 578afe8 (`SESSION27_delta_against_578afe8.patch.txt`). No commit or push. CI not verified.
+
+Done in Session 27 (T789–T825; see `TASK789_PLUS_MATHEMATICAL_RESULTS.md`):
+* T789: nucleus C⊗H⊗⟨1,U⟩; J = Y3 colour-equivariant KO-6; D-only first-order trivial (lemma); Λ⊗D datum PUA, colour-vectorlike.
+* T790: completion commutant M8(R) / M4⊕M4.
+* T785: index Q-independent; ω_L + frame gluing missing.
+* T786: c = 1 sharp numerically.
+* T780, T781, T784 closed as scoped results.
+* T791–T794.
+* 22 swaps T795–T816.
+* Crystallography audit with 2 fixes; T819 NO_GO; T820 apex normal.
+
+Resume order:
+1. **T826** — CST-native Lorentzian fibre (P2/P5) so that T779–T783 and T789.5 transfer.
+2. T827 — simplicial spin-frame gluing and an ω_L overlap with a Q-dependent index on S²/T² and on layered S³×S¹.
+3. T828 — exact proof of c = 1 (T786) or a counterexample at L ≥ 3.
+4. T829 — a native mechanism for the spacelike s and A_sm in T789.5; colour chirality on Two-Tier.
+5. T830 — P3/P6 minimiser splitting; graded realizability for CST→CDT (T796).
+
+Constraints unchanged: ν = 0.00508 ± 0.0012; CFS ≠ CFT; no oscillating-crystallisation swap; DA/O and Two-Tier separate; 0/36 gates PASS.
+
+---
+
+**Provenance update (Session 27, 2026-12-09):** the Session 26 checkpoint below was written against affd741. Session 26 is now committed in 578afe8 together with the crystallography domain. Historical text below is unchanged.
+
 # Next session checkpoint — after Session 26 (resume at T789)
 
 Branch `ccdr-derivation-audit`, input/committed HEAD `affd74188a42c7ca7c574fd5e528fdf97a10ad54` (= 744a759 + Session 25 verbatim, author dmytro). Session 26 is an uncommitted working-tree patch against affd741 (`SESSION26_delta_against_affd741.patch.txt`). No commit or push. CI not verified (no Actions run).

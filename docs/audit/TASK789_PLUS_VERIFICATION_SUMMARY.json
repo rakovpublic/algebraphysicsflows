@@ -1,0 +1,66 @@
+{
+  "session": 27,
+  "input_head": "578afe81c340fad25239e8efc453500bdbb31beb",
+  "ci": "NOT VERIFIED",
+  "toolchain": "Temurin 17.0.21.1 + Maven 3.9.11 at /tmp/ccdr-java-toolchain (off PATH), offline ~/.m2",
+  "baseline_pristine_578afe8": {
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "exit_code": 0,
+    "tests": 1697,
+    "suites": 217,
+    "failures_errors_skips": [
+      0,
+      0,
+      0
+    ],
+    "time": "52:51 min"
+  },
+  "final_working_tree": {
+    "maven_exit_code": 0,
+    "maven_tests": 1703,
+    "maven_suites": 219,
+    "failures_errors_skips": [
+      0,
+      0,
+      0
+    ],
+    "time": "33:44 min",
+    "new_tests": {
+      "Task789PlusSession27Test": 4,
+      "Session27CrystallographyAuditTest": 2
+    },
+    "python_command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+    "python_exit_code": 0,
+    "python_tests": 361,
+    "python_new": 7,
+    "sync_native_catalog_check": 0,
+    "coverage_check": 0,
+    "git_diff_check": 0,
+    "operations": 2440,
+    "builders": 86,
+    "coverage_concepts": 2933
+  },
+  "development_failures": [
+    "T789 product table first draft too slow via generic path; replaced by C-bilinear table with re-check (same results)"
+  ],
+  "independent_controls": {
+    "script": "tools/session27_controls.py",
+    "tests": "tools/test_task789_plus_independent.py",
+    "convention": "own Cayley-Dickson octonion basis (different from Java), Fraction/integer exact except T786 and T789.5 first-order (NUMERICAL)",
+    "agreement": "all exact Java values reproduced"
+  },
+  "source_sha256": {
+    "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java": "b5b8478bc561c2c92bee07ee509e6504086f76b06138434be6384a984efb74ac",
+    "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java": "f2976b5d59a4caa5cf68ec23c94857980cd57d6fa80e9c37e65c02396511dcf7",
+    "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java": "950288f23c23072c108766c9b1568178e9213d2467f4d49a9e4f7ec69671ba37",
+    "groupimp/src/main/java/mathematics/crystallography/BravaisType.java": "204a663edb1be7ca10869f4405121a117e4de64ebf9ca38b23984e9a23e2962c",
+    "groupimp/src/main/java/mathematics/crystallography/MaterialTensor.java": "87d3436b57526b91132c0133f6a51cb1bb711b33be7eefeff74d18f9edd7b747",
+    "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java": "1ea854c2e213f470929f69c6b833e567557387b110650900def3bb61b80bb156",
+    "groupimp/src/test/java/mathematics/crystallography/Session27CrystallographyAuditTest.java": "abf3c10e2ddd1c276cbf1170133df7326aa492422aba0cd991438b39eda8176b",
+    "groupimp/src/test/java/mathematics/numbers/Task789PlusSession27Test.java": "800b80cfdc0a2b2c8d26042d38d0e0d1da4bf93c7b54bcbaa79265b506214544",
+    "groupimp/src/test/resources/mathematics/concrete-catalog.tsv": "ef36d820c317b40748ae16d7474aec9bd33d3a510973b6c5e2746d6a77455249",
+    "tools/session27_controls.py": "8d8d59bc7b20c57a09c8c6022be292f4498e5646b3ee77fc2ec5439097c9c1f8",
+    "tools/sync_native_catalog.py": "ca280faf75539029419c2088afbe5759ec5c1a5cb4c62e467f5bc06d263889df",
+    "tools/test_task789_plus_independent.py": "20f103da580c1505dbb48b2f1739af8f506734bb21c0b4d84fe3f82097566f85"
+  }
+}

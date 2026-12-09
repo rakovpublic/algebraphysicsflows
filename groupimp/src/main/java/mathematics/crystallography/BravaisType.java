@@ -34,8 +34,10 @@ public final class BravaisType implements Serializable {
             case 2: return new BravaisType(CrystalFamilySystem.TRICLINIC,"aP",'P',n,Cx.id(3));
             case 4: { Rational[] b=axes(h,2).get(0); List<Rational[]> plane=perpendicularPlane(g,b);
                 Rational[][] c=Cx.cols(plane.get(0),b,plane.get(1)); if(Cx.det(c).signum()<0) c=Cx.cols(plane.get(1),b,plane.get(0));
-                int idx=index(c); return new BravaisType(CrystalFamilySystem.MONOCLINIC,idx==1?"mP":"mS",idx==1?'P':centringLetter(c),n,c); }
+                int idx=index(c); if(idx!=1 && idx!=2) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"monoclinic conventional-cell index "+idx+" is not 1 or 2");
+                return new BravaisType(CrystalFamilySystem.MONOCLINIC,idx==1?"mP":"mS",idx==1?'P':centringLetter(c),n,c); }
             case 8: { List<Rational[]> a=axes(h,2); Rational[][] c=oriented(Cx.cols(a.get(0),a.get(1),a.get(2))); int idx=index(c);
+                if(idx!=1 && idx!=2 && idx!=4) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"orthorhombic conventional-cell index "+idx+" is not 1, 2 or 4");
                 char l=idx==1?'P':idx==4?'F':centringLetter(c); String s=idx==1?"oP":idx==4?"oF":l=='I'?"oI":"oS";
                 return new BravaisType(CrystalFamilySystem.ORTHORHOMBIC,s,l,n,c); }
             case 16: { Rational[] cax=axes(h,4).get(0); List<Rational[]> two=axes(h,2); Rational[][] best=null;
@@ -52,6 +54,10 @@ public final class BravaisType implements Serializable {
                 if(idx!=3) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"rhombohedral hexagonal-setting index is not 3");
                 return new BravaisType(CrystalFamilySystem.TRIGONAL_RHOMBOHEDRAL,"hR",'R',n,c); }
             case 48: { List<Rational[]> a=axes(h,4); Rational[][] c=oriented(Cx.cols(a.get(0),a.get(1),a.get(2))); int idx=index(c);
+                // Session 27 (T818): the cubic conventional cell spanned by the three 4-fold axes has index 1 (cP), 2 (cI) or 4 (cF);
+                // any other index is an internal failure and is no longer silently reported as face-centred.
+                if(idx!=1 && idx!=2 && idx!=4) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"cubic conventional-cell index "+idx+" is not 1, 2 or 4");
+                if(idx==2 && centringLetter(c)!='I') throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"index-2 cubic cell is not body-centred");
                 return new BravaisType(CrystalFamilySystem.CUBIC,idx==1?"cP":idx==2?"cI":"cF",idx==1?'P':idx==2?'I':'F',n,c); }
             default: throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Unexpected holohedry order "+n);
         }

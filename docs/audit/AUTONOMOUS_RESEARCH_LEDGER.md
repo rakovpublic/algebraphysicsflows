@@ -555,3 +555,28 @@ Live HEAD affd74188a42c7ca7c574fd5e528fdf97a10ad54 ("upd", dmytro, unsigned, tre
 * Not advanced: T786, T789–T817 (except T811 note).
 * New ops: cdt-quaternionic-structure-full-carrier-audit, majorana-first-order-goursat-certificate, higgs-yukawa-fluctuation-rank-certificate, dixon-module-axiom-commutant-certificate. Defect fixed during development: 7-dimensional imaginary-part vector used where an 8-vector was needed (replaced by s24ColourDerivations).
 * Gates: 0 PASS; all 36 unchanged. Next: T789.
+
+
+## Session 27 — Tasks 789–825 (input 578afe8; uncommitted continuation)
+
+Live HEAD 578afe81c340fad25239e8efc453500bdbb31beb = affd741 + Session 26 + crystallography (placeholder author, unsigned). Baseline Maven was re-run on a pristine copy because the S26 count predates crystallography.
+
+* T789 (P1/P4):
+  * nucleus C⊗H⊗⟨1,U⟩ (dim 16, centre C), PROVED/EXACT;
+  * J = Y3 is the colour-equivariant antilinear KO-6 structure (κ fails order zero; native * not colour-equivariant);
+  * chirality-projector lemma: D-only datum first-order-trivial (PROVED);
+  * Λ⊗D datum with chiral weak part and nonzero first-order C-linear D_F, PUA (inputs s, A_sm); colour-vectorlike.
+* T790: naive completion REFUTED; M8(R) (translation-equivariant) and M4⊕M4 (α-parity), PROVED.
+* T785: index rk·χ Q-independent; exact Q(i) inertia on octahedron/torus; ω_L + frame gluing missing (scoped NO_GO).
+* T786: c = 1 sharp at L = 2 (NUMERICAL); universal c = 1 CONJECTURE.
+* T780 (G2 naturality, PUA; D_M independent, PROVED), T781.2 (REFUTED), T784 (scoped NO_GO).
+* T791–T794: transfer lemma; CST valence NO_GO; n = 64/512; splitting OPEN.
+* T795–T816: 22 directed edges (see TASK789_PLUS_SUBSTITUTION_GRAPH.json).
+* T817–T824: crystallography audit; fixes in BravaisType.classify and MaterialTensor.isInvariantUnder; T819 NO_GO; T820 apex normal.
+* New ops (4):
+  * two-tier-dixon-real-structure-certificate
+  * dixon-hahn-completion-commutant-certificate
+  * simplicial-euler-overlap-index-certificate
+  * cdt-simplex-local-symmetry-certificate
+* Counts 2440 ops / 86 builders / 2933 concepts.
+* Gates: 0 PASS. Next: T826.
