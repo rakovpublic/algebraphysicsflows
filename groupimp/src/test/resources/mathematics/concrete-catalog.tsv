@@ -954,6 +954,10 @@ CCDRFinitePath.six-sector-anomaly-polynomial	CCDRFinitePathAlgebra	CCDRFinitePat
 CCDRFinitePath.six-sector-continuous-kernel	CCDRFinitePathAlgebra	CCDRFinitePath.six-sector-continuous-kernel	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.octonion-opposite-clifford-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.octonion-opposite-clifford-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.labelled-skew-order	CCDRFinitePathAlgebra	CCDRFinitePath.labelled-skew-order	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
+CCDRFinitePath.cdt-simplex-vertex-gram	CCDRFinitePathAlgebra	CCDRFinitePath.cdt-simplex-vertex-gram	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cdt-octonion-vertex-fibre-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.cdt-octonion-vertex-fibre-certificate	Mat(Q)	-	Mat(Q)	SCALAR	PARTIAL	IOneOperandOperation
+CCDRFinitePath.pati-salam-majorana-stabilizer-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.pati-salam-majorana-stabilizer-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.dixon-colour-conjugate-completion-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.dixon-colour-conjugate-completion-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-geometry	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-geometry	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-from-self-extent	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-from-self-extent	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-scores	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-scores	CCDRBoxFoldGeometry	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation

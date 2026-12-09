@@ -185,6 +185,10 @@ EXTRA_TESTS = {
     "ResidueRing": "NativeResidueRingTest",
 }
 CONDITIONS = {
+    "cdt-simplex-vertex-gram": "Exact Gram matrix of the four edge vectors at one vertex of a CDT (4,1) or (3,2) simplex, spatial squared length 1 and supplied nonzero timelike squared length; simplex geometry only, no spinor, gauge or matter datum (T733).",
+    "cdt-octonion-vertex-fibre-certificate": "Native vertex fibre Lambda*(edges) tensor O from a SUPPLIED nondegenerate Gram: commuting spin/taste Clifford actions, chirality locking on even forms, algebra dimensions, and octonion colour envelope/commutants for the SELECTED unit e7 (H2). Does not select the Gamma_deg sector, mirror-freeness or generations (T733-T734).",
+    "pati-salam-majorana-stabilizer-certificate": "Stabiliser of a SUPPLIED rank-one symmetric form inside the native u(T+)+u(T-)+u(O_u) algebra on V=M tensor O_u: dimensions, neutrality, commutant and block-phase rank. Selecting the maximal-stabiliser orbit is hypothesis H6'; anomaly cancellation is still needed for the hypercharge ray (T736-T739).",
+    "dixon-colour-conjugate-completion-certificate": "Actual RationalDixonZ2 product: right alpha-odd unit complex structure, coefficientwise colour as a NON-derivation module action, J=kappa R_U and multiplication-generated chirality. Vector-like weak action is a route-specific NO-GO; no boundary fold or Hahn completion is used (T745).",
     "octonion-bimodule-order-zero-certificate": "Supplied six-sector SM module: exact commutant and bilinear equations, diagonal order-zero failure and one commuting split. Transpose is an opposite action, so the old Hom_A(V,V^T) notation was ill-typed; split uniqueness requires extra assumptions (T719-T720).",
     "anomaly-global-form-neutral-singlet-certificate": "Supplied six-sector charges: symbolic anomaly cubic, conditional neutral ray and legacy sixth-root census. The neutral-only count 36 is NOT its continuous group kernel. Use six-sector-continuous-kernel for a fixed lattice (T722).",
     "generation-triality-no-go-certificate": "Albert cyclic automorphism and all-bilinear N^2 amplification. Permutation divisibility is checked for FREE actions, not merely faithful ones; selecting minimal N=3 is extra input. Symmetric Majorana forms have dimension N(N+1)/2 (T731).",
@@ -2268,6 +2272,11 @@ def record(identifier, owner, concept, paths, operation=None):
         tests += ["groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java", "groupimp/src/test/java/mathematics/numbers/TwoTierCompactRadicalExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/TwoTierAssociatorOperatorAlgebra.java", "groupimp/src/main/java/mathematics/linear/RationalHomogeneousSystem.java"]
     if owner == "CCDRFinitePathAlgebra":
+        if operation and operation["id"].split(".")[-1] in (
+                "cdt-simplex-vertex-gram", "cdt-octonion-vertex-fibre-certificate",
+                "pati-salam-majorana-stabilizer-certificate", "dixon-colour-conjugate-completion-certificate"):
+            tests += ["groupimp/src/test/java/mathematics/numbers/Task733PlusSession24Test.java", "tools/test_task733_plus_independent.py"]
+            paths += ["groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java", "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java"]
         if operation and operation["id"].split(".")[-1] in (
                 "semisimple-commuting-right-actions", "semisimple-odd-intertwiner-rank",
                 "six-sector-anomaly-polynomial", "six-sector-continuous-kernel",

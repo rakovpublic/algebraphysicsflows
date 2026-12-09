@@ -1,3 +1,31 @@
+# Session 24 checkpoint — continue at Task 749
+
+## Provenance
+Branch `ccdr-derivation-audit`, input/committed HEAD `89206364049bc3dc822efe4810c5fca99a9ef735` (= f15b95c + Session 23, placeholder identity). Session 24 is an uncommitted working-tree patch. No commit or push was made, and nothing was reapplied. 46 truncated-name duplicates in 8920636 are reported in `TASK733_PLUS_SOURCE_AUDIT.md`.
+
+## Last completed task: T748. Next task: **T749**.
+
+### Strongest results (see `TASK733_PLUS_MATHEMATICAL_RESULTS.md`)
+- T733: native CDT vertex fibre `Λ*(E_v) ⊗ O`; commuting spin/taste Clifford; colour envelope C+M3 (given u); natural-split multiplicities derived; 1/7 T719 classes factor through O.
+- T734/T735: chirality locking; fibre index 0; J = c; KO-6 in Lorentzian signature; order zero needs π_C.
+- T736–T739: maximal-orbit Majorana channel gives su3+su2+u1^3, C^6, neutral ν_R, native rank-4 lift, anomaly ray and Z6, under H2, W, H6', A, π_C.
+- T740/T741/T744: Yukawa space 8, two Higgs doublets, single-fibre generation NO-GO, integration theorem.
+- T745: Dixon colour-conjugate completion; colour is a non-derivation action; multiplication chirality is vector-like.
+- T746/T747/T748: CST transfer NO-GO; CFS n ≥ 8; CDT→CST lost-information theorem.
+
+### Remaining inputs on P1
+H2, W, H6', π_C, Σ, A; generation multiplicity; nonzero index (T742/T743); single Higgs doublet.
+
+### Next tasks
+- T749: native derivation of W/H6' (Wick-rotated H⊕H taste form; potential minima in the minimal orbit).
+- T750: multi-fibre multiplicity spaces (per-simplex/refinement) for generations.
+- T751: overlap on the doubled Kähler–Dirac fibre (GW, locality, index).
+- T752: CDT × Two-Tier tensor compatibility for a chiral Two-Tier weak action.
+
+0/36 N-gates PASS. No Standard Model derived.
+
+---
+## Previous checkpoint (Session 23)
 # Session 23 checkpoint — continue at Task 733
 
 ## Provenance (authoritative over historical Session 22 delivery prose)

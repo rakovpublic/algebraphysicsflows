@@ -394,6 +394,18 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> octonionOppositeCliffordCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-opposite-clifford-certificate");
     }
+    /** T733: Gram matrix at a vertex of a CDT 4-simplex (simplex geometry; shared with CDT-Two-Tier). */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplexVertexGram(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-vertex-gram");
+    }
+    /** T733 (DA/O ONLY): native vertex fibre Lambda*(edges) tensor O; Clifford/taste locking and octonion colour envelope. */
+    public static IAlgebraFlow<RationalMatrix> cdtOctonionVertexFibreCertificate(ConcreteMathematics math,RationalMatrix gram) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(gram)).performOneOperandOperation("CCDRFinitePath.cdt-octonion-vertex-fibre-certificate");
+    }
+    /** T736 (DA/O ONLY): stabiliser of a rank-one symmetric form on the native taste-octonion bimodule. */
+    public static IAlgebraFlow<RationalMatrix> patiSalamMajoranaStabilizerCertificate(ConcreteMathematics math,RationalVector phi) {
+        return math.flow(math.finiteVectors,Collections.singletonList(phi)).performAlgebraTransfer("CCDRFinitePath.pati-salam-majorana-stabilizer-certificate");
+    }
     /** T726: restricted labelled skew-support order reconstruction, shared linear algebra only. */
     public static IAlgebraFlow<RationalMatrix> labelledSkewOrder(ConcreteMathematics math,RationalMatrix input) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.labelled-skew-order");

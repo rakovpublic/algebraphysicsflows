@@ -496,3 +496,20 @@ Six additive registered operations, existing owner/builder/MathTool/facades; new
 
 ### Completion and continuation
 No N1–N6 PASS gate on any path. No Standard Model derivation. P1 is the dominant research block; CST/CFS receive their own restricted interfaces/holonomy/reconstruction results, and all Two-Tier paths the exact finite algebra audit, without unproved foundation transfer. Next Task733; consult NEXT_SESSION_CHECKPOINT_TASK_PLUS.md and TASK719_PLUS_MATHEMATICAL_RESULTS.md.
+
+## Session 24 — Tasks 733–748 (input 8920636; uncommitted continuation)
+
+### Provenance
+Live HEAD 89206364049bc3dc822efe4810c5fca99a9ef735 = f15b95c + Session23 delta committed under `Your Name <you@example.com>`; also ~5,900 evidence files and 46 byte-identical truncated-name duplicates (reported, not deleted). Session23 not reapplied. Baseline Maven clean verify 1666/0/0/0.
+
+### Mathematical work
+- T733 native CDT vertex fibre Lambda*(E_v) tensor O: commuting spin/taste Clifford from the native Gram (all CDT vertex types inertia (3,1)); colour envelope C+M3 generated given u; natural-split multiplicities derived; exactly 1 of 7 T719 classes factors through O (full-rank assumption eliminated for split selection); NO-GO for weak M2 from O or C tensor O alone.
+- T734 spin/taste chirality locking on even forms PROVED; fibre index 0; mirror sector Sigma open. T735 J=c, KO-6 Lorentzian; order zero only with pi_C.
+- T736 rank-one Majorana stabiliser = isotropy of phi; unique maximal orbit (Segre), stabiliser su3+su2+u1^3 eff 14, commutant C^6, neutral; weak acts on chirality opposite nu_R. T737 native rank-4 lift. T738/T739 conditional SM algebra, ray (1,-3,4,-2,0,-6), Z6, under H2, W, H6', A, pi_C.
+- T740 Yukawa space 8 from tensor structure; two Higgs doublets; quaternionic merge absent in Lorentzian signature. T741 single-fibre generation NO-GO. T744 integration theorem plus minimal no-go.
+- T745 Two-Tier: actual Dixon R_u eigenspace 16+16 conjugate colour blocks, J=kappa R_U; colour derivation iff [D,alpha]=0 (so(3)); multiplication chirality vector-like NO-GO.
+- T746 CST link-Fock transfer NO-GO; T747 CFS taste needs n>=8; T748 CDT->CST lost-information theorem, CDT->CFS and SSM<->LGT partial upgrades.
+- Not advanced: T742, most of T743, 13 construction swaps, 4 foundation edges.
+
+### Completion
+0/36 N-gates PASS. No Standard Model derived. Next: T749.

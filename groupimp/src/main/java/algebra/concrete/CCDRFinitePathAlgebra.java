@@ -417,6 +417,16 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             return mathematics.topology.FiniteAlgebraFieldAction.octonionOppositeCliffordCertificate(task114Int(v.get(0)));
         });
         unary("labelled-skew-order",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::labelledSkewOrder);
+        unary("cdt-simplex-vertex-gram",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [kind 41|32, vertex 0..4, timelike squared length]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtSimplexVertexGram(task114Int(v.get(0)),task114Int(v.get(1)),v.get(2));
+        });
+        unary("cdt-octonion-vertex-fibre-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::cdtOctonionVertexFibreCertificate);
+        unary("pati-salam-majorana-stabilizer-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::patiSalamMajoranaStabilizerCertificate);
+        unary("dixon-colour-conjugate-completion-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd octonion unit 4..7, quaternion unit 1..3]");
+            return mathematics.topology.FiniteAlgebraFieldAction.dixonColourConjugateCompletionCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
+        });
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

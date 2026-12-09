@@ -349,6 +349,14 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> semisimpleCommutingRightActions(ConcreteMathematics math,RationalMatrix input) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.semisimple-commuting-right-actions");
     }
+    /** T733 shared CDT simplex geometry (no DA/O matter content). */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplexVertexGram(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-vertex-gram");
+    }
+    /** T745 (Two-Tier ONLY): actual Dixon Z2 crossed-product colour-conjugate completion; non-derivation module action. */
+    public static IAlgebraFlow<RationalMatrix> dixonColourConjugateCompletionCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-colour-conjugate-completion-certificate");
+    }
     /** T726: restricted labelled skew-support order reconstruction, algebra independent. */
     public static IAlgebraFlow<RationalMatrix> labelledSkewOrder(ConcreteMathematics math,RationalMatrix input) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.labelled-skew-order");
