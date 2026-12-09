@@ -474,4 +474,16 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cdtSimplexLocalSymmetryCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-local-symmetry-certificate");
     }
+    /** T836-T839 (DA/O ONLY): centraliser in Der O of an order-3 defect holonomy g_u' (and optionally a second g_v'); coupling to Aut(O) is an input. */
+    public static IAlgebraFlow<RationalMatrix> octonionDefectHolonomyCentraliserCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-defect-holonomy-centraliser-certificate");
+    }
+    /** T842 (shared fold kernel): exact index of the oriented S^1/Z2 fold operator, one or two folds, with domain walls. */
+    public static IAlgebraFlow<RationalMatrix> orientedFoldChiralIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.oriented-fold-chiral-index-certificate");
+    }
+    /** T826 (CST, P2): naturality of a link-built fibre at an element of a finite causal set. */
+    public static IAlgebraFlow<RationalMatrix> cstLinkFibreNaturalityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-link-fibre-naturality-certificate");
+    }
 }

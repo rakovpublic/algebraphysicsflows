@@ -1,5 +1,8 @@
 # Session 27 report — Tasks T789–T825
 
+> **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
+
+
 **Input HEAD** `578afe81c340fad25239e8efc453500bdbb31beb` (branch `ccdr-derivation-audit`; = affd741 + Session 26 + crystallography; placeholder author identity; unsigned).
 **Output** uncommitted working-tree patch against 578afe8 (`SESSION27_delta_against_578afe8.patch.txt`). No commit, push or history rewrite. CI not verified.
 **No Standard-Model derivation is claimed. 0/36 gates PASS.**

@@ -1,6 +1,19 @@
 # Autonomous CCDR research ledger
 
-## Current session 15 — Tasks116, 119–122 — live input c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015
+> **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
+
+
+## Current session 28 — T826–T847 — live input f0cd6c05014c6515a19b656138dad4d8dcaaf021
+
+- T790: source repaired (every degree ≤64 computed; σ checked as Dixon automorphism); K=1 two-sided 64 (S27 claim REFUTED at K=1, holds K≥2). IMPLEMENTED/TESTED/INDEPENDENTLY_VERIFIED.
+- T789.5(iv): first order for every C-linear block-preserving D_F — exact lemma + rational certificate (PROVED_UNDER_ASSUMPTIONS s, A_sm).
+- T826: natural link fibre NO_GO (S6 star dims {0,1,5,6}); decorated transfer PROVED_UNDER_ASSUMPTIONS. T827.1: finite holonomy fixes Q only mod n. T828 CONJECTURE (NUMERICAL L≤4). T829: no S₄-fixed spacelike s. T830.1: strip labelled reconstruction NO_GO (UUUUDDD).
+- T831–T835: CCDR crystal object; reduction cocycle in H¹(K;Z₂); discrete isoperimetric non-uniqueness (n=7: 4 minimisers); χ functional fibre-blind ⇒ no fibre selection.
+- T836–T839: under A_hol, Z₃ holonomy (Fix 2) ⇒ centraliser su(3)_u, orientation fixes ±u; su(3)⊕su(2)⊕u(1) never a holonomy centraliser; Two-Tier α-odd holonomy has no block-diagonal lift (vector-like colour). Apex S₄ gluing acts trivially on O.
+- T840–T842: fold index ε (|index|≤1, multiplicative) ⇒ no 3 generations from folds; §21.2.1(c) scalar-hypercharge type obstruction; §21.2.2 holohedry census (3 axis classes in 4/7 holohedries) + band argument ⇒ NO_GO.
+- Swaps: carried; Proposition G.1 (fibre-blind reduction commutes with swaps on the fibre). 0/36 gates.
+
+## Historical (formerly current) session 15 — Tasks116, 119–122 — live input c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015
 
 Live HEAD `c094ed4` (parent `d4fa528c`) commits Task113 + Tasks114–118; the "UNCOMMITTED against d4fa528" wording below is superseded (commit is unsigned, author placeholder `Your Name <you@example.com>`; no CI runs). All 34 Task114 manifest entries hash-match `c094ed4`. STATUS `final` counters 1590/202/232/2151/2641 were stale Task108–113 values; the `c094ed4` tree is 1596/203/239/2156/2646 (re-measured: baseline Maven 1596 tests/203 suites, 0 F/E/S, 24:30 min). This session's work is an UNCOMMITTED delta; no commit/push/reset.
 - 116 (Two-Tier boundary): second-order form exactly PSD on the 539-dim critical cone, rank 526, kernel 13 = first-order directions, each an exact great circle of nine-frames; product parametrisation false; local minimality, manifold structure and the global all-rank bound OPEN.

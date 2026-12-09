@@ -1,6 +1,13 @@
 # CCDR Standard Model Derivation Verification Report
 
-## Current Tasks091–099 — live input8b82426a7495f52d3b8c828ab8704a1429e0f4e9
+> **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
+
+
+## Current Session 28 — T826–T847 — input f0cd6c05014c6515a19b656138dad4d8dcaaf021
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION28_REPORT_Tasks826_PLUS.md`, `docs/audit/TASK826_PLUS_MATHEMATICAL_RESULTS.md`, `TASK826_PLUS_SOURCE_AUDIT.md`, `TASK826_PLUS_VERIFICATION_SUMMARY.json`. Output is an uncommitted patch against f0cd6c0; CI not verified. Resume at T848.
+
+## Historical (formerly current) Tasks091–099 — live input8b82426a7495f52d3b8c828ab8704a1429e0f4e9
 
 **The Standard Model is NOT derived; P1–P6 all OPEN.** Authoritative new proofs,matrices,source reconciliation and actual completed execution evidence are docs/audit/TASK091_PLUS_MATHEMATICAL_RESULTS.md, TASK091_PLUS_PATHS_LAYERS_AND_GAPS.md, TASK091_PLUS_SOURCE_AUDIT.md and TASK091_PLUS_VERIFICATION_SUMMARY.json. All623 inherited native snapshot hashes match8b82426a; the fresh untouched1494/187 baseline passed before edits. Four additive registered operations expose actual scalar channels,native anticommutator/native C3,sextic projected FRG through both existing facades.26 new Java tests and178 total independent Python tests passed; read the final summary for the full final clean build,source identity and runtime. All old tests remain. Task099 is separate post-freeze analytic/independent native evidence,not another JUnit/P5 claim.
 

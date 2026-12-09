@@ -1,5 +1,9 @@
 # Session 27 source and provenance audit (T789–T825)
 
+> **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
+> **Wording correction (Session 28, 2026-12-09):** the Bravais regression below uses 4 *deterministic* unimodular test matrices (identity, two explicit skews, a cyclic permutation), not "random" skews.
+
+
 ## Live branch
 
 * `ccdr-derivation-audit` HEAD: `578afe81c340fad25239e8efc453500bdbb31beb`, message "upd", author `Your Name <you@example.com>` (placeholder identity), 2026-12-09T21:27:29+02:00, tree `11e0dcdf3edf2a0158ccc7ce449908eb33ddd53e`, parent `affd74188a42c7ca7c574fd5e528fdf97a10ad54`, unsigned.

@@ -1,6 +1,13 @@
 # CCDR Master Checkpoint
 
-## Current Tasks091–099 — live input8b82426a; uncommitted research/task091-plus
+> **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
+
+
+## Current Session 28 — T826–T847 — input f0cd6c05014c6515a19b656138dad4d8dcaaf021
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION28_REPORT_Tasks826_PLUS.md`, `docs/audit/TASK826_PLUS_MATHEMATICAL_RESULTS.md`, `TASK826_PLUS_SOURCE_AUDIT.md`, `TASK826_PLUS_VERIFICATION_SUMMARY.json`. Output is an uncommitted patch against f0cd6c0; CI not verified. Resume at T848.
+
+## Historical (formerly current) Tasks091–099 — live input8b82426a; uncommitted research/task091-plus
 
 Current authority: docs/audit/TASK091_PLUS_MATHEMATICAL_RESULTS.md, TASK091_PLUS_PATHS_LAYERS_AND_GAPS.md, TASK091_PLUS_SOURCE_AUDIT.md, TASK091_PLUS_VERIFICATION_SUMMARY.json and NEXT_SESSION_CHECKPOINT_TASK091_PLUS.md. All older current labels below are historical. All623 Task084 hashes match committed8b82426a, including every one of11 source/test/tool/resource changes in its parent diff; the old remote metadata itself did not verify this new HEAD. Fresh untouched1494-test baseline was reproduced before edits. Runtime Temurin17.0.21.1+2/Maven3.9.11,Java8 bytecode target,not JDK8 runtime.
 

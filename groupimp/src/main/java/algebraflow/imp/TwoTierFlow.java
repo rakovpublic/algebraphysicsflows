@@ -393,4 +393,16 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> cdtSimplexLocalSymmetryCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-local-symmetry-certificate");
     }
+    /** T837/T839 (Two-Tier ONLY): coefficientwise action of the order-3 holonomy g_u' on the actual Dixon product and its alpha-compatibility. */
+    public static IAlgebraFlow<RationalMatrix> dixonDefectHolonomyAlphaCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-defect-holonomy-alpha-certificate");
+    }
+    /** T842 (shared fold kernel): exact index of the oriented S^1/Z2 fold operator, one or two folds, with domain walls. */
+    public static IAlgebraFlow<RationalMatrix> orientedFoldChiralIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.oriented-fold-chiral-index-certificate");
+    }
+    /** T826 (CST, P5): naturality of a link-built fibre at an element of a finite causal set. */
+    public static IAlgebraFlow<RationalMatrix> cstLinkFibreNaturalityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-link-fibre-naturality-certificate");
+    }
 }

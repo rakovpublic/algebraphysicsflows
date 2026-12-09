@@ -7,7 +7,7 @@ import java.util.*;
 import static org.junit.Assert.*;
 
 /** Session 27 (T818) regression tests for the crystallography source audit: Bravais conventional-cell indices on several
- * skewed primitive bases (every type, three different unimodular skews) and the frame-metric semantics of MaterialTensor.isInvariantUnder. */
+ * skewed primitive bases (every type, four deterministic unimodular basis changes: the identity, two explicit skews and a cyclic permutation; wording corrected in Session 28) and the frame-metric semantics of MaterialTensor.isInvariantUnder. */
 public class Session27CrystallographyAuditTest {
     static Rational q(long n) { return Rational.of(n); }
     static Rational q(long n,long d) { return Rational.of(n,d); }

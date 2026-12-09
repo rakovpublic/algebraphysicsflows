@@ -1,4 +1,20 @@
-# Next session checkpoint — after Session 27 (resume at T826)
+# Next session checkpoint — after Session 28 (resume at T848)
+
+Branch `ccdr-derivation-audit`; input HEAD `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (= 578afe8 + Session 27 committed; placeholder author; unsigned; CI not verified). Session 28 = uncommitted working-tree patch against f0cd6c0 (`SESSION28_delta_against_f0cd6c0.patch.txt`). No commit or push.
+
+Done in Session 28 (see `TASK826_PLUS_MATHEMATICAL_RESULTS.md`): T790 repair (all degrees, K=1 correction); T789.5(iv) exact lemma; T826 CST fibre NO_GO + decorated transfer; T827.1 finite-holonomy charge only mod n; T828 still CONJECTURE (NUMERICAL L≤4); T829 no S₄-fixed spacelike s; T830 strip-level labelled reconstruction NO_GO; T831–T842 crystallographic reduction programme (A_hol conditional su(3)_u centraliser; fibre-blind χ; fold index ±1); T843–T847.
+
+**Next: T848** — derive or refute the holonomy-coupling axiom A_hol (a functor from the CDT patch groupoid to G₂) from native data. Carry-over: T827 (ω_L, integer-lift decoration, Q-dependent overlap index), T828 (exact c=1), T829 (A_sm), T830 (CFS splitting; multi-strip reconstruction), T844 (aperiodic tools).
+
+Verification commands: see `TASK826_PLUS_VERIFICATION_SUMMARY.json`.
+
+---
+
+## Historical checkpoint (after Session 27)
+
+> **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
+
+### Next session checkpoint — after Session 27 (resume at T826)
 
 Branch `ccdr-derivation-audit`, input/committed HEAD `578afe81c340fad25239e8efc453500bdbb31beb` (= affd741 + Session 26 + crystallography; placeholder author; unsigned). Session 27 is an uncommitted working-tree patch against 578afe8 (`SESSION27_delta_against_578afe8.patch.txt`). No commit or push. CI not verified.
 
