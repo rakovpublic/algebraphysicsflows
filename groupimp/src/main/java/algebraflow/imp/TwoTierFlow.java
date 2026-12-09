@@ -325,4 +325,20 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> cfsTimelikeComparabilityCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-timelike-comparability-certificate");
     }
+    /** Task590-609 facade (TWO-TIER ONLY): [0]; complete derivation algebra of the actual crossed product: dim 26 = A_O + B_H + Z, no su(3). */
+    public static IAlgebraFlow<RationalMatrix> twoTierFullDerivationCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.two-tier-full-derivation-certificate");
+    }
+    /** Task490-504 facade: [d, L, N, den, seed]; exact d-dim pairwise identity H^2 = 1 + sum P_{mu nu} and the bound H^2 >= 1 - (5/2) d(d-1) eps (shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapPairwiseAdmissibilityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-pairwise-admissibility-certificate");
+    }
+    /** Task550-569/610-629 facade: [seed, permutation...]; CST site-local chirality grading exists iff height <= 2 (U(1)); non-flat U(2) fibres lift it (shared CST). */
+    public static IAlgebraFlow<RationalMatrix> cstChiralityGradingCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-chirality-grading-certificate");
+    }
+    /** Task570-589/630-649 facade: [seed, samples]; CFS action is invariant under complex conjugation (J -> -J), which is not inner: no orientation selection (shared CFS). */
+    public static IAlgebraFlow<RationalMatrix> cfsConjugationOrientationCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-conjugation-orientation-certificate");
+    }
 }

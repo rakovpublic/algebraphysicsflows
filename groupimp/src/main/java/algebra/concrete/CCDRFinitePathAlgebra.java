@@ -320,6 +320,32 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             java.util.List<Rational> e=new java.util.ArrayList<>(); for(int k=0;k<v.dimension();k++) e.add(v.get(k));
             return mathematics.numbers.FiniteCausalFermionSystem.cfsTimelikeComparabilityCertificate(e);
         });
+        // Session 21 (Tasks440-713)
+        unary("octonion-complex-structure-selection-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionComplexStructureSelectionCertificate(task114Int(v.get(0)));
+        });
+        unary("octonion-chiral-protection-hypercharge-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionChiralProtectionHyperchargeCertificate(task114Int(v.get(0)));
+        });
+        unary("cdt-overlap-pairwise-admissibility-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [d 2|4, L, N 1|2, den, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapPairwiseAdmissibilityCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("two-tier-full-derivation-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.twoTierFullDerivationCertificate(task114Int(v.get(0)));
+        });
+        unary("cst-chirality-grading-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [seed, permutation...]");
+            int[] p=new int[v.dimension()-1]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+1));
+            return mathematics.topology.FiniteAlgebraFieldAction.cstChiralityGradingCertificate(p,task114Int(v.get(0)));
+        });
+        unary("cfs-conjugation-orientation-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [seed, samples]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cfsConjugationOrientationCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
+        });
         unary("cst-gauged-pauli-jordan-support-theorem",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
             if(v.dimension()<2) throw mathematics.core.MathFailure.invalid("Supply [seed, permutation...]");
             int[] p=new int[v.dimension()-1]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+1));

@@ -75,3 +75,6 @@ label the literals and coefficients. No public API was changed.
 * Inputs that are choices are labelled in Javadoc: Wick shapes α, mass m, Wilson r, area-weighted inner product, J, orientation, the 𝕆-factor
   ansatz for derivations, the split subclass for n = 2 CFS.
 * Floating point: none in the new operations.
+
+---
+**Correction (Session 21, T440).** The Session 20 delta is **committed**, as `f89f61732ed0c3cccf18b5ea957eb08ea9f6c437` (tree `a25c1b54`, parent a0f6a28, placeholder author, message "upd"). That commit equals a0f6a28 + session20.patch byte-for-byte. Statements above that call Session 20 "uncommitted against a0f6a28" are historical. S20 T402 ("order not recoverable from the SJ positive part") is corrected by S21 T612 (Im W = Δ/2). See `docs/audit/TASK440_PLUS_SOURCE_AUDIT.md`.

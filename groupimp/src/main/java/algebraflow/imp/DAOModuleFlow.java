@@ -354,4 +354,24 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cfsTimelikeComparabilityCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-timelike-comparability-certificate");
     }
+    /** Task440-459 facade (DA/O ONLY): [0]; G2-Casimir selection of the orbit type {+-L_u, +-R_u}, C-invariance (orientation not selected). */
+    public static IAlgebraFlow<RationalMatrix> octonionComplexStructureSelectionCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-complex-structure-selection-certificate");
+    }
+    /** Task460-534 facade (DA/O ONLY): [0]; chiral protection census, three-plane anomaly variety, Majorana hypercharge selection, order zero/first order, N_g homogeneity. */
+    public static IAlgebraFlow<RationalMatrix> octonionChiralProtectionHyperchargeCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-chiral-protection-hypercharge-certificate");
+    }
+    /** Task490-504 facade: [d, L, N, den, seed]; exact d-dim pairwise identity H^2 = 1 + sum P_{mu nu} and the bound H^2 >= 1 - (5/2) d(d-1) eps (shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapPairwiseAdmissibilityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-pairwise-admissibility-certificate");
+    }
+    /** Task550-569/610-629 facade: [seed, permutation...]; CST site-local chirality grading exists iff height <= 2 (U(1)); non-flat U(2) fibres lift it (shared CST). */
+    public static IAlgebraFlow<RationalMatrix> cstChiralityGradingCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-chirality-grading-certificate");
+    }
+    /** Task570-589/630-649 facade: [seed, samples]; CFS action is invariant under complex conjugation (J -> -J), which is not inner: no orientation selection (shared CFS). */
+    public static IAlgebraFlow<RationalMatrix> cfsConjugationOrientationCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-conjugation-orientation-certificate");
+    }
 }

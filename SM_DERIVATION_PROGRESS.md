@@ -1,6 +1,33 @@
 # SM_DERIVATION_PROGRESS
 
-## Current Tasks072–077 — input161e5ad, isolated uncommitted continuation
+## Current Session 21: Tasks 440–713 (input f89f617, uncommitted session21.patch)
+
+**Where to find things.**
+- Proofs and status: `docs/audit/TASK440_PLUS_MATHEMATICAL_RESULTS.md`.
+- Gates: `TASK440_PLUS_SIX_PATH_MATRIX.json`.
+- Verification: `TASK440_PLUS_VERIFICATION_SUMMARY.json`.
+- Next session: `NEXT_SESSION_CHECKPOINT_TASK714_PLUS.md`.
+
+**Ledger note.** Sessions after Tasks072–077 did not update this ledger; their records are in `docs/audit/` (TASK078 … TASK306_PLUS) and in the SESSION*_REPORT files.
+
+**Results.**
+- Provenance: S20 is committed as f89f617 (= a0f6a28 + session20.patch). Correction blocks have been appended to the S20 documents.
+- Six native operations, each with JUnit through `DAOModuleFlow`/`TwoTierFlow` and independent Python controls.
+- P1:
+  - complex-structure orbit selected by least G₂-breaking; the point is gauge; orientation is a convention (no-go);
+  - chiral protection gives the SM doublet pattern;
+  - the anomaly variety is three planes;
+  - the Majorana channel gives Y_SM with KO 6;
+  - split-bimodule first order gives the gauge plane Π_SM;
+  - N_g is not selected;
+  - pairwise admissibility identity in d = 2 and 4.
+- CST: a grading exists iff height ≤ 2.
+- CFS: conjugation no-go for orientation.
+- Two-Tier: full Der = 26, no su(3).
+- SJ order recovery corrects S20 T402.
+- **No physical SM derivation and no N1–N6 gate passes.** The P1 synthesis T680 is conditional on hypotheses H1–H8.
+
+## Historical Tasks072–077 — input161e5ad, isolated uncommitted continuation
 
 Current proofs/status/evidence: `docs/audit/TASK072_MATHEMATICAL_RESULTS.md`, `TASK072_PATHS_LAYERS_AND_GAPS.md`, `AUTONOMOUS_RESEARCH_STATUS.json` and `evidence/task072/verification-summary.json`. All609 inherited tested-source hashes match input; eleven old log paths are absent, not production mismatches.
 

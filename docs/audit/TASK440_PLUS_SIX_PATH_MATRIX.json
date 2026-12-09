@@ -1,0 +1,63 @@
+{
+ "session": 21,
+ "input_head": "f89f61732ed0c3cccf18b5ea957eb08ea9f6c437",
+ "gates_satisfied": {
+  "P1 CDT-DA/O": [],
+  "P2 CST-DA/O": [],
+  "P3 CFS-DA/O": [],
+  "P4 CDT-Two-Tier": [],
+  "P5 CST-Two-Tier": [],
+  "P6 CFS-Two-Tier": []
+ },
+ "summary": "No N1-N6 gate is satisfied on any path (36/36 not PASS). P1 advanced on N2-N6 only conditionally (H1-H8, T680).",
+ "paths": {
+  "P1 CDT-DA/O": {
+   "N1": "partial: native simplicial CDT torus with exact overlap index (S20); T491 pairwise admissibility identity d=2,4 (2D 1-5eps, 4D 1-30eps, hypercubic); no simplicial/uniform/continuum statement",
+   "N2": "partial (PROVED UNDER ASSUMPTIONS): complex-structure orbit selected by least G2-breaking (T441'); point is gauge (T442'); orientation a convention, NO-GO for any g2-built functional (T443)",
+   "N3": "partial: chiral protection forces SM doublet pattern up to convention (T460); order zero needs split bimodule (T476); first order solved on split bimodule (T478)",
+   "N4": "partial (conditional on H1-H8): anomaly variety = three planes (T507); Majorana channel + not left-blind => Y_SM up to convention (T509); gauge u(1) plane = Pi_SM (T665); generations NOT selected (T525); Z6 not derived",
+   "N5": "partial (conditional): Yukawa block M2(C)x1_3 + M2(C) (T478), coefficients free; Majorana only nu nu at KO6 (T509)",
+   "N6": "partial: all anomalies cancel on Pi_SM; KO6 forced for odd N_g (T660); limiting action open"
+  },
+  "P2 CST-DA/O": {
+   "N1": "partial: exact causal-set carrier",
+   "N2": "open",
+   "N3": "partial: site-local grading iff height<=2 (T551); U(2) fibres lift (T552); index is counting only (T553)",
+   "N4": "open",
+   "N5": "open",
+   "N6": "open"
+  },
+  "P3 CFS-DA/O": {
+   "N1": "partial: n=1 exact; n=2 split subclass (S20 T374)",
+   "N2": "open",
+   "N3": "NO-GO for orientation selection by the CFS action (T571)",
+   "N4": "open",
+   "N5": "open",
+   "N6": "open"
+  },
+  "P4 CDT-Two-Tier": {
+   "N1": "shared CDT carrier + T491 (shared)",
+   "N2": "partial: full Der of crossed product = 26 = A_O+B_H+Z (T590)",
+   "N3": "open",
+   "N4": "NO-GO for su(3) by derivations of the full crossed product (T592)",
+   "N5": "open",
+   "N6": "open"
+  },
+  "P5 CST-Two-Tier": {
+   "N1": "partial: causal-set carrier",
+   "N2": "partial: fibre classification (S19/S20)",
+   "N3": "partial: shared T551-T553",
+   "N4": "open (T592 applies to the algebra)",
+   "N5": "open",
+   "N6": "open"
+  },
+  "P6 CFS-Two-Tier": {
+   "N1": "partial: shared CFS identities",
+   "N2": "open",
+   "N3": "NO-GO for orientation selection (T571, shared)",
+   "N4": "open (T592)",
+   "N5": "open",
+   "N6": "open"
+  }
+ }
+}

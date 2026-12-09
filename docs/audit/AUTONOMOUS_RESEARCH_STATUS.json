@@ -1,21 +1,21 @@
 {
   "task_range": [
-    306,
-    439
+    440,
+    713
   ],
-  "last_completed_task": 439,
-  "next_task": 440,
-  "input_head": "a0f6a28bf5aa5066f4da9cbc4d3d8f8fa0219343",
+  "last_completed_task": 713,
+  "next_task": 714,
+  "input_head": "f89f61732ed0c3cccf18b5ea957eb08ea9f6c437",
   "branch": "ccdr-derivation-audit",
-  "committed_head": "a0f6a28bf5aa5066f4da9cbc4d3d8f8fa0219343",
-  "working_tree": "Session 20 delta against a0f6a28 delivered as session20.patch; uncommitted (placeholder identity refused); no push/history rewrite",
-  "verification": "TASK306_PLUS_VERIFICATION_SUMMARY.json",
-  "manifest": "TASK306_PLUS_CHANGED_FILES.txt",
-  "proofs": "TASK306_PLUS_MATHEMATICAL_RESULTS.md",
-  "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK440_PLUS.md",
+  "committed_head": "f89f61732ed0c3cccf18b5ea957eb08ea9f6c437",
+  "working_tree": "Session 21 delta against f89f617 delivered as session21.patch; uncommitted (placeholder identity refused); no push/history rewrite",
+  "verification": "TASK440_PLUS_VERIFICATION_SUMMARY.json",
+  "manifest": "TASK440_PLUS_CHANGED_FILES.txt",
+  "proofs": "TASK440_PLUS_MATHEMATICAL_RESULTS.md",
+  "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK714_PLUS.md",
   "physical_SM_derived": false,
   "six_physical_paths": {
-    "P1": "OPEN",
+    "P1": "OPEN (conditional synthesis T680 under H1-H8)",
     "P2": "OPEN",
     "P3": "OPEN",
     "P4": "OPEN",
@@ -45,39 +45,54 @@
       "working_tree": "Session 18 delta against 420f1939 delivered as session18.patch; uncommitted (placeholder identity refused); no push/history rewrite",
       "verification": "TASK197_PLUS_VERIFICATION_SUMMARY.json",
       "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK242_PLUS.md"
+    },
+    "session20": {
+      "task_range": [
+        306,
+        439
+      ],
+      "input_head": "a0f6a28bf5aa5066f4da9cbc4d3d8f8fa0219343",
+      "committed_head": "a0f6a28bf5aa5066f4da9cbc4d3d8f8fa0219343",
+      "working_tree": "Session 20 delta against a0f6a28 delivered as session20.patch; uncommitted (placeholder identity refused); no push/history rewrite",
+      "verification": "TASK306_PLUS_VERIFICATION_SUMMARY.json",
+      "manifest": "TASK306_PLUS_CHANGED_FILES.txt",
+      "proofs": "TASK306_PLUS_MATHEMATICAL_RESULTS.md",
+      "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK440_PLUS.md",
+      "session": 20,
+      "correction_session21": "Session 20 is committed as f89f617 (= a0f6a28 + session20.patch, tree a25c1b54); 'uncommitted' wording is historical"
     }
   },
-  "pending_tasks": [
-    "native J/orientation selector (T348/T346 no-go under Aut(O); needs new CCDR input)",
-    "associative first-order structure (T365)",
-    "uniform/simplicial admissibility beyond T335; 4D nonabelian index (337-339)",
-    "locality uniform in refinement (340-342)",
-    "CST spinor/Dirac (371/372)",
-    "n=2 CFS KKT/global minimisers (375/376)",
-    "Two-Tier Dirac/chiral generation (385/386)",
-    "Dixon CST module (390-392)",
-    "layer-level maps (406-421)"
-  ],
-  "six_path_matrix": "TASK306_PLUS_SIX_PATH_MATRIX.json",
-  "six_by_layer_matrix": "TASK306_PLUS_SIX_BY_LAYER_MATRIX.json",
-  "proof_graph": "TASK306_PLUS_PROOF_DEPENDENCIES.json",
-  "substitution_graph": "TASK306_PLUS_SUBSTITUTION_GRAPH.json",
-  "source_audit": "TASK306_PLUS_SOURCE_AUDIT.md",
+  "pending_tasks": "see NEXT_SESSION_CHECKPOINT_TASK714_PLUS.md priority queue",
+  "six_path_matrix": "TASK440_PLUS_SIX_PATH_MATRIX.json",
+  "six_by_layer_matrix": "TASK440_PLUS_SIX_BY_LAYER_MATRIX.json",
+  "proof_graph": "TASK440_PLUS_PROOF_DEPENDENCIES.json",
+  "substitution_graph": "TASK440_PLUS_SUBSTITUTION_GRAPH.json",
+  "source_audit": "TASK440_PLUS_SOURCE_AUDIT.md",
   "previous_session": {
+    "session": 20,
     "task_range": [
-      242,
-      305
+      306,
+      439
     ],
-    "input_head": "b57e61f86faaa5bd1d844f915c2f9c46e594f4ff",
-    "committed_head": "b57e61f86faaa5bd1d844f915c2f9c46e594f4ff",
-    "working_tree": "Session 19 delta against b57e61f delivered as session19.patch; uncommitted (placeholder identity refused); no push/history rewrite",
-    "verification": "TASK242_PLUS_VERIFICATION_SUMMARY.json",
-    "manifest": "TASK197_PLUS_CHANGED_FILES.txt",
-    "proofs": "TASK242_PLUS_MATHEMATICAL_RESULTS.md",
-    "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK306_PLUS.md",
-    "source_audit": "TASK242_PLUS_SOURCE_AUDIT.md",
-    "session": 19,
-    "provenance_correction": "Session 19 was later committed verbatim as a0f6a28 (placeholder identity, message 'upd'); the 'uncommitted' working_tree note above is historical."
+    "committed_as": "f89f61732ed0c3cccf18b5ea957eb08ea9f6c437"
   },
-  "open_carry_over": "see NEXT_SESSION_CHECKPOINT_TASK440_PLUS.md"
+  "open_carry_over": [
+    "simplicial/uniform extension of T491",
+    "native replacement of hypotheses H1-H8 (T680)",
+    "generation number (T525)",
+    "CST overlap-type index (T553)",
+    "CFS->CST weaker reconstruction",
+    "non-derivation su(3) actions on the Two-Tier crossed product",
+    "layer swaps"
+  ],
+  "session": 21,
+  "session21_new_operations": [
+    "octonion-complex-structure-selection-certificate",
+    "octonion-chiral-protection-hypercharge-certificate",
+    "cdt-overlap-pairwise-admissibility-certificate",
+    "two-tier-full-derivation-certificate",
+    "cst-chirality-grading-certificate",
+    "cfs-conjugation-orientation-certificate"
+  ],
+  "gates_passed": 0
 }
