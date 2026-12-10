@@ -132,6 +132,24 @@ CONTINUATION = {
     "QuantumSl2Algebra": ("UqSl2Module(Q,v)", "Exact type-1 U_q(sl2) modules q=v^2, rational v!=0,+/-1, highest weight<=6; actual generator/coproduct actions, finite universal-R evaluation, computed Clebsch intertwiners, fusion, quantum traces and ribbon balancing, pair/triple total highest weight<=6; not general Lie type or root-of-unity categories", "structures/QuantumSl2Module", "ContinuationGenericQuantumExactTest"),
 }
 ADVANCED.update(CONTINUATION)
+# Campaign 32 (32-category completion): generic constructors with exhaustive validation; bounded, not complete theories.
+CAMPAIGN32 = {
+    "SuperPolynomialAlgebra": ("SuperPoly(Q)", "Bigraded (degree, weight, parity) polynomial superalgebras with Bernstein total parity, <=24 generators and <=20000 terms; graded derivations, odd antibracket/BV Laplacian on declared conjugate pairs, quantum master defect, nilpotent canonical transformations exp(ad Psi), gauge-fixing phi*=dPsi/dphi and Berezinians; not infinite-dimensional field theory", "structures/SuperPolynomial", "Campaign32BVKoszulTateExactTest"),
+    "SemiFreeDGAAlgebra": ("SemiFreeDGA(Q)", "Semi-free graded-commutative DGAs on <=24 generators with checked square-zero derivation; cohomology in (degree, weight) pieces (piece dimension<=600), primitives, tensor products, Koszul-Tate resolutions of regular/reducible polynomial constraints and BV master-action differentials; bridge to ExteriorDGA; Tate cohomology killing and automatic Koszul-Tate resolutions (<=24 generators, weight<=12)", "structures/SemiFreeDGA", "Campaign32BVKoszulTateExactTest"),
+    "LieSuperalgebraAlgebra": ("LieSuper(Q)", "Arbitrary finite-dimensional Lie superalgebras over Q (dim<=16) from structure constants with exhaustive super-Jacobi checks; gl(p|q), generated subalgebras of gl(p|q), ideals, quotients, centres, derived/lower central series, Killing form and the generic Chevalley-Eilenberg DGA constructor (sign d c^k = -1/2 sum (-1)^{p_i(p_j+1)} f^k_ij c^i c^j)", "structures/LieSuperElement", "Campaign32SuperLieCEExactTest"),
+    "SuperRepresentationAlgebra": ("SuperRep(Q)", "Finite-dimensional super-representations (dim<=16) with exhaustive homomorphism checks; defining/adjoint/trivial modules, tensor, dual, invariants, generated submodules, quotients, weights, supertrace and super-Schur commutants", "structures/SuperRepresentation", "Campaign32SuperRepresentationExactTest"),
+    "SemiFreeDGAMorphismAlgebra": ("DGAMap(Q)", "Morphisms of semi-free DGAs given on generators with exact chain-map checks, composition, identity, induced cohomology ranks, bounded quasi-isomorphism tests on pieces, and CE functoriality CE(h)->CE(g) from Lie superalgebra morphisms", "structures/SemiFreeDGAMorphism", "Campaign32SuperLieCEExactTest"),
+    "FiniteHopfAlgebra": ("FiniteHopf(Q)", "Generic finite-dimensional coalgebra/bialgebra/Hopf presentations over Q (dim<=16) with exhaustive axiom checks; tensor, dual, quotients by verified Hopf ideals, sub-Hopf closure, primitives, integrals, Larson-Sweedler semisimplicity, antipode order, quasitriangularity and convolution-algebra morphisms", "structures/FiniteHopfElement", "Campaign32FiniteHopfExactTest"),
+    "NumberFieldAlgebra": ("NumberField(Q)", "Algebraic number fields Q[x]/(m) with proved-irreducible m (degree<=24); exact arithmetic, norms, traces, minimal polynomials, Zassenhaus factorization over Q (degree<=40), Trager factorization over K (deg*[K:Q]<=24), embeddings, automorphisms, composita, splitting fields with all roots, discriminants and resolvent Galois groups for degree<=4; maximal orders/integral bases and field discriminants (p-maximal enlargement, <=65536 candidates per step), Galois groups as root permutations (degree<=7, splitting degree<=24) with transitivity/solvability/cyclicity", "structures/NumberFieldElement", "Campaign32GaloisExactTest"),
+    "FusionCategoryAlgebra": ("Fusion(Qbar)", "Multiplicity-free fusion categories (rank<=8) with exact F/R-symbols in number fields; exhaustive pentagon and hexagon checks, gauge transformations, quantum and global dimensions, twists, S-matrix, modularity and Verlinde; Fibonacci, Ising, pointed Vec_Zn^omega, bicharacter braidings and Tambara-Yamagami families; no pentagon solver", "structures/FusionCategoryElement", "Campaign32FusionCategoryExactTest"),
+    "NCQuotientAlgebra": ("NCAlgebra(Q)", "Finitely presented associative algebras Q<x>/(R) (<=6 generators) via Groebner-Shirshov completion with explicit bounds (word<=14, basis<=160); normal forms, Hilbert functions and finite-dimensional bridges to FiniteAssociative(Q); incomplete completions are refused", "structures/NCQuotientElement", "Campaign32NCRewritingExactTest"),
+    "PoissonAlgebra": ("Poisson(Q)", "Polynomial Poisson structures on Q^n (n<=8) with symbolic Jacobi check; Hamiltonian fields, bounded Casimir and Poisson-cohomology slices, Lie-Poisson structures, exact Moyal product for constant pi and Kontsevich star product through hbar^2 with associativity checks", "structures/PoissonElement", "Campaign32PoissonDeformationExactTest"),
+    "JordanAlgebra": ("Jordan(Q)", "Generic finite-dimensional Jordan algebras over Q (dim<=16) with exhaustive linearised Jordan identity; special A+, spin factors, H_n(Q), U-operators, triple products, minimal polynomials, Peirce data, derivations and trace-form semisimplicity", "structures/JordanElement", "Campaign32JordanExactTest"),
+    "RootSystemAlgebra": ("RootSystem(A-G)", "Finite root systems of types A-G (rank<=8): positive roots, Cartan/Gram matrices, Weyl group orders (orbits<=100000), Weyl dimension formula, Freudenthal dominant multiplicities and characters (<=20000 weights), tensor-product decomposition, Chevalley realisations of classical Lie algebras (dim<=16) and quantum Serre presentations of U_v(n+) with PBW/Kostant Hilbert series", "structures/RootSystem", "Campaign32RootSystemExactTest"),
+    "MatrixAlgebraAlgebra": ("MatrixAlgebra(Q)", "Unital subalgebras of M_n(Q) (n<=12) generated by given matrices: Jacobson radical, centre, commutant, bicommutant, factor test, central and Wedderburn idempotents with block data [dim, centre degree, m*s]; exact spectral theory of rational matrices (primary projections, Jordan partitions per irreducible factor, Jordan-Chevalley decomposition) and Born-rule measures/expectations/variances of rational density matrices", "structures/MatrixAlgebraStructure", "Campaign32MatrixAlgebraSpectralExactTest"),
+    "QuadraticSpaceAlgebra": ("QuadraticSpace(Q)", "Rational quadratic spaces with arbitrary symmetric Gram matrices (n<=12); certified congruence diagonalisation, reflections, signature/discriminant, Hilbert symbols and Hasse invariants at all places, Hasse-Minkowski isometry and isotropy, bridge to Clifford(Q,diag); reflection factorisation (<=2n) and spinor norms of isometries, versors, Clifford/Pin/Spin recognition of arbitrary Clifford elements (n<=8), local Brauer invariants and splitting of Cl/Cl_0", "structures/QuadraticSpaceElement", "Campaign32QuadraticFormExactTest"),
+}
+ADVANCED.update(CAMPAIGN32)
 OWNERS.update({owner: (entry[0], entry[1]) for owner, entry in ADVANCED.items()})
 
 INTERFACES = {
@@ -2334,11 +2352,27 @@ def record(identifier, owner, concept, paths, operation=None):
             tests += ["groupimp/src/test/java/mathematics/AdvancedIntegrityExactTest.java"]
         if owner in CONTINUATION:
             tests += ["groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java", "groupimp/src/test/java/mathematics/ContinuationIntegrityExactTest.java"]
+        if owner in CAMPAIGN32:
+            tests += ["groupimp/src/test/java/mathematics/Campaign32NativeTestSupport.java", "groupimp/src/test/java/mathematics/Campaign32NativeFlowExactTest.java"]
         dependencies = {
             "FiniteKTheoryAlgebra": ["structures/FiniteBlockStarMap", "structures/FiniteKKClass", "linear/FiniteEvenFredholmCycle"],
             "ComplexOperatorAlgebra": ["linear/FiniteComplexSpectralTriple", "linear/FiniteComplexRealStructure", "linear/ComplexRationalMatrix"],
             "TruncatedHeisenbergAlgebra": ["structures/BoundedVertexMode"],
             "PointedBraidedAlgebra": ["structures/PointedRibbonData"],
+            "SuperPolynomialAlgebra": ["structures/ExactLinear"],
+            "SemiFreeDGAAlgebra": ["structures/ExactLinear", "structures/SuperPolynomial"],
+            "LieSuperalgebraAlgebra": ["structures/ExactLinear", "structures/SemiFreeDGA"],
+            "SuperRepresentationAlgebra": ["structures/ExactLinear", "structures/LieSuperElement"],
+            "SemiFreeDGAMorphismAlgebra": ["structures/SemiFreeDGA", "structures/LieSuperElement"],
+            "FiniteHopfAlgebra": ["structures/ExactLinear"],
+            "NumberFieldAlgebra": ["numbers/PolynomialFactorization", "numbers/PolynomialIrreducibility", "structures/ExactLinear", "structures/NumberFieldArithmetic"],
+            "FusionCategoryAlgebra": ["structures/NumberFieldElement", "numbers/PolynomialFactorization"],
+            "NCQuotientAlgebra": ["structures/FiniteAssociativeElement"],
+            "PoissonAlgebra": ["structures/ExactLinear"],
+            "JordanAlgebra": ["structures/ExactLinear", "structures/FiniteAssociativeElement"],
+            "QuadraticSpaceAlgebra": ["linear/RationalClifford", "structures/NumberFieldElement", "structures/OrthogonalGroupTools"],
+            "RootSystemAlgebra": ["structures/LieSuperElement", "structures/NCQuotientElement"],
+            "MatrixAlgebraAlgebra": ["structures/MatrixAlgebraElement", "structures/ExactLinear", "numbers/PolynomialFactorization"],
         }
         paths += ["groupimp/src/main/java/mathematics/"+p+".java" for p in dependencies.get(owner, [])]
         if owner in ("TruncatedHeisenbergAlgebra", "PointedBraidedAlgebra", "RationalQuadraticField", "TruncatedMoyalAlgebra", "AlbertJordanAlgebra"):
@@ -2669,6 +2703,8 @@ def record(identifier, owner, concept, paths, operation=None):
     }
     if owner in ADVANCED:
         value["provenance"].update(implemented_by="Academia Co-scientist", generated_by_model="GPT-6.1 Sol", date="2026-12-10", definition_source="docs/ADVANCED_MATHEMATICS.md")
+        if owner in CAMPAIGN32:
+            value["provenance"].update(generated_by_model="Opus 5.5", definition_source="docs/MASTER_PROMPT_32_CATEGORY_AUDIT.md")
         value["known_limitations"].append(ADVANCED[owner][1])
         if not operation:
             value["implementation_status"] = "PARTIAL"

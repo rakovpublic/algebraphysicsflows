@@ -108,6 +108,12 @@ public final class PolynomialIrreducibility {
     }
 
     private static FactorSearch hasFactorOfDegree(BigInteger[] f, int degree) {
+        Object result = searchFactor(f, degree);
+        return result instanceof Polynomial ? FactorSearch.FOUND : (FactorSearch) result;
+    }
+
+    /** Returns an exact factor of the given degree, or FactorSearch.NONE / UNRESOLVED. */
+    private static Object searchFactor(BigInteger[] f, int degree) {
         int points = degree + 1;
         Rational[][] vandermondeInverse = vandermondeInverse(points);
         if (vandermondeInverse == null) return FactorSearch.UNRESOLVED;
@@ -117,7 +123,7 @@ public final class PolynomialIrreducibility {
         long combinations = 1L;
         for (int i = 0; i < points; i++) {
             BigInteger value = evaluate(f, i);
-            if (value.signum() == 0) return FactorSearch.FOUND; // integer root
+            if (value.signum() == 0) return new Polynomial(Rational.of(-i), Rational.ONE); // integer root
             if (value.abs().bitLength() > MAX_VALUE_BITS) return FactorSearch.UNRESOLVED;
             values[i] = value;
             List<BigInteger> signed = signedDivisors(value.abs());
@@ -131,7 +137,7 @@ public final class PolynomialIrreducibility {
         while (true) {
             Rational[] sampled = new Rational[points];
             for (int i = 0; i < points; i++) sampled[i] = Rational.of(divisors.get(i).get(choice[i]));
-            FactorSearch result = testInterpolant(f, degree, vandermondeInverse, sampled);
+            Object result = interpolantFactor(f, degree, vandermondeInverse, sampled);
             if (result != FactorSearch.NONE) return result;
             int position = points - 1;
             while (position >= 0) {
@@ -144,7 +150,34 @@ public final class PolynomialIrreducibility {
         }
     }
 
-    private static FactorSearch testInterpolant(BigInteger[] f, int degree,
+    /**
+     * Complete factorization over Q into monic irreducible factors (with repetition), using the same exact
+     * Kronecker enumeration.  Throws an IMPLEMENTATION_FAILURE when any enumeration would be UNRESOLVED,
+     * so a returned list is always a proved factorization.
+     */
+    public static List<Polynomial> factor(Polynomial polynomial) {
+        Polynomial monic = polynomial.monic();
+        List<Polynomial> out = new ArrayList<Polynomial>();
+        if (monic.degree() <= 0) return out;
+        if (monic.degree() == 1) { out.add(monic); return out; }
+        if (monic.degree() > MAX_DEGREE) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE, "Exact factorization is limited to degree " + MAX_DEGREE);
+        BigInteger[] f = primitiveIntegerCoefficients(monic);
+        if (f == null) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE, "Coefficients exceed the factorization guard");
+        for (int d = 1; d <= monic.degree() / 2; d++) {
+            Object result = searchFactor(f, d);
+            if (result == FactorSearch.UNRESOLVED) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE, "Kronecker enumeration exceeded its guard; factorization unresolved");
+            if (result instanceof Polynomial) {
+                Polynomial g = ((Polynomial) result).monic();
+                out.addAll(factor(g));
+                out.addAll(factor(monic.divideExact(g)));
+                return out;
+            }
+        }
+        out.add(monic);
+        return out;
+    }
+
+    private static Object interpolantFactor(BigInteger[] f, int degree,
             Rational[][] inverse, Rational[] sampled) {
         int points = degree + 1;
         Rational[] coefficients = new Rational[points];
@@ -164,7 +197,7 @@ public final class PolynomialIrreducibility {
         Polynomial candidate = new Polynomial(coefficients);
         if (candidate.degree() != degree) return FactorSearch.NONE;
         Polynomial remainder = new Polynomial(integerCoefficients(f)).remainder(candidate);
-        return remainder.degree() < 0 ? FactorSearch.FOUND : FactorSearch.NONE;
+        return remainder.degree() < 0 ? candidate : FactorSearch.NONE;
     }
 
     private static Rational[] integerCoefficients(BigInteger[] f) {

@@ -2,6 +2,8 @@
 
 **LLM model: GPT-6.1 Sol, running as Academia Co-scientist.** Date: 2026-12-10. Repository `rakovpublic/algebraphysicsflows`, branch `ccdr-derivation-audit`, pinned base `18e735991e10028f7c858bfcf29b573fa4daf831`.
 
+> **Superseded counts (Campaign 32, Opus 5.5):** the runtime now has 123 builders / 3,227 operations. The 31b statements below remain as history. Gaps closed or narrowed in Campaign 32 (generic super-CE, generic finite Hopf, number fields, fusion F/R verification, NC rewriting, general Poisson, Jordan and quadratic forms) are listed in [MASTER_PROMPT_32_CATEGORY_AUDIT.md](MASTER_PROMPT_32_CATEGORY_AUDIT.md).
+
 ## Completion statement
 
 **No: not every requested mathematical theory or phase is fully implemented.** This continuation closes many of campaign 31's concrete implementation gaps with actual bounded algorithms, native carriers and exact tests; it does not relabel the remaining general analytic, arbitrary-signature, arbitrary-presentation or unbounded tasks as complete. Passing finite tests is not a proof that those missing tasks have been solved. No new Standard Model derivation step or physical selection gate is claimed.
