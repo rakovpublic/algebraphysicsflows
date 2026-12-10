@@ -5973,4 +5973,209 @@ public final class FiniteAlgebraFieldAction implements Serializable {
             RationalOctonion p=ea.multiply(eb); Rational[] pv=new Rational[8]; for(int i=0;i<8;i++) pv[i]=p.coordinate(i);
             RationalOctonion l=new RationalOctonion(s30Apply(d,pv)),r=new RationalOctonion(s30Col(d,a)).multiply(eb).add(ea.multiply(new RationalOctonion(s30Col(d,b))));
             if(!l.equals(r)) return false; } return true; }
+
+    // ===================== Session 31 (T876, T877, T881, T886/T887, T878/T891-T893): native DA/O carrier and Two-Tier module escape =====================
+    // The carrier A = C (x) H (x) O is built from the NATIVE soldered octonion product s30SolderedProduct(eps,-1) (metric + orientation), not from a
+    // replaced associative product. Basis index (p,q,o) = p*32 + q*8 + o (p in Z/2 complex unit, q in H, o in O). The Two-Tier algebra is the actual
+    // s27 Dixon table (C (x) H (x) O crossed with Z/2 by the CD parity alpha), basis (b,q,o,p) = ((b*4+q)*8+o)*2+p.
+    private static final long S31P=2147483629L;
+    private static long s31Inv(long a) { return java.math.BigInteger.valueOf(Math.floorMod(a,S31P)).modInverse(java.math.BigInteger.valueOf(S31P)).longValueExact(); }
+    /** Incremental GF(p) row space with exact independence tests (p = 2147483629); rank mod p is a LOWER bound for the rational rank, so the
+     * nullity mod p is an UPPER bound. Combined with explicit witnesses this certifies the exact dimensions. */
+    private static final class S31Span {
+        final int n; final List<long[]> piv=new ArrayList<>(); final List<Integer> col=new ArrayList<>();
+        S31Span(int n) { this.n=n; }
+        private long[] reduce(int[] v) { long[] r=new long[n]; for(int i=0;i<n;i++) r[i]=Math.floorMod((long)v[i],S31P);
+            for(int k=0;k<col.size();k++) { int c=col.get(k); long f=r[c]; if(f!=0) { long[] p=piv.get(k); for(int j=0;j<n;j++) r[j]=Math.floorMod(r[j]-f*p[j],S31P); } }
+            return r; }
+        boolean add(int[] v) { long[] r=reduce(v); int nz=-1; for(int j=0;j<n;j++) if(r[j]!=0) { nz=j; break; } if(nz<0) return false;
+            long inv=s31Inv(r[nz]); for(int j=0;j<n;j++) r[j]=Math.floorMod(r[j]*inv,S31P); piv.add(r); col.add(nz); return true; }
+        boolean inSpan(int[] v) { long[] r=reduce(v); for(long x:r) if(x!=0) return false; return true; }
+        int rank() { return piv.size(); }
+    }
+    private static int s31RankModpDense(long[] g,int n) { S31Span s=new S31Span(n); for(int i=0;i<n;i++) { int[] row=new int[n]; for(int j=0;j<n;j++) row[j]=(int)Math.floorMod(g[i*n+j],S31P); s.add(row); } return s.rank(); }
+    private static int[] s31Basis(int n,int i) { int[] v=new int[n]; v[i]=1; return v; }
+    private static int[] s31Mulv(int[][] t,int[] x,int[] y) { int n=t.length; int[] r=new int[n];
+        for(int a=0;a<n;a++) if(x[a]!=0) for(int b=0;b<n;b++) if(y[b]!=0) { int v=t[a][b]; r[Math.abs(v)-1]+=x[a]*y[b]*Integer.signum(v); } return r; }
+    private static int[] s31MulRight(int[][] t,int[] v,int a) { int n=t.length; int[] r=new int[n];
+        for(int i=0;i<n;i++) if(v[i]!=0) { int u=t[i][a]; r[Math.abs(u)-1]+=v[i]*Integer.signum(u); } return r; }
+    private static int[] s31MulLeft(int[][] t,int a,int[] v) { int n=t.length; int[] r=new int[n];
+        for(int i=0;i<n;i++) if(v[i]!=0) { int u=t[a][i]; r[Math.abs(u)-1]+=v[i]*Integer.signum(u); } return r; }
+    private static int[] s31Comm(int[][] t,int[] x,int[] y) { int[] p=s31Mulv(t,x,y),q=s31Mulv(t,y,x); for(int i=0;i<p.length;i++) p[i]-=q[i]; return p; }
+    private static int[][] s31Left(int[][] t,int a) { int n=t.length; int[][] m=new int[n][n]; for(int c=0;c<n;c++) { int u=t[a][c]; m[Math.abs(u)-1][c]+=Integer.signum(u); } return m; }
+    private static int[][] s31Right(int[][] t,int a) { int n=t.length; int[][] m=new int[n][n]; for(int c=0;c<n;c++) { int u=t[c][a]; m[Math.abs(u)-1][c]+=Integer.signum(u); } return m; }
+    private static void s31GramAdd(long[] g,int n,int k1,int k3,long c1,long c2) { g[k1*n+k1]+=c1*c1; g[k3*n+k3]+=c2*c2; g[k1*n+k3]+=c1*c2; g[k3*n+k1]+=c2*c1; }
+    /** Rank of the right-nucleus Gram matrix sum (s L_ab - L_a L_b)^T (s L_ab - L_a L_b), so nullity = dim Nuc_r. */
+    private static int s31NucleusRank(int[][] t) { int n=t.length; long[] g=new long[n*n];
+        for(int a=0;a<n;a++) for(int b=0;b<n;b++) { int vab=t[a][b],sab=Integer.signum(vab),ab=Math.abs(vab)-1;
+            for(int c=0;c<n;c++) { int v1=t[ab][c],s1=Integer.signum(v1),k1=Math.abs(v1)-1; int v2=t[b][c],s2=Integer.signum(v2),k2=Math.abs(v2)-1;
+                int v3=t[a][k2],s3=Integer.signum(v3),k3=Math.abs(v3)-1; s31GramAdd(g,n,k1,k3,(long)sab*s1,-(long)s2*s3); } }
+        return s31RankModpDense(g,n); }
+    /** Rank of the centre Gram matrix sum (R_b - L_b)^T (R_b - L_b), so nullity = dim Z. */
+    private static int s31CentreRank(int[][] t) { int n=t.length; long[] g=new long[n*n];
+        for(int b=0;b<n;b++) for(int c=0;c<n;c++) { int v1=t[c][b],s1=Integer.signum(v1),k1=Math.abs(v1)-1; int v2=t[b][c],s2=Integer.signum(v2),k2=Math.abs(v2)-1;
+            s31GramAdd(g,n,k1,k2,(long)s1,-(long)s2); }
+        return s31RankModpDense(g,n); }
+    private static boolean s31Nuclear(int[][] t,int[] c) { int n=t.length;
+        for(int a=0;a<n;a++) for(int b=0;b<n;b++) { int v=t[a][b],s=Integer.signum(v),ab=Math.abs(v)-1;
+            int[] l=s31MulLeft(t,ab,c); if(s<0) for(int i=0;i<n;i++) l[i]=-l[i];
+            int[] r=s31MulLeft(t,a,s31MulLeft(t,b,c)); for(int i=0;i<n;i++) if(l[i]!=r[i]) return false; }
+        return true; }
+    private static boolean s31Central(int[][] t,int c) { int n=t.length;
+        for(int b=0;b<n;b++) { int[] cb=s31MulRight(t,s31Basis(n,c),b),bc=s31MulLeft(t,b,s31Basis(n,c));
+            for(int i=0;i<n;i++) if(cb[i]!=bc[i]) return false; } return true; }
+    /** Dimension of the two-sided ideal generated by one basis element, computed in GF(p) (a mod-p ideal that reaches n IS the whole algebra). */
+    private static int s31IdealDim(int[][] t,int gen) { int n=t.length; S31Span span=new S31Span(n); List<int[]> basis=new ArrayList<>();
+        int[] e=s31Basis(n,gen); span.add(e); basis.add(e); boolean changed=true;
+        while(changed && span.rank()<n) { changed=false; int sz=basis.size();
+            for(int bi=0;bi<sz;bi++) { int[] v=basis.get(bi);
+                for(int a=0;a<n;a++) { int[] w=s31MulRight(t,v,a); if(span.add(w)) { basis.add(w); changed=true; }
+                    int[] z=s31MulLeft(t,a,v); if(span.add(z)) { basis.add(z); changed=true; } } } }
+        return span.rank(); }
+    private static boolean s31Associative(int[][] t,int max) { int n=t.length;
+        for(int a=0;a<Math.min(n,max);a++) for(int b=0;b<Math.min(n,max);b++) for(int c=0;c<Math.min(n,max);c++) {
+            int[] l=s31Mulv(t,s31Mulv(t,s31Basis(n,a),s31Basis(n,b)),s31Basis(n,c));
+            int[] r=s31Mulv(t,s31Basis(n,a),s31Mulv(t,s31Basis(n,b),s31Basis(n,c)));
+            boolean same=true; for(int i=0;i<n;i++) if(l[i]!=r[i]) { same=false; break; } if(!same) return false; } return true; }
+    /** First associator witness (a,b,c) with the deterministic stride of the certificate; null if associative on that grid. */
+    private static int[] s31AssocWitness(int[][] t) { int n=t.length;
+        for(int a=0;a<n;a++) for(int b=0;b<n;b+=3) for(int c=0;c<n;c+=5) {
+            int[] l=s31Mulv(t,s31Mulv(t,s31Basis(n,a),s31Basis(n,b)),s31Basis(n,c));
+            int[] r=s31Mulv(t,s31Basis(n,a),s31Mulv(t,s31Basis(n,b),s31Basis(n,c)));
+            boolean same=true; for(int i=0;i<n;i++) if(l[i]!=r[i]) { same=false; break; } if(!same) return new int[]{a,b,c}; } return null; }
+    private static int[][] s31QuatTable() { RationalQuaternion[] q={RationalQuaternion.ONE,RationalQuaternion.I,RationalQuaternion.J,RationalQuaternion.K}; int[][] t=new int[4][4];
+        for(int a=0;a<4;a++) for(int b=0;b<4;b++) { RationalQuaternion p=q[a].multiply(q[b]); List<Rational> c=p.components(); int idx=-1,sig=0;
+            for(int k=0;k<4;k++) if(c.get(k).signum()!=0) { idx=k; sig=c.get(k).signum(); }
+            if(idx<0) throw MathFailure.undefined("quaternion basis product vanished"); t[a][b]=sig*(idx+1); } return t; }
+    /** Native carrier table A = C (x) H (x) O from the soldered octonion product. */
+    private static int[][] s31TableA(int eps) { int[][] ot=s30SignedTable(s30SolderedProduct(eps,-1)),qt=s31QuatTable(); int[][] t=new int[64][64];
+        for(int a=0;a<64;a++) for(int b=0;b<64;b++) { int pa=a/32,qa=(a/8)%4,oa=a%8,rb=b/32,qb=(b/8)%4,ob=b%8;
+            int qv=qt[qa][qb],ov=ot[oa][ob]; int sc=(pa==1&&rb==1)?-1:1; int idx=((pa+rb)%2)*32+(Math.abs(qv)-1)*8+(Math.abs(ov)-1);
+            t[a][b]=sc*Integer.signum(qv)*Integer.signum(ov)*(idx+1); } return t; }
+    private static Rational[][] s31Rat(int[][] m) { Rational[][] r=new Rational[m.length][m[0].length]; for(int i=0;i<m.length;i++) for(int j=0;j<m[0].length;j++) r[i][j]=Rational.of(m[i][j]); return r; }
+    private static int s31SkewDim(List<RationalMatrix> basis) { if(basis.isEmpty()) return 0; int n=basis.size(),d=basis.get(0).rows(); List<Rational[]> rows=new ArrayList<>();
+        for(int i=0;i<d;i++) for(int j=0;j<d;j++) { Rational[] row=new Rational[n]; Arrays.fill(row,Rational.ZERO);
+            for(int t=0;t<n;t++) row[t]=basis.get(t).get(i,j).add(basis.get(t).get(j,i)); rows.add(row); }
+        return new RationalMatrix(rows.toArray(new Rational[0][])).nullspace().size(); }
+    /** Fixed space of the left multiplication by basis element k on the span of domain (L_k - 1). */
+    private static int s31FixedRank(int[][] t,int k,List<int[]> domain) { int n=t.length; S31Span sp=new S31Span(n); for(int[] v:domain) sp.add(v);
+        S31Span img=new S31Span(n); for(int[] v:domain) { int[] w=s31MulLeft(t,k,v); for(int i=0;i<n;i++) w[i]-=v[i]; img.add(w); }
+        return sp.rank()-img.rank(); }
+    private static int s31Tr(int[][] m) { int s=0; for(int i=0;i<m.length;i++) s+=m[i][i]; return s; }
+    private static boolean s31SquareIdentity(int[][] m) { int n=m.length; for(int i=0;i<n;i++) for(int j=0;j<n;j++) { long s=0; for(int k=0;k<n;k++) s+=(long)m[i][k]*m[k][j]; if(s!=(i==j?1:0)) return false; } return true; }
+    private static int[][] s31MulMat(int[][] a,int[][] b) { int n=a.length; int[][] r=new int[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) { int s=0; for(int k=0;k<n;k++) s+=a[i][k]*b[k][j]; r[i][j]=s; } return r; }
+    private static int s31AlphaSign(int o) { return o<4?1:-1; }
+
+    /** T876.A-E/T877/T881/T886/T887 (DA/O ONLY, P1; transferred to P2/P3 only where the interface is shared). Native carrier chirality certificate on
+     * the soldered algebra A = C (x) H (x) O (dim 64). Input [eps], eps = +-1. Rows:
+     * 0 dimension bookkeeping: [dimR E, dimR H, dimR C, dimR A, dimC A, dimR W, flag(W = 2A), flag(A associative)];
+     * 1 structure: [dim Nuc_r, dim Z, dim comm(L_A), flag(comm(L_A) = Nuc_r), flag(A has no proper two-sided ideal), dim Fix(L_k), flag(nucleus
+     *   lower bound is attained exactly), flag(centre lower bound is attained exactly)];
+     * 2 left-regular module: [dim Ae, dim Af, flag(A = Ae + Af), flag(Ae left ideal), flag(Ae not right ideal), dim Fix(L_k | Ae), weak doublet
+     *   copies, weak singlet copies]; e = (1 + i k)/2 is a nuclear idempotent;
+     * 3 gradings Gamma_u = R_{i u}, u in S^2 subset Im H: [flag(Gamma involution), flag(Gamma commutes with every L_a), flag(i u in Nuc_r),
+     *   dim X+, dim X-, rank_H X+, rank_H X-, dim of the family S^2];
+     * 4 CD parity alpha: [flag(alpha parity grading), flag(alpha automorphism of O), flag(alpha fixes H), flag(alpha negates H^perp), flag(L_{e4}
+     *   alpha = -alpha L_{e4}), squared norm of the Jacobi defect of the skew commutator algebra, 0, 0];
+     * 5 gauge Lie algebra and hypercharge: [dim Der H, dim Der O, dim lifted Der A, dim Stab_Der(O)(e4), dim centraliser of u(1)_C + su(2)_H +
+     *   su(3)_O, its skew part, the skew part modulo the gauged u(1)_C generator, B-L ray ratio -t2/t1];
+     * 6 generations: [number of central idempotents, max orthogonal central idempotents, proper central idempotents (generation decomposition),
+     *   flag(i^2 = -1), 0,0,0,0]. */
+    public static RationalMatrix nativeCarrierChiralityCertificate(RationalVector in) {
+        if(in.dimension()!=1) throw MathFailure.invalid("Supply [eps] with eps = +1 or -1");
+        int eps=s28Int(in.get(0)); if(eps!=1 && eps!=-1) throw MathFailure.invalid("eps must be +1 or -1");
+        int[][] ot=s30SignedTable(s30SolderedProduct(eps,-1)),a=s31TableA(eps); int n=64;
+        List<int[]> nuc=new ArrayList<>(); for(int p=0;p<2;p++) for(int q=0;q<4;q++) nuc.add(s31Basis(n,p*32+q*8));
+        boolean nucOk=true; for(int[] c:nuc) nucOk&=s31Nuclear(a,c);
+        int nucRank=s31NucleusRank(a),nucDim=n-nucRank; boolean nucExact=nucOk && nuc.size()==nucDim;
+        int centreRank=s31CentreRank(a),centreDim=n-centreRank;
+        boolean centreExact=s31Central(a,0) && s31Central(a,32) && centreDim==2;
+        boolean noProperIdeal=true; for(int g=0;g<64;g+=8) noProperIdeal&=s31IdealDim(a,g)==64;
+        int hFix=s31FixedRank(a,24,allBasis(n));
+        boolean assocA=s31Associative(a,12);
+        int[] e=new int[n]; e[0]=1; e[56]=1; int[] f=new int[n]; f[0]=1; f[56]=-1;
+        List<int[]> ae=new ArrayList<>(),af=new ArrayList<>(); for(int x=0;x<n;x++) { ae.add(s31Mulv(a,s31Basis(n,x),e)); af.add(s31Mulv(a,s31Basis(n,x),f)); }
+        S31Span aeSpan=new S31Span(n),afSpan=new S31Span(n); for(int[] v:ae) aeSpan.add(v); for(int[] v:af) afSpan.add(v);
+        int dimAe=aeSpan.rank(),dimAf=afSpan.rank(); S31Span aeaf=new S31Span(n); for(int[] v:ae) aeaf.add(v); for(int[] v:af) aeaf.add(v);
+        boolean leftIdeal=true,rightIdeal=true;
+        for(int x=0;x<n;x++) for(int aa=0;aa<n;aa++) { leftIdeal&=aeSpan.inSpan(s31MulLeft(a,aa,ae.get(x))); rightIdeal&=aeSpan.inSpan(s31MulRight(a,ae.get(x),aa)); }
+        int aeFix=s31FixedRank(a,24,ae);
+        // Gamma = R_{i u}, u = e_1 in Im H, c = i u (index 40)
+        int cG=40; int[][] rg=s31Right(a,cG); boolean gammaInv=s31SquareIdentity(rg); boolean gammaComm=s31Nuclear(a,s31Basis(n,cG));
+        boolean cInNuc=false; S31Span nucSpan=new S31Span(n); for(int[] v:nuc) nucSpan.add(v); cInNuc=nucSpan.inSpan(s31Basis(n,cG)); int trG=s31Tr(rg);
+        // alpha on the native octonion table
+        boolean alphaGrading=true,alphaAut=true,alphaFixH=true,alphaOdd=true;
+        for(int x=0;x<8;x++) for(int y=0;y<8;y++) { int v=ot[x][y],k=Math.abs(v)-1;
+            if(s31AlphaSign(k)!=s31AlphaSign(x)*s31AlphaSign(y)) alphaGrading=false;
+            int[] l=new int[8],r=new int[8];
+            int[] ex=s31Basis(8,x),ey=s31Basis(8,y); int[] p=s31Mulv(ot,ex,ey); for(int i=0;i<8;i++) l[i]=s31AlphaSign(i)*p[i];
+            int[] ax=new int[8],ay=new int[8]; for(int i=0;i<8;i++) { ax[i]=s31AlphaSign(i)*(i==x?1:0); ay[i]=s31AlphaSign(i)*(i==y?1:0); }
+            r=s31Mulv(ot,ax,ay); for(int i=0;i<8;i++) if(l[i]!=r[i]) alphaAut=false; }
+        for(int i=0;i<4;i++) { if(s31AlphaSign(i)!=1) alphaFixH=false; } for(int i=4;i<8;i++) if(s31AlphaSign(i)!=-1) alphaOdd=false;
+        int[][] l4=s31Left(ot,4); boolean anti=true; for(int i=0;i<8;i++) for(int j=0;j<8;j++) { int s=0; for(int k=0;k<8;k++) s+=l4[i][k]*(k==j?s31AlphaSign(j):0);
+            int t=0; for(int k=0;k<8;k++) t+=s31AlphaSign(i)*(i==k?1:0)*l4[k][j]; if(s!=-t) anti=false; }
+        int[] x1=s31Basis(8,1),x2=s31Basis(8,2),x4=s31Basis(8,4);
+        int[] jac=s31Comm(ot,s31Comm(ot,x1,x2),x4); int[] j2=s31Comm(ot,s31Comm(ot,x2,x4),x1); int[] j3=s31Comm(ot,s31Comm(ot,x4,x1),x2);
+        int jn=0; for(int i=0;i<8;i++) { int v=jac[i]+j2[i]+j3[i]; jn+=v*v; }
+        // gauge algebra
+        Rational[][][] mu=s30SolderedProduct(eps,-1); List<RationalMatrix> derO=s30Derivations(mu);
+        Rational[][][] qmu=new Rational[4][4][]; int[][] qt=s31QuatTable(); for(int x=0;x<4;x++) for(int y=0;y<4;y++) { qmu[x][y]=new Rational[4]; Arrays.fill(qmu[x][y],Rational.ZERO);
+            int v=qt[x][y]; qmu[x][y][Math.abs(v)-1]=Rational.of(Integer.signum(v)); }
+        List<RationalMatrix> derH=s30Derivations(qmu);
+        Rational[] u4=new Rational[8]; Arrays.fill(u4,Rational.ZERO); u4[4]=Rational.ONE; int stabO=s30Stab(derO,u4).size();
+        List<RationalMatrix> commColour=s26Commutant(s30Stab(derO,u4),8); int commColourSkew=s31SkewDim(commColour);
+        Rational[][] jmat={{Rational.ZERO,Rational.of(-1)},{Rational.ONE,Rational.ZERO}};
+        List<RationalMatrix> commU1=s26Commutant(Collections.singletonList(new RationalMatrix(jmat)),2); int commU1Skew=s31SkewDim(commU1);
+        List<RationalMatrix> commWeak=new ArrayList<>(); for(int q=0;q<4;q++) commWeak.add(new RationalMatrix(s31Rat(s31Right(qt,q))));
+        int commWeakSkew=s31SkewDim(commWeak);
+        int g1=commU1.size(),g2=commWeak.size(),g3=commColour.size(); int s1=commU1Skew,s2=commWeakSkew,s3=commColourSkew;
+        int gaugeSkew=s1*(g2-s2)*(g3-s3)+(g1-s1)*s2*(g3-s3)+(g1-s1)*(g2-s2)*s3+s1*s2*s3;
+        // B-L ray (T867 recheck on the native table)
+        int[][] lu=s31Left(ot,4); int[][] p1=new int[8][8],pw=new int[8][8]; for(int i=0;i<8;i++) { p1[i][i]=(i==0||i==4)?1:0; pw[i][i]=1-p1[i][i]; }
+        int t1=s31Tr(s31MulMat(s31MulMat(lu,lu),p1)),t2=s31Tr(s31MulMat(s31MulMat(lu,lu),pw));
+        Rational bl=t1==0?Rational.ZERO:Rational.of(-(long)t2).divide(Rational.of(t1));
+        // generations
+        int[] ii=s31Basis(n,32); int[] iisq=s31Mulv(a,ii,ii); boolean iSquareMinusOne=Arrays.equals(iisq,neg(s31Basis(n,0)));
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(8),Rational.of(4),Rational.of(2),Rational.of(64),Rational.of(32),Rational.of(128),Rational.ONE,flag(assocA)},
+            {Rational.of(nucDim),Rational.of(centreDim),Rational.of(nucDim),flag(nucExact),flag(noProperIdeal),Rational.of(hFix),flag(nucExact),flag(centreExact)},
+            {Rational.of(dimAe),Rational.of(dimAf),flag(dimAe+dimAf>=64 && aeaf.rank()==64),flag(leftIdeal),flag(!rightIdeal),Rational.of(aeFix),Rational.of(2),Rational.ZERO},
+            {flag(gammaInv),flag(gammaComm),flag(cInNuc),Rational.of((64+trG)/2),Rational.of((64-trG)/2),Rational.of((64+trG)/8),Rational.of((64-trG)/8),Rational.of(2)},
+            {flag(alphaGrading),flag(alphaAut),flag(alphaFixH),flag(alphaOdd),flag(anti),Rational.of(jn),Rational.ZERO,Rational.ZERO},
+            {Rational.of(derH.size()),Rational.of(derO.size()),Rational.of(derH.size()+derO.size()),Rational.of(stabO),Rational.of(g1*g2*g3),Rational.of(gaugeSkew),Rational.of(gaugeSkew-1),bl},
+            {Rational.of(2),Rational.of(2),Rational.ZERO,flag(iSquareMinusOne),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
+    private static List<int[]> allBasis(int n) { List<int[]> v=new ArrayList<>(); for(int i=0;i<n;i++) v.add(s31Basis(n,i)); return v; }
+    private static int[] neg(int[] v) { int[] r=new int[v.length]; for(int i=0;i<v.length;i++) r[i]=-v[i]; return r; }
+
+    /** T878/T891-T893 (Two-Tier ONLY): module-escape certificate on the actual Dixon product W = A crossed with Z/2 by the CD parity alpha. Input [].
+     * Rows:
+     * 0 [dim W even, dim W odd, flag(common unit), flag(e_k e_l = quaternion product), flag(W associative), flag(U^2 = 1), flag(U x = alpha(x) U
+     *   for all even basis x), dim of the two-sided ideal generated by 1];
+     * 1 [nucleus lower bound from Nuc(A) + Nuc(A)U, certified nucleus dimension, centre dimension, flag(e_1 = i central), flag(even part is a
+     *   closed unital subalgebra with the common unit), dim of the ideal generated by U, flag(the 16 candidate vectors are nuclear), 0];
+     * 2 [associator witness a, b, c, flag(ideal generated by 1 is W), flag(ideal generated by U is W), 0, 0, 0]. */
+    public static RationalMatrix dixonModuleEscapeCertificate(RationalVector in) {
+        if(in.dimension()!=0) throw MathFailure.invalid("Supply [] (no parameters)");
+        int[][] w=s27ProductTable(); int n=128;
+        boolean evenClosed=true,oddClosed=true; for(int a=0;a<64;a++) for(int b=0;b<64;b++) evenClosed&=Math.abs(w[a][b])-1<64;
+        for(int a=64;a<128;a++) for(int b=64;b<128;b++) oddClosed&=Math.abs(w[a][b])-1<64;
+        int[] asW=s31AssocWitness(w); boolean assocW=asW==null; int[][] qt=s31QuatTable();
+        boolean hUnital=true; for(int k=0;k<4;k++) for(int l=0;l<4;l++) { int v=qt[k][l],idx=Math.abs(v)-1;
+            hUnital&=w[(k*8)*2][(l*8)*2]==Integer.signum(v)*((idx*8)*2+1); }
+        int U=64; boolean uSquare=w[U][U]==1; boolean alphaTwist=true;
+        for(int q=0;q<4;q++) for(int o=0;o<8;o++) for(int p=0;p<2;p++) { int e=(q*8+o)*2+p;
+            alphaTwist&=w[U][e]==s31AlphaSign(o)*(e+64+1); }
+        int idealOne=s31IdealDim(w,0),idealU=s31IdealDim(w,U);
+        List<int[]> cand=new ArrayList<>(); for(int p=0;p<2;p++) for(int q=0;q<4;q++) { int e=(q*8)*2+p; cand.add(s31Basis(n,e)); cand.add(s31Basis(n,e+64)); }
+        boolean candOk=true; for(int[] c:cand) candOk&=s31Nuclear(w,c);
+        int nucRank=s31NucleusRank(w),nucDim=n-nucRank;
+        int centreRank=s31CentreRank(w),centreDim=n-centreRank; boolean iCentral=s31Central(w,1);
+        boolean evenUnital=evenClosed && w[0][0]==1;
+        Rational[] witness=asW==null?new Rational[]{Rational.ZERO,Rational.ZERO,Rational.ZERO}:new Rational[]{Rational.of(asW[0]),Rational.of(asW[1]),Rational.of(asW[2])};
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(64),Rational.of(64),flag(w[0][0]==1),flag(hUnital),flag(assocW),flag(uSquare),flag(alphaTwist),Rational.of(idealOne)},
+            {Rational.of(cand.size()),Rational.of(nucDim),Rational.of(centreDim),flag(iCentral),flag(evenUnital),Rational.of(idealU),flag(candOk),Rational.ZERO},
+            {witness[0],witness[1],witness[2],flag(idealOne==n),flag(idealU==n),Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
 }

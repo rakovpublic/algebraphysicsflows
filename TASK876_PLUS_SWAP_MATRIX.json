@@ -1,0 +1,37 @@
+{
+  "session": 31,
+  "description": "16 construction swaps and 6 foundation directions audited for transport of the soldered algebra S_sol. Session 31 changes no swap verdict; it adds the foundation-independent module results T876/T878.",
+  "foundation": {
+    "T795 CDT->CST": {"ssol": "forgets eps; time normal survives", "status": "PARTIAL"},
+    "T796 CST->CDT": {"ssol": "not produced", "status": "NO_GO"},
+    "T797 CST->CFS": {"ssol": "conditional on isomorphism and (2,2) symmetry", "status": "PROVED_UNDER_ASSUMPTIONS"},
+    "T798 CFS->CST": {"ssol": "S_sol data are not order data", "status": "NO_GO"},
+    "T799 CDT->CFS": {"ssol": "E_eps(T Sigma) per point", "status": "PROVED_UNDER_ASSUMPTIONS"},
+    "T800 CFS->CDT": {"ssol": "not produced", "status": "NO_GO"}
+  },
+  "construction": {
+    "T801 GFT->EPRL": {"ssol": "Euclidean bivectors carry (L2+,V); Lorentzian none", "status": "CONDITIONAL"},
+    "T802 EPRL->GFT": {"ssol": "spin labels forget n and eps", "status": "PARTIAL"},
+    "T803 TGFT-RG->AS": {"ssol": "only SO(4), fold address forgotten", "status": "PARTIAL"},
+    "T804 AS->TGFT-RG": {"ssol": "metric+foliation gives S_sol; inverse non-unique", "status": "CONDITIONAL"},
+    "T805 TGFT-RG->TN": {"ssol": "canonical monodromy trivial; Regge connection extra", "status": "PARTIAL"},
+    "T806 TN->TGFT-RG": {"ssol": "not recovered", "status": "NO_GO"},
+    "T807 TN->HaPPY": {"ssol": "logical label only (2D)", "status": "PARTIAL"},
+    "T808 HaPPY->TN": {"ssol": "code subspace forgotten", "status": "NO_GO"},
+    "T809 EntGeom->CDT+TN": {"ssol": "eps not recoverable from one slice", "status": "NO_GO"},
+    "T810 CDT+TN->EntGeom": {"ssol": "eps lost", "status": "NO_GO"},
+    "T811 SSM->LGT/Overlap": {"ssol": "derived SO(4) subset of G2 links; full SU(3) supplied", "status": "PARTIAL"},
+    "T812 LGT/Overlap->SSM": {"ssol": "G2 field free beyond SO(4)", "status": "OPEN"},
+    "T813 Geometry->Compactification": {"ssol": "tangent-type bundle, not internal space", "status": "NO_GO"},
+    "T814 Compactification->Geometry": {"ssol": "unique reconstruction not derived", "status": "NO_GO"},
+    "T815 Endpoint->Geometry": {"ssol": "bundle only; D_F supplied", "status": "PARTIAL"},
+    "T816 Geometry->Endpoint": {"ssol": "no finite D_F", "status": "NO_GO"}
+  },
+  "excluded": "oscillating-crystallisation swap",
+  "session31_module_layer": {
+    "statement": "T876/T878 are independent of the swaps: they hold for any carrier isomorphic to C(x)H(x)O and any unital Two-Tier module.",
+    "consequence": "no swap can turn an H-free module into one with weak singlets; the module-level obstruction is foundation-independent.",
+    "status": "PROVED"
+  },
+  "composition_rule": "diagrams commute on S_sol data only through maps preserving (g, or, normal); the oscillating-crystallisation swap is excluded."
+}

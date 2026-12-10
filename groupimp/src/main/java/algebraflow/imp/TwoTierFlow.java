@@ -417,4 +417,8 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> dixonGradedLiftClassificationCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-graded-lift-classification-certificate");
     }
+    /** T878/T891-T893 (Two-Tier ONLY): the Dixon Z2 crossed product has no new weak singlets, Nuc = Nuc(A) + Nuc(A)U (dim 16), centre C, and every unital module is H-free (module-level escape). */
+    public static IAlgebraFlow<RationalMatrix> dixonModuleEscapeCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-module-escape-certificate");
+    }
 }

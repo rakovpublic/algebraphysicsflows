@@ -2,6 +2,14 @@
 
 > **Provenance correction (Session 30, 2026-12-10):** Session 29 (T848–T860; input `fa9ab29deb56befdaa261e142964fb0a15df3f40`) is committed as `b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f` (parent `fa9ab29`, tree `068633f3`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`; = Session 29 working tree verbatim, 30 files +2913/−658). Statements that call Session 29 an "uncommitted patch against fa9ab29" are historical. Its verification (1714 Maven / 223 suites / 381 Python / 2447 ops / 2940 concepts) was a local working-tree run, not GitHub Actions; b7f906f has 0 workflow runs, 0 check-runs, 0 statuses and no workflows. Session 30 did not reapply Session 29.
 
+## Resume point after Session 31 (T876–T893)
+
+- Input for Session 32: `7cb265e9304a4e9593a7817d8296116e6e4dff39` + the Session 31 working-tree patch. Verify HEAD first and do not reapply Session 30 or Session 31.
+- Next task **T879**: the #18 target first — find a native structure that breaks the `SU(2)_H`-commutant grading `Γ_u=R_{i_C u}` so that `X₊` and `X₋` become non-isomorphic as `C⊗H`-modules, or prove the obstruction is final.
+- Then: hypercharge beyond the B−L ray (T877 left the full `Der(A)` OPEN); module-level Two-Tier colour (bimodules beyond the regular module); CST/CFS native `S_sol` (P2/P3); the identification of native `C,H` with the DA/O factors at representation-category level.
+- Established in Session 31 and not to be redone: T876.A–E, T877, T878, T886, T887, T891–T893. The carrier is `C⊗H⊗O` with two weak doublets and **zero weak singlets**; `Z(A)=C`; `α` **is** an involutive automorphism; the Two-Tier crossed product adds no singlets.
+- Hard NO_GO results: three generations from central idempotents or `μ₃⊂Z(A)`; a chiral weak action from `Γ_u` alone; a module-level escape via the Two-Tier crossed product; a weak singlet from any unital `A`- or `W`-module (`H` is a division algebra).
+
 ## Resume point after Session 30 (T861–T875)
 
 - Input for Session 31: b7f906f + the Session 30 patch (`SESSION30_delta_against_b7f906f.patch.txt`) if committed by a real identity; verify HEAD first and do not reapply.

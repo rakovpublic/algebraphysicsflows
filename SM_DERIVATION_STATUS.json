@@ -285,5 +285,20 @@
       "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json"
     ],
     "provenance_correction": "Session 29 committed as b7f906f (parent fa9ab29); local verification, not CI"
+  },
+  "session31_update": {
+    "date": "2026-12-10",
+    "input_head": "7cb265e9304a4e9593a7817d8296116e6e4dff39",
+    "task_range": "T876-T893",
+    "next_task": "T879",
+    "physical_SM_derived": false,
+    "gates_passed": "0/36",
+    "authoritative": [
+      "SESSION31_REPORT_Tasks876_PLUS.md",
+      "docs/audit/TASK876_PLUS_MATHEMATICAL_RESULTS.md",
+      "TASK876_PLUS_VERIFICATION_SUMMARY.json"
+    ],
+    "headline": "Native carrier A=C(x)H(x)O: Nuc_r=C(x)H (8), Z=C (2), A_left=2(C^2(x)O), zero weak singlets; Gamma_u weak-blind; alpha is an automorphism; Two-Tier W adds no singlets (H-free); no generations; NO_GO chiral weak action from Gamma_u alone",
+    "provenance_correction": "Session 30 committed as 7cb265e (parent b7f906f); Session 31 is an uncommitted working-tree patch; CI never ran"
   }
 }

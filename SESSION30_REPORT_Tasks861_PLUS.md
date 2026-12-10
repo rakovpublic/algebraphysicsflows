@@ -19,6 +19,12 @@ Authoritative files:
 - Session 30 did not reapply Session 29.
 - GitHub Actions: 0 runs, 0 check-runs, 0 statuses, no workflows. **CI has never run.**
 
+### Addendum (Session 31, additive — history not rewritten)
+- Session 30's working-tree patch was subsequently **committed as `7cb265e`** (parent `b7f906f`), still unsigned and with the
+  placeholder author recorded above. The "uncommitted patch" wording and the counts in this report describe the Session 30
+  local run and are historical; they are not CI results.
+- Session 31's input is `7cb265e`. Session 31 did not reapply Session 30, did not amend it, and did not rewrite the branch.
+
 ## Preflight
 - HEAD on the branch equals the stated start SHA, b7f906f.
 - b7f906f equals fa9ab29 + Session 29 verbatim: 30 files changed, +2913/−658.

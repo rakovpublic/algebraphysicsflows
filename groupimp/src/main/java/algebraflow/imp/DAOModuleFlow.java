@@ -503,4 +503,8 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> solderedOctonionStructureCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.soldered-octonion-structure-certificate");
     }
+    /** T876/T877/T881/T886/T887 (DA/O ONLY): native carrier C (x) H (x) O chirality, nucleus/centre, left-regular decomposition, admissible gradings, CD parity alpha, gauge Lie algebra and hypercharge centraliser. */
+    public static IAlgebraFlow<RationalMatrix> nativeCarrierChiralityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.native-carrier-chirality-certificate");
+    }
 }

@@ -1,0 +1,45 @@
+{
+  "session": 31,
+  "native": [
+    "CDT slice (simplicial 4-manifold)",
+    "foliation normal",
+    "orientation eps",
+    "fold field n",
+    "native soldered octonion product s30SolderedProduct(eps,-1)"
+  ],
+  "inherited": {
+    "861.A": ["native", "sympy composition identity", "Hurwitz"],
+    "861.B": ["861.A", "SO(4) irreps", "Aut(O) fixing H = SU(2)", "equivariant product space dim 3"],
+    "861.C": ["861.B", "Schur", "outer automorphism of so(4)"],
+    "861.E": ["861.A", "861.B", "861.C", "native"],
+    "862": ["861.E", "G2/SU(3)=S^6 simply connected", "exact g, tau"],
+    "863": ["Dixon product", "graded lift equations", "alpha commutation"],
+    "865": ["Clifford algebra of (V,g)", "Lambda^2 decomposition"],
+    "866": ["O structure constants", "commutant of the colour stabiliser", "Levi-Civita"],
+    "867": ["colour-commuting u(1)", "unimodularity", "octonion left multiplication"],
+    "870": ["soldered Dirac index", "Atiyah-Singer on the finite complex"]
+  },
+  "new": {
+    "T876.A": ["native", "C(x)H=M2(C)", "dimension count"],
+    "T876.B": ["C(x)H=M2(C)", "A=M2(C)(x)O", "associator factorises", "Nuc_r(O)=R", "Z(M2(C))=C", "Z(O)=R", "T(a)=T L_a(1)=L_a T(1)"],
+    "T876.C": ["T876.B", "M2(C) left-regular module 2 x C^2", "e=(1+i k)/2 idempotent", "L_k^2=-1"],
+    "T876.D": ["T876.B", "c=i_C u in Nuc_r(A), c^2=1", "c*=c", "tr R_c=0", "H is a division algebra"],
+    "T876.E": ["Cayley-Dickson product (p,q)(r,s)=(pr-sbar q, sp+qrbar)", "alpha(p,q)=(p,-q)", "all 64 products verified"],
+    "T877.A": ["Der(H)=Im H (3)", "Der(O)=g2 (14)", "i_C central so ad(i_C)=0", "skew versus self-adjoint split"],
+    "T877.B": ["Jacobi defect of skew elements", "maximal commutator-Lie subspace", "u(C(x)H)=u(1)+su(2)"],
+    "T877.C": ["commutant of u(1) in End(C)=C (2/1)", "commutant of su(2) in End(H)=H^op (4/3)", "commutant of su(3) in End(O) (6/2)", "tensor product 2*4*6", "3-fold skew formula including the order-3 term s1*s2*s3"],
+    "T877.D": ["T867", "L_u P_(1,u)", "L_u P_W", "exact traces -2 and -6"],
+    "T878.A": ["Dixon product", "crossed product A x|_alpha Z2", "alpha automorphism (T876.E)"],
+    "T878.B": ["T876.B", "commutation with U gives a=alpha(a)", "commutation with A gives a in Z(A) and b alpha(x)=x b", "alpha is outer", "16 explicit nuclear vectors", "GF(p) Gram rank 112"],
+    "T891-T893": ["A unital subalgebra of W", "C(x)H=M2(C) has one simple module C^2", "H is a division algebra", "every unital module is H-free"],
+    "T886": ["Z(A)=C is a field", "idempotent equation a^2-b^2=a, b(2a-1)=0", "mu_3 subset Z(A) acts by a global phase"],
+    "T887": ["T876.C", "T876.D", "X+ = A(1+c)/2, X- = A(1-c)/2, each = C^2(x)O", "the factor 2 is the M2 column multiplicity"],
+    "T876+#18": ["T876.D", "Gamma_u commutes with SU(2)_H", "X+ and X- are isomorphic C(x)H-modules", "no weak-breaking structure in native data"]
+  },
+  "external": [
+    "Hurwitz theorem (real division composition algebras)",
+    "Wedderburn-Artin for M2(D)",
+    "standard crossed-product simplicity for outer automorphisms (used as an assumption for W)"
+  ],
+  "cycle_check": "no theorem depends on itself; T876.B is the base for T876.C/D, T878.B, T887; T878.A depends on T876.E; the #18 obstruction depends only on T876.D and the module classification."
+}
