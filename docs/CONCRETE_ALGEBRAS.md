@@ -4,7 +4,7 @@
 
 `new ConcreteMathematics(3, 5, 7)` instead uses dimension three and includes both prime fields. Dimension must be positive for the matrix algebra. Each prime is checked exactly; composite or duplicate field parameters are rejected.
 
-The default initializer currently installs **2436 native operations from 86 algebra builders** (crystallography runtime manifest). Historical counts in dated sections are not current.
+The default initializer currently installs **2613 native operations from 98 algebra builders** (2026-12-10 mathematical extension runtime manifest; input `18e7359`). The 12 new builders own 162 registrations and use the same `MathTool` and `AlgebraFlow`; see [advanced mathematics](ADVANCED_MATHEMATICS.md) for carriers, exact conventions, limits, examples and every requested category's remaining gaps. The generated [cross-domain operation catalog](CROSS_DOMAIN_OPERATION_CATALOG.md) lists their actual interfaces and signatures. Historical counts in dated sections are not current.
 
 Crystallography and solid-state mathematics (`CrystalLatticeAlgebra`, `CrystalSymmetryAlgebra`, `CrystalPhysicsAlgebra`; 210 operations) are documented in [crystallography](CRYSTALLOGRAPHY.md).
 

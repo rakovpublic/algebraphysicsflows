@@ -486,6 +486,11 @@ public class ConcreteAlgebrasTest {
         expected.put("RationalPolynomialRing",expected.get("RationalPolynomialRing")+"|[-1]|0");
         int count=0;
         for(ConcreteAlgebra<?> algebra : math.algebras()) {
+            if(AdvancedNativeTestSupport.owns(algebra)) {
+                AdvancedNativeTestSupport.exerciseBuilder(math,algebra);
+                count+=algebra.operations().size();
+                continue; // Every new registration is executed through AlgebraFlow; laws have independent focused tests.
+            }
             if(algebra==math.dixonZ2) {
                 count+=algebra.operations().size();
                 continue; // Crossed-product, idempotent, matrix and gauge operations have focused tests.

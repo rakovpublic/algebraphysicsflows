@@ -1,5 +1,11 @@
 # Implementation status
 
+## 2026-12-10 mathematical extension campaign
+
+Input `18e7359`; 12 additive builders, 162 additional operations, runtime **2613 operations / 98 builders**. See [advanced mathematics](ADVANCED_MATHEMATICS.md) for exact carriers, every scope/bound, tests, integration graph and six-path mapping; see [campaign report](ADVANCED_MATHEMATICS_CAMPAIGN_REPORT.md) for final commands/counts and all requested categories. The campaign is **PARTIAL**, finite/exact/bounded where stated. In particular, general quantum groups, L-infinity, general KK, noncommutative universal differential calculi, minimal physical spinors and continuum operator geometry remain unimplemented. No new physical derivation or gate is completed. Crystallography remains 210 registrations. MACHINE_TESTED does not mean HUMAN_REVIEWED or FORMALLY_VERIFIED.
+
+All counts and dated checkpoints below are historical; they do not override the runtime manifest.
+
 Checkpoint: 2026-11-22. This is a scoped implementation and initial survey of the supplied [specification](UNIVERSAL_MATHEMATICS_SPEC.md), not completion of universal mathematics.
 
 ## Native execution delivered

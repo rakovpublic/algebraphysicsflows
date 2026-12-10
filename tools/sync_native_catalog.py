@@ -102,6 +102,38 @@ OWNERS = {
     "FiniteCoconeAlgebra": ("FiniteCocone", "Validated cocones over finite diagrams with bounded exhaustive colimit construction through opposite categories"),
     "SymmetricGroup": ("S3", "Symmetric group on the zero-based labels 0,1,2; configurable fixed nonnegative degree"),
 }
+# Session 31 extension campaign. These are bounded executable scopes, not claims of complete theories.
+ADVANCED = {
+    "RationalCliffordAlgebra": ("Clifford(Q,diag)", "Exact diagonal rational Clifford family, n<=20, degenerate forms allowed; sparse geometric/exterior/contraction products, involutions, isometries, center and regular matrices (n<=8); not arbitrary rings or minimal spinors", "linear/RationalClifford", "AdvancedCliffordExactTest"),
+    "FiniteGroupHopfAlgebra": ("FiniteGroupHopf(Q)", "Validated finite group algebras Q[G] and function duals Q^G, order<=32; exact coproduct/counit/antipode and basis-exhaustive bialgebra and Hopf laws through order 8; no quantum enveloping algebra", "structures/FiniteGroupHopf", "AdvancedHopfCyclicExactTest"),
+    "ExteriorDifferentialAlgebra": ("ExteriorDGA(Q)", "Exterior DGAs over Q, at most 8 degree-one generators; supplied degree+1 derivation checked for square zero, CE ghost BRST, cohomology representatives, Grassmann differentiation and Berezin integration; no antighost sector", "linear/ExteriorDifferentialElement", "AdvancedGaugeExactTest"),
+    "RationalOperatorAlgebra": ("Operator(Q)", "Rational matrices inside finite real operator algebras, dimension<=8; adjoints, positivity, density states, partial exact norm squared, special Jordan product, commutants, projection K0 coordinate and supplied finite real spectral triples; not norm-complete over Q or infinite-dimensional", "linear/RationalOperator", "AdvancedOperatorDeformationExactTest"),
+    "TruncatedMoyalAlgebra": ("Moyal(Q[q,p],h)", "Canonical one/two-pair Poisson brackets and exact real-formal multi-index Moyal product modulo h^(N+1), N<=6, coefficient degree<=32 and terms<=256; Poisson maps, Casimirs, affine canonical pullbacks and inverses; no nonlinear uncorrected covariance, all-orders or general Poisson-manifold quantization", "calculus/TruncatedMoyal", "AdvancedOperatorDeformationExactTest"),
+    "RationalQuadraticField": ("QuadraticField(Q)", "Exact squarefree quadratic fields Q(sqrt(d)), d!=0,1, |d|<=10^6; arithmetic, inversion, trace, norm, minimal polynomials, Galois conjugation and faithful regular matrix embeddings; no arbitrary splitting fields", "numbers/RationalQuadratic", "AdvancedOperatorDeformationExactTest"),
+    "FiniteHochschildAlgebra": ("HochschildChain(Q[G])", "Normalized Hochschild mixed complexes for rational group algebras |G|<=4, chains through degree 4; b, Connes B and HH/ordinary HC dimensions through degree 3 from exact matrix ranks; no general induced maps or reduced theory", "structures/FiniteHochschildChain", "AdvancedHopfCyclicExactTest"),
+    "PolynomialBVAlgebra": ("PolynomialBV(Q)", "Exact polynomial odd cotangent BV algebra with <=8 even/odd pairs and <=4096 terms; odd antibracket, square-zero Laplacian, classical master equation, rational-specialized QME residual and Hamiltonian differential; no QFT anomaly claim", "calculus/PolynomialBV", "AdvancedGaugeExactTest"),
+    "PointedBraidedAlgebra": ("PointedBraided(Q,Zn)", "Split rational pointed cyclic categories of order<=8 with supplied scalar associator and braiding; exhaustive pentagon/hexagon, simple Hom/fusion multiplicities, actual scalar evaluation/coevaluation triangles, supplied/canonical ribbon twists and balancing; no nonpointed or general ribbon classification", "structures/PointedBraidedCategory", "AdvancedHopfCyclicExactTest"),
+    "BoundedAInfinityAlgebra": ("BoundedAInfinity(Q)", "Suspended rational A-infinity candidates, dimension<=4, arity K<=3; degree+1 tensors, full Stasheff checks through 2K-1 with higher maps zero, MC residuals and actual MC twisting/unary actions, strict endomorphisms; general higher morphisms unsupported", "structures/BoundedAInfinity", "AdvancedHigherVertexExactTest"),
+    "TruncatedHeisenbergAlgebra": ("HeisenbergFock(Q,E)", "Rank-one zero-momentum Heisenberg Fock module projected to energy E<=8; all-state normal-ordered vertex modes with explicit one-million-node budget, vacuum, c=1 Virasoro/translation/characters; identities only away from the tested cutoff boundary, not a finite-dimensional VOA", "structures/TruncatedHeisenbergState", "AdvancedHigherVertexExactTest"),
+    "RationalSuperMatrixAlgebra": ("SuperMatrix(Q)", "Exact endomorphism Lie superalgebras gl(p|q), p+q<=4; parity projections, graded brackets, supertrace and Koszul tensor actions; no arbitrary superalgebra or irreducible classifier", "linear/RationalSuperMatrix", "AdvancedGaugeExactTest"),
+}
+# Continuation 31b: actual finite algorithms, independently tested; no unrestricted completion claim.
+CONTINUATION = {
+    "FiniteAssociativeAlgebra": ("FiniteAssociative(Q)", "Exact checked unital associative Q-algebra presentations, dimension<=8, basis e0=1; regular representations, centers, opposites, checked two-sided ideal quotients and group/quadratic-field bridges", "structures/FiniteAssociativeElement", "ContinuationQuantumNCExactTest"),
+    "UniversalDifferentialAlgebra": ("UniversalOmega(Q)", "Normalized universal NC forms A tensor (A/Q1)^n on validated finite presentations, degree<=4 and basis<=4096; genuine NC product, d, Hochschild b, Connes B and exact HH/HC dimensions through degree3 with dense basis<=512", "structures/UniversalDifferentialForm", "ContinuationQuantumNCExactTest"),
+    "SweedlerQuantumAlgebra": ("TaftH4(Q)", "Actual Taft/Sweedler H4 at q=-1, noncommutative/noncocommutative Hopf operations, triangular universal R and exact Yang-Baxter checks; finite fundamental actions and Gaussian q-polynomials through index32", "structures/SweedlerHopfElement", "ContinuationQuantumNCExactTest"),
+    "BoundedLInfinityAlgebra": ("BoundedLInfinity(Q)", "Suspended degree-one graded-symmetric L-infinity tensors, dimension<=4 and arity<=3, full unshuffle identities through 2K-1, MC residuals, MC twisting, strict endomorphisms and A-infinity symmetrization; no general higher morphisms", "structures/BoundedLInfinity", "ContinuationHigherGaugeExactTest"),
+    "CanonicalBRSTAlgebra": ("CanonicalBRST(Q)", "Checked polynomial Hamiltonian BFV/BRST constraints, ghosts and antighost momenta, exact even Poisson bracket and master charge, 1..2 physical pairs and 1..3 quadratic closing constraints; invariant filtered cohomology cutoff<=3, basis<=256, not automatically full physical cohomology", "calculus/CanonicalBRSTState", "ContinuationHigherGaugeExactTest"),
+    "FiniteKTheoryAlgebra": ("FiniteBlockK0", "Finite complex semisimple ordered K0, unit and stable classes, projection representatives, block star maps and induced maps, Morita transports, finite KK0 integer correspondences and Kasparov contractions, actual scalar Fredholm cycles and index pairings; not general analytic KK or nonzero K1", "structures/FiniteBlockK0", "ContinuationSpinKExactTest"),
+    "RationalPinAlgebra": ("PinWitness(Q)", "Factorization-certified rational Pin versors from <=16 unit-norm-sign vectors, nondegenerate diagonal dimension<=8; products, inverses, twisted orthogonal actions and even norm-one Spin tests; not arbitrary Clifford recognition or all orthogonal rational isometries", "linear/RationalPinVersor", "ContinuationSpinKExactTest"),
+    "SplitSpinorAlgebra": ("SplitSpinor(Qi)", "Minimal Cl(n,n) exterior spinors over Q(i), n=1..3; exact gamma/Clifford/Pin actions, computed full endomorphism span, chirality/Weyl projections, actual conjugation/Majorana tests and supplied so(Q) spin-connection coefficients; not general signatures or manifold connections", "linear/SplitSpinorState", "ContinuationSpinKExactTest"),
+    "AlbertJordanAlgebra": ("AlbertJordan(Q)", "Exceptional 27-dimensional Albert Jordan algebra Herm3(O_Q) using actual native division-octonion multiplication; Jordan product, cubic norm, quadratic adjoint/inverse, trace form and linear left actions; left actions are not an associative Jordan embedding", "linear/AlbertJordanElement", "ContinuationIntegrationExactTest"),
+    "ComplexOperatorAlgebra": ("ComplexOperator(Qi)", "Gaussian-rational matrix operators inside M_n(C), n<=8, conjugate adjoints, exact positivity/states, partial rational-spectrum norms, Q-linear commutants n<=4 and projection K0 bridge; supplied complex spectral triples, actual antiunitary U K with KO signs, even-left products and finite heat Taylor/polynomial spectral action; not norm complete or continuum heat coefficients", "linear/ComplexOperator", "ContinuationComplexSpectralExactTest"),
+    "QuantumSl2Algebra": ("UqSl2Module(Q,v)", "Exact type-1 U_q(sl2) modules q=v^2, rational v!=0,+/-1, highest weight<=6; actual generator/coproduct actions, finite universal-R evaluation, computed Clebsch intertwiners, fusion, quantum traces and ribbon balancing, pair/triple total highest weight<=6; not general Lie type or root-of-unity categories", "structures/QuantumSl2Module", "ContinuationGenericQuantumExactTest"),
+}
+ADVANCED.update(CONTINUATION)
+OWNERS.update({owner: (entry[0], entry[1]) for owner, entry in ADVANCED.items()})
+
 INTERFACES = {
     "IOperation": "simple/ClosedOperation",
     "IOneOperandOperation": "simple/OneOperandOperation",
@@ -2293,6 +2325,29 @@ def record(identifier, owner, concept, paths, operation=None):
                          "groupimp/src/main/java/mathematics/topology/RelativeSimplicialCochain.java",
                          "groupimp/src/main/java/mathematics/linear/IntegerSmithNormalForm.java"]
     tests = ["groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java"]
+    if owner in ADVANCED:
+        advanced = ADVANCED[owner]
+        paths += ["groupimp/src/main/java/mathematics/" + advanced[2] + ".java"]
+        tests += ["groupimp/src/test/java/mathematics/" + advanced[3] + ".java",
+                  "groupimp/src/test/java/mathematics/AdvancedNativeTestSupport.java"]
+        if owner in ("RationalOperatorAlgebra", "RationalCliffordAlgebra", "PolynomialBVAlgebra", "FiniteHochschildAlgebra", "BoundedAInfinityAlgebra"):
+            tests += ["groupimp/src/test/java/mathematics/AdvancedIntegrityExactTest.java"]
+        if owner in CONTINUATION:
+            tests += ["groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java", "groupimp/src/test/java/mathematics/ContinuationIntegrityExactTest.java"]
+        dependencies = {
+            "FiniteKTheoryAlgebra": ["structures/FiniteBlockStarMap", "structures/FiniteKKClass", "linear/FiniteEvenFredholmCycle"],
+            "ComplexOperatorAlgebra": ["linear/FiniteComplexSpectralTriple", "linear/FiniteComplexRealStructure", "linear/ComplexRationalMatrix"],
+            "TruncatedHeisenbergAlgebra": ["structures/BoundedVertexMode"],
+            "PointedBraidedAlgebra": ["structures/PointedRibbonData"],
+        }
+        paths += ["groupimp/src/main/java/mathematics/"+p+".java" for p in dependencies.get(owner, [])]
+        if owner in ("TruncatedHeisenbergAlgebra", "PointedBraidedAlgebra", "RationalQuadraticField", "TruncatedMoyalAlgebra", "AlbertJordanAlgebra"):
+            tests += ["groupimp/src/test/java/mathematics/ContinuationIntegrationExactTest.java"]
+        if owner == "BoundedAInfinityAlgebra":
+            tests += ["groupimp/src/test/java/mathematics/ContinuationHigherGaugeExactTest.java"]
+        if owner == "RationalOperatorAlgebra":
+            paths += ["groupimp/src/main/java/mathematics/linear/FiniteRealSpectralTriple.java",
+                      "groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java"]
     if owner == "DAOModuleDecompositionAlgebra":
         tests += ["groupimp/src/test/java/mathematics/numbers/DAOJointModuleExactTest.java", "groupimp/src/test/java/mathematics/numbers/DAOActionAuditExactTest.java", "groupimp/src/test/java/mathematics/numbers/DAOOccupationComplexExactTest.java"]
         paths += ["groupimp/src/main/java/mathematics/numbers/DAOJointModuleDecomposition.java", "groupimp/src/main/java/mathematics/numbers/DAOCompactFactorSelection.java", "groupimp/src/main/java/mathematics/numbers/DAOHyperchargeAnomalyAnalysis.java"]
@@ -2612,6 +2667,11 @@ def record(identifier, owner, concept, paths, operation=None):
         },
         "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION"
     }
+    if owner in ADVANCED:
+        value["provenance"].update(implemented_by="Academia Co-scientist", generated_by_model="GPT-6.1 Sol", date="2026-12-10", definition_source="docs/ADVANCED_MATHEMATICS.md")
+        value["known_limitations"].append(ADVANCED[owner][1])
+        if not operation:
+            value["implementation_status"] = "PARTIAL"
     if operation:
         first, second, result = operation["first"], operation["second"], operation["result"]
         second = None if second == "-" else second
@@ -3235,6 +3295,23 @@ def synchronize(data, rows):
          ["Same outcome Algebra identity", "Finite support with nonnegative rational masses summing exactly to one"],
          ["Z", "Q", "FiniteSet(Z)"]),
     ]
+    descriptors.extend((entry[0], entry[1], "mathematics." + entry[2].replace("/", "."),
+                        [entry[1], "Exact rational coefficients; bounds and type compatibility checked at execution"], [])
+                       for entry in ADVANCED.values())
+    descriptors.append(("FiniteRealSpectralTriple", "Supplied finite real spectral triples, real matrices of dimension<=8",
+                        "mathematics.linear.FiniteRealSpectralTriple",
+                        ["Self-adjoint real D, standard Euclidean H and represented generators", "Optional grading is a self-adjoint involution commuting with A and anticommuting with D", "Not a general antiunitary real structure or continuum spectral geometry"], ["Operator(Q)"]))
+    auxiliary = [
+        ("FiniteBlockStarMap", "Finite semisimple complex block star maps", "structures.FiniteBlockStarMap", "Nonnegative integral multiplicities and checked target capacities; maps specified up to unitary conjugacy", ["FiniteBlockK0"]),
+        ("FiniteKK0", "Finite semisimple complex even KK classes", "structures.FiniteKKClass", "Signed integer correspondences with canonical finite commuting bimodule actions and Morita-contracted product", ["FiniteBlockK0"]),
+        ("FiniteEvenFredholm", "Actual finite scalar even Fredholm cycles", "linear.FiniteEvenFredholmCycle", "Rectangular F+ matrix, odd self-adjoint operator, actual kernel/cokernel and scalar index", ["FiniteKK0", "Mat(Q)"]),
+        ("GaussianMatrix(Qi)", "Exact Gaussian-rational matrices", "linear.ComplexRationalMatrix", "Real and imaginary rational matrices have the same shape; operator conversion requires square size<=8", ["ComplexOperator(Qi)", "Mat(Q)"]),
+        ("FiniteComplexSpectralTriple", "Supplied finite complex spectral triples", "linear.FiniteComplexSpectralTriple", "Hermitian D and optional even grading, dimension<=8; explicit represented generators, no continuum reconstruction", ["ComplexOperator(Qi)"]),
+        ("FiniteComplexRealStructure", "Genuine antiunitary finite real structures", "linear.FiniteComplexRealStructure", "J=U K, U unitary, J squared and supplied standard KO signs checked exactly", ["FiniteComplexSpectralTriple"]),
+        ("BoundedVertexMode", "Explicit projected all-state Heisenberg vertex modes", "structures.BoundedVertexMode", "Normal ordered state-field correspondence and declared integer mode; cutoff<=8 and one-million-node expansion budget", ["HeisenbergFock(Q,E)"]),
+        ("PointedRibbonData", "Rigid pointed rational ribbon data", "structures.PointedRibbonData", "Nonzero scalar twists satisfy unit normalization, balancing, dual compatibility and both duality triangles", ["PointedBraided(Q,Zn)"]),
+    ]
+    descriptors.extend((i,n,"mathematics."+r,[rule],related) for i,n,r,rule,related in auxiliary)
     existing = {d["id"] for d in data["domains"]}
     for identifier, name, representation, invariants, related in descriptors:
         if identifier in existing:
@@ -3249,7 +3326,10 @@ def synchronize(data, rows):
             "provenance": {"definition_source": "docs/CONCRETE_ALGEBRAS.md", "reviewer": None,
                            "review_date": None, "review_notes": "No human review performed", "date": DATE}
         })
+    advanced_domain_ids = {entry[0] for entry in ADVANCED.values()} | {"FiniteRealSpectralTriple"} | {a[0] for a in auxiliary}
     for domain in data["domains"]:
+        if domain["id"] in advanced_domain_ids:
+            domain["provenance"].update(date="2026-12-10", definition_source="docs/ADVANCED_MATHEMATICS.md")
         if domain["id"] == "Boolean":
             domain["related_domains"] = list(BOOLEAN_SCALAR_DOMAINS)
             domain["membership_rules"] = [
