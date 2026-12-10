@@ -271,5 +271,19 @@
   },
   "source_manifest": "docs/audit/evidence/task091/tested-source-manifest.json",
   "working_tree": "Uncommitted session extension; no commit/push/history writes",
-  "generated_at": "2026-12-08T00:54:11.490927+00:00"
+  "generated_at": "2026-12-08T00:54:11.490927+00:00",
+  "session30_update": {
+    "date": "2026-12-10",
+    "input_head": "b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f",
+    "task_range": "T861-T875",
+    "next_task": "T876",
+    "physical_SM_derived": false,
+    "gates_passed": "0/36",
+    "authoritative": [
+      "SESSION30_REPORT_Tasks861_PLUS.md",
+      "docs/audit/TASK861_PLUS_MATHEMATICAL_RESULTS.md",
+      "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json"
+    ],
+    "provenance_correction": "Session 29 committed as b7f906f (parent fa9ab29); local verification, not CI"
+  }
 }

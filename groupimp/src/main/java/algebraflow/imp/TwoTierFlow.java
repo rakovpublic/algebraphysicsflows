@@ -413,4 +413,8 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> fibreFunctionalInvarianceCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.fibre-functional-invariance-certificate");
     }
+    /** T863 (Two-Tier ONLY): every graded lift of an octonion-factor map to the actual Dixon product needs [g, alpha] = 0; alpha-odd colour has no lift. */
+    public static IAlgebraFlow<RationalMatrix> dixonGradedLiftClassificationCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-graded-lift-classification-certificate");
+    }
 }

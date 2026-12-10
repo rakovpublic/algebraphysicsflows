@@ -499,4 +499,8 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> fibreFunctionalInvarianceCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.fibre-functional-invariance-certificate");
     }
+    /** T861/T862/T865-T867/T874 (DA/O ONLY): the octonion algebra built natively on R + Lambda^2_eps V + V from an oriented Euclidean 4-space, its derivations, so(V)-equivariance, SU(3)_n global group, Lambda^2_- sector, colour commutant and crystal bridge. */
+    public static IAlgebraFlow<RationalMatrix> solderedOctonionStructureCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.soldered-octonion-structure-certificate");
+    }
 }

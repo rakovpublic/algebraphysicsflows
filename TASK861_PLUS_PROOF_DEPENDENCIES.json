@@ -1,0 +1,102 @@
+{
+ "native": [
+  "CDT slice (simplicial 4-manifold)",
+  "foliation normal",
+  "orientation",
+  "fold field n"
+ ],
+ "861.A": [
+  "native",
+  "sympy composition identity",
+  "Hurwitz"
+ ],
+ "861.B": [
+  "861.A",
+  "SO(4) irreps",
+  "Aut(O) fixing H = SU(2)",
+  "equivariant product space dim 3"
+ ],
+ "861.C": [
+  "861.B",
+  "Schur",
+  "outer automorphism of so(4)"
+ ],
+ "861.D": [
+  "848.B",
+  "848.D"
+ ],
+ "861.E": [
+  "861.A",
+  "861.B",
+  "861.C",
+  "861.D",
+  "native"
+ ],
+ "861.F": [
+  "861.E",
+  "Regge transport",
+  "T861.D exact reflection"
+ ],
+ "861.G": [
+  "861.B",
+  "zero divisors in C(x)H(x)O"
+ ],
+ "862": [
+  "861.E",
+  "G2/SU(3)=S^6 simply connected",
+  "exact g, tau"
+ ],
+ "863.A": [
+  "Dixon product"
+ ],
+ "863.B": [
+  "863.A",
+  "exact nullspace verified on all 16384 pairs"
+ ],
+ "863.C": [
+  "863.B",
+  "stab_Der(u')"
+ ],
+ "863.D": [
+  "863.A",
+  "exact w-system on 8192 mixed pairs"
+ ],
+ "863.E": [
+  "863.B",
+  "861.E",
+  "ASSUMPTION alpha geometric"
+ ],
+ "864": [
+  "861.E",
+  "Hopf",
+  "Markus",
+  "PL=DIFF dim 4",
+  "Hitchin p1(L2+)"
+ ],
+ "865": [
+  "861.A",
+  "Clifford volume elements",
+  "CONVENTION v^2=+g"
+ ],
+ "866.A": [
+  "862",
+  "Schur"
+ ],
+ "866.B": [
+  "Wedderburn (unital simple modules faithful)"
+ ],
+ "867": [
+  "866.A",
+  "unimodularity"
+ ],
+ "870": [
+  "864",
+  "Atiyah-Singer",
+  "Rokhlin"
+ ],
+ "T872": [
+  "861.F",
+  "862",
+  "character formula"
+ ]
+}

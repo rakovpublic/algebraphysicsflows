@@ -1,5 +1,7 @@
 # Session 29 — T848 onward: mathematical results
 
+> **Dated note (Session 30, 2026-12-10):** this Session 29 output is committed as `b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f` (parent fa9ab29, placeholder identity); the "uncommitted patch" wording is historical and the verification was local, not CI. The S_sol axiom of 848.H is now DERIVED from native CDT data (Session 30, T861; `docs/audit/TASK861_PLUS_MATHEMATICAL_RESULTS.md`). 848.G concerns the canonical simplicial transition, which is a reflection; the S_sol bundle uses Regge transport (861.F).
+
 **Input HEAD** `fa9ab29deb56befdaa261e142964fb0a15df3f40` (parent `f0cd6c05`), branch `ccdr-derivation-audit`, re-read live on 2026-12-09 and unchanged. **Output:** an uncommitted working-tree patch against fa9ab29. No commit and no push.
 **The Standard Model is not derived. 0/36 N1–N6 gates PASS.** ν = 0.00508 ± 0.0012 is unchanged. CFS ≠ CFT. DA/O and Two-Tier stay separate, the Dixon product stays the actual nonassociative product, and the excluded oscillating-crystallisation swap stays excluded.
 

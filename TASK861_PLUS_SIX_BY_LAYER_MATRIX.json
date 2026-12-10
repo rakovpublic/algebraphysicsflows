@@ -1,0 +1,31 @@
+{
+ "session": 30,
+ "foundation_directions": {
+  "T795 CDT->CST": "not full; time normal survives; eps lost (slice reflection is order isomorphism, PROVED)",
+  "T796 CST->CDT": "NO_GO unrestricted; no S_sol produced; graded reconstruction OPEN",
+  "T797 CST->CFS": "conditional on isomorphisms; S_sol needs (2,2) fundamental symmetry absent from CST",
+  "T798 CFS->CST": "NO_GO; S_sol data are not order data",
+  "T799 CDT->CFS": "E_eps(T Sigma) defines (2,2) CFS spin space per point; PROVED_UNDER_ASSUMPTIONS",
+  "T800 CFS->CDT": "NO_GO"
+ },
+ "construction_directions": {
+  "T801 GFT->EPRL": "Euclidean EPRL bivectors carry (L2+,V) semiclassically: CONDITIONAL; Lorentzian none (848.B)",
+  "T802 EPRL->GFT": "spin labels forget n and eps: fold address not transported",
+  "T803 TGFT-RG->AS": "S_sol only as SO(4) symmetry; fold address forgotten",
+  "T804 AS->TGFT-RG": "AS metric + foliation gives S_sol by 861.E (conditional); inverse non-unique",
+  "T805 TGFT-RG->TN": "canonical monodromy trivial (848.G); Regge S_sol connection extra data",
+  "T806 TN->TGFT-RG": "forgets geometry; S_sol not recovered",
+  "T807 TN->HaPPY": "2D: no V; S_sol only a logical label",
+  "T808 HaPPY->TN": "forgets code subspace",
+  "T809 EntGeom->CDT+TN": "eps not recoverable from one slice (scoped PROVED); time orientation OPEN",
+  "T810 CDT+TN->EntGeom": "loses eps",
+  "T811 SSM->LGT/Overlap": "Regge S_sol transport gives DERIVED SO(4) subset G2 links; colour field restricted to so(3)_n; full SU(3) links supplied",
+  "T812 LGT/Overlap->SSM": "G2 field free beyond SO(4)",
+  "T813 Geometry->Compactification": "NO_GO: S_sol fibre is a tangent-type algebra bundle, not an internal space",
+  "T814 Compactification->Geometry": "NO_GO unique reconstruction",
+  "T815 Endpoint->Geometry": "endpoint supplies D_F; S_sol supplies algebra bundle only",
+  "T816 Geometry->Endpoint": "no finite D_F derived"
+ },
+ "excluded": "oscillating-crystallisation swap (not investigated)",
+ "composition": "foundation o construction commutes on S_sol data only through maps preserving (g, or, normal); fails through T795/T802/T809/T810; T799 o T801 commutes under both assumptions; T811 o T795 undefined"
+}

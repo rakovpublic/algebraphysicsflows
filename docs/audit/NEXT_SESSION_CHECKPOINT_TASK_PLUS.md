@@ -1,5 +1,15 @@
 # Next session checkpoint — after Session 29 (resume at T861)
 
+> **Provenance correction (Session 30, 2026-12-10):** Session 29 (T848–T860; input `fa9ab29deb56befdaa261e142964fb0a15df3f40`) is committed as `b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f` (parent `fa9ab29`, tree `068633f3`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`; = Session 29 working tree verbatim, 30 files +2913/−658). Statements that call Session 29 an "uncommitted patch against fa9ab29" are historical. Its verification (1714 Maven / 223 suites / 381 Python / 2447 ops / 2940 concepts) was a local working-tree run, not GitHub Actions; b7f906f has 0 workflow runs, 0 check-runs, 0 statuses and no workflows. Session 30 did not reapply Session 29.
+
+## Resume point after Session 30 (T861–T875)
+
+- Input for Session 31: b7f906f + the Session 30 patch (`SESSION30_delta_against_b7f906f.patch.txt`) if committed by a real identity; verify HEAD first and do not reapply.
+- Next task **T876**: chiral weak action on the native carrier C⊗H₋⊗E_ε(V) — does ω₄/ω₅ restrict H₋ to one chirality inside the represented algebra (Lemma 866.B)? Prove or refute the identification of native C (Z(Cl(4,1))) and H₋ (Λ²₋) with the DA/O factors.
+- Then: T877 hypercharge from B−L + T₃^R once T876 is settled; T878 module-level Dixon colour (bimodules beyond regular); T879 CST/CFS native S_sol (P2 continuum reconstruction, P3 fundamental symmetry); T880 128D exact carrier matrices (RationalMatrixSpectral limit).
+- Do not redo: 861 (S_sol derived), 862, 863.A–E, 864, 865.A–C, 866.A/B, 867, 870.
+
+
 Branch `ccdr-derivation-audit`; input HEAD `fa9ab29deb56befdaa261e142964fb0a15df3f40` (= f0cd6c0 + Session 28 committed; placeholder author; unsigned; CI not verified). Session 29 = uncommitted working-tree patch against fa9ab29 (`SESSION29_delta_against_fa9ab29.patch.txt`). No commit or push.
 
 Done in Session 29 (see `TASK848_PLUS_MATHEMATICAL_RESULTS.md`): T848 A_hol NO_GO + S_sol replacement; T849 NO_GO; T850–T852 under S_sol; T853–T855 partial/OPEN; T856 NO_GO; T857–T860 crystallography census.

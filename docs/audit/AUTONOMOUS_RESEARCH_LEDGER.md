@@ -1,11 +1,23 @@
 # Autonomous CCDR research ledger
 
+> **Provenance correction (Session 30, 2026-12-10):** Session 29 (T848–T860; input `fa9ab29deb56befdaa261e142964fb0a15df3f40`) is committed as `b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f` (parent `fa9ab29`, tree `068633f3`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`; = Session 29 working tree verbatim, 30 files +2913/−658). Statements that call Session 29 an "uncommitted patch against fa9ab29" are historical. Its verification (1714 Maven / 223 suites / 381 Python / 2447 ops / 2940 concepts) was a local working-tree run, not GitHub Actions; b7f906f has 0 workflow runs, 0 check-runs, 0 statuses and no workflows. Session 30 did not reapply Session 29.
+
+## Current session 30 — T861–T875 — live input b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f
+
+- Provenance: Session 29 committed as b7f906f (placeholder identity, unsigned, `upd`); dated notes added; not reapplied; CI never ran.
+- T861 S_sol DERIVED (861.A–G): construction, uniqueness (3R excluded; equivariant products dim 3; solved composition), orientation necessary (N_G2(SO(4))=SO(4)), time normal necessary, no spin structure; Regge vs canonical reflection; hinge trace 3+4cosδ ≠ −2; fibre construction gives O, H_ε.
+- T862 SU(3) (not PSU(3)); τ antilinear; N=SU(3)⋊Z₂. T863 graded Dixon lifts = so(4)_α (all 16384 pairs), colour ∩ liftable 4/3/1, group lifts iff [g,α]=0, α-odd forced for every graded lift. T864 w₁=0 / χ=0 / c₂=−3σ.
+- T865 H₋, ω₄, Z(Cl(4,1))=C; T866 no colour-commuting compact su(2) on O; vector-like lemma; T867 B−L ray (−3,1), Majorana −6; T870 21σ/8, −σ/8 never 3.
+- Swaps: ε lost by T795/T802/T809/T810; Euclidean EPRL carries (Λ²₊,V); T811 derived SO(4) links; T813 NO_GO. Crystal: proper classes preserve ε; centraliser = character count.
+- Ops: soldered-octonion-structure-certificate (DA/O), dixon-graded-lift-classification-certificate (Two-Tier). 0/36 gates. Next T876.
+
+
 > **Provenance correction (Session 29, 2026-12-09):** Session 28 (T826–T847, T790 repair, T789.5 lemma, four operations, tests, controls, reports) is committed in `fa9ab29deb56befdaa261e142964fb0a15df3f40` (parent `f0cd6c05`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`, 35 files +4801/−568). Statements below that call Session 28 an "uncommitted working-tree patch against f0cd6c0" are historical. Its verification counts (1710 Maven / 221 suites / 370 Python / 2444 ops / 86 builders / 2937 concepts) are a local working-tree run, not a GitHub Actions run on fa9ab29. Session 29 did not reapply Session 28.
 
 > **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
 
 
-## Current session 29 — T848–T860 — live input fa9ab29deb56befdaa261e142964fb0a15df3f40
+## Historical (formerly current) session 29 — T848–T860 (committed as b7f906f) — live input fa9ab29deb56befdaa261e142964fb0a15df3f40
 
 - Provenance: Session 28 committed in fa9ab29 (placeholder identity, unsigned, `upd`); dated notes added; not reapplied.
 - T848: 848.A frame-free ρ≡1 (Z(G₂)=1); 848.B noncompact local groups trivial; 848.C tensorial 3-cycles never C₂; 848.D spinorial 2T leaves sp(1); 848.E su(3)_u ⇔ image Z₃ ⇔ Γ↠Z₃; 848.E′ inversion ⇒ ≤so(3); 848.F S₅/A₅/S₄/(S₃×S₂)⁺ NO_GO (Synthesis §21.2.1 S₅ chain refuted as su(3) source); 848.G canonical monodromy (hinges order ≤2, π₁=1 ⇒ Young, H¹(K;Z₃)≠0 necessary, Kuhn Z_{d+1}); 848.H S_sol soldering ⇒ su(3)_n, ε-oriented. Verdict NO_GO for A_hol; minimal axiom S_sol.
