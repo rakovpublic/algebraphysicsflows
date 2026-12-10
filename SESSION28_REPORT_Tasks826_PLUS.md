@@ -1,5 +1,7 @@
 # Session 28 report — Tasks T826–T847 (CCDR → SM, six paths, crystallographic reduction)
 
+> **Provenance correction (Session 29, 2026-12-09):** Session 28 (T826–T847, T790 repair, T789.5 lemma, four operations, tests, controls, reports) is committed in `fa9ab29deb56befdaa261e142964fb0a15df3f40` (parent `f0cd6c05`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`, 35 files +4801/−568). Statements below that call Session 28 an "uncommitted working-tree patch against f0cd6c0" are historical. Its verification counts (1710 Maven / 221 suites / 370 Python / 2444 ops / 86 builders / 2937 concepts) are a local working-tree run, not a GitHub Actions run on fa9ab29. Session 29 did not reapply Session 28.
+
 **Input HEAD** `f0cd6c05014c6515a19b656138dad4d8dcaaf021` on branch `ccdr-derivation-audit`, tree `95af018c`, parent `578afe81`. It is 578afe8 plus Session 27, committed under the placeholder identity `Your Name <you@example.com>`, unsigned, on an unprotected branch, with 0 CI runs.
 **Output:** an uncommitted working-tree patch against f0cd6c0 (`SESSION28_delta_against_f0cd6c0.patch.txt`). No commit, push or history rewrite: no real Git identity or authorisation is available, and a placeholder commit is forbidden. CI is not verified.
 **No Standard-Model derivation is claimed. 0/36 N1–N6 gates PASS.** ν = 0.00508 ± 0.0012 is unchanged. CFS ≠ CFT. The excluded swap stays excluded, and DA/O and Two-Tier are kept separate.

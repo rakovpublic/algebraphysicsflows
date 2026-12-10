@@ -1,9 +1,15 @@
 # CCDR Master Checkpoint
 
+> **Provenance correction (Session 29, 2026-12-09):** Session 28 (T826–T847, T790 repair, T789.5 lemma, four operations, tests, controls, reports) is committed in `fa9ab29deb56befdaa261e142964fb0a15df3f40` (parent `f0cd6c05`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`, 35 files +4801/−568). Statements below that call Session 28 an "uncommitted working-tree patch against f0cd6c0" are historical. Its verification counts (1710 Maven / 221 suites / 370 Python / 2444 ops / 86 builders / 2937 concepts) are a local working-tree run, not a GitHub Actions run on fa9ab29. Session 29 did not reapply Session 28.
+
 > **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
 
 
-## Current Session 28 — T826–T847 — input f0cd6c05014c6515a19b656138dad4d8dcaaf021
+## Current Session 29 — T848–T860 — input fa9ab29deb56befdaa261e142964fb0a15df3f40
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION29_REPORT_Tasks848_PLUS.md`, `docs/audit/TASK848_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK848_PLUS_SOURCE_AUDIT.md`, `TASK848_PLUS_VERIFICATION_SUMMARY.json`. T848: A_hol NOT derivable from native data (NO_GO: frame-free triviality, tensorial C₄, S₅/A₅/S₄ inversion, canonical hinge monodromy order ≤2, necessary H¹(K;Z₃)≠0, 4D Kuhn family Z₅); minimal replacement axiom S_sol (Im O ≅ Λ²₊V⊕V, unique up to scales/orientation) under which the CCDR §3.7 fold address selects su(3)_n with sign ε (PROVED_UNDER_ASSUMPTIONS). T849 χ_fibre NO_GO. P4: under α-compatible S_sol, α=−1_V and n is α-odd ⇒ T837 obstruction forced. Output is an uncommitted patch against fa9ab29; CI not verified. Resume at T861.
+
+## Historical (formerly current) Session 28 — T826–T847 — input f0cd6c05014c6515a19b656138dad4d8dcaaf021
 
 **The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION28_REPORT_Tasks826_PLUS.md`, `docs/audit/TASK826_PLUS_MATHEMATICAL_RESULTS.md`, `TASK826_PLUS_SOURCE_AUDIT.md`, `TASK826_PLUS_VERIFICATION_SUMMARY.json`. Output is an uncommitted patch against f0cd6c0; CI not verified. Resume at T848.
 

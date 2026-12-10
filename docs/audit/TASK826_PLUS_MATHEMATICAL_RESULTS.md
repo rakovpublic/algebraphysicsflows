@@ -1,5 +1,7 @@
 # Session 28 — Tasks T826–T847: mathematical results
 
+> **Provenance correction (Session 29, 2026-12-09):** Session 28 (T826–T847, T790 repair, T789.5 lemma, four operations, tests, controls, reports) is committed in `fa9ab29deb56befdaa261e142964fb0a15df3f40` (parent `f0cd6c05`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`, 35 files +4801/−568). Statements below that call Session 28 an "uncommitted working-tree patch against f0cd6c0" are historical. Its verification counts (1710 Maven / 221 suites / 370 Python / 2444 ops / 86 builders / 2937 concepts) are a local working-tree run, not a GitHub Actions run on fa9ab29. Session 29 did not reapply Session 28.
+
 Input HEAD `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (branch `ccdr-derivation-audit`, parent `578afe81`, tree `95af018c`; author/committer placeholder `Your Name <you@example.com>`, unsigned, 2026-12-09 23:30:34 +0200, message "upd"). `f0cd6c0` already contains Session 27 (T789–T825); nothing from Session 27 was re-applied.
 Output: uncommitted working-tree patch against `f0cd6c0` (see `TASK826_PLUS_CHANGED_FILES.txt`). **No Standard-Model derivation is claimed. 0/36 N1–N6 gates PASS.**
 

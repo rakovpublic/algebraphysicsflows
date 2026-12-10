@@ -1,4 +1,18 @@
-# Next session checkpoint — after Session 28 (resume at T848)
+# Next session checkpoint — after Session 29 (resume at T861)
+
+Branch `ccdr-derivation-audit`; input HEAD `fa9ab29deb56befdaa261e142964fb0a15df3f40` (= f0cd6c0 + Session 28 committed; placeholder author; unsigned; CI not verified). Session 29 = uncommitted working-tree patch against fa9ab29 (`SESSION29_delta_against_fa9ab29.patch.txt`). No commit or push.
+
+Done in Session 29 (see `TASK848_PLUS_MATHEMATICAL_RESULTS.md`): T848 A_hol NO_GO + S_sol replacement; T849 NO_GO; T850–T852 under S_sol; T853–T855 partial/OPEN; T856 NO_GO; T857–T860 crystallography census.
+
+**Next: T861** — decide whether S_sol can itself be derived (e.g. from a CCDR bulk spinor/vielbein construction on the 4+1 pre-fold bulk) or must be a core axiom; simplicial refinement behaviour of the soldered bundle. Carry-over: T827 (ω_L, integer lift, Q-dependent index), T828 (exact c=1), T829 (A_sm), T830 (CFS splitting), T853–T855 (common carrier, charges beyond triality, Y_C/Majorana), existence of 4D triangulations with Z₃ canonical monodromy (non-Kuhn, H¹(K;Z₃)≠0), α-compatible versus α-generic soldering for Two-Tier.
+
+Verification commands: see `TASK848_PLUS_VERIFICATION_SUMMARY.json`.
+
+---
+
+## Historical checkpoint (after Session 28)
+
+### Next session checkpoint — after Session 28 (resume at T848)
 
 Branch `ccdr-derivation-audit`; input HEAD `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (= 578afe8 + Session 27 committed; placeholder author; unsigned; CI not verified). Session 28 = uncommitted working-tree patch against f0cd6c0 (`SESSION28_delta_against_f0cd6c0.patch.txt`). No commit or push.
 

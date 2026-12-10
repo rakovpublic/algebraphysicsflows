@@ -486,4 +486,17 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cstLinkFibreNaturalityCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-link-fibre-naturality-certificate");
     }
+    /** T848/T851 (DA/O ONLY): classification of candidate couplings rho: Gamma_x -> G2 of the CDT patch groups (frame-free, tensorial A4, spinorial 2T,
+     * abelianisation A4 -> Z3, (3,2)-patch S3); A_hol is not derived. */
+    public static IAlgebraFlow<RationalMatrix> g2PatchHolonomyFunctorCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.g2-patch-holonomy-functor-certificate");
+    }
+    /** T848.3-4 (shared simplicial kernel): canonical-transition monodromy group, hinge holonomies and colourability of a finite pseudomanifold. */
+    public static IAlgebraFlow<RationalMatrix> simplicialCanonicalMonodromyCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-canonical-monodromy-certificate");
+    }
+    /** T849 (shared fibre kernel): associator/commutator functionals, their non-GL-invariance and sign-dependent selection. */
+    public static IAlgebraFlow<RationalMatrix> fibreFunctionalInvarianceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.fibre-functional-invariance-certificate");
+    }
 }
