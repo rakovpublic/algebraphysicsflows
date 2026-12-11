@@ -497,6 +497,9 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("clifford-chirality-exclusion-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::cliffordChiralityExclusionCertificate);
         unary("native-gauge-anomaly-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeGaugeAnomalyCertificate);
         unary("dixon-clifford-parity-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonCliffordParityCertificate);
+        unary("native-carrier-category-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeCarrierCategoryCertificate);
+        unary("soldered-dirac-symbol-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::solderedDiracSymbolCertificate);
+        unary("dixon-peirce-corner-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonPeirceCornerCertificate);
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

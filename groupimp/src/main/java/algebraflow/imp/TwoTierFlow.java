@@ -422,6 +422,9 @@ public final class TwoTierFlow {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-module-escape-certificate");
     }
     /** T879.P4/T901 (Two-Tier ONLY): omega_4 = alpha = U-conjugation on the actual Dixon product, sp_- graded lifts are Dixon derivations with alpha-even fixed space; no compact colour su(3)_{e4} commutes with sp_-. */
+    public static IAlgebraFlow<RationalMatrix> dixonPeirceCornerCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-peirce-corner-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> dixonCliffordParityCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-clifford-parity-certificate");
     }

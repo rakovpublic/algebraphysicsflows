@@ -508,6 +508,12 @@ public final class DAOModuleFlow {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.native-carrier-chirality-certificate");
     }
     /** T879.A/T879.E/T898 (DA/O ONLY): native Clifford volume omega_4 = alpha on the soldered octonion, chiral halves sp_+/sp_-, exclusion of a compact colour commuting with sp_-, the canonical real structure J_0 maps Gamma_u to the weak-breaking L_{i_C u}, crystallographic inversion = alpha. */
+    public static IAlgebraFlow<RationalMatrix> nativeCarrierCategoryCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.native-carrier-category-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> solderedDiracSymbolCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.soldered-dirac-symbol-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> cliffordChiralityExclusionCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.clifford-chirality-exclusion-certificate");
     }

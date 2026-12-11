@@ -1,0 +1,332 @@
+{
+  "session": 35,
+  "date": "2026-12-11",
+  "input_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+  "output": "additive uncommitted Session35 work; no commit/push/ancestry change",
+  "physical_SM_derived": false,
+  "gates_passed": "0/36",
+  "next_task": "T911",
+  "historical_session34": "committed at e15294c and present in live merge tip; old execution patch description remains historical",
+  "nodes": {
+    "S30.T862": "soldered product, H_- lift",
+    "S31.T876.B": "Nuc/centre of A",
+    "S31.T876.D": "Gamma_u weak-blind",
+    "S31.T876.E": "alpha automorphism",
+    "S31.T877": "B-L ray",
+    "S31.T878": "W crossed product",
+    "S31.T891": "H-free modules",
+    "T879.A1": "omega_4=-eps alpha, sp_d",
+    "T879.A2": "colour exclusion",
+    "T879.A3": "J_0 breaks Gamma_u",
+    "T879.B": "super NO_GO",
+    "T879.C": "CE 1,0,2",
+    "T879.D": "categorical NO_GO",
+    "T879.E": "final scoped NO_GO + missing structure",
+    "T880.A": "Der A = 34",
+    "T894": "hypercharge ambiguity, Z6 for B-L",
+    "T895": "vector vs spinor NO_GO",
+    "T896": "Higgs NO_GO",
+    "T897": "anomalies",
+    "T898": "spin^h global Clifford module",
+    "T899": "index topology-dependent",
+    "T901": "Dixon Clifford parity",
+    "T902": "no central extension",
+    "native.D": "V,g,orientation,time-normal,fold n,cocycle",
+    "T903.1": "Clifford/operator envelopes B_d=R+H; finite exact",
+    "T903.2": "strict marked tensor-naturality no-go",
+    "T903.3": "associated Q_C triplet and SO3 real-form constraint",
+    "T903.4": "E tensor E counterexample; physical selection NOT assumed",
+    "T904": "conditional normalized smooth ASD Dirac and J0-symbol obstruction",
+    "ASSUMPTION.smooth_closed": "smooth closed oriented Riemannian slice; continuum/refinement not derived",
+    "T905": "formal old Gamma anomaly variety, charts and kernels",
+    "T906": "order-only orientation torsor obstruction",
+    "T907": "CFS reflection/retained-module obstruction",
+    "T908": "actual Dixon Peirce corners=M4C; no H singlets",
+    "T909": "normalizer vs pointwise crystal centralizer correction",
+    "T910": "no SO3-fold-natural weak-commuting complex structure/minimal doublet; joint commutants 1 on V and3 on E",
+    "T795": "prior CDT->CST orientation-information-loss theorem",
+    "T911": "OPEN: native carrier/gauge-forgetting selection",
+    "T903.5": "fold End(V_C) block C+M3C; abstract H+C+M3C candidate, not selected physical algebra",
+    "S30.T865": "geometric quaternion-factor identification and convention-dependent native complex bulk-volume candidate"
+  },
+  "edges": [
+    {
+      "from": "S30.T862",
+      "to": "T879.A1",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S31.T876.E",
+      "to": "T879.A1",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A1",
+      "to": "T879.A2",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S31.T876.D",
+      "to": "T879.A3",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S31.T891",
+      "to": "T879.B",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S31.T891",
+      "to": "T879.D",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.C",
+      "to": "T879.E",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A2",
+      "to": "T879.E",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A3",
+      "to": "T879.E",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.B",
+      "to": "T879.E",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.D",
+      "to": "T879.E",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S31.T876.B",
+      "to": "T880.A",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T880.A",
+      "to": "T894",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S31.T877",
+      "to": "T894",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S31.T876.D",
+      "to": "T894",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.E",
+      "to": "T895",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T894",
+      "to": "T895",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.E",
+      "to": "T896",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T894",
+      "to": "T897",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.C",
+      "to": "T897",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A1",
+      "to": "T898",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T898",
+      "to": "T899",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S31.T878",
+      "to": "T901",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A1",
+      "to": "T901",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.C",
+      "to": "T902",
+      "role": "proof dependency"
+    },
+    {
+      "from": "native.D",
+      "to": "T903.1",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S30.T862",
+      "to": "T903.3",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A1",
+      "to": "T903.1",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A2",
+      "to": "T903.2",
+      "role": "scope preservation"
+    },
+    {
+      "from": "native.D",
+      "to": "T903.2",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T903.1",
+      "to": "T903.4",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S30.T862",
+      "to": "T903.4",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A3",
+      "to": "T903.4",
+      "role": "scope preservation"
+    },
+    {
+      "from": "T898",
+      "to": "T904",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T899",
+      "to": "T904",
+      "role": "proof dependency"
+    },
+    {
+      "from": "ASSUMPTION.smooth_closed",
+      "to": "T904",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A1",
+      "to": "T904",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T894",
+      "to": "T905",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T897",
+      "to": "T905",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T795",
+      "to": "T906",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A3",
+      "to": "T907",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T901",
+      "to": "T908",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S31.T878",
+      "to": "T908",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T879.A1",
+      "to": "T909",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T903.2",
+      "to": "T911",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T903.3",
+      "to": "T911",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T903.4",
+      "to": "T911",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T904",
+      "to": "T911",
+      "role": "proof dependency"
+    },
+    {
+      "from": "native.D",
+      "to": "T903.5",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T903.5",
+      "to": "T911",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T903.1",
+      "to": "T910",
+      "role": "proof dependency"
+    },
+    {
+      "from": "native.D",
+      "to": "T910",
+      "role": "proof dependency"
+    },
+    {
+      "from": "T910",
+      "to": "T911",
+      "role": "proof dependency"
+    },
+    {
+      "from": "S30.T865",
+      "to": "T903.3",
+      "role": "proof hypothesis/convention"
+    },
+    {
+      "from": "S30.T865",
+      "to": "T903.5",
+      "role": "proof hypothesis/convention"
+    }
+  ],
+  "direction": "from assumption/previous result to dependent conclusion",
+  "no_SM_premise": "E tensor E is a constructed counterexample, not an assumed SM carrier; no charge table used as selection",
+  "cycle_check": "acyclic, old graph preserved with additive nodes"
+}

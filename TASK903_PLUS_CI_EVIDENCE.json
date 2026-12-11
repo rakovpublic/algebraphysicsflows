@@ -1,0 +1,30 @@
+{
+  "session": 35,
+  "date": "2026-12-11",
+  "input_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+  "output": "additive uncommitted Session35 work; no commit/push/ancestry change",
+  "physical_SM_derived": false,
+  "gates_passed": "0/36",
+  "next_task": "T911",
+  "historical_session34": "committed at e15294c and present in live merge tip; old execution patch description remains historical",
+  "queried_endpoints": {
+    "actions/workflows": {
+      "total_count": 1,
+      "only_workflow": "Dependabot Updates",
+      "path": "dynamic/dependabot/dependabot-updates"
+    },
+    "actions/runs?head_sha=002f630f574dc16b0bb5f206ab4690facf7ebb93": {
+      "total_count": 0
+    },
+    "commits/002f630f574dc16b0bb5f206ab4690facf7ebb93/check-runs": {
+      "total_count": 0
+    },
+    "commits/002f630f574dc16b0bb5f206ab4690facf7ebb93/status": {
+      "total_count": 0,
+      "state": "pending",
+      "statuses": []
+    }
+  },
+  "tree_workflows": [],
+  "conclusion": "no build/test CI run or check verified for the input tip; all Session35 evidence local; a dynamic Dependabot workflow exists so do not claim no workflows anywhere"
+}

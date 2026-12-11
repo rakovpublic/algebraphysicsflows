@@ -1,0 +1,141 @@
+{
+  "session": 35,
+  "task_range": "T903-T910",
+  "final_verification": "PASSED_LOCAL",
+  "generated_utc": "2026-12-11T11:57:07.219628+00:00",
+  "execution_model": "GPT-6.1 Sol (not requested Opus5.5)",
+  "base_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+  "base_tree": "13399208349f9e528aeef5114c1cfb93b3b8248b",
+  "base_author_and_committer": "dmytro <dmytro.rakovskyi@reality.co> / dmytro <dmytro.rakovskyi@reality.co>; signature=N; subject=upd",
+  "branch": "ccdr-derivation-audit",
+  "remote_tips_rechecked_unchanged": {
+    "ccdr-derivation-audit": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+    "new-branch": "6944c90248c33b0d1f11276f4910dab082c7e6cf"
+  },
+  "git_history_changed": false,
+  "committed_or_pushed": false,
+  "real_index_changed": false,
+  "working_tree": "intentionally dirty additive Session35 continuation; source/report hashes in manifest",
+  "fresh_untouched_full_baseline_run": false,
+  "historical_S34_counts_not_fresh": {
+    "maven_tests": 1916,
+    "maven_suites": 262,
+    "python_tests": 408
+  },
+  "toolchain": {
+    "java": "Temurin17.0.21.1+2",
+    "maven": "3.9.11",
+    "python": "3.14.4",
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "maven_home": "/tmp/ccdr-java-toolchain/maven",
+    "initially_outside_PATH": true
+  },
+  "maven_final": {
+    "tests": 1922,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 263,
+    "sum_suite_seconds": 3471.432,
+    "wall_seconds": 3488,
+    "exit_code": 0,
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "maven_total_time_line": [
+      "[INFO] Total time:  58:06 min"
+    ],
+    "log": "docs/audit/evidence/session35/maven-final.log.gz"
+  },
+  "python_final": {
+    "tests": 418,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "reported_seconds": 1664.584,
+    "wall_seconds": 1666,
+    "exit_code": 0,
+    "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+    "log": "docs/audit/evidence/session35/python-final.log.gz"
+  },
+  "focused_final": {
+    "java_tests": 23,
+    "java_failures": 0,
+    "java_errors": 0,
+    "java_skips": 0,
+    "java_exit_code": 0,
+    "java_reported_seconds": 54.82,
+    "python_tests": 10,
+    "python_exit_code": 0,
+    "python_reported_seconds": 33.177,
+    "logs": "docs/audit/evidence/session35/focused-allpairs-*"
+  },
+  "development_history": [
+    {
+      "run": "first focused six new JUnit cases",
+      "failures": 1,
+      "reason": "codomain Omega sign identification",
+      "fixed": "explicit Omega to -Omega isometry; corrected identity, not weakened assertion"
+    },
+    {
+      "run": "initial full Maven/Python",
+      "result": "INTERRUPTED intentionally to strengthen exhaustive associators and all-slot nucleus tests; NOT PASSES"
+    },
+    {
+      "run": "final full suites",
+      "result": "source/test/tool/resource freeze after final strengthening; no later production/test/tool source edits"
+    }
+  ],
+  "consistency_checks": [
+    {
+      "name": "catalog",
+      "command": "python3 tools/sync_native_catalog.py --check",
+      "exit_code": 0,
+      "wall_seconds": 0.756034
+    },
+    {
+      "name": "coverage",
+      "command": "python3 tools/coverage.py --check",
+      "exit_code": 0,
+      "wall_seconds": 3.509103
+    },
+    {
+      "name": "probe",
+      "command": "python3 tools/continuation_native_probe.py --check",
+      "exit_code": 0,
+      "wall_seconds": 1.952634
+    },
+    {
+      "name": "diff",
+      "command": "git diff --check",
+      "exit_code": 0,
+      "wall_seconds": 0.319145
+    },
+    {
+      "name": "JSON/dependency/swap/history/frozen-source consistency",
+      "exit_code": 0,
+      "frozen_files": 944,
+      "mismatches": [],
+      "extra_files": [],
+      "dependency_nodes": 40,
+      "dependency_edges": 55,
+      "acyclic": true,
+      "foundation_directions": 6,
+      "construction_directions": 16,
+      "old_autonomous_status_preserved_exactly_as_JSON": true
+    }
+  ],
+  "catalog": {
+    "operations": 3404,
+    "builders": 134,
+    "scoped_concepts": 3945
+  },
+  "frozen_source_files": 944,
+  "frozen_source_mismatches": [],
+  "analytic_proofs_not_software_passes": true,
+  "separate_supplemental_controls": "TASK903_PLUS_ADDITIONAL_CONTROLS.json; not counted as unittest cases",
+  "ci": "NO build/test run or check at input tip; dynamic Dependabot workflow exists; no CI pass claimed",
+  "source_manifest": "TASK903_PLUS_SOURCE_MANIFEST.json",
+  "physical_SM_derived": false,
+  "passed_physical_gates": "0/36",
+  "T903_status": "PARTIAL; abstract AF-type candidate and scoped common-envelope no-go, no physical represented selection",
+  "next_task": "T911"
+}

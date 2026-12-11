@@ -6387,4 +6387,103 @@ public final class FiniteAlgebraFieldAction implements Serializable {
             {flag(w4.equals(alpha)),flag(twist),Rational.of(der.size()),Rational.of(spm.size()),flag(commA),flag(wDer),Rational.of(fix.size()),flag(even)},
             {Rational.of(su3e1.size()),Rational.of(s34IntersectDim(spm,su3e1)),Rational.of(su3e4.size()),Rational.of(s26CommutantWithin(su3e4,spm).size()),Rational.of(s34IntersectDim(spm,su3e4)),Rational.of(s26CommutantWithin(der,spm).size()),Rational.of(s34FixDim(weak)),flag(luBlind)}});
     }
+    // ===================== Session 35 (T903+) =====================
+    private static List<RationalMatrix> s35Independent(List<RationalMatrix> input) {
+        List<RationalMatrix> out=new ArrayList<>(); int rank=0;
+        for(RationalMatrix x:input) { out.add(x); int r=s30SpanDim(out); if(r==rank) out.remove(out.size()-1); else rank=r; } return out;
+    }
+    /** T903: exact operator-algebra audit, NOT a universal carrier impossibility claim.
+     * Input [eps]. All operators originate in the soldered octonion product. Rows (8 columns):
+     * 0: full Clifford image dimension, even image dimension, even centre dimension, two chirality projector ranks,
+     *    flag(all 256 blade products agree with RationalClifford), flag(orthogonal complementary projectors), eps;
+     * 1: dim sp_d, dim unital associative envelope, dim commutant, dim bicommutant, dim envelope centre,
+     *    flag(projector onto V in envelope), flag(projector onto H in envelope), flag(envelope closed);
+     * 2: dim geometric fold stabilizer, its O commutant/skew commutant, intersection with su3_n,
+     *    flag(J_O commutes with sp_d), flag(J_O commutes with alpha), flag(P_V is not octonion multiplication), flag(P_V not an algebra homomorphism);
+     * 3: flags(C2 normalizes sp_d, C2 commutes with sp_d, C2 commutes with alpha, inversion equals alpha),
+     *    dim commutant of both Clifford halves, its skew dimension, dim full Clifford commutant, its skew dimension.
+     * The envelope R+H is an operator algebra, not a quotient/replacement of C tensor H selected as matter algebra.
+     */
+    public static RationalMatrix nativeCarrierCategoryCertificate(RationalVector in) {
+        int eps=s34Eps(in); Rational[][][] mu=s30SolderedProduct(eps,-1),om=s30Omega(eps);
+        RationalMatrix id=RationalMatrix.identity(8),alpha=s28Diag(1,1,1,1,-1,-1,-1,-1),pv=id.subtract(alpha).scale(Rational.of(1,2)),ph=id.subtract(pv);
+        RationalMatrix[] lv=new RationalMatrix[4]; for(int i=0;i<4;i++) lv[i]=s30LeftMult(mu,s30E(8,4+i));
+        List<RationalMatrix> blades=new ArrayList<>(),even=new ArrayList<>(),dh0=new ArrayList<>(),both=new ArrayList<>();
+        for(int mask=0;mask<16;mask++) { RationalMatrix x=id; for(int i=0;i<4;i++) if((mask&(1<<i))!=0) x=x.multiply(lv[i]); blades.add(x);
+            if((Integer.bitCount(mask)&1)==0) even.add(x); if(Integer.bitCount(mask)==2) { dh0.add(pv.multiply(x)); both.add(x); } }
+        List<RationalMatrix> dh=s35Independent(dh0),env0=new ArrayList<>(); env0.add(id); env0.addAll(dh);
+        for(RationalMatrix x:dh) for(RationalMatrix y:dh) env0.add(x.multiply(y)); List<RationalMatrix> env=s35Independent(env0);
+        boolean closed=true; for(RationalMatrix x:env) for(RationalMatrix y:env) { List<RationalMatrix> test=new ArrayList<>(env); test.add(x.multiply(y)); closed&=s30SpanDim(test)==env.size(); }
+        List<RationalMatrix> comm=s26Commutant(dh,8),bicomm=s26Commutant(comm,8),cc=s26Commutant(blades,8),bc=s26Commutant(both,8);
+        RationalVector q=new RationalVector(new Rational[]{Rational.of(-1),Rational.of(-1),Rational.of(-1),Rational.of(-1)});
+        boolean representation=true; for(int a=0;a<16;a++) for(int b=0;b<16;b++) {
+            mathematics.linear.RationalClifford z=mathematics.linear.RationalClifford.basis(q,a).multiply(mathematics.linear.RationalClifford.basis(q,b));
+            RationalMatrix image=zero(8); for(java.util.Map.Entry<Integer,Rational> t:z.coordinates().coefficients().entrySet()) image=image.add(blades.get(t.getKey()).scale(t.getValue()));
+            representation&=image.equals(blades.get(a).multiply(blades.get(b))); }
+        List<RationalMatrix> geom=new ArrayList<>(); for(int a=1;a<4;a++) for(int b=a+1;b<4;b++) { Rational[][] r=s30Z(4,4); r[a][b]=Rational.ONE; r[b][a]=Rational.of(-1); geom.add(s30Lift(om,r,false)); }
+        List<RationalMatrix> gc=s26Commutant(geom,8),su3=s30Stab(s30Derivations(mu),s30E(8,4));
+        RationalMatrix j=s28Diag(1,-1,-1,-1,-1,-1,-1,-1),rot=s30Lift(om,s34D4(-1,-1,1,1),true);
+        List<RationalMatrix> conjugated=new ArrayList<>(); for(RationalMatrix x:dh) conjugated.add(rot.multiply(x).multiply(rot.transpose()));
+        List<RationalMatrix> ep=new ArrayList<>(env); ep.add(pv); int pvr=s30SpanDim(ep); ep=new ArrayList<>(env); ep.add(ph);
+        // A nonzero multiplication projector would send 1 to its defining element; P_V(1)=0 but P_V !=0.
+        Rational[] n=s30E(8,4); Rational[] nn=s30Mul(mu,n,n); boolean notHom=!pv.multiply(new RationalVector(nn)).equals(new RationalVector(s30Mul(mu,n,n)));
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(s30SpanDim(blades)),Rational.of(s30SpanDim(even)),Rational.of(s26CommutantWithin(even,even).size()),Rational.of(ph.rank()),Rational.of(pv.rank()),flag(representation),flag(ph.multiply(pv).equals(zero(8))&&ph.add(pv).equals(id)),Rational.of(eps)},
+            {Rational.of(dh.size()),Rational.of(env.size()),Rational.of(comm.size()),Rational.of(bicomm.size()),Rational.of(s26CommutantWithin(env,env).size()),flag(pvr==env.size()),flag(s30SpanDim(ep)==env.size()),flag(closed)},
+            {Rational.of(geom.size()),Rational.of(gc.size()),Rational.of(s31SkewDim(gc)),Rational.of(s34IntersectDim(geom,su3)),flag(s34AllCommute(Collections.singletonList(j),dh)),flag(s34Commute(j,alpha)),flag(pv.get(0,0).signum()==0&&pv.rank()>0),flag(notHom)},
+            {flag(s34IntersectDim(dh,conjugated)==dh.size()),flag(s34AllCommute(Collections.singletonList(rot),dh)),flag(s34Commute(rot,alpha)),flag(s30Lift(om,s34D4(-1,-1,-1,-1),true).equals(alpha)),Rational.of(bc.size()),Rational.of(s31SkewDim(bc)),Rational.of(cc.size()),Rational.of(s31SkewDim(cc))}});
+    }
+    /** T904 normalized self-dual deformation symbol, input [eps,xi0,xi1,xi2,xi3].
+     * Uses the soldered Clifford multiplication and derives the form symbol from Omega matrices independently.
+     * Returns rows: [|xi|^2,rank B,flag(B^t B=|xi|^2),flag(B B^t=|xi|^2),flag(c(xi)^2=-|xi|^2),
+     * flag(actual soldered upper-right block equals B),flag(unnormalized d*+P_eps d has Clifford norm),eps];
+     * followed by the 4 rows of B. B represents (-i times) the differential symbol of d*+2 P_eps d,
+     * with the soldered metric (half the usual form metric on Lambda^2_eps) and the Lambda^2 basis identification Omega -> -Omega. No global/continuum claim.
+     */
+    public static RationalMatrix solderedDiracSymbolCertificate(RationalVector in) {
+        if(in.dimension()!=5) throw MathFailure.invalid("Supply [eps,xi0,xi1,xi2,xi3]");
+        int eps=s34Eps(new RationalVector(new Rational[]{in.get(0)})); Rational[][][] mu=s30SolderedProduct(eps,-1),om=s30Omega(eps);
+        Rational[] xi=new Rational[4]; Rational norm=Rational.ZERO; RationalMatrix c=zero(8);
+        for(int i=0;i<4;i++) { xi[i]=in.get(i+1); norm=norm.add(xi[i].multiply(xi[i])); c=c.add(s30LeftMult(mu,s30E(8,4+i)).scale(xi[i])); }
+        Rational[][] b=s30Z(4,4),raw=s30Z(4,4); for(int j=0;j<4;j++) { b[0][j]=xi[j].negate(); raw[0][j]=b[0][j];
+            for(int a=0;a<3;a++) { Rational z=Rational.ZERO; for(int i=0;i<4;i++) z=z.add(xi[i].multiply(om[a][i][j])); b[a+1][j]=z.negate(); raw[a+1][j]=z.negate().divide(Rational.of(2)); } }
+        RationalMatrix bm=new RationalMatrix(b),rm=new RationalMatrix(raw),target=RationalMatrix.identity(4).scale(norm); boolean match=true;
+        for(int i=0;i<4;i++) for(int j=0;j<4;j++) match&=c.get(i,j+4).equals(b[i][j]);
+        Rational[][] out=s30Z(5,8); out[0]=new Rational[]{norm,Rational.of(bm.rank()),flag(bm.transpose().multiply(bm).equals(target)),flag(bm.multiply(bm.transpose()).equals(target)),flag(c.multiply(c).equals(RationalMatrix.identity(8).scale(norm.negate()))),flag(match),flag(rm.transpose().multiply(rm).equals(target)),Rational.of(eps)};
+        for(int i=0;i<4;i++) for(int j=0;j<4;j++) out[i+1][j]=b[i][j]; return new RationalMatrix(out);
+    }
+    /** Exact signed-basis associator test (no sampled triples). */
+    private static boolean s35AssociativeTriple(int[][] t,int a,int b,int c) {
+        int ab=t[a][b],bc=t[b][c];
+        return Integer.signum(ab)*t[Math.abs(ab)-1][c]==Integer.signum(bc)*t[a][Math.abs(bc)-1];
+    }
+    /** T908: Peirce corners of the ACTUAL Dixon product, input [].
+     * Rows: [rank P++ ,P+-,P-+,P--,flag(sum=I),flag(four orthogonal projectors),flag(U nuclear),flag(p+ noncentral)];
+     * [dim corner model A^alpha,flag(model associative),dim centre of model,dim weak fixed space in corner,
+     *  flag(p+ idempotent),flag(p- idempotent),flag(p+ p-=0),flag(U^2=1)].
+     * Corner model is A^alpha mapped by a -> a(1+U)/2; table multiplication/associativity are checked, not inferred from matrix multiplication.
+     */
+    public static RationalMatrix dixonPeirceCornerCertificate(RationalVector in) {
+        if(in.dimension()!=0) throw MathFailure.invalid("Supply []"); int[][] w=s27ProductTable(); int n=w.length,U=64;
+        RationalMatrix id=RationalMatrix.identity(n),lu=s34M(s31Left(w,U)),ru=s34M(s31Right(w,U));
+        RationalMatrix lp=id.add(lu).scale(Rational.of(1,2)),lm=id.subtract(lp),rp=id.add(ru).scale(Rational.of(1,2)),rm=id.subtract(rp);
+        RationalMatrix[] ps={lp.multiply(rp),lp.multiply(rm),lm.multiply(rp),lm.multiply(rm)}; RationalMatrix sum=zero(n); boolean orth=true;
+        for(int a=0;a<4;a++) { sum=sum.add(ps[a]); for(int b=0;b<4;b++) orth&=ps[a].multiply(ps[b]).equals(a==b?ps[a]:zero(n)); }
+        List<Integer> ix=new ArrayList<>(); for(int a=0;a<64;a++) if(((a/2)%8)<4) ix.add(a);
+        int[][] t=new int[ix.size()][ix.size()]; boolean model=true;
+        for(int a=0;a<ix.size();a++) for(int b=0;b<ix.size();b++) { int v=w[ix.get(a)][ix.get(b)],k=ix.indexOf(Math.abs(v)-1); if(k<0) throw MathFailure.undefined("A^alpha not closed"); t[a][b]=Integer.signum(v)*(k+1);
+            // (a+aU)(b+bU)=2(ab+(ab)U), so dividing by 4 gives (ab)p+.
+            int[] av=new int[n],bv=new int[n]; av[ix.get(a)]=1;av[ix.get(a)+64]=1;bv[ix.get(b)]=1;bv[ix.get(b)+64]=1;
+            int[] prod=s31Mulv(w,av,bv),expected=new int[n]; expected[Math.abs(v)-1]=2*Integer.signum(v);expected[Math.abs(v)-1+64]=2*Integer.signum(v);model&=Arrays.equals(prod,expected); }
+        List<RationalMatrix> weak=new ArrayList<>(); for(int q=1;q<4;q++) weak.add(s34M(s31Left(t,ix.indexOf((q*8)*2))));
+        int[] p=new int[n];p[0]=1;p[64]=1;int[] m=new int[n];m[0]=1;m[64]=-1;
+        int[] pp=s31Mulv(w,p,p),mm=s31Mulv(w,m,m),pm=s31Mulv(w,p,m); boolean pi=true,mi=true,zi=true;
+        for(int i=0;i<n;i++) { pi&=pp[i]==2*p[i];mi&=mm[i]==2*m[i];zi&=pm[i]==0; }
+        boolean associative=true,nuclear=true;
+        for(int a=0;a<t.length;a++) for(int b=0;b<t.length;b++) for(int c=0;c<t.length;c++) associative&=s35AssociativeTriple(t,a,b,c);
+        for(int a=0;a<n;a++) for(int b=0;b<n;b++) nuclear&=s35AssociativeTriple(w,U,a,b)&&s35AssociativeTriple(w,a,U,b)&&s35AssociativeTriple(w,a,b,U);
+        return new RationalMatrix(new Rational[][]{
+            {s34Tr(ps[0]),s34Tr(ps[1]),s34Tr(ps[2]),s34Tr(ps[3]),flag(sum.equals(id)),flag(orth),flag(nuclear),flag(!lu.equals(ru))},
+            {Rational.of(t.length),flag(model&&associative),Rational.of(t.length-s31CentreRank(t)),Rational.of(s34FixDim(weak)),flag(pi),flag(mi),flag(zi),flag(w[U][U]==1)}});
+    }
 }

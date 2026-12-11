@@ -1,4 +1,21 @@
-# Next session checkpoint — current: after Session 34 (resume at T903); original title "after Session 29 (resume at T861)" and older sections are historical
+# Next session checkpoint — current: after Session 35 (resume at T911)
+
+> Historical previous title: after Session34 (resume at T903); earlier after-Session29 title and all older current sections below are historical.
+
+## Session 35 continuation — T903–T910 (current; earlier current labels below are historical)
+
+Live authoritative input `002f630f574dc16b0bb5f206ab4690facf7ebb93`; Session34 source/reports/controls are committed in its history/tree. Historical Session34 patch wording remains accurate for its original execution only. No merge/cherry-pick/reset/commit/push was performed.
+
+**SM NOT DERIVED; P1–P6 OPEN; 0/36 gates.** T903 is PARTIAL: strict marked tensor-naturality forbids an independent data-preserving su3, but broad tensor-carrier nonexistence is false. Native B_d=R+H and Cl-even=H+H blocks exist; E tensor E supplies a commuting independent-factor construction, not a selected physical matter carrier or A_F. T904 constructs the normalized smooth closed spin-h deformation operator conditionally, proves its J0-symbol reality obstruction, and gives fold-compatible variable indices. T905 describes full formal anomaly variety (dimension9; diagonal5), integrality and charge-dependent kernel. T906/T907 preserve independent CST/CFS selection gaps. T908: actual Dixon U-corners=M4(C), no H singlets. T909 corrects preservation versus pointwise commutation: C1/Ci only for the latter.
+
+Authoritative: `SESSION35_REPORT_Tasks903_PLUS.md`, `docs/audit/TASK903_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK903_PLUS_SOURCE_AUDIT.md`, `TASK903_PLUS_VERIFICATION_SUMMARY.json`, and Session35 dependency/path/layer/swap matrices. Verification counts must be read from the completed summary, not historical Session34.
+
+T903 also constructs a fold-selected C+M3(C) block algebra in End_C(V_C), and the abstract H+C+M3(C) direct-sum candidate; selecting its physical represented role remains OPEN. T905 retains ambiguity even with the native central phase simultaneously gauged (full dimension8,diagonal4).
+
+T910 additionally proves that the geometric fold stabilizer selects no weak-commuting complex structure/minimal complex doublet on V (joint commutant scalar; full E commutant dimension3/skew0).
+
+**Next T911:** derive/refute a native matter-carrier and gauge-forgetting selection principle distinguishing the explicit candidates, with real/first-order/fold compatibility. T912: normalized discrete/refinement Dirac. T913: admissible real carrier/anomaly selection.
+
 
 > **Provenance correction (Session 34, 2026-12-11):** Session 31 (T876–T893) is committed as `18e735991e10028f7c858bfcf29b573fa4daf831` (parent `7cb265e`); statements calling it an uncommitted working-tree patch are historical. Campaigns 31/31b (`fe985c8`), 32 (`249fec3`) and 33 (`5e93219`) are committed. All use the placeholder identity `Your Name <you@example.com>`, are unsigned and have no CI runs. `TASK876_PLUS_VERIFICATION_SUMMARY.json` and a Campaign 33 verification JSON are absent from the tree and all history; Session 34 reran the full suite on an untouched `5e93219` (see `TASK879_PLUS_VERIFICATION_SUMMARY.json`).
 

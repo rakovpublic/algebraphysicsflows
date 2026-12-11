@@ -1,18 +1,18 @@
 {
-  "current_phase": "SESSION34_T879_PLUS_CLIFFORD_CHIRALITY_GAUGE_ANOMALY_DIXON_PARITY",
+  "current_phase": "SESSION35_NATIVE_CARRIER_CATEGORY_AND_NORMALIZED_DIRAC",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T879-T902",
-  "current_task_status": "SESSION34_COMPLETE_UNCOMMITTED_PHYSICAL_SM_UNRESOLVED",
-  "last_completed_action_id": "T902",
-  "last_source_change": "Session 34: three operations (clifford-chirality-exclusion, native-gauge-anomaly, dixon-clifford-parity certificates) in FiniteAlgebraFieldAction, CCDRFinitePathAlgebra, DAOModuleFlow/TwoTierFlow; Task879PlusSession34Test; tools/session34_controls.py",
-  "last_successful_test": "Session 34 final: Maven clean verify 1916 tests/262 suites, 0 failures/errors/skips, exit 0, 44:07 min; Python discovery 408 OK; baseline 5e93219: 1912/261 and 402 OK. TASK879_PLUS_VERIFICATION_SUMMARY.json",
+  "current_task_id": "T903-T910",
+  "current_task_status": "PARTIAL_SELECTION_FRONTIER_PHYSICAL_SM_NOT_DERIVED",
+  "last_completed_action_id": "T910 (T903,T907 partial)",
+  "last_source_change": "three registered certificates in existing owner/flows; 6 JUnit tests; 10 Python controls",
+  "last_successful_test": "Session35 final full Maven 1922/263 suites, 0 failures/errors/skips; Python 418 OK; consistency exits0",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T903",
-  "current_input_head": "5e93219387d09b1fdefe1213776c5d57dadea867",
+  "next_task_id": "T911",
+  "current_input_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
-  "scope": "Session 34 (T879-T902): Clifford chirality and colour exclusion, real-structure obstruction, Der(A), native gauge algebra CE cohomology, Casimirs vs root data, hypercharge/anomaly ambiguity and Z6 kernel, Dixon Clifford parity. All six physical paths OPEN. Uncommitted, no push. Previous Task091-099 scope preserved in historical_current_fields_task091_099.",
+  "scope": "T903 precise tensor-naturality no-go with explicit larger-carrier counterexamples, operator R+H blocks; conditional normalized smooth Dirac/J0 obstruction; anomaly variety; CST/CFS selection; Dixon corners; crystallographic normalizer correction",
   "session_2026_12_05": {
     "branch": "ccdr-derivation-audit",
     "starting_commit": "71bdf5f0cf23de2510a3c59b82db5a8fa6b39062",
@@ -236,22 +236,21 @@
       }
     ]
   },
-  "current_head": "5e93219387d09b1fdefe1213776c5d57dadea867 + uncommitted Session 34 patch",
-  "branch": "research/task091-plus",
+  "current_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93 + additive uncommitted Session35 work",
+  "branch": "ccdr-derivation-audit",
   "remote_input_branch": "ccdr-derivation-audit",
-  "source_status": "Own uncommitted isolated changes; no commit/push/merge/reset/remote history changes",
+  "source_status": "isolated clean clone at live tip, new additive work only; no commit/push/merge/cherry-pick/reset",
   "final_verification": {
-    "exit_status": 0,
-    "seconds": 1462.9413628578186,
-    "suites": 189,
-    "tests": 1520,
-    "failures": 0,
-    "errors": 0,
-    "skipped": 0,
-    "post_run_source_mismatches": [],
-    "execution_tree": "/tmp/ccdr091-final",
-    "log": "evidence/task091/final-maven.log",
-    "surefire_XML_directory": "evidence/task091/final-surefire"
+    "status": "PASSED_LOCAL",
+    "authoritative": "TASK903_PLUS_VERIFICATION_SUMMARY.json",
+    "maven_tests": 1922,
+    "maven_suites": 263,
+    "python_tests": 418,
+    "failures_errors_skips": [
+      0,
+      0,
+      0
+    ]
   },
   "six_path_status": {
     "CDT_DAO": "OPEN",
@@ -269,8 +268,8 @@
     "last_successful_test": "Final clean verify SUCCESS: 1376 tests, 0 failures/errors/skips, 172 suites, 17:52 min; Python78 and all consistency checks pass. Exact evidence docs/audit/evidence/task060/verification-summary.json",
     "current_input_head": "ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3"
   },
-  "source_manifest": "docs/audit/evidence/task091/tested-source-manifest.json",
-  "working_tree": "Uncommitted session extension; no commit/push/history writes",
+  "source_manifest": "TASK903_PLUS_SOURCE_MANIFEST.json",
+  "working_tree": "Session35 uncommitted changes",
   "generated_at": "2026-12-08T00:54:11.490927+00:00",
   "session30_update": {
     "date": "2026-12-10",
@@ -330,5 +329,390 @@
     "headline": "omega_4 = -eps alpha on the soldered octonion: native chiral su(2) sp_d with singlets, but no compact su(3) commutes with it; J_0 maps Gamma_u to weak-breaking L_{i_C u}; scoped NO_GO for chiral SU(3)xSU(2) in native unital categories (vector (2,2) vs spinor); Der(A)=34; CE 1,0,2; Y=a(B-L)+bT3R anomaly-free iff b=0; Z6 for B-L; Dixon: omega_4 = Ad_U, L_U weak-blind",
     "provenance_correction": "Session 31 committed as 18e7359 (parent 7cb265e); Campaigns 31/31b fe985c8, 32 249fec3, 33 5e93219 are committed; placeholder identity, unsigned, no CI; TASK876_PLUS and Campaign 33 verification JSONs absent from tree and history",
     "stale_fields_note": "Fields current_phase..current_head previously described Task091-099 (input 8b82426); preserved under historical_current_fields_task091_099"
-  }
+  },
+  "historical_current_fields_session34": {
+    "current_phase": "SESSION34_T879_PLUS_CLIFFORD_CHIRALITY_GAUGE_ANOMALY_DIXON_PARITY",
+    "current_task_id": "T879-T902",
+    "current_task_status": "SESSION34_COMPLETE_UNCOMMITTED_PHYSICAL_SM_UNRESOLVED",
+    "last_completed_action_id": "T902",
+    "last_source_change": "Session 34: three operations (clifford-chirality-exclusion, native-gauge-anomaly, dixon-clifford-parity certificates) in FiniteAlgebraFieldAction, CCDRFinitePathAlgebra, DAOModuleFlow/TwoTierFlow; Task879PlusSession34Test; tools/session34_controls.py",
+    "last_successful_test": "Session 34 final: Maven clean verify 1916 tests/262 suites, 0 failures/errors/skips, exit 0, 44:07 min; Python discovery 408 OK; baseline 5e93219: 1912/261 and 402 OK. TASK879_PLUS_VERIFICATION_SUMMARY.json",
+    "next_task_id": "T903",
+    "current_input_head": "5e93219387d09b1fdefe1213776c5d57dadea867",
+    "scope": "Session 34 (T879-T902): Clifford chirality and colour exclusion, real-structure obstruction, Der(A), native gauge algebra CE cohomology, Casimirs vs root data, hypercharge/anomaly ambiguity and Z6 kernel, Dixon Clifford parity. All six physical paths OPEN. Uncommitted, no push. Previous Task091-099 scope preserved in historical_current_fields_task091_099.",
+    "current_head": "5e93219387d09b1fdefe1213776c5d57dadea867 + uncommitted Session 34 patch",
+    "branch": "research/task091-plus",
+    "remote_input_branch": "ccdr-derivation-audit",
+    "source_status": "Own uncommitted isolated changes; no commit/push/merge/reset/remote history changes",
+    "final_verification": {
+      "exit_status": 0,
+      "seconds": 1462.9413628578186,
+      "suites": 189,
+      "tests": 1520,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "post_run_source_mismatches": [],
+      "execution_tree": "/tmp/ccdr091-final",
+      "log": "evidence/task091/final-maven.log",
+      "surefire_XML_directory": "evidence/task091/final-surefire"
+    },
+    "source_manifest": "docs/audit/evidence/task091/tested-source-manifest.json",
+    "working_tree": "Uncommitted session extension; no commit/push/history writes"
+  },
+  "session35_update": {
+    "session": 35,
+    "date": "2026-12-11",
+    "input_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+    "output": "additive uncommitted Session35 work; no commit/push/ancestry change",
+    "physical_SM_derived": false,
+    "gates_passed": "0/36",
+    "next_task": "T911",
+    "historical_session34": "committed at e15294c and present in live merge tip; old execution patch description remains historical",
+    "task_range": "T903-T910",
+    "AF_candidate": "H+C+M3C constructed abstractly from native-candidate complex fold blocks plus H_-; no physical represented selection",
+    "common_operator_obstruction": "alg_R(H_-,p_n)=M4(R), complex closure M4(C); H_- intersect fold-block algebra is R; AF direct sum changes represented role",
+    "final_verification": {
+      "status": "PASSED_LOCAL",
+      "maven_tests": 1922,
+      "maven_suites": 263,
+      "python_tests": 418,
+      "summary": "TASK903_PLUS_VERIFICATION_SUMMARY.json"
+    }
+  },
+  "historical_previous_status_for_session35": {
+    "current_phase": "SESSION34_T879_PLUS_CLIFFORD_CHIRALITY_GAUGE_ANOMALY_DIXON_PARITY",
+    "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
+    "current_task_id": "T879-T902",
+    "current_task_status": "SESSION34_COMPLETE_UNCOMMITTED_PHYSICAL_SM_UNRESOLVED",
+    "last_completed_action_id": "T902",
+    "last_source_change": "Session 34: three operations (clifford-chirality-exclusion, native-gauge-anomaly, dixon-clifford-parity certificates) in FiniteAlgebraFieldAction, CCDRFinitePathAlgebra, DAOModuleFlow/TwoTierFlow; Task879PlusSession34Test; tools/session34_controls.py",
+    "last_successful_test": "Session 34 final: Maven clean verify 1916 tests/262 suites, 0 failures/errors/skips, exit 0, 44:07 min; Python discovery 408 OK; baseline 5e93219: 1912/261 and 402 OK. TASK879_PLUS_VERIFICATION_SUMMARY.json",
+    "consecutive_no_progress_cycles": 0,
+    "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
+    "next_task_id": "T903",
+    "current_input_head": "5e93219387d09b1fdefe1213776c5d57dadea867",
+    "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
+    "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
+    "scope": "Session 34 (T879-T902): Clifford chirality and colour exclusion, real-structure obstruction, Der(A), native gauge algebra CE cohomology, Casimirs vs root data, hypercharge/anomaly ambiguity and Z6 kernel, Dixon Clifford parity. All six physical paths OPEN. Uncommitted, no push. Previous Task091-099 scope preserved in historical_current_fields_task091_099.",
+    "session_2026_12_05": {
+      "branch": "ccdr-derivation-audit",
+      "starting_commit": "71bdf5f0cf23de2510a3c59b82db5a8fa6b39062",
+      "commits": [
+        "4b25a58",
+        "01f6ed5",
+        "fd39323",
+        "923c346"
+      ],
+      "baseline_tests": 0,
+      "final_tests": 1178,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "build": "SUCCESS",
+      "working_tree": "CLEAN_AT_COMMIT",
+      "baseline_failure": "mvn -f groupimp/pom.xml clean test at 71bdf5f0 failed with 16 compile errors: four JUnit classes were committed under src/main/java while JUnit is test-scope. They were deleted as invalid evidence (zero matrices, arbitrary dummy matrices, nonexistent APIs, empty placeholder).",
+      "work_packages": [
+        {
+          "id": "ACTION_047",
+          "title": "Exact Two-Tier ideal decomposition and abstract su(3) obstruction",
+          "classification": "PROVED_EXACT",
+          "proof_grade": "P3",
+          "result": "s = I1 (+) I2 (+) I3 (+) I4, dim I_j = 6. Each I_j is semisimple, centre 0, Killing rank 6, simple, and a form of sl(2) over the quadratic centroid field Q[t]/(t^2-6t+10). The old 12D block's centroid is Q(i) x Q(i), not a degree-four field; a generic element has reducible minpoly (t^2-6t+10)(t^2-14t+74). Abstract su(3) is FALSIFIED: su(3) is simple dim 8 while every ideal summand has dim 6 < 8, so every component of a homomorphism su(3) -> s is zero; likewise in g = Z (+) s. The withdrawn sl_2^8 complexification claim is not revived.",
+          "tests": "TwoTierGaugeEmbeddingAnalysisTest (9), TwoTierDerivedIdealStructure exact audit, PolynomialIrreducibilityTest (6), FullTwoTierDerivationAlgebraTest (15)"
+        },
+        {
+          "id": "ACTION_048",
+          "title": "DA/O derived colour action vs supplied 16D block lift",
+          "classification": "PARTIAL_DERIVATION",
+          "proof_grade": "P3",
+          "result": "The eight octonion su(3) stabilizer generators restrict exactly to the 16D occupation ideal (two copies of the 8D octonion module). This derived span is distinct from the supplied RationalOctonionRepresentationLift (union rank 16); the supplied lift is supported only on indices 0..7 while the derived restriction leaves that block. The supplied t3/Y table remains supplied, not derived.",
+          "tests": "DAO_GaugeEmergenceTest (8), CCDRDynamicalDerivationTest (4), CCDRGaugeResolutionTest, OctonionDerivationAlgebraTest"
+        },
+        {
+          "id": "ACTION_049",
+          "title": "DA/O gauge-action audit: computed colour Casimir, supplied weak su(2), derived-vs-supplied classification",
+          "classification": "PARTIAL_DERIVATION",
+          "proof_grade": "P3",
+          "result": "WittGaugeAction.su3Casimir now computes the colour Casimir from the eight restricted octonion-stabilizer generators and their trace form (RestrictedColorStabilizer.casimir), giving the derived value 2/3 on the colour fundamental and 0 on the singlets; the previous hard-coded 4/3 was the Gell-Mann normalization (a rescaling), not a derivation, and is withdrawn. su2Casimir is documented as a supplied-module value (on a doublet T3^2=Tx^2=Ty^2=1/4, so the second Tx^2 term stands for Ty^2); su2IsDerivedOnIdeal() is false because the quaternion-adjoint su(2) does not fully preserve the ideal (2 of its 3 generators have nonzero HistoricalIdealInvariance residual). A classification() map separates SUPPLIED_INPUT (isospin, hypercharge, weakSwap, colorCycle, labels) from DERIVED_FROM_IDEAL_ACTION (su3Casimir, historicalResidual). The 16D Witt ideal is idempotent-generated, rank 16, independent; all 8 colour generators preserve it (two copies of the octonion module) while the weak su(2) does not. No Standard Model gauge action is derived on the ideal.",
+          "tests": "DAOGaugeActionAuditTest (6), CCDRDerivationUpgradeTest (7, corrected 4/3->2/3), CCDRHistoricalInvarianceTest (3), DAO_GaugeEmergenceTest (8)"
+        },
+        {
+          "id": "ACTION_050",
+          "title": "Derived central u(1) and su(3) (+) u(1) on the 16D Dixon ideal; supplied-Y commutation audit",
+          "classification": "PARTIAL_DERIVATION",
+          "proof_grade": "P3",
+          "result": "DAOColorU1Centralizer proves the central complex phase i_C preserves the 16D occupation ideal EXACTLY (augmented rank 16, no residual); its coordinate restriction J is 16x16 with J^2=-I, rank 16, trace 0, invertible, and metric-skew (J^T G + G J = 0). J commutes exactly with all eight derived colour generators ([J,T_a]=0, all commutator ranks 0). {J,T_a} has combined rank 9, the colour algebra has zero centre, and the nine-dimensional algebra has one-dimensional centre: a derived su(3) (+) u(1) EXISTS on the ideal (VERIFIED_EXACT). The supplied diagonal hypercharge Y does NOT commute with colour: [Y,T_a] ranks = [12,4,8,12,4,8,8,0], so 7 of 8 fail; Y is not proportional to J. Hence the supplied Y is not a valid joint representation with the derived colour and is not the derived u(1). The real commutant of colour is 24-dimensional (complex centralizer 16), so the central u(1) is not unique; J is a distinguished complex-phase symmetry, not the physical hypercharge. No physical hypercharge is derived.",
+          "tests": "DAOColorU1CentralizerTest (5), full suite 1143 green"
+        },
+        {
+          "id": "ACTION_051",
+          "title": "Exact colour commutant C and metric-skew algebra k on the 16D Dixon ideal",
+          "classification": "MATHEMATICALLY_VERIFIED",
+          "proof_grade": "P3",
+          "result": "The commutant C of the eight derived colour generators on the 16D ideal is computed from one exact rational system (8x256 commutator rows) and has dimension 24; the metric-skew algebra k is computed from the combined commutator plus metric-skew system (not by filtering an arbitrary commutant basis) and has dimension 10. Every returned basis vector is checked directly against its defining equations. C is closed under product, unital, semisimple (trace-form rank 24), has centre 3, and has primitive central idempotents of ranks 4 and 12 with factor dimensions 16 and 8: C = M4(R) (+) M2(C). k is closed under bracket, compact (k is contained in so(G) for the positive-definite Gram matrix G = B^T B), has centre 1, derived algebra 9, Killing rank 9 and a negative-semidefinite Killing form; the derived label is su(2)^3 (+) u(1), a consequence of the exact invariants plus the dimension classification of compact simple algebras. J lies in C and k with J^2=-I and rank 16; the k-centre element has rank 12, so J is not the centre. Explicit compact su(2) triples in k are DERIVED_MODULE_SYMMETRY, not the physical weak group; the supplied weakSwap, isospin, real third generator and hypercharge are all outside C. The supplied weak Casimir is retained at 3/4 (complex SU(2) normalization); the real commutator triple is sl(2,R) with unweighted square sum 1/4 and invariant Casimir 3/8, all three computed exactly. The non-compiling 128-dimensional TwoTierOperatorAlgebraSearchTest was withdrawn to quarantine (WITHDRAWN, not FALSIFIED; it produced no evidence).",
+          "tests": "DAOCommutantDerivationTest (5), DAOCommutantStructureTest (8), DAOGaugeActionAuditTest (7), CCDRDerivationUpgradeTest (7); full suite 1157 green"
+        },
+        {
+          "id": "ACTION_052",
+          "title": "Exact Two-Tier left/right multiplication operator algebra",
+          "classification": "MATHEMATICALLY_VERIFIED",
+          "proof_grade": "P3",
+          "result": "The linear span of {L_a, R_a} on the 128-dimensional Two-Tier algebra is exactly 254 = 2*128 - dim Z(A) and is NOT a Lie subalgebra of End(A); an explicit modulo-prime witness [L1,L2] on the reduced algebra B leaves the span. The tensor factorisations B = H tensor D (64) and A = C tensor B (128, C=Q(i)) are verified entrywise from the multiplication table, so M(B) = M(H) tensor M(D) and M(A) = M(C) tensor M(B). Exact/modular closures give M(H) = End(H) (16), M(D) = End(D) (256), Lie(H) = 7 exactly over Q, Lie(D) = gl(16) (256), Lie(B) = gl(64) (4096), M(B) = End(B) (4096), M(A) = C tensor End(B) = M_64(Q(i)) (8192), Lie(A) = 8192, centre C*I (2), derived sl_64(C) (8190). This is a structural statement about the Two-Tier algebra; no Standard Model gauge group, representation, or quantum number is derived.",
+          "tests": "TwoTierOperatorAlgebraTest (12); full suite 1178 green"
+        }
+      ],
+      "classifications": {
+        "two_tier_ideal_decomposition": "PROVED_EXACT",
+        "two_tier_abstract_su3": "FALSIFIED",
+        "two_tier_full_gauge_emergence": "FALSIFIED (scoped to g = Der(A))",
+        "dao_derived_colour_action": "PARTIAL_DERIVATION",
+        "dao_colour_casimir": "DERIVED_FROM_IDEAL_ACTION (2/3 trace-form normalization)",
+        "dao_weak_su2_action": "SUPPLIED_INPUT (not derived on the ideal)",
+        "dao_16x16_gauge_lift": "SUPPLIED_CONSISTENCY_MODULE",
+        "dao_derived_central_u1": "VERIFIED_EXACT (complex structure J, J^2=-I, commutes with colour)",
+        "dao_su3_plus_u1": "VERIFIED_EXACT (derived su(3) (+) u(1) on the 16D ideal, 9-dim, centre 1)",
+        "dao_supplied_hypercharge_commutation": "FALSIFIED (7 of 8 [Y,T_a] nonzero; Y not proportional to J)",
+        "dao_physical_hypercharge": "NOT_DERIVED (supplied Y incompatible with derived colour; J is not physical hypercharge)",
+        "dao_colour_commutant": "VERIFIED_EXACT (C dim 24; C = M4(R) (+) M2(C); centre 3; idempotent ranks 4 and 12)",
+        "dao_colour_metric_skew_algebra": "VERIFIED_EXACT (k dim 10; compact; centre 1; derived 9; Killing rank 9, negative semidefinite)",
+        "dao_commutant_compact_su2": "DERIVED_MODULE_SYMMETRY (compact su(2) factors in k; not the physical weak group)",
+        "dao_supplied_weak_in_commutant": "FALSIFIED (weakSwap, isospin, real third generator and hypercharge are all outside C)",
+        "withdrawn_128d_operator_search": "WITHDRAWN (did not compile; produced no mathematical evidence)",
+        "withdrawn_sl2_complexification": "WITHDRAWN",
+        "two_tier_raw_generator_span": "VERIFIED_EXACT (254 = 2*128 - dim Z(A); NOT Lie closed)",
+        "two_tier_operator_algebra": "VERIFIED_EXACT (M(A) = M_64(Q(i)), dim 8192, centre 2, derived 8190)",
+        "two_tier_operator_lie_closure": "VERIFIED_EXACT (gl_64(Q(i)), dim 8192, equals the multiplication algebra)",
+        "continuum_limits": "NOT_IMPLEMENTED"
+      },
+      "remaining_blockers": [
+        "No continuum limit or sum over triangulations in any path.",
+        "The supplied DA/O t3/Y quantum-number table is not derived from the octonion algebra.",
+        "The DA/O weak su(2) does not fully preserve the 16D occupation ideal (2 of 3 quaternion-adjoint generators have nonzero residual), so no derived weak gauge action exists on the ideal.",
+        "The supplied 16x16 DA/O block lift has no embedding into Der(A).",
+        "CFS/CST/CDT Two-Tier bridges remain four-valued non-faithful finite toys.",
+        "The full multiplicative Tier1->Tier2 embedding is FALSIFIED; only the additive non-multiplicative fold exists.",
+        "The 24-dimensional colour commutant contains compact su(2) factors only as derived module symmetries; no identification with the physical weak group or with hypercharge is derived.",
+        "No complete Standard Model gauge group, matter content, Higgs, Yukawa, mixing, or generation structure is derived in any path."
+      ]
+    },
+    "session_2026_12_04": {
+      "branch": "ccdr-derivation-audit",
+      "commit": "691ad61f46909e1d57662921fa5a017809aecbbd",
+      "baseline_tests": 1081,
+      "final_tests": 1104,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "build": "SUCCESS",
+      "working_tree": "NOT_CLEAN",
+      "corrections_to_prior_session": [
+        "The prior checkpoint claimed a clean working tree; modified tracked files were present.",
+        "CCDRChiralFold.projectDixonParity is not the operational Tier-1-to-Tier-2 map. RationalTwistedLatticeAlgebra.foldParityClassesToDixonBoundary is.",
+        "The prior ACTION_039 statement that no general additive surjection T1->T2 is implemented is superseded by ACTION_041."
+      ],
+      "work_packages": [
+        {
+          "id": "ACTION_041",
+          "title": "Exact operational Tier-1-to-Tier-2 boundary-fold characterisation",
+          "classification": "MATHEMATICALLY_VERIFIED",
+          "proof_grade": "P3",
+          "result": "For rank at least five, foldParityClassesToDixonBoundary maps sum_g q_g e_g to packed 4*parity(g)+component. It is additive, surjective onto all 128 Dixon coordinates with explicit preimages, has kernel exactly the parity-class-sum-zero subspace, discards coordinates beyond the first five, and is not multiplicative (F(x^2)=1 != -1=F(x)^2 for x=e_(1,0,0,0,0)).",
+          "tests": "TwoTierBoundaryFoldTest (7 tests), TwoTierParityFoldTest (6 tests)"
+        },
+        {
+          "id": "ACTION_042",
+          "title": "CFS Two-Tier operator/spectral dependence (issue #8 fix)",
+          "classification": "FINITE_TOY_ONLY",
+          "proof_grade": "P2",
+          "result": "CFSTwoTierDerivation now uses spacelike pair count, causal action, boundedness, trace constraint, and the third-order trace sum_ijk w_i w_j w_k tr(x_i x_j x_k). The third-order trace is not a function of the pair spectra and separates equal-trace, equal-determinant systems differing by an off-diagonal sign. The bridge remains four-valued and non-faithful. The old causal-set entry point is retained only as a deprecated source-compatibility overload; the genuine CST entry point is CstTwoTierDerivation.deriveFromCset.",
+          "tests": "CFSTwoTierDerivationTest (3 tests including off-diagonal sensitivity)"
+        },
+        {
+          "id": "ACTION_043",
+          "title": "Genuine finite 1+1 causal triangulation and CDT Two-Tier toy (issue #9 fix)",
+          "classification": "FINITE_TOY_ONLY",
+          "proof_grade": "P2",
+          "result": "FiniteCausalTriangulation implements vertex times, causal triangles, spatial/timelike/boundary edges, induced FiniteCausalSet, and canonical volume profile. CdtTwoTierDerivation uses the profile plus simplicial/order counts mod 4. Non-isomorphic equal-size triangulations [2,4] and [3,3] have equal vertex/triangle/edge counts but different profiles and different toy images. No sum over triangulations, Regge action, or continuum limit.",
+          "tests": "FiniteCausalTriangulationTest (7 tests), CdtTwoTierDerivationTest (4 tests)"
+        },
+        {
+          "id": "ACTION_044",
+          "title": "DA/O gauge-module audit strengthening",
+          "classification": "SUPPLIED_CONSISTENCY_MODULE",
+          "proof_grade": "P3",
+          "result": "su(2) adjoint generators are closed under the commutator, satisfy Jacobi, and have a negative-definite trace form. The 16x16 RationalOctonionRepresentationLift is a hand-partitioned supplied module with disjoint 8/4/4 blocks; it is not derived from Der(O) and has no embedding into the Two-Tier algebra. The Der(A) restriction image on O has dimension 6, so the supplied 8-dimensional su(3) cannot be that image.",
+          "tests": "DAO_GaugeEmergenceTest (7 tests), RationalOctonionDerivationsTest (3), OctonionDerivationAlgebraTest (5)"
+        },
+        {
+          "id": "ACTION_045",
+          "title": "Full Two-Tier derivation-algebra audit",
+          "classification": "MATHEMATICALLY_DERIVED_FROM_CCDR",
+          "proof_grade": "P3",
+          "result": "Exact Der(A) dimension 26, factor-wise 10, mixed 16, grading 18+8, centre 2, derived 24. Trace-form rank 26 and Killing-form rank 24 computed from the structure constants. The inherited 8-dimensional colour su(3) stabilizer does not extend: restriction image dimension 6, intersection 3. No classification of all abstract su(3) subalgebras of Der(A) is claimed.",
+          "tests": "FullTwoTierDerivationAlgebraTest (11 tests)"
+        },
+        {
+          "id": "ACTION_046",
+          "title": "Final full-suite verification and artefact reconciliation",
+          "classification": "MATHEMATICALLY_VERIFIED",
+          "proof_grade": "P3",
+          "result": "Final full suite on the final tree: 1104 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS at 2026-12-04T12:00:52+02:00. Reconciled stale BLOCKED statements in the executive summary, blocker-resolution report, architecture audit, Two-Tier definition/failures, branch comparison and progress documents with the finite-toy classification.",
+          "tests": "full suite (1104 tests)"
+        }
+      ],
+      "classifications": {
+        "operational_tier1_to_tier2_fold": "MATHEMATICALLY_VERIFIED",
+        "cfs_two_tier": "FINITE_TOY_ONLY",
+        "cdt_two_tier": "FINITE_TOY_ONLY",
+        "cst_two_tier": "FINITE_TOY_ONLY",
+        "dao_su2_adjoint": "MATHEMATICALLY_VERIFIED",
+        "dao_16x16_gauge_lift": "SUPPLIED_CONSISTENCY_MODULE",
+        "full_derivation_algebra_dimension_26": "MATHEMATICALLY_DERIVED_FROM_CCDR",
+        "inherited_colour_extension": "FALSIFIED",
+        "all_abstract_su3_classification": "NOT_IMPLEMENTED",
+        "continuum_limits": "NOT_IMPLEMENTED"
+      },
+      "six_path_status": {
+        "CDT_Dixon": "PARTIALLY_IMPLEMENTED",
+        "CDT_TwoTier": "FINITE_TOY_ONLY",
+        "CST_Dixon": "FINITE_TOY_ONLY",
+        "CST_TwoTier": "FINITE_TOY_ONLY",
+        "CFS_Dixon": "FINITE_TOY_ONLY",
+        "CFS_TwoTier": "FINITE_TOY_ONLY"
+      },
+      "remaining_blockers": [
+        "No continuum limit or sum over triangulations in any path.",
+        "CFS/CST/CDT Two-Tier bridges are four-valued, non-faithful finite toys, not algebra homomorphisms.",
+        "The full multiplicative Tier1->Tier2 embedding is FALSIFIED; only the additive non-multiplicative fold exists.",
+        "The inherited colour su(3) does not extend to Der(A); all abstract su(3) subalgebras are not classified.",
+        "No Standard Model gauge group, matter content, Higgs, Yukawa, mixing, or generation structure is derived."
+      ]
+    },
+    "session_2026_12_03": {
+      "branch": "ccdr-derivation-audit",
+      "commit": "691ad61f46909e1d57662921fa5a017809aecbbd",
+      "baseline_tests": 1060,
+      "final_tests": 1069,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "build": "SUCCESS",
+      "correction": "ACTION_039's claim that no general additive surjection T1->T2 is implemented was superseded by ACTION_041. CCDRChiralFold.projectDixonParity is an internal 128->64 block projection, not the Tier-1-to-Tier-2 map.",
+      "work_packages": [
+        {
+          "id": "ACTION_039",
+          "title": "Exact parity-block projection characterisation",
+          "classification": "MATHEMATICALLY_VERIFIED",
+          "proof_grade": "P3",
+          "result": "CCDRChiralFold.projectDixonParity is a 128->64 crossed-product block projection; additive, kernel 64, image 64, not surjective onto 128, not multiplicative (F(U^2)=1 != F(U)F(U)=0).",
+          "tests": "TwoTierParityFoldTest (6 tests)"
+        },
+        {
+          "id": "ACTION_040",
+          "title": "CST Two-Tier causal-order dependence (issue #7 fix)",
+          "classification": "FINITE_TOY_ONLY",
+          "proof_grade": "P2",
+          "result": "deriveSymmetryProxy now uses isomorphism-invariant order signature relationCount+linkCount+chainCount(3) mod 4; non-isomorphic equal-cardinality causal sets yield different HMN coefficients. Size-only proxy removed.",
+          "tests": "CstTwoTierDerivationTest (3 tests)"
+        }
+      ]
+    },
+    "current_head": "5e93219387d09b1fdefe1213776c5d57dadea867 + uncommitted Session 34 patch",
+    "branch": "research/task091-plus",
+    "remote_input_branch": "ccdr-derivation-audit",
+    "source_status": "Own uncommitted isolated changes; no commit/push/merge/reset/remote history changes",
+    "final_verification": {
+      "exit_status": 0,
+      "seconds": 1462.9413628578186,
+      "suites": 189,
+      "tests": 1520,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "post_run_source_mismatches": [],
+      "execution_tree": "/tmp/ccdr091-final",
+      "log": "evidence/task091/final-maven.log",
+      "surefire_XML_directory": "evidence/task091/final-surefire"
+    },
+    "six_path_status": {
+      "CDT_DAO": "OPEN",
+      "CST_DAO": "OPEN",
+      "CFS_DAO": "OPEN",
+      "CDT_TwoTier": "OPEN",
+      "CST_TwoTier": "OPEN",
+      "CFS_TwoTier": "OPEN"
+    },
+    "historical_current_fields_task060": {
+      "current_phase": "TASK060_CORRECTED_CERTIFICATES_AND_EIGHT_SCOPED_RESULT_PACKAGES",
+      "current_task_id": "AUTONOMOUS-060",
+      "last_completed_action_id": 60,
+      "last_source_change": "Seventeen native registered operations; repaired closure/vectorisation/fixed kernel, mixed-action and spectral intersections, octonion double, CFS nonuniform extension, self-adjoint conditional spectral model, anisotropic box certificate",
+      "last_successful_test": "Final clean verify SUCCESS: 1376 tests, 0 failures/errors/skips, 172 suites, 17:52 min; Python78 and all consistency checks pass. Exact evidence docs/audit/evidence/task060/verification-summary.json",
+      "current_input_head": "ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3"
+    },
+    "source_manifest": "docs/audit/evidence/task091/tested-source-manifest.json",
+    "working_tree": "Uncommitted session extension; no commit/push/history writes",
+    "generated_at": "2026-12-08T00:54:11.490927+00:00",
+    "session30_update": {
+      "date": "2026-12-10",
+      "input_head": "b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f",
+      "task_range": "T861-T875",
+      "next_task": "T876",
+      "physical_SM_derived": false,
+      "gates_passed": "0/36",
+      "authoritative": [
+        "SESSION30_REPORT_Tasks861_PLUS.md",
+        "docs/audit/TASK861_PLUS_MATHEMATICAL_RESULTS.md",
+        "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json"
+      ],
+      "provenance_correction": "Session 29 committed as b7f906f (parent fa9ab29); local verification, not CI"
+    },
+    "session31_update": {
+      "date": "2026-12-10",
+      "input_head": "7cb265e9304a4e9593a7817d8296116e6e4dff39",
+      "task_range": "T876-T893",
+      "next_task": "T879",
+      "physical_SM_derived": false,
+      "gates_passed": "0/36",
+      "authoritative": [
+        "SESSION31_REPORT_Tasks876_PLUS.md",
+        "docs/audit/TASK876_PLUS_MATHEMATICAL_RESULTS.md",
+        "TASK876_PLUS_VERIFICATION_SUMMARY.json"
+      ],
+      "headline": "Native carrier A=C(x)H(x)O: Nuc_r=C(x)H (8), Z=C (2), A_left=2(C^2(x)O), zero weak singlets; Gamma_u weak-blind; alpha is an automorphism; Two-Tier W adds no singlets (H-free); no generations; NO_GO chiral weak action from Gamma_u alone",
+      "provenance_correction": "Session 30 committed as 7cb265e (parent b7f906f); Session 31 is an uncommitted working-tree patch; CI never ran"
+    },
+    "historical_current_fields_task091_099": {
+      "current_phase": "TASK091_099_NATIVE_SELECTION_SCALAR_REEMBEDDING_CENTERED_CFS_AND_LAYER_CONTINUATION",
+      "current_task_id": "AUTONOMOUS-091-099",
+      "current_task_status": "FINAL_FROZEN_VERIFICATION_PASSED_PHYSICAL_SM_UNRESOLVED",
+      "last_completed_action_id": 99,
+      "next_task_id": "TASK100_NATIVE_CORRELATED_SELECTOR_AND_INDEPENDENT_FOUNDATION_SPIN_ENDPOINTS",
+      "current_input_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+      "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK091_PLUS.md",
+      "current_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+      "last_source_change": "Four operations in existing spectral/native-field owners,registry,both facades;26 new JUnit tests;no new engine/carrier/arithmetic;Task099 analytic evidence post-freeze",
+      "last_successful_test": "Final clean Maven1520/189,0 failures/errors/skips,exit0,1462.941s;Python178,all10checks pass;626native hashes unchanged;Java8major52 on actualJDK17. TASK091_PLUS_VERIFICATION_SUMMARY.json",
+      "scope": "Tasks091-099: actual suppliedA6 scalar/anomaly/one-form/mass/low-energy-rank calculations;distinct centered O and full128-Dixon CFS theorems;native selector limitations;non-singlet bosonic nativeGFT,sextic projection/code graph/all-nine-direction/geometry and adjacent-sector controls. All six physical paths OPEN. Uncommitted local research/task091-plus,no push. Complete previous status preserved in docs/audit/evidence/task091/input-SM_DERIVATION_STATUS.json;historical entries below retained."
+    },
+    "session34_update": {
+      "date": "2026-12-11",
+      "input_head": "5e93219387d09b1fdefe1213776c5d57dadea867",
+      "task_range": "T879-T902",
+      "next_task": "T903",
+      "physical_SM_derived": false,
+      "gates_passed": "0/36",
+      "authoritative": [
+        "SESSION34_REPORT_Tasks879_PLUS.md",
+        "docs/audit/TASK879_PLUS_MATHEMATICAL_RESULTS.md",
+        "docs/audit/TASK879_PLUS_SOURCE_AUDIT.md",
+        "TASK879_PLUS_VERIFICATION_SUMMARY.json"
+      ],
+      "headline": "omega_4 = -eps alpha on the soldered octonion: native chiral su(2) sp_d with singlets, but no compact su(3) commutes with it; J_0 maps Gamma_u to weak-breaking L_{i_C u}; scoped NO_GO for chiral SU(3)xSU(2) in native unital categories (vector (2,2) vs spinor); Der(A)=34; CE 1,0,2; Y=a(B-L)+bT3R anomaly-free iff b=0; Z6 for B-L; Dixon: omega_4 = Ad_U, L_U weak-blind",
+      "provenance_correction": "Session 31 committed as 18e7359 (parent 7cb265e); Campaigns 31/31b fe985c8, 32 249fec3, 33 5e93219 are committed; placeholder identity, unsigned, no CI; TASK876_PLUS and Campaign 33 verification JSONs absent from tree and history",
+      "stale_fields_note": "Fields current_phase..current_head previously described Task091-099 (input 8b82426); preserved under historical_current_fields_task091_099"
+    }
+  },
+  "last_completed_task": "T910 (T903,T907 partial)"
 }

@@ -1,0 +1,136 @@
+{
+  "claim": "T910 joint natural/weak commutant and no selected minimal complex weak doublet",
+  "basis": "independent CD H+H*l, n=l; geometric fold stabilizer acts quaternion conjugation in both blocks; weak acts by left H on second",
+  "rational_joint_commutant_dimension": 3,
+  "skew_joint_commutant_dimension": 0,
+  "on_weak_quaternionic_block": [
+    1
+  ],
+  "all_geometric_generators_are_actual_octonion_derivations": true,
+  "all_weak_generators_are_actual_octonion_derivations": true,
+  "independent_of_Java": true,
+  "method": "Fraction nullspace from independently constructed CD basis, no modular ranks",
+  "fold_endomorphism_AF_candidate": {
+    "construction": "fold projector p_n on V, n=e0; all matrix units admitted then commutator equations imposed",
+    "complex_block_dimension": 10,
+    "complex_center_dimension": 2,
+    "real_matrix_skew_dimension": 3,
+    "real_matrix_symmetric_dimension": 7,
+    "complex_compact_skew_dimension": 10,
+    "AF_candidate_real_dimension": 24,
+    "AF_candidate_real_center_dimension": 5
+  },
+  "simultaneously_gauged_phase_counterexample": {
+    "plus": [
+      7,
+      0,
+      7,
+      0
+    ],
+    "minus": [
+      9,
+      -2,
+      6,
+      1
+    ],
+    "weighted_chiral_moments_k1_to_k4": [
+      "0",
+      "0",
+      "0",
+      "-864"
+    ],
+    "normalization": "moments use colour multiplicities 1,1,3,3; common weak-doublet factor2 omitted; scaled charges7 times S34 example"
+  },
+  "common_operator_closure_obstruction": {
+    "real_closure_lower_bound_from_sixteen_rank_one_operators": 16,
+    "ambient_real_End_dimension": 16,
+    "quaternion_intersection_with_fold_block_algebra": 1
+  },
+  "global_form_and_complex_unimodularity_counterexamples": [
+    {
+      "name": "unimodular_Z2",
+      "plus": [
+        -7,
+        7,
+        -7,
+        7
+      ],
+      "minus": [
+        -11,
+        11,
+        -5,
+        5
+      ],
+      "anomalies": [
+        "0",
+        "0",
+        "0"
+      ],
+      "smith_invariants": {
+        "continuous": false,
+        "order": 2,
+        "smith": [
+          1,
+          1,
+          2
+        ]
+      },
+      "weighted_chiral_moments_k1_to_k4": [
+        0,
+        0,
+        0,
+        -13824
+      ],
+      "complex_trace_per_chirality": 0
+    },
+    {
+      "name": "unimodular_Z6",
+      "plus": [
+        3,
+        -3,
+        7,
+        -7
+      ],
+      "minus": [
+        9,
+        -9,
+        -5,
+        5
+      ],
+      "anomalies": [
+        "0",
+        "0",
+        "0"
+      ],
+      "smith_invariants": {
+        "continuous": false,
+        "order": 6,
+        "smith": [
+          1,
+          1,
+          6
+        ]
+      },
+      "weighted_chiral_moments_k1_to_k4": [
+        0,
+        0,
+        0,
+        -2304
+      ],
+      "complex_trace_per_chirality": 0
+    }
+  ],
+  "complete_kernel_congruence_control": {
+    "nonzero_charge_arrays_checked": 6560,
+    "cube": "{-1,0,1}^8",
+    "observed_kernel_order_frequencies": {
+      "2": 256,
+      "1": 6302,
+      "3": 2
+    },
+    "additional_scaled_examples": 16,
+    "mismatches": 0,
+    "wall_seconds": 0.381887,
+    "not_unittest_case_count": true
+  }
+}
