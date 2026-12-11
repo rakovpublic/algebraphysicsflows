@@ -428,4 +428,8 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> dixonCliffordParityCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-clifford-parity-certificate");
     }
+    /** T914 (Two-Tier ONLY): fold idempotent (1+s i_C n)/2 on the ACTUAL Dixon product: rank, non-nuclearity, alpha-swap, H-freeness, su3_n-fixed subspace and Theta = conj_C alpha. */
+    public static IAlgebraFlow<RationalMatrix> dixonFoldIdempotentCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-fold-idempotent-certificate");
+    }
 }

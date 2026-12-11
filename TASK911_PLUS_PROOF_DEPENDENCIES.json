@@ -1,0 +1,226 @@
+{
+ "session": 36,
+ "date": "2026-12-11",
+ "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+ "output": "additive uncommitted Session36 work on top of committed Session35 (ba4b9b7); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T919",
+ "historical_session35": "Session35 is committed in ba4b9b7 (=002f630 + Session35 patch); its original uncommitted-execution wording remains historical",
+ "nodes": {
+  "S30.T861": "soldered product mu_eps from (V,g,or)",
+  "T903": "marked tensor naturality no-go; E(x)E construction",
+  "T904": "smooth normalized index -(chi+eps sigma)/2 (conditional)",
+  "T906": "CST order-only orientation obstruction",
+  "T907": "CFS retained-module obstruction",
+  "T909": "crystallographic preservation vs centralization",
+  "T910": "fold stabilizer selects no weak doublet",
+  "AX.SS": "EXTENSION axiom: separate-slot soldering (supplied, not derived)",
+  "AX.GF1": "gauge-forgetting principle: dbar global (choice)",
+  "AX.GF1+": "dbar gauged (choice)",
+  "AX.GF3": "EXTENSION: dbar broken to u(1) by an axis (unselected)",
+  "T911.2": "structure of M",
+  "T911.3": "subcarrier uniqueness under SS",
+  "T911.4": "KO-0/KO-6 nonuniqueness",
+  "T911.5": "two-slot minimality; no retraction",
+  "T913.1": "anomaly system",
+  "T913.2": "GF1 nodal cubic",
+  "T913.3": "GF1+ two rays, Z6",
+  "T913.4": "SM Y not dbar-commuting",
+  "T912.1": "discrete index theorem",
+  "T912.2": "refinement invariance",
+  "T912.3": "orientation-blind no-go",
+  "T912.4": "continuum (cited Dodziuk/Dodziuk-Patodi)",
+  "CIT.Dodziuk": "external theorem (cited, not reproved)",
+  "T914": "Dixon fold idempotent",
+  "T915": "orientation torsor",
+  "T916": "CFS mirror",
+  "T917": "crystallographic bridge"
+ },
+ "edges": [
+  {
+   "from": "S30.T861",
+   "to": "T911.2",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T903",
+   "to": "T911.2",
+   "role": "proof dependency"
+  },
+  {
+   "from": "AX.SS",
+   "to": "T911.2",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T911.2",
+   "to": "T911.3",
+   "role": "proof dependency"
+  },
+  {
+   "from": "AX.GF1",
+   "to": "T911.3",
+   "role": "proof dependency"
+  },
+  {
+   "from": "AX.GF1+",
+   "to": "T911.3",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T911.2",
+   "to": "T911.4",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T903",
+   "to": "T911.5",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T911.2",
+   "to": "T911.5",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T911.2",
+   "to": "T913.1",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T913.1",
+   "to": "T913.2",
+   "role": "proof dependency"
+  },
+  {
+   "from": "AX.GF1",
+   "to": "T913.2",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T913.1",
+   "to": "T913.3",
+   "role": "proof dependency"
+  },
+  {
+   "from": "AX.GF1+",
+   "to": "T913.3",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T911.2",
+   "to": "T913.4",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T910",
+   "to": "T913.4",
+   "role": "proof dependency"
+  },
+  {
+   "from": "AX.GF3",
+   "to": "T913.4",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T904",
+   "to": "T912.1",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T912.1",
+   "to": "T912.2",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T912.1",
+   "to": "T912.3",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T906",
+   "to": "T912.3",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T912.1",
+   "to": "T912.4",
+   "role": "proof dependency"
+  },
+  {
+   "from": "CIT.Dodziuk",
+   "to": "T912.4",
+   "role": "proof dependency"
+  },
+  {
+   "from": "S30.T861",
+   "to": "T915",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T911.2",
+   "to": "T915",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T913.1",
+   "to": "T915",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T912.3",
+   "to": "T915",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T911.2",
+   "to": "T916",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T913.1",
+   "to": "T916",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T907",
+   "to": "T916",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T909",
+   "to": "T917",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T915",
+   "to": "T917",
+   "role": "proof dependency"
+  },
+  {
+   "from": "T912.1",
+   "to": "T917",
+   "role": "proof dependency"
+  }
+ ],
+ "conditional_results": {
+  "T911.2-T911.5": "conditional on AX.SS",
+  "T913.2": "GF1",
+  "T913.3": "GF1+",
+  "T913.4 SM comparison": "GF3 needed",
+  "T912.4": "CIT.Dodziuk"
+ },
+ "supplied_not_derived": [
+  "AX.SS",
+  "AX.GF1",
+  "AX.GF1+",
+  "AX.GF3",
+  "CIT.Dodziuk (external)",
+  "SM hypercharge used only as a supplied comparison benchmark in T913.4"
+ ],
+ "direction": "from assumption/previous result to dependent conclusion",
+ "no_SM_premise": true,
+ "cycle_check": "acyclic (DFS over 28 nodes/33 edges)",
+ "previous_graph": "TASK903_PLUS_PROOF_DEPENDENCIES.json preserved unchanged"
+}

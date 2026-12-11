@@ -1,0 +1,102 @@
+{
+ "session": 36,
+ "date": "2026-12-11",
+ "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+ "output": "additive uncommitted Session36 work on top of committed Session35 (ba4b9b7); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T919",
+ "historical_session35": "Session35 is committed in ba4b9b7 (=002f630 + Session35 patch); its original uncommitted-execution wording remains historical",
+ "task_range": "T911-T918",
+ "generated_utc": "2026-12-11T13:47:05Z",
+ "base_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+ "base_tree": "4f0fdf97cefff535468b95b69079c03e7c9d49ac",
+ "base_parent": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+ "base_author_and_committer": "Your Name <you@example.com> (placeholder), message upd",
+ "branch": "ccdr-derivation-audit",
+ "remote_tip_rechecked": "ba4b9b7 unchanged at 2026-12-11T13:47:02Z (git ls-remote); also 12:27 and 13:01",
+ "branch_advanced_since_prompt": false,
+ "committed_or_pushed": false,
+ "working_tree": "isolated clone /tmp/s36/apf; additive uncommitted changes only",
+ "session35_manifest_check": "TASK903_PLUS_SOURCE_MANIFEST.json: 944 tested / 1011 current / 55 changed entries; every per-file SHA-256 matches HEAD, none missing",
+ "toolchain": {
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "java_home": "/tmp/ccdr-java-toolchain/jdk (Temurin 17.0.21.1)",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "maven_home": "/tmp/ccdr-java-toolchain/maven",
+  "python": "Python 3.14.4",
+  "env": "JAVA_HOME and PATH set by /tmp/s36/envj.sh; offline (-o) local repository ~/.m2"
+ },
+ "baseline_untouched_full_maven": {
+  "exit": 0,
+  "seconds": 3761,
+  "tests": 1922,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": 263,
+  "build_success": true,
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tree": "copy of untouched HEAD (/tmp/s36/apf-baseline)",
+  "log": "/tmp/s36/baseline-maven.log"
+ },
+ "maven_final": {
+  "exit": 0,
+  "seconds": 2707,
+  "tests": 1930,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": 264,
+  "build_success": true,
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "log": "/tmp/s36/final-maven.log"
+ },
+ "python_final": {
+  "exit": 0,
+  "seconds": 1329,
+  "tests": 431,
+  "ok": true,
+  "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+  "log": "/tmp/s36/final-python.log"
+ },
+ "focused": {
+  "exit": 0,
+  "seconds": null,
+  "tests": 14,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": 2,
+  "build_success": true,
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Task911PlusSession36Test,Task903PlusSession35Test test"
+ },
+ "consistency_checks": {
+  "python3 tools/sync_native_catalog.py --check": 0,
+  "python3 tools/coverage.py --check": 0,
+  "python3 tools/continuation_native_probe.py --check": 0,
+  "git diff --check": 0
+ },
+ "catalog": {
+  "operations_before": 3404,
+  "operations_after": 3409,
+  "builders": 134,
+  "concepts_after": 3950,
+  "new_operations": [
+   "CCDRFinitePath.separate-slot-carrier-certificate",
+   "CCDRFinitePath.separate-slot-anomaly-certificate",
+   "CCDRFinitePath.discrete-self-dual-complex-certificate",
+   "CCDRFinitePath.dixon-fold-idempotent-certificate",
+   "CCDRFinitePath.orientation-torsor-carrier-certificate"
+  ]
+ },
+ "tested_code_hash": {
+  "before": "5722a712fc467ad4a011b1d0649dfa92bc8295234fa3d627e65fdda6a7efbd42",
+  "after": "5722a712fc467ad4a011b1d0649dfa92bc8295234fa3d627e65fdda6a7efbd42",
+  "equal": true,
+  "scope": "sha256 of sorted per-file sha256 list over groupimp/src, groupimp/pom.xml, tools, mathematics-coverage.json (tracked + new untracked)"
+ },
+ "analytic_proofs_not_software_passes": true,
+ "ci": "see TASK911_PLUS_CI_EVIDENCE.json: local only",
+ "passed_physical_gates": "0/36"
+}

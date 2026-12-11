@@ -1,0 +1,193 @@
+{
+ "session": 36,
+ "date": "2026-12-11",
+ "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+ "output": "additive uncommitted Session36 work on top of committed Session35 (ba4b9b7); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T919",
+ "historical_session35": "Session35 is committed in ba4b9b7 (=002f630 + Session35 patch); its original uncommitted-execution wording remains historical",
+ "paths": {
+  "P1": {
+   "foundation": "CDT",
+   "algebra": "DA/O",
+   "status_math": "OPEN",
+   "gate_passes": 0,
+   "geometry": "oriented metric four-slice and time-normal required; T861 native under its CDT assumptions",
+   "native_algebra": "actual A=C tensor H tensor soldered O",
+   "colour": "SU3_n stabilizer on O; no commuting colour with sp_d on same O; T903 larger carriers possible but not selected",
+   "weak_chirality": "Clifford sp_d has singlets, incompatible with compact su3 on same O; original unital H action has none",
+   "fermion_modules": "original carrier vector-like/H-free; B_d and E tensor E are explicit changed-category candidates, not selected physical matter",
+   "real_structure": "J0 anti-automorphism preserved; old Gamma_u incompatible; T904 J0 fails Clifford-symbol KO sign; no new admissible real spectral triple",
+   "hypercharge": "T905 formal anomaly variety dim9, diagonal dim5; no physical selection; restricted b=0 theorem preserved; simultaneous central phase adds quadratic constraint and still leaves dimension8/full,4/diagonal",
+   "scalar_yukawa": "T896 scoped no-go on original carrier unchanged; no native scalar/Yukawa sector",
+   "spin_dirac": "T904 conditional smooth closed oriented normalized ASD operator; local exact symbol implemented; CDT refinement NOT_IMPLEMENTED",
+   "index_generations": "-(chi+eps sigma)/2; fold-compatible indices vary; spin subclass in 8Z; no selected generations",
+   "transfer_status": "PRESERVED for algebraic identities; CONDITIONAL smooth/global input",
+   "new_tasks": [
+    "T903",
+    "T904",
+    "T905",
+    "T909",
+    "T910"
+   ],
+   "implementation": "TESTED finite local operations; analytic/selection results NOT_IMPLEMENTED",
+   "native_AF_candidate": "native-candidate C plus fold gives C+M3C in End(V_C); H_- direct sum constructs abstract AF type, but no native represented physical replacement",
+   "session36": {
+    "tasks": "T911-T913, T912",
+    "result": "M=E(x)(E,sL_n) unique under SS; GF1 curve / GF1+ {B-L,Y*}; SM Y needs GF3; discrete index theorem",
+    "next": "T919/T920/T921",
+    "status_math_path": "OPEN",
+    "gate_passes": 0
+   }
+  },
+  "P2": {
+   "foundation": "CST",
+   "algebra": "DA/O",
+   "status_math": "OPEN",
+   "gate_passes": 0,
+   "geometry": "oriented metric four-slice and time-normal required; native soldering NOT DERIVED; T906 reflection-equivariance obstruction",
+   "native_algebra": "actual A=C tensor H tensor soldered O",
+   "colour": "SU3_n stabilizer on O; no commuting colour with sp_d on same O; T903 larger carriers possible but not selected",
+   "weak_chirality": "Clifford sp_d has singlets, incompatible with compact su3 on same O; original unital H action has none",
+   "fermion_modules": "original carrier vector-like/H-free; B_d and E tensor E are explicit changed-category candidates, not selected physical matter",
+   "real_structure": "J0 anti-automorphism preserved; old Gamma_u incompatible; T904 J0 fails Clifford-symbol KO sign; no new admissible real spectral triple",
+   "hypercharge": "T905 formal anomaly variety dim9, diagonal dim5; no physical selection; restricted b=0 theorem preserved; simultaneous central phase adds quadratic constraint and still leaves dimension8/full,4/diagonal",
+   "scalar_yukawa": "T896 scoped no-go on original carrier unchanged; no native scalar/Yukawa sector",
+   "spin_dirac": "T904 conditional smooth closed oriented normalized ASD operator; local exact symbol implemented; CDT refinement NOT_IMPLEMENTED",
+   "index_generations": "-(chi+eps sigma)/2; fold-compatible indices vary; spin subclass in 8Z; no selected generations",
+   "transfer_status": "PRESERVED for algebraic identities; CONDITIONAL on explicit supplied orientation/time-normal/soldering; no foundation relabeling",
+   "new_tasks": [
+    "T906"
+   ],
+   "implementation": "TESTED finite local operations; analytic/selection results NOT_IMPLEMENTED",
+   "native_AF_candidate": "native-candidate C plus fold gives C+M3C in End(V_C); H_- direct sum constructs abstract AF type, but no native represented physical replacement",
+   "session36": {
+    "tasks": "T915, T912.3",
+    "result": "carrier+anomaly analysis transfer via orientation torsor; discrete index requires orientation (no-go without it)",
+    "next": "supply/derive oriented decoration for index (T906 preserved)",
+    "status_math_path": "OPEN",
+    "gate_passes": 0
+   }
+  },
+  "P3": {
+   "foundation": "CFS",
+   "algebra": "DA/O",
+   "status_math": "OPEN",
+   "gate_passes": 0,
+   "geometry": "oriented metric four-slice and time-normal required; native soldering NOT DERIVED; T907 mirror/selection scope; pointwise sign operators do not select full soldering",
+   "native_algebra": "actual A=C tensor H tensor soldered O",
+   "colour": "SU3_n stabilizer on O; no commuting colour with sp_d on same O; T903 larger carriers possible but not selected",
+   "weak_chirality": "Clifford sp_d has singlets, incompatible with compact su3 on same O; original unital H action has none",
+   "fermion_modules": "original carrier vector-like/H-free; B_d and E tensor E are explicit changed-category candidates, not selected physical matter",
+   "real_structure": "J0 anti-automorphism preserved; old Gamma_u incompatible; T904 J0 fails Clifford-symbol KO sign; no new admissible real spectral triple",
+   "hypercharge": "T905 formal anomaly variety dim9, diagonal dim5; no physical selection; restricted b=0 theorem preserved; simultaneous central phase adds quadratic constraint and still leaves dimension8/full,4/diagonal",
+   "scalar_yukawa": "T896 scoped no-go on original carrier unchanged; no native scalar/Yukawa sector",
+   "spin_dirac": "T904 conditional smooth closed oriented normalized ASD operator; local exact symbol implemented; CDT refinement NOT_IMPLEMENTED",
+   "index_generations": "-(chi+eps sigma)/2; fold-compatible indices vary; spin subclass in 8Z; no selected generations",
+   "transfer_status": "PRESERVED for algebraic identities; CONDITIONAL on explicit supplied orientation/time-normal/soldering; no foundation relabeling",
+   "new_tasks": [
+    "T907"
+   ],
+   "implementation": "TESTED finite local operations; analytic/selection results NOT_IMPLEMENTED",
+   "native_AF_candidate": "native-candidate C plus fold gives C+M3C in End(V_C); H_- direct sum constructs abstract AF type, but no native represented physical replacement",
+   "session36": {
+    "tasks": "T916",
+    "result": "mirror = slot-2 conjugation = J; anomaly loci mirror-invariant; no KO selection",
+    "next": "retained-module selection still PARTIAL",
+    "status_math_path": "OPEN",
+    "gate_passes": 0
+   }
+  },
+  "P4": {
+   "foundation": "CDT",
+   "algebra": "Two-Tier",
+   "status_math": "OPEN",
+   "gate_passes": 0,
+   "geometry": "oriented metric four-slice and time-normal required; T861 native under its CDT assumptions",
+   "native_algebra": "actual nonassociative Dixon W=A crossed_alpha Z2; never replaced by a matrix algebra",
+   "colour": "T901/863 graded-lift obstruction; T908 corners do not restore colour/weak chiral structure",
+   "weak_chirality": "Clifford sp_d has singlets, incompatible with compact su3 on same O; original unital H action has none",
+   "fermion_modules": "original carrier vector-like/H-free; B_d and E tensor E are explicit changed-category candidates, not selected physical matter",
+   "real_structure": "J0 anti-automorphism preserved; old Gamma_u incompatible; T904 J0 fails Clifford-symbol KO sign; no new admissible real spectral triple",
+   "hypercharge": "T905 formal anomaly variety dim9, diagonal dim5; no physical selection; restricted b=0 theorem preserved; simultaneous central phase adds quadratic constraint and still leaves dimension8/full,4/diagonal",
+   "scalar_yukawa": "T896 scoped no-go on original carrier unchanged; no native scalar/Yukawa sector",
+   "spin_dirac": "T904 conditional smooth closed oriented normalized ASD operator; local exact symbol implemented; CDT refinement NOT_IMPLEMENTED",
+   "index_generations": "-(chi+eps sigma)/2; fold-compatible indices vary; spin subclass in 8Z; no selected generations",
+   "transfer_status": "PRESERVED for algebraic identities; CONDITIONAL smooth/global input",
+   "new_tasks": [
+    "T908",
+    "T909",
+    "T910 factor-level"
+   ],
+   "implementation": "TESTED finite local operations; analytic/selection results NOT_IMPLEMENTED",
+   "native_AF_candidate": "native-candidate C plus fold gives C+M3C in End(V_C); H_- direct sum constructs abstract AF type, but no native represented physical replacement",
+   "session36": {
+    "tasks": "T914",
+    "result": "Dixon fold idempotent: module-level (e non-nuclear), alpha swaps p/pbar, Theta real structure preserves p, su3 cap Comm(alpha)=so(3)",
+    "next": "T924 Theta-real modules",
+    "status_math_path": "OPEN",
+    "gate_passes": 0
+   }
+  },
+  "P5": {
+   "foundation": "CST",
+   "algebra": "Two-Tier",
+   "status_math": "OPEN",
+   "gate_passes": 0,
+   "geometry": "oriented metric four-slice and time-normal required; native soldering NOT DERIVED; T906 reflection-equivariance obstruction",
+   "native_algebra": "actual nonassociative Dixon W=A crossed_alpha Z2; never replaced by a matrix algebra",
+   "colour": "T901/863 graded-lift obstruction; T908 corners do not restore colour/weak chiral structure",
+   "weak_chirality": "Clifford sp_d has singlets, incompatible with compact su3 on same O; original unital H action has none",
+   "fermion_modules": "original carrier vector-like/H-free; B_d and E tensor E are explicit changed-category candidates, not selected physical matter",
+   "real_structure": "J0 anti-automorphism preserved; old Gamma_u incompatible; T904 J0 fails Clifford-symbol KO sign; no new admissible real spectral triple",
+   "hypercharge": "T905 formal anomaly variety dim9, diagonal dim5; no physical selection; restricted b=0 theorem preserved; simultaneous central phase adds quadratic constraint and still leaves dimension8/full,4/diagonal",
+   "scalar_yukawa": "T896 scoped no-go on original carrier unchanged; no native scalar/Yukawa sector",
+   "spin_dirac": "T904 conditional smooth closed oriented normalized ASD operator; local exact symbol implemented; CDT refinement NOT_IMPLEMENTED",
+   "index_generations": "-(chi+eps sigma)/2; fold-compatible indices vary; spin subclass in 8Z; no selected generations",
+   "transfer_status": "PRESERVED for algebraic identities; CONDITIONAL on explicit supplied orientation/time-normal/soldering; no foundation relabeling",
+   "new_tasks": [
+    "T906"
+   ],
+   "implementation": "TESTED finite local operations; analytic/selection results NOT_IMPLEMENTED",
+   "native_AF_candidate": "native-candidate C plus fold gives C+M3C in End(V_C); H_- direct sum constructs abstract AF type, but no native represented physical replacement",
+   "session36": {
+    "tasks": "T915 (DA/O side only) + T914",
+    "result": "orientation transfer of the DA/O carrier proven; Dixon-side reflection transfer not computed",
+    "next": "Dixon reflection isomorphism (OPEN)",
+    "status_math_path": "OPEN",
+    "gate_passes": 0
+   }
+  },
+  "P6": {
+   "foundation": "CFS",
+   "algebra": "Two-Tier",
+   "status_math": "OPEN",
+   "gate_passes": 0,
+   "geometry": "oriented metric four-slice and time-normal required; native soldering NOT DERIVED; T907 mirror/selection scope; pointwise sign operators do not select full soldering",
+   "native_algebra": "actual nonassociative Dixon W=A crossed_alpha Z2; never replaced by a matrix algebra",
+   "colour": "T901/863 graded-lift obstruction; T908 corners do not restore colour/weak chiral structure",
+   "weak_chirality": "Clifford sp_d has singlets, incompatible with compact su3 on same O; original unital H action has none",
+   "fermion_modules": "original carrier vector-like/H-free; B_d and E tensor E are explicit changed-category candidates, not selected physical matter",
+   "real_structure": "J0 anti-automorphism preserved; old Gamma_u incompatible; T904 J0 fails Clifford-symbol KO sign; no new admissible real spectral triple",
+   "hypercharge": "T905 formal anomaly variety dim9, diagonal dim5; no physical selection; restricted b=0 theorem preserved; simultaneous central phase adds quadratic constraint and still leaves dimension8/full,4/diagonal",
+   "scalar_yukawa": "T896 scoped no-go on original carrier unchanged; no native scalar/Yukawa sector",
+   "spin_dirac": "T904 conditional smooth closed oriented normalized ASD operator; local exact symbol implemented; CDT refinement NOT_IMPLEMENTED",
+   "index_generations": "-(chi+eps sigma)/2; fold-compatible indices vary; spin subclass in 8Z; no selected generations",
+   "transfer_status": "PRESERVED for algebraic identities; CONDITIONAL on explicit supplied orientation/time-normal/soldering; no foundation relabeling",
+   "new_tasks": [
+    "T907"
+   ],
+   "implementation": "TESTED finite local operations; analytic/selection results NOT_IMPLEMENTED",
+   "native_AF_candidate": "native-candidate C plus fold gives C+M3C in End(V_C); H_- direct sum constructs abstract AF type, but no native represented physical replacement",
+   "session36": {
+    "tasks": "T914/T916",
+    "result": "Theta = conj alpha is the Two-Tier mirror analogue preserving p; selection PARTIAL",
+    "next": "module equivalence under Theta (OPEN)",
+    "status_math_path": "OPEN",
+    "gate_passes": 0
+   }
+  }
+ },
+ "effort_note": "~45% P1 (T911-T913 + T912), ~30% P2-P6 (T914-T916), ~10% advanced infrastructure, ~5% swaps, ~5% crystallography (T917)"
+}

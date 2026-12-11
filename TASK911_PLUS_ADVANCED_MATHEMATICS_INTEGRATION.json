@@ -1,0 +1,61 @@
+{
+ "session": 36,
+ "date": "2026-12-11",
+ "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+ "output": "additive uncommitted Session36 work on top of committed Session35 (ba4b9b7); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T919",
+ "historical_session35": "Session35 is committed in ba4b9b7 (=002f630 + Session35 patch); its original uncommitted-execution wording remains historical",
+ "used": [
+  {
+   "builder": "FiniteSimplicialComplex (topology)",
+   "input": "T912 facet lists",
+   "output": "Euler characteristic cross-check (flag row 3 col 7)",
+   "gap": "T912 discrete Dirac",
+   "limitation": "its bettiNumber is over F2; only chi used"
+  },
+  {
+   "builder": "s30Derivations/s30Stab (Lie algebra of derivations, Campaign-era Der machinery)",
+   "input": "soldered product mu_eps; repository RationalOctonion table",
+   "output": "su3_n on E and on O (dim 8)",
+   "gap": "T911/T914 colour"
+  },
+  {
+   "builder": "s26Commutant/s26CommutantWithin (commutant algebras)",
+   "input": "d, su3_n, L_n, alpha",
+   "output": "commutant dims 20/6/4/3 and so(3)",
+   "gap": "T911.2, T914"
+  },
+  {
+   "builder": "RationalMatrix nullspace/inverse/rank (exact linear algebra)",
+   "input": "anomaly rows, invariant form",
+   "output": "solution spaces, Casimir via B^-1",
+   "gap": "T913"
+  },
+  {
+   "builder": "rational-root theorem (number theory, new helper s36CubicRoots)",
+   "input": "binary cubics",
+   "output": "complete rational ray sets",
+   "gap": "T913.2/T913.3"
+  },
+  {
+   "builder": "Sylvester inertia (quadratic forms, new helper s36Inertia)",
+   "input": "cup-product intersection form",
+   "output": "b2+, b2-, sigma",
+   "gap": "T912"
+  },
+  {
+   "builder": "Real/complex structure & KO sign checks (Clifford/real-rep conventions)",
+   "input": "J, Gamma, chi on M_C",
+   "output": "KO-0 and KO-6 both native",
+   "gap": "T911.4"
+  }
+ ],
+ "inspected_not_used": [
+  "K-theory/KK and Fredholm-module builders: finite rectangular index needs no KK; K-theoretic carrier minimality not formulated natively",
+  "BRST/BV, Chevalley-Eilenberg, semi-free DGA, jet bicomplex: anomaly descent from native inputs left OPEN (T923)",
+  "Hopf/fusion categories, vertex/lambda brackets, supergeometry, NC deformation quantization: no justified input in T911-T917"
+ ],
+ "scope_discipline": "finite exact certificates only; no analytic/continuum claim from finite data; Dodziuk convergence cited not reproved"
+}

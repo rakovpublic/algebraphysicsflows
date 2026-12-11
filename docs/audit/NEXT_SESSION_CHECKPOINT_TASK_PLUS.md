@@ -1,6 +1,18 @@
-# Next session checkpoint — current: after Session 35 (resume at T911)
+# Next session checkpoint — current: after Session 36 (resume at T919)
+
+> Historical previous title: after Session 35 (resume at T911).
 
 > Historical previous title: after Session34 (resume at T903); earlier after-Session29 title and all older current sections below are historical.
+
+## Session 36 continuation — T911–T918 (current; the Session 35 section below is now historical)
+
+Input `ba4b9b778b6b9a7660bc2fe94466804cd9213256` (= `002f630` + Session 35 patch; **Session 35 is committed**, its uncommitted wording is historical; not reapplied; 944-file manifest verified). Output: additive uncommitted Session 36 work; no commit/push.
+
+**SM NOT DERIVED; P1–P6 OPEN; 0/36 gates.** T911: native data do not select a carrier among A–F; under the EXTENSION Axiom SS the separate-slot carrier M=E⊗(E,sL_n) is the unique N-natural subcarrier with an admissible (closed, anomaly-free) charge; M≅2×(one generation with ν_R) as graded su2⊕su3 rep, dbar splits singlets 1+3; KO-0 and KO-6 both native. T913: GF1 locus = rational nodal cubic (infinite family); GF1+ = exactly two rays B−L and Y*=(21,−15,−6,−7,5,2), kernel Z6; SM hypercharge not dbar-commuting (needs unselected GF3 axis). T912: discrete self-dual deformation complex, exact rectangular index −(χ+εσ)/2 on closed oriented combinatorial 4-manifolds, refinement-invariant; orientation-blind no-go; continuum conditional (Dodziuk). T914 (P4): Dixon fold idempotent module-level only, α swaps p/p̄, Θ=conj∘α real structure, colour∩Comm(α)=so(3). T915/T916: orientation torsor E_ε≅E_−ε; CFS mirror=J. T917 crystallographic torsor bridge.
+
+Authoritative: `SESSION36_REPORT_T911_PLUS.md`, `docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK911_PLUS_SOURCE_AUDIT.md`, `TASK911_PLUS_VERIFICATION_SUMMARY.json` and the TASK911_PLUS dependency/path/layer/swap matrices. Local verification: Maven 1930 tests/264 suites (failures 0, errors 0, skipped 0, exit 0); Python 431 tests (exit 0, OK=True). Not CI.
+
+**Next T919:** finite D_F on M and first-order condition (KO-0 vs KO-6); T920 native GF3 axis selection or no-go; T921 discrete twisted carrier; T922 native inner product/convergence; T923 BV descent; T924 Dixon Θ-real modules.
 
 ## Session 35 continuation — T903–T910 (current; earlier current labels below are historical)
 

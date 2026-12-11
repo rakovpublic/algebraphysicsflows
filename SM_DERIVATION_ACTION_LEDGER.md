@@ -215,3 +215,19 @@ T910 additionally proves that the geometric fold stabilizer selects no weak-comm
 | T908 | PROVED — Actual Dixon Peirce corners | TASK903_PLUS_TASK_RECORDS.json and proof report | new legitimate module category, not U-corner loophole |
 | T909 | PROVED — Crystallographic normalizer/centralizer distinction | TASK903_PLUS_TASK_RECORDS.json and proof report | no new particle interpretation |
 | T910 | PROVED — no naturally selected minimal complex weak doublet | TASK903_PLUS_ADDITIONAL_CONTROLS.json and T910 proof | T911 native carrier selection |
+
+
+## Session 36 continuation — T911–T918 (current; Session 35 table above is historical)
+
+Input `ba4b9b778b6b9a7660bc2fe94466804cd9213256`; Session 35 committed there. Maven 1930 tests/264 suites (failures 0, errors 0, skipped 0, exit 0); Python 431 tests (exit 0, OK=True). SM NOT DERIVED; 0/36 gates.
+
+| Task | Outcome | Evidence | Next |
+|---|---|---|---|
+| T911 | PROVEN_UNDER_ASSUMPTIONS (Axiom SS) — carrier nonuniqueness on native data + classification under SS | TASK911_PLUS_TASK_RECORDS.json and proof report | T919/T920 |
+| T912 | PROVEN — discrete self-dual complex index −(χ+εσ)/2, refinement invariance, orientation-blind no-go; continuum conditional | same | T921/T922 |
+| T913 | PROVEN — GF1 nodal cubic, GF1+ two rays, Z6 kernel, SM-Y needs GF3 | same | T920/T923 |
+| T914 | PROVEN — Dixon fold idempotent, Θ, so(3) | same | T924 |
+| T915 | PROVEN — orientation torsor E_ε≅E_−ε | same | P2/P5 transfer |
+| T916 | PROVEN (mirror=J) / PARTIAL (selection) | same | T919 |
+| T917 | PROVEN (scoped) — crystallographic torsor bridge | same | none physical |
+| T918 | PROVEN — Session 35 reassessment | same | - |

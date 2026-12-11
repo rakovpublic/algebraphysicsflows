@@ -1,17 +1,17 @@
 {
-  "session": 35,
-  "task_range": "T903-T910",
-  "last_completed_task": "T910 (T903 and T907 partial)",
-  "next_task": "T911",
-  "input_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+  "session": 36,
+  "task_range": "T911-T918",
+  "last_completed_task": "T918",
+  "next_task": "T919",
+  "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
   "branch": "ccdr-derivation-audit",
-  "committed_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
-  "working_tree": "additive uncommitted Session35 continuation; no history writes",
-  "ci": "local tests only; no build/test run/check at input tip; dynamic Dependabot workflow exists",
-  "verification": "TASK903_PLUS_VERIFICATION_SUMMARY.json",
-  "manifest": "TASK903_PLUS_SOURCE_MANIFEST.json",
-  "proofs": "docs/audit/TASK903_PLUS_MATHEMATICAL_RESULTS.md",
-  "source_audit": "docs/audit/TASK903_PLUS_SOURCE_AUDIT.md",
+  "committed_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+  "working_tree": "additive uncommitted Session36 continuation; no history writes",
+  "ci": "local tests only; 0 runs/check-runs/statuses at input tip",
+  "verification": "TASK911_PLUS_VERIFICATION_SUMMARY.json",
+  "manifest": "TASK903_PLUS_SOURCE_MANIFEST.json verified (944 files, all hashes match committed source)",
+  "proofs": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md",
+  "source_audit": "docs/audit/TASK911_PLUS_SOURCE_AUDIT.md",
   "checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "physical_SM_derived": false,
   "gates_passed": "0/36",
@@ -28,6 +28,46 @@
     "CFS_is_not_CFT": true,
     "excluded_swap": "oscillating-crystallisation",
     "DA/O_and_Two-Tier_separate": true
+  },
+  "verification_status": "PASSED_LOCAL",
+  "full_maven_tests": 1930,
+  "full_maven_suites": 264,
+  "full_python_tests": 431,
+  "historical_previous_status_for_session36": {
+    "session": 35,
+    "task_range": "T903-T910",
+    "last_completed_task": "T910 (T903 and T907 partial)",
+    "next_task": "T911",
+    "input_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+    "branch": "ccdr-derivation-audit",
+    "committed_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+    "working_tree": "additive uncommitted Session35 continuation; no history writes",
+    "ci": "local tests only; no build/test run/check at input tip; dynamic Dependabot workflow exists",
+    "verification": "TASK903_PLUS_VERIFICATION_SUMMARY.json",
+    "manifest": "TASK903_PLUS_SOURCE_MANIFEST.json",
+    "proofs": "docs/audit/TASK903_PLUS_MATHEMATICAL_RESULTS.md",
+    "source_audit": "docs/audit/TASK903_PLUS_SOURCE_AUDIT.md",
+    "checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
+    "physical_SM_derived": false,
+    "gates_passed": "0/36",
+    "six_physical_paths": {
+      "P1": "OPEN",
+      "P2": "OPEN",
+      "P3": "OPEN",
+      "P4": "OPEN",
+      "P5": "OPEN",
+      "P6": "OPEN"
+    },
+    "fixed_conventions": {
+      "nu": "0.00508 +- 0.0012",
+      "CFS_is_not_CFT": true,
+      "excluded_swap": "oscillating-crystallisation",
+      "DA/O_and_Two-Tier_separate": true
+    },
+    "verification_status": "PASSED_LOCAL",
+    "full_maven_tests": 1922,
+    "full_maven_suites": 263,
+    "full_python_tests": 418
   },
   "historical_previous_status_for_session35": {
     "session": 30,
@@ -330,9 +370,5 @@
       "proofs": "docs/audit/TASK848_PLUS_MATHEMATICAL_RESULTS.md",
       "source_audit": "docs/audit/TASK848_PLUS_SOURCE_AUDIT.md"
     }
-  },
-  "verification_status": "PASSED_LOCAL",
-  "full_maven_tests": 1922,
-  "full_maven_suites": 263,
-  "full_python_tests": 418
+  }
 }

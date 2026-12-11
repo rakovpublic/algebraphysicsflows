@@ -1,0 +1,26 @@
+{
+ "session": 36,
+ "date": "2026-12-11",
+ "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+ "output": "additive uncommitted Session36 work on top of committed Session35 (ba4b9b7); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T919",
+ "historical_session35": "Session35 is committed in ba4b9b7 (=002f630 + Session35 patch); its original uncommitted-execution wording remains historical",
+ "queried_utc": "2026-12-11T13:01:16Z",
+ "queried_endpoints": {
+  "actions/runs?head_sha=ba4b9b778b6b9a7660bc2fe94466804cd9213256": {
+   "total_count": 0
+  },
+  "commits/ba4b9b778b6b9a7660bc2fe94466804cd9213256/check-runs": {
+   "total_count": 0
+  },
+  "commits/ba4b9b778b6b9a7660bc2fe94466804cd9213256/status": {
+   "total_count": 0,
+   "state": "pending",
+   "statuses": []
+  },
+  "branches/ccdr-derivation-audit": "ba4b9b778b6b9a7660bc2fe94466804cd9213256"
+ },
+ "conclusion": "No CI run, check-run or status exists for the input tip; pending with zero statuses is not success. All Session36 evidence is local and the Session36 patch is uncommitted, so it has no CI by construction."
+}

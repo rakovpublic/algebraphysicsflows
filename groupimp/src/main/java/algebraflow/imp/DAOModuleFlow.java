@@ -521,4 +521,20 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> nativeGaugeAnomalyCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.native-gauge-anomaly-certificate");
     }
+    /** T911 (DA/O ONLY): separate-slot carrier M = E (x)_R (E, s L_n): derivations, commutants, six native isotypic blocks, Gamma, Casimirs and KO-0/KO-6 real-structure signs; extension Axiom SS, not a physical selection. */
+    public static IAlgebraFlow<RationalMatrix> separateSlotCarrierCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.separate-slot-carrier-certificate");
+    }
+    /** T913 (DA/O ONLY): exact anomaly traces of a block charge on the separate-slot carrier and the complete GF1 (curve) / GF1+ (two rays) anomaly-free locus. */
+    public static IAlgebraFlow<RationalMatrix> separateSlotAnomalyCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.separate-slot-anomaly-certificate");
+    }
+    /** T912 (CDT data for the DA/O Dirac programme): discrete self-dual deformation complex on explicit closed oriented combinatorial 4-manifolds, rectangular index = -(chi+eps sigma)/2. */
+    public static IAlgebraFlow<RationalMatrix> discreteSelfDualComplexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.discrete-self-dual-complex-certificate");
+    }
+    /** T915 (DA/O; CST transfer): reflection isomorphism E_eps -> E_-eps fixing the fold vector, transporting d, dbar, su3_n, L_n, alpha and all anomaly coefficients. */
+    public static IAlgebraFlow<RationalMatrix> orientationTorsorCarrierCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.orientation-torsor-carrier-certificate");
+    }
 }

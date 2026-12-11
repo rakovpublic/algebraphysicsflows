@@ -6486,4 +6486,294 @@ public final class FiniteAlgebraFieldAction implements Serializable {
             {s34Tr(ps[0]),s34Tr(ps[1]),s34Tr(ps[2]),s34Tr(ps[3]),flag(sum.equals(id)),flag(orth),flag(nuclear),flag(!lu.equals(ru))},
             {Rational.of(t.length),flag(model&&associative),Rational.of(t.length-s31CentreRank(t)),Rational.of(s34FixDim(weak)),flag(pi),flag(mi),flag(zi),flag(w[U][U]==1)}});
     }
+
+    // ===================== Session 36 (T911+) =====================
+    /** Sparse exact product (skips zero entries); identical result to RationalMatrix.multiply. */
+    private static RationalMatrix s36Mul(RationalMatrix a,RationalMatrix b) { int n=a.rows(),k=a.columns(),m=b.columns(); Rational[][] r=s30Z(n,m);
+        for(int i=0;i<n;i++) for(int l=0;l<k;l++) { Rational x=a.get(i,l); if(x.signum()==0) continue; for(int j=0;j<m;j++) { Rational y=b.get(l,j); if(y.signum()!=0) r[i][j]=r[i][j].add(x.multiply(y)); } }
+        return new RationalMatrix(r); }
+    private static RationalMatrix s36Kron(RationalMatrix a,RationalMatrix b) { int p=a.rows(),q=b.rows(); Rational[][] r=s30Z(p*q,p*q);
+        for(int i=0;i<p;i++) for(int j=0;j<p;j++) { Rational x=a.get(i,j); if(x.signum()==0) continue; for(int k=0;k<q;k++) for(int l=0;l<q;l++) { Rational y=b.get(k,l); if(y.signum()!=0) r[i*q+k][j*q+l]=x.multiply(y); } }
+        return new RationalMatrix(r); }
+    private static boolean s36Comm(RationalMatrix x,RationalMatrix y) { return s36Mul(x,y).equals(s36Mul(y,x)); }
+    private static boolean s36AllComm(List<RationalMatrix> a,List<RationalMatrix> b) { for(RationalMatrix x:a) for(RationalMatrix y:b) if(!s36Comm(x,y)) return false; return true; }
+    private static Rational s36Tr(RationalMatrix m) { return s34Tr(m); }
+    private static int s36Sign(Rational x,String what) { if(x.equals(Rational.ONE)) return 1; if(x.equals(Rational.of(-1))) return -1; throw MathFailure.invalid(what+" must be +1 or -1"); }
+    /** Native separate-slot carrier M = E (x)_R (E, s L_n) built only from the soldered product (slot 1: metric+orientation; slot 2: + fold n=e_4). */
+    private static final class S36Carrier {
+        int eps,s; Rational[][][] mu; List<RationalMatrix> d=new ArrayList<>(),db=new ArrayList<>(),su3; RationalMatrix alpha,ln,cw8,cb8,cs8,pr,pl,pv,ps,pk;
+        List<RationalMatrix> D=new ArrayList<>(),DB=new ArrayList<>(),S=new ArrayList<>(); RationalMatrix G,I,Cw,Cb,Cs; RationalMatrix[] P=new RationalMatrix[6]; Rational c3;
+    }
+    private static final Map<Integer,S36Carrier> S36_CACHE=new HashMap<>();
+    private static synchronized S36Carrier s36Carrier(int eps,int s) {
+        S36Carrier cached=S36_CACHE.get(eps*2+s); if(cached!=null) return cached; S36Carrier m=new S36Carrier(); m.eps=eps; m.s=s;
+        m.mu=s30SolderedProduct(eps,-1); Rational[][][] om=s30Omega(eps),opp=s30Omega(-eps); RationalMatrix id=RationalMatrix.identity(8);
+        for(int a=0;a<3;a++) { m.d.add(s30Lift(om,opp[a],false)); m.db.add(s30Lift(om,om[a],false)); }
+        m.su3=s30Stab(s30Derivations(m.mu),s30E(8,4)); m.alpha=s28Diag(1,1,1,1,-1,-1,-1,-1); m.ln=s30LeftMult(m.mu,s30E(8,4)).scale(Rational.of(s));
+        // Casimirs: weak/opposite halves -sum X^2; su(3)_n with the invariant trace form B_ab=-tr(s_a s_b), C=-sum (B^-1)_ab s_a s_b.
+        m.cw8=zero(8); m.cb8=zero(8); for(int a=0;a<3;a++) { m.cw8=m.cw8.subtract(s36Mul(m.d.get(a),m.d.get(a))); m.cb8=m.cb8.subtract(s36Mul(m.db.get(a),m.db.get(a))); }
+        int k=m.su3.size(); Rational[][] bf=s30Z(k,k); for(int a=0;a<k;a++) for(int b=0;b<k;b++) bf[a][b]=s36Tr(s36Mul(m.su3.get(a),m.su3.get(b))).negate();
+        RationalMatrix binv=new RationalMatrix(bf).inverse(); m.cs8=zero(8);
+        for(int a=0;a<k;a++) for(int b=0;b<k;b++) if(binv.get(a,b).signum()!=0) m.cs8=m.cs8.subtract(s36Mul(m.su3.get(a),m.su3.get(b)).scale(binv.get(a,b)));
+        m.pv=m.cw8.scale(Rational.of(1,3)); m.pl=s36Mul(m.cb8,id.subtract(m.pv)).scale(Rational.of(1,8)); m.pr=id.subtract(m.pv).subtract(m.pl);
+        m.c3=s36Tr(m.cs8).divide(Rational.of(6)); m.pk=m.cs8.scale(Rational.ONE.divide(m.c3)); m.ps=id.subtract(m.pk);
+        for(RationalMatrix x:m.d) m.D.add(s36Kron(x,id)); for(RationalMatrix x:m.db) m.DB.add(s36Kron(x,id)); for(RationalMatrix x:m.su3) m.S.add(s36Kron(id,x));
+        m.G=s36Kron(m.alpha,id); m.I=s36Kron(id,m.ln); m.Cw=s36Kron(m.cw8,id); m.Cb=s36Kron(m.cb8,id); m.Cs=s36Kron(id,m.cs8);
+        RationalMatrix[] one={m.pr,m.pl,m.pv},two={m.ps,m.pk}; for(int j=0;j<2;j++) for(int i=0;i<3;i++) m.P[3*j+i]=s36Kron(one[i],two[j]);
+        S36_CACHE.put(eps*2+s,m); return m;
+    }
+    /** Complex trace of a real operator commuting with the complex structure (its I-twisted real trace vanishes for the operators used here). */
+    private static Rational s36TrC(RationalMatrix x) { return s36Tr(x).divide(Rational.of(2)); }
+    private static Rational s36BlockValue(S36Carrier m,RationalMatrix op,int k) { return s36TrC(s36Mul(op,m.P[k])).divide(s36TrC(m.P[k])); }
+    /** T911 (DA/O ONLY): separate-slot carrier certificate. Input [eps,s]; the complex structure is s L_n (n = fold vector e_4).
+     * Blocks k=0..5 are (R,1),(Lambda^2_eps,1),(V,1),(R,K),(Lambda^2_eps,K),(V,K) with slot-1 projectors derived from the weak/opposite Casimirs and slot-2
+     * projectors from the su(3)_n Casimir. Rows (8 columns):
+     * 0: [flag(d,dbar derivations), flag([d,dbar]=0), flag(d fixes H_eps pointwise), dim su3_n, flag(L_n^2=-1), flag([L_n,su3_n]=0), #basis x with [L_x,su3_n]=0, eps];
+     * 1: [dim End(d) on E, dim End(su3_n), dim End(su3_n,L_n), dim End(d,dbar,alpha), its skew dim, flag(I^2=-1 on M), flag(I commutes with d,dbar,su3,Gamma), s];
+     * 2: complex block dimensions (6), flag(projectors idempotent, orthogonal, complete), flag(Gamma=-1 exactly on weak-nontrivial blocks);
+     * 3: Gamma value per block (6), real dim of the weak-fixed subspace of M, real dim of Gamma=+1 subspace;
+     * 4,5,6: weak, opposite-half and su(3)_n Casimir per block (6) and two zeros;
+     * 7: [dim End(d tensor 1,1 tensor su3)=20*6, dim of complex commutant with I (20*4), native commutant (3*4), flag(J^2=1), flag(J Gamma=Gamma J), flag(Gamma'^2=1),
+     *    flag(J Gamma'=-Gamma' J), flag(Gamma', chi commute with the complexified gauge generators)], Gamma'=Gamma chi on M_C=M (x) C (KO-0 and KO-6 sign patterns).
+     * The tensor commutant entries use End(A tensor B)'=A' tensor B' (proved in the report) applied to the exactly computed 8x8 commutants. No physical selection. */
+    public static RationalMatrix separateSlotCarrierCertificate(RationalVector in) {
+        if(in.dimension()!=2) throw MathFailure.invalid("Supply [eps,s]");
+        int eps=s36Sign(in.get(0),"eps"),s=s36Sign(in.get(1),"s"); S36Carrier m=s36Carrier(eps,s); RationalMatrix id8=RationalMatrix.identity(8),id64=RationalMatrix.identity(64);
+        boolean der=true; for(RationalMatrix x:m.d) der&=s30IsDer(m.mu,x); for(RationalMatrix x:m.db) der&=s30IsDer(m.mu,x);
+        boolean fixH=true; for(RationalMatrix x:m.d) for(int i=0;i<8;i++) for(int j=0;j<4;j++) fixH&=x.get(i,j).signum()==0;
+        int lx=0; for(int x=0;x<8;x++) if(s36AllComm(Collections.singletonList(s30LeftMult(m.mu,s30E(8,x))),m.su3)) lx++;
+        List<RationalMatrix> sl=new ArrayList<>(m.su3); sl.add(m.ln); List<RationalMatrix> nat=new ArrayList<>(m.d); nat.addAll(m.db); nat.add(m.alpha);
+        int cd=s26Commutant(m.d,8).size(),cs=s26Commutant(m.su3,8).size(),csl=s26Commutant(sl,8).size(); List<RationalMatrix> cn=s26Commutant(nat,8);
+        List<RationalMatrix> all=new ArrayList<>(m.D); all.addAll(m.DB); all.addAll(m.S); all.add(m.G);
+        boolean proj=true; RationalMatrix sum=zero(64); for(int a=0;a<6;a++) { sum=sum.add(m.P[a]); for(int b=0;b<6;b++) proj&=s36Mul(m.P[a],m.P[b]).equals(a==b?m.P[a]:zero(64)); } proj&=sum.equals(id64);
+        Rational[] cdim=new Rational[6],gam=new Rational[6],cw=new Rational[6],cb=new Rational[6],cc=new Rational[6]; boolean chir=true;
+        for(int k=0;k<6;k++) { cdim[k]=s36TrC(m.P[k]); gam[k]=s36BlockValue(m,m.G,k); cw[k]=s36BlockValue(m,m.Cw,k); cb[k]=s36BlockValue(m,m.Cb,k); cc[k]=s36BlockValue(m,m.Cs,k);
+            chir&=s36Mul(m.G,m.P[k]).equals(m.P[k].scale(gam[k])) && (gam[k].equals(Rational.of(-1))==(cw[k].signum()!=0)); }
+        List<Rational[]> wrows=new ArrayList<>(); for(RationalMatrix x:m.D) for(int i=0;i<64;i++) { Rational[] r=new Rational[64]; for(int j=0;j<64;j++) r[j]=x.get(i,j); wrows.add(r); }
+        int weakFixed=64-new RationalMatrix(wrows.toArray(new Rational[0][])).rank(),gplus=id64.add(m.G).scale(Rational.of(1,2)).rank();
+        // M_C = M (+) iM as a real 128-space; i = [[0,-1],[1,0]], J = diag(1,-1), I_C=diag(I,I), chi = -i I_C.
+        RationalMatrix iC=s36Block(zero(64),id64.scale(Rational.of(-1)),id64,zero(64)),J=s36Block(id64,zero(64),zero(64),id64.scale(Rational.of(-1)));
+        RationalMatrix IC=s36Block(m.I,zero(64),zero(64),m.I),GC=s36Block(m.G,zero(64),zero(64),m.G),chi=s36Mul(iC,IC).scale(Rational.of(-1)),gp=s36Mul(GC,chi),id128=RationalMatrix.identity(128);
+        List<RationalMatrix> gauge=new ArrayList<>(); for(RationalMatrix x:m.D) gauge.add(s36Block(x,zero(64),zero(64),x)); for(RationalMatrix x:m.S) gauge.add(s36Block(x,zero(64),zero(64),x));
+        List<RationalMatrix> gc=new ArrayList<>(); gc.add(gp); gc.add(chi);
+        return new RationalMatrix(new Rational[][]{
+            {flag(der),flag(s34AllCommute(m.d,m.db)),flag(fixH),Rational.of(m.su3.size()),flag(s36Mul(m.ln,m.ln).equals(id8.scale(Rational.of(-1)))),flag(s36AllComm(Collections.singletonList(m.ln),m.su3)),Rational.of(lx),Rational.of(eps)},
+            {Rational.of(cd),Rational.of(cs),Rational.of(csl),Rational.of(cn.size()),Rational.of(s31SkewDim(cn)),flag(s36Mul(m.I,m.I).equals(id64.scale(Rational.of(-1)))),flag(s36AllComm(Collections.singletonList(m.I),all)),Rational.of(s)},
+            {cdim[0],cdim[1],cdim[2],cdim[3],cdim[4],cdim[5],flag(proj),flag(chir)},
+            {gam[0],gam[1],gam[2],gam[3],gam[4],gam[5],Rational.of(weakFixed),Rational.of(gplus)},
+            {cw[0],cw[1],cw[2],cw[3],cw[4],cw[5],Rational.ZERO,Rational.ZERO},
+            {cb[0],cb[1],cb[2],cb[3],cb[4],cb[5],Rational.ZERO,Rational.ZERO},
+            {cc[0],cc[1],cc[2],cc[3],cc[4],cc[5],Rational.ZERO,Rational.ZERO},
+            {Rational.of(cd*cs),Rational.of(cd*csl),Rational.of(cn.size()*csl),flag(s36Mul(J,J).equals(id128)),flag(s36Comm(J,GC)),flag(s36Mul(gp,gp).equals(id128)),
+             flag(s36Mul(J,gp).equals(s36Mul(gp,J).scale(Rational.of(-1)))),flag(s36AllComm(gc,gauge))}});
+    }
+    private static RationalMatrix s36Block(RationalMatrix a,RationalMatrix b,RationalMatrix c,RationalMatrix d) { int n=a.rows(); Rational[][] r=s30Z(2*n,2*n);
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) { r[i][j]=a.get(i,j); r[i][n+j]=b.get(i,j); r[n+i][j]=c.get(i,j); r[n+i][n+j]=d.get(i,j); } return new RationalMatrix(r); }
+    /** Coefficient rows of the Gamma-weighted anomaly traces per block (colour, weak, opposite half, gravitational, cubic), from actual operators. */
+    private static Rational[][] s36AnomalyRows(S36Carrier m) { Rational[][] r=new Rational[5][6];
+        for(int k=0;k<6;k++) { RationalMatrix gp=s36Mul(m.G,m.P[k]); r[0][k]=s36TrC(s36Mul(gp,m.Cs)); r[1][k]=s36TrC(s36Mul(gp,m.Cw)); r[2][k]=s36TrC(s36Mul(gp,m.Cb)); r[3][k]=s36TrC(gp); r[4][k]=r[3][k]; }
+        return r; }
+    private static java.math.BigInteger s36Lcm(java.math.BigInteger a,java.math.BigInteger b) { return a.divide(a.gcd(b)).multiply(b); }
+    private static Rational[] s36Primitive(Rational[] v) { java.math.BigInteger den=java.math.BigInteger.ONE; for(Rational x:v) den=s36Lcm(den,x.denominator());
+        java.math.BigInteger[] iv=new java.math.BigInteger[v.length]; java.math.BigInteger g=java.math.BigInteger.ZERO; for(int i=0;i<v.length;i++) { iv[i]=v[i].numerator().multiply(den.divide(v[i].denominator())); g=g.gcd(iv[i]); }
+        if(g.signum()==0) throw MathFailure.undefined("zero ray"); int sg=0; for(java.math.BigInteger x:iv) if(x.signum()!=0) { sg=x.signum(); break; }
+        Rational[] out=new Rational[v.length]; for(int i=0;i<v.length;i++) out[i]=Rational.of(iv[i].divide(g).multiply(java.math.BigInteger.valueOf(sg))); return out; }
+    private static Rational[] s36Arr(RationalVector v) { Rational[] r=new Rational[v.dimension()]; for(int i=0;i<r.length;i++) r[i]=v.get(i); return r; }
+    private static List<java.math.BigInteger> s36Divisors(java.math.BigInteger n) { n=n.abs(); List<java.math.BigInteger> out=new ArrayList<>(); if(n.signum()==0) { out.add(java.math.BigInteger.ZERO); return out; }
+        if(n.bitLength()>40) throw MathFailure.undefined("coefficient too large for exhaustive rational-root test");
+        long x=n.longValue(); for(long k=1;k*k<=x;k++) if(x%k==0) { out.add(java.math.BigInteger.valueOf(k)); if(k*k!=x) out.add(java.math.BigInteger.valueOf(x/k)); } return out; }
+    /** All rational roots of a0 x^3 + a1 x^2 + a2 x + a3 (a0 != 0), exact rational-root theorem. */
+    private static List<Rational> s36CubicRoots(Rational[] a) { java.math.BigInteger den=java.math.BigInteger.ONE; for(Rational x:a) den=s36Lcm(den,x.denominator());
+        java.math.BigInteger[] c=new java.math.BigInteger[4]; for(int i=0;i<4;i++) c[i]=a[i].numerator().multiply(den.divide(a[i].denominator()));
+        List<Rational> roots=new ArrayList<>(); if(c[3].signum()==0) roots.add(Rational.ZERO);
+        java.math.BigInteger last=c[3].signum()!=0?c[3]:c[2].signum()!=0?c[2]:c[1];
+        for(java.math.BigInteger p:s36Divisors(last)) for(java.math.BigInteger q:s36Divisors(c[0])) for(int sg=-1;sg<=1;sg+=2) { if(p.signum()==0) continue; Rational r=new Rational(p.multiply(java.math.BigInteger.valueOf(sg)),q);
+            Rational v=Rational.ZERO; for(int i=0;i<4;i++) v=v.multiply(r).add(Rational.of(c[i])); if(v.signum()==0 && !roots.contains(r)) roots.add(r); }
+        return roots; }
+    /** T913 (DA/O ONLY): anomaly certificate on the separate-slot carrier. Input [eps,s,mode,y_R1,y_L1,y_V1,y_R3,y_L3,y_V3]; mode 0 = GF1 (Y commutes with the native
+     * opposite half dbar, which stays global), mode 1 = GF1+ (dbar gauged as well). Y = sum y_k P_k is the hermitian charge; it automatically commutes with the native set.
+     * Rows: 0: [A(su3^2 Y), A(su2_w^2 Y), A(dbar^2 Y), A(grav Y), A(Y^3), flag(anomaly free in mode), flag(Y commutes with d,dbar,su3,Gamma,I), mode];
+     * 1: [Gamma-weighted triplet count (cubic su3), # weak doublets with Gamma=-1, # dbar doublets with Gamma=-1, dim of linear solution space, # rational rays (-1: positive-dimensional curve), 0, eps, s];
+     * 2,3: the primitive integral rays (mode 1) in block order, padded with zeros. Coefficients are traces of the actual operators, not supplied charges. */
+    public static RationalMatrix separateSlotAnomalyCertificate(RationalVector in) {
+        if(in.dimension()!=9) throw MathFailure.invalid("Supply [eps,s,mode,y_R1,y_L1,y_V1,y_R3,y_L3,y_V3]");
+        int eps=s36Sign(in.get(0),"eps"),s=s36Sign(in.get(1),"s"); Rational md=in.get(2); if(!(md.equals(Rational.ZERO)||md.equals(Rational.ONE))) throw MathFailure.invalid("mode must be 0 or 1");
+        int mode=md.signum(); S36Carrier m=s36Carrier(eps,s); Rational[][] co=s36AnomalyRows(m); Rational[] y=new Rational[6]; for(int k=0;k<6;k++) y[k]=in.get(3+k);
+        Rational[] an=new Rational[5]; for(int r=0;r<5;r++) { an[r]=Rational.ZERO; for(int k=0;k<6;k++) an[r]=an[r].add(co[r][k].multiply(r==4?y[k].pow(3):y[k])); }
+        boolean free=an[0].signum()==0&&an[1].signum()==0&&an[3].signum()==0&&an[4].signum()==0&&(mode==0||an[2].signum()==0);
+        RationalMatrix Y=zero(64); for(int k=0;k<6;k++) Y=Y.add(m.P[k].scale(y[k])); List<RationalMatrix> nat=new ArrayList<>(m.D); nat.addAll(m.DB); nat.addAll(m.S); nat.add(m.G); nat.add(m.I);
+        Rational trip=Rational.ZERO,wd=Rational.ZERO; for(int k=0;k<6;k++) { RationalMatrix gp=s36Mul(m.G,m.P[k]); if(k>=3) trip=trip.add(s36TrC(gp).divide(Rational.of(3)));
+            if(s36BlockValue(m,m.Cw,k).signum()!=0 && s36BlockValue(m,m.G,k).signum()<0) wd=wd.add(s36TrC(m.P[k]).divide(Rational.of(2))); }
+        List<Rational[]> lin=new ArrayList<>(); lin.add(co[0]); lin.add(co[1]); if(mode==1) lin.add(co[2]); lin.add(co[3]);
+        List<RationalVector> ns=new RationalMatrix(lin.toArray(new Rational[0][])).nullspace(); int rays=-1; List<Rational[]> found=new ArrayList<>();
+        if(ns.size()==2) { Rational A=Rational.ZERO,B=Rational.ZERO,C=Rational.ZERO,Dd=Rational.ZERO; Rational three=Rational.of(3);
+            for(int k=0;k<6;k++) { Rational w=co[4][k],a=ns.get(0).get(k),b=ns.get(1).get(k); A=A.add(w.multiply(a.pow(3))); B=B.add(three.multiply(w).multiply(a).multiply(a).multiply(b)); C=C.add(three.multiply(w).multiply(a).multiply(b).multiply(b)); Dd=Dd.add(w.multiply(b.pow(3))); }
+            if(A.signum()==0) found.add(s36Primitive(s36Arr(ns.get(0))));
+            if(A.signum()!=0) for(Rational r:s36CubicRoots(new Rational[]{A,B,C,Dd})) { Rational[] v=new Rational[6]; for(int k=0;k<6;k++) v[k]=r.multiply(ns.get(0).get(k)).add(ns.get(1).get(k)); found.add(s36Primitive(v)); }
+            rays=found.size(); }
+        Rational[][] out=s30Z(4,8);
+        out[0]=new Rational[]{an[0],an[1],an[2],an[3],an[4],flag(free),flag(s36AllComm(Collections.singletonList(Y),nat)),Rational.of(mode)};
+        out[1]=new Rational[]{trip,wd,wd,Rational.of(ns.size()),Rational.of(rays),Rational.ZERO,Rational.of(eps),Rational.of(s)};
+        for(int r=0;r<Math.min(2,found.size());r++) for(int k=0;k<6;k++) out[2+r][k]=found.get(r)[k];
+        return new RationalMatrix(out);
+    }
+
+    // ---- T912 discrete self-dual deformation complex ----
+    private static final int[][] S36_CP2={{1,2,3,4,5},{1,2,3,4,7},{1,2,3,5,8},{1,2,3,7,8},{1,2,4,5,6},{1,2,4,6,7},{1,2,5,6,8},{1,2,6,7,9},{1,2,6,8,9},{1,2,7,8,9},{1,3,4,5,9},{1,3,4,7,8},
+        {1,3,4,8,9},{1,3,5,6,8},{1,3,5,6,9},{1,3,6,8,9},{1,4,5,6,7},{1,4,5,7,9},{1,4,7,8,9},{1,5,6,7,9},{2,3,4,5,9},{2,3,4,6,7},{2,3,4,6,9},{2,3,5,7,8},{2,3,5,7,9},{2,3,6,7,9},
+        {2,4,5,6,8},{2,4,5,8,9},{2,4,6,8,9},{2,5,7,8,9},{3,4,6,7,8},{3,4,6,8,9},{3,5,6,7,8},{3,5,6,7,9},{4,5,6,7,8},{4,5,7,8,9}};
+    private static List<int[]> s36Combos(int n,int k) { List<int[]> out=new ArrayList<>(); int[] c=new int[k]; for(int i=0;i<k;i++) c[i]=i;
+        while(true) { out.add(c.clone()); int i=k-1; while(i>=0 && c[i]==n-k+i) i--; if(i<0) return out; c[i]++; for(int j=i+1;j<k;j++) c[j]=c[j-1]+1; } }
+    private static List<int[]> s36Boundary6() { List<int[]> out=new ArrayList<>(); for(int[] c:s36Combos(6,5)) { int[] f=new int[5]; for(int i=0;i<5;i++) f[i]=c[i]+1; out.add(f); } return out; }
+    /** Staircase triangulation of the product of two boundaries of the 3-simplex (S^2 x S^2), vertices (a,b) labelled 4a+b+1. */
+    private static List<int[]> s36S2S2() { List<int[]> tri=s36Combos(4,3); Set<List<Integer>> out=new TreeSet<>(s36ListOrder());
+        for(int[] a:tri) for(int[] b:tri) for(int[] st:s36Combos(4,2)) { int i=0,j=0; List<Integer> v=new ArrayList<>(); v.add(4*a[0]+b[0]+1);
+            for(int t=0;t<4;t++) { boolean up=t==st[0]||t==st[1]; if(up) i++; else j++; v.add(4*a[i]+b[j]+1); } Collections.sort(v); out.add(v); }
+        List<int[]> r=new ArrayList<>(); for(List<Integer> v:out) r.add(s36Ints(v)); return r; }
+    private static Comparator<List<Integer>> s36ListOrder() { return (x,y)->{ for(int i=0;i<Math.min(x.size(),y.size());i++) { int c=Integer.compare(x.get(i),y.get(i)); if(c!=0) return c; } return Integer.compare(x.size(),y.size()); }; }
+    private static int[] s36Ints(List<Integer> v) { int[] r=new int[v.size()]; for(int i=0;i<r.length;i++) r[i]=v.get(i); return r; }
+    private static List<int[]> s36ConnectedSum(List<int[]> k1,List<int[]> k2,boolean flip) { int off=0; for(int[] f:k1) for(int x:f) off=Math.max(off,x);
+        int[] f1=k1.get(0),f2=k2.get(0); Map<Integer,Integer> img=new HashMap<>(); for(int i=0;i<5;i++) img.put(f2[i],f1[i]); if(flip) { img.put(f2[0],f1[1]); img.put(f2[1],f1[0]); }
+        List<int[]> out=new ArrayList<>(); for(int i=1;i<k1.size();i++) out.add(k1.get(i).clone());
+        for(int i=1;i<k2.size();i++) { int[] f=new int[5]; for(int j=0;j<5;j++) { Integer m=img.get(k2.get(i)[j]); f[j]=m!=null?m:k2.get(i)[j]+off; } Arrays.sort(f); out.add(f); }
+        return out; }
+    private static List<int[]> s36Stellar(List<int[]> facets) { int nw=0; for(int[] f:facets) for(int x:f) nw=Math.max(nw,x); nw++; int[] f=facets.get(0);
+        List<int[]> out=new ArrayList<>(); for(int i=1;i<facets.size();i++) out.add(facets.get(i)); for(int u=0;u<5;u++) { int[] g=new int[5]; int k=0; for(int v:f) if(v!=f[u]) g[k++]=v; g[4]=nw; Arrays.sort(g); out.add(g); }
+        return out; }
+    private static List<int[]> s36Triangulation(int code) { List<int[]> cp=new ArrayList<>(); for(int[] f:S36_CP2) cp.add(f.clone());
+        switch(code) { case 0: return s36Boundary6(); case 1: return cp; case 2: return s36S2S2(); case 3: return s36ConnectedSum(cp,cp,false); case 4: return s36ConnectedSum(cp,cp,true);
+            default: throw MathFailure.invalid("code must be 0 (boundary of 5-simplex), 1 (9-vertex CP2), 2 (S2xS2), 3 (CP2#CP2 gluing), 4 (flipped gluing)"); } }
+    /** Exact rank of an integer matrix by sparse rational elimination. */
+    private static int s36Rank(int[][] m,int cols) { return s36Echelon(s36Rat(m),cols,null).size(); }
+    private static Rational[][] s36Rat(int[][] m) { Rational[][] r=new Rational[m.length][]; for(int i=0;i<m.length;i++) { r[i]=new Rational[m[i].length]; for(int j=0;j<m[i].length;j++) r[i][j]=Rational.of(m[i][j]); } return r; }
+    /** Reduced echelon rows; pivots (if non-null) receives pivot columns in order. Each stored row is reduced against every earlier stored row. */
+    private static List<Rational[]> s36Echelon(Rational[][] rows,int cols,List<Integer> pivots) { List<Rational[]> basis=new ArrayList<>(); List<Integer> piv=pivots!=null?pivots:new ArrayList<>();
+        for(Rational[] r0:rows) { Rational[] v=r0.clone(); s36Reduce(v,basis,piv); int p=-1; for(int j=0;j<cols;j++) if(v[j].signum()!=0) { p=j; break; }
+            if(p<0) continue; Rational inv=Rational.ONE.divide(v[p]); for(int j=0;j<cols;j++) if(v[j].signum()!=0) v[j]=v[j].multiply(inv);
+            basis.add(v); piv.add(p); }
+        return basis; }
+    private static void s36Reduce(Rational[] v,List<Rational[]> basis,List<Integer> piv) { for(int i=0;i<basis.size();i++) { int p=piv.get(i); Rational f=v[p]; if(f.signum()==0) continue; Rational[] b=basis.get(i);
+            for(int j=0;j<v.length;j++) if(b[j].signum()!=0) v[j]=v[j].subtract(f.multiply(b[j])); } }
+    private static final class S36Complex { List<int[]> facets; List<List<int[]>> simp=new ArrayList<>(); List<Map<List<Integer>,Integer>> idx=new ArrayList<>(); int[] f=new int[5]; int[][][] delta=new int[4][][];
+        int[] rank=new int[4]; int[] betti=new int[5]; int chi,rankB,anchorIndex; Rational[][] q; int bp,bn; boolean dd=true,qsym=true,pd,existingEuler; }
+    private static final Map<Long,S36Complex> S36_COMPLEX_CACHE=new HashMap<>();
+    private static synchronized S36Complex s36Complex(int code,int stellar) {
+        long key=code*1000L+stellar; S36Complex cached=S36_COMPLEX_CACHE.get(key); if(cached!=null) return cached;
+        List<int[]> facets=s36Triangulation(code); int[] anchor=facets.get(facets.size()-1).clone(); for(int i=0;i<stellar;i++) facets=s36Stellar(facets);
+        S36Complex k=new S36Complex(); k.facets=new ArrayList<>(); for(int[] fct:facets) { int[] g=fct.clone(); Arrays.sort(g); k.facets.add(g); }
+        for(int d=0;d<5;d++) { Set<List<Integer>> faces=new TreeSet<>(s36ListOrder()); for(int[] fct:k.facets) for(int[] c:s36Combos(5,d+1)) { List<Integer> x=new ArrayList<>(); for(int i:c) x.add(fct[i]); faces.add(x); }
+            List<int[]> l=new ArrayList<>(); Map<List<Integer>,Integer> ix=new HashMap<>(); for(List<Integer> x:faces) { ix.put(x,l.size()); l.add(s36Ints(x)); } k.simp.add(l); k.idx.add(ix); k.f[d]=l.size(); }
+        for(int d=0;d<4;d++) { int[][] m=new int[k.f[d+1]][k.f[d]]; for(int i=0;i<k.f[d+1];i++) { int[] t=k.simp.get(d+1).get(i);
+                for(int j=0;j<d+2;j++) { List<Integer> face=new ArrayList<>(); for(int l=0;l<d+2;l++) if(l!=j) face.add(t[l]); m[i][k.idx.get(d).get(face)]+=(j%2==0?1:-1); } } k.delta[d]=m; }
+        for(int d=0;d<3;d++) for(int[] row:k.delta[d+1]) for(int c=0;c<k.f[d];c++) { int sum=0; for(int l=0;l<row.length;l++) if(row[l]!=0) sum+=row[l]*k.delta[d][l][c]; k.dd&=sum==0; }
+        for(int d=0;d<4;d++) k.rank[d]=s36Rank(k.delta[d],k.f[d]);
+        k.betti=new int[]{k.f[0]-k.rank[0],k.f[1]-k.rank[0]-k.rank[1],k.f[2]-k.rank[1]-k.rank[2],k.f[3]-k.rank[2]-k.rank[3],k.f[4]-k.rank[3]};
+        k.chi=k.f[0]-k.f[1]+k.f[2]-k.f[3]+k.f[4]; k.pd=k.betti[0]==k.betti[4]&&k.betti[1]==k.betti[3];
+        List<mathematics.foundations.FiniteSet<Integer>> fs=new ArrayList<>(); for(int[] fct:k.facets) { List<Integer> x=new ArrayList<>(); for(int v:fct) x.add(v); fs.add(new mathematics.foundations.FiniteSet<>(x)); }
+        k.existingEuler=new FiniteSimplicialComplex(fs).eulerCharacteristic().intValue()==k.chi;
+        int[][] bm=new int[k.f[0]+k.f[2]][k.f[1]]; for(int i=0;i<k.f[1];i++) for(int j=0;j<k.f[0];j++) bm[j][i]=k.delta[0][i][j]; for(int i=0;i<k.f[2];i++) bm[k.f[0]+i]=k.delta[1][i].clone();
+        k.rankB=s36Rank(bm,k.f[1]);
+        // orientation by propagation from the anchor facet (kept by stellar refinement)
+        k.anchorIndex=-1; for(int i=0;i<k.facets.size();i++) if(Arrays.equals(k.facets.get(i),anchor)) k.anchorIndex=i; if(k.anchorIndex<0) throw MathFailure.undefined("anchor facet lost");
+        int[] sg=s36Orientation(k); Map<List<Integer>,Integer> tri=k.idx.get(2);
+        // H^2 representatives: cocycles independent modulo coboundaries
+        List<Integer> piv=new ArrayList<>(); Rational[][] cob=new Rational[k.f[1]][]; for(int i=0;i<k.f[1];i++) { cob[i]=new Rational[k.f[2]]; for(int j=0;j<k.f[2];j++) cob[i][j]=Rational.of(k.delta[1][j][i]); }
+        List<Rational[]> basis=s36Echelon(cob,k.f[2],piv); List<Rational[]> reps=new ArrayList<>();
+        for(RationalVector z:new RationalMatrix(s36Rat(k.delta[2])).nullspace()) { Rational[] v=s36Arr(z),w=v.clone(); s36Reduce(w,basis,piv); int p=-1; for(int j=0;j<w.length;j++) if(w[j].signum()!=0) { p=j; break; }
+            if(p<0) continue; Rational inv=Rational.ONE.divide(w[p]); for(int j=0;j<w.length;j++) w[j]=w[j].multiply(inv); basis.add(w); piv.add(p); reps.add(v); }
+        if(reps.size()!=k.betti[2]) throw MathFailure.undefined("H^2 representative count mismatch");
+        int n=reps.size(); k.q=s30Z(n,n);
+        for(int a=0;a<n;a++) for(int b=0;b<n;b++) { Rational s=Rational.ZERO; for(int i=0;i<k.facets.size();i++) { int[] fct=k.facets.get(i);
+                Rational x=reps.get(a)[tri.get(Arrays.asList(fct[0],fct[1],fct[2]))],y=reps.get(b)[tri.get(Arrays.asList(fct[2],fct[3],fct[4]))]; if(x.signum()!=0&&y.signum()!=0) s=s.add(x.multiply(y).multiply(Rational.of(sg[i]))); }
+            k.q[a][b]=s; }
+        for(int a=0;a<n;a++) for(int b=0;b<n;b++) k.qsym&=k.q[a][b].equals(k.q[b][a]);
+        int[] in=s36Inertia(k.q); k.bp=in[0]; k.bn=in[1]; if(k.bp+k.bn!=n) throw MathFailure.undefined("degenerate intersection form");
+        S36_COMPLEX_CACHE.put(key,k); return k;
+    }
+    private static int[] s36Orientation(S36Complex k) { Map<List<Integer>,List<int[]>> ridge=new HashMap<>();
+        for(int i=0;i<k.facets.size();i++) { int[] f=k.facets.get(i); for(int j=0;j<5;j++) { List<Integer> r=new ArrayList<>(); for(int l=0;l<5;l++) if(l!=j) r.add(f[l]); ridge.computeIfAbsent(r,x->new ArrayList<>()).add(new int[]{i,j%2==0?1:-1}); } }
+        for(List<int[]> v:ridge.values()) if(v.size()!=2) throw MathFailure.invalid("not a closed pseudomanifold");
+        int[] sg=new int[k.facets.size()]; sg[k.anchorIndex]=1; Deque<Integer> st=new ArrayDeque<>(); st.push(k.anchorIndex);
+        while(!st.isEmpty()) { int i=st.pop(); int[] f=k.facets.get(i); for(int j=0;j<5;j++) { List<Integer> r=new ArrayList<>(); for(int l=0;l<5;l++) if(l!=j) r.add(f[l]);
+                List<int[]> pr=ridge.get(r); int[] me=pr.get(0)[0]==i?pr.get(0):pr.get(1),ot=pr.get(0)[0]==i?pr.get(1):pr.get(0); int want=-sg[i]*me[1]*ot[1];
+                if(sg[ot[0]]==0) { sg[ot[0]]=want; st.push(ot[0]); } else if(sg[ot[0]]!=want) throw MathFailure.invalid("nonorientable"); } }
+        return sg; }
+    /** Sylvester inertia of a symmetric rational matrix by congruence elimination. */
+    private static int[] s36Inertia(Rational[][] q0) { int n=q0.length; Rational[][] a=new Rational[n][]; for(int i=0;i<n;i++) a[i]=q0[i].clone(); int pos=0,neg=0; List<Integer> live=new ArrayList<>(); for(int i=0;i<n;i++) live.add(i);
+        while(!live.isEmpty()) { int p=-1; for(int i:live) if(a[i][i].signum()!=0) { p=i; break; }
+            if(p<0) { int pi=-1,pj=-1; for(int i:live) for(int j:live) if(i<j && a[i][j].signum()!=0 && pi<0) { pi=i; pj=j; } if(pi<0) break;
+                for(int c=0;c<n;c++) a[pi][c]=a[pi][c].add(a[pj][c]); for(int r=0;r<n;r++) a[r][pi]=a[r][pi].add(a[r][pj]); continue; }
+            Rational piv=a[p][p]; if(piv.signum()>0) pos++; else neg++; live.remove(Integer.valueOf(p));
+            for(int i:live) { Rational f=a[i][p].divide(piv); for(int c=0;c<n;c++) a[i][c]=a[i][c].subtract(f.multiply(a[p][c])); }
+            for(int i:live) { a[p][i]=Rational.ZERO; a[i][p]=Rational.ZERO; } }
+        return new int[]{pos,neg}; }
+    /** T912 (CDT input; used by the DA/O Dirac programme): discrete self-dual deformation complex on a closed oriented combinatorial 4-manifold.
+     * Input [eps,orient,code,stellar]; code 0 boundary of the 5-simplex, 1 Kuehnel 9-vertex CP2, 2 staircase S2xS2, 3/4 the two gluings CP2#CP2; stellar = number of
+     * successive 1->5 bistellar refinements (always of the current first facet). Operator B = delta0^T (+) delta1 : C^1 -> C^0 (+) (im delta1 (+) Harm^2_eps), where
+     * Harm^2_eps is the eps-spectral subspace of the cup-product intersection form on harmonic 2-cochains (its dimension is the Sylvester inertia).
+     * Rows: 0: [f0..f4, chi, orient, eps]; 1: [b0..b4, sigma, b2+, b2-]; 2: [dim ker B, dim coker B, index, -(chi+eps*sigma)/2, flag(equal), flag(delta^2=0), flag(Q symmetric), stellar];
+     * 3: [rank delta0..3, rank B, code, flag(Poincare duality b0=b4,b1=b3), flag(existing FiniteSimplicialComplex Euler characteristic agrees)].
+     * Index is a genuine rectangular index (dim C^1 differs from the codomain dimension). Continuum convergence is NOT computed here. */
+    public static RationalMatrix discreteSelfDualComplexCertificate(RationalVector in) {
+        if(in.dimension()!=4) throw MathFailure.invalid("Supply [eps,orient,code,stellar]"); int eps=s36Sign(in.get(0),"eps"),orient=s36Sign(in.get(1),"orient");
+        Rational c=in.get(2),st=in.get(3); if(!c.denominator().equals(java.math.BigInteger.ONE)||!st.denominator().equals(java.math.BigInteger.ONE)) throw MathFailure.invalid("code and stellar must be integers");
+        int code=c.numerator().intValue(),stellar=st.numerator().intValue(); if(stellar<0||stellar>6) throw MathFailure.invalid("stellar must be 0..6"); if(code<0||code>4) throw MathFailure.invalid("code must be 0..4");
+        S36Complex k=s36Complex(code,stellar); int bp=orient>0?k.bp:k.bn,bn=orient>0?k.bn:k.bp,sigma=bp-bn,b2e=eps>0?bp:bn;
+        int ker=k.f[1]-k.rankB,coker=k.f[0]+k.rank[1]+b2e-k.rankB,index=ker-coker; Rational formula=Rational.of(-(k.chi+eps*sigma),2);
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(k.f[0]),Rational.of(k.f[1]),Rational.of(k.f[2]),Rational.of(k.f[3]),Rational.of(k.f[4]),Rational.of(k.chi),Rational.of(orient),Rational.of(eps)},
+            {Rational.of(k.betti[0]),Rational.of(k.betti[1]),Rational.of(k.betti[2]),Rational.of(k.betti[3]),Rational.of(k.betti[4]),Rational.of(sigma),Rational.of(bp),Rational.of(bn)},
+            {Rational.of(ker),Rational.of(coker),Rational.of(index),formula,flag(formula.equals(Rational.of(index))),flag(k.dd),flag(k.qsym),Rational.of(stellar)},
+            {Rational.of(k.rank[0]),Rational.of(k.rank[1]),Rational.of(k.rank[2]),Rational.of(k.rank[3]),Rational.of(k.rankB),Rational.of(code),flag(k.pd),flag(k.existingEuler)}});
+    }
+    // ---- T914 Dixon fold idempotent (actual RationalDixonZ2 table) ----
+    /** T914 (Two-Tier ONLY): fold idempotent p=(1+s e)/2, e=i_C (x) 1 (x) n (n=octonion unit 4) on the ACTUAL Dixon product. Input [s].
+     * Rows: 0: [flag(e^2=1), rank L_p on W, rank L_p on A, flag(L_p idempotent), flag(e nuclear), flag(alpha automorphism of W), flag(alpha L_e alpha=-L_e), s];
+     * 1: [flag(H_ext left units commute with L_e), common kernel of the H_ext units on L_p(W), dim su3_n (octonion derivations fixing n), dim su3_n commuting with alpha_O,
+     *     dim of su3_n-fixed vectors in L_p(A), flag(su3_n lifts commute with L_p on A), flag(Theta=conj_C alpha antilinear involution), flag(Theta L_e Theta = L_e)]. */
+    public static RationalMatrix dixonFoldIdempotentCertificate(RationalVector in) {
+        if(in.dimension()!=1) throw MathFailure.invalid("Supply [s]"); int s=s36Sign(in.get(0),"s"); int[][] t=s27ProductTable(); int n=128,e=s27Real(0,0,4,1);
+        boolean eSq=t[e][e]==1; RationalMatrix id=RationalMatrix.identity(n),le=s34M(s31Left(t,e)).scale(Rational.of(s)),p=id.add(le).scale(Rational.of(1,2));
+        int[] asg=new int[n]; for(int b=0;b<2;b++) for(int q=0;q<4;q++) for(int o=0;o<8;o++) for(int part=0;part<2;part++) asg[s27Real(b,q,o,part)]=o>=4?-1:1;
+        boolean aut=true; for(int a=0;a<n;a++) for(int b=0;b<n;b++) { int v=t[a][b]; aut&=asg[Math.abs(v)-1]==asg[a]*asg[b]; }
+        int[] tsg=new int[n]; for(int b=0;b<2;b++) for(int q=0;q<4;q++) for(int o=0;o<8;o++) for(int part=0;part<2;part++) tsg[s27Real(b,q,o,part)]=(o>=4?-1:1)*(part==1?-1:1);
+        int[] ones=new int[n]; Arrays.fill(ones,1); RationalMatrix al=s28Diag(asg),th=s28Diag(tsg),lic=s34M(s31Left(t,s27Real(0,0,0,1)));
+        boolean nuclear=true; for(int a=0;a<n && nuclear;a++) for(int b=0;b<n;b++) if(!(s35AssociativeTriple(t,e,a,b)&&s35AssociativeTriple(t,a,e,b)&&s35AssociativeTriple(t,a,b,e))) { nuclear=false; break; }
+        boolean weak=true; List<Rational[]> wr=new ArrayList<>(); for(int q=1;q<4;q++) { RationalMatrix lh=s34M(s31Left(t,s27Real(0,q,0,0))); weak&=s36Comm(lh,le); RationalMatrix x=s36Mul(lh,p); for(int i=0;i<n;i++) { Rational[] r=new Rational[n]; for(int j=0;j<n;j++) r[j]=x.get(i,j); wr.add(r); } }
+        int weakKer=p.rank()-(new RationalMatrix(wr.toArray(new Rational[0][])).rank()-0); // rank of (L_h P) stack = rank P when the units act invertibly on the image
+        // octonion factor: derivations of the repository octonion product fixing unit 4, lifted to the A block
+        Rational[][][] mo=new Rational[8][8][]; for(int a=0;a<8;a++) for(int b=0;b<8;b++) { RationalOctonion x=new RationalOctonion(s30E(8,a)).multiply(new RationalOctonion(s30E(8,b))); mo[a][b]=new Rational[8]; for(int i=0;i<8;i++) mo[a][b][i]=x.coordinate(i); }
+        List<RationalMatrix> su3=s30Stab(s30Derivations(mo),s30E(8,4)); RationalMatrix ao=s28Diag(1,1,1,1,-1,-1,-1,-1); int su3a=s26CommutantWithin(su3,Collections.singletonList(ao)).size();
+        int[] aIdx=new int[64]; int c=0; for(int q=0;q<4;q++) for(int o=0;o<8;o++) for(int part=0;part<2;part++) aIdx[c++]=s27Real(0,q,o,part);
+        Rational[][] pa=s30Z(64,64); for(int i=0;i<64;i++) for(int j=0;j<64;j++) pa[i][j]=p.get(aIdx[i],aIdx[j]); RationalMatrix pA=new RationalMatrix(pa);
+        boolean closed=true; for(int i=0;i<n;i++) for(int j=0;j<64;j++) { boolean inA=false; for(int x:aIdx) if(x==i) inA=true; if(!inA && p.get(i,aIdx[j]).signum()!=0) closed=false; }
+        List<Rational[]> fr=new ArrayList<>(); boolean comm=true; RationalMatrix id64=RationalMatrix.identity(64);
+        for(RationalMatrix dm:su3) { Rational[][] l=s30Z(64,64); for(int q=0;q<4;q++) for(int part=0;part<2;part++) for(int o1=0;o1<8;o1++) for(int o2=0;o2<8;o2++) l[(q*8+o1)*2+part][(q*8+o2)*2+part]=dm.get(o1,o2);
+            RationalMatrix lm=new RationalMatrix(l); comm&=s36Comm(lm,pA); for(int i=0;i<64;i++) fr.add(s36Arr(lm.row(i))); }
+        RationalMatrix ip=id64.subtract(pA); for(int i=0;i<64;i++) fr.add(s36Arr(ip.row(i))); int fixed=64-new RationalMatrix(fr.toArray(new Rational[0][])).rank();
+        return new RationalMatrix(new Rational[][]{
+            {flag(eSq),Rational.of(p.rank()),Rational.of(pA.rank()),flag(s36Mul(p,p).equals(p)&&closed),flag(nuclear),flag(aut),flag(s36Mul(s36Mul(al,le),al).equals(le.scale(Rational.of(-1)))),Rational.of(s)},
+            {flag(weak),Rational.of(weakKer),Rational.of(su3.size()),Rational.of(su3a),Rational.of(fixed),flag(comm),flag(s36Mul(th,th).equals(id)&&s36Mul(s36Mul(th,lic),th).equals(lic.scale(Rational.of(-1)))),flag(s36Mul(s36Mul(th,le),th).equals(le))}});
+    }
+    // ---- T915 orientation torsor of the carrier ----
+    /** T915 (DA/O; CST transfer): reflection R=diag(1,1,1,-1) of V (fixing the fold vector e_4) induces Phi = 1 (+) Lambda^2(R) (+) R : E_eps -> E_{-eps}. Input [eps].
+     * Rows: 0: [flag(Phi algebra isomorphism mu_eps -> mu_-eps), flag(identity is NOT an isomorphism), flag(Phi d Phi^-1 = d'), flag(Phi dbar Phi^-1 = dbar'), flag(Phi su3_n Phi^-1 = su3_n'),
+     *   flag(Phi L_n Phi^-1 = L_n'), flag(Phi alpha Phi^-1 = alpha), eps];
+     * 1: [flag(anomaly coefficient rows equal for eps and -eps), flag(equal for s and -s (fold conjugation 3<->3bar)), flag(Gamma/Casimir block tables equal), 0,0,0,0,0]. */
+    public static RationalMatrix orientationTorsorCarrierCertificate(RationalVector in) {
+        if(in.dimension()!=1) throw MathFailure.invalid("Supply [eps]"); int eps=s36Sign(in.get(0),"eps");
+        Rational[][][] om=s30Omega(eps),om2=s30Omega(-eps),m1=s30SolderedProduct(eps,-1),m2=s30SolderedProduct(-eps,-1); Rational[][] r=s34D4(1,1,1,-1); Rational[][] ph=s30Z(8,8); ph[0][0]=Rational.ONE;
+        for(int i=0;i<4;i++) ph[4+i][4+i]=r[i][i]; Rational q=Rational.of(1,4);
+        for(int a=0;a<3;a++) { Rational[][] img=s30MM(s30MM(r,om[a]),s30T(r)); for(int b=0;b<3;b++) ph[1+b][1+a]=s30Tr(s30MM(s30T(om2[b]),img)).multiply(q); }
+        RationalMatrix phi=new RationalMatrix(ph),phinv=phi.inverse(); boolean iso=true,idIso=true;
+        for(int a=0;a<8;a++) for(int b=0;b<8;b++) { iso&=Arrays.equals(s30Apply(phi,m1[a][b]),s30Mul(m2,s30Col(phi,a),s30Col(phi,b))); idIso&=Arrays.equals(m1[a][b],m2[a][b]); }
+        S36Carrier c1=s36Carrier(eps,1),c2=s36Carrier(-eps,1),c3=s36Carrier(eps,-1);
+        List<RationalMatrix> d=new ArrayList<>(),db=new ArrayList<>(),su=new ArrayList<>(); for(RationalMatrix x:c1.d) d.add(s36Mul(s36Mul(phi,x),phinv)); for(RationalMatrix x:c1.db) db.add(s36Mul(s36Mul(phi,x),phinv)); for(RationalMatrix x:c1.su3) su.add(s36Mul(s36Mul(phi,x),phinv));
+        boolean dOk=s34IntersectDim(d,c2.d)==3&&s30SpanDim(c2.d)==3,dbOk=s34IntersectDim(db,c2.db)==3&&s30SpanDim(c2.db)==3,suOk=s34IntersectDim(su,c2.su3)==8;
+        Rational[][] a1=s36AnomalyRows(c1),a2=s36AnomalyRows(c2),a3=s36AnomalyRows(c3); boolean tab=true;
+        for(int k=0;k<6;k++) { tab&=s36BlockValue(c1,c1.G,k).equals(s36BlockValue(c2,c2.G,k))&&s36BlockValue(c1,c1.Cw,k).equals(s36BlockValue(c2,c2.Cw,k))&&s36BlockValue(c1,c1.Cb,k).equals(s36BlockValue(c2,c2.Cb,k))&&s36BlockValue(c1,c1.Cs,k).equals(s36BlockValue(c2,c2.Cs,k)); }
+        return new RationalMatrix(new Rational[][]{
+            {flag(iso),flag(!idIso),flag(dOk),flag(dbOk),flag(suOk),flag(s36Mul(s36Mul(phi,c1.ln),phinv).equals(c2.ln)),flag(s36Mul(s36Mul(phi,c1.alpha),phinv).equals(c2.alpha)),Rational.of(eps)},
+            {flag(Arrays.deepEquals(a1,a2)),flag(Arrays.deepEquals(a1,a3)),flag(tab),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
 }

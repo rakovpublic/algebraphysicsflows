@@ -1,0 +1,124 @@
+{
+ "session": 36,
+ "date": "2026-12-11",
+ "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+ "output": "additive uncommitted Session36 work on top of committed Session35 (ba4b9b7); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T919",
+ "historical_session35": "Session35 is committed in ba4b9b7 (=002f630 + Session35 patch); its original uncommitted-execution wording remains historical",
+ "tasks": {
+  "T911": {
+   "statement": "Matter-carrier selection: candidates A-F audited; separate-slot carrier M=E(x)(E,sL_n) structure, subcarrier classification, real structures, minimality, gauge-forgetting",
+   "status_math": "PROVEN_UNDER_ASSUMPTIONS (extension Axiom SS) + EXACT_FINITE + MACHINE_TESTED + INDEPENDENTLY_CHECKED; physical selection NOT derived",
+   "verdict": "B (nonuniqueness on native data) + C (classification under SS+N-naturality+admissible charge: unique M up to eps/s/n torsor); minimal extra axiom = SS",
+   "implementation_status": "separate-slot-carrier-certificate (DAOModuleFlow) TESTED",
+   "paths": [
+    "P1"
+   ],
+   "dependencies": "T861,T903,T904,T910",
+   "enables": "T913,T919",
+   "proof": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md#t911",
+   "independent_verification": "session36_controls.carrier_summary/subcarrier_scan (CD octonions)",
+   "swap_scope": "TASK911_PLUS_SWAP_MATRIX.json"
+  },
+  "T912": {
+   "statement": "Discrete self-dual deformation complex B_eps=(delta0^T,delta1):C^1->C^0+(im delta1+H^2_eps); index=-(chi+eps sigma)/2 on closed oriented combinatorial 4-manifolds; refinement invariance; orientation-blind no-go",
+   "status_math": "PROVEN (discrete index, refinement invariance, no-go) + EXACT_FINITE; continuum PROVEN_UNDER_ASSUMPTIONS (Dodziuk; Dodziuk-Patodi); twisted carrier OPEN with required inputs classified",
+   "implementation_status": "discrete-self-dual-complex-certificate (DAOModuleFlow; CDT input) TESTED on S4, CP2_9, S2xS2, two CP2#CP2 gluings, 0-2 stellar moves",
+   "paths": [
+    "P1",
+    "P2 (index not transferable without orientation)",
+    "P4 (geometry shared)"
+   ],
+   "dependencies": "T904",
+   "enables": "T921,T922",
+   "proof": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md#t912",
+   "independent_verification": "session36_controls.self_dual_complex (own coboundary/orientation/cup/inertia)",
+   "swap_scope": "TASK911_PLUS_SWAP_MATRIX.json"
+  },
+  "T913": {
+   "statement": "Selected-carrier anomaly system on M: GF1 rational nodal cubic (infinite family), GF1+ exactly two rays B-L and Y*, global kernel Z6, SM hypercharge not dbar-commuting (needs GF3 axis)",
+   "status_math": "PROVEN + EXACT_FINITE + INDEPENDENTLY_CHECKED; hypercharge NOT selected; minimal extra axiom GF3 (axis in Lambda^2_eps, T910-unselected)",
+   "implementation_status": "separate-slot-anomaly-certificate (DAOModuleFlow) TESTED",
+   "paths": [
+    "P1",
+    "P3 mirror-invariant"
+   ],
+   "dependencies": "T911,T910",
+   "enables": "T920,T923",
+   "proof": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md#t913",
+   "independent_verification": "session36_controls.locus/gf1_point/central_kernel",
+   "swap_scope": "TASK911_PLUS_SWAP_MATRIX.json"
+  },
+  "T914": {
+   "statement": "P4 Dixon fold idempotent p=(1+s i_C n)/2 on actual product: rank 64/32, e non-nuclear, alpha swaps p,pbar, Theta=conj alpha real structure preserving p, H-free persists, su3 fixed 8, su3 cap Comm(alpha)=so(3)",
+   "status_math": "PROVEN + EXACT_FINITE + INDEPENDENTLY_CHECKED",
+   "implementation_status": "dixon-fold-idempotent-certificate (TwoTierFlow) TESTED",
+   "paths": [
+    "P4",
+    "P6 (Theta as mirror analogue)"
+   ],
+   "dependencies": "T878,T891,T901,T908",
+   "enables": "T924",
+   "proof": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md#t914",
+   "independent_verification": "session36_controls.dixon_fold (own crossed product)",
+   "swap_scope": "TASK911_PLUS_SWAP_MATRIX.json"
+  },
+  "T915": {
+   "statement": "Orientation torsor: reflection fixing n gives algebra isomorphism E_eps->E_-eps transporting d,dbar,su3_n,L_n,alpha and all anomaly rows; carrier transfers through CST orientation loss, discrete index does not",
+   "status_math": "PROVEN + EXACT_FINITE + INDEPENDENTLY_CHECKED",
+   "implementation_status": "orientation-torsor-carrier-certificate (DAOModuleFlow) TESTED",
+   "paths": [
+    "P2",
+    "P5"
+   ],
+   "dependencies": "T861,T906,T911,T912.3",
+   "enables": "CST carrier transfer",
+   "proof": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md#t915",
+   "independent_verification": "session36_controls.reflection_iso",
+   "swap_scope": "TASK911_PLUS_SWAP_MATRIX.json"
+  },
+  "T916": {
+   "statement": "CFS mirror s->-s = slot-2 conjugation = J on doubled carrier; anomaly rows invariant; no KO selection",
+   "status_math": "PROVEN + EXACT_FINITE; retained-module selection PARTIAL",
+   "implementation_status": "row 1 of orientation-torsor-carrier-certificate TESTED",
+   "paths": [
+    "P3",
+    "P6"
+   ],
+   "dependencies": "T907,T911,T913",
+   "enables": "T919",
+   "proof": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md#t916",
+   "independent_verification": "anomaly_coefficients(1)==anomaly_coefficients(-1)",
+   "swap_scope": "TASK911_PLUS_SWAP_MATRIX.json"
+  },
+  "T917": {
+   "statement": "Crystallographic bridge: improper elements of R+detR act as T915 torsor and sigma->-sigma; only proper subgroups preserve eps and discrete index",
+   "status_math": "PROVEN (scoped, follows from T915+naturality of cup product)",
+   "implementation_status": "no new op (uses T915/T912 ops)",
+   "paths": [
+    "P1",
+    "P2"
+   ],
+   "dependencies": "T909,T912,T915",
+   "enables": "none physical",
+   "proof": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md#t917",
+   "independent_verification": "via T915/T912 controls",
+   "swap_scope": "TASK911_PLUS_SWAP_MATRIX.json"
+  },
+  "T918": {
+   "statement": "Session35 reassessment: all T903-T910 preserved; T905 formal locus superseded for M only",
+   "status_math": "PROVEN (consistency)",
+   "implementation_status": "documentation",
+   "paths": [
+    "P1-P6"
+   ],
+   "dependencies": "T903-T910",
+   "enables": "-",
+   "proof": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md#t918",
+   "independent_verification": "source re-read",
+   "swap_scope": "TASK911_PLUS_SWAP_MATRIX.json"
+  }
+ }
+}

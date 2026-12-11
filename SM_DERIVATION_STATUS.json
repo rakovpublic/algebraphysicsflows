@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION35_NATIVE_CARRIER_CATEGORY_AND_NORMALIZED_DIRAC",
+  "current_phase": "SESSION36_CARRIER_SELECTION_DISCRETE_DIRAC_ANOMALY_LOCUS",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T903-T910",
-  "current_task_status": "PARTIAL_SELECTION_FRONTIER_PHYSICAL_SM_NOT_DERIVED",
-  "last_completed_action_id": "T910 (T903,T907 partial)",
-  "last_source_change": "three registered certificates in existing owner/flows; 6 JUnit tests; 10 Python controls",
-  "last_successful_test": "Session35 final full Maven 1922/263 suites, 0 failures/errors/skips; Python 418 OK; consistency exits0",
+  "current_task_id": "T911-T918",
+  "current_task_status": "CONDITIONAL_CARRIER_CLASSIFICATION_PHYSICAL_SM_NOT_DERIVED",
+  "last_completed_action_id": "T918",
+  "last_source_change": "five registered certificates in existing owner/flows; 8 JUnit tests; 13 Python controls",
+  "last_successful_test": "Session36 Maven 1930 tests/264 suites (failures 0, errors 0, skipped 0, exit 0); Python 431 tests (exit 0, OK=True)",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T911",
-  "current_input_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+  "next_task_id": "T919",
+  "current_input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
   "scope": "T903 precise tensor-naturality no-go with explicit larger-carrier counterexamples, operator R+H blocks; conditional normalized smooth Dirac/J0 obstruction; anomaly variety; CST/CFS selection; Dixon corners; crystallographic normalizer correction",
@@ -236,16 +236,16 @@
       }
     ]
   },
-  "current_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93 + additive uncommitted Session35 work",
+  "current_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256 + additive uncommitted Session36 work (Session35 committed in this HEAD)",
   "branch": "ccdr-derivation-audit",
   "remote_input_branch": "ccdr-derivation-audit",
-  "source_status": "isolated clean clone at live tip, new additive work only; no commit/push/merge/cherry-pick/reset",
+  "source_status": "isolated clean clone at live tip; additive work only; no commit/push/merge/cherry-pick/reset",
   "final_verification": {
     "status": "PASSED_LOCAL",
-    "authoritative": "TASK903_PLUS_VERIFICATION_SUMMARY.json",
-    "maven_tests": 1922,
-    "maven_suites": 263,
-    "python_tests": 418,
+    "authoritative": "TASK911_PLUS_VERIFICATION_SUMMARY.json",
+    "maven_tests": 1930,
+    "maven_suites": 264,
+    "python_tests": 431,
     "failures_errors_skips": [
       0,
       0,
@@ -269,8 +269,8 @@
     "current_input_head": "ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3"
   },
   "source_manifest": "TASK903_PLUS_SOURCE_MANIFEST.json",
-  "working_tree": "Session35 uncommitted changes",
-  "generated_at": "2026-12-08T00:54:11.490927+00:00",
+  "working_tree": "Session36 uncommitted changes",
+  "generated_at": "2026-12-11T13:47:05Z",
   "session30_update": {
     "date": "2026-12-10",
     "input_head": "b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f",
@@ -714,5 +714,43 @@
       "stale_fields_note": "Fields current_phase..current_head previously described Task091-099 (input 8b82426); preserved under historical_current_fields_task091_099"
     }
   },
-  "last_completed_task": "T910 (T903,T907 partial)"
+  "last_completed_task": "T918 (T911 PROVEN_UNDER_ASSUMPTIONS SS; T916 selection PARTIAL)",
+  "historical_previous_status_for_session36": {
+    "current_phase": "SESSION35_NATIVE_CARRIER_CATEGORY_AND_NORMALIZED_DIRAC",
+    "current_task_id": "T903-T910",
+    "current_task_status": "PARTIAL_SELECTION_FRONTIER_PHYSICAL_SM_NOT_DERIVED",
+    "last_completed_action_id": "T910 (T903,T907 partial)",
+    "last_source_change": "three registered certificates in existing owner/flows; 6 JUnit tests; 10 Python controls",
+    "last_successful_test": "Session35 final full Maven 1922/263 suites, 0 failures/errors/skips; Python 418 OK; consistency exits0",
+    "next_task_id": "T911",
+    "current_input_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93",
+    "current_head": "002f630f574dc16b0bb5f206ab4690facf7ebb93 + additive uncommitted Session35 work",
+    "source_status": "isolated clean clone at live tip, new additive work only; no commit/push/merge/cherry-pick/reset",
+    "final_verification": {
+      "status": "PASSED_LOCAL",
+      "authoritative": "TASK903_PLUS_VERIFICATION_SUMMARY.json",
+      "maven_tests": 1922,
+      "maven_suites": 263,
+      "python_tests": 418,
+      "failures_errors_skips": [
+        0,
+        0,
+        0
+      ]
+    },
+    "working_tree": "Session35 uncommitted changes",
+    "generated_at": "2026-12-08T00:54:11.490927+00:00",
+    "last_completed_task": "T910 (T903,T907 partial)"
+  },
+  "session36_update": {
+    "session": 36,
+    "date": "2026-12-11",
+    "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+    "task_range": "T911-T918",
+    "physical_SM_derived": false,
+    "gates_passed": "0/36",
+    "next_task": "T919",
+    "session35_provenance": "committed in ba4b9b7; historical uncommitted wording preserved",
+    "summary": "**SM NOT DERIVED; P1–P6 OPEN; 0/36 gates.** T911: native data do not select a carrier among A–F; under the EXTENSION Axiom SS the separate-slot carrier M=E⊗(E,sL_n) is the unique N-natural subcarrier with an admissible (closed, anomaly-free) charge; M≅2×(one generation with ν_R) as graded su2⊕su3 rep, dbar splits singlets 1+3; KO-0 and KO-6 both native. T913: GF1 locus = rational nodal cubic (infinite family); GF1+ = exactly two rays B−L and Y*=(21,−15,−6,−7,5,2), kernel Z6; SM hypercharge not dbar-commuting (needs unselected GF3 axis). T912: discrete self-dual deformation complex, exact rectangular index −(χ+εσ)/2 on closed oriented combinatorial 4-manifolds, refinement-invariant; orientation-blind no-go; continuum conditional (Dodziuk). T914 (P4): Dixon fold idempotent module-level only, α swaps p/p̄, Θ=conj∘α real structure, colour∩Comm(α)=so(3). T915/T916: orientation torsor E_ε≅E_−ε; CFS mirror=J. T917 crystallographic torsor bridge."
+  }
 }

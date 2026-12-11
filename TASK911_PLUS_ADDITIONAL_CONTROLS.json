@@ -1,0 +1,24 @@
+{
+ "session": 36,
+ "date": "2026-12-11",
+ "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+ "output": "additive uncommitted Session36 work on top of committed Session35 (ba4b9b7); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T919",
+ "historical_session35": "Session35 is committed in ba4b9b7 (=002f630 + Session35 patch); its original uncommitted-execution wording remains historical",
+ "independent_of_Java": true,
+ "method": "tools/session36_controls.py: Cayley-Dickson octonions, own coboundaries/orientation/cup/inertia, own block-major crossed product, own soldered product from written definition; Fractions only",
+ "controls": {
+  "carrier_summary": "blocks 1,3,4,3,9,12; Gamma; Casimirs (Killing c3=4/9); commutants 20/6/4/3",
+  "subcarrier_scan": "63 unions, only full M has admissible charge (GF1 and GF1+)",
+  "locus": "GF1 (3,curve); GF1+ rays (3,3,3,-1,-1,-1),(21,-15,-6,-7,5,2)",
+  "gf1_point": "48 parameter points on the cubic, all anomaly-free",
+  "central_kernel": "Z6 cyclic for both rays",
+  "self_dual_complex": "S4, CP2_9 (both orientations/eps), S2xS2, CP2#CP2 both gluings (|sigma| 0,2), stellar 1-move invariance",
+  "dixon_fold": "e^2=1, ranks 64/32, 6144 nonassociative pairs, Theta, su3 fixed 8, so(3)",
+  "reflection_iso": "E_eps -> E_-eps iso for both eps; identity not iso",
+  "ad_hoc_d_su3_noncommuting": "21 of 24 brackets [d_a, su3_b] nonzero on single E (supports T911.5 no-retraction); computed ad hoc, not in unittest"
+ },
+ "unittest": "tools/test_task911_plus_independent.py (13 tests)"
+}
