@@ -1,0 +1,121 @@
+{
+ "session": 34,
+ "date": "2026-12-11",
+ "input_head": "5e93219387d09b1fdefe1213776c5d57dadea867",
+ "output": "uncommitted working-tree patch against 5e93219 (no commit, no push)",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "blockers": [
+  {
+   "id": "A3",
+   "campaign32_blocker": "spin connections and Dirac operators",
+   "campaign33_builder": "SpinAtlas(Q) / SpinGeometryAlgebra",
+   "implemented_scope": "rational atlases, spin lifts, chart Dirac, Lichnerowicz, dim <= 4",
+   "sm_application": "T898: soldered bundle identified (PROVED_UNDER_ASSUMPTIONS) as spin^h Clifford module; builder not applied (no Lambda^2_eps twisting)",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "C4",
+   "campaign32_blocker": "global supergeometry",
+   "campaign33_builder": "SuperAtlas(Q) / SuperAtlasAlgebra",
+   "implemented_scope": "explicit super-atlases, Berezinians, q <= 6",
+   "sm_application": "not applicable: T879.B shows super gradings cannot evade H-freeness",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "D4",
+   "campaign32_blocker": "anomaly descent / Wess-Zumino",
+   "campaign33_builder": "JetBicomplex(Q) / JetBicomplexAlgebra",
+   "implemented_scope": "n <= 3, jet order <= 3, gauge dim <= 8",
+   "sm_application": "native g has dim 12 and the problem is 4D: out of scope; anomaly computed via exact cubic invariants instead; extension not justified",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "E3/E4",
+   "campaign32_blocker": "analytic spectra and heat asymptotics",
+   "campaign33_builder": "DiagonalSpectrum(Q) / AnalyticOperatorAlgebra",
+   "implemented_scope": "diagonal polynomial-multiplicity spectra",
+   "sm_application": "T900: native finite spectra rational; CDT Dirac heat data not representable",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "F2/F3",
+   "campaign32_blocker": "C*/von Neumann",
+   "campaign33_builder": "Toeplitz(Q(i)) / OperatorAlgebraCStarAlgebra",
+   "implemented_scope": "algebraic Toeplitz, finite GNS",
+   "sm_application": "no derivation application",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "F4",
+   "campaign32_blocker": "symbolic evolution",
+   "campaign33_builder": "OperatorExponential(Q) / OperatorEvolutionAlgebra",
+   "implemented_scope": "matrix size <= 8",
+   "sm_application": "carrier 64/128 out of scope; no reduction needed for any result",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "G2",
+   "campaign32_blocker": "higher Kontsevich",
+   "campaign33_builder": "KontsevichWeights / KontsevichHigherAlgebra",
+   "implemented_scope": "order-three associative weights (not the Kontsevich integrals)",
+   "sm_application": "no native Poisson input",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "G5",
+   "campaign32_blocker": "analytic K1/KK",
+   "campaign33_builder": "LaurentLoop(Q(i)) / TopologicalKTheoryAlgebra",
+   "implemented_scope": "winding, Toeplitz index, restricted Fredholm pairings",
+   "sm_application": "T899: no native loop; native index is the 4D -(chi +- sigma)/2 class, outside the builder",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "G8",
+   "campaign32_blocker": "vertex algebras",
+   "campaign33_builder": "LambdaBracket(Q) / VertexPresentationAlgebra",
+   "implemented_scope": "Lie conformal, bounded Virasoro/affine",
+   "sm_application": "T902: H^2(g) = 0, affine levels only from invariant forms; not executed",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "NC",
+   "campaign32_blocker": "noncommutative completion",
+   "campaign33_builder": "NCCompletion(Q) / NCCompletionAlgebra",
+   "implemented_scope": "budgeted Groebner-Shirshov",
+   "sm_application": "not applicable: Dixon product is nonassociative",
+   "classification": "PARTIALLY_RESOLVED",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  },
+  {
+   "id": "Galois",
+   "campaign32_blocker": "quintic factorisation",
+   "campaign33_builder": "QuinticGalois(Q) / GaloisResolventAlgebra",
+   "implemented_scope": "quintic resolvents, F20",
+   "sm_application": "no irrational spectra arise",
+   "classification": "RESOLVED_WITHIN_SCOPE",
+   "implementation_status": "IMPLEMENTED/TESTED in Campaign 33 (not re-tested individually in Session 34 beyond the full suite)",
+   "outside_scope": "unrestricted analytic theory"
+  }
+ ],
+ "source": "docs/MASTER_PROMPT_32_CATEGORY_AUDIT.md section 6 and docs/ANALYTIC_MATHEMATICS_CAMPAIGN_33_REPORT.md; no standalone Campaign 33 prompt exists in the tree"
+}

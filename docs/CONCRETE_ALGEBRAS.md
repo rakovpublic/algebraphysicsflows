@@ -4,9 +4,21 @@
 
 `new ConcreteMathematics(3, 5, 7)` instead uses dimension three and includes both prime fields. Dimension must be positive for the matrix algebra. Each prime is checked exactly; composite or duplicate field parameters are rejected.
 
-The default initializer currently installs 1939 native operations from 80 algebra builders.
+The default initializer currently installs **2613 native operations from 98 algebra builders** (2026-12-10 mathematical extension runtime manifest; input `18e7359`). The 12 new builders own 162 registrations and use the same `MathTool` and `AlgebraFlow`; see [advanced mathematics](ADVANCED_MATHEMATICS.md) for carriers, exact conventions, limits, examples and every requested category's remaining gaps. The generated [cross-domain operation catalog](CROSS_DOMAIN_OPERATION_CATALOG.md) lists their actual interfaces and signatures. Historical counts in dated sections are not current.
+
+Crystallography and solid-state mathematics (`CrystalLatticeAlgebra`, `CrystalSymmetryAlgebra`, `CrystalPhysicsAlgebra`; 210 operations) are documented in [crystallography](CRYSTALLOGRAPHY.md).
 
 Boolean has the usual six additional derived operations: `nand`, `nor`, `equivalent`, `difference`, `less-or-equal`, and `greater-or-equal`. It also encodes `false` and `true` as the distinguished `0` and `1` values of N, Z, Q, Q(i), H(Q), O(Q), `DixonZ2(Q)`, `HMN(H(Q);Z,sigma,1)`, Q[x], Q(x), Tensor(Q), Mat2(Q), Z/6Z, and each configured prime field. The `iQ` exception is intentional: it encodes `false` as `0i` and `true` as the selected generator `i`, because pure imaginaries have no multiplicative identity. Each reverse `to-boolean` transition is partial and accepts exactly those two values; it rejects all other values rather than assigning a generic truth value. For tensors this means scalar tensors, and for matrices it means the zero and identity matrices.
+
+## Task060 exact research operations
+
+All additions use existing builders and carrier instances; no second engine, registry, Rational/Matrix library or flow type. Mathematical scope and certificate-column definitions are in `audit/TASK060_MATHEMATICAL_RESULTS.md` and `tools/sync_native_catalog.py`; runtime descriptors are `groupimp/src/test/resources/mathematics/concrete-catalog.tsv`.
+
+- `TwoTierTensorOperators`: `compact-action-matrices` (flat), `compact-action-generated-algebra-dimension`, `compact-action-bicommutant-certificate`, `compact-action-fixed-projector`, `compact-mixed-action-certificate`, `compact-left-spectral-compatibility`. The first generates actual restricted action matrices; 18/24/19 distinguishes nonunital algebra from bicommutant. Existing `derivation-module-action-certificate` now returns fixed dimension4, not10.
+- `O(Q)`: `octonion-graded-double-generators` (flat), `octonion-graded-complex-double-generators` (flat), `octonion-graded-complex-double-grading`, `octonion-graded-double-complex-structure`, `octonion-graded-complex-double-certificate`. Unit inputs; native Clifford lifts, not physical Weyl selection. `DAOModuleFlow.gradedOctonionDouble` is a thin existing-engine facade.
+- `CCDRFinitePath`: `cfs-hermitian-weight-jet` (FiniteCFSMeasure × Vec(Q) → Mat(Q)); `box-anisotropic-completion-certificate` (CCDRBoxFoldGeometry × Vec(Q) → Mat(Q)); `conditional-two-point-dirac`, `conditional-two-point-spectral-certificate` (Q(i) → Mat(Q)); `conditional-two-point-real-structure`, `conditional-two-point-grading` (Unit → Mat(Q)). The two A×B→C methods use existing `performAlgebraUnsafe`, not A×B→B left projection. Conditional spectral/geometry input is not inferred from CCDR.
+
+`TwoTierFlow.compactActionCertificate` and `.compactActionFixedProjector` delegate to the same native MathTool registry. Generic static centralizer/closure helpers are reusable exact matrix utilities; only their native research wrappers are framework operations. The result packages have native dispatch regressions; the generated manifest checks registration/ownership for every exposed addition. Not every constructor alias is separately executed through dispatch.
 
 ## Existing API usage
 

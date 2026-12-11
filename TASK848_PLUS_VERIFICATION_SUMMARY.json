@@ -1,0 +1,61 @@
+{
+  "session": 29,
+  "input_head": "fa9ab29deb56befdaa261e142964fb0a15df3f40",
+  "output": "uncommitted working-tree patch against fa9ab29",
+  "ci": "NOT VERIFIED - no GitHub Actions run exists for fa9ab29 or this patch",
+  "runtime": {
+    "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+    "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+    "python": "Python 3.14.4",
+    "toolchain": "/tmp/ccdr-java-toolchain (JAVA_HOME required)"
+  },
+  "baseline_fa9ab29_pristine": {
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "exit": 0,
+    "tests": 1710,
+    "suites": 221,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "time": "53:29 min (run concurrently with other jobs)"
+  },
+  "final": {
+    "maven": {
+      "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+      "exit": 0,
+      "tests": 1714,
+      "suites": 223,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": "36:13 min",
+      "new": {
+        "Task848PlusSession29Test": 3,
+        "Session29CrystallographyAuditTest": 1
+      }
+    },
+    "python": {
+      "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+      "exit": 0,
+      "tests": 381,
+      "baseline": 370,
+      "new": 11
+    },
+    "sync_native_catalog_check": {
+      "exit": 0,
+      "operations": 2447,
+      "builders": 86
+    },
+    "coverage_check": {
+      "exit": 0,
+      "concepts": 2940
+    },
+    "git_diff_check": {
+      "exit": 0,
+      "note": "run with new files intent-added"
+    }
+  },
+  "test_source_identity": "fresh clean verify on the working tree; no stale Surefire XML used",
+  "independent_controls": "tools/session29_controls.py (separate octonion/quaternion-pair/closure/nullspace/dual-graph code) agrees with all Java certificate values",
+  "gates_passed": "0/36"
+}

@@ -1,0 +1,198 @@
+{
+  "ontology_version": "1.0",
+  "generated_timestamp": "2026-12-02T21:42:00",
+  "repository_path": "D:\\git\\algebraphysicsflows",
+  "mathematics_to_java_mapping": {
+    "msc2020_02_xx": {
+      "subject": "Foundations: Set theory, logic",
+      "implementations": [
+        {
+          "concept": "FiniteSet",
+          "java_file": "mathematics.foundations.FiniteSet",
+          "status": "COMPREHENSIVE"
+        },
+        {
+          "concept": "Union, Intersection, Difference",
+          "java_file": "mathematics.foundations.SetOperations.Union/Intersection/Difference",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "BinaryRelation, EquivalenceRelation",
+          "java_file": "mathematics.foundations.Relation",
+          "status": "COMPREHENSIVE"
+        }
+      ]
+    },
+    "msc2020_11_xx": {
+      "subject": "Number theory",
+      "implementations": [
+        {
+          "concept": "ExtendedGcd with Bézout coefficients",
+          "java_file": "mathematics.numbers.NumberTheoryOperations.ExtendedGcd",
+          "status": "IMPLEMENTED_VERIFIED"
+        },
+        {
+          "concept": "Modular arithmetic operations",
+          "java_file": "mathematics.numbers.NumberTheoryOperations",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Chinese Remainder Theorem",
+          "java_file": "mathematics.numbers.NumberTheoryOperations",
+          "status": "IMPLEMENTED"
+        }
+      ]
+    },
+    "msc2020_15_xx": {
+      "subject": "Linear and multilinear algebra",
+      "implementations": [
+        {
+          "concept": "Integer matrices and operations",
+          "java_file": "mathematics.linear.IntegerMatrix",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Rational matrices with spectral analysis",
+          "java_file": "mathematics.linear.RationalMatrix",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Exact matrix operations",
+          "java_file": "mathematics.core.Matrix",
+          "status": "IMPLEMENTED"
+        }
+      ]
+    },
+    "msc2020_18_xx": {
+      "subject": "Category theory and homological algebra",
+      "implementations": [
+        {
+          "concept": "Category, Functor composition",
+          "java_file": "mathematics.structures.Categories.Category/CovariantFunctor",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Natural transformations",
+          "java_file": "mathematics.structures.Categories.NaturalTransformation",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Adjunctions and limits",
+          "java_file": "mathematics.structures.Categories.Adjunction/Limits",
+          "status": "IMPLEMENTED"
+        }
+      ]
+    },
+    "msc2020_05a_xx": {
+      "subject": "Combinatorial structures",
+      "implementations": [
+        {
+          "concept": "Partition operations, Bell numbers",
+          "java_file": "cluster.Partitioning",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Permutations",
+          "java_file": "mathematics.structures.Permutation",
+          "status": "IMPLEMENTED"
+        }
+      ]
+    },
+    "msc2020_05b_xx": {
+      "subject": "Design theory and block designs",
+      "implementations": [
+        {
+          "concept": "Balanced Incomplete Block Design (BIBD)",
+          "java_file": "mathematics.structures.CombinatorialDesigns.BIBD",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Symmetric designs, Steiner systems",
+          "java_file": "mathematics.structures.CombinatorialDesigns.SymmetricDesign/SteinerSystem",
+          "status": "IMPLEMENTED"
+        }
+      ]
+    },
+    "msc2020_05c_xx": {
+      "subject": "Graph theory",
+      "implementations": [
+        {
+          "concept": "Directed/Undirected graphs",
+          "java_file": "mathematics.structures.GraphTheory.DirectedGraph/UndirectedGraph",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Graph homomorphisms, chromatic number",
+          "java_file": "mathematics.structures.GraphTheory.GraphHomomorphism/GraphColoring",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Graph isomorphism verification",
+          "java_file": "mathematics.structures.GraphTheory.GraphIsomorphism",
+          "status": "IMPLEMENTED"
+        }
+      ]
+    },
+    "msc2020_60_xx": {
+      "subject": "Probability theory and stochastic processes",
+      "implementations": [
+        {
+          "concept": "Probability space (Ω, F, P)",
+          "java_file": "mathematics.structures.ProbabilityTheory.ProbabilitySpace",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Random variables, distributions",
+          "java_file": "mathematics.structures.ProbabilityTheory.RandomVariable",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Stochastic processes (discrete time)",
+          "java_file": "mathematics.structures.ProbabilityTheory.DiscreteTimeProcess",
+          "status": "IMPLEMENTED"
+        }
+      ]
+    },
+    "msc2020_94a_xx": {
+      "subject": "Information theory and communication",
+      "implementations": [
+        {
+          "concept": "Discrete memoryless channels",
+          "java_file": "mathematics.structures.InformationTheory.DiscreteMemorylessChannel",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Information source, Shannon entropy",
+          "java_file": "mathematics.structures.InformationTheory.InformationSource",
+          "status": "IMPLEMENTED"
+        }
+      ]
+    },
+    "msc2020_37_xx": {
+      "subject": "Dynamical systems and ergodic theory",
+      "implementations": [
+        {
+          "concept": "Discrete dynamical systems",
+          "java_file": "mathematics.structures.DynamicalSystems.DiscreteDynamicalSystem",
+          "status": "IMPLEMENTED"
+        },
+        {
+          "concept": "Continuous dynamical systems (ODEs)",
+          "java_file": "mathematics.structures.DynamicalSystems.ContinuousDynamicalSystem",
+          "status": "IMPLEMENTED"
+        }
+      ]
+    }
+  },
+  "operation_mapping": {
+    "algebra_operations": "Registered via OperationRegistration mechanism",
+    "math_tool_singleton": "mathematics.core.MathTool.getInstance()",
+    "flat_operations": "operations.AbstractFlatOperation and implementations"
+  },
+  "test_coverage_mapping": {
+    "foundations_test": "FoundationsSetOperationsTest.java",
+    "concrete_algebras_test": "algebra/concrete/ConcreteAlgebrasTest.java",
+    "linear_calculus_test": "mathematics/LinearCalculusTest.java",
+    "exact_numbers_test": "mathematics/ExactNumbersTest.java"
+  }
+}

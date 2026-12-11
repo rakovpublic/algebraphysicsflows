@@ -1,0 +1,234 @@
+# CCDR Master Checkpoint
+
+> **Provenance correction (Session 34, 2026-12-11):** Session 31 (T876–T893) is committed as `18e735991e10028f7c858bfcf29b573fa4daf831` (parent `7cb265e`); statements calling it an uncommitted working-tree patch are historical. Campaigns 31/31b (`fe985c8`), 32 (`249fec3`) and 33 (`5e93219`) are committed. All use the placeholder identity `Your Name <you@example.com>`, are unsigned and have no CI runs. `TASK876_PLUS_VERIFICATION_SUMMARY.json` and a Campaign 33 verification JSON are absent from the tree and all history; Session 34 reran the full suite on an untouched `5e93219` (see `TASK879_PLUS_VERIFICATION_SUMMARY.json`).
+
+> **Provenance correction (Session 30, 2026-12-10):** Session 29 (T848–T860; input `fa9ab29deb56befdaa261e142964fb0a15df3f40`) is committed as `b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f` (parent `fa9ab29`, tree `068633f3`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`; = Session 29 working tree verbatim, 30 files +2913/−658). Statements that call Session 29 an "uncommitted patch against fa9ab29" are historical. Its verification (1714 Maven / 223 suites / 381 Python / 2447 ops / 2940 concepts) was a local working-tree run, not GitHub Actions; b7f906f has 0 workflow runs, 0 check-runs, 0 statuses and no workflows. Session 30 did not reapply Session 29.
+
+## Current Session 34 — T879–T902 — input 5e93219387d09b1fdefe1213776c5d57dadea867
+
+_Session 31 (T876–T893, committed as 18e7359) and Campaigns 31–33 (fe985c8, 249fec3, 5e93219) lie between Session 30 and this entry; see `SESSION31_REPORT_Tasks876_PLUS.md` and the campaign reports in `docs/`._
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION34_REPORT_Tasks879_PLUS.md`, `docs/audit/TASK879_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK879_PLUS_SOURCE_AUDIT.md`, `TASK879_PLUS_VERIFICATION_SUMMARY.json`. Campaigns 31–33 added mathematics, not SM derivations; only `LieSuper`, `SemiFreeDGA` and `RootSystem` were used as derivation inputs.
+
+P1 (52%). **T879.A1** (PROVED): `O_ε` is a `Cl(V)`-module, `ω₄ = −εα`; exactly one chiral half `sp_d ⊂ so(4)` is derivations (doublet on `V`, four real singlets on `H_ε`). **T879.A2** (PROVED): no compact `su(3)` commutes with `sp_d`. **T879.A3** (PROVED): `J₀Γ_uJ₀ = L_{i_C u}` (weak-breaking); `J₀`-compatible gauge-commuting gradings are `(2,2)`-isotypic. **T879.E** (NO_GO, scoped): no chiral `SU(3)×SU(2)` representation in native unital/super/DG/quotient/extension/Morita/crossed-product categories — vector `(2,2)` vs spinor `(2,1)⊕(1,2)`; minimal missing structure (CONJECTURE): a colour carrier independent of `O_ε` or a direct-sum replacement of `C⊗H`. **T880.A** (PROVED): `Der_R(A)=C⊗(Der H⊕Der O)`, 34 (compact 17). **T894** (PARTIAL): `Y=a(B−L)+bT₃R` anomaly-free iff `b=0`; a chiral anomaly-free abelian charge exists; kernel `Z₆` for `U(1)_{B−L}`, `Z₂` for `U(1)_C`. **T895/T896** (NO_GO). **T897/T902**: CE `H¹,H²,H³ = 1,0,2`, no central extension. **T898/T899** (PROVED_UNDER_ASSUMPTIONS): spin^h Clifford module, index `−(χ±σ)/2` (no forced three).
+
+P4 (12%). **T901** (PROVED/EXACT_FINITE): on the actual Dixon product `ω₄ = α = Ad_U`; graded `sp_d` lifts are Dixon derivations with α-even fixed space (64); `sp_d` meets/commutes trivially with `su(3)_{e4}`; `L_U` is a weak-blind involution.
+
+P2/P3/P5/P6: transfer analyses only (orientation for `ω₄`; `J₀`-compatibility of CFS symmetries; T901 foundation-independent). Swaps: no verdict changed; oscillating-crystallisation excluded. Crystallography: inversion lifts to `α`; no other point operation commutes with `sp_d`.
+
+Output: uncommitted working-tree patch against `5e93219`; no commit/push. Resume at **T903**.
+
+
+## Historical (formerly current) Session 30 — T861–T875 (committed as 7cb265e) — input b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION30_REPORT_Tasks861_PLUS.md`, `docs/audit/TASK861_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK861_PLUS_SOURCE_AUDIT.md`, `TASK861_PLUS_VERIFICATION_SUMMARY.json`. T861: S_sol is DERIVED from an oriented Euclidean 4-slice plus time normal (native CDT): E_ε(V)=R⊕Λ²_εV⊕V is the unique SO(V)-equivariant composition algebra (≅O, up to sign/scale); orientation and time normal necessary, no spin structure; Regge transport is an S_sol transport, the canonical simplicial transition (a reflection) is not; Regge holonomy never C₂. T862: Stab(u)=SU(3) (not PSU(3)), u↦−u antilinear. T863 (P4): graded Dixon derivation lifts = so(4)_α; colour never fully liftable; α-odd forced for every graded lift (module-level OPEN). T864: existence iff w₁=0, SU(3)_n reduction iff χ=0. T865: native H₋=Λ²₋, ω₄, Z(Cl(4,1))=C. T866: no colour-commuting compact su(2) on O; commuting weak action is vector-like. T867: B−L ray (−3,1). T870: index 21σ/8 / −σ/8, never 3. Output: uncommitted patch against b7f906f; CI never ran. Resume at T876 (chiral weak action on C⊗H₋⊗E_ε).
+
+
+
+> **Provenance correction (Session 29, 2026-12-09):** Session 28 (T826–T847, T790 repair, T789.5 lemma, four operations, tests, controls, reports) is committed in `fa9ab29deb56befdaa261e142964fb0a15df3f40` (parent `f0cd6c05`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`, 35 files +4801/−568). Statements below that call Session 28 an "uncommitted working-tree patch against f0cd6c0" are historical. Its verification counts (1710 Maven / 221 suites / 370 Python / 2444 ops / 86 builders / 2937 concepts) are a local working-tree run, not a GitHub Actions run on fa9ab29. Session 29 did not reapply Session 28.
+
+> **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
+
+
+## Historical (formerly current) Session 29 — T848–T860 (committed as b7f906f) — input fa9ab29deb56befdaa261e142964fb0a15df3f40
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION29_REPORT_Tasks848_PLUS.md`, `docs/audit/TASK848_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK848_PLUS_SOURCE_AUDIT.md`, `TASK848_PLUS_VERIFICATION_SUMMARY.json`. T848: A_hol NOT derivable from native data (NO_GO: frame-free triviality, tensorial C₄, S₅/A₅/S₄ inversion, canonical hinge monodromy order ≤2, necessary H¹(K;Z₃)≠0, 4D Kuhn family Z₅); minimal replacement axiom S_sol (Im O ≅ Λ²₊V⊕V, unique up to scales/orientation) under which the CCDR §3.7 fold address selects su(3)_n with sign ε (PROVED_UNDER_ASSUMPTIONS). T849 χ_fibre NO_GO. P4: under α-compatible S_sol, α=−1_V and n is α-odd ⇒ T837 obstruction forced. Output is an uncommitted patch against fa9ab29; CI not verified. Resume at T861.
+
+## Historical (formerly current) Session 28 — T826–T847 — input f0cd6c05014c6515a19b656138dad4d8dcaaf021
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION28_REPORT_Tasks826_PLUS.md`, `docs/audit/TASK826_PLUS_MATHEMATICAL_RESULTS.md`, `TASK826_PLUS_SOURCE_AUDIT.md`, `TASK826_PLUS_VERIFICATION_SUMMARY.json`. Output is an uncommitted patch against f0cd6c0; CI not verified. Resume at T848.
+
+## Historical (formerly current) Tasks091–099 — live input8b82426a; uncommitted research/task091-plus
+
+Current authority: docs/audit/TASK091_PLUS_MATHEMATICAL_RESULTS.md, TASK091_PLUS_PATHS_LAYERS_AND_GAPS.md, TASK091_PLUS_SOURCE_AUDIT.md, TASK091_PLUS_VERIFICATION_SUMMARY.json and NEXT_SESSION_CHECKPOINT_TASK091_PLUS.md. All older current labels below are historical. All623 Task084 hashes match committed8b82426a, including every one of11 source/test/tool/resource changes in its parent diff; the old remote metadata itself did not verify this new HEAD. Fresh untouched1494-test baseline was reproduced before edits. Runtime Temurin17.0.21.1+2/Maven3.9.11,Java8 bytecode target,not JDK8 runtime.
+
+Tasks091–099 derive the supplied A6 scalar channel/re-embedding/threshold matching and remaining rank4 low-energy obstruction; native algebra/real-form selector limitations; centered O full-measure minimum4/7 and distinct full-Dixon centered nilpotent minimum0; native C3 non-singlet finite bosonic GFT,sextic RG with nonzero octic,two-node code/nonlocal gauge escape,all-nine-direction and nonconstant-Weyl/endpoint/adjacent-sector results. Four registered operations in existing owners/both facades,26 new JUnit and24 independent controls; source manifest626. Task099 is separately evidenced post-freeze analysis,not an additional JUnit/P5 claim. Read the completed verification summary for actual final clean counts/exits/runtime/hash/bytecode results.
+
+**All six physical SM paths remain OPEN.** No selected native finite algebra,physical Weyl chirality/single Higgs/continuum or empirical prediction. No commit/push/history rewrite; χ→1 retained locally/asynchronously; excluded substitution remains excluded. Resume Task100 with native correlated/selector dynamics respecting the explicit O/Dixon counterexamples and independent foundation spin/endpoint maps.
+
+## Historical Tasks084–090 — input f1a50a4f; then-uncommitted research/task084-plus
+
+Authority: docs/audit/TASK084_PLUS_MATHEMATICAL_RESULTS.md, TASK084_PLUS_PATHS_LAYERS_AND_GAPS.md, TASK084_PLUS_PROOF_DEPENDENCIES.json, TASK084_PLUS_SOURCE_AUDIT.md and TASK084_PLUS_VERIFICATION_SUMMARY.json. All older current labels below are historical. All619 prior tested-source entries match the live committed input. Fresh untouched Maven1472/185 exit0 precedes Java edits. Seven registered native operations extend existing spectral/Yukawa/CFS/field owners and both facades;22 new Java/22 independent Python controls pass; final frozen clean build1494 tests/187 suites,zero failures/errors/skips,exit0,1029.315s and Python154 exit0 are recorded in the verification summary;623 hashes unchanged.
+
+The new all-size canonical Mp+Mq+C+C anomaly/duality theorem closes mere nonminimal-edge repair under its exact assumptions. Actual one-form ranks0/4/8 do not select a unique Higgs. Compact native-fibre CFS minimisers exist for the supplied commutator coupling, but constant internal fibres are degenerate minimisers, so no algebra/module/vacuum is selected. Concrete finite GFT/projected FRG, Euclidean simplicity edge, Z2 blocking, perfect tensor, all-nine-direction and sphere-Hessian calculations are scoped controls, not completed physical layer substitutions. All six physical paths OPEN; local asynchronous chi→1 retained. No commit or push. Resume Task091 using docs/audit/NEXT_SESSION_CHECKPOINT_TASK084_PLUS.md.
+
+
+## Current Tasks078–083 — input a38c4ecc; local uncommitted continuation
+
+Current authority: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md`, `AUTONOMOUS_RESEARCH_STATUS.json`, `TASK078_MATHEMATICAL_RESULTS.md`, `TASK078_PATHS_LAYERS_AND_GAPS.md`, `TASK078_PROOF_DEPENDENCIES.json` and completed `evidence/task078/verification-summary.json`. All older current labels below are historical. Fresh1444-test baseline reproduced before source edits; five native additions expose canonical chiral anomalies, complete odd first order/intersection and CFS moment coercivity. Conditional supplied-A4 minimal15 gauge/charge reconstruction does not select native CCDR matter; its minimal30 real spectral double fails rank nondegeneracy. Fixed-C2,n1 full-Borel-measure minimiser existence does not identify an SM/coupled/infinite-H vacuum. Physical spin transport, native selection, scalar/Yukawa/continuum remain open on all six paths. No commit/push/history writes; χ→1 local asynchronous core retained. Resume Task084 using `docs/audit/NEXT_SESSION_CHECKPOINT_TASK078.md`.
+
+## Current Tasks072–077 — input161e5ad16011d16ab40b9dffc04d67ebaa085b78; uncommitted continuation
+
+Authoritative current ledger/status: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` / `AUTONOMOUS_RESEARCH_STATUS.json`. Proofs: `docs/audit/TASK072_MATHEMATICAL_RESULTS.md`; all six paths, all layers and nine directions: `TASK072_PATHS_LAYERS_AND_GAPS.md`; completed verification/source identity: `docs/audit/evidence/task072/verification-summary.json`.
+
+All609 historical Task066 tested-source hashes match committed input; old uncommitted metadata is historical. Five new existing-owner operations classify supplied semisimple first-order bimodules/canonical gauge kernels and perform actual CFS sphere-position variations. The corrected fixed-support optimum is not position stationary throughout its stated interval; rotated trial-family cap1.5774902126335992 is an upper bound only. Conditional global quotient/Dirac-link obstructions, foundation sign-lift contracts, spectral compression/RG limits and fixed-field shape EL are separately scoped. No physical SM, selected matter/Y/chirality/Higgs or continuum completion. χ→1 hard core retained. No history/remote writes.
+
+## Historical Tasks066–071 — input b2709edb3afbeab20546882c22726769e17db559, uncommitted extension
+
+Authoritative current ledger/status: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` and `AUTONOMOUS_RESEARCH_STATUS.json`. Proofs: `docs/audit/TASK066_MATHEMATICAL_RESULTS.md`; six paths/all layers/nine directions: `TASK066_PATHS_LAYERS_AND_GAPS.md`; completed execution/source identity: `docs/audit/evidence/task066/verification-summary.json`. All older current/authoritative headings are historical.
+
+All604 Task061 tested-source hashes now match committed input, despite historical uncommitted wording. New regular-bimodule first-order classification, transported endpoint counterexamples, strict ten-point CFS weight descent, general Majorana charge pairing and small-module anomaly obstruction are scoped finite progress. Exact fixed-support weight optimisation improves the transition upper bound to1.5774902441491958, not a global CFS minimum. Seven additive native operations, no new engine/carriers. Zero complete physical SM derivations; local asynchronous χ→1 retained; no forbidden branch or Git history/remote writes.
+
+## Historical Task061–065 — committed input79f31967b187ffe96a9854b90536dad156c14886, uncommitted extension
+
+Current reports: `docs/audit/TASK061_MATHEMATICAL_RESULTS.md`, `TASK061_SYNTHESIS_CONSTRAINTS.md`, `TASK061_LAYER_AND_PATH_STATUS.md`. Current ledger/status: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` / `AUTONOMOUS_RESEARCH_STATUS.json`; actual completed build/test/source evidence: `docs/audit/evidence/task061/verification-summary.json`. Every older Current/Authoritative heading below is historical.
+
+All601 historical Task060 manifest files match the committed input; untouched clean baseline1376 tests/172 suites reproduced this session. Actual Java17.0.21.1+2/Maven3.9.11 verified; Python87 and focused33 pass. Eight additive native registrations yield2093 operations/83 owners and2583 coverage concepts. No GitHub Actions run exists for input HEAD; no fabricated remote verification, commits, pushes or history writes.
+
+New non-cyclic10-point rational CFS witness has S<1/6 at cap1.5775048777668248; exact fixed-support family gives global transition upper bound C10*=1.5774902757976045..., not a global minimum. New arbitrary insertion/KKT diagnostics and20-point nonuniform saddle; conditional octonion two-endpoint projector/odd leakage; complete arbitrary-charge anomaly branches; supplied Two-Tier envelope su3 with nonzero complex cubic invariant16, and full M64(C)/native C64 real-order-zero obstruction. Full envelope8192 is historical Action052 reproduced, not a new classification.
+
+Complete canonical Synthesis v3.9 adds genuine constraints beyond bare χ but explicitly leaves finite-algebra selection open (§21.5); invalid literal finite-subgroup/Koide/fold implications are scoped separately. Physical SM, foundation spinors/chirality, actual matter/Y/Higgs/Yukawa and continuum remain unresolved independently on all six paths. Local asynchronous χ→1 retained; no oscillating-crystallisation branch. Resume from10-point full-domain KKT, selected proper spectral subalgebra/bimodule and independent foundation spinor/fold maps, not old classifications.
+
+## Current Task060 checkpoint — ce5d8c0 plus uncommitted verified extension
+
+Authoritative current report: `docs/audit/TASK060_MATHEMATICAL_RESULTS.md`; ledger/status: `docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md` and `AUTONOMOUS_RESEARCH_STATUS.json`; exact completed execution/source-hash evidence: `docs/audit/evidence/task060/verification-summary.json`. The dated material below is historical.
+
+Corrected native compact action: nonunital closure18, commutant24, bicommutant19, fixed space4 (not10). Identity-adjoined closure19 equals its bicommutant. New mixed Der+nuclear no-colour theorem and [J,grading,D,real] coefficient-space intersections, octonion graded complex double, nonuniform CFS descent and20-point competitor, self-adjoint **conditional** two-point spectral control model, and weighted anisotropic box theorem are implemented/tested. None selects the physical Standard Model, a CFS global minimum, a physical chirality sector or a fold axis. Six paths and downstream alternatives remain separately scoped. No remote/history writes; χ→1 hard core unchanged.
+
+Final Task060 verification: **1376 Java tests / 172 suites,0 failures/errors/skips; Python78, fixtures104, catalog2085/83 and coverage2575/112/9 PASS**. Full Maven clean verify runtime17:52 min. Continued CFS threshold upper bound C20*≈1.7857905666; native rational cap86849579693/48620250000.
+
+## Current Phase: Verification of Two-Tier and DA/O Foundations
+
+**Last updated: 2026-12-06.** This supersedes the earlier root text that
+reported a 6+6+12 decomposition and a degree-four-field reading of the
+12-dimensional ideal. Both are withdrawn.
+
+## Results
+
+### 1. Two-Tier Classification
+
+- **Centroid audit:** Exact checks of centroid commutativity, closure, identity,
+  generator degree, and complete Kronecker irreducibility over `Q`. A
+  non-trivial idempotent vetoes any field claim.
+- **Ideal decomposition:** `s = I1 ⊕ I2 ⊕ I3 ⊕ I4`, with every `dim I_j = 6`.
+  The four summands are independent, pairwise commuting ideals that span `s`.
+  Each is semisimple, has trivial centre, Killing rank 6, and is simple. Each is
+  a form of `sl(2)` over the quadratic centroid field `Q[t]/(t^2-6t+10)`.
+- **Withdrawn degree-four field:** the old 12D block is the union of two 6D
+  summands. Its centroid is `Q(i) × Q(i)`, not a field; a generic element has
+  reducible minimal polynomial `(t^2-6t+10)(t^2-14t+74)`. The 12D block is not
+  simple. The earlier `sl_2^8` complexification certificate stays withdrawn.
+- **`su(3)` obstruction:** `FALSIFIED` exactly. `su(3)` is simple of dimension
+  8, while every ideal summand has dimension 6, so every component of a
+  homomorphism `su(3) → s` is zero; the same holds in `g = Z ⊕ s`. This is an
+  exact structural obstruction, not a failed search, and is separate from the
+  independently falsified inherited colour stabilizer.
+- **Present subalgebras:** a compact `su(2)` (Killing inertia `(0,3,0)`) and a
+  split `sl(2,R)` (inertia `(2,1,0)`) are both exhibited and distinguished.
+
+### 2. DA/O Occupation Space
+
+- **Minimal Left Ideal:** The 16D occupation space is constructed as a principal
+  left ideal of the Dixon algebra using the Witt vacuum.
+- **Derived colour action:** the eight octonion `su(3)` stabilizer generators
+  restrict exactly to the 16D ideal (`WittGaugeAction` / `RestrictedColorStabilizer`),
+  giving two copies of the 8D octonion module.
+- **Supplied block lift:** `RationalOctonionRepresentationLift` is a hand-built
+  block-diagonal `su(3) ⊕ su(2) ⊕ u(1)` consistency module. It is not derived
+  from `Der(O)`: its span is distinct from the derived colour span (union rank
+  16), and it is supported only on indices 0..7. It has no embedding into
+  `Der(A)`.
+- **Supplied quantum numbers:** the `t3`/hypercharge table is supplied and
+  realised by self-adjoint extension operators; it is not read off the gauge
+  generators.
+
+### 3. Production Bridges
+
+- **Symmetry Mapping:** The chain from causal/symmetry structures → Dixon
+  coordinates → HMN target is verified.
+- **Integrity:** No circular dependencies or loops detected in the bridge logic.
+
+### 4. Exact Colour Commutant and Metric-Skew Algebra (ACTION_051)
+
+- **Commutant `C`:** computed from one exact rational system (the eight colour
+  generators against all `16 x 16` matrix entries). `dim C = 24`; `C` is closed
+  under product, unital, and semisimple (trace-form rank 24). Its centre is
+  3-dimensional, with primitive central idempotents of ranks 4 and 12 and
+  simple-factor dimensions 16 and 8, so `C ≅ M4(R) ⊕ M2(C)` exactly.
+- **Metric-skew algebra `k`:** computed from the combined commutator plus
+  metric-skew system, not by filtering an arbitrary commutant basis.
+  `dim k = 10`; `k` is closed under the bracket and compact (`k ⊂ so(G)` for
+  the positive-definite Gram matrix `G = B^T B`). Its centre is 1-dimensional,
+  its derived algebra is 9-dimensional, and its Killing form has rank 9 and is
+  negative semidefinite. The derived label `su(2)^3 ⊕ u(1)` follows from these
+  exact invariants plus the dimension classification of compact simple
+  algebras; it is not an independent isomorphism computation.
+- **Complex structure `J`:** lies in `C ∩ k`, satisfies `J^2 = -I`, and has rank
+  16. The `k`-centre element has rank 12, so `J` is not the centre.
+- **Compact `su(2)` factors:** explicit triples in `k` are verified to be
+  independent, closed, 3-dimensional derived, and negative definite. They are
+  `DERIVED_MODULE_SYMMETRY`, not the physical weak group.
+- **Supplied weak data:** `weakSwap`, `isospin`, the real third generator
+  `[T3,T1]`, and hypercharge are all outside `C`; the supplied weak action is
+  not part of the derived commutant. The real triple is a non-compact
+  `sl(2,R)` (Killing form `diag(2,-2,2)`); the standard supplied complex
+  `SU(2)` Casimir remains `3/4` on a doublet, the unweighted real square sum is
+  `1/4`, and the invariant real Casimir is `3/8`. All three are exact and
+  answer different questions.
+- **Withdrawn search:** the non-compiling 128-dimensional
+  `TwoTierOperatorAlgebraSearchTest` was withdrawn to
+  `groupimp/docs/quarantine/2026-12-05_withdrawn_operator_search/` and recorded
+  as `WITHDRAWN` (not `FALSIFIED`); it produced no evidence.
+- **Tests:** `DAOCommutantDerivationTest` (5), `DAOCommutantStructureTest` (8),
+  `DAOGaugeActionAuditTest` (7), `CCDRDerivationUpgradeTest` (7); full suite
+  `1157` green.
+
+### 5. Two-Tier Left/Right Operator Algebra (ACTION_052)
+
+- **Raw generator span:** the linear span of the multiplication operators
+  `{L_a, R_a : a ∈ A}` on the 128-dimensional Two-Tier algebra is exactly
+  `254 = 2·128 − dim Z(A)` dimensional. It is **not** a Lie subalgebra of
+  `End(A)`: the associator correction in `[L_a, R_b]` leaves the span. An exact
+  modulo-prime witness is exposed (`[L1, L2]` on the reduced algebra `B`).
+- **Tensor factorisation:** `B = H ⊗ D` (dimension 64) and `A = C ⊗ B`
+  (dimension 128, `C = Q(i)`) are verified entrywise from the multiplication
+  table. Hence `M(B) = M(H) ⊗ M(D)` and `M(A) = M(C) ⊗ M(B)`.
+- **Factor closures:** `M(H) = End(H)` (16), `M(D) = End(D)` (256), and the
+  quaternion Lie closure is exactly 7 over `Q` (the raw span is already closed).
+- **Reduced Lie closure:** the Lie algebra generated by the multiplication
+  operators of `B` is the full `gl(B)`, dimension `4096 = 64²`; because it is
+  contained in `M(B) ⊆ End(B)`, this proves `M(B) = End(B)` directly.
+- **Full multiplication algebra:** `M(A) = C ⊗ End(B) = M_64(C)`, dimension
+  `8192 = 2·64²`. The Lie algebra generated by all `L_a, R_a` is the same full
+  matrix algebra (`8192`), with centre `C·I` (dimension 2) and derived algebra
+  `sl_64(C)` (dimension 8190).
+- **Exactness:** the factor closures are certified modulo the prime `1000003`;
+  a modular closure that reaches the ambient bound `n²` proves equality over
+  `Q`. The non-closure witness is a modular certificate. The small quaternion
+  Lie closure is decided exactly over `Q`.
+- **Scope:** this is a structural statement about the Two-Tier algebra only. It
+  derives no Standard Model gauge group, representation, or quantum number.
+- **Tests:** `TwoTierOperatorAlgebraTest` (12); full suite `1178` green.
+
+## Blockers
+
+- **Gauge emergence:** No derivation of non-block-diagonal gauge generators from
+  the algebraic foundations. The Two-Tier derived algebra `Der(A)` has no
+  `su(3)` factor (`FALSIFIED` for this carrier).
+- **Electroweak parameters:** `g, g', λ, μ^2` remain external constants.
+- **Continuum limits:** `NOT_IMPLEMENTED` in all six paths.
+
+## Status
+
+- **Two-Tier derived algebra:** `PROVED_EXACT` finite structure; abstract
+  `su(3)` and full gauge emergence `FALSIFIED` for `g = Der(A)`.
+- **DA/O:** `PARTIAL_DERIVATION` (ideal derived; colour restriction derived;
+  16D block lift supplied).
+- **DA/O colour commutant:** `VERIFIED_EXACT` finite structure;
+  `C ≅ M4(R) ⊕ M2(C)`, `k ≅ su(2)^3 ⊕ u(1)` as a derived label. The compact
+  `su(2)` factors are derived module symmetries, not the physical weak group.
+- **Two-Tier operator algebra:** `VERIFIED_EXACT` finite structure; raw span
+  254 and not Lie closed; `M(A) = M_64(Q(i))` (8192), centre 2, derived 8190.
+- **Production Bridges:** `MATHEMATICALLY_VERIFIED`.
+- **Six-Paths:** `IN_PROGRESS` (records reconciled 2026-12-06).
+- **Overall programme:** `PARTIAL_DERIVATION`; no complete Standard Model
+  derivation is claimed.
+
+## Next Action
+
+Use the exact commutant `C`, the metric-skew algebra `k`, and the verified
+operator algebra `M(A) = M_64(Q(i))` to test whether any derived subalgebra
+matches the supplied weak/hypercharge quantum numbers; no such match is
+currently derived. Investigate non-block-diagonal gauge emergence outside the
+falsified `Der(A)` carrier, and keep every continuum limit marked
+`NOT_IMPLEMENTED`.

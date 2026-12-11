@@ -1,0 +1,67 @@
+{
+ "input_head": "c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015",
+ "foundation_substitutions": {
+  "CDT->CST": {
+   "interface": "shared lemma T119.4 (Ind=tr Gamma' for any self-adjoint D with anticommuting involution) applies on both sides",
+   "preserved": "index = trace of grading (finite)",
+   "failed": "chi random, non-self-averaging (T121)",
+   "map": "NONE constructed (states, Dirac, spinors, gauge, refinement OPEN)",
+   "grade": "P4 for shared lemma; map P0"
+  },
+  "CST->CDT": {
+   "interface": "shared lemma T119.4 (Ind=tr Gamma' for any self-adjoint D with anticommuting involution) applies on both sides",
+   "preserved": "index = trace of grading (finite)",
+   "failed": "chi fixed by topology (cylinder 0)",
+   "map": "NONE constructed (states, Dirac, spinors, gauge, refinement OPEN)",
+   "grade": "P4 for shared lemma; map P0"
+  },
+  "CDT->CFS": {
+   "interface": "shared lemma T119.4 (Ind=tr Gamma' for any self-adjoint D with anticommuting involution) applies on both sides",
+   "preserved": "index = trace of grading (finite)",
+   "failed": "no cochain parity; chirality flat modulus (T122)",
+   "map": "NONE constructed (states, Dirac, spinors, gauge, refinement OPEN)",
+   "grade": "P4 for shared lemma; map P0"
+  },
+  "CFS->CDT": {
+   "interface": "shared lemma T119.4 (Ind=tr Gamma' for any self-adjoint D with anticommuting involution) applies on both sides",
+   "preserved": "index = trace of grading (finite)",
+   "failed": "chi fixed by topology (cylinder 0)",
+   "map": "NONE constructed (states, Dirac, spinors, gauge, refinement OPEN)",
+   "grade": "P4 for shared lemma; map P0"
+  },
+  "CST->CFS": {
+   "interface": "shared lemma T119.4 (Ind=tr Gamma' for any self-adjoint D with anticommuting involution) applies on both sides",
+   "preserved": "index = trace of grading (finite)",
+   "failed": "no cochain parity; chirality flat modulus (T122)",
+   "map": "NONE constructed (states, Dirac, spinors, gauge, refinement OPEN)",
+   "grade": "P4 for shared lemma; map P0"
+  },
+  "CFS->CST": {
+   "interface": "shared lemma T119.4 (Ind=tr Gamma' for any self-adjoint D with anticommuting involution) applies on both sides",
+   "preserved": "index = trace of grading (finite)",
+   "failed": "chi random, non-self-averaging (T121)",
+   "map": "NONE constructed (states, Dirac, spinors, gauge, refinement OPEN)",
+   "grade": "P4 for shared lemma; map P0"
+  }
+ },
+ "layers": {
+  "SSM<->LGT/overlap": {
+   "interface": "overlap on parity Gamma with W=f(Delta): index chi*rank W",
+   "preserved": "index",
+   "failed": "no taste-singlet chirality",
+   "minimal_escape": "doubled primal+dual complex with Hodge-star gamma5 (P0/P1)",
+   "grade": "P4/P0"
+  },
+  "Pachner refinement (Direction 7)": {
+   "interface": "Pachner-invariant fibres dim floor(d/2)+1",
+   "result": "Ind=chi(M) m0",
+   "grade": "P4"
+  },
+  "GFT<->EPRL/spin foams": "not advanced (see TASK103_PLUS_SUBSTITUTION_GRAPH.json)",
+  "TGFT-RG<->AS": "not advanced",
+  "TN<->HaPPY": "not advanced",
+  "entanglement geometry<->CDT+TN": "not advanced",
+  "geometry/endpoint": "not advanced",
+  "RVM/AQN/DCN/Dark-Cone": "not advanced"
+ }
+}

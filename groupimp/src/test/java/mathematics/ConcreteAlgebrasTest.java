@@ -482,10 +482,15 @@ public class ConcreteAlgebrasTest {
         expected.put("FiniteCategoryAlgebra","Category(objects=[1, 2], arrows={1=(1,1), 2=(2,2)}, identities={1=1, 2=2}, composition={(1,1)=1, (2,2)=2})|[1, 2]|[1, 2]|2|2|true|true|2|2|2|2|[2]|[2]|true|[2]|[1, 2]|false|Category(objects=[1, 2], arrows={1=(1,1), 2=(2,2)}, identities={1=1, 2=2}, composition={(1,1)=1, (2,2)=2})|Category(objects=[1, 2], arrows={0=(1,1), 1=(2,2)}, identities={1=0, 2=1}, composition={(0,0)=0, (1,1)=1})|Relation[(1,1), (2,2)]|[]|[]|Category(objects=[], arrows={}, identities={}, composition={})");
         String spectral="Q[x][6, -5, 1]|Q[x][6, -5, 1]|[[4, 1], [0, 5]]|[[9, 7], [0, 16]]|[2, 3]|[[1, 0]]|[[1, 0]]|1|true|[[[1, 1], [0, 1]], [[2, 0], [0, 3]]]|[[4, 5], [0, 9]]";
         expected.put("RationalMatrixAlgebra",expected.get("RationalMatrixAlgebra")+"|"+spectral+"|false");
-        expected.put("RationalMatrixFamily",expected.get("RationalMatrixFamily")+"|"+spectral+"|[[0, -1], [1, -2]]");
+        expected.put("RationalMatrixFamily",expected.get("RationalMatrixFamily")+"|"+spectral+"|[[0, -1], [1, -2]]|[[2, 0], [0, 3]]|true");
         expected.put("RationalPolynomialRing",expected.get("RationalPolynomialRing")+"|[-1]|0");
         int count=0;
         for(ConcreteAlgebra<?> algebra : math.algebras()) {
+            if(AdvancedNativeTestSupport.owns(algebra)) {
+                AdvancedNativeTestSupport.exerciseBuilder(math,algebra);
+                count+=algebra.operations().size();
+                continue; // Every new registration is executed through AlgebraFlow; laws have independent focused tests.
+            }
             if(algebra==math.dixonZ2) {
                 count+=algebra.operations().size();
                 continue; // Crossed-product, idempotent, matrix and gauge operations have focused tests.
@@ -493,6 +498,16 @@ public class ConcreteAlgebrasTest {
             if(algebra==math.twistedHahnMalcevNeumann) {
                 count+=algebra.operations().size();
                 continue; // The skew fraction field has focused twist, valuation, inverse, and transition tests.
+            }
+            if(algebra==math.daoModules || algebra==math.twoTierOperators || algebra==math.ccdrFinitePaths) {
+                count+=algebra.operations().size();
+                continue; // Focused complete examples: DAOJointModuleExactTest, TwoTierAssociatorExactTest,
+                // FiniteSpacetimeExactTest, MandateFiniteDynamicsExactTest, CFSConstrainedExactTest,
+                // FiniteAlgebraFieldActionExactTest. Every added operation has native item/flow coverage.
+            }
+            if(algebra==math.crystalLattices || algebra==math.crystalSymmetry || algebra==math.crystalPhysics) {
+                count+=algebra.operations().size();
+                continue; // Crystallography operations: CrystallographyExactTest and CrystallographyNativeTest (every operation natively dispatched).
             }
             if(algebra==math.octonions || algebra==math.quaternions || algebra==math.twistedLattice || algebra==math.cyclotomics) {
                 count+=algebra.operations().size();
@@ -608,6 +623,8 @@ public class ConcreteAlgebrasTest {
         List<String> spectralNames=Arrays.asList("characteristic-polynomial","minimal-polynomial","evaluate-polynomial",
                 "rational-eigenvalues","eigenspace-basis","generalized-eigenspace-basis","eigenvalue-multiplicity",
                 "is-diagonalizable-over-q","diagonalize-over-q","pow");
+        if(entry.id.equals("Mat(Q).descend-operator") || entry.id.equals("Mat(Q).operator-descends"))
+            item=source.buildAlgebraItem(new RationalMatrix(new Rational[][]{{Rational.ONE,Rational.ZERO,Rational.ZERO},{Rational.ZERO,Rational.ONE,Rational.ZERO}}));
         if((owner instanceof RationalMatrixAlgebra || owner instanceof RationalMatrixFamily) && spectralNames.contains(name))
             item=source.buildAlgebraItem(new RationalMatrix(new Rational[][]{{Rational.of(2),Rational.ONE},{Rational.ZERO,Rational.of(3)}}));
         if(Arrays.asList("PolynomialCell(Q).to-map","PolynomialCell(Q).lower-face","PolynomialCell(Q).upper-face").contains(entry.id))
@@ -800,6 +817,8 @@ public class ConcreteAlgebrasTest {
             second=PolynomialDifferentialForm.scalar((MultivariatePolynomial)sample(math,"Poly(Q)",0));
         if(entry.id.equals("Mat(Q).multiply")) second=new RationalMatrix(new Rational[][]{{Rational.ONE,Rational.ZERO},{Rational.ZERO,Rational.ONE},{Rational.ONE,Rational.ONE}});
         if(entry.id.equals("Affine(Q).solve")) second=new RationalVector(Rational.ONE,Rational.of(2));
+        if(entry.id.equals("Mat(Q).descend-operator") || entry.id.equals("Mat(Q).operator-descends"))
+            second=new RationalMatrix(new Rational[][]{{Rational.of(2),Rational.ZERO,Rational.ZERO},{Rational.ZERO,Rational.of(3),Rational.ZERO},{Rational.ZERO,Rational.ZERO,Rational.of(4)}});
         if(entry.id.equals("Affine(Q).at")) second=new RationalVector(Rational.of(-1),Rational.of(2));
         if(Arrays.asList("Mat(Q).project-column","Mat(Q).least-squares-minimum-norm","Mat(Q).least-squares-residual",
                 "Mat(Q).least-squares-error","Affine(Q).least-squares").contains(entry.id)) second=new RationalVector(Rational.ONE,Rational.of(3));

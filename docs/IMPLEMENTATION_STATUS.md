@@ -1,5 +1,19 @@
 # Implementation status
 
+## 2026-12-10 Campaign 33 (remaining analytic and global blockers)
+
+Input `249fec3` (Campaign 32 + review). This campaign adds 11 builders and 171 operations; the runtime catalog is **3398 operations / 134 builders**. The new carriers are `SpinAtlas(Q)`, `SuperAtlas(Q)`, `JetBicomplex(Q)`, `DiagonalSpectrum(Q)`, `Toeplitz(Q(i))`, `LaurentLoop(Q(i))`, `OperatorExponential(Q)`, `KontsevichWeights`, `LambdaBracket(Q)`, `NCCompletion(Q)` and `QuinticGalois(Q)`, in the new packages `mathematics.analytic` and `mathematics.geometry`. Results are exact, or certified enclosures with evaluated status. Every item is **PARTIAL/SCOPED**. See [Campaign 33 report](ANALYTIC_MATHEMATICS_CAMPAIGN_33_REPORT.md), which also corrects the F20 Galois blocker recorded in Campaign 32.
+
+## 2026-12-10 Campaign 32 (32-category master prompt)
+
+Input `fe985c8` (31 + 31b). 14 additive builders, 356 additional operations (pass 1: 12/283; pass 2: 2/73), runtime **3227 operations / 123 builders**. Generic constructors: Lie superalgebras with a Chevalley–Eilenberg DGA, semi-free DGAs and morphisms, super-representations, finite Hopf algebras, number fields/Galois, multiplicity-free fusion categories, NC Groebner–Shirshov quotients, polynomial Poisson/Kontsevich order 2, Jordan algebras and rational quadratic spaces; pass 2: Pin/Spin recognition and spinor norms, Clifford Brauer invariants, root systems A–G with Weyl/Freudenthal/U_v(n⁺), generated matrix algebras with Wedderburn data and exact spectral decomposition, integral bases and Galois permutation groups, automatic Koszul–Tate. 80 new focused test methods. Blocked and not-attempted items are listed in §6 of the audit. Status: PARTIALLY_IMPLEMENTED / MACHINE_TESTED_WITHIN_DECLARED_SCOPE / HUMAN_UNREVIEWED / FORMALLY_UNVERIFIED. The per-category matrix is in [MASTER_PROMPT_32_CATEGORY_AUDIT.md](MASTER_PROMPT_32_CATEGORY_AUDIT.md).
+
+## 2026-12-10 mathematical extension campaign
+
+Input `18e7359`; 12 additive builders, 162 additional operations, runtime **2613 operations / 98 builders**. See [advanced mathematics](ADVANCED_MATHEMATICS.md) for exact carriers, every scope/bound, tests, integration graph and six-path mapping; see [campaign report](ADVANCED_MATHEMATICS_CAMPAIGN_REPORT.md) for final commands/counts and all requested categories. The campaign is **PARTIAL**, finite/exact/bounded where stated. In particular, general quantum groups, L-infinity, general KK, noncommutative universal differential calculi, minimal physical spinors and continuum operator geometry remain unimplemented. No new physical derivation or gate is completed. Crystallography remains 210 registrations. MACHINE_TESTED does not mean HUMAN_REVIEWED or FORMALLY_VERIFIED.
+
+All counts and dated checkpoints below are historical; they do not override the runtime manifest.
+
 Checkpoint: 2026-11-22. This is a scoped implementation and initial survey of the supplied [specification](UNIVERSAL_MATHEMATICS_SPEC.md), not completion of universal mathematics.
 
 ## Native execution delivered

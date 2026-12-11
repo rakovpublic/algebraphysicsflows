@@ -1,0 +1,530 @@
+package algebra.concrete;
+
+import mathematics.numbers.CCDRFinitePath;
+import mathematics.numbers.Rational;
+
+/** Registers six finite input combinations in the EXISTING engine. No coupling is invented. */
+public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath> {
+    private static final long serialVersionUID=1L;
+    public final algebra.imp.Algebra<mathematics.topology.CDTRenormalizationGroup> suppliedRGMaps;
+    public final algebra.imp.Algebra<mathematics.topology.CDTStripTransfer> cdtStripTransfers;
+    public final algebra.imp.Algebra<mathematics.topology.CSTIncidenceCalculus> cstIncidence;
+    public final algebra.imp.Algebra<mathematics.topology.CFSCausalActionVariation> cfsOperatorVariations;
+    public final algebra.imp.Algebra<mathematics.topology.CFSConstraintAnalysis> cfsConstraints;
+    public final algebra.imp.Algebra<mathematics.topology.FiniteAlgebraFieldAction> fieldActions;
+    public final algebra.imp.Algebra<mathematics.topology.FiniteAlgebraConnection> fieldConnections;
+    public final algebra.imp.Algebra<mathematics.numbers.FiniteCausalFermionSystem> cfsMeasures;
+    public final algebra.imp.Algebra<mathematics.topology.CCDRBoxFoldGeometry> boxFoldGeometries;
+    public CCDRFinitePathAlgebra(ConcreteMathematics math) {
+        super(carrier("CCDRFinitePath",CCDRFinitePath.class,"Typed finite spacetime/algebra inputs; continuum and coupling unresolved",x->true),math.unit);
+        algebra.imp.Algebra<CCDRFinitePath.Result> result=carrier("CCDRFinitePathResult",CCDRFinitePath.Result.class,"Computed finite ingredients, not an SM derivation",x->x.finiteObservables!=null);
+        unary("analyze",algebra(),result,false,CCDRFinitePath::analyze);
+        unary("finite-operator",algebra(),math.rectangularMatrices.algebra(),true,CCDRFinitePath::finiteOperator);
+        suppliedRGMaps=carrier("SuppliedAffineRGMap",mathematics.topology.CDTRenormalizationGroup.class,"Explicit finite map g'=Ag+b; not inferred from CDT data",x->true);
+        unary("rg-fixed-points",suppliedRGMaps,math.affineSpaces.algebra(),true,mathematics.topology.CDTRenormalizationGroup::fixedPoints);
+        unary("rg-jacobian",suppliedRGMaps,math.rectangularMatrices.algebra(),true,mathematics.topology.CDTRenormalizationGroup::jacobian);
+        binary("rg-step",suppliedRGMaps,math.finiteVectors.algebra(),math.finiteVectors.algebra(),true,mathematics.topology.CDTRenormalizationGroup::step);
+        cdtStripTransfers=carrier("CDTRootedStripTransfer",mathematics.topology.CDTStripTransfer.class,"Specified 1+1 causal-word ensemble, not inferred four-dimensional dynamics",x->true);
+        unary("strip-transfer",cdtStripTransfers,math.rectangularMatrices.algebra(),false,mathematics.topology.CDTStripTransfer::transfer);
+        unary("strip-blocked-transfer",cdtStripTransfers,math.rectangularMatrices.algebra(),false,mathematics.topology.CDTStripTransfer::blockedTransfer);
+        unary("strip-balance-metric",cdtStripTransfers,math.rectangularMatrices.algebra(),false,mathematics.topology.CDTStripTransfer::balanceMetric);
+        unary("strip-row-tails",cdtStripTransfers,math.rectangularMatrices.algebra(),false,mathematics.topology.CDTStripTransfer::rowTails);
+        unary("strip-two-step-tail-bounds",cdtStripTransfers,math.rectangularMatrices.algebra(),true,mathematics.topology.CDTStripTransfer::twoStepTailBounds);
+        unary("strip-one-coupling-residual",cdtStripTransfers,math.rationals.algebra(),true,mathematics.topology.CDTStripTransfer::oneCouplingResidual);
+        cstIncidence=carrier("CSTIncidenceCalculus",mathematics.topology.CSTIncidenceCalculus.class,"Exact finite order incidence and Mobius inverse; no continuum assertion",x->true);
+        unary("cst-zeta",cstIncidence,math.rectangularMatrices.algebra(),false,mathematics.topology.CSTIncidenceCalculus::zeta);
+        unary("cst-mobius",cstIncidence,math.rectangularMatrices.algebra(),false,mathematics.topology.CSTIncidenceCalculus::mobius);
+        cfsOperatorVariations=carrier("CFSOperatorVariation",mathematics.topology.CFSCausalActionVariation.class,"Simultaneous exact jets: legacy two-sided smooth chart or explicit right affine germs at spectral/rank/weight boundaries; no minimum inferred",x->true);
+        unary("cfs-operator-first-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::firstDerivative);
+        unary("cfs-operator-second-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::secondDerivative);
+        unary("cfs-boundedness-first-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::boundednessFirstDerivative);
+        unary("cfs-boundedness-second-variation",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::boundednessSecondDerivative);
+        unary("cfs-volume-first-variation",cfsOperatorVariations,math.rationals.algebra(),false,mathematics.topology.CFSCausalActionVariation::volumeFirstDerivative);
+        unary("cfs-trace-first-variation",cfsOperatorVariations,math.rationals.algebra(),false,mathematics.topology.CFSCausalActionVariation::traceFirstDerivative);
+        unary("cfs-trace-second-variation",cfsOperatorVariations,math.rationals.algebra(),false,mathematics.topology.CFSCausalActionVariation::traceSecondDerivative);
+        unary("cfs-right-functional-polynomials",cfsOperatorVariations,math.rectangularMatrices.algebra(),true,mathematics.topology.CFSCausalActionVariation::rightFunctionalPolynomials);
+        unary("cfs-right-admissible-radius",cfsOperatorVariations,math.rationals.algebra(),true,mathematics.topology.CFSCausalActionVariation::rightAdmissibleRadius);
+        binary("cfs-right-constraint-feasible",cfsOperatorVariations,math.rationals.algebra(),math.booleans.algebra(),true,mathematics.topology.CFSCausalActionVariation::rightConstraintFeasible);
+        cfsConstraints=carrier("CFSConstraintAnalysis",mathematics.topology.CFSConstraintAnalysis.class,"Positive fixed-cardinality smooth n=1 chart; exact constrained diagnostics, not a vacuum solver",x->true);
+        unary("cfs-constraint-gradients",cfsConstraints,math.rectangularMatrices.algebra(),false,mathematics.topology.CFSConstraintAnalysis::gradients);
+        unary("cfs-constraint-jacobian",cfsConstraints,math.rectangularMatrices.algebra(),false,mathematics.topology.CFSConstraintAnalysis::constraintJacobian);
+        unary("cfs-tangent-projector",cfsConstraints,math.rectangularMatrices.algebra(),false,mathematics.topology.CFSConstraintAnalysis::tangentProjector);
+        unary("cfs-descent-direction",cfsConstraints,math.finiteVectors.algebra(),false,mathematics.topology.CFSConstraintAnalysis::descentDirection);
+        unary("cfs-stationary-multipliers",cfsConstraints,math.affineSpaces.algebra(),false,mathematics.topology.CFSConstraintAnalysis::stationaryMultipliers);
+        unary("cfs-constraint-regular",cfsConstraints,math.booleans.algebra(),false,mathematics.topology.CFSConstraintAnalysis::regular);
+        unaryFlat("cfs-tangent-basis",cfsConstraints,math.finiteVectors.algebra(),false,mathematics.topology.CFSConstraintAnalysis::tangentBasis);
+        binary("cfs-kkt-multiplier",cfsConstraints,math.finiteVectors.algebra(),math.booleans.algebra(),true,mathematics.topology.CFSConstraintAnalysis::kktMultiplier);
+        binary("cfs-lagrangian-hessian",cfsConstraints,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.CFSConstraintAnalysis::lagrangianHessian);
+        fieldActions=carrier("FiniteAlgebraFieldAction",mathematics.topology.FiniteAlgebraFieldAction.class,"Weak scalar tensor action on actual octonion or Dixon-Z2 fields; not an internal gauge derivation",x->true);
+        unary("field-action-kernel",fieldActions,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraFieldAction::kernel);
+        unary("field-action-leibniz-residuals",fieldActions,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraFieldAction::leibnizUnitResiduals);
+        unary("field-action-product-residuals",fieldActions,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraFieldAction::multiplicativeUnitResiduals);
+        unary("field-action-unit-preserved",fieldActions,math.booleans.algebra(),false,mathematics.topology.FiniteAlgebraFieldAction::preservesUnit);
+        unary("field-action-metric-skew-residual",fieldActions,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraFieldAction::metricSkewResidual);
+        binary("field-action-apply",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::apply);
+        binary("field-action-linear-descent",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::inducedKernel);
+        binary("field-action-with-kernel",fieldActions,math.rectangularMatrices.algebra(),fieldActions,true,mathematics.topology.FiniteAlgebraFieldAction::withKernel);
+        fieldConnections=carrier("FiniteAlgebraConnection",mathematics.topology.FiniteAlgebraConnection.class,"Scalar-base graph connection on actual fibres; supplied GL links, separately checked product compatibility; no physical gauge selection",x->true);
+        unary("field-flat-connection",fieldActions,fieldConnections,false,mathematics.topology.FiniteAlgebraConnection::new);
+        unary("connection-incidence",fieldConnections,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraConnection::incidence);
+        unary("connection-matrix",fieldConnections,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraConnection::matrix);
+        unary("connection-octonion-parallel-imaginary-projector",fieldConnections,math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraConnection::octonionParallelImaginaryProjector);
+        unary("connection-links",fieldConnections,math.rectangularMatrices.algebra(),false,mathematics.topology.FiniteAlgebraConnection::linkTable);
+        unary("connection-product-compatible",fieldConnections,math.booleans.algebra(),false,mathematics.topology.FiniteAlgebraConnection::productCompatible);
+        binary("connection-apply",fieldConnections,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraConnection::apply);
+        binary("connection-with-links",fieldConnections,math.rectangularMatrices.algebra(),fieldConnections,true,mathematics.topology.FiniteAlgebraConnection::withLinks);
+        binary("connection-gauge-transform",fieldConnections,math.rectangularMatrices.algebra(),fieldConnections,true,mathematics.topology.FiniteAlgebraConnection::gaugeTransform);
+        binary("connection-coordinate-energy",fieldConnections,math.rectangularMatrices.algebra(),math.rationals.algebra(),true,mathematics.topology.FiniteAlgebraConnection::coordinateEnergy);
+        binary("connection-triangle-curvature",fieldConnections,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraConnection::triangleCurvature);
+        cfsMeasures=carrier("FiniteCFSMeasure",mathematics.numbers.FiniteCausalFermionSystem.class,"Actual finite rational-Hermitian n=1 measure; legacy real chart explicit, no physical vacuum selection",x->true);
+        unary("cfs-rank-one-moments",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::rankOneMomentCertificate);
+        binary("cfs-rank-one-supporting-potential",cfsMeasures,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::rankOneSupportingPotential);
+        unary("cfs-rank-one-minimum",math.finiteVectors.algebra(),cfsMeasures,true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply Vec(Q) [volume,integrated trace]");
+            return mathematics.numbers.FiniteCausalFermionSystem.rankOneMinimum(v.get(0),v.get(1));
+        });
+        unary("cfs-from-pauli-table",math.rectangularMatrices.algebra(),cfsMeasures,true,mathematics.numbers.FiniteCausalFermionSystem::fromPauliTable);
+        unary("cfs-pauli-table",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::pauliTable);
+        unary("cfs-hermitian-coercivity-certificate",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianCoercivityCertificate);
+        unary("cfs-hermitian-boundedness-certificate",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianBoundednessCertificate);
+        unary("cfs-hermitian-moment-cone",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMomentConeCertificate);
+        unary("cfs-hermitian-weight-hessian",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightHessian);
+        binary("cfs-hermitian-sphere-rotate",cfsMeasures,math.finiteVectors.algebra(),cfsMeasures,true,mathematics.numbers.FiniteCausalFermionSystem::hermitianSphereRotate);
+        unary("cfs-hermitian-sphere-rotation-jets",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianSphereRotationJets);
+        unary("cfs-fixed-moment-weight-descent",cfsMeasures,math.finiteVectors.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianFixedMomentWeightDescent);
+        unary("cfs-fixed-moment-descent-certificate",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianFixedMomentDescentCertificate);
+        binary("cfs-hermitian-weight-jet",cfsMeasures,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightJet);
+        binary("cfs-hermitian-insertion-potentials",cfsMeasures,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianInsertionPotentials);
+        binary("cfs-hermitian-weight-kkt",cfsMeasures,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianWeightKktResiduals);
+        unary("conditional-generation-anomalies",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.StandardModelGaugeModule::conditionalGenerationAnomalies);
+        unary("conditional-linear-anomaly-charges",math.finiteVectors.algebra(),math.finiteVectors.algebra(),true,mathematics.numbers.StandardModelGaugeModule::conditionalLinearAnomalyCharges);
+        binary("semisimple-restricted-anomaly-coefficients",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleRestrictedAnomalyCoefficients);
+        binary("semisimple-inner-one-form-basis",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleInnerOneFormBasis);
+        binary("semisimple-odd-scalar-channels",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleOddScalarChannels);
+        binary("conditional-seesaw-schur",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.StandardModelYukawaSector::seesawSchurComplement);
+        unary("cfs-hermitian-spin-projectors",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianSpinProjectors);
+        unary("cfs-hermitian-triple-traces",cfsMeasures,math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::hermitianTripleTraceTable);
+        binary("field-native-commutator-potential",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeCommutatorPotential);
+        binary("field-native-anticommutator-potential",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeAnticommutatorPotential);
+        binary("field-native-involution-defects",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeInvolutionDefects(field));
+        binary("field-native-hermitian-projection",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeHermitianProjection(field));
+        binary("field-native-null-product-certificate",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeNullProductCertificate(field));
+        binary("field-native-hermitian-anticommutator-potential",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeHermitianAnticommutatorPotential(field));
+        binary("field-native-involution-certificate",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeInvolutionCertificate(field));
+        binary("field-native-adjoint-certificate",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeAdjointCertificate(field));
+        binary("field-native-trace-form-certificate",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeTraceFormCertificate(field));
+        binary("field-native-uniform-measure-energies",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,(action,field)->action.nativeUniformMeasureEnergies(field));
+        unary("carrier-anticommutation-graph",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::anticommutationGraph);
+        unary("carrier-clifford-system-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::cliffordSystemCertificate);
+        unary("carrier-spin-centraliser-profile",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::spinCentraliserProfile);
+        unary("carrier-native-moment-energy-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeMomentEnergyCertificate);
+        unary("carrier-spin-right-complex-compatibility-form",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::spinRightComplexCompatibilityForm);
+        unary("carrier-odd-clifford-volume-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::oddCliffordVolumeCertificate);
+        unary("carrier-spin-vector-centre-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::spinVectorCentreCertificate);
+        unary("dixon-extended-clifford-frame",math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonExtendedCliffordFrame);
+        unary("dixon-extended-clifford-certificate",math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonExtendedCliffordCertificate);
+        unary("dixon-extended-spin-profile",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonExtendedSpinProfile);
+        unary("dixon-clifford-nucleus-boost",math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonCliffordBoost);
+        unary("octonion-left-spin-centraliser-profile",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionLeftSpinCentraliserProfile);
+        unary("octonion-full-orthogonal-centraliser-profile",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionFullOrthogonalCentraliserProfile);
+        unary("octonion-spin-transport-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionSpinTransportCertificate);
+        unary("octonion-colour-weak-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionColourWeakCertificate);
+        unary("octonion-cdt-chiral-kernel-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<11) throw mathematics.core.MathFailure.invalid("Supply [u_0..u_7, periodic 0/1, layer sizes...]");
+            Rational[] u=new Rational[8]; for(int k=0;k<8;k++) u[k]=v.get(k);
+            int[] layers=new int[v.dimension()-9];
+            for(int k=0;k<layers.length;k++) { Rational x=v.get(9+k); if(!x.denominator().equals(java.math.BigInteger.ONE)) throw mathematics.core.MathFailure.invalid("Integer layer sizes required"); layers[k]=x.numerator().intValueExact(); }
+            Rational flag=v.get(8); if(!flag.equals(Rational.ZERO) && !flag.equals(Rational.ONE)) throw mathematics.core.MathFailure.invalid("Periodic flag must be 0 or 1");
+            mathematics.topology.FiniteCausalTriangulation t=flag.equals(Rational.ONE)?mathematics.topology.FiniteCausalTriangulation.fromPeriodicLayers(layers):mathematics.topology.FiniteCausalTriangulation.fromLayers(layers);
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionChiralKernelCertificate(t,new mathematics.linear.RationalVector(u));
+        });
+        unary("octonion-cdt-twisted-chiral-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<11) throw mathematics.core.MathFailure.invalid("Supply [u_0..u_7, periodic 0/1, layer sizes...]");
+            Rational[] u=new Rational[8]; for(int k=0;k<8;k++) u[k]=v.get(k);
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionTwistedChiralIndexCertificate(task114Strip(v,8),new mathematics.linear.RationalVector(u));
+        });
+        unary("cdt-on-site-index-law",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<6) throw mathematics.core.MathFailure.invalid("Supply [m0,m1,m2, periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOnSiteIndexLaw(task114Strip(v,3),task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)));
+        });
+        unary("cfs-hermitian-mirror-certificate",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMirrorCertificate);
+        unary("cst-order-complex-chain-counts",math.rectangularMatrices.algebra(),math.finiteVectors.algebra(),true,m->{
+            long[] c=task117Order(m).orderComplexChainCounts();
+            Rational[] out=new Rational[c.length]; for(int k=0;k<c.length;k++) out[k]=Rational.of(c[k]);
+            return new mathematics.linear.RationalVector(out);
+        });
+        unary("cst-two-dimensional-order-betti",math.rectangularMatrices.algebra(),math.finiteVectors.algebra(),true,v->{
+            if(v.rows()!=1) throw mathematics.core.MathFailure.invalid("Supply the permutation as one row");
+            int[] p=new int[v.columns()]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(0,k));
+            int[] b=mathematics.topology.FiniteCausalSet.twoDimensionalOrder(p).orderComplexBettiNumbers();
+            Rational[] out=new Rational[b.length]; for(int k=0;k<b.length;k++) out[k]=Rational.of(b[k]);
+            return new mathematics.linear.RationalVector(out);
+        });
+        unary("field-kinetic-multiplicity-certificate",fieldActions,math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::kineticMultiplicityCertificate);
+        unary("dixon-nine-frame-kkt-certificate",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonNineFrameKktCertificate());
+        unary("cst-order-complex-betti",math.rectangularMatrices.algebra(),math.finiteVectors.algebra(),true,m->{
+            if(m.rows()!=m.columns()) throw mathematics.core.MathFailure.invalid("Square strict-order 0/1 matrix required");
+            java.util.List<int[]> pairs=new java.util.ArrayList<>();
+            for(int i=0;i<m.rows();i++) for(int j=0;j<m.columns();j++) {
+                Rational x=m.get(i,j); if(x.equals(Rational.ONE)) pairs.add(new int[]{i,j}); else if(x.signum()!=0) throw mathematics.core.MathFailure.invalid("Entries must be 0 or 1");
+            }
+            int[] b=mathematics.topology.FiniteCausalSet.fromStrictRelations(m.rows(),pairs.toArray(new int[0][])).orderComplexBettiNumbers();
+            Rational[] out=new Rational[b.length]; for(int k=0;k<b.length;k++) out[k]=Rational.of(b[k]);
+            return new mathematics.linear.RationalVector(out);
+        });
+        unary("dixon-nine-frame-second-order-certificate",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonNineFrameSecondOrderCertificate());
+        unary("cdt-kahler-dirac-chirality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtKahlerDiracChiralityCertificate(task114Strip(v,0));
+        });
+        unary("octonion-complex-structure-pencil",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionComplexStructurePencil);
+        unary("cst-random-order-euler-moments",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [N_max]");
+            return mathematics.topology.FiniteCausalSet.randomOrderEulerMoments(task114Int(v.get(0)));
+        });
+        unary("cfs-hermitian-chirality-certificate",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianChiralityCertificate);
+        unary("pachner-index-law",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [d]");
+            return mathematics.topology.FiniteAlgebraFieldAction.pachnerIndexLaw(task114Int(v.get(0)));
+        });
+        // Session 16 (Tasks123-145)
+        unary("cdt-doubled-hodge-kahler-dirac-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtDoubledHodgeKahlerDiracCertificate(task114Strip(v,0));
+        });
+        unary("cdt-gauged-overlap-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<6) throw mathematics.core.MathFailure.invalid("Supply [m, q, s, periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtGaugedOverlapIndexCertificate(task114Strip(v,3),v.get(0),task114Int(v.get(1)),task114Int(v.get(2)));
+        });
+        unary("cdt-foliated-move-index-law",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [d]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtFoliatedMoveIndexLaw(task114Int(v.get(0)));
+        });
+        unary("cdt-typed-fibre-index",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<8) throw mathematics.core.MathFailure.invalid("Supply [m_v,m_s,m_t,m21,m12, periodic 0/1, layer sizes...]");
+            Rational[] m=new Rational[5]; for(int k=0;k<5;k++) m[k]=v.get(k);
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtTypedFibreIndex(task114Strip(v,5),new mathematics.linear.RationalVector(m));
+        });
+        unary("cdt-range-chirality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<4) throw mathematics.core.MathFailure.invalid("Supply [r, periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtRangeChiralityCertificate(task114Strip(v,1),task114Int(v.get(0)));
+        });
+        unary("cdt-gauged-wilson-trace-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<5) throw mathematics.core.MathFailure.invalid("Supply [q, s, periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtGaugedWilsonTraceCertificate(task114Strip(v,2),task114Int(v.get(0)),task114Int(v.get(1)));
+        });
+        unary("octonion-colour-centraliser-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [copies]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionColourCentraliserCertificate(task114Int(v.get(0)));
+        });
+        unary("cst-pauli-jordan-pfaffian-distribution",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [N_max]");
+            return mathematics.topology.FiniteCausalSet.pauliJordanPfaffianDistribution(task114Int(v.get(0)));
+        });
+        unary("cfs-hermitian-mirror-energy-gap",cfsMeasures,math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::hermitianMirrorEnergyGap);
+        // Session 17 (Tasks161-196)
+        unary("cdt-foliated-move-law-general",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [d]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtFoliatedMoveLawGeneral(task114Int(v.get(0)));
+        });
+        unary("simplicial-wilson-trace-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [d, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.simplicialWilsonTraceCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
+        });
+        unary("cdt-doubled-grading-trace-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [periodic 0/1, layer sizes...]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtDoubledGradingTraceCertificate(task114Strip(v,0));
+        });
+        unary("octonion-colour-commutant-module-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [module 0|1]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionColourCommutantModuleCertificate(task114Int(v.get(0)));
+        });
+        unary("octonion-left-multiplication-trace-law",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,
+            mathematics.topology.FiniteAlgebraFieldAction::octonionLeftMultiplicationTraceLaw);
+        // Session 18 (Tasks197-241)
+        unary("cdt-wilson-overlap-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [L, Q, q, mode 0|1, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtWilsonOverlapIndexCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("wilson-ordering-average-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0..5]");
+            return mathematics.topology.FiniteAlgebraFieldAction.wilsonOrderingAverageCertificate(task114Int(v.get(0)));
+        });
+        unary("cdt-foliated-move-rank-theorem",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [d]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtFoliatedMoveRankTheorem(task114Int(v.get(0)));
+        });
+        unary("octonion-colour-su2-representation-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1 || task114Int(v.get(0))!=1) throw mathematics.core.MathFailure.invalid("Supply [1] (module so(8) minus g2)");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionColourSu2RepresentationCertificate();
+        });
+        unary("cst-two-order-pfaffian-modular-census",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [N]");
+            return mathematics.topology.FiniteCausalSet.pauliJordanModularCensus(task114Int(v.get(0)));
+        });
+        unary("cst-u1-gauged-pauli-jordan-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [seed, steps, permutation...]");
+            int[] p=new int[v.dimension()-2]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+2));
+            return mathematics.topology.FiniteCausalSet.u1GaugedPauliJordanCertificate(p,task114Int(v.get(0)),task114Int(v.get(1)));
+        });
+        // Session 19 (Tasks242-305)
+        unary("cdt-overlap-exact-charge-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [L, Q, q, mode 0|1|2, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapExactChargeCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("cdt-overlap-sign-enclosure-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=4) throw mathematics.core.MathFailure.invalid("Supply [L, Q, mode 0|1, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapSignEnclosureCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)));
+        });
+        unary("cdt-overlap-4d-exact-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=7) throw mathematics.core.MathFailure.invalid("Supply [L0, L1, L2, L3, Q12, Q34, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlap4dExactIndexCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)),task114Int(v.get(5)),task114Int(v.get(6)));
+        });
+        unary("cubical-simplicial-kahler-dirac-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [L]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cubicalSimplicialKahlerDiracCertificate(task114Int(v.get(0)));
+        });
+        unary("octonion-chiral-module-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0 (with nu_R) | 1 (without nu_R)]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionChiralModuleCertificate(task114Int(v.get(0)));
+        });
+        // Session 20 (Tasks306-439)
+        unary("cdt-simplicial-frame-overlap-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<6) throw mathematics.core.MathFailure.invalid("Supply [shape 0|1, Q, sector 0..4, seed, layer sizes... (>= 2 layers)]");
+            int[] layers=new int[v.dimension()-4]; for(int k=0;k<layers.length;k++) layers[k]=task114Int(v.get(k+4));
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtSimplicialFrameOverlapCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),layers);
+        });
+        unary("octonion-selection-chirality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionSelectionChiralityCertificate(task114Int(v.get(0)));
+        });
+        unary("cdt-overlap-admissibility-bound-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [L, Q, mode 0|1, perturbation denominator, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapAdmissibilityBoundCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("cst-sun-fibre-parity-wall-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [seed, permutation...]");
+            int[] p=new int[v.dimension()-1]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+1));
+            return mathematics.topology.FiniteAlgebraFieldAction.cstSunFibreParityWallCertificate(p,task114Int(v.get(0)));
+        });
+        unary("cfs-split-spin-two-mirror-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [seed, samples]");
+            return mathematics.numbers.FiniteCausalFermionSystem.splitSpinTwoMirrorCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
+        });
+        unary("two-tier-crossed-derivation-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.twoTierCrossedDerivationCertificate(task114Int(v.get(0)));
+        });
+        unary("cfs-timelike-comparability-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()%3!=0 || v.dimension()<6 || v.dimension()>18) throw mathematics.core.MathFailure.invalid("Supply [a,b,d] for 2..6 real 2x2 operators");
+            java.util.List<Rational> e=new java.util.ArrayList<>(); for(int k=0;k<v.dimension();k++) e.add(v.get(k));
+            return mathematics.numbers.FiniteCausalFermionSystem.cfsTimelikeComparabilityCertificate(e);
+        });
+        // Session 21 (Tasks440-713)
+        unary("octonion-complex-structure-selection-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionComplexStructureSelectionCertificate(task114Int(v.get(0)));
+        });
+        unary("octonion-chiral-protection-hypercharge-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionChiralProtectionHyperchargeCertificate(task114Int(v.get(0)));
+        });
+        unary("cdt-overlap-pairwise-admissibility-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [d 2|4, L, N 1|2, den, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapPairwiseAdmissibilityCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("two-tier-full-derivation-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.twoTierFullDerivationCertificate(task114Int(v.get(0)));
+        });
+        unary("cst-chirality-grading-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<3) throw mathematics.core.MathFailure.invalid("Supply [seed, permutation...]");
+            int[] p=new int[v.dimension()-1]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+1));
+            return mathematics.topology.FiniteAlgebraFieldAction.cstChiralityGradingCertificate(p,task114Int(v.get(0)));
+        });
+        unary("cfs-conjugation-orientation-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [seed, samples]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cfsConjugationOrientationCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
+        });
+        // Session 22 (Tasks714+)
+        unary("octonion-bimodule-order-zero-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionBimoduleOrderZeroCertificate(task114Int(v.get(0)));
+        });
+        unary("anomaly-global-form-neutral-singlet-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.anomalyGlobalFormNeutralSingletCertificate(task114Int(v.get(0)));
+        });
+        unary("cdt-overlap-sharp-constant-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=4) throw mathematics.core.MathFailure.invalid("Supply [L 3|4, Q 0..2, den, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtOverlapSharpConstantCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)));
+        });
+        unary("generation-triality-no-go-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.generationTrialityNoGoCertificate(task114Int(v.get(0)));
+        });
+        unary("complex-octonion-clifford-h1-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [variant 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.complexOctonionCliffordH1Certificate(task114Int(v.get(0)));
+        });
+        unary("cst-gauged-pauli-jordan-support-theorem",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()<2) throw mathematics.core.MathFailure.invalid("Supply [seed, permutation...]");
+            int[] p=new int[v.dimension()-1]; for(int k=0;k<p.length;k++) p[k]=task114Int(v.get(k+1));
+            return mathematics.topology.FiniteCausalSet.gaugedPauliJordanSupportTheorem(p,task114Int(v.get(0)));
+        });
+        unary("dixon-hermitian-clique-profile",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.dixonHermitianCliqueProfile());
+        binary("field-native-order-three-automorphism",fieldActions,math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeOrderThreeAutomorphism);
+        unary("finite-z2-gft-closure-projector",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.topology.FiniteAlgebraFieldAction.z2RankThreeClosureProjector());
+        unary("finite-z2-gft-quartic-frg",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::z2QuarticFrgJet);
+        unary("finite-z2-gft-sextic-frg",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::z2SexticFrgJet);
+        unary("semisimple-chiral-anomaly-coefficients",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleChiralAnomalyCoefficients);
+        unary("semisimple-chiral-intersection",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleChiralIntersection);
+        unary("semisimple-graded-first-order-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleGradedFirstOrderCertificate);
+        binary("semisimple-graded-first-order-projection",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleGradedFirstOrderProjection);
+        unary("semisimple-bimodule-gauge-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleBimoduleGaugeCertificate);
+        binary("semisimple-bimodule-first-order-projection",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleBimoduleFirstOrderProjection);
+        binary("semisimple-bimodule-first-order-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::semisimpleBimoduleFirstOrderCertificate);
+        unary("regular-bimodule-first-order-factors",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::regularBimoduleFirstOrderFactors);
+        unary("regular-bimodule-first-order-projection",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::regularBimoduleFirstOrderProjection);
+        unary("conditional-majorana-charge-residual",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.StandardModelYukawaSector::majoranaChargeResidual);
+        unary("conditional-majorana-charge-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.StandardModelYukawaSector::majoranaChargeCertificate);
+        unary("conditional-two-point-dirac",math.complexRationals.algebra(),math.rectangularMatrices.algebra(),false,mathematics.numbers.FiniteDiracSpectralAction::twoPointDirac);
+        unary("conditional-two-point-spectral-certificate",math.complexRationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::twoPointSpectralCertificate);
+        unary("conditional-two-point-real-structure",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.numbers.FiniteDiracSpectralAction.twoPointRealStructure());
+        unary("conditional-two-point-grading",math.unit,math.rectangularMatrices.algebra(),false,ignored->mathematics.numbers.FiniteDiracSpectralAction.twoPointGrading());
+        unary("cfs-hermitian-action",cfsMeasures,math.rationals.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::action);
+        unary("cfs-hermitian-boundedness",cfsMeasures,math.rationals.algebra(),false,mathematics.numbers.FiniteCausalFermionSystem::boundednessFunctional);
+        unary("cfs-hermitian-rank-one-minimum",math.finiteVectors.algebra(),cfsMeasures,true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [V,T]");
+            return mathematics.numbers.FiniteCausalFermionSystem.hermitianRankOneMinimum(v.get(0),v.get(1));
+        });
+        unary("cfs-cyclic-shell",math.finiteVectors.algebra(),cfsMeasures,true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [V,T,q]");
+            return mathematics.numbers.FiniteCausalFermionSystem.cyclicShellMeasure(v.get(0),v.get(1),v.get(2));
+        });
+        unary("cfs-cyclic-shell-curve",math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteCausalFermionSystem::cyclicShellCurve);
+        unary("cfs-mixed-rank-one-shell",math.finiteVectors.algebra(),cfsMeasures,true,v->{
+            if(v.dimension()!=4) throw mathematics.core.MathFailure.invalid("Supply [V,T,q,epsilon]");
+            return mathematics.numbers.FiniteCausalFermionSystem.mixedRankOneShellMeasure(v.get(0),v.get(1),v.get(2),v.get(3));
+        });
+        unary("finite-dirac-fluctuation-adjoint-defect",math.rationals.algebra(),math.rationals.algebra(),false,phi->mathematics.numbers.FiniteSpectralActionAudit.model().fluctuationSelfAdjointDefect(phi));
+        unary("semisimple-odd-intertwiner-rank",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::semisimpleOddIntertwinerRank);
+        unary("semisimple-commuting-right-actions",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::semisimpleCommutingRightActions);
+        unary("six-sector-anomaly-polynomial",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::sixSectorAnomalyPolynomial);
+        unary("six-sector-continuous-kernel",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::sixSectorContinuousKernel);
+        unary("octonion-opposite-clifford-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.octonionOppositeCliffordCertificate(task114Int(v.get(0)));
+        });
+        unary("labelled-skew-order",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::labelledSkewOrder);
+        unary("cdt-simplex-vertex-gram",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [kind 41|32, vertex 0..4, timelike squared length]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtSimplexVertexGram(task114Int(v.get(0)),task114Int(v.get(1)),v.get(2));
+        });
+        unary("cdt-octonion-vertex-fibre-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::cdtOctonionVertexFibreCertificate);
+        unary("pati-salam-majorana-stabilizer-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::patiSalamMajoranaStabilizerCertificate);
+        unary("dixon-colour-conjugate-completion-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=2) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd octonion unit 4..7, quaternion unit 1..3]");
+            return mathematics.topology.FiniteAlgebraFieldAction.dixonColourConjugateCompletionCertificate(task114Int(v.get(0)),task114Int(v.get(1)));
+        });
+        unary("cdt-foliation-compact-real-form-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [kind 41|32, vertex 0..4, timelike squared length]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtFoliationCompactRealFormCertificate(task114Int(v.get(0)),task114Int(v.get(1)),v.get(2));
+        });
+        unary("majorana-first-order-subalgebra-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::majoranaFirstOrderSubalgebraCertificate);
+        unary("connes-order-zero-representation-classification",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [mode 0 (M2+M2) | 1 (H+H)]");
+            return mathematics.topology.FiniteAlgebraFieldAction.connesOrderZeroRepresentationClassification(task114Int(v.get(0)));
+        });
+        unary("native-hypercharge-unimodularity-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [mode 0 (W_U) | 1 (W_Q)]");
+            return mathematics.topology.FiniteAlgebraFieldAction.nativeHyperchargeUnimodularityCertificate(task114Int(v.get(0)));
+        });
+        unary("octonion-unit-selector-orbit-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionUnitSelectorOrbitCertificate);
+        unary("cdt-layered-sphere-circle-euler-index",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [number of time slices k, 3..8]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtLayeredSphereCircleEulerIndex(task114Int(v.get(0)));
+        });
+        unary("cdt-quaternionic-structure-full-carrier-audit",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [kind 41|32, vertex 0..4, timelike squared length < 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtQuaternionicStructureFullCarrierAudit(task114Int(v.get(0)),task114Int(v.get(1)),v.get(2));
+        });
+        unary("majorana-first-order-goursat-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::majoranaFirstOrderGoursatCertificate);
+        unary("higgs-yukawa-fluctuation-rank-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::higgsYukawaFluctuationRankCertificate);
+        unary("dixon-module-axiom-commutant-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd octonion unit 4..7]");
+            return mathematics.topology.FiniteAlgebraFieldAction.dixonModuleAxiomCommutantCertificate(task114Int(v.get(0)));
+        });
+        // Session 27 (T785, T789, T790, T820)
+        unary("two-tier-dixon-real-structure-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd octonion unit 4..7]");
+            return mathematics.topology.FiniteAlgebraFieldAction.twoTierDixonRealStructureCertificate(task114Int(v.get(0)));
+        });
+        unary("dixon-hahn-completion-commutant-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd unit 4..7, twist mode 0..2, window 1..64]");
+            return mathematics.topology.FiniteAlgebraFieldAction.dixonHahnCompletionCommutantCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)));
+        });
+        unary("simplicial-euler-overlap-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [surface 0..2, seed, roughness -1|0|>=2, mass>0, wilson 0|1]");
+            return mathematics.topology.FiniteAlgebraFieldAction.simplicialEulerOverlapIndexCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),v.get(3),task114Int(v.get(4)));
+        });
+        unary("cdt-simplex-local-symmetry-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [kind 41|32, vertex 0..4, timelike squared length t2]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtSimplexLocalSymmetryCertificate(task114Int(v.get(0)),task114Int(v.get(1)),v.get(2));
+        });
+        // Session 28 (T826, T836-T839, T842)
+        unary("octonion-defect-holonomy-centraliser-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionDefectHolonomyCentraliserCertificate);
+        unary("dixon-defect-holonomy-alpha-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=7) throw mathematics.core.MathFailure.invalid("Supply 7 imaginary octonion coordinates u' with |u'|^2 = 3 r^2");
+            return mathematics.topology.FiniteAlgebraFieldAction.dixonDefectHolonomyAlphaCertificate(v);
+        });
+        unary("oriented-fold-chiral-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [L 1..48, eps1 +-1, eps2 0|+-1, walls 0..L, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.orientedFoldChiralIndexCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("cst-link-fibre-naturality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::cstLinkFibreNaturalityCertificate);
+        // Session 29 (T848 A_hol classification, T849 fibre functional, T851)
+        unary("g2-patch-holonomy-functor-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::g2PatchHolonomyFunctorCertificate);
+        unary("simplicial-canonical-monodromy-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::simplicialCanonicalMonodromyCertificate);
+        unary("fibre-functional-invariance-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::fibreFunctionalInvarianceCertificate);
+        // Session 30 (T861 S_sol from (V,g,or); T862 SU(3)_n global group; T863 all graded Dixon lifts; T865-T867; T874 crystal bridge)
+        unary("soldered-octonion-structure-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::solderedOctonionStructureCertificate);
+        unary("dixon-graded-lift-classification-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonGradedLiftClassificationCertificate);
+        // Session 31 (T876 native carrier chirality; T878/T891-T893 Two-Tier module escape)
+        unary("native-carrier-chirality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeCarrierChiralityCertificate);
+        unary("dixon-module-escape-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonModuleEscapeCertificate);
+        // Session 34 (T879 Clifford chirality exclusion; T880/T894/T895/T897 native gauge algebra and anomalies; T879.P4/T901 Dixon Clifford parity)
+        unary("clifford-chirality-exclusion-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::cliffordChiralityExclusionCertificate);
+        unary("native-gauge-anomaly-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeGaugeAnomalyCertificate);
+        unary("dixon-clifford-parity-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonCliffordParityCertificate);
+        boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
+        unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
+        unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);
+        unary("box-fold-scores",boxFoldGeometries,math.rectangularMatrices.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::scores);
+        unary("box-fold-isotropic-relaxation-scores",boxFoldGeometries,math.finiteVectors.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::isotropicRelaxationScores);
+        unary("box-fold-minimizers",boxFoldGeometries,math.finiteVectors.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::minimizers);
+        binary("box-anisotropic-completion-certificate",boxFoldGeometries,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.CCDRBoxFoldGeometry::anisotropicCompletionCertificate);
+        binary("box-fold-occupancy-comparison",boxFoldGeometries,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.CCDRBoxFoldGeometry::occupancyComparison);
+        law("Each path evaluates its own finite spacetime data and independent algebra input; no spacetime-to-gauge map or continuum limit is inferred.");
+        law("Rooted strip transfer entries count explicit causal words; finite time blocking need not close in the original one-coupling family.");
+        law("Finite causal-set Mobius matrices invert their own order zeta matrices; CFS variations differentiate the actual n=1 action on smooth spectral branches.");
+    }
+    private static int task114Int(Rational x) {
+        if(!x.denominator().equals(java.math.BigInteger.ONE)) throw mathematics.core.MathFailure.invalid("Integer entry required");
+        return x.numerator().intValueExact();
+    }
+    /** [prefix..., periodic 0/1, layer sizes...] with the flag at position offset. */
+    private static mathematics.topology.FiniteCausalTriangulation task114Strip(mathematics.linear.RationalVector v,int offset) {
+        Rational flag=v.get(offset); if(!flag.equals(Rational.ZERO) && !flag.equals(Rational.ONE)) throw mathematics.core.MathFailure.invalid("Periodic flag must be 0 or 1");
+        int[] layers=new int[v.dimension()-offset-1]; for(int k=0;k<layers.length;k++) layers[k]=task114Int(v.get(offset+1+k));
+        return flag.equals(Rational.ONE)?mathematics.topology.FiniteCausalTriangulation.fromPeriodicLayers(layers):mathematics.topology.FiniteCausalTriangulation.fromLayers(layers);
+    }
+    private static mathematics.topology.FiniteCausalSet task117Order(mathematics.linear.RationalMatrix m) {
+        if(m.rows()!=m.columns()) throw mathematics.core.MathFailure.invalid("Square strict-order 0/1 matrix required");
+        java.util.List<int[]> pairs=new java.util.ArrayList<>();
+        for(int i=0;i<m.rows();i++) for(int j=0;j<m.columns();j++) {
+            Rational x=m.get(i,j); if(x.equals(Rational.ONE)) pairs.add(new int[]{i,j}); else if(x.signum()!=0) throw mathematics.core.MathFailure.invalid("Entries must be 0 or 1");
+        }
+        return mathematics.topology.FiniteCausalSet.fromStrictRelations(m.rows(),pairs.toArray(new int[0][]));
+    }
+}

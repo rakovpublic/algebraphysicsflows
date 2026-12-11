@@ -1,0 +1,73 @@
+{
+ "T114.1": {
+  "depends": [
+   "rank-nullity"
+  ],
+  "grade": "P4"
+ },
+ "T114.2": {
+  "depends": [
+   "T114.1",
+   "Schur lemma",
+   "orthogonal on-site G-action"
+  ],
+  "grade": "P4"
+ },
+ "C114.3": {
+  "depends": [
+   "T114.2",
+   "uniform fibre"
+  ],
+  "grade": "P4"
+ },
+ "C114.4": {
+  "depends": [
+   "C114.3",
+   "Dirac convention: D J-linear, [J,Gamma]=0",
+   "SM one-generation content (target, not input)"
+  ],
+  "grade": "P4"
+ },
+ "T115.1": {
+  "depends": [
+   "T114.2",
+   "3F=2E-E_bd",
+   "independent refinement of F and E_bd"
+  ],
+  "grade": "P4"
+ },
+ "T117.1": {
+  "depends": [
+   "Delta(P+Q)=Delta(P)*Delta(Q)"
+  ],
+  "grade": "P4"
+ },
+ "T117.2": {
+  "depends": [
+   "linearity of expectation",
+   "P(j-subset increasing)=1/j!"
+  ],
+  "grade": "P4"
+ },
+ "N117.3": {
+  "depends": [
+   "seeded sampling",
+   "mod-p ranks"
+  ],
+  "grade": "numerical"
+ },
+ "T118.1": {
+  "depends": [
+   "spec(conj xy)=conj spec(xy)",
+   "L depends on |lambda| only"
+  ],
+  "grade": "P4"
+ },
+ "C118.2": {
+  "depends": [
+   "T118.1",
+   "Bloch identity Im tr(xyz)=2 det(v)"
+  ],
+  "grade": "P4/P5"
+ }
+}

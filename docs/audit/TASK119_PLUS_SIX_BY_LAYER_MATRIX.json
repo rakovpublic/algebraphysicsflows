@@ -1,0 +1,96 @@
+{
+ "input_head": "c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015",
+ "columns": [
+  "foundation",
+  "native algebra",
+  "module",
+  "complex structure",
+  "chirality",
+  "gauge group",
+  "Dirac/spectral",
+  "Higgs/Yukawa",
+  "generations",
+  "anomalies",
+  "RG/continuum"
+ ],
+ "matrix": {
+  "P1": {
+   "foundation": "finite 2D CDT strips only; 4D OPEN",
+   "native algebra": "O(Q) native",
+   "module": "fibre 1+3 under su(3) (T120)",
+   "complex structure": "NOT selected: two S^6 families (T120)",
+   "chirality": "OBSTRUCTED for range<=1 strips (T119); Ind=tr Gamma'",
+   "gauge group": "conditional/vector-like (Task112)",
+   "Dirac/spectral": "Kaehler-Dirac finite; continuum OPEN",
+   "Higgs/Yukawa": "OPEN",
+   "generations": "Pachner law: multiplicity chi(M) m0 only",
+   "anomalies": "OPEN (spectrum vector-like)",
+   "RG/continuum": "OPEN"
+  },
+  "P2": {
+   "foundation": "random 2D orders",
+   "native algebra": "O(Q) native",
+   "module": "OPEN",
+   "complex structure": "OPEN",
+   "chirality": "OBSTRUCTED parity; index non-self-averaging (T121)",
+   "gauge group": "OPEN",
+   "Dirac/spectral": "OPEN",
+   "Higgs/Yukawa": "OPEN",
+   "generations": "OPEN",
+   "anomalies": "OPEN",
+   "RG/continuum": "refinement: Var chi diverges (T121)"
+  },
+  "P3": {
+   "foundation": "n=1 CFS measures",
+   "native algebra": "O(Q) native (not coupled)",
+   "module": "OPEN",
+   "complex structure": "OPEN",
+   "chirality": "flat chiral modulus; no energetic SSB (T122)",
+   "gauge group": "OPEN",
+   "Dirac/spectral": "OPEN",
+   "Higgs/Yukawa": "OPEN",
+   "generations": "OPEN",
+   "anomalies": "OPEN",
+   "RG/continuum": "OPEN"
+  },
+  "P4": {
+   "foundation": "finite 2D CDT strips",
+   "native algebra": "Dixon boundary + HMN bulk",
+   "module": "OPEN",
+   "complex structure": "OPEN",
+   "chirality": "carrier-level obstruction T119",
+   "gauge group": "OPEN",
+   "Dirac/spectral": "OPEN",
+   "Higgs/Yukawa": "OPEN",
+   "generations": "OPEN",
+   "anomalies": "OPEN",
+   "RG/continuum": "OPEN"
+  },
+  "P5": {
+   "foundation": "random 2D orders",
+   "native algebra": "Dixon boundary + HMN bulk",
+   "module": "OPEN",
+   "complex structure": "OPEN",
+   "chirality": "order-level T121",
+   "gauge group": "OPEN",
+   "Dirac/spectral": "OPEN",
+   "Higgs/Yukawa": "OPEN",
+   "generations": "OPEN",
+   "anomalies": "OPEN",
+   "RG/continuum": "OPEN"
+  },
+  "P6": {
+   "foundation": "n=1 CFS measures",
+   "native algebra": "Dixon boundary; nine-frame 2nd order PSD (T116)",
+   "module": "OPEN",
+   "complex structure": "OPEN",
+   "chirality": "measure-level T122",
+   "gauge group": "OPEN",
+   "Dirac/spectral": "OPEN",
+   "Higgs/Yukawa": "OPEN",
+   "generations": "OPEN",
+   "anomalies": "OPEN",
+   "RG/continuum": "OPEN"
+  }
+ }
+}

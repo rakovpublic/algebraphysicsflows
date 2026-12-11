@@ -1,0 +1,70 @@
+{
+ "session": 26,
+ "input_head": "affd74188a42c7ca7c574fd5e528fdf97a10ad54",
+ "ci": "No GitHub Actions run for affd741 (commit status pending, 0 statuses); CI not verified.",
+ "toolchain": "Temurin OpenJDK 17.0.21.1 + Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain (JAVA_HOME/PATH exported; not on default PATH)",
+ "baseline_pristine_affd741": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tests": 1678,
+  "suites": 214,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "time": "41:46 min",
+  "note": "fresh clone of affd741; source edits for Session 26 were made in the same directory after its compile phase, so the run reflects pristine compiled classes (214 suites, no Session 26 test)"
+ },
+ "final_working_tree": {
+  "maven": {
+   "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+   "tests": 1683,
+   "suites": 215,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "result": "BUILD SUCCESS",
+   "exit_code": 0,
+   "time": "34:18 min",
+   "new_suite": "Task778PlusSession26Test: 5 tests, 382.7 s"
+  },
+  "python": {
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+   "tests": 354,
+   "result": "OK",
+   "exit_code": 0,
+   "time": "11:18"
+  },
+  "catalog_check": {
+   "command": "python3 tools/sync_native_catalog.py --check",
+   "exit_code": 0,
+   "operations": 2226,
+   "builders": 83
+  },
+  "coverage_check": {
+   "command": "python3 tools/coverage.py --check",
+   "exit_code": 0,
+   "scoped_concepts": 2716
+  },
+  "git_diff_check": {
+   "command": "git diff --check (with git add -N for new files)",
+   "exit_code": 0
+  },
+  "where": "Maven and Python ran on /tmp/s26/final = clone of affd741 + exact Session 26 working-tree delta; every source/test/tool/resource file was byte-compared with the delivered tree after the run (identical). Two documents (SESSION26 report, TASK778 source audit) and this summary/manifest were written afterwards; catalog/coverage/diff checks were rerun on the final tree."
+ },
+ "development_failures": [
+  "Task778PlusSession26Test.task778...: MathFailure 'Incompatible matrix/vector product' (7-dim imaginary-part vector vs 8x8 derivations) -> replaced by s24ColourDerivations(7); targeted rerun 5/5 pass, BUILD SUCCESS"
+ ],
+ "independent_controls": "tools/test_task778_plus_independent.py: 5 tests (T778, T779, T782, T783 exact Fractions; T785 NUMERICAL numpy)",
+ "source_sha256": {
+  "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java": "f739eae71a7948f083f8f4a7f42ae3b16e5db58e491b2955ebd1890cc9c46805",
+  "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java": "7b7f7b0b003a4965d7fafe129064c752cfe08c33afcfc6e69346104074f8ddc4",
+  "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java": "9f74879d5aa8178d651c5a8b8305ff9dacbff899938bcadf6bc9e516977a2596",
+  "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java": "0b9ce9cca4a7c03473f32e901eb8abfa746e432503fc40c9e6dda7d7becb41c9",
+  "groupimp/src/test/java/mathematics/numbers/Task778PlusSession26Test.java": "8ef955710b869fc1582a314ae40ddc9f83e7f17fec2b1357fe4509eedc337e73",
+  "groupimp/src/test/resources/mathematics/concrete-catalog.tsv": "8073805292bdb93e64c5c8fdd7f92d1a91521ee47dc2138bd3592cdb37bfbf60",
+  "mathematics-coverage.json": "1fb4cb9885cb77cedacda186121c72bff14a8d6070742c304e6e1958d84bed29",
+  "tools/session26_controls.py": "bb8c2921c309c3e1baea402c466ee23e856c8c0cd3b2c386a58deb6ecd2f99bc",
+  "tools/sync_native_catalog.py": "9a4b9ed785aed231ada80417f08fa2e1f2ce38f05b5be8d546fc36c54ce8c959",
+  "tools/test_task778_plus_independent.py": "5905f2d37e9a32b66a93e32203c5963557d63762e6c92c1887d80a414862188c"
+ }
+}

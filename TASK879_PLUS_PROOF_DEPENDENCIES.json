@@ -1,0 +1,176 @@
+{
+ "session": 34,
+ "date": "2026-12-11",
+ "input_head": "5e93219387d09b1fdefe1213776c5d57dadea867",
+ "output": "uncommitted working-tree patch against 5e93219 (no commit, no push)",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "nodes": {
+  "S30.T862": "soldered product, H_- lift",
+  "S31.T876.B": "Nuc/centre of A",
+  "S31.T876.D": "Gamma_u weak-blind",
+  "S31.T876.E": "alpha automorphism",
+  "S31.T877": "B-L ray",
+  "S31.T878": "W crossed product",
+  "S31.T891": "H-free modules",
+  "T879.A1": "omega_4=-eps alpha, sp_d",
+  "T879.A2": "colour exclusion",
+  "T879.A3": "J_0 breaks Gamma_u",
+  "T879.B": "super NO_GO",
+  "T879.C": "CE 1,0,2",
+  "T879.D": "categorical NO_GO",
+  "T879.E": "final scoped NO_GO + missing structure",
+  "T880.A": "Der A = 34",
+  "T894": "hypercharge ambiguity, Z6 for B-L",
+  "T895": "vector vs spinor NO_GO",
+  "T896": "Higgs NO_GO",
+  "T897": "anomalies",
+  "T898": "spin^h global Clifford module",
+  "T899": "index topology-dependent",
+  "T901": "Dixon Clifford parity",
+  "T902": "no central extension"
+ },
+ "edges": [
+  {
+   "from": "S30.T862",
+   "to": "T879.A1"
+  },
+  {
+   "from": "S31.T876.E",
+   "to": "T879.A1"
+  },
+  {
+   "from": "T879.A1",
+   "to": "T879.A2"
+  },
+  {
+   "from": "S31.T876.D",
+   "to": "T879.A3"
+  },
+  {
+   "from": "S31.T891",
+   "to": "T879.B"
+  },
+  {
+   "from": "S31.T891",
+   "to": "T879.D"
+  },
+  {
+   "from": "T879.C",
+   "to": "T879.E"
+  },
+  {
+   "from": "T879.A2",
+   "to": "T879.E"
+  },
+  {
+   "from": "T879.A3",
+   "to": "T879.E"
+  },
+  {
+   "from": "T879.B",
+   "to": "T879.E"
+  },
+  {
+   "from": "T879.D",
+   "to": "T879.E"
+  },
+  {
+   "from": "S31.T876.B",
+   "to": "T880.A"
+  },
+  {
+   "from": "T880.A",
+   "to": "T894"
+  },
+  {
+   "from": "S31.T877",
+   "to": "T894"
+  },
+  {
+   "from": "S31.T876.D",
+   "to": "T894"
+  },
+  {
+   "from": "T879.E",
+   "to": "T895"
+  },
+  {
+   "from": "T894",
+   "to": "T895"
+  },
+  {
+   "from": "T879.E",
+   "to": "T896"
+  },
+  {
+   "from": "T894",
+   "to": "T897"
+  },
+  {
+   "from": "T879.C",
+   "to": "T897"
+  },
+  {
+   "from": "T879.A1",
+   "to": "T898"
+  },
+  {
+   "from": "T898",
+   "to": "T899"
+  },
+  {
+   "from": "S31.T878",
+   "to": "T901"
+  },
+  {
+   "from": "T879.A1",
+   "to": "T901"
+  },
+  {
+   "from": "T879.C",
+   "to": "T902"
+  }
+ ],
+ "paths": {
+  "P1": [
+   "T879.A1",
+   "T879.A2",
+   "T879.A3",
+   "T879.E",
+   "T880.A",
+   "T894",
+   "T895",
+   "T896",
+   "T897",
+   "T898",
+   "T899"
+  ],
+  "P4": [
+   "T901",
+   "T879.B",
+   "T879.D"
+  ],
+  "P2": [
+   "T879.A1 (orientation)"
+  ],
+  "P3": [
+   "T879.A3"
+  ],
+  "P5": [
+   "T901"
+  ],
+  "P6": [
+   "T901"
+  ]
+ },
+ "campaigns": {
+  "31/31b": "not used as derivation input",
+  "32": [
+   "LieSuper",
+   "SemiFreeDGA",
+   "RootSystem"
+  ],
+  "33": "none applied (scope mismatch documented)"
+ }
+}

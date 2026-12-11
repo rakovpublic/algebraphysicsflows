@@ -1,0 +1,330 @@
+{
+  "session": 23,
+  "verification_status": "LOCAL FINAL CHECKS PASSED; CI NOT VERIFIED",
+  "starting_HEAD": "f15b95ceef377cc1d01d3da0138c60a44bd77cfe",
+  "ending_HEAD": "f15b95ceef377cc1d01d3da0138c60a44bd77cfe",
+  "provenance_evidence": "verification/provenance.json",
+  "environment": {
+    "sympy": "1.14.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "platform": "Linux-6.12.119-fly-x86_64-with-glibc2.43",
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "java": "openjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)\nOpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)",
+    "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)\nMaven home: /tmp/ccdr-java-toolchain/maven\nJava version: 17.0.21.1, vendor: Eclipse Adoptium, runtime: /tmp/ccdr-java-toolchain/jdk\nDefault locale: en, platform encoding: UTF-8\nOS name: \"linux\", version: \"6.12.119-fly\", arch: \"amd64\", family: \"unix\"",
+    "OPENBLAS_NUM_THREADS": "1",
+    "maven_project_source_target": "1.8",
+    "implementation_language": "existing Java/Maven; no manual javac substitute"
+  },
+  "required_final_commands": [
+    {
+      "name": "final-maven",
+      "command": [
+        "mvn",
+        "-o",
+        "-B",
+        "-f",
+        "groupimp/pom.xml",
+        "-DargLine=-Xmx2g",
+        "clean",
+        "verify"
+      ],
+      "exit_code": 0,
+      "seconds": 2926.4188356399536
+    },
+    {
+      "name": "final-catalog",
+      "command": [
+        "python3",
+        "tools/sync_native_catalog.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 1.030087947845459
+    },
+    {
+      "name": "final-coverage",
+      "command": [
+        "python3",
+        "tools/coverage.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 48.282400608062744
+    },
+    {
+      "name": "final-diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 22.50160050392151
+    }
+  ],
+  "final_delivered_tree_maven_surefire": {
+    "tests": 1666,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 212
+  },
+  "final_delivered_tree_python": {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tools",
+      "-p",
+      "test_*.py"
+    ],
+    "environment": {
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "exit_code": 0,
+    "seconds": 1906.0378260612488,
+    "observed_test_summary": {
+      "tests": 335,
+      "reported_seconds": 1900.952,
+      "OK": true
+    }
+  },
+  "additional_local_snapshot_maven": {
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-f",
+      "groupimp/pom.xml",
+      "-DargLine=-Xmx2g",
+      "clean",
+      "verify"
+    ],
+    "cwd": "/tmp/session23-target",
+    "exit_code": 0,
+    "seconds": 2053.270043373108,
+    "scope": "hash-identical Java source/resource snapshot; see local-snapshot-identity.json",
+    "surefire_counts": {
+      "tests": 1666,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suites": 212
+    }
+  },
+  "additional_local_snapshot_python": {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tools",
+      "-p",
+      "test_*.py"
+    ],
+    "environment": {
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "cwd": "/tmp/session23-python-full",
+    "exit_code": 0,
+    "seconds": 643.7918031215668,
+    "scope": "full repository snapshot, frozen Java/Python sources hash-identical",
+    "observed_test_summary": {
+      "tests": 335,
+      "reported_seconds": 642.65,
+      "OK": true
+    }
+  },
+  "local_snapshot_identity": [
+    "verification/local-snapshot-identity.json",
+    "verification/local-python-snapshot-identity.json"
+  ],
+  "baseline": {
+    "results": [
+      {
+        "name": "baseline-maven",
+        "command": [
+          "mvn",
+          "-o",
+          "-B",
+          "-f",
+          "groupimp/pom.xml",
+          "-DargLine=-Xmx2g",
+          "clean",
+          "verify"
+        ],
+        "exit_code": 0,
+        "seconds": 1916.5652458667755
+      },
+      {
+        "name": "baseline-python",
+        "command": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools",
+          "-p",
+          "test_*.py"
+        ],
+        "exit_code": -15,
+        "seconds": 1524.3463537693024
+      }
+    ],
+    "maven_surefire": {
+      "tests": 1656,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suites": 211
+    },
+    "python_caveat": "Later discovery saw evolving continuation sources, not pristine baseline, and was deliberately terminated as a duplicate. It is NOT a baseline or final pass."
+  },
+  "targeted_maven": {
+    "command": [
+      "mvn",
+      "-o",
+      "-B",
+      "-f",
+      "/tmp/session23-target/groupimp/pom.xml",
+      "-DargLine=-Xmx2g",
+      "-Dtest=Task719PlusSession23Test,Task714PlusSession22Test",
+      "test"
+    ],
+    "exit_code": 0,
+    "seconds": 24.575435638427734,
+    "scope": "scratch exact source snapshot to avoid concurrent target writes"
+  },
+  "targeted_maven_observed_tests": 15,
+  "targeted_independent_python": {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tools",
+      "-p",
+      "test_task719_plus_independent.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "seconds": 325.8610188961029
+  },
+  "targeted_python_caveat": "Earlier 11-test snapshot; final discovery contains all subsequent controls. Exact arithmetic and floating controls are distinguished in source.",
+  "development_failures_and_interruption": {
+    "native_failure": {
+      "command": [
+        "mvn",
+        "-o",
+        "-B",
+        "-f",
+        "/tmp/session23-target/groupimp/pom.xml",
+        "-DargLine=-Xmx2g",
+        "-Dtest=Task719PlusSession23Test,Task714PlusSession22Test",
+        "test"
+      ],
+      "exit_code": 1,
+      "seconds": 53.8946316242218,
+      "scope": "scratch exact source snapshot to avoid concurrent target writes"
+    },
+    "python_failure": {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_task719_plus_independent.py",
+        "-v"
+      ],
+      "exit_code": 1,
+      "seconds": 120.69240427017212
+    },
+    "interrupted_pre_T732_full_maven": {
+      "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+      "status": "INTERRUPTED deliberately; not a pass",
+      "reason": "High-value T732 central gauge-lift theorem found; add registered existing-operation checks before final full suite",
+      "signal": "SIGTERM"
+    },
+    "duplicate_python": {
+      "process": 29811,
+      "status": "SIGTERM sent",
+      "time": "2026-12-09T09:19:00.618148+00:00",
+      "reason": "Earlier evolving-tree Python discovery is not a pristine baseline; stop duplicate discovery to reduce mounted-filesystem contention. Final frozen-source discovery 30827 continues. Baseline Maven pass unaffected."
+    },
+    "other_failures": [
+      "Initial SymPy import unavailable, installed through cos-install on existing ccdr-research-toolchain",
+      "Electron-only centre-intersection expectation corrected to36; full kernel not finite36",
+      "Initial same-carrier typed dispatch used transfer; corrected to native one-operand dispatch",
+      "Initial numpy.bool_ JSON serialization corrected to Python bool"
+    ]
+  },
+  "independent_freshness_checks": [
+    {
+      "name": "final-catalog-check",
+      "command": [
+        "python3",
+        "tools/sync_native_catalog.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.671900749206543
+    },
+    {
+      "name": "final-coverage-check",
+      "command": [
+        "python3",
+        "tools/coverage.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 31.159356355667114
+    },
+    {
+      "name": "final-diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 21.347445487976074
+    }
+  ],
+  "overlap_numerical_command": {
+    "command": [
+      "python3",
+      "tools/session23_overlap_search.py"
+    ],
+    "exit_code": 0,
+    "seconds": 12.194674015045166
+  },
+  "overlap_numerical_results": "verification/overlap-search.json",
+  "additional_exact_controls": "verification/additional-exact-controls.json",
+  "frozen_tested_source_identity": {
+    "checked_files": 751,
+    "mismatches": [],
+    "source_modified_after_final_freeze": false,
+    "sha256_manifest": "verification/tested-source-hashes.json"
+  },
+  "warnings": [
+    "Log4j2 missing implementation uses SimpleLogger; not a missing Maven dependency or failing test",
+    "Java17 compiler targets8; bootstrap-classpath/unchecked/deprecation/platform-encoding warnings retained",
+    "Negative-guard tests intentionally log expected exceptions; use JUnit result counts, not error-looking log text",
+    "Mounted-workspace metadata scans were slow; separate local snapshots are additional evidence, not substituted for the completed actual-checkout command",
+    "Historical Session22 verification artifacts are absent and historical CI/test results were not invented"
+  ],
+  "CI": "NOT RUN / NOT VERIFIED",
+  "SM_derived": false,
+  "gates_passed": 0,
+  "claim_scope": "Mathematical proof, exact finite certificate, numerical evidence, software integration and local test status are separately stated. No conditional SM reconstruction is promoted to native derivation."
+}

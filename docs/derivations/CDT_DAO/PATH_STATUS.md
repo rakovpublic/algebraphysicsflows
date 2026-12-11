@@ -1,0 +1,52 @@
+# Path A — CDT–DA/O
+
+## Current Tasks078–083 — input a38c4ecc
+
+Physical SM **NOT DERIVED**. Actual octonion product and CDT finite causal complexes retained. Conditional supplied-complex-bimodule anomalies, minimal15 graph/hypercharge line and graded first-order projection are new; the minimal30-dimensional real double has rank2 intersection and fails stated spectral nondegeneracy. No proper algebra/module is selected from O or CDT. Actual CDT spin transport, both endpoint domains, physical gamma5 and refinement remain open;080 adds the necessary anomaly-free-complement test for any future projection. No CFS minimiser theorem is transferred to CDT. Proofs: ../../audit/TASK078_MATHEMATICAL_RESULTS.md; independent path/layer matrix: ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md; execution evidence: ../../audit/evidence/task078/verification-summary.json. All older active labels below are historical.
+
+## Active Task058 — input49d4fd8
+
+The supplied actual occupation/J/colour data now satisfy an exact necessary-relation no-go: every nonzero compact colour/J-commuting restriction fails to extend as an ordinary native-product ambient derivation (word spans28 then32, constraint ranks6 then8). This does not classify all derivations or module gauge laws and does not select that module from CDT. CDT cochain data still do not provide a physical spinor bundle, both endpoint maps, chirality, weak/hypercharge or continuum ensemble. The legacy128D real Higgs ansatz has adjoint defect512phi², so its negative quadratic is not a derived self-adjoint Higgs mass. No CFS cap result is transferred to CDT. χ→1 unchanged; all13 physical acceptance items remain incomplete. Proofs ../../audit/TASK058_MATHEMATICAL_RESULTS.md; final evidence ../../audit/evidence/task058/verification-summary.json; next: CDT-specific Clifford/spinor/internal map and physically justified non-derivation action. Earlier active sections are historical.
+
+## Active Task057 — input714c64d, P1
+
+Actual chosen-J occupation decomposition W+W+1+1, primitive projectors, intertwiner/compact multiplicities and scoped product/vacuum/anomaly obstructions are native internal results. They do not select e4/J from CDT, supply Weyl chirality or derive weak/hypercharge. Volume-preserving residual-box relaxation ties every axis; this is not a CDT ensemble theorem. Physical3+1/refinement/spinor/module/action bridge remains open. χ->1 unchanged; no CST/CFS continuum transfer. Proofs: ../../audit/TASK057_MATHEMATICAL_RESULTS.md; verification: ../../audit/evidence/task057/verification-summary.json. Earlier active sections are historical.
+
+## Active Task056 — input c33c22e, P1
+
+Conditional complexification/chosen-J module certificates and actual selected-e4 octonionic6D complement are now native: real commutant2/self-adjoint part1, chosen complex dimension3 irreducible, complexification splits into conjugate3D pieces. This does not select e4/J/W from CDT or identify Weyl chirality. The optional shortest-axis/isoperimetric bridge needs more than cg>0; exact box counterexample retained. CDT ensemble/refinement/spinor/physical module map remain missing. No CFS/CST result transferred; full physical SM derivation NOT COMPLETE. Current proofs/verification: ../../audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md. Earlier active headings below are historical.
+
+## Active checkpoint — CONNECTION-055, live input11544d1 (2026-12-07)
+
+1. **Spacetime:** its actual triangulation cochain Hodge–Dirac supplies K; indices are cochains, not spinors. CDT dynamics/refinement remain unselected.
+2. **Algebra:** actual O(Q), independent of Two-Tier. New positive-metric self-adjoint-commutant certificates strengthen supplied-module analysis, including complex/quaternionic commutants, without inferring generators.
+3. **Action/module:** IMPLEMENTED scalar-base right graph connection K_rs(U_rs psi_s-psi_r) on its octonion fields, with separately verified product compatibility, exact kernel matrix and supplied-frame covariance. This is a kinematic admissible connection, not a selected physical matter module.
+4. **Gauge/group:** frame covariance does not select a physical gauge Lie algebra/global group.
+5. **Chiral matter:** complex structure, chirality and generations UNRESOLVED.
+6. **Hypercharge:** UNRESOLVED; no comparison charges inserted.
+7. **Higgs/interactions:** UNRESOLVED; coordinate edge energy is not a derived Lorentzian action.
+8. **Anomalies:** blocked on an independently derived spectrum.
+9. **Continuum:** relabelling theorem proved; nonbijective refinement and continuum convergence UNRESOLVED.
+10. **Next:** justify physical CDT refinement/dynamics and octonionic module/link selection. Graph connections do not defeat internal-derivation obstructions by renaming them.
+
+Proofs: ../SM_SYNTHESIS/GRAPH_CONNECTIONS_AND_SELECTION_055.md and POSITIVE_METRIC_MODULE_CERTIFICATE_055.md. All six routes separately tested; no CFS or Two-Tier physical conclusion transferred. **Zero complete physical SM derivations.** Current execution: ../../audit/GEMMA_PROGRESS.md. Earlier checkpoint sections below are historical.
+
+## Current checkpoint — task054, input6c307832 (2026-12-07)
+
+Existing native finite CDT–octonion action and its exact obstructions were reproduced in the1232-test live baseline. No CDT mathematical conclusion is imported from the new CFS boundary/minimizer result. This route still independently needs justified CDT dynamics/refinement/continuum and an octonionic physical complex chiral module/action. Physical SM status UNRESOLVED, zero complete derivations. Latest execution/provenance: ../../audit/GEMMA_PROGRESS.md; earlier baseline hashes below are historical.
+
+## Active increment — 2026-12-07, baseline 4e864c3e8f15de1bc2f0a521cb958c5e8153a214
+
+IMPLEMENTED finite weak action: from this triangulation's actual cochain Hodge-Dirac K, rho(K)f=Kf on O(Q)^N (N indexes cochains, not just vertices). Its source/target, faithful representation, kernel/image and supplied-map quotient/intertwiner are proved in `../SM_SYNTHESIS/FINITE_FIELD_ACTIONS_AND_OBSTRUCTIONS.md`. Nonzero scalar mixing is **not** an ordinary/ternary derivation of the pointwise octonionic algebra. This precise obstruction rules out a naive identification, not all physical CDT–DA/O actions. Native `FiniteAlgebraFieldActionExactTest` exercises this path separately. No Two-Tier result establishes its matter/gauge content.
+
+Next physical dependency remains justified CDT dynamics/refinement and a selected spin/chiral matter action beyond the finite tensor lift. All SM acceptance targets remain UNRESOLVED; the earlier description below of a wholly absent map now means a **physical selected module action**, not this explicit kinematic lift.
+
+- **Premises:** actual finite causal triangulations; exact rational octonions; independently supplied rational module generators. The new rooted 1+1 word ensemble is an explicit optional dynamics model, not selected four-dimensional geometry.
+- **Completed finite mathematics:** existing boundary-square/Hodge identities; exact commutant and verified rational invariant blocks under supplied action; new strip counts, balance metric, blocking, exact row tails and controlled two-step tails. See `ROOTED_STRIP_TRANSFER.md` for proofs and the one-coupling closure counterexample.
+- **Native implementation:** `CCDRFinitePathAlgebra`, `DAOJointModuleDecomposition`, `CDTStripTransfer`, `CDTGeometryInvariants`, `CDTSpectralOperator`. All execution uses the existing MathTool/typed flows.
+- **Tests:** `DAOJointModuleExactTest`, `DAOActionAuditExactTest`, `FiniteSpacetimeExactTest`, `MandateFiniteDynamicsExactTest`; current results in the audit progress ledger/evidence.
+- **Proof status:** finite identities and stated sufficient certificates only; no physical SM claim.
+- **Blocker:** no derived CDT-to-octonionic module action selecting physical complex Weyl matter. No controlled four-dimensional continuum/RG construction.
+- **Next dependency:** specify and justify geometric dynamics/refinement and construct a product/action-preserving representation map with kernel/intertwining certificates. Do not identify the associative algebra of linear operators with octonionic multiplication.
+- **Still unresolved:** selected gauge Lie algebra/global group, physical matter, chirality, hypercharge, generations, Higgs, derived-spectrum anomalies, interactions and numerical parameters.
+- **Independence:** no Two-Tier operator result supplies a DA/O conclusion. Zero completed SM derivations on this path.

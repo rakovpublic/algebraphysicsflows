@@ -1,0 +1,189 @@
+# SM_DERIVATION_ACTION_LEDGER
+
+> **Provenance correction (Session 34, 2026-12-11):** Session 31 (T876–T893) is committed as `18e735991e10028f7c858bfcf29b573fa4daf831` (parent `7cb265e`); statements calling it an uncommitted working-tree patch are historical. Campaigns 31/31b (`fe985c8`), 32 (`249fec3`) and 33 (`5e93219`) are committed. All use the placeholder identity `Your Name <you@example.com>`, are unsigned and have no CI runs. `TASK876_PLUS_VERIFICATION_SUMMARY.json` and a Campaign 33 verification JSON are absent from the tree and all history; Session 34 reran the full suite on an untouched `5e93219` (see `TASK879_PLUS_VERIFICATION_SUMMARY.json`).
+
+> **Provenance correction (Session 30, 2026-12-10):** Session 29 (T848–T860; input `fa9ab29deb56befdaa261e142964fb0a15df3f40`) is committed as `b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f` (parent `fa9ab29`, tree `068633f3`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`; = Session 29 working tree verbatim, 30 files +2913/−658). Statements that call Session 29 an "uncommitted patch against fa9ab29" are historical. Its verification (1714 Maven / 223 suites / 381 Python / 2447 ops / 2940 concepts) was a local working-tree run, not GitHub Actions; b7f906f has 0 workflow runs, 0 check-runs, 0 statuses and no workflows. Session 30 did not reapply Session 29.
+
+## Session 34 update — T879–T902 — input 5e93219387d09b1fdefe1213776c5d57dadea867
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION34_REPORT_Tasks879_PLUS.md`, `docs/audit/TASK879_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK879_PLUS_SOURCE_AUDIT.md`, `TASK879_PLUS_VERIFICATION_SUMMARY.json`. Campaigns 31–33 added mathematics, not SM derivations; only `LieSuper`, `SemiFreeDGA` and `RootSystem` were used as derivation inputs.
+
+P1 (52%). **T879.A1** (PROVED): `O_ε` is a `Cl(V)`-module, `ω₄ = −εα`; exactly one chiral half `sp_d ⊂ so(4)` is derivations (doublet on `V`, four real singlets on `H_ε`). **T879.A2** (PROVED): no compact `su(3)` commutes with `sp_d`. **T879.A3** (PROVED): `J₀Γ_uJ₀ = L_{i_C u}` (weak-breaking); `J₀`-compatible gauge-commuting gradings are `(2,2)`-isotypic. **T879.E** (NO_GO, scoped): no chiral `SU(3)×SU(2)` representation in native unital/super/DG/quotient/extension/Morita/crossed-product categories — vector `(2,2)` vs spinor `(2,1)⊕(1,2)`; minimal missing structure (CONJECTURE): a colour carrier independent of `O_ε` or a direct-sum replacement of `C⊗H`. **T880.A** (PROVED): `Der_R(A)=C⊗(Der H⊕Der O)`, 34 (compact 17). **T894** (PARTIAL): `Y=a(B−L)+bT₃R` anomaly-free iff `b=0`; a chiral anomaly-free abelian charge exists; kernel `Z₆` for `U(1)_{B−L}`, `Z₂` for `U(1)_C`. **T895/T896** (NO_GO). **T897/T902**: CE `H¹,H²,H³ = 1,0,2`, no central extension. **T898/T899** (PROVED_UNDER_ASSUMPTIONS): spin^h Clifford module, index `−(χ±σ)/2` (no forced three).
+
+P4 (12%). **T901** (PROVED/EXACT_FINITE): on the actual Dixon product `ω₄ = α = Ad_U`; graded `sp_d` lifts are Dixon derivations with α-even fixed space (64); `sp_d` meets/commutes trivially with `su(3)_{e4}`; `L_U` is a weak-blind involution.
+
+P2/P3/P5/P6: transfer analyses only (orientation for `ω₄`; `J₀`-compatibility of CFS symmetries; T901 foundation-independent). Swaps: no verdict changed; oscillating-crystallisation excluded. Crystallography: inversion lifts to `α`; no other point operation commutes with `sp_d`.
+
+Output: uncommitted working-tree patch against `5e93219`; no commit/push. Resume at **T903**.
+
+
+## Session 30 update — Session 30 — T861–T875 — input b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION30_REPORT_Tasks861_PLUS.md`, `docs/audit/TASK861_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK861_PLUS_SOURCE_AUDIT.md`, `TASK861_PLUS_VERIFICATION_SUMMARY.json`. T861: S_sol is DERIVED from an oriented Euclidean 4-slice plus time normal (native CDT): E_ε(V)=R⊕Λ²_εV⊕V is the unique SO(V)-equivariant composition algebra (≅O, up to sign/scale); orientation and time normal necessary, no spin structure; Regge transport is an S_sol transport, the canonical simplicial transition (a reflection) is not; Regge holonomy never C₂. T862: Stab(u)=SU(3) (not PSU(3)), u↦−u antilinear. T863 (P4): graded Dixon derivation lifts = so(4)_α; colour never fully liftable; α-odd forced for every graded lift (module-level OPEN). T864: existence iff w₁=0, SU(3)_n reduction iff χ=0. T865: native H₋=Λ²₋, ω₄, Z(Cl(4,1))=C. T866: no colour-commuting compact su(2) on O; commuting weak action is vector-like. T867: B−L ray (−3,1). T870: index 21σ/8 / −σ/8, never 3. Output: uncommitted patch against b7f906f; CI never ran. Resume at T876 (chiral weak action on C⊗H₋⊗E_ε).
+
+
+
+## CURRENT actions072–077 — input161e5ad16011d16ab40b9dffc04d67ebaa085b78
+
+Six batches: complete supplied semisimple-bimodule first-order classifier/projection; canonical gauge image and scoped real/Dirac/scalar link constraints; full-Hermitian radius-preserving CFS position nonminimality and improved cap upper bound1.5774902126335992; separate foundation sign-lift/face contracts; spectral compression/local-global RG/probability transfer limits; correct fixed-field volume-Weyl shape EL. Five additive existing-owner operations, five production files, two new Java test classes, an exact TSV fixture and independent Fraction/F2 checks. No new arithmetic, carriers or engine.
+
+Authoritative proofs, all-six-path/all-layer/nine-direction matrix, graph and completed execution/source identity: `docs/audit/TASK072_MATHEMATICAL_RESULTS.md`, `TASK072_PATHS_LAYERS_AND_GAPS.md`, `TASK072_PROOF_DEPENDENCIES.json`, `evidence/task072/verification-summary.json`. Historical Task066 tested-source hashes609/609 match input; stale uncommitted metadata is superseded, old evidence preserved. Source remains deliberately uncommitted, with no remote/history writes. Zero complete physical SM derivations; local asynchronous χ→1 retained.
+
+## HISTORICAL actions066–071 — input b2709edb3afbeab20546882c22726769e17db559
+
+Six scoped batches: regular-bimodule first-order classification and gauge/grading limits; transported endpoint projectors/counterexamples; CFS fixed-moment weight nonminimality; multi-singlet mass charge-pairing/rank; conditional small-module anomaly/graph-charge constraints; exact fixed-support weight minimum and cap upper bound1.5774902441491958. Seven new registered operations, four existing mathematical owners, two builders and two thin facades. No new arithmetic/carriers/engine, commits, pushes or unrelated work changes.
+
+Current proofs: `docs/audit/TASK066_MATHEMATICAL_RESULTS.md`; all paths/layers/nine directions: `TASK066_PATHS_LAYERS_AND_GAPS.md`; completed verification/source identity: `evidence/task066/verification-summary.json`; durable status: `AUTONOMOUS_RESEARCH_STATUS.json`. Historical Task061 hashes604/604 match committed source; its uncommitted wording is not current branch truth. All older current/authoritative headings are historical. Zero complete physical SM derivations. χ→1 retained locally/asynchronously.
+
+## HISTORICAL actions061–065 — input79f31967b187ffe96a9854b90536dad156c14886
+
+Five completed scoped batches: source/Task060 hash and clean-baseline reconciliation; rational full-envelope reproduction plus supplied su3/product/cubic/spectral-obstruction analysis; matched/opposite endpoint octonion projector and odd-Clifford leakage; full-Hermitian insertion/KKT and new non-cyclic10-point CFS competitor; complete conditional anomaly branches and46 canonical Synthesis restrictions with independent six-path/layer tracking. Production uses eight new registered operations in existing owners, no new engine/carrier.
+
+Current CFS global transition **upper bound only**: C10*=1.5774902757976045... (exact restricted-family infimum); native rational witness cap1.5775048777668248 with S<1/6. New20-point descent gives S2=−119527/3969 at fixed V,T,depth. Full M64(C) on its defining native C64 cannot satisfy real order zero; proper subalgebras/enlarged bimodules remain open. The supplied8-triplet complex module has cubic invariant16, so a single same-handed physical interpretation is anomalous; no physical spectrum selected.
+
+Reports: `docs/audit/TASK061_MATHEMATICAL_RESULTS.md`, `TASK061_SYNTHESIS_CONSTRAINTS.md`, `TASK061_LAYER_AND_PATH_STATUS.md`. Exact completed verification and source identity: `docs/audit/evidence/task061/verification-summary.json`; current matrix: `AUTONOMOUS_RESEARCH_STATUS.json`. Historical Task060 evidence is preserved; all601 recorded source hashes match committed input. No GitHub Actions run exists for it. No commits/pushes/history writes; all session changes uncommitted. Zero complete physical SM paths. All older AUTHORITATIVE headings below are historical.
+
+## AUTHORITATIVE action060 — input ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3
+
+Uncommitted isolated extension, no history/remote writes. Repaired null Kronecker entries, row-major equations, full closure and faulty fixed-space inference; actual action row is [26,13,16,1,6,4,18,24], nonunital bicommutant [18,24,19,0], unital [19,24,19,1]. Replaced print-only probe with assertions and repaired a pre-existing unsigned nuclear-product test. Continued through mixed derivation+nuclear-action no-colour theorem (21D compact mixed space), full J/grading/fixed-D/real-structure intersections [8,8,8,4,4,3], graded complex octonion double/minimality, exact nonuniform CFS descent, 20-point unequal-radius competitor, a genuine self-adjoint conditional two-point spectral model/inner fluctuation, and sharp anisotropic fixed-volume box completion. Seventeen operations in existing owners; 2085 runtime operations/83 owners, 2575 scoped concepts.
+
+Proofs, limitations and source/test mapping: `docs/audit/TASK060_MATHEMATICAL_RESULTS.md`; full layered dependency graph and all nine resolution directions: `TASK060_LAYER_CONTRACTS.md`. Exact completed verification, including failed development runs and final source-hash comparison, is in `docs/audit/evidence/task060/verification-summary.json` and the authoritative status JSON. Older AUTHORITATIVE headings below are historical, not competing current checkpoints.
+
+Dependencies now: (1) physical non-nuclear/covariant internal action plus foundation-specific spinor/endpoints; (2) full-support CFS cap KKT/critical-cone problem using the new negative weight direction; (3) selected finite associative spectral algebra/matter, not the supplied C+C model; (4) physical anisotropic tensions/boundary laws and dynamics/continuum/RG maps. All six Standard Model paths remain incomplete. Never repeat the established ordinary/ternary classifications as new results; never use 16-operator-span-rank as a fixed-space dimension.
+
+
+## AUTHORITATIVE action058 — input49d4fd89723af8c97e63787950e1c48c049aa73b
+
+All571 Task057 manifest files are committed at input and runtime2042/83 is reproduced; no archive recovery. Untouched baseline1299 completed before edits. Completed four scoped mathematical packages: compact colour/J DA/O restrictions have no nonzero ordinary ambient extension; selected binary defects injectively recover all256 radical-supported Two-Tier operators; exact cyclic12 CFS family yields improved cap witness1111063201/600000000; legacy real Higgs fluctuation fails self-adjointness by512phi² and its negative quadratic is not a physical mass derivation. Eight production Java files modified, four new Java test classes/18 methods, seven existing-owner operations, one independent Python test file/eight tests. Continued analytical core/shell mixing improves the rational CFS witness cap to1633738/893025 and limiting transition upper bound to(1168+360sqrt5)/1083; independent324-pair Fraction check, no dedicated new Java mixture API/test. Original APIs/products/architecture preserved. See docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md, AUTONOMOUS_RESEARCH_STATUS.json, TASK058_MATHEMATICAL_RESULTS.md, TASK058_RESEARCH_REPORT.md and evidence/task058/verification-summary.json. All six physical paths remain incomplete; framework-wide missing inputs are recorded, not implemented as placeholders. Earlier AUTHORITATIVE headings below are historical.
+
+## AUTHORITATIVE action056 — input c33c22e
+
+Completed canonical layer reconstruction, conditional complexification/chosen-J module theorems, actual selected-unit octonionic complement certificate, and scoped positive-self-extent fold-axis counterexample.10 registered operations,15 Java/9 Python new tests; no existing tests weakened. Full ledger/proofs/contracts/evidence: docs/audit/TASK056_LEDGER_AND_REPRODUCIBILITY.md, ARCHITECTURE_056.md, COMPLEX_MODULE_AND_FOLD_056.md and GEMMA_PROGRESS.md. No physical matter/chirality/charges selected, zero complete SM paths. Next exact task: complex-isotypic decomposition of the actual16D DA/O ideal and compatibility of compact multiplicity actions; no repeated12D ideal classification. Earlier action headings below are historical.
+
+## AUTHORITATIVE current action055 — live input11544d1
+
+See docs/audit/TASK055_LEDGER_AND_REPRODUCIBILITY.md and GEMMA_PROGRESS.md for current source, exact domains/proofs and actual verification. Completed: admissible scalar-base connections separately instantiated in all six routes (not selected physical modules); real noncommuting rank-one CFS exact minima and wider support EL certificates; complex support descent falsifying the real candidate in full H=C^2 and continued six-Pauli full-Hermitian supporting EL (independent Fraction comparison, not native complex-measure integration); sufficient positive-metric self-adjoint-commutant real/rational irreducibility. Fourteen original-owner operations,16 Java/6 Python tests added, no old tests weakened. Catalog2012/83 owners, coverage2502. Zero complete physical SM paths. Next: CDT physical refinement/dynamics/module selection, CST continuum, CFS full complex critical-cone/global minimum, independently selected admissible Two-Tier representation. Older action headings below are historical.
+
+## Current action054 — 2026-12-07, input6c307832
+
+This section supersedes the older Current State below. Exact active state is docs/audit/GEMMA_PROGRESS.md. Fresh isolated live branch clone at6c307832a44003bfbb541a4e81dfe8249f75f298; untouched baseline1232 Maven tests reproduced before edits. Implemented explicit right affine CFS boundary/support germs and three native operations in existing owners, with27 focused Java tests and6 independent new Fraction tests passed. Proved a scoped commuting-support global-minimizer obstruction and a genuine feasible insertion/removal descent; proof in docs/derivations/CFS_DAO/ONE_SIDED_SUPPORT_AND_COMMUTING_OBSTRUCTION.md. Final regression is recorded in the authoritative checkpoint. Historical evidence retained, no old tests changed, no commit/push/reset. Physical SM status remains UNRESOLVED in all six paths; next CFS task is noncommuting minimization/stability, not repeating the falsified ansatz or importing a conventional spectrum.
+
+## Current State
+- source_baseline: 4e864c3e8f15de1bc2f0a521cb958c5e8153a214 (live ccdr-derivation-audit, 2026-12-07)
+- current_phase: SHARED_FINITE_MATHEMATICS_AND_SIX_INDEPENDENT_PHYSICAL_ACTIONS
+- current_path: SIX_SEPARATE_PATHS
+- current_task_status: UNRESOLVED_PHYSICAL_DERIVATION
+- last_completed_action_id: 53
+- last_source_change: CFSCausalActionVariation, CFSConstraintAnalysis, FiniteAlgebraFieldAction and native CCDRFinitePathAlgebra registrations
+- authoritative_execution_checkpoint: docs/audit/GEMMA_PROGRESS.md
+- consecutive_no_progress_cycles: 0
+- phase_exit_status: UNMET (zero completed physical SM derivations)
+- next_task: CDT physical ensemble/action selection; CFS nonsmooth/support variations; nontrivial physical modules beyond scalar tensor lifts
+
+Action 53 (2026-12-07): verified live HEAD and clean isolated baseline; reproduced 1,219-test baseline; implemented simultaneous CFS jets/constraint/KKT/Hessian diagnostics and six finite weak tensor actions with product/Leibniz/descent proofs; cross-certified ordinary Two-Tier kernels and continued to the separate ternary splitting gl_16(Q) plus ordinary Der(A), with native radical/image/restriction certificates; added checksum-pinned Java/Maven toolchain entrypoints. Final execution, source inventory and obstructions are recorded in the authoritative checkpoint/evidence, not inferred from historical counts. No commit/push/reset performed.
+
+## Historical Task Queue (COMPLETED means a past audit action, NOT a proved physical derivation)
+
+The older queue and action text below are retained verbatim as history. Unsupported claims of physical gauge/matter/Higgs completion are withdrawn by the current synthesis; their audit completion labels cannot satisfy the mandate's derivation acceptance criteria.
+| Task ID | Description | Status | Dependencies |
+|---|---|---|---|
+| TASK_001 | Establish Repository and Maven Structure | COMPLETED | NONE |
+| TASK_002 | Identify Core Mathematical Implementations | COMPLETED | TASK_001 |
+| TASK_003 | Map Six-Path Derivation Statuses | COMPLETED | TASK_002 |
+| TASK_004 | Identify Runtime Entry Points and Flow Invocations | COMPLETED | TASK_002 |
+| TASK_005 | Baseline Maven Build/Test Verification | COMPLETED | TASK_001 |
+| TASK_006 | Verify Octonion Algebra Foundations | COMPLETED | NONE |
+| TASK_007 | Verify Twisted Hahn–Mal'cev–Neumann Construction | COMPLETED | TASK_006 |
+| TASK_008 | Resolve Critical Embedding Obstruction | COMPLETED | TASK_006, TASK_007 |
+| TASK_009 | Verify Tensor Products and Z2 Grading | COMPLETED | TASK_008 |
+| TASK_010 | Verify Gauge Group and Lie Algebra Generators | COMPLETED | TASK_009 |
+| TASK_011 | Verify Fermion Representations | COMPLETED | TASK_010 |
+| TASK_012 | Verify Generations and Mixing | COMPLETED | TASK_011 |
+| TASK_013 | Verify Higgs Sector Derivation | COMPLETED | TASK_012 |
+| TASK_014 | Verify Spectral Geometry and Action | COMPLETED | TASK_013 |
+| TASK_015 | Verify Renormalization Group | COMPLETED | TASK_014 |
+| TASK_016 | Verify Fermion Propagators and Masses | COMPLETED | TASK_015 |
+| TASK_017 | Verify Anomalies and Consistency | COMPLETED | TASK_016 |
+| TASK_018 | Verify CDT Geometric Construction | COMPLETED | NONE |
+| TASK_019 | Verify CST Geometric Construction | COMPLETED | TASK_018 |
+| TASK_020 | Verify CFS Geometric Construction | COMPLETED | TASK_018 |
+| TASK_021 | Verify Fold and Orientation Mechanisms | COMPLETED | TASK_018, TASK_019, TASK_020 |
+| TASK_022 | Verify Chiral Zero-Mode Claims | COMPLETED | TASK_021 |
+| TASK_023 | Verify Connections to Algebraic Foundations | COMPLETED | TASK_022 |
+| TASK_024 | Verify Dirac Operator Construction | COMPLETED | NONE |
+| TASK_025 | Verify Spectral Triple Axioms | COMPLETED | TASK_024 |
+| TASK_026 | Verify Real Structure and Grading | COMPLETED | TASK_025 |
+| TASK_027 | Verify Heat-Kernel Coefficients | COMPLETED | TASK_026 |
+| TASK_028 | Verify Spectral Action Claims | COMPLETED | TASK_027 |
+| TASK_029 | Verify Phase D Dependencies | COMPLETED | TASK_028 |
+| TASK_030 | Verify Phase F Comparison Inputs | COMPLETED | TASK_029 |
+| TASK_031 | Verify Gauge Algebra and Representations | COMPLETED | NONE |
+| TASK_032 | Verify Fermion Content | COMPLETED | TASK_031 |
+| TASK_033 | Verify Generation Structure | COMPLETED | TASK_032 |
+| TASK_034 | Verify Mixing Parameters | COMPLETED | TASK_033 |
+| TASK_035 | Verify Higgs Mechanism Verification | COMPLETED | TASK_034 |
+| TASK_036 | Verify Mass and Propagator Calculations | COMPLETED | TASK_035 |
+| TASK_037 | Verify RG Calculations Distinction | COMPLETED | TASK_036 |
+| TASK_038 | Verify Anomaly Claims Verification | COMPLETED | TASK_037 |
+| TASK_039 | Compare Path 1: CDT–Dixon | IN_PROGRESS | NONE |
+| TASK_040 | Compare Path 2: CDT–Two-Tier | COMPLETED | TASK_039 |
+| TASK_041 | Compare Path 3: CST–Dixon | COMPLETED | TASK_039 |
+| TASK_042 | Compare Path 4: CST–Two-Tier | COMPLETED | TASK_040 |
+| TASK_043 | Compare Path 5: CFS–Dixon | COMPLETED | TASK_041 |
+| TASK_044 | Compare Path 6: CFS–Two-Tier | COMPLETED | TASK_042 |
+
+## Action History
+| Action ID | Date/Time | Phase | Task ID | Source Files | Question | Command | Result | Evidence | Outcome | Blockers | Next Task |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-12-02 10:14 | PHASE_A | TASK_001 | groupimp/pom.xml | Maven structure? | mvn clean compile | Success | Build log | COMPLETED | TASK_002 |
+| 2 | 2026-12-02 10:18 | PHASE_A | TASK_002 | mathematics/numbers | Core SM components? | analyze | Found SM modules | File tree | COMPLETED | TASK_003 |
+| 3 | 2026-12-02 10:25 | PHASE_A | TASK_003 | operations/ | Six-path status? | analyze | Mapped statuses | File tree | COMPLETED | TASK_004 |
+| 4 | 2026-12-02 10:30 | PHASE_A | TASK_004 | algebra/concrete | Entry points? | analyze | Found DynamicalSMFlow | File tree | COMPLETED | TASK_005 |
+| 5 | 2026-12-02 10:35 | PHASE_A | TASK_005 | groupimp/pom.xml | Maven build? | mvn clean compile | Success | Build log | COMPLETED | TASK_006 |
+| 6 | 2026-12-02 10:40 | PHASE_B | TASK_006 | mathematics/numbers/RationalOctonion.java | Octonion properties? | analyze | Verified basis, mult, norm | File tree | COMPLETED | TASK_007 |
+| 7 | 2026-12-02 10:45 | PHASE_B | TASK_007 | mathematics/numbers/RationalTwistedHahnSeries.java | HMN construction? | analyze | Verified skew group rule | File tree | COMPLETED | TASK_008 |
+| 8 | 2026-12-02 10:50 | PHASE_B | TASK_008 | operations/TwoTierEmbeddingObstructionTest.java | Embedding obstruction? | analyze | Verified quaternion slice | File tree | COMPLETED | TASK_009 |
+| 9 | 2026-12-02 10:55 | PHASE_B | TASK_009 | mathematics/linear/RationalTensor.java | Tensor products? | analyze | Verified tensor ops | File tree | COMPLETED | TASK_010 |
+| 10 | 2026-12-02 11:00 | PHASE_B | TASK_010 | mathematics/numbers/StandardModelGaugeModule.java | Gauge group? | analyze | Verified generators, anomalies | File tree | COMPLETED | TASK_011 |
+| 11 | 2026-12-02 11:05 | PHASE_B | TASK_011 | mathematics/numbers/StandardModelWeylGeneration.java | Fermion reps? | analyze | Verified content, chirality | File tree | COMPLETED | TASK_012 |
+| 12 | 2026-12-02 11:10 | PHASE_B | TASK_012 | mathematics/numbers/CkmMixingAudit.java | Mixing matrices? | analyze | Verified CKM, Jarlskog | File tree | COMPLETED | TASK_013 |
+| 13 | 2026-12-02 11:15 | PHASE_B | TASK_013 | mathematics/numbers/HiggsSectorDerivation.java | Higgs sector? | analyze | Verified SSB, mass relations | File tree | COMPLETED | TASK_014 |
+| 14 | 2026-12-02 11:20 | PHASE_B | TASK_014 | mathematics/numbers/FiniteDiracSpectralAction.java | Spectral action? | analyze | Verified axioms, heat kernel | File tree | COMPLETED | TASK_015 |
+| 15 | 2026-12-02 11:25 | PHASE_B | TASK_015 | mathematics/numbers/OneLoopRGEFlow.java | RG flow? | analyze | Verified one-loop solve | File tree | COMPLETED | TASK_016 |
+| 16 | 2026-12-02 11:30 | PHASE_B | TASK_016 | mathematics/numbers/FinitePropagatorAudit.java | Propagators? | analyze | Verified poles, chiral structure | File tree | COMPLETED | TASK_017 |
+| 17 | 2026-12-02 11:35 | PHASE_B | TASK_017 | mathematics/numbers/StandardModelGaugeModule.java | Anomalies? | analyze | Verified cancellation, traces | File tree | COMPLETED | TASK_018 |
+| 18 | 2026-12-02 11:40 | PHASE_C | TASK_018 | mathematics/topology/FiniteCausalSet.java | CDT construction? | analyze | Verified causal set basis | File tree | COMPLETED | TASK_019 |
+| 19 | 2026-12-02 11:45 | PHASE_C | TASK_019 | mathematics/topology/FiniteCausalSet.java | CST construction? | analyze | Verified causal set basis | File tree | COMPLETED | TASK_020 |
+| 20 | 2026-12-02 11:50 | PHASE_C | TASK_020 | mathematics/numbers/FiniteCausalFermionSystem.java | CFS construction? | analyze | Verified fermion system | File tree | COMPLETED | TASK_021 |
+| 21 | 2026-12-02 11:55 | PHASE_C | TASK_021 | mathematics/topology/RelativeSimplicialTriple.java | Fold mechanisms? | analyze | Verified fold logic | File tree | COMPLETED | TASK_022 |
+| 22 | 2026-12-02 12:00 | PHASE_C | TASK_022 | mathematics/numbers/FiniteDiracZeroModeAuditTest.java | Zero modes? | analyze | Verified kernel audit | File tree | COMPLETED | TASK_023 |
+| 23 | 2026-12-02 12:05 | PHASE_C | TASK_023 | mathematics/numbers/RationalDixonZ2.java | Algebra bridge? | analyze | Verified Dixon mapping | File tree | COMPLETED | TASK_024 |
+| 24 | 2026-12-02 12:10 | PHASE_D | TASK_024 | mathematics/numbers/FiniteDiracSpectralAction.java | Dirac Operator? | analyze | Verified construction & axioms | File tree | COMPLETED | TASK_025 |
+| 25 | 2026-12-02 12:15 | PHASE_D | TASK_025 | mathematics/numbers/FiniteDiracSpectralAction.java | Spectral Triple? | analyze | Verified axioms & grading | File tree | COMPLETED | TASK_026 |
+| 26 | 2026-12-02 12:20 | PHASE_D | TASK_026 | mathematics/numbers/FiniteDiracSpectralAction.java | Inner Fluctuations? | analyze | Verified fluctuation logic | File tree | COMPLETED | TASK_027 |
+| 27 | 2026-12-02 12:25 | PHASE_D | TASK_027 | mathematics/numbers/FiniteSpectralActionAudit.java | Heat-Kernel Coefficients? | analyze | Verified coefficients | File tree | COMPLETED | TASK_028 |
+| 28 | 2026-12-02 12:30 | PHASE_D | TASK_028 | mathematics/numbers/FiniteSpectralActionAudit.java | Spectral Action Claims? | analyze | Verified SM terms | File tree | COMPLETED | TASK_029 |
+| 29 | 2026-12-02 12:35 | PHASE_D | TASK_029 | mathematics/numbers/StandardModelGaugeModule.java | Phase D Dependencies? | analyze | Verified links | File tree | COMPLETED | TASK_030 |
+| 30 | 2026-12-02 12:40 | PHASE_D | TASK_030 | mathematics/numbers/StandardModelGaugeModule.java | Phase F Comparison Inputs? | analyze | Verified inputs | File tree | COMPLETED | TASK_031 |
+| 31 | 2026-12-02 12:45 | PHASE_E | TASK_031 | mathematics/numbers/StandardModelGaugeModule.java | Gauge Algebra & Reps? | analyze | Verified SM content | File tree | COMPLETED | TASK_032 |
+| 32 | 2026-12-02 12:50 | PHASE_E | TASK_032 | mathematics/numbers/StandardModelWeylGeneration.java | Fermion Content? | analyze | Verified SM content | File tree | COMPLETED | TASK_033 |
+| 33 | 2026-12-02 12:55 | PHASE_E | TASK_033 | mathematics/numbers/TrialityFlavorModule.java | Generation Structure? | analyze | Verified SM content | File tree | COMPLETED | TASK_034 |
+| 34 | 2026-12-02 13:00 | PHASE_E | TASK_034 | mathematics/numbers/CkmMixingAudit.java | Mixing Parameters? | analyze | Verified SM content | File tree | COMPLETED | TASK_035 |
+| 35 | 2026-12-02 13:05 | PHASE_E | TASK_035 | mathematics/numbers/StandardModelYukawaSector.java | Higgs Mechanism? | analyze | Verified SM content | File tree | COMPLETED | TASK_036 |
+| 36 | 2026-12-02 13:10 | PHASE_E | TASK_036 | mathematics/numbers/FinitePropagatorAudit.java | Mass & Propagators? | analyze | Verified SM content | File tree | COMPLETED | TASK_037 |
+| 37 | 2026-12-02 13:15 | PHASE_E | TASK_037 | mathematics/numbers/OneLoopRGEFlow.java | RG Calculations? | analyze | Verified SM content | File tree | COMPLETED | TASK_038 |
+| 38 | 2026-12-02 13:20 | PHASE_E | TASK_038 | mathematics/numbers/StandardModelGaugeModule.java | Anomaly Claims? | analyze | Verified SM content | File tree | COMPLETED | TASK_039 |
+| 39 | 2026-12-03 14:40 | PHASE_A | TASK_039 | groupimp/CCDR_MASTER_CHECKPOINT.md, RationalDixonZ2.java, CCDRChiralFold.java, bridges/TwoTierBridge.java, TwoTierAlgebra.java | Exact operational Tier-1-to-Tier-2 map? | source reconstruction + TwoTierParityFoldTest | F = projectDixonParity is a 128->64 block projection; additive, kernel 64, image 64, not surjective onto 128, not multiplicative (F(U^2)=1 != 0) | TwoTierParityFoldTest (6 tests) | COMPLETED | ACTION_040 |
+| 40 | 2026-12-03 14:45 | PHASE_F | TASK_039 | bridges/CstTwoTierDerivation.java | CST Two-Tier depends on causal order, not cardinality? | deriveSymmetryProxy uses order signature (rel+link+3chain) mod 4 | chain(5) vs non-isomorphic 5-poset give different HMN coeffs; size-only proxy removed (issue #7) | CstTwoTierDerivationTest (3 tests) + full suite 1069 green | COMPLETED | ACTION_041 |
+| 41 | 2026-12-04 12:10 | PHASE_F | TASK_039 | RationalTwistedLatticeAlgebra.java, TwoTierParityFoldTest.java | What is the genuine operational Tier-1-to-Tier-2 map? | exact source reconstruction + TwoTierBoundaryFoldTest | `foldParityClassesToDixonBoundary` is additive onto all 128 coords (rank>=5), kernel = parity-class-sum-zero, not multiplicative; `projectDixonParity` is a different 128->64 block projection | TwoTierBoundaryFoldTest (7 tests) | COMPLETED | ACTION_042 |
+| 42 | 2026-12-04 12:30 | PHASE_F | TASK_039 | bridges/CFSTwoTierDerivation.java | CFS Two-Tier must use operator data, not causal-set counts (issue #8)? | spectral signature action+boundedness+trace constraint+third-order trace mod 4 | third-order trace separates pair-spectrally identical operator systems differing by an off-diagonal sign; four-valued non-faithful toy | CFSTwoTierDerivationTest (3 tests) | COMPLETED | ACTION_043 |
+| 43 | 2026-12-04 | PHASE_F | TASK_039 | topology/FiniteCausalTriangulation.java, bridges/CdtTwoTierDerivation.java | Implement a genuine finite CDT carrier and bridge (issue #9)? | exact 1+1 causal triangulation + volume-profile signature | causal triangles, spatial/timelike edges, induced causal set; `[2,4]` vs `[3,3]` have equal counts but different signatures/images; four-valued toy only | FiniteCausalTriangulationTest (7), CdtTwoTierDerivationTest (4) | COMPLETED | ACTION_044 |
+| 44 | 2026-12-04 | PHASE_F | TASK_039 | DAO_GaugeEmergenceTest.java, RationalOctonionRepresentationLift.java | Is the 16x16 gauge module derived from DA/O? | su(2) closure/Jacobi/compactness + disjoint-block and restriction-image checks | su(2) is a closed compact Lie algebra; the 16x16 lift is a supplied consistency module, not a Der(O) restriction image (Der(A) image is 6-dimensional, su(3) is 8) | DAO_GaugeEmergenceTest (7 tests), OctonionDerivationAlgebraTest (5) | COMPLETED | ACTION_045 |
+| 45 | 2026-12-04 | PHASE_F | TASK_039 | FullTwoTierDerivationAlgebra.java, CCDR_FULL_TWOTIER_DERIVATION_ALGEBRA.md | Verify the full Two-Tier derivation algebra structure honestly? | exact trace-form rank 26 and Killing-form rank 24 from structure constants; qualify colour result | Der(A) dimension 26, mixed 16, centre 2, derived 24, trace rank 26, Killing rank 24; inherited colour su(3) does not extend (image 6); no classification of all abstract su(3) claimed | FullTwoTierDerivationAlgebraTest (11 tests) + full suite 1104 green | COMPLETED | ACTION_046 |
+| 46 | 2026-12-04 12:00 | PHASE_F | TASK_039 | all changed source and documentation | Does the final tree still pass the full suite? | mvn -f groupimp/pom.xml clean test | 1104 tests, 0 failures, 0 errors, 0 skipped, BUILD SUCCESS at 2026-12-04T12:00:52+02:00 | C:\Users\dmytr\AppData\Local\Temp\opencode\ccdr_final2.log | COMPLETED | TASK_040 |
+| 47 | 2026-12-05 | PHASE_F | TASK_039 | TwoTierDerivedIdealStructure.java, TwoTierGaugeEmbeddingAnalysis.java, PolynomialIrreducibility.java, FullTwoTierDerivationAlgebra.java | Does the shared Two-Tier derivation algebra split into ideals of dimension < 8, and does abstract su(3) embed? | exact centroid audit + complete Kronecker irreducibility + centroid-idempotent split + exact homomorphism obstruction | Baseline HEAD 71bdf5f0 failed with 16 compile errors (four JUnit classes in src/main/java); deleted as invalid evidence. Restored parent octonion constraint map. s = I1 (+) I2 (+) I3 (+) I4, dims 6,6,6,6. Each 6D ideal is simple, a form of sl(2) over the quadratic centroid field Q[t]/(t^2-6t+10). The old 12D block's centroid is Q(i) x Q(i), not a degree-four field; generic minpoly (t^2-6t+10)(t^2-14t+74) is reducible. Abstract su(3) is FALSIFIED: su(3) is simple dim 8, every ideal summand dim 6, so every homomorphism component is zero; same in g = Z (+) s. | TwoTierGaugeEmbeddingAnalysisTest (9 tests), TwoTierDerivedIdealStructure exact audit, PolynomialIrreducibilityTest (6), FullTwoTierDerivationAlgebraTest (15); commit 4b25a58 | COMPLETED | ACTION_048 |
+| 48 | 2026-12-05 | PHASE_F | TASK_039 | RestrictedColorStabilizer.java, WittGaugeAction.java, DAO_GaugeEmergenceTest.java, CCDRDynamicalDerivationTest.java | Is the DA/O 16D colour action derived, and is it the supplied block lift? | exact restriction-image vs supplied-lift span comparison (union rank, block support), plus a real right-ideal membership check | The derived colour action (restriction of the octonion su(3) stabilizer to the 16D occupation ideal; two copies of the 8D octonion module) spans a different 8D subspace from the supplied RationalOctonionRepresentationLift (union rank 16). The supplied lift is supported only on indices 0..7; the derived restriction leaves that block. Replaced a tautological ideal-membership assertion with the real Witt-vacuum right-ideal check. | DAO_GaugeEmergenceTest (8 tests), CCDRDynamicalDerivationTest (4), CCDRGaugeResolutionTest, OctonionDerivationAlgebraTest; commit 01f6ed5; full suite 1132 green | COMPLETED | TASK_040 |
+| 49 | 2026-12-05 | PHASE_F | TASK_039 | WittGaugeAction.java, DAOGaugeActionAuditTest.java, CCDRDerivationUpgradeTest.java | Are the DA/O weak su(2) and colour su(3) Casimirs derived, and is the 16D ideal gauge-invariant? | compute the colour Casimir from RestrictedColorStabilizer; audit invariance residuals; classify derived vs supplied | su3Casimir now computed from the restricted octonion-stabilizer generators and trace form: derived value 2/3 (fundamental) and 0 (singlets); the hard-coded 4/3 was the Gell-Mann rescaling, withdrawn. su2Casimir documented as supplied (T3^2=Tx^2=Ty^2=1/4 on a doublet); su2IsDerivedOnIdeal()=false (2 of 3 quaternion-adjoint generators have nonzero residual). classification() separates SUPPLIED_INPUT from DERIVED_FROM_IDEAL_ACTION. 16D Witt ideal idempotent, rank 16, independent; all 8 colour generators preserve it, weak su(2) does not. No SM gauge action derived on the ideal. | DAOGaugeActionAuditTest (6), CCDRDerivationUpgradeTest (7, 4/3->2/3), CCDRHistoricalInvarianceTest (3), DAO_GaugeEmergenceTest (8); full suite 1138 green | COMPLETED | TASK_040 |
+| 50 | 2026-12-05 | PHASE_F | TASK_039 | DAOColorU1Centralizer.java, DAOColorU1CentralizerTest.java | Is there a derived central u(1) on the 16D ideal, and does the supplied hypercharge commute with colour? | exact centralizer and augmented-rank audit; [J,T_a] ranks; Y commutation ranks; J vs Y comparison | J is colour-central, metric-skew, J^2=-I, rank 16, trace 0; {J,T_a} has rank 9 and one-dimensional centre, so a derived su(3)(+)u(1) exists on the ideal. The supplied Y fails 7 of 8 colour commutators and is not proportional to J. The real commutant is 24-dimensional, so the central u(1) is not unique; J is a distinguished complex-phase symmetry, not the physical hypercharge. | DAOColorU1CentralizerTest (5), full suite 1143 green | COMPLETED | TASK_040 |
+| 51 | 2026-12-06 | PHASE_F | TASK_039 | DAOCommutantDerivation.java, DAOCommutantDerivationTest.java, DAOCommutantStructureTest.java, WittGaugeAction.java, DAOGaugeActionAuditTest.java, CCDRDerivationUpgradeTest.java | What are the exact commutant C and metric-skew algebra k of the derived colour action on the 16D ideal, and what is their structure? | one exact rational system for C (8x256 commutator rows) and one combined system for k (commutator plus metric-skew rows); direct verification of every basis vector; exact structure constants, closure, centre, derived algebra, Killing form and inertia, central idempotents, compact su(2) search | C is 24-dimensional, closed, unital, semisimple (trace rank 24), centre 3, with primitive central idempotents of ranks 4 and 12 and factor dimensions 16 and 8: C = M4(R)(+)M2(C). k is 10-dimensional, closed, compact (k in so(G)), centre 1, derived 9, Killing rank 9 and negative semidefinite; the derived label is su(2)^3(+)u(1). J lies in C and k with J^2=-I and rank 16; the k-centre element has rank 12, so J is not the centre. Compact su(2) triples in k are DERIVED_MODULE_SYMMETRY, not the physical weak group; the supplied weak and hypercharge matrices are not in C. The supplied weak Casimir is retained at 3/4 (complex SU(2) normalization); the real commutator triple is sl(2,R) with unweighted square sum 1/4 and invariant Casimir 3/8, all exact. The non-compiling 128D TwoTierOperatorAlgebraSearchTest was withdrawn to quarantine (WITHDRAWN, not FALSIFIED). | DAOCommutantDerivationTest (5), DAOCommutantStructureTest (8), DAOGaugeActionAuditTest (7), CCDRDerivationUpgradeTest (7); commit fd39323; full suite 1157 green | COMPLETED | TASK_040 |
+| 52 | 2026-12-06 | PHASE_F | TASK_039 | TwoTierOperatorAlgebra.java, TwoTierOperatorAlgebraTest.java | What is the exact associative/Lie algebra generated by the left and right multiplication operators of the Two-Tier algebra, and is the 254-dimensional raw span closed? | exact operator construction from the algebra multiplication table; exact rational Lie closure of the small quaternion factor; modulo-prime closure certificates that reach the ambient endomorphism bound; explicit non-closure witness | The raw span of {L_a,R_a} on the 128D algebra is 254 = 2*128 - dim Z(A) and is NOT Lie closed (witness [L1,L2] on the reduced algebra B). B = H tensor D (64) and A = C tensor B (128, C=Q(i)) are verified entrywise. M(H)=End(H) (16), M(D)=End(D) (256), Lie(H)=7 exactly over Q, Lie(D)=gl(16) (256), Lie(B)=gl(64) (4096), M(B)=End(B) (4096), M(A)=C tensor End(B)=M_64(Q(i)) (8192), Lie(A)=8192, centre C*I (2), derived sl_64(C) (8190). Structural statement only; no Standard Model gauge group or quantum number is derived. | TwoTierOperatorAlgebraTest (12); full suite 1178 green | TESTED_ON_FINITE_CASES | COMPLETED | none | TASK_040 |

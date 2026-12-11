@@ -1,0 +1,120 @@
+{
+  "mapping_version": "1.0",
+  "generated": "2026-12-03",
+  "mappings": [
+    {
+      "MSC_code": "15Axx",
+      "MSC_name": "Determinants and Characteristic Polynomials",
+      "java_class": "mathematics.linear.Determinant",
+      "status": "IMPLEMENTED_VERIFIED",
+      "operations": ["determinant(int[][])", "isSingular(int[][])"]
+    },
+    {
+      "MSC_code": "15Axx", 
+      "MSC_name": "Eigenvalues and Eigenvectors",
+      "java_class": "mathematics.linear.Eigenvalue",
+      "status": "IMPLEMENTED_TESTED",
+      "operations": ["computeEigenvalues(int[][])", "isDiagonalizable(int[][])"]
+    },
+    {
+      "MSC_code": "15Axx",
+      "MSC_name": "Characteristic Polynomials",
+      "java_class": "mathematics.linear.CharacteristicPolynomial",
+      "status": "IMPLEMENTED_TESTED", 
+      "operations": ["computeCharacteristicPolynomial(int[][])", "verifyCayleyHamilton(int[][])"]
+    },
+    {
+      "MSC_code": "15Axx",
+      "MSC_name": "Tensor Algebra",
+      "java_class": "mathematics.linear.Tensor",
+      "status": "IMPLEMENTED_TESTED",
+      "operations": ["scalar()", "fromComponents()", "product()", "contraction()"]
+    },
+    {
+      "MSC_code": "18Axx",
+      "MSC_name": "Category Theory - Categories",
+      "java_class": "mathematics.structures.Category",
+      "status": "IMPLEMENTED_TESTED",
+      "operations": ["addObject()", "addMorphism()", "compose()", "identity()"]
+    },
+    {
+      "MSC_code": "18Axx",
+      "MSC_name": "Category Theory - Morphisms",
+      "java_class": "mathematics.structures.Morphism",
+      "status": "IMPLEMENTED_TESTED",
+      "operations": ["apply()", "compose()"]
+    },
+    {
+      "MSC_code": "18Axx", 
+      "MSC_name": "Category Theory - Functors",
+      "java_class": "mathematics.structures.Functor",
+      "status": "IMPLEMENTED_TESTED",
+      "operations": ["apply()", "compose()", "getNaturalTransformation()"]
+    },
+    {
+      "MSC_code": "13Axx",
+      "MSC_name": "Commutative Rings",
+      "java_class": "mathematics.structures.Ring",
+      "status": "IMPLEMENTED_VERIFIED",
+      "operations": ["getZero()", "getOne()", "multiply()", "add()"]
+    },
+    {
+      "MSC_code": "13Axx",
+      "MSC_name": "Commutative Ring Theory",
+      "java_class": "mathematics.core.CommutativeRing",
+      "status": "IMPLEMENTED_VERIFIED",
+      "operations": ["ofPolynomialRing()", "quotientByIdeal()"]
+    },
+    {
+      "MSC_code": "12Fxx",
+      "MSC_name": "Field Theory - Finite Fields",
+      "java_class": "mathematics.core.Field",
+      "status": "IMPLEMENTED_VERIFIED",
+      "operations": ["rational()", "real()", "complex()", "cardinality()"]
+    },
+    {
+      "MSC_code": "20Jxx",
+      "MSC_name": "Groups - Abstract Group Theory", 
+      "java_class": "mathematics.structures.Group",
+      "status": "IMPLEMENTED_TESTED",
+      "operations": ["cyclic()", "symmetric()"]
+    },
+    {
+      "MSC_code": "55Uxx",
+      "MSC_name": "Simplicial Complexes",
+      "java_class": "mathematics.topology.SimplicialComplex",
+      "status": "IMPLEMENTED_VERIFIED",
+      "operations": ["addSimplex()", "dimension()", "getFaces()", "computeBoundary()"]
+    },
+    {
+      "MSC_code": "55Txx",
+      "MSC_name": "Homology and Cohomology - Chain Complexes",
+      "java_class": "mathematics.topology.ChainComplex",
+      "status": "IMPLEMENTED_TESTED",
+      "operations": ["computeHomologyGroups()", "verifyBoundaryComposition()"]
+    }
+  ],
+  "total_mapped": 13,
+  "existing_repositories": [
+    "ConcreteAlgebra", 
+    "MathTool",
+    "OperationRegistration",
+    "AlgebraFlow",
+    "IntegerMatrix",
+    "RationalMatrix",
+    "IntegerVector",
+    "RationalVector",
+    "Polynomial",
+    "MultivariatePolynomial"
+  ],
+  "coverage_summary": {
+    "MSC2020_categories_covered": 6,
+    "total_MSC2020_top_level": 63,
+    "percentage_covered": "9.5%",
+    "implementation_quality": {
+      "verified": 4,
+      "tested": 8,
+      "unverified": 1
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "session": 19,
+  "input_head": "b57e61f86faaa5bd1d844f915c2f9c46e594f4ff",
+  "input_tree": "0f50791b4111fc7ea25eb505cfff9cd2d7247409",
+  "committed": false,
+  "remote_ci": "none exists; all results local",
+  "toolchain": "Temurin 17.0.21.1, Maven 3.9.11 offline",
+  "baseline_unmodified_b57e61f": {
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "exit": 0,
+    "tests": 1624,
+    "suites": 207,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 2444
+  },
+  "final": {
+    "maven": {
+      "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+      "exit": 0,
+      "tests": 1636,
+      "suites": 208,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1405,
+      "new_suite": "Task242To305CampaignExactTest: 12 tests, 137.8 s"
+    },
+    "python": {
+      "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+      "exit": 0,
+      "tests": 289,
+      "seconds": 634,
+      "new": "tools/test_task242_plus_independent.py: 14"
+    },
+    "catalog": {
+      "command": "python3 tools/sync_native_catalog.py --check",
+      "exit": 0,
+      "operations": 2188,
+      "builders": 83
+    },
+    "coverage": {
+      "command": "python3 tools/coverage.py --check",
+      "exit": 0,
+      "concepts": 2678,
+      "domains": 112,
+      "extensions": 9
+    }
+  },
+  "tree_identity": {
+    "source_test_tools_sha256_at_test_time": "bbfbad3442228372eebcbb5f4803435fb000043e8039543923f003aa47118a9f",
+    "source_test_tools_sha256_final": "bbfbad3442228372eebcbb5f4803435fb000043e8039543923f003aa47118a9f",
+    "scope": "sha256 over sorted sha256sum of groupimp/src and tools *.java/*.py/*.tsv",
+    "full_worktree_git_tree_at_test_time": "33154666a0ebf94e43928e817db7d1172692920f",
+    "note": "full tree differs at the end only by documentation files written after the test run (docs/audit/*, SESSION18/19 reports)"
+  },
+  "changed_code_sha256": {
+    "docs/CROSS_DOMAIN_OPERATION_CATALOG.md": "13ca9caeb8030686f5f00f54e6004d2e12dd49a0b714b99c3f85abeece90f180",
+    "docs/MATHEMATICS_COVERAGE.md": "a85a210e453c65e73427104561a2340666c8025994c6406b2ac5ff1700710a18",
+    "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java": "a6b0e6c0d38c94715014bc2b9887d5160996523f13111ea09ee471c13a199726",
+    "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java": "c82f91ed892022ff5142ef3893fbdf0b5a3c5020ecc37999738ccb0eac571793",
+    "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java": "5ffed1240ab8f377b65254be7a2a3f2bb1c971ec6963da3362b235edeed73390",
+    "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java": "abe2e9990a48cd25fbcf055fe3c3d20ab7120ae09f0f4ced7434cb6a0e1c9006",
+    "groupimp/src/main/java/mathematics/topology/FiniteCausalSet.java": "856e3a7d9eb556188e552090ebc61ba31eb5584424eba717d78eb83f364954c5",
+    "groupimp/src/test/java/mathematics/numbers/Task242To305CampaignExactTest.java": "4db80604f1b7199f1ec3cc28eb02ae542a7156ed704d42aee928f4d287cde107",
+    "groupimp/src/test/resources/mathematics/concrete-catalog.tsv": "6dc35c6a73ec982ce86286fd355e4a337a62940f688e1e088f8db7b306ab1f75",
+    "mathematics-coverage.json": "fb63ede2c9a400e707b66a47caf5965414db2a23077198f516442252e31a9304",
+    "tools/test_task242_plus_independent.py": "59caf99666443080bde8ef47f0d02098e5368cddcad9448a557a77ee45a74851"
+  }
+}

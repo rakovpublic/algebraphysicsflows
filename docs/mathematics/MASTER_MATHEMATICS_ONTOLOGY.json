@@ -1,0 +1,53 @@
+{
+  "ontology_version": "1.0",
+  "generated": "2026-12-03",
+  "structure": {
+    "root": "Mathematical Universe",
+    "taxonomy_sources": ["MSC2020", "Supplementary Taxonomy"]
+  },
+  "categories": [
+    {
+      "name": "Linear Algebra (15-xx)",
+      "subcategories": [
+        {"code": "15A", "name": "Matrices and Determinants", "concepts": ["determinant", "minor_expansion", "cofactor"], "implemented": true},
+        {"code": "15B", "name": "Matrix Theory", "concepts": ["eigenvalues", "eigenvectors", "diagonalization"], "implemented": true},
+        {"code": "15C", "name": "Numerical Linear Algebra", "concepts": ["LU_decomposition", "QR_decomposition"], "implemented": false}
+      ]
+    },
+    {
+      "name": "Category Theory (18-xx)", 
+      "subcategories": [
+        {"code": "18A", "name": "Category Theory", "concepts": ["categories", "morphisms", "functors"], "implemented": true},
+        {"code": "18D", "name": "Homological Algebra", "concepts": ["chain_complexes", "homology_groups"], "implemented": false}
+      ]
+    },
+    {
+      "name": "Ring Theory (13-xx)",
+      "subcategories": [
+        {"code": "13A", "name": "Commutative Rings", "concepts": ["principal_ideals", "polynomial_rings"], "implemented": true}
+      ]
+    },
+    {
+      "name": "Field Theory (12-xx)",
+      "subcategories": [
+        {"code": "12F", "name": "Finite Fields", "concepts": ["Galois_fields", "field_extensions"], "implemented": true}
+      ]
+    },
+    {
+      "name": "Group Theory (20-xx)",
+      "subcategories": [
+        {"code": "20C", "name": "Groups and Representations", "concepts": ["groups", "representations"], "implemented": true}
+      ]
+    },
+    {
+      "name": "Algebraic Topology (55-xx)",
+      "subcategories": [
+        {"code": "55N", "name": "Homotopy Theory", "concepts": ["sim_plicial_complexes"], "implemented": true},
+        {"code": "55T", "name": "Homology and Cohomology", "concepts": ["chain_complexes"], "implemented": true}
+      ]
+    }
+  ],
+  "implementation_mapping": {
+    "MSC2020_to_java": "see MATHEMATICS_TO_JAVA_MAPPING.json"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "session": 20,
+  "dependencies": {
+    "T314": [
+      "native FiniteCausalTriangulation strips"
+    ],
+    "T316": [
+      "T314",
+      "Spin(2) double cover"
+    ],
+    "T317": [
+      "T316",
+      "H^1(T^2;Z2)=Z2^2"
+    ],
+    "T318": [
+      "T316",
+      "Pythagorean Wick shapes (input)"
+    ],
+    "T320": [
+      "T318",
+      "T319",
+      "Gauss formula",
+      "U(1) tree-flow flux"
+    ],
+    "T321": [
+      "T320",
+      "area-weighted inner product (input)"
+    ],
+    "T324": [
+      "T320",
+      "exactHermitianInertia",
+      "exact vertex-holonomy winding"
+    ],
+    "T326": [
+      "T320",
+      "S19 T247"
+    ],
+    "T327": [
+      "Wick shape alpha (input)"
+    ],
+    "T328/T343": [
+      "T324",
+      "T317"
+    ],
+    "T335": [
+      "Wilson kernel r=1,m=1",
+      "unitarity of W_mu",
+      "commutator-plaquette lemma"
+    ],
+    "T333": [
+      "T335",
+      "continuity of the overlap index"
+    ],
+    "T331": [
+      "CRT over Q[x]",
+      "minimal polynomial"
+    ],
+    "T345": [
+      "native RationalOctonion"
+    ],
+    "T346": [
+      "T345",
+      "octonion conjugation"
+    ],
+    "T348": [
+      "native multiplication table",
+      "signed-permutation enumeration"
+    ],
+    "T352": [
+      "S19 commutant",
+      "Gamma grading",
+      "Witten parity"
+    ],
+    "T353": [
+      "T352",
+      "one-chirality requirement (input)",
+      "T346 orientation (input)"
+    ],
+    "T357": [
+      "S19 commutant",
+      "T3_R Cartan"
+    ],
+    "T358": [
+      "T357",
+      "native Casimirs C2,C3"
+    ],
+    "T359": [
+      "T358"
+    ],
+    "T360": [
+      "T358",
+      "globalQuotientOrder"
+    ],
+    "T364": [
+      "V+conj V",
+      "gauge generators",
+      "D+conj D"
+    ],
+    "T365": [
+      "associative envelope of L_O = M8(R)"
+    ],
+    "T369": [
+      "S19 T216.1' support theorem",
+      "maximal-torus reduction"
+    ],
+    "T374": [
+      "S18 T218/C2 (n=1 identity)",
+      "block-diagonal closed chains"
+    ],
+    "T382": [
+      "native RationalDixonZ2",
+      "g2",
+      "grading automorphism alpha"
+    ],
+    "T403": [
+      "native CFS causalType",
+      "Gallai: C5 not a comparability graph"
+    ],
+    "N1(P1)": [
+      "T324 for all triangulations (OPEN)",
+      "uniform locality (OPEN)",
+      "continuum limit (OPEN)"
+    ],
+    "N2(P1)": [
+      "J selector (NO-GO T348)",
+      "module selection (OPEN)"
+    ],
+    "N3(P1)": [
+      "orientation selector (NO-GO T346)",
+      "first order (T365: needs chosen subalgebra)"
+    ],
+    "N4(P1)": [
+      "T353 (conditional)",
+      "hypercharge selector (NO-GO T359)",
+      "generations (NO-GO)"
+    ],
+    "N5(P1)": [
+      "Yukawa coefficients (free)"
+    ],
+    "N6(P1)": [
+      "T358",
+      "limiting action (OPEN)"
+    ]
+  },
+  "critical_path_P1": [
+    "J selection (T348 no-go)",
+    "chirality orientation (T346)",
+    "chiral weak embedding (T353, conditional)",
+    "hypercharge (T359, free)",
+    "first order (T365, input)",
+    "continuum (open)"
+  ],
+  "minimal_unresolved_theorem_set_P1": [
+    "a CCDR-native functional selecting a complex structure J and an orientation",
+    "an associative internal algebra derived from CCDR data satisfying order-zero/first-order on V+conj V",
+    "uniform-in-refinement locality/admissibility on simplicial CDT",
+    "a generation-multiplicity selector"
+  ],
+  "obstruction_classification": {
+    "T348": "fundamental under the stated symmetry data (Aut(O) transitive)",
+    "T346": "fundamental (L/R exchanged by conjugation)",
+    "T359": "fundamental within the native u(1) span",
+    "T365": "construction-specific (associative envelope); avoidable only by an added choice",
+    "T382": "construction-specific (O-factor derivation ansatz)",
+    "T247": "construction-specific (bypassed by Gauss-form operator, T326)",
+    "T403": "fundamental for relation-preserving CFS->CST maps",
+    "T374 failure of Q_B=2Q_S": "fundamental for n=2 split support"
+  }
+}

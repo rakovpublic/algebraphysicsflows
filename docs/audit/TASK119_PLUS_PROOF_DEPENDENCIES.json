@@ -1,0 +1,108 @@
+{
+ "T116.1": {
+  "depends": [
+   "Task108 KKT multiplier Z>=0",
+   "Shapiro second-order sigma term for PSD cone",
+   "exact block LDL"
+  ],
+  "grade": "P2/P5"
+ },
+ "T116.2": {
+  "depends": [
+   "T116.1",
+   "linearised Clifford equations"
+  ],
+  "grade": "P2/P5"
+ },
+ "C116.3": {
+  "depends": [
+   "numerical composition"
+  ],
+  "grade": "P2 numerical counterexample"
+ },
+ "T119.1": {
+  "depends": [
+   "native strips",
+   "exact null spaces"
+  ],
+  "grade": "P2/P5"
+ },
+ "L119.2": {
+  "depends": [
+   "T119.1",
+   "Delta|C0,Delta|C2 nonzero"
+  ],
+  "grade": "P4"
+ },
+ "T119.4": {
+  "depends": [
+   "spectral pairing of anticommuting involution"
+  ],
+  "grade": "P4"
+ },
+ "T120.1": {
+  "depends": [
+   "alternativity",
+   "L_uR_u eigen-decomposition"
+  ],
+  "grade": "P4/P5"
+ },
+ "P120.2": {
+  "depends": [
+   "T120.1",
+   "G2 transitive on S^6"
+  ],
+  "grade": "P4"
+ },
+ "P120.3": {
+  "depends": [
+   "T119.4"
+  ],
+  "grade": "P4"
+ },
+ "T121.1": {
+  "depends": [
+   "chain-pair gluing",
+   "segment series (1+4x)^-1/2"
+  ],
+  "grade": "P4/P5"
+ },
+ "T121.2": {
+  "depends": [
+   "T121.1",
+   "pole x*=2+sqrt5",
+   "Szego bound",
+   "Perron asymptotics"
+  ],
+  "grade": "P4"
+ },
+ "L122.1": {
+  "depends": [
+   "cyclic trace + relabelling"
+  ],
+  "grade": "P4"
+ },
+ "T122.2": {
+  "depends": [
+   "existing boundedness theorem (Task108-118)",
+   "spherical 2-design characterisation"
+  ],
+  "grade": "P4"
+ },
+ "T122.3": {
+  "depends": [
+   "T122.2",
+   "exact 9-atom design",
+   "exact O(3) symmetry search"
+  ],
+  "grade": "P5"
+ },
+ "P.1": {
+  "depends": [
+   "Pachner f-vector deltas",
+   "Klee Dehn-Sommerville",
+   "Pachner connectivity of PL manifolds"
+  ],
+  "grade": "P4/P5"
+ }
+}

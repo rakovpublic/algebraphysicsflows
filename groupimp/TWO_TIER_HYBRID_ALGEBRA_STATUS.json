@@ -1,0 +1,56 @@
+{
+  "tier1": {
+    "definition": "(Q(i) tensor H(Q) tensor O(Q)) semidirect C2, 64 Q(i) coordinates",
+    "implementation": "mathematics/numbers/RationalDixonZ2.java; algebra/concrete/RationalDixonZ2Algebra.java",
+    "associative": false,
+    "associator_witness": "[i,j,l] = 2*KL != 0",
+    "z2_grading_verified": true,
+    "alpha_involutive_automorphism_verified": true,
+    "evidence": ["DixonZ2GradingTest", "NativeDixonZ2AlgebraTest", "TwoTierEmbeddingObstructionTest"]
+  },
+  "tier2": {
+    "full_definition": "H(Q)((Z;sigma,1)) with sigma(q)=i*q*i^-1 and tau=1",
+    "implemented_carrier": "H(Q)(t), rational-function subring, four Q(t) coordinates",
+    "associative": true,
+    "sigma_involutive_automorphism_verified": true,
+    "skew_law_verified": true,
+    "tau_normalized": "1",
+    "evidence": ["TwistedHahnMalcevNeumannStructureTest", "NativeTwistedHahnMalcevNeumannTest"]
+  },
+  "full_embedding": {
+    "claim": "Tier 1 embeds injectively and multiplicatively in Tier 2 while preserving all products",
+    "status": "FALSIFIED",
+    "reason": "Tier 2 is associative; injective multiplicative maps preserve associativity, but Tier 1 has a nonzero associator",
+    "proof": "f((ab)c)=f(a)f(b)f(c)=f(a(bc)); injectivity implies (ab)c=a(bc)",
+    "dependent_claims_invalidated": [
+      "any full two-tier embedding of the nonassociative crossed product",
+      "any identification of the octonion directions l,il,jl,kl with elements of the associative target",
+      "any branch result that presumes such an embedding"
+    ]
+  },
+  "available_constructions": {
+    "quaternion_slice_embedding": "IMPLEMENTED_AND_TESTED (partial subalgebra only)",
+    "regular_left_multiplication_representation": "IMPLEMENTED_AND_TESTED (Q-linear, explicitly not multiplicative)",
+    "associative_quotient_by_associator_ideal": "IMPLEMENTED_AND_TESTED_ON_FINITE_EXAMPLES (not faithful; octonion quotient is zero)",
+    "non_faithful_representation": "NOT_ESTABLISHED"
+  },
+  "associative_quotient": {
+    "implementation": "mathematics/numbers/FiniteDimensionalAlgebra.java; mathematics/numbers/AssociativeQuotient.java",
+    "construction": "span of all associators closed under left and right multiplication by the algebra basis; explicit complement; exact quotient structure constants",
+    "witness_3d": "quotient dimension 2, associative; the associator generator is projected to zero",
+    "octonions": "the associator ideal is the whole 8-dimensional algebra, so the quotient is zero-dimensional",
+    "faithful": false,
+    "reopens_full_embedding": false,
+    "evidence": ["AssociativeQuotientTest"]
+  },
+  "six_paths": {
+    "CDT-TwoTier": "BLOCKED",
+    "CST-TwoTier": "BLOCKED",
+    "CFS-TwoTier": "BLOCKED"
+  },
+  "not_claimed": [
+    "that the Java conversion method establishes an algebra embedding",
+    "that the represented H(Q)(t) subring is the full HMN completion",
+    "that the quaternion-slice embedding extends to the octonion or odd-block directions"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+ "session": 24,
+ "verification_status": "LOCAL FINAL CHECKS PASSED; CI NOT VERIFIED",
+ "starting_HEAD": "89206364049bc3dc822efe4810c5fca99a9ef735",
+ "ending_HEAD": "89206364049bc3dc822efe4810c5fca99a9ef735 (working tree modified, uncommitted)",
+ "environment": {
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (/tmp/ccdr-java-toolchain/maven)",
+  "python": "Python 3.14.4",
+  "os": "Linux sandbox, offline Maven (-o)"
+ },
+ "baseline_pristine_89206364": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "exit_code": 0,
+  "tests": 1666,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "time": "34:51 min"
+ },
+ "final_working_tree": {
+  "maven": {
+   "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+   "exit_code": 0,
+   "tests": 1671,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": 213,
+   "time": "25:59 min",
+   "new": "Task733PlusSession24Test 5 tests"
+  },
+  "python": {
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+   "exit_code": 0,
+   "tests": 340,
+   "skipped": 0,
+   "new": "test_task733_plus_independent 5 tests"
+  },
+  "sync_native_catalog_check": {
+   "exit_code": 0,
+   "operations": 2216,
+   "builders": 83
+  },
+  "coverage_check": {
+   "exit_code": 0,
+   "concepts": 2706
+  },
+  "git_diff_check": {
+   "exit_code": 0,
+   "note": "after git add -N of new files; trailing-whitespace-only fix in tools/session24_*.py after the full Python run, followed by a passing rerun of test_task733_plus_independent (5 tests)"
+  }
+ },
+ "source_sha256": {
+  "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java": "5bb5f744bd01d8d8cd228eb53b6a35c58141a4832fe7648e39ccb70fdca2def9",
+  "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java": "15aef881ed06a8a29b06bd7e8196dacf3354ed7ff5569c95d9b6aeb5480724b1",
+  "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java": "3cc3484dafdc12a706bc086f5e1ca5ff28b4058cdda1df3134d40b6be6c1bfed",
+  "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java": "13d8b340eccbbd7fdaa9c590d1e3040d577a2e48f26a4611e4c80a546c15b696",
+  "groupimp/src/test/java/mathematics/numbers/Task733PlusSession24Test.java": "0ed394920525c524e21289050e679cb435dad5d1f910da5f019308d1a864e536",
+  "groupimp/src/test/resources/mathematics/concrete-catalog.tsv": "91bf9eeb995f5c438502cc1f9f4d57c2e0bd9c2c942d99e3cf6f065e52b130bc",
+  "tools/session24_cdt_fibre.py": "934801625f45977d58629b94c3fd6610edf4879d8f20a56060581114641121c6",
+  "tools/session24_core.py": "54ff46de6e2caa86e9507739e43c43317f952fc31be422b20f7ec7a9bef10554",
+  "tools/session24_dixon.py": "b1e05589777d8dab9e3180e649f05781fe024f7c5729efee824cedb6e44a749b",
+  "tools/session24_majorana.py": "5085476cbd1531b3769eb8cb4b37a7abb5e4193b0d6367b8d305c3624b47a3e7",
+  "tools/sync_native_catalog.py": "9d60772f582a2c914b3152ded3622b75db360c96c93b5cb23ff9caa7e4a80de5",
+  "tools/test_task733_plus_independent.py": "8966e7b848445fdb60c123b065da671ea463f6ca5d4d003f1ab0a29b391eebe6"
+ },
+ "note": "Passing tests do not prove theorems; mathematical statuses are in TASK733_PLUS_MATHEMATICAL_RESULTS.md.",
+ "session25_provenance_update": {
+  "committed_as": "744a75986595b2916ede70ba5a977ee45e681108",
+  "tree": "a95ced9ec34973cbe037cdf5eaf22db13d111480",
+  "identical_to_working_tree_tested_here": true,
+  "note": "The Session 24 results above were obtained on a working tree byte-identical to commit 744a759 (input 8920636). Not CI. Session 25 reran the full suite on a pristine 744a759 worktree; see TASK749_PLUS_VERIFICATION_SUMMARY.json."
+ }
+}

@@ -1,0 +1,118 @@
+{
+  "task_range": [
+    100,
+    102
+  ],
+  "input_head": "413c5a3805a7825015f29f8a4657b9d8c49f6056",
+  "parent_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "UNCOMMITTED research extension; no commit/push/reset/history rewrite",
+  "physical_SM_derived": false,
+  "six_physical_paths": {
+    "P1": "OPEN",
+    "P2": "OPEN",
+    "P3": "OPEN",
+    "P4": "OPEN",
+    "P5": "OPEN",
+    "P6": "OPEN"
+  },
+  "commands": {
+    "focused": {
+      "command": "mvn -B -f groupimp/pom.xml \"-Dtest=Task100HermitianSelectorExactTest,Task101OddFactorParityExactTest,Task102FactorSubsetParityExactTest\" test",
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exit_status": 0,
+      "log": "evidence/task100/focused7.log"
+    },
+    "full_clean_verify": {
+      "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+      "tests": 1539,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "maven_total_time": "12:29 min",
+      "wall_seconds": 749,
+      "build": "SUCCESS",
+      "exit_status": 0,
+      "raw_exit_file": "exit=0",
+      "suites": 192,
+      "log": "evidence/task100/full-verify-final.log",
+      "surefire_XML_directory": "evidence/task100/final-surefire"
+    },
+    "python": [
+      {
+        "script": "tools/test_task100_independent.py",
+        "log": "evidence/task100/python1-final.log",
+        "tests": 14,
+        "seconds": 92.749,
+        "ok": true,
+        "exit_status": 0
+      },
+      {
+        "script": "tools/test_task102_independent.py",
+        "log": "evidence/task100/python2-final.log",
+        "tests": 7,
+        "seconds": 0.008,
+        "ok": true,
+        "exit_status": 0
+      }
+    ]
+  },
+  "manifest": {
+    "path": "evidence/task100/tested-source-manifest.json",
+    "entries": 631,
+    "sha256": "d0e62968870e9dd6ce55c73001d245e7f8d435983ba2d30ac135d6159483c7a3",
+    "reconciliation": {
+      "prior_entries": 629,
+      "new_entries": 631,
+      "unchanged_entries": 629,
+      "added_entries": [
+        "groupimp/src/test/java/mathematics/numbers/Task102FactorSubsetParityExactTest.java",
+        "tools/test_task102_independent.py"
+      ],
+      "changed_entries": [],
+      "removed_entries": [],
+      "unexpected_added_entries": [],
+      "unexpected_changed_entries": [],
+      "unexpected_removed_entries": []
+    }
+  },
+  "source_immutability": {
+    "production_java_entries": 409,
+    "test_java_entries": 193,
+    "tool_entries": 23,
+    "catalog_sha256": "3b4fdffb3762411ce1d274fdee6e96f4b8952a13faafb10e3d5a60c463656e2f"
+  },
+  "architecture": {
+    "new_engine": false,
+    "new_registry": false,
+    "new_arithmetic": false,
+    "new_carrier": false,
+    "registered_operations": 6,
+    "facades": [
+      "DAOModuleFlow",
+      "TwoTierFlow"
+    ],
+    "native_owners": [
+      "RationalDixonZ2",
+      "FiniteAlgebraFieldAction"
+    ]
+  },
+  "proof_grades": {
+    "involution_certificate": "P2/P5 finite; P4 identity",
+    "nilpotent_exclusion": "P4",
+    "restricted_CFS_gap": "P3/P4",
+    "odd_factor_parity": "P4",
+    "factor_subset_classification": "P2/P5 finite"
+  },
+  "known_limits": [
+    "Self-adjoint restriction is not physically justified",
+    "Exact full-Dixon restricted gap m_+ is OPEN; only 0<m_+<=4/3 is known",
+    "Full K_+ minimiser classification is OPEN",
+    "Five-factor locked intersection remains singular; parity explains but does not repair it",
+    "No physical SM algebra/module/charge/Higgs/generation/continuum selected"
+  ],
+  "generated_at": "2026-12-08T04:30:24+0200"
+}

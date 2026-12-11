@@ -1,0 +1,518 @@
+package algebraflow.imp;
+
+import algebra.concrete.ConcreteMathematics;
+import algebraflow.IAlgebraFlow;
+import mathematics.numbers.DAOJointModuleDecomposition;
+import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
+import java.util.Collections;
+import java.util.List;
+
+/** Typed entry point delegating execution entirely to the existing AlgebraFlow engine. */
+public final class DAOModuleFlow {
+    private DAOModuleFlow() { }
+    public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
+        return math.flow(math.finiteVectors,Collections.singletonList(signs))
+                .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);
+    }
+    public static IAlgebraFlow<RationalMatrix> oddScalarChannels(ConcreteMathematics math,RationalMatrix descriptor,RationalMatrix potentials) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performCustomResultOperation("CCDRFinitePath.semisimple-odd-scalar-channels",potentials);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeAnticommutatorPotential(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-anticommutator-potential",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeInvolutionDefects(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-involution-defects",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeHermitianProjection(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-hermitian-projection",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeNullProductCertificate(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-null-product-certificate",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeHermitianAnticommutatorPotential(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-hermitian-anticommutator-potential",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeInvolutionCertificate(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-involution-certificate",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeAdjointCertificate(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-adjoint-certificate",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeOrderThreeAutomorphism(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-order-three-automorphism",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> finiteZ2GftSexticFrg(ConcreteMathematics math,RationalVector parameters) {
+        return math.flow(math.finiteVectors,Collections.singletonList(parameters)).performAlgebraTransfer("CCDRFinitePath.finite-z2-gft-sextic-frg");
+    }
+    public static IAlgebraFlow<RationalMatrix> restrictedAnomalies(ConcreteMathematics math,RationalMatrix descriptor,RationalMatrix potentials) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performCustomResultOperation("CCDRFinitePath.semisimple-restricted-anomaly-coefficients",potentials);
+    }
+    public static IAlgebraFlow<RationalMatrix> innerOneForms(ConcreteMathematics math,RationalMatrix operator,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(operator)).performCustomResultOperation("CCDRFinitePath.semisimple-inner-one-form-basis",descriptor);
+    }
+    public static IAlgebraFlow<RationalMatrix> seesawSchur(ConcreteMathematics math,RationalMatrix dirac,RationalMatrix heavy) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(dirac)).performCustomResultOperation("CCDRFinitePath.conditional-seesaw-schur",heavy);
+    }
+    public static IAlgebraFlow<RationalMatrix> cfsSpinProjectors(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-spin-projectors");
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeCommutatorPotential(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-commutator-potential",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> finiteZ2GftClosure(ConcreteMathematics math) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.finite-z2-gft-closure-projector");
+    }
+    public static IAlgebraFlow<RationalMatrix> finiteZ2GftFrg(ConcreteMathematics math,RationalVector parameters) {
+        return math.flow(math.finiteVectors,Collections.singletonList(parameters)).performAlgebraTransfer("CCDRFinitePath.finite-z2-gft-quartic-frg");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleChiralAnomalyCoefficients(ConcreteMathematics math,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performOneOperandOperation("CCDRFinitePath.semisimple-chiral-anomaly-coefficients");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleChiralIntersection(ConcreteMathematics math,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performOneOperandOperation("CCDRFinitePath.semisimple-chiral-intersection");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleGradedFirstOrderCertificate(ConcreteMathematics math,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performOneOperandOperation("CCDRFinitePath.semisimple-graded-first-order-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleGradedFirstOrderProjection(ConcreteMathematics math,RationalMatrix operator,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(operator)).performCustomResultOperation("CCDRFinitePath.semisimple-graded-first-order-projection",descriptor);
+    }
+    public static IAlgebraFlow<RationalMatrix> cfsHermitianCoercivityCertificate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-coercivity-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleBimoduleGaugeCertificate(ConcreteMathematics math,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor))
+                .performOneOperandOperation("CCDRFinitePath.semisimple-bimodule-gauge-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleBimoduleProjection(ConcreteMathematics math,RationalMatrix operator,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(operator))
+                .performCustomResultOperation("CCDRFinitePath.semisimple-bimodule-first-order-projection",descriptor);
+    }
+    public static IAlgebraFlow<RationalMatrix> semisimpleBimoduleCertificate(ConcreteMathematics math,RationalMatrix operator,RationalMatrix descriptor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(operator))
+                .performCustomResultOperation("CCDRFinitePath.semisimple-bimodule-first-order-certificate",descriptor);
+    }
+    public static IAlgebraFlow<RationalMatrix> regularBimoduleProjection(ConcreteMathematics math,RationalMatrix operator) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(operator))
+                .performOneOperandOperation("CCDRFinitePath.regular-bimodule-first-order-projection");
+    }
+    public static IAlgebraFlow<mathematics.numbers.FiniteCausalFermionSystem> cfsSphereRotate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure,RationalVector parameters) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName())
+                .performCustomMemberOperation("CCDRFinitePath.cfs-hermitian-sphere-rotate",parameters);
+    }
+    public static IAlgebraFlow<RationalMatrix> cfsSphereRotationJets(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName())
+                .performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-sphere-rotation-jets");
+    }
+    public static IAlgebraFlow<RationalMatrix> cfsFixedMomentDescent(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName())
+                .performAlgebraTransfer("CCDRFinitePath.cfs-fixed-moment-descent-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> conditionalMajorana(ConcreteMathematics math,RationalMatrix chargesAndMass) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(chargesAndMass))
+                .performOneOperandOperation("CCDRFinitePath.conditional-majorana-charge-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> conditionalOrbifold(ConcreteMathematics math,mathematics.linear.RationalVector signs) {
+        return math.flow(math.finiteVectors,Collections.singletonList(signs))
+                .performAlgebraTransfer("O(Q).octonion-conditional-orbifold-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> gradedOctonionDouble(ConcreteMathematics math) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName())
+                .performAlgebraTransfer("O(Q).octonion-graded-complex-double-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> complexification(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metric) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionOperation("complexification-certificate",metric);
+    }
+    public static IAlgebraFlow<RationalMatrix> complexModule(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metricAndJ) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionOperation("complex-module-certificate",metricAndJ);
+    }
+    public static IAlgebraFlow<RationalMatrix> complexEigenprojector(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metricAndJ) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionOperation("complex-eigenprojector",metricAndJ);
+    }
+    public static IAlgebraFlow<RationalMatrix> complexProjectors(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metricAndJ) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionFlatOperation("complex-primitive-projectors",metricAndJ);
+    }
+    public static IAlgebraFlow<RationalMatrix> complexHermitianCommutant(ConcreteMathematics math,List<RationalMatrix> generators,RationalMatrix metricAndJ) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performLeftProjectionFlatOperation("complex-hermitian-commutant",metricAndJ);
+    }
+    public static IAlgebraFlow<DAOJointModuleDecomposition.Result> execute(ConcreteMathematics math,List<RationalMatrix> generators) {
+        return math.flow(math.daoModules,Collections.singletonList(new DAOJointModuleDecomposition(generators)))
+                .performAlgebraTransfer("analyze");
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeTraceFormCertificate(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-trace-form-certificate",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeUniformMeasureEnergies(ConcreteMathematics math,mathematics.topology.FiniteAlgebraFieldAction action,RationalMatrix field) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldActions,Collections.singletonList(action)),math,math.ccdrFinitePaths.fieldActions.getAlgebraName()).performLeftProjectionOperation("CCDRFinitePath.field-native-uniform-measure-energies",field);
+    }
+    public static IAlgebraFlow<RationalMatrix> anticommutationGraph(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-anticommutation-graph");
+    }
+    public static IAlgebraFlow<RationalMatrix> cliffordSystemCertificate(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-clifford-system-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> spinCentraliserProfile(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-spin-centraliser-profile");
+    }
+    public static IAlgebraFlow<RationalMatrix> oddCliffordVolumeCertificate(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-odd-clifford-volume-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> hermitianTripleTraceTable(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-triple-traces");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionParallelImaginaryProjector(ConcreteMathematics math,mathematics.topology.FiniteAlgebraConnection connection) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.fieldConnections,Collections.singletonList(connection)),math,math.ccdrFinitePaths.fieldConnections.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.connection-octonion-parallel-imaginary-projector");
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeMomentEnergyCertificate(ConcreteMathematics math,RationalMatrix factor) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(factor)).performOneOperandOperation("CCDRFinitePath.carrier-native-moment-energy-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> spinRightComplexCompatibilityForm(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.carrier-spin-right-complex-compatibility-form");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionSpinTransportCertificate(ConcreteMathematics math,RationalMatrix transport) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(transport)).performOneOperandOperation("CCDRFinitePath.octonion-spin-transport-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionLeftSpinCentraliserProfile(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.octonion-left-spin-centraliser-profile");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionFullOrthogonalCentraliserProfile(ConcreteMathematics math,RationalMatrix elements) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(elements)).performOneOperandOperation("CCDRFinitePath.octonion-full-orthogonal-centraliser-profile");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionColourWeakCertificate(ConcreteMathematics math,RationalVector unit) {
+        return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.octonion-colour-weak-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> dixonHermitianCliqueProfile(ConcreteMathematics math) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.unit,Collections.singletonList(mathematics.foundations.Unit.INSTANCE)),math,math.unit.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.dixon-hermitian-clique-profile");
+    }
+    /** Task113/P1 facade: [u_0..u_7, periodic 0/1, layer sizes...]. */
+    public static IAlgebraFlow<RationalMatrix> octonionCdtChiralKernelCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-cdt-chiral-kernel-certificate");
+    }
+    /** Task114/P1 facade: [u_0..u_7, periodic 0/1, layer sizes...]; non-flat colour transport, index rigidity. */
+    public static IAlgebraFlow<RationalMatrix> octonionCdtTwistedChiralIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-cdt-twisted-chiral-index-certificate");
+    }
+    /** Task115 facade: [m0,m1,m2, periodic 0/1, layer sizes...]; on-site chiral index law on a native CDT strip. */
+    public static IAlgebraFlow<RationalMatrix> cdtOnSiteIndexLaw(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-on-site-index-law");
+    }
+    /** Task118 facade: complex-conjugation mirror certificate of the actual n=1 CFS action. */
+    public static IAlgebraFlow<RationalMatrix> hermitianMirrorCertificate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-mirror-certificate");
+    }
+    /** Task119 facade: [periodic 0/1, layer sizes...]; Kaehler-Dirac/staggered local chirality audit of the CDT cochain operator. */
+    public static IAlgebraFlow<RationalMatrix> cdtKahlerDiracChiralityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-kahler-dirac-chirality-certificate");
+    }
+    /** Task121 facade: [N_max]; exact E chi, E chi^2, Var chi of random 2D-order complexes. */
+    public static IAlgebraFlow<RationalMatrix> cstRandomOrderEulerMoments(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-random-order-euler-moments");
+    }
+    /** Task122 facade: exact O(3) chirality decision of an n=1 Hermitian CFS measure and its mirror mixture. */
+    public static IAlgebraFlow<RationalMatrix> hermitianChiralityCertificate(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-chirality-certificate");
+    }
+    /** Direction 7 facade: [d]; Pachner-invariant on-site index law Ind = chi m_0. */
+    public static IAlgebraFlow<RationalMatrix> pachnerIndexLaw(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.pachner-index-law");
+    }
+    /** Task120 facade: [x_1..x_7,y_1..y_7]; complex-structure pencil L_x+R_y on the actual O(Q). */
+    public static IAlgebraFlow<RationalMatrix> octonionComplexStructurePencil(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-complex-structure-pencil");
+    }
+    /** Task123 facade: [periodic 0/1, layers...]; primal+dual doubled Kaehler-Dirac complex and Hodge grading (index identically 0). */
+    public static IAlgebraFlow<RationalMatrix> cdtDoubledHodgeKahlerDiracCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-doubled-hodge-kahler-dirac-certificate");
+    }
+    /** Task124/127/128 facade: [m,q,s,periodic,layers...]; exact Z4-gauged Ginsparg-Wilson/overlap indices via Sylvester inertia. */
+    public static IAlgebraFlow<RationalMatrix> cdtGaugedOverlapIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-gauged-overlap-index-certificate");
+    }
+    /** Task125 facade: [d], d=2,3; causal-type fibre index law under CDT foliation-preserving moves. */
+    public static IAlgebraFlow<RationalMatrix> cdtFoliatedMoveIndexLaw(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-foliated-move-index-law");
+    }
+    /** Task125 facade: [m_v,m_s,m_t,m21,m12,periodic,layers...]; typed-fibre index on an actual strip. */
+    public static IAlgebraFlow<RationalMatrix> cdtTypedFibreIndex(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-typed-fibre-index");
+    }
+    /** Task126 facade: [r,periodic,layers...]; support-radius-r commutant/anticommutant versus native word span. */
+    public static IAlgebraFlow<RationalMatrix> cdtRangeChiralityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-range-chirality-certificate");
+    }
+    /** Task137 facade: [q,s,periodic,layers...]; exact tr D_U^2, tr D_U^4 and the induced Wilson plaquette action. */
+    public static IAlgebraFlow<RationalMatrix> cdtGaugedWilsonTraceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-gauged-wilson-trace-certificate");
+    }
+    /** Task140/141 facade: [N_max<=8]; exact Pauli-Jordan Pfaffian distribution over random 2D orders. */
+    public static IAlgebraFlow<RationalMatrix> cstPauliJordanPfaffianDistribution(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-pauli-jordan-pfaffian-distribution");
+    }
+    /** Task129/131/132 facade: [copies]; su(3)-centraliser on O(Q)^n (DA/O only). */
+    public static IAlgebraFlow<RationalMatrix> octonionColourCentraliserCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-colour-centraliser-certificate");
+    }
+    /** Task142/143/145 facade: mirror-mixture energy gap Q_S, Q_B of an n=1 Hermitian CFS measure. */
+    public static IAlgebraFlow<RationalMatrix> hermitianMirrorEnergyGap(ConcreteMathematics math,mathematics.numbers.FiniteCausalFermionSystem measure) {
+        return new AlgebraFlow<>(new ListAlgebraInput<>(math.ccdrFinitePaths.cfsMeasures,Collections.singletonList(measure)),math,math.ccdrFinitePaths.cfsMeasures.getAlgebraName()).performAlgebraTransfer("CCDRFinitePath.cfs-hermitian-mirror-energy-gap");
+    }
+    /** Task166/167 facade: [d]; generated foliated CDT move set, typed-invariant fibres and the periodic product index (zero for even d). */
+    public static IAlgebraFlow<RationalMatrix> cdtFoliatedMoveLawGeneral(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-foliated-move-law-general");
+    }
+    /** Task170 facade: [d, seed]; exact fourth-moment Wilson identity with order-dependent plaquette multiplicities on the d-sphere. */
+    public static IAlgebraFlow<RationalMatrix> simplicialWilsonTraceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-wilson-trace-certificate");
+    }
+    /** Task164/165 facade: [periodic, layers...]; Ind(D,G)=tr G for four gradings of the single and doubled complex. */
+    public static IAlgebraFlow<RationalMatrix> cdtDoubledGradingTraceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-doubled-grading-trace-certificate");
+    }
+    /** Task180 facade: [a,b,c] (24 coordinates); tr(L_aL_bL_c)=8[Re((ab)c)-Re((a'b')c')]. */
+    public static IAlgebraFlow<RationalMatrix> octonionLeftMultiplicationTraceLaw(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-left-multiplication-trace-law");
+    }
+    /** Task173/174 facade: [module 0|1]; colour commutant on O and on so(8)/g2 (DA/O only). */
+    public static IAlgebraFlow<RationalMatrix> octonionColourCommutantModuleCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-colour-commutant-module-certificate");
+    }
+    /** Task198-202 facade: [L, Q, q, mode, seed]; exact overlap index -sig(gamma5(D_W-1))/2 with the orientation-odd Clifford grading on the periodic square torus (shared spinor-fibre statement; not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtWilsonOverlapIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-wilson-overlap-index-certificate");
+    }
+    /** Task203/204 facade: [variant]; exact distribution of the Wilson multiplicity mu_f over all vertex orderings (algebra-blind combinatorics). */
+    public static IAlgebraFlow<RationalMatrix> wilsonOrderingAverageCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.wilson-ordering-average-certificate");
+    }
+    /** Task207/208 facade: [d]; rank M_d = floor(d/2)+floor((d-1)^2/4) = floor(d^2/4) with the sigma-eigenspace certificate (algebra-blind). */
+    public static IAlgebraFlow<RationalMatrix> cdtFoliatedMoveRankTheorem(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-foliated-move-rank-theorem");
+    }
+    /** Task224 facade: [1]; explicit su(2)/su(3) bases, Killing forms and Casimirs on so(8) minus g2 (DA/O only). */
+    public static IAlgebraFlow<RationalMatrix> octonionColourSu2RepresentationCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-colour-su2-representation-certificate");
+    }
+    /** Task213/214 facade: [N]; certified exact census of Pf(C-C^T) over all 2D orders and the twin lemma (linear algebra shared by both routes). */
+    public static IAlgebraFlow<RationalMatrix> cstTwoOrderPfaffianModularCensus(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-two-order-pfaffian-modular-census");
+    }
+    /** Task215/216 facade: [seed, steps, permutation...]; exact Pf(A_U)=det(iK_U) with Gaussian-rational links, gauge invariance and wall scan. */
+    public static IAlgebraFlow<RationalMatrix> cstU1GaugedPauliJordanCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-u1-gauged-pauli-jordan-certificate");
+    }
+    /** Task243/246/252/253 facade: [L, Q, q, mode, seed]; exact overlap index versus the EXACTLY certified winding charge, gauge/C/reflection/spin-sector laws (shared spinor-fibre statement on the framed square torus; not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapExactChargeCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-exact-charge-certificate");
+    }
+    /** Task245/254 facade: [L, Q, mode, seed]; certified enclosure of sign(H), Ginsparg-Wilson identity and locality bounds (shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapSignEnclosureCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-sign-enclosure-certificate");
+    }
+    /** Task250/251 facade: [L0..L3, Q12, Q34, seed]; exact 4D overlap index versus exact charge Q12*Q34 (shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlap4dExactIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-4d-exact-index-certificate");
+    }
+    /** Task247 facade: [L]; cochain map and Kaehler-Dirac obstruction between the framed cubical torus and its triangulation (shared, algebra-blind). */
+    public static IAlgebraFlow<RationalMatrix> cubicalSimplicialKahlerDiracCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cubical-simplicial-kahler-dirac-certificate");
+    }
+    /** Task242 (2.4) facade: [seed, permutation...]; perfect-2-matching support and cycle-cover sign theorem for det(iK_U) (shared U(1)-fibre linear algebra; not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cstGaugedPauliJordanSupportTheorem(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-gauged-pauli-jordan-support-theorem");
+    }
+    /** Task261-270 facade: [variant]; DA/O chiral module O^2_L+O^2_R: commutants, anomaly variety, Z6, Higgs/Yukawa intertwiners, stabiliser, spectral moments (DA/O only; conditional on the stated module). */
+    public static IAlgebraFlow<RationalMatrix> octonionChiralModuleCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-chiral-module-certificate");
+    }
+    /** Task314-330 facade: [shape, Q, sector, seed, layers...]; native simplicial CDT torus spinors/frames/spin structures, Gauss-form Wilson-Dirac and exact overlap index (spinor fibre; shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplicialFrameOverlapCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplicial-frame-overlap-certificate");
+    }
+    /** Task345-364 facade (DA/O ONLY): [0]; J-selection no-go, left/right Cl(8) orientation, su(2) embedding census with the global SU(2) anomaly, native hypercharge family, global kernels and KO table. */
+    public static IAlgebraFlow<RationalMatrix> octonionSelectionChiralityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-selection-chirality-certificate");
+    }
+    /** Task334/335 facade: [L, Q, mode, den, seed]; theorem T335 H^2 >= 1 - 7 eps with exact identity and gap certificate (shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapAdmissibilityBoundCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-admissibility-bound-certificate");
+    }
+    /** Task369/370 facade: [seed, permutation...]; SU(3)/SU(2)/U(1) fibre parity walls of det(iK_U), torus reduction T369 (shared fibre linear algebra; P2 use). */
+    public static IAlgebraFlow<RationalMatrix> cstSunFibreParityWallCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-sun-fibre-parity-wall-certificate");
+    }
+    /** Task373-377 facade: [seed, samples]; split n = 2 CFS mirror identity T374 Q_B = (4/3)(Q_S + Q_C) and failure of Q_B = 2 Q_S (shared CFS identity; P3 use). */
+    public static IAlgebraFlow<RationalMatrix> cfsSplitSpinTwoMirrorCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-split-spin-two-mirror-certificate");
+    }
+    /** Task403 facade: [a,b,d]...; CFS -> CST: the native timelike relation can be an induced C5, hence admits no causal-order orientation (foundation swap, algebra-blind). */
+    public static IAlgebraFlow<RationalMatrix> cfsTimelikeComparabilityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-timelike-comparability-certificate");
+    }
+    /** Task440-459 facade (DA/O ONLY): [0]; G2-Casimir selection of the orbit type {+-L_u, +-R_u}, C-invariance (orientation not selected). */
+    public static IAlgebraFlow<RationalMatrix> octonionComplexStructureSelectionCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-complex-structure-selection-certificate");
+    }
+    /** Task460-534 facade (DA/O ONLY): [0]; chiral protection census, three-plane anomaly variety, Majorana hypercharge selection, order zero/first order, N_g homogeneity. */
+    public static IAlgebraFlow<RationalMatrix> octonionChiralProtectionHyperchargeCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-chiral-protection-hypercharge-certificate");
+    }
+    /** Task490-504 facade: [d, L, N, den, seed]; exact d-dim pairwise identity H^2 = 1 + sum P_{mu nu} and the bound H^2 >= 1 - (5/2) d(d-1) eps (shared, not algebra-specific). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapPairwiseAdmissibilityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-pairwise-admissibility-certificate");
+    }
+    /** Task550-569/610-629 facade: [seed, permutation...]; CST site-local chirality grading exists iff height <= 2 (U(1)); non-flat U(2) fibres lift it (shared CST). */
+    public static IAlgebraFlow<RationalMatrix> cstChiralityGradingCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-chirality-grading-certificate");
+    }
+    /** Task570-589/630-649 facade: [seed, samples]; CFS action is invariant under complex conjugation (J -> -J), which is not inner: no orientation selection (shared CFS). */
+    public static IAlgebraFlow<RationalMatrix> cfsConjugationOrientationCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cfs-conjugation-orientation-certificate");
+    }
+    /** T720: maximum odd right-linear map rank for supplied graded multiplicities. */
+    public static IAlgebraFlow<RationalMatrix> semisimpleOddIntertwinerRank(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.semisimple-odd-intertwiner-rank");
+    }
+    /** T719: supplied semisimple algebras, complete commuting right-action multiplicities; no algebra selection. */
+    public static IAlgebraFlow<RationalMatrix> semisimpleCommutingRightActions(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.semisimple-commuting-right-actions");
+    }
+    /** T721: symbolic anomalies for six supplied linear charge forms. */
+    public static IAlgebraFlow<RationalMatrix> sixSectorAnomalyPolynomial(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.six-sector-anomaly-polynomial");
+    }
+    /** T722: all subset kernels on a fixed integral charge lattice; includes continuous kernels. */
+    public static IAlgebraFlow<RationalMatrix> sixSectorContinuousKernel(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.six-sector-continuous-kernel");
+    }
+    /** T724: actual octonion opposite/Clifford relation, DA/O only. */
+    public static IAlgebraFlow<RationalMatrix> octonionOppositeCliffordCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-opposite-clifford-certificate");
+    }
+    /** T733: Gram matrix at a vertex of a CDT 4-simplex (simplex geometry; shared with CDT-Two-Tier). */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplexVertexGram(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-vertex-gram");
+    }
+    /** T733 (DA/O ONLY): native vertex fibre Lambda*(edges) tensor O; Clifford/taste locking and octonion colour envelope. */
+    public static IAlgebraFlow<RationalMatrix> cdtOctonionVertexFibreCertificate(ConcreteMathematics math,RationalMatrix gram) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(gram)).performOneOperandOperation("CCDRFinitePath.cdt-octonion-vertex-fibre-certificate");
+    }
+    /** T736 (DA/O ONLY): stabiliser of a rank-one symmetric form on the native taste-octonion bimodule. */
+    public static IAlgebraFlow<RationalMatrix> patiSalamMajoranaStabilizerCertificate(ConcreteMathematics math,RationalVector phi) {
+        return math.flow(math.finiteVectors,Collections.singletonList(phi)).performAlgebraTransfer("CCDRFinitePath.pati-salam-majorana-stabilizer-certificate");
+    }
+    /** T749 (DA/O ONLY; also feeds T764/T768): compact real form from the CDT foliation, Cartan form P_n and native j=r(n) x sigma. */
+    public static IAlgebraFlow<RationalMatrix> cdtFoliationCompactRealFormCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-foliation-compact-real-form-certificate");
+    }
+    /** T750 (DA/O ONLY): associative first-order subalgebra K_M of a Majorana channel M (same-carrier Mat to Mat). */
+    public static IAlgebraFlow<RationalMatrix> majoranaFirstOrderSubalgebraCertificate(ConcreteMathematics math,RationalMatrix channel) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(channel)).performOneOperandOperation("CCDRFinitePath.majorana-first-order-subalgebra-certificate");
+    }
+    /** T755 (DA/O ONLY): classification of native unital faithful order-zero representations pi_C. */
+    public static IAlgebraFlow<RationalMatrix> connesOrderZeroRepresentationClassification(ConcreteMathematics math,RationalVector mode) {
+        return math.flow(math.finiteVectors,Collections.singletonList(mode)).performAlgebraTransfer("CCDRFinitePath.connes-order-zero-representation-classification");
+    }
+    /** T756/T757 (DA/O ONLY): charges, anomaly/unimodularity subspaces and Higgs fluctuation dimensions on K*_M. */
+    public static IAlgebraFlow<RationalMatrix> nativeHyperchargeUnimodularityCertificate(ConcreteMathematics math,RationalVector mode) {
+        return math.flow(math.finiteVectors,Collections.singletonList(mode)).performAlgebraTransfer("CCDRFinitePath.native-hypercharge-unimodularity-certificate");
+    }
+    /** T751 (shared octonion unit, P1 view): G2 / so(4)_alpha orbit data of a unit imaginary octonion. */
+    public static IAlgebraFlow<RationalMatrix> octonionUnitSelectorOrbitCertificate(ConcreteMathematics math,RationalVector unit) {
+        return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.octonion-unit-selector-orbit-certificate");
+    }
+    /** T752/T753 (CDT geometry, algebra independent): layered S^3 x S^1 CDT triangulation, Euler/KD index and homology. */
+    public static IAlgebraFlow<RationalMatrix> cdtLayeredSphereCircleEulerIndex(ConcreteMathematics math,RationalVector k) {
+        return math.flow(math.finiteVectors,Collections.singletonList(k)).performAlgebraTransfer("CCDRFinitePath.cdt-layered-sphere-circle-euler-index");
+    }
+    /** T778 (DA/O ONLY): full-carrier audit of j = r(n) x sigma on Lambda x O (128 real dims); j swaps T+ x W and T- x W. */
+    public static IAlgebraFlow<RationalMatrix> cdtQuaternionicStructureFullCarrierAudit(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-quaternionic-structure-full-carrier-audit");
+    }
+    /** T779 (DA/O ONLY): Goursat decomposition and general maximality bound of K_M (same-carrier Mat to Mat). */
+    public static IAlgebraFlow<RationalMatrix> majoranaFirstOrderGoursatCertificate(ConcreteMathematics math,RationalMatrix channel) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(channel)).performOneOperandOperation("CCDRFinitePath.majorana-first-order-goursat-certificate");
+    }
+    /** T783 (DA/O ONLY): Higgs fluctuation rank for a supplied complex Yukawa pair, with the closed-form rank predictions. */
+    public static IAlgebraFlow<RationalMatrix> higgsYukawaFluctuationRankCertificate(ConcreteMathematics math,RationalVector yukawa) {
+        return math.flow(math.finiteVectors,Collections.singletonList(yukawa)).performAlgebraTransfer("CCDRFinitePath.higgs-yukawa-fluctuation-rank-certificate");
+    }
+    /** T726: restricted labelled skew-support order reconstruction, shared linear algebra only. */
+    public static IAlgebraFlow<RationalMatrix> labelledSkewOrder(ConcreteMathematics math,RationalMatrix input) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.labelled-skew-order");
+    }
+    /** Task714+ facade (DA/O ONLY): [0]; order-zero obstruction and one split, not a derivation of H8. */
+    public static IAlgebraFlow<RationalMatrix> octonionBimoduleOrderZeroCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-bimodule-order-zero-certificate");
+    }
+    /** Task715+ facade (DA/O ONLY): [0]; anomaly variety, neutral-singlet selection and the Z6 global form. */
+    public static IAlgebraFlow<RationalMatrix> anomalyGlobalFormNeutralSingletCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.anomaly-global-form-neutral-singlet-certificate");
+    }
+    /** Task716+ facade: [L, Q, den, seed]; sharp 2D per-pair constant, exact identity and P + eps PSD (shared CDT overlap). */
+    public static IAlgebraFlow<RationalMatrix> cdtOverlapSharpConstantCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-sharp-constant-certificate");
+    }
+    /** Task717+ facade (DA/O ONLY): [0]; N_g multiplicity no-go and the J3(O) triality conditional N_g = 3. */
+    public static IAlgebraFlow<RationalMatrix> generationTrialityNoGoCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.generation-triality-no-go-certificate");
+    }
+    /** Task718+ facade: [0]; complexified octonion Clifford module, su(3) content 1+1+3+3bar and the H1 no-go. */
+    public static IAlgebraFlow<RationalMatrix> complexOctonionCliffordH1Certificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.complex-octonion-clifford-h1-certificate");
+    }
+    /** T785.2 (shared CDT kernel): exact overlap index of the Euler-graded twisted Kaehler-Dirac operator with a non-D-commuting Wilson term. */
+    public static IAlgebraFlow<RationalMatrix> simplicialEulerOverlapIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-euler-overlap-index-certificate");
+    }
+    /** T820 (shared CDT geometry): local simplex automorphism group, invariant edge vectors and Lambda^k invariants. */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplexLocalSymmetryCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-local-symmetry-certificate");
+    }
+    /** T836-T839 (DA/O ONLY): centraliser in Der O of an order-3 defect holonomy g_u' (and optionally a second g_v'); coupling to Aut(O) is an input. */
+    public static IAlgebraFlow<RationalMatrix> octonionDefectHolonomyCentraliserCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-defect-holonomy-centraliser-certificate");
+    }
+    /** T842 (shared fold kernel): exact index of the oriented S^1/Z2 fold operator, one or two folds, with domain walls. */
+    public static IAlgebraFlow<RationalMatrix> orientedFoldChiralIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.oriented-fold-chiral-index-certificate");
+    }
+    /** T826 (CST, P2): naturality of a link-built fibre at an element of a finite causal set. */
+    public static IAlgebraFlow<RationalMatrix> cstLinkFibreNaturalityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-link-fibre-naturality-certificate");
+    }
+    /** T848/T851 (DA/O ONLY): classification of candidate couplings rho: Gamma_x -> G2 of the CDT patch groups (frame-free, tensorial A4, spinorial 2T,
+     * abelianisation A4 -> Z3, (3,2)-patch S3); A_hol is not derived. */
+    public static IAlgebraFlow<RationalMatrix> g2PatchHolonomyFunctorCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.g2-patch-holonomy-functor-certificate");
+    }
+    /** T848.3-4 (shared simplicial kernel): canonical-transition monodromy group, hinge holonomies and colourability of a finite pseudomanifold. */
+    public static IAlgebraFlow<RationalMatrix> simplicialCanonicalMonodromyCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-canonical-monodromy-certificate");
+    }
+    /** T849 (shared fibre kernel): associator/commutator functionals, their non-GL-invariance and sign-dependent selection. */
+    public static IAlgebraFlow<RationalMatrix> fibreFunctionalInvarianceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.fibre-functional-invariance-certificate");
+    }
+    /** T861/T862/T865-T867/T874 (DA/O ONLY): the octonion algebra built natively on R + Lambda^2_eps V + V from an oriented Euclidean 4-space, its derivations, so(V)-equivariance, SU(3)_n global group, Lambda^2_- sector, colour commutant and crystal bridge. */
+    public static IAlgebraFlow<RationalMatrix> solderedOctonionStructureCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.soldered-octonion-structure-certificate");
+    }
+    /** T876/T877/T881/T886/T887 (DA/O ONLY): native carrier C (x) H (x) O chirality, nucleus/centre, left-regular decomposition, admissible gradings, CD parity alpha, gauge Lie algebra and hypercharge centraliser. */
+    public static IAlgebraFlow<RationalMatrix> nativeCarrierChiralityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.native-carrier-chirality-certificate");
+    }
+    /** T879.A/T879.E/T898 (DA/O ONLY): native Clifford volume omega_4 = alpha on the soldered octonion, chiral halves sp_+/sp_-, exclusion of a compact colour commuting with sp_-, the canonical real structure J_0 maps Gamma_u to the weak-breaking L_{i_C u}, crystallographic inversion = alpha. */
+    public static IAlgebraFlow<RationalMatrix> cliffordChiralityExclusionCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.clifford-chirality-exclusion-certificate");
+    }
+    /** T880/T894/T895/T897 (DA/O ONLY): Der(A) = C (x) (Der H + Der O) (dim 34), native g = u(1)+su(2)+su(3) with CE cohomology, Casimirs against RootSystem A1/A2, hypercharge/anomaly traces, chiral anomaly-free example and representation kernels. */
+    public static IAlgebraFlow<RationalMatrix> nativeGaugeAnomalyCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.native-gauge-anomaly-certificate");
+    }
+}

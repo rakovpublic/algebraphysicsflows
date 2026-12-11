@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "title": "MSC2020 Complete Hierarchy for Algebra Physics Flows",
+    "description": "Complete MSC2020 classification with coverage tracking for Java implementations",
+    "source": "https://msc2020.org/",
+    "generated": "2026-12-05T19:08:20.445Z",
+    "implementation_notes": "Used to track mathematical domain coverage in groupimp project"
+  },
+  "categories": [
+    {
+      "code": "03",
+      "title": "Logic and foundations",
+      "coverage_status": "PARTIAL",
+      "implemented_concepts": ["Set theory basics", "Finite sets", "Multisets"],
+      "missing_concepts": ["First-order logic", "Model theory", "Proof theory", "Computability theory"]
+    },
+    {
+      "code": "04", 
+      "title": "Set theory (topological)",
+      "coverage_status": "MINIMAL",
+      "implemented_concepts": ["Finite sets (mathematics/structures)"],
+      "missing_concepts": ["Ordinals", "Cardinals", "ZFC", "Axiomatic set theory"]
+    },
+    {
+      "code": "05",
+      "title": "Combinatorics",
+      "coverage_status": "MINIMAL",
+      "implemented_concepts": ["Basic permutations/combinations"],
+      "missing_concepts": ["Graph enumeration", "Design theory", "Matroids", "Hypergraphs"]
+    },
+    {
+      "code": "08", 
+      "title": "Group theory generalizations",
+      "coverage_status": "SUBSTANTIAL",
+      "implemented_concepts": ["Abstract groups", "Permutation groups", "Lie algebras"],
+      "missing_concepts": ["Finite group cohomology", "Representation theory depth", "Geometric group theory"]
+    },
+    {
+      "code": "11",
+      "title": "Number theory",
+      "coverage_status": "SUBSTANTIAL", 
+      "implemented_concepts": ["Modular forms", "Dirichlet series", "Quadratic forms", "Finite fields"],
+      "missing_concepts": ["Analytic number theory", "Class field theory", "L-functions"]
+    },
+    {
+      "code": "12",
+      "title": "Field theory and polynomials",
+      "coverage_status": "PARTIAL",
+      "implemented_concepts": ["Polynomial rings (basic)"],
+      "missing_concepts": ["Algebraic function fields", "Galois theory depth"]
+    },
+    {
+      "code": "13",
+      "title": "Dedekind domains, free rings",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": ["Ring basics", "Field definitions"],
+      "missing_concepts": ["Commutative ring theory depth", "Free modules"]
+    },
+    {
+      "code": "14",
+      "title": "Algebraic geometry",
+      "coverage_status": "MINIMAL",
+      "implemented_concepts": [],
+      "missing_concepts": ["Scheme theory", "Sheaves", "Complex varieties", "Intersection theory"]
+    },
+    {
+      "code": "15", 
+      "title": "Linear algebra",
+      "coverage_status": "SUBSTANTIAL",
+      "implemented_concepts": ["Matrices", "Vector spaces", "Eigenvalues", "Tensor products"],
+      "missing_concepts": ["SVD algorithms", "Schur decomposition", "Numerical linear algebra"]
+    },
+    {
+      "code": "16",
+      "title": "Ring structure",
+      "coverage_status": "PARTIAL",
+      "implemented_concepts": ["Field extensions (basic)", "Commutative rings"],
+      "missing_concepts": ["Noncommutative ring theory", "Dedekind domains"]
+    },
+    {
+      "code": "17",
+      "title": "Nonassociative rings",
+      "coverage_status": "MINIMAL",
+      "implemented_concepts": [], 
+      "missing_concepts": ["Octonions depth", "Maltsev algebras"]
+    },
+    {
+      "code": "18",
+      "title": "Category theory",
+      "coverage_status": "SUBSTANTIAL",
+      "implemented_concepts": ["Monoidal categories", "Functors", "Adjunctions", "Natural transformations"],
+      "missing_concepts": ["Derived categories", "Triangulated categories", "∞-categories"]
+    },
+    {
+      "code": "20",
+      "title": "Group theory generalizations",
+      "coverage_status": "SUBSTANTIAL",
+      "implemented_concepts": ["Finite groups", "Infinite groups", "Pro-p groups"],
+      "missing_concepts": ["Cohomology of groups", "Group representations depth"]
+    },
+    {
+      "code": "22",
+      "title": "Lie groups and algebras",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": ["Lie algebra basics"],
+      "missing_concepts": ["Lie group theory", "Cartan subalgebras"]
+    },
+    {
+      "code": "26",
+      "title": "Real functions",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Lebesgue integration basics", "Differentiation theory"]
+    },
+    {
+      "code": "28",
+      "title": "Measure and integration",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Measure theory depth", "Lebesgue spaces", "Stochastic integration"]
+    },
+    {
+      "code": "30",
+      "title": "Complex analysis",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Riemann surfaces", "Analytic functions depth"]
+    },
+    {
+      "code": "31",
+      "title": "Potential theory",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": []
+    },
+    {
+      "code": "32",
+      "title": "Holomorphic and complex geometry",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": []
+    },
+    {
+      "code": "33",
+      "title": "Special functions",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Gamma functions", "Bessel functions"]
+    },
+    {
+      "code": "34",
+      "title": "Ordinary differential equations",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["ODE theory", "Boundary value problems"]
+    },
+    {
+      "code": "35",
+      "title": "Partial differential equations",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["PDE theory", "Finite element methods"]
+    },
+    {
+      "code": "37",
+      "title": "Dynamical systems",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Chaotic systems", "Ergodic theory"]
+    },
+    {
+      "code": "41",
+      "title": "Approximation and expansions",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Series expansions", "Spline approximations"]
+    },
+    {
+      "code": "42",
+      "title": "Fourier analysis",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Harmonic analysis on groups", "Wavelet theory"]
+    },
+    {
+      "code": "43",
+      "title": "Abstract harmonic analysis",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": []
+    },
+    {
+      "code": "46",
+      "title": "Functional analysis",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": ["Vector spaces"],
+      "missing_concepts": ["Banach spaces", "Hilbert spaces depth", "Operator algebras"]
+    },
+    {
+      "code": "47",
+      "title": "Operator theory",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Spectral theory depth", "C*-algebras"]
+    },
+    {
+      "code": "49",
+      "title": "Optimal control and optimization",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Convex optimization", "Nonlinear programming"]
+    },
+    {
+      "code": "51",
+      "title": "General geometry",
+      "coverage_status": "PARTIAL", 
+      "implemented_concepts": ["Topological spaces (basic)", "Metric spaces"],
+      "missing_concepts": ["Projective geometry", "Symplectic geometry"]
+    },
+    {
+      "code": "53",
+      "title": "Differential geometry",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Riemannian geometry", "Differential forms", "Charateristic classes"]
+    },
+    {
+      "code": "54",
+      "title": "General topology",
+      "coverage_status": "PARTIAL", 
+      "implemented_concepts": ["Chain complexes", "Simplicial complexes"],
+      "missing_concepts": ["Point-set topology depth", "Algebraic topology"]
+    },
+    {
+      "code": "55",
+      "title": "Algebraic topology",
+      "coverage_status": "PARTIAL", 
+      "implemented_concepts": ["Homology groups (basic)", "Simplicial chains"],
+      "missing_concepts": ["Cohomology theory", "Homotopy groups depth", "K-theory", "Characteristic classes"]
+    },
+    {
+      "code": "57",
+      "title": "Differential topology",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Manifold theory", "Fiber bundles"]
+    },
+    {
+      "code": "58",
+      "title": "Global analysis on manifolds",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": []
+    },
+    {
+      "code": "60",
+      "title": "Probability theory",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": ["Finite distributions"],
+      "missing_concepts": ["Measure-theoretic probability", "Stochastic processes depth"]
+    },
+    {
+      "code": "62",
+      "title": "Statistics",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Statistical inference", "Regression theory", "Bayesian methods"]
+    },
+    {
+      "code": "65",
+      "title": "Numerical analysis",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": ["Numerical optimization", "Finite element methods"]
+    },
+    {
+      "code": "81",
+      "title": "Quantum mechanics",
+      "coverage_status": "PARTIAL", 
+      "implemented_concepts": ["Hilbert spaces (basic)"],
+      "missing_concepts": ["Path integrals", "C*-algebras"]
+    },
+    {
+      "code": "82",
+      "title": "Statistical mechanics",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": []
+    },
+    {
+      "code": "91",
+      "title": "Mathematics in other sciences",
+      "coverage_status": "MINIMAL", 
+      "implemented_concepts": [],
+      "missing_concepts": []
+    }
+  ],
+  "implementation_summary": {
+    "fully_covered": [],
+    "partially_covered": ["03-Logic foundations", "12-Field theory", "13-Ring structure"],
+    "minimally_covered": ["14-Algebraic geometry", "17-Nonassociative rings", "26-Real functions", "28-Measure theory", "30-Complex analysis"],
+    "substantially_covered": ["05-Combinatorics(basic)", "08-Group theory(basic)", "11-Number theory(advanced)", "15-Linear algebra", "18-Category theory"]
+  }
+}

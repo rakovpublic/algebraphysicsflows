@@ -1,0 +1,81 @@
+{
+ "session": 25,
+ "input_head": "744a75986595b2916ede70ba5a977ee45e681108",
+ "ci": "NOT VERIFIED (local runs only)",
+ "toolchain": {
+  "java": "OpenJDK 17.0.21.1 (/tmp/ccdr-java-toolchain/jdk)",
+  "maven": "Apache Maven 3.9.11 (offline -o)"
+ },
+ "baseline_pristine_744a759": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "tests": 1671,
+  "suites": 213,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "maven_total_time": "48:42 min",
+  "exit_code": 0,
+  "note": "run concurrently with the working-tree run"
+ },
+ "final_working_tree": {
+  "maven": {
+   "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+   "tests": 1678,
+   "suites": 214,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "result": "BUILD SUCCESS",
+   "maven_total_time": "29:51 min",
+   "exit_code": 0,
+   "new_suite": "mathematics.numbers.Task749PlusSession25Test: 7 tests, 126.2 s"
+  },
+  "python": {
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+   "tests": 349,
+   "result": "OK",
+   "time_s": 671.7,
+   "exit_code": 0,
+   "new": "tools/test_task749_plus_independent.py: 9 tests"
+  },
+  "sync_native_catalog_check": {
+   "exit_code": 0,
+   "operations": 2222,
+   "builders": 83
+  },
+  "coverage_check": {
+   "exit_code": 0,
+   "concepts": 2712
+  },
+  "git_diff_check": {
+   "exit_code": 0,
+   "note": "after git add -N for new files; one trailing-whitespace finding fixed before the final check (docs only)"
+  }
+ },
+ "development_failures": [
+  "Task749PlusSession25Test first targeted run: cdtLayeredSphereCircleEulerIndex exceeded the integer Smith-form work budget (5000000 units); replaced by rational boundary ranks + F2 check; rerun passed."
+ ],
+ "source_sha256": {
+  "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java": "272fb3818ccc60110e6ad97ec9d33114964d3fdfe3d0d81260e3a742a3f56c47",
+  "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java": "e8e583300cde3ace0fae850b0cd009025ba49d41ddbfa6a5613757fddc9243bd",
+  "groupimp/src/main/java/algebraflow/imp/TwoTierFlow.java": "8706e21b2dc8b0d1d50ef3a90e79b10ae22dc87823075fb16abc0aec879e3327",
+  "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java": "1f74d41066a375ddcf2095f88ae7ab93783e5d88049c11710978253c2d403194",
+  "groupimp/src/test/java/mathematics/numbers/Task749PlusSession25Test.java": "7f5227558b98689c8c2c5db369cfc42e46d9b287ac2df8977418f07d0cc0d497",
+  "groupimp/src/test/resources/mathematics/concrete-catalog.tsv": "6e52032a47f724626af497593d4eb1c4c92fa24ba2fd36536baa2f82f5d19882",
+  "mathematics-coverage.json": "a6ebf60b534d5b3b70ffb76eee62a1daaf553cc686c43bf226d4fa8979d84efc",
+  "tools/session25_controls.py": "06fa1fc12c5c423ec42c4e7e286f5db55e5195c4d4d61d9f75fd147b9025db7f",
+  "tools/sync_native_catalog.py": "a7b64ad8d5c042a88ecc0bbc4f259f24f540cd9f8920049d666803c057ca7362",
+  "tools/test_task749_plus_independent.py": "09bb4570e13526b212695d95d117a5bdba0c3bc3918e4cd3b503b8b8bfe4d4b8"
+ },
+ "note": "Passing tests do not prove theorems; statuses are in TASK749_PLUS_MATHEMATICAL_RESULTS.md. groupimp sources were not modified after the final Maven run started.",
+ "provenance_update_session26": {
+  "session25_input_head": "744a75986595b2916ede70ba5a977ee45e681108",
+  "session25_changes_committed_in": "affd74188a42c7ca7c574fd5e528fdf97a10ad54",
+  "affd741_tree": "73acacdab6b4bd2475763e00c1d594752bb4e00e",
+  "tree_identity": "applying the delivered Session 25 patch to 744a759 reproduces tree 73acacd exactly",
+  "verification_scope": "final_working_tree results were obtained on the Session 25 working tree, whose sources are identical to the committed tree; not rerun on the commit object by Session 25",
+  "ci": "no GitHub Actions run for affd741; commit status pending with 0 statuses; CI not verified",
+  "session26_rerun": "see TASK778_PLUS_VERIFICATION_SUMMARY.json (baseline on pristine affd741)"
+ }
+}

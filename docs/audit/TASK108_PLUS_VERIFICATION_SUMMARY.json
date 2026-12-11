@@ -1,0 +1,195 @@
+{
+ "tasks": [
+  108,
+  113
+ ],
+ "input_head": "a4642d093af903b55ae975acf5c7db7ad3d61bab",
+ "input_parent": "447e285a9dbb9e91296d47f46fada13703e03c59",
+ "branch": "ccdr-derivation-audit",
+ "working_tree": "UNCOMMITTED; no commit/push/reset",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1+2 (/tmp/ccdr-java-toolchain/jdk, not on PATH)",
+  "maven": "3.9.11 (/tmp/ccdr-java-toolchain/maven, offline)",
+  "target": "Java 8 (not executed on JDK 8)"
+ },
+ "carried_pre_task113": {
+  "maven_tests": 1584,
+  "suites": 201,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "python_tests": 226,
+  "logs": [
+   "evidence/task113/carried-task108-112-maven-verify.txt",
+   "evidence/task113/carried-python.txt"
+  ]
+ },
+ "final": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "maven_tests": 1590,
+  "suites": 202,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "BUILD SUCCESS",
+  "exit_status": 0,
+  "wall_seconds": 1200,
+  "python_command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+  "python_tests": 232,
+  "python_result": "OK",
+  "python_seconds": 147,
+  "catalog": "sync_native_catalog.py --check and coverage.py --check pass; 2151 operations, 83 builders, 2641 concepts",
+  "logs": [
+   "evidence/task113/final-maven-clean-verify.txt",
+   "evidence/task113/final-python.txt"
+  ]
+ },
+ "task_test_classes": {
+  "Task108SixFoundationObstructionsExactTest": {
+   "tests": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.023
+  },
+  "Task113ChiralKernelAndKktExactTest": {
+   "tests": 6,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 225.7
+  },
+  "Task109To112DixonExactTest": {
+   "tests": 8,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 9.29
+  },
+  "Task105CliffordNineExactTest": {
+   "tests": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 5.685
+  },
+  "Task101OddFactorParityExactTest": {
+   "tests": 3,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.0
+  },
+  "Task100HermitianSelectorExactTest": {
+   "tests": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.933
+  },
+  "Task108P1OctonionTransportExactTest": {
+   "tests": 10,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 2.984
+  },
+  "Task111NativeExtendedCliffordExactTest": {
+   "tests": 3,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 36.38
+  },
+  "Task102FactorSubsetParityExactTest": {
+   "tests": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.003
+  },
+  "Task103TraceFormPenaltyExactTest": {
+   "tests": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.339
+  },
+  "Task107OctonionSpinSevenExactTest": {
+   "tests": 2,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 0.169
+  },
+  "Task106SpinCentraliserExactTest": {
+   "tests": 2,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 35.23
+  },
+  "Task104DixonHermitianGapExactTest": {
+   "tests": 5,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 1.226
+  }
+ },
+ "numerical_evidence": {
+  "task113_second_order": {
+   "epistemic_status": "NUMERICAL float64 EVIDENCE; exact parts are in Java/Python exact tests",
+   "Q_M0": 0.4444444444444444,
+   "critical_cone_dimension": 539,
+   "hessian_without_sigma_min": -32.00000000000002,
+   "hessian_with_sigma_min": -4.3520742565306136e-14,
+   "hessian_with_sigma_kernel_1e-8": 13,
+   "hessian_with_sigma_smallest_positive": 3.9999999999999987,
+   "first_order_spin_frame_deformations": 13,
+   "isometric_derivation_dimension": 13,
+   "derivation_orbit_tangent_rank": 7,
+   "max_integration_residual": 5.884726592259225e-16,
+   "max_abs_Q_minus_4_9": 1.1102230246251565e-16,
+   "wall_seconds": 274.7367912530026
+  },
+  "task108_search": "evidence/task108/self-adjoint-counterexample-search.json: 7/8 starts -> 4/9, 1 -> 4/7, none below 4/9"
+ },
+ "claims": {
+  "proved": [
+   "Q>=4/9 for rank<=9",
+   "rank<=9 penalised law",
+   "no tenth extension of old Clifford nine",
+   "(V9,R_e4) global group (SU3xSU2xU1)/Z6 conditional on supplied pair",
+   "chiral-kernel lemma",
+   "native CDT kernel parities (1,0)/(1,1)",
+   "flat-link locality u(1)+u(1)",
+   "order-complex Betti of listed orders; cone => contractible",
+   "nine-frame all-rank KKT with strict complementarity; 13 first-order deformations"
+  ],
+  "numerical_only": [
+   "nine-frame Morse-Bott local minimality across ranks",
+   "no counterexample to global 4/9 found"
+  ],
+  "open": [
+   "global arbitrary-rank Q>=4/9",
+   "physical J, Gamma selection",
+   "chiral weak sector on any path",
+   "three generations",
+   "Higgs/Yukawa",
+   "spectral action and continuum",
+   "chi->1 status"
+  ]
+ },
+ "physical_SM_derived": false,
+ "six_physical_paths": {
+  "P1": "OPEN",
+  "P2": "OPEN",
+  "P3": "OPEN",
+  "P4": "OPEN",
+  "P5": "OPEN",
+  "P6": "OPEN"
+ },
+ "effort_accounting": "no per-path timer recorded; no audited P1 percentage asserted"
+}

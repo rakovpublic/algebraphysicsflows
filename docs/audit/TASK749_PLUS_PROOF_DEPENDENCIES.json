@@ -1,0 +1,587 @@
+{
+ "session": 25,
+ "input_head": "744a75986595b2916ede70ba5a977ee45e681108",
+ "physical_SM_derived": false,
+ "results": {
+  "T733": {
+   "title": "native CDT-octonion vertex fibre, algebras, multiplicities, split selection",
+   "statuses": [
+    "PROVED",
+    "EXACT FINITE",
+    "PROVED UNDER ASSUMPTIONS"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "CDT edge lengths",
+    "Cayley-Dickson octonion product",
+    "H2 selected unit u",
+    "T719"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task733_plus_independent.py",
+   "native_selection": true
+  },
+  "T734": {
+   "title": "spin/taste chirality locking; zero fibre index",
+   "statuses": [
+    "PROVED",
+    "OPEN"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T733"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task733_plus_independent.py",
+   "native_selection": true
+  },
+  "T735": {
+   "title": "J=canonical conjugation, KO-6 Lorentzian; order zero only for pi_C",
+   "statuses": [
+    "PROVED"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T733",
+    "T729"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "proof-level",
+   "native_selection": true
+  },
+  "T736": {
+   "title": "rank-one Majorana stabiliser orbits; maximal orbit gives SM algebra",
+   "statuses": [
+    "PROVED",
+    "EXACT FINITE",
+    "PROVED UNDER ASSUMPTIONS"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T733",
+    "W compact form",
+    "H6 prime"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task733_plus_independent.py",
+   "native_selection": false
+  },
+  "T737": {
+   "title": "native rank-4 central lift",
+   "statuses": [
+    "PROVED UNDER ASSUMPTIONS"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T736",
+    "T732"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "Java pati-salam-majorana-stabilizer-certificate",
+   "native_selection": false
+  },
+  "T738": {
+   "title": "joint gauge representation su3+su2+u1^3, commutant C^6",
+   "statuses": [
+    "PROVED UNDER ASSUMPTIONS"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T736"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task733_plus_independent.py",
+   "native_selection": false
+  },
+  "T739": {
+   "title": "hypercharge ray and Z6 on derived lattice",
+   "statuses": [
+    "PROVED UNDER ASSUMPTIONS"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T737",
+    "T732",
+    "T721",
+    "T722",
+    "A anomaly cancellation",
+    "pi_C"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "T732 controls",
+   "native_selection": false
+  },
+  "T740": {
+   "title": "first-order Yukawa space 8; Higgs doublet multiplicity",
+   "statuses": [
+    "PROVED UNDER ASSUMPTIONS",
+    "NO-GO"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T735",
+    "T736"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "proof-level",
+   "native_selection": false
+  },
+  "T741": {
+   "title": "single-fibre generation NO-GO",
+   "statuses": [
+    "NO-GO"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T738"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "proof-level",
+   "native_selection": false
+  },
+  "T742": {
+   "title": "overlap c=1",
+   "statuses": [
+    "CONJECTURE"
+   ],
+   "paths": [
+    "P1",
+    "P4"
+   ],
+   "dependencies": [
+    "T728"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "not advanced",
+   "native_selection": false
+  },
+  "T743": {
+   "title": "Kahler-Dirac anticommutes gamma_S, commutes gamma_T",
+   "statuses": [
+    "PROVED",
+    "OPEN"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T734"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "proof-level",
+   "native_selection": false
+  },
+  "T744": {
+   "title": "P1 integration theorem and minimal no-go",
+   "statuses": [
+    "PROVED UNDER ASSUMPTIONS",
+    "NO-GO"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T733",
+    "T734",
+    "T735",
+    "T736",
+    "T737",
+    "T738",
+    "T739",
+    "T740",
+    "T741"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "composite",
+   "native_selection": false
+  },
+  "T745": {
+   "title": "Dixon colour-conjugate completion; non-derivation colour; vector-like no-go",
+   "statuses": [
+    "EXACT FINITE",
+    "PROVED",
+    "NO-GO"
+   ],
+   "paths": [
+    "P4",
+    "P5",
+    "P6"
+   ],
+   "dependencies": [
+    "RationalDixonZ2 actual product",
+    "T725"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task733_plus_independent.py",
+   "native_selection": true
+  },
+  "T746": {
+   "title": "CST link-Fock transfer no-go",
+   "statuses": [
+    "NO-GO"
+   ],
+   "paths": [
+    "P2",
+    "P5"
+   ],
+   "dependencies": [
+    "T733"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "proof-level",
+   "native_selection": false
+  },
+  "T747": {
+   "title": "CFS spin dimension bound n>=8",
+   "statuses": [
+    "PROVED",
+    "OPEN"
+   ],
+   "paths": [
+    "P3",
+    "P6"
+   ],
+   "dependencies": [
+    "T733"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "proof-level",
+   "native_selection": false
+  },
+  "T748": {
+   "title": "substitution consequences of T733",
+   "statuses": [
+    "PROVED",
+    "PARTIAL"
+   ],
+   "paths": [
+    "cross"
+   ],
+   "dependencies": [
+    "T733",
+    "Session 23 substitution graph"
+   ],
+   "proof_reference": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "proof-level",
+   "native_selection": false
+  },
+  "T749": {
+   "title": "compact real form W_U from foliation Cartan form; no foliation-free compact form; native j",
+   "statuses": [
+    "PROVED",
+    "PROVED_UNDER_ASSUMPTIONS",
+    "NO_GO"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T733",
+    "CDT foliation"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": true
+  },
+  "T750": {
+   "title": "KO-6 purity; first-order maximal channel = Segre singlet on tested families",
+   "statuses": [
+    "PROVED",
+    "EXACT_FINITE",
+    "OPEN"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T735",
+    "T736",
+    "T755"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": true
+  },
+  "T751": {
+   "title": "no equivariant unit selector; outputs conjugacy-invariant; alpha-odd forced for colour/anticolour",
+   "statuses": [
+    "PROVED",
+    "NO_GO"
+   ],
+   "paths": [
+    "P1",
+    "P4"
+   ],
+   "dependencies": [
+    "T733",
+    "T745"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": true
+  },
+  "T752": {
+   "title": "KD zero modes = Betti numbers; no native 3 on Sigma x S^1",
+   "statuses": [
+    "PROVED",
+    "NO_GO",
+    "EXACT_FINITE"
+   ],
+   "paths": [
+    "P1",
+    "P4"
+   ],
+   "dependencies": [
+    "T741"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T753": {
+   "title": "native gradings have index chi = 0",
+   "statuses": [
+    "PROVED",
+    "NO_GO",
+    "OPEN"
+   ],
+   "paths": [
+    "P1",
+    "P4"
+   ],
+   "dependencies": [
+    "T734"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T754": {
+   "title": "P >= -1 always; c=1 nontrivial only for eps<1",
+   "statuses": [
+    "CONJECTURE"
+   ],
+   "paths": [
+    "P1",
+    "P4"
+   ],
+   "dependencies": [
+    "T728"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T755": {
+   "title": "pi_C unique up to J-mirror among native placements",
+   "statuses": [
+    "PROVED"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T733",
+    "T735"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": true
+  },
+  "T756": {
+   "title": "W_Q: A <=> U, ray (1,-3,4,-2,0,-6); W_U: A needed",
+   "statuses": [
+    "PROVED_UNDER_ASSUMPTIONS"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T749",
+    "T750",
+    "T755"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T757": {
+   "title": "single doublet iff W_Q and Y_C",
+   "statuses": [
+    "PROVED_UNDER_ASSUMPTIONS"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T749",
+    "T750",
+    "T756"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T758": {
+   "title": "P1 conditional partial derivation; reduced assumption set",
+   "statuses": [
+    "PROVED_UNDER_ASSUMPTIONS"
+   ],
+   "paths": [
+    "P1"
+   ],
+   "dependencies": [
+    "T749",
+    "T750",
+    "T751",
+    "T755",
+    "T756",
+    "T757"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T759": {
+   "title": "Leibniz defect of coefficientwise lifts in twisted algebras",
+   "statuses": [
+    "PROVED",
+    "OPEN"
+   ],
+   "paths": [
+    "P4",
+    "P5",
+    "P6"
+   ],
+   "dependencies": [
+    "T745"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T760": {
+   "title": "Lambda x Dixon: associator confined to Dixon; chiral weak from taste",
+   "statuses": [
+    "PROVED_UNDER_ASSUMPTIONS",
+    "OPEN"
+   ],
+   "paths": [
+    "P4"
+   ],
+   "dependencies": [
+    "T733",
+    "T745"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T761": {
+   "title": "finite non-derivation action extends coefficientwise to completions",
+   "statuses": [
+    "PROVED",
+    "OPEN"
+   ],
+   "paths": [
+    "P4",
+    "P5",
+    "P6"
+   ],
+   "dependencies": [
+    "T759"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T762": {
+   "title": "order forms non-uniform signature",
+   "statuses": [
+    "EXACT_FINITE",
+    "NO_GO",
+    "OPEN"
+   ],
+   "paths": [
+    "P2"
+   ],
+   "dependencies": [
+    "T746"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T764": {
+   "title": "(8,8) spin space with Cl x Cl attains n=8; minimiser open",
+   "statuses": [
+    "PROVED",
+    "OPEN"
+   ],
+   "paths": [
+    "P3"
+   ],
+   "dependencies": [
+    "T747",
+    "T749"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  },
+  "T768": {
+   "title": "CDT->CFS fibre-level map",
+   "statuses": [
+    "PROVED",
+    "OPEN"
+   ],
+   "paths": [
+    "P1",
+    "P3"
+   ],
+   "dependencies": [
+    "T749",
+    "T764"
+   ],
+   "proof_reference": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+   "independent_control": "tools/test_task749_plus_independent.py",
+   "native_selection": false
+  }
+ },
+ "unresolved_obligations": {
+  "Q": "principle: gauge algebra commutes with native quaternionic j (needed for W_Q)",
+  "first_order_maximality": "Majorana channel maximises K_M (replaces H6'); general bound OPEN",
+  "Sigma": "mirror choice (pi_C up to J-mirror)",
+  "A_or_U": "anomaly cancellation (W_U) or unimodularity (W_Q)",
+  "Y_C": "Yukawa commutes with vectorial C_F (single doublet)",
+  "N3gen": "generation multiplicity (single fibre and KD zero-mode NO_GO)",
+  "index": "nonzero chiral index (native gradings give 0); simplicial GW overlap OPEN",
+  "c1": "T754 conjecture",
+  "H2": "RESOLVED as content assumption (conjugacy); no selector exists",
+  "W_U": "DERIVED from CDT foliation (with H2 conjugacy)",
+  "pi_C": "DERIVED up to Sigma"
+ },
+ "conditional_dependency_reduction": {
+  "session24": "Eliminated as inputs on P1: T719 multiplicities, T720 full rank (split selection), left algebra M2+C+C, neutral rank-one Majorana character, T729 32-dim completion, T732 rank-4 lift. Replaced by H2, W, H6', pi_C, Sigma, A.",
+  "session25": "H2 content-free; W_U derived from foliation; pi_C derived up to Sigma; H6' -> KO-6 purity + first-order maximality; A <=> U in W_Q; single Higgs <= W_Q + Y_C."
+ },
+ "scope": "Conditional internal algebra statements are not foundation/module transfer maps. Status labels are separate axes."
+}

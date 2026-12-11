@@ -1,0 +1,28 @@
+{
+ "session": 27,
+ "input_head": "578afe81c340fad25239e8efc453500bdbb31beb",
+ "physical_SM_derived": false,
+ "results": {
+  "T789.1": {"status": "PROVED + EXACT_FINITE", "depends_on": ["native Dixon product", "alpha automorphism"], "implementation": "INDEPENDENTLY_VERIFIED"},
+  "T789.2": {"status": "EXACT_FINITE", "depends_on": ["T789.1", "su(3)_u derivations"], "implementation": "INDEPENDENTLY_VERIFIED"},
+  "T789.3": {"status": "EXACT_FINITE", "depends_on": ["T789.2"], "implementation": "INDEPENDENTLY_VERIFIED"},
+  "T789.4": {"status": "PROVED", "depends_on": ["P+ in pi(A)", "J Gamma = -Gamma J"], "scope": "D-only carrier: scoped NO_GO for nonzero D", "implementation": "INDEPENDENTLY_VERIFIED"},
+  "T789.5": {"status": "PROVED_UNDER_ASSUMPTIONS", "assumptions": ["spacelike s chosen", "A_sm chosen"], "depends_on": ["T789.3", "T789.4", "T778 Lambda structure"], "content": "colour-vectorlike, not SM", "implementation": "TESTED (factor level, Java); first order NUMERICAL (Python)"},
+  "T790.1": {"status": "REFUTED (naive extension)", "implementation": "INDEPENDENTLY_VERIFIED"},
+  "T790.2": {"status": "PROVED", "depends_on": ["T788", "translation equivariance"], "implementation": "INDEPENDENTLY_VERIFIED"},
+  "T790.3": {"status": "PROVED", "depends_on": ["alpha-parity two-sided equivariance"], "implementation": "INDEPENDENTLY_VERIFIED"},
+  "T785.1": {"status": "PROVED", "depends_on": ["Atiyah-Singer for twisted de Rham complex"]},
+  "T785.2": {"status": "EXACT_FINITE", "implementation": "INDEPENDENTLY_VERIFIED"},
+  "T785.3": {"status": "NO_GO (scoped)", "missing": ["spin chirality omega_L", "simplicial frame gluing between vertex fibres"]},
+  "T786.1": {"status": "NUMERICAL", "implementation": "INDEPENDENTLY_VERIFIED (Python only)"},
+  "T786.3": {"status": "CONJECTURE"},
+  "T780": {"status": "PROVED_UNDER_ASSUMPTIONS", "assumptions": ["construction equivariant in u"]},
+  "T780.D_M": {"status": "PROVED", "statement": "nonzero D_M independent input"},
+  "T781.2": {"status": "REFUTED (uniqueness in enlarged category)"},
+  "T784": {"status": "NO_GO (scoped)"},
+  "T791": {"status": "PROVED"}, "T792": {"status": "NO_GO (scoped)"}, "T793": {"status": "PROVED"}, "T794": {"status": "OPEN"},
+  "T819": {"status": "NO_GO"}, "T820": {"status": "EXACT_FINITE", "implementation": "INDEPENDENTLY_VERIFIED"}, "T821": {"status": "EXACT_FINITE"}
+ },
+ "unresolved_obligations": ["CST-native Lorentzian fibre (P2/P5)", "simplicial spin-frame gluing for omega_L index (T785)", "exact proof of c=1 (T786)", "native choice of s and A_sm (T789.5)", "minimiser splitting (P3/P6)", "SM content (colour chirality) on Two-Tier"],
+ "scope": "No gate promoted; 0/36 PASS. Swap results in TASK789_PLUS_SUBSTITUTION_GRAPH.json."
+}

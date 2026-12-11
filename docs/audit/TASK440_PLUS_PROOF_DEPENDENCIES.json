@@ -1,0 +1,131 @@
+{
+ "session": 21,
+ "input_head": "f89f61732ed0c3cccf18b5ea957eb08ea9f6c437",
+ "dependencies": {
+  "T441": [
+   "native octonion table",
+   "g2 = Der(O) (exact nullspace)",
+   "inverse trace-form Gram normalisation"
+  ],
+  "T442": [
+   "octonion alternativity",
+   "u x v = 0 => v = t u"
+  ],
+  "T441'": [
+   "T441",
+   "T442",
+   "|J|^2 = 8 for orthogonal complex structures"
+  ],
+  "T442'": [
+   "T441'",
+   "G2 transitive on S^6"
+  ],
+  "T443": [
+   "C commutes with g2",
+   "C L_u C = -R_u"
+  ],
+  "T460": [
+   "Schur lemma for su(3)+su(2)",
+   "pseudoreality of the doublet",
+   "Witten SU(2) anomaly"
+  ],
+  "T507": [
+   "T460 (SM doublet pattern)",
+   "linear anomaly conditions",
+   "cubic anomaly"
+  ],
+  "T509": [
+   "T507",
+   "Majorana-channel hypothesis M (input)",
+   "not-left-blind hypothesis (input)",
+   "KO sign table"
+  ],
+  "T660": [
+   "T509",
+   "antisymmetric nondegenerate forms have even rank"
+  ],
+  "T476": [
+   "diagonal module V+Vbar",
+   "standard J"
+  ],
+  "T478": [
+   "T476",
+   "split bimodule (input)",
+   "exact first-order linear system"
+  ],
+  "T665": [
+   "T478",
+   "Ad-gauge u(1) computation"
+  ],
+  "T525": [
+   "T460",
+   "T507",
+   "T509",
+   "N_g-homogeneity"
+  ],
+  "T491": [
+   "Wilson kernel r=1,m=1",
+   "a^2+s^2=2a for unitary shifts",
+   "pairwise commutator lemma (as T335)"
+  ],
+  "T670": [
+   "T491",
+   "random U(1) search (numerical)"
+  ],
+  "T680": [
+   "T441'",
+   "T442'",
+   "T443",
+   "T460",
+   "T507",
+   "T509",
+   "T660",
+   "T478",
+   "T665",
+   "T525",
+   "H1-H8 (inputs)"
+  ],
+  "T551": [
+   "iDelta supported on all related pairs",
+   "bipartite <=> no 3-chain"
+  ],
+  "T552": [
+   "T551",
+   "U(2) link fibres"
+  ],
+  "T553": [
+   "finite-dimensional index = n_A - n_B"
+  ],
+  "T612": [
+   "iDelta purely imaginary Hermitian",
+   "SJ W = Pos(iDelta)"
+  ],
+  "T571": [
+   "CFS Lagrangian depends on spec(xy)",
+   "Im tr(xyz) != 0 on native sample"
+  ],
+  "T590": [
+   "XOR twisted group algebra structure",
+   "exact per-weight nullspaces",
+   "Dixon crossed-product rule (a+bu)(c+du)"
+  ],
+  "T592": [
+   "T590",
+   "simple ideals of dim 6",
+   "su(3) simple of dim 8"
+  ],
+  "T615": [
+   "sign(H) = 1 - 2P_-",
+   "gamma5 (input)",
+   "Neuberger overlap D = 1 + gamma5 sign(H)"
+  ]
+ },
+ "supersedes": {
+  "T402 (S20)": "corrected by T612",
+  "T353 input 'one chirality' (S20)": "replaced by chiral protection T460",
+  "T359 2-plane (S20)": "refined by T507/T509",
+  "T365 (S20)": "explained by T476",
+  "T382 (S20)": "completed by T590",
+  "T335 constant 7 (S20)": "improved to 5 by T491"
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "nodes": [
+  {
+   "id": "CDT",
+   "layer": "foundation"
+  },
+  {
+   "id": "CST",
+   "layer": "foundation"
+  },
+  {
+   "id": "CFS",
+   "layer": "foundation"
+  },
+  {
+   "id": "DAO",
+   "layer": "native algebra"
+  },
+  {
+   "id": "TWO_TIER",
+   "layer": "native algebra"
+  },
+  {
+   "id": "GFT",
+   "layer": "GFT"
+  },
+  {
+   "id": "EPRL and alternative spin foams",
+   "layer": "EPRL and alternative spin foams"
+  },
+  {
+   "id": "TGFT-RG",
+   "layer": "TGFT-RG"
+  },
+  {
+   "id": "AS",
+   "layer": "AS"
+  },
+  {
+   "id": "Bahr-Steinhaus",
+   "layer": "Bahr-Steinhaus"
+  },
+  {
+   "id": "general TN",
+   "layer": "general TN"
+  },
+  {
+   "id": "HaPPY",
+   "layer": "HaPPY"
+  },
+  {
+   "id": "EG versus CDT+TN",
+   "layer": "EG versus CDT+TN"
+  },
+  {
+   "id": "SSM",
+   "layer": "SSM"
+  },
+  {
+   "id": "LGT/overlap",
+   "layer": "LGT/overlap"
+  },
+  {
+   "id": "RVM",
+   "layer": "RVM"
+  },
+  {
+   "id": "AQN/PQ/QCD",
+   "layer": "AQN/PQ/QCD"
+  },
+  {
+   "id": "optional DCN(k>4)",
+   "layer": "optional DCN(k>4)"
+  },
+  {
+   "id": "Dark-Cone",
+   "layer": "Dark-Cone"
+  },
+  {
+   "id": "evaporation versus eternal attractor",
+   "layer": "evaporation versus eternal attractor"
+  },
+  {
+   "id": "geometry/shape/compactification",
+   "layer": "geometry/shape/compactification"
+  },
+  {
+   "id": "NATIVE_INVOLUTION_SELECTOR",
+   "layer": "native algebra operation"
+  },
+  {
+   "id": "ODD_FACTOR_PARITY",
+   "layer": "intersection theorem"
+  },
+  {
+   "id": "FACTOR_SUBSET_CLASSIFICATION",
+   "layer": "finite supplied-data classification"
+  }
+ ],
+ "edges": [
+  {
+   "from": "CDT",
+   "to": "CST",
+   "type": "foundation substitution",
+   "status": "NO_PROVEN_PHYSICAL_EQUIVALENCE",
+   "required": "state/observable,spinor,grading,transport,D,endpoints,gauge/anomaly,action,boundary,continuum maps"
+  },
+  {
+   "from": "CDT",
+   "to": "CFS",
+   "type": "foundation substitution",
+   "status": "NO_PROVEN_PHYSICAL_EQUIVALENCE",
+   "required": "state/observable,spinor,grading,transport,D,endpoints,gauge/anomaly,action,boundary,continuum maps"
+  },
+  {
+   "from": "CST",
+   "to": "CFS",
+   "type": "foundation substitution",
+   "status": "NO_PROVEN_PHYSICAL_EQUIVALENCE",
+   "required": "state/observable,spinor,grading,transport,D,endpoints,gauge/anomaly,action,boundary,continuum maps"
+  },
+  {
+   "from": "DAO",
+   "to": "TWO_TIER",
+   "type": "algebra substitution",
+   "status": "NON_EQUIVALENT; no product-involutive isomorphism",
+   "required": "multiplication/associator/involution,module/operator intertwiners;Task099 disproves transfer of O moment bound"
+  },
+  {
+   "from": "GFT",
+   "to": "EPRL and alternative spin foams",
+   "type": "field to amplitude interface",
+   "status": "NOT_SYNONYMS; only finite matter-labelled edge identity"
+  },
+  {
+   "from": "TGFT-RG",
+   "to": "AS",
+   "type": "RG comparison",
+   "status": "NO_EQUIVALENCE",
+   "required": "beta/regulator/Hessian/observable/domain/time maps"
+  },
+  {
+   "from": "general TN",
+   "to": "HaPPY",
+   "type": "specific encoding construction",
+   "status": "TREE_GRAPH_CONSTRUCTED_NOT_HYPERBOLIC_TILING"
+  },
+  {
+   "from": "SSM",
+   "to": "LGT/overlap",
+   "type": "spectral/regulator interface",
+   "status": "NO_PHYSICAL_CONTINUUM_MAP"
+  },
+  {
+   "from": "geometry/shape/compactification",
+   "to": "evaporation versus eternal attractor",
+   "type": "geometry/endpoint interface",
+   "status": "SPINOR_DOMAINS_AND_RESERVOIR_NOT_SELECTED"
+  },
+  {
+   "from": "DAO",
+   "to": "NATIVE_INVOLUTION_SELECTOR",
+   "type": "native operation",
+   "status": "IMPLEMENTED_AND_TESTED",
+   "required": "octonion conjugation, defect/projection certificates; no matrix surrogate"
+  },
+  {
+   "from": "TWO_TIER",
+   "to": "NATIVE_INVOLUTION_SELECTOR",
+   "type": "native operation",
+   "status": "IMPLEMENTED_AND_TESTED",
+   "required": "crossed-product involution, 64/64 locus splitting, defect/projection certificates"
+  },
+  {
+   "from": "NATIVE_INVOLUTION_SELECTOR",
+   "to": "SSM",
+   "type": "restricted-domain selection result",
+   "status": "CONDITIONAL_NOT_PHYSICAL",
+   "required": "physical justification of the self-adjoint restriction or an equivalent native penalty; exact m_+; full minimisers"
+  },
+  {
+   "from": "ODD_FACTOR_PARITY",
+   "to": "SSM",
+   "type": "intersection constraint",
+   "status": "PROVED_SCOPED_OBSTRUCTION",
+   "required": "even active-factor count, non-antisymmetric intersection, or changed minimal-projection definition"
+  },
+  {
+   "from": "FACTOR_SUBSET_CLASSIFICATION",
+   "to": "SSM",
+   "type": "finite supplied-data classification",
+   "status": "EXACT_FINITE_NO_SELECTOR",
+   "required": "physical factor-set selection and nondegenerate low-energy intersection"
+  }
+ ],
+ "commuting_squares": [
+  {
+   "maps": [
+    "scalar site closure P tensor I",
+    "I tensor native C3"
+   ],
+   "status": "EXACT_FINITE_COMMUTATION",
+   "does_not_imply": "physical foundation/algebra equivalence"
+  },
+  {
+   "maps": [
+    "Y tensor I native",
+    "I tensor C3"
+   ],
+   "status": "EXACT_FINITE_EDGE_COMMUTATION",
+   "does_not_imply": "full EPRL vertex/matter dynamics"
+  },
+  {
+   "maps": [
+    "native *-involution",
+    "order3 C3 automorphism"
+   ],
+   "status": "EXACT_FINITE_COMMUTATION",
+   "does_not_imply": "physical foundation/algebra equivalence or a physical selector",
+   "evidence": "Task100HermitianSelectorExactTest#orderThreeAutomorphismCommutesWithTheNativeInvolution"
+  }
+ ],
+ "input_head": "447e285a9dbb9e91296d47f46fada13703e03c59",
+ "task_range": [
+  103,
+  107
+ ],
+ "task100_plus": {
+  "task": "TASK100_PLUS",
+  "task_range": [
+   100,
+   102
+  ],
+  "input_head": "413c5a3805a7825015f29f8a4657b9d8c49f6056",
+  "parent_head": "8b82426a7495f52d3b8c828ab8704a1429e0f4e9",
+  "uncommitted_extension": true,
+  "sm_derived": false,
+  "headline": "Native involution selector, odd-factor parity, factor-subset classification; physical SM not derived."
+ },
+ "task100_plus_note": "No new foundation or algebra substitution is proved. The new nodes record native operations and scoped finite theorems only. DAO->TWO_TIER remains non-equivalent; the O 4/7 moment bound is not transferred to the full Dixon carrier.",
+ "task103_plus_note": "Task103-107 add carrier-level maps only. DA/O -> Two-Tier: the octonion Cl(0,7)/su(3)+u(1) pattern is NOT transported to the Dixon Cl(9,0)/su(3)+su(2)+u(1) pattern by any constructed algebra homomorphism; the two are computed independently on each carrier. No commuting square is claimed.",
+ "task103_plus": {
+  "new_edges": [
+   {
+    "from": "Dixon self-adjoint fibre",
+    "to": "Cl(9,0) module R^128",
+    "map": "x -> L_x on V9",
+    "status": "exact representation (P2/P5)"
+   },
+   {
+    "from": "Cl(9,0) so(9)",
+    "to": "su(3)+su(2)+u(1)",
+    "map": "centraliser of native R_{e4}",
+    "status": "exact (P2/P5), selection P0"
+   },
+   {
+    "from": "O(Q)",
+    "to": "su(3)+u(1)",
+    "map": "centraliser of R_{e_b} in so(7)",
+    "status": "exact (P2/P5)"
+   }
+  ],
+  "commuting_squares": []
+ }
+}

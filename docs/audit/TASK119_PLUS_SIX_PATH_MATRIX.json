@@ -1,0 +1,76 @@
+{
+ "input_head": "c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015",
+ "tasks": [
+  116,
+  119,
+  120,
+  121,
+  122
+ ],
+ "physical_SM_derived": false,
+ "paths": {
+  "P1": {
+   "route": "CDT-DA/O",
+   "status": "OPEN",
+   "SM_derived": false,
+   "session15": [
+    "T119.1-119.3 only local involution anticommuting with Kaehler-Dirac on native strips is cochain parity (taste non-singlet)",
+    "T119.4 Ind=tr Gamma' for any anticommuting involution",
+    "T120.1-120.2 L_x+R_y complex structures = two conjugation-exchanged S^6; no unique selector; stabiliser su(3)",
+    "T120.3 Gamma-odd J' => index 0; spectrum chi(1+3), no weak doublets",
+    "P.1 Pachner index law Ind=chi(M) m0 in all d"
+   ],
+   "blocker": "no local non-parity physical Gamma5 on single CDT strips; complex structure not natively selected; minimal escape = primal+dual doubled complex with Hodge-star overlap (OPEN)"
+  },
+  "P2": {
+   "route": "CST-DA/O",
+   "status": "OPEN",
+   "SM_derived": false,
+   "session15": [
+    "T121.1 exact E[chi^2] generating function",
+    "T121.2 E[chi^2]=L_N(2-sqrt5)/sqrt5+O(1)",
+    "C121.3 chain-parity index not self-averaging (proved)"
+   ],
+   "blocker": "CST-native non-parity Dirac operator OPEN; parity index is a divergent-variance random variable"
+  },
+  "P3": {
+   "route": "CFS-DA/O",
+   "status": "OPEN",
+   "SM_derived": false,
+   "session15": [
+    "L122.1 triple-trace order parameter identically 0",
+    "T122.2 n=1 minimiser set convex, conjugation-invariant (B_min<=C<7T^4/(12V^2))",
+    "T122.3 exact chiral 9-atom global minimiser; chirality flat modulus, no energetic SSB"
+   ],
+   "blocker": "n>=2, large-C regime and octonion module coupling OPEN"
+  },
+  "P4": {
+   "route": "CDT-Two-Tier",
+   "status": "OPEN",
+   "SM_derived": false,
+   "session15": [
+    "T119 cochain-carrier obstruction applies at carrier level only",
+    "T116.1-116.3 nine-frame second-order certificate (Two-Tier boundary)"
+   ],
+   "blocker": "Dixon module selection, associator-compatible complex structure OPEN; global nine-frame bound OPEN"
+  },
+  "P5": {
+   "route": "CST-Two-Tier",
+   "status": "OPEN",
+   "SM_derived": false,
+   "session15": [
+    "T121 applies at the order level"
+   ],
+   "blocker": "Dixon module on orders untouched; odd-cover-cycle obstruction preserved"
+  },
+  "P6": {
+   "route": "CFS-Two-Tier",
+   "status": "OPEN",
+   "SM_derived": false,
+   "session15": [
+    "T122 applies at the CFS measure layer"
+   ],
+   "blocker": "Dixon boundary action on CFS measures untouched"
+  }
+ }
+}

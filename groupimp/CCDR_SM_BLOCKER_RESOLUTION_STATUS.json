@@ -1,0 +1,269 @@
+{
+  "programme": "CCDR Standard Model derivation",
+  "report": "CCDR_SM_BLOCKER_RESOLUTION_STATUS",
+  "date": "2026-12-03",
+  "verdict": "TWO_TIER_OBSTRUCTION_FALSIFIED_NOT_DERIVED",
+  "standard_model_derived": false,
+  "summary": "The full Tier-1-to-Tier-2 multiplicative embedding is falsified by the exact associator [i,j,l]=2kl. Restricted alternatives survive but do not produce Standard Model content. No Standard Model gauge group, matter content, hypercharges, Higgs parameters, Yukawa couplings, CKM data, generation count or continuum dynamics is derived from CCDR.",
+  "authoritative_verification": {
+    "command": "mvn -f groupimp/pom.xml clean test",
+    "tests_run": 1050,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "build": "SUCCESS",
+    "exit_code": 0,
+    "warnings": 6,
+    "warning_note": "platform encoding and bootstrap class path warnings only; no test failures",
+    "log": "C:\\Users\\dmytr\\AppData\\Local\\Temp\\opencode\\sm_full_test_final2.log"
+  },
+  "two_tier": {
+    "carrier": "A=(C tensor H tensor O) semidirect C2",
+    "rational_dimension": 128,
+    "full_embedding": {
+      "status": "FALSIFIED",
+      "result_kind": "MATHEMATICALLY_DERIVED_FROM_CCDR",
+      "witness": "[i,j,l]=(ij)l-i(jl)=2kl != 0",
+      "theorem": "An injective multiplicative map from a nonassociative algebra into an associative algebra cannot exist."
+    },
+    "invariants": {
+      "octonion_associator_span": 7,
+      "full_associator_span": 112,
+      "octonion_nucleus": 1,
+      "octonion_left_nucleus": 1,
+      "octonion_middle_nucleus": 1,
+      "octonion_right_nucleus": 1,
+      "nucleus": 16,
+      "centre": 2,
+      "commutant": 2,
+      "generator_span": 254,
+      "associator_ideal": 128,
+      "associator_quotient": 0,
+      "der_octonion": 14,
+      "der_quaternion": 3,
+      "der_crossed_product": 7,
+      "crossed_product_derivations_annihilating_u": 7,
+      "crossed_product_grading_preserving": 6,
+      "crossed_product_grading_reversing": 1,
+      "factor_wise_derivations": 10,
+      "colour_stabilizer": 8,
+      "status": "MATHEMATICALLY_VERIFIED",
+      "result_kind": "MATHEMATICALLY_DERIVED_FROM_CCDR",
+      "evidence": [
+        "TwoTierMultiplicationAlgebraTest",
+        "TwoTierDerivationAlgebraTest"
+      ]
+    },
+    "parity_shortcut": {
+      "status": "FALSIFIED",
+      "result_kind": "FALSIFIED",
+      "reason": "All eight parity patterns EEE, EEO, EOE, EOO, OEE, OEO, OOE and OOO admit nonzero associator witnesses."
+    },
+    "alternatives": {
+      "E1_full_embedding": "FALSIFIED",
+      "E2_associative_quotient": "TRIVIAL_ZERO_FOR_FULL_ALGEBRA",
+      "E3_regular_representation": {
+        "status": "MATHEMATICALLY_VERIFIED",
+        "result_kind": "MATHEMATICALLY_DERIVED_FROM_CCDR",
+        "kernel": 0,
+        "image": 128,
+        "multiplicative": false,
+        "note": "faithful as a Q-linear map only"
+      },
+      "E4_derivation_algebra": {
+        "status": "MATHEMATICALLY_VERIFIED",
+        "result_kind": "MATHEMATICALLY_DERIVED_FROM_CCDR",
+        "note": "no Standard Model gauge algebra; colour su(3) does not extend to the crossed product by fixing u"
+      },
+      "E5_nonassociative_bimodules": "NOT_IMPLEMENTED",
+      "quaternion_slice": "IMPLEMENTED_AND_TESTED"
+    },
+    "colour_extension": {
+      "status": "FALSIFIED",
+      "result_kind": "FALSIFIED",
+      "reason": "every derivation of O semidirect C2 annihilates u, so restriction to the even block gives a 7-dimensional image in Der(O); the colour stabilizer has dimension 8 and cannot lie in that image"
+    }
+  },
+  "sectors": {
+    "gauge": {
+      "status": "UNRESOLVED",
+      "result_kind": "UNRESOLVED",
+      "verified": [
+        "Der(O) is compact g2 of dimension 14",
+        "colour stabilizer is compact su(3) of dimension 8 with Casimir 4/3",
+        "supplied 16-state module is anomaly-free"
+      ],
+      "falsified": [
+        "raw Dixon commutator as a Lie algebra",
+        "historical joint SU(3)xSU(2)xU(1) representation"
+      ],
+      "derived_from_ccdr": false
+    },
+    "higgs": {
+      "status": "PROVEN_FROM_SUPPLIED_PARAMETERS",
+      "result_kind": "RECONSTRUCTED_FROM_EMPIRICAL_INPUT",
+      "relations": [
+        "x_min = v^2/2 = -mu^2/(2 lambda)",
+        "m_H^2 = 2 lambda v^2 = -2 mu^2",
+        "m_W^2 = g^2 v^2 / 4",
+        "m_Z^2 = (g^2 + g'^2) v^2 / 4",
+        "m_gamma = 0",
+        "sin^2(theta_W) = g'^2/(g^2+g'^2)",
+        "rho = 1"
+      ],
+      "parameters_derived_from_ccdr": false
+    },
+    "flavour": {
+      "status": "PROVEN_FROM_SUPPLIED_COUPLINGS",
+      "result_kind": "RECONSTRUCTED_FROM_EMPIRICAL_INPUT",
+      "relations": [
+        "m_f^2 = y_f^2 v^2 / 2",
+        "y_f^2 = 2 m_f^2 / v^2",
+        "mass-squared ratios independent of v"
+      ],
+      "ckm": {
+        "status": "EXACT_AUDIT_WITH_SUPPLIED_ANGLES",
+        "result_kind": "CONSISTENCY_CHECK_ONLY",
+        "representative_jarlskog": "27648/830297",
+        "real_mixing_jarlskog": "0"
+      },
+      "generations": {
+        "status": "CONDITIONALLY_DERIVED",
+        "result_kind": "PARTIALLY_DERIVED",
+        "condition": "order-3 triality phase assumed"
+      },
+      "couplings_and_masses_derived_from_ccdr": false
+    },
+    "dynamics": {
+      "status": "FINITE_TOY_ONLY",
+      "result_kind": "FINITE_TOY_MODEL",
+      "finite_results": [
+        "gamma^2 = J^2 = D^2 = I",
+        "kernel D = 0, no zero modes",
+        "Tr(e^{-t D^2}) = 128 e^{-t}",
+        "G(m^2) = I/(1+m^2), no massless pole"
+      ],
+      "continuum_limit": "NOT_IMPLEMENTED",
+      "curvature_expansion": "NOT_IMPLEMENTED",
+      "orientability": "NOT_IMPLEMENTED",
+      "poincare_duality": "NOT_IMPLEMENTED"
+    }
+  },
+  "six_paths": {
+    "CDT-Dixon": {
+      "status": "PARTIALLY_IMPLEMENTED",
+      "result_kind": "PARTIALLY_DERIVED",
+      "standard_model_derived": false
+    },
+    "CDT-TwoTier": {
+      "status": "BLOCKED",
+      "result_kind": "FALSIFIED",
+      "standard_model_derived": false
+    },
+    "CST-Dixon": {
+      "status": "FINITE_TOY_ONLY",
+      "result_kind": "FINITE_TOY_MODEL",
+      "standard_model_derived": false
+    },
+    "CST-TwoTier": {
+      "status": "BLOCKED",
+      "result_kind": "FALSIFIED",
+      "standard_model_derived": false
+    },
+    "CFS-Dixon": {
+      "status": "FINITE_TOY_ONLY",
+      "result_kind": "FINITE_TOY_MODEL",
+      "standard_model_derived": false
+    },
+    "CFS-TwoTier": {
+      "status": "BLOCKED",
+      "result_kind": "FALSIFIED",
+      "standard_model_derived": false
+    }
+  },
+  "falsifications": [
+    {
+      "id": "F1",
+      "claim": "Full Tier-1-to-Tier-2 multiplicative embedding",
+      "status": "FALSIFIED",
+      "reason": "[i,j,l]=2kl != 0"
+    },
+    {
+      "id": "F2",
+      "claim": "Raw Dixon commutator is a Lie algebra",
+      "status": "FALSIFIED",
+      "reason": "Jacobi fails on 7424 triples"
+    },
+    {
+      "id": "F5",
+      "claim": "Finite Dirac operator supplies chiral zero modes",
+      "status": "FALSIFIED",
+      "reason": "D^2=I, kernel zero"
+    },
+    {
+      "id": "F6",
+      "claim": "Fold chirality is the Dirac grading",
+      "status": "FALSIFIED",
+      "reason": "fold selects block parity; the even block contains both gamma signs"
+    },
+    {
+      "id": "F7",
+      "claim": "Historical joint Standard Model gauge representation",
+      "status": "FALSIFIED",
+      "reason": "weak adjoint has no doublet; weak plane not invariant; hypercharge not colour-invariant; module dimensions mismatch"
+    },
+    {
+      "id": "F13",
+      "claim": "E3 associator quotient is faithful",
+      "status": "FALSIFIED",
+      "reason": "associator ideal is the whole algebra for the full Two-Tier algebra"
+    },
+    {
+      "id": "F14",
+      "claim": "Finite propagator has a massless pole",
+      "status": "FALSIFIED",
+      "reason": "G(m^2)=I/(1+m^2); denominator 1 at m^2=0"
+    },
+    {
+      "id": "F15",
+      "claim": "Colour su(3) extends to the Two-Tier crossed product by fixing u",
+      "status": "FALSIFIED",
+      "reason": "every derivation of O semidirect C2 annihilates u, so restriction to the even block gives a 7-dimensional image in Der(O); the colour stabilizer has dimension 8 and cannot lie in that image"
+    },
+    {
+      "id": "F16",
+      "claim": "Full Two-Tier algebra has a nontrivial associative quotient",
+      "status": "FALSIFIED",
+      "reason": "associator ideal dimension 128; quotient dimension 0"
+    },
+    {
+      "id": "F17",
+      "claim": "A parity shortcut removes the associator obstruction",
+      "status": "FALSIFIED",
+      "reason": "all eight parity patterns admit nonzero associator witnesses"
+    }
+  ],
+  "not_derived": [
+    "Standard Model gauge group",
+    "matter representation and hypercharges",
+    "Higgs mass parameter and quartic coupling",
+    "gauge couplings and vacuum expectation value",
+    "Yukawa couplings and fermion masses",
+    "CKM angles and CP phase",
+    "number of generations (only conditional triality)",
+    "continuum limit or massless pole",
+    "new physical prediction independent of Standard Model input"
+  ],
+  "deliverables": [
+    "CCDR_SM_BLOCKER_RESOLUTION_REPORT.md",
+    "CCDR_SM_ARCHITECTURE_AUDIT.md",
+    "CCDR_SM_TWO_TIER_OBSTRUCTION_INVESTIGATION.md",
+    "CCDR_SM_SIX_PATH_STATUS.md",
+    "CCDR_SM_GAUGE_EMERGENCE.md",
+    "CCDR_SM_HIGGS_FLAVOR_DERIVATION.md",
+    "CCDR_SM_DYNAMICS_DERIVATION.md",
+    "CCDR_SM_PREDICTIONS_AND_FALSIFICATION.md",
+    "CCDR_SM_BLOCKER_RESOLUTION_STATUS.json",
+    "CCDR_SM_BLOCKER_RESOLUTION_EXECUTIVE_SUMMARY.md"
+  ]
+}

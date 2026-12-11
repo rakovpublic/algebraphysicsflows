@@ -155,6 +155,40 @@ public final class RationalDixonZ2 implements Serializable {
         for(int block=0;block<2;block++) for(int n=0;n<BASIS;n++) out[block*BASIS+n]=(n%8>=4)?coordinate(block*BASIS+n).negate():coordinate(block*BASIS+n);
         return of(out);
     }
+    /** Native real *-involution: conjugation on C tensor H tensor O, extended to the
+     * crossed product by u*=u, i.e. (a+b*u)*=a*+alpha(b*)*u. It is the adjoint of
+     * left multiplication for the declared coordinate inner product, and it is
+     * anti-multiplicative; both facts are exercised by Task100 tests over all
+     * basis pairs. This is NOT the grading involution alpha. */
+    public RationalDixonZ2 conjugate() {
+        RationalComplex[] out=zeroCoordinates();
+        for(int block=0;block<2;block++) for(int n=0;n<BASIS;n++) {
+            int q=n/8,o=n%8;
+            RationalComplex value=coordinate(block*BASIS+n).conjugate();
+            if(q!=0) value=value.negate();
+            if(o!=0) value=value.negate();
+            // The odd crossed block is alpha(b*), so the octonion grading sign acts there.
+            if(block==1 && o>=4) value=value.negate();
+            out[block*BASIS+n]=value;
+        }
+        return of(out);
+    }
+    /** (x+x*)/2. The self-adjoint (Hermitian) part of the native *-algebra. */
+    public RationalDixonZ2 hermitianPart() { return add(conjugate()).scale(Rational.of(1,2)); }
+    /** (x-x*)/2. */
+    public RationalDixonZ2 antiHermitianPart() { return subtract(conjugate()).scale(Rational.of(1,2)); }
+    public boolean isHermitian() { return equals(conjugate()); }
+    public boolean isAntiHermitian() { return negate().equals(conjugate()); }
+    /** Declared coordinate norm squared, the squared Hilbert-Schmidt coordinate metric. */
+    public Rational coordinateNormSquared() { RationalVector v=toVector(); return v.dot(v); }
+    /** ||x-x*||^2: the Hermitian defect. Zero exactly on the self-adjoint locus. */
+    public Rational hermitianDefectSquared() {
+        RationalVector d=subtract(conjugate()).toVector(); return d.dot(d);
+    }
+    /** ||x+x*||^2: the anti-Hermitian defect. Zero exactly on the anti-self-adjoint locus. */
+    public Rational antiHermitianDefectSquared() {
+        RationalVector s=add(conjugate()).toVector(); return s.dot(s);
+    }
     public RationalDixonZ2 evenPart() { RationalComplex[] out=zeroCoordinates(); for(int n=0;n<BASIS;n++) out[n]=coordinate(n); return of(out); }
     public RationalDixonZ2 oddPart() { RationalComplex[] out=zeroCoordinates(); for(int n=BASIS;n<2*BASIS;n++) out[n]=coordinate(n); return of(out); }
     /** The faithful Q-linear regular representation x -> (y -> x*y), not a multiplicative representation when the algebra is nonassociative. */

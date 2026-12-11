@@ -1,0 +1,100 @@
+{
+  "taxonomy_version": "MSC2020",
+  "last_updated": "2026-12-03",
+  "total_top_level_categories": 63,
+  "categories": [
+    {
+      "code": "00-XX",
+      "name": "General - Encyclopedia of mathematics",
+      "subcategories": [],
+      "implemented": false
+    },
+    {
+      "code": "01-XX",
+      "name": "History and biography",
+      "subcategories": [],
+      "implemented": false
+    },
+    {
+      "code": "02-XX",
+      "name": "Set theory, logic, foundations",
+      "subcategories": [
+        {"code": "02A", "name": "Foundations, includes set theory"},
+        {"code": "02B", "name": "General and philosophy"},
+        {"code": "02C", "name": "Logic"},
+        {"code": "02D", "name": "Foundations of geometry"}
+      ],
+      "implemented": false
+    },
+    {
+      "code": "03-XX",
+      "name": "Mathematical logic and foundations",
+      "subcategories": [
+        {"code": "03A", "name": "General"},
+        {"code": "03B", "name": "Classical set theory"},
+        {"code": "03C", "name": "Model theory"},
+        {"code": "03D", "name": "Recursive enumeration and computability theory"},
+        {"code": "03E", "name": "Combinatorial logic and automata theory"}
+      ],
+      "implemented": false
+    },
+    {
+      "code": "04-XX",
+      "name": "Order, lattices, ordered algebraic structures",
+      "subcategories": [
+        {"code": "05A", "name": "General"},
+        {"code": "05B", "name": "Combinatorics"},
+        {"code": "05C", "name": "Graph theory"},
+        {"code": "05D", "name": "Design theory, symmetric designs, blocks, coding theory"}
+      ],
+      "implemented": false
+    },
+    {
+      "code": "06-XX",
+      "name": "Order and lattices",
+      "subcategories": [
+        {"code": "06A", "name": "General"},
+        {"code": "06B", "name": "Distributive lattices"},
+        {"code": "06C", "name": "Complemented lattices, Boolean algebras"}
+      ],
+      "implemented": false
+    },
+    {
+      "code": "07-XX",
+      "name": "Combinatorics, permutations and combinations",
+      "subcategories": [],
+      "implemented": false
+    },
+    {
+      "code": "08-XX",
+      "name": "Abstract algebraic structures",
+      "subcategories": [
+        {"code": "12-xx", "name": "Number theory"},
+        {"code": "13-xx", "name": "Commutative rings"},
+        {"code": "14-xx", "name": "Algebraic geometry"},
+        {"code": "15-xx", "name": "Linear algebra"},
+        {"code": "16-xx", "name": "Associative rings and algebras"},
+        {"code": "17-xx", "name": "Lie algebras"},
+        {"code": "18-xx", "name": "Category theory, homological algebra"}
+      ],
+      "implemented": true
+    },
+    {
+      "code": "20-XX",
+      "name": "Groups, rings and fields",
+      "subcategories": [
+        {"code": "20A", "name": "General"},
+        {"code": "20B", "name": "Permutation groups"},
+        {"code": "20C", "name": "Group theory"},
+        {"code": "20D", "name": "Finite p-groups, solvable groups"}
+      ],
+      "implemented": true
+    },
+    {
+      "code": "21-XX",
+      "name": "Nonassociative rings and algebras",
+      "subcategories": [],
+      "implemented": false
+    }
+  ]
+}

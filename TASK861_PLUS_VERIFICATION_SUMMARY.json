@@ -1,0 +1,64 @@
+{
+ "session": 30,
+ "input_head": "b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f",
+ "input_tree": "068633f3a8aa55e2fe2f5e3b9f4fbca07b735ca0",
+ "parent": "fa9ab29deb56befdaa261e142964fb0a15df3f40",
+ "output": "uncommitted working-tree patch against b7f906f (SESSION30_delta_against_b7f906f.patch.txt); no commit, no push",
+ "ci": "NOT RUN - GitHub Actions checked via API for b7f906f: 0 workflow runs, 0 check-runs, combined status pending with 0 statuses, no .github/workflows",
+ "runtime": {
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "python": "Python 3.14.4",
+  "sympy": "1.14",
+  "toolchain": "JAVA_HOME=/tmp/ccdr-java-toolchain/jdk, PATH+=/tmp/ccdr-java-toolchain/maven/bin (outside default PATH)"
+ },
+ "baseline_b7f906f_pristine": {
+  "tree": "fresh clone of b7f906f, unmodified",
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "exit": 0,
+  "tests": 1714,
+  "suites": 223,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "time": "59:07 min (concurrent with other jobs)"
+ },
+ "final": {
+  "maven": {
+   "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+   "exit": 0,
+   "tests": 1718,
+   "suites": 224,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "time": "35:37 min",
+   "new_suite": "Task861PlusSession30Test 4/4"
+  },
+  "python": {
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+   "exit": 0,
+   "tests": 390,
+   "time": "820 s"
+  },
+  "sync_native_catalog_check": {
+   "command": "python3 tools/sync_native_catalog.py --check",
+   "exit": 0,
+   "operations": 2449,
+   "builders": 86
+  },
+  "coverage_check": {
+   "command": "python3 tools/coverage.py --check",
+   "exit": 0,
+   "concepts": 2942
+  },
+  "git_diff_check": {
+   "command": "git diff --check",
+   "exit": 0
+  }
+ },
+ "test_source_identity": "fresh clean verify on the exact final source tree; afterwards only this summary and TASK861_PLUS_CHANGED_FILES.txt (non-source metadata) were added; no stale Surefire XML used",
+ "independent_controls": "tools/session30_controls.py solves the composition equations symbolically (sympy), computes invariant forms/equivariant products, own Clifford blades, Session 27 Python Dixon/octonion tables with independent random pair samples; not a line-by-line copy of the Java",
+ "gates_passed": "0/36",
+ "physical_SM_derived": false
+}

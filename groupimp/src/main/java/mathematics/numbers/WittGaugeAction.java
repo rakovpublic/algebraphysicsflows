@@ -41,16 +41,116 @@ public final class WittGaugeAction implements Serializable {
     }
     public boolean colorCommutesWithIsospin(){return commutator(colorCycle,isospin).equals(zero16());}
 
-    /** su(2) Casimir 3/4 on doublets and 0 on singlets, using Ty^2=Tx^2. */
+    /**
+     * Origin of each gauge datum, distinguishing algebraic derivation from supplied input.
+     */
+    public enum Origin {
+        DERIVED_FROM_ALGEBRA,
+        DERIVED_FROM_IDEAL_ACTION,
+        SUPPLIED_INPUT,
+        FINITE_TOY,
+        UNVERIFIED,
+        FALSIFIED
+    }
+
+    /**
+     * Classifies every gauge datum on the 16-state occupation module.  The t3 and
+     * hypercharge eigenvalues are supplied by the occupation dictionary; the weak
+     * swap and colour cycle are hand-built 16x16 matrices; the genuine su(2) and
+     * su(3) generators live in {@link RationalOctonionDerivations} and
+     * {@link RestrictedColorStabilizer} but do not act on this module by derivation.
+     */
+    public java.util.Map<String,Origin> classification(){
+        java.util.LinkedHashMap<String,Origin> map=new java.util.LinkedHashMap<String,Origin>();
+        map.put("isospin",Origin.SUPPLIED_INPUT);
+        map.put("hypercharge",Origin.SUPPLIED_INPUT);
+        map.put("weakSwap",Origin.SUPPLIED_INPUT);
+        map.put("colorCycle",Origin.SUPPLIED_INPUT);
+        map.put("representationLabel",Origin.SUPPLIED_INPUT);
+        map.put("su2Casimir",Origin.SUPPLIED_INPUT);
+        map.put("su3Casimir",Origin.DERIVED_FROM_IDEAL_ACTION);
+        map.put("historicalResidual",Origin.DERIVED_FROM_IDEAL_ACTION);
+        return map;
+    }
+
+    /**
+     * Whether a genuine three-generator su(2) is derived acting on the 16-state ideal.
+     * It is not: the quaternion-adjoint su(2) of {@link RationalOctonionDerivations}
+     * does not preserve the occupation span (nonzero {@link HistoricalIdealInvariance}
+     * residual), so the weak action here is a supplied finite module, not a derivation.
+     */
+    public boolean su2IsDerivedOnIdeal(){return false;}
+
+    /**
+     * The third real weak generator derived from the two supplied ones:
+     * {@code T2 = [T3, T1]} with {@code T1 = weakSwap} and {@code T3 = isospin}.
+     * On every weak doublet this is the real antisymmetric generator, so the real span
+     * {T1, T2, T3} is a non-compact sl(2,R) real form, not the compact su(2) of the
+     * complex Hermitian convention.  It is supplied input, not a derivation from the ideal.
+     */
+    public RationalMatrix weakThirdGenerator(){
+        return commutator(isospin,weakSwap);
+    }
+
+    /** The three real matrices {@code T1=weakSwap}, {@code T2=[T3,T1]}, {@code T3=isospin}. */
+    public java.util.List<RationalMatrix> realWeakTriple(){
+        return Collections.unmodifiableList(Arrays.asList(weakSwap,weakThirdGenerator(),isospin));
+    }
+
+    /**
+     * Supplied weak quadratic Casimir eigenvalue on the given occupation state.
+     *
+     * <p>The supplied weak module models the complex SU(2) doublet, where
+     * {@code T1^2 = T2^2 = T3^2 = I/4} and the quadratic Casimir is
+     * {@code T1^2+T2^2+T3^2 = (3/4) I} on a doublet and {@code 0} on a singlet.
+     * Only {@code T1 = weakSwap} and {@code T3 = isospin} are realized as real matrices on
+     * the 16-state occupation module; the complex third generator is not a real matrix
+     * there.  Because the complex {@code T2^2 = T1^2} on a doublet, the exact real
+     * computation {@code T3^2 + 2 T1^2} reproduces the same {@code 3/4}.  This is a
+     * supplied complex-normalization value, not the invariant Casimir of the real
+     * sl(2,R) slice; see {@link #realWeakGeneratorSquareSum(int)}.</p>
+     */
     public Rational su2Casimir(int state){
         RationalVector basis=unit(state);
         RationalVector t3=isospin.multiply(basis);
-        RationalVector tx=weakSwap.multiply(basis);
-        return t3.dot(t3).add(tx.dot(tx)).add(tx.dot(tx));
+        RationalVector t1=weakSwap.multiply(basis);
+        return t3.dot(t3).add(t1.dot(t1)).add(t1.dot(t1));
     }
-    /** 4/3 on the four color triplets and 0 on the four leptons. */
+
+    /**
+     * Exact value of the unweighted operator sum {@code T1^2+T2^2+T3^2} with the real
+     * commutator {@code T2=[T3,T1]}.  On a doublet {@code T1^2=T3^2=I/4} and
+     * {@code T2^2=-I/4}, so the sum is {@code 1/4}; on a singlet it is {@code 0}.
+     *
+     * <p>This is <em>not</em> a quadratic Casimir of the real sl(2,R) slice.  The real
+     * Killing form is indefinite, {@code diag(2,-2,2)} in this basis, so the invariant
+     * Casimir is {@code (1/2)T1^2-(1/2)T2^2+(1/2)T3^2 = 3/8} on a doublet.  The standard
+     * supplied complex SU(2) Casimir {@code 3/4} is returned by {@link #su2Casimir(int)}.
+     * The three exact numbers {@code 3/4}, {@code 1/4}, {@code 3/8} answer three different
+     * questions and must not be conflated.</p>
+     */
+    public Rational realWeakGeneratorSquareSum(int state){
+        RationalVector basis=unit(state);
+        RationalMatrix t2=weakThirdGenerator();
+        RationalMatrix sum=weakSwap.multiply(weakSwap)
+                .add(t2.multiply(t2))
+                .add(isospin.multiply(isospin));
+        return basis.dot(sum.multiply(basis));
+    }
+    /**
+     * Colour su(3) Casimir eigenvalue on the given state, computed from the eight
+     * restricted octonion-stabilizer generators and their trace form in
+     * {@link RestrictedColorStabilizer}, not hard-coded.  Normalization: the value
+     * is 4/3 on the 8-dimensional octonion module (the su(3) fundamental), 2/3 on
+     * the 16-dimensional restricted occupation module (two copies of the octonion
+     * module, in the trace-form normalization used here), and 0 on the colour
+     * singlets.  The familiar 4/3 on the 16D module would be the Gell-Mann
+     * rescaling of the generators, not the derived trace-form value.
+     */
     public Rational su3Casimir(int state){
-        return colorIndex(state)<0?Rational.ZERO:Rational.of(4,3);
+        RationalMatrix casimir=RestrictedColorStabilizer.model().casimir();
+        RationalVector basis=unit(state);
+        return basis.dot(casimir.multiply(basis));
     }
     public String representationLabel(int state){
         DixonMinimalLeftIdeal.State value=DixonMinimalLeftIdeal.model().states().get(state);

@@ -1,0 +1,10 @@
+{
+ "foundation_substitutions": {
+  "CDT<->CST": "shared: index law Ind=chi[W] for parity-graded complexes (cell counts vs chain counts). NOT shared: CDT chi=0 fixed (cylinder) vs CST chi random (E=1-L_N(1)); no map of Dirac operators established",
+  "CDT<->CFS": "no map; CFS has no cochain parity; orientation Z2 (Task118) vs unoriented axis (Task108) are analogous obstructions, not equivalent",
+  "CST<->CFS": "no map established"
+ },
+ "LGT/overlap<->SSM": "Theorem 115.1 is a finite Nielsen-Ninomiya-type obstruction for cochain discretisations; overlap/Ginsparg-Wilson route not implemented (OPEN)",
+ "other_layers": "unchanged this session (GFT, EPRL/Bahr-Steinhaus, TGFT-RG/AS, TN/HaPPY, RVM, AQN/PQ, DCN, Dark-Cone, evaporation/attractor, geometry): see TASK103_PLUS_SUBSTITUTION_GRAPH.json",
+ "excluded": "oscillating-crystallization branch swap (not investigated)"
+}

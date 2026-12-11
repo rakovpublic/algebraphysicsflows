@@ -1,0 +1,282 @@
+{
+ "session": 22,
+ "edges": [
+  {
+   "source": "CDT",
+   "target": "CST",
+   "map": "transitive closure of future timelike edges",
+   "reverse": "CST->CDT noncanonical",
+   "preserved": "order, slices as antichains",
+   "lost": "incidence, orientation, spin structure (2 genuine classes of T317 invisible)",
+   "grade": "P4",
+   "paths": [
+    "P1",
+    "P2",
+    "P4",
+    "P5"
+   ],
+   "assumptions": "foliated CDT",
+   "session20_change": "spin-class loss made explicit",
+   "session22_change": "no change; T716 does not supply a spin structure, so the spin-class loss is untouched"
+  },
+  {
+   "source": "CST",
+   "target": "CDT",
+   "map": "antichain slicing + triangulation",
+   "reverse": "partial (CDT->CST)",
+   "preserved": "order if slicing respects it",
+   "lost": "canonicity (height vs depth slicing)",
+   "grade": "P4 no-go (canonicity)",
+   "paths": [
+    "P1",
+    "P2",
+    "P4",
+    "P5"
+   ],
+   "assumptions": "choice of slicing",
+   "session20_change": false,
+   "session22_change": "no change; still noncanonical"
+  },
+  {
+   "source": "CST",
+   "target": "CFS",
+   "map": "Sorkin-Johnston: positive part of i Delta",
+   "reverse": "CFS->CST blocked",
+   "preserved": "order (Im W = Delta/2 with labels kept)",
+   "lost": "labels/time orientation at the unitary-unlabelled level only (W -> conj W)",
+   "grade": "P4/P5",
+   "paths": [
+    "P2",
+    "P3",
+    "P5",
+    "P6"
+   ],
+   "assumptions": "finite causal set",
+   "session20_change": false,
+   "session21_change": "T612 corrects T402",
+   "session22_change": "no change; T716 is algebra-blind and does not alter the SJ map"
+  },
+  {
+   "source": "CFS",
+   "target": "CST",
+   "map": "none relation-preserving",
+   "reverse": "CST->CFS (SJ)",
+   "preserved": "-",
+   "lost": "T403: timelike graph can be an induced C5 -> no causal-order orientation; every orientation's closure adds relations",
+   "grade": "P4/P5 no-go",
+   "paths": [
+    "P2",
+    "P3",
+    "P5",
+    "P6"
+   ],
+   "assumptions": "native n=1 spectral causal relation",
+   "session20_change": true,
+   "session21_change": "weaker reconstruction (order up to time reversal) OPEN",
+   "session22_change": "no change; T403 no-go stands; weaker order-up-to-time-reversal reconstruction still OPEN"
+  },
+  {
+   "source": "CDT",
+   "target": "CFS",
+   "map": "Dirac sea = negative spectral projector of overlap H",
+   "reverse": "CFS->CDT no-go",
+   "preserved": "overlap operator and index: D_ov = 1 + gamma5(1-2P_-) given gamma5 (input)",
+   "lost": "spectrum of H only",
+   "grade": "P4",
+   "paths": [
+    "P1",
+    "P3",
+    "P4",
+    "P6"
+   ],
+   "assumptions": "certified gap",
+   "session20_change": "now also on native simplicial carriers",
+   "session21_change": "T615 reconstruction",
+   "session22_change": "T716 sharpens the overlap input used by the sea-projector map; the map itself is unchanged"
+  },
+  {
+   "source": "CFS",
+   "target": "CDT",
+   "map": "none canonical",
+   "reverse": "CDT->CFS",
+   "preserved": "-",
+   "lost": "incidence/foliation not recoverable (relabelling)",
+   "grade": "P4 no-go",
+   "paths": [
+    "P1",
+    "P3",
+    "P4",
+    "P6"
+   ],
+   "assumptions": "finite weighted operator set",
+   "session20_change": false,
+   "session22_change": "no change; still no canonical inverse"
+  },
+  {
+   "source": "GFT",
+   "target": "EPRL",
+   "status": "open",
+   "grade": "P0",
+   "note": "S17 factorisation condition retained; no map derived",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "EPRL",
+   "target": "GFT",
+   "status": "open",
+   "grade": "P0",
+   "note": "reconstruction not derived",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "TGFT-RG",
+   "target": "AS",
+   "status": "partial",
+   "grade": "P3",
+   "note": "restricted melonic rule (a,b)->a+b-4 only; closure not established",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "AS",
+   "target": "TGFT-RG",
+   "status": "partial",
+   "grade": "P3",
+   "note": "tensor-invariant sector only; non-tensorial operators lost",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "TGFT-RG",
+   "target": "TN",
+   "status": "open",
+   "grade": "P0",
+   "note": "no RG-step network derived",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "TN",
+   "target": "TGFT-RG",
+   "status": "open",
+   "grade": "P0",
+   "note": "-",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "TN",
+   "target": "HaPPY",
+   "status": "blocked",
+   "grade": "P4",
+   "note": "S18 bounded-slice obstruction; no growing-slice family constructed",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "HaPPY",
+   "target": "TN",
+   "status": "forgetful",
+   "grade": "P3",
+   "note": "code space, perfect-tensor and recovery data lost",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "EG",
+   "target": "CDT+TN",
+   "status": "open",
+   "grade": "P0",
+   "note": "RT not assumed; no map",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "CDT+TN",
+   "target": "EG",
+   "status": "open",
+   "grade": "P0",
+   "note": "no entanglement metric derived",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "SSM",
+   "target": "LGT/overlap",
+   "status": "partial",
+   "grade": "P3/P4",
+   "note": "2D module-to-link; now admissibility-controlled for eps<1/7 (T335, square torus) and native simplicial index (T324)",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier",
+   "session21_change": "T491: admissibility controlled for eps<1/5 (2D), eps<1/30 (4D hypercubic)"
+  },
+  {
+   "source": "LGT/overlap",
+   "target": "SSM",
+   "status": "blocked",
+   "grade": "P4",
+   "note": "links do not determine A,H,J; even with V fixed J and KO-dim undetermined (T348,T364)",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier",
+   "session21_change": "reinforced by T443/T571: orientation and sign of J invisible"
+  },
+  {
+   "source": "Geometry",
+   "target": "Compactification",
+   "status": "open",
+   "grade": "P0",
+   "note": "c r^-k term not derived",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "Compactification",
+   "target": "Geometry",
+   "status": "open",
+   "grade": "P0",
+   "note": "inverse non-unique (not quantified)",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "Endpoint",
+   "target": "Geometry",
+   "status": "open",
+   "grade": "P0",
+   "note": "-",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  },
+  {
+   "source": "Geometry",
+   "target": "Endpoint",
+   "status": "open",
+   "grade": "P0",
+   "note": "no canonical endpoint",
+   "layer": true,
+   "paths": "each statement only for the paths named in its note; no GFT/EPRL result extended to CST/CFS; no DA/O result to Two-Tier"
+  }
+ ],
+ "optional_branches": {
+  "RVM": "no interface (BLOCKED: no derived scale)",
+  "AQN": "no interface",
+  "PQ/QCD": "no interface; T571: CP/theta orientation must be external to the CFS action",
+  "DCN": "no interface",
+  "Dark-Cone": "no interface",
+  "nu": "0.00508 +- 0.0012 unchanged",
+  "oscillating-crystallisation": "excluded"
+ },
+ "commuting_diagrams": "CDT->CST->CFS retains order (T612) but loses spin (T400); CDT->CFS retains index (T615); they do not commute. No commuting pair found (S21).",
+ "input_head": "98a2e3f2fb567422d829b10702c3325ddd0cd193",
+ "previous": "TASK440_PLUS_SUBSTITUTION_GRAPH.json (session 21)",
+ "session22_layer_note": "T714/T715/T717/T718 are DA/O-only and are not edges between foundations or between construction layers. T716 is shared by P1/P4 as an overlap-layer statement, not an algebra transfer. No forgetful map is upgraded to an equivalence.",
+ "session22_new_operation_scope": {
+  "T714": "DA/O only; not exposed on TwoTierFlow",
+  "T715": "DA/O only; not exposed on TwoTierFlow",
+  "T716": "shared P1/P4; overlap identity and sharp-constant conjecture; no algebra-specific content",
+  "T717": "DA/O only; not exposed on TwoTierFlow",
+  "T718": "DA/O only; not exposed on TwoTierFlow"
+ }
+}

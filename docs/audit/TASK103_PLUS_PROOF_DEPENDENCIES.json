@@ -1,0 +1,89 @@
+{
+ "task_range": [
+  103,
+  107
+ ],
+ "input_head": "447e285a9dbb9e91296d47f46fada13703e03c59",
+ "parent_head": "413c5a3805a7825015f29f8a4657b9d8c49f6056",
+ "physical_SM_derived": false,
+ "next_task": 108,
+ "nodes": [
+  "Task100 adjoint identity",
+  "Prop103.1 trace-form identity",
+  "Thm103.2 octonion moment formula",
+  "Thm103.3 octonion penalised fibre",
+  "Lemma104.1 moment reduction",
+  "Prop104.2 4/9 witness",
+  "Prop104.3 clique profile",
+  "Thm104.4 Motzkin-Straus diagonal gap",
+  "Conj104.C global m_+=4/9",
+  "Obs104 penalised curve (numerical)",
+  "Prop105.1 Cl(9,0) left/right",
+  "Prop105.2 isotypic 8x16",
+  "Prop105.3 maximal spin factor",
+  "Thm106.1 su(3)+su(2)+u(1) centraliser",
+  "Prop106.2 charge ratio 3",
+  "Prop106.3 vector-like (numerical)",
+  "Prop107.1 octonion su(3)+u(1)",
+  "Krasnov 2021 (external)",
+  "Motzkin-Straus 1965 (external)"
+ ],
+ "edges": [
+  [
+   "Task100 adjoint identity",
+   "Prop103.1 trace-form identity"
+  ],
+  [
+   "Prop103.1 trace-form identity",
+   "Thm103.3 octonion penalised fibre"
+  ],
+  [
+   "Thm103.2 octonion moment formula",
+   "Thm103.3 octonion penalised fibre"
+  ],
+  [
+   "Lemma104.1 moment reduction",
+   "Thm104.4 Motzkin-Straus diagonal gap"
+  ],
+  [
+   "Prop104.3 clique profile",
+   "Thm104.4 Motzkin-Straus diagonal gap"
+  ],
+  [
+   "Motzkin-Straus 1965 (external)",
+   "Thm104.4 Motzkin-Straus diagonal gap"
+  ],
+  [
+   "Prop104.2 4/9 witness",
+   "Conj104.C global m_+=4/9"
+  ],
+  [
+   "Prop104.2 4/9 witness",
+   "Prop105.1 Cl(9,0) left/right"
+  ],
+  [
+   "Prop105.1 Cl(9,0) left/right",
+   "Prop105.2 isotypic 8x16"
+  ],
+  [
+   "Prop105.1 Cl(9,0) left/right",
+   "Thm106.1 su(3)+su(2)+u(1) centraliser"
+  ],
+  [
+   "Thm106.1 su(3)+su(2)+u(1) centraliser",
+   "Prop106.2 charge ratio 3"
+  ],
+  [
+   "Prop106.2 charge ratio 3",
+   "Prop106.3 vector-like (numerical)"
+  ],
+  [
+   "Krasnov 2021 (external)",
+   "Thm106.1 su(3)+su(2)+u(1) centraliser"
+  ],
+  [
+   "Prop103.1 trace-form identity",
+   "Obs104 penalised curve (numerical)"
+  ]
+ ]
+}
