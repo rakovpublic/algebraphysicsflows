@@ -1,6 +1,16 @@
 # SM_DERIVATION_PROGRESS
 
-## Session 36 continuation — T911–T918 (current; the Session 35 section below is now historical)
+## Session 37 continuation — T919–T928 (current; the Session 36 section below is now historical)
+
+Input `b17c5c0be40411ed4ba3c8ca393d837323f44e37` (= `ba4b9b7` + committed Session 36 patch; **Session 36 IS committed in `b17c5c0`**, its "uncommitted" wording is historical; not reapplied). Output: additive uncommitted Session 37 work; no commit/push.
+
+**SM NOT DERIVED; P1–P6 OPEN; 0/36 gates.** T919 (P1): no antiunitary real structure satisfies order zero on the literal T911 separate-slot carrier. The unital native algebra has `dim A = 26·19 = 494`, its commutant `dim A′ = 3·6 = 18`; order zero forces `Jπ(A)J⁻¹ ⊆ A′`, so `dim A ≤ dim A′` is required and fails for every `J`. `J_C=conj` fails on both noncommutative factors; `J_S=swap∘conj` fails on `[d_0,su3_0] ≠ 0` (4 nonzero entries) and has no KO sign because `J_S Γ J_S⁻¹ = 1⊗α ∉ {±Γ}`. The canonical soldered operator `D_cl = Σ L_{v_i}⊗L_{v_i}` is self-adjoint and `Γ`-odd with `D_cl²(D_cl²−4)(D_cl²−16)=0`, rank 40, kernel 24, but `[D_cl,I] ≠ 0` and first order fails. This settles the T911.4 first-order question negatively on the literal carrier. T920 (P1, GF3): `Stab(so(4),n) ≅ so(3)` acts irreducibly on `Λ²_ε` (commutant = scalars, Casimir −2, generic orbit the whole sphere); no equivariant axis or invariant line exists. A transverse `t` selects `n∧t` (self-dual components `(1/2)e_a`) but is not native, so GF3 stays OPEN as a theorem. T921 (P2/P5): the finite graded index of `D_cl` is 0 with kernel split 12+12 (scoped; no native inner product, triangulation sum or continuum claim). T922 (P3/P6): the CFS mirror `J_C` is real and commutes with the swap, so the T919 no-go is mirror-invariant and no KO dimension is selected. T923 (anomaly): the T913 anomaly map depends only on the six block traces and factors through `C⁶`; T913's GF1 cubic, GF1+ rays and `Z₆` kernel are unchanged. T924 (P4): T914's actual Dixon fold is independent of the T919 carrier no-go; a `Θ`-real module with a compatible Dirac is OPEN. New problems: **T925** doubled carrier/`D_F`, **T926** native source of the GF3 transverse datum, **T927** BV/CE descent on `C⁶`, **T928** `Θ`-real fold module with Dirac.
+
+Authoritative: `SESSION37_REPORT_T919_PLUS.md`, `docs/audit/TASK919_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK919_PLUS_SOURCE_AUDIT.md`, `TASK919_PLUS_VERIFICATION_SUMMARY.json` and the TASK919_PLUS task/dependency/path/layer/swap/control/CI records. Local verification is recorded in the summary; it is not CI.
+
+**Next T925:** construct a doubled carrier carrying `π(A)` and `π(A)^op` with a KO-6 antiunitary `J` and an odd self-adjoint `D_F` satisfying order zero and first order; T926 native GF3 datum; T927 BV/CE on `C⁶`; T928 `Θ`-real fold module.
+
+## Session 36 continuation — T911–T918 (historical; the Session 35 section below is also historical)
 
 Input `ba4b9b778b6b9a7660bc2fe94466804cd9213256` (= `002f630` + Session 35 patch; **Session 35 is committed**, its uncommitted wording is historical; not reapplied; 944-file manifest verified). Output: additive uncommitted Session 36 work; no commit/push.
 

@@ -1,17 +1,17 @@
 {
-  "session": 36,
-  "task_range": "T911-T918",
-  "last_completed_task": "T918",
-  "next_task": "T919",
-  "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+  "session": 37,
+  "task_range": "T919-T928",
+  "last_completed_task": "T928 (T921-T924 scoped/carried)",
+  "next_task": "T925",
+  "input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
   "branch": "ccdr-derivation-audit",
-  "committed_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
-  "working_tree": "additive uncommitted Session36 continuation; no history writes",
-  "ci": "local tests only; 0 runs/check-runs/statuses at input tip",
-  "verification": "TASK911_PLUS_VERIFICATION_SUMMARY.json",
-  "manifest": "TASK903_PLUS_SOURCE_MANIFEST.json verified (944 files, all hashes match committed source)",
-  "proofs": "docs/audit/TASK911_PLUS_MATHEMATICAL_RESULTS.md",
-  "source_audit": "docs/audit/TASK911_PLUS_SOURCE_AUDIT.md",
+  "committed_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "working_tree": "additive uncommitted Session37 continuation; no history writes",
+  "ci": "local tests only; 0 runs/check-runs/statuses at b17c5c0; pending with zero checks is not success",
+  "verification": "TASK919_PLUS_VERIFICATION_SUMMARY.json",
+  "manifest": "TASK919_PLUS_SOURCE_MANIFEST.json (953 files); TASK903_PLUS_SOURCE_MANIFEST.json rechecked 939/944 raw + 5 expected Session36 changes",
+  "proofs": "docs/audit/TASK919_PLUS_MATHEMATICAL_RESULTS.md",
+  "source_audit": "docs/audit/TASK919_PLUS_SOURCE_AUDIT.md",
   "checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "physical_SM_derived": false,
   "gates_passed": "0/36",
@@ -29,10 +29,10 @@
     "excluded_swap": "oscillating-crystallisation",
     "DA/O_and_Two-Tier_separate": true
   },
-  "verification_status": "PASSED_LOCAL",
-  "full_maven_tests": 1930,
-  "full_maven_suites": 264,
-  "full_python_tests": 431,
+  "verification_status": "PENDING_FINAL_SESSION37_VERIFICATION",
+  "full_maven_tests": null,
+  "full_maven_suites": null,
+  "full_python_tests": null,
   "historical_previous_status_for_session36": {
     "session": 35,
     "task_range": "T903-T910",
@@ -67,7 +67,8 @@
     "verification_status": "PASSED_LOCAL",
     "full_maven_tests": 1922,
     "full_maven_suites": 263,
-    "full_python_tests": 418
+    "full_python_tests": 418,
+    "historical": true
   },
   "historical_previous_status_for_session35": {
     "session": 30,
@@ -370,5 +371,17 @@
       "proofs": "docs/audit/TASK848_PLUS_MATHEMATICAL_RESULTS.md",
       "source_audit": "docs/audit/TASK848_PLUS_SOURCE_AUDIT.md"
     }
+  },
+  "historical_previous_status_for_session37": {
+    "session": 36,
+    "task_range": "T911-T918",
+    "last_completed_task": "T918",
+    "next_task": "T919",
+    "input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+    "committed_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+    "working_tree": "Session36 committed in b17c5c0; its historical uncommitted wording preserved",
+    "verification": "TASK911_PLUS_VERIFICATION_SUMMARY.json",
+    "physical_SM_derived": false,
+    "gates_passed": "0/36"
   }
 }

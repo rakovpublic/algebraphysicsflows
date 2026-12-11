@@ -1,0 +1,24 @@
+{
+ "session": 37,
+ "date": "2026-12-11",
+ "input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+ "output": "additive uncommitted Session37 work on top of committed Session36 (b17c5c0); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T925",
+ "provenance_correction_session36": "Session 36 IS committed in b17c5c0; historical 'uncommitted' wording preserved and not reapplied",
+ "independent_of_Java": true,
+ "method": "tools/task919_plus_independent.py: standalone stdlib Fractions, own Gaussian elimination/nullspace/rank, own separator-slot soldered product built from the written definition, own unital closure and commutant, own 64x64 soldered Dirac and kernel split; no repository Java and no imports from tools/session36_controls.py",
+ "controls": {
+  "carrier_dimensions": "dim <d,dbar>=26, dim <su3_n>=19, dim B1'=3, dim B2'=6 for eps=+-1; dim A=494 > 18=dim A'",
+  "noncommutativity": "B1 and B2 are both noncommutative; the J_S order-zero witness [d_0,su3_0] has exactly 4 nonzero entries",
+  "soldered_dirac": "D_cl self-adjoint, {D_cl,Gamma}=0, D_cl^2(D_cl^2-4)(D_cl^2-16)=0, rank 40, kernel 24",
+  "traces": "tr D_cl^2=256, tr D_cl^4=2560",
+  "finite_index": "rank(D_cl: H_+ -> H_-)=20, kernel split 12/12, graded index 0",
+  "gf3_stabiliser": "dim Stab(so(4),n)=3; commutant on Lambda^2_eps has dimension 1; so(3) Casimir = -2I; generic orbit rank 3",
+  "transverse_axis": "n^e_a has self-dual component 1/2 along Omega_{a-1} for a=1,2,3 (not native data)"
+ },
+ "unittest": "tools/test_task919_plus_independent.py (1 test, 38 exact per-check PASS lines); full discovery runs it as part of the standard suite",
+ "junit": "groupimp/src/test/java/mathematics/numbers/Task919PlusSession37Test.java (4 tests)",
+ "computed_with": "python 3.13.12, no third-party imports in the control"
+}

@@ -537,4 +537,12 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> orientationTorsorCarrierCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.orientation-torsor-carrier-certificate");
     }
+    /** T919 (DA/O, P1): exact no-go for a real structure and finite Dirac operator on the literal T911 separate-slot carrier: order-zero forces dim A=494 into A'=18; the native J_C and swap candidates and the canonical soldered Dirac are checked exactly. */
+    public static IAlgebraFlow<RationalMatrix> realStructureDiracNoGoCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.real-structure-dirac-nogo-certificate");
+    }
+    /** T920 (DA/O, P1): the fold stabiliser so(3) acts irreducibly on Lambda^2_eps (commutant = scalars), so GF3 cannot select an axis equivariantly; a transverse vector selects one but is not native. */
+    public static IAlgebraFlow<RationalMatrix> gf3AxisStabilizerCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.gf3-axis-stabilizer-certificate");
+    }
 }

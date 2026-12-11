@@ -1,10 +1,20 @@
-# Next session checkpoint — current: after Session 36 (resume at T919)
+# Next session checkpoint — current: after Session 37 (resume at T925)
 
-> Historical previous title: after Session 35 (resume at T911).
+> Historical previous title: after Session 36 (resume at T919).
 
-> Historical previous title: after Session34 (resume at T903); earlier after-Session29 title and all older current sections below are historical.
+> Historical previous title: after Session 35 (resume at T911). Earlier after-Session34 title and all older current sections below are historical.
 
-## Session 36 continuation — T911–T918 (current; the Session 35 section below is now historical)
+## Session 37 continuation — T919–T928 (current; the Session 36 section below is now historical)
+
+Input `b17c5c0be40411ed4ba3c8ca393d837323f44e37` (= `ba4b9b7` + committed Session 36 patch; **Session 36 IS committed in `b17c5c0`**, its "uncommitted" wording is historical; not reapplied). Output: additive uncommitted Session 37 work; no commit/push. Remote branch remained at `b17c5c0`.
+
+**SM NOT DERIVED; P1–P6 OPEN; 0/36 gates.** T919: no antiunitary real structure on the literal T911 carrier; `dim A = 494 > 18 = dim A′`, so order zero fails for every `J`; `J_C` and `J_S` fail concretely; the soldered `D_cl` is self-adjoint, `Γ`-odd, `D_cl²(D_cl²−4)(D_cl²−16)=0`, rank 40, kernel 24, but not a Dirac operator (`[D_cl,I] ≠ 0`). T920: `so(3)=Stab(so(4),n)` acts irreducibly on `Λ²_ε`; no equivariant GF3 axis; a transverse `t` is not native. T921: finite graded index of `D_cl` is 0, kernel 12+12, scoped. T922: CFS mirror commutes with the swap; the no-go is mirror-invariant. T923: the anomaly map factors through the six block traces on `C⁶`; T913's GF1 cubic, GF1+ rays and `Z₆` kernel are unchanged. T924: T914's Dixon fold is unaffected by T919; `Θ`-real module with Dirac OPEN.
+
+Authoritative: `SESSION37_REPORT_T919_PLUS.md`, `docs/audit/TASK919_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK919_PLUS_SOURCE_AUDIT.md`, `TASK919_PLUS_VERIFICATION_SUMMARY.json` and the TASK919_PLUS dependency/path/layer/swap/control/CI matrices. Local verification is recorded there; not CI.
+
+**Next T925:** doubled-carrier finite Dirac — `H = M ⊕ M` carrying `π(A)` and `π(A)^op`, KO-6 antiunitary `J`, odd self-adjoint `D_F` with order zero and first order; determine the exact moduli space. T926: native source of the GF3 transverse datum. T927: BV/CE descent on `C⁶` (`H⁰,H¹,H²`, `Z₆`). T928: `Θ`-real fold module with Dirac.
+
+## Session 36 continuation — T911–T918 (historical; the Session 35 section below is also historical)
 
 Input `ba4b9b778b6b9a7660bc2fe94466804cd9213256` (= `002f630` + Session 35 patch; **Session 35 is committed**, its uncommitted wording is historical; not reapplied; 944-file manifest verified). Output: additive uncommitted Session 36 work; no commit/push.
 

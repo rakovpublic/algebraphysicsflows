@@ -1,0 +1,43 @@
+{
+  "session": 37,
+  "input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "dependencies": [
+    {
+      "id": "T919",
+      "depends_on": [
+        "T911.1 (separate-slot carrier and native operators)",
+        "T911.2 (tensor commutant lemma (A tensor B)' = A' tensor B')",
+        "T911.4 (KO-0 / KO-6 sign patterns, order-zero left open)",
+        "s30 soldered product, derivations, lift",
+        "s36 carrier cache"
+      ],
+      "proves": "dim A = 494 > 18 = dim A'; no antiunitary J satisfies order zero; D_cl is not a Dirac operator."
+    },
+    {
+      "id": "T920",
+      "depends_on": ["T910 (no native weak complex structure)", "T913.4 (GF3 axis needed by SM hypercharge)"],
+      "proves": "so(3) acts irreducibly on Lambda^2_eps; no equivariant axis selection."
+    },
+    {
+      "id": "T921",
+      "depends_on": ["T919.4 (D_cl construction)", "T912 (discrete index programme)", "T915 (orientation torsor)"],
+      "proves": "finite graded index 0 with kernel split 12+12; no continuum claim."
+    },
+    {
+      "id": "T922",
+      "depends_on": ["T916 (CFS mirror = J)", "T919.3 (J_C and J_S)"],
+      "proves": "the mirror commutes with the swap; the no-go is mirror-invariant."
+    },
+    {
+      "id": "T923",
+      "depends_on": ["T913.1 (exact anomaly system)", "T919.1 (block decomposition)"],
+      "proves": "the anomaly map factors through C^6; T913 is unchanged."
+    },
+    {
+      "id": "T924",
+      "depends_on": ["T914 (Dixon fold idempotent)"],
+      "proves": "T914 is independent of T919; Theta-real module OPEN."
+    }
+  ],
+  "new_open_problems": ["T925", "T926", "T927", "T928"]
+}

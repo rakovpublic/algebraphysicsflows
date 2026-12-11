@@ -1,6 +1,18 @@
 # CCDR Master Checkpoint
 
-## Session 35 continuation — T903–T910 (current; earlier current labels below are historical)
+## Session 37 continuation — T919–T928 (current; earlier current labels below are historical)
+
+Live authoritative input `b17c5c0be40411ed4ba3c8ca393d837323f44e37`; **Session 36 is committed in this HEAD** (its historical "uncommitted" wording is preserved and was not reapplied). Session 37's own work is additive and uncommitted. No merge/cherry-pick/reset/commit/push was performed. Remote `ccdr-derivation-audit` remained at `b17c5c0` throughout.
+
+**SM NOT DERIVED; P1–P6 OPEN; 0/36 gates.** T919: the literal T911 separate-slot carrier cannot carry a real spectral triple. `dim A = 26·19 = 494 > 18 = dim A′`; order zero forces `Jπ(A)J⁻¹ ⊆ A′`, impossible for every antiunitary `J`. `J_C` and `J_S` fail concretely; the canonical soldered `D_cl` is self-adjoint and `Γ`-odd with `D_cl²(D_cl²−4)(D_cl²−16)=0`, rank 40, kernel 24, but `[D_cl,I] ≠ 0` and first order fails. The T911.4 first-order question is settled negatively on this carrier. T920: the fold stabiliser `so(3)` acts irreducibly on `Λ²_ε`; no equivariant GF3 axis exists (`t` is not native). T921: finite graded index of `D_cl` is 0, kernel 12+12, scoped. T922: CFS mirror commutes with the swap; no-go mirror-invariant. T923: anomaly map factors through `C⁶`; T913 unchanged. T924: T914's Dixon fold stands; `Θ`-real module with Dirac OPEN.
+
+New problems: T925 doubled-carrier `D_F` (P1), T926 native GF3 transverse datum (P1), T927 BV/CE descent on `C⁶`, T928 `Θ`-real fold module with Dirac (P4). All OPEN.
+
+Authoritative: `SESSION37_REPORT_T919_PLUS.md`, `docs/audit/TASK919_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK919_PLUS_SOURCE_AUDIT.md`, `TASK919_PLUS_VERIFICATION_SUMMARY.json`, and the TASK919_PLUS task/dependency/path/layer/swap/control/CI records. Verification counts must be read from the completed summary, not from historical Session 36 figures.
+
+**Next T925:** doubled carrier `H = M ⊕ M` (or `M⊗C²`) with `π(A)` and `π(A)^op`, KO-6 `J`, odd self-adjoint `D_F` satisfying order zero and first order; determine the exact moduli space.
+
+## Session 35 continuation — T903–T910 (historical; earlier current labels below are historical)
 
 Live authoritative input `002f630f574dc16b0bb5f206ab4690facf7ebb93`; Session34 source/reports/controls are committed in its history/tree. Historical Session34 patch wording remains accurate for its original execution only. No merge/cherry-pick/reset/commit/push was performed.
 

@@ -1,0 +1,35 @@
+{
+ "session": 37,
+ "date": "2026-12-11",
+ "input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+ "output": "additive uncommitted Session37 work on top of committed Session36 (b17c5c0); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T925",
+ "provenance_correction_session36": "Session 36 IS committed in b17c5c0; historical 'uncommitted' wording preserved and not reapplied",
+ "queried_utc": "2026-12-11T16:52:00Z",
+ "repository": "rakovpublic/algebraphysicsflows",
+ "queried_endpoints": {
+  "actions/runs?head_sha=b17c5c0be40411ed4ba3c8ca393d837323f44e37": {
+   "http": 200,
+   "total_count": 0,
+   "workflow_runs": []
+  },
+  "commits/b17c5c0be40411ed4ba3c8ca393d837323f44e37/check-runs": {
+   "http": 200,
+   "total_count": 0,
+   "check_runs": []
+  },
+  "commits/b17c5c0be40411ed4ba3c8ca393d837323f44e37/status": {
+   "http": 200,
+   "state": "pending",
+   "total_count": 0,
+   "statuses": []
+  },
+  "branches/ccdr-derivation-audit": {
+   "http": 200,
+   "sha": "b17c5c0be40411ed4ba3c8ca393d837323f44e37"
+  }
+ },
+ "conclusion": "No CI run, check-run or status exists for the input tip b17c5c0. Pending with zero statuses is not success. All Session 37 evidence is local; the Session 37 patch is uncommitted and therefore has no CI by construction."
+}

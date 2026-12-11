@@ -1,18 +1,18 @@
 {
-  "current_phase": "SESSION36_CARRIER_SELECTION_DISCRETE_DIRAC_ANOMALY_LOCUS",
+  "current_phase": "SESSION37_CARRIER_NOGO_GF3_IRREDUCIBILITY_FINITE_INDEX",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T911-T918",
-  "current_task_status": "CONDITIONAL_CARRIER_CLASSIFICATION_PHYSICAL_SM_NOT_DERIVED",
-  "last_completed_action_id": "T918",
-  "last_source_change": "five registered certificates in existing owner/flows; 8 JUnit tests; 13 Python controls",
-  "last_successful_test": "Session36 Maven 1930 tests/264 suites (failures 0, errors 0, skipped 0, exit 0); Python 431 tests (exit 0, OK=True)",
+  "current_task_id": "T919-T928",
+  "current_task_status": "REAL_STRUCTURE_NO_GO_ON_LITERAL_CARRIER; GF3_EQUIVARIANT_SELECTION_IMPOSSIBLE; FINITE_INDEX_ZERO_SCOPED; SM_NOT_DERIVED",
+  "last_completed_action_id": "T928",
+  "last_source_change": "two registered certificates in the existing owner/flows; 4 JUnit tests; independent standalone Python control plus unittest wrapper; catalog and coverage synchronized",
+  "last_successful_test": "PENDING_FINAL_SESSION37_VERIFICATION",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T919",
-  "current_input_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+  "next_task_id": "T925",
+  "current_input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
-  "scope": "T903 precise tensor-naturality no-go with explicit larger-carrier counterexamples, operator R+H blocks; conditional normalized smooth Dirac/J0 obstruction; anomaly variety; CST/CFS selection; Dixon corners; crystallographic normalizer correction",
+  "scope": "Session37 T919-T928: no real structure or finite Dirac on the literal T911 carrier (exact dimension no-go), GF3 equivariant axis unselectability, exact finite graded index 0, mirror invariance, anomaly scope on C^6, and new open problems T925-T928",
   "session_2026_12_05": {
     "branch": "ccdr-derivation-audit",
     "starting_commit": "71bdf5f0cf23de2510a3c59b82db5a8fa6b39062",
@@ -236,21 +236,17 @@
       }
     ]
   },
-  "current_head": "ba4b9b778b6b9a7660bc2fe94466804cd9213256 + additive uncommitted Session36 work (Session35 committed in this HEAD)",
+  "current_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37 + additive uncommitted Session37 work (Session36 committed in this HEAD)",
   "branch": "ccdr-derivation-audit",
   "remote_input_branch": "ccdr-derivation-audit",
   "source_status": "isolated clean clone at live tip; additive work only; no commit/push/merge/cherry-pick/reset",
   "final_verification": {
-    "status": "PASSED_LOCAL",
-    "authoritative": "TASK911_PLUS_VERIFICATION_SUMMARY.json",
-    "maven_tests": 1930,
-    "maven_suites": 264,
-    "python_tests": 431,
-    "failures_errors_skips": [
-      0,
-      0,
-      0
-    ]
+    "status": "PENDING_FINAL_SESSION37_VERIFICATION",
+    "authoritative": "TASK919_PLUS_VERIFICATION_SUMMARY.json",
+    "maven_tests": null,
+    "maven_suites": null,
+    "python_tests": null,
+    "failures_errors_skips": null
   },
   "six_path_status": {
     "CDT_DAO": "OPEN",
@@ -268,9 +264,9 @@
     "last_successful_test": "Final clean verify SUCCESS: 1376 tests, 0 failures/errors/skips, 172 suites, 17:52 min; Python78 and all consistency checks pass. Exact evidence docs/audit/evidence/task060/verification-summary.json",
     "current_input_head": "ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3"
   },
-  "source_manifest": "TASK903_PLUS_SOURCE_MANIFEST.json",
-  "working_tree": "Session36 uncommitted changes",
-  "generated_at": "2026-12-11T13:47:05Z",
+  "source_manifest": "TASK919_PLUS_SOURCE_MANIFEST.json (Session37); TASK903_PLUS_SOURCE_MANIFEST.json rechecked: 939/944 raw-byte matches at b17c5c0, 5 differences exactly the committed Session36 source changes, none missing",
+  "working_tree": "additive uncommitted Session37 continuation; Session36 committed in b17c5c0",
+  "generated_at": "2026-12-11T15:02:58Z",
   "session30_update": {
     "date": "2026-12-10",
     "input_head": "b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f",
@@ -751,6 +747,30 @@
     "gates_passed": "0/36",
     "next_task": "T919",
     "session35_provenance": "committed in ba4b9b7; historical uncommitted wording preserved",
-    "summary": "**SM NOT DERIVED; P1–P6 OPEN; 0/36 gates.** T911: native data do not select a carrier among A–F; under the EXTENSION Axiom SS the separate-slot carrier M=E⊗(E,sL_n) is the unique N-natural subcarrier with an admissible (closed, anomaly-free) charge; M≅2×(one generation with ν_R) as graded su2⊕su3 rep, dbar splits singlets 1+3; KO-0 and KO-6 both native. T913: GF1 locus = rational nodal cubic (infinite family); GF1+ = exactly two rays B−L and Y*=(21,−15,−6,−7,5,2), kernel Z6; SM hypercharge not dbar-commuting (needs unselected GF3 axis). T912: discrete self-dual deformation complex, exact rectangular index −(χ+εσ)/2 on closed oriented combinatorial 4-manifolds, refinement-invariant; orientation-blind no-go; continuum conditional (Dodziuk). T914 (P4): Dixon fold idempotent module-level only, α swaps p/p̄, Θ=conj∘α real structure, colour∩Comm(α)=so(3). T915/T916: orientation torsor E_ε≅E_−ε; CFS mirror=J. T917 crystallographic torsor bridge."
+    "summary": "**SM NOT DERIVED; P1–P6 OPEN; 0/36 gates.** T911: native data do not select a carrier among A–F; under the EXTENSION Axiom SS the separate-slot carrier M=E⊗(E,sL_n) is the unique N-natural subcarrier with an admissible (closed, anomaly-free) charge; M≅2×(one generation with ν_R) as graded su2⊕su3 rep, dbar splits singlets 1+3; KO-0 and KO-6 both native. T913: GF1 locus = rational nodal cubic (infinite family); GF1+ = exactly two rays B−L and Y*=(21,−15,−6,−7,5,2), kernel Z6; SM hypercharge not dbar-commuting (needs unselected GF3 axis). T912: discrete self-dual deformation complex, exact rectangular index −(χ+εσ)/2 on closed oriented combinatorial 4-manifolds, refinement-invariant; orientation-blind no-go; continuum conditional (Dodziuk). T914 (P4): Dixon fold idempotent module-level only, α swaps p/p̄, Θ=conj∘α real structure, colour∩Comm(α)=so(3). T915/T916: orientation torsor E_ε≅E_−ε; CFS mirror=J. T917 crystallographic torsor bridge.",
+    "historical": true
+  },
+  "session37_update": {
+    "session": 37,
+    "date": "2026-12-11",
+    "input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+    "task_range": "T919-T928",
+    "physical_SM_derived": false,
+    "gates_passed": "0/36",
+    "next_task": "T925",
+    "session36_provenance": "committed in b17c5c0; historical uncommitted wording preserved and not reapplied",
+    "summary": "SM NOT DERIVED; P1-P6 OPEN; 0/36 gates. T919: no antiunitary real structure on the literal T911 carrier (dim A=494 > 18=dim A'); J_C and J_S fail concretely; the soldered D_cl is self-adjoint and Gamma-odd with rank 40, kernel 24, but is not a Dirac operator. T920: so(3)=Stab(so(4),n) acts irreducibly on Lambda^2_eps; no equivariant GF3 axis; a transverse t is not native. T921: finite graded index of D_cl is 0, kernel split 12+12, scoped. T922: CFS mirror commutes with the swap; the no-go is mirror-invariant. T923: the anomaly map factors through C^6; T913 is unchanged. T924: T914's Dixon fold stands; Theta-real module with Dirac OPEN. New: T925 doubled-carrier D_F, T926 native GF3 datum, T927 BV/CE on C^6, T928 Theta-real fold module.",
+    "task_status": {
+      "T919": "PROVEN_NO_GO",
+      "T920": "PROVEN_NO_GO",
+      "T921": "EXACT_FINITE_SCOPED",
+      "T922": "PROVEN_SMALL",
+      "T923": "STRUCTURAL_EXACT",
+      "T924": "CARRIED_OPEN",
+      "T925": "OPEN",
+      "T926": "OPEN",
+      "T927": "OPEN",
+      "T928": "OPEN"
+    }
   }
 }

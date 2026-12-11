@@ -1,0 +1,61 @@
+{
+ "session": 37,
+ "date": "2026-12-11",
+ "input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+ "output": "additive uncommitted Session37 work on top of committed Session36 (b17c5c0); no commit/push/ancestry change",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "next_task": "T925",
+ "provenance_correction_session36": "Session 36 IS committed in b17c5c0; historical 'uncommitted' wording preserved and not reapplied",
+ "used": [
+  {
+   "builder": "s30SolderedProduct / s30Omega / s30Lift (Campaign-era soldered octonion algebra)",
+   "input": "eps=+-1, the written separator-slot product mu_eps",
+   "output": "native d, dbar, su3_n, L_n, the 64-dimensional soldered Dirac",
+   "gap": "T919/T920/T921",
+   "limitation": "finite rational carrier only; no analytic or continuum input"
+  },
+  {
+   "builder": "s26Commutant (exact commutant algebras)",
+   "input": "unital closures of {d,dbar} and su3_n; the so(3) representation on Lambda^2_eps",
+   "output": "commutant dimensions 3, 6, 1",
+   "gap": "T919.1/T920",
+   "limitation": "dimension statements are exact but do not by themselves identify the algebra type"
+  },
+  {
+   "builder": "RationalMatrix nullspace/rank (exact rational linear algebra)",
+   "input": "order-zero commutator systems, kernel block of D_cl",
+   "output": "no antiunitary solution by dimension count; rank 20 and kernel split 12/12",
+   "gap": "T919.2/T921",
+   "limitation": "kernel split is computed from the explicit graded blocks, not abstractly"
+  },
+  {
+   "builder": "FiniteComplexRealStructure KO sign conventions",
+   "input": "J_C, J_S, Gamma, Gamma'=Gamma*chi",
+   "output": "J_C realises KO-0 and KO-6 sign patterns; J_S realises neither",
+   "gap": "T919.3/T922",
+   "limitation": "sign patterns are necessary data only; they do not imply order zero"
+  },
+  {
+   "builder": "FiniteComplexSpectralTriple verification patterns",
+   "input": "the T911 separate-slot representation",
+   "output": "the failure of order zero and of the first-order condition is detected on the literal carrier",
+   "gap": "T919",
+   "limitation": "no positive spectral-triple certificate is produced"
+  },
+  {
+   "builder": "new private helpers s37Closure/s37Commuting/s37Noncommutative/s37Nonzero/s37Swap",
+   "input": "native generators and candidate real structures",
+   "output": "machine-checked witnesses and flags",
+   "gap": "T919.1/T919.3",
+   "limitation": "local helpers in the existing owner; no new registry or engine"
+  }
+ ],
+ "inspected_not_used": [
+  "K-theory/KK and Fredholm-module builders: a finite rectangular index needs no KK theory; K-theoretic minimality is not formulated here",
+  "BRST/BV, Chevalley-Eilenberg and semi-free DGA builders: the descent on the block algebra C^6 is T927 and remains OPEN",
+  "Clifford/Rarita-Schwinger, twist and spectral-flow machinery: no justified native input for the 64-dimensional carrier",
+  "Hopf/fusion/vertex/deformation-quantization builders: no justified input in T919-T924"
+ ],
+ "scope_discipline": "exact finite certificates only; the no-go is about the literal T911 carrier and is not promoted to a physical statement; no continuum or triangulation-sum claim is made from finite data"
+}

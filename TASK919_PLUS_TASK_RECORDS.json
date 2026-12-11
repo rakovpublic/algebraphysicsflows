@@ -1,0 +1,107 @@
+{
+  "session": 37,
+  "task_range": "T919-T928",
+  "input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "input_tree": "97e1c6a85dc859477e50545bb5794835a1394c74",
+  "parent": "ba4b9b778b6b9a7660bc2fe94466804cd9213256",
+  "branch": "ccdr-derivation-audit",
+  "physical_SM_derived": false,
+  "gates_passed": "0/36",
+  "six_paths": "OPEN",
+  "provenance_correction_previous_session": "Session 36 IS committed in b17c5c0; historical 'uncommitted' wording preserved and not reapplied.",
+  "own_work_committed": false,
+  "tasks": [
+    {
+      "id": "T919",
+      "path": "P1",
+      "title": "Real-structure and finite-Dirac obstruction on the T911 separate-slot carrier",
+      "classification": "PROVEN_NO_GO",
+      "proof_grade": "EXACT_FINITE_MACHINE_TESTED_INDEPENDENTLY_CHECKED",
+      "result": "dim A = 26*19 = 494, dim A' = 3*6 = 18 for eps=+-1, s=+-1. Order zero forces J pi(A) J^-1 into A', so no antiunitary J exists. J_C=conj fails order zero on B1 and B2; J_S=swap o conj fails on [d_0,su3_0] (4 nonzero entries) and has no KO sign because J_S Gamma J_S^-1 = 1 (x) alpha, neither +Gamma nor -Gamma. D_cl=sum_i L_{v_i} (x) L_{v_i} is self-adjoint, Gamma-odd, satisfies D^2(D^2-4)(D^2-16)=0, rank 40, kernel 24, tr D^2=256, tr D^4=2560, tr D^6=34816, tr D^8=532480, but [D,I]!=0 and first order fails (128 nonzero entries). The T911.4 first-order OPEN is settled negatively on the literal carrier.",
+      "operation": "CCDRFinitePath.real-structure-dirac-nogo-certificate",
+      "owner": "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
+      "test": "Task919PlusSession37Test.realStructureNoGoAllOrientationsAndFoldSigns",
+      "independent_control": "tools/task919_plus_independent.py"
+    },
+    {
+      "id": "T920",
+      "path": "P1",
+      "title": "GF3 axis selection is equivariantly impossible",
+      "classification": "PROVEN_NO_GO",
+      "proof_grade": "EXACT_FINITE_MACHINE_TESTED_INDEPENDENTLY_CHECKED",
+      "result": "Stab(so(4),n) has dimension 3 and acts on Lambda^2_eps with commutant = scalars (dim 1), Casimir -2*1, generic orbit rank 3 (the whole sphere). No equivariant axis or invariant line exists. A transverse vector t (not native) selects n^t with self-dual components (1/2)e_a.",
+      "operation": "CCDRFinitePath.gf3-axis-stabilizer-certificate",
+      "owner": "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
+      "test": "Task919PlusSession37Test.gf3AxisIsEquivariantlyUnselectable",
+      "independent_control": "tools/task919_plus_independent.py"
+    },
+    {
+      "id": "T921",
+      "path": "P2/P5",
+      "title": "Finite graded index of the soldered Dirac",
+      "classification": "EXACT_FINITE_SCOPED",
+      "proof_grade": "EXACT_FINITE",
+      "result": "rank(D_cl: H_+ -> H_-) = 20, dim ker on H_+ = dim ker on H_- = 12, graded index 0. No native Whitney/Regge inner product, no sum over triangulations, no continuum index.",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "T922",
+      "path": "P3/P6",
+      "title": "CFS mirror compatibility with the swap real structure",
+      "classification": "PROVEN_SMALL",
+      "proof_grade": "EXACT_FINITE",
+      "result": "The CFS mirror J_C = conjugation commutes with the real swap S, hence with J_S = S o conj. The T919 order-zero no-go is mirror-invariant. No KO dimension is selected.",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "T923",
+      "path": "anomaly (P1/P2)",
+      "title": "Anomaly map factors through the block algebra C^6",
+      "classification": "STRUCTURAL_EXACT",
+      "proof_grade": "EXACT_FINITE",
+      "result": "The T913 anomaly coefficients are traces of Gamma P_k C_w etc. and depend only on the six blocks k=0..5. The GF1 rational nodal cubic, the GF1+ two rays and the Z6 kernel are unchanged. A genuine BV/CE descent must be formulated on C^6 and is OPEN.",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "T924",
+      "path": "P4",
+      "title": "Dixon Theta-real modules",
+      "classification": "CARRIED_OPEN",
+      "proof_grade": "NONE_NEW",
+      "result": "T914 is unaffected by the T919 no-go because the fold lives on the 128-dimensional Dixon module. A Theta-real module with a compatible Dirac is not constructed.",
+      "status": "OPEN"
+    },
+    {
+      "id": "T925",
+      "path": "P1",
+      "title": "Doubled-carrier finite Dirac",
+      "classification": "OPEN_NEW_PROBLEM",
+      "result": "Construct H = M (+) M carrying the opposite algebra, an antiunitary J of KO-6 type, and an odd self-adjoint D_F satisfying order zero and first order; determine the exact moduli space.",
+      "status": "OPEN"
+    },
+    {
+      "id": "T926",
+      "path": "P1",
+      "title": "Native source of the GF3 transverse datum",
+      "classification": "OPEN_NEW_PROBLEM",
+      "result": "Characterise which additional native data can supply the transverse vector t of T920.3, or prove that none can.",
+      "status": "OPEN"
+    },
+    {
+      "id": "T927",
+      "path": "P2/P3/P5/P6",
+      "title": "BV/CE descent on the block algebra C^6",
+      "classification": "OPEN_NEW_PROBLEM",
+      "result": "Formulate the Chevalley-Eilenberg differential on C^6 and compute H^0, H^1, H^2 and the fate of the Z6 kernel.",
+      "status": "OPEN"
+    },
+    {
+      "id": "T928",
+      "path": "P4",
+      "title": "Theta-real fold module with Dirac",
+      "classification": "OPEN_NEW_PROBLEM",
+      "result": "Construct a Theta-real module over the T914 fold with a compatible finite Dirac and test for a KO-6 real structure on the fold image.",
+      "status": "OPEN"
+    }
+  ]
+}

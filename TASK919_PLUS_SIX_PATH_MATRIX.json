@@ -1,0 +1,43 @@
+{
+  "session": 37,
+  "physical_SM_derived": false,
+  "gates_passed": "0/36",
+  "paths": {
+    "P1_CDT_DAO": {
+      "status": "OPEN",
+      "session37_tasks": ["T919", "T920", "T921"],
+      "result": "No real structure / finite Dirac on the literal T911 carrier (dim A=494 > dim A'=18); GF3 axis equivariantly unselectable; finite graded index of D_cl is 0.",
+      "next": ["T925 doubled carrier", "T926 native axis datum"]
+    },
+    "P2_CST_DAO": {
+      "status": "OPEN",
+      "session37_tasks": ["T921", "T923"],
+      "result": "The finite index transfers through the T915 torsor; native Whitney/Regge inner product, sum over triangulations and continuum index are not constructed.",
+      "next": ["native inner product", "continuum index"]
+    },
+    "P3_CFS_DAO": {
+      "status": "OPEN",
+      "session37_tasks": ["T922"],
+      "result": "The CFS mirror commutes with the swap; the T919 no-go is mirror-invariant; no KO selection.",
+      "next": ["retained-module selection"]
+    },
+    "P4_CDT_TwoTier": {
+      "status": "OPEN",
+      "session37_tasks": ["T924"],
+      "result": "T914 stands; the fold module is unaffected by T919; Theta-real module with Dirac not built.",
+      "next": ["T928"]
+    },
+    "P5_CST_TwoTier": {
+      "status": "OPEN",
+      "session37_tasks": ["T921"],
+      "result": "Only the scoped finite index transfer; Dixon-side reflection not computed.",
+      "next": ["Dixon reflection map"]
+    },
+    "P6_CFS_TwoTier": {
+      "status": "OPEN",
+      "session37_tasks": ["T922"],
+      "result": "Mirror compatibility only; module equivalence under Theta not established.",
+      "next": ["module equivalence under Theta"]
+    }
+  }
+}

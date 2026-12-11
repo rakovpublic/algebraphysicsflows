@@ -1,6 +1,22 @@
 # SM_DERIVATION_ACTION_LEDGER
 
-> Current frontier: Session35 T903–T910, next T911. The additive Session35 entry and task rows are at the end; older current labels and original uncommitted execution descriptions are historical.
+> Current frontier: Session37 T919–T928, next T925. The additive Session37 entry and task rows are at the top; older current labels and original uncommitted execution descriptions are historical.
+
+> **Provenance correction (Session 37, 2026-12-11):** Session 36 (T911–T918) **is committed in `b17c5c0be40411ed4ba3c8ca393d837323f44e37`** (parent `ba4b9b778b6b9a7660bc2fe94466804cd9213256`, 30 files). Its "uncommitted" wording is historical and was not reapplied. Session 37's own work is additive and uncommitted. `b17c5c0` has 0 workflow runs, 0 check-runs and 0 statuses; pending with zero checks is not success.
+
+## Session 37 update — T919–T928 — input b17c5c0be40411ed4ba3c8ca393d837323f44e37
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION37_REPORT_T919_PLUS.md`, `docs/audit/TASK919_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK919_PLUS_SOURCE_AUDIT.md`, `TASK919_PLUS_VERIFICATION_SUMMARY.json` and the TASK919_PLUS machine records.
+
+P1 (≥40% used). **T919** (PROVEN no-go, exact): `dim A = 26·19 = 494 > 18 = 3·6 = dim A′`; order zero forces `Jπ(A)J⁻¹ ⊆ A′`, so no antiunitary `J` exists on the literal T911 carrier. `J_C` fails on both noncommutative factors; `J_S` fails on the cross bracket `[d_0,su3_0]` and has no KO sign (`J_S Γ J_S⁻¹ = 1⊗α`). The soldered `D_cl = Σ L_{v_i}⊗L_{v_i}` is self-adjoint, `Γ`-odd, `D_cl²(D_cl²−4)(D_cl²−16)=0`, rank 40, kernel 24, but is not a Dirac operator (`[D_cl,I] ≠ 0`, first order fails). T911.4's first-order question is settled negatively on this carrier. **T920** (PROVEN no-go): `Stab(so(4),n) ≅ so(3)` acts irreducibly on `Λ²_ε`; commutant = scalars, Casimir −2, generic orbit the whole sphere. No equivariant GF3 axis exists; a transverse vector selects `n∧t` but is not native. **T921** (EXACT_FINITE, scoped): finite graded index of `D_cl` is 0 with kernel split 12+12.
+
+P2/P5 (T921): the finite index transfers through the T915 torsor; no native Whitney/Regge inner product, triangulation sum or continuum index. P3/P6 (T922): the CFS mirror is real and commutes with the swap, so the T919 no-go is mirror-invariant; no KO selection. Anomaly (T923): the T913 map factors through the six block traces on `C⁶`; GF1 cubic, GF1+ rays and `Z₆` kernel unchanged. P4 (T924): T914's Dixon fold is untouched by T919; `Θ`-real module with Dirac remains OPEN.
+
+New genuine problems created: **T925** doubled-carrier `D_F` (P1, OPEN), **T926** native GF3 transverse datum (P1, OPEN), **T927** BV/CE descent on `C⁶` (OPEN), **T928** `Θ`-real fold module with Dirac (P4, OPEN).
+
+Output: additive uncommitted working-tree patch against `b17c5c0`; no commit/push. Resume at **T925**.
+
+> Current frontier (historical): Session35 T903–T910, next T911. The additive Session35 entry and task rows are at the end; older current labels and original uncommitted execution descriptions are historical.
 
 > **Provenance correction (Session 34, 2026-12-11):** Session 31 (T876–T893) is committed as `18e735991e10028f7c858bfcf29b573fa4daf831` (parent `7cb265e`); statements calling it an uncommitted working-tree patch are historical. Campaigns 31/31b (`fe985c8`), 32 (`249fec3`) and 33 (`5e93219`) are committed. All use the placeholder identity `Your Name <you@example.com>`, are unsigned and have no CI runs. `TASK876_PLUS_VERIFICATION_SUMMARY.json` and a Campaign 33 verification JSON are absent from the tree and all history; Session 34 reran the full suite on an untouched `5e93219` (see `TASK879_PLUS_VERIFICATION_SUMMARY.json`).
 
