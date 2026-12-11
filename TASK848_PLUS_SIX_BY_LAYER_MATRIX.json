@@ -1,0 +1,31 @@
+{
+  "session": 29,
+  "foundation_directions": {
+    "T795 CDT->CST": "not full; loses canonical-transition monodromy (848.G); zeta survives only if order complex keeps pi1",
+    "T796 CST->CDT": "NO_GO unrestricted; fold address not recoverable",
+    "T797 CST->CFS": "conditional on isomorphisms; fundamental symmetry needed for compact couplings",
+    "T798 CFS->CST": "NO_GO",
+    "T799 CDT->CFS": "conditional; encoding S_sol data in measure OPEN",
+    "T800 CFS->CDT": "NO_GO"
+  },
+  "construction_directions": {
+    "T801 GFT->EPRL": "injective at stated scope; coupling data extra",
+    "T802 EPRL->GFT": "non-unique; Spin(4) labels could carry S_sol (not shown)",
+    "T803 TGFT-RG->AS": "partial; no coupling data",
+    "T804 AS->TGFT-RG": "partial; scoped no-go",
+    "T805 TGFT-RG->TN": "conditional; coloured complexes have trivial canonical monodromy (PROVED via 848.G(4))",
+    "T806 TN->TGFT-RG": "characterisation carried; balanced => trivial monodromy",
+    "T807 TN->HaPPY": "partial",
+    "T808 HaPPY->TN": "conditional forgetting",
+    "T809 EntGeom->CDT+TN": "single slice loses time direction and fold orientation",
+    "T810 CDT+TN->EntGeom": "conditional RT scope",
+    "T811 SSM->LGT/Overlap": "c=5 bound suffices eps<1/5",
+    "T812 LGT/Overlap->SSM": "general NO_GO; G2 lattice field is free data",
+    "T813 Geometry->Compactification": "map exists; T849 no canonical fibre term",
+    "T814 Compactification->Geometry": "NO_GO unique reconstruction",
+    "T815 Endpoint->Geometry": "commutative conditional; noncommutative NO_GO",
+    "T816 Geometry->Endpoint": "canonical spectral triple scope; finite endpoint not induced"
+  },
+  "excluded": "oscillating-crystallisation swap (not investigated)",
+  "composition_with_chi_to_1": "fibre-blind reduction commutes with swaps on the fibre (Prop G.1 carried); S_sol compatible with terminal fold by construction"
+}

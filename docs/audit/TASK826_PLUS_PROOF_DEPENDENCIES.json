@@ -1,0 +1,139 @@
+{
+ "session": 28,
+ "input_head": "f0cd6c05014c6515a19b656138dad4d8dcaaf021",
+ "physical_SM_derived": false,
+ "results": {
+  "T790.R": {
+   "status": "EXACT_FINITE (K=1,2,3,4,8,16,64) + Lemma T790.L PROVED (all K>=2)",
+   "depends_on": [
+    "T788",
+    "native Dixon product",
+    "sigma^2=1"
+   ],
+   "correction": "K=1 two-sided 64 (S27 '32' REFUTED at K=1)",
+   "implementation": "INDEPENDENTLY_VERIFIED"
+  },
+  "T789.5(iv)": {
+   "status": "PROVED_UNDER_ASSUMPTIONS",
+   "assumptions": [
+    "spacelike s",
+    "A_sm"
+   ],
+   "depends_on": [
+    "Lemma B.1",
+    "exact rational certificate t789_lambda_exact"
+   ],
+   "implementation": "INDEPENDENTLY_VERIFIED (Python exact); Java full carrier NOT_IMPLEMENTED"
+  },
+  "T826.1": {
+   "status": "PROVED + EXACT_FINITE; NO_GO canonical fibre",
+   "implementation": "INDEPENDENTLY_VERIFIED"
+  },
+  "T826.2": {
+   "status": "PROVED_UNDER_ASSUMPTIONS",
+   "assumptions": [
+    "decoration (frame, Lorentzian Gram, timelike n)"
+   ],
+   "depends_on": [
+    "T778",
+    "T779-T783",
+    "T789"
+   ]
+  },
+  "T827.1": {
+   "status": "PROVED",
+   "depends_on": [
+    "Chern-Weil",
+    "H^2(Sigma;Z) torsion-free"
+   ],
+   "implementation": "NOT_IMPLEMENTED"
+  },
+  "T828": {
+   "status": "CONJECTURE (NUMERICAL L=2,3,4)"
+  },
+  "T829.s": {
+   "status": "PROVED (NO_GO apex-equivariant s)",
+   "depends_on": [
+    "T820"
+   ]
+  },
+  "T830.1": {
+   "status": "EXACT_FINITE NO_GO (labelled strip)",
+   "implementation": "INDEPENDENTLY_VERIFIED (Python only)"
+  },
+  "T831": {
+   "status": "PROVED (definition consistency)"
+  },
+  "T833.1": {
+   "status": "PROVED",
+   "depends_on": [
+    "T831"
+   ]
+  },
+  "T834": {
+   "status": "EXACT_FINITE NO_GO (uniqueness)",
+   "implementation": "INDEPENDENTLY_VERIFIED (Python only)"
+  },
+  "T835.1": {
+   "status": "PROVED NO_GO (fibre selection by chi)",
+   "depends_on": [
+    "CCDR chi_k definition"
+   ]
+  },
+  "T836.1": {
+   "status": "PROVED_UNDER_ASSUMPTIONS",
+   "assumptions": [
+    "A_hol"
+   ],
+   "depends_on": [
+    "G2 structure",
+    "exact Der(O)"
+   ],
+   "implementation": "INDEPENDENTLY_VERIFIED"
+  },
+  "T836.3": {
+   "status": "PROVED",
+   "depends_on": [
+    "T836.1",
+    "centraliser of su(3)_u in g2 = 0"
+   ]
+  },
+  "T837.2": {
+   "status": "PROVED + EXACT_FINITE (NO_GO block-diagonal lifts)",
+   "depends_on": [
+    "native Dixon product",
+    "alpha"
+   ],
+   "implementation": "INDEPENDENTLY_VERIFIED"
+  },
+  "T838.1": {
+   "status": "PROVED",
+   "depends_on": [
+    "T820"
+   ]
+  },
+  "T840.1": {
+   "status": "PROVED + EXACT_FINITE (L<=48)",
+   "implementation": "INDEPENDENTLY_VERIFIED"
+  },
+  "T841.Y": {
+   "status": "PROVED (type obstruction); Synthesis 21.2.1 subgroup chain REFUTED as stated"
+  },
+  "T842.1": {
+   "status": "NO_GO (fold model)",
+   "depends_on": [
+    "T840.1"
+   ]
+  },
+  "T842.BZ": {
+   "status": "EXACT_FINITE census + PROVED band argument => NO_GO",
+   "implementation": "INDEPENDENTLY_VERIFIED (Python only)"
+  },
+  "G.1": {
+   "status": "PROVED",
+   "depends_on": [
+    "T835.1"
+   ]
+  }
+ }
+}

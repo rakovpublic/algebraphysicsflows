@@ -430,6 +430,18 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cdtLayeredSphereCircleEulerIndex(ConcreteMathematics math,RationalVector k) {
         return math.flow(math.finiteVectors,Collections.singletonList(k)).performAlgebraTransfer("CCDRFinitePath.cdt-layered-sphere-circle-euler-index");
     }
+    /** T778 (DA/O ONLY): full-carrier audit of j = r(n) x sigma on Lambda x O (128 real dims); j swaps T+ x W and T- x W. */
+    public static IAlgebraFlow<RationalMatrix> cdtQuaternionicStructureFullCarrierAudit(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-quaternionic-structure-full-carrier-audit");
+    }
+    /** T779 (DA/O ONLY): Goursat decomposition and general maximality bound of K_M (same-carrier Mat to Mat). */
+    public static IAlgebraFlow<RationalMatrix> majoranaFirstOrderGoursatCertificate(ConcreteMathematics math,RationalMatrix channel) {
+        return math.flow(math.rectangularMatrices,Collections.singletonList(channel)).performOneOperandOperation("CCDRFinitePath.majorana-first-order-goursat-certificate");
+    }
+    /** T783 (DA/O ONLY): Higgs fluctuation rank for a supplied complex Yukawa pair, with the closed-form rank predictions. */
+    public static IAlgebraFlow<RationalMatrix> higgsYukawaFluctuationRankCertificate(ConcreteMathematics math,RationalVector yukawa) {
+        return math.flow(math.finiteVectors,Collections.singletonList(yukawa)).performAlgebraTransfer("CCDRFinitePath.higgs-yukawa-fluctuation-rank-certificate");
+    }
     /** T726: restricted labelled skew-support order reconstruction, shared linear algebra only. */
     public static IAlgebraFlow<RationalMatrix> labelledSkewOrder(ConcreteMathematics math,RationalMatrix input) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(input)).performOneOperandOperation("CCDRFinitePath.labelled-skew-order");
@@ -453,5 +465,54 @@ public final class DAOModuleFlow {
     /** Task718+ facade: [0]; complexified octonion Clifford module, su(3) content 1+1+3+3bar and the H1 no-go. */
     public static IAlgebraFlow<RationalMatrix> complexOctonionCliffordH1Certificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.complex-octonion-clifford-h1-certificate");
+    }
+    /** T785.2 (shared CDT kernel): exact overlap index of the Euler-graded twisted Kaehler-Dirac operator with a non-D-commuting Wilson term. */
+    public static IAlgebraFlow<RationalMatrix> simplicialEulerOverlapIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-euler-overlap-index-certificate");
+    }
+    /** T820 (shared CDT geometry): local simplex automorphism group, invariant edge vectors and Lambda^k invariants. */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplexLocalSymmetryCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-local-symmetry-certificate");
+    }
+    /** T836-T839 (DA/O ONLY): centraliser in Der O of an order-3 defect holonomy g_u' (and optionally a second g_v'); coupling to Aut(O) is an input. */
+    public static IAlgebraFlow<RationalMatrix> octonionDefectHolonomyCentraliserCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.octonion-defect-holonomy-centraliser-certificate");
+    }
+    /** T842 (shared fold kernel): exact index of the oriented S^1/Z2 fold operator, one or two folds, with domain walls. */
+    public static IAlgebraFlow<RationalMatrix> orientedFoldChiralIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.oriented-fold-chiral-index-certificate");
+    }
+    /** T826 (CST, P2): naturality of a link-built fibre at an element of a finite causal set. */
+    public static IAlgebraFlow<RationalMatrix> cstLinkFibreNaturalityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-link-fibre-naturality-certificate");
+    }
+    /** T848/T851 (DA/O ONLY): classification of candidate couplings rho: Gamma_x -> G2 of the CDT patch groups (frame-free, tensorial A4, spinorial 2T,
+     * abelianisation A4 -> Z3, (3,2)-patch S3); A_hol is not derived. */
+    public static IAlgebraFlow<RationalMatrix> g2PatchHolonomyFunctorCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.g2-patch-holonomy-functor-certificate");
+    }
+    /** T848.3-4 (shared simplicial kernel): canonical-transition monodromy group, hinge holonomies and colourability of a finite pseudomanifold. */
+    public static IAlgebraFlow<RationalMatrix> simplicialCanonicalMonodromyCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-canonical-monodromy-certificate");
+    }
+    /** T849 (shared fibre kernel): associator/commutator functionals, their non-GL-invariance and sign-dependent selection. */
+    public static IAlgebraFlow<RationalMatrix> fibreFunctionalInvarianceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.fibre-functional-invariance-certificate");
+    }
+    /** T861/T862/T865-T867/T874 (DA/O ONLY): the octonion algebra built natively on R + Lambda^2_eps V + V from an oriented Euclidean 4-space, its derivations, so(V)-equivariance, SU(3)_n global group, Lambda^2_- sector, colour commutant and crystal bridge. */
+    public static IAlgebraFlow<RationalMatrix> solderedOctonionStructureCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.soldered-octonion-structure-certificate");
+    }
+    /** T876/T877/T881/T886/T887 (DA/O ONLY): native carrier C (x) H (x) O chirality, nucleus/centre, left-regular decomposition, admissible gradings, CD parity alpha, gauge Lie algebra and hypercharge centraliser. */
+    public static IAlgebraFlow<RationalMatrix> nativeCarrierChiralityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.native-carrier-chirality-certificate");
+    }
+    /** T879.A/T879.E/T898 (DA/O ONLY): native Clifford volume omega_4 = alpha on the soldered octonion, chiral halves sp_+/sp_-, exclusion of a compact colour commuting with sp_-, the canonical real structure J_0 maps Gamma_u to the weak-breaking L_{i_C u}, crystallographic inversion = alpha. */
+    public static IAlgebraFlow<RationalMatrix> cliffordChiralityExclusionCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.clifford-chirality-exclusion-certificate");
+    }
+    /** T880/T894/T895/T897 (DA/O ONLY): Der(A) = C (x) (Der H + Der O) (dim 34), native g = u(1)+su(2)+su(3) with CE cohomology, Casimirs against RootSystem A1/A2, hypercharge/anomaly traces, chiral anomaly-free example and representation kernels. */
+    public static IAlgebraFlow<RationalMatrix> nativeGaugeAnomalyCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.native-gauge-anomaly-certificate");
     }
 }

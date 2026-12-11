@@ -1,137 +1,302 @@
 {
- "task_range": [
-  749,
-  777
- ],
- "last_completed_task": 777,
- "next_task": 778,
- "input_head": "744a75986595b2916ede70ba5a977ee45e681108",
- "branch": "ccdr-derivation-audit",
- "committed_head": "744a75986595b2916ede70ba5a977ee45e681108",
- "working_tree": "Uncommitted Session25 continuation against 744a759 (= 8920636 + Session24, committed verbatim by dmytro). No reapplication, commit, push or history rewrite. 46 truncated-name duplicates re-verified byte-identical; separate cleanup patch, not applied.",
- "verification": "TASK749_PLUS_VERIFICATION_SUMMARY.json",
- "final_local_verification": {
-  "actual_checkout_maven_clean_verify_exit_code": 0,
-  "maven_tests": 1666,
-  "maven_suites": 212,
-  "python_tests": 335,
-  "python_exit_code": 0,
-  "maven_failures_errors_skips": [
-   0,
-   0,
-   0
-  ],
-  "catalog_coverage_diff_exit_codes": [
-   0,
-   0,
-   0
-  ],
-  "frozen_source_resource_tool_hashes_matched": 751,
-  "CI": "NOT VERIFIED"
- },
- "manifest": "TASK749_PLUS_CHANGED_FILES.txt",
- "proofs": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
- "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
- "physical_SM_derived": false,
- "six_physical_paths": {
-  "P1": "OPEN (conditional synthesis T680 under H1-H8; T714-T718 sharpen N1/N3/N4)",
-  "P2": "OPEN",
-  "P3": "OPEN",
-  "P4": "OPEN (shared T716 only)",
-  "P5": "OPEN",
-  "P6": "OPEN"
- },
- "historical_previous_status": {
-  "session24": {
-   "session": 24,
-   "task_range": [
-    733,
-    748
-   ],
-   "last_completed_task": 748,
-   "next_task": 749,
-   "input_head": "89206364049bc3dc822efe4810c5fca99a9ef735",
-   "committed_head": "89206364049bc3dc822efe4810c5fca99a9ef735",
-   "working_tree": "Uncommitted Session24 continuation against 89206364 (which already contains Session23, committed under placeholder identity). No reapplication, commit, push or history rewrite. 46 truncated-name duplicate files in 89206364 reported, not deleted.",
-   "verification": "TASK733_PLUS_VERIFICATION_SUMMARY.json",
-   "manifest": "TASK733_PLUS_CHANGED_FILES.txt",
-   "proofs": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
-   "task_completion_scope": "T733-T741,T744-T748 executed at stated scopes; T742 not advanced; T743 partial."
+  "session": 30,
+  "task_range": "T861-T875",
+  "last_completed_task": "T875",
+  "next_task": "T876",
+  "input_head": "b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f",
+  "branch": "ccdr-derivation-audit",
+  "committed_head": "b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f",
+  "committed_head_identity": "Your Name <you@example.com> (placeholder), unsigned, message 'upd'; contains Session 29 verbatim",
+  "ci": "never ran (0 workflow runs, 0 check-runs, 0 statuses, no .github/workflows) for b7f906f or this patch",
+  "working_tree": "uncommitted Session 30 patch against b7f906f (SESSION30_delta_against_b7f906f.patch.txt)",
+  "verification": "TASK861_PLUS_VERIFICATION_SUMMARY.json",
+  "manifest": "TASK861_PLUS_CHANGED_FILES.txt",
+  "proofs": "docs/audit/TASK861_PLUS_MATHEMATICAL_RESULTS.md",
+  "source_audit": "docs/audit/TASK861_PLUS_SOURCE_AUDIT.md",
+  "checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
+  "physical_SM_derived": false,
+  "gates_passed": "0/36",
+  "six_physical_paths": {
+    "P1": "OPEN",
+    "P2": "OPEN",
+    "P3": "OPEN",
+    "P4": "OPEN",
+    "P5": "OPEN",
+    "P6": "OPEN"
   },
-  "older": {
-   "session": 23,
-   "task_range": [
-    719,
-    732
-   ],
-   "last_completed_task": 732
+  "fixed_conventions": {
+    "nu": "0.00508 +- 0.0012",
+    "CFS_is_not_CFT": true,
+    "excluded_swap": "oscillating-crystallisation",
+    "DA/O_and_Two-Tier_separate": true
+  },
+  "t848_verdict": "A_hol NO_GO from native data; minimal replacement axiom S_sol (PROVED_UNDER_ASSUMPTIONS su(3)_n selection)",
+  "historical_previous_status": {
+    "session": 28,
+    "task_range": [
+      826,
+      847
+    ],
+    "last_completed_task": 847,
+    "next_task": 848,
+    "input_head": "f0cd6c05014c6515a19b656138dad4d8dcaaf021",
+    "branch": "ccdr-derivation-audit",
+    "committed_head": "f0cd6c05014c6515a19b656138dad4d8dcaaf021",
+    "committed_head_identity": "placeholder 'Your Name <you@example.com>', unsigned; parent 578afe81; contains Session 27 (T789-T825)",
+    "ci": "NOT VERIFIED (0 check-runs, 0 Actions runs for f0cd6c0)",
+    "working_tree": "Uncommitted Session 28 continuation against f0cd6c0. No commit, push or history rewrite.",
+    "verification": "TASK826_PLUS_VERIFICATION_SUMMARY.json",
+    "manifest": "TASK826_PLUS_CHANGED_FILES.txt",
+    "proofs": "TASK826_PLUS_MATHEMATICAL_RESULTS.md",
+    "source_audit": "TASK826_PLUS_SOURCE_AUDIT.md",
+    "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
+    "physical_SM_derived": false,
+    "gates_passed": "0/36",
+    "six_physical_paths": {
+      "P1": "OPEN (conditional: A_hol => su(3)_u as Z3-holonomy centraliser; no fibre selection; fold index +-1)",
+      "P2": "OPEN (link fibre needs decoration)",
+      "P3": "OPEN",
+      "P4": "OPEN (alpha-odd holonomy obstruction; T789.5 exact lemma)",
+      "P5": "OPEN",
+      "P6": "OPEN"
+    },
+    "fixed_conventions": {
+      "nu": "0.00508 +- 0.0012",
+      "CFS_is_not_CFT": true,
+      "excluded_swap": "oscillating-crystallisation",
+      "DA/O_and_Two-Tier_separate": true
+    },
+    "historical_previous_status": {
+      "session24": {
+        "session": 24,
+        "task_range": [
+          733,
+          748
+        ],
+        "last_completed_task": 748,
+        "next_task": 749,
+        "input_head": "89206364049bc3dc822efe4810c5fca99a9ef735",
+        "committed_head": "89206364049bc3dc822efe4810c5fca99a9ef735",
+        "working_tree": "Uncommitted Session24 continuation against 89206364 (which already contains Session23, committed under placeholder identity). No reapplication, commit, push or history rewrite. 46 truncated-name duplicate files in 89206364 reported, not deleted.",
+        "verification": "TASK733_PLUS_VERIFICATION_SUMMARY.json",
+        "manifest": "TASK733_PLUS_CHANGED_FILES.txt",
+        "proofs": "TASK733_PLUS_MATHEMATICAL_RESULTS.md",
+        "task_completion_scope": "T733-T741,T744-T748 executed at stated scopes; T742 not advanced; T743 partial."
+      },
+      "older": {
+        "session": 23,
+        "task_range": [
+          719,
+          732
+        ],
+        "last_completed_task": 732
+      },
+      "session25": {
+        "task_range": [
+          749,
+          777
+        ],
+        "last_completed_task": 777,
+        "next_task": 778,
+        "input_head": "744a75986595b2916ede70ba5a977ee45e681108",
+        "committed_head": "744a75986595b2916ede70ba5a977ee45e681108",
+        "working_tree": "Uncommitted Session25 continuation against 744a759 (= 8920636 + Session24, committed verbatim by dmytro). No reapplication, commit, push or history rewrite. 46 truncated-name duplicates re-verified byte-identical; separate cleanup patch, not applied.",
+        "verification": "TASK749_PLUS_VERIFICATION_SUMMARY.json",
+        "final_local_verification": {
+          "actual_checkout_maven_clean_verify_exit_code": 0,
+          "maven_tests": 1666,
+          "maven_suites": 212,
+          "python_tests": 335,
+          "python_exit_code": 0,
+          "maven_failures_errors_skips": [
+            0,
+            0,
+            0
+          ],
+          "catalog_coverage_diff_exit_codes": [
+            0,
+            0,
+            0
+          ],
+          "frozen_source_resource_tool_hashes_matched": 751,
+          "CI": "NOT VERIFIED"
+        },
+        "manifest": "TASK749_PLUS_CHANGED_FILES.txt",
+        "proofs": "TASK749_PLUS_MATHEMATICAL_RESULTS.md",
+        "task_completion_scope": "T749-T753, T755-T762, T764, T768, T774, T777 executed at stated scopes; T754 only the P>=-1 lemma; T763, T765 and the remaining swap edges (T766, T767, T769-T773, T775, T776) not advanced.",
+        "open_carry_over": {
+          "Q": "REPLACED by Q_T (taste-factor form). Global j on V is not quaternionic (T778, REFUTED); W_Q numbers valid under Q_T only.",
+          "first_order_maximality": "T779 PROVED: <=32/<=24 with equality iff chirality-pure colour-singlet rank one; T780: equivalent to colour-singlet axiom + KO-6 purity; axiom remains an input.",
+          "Sigma": "pi_C derived up to Sigma only in the native-placement category (T781); multiplicity/non-native/off-diagonal representations OPEN.",
+          "A_or_U": "W_Q: A and U proportional functionals 4(theta+3psi) (T782); W_U: A needed.",
+          "Y_C": "T783: W_Q F=4 iff IY=Y h0 (SU(2)-orbit of Cartan locus); gauge-invariant closed condition, not derived.",
+          "N3gen": "NO_GO single fibre and KD zero modes on Sigma x S^1",
+          "index": "T785.1: every overlap with D-commuting Wilson term has index chi(K); nonzero index needs non-commuting Wilson term (OPEN).",
+          "T754": "CONJECTURE",
+          "module_axiom": "T788: S25 axiom = commutant C = M8(R); colour action unique up to C^x conjugacy among nontrivial non-adjoint actions; not a Dixon bimodule."
+        }
+      },
+      "session26": {
+        "task_range": [
+          778,
+          817
+        ],
+        "last_completed_task": 788,
+        "next_task": 789,
+        "input_head": "affd74188a42c7ca7c574fd5e528fdf97a10ad54",
+        "committed_head": "affd74188a42c7ca7c574fd5e528fdf97a10ad54",
+        "working_tree": "Uncommitted Session26 continuation against affd741 (= 744a759 + Session25, committed verbatim by dmytro; tree 73acacd verified). No reapplication, commit, push or history rewrite. 46 truncated-name duplicates untouched.",
+        "verification": "TASK778_PLUS_VERIFICATION_SUMMARY.json",
+        "final_local_verification": {
+          "actual_checkout_maven_clean_verify_exit_code": 0,
+          "maven_tests": 1666,
+          "maven_suites": 212,
+          "python_tests": 335,
+          "python_exit_code": 0,
+          "maven_failures_errors_skips": [
+            0,
+            0,
+            0
+          ],
+          "catalog_coverage_diff_exit_codes": [
+            0,
+            0,
+            0
+          ],
+          "frozen_source_resource_tool_hashes_matched": 751,
+          "CI": "NOT VERIFIED"
+        },
+        "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK_PLUS.md"
+      },
+      "session27": {
+        "task_range": [
+          789,
+          825
+        ],
+        "last_completed_task": 825,
+        "next_task": 826,
+        "input_head": "578afe81c340fad25239e8efc453500bdbb31beb",
+        "branch": "ccdr-derivation-audit",
+        "committed_head": "578afe81c340fad25239e8efc453500bdbb31beb",
+        "working_tree": "Uncommitted Session 27 continuation against 578afe8 (= affd741 + Session 26 + crystallography; placeholder author, unsigned). No commit, push or history rewrite.",
+        "verification": "TASK789_PLUS_VERIFICATION_SUMMARY.json",
+        "final_local_verification": "see TASK789_PLUS_VERIFICATION_SUMMARY.json",
+        "manifest": "TASK778_PLUS_CHANGED_FILES.txt",
+        "proofs": "TASK789_PLUS_MATHEMATICAL_RESULTS.md",
+        "checkpoint": "NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
+        "physical_SM_derived": false,
+        "six_physical_paths": {
+          "P1": "OPEN (conditional synthesis T680 under H1-H8; T714-T718 sharpen N1/N3/N4)",
+          "P2": "OPEN",
+          "P3": "OPEN",
+          "P4": "OPEN (shared T716 only)",
+          "P5": "OPEN",
+          "P6": "OPEN"
+        },
+        "pending_tasks": [
+          "T789",
+          "T790",
+          "T786",
+          "T784 (remaining mechanisms)",
+          "T785 (non-commuting simplicial Wilson term, locality)",
+          "T791",
+          "T792",
+          "T793",
+          "T794",
+          "T795-T800",
+          "T801-T816",
+          "T817",
+          "T780 native reason for colour-singlet axiom",
+          "T781 enlarged representation classes"
+        ],
+        "six_path_matrix": "TASK778_PLUS_SIX_PATH_MATRIX.json",
+        "six_by_layer_matrix": "TASK778_PLUS_SIX_BY_LAYER_MATRIX.json",
+        "proof_graph": "TASK778_PLUS_PROOF_DEPENDENCIES.json",
+        "substitution_graph": "TASK778_PLUS_SUBSTITUTION_GRAPH.json",
+        "source_audit": "TASK778_PLUS_SOURCE_AUDIT.md",
+        "previous_session": "SESSION25_REPORT_Tasks749_PLUS.md",
+        "open_carry_over": {
+          "Q": "REPLACED by Q_T (taste-factor form). Global j on V is not quaternionic (T778, REFUTED); W_Q numbers valid under Q_T only.",
+          "first_order_maximality": "T779 PROVED: <=32/<=24 with equality iff chirality-pure colour-singlet rank one; T780: equivalent to colour-singlet axiom + KO-6 purity; axiom remains an input.",
+          "Sigma": "pi_C derived up to Sigma only in the native-placement category (T781); multiplicity/non-native/off-diagonal representations OPEN.",
+          "A_or_U": "W_Q: A and U proportional functionals 4(theta+3psi) (T782); W_U: A needed.",
+          "Y_C": "T783: W_Q F=4 iff IY=Y h0 (SU(2)-orbit of Cartan locus); gauge-invariant closed condition, not derived.",
+          "N3gen": "NO_GO single fibre and KD zero modes on Sigma x S^1",
+          "index": "T785.1: every overlap with D-commuting Wilson term has index chi(K); nonzero index needs non-commuting Wilson term (OPEN).",
+          "T754": "CONJECTURE",
+          "module_axiom": "T788: S25 axiom = commutant C = M8(R); colour action unique up to C^x conjugacy among nontrivial non-adjoint actions; not a Dixon bimodule."
+        },
+        "session": 26,
+        "session21_new_operations": [
+          "octonion-complex-structure-selection-certificate",
+          "octonion-chiral-protection-hypercharge-certificate",
+          "cdt-overlap-pairwise-admissibility-certificate",
+          "two-tier-full-derivation-certificate",
+          "cst-chirality-grading-certificate",
+          "cfs-conjugation-orientation-certificate"
+        ],
+        "gates_passed": 0,
+        "session22_new_operations": [
+          "octonion-bimodule-order-zero-certificate",
+          "anomaly-global-form-neutral-singlet-certificate",
+          "cdt-overlap-sharp-constant-certificate",
+          "generation-triality-no-go-certificate",
+          "complex-octonion-clifford-h1-certificate"
+        ],
+        "session23_new_operations": [
+          "semisimple-commuting-right-actions",
+          "semisimple-odd-intertwiner-rank",
+          "six-sector-anomaly-polynomial",
+          "six-sector-continuous-kernel",
+          "octonion-opposite-clifford-certificate",
+          "labelled-skew-order"
+        ],
+        "task_completion_scope": "T778-T783 executed (T778 PROVED + REFUTED global W_Q; T779 PROVED all ranks; T780 equivalence PROVED, axiom remains; T781 scope PROVED; T782 recomputed; T783 PROVED); T784 partial (local systems/lens NO_GO); T785 partial (D-commuting overlap index = chi PROVED); T786 not advanced; T787 integration table; T788 commutant classification EXACT_FINITE/PROVED; T789-T817 not advanced except T811 note.",
+        "session24_new_operations": [
+          "cdt-simplex-vertex-gram",
+          "cdt-octonion-vertex-fibre-certificate",
+          "pati-salam-majorana-stabilizer-certificate",
+          "dixon-colour-conjugate-completion-certificate"
+        ],
+        "session25_new_operations": [
+          "cdt-foliation-compact-real-form-certificate",
+          "majorana-first-order-subalgebra-certificate",
+          "connes-order-zero-representation-classification",
+          "native-hypercharge-unimodularity-certificate",
+          "octonion-unit-selector-orbit-certificate",
+          "cdt-layered-sphere-circle-euler-index"
+        ],
+        "provenance": {
+          "session25_input_head": "744a75986595b2916ede70ba5a977ee45e681108",
+          "session25_committed_in": "affd74188a42c7ca7c574fd5e528fdf97a10ad54",
+          "session26_start_head": "affd74188a42c7ca7c574fd5e528fdf97a10ad54",
+          "session25_verification_scope": "Session 25 working tree (sources identical to affd741)",
+          "ci": "no GitHub Actions run for affd741; status pending, 0 statuses; not verified"
+        },
+        "session26_new_operations": [
+          "cdt-quaternionic-structure-full-carrier-audit",
+          "majorana-first-order-goursat-certificate",
+          "higgs-yukawa-fluctuation-rank-certificate",
+          "dixon-module-axiom-commutant-certificate"
+        ]
+      }
+    }
+  },
+  "t861_verdict": "S_sol DERIVED from oriented Euclidean 4-slice + time normal (native CDT); unique up to sign/scale; orientation, time normal necessary; no spin structure",
+  "provenance_correction_session29": "Session 29 output committed as b7f906f (parent fa9ab29); local verification, not CI; not reapplied",
+  "historical_session29_status": {
+    "session": 29,
+    "task_range": "T848-T860",
+    "last_completed_task": "T860",
+    "next_task": "T861",
+    "input_head": "fa9ab29deb56befdaa261e142964fb0a15df3f40",
+    "committed_head": "fa9ab29deb56befdaa261e142964fb0a15df3f40",
+    "committed_head_identity": "Your Name <you@example.com> (placeholder), unsigned, message 'upd'; contains Session 28",
+    "ci": "not verified (no GitHub Actions run observed for fa9ab29 or the Session 29 patch)",
+    "working_tree": "uncommitted Session 29 patch against fa9ab29 (SESSION29_delta_against_fa9ab29.patch.txt)",
+    "verification": "TASK848_PLUS_VERIFICATION_SUMMARY.json",
+    "manifest": "TASK848_PLUS_CHANGED_FILES.txt",
+    "proofs": "docs/audit/TASK848_PLUS_MATHEMATICAL_RESULTS.md",
+    "source_audit": "docs/audit/TASK848_PLUS_SOURCE_AUDIT.md"
   }
- },
- "pending_tasks": [
-  "T750-general: prove dim K_M < 32 for every symmetric M other than the Segre singlet (or find a counterexample)",
-  "T752: other multi-fibre generation mechanisms (free C3 actions, non-product topologies)",
-  "T753: simplicial Ginsparg-Wilson overlap on CDT with locality",
-  "T754: c=1 overlap inequality for eps<1",
-  "T759: classification of all su(3) module actions on Dixon completions",
-  "T760: real structure / order zero / first order on Lambda x Dixon",
-  "T763: CST-native carrier for the Two-Tier algebra",
-  "T765: CFS spin space carrying the Dixon module",
-  "Swaps T766, T767, T769-T773, T775, T776"
- ],
- "six_path_matrix": "TASK749_PLUS_SIX_PATH_MATRIX.json",
- "six_by_layer_matrix": "TASK749_PLUS_SIX_BY_LAYER_MATRIX.json",
- "proof_graph": "TASK749_PLUS_PROOF_DEPENDENCIES.json",
- "substitution_graph": "TASK749_PLUS_SUBSTITUTION_GRAPH.json",
- "source_audit": "TASK749_PLUS_SOURCE_AUDIT.md",
- "previous_session": "SESSION24_REPORT_Tasks733_PLUS.md",
- "open_carry_over": {
-  "Q": "quaternionic-commutation principle for W_Q",
-  "first_order_maximality": "replaces H6prime; general bound OPEN",
-  "Sigma": "mirror choice (pi_C derived up to it)",
-  "A_or_U": "A in W_U; U (equivalent to A) in W_Q",
-  "Y_C": "single Higgs doublet alignment",
-  "N3gen": "NO_GO single fibre and KD zero modes on Sigma x S^1",
-  "index": "native gradings give zero index; simplicial overlap OPEN",
-  "T754": "CONJECTURE"
- },
- "session": 25,
- "session21_new_operations": [
-  "octonion-complex-structure-selection-certificate",
-  "octonion-chiral-protection-hypercharge-certificate",
-  "cdt-overlap-pairwise-admissibility-certificate",
-  "two-tier-full-derivation-certificate",
-  "cst-chirality-grading-certificate",
-  "cfs-conjugation-orientation-certificate"
- ],
- "gates_passed": 0,
- "session22_new_operations": [
-  "octonion-bimodule-order-zero-certificate",
-  "anomaly-global-form-neutral-singlet-certificate",
-  "cdt-overlap-sharp-constant-certificate",
-  "generation-triality-no-go-certificate",
-  "complex-octonion-clifford-h1-certificate"
- ],
- "session23_new_operations": [
-  "semisimple-commuting-right-actions",
-  "semisimple-odd-intertwiner-rank",
-  "six-sector-anomaly-polynomial",
-  "six-sector-continuous-kernel",
-  "octonion-opposite-clifford-certificate",
-  "labelled-skew-order"
- ],
- "task_completion_scope": "T749-T753, T755-T762, T764, T768, T774, T777 executed at stated scopes; T754 only the P>=-1 lemma; T763, T765 and the remaining swap edges (T766, T767, T769-T773, T775, T776) not advanced.",
- "session24_new_operations": [
-  "cdt-simplex-vertex-gram",
-  "cdt-octonion-vertex-fibre-certificate",
-  "pati-salam-majorana-stabilizer-certificate",
-  "dixon-colour-conjugate-completion-certificate"
- ],
- "session25_new_operations": [
-  "cdt-foliation-compact-real-form-certificate",
-  "majorana-first-order-subalgebra-certificate",
-  "connes-order-zero-representation-classification",
-  "native-hypercharge-unimodularity-certificate",
-  "octonion-unit-selector-orbit-certificate",
-  "cdt-layered-sphere-circle-euler-index"
- ]
 }

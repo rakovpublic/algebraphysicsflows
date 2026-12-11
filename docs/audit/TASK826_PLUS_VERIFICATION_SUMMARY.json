@@ -1,0 +1,58 @@
+{
+  "session": 28,
+  "input_head": "f0cd6c05014c6515a19b656138dad4d8dcaaf021",
+  "ci": "NOT VERIFIED (0 check-runs, 0 Actions runs for f0cd6c0)",
+  "toolchain": "Temurin OpenJDK 17.0.21.1 + Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain (off PATH), offline ~/.m2; bytecode target Java 8; Python 3 (system)",
+  "baseline_pristine_f0cd6c0": {
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "exit_code": 0,
+    "tests": 1703,
+    "suites": 219,
+    "failures_errors_skips": [
+      0,
+      0,
+      0
+    ],
+    "time": "46:47 min"
+  },
+  "final_working_tree": {
+    "maven_command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "maven_exit_code": 0,
+    "maven_tests": 1710,
+    "maven_suites": 221,
+    "failures_errors_skips": [
+      0,
+      0,
+      0
+    ],
+    "time": "39:59 min",
+    "new_tests": {
+      "Task826PlusSession28Test": 5,
+      "Session28CrystallographyAuditTest": 2
+    },
+    "python_command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p 'test_*.py'",
+    "python_exit_code": 0,
+    "python_tests": 370,
+    "python_new": 9,
+    "sync_native_catalog_check": 0,
+    "coverage_check": 0,
+    "git_diff_check": 0,
+    "operations": 2444,
+    "builders": 86,
+    "coverage_concepts": 2937
+  },
+  "development_failures": [
+    "Targeted run with -Dtest=A+B ran no tests (wrong syntax); rerun with comma list.",
+    "T790 first repair recomputed every degree from scratch and multiplied 128x128 rational sigma powers: ~350 s for the windows test; replaced by int sign vectors and exact equality-keyed memo of distinct operator families (same results).",
+    "task842 test expected walls=k for L=1; no wall fits in a length-1 strip (operation reports walls actually placed); test corrected.",
+    "Python T836 control: oct_derivations returns flat vectors; adapter fixed."
+  ],
+  "independent_controls": {
+    "script": "tools/session28_controls.py",
+    "tests": "tools/test_task826_plus_independent.py",
+    "convention": "own Cayley-Dickson octonions and Dixon table (session27_controls), own holonomy/fold/causal-set/strip/polyomino/holohedry code; Fraction or overflow-guarded int64 exact except t828_numerical (NUMERICAL)"
+  },
+  "numerical_only": {
+    "T828": "L=2 ratio 1.00000005 (fp noise), L=3 0.979, L=4 0.85; no counterexample; CONJECTURE"
+  }
+}

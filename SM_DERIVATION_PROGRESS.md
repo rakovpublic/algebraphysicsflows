@@ -1,5 +1,40 @@
 # SM_DERIVATION_PROGRESS
 
+> **Provenance correction (Session 34, 2026-12-11):** Session 31 (T876–T893) is committed as `18e735991e10028f7c858bfcf29b573fa4daf831` (parent `7cb265e`); statements calling it an uncommitted working-tree patch are historical. Campaigns 31/31b (`fe985c8`), 32 (`249fec3`) and 33 (`5e93219`) are committed. All use the placeholder identity `Your Name <you@example.com>`, are unsigned and have no CI runs. `TASK876_PLUS_VERIFICATION_SUMMARY.json` and a Campaign 33 verification JSON are absent from the tree and all history; Session 34 reran the full suite on an untouched `5e93219` (see `TASK879_PLUS_VERIFICATION_SUMMARY.json`).
+
+> **Provenance correction (Session 30, 2026-12-10):** Session 29 (T848–T860; input `fa9ab29deb56befdaa261e142964fb0a15df3f40`) is committed as `b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f` (parent `fa9ab29`, tree `068633f3`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`; = Session 29 working tree verbatim, 30 files +2913/−658). Statements that call Session 29 an "uncommitted patch against fa9ab29" are historical. Its verification (1714 Maven / 223 suites / 381 Python / 2447 ops / 2940 concepts) was a local working-tree run, not GitHub Actions; b7f906f has 0 workflow runs, 0 check-runs, 0 statuses and no workflows. Session 30 did not reapply Session 29.
+
+## Session 34 update — T879–T902 — input 5e93219387d09b1fdefe1213776c5d57dadea867
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION34_REPORT_Tasks879_PLUS.md`, `docs/audit/TASK879_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK879_PLUS_SOURCE_AUDIT.md`, `TASK879_PLUS_VERIFICATION_SUMMARY.json`. Campaigns 31–33 added mathematics, not SM derivations; only `LieSuper`, `SemiFreeDGA` and `RootSystem` were used as derivation inputs.
+
+P1 (52%). **T879.A1** (PROVED): `O_ε` is a `Cl(V)`-module, `ω₄ = −εα`; exactly one chiral half `sp_d ⊂ so(4)` is derivations (doublet on `V`, four real singlets on `H_ε`). **T879.A2** (PROVED): no compact `su(3)` commutes with `sp_d`. **T879.A3** (PROVED): `J₀Γ_uJ₀ = L_{i_C u}` (weak-breaking); `J₀`-compatible gauge-commuting gradings are `(2,2)`-isotypic. **T879.E** (NO_GO, scoped): no chiral `SU(3)×SU(2)` representation in native unital/super/DG/quotient/extension/Morita/crossed-product categories — vector `(2,2)` vs spinor `(2,1)⊕(1,2)`; minimal missing structure (CONJECTURE): a colour carrier independent of `O_ε` or a direct-sum replacement of `C⊗H`. **T880.A** (PROVED): `Der_R(A)=C⊗(Der H⊕Der O)`, 34 (compact 17). **T894** (PARTIAL): `Y=a(B−L)+bT₃R` anomaly-free iff `b=0`; a chiral anomaly-free abelian charge exists; kernel `Z₆` for `U(1)_{B−L}`, `Z₂` for `U(1)_C`. **T895/T896** (NO_GO). **T897/T902**: CE `H¹,H²,H³ = 1,0,2`, no central extension. **T898/T899** (PROVED_UNDER_ASSUMPTIONS): spin^h Clifford module, index `−(χ±σ)/2` (no forced three).
+
+P4 (12%). **T901** (PROVED/EXACT_FINITE): on the actual Dixon product `ω₄ = α = Ad_U`; graded `sp_d` lifts are Dixon derivations with α-even fixed space (64); `sp_d` meets/commutes trivially with `su(3)_{e4}`; `L_U` is a weak-blind involution.
+
+P2/P3/P5/P6: transfer analyses only (orientation for `ω₄`; `J₀`-compatibility of CFS symmetries; T901 foundation-independent). Swaps: no verdict changed; oscillating-crystallisation excluded. Crystallography: inversion lifts to `α`; no other point operation commutes with `sp_d`.
+
+Output: uncommitted working-tree patch against `5e93219`; no commit/push. Resume at **T903**.
+
+
+## Session 30 update — Session 30 — T861–T875 — input b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION30_REPORT_Tasks861_PLUS.md`, `docs/audit/TASK861_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK861_PLUS_SOURCE_AUDIT.md`, `TASK861_PLUS_VERIFICATION_SUMMARY.json`. T861: S_sol is DERIVED from an oriented Euclidean 4-slice plus time normal (native CDT): E_ε(V)=R⊕Λ²_εV⊕V is the unique SO(V)-equivariant composition algebra (≅O, up to sign/scale); orientation and time normal necessary, no spin structure; Regge transport is an S_sol transport, the canonical simplicial transition (a reflection) is not; Regge holonomy never C₂. T862: Stab(u)=SU(3) (not PSU(3)), u↦−u antilinear. T863 (P4): graded Dixon derivation lifts = so(4)_α; colour never fully liftable; α-odd forced for every graded lift (module-level OPEN). T864: existence iff w₁=0, SU(3)_n reduction iff χ=0. T865: native H₋=Λ²₋, ω₄, Z(Cl(4,1))=C. T866: no colour-commuting compact su(2) on O; commuting weak action is vector-like. T867: B−L ray (−3,1). T870: index 21σ/8 / −σ/8, never 3. Output: uncommitted patch against b7f906f; CI never ran. Resume at T876 (chiral weak action on C⊗H₋⊗E_ε).
+
+
+
+## Session 31 update — T876–T893 — input 7cb265e9304a4e9593a7817d8296116e6e4dff39
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates; no generation multiplicity and no chiral weak action.** Authoritative: `SESSION31_REPORT_Tasks876_PLUS.md`, `docs/audit/TASK876_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK876_PLUS_SOURCE_AUDIT.md`, `TASK876_PLUS_VERIFICATION_SUMMARY.json`.
+
+P1 (CDT+DA/O, 52%). **T876.A** (PROVED): the native carrier `A=C⊗H⊗O` has `dim_R A=64`, `dim_C A=32`, `dim_R W=128=2 dim_R A`. **T876.B** (PROVED): `C⊗H≅M₂(C)`, `A≅M₂(C)⊗O`, `Nuc_r(A)=C⊗H` (8), `Z(A)=C` (2), `comm(L_A)={R_c:c∈Nuc_r(A)}` (8); `A` is simple and non-associative. **T876.C** (PROVED): `A_left≅2(C²⊗O)` — two weak doublets, **zero weak singlets**; with `e=(1+i_C k)/2`, `A=Ae⊕Af`, `Ae` left but not right ideal, `H` acts freely. **T876.D** (PROVED/EXACT_FINITE): `Γ_u=R_{i_C u}` (`u∈S²⊂Im H`) is a self-adjoint involution commuting with every `L_a`; `dim X±=32`, `rank_H X±=8`; `X±=A(1±c)/2` and `X₊≅X₋≅C²⊗O`, so the grading is weak-blind (vector-like doublet). **T876.E** (PROVED): the CD parity `α` **is** an involutive automorphism of `O` (fixes `H_O`, negates `H_O^⊥`, `L_{e₄}α=−αL_{e₄}`); the earlier "α is only a grading" wording is REFUTED. **T877** (PROVED/EXACT_FINITE): compact lifted derivations `17=3+14` (no `u(1)_C`); maximal commutator-Lie subspace `u(C⊗H)=u(1)⊕su(2)` (4); Jacobi defect `‖J‖²=144`; hypercharge centraliser `48`, compact part `24` (`23` modulo the gauged `u(1)_C`); B−L ray `(−3,1)` with traces `−2,−6`, ratio `−3`. **T886/T887** (PROVED/NO_GO): `Z(A)=C` has only central idempotents `0,1`; `μ₃⊂Z(A)` acts by a global scalar phase; the factor `2` in `A_left` is the `M₂(C)` column multiplicity, not generations.
+
+P4 (CDT+Two-Tier, 12%). **T878** (PROVED/EXACT_FINITE): `W=A⋊_α Z₂` with `U²=1`, `U a=α(a)U`, common unit, non-associative; `Z(W)=C` (2); `Nuc_r(W)=Nuc_r(A)⊕Nuc_r(A)U` (16, GF(p) nucleus rank 112 plus 16 explicit witnesses); the ideals generated by `1` and by `U` are all of `W` (128). **T891–T893** (PROVED, foundation-independent): every unital `W`-module restricts to a unital `A`-module, hence is `H`-free, hence has no weak singlets — the Two-Tier extension **cannot** escape the weak-singlet or generation obstruction at module level (**NO_GO**).
+
+Other paths: P2/P3/P5/P6 remain OPEN; the T876/T878 module results transfer only once a native carrier / `S_sol` is supplied, and are independent of every swap direction. Swaps: no verdict changed; the oscillating-crystallisation swap remains excluded. Crystallography: diagnostic only, unchanged (proper Sohncke classes preserve `ε`, improper reverse it; disclination holonomy never gives the `Z₃` colour centre).
+
+Output: uncommitted working-tree patch against `7cb265e`; no commit, no push, no history rewrite. CI has never run on this branch. Resume at **T879**, with the #18 target first: a weak-breaking structure that makes `X₊≇X₋` as `C⊗H`-modules, or a proof that none can be forced by CDT/DA/O data.
+
 ## Current Session 21: Tasks 440–713 (input f89f617, uncommitted session21.patch)
 
 **Where to find things.**

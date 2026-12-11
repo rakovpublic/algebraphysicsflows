@@ -1,6 +1,41 @@
 # Autonomous CCDR research ledger
 
-## Current session 15 — Tasks116, 119–122 — live input c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015
+> **Provenance correction (Session 30, 2026-12-10):** Session 29 (T848–T860; input `fa9ab29deb56befdaa261e142964fb0a15df3f40`) is committed as `b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f` (parent `fa9ab29`, tree `068633f3`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`; = Session 29 working tree verbatim, 30 files +2913/−658). Statements that call Session 29 an "uncommitted patch against fa9ab29" are historical. Its verification (1714 Maven / 223 suites / 381 Python / 2447 ops / 2940 concepts) was a local working-tree run, not GitHub Actions; b7f906f has 0 workflow runs, 0 check-runs, 0 statuses and no workflows. Session 30 did not reapply Session 29.
+
+## Current session 30 — T861–T875 — live input b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f
+
+- Provenance: Session 29 committed as b7f906f (placeholder identity, unsigned, `upd`); dated notes added; not reapplied; CI never ran.
+- T861 S_sol DERIVED (861.A–G): construction, uniqueness (3R excluded; equivariant products dim 3; solved composition), orientation necessary (N_G2(SO(4))=SO(4)), time normal necessary, no spin structure; Regge vs canonical reflection; hinge trace 3+4cosδ ≠ −2; fibre construction gives O, H_ε.
+- T862 SU(3) (not PSU(3)); τ antilinear; N=SU(3)⋊Z₂. T863 graded Dixon lifts = so(4)_α (all 16384 pairs), colour ∩ liftable 4/3/1, group lifts iff [g,α]=0, α-odd forced for every graded lift. T864 w₁=0 / χ=0 / c₂=−3σ.
+- T865 H₋, ω₄, Z(Cl(4,1))=C; T866 no colour-commuting compact su(2) on O; vector-like lemma; T867 B−L ray (−3,1), Majorana −6; T870 21σ/8, −σ/8 never 3.
+- Swaps: ε lost by T795/T802/T809/T810; Euclidean EPRL carries (Λ²₊,V); T811 derived SO(4) links; T813 NO_GO. Crystal: proper classes preserve ε; centraliser = character count.
+- Ops: soldered-octonion-structure-certificate (DA/O), dixon-graded-lift-classification-certificate (Two-Tier). 0/36 gates. Next T876.
+
+
+> **Provenance correction (Session 29, 2026-12-09):** Session 28 (T826–T847, T790 repair, T789.5 lemma, four operations, tests, controls, reports) is committed in `fa9ab29deb56befdaa261e142964fb0a15df3f40` (parent `f0cd6c05`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`, 35 files +4801/−568). Statements below that call Session 28 an "uncommitted working-tree patch against f0cd6c0" are historical. Its verification counts (1710 Maven / 221 suites / 370 Python / 2444 ops / 86 builders / 2937 concepts) are a local working-tree run, not a GitHub Actions run on fa9ab29. Session 29 did not reapply Session 28.
+
+> **Provenance correction (Session 28, 2026-12-09):** Session 27's input HEAD was `578afe81`. Its T789–T825 source, tests and reports are committed in `f0cd6c05014c6515a19b656138dad4d8dcaaf021` (parent `578afe81`, tree `95af018c`, placeholder author/committer `Your Name <you@example.com>`, unsigned). Statements below that call Session 27 an "uncommitted working-tree patch" are historical. Session 27's verification (1703 Maven / 361 Python, exit 0) is a local working-tree run; GitHub Actions for `f0cd6c0` are NOT verified (0 check-runs, 0 runs). No Session 27 patch should be re-applied. Current status: Session 28 (T826–T847) on input `f0cd6c0`, next task T848 — see `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json` and `docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md`.
+
+
+## Historical (formerly current) session 29 — T848–T860 (committed as b7f906f) — live input fa9ab29deb56befdaa261e142964fb0a15df3f40
+
+- Provenance: Session 28 committed in fa9ab29 (placeholder identity, unsigned, `upd`); dated notes added; not reapplied.
+- T848: 848.A frame-free ρ≡1 (Z(G₂)=1); 848.B noncompact local groups trivial; 848.C tensorial 3-cycles never C₂; 848.D spinorial 2T leaves sp(1); 848.E su(3)_u ⇔ image Z₃ ⇔ Γ↠Z₃; 848.E′ inversion ⇒ ≤so(3); 848.F S₅/A₅/S₄/(S₃×S₂)⁺ NO_GO (Synthesis §21.2.1 S₅ chain refuted as su(3) source); 848.G canonical monodromy (hinges order ≤2, π₁=1 ⇒ Young, H¹(K;Z₃)≠0 necessary, Kuhn Z_{d+1}); 848.H S_sol soldering ⇒ su(3)_n, ε-oriented. Verdict NO_GO for A_hol; minimal axiom S_sol.
+- T849 NO_GO (GL-invariant constant; A=21/16 for O, CHO, Dixon; C-sign flips selection); 849.D Hurwitz under S_sol. T850 bundle under S_sol (global reduction needs χ(Σ)=0 and trivial orientation cocycle). T851 no parallel quaternionic structure (0). T852/P4 α=−1_V, n α-odd. T853–T855 OPEN/partial; T856 NO_GO.
+- T858 crystal census: su(3)-admissible classes {3,−3,6,−6,6/m,23,m−3}.
+- Ops: g2-patch-holonomy-functor-certificate, simplicial-canonical-monodromy-certificate, fibre-functional-invariance-certificate. 0/36 gates.
+
+## Historical (formerly current) session 28 — T826–T847 — live input f0cd6c05014c6515a19b656138dad4d8dcaaf021
+
+- T790: source repaired (every degree ≤64 computed; σ checked as Dixon automorphism); K=1 two-sided 64 (S27 claim REFUTED at K=1, holds K≥2). IMPLEMENTED/TESTED/INDEPENDENTLY_VERIFIED.
+- T789.5(iv): first order for every C-linear block-preserving D_F — exact lemma + rational certificate (PROVED_UNDER_ASSUMPTIONS s, A_sm).
+- T826: natural link fibre NO_GO (S6 star dims {0,1,5,6}); decorated transfer PROVED_UNDER_ASSUMPTIONS. T827.1: finite holonomy fixes Q only mod n. T828 CONJECTURE (NUMERICAL L≤4). T829: no S₄-fixed spacelike s. T830.1: strip labelled reconstruction NO_GO (UUUUDDD).
+- T831–T835: CCDR crystal object; reduction cocycle in H¹(K;Z₂); discrete isoperimetric non-uniqueness (n=7: 4 minimisers); χ functional fibre-blind ⇒ no fibre selection.
+- T836–T839: under A_hol, Z₃ holonomy (Fix 2) ⇒ centraliser su(3)_u, orientation fixes ±u; su(3)⊕su(2)⊕u(1) never a holonomy centraliser; Two-Tier α-odd holonomy has no block-diagonal lift (vector-like colour). Apex S₄ gluing acts trivially on O.
+- T840–T842: fold index ε (|index|≤1, multiplicative) ⇒ no 3 generations from folds; §21.2.1(c) scalar-hypercharge type obstruction; §21.2.2 holohedry census (3 axis classes in 4/7 holohedries) + band argument ⇒ NO_GO.
+- Swaps: carried; Proposition G.1 (fibre-blind reduction commutes with swaps on the fibre). 0/36 gates.
+
+## Historical (formerly current) session 15 — Tasks116, 119–122 — live input c094ed498ddd9b2cc9def0eb90d1dd3c99cf2015
 
 Live HEAD `c094ed4` (parent `d4fa528c`) commits Task113 + Tasks114–118; the "UNCOMMITTED against d4fa528" wording below is superseded (commit is unsigned, author placeholder `Your Name <you@example.com>`; no CI runs). All 34 Task114 manifest entries hash-match `c094ed4`. STATUS `final` counters 1590/202/232/2151/2641 were stale Task108–113 values; the `c094ed4` tree is 1596/203/239/2156/2646 (re-measured: baseline Maven 1596 tests/203 suites, 0 F/E/S, 24:30 min). This session's work is an UNCOMMITTED delta; no commit/push/reset.
 - 116 (Two-Tier boundary): second-order form exactly PSD on the 539-dim critical cone, rank 526, kernel 13 = first-order directions, each an exact great circle of nine-frames; product parametrisation false; local minimality, manifold structure and the global all-rank bound OPEN.
@@ -516,6 +551,8 @@ Live HEAD 89206364049bc3dc822efe4810c5fca99a9ef735 = f15b95c + Session23 delta c
 
 ## Session 25 — Tasks 749– (input 744a759; uncommitted continuation)
 
+**Provenance update (Session 26, 2026-12-09):** Session 25's input HEAD was `744a759`. Its changes are now committed in `affd74188a42c7ca7c574fd5e528fdf97a10ad54` (parent `744a759`, tree `73acacd`; applying the delivered Session 25 patch to `744a759` reproduces that tree exactly). `affd741` is the HEAD at the start of Session 26. The Session 25 verification reported here was run on its working tree, whose source is identical to the committed tree; it was not rerun on the commit object by Session 25. No GitHub Actions run exists for `affd741` (commit status: pending, 0 statuses), so CI is not verified. Historical text below is unchanged.
+
 ### Provenance
 Live HEAD 744a75986595b2916ede70ba5a977ee45e681108 ("upd", dmytro, tree a95ced9e) = 8920636 + Session 24 delta, byte-identical to the delivered Session 24 patch (hash-verified); Session 24 not reapplied. Session 24 input 8920636 vs current HEAD 744a recorded; Session 24 working-tree results were on identical tree content (not CI). All 46 truncated duplicates re-verified byte-identical; separate cleanup patch delivered, not applied. Toolchain: Java 17.0.21.1, Maven 3.9.11 at /tmp/ccdr-java-toolchain.
 
@@ -536,3 +573,45 @@ Six registered operations in FiniteAlgebraFieldAction/CCDRFinitePathAlgebra with
 
 ### Completion
 0/36 N-gates PASS. No Standard Model derived. Next: T750-general (first-order maximality bound), then T752 alternative multi-fibre mechanisms, T753 simplicial overlap, T754, T759 full classification, T760 real structure, T763/T765 and swaps.
+
+## Session 26 — Tasks 778– (input affd741; uncommitted continuation)
+
+Live HEAD affd74188a42c7ca7c574fd5e528fdf97a10ad54 ("upd", dmytro, unsigned, tree 73acacd, parent 744a759) = 744a759 + Session 25, tree-identical to the delivered Session 25 patch applied to 744a759. Session 25 not reapplied. Branch unprotected; commit status pending with 0 statuses; 0 Actions runs (CI not verified). Toolchain: Temurin 17.0.21.1 + Maven 3.9.11 at /tmp/ccdr-java-toolchain (off PATH).
+
+* T778 (P1): j = r(n)⊗σ anticommutes with ω_R⊗1; commutes with Γ = ω_R⊗L_u on Λ⊗span(1,u) and anticommutes on Λ⊗W (swaps T+⊗W ↔ T−⊗W). Global quaternionic structure on V: REFUTED; full j-commutant of the compact taste algebra = vectorial su(2)_n (dim 3). W_Q survives under Q_T (taste-factor form); T756/T757 numbers unchanged; T758's Q replaced by Q_T. W_U unaffected.
+* T779 (P1): Goursat bound PROVED for all ranks, complex-symmetric and Hermitian domains: W_U ≤ 32, W_Q ≤ 24, equality iff chirality-pure colour-singlet rank one; otherwise ≤ 28 / ≤ 23 (attained).
+* T780: maximality ⇔ colour-singlet axiom + KO-6 purity (PROVED); the axiom stays an input.
+* T781: T755 is a classification of the native-placement category (PROVED); multiplicity/non-native/off-diagonal classes OPEN.
+* T782: W_Q anomaly and unimodularity functionals both 4(θ+3ψ) (equal subspaces, PROVED); ray (1,−3,4,−2,0,−6); Z6 recomputed from the derived ray.
+* T783: dim F_U = 4(ρ1+ρ2); dim F_Q ∈ {4,8}, 4 iff IY = Y h0 (gauge-invariant, codim 6). Y_C is a genuine but non-derived condition.
+* T784.1: local systems and free C3 (lens) quotients give no native N = 3 (NO_GO, scoped).
+* T785.1: any overlap from a γ-odd self-adjoint D with D-commuting Wilson term has GW and index χ(K), background independent.
+* T788 (P4): Session 25 module axiom = commutant C ≅ M8(R) of the actual Dixon carrier operators; colour actions: 3 conjugacy classes, coefficientwise one unique up to C^× conjugacy; not a Dixon bimodule.
+* Not advanced: T786, T789–T817 (except T811 note).
+* New ops: cdt-quaternionic-structure-full-carrier-audit, majorana-first-order-goursat-certificate, higgs-yukawa-fluctuation-rank-certificate, dixon-module-axiom-commutant-certificate. Defect fixed during development: 7-dimensional imaginary-part vector used where an 8-vector was needed (replaced by s24ColourDerivations).
+* Gates: 0 PASS; all 36 unchanged. Next: T789.
+
+
+## Session 27 — Tasks 789–825 (input 578afe8; uncommitted continuation)
+
+Live HEAD 578afe81c340fad25239e8efc453500bdbb31beb = affd741 + Session 26 + crystallography (placeholder author, unsigned). Baseline Maven was re-run on a pristine copy because the S26 count predates crystallography.
+
+* T789 (P1/P4):
+  * nucleus C⊗H⊗⟨1,U⟩ (dim 16, centre C), PROVED/EXACT;
+  * J = Y3 is the colour-equivariant antilinear KO-6 structure (κ fails order zero; native * not colour-equivariant);
+  * chirality-projector lemma: D-only datum first-order-trivial (PROVED);
+  * Λ⊗D datum with chiral weak part and nonzero first-order C-linear D_F, PUA (inputs s, A_sm); colour-vectorlike.
+* T790: naive completion REFUTED; M8(R) (translation-equivariant) and M4⊕M4 (α-parity), PROVED.
+* T785: index rk·χ Q-independent; exact Q(i) inertia on octahedron/torus; ω_L + frame gluing missing (scoped NO_GO).
+* T786: c = 1 sharp at L = 2 (NUMERICAL); universal c = 1 CONJECTURE.
+* T780 (G2 naturality, PUA; D_M independent, PROVED), T781.2 (REFUTED), T784 (scoped NO_GO).
+* T791–T794: transfer lemma; CST valence NO_GO; n = 64/512; splitting OPEN.
+* T795–T816: 22 directed edges (see TASK789_PLUS_SUBSTITUTION_GRAPH.json).
+* T817–T824: crystallography audit; fixes in BravaisType.classify and MaterialTensor.isInvariantUnder; T819 NO_GO; T820 apex normal.
+* New ops (4):
+  * two-tier-dixon-real-structure-certificate
+  * dixon-hahn-completion-commutant-certificate
+  * simplicial-euler-overlap-index-certificate
+  * cdt-simplex-local-symmetry-certificate
+* Counts 2440 ops / 86 builders / 2933 concepts.
+* Gates: 0 PASS. Next: T826.

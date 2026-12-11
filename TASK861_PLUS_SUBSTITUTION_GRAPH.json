@@ -1,0 +1,34 @@
+{
+ "S_sol (S29 axiom)": {
+  "status": "DERIVED (861.E) from native CDT data",
+  "inputs": [
+   "Euclidean slice metric",
+   "orientation",
+   "time normal"
+  ],
+  "remaining_choices": [
+   "eps",
+   "lambda"
+  ]
+ },
+ "A_hol (T832/T836 axiom)": {
+  "native_derivation": "NO_GO (848)",
+  "geometric_replacement": "Regge S_sol holonomy, never C2 (861.F)"
+ },
+ "chi_fibre (T849)": {
+  "status": "NO_GO for chi-type functionals",
+  "replacement": "861.G fibre construction (O, H_eps)"
+ },
+ "separate H factor": {
+  "candidate": "H_- = Lambda^2_- (865.A)",
+  "status": "identification PROVED_UNDER_ASSUMPTIONS"
+ },
+ "C factor": {
+  "candidate": "Z(Cl(4,1)) (865.C)",
+  "status": "convention-dependent"
+ },
+ "chirality": {
+  "candidate": "omega4 central in Cl^0(V) (865.B)",
+  "status": "OPEN"
+ }
+}

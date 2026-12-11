@@ -68,5 +68,14 @@
   "tools/sync_native_catalog.py": "a7b64ad8d5c042a88ecc0bbc4f259f24f540cd9f8920049d666803c057ca7362",
   "tools/test_task749_plus_independent.py": "09bb4570e13526b212695d95d117a5bdba0c3bc3918e4cd3b503b8b8bfe4d4b8"
  },
- "note": "Passing tests do not prove theorems; statuses are in TASK749_PLUS_MATHEMATICAL_RESULTS.md. groupimp sources were not modified after the final Maven run started."
+ "note": "Passing tests do not prove theorems; statuses are in TASK749_PLUS_MATHEMATICAL_RESULTS.md. groupimp sources were not modified after the final Maven run started.",
+ "provenance_update_session26": {
+  "session25_input_head": "744a75986595b2916ede70ba5a977ee45e681108",
+  "session25_changes_committed_in": "affd74188a42c7ca7c574fd5e528fdf97a10ad54",
+  "affd741_tree": "73acacdab6b4bd2475763e00c1d594752bb4e00e",
+  "tree_identity": "applying the delivered Session 25 patch to 744a759 reproduces tree 73acacd exactly",
+  "verification_scope": "final_working_tree results were obtained on the Session 25 working tree, whose sources are identical to the committed tree; not rerun on the commit object by Session 25",
+  "ci": "no GitHub Actions run for affd741; commit status pending with 0 statuses; CI not verified",
+  "session26_rerun": "see TASK778_PLUS_VERIFICATION_SUMMARY.json (baseline on pristine affd741)"
+ }
 }

@@ -2,6 +2,10 @@
 
 Status: native concrete implementation and scoped survey. Human mathematical review is UNREVIEWED; formal verification is UNVERIFIED.
 
+## 2026-12-10 bounded mathematical extensions
+
+The runtime manifest now contains 2613 operations from 98 builders. Twelve additional native builders supply 162 operations, with actual carrier types and original interface dispatch; no operation metadata is an executor. [Advanced mathematics](ADVANCED_MATHEMATICS.md) states their exact signs/gradings, finite scopes, limitations and integration examples. The all-registration regression executes every new operation through `AlgebraFlow`. Older numerical counts below are historical.
+
 ## Architecture and carriers
 
 The execution path is the original Algebra -> IAlgebraItem -> AlgebraFlow, with algebras registered in MathTool. Concrete builders live in [algebra/concrete](../groupimp/src/main/java/algebra/concrete); executable operation classes live in [operations/simple](../groupimp/src/main/java/operations/simple) and [operations/flat](../groupimp/src/main/java/operations/flat) and implement those packages' interfaces.

@@ -1,5 +1,13 @@
 # SM_DERIVATION_BRANCH_COMPARISON.md
 
+> **Provenance correction (Session 30, 2026-12-10):** Session 29 (T848–T860; input `fa9ab29deb56befdaa261e142964fb0a15df3f40`) is committed as `b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f` (parent `fa9ab29`, tree `068633f3`, placeholder author/committer `Your Name <you@example.com>`, unsigned, message `upd`; = Session 29 working tree verbatim, 30 files +2913/−658). Statements that call Session 29 an "uncommitted patch against fa9ab29" are historical. Its verification (1714 Maven / 223 suites / 381 Python / 2447 ops / 2940 concepts) was a local working-tree run, not GitHub Actions; b7f906f has 0 workflow runs, 0 check-runs, 0 statuses and no workflows. Session 30 did not reapply Session 29.
+
+## Session 30 update — Session 30 — T861–T875 — input b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f
+
+**The Standard Model is NOT derived; P1–P6 all OPEN; 0/36 gates.** Authoritative: `SESSION30_REPORT_Tasks861_PLUS.md`, `docs/audit/TASK861_PLUS_MATHEMATICAL_RESULTS.md`, `docs/audit/TASK861_PLUS_SOURCE_AUDIT.md`, `TASK861_PLUS_VERIFICATION_SUMMARY.json`. T861: S_sol is DERIVED from an oriented Euclidean 4-slice plus time normal (native CDT): E_ε(V)=R⊕Λ²_εV⊕V is the unique SO(V)-equivariant composition algebra (≅O, up to sign/scale); orientation and time normal necessary, no spin structure; Regge transport is an S_sol transport, the canonical simplicial transition (a reflection) is not; Regge holonomy never C₂. T862: Stab(u)=SU(3) (not PSU(3)), u↦−u antilinear. T863 (P4): graded Dixon derivation lifts = so(4)_α; colour never fully liftable; α-odd forced for every graded lift (module-level OPEN). T864: existence iff w₁=0, SU(3)_n reduction iff χ=0. T865: native H₋=Λ²₋, ω₄, Z(Cl(4,1))=C. T866: no colour-commuting compact su(2) on O; commuting weak action is vector-like. T867: B−L ray (−3,1). T870: index 21σ/8 / −σ/8, never 3. Output: uncommitted patch against b7f906f; CI never ran. Resume at T876 (chiral weak action on C⊗H₋⊗E_ε).
+
+
+
 ## Current Task061–065 comparison — input79f3196, uncommitted extension
 
 All six physical SM paths remain IN_PROGRESS. The complete current independent component/layer/nine-direction matrix is `docs/audit/AUTONOMOUS_RESEARCH_STATUS.json`; proofs and transfer contracts are `TASK061_MATHEMATICAL_RESULTS.md` and `TASK061_LAYER_AND_PATH_STATUS.md`. Earlier authoritative labels below are historical.

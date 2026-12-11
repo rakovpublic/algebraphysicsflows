@@ -1,0 +1,196 @@
+{
+ "session": 34,
+ "date": "2026-12-11",
+ "input_head": "5e93219387d09b1fdefe1213776c5d57dadea867",
+ "output": "uncommitted working-tree patch against 5e93219 (no commit, no push)",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "foundation": [
+  {
+   "task": "T795",
+   "direction": "CDT->CST",
+   "verdict_unchanged": true,
+   "session34": "LOST: orientation/time normal; omega_4 sign lost; algebraic theorems survive",
+   "structures": {
+    "orientation": "LOST",
+    "clifford_omega4": "LOST",
+    "real_structure_J0": "survives (algebraic)",
+    "gauge_algebra": "survives (algebraic)",
+    "fermion_module": "survives (algebraic, vector-like)",
+    "index_class": "topology-dependent; not transferred"
+   }
+  },
+  {
+   "task": "T796",
+   "direction": "CST->CDT",
+   "verdict_unchanged": true,
+   "session34": "PRESERVED at finite level when orientation supplied by the CDT target",
+   "structures": {
+    "orientation": "conditional",
+    "clifford_omega4": "survives with orientation",
+    "real_structure_J0": "survives (algebraic)",
+    "gauge_algebra": "survives (algebraic)",
+    "fermion_module": "survives (algebraic, vector-like)",
+    "index_class": "topology-dependent; not transferred"
+   }
+  },
+  {
+   "task": "T797",
+   "direction": "CST->CFS",
+   "verdict_unchanged": true,
+   "session34": "algebraic carrier results transfer; orientation not created",
+   "structures": {
+    "orientation": "conditional",
+    "clifford_omega4": "survives with orientation",
+    "real_structure_J0": "survives (algebraic)",
+    "gauge_algebra": "survives (algebraic)",
+    "fermion_module": "survives (algebraic, vector-like)",
+    "index_class": "topology-dependent; not transferred"
+   }
+  },
+  {
+   "task": "T798",
+   "direction": "CFS->CST",
+   "verdict_unchanged": true,
+   "session34": "algebraic results transfer; CFS symmetry selection not native",
+   "structures": {
+    "orientation": "conditional",
+    "clifford_omega4": "survives with orientation",
+    "real_structure_J0": "survives (algebraic)",
+    "gauge_algebra": "survives (algebraic)",
+    "fermion_module": "survives (algebraic, vector-like)",
+    "index_class": "topology-dependent; not transferred"
+   }
+  },
+  {
+   "task": "T799",
+   "direction": "CDT->CFS",
+   "verdict_unchanged": true,
+   "session34": "PRESERVED with supplied orientation; J_0/(2,2) no-go transfers",
+   "structures": {
+    "orientation": "conditional",
+    "clifford_omega4": "survives with orientation",
+    "real_structure_J0": "survives (algebraic)",
+    "gauge_algebra": "survives (algebraic)",
+    "fermion_module": "survives (algebraic, vector-like)",
+    "index_class": "topology-dependent; not transferred"
+   }
+  },
+  {
+   "task": "T800",
+   "direction": "CFS->CDT",
+   "verdict_unchanged": true,
+   "session34": "PRESERVED algebraically; orientation must be supplied",
+   "structures": {
+    "orientation": "conditional",
+    "clifford_omega4": "survives with orientation",
+    "real_structure_J0": "survives (algebraic)",
+    "gauge_algebra": "survives (algebraic)",
+    "fermion_module": "survives (algebraic, vector-like)",
+    "index_class": "topology-dependent; not transferred"
+   }
+  }
+ ],
+ "construction": [
+  {
+   "task": "T801",
+   "direction": "GFT->EPRL",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T802",
+   "direction": "EPRL->GFT",
+   "verdict_unchanged": true,
+   "session34": "orientation/fold LOST (unchanged); omega_4 chirality cannot be transported"
+  },
+  {
+   "task": "T803",
+   "direction": "TGFT-RG->AS",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T804",
+   "direction": "AS->TGFT-RG",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T805",
+   "direction": "TGFT-RG->TN",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T806",
+   "direction": "TN->TGFT-RG",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T807",
+   "direction": "TN->HaPPY",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T808",
+   "direction": "HaPPY->TN",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T809",
+   "direction": "EntanglementGeometry->CDT+TN",
+   "verdict_unchanged": true,
+   "session34": "orientation/fold LOST (unchanged); omega_4 chirality cannot be transported"
+  },
+  {
+   "task": "T810",
+   "direction": "CDT+TN->EntanglementGeometry",
+   "verdict_unchanged": true,
+   "session34": "orientation/fold LOST (unchanged); omega_4 chirality cannot be transported"
+  },
+  {
+   "task": "T811",
+   "direction": "SSM->LGT/Overlap",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T812",
+   "direction": "LGT/Overlap->SSM",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T813",
+   "direction": "Geometry->Compactification",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T814",
+   "direction": "Compactification->Geometry",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T815",
+   "direction": "Endpoint->Geometry",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  },
+  {
+   "task": "T816",
+   "direction": "Geometry->Endpoint",
+   "verdict_unchanged": true,
+   "session34": "algebraic T879/T880/T894-T897/T901 results are layer-independent; no new map implemented (none justified)"
+  }
+ ],
+ "excluded": {
+  "oscillating_crystallisation_swap": "EXCLUDED (not investigated)"
+ },
+ "composition": "Foundation and construction swaps commute only on the algebraic layer; any composite through T795, T802, T809 or T810 loses orientation and hence the sign of omega_4."
+}

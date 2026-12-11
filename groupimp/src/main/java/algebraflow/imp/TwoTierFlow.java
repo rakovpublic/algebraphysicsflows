@@ -357,6 +357,10 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> dixonColourConjugateCompletionCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-colour-conjugate-completion-certificate");
     }
+    /** T788 (Two-Tier ONLY): every linear action satisfying the Session 25 module axiom on the actual Dixon carrier, as the commutant algebra C. */
+    public static IAlgebraFlow<RationalMatrix> dixonModuleAxiomCommutantCertificate(ConcreteMathematics math,RationalVector unit) {
+        return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.dixon-module-axiom-commutant-certificate");
+    }
     /** T751/T759 (shared octonion unit, Two-Tier view): alpha parity of u and the actual Dixon relation U u = alpha(u) U. */
     public static IAlgebraFlow<RationalMatrix> octonionUnitSelectorOrbitCertificate(ConcreteMathematics math,RationalVector unit) {
         return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.octonion-unit-selector-orbit-certificate");
@@ -372,5 +376,53 @@ public final class TwoTierFlow {
     /** Task716+ facade: [L, Q, den, seed]; sharp 2D per-pair constant, exact identity and P + eps PSD (shared CDT overlap). */
     public static IAlgebraFlow<RationalMatrix> cdtOverlapSharpConstantCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-overlap-sharp-constant-certificate");
+    }
+    /** T789 (Two-Tier ONLY): real structure, grading, order zero and the chirality-projector first-order lemma on the actual Dixon carrier. */
+    public static IAlgebraFlow<RationalMatrix> twoTierDixonRealStructureCertificate(ConcreteMathematics math,RationalVector unit) {
+        return math.flow(math.finiteVectors,Collections.singletonList(unit)).performAlgebraTransfer("CCDRFinitePath.two-tier-dixon-real-structure-certificate");
+    }
+    /** T790 (Two-Tier ONLY): T788 module-axiom commutant on a degree window of the twisted Hahn completion D((G;sigma,tau)). */
+    public static IAlgebraFlow<RationalMatrix> dixonHahnCompletionCommutantCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-hahn-completion-commutant-certificate");
+    }
+    /** T785.2 (shared CDT kernel): exact overlap index of the Euler-graded twisted Kaehler-Dirac operator with a non-D-commuting Wilson term. */
+    public static IAlgebraFlow<RationalMatrix> simplicialEulerOverlapIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-euler-overlap-index-certificate");
+    }
+    /** T820 (shared CDT geometry): local simplex automorphism group, invariant edge vectors and Lambda^k invariants. */
+    public static IAlgebraFlow<RationalMatrix> cdtSimplexLocalSymmetryCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cdt-simplex-local-symmetry-certificate");
+    }
+    /** T837/T839 (Two-Tier ONLY): coefficientwise action of the order-3 holonomy g_u' on the actual Dixon product and its alpha-compatibility. */
+    public static IAlgebraFlow<RationalMatrix> dixonDefectHolonomyAlphaCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-defect-holonomy-alpha-certificate");
+    }
+    /** T842 (shared fold kernel): exact index of the oriented S^1/Z2 fold operator, one or two folds, with domain walls. */
+    public static IAlgebraFlow<RationalMatrix> orientedFoldChiralIndexCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.oriented-fold-chiral-index-certificate");
+    }
+    /** T826 (CST, P5): naturality of a link-built fibre at an element of a finite causal set. */
+    public static IAlgebraFlow<RationalMatrix> cstLinkFibreNaturalityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.cst-link-fibre-naturality-certificate");
+    }
+    /** T848.3-4 (shared simplicial kernel, P4): canonical-transition monodromy group, hinge holonomies and colourability of a finite pseudomanifold. */
+    public static IAlgebraFlow<RationalMatrix> simplicialCanonicalMonodromyCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.simplicial-canonical-monodromy-certificate");
+    }
+    /** T849 (shared fibre kernel, P4): associator/commutator functionals, their non-GL-invariance and sign-dependent selection. */
+    public static IAlgebraFlow<RationalMatrix> fibreFunctionalInvarianceCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.fibre-functional-invariance-certificate");
+    }
+    /** T863 (Two-Tier ONLY): every graded lift of an octonion-factor map to the actual Dixon product needs [g, alpha] = 0; alpha-odd colour has no lift. */
+    public static IAlgebraFlow<RationalMatrix> dixonGradedLiftClassificationCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-graded-lift-classification-certificate");
+    }
+    /** T878/T891-T893 (Two-Tier ONLY): the Dixon Z2 crossed product has no new weak singlets, Nuc = Nuc(A) + Nuc(A)U (dim 16), centre C, and every unital module is H-free (module-level escape). */
+    public static IAlgebraFlow<RationalMatrix> dixonModuleEscapeCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-module-escape-certificate");
+    }
+    /** T879.P4/T901 (Two-Tier ONLY): omega_4 = alpha = U-conjugation on the actual Dixon product, sp_- graded lifts are Dixon derivations with alpha-even fixed space; no compact colour su(3)_{e4} commutes with sp_-. */
+    public static IAlgebraFlow<RationalMatrix> dixonCliffordParityCertificate(ConcreteMathematics math,RationalVector input) {
+        return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.dixon-clifford-parity-certificate");
     }
 }

@@ -445,6 +445,58 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
             if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [number of time slices k, 3..8]");
             return mathematics.topology.FiniteAlgebraFieldAction.cdtLayeredSphereCircleEulerIndex(task114Int(v.get(0)));
         });
+        unary("cdt-quaternionic-structure-full-carrier-audit",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [kind 41|32, vertex 0..4, timelike squared length < 0]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtQuaternionicStructureFullCarrierAudit(task114Int(v.get(0)),task114Int(v.get(1)),v.get(2));
+        });
+        unary("majorana-first-order-goursat-certificate",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::majoranaFirstOrderGoursatCertificate);
+        unary("higgs-yukawa-fluctuation-rank-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::higgsYukawaFluctuationRankCertificate);
+        unary("dixon-module-axiom-commutant-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd octonion unit 4..7]");
+            return mathematics.topology.FiniteAlgebraFieldAction.dixonModuleAxiomCommutantCertificate(task114Int(v.get(0)));
+        });
+        // Session 27 (T785, T789, T790, T820)
+        unary("two-tier-dixon-real-structure-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd octonion unit 4..7]");
+            return mathematics.topology.FiniteAlgebraFieldAction.twoTierDixonRealStructureCertificate(task114Int(v.get(0)));
+        });
+        unary("dixon-hahn-completion-commutant-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [alpha-odd unit 4..7, twist mode 0..2, window 1..64]");
+            return mathematics.topology.FiniteAlgebraFieldAction.dixonHahnCompletionCommutantCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)));
+        });
+        unary("simplicial-euler-overlap-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [surface 0..2, seed, roughness -1|0|>=2, mass>0, wilson 0|1]");
+            return mathematics.topology.FiniteAlgebraFieldAction.simplicialEulerOverlapIndexCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),v.get(3),task114Int(v.get(4)));
+        });
+        unary("cdt-simplex-local-symmetry-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=3) throw mathematics.core.MathFailure.invalid("Supply [kind 41|32, vertex 0..4, timelike squared length t2]");
+            return mathematics.topology.FiniteAlgebraFieldAction.cdtSimplexLocalSymmetryCertificate(task114Int(v.get(0)),task114Int(v.get(1)),v.get(2));
+        });
+        // Session 28 (T826, T836-T839, T842)
+        unary("octonion-defect-holonomy-centraliser-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::octonionDefectHolonomyCentraliserCertificate);
+        unary("dixon-defect-holonomy-alpha-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=7) throw mathematics.core.MathFailure.invalid("Supply 7 imaginary octonion coordinates u' with |u'|^2 = 3 r^2");
+            return mathematics.topology.FiniteAlgebraFieldAction.dixonDefectHolonomyAlphaCertificate(v);
+        });
+        unary("oriented-fold-chiral-index-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{
+            if(v.dimension()!=5) throw mathematics.core.MathFailure.invalid("Supply [L 1..48, eps1 +-1, eps2 0|+-1, walls 0..L, seed]");
+            return mathematics.topology.FiniteAlgebraFieldAction.orientedFoldChiralIndexCertificate(task114Int(v.get(0)),task114Int(v.get(1)),task114Int(v.get(2)),task114Int(v.get(3)),task114Int(v.get(4)));
+        });
+        unary("cst-link-fibre-naturality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::cstLinkFibreNaturalityCertificate);
+        // Session 29 (T848 A_hol classification, T849 fibre functional, T851)
+        unary("g2-patch-holonomy-functor-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::g2PatchHolonomyFunctorCertificate);
+        unary("simplicial-canonical-monodromy-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::simplicialCanonicalMonodromyCertificate);
+        unary("fibre-functional-invariance-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::fibreFunctionalInvarianceCertificate);
+        // Session 30 (T861 S_sol from (V,g,or); T862 SU(3)_n global group; T863 all graded Dixon lifts; T865-T867; T874 crystal bridge)
+        unary("soldered-octonion-structure-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::solderedOctonionStructureCertificate);
+        unary("dixon-graded-lift-classification-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonGradedLiftClassificationCertificate);
+        // Session 31 (T876 native carrier chirality; T878/T891-T893 Two-Tier module escape)
+        unary("native-carrier-chirality-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeCarrierChiralityCertificate);
+        unary("dixon-module-escape-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonModuleEscapeCertificate);
+        // Session 34 (T879 Clifford chirality exclusion; T880/T894/T895/T897 native gauge algebra and anomalies; T879.P4/T901 Dixon Clifford parity)
+        unary("clifford-chirality-exclusion-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::cliffordChiralityExclusionCertificate);
+        unary("native-gauge-anomaly-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeGaugeAnomalyCertificate);
+        unary("dixon-clifford-parity-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonCliffordParityCertificate);
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

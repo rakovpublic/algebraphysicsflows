@@ -1,0 +1,31 @@
+{
+  "session": 31,
+  "description": "Crystallography bridge inherited from Session 30 (T872-T874); Session 31 adds no new crystalline derivation and keeps the bridge diagnostic/conditional.",
+  "bridge": {
+    "proper_sonhcke_classes": {
+      "orientation": "preserve eps",
+      "colour_centraliser": "equals dim (R^3)^P+ + dim (Sym^2_0 R^3)^P+",
+      "status": "PROVED (character count)"
+    },
+    "improper_classes": {
+      "orientation": "reverse eps",
+      "colour_centraliser": "at most so(3), dimension <= 3",
+      "status": "PROVED"
+    },
+    "orthonormal_classes_checked": 20,
+    "all_classes_checked": 32,
+    "lift": "every orthonormal-basis crystal class lifts through SO(V) into the soldered G2; proper elements fix the fold, improper elements reverse it"
+  },
+  "no_go": {
+    "disclination_holonomy": "never produces the Z3 colour centre",
+    "status": "NO_GO",
+    "scope": "finite crystallographic holonomy and the soldered G2"
+  },
+  "session31_relation": {
+    "carrier": "the native carrier T876 is built from the same (V,g,or) data; crystallographic point groups act on V and hence on the octonion factor",
+    "module": "the H-free module theorem T887/T891-T893 is independent of any crystallographic class",
+    "status": "DIAGNOSTIC"
+  },
+  "excluded": "oscillating-crystallisation swap",
+  "honesty": "crystallography is used as a conditional diagnostic and a reusable tool; it does not derive the carrier, the weak action or generations."
+}

@@ -1,0 +1,117 @@
+{
+ "session": 34,
+ "date": "2026-12-11",
+ "input_head": "5e93219387d09b1fdefe1213776c5d57dadea867",
+ "output": "uncommitted working-tree patch against 5e93219 (no commit, no push)",
+ "physical_SM_derived": false,
+ "gates_passed": "0/36",
+ "used": [
+  {
+   "source_class": "mathematics.structures.LieSuperElement.Structure",
+   "campaign": "32 (LieSuper(Q))",
+   "operation": "Structure(int[],RationalTensor) constructor (super-Jacobi), derived(), center(), killing()",
+   "bounds": "dim <= 16",
+   "input": "structure constants of native g = u(1)_C+su(2)_L+su(3)_e4 from exact 16-dim faithful factor representation",
+   "problem": "T879.C, T897, T894",
+   "output": "dim 12, [g,g] 11, centre 1, Killing rank 11; Killing inverse for Casimirs",
+   "status_math": "EXACT_FINITE",
+   "status_impl": "TESTED, INDEPENDENTLY_VERIFIED",
+   "tests": [
+    "Task879PlusSession34Test.task880NativeGaugeAnomaly",
+    "test_task879_plus_independent"
+   ],
+   "paths": [
+    "P1",
+    "P4 (inherited)"
+   ],
+   "gap": "RationalSuperMatrix limited to total dim 4: fromSuperMatrices cannot take the 16-dim representation directly"
+  },
+  {
+   "source_class": "mathematics.structures.SemiFreeDGA",
+   "campaign": "32 (SemiFreeDGA(Q))",
+   "operation": "LieSuperElement.Structure.chevalleyEilenberg(), cohomologyDimension(k,k)",
+   "bounds": "PIECE_LIMIT 600 (Lambda^4 of 12 = 495)",
+   "input": "native g",
+   "problem": "T879.C, T897, T902",
+   "output": "H^1,H^2,H^3 = 1,0,2",
+   "theorem": "no native cohomology class distinguishes X+ and X-; H^2 = 0: no central extension",
+   "status_math": "EXACT_FINITE",
+   "status_impl": "TESTED, INDEPENDENTLY_VERIFIED",
+   "paths": [
+    "P1"
+   ],
+   "gap": "module-valued CE not exposed for 64-dim modules"
+  },
+  {
+   "source_class": "mathematics.structures.RootSystem",
+   "campaign": "32 (RootSystem(A-G))",
+   "operation": "inner, weylDimension, dominantMultiplicities",
+   "bounds": "rank <= 8",
+   "input": "A2 and A1 Dynkin data",
+   "problem": "T895 (identify colour/weak module types without inserting them)",
+   "output": "C(omega1)/C(theta) = 4/9 = native colour Casimir on W_O; C(omega)/C(theta) = 3/8 = native weak Casimir; A1 doublet has no zero weight; Weyl dim (1,0) = 3",
+   "status_math": "EXACT_FINITE",
+   "status_impl": "TESTED, INDEPENDENTLY_VERIFIED",
+   "paths": [
+    "P1"
+   ],
+   "gap": "none for this use"
+  },
+  {
+   "source_class": "mathematics.numbers.RationalOctonion / RationalDixonZ2 (existing)",
+   "campaign": "pre-31",
+   "operation": "actual Dixon product table s27ProductTable",
+   "bounds": "128",
+   "input": "W",
+   "problem": "T901/P4",
+   "output": "omega_4 = alpha = Ad_U; sp_d graded lifts are Dixon derivations; L_U weak-blind",
+   "status_math": "EXACT_FINITE",
+   "status_impl": "TESTED, INDEPENDENTLY_VERIFIED",
+   "paths": [
+    "P4",
+    "P5",
+    "P6"
+   ],
+   "gap": "none"
+  }
+ ],
+ "useful_but_unused": [
+  {
+   "capability": "RationalClifford / RationalPin / SplitSpinor / QuadraticSpace(Q)",
+   "reason": "Clifford structure obtained directly from the actual octonion product (L_v); the generic Clifford algebra would be an externally supplied copy"
+  },
+  {
+   "capability": "SpinAtlas(Q) / SpinDirac",
+   "reason": "chart-local, no Lambda^2_eps twisting; T898 global statement is PROVED_UNDER_ASSUMPTIONS from standard theory"
+  },
+  {
+   "capability": "SuperRep(Q) / RationalSuperMatrix",
+   "reason": "dimension bounds 16 / 4 below the 64/128 carriers"
+  },
+  {
+   "capability": "FiniteRealSpectralTriple / FiniteComplexRealStructure",
+   "reason": "J_0 implemented on the actual carrier; generic triple would require supplied D"
+  },
+  {
+   "capability": "CanonicalBRST / PolynomialBV / JetBicomplex(Q)",
+   "reason": "JetBicomplex n<=3, gauge dim <=8; anomaly fixed by cubic invariants computed exactly"
+  },
+  {
+   "capability": "FiniteBlockK0 / FiniteKKClass / LaurentLoop(Q(i)) / Toeplitz(Q(i))",
+   "reason": "no native loop or Fredholm module produced; K0(Nuc A) = Z computed by hand"
+  },
+  {
+   "capability": "DiagonalSpectrum(Q) / OperatorExponential(Q) / NumberField(Q) / QuinticGalois(Q)",
+   "reason": "all finite spectra rational; evolution bound 8 < 64"
+  },
+  {
+   "capability": "Fusion(Qbar) / FiniteHopf(Q) / NCAlgebra / NCCompletion(Q)",
+   "reason": "multiplicity-free / associative; would misrepresent the regular multiplicity 2 or the nonassociative Dixon product"
+  },
+  {
+   "capability": "JordanAlgebra / PoissonAlgebra / KontsevichWeights / LambdaBracket(Q)",
+   "reason": "no native bracket, Jordan scalar sector or deformation input derived"
+  }
+ ],
+ "note": "Unused builders are listed only to record why they did not contribute; they are not claimed as derivation inputs."
+}

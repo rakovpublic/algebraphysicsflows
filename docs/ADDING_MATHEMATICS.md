@@ -8,6 +8,8 @@ Reuse actual carrier instances for dependencies and register through ConcreteMat
 
 Specify scope, input/output invariants, exactness, partiality and list/set/family semantics. Resource limits are separate from mathematical undefinedness. Law text is documentation until independently checked evidence is supplied.
 
+The 2026-12-10 [advanced mathematical builders](ADVANCED_MATHEMATICS.md) follow this model. Their owner scopes/source/test links live in `ADVANCED` in `tools/sync_native_catalog.py`; generated structure records are deliberately PARTIAL, while executable operation records retain their bounded IMPLEMENTED scope. Extend the exact law tests and `AdvancedNativeTestSupport` when adding registrations. `tools/advanced_native_probe.py` reproduces the actual octonion/Two-Tier operator compatibility evidence after Maven compilation.
+
 ## Tests and coverage
 
 1. Add independent expected examples, undefined/edge cases and an actual item/flow path. Extend ConcreteAlgebrasTest's complete registration examples.

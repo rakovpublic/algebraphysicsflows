@@ -1,0 +1,94 @@
+{
+ "session": 30,
+ "input_head": "b7f906fc74cc8f5aee36ec754df45a9be3bbfe6f",
+ "gates_passed": "0/36",
+ "physical_SM_derived": false,
+ "paths": {
+  "P1 CDT+DA/O": {
+   "status": "OPEN",
+   "new": [
+    "861.A/B PROVED: E_eps(V)=R+L2_eps V+V composition algebra ~ O, unique up to sign/scale",
+    "861.C PROVED orientation necessary",
+    "861.D PROVED time normal necessary, no spin structure",
+    "861.E S_sol DERIVED from native CDT data (orientation, foliation normal)",
+    "861.F PROVED Regge transport vs canonical reflection; hinge holonomy never C2",
+    "861.G PROVED fibre construction gives O,H_eps",
+    "862 PROVED SU(3) not PSU(3); u->-u antilinear",
+    "864 PROVED existence iff w1=0; SU(3)_n reduction iff chi=0",
+    "865 PROVED native H_-, omega4, Z(Cl(4,1))=C",
+    "866.A PROVED no compact colour-commuting su(2) on O; 866.B vector-like lemma",
+    "867 PROVED B-L ray (-3,1); Majorana forbidden",
+    "870 PROVED index never 3 (NO_GO generations)"
+   ],
+   "assumptions": [
+    "orientation eps (native choice)",
+    "fold field (chi=0)",
+    "identification of native C,H_- with DA/O factors",
+    "chiral projector",
+    "Y_C",
+    "generations"
+   ],
+   "implementation": "IMPLEMENTED+TESTED+INDEPENDENTLY_VERIFIED (soldered-octonion-structure-certificate)",
+   "next": "chiral weak action on C(x)H_-(x)E_eps"
+  },
+  "P2 CST+DA/O": {
+   "status": "OPEN",
+   "new": [
+    "eps not order-theoretic (slice reflection is an order isomorphism) PROVED"
+   ],
+   "assumptions": [
+    "T826 decoration incl. slice frame and orientation"
+   ],
+   "implementation": "NOT_IMPLEMENTED",
+   "next": "continuum-limit S_sol from causal-set reconstruction"
+  },
+  "P3 CFS+DA/O": {
+   "status": "OPEN",
+   "new": [
+    "(2,2) fundamental symmetry => Spin(4) => S_sol via 861.B PROVED_UNDER_ASSUMPTIONS"
+   ],
+   "assumptions": [
+    "fundamental symmetry",
+    "signature (2,2)"
+   ],
+   "implementation": "NOT_IMPLEMENTED",
+   "next": "derive fundamental symmetry from minimisers"
+  },
+  "P4 CDT+Two-Tier": {
+   "status": "OPEN",
+   "new": [
+    "863.A/B PROVED graded derivation lifts = so(4)_alpha, z=0",
+    "863.C PROVED colour never fully liftable (4/3/1)",
+    "863.D EXACT_FINITE group lifts iff [g,alpha]=0",
+    "863.E PROVED_UNDER_ASSUMPTIONS alpha-odd forced for every graded lift"
+   ],
+   "assumptions": [
+    "alpha geometric"
+   ],
+   "implementation": "IMPLEMENTED+TESTED+INDEPENDENTLY_VERIFIED (dixon-graded-lift-classification-certificate)",
+   "next": "module-level (bimodule) colour action"
+  },
+  "P5 CST+Two-Tier": {
+   "status": "OPEN",
+   "new": [
+    "863 algebraic, transfers where S_sol supplied; CST does not supply eps"
+   ],
+   "assumptions": [
+    "as P2+P4"
+   ],
+   "implementation": "NOT_IMPLEMENTED",
+   "next": "-"
+  },
+  "P6 CFS+Two-Tier": {
+   "status": "OPEN",
+   "new": [
+    "P3 route to S_sol keeps Dixon product; 863 obstruction applies"
+   ],
+   "assumptions": [
+    "as P3+P4"
+   ],
+   "implementation": "NOT_IMPLEMENTED",
+   "next": "-"
+  }
+ }
+}

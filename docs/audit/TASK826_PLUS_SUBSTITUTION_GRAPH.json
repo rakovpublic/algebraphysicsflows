@@ -1,0 +1,1146 @@
+{
+  "session": 28,
+  "input_head": "f0cd6c05014c6515a19b656138dad4d8dcaaf021",
+  "foundation_directed_edges": 6,
+  "construction_directed_edges": 16,
+  "edges": [
+    {
+      "category": "foundation",
+      "source": "CDT",
+      "target": "CST",
+      "direction": "CDT -> CST",
+      "status": "PROVED",
+      "mathematical_map": "Transitive closure of acyclic future timelike edges; periodic causal loops must be excluded/unwrapped.",
+      "domain": "Decorated finite CDT data under listed assumptions",
+      "codomain": "Restricted CST data if construction exists; not whole theory",
+      "assumptions": "Acyclic finite future-edge graph; foliation when slices are retained.",
+      "preserved_invariants": [
+        "strict order",
+        "given slices are antichains"
+      ],
+      "lost_information": [
+        "simplicial incidence",
+        "spin/orientation choices",
+        "operator metric"
+      ],
+      "inverse_status": "No inverse on all CDT data: forgetful fibres have distinct spin/incidence data.",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "native_path_applicability": "Restricted foundation data only",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t726",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "T748: spacelike edges join incomparable vertices; the order forgets exactly the lengths determining the T733 Gram/fibre (lost-information theorem).",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T795",
+        "status_before": "PROVED UNDER ASSUMPTIONS",
+        "status": "PROVED",
+        "result": "Forgetful functor faithful on isomorphisms, not full; order is graded with rank = slice, covering relations = timelike edges; lost: spacelike edges, simplices; minimal decoration = slice complexes + 4-simplices.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Fold addresses survive only as time orientation; spatial adjacency lost even with slice grading (T830.1)."
+    },
+    {
+      "category": "foundation",
+      "source": "CST",
+      "target": "CDT",
+      "direction": "CST -> CDT",
+      "status": "NO_GO (unrestricted) / OPEN (graded realizability)",
+      "mathematical_map": "Chosen antichain layering and compatible triangulation; no full inverse to the forgetful map.",
+      "domain": "Decorated finite CST data under listed assumptions",
+      "codomain": "Restricted CDT data if construction exists; not whole theory",
+      "assumptions": "Specified admissible triangulation class and extra incidence/spin choices.",
+      "preserved_invariants": [
+        "order only if compatible construction exists"
+      ],
+      "lost_information": [
+        "canonicity of full reconstruction",
+        "unprovided incidence/spin"
+      ],
+      "inverse_status": "Height slicing IS isomorphism-natural; this alone is not a triangulation or a full inverse.",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "native_path_applicability": "Restricted foundation data only",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t726",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T796",
+        "status_before": "OPEN",
+        "status": "NO_GO (unrestricted) / OPEN (graded realizability)",
+        "result": "Image of CDT->CST consists of graded posets; x<a<y, x<b<c<y is not in the image.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Strip-level labelled graded reconstruction NO_GO (EXACT_FINITE witness UUUUDDD); unlabelled strip types recovered p,q<=5; minimal decoration: slice cyclic order."
+    },
+    {
+      "category": "foundation",
+      "source": "CST",
+      "target": "CFS",
+      "direction": "CST -> CFS",
+      "status": "PROVED UNDER ASSUMPTIONS",
+      "mathematical_map": "Delta -> (iDelta)_+ is a labelled positive-kernel construction, not automatically a complete CFS local-correlation measure.",
+      "domain": "Decorated finite CST data under listed assumptions",
+      "codomain": "Restricted CFS data if construction exists; not whole theory",
+      "assumptions": "Real skew propagator with known relation to the order, retained labels and conjugation; additional CFS construction data required.",
+      "preserved_invariants": [
+        "Delta=2 Im W with labels"
+      ],
+      "lost_information": [
+        "negative spectral part if only abstract projector/spectrum retained",
+        "labelled order at unlabelled level"
+      ],
+      "inverse_status": "Restricted Delta inverse exists entrywise; full foundation inverse not established.",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [
+        "P2",
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "native_path_applicability": "Restricted foundation data only",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t726",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T797",
+        "status_before": "PROVED UNDER ASSUMPTIONS",
+        "status": "PROVED UNDER ASSUMPTIONS",
+        "result": "SJ construction functorial on isomorphisms, not on embeddings: W(2-chain)=[[.5,.5i],[-.5i,.5]] vs 3-chain restricted [[.5774,.2887+.5i],[.2887-.5i,.5774]].",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Fibre-valued measure needs the link-fibre decoration of T826.2."
+    },
+    {
+      "category": "foundation",
+      "source": "CFS",
+      "target": "CST",
+      "direction": "CFS -> CST",
+      "status": "NO_GO (exact order); quotient survives",
+      "mathematical_map": "Exact native timelike relation cannot always be oriented as a poset; C5 obstruction survives allowing global time reversal. Restricted labelled-skew support reconstruction only.",
+      "domain": "Decorated finite CFS data under listed assumptions",
+      "codomain": "Restricted CST data if construction exists; not whole theory",
+      "assumptions": "General native spectral CFS relation for NO-GO; skew labelled Delta with transitive positive support for restricted map.",
+      "preserved_invariants": [
+        "order in restricted Delta-support class only"
+      ],
+      "lost_information": [
+        "general relation cannot be exactly preserved",
+        "labels/real structure not recovered from unitary class"
+      ],
+      "inverse_status": "No full inverse; weaker edge-deleting/adding maps OPEN.",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [
+        "P2",
+        "P3",
+        "P5",
+        "P6"
+      ],
+      "native_path_applicability": "Restricted foundation data only",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t726",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T798",
+        "status_before": "NO-GO",
+        "status": "NO_GO (exact order); quotient survives",
+        "result": "Spectral causal relation symmetric: only the comparability graph survives; transitive orientation non-unique beyond reversal (Gallai; two disjoint edges: 4 orientations).",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "foundation",
+      "source": "CDT",
+      "target": "CFS",
+      "direction": "CDT -> CFS",
+      "status": "PROVED UNDER ASSUMPTIONS / OPEN",
+      "mathematical_map": "Gapped overlap H -> negative projector P_-; Dov=1+gamma5(1-2P_-). A full CFS measure needs its specified local correlation construction.",
+      "domain": "Decorated finite CDT data under listed assumptions",
+      "codomain": "Restricted CFS data if construction exists; not whole theory",
+      "assumptions": "Supplied spinor fibre, grading gamma5, self-adjoint gapped H; coordinate/local data retained separately.",
+      "preserved_invariants": [
+        "sign(H)",
+        "Dov and index given gamma5"
+      ],
+      "lost_information": [
+        "magnitudes of H eigenvalues",
+        "incidence/foliation if not separately retained"
+      ],
+      "inverse_status": "Not injective: every positive spectral rescaling keeps P_-. No full equivalence.",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [
+        "P1",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "native_path_applicability": "Restricted foundation data only",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t726",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "T748: T733 fibre supplies native spinor S and J=c, replacing supplied-spinor input at fibre level; local CFS measure still conditional.",
+      "session25": "Fibre-level map F_v -> (Lambda,B_G): CFS-type spin space of signature (8,8) with Cl_L x Cl_R B_G-self-adjoint (PROVED). Global measure/minimiser not constructed; P_n positive form uses the foliation, which CFS does not need.",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T799",
+        "status_before": "PROVED UNDER ASSUMPTIONS",
+        "status": "PROVED UNDER ASSUMPTIONS / OPEN",
+        "result": "Fibre-based measure exists; Finster minimiser existence for the variational problem; CDT form of minimisers OPEN.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Holonomy data of A_hol (T836) is extra data not encoded by the measure."
+    },
+    {
+      "category": "foundation",
+      "source": "CFS",
+      "target": "CDT",
+      "direction": "CFS -> CDT",
+      "status": "NO_GO",
+      "mathematical_map": "No exact inverse of the projector/operator forgetting map on all CDT structures.",
+      "domain": "Decorated finite CFS data under listed assumptions",
+      "codomain": "Restricted CDT data if construction exists; not whole theory",
+      "assumptions": "Only weighted operators/projector retained, no incidence/foliation/spin reconstruction witness.",
+      "preserved_invariants": [
+        "at most retained operator invariants"
+      ],
+      "lost_information": [
+        "incidence",
+        "foliation",
+        "spin",
+        "H spectrum magnitudes"
+      ],
+      "inverse_status": "Restricted decorated reconstruction remains OPEN; no general inverse.",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [
+        "P1",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "native_path_applicability": "Restricted foundation data only",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t726",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T800",
+        "status_before": "NO-GO",
+        "status": "NO_GO",
+        "result": "Incidence lost entirely: F(v) depends only on simplex type; maximal reconstruction = vertex count and type multiplicities.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "GFT",
+      "target": "EPRL",
+      "direction": "GFT -> EPRL",
+      "status": "PROVED UNDER ASSUMPTIONS",
+      "mathematical_map": "S17 factorisation condition retained; no map derived Session23: A constrained-sector/factorisation condition needs actual native amplitude and boundary maps; T730 criterion only.",
+      "domain": "Decorated finite GFT data under listed assumptions",
+      "codomain": "Restricted EPRL data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "S17 factorisation condition retained; no map derived"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T801",
+        "status_before": "OPEN",
+        "status": "PROVED UNDER ASSUMPTIONS",
+        "result": "EPRL/FK GFT (Ben Geloun-Gurau-Rivasseau 2010; Baratin-Oriti 2012); label map j->(|1+g|j/2,|1-g|j/2) injective.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "EPRL",
+      "target": "GFT",
+      "direction": "EPRL -> GFT",
+      "status": "PROVED UNDER ASSUMPTIONS (existence); non-uniqueness PROVED",
+      "mathematical_map": "reconstruction not derived Session23: Boundary/sector data do not specify all ambient interactions; finite projection fibres are nonunique when complement nonzero (T730).",
+      "domain": "Decorated finite EPRL data under listed assumptions",
+      "codomain": "Restricted GFT data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "reconstruction not derived"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T802",
+        "status_before": "OPEN",
+        "status": "PROVED UNDER ASSUMPTIONS (existence); non-uniqueness PROVED",
+        "result": "phi->c phi invariant since 2E=5V; non-simplicial interactions free.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "TGFT-RG",
+      "target": "AS",
+      "direction": "TGFT-RG -> AS",
+      "status": "PARTIAL",
+      "mathematical_map": "restricted melonic rule (a,b)->a+b-4 only; closure not established Session23: Restricted melonic rule only; full beta-field tangent/closure identities (I-p)beta=0 not established.",
+      "domain": "Decorated finite TGFT-RG data under listed assumptions",
+      "codomain": "Restricted AS data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "restricted melonic rule (a,b)->a+b-4 only; closure not established"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; PARTIAL",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T803",
+        "status_before": "PARTIAL",
+        "status": "PARTIAL",
+        "result": "Melonic truncations only (carried).",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "AS",
+      "target": "TGFT-RG",
+      "direction": "AS -> TGFT-RG",
+      "status": "PARTIAL + scoped NO_GO",
+      "mathematical_map": "tensor-invariant sector only; non-tensorial operators lost Session23: At most retained tensor-invariant sector; non-tensorial complement cannot be recovered by a projection inverse.",
+      "domain": "Decorated finite AS data under listed assumptions",
+      "codomain": "Restricted TGFT-RG data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "tensor-invariant sector only; non-tensorial operators lost"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; PARTIAL",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T804",
+        "status_before": "PARTIAL",
+        "status": "PARTIAL + scoped NO_GO",
+        "result": "No map from metric operators (TGFT has no metric field).",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "TGFT-RG",
+      "target": "TN",
+      "direction": "TGFT-RG -> TN",
+      "status": "PROVED UNDER ASSUMPTIONS (invariant level); RG data OPEN",
+      "mathematical_map": "no RG-step network derived Session23: Need explicit RG-step boundary contraction and scale composition; a sequence of tensors is not a flow.",
+      "domain": "Decorated finite TGFT-RG data under listed assumptions",
+      "codomain": "Restricted TN data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "no RG-step network derived"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T805",
+        "status_before": "OPEN",
+        "status": "PROVED UNDER ASSUMPTIONS (invariant level); RG data OPEN",
+        "result": "Bubble = closed tensor network.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "TN",
+      "target": "TGFT-RG",
+      "direction": "TN -> TGFT-RG",
+      "status": "PROVED (characterisation)",
+      "mathematical_map": "- Session23: Contraction omits virtual-gauge choice, regulator and beta/scale law; T730 exact network gauge fibre is nontrivial.",
+      "domain": "Decorated finite TN data under listed assumptions",
+      "codomain": "Restricted TGFT-RG data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "-"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T806",
+        "status_before": "OPEN",
+        "status": "PROVED (characterisation)",
+        "result": "TN is a TGFT invariant iff bipartite, properly D-edge-coloured, D-regular.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "TN",
+      "target": "HaPPY",
+      "direction": "TN -> HaPPY",
+      "status": "PARTIAL",
+      "mathematical_map": "S18 bounded-slice obstruction; no growing-slice family constructed Session23: Bounded-slice obstruction retained; no derived growing-slice family or perfect tensor/code selection.",
+      "domain": "Decorated finite TN data under listed assumptions",
+      "codomain": "Restricted HaPPY data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "S18 bounded-slice obstruction; no growing-slice family constructed"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; PROVED UNDER ASSUMPTIONS",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T807",
+        "status_before": "PARTIAL",
+        "status": "PARTIAL",
+        "result": "Needs {5,4} perfect-tensor structure; CDT-derived TN OPEN.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "HaPPY",
+      "target": "TN",
+      "direction": "HaPPY -> TN",
+      "status": "PROVED UNDER ASSUMPTIONS",
+      "mathematical_map": "code space, perfect-tensor and recovery data lost Session23: Forget the specified code/recovery/perfectness decoration, retaining the network; not a full equivalence.",
+      "domain": "Decorated finite HaPPY data under listed assumptions",
+      "codomain": "Restricted TN data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "code space, perfect-tensor and recovery data lost"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; PARTIAL",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T808",
+        "status_before": "PROVED UNDER ASSUMPTIONS",
+        "status": "PROVED UNDER ASSUMPTIONS",
+        "result": "Forgetful; bulk/boundary code designation and recovery maps lost.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "EG",
+      "target": "CDT+TN",
+      "direction": "EG -> CDT+TN",
+      "status": "NO_GO (time direction, scoped)",
+      "mathematical_map": "RT not assumed; no map Session23: Entropy data invariant under local unitaries; product-state entropies cannot specify arbitrary CDT/network graph. No RT assumed.",
+      "domain": "Decorated finite EG data under listed assumptions",
+      "codomain": "Restricted CDT+TN data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "RT not assumed; no map"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T809",
+        "status_before": "OPEN",
+        "status": "NO_GO (time direction, scoped)",
+        "result": "Single-slice entanglement data carry no causal data.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "CDT+TN",
+      "target": "EG",
+      "direction": "CDT+TN -> EG",
+      "status": "PROVED UNDER ASSUMPTIONS",
+      "mathematical_map": "no entanglement metric derived Session23: No native entanglement metric supplied; entropy-only constructions would be noninjective without extra restrictions.",
+      "domain": "Decorated finite CDT+TN data under listed assumptions",
+      "codomain": "Restricted EG data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "no entanglement metric derived"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T810",
+        "status_before": "OPEN",
+        "status": "PROVED UNDER ASSUMPTIONS",
+        "result": "Random tensor networks: RT formula at large bond dimension.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "SSM",
+      "target": "LGT/overlap",
+      "direction": "SSM -> LGT/overlap",
+      "status": "PROVED UNDER ASSUMPTIONS",
+      "mathematical_map": "2D module-to-link; now admissibility-controlled for eps<1/7 (T335, square torus) and native simplicial index (T324) Session23: Supplied module-to-link, grading and admissibility yield restricted overlap data; c=1 still conjectural (T728).",
+      "domain": "Decorated finite SSM data under listed assumptions",
+      "codomain": "Restricted LGT/overlap data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "2D module-to-link; now admissibility-controlled for eps<1/7 (T335, square torus) and native simplicial index (T324)"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; NO-GO",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [
+        "P1",
+        "P4"
+      ],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "T748: native module V gives link gauge module; reverse gets native J but lacks A and Sigma.",
+      "session25": "T755: native order-zero representation unique up to J-mirror; module-to-link admissibility unchanged; c=1 not needed for the representation statement.",
+      "session26_note": "T785.1: a Wilson-free or D-commuting-Wilson KD overlap carries index chi(K) only; nonzero background index needs extra non-commuting data. Status unchanged.",
+      "session27": {
+        "task": "T811",
+        "status_before": "PARTIAL",
+        "status": "PROVED UNDER ASSUMPTIONS",
+        "result": "T491 c=5 bound gives admissibility for eps<1/5 without c=1.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "LGT/overlap",
+      "target": "SSM",
+      "direction": "LGT/overlap -> SSM",
+      "status": "NO_GO (general) / PROVED UNDER ASSUMPTIONS (restricted)",
+      "mathematical_map": "links do not determine A,H,J; even with V fixed J and KO-dim undetermined (T348,T364) Session23: Exact inverse on all spectral data impossible: links/sign operator do not determine A,H,J; T729 shows real completion is separate.",
+      "domain": "Decorated finite LGT/overlap data under listed assumptions",
+      "codomain": "Restricted SSM data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "links do not determine A,H,J; even with V fixed J and KO-dim undetermined (T348,T364)"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; PARTIAL",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [
+        "P1",
+        "P4"
+      ],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "T748: native module V gives link gauge module; reverse gets native J but lacks A and Sigma.",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T812",
+        "status_before": "NO-GO",
+        "status": "NO_GO (general) / PROVED UNDER ASSUMPTIONS (restricted)",
+        "result": "Given pi and H, A generated by pi(G); otherwise non-unique.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "Geometry",
+      "target": "Compactification",
+      "direction": "Geometry -> Compactification",
+      "status": "PROVED (map) / OPEN (principle)",
+      "mathematical_map": "c r^-k term not derived Session23: No native compactification operation or derived c*r^-k term; projection fibre criterion is only conditional.",
+      "domain": "Decorated finite Geometry data under listed assumptions",
+      "codomain": "Restricted Compactification data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "c r^-k term not derived"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T813",
+        "status_before": "OPEN",
+        "status": "PROVED (map) / OPEN (principle)",
+        "result": "KK spectrum map exists; minimisation principle OPEN.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "T834: the discrete isoperimetric selection principle is non-unique on a crystal (free polyomino minimisers 1,1,2,1,1,1,4,2 for n=1..8, EXACT_FINITE); the minimisation principle of this edge needs tie-breaking data. Status carried (OPEN)."
+    },
+    {
+      "category": "construction_layer",
+      "source": "Compactification",
+      "target": "Geometry",
+      "direction": "Compactification -> Geometry",
+      "status": "NO_GO (unique reconstruction)",
+      "mathematical_map": "inverse non-unique (not quantified) Session23: Need quantified native lost-mode data; a nontrivial sector projection has affine fibres, not an inverse.",
+      "domain": "Decorated finite Compactification data under listed assumptions",
+      "codomain": "Restricted Geometry data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "inverse non-unique (not quantified)"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T814",
+        "status_before": "OPEN",
+        "status": "NO_GO (unique reconstruction)",
+        "result": "Isospectral non-isometric examples (Milnor; Gordon-Webb-Wolpert).",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "Endpoint",
+      "target": "Geometry",
+      "direction": "Endpoint -> Geometry",
+      "status": "PROVED UNDER ASSUMPTIONS (commutative) / NO_GO (noncommutative)",
+      "mathematical_map": "- Session23: No canonical endpoint-to-geometry operation; arbitrary endpoint choice not accepted.",
+      "domain": "Decorated finite Endpoint data under listed assumptions",
+      "codomain": "Restricted Geometry data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "-"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T815",
+        "status_before": "OPEN",
+        "status": "PROVED UNDER ASSUMPTIONS (commutative) / NO_GO (noncommutative)",
+        "result": "Connes reconstruction theorem.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    },
+    {
+      "category": "construction_layer",
+      "source": "Geometry",
+      "target": "Endpoint",
+      "direction": "Geometry -> Endpoint",
+      "status": "PROVED",
+      "mathematical_map": "no canonical endpoint Session23: No canonical endpoint selector/inverse is specified; existence/uniqueness remain unproved.",
+      "domain": "Decorated finite Geometry data under listed assumptions",
+      "codomain": "Restricted Endpoint data if construction exists; not whole theory",
+      "assumptions": "Restricted/native data in prior edge plus an explicit sector, regulator, code or geometric witness as appropriate; no missing data inferred.",
+      "preserved_invariants": [
+        "no canonical endpoint"
+      ],
+      "lost_information": [
+        "No full invariant-preservation theorem; omitted sector/decorations not reconstructible in general."
+      ],
+      "inverse_status": "Reverse direction separately accounted; OPEN",
+      "injective_surjective_faithful_full_essentially_surjective": "Not claimed for full theories; partial forgetful/noninjective statements in mathematical_map and inverse_status. Category structures not supplied => faithful/full not assigned.",
+      "affected_paths": [],
+      "native_path_applicability": "No new full native layer map on any path; empty affected_paths means no proved transfer, not equivalence on all six.",
+      "preservation_audit": {
+        "spin_structure": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "orientation": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "grading": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "incidence": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "causal_order": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "operator_data": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported",
+        "module_category": "Only if explicitly in preserved_invariants; otherwise lost or NOT ESTABLISHED, never silently transported"
+      },
+      "proof_references": [
+        "TASK719_PLUS_MATHEMATICAL_RESULTS.md#t730",
+        "TASK714_PLUS_SUBSTITUTION_GRAPH.json (historical map context)"
+      ],
+      "unresolved_dependencies": [
+        "native maps and full preserved module/operator/spin data where not proved",
+        "No proof transfer beyond stated identical/restricted objects"
+      ],
+      "session24": "not advanced in Session 24; Session 23 status stands",
+      "session25": "not advanced in Session 25; Session 24 status stands",
+      "session26_note": "not advanced in Session 26; status carried",
+      "session27": {
+        "task": "T816",
+        "status_before": "OPEN",
+        "status": "PROVED",
+        "result": "Canonical spectral triple, injective up to isometry; finite endpoint not induced.",
+        "proof_reference": "TASK789_PLUS_MATHEMATICAL_RESULTS.md#directed-swaps-t795t816-22-edges"
+      },
+      "session28": "Status carried unchanged. Proposition G.1: the chi-reduction map is fibre-blind (T835.1), so composition with this edge commutes on the fibre component; the edge cannot select the fibre."
+    }
+  ],
+  "excluded": "oscillating-crystallisation branch not investigated",
+  "fixed_nu": "0.00508 +- 0.0012",
+  "CFS_is_not_CFT": true,
+  "commuting_diagrams": "No full commuting equivalence proved. CDT->CST loses spin/incidence; projector construction loses H magnitudes; labelled SJ recovers Delta only with conjugation. These losses are not inverse maps.",
+  "optional_interfaces": {
+    "RVM": "no new derived algebraic dependency",
+    "AQN": "no new derived algebraic dependency",
+    "PQ/QCD": "no new native orientation selector",
+    "DCN": "no new derived dependency",
+    "Dark-Cone": "no new derived dependency"
+  },
+  "session27_missing": [],
+  "session27_note": "22 directed edges T795-T816 audited; excluded oscillating-crystallisation swap untouched; nu fixed 0.00508+-0.0012; CFS is not CFT."
+}

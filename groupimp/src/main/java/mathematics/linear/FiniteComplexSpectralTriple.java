@@ -1,0 +1,27 @@
+package mathematics.linear;
+import mathematics.numbers.*;
+import mathematics.calculus.Polynomial;
+import mathematics.core.MathFailure;
+import java.io.Serializable;
+import java.math.BigInteger;
+import java.util.*;
+
+/** Supplied finite complex *-representation, self-adjoint D and optional even grading. No continuum heat-kernel claim. */
+public final class FiniteComplexSpectralTriple implements Serializable {
+    private static final long serialVersionUID=1L;
+    private final List<ComplexOperator> generators;
+    private final ComplexOperator dirac,grading;
+    public FiniteComplexSpectralTriple(List<ComplexOperator> generators,ComplexOperator dirac,ComplexOperator grading){this.dirac=Objects.requireNonNull(dirac);this.grading=grading;if(!dirac.selfAdjoint())throw MathFailure.invalid("Complex spectral D must be Hermitian");List<ComplexOperator> copy=new ArrayList<>(new LinkedHashSet<>(generators));if(copy.isEmpty())throw MathFailure.invalid("A represented algebra needs a supplied generator");if(copy.size()>8)throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Finite spectral representation generator limit 8");int n=dirac.matrix().rows();for(ComplexOperator a:copy)if(a.matrix().rows()!=n)throw MathFailure.invalid("Spectral representation dimensions differ");this.generators=Collections.unmodifiableList(copy);if(grading!=null){if(grading.matrix().rows()!=n||!grading.selfAdjoint()||!grading.multiply(grading).matrix().equals(ComplexRationalMatrix.identity(n)))throw MathFailure.invalid("Complex grading must be a Hermitian involution");if(!grading.multiply(dirac).add(dirac.multiply(grading)).matrix().isZero())throw MathFailure.invalid("Complex grading does not anticommute with D");for(ComplexOperator a:copy)if(!grading.commutator(a).matrix().isZero())throw MathFailure.invalid("Complex grading does not commute with the representation");}}
+    public ComplexOperator dirac(){return dirac;}
+    public boolean even(){return grading!=null;}
+    public ComplexOperator grading(){if(!even())throw MathFailure.undefined("Odd complex triple has no grading");return grading;}
+    public List<ComplexOperator> generators(){return generators;}
+    public List<ComplexOperator> commutators(){List<ComplexOperator> out=new ArrayList<>();for(ComplexOperator a:generators)out.add(dirac.commutator(a));return out;}
+    public FiniteComplexSpectralTriple withGrading(ComplexOperator gamma){return new FiniteComplexSpectralTriple(generators,dirac,gamma);}
+    public static FiniteComplexSpectralTriple fromReal(FiniteRealSpectralTriple triple){List<ComplexOperator> generators=new ArrayList<>();for(RationalOperator a:triple.generators())generators.add(ComplexOperator.real(a.matrix()));return new FiniteComplexSpectralTriple(generators,ComplexOperator.real(triple.dirac().matrix()),triple.even()?ComplexOperator.real(triple.grading().matrix()):null);}
+    public static FiniteComplexSpectralTriple fromRepresentation(ComplexOperator d,RationalTensor representation){List<Integer> shape=representation.shape();int n=d.matrix().rows();if(shape.size()!=4||shape.get(0)!=2||shape.get(2)!=n||shape.get(3)!=n||shape.get(1)<1||shape.get(1)>8)throw MathFailure.invalid("Complex representation tensor shape [2,1..8,n,n] required");List<ComplexOperator> generators=new ArrayList<>();for(int g=0;g<shape.get(1);g++){Rational[][] re=new Rational[n][n],im=new Rational[n][n];for(int i=0;i<n;i++)for(int j=0;j<n;j++){re[i][j]=representation.get(0,g,i,j);im[i][j]=representation.get(1,g,i,j);}generators.add(new ComplexOperator(new ComplexRationalMatrix(new RationalMatrix(re),new RationalMatrix(im))));}return new FiniteComplexSpectralTriple(generators,d,null);}
+    public FiniteComplexSpectralTriple evenLeftProduct(FiniteComplexSpectralTriple b){if(!even())throw MathFailure.undefined("Product convention requires an even left triple");ComplexOperator ia=ComplexOperator.real(RationalMatrix.identity(dirac.matrix().rows())),ib=ComplexOperator.real(RationalMatrix.identity(b.dirac.matrix().rows()));List<ComplexOperator> rep=new ArrayList<>();for(ComplexOperator a:generators)rep.add(ComplexOperator.tensor(a,ib));for(ComplexOperator a:b.generators)rep.add(ComplexOperator.tensor(ia,a));ComplexOperator d=ComplexOperator.tensor(dirac,ib).add(ComplexOperator.tensor(grading,b.dirac));return new FiniteComplexSpectralTriple(rep,d,b.even()?ComplexOperator.tensor(grading,b.grading):null);}
+    public Rational polynomialSpectralAction(Polynomial p){RationalComplex trace=dirac.multiply(dirac).functionalCalculus(p).matrix().trace();if(trace.imaginary.signum()!=0)throw new IllegalStateException("Real polynomial spectral action lost reality");return trace.real;}
+    public Polynomial heatTraceTaylor(int order){if(order<0||order>12)throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Finite heat Taylor order limited to 12");Rational[] coefficients=new Rational[order+1];ComplexOperator square=dirac.multiply(dirac),power=ComplexOperator.real(RationalMatrix.identity(dirac.matrix().rows()));BigInteger factorial=BigInteger.ONE;for(int k=0;k<=order;k++){if(k>0)factorial=factorial.multiply(BigInteger.valueOf(k));RationalComplex trace=power.matrix().trace();if(trace.imaginary.signum()!=0)throw new IllegalStateException("Finite heat trace lost reality");coefficients[k]=trace.real.multiply(new Rational(BigInteger.valueOf((k&1)==0?1:-1),factorial));power=power.multiply(square);}return new Polynomial(coefficients);}
+    @Override public String toString(){return "FiniteComplexTriple(A="+generators+",D="+dirac+",gamma="+grading+")";}
+}

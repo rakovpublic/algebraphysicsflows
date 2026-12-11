@@ -1,0 +1,63 @@
+{
+  "session": 29,
+  "input_head": "fa9ab29deb56befdaa261e142964fb0a15df3f40",
+  "gates_passed": "0/36",
+  "paths": {
+    "P1 CDT+DA/O": {
+      "status": "OPEN",
+      "new": [
+        "848.A NO_GO frame-free",
+        "848.C NO_GO tensorial",
+        "848.D PROVED_UNDER_ASSUMPTIONS spin (sp(1))",
+        "848.E/E' PROVED",
+        "848.F NO_GO S5/A5/S4/(S3xS2)+",
+        "848.G canonical monodromy PROVED + EXACT_FINITE",
+        "848.H PROVED_UNDER_ASSUMPTIONS S_sol",
+        "T849 NO_GO",
+        "T850/T851 PROVED_UNDER_ASSUMPTIONS S_sol"
+      ],
+      "assumptions": [
+        "S_sol or zeta in H^1(K;Z3)",
+        "C,H factors",
+        "colour-singlet axiom",
+        "spin structure (T827)",
+        "Y_C",
+        "Majorana"
+      ]
+    },
+    "P2 CST+DA/O": {
+      "status": "OPEN",
+      "new": [
+        "trivial vertex groups => functorial rho trivial (PROVED)",
+        "native CST A_hol NO_GO",
+        "S_sol transfer PROVED_UNDER_ASSUMPTIONS (decoration + spatial 4-frame + fold co-vector)"
+      ]
+    },
+    "P3 CFS+DA/O": {
+      "status": "OPEN",
+      "new": [
+        "SU(n,n)->G2 trivial (848.B)",
+        "compact coupling needs fundamental symmetry (extra data)"
+      ]
+    },
+    "P4 CDT+Two-Tier": {
+      "status": "OPEN",
+      "new": [
+        "central gamma/kappa couplings natural (exact automorphisms)",
+        "alpha-compatible S_sol: alpha=-1_V central, n alpha-odd => T837 obstruction forced (PROVED_UNDER_ASSUMPTIONS, EXACT)"
+      ]
+    },
+    "P5 CST+Two-Tier": {
+      "status": "OPEN",
+      "new": [
+        "P2 x P4 transfer: decoration needed; alpha-odd obstruction transfers under alpha-compatible soldering"
+      ]
+    },
+    "P6 CFS+Two-Tier": {
+      "status": "OPEN",
+      "new": [
+        "P3 x P4: no native spacelike selector; fundamental symmetry required"
+      ]
+    }
+  }
+}

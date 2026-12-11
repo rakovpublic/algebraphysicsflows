@@ -486,6 +486,11 @@ public class ConcreteAlgebrasTest {
         expected.put("RationalPolynomialRing",expected.get("RationalPolynomialRing")+"|[-1]|0");
         int count=0;
         for(ConcreteAlgebra<?> algebra : math.algebras()) {
+            if(AdvancedNativeTestSupport.owns(algebra)) {
+                AdvancedNativeTestSupport.exerciseBuilder(math,algebra);
+                count+=algebra.operations().size();
+                continue; // Every new registration is executed through AlgebraFlow; laws have independent focused tests.
+            }
             if(algebra==math.dixonZ2) {
                 count+=algebra.operations().size();
                 continue; // Crossed-product, idempotent, matrix and gauge operations have focused tests.
@@ -499,6 +504,10 @@ public class ConcreteAlgebrasTest {
                 continue; // Focused complete examples: DAOJointModuleExactTest, TwoTierAssociatorExactTest,
                 // FiniteSpacetimeExactTest, MandateFiniteDynamicsExactTest, CFSConstrainedExactTest,
                 // FiniteAlgebraFieldActionExactTest. Every added operation has native item/flow coverage.
+            }
+            if(algebra==math.crystalLattices || algebra==math.crystalSymmetry || algebra==math.crystalPhysics) {
+                count+=algebra.operations().size();
+                continue; // Crystallography operations: CrystallographyExactTest and CrystallographyNativeTest (every operation natively dispatched).
             }
             if(algebra==math.octonions || algebra==math.quaternions || algebra==math.twistedLattice || algebra==math.cyclotomics) {
                 count+=algebra.operations().size();
