@@ -164,6 +164,17 @@ CAMPAIGN33 = {
     "GaloisResolventAlgebra": ("QuinticGalois(Q)", "Galois groups of irreducible integral quintics by the sextic resolvent, discriminant and Frobenius cycle types, cross-checked by exact splitting fields where the field degree allows (x^5-2: F20 with 20 automorphisms)", "structures/GaloisResolvents", "Campaign33NCGaloisExactTest"),
 }
 ADVANCED.update(CAMPAIGN33)
+CAMPAIGN34 = {
+    "NonAssociativeStructureAlgebra": ("NAAlgebra(Q)", "Finite-dimensional rational algebras by sparse structure constants (dim<=160): native octonion, Dixon and Two-Tier tables, symmetric-matrix Jordan algebras; exact identity checks with violating tuples, varieties, associator counts/spans, left/middle/right nuclei, centres, derivations (n<=64), automorphism tests, generated ideals/subalgebras, quotients by verified ideals, tensor/opposite/commutator/Jordan constructions and multiplication-algebra dimensions", "representation/SparseAlgebra", "Campaign34NonAssociativeExactTest"),
+    "NonAssociativeBimoduleAlgebra": ("NABimodule(Q)", "Eilenberg bimodules (split null extension in a variety) over NAAlgebra(Q) (dim M<=128): regular and Lie modules, exact module laws with violating tuples, module associators, intertwiners/commutants, isomorphism with explicit certificates, generated submodules, quotients, annihilators, twists, direct sums, multiplication algebras, Norton irreducibility (dim<=40) with Dickson-semisimple division-commutant fallback and endomorphism type", "representation/NonAssociativeBimodule", "Campaign34NonAssociativeExactTest"),
+    "MatrixLieRepresentationAlgebra": ("MatrixLie(Q)", "Rational matrix Lie algebras (dim<=80) from generators or derivation algebras: structure constants, Killing/trace forms, exact compactness certificates with a supplied metric, centre, derived algebra, module commutant, Q-simple ideals by centroid, named compact candidates only with certificates, Casimir spectra by exact factorisation, stabilisers", "representation/MatrixLieAlgebra", "Campaign34NativeFlowExactTest"),
+    "CliffordSpinorModuleAlgebra": ("CliffordMinimalIdeal(Q)", "Certified minimal left ideals of Cl(p,q), p+q<=7, with diagonal +-1 forms: exact primitive idempotents from commuting blades, gamma matrices on S, division-algebra commutant (R/C/H), centre and split detection, regular multiplicities; reproduces the ABS table and feeds Norton irreducibility", "representation/CliffordMinimalIdeal", "Campaign34SpectralKOExactTest"),
+    "FiniteDiracModuliAlgebra": ("FiniteDiracModuli(Q(i))", "Complete exact real solution spaces of finite Dirac operators (N<=48) for a supplied *-algebra action, antiunitary J = U K and optional grading: order zero, first order, JD = eps' DJ, grading anticommutation; computed eps, eps'' and compatible KO dimensions; native Dixon nucleus data (228 + 220 = 7k^2)", "representation/FiniteDiracModuli", "Campaign34SpectralKOExactTest"),
+    "LocalBRSTCohomologyAlgebra": ("LocalBRSTComplex(Q)", "Exact local BRST cohomology H^{g,p}_w(s|d) and H(s) of x-independent Yang-Mills jet polynomials (n<=4, no antifields) by weight and direction-multidegree sectors (V<=60000) with refusal beyond the jet bound; Chevalley-Eilenberg, abelian anomaly candidates C(dA)^{n/2}, symmetrised cubic traces", "geometry/LocalBRSTCohomology", "Campaign34BRSTExactTest"),
+    "TwistedKahlerDiracAlgebra": ("TwistedKahlerDirac(Q)", "Global Z/2-twisted simplicial Kahler-Dirac operators D = delta_rho + delta_rho^* (<=1200 simplices) with supplied weights: cocycle checks, twisted Betti numbers, kernels, indices, self-adjointness, Laplacian blocks, H^1(Z/2) bases, barycentric refinement with last-vertex pullback chain-map and cohomology-isomorphism checks, Arf counts of quadratic refinements", "topology/TwistedKahlerDirac", "Campaign34GeometryInvariantExactTest"),
+    "FiniteTensorInvariantAlgebra": ("FiniteMatrixGroup(Q)", "Finite rational matrix groups (n<=8, order<=5000): exact tensor/symmetric/exterior invariants and elasticity tensors with independent Molien character counts; cubic, tetragonal and orthorhombic point groups; signed-permutation automorphisms of the native octonions with the invariant 3-form", "representation/FiniteMatrixGroup", "Campaign34GeometryInvariantExactTest"),
+}
+ADVANCED.update(CAMPAIGN34)
 OWNERS.update({owner: (entry[0], entry[1]) for owner, entry in ADVANCED.items()})
 
 INTERFACES = {
@@ -2370,6 +2381,8 @@ def record(identifier, owner, concept, paths, operation=None):
             tests += ["groupimp/src/test/java/mathematics/Campaign32NativeTestSupport.java", "groupimp/src/test/java/mathematics/Campaign32NativeFlowExactTest.java"]
         if owner in CAMPAIGN33:
             tests += ["groupimp/src/test/java/mathematics/Campaign33NativeTestSupport.java", "groupimp/src/test/java/mathematics/Campaign33NativeFlowExactTest.java"]
+        if owner in CAMPAIGN34:
+            tests += ["groupimp/src/test/java/mathematics/Campaign34NativeTestSupport.java", "groupimp/src/test/java/mathematics/Campaign34NativeFlowExactTest.java"]
         dependencies = {
             "FiniteKTheoryAlgebra": ["structures/FiniteBlockStarMap", "structures/FiniteKKClass", "linear/FiniteEvenFredholmCycle"],
             "ComplexOperatorAlgebra": ["linear/FiniteComplexSpectralTriple", "linear/FiniteComplexRealStructure", "linear/ComplexRationalMatrix"],
@@ -2397,6 +2410,14 @@ def record(identifier, owner, concept, paths, operation=None):
             "TopologicalKTheoryAlgebra": ["analytic/FredholmModules", "analytic/ToeplitzAlgebra", "analytic/Evidence"],
             "OperatorEvolutionAlgebra": ["analytic/TimeDependentEvolution", "analytic/NumberFieldMatrix", "analytic/RationalInterval"],
             "KontsevichHigherAlgebra": ["structures/PoissonElement"],
+            "NonAssociativeStructureAlgebra": ["representation/Echelon", "representation/SparseRationalSystem", "numbers/RationalDixonZ2"],
+            "NonAssociativeBimoduleAlgebra": ["representation/SparseAlgebra", "representation/DivisionAlgebraType", "representation/Echelon"],
+            "MatrixLieRepresentationAlgebra": ["representation/SparseAlgebra", "representation/NonAssociativeBimodule", "representation/Echelon"],
+            "CliffordSpinorModuleAlgebra": ["representation/SparseAlgebra", "representation/DivisionAlgebraType", "linear/RationalClifford"],
+            "FiniteDiracModuliAlgebra": ["linear/ComplexRationalMatrix", "representation/SparseAlgebra", "numbers/RationalDixonZ2"],
+            "LocalBRSTCohomologyAlgebra": ["representation/SparseRationalSystem", "representation/MatrixLieAlgebra"],
+            "TwistedKahlerDiracAlgebra": ["linear/RationalMatrix"],
+            "FiniteTensorInvariantAlgebra": ["representation/SparseRationalSystem", "representation/SparseAlgebra"],
             "VertexPresentationAlgebra": ["structures/VirasoroVerma", "structures/AffineSl2Fusion"],
             "NCCompletionAlgebra": ["structures/NCQuotientElement"],
             "GaloisResolventAlgebra": ["structures/IntegerLLL", "structures/NumberFieldElement", "numbers/PolynomialFactorization"],
@@ -2734,6 +2755,8 @@ def record(identifier, owner, concept, paths, operation=None):
             value["provenance"].update(generated_by_model="Opus 5.5", definition_source="docs/MASTER_PROMPT_32_CATEGORY_AUDIT.md")
         if owner in CAMPAIGN33:
             value["provenance"].update(generated_by_model="Opus 5.5", definition_source="docs/ANALYTIC_MATHEMATICS_CAMPAIGN_33_REPORT.md")
+        if owner in CAMPAIGN34:
+            value["provenance"].update(generated_by_model="Opus 5.5", date="2026-12-11", definition_source="docs/MATHEMATICAL_EXTENSION_CAMPAIGN_34_REPORT.md")
         value["known_limitations"].append(ADVANCED[owner][1])
         if not operation:
             value["implementation_status"] = "PARTIAL"

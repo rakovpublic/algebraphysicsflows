@@ -146,6 +146,14 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final VertexPresentationAlgebra lambdaBrackets;
     public final NCCompletionAlgebra ncCompletions;
     public final GaloisResolventAlgebra quinticGalois;
+    public final NonAssociativeStructureAlgebra naAlgebras;
+    public final NonAssociativeBimoduleAlgebra naBimodules;
+    public final MatrixLieRepresentationAlgebra matrixLie;
+    public final CliffordSpinorModuleAlgebra cliffordIdeals;
+    public final FiniteDiracModuliAlgebra diracModuli;
+    public final LocalBRSTCohomologyAlgebra localBRST;
+    public final TwistedKahlerDiracAlgebra kahlerDirac;
+    public final FiniteTensorInvariantAlgebra tensorInvariants;
     public final MathTool mathTool=new MathTool("concrete-mathematics");
     private final List<ConcreteAlgebra<?>> algebras;
     private final Map<String,OperationRegistration> operations=new LinkedHashMap<>();
@@ -310,6 +318,14 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         lambdaBrackets=new VertexPresentationAlgebra(this,lieSuperalgebras.algebra()); values.add(lambdaBrackets);
         ncCompletions=new NCCompletionAlgebra(this,ncAlgebras.algebra()); values.add(ncCompletions);
         quinticGalois=new GaloisResolventAlgebra(this); values.add(quinticGalois);
+        naAlgebras=new NonAssociativeStructureAlgebra(this); values.add(naAlgebras);
+        naBimodules=new NonAssociativeBimoduleAlgebra(this,naAlgebras); values.add(naBimodules);
+        matrixLie=new MatrixLieRepresentationAlgebra(this,naAlgebras,naBimodules); values.add(matrixLie);
+        cliffordIdeals=new CliffordSpinorModuleAlgebra(this,naAlgebras,naBimodules); values.add(cliffordIdeals);
+        diracModuli=new FiniteDiracModuliAlgebra(this); values.add(diracModuli);
+        localBRST=new LocalBRSTCohomologyAlgebra(this,matrixLie); values.add(localBRST);
+        kahlerDirac=new TwistedKahlerDiracAlgebra(this); values.add(kahlerDirac);
+        tensorInvariants=new FiniteTensorInvariantAlgebra(this); values.add(tensorInvariants);
         values.addAll(fields); algebras=Collections.unmodifiableList(values);
         for(ConcreteAlgebra<?> algebra : algebras) {
             algebra.register(mathTool);

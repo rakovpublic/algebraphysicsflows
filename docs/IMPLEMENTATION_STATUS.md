@@ -1,5 +1,9 @@
 # Implementation status
 
+## 2026-12-11 Campaign 34 / user Session 40 (non-associative representations, KO spectral data, local BRST, twisted simplicial Dirac)
+
+Input `77ff4c7`. Adds 8 builders and 159 operations; the runtime catalog is **3587 operations / 142 builders**. New carriers: `NAAlgebra(Q)`, `NABimodule(Q)`, `MatrixLie(Q)`, `CliffordMinimalIdeal(Q)`, `FiniteDiracModuli(Q(i))`, `LocalBRSTComplex(Q)`, `TwistedKahlerDirac(Q)` and `FiniteMatrixGroup(Q)`, in the new packages `mathematics.representation` and `mathematics.topology` (plus `mathematics.geometry.LocalBRSTCohomology`). All results are exact. Every item is **PARTIAL/SCOPED**; SM remains NOT_DERIVED. See [Campaign 34 report](MATHEMATICAL_EXTENSION_CAMPAIGN_34_REPORT.md).
+
 ## 2026-12-10 Campaign 33 (remaining analytic and global blockers)
 
 Input `249fec3` (Campaign 32 + review). This campaign adds 11 builders and 171 operations; the runtime catalog is **3398 operations / 134 builders**. The new carriers are `SpinAtlas(Q)`, `SuperAtlas(Q)`, `JetBicomplex(Q)`, `DiagonalSpectrum(Q)`, `Toeplitz(Q(i))`, `LaurentLoop(Q(i))`, `OperatorExponential(Q)`, `KontsevichWeights`, `LambdaBracket(Q)`, `NCCompletion(Q)` and `QuinticGalois(Q)`, in the new packages `mathematics.analytic` and `mathematics.geometry`. Results are exact, or certified enclosures with evaluated status. Every item is **PARTIAL/SCOPED**. See [Campaign 33 report](ANALYTIC_MATHEMATICS_CAMPAIGN_33_REPORT.md), which also corrects the F20 Galois blocker recorded in Campaign 32.
