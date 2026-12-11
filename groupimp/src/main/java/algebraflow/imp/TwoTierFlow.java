@@ -15,6 +15,10 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> dixonThetaFoldModuleCertificate(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-theta-fold-module-certificate");
     }
+    /** Nucleus monomials Theta L_q. Squares are read off the actual product; none is a native KO-6 Dirac. */
+    public static IAlgebraFlow<RationalMatrix> dixonNativeKo6CandidateCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-native-ko6-candidate-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> oddScalarChannels(ConcreteMathematics math,RationalMatrix descriptor,RationalMatrix potentials) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performCustomResultOperation("CCDRFinitePath.semisimple-odd-scalar-channels",potentials);
     }

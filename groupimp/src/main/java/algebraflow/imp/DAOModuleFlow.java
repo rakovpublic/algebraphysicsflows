@@ -29,6 +29,30 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> whitneyNormalizedMass(ConcreteMathematics m,RationalMatrix g,mathematics.numbers.Rational k) {
         return m.flow(m.rectangularMatrices,Collections.singletonList(g)).performCustomMemberOperation("CCDRFinitePath.whitney-normalized-mass",k);
     }
+    /** I-linear commutant involutions on the literal carrier. Central sign tuples only, when the flags say so. */
+    public static IAlgebraFlow<RationalMatrix> nativeNoncentralGradingCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-noncentral-grading-certificate");
+    }
+    /** Supplied unordered regular double; swap grading, not a native Dirac. */
+    public static IAlgebraFlow<RationalMatrix> unorderedDoubleSwapDirac(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.unordered-double-swap-dirac");
+    }
+    /** SO(3)/octahedral symmetric-tensor invariants. No native axis. */
+    public static IAlgebraFlow<RationalMatrix> gf3InvariantTensorCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gf3-invariant-tensor-certificate");
+    }
+    /** Abelian descent identity, actual d-tensors and Casimir minimizer counts. */
+    public static IAlgebraFlow<RationalMatrix> abelianDescentCasimirCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.abelian-descent-casimir-certificate");
+    }
+    /** Rational quarter-turn spin-lift sign and the CP2 index split. */
+    public static IAlgebraFlow<RationalMatrix> spinLiftPlaquetteCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.spin-lift-plaquette-certificate");
+    }
+    /** Two Euclidean 4-simplices, equal supplied volume weights. Not native CDT. */
+    public static IAlgebraFlow<RationalMatrix> whitneyTwoSimplexVertexMass(ConcreteMathematics m,RationalMatrix g) {
+        return m.flow(m.rectangularMatrices,Collections.singletonList(g)).performOneOperandOperation("CCDRFinitePath.whitney-two-simplex-vertex-mass");
+    }
     public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))
                 .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);

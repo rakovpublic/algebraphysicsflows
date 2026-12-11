@@ -515,6 +515,14 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("six-block-ce-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::sixBlockCECertificate);
         unary("dixon-theta-fold-module-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonThetaFoldModuleCertificate);
         binary("whitney-normalized-mass",math.rectangularMatrices.algebra(),math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.SimplicialCochain::whitneyNormalizedMass);
+        // Session 39 (T925.D+). Extensions of the same owners; supplied doubles and comparison metrics are not native selections.
+        unary("native-noncentral-grading-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeNoncentralGradingCertificate);
+        unary("unordered-double-swap-dirac",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::unorderedDoubleSwapDirac);
+        unary("gf3-invariant-tensor-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::gf3InvariantTensorCertificate);
+        unary("abelian-descent-casimir-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::abelianDescentCasimirCertificate);
+        unary("spin-lift-plaquette-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::spinLiftPlaquetteCertificate);
+        unary("dixon-native-ko6-candidate-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonNativeKo6CandidateCertificate);
+        unary("whitney-two-simplex-vertex-mass",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.SimplicialCochain::whitneyTwoSimplexVertexMass);
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

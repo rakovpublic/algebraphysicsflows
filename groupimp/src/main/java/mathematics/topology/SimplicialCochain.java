@@ -37,6 +37,19 @@ public final class SimplicialCochain implements Serializable {
             mass[a][b]=sum.multiply(Rational.of(fac*fac));}
         return new RationalMatrix(mass);
     }
+    /** T929. Comparison model, not a native CDT metric: two Euclidean 4-simplices with the SAME supplied positive
+     * Gram matrix, sharing the tetrahedron on vertices 0,1,2,3. Degree-zero Whitney masses are summed with equal
+     * volume weights. The second simplex uses vertices 0,1,2,3,5. Global assembly is symmetric; continuum convergence
+     * is not claimed. */
+    public static RationalMatrix whitneyTwoSimplexVertexMass(RationalMatrix gram) {
+        RationalMatrix local=whitneyNormalizedMass(gram,Rational.ZERO); int[] map={0,1,2,3,5};
+        Rational[][] assembled=new Rational[6][6]; for(Rational[] row:assembled) Arrays.fill(row,Rational.ZERO);
+        for(int a=0;a<5;a++) for(int b=0;b<5;b++) {
+            assembled[a][b]=assembled[a][b].add(local.get(a,b));
+            assembled[map[a]][map[b]]=assembled[map[a]][map[b]].add(local.get(a,b));
+        }
+        return new RationalMatrix(assembled);
+    }
     private final FiniteSimplicialComplex complex;
     private final BigInteger degree;
     private final IntegerVector coordinates;
