@@ -1,5 +1,9 @@
 # Implementation status
 
+## 2026-12-10 Campaign 33 (remaining analytic and global blockers)
+
+Input `249fec3` (Campaign 32 + review). This campaign adds 11 builders and 171 operations; the runtime catalog is **3398 operations / 134 builders**. The new carriers are `SpinAtlas(Q)`, `SuperAtlas(Q)`, `JetBicomplex(Q)`, `DiagonalSpectrum(Q)`, `Toeplitz(Q(i))`, `LaurentLoop(Q(i))`, `OperatorExponential(Q)`, `KontsevichWeights`, `LambdaBracket(Q)`, `NCCompletion(Q)` and `QuinticGalois(Q)`, in the new packages `mathematics.analytic` and `mathematics.geometry`. Results are exact, or certified enclosures with evaluated status. Every item is **PARTIAL/SCOPED**. See [Campaign 33 report](ANALYTIC_MATHEMATICS_CAMPAIGN_33_REPORT.md), which also corrects the F20 Galois blocker recorded in Campaign 32.
+
 ## 2026-12-10 Campaign 32 (32-category master prompt)
 
 Input `fe985c8` (31 + 31b). 14 additive builders, 356 additional operations (pass 1: 12/283; pass 2: 2/73), runtime **3227 operations / 123 builders**. Generic constructors: Lie superalgebras with a Chevalley–Eilenberg DGA, semi-free DGAs and morphisms, super-representations, finite Hopf algebras, number fields/Galois, multiplicity-free fusion categories, NC Groebner–Shirshov quotients, polynomial Poisson/Kontsevich order 2, Jordan algebras and rational quadratic spaces; pass 2: Pin/Spin recognition and spinor norms, Clifford Brauer invariants, root systems A–G with Weyl/Freudenthal/U_v(n⁺), generated matrix algebras with Wedderburn data and exact spectral decomposition, integral bases and Galois permutation groups, automatic Koszul–Tate. 80 new focused test methods. Blocked and not-attempted items are listed in §6 of the audit. Status: PARTIALLY_IMPLEMENTED / MACHINE_TESTED_WITHIN_DECLARED_SCOPE / HUMAN_UNREVIEWED / FORMALLY_UNVERIFIED. The per-category matrix is in [MASTER_PROMPT_32_CATEGORY_AUDIT.md](MASTER_PROMPT_32_CATEGORY_AUDIT.md).

@@ -135,6 +135,17 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final QuadraticSpaceAlgebra quadraticSpaces;
     public final RootSystemAlgebra rootSystems;
     public final MatrixAlgebraAlgebra matrixAlgebras;
+    public final SpinGeometryAlgebra spinAtlases;
+    public final SuperAtlasAlgebra superAtlases;
+    public final JetBicomplexAlgebra jetBicomplexes;
+    public final AnalyticOperatorAlgebra analyticSpectra;
+    public final OperatorAlgebraCStarAlgebra toeplitz;
+    public final TopologicalKTheoryAlgebra laurentLoops;
+    public final OperatorEvolutionAlgebra operatorExponentials;
+    public final KontsevichHigherAlgebra kontsevichWeights;
+    public final VertexPresentationAlgebra lambdaBrackets;
+    public final NCCompletionAlgebra ncCompletions;
+    public final GaloisResolventAlgebra quinticGalois;
     public final MathTool mathTool=new MathTool("concrete-mathematics");
     private final List<ConcreteAlgebra<?>> algebras;
     private final Map<String,OperationRegistration> operations=new LinkedHashMap<>();
@@ -288,6 +299,17 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         quadraticSpaces=new QuadraticSpaceAlgebra(this); values.add(quadraticSpaces);
         rootSystems=new RootSystemAlgebra(this,lieSuperalgebras.algebra(),ncAlgebras.algebra()); values.add(rootSystems);
         matrixAlgebras=new MatrixAlgebraAlgebra(this); values.add(matrixAlgebras);
+        spinAtlases=new SpinGeometryAlgebra(this); values.add(spinAtlases);
+        superAtlases=new SuperAtlasAlgebra(this); values.add(superAtlases);
+        jetBicomplexes=new JetBicomplexAlgebra(this,lieSuperalgebras.algebra()); values.add(jetBicomplexes);
+        analyticSpectra=new AnalyticOperatorAlgebra(this,spinAtlases.algebra()); values.add(analyticSpectra);
+        toeplitz=new OperatorAlgebraCStarAlgebra(this); values.add(toeplitz);
+        laurentLoops=new TopologicalKTheoryAlgebra(this); values.add(laurentLoops);
+        operatorExponentials=new OperatorEvolutionAlgebra(this); values.add(operatorExponentials);
+        kontsevichWeights=new KontsevichHigherAlgebra(this,poissonAlgebras.algebra()); values.add(kontsevichWeights);
+        lambdaBrackets=new VertexPresentationAlgebra(this,lieSuperalgebras.algebra()); values.add(lambdaBrackets);
+        ncCompletions=new NCCompletionAlgebra(this,ncAlgebras.algebra()); values.add(ncCompletions);
+        quinticGalois=new GaloisResolventAlgebra(this); values.add(quinticGalois);
         values.addAll(fields); algebras=Collections.unmodifiableList(values);
         for(ConcreteAlgebra<?> algebra : algebras) {
             algebra.register(mathTool);

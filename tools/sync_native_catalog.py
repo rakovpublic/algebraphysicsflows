@@ -150,6 +150,20 @@ CAMPAIGN32 = {
     "QuadraticSpaceAlgebra": ("QuadraticSpace(Q)", "Rational quadratic spaces with arbitrary symmetric Gram matrices (n<=12); certified congruence diagonalisation, reflections, signature/discriminant, Hilbert symbols and Hasse invariants at all places, Hasse-Minkowski isometry and isotropy, bridge to Clifford(Q,diag); reflection factorisation (<=2n) and spinor norms of isometries, versors, Clifford/Pin/Spin recognition of arbitrary Clifford elements (n<=8), local Brauer invariants and splitting of Cl/Cl_0", "structures/QuadraticSpaceElement", "Campaign32QuadraticFormExactTest"),
 }
 ADVANCED.update(CAMPAIGN32)
+CAMPAIGN33 = {
+    "SpinGeometryAlgebra": ("SpinAtlas(Q)", "Rational atlases of Riemannian spin manifolds (dimension<=4) with exact coordinate/metric/frame cocycles, Clifford spin lifts with twisted-adjoint and sign-cocycle checks, Levi-Civita and spin connections, curvature, chart-local Dirac operators with covariance and Lichnerowicz checks, Seeley-DeWitt heat densities a0,a2,a4 and integrated coefficients for radial conformal charts; round S^2, flat tori with all spin structures, negative controls", "geometry/SpinDirac", "Campaign33SpinGeometryExactTest"),
+    "SuperAtlasAlgebra": ("SuperAtlas(Q)", "Atlases of supermanifolds R^{p|q} (q<=6) glued by superfunction coordinate changes with rational body coefficients; inverse and cocycle checks, Berezinians with the left-derivative Jacobian d_{x_i} y_j and Berezinian cocycle/inverse checks, section gluing; P^{1|1}, P^{1|2} and a broken control", "geometry/SuperAtlas", "Campaign33SuperJetExactTest"),
+    "JetBicomplexAlgebra": ("JetBicomplex(Q)", "Graded jet algebras of a gauge field with ghosts on R^n (n<=3, jet order<=3, gauge dimension<=8): total derivatives, d_H, d_V, BRST s with exact square-zero/anticommutation checks, Euler-Lagrange operator, Russian formula, Chern-Simons forms and full descent; abelian and su(2)/sl2 structures with a wrong-sign control", "geometry/JetBicomplex", "Campaign33SuperJetExactTest"),
+    "AnalyticOperatorAlgebra": ("DiagonalSpectrum(Q)", "Explicit diagonal spectra {m+a with polynomial multiplicity}: exact zeta values at non-positive integers and poles via Hurwitz/Bernoulli, exact heat expansions, certified heat-trace and flat-torus enclosures with two independent routes, two-point Connes distance and certified rational-function optimisation; no general elliptic operators", "analytic/SpectralAnalysis", "Campaign33SpectralExactTest"),
+    "OperatorAlgebraCStarAlgebra": ("Toeplitz(Q(i))", "Toeplitz *-algebra words c S^m S^{*n} over Q(i) with exact products, adjoints, compact ideal, symbol map and vacuum state; finite-dimensional GNS constructions, C*-identity norm audits, Bratteli diagrams and AF traces in number fields", "analytic/ToeplitzAlgebra", "Campaign33OperatorKTheoryExactTest"),
+    "TopologicalKTheoryAlgebra": ("LaurentLoop(Q(i))", "Matrix Laurent loops over Q(i): exact winding numbers by Sturm/Rouche certificates, Toeplitz indices, odd Fredholm-module index pairings with additivity and degenerate controls, the Toeplitz six-term sequence; loops vanishing on the circle are refused", "analytic/LaurentLoop", "Campaign33OperatorKTheoryExactTest"),
+    "OperatorEvolutionAlgebra": ("OperatorExponential(Q)", "exp(-itH) for rational H (n<=8) via Jordan-Chevalley and number-field spectral projections with exact Schrodinger/group-law/unitarity checks, certified rational evaluation, formal series, time-dependent Magnus terms against Dyson with convergence status", "analytic/SymbolicOperatorExponential", "Campaign33EvolutionExactTest"),
+    "KontsevichHigherAlgebra": ("KontsevichWeights", "Universal Kontsevich weight system through hbar^3 solved from associativity on training structures (rank/nullity reported) and validated on unseen polynomial Poisson structures and against Moyal; weights are not the Kontsevich integrals", "structures/KontsevichGraphs", "Campaign33KontsevichVertexExactTest"),
+    "VertexPresentationAlgebra": ("LambdaBracket(Q)", "Lie conformal algebras by lambda-brackets with exact skew-symmetry and Jacobi checks, mode commutators, Virasoro/Heisenberg/affine presentations; Virasoro Verma Gram matrices, Kac determinants, singular vectors and simple-quotient characters to level<=8; sl2 Verlinde and Kac-Walton fusion", "structures/LambdaBracketAlgebra", "Campaign33KontsevichVertexExactTest"),
+    "NCCompletionAlgebra": ("NCCompletion(Q)", "Resumable budgeted Groebner-Shirshov completions with statuses COMPLETE_WITH_CERTIFICATE, INCOMPLETE_BUDGET, UNRESOLVED_CRITICAL_PAIR and INVALID_PRESENTATION; normal forms, Hilbert functions, Anick/Euler checks and candidate-basis verification", "structures/NCCompletion", "Campaign33NCGaloisExactTest"),
+    "GaloisResolventAlgebra": ("QuinticGalois(Q)", "Galois groups of irreducible integral quintics by the sextic resolvent, discriminant and Frobenius cycle types, cross-checked by exact splitting fields where the field degree allows (x^5-2: F20 with 20 automorphisms)", "structures/GaloisResolvents", "Campaign33NCGaloisExactTest"),
+}
+ADVANCED.update(CAMPAIGN33)
 OWNERS.update({owner: (entry[0], entry[1]) for owner, entry in ADVANCED.items()})
 
 INTERFACES = {
@@ -2354,6 +2368,8 @@ def record(identifier, owner, concept, paths, operation=None):
             tests += ["groupimp/src/test/java/mathematics/ContinuationNativeTestSupport.java", "groupimp/src/test/java/mathematics/ContinuationIntegrityExactTest.java"]
         if owner in CAMPAIGN32:
             tests += ["groupimp/src/test/java/mathematics/Campaign32NativeTestSupport.java", "groupimp/src/test/java/mathematics/Campaign32NativeFlowExactTest.java"]
+        if owner in CAMPAIGN33:
+            tests += ["groupimp/src/test/java/mathematics/Campaign33NativeTestSupport.java", "groupimp/src/test/java/mathematics/Campaign33NativeFlowExactTest.java"]
         dependencies = {
             "FiniteKTheoryAlgebra": ["structures/FiniteBlockStarMap", "structures/FiniteKKClass", "linear/FiniteEvenFredholmCycle"],
             "ComplexOperatorAlgebra": ["linear/FiniteComplexSpectralTriple", "linear/FiniteComplexRealStructure", "linear/ComplexRationalMatrix"],
@@ -2373,6 +2389,17 @@ def record(identifier, owner, concept, paths, operation=None):
             "QuadraticSpaceAlgebra": ["linear/RationalClifford", "structures/NumberFieldElement", "structures/OrthogonalGroupTools"],
             "RootSystemAlgebra": ["structures/LieSuperElement", "structures/NCQuotientElement"],
             "MatrixAlgebraAlgebra": ["structures/MatrixAlgebraElement", "structures/ExactLinear", "numbers/PolynomialFactorization"],
+            "SpinGeometryAlgebra": ["geometry/ChartAtlas", "geometry/RationalFunction", "geometry/CliffordFunction", "geometry/FormalDifferentialOperator", "geometry/GeometryExamples"],
+            "SuperAtlasAlgebra": ["geometry/GrassmannFunction", "geometry/RationalFunction"],
+            "JetBicomplexAlgebra": ["structures/LieSuperElement", "structures/SemiFreeDGA"],
+            "AnalyticOperatorAlgebra": ["analytic/RationalInterval", "analytic/Evidence", "analytic/MathStatus"],
+            "OperatorAlgebraCStarAlgebra": ["analytic/OperatorAlgebras", "structures/NumberFieldElement"],
+            "TopologicalKTheoryAlgebra": ["analytic/FredholmModules", "analytic/ToeplitzAlgebra", "analytic/Evidence"],
+            "OperatorEvolutionAlgebra": ["analytic/TimeDependentEvolution", "analytic/NumberFieldMatrix", "analytic/RationalInterval"],
+            "KontsevichHigherAlgebra": ["structures/PoissonElement"],
+            "VertexPresentationAlgebra": ["structures/VirasoroVerma", "structures/AffineSl2Fusion"],
+            "NCCompletionAlgebra": ["structures/NCQuotientElement"],
+            "GaloisResolventAlgebra": ["structures/IntegerLLL", "structures/NumberFieldElement", "numbers/PolynomialFactorization"],
         }
         paths += ["groupimp/src/main/java/mathematics/"+p+".java" for p in dependencies.get(owner, [])]
         if owner in ("TruncatedHeisenbergAlgebra", "PointedBraidedAlgebra", "RationalQuadraticField", "TruncatedMoyalAlgebra", "AlbertJordanAlgebra"):
@@ -2705,6 +2732,8 @@ def record(identifier, owner, concept, paths, operation=None):
         value["provenance"].update(implemented_by="Academia Co-scientist", generated_by_model="GPT-6.1 Sol", date="2026-12-10", definition_source="docs/ADVANCED_MATHEMATICS.md")
         if owner in CAMPAIGN32:
             value["provenance"].update(generated_by_model="Opus 5.5", definition_source="docs/MASTER_PROMPT_32_CATEGORY_AUDIT.md")
+        if owner in CAMPAIGN33:
+            value["provenance"].update(generated_by_model="Opus 5.5", definition_source="docs/ANALYTIC_MATHEMATICS_CAMPAIGN_33_REPORT.md")
         value["known_limitations"].append(ADVANCED[owner][1])
         if not operation:
             value["implementation_status"] = "PARTIAL"

@@ -254,7 +254,9 @@ Also new: A1 ↔ Clifford via `QuadraticSpace(Q).clifford-image`, with a certifi
 
 Pass 2 (the request “implement all that has no blockers”) added `OrthogonalGroupTools`, `NumberFieldArithmetic`, `RootSystem`, `MatrixAlgebraStructure`, Tate killing in `SemiFreeDGA`, and the two builders above. What remains falls into two groups.
 
-**BLOCKED_WITH_EXACT_REASON** (these cannot be done in this exact-finite architecture without a new foundation):
+> **Update (Campaign 33, input `249fec3`):** every row of the table below now has a scoped implementation with a carrier, native operations and independent oracles. See [ANALYTIC_MATHEMATICS_CAMPAIGN_33_REPORT.md](ANALYTIC_MATHEMATICS_CAMPAIGN_33_REPORT.md) for the status matrix and what remains out of scope in each. The table is kept as the Campaign 32 record, with the Galois row corrected.
+
+**BLOCKED_WITH_EXACT_REASON** at the end of Campaign 32 (as then assessed):
 
 | Item | Exact reason |
 |---|---|
@@ -268,7 +270,7 @@ Pass 2 (the request “implement all that has no blockers”) added `OrthogonalG
 | G5 analytic K₁/KK beyond finite blocks | For finite semisimple algebras K₁ is the units modulo commutators (not analytic K₁); KK of non-finite C*-algebras needs analytic Fredholm theory. |
 | G8 general vertex operator algebras | Infinite-dimensional graded objects with infinitely many modes; only truncations are representable. |
 | NC Gröbner completion in general | Termination is undecidable; it is bounded by design. |
-| Galois groups with splitting degree >24 | Factorisation over K is bounded by deg·[K:Q] ≤24, a resource bound rather than a conceptual one, but raising it needs a faster factoriser over number fields (for example, modular/LLL). |
+| Galois groups such as x⁵−2 (F20) — **corrected** | The original entry said "splitting degree >24", which was wrong: x⁵−2 has splitting degree 20. The real cause was the factorisation bound deg(p)·[K:Q] ≤ 24 in `NumberFieldElement.factorOver`, which fails at the last splitting step (3·20 = 60). This is a resource bound, not a conceptual one. Campaign 33 builds the F20 splitting field directly and identifies quintic groups by resolvents (`QuinticGalois(Q)`). |
 
 **Feasible but NOT_ATTEMPTED** (no blocker known; left for a later campaign and stated so that no one assumes they exist): solving pentagon/hexagon equations (needs a commutative Gröbner engine); fusion categories with multiplicity; Kac classification and Cartan data of basic classical Lie superalgebras; Woronowicz quotient first-order calculi and bimodule connections (E2); L∞/A∞ ∞-morphisms and homotopy transfer/Massey products (D1, G7); negative and periodic cyclic homology HC⁻/HP (G6); explicit minimal spinor ideals; matrix realisations of B_n (needs a larger supermatrix bound) and exceptional Lie algebras; the full U_q(g) Hopf algebra with Lusztig braid-group actions; Drinfeld centres; eigenvectors over number fields.
 
