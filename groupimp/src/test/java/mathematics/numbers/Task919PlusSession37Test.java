@@ -39,11 +39,11 @@ public class Task919PlusSession37Test {
         assertEquals(Rational.ZERO,a.get(1,4));       // J_S not order-zero on A
         assertNotEquals(Rational.ZERO,a.get(3,7));    // first-order witness nonzero
     }
-    @Test public void gf3AxisIsEquivariantlyUnselectable() {
+    @Test public void gf3HasNoGloballyFixedInvariantLine() {
         ConcreteMathematics m=new ConcreteMathematics();
         for(int eps:new int[]{-1,1}) {
             RationalMatrix a=get(DAOModuleFlow.gf3AxisStabilizerCertificate(m,v(eps)));
-            row(a,0,6,3,1,1,1,1,eps,3);               // so(4), stabiliser dim 3, commutant = scalars, irreducible, generic orbit rank 3
+            row(a,0,6,3,1,1,1,1,eps,3);               // so(4), stabiliser dim 3, commutant = scalars; span{x,g.x} rank 3, tangent orbit rank 2
             assertEquals(Rational.of(-2),a.get(1,0));   // so(3) Casimir = -2 I
             assertEquals(Rational.of(1,2),a.get(1,1));  // n^e_1 self-dual component along Omega_0
             assertEquals(Rational.of(1,2),a.get(1,4));  // n^e_2 along Omega_1

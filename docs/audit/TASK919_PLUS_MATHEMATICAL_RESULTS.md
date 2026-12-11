@@ -1,5 +1,7 @@
 # Session 37 — T919–T928 mathematical results
 
+> Session38 correction (2026-12-11): this is committed historical Session37 work from b17c5c0, now in f71d2e8; do not reapply. T920 is corrected substantively below. The source certificate uses external complexification, not the native I-polarised carrier. See TASK925_PLUS_MATHEMATICAL_RESULTS.md for the independent audit and stronger central-grading no-go.
+
 **Standard Model: NOT_DERIVED. P1–P6: OPEN. Physical gates: 0/36.**
 
 All results below are exact finite computations over Q (or over the stated real/complex
@@ -60,7 +62,9 @@ order-zero condition is
 ```
 [π(a), Jπ(b)J^{-1}] = 0      for all a,b ∈ A.
 ```
-It forces `Jπ(A)J^{-1} ⊆ π(A)′`. Since `J` is a linear bijection, `dim Jπ(A)J^{-1} = dim A`.
+It forces `Jπ(A)J^{-1} ⊆ π(A)′`. On the faithful **external complexification** `M_C=M tensor_R C` and `A_C`,
+anti-linear conjugation preserves complex dimensions, so `dim_C Jπ(A_C)J^{-1}=494`.
+This is not the native 32-complex-dimensional I-polarisation (see Session 38).
 
 **Theorem (no-go).** For every `U`, `dim A = 494 > 18 = dim A′`. Hence no antiunitary
 `J` satisfies order zero on the literal T911 carrier with the full native algebra `A`.
@@ -120,7 +124,8 @@ and `rank(D_cl : H_+ → H_-) = 20`.
 [D_cl, I] ≠ 0,
 [[D_cl, 1⊗su3_0], su3_0⊗1] ≠ 0   (128 nonzero entries).
 ```
-The first-order failure is exactly what the order-zero no-go predicts.
+The first-order failure is an independently checked witness; an order-zero no-go by
+itself does not imply that any particular nested commutator is nonzero.
 
 *Proof.* All statements are exact matrix identities on 64×64 rational matrices. ∎
 
@@ -131,7 +136,7 @@ The first-order failure is exactly what the order-zero no-go predicts.
 * The first-order condition of T911.4 is therefore settled **negatively** on this
   carrier. No `D_F` exists there.
 * A genuine `D_F` requires a different Hilbert space: a doubled carrier that carries the
-  opposite algebra, or an algebra restricted to a full matrix factor. This is a new
+  opposite algebra, or a separately declared algebra restriction. Identical doubling still fails; Session38 also proves the inherited central-grading obstruction. This is a new
   problem, **T925**.
 * This is a no-go, not a physical result. It does not say the Standard Model is
   unreachable; it says the present 64-dimensional separate-slot representation is too
@@ -139,9 +144,9 @@ The first-order failure is exactly what the order-zero no-go predicts.
 
 ---
 
-## T920 — GF3 axis selection is equivariantly impossible
+## T920 — No globally fixed GF3 axis from the fold stabilizer (corrected Session 38)
 
-**Status: PROVEN (no-go), sharpening T910/T913. Exact + machine tested.**
+**Status: PROVEN at the fixed-line scope; the stronger equivariant-map assertion in the original Session 37 text is FALSIFIED (Session 38, 2026-12-11).**
 
 Let `so(4)` act on `V = R⁴`, let `n = e_0`, and let `so(3) = Stab(so(4), n)`
 (`dim = 3`). The stabiliser acts on `Λ²_ε` (dimension 3).
@@ -157,18 +162,21 @@ sphere,
 for both `ε = ±1`. Consequently:
 
 1. The representation is irreducible, so there is **no invariant line**.
-2. Every `so(3)`-equivariant *linear* map `Λ²_ε → Λ²_ε` is a scalar. Every
-   `so(3)`-equivariant map from the sphere `S(Λ²_ε)` to the set of lines
-   `P(Λ²_ε)` is constant, because `so(3)` acts transitively on the sphere; since no
-   invariant line exists, there is no equivariant choice of a preferred axis, linear or
-   non-linear.
+2. Every equivariant *linear endomorphism* is scalar. However, `f(x)=R x` is a
+   **nonconstant SO(3)-equivariant map** from the sphere to projective space:
+   `f(gx)=g f(x)`. Transitivity does not imply constancy. An equivariant map
+   `SO(3)/SO(2) -> RP²` is determined by an SO(2)-fixed line; only the polar axis is
+   fixed, so projectivisation is the unique such map. This requires a supplied vector
+   on the domain sphere, which `(V,g,orientation,n)` alone does not select.
 3. A transverse vector `t ∈ V` (independent of `n`) selects the line `n ∧ t`. In the
    `Ω^ε`-basis its self-dual components are `(1/2)e_a` for `t = e_a` (`a = 1,2,3`).
    But `t` is **not** native data (T910), so this does not select a native axis.
 
-**Corollary.** GF3 remains OPEN, but not because a proof was missing: no native
-equivariant selection can exist. Any resolution must supply an additional datum (a
-transverse vector, a preferred `Ω_a`, or a new axiom). This is **T926**.
+**Corrected corollary.** GF3 remains OPEN. The tuple `(V,g,orientation,n)` alone has
+SO(3) isotropy and no fixed projective axis. A supplied transverse line permits an
+equivariant construction; richer CDT/refinement data require their own isotropy audit
+(T926). No no-go for all enriched native data is claimed. The reported rank 3 is the
+span of `{x, so(3)x}`, not the tangent-orbit rank (which is 2).
 
 ---
 
@@ -260,7 +268,7 @@ Dirac, and determine whether the fold image admits a KO-6 real structure.
 | Task | Path | Statement | Status |
 |---|---|---|---|
 | T919 | P1 | No real structure / finite Dirac on the literal T911 carrier | PROVEN no-go, exact |
-| T920 | P1 | GF3 axis cannot be selected equivariantly | PROVEN no-go, exact |
+| T920 | P1 | No globally fixed axis; projectivisation is nonconstant equivariant | PROVEN at corrected scope |
 | T921 | P2/P5 | Finite graded index of `D_cl` is 0, kernel 12+12 | EXACT_FINITE (scoped) |
 | T922 | P3/P6 | Mirror commutes with swap; no-go is mirror-invariant | PROVEN (small) |
 | T923 | anomaly | Anomaly map factors through `C⁶`; T913 unchanged | structural, exact |

@@ -1,0 +1,126 @@
+{
+  "session": 38,
+  "record_time_utc": "2026-12-11T17:28:37.212226+00:00",
+  "tested_HEAD": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
+  "committed_tree": "09d4c40a489f5c8ad49e14227003207381ca3bf4",
+  "tested_working_tree": "intentional uncommitted Session38 changes; no new Git tree object asserted",
+  "clean_checkout_before_work": true,
+  "working_tree_clean_after_work": false,
+  "source_manifest": "TASK925_PLUS_SOURCE_MANIFEST.json",
+  "source_files": 955,
+  "source_aggregate_sha256": "16fc7927316228c1b02981a97f435853665e6b9fef5d61ac2c0497c76c44c9ec",
+  "source_hash_matches": 955,
+  "source_hash_mismatches": [],
+  "environment": {
+    "toolchain": "openjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)\nOpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)\nApache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)\nMaven home: /tmp/ccdr-java-toolchain/maven\nJava version: 17.0.21.1, vendor: Eclipse Adoptium, runtime: /tmp/ccdr-java-toolchain/jdk\nDefault locale: en, platform encoding: UTF-8\nOS name: \"linux\", version: \"6.12.119-fly\", arch: \"amd64\", family: \"unix\"\nPython 3.14.4\nLinux cos-p-sp-6f2f3ad70a04 6.12.119-fly #1 SMP PREEMPT_DYNAMIC Wed Nov 25 20:10:41 UTC 2026 x86_64 GNU/Linux\n",
+    "libraries": {
+      "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+      "platform": "Linux-6.12.119-fly-x86_64-with-glibc2.43",
+      "numpy": "2.5.5",
+      "sympy": "1.14.0",
+      "scipy": "1.18.1"
+    },
+    "jdk_home_at_execution": "/tmp/ccdr-java-toolchain/jdk",
+    "maven_home_at_execution": "/tmp/ccdr-java-toolchain/maven",
+    "java_source_target": "1.8",
+    "dependency_installations": "NONE"
+  },
+  "maven": {
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "exit_code": 0,
+    "result": "PASS",
+    "full_test_count": 1944,
+    "test_xml": {
+      "suites": 266,
+      "tests": 1944,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "invalid_xml": []
+    },
+    "test_xml_scope": "complete final suite",
+    "log": "retry-final-maven.log"
+  },
+  "python": {
+    "command": "python -m unittest discover -s tools -p \"test_*.py\"",
+    "exit_code": 0,
+    "full_test_count": 442,
+    "reported_seconds": 1504.12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "result": "PASS",
+    "log": "retry-final-python.log",
+    "summary_present": true,
+    "tail": "..........................................................................................................................................................................................................................................................................................................................................................................................................................................................\n----------------------------------------------------------------------\nRan 442 tests in 1504.120s\n\nOK\n"
+  },
+  "checks": {
+    "sync_native_catalog": {
+      "command": "python tools/sync_native_catalog.py --check",
+      "exit_code": 0,
+      "log": "retry-final-sync_native_catalog.log"
+    },
+    "coverage": {
+      "command": "python tools/coverage.py --check",
+      "exit_code": 0,
+      "log": "retry-final-coverage.log"
+    },
+    "continuation_native_probe": {
+      "command": "python tools/continuation_native_probe.py --check",
+      "exit_code": 0,
+      "log": "retry-final-continuation_native_probe.log"
+    },
+    "diff": {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "log": "retry-final-diff.log"
+    }
+  },
+  "new_targeted_tests": {
+    "JUnit": {
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "evidence": "targeted2.log"
+    },
+    "independent_Python": {
+      "tests": 10,
+      "result": "OK",
+      "exit_code": 0,
+      "evidence": "independent-final.log"
+    }
+  },
+  "status": "PASSED_LOCAL_FINAL_SOURCES",
+  "committed_tree_baseline_status": "INCOMPLETE_COMMITTED_TREE_VERIFICATION_INFRASTRUCTURE_INTERRUPTION",
+  "committed_tree_baseline_record": "TASK919_PLUS_COMMITTED_TREE_VERIFICATION.json",
+  "interrupted_earlier_attempts": {
+    "baseline_maven_exit": null,
+    "first_final_maven_exit": null,
+    "first_final_python_known_stale_fixture": 143,
+    "second_final_python_interrupted_exit": 135,
+    "cause": "Workspace/sandbox infrastructure interruption; final2-python recorded135 without completion summary. No full Maven success inferred; retry-final logs are authoritative for final sources."
+  },
+  "official_generated_counts": {
+    "operations": 3417,
+    "builders": 134,
+    "scoped_concepts": 3958,
+    "domains": 191,
+    "extension_proposals": 9
+  },
+  "source_manifest_reconciliation": {
+    "historical_scope_files": 953,
+    "raw_matches": 6,
+    "raw_mismatches": 947,
+    "newline_only_mismatches": 947,
+    "unexplained_content_mismatches": 0,
+    "missing": 0,
+    "extra": 0
+  },
+  "GitHub_CI": "NOT_RUN; see TASK925_PLUS_CI_EVIDENCE.json; local results are not remote CI",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T925.D"
+}

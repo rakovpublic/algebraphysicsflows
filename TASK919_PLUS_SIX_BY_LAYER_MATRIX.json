@@ -1,5 +1,6 @@
 {
  "session": 37,
+ "session38_current_correction": "Session37 executed on b17c5c0, output committed in f71d2e8; historical output wording retained; do not reapply. T920 corrected to fixed-line scope. Current layer status is in TASK925_PLUS_SIX_BY_LAYER_MATRIX.json.",
  "date": "2026-12-11",
  "input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
  "output": "additive uncommitted Session37 work on top of committed Session36 (b17c5c0); no commit/push/ancestry change",
@@ -44,7 +45,7 @@
    "session36_index_generations": "index -1,-2,-3 topology dependent; three generations compatible only, unsupported",
    "session37_real_structure": "T919 NO-GO: dim A=494 > dim A'=18, so order zero admits no antiunitary J on M=E(x)E; J_C and J_S fail concretely; no finite Dirac D_F on the literal carrier",
    "session37_spin_dirac": "canonical soldered D_cl self-adjoint, Gamma-odd, D_cl^2(D_cl^2-4)(D_cl^2-16)=0, rank 40, kernel 24; not a Dirac operator ([D,I]!=0, first order fails)",
-   "session37_colour": "T920: Stab(so(4),n)=so(3) acts irreducibly on Lambda^2_eps (commutant=scalars); no equivariant axis; GF3 OPEN with a no-go",
+   "session37_colour": "T920: Stab(so(4),n)=so(3) acts irreducibly on Lambda^2_eps (commutant=scalars); no globally invariant fixed axis; x->R x is nonconstant equivariant with a supplied input; native GF3 OPEN (Session38 correction)",
    "session37_index_generations": "T921: finite graded index of D_cl is 0, kernel split 12+12; no native inner product / continuum / triangulation sum",
    "session37_transfer_status": "the T919 obstruction is algebraic and transfer-invariant; the doubled-carrier repair is T925 (OPEN)"
   },

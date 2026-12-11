@@ -1,0 +1,91 @@
+{
+  "session": 38,
+  "date": "2026-12-11",
+  "input_head": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
+  "input_tree": "09d4c40a489f5c8ad49e14227003207381ca3bf4",
+  "parent": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session38 changes; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T925.D",
+  "paths": [
+    {
+      "path": "P1",
+      "name": "CDT–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T925",
+        "T926",
+        "T929",
+        "T930"
+      ],
+      "concrete_progress": "Central-grading nonzero-Dirac no-go and minimal repeated KO6 m12; regular alternative classified; corrected GF3 isotropy and local Whitney data.",
+      "remaining": "Native noncentral represented grading/Dirac selection, native anisotropy, global metric/refinement convergence.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P2",
+      "name": "CST–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T927",
+        "T929",
+        "T930",
+        "T931"
+      ],
+      "concrete_progress": "Orientation-decorated category and index exchange obstruction; local positive-metric mass/adjoint conditional; CE theorem independent of foundation.",
+      "remaining": "Native orientation/metric/normal and functorial4-slice/refinement not selected.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P3",
+      "name": "CFS–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T927",
+        "T933"
+      ],
+      "concrete_progress": "Actual six projectors mirror-fixed; invariant candidates not uniquely selected.",
+      "remaining": "A genuinely variational CFS invariant or KO/module selector beyond mirror.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P4",
+      "name": "CDT–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T928"
+      ],
+      "concrete_progress": "Actual Theta automorphism, nuclear fold real module, strict full regular/compressed fold obstruction.",
+      "remaining": "Native stable acting algebra, grading, KO6 opposite action and finite Dirac.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P5",
+      "name": "CST–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T927",
+        "T931",
+        "T932"
+      ],
+      "concrete_progress": "Independent actual Dixon alpha fold-exchange automorphism; nuclear-module equivalence.",
+      "remaining": "Geometric reflection identification and native orientation/connection; NO DA/O-index transfer.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P6",
+      "name": "CFS–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T927",
+        "T934"
+      ],
+      "concrete_progress": "Explicit nuclear Theta-twisted mirror equivalence, composition identity.",
+      "remaining": "General stable nonassociative/acting-operator module and KO6 Dirac, selection rather than preservation.",
+      "gate_passes": 0
+    }
+  ]
+}

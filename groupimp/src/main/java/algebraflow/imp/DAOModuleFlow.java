@@ -11,6 +11,24 @@ import java.util.List;
 /** Typed entry point delegating execution entirely to the existing AlgebraFlow engine. */
 public final class DAOModuleFlow {
     private DAOModuleFlow() { }
+    /** External complexification; repeated multiplicity inequality is necessary only. */
+    public static IAlgebraFlow<RationalMatrix> nativeSpectralBimoduleCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-spectral-bimodule-certificate");
+    }
+    /** Projectivisation of supplied input, not a native axis selector. */
+    public static IAlgebraFlow<RationalMatrix> gf3ProjectiveLine(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gf3-projective-line");
+    }
+    public static IAlgebraFlow<RationalMatrix> regularKO6Dirac(ConcreteMathematics m,RationalMatrix x) {
+        return m.flow(m.rectangularMatrices,Collections.singletonList(x)).performOneOperandOperation("CCDRFinitePath.regular-ko6-dirac");
+    }
+    /** Trivial block coefficient module, not local BV descent. */
+    public static IAlgebraFlow<RationalMatrix> sixBlockCECertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.six-block-ce-certificate");
+    }
+    public static IAlgebraFlow<RationalMatrix> whitneyNormalizedMass(ConcreteMathematics m,RationalMatrix g,mathematics.numbers.Rational k) {
+        return m.flow(m.rectangularMatrices,Collections.singletonList(g)).performCustomMemberOperation("CCDRFinitePath.whitney-normalized-mass",k);
+    }
     public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))
                 .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);

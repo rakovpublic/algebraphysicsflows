@@ -1,0 +1,62 @@
+{
+  "session": 38,
+  "date": "2026-12-11",
+  "input_head": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
+  "input_tree": "09d4c40a489f5c8ad49e14227003207381ca3bf4",
+  "parent": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session38 changes; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T925.D",
+  "integrations": [
+    {
+      "area": "finite real operator *-algebras / Wedderburn",
+      "status": "PROVEN",
+      "owner": "FiniteAlgebraFieldAction",
+      "scope": "actual native finite algebra and external complexification"
+    },
+    {
+      "area": "KO6 regular spectral bimodules / first order",
+      "status": "PROVEN_UNDER_ASSUMPTIONS",
+      "owner": "FiniteDiracSpectralAction",
+      "scope": "chosen regular enlargement/copy grading; not physical selection"
+    },
+    {
+      "area": "homogeneous space isotropy / crystal invariant theory",
+      "status": "PROVEN",
+      "owner": "FiniteAlgebraFieldAction + independent controls",
+      "scope": "fixed-line obstruction, input-dependent projectivisation, finite proper rotation groups"
+    },
+    {
+      "area": "CE and Kunneth",
+      "status": "PROVEN",
+      "owner": "LieSuperElement.Structure.chevalleyEilenberg / SemiFreeDGA",
+      "scope": "complete low-degree exterior complex; trivial coefficient module; no local4D BV claim"
+    },
+    {
+      "area": "integral character lattice / Smith normal form",
+      "status": "PROVEN",
+      "owner": "existing independent anomaly reconstruction + sympy exact SNF",
+      "scope": "finite representation kernel only, not global anomaly"
+    },
+    {
+      "area": "nonassociative crossed-product modules",
+      "status": "PARTIAL",
+      "owner": "RationalDixonZ2 / FiniteAlgebraFieldAction",
+      "scope": "actual product, nuclear module, not an associative replacement"
+    },
+    {
+      "area": "Whitney finite elements",
+      "status": "PARTIAL",
+      "owner": "SimplicialCochain",
+      "scope": "local normalized positive mass; global native metric/convergence missing"
+    }
+  ],
+  "effort_allocation": {
+    "P1": "dominant research/implementation: algebra decomposition, complex conventions, central grading, integer minimality, full regular Dirac classification, selector and Whitney work (at least40% of mathematical work)",
+    "crystallography": "limited structural substream, approximately10% of mathematical investigation, not instrumented wall-clock accounting",
+    "other_paths": "independent nuclear-module/reflection/mirror and decorated-index work; no automatic P1 transfer"
+  }
+}

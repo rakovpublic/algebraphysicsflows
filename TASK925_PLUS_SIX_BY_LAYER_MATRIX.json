@@ -1,0 +1,484 @@
+{
+  "session": 38,
+  "date": "2026-12-11",
+  "input_head": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
+  "input_tree": "09d4c40a489f5c8ad49e14227003207381ca3bf4",
+  "parent": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session38 changes; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T925.D",
+  "layers": [
+    "native_geometry",
+    "represented_product_and_involution",
+    "carrier_and_module",
+    "chirality_and_real_structure",
+    "finite_Dirac",
+    "anomaly_and_CE",
+    "discrete_index",
+    "continuum_and_refinement"
+  ],
+  "paths": [
+    {
+      "path": "P1",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "scope": "Native noncentral represented grading/Dirac selection, native anisotropy, global metric/refinement convergence.",
+          "task_references": [
+            "T925",
+            "T926",
+            "T929",
+            "T930"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T925",
+            "T926",
+            "T929",
+            "T930"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "scope": "Central-grading nonzero-Dirac no-go and minimal repeated KO6 m12; regular alternative classified; corrected GF3 isotropy and local Whitney data.",
+          "task_references": [
+            "T925",
+            "T926",
+            "T929",
+            "T930"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "scope": "Central-grading nonzero-Dirac no-go and minimal repeated KO6 m12; regular alternative classified; corrected GF3 isotropy and local Whitney data.",
+          "task_references": [
+            "T925",
+            "T926",
+            "T929",
+            "T930"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "PARTIAL",
+          "scope": "Central-grading nonzero-Dirac no-go and minimal repeated KO6 m12; regular alternative classified; corrected GF3 isotropy and local Whitney data.",
+          "task_references": [
+            "T925",
+            "T926",
+            "T929",
+            "T930"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T925",
+            "T926",
+            "T929",
+            "T930"
+          ]
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T925",
+            "T926",
+            "T929",
+            "T930"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "scope": "Native noncentral represented grading/Dirac selection, native anisotropy, global metric/refinement convergence.",
+          "task_references": [
+            "T925",
+            "T926",
+            "T929",
+            "T930"
+          ]
+        }
+      },
+      "physical_layer_gates_passed": 0
+    },
+    {
+      "path": "P2",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "scope": "Native orientation/metric/normal and functorial4-slice/refinement not selected.",
+          "task_references": [
+            "T927",
+            "T929",
+            "T930",
+            "T931"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T929",
+            "T930",
+            "T931"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "scope": "Orientation-decorated category and index exchange obstruction; local positive-metric mass/adjoint conditional; CE theorem independent of foundation.",
+          "task_references": [
+            "T927",
+            "T929",
+            "T930",
+            "T931"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "scope": "Orientation-decorated category and index exchange obstruction; local positive-metric mass/adjoint conditional; CE theorem independent of foundation.",
+          "task_references": [
+            "T927",
+            "T929",
+            "T930",
+            "T931"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "PARTIAL",
+          "scope": "Orientation-decorated category and index exchange obstruction; local positive-metric mass/adjoint conditional; CE theorem independent of foundation.",
+          "task_references": [
+            "T927",
+            "T929",
+            "T930",
+            "T931"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T929",
+            "T930",
+            "T931"
+          ]
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T929",
+            "T930",
+            "T931"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "scope": "Native orientation/metric/normal and functorial4-slice/refinement not selected.",
+          "task_references": [
+            "T927",
+            "T929",
+            "T930",
+            "T931"
+          ]
+        }
+      },
+      "physical_layer_gates_passed": 0
+    },
+    {
+      "path": "P3",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "scope": "A genuinely variational CFS invariant or KO/module selector beyond mirror.",
+          "task_references": [
+            "T927",
+            "T933"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T933"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "scope": "Actual six projectors mirror-fixed; invariant candidates not uniquely selected.",
+          "task_references": [
+            "T927",
+            "T933"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "scope": "Actual six projectors mirror-fixed; invariant candidates not uniquely selected.",
+          "task_references": [
+            "T927",
+            "T933"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "PARTIAL",
+          "scope": "Actual six projectors mirror-fixed; invariant candidates not uniquely selected.",
+          "task_references": [
+            "T927",
+            "T933"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T933"
+          ]
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T933"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "scope": "A genuinely variational CFS invariant or KO/module selector beyond mirror.",
+          "task_references": [
+            "T927",
+            "T933"
+          ]
+        }
+      },
+      "physical_layer_gates_passed": 0
+    },
+    {
+      "path": "P4",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "scope": "Native stable acting algebra, grading, KO6 opposite action and finite Dirac.",
+          "task_references": [
+            "T928"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T928"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "scope": "Actual Theta automorphism, nuclear fold real module, strict full regular/compressed fold obstruction.",
+          "task_references": [
+            "T928"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "scope": "Actual Theta automorphism, nuclear fold real module, strict full regular/compressed fold obstruction.",
+          "task_references": [
+            "T928"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "PARTIAL",
+          "scope": "Actual Theta automorphism, nuclear fold real module, strict full regular/compressed fold obstruction.",
+          "task_references": [
+            "T928"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T928"
+          ]
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T928"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "scope": "Native stable acting algebra, grading, KO6 opposite action and finite Dirac.",
+          "task_references": [
+            "T928"
+          ]
+        }
+      },
+      "physical_layer_gates_passed": 0
+    },
+    {
+      "path": "P5",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "scope": "Geometric reflection identification and native orientation/connection; NO DA/O-index transfer.",
+          "task_references": [
+            "T927",
+            "T931",
+            "T932"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T931",
+            "T932"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "scope": "Independent actual Dixon alpha fold-exchange automorphism; nuclear-module equivalence.",
+          "task_references": [
+            "T927",
+            "T931",
+            "T932"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "scope": "Independent actual Dixon alpha fold-exchange automorphism; nuclear-module equivalence.",
+          "task_references": [
+            "T927",
+            "T931",
+            "T932"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "PARTIAL",
+          "scope": "Independent actual Dixon alpha fold-exchange automorphism; nuclear-module equivalence.",
+          "task_references": [
+            "T927",
+            "T931",
+            "T932"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T931",
+            "T932"
+          ]
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T931",
+            "T932"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "scope": "Geometric reflection identification and native orientation/connection; NO DA/O-index transfer.",
+          "task_references": [
+            "T927",
+            "T931",
+            "T932"
+          ]
+        }
+      },
+      "physical_layer_gates_passed": 0
+    },
+    {
+      "path": "P6",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "scope": "General stable nonassociative/acting-operator module and KO6 Dirac, selection rather than preservation.",
+          "task_references": [
+            "T927",
+            "T934"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T934"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "scope": "Explicit nuclear Theta-twisted mirror equivalence, composition identity.",
+          "task_references": [
+            "T927",
+            "T934"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "scope": "Explicit nuclear Theta-twisted mirror equivalence, composition identity.",
+          "task_references": [
+            "T927",
+            "T934"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "PARTIAL",
+          "scope": "Explicit nuclear Theta-twisted mirror equivalence, composition identity.",
+          "task_references": [
+            "T927",
+            "T934"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T934"
+          ]
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "scope": "Use only the path-specific tasks and explicit hypotheses; no automatic transfer from P1.",
+          "task_references": [
+            "T927",
+            "T934"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "scope": "General stable nonassociative/acting-operator module and KO6 Dirac, selection rather than preservation.",
+          "task_references": [
+            "T927",
+            "T934"
+          ]
+        }
+      },
+      "physical_layer_gates_passed": 0
+    }
+  ],
+  "warning": "Research-layer partial status is NOT a physical gate; original physical gate criteria unchanged."
+}

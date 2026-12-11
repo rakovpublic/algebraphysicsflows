@@ -23,6 +23,24 @@ public final class FiniteDiracSpectralAction implements Serializable {
     private FiniteDiracSpectralAction(RationalMatrix gamma,RationalMatrix realStructure,RationalMatrix dirac,RationalMatrix higgsDirection,RationalMatrix sampleFluctuation,Rational quarticNumerator,Rational quadraticNumerator){
         this.gamma=gamma;this.realStructure=realStructure;this.dirac=dirac;this.higgsDirection=higgsDirection;this.sampleFluctuation=sampleFluctuation;this.quarticNumerator=quarticNumerator;this.quadraticNumerator=quadraticNumerator;
     }
+    /** T925: complete KO-6 Dirac family on H=M_n(C) (+) M_n(C), left regular action,
+     * Gamma=(1,-1), J(x,y)=(-y*,x*). Input [Re X | Im X] (n by 2n, 1<=n<=12).
+     * D_X=[[0,ad_X],[ad_X*,0]], represented as [Re D,-Im D;Im D,Re D].
+     * All solutions on this specified regular bimodule have this form; X modulo complex scalars.
+     * Nonzero parameters are SUPPLIED, not selected by native data. Direct sums implement the nine native factors.
+     * See TASK925_PLUS_MATHEMATICAL_RESULTS.md for classification and unitary quotient. */
+    public static RationalMatrix regularKO6Dirac(RationalMatrix x) {
+        int n=x.rows(); if(n<1||n>12||x.columns()!=2*n) throw mathematics.core.MathFailure.invalid("Supply n by 2n [Re X|Im X], 1<=n<=12");
+        int q=n*n,h=2*q; Rational[][] d=new Rational[2*h][2*h];for(Rational[] r:d) Arrays.fill(r,Rational.ZERO);
+        for(int a=0;a<n;a++) for(int b=0;b<n;b++) for(int c=0;c<n;c++) for(int e=0;e<n;e++) {
+            int r=a*n+b,k=c*n+e;
+            Rational re=(b==e?x.get(a,c):Rational.ZERO).subtract(a==c?x.get(e,b):Rational.ZERO);
+            Rational im=(b==e?x.get(a,n+c):Rational.ZERO).subtract(a==c?x.get(e,n+b):Rational.ZERO);
+            d[r][q+k]=re;d[r][h+q+k]=im.negate();d[h+r][q+k]=im;d[h+r][h+q+k]=re;
+            d[q+k][r]=re;d[q+k][h+r]=im;d[h+q+k][r]=im.negate();d[h+q+k][h+r]=re;
+        }
+        return new RationalMatrix(d);
+    }
     public static FiniteDiracSpectralAction model(){return MODEL;}
     public RationalMatrix gamma(){return gamma;}
     public RationalMatrix realStructure(){return realStructure;}

@@ -1,5 +1,11 @@
 # Session 37 — source and provenance audit (T919+)
 
+> **Current-state correction, 2026-12-11 (Session38).** Historical Session37 execution used b17c5c0 and produced an uncommitted change set. That output is now committed in f71d2e89122a9eb00750d9d2cf1b52ce505733b2 (tree 09d4c40a489f5c8ad49e14227003207381ca3bf4; parent b17c5c0be40411ed4ba3c8ca393d837323f44e37), unsigned, author/committer Your Name <you@example.com>, message upd. Git time is 2026-12-11T17:22:23+02:00 = 15:22:23Z. The table below names the DIFFERENT parent commit b17c5c0; its 15:53:05+02:00 = 13:53:05Z timestamp agrees exactly with that parent's Git object. Thus the two times are different commits, not conflicting timestamps for one commit. Historical descriptions below remain execution-time evidence; do not reapply Session37. Session38 began with a clean checkout and leaves intentional uncommitted changes.
+>
+> Raw committed-byte audit: 953 paths, 6 exact historical-hash matches, 947 mismatches, all 947 explained exactly by CRLF versus LF. No source-content mismatch after newline normalization; no missing/extra scoped path. The original manifest is preserved. TASK919_PLUS_COMMITTED_TREE_SOURCE_MANIFEST.json hashes git cat-file blob bytes and lists every discrepancy. It does not prove the historical tests ran. The missing historical final verification summary is NOT fabricated; TASK919_PLUS_COMMITTED_TREE_VERIFICATION.json records the new clean committed-tree rerun and logs/XML.
+>
+> Mathematical correction: T920 proves no globally fixed invariant line from the fold tuple, not impossibility of input-dependent equivariant maps. x -> R x is a nonconstant equivariant counterexample; the old stronger claim is FALSIFIED. The rank3 control measures span{x,g.x}; orbit tangent dimension is2. T921 is finite only; T922 is mirror compatibility, not KO selection; T923 is trace factorisation, not a BV complex.
+
 ## 1. Repository resolution
 
 Session 37 ran in the isolated worktree `F:\git\algebraphysicsflows\s37`, detached at the

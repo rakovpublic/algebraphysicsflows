@@ -346,7 +346,7 @@ for eps in (1, -1):
     check("eps=%d so(3) Casimir=-2I" % eps, eq(cas, scal(eye(3), F(-2))))
     v = [F(1), F(2), F(3)]
     orb = [v] + [[sum(r[i][j] * v[j] for j in range(3)) for i in range(3)] for r in rep]
-    check("eps=%d generic orbit rank 3 (whole sphere)" % eps, rank(orb, 3) == 3)
+    check("eps=%d span of vector and orbit tangents has rank 3 (sphere orbit tangent dimension 2)" % eps, rank(orb, 3) == 3)
     for a in (1, 2, 3):
         w2 = zeros(4, 4)
         w2[0][a] = F(1)

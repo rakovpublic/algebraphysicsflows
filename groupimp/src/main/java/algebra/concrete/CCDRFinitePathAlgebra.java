@@ -509,6 +509,12 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         // Session 37 (T919 real structure and finite-Dirac obstruction on the T911 carrier; P1)
         unary("real-structure-dirac-nogo-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::realStructureDiracNoGoCertificate);
         unary("gf3-axis-stabilizer-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::gf3AxisStabilizerCertificate);
+        unary("native-spectral-bimodule-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::nativeSpectralBimoduleCertificate);
+        unary("gf3-projective-line",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::gf3ProjectiveLine);
+        unary("regular-ko6-dirac",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.numbers.FiniteDiracSpectralAction::regularKO6Dirac);
+        unary("six-block-ce-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::sixBlockCECertificate);
+        unary("dixon-theta-fold-module-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonThetaFoldModuleCertificate);
+        binary("whitney-normalized-mass",math.rectangularMatrices.algebra(),math.rationals.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.SimplicialCochain::whitneyNormalizedMass);
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

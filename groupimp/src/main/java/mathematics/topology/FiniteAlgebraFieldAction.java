@@ -6856,14 +6856,15 @@ public final class FiniteAlgebraFieldAction implements Serializable {
             {Rational.of(rankPlus),Rational.of(kerPlus),Rational.of(kerMinus),Rational.of(kerPlus-kerMinus),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
     }
     /** T920 (DA/O, P1; sharpens T910/T913 GF3): the fold stabiliser so(3)=Stab(so(4),n) acts on Lambda^2_eps by the adjoint
-     * (irreducible) representation. Input [eps]. Its commutant on Lambda^2_eps is exactly the scalars, so no equivariant linear
-     * or non-linear (orbit) selection of an axis exists; the orbit of a generic vector is the whole 2-sphere (rank 3).
+     * (irreducible) representation. Input [eps]. Its commutant on Lambda^2_eps is exactly the scalars, so no globally FIXED
+     * invariant line exists. Projectivisation x -> R x IS nonconstant and equivariant when x is supplied.
+     * The returned rank 3 is span{x,g.x}, NOT orbit tangent dimension (which is 2 on the sphere).
      * A transverse vector t selects the line n ^ t, whose self-dual components are (1/2)e_a, but t is not native data.
      * Rows (8 columns):
      * 0: [dim so(4), dim Stab(so(4),n), dim commutant on Lambda^2_eps, flag(irreducible), flag(no invariant line), flag(Casimir scalar), eps, generic-orbit rank];
      * 1: [Casimir constant, n^e_1 along Omega_0, 0, 0, n^e_2 along Omega_1, 0, 0, 0];
      * 2: [n^e_3 along Omega_2, flag(commutant = scalars), 0,0,0,0,0,0].
-     * The native GF3 axis remains OPEN; the theorem is a no-go for equivariant selection. */
+     * Native GF3 remains OPEN; this excludes a fixed axis from (V,g,orientation,n) alone, not input-dependent equivariant maps. */
     public static RationalMatrix gf3AxisStabilizerCertificate(RationalVector in) {
         if(in.dimension()!=1) throw MathFailure.invalid("Supply [eps]"); int eps=s36Sign(in.get(0),"eps");
         Rational[][][] om=s30Omega(eps); Rational q=Rational.of(1,4);
@@ -6886,5 +6887,104 @@ public final class FiniteAlgebraFieldAction implements Serializable {
             {Rational.of(6),Rational.of(stab.size()),Rational.of(comm),flag(comm==1),flag(comm==1),flag(scalar),Rational.of(eps),Rational.of(orbit)},
             {cval,co[0],Rational.ZERO,Rational.ZERO,co[1],Rational.ZERO,Rational.ZERO,Rational.ZERO},
             {co[2],flag(comm==1),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
+
+    /** T925. External complexification of the literal 64-real carrier, NOT the 32-complex I-polarisation.
+     * Input [eps,s,m], 1<=m<=10000. Rows 0: factor/commutant dimensions and transpose closure;
+     * 1: [494,18*m*m,dimension-inequality,6,m,64*m,9,0];
+     * 2: [regular doubled dimension=988,complex Dirac parameters=485,real parameters=970,centre=9,0,0,0,0];
+     * next 9 rows [simple block size, literal multiplicity, repeated multiplicity,block dimension,0,0,0,0].
+     * Row 12 [minimal repeated multiplicity with inherited grading and KO6=12,explicit N valid,nonzero first-order D possible=0,dim H at m=12,dim H+,dim H-,0,0].
+     * Stronger obstruction: Gamma=pi(z) for a central involution z. KO6 and first order with (z,z) force -4D=0.
+     * Inequality true is NECESSARY ONLY. Complex bimodules have multiplicity matrix N>=0; J requires symmetric N.
+     * On repeated carriers: sum_j N_ij n_j = m*r_i; KO-6 additionally splits chirality as in the proof. */
+    public static RationalMatrix nativeSpectralBimoduleCertificate(RationalVector in) {
+        if(in.dimension()!=3) throw MathFailure.invalid("Supply [eps,s,m]");
+        int eps=s36Sign(in.get(0),"eps"),s=s36Sign(in.get(1),"s");
+        Rational mm=in.get(2); if(!mm.denominator().equals(java.math.BigInteger.ONE)||mm.signum()<=0||mm.compareTo(Rational.of(10000))>0) throw MathFailure.invalid("integer multiplicity 1..10000");
+        int m=mm.numerator().intValue(); S36Carrier c=s36Carrier(eps,s);
+        List<RationalMatrix> gs=new ArrayList<>(c.d); gs.addAll(c.db);
+        List<RationalMatrix> b1=s37Closure(gs,8,128),b2=s37Closure(c.su3,8,128);
+        boolean star=true; for(RationalMatrix x:gs) star&=x.transpose().equals(x.scale(Rational.of(-1)));
+        for(RationalMatrix x:c.su3) star&=x.transpose().equals(x.scale(Rational.of(-1)));
+        // B1 preserves 1+3+4. Its full dimension 1+9+16 proves equality with these matrix blocks.
+        boolean block=true; for(RationalMatrix x:b1) for(int i=0;i<8;i++) for(int j=0;j<8;j++)
+            if((i==0?0:i<4?1:2)!=(j==0?0:j<4?1:2)) block&=x.get(i,j).signum()==0;
+        // B2 fixes span{1,n}, is complex linear on its orthogonal six-space, and acts by the same scalar on both fixed lines.
+        for(RationalMatrix x:b2) { block&=x.get(0,0).equals(x.get(4,4));
+            for(int i=0;i<8;i++) if(i!=0&&i!=4) { block&=x.get(0,i).signum()==0&&x.get(4,i).signum()==0&&x.get(i,0).signum()==0&&x.get(i,4).signum()==0; }
+            block&=x.get(0,4).signum()==0&&x.get(4,0).signum()==0&&s36Comm(x,c.ln); }
+        int ca=s26Commutant(b1,8).size()*s26Commutant(b2,8).size();
+        if(!star||!block||b1.size()!=26||b2.size()!=19||ca!=18) throw MathFailure.undefined("native factor decomposition failed");
+        Rational[][] out=s30Z(13,8);
+        out[0]=new Rational[]{Rational.of(26),Rational.of(3),Rational.of(19),Rational.of(6),flag(star),flag(block),Rational.of(eps),Rational.of(s)};
+        out[1]=new Rational[]{Rational.of(494),Rational.of(18L*m*m),flag(18L*m*m>=494),Rational.of(6),Rational.of(m),Rational.of(64L*m),Rational.of(9),Rational.ZERO};
+        out[2]=new Rational[]{Rational.of(988),Rational.of(485),Rational.of(970),Rational.of(9),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO};
+        int k=3; for(int a:new int[]{1,3,4}) for(int j=0;j<3;j++) { int n=a*(j==0?1:3),r=j==0?2:1;
+            out[k][0]=Rational.of(n);out[k][1]=Rational.of(r);out[k][2]=Rational.of((long)m*r);out[k][3]=Rational.of(n*n);k++; }
+        // Exact bipartite KO6 bimodule at m=12: N_ij=N_ji, signs are opposite across every occupied edge.
+        int[] dims={1,3,3,3,9,9,4,12,12},mult={2,1,1,2,1,1,2,1,1};int[][] N=new int[9][9];
+        int[][] edges={{0,6,6},{3,6,6},{1,7,1},{4,7,1},{2,8,1},{5,8,1}};
+        for(int[] e:edges)N[e[0]][e[1]]=N[e[1]][e[0]]=e[2];
+        boolean valid=true;for(int i=0;i<9;i++){int sum=0;for(int j=0;j<9;j++){sum+=N[i][j]*dims[j];if(N[i][j]!=0)valid&=(i<6)!=(j<6);}valid&=sum==12*mult[i];}
+        if(!valid)throw MathFailure.undefined("minimal KO6 bimodule witness failed");
+        out[12]=new Rational[]{Rational.of(12),flag(valid),Rational.ZERO,Rational.of(768),Rational.of(384),Rational.of(384),Rational.ZERO,Rational.ZERO};
+        return new RationalMatrix(out);
+    }
+    /** T920/T926. Orthogonal projector onto the line spanned by SUPPLIED nonzero x in R^3.
+     * P(gx)=g P(x) g^T for orthogonal g; nonconstant, so the old stronger T920 assertion is false.
+     * This operation does not select x from native geometry. */
+    public static RationalMatrix gf3ProjectiveLine(RationalVector x) {
+        if(x.dimension()!=3||x.dot(x).signum()==0) throw MathFailure.invalid("nonzero transverse three-vector required");
+        Rational[][] p=s30Z(3,3); for(int i=0;i<3;i++) for(int j=0;j<3;j++) p[i][j]=x.get(i).multiply(x.get(j)).divide(x.dot(x));
+        return new RationalMatrix(p);
+    }
+    private static mathematics.structures.SemiFreeDGA s38CE(List<RationalMatrix> gens) {
+        int n=gens.size();Rational[][] cols=s30Z(64,n);for(int j=0;j<n;j++)for(int a=0;a<8;a++)for(int b=0;b<8;b++)cols[8*a+b][j]=gens.get(j).get(a,b);
+        RationalMatrix basis=new RationalMatrix(cols);if(basis.rank()!=n)throw MathFailure.undefined("dependent gauge generators");
+        Rational[] constants=new Rational[n*n*n];Arrays.fill(constants,Rational.ZERO);
+        for(int i=0;i<n;i++)for(int j=0;j<n;j++){RationalMatrix bracket=s36Mul(gens.get(i),gens.get(j)).subtract(s36Mul(gens.get(j),gens.get(i)));Rational[] rhs=new Rational[64];
+            for(int a=0;a<8;a++)for(int b=0;b<8;b++)rhs[8*a+b]=bracket.get(a,b);
+            mathematics.linear.RationalAffineSpace solution=basis.solve(new RationalVector(rhs));if(solution.isEmpty())throw MathFailure.undefined("gauge span not bracket closed");
+            for(int k=0;k<n;k++)constants[(k*n+i)*n+j]=solution.particular().get(k);}
+        // Construct from actual brackets, avoiding RationalSuperMatrix's unrelated size-four representation cap.
+        return new mathematics.structures.LieSuperElement.Structure(new int[n],new RationalTensor(new int[]{n,n,n},constants)).chevalleyEilenberg();
+    }
+    /** T927. Exact low CE cohomology with TRIVIAL coefficient module span{P_k}; NOT the fermion representation.
+     * Input [eps,mode] (0 GF1, 1 GF1+, 2 maximal centre). Central gauge dimension 1,1,6 respectively.
+     * Uses the existing CE/SemiFreeDGA owner separately on the actual native simple factors; Kunneth gives the full low-degree result.
+     * Rows 0 [dim g,dim semisimple,dim centre,H0,H1,H2,Der(C^6)=0,mode];
+     * 1 [dim C0,dim C1,dim C2,rank d0,rank d1,rank d2,1,eps];
+     * 2 [H0(su2),H1(su2),H2(su2),H0(su3),H1(su3),H2(su3),H1(dbar),H2(dbar)].
+     * No local BRST H^(1,4), global anomaly, or torsion computation is claimed. */
+    public static RationalMatrix sixBlockCECertificate(RationalVector in) {
+        if(in.dimension()!=2) throw MathFailure.invalid("Supply [eps,mode]"); int eps=s36Sign(in.get(0),"eps");
+        Rational md=in.get(1); if(!(md.equals(Rational.ZERO)||md.equals(Rational.ONE)||md.equals(Rational.of(2)))) throw MathFailure.invalid("mode 0..2");
+        int mode=md.numerator().intValue(); S36Carrier c=s36Carrier(eps,1);
+        mathematics.structures.SemiFreeDGA d=s38CE(c.d),su=s38CE(c.su3),db=s38CE(c.db);
+        int[] h=new int[8]; for(int k=0;k<3;k++) {h[k]=d.cohomologyDimension(k,k);h[3+k]=su.cohomologyDimension(k,k);}
+        h[6]=db.cohomologyDimension(1,1);h[7]=db.cohomologyDimension(2,2);
+        if(!Arrays.equals(h,new int[]{1,0,0,1,0,0,0,0})) throw MathFailure.undefined("simple-factor CE control failed");
+        int z=mode==2?6:1,ss=mode==0?11:14,g=ss+z,h1=6*z,h2=3*z*(z-1),c2=3*g*(g-1);
+        Rational[][] o=s30Z(3,8); o[0]=new Rational[]{Rational.of(g),Rational.of(ss),Rational.of(z),Rational.of(6),Rational.of(h1),Rational.of(h2),Rational.ZERO,Rational.of(mode)};
+        o[1]=new Rational[]{Rational.of(6),Rational.of(6*g),Rational.of(c2),Rational.ZERO,Rational.of(6*ss),Rational.of(c2-6*ss-h2),Rational.ONE,Rational.of(eps)};
+        for(int i=0;i<8;i++) o[2][i]=Rational.of(h[i]); return new RationalMatrix(o);
+    }
+    /** T928/T932/T934. Actual nonassociative W product, sign-map tests on ALL 128^2 basis pairs.
+     * Input [s]. Row 0: [Theta multiplicative,Theta anti-multiplicative,Theta^2=1,Theta antilinear,Theta fixes p,alpha exchanges p,alpha commutes Theta,s].
+     * Row 1: [fold dim_R,alpha preserves fold,Theta KO6,full regular W left action preserves fold,compressed strict action multiplicative,Theta nucleus-module intertwiner,1,0].
+     * Failures refer only to the full left-regular/strict-compression category and inherited alpha grading.
+     * Theta is an antilinear automorphism, not an anti-map; its restriction intertwines the Theta-twisted nucleus module. */
+    public static RationalMatrix dixonThetaFoldModuleCertificate(RationalVector in) {
+        if(in.dimension()!=1) throw MathFailure.invalid("Supply [s]");int s=s36Sign(in.get(0),"s"); int[][] t=s27ProductTable();int n=128;
+        int[] th=new int[n],al=new int[n]; for(int b=0;b<2;b++) for(int q=0;q<4;q++) for(int o=0;o<8;o++) for(int p=0;p<2;p++) {
+            int k=s27Real(b,q,o,p);al[k]=o>=4?-1:1;th[k]=al[k]*(p==1?-1:1); }
+        boolean aut=true,anti=true;for(int a=0;a<n;a++) for(int b=0;b<n;b++) {int v=t[a][b],w=t[b][a];aut&=th[Math.abs(v)-1]==th[a]*th[b];anti&=v*th[Math.abs(v)-1]==w*th[a]*th[b];}
+        RationalMatrix T=s28Diag(th),A=s28Diag(al),id=RationalMatrix.identity(n),le=s34M(s31Left(t,s27Real(0,0,4,1))),P=id.add(le.scale(Rational.of(s))).scale(Rational.of(1,2));
+        RationalMatrix li=s34M(s31Left(t,1)),lx=s34M(s31Left(t,s27Real(0,0,1,0))),compressed=s36Mul(s36Mul(P,lx),P);
+        boolean intertwine=true;for(int q=0;q<4;q++) {RationalMatrix lh=s34M(s31Left(t,s27Real(0,q,0,0)));intertwine&=s36Comm(lh,P)&&s36Comm(T,lh);}
+        return new RationalMatrix(new Rational[][]{
+            {flag(aut),flag(anti),flag(s36Mul(T,T).equals(id)),flag(s36Mul(T,li).equals(s36Mul(li,T).scale(Rational.of(-1)))),flag(s36Comm(T,P)),flag(s36Mul(s36Mul(A,P),A).equals(id.subtract(P))),flag(s36Comm(A,T)),Rational.of(s)},
+            {Rational.of(P.rank()),flag(s36Comm(A,P)),flag(s36Mul(T,T).equals(id.scale(Rational.of(-1)))),flag(s36Comm(lx,P)),flag(s36Mul(compressed,compressed).equals(P.scale(Rational.of(-1)))),flag(intertwine),Rational.ONE,Rational.ZERO}});
     }
 }

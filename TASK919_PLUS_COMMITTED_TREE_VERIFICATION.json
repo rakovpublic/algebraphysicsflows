@@ -1,0 +1,79 @@
+{
+  "session": 38,
+  "record_scope": "NEW Session38 verification attempt of exact committed Session37 tree; NOT recovered historical Session37 working-tree verification",
+  "tested_commit": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
+  "tested_tree": "09d4c40a489f5c8ad49e14227003207381ca3bf4",
+  "checkout_clean_before": true,
+  "checkout_clean_after": true,
+  "source_manifest": "TASK919_PLUS_COMMITTED_TREE_SOURCE_MANIFEST.json",
+  "historical_final_worktree_verification": "NOT_RECOVERED; original missing summary is not fabricated",
+  "environment": {
+    "toolchain": "openjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)\nOpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)\nApache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)\nMaven home: /tmp/ccdr-java-toolchain/maven\nJava version: 17.0.21.1, vendor: Eclipse Adoptium, runtime: /tmp/ccdr-java-toolchain/jdk\nDefault locale: en, platform encoding: UTF-8\nOS name: \"linux\", version: \"6.12.119-fly\", arch: \"amd64\", family: \"unix\"\nPython 3.14.4\nLinux cos-p-sp-6f2f3ad70a04 6.12.119-fly #1 SMP PREEMPT_DYNAMIC Wed Nov 25 20:10:41 UTC 2026 x86_64 GNU/Linux\n",
+    "libraries": {
+      "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+      "platform": "Linux-6.12.119-fly-x86_64-with-glibc2.43",
+      "numpy": "2.5.5",
+      "sympy": "1.14.0",
+      "scipy": "1.18.1"
+    },
+    "jdk_home_at_execution": "/tmp/ccdr-java-toolchain/jdk",
+    "maven_home_at_execution": "/tmp/ccdr-java-toolchain/maven",
+    "java_source_target": "1.8",
+    "dependency_installations": "NONE"
+  },
+  "maven": {
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "exit_code": null,
+    "full_result": "INTERRUPTED_INFRASTRUCTURE_RESTART",
+    "full_test_count": null,
+    "completed_XML_counts_NOT_full_suite_total": {
+      "suites": 97,
+      "tests": 591,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "invalid_xml": []
+    },
+    "log": "baseline-maven.log"
+  },
+  "python": {
+    "command": "python -m unittest discover -s tools -p \"test_*.py\"",
+    "exit_code": 0,
+    "full_test_count": 432,
+    "reported_seconds": 1217.168,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "result": "PASS",
+    "log": "retry-baseline-python.log",
+    "summary_present": true,
+    "tail": "................................................................................................................................................................................................................................................................................................................................................................................................................................................\n----------------------------------------------------------------------\nRan 432 tests in 1217.168s\n\nOK\n"
+  },
+  "checks": {
+    "sync_native_catalog": {
+      "command": "python tools/sync_native_catalog.py --check",
+      "exit_code": 0,
+      "log": "baseline-sync_native_catalog.log"
+    },
+    "coverage": {
+      "command": "python tools/coverage.py --check",
+      "exit_code": 0,
+      "log": "baseline-coverage.log"
+    },
+    "continuation_native_probe": {
+      "command": "python tools/continuation_native_probe.py --check",
+      "exit_code": 0,
+      "log": "baseline-continuation_native_probe.log"
+    },
+    "diff": {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "log": "baseline-diff.log"
+    }
+  },
+  "infrastructure_event": "Workspace unavailable and sandbox restarted approximately16:28–16:30 UTC; prior Maven processes disappeared with no exit marker, the initial baseline Python attempt also had no completion summary; its separate retry outcome is recorded explicitly in the python field. No interrupted exit0 inferred. Final-tree verification retried separately.",
+  "status": "INCOMPLETE_COMMITTED_TREE_VERIFICATION_INFRASTRUCTURE_INTERRUPTION",
+  "no_Session36_counts_copied": true,
+  "GitHub_CI": "NOT_RUN",
+  "source_checkout_raw_hash_matches": 953
+}

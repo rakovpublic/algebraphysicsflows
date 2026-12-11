@@ -1,0 +1,36 @@
+{
+  "session": 38,
+  "date": "2026-12-11",
+  "input_head": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
+  "input_tree": "09d4c40a489f5c8ad49e14227003207381ca3bf4",
+  "parent": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session38 changes; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T925.D",
+  "native_fold_additional_runtime_audit": {
+    "owner": "actual Maven-compiled RationalDixonZ2.multiply; JShell evaluation, not manual compilation",
+    "input": "p=(1+i_C e4)/2, x=e1, y=e2 in the even coefficient block",
+    "result": "(px)^2=0 but p(x^2)=-p; (px)(py)=(e3+i_C e7)/2 is nonzero and in opposite fold, not Im(L_p)",
+    "evidence": "native-fold-additional.log in verification archive",
+    "status": "PROVEN explicit actual-product counterexample"
+  },
+  "controls": {
+    "algebra": "Independent Fraction closure of actual soldered product; transpose closure; dim26,19; commutants3,6; external complexification494/18; native I-polarisation260/6.",
+    "central_grading": "Proven -4D identity; native alpha membership; exact minimal multiplicity12 integer witness and m8 contradiction.",
+    "regular_dirac": "Independent full linear-equation rank on arbitrary complex n2 T, real and imaginary nullities3+3; JUnit all real/imaginary matrix-unit pairs.",
+    "GF3": "24 proper signed permutations, tetrahedral subgroup12, line stabilizer8; exact commutants and P(gx) equivariance/nonconstancy.",
+    "CE": "Independent bracket structure constants, complete exterior low-degree matrices, ranks su2(3,0),su3(8,20), nilpotency.",
+    "integral_kernel": "Actual native Casimir centre characters and anomaly rays; Smith diag(1,1,1,6). Not a global anomaly calculation.",
+    "Dixon": "Actual128² product sign automorphism checks, non-antimap witness, fold instability and compressed multiplicativity failure; independent CD product.",
+    "geometry": "Local Whitney rational integration in Java; exact weighted adjoint and curved SO2 triangle-square independent controls.",
+    "mirror": "Actual +/- fold Casimir projectors compared, idempotence and gauge-commutant checked; not arbitrary candidate matrices."
+  },
+  "test_files": [
+    "groupimp/src/test/java/mathematics/numbers/Task925PlusSession38Test.java",
+    "tools/test_task925_plus_independent.py"
+  ],
+  "hardcoded_physics_inputs": false
+}

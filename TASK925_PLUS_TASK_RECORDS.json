@@ -1,0 +1,185 @@
+{
+  "session": 38,
+  "date": "2026-12-11",
+  "input_head": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
+  "input_tree": "09d4c40a489f5c8ad49e14227003207381ca3bf4",
+  "parent": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session38 changes; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T925.D",
+  "tasks": [
+    {
+      "id": "T925",
+      "path": "P1",
+      "classification": "PARTIAL",
+      "result": "PROVEN: full native algebra structure, repeated m2 no-go, inherited-central-grading D=0 theorem for every enlargement, minimal repeated KO6/order-zero m12; changed-grading regular enlargement Dirac/moduli classification. Native choice OPEN.",
+      "operation_or_existing_entry": "native-spectral-bimodule-certificate; regular-ko6-dirac",
+      "dependencies": [
+        "T911",
+        "T919"
+      ],
+      "next_concrete_calculation": "Determine a native grading/enlargement escaping Gamma=pi(z), not another identical doubling.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925PlusSession38Test",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T926",
+      "path": "P1",
+      "classification": "PARTIAL",
+      "result": "PROVEN: corrected fixed-line obstruction, unique nonconstant equivariant projectivisation; symmetric tetrahedral/octahedral/refinement counterexamples to universal selector. All enriched native data not classified.",
+      "operation_or_existing_entry": "gf3-projective-line",
+      "dependencies": [
+        "T910",
+        "T920 corrected"
+      ],
+      "next_concrete_calculation": "Construct an actual native anisotropic tensor and prove its isotropy/refinement naturality, or prove no such tensor in a specified enriched category.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925PlusSession38Test",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T927",
+      "path": "P1/P2/P3/P5/P6",
+      "classification": "PARTIAL",
+      "result": "PROVEN: native simple-factor CE ranks and low cohomology of trivial six-block coefficient module; integral Smith kernel Z6. Local H^(1,4), BV descent and global anomalies OPEN.",
+      "operation_or_existing_entry": "six-block-ce-certificate",
+      "dependencies": [
+        "T913",
+        "T923"
+      ],
+      "next_concrete_calculation": "Construct 4D local ghost/form descent with an appropriate existing owner extension; do not identify low CE with local anomaly cohomology.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925PlusSession38Test",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T928",
+      "path": "P4",
+      "classification": "PARTIAL",
+      "result": "PROVEN: Theta multiplicative antilinear automorphism, actual nuclear fold real module; full W left-regular fold not stable; compressed strict action not multiplicative. Inherited alpha grading does not restrict.",
+      "operation_or_existing_entry": "dixon-theta-fold-module-certificate",
+      "dependencies": [
+        "T914"
+      ],
+      "next_concrete_calculation": "Specify an associative acting operator algebra or nonassociative module category and derive an admissible grading and KO6 opposite action.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925PlusSession38Test",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T929",
+      "path": "P1/P2",
+      "classification": "PARTIAL",
+      "result": "PROVEN local normalized Whitney mass formula for supplied positive4-simplex metric; conditional global mass/adjoint construction. Native CDT metric/assembly/refinement/spectral convergence NOT_IMPLEMENTED.",
+      "operation_or_existing_entry": "whitney-normalized-mass",
+      "dependencies": [
+        "T912"
+      ],
+      "next_concrete_calculation": "Assemble unnormalized local masses on a native metric4-complex; provide volume/Wick/shape-regularity/refinement data.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925PlusSession38Test",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T930",
+      "path": "P1",
+      "classification": "PARTIAL",
+      "result": "PROVEN d_A² on a triangle is curvature (T01T12-T02)v2; explicit exact curved SO2 counterexample. Native twisting transitions NOT_IMPLEMENTED.",
+      "operation_or_existing_entry": "existing FiniteAlgebraConnection triangle-curvature; new independent proof/control only",
+      "dependencies": [
+        "T912",
+        "T929"
+      ],
+      "next_concrete_calculation": "Derive unitary transitions/lift data, retaining curvature; choose curved Dirac versus flat local-system complex explicitly.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "existing scoped tests plus independent proof/control",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T931",
+      "path": "P2",
+      "classification": "PARTIAL",
+      "result": "PROVEN orientation reversal exchanges epsilon indices, not generally their signs; decorated-order forgetful obstruction. No undecorated index transfer; general continuum conditions remain OPEN.",
+      "operation_or_existing_entry": "existing discreteSelfDualComplexCertificate; proof/control carried and refined",
+      "dependencies": [
+        "T912",
+        "T915"
+      ],
+      "next_concrete_calculation": "Supply a functorial orientation/metric/normal-decorated CST4-slice and refinement map.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "existing scoped tests plus independent proof/control",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T932",
+      "path": "P5",
+      "classification": "PARTIAL",
+      "result": "PROVEN actual Dixon alpha is complex-linear automorphism, commutes Theta, exchanges p/pbar and nuclear modules; identification with geometric CST orientation reversal remains OPEN.",
+      "operation_or_existing_entry": "dixon-theta-fold-module-certificate",
+      "dependencies": [
+        "T914",
+        "T928"
+      ],
+      "next_concrete_calculation": "Construct the geometric orientation-torsor-to-Dixon-fold map; do not infer a DA/O index on Dixon.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925PlusSession38Test",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T933",
+      "path": "P3",
+      "classification": "PARTIAL",
+      "result": "PROVEN actual six Casimir projectors are mirror-fixed and multiple candidates remain; mirror invariance alone does not select retained module or KO. Genuinely CFS-native extra invariant OPEN.",
+      "operation_or_existing_entry": "existing carrier projectors; independent exact control",
+      "dependencies": [
+        "T916",
+        "T922"
+      ],
+      "next_concrete_calculation": "Find a CFS variational invariant distinguishing the actual projector candidates, beyond mirror preservation.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "existing scoped tests plus independent proof/control",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T934",
+      "path": "P6",
+      "classification": "PARTIAL",
+      "result": "PROVEN explicit Theta semilinear equivalence of the retained nuclear fold module with its twisted mirror; square1. General W-fold module/KO6/Dirac equivalence OPEN.",
+      "operation_or_existing_entry": "dixon-theta-fold-module-certificate",
+      "dependencies": [
+        "T928"
+      ],
+      "next_concrete_calculation": "Extend beyond nuclear category only after defining stable action and grading; do not treat the fold image as an algebra.",
+      "proof": "docs/audit/TASK925_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925PlusSession38Test",
+      "independent_control": "tools/test_task925_plus_independent.py",
+      "physical_gate_promoted": false
+    }
+  ],
+  "last_completed_whole_task": null,
+  "last_completed_subresults": [
+    "T925.1-4 at stated scopes",
+    "T926 fixed-line/refinement controls",
+    "T927 low CE and integral kernel",
+    "T928 nuclear category",
+    "T929 local mass",
+    "T930 curvature identity",
+    "T931 orientation exchange",
+    "T932 fold-exchange automorphism",
+    "T933 mirror-only nonselection",
+    "T934 nuclear mirror equivalence"
+  ]
+}

@@ -1,18 +1,19 @@
 {
-  "current_phase": "SESSION37_CARRIER_NOGO_GF3_IRREDUCIBILITY_FINITE_INDEX",
+  "current_phase": "SESSION38_NATIVE_CENTRAL_GRADING_NOGO_REGULAR_KO6_CE_DIXON_WHITNEY",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T919-T928",
-  "current_task_status": "REAL_STRUCTURE_NO_GO_ON_LITERAL_CARRIER; GF3_EQUIVARIANT_SELECTION_IMPOSSIBLE; FINITE_INDEX_ZERO_SCOPED; SM_NOT_DERIVED",
-  "last_completed_action_id": "T928",
-  "last_source_change": "two registered certificates in the existing owner/flows; 4 JUnit tests; independent standalone Python control plus unittest wrapper; catalog and coverage synchronized",
-  "last_successful_test": "PENDING_FINAL_SESSION37_VERIFICATION",
+  "current_task_id": "T925-T934",
+  "current_task_status": "PARTIAL: inherited central grading forces D=0; repeated KO6 minimum12; regular changed-grading family classified; native selection OPEN; corrected GF3 fixed-line theorem; low CE not BV; nuclear Dixon module not full W; local Whitney not convergence",
+  "last_completed_action_id": "T925.A-C scoped subresults only; no T925-T934 whole task completed",
+  "last_source_change": "six operations through existing owners/concrete registry/MathTool/typed flows; 10 new JUnit tests and independent exact Python controls; official catalog/coverage/probe regeneration",
+  "last_successful_test": "Final offline clean verify PASS:1944 tests/266 suites,0 failures/errors/skips; final Python442 OK; catalog/coverage/probe/diff0. Clean committed-tree Python432 OK, but baseline Maven full run INCOMPLETE after infrastructure restart. Separate scope records retained.",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T925",
-  "current_input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "next_task_id": "T925.D",
+  "current_input_head": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
+  "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
-  "scope": "Session37 T919-T928: no real structure or finite Dirac on the literal T911 carrier (exact dimension no-go), GF3 equivariant axis unselectability, exact finite graded index 0, mirror invariance, anomaly scope on C^6, and new open problems T925-T928",
+  "scope": "Session38 T925-T934 at individually stated finite/algebraic/nuclear/local-metric scopes; all physical paths OPEN; six registered operations; no native nonzero Dirac/selector, local4D BV descent, continuum convergence or Dixon index transfer claimed",
   "session_2026_12_05": {
     "branch": "ccdr-derivation-audit",
     "starting_commit": "71bdf5f0cf23de2510a3c59b82db5a8fa6b39062",
@@ -236,17 +237,20 @@
       }
     ]
   },
-  "current_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37 + additive uncommitted Session37 work (Session36 committed in this HEAD)",
+  "current_head": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2 + intentional uncommitted Session38 change set; Session37 committed",
   "branch": "ccdr-derivation-audit",
   "remote_input_branch": "ccdr-derivation-audit",
   "source_status": "isolated clean clone at live tip; additive work only; no commit/push/merge/cherry-pick/reset",
   "final_verification": {
-    "status": "PENDING_FINAL_SESSION37_VERIFICATION",
-    "authoritative": "TASK919_PLUS_VERIFICATION_SUMMARY.json",
-    "maven_tests": null,
-    "maven_suites": null,
-    "python_tests": null,
-    "failures_errors_skips": null
+    "status": "PASSED_LOCAL_SESSION38_FINAL_SOURCES_WITH_COMMITTED_BASELINE_MAVEN_GAP",
+    "authoritative": "TASK925_PLUS_VERIFICATION_SUMMARY.json",
+    "session37_exact_committed_tree_rerun": "TASK919_PLUS_COMMITTED_TREE_VERIFICATION.json",
+    "session37_committed_tree_status": "INCOMPLETE_INFRASTRUCTURE_INTERRUPTION;97 completed XML suites/591 tests, no full-suite result",
+    "maven_tests": 1944,
+    "maven_suites": 266,
+    "python_tests": 442,
+    "failures_errors_skips": {"failures": 0, "errors": 0, "skipped": 0},
+    "session37_committed_tree_python": {"tests": 432, "result": "OK", "exit_code": 0}
   },
   "six_path_status": {
     "CDT_DAO": "OPEN",
@@ -264,8 +268,12 @@
     "last_successful_test": "Final clean verify SUCCESS: 1376 tests, 0 failures/errors/skips, 172 suites, 17:52 min; Python78 and all consistency checks pass. Exact evidence docs/audit/evidence/task060/verification-summary.json",
     "current_input_head": "ce5d8c07d8424c99d5d0c3b4a515fa3fe33e30d3"
   },
-  "source_manifest": "TASK919_PLUS_SOURCE_MANIFEST.json (Session37); TASK903_PLUS_SOURCE_MANIFEST.json rechecked: 939/944 raw-byte matches at b17c5c0, 5 differences exactly the committed Session36 source changes, none missing",
-  "working_tree": "additive uncommitted Session37 continuation; Session36 committed in b17c5c0",
+  "source_manifest": "TASK925_PLUS_SOURCE_MANIFEST.json:955 final files all matching; raw committed953 manifest separately TASK919_PLUS_COMMITTED_TREE_SOURCE_MANIFEST.json; historical CRLF manifest preserved",
+  "working_tree": "intentional uncommitted Session38 output on f71d2e8; Session37 already committed; no history writes",
+  "historical_session37_root_provenance": {
+    "source_manifest": "TASK919_PLUS_SOURCE_MANIFEST.json (Session37); TASK903_PLUS_SOURCE_MANIFEST.json rechecked: 939/944 raw-byte matches at b17c5c0, 5 differences exactly the committed Session36 source changes, none missing",
+    "working_tree": "additive uncommitted Session37 continuation; Session36 committed in b17c5c0"
+  },
   "generated_at": "2026-12-11T15:02:58Z",
   "session30_update": {
     "date": "2026-12-10",
@@ -751,6 +759,8 @@
     "historical": true
   },
   "session37_update": {
+    "historical_execution_record": true,
+    "current_correction": "Output committed in f71d2e8; T920 corrected to fixed-line scope; planned T925-T928 were OPEN, not completed. New committed-tree verification is separate from the missing historical summary.",
     "session": 37,
     "date": "2026-12-11",
     "input_head": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
@@ -759,7 +769,7 @@
     "gates_passed": "0/36",
     "next_task": "T925",
     "session36_provenance": "committed in b17c5c0; historical uncommitted wording preserved and not reapplied",
-    "summary": "SM NOT DERIVED; P1-P6 OPEN; 0/36 gates. T919: no antiunitary real structure on the literal T911 carrier (dim A=494 > 18=dim A'); J_C and J_S fail concretely; the soldered D_cl is self-adjoint and Gamma-odd with rank 40, kernel 24, but is not a Dirac operator. T920: so(3)=Stab(so(4),n) acts irreducibly on Lambda^2_eps; no equivariant GF3 axis; a transverse t is not native. T921: finite graded index of D_cl is 0, kernel split 12+12, scoped. T922: CFS mirror commutes with the swap; the no-go is mirror-invariant. T923: the anomaly map factors through C^6; T913 is unchanged. T924: T914's Dixon fold stands; Theta-real module with Dirac OPEN. New: T925 doubled-carrier D_F, T926 native GF3 datum, T927 BV/CE on C^6, T928 Theta-real fold module.",
+    "summary": "SM NOT DERIVED; P1-P6 OPEN; 0/36 gates. T919: no antiunitary real structure on the literal T911 carrier (dim A=494 > 18=dim A'); J_C and J_S fail concretely; the soldered D_cl is self-adjoint and Gamma-odd with rank 40, kernel 24, but is not a Dirac operator. T920: so(3)=Stab(so(4),n) acts irreducibly on Lambda^2_eps; no globally fixed GF3 line from the geometric tuple; x->R x is nonconstant equivariant with supplied input (Session38 correction). T921: finite graded index of D_cl is 0, kernel split 12+12, scoped. T922: CFS mirror commutes with the swap; the no-go is mirror-invariant. T923: the anomaly map factors through C^6; T913 is unchanged. T924: T914's Dixon fold stands; Theta-real module with Dirac OPEN. New: T925 doubled-carrier D_F, T926 native GF3 datum, T927 BV/CE on C^6, T928 Theta-real fold module.",
     "task_status": {
       "T919": "PROVEN_NO_GO",
       "T920": "PROVEN_NO_GO",

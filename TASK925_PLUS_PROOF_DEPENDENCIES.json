@@ -1,0 +1,97 @@
+{
+  "session": 38,
+  "date": "2026-12-11",
+  "input_head": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
+  "input_tree": "09d4c40a489f5c8ad49e14227003207381ca3bf4",
+  "parent": "b17c5c0be40411ed4ba3c8ca393d837323f44e37",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session38 changes; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T925.D",
+  "dependencies": [
+    {
+      "id": "T925",
+      "depends_on": [
+        "T911",
+        "T919"
+      ],
+      "proves_at_scope": "PROVEN: full native algebra structure, repeated m2 no-go, inherited-central-grading D=0 theorem for every enlargement, minimal repeated KO6/order-zero m12; changed-grading regular enlargement Dirac/moduli classification. Native choice OPEN."
+    },
+    {
+      "id": "T926",
+      "depends_on": [
+        "T910",
+        "T920 corrected"
+      ],
+      "proves_at_scope": "PROVEN: corrected fixed-line obstruction, unique nonconstant equivariant projectivisation; symmetric tetrahedral/octahedral/refinement counterexamples to universal selector. All enriched native data not classified."
+    },
+    {
+      "id": "T927",
+      "depends_on": [
+        "T913",
+        "T923"
+      ],
+      "proves_at_scope": "PROVEN: native simple-factor CE ranks and low cohomology of trivial six-block coefficient module; integral Smith kernel Z6. Local H^(1,4), BV descent and global anomalies OPEN."
+    },
+    {
+      "id": "T928",
+      "depends_on": [
+        "T914"
+      ],
+      "proves_at_scope": "PROVEN: Theta multiplicative antilinear automorphism, actual nuclear fold real module; full W left-regular fold not stable; compressed strict action not multiplicative. Inherited alpha grading does not restrict."
+    },
+    {
+      "id": "T929",
+      "depends_on": [
+        "T912"
+      ],
+      "proves_at_scope": "PROVEN local normalized Whitney mass formula for supplied positive4-simplex metric; conditional global mass/adjoint construction. Native CDT metric/assembly/refinement/spectral convergence NOT_IMPLEMENTED."
+    },
+    {
+      "id": "T930",
+      "depends_on": [
+        "T912",
+        "T929"
+      ],
+      "proves_at_scope": "PROVEN d_A² on a triangle is curvature (T01T12-T02)v2; explicit exact curved SO2 counterexample. Native twisting transitions NOT_IMPLEMENTED."
+    },
+    {
+      "id": "T931",
+      "depends_on": [
+        "T912",
+        "T915"
+      ],
+      "proves_at_scope": "PROVEN orientation reversal exchanges epsilon indices, not generally their signs; decorated-order forgetful obstruction. No undecorated index transfer; general continuum conditions remain OPEN."
+    },
+    {
+      "id": "T932",
+      "depends_on": [
+        "T914",
+        "T928"
+      ],
+      "proves_at_scope": "PROVEN actual Dixon alpha is complex-linear automorphism, commutes Theta, exchanges p/pbar and nuclear modules; identification with geometric CST orientation reversal remains OPEN."
+    },
+    {
+      "id": "T933",
+      "depends_on": [
+        "T916",
+        "T922"
+      ],
+      "proves_at_scope": "PROVEN actual six Casimir projectors are mirror-fixed and multiple candidates remain; mirror invariance alone does not select retained module or KO. Genuinely CFS-native extra invariant OPEN."
+    },
+    {
+      "id": "T934",
+      "depends_on": [
+        "T928"
+      ],
+      "proves_at_scope": "PROVEN explicit Theta semilinear equivalence of the retained nuclear fold module with its twisted mirror; square1. General W-fold module/KO6/Dirac equivalence OPEN."
+    }
+  ],
+  "critical_lemma": {
+    "statement": "Gamma=pi(z), z central involution; J Gamma=-Gamma J; first order and D odd => -4D=0",
+    "does_not_assume": "multiplicity bound, a chosen matrix D, or SM data"
+  },
+  "no_circular_dependency": "regular changed-grading construction is not used to establish native selection"
+}

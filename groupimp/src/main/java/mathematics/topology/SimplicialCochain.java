@@ -3,6 +3,8 @@ package mathematics.topology;
 import mathematics.core.MathFailure;
 import mathematics.foundations.FiniteSet;
 import mathematics.linear.IntegerMatrix;
+import mathematics.linear.RationalMatrix;
+import mathematics.numbers.Rational;
 import mathematics.linear.IntegerVector;
 import mathematics.linear.IntegerSmithNormalForm.Computation;
 import mathematics.structures.AbelianGroupElement;
@@ -14,6 +16,27 @@ import java.util.*;
 /** Homogeneous integral cochains in the lexicographic increasing-vertex simplex basis. */
 public final class SimplicialCochain implements Serializable {
     private static final long serialVersionUID=1L;
+    /** T929. Whitney k-form mass divided by the volume of ONE Euclidean four-simplex.
+     * Input is its positive-definite edge Gram matrix based at vertex 0; increasing face orientation.
+     * Exact rational integration: mean(lambda_i lambda_j)=(1+delta_ij)/30.
+     * Global assembly must restore EACH simplex's volume; this normalized local matrix alone is NOT a global Hodge star.
+     * Lorentzian metrics are rejected: a Wick choice or positive slice metric is additional input here. */
+    public static RationalMatrix whitneyNormalizedMass(RationalMatrix gram,Rational degree) {
+        if(gram.rows()!=4||gram.columns()!=4||!gram.equals(gram.transpose())) throw MathFailure.invalid("symmetric 4 by 4 Gram matrix required");
+        if(!degree.denominator().equals(BigInteger.ONE)||degree.signum()<0||degree.compareTo(Rational.of(4))>0) throw MathFailure.invalid("Whitney degree 0..4");
+        for(int k=1;k<=4;k++) {Rational[][] a=new Rational[k][k];for(int i=0;i<k;i++)for(int j=0;j<k;j++)a[i][j]=gram.get(i,j);if(new RationalMatrix(a).determinant().signum()<=0)throw MathFailure.invalid("positive metric required");}
+        int k=degree.numerator().intValue();RationalMatrix inv=gram.inverse();Rational[][] dl=new Rational[5][4];
+        for(int a=0;a<5;a++) for(int j=0;j<4;j++) dl[a][j]=a==0?Rational.of(-1):(a==j+1?Rational.ONE:Rational.ZERO);
+        Rational[][] inner=new Rational[5][5];for(int a=0;a<5;a++)for(int b=0;b<5;b++){Rational sum=Rational.ZERO;for(int i=0;i<4;i++)for(int j=0;j<4;j++)sum=sum.add(dl[a][i].multiply(inv.get(i,j)).multiply(dl[b][j]));inner[a][b]=sum;}
+        List<int[]> faces=new ArrayList<>();for(int mask=1;mask<32;mask++)if(Integer.bitCount(mask)==k+1){int[] f=new int[k+1];int p=0;for(int i=0;i<5;i++)if((mask&(1<<i))!=0)f[p++]=i;faces.add(f);}
+        Collections.sort(faces,(a,b)->{for(int i=0;i<a.length;i++)if(a[i]!=b[i])return Integer.compare(a[i],b[i]);return 0;});
+        int fac=1;for(int i=2;i<=k;i++)fac*=i;Rational[][] mass=new Rational[faces.size()][faces.size()];
+        for(int a=0;a<faces.size();a++)for(int b=0;b<faces.size();b++){Rational sum=Rational.ZERO;int[] f=faces.get(a),g=faces.get(b);
+            for(int r=0;r<=k;r++)for(int s=0;s<=k;s++){Rational det=Rational.ONE;if(k>0){Rational[][] minor=new Rational[k][k];int ii=0;for(int i=0;i<=k;i++)if(i!=r){int jj=0;for(int j=0;j<=k;j++)if(j!=s)minor[ii][jj++]=inner[f[i]][g[j]];ii++;}det=new RationalMatrix(minor).determinant();}
+                sum=sum.add(det.multiply(Rational.of(((r+s)%2==0?1:-1)*(f[r]==g[s]?2:1),30)));}
+            mass[a][b]=sum.multiply(Rational.of(fac*fac));}
+        return new RationalMatrix(mass);
+    }
     private final FiniteSimplicialComplex complex;
     private final BigInteger degree;
     private final IntegerVector coordinates;

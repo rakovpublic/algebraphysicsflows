@@ -10,6 +10,7 @@
   "six_paths": "OPEN",
   "provenance_correction_previous_session": "Session 36 IS committed in b17c5c0; historical 'uncommitted' wording preserved and not reapplied.",
   "own_work_committed": false,
+  "current_state_correction_2026_12_11": "Historical execution was on b17c5c0; that output is now committed in f71d2e89122a9eb00750d9d2cf1b52ce505733b2 (Git time 2026-12-11T15:22:23Z = 17:22:23+02:00), tree 09d4c40a489f5c8ad49e14227003207381ca3bf4. Do not reapply Session37. own_work_committed above describes execution-time only. Current Session38 work is intentionally uncommitted.",
   "tasks": [
     {
       "id": "T919",
@@ -26,13 +27,15 @@
     {
       "id": "T920",
       "path": "P1",
-      "title": "GF3 axis selection is equivariantly impossible",
+      "title": "No globally fixed GF3 axis from the fold stabilizer (corrected Session38)",
       "classification": "PROVEN_NO_GO",
       "proof_grade": "EXACT_FINITE_MACHINE_TESTED_INDEPENDENTLY_CHECKED",
-      "result": "Stab(so(4),n) has dimension 3 and acts on Lambda^2_eps with commutant = scalars (dim 1), Casimir -2*1, generic orbit rank 3 (the whole sphere). No equivariant axis or invariant line exists. A transverse vector t (not native) selects n^t with self-dual components (1/2)e_a.",
+      "result": "Stab(so(4),n)=so(3), commutant=scalars, Casimir=-2I; no globally invariant fixed real line. Span{x,g.x} rank3 is not tangent-orbit rank2. Projectivisation x->R x is nonconstant equivariant, indeed the unique SO(3)-equivariant S2->RP2 map by isotropy. Native GF3 remains OPEN: a supplied transverse datum is not selected by (V,g,orientation,n).",
+      "falsified_original_assertion": "All equivariant S2->RP2 maps are constant",
+      "classification_correction": "PROVEN at fixed-line scope; stronger original interpretation FALSIFIED",
       "operation": "CCDRFinitePath.gf3-axis-stabilizer-certificate",
       "owner": "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
-      "test": "Task919PlusSession37Test.gf3AxisIsEquivariantlyUnselectable",
+      "test": "Task919PlusSession37Test.gf3HasNoGloballyFixedInvariantLine",
       "independent_control": "tools/task919_plus_independent.py"
     },
     {

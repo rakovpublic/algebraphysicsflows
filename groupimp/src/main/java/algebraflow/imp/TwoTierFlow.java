@@ -11,6 +11,10 @@ import java.util.Collections;
 /** Uses the existing typed AlgebraFlow; no second engine or DA/O result transfer. */
 public final class TwoTierFlow {
     private TwoTierFlow() { }
+    /** Actual nonassociative product, scoped regular-fold module obstruction and Theta intertwiner. */
+    public static IAlgebraFlow<RationalMatrix> dixonThetaFoldModuleCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-theta-fold-module-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> oddScalarChannels(ConcreteMathematics math,RationalMatrix descriptor,RationalMatrix potentials) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performCustomResultOperation("CCDRFinitePath.semisimple-odd-scalar-channels",potentials);
     }

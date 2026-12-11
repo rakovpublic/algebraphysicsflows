@@ -15,7 +15,7 @@
   "soldered_dirac": "D_cl self-adjoint, {D_cl,Gamma}=0, D_cl^2(D_cl^2-4)(D_cl^2-16)=0, rank 40, kernel 24",
   "traces": "tr D_cl^2=256, tr D_cl^4=2560",
   "finite_index": "rank(D_cl: H_+ -> H_-)=20, kernel split 12/12, graded index 0",
-  "gf3_stabiliser": "dim Stab(so(4),n)=3; commutant on Lambda^2_eps has dimension 1; so(3) Casimir = -2I; generic orbit rank 3",
+  "gf3_stabiliser": "dim Stab(so(4),n)=3; commutant on Lambda^2_eps has dimension 1; so(3) Casimir = -2I; span{x,g.x} rank 3 (tangent orbit rank 2); no fixed line, but input-dependent projectivisation is equivariant",
   "transverse_axis": "n^e_a has self-dual component 1/2 along Omega_{a-1} for a=1,2,3 (not native data)"
  },
  "unittest": "tools/test_task919_plus_independent.py (1 test, 38 exact per-check PASS lines); full discovery runs it as part of the standard suite",
