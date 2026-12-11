@@ -1,0 +1,93 @@
+{
+  "session": 40,
+  "date": "2026-12-11",
+  "input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+  "input_tree": "dc651e6dad2cdd81b333e4e86e4c7032f0939dad",
+  "parent": "604cee1b5c088b5cf4e41eb3c9f84defa0c5cf0a",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session40 changes on top of committed Session39 increment b6b8de2; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T935",
+  "paths": [
+    {
+      "path": "P1",
+      "name": "CDT–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T925.D",
+        "T925.D-UD",
+        "T926",
+        "T929",
+        "T935",
+        "T936",
+        "T940"
+      ],
+      "concrete_progress": "Literal-carrier grading classification (scoped no-go), abstract central-grading theorem, complete unordered-double Dirac (supplied), cubic-invariant selector no-go, oriented Whitney assembly.",
+      "remaining": "Native multiplicity/splitting, native anisotropy, native metric/refinement.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P2",
+      "name": "CST–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T930",
+        "T931",
+        "T939"
+      ],
+      "concrete_progress": "Correct Spin covering model; lift-sign dependence; orientation sector exchange preserved.",
+      "remaining": "Native edge transports/spin connection on CST data; mass/index transport.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P3",
+      "name": "CFS–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T927",
+        "T937"
+      ],
+      "concrete_progress": "Casimir minimiser tie computed from generators (no unique selector); complex cubic trace computed.",
+      "remaining": "CFS-native variational selector; local anomaly cohomology.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P4",
+      "name": "CDT–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T928",
+        "T938"
+      ],
+      "concrete_progress": "J_q real structures and KO-6 grading exist on the regular module but order zero fails (scoped no-go).",
+      "remaining": "Module category admitting a commuting opposite action; finite Dirac.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P5",
+      "name": "CST–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T930",
+        "T938"
+      ],
+      "concrete_progress": "No new transfer; Spin covering model available as a comparison tool only.",
+      "remaining": "Geometric reflection-to-Dixon map; module transfer.",
+      "gate_passes": 0
+    },
+    {
+      "path": "P6",
+      "name": "CFS–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T928",
+        "T938"
+      ],
+      "concrete_progress": "Order-zero obstruction for J_q applies to any CFS route through the left regular module.",
+      "remaining": "CFS selector; mirror equivalence beyond the nuclear module.",
+      "gate_passes": 0
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "session": 40,
+  "date": "2026-12-11",
+  "input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+  "input_tree": "dc651e6dad2cdd81b333e4e86e4c7032f0939dad",
+  "parent": "604cee1b5c088b5cf4e41eb3c9f84defa0c5cf0a",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session40 changes on top of committed Session39 increment b6b8de2; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T935",
+  "controls": [
+    {
+      "claim": "literal-carrier commutant dims 3/6/4, symmetric 3/4/2, central span",
+      "java": "nativeNoncentralGradingCertificate",
+      "independent": "CD-octonion slot model (session36_controls.native_slot_ops), exact nullspaces",
+      "agreement": true
+    },
+    {
+      "claim": "unordered double final 0 (n=1), 6 (n=2); pre-FO 0/12",
+      "java": "unorderedDoubleSwapDirac",
+      "independent": "integer (Re,Im) arrays, simultaneous system, rank via A^T A over Q, closed form D_{H,K}",
+      "agreement": true
+    },
+    {
+      "claim": "Sym^k invariants and group orders",
+      "java": "gf3HigherRankTensorCertificate",
+      "independent": "Molien averages and so(3) Casimir kernel",
+      "agreement": true
+    },
+    {
+      "claim": "stabilisers 4/8/8/16 and axis reversal",
+      "java": "gf3InvariantTensorCertificate/gf3HigherRankTensorCertificate",
+      "independent": "closure and direct stabiliser",
+      "agreement": true
+    },
+    {
+      "claim": "graded algebra axioms on 32 monomials, descent",
+      "java": "s40AbelianAudit",
+      "independent": "Koszul-sorting word algebra",
+      "agreement": true
+    },
+    {
+      "claim": "real cubic trace 0, kappa=10/3",
+      "java": "abelianDescentCasimirCertificate row4",
+      "independent": "CD model einsum",
+      "agreement": true
+    },
+    {
+      "claim": "Casimir values and minimiser masks 7/27/3",
+      "java": "rows1-2,4",
+      "independent": "joint eigenspaces of recomputed Casimirs (replaces Session39 hard-coded arrays)",
+      "agreement": true
+    },
+    {
+      "claim": "J_q KO-6 audit, 8064 order-zero failures, gradings",
+      "java": "dixonJqKo6AuditCertificate",
+      "independent": "own block-major crossed product, signed permutations",
+      "agreement": true
+    },
+    {
+      "claim": "Spin covering and plaquette signs",
+      "java": "spinCoveringPlaquetteCertificate",
+      "independent": "SU(2) 2x2 matrices, adjoint covering",
+      "agreement": true
+    },
+    {
+      "claim": "two-simplex assembly SPD, values, orientation",
+      "java": "whitneyTwoSimplexAssembly",
+      "independent": "barycentric moments, own assembly, boundary signs",
+      "agreement": true
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "session": 40,
+  "input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+  "branch_head_recheck": {
+    "sha": "b6b8de20e3e94efae9372503341a74a771e10243",
+    "utc": "2026-12-11T20:54:10Z",
+    "unchanged": true
+  },
+  "environment": {
+    "java": "Temurin 17.0.21.1+2",
+    "maven": "3.9.11",
+    "python": "3.14.4",
+    "numpy": "2.5.5",
+    "sympy": "1.14",
+    "os": "Linux 6.12.119-fly x86_64",
+    "maven_command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "python_command": "python3 -m unittest discover -s tools -p \"test_*.py\""
+  },
+  "exact_head_baseline": {
+    "checkout": "clean clone at b6b8de2, git status clean",
+    "maven": {
+      "suites": 267,
+      "tests": 1953,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0,
+      "failing": [
+        "mathematics.ConcreteAlgebrasTest.runtimeRegistrationsMatchTheCoverageManifest",
+        "mathematics.numbers.Task925DPlusSession39Test.abelianDescentAndCasimirMinimizers",
+        "mathematics.numbers.Task925DPlusSession39Test.iLinearCommutantInvolutionsAreCentral"
+      ],
+      "exit": 1,
+      "start": "2026-12-11T19:31:10Z",
+      "end": "2026-12-11T20:38:34Z",
+      "result": "BUILD FAILURE"
+    },
+    "python": {
+      "tests": 448,
+      "result": "OK",
+      "exit": 0,
+      "start": "2026-12-11T20:34:38Z",
+      "end": "2026-12-11T20:53:48Z"
+    },
+    "checks": [
+      "python3 tools/sync_native_catalog.py --check => exit 0 | Synchronized native facts for 3417 operations and 134 algebra builders. ",
+      "python3 tools/coverage.py --check => exit 0 | Validated 3958 scoped concepts, 191 domain descriptors, 9 extension proposals. ",
+      "python3 tools/continuation_native_probe.py --check => exit 1 |     raise AssertionError('Checked native continuation output is stale') AssertionError: Checked native continuation output is stale ",
+      "git diff --check => exit 0 |"
+    ],
+    "probe_stale_detail": ".results.snapshot.operations runtime 3424 vs fixture 3417",
+    "manifest": {
+      "files": 957,
+      "aggregate_sha256": "da4f4fcf5b667ee0c804d1f18688a35b56892c72171f9e2d5f17c9490873af0e",
+      "git_blob_reconciliation": {
+        "raw_blob_matches_HEAD_tree": 957,
+        "mismatches": 0,
+        "mismatched_paths": []
+      }
+    },
+    "status": "FAIL (pre-existing in committed Session39 increment)"
+  },
+  "final": {
+    "checkout": "clean clone at b6b8de2 + Session40 patch (identical in-scope sources to working copy)",
+    "maven": {
+      "suites": 268,
+      "tests": 1962,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failing": [],
+      "exit": 0,
+      "start": "2026-12-11T20:05:23Z",
+      "end": "2026-12-11T20:53:01Z",
+      "result": "BUILD SUCCESS"
+    },
+    "python": {
+      "tests": 463,
+      "result": "OK",
+      "exit": 0,
+      "start": "2026-12-11T20:13:52Z",
+      "end": "2026-12-11T20:34:01Z"
+    },
+    "checks": [
+      "python3 tools/sync_native_catalog.py --check => exit 0 | Synchronized native facts for 3428 operations and 134 algebra builders.",
+      "python3 tools/coverage.py --check => exit 0 | Validated 3969 scoped concepts, 191 domain descriptors, 9 extension proposals.",
+      "python3 tools/continuation_native_probe.py --check => exit 0 | Native continuation probe matches 63 exact outputs.",
+      "git diff --check => exit 0 |"
+    ],
+    "manifest": {
+      "files": 959,
+      "aggregate_sha256": "d3613e53a01db726c8c4728c2e9112da78d525578623239fae2f59f7dfdf9b2d",
+      "working_copy_matches": true
+    },
+    "status": "PASS (local)"
+  },
+  "deltas": {
+    "maven_tests": "+9 (Task925DPlusSession40Test) vs baseline 1953",
+    "maven_suites": "+1",
+    "python_tests": "+15 (session40 independent) vs baseline 448"
+  },
+  "targeted_runs": "Task925DPlusSession39Test + Task925DPlusSession40Test: 18 tests pass (mvn -Dtest); session40 independent Python 15 OK",
+  "ci": "CI_NOT_RUN (TASK925D_PLUS_CI_EVIDENCE.json)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36"
+}

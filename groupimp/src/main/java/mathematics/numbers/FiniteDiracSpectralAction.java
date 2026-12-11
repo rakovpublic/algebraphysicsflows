@@ -44,49 +44,168 @@ public final class FiniteDiracSpectralAction implements Serializable {
         }
         return new RationalMatrix(d);
     }
-    /** T925.D. Supplied unordered double of the regular bimodule of one matrix factor, NOT a native carrier.
-     * Input [n], n=1 or 2. Grading is the copy swap. J is the Session 38 real structure.
-     * Solutions are complex-linear, self-adjoint, swap-odd and J-even, in the blockwise L_A+R_B normal form.
-     * Row 0: [n, realDim, parameterCount, solutionDim, J squared to -1, J anticommutes with the swap, nonzero witness, witness obeys every matrix-unit first-order equation].
-     * Row 1: up to eight coordinates of one kernel vector. Nonzero solutions are an alternative under the supplied double. */
+    /** T925.D (Session 39 operation, Session 40 correction). Supplied unordered double H = M_n(C) + M_n(C) of the regular
+     * bimodule of ONE matrix factor; NOT a native CDT carrier, and the copy-swap grading S is supplied data.
+     * Realification: real coordinates (Re copy0, Re copy1, Im copy0, Im copy1), each copy M_n(C) in row-major order, so the complex
+     * structure is I=[[0,-1],[1,0]]. The real structure is J(x,y)=(-y*,x*) (antilinear: J I=-I J; orthogonal, hence antiunitary).
+     * The represented algebra acts by left multiplication on both copies; the induced opposite action J b* J^-1 is right
+     * multiplication by b on both copies (checked). The Dirac problem is solved over ALL complex-linear operators
+     * (8q^2 real parameters, q=n^2) with self-adjointness, S-oddness, JD=DJ AND every first-order equation
+     * [[D,a],J b* J^-1]=0 for all real algebra generators a,b in {E_ij, iE_ij} imposed in one exact linear system
+     * (stage 1: the three linear KO conditions; stage 2: all first-order rows restricted to that kernel, i.e. the intersection).
+     * Session 39 reported the kernel of only the first three conditions inside the blockwise L_A+R_B normal form; first order was then
+     * tested on one witness only. That number happens to equal the final dimension (the normal form is exactly the first-order space,
+     * proved and re-checked here), but it was not a solution of the full system.
+     * Output width W=max(8,8q^2). Row 0: [n, N=4q, normal-form parameter count 8(2n^2-1), FINAL solution dim, flag(J^2=-1), flag(JS=-SJ),
+     *   flag(final dim>0), flag(every final basis vector verified: complex-linear, self-adjoint, odd, J-even, all first-order equations)].
+     * Row 1: [complex-linear parameter count 8q^2, dim before first order, dim of first-order complex-linear operators,
+     *   flag(that space equals the span of the L_A+R_B normal form), normal-form-restricted kernel dim (Session 39 number),
+     *   flag(it equals the final dim), flag(JI=-IJ), flag(J orthogonal)].
+     * Row 2: [flag(order zero for all generator pairs), flag(J b* J^-1 = right multiplication by b on both copies),
+     *   flag(final space = span of D_{H,K}=[[ad H, ad K],[-ad K,-ad H]], H Hermitian, K anti-Hermitian, both traceless), 2(n^2-1),
+     *   flag(U=[[1,-1],[1,1]] (x) 1 commutes with J and the action and conjugates S to the copy-diagonal grading diag(-1,1)),
+     *   flag(V=diag(i,-i) commutes with J and the action and conjugates S to -S), flag(rational combination of the basis verified),
+     *   number of first-order equation rows]. Rows 3..: final basis in complex-linear coordinates p=((r*2q+c)*2+imag).
+     * Status: PROVEN_EXACT_FINITE for this supplied carrier and grading; the grading is one point of an orbit of the J-compatible
+     * commutant symmetry, so it is not a natural (native) selection. */
     public static RationalMatrix unorderedDoubleSwapDirac(RationalVector in) {
         if(in.dimension()!=1||!in.get(0).denominator().equals(java.math.BigInteger.ONE)) throw mathematics.core.MathFailure.invalid("Supply [n]");
         int n=in.get(0).numerator().intValue();
         if(n<1||n>2) throw mathematics.core.MathFailure.invalid("n must be 1 or 2");
-        int q=n*n,N=4*q;
-        RationalMatrix swap=swapGrading(n),real=session38RealStructure(n);
-        boolean jSquare=real.multiply(real).equals(RationalMatrix.identity(N).scale(Rational.of(-1)));
+        int q=n*n,h=2*q,N=4*q;
+        RationalMatrix swap=swapGrading(n),real=session38RealStructure(n),inverseJ=real.scale(Rational.of(-1)),cplx=complexStructure(n),id=RationalMatrix.identity(N);
+        boolean jSquare=real.multiply(real).equals(id.scale(Rational.of(-1)));
         boolean anti=real.multiply(swap).equals(swap.multiply(real).scale(Rational.of(-1)));
-        List<RationalMatrix> ops=regularBlockBasis(n);
+        boolean antilinear=real.multiply(cplx).equals(cplx.multiply(real).scale(Rational.of(-1)));
+        boolean orthogonal=real.transpose().multiply(real).equals(id);
+        // full complex-linear parameter basis
+        List<RationalMatrix> full=new ArrayList<RationalMatrix>();
+        for(int r=0;r<h;r++) for(int c=0;c<h;c++) for(int im=0;im<2;im++) full.add(complexUnit(n,r,c,im==1));
+        List<RationalMatrix> left=leftGenerators(n),opp=new ArrayList<RationalMatrix>();
+        for(RationalMatrix b:left) opp.add(real.multiply(b.transpose()).multiply(inverseJ));
+        boolean orderZero=true; for(RationalMatrix a:left) for(RationalMatrix b:opp) orderZero&=a.multiply(b).equals(b.multiply(a));
+        boolean rightAction=true; int g=0;
+        for(int im=0;im<2;im++) for(int a=0;a<n;a++) for(int b=0;b<n;b++) rightAction&=opp.get(g++).equals(rightMultiplication(n,a,b,im==1));
+        // stage 1: self-adjoint, odd, J-even over all complex-linear operators
         List<Rational[]> rows=new ArrayList<Rational[]>();
-        RationalMatrix[] skew=new RationalMatrix[ops.size()],odd=new RationalMatrix[ops.size()],reality=new RationalMatrix[ops.size()];
-        for(int k=0;k<ops.size();k++) {
-            RationalMatrix op=ops.get(k);
-            skew[k]=op.subtract(op.transpose());
-            odd[k]=op.multiply(swap).add(swap.multiply(op));
-            reality[k]=real.multiply(op).subtract(op.multiply(real));
+        RationalMatrix[] skew=new RationalMatrix[full.size()],odd=new RationalMatrix[full.size()],reality=new RationalMatrix[full.size()];
+        for(int k=0;k<full.size();k++) { RationalMatrix op=full.get(k); skew[k]=op.subtract(op.transpose()); odd[k]=op.multiply(swap).add(swap.multiply(op)); reality[k]=real.multiply(op).subtract(op.multiply(real)); }
+        for(int i=0;i<N;i++) for(int j=0;j<N;j++) { addRow(rows,entryRow(skew,i,j)); addRow(rows,entryRow(odd,i,j)); addRow(rows,entryRow(reality,i,j)); }
+        List<RationalVector> pre=rows.isEmpty()?standardBasis(full.size()):new RationalMatrix(rows.toArray(new Rational[0][])).nullspace();
+        List<RationalMatrix> preOps=new ArrayList<RationalMatrix>(); for(RationalVector v:pre) preOps.add(combine(full,v));
+        // stage 2: every first-order equation, restricted to the stage-1 kernel
+        int foRows=0; List<Rational[]> fo=new ArrayList<Rational[]>();
+        for(RationalMatrix a:left) for(RationalMatrix b:opp) {
+            RationalMatrix[] img=new RationalMatrix[preOps.size()];
+            for(int k=0;k<preOps.size();k++) img[k]=firstOrderDefect(preOps.get(k),a,b);
+            for(int i=0;i<N;i++) for(int j=0;j<N;j++) { foRows++; if(!preOps.isEmpty()) addRow(fo,entryRow(img,i,j)); }
         }
-        for(int i=0;i<N;i++) for(int j=0;j<N;j++) {
-            rows.add(entryRow(skew,i,j)); rows.add(entryRow(odd,i,j)); rows.add(entryRow(reality,i,j));
+        List<RationalVector> coeff=preOps.isEmpty()?new ArrayList<RationalVector>():(fo.isEmpty()?standardBasis(preOps.size()):new RationalMatrix(fo.toArray(new Rational[0][])).nullspace());
+        List<RationalVector> finalBasis=new ArrayList<RationalVector>(); List<RationalMatrix> finalOps=new ArrayList<RationalMatrix>();
+        for(RationalVector c:coeff) { Rational[] x=new Rational[full.size()]; Arrays.fill(x,Rational.ZERO);
+            for(int k=0;k<pre.size();k++) if(c.get(k).signum()!=0) for(int p=0;p<full.size();p++) x[p]=x[p].add(c.get(k).multiply(pre.get(k).get(p)));
+            RationalVector v=new RationalVector(x); finalBasis.add(v); finalOps.add(combine(full,v)); }
+        boolean verified=true; for(RationalMatrix D:finalOps) verified&=isDirac(D,swap,real,cplx,left,opp);
+        RationalMatrix mix=zeroMatrix(N); for(int k=0;k<finalOps.size();k++) mix=mix.add(finalOps.get(k).scale(Rational.of(k+1,k+2)));
+        boolean comb=finalOps.isEmpty()||isDirac(mix,swap,real,cplx,left,opp);
+        // first-order space over complex-linear operators (complex generator pairs suffice for complex-linear D: L_{iE}=I L_E, R_{iE}=I R_E)
+        List<Rational[]> foFull=new ArrayList<Rational[]>();
+        for(int a=0;a<n*n;a++) for(int b=0;b<n*n;b++) {
+            RationalMatrix la=left.get(a),rb=opp.get(b); RationalMatrix[] img=new RationalMatrix[full.size()];
+            for(int k=0;k<full.size();k++) img[k]=firstOrderDefect(full.get(k),la,rb);
+            for(int i=0;i<N;i++) for(int j=0;j<N;j++) addRow(foFull,entryRow(img,i,j));
         }
-        List<RationalVector> kernel=new RationalMatrix(rows.toArray(new Rational[0][])).nullspace();
-        RationalVector witness=null;
-        for(RationalVector v:kernel) if(!vectorZero(v)) { witness=v; break; }
-        if(witness==null) { Rational[] z=new Rational[Math.max(ops.size(),1)]; Arrays.fill(z,Rational.ZERO); witness=new RationalVector(z); }
-        boolean equations=vectorZero(witness);
-        if(!equations) {
-            Rational[][] zeroRows=new Rational[N][N]; for(Rational[] row:zeroRows) Arrays.fill(row,Rational.ZERO);
-            RationalMatrix D=new RationalMatrix(zeroRows);
-            for(int k=0;k<ops.size();k++) if(witness.get(k).signum()!=0) D=D.add(ops.get(k).scale(witness.get(k)));
-            equations=D.equals(D.transpose()) && swap.multiply(D).equals(D.multiply(swap).scale(Rational.of(-1)))
-                    && real.multiply(D).equals(D.multiply(real)) && firstOrderOnMatrixUnits(n,D,real);
-        }
-        Rational[] coords=new Rational[8]; Arrays.fill(coords,Rational.ZERO);
-        for(int k=0;k<coords.length&&k<witness.dimension();k++) coords[k]=witness.get(k);
-        return new RationalMatrix(new Rational[][]{
-                {Rational.of(n),Rational.of(N),Rational.of(ops.size()),Rational.of(kernel.size()),flag(jSquare),flag(anti),flag(!vectorZero(witness)),flag(equations)},
-                coords});
+        int foDim=foFull.isEmpty()?full.size():full.size()-new RationalMatrix(foFull.toArray(new Rational[0][])).rank();
+        List<RationalMatrix> normal=regularBlockBasis(n); boolean normalFirstOrder=true;
+        for(RationalMatrix x:normal) for(RationalMatrix a:left) for(RationalMatrix b:opp) normalFirstOrder&=firstOrderDefect(x,a,b).isZero();
+        boolean normalIsFo=normalFirstOrder&&spanDim(normal)==normal.size()&&normal.size()==foDim;
+        int restricted=restrictedKernel(normal,swap,real,N);
+        // closed form D_{H,K}
+        List<RationalMatrix> closed=closedForm(n); List<RationalMatrix> union=new ArrayList<RationalMatrix>(finalOps); union.addAll(closed);
+        boolean closedOk=spanDim(closed)==closed.size()&&spanDim(union)==finalOps.size()&&closed.size()==finalOps.size();
+        boolean uOk=copyScalar(n,new int[][]{{1,-1},{1,1}},false),vOk=copyScalar(n,null,true);
+        int width=Math.max(8,full.size()); Rational[][] out=new Rational[3+finalBasis.size()][width]; for(Rational[] row:out) Arrays.fill(row,Rational.ZERO);
+        Rational[] r0={Rational.of(n),Rational.of(N),Rational.of(normal.size()),Rational.of(finalBasis.size()),flag(jSquare),flag(anti),flag(!finalBasis.isEmpty()),flag(verified)};
+        Rational[] r1={Rational.of(full.size()),Rational.of(pre.size()),Rational.of(foDim),flag(normalIsFo),Rational.of(restricted),flag(restricted==finalBasis.size()),flag(antilinear),flag(orthogonal)};
+        Rational[] r2={flag(orderZero),flag(rightAction),flag(closedOk),Rational.of(2*(n*n-1)),flag(uOk),flag(vOk),flag(comb),Rational.of(foRows)};
+        System.arraycopy(r0,0,out[0],0,8); System.arraycopy(r1,0,out[1],0,8); System.arraycopy(r2,0,out[2],0,8);
+        for(int k=0;k<finalBasis.size();k++) for(int p=0;p<full.size();p++) out[3+k][p]=finalBasis.get(k).get(p);
+        return new RationalMatrix(out);
     }
+    private static void addRow(List<Rational[]> rows,Rational[] row){ for(Rational x:row) if(x.signum()!=0) { rows.add(row); return; } }
+    private static List<RationalVector> standardBasis(int m){ List<RationalVector> out=new ArrayList<RationalVector>(); for(int k=0;k<m;k++){ Rational[] x=new Rational[m]; Arrays.fill(x,Rational.ZERO); x[k]=Rational.ONE; out.add(new RationalVector(x)); } return out; }
+    private static RationalMatrix zeroMatrix(int N){ Rational[][] z=new Rational[N][N]; for(Rational[] row:z) Arrays.fill(row,Rational.ZERO); return new RationalMatrix(z); }
+    private static RationalMatrix combine(List<RationalMatrix> ops,RationalVector v){ RationalMatrix D=zeroMatrix(ops.get(0).rows()); for(int k=0;k<ops.size();k++) if(v.get(k).signum()!=0) D=D.add(ops.get(k).scale(v.get(k))); return D; }
+    private static RationalMatrix firstOrderDefect(RationalMatrix D,RationalMatrix a,RationalMatrix b){ RationalMatrix once=D.multiply(a).subtract(a.multiply(D)); return once.multiply(b).subtract(b.multiply(once)); }
+    private static int spanDim(List<RationalMatrix> ops){ if(ops.isEmpty()) return 0; int N=ops.get(0).rows(); Rational[][] m=new Rational[ops.size()][N*N];
+        for(int k=0;k<ops.size();k++) for(int i=0;i<N;i++) for(int j=0;j<N;j++) m[k][i*N+j]=ops.get(k).get(i,j); return new RationalMatrix(m).rank(); }
+    private static boolean isDirac(RationalMatrix D,RationalMatrix swap,RationalMatrix real,RationalMatrix cplx,List<RationalMatrix> left,List<RationalMatrix> opp){
+        if(!D.equals(D.transpose())||!swap.multiply(D).equals(D.multiply(swap).scale(Rational.of(-1)))||!real.multiply(D).equals(D.multiply(real))||!cplx.multiply(D).equals(D.multiply(cplx))) return false;
+        for(RationalMatrix a:left) for(RationalMatrix b:opp) if(!firstOrderDefect(D,a,b).isZero()) return false;
+        return true; }
+    /** Realified complex N/2 x N/2 matrix with a single entry 1 (or i) at (r,c). */
+    private static RationalMatrix complexUnit(int n,int r,int c,boolean imag){ int h=2*n*n; RationalMatrix z=zeroMatrix(2*h); Rational[][] d=new Rational[2*h][2*h];
+        for(int i=0;i<2*h;i++) for(int j=0;j<2*h;j++) d[i][j]=Rational.ZERO;
+        if(!imag){ d[r][c]=Rational.ONE; d[h+r][h+c]=Rational.ONE; } else { d[r][h+c]=Rational.of(-1); d[h+r][c]=Rational.ONE; }
+        return new RationalMatrix(d); }
+    private static RationalMatrix complexStructure(int n){ int h=2*n*n; Rational[][] d=new Rational[2*h][2*h]; for(Rational[] row:d) Arrays.fill(row,Rational.ZERO);
+        for(int i=0;i<h;i++){ d[i][h+i]=Rational.of(-1); d[h+i][i]=Rational.ONE; } return new RationalMatrix(d); }
+    /** Real generators E_ab then iE_ab of the represented M_n(C), acting by left multiplication on both copies. */
+    private static List<RationalMatrix> leftGenerators(int n){ int q=n*n,h=2*q,N=2*h; List<RationalMatrix> left=new ArrayList<RationalMatrix>();
+        for(int im=0;im<2;im++) for(int a=0;a<n;a++) for(int b=0;b<n;b++){
+            Rational[][] la=new Rational[N][N]; for(Rational[] row:la) Arrays.fill(row,Rational.ZERO);
+            for(int copy=0;copy<2;copy++) for(int j=0;j<n;j++){ int r=copy*q+a*n+j,c=copy*q+b*n+j;
+                if(im==0){la[r][c]=Rational.ONE;la[h+r][h+c]=Rational.ONE;} else {la[r][h+c]=Rational.of(-1);la[h+r][c]=Rational.ONE;} }
+            left.add(new RationalMatrix(la)); }
+        return left; }
+    /** Right multiplication x -> x b on both copies, b=E_ab or iE_ab. */
+    private static RationalMatrix rightMultiplication(int n,int a,int b,boolean imag){ int q=n*n,h=2*q,N=2*h; Rational[][] m=new Rational[N][N]; for(Rational[] row:m) Arrays.fill(row,Rational.ZERO);
+        for(int copy=0;copy<2;copy++) for(int i=0;i<n;i++){ int r=copy*q+i*n+b,c=copy*q+i*n+a;
+            if(!imag){ m[r][c]=Rational.ONE; m[h+r][h+c]=Rational.ONE; } else { m[r][h+c]=Rational.of(-1); m[h+r][c]=Rational.ONE; } }
+        return new RationalMatrix(m); }
+    private static int restrictedKernel(List<RationalMatrix> ops,RationalMatrix swap,RationalMatrix real,int N){
+        List<Rational[]> rows=new ArrayList<Rational[]>(); RationalMatrix[] skew=new RationalMatrix[ops.size()],odd=new RationalMatrix[ops.size()],reality=new RationalMatrix[ops.size()];
+        for(int k=0;k<ops.size();k++){ RationalMatrix op=ops.get(k); skew[k]=op.subtract(op.transpose()); odd[k]=op.multiply(swap).add(swap.multiply(op)); reality[k]=real.multiply(op).subtract(op.multiply(real)); }
+        for(int i=0;i<N;i++) for(int j=0;j<N;j++){ addRow(rows,entryRow(skew,i,j)); addRow(rows,entryRow(odd,i,j)); addRow(rows,entryRow(reality,i,j)); }
+        return rows.isEmpty()?ops.size():ops.size()-new RationalMatrix(rows.toArray(new Rational[0][])).rank(); }
+    /** D_{H,K}=[[ad H, ad K],[-ad K,-ad H]] on the double, for H in a basis of traceless Hermitian and K of traceless anti-Hermitian matrices. */
+    private static List<RationalMatrix> closedForm(int n){ List<RationalMatrix> out=new ArrayList<RationalMatrix>(); int q=n*n;
+        List<Rational[][][]> herm=new ArrayList<Rational[][][]>(),aherm=new ArrayList<Rational[][][]>();
+        for(int a=0;a<n;a++) for(int b=a+1;b<n;b++){
+            herm.add(cm(n,new int[][]{{a,b,1,0},{b,a,1,0}})); herm.add(cm(n,new int[][]{{a,b,0,-1},{b,a,0,1}}));
+            aherm.add(cm(n,new int[][]{{a,b,0,1},{b,a,0,1}})); aherm.add(cm(n,new int[][]{{a,b,1,0},{b,a,-1,0}})); }
+        for(int k=1;k<n;k++){ herm.add(cm(n,new int[][]{{k,k,1,0},{0,0,-1,0}})); aherm.add(cm(n,new int[][]{{k,k,0,1},{0,0,0,-1}})); }
+        for(Rational[][][] x:herm) out.add(blockDouble(n,adjoint(n,x),null,q));
+        for(Rational[][][] x:aherm) out.add(blockDouble(n,null,adjoint(n,x),q));
+        return out; }
+    private static Rational[][][] cm(int n,int[][] entries){ Rational[][][] m=new Rational[2][n][n]; for(int p=0;p<2;p++) for(Rational[] row:m[p]) Arrays.fill(row,Rational.ZERO);
+        for(int[] e:entries){ m[0][e[0]][e[1]]=m[0][e[0]][e[1]].add(Rational.of(e[2])); m[1][e[0]][e[1]]=m[1][e[0]][e[1]].add(Rational.of(e[3])); } return m; }
+    /** Complex q x q matrix (re,im) of ad X = L_X - R_X on M_n in row-major coordinates. */
+    private static Rational[][][] adjoint(int n,Rational[][][] x){ int q=n*n; Rational[][][] m=new Rational[2][q][q]; for(int p=0;p<2;p++) for(Rational[] row:m[p]) Arrays.fill(row,Rational.ZERO);
+        for(int p=0;p<2;p++) for(int a=0;a<n;a++) for(int b=0;b<n;b++){ Rational v=x[p][a][b]; if(v.signum()==0) continue;
+            for(int j=0;j<n;j++){ m[p][a*n+j][b*n+j]=m[p][a*n+j][b*n+j].add(v); m[p][j*n+b][j*n+a]=m[p][j*n+b][j*n+a].subtract(v); } }
+        return m; }
+    private static RationalMatrix blockDouble(int n,Rational[][][] diag,Rational[][][] off,int q){ int h=2*q,N=2*h; Rational[][] d=new Rational[N][N]; for(Rational[] row:d) Arrays.fill(row,Rational.ZERO);
+        for(int bi=0;bi<2;bi++) for(int bj=0;bj<2;bj++){ Rational[][][] blk=bi==bj?diag:off; if(blk==null) continue; Rational sign=Rational.of((bi==bj?(bi==0?1:-1):(bi==0?1:-1)));
+            for(int i=0;i<q;i++) for(int j=0;j<q;j++){ Rational re=blk[0][i][j].multiply(sign),im=blk[1][i][j].multiply(sign); int r=bi*q+i,c=bj*q+j;
+                d[r][c]=re; d[h+r][h+c]=re; d[r][h+c]=im.negate(); d[h+r][c]=im; } }
+        return new RationalMatrix(d); }
+    /** U (x) 1 for a scalar 2x2 copy matrix: U=[[1,-1],[1,1]] (real) or V=diag(i,-i). Checks [U,J]=0, [U,left action]=0 and the conjugated swap. */
+    private static boolean copyScalar(int n,int[][] u,boolean v){ int q=n*n,h=2*q,N=2*h; Rational[][] d=new Rational[N][N],dinv=new Rational[N][N];
+        for(Rational[] row:d) Arrays.fill(row,Rational.ZERO); for(Rational[] row:dinv) Arrays.fill(row,Rational.ZERO);
+        for(int k=0;k<q;k++){
+            if(!v){ for(int a=0;a<2;a++) for(int b=0;b<2;b++){ d[a*q+k][b*q+k]=Rational.of(u[a][b]); d[h+a*q+k][h+b*q+k]=Rational.of(u[a][b]);
+                    dinv[a*q+k][b*q+k]=Rational.of(u[b][a],2); dinv[h+a*q+k][h+b*q+k]=Rational.of(u[b][a],2); } }
+            else { d[k][h+k]=Rational.of(-1); d[h+k][k]=Rational.ONE; d[q+k][h+q+k]=Rational.ONE; d[h+q+k][q+k]=Rational.of(-1);
+                   dinv[k][h+k]=Rational.ONE; dinv[h+k][k]=Rational.of(-1); dinv[q+k][h+q+k]=Rational.of(-1); dinv[h+q+k][q+k]=Rational.ONE; } }
+        RationalMatrix U=new RationalMatrix(d),Ui=new RationalMatrix(dinv); if(!U.multiply(Ui).equals(RationalMatrix.identity(N))) return false;
+        RationalMatrix J=session38RealStructure(n),S=swapGrading(n); if(!U.multiply(J).equals(J.multiply(U))) return false;
+        for(RationalMatrix a:leftGenerators(n)) if(!U.multiply(a).equals(a.multiply(U))) return false;
+        RationalMatrix conj=U.multiply(S).multiply(Ui);
+        if(v) return conj.equals(S.scale(Rational.of(-1)));
+        Rational[][] g=new Rational[N][N]; for(Rational[] row:g) Arrays.fill(row,Rational.ZERO);
+        for(int part=0;part<2;part++) for(int b=0;b<2;b++) for(int k=0;k<q;k++) g[part*h+b*q+k][part*h+b*q+k]=Rational.of(b==0?-1:1);
+        return conj.equals(new RationalMatrix(g)); }
     private static Rational flag(boolean b){return b?Rational.ONE:Rational.ZERO;}
     private static boolean vectorZero(RationalVector v){for(int i=0;i<v.dimension();i++) if(v.get(i).signum()!=0) return false; return true;}
     private static Rational[] entryRow(RationalMatrix[] ops,int i,int j){
@@ -138,25 +257,6 @@ public final class FiniteDiracSpectralAction implements Serializable {
             d[rd+i][cd+j]=rv; d[rd+i][ci+j]=iv.negate(); d[ri+i][cd+j]=iv; d[ri+i][ci+j]=rv;
         }
         return new RationalMatrix(d);
-    }
-    private static boolean firstOrderOnMatrixUnits(int n,RationalMatrix dirac,RationalMatrix real){
-        int q=n*n,h=2*q,N=2*h; RationalMatrix inverseJ=real.scale(Rational.of(-1));
-        List<RationalMatrix> left=new ArrayList<RationalMatrix>();
-        for(int im=0;im<2;im++) for(int a=0;a<n;a++) for(int b=0;b<n;b++){
-            Rational[][] la=new Rational[N][N]; for(Rational[] row:la) Arrays.fill(row,Rational.ZERO);
-            for(int copy=0;copy<2;copy++) for(int j=0;j<n;j++){
-                int r=copy*q+a*n+j,c=copy*q+b*n+j;
-                if(im==0){la[r][c]=Rational.ONE;la[h+r][h+c]=Rational.ONE;}
-                else {la[r][h+c]=Rational.of(-1);la[h+r][c]=Rational.ONE;}
-            }
-            left.add(new RationalMatrix(la));
-        }
-        for(RationalMatrix a:left) for(RationalMatrix b:left){
-            RationalMatrix right=real.multiply(b).multiply(inverseJ);
-            RationalMatrix once=dirac.multiply(a).subtract(a.multiply(dirac));
-            if(!once.multiply(right).subtract(right.multiply(once)).isZero()) return false;
-        }
-        return true;
     }
     public static FiniteDiracSpectralAction model(){return MODEL;}
     public RationalMatrix gamma(){return gamma;}

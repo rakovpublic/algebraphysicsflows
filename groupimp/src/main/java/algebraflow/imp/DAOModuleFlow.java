@@ -29,29 +29,41 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> whitneyNormalizedMass(ConcreteMathematics m,RationalMatrix g,mathematics.numbers.Rational k) {
         return m.flow(m.rectangularMatrices,Collections.singletonList(g)).performCustomMemberOperation("CCDRFinitePath.whitney-normalized-mass",k);
     }
-    /** I-linear commutant involutions on the literal carrier. Central sign tuples only, when the flags say so. */
+    /** Self-adjoint I-linear commutant involutions on the LITERAL T911 carrier: central sign tuples only (Session 40 corrected flag). Scoped; not a statement about enlarged carriers. */
     public static IAlgebraFlow<RationalMatrix> nativeNoncentralGradingCertificate(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-noncentral-grading-certificate");
     }
-    /** Supplied unordered regular double; swap grading, not a native Dirac. */
+    /** Supplied unordered regular double with swap grading; Session 40 solves the full system INCLUDING every first-order equation. Not native. */
     public static IAlgebraFlow<RationalMatrix> unorderedDoubleSwapDirac(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.unordered-double-swap-dirac");
     }
-    /** SO(3)/octahedral symmetric-tensor invariants. No native axis. */
+    /** SO(3)/octahedral invariants on Sym^2(R^3) (rank-two symmetric tensors) and stabiliser of a supplied anisotropic tensor. No native axis. */
     public static IAlgebraFlow<RationalMatrix> gf3InvariantTensorCertificate(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gf3-invariant-tensor-certificate");
     }
-    /** Abelian descent identity, actual d-tensors and Casimir minimizer counts. */
+    /** Bounded formal Abelian descent algebra (exhaustively audited), real and complex cubic traces, Casimir minimisers. Not H^{1,4}(s|d). */
     public static IAlgebraFlow<RationalMatrix> abelianDescentCasimirCertificate(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.abelian-descent-casimir-certificate");
     }
-    /** Rational quarter-turn spin-lift sign and the CP2 index split. */
+    /** SO(2) quarter-turn powers and the CP2 index split; NOT a Spin lift (see spinCoveringPlaquetteCertificate). */
     public static IAlgebraFlow<RationalMatrix> spinLiftPlaquetteCertificate(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.spin-lift-plaquette-certificate");
     }
-    /** Two Euclidean 4-simplices, equal supplied volume weights. Not native CDT. */
+    /** Two Euclidean 4-simplices, same supplied Gram, equal unit weights; degree-0 output is metric independent. Not native CDT. */
     public static IAlgebraFlow<RationalMatrix> whitneyTwoSimplexVertexMass(ConcreteMathematics m,RationalMatrix g) {
         return m.flow(m.rectangularMatrices,Collections.singletonList(g)).performOneOperandOperation("CCDRFinitePath.whitney-two-simplex-vertex-mass");
+    }
+    /** Sym^k(R^3), k=1..4: SO(3), T, Td, Th, O, Oh invariants; cubic groups are irreducible so no invariant tensor selects an axis. */
+    public static IAlgebraFlow<RationalMatrix> gf3HigherRankTensorCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gf3-higher-rank-tensor-certificate");
+    }
+    /** Quaternion model of Spin(3)->SO(3); lifted plaquette products and their dependence on edge-lift choices. Supplied comparison model. */
+    public static IAlgebraFlow<RationalMatrix> spinCoveringPlaquetteCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.spin-covering-plaquette-certificate");
+    }
+    /** Oriented two-simplex Whitney k-form assembly with distinct Gram matrices [G1;G2] and volume weights [k,w1,w2]. Supplied, not native CDT. */
+    public static IAlgebraFlow<RationalMatrix> whitneyTwoSimplexAssembly(ConcreteMathematics m,RationalMatrix data,RationalVector v) {
+        return m.flow(m.rectangularMatrices,Collections.singletonList(data)).performCustomMemberOperation("CCDRFinitePath.whitney-two-simplex-assembly",v);
     }
     public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))

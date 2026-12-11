@@ -523,6 +523,11 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("spin-lift-plaquette-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::spinLiftPlaquetteCertificate);
         unary("dixon-native-ko6-candidate-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonNativeKo6CandidateCertificate);
         unary("whitney-two-simplex-vertex-mass",math.rectangularMatrices.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.SimplicialCochain::whitneyTwoSimplexVertexMass);
+        // Session 40 (T925.D+ audit): higher-rank GF3 tensors, Spin covering, Dixon J_q KO-6 audit, oriented two-simplex Whitney assembly.
+        unary("gf3-higher-rank-tensor-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::gf3HigherRankTensorCertificate);
+        unary("spin-covering-plaquette-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::spinCoveringPlaquetteCertificate);
+        unary("dixon-jq-ko6-audit-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.FiniteAlgebraFieldAction::dixonJqKo6AuditCertificate);
+        binary("whitney-two-simplex-assembly",math.rectangularMatrices.algebra(),math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.SimplicialCochain::whitneyTwoSimplexAssembly);
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

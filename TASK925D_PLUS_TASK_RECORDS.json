@@ -1,0 +1,232 @@
+{
+  "session": 40,
+  "date": "2026-12-11",
+  "input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+  "input_tree": "dc651e6dad2cdd81b333e4e86e4c7032f0939dad",
+  "parent": "604cee1b5c088b5cf4e41eb3c9f84defa0c5cf0a",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session40 changes on top of committed Session39 increment b6b8de2; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T935",
+  "tasks": [
+    {
+      "id": "T925.D",
+      "path": "P1",
+      "classification": "NO_GO_SCOPED",
+      "result": "Literal T911 carrier: I-linear commutant B1'(x)(B2'nL_n') dim 12 commutative; self-adjoint part = span of six central projectors; 64 central sign involutions only; with the Session38 -4D identity every odd KO6 first-order D vanishes. Abstract theorem: multiplicity-free or commutant-natural gradings are central. Session39 central-only flag bug fixed.",
+      "operation_or_existing_entry": "native-noncentral-grading-certificate",
+      "dependencies": [
+        "T911",
+        "T919",
+        "T925"
+      ],
+      "next_concrete_calculation": "T935: native multiplicity space with a distinguished splitting, or a no-go for richer declared native data",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925DPlusSession40Test",
+      "independent_control": "tools/test_task925d_plus_session40_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T925.D-UD",
+      "path": "P1",
+      "classification": "PROVEN_EXACT_FINITE",
+      "result": "Supplied unordered double M_n(C)+M_n(C), swap grading, J(x,y)=(-y*,x*): full simultaneous system incl. every first-order equation; final dim 0 (n=1), 6 (n=2) = {[[ad H, ad K],[-ad K,-ad H]]}; FO space = L_A+R_B normal form (56); swap grading is a non-natural point of an Sp(1) orbit. PROVEN_UNDER_ASSUMPTIONS as physics (supplied carrier/grading).",
+      "operation_or_existing_entry": "unordered-double-swap-dirac",
+      "dependencies": [
+        "T925"
+      ],
+      "next_concrete_calculation": "T936",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925DPlusSession40Test",
+      "independent_control": "tools/test_task925d_plus_session40_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T926",
+      "path": "P1",
+      "classification": "NO_GO_SCOPED",
+      "result": "Sym^k(R^3), k<=4, invariants for so(3),T,Td,Th,O,Oh; all cubic groups irreducible so no invariant tensor of any rank selects an axis; diag(1,2,3) Stab_O = V4 (lines fixed, all reversed), diag(1,1,2) projective z only; terminology corrected to rank two.",
+      "operation_or_existing_entry": "gf3-invariant-tensor-certificate; gf3-higher-rank-tensor-certificate",
+      "dependencies": [
+        "T920",
+        "T926"
+      ],
+      "next_concrete_calculation": "native anisotropy source (OPEN)",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925DPlusSession40Test",
+      "independent_control": "tools/test_task925d_plus_session40_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T927",
+      "path": "P1/P3",
+      "classification": "PARTIAL",
+      "result": "Formal bounded Abelian algebra audited on all 32 monomials; descent identities exact; real cubic trace vanishes identically (Session39 claim false); complex cubic trace kappa=10/3 on colour slot, Gamma-weighted zero; Casimir minimiser tie R(x)s/L(x)s. H^{1,4}(s|d) OPEN.",
+      "operation_or_existing_entry": "abelian-descent-casimir-certificate",
+      "dependencies": [
+        "T913",
+        "T923",
+        "T927"
+      ],
+      "next_concrete_calculation": "T937",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925DPlusSession40Test",
+      "independent_control": "tools/test_task925d_plus_session40_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T928",
+      "path": "P4",
+      "classification": "NO_GO_SCOPED",
+      "result": "J_q=Theta L_q: J^2=-1, antiunitary, fold-preserving; Gamma_r=L_i R_r grading with KO6 sign; but J L_b J^-1 = L_(q Theta(b) q^-1) is a left action, order zero fails on 8064/16384 basis pairs; not a real spectral triple on the left regular module for any D.",
+      "operation_or_existing_entry": "dixon-native-ko6-candidate-certificate; dixon-jq-ko6-audit-certificate",
+      "dependencies": [
+        "T914",
+        "T924",
+        "T928"
+      ],
+      "next_concrete_calculation": "T938",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925DPlusSession40Test",
+      "independent_control": "tools/test_task925d_plus_session40_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T929",
+      "path": "P1",
+      "classification": "PROVEN_EXACT_FINITE",
+      "result": "Oriented two-simplex assembly with distinct shared-face-compatible Gram matrices and volume weights, all degrees, SPD; Session39 orderings same induced orientation; degree-0 normalized mass metric independent. Comparison model only.",
+      "operation_or_existing_entry": "whitney-two-simplex-vertex-mass; whitney-two-simplex-assembly",
+      "dependencies": [
+        "T929"
+      ],
+      "next_concrete_calculation": "T940",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925DPlusSession40Test",
+      "independent_control": "tools/test_task925d_plus_session40_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T930",
+      "path": "P2",
+      "classification": "PROVEN_EXACT_FINITE",
+      "result": "Spin(3) quaternion covering; lifts +-q; plaquette central sign depends on edge-lift choices and loop presentation; Session39 S^2=J wording corrected. Native edge transport absent (supplied model).",
+      "operation_or_existing_entry": "spin-covering-plaquette-certificate",
+      "dependencies": [
+        "T930"
+      ],
+      "next_concrete_calculation": "T939",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925DPlusSession40Test",
+      "independent_control": "tools/test_task925d_plus_session40_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T931",
+      "path": "P2",
+      "classification": "PARTIAL",
+      "result": "Orientation reversal exchanges CP2 sectors I_eps(-or)=I_-eps(or) (preserved, re-tested in Java and Python).",
+      "operation_or_existing_entry": "spin-lift-plaquette-certificate; spin-covering-plaquette-certificate",
+      "dependencies": [
+        "T912",
+        "T931"
+      ],
+      "next_concrete_calculation": "T939",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": "Task925DPlusSession40Test",
+      "independent_control": "tools/test_task925d_plus_session40_independent.py",
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T935",
+      "path": "P1",
+      "classification": "OPEN",
+      "result": "Native multiplicity space with distinguished splitting (escape from the commutant-naturality theorem)",
+      "operation_or_existing_entry": "FiniteAlgebraFieldAction.s36Carrier / nativeNoncentralGradingCertificate",
+      "dependencies": [],
+      "next_concrete_calculation": "Native multiplicity space with distinguished splitting (escape from the commutant-naturality theorem)",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": null,
+      "independent_control": null,
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T936",
+      "path": "P1",
+      "classification": "OPEN",
+      "result": "Unordered double for multi-factor algebras; moduli of D_{H,K} modulo Sp(1); spectral action on that moduli",
+      "operation_or_existing_entry": "FiniteDiracSpectralAction.unorderedDoubleSwapDirac",
+      "dependencies": [],
+      "next_concrete_calculation": "Unordered double for multi-factor algebras; moduli of D_{H,K} modulo Sp(1); spectral action on that moduli",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": null,
+      "independent_control": null,
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T937",
+      "path": "P3",
+      "classification": "OPEN",
+      "result": "Local BRST cohomology H^{1,4}(s|d) for a declared non-Abelian algebra and coefficient representation",
+      "operation_or_existing_entry": "JetBicomplex / PolynomialBV / SemiFreeDGA",
+      "dependencies": [],
+      "next_concrete_calculation": "Local BRST cohomology H^{1,4}(s|d) for a declared non-Abelian algebra and coefficient representation",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": null,
+      "independent_control": null,
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T938",
+      "path": "P4",
+      "classification": "OPEN",
+      "result": "Dixon real structure satisfying order zero on a bimodule/enveloping module",
+      "operation_or_existing_entry": "FiniteAlgebraFieldAction.dixonJqKo6AuditCertificate",
+      "dependencies": [],
+      "next_concrete_calculation": "Dixon real structure satisfying order zero on a bimodule/enveloping module",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": null,
+      "independent_control": null,
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T939",
+      "path": "P2",
+      "classification": "OPEN",
+      "result": "Native simplicial spin connection (edge transports) and plaquette signs",
+      "operation_or_existing_entry": "FiniteAlgebraFieldAction.spinCoveringPlaquetteCertificate",
+      "dependencies": [],
+      "next_concrete_calculation": "Native simplicial spin connection (edge transports) and plaquette signs",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": null,
+      "independent_control": null,
+      "physical_gate_promoted": false
+    },
+    {
+      "id": "T940",
+      "path": "P1",
+      "classification": "OPEN",
+      "result": "Native CDT simplex metrics and refinement for the Whitney assembly",
+      "operation_or_existing_entry": "SimplicialCochain.whitneyTwoSimplexAssembly + CDT/Regge owners",
+      "dependencies": [],
+      "next_concrete_calculation": "Native CDT simplex metrics and refinement for the Whitney assembly",
+      "proof": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
+      "junit": null,
+      "independent_control": null,
+      "physical_gate_promoted": false
+    }
+  ],
+  "last_completed_whole_task": null,
+  "last_completed_subresults": [
+    "T925.D literal-carrier classification",
+    "T925.D unordered double complete",
+    "T926 cubic-invariant selector no-go",
+    "T927 formal algebra audit and cubic traces",
+    "T928 J_q scoped no-go",
+    "T929 oriented assembly",
+    "T930 covering model"
+  ],
+  "session39_increment_status": "committed in b6b8de2; audited and corrected in Session40; not promoted to complete"
+}

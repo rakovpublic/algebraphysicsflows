@@ -1,0 +1,50 @@
+{
+  "session": 40,
+  "date": "2026-12-11",
+  "input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+  "input_tree": "dc651e6dad2cdd81b333e4e86e4c7032f0939dad",
+  "parent": "604cee1b5c088b5cf4e41eb3c9f84defa0c5cf0a",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session40 changes on top of committed Session39 increment b6b8de2; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T935",
+  "integration": [
+    {
+      "area": "finite spectral triples",
+      "result": "complete KO-6 first-order solution on a supplied unordered double; Sp(1) orbit of gradings",
+      "owner": "FiniteDiracSpectralAction"
+    },
+    {
+      "area": "operator algebras",
+      "result": "tensor commutant classification and central-grading theorem for multiplicity-free/natural gradings",
+      "owner": "FiniteAlgebraFieldAction"
+    },
+    {
+      "area": "invariant theory / crystallography",
+      "result": "Molien-checked Sym^k invariants for cubic point groups; selector no-go",
+      "owner": "FiniteAlgebraFieldAction"
+    },
+    {
+      "area": "BRST descent (formal)",
+      "result": "bounded bigraded algebra exhaustively audited; local BV cohomology OPEN",
+      "owner": "FiniteAlgebraFieldAction"
+    },
+    {
+      "area": "nonassociative modules",
+      "result": "Theta L_q real structures fail order zero on the regular module",
+      "owner": "FiniteAlgebraFieldAction"
+    },
+    {
+      "area": "Spin geometry",
+      "result": "quaternion covering model with lift-choice dependence",
+      "owner": "FiniteAlgebraFieldAction"
+    },
+    {
+      "area": "finite element exterior calculus",
+      "result": "oriented two-simplex Whitney assembly, all degrees",
+      "owner": "SimplicialCochain"
+    }
+  ]
+}

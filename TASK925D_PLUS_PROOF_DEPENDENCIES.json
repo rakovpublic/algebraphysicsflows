@@ -1,0 +1,63 @@
+{
+  "session": 40,
+  "date": "2026-12-11",
+  "input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+  "input_tree": "dc651e6dad2cdd81b333e4e86e4c7032f0939dad",
+  "parent": "604cee1b5c088b5cf4e41eb3c9f84defa0c5cf0a",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session40 changes on top of committed Session39 increment b6b8de2; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T935",
+  "edges": [
+    {
+      "from": "Session38 central-grading identity [[D,G],-G]=-4D",
+      "to": "T925.D literal no-go"
+    },
+    {
+      "from": "tensor-commutant lemma (X(x)1)'n(1(x)Y)'=X'(x)Y'",
+      "to": "T925.D literal no-go"
+    },
+    {
+      "from": "commutant C*-algebra / naturality",
+      "to": "Theorem 2 (abstract central-grading)"
+    },
+    {
+      "from": "Theorem 2",
+      "to": "T935"
+    },
+    {
+      "from": "full first-order system",
+      "to": "T925.D-UD final dimension"
+    },
+    {
+      "from": "Sp(1) commutant symmetry",
+      "to": "T925.D-UD non-naturality"
+    },
+    {
+      "from": "irreducibility of T,Td,Th,O,Oh on R^3",
+      "to": "T926 selector no-go"
+    },
+    {
+      "from": "graded Leibniz + ideal (F^4,dc^2) stability",
+      "to": "T927 descent identities"
+    },
+    {
+      "from": "skewness of real generators",
+      "to": "T927 real cubic trace vanishes"
+    },
+    {
+      "from": "nucleus associativity + Theta multiplicative",
+      "to": "T928 order-zero failure"
+    },
+    {
+      "from": "quaternion covering kernel {+-1}",
+      "to": "T930 lift-sign dependence"
+    },
+    {
+      "from": "local Whitney PD + face cover",
+      "to": "T929 assembly PD"
+    }
+  ]
+}

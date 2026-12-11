@@ -1,0 +1,446 @@
+{
+  "session": 40,
+  "date": "2026-12-11",
+  "input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+  "input_tree": "dc651e6dad2cdd81b333e4e86e4c7032f0939dad",
+  "parent": "604cee1b5c088b5cf4e41eb3c9f84defa0c5cf0a",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session40 changes on top of committed Session39 increment b6b8de2; no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T935",
+  "layers": [
+    "native_geometry",
+    "represented_product_and_involution",
+    "carrier_and_module",
+    "chirality_and_real_structure",
+    "finite_Dirac",
+    "anomaly_and_CE",
+    "discrete_index",
+    "continuum_and_refinement"
+  ],
+  "paths": [
+    {
+      "path": "P1",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "NO_GO_SCOPED (literal carrier)",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "NO_GO_SCOPED native / PROVEN_UNDER_ASSUMPTIONS supplied double",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940"
+          ]
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940"
+          ]
+        }
+      }
+    },
+    {
+      "path": "P2",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939"
+          ]
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939"
+          ]
+        }
+      }
+    },
+    {
+      "path": "P3",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "OPEN",
+          "task_references": [
+            "T927",
+            "T937"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T927",
+            "T937"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T927",
+            "T937"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T927",
+            "T937"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T927",
+            "T937"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T927",
+            "T937"
+          ]
+        },
+        "discrete_index": {
+          "status": "OPEN",
+          "task_references": [
+            "T927",
+            "T937"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T927",
+            "T937"
+          ]
+        }
+      }
+    },
+    {
+      "path": "P4",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "NO_GO_SCOPED (J_q on regular module)",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "discrete_index": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        }
+      }
+    },
+    {
+      "path": "P5",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938"
+          ]
+        },
+        "discrete_index": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938"
+          ]
+        }
+      }
+    },
+    {
+      "path": "P6",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "chirality_and_real_structure": {
+          "status": "NO_GO_SCOPED (J_q on regular module)",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "anomaly_and_CE": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "discrete_index": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938"
+          ]
+        }
+      }
+    }
+  ],
+  "warning": "Research-layer partial status is NOT a physical gate; original physical gate criteria unchanged."
+}

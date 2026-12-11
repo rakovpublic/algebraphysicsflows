@@ -15,9 +15,13 @@ public final class TwoTierFlow {
     public static IAlgebraFlow<RationalMatrix> dixonThetaFoldModuleCertificate(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-theta-fold-module-certificate");
     }
-    /** Nucleus monomials Theta L_q. Squares are read off the actual product; none is a native KO-6 Dirac. */
+    /** Nucleus monomials Theta L_q: necessary conditions only (square, antilinearity, fold). Not a KO-6 triple. */
     public static IAlgebraFlow<RationalMatrix> dixonNativeKo6CandidateCertificate(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-native-ko6-candidate-certificate");
+    }
+    /** KO-6 audit of J_q=Theta L_q on the left regular Dixon module: J^2=-1, antiunitary, graded by L_i R_r, but order zero fails (scoped NO_GO). */
+    public static IAlgebraFlow<RationalMatrix> dixonJqKo6AuditCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-jq-ko6-audit-certificate");
     }
     public static IAlgebraFlow<RationalMatrix> oddScalarChannels(ConcreteMathematics math,RationalMatrix descriptor,RationalMatrix potentials) {
         return math.flow(math.rectangularMatrices,Collections.singletonList(descriptor)).performCustomResultOperation("CCDRFinitePath.semisimple-odd-scalar-channels",potentials);

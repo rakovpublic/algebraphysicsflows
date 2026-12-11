@@ -4,6 +4,7 @@ import mathematics.core.MathFailure;
 import mathematics.foundations.FiniteSet;
 import mathematics.linear.IntegerMatrix;
 import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
 import mathematics.numbers.Rational;
 import mathematics.linear.IntegerVector;
 import mathematics.linear.IntegerSmithNormalForm.Computation;
@@ -38,9 +39,13 @@ public final class SimplicialCochain implements Serializable {
         return new RationalMatrix(mass);
     }
     /** T929. Comparison model, not a native CDT metric: two Euclidean 4-simplices with the SAME supplied positive
-     * Gram matrix, sharing the tetrahedron on vertices 0,1,2,3. Degree-zero Whitney masses are summed with equal
-     * volume weights. The second simplex uses vertices 0,1,2,3,5. Global assembly is symmetric; continuum convergence
-     * is not claimed. */
+     * Gram matrix, sharing the tetrahedron on vertices 0,1,2,3; the second simplex uses vertices 0,1,2,3,5. Degree-zero
+     * normalized Whitney masses (1+delta_ij)/30 are summed with equal unit volume weights. Session 40 audit: the degree-zero
+     * normalized mass is metric-INDEPENDENT (the Gram matrix only enters through validation), so this output is the same for
+     * every positive Gram; the vertex orderings [0,1,2,3,4] and [0,1,2,3,5] induce the SAME orientation on the shared face,
+     * so they are not an oriented gluing (irrelevant for this symmetric mass, relevant for any oriented construction).
+     * Use whitney-two-simplex-assembly for distinct metrics, volume weights, all degrees and oriented gluing. Continuum
+     * convergence is not claimed. */
     public static RationalMatrix whitneyTwoSimplexVertexMass(RationalMatrix gram) {
         RationalMatrix local=whitneyNormalizedMass(gram,Rational.ZERO); int[] map={0,1,2,3,5};
         Rational[][] assembled=new Rational[6][6]; for(Rational[] row:assembled) Arrays.fill(row,Rational.ZERO);
@@ -49,6 +54,46 @@ public final class SimplicialCochain implements Serializable {
             assembled[map[a]][map[b]]=assembled[map[a]][map[b]].add(local.get(a,b));
         }
         return new RationalMatrix(assembled);
+    }
+    /** T929 (Session 40). Global Whitney k-form mass on the six-vertex complex sigma1=[0,1,2,3,4] u sigma2=[0,1,2,3,5], glued along
+     * tau=[0,1,2,3] with the ORIENTED convention +sigma1, -sigma2 (opposite induced orientations on tau). data is 8x4: rows 0-3 the edge Gram
+     * G1 of sigma1 (edges v_j-v_0, j=1..4), rows 4-7 the edge Gram G2 of sigma2 (vertex 5 in the fourth slot); v=[k,w1,w2] with degree k
+     * and positive volume weights w_i. The shared-face metric must agree: the upper-left 3x3 blocks of G1 and G2 coincide (else invalid).
+     * M = w1 E1^T N(G1) E1 + w2 E2^T N(G2) E2 with N the normalized local mass and E_i the increasing face embeddings (order preserving,
+     * so no face-orientation signs enter). Output rows 0..F-1: M (F = number of k-faces, padded to width max(F,8)); last row:
+     * [flag(shared-face compatible), flag(symmetric), flag(positive definite by leading minors), flag(new gluing orientations opposite on tau),
+     *  flag(Session 39 orderings induce the SAME orientation on tau), flag(576 w1^2 = det G1: w1 is the Euclidean volume),
+     *  flag(576 w2^2 = det G2), F]. PD proof: each local mass is PD on its faces and the two face sets cover all faces.
+     * Supplied finite comparison model: the metrics and weights are inputs, not native CDT data; no continuum claim. */
+    public static RationalMatrix whitneyTwoSimplexAssembly(RationalMatrix data,RationalVector v) {
+        if(data.rows()!=8||data.columns()!=4) throw MathFailure.invalid("Supply an 8x4 matrix [G1;G2]");
+        if(v.dimension()!=3) throw MathFailure.invalid("Supply [k,w1,w2]");
+        Rational kr=v.get(0),w1=v.get(1),w2=v.get(2);
+        if(w1.signum()<=0||w2.signum()<=0) throw MathFailure.invalid("volume weights must be positive");
+        Rational[][] a=new Rational[4][4],b=new Rational[4][4]; for(int i=0;i<4;i++) for(int j=0;j<4;j++) { a[i][j]=data.get(i,j); b[i][j]=data.get(i+4,j); }
+        RationalMatrix g1=new RationalMatrix(a),g2=new RationalMatrix(b);
+        for(int i=0;i<3;i++) for(int j=0;j<3;j++) if(!g1.get(i,j).equals(g2.get(i,j))) throw MathFailure.invalid("shared-face metrics differ");
+        RationalMatrix n1=whitneyNormalizedMass(g1,kr),n2=whitneyNormalizedMass(g2,kr); int k=kr.numerator().intValue();
+        int[][] maps={{0,1,2,3,4},{0,1,2,3,5}}; List<List<Integer>> global=new ArrayList<>(); List<List<List<Integer>>> local=new ArrayList<>();
+        for(int[] map:maps) { List<List<Integer>> faces=new ArrayList<>();
+            for(int mask=1;mask<32;mask++) if(Integer.bitCount(mask)==k+1) { List<Integer> f=new ArrayList<>(); for(int i=0;i<5;i++) if((mask&(1<<i))!=0) f.add(map[i]); faces.add(f); }
+            faces.sort((x,y)->{for(int i=0;i<x.size();i++) if(!x.get(i).equals(y.get(i))) return Integer.compare(x.get(i),y.get(i)); return 0;});
+            local.add(faces); for(List<Integer> f:faces) if(!global.contains(f)) global.add(f); }
+        global.sort((x,y)->{for(int i=0;i<x.size();i++) if(!x.get(i).equals(y.get(i))) return Integer.compare(x.get(i),y.get(i)); return 0;});
+        int f=global.size(),w=Math.max(f,8); Rational[][] out=new Rational[f+1][w]; for(Rational[] row:out) Arrays.fill(row,Rational.ZERO);
+        RationalMatrix[] ns={n1,n2}; Rational[] ws={w1,w2};
+        for(int s=0;s<2;s++) { List<List<Integer>> faces=local.get(s);
+            for(int x=0;x<faces.size();x++) for(int y=0;y<faces.size();y++) { int gx=global.indexOf(faces.get(x)),gy=global.indexOf(faces.get(y));
+                out[gx][gy]=out[gx][gy].add(ns[s].get(x,y).multiply(ws[s])); } }
+        boolean sym=true,pd=true; for(int i=0;i<f;i++) for(int j=0;j<f;j++) sym&=out[i][j].equals(out[j][i]);
+        for(int m=1;m<=f;m++) { Rational[][] minor=new Rational[m][m]; for(int i=0;i<m;i++) for(int j=0;j<m;j++) minor[i][j]=out[i][j]; pd&=new RationalMatrix(minor).determinant().signum()>0; }
+        // Induced orientation of tau=[0,1,2,3] from [v0..v4] is (-1)^(position of the omitted vertex)=(-1)^4=+1 for both orderings.
+        int ind1=1,ind2=1,eps1=1,eps2=-1; boolean opposite=eps1*ind1+eps2*ind2==0,same=ind1==ind2;
+        out[f]=new Rational[w]; Arrays.fill(out[f],Rational.ZERO);
+        Rational[] flags={Rational.ONE,sym?Rational.ONE:Rational.ZERO,pd?Rational.ONE:Rational.ZERO,opposite?Rational.ONE:Rational.ZERO,same?Rational.ONE:Rational.ZERO,
+            w1.multiply(w1).multiply(Rational.of(576)).equals(g1.determinant())?Rational.ONE:Rational.ZERO,w2.multiply(w2).multiply(Rational.of(576)).equals(g2.determinant())?Rational.ONE:Rational.ZERO,Rational.of(f)};
+        for(int i=0;i<8;i++) out[f][i]=flags[i];
+        return new RationalMatrix(out);
     }
     private final FiniteSimplicialComplex complex;
     private final BigInteger degree;

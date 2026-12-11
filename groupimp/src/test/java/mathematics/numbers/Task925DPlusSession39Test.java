@@ -23,6 +23,7 @@ public class Task925DPlusSession39Test {
         for(int eps:new int[]{-1,1}) for(int s:new int[]{-1,1}){
             RationalMatrix c=get(DAOModuleFlow.nativeNoncentralGradingCertificate(m,v(eps,s)));
             expect(c,0,0,3); expect(c,0,1,6); expect(c,0,6,1); expect(c,0,7,1);
+            // Session 40: the central-only flag no longer requires skew dim 0 of the I-linear commutant (L_n P_s, L_n P_k are skew).
             expect(c,1,0,1); expect(c,1,1,0); expect(c,1,2,64);
             expect(c,2,1,1);
             assertEquals(Rational.ZERO,c.get(1,5));
@@ -63,6 +64,8 @@ public class Task925DPlusSession39Test {
         ConcreteMathematics m=new ConcreteMathematics();
         for(int eps:new int[]{-1,1}){
             RationalMatrix c=get(DAOModuleFlow.abelianDescentCasimirCertificate(m,v(eps,1)));
+            // Session 40: column 1 now means "colour REAL-trace d-tensor vanishes" (true: real skew generators); Session 39 meant "nonzero"
+            // and produced 0. The nonzero complex cubic trace is row 4 (Task925DPlusSession40Test).
             expect(c,0,0,1); expect(c,0,1,1); expect(c,0,2,1); expect(c,0,3,1);
             assertTrue(c.get(0,4).numerator().intValue()>1);
             assertTrue(c.get(0,5).numerator().intValue()>1);
