@@ -706,4 +706,75 @@ public final class FiniteCausalSet implements Serializable {
         for (int i = 0; i < edgeRows.size(); i++) { java.util.BitSet r = (java.util.BitSet) edgeRows.get(i).clone(); plain.add(r); java.util.BitSet a = (java.util.BitSet) r.clone(); if (target.get(i)) a.set(n); aug.add(a); }
         return s42Gf2Rank(plain) == s42Gf2Rank(aug);
     }
+
+    // ===================== Session 43 (T978, T979; prompt Tasks 44-47): Benincasa-Dowker action/operator and orientation realizers =====================
+    /** N_k = number of related pairs a < b with exactly k elements strictly between them, k = 0..maxK. */
+    public long[] intervalAbundances(int maxK) {
+        long[] n=new long[maxK+1];
+        for(int a=0;a<size;a++) for(int b=0;b<size;b++) if(precedes(a,b)) { int k=intervalSize(a,b)-2; if(k<=maxK) n[k]++; }
+        return n;
+    }
+    /** Retarded 2D Benincasa-Dowker operator (l = 1): B = -2 I + 4 L_0 - 8 L_1 + 4 L_2, L_k(x,y) = 1 iff y < x with k elements strictly between. */
+    public mathematics.linear.RationalMatrix benincasaDowker2D() {
+        Rational[][] b=new Rational[size][size];
+        for(int x=0;x<size;x++) for(int y=0;y<size;y++) { Rational v=Rational.ZERO; if(x==y) v=Rational.of(-2);
+            else if(precedes(y,x)) { int k=intervalSize(y,x)-2; v=k==0?Rational.of(4):k==1?Rational.of(-8):k==2?Rational.of(4):Rational.ZERO; }
+            b[x][y]=v; }
+        return new mathematics.linear.RationalMatrix(b);
+    }
+    /** A linear extension (topological order) of the causal set: past elements first. */
+    public int[] linearExtension() {
+        int[] indeg=new int[size]; for(int a=0;a<size;a++) for(int b=0;b<size;b++) if(precedes(a,b)) indeg[b]++;
+        int[] out=new int[size]; boolean[] done=new boolean[size];
+        for(int t=0;t<size;t++) { int pick=-1; for(int c=0;c<size;c++) if(!done[c]&&indeg[c]==0) { pick=c; break; } if(pick<0) throw new IllegalStateException("cycle");
+            done[pick]=true; out[t]=pick; for(int b=0;b<size;b++) if(precedes(pick,b)) indeg[b]--; }
+        return out;
+    }
+    /**
+     * T978 (Session 43). Benincasa-Dowker action and wave operator from the incidence/interval machinery. Rows (8 columns):
+     * 0: [N, N_0, N_1, N_2, N_3, S_2D = N - 2N_0 + 4N_1 - 2N_2, S_4D = N - N_0 + 9N_1 - 16N_2 + 8N_3, #relations];
+     * 1: [flag(B is lower triangular in a linear extension), multiplicity of eigenvalue -2 (exact characteristic polynomial (x+2)^N),
+     *     rank B, dim ker B, dim ker B^T, finite index dim ker B - dim ker B^T, flag(B - (-2) I nilpotent and nonzero), N];
+     * 2: [#neg, #pos, #zero eigenvalues of the symmetrised operator B + B^T, det(B + B^T) sign, 0, 0, 0, 0].
+     */
+    public mathematics.linear.RationalMatrix benincasaDowkerCertificate() {
+        if(size<1||size>40) throw mathematics.core.MathFailure.invalid("Causal set size 1..40");
+        long[] n=intervalAbundances(3); long N=size;
+        long s2=N-2*n[0]+4*n[1]-2*n[2],s4=N-n[0]+9*n[1]-16*n[2]+8*n[3];
+        mathematics.linear.RationalMatrix B=benincasaDowker2D(); int[] ext=linearExtension(); int[] pos=new int[size]; for(int i=0;i<size;i++) pos[ext[i]]=i;
+        boolean tri=true; for(int x=0;x<size;x++) for(int y=0;y<size;y++) if(B.get(x,y).signum()!=0&&pos[y]>pos[x]) tri=false;
+        mathematics.calculus.Polynomial cp=B.characteristicPolynomial(); int mult=cp.rootMultiplicity(Rational.of(-2));
+        int rank=B.rank(),kerB=size-rank,kerBt=size-B.transpose().rank();
+        mathematics.linear.RationalMatrix nil=B.add(mathematics.linear.RationalMatrix.identity(size).scale(Rational.of(2)));
+        boolean nilOk=!nil.isZero()&&nil.pow(java.math.BigInteger.valueOf(size)).isZero();
+        mathematics.linear.RationalMatrix sym=B.add(B.transpose()); int[] in=SimplexEdgeGeometry.inertia(sym);
+        return new mathematics.linear.RationalMatrix(new Rational[][]{
+            {Rational.of(N),Rational.of(n[0]),Rational.of(n[1]),Rational.of(n[2]),Rational.of(n[3]),Rational.of(s2),Rational.of(s4),Rational.of(relationCount())},
+            {tri?Rational.ONE:Rational.ZERO,Rational.of(mult),Rational.of(rank),Rational.of(kerB),Rational.of(kerBt),Rational.of(kerB-kerBt),nilOk||size==1?Rational.ONE:Rational.ZERO,Rational.of(N)},
+            {Rational.of(in[0]),Rational.of(in[1]),Rational.of(in[2]),Rational.of(sym.determinant().signum()),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO}});
+    }
+    /**
+     * T979 (Session 43; prompt Tasks 44/45). Spatial orientation of a 2D order C(p) (light-cone coordinates (i, p[i])). The spatial
+     * reflection swaps the light-cone coordinates; it maps C(p) onto C(p^-1) through i -> p[i], an order isomorphism, so every
+     * order-invariant observable takes equal values on a sprinkling and its mirror image. Orientation is the ORDERED realizer
+     * (L_u, L_v); the certificate enumerates all linear extensions and all realizers {L1, L2} (L1 n L2 = order) and all automorphisms,
+     * and counts the automorphisms that exchange the two coordinate extensions (then the mirror image is the same labelled causal set
+     * up to relabelling and orientation is not even definable from the order). Input permutation (n <= 8). Row (8 columns):
+     * [n, #linear extensions, #unordered realizers, flag(i -> p[i] is an isomorphism C(p) -> C(p^-1)), #automorphisms,
+     *  #orientation-reversing automorphisms, flag(order alone does not fix the orientation), flag(identity p: chain)].
+     */
+    public static mathematics.linear.RationalMatrix orientationRealizerCertificate(int[] p) {
+        int n=p.length; if(n<1||n>8) throw mathematics.core.MathFailure.invalid("Permutation length 1..8");
+        FiniteCausalSet c=twoDimensionalOrder(p); int[] inv=new int[n]; for(int i=0;i<n;i++) inv[p[i]]=i; FiniteCausalSet m=twoDimensionalOrder(inv);
+        boolean iso=true; for(int a=0;a<n;a++) for(int b=0;b<n;b++) if(c.precedes(a,b)!=m.precedes(p[a],p[b])) iso=false;
+        List<int[]> ext=new ArrayList<>(); int[] perm=new int[n]; for(int i=0;i<n;i++) perm[i]=i;
+        do { boolean ok=true; int[] pos=new int[n]; for(int i=0;i<n;i++) pos[perm[i]]=i; for(int a=0;a<n&&ok;a++) for(int b=0;b<n&&ok;b++) if(c.precedes(a,b)&&pos[a]>pos[b]) ok=false; if(ok) ext.add(pos.clone()); } while(nextPermutation(perm));
+        int realizers=0; for(int x=0;x<ext.size();x++) for(int y=x;y<ext.size();y++) { int[] u=ext.get(x),v=ext.get(y); boolean ok=true;
+            for(int a=0;a<n&&ok;a++) for(int b=0;b<n&&ok;b++) if(a!=b) { boolean both=u[a]<u[b]&&v[a]<v[b]; if(both!=c.precedes(a,b)) ok=false; } if(ok) realizers++; }
+        int autos=0,reversing=0; for(int i=0;i<n;i++) perm[i]=i;
+        do { boolean ok=true; for(int a=0;a<n&&ok;a++) for(int b=0;b<n&&ok;b++) if(c.precedes(a,b)!=c.precedes(perm[a],perm[b])) ok=false;
+            if(ok) { autos++; boolean rev=true; for(int a=0;a<n&&rev;a++) for(int b=0;b<n&&rev;b++) if(a!=b) { boolean uab=a<b, vab=p[a]<p[b]; boolean u2=p[perm[a]]<p[perm[b]], v2=perm[a]<perm[b]; if(uab!=u2||vab!=v2) rev=false; } if(rev) reversing++; } } while(nextPermutation(perm));
+        boolean chain=true; for(int i=0;i<n;i++) chain&=p[i]==i;
+        return new mathematics.linear.RationalMatrix(new Rational[][]{{Rational.of(n),Rational.of(ext.size()),Rational.of(realizers),iso?Rational.ONE:Rational.ZERO,Rational.of(autos),Rational.of(reversing),iso?Rational.ONE:Rational.ZERO,chain?Rational.ONE:Rational.ZERO}});
+    }
 }

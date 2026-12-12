@@ -101,6 +101,46 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cstSpinCocycleCertificate(ConcreteMathematics m,RationalMatrix x) {
         return m.flow(m.rectangularMatrices,Collections.singletonList(x)).performOneOperandOperation("CCDRFinitePath.cst-spin-cocycle-certificate");
     }
+    /** T969 (Session 43). Ordinary versus alternative (flexible) order-zero defects on actual tables. Input [code]: 0 O, 1 CxO, 2 HxO, 3 Dixon, 4 Two-Tier, 5 H, 6 CxH. */
+    public static IAlgebraFlow<RationalMatrix> alternativeOrderZeroCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.alternative-order-zero-certificate");
+    }
+    /** T970 (Session 43). Colour (stab e_u in Der O), L_H / ad_H weak candidates, commutant lattice, chiral split and skew centre on Dixon T. Input [u]. */
+    public static IAlgebraFlow<RationalMatrix> dixonWeakColourLatticeCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-weak-colour-lattice-certificate");
+    }
+    /** T975 (Session 43). Anomaly classification of the operator-derived Dixon charge family (no supplied charges). Input [u]. */
+    public static IAlgebraFlow<RationalMatrix> dixonDerivedChargeFamily(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-derived-charge-family");
+    }
+    /** T975 (Session 43). Exact abelian charge-family classification of a chiral content with couplings / Majorana / linear restrictions. */
+    public static IAlgebraFlow<RationalMatrix> chargeFamilyClassification(ConcreteMathematics m,RationalMatrix x) {
+        return m.flow(m.rectangularMatrices,Collections.singletonList(x)).performOneOperandOperation("CCDRFinitePath.charge-family-classification");
+    }
+    /** T971-T974 (Session 43). Triality algebra of the actual octonion table, slot S3, g2 fixed part, O^3 intertwiner. Input [1]. */
+    public static IAlgebraFlow<RationalMatrix> octonionTrialityCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.octonion-triality-certificate");
+    }
+    /** T976 (Session 43). Simplex metric, barycentric gradients, Whitney mass matrix from squared edge lengths. Input [d, l_01, ...]. */
+    public static IAlgebraFlow<RationalMatrix> simplexEdgeWhitneyCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.simplex-edge-whitney-certificate");
+    }
+    /** T977 (Session 43). Wick-rotation realisability threshold of a CDT (k, d+1-k) simplex. Input [d, k]. */
+    public static IAlgebraFlow<RationalMatrix> cdtWickRotationThreshold(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-wick-rotation-threshold");
+    }
+    /** T977 (Session 43). Equilateral dihedral cosine and maximal positive-deficit hinge valence. Input [d]. */
+    public static IAlgebraFlow<RationalVector> equilateralReggeDeficit(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performOneOperandOperation("CCDRFinitePath.equilateral-regge-deficit");
+    }
+    /** T978 (Session 43). Benincasa-Dowker action, retarded wave operator spectrum and finite index. Input strict-order 0/1 matrix. */
+    public static IAlgebraFlow<RationalMatrix> cstBenincasaDowkerCertificate(ConcreteMathematics m,RationalMatrix x) {
+        return m.flow(m.rectangularMatrices,Collections.singletonList(x)).performOneOperandOperation("CCDRFinitePath.cst-benincasa-dowker-certificate");
+    }
+    /** T979 (Session 43). Orientation of a 2D order: mirror isomorphism, realizers, orientation-reversing automorphisms. Input permutation. */
+    public static IAlgebraFlow<RationalMatrix> cstOrientationRealizerCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-orientation-realizer-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))
                 .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);

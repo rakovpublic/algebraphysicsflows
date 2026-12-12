@@ -1,0 +1,57 @@
+{
+  "session": 43,
+  "date": "2026-12-12",
+  "input_head": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "input_tree": "ca17e5cf940c090b2294b38c37ca8bf6abb5dd61",
+  "parent": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session42 work committed upstream as 9daefed (tree equal to local a7b6b65 apart from evidence); Session43 committed locally on top; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T981",
+  "blockers": [
+    {
+      "id": "B43-1",
+      "path": "P1/P4",
+      "blocker": "order zero on regular Dixon/Two-Tier modules",
+      "exact_reason": "associator = order-zero defect; flexibility fails on HxO factors (T969)",
+      "next": "nonregular modules (Task 5) or envelope category (S42 T952)"
+    },
+    {
+      "id": "B43-2",
+      "path": "P1",
+      "blocker": "chirality selection on T",
+      "exact_reason": "Gamma_q conjugate within the commutant (T970)",
+      "next": "a native datum breaking Sp(1)_R (fold/time orientation)"
+    },
+    {
+      "id": "B43-3",
+      "path": "P1",
+      "blocker": "hypercharge on the Dixon carrier",
+      "exact_reason": "derived anomaly-free family forces q[(1,2)+]=q[(1,1)-] (T975)",
+      "next": "other chiral splits / nonregular modules, then reclassify"
+    },
+    {
+      "id": "B43-4",
+      "path": "P1",
+      "blocker": "generation count",
+      "exact_reason": "no native principle choosing O^n (T974)",
+      "next": "equivariant index on O^3 with native Dirac"
+    },
+    {
+      "id": "B43-5",
+      "path": "P2/P5",
+      "blocker": "CST orientation",
+      "exact_reason": "mirror order isomorphism (T979)",
+      "next": "realizer data as supplied fibre structure"
+    },
+    {
+      "id": "B43-6",
+      "path": "P2/P5",
+      "blocker": "CST index from BD",
+      "exact_reason": "retarded B always invertible (T978)",
+      "next": "non-retarded/symmetrised operators with grading"
+    }
+  ]
+}

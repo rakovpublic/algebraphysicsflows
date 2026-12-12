@@ -1,0 +1,55 @@
+{
+  "session": 43,
+  "date": "2026-12-12",
+  "input_head": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "input_tree": "ca17e5cf940c090b2294b38c37ca8bf6abb5dd61",
+  "parent": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session42 work committed upstream as 9daefed (tree equal to local a7b6b65 apart from evidence); Session43 committed locally on top; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T981",
+  "carriers": [
+    {
+      "carrier": "O (8)",
+      "D_ord": 21,
+      "D_alt": 0,
+      "left_nucleus": 1,
+      "note": "AOZ holds"
+    },
+    {
+      "carrier": "CxO (16)",
+      "D_ord": 42,
+      "D_alt": 0,
+      "left_nucleus": 2,
+      "note": "AOZ holds"
+    },
+    {
+      "carrier": "HxO (32)",
+      "D_ord": 336,
+      "D_alt": 126,
+      "left_nucleus": 4,
+      "note": "AOZ fails"
+    },
+    {
+      "carrier": "Dixon CxHxO (64)",
+      "D_ord": 672,
+      "D_alt": 252,
+      "left_nucleus": 8,
+      "weak": "L_H doublets / ad_H 1+3",
+      "colour": "stab(e_u) su(3) commutes with L_H",
+      "commutant_colour_LH": 96,
+      "chiral": "Gamma_q choice (Sp(1)_R orbit)",
+      "derived_abelian_family": 6,
+      "anomaly_free": "three planes; no hypercharge"
+    },
+    {
+      "carrier": "Two-Tier (128)",
+      "D_ord": 3840,
+      "D_alt": 1872,
+      "left_nucleus": 16,
+      "note": "AOZ fails; gauge lattice not computed"
+    }
+  ]
+}

@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION42_T941_PLUS_ON_2E17BE8",
+  "current_phase": "SESSION43_T969_PLUS_ON_9DAEFED",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T941-T968",
-  "current_task_status": "T941 (P) derived in category C up to kappa-conjugate Z2xZ2 (L selects P+); T942 enlargements classified (min 62; 64 unique with multiplicity); T943 unit trivialises U(1)_Y stabiliser; T944 D = a D_re (unit+kappa), scale unselected; T963 lattice Z4 forbids D; T948 CST spin structures supplied; T951 su(2) sector 0; T952/T953 Dixon envelope M16(C), min order-zero 8 regular copies; others OPEN/scoped",
-  "last_completed_action_id": "Session42 T941+; no physical promotion",
-  "last_source_change": "six operations (polarisation-derivation-certificate, order-zero-enlargement-certificate, order-zero-enlargement-classification, singlet-phase-reduction-certificate, dixon-envelope-order-zero-certificate, cst-spin-cocycle-certificate); catalog 3600 ops/142 builders",
-  "last_successful_test": "Maven 2002 tests/275 suites 0F/0E/0S BUILD SUCCESS; Python 492 OK (baseline 2e17be8: 1995/274, 483 OK); CI_NOT_RUN",
+  "current_task_id": "T969-T980",
+  "current_task_status": "T969 AOZ fails on Dixon/Two-Tier; T970 native L_H doublets, colour commutes, chirality a choice, commutants 96/60; T975 derived family = three planes, no hypercharge; SM uniqueness conditional (control); T971-T974 triality, no generation count; T976/T977 edge-length metrics, Wick 7/12; T978 BD index 0; T979 orientation needs one bit",
+  "last_completed_action_id": "Session43 T969+; no physical promotion",
+  "last_source_change": "ten operations (alternative-order-zero-certificate, dixon-weak-colour-lattice-certificate, dixon-derived-charge-family, charge-family-classification, octonion-triality-certificate, simplex-edge-whitney-certificate, cdt-wick-rotation-threshold, equilateral-regge-deficit, cst-benincasa-dowker-certificate, cst-orientation-realizer-certificate)",
+  "last_successful_test": "Final clean verify on 9daefed+Session43: Maven 2009 tests / 276 suites, 0 failures, 0 errors, 0 skipped (51:08, JDK 17.0.21.1, Maven 3.9.11); Python 502 OK; CI_NOT_RUN.",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T969",
-  "current_input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "next_task_id": "T981",
+  "current_input_head": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -839,5 +839,23 @@
     "gates_passed": "0/36",
     "report": "SESSION42_REPORT_T941_PLUS.md",
     "verification": "TASK941_PLUS_VERIFICATION_SUMMARY.json"
+  },
+  "session42_current_fields_historical": {
+    "current_phase": "SESSION42_T941_PLUS_ON_2E17BE8",
+    "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
+    "current_task_id": "T941-T968",
+    "current_task_status": "T941 (P) derived in category C up to kappa-conjugate Z2xZ2 (L selects P+); T942 enlargements classified (min 62; 64 unique with multiplicity); T943 unit trivialises U(1)_Y stabiliser; T944 D = a D_re (unit+kappa), scale unselected; T963 lattice Z4 forbids D; T948 CST spin structures supplied; T951 su(2) sector 0; T952/T953 Dixon envelope M16(C), min order-zero 8 regular copies; others OPEN/scoped",
+    "last_completed_action_id": "Session42 T941+; no physical promotion",
+    "last_source_change": "six operations (polarisation-derivation-certificate, order-zero-enlargement-certificate, order-zero-enlargement-classification, singlet-phase-reduction-certificate, dixon-envelope-order-zero-certificate, cst-spin-cocycle-certificate); catalog 3600 ops/142 builders",
+    "last_successful_test": "Maven 2002 tests/275 suites 0F/0E/0S BUILD SUCCESS; Python 492 OK (baseline 2e17be8: 1995/274, 483 OK); CI_NOT_RUN",
+    "next_task_id": "T969",
+    "current_input_head": "2e17be8316a2147685eba080379a48ac37a4fc15"
+  },
+  "session43_update": {
+    "SM": "NOT_DERIVED",
+    "six_paths": "OPEN",
+    "gates_passed": "0/36",
+    "report": "SESSION43_REPORT_T969_PLUS.md",
+    "verification": "TASK969_PLUS_VERIFICATION_SUMMARY.json"
   }
 }

@@ -1,0 +1,63 @@
+{
+  "session": 43,
+  "date": "2026-12-12",
+  "input_head": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "input_tree": "ca17e5cf940c090b2294b38c37ca8bf6abb5dd61",
+  "parent": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session42 work committed upstream as 9daefed (tree equal to local a7b6b65 apart from evidence); Session43 committed locally on top; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T981",
+  "controls": [
+    {
+      "claim": "T969 ranks (H, CxH, O, CxO, HxO, Dixon)",
+      "java": "AlternativeOrderZero exact sparse ranks",
+      "independent": "CD model, float rank of +- deduplicated rows",
+      "agreement": true
+    },
+    {
+      "claim": "T970 Der 14, stab 8, Casimir spectra, commutation, content, commutants 96/60",
+      "java": "DixonWeakColourLattice exact",
+      "independent": "CD model, SVD + zero eigenvalues of sum ad^T ad",
+      "agreement": true
+    },
+    {
+      "claim": "T970 skew-centre dimensions 1/6",
+      "java": "SparseOperatorAlgebra.centre",
+      "independent": "consistency 60 = 2 sum m^2 (no separate numeric centre computation)",
+      "agreement": true
+    },
+    {
+      "claim": "T975 SM control and Dixon cubic factorisation",
+      "java": "ChargeFamilyClassifier",
+      "independent": "sympy solve/factor_list",
+      "agreement": true
+    },
+    {
+      "claim": "T971 tri dim 28, 6 slot maps, fixed/omega 14/14",
+      "java": "OctonionTriality exact",
+      "independent": "CD model 84-parameter SVD",
+      "agreement": true
+    },
+    {
+      "claim": "T977 thresholds",
+      "java": "Lagrange interpolation + rational roots",
+      "independent": "sympy determinants",
+      "agreement": true
+    },
+    {
+      "claim": "T976 Whitney triangle",
+      "java": "closed formula",
+      "independent": "explicit coordinates + midpoint rule",
+      "agreement": true
+    },
+    {
+      "claim": "T978/T979 counts",
+      "java": "FiniteCausalSet",
+      "independent": "brute force",
+      "agreement": true
+    }
+  ]
+}

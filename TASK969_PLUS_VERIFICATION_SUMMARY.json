@@ -1,0 +1,55 @@
+{
+  "session": 43,
+  "input_head": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "environment": {
+    "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+    "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+    "python": "3.14.4",
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify (historical 'clean test' still valid; verify used as in prior sessions)"
+  },
+  "baseline": {
+    "head": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+    "maven": "ABORTED after 92 suites / 544 tests / 0 failures / 0 errors (stopped at ~37 min to free CPU; prior committed-equivalent baseline a7b6b65 = 2002 tests / 275 suites PASS in Session42)",
+    "python": {
+      "tests": 492,
+      "result": "OK",
+      "duration_s": 2187
+    }
+  },
+  "final": {
+    "tree": "9daefed + Session43 changes (sha256 of 14 changed files unchanged between Maven start and end)",
+    "maven": {
+      "result": "BUILD SUCCESS",
+      "suites": 276,
+      "tests": 2009,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration": "51:08 min",
+      "start": "2026-12-12T11:54:20Z",
+      "end": "2026-12-12T12:45:30Z",
+      "surefire_xml_checked": true
+    },
+    "python": {
+      "tests": 502,
+      "result": "OK",
+      "duration_s": 1287.5
+    }
+  },
+  "deltas": {
+    "maven_tests": "+7 (2002 -> 2009)",
+    "maven_suites": "+1 (275 -> 276)",
+    "python_tests": "+10 (492 -> 502)",
+    "regressions": "none (all 2009 pass; all 502 pass)",
+    "catalog": "3600 -> 3610 operations, 142 builders"
+  },
+  "targeted_runs": [
+    "Task969PlusSession43Test: 7 tests, 0 failures (60.5 s targeted; 62.6 s in full run)",
+    "tools/test_task969_plus_independent.py: 10 tests OK (62 s)",
+    "sync_native_catalog --check, coverage --check (4159 concepts), continuation_native_probe --check (63), generate_reference_fixtures --check (104): pass"
+  ],
+  "ci": "CI_NOT_RUN (TASK969_PLUS_CI_EVIDENCE.json)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36"
+}

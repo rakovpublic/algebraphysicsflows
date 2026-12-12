@@ -1,5 +1,17 @@
 # SM_DERIVATION_PROGRESS
 
+## Session43 CURRENT — T969+ order zero, Dixon lattice, charges, triality, CDT/CST geometry; next T981 (2026-12-12)
+
+Input HEAD 9daefed65e349ac98e21f77fe9b1d2683ddf7b87 (Session42 work committed on 2e17be8). Session43 committed locally on ccdr-derivation-audit (not pushed); no history writes.
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T969: order-zero defect = associator; alternative (flexible) order zero holds on O, C⊗O but fails on H⊗O/Dixon/Two-Tier (126/252/1872). T970: native L_H gives pure weak doublets on Dixon (1⊕3 only for ad_H); colour stab(e_u) commutes with L_H, R_H, J; Comm = 96 (skew centre baryon-like); chirality Γ = −J R_q is a choice on an Sp(1)_R orbit; content P+ = 2(1,2)+(3,2)+(3̄,2), P− = 4(1,1)+2(3,1)+2(3̄,1). T975: derived abelian family anomaly-free set = three planes, q[(1,2)+] = q[(1,1)−]: no hypercharge; SM uniqueness conditional (supplied control: Yukawas → unique Y; ν_R → (Y,B−L); Majorana → Y). T971–T974: tri(O) 28, S3 slot maps, g2 fixed; no generation count. T976/T977: edge-length metrics/Whitney; Wick thresholds 1/4, 1/2, 7/12. T978: BD index 0. T979: orientation needs one supplied bit. +10 operations (3610/142).
+
+**Verification:** Final clean verify on 9daefed+Session43: Maven 2009 tests / 276 suites, 0 failures, 0 errors, 0 skipped (51:08, JDK 17.0.21.1, Maven 3.9.11); Python 502 OK; CI_NOT_RUN.
+
+**Next T981:** nonregular Dixon modules with a native datum breaking Sp(1)_R (select Γ), then rerun T975; Two-Tier colour/weak lattice; non-abelian BRST on T970 content; Z3-graded Dirac index on O³; Whitney assembly on a 4D CDT slice. Authoritative: SESSION43_REPORT_T969_PLUS.md, docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md, TASK969_PLUS_*.json.
+
+> The Session42 'CURRENT' section below is now historical (preserved verbatim).
+
 ## Session42 CURRENT — T941+ derived polarisation, next T969 (2026-12-12)
 
 Input HEAD 2e17be8316a2147685eba080379a48ac37a4fc15 (Session41 checkpoint; Session41 source delta committed, 33 files byte-identical to the Session41 working tree), parent 2c6cc77 (Campaign34), grandparent 77ff4c7 (Session40). Session42 work committed locally on ccdr-derivation-audit (not pushed); no history writes.

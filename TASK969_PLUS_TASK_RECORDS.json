@@ -1,0 +1,432 @@
+{
+  "session": 43,
+  "date": "2026-12-12",
+  "input_head": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "input_tree": "ca17e5cf940c090b2294b38c37ca8bf6abb5dd61",
+  "parent": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session42 work committed upstream as 9daefed (tree equal to local a7b6b65 apart from evidence); Session43 committed locally on top; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T981",
+  "tasks": [
+    {
+      "id": "T969",
+      "prompt_tasks": [
+        1,
+        2,
+        3
+      ],
+      "path": "P1/P4 (DA/O and Two-Tier tables)",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "[L_a,R_b] = -(a,x,b); AOZ <=> flexible. D_ord/D_alt: O 21/0, CxO 42/0, HxO 336/126, Dixon 672/252, Two-Tier 3840/1872; AOZ fails on every carrier containing HxO (proof: [q,q'] (x) associator).",
+      "operations": [
+        "alternative-order-zero-certificate"
+      ],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "nonregular modules (Task 5) under AOZ",
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §1",
+      "junit": "Task969PlusSession43Test.t969OrdinaryAndAlternativeOrderZeroOnActualTables",
+      "independent_control": "tools/test_task969_plus_independent.py (T969OrderZero)"
+    },
+    {
+      "id": "T970",
+      "prompt_tasks": [
+        4,
+        7,
+        14,
+        17,
+        20
+      ],
+      "path": "P1 (DA/O)",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "L_H: su(2) pure doublets (Casimir single 3/8); ad_H: 1+3 (historical result reproduced, adjoint-specific); colour=stab(e_u) in Der(O_T) commutes with L_H,R_H,J; Comm(colour+L_H)=96, skew centre 1 (baryon-like); Gamma_q=-J R_q conjugate in commutant (chirality is a choice); content P+=2(1,2)+(3,2)+(3b,2), P-=4(1,1)+2(3,1)+2(3b,1); Comm(colour,W,Gamma,J)=60, skew centre 6.",
+      "operations": [
+        "dixon-weak-colour-lattice-certificate"
+      ],
+      "supplied_inputs": [
+        "choice of chiral axis Gamma_3 (shown equivalent to Gamma_1, Gamma_2)"
+      ],
+      "next_concrete_calculation": "nonregular modules where Gamma is selected",
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §2",
+      "junit": "Task969PlusSession43Test.t970DixonColourWeakLatticeChiralSplitAndDerivedChargeFamily",
+      "independent_control": "tools/test_task969_plus_independent.py (T970DixonLattice)"
+    },
+    {
+      "id": "T975",
+      "prompt_tasks": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "path": "P1 (DA/O) + generic",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped no-go); SM uniqueness CONDITIONAL",
+      "result": "Derived family: rank-3 linear anomaly, dim V=3, cubic = c l1 l2 l3 (three planes), q[(1,2)+]=q[(1,1)-] forced: no derived hypercharge on this carrier/split. Supplied SM control: anomalies only 3 rays; +Yukawas unique Y; +nu_R Dirac plane (Y,B-L); +Majorana unique Y.",
+      "operations": [
+        "charge-family-classification",
+        "dixon-derived-charge-family"
+      ],
+      "supplied_inputs": [
+        "SM content (control only)"
+      ],
+      "next_concrete_calculation": "non-abelian BRST classes for derived reps (Task 30 remainder)",
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task969PlusSession43Test.t975ChargeClassifierControlsYukawaAndMajoranaSelection",
+      "independent_control": "tools/test_task969_plus_independent.py (T975Charges)"
+    },
+    {
+      "id": "T971",
+      "prompt_tasks": [
+        35
+      ],
+      "path": "P1/P4",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "tri(O)=28 on the actual table; S3 of slot maps (one flag pattern per permutation); theta fixed = g2 (14), omega part 14; slot reps pairwise inequivalent (theta outer).",
+      "operations": [
+        "octonion-triality-certificate"
+      ],
+      "supplied_inputs": [],
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §4",
+      "junit": "Task969PlusSession43Test.t971OctonionTrialityAndGenerationScope",
+      "independent_control": "tools/test_task969_plus_independent.py (T971Triality)"
+    },
+    {
+      "id": "T972",
+      "prompt_tasks": [
+        36
+      ],
+      "path": "P1",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "free Z_n shift actions on n diagonal copies commute with so(8) for n=1..4: equivariance does not single out n; equivariant index computation not performed.",
+      "operations": [
+        "octonion-triality-certificate (row 4)"
+      ],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "equivariant index of a Z3-graded Dirac operator on O^3",
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §4"
+    },
+    {
+      "id": "T973",
+      "prompt_tasks": [
+        37
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "intrinsic threefold structure = Z3 in Out(so(8)) = S3 realised on the actual table; it permutes three inequivalent modules.",
+      "operations": [
+        "octonion-triality-certificate"
+      ],
+      "supplied_inputs": [],
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §4"
+    },
+    {
+      "id": "T974",
+      "prompt_tasks": [
+        38
+      ],
+      "path": "P1",
+      "classification": "OPEN (scoped no-go for selection)",
+      "result": "under g2, O^3 = O (x) (1 + omega + omega-bar) = 8 + 16 (complex pair); multiplicity 3 appears only if O^3 is chosen; generation count NOT derived.",
+      "operations": [],
+      "supplied_inputs": [
+        "choice of O^3 as matter module"
+      ],
+      "next_concrete_calculation": "a native principle selecting the matter module among O^n",
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §4"
+    },
+    {
+      "id": "T976",
+      "prompt_tasks": [
+        39
+      ],
+      "path": "P1/P4 (CDT)",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "Gram metric, barycentric gradients g=G^-1, exact Whitney 1-form mass matrix from squared edge lengths; inertia exact.",
+      "operations": [
+        "simplex-edge-whitney-certificate"
+      ],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "assemble on an explicit CDT slice",
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task969PlusSession43Test.t976T977EdgeLengthMetricsWhitneyMassAndCdtWickThresholds",
+      "independent_control": "tools/test_task969_plus_independent.py (T976Geometry)"
+    },
+    {
+      "id": "T977",
+      "prompt_tasks": [
+        39,
+        41
+      ],
+      "path": "P1/P4 (CDT)",
+      "classification": "PROVEN_AND_IMPLEMENTED (deficit/threshold); OPEN (spectral overlap gaps)",
+      "result": "Wick thresholds 1/4 (2D), 1/3 and 1/2 (3D), 3/8 and 7/12 (4D) derived from face Gram determinants; equilateral cos=1/d, no flat hinge for d>=3 (Niven), valences 5 (3D), 4 (4D).",
+      "operations": [
+        "cdt-wick-rotation-threshold",
+        "equilateral-regge-deficit"
+      ],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "simplicial overlap gap bounds",
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task969PlusSession43Test.t976T977EdgeLengthMetricsWhitneyMassAndCdtWickThresholds",
+      "independent_control": "tools/test_task969_plus_independent.py (T976Geometry)"
+    },
+    {
+      "id": "T978",
+      "prompt_tasks": [
+        46,
+        47
+      ],
+      "path": "P2/P5 (CST)",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped no-go for index); OPEN (continuum comparison)",
+      "result": "BD abundances/actions S_2D, S_4D; retarded B = -2I + nilpotent in any linear extension: invertible, finite index 0 always; symmetrised inertia nontrivial.",
+      "operations": [
+        "cst-benincasa-dowker-certificate"
+      ],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "BD on sprinklings vs CDT Regge action",
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task969PlusSession43Test.t978BenincasaDowkerActionOperatorAndIndex",
+      "independent_control": "tools/test_task969_plus_independent.py (T978T979CausalSets)"
+    },
+    {
+      "id": "T979",
+      "prompt_tasks": [
+        44,
+        45
+      ],
+      "path": "P2/P5 (CST)",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "mirror (u,v)->(v,u) is an order isomorphism C(p)->C(p^-1): order invariants cannot detect orientation; minimal datum = ordered realizer (one bit for rigid prime orders); decomposable counterexample with orientation-reversing automorphism.",
+      "operations": [
+        "cst-orientation-realizer-certificate"
+      ],
+      "supplied_inputs": [
+        "orientation bit (supplied)"
+      ],
+      "next_concrete_calculation": "oriented fibres with realizer data",
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task969PlusSession43Test.t979OrientationRealizersOfTwoDimensionalOrders",
+      "independent_control": "tools/test_task969_plus_independent.py (T978T979CausalSets)"
+    },
+    {
+      "id": "T980",
+      "prompt_tasks": [
+        21,
+        25,
+        29
+      ],
+      "path": "audit",
+      "classification": "DONE (process)",
+      "result": "reproduction of 544, S41 singlet space, T937 descent through existing tests; historical 1+3 reproduced independently in T970.",
+      "operations": [],
+      "supplied_inputs": [],
+      "proof": "docs/audit/TASK969_PLUS_MATHEMATICAL_RESULTS.md §9"
+    },
+    {
+      "id": "prompt-5",
+      "prompt_tasks": [
+        5
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: nonregular Dixon modules"
+    },
+    {
+      "id": "prompt-6",
+      "prompt_tasks": [
+        6
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: split-bimodule order zero (Task 478 follow-up)"
+    },
+    {
+      "id": "prompt-8",
+      "prompt_tasks": [
+        8
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: self-adjoint Dixon fibre minimum"
+    },
+    {
+      "id": "prompt-9",
+      "prompt_tasks": [
+        9
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: native involution penalty"
+    },
+    {
+      "id": "prompt-10",
+      "prompt_tasks": [
+        10
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: rational constituents"
+    },
+    {
+      "id": "prompt-11",
+      "prompt_tasks": [
+        11
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: Two-Tier derivation algebra"
+    },
+    {
+      "id": "prompt-12",
+      "prompt_tasks": [
+        12
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: non-derivation colour actions on Two-Tier"
+    },
+    {
+      "id": "prompt-13",
+      "prompt_tasks": [
+        13
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: metric-skew compact subalgebras"
+    },
+    {
+      "id": "prompt-15",
+      "prompt_tasks": [
+        15
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: CDT soldered carrier"
+    },
+    {
+      "id": "prompt-16",
+      "prompt_tasks": [
+        16
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: carrier separating colour/chirality"
+    },
+    {
+      "id": "prompt-18",
+      "prompt_tasks": [
+        18
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: native C and H factors"
+    },
+    {
+      "id": "prompt-19",
+      "prompt_tasks": [
+        19
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: even-factor intersections"
+    },
+    {
+      "id": "prompt-22",
+      "prompt_tasks": [
+        22
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: derive (P) without C+L"
+    },
+    {
+      "id": "prompt-23",
+      "prompt_tasks": [
+        23
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: admissible polarisation classification"
+    },
+    {
+      "id": "prompt-24",
+      "prompt_tasks": [
+        24
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: native CDT polarisation rule"
+    },
+    {
+      "id": "prompt-26",
+      "prompt_tasks": [
+        26
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: real-factor Dirac moduli"
+    },
+    {
+      "id": "prompt-27",
+      "prompt_tasks": [
+        27
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: scalar sectors"
+    },
+    {
+      "id": "prompt-28",
+      "prompt_tasks": [
+        28
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: finite gauge fluctuations"
+    },
+    {
+      "id": "prompt-40",
+      "prompt_tasks": [
+        40
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: spin-h Dirac indices on CDT slices"
+    },
+    {
+      "id": "prompt-42",
+      "prompt_tasks": [
+        42
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: CDT spin transport"
+    },
+    {
+      "id": "prompt-43",
+      "prompt_tasks": [
+        43
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session43: fold defects on CDT slices"
+    },
+    {
+      "id": "CFS-A",
+      "classification": "OPEN",
+      "result": "not reached in Session43"
+    },
+    {
+      "id": "CFS-B",
+      "classification": "OPEN",
+      "result": "not reached in Session43"
+    },
+    {
+      "id": "CFS-C",
+      "classification": "OPEN",
+      "result": "not reached in Session43"
+    },
+    {
+      "id": "CFS-D",
+      "classification": "OPEN",
+      "result": "not reached in Session43"
+    },
+    {
+      "id": "CFS-E",
+      "classification": "OPEN",
+      "result": "not reached in Session43"
+    },
+    {
+      "id": "CFS-F",
+      "classification": "OPEN",
+      "result": "not reached in Session43"
+    },
+    {
+      "id": "CFS-G",
+      "classification": "OPEN",
+      "result": "not reached in Session43"
+    }
+  ]
+}
