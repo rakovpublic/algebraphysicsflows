@@ -1,0 +1,233 @@
+{
+  "session": 45,
+  "date": "2026-12-12",
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "input_tree": "dcf6cbcea0b9bd3be03d984b9c1bcb4276b30b1b",
+  "parent": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session44 source IS on the remote branch: bb3d3f5 (parent 7c523e2) is the remote ccdr-derivation-audit HEAD and its tree dcf6cbc is identical to the Session44 local commit 0e73dee; author is the placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned. Session44 statements \"committed locally / not pushed (no credentials)\" are stale. Session44 provenance otherwise confirmed.",
+  "working_tree": "Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1031",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements not recoverable from repository or inputs; reconstructed working definitions recorded in docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+  "tasks": [
+    {
+      "id": "T1022",
+      "original_tasks": [
+        8
+      ],
+      "legacy": "T983",
+      "path": "P1/P3",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "Sym(Comm L_T) = JSpin_3 = span{1, R_iq}; F = a0 + x.R_iq has spec a0 +- |x| (32 each); F > 0 iff forward Lorentz cone; boundary = 2 a0 P_u (T997 projectors, rank 32); fibre over S+ is a ray; F in Env_L iff x = 0.",
+      "operations": [
+        "dixon-self-adjoint-fibre"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/NativeFiniteDirac.java",
+      "proof": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md §1",
+      "junit": "Task1022PlusSession45Test.t1022SelfAdjointFibreLorentzCone",
+      "independent_control": "tools/test_task1022_plus_independent.py (T1022SelfAdjointFibre)",
+      "next_concrete_calculation": "none (closed); use the cone as CFS-A constraint set",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1023",
+      "original_tasks": [
+        9,
+        "CFS-A",
+        "CFS-B",
+        "CFS-C"
+      ],
+      "legacy": "T984, T1015-T1017",
+      "path": "P3",
+      "classification": "PROVEN_AND_IMPLEMENTED (Task 9, CFS-B b=0, CFS-C no-selection); CFS-A PARTIALLY_PROVEN",
+      "result": "A^2 - tA + a^2 b^2 = 0, L = 16 max(0, t^2 - 4a^2b^2); b=0: S = 4a^4(1+2|m|^2+||Q||^2) >= 16a^4/3 with equality iff spherical 2-design; Hessian PSD with 9 flat directions (octahedron); 0<b<a: delta_u never minimal (1024/81 vs antipodal 512/81, octahedron 512/243); a=b: L == 0.",
+      "operations": [
+        "cfs-polarisation-penalty"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/NativeFiniteDirac.java",
+      "proof": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md §2",
+      "junit": "Task1022PlusSession45Test.t1023CfsPolarisationPenalty",
+      "independent_control": "tools/test_task1022_plus_independent.py (T1023CfsPenalty)",
+      "next_concrete_calculation": "global minimum of S for 0<b<a over all measures on S^2 (moment problem)",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1029",
+      "original_tasks": [
+        27,
+        28,
+        32,
+        33,
+        "CFS-D"
+      ],
+      "legacy": "T1000, T1001, T1004, T1005, T1018",
+      "path": "P1/P3",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go / no-selection, scoped to the native pair (Env_L, R_N))",
+      "result": "first-order symmetric Gamma-odd D = R_iv (v perp u), 2-dim, J-linear, inner fluctuations 0 (no native scalar), breaks only chiral weak; chiral-weak orbit transverse; vector-like rank-64 mass S+ -> S-; abelian m=6, D-neutral 3, K_lin 3, intersection 2; Majorana 32 (vector weak 20), no real structure, 4 weights, all weight planes in K_lin coincide with one anomaly-free plane; cubic = three linear forms; chiral form rank 2 -> no unique hypercharge ray.",
+      "operations": [
+        "native-dirac-scalar-sector"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/NativeFiniteDirac.java",
+      "proof": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task1022PlusSession45Test.t1029NativeDiracScalarCouplingsMajorana",
+      "independent_control": "tools/test_task1022_plus_independent.py (T1029NativeMass)",
+      "next_concrete_calculation": "first-order Dirac for a non-native pair with a second weak factor",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1028",
+      "original_tasks": [
+        30
+      ],
+      "legacy": "T1002",
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (antifield-independent sector, BBH cited); full jet-space statement CONDITIONAL",
+      "result": "g = su3+su2+u1^6 (17): Killing negative definite on derived 11, ideals 8,3; H*(su3)=(1+t^3)(1+t^5), H*(su2)=1+t^3; H^3 = 22, H^5 = 37 (Kunneth = direct); p3=2, p5=1; Chern-Weil 69 = Inv3; D in Inv3.",
+      "operations": [
+        "lie-cohomology-descent"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/NonAbelianAnomaly.java, LieStructure.java",
+      "proof": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md §4",
+      "junit": "Task1022PlusSession45Test.t1028LieCohomologyDescent",
+      "independent_control": "tools/test_task1022_plus_independent.py (T1028LieCohomology)",
+      "next_concrete_calculation": "antifield-dependent H^{1,4}(s|d) for u(1)^6 factors",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1027",
+      "original_tasks": [
+        11,
+        13,
+        14,
+        31,
+        34,
+        "CFS-E"
+      ],
+      "legacy": "T986, T988, T989, T1003, T1006, T1019",
+      "path": "P4/P6",
+      "classification": "PROVEN_AND_IMPLEMENTED (T986, T988, T989, T1006 on TT); CFS-E PARTIALLY_PROVEN",
+      "result": "TT: Comm(C(D),L_H,G,J)=96, Comm(C(D),W,G,J)=240, skew centre 6 = span of Phi-transfers of the Dixon family (recomputed); anomaly re-run identical (17, 69, K_lin 3, cubic = 3 linear forms, chiral rank 2); Der(B)=13, Der(TT)=26 independently, compact, su(2)^4-type, centroid 4; Comm(L_TT)=16, centre 4 -> TT polarisation variety S^2 x S^2.",
+      "operations": [
+        "two-tier-abelian-lattice",
+        "two-tier-derivation-structure"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierGaugeLattice.java",
+      "proof": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task1022PlusSession45Test.t1027TwoTierAbelianLattice, t1027TwoTierDerivationStructure",
+      "independent_control": "Java-only for TT commutants (no independent TT model); Inv3/Chern-Weil count via tools/test_task1022_plus_independent.py (T1028LieCohomology)",
+      "next_concrete_calculation": "P6 CFS functional on S^2 x S^2",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1024",
+      "original_tasks": [
+        15
+      ],
+      "legacy": "T990",
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED for D-square alpha; Galois-CONDITIONAL otherwise; refinement compatibility OPEN",
+      "result": "actual slab simplex: G Lorentzian (3,1), W rank 3, foliation Wick g_E PD for all alpha>0; det g_E = (8a+3)/16, (12a+7)/16; so(V,g_E) splits over Q iff det square; Q_eps quaternion, O_eps CD double alternative, Der 14, colour stab(l) 8 compact; native complex field Q(sqrt(-2)) / Q(sqrt(-3)) at alpha=3/4.",
+      "operations": [
+        "cdt-native-soldered-carrier"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTSolderedCarrier.java",
+      "proof": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task1022PlusSession45Test.t1024NativeCdtSolderedCarrier",
+      "independent_control": "tools/test_task1022_plus_independent.py (T1024CdtCarrier)",
+      "next_concrete_calculation": "carrier transport across shared tetrahedra (refinement compatibility)",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1025",
+      "original_tasks": [
+        17,
+        18,
+        19
+      ],
+      "legacy": "T992, T993, T994",
+      "path": "P1",
+      "classification": "T992 PROVEN_AND_IMPLEMENTED (scoped no-go); T993/T994 PROVEN_AND_IMPLEMENTED",
+      "result": "weak I_{-eps} on V: compact 3-dim, N-skew, 0 colour elements commute with it; Q+ cap Q- = Q, Comm(Q_eps) = Q_{-eps}, Q_eps Q_{-eps} = End V (16).",
+      "operations": [
+        "cdt-native-soldered-carrier"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTSolderedCarrier.java",
+      "proof": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1022PlusSession45Test.t1024NativeCdtSolderedCarrier",
+      "independent_control": "tools/test_task1022_plus_independent.py (T1024CdtCarrier: Hodge splitting)",
+      "next_concrete_calculation": "two-carrier (pair of simplices) colour x weak realisation",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1026",
+      "original_tasks": [
+        4,
+        16,
+        20,
+        22,
+        24
+      ],
+      "legacy": "T991, T995, T996, T998",
+      "path": "P1",
+      "classification": "T998 PARTIALLY_PROVEN (upgraded from CONDITIONAL); T991/T995 PARTIALLY_PROVEN (CDT row computed); T996 PROVEN (nonuniqueness)",
+      "result": "soldering s: W -> I_eps rank 3, s(w)^2 = -kappa g_E(w,w), stab(n)-equivariant; even relabelling preserves eps, odd flips it; u fixed only up to Sp(1) frame + spatial fold datum; single carrier cannot host commuting colour and weak.",
+      "operations": [
+        "cdt-native-soldered-carrier"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTSolderedCarrier.java",
+      "proof": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1022PlusSession45Test.t1024NativeCdtSolderedCarrier",
+      "independent_control": "Java-only (relabelling covariance)",
+      "next_concrete_calculation": "fold-field datum from CDT time orientation fixing u",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1030",
+      "original_tasks": [
+        41
+      ],
+      "legacy": "T1010",
+      "path": "P1/P4",
+      "classification": "PROVEN_AND_IMPLEMENTED (Kahler-Dirac setting)",
+      "result": "H_W^2 = Delta + (r Delta - m)^2 exactly; universal gap lambda^2 = m^2 (2rm<=1) or min(m^2, m/r - 1/(4r^2)); overlap index = -chi for all r,m>0; S^2 x I bound attained at m=1/2.",
+      "operations": [
+        "cdt-wilson-overlap-gap"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTSimplicialSlab.java",
+      "proof": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task1022PlusSession45Test.t1030WilsonOverlapGap",
+      "independent_control": "tools/test_task1022_plus_independent.py (T1030WilsonOverlap)",
+      "next_concrete_calculation": "spinor (not Kahler-Dirac) Wilson operator once a spin connection exists",
+      "supplied_inputs": []
+    }
+  ],
+  "not_completed": [
+    {
+      "id": "T1009",
+      "task": 40,
+      "status": "PARTIALLY_PROVEN",
+      "next": "spin connection from Regge transition maps"
+    },
+    {
+      "id": "T1011",
+      "task": 42,
+      "status": "PARTIALLY_PROVEN",
+      "next": "Lorentzian transition maps need h^2 = det G_sigma / det G_tau (generally irrational)"
+    },
+    {
+      "id": "T1014",
+      "task": 47,
+      "status": "PARTIALLY_PROVEN",
+      "next": "curved-sprinkling BD ensemble"
+    },
+    {
+      "id": "T1020",
+      "task": "CFS-F",
+      "status": "OPEN",
+      "next": "continuum/regularisation control"
+    }
+  ]
+}

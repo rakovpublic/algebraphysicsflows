@@ -1,0 +1,101 @@
+{
+  "session": 45,
+  "date": "2026-12-12",
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "input_tree": "dcf6cbcea0b9bd3be03d984b9c1bcb4276b30b1b",
+  "parent": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session44 source IS on the remote branch: bb3d3f5 (parent 7c523e2) is the remote ccdr-derivation-audit HEAD and its tree dcf6cbc is identical to the Session44 local commit 0e73dee; author is the placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned. Session44 statements \"committed locally / not pushed (no credentials)\" are stale. Session44 provenance otherwise confirmed.",
+  "working_tree": "Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1031",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements not recoverable from repository or inputs; reconstructed working definitions recorded in docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+  "edges": [
+    [
+      "T1022",
+      "T981"
+    ],
+    [
+      "T1022",
+      "T997"
+    ],
+    [
+      "T1023",
+      "T1022"
+    ],
+    [
+      "T1023",
+      "T997"
+    ],
+    [
+      "T1029",
+      "T982"
+    ],
+    [
+      "T1029",
+      "T970"
+    ],
+    [
+      "T1029",
+      "T1003"
+    ],
+    [
+      "T1028",
+      "T1002"
+    ],
+    [
+      "T1028",
+      "BBH Phys.Rep.338(2000)439"
+    ],
+    [
+      "T1027",
+      "T986"
+    ],
+    [
+      "T1027",
+      "T988"
+    ],
+    [
+      "T1027",
+      "T1003"
+    ],
+    [
+      "T1027",
+      "FullTwoTierDerivationAlgebra"
+    ],
+    [
+      "T1024",
+      "T1009 (CDTSimplicialSlab)"
+    ],
+    [
+      "T1024",
+      "T977"
+    ],
+    [
+      "T1025",
+      "T1024"
+    ],
+    [
+      "T1026",
+      "T1024"
+    ],
+    [
+      "T1026",
+      "T998"
+    ],
+    [
+      "T1026",
+      "F44-8"
+    ],
+    [
+      "T1030",
+      "T1009"
+    ],
+    [
+      "T1030",
+      "T1012"
+    ]
+  ]
+}

@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION44_T981_PLUS_ON_7C523E2",
+  "current_phase": "SESSION45_T1022_PLUS_ON_BB3D3F5",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T981-T1021",
-  "current_task_status": "T981 E/LA module categories: S simple 32, pure doublets, no native singlets; T982 regular images in order-zero split bimodules 0; T986/T987 TT colour = non-derivation C(D); T996/T997 polarisations = involutions of M2(Q(i)), S^2 + orientation bit; T999 real factors = complex envelopes; T1002/T1003 Inv3=69, anomaly-free planes; T1007/T1008 index D-independent, no generation selection; T1009/T1012 explicit 4D CDT, KD index = chi, fold defects = chi; T1013 oriented fibres; T1014 E[S_2D]=1; T1021 Riordan blocking closed family; CFS A-F, CDT soldered carrier, scalar sector OPEN",
-  "last_completed_action_id": "Session44 T981+; no physical promotion",
-  "last_source_change": "13 operations (dixon-module-category-certificate, dixon-polarisation-classification, split-bimodule-order-zero-certificate, two-tier-gauge-lattice-certificate, nonabelian-anomaly-certificate, z3-equivariant-dirac-index, generation-selection-certificate, cdt-kahler-dirac-slab-certificate, cdt-spin-transport-2d, cst-oriented-fibre-certificate, cst-bd-exact-ensemble, strip-riordan-blocking-certificate, real-type-dirac-moduli)",
-  "last_successful_test": "Final clean verify on 7c523e2+Session44: Maven 2021 tests / 277 suites, 0 failures, 0 errors, 0 skipped (51:30, JDK 17.0.21.1, Maven 3.9.11); baseline 2009/276 PASS; Python 517 OK (baseline 502); CI_NOT_RUN.",
+  "current_task_id": "T1022-T1030",
+  "current_task_status": "SM NOT_DERIVED; P1–P6 OPEN; 0/36. T1022 (Task 8): self-adjoint fibre of Comm(L_T) = spin factor JSpin_3, positivity = Lorentz cone, boundary = T997 projectors. T1023 (Task 9, CFS-A/B/C): CFS on the polarisation variety — b=0 minimisers = spherical 2-designs (S ≥ 16a⁴/3), degenerate PSD Hessian; 0<b<a δ_u never minimal; a=b L≡0 → no polarisation selected. T1029 (Tasks 27/28/32/33, CFS-D): native first-order D = R_iv (2-dim), inner fluctuations ≡ 0 (no native scalar), vector-like mass, Majorana 32/20, no real structure, all weight planes = one anomaly-free plane → no hypercharge ray. T1028 (Task 30): H³ = 22, H⁵ = 37, Chern–Weil 69 = Inv₃ (BBH antifield-independent descent; full jet space conditional). T1027 (Tasks 11/13/14/31/34, CFS-E): TT abelian lattice = Φ(Dixon) proved by recomputation; TT anomaly re-run identical; Der(TT) = 26 re-derived (compact su(2)⁴-type); TT polarisation variety S²×S². T1024–T1026 (Tasks 15–19, 4/20 CDT row, 16, 22, 24): native soldered carrier from an actual CDT simplex — foliation Wick g_E > 0, so(V,g_E) splits over Q iff det g_E ∈ Q², native Q_ε and alternative O_ε (Der 14, colour 8), native complex field Q(√−2)/Q(√−3) not Q(i); single-carrier colour×weak no-go; native soldering W → I_ε (T998 → PARTIALLY_PROVEN). T1030 (Task 41): certified Wilson–Kähler–Dirac gap and overlap index −χ. Original-47 leading statuses: PROVEN_AND_IMPLEMENTED 39, PARTIALLY_PROVEN 8. Not completed: Tasks 40, 42, 47, 38, CFS-F.",
+  "last_completed_action_id": "Session45 T1022+; no physical promotion",
+  "last_source_change": "8 operations (dixon-self-adjoint-fibre, cfs-polarisation-penalty, native-dirac-scalar-sector, lie-cohomology-descent, two-tier-abelian-lattice, two-tier-derivation-structure, cdt-native-soldered-carrier, cdt-wilson-overlap-gap); classes NativeFiniteDirac, LieStructure, CDTSolderedCarrier; 3631 ops / 142 builders",
+  "last_successful_test": "Final clean verify on bb3d3f5+Session45: Maven 2029 tests / 278 suites, 0 failures, 0 errors, 0 skipped (52:13 min, JDK 17.0.21.1, Maven 3.9.11); baseline bb3d3f5 interrupted deliberately after 104 suites / 644 tests, 0 failures (superseded by the final run, which contains every Session44 suite); Python 529 OK (1553 s; Session44 517 + 12 new); catalog/coverage/probe(63)/fixtures(104) checks pass; git diff --check clean; CI_NOT_RUN.",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T1022",
-  "current_input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "next_task_id": "T1031",
+  "current_input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -876,5 +876,27 @@
     "gates_passed": "0/36",
     "report": "SESSION44_REPORT_T981_PLUS.md",
     "verification": "TASK981_PLUS_VERIFICATION_SUMMARY.json"
+  },
+  "session44_current_fields_historical": {
+    "current_phase": "SESSION44_T981_PLUS_ON_7C523E2",
+    "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
+    "current_task_id": "T981-T1021",
+    "current_task_status": "T981 E/LA module categories: S simple 32, pure doublets, no native singlets; T982 regular images in order-zero split bimodules 0; T986/T987 TT colour = non-derivation C(D); T996/T997 polarisations = involutions of M2(Q(i)), S^2 + orientation bit; T999 real factors = complex envelopes; T1002/T1003 Inv3=69, anomaly-free planes; T1007/T1008 index D-independent, no generation selection; T1009/T1012 explicit 4D CDT, KD index = chi, fold defects = chi; T1013 oriented fibres; T1014 E[S_2D]=1; T1021 Riordan blocking closed family; CFS A-F, CDT soldered carrier, scalar sector OPEN",
+    "last_completed_action_id": "Session44 T981+; no physical promotion",
+    "last_source_change": "13 operations (dixon-module-category-certificate, dixon-polarisation-classification, split-bimodule-order-zero-certificate, two-tier-gauge-lattice-certificate, nonabelian-anomaly-certificate, z3-equivariant-dirac-index, generation-selection-certificate, cdt-kahler-dirac-slab-certificate, cdt-spin-transport-2d, cst-oriented-fibre-certificate, cst-bd-exact-ensemble, strip-riordan-blocking-certificate, real-type-dirac-moduli)",
+    "last_successful_test": "Final clean verify on 7c523e2+Session44: Maven 2021 tests / 277 suites, 0 failures, 0 errors, 0 skipped (51:30, JDK 17.0.21.1, Maven 3.9.11); baseline 2009/276 PASS; Python 517 OK (baseline 502); CI_NOT_RUN.",
+    "next_task_id": "T1022",
+    "current_input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+    "stale_note": "Session44 \"committed locally / not pushed\" is stale: the Session44 source is remote bb3d3f5"
+  },
+  "session45_provenance_correction": "Provenance correction: Session44 source IS on the remote — bb3d3f5 (parent 7c523e2; tree dcf6cbc = Session44 local 0e73dee; author placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned). Session44 statements \"committed locally / not pushed\" are stale. Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>), not pushed; no history rewrites.",
+  "session45_update": {
+    "SM": "NOT_DERIVED",
+    "six_paths": "OPEN",
+    "gates_passed": "0/36",
+    "report": "SESSION45_REPORT_T1022_PLUS.md",
+    "verification": "TASK1022_PLUS_VERIFICATION_SUMMARY.json",
+    "crosswalk": "TASK1022_PLUS_ORIGINAL47_CROSSWALK.json",
+    "ci": "CI_NOT_RUN"
   }
 }

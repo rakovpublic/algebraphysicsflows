@@ -1,0 +1,69 @@
+{
+  "session": 45,
+  "date": "2026-12-12",
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "input_tree": "dcf6cbcea0b9bd3be03d984b9c1bcb4276b30b1b",
+  "parent": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session44 source IS on the remote branch: bb3d3f5 (parent 7c523e2) is the remote ccdr-derivation-audit HEAD and its tree dcf6cbc is identical to the Session44 local commit 0e73dee; author is the placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned. Session44 statements \"committed locally / not pushed (no credentials)\" are stale. Session44 provenance otherwise confirmed.",
+  "working_tree": "Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1031",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements not recoverable from repository or inputs; reconstructed working definitions recorded in docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+  "matrix": [
+    {
+      "task": "CFS-A",
+      "status": "PARTIALLY_PROVEN",
+      "new": "T1023 (b=0 exact; 0<b<a per configuration)",
+      "remaining": "global minimum 0<b<a"
+    },
+    {
+      "task": "CFS-B",
+      "status": "PROVEN_AND_IMPLEMENTED (b=0: degenerate PSD, 9 flat directions)",
+      "new": "T1023",
+      "remaining": "0<b<a Hessian"
+    },
+    {
+      "task": "CFS-C",
+      "status": "PROVEN_AND_IMPLEMENTED (no point selection)",
+      "new": "T1023",
+      "remaining": ""
+    },
+    {
+      "task": "CFS-D",
+      "status": "PROVEN_AND_IMPLEMENTED (no charge selection)",
+      "new": "T1029",
+      "remaining": ""
+    },
+    {
+      "task": "CFS-E",
+      "status": "PARTIALLY_PROVEN",
+      "new": "T1027 TT variety S^2 x S^2",
+      "remaining": "P6 functional"
+    },
+    {
+      "task": "CFS-F",
+      "status": "OPEN",
+      "new": "",
+      "remaining": "continuum/regularisation control"
+    },
+    {
+      "task": "CFS-G",
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S44 T1021",
+      "new": "",
+      "remaining": ""
+    }
+  ],
+  "definitions_reconstructed": {
+    "A": "constrained (complex/indefinite) minimisation of the CFS action on the native polarisation fibre (P3)",
+    "B": "critical cone / second-order stability",
+    "C": "vacuum (minimiser) selection",
+    "D": "coupling of the minimiser to gauge/chirality/charge module",
+    "E": "Two-Tier coupled action and TT polarisation variety (P6)",
+    "F": "continuum/regularisation control",
+    "G": "exact strip blocking (S44)"
+  }
+}

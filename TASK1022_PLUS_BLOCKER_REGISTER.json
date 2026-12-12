@@ -1,0 +1,80 @@
+{
+  "session": 45,
+  "date": "2026-12-12",
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "input_tree": "dcf6cbcea0b9bd3be03d984b9c1bcb4276b30b1b",
+  "parent": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session44 source IS on the remote branch: bb3d3f5 (parent 7c523e2) is the remote ccdr-derivation-audit HEAD and its tree dcf6cbc is identical to the Session44 local commit 0e73dee; author is the placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned. Session44 statements \"committed locally / not pushed (no credentials)\" are stale. Session44 provenance otherwise confirmed.",
+  "working_tree": "Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1031",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements not recoverable from repository or inputs; reconstructed working definitions recorded in docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+  "blockers": [
+    {
+      "id": "B45-1",
+      "path": "P1",
+      "blocker": "polarisation selection",
+      "exact_reason": "CFS on S^2 selects no point (T1023); CDT soldering fixes u only up to the Sp(1) frame (T1026)",
+      "next": "fold datum from CDT time orientation"
+    },
+    {
+      "id": "B45-2",
+      "path": "P1",
+      "blocker": "native Higgs / Yukawa",
+      "exact_reason": "inner fluctuations of the native first-order D vanish; mass is vector-like (T1029)",
+      "next": "non-native pair with a second weak factor"
+    },
+    {
+      "id": "B45-3",
+      "path": "P1/P4",
+      "blocker": "hypercharge selection",
+      "exact_reason": "all Majorana weight planes coincide with one anomaly-free plane in K_lin on Dixon and TT (T1029, T1027)",
+      "next": "additional native constraint beyond anomaly + Majorana neutrality"
+    },
+    {
+      "id": "B45-4",
+      "path": "P1",
+      "blocker": "colour x weak on CDT",
+      "exact_reason": "no colour element commutes with the native weak I_{-eps} on a single soldered carrier (T1025)",
+      "next": "two-carrier construction across a shared tetrahedron"
+    },
+    {
+      "id": "B45-5",
+      "path": "P1",
+      "blocker": "rationality of the CDT carrier",
+      "exact_reason": "so(V,g_E) splits over Q only for det g_E in Q^2; native complex field Q(sqrt(-2))/Q(sqrt(-3)) not Q(i) (T1024)",
+      "next": "quadratic-field base change in the transfer maps"
+    },
+    {
+      "id": "B45-6",
+      "path": "P1/P4",
+      "blocker": "spinor Dirac / Lorentzian transport",
+      "exact_reason": "Lorentzian transition maps need h^2 = det G_sigma/det G_tau, generally irrational",
+      "next": "work over the quadratic field or with Wick-rotated Q+ x Q- lifts"
+    },
+    {
+      "id": "B45-7",
+      "path": "P3/P6",
+      "blocker": "CFS-A global minimum, CFS-E functional, CFS-F",
+      "exact_reason": "0<b<a global minimum not proved; P6 functional not evaluated; no continuum control",
+      "next": "moment-problem bound; S^2 x S^2 evaluation"
+    },
+    {
+      "id": "B45-8",
+      "path": "P1",
+      "blocker": "full BRST descent",
+      "exact_reason": "antifield-dependent sector not re-proved (BBH cited for antifield-independent)",
+      "next": "u(1)^6-specific descent"
+    },
+    {
+      "id": "B44-1/B44-3/B44-5",
+      "path": "P1/P4",
+      "blocker": "carried over",
+      "exact_reason": "unchanged (weak singlets, order zero with associator, generation count)",
+      "next": "as in TASK981_PLUS_BLOCKER_REGISTER.json"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "session": 45,
+  "date": "2026-12-12",
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "input_tree": "dcf6cbcea0b9bd3be03d984b9c1bcb4276b30b1b",
+  "parent": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session44 source IS on the remote branch: bb3d3f5 (parent 7c523e2) is the remote ccdr-derivation-audit HEAD and its tree dcf6cbc is identical to the Session44 local commit 0e73dee; author is the placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned. Session44 statements \"committed locally / not pushed (no credentials)\" are stale. Session44 provenance otherwise confirmed.",
+  "working_tree": "Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1031",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements not recoverable from repository or inputs; reconstructed working definitions recorded in docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+  "paths": [
+    {
+      "path": "P1",
+      "name": "CDT–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T1022",
+        "T1024",
+        "T1025",
+        "T1026",
+        "T1028",
+        "T1029",
+        "T1030"
+      ],
+      "concrete_progress": "native soldered carrier from an actual CDT simplex (quaternion/octonion algebras, soldering, relabelling covariance); single-carrier colour x weak no-go; native first-order Dirac (no scalar, vector-like mass); certified overlap gap.",
+      "remaining": "two-carrier colour x weak; refinement compatibility; fold datum fixing u; spinor Dirac; quadratic-field base change."
+    },
+    {
+      "path": "P2",
+      "name": "CST–DA/O",
+      "status": "OPEN",
+      "tasks": [],
+      "concrete_progress": "no Session45 change",
+      "remaining": "native CST spin connection; curved BD ensemble"
+    },
+    {
+      "path": "P3",
+      "name": "CFS–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T1022",
+        "T1023",
+        "T1029"
+      ],
+      "concrete_progress": "CFS functional on the polarisation variety solved for b=0 (2-designs) and shown non-selecting for 0<b<a; coupling to module selects no charge ray.",
+      "remaining": "CFS-A global minimum 0<b<a; CFS-F"
+    },
+    {
+      "path": "P4",
+      "name": "CDT–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T1027",
+        "T1030"
+      ],
+      "concrete_progress": "TT abelian lattice = Phi(Dixon) proven by recomputation; Der(TT) structure.",
+      "remaining": "TT module with commuting opposite action"
+    },
+    {
+      "path": "P5",
+      "name": "CST–Two-Tier",
+      "status": "OPEN",
+      "tasks": [],
+      "concrete_progress": "no Session45 change",
+      "remaining": "geometric reflection-to-Dixon map"
+    },
+    {
+      "path": "P6",
+      "name": "CFS–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T1027"
+      ],
+      "concrete_progress": "TT polarisation variety S^2 x S^2",
+      "remaining": "P6 functional on S^2 x S^2"
+    }
+  ],
+  "rule": "no cross-path transfer without explicit map; Phi = 1 (+) alpha transfer of the abelian lattice now PROVEN by recomputation on TT (T1027); no DA/O -> TT transfer of anything else without proof"
+}

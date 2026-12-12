@@ -193,6 +193,38 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cstBdExactEnsemble(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-bd-exact-ensemble");
     }
+    /** T1022 / T983 (Session 45). Exact self-adjoint fibre of Comm(L_T) and Env_L positivity. Input [a0, x1, x2, x3]. */
+    public static IAlgebraFlow<RationalMatrix> dixonSelfAdjointFibre(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-self-adjoint-fibre");
+    }
+    /** T1023 / T984 and CFS-A/B/C P3 (Session 45). CFS functional on measures supported on the polarisation variety. Input [a, b, N, (u, w)...]. */
+    public static IAlgebraFlow<RationalMatrix> cfsPolarisationPenalty(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-polarisation-penalty");
+    }
+    /** T1029 = T1000/T1001/T1004/T1005 (Session 45). Native first-order Dirac, fluctuations, couplings and Majorana channel. Input [u]. */
+    public static IAlgebraFlow<RationalMatrix> nativeDiracScalarSector(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-dirac-scalar-sector");
+    }
+    /** T1028 / T1002 (Session 45). Lie algebra cohomology input of the local BRST descent. Input [u]. */
+    public static IAlgebraFlow<RationalMatrix> lieCohomologyDescent(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.lie-cohomology-descent");
+    }
+    /** T1027 = T988/T989/T1006 (Session 45). Two-Tier abelian centraliser, anomaly re-run, polarisation data. Input [u]. */
+    public static IAlgebraFlow<RationalMatrix> twoTierAbelianLattice(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-abelian-lattice");
+    }
+    /** T1027 / T986 (Session 45). Independent Der(TT) structure: full Leibniz Der(B), centroid, ideals, real form. Input [0]. */
+    public static IAlgebraFlow<RationalMatrix> twoTierDerivationStructure(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-derivation-structure");
+    }
+    /** T1024-T1026 = T990/T992-T994/T998 (Session 45). Native CDT soldered carrier from an actual slab simplex. Input [k, alpha, eps]. */
+    public static IAlgebraFlow<RationalMatrix> cdtNativeSolderedCarrier(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-native-soldered-carrier");
+    }
+    /** T1030 / T1010 (Session 45). Certified Wilson-Kahler-Dirac overlap gap and index. Input [d, kind, slices, r, m, weightScale]. */
+    public static IAlgebraFlow<RationalMatrix> cdtWilsonOverlapGap(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-wilson-overlap-gap");
+    }
     public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))
                 .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);

@@ -1,0 +1,257 @@
+{
+  "session": 45,
+  "date": "2026-12-12",
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "input_tree": "dcf6cbcea0b9bd3be03d984b9c1bcb4276b30b1b",
+  "parent": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session44 source IS on the remote branch: bb3d3f5 (parent 7c523e2) is the remote ccdr-derivation-audit HEAD and its tree dcf6cbc is identical to the Session44 local commit 0e73dee; author is the placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned. Session44 statements \"committed locally / not pushed (no credentials)\" are stale. Session44 provenance otherwise confirmed.",
+  "working_tree": "Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1031",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements not recoverable from repository or inputs; reconstructed working definitions recorded in docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+  "scope_and_algorithm": "rows: every file changed/added by Session45 relative to bb3d3f5 (excluding this manifest). aggregate = sha256 over newline-joined sorted \"path sha256\" lines of tracked+untracked files under groupimp/src, groupimp/pom.xml, tools, mathematics-coverage.json",
+  "files": [
+    {
+      "path": "CCDR_MASTER_CHECKPOINT.md",
+      "mode": "100644",
+      "git_blob": "0da43c034ffab2509c8f8160dfecf15e5e087543",
+      "sha256": "d7b2dbf81363e49f84e79c8754e46e7c0e41f9bde47f119e33e37e7b4dea02b5",
+      "size": 52051
+    },
+    {
+      "path": "SESSION45_REPORT_T1022_PLUS.md",
+      "mode": "100644",
+      "git_blob": "c8334bdf2e968629150b0a0605ed8e4014f63da6",
+      "sha256": "0d00478f1ecb05b4796d26d813b5ea027e4554f9664c2162af1faa634d3dbaa9",
+      "size": 5549
+    },
+    {
+      "path": "SM_DERIVATION_ACTION_LEDGER.md",
+      "mode": "100644",
+      "git_blob": "d787498b39eb20175a647dc6ddc7d507b00eef86",
+      "sha256": "4efc74ef44494edff07c8ecedf10fe20fa159c3cc486187aefd844f062354e51",
+      "size": 63520
+    },
+    {
+      "path": "SM_DERIVATION_PROGRESS.md",
+      "mode": "100644",
+      "git_blob": "7f9ad4780a491b0de67691dc751528d9f4ba7cb5",
+      "sha256": "bfe9c848f8c2b39b59052a644fc63fcd82a9dbe22a5f88c7ed5a0db3727a4b15",
+      "size": 46490
+    },
+    {
+      "path": "SM_DERIVATION_STATUS.json",
+      "mode": "100644",
+      "git_blob": "859b0fb506378d57737b3f3d567610f31b97557d",
+      "sha256": "adbf7b09c7ea2246518ee27dc5a3e9e5483156245ecc20f642336379883d829f",
+      "size": 76412
+    },
+    {
+      "path": "TASK1022_PLUS_BLOCKER_REGISTER.json",
+      "mode": "100644",
+      "git_blob": "4591af2289e42ed71340798b31ff44bfa9b5ca38",
+      "sha256": "d3afa73dc90eb91bbe81515236e6b2104205d9785b0ee3aff48267e55374300b",
+      "size": 3656
+    },
+    {
+      "path": "TASK1022_PLUS_CFS_A_F_MATRIX.json",
+      "mode": "100644",
+      "git_blob": "a0c9d6c8f50545d5e922c2e71e50977f12d30757",
+      "sha256": "7083130260908d91a41c3a1c995d65d3f9748396a628b38d642a68f3764ce65d",
+      "size": 2672
+    },
+    {
+      "path": "TASK1022_PLUS_FALSIFICATIONS.json",
+      "mode": "100644",
+      "git_blob": "5df1d0bc830d4491681b9f0a8787bbbbcdae0219",
+      "sha256": "eac9195003796afb55f9595d27cb6ac4a8fcd3f07277a61d902d1d3f31e2958d",
+      "size": 6910
+    },
+    {
+      "path": "TASK1022_PLUS_GAUGE_COMPATIBILITY.json",
+      "mode": "100644",
+      "git_blob": "07c0988ff40c7a8b970d32591e1c006f813f3bb2",
+      "sha256": "c0cacf582070eee092b779a6d20ee56706db6cc246f38554a30193ae457b32b2",
+      "size": 2012
+    },
+    {
+      "path": "TASK1022_PLUS_ORIGINAL47_CROSSWALK.json",
+      "mode": "100644",
+      "git_blob": "c9634fcc2f0722cb190238dc4d479c67c12b60e2",
+      "sha256": "3cdb80dba88b0d85618671c28418d9d9df9ad7e094777600c4e868e33f77e39b",
+      "size": 10787
+    },
+    {
+      "path": "TASK1022_PLUS_PROOF_DEPENDENCIES.json",
+      "mode": "100644",
+      "git_blob": "00b4a97d657272edc9b3f852513cf6da564bc7f5",
+      "sha256": "d0557e788fae83bcf054555c70a22f39b262e5ae60278fbad5fb5dab2b2844a1",
+      "size": 2076
+    },
+    {
+      "path": "TASK1022_PLUS_SIX_PATH_MATRIX.json",
+      "mode": "100644",
+      "git_blob": "0a80e77693d320bd3e62ff5bc5da12d46aebcd4d",
+      "sha256": "aca6368ec9ca1644deda7de1733c12a98590137092520b6efaabf7aa3de11929",
+      "size": 3362
+    },
+    {
+      "path": "TASK1022_PLUS_TASK_RECORDS.json",
+      "mode": "100644",
+      "git_blob": "045691c8b5d55f075a4c60e5741e3b713cd031c1",
+      "sha256": "acb8af706492d81843f135c841628bc62bb883bd136934b1ad7fc788bb5f2755",
+      "size": 11546
+    },
+    {
+      "path": "docs/CROSS_DOMAIN_OPERATION_CATALOG.md",
+      "mode": "100644",
+      "git_blob": "c51d819c6b3545ad2dcd753a634f1aa9b769489b",
+      "sha256": "1f65bca4a552dca99f779db49b6758b8a051ab3562a235162a17d78f7fbc75ff",
+      "size": 3043436
+    },
+    {
+      "path": "docs/MATHEMATICS_COVERAGE.md",
+      "mode": "100644",
+      "git_blob": "00ec6b2e4c7e596a262ac4aabfe136a926e4360a",
+      "sha256": "39e9189ce1a9d24ac3ccf8b98249616a92e16507aaa121de1fdeb7ef5a4cf31b",
+      "size": 1399844
+    },
+    {
+      "path": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
+      "mode": "100644",
+      "git_blob": "e3dd10d55a443f7bd5a687974c5901ce4951c591",
+      "sha256": "e2385d2572d6984bbc9ca3fe5fcdccd8f66e5a7e74c18a62f69e77daaeb1f1fa",
+      "size": 25445
+    },
+    {
+      "path": "docs/audit/CONTINUATION_MATHEMATICS_PROBE.json",
+      "mode": "100644",
+      "git_blob": "684f2bc2c8b177ea8be8faa9ab9299db65786fa7",
+      "sha256": "9bcbc3d6f6ad1ba0fe80a6f6fd33fcb162a8bd3746b75283b0da25fdbf38e953",
+      "size": 2546
+    },
+    {
+      "path": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
+      "mode": "100644",
+      "git_blob": "5d181232c0310a76cd70084b2d68c3c6d025404e",
+      "sha256": "eb1105f3dcf7c6effb6a1f4e3012e74b9f1821aa791efa95cfcd500fd4a176eb",
+      "size": 50788
+    },
+    {
+      "path": "docs/audit/TASK1022_PLUS_INDEPENDENT_VERIFICATION.md",
+      "mode": "100644",
+      "git_blob": "64a5d19e030c5f0d40215f5af677ec3e111b770c",
+      "sha256": "a67076ce32e8c9fb657e20201264df66d6f810e36ed86ba3c23637a67d9bd618",
+      "size": 2472
+    },
+    {
+      "path": "docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md",
+      "mode": "100644",
+      "git_blob": "23d6aa86317cdebe838d3012de52b7eded215e8e",
+      "sha256": "3ba8d12dd50e54615fbee01ee30a6c2382920171cebac72e7d5ef10a394dc740",
+      "size": 15276
+    },
+    {
+      "path": "docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+      "mode": "100644",
+      "git_blob": "c631562890ee47ecefc7709745d797ad2f73897c",
+      "sha256": "10dd949f79d56b11b8403847d45334c374284c8ef983b24176cd25e47a396ea9",
+      "size": 3268
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+      "mode": "100644",
+      "git_blob": "71becbd773bdbc2d4a48835ba44164de3950e2ac",
+      "sha256": "3a07993214fee7ba02b71a0c8d71a1a4e9a1d65fadae88b0659a0840cee3fb7d",
+      "size": 85211
+    },
+    {
+      "path": "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+      "mode": "100644",
+      "git_blob": "428b86fa07b06e2e1310a2a1953b8ece2c4defbe",
+      "sha256": "13ee0048918814a60294b7452d2dadab73bbefc656fa9e1c59b5b6378eed1f35",
+      "size": 80718
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/representation/LieStructure.java",
+      "mode": "100644",
+      "git_blob": "a2573936f918fe998ebf53d6f53c0cff060b09ab",
+      "sha256": "3bd7c9ab8e1767fe99fa89d8d52d53644bc64190352ff07a92a4de64d97ddfc4",
+      "size": 7872
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/representation/NativeFiniteDirac.java",
+      "mode": "100644",
+      "git_blob": "7387c5a12238260c4285d8ff7287501720cded70",
+      "sha256": "3cfd74ef15f981a4a4aabb23f3909980fb447e5a38dcf8a7a82a7c3a8d515eba",
+      "size": 39257
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/representation/NonAbelianAnomaly.java",
+      "mode": "100644",
+      "git_blob": "92e15c28544d8fb8524aed7100390509da93e191",
+      "sha256": "3879246bb6d6720acd6d97fa8e4ecf6b6fefe45fe9cf7cf2c532d545a881efae",
+      "size": 14289
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/representation/TwoTierGaugeLattice.java",
+      "mode": "100644",
+      "git_blob": "d262f8bdc7a295f526776b3138d3e099b6addd92",
+      "sha256": "c8a1d08298157d8e4c9e1f3c41e8679962356bf7ee6a4ef12907b40db3ba2436",
+      "size": 21816
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/CDTSimplicialSlab.java",
+      "mode": "100644",
+      "git_blob": "a0f0a64349e5d94d1b59fb983004417d1fdcc9aa",
+      "sha256": "1e8922c3ead3aee1045f045bb9b4e4735a54db34f7939c3d9600b6921e3ec392",
+      "size": 19282
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/CDTSolderedCarrier.java",
+      "mode": "100644",
+      "git_blob": "17964c8b048a30c6355e001f1d0531df5df44c7a",
+      "sha256": "f08ede14161cc9cd2a48095b71a54deeaeb8bb06e1f9c86bc1c0b3e69bea6087",
+      "size": 24792
+    },
+    {
+      "path": "groupimp/src/test/java/mathematics/numbers/Task1022PlusSession45Test.java",
+      "mode": "100644",
+      "git_blob": "7430d7ce998d8e77262911f0c9fbb84d3a7b28a5",
+      "sha256": "7f2040f40ca463c489b827982dc584e0f0649fa626482a8d946e080e3a4a422f",
+      "size": 10387
+    },
+    {
+      "path": "groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+      "mode": "100644",
+      "git_blob": "c161a29c51957a3ac6884d3f08226e0f73e30953",
+      "sha256": "7268f24c76f9376fd7ba340fc0fc1ec7acad076043f425282ca69d1b8ee597ac",
+      "size": 492846
+    },
+    {
+      "path": "mathematics-coverage.json",
+      "mode": "100644",
+      "git_blob": "9821469c0a9592a0cd71cbd470af5de9497398c4",
+      "sha256": "8ea7f98e70228984da479dc761272c812b0edc70daf5da80dc05996b2f530b2f",
+      "size": 19378617
+    },
+    {
+      "path": "tools/task1022_plus_controls.py",
+      "mode": "100644",
+      "git_blob": "d02d1abb94f644d662090361ab4e1db8caef6686",
+      "sha256": "8f6a5b4bc4f72114214332366e4352a56912d0dc9bb8720430db4a7688c7bc6a",
+      "size": 13190
+    },
+    {
+      "path": "tools/test_task1022_plus_independent.py",
+      "mode": "100644",
+      "git_blob": "c3b7a5024d879e550cfafbf4be39e9c968145efb",
+      "sha256": "ed78faedaf95bd0a48fe5a179cc5c04c7abe3c4e2c3aa4961f6e91774e1e6f4e",
+      "size": 4074
+    }
+  ],
+  "aggregate_sha256": "95970f75eca6411facad39e5b87e03fc40345b0c097a68c328dfb4a085b4c0c6"
+}

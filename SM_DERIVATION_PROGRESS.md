@@ -1,6 +1,18 @@
 # SM_DERIVATION_PROGRESS
 
-## Session44 CURRENT — T981+ Dixon modules, Two-Tier colour, polarisations, anomalies, generations, CDT/CST geometry, strip blocking; next T1022 (2026-12-12)
+## Session45 CURRENT — T1022+ self-adjoint fibre, CFS polarisations, native Dirac, Lie cohomology, Two-Tier lattice, native CDT carrier, overlap gap; next T1031 (2026-12-12)
+
+Input HEAD bb3d3f5213430403f544ec534bd0ce70140e0753 (= Session44 source + report). Provenance correction: Session44 source IS on the remote — bb3d3f5 (parent 7c523e2; tree dcf6cbc = Session44 local 0e73dee; author placeholder "Your Name <you@example.com>", message "upd", unsigned). Session44 statements "committed locally / not pushed" are stale. Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>), not pushed; no history rewrites.
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T1022 (Task 8): self-adjoint fibre of Comm(L_T) = spin factor JSpin_3, positivity = Lorentz cone, boundary = T997 projectors. T1023 (Task 9, CFS-A/B/C): CFS on the polarisation variety — b=0 minimisers = spherical 2-designs (S ≥ 16a⁴/3), degenerate PSD Hessian; 0<b<a δ_u never minimal; a=b L≡0 → no polarisation selected. T1029 (Tasks 27/28/32/33, CFS-D): native first-order D = R_iv (2-dim), inner fluctuations ≡ 0 (no native scalar), vector-like mass, Majorana 32/20, no real structure, all weight planes = one anomaly-free plane → no hypercharge ray. T1028 (Task 30): H³ = 22, H⁵ = 37, Chern–Weil 69 = Inv₃ (BBH antifield-independent descent; full jet space conditional). T1027 (Tasks 11/13/14/31/34, CFS-E): TT abelian lattice = Φ(Dixon) proved by recomputation; TT anomaly re-run identical; Der(TT) = 26 re-derived (compact su(2)⁴-type); TT polarisation variety S²×S². T1024–T1026 (Tasks 15–19, 4/20 CDT row, 16, 22, 24): native soldered carrier from an actual CDT simplex — foliation Wick g_E > 0, so(V,g_E) splits over Q iff det g_E ∈ Q², native Q_ε and alternative O_ε (Der 14, colour 8), native complex field Q(√−2)/Q(√−3) not Q(i); single-carrier colour×weak no-go; native soldering W → I_ε (T998 → PARTIALLY_PROVEN). T1030 (Task 41): certified Wilson–Kähler–Dirac gap and overlap index −χ. Original-47 leading statuses: PROVEN_AND_IMPLEMENTED 39, PARTIALLY_PROVEN 8. Not completed: Tasks 40, 42, 47, 38, CFS-F.
+
+**Verification:** Final clean verify on bb3d3f5+Session45: Maven 2029 tests / 278 suites, 0 failures, 0 errors, 0 skipped (52:13 min, JDK 17.0.21.1, Maven 3.9.11); baseline bb3d3f5 interrupted deliberately after 104 suites / 644 tests, 0 failures (superseded by the final run, which contains every Session44 suite); Python 529 OK (1553 s; Session44 517 + 12 new); catalog/coverage/probe(63)/fixtures(104) checks pass; git diff --check clean; CI_NOT_RUN.
+
+**Next T1031:** two-carrier colour×weak across a shared tetrahedron; carrier refinement compatibility; fold datum fixing u; quadratic-field base change → spinor Dirac / Lorentzian transport; CFS-A global minimum 0<b<a; P6 functional on S²×S²; CFS-F; antifield-dependent descent. Authoritative: SESSION45_REPORT_T1022_PLUS.md, docs/audit/TASK1022_PLUS_MATHEMATICAL_RESULTS.md, docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md, docs/audit/TASK1022_PLUS_INDEPENDENT_VERIFICATION.md, TASK1022_PLUS_*.json.
+
+> The Session44 'CURRENT' section below is now historical (preserved verbatim); its "committed locally / not pushed" statement is stale (see provenance correction).
+
+## Session44 (historical; was CURRENT) — T981+ Dixon modules, Two-Tier colour, polarisations, anomalies, generations, CDT/CST geometry, strip blocking; next T1022 (2026-12-12)
 
 Input HEAD 7c523e22e5bd10c8b57f2059c61b5888e7df4e0e (= Session43 source + report; Session42 is 9daefed). Provenance correction: earlier statements that Session43 source is in 9daefed or that Session43 is unpushed are stale. Session44 committed locally on ccdr-derivation-audit (not pushed); no history writes.
 

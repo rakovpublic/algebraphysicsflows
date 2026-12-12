@@ -567,6 +567,17 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("strip-riordan-blocking-certificate",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{ if(v.dimension()!=4) throw mathematics.core.MathFailure.invalid("Supply [cutoff, g, k, check]"); return new mathematics.topology.CDTStripTransfer(task114Int(v.get(0)),v.get(1)).riordanBlockingCertificate(task114Int(v.get(2)),task114Int(v.get(3))); });
         unary("real-type-dirac-moduli",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{ if(v.dimension()%2!=0||v.dimension()==0) throw mathematics.core.MathFailure.invalid("Supply [types..., dims...]"); int r=v.dimension()/2; int[] t=new int[r],d=new int[r]; for(int i=0;i<r;i++) { t[i]=task114Int(v.get(i)); d[i]=task114Int(v.get(r+i)); } return mathematics.representation.FiniteDiracModuli.realTypeDouble(t,d); });
         unary("cst-bd-exact-ensemble",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{ if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [nMax]"); return mathematics.topology.FiniteCausalSet.bdExactEnsemble(task114Int(v.get(0))); });
+        // Session 45 (T1022+): exact self-adjoint fibre and CFS polarisation penalty, native first-order Dirac / scalar / Majorana sector,
+        // Lie-algebra-cohomology input of the BRST descent, Two-Tier abelian lattice and derivation structure, native CDT soldered carrier,
+        // certified Wilson-Kahler-Dirac overlap gap.
+        unary("dixon-self-adjoint-fibre",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.representation.NativeFiniteDirac.selfAdjointFibre(s45Array(v,4,"Supply [a0, x1, x2, x3]")));
+        unary("cfs-polarisation-penalty",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.representation.NativeFiniteDirac.cfsPolarisationPenalty(s45Array(v,-1,"Supply [a, b, N, (u1, u2, u3, w)...]")));
+        unary("native-dirac-scalar-sector",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{ if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [u]"); return mathematics.representation.NativeFiniteDirac.nativeDiracSector(task114Int(v.get(0))); });
+        unary("lie-cohomology-descent",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{ if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [u]"); return mathematics.representation.NonAbelianAnomaly.lieCohomologyCertificate(task114Int(v.get(0))); });
+        unary("two-tier-abelian-lattice",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{ if(v.dimension()!=1) throw mathematics.core.MathFailure.invalid("Supply [u]"); return mathematics.representation.TwoTierGaugeLattice.abelianLatticeCertificate(task114Int(v.get(0))); });
+        unary("two-tier-derivation-structure",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->{ if(v.dimension()!=1||v.get(0).signum()!=0) throw mathematics.core.MathFailure.invalid("Supply [0]"); return mathematics.representation.TwoTierGaugeLattice.derivationStructure(); });
+        unary("cdt-native-soldered-carrier",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.CDTSolderedCarrier.certificate(s45Array(v,3,"Supply [k, alpha, eps]")));
+        unary("cdt-wilson-overlap-gap",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.CDTSimplicialSlab.wilsonOverlapGap(s45Array(v,6,"Supply [d, kind, slices, r, m, weightScale]")));
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);
@@ -579,6 +590,9 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         law("Rooted strip transfer entries count explicit causal words; finite time blocking need not close in the original one-coupling family.");
         law("Finite causal-set Mobius matrices invert their own order zeta matrices; CFS variations differentiate the actual n=1 action on smooth spectral branches.");
     }
+    /** Session 45: the entries of a finite vector (length checked when len >= 0). */
+    private static mathematics.numbers.Rational[] s45Array(mathematics.linear.RationalVector v,int len,String msg) {
+        if(len>=0&&v.dimension()!=len) throw mathematics.core.MathFailure.invalid(msg); mathematics.numbers.Rational[] a=new mathematics.numbers.Rational[v.dimension()]; for(int i=0;i<a.length;i++) a[i]=v.get(i); return a; }
     private static int task114Int(Rational x) {
         if(!x.denominator().equals(java.math.BigInteger.ONE)) throw mathematics.core.MathFailure.invalid("Integer entry required");
         return x.numerator().intValueExact();

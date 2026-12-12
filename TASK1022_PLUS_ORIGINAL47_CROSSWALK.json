@@ -1,0 +1,394 @@
+{
+  "session": 45,
+  "date": "2026-12-12",
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "input_tree": "dcf6cbcea0b9bd3be03d984b9c1bcb4276b30b1b",
+  "parent": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session44 source IS on the remote branch: bb3d3f5 (parent 7c523e2) is the remote ccdr-derivation-audit HEAD and its tree dcf6cbc is identical to the Session44 local commit 0e73dee; author is the placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned. Session44 statements \"committed locally / not pushed (no credentials)\" are stale. Session44 provenance otherwise confirmed.",
+  "working_tree": "Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1031",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements not recoverable from repository or inputs; reconstructed working definitions recorded in docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+  "crosswalk": [
+    {
+      "task": 1,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T969",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 2,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T969",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 3,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T969; S44 T982",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 4,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S43 T970; S44 T995",
+      "new": "T1026 CDT row: colour/weak incompatible on one soldered carrier",
+      "remaining": "two-carrier CDT realisation"
+    },
+    {
+      "task": 5,
+      "status": "PROVEN_AND_IMPLEMENTED (categories E, LA)",
+      "already": "S44 T981",
+      "new": "",
+      "remaining": "non-alternative Eilenberg bimodules"
+    },
+    {
+      "task": 6,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S44 T982",
+      "new": "T1029 first order on (Env_L, R_N) solved",
+      "remaining": ""
+    },
+    {
+      "task": 7,
+      "status": "PROVEN_AND_IMPLEMENTED (scoped no-go)",
+      "already": "S44 T981",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 8,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "",
+      "new": "T1022 Lorentz-cone self-adjoint fibre",
+      "remaining": ""
+    },
+    {
+      "task": 9,
+      "status": "PROVEN_AND_IMPLEMENTED (finite P3 scope)",
+      "already": "",
+      "new": "T1023 CFS polarisation penalty",
+      "remaining": "global minimum 0<b<a"
+    },
+    {
+      "task": 10,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S44 T985",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 11,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S44 T986 lift criterion",
+      "new": "T1027 full-Leibniz Der(B)=13, Der(TT)=26, compact su(2)^4-type, centroid 4",
+      "remaining": ""
+    },
+    {
+      "task": 12,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S44 T987",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 13,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S44 T988",
+      "new": "T1027 TT abelian family = Phi(Dixon), m_TT = 6",
+      "remaining": ""
+    },
+    {
+      "task": 14,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S44 T989",
+      "new": "T1027 TT anomaly re-run",
+      "remaining": ""
+    },
+    {
+      "task": 15,
+      "status": "PROVEN_AND_IMPLEMENTED (D-square alpha); CONDITIONAL (Galois) otherwise",
+      "already": "",
+      "new": "T1024 native soldered carrier from actual simplex",
+      "remaining": "refinement compatibility"
+    },
+    {
+      "task": 16,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S44 T991",
+      "new": "T1026 single O_eps carrier insufficient for colour x weak",
+      "remaining": "minimal two-carrier construction"
+    },
+    {
+      "task": 17,
+      "status": "PROVEN_AND_IMPLEMENTED (scoped no-go)",
+      "already": "",
+      "new": "T1025 no commuting weak on one carrier",
+      "remaining": ""
+    },
+    {
+      "task": 18,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "",
+      "new": "T1025 Q+ cap Q- = Q, Comm(Q_eps) = Q_-eps",
+      "remaining": ""
+    },
+    {
+      "task": 19,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "",
+      "new": "T1025 Q_eps Q_-eps = End V",
+      "remaining": ""
+    },
+    {
+      "task": 20,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S43 T970; S44 T995",
+      "new": "T1026 CDT row",
+      "remaining": "two-carrier CDT realisation"
+    },
+    {
+      "task": 21,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S41/S43",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 22,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S42 T941; S44 T996",
+      "new": "T1026 minimal datum = CDT Sp(1) frame + fold",
+      "remaining": "fold datum from time orientation"
+    },
+    {
+      "task": 23,
+      "status": "PROVEN_AND_IMPLEMENTED (category E)",
+      "already": "S44 T997",
+      "new": "T1022 boundary of the cone = T997 projectors",
+      "remaining": ""
+    },
+    {
+      "task": 24,
+      "status": "PARTIALLY_PROVEN (upgraded from CONDITIONAL)",
+      "already": "S44 T998",
+      "new": "T1026 native soldering W -> I_eps",
+      "remaining": "fix u without the Sp(1) frame"
+    },
+    {
+      "task": 25,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S41/S43",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 26,
+      "status": "PROVEN_AND_IMPLEMENTED (unordered double)",
+      "already": "S44 T999",
+      "new": "",
+      "remaining": "native carrier"
+    },
+    {
+      "task": 27,
+      "status": "PROVEN_AND_IMPLEMENTED (no-go)",
+      "already": "",
+      "new": "T1029 first-order D = R_iv",
+      "remaining": ""
+    },
+    {
+      "task": 28,
+      "status": "PROVEN_AND_IMPLEMENTED (no-go: no native scalar fluctuation)",
+      "already": "",
+      "new": "T1029",
+      "remaining": ""
+    },
+    {
+      "task": 29,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S42/S43",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 30,
+      "status": "PROVEN_AND_IMPLEMENTED (antifield-independent, BBH cited); CONDITIONAL in full",
+      "already": "S42 T951; S44 T1002",
+      "new": "T1028 Lie cohomology H^3=22, H^5=37, 69=Inv3",
+      "remaining": "antifield-dependent sector"
+    },
+    {
+      "task": 31,
+      "status": "PROVEN_AND_IMPLEMENTED (Dixon, TT); BLOCKED_WITH_EXACT_REASON (CDT: no commuting colour x weak)",
+      "already": "S43 T975; S44 T1003",
+      "new": "T1027 TT re-run",
+      "remaining": ""
+    },
+    {
+      "task": 32,
+      "status": "PROVEN_AND_IMPLEMENTED (scoped: vector-like, no chiral Yukawa)",
+      "already": "S43 classifier",
+      "new": "T1029",
+      "remaining": ""
+    },
+    {
+      "task": 33,
+      "status": "PROVEN_AND_IMPLEMENTED (no unique ray, no real structure)",
+      "already": "S43 control",
+      "new": "T1029",
+      "remaining": ""
+    },
+    {
+      "task": 34,
+      "status": "PROVEN_AND_IMPLEMENTED (no selection on Dixon/TT); BLOCKED (CDT)",
+      "already": "S43 T975; S44 T1003/T1006",
+      "new": "T1027/T1029",
+      "remaining": ""
+    },
+    {
+      "task": 35,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T971",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 36,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T972; S44 T1007",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 37,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T973",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 38,
+      "status": "PROVEN_AND_IMPLEMENTED (scoped no-go) + CONDITIONAL",
+      "already": "S43 T974; S44 T1008",
+      "new": "",
+      "remaining": "native transitive triality"
+    },
+    {
+      "task": 39,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T976",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 40,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S44 T1009 Kahler-Dirac index",
+      "new": "",
+      "remaining": "spinor Dirac (spin connection)"
+    },
+    {
+      "task": 41,
+      "status": "PROVEN_AND_IMPLEMENTED (Kahler-Dirac)",
+      "already": "S43 T977",
+      "new": "T1030 certified gap + overlap index",
+      "remaining": ""
+    },
+    {
+      "task": 42,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S44 T1011 (2D)",
+      "new": "",
+      "remaining": "Lorentzian 4D transition maps"
+    },
+    {
+      "task": 43,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S44 T1012",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 44,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T979; S44 T1013",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 45,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T979",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 46,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T978",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 47,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S43 T978; S44 T1014",
+      "new": "",
+      "remaining": "curved BD continuum comparison"
+    },
+    {
+      "task": "CFS-A",
+      "status": "PARTIALLY_PROVEN",
+      "new": "T1023 (b=0 exact; 0<b<a per configuration)",
+      "remaining": "global minimum 0<b<a"
+    },
+    {
+      "task": "CFS-B",
+      "status": "PROVEN_AND_IMPLEMENTED (b=0: degenerate PSD, 9 flat directions)",
+      "new": "T1023",
+      "remaining": "0<b<a Hessian"
+    },
+    {
+      "task": "CFS-C",
+      "status": "PROVEN_AND_IMPLEMENTED (no point selection)",
+      "new": "T1023",
+      "remaining": ""
+    },
+    {
+      "task": "CFS-D",
+      "status": "PROVEN_AND_IMPLEMENTED (no charge selection)",
+      "new": "T1029",
+      "remaining": ""
+    },
+    {
+      "task": "CFS-E",
+      "status": "PARTIALLY_PROVEN",
+      "new": "T1027 TT variety S^2 x S^2",
+      "remaining": "P6 functional"
+    },
+    {
+      "task": "CFS-F",
+      "status": "OPEN",
+      "new": "",
+      "remaining": "continuum/regularisation control"
+    },
+    {
+      "task": "CFS-G",
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S44 T1021",
+      "new": "",
+      "remaining": ""
+    }
+  ],
+  "leading_status_counts_original47": {
+    "PROVEN_AND_IMPLEMENTED": 39,
+    "PARTIALLY_PROVEN": 8
+  },
+  "note": "mixed statuses list the leading status first; scoped qualifiers are part of the status"
+}

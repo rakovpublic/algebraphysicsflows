@@ -1,0 +1,158 @@
+{
+  "session": 45,
+  "date": "2026-12-12",
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "input_tree": "dcf6cbcea0b9bd3be03d984b9c1bcb4276b30b1b",
+  "parent": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session44 source IS on the remote branch: bb3d3f5 (parent 7c523e2) is the remote ccdr-derivation-audit HEAD and its tree dcf6cbc is identical to the Session44 local commit 0e73dee; author is the placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned. Session44 statements \"committed locally / not pushed (no credentials)\" are stale. Session44 provenance otherwise confirmed.",
+  "working_tree": "Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1031",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements not recoverable from repository or inputs; reconstructed working definitions recorded in docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+  "falsifications": [
+    {
+      "id": "F45-1",
+      "claim": "the CFS functional on the native polarisation variety selects a polarisation (vacuum)",
+      "status": "FALSIFIED",
+      "evidence": "delta_u never minimal for 0<b<a; b=0 minimisers = all spherical 2-designs; a=b degenerate (T1023)"
+    },
+    {
+      "id": "F45-2",
+      "claim": "the native finite geometry (Env_L, R_N, Gamma_3) carries a scalar (Higgs-type) fluctuation",
+      "status": "FALSIFIED (scoped)",
+      "evidence": "inner fluctuations vanish identically (T1029)"
+    },
+    {
+      "id": "F45-3",
+      "claim": "the native first-order Dirac operator provides a chiral Yukawa coupling",
+      "status": "FALSIFIED (scoped)",
+      "evidence": "D = R_iv is vector-like S+ -> S- (T1029)"
+    },
+    {
+      "id": "F45-4",
+      "claim": "Majorana neutrality + anomaly freedom selects a unique abelian ray",
+      "status": "FALSIFIED",
+      "evidence": "all weight planes coincide with one anomaly-free plane (T1029; TT T1027)"
+    },
+    {
+      "id": "F45-5",
+      "claim": "the TT abelian lattice differs from the Phi-transfer of the Dixon lattice",
+      "status": "FALSIFIED",
+      "evidence": "recomputed TT skew centre 6 = span of Phi-transfers (T1027); the transfer is now proven, not assumed"
+    },
+    {
+      "id": "F45-6",
+      "claim": "one native CDT soldered carrier hosts commuting colour and weak actions",
+      "status": "FALSIFIED (scoped)",
+      "evidence": "0 colour elements commute with I_{-eps} (T1025)"
+    },
+    {
+      "id": "F45-7",
+      "claim": "the native CDT complex structure is defined over Q(i)",
+      "status": "FALSIFIED",
+      "evidence": "-g_E(n,n) of square class 2 or 3 (T1024)"
+    },
+    {
+      "id": "F45-8",
+      "claim": "the AJL analytic continuation alpha -> -alpha is always Euclidean",
+      "status": "FALSIFIED",
+      "evidence": "alpha = 1/6 (3,2): det = -5/16 (T1024)"
+    }
+  ],
+  "preserved_previous": [
+    {
+      "id": "F44-1",
+      "claim": "a nonregular Dixon module in E or LA carries native weak singlets",
+      "status": "FALSIFIED (scoped)",
+      "evidence": "rho(L_H) single Casimir eigenvalue on every E-module and on T^sigma (T981)"
+    },
+    {
+      "id": "F44-2",
+      "claim": "the regular Dixon bimodule maps nontrivially into a (split) bimodule satisfying ordinary or alternative order zero",
+      "status": "FALSIFIED",
+      "evidence": "I_ass = I_flex = T (T982)"
+    },
+    {
+      "id": "F44-3",
+      "claim": "colour su(3) acts on Two-Tier by tier-preserving derivations",
+      "status": "FALSIFIED",
+      "evidence": "only stab(e_u) cap g2^alpha (4 or 3 dims) lifts (T986); refines the earlier su(3) embedding falsification"
+    },
+    {
+      "id": "F44-4",
+      "claim": "the module structure of T forces a unique polarisation",
+      "status": "FALSIFIED",
+      "evidence": "S^2 family of admissible orthogonal Gamma_u (T996/T997)"
+    },
+    {
+      "id": "F44-5",
+      "claim": "a Z_n-equivariant finite Dirac index selects n = 3",
+      "status": "FALSIFIED",
+      "evidence": "index character D-independent, proportional to the regular character for all n (T1007)"
+    },
+    {
+      "id": "F44-6",
+      "claim": "real-type algebra factors change first-order Dirac moduli relative to their complex envelopes (unordered double)",
+      "status": "FALSIFIED",
+      "evidence": "T999 equal dimensions; bilinearity proof"
+    },
+    {
+      "id": "F44-7",
+      "claim": "exact strip blocking admits no finite-dimensional closed coupling family",
+      "status": "FALSIFIED",
+      "evidence": "five-parameter Riordan family with linear blocking map (T1021); one-coupling counterexample still stands"
+    },
+    {
+      "id": "F44-8",
+      "claim": "a global fold direction exists on every CDT spatial slice",
+      "status": "FALSIFIED",
+      "evidence": "S^2 slices: defect index chi = 2 (T1012)"
+    },
+    {
+      "id": "F43-1",
+      "claim": "alternative (flexible) order zero rescues the Dixon / Two-Tier regular bimodule",
+      "status": "FALSIFIED",
+      "evidence": "D_alt = 252 / 1872 (T969 Theorem 1.3)"
+    },
+    {
+      "id": "F43-2",
+      "claim": "the quaternion factor of the Dixon algebra only yields 1+3 (no doublets)",
+      "status": "FALSIFIED",
+      "evidence": "L_H gives pure doublets; 1+3 is specific to ad_H (T970)"
+    },
+    {
+      "id": "F43-3",
+      "claim": "the Dixon carrier with chiral split Gamma=-J R_k and operator-derived abelian family carries a SM generation with derived hypercharge",
+      "status": "FALSIFIED (scoped)",
+      "evidence": "content mismatch and q[(1,2)+]=q[(1,1)-] on every anomaly-free derived charge (T975)"
+    },
+    {
+      "id": "F43-4",
+      "claim": "the chiral split of the Dixon module is native",
+      "status": "FALSIFIED (scoped)",
+      "evidence": "Gamma_1,2,3 rationally conjugate inside the commutant (T970 Theorem 2.3)"
+    },
+    {
+      "id": "F43-5",
+      "claim": "triality / cyclic symmetry selects three generations",
+      "status": "FALSIFIED (scoped)",
+      "evidence": "Z_n shifts commute for all n; g2 decomposition 8+16 (T971-T974)"
+    },
+    {
+      "id": "F43-6",
+      "claim": "causal order of a 2D order determines spatial orientation",
+      "status": "FALSIFIED",
+      "evidence": "mirror order isomorphism; explicit counterexamples (T979)"
+    },
+    {
+      "id": "F43-7",
+      "claim": "the finite retarded BD operator has a nontrivial finite index",
+      "status": "FALSIFIED",
+      "evidence": "B = -2I + nilpotent (T978)"
+    }
+  ],
+  "preserved_note": "all earlier falsifications preserved verbatim, including the five-factor locked intersection falsification (A5 rank 4, nullity 1, parity-forced singular; Task101) recorded in docs/audit/AUTONOMOUS_RESEARCH_LEDGER.md"
+}

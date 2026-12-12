@@ -1,0 +1,59 @@
+{
+  "session": 45,
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "environment": {
+    "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+    "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+    "python": "3.14.4",
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "baseline": {
+    "head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+    "maven": {
+      "result": "INTERRUPTED (deliberately, to free CPU for the final run)",
+      "suites_completed": 104,
+      "tests_completed": 644,
+      "failures": 0,
+      "errors": 0,
+      "note": "every Session44 suite is re-run in the final verification below"
+    }
+  },
+  "final": {
+    "head": "bb3d3f5213430403f544ec534bd0ce70140e0753 + Session45 working tree (identical to the Session45 commit)",
+    "maven": {
+      "result": "BUILD SUCCESS",
+      "suites": 278,
+      "tests": 2029,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration": "52:13 min",
+      "start": "2026-12-12T18:26:45Z",
+      "end": "2026-12-12T19:18:59Z"
+    },
+    "python": {
+      "tests": 529,
+      "result": "OK",
+      "duration": "1553 s",
+      "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p \"test_*.py\""
+    },
+    "targeted": {
+      "Task1022PlusSession45Test": "8/8 pass",
+      "Task981PlusSession44Test": "12/12 pass after NonAbelianAnomaly refactor",
+      "test_task1022_plus_independent": "12/12 OK"
+    },
+    "checks": {
+      "sync_native_catalog --check": "PASS (3631 operations, 142 builders)",
+      "coverage --check": "PASS",
+      "continuation_native_probe --check": "PASS (63 outputs; snapshot.operations 3623 -> 3631)",
+      "generate_reference_fixtures --check": "PASS (104 cases)",
+      "git diff --check": "clean"
+    }
+  },
+  "ci": {
+    "status": "CI_NOT_RUN",
+    "reason": "no workflow files; 0 check-runs and 0 statuses on bb3d3f5"
+  },
+  "SM": "NOT_DERIVED",
+  "gates_passed": "0/36"
+}

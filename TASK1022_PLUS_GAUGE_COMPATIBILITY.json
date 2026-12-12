@@ -1,0 +1,50 @@
+{
+  "session": 45,
+  "date": "2026-12-12",
+  "input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "input_tree": "dcf6cbcea0b9bd3be03d984b9c1bcb4276b30b1b",
+  "parent": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session44 source IS on the remote branch: bb3d3f5 (parent 7c523e2) is the remote ccdr-derivation-audit HEAD and its tree dcf6cbc is identical to the Session44 local commit 0e73dee; author is the placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned. Session44 statements \"committed locally / not pushed (no credentials)\" are stale. Session44 provenance otherwise confirmed.",
+  "working_tree": "Session45 committed locally on top of bb3d3f5 (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1031",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements not recoverable from repository or inputs; reconstructed working definitions recorded in docs/audit/TASK1022_PLUS_SOURCE_AUDIT.md",
+  "matrix": {
+    "Dixon_native_D": {
+      "colour": "commutes",
+      "L_H": "commutes",
+      "chiral_W": "DOES NOT commute",
+      "J": "commutes",
+      "fluctuations": "zero"
+    },
+    "Dixon_Majorana": {
+      "dim_chiral_weak": 32,
+      "dim_vector_weak": 20,
+      "Gamma_parity": "even",
+      "real_structure": "none (order zero)"
+    },
+    "Two_Tier": {
+      "Comm_vector_weak": 96,
+      "Comm_chiral_weak": 240,
+      "abelian_m": 6,
+      "Phi_transfer": "spans",
+      "Inv3": 69,
+      "K_lin": 3
+    },
+    "Lie_cohomology": {
+      "H3": 22,
+      "H5": 37,
+      "Inv3": 69,
+      "Killing_derived": "(0,11,0)"
+    },
+    "CDT_carrier": {
+      "colour": "stab(l) in Der(O_eps), dim 8, compact",
+      "weak": "I_{-eps}, compact 3-dim",
+      "colour_vs_weak": "NO commuting colour element (0)",
+      "anomaly_classifier": "BLOCKED (no commuting pair)"
+    }
+  }
+}
