@@ -1,0 +1,87 @@
+{
+  "session": 41,
+  "date": "2026-12-12",
+  "input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "input_tree": "d8678bb305d1d7708b59c80c233899e911be6e4a",
+  "parent": "77ff4c7cd51aafe487bd71afda56194c460157ed",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session41 changes on committed Campaign34 HEAD 2c6cc77 (parent 77ff4c7 = Session40 audit committed); no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T941",
+  "edges": [
+    {
+      "from": "T911 literal carrier, I = sL_n, represented A",
+      "to": "T935 Theorem 1"
+    },
+    {
+      "from": "T925.D multiplicity-free commutant C^6",
+      "to": "T935 Theorem 1"
+    },
+    {
+      "from": "unique character chi0 of A",
+      "to": "T935 Theorem 1"
+    },
+    {
+      "from": "axiom (P) [SUPPLIED]",
+      "to": "T935 Theorem 1"
+    },
+    {
+      "from": "T935 Theorem 1",
+      "to": "T935 Theorem 2 (K00 = C^2)"
+    },
+    {
+      "from": "canonical complexification, chi = -i I_C",
+      "to": "T935 Theorem 2 (K00 = C^2)"
+    },
+    {
+      "from": "T935 Theorem 2 (K00 = C^2)",
+      "to": "T935 Theorem 3 (moduli 544/544/542/544)"
+    },
+    {
+      "from": "structural lemma Q X = X Q = 0, pi~(X) P- = 0",
+      "to": "T935 Theorem 3 (moduli 544/544/542/544)"
+    },
+    {
+      "from": "GF(p) rank lower bound for rational rank",
+      "to": "T935 Theorem 3 (moduli 544/544/542/544)"
+    },
+    {
+      "from": "T935 Theorem 3 (moduli 544/544/542/544)",
+      "to": "T935 Theorem 4 (gauge-invariant KO6 = 2; no natural D)"
+    },
+    {
+      "from": "residual commutant U(1)^6, Y = I_C Q",
+      "to": "T935 Theorem 4 (gauge-invariant KO6 = 2; no natural D)"
+    },
+    {
+      "from": "Krajewski first-order lemma",
+      "to": "T936 Theorem 5"
+    },
+    {
+      "from": "T925.D-UD single-factor D_{H,K}",
+      "to": "T936 Theorem 5"
+    },
+    {
+      "from": "T935 Theorem 2 (K00 = C^2)",
+      "to": "T936 native-transfer obstruction"
+    },
+    {
+      "from": "signed-permutation actions of Dixon table",
+      "to": "T938 Theorem 6"
+    },
+    {
+      "from": "L_{xyz} = L_x L_y L_z factorisation",
+      "to": "T938 Theorem 7"
+    },
+    {
+      "from": "T938 Theorem 6",
+      "to": "T938 Theorem 8"
+    },
+    {
+      "from": "L_b(1) = b injectivity",
+      "to": "T938 Theorem 8"
+    }
+  ]
+}

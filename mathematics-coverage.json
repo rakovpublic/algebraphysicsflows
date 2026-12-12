@@ -109720,6 +109720,252 @@
       "legacy_operation_interface": "ICustomMemberOperation"
     },
     {
+      "id": "concrete-operation.CCDRFinitePath.polarised-doubling-certificate",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.polarised-doubling-certificate",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Vec(Q) -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.polarised-doubling-certificate",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-08",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.polarised-doubling-certificate",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.polarised-doubling-certificate",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.polarised-majorana-dirac",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.polarised-majorana-dirac",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Vec(Q) -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.polarised-majorana-dirac",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-08",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.polarised-majorana-dirac",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.polarised-majorana-dirac",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.CCDRFinitePath.unordered-double-multi-factor-dirac",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "CCDRFinitePathAlgebra",
+      "concept": "CCDRFinitePath.unordered-double-multi-factor-dirac",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "Vec(Q)",
+      "domain_B": null,
+      "domain_C": "Mat(Q)",
+      "operation_signature": "Vec(Q) -> Mat(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Six finite combinations, strip dynamics, incidence inversion, CFS jets/boundary germs/constraints, exact real PSD rank-one minima and real-support EL insertion certificates; actual octonion/Dixon field actions and scalar-base graph connections with separately checked product compatibility and supplied frame covariance; full rational-Hermitian C2 integration, moment-cone action and unrestricted boundedness certificates; optional occupancy-axis claim and fully isotropic relaxation tested by exact normalized box fold geometry; physical selection, continuum and SM derivation unresolved; native operation CCDRFinitePath.unordered-double-multi-factor-dirac",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/numbers/CCDRFinitePath.java",
+        "groupimp/src/main/java/mathematics/topology/CDTRenormalizationGroup.java",
+        "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+        "groupimp/src/main/java/mathematics/topology/CSTIncidenceCalculus.java",
+        "groupimp/src/main/java/mathematics/topology/CFSCausalActionVariation.java",
+        "groupimp/src/main/java/mathematics/topology/CFSConstraintAnalysis.java",
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSHermitianMomentConeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CCDRRelaxationSelectionExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteSpacetimeExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/TwoTierAssociatorExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/ExactRefactoringPrimitivesTest.java",
+        "groupimp/src/test/java/mathematics/numbers/MandateFiniteDynamicsExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSConstrainedExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/CFSBoundaryExactTest.java",
+        "groupimp/src/test/java/mathematics/numbers/FiniteAlgebraFieldActionExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Finite exact calculations and executable identity checks only; no independently established spacetime-to-gauge coupling, continuum limit or physical Standard Model derivation. See docs/audit/MATHEMATICAL_VERIFICATION_LEDGER.md."
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/CONCRETE_ALGEBRAS.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "GPT-6.1 Sol",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-08",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "CCDRFinitePath.unordered-double-multi-factor-dirac",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "CCDRFinitePath.unordered-double-multi-factor-dirac",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
       "id": "concrete-operation.CCDRFinitePath.box-fold-geometry",
       "mathematical_area": "Concrete MathTool algebras",
       "subfield": "CCDRFinitePathAlgebra",
@@ -297912,6 +298158,302 @@
       "legacy_operation_interface": "ITransferOperation"
     },
     {
+      "id": "concrete-operation.NABimodule(Q).monomial-commutant-dimensions",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "NonAssociativeBimoduleAlgebra",
+      "concept": "NABimodule(Q).monomial-commutant-dimensions",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "NABimodule(Q)",
+      "domain_B": null,
+      "domain_C": "Vec(Q)",
+      "operation_signature": "NABimodule(Q) -> Vec(Q)",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Eilenberg bimodules (split null extension in a variety) over NAAlgebra(Q) (dim M<=128): regular and Lie modules, exact module laws with violating tuples, module associators, intertwiners/commutants, isomorphism with explicit certificates, generated submodules, quotients, annihilators, twists, direct sums, multiplication algebras, Norton irreducibility (dim<=40) with Dickson-semisimple division-commutant fallback and endomorphism type; native operation NABimodule(Q).monomial-commutant-dimensions",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/representation/NonAssociativeBimodule.java",
+        "groupimp/src/main/java/mathematics/representation/SparseAlgebra.java",
+        "groupimp/src/main/java/mathematics/representation/DivisionAlgebraType.java",
+        "groupimp/src/main/java/mathematics/representation/Echelon.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/Campaign34NonAssociativeExactTest.java",
+        "groupimp/src/test/java/mathematics/AdvancedNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/Campaign34NativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/Campaign34NativeFlowExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Eilenberg bimodules (split null extension in a variety) over NAAlgebra(Q) (dim M<=128): regular and Lie modules, exact module laws with violating tuples, module associators, intertwiners/commutants, isomorphism with explicit certificates, generated submodules, quotients, annihilators, twists, direct sums, multiplication algebras, Norton irreducibility (dim<=40) with Dickson-semisimple division-commutant fallback and endomorphism type"
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/MATHEMATICAL_EXTENSION_CAMPAIGN_34_REPORT.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "Opus 5.5",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-11",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "NABimodule(Q).monomial-commutant-dimensions",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "monomial-commutant-dimensions",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.NABimodule(Q).left-action-span-dimension",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "NonAssociativeBimoduleAlgebra",
+      "concept": "NABimodule(Q).left-action-span-dimension",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "NABimodule(Q)",
+      "domain_B": null,
+      "domain_C": "N",
+      "operation_signature": "NABimodule(Q) -> N",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Eilenberg bimodules (split null extension in a variety) over NAAlgebra(Q) (dim M<=128): regular and Lie modules, exact module laws with violating tuples, module associators, intertwiners/commutants, isomorphism with explicit certificates, generated submodules, quotients, annihilators, twists, direct sums, multiplication algebras, Norton irreducibility (dim<=40) with Dickson-semisimple division-commutant fallback and endomorphism type; native operation NABimodule(Q).left-action-span-dimension",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/representation/NonAssociativeBimodule.java",
+        "groupimp/src/main/java/mathematics/representation/SparseAlgebra.java",
+        "groupimp/src/main/java/mathematics/representation/DivisionAlgebraType.java",
+        "groupimp/src/main/java/mathematics/representation/Echelon.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/Campaign34NonAssociativeExactTest.java",
+        "groupimp/src/test/java/mathematics/AdvancedNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/Campaign34NativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/Campaign34NativeFlowExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Eilenberg bimodules (split null extension in a variety) over NAAlgebra(Q) (dim M<=128): regular and Lie modules, exact module laws with violating tuples, module associators, intertwiners/commutants, isomorphism with explicit certificates, generated submodules, quotients, annihilators, twists, direct sums, multiplication algebras, Norton irreducibility (dim<=40) with Dickson-semisimple division-commutant fallback and endomorphism type"
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/MATHEMATICAL_EXTENSION_CAMPAIGN_34_REPORT.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "Opus 5.5",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-11",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "NABimodule(Q).left-action-span-dimension",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "left-action-span-dimension",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.NABimodule(Q).left-commutant-dimension",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "NonAssociativeBimoduleAlgebra",
+      "concept": "NABimodule(Q).left-commutant-dimension",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "NABimodule(Q)",
+      "domain_B": null,
+      "domain_C": "N",
+      "operation_signature": "NABimodule(Q) -> N",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Eilenberg bimodules (split null extension in a variety) over NAAlgebra(Q) (dim M<=128): regular and Lie modules, exact module laws with violating tuples, module associators, intertwiners/commutants, isomorphism with explicit certificates, generated submodules, quotients, annihilators, twists, direct sums, multiplication algebras, Norton irreducibility (dim<=40) with Dickson-semisimple division-commutant fallback and endomorphism type; native operation NABimodule(Q).left-commutant-dimension",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/representation/NonAssociativeBimodule.java",
+        "groupimp/src/main/java/mathematics/representation/SparseAlgebra.java",
+        "groupimp/src/main/java/mathematics/representation/DivisionAlgebraType.java",
+        "groupimp/src/main/java/mathematics/representation/Echelon.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/Campaign34NonAssociativeExactTest.java",
+        "groupimp/src/test/java/mathematics/AdvancedNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/Campaign34NativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/Campaign34NativeFlowExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Eilenberg bimodules (split null extension in a variety) over NAAlgebra(Q) (dim M<=128): regular and Lie modules, exact module laws with violating tuples, module associators, intertwiners/commutants, isomorphism with explicit certificates, generated submodules, quotients, annihilators, twists, direct sums, multiplication algebras, Norton irreducibility (dim<=40) with Dickson-semisimple division-commutant fallback and endomorphism type"
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/MATHEMATICAL_EXTENSION_CAMPAIGN_34_REPORT.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "Opus 5.5",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-11",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "NABimodule(Q).left-commutant-dimension",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "left-commutant-dimension",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
+      "id": "concrete-operation.NABimodule(Q).left-order-zero-obstructed",
+      "mathematical_area": "Concrete MathTool algebras",
+      "subfield": "NonAssociativeBimoduleAlgebra",
+      "concept": "NABimodule(Q).left-order-zero-obstructed",
+      "specification_section": 0,
+      "record_kind": "OPERATION",
+      "domain_A": "NABimodule(Q)",
+      "domain_B": null,
+      "domain_C": "Boolean",
+      "operation_signature": "NABimodule(Q) -> Boolean",
+      "arity": 1,
+      "scalar_or_flat": "SCALAR",
+      "representation_scope": "Eilenberg bimodules (split null extension in a variety) over NAAlgebra(Q) (dim M<=128): regular and Lie modules, exact module laws with violating tuples, module associators, intertwiners/commutants, isomorphism with explicit certificates, generated submodules, quotients, annihilators, twists, direct sums, multiplication algebras, Norton irreducibility (dim<=40) with Dickson-semisimple division-commutant fallback and endomorphism type; native operation NABimodule(Q).left-order-zero-obstructed",
+      "required_invariants": [
+        "Operands and results satisfy membership in the actual Algebra instances.",
+        "Dimension, modulus, normalization and canonical representation are enforced where applicable.",
+        "Law descriptions and passing tests are not proofs."
+      ],
+      "representation_status": "DIRECTLY_SUPPORTED",
+      "framework_mapping": "ITransferOperation installed in the original Algebra registry; invoked by IAlgebraItem and AlgebraFlow.",
+      "implementation_status": "IMPLEMENTED",
+      "implementation_paths": [
+        "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+        "groupimp/src/main/java/operations/simple/TransferOperation.java",
+        "groupimp/src/main/java/mathematics/representation/NonAssociativeBimodule.java",
+        "groupimp/src/main/java/mathematics/representation/SparseAlgebra.java",
+        "groupimp/src/main/java/mathematics/representation/DivisionAlgebraType.java",
+        "groupimp/src/main/java/mathematics/representation/Echelon.java"
+      ],
+      "tests": [
+        "groupimp/src/test/java/mathematics/ConcreteAlgebrasTest.java",
+        "groupimp/src/test/java/mathematics/Campaign34NonAssociativeExactTest.java",
+        "groupimp/src/test/java/mathematics/AdvancedNativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/Campaign34NativeTestSupport.java",
+        "groupimp/src/test/java/mathematics/Campaign34NativeFlowExactTest.java"
+      ],
+      "machine_tested": true,
+      "human_review_status": "UNREVIEWED",
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": "No specialist review recorded; scoped implementation has empirical tests.",
+      "formal_verification_status": "UNVERIFIED",
+      "known_limitations": [
+        "Only this concrete carrier is implemented, not every structure in its mathematical field.",
+        "Arbitrary precision computations and eager finite outputs remain subject to memory/time limits.",
+        "Eilenberg bimodules (split null extension in a variety) over NAAlgebra(Q) (dim M<=128): regular and Lie modules, exact module laws with violating tuples, module associators, intertwiners/commutants, isomorphism with explicit certificates, generated submodules, quotients, annihilators, twists, direct sums, multiplication algebras, Norton irreducibility (dim<=40) with Dickson-semisimple division-commutant fallback and endomorphism type"
+      ],
+      "required_extension": null,
+      "references": [
+        "https://msc2020.org/",
+        "https://leanprover-community.github.io/mathlib4_docs/Mathlib.html"
+      ],
+      "epistemic_status": "DEFINED",
+      "provenance": {
+        "definition_source": "docs/MATHEMATICAL_EXTENSION_CAMPAIGN_34_REPORT.md",
+        "implementation_source": "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+        "implemented_by": "Academia Co-scientist",
+        "generated_by_model": "Opus 5.5",
+        "reviewed_by": null,
+        "version": "2",
+        "date": "2026-12-11",
+        "assumptions": [
+          "Classification is scoped; passing tests do not prove laws."
+        ],
+        "related_concepts": []
+      },
+      "assessment_depth": "TESTED_RESTRICTED_IMPLEMENTATION",
+      "total_or_partial": "PARTIAL",
+      "runtime_operation_id": "NABimodule(Q).left-order-zero-obstructed",
+      "runtime_catalog": "ConcreteMathematics",
+      "legacy_operation_name": "left-order-zero-obstructed",
+      "legacy_operation_interface": "ITransferOperation"
+    },
+    {
       "id": "concrete-operation.MatrixLie(Q).closure",
       "mathematical_area": "Concrete MathTool algebras",
       "subfield": "MatrixLieRepresentationAlgebra",
@@ -306391,6 +306933,8 @@
         "NABimodule(Q).endomorphism-type-code",
         "NABimodule(Q).intertwiner-dimension",
         "NABimodule(Q).is-bimodule-for",
+        "NABimodule(Q).left-action-span-dimension",
+        "NABimodule(Q).left-commutant-dimension",
         "NABimodule(Q).left-multiplicativity-defect-rank",
         "NABimodule(Q).module-law-violation",
         "NABimodule(Q).multiplication-algebra-dimension",
@@ -307697,6 +308241,7 @@
         "NABimodule(Q).is-bimodule-for",
         "NABimodule(Q).is-irreducible",
         "NABimodule(Q).isomorphic",
+        "NABimodule(Q).left-order-zero-obstructed",
         "NCAlgebra(Q).equal",
         "NCAlgebra(Q).is-zero",
         "NCCompletion(Q).agrees-with-quotient-algebra",
@@ -309838,6 +310383,8 @@
         "CCDRFinitePath.oriented-fold-chiral-index-certificate",
         "CCDRFinitePath.pachner-index-law",
         "CCDRFinitePath.pati-salam-majorana-stabilizer-certificate",
+        "CCDRFinitePath.polarised-doubling-certificate",
+        "CCDRFinitePath.polarised-majorana-dirac",
         "CCDRFinitePath.real-structure-dirac-nogo-certificate",
         "CCDRFinitePath.rg-step",
         "CCDRFinitePath.separate-slot-anomaly-certificate",
@@ -309854,6 +310401,7 @@
         "CCDRFinitePath.two-tier-crossed-derivation-certificate",
         "CCDRFinitePath.two-tier-dixon-real-structure-certificate",
         "CCDRFinitePath.two-tier-full-derivation-certificate",
+        "CCDRFinitePath.unordered-double-multi-factor-dirac",
         "CCDRFinitePath.unordered-double-swap-dirac",
         "CCDRFinitePath.whitney-two-simplex-assembly",
         "CCDRFinitePath.wilson-ordering-average-certificate",
@@ -309975,6 +310523,7 @@
         "NAAlgebra(Q).first-violation",
         "NAAlgebra(Q).product",
         "NABimodule(Q).module-law-violation",
+        "NABimodule(Q).monomial-commutant-dimensions",
         "NCCompletion(Q).complete",
         "NCCompletion(Q).hilbert-function",
         "NCCompletion(Q).resume",
@@ -310317,6 +310866,8 @@
         "CCDRFinitePath.oriented-fold-chiral-index-certificate",
         "CCDRFinitePath.pachner-index-law",
         "CCDRFinitePath.pati-salam-majorana-stabilizer-certificate",
+        "CCDRFinitePath.polarised-doubling-certificate",
+        "CCDRFinitePath.polarised-majorana-dirac",
         "CCDRFinitePath.real-structure-dirac-nogo-certificate",
         "CCDRFinitePath.regular-bimodule-first-order-factors",
         "CCDRFinitePath.regular-bimodule-first-order-projection",
@@ -310354,6 +310905,7 @@
         "CCDRFinitePath.two-tier-crossed-derivation-certificate",
         "CCDRFinitePath.two-tier-dixon-real-structure-certificate",
         "CCDRFinitePath.two-tier-full-derivation-certificate",
+        "CCDRFinitePath.unordered-double-multi-factor-dirac",
         "CCDRFinitePath.unordered-double-swap-dirac",
         "CCDRFinitePath.whitney-normalized-mass",
         "CCDRFinitePath.whitney-two-simplex-assembly",
@@ -320170,9 +320722,13 @@
         "NABimodule(Q).is-bimodule-for",
         "NABimodule(Q).is-irreducible",
         "NABimodule(Q).isomorphic",
+        "NABimodule(Q).left-action-span-dimension",
+        "NABimodule(Q).left-commutant-dimension",
         "NABimodule(Q).left-multiplicativity-defect-rank",
+        "NABimodule(Q).left-order-zero-obstructed",
         "NABimodule(Q).lie-module",
         "NABimodule(Q).module-law-violation",
+        "NABimodule(Q).monomial-commutant-dimensions",
         "NABimodule(Q).multiplication-algebra-dimension",
         "NABimodule(Q).quotient",
         "NABimodule(Q).reducibility-witness",

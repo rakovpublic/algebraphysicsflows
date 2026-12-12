@@ -1,0 +1,57 @@
+{
+  "session": 41,
+  "date": "2026-12-12",
+  "input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "input_tree": "d8678bb305d1d7708b59c80c233899e911be6e4a",
+  "parent": "77ff4c7cd51aafe487bd71afda56194c460157ed",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session41 changes on committed Campaign34 HEAD 2c6cc77 (parent 77ff4c7 = Session40 audit committed); no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T941",
+  "controls": [
+    {
+      "claim": "KO6 polarised double: signs (1,-1), order zero for pi~, 66 violations for pi_C, moduli 544, gauge-invariant 2, all four (eps,s)",
+      "java": "polarisedDoublingCertificate",
+      "independent": "independent Cayley-Dickson octonion slot model; integer complex-to-real arrays; GF(32003) nullity on forbidden span with two generator combinations; explicit family verified exactly",
+      "agreement": true
+    },
+    {
+      "claim": "KO0 moduli 544 (two-sided), KO2 542 (family), KO4 544; gauge-invariant 0/0/0",
+      "java": "polarisedDoublingCertificate",
+      "independent": "same Python model (family exact + GF(p) upper bounds)",
+      "agreement": true
+    },
+    {
+      "claim": "Majorana D symmetric, D^3 = lambda D, rank D^2 = 4 (real)",
+      "java": "polarisedMajoranaDirac",
+      "independent": "singlet-edge explicit elements commute with all complexified generators and satisfy first order",
+      "agreement": true
+    },
+    {
+      "claim": "multi-factor unordered double dims [1]0 [2]6 [1,1]0 [1,2]6 [2,2]12 [1,1,2]6 [3]16 [1,3]16",
+      "java": "FiniteDiracModuli.unorderedDoubleMultiFactor",
+      "independent": "numpy integer realification; explicit D_{H,K} family exact; GF(p) rank upper bound",
+      "agreement": true
+    },
+    {
+      "claim": "regular Dixon bimodule [both,left,right] = [2,8,8]; left span 64; obstructed",
+      "java": "monomialCommutantDimensions + exact intertwiner elimination",
+      "independent": "Python signed-orbit counting on an independently built CD table",
+      "agreement": true
+    },
+    {
+      "claim": "negative controls: H [1,4,4] not obstructed; O [1,1,1] obstructed; non-monomial input rejected",
+      "java": "Task935PlusSession41Test.orderZeroObstructionControlsOnAssociativeAndOctonionModules",
+      "independent": "orbit counting",
+      "agreement": true
+    },
+    {
+      "claim": "input validation: bad KO, bad sign, empty/zero factor lists rejected",
+      "java": "Task935PlusSession41Test.polarisedInputsAreValidated / multiFactorUnorderedDoubleClassification",
+      "independent": "n/a",
+      "agreement": true
+    }
+  ]
+}

@@ -7519,4 +7519,164 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         out[5]=new Rational[]{flag(equiv),flag(normalises),flag(nucleusFail),Rational.of(sign),Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO};
         return new RationalMatrix(out);
     }
+    // ===================== Session 41 (T935+): polarised native doubling of the literal T911 carrier =====================
+    /** g e_c = sign[c] e_perm[c] for a signed permutation matrix; null when g is not a +-1 monomial matrix. */
+    private static int[][] s41Signed(RationalMatrix g) {
+        int n=g.rows(); int[] perm=new int[n],sign=new int[n]; boolean[] hit=new boolean[n];
+        for(int c=0;c<n;c++) { int found=-1;
+            for(int r=0;r<n;r++) { Rational x=g.get(r,c); if(x.signum()==0) continue; if(found>=0||!(x.equals(Rational.ONE)||x.equals(Rational.of(-1)))) return null; found=r; sign[c]=x.signum(); }
+            if(found<0||hit[found]) return null; hit[found]=true; perm[c]=found; }
+        return new int[][]{perm,sign};
+    }
+    /** Action X -> t g X g^-1 on matrix units: E_rc -> t sign_r sign_c E_{perm r, perm c}; encoded as {target unit, sign}. */
+    private static int[][] s41ConjUnits(int[][] g,int t) { int n=g[0].length; int[] to=new int[n*n],sg=new int[n*n];
+        for(int r=0;r<n;r++) for(int c=0;c<n;c++) { to[r*n+c]=g[0][r]*n+g[0][c]; sg[r*n+c]=t*g[1][r]*g[1][c]; } return new int[][]{to,sg}; }
+    private static int[][] s41TransposeUnits(int n) { int[] to=new int[n*n],sg=new int[n*n]; for(int r=0;r<n;r++) for(int c=0;c<n;c++) { to[r*n+c]=c*n+r; sg[r*n+c]=1; } return new int[][]{to,sg}; }
+    /** Exact basis of {X : phi(X)=X for every listed signed action phi on matrix units}: signed orbit sums (an orbit meeting
+     * both +E and -E contributes nothing). Each basis element is {units[], signs[]}. Independent of elimination. */
+    private static List<int[][]> s41OrbitBasis(int n,List<int[][]> ops) {
+        int u=n*n; boolean[] seen=new boolean[u]; int[] orbSign=new int[u]; List<int[][]> out=new ArrayList<>();
+        for(int s0=0;s0<u;s0++) { if(seen[s0]) continue; List<Integer> orb=new ArrayList<>(); orb.add(s0); seen[s0]=true; orbSign[s0]=1; boolean bad=false;
+            for(int q=0;q<orb.size();q++) { int x=orb.get(q),sx=orbSign[x];
+                for(int[][] op:ops) { int y=op[0][x],sy=sx*op[1][x]; if(!seen[y]) { seen[y]=true; orbSign[y]=sy; orb.add(y); } else if(orbSign[y]!=sy) bad=true; } }
+            if(bad) continue; int[] us=new int[orb.size()],ss=new int[orb.size()]; for(int q=0;q<us.length;q++) { us[q]=orb.get(q); ss[q]=orbSign[us[q]]; } out.add(new int[][]{us,ss}); }
+        return out;
+    }
+    /** Dense long copy scaled by the lcm of denominators (first-order and commutation tests are homogeneous). */
+    private static long[][] s41Long(RationalMatrix a) { java.math.BigInteger l=java.math.BigInteger.ONE;
+        for(int i=0;i<a.rows();i++) for(int j=0;j<a.columns();j++) { java.math.BigInteger d=a.get(i,j).denominator(); l=l.divide(l.gcd(d)).multiply(d); }
+        long[][] r=new long[a.rows()][a.columns()]; for(int i=0;i<a.rows();i++) for(int j=0;j<a.columns();j++) { Rational x=a.get(i,j).multiply(new Rational(l,java.math.BigInteger.ONE)); r[i][j]=x.numerator().longValueExact(); } return r; }
+    /** Sparse long matrix with row and column nonzero index lists. */
+    private static final class S41Sp { final int n; final long[][] a; final int[][] row,col;
+        S41Sp(long[][] a) { this.a=a; n=a.length; row=new int[n][]; col=new int[n][];
+            for(int i=0;i<n;i++) { int c=0; for(int j=0;j<n;j++) if(a[i][j]!=0) c++; row[i]=new int[c]; c=0; for(int j=0;j<n;j++) if(a[i][j]!=0) row[i][c++]=j; }
+            for(int j=0;j<n;j++) { int c=0; for(int i=0;i<n;i++) if(a[i][j]!=0) c++; col[j]=new int[c]; c=0; for(int i=0;i<n;i++) if(a[i][j]!=0) col[j][c++]=i; } } }
+    /** Workspace for sparse commutators [X,a] and [[X,a],b] of a signed orbit sum X with long matrices. */
+    private static final class S41Work { final int n; final long[] m,f; final int[] mt,ft; int mc,fc; final boolean[] mh,fh;
+        S41Work(int n) { this.n=n; m=new long[n*n]; f=new long[n*n]; mt=new int[n*n]; ft=new int[n*n]; mh=new boolean[n*n]; fh=new boolean[n*n]; }
+        void clear() { for(int k=0;k<mc;k++) { m[mt[k]]=0; mh[mt[k]]=false; } for(int k=0;k<fc;k++) { f[ft[k]]=0; fh[ft[k]]=false; } mc=0; fc=0; }
+        void addM(int k,long v) { if(!mh[k]) { mh[k]=true; mt[mc++]=k; } m[k]+=v; }
+        void addF(int k,long v) { if(!fh[k]) { fh[k]=true; ft[fc++]=k; } f[k]+=v; }
+        /** m = [X,a] for X = sum s_q E_{u_q}. */
+        void commutator(int[][] x,S41Sp a) { for(int q=0;q<x[0].length;q++) { int r=x[0][q]/n,c=x[0][q]%n; long v=x[1][q];
+            for(int k:a.row[c]) addM(r*n+k,v*a.a[c][k]); for(int k:a.col[r]) addM(k*n+c,-a.a[k][r]*v); } }
+        /** f = [m,b]. */
+        void second(S41Sp b) { for(int t=0;t<mc;t++) { int idx=mt[t]; long v=m[idx]; if(v==0) continue; int i=idx/n,l=idx%n;
+            for(int k:b.row[l]) addF(i*n+k,v*b.a[l][k]); for(int k:b.col[i]) addF(k*n+l,-b.a[k][i]*v); } }
+        boolean mZero() { for(int t=0;t<mc;t++) if(m[mt[t]]!=0) return false; return true; }
+        boolean fZero() { for(int t=0;t<fc;t++) if(f[ft[t]]!=0) return false; return true; }
+    }
+    /** Incremental row echelon form over GF(p), p = 1e9+7 (a certificate of rank LOWER bounds over Q for integer rows). */
+    private static final class S41ModRank { static final long P=1_000_000_007L; final int w; final long[][] piv; int rank;
+        S41ModRank(int w) { this.w=w; piv=new long[Math.max(1,w)][]; }
+        static long inv(long a) { long r=1,b=((a%P)+P)%P,e=P-2; while(e>0) { if((e&1)==1) r=r*b%P; b=b*b%P; e>>=1; } return r; }
+        void add(long[] row) { long[] x=new long[w]; for(int i=0;i<w;i++) x[i]=((row[i]%P)+P)%P;
+            for(int c=0;c<w;c++) { if(x[c]==0) continue; if(piv[c]==null) { long iv=inv(x[c]); for(int i=c;i<w;i++) x[i]=x[i]*iv%P; piv[c]=x; rank++; return; }
+                long f=x[c]; long[] p=piv[c]; for(int i=c;i<w;i++) if(p[i]!=0) { x[i]=(x[i]-f*p[i])%P; if(x[i]<0) x[i]+=P; } } } }
+    private static final class S41Result { Rational[][] rows; RationalMatrix majorana; }
+    private static final Map<Integer,S41Result> S41_CACHE=new HashMap<>();
+    /** Core of T935: see {@link #polarisedDoublingCertificate}. */
+    private static synchronized S41Result s41Polarised(int eps,int s,int ko) {
+        int key=(eps+1)*100+(s+1)*10+ko; S41Result cached=S41_CACHE.get(key); if(cached!=null) return cached;
+        S36Carrier m=s36Carrier(eps,s); int n=128; RationalMatrix z64=zero(64),id64=RationalMatrix.identity(64),id=RationalMatrix.identity(n),minus=id.scale(Rational.of(-1));
+        RationalMatrix iC=s36Block(z64,id64.scale(Rational.of(-1)),id64,z64),Jc=s36Block(id64,z64,z64,id64.scale(Rational.of(-1)));
+        RationalMatrix IC=s36Block(m.I,z64,z64,m.I),GC=s36Block(m.G,z64,z64,m.G),chi=s36Mul(iC,IC).scale(Rational.of(-1));
+        RationalMatrix J=(ko==0||ko==6)?Jc:s36Mul(Jc,chi),G=(ko==2||ko==6)?s36Mul(GC,chi):GC,Q=s36Block(m.P[0],z64,z64,m.P[0]);
+        RationalMatrix twoPp=id.add(chi),twoPm=id.subtract(chi);
+        List<RationalMatrix> gens=new ArrayList<>(m.D); gens.addAll(m.DB); gens.addAll(m.S);
+        List<RationalMatrix> xc=new ArrayList<>(),left=new ArrayList<>(),right=new ArrayList<>(); RationalMatrix Jinv=J.transpose();
+        for(RationalMatrix x:gens) { RationalMatrix c=s36Block(x,z64,z64,x); xc.add(c); RationalMatrix l=s36Mul(c,twoPp); left.add(l); right.add(s36Mul(s36Mul(J,l),Jinv)); }
+        // KO signs and grading admissibility
+        RationalMatrix J2=s36Mul(J,J); int epsJ=J2.equals(id)?1:J2.equals(minus)?-1:0;
+        RationalMatrix JG=s36Mul(J,G),GJ=s36Mul(G,J); int epp=JG.equals(GJ)?1:JG.equals(GJ.scale(Rational.of(-1)))?-1:0;
+        boolean gradeOk=s36Mul(G,G).equals(id)&&G.transpose().equals(G)&&s36AllComm(Collections.singletonList(G),left)&&s36AllComm(Collections.singletonList(G),right);
+        boolean oz=s36AllComm(left,right); int violC=0; for(RationalMatrix a:gens) for(RationalMatrix b:gens) if(!s36Comm(a,b)) violC++;
+        boolean lemma=true; for(int k=0;k<left.size();k++) { lemma&=s36Mul(left.get(k),Q).isZero()&&s36Mul(Q,left.get(k)).isZero()&&s36Mul(right.get(k),Q).isZero()&&s36Mul(Q,right.get(k)).isZero();
+            lemma&=s36Mul(left.get(k),twoPm).isZero()&&s36Mul(right.get(k),twoPp).isZero(); }
+        boolean nontrivialG=!G.equals(id)&&!G.equals(minus);
+        // moduli subspace S: Hermitian (real symmetric), complex-linear, Gamma-odd, J-even (eps'=+1 for every even KO dimension)
+        int[][] sJ=s41Signed(J),sG=s41Signed(G),sI=s41Signed(iC),sChi=s41Signed(chi);
+        if(sJ==null||sG==null||sI==null||sChi==null) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Polarised data are not signed permutations in this basis");
+        boolean qDiag=true; Set<Integer> qset=new HashSet<>(); for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Rational x=Q.get(i,j); if(i!=j&&x.signum()!=0) qDiag=false; if(i==j) { if(x.equals(Rational.ONE)) qset.add(i); else if(x.signum()!=0) qDiag=false; } }
+        if(!qDiag) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Singlet projector is not diagonal in this basis");
+        List<int[][]> base=new ArrayList<>(Arrays.asList(s41TransposeUnits(n),s41ConjUnits(sI,1),s41ConjUnits(sG,-1),s41ConjUnits(sJ,1)));
+        List<int[][]> all=s41OrbitBasis(n,base);
+        List<int[][]> opsC=new ArrayList<>(base); opsC.add(s41ConjUnits(sChi,1)); List<int[][]> comm=s41OrbitBasis(n,opsC);
+        List<int[][]> opsA=new ArrayList<>(base); opsA.add(s41ConjUnits(sChi,-1)); List<int[][]> anti=s41OrbitBasis(n,opsA);
+        List<int[][]> touching=new ArrayList<>(),forbidden=new ArrayList<>();
+        for(int[][] o:anti) { boolean t=true; for(int u:o[0]) t&=qset.contains(u/n)||qset.contains(u%n); (t?touching:forbidden).add(o); }
+        List<S41Sp> L=new ArrayList<>(),R=new ArrayList<>(),X=new ArrayList<>(); for(RationalMatrix a:left) L.add(new S41Sp(s41Long(a))); for(RationalMatrix b:right) R.add(new S41Sp(s41Long(b))); for(RationalMatrix x:xc) X.add(new S41Sp(s41Long(x)));
+        // lower bound: every element of comm and touching satisfies every first-order equation on all generator pairs
+        List<int[][]> family=new ArrayList<>(comm); family.addAll(touching); S41Work w=new S41Work(n); boolean famOk=true;
+        for(int[][] d:family) { for(S41Sp a:L) { w.clear(); w.commutator(d,a); for(S41Sp b:R) { for(int k=0;k<w.fc;k++) { w.f[w.ft[k]]=0; w.fh[w.ft[k]]=false; } w.fc=0; w.second(b); if(!w.fZero()) { famOk=false; break; } } if(!famOk) break; } if(!famOk) break; }
+        // upper bound: the first-order system restricted to the forbidden span has trivial kernel. Certified by a rank over GF(p) of integer
+        // rows: rank_p(subset) <= rank_Q(subset) <= rank_Q(all), so rank_p = #forbidden proves the rational kernel is zero.
+        S41ModRank sys=new S41ModRank(forbidden.size()); int combos=0; long seed=1234567L+key;
+        while(!forbidden.isEmpty()&&sys.rank<forbidden.size()&&combos<4) { combos++;
+            long[][] a=new long[n][n],b=new long[n][n];
+            for(int k=0;k<L.size();k++) { seed=seed*6364136223846793005L+1442695040888963407L; long ca=((seed>>>33)%7)-3; seed=seed*6364136223846793005L+1442695040888963407L; long cb=((seed>>>33)%7)-3;
+                for(int i=0;i<n;i++) for(int j=0;j<n;j++) { a[i][j]+=ca*L.get(k).a[i][j]; b[i][j]+=cb*R.get(k).a[i][j]; } }
+            S41Sp sa=new S41Sp(a),sb=new S41Sp(b); long[][] rows=new long[n*n][];
+            for(int k=0;k<forbidden.size();k++) { w.clear(); w.commutator(forbidden.get(k),sa); w.second(sb);
+                for(int t=0;t<w.fc;t++) { long v=w.f[w.ft[t]]; if(v!=0) { if(rows[w.ft[t]]==null) rows[w.ft[t]]=new long[forbidden.size()]; rows[w.ft[t]][k]=v; } } }
+            for(long[] row:rows) { if(row==null) continue; if(sys.rank==forbidden.size()) break; sys.add(row); } }
+        boolean upper=forbidden.isEmpty()||sys.rank==forbidden.size(); int moduli=upper&&famOk?family.size():-1;
+        // gauge-invariant subspace of the moduli: [D, X_C]=0 for the complexified generators (exact elimination over the family)
+        mathematics.representation.SparseRationalSystem gs=new mathematics.representation.SparseRationalSystem(Math.max(1,family.size())); Map<Integer,Map<Integer,Rational>> grows=new HashMap<>();
+        for(S41Sp x:X) { grows.clear(); for(int k=0;k<family.size();k++) { w.clear(); w.commutator(family.get(k),x); for(int t=0;t<w.mc;t++) { long v=w.m[w.mt[t]]; if(v!=0) grows.computeIfAbsent(w.mt[t],q->new HashMap<>()).put(k,Rational.of(v)); } }
+            for(Map<Integer,Rational> row:grows.values()) gs.add(row); }
+        List<RationalMatrix> inv=new ArrayList<>();
+        if(!family.isEmpty()) for(Map<Integer,Rational> v:gs.sparseNullspace()) { Rational[][] d=s30Z(n,n);
+            for(Map.Entry<Integer,Rational> e:v.entrySet()) { int[][] o=family.get(e.getKey()); for(int q=0;q<o[0].length;q++) { int r=o[0][q]/n,c=o[0][q]%n; d[r][c]=d[r][c].add(e.getValue().multiply(Rational.of(o[1][q]))); } }
+            inv.add(new RationalMatrix(d)); }
+        boolean singletEdge=true; for(RationalMatrix d:inv) for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(d.get(i,j).signum()!=0&&!(qset.contains(i)&&qset.contains(j))) singletEdge=false;
+        // residual U(1) of the singlet multiplicity space: Y = i_C Q chi
+        RationalMatrix Y=s36Mul(s36Mul(iC,Q),chi); List<RationalMatrix> sym=new ArrayList<>(left); sym.addAll(right); sym.add(iC); sym.add(G); sym.add(J);
+        boolean yOk=Y.transpose().equals(Y.scale(Rational.of(-1)))&&s36AllComm(Collections.singletonList(Y),sym);
+        boolean rotates=true; for(RationalMatrix d:inv) { RationalMatrix c1=s36Mul(Y,d).subtract(s36Mul(d,Y)); rotates&=!c1.isZero()&&s36Mul(Y,c1).subtract(s36Mul(c1,Y)).equals(d.scale(Rational.of(-4))); }
+        boolean chiOk=s36Mul(chi,chi).equals(id)&&s36Mul(Jc,chi).equals(s36Mul(chi,Jc).scale(Rational.of(-1)))&&s36AllComm(Collections.singletonList(chi),xc);
+        Rational trQ=s36Tr(Q).divide(Rational.of(2));
+        S41Result res=new S41Result();
+        res.rows=new Rational[][]{
+            {Rational.of(ko),Rational.of(epsJ),Rational.of(epp),flag(gradeOk),flag(oz),Rational.of(violC),flag(lemma),flag(nontrivialG)},
+            {Rational.of(all.size()),Rational.of(comm.size()),Rational.of(anti.size()),Rational.of(touching.size()),Rational.of(forbidden.size()),flag(famOk),Rational.of(forbidden.isEmpty()?0:sys.rank),Rational.of(moduli)},
+            {Rational.of(inv.size()),flag(singletEdge),flag(yOk),flag(rotates),Rational.of(eps),Rational.of(s),Rational.of(L.size()*R.size()),Rational.of(combos)},
+            {flag(chiOk),trQ,flag(all.size()==comm.size()+anti.size()),Rational.of(gens.size()),flag(epsJ!=0&&epp!=0),Rational.ZERO,Rational.ZERO,Rational.ZERO}};
+        res.majorana=inv.isEmpty()?null:inv.get(0); S41_CACHE.put(key,res); return res;
+    }
+    /** T935 (Session 41). Polarised native doubling H = M_C = M^{1,0} (+) M^{0,1} of the literal T911 carrier M (complex structure I = s L_n),
+     * J = complex conjugation (or J chi), chi = -i I_C, P_+ = (1+chi)/2, and the polarised representation pi~(a) = pi(a) P_+ + chi_0(a) P_-
+     * (chi_0 = the unique character of the represented algebra, acting through the joint singlet block). Input [eps, s, ko], ko in {0,2,4,6}:
+     * KO6 (J, alpha chi), KO0 (J, alpha), KO2 (J chi, alpha chi), KO4 (J chi, alpha), all with eps'=+1. Generators: the 14 Lie generators
+     * (weak, opposite half, su(3)_n); first order for these and order zero imply it on the generated algebra (Leibniz).
+     * Row 0: [ko, eps (J^2), eps'' (J Gamma = eps'' Gamma J), flag(Gamma^2=1, symmetric, commutes with pi~ and J pi~ J^-1),
+     *   flag(order zero for pi~ on all generator pairs), number of ordered generator pairs violating order zero for the canonical pi_C,
+     *   flag(structural lemma: X Q = Q X = 0 for left and right generators, pi~(X) P_- = 0, J pi~(X) J^-1 P_+ = 0), flag(Gamma != +-1)].
+     * Row 1: [dim S (Hermitian, C-linear, Gamma-odd, J-even), dim S^{chi=+}, dim S^{chi=-}, # chi-odd orbit generators touching the singlet Q,
+     *   # forbidden (non-touching chi-odd) generators, flag(every chi-even and touching generator satisfies every first-order equation),
+     *   exact rank of a first-order row subset on the forbidden span, exact moduli dimension (-1 if not certified)].
+     * Row 2: [dim of the gauge-invariant part of the moduli ([D, X_C]=0), flag(it is supported on the singlet edge P_0 <-> A_0),
+     *   flag(Y = i Q chi is a skew symmetry commuting with pi~, J pi~ J^-1, i, Gamma, J), flag([Y,[Y,D]] = -4D for every gauge-invariant basis D:
+     *   the residual U(1) rotates them with weight 2, so no nonzero one is fixed), eps, s, # generator pairs, # random combinations used].
+     * Row 3: [flag(chi^2=1, J chi=-chi J, chi commutes with the complexified generators), complex rank of Q (2 = particle + antiparticle singlet),
+     *   flag(S = S^+ (+) S^-), # generators, flag(KO signs defined), 0, 0, 0].
+     * Lower bound: explicit exact family; upper bound: kernel on the complementary forbidden span is zero by an exact rational rank. Status:
+     * PROVEN_EXACT_FINITE for these data; the polarisation axiom (pi~ restricts to pi on M^{1,0}) is an assumption stated in the report. */
+    public static RationalMatrix polarisedDoublingCertificate(RationalVector in) {
+        if(in.dimension()!=3) throw MathFailure.invalid("Supply [eps, s, ko]");
+        int eps=s36Sign(in.get(0),"eps"),s=s36Sign(in.get(1),"s");
+        if(!in.get(2).denominator().equals(java.math.BigInteger.ONE)) throw MathFailure.invalid("ko must be an integer");
+        int ko=in.get(2).numerator().intValue(); if(ko!=0&&ko!=2&&ko!=4&&ko!=6) throw MathFailure.undefined("Native even candidates exist only for ko in {0,2,4,6}");
+        return new RationalMatrix(s41Polarised(eps,s,ko).rows);
+    }
+    /** T935 (Session 41). The gauge-invariant KO-6 Dirac operator of the polarised double (128 x 128 real matrix on M_C = M + iM): the
+     * first exact basis element of the two-dimensional gauge-invariant moduli (the other is i times it). Input [eps, s]. It couples only the
+     * particle and antiparticle singlet lines (a Majorana-type singlet mass); it is determined up to the residual U(1) phase and a real scale,
+     * which no native datum fixes. Undefined if the gauge-invariant moduli are zero. */
+    public static RationalMatrix polarisedMajoranaDirac(RationalVector in) {
+        if(in.dimension()!=2) throw MathFailure.invalid("Supply [eps, s]");
+        S41Result r=s41Polarised(s36Sign(in.get(0),"eps"),s36Sign(in.get(1),"s"),6);
+        if(r.majorana==null) throw MathFailure.undefined("No nonzero gauge-invariant KO-6 Dirac operator");
+        return r.majorana;
+    }
 }

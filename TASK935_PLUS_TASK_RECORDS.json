@@ -1,0 +1,100 @@
+{
+  "session": 41,
+  "date": "2026-12-12",
+  "input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "input_tree": "d8678bb305d1d7708b59c80c233899e911be6e4a",
+  "parent": "77ff4c7cd51aafe487bd71afda56194c460157ed",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session41 changes on committed Campaign34 HEAD 2c6cc77 (parent 77ff4c7 = Session40 audit committed); no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T941",
+  "tasks": [
+    {
+      "id": "T935",
+      "path": "P1",
+      "classification": "PROVEN_UNDER_ASSUMPTIONS + NO_GO_SCOPED (natural D)",
+      "result": "Polarised double of the literal T911 carrier: under the single supplied axiom (P) the unique order-zero representation is pi P+ + chi0 P-; native multiplicity space K00 = C^2 with chi-eigen splitting derived from I = sL_n; KO6 grading alpha_C chi noncentral; exact first-order moduli KO6 544, KO0 544, KO2 542, KO4 544; gauge-invariant moduli KO6 2 (singlet Majorana edge), others 0; residual U(1)_Y = I_C Q rotates t -> e^{2i theta} t, so no natural nonzero D; minimum extra datum U(1)-reduction + scale.",
+      "operation_or_existing_entry": [
+        "polarised-doubling-certificate",
+        "polarised-majorana-dirac"
+      ],
+      "dependencies": [
+        "T911",
+        "T925.D",
+        "Session38 central-grading identity",
+        "T928 (J_q no-go)"
+      ],
+      "supplied_inputs": [
+        "axiom (P): pi~ preserves polarisation and restricts to pi on M^{1,0}"
+      ],
+      "next_concrete_calculation": "T941: derive (P) or a U(1)-reduction of K00 from native data, or classify all order-zero enlargements of the literal carrier",
+      "proof": "docs/audit/TASK935_PLUS_MATHEMATICAL_RESULTS.md §1",
+      "junit": "Task935PlusSession41Test",
+      "independent_control": "tools/test_task935_plus_independent.py (PolarisedDoubling)"
+    },
+    {
+      "id": "T936",
+      "path": "P1",
+      "classification": "PROVEN (supplied family) + NO_GO_SCOPED (native transfer); selection OPEN",
+      "result": "Unordered double of sum M_{n_i}(C): complete first-order solution space = sum_i D_{H_i,K_i}, dim 2 sum(n_i^2-1), no cross-factor coupling; Sp(1) is per factor, a symmetry of (A,H,J), broken to U(1)^r only by supplied S; moduli/(PU(n)xU(1)) dims sum(n_i^2-2); Tr f(D) not selecting; polarised native double has multiplicity one on every nontrivial component so D_{H,K} moduli do not arise natively.",
+      "operation_or_existing_entry": [
+        "unordered-double-multi-factor-dirac"
+      ],
+      "dependencies": [
+        "T925.D-UD"
+      ],
+      "next_concrete_calculation": "real-type (M_n(R), M_n(H)) summands; native functional on the moduli",
+      "proof": "docs/audit/TASK935_PLUS_MATHEMATICAL_RESULTS.md §2",
+      "junit": "Task935PlusSession41Test.multiFactorUnorderedDoubleClassification",
+      "independent_control": "tools/test_task935_plus_independent.py (UnorderedDoubleMultiFactor)"
+    },
+    {
+      "id": "T937",
+      "path": "P1/P4",
+      "classification": "OPEN (unchanged)",
+      "result": "not advanced in Session41",
+      "next_concrete_calculation": "full H^{1,4}(s|d)"
+    },
+    {
+      "id": "T938",
+      "path": "P4/P5/P6 (algebraic layer)",
+      "classification": "NO_GO_SCOPED (regular module, every J); commutant PROVEN_EXACT_FINITE; Campaign34 \"16\" FALSIFIED as labelled",
+      "result": "Regular Dixon bimodule End = Q(i) (dim 2; Java elimination, Java and Python signed-orbit counts); left/right-only commutants 8; Mult(T) = M32(C), irreducible of complex type; dim span L_a = 64 > 8 = left commutant so no J gives order zero; Two-Tier 2 / 16 / 128 > 16. Campaign34 16 = commutant of Der(T) n so(64) (su2+g2), not the bimodule.",
+      "operation_or_existing_entry": [
+        "monomial-commutant-dimensions",
+        "left-action-span-dimension",
+        "left-commutant-dimension",
+        "left-order-zero-obstructed"
+      ],
+      "dependencies": [
+        "T928",
+        "Campaign34 NonAssociativeBimodule"
+      ],
+      "next_concrete_calculation": "classify non-regular Dixon modules; nucleus restriction Q(i)(x)H as the only order-zero algebra",
+      "proof": "docs/audit/TASK935_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task935PlusSession41Test.regularDixonBimoduleCommutantIsTwoByTwoIndependentMethods",
+      "independent_control": "tools/test_task935_plus_independent.py (DixonRegularCommutant)"
+    },
+    {
+      "id": "T939",
+      "path": "P2/P3",
+      "classification": "OPEN (unchanged)",
+      "result": "not advanced in Session41"
+    },
+    {
+      "id": "T940",
+      "path": "P1",
+      "classification": "OPEN (unchanged)",
+      "result": "not advanced in Session41"
+    },
+    {
+      "id": "T941",
+      "path": "P1",
+      "classification": "OPENED",
+      "result": "next frontier",
+      "next_concrete_calculation": "derive polarisation axiom (P) or a U(1)-reduction of K00 from native CDT/fold data (time orientation, real structure), or classify all order-zero enlargements of the literal carrier and show the polarised double is minimal"
+    }
+  ]
+}

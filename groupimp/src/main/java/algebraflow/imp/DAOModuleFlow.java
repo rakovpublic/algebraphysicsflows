@@ -65,6 +65,18 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> whitneyTwoSimplexAssembly(ConcreteMathematics m,RationalMatrix data,RationalVector v) {
         return m.flow(m.rectangularMatrices,Collections.singletonList(data)).performCustomMemberOperation("CCDRFinitePath.whitney-two-simplex-assembly",v);
     }
+    /** T935 (Session 41). Polarised native doubling certificate for [eps, s, ko], ko in {0,2,4,6}: KO signs, order zero, exact Dirac moduli dimension, gauge-invariant part. Conditional on the polarisation axiom. */
+    public static IAlgebraFlow<RationalMatrix> polarisedDoublingCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.polarised-doubling-certificate");
+    }
+    /** T935 (Session 41). The gauge-invariant KO-6 Dirac operator (singlet Majorana line) of the polarised double for [eps, s]; fixed only up to U(1) phase and scale. */
+    public static IAlgebraFlow<RationalMatrix> polarisedMajoranaDirac(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.polarised-majorana-dirac");
+    }
+    /** T936 (Session 41). Unordered double of M_{n_1}(C)+...+M_{n_r}(C) with supplied swap grading: exact moduli, residual u(2)^r/sp(1)^r/u(1)^r. Supplied data. */
+    public static IAlgebraFlow<RationalMatrix> unorderedDoubleMultiFactorDirac(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.unordered-double-multi-factor-dirac");
+    }
     public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))
                 .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);

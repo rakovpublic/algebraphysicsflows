@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION40_AUDIT_OF_COMMITTED_SESSION39_T925D_PLUS",
+  "current_phase": "SESSION41_T935_PLUS_ON_COMMITTED_CAMPAIGN34_HEAD",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T925.D, T926-T931 (Session39 increment audit) + T935-T940 opened",
-  "current_task_status": "T925.D literal-carrier NO_GO_SCOPED; unordered double PROVEN_EXACT_FINITE (supplied); T926 selector NO_GO_SCOPED; T927 PARTIAL; T928 J_q NO_GO_SCOPED; T929/T930 exact comparison models; native selection OPEN",
-  "last_completed_action_id": "Session40 audit; no whole task promoted to physical completion",
-  "last_source_change": "Session39 operations corrected; four new operations (gf3-higher-rank-tensor-certificate, spin-covering-plaquette-certificate, dixon-jq-ko6-audit-certificate, whitney-two-simplex-assembly); catalog/coverage/probe regenerated",
-  "last_successful_test": "Exact-HEAD baseline (clean b6b8de2): Maven offline clean verify 1953 tests/267 suites, 3 FAILURES (ConcreteAlgebrasTest.runtimeRegistrationsMatchTheCoverageManifest; Task925DPlusSession39Test.iLinearCommutantInvolutionsAreCentral, .abelianDescentAndCasimirMinimizers), 0 errors/skips, exit 1 (BUILD FAILURE); Python 448 OK, exit 0; checks sync 0 (3417 ops), coverage 0 (3958), probe --check 1 (stale: runtime 3424 vs fixture 3417), git diff --check 0. Final working sources: Maven offline clean verify 1962 tests/268 suites, 0 failures/errors/skips, exit 0 (BUILD SUCCESS); Python 463 OK, exit 0; checks sync 0 (3428 ops/134 builders), coverage 0 (3969), probe 0 (63 outputs), git diff --check 0; manifest 959 files, aggregate d3613e53a01db726c8c4728c2e9112da78d525578623239fae2f59f7dfdf9b2d (working copy = verified clean-clone copy). GitHub CI NOT_RUN (0 runs/check-runs/statuses).",
+  "current_task_id": "T935 (primary), T936, T938; T941 opened",
+  "current_task_status": "T935 PROVEN_UNDER_ASSUMPTIONS (axiom P: polarised double, K00=C^2, moduli 544/544/542/544, KO6 gauge-invariant 2) + NO_GO_SCOPED natural D; T936 PROVEN supplied family + NO_GO_SCOPED native transfer; T938 NO_GO_SCOPED order zero for every J, commutant 2; Campaign34 16 FALSIFIED as labelled",
+  "last_completed_action_id": "Session41 T935+; no whole task promoted to physical completion",
+  "last_source_change": "seven operations (polarised-doubling-certificate, polarised-majorana-dirac, unordered-double-multi-factor-dirac, monomial-commutant-dimensions, left-action-span-dimension, left-commutant-dimension, left-order-zero-obstructed); catalog/coverage/probe regenerated (3594 ops/142 builders)",
+  "last_successful_test": "Final (2c6cc77 + Session41): Maven offline clean verify 1995 tests/274 suites, 0 failures/errors/skips, exit 0; Python 483 OK, exit 0; sync/coverage/probe/fixtures --check and git diff --check exit 0. Exact-HEAD baseline: Maven 1988/273 exit 0; Python 477 with 1 failure (stale probe), exit 1; probe --check exit 1.",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T935",
-  "current_input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+  "next_task_id": "T941",
+  "current_input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -802,5 +802,24 @@
     "next_task_id": "T925.D",
     "current_input_head": "f71d2e89122a9eb00750d9d2cf1b52ce505733b2",
     "scope": "Session38 T925-T934 at individually stated finite/algebraic/nuclear/local-metric scopes; all physical paths OPEN; six registered operations; no native nonzero Dirac/selector, local4D BV descent, continuum convergence or Dixon index transfer claimed"
+  },
+  "session40_current_fields_historical": {
+    "current_phase": "SESSION40_AUDIT_OF_COMMITTED_SESSION39_T925D_PLUS",
+    "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
+    "current_task_id": "T925.D, T926-T931 (Session39 increment audit) + T935-T940 opened",
+    "current_task_status": "T925.D literal-carrier NO_GO_SCOPED; unordered double PROVEN_EXACT_FINITE (supplied); T926 selector NO_GO_SCOPED; T927 PARTIAL; T928 J_q NO_GO_SCOPED; T929/T930 exact comparison models; native selection OPEN",
+    "last_completed_action_id": "Session40 audit; no whole task promoted to physical completion",
+    "last_source_change": "Session39 operations corrected; four new operations (gf3-higher-rank-tensor-certificate, spin-covering-plaquette-certificate, dixon-jq-ko6-audit-certificate, whitney-two-simplex-assembly); catalog/coverage/probe regenerated",
+    "last_successful_test": "Exact-HEAD baseline (clean b6b8de2): Maven offline clean verify 1953 tests/267 suites, 3 FAILURES (ConcreteAlgebrasTest.runtimeRegistrationsMatchTheCoverageManifest; Task925DPlusSession39Test.iLinearCommutantInvolutionsAreCentral, .abelianDescentAndCasimirMinimizers), 0 errors/skips, exit 1 (BUILD FAILURE); Python 448 OK, exit 0; checks sync 0 (3417 ops), coverage 0 (3958), probe --check 1 (stale: runtime 3424 vs fixture 3417), git diff --check 0. Final working sources: Maven offline clean verify 1962 tests/268 suites, 0 failures/errors/skips, exit 0 (BUILD SUCCESS); Python 463 OK, exit 0; checks sync 0 (3428 ops/134 builders), coverage 0 (3969), probe 0 (63 outputs), git diff --check 0; manifest 959 files, aggregate d3613e53a01db726c8c4728c2e9112da78d525578623239fae2f59f7dfdf9b2d (working copy = verified clean-clone copy). GitHub CI NOT_RUN (0 runs/check-runs/statuses).",
+    "next_task_id": "T935",
+    "current_input_head": "b6b8de20e3e94efae9372503341a74a771e10243"
+  },
+  "session41_provenance_correction": "77ff4c7 = Session40 audit (committed); 2c6cc77 = Campaign34 implementation; CONTINUATION_MATHEMATICS_PROBE.json omitted from Campaign34 commit (stale 3428/134); Campaign34 verification record not in tree.",
+  "session41_update": {
+    "SM": "NOT_DERIVED",
+    "six_paths": "OPEN",
+    "gates_passed": "0/36",
+    "report": "SESSION41_REPORT_T935_PLUS.md",
+    "verification": "TASK935_PLUS_VERIFICATION_SUMMARY.json"
   }
 }

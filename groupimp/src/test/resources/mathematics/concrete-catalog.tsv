@@ -1013,6 +1013,9 @@ CCDRFinitePath.gf3-higher-rank-tensor-certificate	CCDRFinitePathAlgebra	CCDRFini
 CCDRFinitePath.spin-covering-plaquette-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.spin-covering-plaquette-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.dixon-jq-ko6-audit-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.dixon-jq-ko6-audit-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.whitney-two-simplex-assembly	CCDRFinitePathAlgebra	CCDRFinitePath.whitney-two-simplex-assembly	Mat(Q)	Vec(Q)	Mat(Q)	SCALAR	PARTIAL	ICustomMemberOperation
+CCDRFinitePath.polarised-doubling-certificate	CCDRFinitePathAlgebra	CCDRFinitePath.polarised-doubling-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.polarised-majorana-dirac	CCDRFinitePathAlgebra	CCDRFinitePath.polarised-majorana-dirac	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.unordered-double-multi-factor-dirac	CCDRFinitePathAlgebra	CCDRFinitePath.unordered-double-multi-factor-dirac	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-geometry	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-geometry	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-from-self-extent	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-from-self-extent	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-scores	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-scores	CCDRBoxFoldGeometry	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
@@ -3475,6 +3478,10 @@ NABimodule(Q).multiplication-algebra-dimension	NonAssociativeBimoduleAlgebra	mul
 NABimodule(Q).is-irreducible	NonAssociativeBimoduleAlgebra	is-irreducible	NABimodule(Q)	-	Boolean	SCALAR	PARTIAL	ITransferOperation
 NABimodule(Q).reducibility-witness	NonAssociativeBimoduleAlgebra	reducibility-witness	NABimodule(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 NABimodule(Q).endomorphism-type-code	NonAssociativeBimoduleAlgebra	endomorphism-type-code	NABimodule(Q)	-	N	SCALAR	PARTIAL	ITransferOperation
+NABimodule(Q).monomial-commutant-dimensions	NonAssociativeBimoduleAlgebra	monomial-commutant-dimensions	NABimodule(Q)	-	Vec(Q)	SCALAR	PARTIAL	ITransferOperation
+NABimodule(Q).left-action-span-dimension	NonAssociativeBimoduleAlgebra	left-action-span-dimension	NABimodule(Q)	-	N	SCALAR	PARTIAL	ITransferOperation
+NABimodule(Q).left-commutant-dimension	NonAssociativeBimoduleAlgebra	left-commutant-dimension	NABimodule(Q)	-	N	SCALAR	PARTIAL	ITransferOperation
+NABimodule(Q).left-order-zero-obstructed	NonAssociativeBimoduleAlgebra	left-order-zero-obstructed	NABimodule(Q)	-	Boolean	SCALAR	PARTIAL	ITransferOperation
 MatrixLie(Q).closure	MatrixLieRepresentationAlgebra	MatrixLie(Q).closure	Mat(Q)	-	MatrixLie(Q)	SCALAR	PARTIAL	ITransferOperation
 MatrixLie(Q).closure-with-metric	MatrixLieRepresentationAlgebra	MatrixLie(Q).closure-with-metric	Mat(Q)	Mat(Q)	MatrixLie(Q)	SCALAR	PARTIAL	ICustomResultOperation
 MatrixLie(Q).derivation-algebra	MatrixLieRepresentationAlgebra	MatrixLie(Q).derivation-algebra	NAAlgebra(Q)	-	MatrixLie(Q)	SCALAR	PARTIAL	ITransferOperation

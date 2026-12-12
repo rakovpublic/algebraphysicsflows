@@ -158,4 +158,70 @@ public final class FiniteDiracModuli implements Serializable {
         for(int c=0;c<n;c++) { mathematics.numbers.RationalDixonZ2 x=mathematics.numbers.RationalDixonZ2.fromVector(new mathematics.linear.RationalVector(Echelon.unit(128,2*c))).conjugate(); for(int r=0;r<n;r++) { ure[r][c]=x.coordinate(r).real; uim[r][c]=x.coordinate(r).imaginary; } }
         return new Object[]{alg,new ComplexRationalMatrix(new RationalMatrix(ure),new RationalMatrix(uim))};
     }
+    // --------------------------------------------------------------- Session 41 (T936): multi-factor unordered double
+    /**
+     * T936. The unordered regular double of A = M_{n_1}(C) (+) ... (+) M_{n_r}(C): H = A (+) A (N = 2 sum n_i^2), A acting by left
+     * multiplication on both copies, J(x,y) = (-y*, x*) (J^2 = -1), swap grading S(x,y) = (y,x) (J S = -S J), eps' = +1 (KO-2 signs).
+     * The full system is solved by {@link #solve} (every first-order equation). Theorem (proved in the Session 41 report): the solution
+     * space is the direct sum over factors of the n_i-blocks D_{H_i,K_i} = [[ad H_i, ad K_i], [-ad K_i, -ad H_i]] (H_i Hermitian, K_i
+     * anti-Hermitian, both traceless), dimension 2 sum (n_i^2 - 1); no cross-factor component survives (first order forces D to map the
+     * (i,i)-isotypic bimodule component into itself). Output 2 x 8:
+     * Row 0: [r, N, exact solution dimension, 2 sum(n_i^2-1), flag(equal), flag(every basis element is factor-block-diagonal),
+     *   flag(order zero), flag(every basis element re-verified)].
+     * Row 1: [eps, eps'', real dim of the skew-symmetric commutant of (pi, J pi J^-1, i) = u(2)^r (4r), with J added (sp(1)^r, 3r),
+     *   with J and S added (u(1)^r, r), rank of the Gram matrix Re tr(D_k D_l) (= dimension: Tr D^2 is a positive form, so a spectral
+     *   action is NOT constant on the moduli but is constant on every residual-symmetry orbit), sum over n_i >= 2 of (n_i^2 - 2)
+     *   (dimension of the moduli modulo inner U(n_i) and the residual U(1)^r, generic orbits), flag(Gram rank = dimension)].
+     * The swap grading, the copy structure and J are supplied; this classifies supplied data and does not select a representative.
+     */
+    public static RationalMatrix unorderedDoubleMultiFactor(int[] dims) {
+        int r=dims.length; if(r<1||r>4) throw MathFailure.invalid("1..4 factors");
+        int h=0; int[] off=new int[r]; for(int i=0;i<r;i++) { if(dims[i]<1||dims[i]>4) throw MathFailure.invalid("Factor sizes 1..4"); off[i]=h; h+=dims[i]*dims[i]; }
+        int n=2*h; if(n>MAX_N) throw MathFailure.invalid("2 sum n_i^2 must be <= "+MAX_N);
+        int[] factor=new int[n]; for(int c=0;c<2;c++) for(int i=0;i<r;i++) for(int k=0;k<dims[i]*dims[i];k++) factor[c*h+off[i]+k]=i;
+        List<ComplexRationalMatrix> gens=new ArrayList<>();
+        for(int i=0;i<r;i++) { int d=dims[i]; for(int a=0;a<d;a++) for(int b=0;b<d;b++) for(int im=0;im<2;im++) {
+            Rational[][] re=zeros(n),imz=zeros(n); Rational[][] t=im==0?re:imz;
+            for(int c=0;c<2;c++) for(int col=0;col<d;col++) t[c*h+off[i]+a*d+col][c*h+off[i]+b*d+col]=Rational.ONE;
+            gens.add(new ComplexRationalMatrix(new RationalMatrix(re),new RationalMatrix(imz))); } }
+        Rational[][] ure=zeros(n),uim=zeros(n),sre=zeros(n);
+        for(int i=0;i<r;i++) { int d=dims[i]; for(int a=0;a<d;a++) for(int b=0;b<d;b++) { int x0=off[i]+a*d+b,x1=h+off[i]+a*d+b,y0=off[i]+b*d+a,y1=h+off[i]+b*d+a;
+            ure[x0][y1]=Rational.of(-1); ure[x1][y0]=Rational.ONE; sre[x0][x1]=Rational.ONE; sre[x1][x0]=Rational.ONE; } }
+        ComplexRationalMatrix u=new ComplexRationalMatrix(new RationalMatrix(ure),new RationalMatrix(uim)),swap=ComplexRationalMatrix.real(new RationalMatrix(sre));
+        FiniteDiracModuli sol=solve(gens,u,swap,1);
+        int formula=0,theory=0; for(int d:dims) { formula+=2*(d*d-1); if(d>=2) theory+=d*d-2; }
+        boolean blockDiag=true; for(ComplexRationalMatrix d:sol.solutionBasis) for(int p=0;p<n;p++) for(int q=0;q<n;q++) if(factor[p]!=factor[q]&&!(d.realPart().get(p,q).signum()==0&&d.imaginaryPart().get(p,q).signum()==0)) blockDiag=false;
+        // residual symmetries: skew real commutants of the realified data
+        List<RationalMatrix> base=new ArrayList<>(); ComplexRationalMatrix ustar=u.conjugateTranspose();
+        for(ComplexRationalMatrix g:gens) { base.add(realify(g)); ComplexRationalMatrix gt=new ComplexRationalMatrix(g.realPart().transpose(),g.imaginaryPart().transpose()); base.add(realify(u.multiply(gt).multiply(ustar))); }
+        Rational[][] ii=zeros(2*n); for(int k=0;k<n;k++) { ii[n+k][k]=Rational.ONE; ii[k][n+k]=Rational.of(-1); } base.add(new RationalMatrix(ii));
+        Rational[][] jr=zeros(2*n); for(int p=0;p<n;p++) for(int q=0;q<n;q++) { Rational a=u.realPart().get(p,q),b=u.imaginaryPart().get(p,q); jr[p][q]=a; jr[p][n+q]=b; jr[n+p][q]=b; jr[n+p][n+q]=a.negate(); }
+        RationalMatrix jReal=new RationalMatrix(jr),sReal=realify(swap);
+        int c1=skewCommutantDimension(base); List<RationalMatrix> withJ=new ArrayList<>(base); withJ.add(jReal); int c2=skewCommutantDimension(withJ);
+        List<RationalMatrix> withJS=new ArrayList<>(withJ); withJS.add(sReal); int c3=skewCommutantDimension(withJS);
+        int m=sol.dimension(); Rational[][] gram=new Rational[Math.max(1,m)][Math.max(1,m)]; for(Rational[] row:gram) Arrays.fill(row,Rational.ZERO);
+        for(int k=0;k<m;k++) for(int l=0;l<m;l++) gram[k][l]=sol.solutionBasis.get(k).multiply(sol.solutionBasis.get(l)).trace().real;
+        int gramRank=m==0?0:new RationalMatrix(gram).rank();
+        Rational one=Rational.ONE,zero=Rational.ZERO;
+        return new RationalMatrix(new Rational[][]{
+            {Rational.of(r),Rational.of(n),Rational.of(m),Rational.of(formula),m==formula?one:zero,blockDiag?one:zero,sol.orderZero?one:zero,sol.recheckBasis()?one:zero},
+            {Rational.of(sol.epsilon==null?0:sol.epsilon),Rational.of(sol.epsilonDoublePrime==null?0:sol.epsilonDoublePrime),Rational.of(c1),Rational.of(c2),Rational.of(c3),Rational.of(gramRank),Rational.of(theory),gramRank==m?one:zero}});
+    }
+    private static Rational[][] zeros(int n) { Rational[][] z=new Rational[n][n]; for(Rational[] row:z) Arrays.fill(row,Rational.ZERO); return z; }
+    /** Complex a = A + iB as the real matrix [[A,-B],[B,A]]. */
+    static RationalMatrix realify(ComplexRationalMatrix a) { int n=a.rows(); Rational[][] r=zeros(2*n);
+        for(int p=0;p<n;p++) for(int q=0;q<n;q++) { Rational x=a.realPart().get(p,q),y=a.imaginaryPart().get(p,q); r[p][q]=x; r[n+p][n+q]=x; r[p][n+q]=y.negate(); r[n+p][q]=y; }
+        return new RationalMatrix(r); }
+    /** Exact real dimension of {X skew-symmetric : [X,g]=0 for all g}. */
+    static int skewCommutantDimension(List<RationalMatrix> ops) {
+        int n=ops.get(0).rows(); SparseRationalSystem s=new SparseRationalSystem(n*n);
+        for(int p=0;p<n;p++) for(int q=p;q<n;q++) { Map<Integer,Rational> e=new HashMap<>(); e.merge(p*n+q,Rational.ONE,Rational::add); e.merge(q*n+p,Rational.ONE,Rational::add); s.add(e); }
+        for(RationalMatrix g:ops) { List<List<Integer>> rowNz=new ArrayList<>(),colNz=new ArrayList<>();
+            for(int i=0;i<n;i++) { List<Integer> a=new ArrayList<>(),b=new ArrayList<>(); for(int j=0;j<n;j++) { if(g.get(i,j).signum()!=0) a.add(j); if(g.get(j,i).signum()!=0) b.add(j); } rowNz.add(a); colNz.add(b); }
+            // (Xg - gX)_{pq} = sum_k X_pk g_kq - g_pk X_kq
+            for(int p=0;p<n;p++) for(int q=0;q<n;q++) { Map<Integer,Rational> e=new HashMap<>();
+                for(int k:colNz.get(q)) e.merge(p*n+k,g.get(k,q),Rational::add); for(int k:rowNz.get(p)) e.merge(k*n+q,g.get(p,k).negate(),Rational::add);
+                e.values().removeIf(x->x.signum()==0); if(!e.isEmpty()) s.add(e); } }
+        return s.nullity();
+    }
 }

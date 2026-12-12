@@ -1,0 +1,45 @@
+{
+  "session": 41,
+  "date": "2026-12-12",
+  "input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "input_tree": "d8678bb305d1d7708b59c80c233899e911be6e4a",
+  "parent": "77ff4c7cd51aafe487bd71afda56194c460157ed",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "intentional uncommitted Session41 changes on committed Campaign34 HEAD 2c6cc77 (parent 77ff4c7 = Session40 audit committed); no history writes",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T941",
+  "integration": [
+    {
+      "area": "finite spectral triples / KO dimension",
+      "result": "polarised double: unique order-zero representation under axiom (P); exact moduli for four native KO candidates; KO6 singled out by gauge-invariant existence",
+      "owner": "FiniteAlgebraFieldAction"
+    },
+    {
+      "area": "representation theory (multiplicity spaces)",
+      "result": "K00 = C^2 is the only nontrivial multiplicity space; derived chi-splitting; residual U(1)^6",
+      "owner": "FiniteAlgebraFieldAction"
+    },
+    {
+      "area": "moduli of Dirac operators",
+      "result": "multi-factor unordered double classification, per-factor Sp(1) broken to U(1) by S, moduli dims sum(n^2-2)",
+      "owner": "FiniteDiracModuli"
+    },
+    {
+      "area": "non-associative algebra (multiplication algebras, bimodules)",
+      "result": "Mult(T) = M32(C), regular Dixon bimodule irreducible of complex type; signed-orbit commutants",
+      "owner": "NonAssociativeBimodule"
+    },
+    {
+      "area": "order-zero obstruction",
+      "result": "dim span L > dim left commutant => no J with order zero; Dixon 64>8, Two-Tier 128>16, O 8>1",
+      "owner": "NonAssociativeBimodule"
+    },
+    {
+      "area": "certified modular linear algebra",
+      "result": "GF(p) rank as certified lower bound for rational rank (upper bound for nullity)",
+      "owner": "FiniteAlgebraFieldAction.S41ModRank"
+    }
+  ]
+}

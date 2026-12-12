@@ -1,0 +1,230 @@
+{
+  "session": 41,
+  "scope_and_algorithm": "aggregate = sha256 over newline-joined sorted \"path sha256\" lines. Full exact-HEAD: all tracked blobs. Scoped: groupimp/src, groupimp/pom.xml, tools, mathematics-coverage.json; exts .java .py .tsv .json .xml .properties; tracked + untracked-not-ignored",
+  "baseline_exact_head": {
+    "root_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+    "tree": "d8678bb305d1d7708b59c80c233899e911be6e4a",
+    "tracked_blobs": 15107,
+    "full_aggregate_sha256": "ce8f47b03faccc3d8f2364ca66a039dffb36a321adcce7d0331d23ec6890135f",
+    "git_blob_reconciliation": {
+      "raw_blob_matches_HEAD_tree": 15107,
+      "mismatches": 0,
+      "missing": 0
+    },
+    "scoped_file_count": 986,
+    "scoped_aggregate_sha256": "cfd4ed596c7499a6f497b9a1e698f03559fb20903c88b357af9813ec98abd20a"
+  },
+  "final": {
+    "base_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+    "scoped_file_count": 989,
+    "scoped_aggregate_sha256": "11db3f6c98fb34a73f56a26a6e82d5c5e8b2220c4f33a218bfe5909d1cccac5b"
+  },
+  "changed_or_added_vs_baseline_scoped": [
+    "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+    "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+    "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+    "groupimp/src/main/java/mathematics/representation/FiniteDiracModuli.java",
+    "groupimp/src/main/java/mathematics/representation/NonAssociativeBimodule.java",
+    "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
+    "groupimp/src/test/java/mathematics/numbers/Task935PlusSession41Test.java",
+    "groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+    "mathematics-coverage.json",
+    "tools/task935_plus_controls.py",
+    "tools/test_task935_plus_independent.py"
+  ],
+  "all_session41_changed_files": [
+    {
+      "status": "M",
+      "path": "CCDR_MASTER_CHECKPOINT.md",
+      "sha256": "7c1e454004d5ce9e4025158b20d22521ffff3cdb8dc68b165d2b303546acd795",
+      "bytes": 42864
+    },
+    {
+      "status": "M",
+      "path": "SM_DERIVATION_ACTION_LEDGER.md",
+      "sha256": "a03b44ce2b4e5053c46f8eb5c9579f7e32c954b5a87c5a50a58e5564246fe7ea",
+      "bytes": 54313
+    },
+    {
+      "status": "M",
+      "path": "SM_DERIVATION_PROGRESS.md",
+      "sha256": "46036dcf3a5dbc8c00950bacc67a35aa92f3b3ec11c3355bb7e365efb6a66766",
+      "bytes": 36990
+    },
+    {
+      "status": "M",
+      "path": "SM_DERIVATION_STATUS.json",
+      "sha256": "dc92f2e19e3ac9caca294eeb873a4301104cb220aec9bdfce1c24905d2f04d24",
+      "bytes": 67773
+    },
+    {
+      "status": "M",
+      "path": "docs/CROSS_DOMAIN_OPERATION_CATALOG.md",
+      "sha256": "ceb9141309bfddc4904297b5e00d9ece3d5550de57939cdc84c29de834c9df48",
+      "bytes": 2973929
+    },
+    {
+      "status": "M",
+      "path": "docs/MATHEMATICS_COVERAGE.md",
+      "sha256": "99ac88b12c35b2f51072c1c25c3f4e7a46bbe98ab03af28da5a58776cc1c0ebe",
+      "bytes": 1372490
+    },
+    {
+      "status": "M",
+      "path": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
+      "sha256": "aa0cd97324f69f219c9dad4912e3a2523a3bb835ed40ab8268f7f096f43ccabc",
+      "bytes": 22876
+    },
+    {
+      "status": "M",
+      "path": "docs/audit/CONTINUATION_MATHEMATICS_PROBE.json",
+      "sha256": "49ad543d2104d75c5a01e6c0679236b3415856841e2f261ee05284bc30123c20",
+      "bytes": 2546
+    },
+    {
+      "status": "M",
+      "path": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
+      "sha256": "2521c496cd7802551084597bf8515fdd3974b7fbebbbd4b75276499355ccc74d",
+      "bytes": 40983
+    },
+    {
+      "status": "M",
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+      "sha256": "8161044c1516f19b30d4d85e743e5cd05880bf66026bbd533f1ea17f87b31e9c",
+      "bytes": 73118
+    },
+    {
+      "status": "M",
+      "path": "groupimp/src/main/java/algebra/concrete/NonAssociativeBimoduleAlgebra.java",
+      "sha256": "9a68569ae88d6a3d038ae2396ff5676431477a968195ffd19540f92320b715e3",
+      "bytes": 7446
+    },
+    {
+      "status": "M",
+      "path": "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+      "sha256": "490e0c040bc66bab7bde2cf9204fa3a305cafc7c0ceeed67b0a1f9c2b76d84c9",
+      "bytes": 65999
+    },
+    {
+      "status": "M",
+      "path": "groupimp/src/main/java/mathematics/representation/FiniteDiracModuli.java",
+      "sha256": "38e47c0d9d738dd0dbba3c9e50bded3d858b9a415a366b53855ddec89088d192",
+      "bytes": 22609
+    },
+    {
+      "status": "M",
+      "path": "groupimp/src/main/java/mathematics/representation/NonAssociativeBimodule.java",
+      "sha256": "07926ff34bb4f23352a98002dc6e11d02a816547e0261e0edfeeabbd81e06e0f",
+      "bytes": 26046
+    },
+    {
+      "status": "M",
+      "path": "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
+      "sha256": "2bd596cff3cb2f905b8c8ca6cecbcd74e86b12c2a071310fc0f0edd6decf6634",
+      "bytes": 813513
+    },
+    {
+      "status": "M",
+      "path": "groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+      "sha256": "348506bae46812e5e49e5e2e474b0b69ea23c8274b865f92a842b79a07a9bfce",
+      "bytes": 486794
+    },
+    {
+      "status": "M",
+      "path": "mathematics-coverage.json",
+      "sha256": "3ccfdebad83f1c6d9e3351ff21ea798c4633fd9f32abf8af4bb227744e7e2a9f",
+      "bytes": 19182234
+    },
+    {
+      "status": "??",
+      "path": "SESSION41_REPORT_T935_PLUS.md",
+      "sha256": "5dcbc3068ed024a29ec8faa8488a8df7604be000bdf867f264f54acf5d6ae2e8",
+      "bytes": 7906
+    },
+    {
+      "status": "??",
+      "path": "TASK935_PLUS_ADDITIONAL_CONTROLS.json",
+      "sha256": "053f3b801fcb08839b25cdda12c1c8196bd47a053e2fac24919b9daa8bd7020a",
+      "bytes": 2667
+    },
+    {
+      "status": "??",
+      "path": "TASK935_PLUS_ADVANCED_MATHEMATICS_INTEGRATION.json",
+      "sha256": "ce43f5ade2a66023d65f2597313bb525671a305f9e40f061e81a6f00b3d90c6d",
+      "bytes": 1933
+    },
+    {
+      "status": "??",
+      "path": "TASK935_PLUS_CI_EVIDENCE.json",
+      "sha256": "463a3a3b90beb234d69121eec27388a3c5ebde3f320693689bc0518fb308e1f6",
+      "bytes": 827
+    },
+    {
+      "status": "??",
+      "path": "TASK935_PLUS_PROOF_DEPENDENCIES.json",
+      "sha256": "8356cd2a3579f013914944436a99d912ecef5a97b2bd0bd0e6c27e894df18eff",
+      "bytes": 2375
+    },
+    {
+      "status": "??",
+      "path": "TASK935_PLUS_SIX_BY_LAYER_MATRIX.json",
+      "sha256": "a54bc2fef835c15dd8b660e6f40dbea8aea5e2841b69883449c84b1e6cb97db4",
+      "bytes": 12760
+    },
+    {
+      "status": "??",
+      "path": "TASK935_PLUS_SIX_PATH_MATRIX.json",
+      "sha256": "dbfae558e91b60d44da7fa62c9e33b70103c95e37ac3c9f55c1cd9a58ca7c8e5",
+      "bytes": 4906
+    },
+    {
+      "status": "??",
+      "path": "TASK935_PLUS_SWAP_MATRIX.json",
+      "sha256": "82334f4eb3d83a7a8e6c2cd44e5979b7d554693f64455923f9000a381f701a3c",
+      "bytes": 87337
+    },
+    {
+      "status": "??",
+      "path": "TASK935_PLUS_TASK_RECORDS.json",
+      "sha256": "73a04c31d0262728c529921c8b76cd08567bbe9b44c92577373c819a93b4407f",
+      "bytes": 5146
+    },
+    {
+      "status": "??",
+      "path": "TASK935_PLUS_VERIFICATION_SUMMARY.json",
+      "sha256": "764934423875995ffb06475a7f9271be4b629de02b58ba3cdacfc8e838b471c4",
+      "bytes": 4060
+    },
+    {
+      "status": "??",
+      "path": "docs/audit/TASK935_PLUS_MATHEMATICAL_RESULTS.md",
+      "sha256": "ac2e288d3b529621ed5f78cb8aaafa971264c64ffc9c5a5acb61340804838f92",
+      "bytes": 18119
+    },
+    {
+      "status": "??",
+      "path": "docs/audit/TASK935_PLUS_SOURCE_AUDIT.md",
+      "sha256": "8aef4074139947ff3ff1004df5f57ca88a4c00e5f4eb3f3b7582be46571453bc",
+      "bytes": 5892
+    },
+    {
+      "status": "??",
+      "path": "groupimp/src/test/java/mathematics/numbers/Task935PlusSession41Test.java",
+      "sha256": "367c45acaf0da0e5197e35f16339745f7ecefd9381871bcfb6f734b32b841556",
+      "bytes": 7451
+    },
+    {
+      "status": "??",
+      "path": "tools/task935_plus_controls.py",
+      "sha256": "0c8f2d046bdd2f1e714b0cd8bd177321fb83357042f38649e336bdb599133814",
+      "bytes": 10140
+    },
+    {
+      "status": "??",
+      "path": "tools/test_task935_plus_independent.py",
+      "sha256": "49cc7e0857c2b46001861aa0c9e931af9c975a418aefebe441ce544c319c6a77",
+      "bytes": 12195
+    }
+  ],
+  "note": "TASK935_PLUS_SOURCE_MANIFEST.json is listed without its own hash (self-reference)."
+}

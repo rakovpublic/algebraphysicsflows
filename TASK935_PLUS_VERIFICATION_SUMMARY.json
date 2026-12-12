@@ -1,0 +1,106 @@
+{
+  "session": 41,
+  "input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "branch_head_recheck": {
+    "sha": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+    "utc": "2026-12-12T00:28:17Z",
+    "unchanged": true
+  },
+  "environment": {
+    "java": "Temurin 17.0.21.1",
+    "maven": "3.9.11",
+    "python": "3.14.4",
+    "numpy": "2.5.5",
+    "os": "Linux 6.12.119-fly x86_64",
+    "maven_command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "python_command": "python3 -m unittest discover -s tools -p \"test_*.py\""
+  },
+  "exact_head_baseline": {
+    "checkout": "separate clean clone /tmp/s41/base at 2c6cc77 (git status clean except ignored build output)",
+    "maven": {
+      "suites": 273,
+      "tests": 1988,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failing": [],
+      "exit": 0,
+      "start": "2026-12-11T23:32:55Z",
+      "end": "2026-12-12T00:49:07Z",
+      "result": "BUILD SUCCESS"
+    },
+    "python": {
+      "tests": 477,
+      "failures": 1,
+      "errors": 0,
+      "result": "FAILED",
+      "exit": 1,
+      "failing": [
+        "test_continuation_independent.ContinuationIndependent.test_multi_pair_deformation_vertex_normalization_and_runtime_snapshot: Fraction(3428,1) != 3587 (stale committed probe snapshot)"
+      ],
+      "start": "2026-12-11T23:32:57Z",
+      "end": "2026-12-12T00:13:56Z"
+    },
+    "checks": [
+      "python3 tools/sync_native_catalog.py --check => exit 0 | 3587 operations, 142 builders",
+      "python3 tools/coverage.py --check => exit 0 | 4136 scoped concepts, 199 domain descriptors, 9 extension proposals",
+      "python3 tools/continuation_native_probe.py --check => exit 1 | stale: snapshot.operations 3428 vs runtime 3587, snapshot.builders 134 vs 142 (only differing keys)",
+      "python3 tools/generate_reference_fixtures.py --check => exit 0 | 104 independent reference cases verified",
+      "git diff --check => exit 0"
+    ],
+    "manifest": {
+      "tracked_blobs": 15107,
+      "mismatches": 0,
+      "missing": 0
+    },
+    "status": "FAIL (pre-existing: Campaign34 commit omitted regenerated continuation probe)"
+  },
+  "final": {
+    "checkout": "/tmp/s41/apf working tree (Python, checks) and byte-identical copy /tmp/s41/fin (Maven; groupimp/src and new tools identical, diff -rq empty)",
+    "maven": {
+      "suites": 274,
+      "tests": 1995,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "failing": [],
+      "exit": 0,
+      "start": "2026-12-12T00:49:25Z",
+      "end": "2026-12-12T01:37:39Z",
+      "result": "BUILD SUCCESS"
+    },
+    "python": {
+      "tests": 483,
+      "failures": 0,
+      "errors": 0,
+      "result": "OK",
+      "exit": 0,
+      "start": "2026-12-12T00:34:50Z",
+      "end": "2026-12-12T00:56:20Z"
+    },
+    "checks": [
+      "python3 tools/sync_native_catalog.py --check => exit 0 | 3594 operations, 142 builders",
+      "python3 tools/coverage.py --check => exit 0 | 4143 scoped concepts, 199 domain descriptors, 9 extension proposals",
+      "python3 tools/continuation_native_probe.py --check => exit 0 | 63 exact outputs",
+      "python3 tools/generate_reference_fixtures.py --check => exit 0 | 104 independent reference cases verified",
+      "git diff --check => exit 0"
+    ]
+  },
+  "deltas": {
+    "maven_tests": "+7 (1988 -> 1995)",
+    "maven_suites": "+1 (273 -> 274, Task935PlusSession41Test)",
+    "python_tests": "+6 (477 -> 483)",
+    "python_failures": "1 -> 0 (probe regenerated)",
+    "operations": "+7 (3587 -> 3594)",
+    "builders": "0 (142)",
+    "scoped_concepts": "+7 (4136 -> 4143)"
+  },
+  "targeted_runs": [
+    "focused Maven (Task935PlusSession41Test 7, Campaign34NativeFlowExactTest 4, ConcreteAlgebrasTest 10, Task925DPlusSession40Test 9, Campaign34NonAssociativeExactTest 7, Campaign34SpectralKOExactTest 4): 41 tests, 0 failures, exit 0",
+    "python3 -m unittest test_task935_plus_independent: 6 tests OK (84.6 s)"
+  ],
+  "ci": "CI_NOT_RUN (TASK935_PLUS_CI_EVIDENCE.json)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36"
+}

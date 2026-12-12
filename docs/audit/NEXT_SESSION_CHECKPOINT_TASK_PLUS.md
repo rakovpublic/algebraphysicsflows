@@ -1,4 +1,18 @@
-# Next session checkpoint — CURRENT after Session40 (resume T935)
+# Next session checkpoint — CURRENT after Session41 (resume T941)
+
+## Session41 resume point
+
+Input/current committed HEAD 2c6cc77a09c0dcb5380e2d5a663981c5c0329de3, tree d8678bb305d1d7708b59c80c233899e911be6e4a, parent 77ff4c7cd51aafe487bd71afda56194c460157ed (tree abb02f9e…), grandparent b6b8de2. Commit-order correction: 77ff4c7 = Session40 T925.D+ audit (33 files); 2c6cc77 = Campaign34 implementation (37 files, catalog 3428→3587 ops, 142 builders). Campaign34 omitted docs/audit/CONTINUATION_MATHEMATICS_PROBE.json from the commit (stale 3428/134 → probe --check exit 1 and one Python failure at exact HEAD); its delivery verification record is not in the tree. Do not reapply Session40 or Campaign34. Session41 output is intentionally UNCOMMITTED; no history writes.
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T935: under the single supplied polarisation axiom (P) the unique order-zero representation on M_C is πP+ + χ0P−; native multiplicity space K00 = C² with derived χ-splitting (χ = −iI_C, I = sL_n); exact first-order moduli KO6 544 / KO0 544 / KO2 542 / KO4 544; gauge-invariant KO6 = 2 (singlet Majorana edge), others 0; residual U(1)_Y = I_C·Q rotates it, so no natural nonzero D (PROVEN_UNDER_ASSUMPTIONS + NO_GO_SCOPED). T936: multi-factor unordered double = ⊕ D_{H_i,K_i}, dim 2Σ(n_i²−1), Sp(1) per factor broken only by supplied S; native transfer obstructed (multiplicity one off the singlet). T938: regular Dixon bimodule End = Q(i) (2), left/right-only 8, Mult = M32(C), no J gives order zero (64 > 8; Two-Tier 128 > 16); Campaign34 '16' FALSIFIED as labelled (it is the Der∩so(64) commutant). T937/T939/T940 unchanged. +7 operations → 3594 ops / 142 builders.
+
+**Verification:** Final (2c6cc77 + Session41): Maven offline clean verify 1995 tests/274 suites, 0 failures/errors/skips, exit 0; Python 483 OK, exit 0; sync/coverage/probe/fixtures --check and git diff --check exit 0. Exact-HEAD baseline: Maven 1988/273 exit 0; Python 477 with 1 failure (stale probe), exit 1; probe --check exit 1.
+
+**Next T941:** derive axiom (P) or a U(1)-reduction of K00 from native CDT/fold data, or classify all order-zero enlargements of the literal carrier (owner FiniteAlgebraFieldAction Session41 section / polarisedDoublingCertificate; tests Task935PlusSession41Test, tools/test_task935_plus_independent.py). Then T936 real-type summands, T938 non-regular Dixon modules, T937, T939, T940. Authoritative: SESSION41_REPORT_T935_PLUS.md, docs/audit/TASK935_PLUS_MATHEMATICAL_RESULTS.md, docs/audit/TASK935_PLUS_SOURCE_AUDIT.md, TASK935_PLUS_*.json.
+
+> The Session40 'CURRENT' section below is now historical (its statements are preserved verbatim).
+
+> Previous title: 'Next session checkpoint — CURRENT after Session40 (resume T935)'.
 
 ## Session40 resume point
 

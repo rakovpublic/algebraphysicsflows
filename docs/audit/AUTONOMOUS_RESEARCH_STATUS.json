@@ -1,15 +1,15 @@
 {
-  "session": 40,
-  "task_range": "T925.D+ audit (T925.D, T926-T931), new T935-T940",
-  "last_completed_task": "Session40 scoped subresults; no whole task physically complete",
-  "next_task": "T935",
-  "input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+  "session": 41,
+  "task_range": "T935 (primary), T936, T938; T941 opened",
+  "last_completed_task": "Session41 scoped subresults; no whole task physically complete",
+  "next_task": "T941",
+  "input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
   "provenance_correction_session37": "Executed on b17c5c0; output now committed in f71d2e8,tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37,Git2026-12-11T15:22:23Z=17:22:23+02:00. The source table time is the different parent. Preserve historical execution wording; do not reapply.",
   "branch": "ccdr-derivation-audit",
-  "committed_head": "b6b8de20e3e94efae9372503341a74a771e10243",
-  "working_tree": "intentional uncommitted Session40 changes; clean separate exact-HEAD baseline; no history writes",
-  "ci": "NOT_RUN: zero runs/check-runs/statuses for b6b8de2; no workflow files; branch unprotected",
-  "verification": "TASK925D_PLUS_VERIFICATION_SUMMARY.json",
+  "committed_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "working_tree": "intentional uncommitted Session41 changes; clean separate exact-HEAD baseline; no history writes",
+  "ci": "NOT_RUN: zero runs/check-runs/statuses for 2c6cc77; no workflow files; branch unprotected",
+  "verification": "TASK935_PLUS_VERIFICATION_SUMMARY.json",
   "manifest": "TASK925D_PLUS_SOURCE_MANIFEST.json",
   "proofs": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
   "source_audit": "docs/audit/TASK925D_PLUS_SOURCE_AUDIT.md",
@@ -46,9 +46,9 @@
     "exit_code": 0
   },
   "session37_committed_tree_verification": "INCOMPLETE_INFRASTRUCTURE_INTERRUPTION; see TASK919_PLUS_COMMITTED_TREE_VERIFICATION.json",
-  "full_maven_tests": 1962,
-  "full_maven_suites": 268,
-  "full_python_tests": 463,
+  "full_maven_tests": 1995,
+  "full_maven_suites": 274,
+  "full_python_tests": 483,
   "historical_previous_status_for_session36": {
     "session": 35,
     "task_range": "T903-T910",
@@ -419,5 +419,20 @@
     "full_maven_suites": null,
     "full_python_tests": null
   },
-  "provenance_correction_session40": "Input/current committed HEAD b6b8de20e3e94efae9372503341a74a771e10243, tree dc651e6dad2cdd81b333e4e86e4c7032f0939dad, parent 604cee1b5c088b5cf4e41eb3c9f84defa0c5cf0a (= f71d2e8 + Session38 committed). Session38 executed on f71d2e8 and its output is NOW COMMITTED in 604cee1; the Session39 source increment (T925.D+, seven operations) is committed in b6b8de2 (2026-12-11T19:06:06Z, placeholder author, unsigned, message upd) without report/verification; Session40 audited it as committed implementation awaiting audit. Do not reapply Session38 or Session39. Session40 output is intentionally UNCOMMITTED; no history writes."
+  "provenance_correction_session40": "Input/current committed HEAD b6b8de20e3e94efae9372503341a74a771e10243, tree dc651e6dad2cdd81b333e4e86e4c7032f0939dad, parent 604cee1b5c088b5cf4e41eb3c9f84defa0c5cf0a (= f71d2e8 + Session38 committed). Session38 executed on f71d2e8 and its output is NOW COMMITTED in 604cee1; the Session39 source increment (T925.D+, seven operations) is committed in b6b8de2 (2026-12-11T19:06:06Z, placeholder author, unsigned, message upd) without report/verification; Session40 audited it as committed implementation awaiting audit. Do not reapply Session38 or Session39. Session40 output is intentionally UNCOMMITTED; no history writes.",
+  "historical_previous_status_for_session40": {
+    "session": 40,
+    "task_range": "T925.D+ audit (T925.D, T926-T931), new T935-T940",
+    "last_completed_task": "Session40 scoped subresults; no whole task physically complete",
+    "next_task": "T935",
+    "input_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+    "committed_head": "b6b8de20e3e94efae9372503341a74a771e10243",
+    "working_tree": "intentional uncommitted Session40 changes; clean separate exact-HEAD baseline; no history writes",
+    "ci": "NOT_RUN: zero runs/check-runs/statuses for b6b8de2; no workflow files; branch unprotected",
+    "verification": "TASK925D_PLUS_VERIFICATION_SUMMARY.json",
+    "full_maven_tests": 1962,
+    "full_maven_suites": 268,
+    "full_python_tests": 463
+  },
+  "provenance_correction_session41": "77ff4c7 = Session40 audit (committed); 2c6cc77 = Campaign34 implementation; CONTINUATION_MATHEMATICS_PROBE.json omitted from Campaign34 commit (stale 3428/134); Campaign34 verification record not in tree."
 }

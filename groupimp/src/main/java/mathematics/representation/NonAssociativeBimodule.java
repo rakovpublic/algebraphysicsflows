@@ -247,4 +247,39 @@ public final class NonAssociativeBimodule implements Serializable {
     @Override public String toString() { return "NABimodule("+label+" over "+algebra.name()+", dim "+m+")"; }
     @Override public boolean equals(Object o) { return o instanceof NonAssociativeBimodule&&((NonAssociativeBimodule)o).algebra.equals(algebra)&&((NonAssociativeBimodule)o).left.equals(left)&&((NonAssociativeBimodule)o).right.equals(right); }
     @Override public int hashCode() { return Objects.hash(m,left,right); }
+    // ------------------------------------------------------------------ Session 41 (T938): monomial commutants, order-zero obstruction
+    /** {perm, sign} with g e_c = sign[c] e_perm[c] for a +-1 monomial matrix; null otherwise. */
+    static int[][] signedPermutation(RationalMatrix g) {
+        int n=g.rows(); int[] perm=new int[n],sign=new int[n]; boolean[] hit=new boolean[n];
+        for(int c=0;c<n;c++) { int f=-1; for(int r=0;r<n;r++) { Rational x=g.get(r,c); if(x.signum()==0) continue; if(f>=0||!(x.equals(Rational.ONE)||x.equals(Rational.of(-1)))) return null; f=r; sign[c]=x.signum(); }
+            if(f<0||hit[f]) return null; hit[f]=true; perm[c]=f; }
+        return new int[][]{perm,sign};
+    }
+    /** Commutant dimension of +-1 monomial operators by signed orbit counting on matrix units (g E_rc g^-1 = s_r s_c E_{pr,pc}):
+     * each orbit not containing both +E and -E contributes one basis vector. Independent of linear elimination. -1 if some operator is not
+     * a +-1 monomial matrix. */
+    public static int monomialCommutantDimension(List<RationalMatrix> ops,int d) {
+        List<int[][]> sp=new ArrayList<>(); for(RationalMatrix g:ops) { if(g.rows()!=d||g.columns()!=d) throw MathFailure.invalid("Operators must be d x d"); int[][] x=signedPermutation(g); if(x==null) return -1; sp.add(x); }
+        int u=d*d; boolean[] seen=new boolean[u]; int[] sg=new int[u]; int dim=0; int[] queue=new int[u];
+        for(int s0=0;s0<u;s0++) { if(seen[s0]) continue; int head=0,tail=0; queue[tail++]=s0; seen[s0]=true; sg[s0]=1; boolean bad=false;
+            while(head<tail) { int x=queue[head++],r=x/d,c=x%d; for(int[][] g:sp) { int y=g[0][r]*d+g[0][c],sy=sg[x]*g[1][r]*g[1][c]; if(!seen[y]) { seen[y]=true; sg[y]=sy; queue[tail++]=y; } else if(sg[y]!=sy) bad=true; } }
+            if(!bad) dim++; }
+        return dim;
+    }
+    /** [dim End(M) (both actions), dim commutant of the left actions, dim commutant of the right actions] by signed orbit counting. */
+    public int[] monomialCommutantDimensions() {
+        int b=monomialCommutantDimension(allActions(),m),l=monomialCommutantDimension(left,m),r=monomialCommutantDimension(right,m);
+        if(b<0||l<0||r<0) throw MathFailure.undefined("The actions are not +-1 monomial matrices in this basis");
+        return new int[]{b,l,r};
+    }
+    /** Exact dimension of span{L_a}. */
+    public int leftActionSpanDimension() { SparseRationalSystem s=new SparseRationalSystem(m*m); for(RationalMatrix x:left) s.add(flat(x)); return s.rank(); }
+    /** Exact dimension of the commutant of all left actions (by elimination). */
+    public int leftCommutantDimension() { return commutantOf(left,m).size(); }
+    /**
+     * T938 (Session 41). Order-zero dimension obstruction: if dim span{L_a} > dim L(A)', then no injective linear map b -> rho(b) lands in
+     * the left commutant; in particular for EVERY invertible real-linear or antilinear J the would-be opposite action b -> J L_b J^-1 violates
+     * [L_a, J L_b J^-1] = 0 for some pair. True means obstructed (scoped to this module and to the full algebra acting on the left).
+     */
+    public boolean leftOrderZeroObstructed() { return leftActionSpanDimension()>leftCommutantDimension(); }
 }
