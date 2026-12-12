@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION43_T969_PLUS_ON_9DAEFED",
+  "current_phase": "SESSION44_T981_PLUS_ON_7C523E2",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T969-T980",
-  "current_task_status": "T969 AOZ fails on Dixon/Two-Tier; T970 native L_H doublets, colour commutes, chirality a choice, commutants 96/60; T975 derived family = three planes, no hypercharge; SM uniqueness conditional (control); T971-T974 triality, no generation count; T976/T977 edge-length metrics, Wick 7/12; T978 BD index 0; T979 orientation needs one bit",
-  "last_completed_action_id": "Session43 T969+; no physical promotion",
-  "last_source_change": "ten operations (alternative-order-zero-certificate, dixon-weak-colour-lattice-certificate, dixon-derived-charge-family, charge-family-classification, octonion-triality-certificate, simplex-edge-whitney-certificate, cdt-wick-rotation-threshold, equilateral-regge-deficit, cst-benincasa-dowker-certificate, cst-orientation-realizer-certificate)",
-  "last_successful_test": "Final clean verify on 9daefed+Session43: Maven 2009 tests / 276 suites, 0 failures, 0 errors, 0 skipped (51:08, JDK 17.0.21.1, Maven 3.9.11); Python 502 OK; CI_NOT_RUN.",
+  "current_task_id": "T981-T1021",
+  "current_task_status": "T981 E/LA module categories: S simple 32, pure doublets, no native singlets; T982 regular images in order-zero split bimodules 0; T986/T987 TT colour = non-derivation C(D); T996/T997 polarisations = involutions of M2(Q(i)), S^2 + orientation bit; T999 real factors = complex envelopes; T1002/T1003 Inv3=69, anomaly-free planes; T1007/T1008 index D-independent, no generation selection; T1009/T1012 explicit 4D CDT, KD index = chi, fold defects = chi; T1013 oriented fibres; T1014 E[S_2D]=1; T1021 Riordan blocking closed family; CFS A-F, CDT soldered carrier, scalar sector OPEN",
+  "last_completed_action_id": "Session44 T981+; no physical promotion",
+  "last_source_change": "13 operations (dixon-module-category-certificate, dixon-polarisation-classification, split-bimodule-order-zero-certificate, two-tier-gauge-lattice-certificate, nonabelian-anomaly-certificate, z3-equivariant-dirac-index, generation-selection-certificate, cdt-kahler-dirac-slab-certificate, cdt-spin-transport-2d, cst-oriented-fibre-certificate, cst-bd-exact-ensemble, strip-riordan-blocking-certificate, real-type-dirac-moduli)",
+  "last_successful_test": "Final clean verify on 7c523e2+Session44: Maven 2021 tests / 277 suites, 0 failures, 0 errors, 0 skipped (51:30, JDK 17.0.21.1, Maven 3.9.11); baseline 2009/276 PASS; Python 517 OK (baseline 502); CI_NOT_RUN.",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T981",
-  "current_input_head": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "next_task_id": "T1022",
+  "current_input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -857,5 +857,24 @@
     "gates_passed": "0/36",
     "report": "SESSION43_REPORT_T969_PLUS.md",
     "verification": "TASK969_PLUS_VERIFICATION_SUMMARY.json"
+  },
+  "session43_current_fields_historical": {
+    "current_phase": "SESSION43_T969_PLUS_ON_9DAEFED",
+    "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
+    "current_task_id": "T969-T980",
+    "current_task_status": "T969 AOZ fails on Dixon/Two-Tier; T970 native L_H doublets, colour commutes, chirality a choice, commutants 96/60; T975 derived family = three planes, no hypercharge; SM uniqueness conditional (control); T971-T974 triality, no generation count; T976/T977 edge-length metrics, Wick 7/12; T978 BD index 0; T979 orientation needs one bit",
+    "last_completed_action_id": "Session43 T969+; no physical promotion",
+    "last_source_change": "ten operations (alternative-order-zero-certificate, dixon-weak-colour-lattice-certificate, dixon-derived-charge-family, charge-family-classification, octonion-triality-certificate, simplex-edge-whitney-certificate, cdt-wick-rotation-threshold, equilateral-regge-deficit, cst-benincasa-dowker-certificate, cst-orientation-realizer-certificate)",
+    "last_successful_test": "Final clean verify on 9daefed+Session43: Maven 2009 tests / 276 suites, 0 failures, 0 errors, 0 skipped (51:08, JDK 17.0.21.1, Maven 3.9.11); Python 502 OK; CI_NOT_RUN.",
+    "next_task_id": "T981",
+    "current_input_head": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87"
+  },
+  "provenance_correction": "9daefed = Session42 source+report; 7c523e2 = Session43 source+report (both on remote); earlier Session43-in-9daefed / not-pushed statements are stale",
+  "session44_update": {
+    "SM": "NOT_DERIVED",
+    "six_paths": "OPEN",
+    "gates_passed": "0/36",
+    "report": "SESSION44_REPORT_T981_PLUS.md",
+    "verification": "TASK981_PLUS_VERIFICATION_SUMMARY.json"
   }
 }

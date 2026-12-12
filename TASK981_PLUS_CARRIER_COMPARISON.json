@@ -1,0 +1,72 @@
+{
+  "session": 44,
+  "date": "2026-12-12",
+  "input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "input_tree": "5111f21f239d63cce4b9cbd7105e4d42372d5427",
+  "parent": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "9daefed = Session42 source+report commit (TASK941_* files); 7c523e2 = Session43 source (AlternativeOrderZero, DixonWeakColourLattice, ChargeFamilyClassifier, OctonionTriality, SparseOperatorAlgebra, SimplexEdgeGeometry, FiniteCausalSet, Task969PlusSession43Test, task969 controls) AND its report; both are on the remote branch. The Session44 prompt statement \"Session 43 source is in 9daefed\" and the Session43 record \"Session43 committed locally (not pushed)\" are both stale.",
+  "working_tree": "Session44 committed locally on top of 7c523e2; no history writes; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1022",
+  "carriers": [
+    {
+      "carrier": "regular Dixon T (64)",
+      "category": "bimodule",
+      "faithful": true,
+      "ord_order_zero": "fails (672)",
+      "alt_order_zero": "fails (252)",
+      "colour_weak_commute": true,
+      "chirality": "Gamma choice (S^2 family)",
+      "weak": "pure doublets",
+      "source": "T969/T970"
+    },
+    {
+      "carrier": "S+ (32, simple Env_L-module)",
+      "category": "E",
+      "faithful": "Env_L faithful on S+ (512)",
+      "colour_weak_commute": true,
+      "chirality": "none (single chirality)",
+      "weak": "pure doublets",
+      "source": "T981"
+    },
+    {
+      "carrier": "T^sigma (64, twisted Cl(0,7))",
+      "category": "LA",
+      "faithful": true,
+      "colour_weak_commute": true,
+      "weak": "pure doublets",
+      "note": "inequivalent to T (volume sign)",
+      "source": "T981"
+    },
+    {
+      "carrier": "(Env_L, R_{N_R}) split pair on T",
+      "category": "associative bimodule",
+      "ord_order_zero": "holds (mutual commutants 512/8)",
+      "note": "native split; algebra is the envelope, associator lost",
+      "source": "T982"
+    },
+    {
+      "carrier": "order-zero envelope copies",
+      "dimension": 512,
+      "note": "k_min = 16 complex rank (= 8 regular copies), reproduces S42 T952",
+      "source": "T981"
+    },
+    {
+      "carrier": "Two-Tier TT (128)",
+      "category": "bimodule",
+      "ord_order_zero": "fails (3840)",
+      "alt_order_zero": "fails (1872)",
+      "colour": "non-derivation C(D) su(3)",
+      "colour_weak_commute": true,
+      "content": "doubled Dixon",
+      "source": "T986-T989"
+    },
+    {
+      "carrier": "native CDT soldered carrier",
+      "status": "OPEN (T990)"
+    }
+  ]
+}

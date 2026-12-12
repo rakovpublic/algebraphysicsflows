@@ -1,0 +1,49 @@
+{
+  "session": 44,
+  "date": "2026-12-12",
+  "input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "input_tree": "5111f21f239d63cce4b9cbd7105e4d42372d5427",
+  "parent": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "9daefed = Session42 source+report commit (TASK941_* files); 7c523e2 = Session43 source (AlternativeOrderZero, DixonWeakColourLattice, ChargeFamilyClassifier, OctonionTriality, SparseOperatorAlgebra, SimplexEdgeGeometry, FiniteCausalSet, Task969PlusSession43Test, task969 controls) AND its report; both are on the remote branch. The Session44 prompt statement \"Session 43 source is in 9daefed\" and the Session43 record \"Session43 committed locally (not pushed)\" are both stale.",
+  "working_tree": "Session44 committed locally on top of 7c523e2; no history writes; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1022",
+  "matrix": {
+    "regular_Dixon": {
+      "colour_L_H": "commute",
+      "colour_J": "commute",
+      "Gamma": "commutes"
+    },
+    "S_plus": {
+      "colour_L_H": "commute",
+      "chirality": "absent"
+    },
+    "twisted": {
+      "colour_sigma": "commute",
+      "L_H": "pure doublets"
+    },
+    "Two_Tier": {
+      "C_D_vs_L_H": "commute",
+      "C_D_vs_J": "commute",
+      "C_D_vs_R_H": "commute",
+      "C_D_vs_L_u": "commute",
+      "C_D_vs_R_u": "DO NOT commute",
+      "D_plus_D_vs_L_u": "DO NOT commute",
+      "Gamma_vs_all_left": "commute"
+    },
+    "anomalies_Dixon": {
+      "dim_g": 17,
+      "Inv3": 69,
+      "colour_cubic": 0,
+      "weak_cubic": 0,
+      "linear_rank": 3,
+      "kernel": 3,
+      "cubic_on_kernel": "single monomial",
+      "Witten_doublets": 8
+    },
+    "CDT": "OPEN"
+  }
+}

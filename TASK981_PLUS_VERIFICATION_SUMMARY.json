@@ -1,0 +1,66 @@
+{
+  "session": 44,
+  "input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "environment": {
+    "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+    "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+    "python": "3.14.4",
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "note": "a sandbox restart (~15:30 UTC) killed the first concurrent baseline/final runs; both were re-run from clean"
+  },
+  "baseline": {
+    "head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+    "maven": {
+      "result": "BUILD SUCCESS",
+      "suites": 276,
+      "tests": 2009,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration": "47:24 min",
+      "start": "2026-12-12T16:28:05Z",
+      "end": "2026-12-12T17:15:29Z"
+    },
+    "python": {
+      "tests": 502,
+      "result": "OK",
+      "duration_s": 1344
+    }
+  },
+  "final": {
+    "tree": "7c523e2 + Session44 changes (sha256 of 14 changed/new Java, test, catalog and tool files unchanged between Maven start and commit)",
+    "maven": {
+      "result": "BUILD SUCCESS",
+      "suites": 277,
+      "tests": 2021,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration": "51:30 min",
+      "start": "2026-12-12T15:42:46Z",
+      "end": "2026-12-12T16:34:16Z",
+      "surefire_xml_checked": true
+    },
+    "python": {
+      "tests": 517,
+      "result": "OK",
+      "duration_s": 1326
+    }
+  },
+  "deltas": {
+    "maven_tests": "+12 (2009 -> 2021)",
+    "maven_suites": "+1 (276 -> 277)",
+    "python_tests": "+15 (502 -> 517)",
+    "regressions": "none (all 2021 pass; all 517 pass)",
+    "catalog": "3610 -> 3623 operations, 142 builders"
+  },
+  "targeted_runs": [
+    "Task981PlusSession44Test: 12 tests, 0 failures (targeted run)",
+    "tools/test_task981_plus_independent.py: 15 tests OK (22 s)",
+    "sync_native_catalog --check, coverage --check, continuation_native_probe --check (63), generate_reference_fixtures --check (104), git diff --check: pass"
+  ],
+  "ci": "CI_NOT_RUN (TASK981_PLUS_CI_EVIDENCE.json)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36"
+}

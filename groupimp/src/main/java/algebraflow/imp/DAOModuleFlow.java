@@ -141,6 +141,58 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cstOrientationRealizerCertificate(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-orientation-realizer-certificate");
     }
+    /** T981/T985/T991 (Session 44). Dixon module categories E and LA: Comm(L_T), Env_L, minimal modules S+-, twisted module, rational constituents. Input [u]. */
+    public static IAlgebraFlow<RationalMatrix> dixonModuleCategoryCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-module-category-certificate");
+    }
+    /** T996-T998 (Session 44). Polarisations Gamma = -R_c, c^2 = 1 in the right nucleus. Input [u1, u2, u3, t]. */
+    public static IAlgebraFlow<RationalMatrix> dixonPolarisationClassification(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-polarisation-classification");
+    }
+    /** T982 (Session 44). Associator / flexible-defect ideals bounding regular images in (alternative) order-zero bimodules. Input [code]. */
+    public static IAlgebraFlow<RationalMatrix> splitBimoduleOrderZeroCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.split-bimodule-order-zero-certificate");
+    }
+    /** T986-T989 (Session 44). Two-Tier colour derivation obstruction, non-derivation lift, weak / polarisation / content on TT. Input [u]. */
+    public static IAlgebraFlow<RationalMatrix> twoTierGaugeLatticeCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-gauge-lattice-certificate");
+    }
+    /** T1002/T1003 (Session 44). Inv_3(g) and the chiral anomaly cubic of the operator-derived Dixon gauge algebra. Input [u]. */
+    public static IAlgebraFlow<RationalMatrix> nonAbelianAnomalyCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.nonabelian-anomaly-certificate");
+    }
+    /** T1007 (Session 44). Z_n-equivariant finite Dirac index on O^n. Input [n, grading type, s, k0, k1, u]. */
+    public static IAlgebraFlow<RationalMatrix> z3EquivariantDiracIndex(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.z3-equivariant-dirac-index");
+    }
+    /** T1008 (Session 44). Generation-selection criteria for n copies. Input [nmax]. */
+    public static IAlgebraFlow<RationalMatrix> generationSelectionCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.generation-selection-certificate");
+    }
+    /** T1009/T1012 (Session 44). Explicit CDT complexes: homology, Kahler-Dirac index, causal types, fold defects. Input [d, kind, slices]. */
+    public static IAlgebraFlow<RationalMatrix> cdtKahlerDiracSlabCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-kahler-dirac-slab-certificate");
+    }
+    /** T1011 (Session 44). Spin transport (Z_12 lifts of deficit rotations) on a 2D CDT torus. Input [m, slices]. */
+    public static IAlgebraFlow<RationalMatrix> cdtSpinTransport2D(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-spin-transport-2d");
+    }
+    /** T1013 (Session 44). Oriented CST fibre of ordered realizers, restriction maps, automorphism orbits. Input permutation. */
+    public static IAlgebraFlow<RationalMatrix> cstOrientedFibreCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-oriented-fibre-certificate");
+    }
+    /** T1021 (Session 44). Exact blocking of the rooted strip transfer as a Riordan-group law. Input [cutoff, g, k, check]. */
+    public static IAlgebraFlow<RationalMatrix> stripRiordanBlockingCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.strip-riordan-blocking-certificate");
+    }
+    /** T999 (Session 44). Dirac moduli of real / complex / quaternionic factors on the unordered double. Input [types..., dims...]. */
+    public static IAlgebraFlow<RationalMatrix> realTypeDiracModuli(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.real-type-dirac-moduli");
+    }
+    /** T1014 (Session 44). Exact BD action moments over all 2D orders of size N. Input [nMax]. */
+    public static IAlgebraFlow<RationalMatrix> cstBdExactEnsemble(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-bd-exact-ensemble");
+    }
     public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))
                 .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);

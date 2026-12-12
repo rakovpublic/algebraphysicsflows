@@ -1,0 +1,148 @@
+{
+  "session": 44,
+  "date": "2026-12-12",
+  "input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "input_tree": "5111f21f239d63cce4b9cbd7105e4d42372d5427",
+  "parent": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "9daefed = Session42 source+report commit (TASK941_* files); 7c523e2 = Session43 source (AlternativeOrderZero, DixonWeakColourLattice, ChargeFamilyClassifier, OctonionTriality, SparseOperatorAlgebra, SimplexEdgeGeometry, FiniteCausalSet, Task969PlusSession43Test, task969 controls) AND its report; both are on the remote branch. The Session44 prompt statement \"Session 43 source is in 9daefed\" and the Session43 record \"Session43 committed locally (not pushed)\" are both stale.",
+  "working_tree": "Session44 committed locally on top of 7c523e2; no history writes; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1022",
+  "edges": [
+    [
+      "T981",
+      "T970"
+    ],
+    [
+      "T981",
+      "T952"
+    ],
+    [
+      "T982",
+      "T969"
+    ],
+    [
+      "T982",
+      "T981"
+    ],
+    [
+      "T985",
+      "T981"
+    ],
+    [
+      "T986",
+      "FullTwoTierDerivationAlgebra"
+    ],
+    [
+      "T987",
+      "T986"
+    ],
+    [
+      "T988",
+      "T987"
+    ],
+    [
+      "T989",
+      "T970"
+    ],
+    [
+      "T989",
+      "T987"
+    ],
+    [
+      "T991",
+      "T981"
+    ],
+    [
+      "T995",
+      "T981"
+    ],
+    [
+      "T995",
+      "T987"
+    ],
+    [
+      "T996",
+      "T981"
+    ],
+    [
+      "T997",
+      "T996"
+    ],
+    [
+      "T997",
+      "T941"
+    ],
+    [
+      "T998",
+      "T997"
+    ],
+    [
+      "T998",
+      "T1012"
+    ],
+    [
+      "T998",
+      "T979"
+    ],
+    [
+      "T999",
+      "T936"
+    ],
+    [
+      "T1002",
+      "T970"
+    ],
+    [
+      "T1003",
+      "T1002"
+    ],
+    [
+      "T1003",
+      "T975"
+    ],
+    [
+      "T1006",
+      "T1003"
+    ],
+    [
+      "T1007",
+      "T972"
+    ],
+    [
+      "T1008",
+      "T1007"
+    ],
+    [
+      "T1008",
+      "T971"
+    ],
+    [
+      "T1009",
+      "T976"
+    ],
+    [
+      "T1012",
+      "T1009"
+    ],
+    [
+      "T1011",
+      "T977"
+    ],
+    [
+      "T1013",
+      "T979"
+    ],
+    [
+      "T1014",
+      "T978"
+    ],
+    [
+      "T1021",
+      "CDTStripTransfer one-coupling residual"
+    ]
+  ]
+}

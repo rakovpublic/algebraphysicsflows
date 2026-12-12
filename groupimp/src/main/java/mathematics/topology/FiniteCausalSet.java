@@ -777,4 +777,74 @@ public final class FiniteCausalSet implements Serializable {
         boolean chain=true; for(int i=0;i<n;i++) chain&=p[i]==i;
         return new mathematics.linear.RationalMatrix(new Rational[][]{{Rational.of(n),Rational.of(ext.size()),Rational.of(realizers),iso?Rational.ONE:Rational.ZERO,Rational.of(autos),Rational.of(reversing),iso?Rational.ONE:Rational.ZERO,chain?Rational.ONE:Rational.ZERO}});
     }
+
+    // ===================== Session 44 (T1013, T1014; prompt Tasks 44, 47): oriented CST fibres and the exact BD ensemble of 2D orders =====================
+    /** Linear extensions of a strict order rel (n elements) as position arrays pos[element]. */
+    static List<int[]> s44Extensions(boolean[][] rel) {
+        int n=rel.length; List<int[]> out=new ArrayList<>(); int[] perm=new int[n]; for(int i=0;i<n;i++) perm[i]=i;
+        do { int[] pos=new int[n]; for(int i=0;i<n;i++) pos[perm[i]]=i; boolean ok=true; for(int a=0;a<n&&ok;a++) for(int b=0;b<n&&ok;b++) if(rel[a][b]&&pos[a]>pos[b]) ok=false; if(ok) out.add(pos); } while(nextPermutation(perm));
+        return out;
+    }
+    /** Ordered realizers (L1, L2): pairs of linear extensions whose intersection is exactly rel. */
+    static List<int[][]> s44OrderedRealizers(boolean[][] rel) {
+        int n=rel.length; List<int[]> ext=s44Extensions(rel); List<int[][]> out=new ArrayList<>();
+        for(int[] u:ext) for(int[] v:ext) { boolean ok=true; for(int a=0;a<n&&ok;a++) for(int b=0;b<n&&ok;b++) if(a!=b) { boolean both=u[a]<u[b]&&v[a]<v[b]; if(both!=rel[a][b]) ok=false; } if(ok) out.add(new int[][]{u,v}); }
+        return out;
+    }
+    static boolean[][] s44Relation(FiniteCausalSet c) { int n=c.size(); boolean[][] r=new boolean[n][n]; for(int a=0;a<n;a++) for(int b=0;b<n;b++) r[a][b]=c.precedes(a,b); return r; }
+    /** Induced order on the elements kept (in increasing label order). */
+    static boolean[][] s44Induced(boolean[][] rel,int[] keep) { boolean[][] r=new boolean[keep.length][keep.length]; for(int i=0;i<keep.length;i++) for(int j=0;j<keep.length;j++) r[i][j]=rel[keep[i]][keep[j]]; return r; }
+    /** Restriction of a position array to kept elements, renormalised to 0..k-1. */
+    static int[] s44Restrict(int[] pos,int[] keep) { int k=keep.length; Integer[] idx=new Integer[k]; for(int i=0;i<k;i++) idx[i]=i; java.util.Arrays.sort(idx,(x,y)->pos[keep[x]]-pos[keep[y]]); int[] r=new int[k]; for(int i=0;i<k;i++) r[idx[i]]=i; return r; }
+    static String s44Key(int[][] uv) { return java.util.Arrays.toString(uv[0])+"|"+java.util.Arrays.toString(uv[1]); }
+    static int[] s44Without(int n,int... drop) { java.util.Set<Integer> d=new java.util.HashSet<>(); for(int x:drop) d.add(x); int[] k=new int[n-d.size()]; int p=0; for(int i=0;i<n;i++) if(!d.contains(i)) k[p++]=i; return k; }
+    /**
+     * T1013 (Task 44 remainder). The oriented CST fibre over a 2D order C = C(p): F(C) = ordered realizers (L_u, L_v) with L_u cap L_v = C (the
+     * minimal extra datum found in T979); the swap (L_u, L_v) -> (L_v, L_u) is the orientation reversal; restriction to an induced suborder
+     * C - x is the forgetful/refinement map. Input permutation p (n <= 6). Rows (8 columns):
+     * 0: [n, |F(C)|, |F(C)/Z2|, flag(Z2 acts freely), |Aut(C)|, #Aut-orbits on F(C), #(Aut x Z2)-orbits on F(C), flag(coordinate realizer (index order, p order) in F(C))];
+     * 1: [#x with F(C) -> F(C - x) surjective, n, flag(all restriction maps Z2-equivariant), flag(functoriality: (C - x) - y = (C - y) - x on fibres, all pairs),
+     *     |F(C - x)| for x = n-1, |image| for x = n-1, flag(every orientation of C - (n-1) extends to C), #Aut-orbits with a stabiliser exchanging orientation].
+     */
+    public static mathematics.linear.RationalMatrix orientedFibreCertificate(int[] p) {
+        int n=p.length; if(n<2||n>6) throw mathematics.core.MathFailure.invalid("Permutation length 2..6");
+        boolean[][] rel=s44Relation(twoDimensionalOrder(p)); List<int[][]> F=s44OrderedRealizers(rel); java.util.Set<String> keys=new java.util.HashSet<>(); for(int[][] r:F) keys.add(s44Key(r));
+        boolean free=true; for(int[][] r:F) free&=!java.util.Arrays.equals(r[0],r[1]);
+        int[] u0=new int[n],v0=new int[n]; for(int i=0;i<n;i++) u0[i]=i; Integer[] byP=new Integer[n]; for(int i=0;i<n;i++) byP[i]=i; java.util.Arrays.sort(byP,(x,y)->p[x]-p[y]); for(int i=0;i<n;i++) v0[byP[i]]=i;
+        boolean coord=keys.contains(s44Key(new int[][]{u0,v0}));
+        List<int[]> autos=new ArrayList<>(); int[] perm=new int[n]; for(int i=0;i<n;i++) perm[i]=i;
+        do { boolean ok=true; for(int a=0;a<n&&ok;a++) for(int b=0;b<n&&ok;b++) if(rel[a][b]!=rel[perm[a]][perm[b]]) ok=false; if(ok) autos.add(perm.clone()); } while(nextPermutation(perm));
+        // automorphism g acts on position arrays: (g.L)(g(a)) = L(a)
+        java.util.Map<String,Integer> orbit=new java.util.HashMap<>(),orbit2=new java.util.HashMap<>(); int no=0,no2=0,exch=0;
+        for(int[][] r:F) { String k=s44Key(r); if(!orbit.containsKey(k)) { boolean ex=false; for(int[] g:autos) { int[][] gr=s44Act(g,r); orbit.put(s44Key(gr),no); if(s44Key(new int[][]{gr[1],gr[0]}).equals(k)) ex=true; } no++; if(ex) exch++; }
+            if(!orbit2.containsKey(k)) { for(int[] g:autos) { int[][] gr=s44Act(g,r); orbit2.put(s44Key(gr),no2); orbit2.put(s44Key(new int[][]{gr[1],gr[0]}),no2); } no2++; } }
+        int surj=0; boolean equiv=true; int fLast=0,imLast=0;
+        for(int x=0;x<n;x++) { int[] keep=s44Without(n,x); boolean[][] sub=s44Induced(rel,keep); List<int[][]> Fs=s44OrderedRealizers(sub); java.util.Set<String> fk=new java.util.HashSet<>(); for(int[][] r:Fs) fk.add(s44Key(r));
+            java.util.Set<String> img=new java.util.HashSet<>(); for(int[][] r:F) { int[][] rr={s44Restrict(r[0],keep),s44Restrict(r[1],keep)}; String k=s44Key(rr); if(!fk.contains(k)) throw new IllegalStateException("restriction left the fibre"); img.add(k);
+                equiv&=s44Key(new int[][]{rr[1],rr[0]}).equals(s44Key(new int[][]{s44Restrict(r[1],keep),s44Restrict(r[0],keep)})); }
+            if(img.size()==fk.size()) surj++; if(x==n-1) { fLast=fk.size(); imLast=img.size(); } }
+        boolean functorial=true;
+        for(int x=0;x<n;x++) for(int y=x+1;y<n;y++) { int[] kxy=s44Without(n,x,y),kx=s44Without(n,x),ky=s44Without(n,y);
+            int[] inX=new int[kxy.length],inY=new int[kxy.length]; for(int i=0;i<kxy.length;i++) { inX[i]=java.util.Arrays.binarySearch(kx,kxy[i]); inY[i]=java.util.Arrays.binarySearch(ky,kxy[i]); }
+            for(int[][] r:F) { String a=s44Key(new int[][]{s44Restrict(s44Restrict(r[0],kx),inX),s44Restrict(s44Restrict(r[1],kx),inX)}),b=s44Key(new int[][]{s44Restrict(s44Restrict(r[0],ky),inY),s44Restrict(s44Restrict(r[1],ky),inY)}),c=s44Key(new int[][]{s44Restrict(r[0],kxy),s44Restrict(r[1],kxy)}); functorial&=a.equals(c)&&b.equals(c); } }
+        return new mathematics.linear.RationalMatrix(new Rational[][]{
+            {Rational.of(n),Rational.of(F.size()),Rational.of(free?F.size()/2:-1),Rational.of(free?1:0),Rational.of(autos.size()),Rational.of(no),Rational.of(no2),Rational.of(coord?1:0)},
+            {Rational.of(surj),Rational.of(n),Rational.of(equiv?1:0),Rational.of(functorial?1:0),Rational.of(fLast),Rational.of(imLast),Rational.of(fLast==imLast?1:0),Rational.of(exch)}});
+    }
+    static int[][] s44Act(int[] g,int[][] r) { int n=g.length; int[] a=new int[n],b=new int[n]; for(int x=0;x<n;x++) { a[g[x]]=r[0][x]; b[g[x]]=r[1][x]; } return new int[][]{a,b}; }
+    /**
+     * T1014 (Task 47 remainder). Exact ensemble of uniformly random 2D orders (a Poisson-free fixed-N sprinkling of a flat causal diamond is a
+     * uniformly random permutation). For N = 1..nMax (<= 8) every permutation is enumerated. Rows N (8 columns):
+     * [N, E[S_2D], Var[S_2D], E[N_0], E[N_1], E[N_2], min S_2D, max S_2D], S_2D = N - 2N_0 + 4N_1 - 2N_2 (T978 normalisation). The flat diamond has
+     * vanishing Regge bulk action (no hinge carries a deficit), so E[S_2D] is the finite-N value to compare with the boundary/Gauss-Bonnet term.
+     */
+    public static mathematics.linear.RationalMatrix bdExactEnsemble(int nMax) {
+        if(nMax<1||nMax>8) throw mathematics.core.MathFailure.invalid("nMax in 1..8");
+        Rational[][] rows=new Rational[nMax][];
+        for(int n=1;n<=nMax;n++) { int[] perm=new int[n]; for(int i=0;i<n;i++) perm[i]=i; long count=0,sS=0,sS2=0,s0=0,s1=0,s2=0; long mn=Long.MAX_VALUE,mx=Long.MIN_VALUE;
+            do { long[] a=twoDimensionalOrder(perm).intervalAbundances(2); long S=n-2*a[0]+4*a[1]-2*a[2]; count++; sS+=S; sS2+=S*S; s0+=a[0]; s1+=a[1]; s2+=a[2]; mn=Math.min(mn,S); mx=Math.max(mx,S); } while(nextPermutation(perm));
+            Rational c=Rational.of(count),e=Rational.of(sS).divide(c),var=Rational.of(sS2).divide(c).subtract(e.multiply(e));
+            rows[n-1]=new Rational[]{Rational.of(n),e,var,Rational.of(s0).divide(c),Rational.of(s1).divide(c),Rational.of(s2).divide(c),Rational.of(mn),Rational.of(mx)}; }
+        return new mathematics.linear.RationalMatrix(rows);
+    }
 }

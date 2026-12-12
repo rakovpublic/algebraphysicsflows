@@ -1,0 +1,380 @@
+{
+  "session": 44,
+  "date": "2026-12-12",
+  "input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "input_tree": "5111f21f239d63cce4b9cbd7105e4d42372d5427",
+  "parent": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "9daefed = Session42 source+report commit (TASK941_* files); 7c523e2 = Session43 source (AlternativeOrderZero, DixonWeakColourLattice, ChargeFamilyClassifier, OctonionTriality, SparseOperatorAlgebra, SimplexEdgeGeometry, FiniteCausalSet, Task969PlusSession43Test, task969 controls) AND its report; both are on the remote branch. The Session44 prompt statement \"Session 43 source is in 9daefed\" and the Session43 record \"Session43 committed locally (not pushed)\" are both stale.",
+  "working_tree": "Session44 committed locally on top of 7c523e2; no history writes; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1022",
+  "crosswalk": [
+    {
+      "task": 1,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T969",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 2,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T969",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 3,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T969",
+      "new": "T982 regular-image bounds",
+      "remaining": ""
+    },
+    {
+      "task": 4,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S43 T970 Dixon",
+      "new": "T995: S+-, T^sigma, TT",
+      "remaining": "CDT carrier"
+    },
+    {
+      "task": 5,
+      "status": "PROVEN_AND_IMPLEMENTED (categories E, LA)",
+      "already": "",
+      "new": "T981",
+      "remaining": "non-alternative Eilenberg bimodules"
+    },
+    {
+      "task": 6,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "T478 (supplied algebras)",
+      "new": "T982",
+      "remaining": "first order on (Env_L, R_N)"
+    },
+    {
+      "task": 7,
+      "status": "PROVEN_AND_IMPLEMENTED (scoped no-go for singlets)",
+      "already": "S43 T970",
+      "new": "T981 twisted / nonregular modules",
+      "remaining": ""
+    },
+    {
+      "task": 8,
+      "status": "OPEN",
+      "already": "",
+      "new": "",
+      "remaining": "T983"
+    },
+    {
+      "task": 9,
+      "status": "OPEN",
+      "already": "",
+      "new": "",
+      "remaining": "T984"
+    },
+    {
+      "task": 10,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "",
+      "new": "T985",
+      "remaining": ""
+    },
+    {
+      "task": 11,
+      "status": "PARTIALLY_PROVEN",
+      "already": "FullTwoTierDerivationAlgebra (26)",
+      "new": "T986 lift criterion",
+      "remaining": "centroid/real form"
+    },
+    {
+      "task": 12,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "",
+      "new": "T987",
+      "remaining": ""
+    },
+    {
+      "task": 13,
+      "status": "PARTIALLY_PROVEN",
+      "already": "",
+      "new": "T988",
+      "remaining": "abelian part"
+    },
+    {
+      "task": 14,
+      "status": "PARTIALLY_PROVEN",
+      "already": "",
+      "new": "T989",
+      "remaining": "TT abelian lattice"
+    },
+    {
+      "task": 15,
+      "status": "OPEN",
+      "already": "",
+      "new": "",
+      "remaining": "T990"
+    },
+    {
+      "task": 16,
+      "status": "PARTIALLY_PROVEN",
+      "already": "",
+      "new": "T991 (algebraic carriers)",
+      "remaining": "CDT carrier"
+    },
+    {
+      "task": 17,
+      "status": "OPEN",
+      "already": "",
+      "new": "",
+      "remaining": "T992"
+    },
+    {
+      "task": 18,
+      "status": "OPEN",
+      "already": "",
+      "new": "",
+      "remaining": "T993"
+    },
+    {
+      "task": 19,
+      "status": "OPEN",
+      "already": "",
+      "new": "",
+      "remaining": "T994"
+    },
+    {
+      "task": 20,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S43 T970",
+      "new": "T995",
+      "remaining": "CDT"
+    },
+    {
+      "task": 21,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S41/S43",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 22,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S42 T941 (category C)",
+      "new": "T996 nonuniqueness + minimal datum",
+      "remaining": "native soldering"
+    },
+    {
+      "task": 23,
+      "status": "PROVEN_AND_IMPLEMENTED (category E)",
+      "already": "S42 T941",
+      "new": "T997",
+      "remaining": "beyond E"
+    },
+    {
+      "task": 24,
+      "status": "CONDITIONAL",
+      "already": "",
+      "new": "T998",
+      "remaining": "derive soldering"
+    },
+    {
+      "task": 25,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S41/S43",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 26,
+      "status": "PROVEN_AND_IMPLEMENTED (unordered double)",
+      "already": "",
+      "new": "T999",
+      "remaining": "native carrier"
+    },
+    {
+      "task": 27,
+      "status": "OPEN",
+      "already": "",
+      "new": "",
+      "remaining": "T1000"
+    },
+    {
+      "task": 28,
+      "status": "OPEN",
+      "already": "",
+      "new": "",
+      "remaining": "T1001"
+    },
+    {
+      "task": 29,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S42/S43",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 30,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S42 T951 su(2) sector",
+      "new": "T1002 Inv_3 = 69, cubic",
+      "remaining": "full H^{1,4}"
+    },
+    {
+      "task": 31,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S43 T975",
+      "new": "T1003 (Dixon)",
+      "remaining": "other carriers"
+    },
+    {
+      "task": 32,
+      "status": "OPEN",
+      "already": "S43 T975 classifier",
+      "new": "",
+      "remaining": "T1004"
+    },
+    {
+      "task": 33,
+      "status": "OPEN",
+      "already": "S43 control",
+      "new": "",
+      "remaining": "T1005"
+    },
+    {
+      "task": 34,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S43 T975",
+      "new": "T1003/T1006",
+      "remaining": "TT, CDT"
+    },
+    {
+      "task": 35,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T971",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 36,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T972",
+      "new": "T1007",
+      "remaining": ""
+    },
+    {
+      "task": 37,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T973",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 38,
+      "status": "PROVEN_AND_IMPLEMENTED (scoped no-go) + CONDITIONAL",
+      "already": "S43 T974",
+      "new": "T1008",
+      "remaining": "native triality action"
+    },
+    {
+      "task": 39,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T976",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 40,
+      "status": "PARTIALLY_PROVEN",
+      "already": "",
+      "new": "T1009 Kahler-Dirac index on explicit 4D CDT",
+      "remaining": "spinor Dirac"
+    },
+    {
+      "task": 41,
+      "status": "OPEN",
+      "already": "S43 T977 thresholds",
+      "new": "",
+      "remaining": "T1010"
+    },
+    {
+      "task": 42,
+      "status": "PARTIALLY_PROVEN",
+      "already": "",
+      "new": "T1011 (2D)",
+      "remaining": "Lorentzian 4D"
+    },
+    {
+      "task": 43,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "",
+      "new": "T1012",
+      "remaining": ""
+    },
+    {
+      "task": 44,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T979",
+      "new": "T1013",
+      "remaining": "spin/real data on fibre"
+    },
+    {
+      "task": 45,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T979",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 46,
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "already": "S43 T978",
+      "new": "",
+      "remaining": ""
+    },
+    {
+      "task": 47,
+      "status": "PARTIALLY_PROVEN",
+      "already": "S43 T978",
+      "new": "T1014 E[S]=1",
+      "remaining": "continuum comparison"
+    },
+    {
+      "task": "CFS-A",
+      "status": "OPEN",
+      "remaining": "T1015"
+    },
+    {
+      "task": "CFS-B",
+      "status": "OPEN",
+      "remaining": "T1016"
+    },
+    {
+      "task": "CFS-C",
+      "status": "OPEN",
+      "remaining": "T1017"
+    },
+    {
+      "task": "CFS-D",
+      "status": "OPEN",
+      "remaining": "T1018"
+    },
+    {
+      "task": "CFS-E",
+      "status": "OPEN",
+      "remaining": "T1019"
+    },
+    {
+      "task": "CFS-F",
+      "status": "OPEN",
+      "remaining": "T1020"
+    },
+    {
+      "task": "CFS-G",
+      "status": "PROVEN_AND_IMPLEMENTED",
+      "new": "T1021"
+    }
+  ]
+}

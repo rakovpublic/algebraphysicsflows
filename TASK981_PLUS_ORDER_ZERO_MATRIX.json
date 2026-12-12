@@ -1,0 +1,78 @@
+{
+  "session": 44,
+  "date": "2026-12-12",
+  "input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "input_tree": "5111f21f239d63cce4b9cbd7105e4d42372d5427",
+  "parent": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "9daefed = Session42 source+report commit (TASK941_* files); 7c523e2 = Session43 source (AlternativeOrderZero, DixonWeakColourLattice, ChargeFamilyClassifier, OctonionTriality, SparseOperatorAlgebra, SimplexEdgeGeometry, FiniteCausalSet, Task969PlusSession43Test, task969 controls) AND its report; both are on the remote branch. The Session44 prompt statement \"Session 43 source is in 9daefed\" and the Session43 record \"Session43 committed locally (not pushed)\" are both stale.",
+  "working_tree": "Session44 committed locally on top of 7c523e2; no history writes; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1022",
+  "rows": [
+    {
+      "algebra": "H",
+      "n": 4,
+      "assoc_span": 0,
+      "I_ass": 0,
+      "ordinary_regular_image": 4,
+      "flex_span": 0,
+      "I_flex": 0,
+      "alternative_regular_image": 4
+    },
+    {
+      "algebra": "O",
+      "n": 8,
+      "assoc_span": 7,
+      "I_ass": 8,
+      "ordinary_regular_image": 0,
+      "flex_span": 0,
+      "I_flex": 0,
+      "alternative_regular_image": 8
+    },
+    {
+      "algebra": "CxO",
+      "n": 16,
+      "assoc_span": 14,
+      "I_ass": 16,
+      "ordinary_regular_image": 0,
+      "flex_span": 0,
+      "I_flex": 0,
+      "alternative_regular_image": 16
+    },
+    {
+      "algebra": "HxO",
+      "n": 32,
+      "assoc_span": 28,
+      "I_ass": 32,
+      "ordinary_regular_image": 0,
+      "flex_span": 28,
+      "I_flex": 32,
+      "alternative_regular_image": 0
+    },
+    {
+      "algebra": "Dixon",
+      "n": 64,
+      "assoc_span": 56,
+      "I_ass": 64,
+      "ordinary_regular_image": 0,
+      "flex_span": 56,
+      "I_flex": 64,
+      "alternative_regular_image": 0
+    },
+    {
+      "algebra": "Two-Tier",
+      "n": 128,
+      "assoc_span": 112,
+      "I_ass": 128,
+      "ordinary_regular_image": 0,
+      "flex_span": 112,
+      "I_flex": 128,
+      "alternative_regular_image": 0
+    }
+  ],
+  "defects_T969": "O 21/0, CxO 42/0, HxO 336/126, Dixon 672/252, TT 3840/1872",
+  "note": "ordinary and alternative order zero kept separate; alternative does not imply ordinary"
+}

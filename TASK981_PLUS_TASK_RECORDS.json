@@ -1,0 +1,626 @@
+{
+  "session": 44,
+  "date": "2026-12-12",
+  "input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "input_tree": "5111f21f239d63cce4b9cbd7105e4d42372d5427",
+  "parent": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "9daefed = Session42 source+report commit (TASK941_* files); 7c523e2 = Session43 source (AlternativeOrderZero, DixonWeakColourLattice, ChargeFamilyClassifier, OctonionTriality, SparseOperatorAlgebra, SimplexEdgeGeometry, FiniteCausalSet, Task969PlusSession43Test, task969 controls) AND its report; both are on the remote branch. The Session44 prompt statement \"Session 43 source is in 9daefed\" and the Session43 record \"Session43 committed locally (not pushed)\" are both stale.",
+  "working_tree": "Session44 committed locally on top of 7c523e2; no history writes; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1022",
+  "tasks": [
+    {
+      "id": "T981",
+      "original_tasks": [
+        5,
+        7
+      ],
+      "path": "P1 (DA/O)",
+      "classification": "PROVEN_AND_IMPLEMENTED (categories E and LA); general non-alternative bimodule categories OPEN",
+      "result": "E = modules of the associative envelope Env_L = M16(Q(i)) (512); LA = Cl(0,7) (left-alternative) modules incl. the twist T^sigma. Comm(L_T) = R_{N_R} = M2(Q(i)) (8), Env_L = Comm(Comm(L_T)); T = S+ (+) S-, S+ ~ S- simple of real dim 32 (End = Q(i)); minimal nonregular module S (32). rho(L_H) has a single Casimir eigenvalue on every E-module and on T^sigma (pure doublets): no native weak singlet in E or LA (scoped no-go). T^sigma has opposite Cl(0,7) volume sign, Hom_LA(T,T^sigma)=0. Colour preserves S+ (24+8).",
+      "operations": [
+        "dixon-module-category-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/DixonModuleCategory.java",
+      "next_concrete_calculation": "Eilenberg bimodules of the non-alternative T (beyond E/LA)",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §1",
+      "junit": "Task981PlusSession44Test.t981DixonModuleCategoriesAndRationalConstituents",
+      "independent_control": "tools/test_task981_plus_independent.py (T981ModuleCategory)"
+    },
+    {
+      "id": "T982",
+      "original_tasks": [
+        6
+      ],
+      "path": "P1/P4",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "Any bimodule map from the regular bimodule into an ordinary order-zero bimodule kills I_ass, into an alternative-order-zero bimodule kills I_flex. Images: O 0/8, CxO 0/16, HxO 0/0, Dixon 0/0, Two-Tier 0/0, H 4/4. The T478 split bimodule uses SUPPLIED associative algebras; the native maximal order-zero split pair on T is (Env_L, R_{N_R}), mutual commutants 512/8.",
+      "operations": [
+        "split-bimodule-order-zero-certificate",
+        "dixon-module-category-certificate"
+      ],
+      "supplied_inputs": [
+        "T478 algebras rho, sigma (historical, supplied)"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/DixonModuleCategory.java",
+      "next_concrete_calculation": "first-order condition for D on (Env_L, R_{N_R}) with J",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §2",
+      "junit": "Task981PlusSession44Test.t982SplitBimoduleAssociatorIdeals",
+      "independent_control": "tools/test_task981_plus_independent.py (T982AssociatorIdeals)"
+    },
+    {
+      "id": "T983",
+      "original_tasks": [
+        8
+      ],
+      "path": "P1/P3",
+      "classification": "OPEN",
+      "result": "not reached in Session44",
+      "operations": [],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "exact self-adjoint fibre on S+ with Env_L-positivity (Sylvester on Comm(L_T))"
+    },
+    {
+      "id": "T984",
+      "original_tasks": [
+        9
+      ],
+      "path": "P3",
+      "classification": "OPEN",
+      "result": "not reached in Session44",
+      "operations": [],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "CFS involution penalty evaluated on the T997 involution variety"
+    },
+    {
+      "id": "T985",
+      "original_tasks": [
+        10
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "colour on O_T: Q-irreducible constituents 1+1+6 with End Q, Q, Q(i) (6 = 3+3bar over Q(i)); weak doublet: End = H_Q division (Schur index 2 over Q), split by Q(i); S+: End Q(i); Env_L = M16(Q(i)).",
+      "operations": [
+        "dixon-module-category-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/DixonModuleCategory.java",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §1.4",
+      "junit": "Task981PlusSession44Test.t981DixonModuleCategoriesAndRationalConstituents",
+      "independent_control": "tools/test_task981_plus_independent.py (T981ModuleCategory)"
+    },
+    {
+      "id": "T986",
+      "original_tasks": [
+        11
+      ],
+      "path": "P4 (Two-Tier)",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Der(TT)=26 reproduced only through FullTwoTierDerivationAlgebra (not re-derived). New: a derivation D of O lifts to TT with D(u)=0 iff D alpha = alpha D; g2^alpha = so(4) (6); stab(e_u) cap g2^alpha = 4 (u in H_O) or 3 (u in H_O e4); tier-preserving lifts give only that subspace of colour as derivations.",
+      "operations": [
+        "two-tier-gauge-lattice-certificate",
+        "two-tier-full-derivation-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierGaugeLattice.java",
+      "next_concrete_calculation": "centroid / compact real form of the 26-dim algebra via the so(4) decomposition",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task981PlusSession44Test.t986To989TwoTierGaugeLattice",
+      "independent_control": "tools/test_task981_plus_independent.py (T986TwoTierColour)"
+    },
+    {
+      "id": "T987",
+      "original_tasks": [
+        12
+      ],
+      "path": "P4",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "non-derivation colour C(D) = D (+) alpha D alpha: faithful su(3) (closure 8) on TT commuting with L_H, J, R_H, L_u (not R_u); Phi = 1 (+) alpha (involutive, commutes with L_H, J) conjugates D (+) D to C(D); D (+) D does not commute with L_u.",
+      "operations": [
+        "two-tier-gauge-lattice-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierGaugeLattice.java",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task981PlusSession44Test.t986To989TwoTierGaugeLattice"
+    },
+    {
+      "id": "T988",
+      "original_tasks": [
+        13
+      ],
+      "path": "P4",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "su(3) (C(D)) + su(2) (L_H, pure doublets) commuting and metric-skew on TT; abelian commutant of TT not computed (128-dim commutant).",
+      "operations": [
+        "two-tier-gauge-lattice-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierGaugeLattice.java",
+      "next_concrete_calculation": "Comm(C(D), L_H, Gamma, J) on TT and its skew centre",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task981PlusSession44Test.t986To989TwoTierGaugeLattice"
+    },
+    {
+      "id": "T989",
+      "original_tasks": [
+        14
+      ],
+      "path": "P4",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Gamma = -J R_{q3} commutes with every left multiplication of TT; rank P+ 64; right nucleus 16; content (singlet/non-singlet x chirality) = 16/48/16/48 = doubled Dixon content.",
+      "operations": [
+        "two-tier-gauge-lattice-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierGaugeLattice.java",
+      "next_concrete_calculation": "TT abelian centraliser and charge family (rerun T975 on TT)",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task981PlusSession44Test.t986To989TwoTierGaugeLattice"
+    },
+    {
+      "id": "T990",
+      "original_tasks": [
+        15
+      ],
+      "path": "P1/P4 (CDT)",
+      "classification": "OPEN",
+      "result": "native CDT soldered carrier not reconstructed in Session44",
+      "operations": [],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "rebuild E_eps soldered product with fold vector from existing CDT source and compute Comm"
+    },
+    {
+      "id": "T991",
+      "original_tasks": [
+        16
+      ],
+      "path": "P1/P4",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "algebraic carriers only: S+ (32) carries commuting colour and weak but no chirality; T = S+ (+) S- (64) is minimal with a chirality operator (Gamma) commuting with both; TT (128) doubles; order-zero envelope needs complex rank 16 (512 real). CDT soldered carrier not compared.",
+      "operations": [
+        "dixon-module-category-certificate",
+        "two-tier-gauge-lattice-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/DixonModuleCategory.java",
+      "next_concrete_calculation": "compare with the native CDT carrier (T990)",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §1.3",
+      "junit": "Task981PlusSession44Test.t981DixonModuleCategoriesAndRationalConstituents"
+    },
+    {
+      "id": "T992",
+      "original_tasks": [
+        17
+      ],
+      "path": "P1 (CDT)",
+      "classification": "OPEN",
+      "result": "not reached (depends on T990)",
+      "operations": [],
+      "supplied_inputs": []
+    },
+    {
+      "id": "T993",
+      "original_tasks": [
+        18
+      ],
+      "path": "P1 (CDT)",
+      "classification": "OPEN",
+      "result": "not reached (depends on T990)",
+      "operations": [],
+      "supplied_inputs": []
+    },
+    {
+      "id": "T994",
+      "original_tasks": [
+        19
+      ],
+      "path": "P1 (CDT)",
+      "classification": "OPEN",
+      "result": "not reached; falsified locked five-factor intersection NOT revived",
+      "operations": [],
+      "supplied_inputs": []
+    },
+    {
+      "id": "T995",
+      "original_tasks": [
+        4,
+        20
+      ],
+      "path": "P1/P4",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "[colour, L_H] = 0 exactly on regular Dixon, on S+-, on T^sigma (colour commutes with sigma) and on TT via C(D); hypercharge candidates unchanged (T1003); CDT carrier open.",
+      "operations": [
+        "dixon-module-category-certificate",
+        "two-tier-gauge-lattice-certificate"
+      ],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "CDT carrier row",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §4",
+      "junit": "Task981PlusSession44Test.t986To989TwoTierGaugeLattice"
+    },
+    {
+      "id": "T996",
+      "original_tasks": [
+        22
+      ],
+      "path": "P1",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "native module data do NOT force a polarisation: every involution c in N_R gives an E-splitting; nonuniqueness proved; minimal extra datum = a point u of S^2 = Sp(1)_R/U(1) (orthogonal case) plus an orientation bit (Gamma_{-u} = -Gamma_u).",
+      "operations": [
+        "dixon-polarisation-classification"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/DixonModuleCategory.java",
+      "next_concrete_calculation": "derive u from a soldered spatial 2-form (T998)",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task981PlusSession44Test.t996To998PolarisationClassification"
+    },
+    {
+      "id": "T997",
+      "original_tasks": [
+        23
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (category E)",
+      "result": "admissible polarisations = involutions c != +-1 of N_R = M2(Q(i)): complex quadric, real tangent dimension 4; orthogonal ones S^2 (tangent 2), one Sp(1)_R orbit, stabiliser U(1); all commute with colour; Gamma_{-u} = -Gamma_u; T941 kappa-conjugate Z2 x Z2 = the {+-u} pairs on real-type blocks.",
+      "operations": [
+        "dixon-polarisation-classification"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/DixonModuleCategory.java",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task981PlusSession44Test.t996To998PolarisationClassification"
+    },
+    {
+      "id": "T998",
+      "original_tasks": [
+        24
+      ],
+      "path": "P1 (CDT)",
+      "classification": "CONDITIONAL",
+      "result": "rule: u(x) = soldered spatial fold 2-form (supplied identification Lambda^2 R^3 = Im H_R) + time/space orientation bit; globally possible on S^3 slices (chi 0), obstructed on S^2 slices (chi 2, >= 1 defect) by T1012.",
+      "operations": [
+        "dixon-polarisation-classification",
+        "cdt-kahler-dirac-slab-certificate"
+      ],
+      "supplied_inputs": [
+        "soldering Lambda^2 R^3 = Im H_R"
+      ],
+      "next_concrete_calculation": "derive the soldering from the CDT carrier (T990)",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task981PlusSession44Test.t996To998PolarisationClassification"
+    },
+    {
+      "id": "T999",
+      "original_tasks": [
+        26
+      ],
+      "path": "P1/P4",
+      "classification": "PROVEN_AND_IMPLEMENTED (unordered double)",
+      "result": "first-order Dirac moduli of M_n(R) and H on the unordered double equal those of their complex envelopes (M_n(C), M_2(C)): 0, 6, 16 for n = 1, 2, 3; H: 6; no cross-factor moduli (R+H: 12, R+C+H: 6). Proof: the first-order system is complex-bilinear in (a, b), so the real span and its complexification impose the same equations.",
+      "operations": [
+        "real-type-dirac-moduli"
+      ],
+      "supplied_inputs": [
+        "unordered-double carrier, J, swap grading (T936 data)"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/FiniteDiracModuli.java",
+      "next_concrete_calculation": "real-type data on the native Dixon carrier (nucleus Q(i) x H)",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task981PlusSession44Test.t999RealTypeDiracModuli",
+      "independent_control": "tools/test_task981_plus_independent.py (T999RealDirac)"
+    },
+    {
+      "id": "T1000",
+      "original_tasks": [
+        27
+      ],
+      "path": "P1",
+      "classification": "OPEN",
+      "result": "not reached (needs native D)",
+      "operations": [],
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1001",
+      "original_tasks": [
+        28
+      ],
+      "path": "P1",
+      "classification": "OPEN",
+      "result": "not reached (needs native D)",
+      "operations": [],
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1002",
+      "original_tasks": [
+        30
+      ],
+      "path": "P1",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "g = colour (8) + W (3) + derived abelian (6) on T; Inv_3(g) = 69 = 1 + 2m + C(m+2,3) (exact solve); the chiral anomaly cubic D = Tr(Gamma J x{y,z}) lies in Inv_3; colour^3 = weak^3 = colour.weak.X = 0; Witten: 8 doublets (even). Full jet-space H^{1,4}(s|d) for dim g = 17 NOT recomputed (beyond enumeration bound).",
+      "operations": [
+        "nonabelian-anomaly-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/NonAbelianAnomaly.java",
+      "next_concrete_calculation": "Lie-algebra-cohomology H^5(g) / descent check on the 17-dim g",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task981PlusSession44Test.t1002NonAbelianAnomalyCubic",
+      "independent_control": "tools/test_task981_plus_independent.py (T1002Anomaly)"
+    },
+    {
+      "id": "T1003",
+      "original_tasks": [
+        31
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (operator-derived Dixon rep)",
+      "result": "mixed colour^2-Z, weak^2-Z, grav-Z conditions have rank 3 on the 6-dim abelian family; kernel 3; the cubic restricted there is a single monomial -> anomaly-free set = union of coordinate planes, independently reproducing T975.",
+      "operations": [
+        "nonabelian-anomaly-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/representation/NonAbelianAnomaly.java",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task981PlusSession44Test.t1002NonAbelianAnomalyCubic"
+    },
+    {
+      "id": "T1004",
+      "original_tasks": [
+        32
+      ],
+      "path": "P1",
+      "classification": "OPEN",
+      "result": "needs T1000 scalar sector",
+      "operations": [],
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1005",
+      "original_tasks": [
+        33
+      ],
+      "path": "P1",
+      "classification": "OPEN",
+      "result": "needs native D/J on the derived carrier",
+      "operations": [],
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1006",
+      "original_tasks": [
+        34
+      ],
+      "path": "P1/P4",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Dixon: no derived hypercharge (T975 reconfirmed by T1003); TT content doubled, TT abelian family not computed; no universal no-go.",
+      "operations": [
+        "nonabelian-anomaly-certificate"
+      ],
+      "supplied_inputs": [],
+      "next_concrete_calculation": "TT abelian family (T989)"
+    },
+    {
+      "id": "T1007",
+      "original_tasks": [
+        36
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "Z_n-equivariant odd self-adjoint D on O^n: tr(tau^j|ker+) - tr(tau^j|ker-) = Str(gamma tau^j) = n Str_O(gamma) delta_{j0}: D-independent; alpha grading index 0 (D invertible), colour-invariant gamma_u grading index 6n.",
+      "operations": [
+        "z3-equivariant-dirac-index"
+      ],
+      "supplied_inputs": [
+        "gradings alpha / gamma_u (two choices compared)"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/EquivariantFiniteIndex.java",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task981PlusSession44Test.t1007EquivariantIndexAndT1008GenerationCriteria",
+      "independent_control": "tools/test_task981_plus_independent.py (T1007T1008Generations)"
+    },
+    {
+      "id": "T1008",
+      "original_tasks": [
+        38
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped no-go) + CONDITIONAL selection",
+      "result": "Witten parity, colour cubic and equivariant-index criteria hold for every n = 1..7; three is selected only by the SUPPLIED datum \"faithful transitive S3 (triality) action on the copy index\" (sizes {3,6}, minimum 3).",
+      "operations": [
+        "generation-selection-certificate"
+      ],
+      "supplied_inputs": [
+        "faithful transitive triality action on copies"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/EquivariantFiniteIndex.java",
+      "next_concrete_calculation": "native reason for a transitive triality action",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task981PlusSession44Test.t1007EquivariantIndexAndT1008GenerationCriteria",
+      "independent_control": "tools/test_task981_plus_independent.py (T1007T1008Generations)"
+    },
+    {
+      "id": "T1009",
+      "original_tasks": [
+        40
+      ],
+      "path": "P1/P4 (CDT)",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "explicit staircase CDT complexes (S^d x I, S^d x S^1, d<=3; 4D slabs with causal types (1,4),(2,3),(3,2),(4,1)); finite Kahler-Dirac index = chi for two inner products (0 for S^3 x I and S^3 x S^1). Continuum spin-1/2 Dirac index OPEN.",
+      "operations": [
+        "cdt-kahler-dirac-slab-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTSimplicialSlab.java",
+      "next_concrete_calculation": "spinor (not Kahler) Dirac operator with simplex spin connection",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task981PlusSession44Test.t1009To1012CdtComplexesIndexAndFold",
+      "independent_control": "tools/test_task981_plus_independent.py (T1009CdtComplexes)"
+    },
+    {
+      "id": "T1010",
+      "original_tasks": [
+        41
+      ],
+      "path": "P1/P4",
+      "classification": "OPEN",
+      "result": "not reached",
+      "operations": [],
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1011",
+      "original_tasks": [
+        42
+      ],
+      "path": "P1/P4",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "2D Euclideanised equilateral: deficit (6-k)pi/3 rotations, Z12 spin lifts; on staircase CDT tori all valences 6, total lift trivial (Gauss-Bonnet 6 chi).",
+      "operations": [
+        "cdt-spin-transport-2d"
+      ],
+      "supplied_inputs": [
+        "Euclideanised equilateral metric"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTSimplicialSlab.java",
+      "next_concrete_calculation": "Lorentzian 4D transport",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task981PlusSession44Test.t1009To1012CdtComplexesIndexAndFold"
+    },
+    {
+      "id": "T1012",
+      "original_tasks": [
+        43
+      ],
+      "path": "P1/P4",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "fold field on a closed spatial slice: total defect index = chi(slice) (Poincare-Hopf; chi computed exactly): S^2 slices force >= 1 defect, S^3 slices admit a global fold; the time foliation always gives a global time fold.",
+      "operations": [
+        "cdt-kahler-dirac-slab-certificate"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTSimplicialSlab.java",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task981PlusSession44Test.t1009To1012CdtComplexesIndexAndFold"
+    },
+    {
+      "id": "T1013",
+      "original_tasks": [
+        44
+      ],
+      "path": "P2/P5 (CST)",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "oriented fibre F(C) = ordered realizers; swap acts freely; restriction to C-x is functorial and swap-equivariant; rigid orders: F = Z2-torsor (orientation = one bit), Aut(C) can reverse orientation (1032); restriction surjective for 4/5 (n=5) and 4/6 (n=6) deletions.",
+      "operations": [
+        "cst-oriented-fibre-certificate"
+      ],
+      "supplied_inputs": [
+        "ordered realizer (orientation bit)"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/FiniteCausalSet.java",
+      "next_concrete_calculation": "spin/real structure on F",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §10",
+      "junit": "Task981PlusSession44Test.t1013OrientedCstFibresAndT1014ExactBdEnsemble",
+      "independent_control": "tools/test_task981_plus_independent.py (T1013Fibres)"
+    },
+    {
+      "id": "T1014",
+      "original_tasks": [
+        47
+      ],
+      "path": "P2/P5",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "theorem: for uniformly random 2D orders (fixed-N flat-diamond sprinkling) E[S_2D] = 1 for every N (only gap-0 pairs contribute); exact variances through N = 8 grow (26/3, ..., 54347/840); flat Regge bulk action 0. No continuum limit claimed.",
+      "operations": [
+        "cst-bd-exact-ensemble"
+      ],
+      "supplied_inputs": [],
+      "source": "groupimp/src/main/java/mathematics/topology/FiniteCausalSet.java",
+      "next_concrete_calculation": "curved-interval comparison with Regge deficits",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §10",
+      "junit": "Task981PlusSession44Test.t1013OrientedCstFibresAndT1014ExactBdEnsemble",
+      "independent_control": "tools/test_task981_plus_independent.py (T1014BdMean)"
+    },
+    {
+      "id": "T1015",
+      "original_tasks": [
+        "CFS-A"
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session44",
+      "path": "P3/P6"
+    },
+    {
+      "id": "T1016",
+      "original_tasks": [
+        "CFS-B"
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session44",
+      "path": "P3/P6"
+    },
+    {
+      "id": "T1017",
+      "original_tasks": [
+        "CFS-C"
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session44",
+      "path": "P3/P6"
+    },
+    {
+      "id": "T1018",
+      "original_tasks": [
+        "CFS-D"
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session44",
+      "path": "P3/P6"
+    },
+    {
+      "id": "T1019",
+      "original_tasks": [
+        "CFS-E"
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session44",
+      "path": "P3/P6"
+    },
+    {
+      "id": "T1020",
+      "original_tasks": [
+        "CFS-F"
+      ],
+      "classification": "OPEN",
+      "result": "not reached in Session44",
+      "path": "P3/P6"
+    },
+    {
+      "id": "T1021",
+      "original_tasks": [
+        "CFS-G"
+      ],
+      "path": "P1/P4 (CDT)",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "exact blocking of the rooted strip transfer is a Riordan-group law (P1, R1)*(P2, R2) = (P1 P2oR1, R2oR1); T^k = (g^(2k-1) s/(D_{k-1}D_k), g D_{k-1}/D_k), D_{k+1} = D_k - g^2 D_{k-1}: closed five-parameter family (lambda, A, B) with LINEAR blocking map [[0,1],[-g^2,1]], projective fixed points (1 +- sqrt(1-4g^2))/2; one-coupling counterexample preserved.",
+      "operations": [
+        "strip-riordan-blocking-certificate"
+      ],
+      "supplied_inputs": [
+        "rooted strip ensemble (existing model input)"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTStripTransfer.java",
+      "next_concrete_calculation": "positivity/fixed-point analysis of the induced blocking flow",
+      "proof": "docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md §11",
+      "junit": "Task981PlusSession44Test.t1021RiordanBlockingOfStripTransfer",
+      "independent_control": "tools/test_task981_plus_independent.py (T1021Riordan)"
+    }
+  ]
+}

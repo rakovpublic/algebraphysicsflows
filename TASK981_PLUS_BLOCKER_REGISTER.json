@@ -1,0 +1,72 @@
+{
+  "session": 44,
+  "date": "2026-12-12",
+  "input_head": "7c523e22e5bd10c8b57f2059c61b5888e7df4e0e",
+  "input_tree": "5111f21f239d63cce4b9cbd7105e4d42372d5427",
+  "parent": "9daefed65e349ac98e21f77fe9b1d2683ddf7b87",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "9daefed = Session42 source+report commit (TASK941_* files); 7c523e2 = Session43 source (AlternativeOrderZero, DixonWeakColourLattice, ChargeFamilyClassifier, OctonionTriality, SparseOperatorAlgebra, SimplexEdgeGeometry, FiniteCausalSet, Task969PlusSession43Test, task969 controls) AND its report; both are on the remote branch. The Session44 prompt statement \"Session 43 source is in 9daefed\" and the Session43 record \"Session43 committed locally (not pushed)\" are both stale.",
+  "working_tree": "Session44 committed locally on top of 7c523e2; no history writes; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1022",
+  "blockers": [
+    {
+      "id": "B44-1",
+      "path": "P1",
+      "blocker": "weak singlets",
+      "exact_reason": "L_H acts by pure doublets on every E/LA module (T981)",
+      "next": "non-alternative Eilenberg bimodules or a second weak factor"
+    },
+    {
+      "id": "B44-2",
+      "path": "P1",
+      "blocker": "polarisation selection",
+      "exact_reason": "S^2 family + orientation bit (T996/T997)",
+      "next": "derive soldering Lambda^2 R^3 = Im H_R from the CDT carrier (T990)"
+    },
+    {
+      "id": "B44-3",
+      "path": "P1/P4",
+      "blocker": "order zero with associator",
+      "exact_reason": "regular images in order-zero bimodules vanish (T982)",
+      "next": "work in envelope category (associator lost) or accept AOZ failure"
+    },
+    {
+      "id": "B44-4",
+      "path": "P4",
+      "blocker": "Two-Tier abelian/hypercharge lattice",
+      "exact_reason": "128-dim commutant not computed in Session44",
+      "next": "Comm(C(D), L_H, Gamma, J) on TT"
+    },
+    {
+      "id": "B44-5",
+      "path": "P1",
+      "blocker": "generation count",
+      "exact_reason": "index character D-independent; triality orbit requires supplied action (T1007/T1008)",
+      "next": "native transitive triality from CDT/fibre data"
+    },
+    {
+      "id": "B44-6",
+      "path": "P1",
+      "blocker": "full non-abelian descent",
+      "exact_reason": "jet-space H^{1,4}(s|d) for dim g = 17 beyond enumeration bound",
+      "next": "Lie-algebra cohomology + Brandt-Barnich-Henneaux reduction"
+    },
+    {
+      "id": "B44-7",
+      "path": "P1/P4",
+      "blocker": "spinor Dirac index on CDT",
+      "exact_reason": "only Kahler-Dirac (spin-h) finite index constructed",
+      "next": "spin connection from simplex edge-length geometry (T976 data)"
+    },
+    {
+      "id": "B44-8",
+      "path": "P3/P6",
+      "blocker": "CFS A-F",
+      "exact_reason": "not reached in Session44",
+      "next": "T1015-T1020"
+    }
+  ]
+}

@@ -207,6 +207,47 @@ public final class FiniteDiracModuli implements Serializable {
             {Rational.of(r),Rational.of(n),Rational.of(m),Rational.of(formula),m==formula?one:zero,blockDiag?one:zero,sol.orderZero?one:zero,sol.recheckBasis()?one:zero},
             {Rational.of(sol.epsilon==null?0:sol.epsilon),Rational.of(sol.epsilonDoublePrime==null?0:sol.epsilonDoublePrime),Rational.of(c1),Rational.of(c2),Rational.of(c3),Rational.of(gramRank),Rational.of(theory),gramRank==m?one:zero}});
     }
+    // --------------------------------------------------------------- Session 44 (T999): real and quaternionic factors
+    /**
+     * T999 (original Task 26). Real-type version of {@link #unorderedDoubleMultiFactor}: each factor is M_n(F) with F = R (type 1), C (type 0) or
+     * H (type 2), realised as the real *-algebra spanned by complex matrices: R: the real units E_ab; C: E_ab and i E_ab; H: E_ab (x) 1 and
+     * E_ab (x) i sigma_k inside M_2n(C) (sigma_k the Pauli matrices used only as a coordinate realisation of H, which is the real span
+     * {1, i sigma_1, i sigma_2, i sigma_3}). The factor acts by left multiplication on its complex envelope M_m(C) (m = n, n, 2n), the
+     * Hilbert space is the unordered double of the sum of these envelopes with J(x, y) = (-y*, x*) and swap grading, eps' = +1 as in T936.
+     * The complete first-order system is solved by {@link #solve}. Input rows [types], [dims]. Output rows (8 columns):
+     * per factor: [type, n, m, N of the single-factor problem, exact solution dimension, complex-factor formula 2(m^2 - 1), flag(order zero),
+     * flag(re-verified)]; last: [r, N, total solution dimension, sum of single-factor dimensions, flag(no cross-factor moduli), eps, eps'', 0].
+     */
+    public static RationalMatrix realTypeDouble(int[] types,int[] dims) {
+        int r=types.length; if(r<1||r>3||dims.length!=r) throw MathFailure.invalid("1..3 factors with matching types and dims");
+        List<Rational[]> rows=new ArrayList<>(); int sum=0;
+        for(int i=0;i<r;i++) { FiniteDiracModuli f=realTypeSolve(new int[]{types[i]},new int[]{dims[i]}); int m=types[i]==2?2*dims[i]:dims[i]; sum+=f.dimension();
+            rows.add(new Rational[]{Rational.of(types[i]),Rational.of(dims[i]),Rational.of(m),Rational.of(f.n),Rational.of(f.dimension()),Rational.of(2*(m*m-1)),Rational.of(f.orderZero?1:0),Rational.of(f.recheckBasis()?1:0)}); }
+        FiniteDiracModuli all=realTypeSolve(types,dims);
+        rows.add(new Rational[]{Rational.of(r),Rational.of(all.n),Rational.of(all.dimension()),Rational.of(sum),Rational.of(all.dimension()==sum?1:0),Rational.of(all.epsilon==null?0:all.epsilon),Rational.of(all.epsilonDoublePrime==null?0:all.epsilonDoublePrime),Rational.ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    static FiniteDiracModuli realTypeSolve(int[] types,int[] dims) {
+        int r=types.length; int h=0; int[] off=new int[r],size=new int[r];
+        for(int i=0;i<r;i++) { if(types[i]<0||types[i]>2||dims[i]<1||dims[i]>3) throw MathFailure.invalid("types 0..2, dims 1..3"); size[i]=types[i]==2?2*dims[i]:dims[i]; off[i]=h; h+=size[i]*size[i]; }
+        int n=2*h; if(n>MAX_N) throw MathFailure.invalid("2 sum m_i^2 must be <= "+MAX_N);
+        List<ComplexRationalMatrix> gens=new ArrayList<>();
+        for(int i=0;i<r;i++) { int m=size[i];
+            List<Rational[][][]> local=new ArrayList<>(); // each element: {re, im} m x m
+            if(types[i]==0||types[i]==1) { for(int a=0;a<m;a++) for(int b=0;b<m;b++) for(int im=0;im<(types[i]==0?2:1);im++) { Rational[][] re=zeros(m),iz=zeros(m); (im==0?re:iz)[a][b]=Rational.ONE; local.add(new Rational[][][]{re,iz}); } }
+            else { int d=dims[i]; for(int a=0;a<d;a++) for(int b=0;b<d;b++) for(int k=0;k<4;k++) { Rational[][] re=zeros(m),iz=zeros(m);
+                // 2x2 block of E_ab: k = 0 identity, 1 i sigma_1, 2 i sigma_2, 3 i sigma_3
+                Rational one=Rational.ONE,mone=Rational.of(-1);
+                if(k==0) { re[2*a][2*b]=one; re[2*a+1][2*b+1]=one; } else if(k==1) { iz[2*a][2*b+1]=one; iz[2*a+1][2*b]=one; } else if(k==2) { re[2*a][2*b+1]=one; re[2*a+1][2*b]=mone; } else { iz[2*a][2*b]=one; iz[2*a+1][2*b+1]=mone; }
+                local.add(new Rational[][][]{re,iz}); } }
+            for(Rational[][][] g:local) { Rational[][] re=zeros(n),iz=zeros(n);
+                for(int c=0;c<2;c++) for(int a=0;a<m;a++) for(int b=0;b<m;b++) for(int col=0;col<m;col++) { re[c*h+off[i]+a*m+col][c*h+off[i]+b*m+col]=g[0][a][b]; iz[c*h+off[i]+a*m+col][c*h+off[i]+b*m+col]=g[1][a][b]; }
+                gens.add(new ComplexRationalMatrix(new RationalMatrix(re),new RationalMatrix(iz))); } }
+        Rational[][] ure=zeros(n),uim=zeros(n),sre=zeros(n);
+        for(int i=0;i<r;i++) { int d=size[i]; for(int a=0;a<d;a++) for(int b=0;b<d;b++) { int x0=off[i]+a*d+b,x1=h+off[i]+a*d+b,y0=off[i]+b*d+a,y1=h+off[i]+b*d+a;
+            ure[x0][y1]=Rational.of(-1); ure[x1][y0]=Rational.ONE; sre[x0][x1]=Rational.ONE; sre[x1][x0]=Rational.ONE; } }
+        return solve(gens,new ComplexRationalMatrix(new RationalMatrix(ure),new RationalMatrix(uim)),ComplexRationalMatrix.real(new RationalMatrix(sre)),1);
+    }
     private static Rational[][] zeros(int n) { Rational[][] z=new Rational[n][n]; for(Rational[] row:z) Arrays.fill(row,Rational.ZERO); return z; }
     /** Complex a = A + iB as the real matrix [[A,-B],[B,A]]. */
     static RationalMatrix realify(ComplexRationalMatrix a) { int n=a.rows(); Rational[][] r=zeros(2*n);

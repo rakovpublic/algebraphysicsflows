@@ -1,5 +1,17 @@
 # SM_DERIVATION_PROGRESS
 
+## Session44 CURRENT — T981+ Dixon modules, Two-Tier colour, polarisations, anomalies, generations, CDT/CST geometry, strip blocking; next T1022 (2026-12-12)
+
+Input HEAD 7c523e22e5bd10c8b57f2059c61b5888e7df4e0e (= Session43 source + report; Session42 is 9daefed). Provenance correction: earlier statements that Session43 source is in 9daefed or that Session43 is unpushed are stale. Session44 committed locally on ccdr-derivation-audit (not pushed); no history writes.
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T981: Dixon module categories E (Env_L = M16(Q(i))) and LA (Cl(0,7), twist T^σ): minimal nonregular module S (32, simple), L_H pure doublets on every module — no native weak singlets; T985 rational constituents (colour 1+1+6, weak Schur index 2). T982: regular images in ordinary/alternative order-zero (split) bimodules are 0 for Dixon, H⊗O, Two-Tier; native split pair (Env_L, R_N). T986/T987: TT colour lifts as derivations only on stab ∩ so(4) (4/3 dims); faithful non-derivation su(3) C(D) = D⊕αDα. T996/T997: polarisations = involutions of M2(Q(i)); orthogonal = S², no native selection; datum u ∈ S² + orientation bit; T998 CONDITIONAL fold rule. T999: real/quaternionic factors have the moduli of their complex envelopes. T1002/T1003: Inv₃(g) = 69, colour/weak cubics 0, anomaly-free abelian set = planes (no hypercharge, scoped). T1007/T1008: equivariant index D-independent; three only from a supplied triality action. T1009/T1012: explicit 4D CDT slabs, Kähler–Dirac index = χ, fold defects = χ(slice). T1013: oriented CST fibres = Z2-torsors. T1014: E[S_2D] = 1 for all N. T1021: exact strip blocking closes (Riordan law). +13 operations (3623/142).
+
+**Verification:** Final clean verify on 7c523e2+Session44: Maven 2021 tests / 277 suites, 0 failures, 0 errors, 0 skipped (51:30, JDK 17.0.21.1, Maven 3.9.11); baseline 2009/276 PASS; Python 517 OK (baseline 502); CI_NOT_RUN.
+
+**Next T1022:** native CDT soldered carrier (T990, T992–T994); TT abelian lattice; native D on S± → scalar sector/fluctuations (T1000/T1001/T1004/T1005); non-abelian descent beyond Inv₃; spinor Dirac on 4D CDT slabs and overlap gaps; CFS A–F (T1015–T1020). Authoritative: SESSION44_REPORT_T981_PLUS.md, docs/audit/TASK981_PLUS_MATHEMATICAL_RESULTS.md, docs/audit/TASK981_PLUS_SOURCE_AUDIT.md, TASK981_PLUS_*.json.
+
+> The Session43 'CURRENT' section below is now historical (preserved verbatim).
+
 ## Session43 CURRENT — T969+ order zero, Dixon lattice, charges, triality, CDT/CST geometry; next T981 (2026-12-12)
 
 Input HEAD 9daefed65e349ac98e21f77fe9b1d2683ddf7b87 (Session42 work committed on 2e17be8). Session43 committed locally on ccdr-derivation-audit (not pushed); no history writes.
