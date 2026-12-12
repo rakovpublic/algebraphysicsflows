@@ -1,0 +1,615 @@
+{
+  "session": 46,
+  "date": "2026-12-12",
+  "input_head": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
+  "parent": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session45 source IS on the remote branch: 1985d7a (parent bb3d3f5; author placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned) differs from the Session45 local commit 84399be only in three generated files (docs/CROSS_DOMAIN_OPERATION_CATALOG.md, docs/MATHEMATICS_COVERAGE.md, docs/audit/CONTINUATION_MATHEMATICS_PROBE.json), which were stale (coverage --check FAILED on the remote HEAD) and are regenerated here. Session45 statements \"committed locally / not pushed\" are stale.",
+  "working_tree": "Session46 committed locally on top of 1985d7a (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1061",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable (all 256 commits searched); reconstructed working definitions kept",
+  "tasks": [
+    {
+      "id": "T1031",
+      "original_tasks": [
+        4,
+        16,
+        20,
+        26
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped: module vector-like)",
+      "result": "Phi: O^sigma_eps -> O^tau_{-eps} across face 5 is an algebra isomorphism; colour (8, compact) through Phi and carrier-index weak e_i (squares -12,-1,-12) close to su3 + su2, commute, Comm(colour, weak, J) = 4; no weak singlets: the 16-dim module is vector-like.",
+      "operations": [
+        "cdt-two-carrier-colour-weak"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task1031PlusSession46Test.t1031TwoCarrierColourWeak",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1033CdtCensus: carrier rationality)",
+      "next_concrete_calculation": "chiral extension: T1041",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1032",
+      "original_tasks": [
+        16,
+        26
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "alternatives: unglued colours generate a 16-dim Lie algebra (extra factor); O (x) O carries non-(1,3) colour irreps (4 Casimir values, 6 invariants); glued colour Phi D Phi^-1 is a derivation of O^tau.",
+      "operations": [
+        "cdt-two-carrier-colour-weak"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task1031PlusSession46Test.t1031TwoCarrierColourWeak",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1033",
+      "original_tasks": [
+        15,
+        42
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "census 45 faces = 20 same-type + 9 mirror + 16 type-changing; all h^2 rational squares at alpha = 3/4; lambda^2 square class 6 on type-changing faces (face 0: 3/2): Wick-compatible transport needs Q(sqrt 6); 29 faces rational.",
+      "operations": [
+        "cdt-glued-carrier-transport"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java, numbers/MultiQuadraticNumber.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §1",
+      "junit": "Task1031PlusSession46Test.t1033GluedTransportFieldAndCensus",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1033CdtCensus)",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1034",
+      "original_tasks": [
+        22,
+        24
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped no-go: no native global fold datum)",
+      "result": "(1|4): 3 orthogonal axes permuted transitively by A4; (2|3): one axis up to sign; (2|3) axes coherent under T_E on 8 of 17 faces only.",
+      "operations": [
+        "cdt-native-fold-frame"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §4",
+      "junit": "Task1031PlusSession46Test.t1034NativeFoldFrame",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "non-combinatorial (dynamical) fold datum",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1035",
+      "original_tasks": [
+        15,
+        42
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "Regge T preserves the foliation only on the 9 mirror faces; T_E is a G- and g_E-isometry on all 45 faces and maps n_sigma to a positive multiple of n_tau.",
+      "operations": [
+        "cdt-glued-carrier-transport"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §1",
+      "junit": "Task1031PlusSession46Test.t1033GluedTransportFieldAndCensus",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1036",
+      "original_tasks": [
+        38,
+        40
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "spinor transport U = Ad_TE (+) Ad_TE: Clifford covariance, isometry and Gamma-commutation on 45/45 faces over Q(sqrt 6); coherent orientation (consistent Z2 cocycle).",
+      "operations": [
+        "cdt-spinor-dirac-transport"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task1031PlusSession46Test.t1036SpinorDiracTransport",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1037",
+      "original_tasks": [
+        41,
+        42
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "40 closed timelike hinges: Regge holonomies det 1, fix hinge, 10 traces, none trivial; Wick holonomies g_E-isometries never fixing the hinge, field Q(sqrt 6).",
+      "operations": [
+        "cdt-hinge-holonomy"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §2",
+      "junit": "Task1031PlusSession46Test.t1037HingeHolonomy",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1038",
+      "original_tasks": [
+        40,
+        42
+      ],
+      "path": "P1",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "geometric Dirac blocks compatible only on the 9 mirror faces; tr Gamma = 0 on the 160-dim spinor space: finite index 0 structurally; continuum Dirac OPEN.",
+      "operations": [
+        "cdt-spinor-dirac-transport"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task1031PlusSession46Test.t1036SpinorDiracTransport",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "Dirac blocks with non-geometric normals; continuum limit",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1039",
+      "original_tasks": [
+        23,
+        5
+      ],
+      "path": "P1/P3/P4",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go)",
+      "result": "degree-3 multilinear identity dims H 6, O 5, T 0; zero and regular bimodules always admitted: the Eilenberg criterion cannot fix singlet multiplicity.",
+      "operations": [
+        "eilenberg-identity-singlet-criterion"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/EilenbergIdentityAnalysis.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task1031PlusSession46Test.t1039EilenbergIdentities",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1039Eilenberg)",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1040",
+      "original_tasks": [
+        24,
+        38
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "even relabellings induce O_eps automorphisms fixing l (colour-group elements); 0 commute with colour: no native flavour symmetry from the fold frame.",
+      "operations": [
+        "cdt-native-fold-frame"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §4",
+      "junit": "Task1031PlusSession46Test.t1034NativeFoldFrame",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1041",
+      "original_tasks": [
+        27,
+        29,
+        38
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "four-copy module with native parity isomorphisms Psi = Ad_P: isomorphisms, commuting square, blocks 12,4,6,6,2,2; Comm(colour,weak,J,Gamma,Pi3,Pi4) = 12 = centre.",
+      "operations": [
+        "cdt-four-copy-chiral-module"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task1031PlusSession46Test.t1041FourCopyChiralModuleHyperchargeYukawaRealStructure",
+      "independent_control": "Java-only (blocks)",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1042",
+      "original_tasks": [
+        28,
+        32
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped: universal Yukawa)",
+      "result": "D0 chiral (Gamma-odd, colour/J-commuting, not weak-invariant); fluctuations = one weak doublet (8 real), weak-covariant; D0^2 = 1: no hierarchy.",
+      "operations": [
+        "cdt-four-copy-chiral-module"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task1031PlusSession46Test.t1041FourCopyChiralModuleHyperchargeYukawaRealStructure",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "non-universal D0 from inequivalent faces",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1043",
+      "original_tasks": [
+        31,
+        33,
+        34
+      ],
+      "path": "P1",
+      "classification": "CONDITIONAL",
+      "result": "anomaly-free set = three planes (cubic -18 a(x^2-y^2)); with Majorana d1 = 0 and a != 0: (b,c1,c2,d1,d2)/a = (-3,4,-2,0,-6) or c1<->c2 = SM one-generation ratios; a = 0 ray remains; central-only family vector-like.",
+      "operations": [
+        "cdt-four-copy-chiral-module"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task1031PlusSession46Test.t1041FourCopyChiralModuleHyperchargeYukawaRealStructure",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1043FourCopyCharges; consumes Java block ranks)",
+      "next_concrete_calculation": "native reason for d1 = 0, a != 0 and the up/down pairing",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)",
+        "Majorana condition d1 = 0",
+        "a != 0"
+      ]
+    },
+    {
+      "id": "T1044",
+      "original_tasks": [
+        12,
+        13
+      ],
+      "path": "P4",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "Comm(L_TT) = 16 = span R_{N_R}, centre 4; unique central symmetric involution z = +-R_u (tier swap): canonical chirality, rank e+ = 64.",
+      "operations": [
+        "two-tier-native-chirality"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierNativeChirality.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1031PlusSession46Test.t1044TwoTierNativeChirality",
+      "independent_control": "Java-only (no independent TT model)",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "colour direction u = 3"
+      ]
+    },
+    {
+      "id": "T1045",
+      "original_tasks": [
+        11,
+        13
+      ],
+      "path": "P4",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "C(D) breaks z; D (+) D commutes with z, J, L_H (derivation subspace 4); W = L_H e+ chiral su(2); content 16/48 on each sector.",
+      "operations": [
+        "two-tier-native-chirality"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierNativeChirality.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1031PlusSession46Test.t1044TwoTierNativeChirality",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "colour direction u = 3"
+      ]
+    },
+    {
+      "id": "T1046",
+      "original_tasks": [
+        14,
+        31,
+        34
+      ],
+      "path": "P4",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go: no hypercharge on P4)",
+      "result": "classifier 17/6/69, colour^3 0, 16 doublets; Majorana slice 2-dim lepton-neutral, cubic identically 0; 4 triplets share one central charge in e- (u_R, d_R inseparable).",
+      "operations": [
+        "two-tier-native-chirality"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierNativeChirality.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1031PlusSession46Test.t1044TwoTierNativeChirality",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "non-central charges on TT",
+      "supplied_inputs": [
+        "colour direction u = 3"
+      ]
+    },
+    {
+      "id": "T1047",
+      "original_tasks": [
+        "CFS-A"
+      ],
+      "path": "P3",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "certified bracket 0.96066 <= min S <= 1.03767 (a,b) = (1,1/3): exact 30-point rational witness and Delsarte-Yudin witness verified by Sturm sequences; Dirac, uniform, octahedron and all separated configurations excluded.",
+      "operations": [
+        "cfs-polarisation-global-bracket"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSPolarisationMeasure.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task1031PlusSession46Test.t1047CfsGlobalBracket",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1047CfsBracket)",
+      "next_concrete_calculation": "close the gap (higher-degree LP / SDP; identify the minimiser)",
+      "supplied_inputs": [
+        "(a,b) = (1,1/3)",
+        "Tammes bound (cited)"
+      ]
+    },
+    {
+      "id": "T1048",
+      "original_tasks": [
+        "CFS-B"
+      ],
+      "path": "P3",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "L is C^0 with a kink at c*: slopes 0 and 32ab(a+b)^2; Lipschitz 16(a^2+b^2)(a+b)^2; separated configurations have 2N flat directions; minimiser has interacting pairs.",
+      "operations": [
+        "cfs-polarisation-global-bracket"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSPolarisationMeasure.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task1031PlusSession46Test.t1047CfsGlobalBracket",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1047CfsBracket)",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1049",
+      "original_tasks": [
+        "CFS-E"
+      ],
+      "path": "P6",
+      "classification": "PROVEN_AND_IMPLEMENTED (b = 0); PARTIALLY_PROVEN (0 < b < a)",
+      "result": "L_TT = L+ + L- + (s+ - s-)^2/128 on actual 128x128 chains; b = 0: minimisers = correlated 2-design pairs, locked by one global O(3) (32a^4/3); 0<b<a separated configurations decouple.",
+      "operations": [
+        "cfs-two-tier-polarisation-action"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSPolarisationMeasure.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task1031PlusSession46Test.t1049TwoTierPolarisationAction",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1049TwoTier)",
+      "next_concrete_calculation": "0<b<a global minimum on S^2 x S^2",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1050",
+      "original_tasks": [
+        "CFS-F"
+      ],
+      "path": "P3/P6",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Legendre coefficients f5,f6,f7 < 0 (kernel indefinite; uniform not minimal); Lipschitz control of finite approximations; continuum/regularisation limit OPEN.",
+      "operations": [
+        "cfs-polarisation-global-bracket"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSPolarisationMeasure.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task1031PlusSession46Test.t1047CfsGlobalBracket",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1047CfsBracket)",
+      "next_concrete_calculation": "continuum limit of the regularised CFS action",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1051",
+      "original_tasks": [
+        30
+      ],
+      "path": "P1",
+      "classification": "CONDITIONAL",
+      "result": "antifield-dependent sector: abelian ghosts pair with conserved currents; global flavour symmetry of the four-copy kinetic term has dim 20 (centre 8); H^{1,4} contributions follow BBH (cited), not re-proved.",
+      "operations": [
+        "cdt-four-copy-chiral-module"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task1031PlusSession46Test.t1041FourCopyChiralModuleHyperchargeYukawaRealStructure",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "explicit H^{1,4}(s|d) on the jet space",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)",
+        "BBH Phys.Rep. 338 (2000) 439 (cited)"
+      ]
+    },
+    {
+      "id": "T1052",
+      "original_tasks": [
+        47
+      ],
+      "path": "P2",
+      "classification": "BLOCKED_WITH_EXACT_REASON",
+      "result": "exact finite BD ensembles exist only for the flat diamond (S45 T1014); a curved comparison requires rho -> infinity asymptotics, not an exact finite statement.",
+      "operations": [],
+      "source": "none",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §10",
+      "junit": "none",
+      "independent_control": "none",
+      "next_concrete_calculation": "curved sprinkling asymptotics",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1053",
+      "original_tasks": [
+        44
+      ],
+      "path": "P2",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "|Pf(C - C^T)| order-invariant; spatially labelled Pf_mirror = (-1)^{n(n-1)/2} Pf: P-odd only for n = 2,3 mod 4; sign is a labelling artefact.",
+      "operations": [
+        "cst-pfaffian-parity-label"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CausalSetParity.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §10",
+      "junit": "Task1031PlusSession46Test.t1053CausalSetParityAndTimeReversal",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1053CausalSets)",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1054",
+      "original_tasks": [
+        45
+      ],
+      "path": "P2",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "transpose is an anti-isomorphism I(C) -> I(C^op); Moebius(C^op) = Moebius(C)^T; T-blind iff self-dual.",
+      "operations": [
+        "cst-time-reversal-incidence"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CausalSetParity.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §10",
+      "junit": "Task1031PlusSession46Test.t1053CausalSetParityAndTimeReversal",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1055",
+      "original_tasks": [
+        47,
+        44
+      ],
+      "path": "P2",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "2D orders n = 1..6: 1, 2, 5, 16, 63, 315 classes; self-dual 1, 2, 3, 8, 15, 49; P class-preserving; duals 2D.",
+      "operations": [
+        "cst-two-dimensional-order-census"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CausalSetParity.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §10",
+      "junit": "Task1031PlusSession46Test.t1053CausalSetParityAndTimeReversal",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1053CausalSets)",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1056",
+      "original_tasks": [
+        8,
+        9,
+        "CFS-A..F"
+      ],
+      "path": "all",
+      "classification": "BLOCKED_WITH_EXACT_REASON (source gap)",
+      "result": "verbatim text of original Tasks 8, 9 and CFS-A..F searched in all 256 commits: earliest mention is an OPEN placeholder (7c523e2 TASK969 records); source-gap label kept.",
+      "operations": [],
+      "source": "docs/audit/TASK1031_PLUS_SOURCE_AUDIT.md",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md (source audit)",
+      "junit": "none",
+      "independent_control": "git history search",
+      "next_concrete_calculation": "obtain the original task text from the author",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1057",
+      "original_tasks": [
+        13,
+        "CFS-E"
+      ],
+      "path": "P3/P4/P6",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "P4 chirality is central and choice-free (R_u); P3 chirality needs a polarisation point of S^2; the P6 variety S^2 x S^2 is the non-central part of Comm(L_TT).",
+      "operations": [
+        "two-tier-native-chirality",
+        "cfs-two-tier-polarisation-action"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierNativeChirality.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1031PlusSession46Test.t1044TwoTierNativeChirality",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1058",
+      "original_tasks": [
+        33
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go)",
+      "result": "antilinear colour-commuting maps on the four-copy module: 32-dim space, generic rank 8 < 32: no real structure.",
+      "operations": [
+        "cdt-four-copy-chiral-module"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task1031PlusSession46Test.t1041FourCopyChiralModuleHyperchargeYukawaRealStructure",
+      "independent_control": "Java-only",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1059",
+      "original_tasks": [
+        31
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "colour^3 anomaly 0, 4 doublets (Witten parity even), linear anomaly rank 3, cubic = three planes on the four-copy module.",
+      "operations": [
+        "cdt-four-copy-chiral-module"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTGluedCarrier.java",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task1031PlusSession46Test.t1041FourCopyChiralModuleHyperchargeYukawaRealStructure",
+      "independent_control": "tools/test_task1031_plus_independent.py (T1043FourCopyCharges)",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": [
+        "alpha = 3/4 (chosen so det g_E are rational squares)"
+      ]
+    },
+    {
+      "id": "T1060",
+      "original_tasks": [
+        "SM gates"
+      ],
+      "path": "all",
+      "classification": "OPEN (SM NOT_DERIVED)",
+      "result": "0/36 gates passed; new CONDITIONAL: P1 hypercharge ratios; new no-gos: global fold datum, P4 hypercharge, Eilenberg singlet criterion, four-copy real structure.",
+      "operations": [],
+      "source": "SM_DERIVATION_STATUS.json",
+      "proof": "docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md §11",
+      "junit": "none",
+      "independent_control": "none",
+      "next_concrete_calculation": "native Majorana/pairing selection on P1; generations",
+      "supplied_inputs": []
+    }
+  ],
+  "task_range": "T1031-T1060 (30 records; no T1061)"
+}

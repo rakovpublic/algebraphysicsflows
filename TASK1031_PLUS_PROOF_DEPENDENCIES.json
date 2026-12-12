@@ -1,0 +1,176 @@
+{
+  "session": 46,
+  "date": "2026-12-12",
+  "input_head": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
+  "parent": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session45 source IS on the remote branch: 1985d7a (parent bb3d3f5; author placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned) differs from the Session45 local commit 84399be only in three generated files (docs/CROSS_DOMAIN_OPERATION_CATALOG.md, docs/MATHEMATICS_COVERAGE.md, docs/audit/CONTINUATION_MATHEMATICS_PROBE.json), which were stale (coverage --check FAILED on the remote HEAD) and are regenerated here. Session45 statements \"committed locally / not pushed\" are stale.",
+  "working_tree": "Session46 committed locally on top of 1985d7a (Sprite <noreply@sprites.dev>); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1061",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable (all 256 commits searched); reconstructed working definitions kept",
+  "edges": [
+    [
+      "T1033",
+      "T1024"
+    ],
+    [
+      "T1033",
+      "MultiQuadraticNumber"
+    ],
+    [
+      "T1035",
+      "T1033"
+    ],
+    [
+      "T1037",
+      "T1033"
+    ],
+    [
+      "T1031",
+      "T1033"
+    ],
+    [
+      "T1031",
+      "T1024"
+    ],
+    [
+      "T1031",
+      "T1025"
+    ],
+    [
+      "T1032",
+      "T1031"
+    ],
+    [
+      "T1034",
+      "T1026"
+    ],
+    [
+      "T1040",
+      "T1034"
+    ],
+    [
+      "T1036",
+      "T1033"
+    ],
+    [
+      "T1038",
+      "T1036"
+    ],
+    [
+      "T1041",
+      "T1031"
+    ],
+    [
+      "T1042",
+      "T1041"
+    ],
+    [
+      "T1043",
+      "T1041"
+    ],
+    [
+      "T1043",
+      "T1003"
+    ],
+    [
+      "T1058",
+      "T1041"
+    ],
+    [
+      "T1059",
+      "T1041"
+    ],
+    [
+      "T1051",
+      "T1041"
+    ],
+    [
+      "T1051",
+      "T1028"
+    ],
+    [
+      "T1051",
+      "BBH Phys.Rep.338(2000)439"
+    ],
+    [
+      "T1044",
+      "T1027"
+    ],
+    [
+      "T1045",
+      "T1044"
+    ],
+    [
+      "T1046",
+      "T1045"
+    ],
+    [
+      "T1046",
+      "NonAbelianAnomaly"
+    ],
+    [
+      "T1057",
+      "T1044"
+    ],
+    [
+      "T1057",
+      "T1022"
+    ],
+    [
+      "T1047",
+      "T1023"
+    ],
+    [
+      "T1047",
+      "Delsarte-Yudin LP bound"
+    ],
+    [
+      "T1048",
+      "T1023"
+    ],
+    [
+      "T1048",
+      "Tammes N=13 (Musin-Tarasov 2012)"
+    ],
+    [
+      "T1049",
+      "T1023"
+    ],
+    [
+      "T1049",
+      "T1044"
+    ],
+    [
+      "T1050",
+      "T1047"
+    ],
+    [
+      "T1039",
+      "T981"
+    ],
+    [
+      "T1053",
+      "T979"
+    ],
+    [
+      "T1054",
+      "T979"
+    ],
+    [
+      "T1055",
+      "T1013"
+    ],
+    [
+      "T1052",
+      "T1014"
+    ],
+    [
+      "T1060",
+      "all"
+    ]
+  ]
+}

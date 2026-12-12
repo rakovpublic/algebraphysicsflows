@@ -225,6 +225,58 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cdtWilsonOverlapGap(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-wilson-overlap-gap");
     }
+    /** T1033/T1035/T1037. Regge vs Wick-compatible transport across the faces of the actual slab, explicit multiquadratic field. Input [face, alpha]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cdtGluedCarrierTransport(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-glued-carrier-transport");
+    }
+    /** T1037. Closed timelike hinge holonomies of the slab. Input [alpha]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cdtHingeHolonomy(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-hinge-holonomy");
+    }
+    /** T1031/T1032. Two native carriers glued across a face: colour through Phi, carrier-index weak. Input [face, alpha, eps]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cdtTwoCarrierColourWeak(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-two-carrier-colour-weak");
+    }
+    /** T1041-T1043/T1051/T1058/T1059. Coherent four-copy chiral module, anomaly-free charges, Yukawa and real structure. Input [face, alpha]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cdtFourCopyChiralModule(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-four-copy-chiral-module");
+    }
+    /** T1034/T1040. Native axis data and relabelling symmetry of a slab simplex. Input [k, alpha]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cdtNativeFoldFrame(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-native-fold-frame");
+    }
+    /** T1036/T1038. Spinor transport covariance and Dirac-block compatibility over all faces. Input [alpha]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cdtSpinorDiracTransport(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-spinor-dirac-transport");
+    }
+    /** T1044-T1046/T1057. Central tier-swap chirality R_u of the Two-Tier algebra and its charge lattice. Input [u]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> twoTierNativeChirality(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-native-chirality");
+    }
+    /** T1047/T1048/T1050. Certified bracket of the global CFS polarisation minimum. Input [a, b, N, (s, t, w, flip) x N, D, g_0..g_D]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cfsPolarisationGlobalBracket(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-polarisation-global-bracket");
+    }
+    /** T1049. CFS action on the S^2 x S^2 Two-Tier polarisation variety. Input [a, b, N, (u+, u-, w) x N]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cfsTwoTierPolarisationAction(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-two-tier-polarisation-action");
+    }
+    /** T1039. Degree-3 multilinear identities and Eilenberg bimodule singlet test. Input [code]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> eilenbergIdentitySingletCriterion(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.eilenberg-identity-singlet-criterion");
+    }
+    /** T1053. Spatially labelled Pauli-Jordan Pfaffian under P. Input permutation p. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cstPfaffianParityLabel(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-pfaffian-parity-label");
+    }
+    /** T1054. Time reversal as incidence-algebra anti-isomorphism; self-duality. Input permutation p. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cstTimeReversalIncidence(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-time-reversal-incidence");
+    }
+    /** T1055. Census of 2D orders, self-dual classes, P-blindness. Input [nMax]. (Session 46) */
+    public static IAlgebraFlow<RationalMatrix> cstTwoDimensionalOrderCensus(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-two-dimensional-order-census");
+    }
     public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))
                 .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);

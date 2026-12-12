@@ -1,0 +1,61 @@
+{
+  "session": 46,
+  "input_head": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
+  "environment": {
+    "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+    "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+    "python": "3.14.4",
+    "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+  },
+  "baseline": {
+    "head": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
+    "maven": {
+      "result": "BUILD SUCCESS",
+      "suites": 278,
+      "tests": 2029,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration": "01:22 h",
+      "start": "2026-12-12T19:39:59Z",
+      "end": "2026-12-12T21:02:16Z"
+    }
+  },
+  "final": {
+    "head": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37 + Session46 working tree (identical to the Session46 commit)",
+    "maven": {
+      "result": "BUILD SUCCESS",
+      "suites": 279,
+      "tests": 2040,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration": "51:45 min",
+      "start": "2026-12-12T20:59:25Z",
+      "end": "2026-12-12T21:51:11Z"
+    },
+    "python": {
+      "tests": 538,
+      "result": "OK",
+      "duration": "1463 s",
+      "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p \"test_*.py\""
+    },
+    "targeted": {
+      "Task1031PlusSession46Test": "11/11 pass",
+      "test_task1031_plus_independent": "9/9 OK"
+    },
+    "checks": {
+      "sync_native_catalog --check": "PASS (3644 operations, 142 builders)",
+      "coverage --check": "PASS (4193 concepts; FAILED on input 1985d7a before regeneration)",
+      "continuation_native_probe --check": "PASS (63 outputs; snapshot.operations 3623 -> 3644)",
+      "generate_reference_fixtures --check": "PASS (104 cases)",
+      "git diff --check": "clean"
+    }
+  },
+  "ci": {
+    "status": "CI_NOT_RUN",
+    "reason": "no workflow files; not queried; nothing pushed"
+  },
+  "SM": "NOT_DERIVED",
+  "gates_passed": "0/36"
+}

@@ -1,4 +1,27 @@
-# Next session checkpoint — CURRENT after Session45 (resume T1031)
+# Next session checkpoint — CURRENT after Session46 (resume T1061)
+
+## Session46 resume point
+
+Input HEAD 1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37. Provenance correction: Session45 source IS on the remote — 1985d7a (parent bb3d3f5; placeholder author "Your Name", message "upd"); it differs from the Session45 local commit 84399be only in three stale generated reports (coverage --check failed on 1985d7a), regenerated in Session46. Session45 "committed locally / not pushed" is stale. Session46 committed locally on top of 1985d7a, not pushed; no history rewrites.
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T1031–T1032 (Tasks 4/16/20/26): two native CDT carriers glued across a rational face — Φ algebra isomorphism, commuting colour su(3) × carrier-index weak su(2), module vector-like; unglued/tensor alternatives fail. T1033/T1035/T1037 (Tasks 15/41/42): Wick-compatible transport needs Q(√6) on the 16 type-changing faces (α = 3/4); Regge vs Wick holonomies on 40 hinges. T1034/T1040 (Tasks 22/24): no native global fold datum (A₄-transitive axes; (2|3) axes coherent on 8/17 faces). T1036/T1038 (Tasks 38/40): covariant spinor transport on 45/45 faces; Dirac blocks only on 9 mirror faces (PARTIALLY_PROVEN). T1041–T1043, T1058, T1059 (Tasks 27–34): native-parity four-copy chiral module — anomaly set three planes; with Majorana d₁ = 0, a ≠ 0 the SM one-generation ratios (1, −3, 4, −2, 0, −6) (CONDITIONAL); one Higgs-type doublet, universal Yukawa; no real structure. T1044–T1046/T1057 (P4): canonical central TT chirality R_u; no hypercharge from central charges. T1047–T1050 (CFS-A/B/E/F): certified bracket 0.96066 ≤ min S ≤ 1.03767; kink/flat directions; P6 b = 0 minimisers correlated by one global O(3). T1039 (Task 23): T has no degree-3 identity; Eilenberg criterion cannot fix singlets. T1053–T1055 (Tasks 44/45/47): Pfaffian label, incidence anti-isomorphism, 2D-order census; T1052 curved BD BLOCKED. T1051 BRST CONDITIONAL. T1056 source gap kept. Original-47 leading statuses: PROVEN_AND_IMPLEMENTED 40, PARTIALLY_PROVEN 6, CONDITIONAL 1.
+
+**Verification:** Final clean verify on 1985d7a+Session46: Maven 2040 tests / 279 suites, 0 failures, 0 errors, 0 skipped (51:45 min, JDK 17.0.21.1, Maven 3.9.11); Python 538 OK (1463 s; Session45 529 + 9 new); catalog (3644 ops / 142 builders) / coverage / probe (63) / fixtures (104) checks pass; git diff --check clean; CI_NOT_RUN.
+
+**Next T1061:** native reason for the Majorana block (d₁ = 0) and the up/down pairing on P1; refinement of the glued carrier over Q(√6); dynamical fold datum; close the CFS-A bracket (higher-degree LP/SDP); 0<b<a P6 minimum; explicit H^{1,4}(s|d); curved BD asymptotics; generations. Authoritative: SESSION46_REPORT_T1031_PLUS.md, docs/audit/TASK1031_PLUS_MATHEMATICAL_RESULTS.md, docs/audit/TASK1031_PLUS_SOURCE_AUDIT.md, docs/audit/TASK1031_PLUS_INDEPENDENT_VERIFICATION.md, TASK1031_PLUS_*.json.
+
+## Exact next calculations
+
+1. P1: find a native constraint that makes the σ right-singlet block neutral (d₁ = 0) and fixes the up/down pairing (residual Z₂ of T1043).
+2. Glued carriers over Q(√6): carrier transport across type-changing faces and refinement compatibility.
+3. Fold datum: dynamical selection of u (combinatorics gives none, T1034).
+4. CFS-A: tighten the certified bracket [0.96066, 1.03767] (degree > 10 LP / SDP) and identify the minimiser; P6 0<b<a.
+5. Explicit antifield-dependent H^{1,4}(s|d) with the 20-dim flavour algebra of T1051.
+6. Curved BD asymptotics (T1052) and continuum Dirac (T1038).
+
+---
+
+# Next session checkpoint — (historical) after Session45 (resume T1031)
 
 ## Session45 resume point
 

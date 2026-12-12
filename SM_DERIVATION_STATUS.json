@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION45_T1022_PLUS_ON_BB3D3F5",
+  "current_phase": "SESSION46_T1031_PLUS_ON_1985D7A",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T1022-T1030",
-  "current_task_status": "SM NOT_DERIVED; P1–P6 OPEN; 0/36. T1022 (Task 8): self-adjoint fibre of Comm(L_T) = spin factor JSpin_3, positivity = Lorentz cone, boundary = T997 projectors. T1023 (Task 9, CFS-A/B/C): CFS on the polarisation variety — b=0 minimisers = spherical 2-designs (S ≥ 16a⁴/3), degenerate PSD Hessian; 0<b<a δ_u never minimal; a=b L≡0 → no polarisation selected. T1029 (Tasks 27/28/32/33, CFS-D): native first-order D = R_iv (2-dim), inner fluctuations ≡ 0 (no native scalar), vector-like mass, Majorana 32/20, no real structure, all weight planes = one anomaly-free plane → no hypercharge ray. T1028 (Task 30): H³ = 22, H⁵ = 37, Chern–Weil 69 = Inv₃ (BBH antifield-independent descent; full jet space conditional). T1027 (Tasks 11/13/14/31/34, CFS-E): TT abelian lattice = Φ(Dixon) proved by recomputation; TT anomaly re-run identical; Der(TT) = 26 re-derived (compact su(2)⁴-type); TT polarisation variety S²×S². T1024–T1026 (Tasks 15–19, 4/20 CDT row, 16, 22, 24): native soldered carrier from an actual CDT simplex — foliation Wick g_E > 0, so(V,g_E) splits over Q iff det g_E ∈ Q², native Q_ε and alternative O_ε (Der 14, colour 8), native complex field Q(√−2)/Q(√−3) not Q(i); single-carrier colour×weak no-go; native soldering W → I_ε (T998 → PARTIALLY_PROVEN). T1030 (Task 41): certified Wilson–Kähler–Dirac gap and overlap index −χ. Original-47 leading statuses: PROVEN_AND_IMPLEMENTED 39, PARTIALLY_PROVEN 8. Not completed: Tasks 40, 42, 47, 38, CFS-F.",
-  "last_completed_action_id": "Session45 T1022+; no physical promotion",
-  "last_source_change": "8 operations (dixon-self-adjoint-fibre, cfs-polarisation-penalty, native-dirac-scalar-sector, lie-cohomology-descent, two-tier-abelian-lattice, two-tier-derivation-structure, cdt-native-soldered-carrier, cdt-wilson-overlap-gap); classes NativeFiniteDirac, LieStructure, CDTSolderedCarrier; 3631 ops / 142 builders",
-  "last_successful_test": "Final clean verify on bb3d3f5+Session45: Maven 2029 tests / 278 suites, 0 failures, 0 errors, 0 skipped (52:13 min, JDK 17.0.21.1, Maven 3.9.11); baseline bb3d3f5 interrupted deliberately after 104 suites / 644 tests, 0 failures (superseded by the final run, which contains every Session44 suite); Python 529 OK (1553 s; Session44 517 + 12 new); catalog/coverage/probe(63)/fixtures(104) checks pass; git diff --check clean; CI_NOT_RUN.",
+  "current_task_id": "T1031-T1060",
+  "current_task_status": "SM NOT_DERIVED; P1–P6 OPEN; 0/36. T1031–T1032 (Tasks 4/16/20/26): two native CDT carriers glued across a rational face — Φ algebra isomorphism, commuting colour su(3) × carrier-index weak su(2), module vector-like; unglued/tensor alternatives fail. T1033/T1035/T1037 (Tasks 15/41/42): Wick-compatible transport needs Q(√6) on the 16 type-changing faces (α = 3/4); Regge vs Wick holonomies on 40 hinges. T1034/T1040 (Tasks 22/24): no native global fold datum (A₄-transitive axes; (2|3) axes coherent on 8/17 faces). T1036/T1038 (Tasks 38/40): covariant spinor transport on 45/45 faces; Dirac blocks only on 9 mirror faces (PARTIALLY_PROVEN). T1041–T1043, T1058, T1059 (Tasks 27–34): native-parity four-copy chiral module — anomaly set three planes; with Majorana d₁ = 0, a ≠ 0 the SM one-generation ratios (1, −3, 4, −2, 0, −6) (CONDITIONAL); one Higgs-type doublet, universal Yukawa; no real structure. T1044–T1046/T1057 (P4): canonical central TT chirality R_u; no hypercharge from central charges. T1047–T1050 (CFS-A/B/E/F): certified bracket 0.96066 ≤ min S ≤ 1.03767; kink/flat directions; P6 b = 0 minimisers correlated by one global O(3). T1039 (Task 23): T has no degree-3 identity; Eilenberg criterion cannot fix singlets. T1053–T1055 (Tasks 44/45/47): Pfaffian label, incidence anti-isomorphism, 2D-order census; T1052 curved BD BLOCKED. T1051 BRST CONDITIONAL. T1056 source gap kept. Original-47 leading statuses: PROVEN_AND_IMPLEMENTED 40, PARTIALLY_PROVEN 6, CONDITIONAL 1.",
+  "last_completed_action_id": "Session46 T1031+; no physical promotion",
+  "last_source_change": "13 operations (cdt-glued-carrier-transport, cdt-hinge-holonomy, cdt-two-carrier-colour-weak, cdt-four-copy-chiral-module, cdt-native-fold-frame, cdt-spinor-dirac-transport, two-tier-native-chirality, cfs-polarisation-global-bracket, cfs-two-tier-polarisation-action, eilenberg-identity-singlet-criterion, cst-pfaffian-parity-label, cst-time-reversal-incidence, cst-two-dimensional-order-census); classes MultiQuadraticNumber, CDTGluedCarrier, CausalSetParity, TwoTierNativeChirality, CFSPolarisationMeasure, EilenbergIdentityAnalysis; 3644 ops / 142 builders",
+  "last_successful_test": "Final clean verify on 1985d7a+Session46: Maven 2040 tests / 279 suites, 0 failures, 0 errors, 0 skipped (51:45 min, JDK 17.0.21.1, Maven 3.9.11); Python 538 OK (1463 s; Session45 529 + 9 new); catalog (3644 ops / 142 builders) / coverage / probe (63) / fixtures (104) checks pass; git diff --check clean; CI_NOT_RUN.",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T1031",
-  "current_input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+  "next_task_id": "T1061",
+  "current_input_head": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -898,5 +898,28 @@
     "verification": "TASK1022_PLUS_VERIFICATION_SUMMARY.json",
     "crosswalk": "TASK1022_PLUS_ORIGINAL47_CROSSWALK.json",
     "ci": "CI_NOT_RUN"
+  },
+  "session45_current_fields_historical": {
+    "current_phase": "SESSION45_T1022_PLUS_ON_BB3D3F5",
+    "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
+    "current_task_id": "T1022-T1030",
+    "current_task_status": "SM NOT_DERIVED; P1–P6 OPEN; 0/36. T1022 (Task 8): self-adjoint fibre of Comm(L_T) = spin factor JSpin_3, positivity = Lorentz cone, boundary = T997 projectors. T1023 (Task 9, CFS-A/B/C): CFS on the polarisation variety — b=0 minimisers = spherical 2-designs (S ≥ 16a⁴/3), degenerate PSD Hessian; 0<b<a δ_u never minimal; a=b L≡0 → no polarisation selected. T1029 (Tasks 27/28/32/33, CFS-D): native first-order D = R_iv (2-dim), inner fluctuations ≡ 0 (no native scalar), vector-like mass, Majorana 32/20, no real structure, all weight planes = one anomaly-free plane → no hypercharge ray. T1028 (Task 30): H³ = 22, H⁵ = 37, Chern–Weil 69 = Inv₃ (BBH antifield-independent descent; full jet space conditional). T1027 (Tasks 11/13/14/31/34, CFS-E): TT abelian lattice = Φ(Dixon) proved by recomputation; TT anomaly re-run identical; Der(TT) = 26 re-derived (compact su(2)⁴-type); TT polarisation variety S²×S². T1024–T1026 (Tasks 15–19, 4/20 CDT row, 16, 22, 24): native soldered carrier from an actual CDT simplex — foliation Wick g_E > 0, so(V,g_E) splits over Q iff det g_E ∈ Q², native Q_ε and alternative O_ε (Der 14, colour 8), native complex field Q(√−2)/Q(√−3) not Q(i); single-carrier colour×weak no-go; native soldering W → I_ε (T998 → PARTIALLY_PROVEN). T1030 (Task 41): certified Wilson–Kähler–Dirac gap and overlap index −χ. Original-47 leading statuses: PROVEN_AND_IMPLEMENTED 39, PARTIALLY_PROVEN 8. Not completed: Tasks 40, 42, 47, 38, CFS-F.",
+    "last_completed_action_id": "Session45 T1022+; no physical promotion",
+    "last_source_change": "8 operations (dixon-self-adjoint-fibre, cfs-polarisation-penalty, native-dirac-scalar-sector, lie-cohomology-descent, two-tier-abelian-lattice, two-tier-derivation-structure, cdt-native-soldered-carrier, cdt-wilson-overlap-gap); classes NativeFiniteDirac, LieStructure, CDTSolderedCarrier; 3631 ops / 142 builders",
+    "last_successful_test": "Final clean verify on bb3d3f5+Session45: Maven 2029 tests / 278 suites, 0 failures, 0 errors, 0 skipped (52:13 min, JDK 17.0.21.1, Maven 3.9.11); baseline bb3d3f5 interrupted deliberately after 104 suites / 644 tests, 0 failures (superseded by the final run, which contains every Session44 suite); Python 529 OK (1553 s; Session44 517 + 12 new); catalog/coverage/probe(63)/fixtures(104) checks pass; git diff --check clean; CI_NOT_RUN.",
+    "next_task_id": "T1031",
+    "current_input_head": "bb3d3f5213430403f544ec534bd0ce70140e0753",
+    "stale_note": "Session45 \"committed locally / not pushed\" is stale: Session45 source is remote 1985d7a"
+  },
+  "session46_provenance_correction": "Provenance correction: Session45 source IS on the remote — 1985d7a (parent bb3d3f5; placeholder author \"Your Name\", message \"upd\"); it differs from the Session45 local commit 84399be only in three stale generated reports (coverage --check failed on 1985d7a), regenerated in Session46. Session45 \"committed locally / not pushed\" is stale. Session46 committed locally on top of 1985d7a, not pushed; no history rewrites.",
+  "session46_update": {
+    "SM": "NOT_DERIVED",
+    "six_paths": "OPEN",
+    "gates_passed": "0/36",
+    "report": "SESSION46_REPORT_T1031_PLUS.md",
+    "verification": "TASK1031_PLUS_VERIFICATION_SUMMARY.json",
+    "crosswalk": "TASK1031_PLUS_ORIGINAL47_CROSSWALK.json",
+    "ci": "CI_NOT_RUN",
+    "new_conditional": "P1 hypercharge ratios (T1043)"
   }
 }
