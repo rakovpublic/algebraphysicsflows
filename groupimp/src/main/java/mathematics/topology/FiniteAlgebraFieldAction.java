@@ -7679,4 +7679,233 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         if(r.majorana==null) throw MathFailure.undefined("No nonzero gauge-invariant KO-6 Dirac operator");
         return r.majorana;
     }
+
+    // ===================== Session 42 (T941-T947, T963): derived polarisation, order-zero enlargements, singlet phase reduction =====================
+    private static final class S42Data { S36Carrier m; RationalMatrix z64,id64,id,iC,Jc,IC,chi,Pp,Pm,Q,GC,G6,kappa8,kappa,kappaC,iPrime,Y,rn8;
+        RationalMatrix[] PC=new RationalMatrix[6]; List<RationalMatrix> xc=new ArrayList<>(),gens=new ArrayList<>(); }
+    private static final Map<Integer,S42Data> S42_CACHE=new HashMap<>();
+    private static synchronized S42Data s42Data(int eps,int s) {
+        int key=(eps+1)*10+(s+1); S42Data c=S42_CACHE.get(key); if(c!=null) return c;
+        S42Data d=new S42Data(); S36Carrier m=s36Carrier(eps,s); d.m=m; d.z64=zero(64); d.id64=RationalMatrix.identity(64); d.id=RationalMatrix.identity(128);
+        RationalMatrix z=d.z64,i64=d.id64,mi=i64.scale(Rational.of(-1));
+        d.iC=s36Block(z,mi,i64,z); d.Jc=s36Block(i64,z,z,mi); d.IC=s36Block(m.I,z,z,m.I); d.chi=s36Mul(d.iC,d.IC).scale(Rational.of(-1));
+        d.Pp=d.id.add(d.chi).scale(Rational.of(1,2)); d.Pm=d.id.subtract(d.chi).scale(Rational.of(1,2));
+        for(int k=0;k<6;k++) d.PC[k]=s36Block(m.P[k],z,z,m.P[k]); d.Q=d.PC[0]; d.GC=s36Block(m.G,z,z,m.G); d.G6=s36Mul(d.GC,d.chi);
+        d.gens.addAll(m.D); d.gens.addAll(m.DB); d.gens.addAll(m.S); for(RationalMatrix x:d.gens) d.xc.add(s36Block(x,z,z,x));
+        d.kappa8=s28Diag(1,-1,-1,-1,-1,-1,-1,-1); d.kappa=s36Kron(RationalMatrix.identity(8),d.kappa8); d.kappaC=s36Block(d.kappa,z,z,d.kappa);
+        Rational[][] rn=s30Z(8,8); for(int c2=0;c2<8;c2++) { Rational[] p=s30Mul(m.mu,s30E(8,c2),s30E(8,4)); for(int i=0;i<8;i++) rn[i][c2]=p[i]; }
+        d.rn8=new RationalMatrix(rn); d.iPrime=s36Kron(RationalMatrix.identity(8),d.rn8).scale(Rational.of(-s)); d.Y=s36Mul(d.IC,d.Q);
+        S42_CACHE.put(key,d); return d;
+    }
+    /** Exact commutation test of two scaled integer matrices by sparse row products. */
+    private static boolean s42Commute(S41Sp a,S41Sp b) { int n=a.n; long[] acc=new long[n];
+        for(int i=0;i<n;i++) { Arrays.fill(acc,0L); for(int k:a.row[i]) { long x=a.a[i][k]; for(int j:b.row[k]) acc[j]+=x*b.a[k][j]; }
+            for(int k:b.row[i]) { long x=b.a[i][k]; for(int j:a.row[k]) acc[j]-=x*a.a[k][j]; } for(long v:acc) if(v!=0) return false; }
+        return true; }
+    private static S41Sp s42Sp(RationalMatrix x) { return new S41Sp(s41Long(x)); }
+    private static boolean s42AllCommute(List<RationalMatrix> a,List<RationalMatrix> b) { List<S41Sp> sb=new ArrayList<>(); for(RationalMatrix y:b) sb.add(s42Sp(y));
+        for(RationalMatrix x:a) { S41Sp sx=s42Sp(x); for(S41Sp y:sb) if(!s42Commute(sx,y)) return false; } return true; }
+    /** Left actions X_C E (Lie generators: chi_0(X)=0) and right actions J X_C E J of the compressed representation
+     * pi~ = pi_C E + chi_0 (1 - E). */
+    private static List<List<RationalMatrix>> s42Actions(S42Data d,RationalMatrix e) { List<RationalMatrix> l=new ArrayList<>(),r=new ArrayList<>();
+        for(RationalMatrix x:d.xc) { RationalMatrix a=s36Mul(x,e); l.add(a); r.add(s36Mul(s36Mul(d.Jc,a),d.Jc)); } return Arrays.asList(l,r); }
+    private static boolean s42OrderZero(S42Data d,RationalMatrix e) { List<List<RationalMatrix>> a=s42Actions(d,e); return s42AllCommute(a.get(0),a.get(1)); }
+    private static boolean s42IsCommutantProjection(S42Data d,RationalMatrix e) { return s36Mul(e,e).equals(e)&&e.transpose().equals(e)&&s42AllCommute(Collections.singletonList(e),d.xc); }
+    private static RationalMatrix s42Cplx(RationalMatrix x,RationalMatrix y) { return s36Block(x,y.scale(Rational.of(-1)),y,x); }
+    private static RationalMatrix s42Sigma(S42Data d,int s1,int s2) {
+        return s36Mul(d.Pp,d.PC[0].add(d.PC[3]).add(d.PC[4]).add(d.PC[5])).add(s36Mul(s1>0?d.Pp:d.Pm,d.PC[1])).add(s36Mul(s2>0?d.Pp:d.Pm,d.PC[2])); }
+    /** su(3)_n triple with nonzero cubic trace tr(L_n p_K s_a{s_b,s_c}) on the second slot (distinguishes K from its conjugate). */
+    private static int[] s42CubicTriple(S42Data d) { S36Carrier m=d.m; RationalMatrix lnK=s36Mul(m.ln,m.pk); int k=m.su3.size();
+        for(int a=0;a<k;a++) for(int b=0;b<k;b++) for(int c=b;c<k;c++) { RationalMatrix sb=m.su3.get(b),sc=m.su3.get(c);
+            Rational t=s36Tr(s36Mul(lnK,s36Mul(m.su3.get(a),s36Mul(sb,sc).add(s36Mul(sc,sb))))); if(t.signum()!=0) return new int[]{a,b,c}; }
+        return null; }
+    private static RationalMatrix s42CubicOp(S42Data d,int[] t) { RationalMatrix sa=d.m.S.get(t[0]),sb=d.m.S.get(t[1]),sc=d.m.S.get(t[2]); return s36Mul(sa,s36Mul(sb,sc).add(s36Mul(sc,sb))); }
+    /**
+     * T941 (Session 42). Derivation of the Session 41 polarisation axiom (P) from order zero on the canonical complexification.
+     * Setting: H = M_C = M (+) iM, J = complex conjugation (canonical), pi_C = complexified native action, chi_0 = the unique character.
+     * Ansatz C (compression): pi~ = pi_C E + chi_0 (1-E) with E an orthogonal projection in pi_C(A)' (pi_C and chi_0 are the only
+     * representations canonically available on M_C). Theorem (proved in the Session 42 report): on every non-trivial block, order zero
+     * forces E E' = E' E = 0 with E' = J E J (the products X_a X_b of block operators span the full block algebra, which is non-commutative);
+     * on the complex-type blocks B3,B4,B5 this leaves E in {P+, P-}, and containment of the native module (M,I) forces P+ (the cubic su(3)
+     * trace separates K from K-bar); on the real-type blocks B1,B2 (B_k = W (x) R^2, E = 1 (x) e) it forces e to be a projection onto an
+     * isotropic line of C^2, i.e. e in {P+, P-}. Hence order zero + containment derive (P) up to a Z2 x Z2 block choice on B1,B2; the four
+     * candidates are conjugate by the real orthogonal R_sigma = (octonion conjugation kappa on the flipped blocks), which lies in the real
+     * commutant of A and commutes with J, so they are isomorphic spectral data. Requiring that the canonical map x -> E(x (x) 1) be
+     * complex-linear from (M,I) (Ansatz L) selects E = P+ exactly: (P) = C + L. Among separable complex structures 1 (x) j on the second slot
+     * commuting with su(3)_n and agreeing with I on K, only s L_n and -s R_n exist; kappa exchanges them (kappa(xy) = kappa(y) kappa(x)).
+     * Input [eps, s]. Rows (8 columns):
+     * 0: [OZ(E_{++}), OZ(E_{+-}), OZ(E_{-+}), OZ(E_{--}), !OZ(full block B1), !OZ(real line e_0 on B1), !OZ(non-isotropic complex line
+     *    e_0 + 2i e_4 on B1), OZ(E with P- on B3)];
+     * 1: [flag(all candidates are projections in pi_C(A)'), flag(E E' = 0 off the singlet for the four E_sigma), number of E_sigma with
+     *    E(I_C - i) = 0, flag(only E_{++}), native cubic trace c = tr(I P_3 T), c(E_{++}) = tr(i E P_3 T_C), c(E with P- on B3),
+     *    flag(c(E_{++}) = c and c(P- on B3) = -c)];
+     * 2: [flag(kappa commutes with A, alpha, P_k), flag(kappa I kappa = I' = -s R_n), flag(I'^2 = -1, I' commutes with A),
+     *    flag(I' = I on B3+B4+B5), flag(I' = -I on B0+B1+B2), flag(kappa is an anti-automorphism of mu), flag(kappa is not an automorphism),
+     *    flag(composition norm: L_a^T L_b + L_b^T L_a = 2 delta_ab)];
+     * 3: [flag(R_sigma) for sigma = (+-), (-+), (--): orthogonal, commutes with J and pi_C(A), R E_{++} R^T = E_sigma, R chi R^T = chi on
+     *    unflipped and -chi on flipped blocks; eps, s, number of candidate projections tested (8), flag(E_{++} = P+ off the singlet), 0].
+     */
+    public static RationalMatrix polarisationDerivationCertificate(RationalVector in) {
+        if(in.dimension()!=2) throw MathFailure.invalid("Supply [eps, s]");
+        int eps=s36Sign(in.get(0),"eps"),s=s36Sign(in.get(1),"s"); S42Data d=s42Data(eps,s); S36Carrier m=d.m;
+        RationalMatrix one=d.id,notQ=one.subtract(d.Q);
+        RationalMatrix[] sig={s42Sigma(d,1,1),s42Sigma(d,1,-1),s42Sigma(d,-1,1),s42Sigma(d,-1,-1)};
+        RationalMatrix ppOff1=s36Mul(d.Pp,one.subtract(d.PC[1]));
+        RationalMatrix n1=ppOff1.add(d.PC[1]);
+        Rational[][] pe0=s30Z(8,8); pe0[0][0]=Rational.ONE; RationalMatrix lineR=s36Kron(m.pl,new RationalMatrix(pe0));
+        RationalMatrix n2=ppOff1.add(s36Block(lineR,d.z64,d.z64,lineR));
+        Rational[][] x8=s30Z(8,8),y8=s30Z(8,8); x8[0][0]=Rational.of(1,5); x8[4][4]=Rational.of(4,5); y8[4][0]=Rational.of(2,5); y8[0][4]=Rational.of(-2,5);
+        RationalMatrix n3=ppOff1.add(s42Cplx(s36Kron(m.pl,new RationalMatrix(x8)),s36Kron(m.pl,new RationalMatrix(y8))));
+        RationalMatrix n4=s36Mul(d.Pp,one.subtract(d.PC[3])).add(s36Mul(d.Pm,d.PC[3]));
+        List<RationalMatrix> all=new ArrayList<>(Arrays.asList(sig)); all.add(n1); all.add(n2); all.add(n3); all.add(n4);
+        boolean proj=true; for(RationalMatrix e:all) proj&=s42IsCommutantProjection(d,e);
+        boolean[] oz=new boolean[8]; for(int k=0;k<8;k++) oz[k]=s42OrderZero(d,all.get(k));
+        boolean eeZero=true; for(RationalMatrix e:sig) { RationalMatrix ep=s36Mul(s36Mul(d.Jc,e),d.Jc); eeZero&=s36Mul(s36Mul(e,ep),notQ).isZero()&&s36Mul(s36Mul(ep,e),notQ).isZero(); }
+        int lin=0; boolean onlyPP=true; RationalMatrix icMinusI=d.IC.subtract(d.iC);
+        for(int k=0;k<4;k++) { boolean l=s36Mul(sig[k],icMinusI).isZero(); if(l) lin++; if(l!=(k==0)) onlyPP=false; }
+        int[] t=s42CubicTriple(d); if(t==null) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"No su(3) triple with nonzero cubic trace");
+        RationalMatrix T=s42CubicOp(d,t),TC=s36Block(T,d.z64,d.z64,T);
+        Rational cNat=s36Tr(s36Mul(m.I,s36Mul(m.P[3],T))),cPP=s36Tr(s36Mul(d.iC,s36Mul(sig[0],s36Mul(d.PC[3],TC)))),cN4=s36Tr(s36Mul(d.iC,s36Mul(n4,s36Mul(d.PC[3],TC))));
+        boolean cubicOk=cNat.signum()!=0&&cPP.equals(cNat)&&cN4.equals(cNat.negate());
+        // octonion conjugation kappa and the right complex structure I' = -s R_n
+        List<RationalMatrix> natA=new ArrayList<>(d.gens); natA.add(m.G); for(RationalMatrix pk:m.P) natA.add(pk);
+        boolean kComm=s36AllComm(Collections.singletonList(d.kappa),natA);
+        boolean kI=s36Mul(s36Mul(d.kappa,m.I),d.kappa).equals(d.iPrime);
+        boolean ip=s36Mul(d.iPrime,d.iPrime).equals(d.id64.scale(Rational.of(-1)))&&s36AllComm(Collections.singletonList(d.iPrime),d.gens);
+        RationalMatrix kBlocks=m.P[3].add(m.P[4]).add(m.P[5]),sBlocks=m.P[0].add(m.P[1]).add(m.P[2]);
+        boolean ipK=s36Mul(d.iPrime,kBlocks).equals(s36Mul(m.I,kBlocks)),ipS=s36Mul(d.iPrime,sBlocks).equals(s36Mul(m.I,sBlocks).scale(Rational.of(-1)));
+        boolean anti=true,auto=true;
+        for(int a=0;a<8;a++) for(int b=0;b<8;b++) { Rational[] ab=s30Mul(m.mu,s30E(8,a),s30E(8,b)),ka=s30Apply(d.kappa8,s30E(8,a)),kb=s30Apply(d.kappa8,s30E(8,b));
+            Rational[] kab=s30Apply(d.kappa8,ab); anti&=Arrays.equals(kab,s30Mul(m.mu,kb,ka)); auto&=Arrays.equals(kab,s30Mul(m.mu,ka,kb)); }
+        boolean norm=true; for(int a=0;a<8;a++) for(int b=0;b<8;b++) { RationalMatrix la=s30LeftMult(m.mu,s30E(8,a)),lb=s30LeftMult(m.mu,s30E(8,b));
+            RationalMatrix g=s36Mul(la.transpose(),lb).add(s36Mul(lb.transpose(),la)); norm&=g.equals(a==b?RationalMatrix.identity(8).scale(Rational.of(2)):zero(8)); }
+        // R_sigma: kappa on the flipped real-type blocks
+        Rational[] rs=new Rational[3]; int[][] flips={{1,-1},{-1,1},{-1,-1}};
+        for(int q=0;q<3;q++) { RationalMatrix R=d.PC[0].add(d.PC[3]).add(d.PC[4]).add(d.PC[5]),flipped=zero(128);
+            if(flips[q][0]>0) R=R.add(d.PC[1]); else { R=R.add(s36Mul(d.kappaC,d.PC[1])); flipped=flipped.add(d.PC[1]); }
+            if(flips[q][1]>0) R=R.add(d.PC[2]); else { R=R.add(s36Mul(d.kappaC,d.PC[2])); flipped=flipped.add(d.PC[2]); }
+            boolean ok=s36Mul(R,R.transpose()).equals(d.id)&&s36Mul(R,d.Jc).equals(s36Mul(d.Jc,R))&&s42AllCommute(Collections.singletonList(R),d.xc)
+                &&s36Mul(s36Mul(R,sig[0]),R.transpose()).equals(sig[q+1])&&s36Mul(s36Mul(R,d.chi),R.transpose()).equals(s36Mul(d.chi,d.id.subtract(flipped.scale(Rational.of(2)))));
+            rs[q]=flag(ok); }
+        boolean ppOff=sig[0].subtract(s36Mul(d.Pp,d.Q)).equals(s36Mul(d.Pp,notQ));
+        return new RationalMatrix(new Rational[][]{
+            {flag(oz[0]),flag(oz[1]),flag(oz[2]),flag(oz[3]),flag(!oz[4]),flag(!oz[5]),flag(!oz[6]),flag(oz[7])},
+            {flag(proj),flag(eeZero),Rational.of(lin),flag(onlyPP),cNat,cPP,cN4,flag(cubicOk)},
+            {flag(kComm),flag(kI),flag(ip),flag(ipK),flag(ipS),flag(anti),flag(!auto),flag(norm)},
+            {rs[0],rs[1],rs[2],Rational.of(eps),Rational.of(s),Rational.of(all.size()),flag(ppOff),Rational.ZERO}});
+    }
+    /**
+     * T942 (Session 42). Order-zero enlargements of the literal carrier. The irreducible *-representations of the represented algebra
+     * are derived from the carrier: six blocks of complex dimension d_k = tr_C P_k; blocks with a kappa witness (kappa commutes with A and
+     * anticommutes with I on the block) are self-conjugate, blocks with a nonzero cubic su(3) trace are of complex type and contribute
+     * U_k and its conjugate. With the containment (M,I) in the left module, {@link mathematics.representation.FiniteDiracModuli#orderZeroEnlargements}
+     * classifies every order-zero real-structure bimodule of complex dimension <= maxDim. The 62-dimensional complement of the singlet
+     * multiplicity space K00 inside the polarised double is checked directly: it is a sub-bimodule invariant under J and Gamma, its KO-6
+     * moduli are the chi-even orbits not touching Q, and its gauge-invariant moduli vanish (the Session 41 gauge-invariant line is
+     * supported on K00).
+     * Input [eps, s, maxDim] (62 <= maxDim <= 96). Row 0: [#solutions, minimal dim, m00 at the minimum, #solutions of dim 64, m00 at 64,
+     * flag(KO6-feasible at 64), flag(KO6-feasible at the minimum), maxDim]. Row 1: [complex block dims d_0..d_5, #self-conjugate
+     * blocks, #irreducibles]. Row 2: [flag(sub-bimodule: Q commutes with left, right, J, Gamma), KO6 moduli of the polarised double
+     * (Session 41), chi-even orbits touching Q, touching chi-odd orbits, KO6 moduli of the 62-dim complement, gauge-invariant KO6 moduli
+     * of the complement, flag(all witnesses found), 0]. Rows 3..: solutions [dim, m00, max multiplicity, #occupied orbits, KO6-feasible,
+     * some multiplicity >= 2, 0, 0].
+     */
+    public static RationalMatrix orderZeroEnlargementCertificate(RationalVector in) {
+        if(in.dimension()!=3) throw MathFailure.invalid("Supply [eps, s, maxDim]");
+        int eps=s36Sign(in.get(0),"eps"),s=s36Sign(in.get(1),"s");
+        if(!in.get(2).denominator().equals(java.math.BigInteger.ONE)) throw MathFailure.invalid("maxDim must be an integer");
+        int maxDim=in.get(2).numerator().intValue(); if(maxDim<62||maxDim>96) throw MathFailure.invalid("maxDim in 62..96");
+        S42Data d=s42Data(eps,s); S36Carrier m=d.m;
+        int[] dk=new int[6]; boolean[] selfConj=new boolean[6]; boolean witnesses=true; int[] t=s42CubicTriple(d); RationalMatrix T=t==null?null:s42CubicOp(d,t);
+        for(int k=0;k<6;k++) { Rational dc=s36TrC(m.P[k]); dk[k]=dc.numerator().intValue();
+            RationalMatrix kP=s36Mul(d.kappa,m.P[k]); boolean kw=s36Mul(kP,m.I).equals(s36Mul(m.I,kP).scale(Rational.of(-1)))&&s36AllComm(Collections.singletonList(kP),d.gens);
+            boolean cw=T!=null&&s36Tr(s36Mul(m.I,s36Mul(m.P[k],T))).signum()!=0; selfConj[k]=kw; if(kw==cw) witnesses=false; }
+        List<Integer> dims=new ArrayList<>(),conj=new ArrayList<>(),req=new ArrayList<>();
+        for(int k=0;k<6;k++) { int idx=dims.size(); if(selfConj[k]) { dims.add(dk[k]); conj.add(idx); req.add(1); } else { dims.add(dk[k]); dims.add(dk[k]); conj.add(idx+1); conj.add(idx); req.add(1); req.add(0); } }
+        int r=dims.size(); int[] da=new int[r],ca=new int[r],ra=new int[r]; for(int i=0;i<r;i++) { da[i]=dims.get(i); ca[i]=conj.get(i); ra[i]=req.get(i); }
+        if(da[0]!=1||!selfConj[0]) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Block 0 is not the self-conjugate character");
+        List<int[]> sol=mathematics.representation.FiniteDiracModuli.orderZeroEnlargements(da,ca,ra,maxDim);
+        int minDim=sol.isEmpty()?-1:sol.get(0)[0],mMin=sol.isEmpty()?-1:sol.get(0)[1],n64=0,m64=-1; boolean ko64=false,koMin=!sol.isEmpty()&&sol.get(0)[4]==1;
+        for(int[] x:sol) if(x[0]==64) { n64++; m64=x[1]; ko64=x[4]==1; }
+        // the 62-dimensional complement inside the KO-6 polarised double
+        List<List<RationalMatrix>> act=s42Actions(d,d.Pp); List<RationalMatrix> sym=new ArrayList<>(act.get(0)); sym.addAll(act.get(1)); sym.add(d.Jc); sym.add(d.G6);
+        boolean sub=s42AllCommute(Collections.singletonList(d.Q),sym);
+        int[][] sJ=s41Signed(d.Jc),sG=s41Signed(d.G6),sI=s41Signed(d.iC),sChi=s41Signed(d.chi); int n=128;
+        Set<Integer> qset=new HashSet<>(); for(int i=0;i<n;i++) if(d.Q.get(i,i).equals(Rational.ONE)) qset.add(i);
+        List<int[][]> base=new ArrayList<>(Arrays.asList(s41TransposeUnits(n),s41ConjUnits(sI,1),s41ConjUnits(sG,-1),s41ConjUnits(sJ,1)));
+        List<int[][]> opsC=new ArrayList<>(base); opsC.add(s41ConjUnits(sChi,1)); List<int[][]> comm=s41OrbitBasis(n,opsC);
+        List<int[][]> opsA=new ArrayList<>(base); opsA.add(s41ConjUnits(sChi,-1)); List<int[][]> anti=s41OrbitBasis(n,opsA);
+        int commTouch=0,antiTouch=0; for(int[][] o:comm) { boolean tq=false; for(int u:o[0]) tq|=qset.contains(u/n)||qset.contains(u%n); if(tq) commTouch++; }
+        for(int[][] o:anti) { boolean tq=true; for(int u:o[0]) tq&=qset.contains(u/n)||qset.contains(u%n); if(tq) antiTouch++; }
+        S41Result full=s41Polarised(eps,s,6); int mod64=full.rows[1][7].numerator().intValue();
+        boolean invOnEdge=full.rows[2][1].equals(Rational.ONE); int mod62=mod64>=0?comm.size()-commTouch:-1; int gi62=invOnEdge?0:-1;
+        List<Rational[]> rows=new ArrayList<>();
+        rows.add(new Rational[]{Rational.of(sol.size()),Rational.of(minDim),Rational.of(mMin),Rational.of(n64),Rational.of(m64),flag(ko64),flag(koMin),Rational.of(maxDim)});
+        int nsc=0; for(boolean b:selfConj) if(b) nsc++;
+        rows.add(new Rational[]{Rational.of(dk[0]),Rational.of(dk[1]),Rational.of(dk[2]),Rational.of(dk[3]),Rational.of(dk[4]),Rational.of(dk[5]),Rational.of(nsc),Rational.of(r)});
+        rows.add(new Rational[]{flag(sub),Rational.of(mod64),Rational.of(commTouch),Rational.of(antiTouch),Rational.of(mod62),Rational.of(gi62),flag(witnesses),Rational.ZERO});
+        for(int[] x:sol) rows.add(new Rational[]{Rational.of(x[0]),Rational.of(x[1]),Rational.of(x[2]),Rational.of(x[3]),Rational.of(x[4]),Rational.of(x[5]),Rational.ZERO,Rational.ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    /**
+     * T943/T944/T945/T947/T963 (Session 42). Reduction of the residual singlet U(1) by the native unit and the classification of the
+     * natural KO-6 Dirac operator. u0 = e_0 (x) e_0 is the unit of the soldered product in each slot; it lies in the singlet block B0 and is
+     * J-real; w0 = I u0 = s e_0 (x) e_4. The residual generator Y = I_C Q acts on K00 = B0 (x) C by the rotation of the real plane
+     * span(u0, w0); Y u0 = s w0 is nonzero and orthogonal to u0, so exp(theta Y) fixes u0 only for theta in 2 pi Z: the stabiliser of the
+     * unit in U(1)_Y is trivial (Theorem T943). The gauge-invariant KO-6 line of Session 41 is spanned by D_re = (u0 u0^T - w0 w0^T)_C and
+     * D_im = (u0 w0^T + w0 u0^T)_C; exp(theta Y) rotates (D_re, D_im) with weight 2. Consequences (T944): invariant D under a closed subgroup
+     * H of U(1)_Y is nonzero iff H is contained in {+-1}; the unit reduction gives H = 1 (so the natural moduli are the canonically framed
+     * plane t = a + ib), the integral lattice Z^64 alone gives H = Z_4 (rotation by pi/2 is integral) and forbids D (T963); kappa-reality
+     * (kappa_C D kappa_C = D) selects D_re up to scale. Spectral functionals see only |t| (D_t^2 = |t|^2 Q), so no phase or scale is
+     * selected by them (T947). T945: dimension of A-invariant symmetric forms on M and of those also I-hermitian.
+     * Input [eps, s]. Rows (8 columns):
+     * 0: [flag(mu unital with unit e_0), flag(u0 in B0), flag(I u0 = s e_0 (x) e_4), flag(Y^T = -Y, Y^2 = -Q), flag(Y u0 != 0, <u0,Y u0> = 0),
+     *    flag(g = 1 - Q + (3/5)Q + (4/5)Y commutes with pi~, J pi~ J^-1, J, Gamma), flag(g u0 != u0), flag(g orthogonal)];
+     * 1: [flag(D_re gauge-invariant KO-6 Dirac), flag(D_im likewise), flag(Session 41 basis in span(D_re, D_im)),
+     *    flag(g D_re g^T = (c^2-s^2) D_re + sigma 2cs D_im), sigma, flag(D_re^2 = Q), flag(kappa_C D_re kappa_C = D_re),
+     *    flag(kappa_C D_im kappa_C = -D_im)];
+     * 2: [flag(g4 = 1 - Q + Y integral orthogonal residual symmetry), flag(g4 D_re g4^T = -D_re), flag(g4^2 = 1 - 2Q),
+     *    flag(tr D^2, tr D^4 equal for D_re, D_im and g D_re g^T), tr(D_re^2), tr(D_re^4), 0, 0];
+     * 3: [dim symmetric A-invariant forms on M, with I-invariance added, dim skew commutant of A, total real commutant, eps, s, 0, 0].
+     */
+    public static RationalMatrix singletPhaseReductionCertificate(RationalVector in) {
+        if(in.dimension()!=2) throw MathFailure.invalid("Supply [eps, s]");
+        int eps=s36Sign(in.get(0),"eps"),s=s36Sign(in.get(1),"s"); S42Data d=s42Data(eps,s); S36Carrier m=d.m; int n=128;
+        boolean unital=true; for(int b=0;b<8;b++) unital&=Arrays.equals(s30Mul(m.mu,s30E(8,0),s30E(8,b)),s30E(8,b))&&Arrays.equals(s30Mul(m.mu,s30E(8,b),s30E(8,0)),s30E(8,b));
+        Rational[] u64=s30E(64,0),w64=s30E(64,4); boolean inB0=Arrays.equals(s30Apply(m.P[0],u64),u64);
+        boolean iu=Arrays.equals(s30Apply(m.I,u64),s30Apply(d.id64.scale(Rational.of(s)),w64));
+        boolean yOk=d.Y.transpose().equals(d.Y.scale(Rational.of(-1)))&&s36Mul(d.Y,d.Y).equals(d.Q.scale(Rational.of(-1)));
+        Rational[] u=s30E(n,0),yu=s30Apply(d.Y,u); Rational dot=Rational.ZERO; boolean nz=false; for(int i=0;i<n;i++) { dot=dot.add(u[i].multiply(yu[i])); nz|=yu[i].signum()!=0; }
+        Rational c=Rational.of(3,5),sn=Rational.of(4,5); RationalMatrix g=d.id.subtract(d.Q).add(d.Q.scale(c)).add(d.Y.scale(sn));
+        List<List<RationalMatrix>> act=s42Actions(d,d.Pp); List<RationalMatrix> sym=new ArrayList<>(act.get(0)); sym.addAll(act.get(1)); sym.add(d.Jc); sym.add(d.G6);
+        boolean gSym=s42AllCommute(Collections.singletonList(g),sym),gMoves=!Arrays.equals(s30Apply(g,u),u),gOrth=s36Mul(g,g.transpose()).equals(d.id);
+        Rational[][] re=s30Z(64,64),im=s30Z(64,64); re[0][0]=Rational.ONE; re[4][4]=Rational.of(-1); im[0][4]=Rational.ONE; im[4][0]=Rational.ONE;
+        RationalMatrix dre=s36Block(new RationalMatrix(re),d.z64,d.z64,new RationalMatrix(re)),dim=s36Block(new RationalMatrix(im),d.z64,d.z64,new RationalMatrix(im));
+        boolean reOk=s42GaugeInvariantKo6(d,dre,act),imOk=s42GaugeInvariantKo6(d,dim,act);
+        RationalMatrix maj=s41Polarised(eps,s,6).majorana; boolean span=false;
+        if(maj!=null) { Rational a=s36Tr(s36Mul(maj,dre)).divide(s36Tr(s36Mul(dre,dre))),b=s36Tr(s36Mul(maj,dim)).divide(s36Tr(s36Mul(dim,dim))); span=maj.equals(dre.scale(a).add(dim.scale(b))); }
+        RationalMatrix rot=s36Mul(s36Mul(g,dre),g.transpose()); Rational c2=c.multiply(c).subtract(sn.multiply(sn)),s2=c.multiply(sn).multiply(Rational.of(2)); int sigma=0;
+        if(rot.equals(dre.scale(c2).add(dim.scale(s2)))) sigma=1; else if(rot.equals(dre.scale(c2).subtract(dim.scale(s2)))) sigma=-1;
+        boolean sq=s36Mul(dre,dre).equals(d.Q),kre=s36Mul(s36Mul(d.kappaC,dre),d.kappaC).equals(dre),kim=s36Mul(s36Mul(d.kappaC,dim),d.kappaC).equals(dim.scale(Rational.of(-1)));
+        RationalMatrix g4=d.id.subtract(d.Q).add(d.Y); boolean integral=true; for(int i=0;i<n;i++) for(int j=0;j<n;j++) integral&=g4.get(i,j).denominator().equals(java.math.BigInteger.ONE);
+        boolean g4Sym=integral&&s36Mul(g4,g4.transpose()).equals(d.id)&&s42AllCommute(Collections.singletonList(g4),sym);
+        boolean g4Flip=s36Mul(s36Mul(g4,dre),g4.transpose()).equals(dre.scale(Rational.of(-1))),g4Sq=s36Mul(g4,g4).equals(d.id.subtract(d.Q.scale(Rational.of(2))));
+        RationalMatrix re2=s36Mul(dre,dre),im2=s36Mul(dim,dim),ro2=s36Mul(rot,rot); Rational t2=s36Tr(re2),t4=s36Tr(s36Mul(re2,re2));
+        boolean spec=t2.equals(s36Tr(im2))&&t2.equals(s36Tr(ro2))&&t4.equals(s36Tr(s36Mul(im2,im2)))&&t4.equals(s36Tr(s36Mul(ro2,ro2)));
+        int symA=mathematics.representation.FiniteDiracModuli.symmetricCommutantDimension(d.gens);
+        List<RationalMatrix> withI=new ArrayList<>(d.gens); withI.add(m.I); int symAI=mathematics.representation.FiniteDiracModuli.symmetricCommutantDimension(withI);
+        int skewA=mathematics.representation.FiniteDiracModuli.skewCommutantDimensionOf(d.gens);
+        return new RationalMatrix(new Rational[][]{
+            {flag(unital),flag(inB0),flag(iu),flag(yOk),flag(nz&&dot.signum()==0),flag(gSym),flag(gMoves),flag(gOrth)},
+            {flag(reOk),flag(imOk),flag(span),flag(sigma!=0),Rational.of(sigma),flag(sq),flag(kre),flag(kim)},
+            {flag(g4Sym),flag(g4Flip),flag(g4Sq),flag(spec),t2,t4,Rational.ZERO,Rational.ZERO},
+            {Rational.of(symA),Rational.of(symAI),Rational.of(skewA),Rational.of(symA+skewA),Rational.of(eps),Rational.of(s),Rational.ZERO,Rational.ZERO}});
+    }
+    /** Self-adjoint, complex-linear, J-even, Gamma-odd (KO-6), first order on all generator pairs and gauge invariant ([D, X_C] = 0). */
+    private static boolean s42GaugeInvariantKo6(S42Data d,RationalMatrix D,List<List<RationalMatrix>> act) {
+        if(!D.transpose().equals(D)||!s36Comm(D,d.iC)||!s36Comm(D,d.Jc)||!s36Mul(D,d.G6).equals(s36Mul(d.G6,D).scale(Rational.of(-1)))) return false;
+        if(!s42AllCommute(Collections.singletonList(D),d.xc)) return false;
+        for(RationalMatrix a:act.get(0)) { RationalMatrix c1=s36Mul(D,a).subtract(s36Mul(a,D)); if(c1.isZero()) continue; if(!s42AllCommute(Collections.singletonList(c1),act.get(1))) return false; }
+        return true;
+    }
 }

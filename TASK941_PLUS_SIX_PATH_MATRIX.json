@@ -1,0 +1,132 @@
+{
+  "session": 42,
+  "date": "2026-12-12",
+  "input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "input_tree": "a69f9ac3f3b84925f325252bfe73e93a9dfd6e56",
+  "parent": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session41 source delta fully committed in 2e17be8 (33 files byte-identical to the Session41 working tree); Session42 changes made on top and committed locally; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T969",
+  "paths": [
+    {
+      "path": "P1",
+      "name": "CDT–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T925.D",
+        "T925.D-UD",
+        "T926",
+        "T929",
+        "T935",
+        "T936",
+        "T940",
+        "T941",
+        "T942",
+        "T943",
+        "T944",
+        "T945",
+        "T946",
+        "T947",
+        "T963"
+      ],
+      "concrete_progress": "Literal-carrier grading classification (scoped no-go), abstract central-grading theorem, complete unordered-double Dirac (supplied), cubic-invariant selector no-go, oriented Whitney assembly.",
+      "remaining": "derive category C and L from CDT refinement/time orientation; native scale; refinement-compatible metric; Clifford module.",
+      "gate_passes": 0,
+      "prior_concrete_progress_session40": "Literal-carrier grading classification (scoped no-go), abstract central-grading theorem, complete unordered-double Dirac (supplied), cubic-invariant selector no-go, oriented Whitney assembly.",
+      "session41_progress": "Session41: conditional native multiplicity (K00 = C^2) and derived noncentral grading under axiom (P); exact moduli for four native KO candidates; KO6 unique gauge-invariant singlet line; no natural D (U(1)_Y); multi-factor unordered double classified, native transfer obstructed.",
+      "session42_progress": "Session42: (P) derived from order zero + containment within compression category C up to kappa-conjugate Z2xZ2 (L selects P+); polarised double not minimal (62-dim K00 complement) but unique minimal with nonzero gauge-invariant D; native unit trivialises U(1)_Y stabiliser; natural D = a D_re with unit+kappa; scale unselected; lattice alone gives Z4 and forbids D."
+    },
+    {
+      "path": "P2",
+      "name": "CST–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T930",
+        "T931",
+        "T939",
+        "T948",
+        "T949"
+      ],
+      "concrete_progress": "Correct Spin covering model; lift-sign dependence; orientation sector exchange preserved.",
+      "remaining": "Native edge transports/spin connection on CST data; mass/index transport.",
+      "gate_passes": 0,
+      "prior_concrete_progress_session40": "Correct Spin covering model; lift-sign dependence; orientation sector exchange preserved.",
+      "session41_progress": "Session41: T935 is a finite algebraic statement on the DA/O carrier only; no causal-set input used; not promoted.",
+      "session42_progress": "Session42: CST Z2 spin structures shown to be supplied (Hasse parity not refinement-invariant); finite index = tr Gamma = 0 on the DA/O carrier."
+    },
+    {
+      "path": "P3",
+      "name": "CFS–DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T927",
+        "T937",
+        "T950",
+        "T951"
+      ],
+      "concrete_progress": "Casimir minimiser tie computed from generators (no unique selector); complex cubic trace computed.",
+      "remaining": "CFS-native variational selector; local anomaly cohomology.",
+      "gate_passes": 0,
+      "prior_concrete_progress_session40": "Casimir minimiser tie computed from generators (no unique selector); complex cubic trace computed.",
+      "session41_progress": "Session41: T935 finite algebraic statement only; no CFS minimiser constructed; not promoted.",
+      "session42_progress": "Session42: su(2) H^{1,4}_{w=0,N=0} = 0 exactly; CFS functionals cannot select phase/scale on the K00 line (scoped)."
+    },
+    {
+      "path": "P4",
+      "name": "CDT–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T928",
+        "T938",
+        "T952",
+        "T953",
+        "T954"
+      ],
+      "concrete_progress": "J_q real structures and KO-6 grading exist on the regular module but order zero fails (scoped no-go).",
+      "remaining": "Module category admitting a commuting opposite action; finite Dirac.",
+      "gate_passes": 0,
+      "prior_concrete_progress_session40": "J_q real structures and KO-6 grading exist on the regular module but order zero fails (scoped no-go).",
+      "session41_progress": "Session41: T938 Two-Tier regular bimodule commutant 2, left-only 16, order-zero obstruction 128 > 16 for every J.",
+      "session42_progress": "Session42: Dixon envelope M16(C); envelope-category order-zero modules = multiples of 8 regular copies; multiplicative domains S_u."
+    },
+    {
+      "path": "P5",
+      "name": "CST–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T930",
+        "T938",
+        "T953",
+        "T955",
+        "T956"
+      ],
+      "concrete_progress": "No new transfer; Spin covering model available as a comparison tool only.",
+      "remaining": "Geometric reflection-to-Dixon map; module transfer.",
+      "gate_passes": 0,
+      "prior_concrete_progress_session40": "No new transfer; Spin covering model available as a comparison tool only.",
+      "session41_progress": "Session41: T938 Dixon regular module order-zero obstruction (64 > 8) applies algebraically; not promoted.",
+      "session42_progress": "Session42: incidence-algebra homomorphisms reach only associative subalgebras of T (scoped no-go for faithful realisation)."
+    },
+    {
+      "path": "P6",
+      "name": "CFS–Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T928",
+        "T938",
+        "T953",
+        "T957",
+        "T958"
+      ],
+      "concrete_progress": "Order-zero obstruction for J_q applies to any CFS route through the left regular module.",
+      "remaining": "CFS selector; mirror equivalence beyond the nuclear module.",
+      "gate_passes": 0,
+      "prior_concrete_progress_session40": "Order-zero obstruction for J_q applies to any CFS route through the left regular module.",
+      "session41_progress": "Session41: T938 obstruction applies algebraically; not promoted.",
+      "session42_progress": "Session42: mirror degeneracy of the causal action under complex conjugation (scoped); envelope category from T952 available for projector modules."
+    }
+  ]
+}

@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION41_T935_PLUS_ON_COMMITTED_CAMPAIGN34_HEAD",
+  "current_phase": "SESSION42_T941_PLUS_ON_2E17BE8",
   "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
-  "current_task_id": "T935 (primary), T936, T938; T941 opened",
-  "current_task_status": "T935 PROVEN_UNDER_ASSUMPTIONS (axiom P: polarised double, K00=C^2, moduli 544/544/542/544, KO6 gauge-invariant 2) + NO_GO_SCOPED natural D; T936 PROVEN supplied family + NO_GO_SCOPED native transfer; T938 NO_GO_SCOPED order zero for every J, commutant 2; Campaign34 16 FALSIFIED as labelled",
-  "last_completed_action_id": "Session41 T935+; no whole task promoted to physical completion",
-  "last_source_change": "seven operations (polarised-doubling-certificate, polarised-majorana-dirac, unordered-double-multi-factor-dirac, monomial-commutant-dimensions, left-action-span-dimension, left-commutant-dimension, left-order-zero-obstructed); catalog/coverage/probe regenerated (3594 ops/142 builders)",
-  "last_successful_test": "Final (2c6cc77 + Session41): Maven offline clean verify 1995 tests/274 suites, 0 failures/errors/skips, exit 0; Python 483 OK, exit 0; sync/coverage/probe/fixtures --check and git diff --check exit 0. Exact-HEAD baseline: Maven 1988/273 exit 0; Python 477 with 1 failure (stale probe), exit 1; probe --check exit 1.",
+  "current_task_id": "T941-T968",
+  "current_task_status": "T941 (P) derived in category C up to kappa-conjugate Z2xZ2 (L selects P+); T942 enlargements classified (min 62; 64 unique with multiplicity); T943 unit trivialises U(1)_Y stabiliser; T944 D = a D_re (unit+kappa), scale unselected; T963 lattice Z4 forbids D; T948 CST spin structures supplied; T951 su(2) sector 0; T952/T953 Dixon envelope M16(C), min order-zero 8 regular copies; others OPEN/scoped",
+  "last_completed_action_id": "Session42 T941+; no physical promotion",
+  "last_source_change": "six operations (polarisation-derivation-certificate, order-zero-enlargement-certificate, order-zero-enlargement-classification, singlet-phase-reduction-certificate, dixon-envelope-order-zero-certificate, cst-spin-cocycle-certificate); catalog 3600 ops/142 builders",
+  "last_successful_test": "Maven 2002 tests/275 suites 0F/0E/0S BUILD SUCCESS; Python 492 OK (baseline 2e17be8: 1995/274, 483 OK); CI_NOT_RUN",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T941",
-  "current_input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "next_task_id": "T969",
+  "current_input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -821,5 +821,23 @@
     "gates_passed": "0/36",
     "report": "SESSION41_REPORT_T935_PLUS.md",
     "verification": "TASK935_PLUS_VERIFICATION_SUMMARY.json"
+  },
+  "session41_current_fields_historical": {
+    "current_phase": "SESSION41_T935_PLUS_ON_COMMITTED_CAMPAIGN34_HEAD",
+    "current_path": "SIX_INDEPENDENT_FOUNDATION_ALGEBRA_PATHS",
+    "current_task_id": "T935 (primary), T936, T938; T941 opened",
+    "current_task_status": "T935 PROVEN_UNDER_ASSUMPTIONS (axiom P: polarised double, K00=C^2, moduli 544/544/542/544, KO6 gauge-invariant 2) + NO_GO_SCOPED natural D; T936 PROVEN supplied family + NO_GO_SCOPED native transfer; T938 NO_GO_SCOPED order zero for every J, commutant 2; Campaign34 16 FALSIFIED as labelled",
+    "last_completed_action_id": "Session41 T935+; no whole task promoted to physical completion",
+    "last_source_change": "seven operations (polarised-doubling-certificate, polarised-majorana-dirac, unordered-double-multi-factor-dirac, monomial-commutant-dimensions, left-action-span-dimension, left-commutant-dimension, left-order-zero-obstructed); catalog/coverage/probe regenerated (3594 ops/142 builders)",
+    "last_successful_test": "Final (2c6cc77 + Session41): Maven offline clean verify 1995 tests/274 suites, 0 failures/errors/skips, exit 0; Python 483 OK, exit 0; sync/coverage/probe/fixtures --check and git diff --check exit 0. Exact-HEAD baseline: Maven 1988/273 exit 0; Python 477 with 1 failure (stale probe), exit 1; probe --check exit 1.",
+    "next_task_id": "T941",
+    "current_input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3"
+  },
+  "session42_update": {
+    "SM": "NOT_DERIVED",
+    "six_paths": "OPEN",
+    "gates_passed": "0/36",
+    "report": "SESSION42_REPORT_T941_PLUS.md",
+    "verification": "TASK941_PLUS_VERIFICATION_SUMMARY.json"
   }
 }

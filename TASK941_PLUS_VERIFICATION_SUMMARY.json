@@ -1,0 +1,87 @@
+{
+  "session": 42,
+  "input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "branch_head_recheck": {
+    "sha": "2e17be8316a2147685eba080379a48ac37a4fc15",
+    "utc": "2026-12-12T10:03:49Z",
+    "unchanged": true
+  },
+  "environment": {
+    "java": "Temurin 17.0.21.1",
+    "maven": "3.9.11",
+    "python": "3.14.4",
+    "os": "Linux 6.12.119-fly x86_64",
+    "maven_command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+    "python_command": "python3 -m unittest discover -s tools -p \"test_*.py\""
+  },
+  "exact_head_baseline": {
+    "checkout": "separate clean worktree /tmp/s42/base at 2e17be8",
+    "maven": {
+      "suites": 274,
+      "tests": 1995,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exit": 0,
+      "result": "BUILD SUCCESS",
+      "start": "2026-12-12T09:25:05Z",
+      "end": "2026-12-12T10:36:07Z"
+    },
+    "python": {
+      "tests": 483,
+      "failures": 0,
+      "errors": 0,
+      "result": "OK",
+      "exit": 0,
+      "start": "2026-12-12T10:36Z",
+      "end": "2026-12-12T10:59Z",
+      "seconds": 1405.052
+    }
+  },
+  "final": {
+    "tree": "/tmp/s42/apf = 2e17be8 + Session42 working tree (Java/test/tools/catalog sha256-verified unchanged after the run; only docs/JSON written afterwards)",
+    "maven": {
+      "suites": 275,
+      "tests": 2002,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exit": 0,
+      "result": "BUILD SUCCESS",
+      "start": "2026-12-12T09:57:27Z",
+      "end": "2026-12-12T10:47:22Z"
+    },
+    "python": {
+      "tests": 492,
+      "failures": 0,
+      "errors": 0,
+      "result": "OK",
+      "exit": 0,
+      "start": "2026-12-12T10:48:14Z",
+      "end": "2026-12-12T11:11:10Z",
+      "seconds": 1374.421
+    },
+    "checks": [
+      "python3 tools/sync_native_catalog.py --check => exit 0 | 3600 operations, 142 builders",
+      "python3 tools/coverage.py --check => exit 0 | 4149 scoped concepts, 199 domain descriptors, 9 extension proposals",
+      "python3 tools/continuation_native_probe.py --check => exit 0 | 63 exact outputs",
+      "python3 tools/generate_reference_fixtures.py --check => exit 0 | 104 independent reference cases",
+      "git diff --check => exit 0"
+    ]
+  },
+  "deltas": {
+    "junit_tests": 7,
+    "junit_suites": 1,
+    "python_tests": 9,
+    "operations": 6,
+    "builders": 0
+  },
+  "targeted_runs": [
+    "mvn -o -B -f groupimp/pom.xml -Dtest=Task941PlusSession42Test test => 7/7 pass (47.6 s)",
+    "python3 -m unittest tools/test_task941_plus_independent.py => 9 OK"
+  ],
+  "ci": "CI_NOT_RUN (TASK941_PLUS_CI_EVIDENCE.json)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36"
+}

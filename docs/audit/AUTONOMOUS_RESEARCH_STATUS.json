@@ -1,15 +1,15 @@
 {
-  "session": 41,
-  "task_range": "T935 (primary), T936, T938; T941 opened",
-  "last_completed_task": "Session41 scoped subresults; no whole task physically complete",
-  "next_task": "T941",
-  "input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "session": 42,
+  "task_range": "T941-T968",
+  "last_completed_task": "Session42 scoped results; no physical completion",
+  "next_task": "T969",
+  "input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
   "provenance_correction_session37": "Executed on b17c5c0; output now committed in f71d2e8,tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37,Git2026-12-11T15:22:23Z=17:22:23+02:00. The source table time is the different parent. Preserve historical execution wording; do not reapply.",
   "branch": "ccdr-derivation-audit",
-  "committed_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
-  "working_tree": "intentional uncommitted Session41 changes; clean separate exact-HEAD baseline; no history writes",
-  "ci": "NOT_RUN: zero runs/check-runs/statuses for 2c6cc77; no workflow files; branch unprotected",
-  "verification": "TASK935_PLUS_VERIFICATION_SUMMARY.json",
+  "committed_head": "Session42 local commit on top of 2e17be8316a2147685eba080379a48ac37a4fc15",
+  "working_tree": "clean after Session42 commit; not pushed",
+  "ci": "NOT_RUN",
+  "verification": "TASK941_PLUS_VERIFICATION_SUMMARY.json",
   "manifest": "TASK925D_PLUS_SOURCE_MANIFEST.json",
   "proofs": "docs/audit/TASK925D_PLUS_MATHEMATICAL_RESULTS.md",
   "source_audit": "docs/audit/TASK925D_PLUS_SOURCE_AUDIT.md",
@@ -46,9 +46,9 @@
     "exit_code": 0
   },
   "session37_committed_tree_verification": "INCOMPLETE_INFRASTRUCTURE_INTERRUPTION; see TASK919_PLUS_COMMITTED_TREE_VERIFICATION.json",
-  "full_maven_tests": 1995,
-  "full_maven_suites": 274,
-  "full_python_tests": 483,
+  "full_maven_tests": 2002,
+  "full_maven_suites": 275,
+  "full_python_tests": 492,
   "historical_previous_status_for_session36": {
     "session": 35,
     "task_range": "T903-T910",
@@ -434,5 +434,19 @@
     "full_maven_suites": 268,
     "full_python_tests": 463
   },
-  "provenance_correction_session41": "77ff4c7 = Session40 audit (committed); 2c6cc77 = Campaign34 implementation; CONTINUATION_MATHEMATICS_PROBE.json omitted from Campaign34 commit (stale 3428/134); Campaign34 verification record not in tree."
+  "provenance_correction_session41": "77ff4c7 = Session40 audit (committed); 2c6cc77 = Campaign34 implementation; CONTINUATION_MATHEMATICS_PROBE.json omitted from Campaign34 commit (stale 3428/134); Campaign34 verification record not in tree.",
+  "historical_previous_status_for_session41": {
+    "session": 41,
+    "task_range": "T935 (primary), T936, T938; T941 opened",
+    "last_completed_task": "Session41 scoped subresults; no whole task physically complete",
+    "next_task": "T941",
+    "input_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+    "committed_head": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+    "working_tree": "intentional uncommitted Session41 changes; clean separate exact-HEAD baseline; no history writes",
+    "ci": "NOT_RUN: zero runs/check-runs/statuses for 2c6cc77; no workflow files; branch unprotected",
+    "verification": "TASK935_PLUS_VERIFICATION_SUMMARY.json",
+    "full_maven_tests": 1995,
+    "full_maven_suites": 274,
+    "full_python_tests": 483
+  }
 }

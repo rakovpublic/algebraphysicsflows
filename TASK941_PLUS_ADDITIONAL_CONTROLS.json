@@ -1,0 +1,69 @@
+{
+  "session": 42,
+  "date": "2026-12-12",
+  "input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "input_tree": "a69f9ac3f3b84925f325252bfe73e93a9dfd6e56",
+  "parent": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session41 source delta fully committed in 2e17be8 (33 files byte-identical to the Session41 working tree); Session42 changes made on top and committed locally; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T969",
+  "controls": [
+    {
+      "claim": "T941: four E_sigma order zero; full block / real line / non-isotropic line fail; P- on B3 order zero but wrong cubic sign; only E_{++} complex-linear; R_sigma conjugacies; kappa I kappa = -s R_n",
+      "java": "polarisationDerivationCertificate (soldered product)",
+      "independent": "Cayley-Dickson model, integer products (t941)",
+      "agreement": true
+    },
+    {
+      "claim": "T942: dims 1,3,4,3,9,12; 3 self-conjugate; counts 62:1 63:1 64:1 65:3 66:3 67:3 68:8 69:8 70:10",
+      "java": "DFS orderZeroEnlargements",
+      "independent": "dynamic programme with capped content over sigma-orbits, irreducible data derived in CD model",
+      "agreement": true
+    },
+    {
+      "claim": "T943/T944/T963: unit, Yu0 orthogonal, D_re/D_im gauge-invariant KO6 first order, weight-2 rotation, g4 flips D_re, kappa-reality, tr D^2 = 4",
+      "java": "singletPhaseReductionCertificate",
+      "independent": "CD model t943",
+      "agreement": true
+    },
+    {
+      "claim": "T945: symmetric 12 / skew 6 / I-hermitian 6",
+      "java": "SparseRationalSystem nullities",
+      "independent": "explicit invariant families, exact ranks (lower bounds)",
+      "agreement": true
+    },
+    {
+      "claim": "T948: parity change iff non-bridge; subdivision changes only the link",
+      "java": "GF(2) rank/solve + union-find",
+      "independent": "Tarjan bridges + spanning-forest propagation + explicit link recomputation, random 2-orders",
+      "agreement": true
+    },
+    {
+      "claim": "T949: index = tr Gamma",
+      "java": "n/a",
+      "independent": "Fraction ranks on random integer blocks",
+      "agreement": true
+    },
+    {
+      "claim": "T952/T953: O envelope 64, H 4, left nucleus 8, S_u violations 0, quaternionic 384",
+      "java": "dixonEnvelopeCertificate (Java Dixon basis)",
+      "independent": "CD table C(x)H(x)O (different basis), envelope closure ranks",
+      "agreement": true
+    },
+    {
+      "claim": "T951: su(2) sector 0, u(1) 3",
+      "java": "LocalBRSTCohomology relative-cohomology-torus-invariant",
+      "independent": "none (single implementation; recorded as limitation)",
+      "agreement": null
+    },
+    {
+      "claim": "negative/validation: bad (eps,s,maxDim), u=v, non-involutive conj, empty results",
+      "java": "Task941PlusSession42Test",
+      "independent": "n/a",
+      "agreement": true
+    }
+  ]
+}

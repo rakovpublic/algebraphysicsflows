@@ -1,5 +1,17 @@
 # SM_DERIVATION_PROGRESS
 
+## Session42 CURRENT — T941+ derived polarisation, next T969 (2026-12-12)
+
+Input HEAD 2e17be8316a2147685eba080379a48ac37a4fc15 (Session41 checkpoint; Session41 source delta committed, 33 files byte-identical to the Session41 working tree), parent 2c6cc77 (Campaign34), grandparent 77ff4c7 (Session40). Session42 work committed locally on ccdr-derivation-audit (not pushed); no history writes.
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T941: within the compression category C (π̃ = π_C E + χ0(1−E)), order zero + containment derive the polarisation (P) up to a κ-conjugate Z2×Z2 choice on the real-type blocks; complex-linearity (L) selects P+, so (P) = C + L. T942: order-zero enlargements of the literal carrier classified — minimal is 62 (K00 complement, gauge-invariant moduli 0); the polarised double (64) is the unique minimal one with a multiplicity ≥2, hence with nonzero gauge-invariant D. T943/T944: the native unit u0 has trivial U(1)_Y stabiliser; with κ-reality D = a·D_re, scale unselected (T947). T963: lattice Z^64 alone gives Z4 and forbids D. T948: CST Z2 spin structures are supplied (parity class not refinement-invariant). T951: su(2) H^{1,4}_{w=0,N=0}(s|d) = 0 exactly. T952/T953: Dixon envelope M16(C), envelope-category order zero needs 8 regular copies, associator lost. +6 operations → 3600 ops / 142 builders.
+
+**Verification:** Maven 2002 tests/275 suites 0F/0E/0S BUILD SUCCESS; Python 492 OK (baseline 2e17be8: 1995/274, 483 OK); CI_NOT_RUN
+
+**Next T969:** derive category C (or a replacement) and ansatz L from native CDT refinement functoriality/time orientation; then a native non-homogeneous constraint fixing the scale of D = a·D_re; Two-Tier envelope (T954). Authoritative: SESSION42_REPORT_T941_PLUS.md, docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md, docs/audit/TASK941_PLUS_SOURCE_AUDIT.md, TASK941_PLUS_*.json.
+
+> The Session41 'CURRENT' section below is now historical (preserved verbatim).
+
 ## Session41 CURRENT — T935+ native multiplicity, next T941 (2026-12-12)
 
 Input/current committed HEAD 2c6cc77a09c0dcb5380e2d5a663981c5c0329de3, tree d8678bb305d1d7708b59c80c233899e911be6e4a, parent 77ff4c7cd51aafe487bd71afda56194c460157ed (tree abb02f9e…), grandparent b6b8de2. Commit-order correction: 77ff4c7 = Session40 T925.D+ audit (33 files); 2c6cc77 = Campaign34 implementation (37 files, catalog 3428→3587 ops, 142 builders). Campaign34 omitted docs/audit/CONTINUATION_MATHEMATICS_PROBE.json from the commit (stale 3428/134 → probe --check exit 1 and one Python failure at exact HEAD); its delivery verification record is not in the tree. Do not reapply Session40 or Campaign34. Session41 output is intentionally UNCOMMITTED; no history writes.

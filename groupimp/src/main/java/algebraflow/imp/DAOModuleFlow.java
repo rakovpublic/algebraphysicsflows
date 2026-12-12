@@ -77,6 +77,30 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> unorderedDoubleMultiFactorDirac(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.unordered-double-multi-factor-dirac");
     }
+    /** T941 (Session 42). Order zero + containment derive the polarisation up to a kappa-conjugate Z2xZ2 block choice; complex-linearity selects P+. Input [eps, s]. */
+    public static IAlgebraFlow<RationalMatrix> polarisationDerivationCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.polarisation-derivation-certificate");
+    }
+    /** T942 (Session 42). Classification of order-zero real-structure enlargements of the literal carrier up to maxDim. Input [eps, s, maxDim]. */
+    public static IAlgebraFlow<RationalMatrix> orderZeroEnlargementCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.order-zero-enlargement-certificate");
+    }
+    /** T942 (Session 42). Generic multiplicity classification: rows dims, conj, required content, [maxDim]. */
+    public static IAlgebraFlow<RationalMatrix> orderZeroEnlargementClassification(ConcreteMathematics m,RationalMatrix x) {
+        return m.flow(m.rectangularMatrices,Collections.singletonList(x)).performOneOperandOperation("CCDRFinitePath.order-zero-enlargement-classification");
+    }
+    /** T943/T944/T945/T947/T963 (Session 42). Unit reduction of the residual U(1) on K00 and the natural KO-6 Dirac line. Input [eps, s]. */
+    public static IAlgebraFlow<RationalMatrix> singletPhaseReductionCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.singlet-phase-reduction-certificate");
+    }
+    /** T952/T953 (Session 42). Dixon left envelope M16(C), envelope-category order-zero minimum, multiplicative domains. Input [u, v]. */
+    public static IAlgebraFlow<RationalMatrix> dixonEnvelopeOrderZeroCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-envelope-order-zero-certificate");
+    }
+    /** T948 (Session 42). Order-natural Z2 lift cocycles of a causal set and their refinement behaviour. Input strict-order 0/1 matrix. */
+    public static IAlgebraFlow<RationalMatrix> cstSpinCocycleCertificate(ConcreteMathematics m,RationalMatrix x) {
+        return m.flow(m.rectangularMatrices,Collections.singletonList(x)).performOneOperandOperation("CCDRFinitePath.cst-spin-cocycle-certificate");
+    }
     public static IAlgebraFlow<RationalMatrix> transportedEndpoints(ConcreteMathematics math,mathematics.linear.RationalVector signs,RationalMatrix transport) {
         return math.flow(math.finiteVectors,Collections.singletonList(signs))
                 .performLeftProjectionOperation("O(Q).octonion-transported-endpoint-projector",transport);

@@ -224,4 +224,76 @@ public final class FiniteDiracModuli implements Serializable {
                 e.values().removeIf(x->x.signum()==0); if(!e.isEmpty()) s.add(e); } }
         return s.nullity();
     }
+
+    // --------------------------------------------------------------- Session 42 (T942, T945): order-zero enlargements, invariant forms
+    /** Public form of the exact skew-symmetric commutant dimension. */
+    public static int skewCommutantDimensionOf(List<RationalMatrix> ops) { return skewCommutantDimension(ops); }
+    /** Exact real dimension of {S symmetric : [S,g]=0 for all g}. For skew generators g of a compact Lie action this is the dimension of
+     * the cone-spanning space of invariant symmetric bilinear forms (S g + g^T S = 0). */
+    public static int symmetricCommutantDimension(List<RationalMatrix> ops) {
+        int n=ops.get(0).rows(); SparseRationalSystem s=new SparseRationalSystem(n*n);
+        for(int p=0;p<n;p++) for(int q=p+1;q<n;q++) { Map<Integer,Rational> e=new HashMap<>(); e.put(p*n+q,Rational.ONE); e.put(q*n+p,Rational.of(-1)); s.add(e); }
+        for(RationalMatrix g:ops) { List<List<Integer>> rowNz=new ArrayList<>(),colNz=new ArrayList<>();
+            for(int i=0;i<n;i++) { List<Integer> a=new ArrayList<>(),b=new ArrayList<>(); for(int j=0;j<n;j++) { if(g.get(i,j).signum()!=0) a.add(j); if(g.get(j,i).signum()!=0) b.add(j); } rowNz.add(a); colNz.add(b); }
+            for(int p=0;p<n;p++) for(int q=0;q<n;q++) { Map<Integer,Rational> e=new HashMap<>();
+                for(int k:colNz.get(q)) e.merge(p*n+k,g.get(k,q),Rational::add); for(int k:rowNz.get(p)) e.merge(k*n+q,g.get(p,k).negate(),Rational::add);
+                e.values().removeIf(x->x.signum()==0); if(!e.isEmpty()) s.add(e); } }
+        return s.nullity();
+    }
+    /**
+     * T942 (Session 42). Classification of order-zero bimodules with real structure over a finite real *-algebra, up to isomorphism, by
+     * multiplicities. Data: complex irreducible *-representations U_0..U_{r-1} of dimensions d_i, the conjugation involution
+     * conj (U_conj(i) = complex conjugate of U_i), and a required left-module content c_i (H must contain c_i copies of U_i as a left
+     * module). By double-commutant theory an order-zero pair (pi, J pi J^-1) on a finite Hilbert space is H = sum m_ij U_i (x) U_j
+     * (left irrep i, right irrep j); an antilinear J intertwining the two actions maps the (i,j) component onto the (conj j, conj i)
+     * component, so m is constant on the orbits of sigma(i,j) = (conj j, conj i). The cost of an orbit is |orbit| d_i d_j; its
+     * left content is d_j copies of U_i (and d_i copies of U_conj(j) from the partner). Enumerates every multiplicity assignment with
+     * total complex dimension <= maxDim meeting the containment, by depth-first search with the exact lower bound
+     * sum_i (c_i - have_i)^+ d_i on the remaining cost (each unit of cost supplies at most one unit of d-weighted content).
+     * Each solution: [dim, multiplicity of the orbit of (0,0), max multiplicity, number of occupied orbits,
+     * flag(every self-paired orbit has even multiplicity: necessary and sufficient for a grading anticommuting with J on the
+     * multiplicity spaces, i.e. the KO 2/6 sign eps'' = -1), flag(some multiplicity >= 2)]. Sorted by dim then m00.
+     * Existence of J on self-paired components with J^2 = +1 is assumed (real-type or complex-type pairs); quaternionic irreducibles are
+     * rejected (code 4 in the optional types row is not supported).
+     */
+    public static List<int[]> orderZeroEnlargements(int[] d,int[] conj,int[] req,int maxDim) {
+        int r=d.length; if(r<1||r>16||conj.length!=r||req.length!=r) throw MathFailure.invalid("1..16 irreducibles with matching conj/req");
+        if(maxDim<1||maxDim>1024) throw MathFailure.invalid("maxDim 1..1024");
+        for(int i=0;i<r;i++) { if(d[i]<1) throw MathFailure.invalid("Irreducible dimensions must be positive"); if(conj[i]<0||conj[i]>=r||conj[conj[i]]!=i||d[conj[i]]!=d[i]) throw MathFailure.invalid("conj must be a dimension-preserving involution"); if(req[i]<0) throw MathFailure.invalid("Requirements must be >= 0"); }
+        if(conj[0]!=0) throw MathFailure.invalid("Irreducible 0 must be self-conjugate (it labels the (0,0) multiplicity)");
+        List<int[]> orbits=new ArrayList<>(); boolean[][] seen=new boolean[r][r];
+        for(int i=0;i<r;i++) for(int j=0;j<r;j++) { if(seen[i][j]) continue; int pi=conj[j],pj=conj[i]; seen[i][j]=true; seen[pi][pj]=true; int size=(pi==i&&pj==j)?1:2; orbits.add(new int[]{i,j,size,size*d[i]*d[j],pi,pj}); }
+        orbits.sort((a,b)->Integer.compare(a[3],b[3]));
+        int[] mult=new int[orbits.size()]; int[] have=new int[r]; List<int[]> out=new ArrayList<>();
+        s42Enumerate(0,0,orbits,mult,have,d,req,maxDim,out);
+        List<int[]> sol=new ArrayList<>();
+        for(int[] m:out) { int dim=0,m00=0,max=0,occ=0; boolean even=true,big=false;
+            for(int k=0;k<orbits.size();k++) { int[] o=orbits.get(k); if(m[k]==0) continue; dim+=m[k]*o[3]; occ++; max=Math.max(max,m[k]); if(m[k]>=2) big=true; if(o[2]==1&&m[k]%2!=0) even=false; if(o[0]==0&&o[1]==0) m00=m[k]; }
+            sol.add(new int[]{dim,m00,max,occ,even?1:0,big?1:0}); }
+        sol.sort((a,b)->a[0]!=b[0]?Integer.compare(a[0],b[0]):Integer.compare(a[1],b[1]));
+        return sol;
+    }
+    private static void s42Enumerate(int k,int cost,List<int[]> orbits,int[] mult,int[] have,int[] d,int[] req,int maxDim,List<int[]> out) {
+        int deficit=0; for(int i=0;i<d.length;i++) if(have[i]<req[i]) deficit+=(req[i]-have[i])*d[i];
+        if(cost+deficit>maxDim) return;
+        if(k==orbits.size()) { if(deficit==0) { if(out.size()>=200000) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"More than 200000 enlargements"); out.add(mult.clone()); } return; }
+        int[] o=orbits.get(k);
+        for(int m=0;cost+m*o[3]<=maxDim;m++) {
+            mult[k]=m; have[o[0]]+=m*d[o[1]]; if(o[2]==2) have[o[4]]+=m*d[o[5]];
+            s42Enumerate(k+1,cost+m*o[3],orbits,mult,have,d,req,maxDim,out);
+            have[o[0]]-=m*d[o[1]]; if(o[2]==2) have[o[4]]-=m*d[o[5]];
+        }
+        mult[k]=0;
+    }
+    /** Registered form of {@link #orderZeroEnlargements}: rows [d], [conj], [required], [maxDim, ...]; output one row per solution. */
+    public static RationalMatrix orderZeroEnlargementTable(RationalMatrix in) {
+        if(in.rows()!=4) throw MathFailure.invalid("Supply four rows: dims, conj (0-based), required content, [maxDim,...]");
+        int r=in.columns(); int[] d=new int[r],c=new int[r],q=new int[r];
+        for(int i=0;i<r;i++) { d[i]=intOf(in.get(0,i)); c[i]=intOf(in.get(1,i)); q[i]=intOf(in.get(2,i)); }
+        List<int[]> sol=orderZeroEnlargements(d,c,q,intOf(in.get(3,0)));
+        if(sol.isEmpty()) throw MathFailure.undefined("No order-zero real-structure bimodule of dimension <= maxDim contains the required module");
+        Rational[][] t=new Rational[sol.size()][6]; for(int i=0;i<sol.size();i++) for(int j=0;j<6;j++) t[i][j]=Rational.of(sol.get(i)[j]);
+        return new RationalMatrix(t);
+    }
+    private static int intOf(Rational x) { if(!x.denominator().equals(java.math.BigInteger.ONE)) throw MathFailure.invalid("Integer entries required"); return x.numerator().intValueExact(); }
 }

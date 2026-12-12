@@ -1,4 +1,18 @@
-# Next session checkpoint — CURRENT after Session41 (resume T941)
+# Next session checkpoint — CURRENT after Session42 (resume T969)
+
+## Session42 resume point
+
+Input HEAD 2e17be8316a2147685eba080379a48ac37a4fc15 (Session41 checkpoint; Session41 source delta committed, 33 files byte-identical to the Session41 working tree), parent 2c6cc77 (Campaign34), grandparent 77ff4c7 (Session40). Session42 work committed locally on ccdr-derivation-audit (not pushed); no history writes.
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T941: within the compression category C (π̃ = π_C E + χ0(1−E)), order zero + containment derive the polarisation (P) up to a κ-conjugate Z2×Z2 choice on the real-type blocks; complex-linearity (L) selects P+, so (P) = C + L. T942: order-zero enlargements of the literal carrier classified — minimal is 62 (K00 complement, gauge-invariant moduli 0); the polarised double (64) is the unique minimal one with a multiplicity ≥2, hence with nonzero gauge-invariant D. T943/T944: the native unit u0 has trivial U(1)_Y stabiliser; with κ-reality D = a·D_re, scale unselected (T947). T963: lattice Z^64 alone gives Z4 and forbids D. T948: CST Z2 spin structures are supplied (parity class not refinement-invariant). T951: su(2) H^{1,4}_{w=0,N=0}(s|d) = 0 exactly. T952/T953: Dixon envelope M16(C), envelope-category order zero needs 8 regular copies, associator lost. +6 operations → 3600 ops / 142 builders.
+
+**Verification:** Maven 2002 tests/275 suites 0F/0E/0S BUILD SUCCESS; Python 492 OK (baseline 2e17be8: 1995/274, 483 OK); CI_NOT_RUN
+
+**Next T969:** derive category C (or a replacement) and ansatz L from native CDT refinement functoriality/time orientation; then a native non-homogeneous constraint fixing the scale of D = a·D_re; Two-Tier envelope (T954). Authoritative: SESSION42_REPORT_T941_PLUS.md, docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md, docs/audit/TASK941_PLUS_SOURCE_AUDIT.md, TASK941_PLUS_*.json.
+
+> The Session41 'CURRENT' section below is now historical (preserved verbatim).
+
+> Previous title: 'Next session checkpoint — CURRENT after Session41 (resume T941)'.
 
 ## Session41 resume point
 

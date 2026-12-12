@@ -1,0 +1,704 @@
+{
+  "session": 42,
+  "date": "2026-12-12",
+  "input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "input_tree": "a69f9ac3f3b84925f325252bfe73e93a9dfd6e56",
+  "parent": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session41 source delta fully committed in 2e17be8 (33 files byte-identical to the Session41 working tree); Session42 changes made on top and committed locally; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T969",
+  "layers": [
+    "native_geometry",
+    "represented_product_and_involution",
+    "carrier_and_module",
+    "chirality_and_real_structure",
+    "finite_Dirac",
+    "anomaly_and_CE",
+    "discrete_index",
+    "continuum_and_refinement"
+  ],
+  "paths": [
+    {
+      "path": "P1",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940",
+            "T941",
+            "T942",
+            "T943",
+            "T944",
+            "T945",
+            "T947",
+            "T963"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL",
+          "status_session42": "composition norm native (metric up to scale); invariant forms 12/6; refinement metric OPEN"
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940",
+            "T941",
+            "T942",
+            "T943",
+            "T944",
+            "T945",
+            "T947",
+            "T963"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "carrier_and_module": {
+          "status": "PROVEN_EXACT_FINITE: order-zero enlargements classified (min 62; 64 unique with multiplicity); (P) derived in category C up to Z2xZ2",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940",
+            "T941",
+            "T942",
+            "T943",
+            "T944",
+            "T945",
+            "T947",
+            "T963"
+          ],
+          "session40_status": "NO_GO_SCOPED (literal carrier)",
+          "session41_status": "NO_GO_SCOPED (literal carrier); PROVEN_UNDER_ASSUMPTIONS (polarised double, axiom P): K00 = C^2"
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL: chi-polarisation derived (C + order zero + containment), L supplied for uniqueness; kappa relates I and I'",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940",
+            "T941",
+            "T942",
+            "T943",
+            "T944",
+            "T945",
+            "T947",
+            "T963"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL (derived chi, J on polarised double; axiom P supplied)"
+        },
+        "finite_Dirac": {
+          "status": "PROVEN_EXACT_FINITE: unit reduction gives framed plane; unit+kappa gives D = a D_re; scale NOT selected; lattice-only forbids D",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940",
+            "T941",
+            "T942",
+            "T943",
+            "T944",
+            "T945",
+            "T947",
+            "T963"
+          ],
+          "session40_status": "NO_GO_SCOPED native / PROVEN_UNDER_ASSUMPTIONS supplied double",
+          "session41_status": "PROVEN_EXACT_FINITE moduli on polarised double (KO6/0/2/4 = 544/544/542/544); NO_GO_SCOPED natural representative"
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940",
+            "T941",
+            "T942",
+            "T943",
+            "T944",
+            "T945",
+            "T947",
+            "T963"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940",
+            "T941",
+            "T942",
+            "T943",
+            "T944",
+            "T945",
+            "T947",
+            "T963"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T925.D",
+            "T925.D-UD",
+            "T926",
+            "T929",
+            "T935",
+            "T936",
+            "T940",
+            "T941",
+            "T942",
+            "T943",
+            "T944",
+            "T945",
+            "T947",
+            "T963"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        }
+      }
+    },
+    {
+      "path": "P2",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939",
+            "T948",
+            "T949"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL",
+          "status_session42": "T948: nontrivial Z2 spin structures supplied (parity not refinement-invariant)"
+        },
+        "represented_product_and_involution": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939",
+            "T948",
+            "T949"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "carrier_and_module": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939",
+            "T948",
+            "T949"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939",
+            "T948",
+            "T949"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939",
+            "T948",
+            "T949"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "anomaly_and_CE": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939",
+            "T948",
+            "T949"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "discrete_index": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939",
+            "T948",
+            "T949"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL",
+          "status_session42": "T949: finite index = tr Gamma = 0 on DA/O carrier"
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T931",
+            "T939",
+            "T948",
+            "T949"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        }
+      }
+    },
+    {
+      "path": "P3",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "OPEN",
+          "task_references": [
+            "T927",
+            "T937",
+            "T950",
+            "T951"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T927",
+            "T937",
+            "T950",
+            "T951"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T927",
+            "T937",
+            "T950",
+            "T951"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "chirality_and_real_structure": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T927",
+            "T937",
+            "T950",
+            "T951"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T927",
+            "T937",
+            "T950",
+            "T951"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "anomaly_and_CE": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T927",
+            "T937",
+            "T950",
+            "T951"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL",
+          "status_session42": "T951: su(2) H^{1,4}_{w=0,N=0} = 0 exact sector"
+        },
+        "discrete_index": {
+          "status": "OPEN",
+          "task_references": [
+            "T927",
+            "T937",
+            "T950",
+            "T951"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T927",
+            "T937",
+            "T950",
+            "T951"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        }
+      }
+    },
+    {
+      "path": "P4",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953"
+          ],
+          "session40_status": "PARTIAL",
+          "status_session41": "T938: regular-module order-zero NO_GO_SCOPED for every J; only the nucleus acts on the right",
+          "session41_status": "PARTIAL",
+          "status_session42": "T952/T953: envelope M16(C); order zero in envelope category needs 8 regular copies; associator lost"
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "chirality_and_real_structure": {
+          "status": "NO_GO_SCOPED (J_q on regular module)",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953"
+          ],
+          "session40_status": "NO_GO_SCOPED (J_q on regular module)",
+          "session41_status": "NO_GO_SCOPED (J_q on regular module)"
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "anomaly_and_CE": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "discrete_index": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        }
+      }
+    },
+    {
+      "path": "P5",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938",
+            "T952",
+            "T953",
+            "T955"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "represented_product_and_involution": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938",
+            "T952",
+            "T953",
+            "T955"
+          ],
+          "session40_status": "OPEN",
+          "status_session41": "T938: regular-module order-zero NO_GO_SCOPED for every J; only the nucleus acts on the right",
+          "session41_status": "OPEN",
+          "status_session42": "T952/T953: envelope M16(C); order zero in envelope category needs 8 regular copies; associator lost"
+        },
+        "carrier_and_module": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938",
+            "T952",
+            "T953",
+            "T955"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "chirality_and_real_structure": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938",
+            "T952",
+            "T953",
+            "T955"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938",
+            "T952",
+            "T953",
+            "T955"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "anomaly_and_CE": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938",
+            "T952",
+            "T953",
+            "T955"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "discrete_index": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938",
+            "T952",
+            "T953",
+            "T955"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T930",
+            "T938",
+            "T952",
+            "T953",
+            "T955"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        }
+      }
+    },
+    {
+      "path": "P6",
+      "status": "OPEN",
+      "layers": {
+        "native_geometry": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953",
+            "T958"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "represented_product_and_involution": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953",
+            "T958"
+          ],
+          "session40_status": "PARTIAL",
+          "status_session41": "T938: regular-module order-zero NO_GO_SCOPED for every J; only the nucleus acts on the right",
+          "session41_status": "PARTIAL",
+          "status_session42": "T952/T953: envelope M16(C); order zero in envelope category needs 8 regular copies; associator lost"
+        },
+        "carrier_and_module": {
+          "status": "PARTIAL",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953",
+            "T958"
+          ],
+          "session40_status": "PARTIAL",
+          "session41_status": "PARTIAL"
+        },
+        "chirality_and_real_structure": {
+          "status": "NO_GO_SCOPED (J_q on regular module)",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953",
+            "T958"
+          ],
+          "session40_status": "NO_GO_SCOPED (J_q on regular module)",
+          "session41_status": "NO_GO_SCOPED (J_q on regular module)"
+        },
+        "finite_Dirac": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953",
+            "T958"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "anomaly_and_CE": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953",
+            "T958"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "discrete_index": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953",
+            "T958"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        },
+        "continuum_and_refinement": {
+          "status": "OPEN",
+          "task_references": [
+            "T928",
+            "T938",
+            "T952",
+            "T953",
+            "T958"
+          ],
+          "session40_status": "OPEN",
+          "session41_status": "OPEN"
+        }
+      }
+    }
+  ],
+  "warning": "Research-layer partial status is NOT a physical gate; original physical gate criteria unchanged."
+}

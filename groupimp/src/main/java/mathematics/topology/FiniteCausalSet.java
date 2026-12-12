@@ -632,4 +632,78 @@ public final class FiniteCausalSet implements Serializable {
             return; }
         for(int j=0;j<n;j++) if(!used[j] && adj[i][j]) { used[j]=true; sigma[i]=j; enumerateCovers(i+1,sigma,used,adj,eid,m,n,coeff,expOf,longSet,anyLong); used[j]=false; }
     }
+
+    // ---------------------------------------------------------------- Session 42 (T948): native Z2 spin-lift cocycles on causal sets
+    /**
+     * T948 (Session 42). Z2 lift cocycles derivable from the causal order alone. The only order-natural (automorphism-invariant,
+     * label-free) Z2 one-cochains are the constants. (i) On the order complex Delta(C) (1-simplices = relations), the constant cochain 1
+     * is a cocycle iff C has no 3-chain x &lt; y &lt; z (the coboundary on a 2-simplex is 1+1+1 = 1). (ii) On the Hasse graph (1-cells = links)
+     * every cochain is a cocycle and the constant "link parity" class is nonzero iff the Hasse graph has an odd cycle. (iii) Under the
+     * elementary refinement inserting m with a &lt; m &lt; b on a link a -&lt; b (no other link changes, since x &lt; m &lt; y forces x &lt;= a and
+     * b &lt;= y) the Hasse graph is subdivided at e = ab and the pulled-back parity class is [omega + 1_e]; it differs from [omega] iff 1_e is not
+     * a coboundary iff e is not a bridge. Hence the parity class is not refinement-invariant whenever the Hasse graph has a cycle, and the
+     * only refinement-stable natural class is the trivial one: a nontrivial spin structure is supplied data, not derived from the order.
+     * Rows (8 columns): 0: [V, links, Hasse components, b1(Hasse) = E - V + c, flag(parity class nonzero), relations, 3-chains,
+     * flag(constant cochain fails the cocycle condition on Delta)]; 1: [dim H^1(Delta;Z2) (GF(2) ranks), b_1(Delta;Q), index of the
+     * subdivided non-bridge link (-1 if none), flag(class changed under refinement), flag(GF(2) solve agrees with the bridge test),
+     * flag(parity class nonzero after refinement), refined V, refined links].
+     */
+    public mathematics.linear.RationalMatrix spinCocycleCertificate() {
+        if (size > 64) throw new IllegalArgumentException("spin cocycle certificate supports at most 64 elements");
+        List<int[]> links = new ArrayList<int[]>(), rel = new ArrayList<int[]>();
+        for (int a = 0; a < size; a++) for (int b = 0; b < size; b++) { if (isLink(a, b)) links.add(new int[]{a, b}); if (precedes(a, b)) rel.add(new int[]{a, b}); }
+        int comps = s42Components(size, links, -1); boolean odd = !s42Bipartite(size, links);
+        int chains3 = 0; java.util.Map<Long, Integer> relIndex = new java.util.HashMap<Long, Integer>(); for (int i = 0; i < rel.size(); i++) relIndex.put(rel.get(i)[0] * 1000L + rel.get(i)[1], i);
+        List<java.util.BitSet> d1rows = new ArrayList<java.util.BitSet>();
+        for (int[] r : rel) for (int z = 0; z < size; z++) if (precedes(r[1], z)) { chains3++; java.util.BitSet row = new java.util.BitSet();
+            row.set(relIndex.get(r[0] * 1000L + r[1])); row.set(relIndex.get(r[1] * 1000L + z)); row.set(relIndex.get(r[0] * 1000L + z)); d1rows.add(row); }
+        List<java.util.BitSet> d0rows = new ArrayList<java.util.BitSet>();
+        for (int[] r : rel) { java.util.BitSet row = new java.util.BitSet(); row.set(r[0]); row.set(r[1]); d0rows.add(row); }
+        int rank1 = s42Gf2Rank(d1rows), rank0 = s42Gf2Rank(d0rows), h1 = rel.size() - rank1 - rank0;
+        int[] betti = orderComplexBettiNumbers(); int b1q = betti.length > 1 ? betti[1] : 0;
+        int sub = -1; for (int i = 0; i < links.size() && sub < 0; i++) if (s42Components(size, links, i) == comps) sub = i;
+        boolean changed = false, agree = true, oddAfter = odd; int refinedV = size, refinedL = links.size();
+        if (sub >= 0) {
+            int a = links.get(sub)[0], b = links.get(sub)[1], m = size; List<int[]> pairs = new ArrayList<int[]>();
+            for (int[] r : rel) pairs.add(r); for (int x = 0; x < size; x++) { if (x == a || precedes(x, a)) pairs.add(new int[]{x, m}); if (x == b || precedes(b, x)) pairs.add(new int[]{m, x}); }
+            FiniteCausalSet refined = fromStrictRelations(size + 1, pairs.toArray(new int[0][]));
+            List<int[]> l2 = new ArrayList<int[]>(); for (int x = 0; x <= size; x++) for (int y = 0; y <= size; y++) if (refined.isLink(x, y)) l2.add(new int[]{x, y});
+            refinedV = size + 1; refinedL = l2.size(); oddAfter = !s42Bipartite(size + 1, l2);
+            // [omega + 1_e] = [omega] iff 1_e = delta0 f is solvable over GF(2) on the original Hasse graph
+            List<java.util.BitSet> d0h = new ArrayList<java.util.BitSet>(); for (int[] e : links) { java.util.BitSet row = new java.util.BitSet(); row.set(e[0]); row.set(e[1]); d0h.add(row); }
+            java.util.BitSet target = new java.util.BitSet(); target.set(sub);
+            boolean solvable = s42Gf2Solvable(d0h, target, size); changed = !solvable;
+            agree = changed == (s42Components(size, links, sub) == comps);
+        }
+        Rational[][] t = {
+            {Rational.of(size), Rational.of(links.size()), Rational.of(comps), Rational.of(links.size() - size + comps), Rational.of(odd ? 1 : 0), Rational.of(rel.size()), Rational.of(chains3), Rational.of(chains3 > 0 ? 1 : 0)},
+            {Rational.of(h1), Rational.of(b1q), Rational.of(sub), Rational.of(changed ? 1 : 0), Rational.of(agree ? 1 : 0), Rational.of(oddAfter ? 1 : 0), Rational.of(refinedV), Rational.of(refinedL)}};
+        return new mathematics.linear.RationalMatrix(t);
+    }
+    private static int s42Components(int n, List<int[]> edges, int skip) {
+        int[] parent = new int[n]; for (int i = 0; i < n; i++) parent[i] = i; int c = n;
+        for (int i = 0; i < edges.size(); i++) { if (i == skip) continue; int x = s42Find(parent, edges.get(i)[0]), y = s42Find(parent, edges.get(i)[1]); if (x != y) { parent[x] = y; c--; } }
+        return c;
+    }
+    private static int s42Find(int[] p, int x) { while (p[x] != x) { p[x] = p[p[x]]; x = p[x]; } return x; }
+    private static boolean s42Bipartite(int n, List<int[]> edges) {
+        int[] col = new int[n]; Arrays.fill(col, -1); List<List<Integer>> adj = new ArrayList<List<Integer>>(); for (int i = 0; i < n; i++) adj.add(new ArrayList<Integer>());
+        for (int[] e : edges) { adj.get(e[0]).add(e[1]); adj.get(e[1]).add(e[0]); }
+        for (int s = 0; s < n; s++) { if (col[s] >= 0) continue; col[s] = 0; java.util.ArrayDeque<Integer> q = new java.util.ArrayDeque<Integer>(); q.add(s);
+            while (!q.isEmpty()) { int x = q.poll(); for (int y : adj.get(x)) { if (col[y] < 0) { col[y] = 1 - col[x]; q.add(y); } else if (col[y] == col[x]) return false; } } }
+        return true;
+    }
+    private static int s42Gf2Rank(List<java.util.BitSet> rows) {
+        List<java.util.BitSet> m = new ArrayList<java.util.BitSet>(); for (java.util.BitSet r : rows) m.add((java.util.BitSet) r.clone());
+        int rank = 0; java.util.Map<Integer, java.util.BitSet> pivots = new java.util.HashMap<Integer, java.util.BitSet>();
+        for (java.util.BitSet r : m) { while (!r.isEmpty()) { int p = r.nextSetBit(0); java.util.BitSet q = pivots.get(p); if (q == null) { pivots.put(p, r); rank++; break; } r.xor(q); } }
+        return rank;
+    }
+    /** Solvability of sum_e x_v (rows = edges as vertex incidence) i.e. delta0 f = target over GF(2), by rank comparison of the transpose system. */
+    private static boolean s42Gf2Solvable(List<java.util.BitSet> edgeRows, java.util.BitSet target, int n) {
+        // columns are vertices; system: for each edge i, f(a_i) + f(b_i) = target_i. Augment each row with bit n for the right-hand side.
+        List<java.util.BitSet> plain = new ArrayList<java.util.BitSet>(), aug = new ArrayList<java.util.BitSet>();
+        for (int i = 0; i < edgeRows.size(); i++) { java.util.BitSet r = (java.util.BitSet) edgeRows.get(i).clone(); plain.add(r); java.util.BitSet a = (java.util.BitSet) r.clone(); if (target.get(i)) a.set(n); aug.add(a); }
+        return s42Gf2Rank(plain) == s42Gf2Rank(aug);
+    }
 }

@@ -1,0 +1,45 @@
+{
+  "session": 42,
+  "date": "2026-12-12",
+  "input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "input_tree": "a69f9ac3f3b84925f325252bfe73e93a9dfd6e56",
+  "parent": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session41 source delta fully committed in 2e17be8 (33 files byte-identical to the Session41 working tree); Session42 changes made on top and committed locally; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T969",
+  "falsifications": [
+    {
+      "id": "F42-1",
+      "claim": "the Session41 polarised double is the minimal order-zero enlargement of the literal carrier",
+      "status": "FALSIFIED",
+      "evidence": "62-dim K00 complement is an order-zero real-structure enlargement (T942)"
+    },
+    {
+      "id": "F42-2",
+      "claim": "residual U(1)_Y cannot be reduced by native data",
+      "status": "FALSIFIED",
+      "evidence": "native unit u0 has trivial stabiliser (T943)"
+    },
+    {
+      "id": "F42-3",
+      "claim": "crystallographic lattice data select a natural D",
+      "status": "FALSIFIED",
+      "evidence": "Z4 = <g4> flips D_re (T963)"
+    },
+    {
+      "id": "F42-4",
+      "claim": "Hasse link-parity is a natural CST spin structure",
+      "status": "FALSIFIED",
+      "evidence": "class changes under elementary refinement iff link non-bridge (T948)"
+    },
+    {
+      "id": "F42-5",
+      "claim": "Dixon envelope gives a faithful associative representation of T",
+      "status": "FALSIFIED",
+      "evidence": "384 multiplicativity failures on quaternionic extensions (T953)"
+    }
+  ]
+}

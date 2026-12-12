@@ -1,0 +1,427 @@
+{
+  "session": 42,
+  "date": "2026-12-12",
+  "input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "input_tree": "a69f9ac3f3b84925f325252bfe73e93a9dfd6e56",
+  "parent": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session41 source delta fully committed in 2e17be8 (33 files byte-identical to the Session41 working tree); Session42 changes made on top and committed locally; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T969",
+  "tasks": [
+    {
+      "id": "T941",
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped to compression category C); (P) DERIVED up to kappa-conjugate Z2xZ2; ansatz L (equivalent to P given C) selects E=P+",
+      "result": "Order zero forces E E' = 0 on nontrivial blocks; complex-type blocks E in {P+,P-}, containment (cubic trace sign) forces P+; real-type blocks E projects on an isotropic line = chi-eigenline (Z2xZ2); four solutions conjugate by R_sigma = kappa on flipped blocks (in A', commutes with J); complex-linearity selects P+. Orthogonal separable complex structures: sL_n, -sR_n, exchanged by kappa (mu vs mu^op).",
+      "operation_or_existing_entry": [
+        "polarisation-derivation-certificate"
+      ],
+      "dependencies": [
+        "T935 (Session41 polarised double)",
+        "T911 carrier",
+        "T925.D commutant"
+      ],
+      "supplied_inputs": [
+        "ansatz C (pi~ built from pi_C and chi_0)",
+        "ansatz L for uniqueness"
+      ],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "next_concrete_calculation": "derive ansatz C (or replace it) from CDT refinement functoriality; derive L from a native time orientation",
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §1",
+      "junit": "Task941PlusSession42Test.t941OrderZeroAndContainmentDerivePolarisationUpToKappaConjugateBlockChoice",
+      "independent_control": "tools/test_task941_plus_independent.py (T941DerivedPolarisation)"
+    },
+    {
+      "id": "T942",
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "Order-zero real-structure enlargements containing (M,I): dims <=64 exactly 62 (m00=0, minimal = K00 complement, KO6 moduli 480, gauge-invariant 0), 63 (m00=1), 64 (m00=2, polarised double). Nonzero gauge-invariant Gamma-odd D needs multiplicity >=2; first at 64 (unique). Counts to 70: 1,1,1,3,3,3,8,8,10 (38).",
+      "operation_or_existing_entry": [
+        "order-zero-enlargement-certificate",
+        "order-zero-enlargement-classification"
+      ],
+      "dependencies": [
+        "T941",
+        "double commutant theorem",
+        "Session41 moduli 544"
+      ],
+      "supplied_inputs": [],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
+        "groupimp/src/main/java/mathematics/representation/FiniteDiracModuli.java"
+      ],
+      "next_concrete_calculation": "enlargements with quaternionic-type summands; non-faithful actions",
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §2",
+      "junit": "Task941PlusSession42Test.t942PolarisedDoubleIsTheMinimalEnlargementCarryingMultiplicity",
+      "independent_control": "tools/test_task941_plus_independent.py (T942Enlargements)"
+    },
+    {
+      "id": "T943",
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "Native unit u0 = e0(x)e0 is J-real in B0; Y u0 = s w0 orthogonal and nonzero; stabiliser of u0 in U(1)_Y is trivial: residual U(1) reduced by the unit datum.",
+      "operation_or_existing_entry": [
+        "singlet-phase-reduction-certificate"
+      ],
+      "dependencies": [
+        "T935",
+        "mu unital"
+      ],
+      "supplied_inputs": [],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task941PlusSession42Test.t943UnitTrivialisesTheResidualU1AndFramesTheDiracLine",
+      "independent_control": "tools/test_task941_plus_independent.py (T943UnitReduction)"
+    },
+    {
+      "id": "T944",
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "D_t = Re t D_re + Im t D_im; exp(theta Y) has weight 2; H-invariant D != 0 iff H in {+-1}; unit: framed plane; unit + kappa-reality: D = a D_re, a real; scale unselected.",
+      "operation_or_existing_entry": [
+        "singlet-phase-reduction-certificate"
+      ],
+      "dependencies": [
+        "T943"
+      ],
+      "supplied_inputs": [
+        "scale a"
+      ],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "next_concrete_calculation": "native scale (T947)",
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task941PlusSession42Test.t943UnitTrivialisesTheResidualU1AndFramesTheDiracLine",
+      "independent_control": "tools/test_task941_plus_independent.py (T943UnitReduction)"
+    },
+    {
+      "id": "T945",
+      "path": "P1",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "A-invariant symmetric forms 12, +I-hermitian 6, skew 6, real commutant 18: invariance does not fix the metric; composition norm of mu native, fixes it up to scale; time normal = fold vector n; no refinement-compatible CDT metric constructed.",
+      "operation_or_existing_entry": [
+        "singlet-phase-reduction-certificate (row 3)"
+      ],
+      "dependencies": [
+        "T911"
+      ],
+      "supplied_inputs": [],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java",
+        "groupimp/src/main/java/mathematics/representation/FiniteDiracModuli.java"
+      ],
+      "next_concrete_calculation": "refinement-compatible CDT metric operator",
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task941PlusSession42Test.t943UnitTrivialisesTheResidualU1AndFramesTheDiracLine",
+      "independent_control": "tools/test_task941_plus_independent.py (T945Forms)"
+    },
+    {
+      "id": "T946",
+      "path": "P1",
+      "classification": "OPEN",
+      "result": "No canonical Clifford module constructed; KO6 feasibility classified only (T942).",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": [],
+      "next_concrete_calculation": "Clifford module on the 64-dim polarised double compatible with J, Gamma"
+    },
+    {
+      "id": "T947",
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped no-go)",
+      "result": "D_t^2 = |t|^2 Q; unitarily invariant spectral functionals see only |t|; homogeneous functionals have no isolated nonzero critical point; cutoff functionals fix |t| only via supplied Lambda, phi.",
+      "operation_or_existing_entry": [
+        "singlet-phase-reduction-certificate (row 2)"
+      ],
+      "dependencies": [
+        "T944"
+      ],
+      "supplied_inputs": [
+        "Lambda, phi of any spectral action"
+      ],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task941PlusSession42Test.t943UnitTrivialisesTheResidualU1AndFramesTheDiracLine",
+      "independent_control": "tools/test_task941_plus_independent.py (T943UnitReduction)"
+    },
+    {
+      "id": "T948",
+      "path": "P2",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped no-go)",
+      "result": "Order-natural Z2 cochains are constants; constant cochain is a cocycle on Delta(C) iff no 3-chain; Hasse parity class nonzero iff odd Hasse cycle; elementary refinement changes the class iff the subdivided link is not a bridge: nontrivial CST spin structures are supplied.",
+      "operation_or_existing_entry": [
+        "cst-spin-cocycle-certificate"
+      ],
+      "dependencies": [
+        "FiniteCausalSet order/links"
+      ],
+      "supplied_inputs": [],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/topology/FiniteCausalSet.java"
+      ],
+      "next_concrete_calculation": "edge transports with derived (non-Z2) data",
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task941PlusSession42Test.t948HasseParityIsNotRefinementInvariant",
+      "independent_control": "tools/test_task941_plus_independent.py (T948HasseParity)"
+    },
+    {
+      "id": "T949",
+      "path": "P2",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "finite index of odd D = tr Gamma; on the DA/O carrier tr alpha = 0 so every finite CST-DA/O Dirac has index 0.",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": [],
+      "next_concrete_calculation": "refinement maps and index behaviour",
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "independent_control": "tools/test_task941_plus_independent.py (T949Index)"
+    },
+    {
+      "id": "T950",
+      "path": "P3",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Causal Lagrangian depends only on spectra of products; invariant under unitary conjugation and residual phase; homogeneous under scaling: no CFS-native phase or scale selector on the K00 line (scoped).",
+      "operation_or_existing_entry": [],
+      "dependencies": [
+        "T944"
+      ],
+      "supplied_inputs": [],
+      "source_files_inspected": [],
+      "next_concrete_calculation": "non-homogeneous CFS constraints (trace/volume) with native normalisation",
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §5"
+    },
+    {
+      "id": "T951",
+      "path": "P3",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Exact complete sectors H^{1,4}_{w=0,N=0}(s|d): su(2) 0 (V 3288), u(1) 3, u(1)^2 22, su(2)+u(1) 6 (existing op relative-cohomology-torus-invariant, jet bound 4).",
+      "operation_or_existing_entry": [
+        "relative-cohomology-torus-invariant (existing)"
+      ],
+      "dependencies": [
+        "LocalBRSTCohomology weight/direction splitting"
+      ],
+      "supplied_inputs": [],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/geometry/LocalBRSTCohomology.java"
+      ],
+      "next_concrete_calculation": "w != 0 sectors, antifields, su(3)",
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task941PlusSession42Test.t951Su2AnomalySectorVanishesAbelianControlDoesNot"
+    },
+    {
+      "id": "T952",
+      "path": "P4",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "Dixon left envelope = H(x)M8(R)(x)C = M16(C) (512, centre C); envelope-category order-zero modules have real dim multiple of 512 = 8 regular copies; T simple (End = Q(i)).",
+      "operation_or_existing_entry": [
+        "dixon-envelope-order-zero-certificate"
+      ],
+      "dependencies": [
+        "T938"
+      ],
+      "supplied_inputs": [],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/representation/NonAssociativeBimodule.java"
+      ],
+      "next_concrete_calculation": "Two-Tier envelope; modules not factoring through the envelope",
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task941PlusSession42Test.t952DixonEnvelopeIsM16CAndMinimalOrderZeroModuleIsEightRegularCopies",
+      "independent_control": "tools/test_task941_plus_independent.py (T952Dixon)"
+    },
+    {
+      "id": "T953",
+      "path": "P4/P5/P6",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "L injective; multiplicative exactly on associator-free pairs: S_u = C(x)H(x)C_u (16) multiplicative for all 7 u, quaternionic extensions fail (384/1024); left nucleus C(x)H (8) = S_u n S_u'. Envelope loses the associator.",
+      "operation_or_existing_entry": [
+        "dixon-envelope-order-zero-certificate"
+      ],
+      "dependencies": [
+        "T952"
+      ],
+      "supplied_inputs": [],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/representation/NonAssociativeBimodule.java"
+      ],
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task941PlusSession42Test.t952DixonEnvelopeIsM16CAndMinimalOrderZeroModuleIsEightRegularCopies",
+      "independent_control": "tools/test_task941_plus_independent.py (T952Dixon)"
+    },
+    {
+      "id": "T954",
+      "path": "P4",
+      "classification": "OPEN",
+      "result": "not advanced; Two-Tier envelope not computed",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": [],
+      "next_concrete_calculation": "Two-Tier left envelope and envelope-category real modules"
+    },
+    {
+      "id": "T955",
+      "path": "P5",
+      "classification": "PROVEN_BUT_NOT_IMPLEMENTED (scoped)",
+      "result": "homomorphisms from (associative) incidence algebras into T have associative image: never surjective/faithful onto T; reach only associative subalgebras such as S_u.",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": [],
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §10"
+    },
+    {
+      "id": "T956",
+      "path": "P5",
+      "classification": "OPEN",
+      "result": "not advanced; T948 shows any Z2 twist on CST is supplied",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    },
+    {
+      "id": "T957",
+      "path": "P6",
+      "classification": "OPEN",
+      "result": "not advanced",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    },
+    {
+      "id": "T958",
+      "path": "P6",
+      "classification": "PROVEN_BUT_NOT_IMPLEMENTED (scoped)",
+      "result": "causal action invariant under complex conjugation in a fixed basis: a chiral module and its mirror have equal action.",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": [],
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §10"
+    },
+    {
+      "id": "T959",
+      "path": "cross",
+      "classification": "OPEN",
+      "result": "no new carrier morphism",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    },
+    {
+      "id": "T960",
+      "path": "cross",
+      "classification": "OPEN",
+      "result": "no new commuting diagram",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    },
+    {
+      "id": "T961",
+      "path": "swaps",
+      "classification": "OPEN (re-assessed; no verdict change)",
+      "result": "all 22 directed edges re-assessed; Session42 results are carrier-local",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    },
+    {
+      "id": "T962",
+      "path": "alt",
+      "classification": "BLOCKED_WITH_EXACT_REASON",
+      "result": "missing data are a scale and the unit/kappa reduction; no listed branch supplies a finite carrier datum with a defined morphism to the polarised double; lattice realisation (T963) forbids D.",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": [],
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §10"
+    },
+    {
+      "id": "T963",
+      "path": "cryst",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "lattice Z^64 stabiliser in U(1)_Y is Z4 = <g4>, g4 integral orthogonal residual symmetry, g4 D_re g4^T = -D_re: lattice data alone forbid natural D.",
+      "operation_or_existing_entry": [
+        "singlet-phase-reduction-certificate (row 2)"
+      ],
+      "dependencies": [
+        "T943"
+      ],
+      "supplied_inputs": [],
+      "source_files_inspected": [
+        "groupimp/src/main/java/mathematics/topology/FiniteAlgebraFieldAction.java"
+      ],
+      "proof": "docs/audit/TASK941_PLUS_MATHEMATICAL_RESULTS.md §4",
+      "junit": "Task941PlusSession42Test.t943UnitTrivialisesTheResidualU1AndFramesTheDiracLine",
+      "independent_control": "tools/test_task941_plus_independent.py (T943UnitReduction)"
+    },
+    {
+      "id": "T964",
+      "path": "cryst",
+      "classification": "OPEN",
+      "result": "defect cohomology not advanced; T948 is the discrete Z2 exterior statement",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    },
+    {
+      "id": "T965",
+      "path": "audit",
+      "classification": "DONE (process)",
+      "result": "source/maths audit: docs/audit/TASK941_PLUS_SOURCE_AUDIT.md",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    },
+    {
+      "id": "T966",
+      "path": "controls",
+      "classification": "DONE (process)",
+      "result": "9 independent Python tests (different algorithms/models) incl. negative controls",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    },
+    {
+      "id": "T967",
+      "path": "integration",
+      "classification": "DONE (process)",
+      "result": "6 registered ops (CCDRFinitePath), 6 typed flows (DAOModuleFlow); catalog 3600 ops/142 builders; coverage, probe, fixtures regenerated/checked",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    },
+    {
+      "id": "T968",
+      "path": "final",
+      "classification": "DONE (process)",
+      "result": "verification summary, manifest, CI evidence, checkpoints, local commit",
+      "operation_or_existing_entry": [],
+      "dependencies": [],
+      "supplied_inputs": [],
+      "source_files_inspected": []
+    }
+  ]
+}

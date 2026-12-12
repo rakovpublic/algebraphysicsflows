@@ -1,0 +1,57 @@
+{
+  "session": 42,
+  "date": "2026-12-12",
+  "input_head": "2e17be8316a2147685eba080379a48ac37a4fc15",
+  "input_tree": "a69f9ac3f3b84925f325252bfe73e93a9dfd6e56",
+  "parent": "2c6cc77a09c0dcb5380e2d5a663981c5c0329de3",
+  "branch": "ccdr-derivation-audit",
+  "working_tree": "Session41 source delta fully committed in 2e17be8 (33 files byte-identical to the Session41 working tree); Session42 changes made on top and committed locally; no history writes; not pushed",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T969",
+  "blockers": [
+    {
+      "id": "B42-1",
+      "path": "P1",
+      "blocker": "category C (pi~ built from pi_C and chi0) is an ansatz",
+      "exact_reason": "no native refinement functor yet constrains the representation on M_C",
+      "next": "T969"
+    },
+    {
+      "id": "B42-2",
+      "path": "P1",
+      "blocker": "ansatz L / the Z2xZ2 block choice",
+      "exact_reason": "the four E_sigma are isomorphic via R_sigma; only complex-linearity (equivalent to P) separates them",
+      "next": "native time orientation"
+    },
+    {
+      "id": "B42-3",
+      "path": "P1/P3",
+      "blocker": "scale of D",
+      "exact_reason": "unitary invariance + homogeneity; cutoff functionals need supplied Lambda, phi",
+      "next": "non-homogeneous native constraint"
+    },
+    {
+      "id": "B42-4",
+      "path": "P2/P5",
+      "blocker": "CST spin structure",
+      "exact_reason": "Hasse parity class not refinement-invariant; only trivial class natural",
+      "next": "non-Z2 transport data"
+    },
+    {
+      "id": "B42-5",
+      "path": "P3",
+      "blocker": "full H^{1,4}(s|d)",
+      "exact_reason": "infinitely many weights, antifields absent, su(3) sector size untested",
+      "next": "spectral sequence in w with uniform bound"
+    },
+    {
+      "id": "B42-6",
+      "path": "P4-P6",
+      "blocker": "faithful order-zero representation of the non-associative product",
+      "exact_reason": "envelope loses associator; multiplicative only on S_u",
+      "next": "Two-Tier envelope (T954)"
+    }
+  ]
+}
