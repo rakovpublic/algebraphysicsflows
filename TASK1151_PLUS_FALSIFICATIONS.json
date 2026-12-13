@@ -1,0 +1,66 @@
+{
+ "session": 50,
+ "date": "2026-12-13",
+ "input_head": "a2beede44aa444be6bd592a4b57f901fe26e6632",
+ "parent": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session49 source IS on the remote: a2beede (parent bc97100; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session49 local commit 29bb2f5 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...), removed again in Session50. Session49 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session50 committed locally on top of a2beede (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1181",
+ "ci": "CI_NOT_RUN",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-49)",
+ "falsifications": [
+  {
+   "id": "F50-1",
+   "claim": "Session49: the truncation embeddings form an inverse system",
+   "status": "FALSIFIED",
+   "evidence": "T1151: direct system; projections form the inverse system"
+  },
+  {
+   "id": "F50-2",
+   "claim": "Session49: nu_d/nu_D = d/(d-2) is convention-free",
+   "status": "FALSIFIED",
+   "evidence": "T1151: 1 (critical density) or (d-1)^2/(d(d-2)) (theta)"
+  },
+  {
+   "id": "F50-3",
+   "claim": "Canonical RVM/CDT identification a^2 = F/Lambda is consistent with a sub-Hubble lattice",
+   "status": "FALSIFIED",
+   "evidence": "T1159: (aH)^2 = 11.07 > 1"
+  },
+  {
+   "id": "F50-4",
+   "claim": "OP19 isoperimetric score selects the least-occupancy axis",
+   "status": "FALSIFIED",
+   "evidence": "T1166: U = (0,1,9) counterexample"
+  },
+  {
+   "id": "F50-5",
+   "claim": "The native classical radion potential has a minimum",
+   "status": "FALSIFIED",
+   "evidence": "T1158: monotone for Lambda, T, W >= 0"
+  },
+  {
+   "id": "F50-6",
+   "claim": "Axis-reflection orbifolds can give three generations",
+   "status": "FALSIFIED",
+   "evidence": "T1173: no order-3 element"
+  },
+  {
+   "id": "F50-7",
+   "claim": "Native warped localisation gives a Yukawa hierarchy",
+   "status": "FALSIFIED",
+   "evidence": "T1176: universal profile"
+  },
+  {
+   "id": "F50-8",
+   "claim": "A comoving dust region under small-nu RVM reaches the trigger",
+   "status": "FALSIFIED",
+   "evidence": "T1160: needs nu > (D-2)/(D-1)"
+  }
+ ],
+ "historical": "Session49 F49-1..F49-12 remain valid (F49-4 now explained by T1152)"
+}

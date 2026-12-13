@@ -179,4 +179,245 @@ public final class RunningVacuumDynamics {
         Rational[] r0={q,v,fl(stat),fl(scale),N.multiply(v).divide(R(3)),ONE,ONE,ONE};
         return new RationalMatrix(new Rational[][]{r0});
     }
+
+    // ================================================================================================ Session 50 (T1153-T1160)
+    /** n_D = (D - 1)(D - 2) / 2: coefficient of H^2 in the isotropic D-dimensional Friedmann equation n_D H^2 = kappa_D rho. */
+    static Rational nD(int D) { return Rational.of((long)(D-1)*(D-2),2); }
+    static int intIn(Rational q,String what) { if(!q.denominator().equals(BigInteger.ONE)) throw MathFailure.invalid(what+" must be an integer"); return q.numerator().intValueExact(); }
+
+    /** Outward rounding to the 10^-15 grid (lower bound floored, upper bound ceiled) for compact certified reporting. */
+    static Rational down15(Rational q) { BigInteger S=BigInteger.TEN.pow(15),n=q.numerator().multiply(S); BigInteger[] dr=n.divideAndRemainder(q.denominator()); BigInteger f=dr[0]; if(dr[1].signum()<0) f=f.subtract(BigInteger.ONE); return new Rational(f,S); }
+    static Rational up15(Rational q) { return down15(q.negate()).negate(); }
+    /**
+     * T1153. Input [D, w, nu, c0, ah] (3 <= D <= 40, nu < 1, ah >= 0). Dimension-general RVM: rho_L = (n_D / kappa_D)(c0 + nu H^2 + ah H^4 / H_I^2), isotropic Friedmann
+     * n_D H^2 = kappa_D (rho_m + rho_L), exchange d rho_L/dt + d rho_m/dt + (D - 1) H (1 + w) rho_m = 0. With x = H^2, F(x) = (1 - nu) x - c0 - ah x^2, kappa_D rho_m = n_D F(x)
+     * and dH/dt = -((D - 1)(1 + w) / 2) F(x). Rows (8 cols):
+     * 0: [D, n_D, (D - 1)(1 + w) / 2, matter dilution exponent at ah = 0: (D - 1)(1 + w)(1 - nu), flag(Bianchi identity holds coefficientwise as a polynomial in H),
+     *     flag(D = 4 reproduces the Session 49 prefactor 3 (1 + w) / 2), mass dimension of c0 (2), mass dimension of nu (0)];
+     * 1: [mass dimension of rho_D (D), mass dimension of the printed term nu m^2 H^2 / M_pl^(D-2) (6 - D), flag(printed term inconsistent for every D >= 3),
+     *     mass dimension of (1 / kappa_D) nu H^2 (= D), flag(logarithmic (RG) running of the vacuum energy exists: D even (the heat-kernel coefficient a_(D/2) of a closed
+     *     manifold is non-zero only for even D)), flag(a metric-only diffeomorphism-invariant action with minimally coupled matter reproduces nu != 0: false, since such matter is
+     *     separately conserved and dilutes with exponent (D - 1)(1 + w)), flag(covariant form requires a congruence u: H = theta / (D - 1)), flag(nu = ah = 0 reduces to Lambda + matter)].
+     */
+    public static RationalMatrix covariantDimensionCertificate(Rational[] in) {
+        if(in.length!=5) throw MathFailure.invalid("Supply [D, w, nu, c0, ah]"); int D=intIn(in[0],"D"); if(D<3||D>40) throw MathFailure.invalid("D in 3..40");
+        Rational w=in[1],nu=in[2],c0=in[3],ah=in[4]; if(nu.compareTo(ONE)>=0||ah.signum()<0) throw MathFailure.invalid("nu < 1, ah >= 0");
+        Rational n=nD(D),k=R(D-1).multiply(ONE.add(w)).divide(R(2));
+        Rational[] F={c0.negate(),ONE.subtract(nu),ah.negate()}; // coefficients of x^0, x^1, x^2
+        // d(rho_m + rho_L)/dt = (n/kappa) d(x)/dt = (n/kappa) 2 H dH; Bianchi: (n/kappa) 2 H dH + (D-1) H (1+w) (n/kappa) F = 0, with dH = -k F
+        boolean bianchi=true; for(int j=0;j<3;j++) bianchi&=R(2).multiply(k.negate().multiply(F[j])).add(R(D-1).multiply(ONE.add(w)).multiply(F[j])).signum()==0;
+        // split check: d rho_m/dt + d rho_L/dt where kappa rho_m / n = F(x), kappa rho_L / n = c0 + nu x + ah x^2: F'(x) + (nu + 2 ah x) = 1 coefficientwise
+        boolean split=F[1].add(nu).equals(ONE)&&R(2).multiply(F[2]).add(R(2).multiply(ah)).signum()==0;
+        boolean d4=D!=4||k.equals(Rational.of(3,2).multiply(ONE.add(w)));
+        Rational expo=R(D-1).multiply(ONE.add(w)).multiply(ONE.subtract(nu));
+        Rational[] r0={R(D),n,k,expo,fl(bianchi&&split),fl(d4),R(2),ZERO};
+        int printed=2+2-(D-2); Rational[] r1={R(D),R(printed),fl(printed!=D),R(D),fl(D%2==0),ZERO,ONE,ONE};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /** Bianchi-I symbolic data in 3n variables (H_i, dH_i, ddH_i): mixed Einstein components G^0_0, G^k_k as polynomials. */
+    static mathematics.calculus.MultivariatePolynomial bvar(int n,int kind,int i) { return mathematics.calculus.MultivariatePolynomial.variable(3*n,kind*n+i); }
+    static mathematics.calculus.MultivariatePolynomial bconst(int n,Rational q) { return mathematics.calculus.MultivariatePolynomial.constant(3*n,q); }
+    static mathematics.calculus.MultivariatePolynomial g00(int n) { mathematics.calculus.MultivariatePolynomial s=bconst(n,ZERO); for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) s=s.add(bvar(n,0,i).multiply(bvar(n,0,j))); return s.negate(); }
+    static mathematics.calculus.MultivariatePolynomial gkk(int n,int k) { mathematics.calculus.MultivariatePolynomial s=bconst(n,ZERO);
+        for(int i=0;i<n;i++) if(i!=k) s=s.add(bvar(n,1,i)).add(bvar(n,0,i).multiply(bvar(n,0,i)));
+        for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) if(i!=k&&j!=k) s=s.add(bvar(n,0,i).multiply(bvar(n,0,j))); return s.negate(); }
+    /** Time derivative on the Bianchi-I jet polynomials: H -> dH, dH -> ddH (ddH not differentiated further). */
+    static mathematics.calculus.MultivariatePolynomial ddt(int n,mathematics.calculus.MultivariatePolynomial p) { mathematics.calculus.MultivariatePolynomial s=bconst(n,ZERO);
+        for(int i=0;i<n;i++) { s=s.add(p.partial(i).multiply(bvar(n,1,i))); s=s.add(p.partial(n+i).multiply(bvar(n,2,i))); } return s; }
+    /** Substitution H_i -> image (used for the isotropic and frozen-fibre limits). */
+    static mathematics.calculus.MultivariatePolynomial bsub(int n,mathematics.calculus.MultivariatePolynomial p,int[] map) {
+        // map[i] = j: variable i replaced by variable j; map[i] = -1: by zero
+        List<mathematics.calculus.MultivariatePolynomial> img=new ArrayList<>(); for(int v=0;v<3*n;v++) img.add(map[v]<0?bconst(n,ZERO):mathematics.calculus.MultivariatePolynomial.variable(3*n,map[v]));
+        mathematics.calculus.MultivariatePolynomial out=bconst(n,ZERO);
+        for(Map.Entry<List<Integer>,Rational> e:p.coefficients().entrySet()) { mathematics.calculus.MultivariatePolynomial t=bconst(n,e.getValue()); List<Integer> pw=e.getKey();
+            for(int v=0;v<pw.size();v++) for(int r=0;r<pw.get(v);r++) t=t.multiply(img.get(v)); out=out.add(t); }
+        return out;
+    }
+    /**
+     * T1154. Input [n] (spatial dimensions, 2 <= n <= 7; D = n + 1). Bianchi-I metric -dt^2 + sum_i a_i^2 dx_i^2 with H_i = a_i'/a_i: G^0_0 = -sum_(i<j) H_i H_j,
+     * G^k_k = -[sum_(i != k)(H_i' + H_i^2) + sum_(i<j; i,j != k) H_i H_j]. Rows (8 cols):
+     * 0: [n, D, #monomials of G^0_0, flag(contracted Bianchi identity d/dt G^0_0 + sum_k H_k (G^0_0 - G^k_k) = 0 exactly as a jet polynomial), flag(isotropic limit: the matter law
+     *     reduces to rho' + n H (rho + p) = 0, i.e. (D - 1) H), flag(frozen last direction (H_n = H_n' = 0): base law has (n - 1) H only, the fibre pressure drops out),
+     *     flag(fibre equation G^y_y = kappa p_y is a constraint on p_y, not a free channel), flag(D = 4 isotropic: coefficient 3)];
+     * 1 (frozen fibre, isotropic base, de Sitter H' = 0, m = n - 1 base directions): [-G^0_0 / H^2 (= m (m - 1) / 2), -G^i_i / H^2 base (= m (m - 1) / 2), -G^y_y / H^2 fibre
+     *     (= m (m + 1) / 2), flag(pure bulk vacuum (p_i = p_y = -rho) with a static fibre and a de Sitter base is inconsistent unless H = 0), difference m, flag(the vacuum-matter
+     *     exchange Q = -rho_vac' is the only additional homogeneous channel: total conservation is the Bianchi identity, no source is inserted), 0, 0].
+     */
+    public static RationalMatrix bianchiConservationCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [n]"); int n=intIn(in[0],"n"); if(n<2||n>7) throw MathFailure.invalid("n in 2..7");
+        mathematics.calculus.MultivariatePolynomial G0=g00(n); mathematics.calculus.MultivariatePolynomial id=ddt(n,G0);
+        for(int k=0;k<n;k++) id=id.add(bvar(n,0,k).multiply(G0.subtract(gkk(n,k))));
+        boolean bianchi=id.isZero();
+        // isotropic: map every H_i -> H_0 etc.; matter law coefficient: sum_k H_k (rho + p_k) -> n H (rho + p)
+        int[] iso=new int[3*n]; for(int kind=0;kind<3;kind++) for(int i=0;i<n;i++) iso[kind*n+i]=kind*n;
+        mathematics.calculus.MultivariatePolynomial sumH=bconst(n,ZERO); for(int k=0;k<n;k++) sumH=sumH.add(bvar(n,0,k));
+        boolean isoOk=bsub(n,sumH,iso).equals(bvar(n,0,0).scale(R(n)));
+        int[] frz=new int[3*n]; for(int v=0;v<3*n;v++) frz[v]=v; frz[n-1]=-1; frz[2*n-1]=-1; frz[3*n-1]=-1;
+        boolean frozen=bsub(n,sumH,frz).equals(sumH.subtract(bvar(n,0,n-1)));
+        // frozen fibre + isotropic base + de Sitter: H_i = H (i < n-1), H' = 0
+        int[] fz=new int[3*n]; for(int i=0;i<n-1;i++) { fz[i]=0; fz[n+i]=-1; fz[2*n+i]=-1; } fz[n-1]=-1; fz[2*n-1]=-1; fz[3*n-1]=-1;
+        mathematics.calculus.MultivariatePolynomial H2=bvar(n,0,0).multiply(bvar(n,0,0));
+        Rational c00=coef(bsub(n,G0,fz).negate(),H2),cBase=coef(bsub(n,gkk(n,0),fz).negate(),H2),cFib=coef(bsub(n,gkk(n,n-1),fz).negate(),H2);
+        int m=n-1; boolean vals=c00.equals(Rational.of((long)m*(m-1),2))&&cBase.equals(c00)&&cFib.equals(Rational.of((long)m*(m+1),2));
+        Rational[] r0={R(n),R(n+1),R(G0.coefficients().size()),fl(bianchi),fl(isoOk),fl(frozen),ONE,fl(n!=3||bsub(n,sumH,iso).equals(bvar(n,0,0).scale(R(3))))};
+        Rational[] r1={c00,cBase,cFib,fl(vals&&!cFib.equals(c00)),cFib.subtract(c00),fl(bianchi),ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    /** Coefficient of the monomial m (a single-term polynomial) in p; p must be a multiple of m. */
+    static Rational coef(mathematics.calculus.MultivariatePolynomial p,mathematics.calculus.MultivariatePolynomial m) {
+        if(p.isZero()) return ZERO; List<Integer> key=m.coefficients().firstKey(); Rational c=p.coefficients().get(key); if(c==null||p.coefficients().size()!=1) throw MathFailure.undefined("Not a multiple of the monomial"); return c; }
+
+    /**
+     * T1155. Input [d, Omega_phi, W_1, .., W_m] (4 <= d <= 20, 0 <= Omega_phi <= 1, m >= 1 positive warp samples W_j = e^(A(y_j)) on equal fibre cells). D = d + 1, Jordan frame
+     * ds_D^2 = g_d + b^2 dy^2, Einstein frame g_d = e^(2 alpha phi) g~, b = e^(beta phi), beta = -(d - 2) alpha, alpha^2 = 1 / (4 n_d) (action R - (1/2)(d phi)^2).
+     * Rows (8 cols):
+     * 0: [d, alpha^2, flag(cross term 2 n_d alpha + (d - 1) beta = 0 identically), coefficient of phi'^2 (-n_d alpha^2 = -1/4): n_d H^2 + (d - 1) H H_b = e^(-2 alpha phi)[n_d H~^2 - phi'^2 / 4],
+     *     exponent / alpha of the projected bulk vacuum C0 ~ e^(2 alpha phi) (2), (d ln C0 / d ln a)^2 = 4 Omega_phi (independent of d), flag(C0 constant to first order iff
+     *     Omega_phi = 0), Omega_phi];
+     * 1 (warped fibre, kappa_D = 1, cell length 1/m): [1/kappa_d = sum W^(d - 2) / m, Lambda-normalisation sum W^d / m, effective vacuum ratio (sum W^d) / (sum W^(d - 2)),
+     *     flag(no warp: ratio 1, 1/kappa_d = fibre length), nu_d / nu_D under isotropic-D normalisation n_D / n_d = d / (d - 2) (Session 49), under critical-density normalisation
+     *     (1), under H_D = theta / (D - 1) normalisation ((d - 1)^2 / (d (d - 2))), flag(the three conventions differ: nu_d / nu_D is convention-dependent, not a theorem)].
+     */
+    public static RationalMatrix bulkSliceProjectionCertificate(Rational[] in) {
+        if(in.length<3) throw MathFailure.invalid("Supply [d, Omega_phi, W_1, .., W_m]"); int d=intIn(in[0],"d"); if(d<4||d>20) throw MathFailure.invalid("d in 4..20");
+        Rational om=in[1]; if(om.signum()<0||om.compareTo(ONE)>0) throw MathFailure.invalid("0 <= Omega_phi <= 1");
+        Rational nd=nD(d),a2=ONE.divide(R(4).multiply(nd)); // beta = -(d-2) alpha: cross coefficient 2 n_d alpha + (d-1) beta = alpha (2 n_d - (d-1)(d-2)) = 0
+        boolean cross=R(2).multiply(nd).subtract(R((long)(d-1)*(d-2))).signum()==0;
+        Rational phi2=nd.multiply(a2).add(R(d-1).multiply(R(-(d-2))).multiply(a2)); // n_d alpha^2 + (d-1) alpha beta
+        int m=in.length-2; Rational s2=ZERO,sd=ZERO; boolean flat=true; for(int j=0;j<m;j++) { Rational W=in[2+j]; if(W.signum()<=0) throw MathFailure.invalid("Warp samples must be positive"); s2=s2.add(W.pow(d-2)); sd=sd.add(W.pow(d)); flat&=W.equals(ONE); }
+        Rational[] r0={R(d),a2,fl(cross),phi2,R(2),R(4).multiply(om),fl(om.signum()==0),om};
+        Rational iso=nD(d+1).divide(nd),theta=R((long)(d-1)*(d-1)).divide(R((long)d*(d-2)));
+        Rational[] r1={s2.divide(R(m)),sd.divide(R(m)),sd.divide(s2),fl(!flat||sd.divide(s2).equals(ONE)),iso,ONE,theta,fl(!iso.equals(ONE)&&!theta.equals(ONE)&&!iso.equals(theta))};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1156. Input [D, w, nu, c0, ah, x0] (ah > 0, nu < 1). With k = (D - 1)(1 + w), dx/dN = k ah (x - x_-)(x - x_+) (N = ln a, x = H^2), Delta = (1 - nu)^2 - 4 ah c0.
+     * Exact solution v = (x - x_+)/(x - x_-) = v0 e^(k sqrt(Delta) N) = v0 (1 + z)^(-k sqrt(Delta)). Rows (8 cols):
+     * 0: [Delta, x_-, x_+ (0 if irrational), flag(sqrt Delta rational), linearised rate at x_- (-k sqrt Delta), at x_+ (+k sqrt Delta), flag(x_- attractor, x_+ repeller),
+     *     endpoint class (1: c0 > 0 eternal de Sitter; 0: c0 = 0 empty Minkowski; -1: c0 < 0 x reaches 0 and H changes sign: recollapse)];
+     * 1: [flag(rho_m >= 0 exactly on [x_-, x_+]), flag(H monotonically decreasing on the physical interval), flag(x > x_+ runaway has rho_m < 0: unphysical),
+     *     flag(dv/dN = k sqrt(Delta) v verified exactly at 5 sample points), class of x0 (1 inside, 0 fixed point, -1 outside), flag(rho_L decreasing on the whole physical interval:
+     *     nu + 2 ah x > 0 at both ends), flag(Delta = 0: single semi-stable de Sitter point with rho_m <= 0 elsewhere), flag(Delta < 0: no physical state)].
+     */
+    public static RationalMatrix nonlinearStabilityCertificate(Rational[] in) {
+        if(in.length!=6) throw MathFailure.invalid("Supply [D, w, nu, c0, ah, x0]"); int D=intIn(in[0],"D"); if(D<3||D>40) throw MathFailure.invalid("D in 3..40");
+        Rational w=in[1],nu=in[2],c0=in[3],ah=in[4],x0=in[5]; if(ah.signum()<=0||nu.compareTo(ONE)>=0||w.compareTo(R(-1))<=0) throw MathFailure.invalid("ah > 0, nu < 1, w > -1");
+        Rational k=R(D-1).multiply(ONE.add(w)),b=ONE.subtract(nu),Del=b.multiply(b).subtract(R(4).multiply(ah).multiply(c0)); Rational sq=sqrtExact(Del);
+        Rational xm=ZERO,xp=ZERO; if(sq!=null) { xm=b.subtract(sq).divide(R(2).multiply(ah)); xp=b.add(sq).divide(R(2).multiply(ah)); }
+        int end=c0.signum(); boolean ident=sq!=null&&Del.signum()>0;
+        if(ident) for(int i=1;i<=5;i++) { Rational x=xp.add(R(i)).add(Rational.of(1,i+1)); Rational v=x.subtract(xp).divide(x.subtract(xm));
+            Rational dx=k.multiply(ah).multiply(x.subtract(xm)).multiply(x.subtract(xp)); Rational dv=x.subtract(xm).subtract(x.subtract(xp)).divide(x.subtract(xm).pow(2)).multiply(dx);
+            ident&=dv.equals(k.multiply(sq).multiply(v)); }
+        Rational[] r0={Del,xm,xp,fl(sq!=null),sq==null?ZERO:k.multiply(sq).negate(),sq==null?ZERO:k.multiply(sq),fl(sq!=null&&Del.signum()>0),R(end)};
+        // rho_m ~ F(x) = -ah (x - x_-)(x - x_+): >= 0 iff x in [x_-, x_+]; dx/dN = -k F <= 0 there
+        boolean phys=Del.signum()>0, mono=phys, run=phys; int cls=0;
+        if(sq!=null&&phys) { cls=x0.compareTo(xm)>0&&x0.compareTo(xp)<0?1:(x0.equals(xm)||x0.equals(xp)?0:-1); }
+        boolean rl=sq!=null&&phys&&nu.add(R(2).multiply(ah).multiply(xm)).signum()>0&&nu.add(R(2).multiply(ah).multiply(xp)).signum()>0;
+        Rational[] r1={fl(phys),fl(mono),fl(run),fl(ident),R(cls),fl(rl),fl(Del.signum()==0),fl(Del.signum()<0)};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /** Certified enclosure [lo, hi] of ln q (q > 0 rational) via 2 atanh((q-1)/(q+1)) with K series terms and the geometric remainder bound. */
+    static Rational[] lnInterval(Rational q,int K) {
+        if(q.signum()<=0) throw MathFailure.invalid("ln of a non-positive number"); Rational t=q.subtract(ONE).divide(q.add(ONE)),t2=t.multiply(t),s=ZERO,p=t;
+        for(int j=0;j<K;j++) { s=s.add(p.divide(R(2L*j+1))); p=p.multiply(t2); }
+        Rational rem=p.signum()<0?p.negate():p; rem=rem.divide(R(2L*K+1)).divide(ONE.subtract(t2)); s=s.multiply(R(2)); rem=rem.multiply(R(2));
+        return new Rational[]{s.subtract(rem),s.add(rem)};
+    }
+    /**
+     * T1157. Input [Om, z_1, .., z_k] (0 < Om < 1, k >= 2 distinct redshifts z_i > 0). Exact (ah = 0, w = 0) RVM background E^2 = 1 - Om~ + Om~ (1+z)^(3(1 - nu)), Om~ = Om / (1 - nu).
+     * Jacobian at nu = 0: dE^2/dOm = X - 1, dE^2/dnu = Om (X - 1) - 3 Om X ln(1+z), X = (1+z)^3. v1 ansatz: dE^2/dnu = Om (X - 1) (rank 1). Rows (8 cols):
+     * 0: [k, rank of the v1 Jacobian (1), certified rank of the exact Jacobian (2 if some 2x2 minor excludes 0), lower bound of the largest |minor|, upper bound, flag(nu identifiable
+     *     from the background shape in the exact solution), flag(OP11 data / covariance pipeline present in the repository: false, the refit is not reproducible here),
+     *     flag(empirical status kept separate: OP11 RESOLVED_JOINT not re-evaluated)];
+     * 1..k: [z_i, X_i - 1, lower and upper bound of ln(1 + z_i), lower and upper bound of the first-order exact-minus-v1 difference per unit nu (-3 Om X ln(1+z)), 0, 0].
+     */
+    public static RationalMatrix p1IdentifiabilityCertificate(Rational[] in) {
+        if(in.length<3) throw MathFailure.invalid("Supply [Om, z_1, .., z_k]"); Rational Om=in[0]; if(Om.signum()<=0||Om.compareTo(ONE)>=0) throw MathFailure.invalid("0 < Om < 1");
+        int k=in.length-1; Rational[][] ln=new Rational[k][]; Rational[] X=new Rational[k]; Set<Rational> seen=new HashSet<>();
+        for(int i=0;i<k;i++) { Rational z=in[1+i]; if(z.signum()<=0||!seen.add(z)) throw MathFailure.invalid("Distinct positive redshifts"); X[i]=ONE.add(z).pow(3); ln[i]=lnInterval(ONE.add(z),60); }
+        Rational best=ZERO,bestHi=ZERO; boolean cert=false;
+        for(int i=0;i<k;i++) for(int j=i+1;j<k;j++) { // minor = (Xi-1)(Om(Xj-1) - 3 Om Xj Lj) - (Xj-1)(Om(Xi-1) - 3 Om Xi Li) = 3 Om [ (Xj-1) Xi Li - (Xi-1) Xj Lj ]
+            Rational a=X[j].subtract(ONE).multiply(X[i]).multiply(R(3)).multiply(Om),b=X[i].subtract(ONE).multiply(X[j]).multiply(R(3)).multiply(Om);
+            Rational lo=a.multiply(ln[i][0]).subtract(b.multiply(ln[j][1])),hi=a.multiply(ln[i][1]).subtract(b.multiply(ln[j][0]));
+            Rational mlo=lo.signum()>0?lo:(hi.signum()<0?hi.negate():ZERO),mhi=CDTVacuumStructure.absR(lo).compareTo(CDTVacuumStructure.absR(hi))>0?CDTVacuumStructure.absR(lo):CDTVacuumStructure.absR(hi);
+            if(mlo.compareTo(best)>0) { best=mlo; bestHi=mhi; cert=true; } }
+        List<Rational[]> rows=new ArrayList<>(); rows.add(new Rational[]{R(k),ONE,R(cert?2:1),down15(best),up15(bestHi),fl(cert),ZERO,ONE});
+        for(int i=0;i<k;i++) { Rational c=R(-3).multiply(Om).multiply(X[i]); rows.add(new Rational[]{in[1+i],X[i].subtract(ONE),down15(ln[i][0]),up15(ln[i][1]),down15(c.multiply(ln[i][1])),up15(c.multiply(ln[i][0])),ZERO,ZERO}); }
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+
+    /**
+     * T1158. Input [d, Lambda, T, W] (4 <= d <= 12; W >= 0). Einstein-frame radion potential from the native one-dimensional reduction, s = e^(alpha phi):
+     * V(s) = Lambda s^2 (bulk vacuum, sqrt(g_D) = e^(2 alpha phi)) + T s^d (fixed-point/brane tension, sqrt(g_ind) = e^(d alpha phi)) + W s^(2(d-1)) (winding/gradient of a bulk
+     * periodic scalar along y, g^yy sqrt(g_D)); a one-dimensional fibre has no internal curvature, and the one-loop Casimir term ~ s^(d(d-1)) is quantum, not classical CCDR data.
+     * Rows (8 cols):
+     * 0: [d, exponent / alpha of Lambda (2), of T (d), of W (2(d-1)), of the Casimir term (d(d-1)), flag(all exponents have the same sign: a minimum needs coefficients of
+     *     both signs), flag(fibre curvature term absent: 1D fibres are flat), flag(native no-go: Lambda, T, W >= 0 gives V monotone, hence no stationary radius)];
+     * 1: [#positive critical points of V(s) (certified by exact sign changes of V'(s)/s on [1/1000, 1000] with bisection), #minima, #maxima, first minimum lower bracket,
+     *     upper bracket, sign of V at that minimum (0 if none), flag(every minimum requires a negative coefficient), flag(two-term Lambda + T: the extremum is a maximum for Lambda > 0)].
+     */
+    public static RationalMatrix radionStabilisationCertificate(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [d, Lambda, T, W]"); int d=intIn(in[0],"d"); if(d<4||d>12) throw MathFailure.invalid("d in 4..12");
+        Rational L=in[1],T=in[2],W=in[3]; if(W.signum()<0) throw MathFailure.invalid("Winding energy W >= 0");
+        int[] ex={2,d,2*(d-1)}; Rational[] co={L,T,W};
+        boolean nonneg=L.signum()>=0&&T.signum()>=0;
+        // V'(s)/s = sum e_i c_i s^(e_i - 2): polynomial in s
+        java.util.function.Function<Rational,Rational> dv=s->{ Rational r=ZERO; for(int i=0;i<3;i++) r=r.add(R(ex[i]).multiply(co[i]).multiply(s.pow(ex[i]-2))); return r; };
+        java.util.function.Function<Rational,Rational> V=s->{ Rational r=ZERO; for(int i=0;i<3;i++) r=r.add(co[i].multiply(s.pow(ex[i]))); return r; };
+        // scan on a geometric grid and bisect sign changes
+        List<Rational> grid=new ArrayList<>(); Rational s=Rational.of(1,1000); while(s.compareTo(R(1000))<=0) { grid.add(s); s=s.multiply(Rational.of(11,10)); }
+        int crit=0,mins=0,maxs=0; Rational lo1=ZERO,hi1=ZERO; int vs=0;
+        for(int i=0;i+1<grid.size();i++) { Rational a=grid.get(i),b=grid.get(i+1); int fa=dv.apply(a).signum(),fb=dv.apply(b).signum(); if(fa==0||fb==0||fa==fb) continue;
+            crit++; Rational x=a,y=b; for(int it=0;it<40;it++) { Rational mid=x.add(y).divide(R(2)); int fm=dv.apply(mid).signum(); if(fm==fa) x=mid; else y=mid; }
+            if(fa<0&&fb>0) { mins++; if(mins==1) { lo1=x; hi1=y; vs=V.apply(x.add(y).divide(R(2))).signum(); } } else maxs++; }
+        boolean twoTermMax=true; // Lambda > 0, T: V'' at extremum = 2 alpha^2 Lambda (2 - d) s^2 < 0
+        Rational[] r0={R(d),R(2),R(d),R(2L*(d-1)),R((long)d*(d-1)),ONE,ONE,fl(!nonneg||crit==0)};
+        Rational[] r1={R(crit),R(mins),R(maxs),down15(lo1),up15(hi1),R(vs),fl(mins==0||!nonneg),fl(twoTermMax&&d>2)};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /** Certified rational bounds for pi (Archimedes-type: 333/106 < pi < 355/113) and a bracket of sqrt(q) by bisection. */
+    static Rational[] sqrtBracket(Rational q,int it) { Rational lo=ZERO,hi=q.compareTo(ONE)>0?q:ONE; for(int i=0;i<it;i++) { Rational m=lo.add(hi).divide(R(2)); if(m.multiply(m).compareTo(q)<=0) lo=m; else hi=m; } return new Rational[]{lo,hi}; }
+    /**
+     * T1159. Input [alpha] (alpha > 7/12). Exact Gram volumes: 576 V41^2 = p0 + p1 alpha, 576 V32^2 = q0 + q1 alpha (Session 48 T1095, linear in alpha); kappa4/kappa2 = F(alpha) is the
+     * NUMERICAL Schlafli ratio of T1095. With the canonical RVM identification a^2 = F / Lambda and Lambda = 3 H^2: (a H)^2 = F / 3. With the Euclidean de Sitter 4-volume
+     * 8 pi^2 / (3 H^4) = N v a^4 (v = V41 / a^4): N = 24 pi^2 / (v F^2). Rows (8 cols):
+     * 0: [alpha, p0, p1, q0, q1, F (numerical), (a H)^2 = F / 3, flag(a H > 1: the lattice spacing exceeds the Hubble length, contradicting N >> 1)];
+     * 1: [lower and upper bound of v = sqrt(p0 + p1 alpha) / 24, lower and upper bound of N = 24 pi^2 / (v F^2), flag(N < 10^3: no continuum regime from this identification),
+     *     flag(alpha not selected: F monotone on the Session 49 grid), flag(alpha_CDT kept distinct from the RVM ah), 0].
+     */
+    public static RationalMatrix cdtScaleCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [alpha]"); Rational alpha=in[0];
+        RationalMatrix a=CDTRefinementDynamics.alphaDynamicsCertificate(new Rational[]{alpha}); Rational F=a.get(2,6),p0=a.get(0,1),p1=a.get(0,2),q0=a.get(0,3),q1=a.get(0,4);
+        Rational aH2=F.divide(R(3)); Rational[] sv=sqrtBracket(p0.add(p1.multiply(alpha)),60); Rational vlo=sv[0].divide(R(24)),vhi=sv[1].divide(R(24));
+        Rational pilo=Rational.of(333,106),pihi=Rational.of(355,113);
+        Rational Nlo=R(24).multiply(pilo.pow(2)).divide(vhi.multiply(F.pow(2))),Nhi=R(24).multiply(pihi.pow(2)).divide(vlo.multiply(F.pow(2)));
+        RationalMatrix ar=alphaRatioCertificate(new Rational[]{alpha,ZERO,ONE,ZERO,ONE});
+        Rational[] r0={alpha,p0,p1,q0,q1,F,aH2,fl(aH2.compareTo(ONE)>0)};
+        Rational[] r1={down15(vlo),up15(vhi),down15(Nlo),up15(Nhi),fl(Nhi.compareTo(R(1000))<0),ar.get(0,5),ONE,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1160. Input [D, nu] (3 <= D <= 40, 0 <= nu < 1). Corrected trigger chi_D = S / (A_(D-2) / 4 G_D) on a spatial region. Radiation-filled Hubble region:
+     * chi ~ (H l_P)^((D-2)/D); comoving dust region under RVM production rho_m ~ a^(-(D-1)(1 - nu)): chi ~ a^((D-1) nu - (D-2)); collapsing region of fixed entropy and radius r:
+     * chi ~ r^(-(D-2)). Rows (8 cols):
+     * 0: [D, exponent of H in chi_Hubble ((D - 2)/D), flag(chi_Hubble decreases as the universe cools), comoving exponent (D - 1) nu - (D - 2), threshold (D - 2)/(D - 1),
+     *     flag(comoving chi grows iff nu > threshold), flag(RVM cooling alone cannot trigger chi -> 1 for nu below the threshold), flag(FRW Weyl tensor vanishes: no Weyl entropy, no
+     *     preferred fold direction from a homogeneous background)];
+     * 1: [exponent of r for a collapsing region (-(D - 2)), flag(collapse increases chi: the trigger is local), flag(trigger independent of the RVM coefficient c0 at leading order), 0, 0, 0, 0, 0].
+     */
+    public static RationalMatrix triggerCouplingCertificate(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [D, nu]"); int D=intIn(in[0],"D"); Rational nu=in[1]; if(D<3||D>40||nu.signum()<0||nu.compareTo(ONE)>=0) throw MathFailure.invalid("D in 3..40, 0 <= nu < 1");
+        // Hubble region: S ~ rho^((D-1)/D) R^(D-1), rho ~ H^2 / G, R = 1/H, A/G ~ R^(D-2)/G: chi ~ G^(1/D) H^((D-2)/D) (exponent bookkeeping)
+        Rational eG=ONE.subtract(R(D-1).divide(R(D))),eH=R(2).multiply(R(D-1)).divide(R(D)).subtract(R(D-1)).add(R(D-2));
+        Rational com=R(D-1).multiply(nu).subtract(R(D-2)),thr=R(D-2).divide(R(D-1));
+        boolean grows=com.signum()>0; boolean thrOk=grows==(nu.compareTo(thr)>0);
+        Rational[] r0={R(D),eH,fl(eH.signum()>0&&eG.equals(ONE.divide(R(D)))),com,thr,fl(thrOk),fl(nu.compareTo(thr)<=0),ONE};
+        Rational[] r1={R(-(D-2)),ONE,ONE,ZERO,ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

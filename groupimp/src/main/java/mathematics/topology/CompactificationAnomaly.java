@@ -97,4 +97,39 @@ public final class CompactificationAnomaly {
         Rational[] r1={Rational.of(1,2),ONE,ONE,fl(nz1==0),R(2),ZERO,fl(nz0>0),ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ================================================================================================ Session 50 (T1174, T1175)
+    /**
+     * T1174. Input [face, alpha, eps (+/-1)]. Chiral matter with the derived lift: the odd-parent Pin-covariance theorem (T1169) forces X = Gamma_F, i.e. the Session 49 option 1, so
+     * T1140 is re-run with option 1 as a derived (not chosen) input. Rows (8 cols):
+     * 0: [flag(T1169: option 1 forced for the odd parent), flag(option 0 excluded), pure colour anomaly (option 1), #weak doublets, dim P', flag(cubic vanishes on P'),
+     *     flag(consistent), flag(option 0 would be inconsistent: T1140 consistency flag of option 0 is 0)];
+     * 1: lift-induced chirality per block (6 entries), flag(P' = Session 48 plane), flag(status upgraded: zero-mode chirality DERIVED conditional on the product convention D = D_M (x) Gamma_F + 1 (x) D_F)].
+     */
+    public static RationalMatrix derivedLiftMatterCertificate(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [face index, alpha, eps]"); int eps=CDTGluedCarrier.intOf(in[2]); if(Math.abs(eps)!=1) throw MathFailure.invalid("eps +/-1");
+        RationalMatrix lift=SpinorCompactification.nativeGammaLiftCertificate(new Rational[]{in[0],in[1],ONE,ZERO});
+        RationalMatrix m1=chiralMatterCertificate(new Rational[]{in[0],in[1],ONE,in[2]}),m0=chiralMatterCertificate(new Rational[]{in[0],in[1],ZERO,in[2]});
+        boolean forced=lift.get(1,5).equals(ONE),excl=lift.get(0,5).equals(ZERO);
+        Rational[] r0={fl(forced),fl(excl),m1.get(0,2),m1.get(0,3),m1.get(0,5),m1.get(0,6),m1.get(0,7),fl(m0.get(0,7).signum()==0)};
+        Rational[] r1={m1.get(1,0),m1.get(1,1),m1.get(1,2),m1.get(1,3),m1.get(1,4),m1.get(1,5),m1.get(1,6),fl(forced&&excl)};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1175. Input [face, alpha, n (2 or 4)]. Jet-space BRST cohomology H^(1,n)(s|d) at weight 0 computed by the native {@link mathematics.geometry.LocalBRSTCohomology} engine
+     * (antifield-independent sector), for u(1) and su(2), compared with the finite zero-mode anomaly tensor of T1145 (option 1). n = 2: full jet sectors (jet bound 2); n = 4:
+     * torus-invariant sectors (jet bound 4). Rows (8 cols):
+     * 0: [n, dim H^(1,n) for u(1), flag(abelian candidate C (dA)^(n/2) is a non-trivial class), dim H^(1,n) for su(2), flag(n = 4: su(2) has no non-trivial weight-0 anomaly class (no
+     *     d-symbol)), dim of invariant cubic tensors on g_P (T1145: 9), flag(every zero-mode anomaly coefficient vanishes (T1145 option 1): the non-trivial classes are present in
+     *     cohomology but carry zero coefficient), flag(antifield-dependent part of H^(1,n)(s|d): BLOCKED, the engine has no antifields)].
+     */
+    public static RationalMatrix jetAnomalyCohomologyCertificate(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [face index, alpha, n]"); int n=CDTGluedCarrier.intOf(in[2]); if(n!=2&&n!=4) throw MathFailure.invalid("n must be 2 or 4");
+        mathematics.geometry.LocalBRSTCohomology u=new mathematics.geometry.LocalBRSTCohomology(n,mathematics.geometry.LocalBRSTCohomology.abelian(1),n),s=new mathematics.geometry.LocalBRSTCohomology(n,mathematics.geometry.LocalBRSTCohomology.su2(),n);
+        int[] N=n==4?new int[n]:null; int hu=u.relativeCohomology(1,n,0,N).cohomology(),hs=s.relativeCohomology(1,n,0,N).cohomology(); boolean nontriv=u.abelianAnomalyIsNontrivial(0);
+        RationalMatrix a=anomalyInflowCertificate(new Rational[]{in[0],in[1]});
+        Rational[] r0={R(n),R(hu),fl(nontriv),R(hs),fl(n!=4||hs==0),a.get(0,1),a.get(0,6),ZERO};
+        return new RationalMatrix(new Rational[][]{r0});
+    }
 }

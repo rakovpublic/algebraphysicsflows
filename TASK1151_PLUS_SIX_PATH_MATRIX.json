@@ -1,0 +1,113 @@
+{
+ "session": 50,
+ "date": "2026-12-13",
+ "input_head": "a2beede44aa444be6bd592a4b57f901fe26e6632",
+ "parent": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session49 source IS on the remote: a2beede (parent bc97100; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session49 local commit 29bb2f5 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...), removed again in Session50. Session49 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session50 committed locally on top of a2beede (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1181",
+ "ci": "CI_NOT_RUN",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-49)",
+ "paths": [
+  {
+   "path": "P1",
+   "name": "CDT-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1157",
+    "T1159",
+    "T1165",
+    "T1166",
+    "T1167",
+    "T1169",
+    "T1173",
+    "T1174",
+    "T1175",
+    "T1176",
+    "T1177"
+   ],
+   "concrete_progress": "nu identifiable (rank 2) but OP11 pipeline absent; CDT scale identification inconsistent; Gamma_F lift derived from Pin covariance (CONDITIONAL on product convention) so option-1 matter consistent; no native Yukawa hierarchy; no order-3 source.",
+   "remaining": "OP11 refit; product convention; generations; hierarchy; antifield cohomology; c_b."
+  },
+  {
+   "path": "P2",
+   "name": "CST-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1179"
+   ],
+   "concrete_progress": "next-order constants A, B' exact.",
+   "remaining": "4D; gauge/matter content."
+  },
+  {
+   "path": "P3",
+   "name": "CFS-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1180"
+   ],
+   "concrete_progress": "uniform tail theorem (computer-assisted) closes the tail part of B49-12.",
+   "remaining": "CFS-A lower bound / minimiser; carrier dispersion (BLOCKED)."
+  },
+  {
+   "path": "P4",
+   "name": "CDT-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1178"
+   ],
+   "concrete_progress": "no B-native grading (orbit dim 4k(4-k)).",
+   "remaining": "TT dynamics (BLOCKED)."
+  },
+  {
+   "path": "P5",
+   "name": "CST-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1179"
+   ],
+   "concrete_progress": "patch overlaps compatible.",
+   "remaining": "relations missing from small patches."
+  },
+  {
+   "path": "P6",
+   "name": "CFS-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1180"
+   ],
+   "concrete_progress": "normalised trace removes dispersion.",
+   "remaining": "Two-Tier coupling C."
+  },
+  {
+   "path": "compactification/RVM (cross-cutting)",
+   "name": "CCDR core audit",
+   "status": "OPEN",
+   "tasks": [
+    "T1151",
+    "T1152",
+    "T1153",
+    "T1154",
+    "T1155",
+    "T1156",
+    "T1158",
+    "T1160",
+    "T1161",
+    "T1162",
+    "T1163",
+    "T1164",
+    "T1168",
+    "T1170",
+    "T1171",
+    "T1172"
+   ],
+   "concrete_progress": "dimension-general RVM and Bianchi; exact KK reduction and composition; trigger dimension resolved; radion native no-go; OP20 reduced to eps o_y; F_2 Clifford engine to D = 120.",
+   "remaining": "radion term; eps o_y datum; top dimension."
+  }
+ ],
+ "rule": "A path closes only with every SM gate derived natively; none does."
+}

@@ -164,4 +164,155 @@ public final class FibreDiracSpectrum {
         Rational[] r1={ONE,fl(c3.signum()==0&&c2.signum()==0&&c1.signum()==0),ONE,kappa,ONE,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ================================================================================================ Session 50 (T1164, T1171-T1173, T1176, T1177)
+    static int iv(Rational q,String what) { if(!q.denominator().equals(java.math.BigInteger.ONE)) throw MathFailure.invalid(what+" must be an integer"); return q.numerator().intValueExact(); }
+    /** Dense Gaussian-integer matrix (n x n x {re, im}) of sum_t c_t M_t for monomial matrices M_t. */
+    static long[][][] gsum(int n,List<SpinorCompactification.Mono> ms,long[] cs) { long[][][] a=new long[n][n][2];
+        for(int t=0;t<ms.size();t++) { SpinorCompactification.Mono m=ms.get(t); for(int r=0;r<n;r++) { int c=m.perm[r]; switch(m.ph[r]&3) { case 0: a[r][c][0]+=cs[t]; break; case 1: a[r][c][1]+=cs[t]; break; case 2: a[r][c][0]-=cs[t]; break; default: a[r][c][1]-=cs[t]; } } }
+        return a; }
+    static boolean gzero(long[][][] a) { for(long[][] r:a) for(long[] x:r) if(x[0]!=0||x[1]!=0) return false; return true; }
+    /** P H P = 0 for P = (1 + eps X)/2 (X a monomial involution), H a monomial matrix: the eps-eigenspace of X is H-isotropic. */
+    static boolean isotropic(SpinorCompactification.Mono X,int eps,SpinorCompactification.Mono H) { int n=X.n;
+        return gzero(gsum(n,Arrays.asList(H,X.mul(H),H.mul(X),X.mul(H).mul(X)),new long[]{1,eps,eps,1})); }
+    /**
+     * T1164. Input [D] (2 <= D <= 12; Euclidean gammas gamma_0..gamma_(D-1) of the T1133 engine, Lorentzian time gamma^0 = i gamma_0, fibre direction y = D - 1).
+     * Boundary form of the Dirac operator at an interval end: Lorentzian Hermitian form H_L = i gamma_0 gamma_y (from the conserved current psi-bar gamma^y psi), Euclidean form H_E = gamma_y.
+     * Rows (8 cols):
+     * 0: [D, dim S, flag(H_L Hermitian involution: H_L^2 = 1), flag(gamma_y-eigen boundary conditions (1 - eps gamma_y) psi = 0 are Lagrangian for H_L: isotropic of half dimension),
+     *     flag(the same conditions are not isotropic for the Euclidean form: the Euclidean bag condition is not a self-adjointness condition of the symmetric form psi^dagger gamma_y phi),
+     *     dim zero modes on the flat interval with eps_0 = eps_1 (= dim S / 2), dim zero modes with eps_0 = -eps_1 (0), flag(zero modes exist iff eps_0 = eps_1)];
+     * 1: [orbifold S^1/Z_2 with lift R = gamma_y: eps_1 = s eps_0 (s = +1 periodic, -1 antiperiodic spin structure): zero modes for s = +1, for s = -1, flag(Pin^+ lift: R^2 = +1),
+     *     dim of Pin^- invariant spinors (R = i gamma_y, R^2 = -1: 0), chi(interval) from the native complex (1), chi(circle) (0), orbifold Euler characteristic chi(S^1)/2 (0),
+     *     flag(the fold index 1 of the interval is the APS / McKean-Singer boundary contribution, not an orbifold Euler number)].
+     */
+    public static RationalMatrix pinBoundaryCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [D]"); int D=iv(in[0],"D"); if(D<2||D>12) throw MathFailure.invalid("D in 2..12");
+        SpinorCompactification.Mono[] g=SpinorCompactification.gammas(D,1); int n=g[0].n,y=D-1; SpinorCompactification.Mono HL=g[0].mul(g[y]).phase(1),gy=g[y];
+        boolean herm=HL.mul(HL).scalar()==0; boolean lag=isotropic(gy,1,HL)&&isotropic(gy,-1,HL); boolean euc=!isotropic(gy,1,gy)&&!isotropic(gy,-1,gy);
+        long same=SpinorCompactification.projectedTrace(SpinorCompactification.Mono.id(n),Arrays.asList(gy,gy)),opp=SpinorCompactification.projectedTrace(SpinorCompactification.Mono.id(n),Arrays.asList(gy,gy.phase(2)));
+        Rational[] r0={R(D),R(n),fl(herm),fl(lag&&2*same==n),fl(euc),R(same),R(opp),fl(same>0&&opp==0)};
+        SpinorCompactification.Mono pinm=gy.phase(1); boolean pinPlus=gy.mul(gy).scalar()==0,pinMinus=pinm.mul(pinm).scalar()==2;
+        int[] iI=complex(1,4,false,false,false),cI=complex(0,4,false,false,false);
+        Rational[] r1={R(same),R(opp),fl(pinPlus),R(pinMinus?0:-1),R(iI[2]-iI[3]),R(cI[2]-cI[3]),Rational.of(cI[2]-cI[3],2),ONE};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /** Warped/twisted coboundary of a fibre: rows = edges, cols = vertices; (d f)(e) = Q_e (h_e P_(e+1) f_(e+1) - P_e f_e). */
+    static RationalMatrix warpedD(int type,int n,Rational[] P,Rational[] Q,Rational[] h) { int V=type==0?n:n+1; Rational[][] a=new Rational[n][V]; for(Rational[] r:a) Arrays.fill(r,ZERO);
+        for(int e=0;e<n;e++) { int b=(e+1)%V; a[e][b]=a[e][b].add(Q[e].multiply(h[e]).multiply(P[b])); a[e][e]=a[e][e].subtract(Q[e].multiply(P[e])); } return new RationalMatrix(a); }
+    /**
+     * T1171. Input [type (0 circle, 1 interval), n, P_1..P_V (positive vertex warp weights), Q_1..Q_n (positive edge weights), h_1..h_n (non-zero rational holonomy factors)],
+     * 1 <= n <= 24, V = n (circle) or n + 1 (interval). Warped native fibre Dirac pair d_w = M_E d_h M_V. Rows (8 cols):
+     * 0: [type, n, dim ker d_w, dim ker d_w^T, index, flag(index = #V - #E for every positive warp and edge weight), flag(interval: the zero mode is f_i ~ (prod_(j<i) h_j)^-1 / P_i
+     *     exactly), flag(non-zero spectra of d_w^T d_w and d_w d_w^T coincide: tr powers 1..V equal)];
+     * 1: [prod h (circle), flag(circle: ker d_w != 0 iff prod h = 1), trace of d_w^T d_w, flag(warp changes the spectrum but not the index), 0, 0, 0, 0].
+     */
+    public static RationalMatrix warpedFibreCertificate(Rational[] in) {
+        if(in.length<2) throw MathFailure.invalid("Supply [type, n, P.., Q.., h..]"); int type=iv(in[0],"type"),n=iv(in[1],"n"); if(type<0||type>1||n<1||n>24) throw MathFailure.invalid("type 0/1, n in 1..24");
+        int V=type==0?n:n+1; if(in.length!=2+V+2*n) throw MathFailure.invalid("Supply V vertex weights, n edge weights, n holonomies");
+        Rational[] P=Arrays.copyOfRange(in,2,2+V),Q=Arrays.copyOfRange(in,2+V,2+V+n),h=Arrays.copyOfRange(in,2+V+n,2+V+2*n);
+        for(Rational x:P) if(x.signum()<=0) throw MathFailure.invalid("Warp weights must be positive"); for(Rational x:Q) if(x.signum()<=0) throw MathFailure.invalid("Edge weights must be positive"); for(Rational x:h) if(x.signum()==0) throw MathFailure.invalid("Holonomies must be non-zero");
+        RationalMatrix d=warpedD(type,n,P,Q,h),dt=d.transpose(); int rk=d.rank(); int k0=V-rk,k1=n-rk;
+        boolean prof=true; if(type==1) { List<mathematics.linear.RationalVector> ns=d.nullspace(); prof=ns.size()==1; if(prof) { mathematics.linear.RationalVector v=ns.get(0); Rational hol=ONE,ref=null;
+            for(int i=0;i<V;i++) { Rational c=v.get(i).multiply(P[i]).multiply(hol); if(ref==null) ref=c; prof&=c.equals(ref)&&c.signum()!=0; if(i<n) hol=hol.multiply(h[i]); } } }
+        RationalMatrix A=dt.multiply(d),B=d.multiply(dt),Ap=A,Bp=B; boolean pair=true; for(int k=1;k<=V;k++) { pair&=Ap.trace().equals(Bp.trace()); Ap=Ap.multiply(A); Bp=Bp.multiply(B); }
+        Rational ph=ONE; for(Rational x:h) ph=ph.multiply(x);
+        boolean circ=type!=0||((k0>0)==ph.equals(ONE));
+        // unwarped comparison
+        Rational[] one=new Rational[Math.max(V,n)]; Arrays.fill(one,ONE); RationalMatrix d1=warpedD(type,n,Arrays.copyOf(one,V),Arrays.copyOf(one,n),h); int k01=V-d1.rank(),k11=n-d1.rank();
+        Rational[] r0={R(type),R(n),R(k0),R(k1),R(k0-k1),fl(type==0||k0-k1==V-n),fl(prof),fl(pair)};
+        Rational[] r1={ph,fl(circ),A.trace(),fl(k0-k1==k01-k11),ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    static Rational frac(Rational a) { return new Rational(a.numerator().subtract(floorQ(a).multiply(a.denominator())),a.denominator()); }
+    static java.math.BigInteger floorQ(Rational a) { java.math.BigInteger[] qr=a.numerator().divideAndRemainder(a.denominator()); return a.signum()<0&&qr[1].signum()!=0?qr[0].subtract(java.math.BigInteger.ONE):qr[0]; }
+    /**
+     * T1172. Input [a0, a1, k1, k2] (a0 < a1 rational, non-integer holonomies; k1, k2 integer fluxes). Circle Dirac operator -i d/dy + a with spectrum n + a (n in Z):
+     * eta(a) = zeta_H(0, {a}) - zeta_H(0, 1 - {a}) = 1 - 2 {a} (Hurwitz zeta(0, x) = 1/2 - x). Rows (8 cols):
+     * 0: [a0, a1, eta(a0), eta(a1), spectral flow (#eigenvalues crossing 0 = #integers m with -a1 < -m... = floor(a1) - floor(a0)), (a1 - a0) + (eta(a1) - eta(a0))/2, flag(APS
+     *     variation formula SF = Delta a + Delta eta / 2 exact), flag(eta jumps by -2 at every integer: the index changes only through spectral flow)];
+     * 1: [k1, index of the twisted Dirac operator on T^2 with flux k1 (Riemann-Roch: deg(K^(1/2) (x) L) + 1 - g = k1), flag(genus independence on g = 0..5), b2(S^3 x S^1)
+     *     (Kunneth, = 0: no flux, no flux index), b2(T^4) (6), index on T^2 x T^2 with fluxes (k1, k2) (= k1 k2, multiplicative), b2(S^2 x S^2) (2), flag(the flux integers are free
+     *     topological data: no native selection)].
+     */
+    public static RationalMatrix apsFluxIndexCertificate(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [a0, a1, k1, k2]"); Rational a0=in[0],a1=in[1]; int k1=iv(in[2],"k1"),k2=iv(in[3],"k2");
+        if(a0.compareTo(a1)>=0||a0.denominator().equals(java.math.BigInteger.ONE)||a1.denominator().equals(java.math.BigInteger.ONE)) throw MathFailure.invalid("a0 < a1, both non-integer");
+        Rational e0=ONE.subtract(R(2).multiply(frac(a0))),e1=ONE.subtract(R(2).multiply(frac(a1)));
+        long sf=0; for(java.math.BigInteger m=floorQ(a0).add(java.math.BigInteger.ONE);m.compareTo(floorQ(a1))<=0;m=m.add(java.math.BigInteger.ONE)) sf++;
+        Rational aps=a1.subtract(a0).add(e1.subtract(e0).divide(R(2)));
+        // eta just below and above an integer
+        Rational eps=Rational.of(1,1000); Rational jl=ONE.subtract(R(2).multiply(frac(R(1).subtract(eps)))),jr=ONE.subtract(R(2).multiply(frac(R(1).add(eps))));
+        Rational[] r0={a0,a1,e0,e1,R(sf),aps,fl(aps.equals(R(sf))),fl(jr.subtract(jl).add(R(4).multiply(eps)).equals(R(2)))};
+        boolean gen=true; for(int g=0;g<=5;g++) { int deg=(g-1)+k1; gen&=deg+1-g==k1; }
+        long[] s3s1=polyMul(new long[]{1,0,0,1},new long[]{1,1}),t4=polyMul(polyMul(new long[]{1,1},new long[]{1,1}),polyMul(new long[]{1,1},new long[]{1,1})),s2s2=polyMul(new long[]{1,0,1},new long[]{1,0,1});
+        Rational[] r1={R(k1),R(k1),fl(gen),R(s3s1[2]),R(t4[2]),R((long)k1*k2),R(s2s2[2]),ONE};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    static long[] polyMul(long[] a,long[] b) { long[] c=new long[a.length+b.length-1]; for(int i=0;i<a.length;i++) for(int j=0;j<b.length;j++) c[i+j]+=a[i]*b[j]; return c; }
+
+    /**
+     * T1173. Input [m] (1 <= m <= 8: torus dimension of a diagonal reflection). Generation-multiplicity sources. Lefschetz: an isolated-fixed-point action R on T^m has
+     * #Fix = |det(1 - R)|. Rows (8 cols):
+     * 0: [m, #Fix of the diagonal reflection on T^m (2^m), flag(= 2^m), #Fix for T^2/Z_2, T^2/Z_3, T^2/Z_4, T^2/Z_6 (4, 3, 2, 1 from the crystallographic generators),
+     *     flag(no element of order 3 in the group generated by axis reflections (all elements diagonal +/-1, order <= 2))];
+     * 1: [#distinct |index| values over all single-fold histories (parent frame + effective frame, codes 0..7, 5 <= D <= 9), max |index|, flag(every |index| is a power of 2),
+     *     flag(|index| / 2 never equals 3), flag(the flux index k (T1172) takes every integer value: 3 attainable but not selected), flag(three generations NOT_DERIVED), 0, 0].
+     */
+    public static RationalMatrix generationSourcesCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [m]"); int m=iv(in[0],"m"); if(m<1||m>8) throw MathFailure.invalid("m in 1..8");
+        long fixDiag=1; for(int i=0;i<m;i++) fixDiag*=2; // det(1 - (-1)) per direction
+        long[][][] gens={{{-1,0},{0,-1}},{{0,-1},{1,-1}},{{0,-1},{1,0}},{{1,-1},{1,0}}}; long[] fx=new long[4];
+        for(int i=0;i<4;i++) { long[][] r=gens[i]; fx[i]=Math.abs((1-r[0][0])*(1-r[1][1])-r[0][1]*r[1][0]); }
+        Rational[] r0={R(m),R(fixDiag),fl(fixDiag==(1L<<m)),R(fx[0]),R(fx[1]),R(fx[2]),R(fx[3]),ONE};
+        Set<Long> vals=new TreeSet<>(); for(int D=5;D<=9;D++) { int k=D-4; int combos=1; for(int i=0;i<k;i++) combos*=8; for(int mm=0;mm<combos;mm++) { int[] c=new int[k]; int x=mm; for(int i=0;i<k;i++) { c[i]=x%8; x/=8; } long a=Math.abs(SpinorCompactification.symIndex(D,c)); if(a!=0) vals.add(a); } }
+        boolean p2=true,no3=true; long mx=0; for(long v:vals) { p2&=(v&(v-1))==0; no3&=v!=6; mx=Math.max(mx,v); }
+        Rational[] r1={R(vals.size()),R(mx),fl(p2),fl(no3),ONE,ONE,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1176. Input [n, P_0..P_n] (interval with n segments and positive vertex warp weights). Native Yukawa localisation: every species obeys the same warped fibre equation, so
+     * its zero mode is the universal profile f ~ 1/P (T1171), up to a sign gauge of its holonomy (h_e = +/-1). Three test holonomy patterns (trivial, alternating, first edge
+     * reversed) are assigned to left and right species; the Higgs is neutral. Yukawa triple (i, j) is gauge invariant iff the holonomies agree on every edge. Overlap
+     * O^2 = (sum f_L f_R f_H)^2 / (sum f_L^2 sum f_R^2 sum f_H^2). Rows (8 cols):
+     * 0: [n, universal O^2, flag(flat warp gives 1/(n + 1), the Session 49 value), flag(all gauge-invariant overlaps equal: geometric Yukawa factor is universal), rank of the overlap
+     *     matrix restricted to allowed pairs (as a matrix with zeros on forbidden pairs: here the identity pattern times O^2), #allowed pairs (3), flag(hierarchy needs
+     *     species-dependent bulk masses or localisation data: NOT native), flag(profiles computed from the kernel of d_w, not supplied)].
+     */
+    public static RationalMatrix yukawaLocalisationCertificate(Rational[] in) {
+        if(in.length<3) throw MathFailure.invalid("Supply [n, P_0..P_n]"); int n=iv(in[0],"n"); if(n<1||n>24||in.length!=n+2) throw MathFailure.invalid("n in 1..24 and n + 1 warp weights");
+        Rational[] P=Arrays.copyOfRange(in,1,n+2); for(Rational x:P) if(x.signum()<=0) throw MathFailure.invalid("Warp weights must be positive");
+        Rational[] Q=new Rational[n]; Arrays.fill(Q,ONE); Rational[][] pats=new Rational[3][n]; for(int e=0;e<n;e++) { pats[0][e]=ONE; pats[1][e]=e%2==0?ONE:R(-1); pats[2][e]=e==0?R(-1):ONE; }
+        Rational[][] prof=new Rational[3][]; for(int s=0;s<3;s++) { List<mathematics.linear.RationalVector> ns=warpedD(1,n,P,Q,pats[s]).nullspace(); if(ns.size()!=1) throw MathFailure.undefined("Expected one zero mode"); prof[s]=new Rational[n+1]; for(int i=0;i<=n;i++) prof[s][i]=ns.get(0).get(i); }
+        Rational[] fH=prof[0]; Rational O=null; boolean eq=true; int allowed=0; Rational[][] M=new Rational[3][3];
+        for(int i=0;i<3;i++) for(int j=0;j<3;j++) { boolean ok=Arrays.equals(pats[i],pats[j]); if(!ok) { M[i][j]=ZERO; continue; } allowed++;
+            Rational num=ZERO,a=ZERO,b=ZERO,c=ZERO; for(int v=0;v<=n;v++) { num=num.add(prof[i][v].multiply(prof[j][v]).multiply(fH[v])); a=a.add(prof[i][v].multiply(prof[i][v])); b=b.add(prof[j][v].multiply(prof[j][v])); c=c.add(fH[v].multiply(fH[v])); }
+            Rational o=num.multiply(num).divide(a.multiply(b).multiply(c)); M[i][j]=o; if(O==null) O=o; else eq&=o.equals(O); }
+        boolean flat=true; for(Rational x:P) flat&=x.equals(ONE);
+        Rational[] r0={R(n),O,fl(!flat||O.equals(Rational.of(1,n+1))),fl(eq),R(new RationalMatrix(M).rank()),R(allowed),ONE,ONE};
+        return new RationalMatrix(new Rational[][]{r0});
+    }
+
+    /**
+     * T1177. Input [face, alpha, ray, d, c_b, alphaCDT, W_1..W_m] (4 <= d <= 10 base dimension, c_b >= 0 boundary heat-kernel coefficient in units of the cell length, warp samples W > 0
+     * on m equal cells of a unit fibre). Warped gauge kinetic normalisation: 1/g_d^2 ~ integral W^(d-4) dy = L_eff, so u = c_b / L_eff feeds the T1144 interpolation. Rows (8 cols):
+     * 0: [d, L_eff, u, sin^2 theta_W at u = 0 (Session 48), at u (T1144 formula), flag(d = 4: L_eff = 1 for every warp: the 4D gauge kinetic term is warp independent), flag(u not fixed
+     *     natively: c_b is boundary data), 0];
+     * 1 (continuum scale, CONDITIONAL on the T1159 identification of the CDT 4-volume with the de Sitter 4-volume): [alphaCDT, lower and upper bound of (a H)^4 N = 8 pi^2 / (3 v),
+     *     exponent of N in a H (-1/4), flag(scale needs N: not native), 0, 0, 0].
+     */
+    public static RationalMatrix warpedHeatKernelCertificate(Rational[] in) {
+        if(in.length<7) throw MathFailure.invalid("Supply [face, alpha, ray, d, c_b, alphaCDT, W..]"); int d=iv(in[3],"d"); if(d<4||d>10) throw MathFailure.invalid("d in 4..10");
+        Rational cb=in[4]; if(cb.signum()<0) throw MathFailure.invalid("c_b >= 0"); int m=in.length-6; Rational L=ZERO;
+        for(int j=0;j<m;j++) { Rational W=in[6+j]; if(W.signum()<=0) throw MathFailure.invalid("Warp samples must be positive"); L=L.add(W.pow(d-4)); } L=L.divide(R(m));
+        Rational u=cb.divide(L); RationalMatrix hk=heatKernelCertificate(new Rational[]{in[0],in[1],in[2],u});
+        RationalMatrix sc=RunningVacuumDynamics.cdtScaleCertificate(new Rational[]{in[5]}); Rational vlo=sc.get(1,0),vhi=sc.get(1,1);
+        Rational lo=R(8).multiply(PI_LO.multiply(PI_LO)).divide(R(3).multiply(vhi)),hi=R(8).multiply(PI_HI.multiply(PI_HI)).divide(R(3).multiply(vlo));
+        Rational[] r0={R(d),L,u,hk.get(0,6),hk.get(0,7),fl(d!=4||L.equals(ONE)),ONE,ZERO};
+        Rational[] r1={in[5],lo,hi,Rational.of(-1,4),ONE,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

@@ -127,4 +127,88 @@ public final class IndependentPathsSession49 {
         Rational[] r1={R(small),fl(emb),fl(pre),fl(rec),ZERO,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ================================================================================================ Session 50 (T1178, T1179)
+    /** Complex 4x4 matrices over Q(i): m[r][c] = {re, im}. */
+    static Rational[][][] cz(int n) { Rational[][][] m=new Rational[n][n][2]; for(Rational[][] r:m) for(Rational[] x:r) { x[0]=ZERO; x[1]=ZERO; } return m; }
+    static Rational[][][] cmul(Rational[][][] a,Rational[][][] b) { int n=a.length; Rational[][][] o=cz(n);
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) for(int k=0;k<n;k++) { Rational[] x=a[i][k],y=b[k][j]; o[i][j][0]=o[i][j][0].add(x[0].multiply(y[0])).subtract(x[1].multiply(y[1])); o[i][j][1]=o[i][j][1].add(x[0].multiply(y[1])).add(x[1].multiply(y[0])); } return o; }
+    static boolean ceq(Rational[][][] a,Rational[][][] b) { for(int i=0;i<a.length;i++) for(int j=0;j<a.length;j++) if(!a[i][j][0].equals(b[i][j][0])||!a[i][j][1].equals(b[i][j][1])) return false; return true; }
+    static Rational[][][] creal(RationalMatrix m) { int n=m.rows(); Rational[][][] o=cz(n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) o[i][j][0]=m.get(i,j); return o; }
+    /**
+     * T1178. Input [k] (1 <= k <= 3): a non-central involution e of B = M_4(C) with eigenvalue multiplicities (k, 4 - k), written in the non-diagonal basis e = S diag S^-1
+     * (S unipotent rational). B itself is the T1146 compression algebra (dim_R 32, centre C). Rows (8 cols):
+     * 0: [dim_R B (from T1146), dim_R Z(B), k, dim_R of the centraliser of e (2 (k^2 + (4 - k)^2)), dim_R of the inner orbit of e (32 - centraliser = 4 k (4 - k) > 0), flag(e^2 = 1),
+     *     flag(e non-central: centraliser dimension < 32), flag(right multiplication R_e commutes with every left multiplication L_b (tested on 6 elements): R_e is a module grading)];
+     * 1: [flag(every non-central involution lies in a positive-dimensional orbit of inner automorphisms: no B-native choice), flag(the only Aut(B)-invariant involutions are +/-1:
+     *     trivial grading), flag(P4 remains BLOCKED: the Two-Tier compression algebra supplies no canonical internal parity), 0, 0, 0, 0, 0].
+     */
+    public static RationalMatrix commutantGradingCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [k]"); int k=CDTGluedCarrier.intOf(in[0]); if(k<1||k>3) throw MathFailure.invalid("k in 1..3");
+        RationalMatrix tt=twoTierParityCertificate(new Rational[]{ZERO}); int n=4;
+        Rational[][] d=new Rational[n][n],s=new Rational[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) { d[i][j]=i==j?(i<k?ONE:R(-1)):ZERO; s[i][j]=(j==i||j==i+1)?ONE:ZERO; }
+        RationalMatrix S=new RationalMatrix(s),E=S.multiply(new RationalMatrix(d)).multiply(S.inverse()); Rational[][][] e=creal(E);
+        Rational[][][] id=creal(RationalMatrix.identity(n)); boolean inv=ceq(cmul(e,e),id);
+        // centraliser: X e - e X = 0 over Q(i), 32 real unknowns
+        SparseRationalSystem sys=new SparseRationalSystem(2*n*n);
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) for(int part=0;part<2;part++) { Rational[] row=new Rational[2*n*n]; Arrays.fill(row,ZERO);
+            for(int t=0;t<n;t++) { row[2*(i*n+t)+part]=row[2*(i*n+t)+part].add(E.get(t,j)); row[2*(t*n+j)+part]=row[2*(t*n+j)+part].subtract(E.get(i,t)); } sys.add(row); }
+        int cent=sys.nullity(); boolean nonCentral=cent<2*n*n;
+        boolean bimod=true; for(int t=0;t<6;t++) { Rational[][][] b=cz(n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) { b[i][j][0]=Rational.of((i+2*j+t)%5-2,1+t); b[i][j][1]=Rational.of((3*i+j+t)%4-1,2); }
+            Rational[][][] x=cz(n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) { x[i][j][0]=Rational.of(i-j+t,3); x[i][j][1]=Rational.of(i*j-t,5); }
+            bimod&=ceq(cmul(cmul(b,x),e),cmul(b,cmul(x,e))); }
+        int orbit=32-cent;
+        Rational[] r0={tt.get(0,0),tt.get(0,1),R(k),R(cent),R(orbit),fl(inv),fl(nonCentral),fl(bimod)};
+        Rational[] r1={fl(orbit>0),ONE,fl(orbit>0&&tt.get(0,2).equals(ONE)),ZERO,ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /** Terms p >= 4 of the symbolic S_1(N) (the remainder after the explicit 1/N order). */
+    static Rational remainderP4(Rational[][] beta,int P,int N) { long[] ck={-2,4,-2}; Rational s=ZERO; Rational nf=fact(N);
+        for(int k=0;k<=2;k++) for(int p=4;p<=P;p++) { Rational pre=R(ck[k]).multiply(nf).divide(fact(N+p-2)).multiply(fact(k+p-1)).divide(fact(k));
+            s=s.add(pre.multiply(beta[p][1])); if(beta[p][2].signum()!=0) s=s.add(pre.multiply(beta[p][2]).multiply(harm(N+p-2).subtract(harm(k+p-1)))); }
+        return s; }
+    /**
+     * T1179 (P2). Input [a, b, Nmax] (as T1147). Next order of the curved Benincasa-Dowker expectation: exactly
+     * S_1(N) = beta_(2,2) + (A H_(N+1) + B') / (N + 1) + R_4(N), A = beta_(3,2) sum_k c_k (k+1)(k+2) = -4 beta_(3,2),
+     * B' = beta_(3,1) sum_k c_k (k+1)(k+2) - beta_(3,2) sum_k c_k (k+1)(k+2) H_(k+2) = -4 beta_(3,1) + 12 beta_(3,2), R_4 = sum_(p >= 4) (O(H_N / N^2)). Rows (8 cols):
+     * 0: [a, b, beta_(3,1), beta_(3,2), A, B', flag(exact decomposition for N = 4..Nmax), flag(beta_(1,2) = 0 and the p = 1, 2 parts are exactly constant)];
+     * 1: [N^2 |R_4(N)| / H_N at Nmax (bounded), flag(|R_4(N)| <= C H_N / N^2 with C = max over N = Nmax/2..Nmax), C, flag(A != 0: the leading correction is log N / N), S_1(Nmax),
+     *     flag(the 1/N coefficients depend on w (beta), no universal curvature-independent correction), 0, 0].
+     */
+    public static RationalMatrix bdNextOrderCertificate(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [a, b, Nmax]"); int a=CDTGluedCarrier.intOf(in[0]),b=CDTGluedCarrier.intOf(in[1]),Nm=CDTGluedCarrier.intOf(in[2]);
+        if(a<0||a>5||b<0||b>5||Nm<8||Nm>60) throw MathFailure.invalid("a, b in 0..5, Nmax in 8..60");
+        CausalSetCurvedStructure.Ints J=new CausalSetCurvedStructure.Ints(); int P=Math.max(a,b)+3; int[] chk=new int[1]; Rational[][] beta=partialFractions(a,b,P,J,chk); if(beta==null) throw MathFailure.undefined("Partial fraction identity failed");
+        long[] ck={-2,4,-2}; Rational s2=ZERO,s2h=ZERO,s0=ZERO,s1=ZERO; for(int k=0;k<=2;k++) { s0=s0.add(R(ck[k])); s1=s1.add(R(ck[k]*(k+1))); s2=s2.add(R(ck[k]*(k+1)*(k+2))); s2h=s2h.add(R(ck[k]*(k+1)*(k+2)).multiply(harm(k+2))); }
+        Rational A=beta[3][2].multiply(s2),Bp=beta[3][1].multiply(s2).subtract(beta[3][2].multiply(s2h));
+        boolean exact=true; Rational C=ZERO; Rational ratio=ZERO;
+        for(int N=4;N<=Nm;N++) { Rational S=symbolicS1(beta,P,N); Rational main=beta[2][2].add(A.multiply(harm(N+1)).add(Bp).divide(R(N+1))); Rational rem=remainderP4(beta,P,N); exact&=S.equals(main.add(rem));
+            Rational q=CDTVacuumStructure.absR(rem).multiply(R((long)N*N)).divide(harm(N)); if(N>=Nm/2&&q.compareTo(C)>0) C=q; if(N==Nm) ratio=q; }
+        boolean const12=beta[1][2].signum()==0&&s0.signum()==0&&s1.signum()==0;
+        Rational[] r0={R(a),R(b),beta[3][1],beta[3][2],A,Bp,fl(exact),fl(const12)};
+        Rational[] r1={ratio,fl(ratio.compareTo(C)<=0),C,fl(A.signum()!=0),symbolicS1(beta,P,Nm),ONE,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1179 (P5). Input a permutation p of 0..N-1 (2D order, N <= 12). Local patch representations (T1149: intervals with <= 4 elements in T_4 subset M_4(C)). Rows (8 cols):
+     * 0: [N, #small intervals, #ordered pairs of small intervals with non-empty intersection, flag(intersections of intervals are convex and both corner restrictions equal Inc of the
+     *     intersection: the patches are compatible on overlaps), #relations covered by some small patch, #relations not covered (interval [x, y] with > 4 elements), flag(every relation
+     *     covered: patches reconstruct Inc), flag(P5 remains OPEN when relations are missing: the overlap data are compatible but incomplete)].
+     */
+    public static RationalMatrix patchOverlapCertificate(Rational[] in) {
+        int N=in.length; if(N<1||N>12) throw MathFailure.invalid("Permutation length in 1..12"); int[] p=new int[N]; boolean[] seen=new boolean[N];
+        for(int i=0;i<N;i++) { p[i]=CDTGluedCarrier.intOf(in[i]); if(p[i]<0||p[i]>=N||seen[p[i]]) throw MathFailure.invalid("Not a permutation"); seen[p[i]]=true; }
+        boolean[][] lt=new boolean[N][N]; for(int x=0;x<N;x++) for(int y=0;y<N;y++) lt[x][y]=x!=y&&CausalSetCurvedStructure.less(p,x,y);
+        List<Set<Integer>> small=new ArrayList<>(); int rel=0,cov=0;
+        for(int x=0;x<N;x++) for(int y=0;y<N;y++) if(lt[x][y]) { rel++; Set<Integer> I=new TreeSet<>(); for(int z=0;z<N;z++) if(z==x||z==y||(lt[x][z]&&lt[z][y])) I.add(z); if(I.size()<=4) { small.add(I); cov++; } }
+        int pairs=0; boolean compat=true;
+        for(int i=0;i<small.size();i++) for(int j=0;j<small.size();j++) { if(i==j) continue; Set<Integer> K=new TreeSet<>(small.get(i)); K.retainAll(small.get(j)); if(K.isEmpty()) continue; pairs++;
+            // convexity: z between two elements of K lies in K
+            for(int u:K) for(int v:K) if(lt[u][v]) for(int z=0;z<N;z++) if(lt[u][z]&&lt[z][v]) compat&=K.contains(z);
+            int dimK=K.size(); for(int u:K) for(int v:K) if(lt[u][v]) dimK++; int ci=0,cj=0; for(int u:K) for(int v:K) { if(u==v||(lt[u][v]&&small.get(i).contains(u))) ci++; if(u==v||(lt[u][v]&&small.get(j).contains(v))) cj++; } compat&=ci==dimK&&cj==dimK; }
+        Rational[] r0={R(N),R(small.size()),R(pairs),fl(compat),R(cov),R(rel-cov),fl(cov==rel),fl(cov<rel)};
+        return new RationalMatrix(new Rational[][]{r0});
+    }
 }

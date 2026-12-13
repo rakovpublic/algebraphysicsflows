@@ -78,4 +78,91 @@ public final class CFSTailAndCarrier {
         rows.add(new Rational[]{fl(J<2||kJ>=2),ONE,ONE,ONE,ONE,R(J),ZERO,ZERO});
         return new RationalMatrix(rows.toArray(new Rational[0][]));
     }
+
+    // ================================================================================================ Session 50 (T1180)
+    static Rational factQ(int n) { BigInteger f=BigInteger.ONE; for(int i=2;i<=n;i++) f=f.multiply(BigInteger.valueOf(i)); return new Rational(f,BigInteger.ONE); }
+    /** A_k(t) = t^k / ((k!)^2 2^k). */
+    static Rational Ak(int k,Rational t) { return t.pow(k).divide(factQ(k).multiply(factQ(k)).multiply(R(2).pow(k))); }
+    /** Rational upper bound of e^x for 0 <= x <= 1 (Taylor to order 24, remainder 3 x^25 / 25!). */
+    static Rational expUp(Rational x) { if(x.signum()<0||x.compareTo(ONE)>0) throw MathFailure.invalid("expUp needs 0 <= x <= 1"); Rational s=ZERO,p=ONE; for(int j=0;j<=24;j++) { s=s.add(p.divide(factQ(j))); p=p.multiply(x); } return s.add(R(3).multiply(p).divide(factQ(25))); }
+    static final Rational E_UP=Rational.of(27183,10000);
+    /** e^x <= 3^ceil(x) for x >= 0. */
+    static Rational expCrude(Rational x) { BigInteger c=x.numerator().add(x.denominator()).subtract(BigInteger.ONE).divide(x.denominator()); return R(3).pow(c.intValueExact()); }
+    /**
+     * Certified error constant E*(L0) (t <= 30): for every l >= L0 and t in [16, 30], |G_l(t) - g(t) - h_l(t) / l| <= E*(L0), where G_l(t) = (2 / (2l + 1)) l^4 f_l(1 - t / l^2),
+     * g(t) = sum_k (-1)^k a_k t^(k+2), a_k = 2 / ((k!)^2 2^k (k+1)(k+2)), h_l = truncation of h(t) = sum_k (-1)^k k a_k t^(k+2) at k <= l. Uses r_k = (l+k)! / ((l-k)! l^(2k)) in
+     * [e^(k/l - c_k/l^2), e^(k/l)] (log(1+x) >= x - x^2/2, -log(1-x) <= x + x^2/(2(1-x))), c_k = [k(k+1)(2k+1)/6 + (k-1)k(2k-1)/(6(1-k/l))]/2,
+     * hence |r_k - 1 - k/l| <= max(c_k, k^2 e^(k/l) / 2) / l^2 for k <= l/2, |r_k - 1 - k/l| <= e + 2 otherwise, and r_k <= e^(k/l); every bound is non-increasing in l, terms k > L0 are added with the crude factor.
+     */
+    static Rational errorConstant(int L0,int K) {
+        Rational t=R(30),L=R(L0),L2=L.multiply(L),s=ZERO;
+        for(int k=0;k<=K;k++) { Rational A=Ak(k,t),w=R(2).multiply(t.pow(2)).divide(R((long)(k+1)*(k+2))),w3=t.pow(3).divide(R((long)(k+2)*(k+3)));
+            Rational crude=E_UP.add(R(2));
+            if(k<=L0) { Rational dk=crude,ek=expUp(R(k).divide(L)); if(2*k<=L0) { Rational ck=Rational.of((long)k*(k+1)*(2L*k+1),6).add(Rational.of((long)(k-1)*k*(2L*k-1),6).divide(ONE.subtract(R(k).divide(L)))).divide(R(2));
+                    Rational q2=R((long)k*k).multiply(ek).divide(R(2)); Rational fine=(ck.compareTo(q2)>0?ck:q2).divide(L2); if(fine.compareTo(dk)<0) dk=fine; }
+                s=s.add(dk.multiply(A).multiply(w)).add(ek.multiply(A).multiply(w3).divide(L2)); }
+            else s=s.add(crude.add(ONE).multiply(A).multiply(w.add(w3)).multiply(ONE.add(R(k).divide(L)))); }
+        // geometric tail k > K: A_(k+1)/A_k = t / (2 (k+1)^2) <= 1/2 for k >= K >= 5
+        Rational last=Ak(K+1,t).multiply(R(2).multiply(t.pow(2)).add(t.pow(3))).multiply(R(4)).multiply(ONE.add(R(K+1).divide(L)));
+        return s.add(last.multiply(R(2)));
+    }
+    /** g(t) and h(t) truncated at K with the alternating-tail bound; returns {g_hi, |h|_hi}. */
+    static Rational[] ghBounds(Rational t,int K) { Rational g=ZERO,h=ZERO,A=ONE,t2=t.multiply(t);
+        for(int k=0;k<=K;k++) { if(k>0) A=A.multiply(t).divide(R(2L*k*k)); Rational a=R(2).multiply(A).multiply(t2).divide(R((long)(k+1)*(k+2))); if(k%2==1) a=a.negate(); g=g.add(a); h=h.add(a.multiply(R(k))); }
+        A=A.multiply(t).divide(R(2L*(K+1)*(K+1))); Rational tail=R(2).multiply(A).multiply(t2).divide(R((long)(K+2)*(K+3))).multiply(R(K+1)); return new Rational[]{g.add(tail),(h.signum()<0?h.negate():h).add(tail)}; }
+    /** Finite cover by the T1148 grid method from eps0 down to end (exclusive bounds as in T1148). Returns rows; result[0] = {count, allOk, reached eps, maxL}. */
+    static List<Rational[]> cover(Rational eps0,Rational end,int[] maxL,boolean[] ok) {
+        Rational eps=eps0; List<Rational[]> rows=new ArrayList<>(); boolean all=true; int guard=0;
+        while(eps.compareTo(end)>0&&guard++<40) {
+            int l=isqrtFloor(R(30).divide(eps)); if(l<2) l=2; Rational lo=R(16).divide(R((long)l*l)); if(lo.compareTo(end)<0) lo=end; if(lo.compareTo(eps)>=0) { all=false; break; }
+            Rational[] q=tailPoly(l); Rational s=Rational.of(2*l+1,2); boolean good=false; int M=16; Rational maxF=null,margin=null;
+            while(!good&&M<=4096) { Rational h=eps.subtract(lo).divide(R(M)); margin=R(2*l+1).multiply(eps).multiply(h).divide(R(2)); maxF=null; boolean g=true;
+                for(int i=0;i<=M;i++) { Rational e=lo.add(h.multiply(R(i))); Rational f=eval(q,e).multiply(s); if(maxF==null||f.compareTo(maxF)>0) maxF=f; if(f.add(margin).signum()>=0) { g=false; break; } }
+                good=g; if(!good) M*=2; }
+            all&=good; maxL[0]=Math.max(maxL[0],l); rows.add(new Rational[]{ONE.subtract(eps),ONE.subtract(lo),R(l),R(M),ceil15(maxF),margin,fl(good),R((long)l*l).multiply(lo)});
+            if(!good) break; eps=lo; }
+        ok[0]=all&&eps.compareTo(end)<=0; return rows;
+    }
+    /**
+     * T1180 (P3 tail). Input [L0] (300 <= L0 <= 400). Uniform scaling-limit theorem: with G_l(t) = (2/(2l+1)) l^4 f_l(1 - t/l^2) and g = lim G_l (T1148 header),
+     * G_l(t) <= g(t) + |h(t)| / l + E*(L0) < 0 for every l >= L0 and t in [16, 30]. Since |g'| <= 2t and |g''| <= 2 (limits of the exact bounds |G_l'| <= 2t, |G_l''| <= 2 from |P_l| <= 1)
+     * and h = t g' - 2 g, |h'| = |t g'' - g'| <= 4t, the suprema are certified on the grid t = 16 + j/100 with margins 0.3 (g) and 0.6 (h). For eps <= eps* = 30/(L0+1)^2 the degree
+     * l = floor(sqrt(30/eps)) >= L0 has l^2 eps in [16, 30], so f_l(1 - eps) < 0. The gap [1 - 10^-3, 1 - eps*] is covered by the T1148 grid method and [99/100, 1 - 10^-3] by T1148 (K = 3).
+     * Rows (8 cols):
+     * 0: [L0, certified upper bound of max g on [16, 30], certified upper bound of sup |h|, E*(L0), total bound (< 0), flag(uniform negativity theorem certified), eps*, flag(exact G_l
+     *     at l = L0, t in {16, 23, 30} lies below g + |h|/l + E* and is negative)];
+     * 1: [#new cover intervals, flag(all certified), max degree used, flag(T1148 K = 3 cover certified), flag(complete: every gamma in [99/100, 1) has an l with f_l(gamma) < 0), Session 48
+     *     lower bound 0.9607581, upper witness 1.0346028, flag(P3 tail sub-claim PROVEN (computer-assisted); P3 as a path remains BLOCKED by the carrier dispersion of T1150)];
+     * 2..: new cover rows (as T1148).
+     */
+    public static RationalMatrix uniformTailCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [L0]"); int L0=CFSPolarisationMeasure.intOf(in[0]); if(L0<300||L0>400) throw MathFailure.invalid("L0 in 300..400");
+        int K=120; Rational gmax=null,hmax=ZERO; for(int j=0;j<=1400;j++) { Rational t=R(16).add(Rational.of(j,100)); Rational[] b=ghBounds(t,K); if(gmax==null||b[0].compareTo(gmax)>0) gmax=b[0]; if(b[1].compareTo(hmax)>0) hmax=b[1]; }
+        gmax=gmax.add(Rational.of(3,10)); hmax=hmax.add(Rational.of(6,10)); Rational Es=errorConstant(L0,L0+60); Rational total=gmax.add(hmax.divide(R(L0))).add(Es);
+        boolean uni=total.signum()<0; Rational epsStar=R(30).divide(R((long)(L0+1)*(L0+1)));
+        Rational[] q=tailPoly(L0); boolean samples=true; Rational sc=Rational.of(2L*L0+1,2);
+        for(int tt:new int[]{16,23,30}) { Rational t=R(tt),e=t.divide(R((long)L0*L0)); Rational G=eval(q,e).multiply(sc).multiply(R((long)L0*L0).pow(2)).multiply(R(2)).divide(R(2L*L0+1)); Rational[] b=ghBounds(t,K);
+            samples&=G.signum()<0&&G.compareTo(b[0].add(b[1].divide(R(L0))).add(Es))<=0; }
+        int[] maxL={0}; boolean[] ok={false}; List<Rational[]> rows=cover(Rational.of(1,1000),epsStar,maxL,ok);
+        RationalMatrix s49=gammaTailCertificate(new Rational[]{R(3)}); boolean k3=s49.get(0,1).equals(ONE);
+        List<Rational[]> out=new ArrayList<>();
+        out.add(new Rational[]{R(L0),ceil15(gmax),ceil15(hmax),ceil15(Es),ceil15(total),fl(uni),epsStar,fl(samples)});
+        out.add(new Rational[]{R(rows.size()),fl(ok[0]),R(maxL[0]),fl(k3),fl(uni&&ok[0]&&k3),Rational.of(9607581,10000000),Rational.of(10346028,10000000),fl(uni&&ok[0]&&k3)});
+        out.addAll(rows); return new RationalMatrix(out.toArray(new Rational[0][]));
+    }
+
+    /**
+     * T1180 (P6). Input [S, T, b, J] (as T1150). Renormalised carrier: with the normalised trace tau = tr / k_j (the unique trace compatible with the unital embeddings
+     * Cl(2k) -> Cl(2k + 2), T1170), the action and the boundedness functional of the level-j carrier are k_j S_j = S and k_j T_j = T. Rows j = 0..J (8 cols):
+     * [j, k_j, S_j = S / k_j (unnormalised), tau-normalised action k_j S_j, tau-normalised boundedness k_j T_j, tau(1) (= 1), flag(level independent), 0]; last row: [flag(no dispersion under the
+     * normalised trace: inf_j = S > 0), flag(normalised trace compatible with the Clifford embeddings (T1170 F_2 engine)), flag(normalisation is a convention fixed by unitality: CONDITIONAL),
+     * flag(P6 still OPEN: the Two-Tier cross coupling C is not supplied), flag(P3 dispersion obstruction removed under the same normalisation), J, 0, 0].
+     */
+    public static RationalMatrix renormalisedCarrierCertificate(Rational[] in) {
+        RationalMatrix h=hierarchyCarrierCertificate(in); int J=CFSPolarisationMeasure.intOf(in[3]); Rational S=in[0],T=in[1]; List<Rational[]> rows=new ArrayList<>(); boolean lev=true;
+        for(int j=0;j<=J;j++) { Rational k=h.get(j,1),Sj=h.get(j,2),Tj=h.get(j,4); boolean l=k.multiply(Sj).equals(S)&&k.multiply(Tj).equals(T); lev&=l; rows.add(new Rational[]{R(j),k,Sj,k.multiply(Sj),k.multiply(Tj),ONE,fl(l),ZERO}); }
+        RationalMatrix cl=mathematics.topology.SpinorCompactification.arbitraryDimensionCertificate(new Rational[]{R(6)}); boolean emb=cl.get(1,7).equals(ONE);
+        rows.add(new Rational[]{fl(lev),fl(emb),ONE,ONE,fl(lev),R(J),ZERO,ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
 }

@@ -1,0 +1,113 @@
+{
+ "session": 50,
+ "date": "2026-12-13",
+ "input_head": "a2beede44aa444be6bd592a4b57f901fe26e6632",
+ "parent": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session49 source IS on the remote: a2beede (parent bc97100; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session49 local commit 29bb2f5 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...), removed again in Session50. Session49 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session50 committed locally on top of a2beede (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1181",
+ "ci": "CI_NOT_RUN",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-49)",
+ "blockers": [
+  {
+   "id": "B50-1",
+   "path": "P1",
+   "blocker": "OP11 refit",
+   "exact_reason": "no data/covariance pipeline in the repository (T1157)",
+   "next": "supply OP11 data"
+  },
+  {
+   "id": "B50-2",
+   "path": "core",
+   "blocker": "radion stabilisation",
+   "exact_reason": "native classical terms have non-negative coefficients: V monotone (T1158)",
+   "next": "native negative term or quantum input"
+  },
+  {
+   "id": "B50-3",
+   "path": "P1",
+   "blocker": "CDT scale",
+   "exact_reason": "(aH)^2 = F/3 > 1 (T1159)",
+   "next": "different identification"
+  },
+  {
+   "id": "B50-4",
+   "path": "chirality",
+   "blocker": "OP20",
+   "exact_reason": "eps o_y remains a fibre datum (T1168)",
+   "next": "native orientation datum"
+  },
+  {
+   "id": "B50-5",
+   "path": "P1",
+   "blocker": "product convention",
+   "exact_reason": "Gamma_F forced only given D = D_M x Gamma_F + 1 x D_F (T1169)",
+   "next": "derive the convention"
+  },
+  {
+   "id": "B50-6",
+   "path": "P1",
+   "blocker": "generations",
+   "exact_reason": "reflection groups have no order 3 (T1173)",
+   "next": "native Z_3 / flux 3"
+  },
+  {
+   "id": "B50-7",
+   "path": "P1",
+   "blocker": "antifield cohomology",
+   "exact_reason": "antifield-dependent jet sector not implemented (T1175)",
+   "next": "BV antifield engine"
+  },
+  {
+   "id": "B50-8",
+   "path": "P1",
+   "blocker": "Yukawa hierarchy",
+   "exact_reason": "universal warped profile (T1176)",
+   "next": "species-dependent native masses"
+  },
+  {
+   "id": "B50-9",
+   "path": "P1",
+   "blocker": "boundary coefficient c_b",
+   "exact_reason": "u = c_b/L_eff not native (T1177)",
+   "next": "native boundary data"
+  },
+  {
+   "id": "B50-10",
+   "path": "P1",
+   "blocker": "selection seed",
+   "exact_reason": "S = 0 on isotropic data (T1165); OP19 functional ambiguous (T1166)",
+   "next": "anisotropic seed; fixed OP19 functional"
+  },
+  {
+   "id": "B50-11",
+   "path": "P3",
+   "blocker": "lower bound / carrier",
+   "exact_reason": "CFS-A lower bound 0.9607581 unchanged; carrier dispersion (T1150)",
+   "next": "SDP; native carrier constraint"
+  },
+  {
+   "id": "B50-12",
+   "path": "P4",
+   "blocker": "native grading",
+   "exact_reason": "orbit dim 4k(4-k) > 0 (T1178)",
+   "next": "TT dynamics"
+  },
+  {
+   "id": "B50-13",
+   "path": "P5/P6",
+   "blocker": "patch completeness / TT coupling",
+   "exact_reason": "relations missing (T1179); no coupling C (T1180)",
+   "next": "larger patches; TT coupling"
+  }
+ ],
+ "closed": [
+  "B49-12 tail part (uniform CFS tail theorem, T1180; lower bound remains)",
+  "F49-4 resolved by the spatial convention (T1152)"
+ ],
+ "historical": "Session49 B49-* entries remain recorded; B49-2 sharpened by T1158, B49-4 by T1169 (CONDITIONAL), B49-5 by T1168, B49-10 by T1175, B49-11 by T1178"
+}

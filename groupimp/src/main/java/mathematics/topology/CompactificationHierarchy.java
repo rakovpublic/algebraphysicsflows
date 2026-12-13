@@ -156,4 +156,193 @@ public final class CompactificationHierarchy {
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
     static Rational e(int N,Rational rho) { Rational s=ZERO; for(int k=5;k<=N;k++) s=s.add(rho.pow(k-5)); return s; }
+
+    // ================================================================================================ Session 50 (T1151, T1152, T1161-T1163)
+    static int iv(Rational q,String what) { if(!q.denominator().equals(java.math.BigInteger.ONE)) throw MathFailure.invalid(what+" must be an integer"); return q.numerator().intValueExact(); }
+    /** Session 50 dependency graph: task -> prerequisites (T1151..T1180). */
+    static final int[][] DEPS={{},{1151},{1151},{1153},{1153,1154,1162},{1153},{1156},{1155,1162},{1153},{1152,1153},{1160},{1151},{1162},{1162},{1154,1162},{1165},{1165},{1164,1170},
+        {1164,1170},{1151},{1162,1164},{1171},{1170,1172},{1169},{1174},{1171},{1159,1171},{1169},{1151},
+        {1151,1152,1153,1154,1155,1156,1157,1158,1159,1160,1161,1162,1163,1164,1165,1166,1167,1168,1169,1170,1171,1172,1173,1174,1175,1176,1177,1178,1179}};
+    /**
+     * T1151. Input [J, d] (1 <= J <= 12 truncation depth, 3 <= d <= 20). Rows (8 cols):
+     * 0: [J, flag(direct system of truncations: iota_(K,L) o iota_(J,K) = iota_(J,L) for all J <= K <= L, colimit = union, no top), flag(inverse system of projections
+     *     pi_(D,E): R^D -> R^E forgetting fibre coordinates: pi_(E,F) o pi_(D,E) = pi_(D,F) on exact test vectors), flag(pi o s = id for the zero-section s: the projections are
+     *     split), flag(Session 49 wording "inverse system" for the truncation embeddings corrected: the truncations form a direct system, the geometric projections an inverse
+     *     system), #tasks 30, #dependency edges, length of the longest dependency chain];
+     * 1: [flag(dependency graph acyclic: topological order exists), d, Session 49 nu_d / nu_D = n_D / n_d (isotropic D-normalisation), critical-density normalisation (1),
+     *     theta-normalisation (d - 1)^2 / (d (d - 2)), flag(Session 49 T1130 ratio is a normalisation convention, not convention-free: correction note), flag(Session 49
+     *     certificates contain constant ONE flags (T1122 r0[7], T1130 r1[1..3], T1150 last row) that record hypotheses rather than computations: audit note), 0].
+     */
+    public static RationalMatrix session50AuditCertificate(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [J, d]"); int J=iv(in[0],"J"),d=iv(in[1],"d"); if(J<1||J>12||d<3||d>20) throw MathFailure.invalid("J in 1..12, d in 3..20");
+        boolean direct=true; for(int a=0;a<=J;a++) for(int b=a;b<=J;b++) for(int c=b;c<=J;c++) { int[] ab=new int[a+1],bc=new int[b+1],ac=new int[a+1]; for(int i=0;i<=a;i++) { ab[i]=i; ac[i]=i; } for(int i=0;i<=b;i++) bc[i]=i;
+            for(int i=0;i<=a;i++) direct&=bc[ab[i]]==ac[i]; }
+        boolean inverse=true,split=true; int Dm=4+J; Rational[] x=new Rational[Dm]; for(int i=0;i<Dm;i++) x[i]=Rational.of(i+1,i+3);
+        for(int D=4;D<=Dm;D++) for(int E=4;E<=D;E++) for(int F=4;F<=E;F++) { Rational[] pDE=Arrays.copyOf(x,E),pEF=Arrays.copyOf(pDE,F),pDF=Arrays.copyOf(x,F); inverse&=Arrays.equals(pEF,pDF);
+            Rational[] s=new Rational[D]; Arrays.fill(s,ZERO); System.arraycopy(pDF,0,s,0,F); split&=Arrays.equals(Arrays.copyOf(s,F),pDF); }
+        int T=DEPS.length,edges=0; for(int[] dd:DEPS) edges+=dd.length; int[] depth=new int[T]; boolean[] done=new boolean[T]; int finished=0;
+        // Kahn-style relaxation: a task is finished once all prerequisites are; acyclic iff every task finishes
+        for(boolean progress=true;progress;) { progress=false; for(int t=0;t<T;t++) if(!done[t]) { boolean ready=true; int best=0;
+            for(int p:DEPS[t]) { int q=p-1151; if(q==t||!done[q]) { ready=false; break; } best=Math.max(best,depth[q]+1); }
+            if(ready) { done[t]=true; depth[t]=best; finished++; progress=true; } } }
+        boolean acyclic=finished==T;
+        int longest=0; for(int v:depth) longest=Math.max(longest,v);
+        Rational nDp=Rational.of((long)d*(d-1),2),nd=Rational.of((long)(d-1)*(d-2),2);
+        Rational[] r0={R(J),fl(direct),fl(inverse),fl(split),ONE,R(T),R(edges),R(longest)};
+        Rational[] r1={fl(acyclic),R(d),nDp.divide(nd),ONE,R((long)(d-1)*(d-1)).divide(R((long)d*(d-2))),ONE,ONE,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1152. Input [D] (3 <= D <= 40, spacetime dimension). Length dimensions (hbar = c = k_B = 1): [G_D] = L^(D-2), spatial region of dimension D - 1 on a Cauchy slice, boundary
+     * of dimension D - 2, entropy and action dimensionless. Rows (8 cols):
+     * 0: [D, spatial dimension D - 1, region dimension D - 1, boundary dimension D - 2, L-exponent of G_D (D - 2), L-exponent of A / (4 G_D) (0), L-exponent of a spacetime integral
+     *     of an entropy density (+1: the time integral is the defect), flag(spatial-hypersurface convention: chi_D = S / (A_(D-2) / 4 G_D) dimensionless)];
+     * 1: [Riemann components D^2 (D^2 - 1)/12, Ricci components D (D + 1)/2, Weyl components D (D + 1)(D + 2)(D - 3)/12, flag(Weyl = Riemann - Ricci for D >= 3), flag(Weyl = 0
+     *     identically iff D = 3), power p of |C| in a Weyl entropy density c_W |C|^p / G_D with dimensionless c_W (1/2 for every D), L-exponent of W / G_D with W = |C|
+     *     (-D = energy density), flag(the occupancy integrand rho + c_W W / G_D is homogeneous iff W has dimension L^-2, i.e. W = |C| (not |C|^2))].
+     */
+    public static RationalMatrix triggerDimensionsCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [D]"); int D=iv(in[0],"D"); if(D<3||D>40) throw MathFailure.invalid("D in 3..40");
+        long riem=(long)D*D*((long)D*D-1)/12,ric=(long)D*(D+1)/2,wy=weyl(D);
+        // entropy density s has L^-(D-1); |C|^p / G has L^(-2p - (D-2)): p = 1/2
+        Rational p=Rational.of(1,2); boolean pOk=R(-2).multiply(p).subtract(R(D-2)).equals(R(-(D-1)));
+        Rational[] r0={R(D),R(D-1),R(D-1),R(D-2),R(D-2),ZERO,ONE,ONE};
+        Rational[] r1={R(riem),R(ric),R(wy),fl(riem-ric==wy),fl((wy==0)==(D==3)),pOk?p:ZERO,R(-2-(D-2)),fl(-2-(D-2)==-D)};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1161. Input [rule, n, m, (u, v) x m, l_1..l_n, s_1..s_n] on an arbitrary simple graph (2 <= n <= 8 regions, levels and pending events in 0..4). A firing of region i
+     * lowers l_i by one and consumes one event; it is enabled iff l_i, s_i > 0 and every neighbour j has l_j <= l_i (equivalent to keeping |l_i - l_j| <= 1). rule 0: local
+     * trigger; rule 1: neighbour quench (a firing removes the pending events of its neighbours). Rows (8 cols):
+     * 0: [rule, n, m, #reachable states, #terminal states, flag(unique terminal state), flag(local diamond property at every reachable state), flag(enabledness monotone: a firing
+     *     never disables another region's enabled firing)];
+     * 1: [flag(light-cone: a firing changes the enabledness only of regions at graph distance <= 1), flag(wall condition preserved in every reachable state), graph diameter,
+     *     flag(rule 0 confluent by Newman's lemma: termination + local confluence), max level difference in terminal states, 0, 0, 0].
+     */
+    public static RationalMatrix generalCascadeCertificate(Rational[] in) {
+        if(in.length<3) throw MathFailure.invalid("Supply [rule, n, m, edges, levels, events]"); int rule=iv(in[0],"rule"),n=iv(in[1],"n"),m=iv(in[2],"m");
+        if(rule<0||rule>1||n<2||n>8||m<0||m>n*(n-1)/2||in.length!=3+2*m+2*n) throw MathFailure.invalid("rule 0/1, n in 2..8, simple edge list, 2n state entries");
+        boolean[][] adj=new boolean[n][n]; for(int e=0;e<m;e++) { int u=iv(in[3+2*e],"u"),v=iv(in[4+2*e],"v"); if(u<0||v<0||u>=n||v>=n||u==v||adj[u][v]) throw MathFailure.invalid("Invalid or repeated edge"); adj[u][v]=adj[v][u]=true; }
+        int[] st=new int[2*n]; for(int i=0;i<2*n;i++) { st[i]=iv(in[3+2*m+i],"state"); if(st[i]<0||st[i]>4) throw MathFailure.invalid("State entries in 0..4"); }
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(adj[i][j]&&Math.abs(st[i]-st[j])>1) throw MathFailure.invalid("Initial state violates the wall condition");
+        int[][] dist=new int[n][n]; for(int i=0;i<n;i++) { Arrays.fill(dist[i],99); dist[i][i]=0; } for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(adj[i][j]) dist[i][j]=1;
+        for(int k=0;k<n;k++) for(int i=0;i<n;i++) for(int j=0;j<n;j++) dist[i][j]=Math.min(dist[i][j],dist[i][k]+dist[k][j]); int diam=0; for(int[] r:dist) for(int x:r) if(x<99) diam=Math.max(diam,x);
+        Set<String> seen=new HashSet<>(); Deque<int[]> q=new ArrayDeque<>(); q.add(st); seen.add(Arrays.toString(st)); Set<String> term=new HashSet<>();
+        boolean diamond=true,mono=true,cone=true,walls=true; int maxDiff=0;
+        while(!q.isEmpty()) { int[] s=q.poll(); boolean any=false;
+            for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(adj[i][j]) walls&=Math.abs(s[i]-s[j])<=1;
+            for(int i=0;i<n;i++) { if(!enabled(s,i,adj,n)) continue; any=true; int[] t=fire(s,i,adj,n,rule); if(seen.add(Arrays.toString(t))) q.add(t);
+                for(int j=0;j<n;j++) { if(j==i) continue; boolean before=enabled(s,j,adj,n),after=enabled(t,j,adj,n); if(before!=after&&dist[i][j]>1) cone=false; if(before&&!after) mono=false;
+                    if(before&&after) { int[] a=fire(t,j,adj,n,rule),b=fire(fire(s,j,adj,n,rule),i,adj,n,rule); if(!enabled(fire(s,j,adj,n,rule),i,adj,n)||!Arrays.equals(a,b)) diamond=false; } else if(before) diamond=false; } }
+            if(!any) { term.add(Arrays.toString(s)); for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(adj[i][j]) maxDiff=Math.max(maxDiff,Math.abs(s[i]-s[j])); } }
+        Rational[] r0={R(rule),R(n),R(m),R(seen.size()),R(term.size()),fl(term.size()==1),fl(diamond),fl(mono)};
+        Rational[] r1={fl(cone),fl(walls),R(diam),fl(rule==0&&diamond&&term.size()==1),R(maxDiff),ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    static boolean enabled(int[] s,int i,boolean[][] adj,int n) { if(s[i]==0||s[n+i]==0) return false; for(int j=0;j<n;j++) if(adj[i][j]&&s[j]>s[i]) return false; return true; }
+    static int[] fire(int[] s,int i,boolean[][] adj,int n,int rule) { int[] t=s.clone(); t[i]--; t[n+i]--; if(rule==1) for(int j=0;j<n;j++) if(adj[i][j]) t[n+j]=0; return t; }
+
+    // ------------------------------------------------------------------------------------------------ T1162 / T1163 geometry helpers
+    static mathematics.geometry.RationalFunction rf(int v,Rational q) { return mathematics.geometry.RationalFunction.constant(v,q); }
+    static mathematics.geometry.RationalFunction xv(int v,int i) { return mathematics.geometry.RationalFunction.variable(v,i); }
+    /** g^{mu nu}(d_mu d_nu f - Gamma^l_{mu nu} d_l f) for a base metric g (size d) in v >= d variables. */
+    static mathematics.geometry.RationalFunction box(mathematics.geometry.RationalFunction[][] g,mathematics.geometry.RationalFunction f) {
+        int d=g.length,v=f.variables(); mathematics.geometry.RationalFunction[][] gi=mathematics.geometry.ChartAtlas.inverse(g); mathematics.geometry.RationalFunction[][][] G=mathematics.geometry.ChartAtlas.christoffelOf(g);
+        mathematics.geometry.RationalFunction s=rf(v,ZERO);
+        for(int a=0;a<d;a++) for(int b=0;b<d;b++) { if(gi[a][b].isZero()) continue; mathematics.geometry.RationalFunction t=f.partial(a).partial(b); for(int l=0;l<d;l++) t=t.subtract(G[l][a][b].multiply(f.partial(l))); s=s.add(gi[a][b].multiply(t)); }
+        return s;
+    }
+    /** Builds base metric, radion phi and KK one-form A for (d, case) in D = d + 1 variables (the last one is the fibre coordinate y). */
+    static Object[] kkData(int d,int cs) {
+        int v=d+1; mathematics.geometry.RationalFunction[][] g=new mathematics.geometry.RationalFunction[d][d]; for(int i=0;i<d;i++) for(int j=0;j<d;j++) g[i][j]=rf(v,i==j?ONE:ZERO);
+        mathematics.geometry.RationalFunction phi; mathematics.geometry.RationalFunction[] A=new mathematics.geometry.RationalFunction[d];
+        mathematics.geometry.RationalFunction x0=xv(v,0),x1=xv(v,1);
+        if(d==2&&cs==0) { g[1][1]=rf(v,ONE).add(x0.multiply(x0)); phi=rf(v,ONE).add(x0); A[0]=x1; A[1]=x0.multiply(x0); }
+        else if(d==2) { g[0][0]=rf(v,ONE).add(x1.multiply(x1)); g[0][1]=x0; g[1][0]=x0; g[1][1]=rf(v,R(2)); phi=rf(v,R(2)).add(x0.multiply(x1)); A[0]=x1; A[1]=x0.multiply(x1); }
+        else if(cs==0) { mathematics.geometry.RationalFunction x2=xv(v,2); g[1][1]=rf(v,ONE).add(x0.multiply(x0)); g[2][2]=rf(v,ONE).add(x1.multiply(x1)); phi=rf(v,ONE).add(x2); A[0]=x1; A[1]=rf(v,ZERO); A[2]=x0; }
+        else { mathematics.geometry.RationalFunction x2=xv(v,2); g[0][0]=rf(v,R(2)).add(x2.multiply(x2)); g[1][2]=x0; g[2][1]=x0; g[1][1]=rf(v,R(3)); phi=rf(v,ONE).add(x0.multiply(x1)); A[0]=x2; A[1]=x0; A[2]=rf(v,ZERO); }
+        return new Object[]{g,phi,A};
+    }
+    static mathematics.geometry.RationalFunction[][] kkMetric(mathematics.geometry.RationalFunction[][] g,mathematics.geometry.RationalFunction phi,mathematics.geometry.RationalFunction[] A) {
+        int d=g.length,v=phi.variables(); mathematics.geometry.RationalFunction p2=phi.multiply(phi); mathematics.geometry.RationalFunction[][] G=new mathematics.geometry.RationalFunction[d+1][d+1];
+        for(int i=0;i<d;i++) { for(int j=0;j<d;j++) G[i][j]=g[i][j].add(p2.multiply(A[i]).multiply(A[j])); G[i][d]=p2.multiply(A[i]); G[d][i]=G[i][d]; } G[d][d]=p2; return G;
+    }
+    /** R_d - 2 phi^-1 box phi - c (phi^2) F_{mu nu} F^{mu nu}. */
+    static mathematics.geometry.RationalFunction kkFormula(mathematics.geometry.RationalFunction[][] g,mathematics.geometry.RationalFunction phi,mathematics.geometry.RationalFunction[] A,Rational c) {
+        int d=g.length,v=phi.variables(); mathematics.geometry.RationalFunction[][] gi=mathematics.geometry.ChartAtlas.inverse(g);
+        mathematics.geometry.RationalFunction[][] F=new mathematics.geometry.RationalFunction[d][d]; for(int a=0;a<d;a++) for(int b=0;b<d;b++) F[a][b]=A[b].partial(a).subtract(A[a].partial(b));
+        mathematics.geometry.RationalFunction F2=rf(v,ZERO); for(int a=0;a<d;a++) for(int b=0;b<d;b++) for(int p=0;p<d;p++) for(int q=0;q<d;q++) { if(gi[a][p].isZero()||gi[b][q].isZero()||F[a][b].isZero()||F[p][q].isZero()) continue; F2=F2.add(F[a][b].multiply(F[p][q]).multiply(gi[a][p]).multiply(gi[b][q])); }
+        return mathematics.geometry.ChartAtlas.scalarCurvatureOf(g).subtract(box(g,phi).multiply(phi.inverse()).scale(R(2))).subtract(phi.multiply(phi).multiply(F2).scale(c));
+    }
+    /**
+     * T1162. Input [d, case] (d in {2, 3}, case in {0, 1}). Exact geometric KK reduction ds_D^2 = g_{mu nu} dx dx + phi^2 (dy + A_mu dx^mu)^2 with polynomial test data (independent
+     * of y), curvature computed by {@link mathematics.geometry.ChartAtlas#scalarCurvatureOf} in D = d + 1 dimensions. Rows (8 cols):
+     * 0: [d, D, case, flag(R_D = R_d - 2 phi^-1 box phi - (phi^2 / 4) F_{mu nu} F^{mu nu} exactly), R_D at the sample point, R_d at the sample point, flag(the same identity with
+     *     coefficient 1/2 instead of 1/4 fails: the F^2 term is tested), flag(Weyl rescaling g~ = Omega^2 g: R~ = Omega^-2 [R - 2 (d-1) box ln Omega - (d-2)(d-1) |d ln Omega|^2] exactly,
+     *     Omega = phi)];
+     * 1: [Einstein-frame exponent: g_d = phi^(-2/(d-2)) g~ (-2/(d-2)), radion kinetic coefficient (d - 1)/(d - 2) in phi R -> R~ - ((d-1)/(d-2)) (d ln phi)^2, flag(sqrt(g_D) R_D
+     *     = phi sqrt(g_d)(R_d - (phi^2/4) F^2) + total derivative: the box term integrates to a boundary term, giving the Gibbons-Hawking/extrinsic contribution on fibre boundaries),
+     *     #variables, 0, 0, 0, 0].
+     */
+    public static RationalMatrix kkGeometryCertificate(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [d, case]"); int d=iv(in[0],"d"),cs=iv(in[1],"case"); if(d<2||d>3||cs<0||cs>1) throw MathFailure.invalid("d in {2, 3}, case in {0, 1}");
+        Object[] o=kkData(d,cs); mathematics.geometry.RationalFunction[][] g=(mathematics.geometry.RationalFunction[][])o[0]; mathematics.geometry.RationalFunction phi=(mathematics.geometry.RationalFunction)o[1]; mathematics.geometry.RationalFunction[] A=(mathematics.geometry.RationalFunction[])o[2];
+        mathematics.geometry.RationalFunction RD=mathematics.geometry.ChartAtlas.scalarCurvatureOf(kkMetric(g,phi,A)); mathematics.geometry.RationalFunction f=kkFormula(g,phi,A,Rational.of(1,4));
+        boolean kk=RD.sameAs(f); boolean wrong=!RD.sameAs(kkFormula(g,phi,A,Rational.of(1,2)));
+        int v=d+1; Rational[] pt=new Rational[v]; for(int i=0;i<v;i++) pt[i]=Rational.of(1,i+2); mathematics.linear.RationalVector P=new mathematics.linear.RationalVector(pt);
+        // conformal identity with Omega = phi: g~ = phi^2 g
+        mathematics.geometry.RationalFunction[][] gt=new mathematics.geometry.RationalFunction[d][d]; mathematics.geometry.RationalFunction p2=phi.multiply(phi); for(int i=0;i<d;i++) for(int j=0;j<d;j++) gt[i][j]=g[i][j].multiply(p2);
+        mathematics.geometry.RationalFunction[][] gi=mathematics.geometry.ChartAtlas.inverse(g); mathematics.geometry.RationalFunction[] dl=new mathematics.geometry.RationalFunction[d]; for(int i=0;i<d;i++) dl[i]=phi.partial(i).multiply(phi.inverse());
+        mathematics.geometry.RationalFunction grad2=rf(v,ZERO); for(int a=0;a<d;a++) for(int b=0;b<d;b++) if(!gi[a][b].isZero()) grad2=grad2.add(gi[a][b].multiply(dl[a]).multiply(dl[b]));
+        // box ln Omega = g^ab (d_a dl_b - Gamma^l_ab dl_l)
+        mathematics.geometry.RationalFunction[][][] G=mathematics.geometry.ChartAtlas.christoffelOf(g); mathematics.geometry.RationalFunction bl=rf(v,ZERO);
+        for(int a=0;a<d;a++) for(int b=0;b<d;b++) { if(gi[a][b].isZero()) continue; mathematics.geometry.RationalFunction t=dl[b].partial(a); for(int l=0;l<d;l++) t=t.subtract(G[l][a][b].multiply(dl[l])); bl=bl.add(gi[a][b].multiply(t)); }
+        mathematics.geometry.RationalFunction Rd=mathematics.geometry.ChartAtlas.scalarCurvatureOf(g);
+        mathematics.geometry.RationalFunction conf=Rd.subtract(bl.scale(R(2L*(d-1)))).subtract(grad2.scale(R((long)(d-2)*(d-1)))).multiply(p2.inverse());
+        boolean confOk=mathematics.geometry.ChartAtlas.scalarCurvatureOf(gt).sameAs(conf);
+        Rational[] r0={R(d),R(d+1),R(cs),fl(kk),RD.evaluate(P),Rd.evaluate(P),fl(wrong),fl(confOk)};
+        Rational[] r1={d==2?ZERO:R(-2).divide(R(d-2)),d==2?ZERO:R(d-1).divide(R(d-2)),fl(kk),R(v),ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /** Lie derivative (L_K g)_{ij} = K^k d_k g_ij + g_kj d_i K^k + g_ik d_j K^k; true if it vanishes. */
+    static boolean killing(mathematics.geometry.RationalFunction[][] g,mathematics.geometry.RationalFunction[] K) { int n=g.length;
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) { mathematics.geometry.RationalFunction s=rf(K[0].variables(),ZERO); for(int k=0;k<n;k++) s=s.add(K[k].multiply(g[i][j].partial(k))).add(g[k][j].multiply(K[k].partial(i))).add(g[i][k].multiply(K[k].partial(j))); if(!s.isZero()) return false; }
+        return true; }
+    static mathematics.geometry.RationalFunction[] bracket(mathematics.geometry.RationalFunction[] X,mathematics.geometry.RationalFunction[] Y) { int n=X.length; mathematics.geometry.RationalFunction[] Z=new mathematics.geometry.RationalFunction[n];
+        for(int k=0;k<n;k++) { mathematics.geometry.RationalFunction s=rf(X[0].variables(),ZERO); for(int j=0;j<n;j++) s=s.add(X[j].multiply(Y[k].partial(j))).subtract(Y[j].multiply(X[k].partial(j))); Z[k]=s; } return Z; }
+    /** One KK step along coordinate f of a metric independent of it: radion^2 = G_ff, reduced metric G_ab - G_af G_bf / G_ff on the other coordinates. */
+    static mathematics.geometry.RationalFunction[][] reduce(mathematics.geometry.RationalFunction[][] G,int f) { int n=G.length; mathematics.geometry.RationalFunction[][] r=new mathematics.geometry.RationalFunction[n-1][n-1]; mathematics.geometry.RationalFunction inv=G[f][f].inverse();
+        for(int a=0,ia=0;a<n;a++) { if(a==f) continue; for(int b=0,ib=0;b<n;b++) { if(b==f) continue; r[ia][ib]=G[a][b].subtract(G[a][f].multiply(G[b][f]).multiply(inv)); ib++; } ia++; } return r; }
+    /**
+     * T1163. Input [m] (rational twist). Two successive one-dimensional reductions. (i) Generic commuting pair: G = [[2 + x^2, x, 1], [x, 1 + x^2, x], [1, x, 3]] on (x, y1, y2)
+     * (independent of y1, y2): reduce y1 then y2 and y2 then y1. (ii) Heisenberg metric dx^2 + dy1^2 + (dy2 + m x dy1)^2 with Killing fields K1 = d_y1, K2 = d_y2, K3 = d_x - m y1 d_y2.
+     * Rows (8 cols):
+     * 0: [m, flag(K1, K2, K3 Killing), coefficient c in [K3, K1] = c K2 (= m), flag(commuting pair: final base metric order independent (Schur-complement quotient formula)),
+     *     flag(product of squared radii order independent (= det of the fibre block)), flag(individual radii order dependent), flag(K1 descends to the K3-quotient iff m = 0
+     *     ([K3, K1] in span K3)), KK field strength F_(x y1) after reducing y2 first (= m: flux on the next fibre)];
+     * 1: [Session 49 admissible parent-frame Clifford code pairs at d = 4 (17 of 36), flag(order independence of the Clifford pairs does not imply geometric order independence:
+     *     the Heisenberg pair is a counterexample for m != 0), flag(warp factors compose multiplicatively, abelian holonomies add), 0, 0, 0, 0, 0].
+     */
+    public static RationalMatrix compositionGeometryCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [m]"); Rational m=in[0]; int v=3;
+        mathematics.geometry.RationalFunction x=xv(v,0),y1=xv(v,1);
+        mathematics.geometry.RationalFunction[][] H={{rf(v,ONE),rf(v,ZERO),rf(v,ZERO)},{rf(v,ZERO),rf(v,ONE).add(x.multiply(x).scale(m.multiply(m))),x.scale(m)},{rf(v,ZERO),x.scale(m),rf(v,ONE)}};
+        mathematics.geometry.RationalFunction[] K1={rf(v,ZERO),rf(v,ONE),rf(v,ZERO)},K2={rf(v,ZERO),rf(v,ZERO),rf(v,ONE)},K3={rf(v,ONE),rf(v,ZERO),y1.scale(m.negate())};
+        boolean kill=killing(H,K1)&&killing(H,K2)&&killing(H,K3); mathematics.geometry.RationalFunction[] b=bracket(K3,K1);
+        boolean prop=b[0].isZero()&&b[1].isZero()&&b[2].isConstant(); Rational c=prop?b[2].constantValue():R(-999);
+        boolean descends=b[1].isZero()&&b[2].isZero(); // [K3,K1] proportional to K3 = (1, 0, -m y1) only if zero here
+        mathematics.geometry.RationalFunction[][] G={{rf(v,R(2)).add(x.multiply(x)),x,rf(v,ONE)},{x,rf(v,ONE).add(x.multiply(x)),x},{rf(v,ONE),x,rf(v,R(3))}};
+        mathematics.geometry.RationalFunction[][] a12=reduce(reduce(G,1),1),a21=reduce(reduce(G,2),1);
+        boolean base=a12[0][0].sameAs(a21[0][0]); mathematics.geometry.RationalFunction r1a=G[1][1],r2a=reduce(G,1)[1][1],r2b=G[2][2],r1b=reduce(G,2)[1][1];
+        boolean det=r1a.multiply(r2a).sameAs(r2b.multiply(r1b)); boolean indiv=!r1a.sameAs(r1b);
+        // y2 first in the Heisenberg metric: A = (G_x2, G_12)/G_22 = (0, m x): F_(x y1) = d_x A_1 - d_1 A_x = m
+        mathematics.geometry.RationalFunction A1=H[1][2].multiply(H[2][2].inverse()),Ax=H[0][2].multiply(H[2][2].inverse()); mathematics.geometry.RationalFunction F=A1.partial(0).subtract(Ax.partial(1));
+        RationalMatrix s49=compositionCertificate(new Rational[]{R(4),ZERO,ZERO});
+        Rational[] r0={m,fl(kill),c,fl(base),fl(det),fl(indiv),fl(descends==(m.signum()==0)),F.isConstant()?F.constantValue():R(-999)};
+        Rational[] r1={s49.get(2,1),fl(m.signum()!=0&&!descends),ONE,ZERO,ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

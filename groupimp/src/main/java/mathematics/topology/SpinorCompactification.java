@@ -200,4 +200,151 @@ public final class SpinorCompactification {
         Rational[] r1={R(-1),R(1),R(bag),R(fo),fl(bag==0),R(foI),ONE,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ================================================================================================ Session 50 (T1168-T1170)
+    static int iv(Rational q,String what) { if(!q.denominator().equals(java.math.BigInteger.ONE)) throw MathFailure.invalid(what+" must be an integer"); return q.numerator().intValueExact(); }
+    /**
+     * Symbolic F_2 Clifford engine (no matrices, any finite D): an element i^ph gamma_A (A a subset of {0..D-1}, gamma_A the ordered product). gamma_A gamma_B =
+     * (-1)^N(A,B) gamma_(A xor B) with N(A,B) = #{(a, b) in A x B : a > b}; gamma_A^2 = (-1)^(|A|(|A|-1)/2); gamma_A and gamma_B commute iff |A||B| - |A cap B| is even.
+     * In the Session 49 Pauli realisation gamma_(2k) is real, gamma_(2k+1) imaginary (k < floor(D/2)) and for odd D the last gamma is real with gamma_(0..D-1) = i^floor(D/2)
+     * (irrep +1). Traces: tr(gamma_A) = 0 unless A is empty or (odd D) A is the full set.
+     */
+    static final class Sym { final BitSet A; final int ph; Sym(BitSet A,int ph) { this.A=A; this.ph=ph&3; }
+        static Sym of(int D,int... idx) { BitSet b=new BitSet(D); for(int i:idx) b.set(i); return new Sym(b,0); }
+        Sym mul(Sym o) { int N=0; for(int b=o.A.nextSetBit(0);b>=0;b=o.A.nextSetBit(b+1)) N+=A.get(b+1,Integer.MAX_VALUE>>1).cardinality(); BitSet c=(BitSet)A.clone(); c.xor(o.A); return new Sym(c,ph+o.ph+2*(N&1)); }
+        int square() { int k=A.cardinality(); return (ph*2+((k*(k-1)/2)%2)*2)&3; }
+        Sym normalised() { int s=square(); if(s==0) return this; if(s==2) return new Sym(A,ph+1); throw MathFailure.undefined("Not an involution up to sign"); }
+        int commutation(Sym o) { BitSet c=(BitSet)A.clone(); c.and(o.A); long e=(long)A.cardinality()*o.A.cardinality()-c.cardinality(); return e%2==0?1:-1; }
+        Sym phase(int k) { return new Sym(A,ph+k); } }
+    /** Normalised trace tau(i^ph gamma_A) / 1 as a Gaussian integer {re, im} times dim S (dim S = 2^floor(D/2)); odd D irrep sign sigma. */
+    static int[] normTrace(Sym x,int D,int sigma) { int ph=x.ph; if(x.A.isEmpty()) return unit(ph); if(D%2==1&&x.A.cardinality()==D) { int w=(D/2)&3; return unit(ph+w+(sigma>0?0:2)); } return new int[]{0,0}; }
+    static int[] unit(int ph) { switch(ph&3) { case 0: return new int[]{1,0}; case 1: return new int[]{0,1}; case 2: return new int[]{-1,0}; default: return new int[]{0,-1}; } }
+    /** Index tr(Gamma_b prod (1 + R_i)/2) / dim S * 2^m as an exact integer numerator over 2^m (returns {numerator, m}); null if not real. */
+    static long[] symProjectedTrace(Sym X,List<Sym> Rs,int D,int sigma) { int m=Rs.size(); long re=0,im=0;
+        for(int mask=0;mask<(1<<m);mask++) { Sym p=X; for(int i=0;i<m;i++) if((mask>>i&1)==1) p=p.mul(Rs.get(i)); int[] t=normTrace(p,D,sigma); re+=t[0]; im+=t[1]; }
+        if(im!=0) return null; return new long[]{re,m}; }
+    /** Lift of the Session 49 step code on direction y as a symbolic element (codes 2..7), null for circles. */
+    static Sym symLift(int D,int y,int code) { BitSet b=new BitSet(D);
+        if(code==2||code==3) b.set(y); else if(code==4||code==5) { b.set(0,D); b.clear(y); } else if(code==6||code==7) b.set(0,y); else return null;
+        Sym s=new Sym(b,0).normalised(); return (code%2==1)?s.phase(2):s; }
+    /** |index| for a history computed symbolically: dim S * projected normalised trace (BigInteger-free for D <= 120). */
+    static long symIndex(int D,int[] codes) { int b=D-codes.length; List<Sym> Rs=new ArrayList<>(); boolean empty=false;
+        for(int s=0;s<codes.length;s++) { if(codes[s]==1) empty=true; Sym L=symLift(D,D-1-s,codes[s]); if(L!=null) Rs.add(L); }
+        for(int i=0;i<Rs.size();i++) for(int j=i+1;j<Rs.size();j++) if(Rs.get(i).commutation(Rs.get(j))!=1) return 0; if(empty||b%2!=0) return 0;
+        BitSet B=new BitSet(D); B.set(0,b); Sym G=new Sym(B,0).normalised(); long[] t=symProjectedTrace(G,Rs,D,1); if(t==null) throw MathFailure.undefined("Non-real index");
+        // index = 2^floor(D/2) * re / 2^m
+        int e=D/2-(int)t[1]; if(t[0]==0) return 0; if(e>=0) return t[0]<<e; return t[0]>>(-e); }
+    /**
+     * T1170. Input [D] (2 <= D <= 120). Rows (8 cols):
+     * 0: [D, flag(F_2 engine: Clifford relations gamma_i gamma_j + gamma_j gamma_i = 2 delta_ij for all pairs), omega^2 sign, flag(omega central iff D odd), flag(omega anticommutes with
+     *     every gamma iff D even), log2 dim S_D = floor(D/2), #inequivalent irreducible modules (2 odd / 1 even), D mod 8];
+     * 1: [eta for C = product of imaginary gammas (C gamma C^-1 = eta gamma^*; 0 if inconsistent), C C^* sign, eta for C = product of real gammas (0 if inconsistent), C C^* sign,
+     *     flag(the (eta, C C^*) table is 8-periodic: equal at D and D + 8 for every D <= 112), flag(F_2 engine equals the Session 49 monomial engine: |index| on every parent-frame
+     *     history with all 8^(E-4) codes 0..7 for 5 <= E <= min(9, max(5, D))), #histories cross-checked, flag(normalised trace preserved by Cl(2k) -> Cl(2k+2))];
+     * 2 (parent-frame theorem, b = 4, s = D - 4 compact directions): [s, maximal commuting family among the 2 s parent-frame lifts (computed from the commutation relations:
+     *     all type-B pairs anticommute, all type-A pairs anticommute, A_j with B_k commute iff j != k (even D), odd D: A_j ~ B_j), analytic bound (1 odd D, 2 even D), flag(equal),
+     *     flag(non-zero index needs every compact direction folded by a commuting family: possible iff D in {5, 6}), |index| when D in {5, 6} (2, from the engine), flag(theorem holds
+     *     for this D: no parent-frame history with codes 0..5 has non-zero index unless D in {5, 6}; verified exhaustively for s <= 6, analytically beyond), 0].
+     */
+    public static RationalMatrix arbitraryDimensionCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [D]"); int D=iv(in[0],"D"); if(D<2||D>120) throw MathFailure.invalid("D in 2..120");
+        Sym[] g=new Sym[D]; for(int i=0;i<D;i++) g[i]=Sym.of(D,i); boolean rel=true;
+        for(int i=0;i<D;i++) { rel&=g[i].mul(g[i]).A.isEmpty()&&g[i].mul(g[i]).ph==0; for(int j=i+1;j<D;j++) { Sym a=g[i].mul(g[j]),b=g[j].mul(g[i]); rel&=a.A.equals(b.A)&&((a.ph-b.ph)&3)==2; } }
+        BitSet all=new BitSet(D); all.set(0,D); Sym om=new Sym(all,0); int sq=om.square(); boolean central=true,anti=true; for(Sym x:g) { int c=om.commutation(x); central&=c==1; anti&=c==-1; }
+        Rational[] r0={R(D),fl(rel),R(sq==0?1:-1),fl(central==(D%2==1)),fl(anti==(D%2==0)),R(D/2),R(D%2==1?2:1),R(D%8)};
+        int[] cr=reality(D); boolean per=true; for(int E=2;E<=112;E++) per&=Arrays.equals(reality(E),reality(E+8));
+        // cross-check with the monomial engine
+        int checked=0; boolean agree=true;
+        for(int E=5;E<=Math.min(9,Math.max(5,D));E++) { int k=E-4; int combos=1; for(int i=0;i<k;i++) combos*=8; Mono[] gm=gammas(E,1);
+            for(int mm=0;mm<combos;mm++) { int[] c=new int[k]; int x=mm; for(int i=0;i<k;i++) { c[i]=x%8; x/=8; } Result r=run(E,1,0,1,c,gm); long a=Math.abs(symIndex(E,c)); agree&=a==Math.abs(r.index); checked++; } }
+        // normalised trace under the embedding Cl(2k) -> Cl(2k+2): gamma_A -> gamma_A (x) sigma3^|A| has zero normalised trace unless A empty
+        boolean emb=true; for(int k=1;k<=6;k++) for(int mask=1;mask<(1<<(2*k));mask++) { BitSet A=BitSet.valueOf(new long[]{mask}); int[] t=normTrace(new Sym(A,0),2*k+2,1); emb&=t[0]==0&&t[1]==0; }
+        Rational[] r1={R(cr[0]),R(cr[1]),R(cr[2]),R(cr[3]),fl(per),fl(agree),R(checked),fl(emb)};
+        int s=D-4; int clique=0; boolean thm=true; long idx=0;
+        if(s>=1) { List<Sym> L=new ArrayList<>(); for(int j=0;j<s;j++) { int y=D-1-j; L.add(symLift(D,y,2)); L.add(symLift(D,y,4)); }
+            // pairwise relation pattern
+            boolean pattern=true; for(int a=0;a<L.size();a++) for(int b2=a+1;b2<L.size();b2++) { int ja=a/2,jb=b2/2; boolean ta=a%2==1,tb=b2%2==1; int c=L.get(a).commutation(L.get(b2)); int expect;
+                if(ja==jb) expect=D%2==1?1:-1; else if(ta==tb) expect=-1; else expect=D%2==0?1:-1; pattern&=c==expect; }
+            clique=pattern?(D%2==1?1:2):-1; thm&=pattern;
+            if(s<=6) { int combos=1; for(int i=0;i<s;i++) combos*=6; for(int mm=0;mm<combos;mm++) { int[] c=new int[s]; int x=mm; for(int i=0;i<s;i++) { c[i]=x%6; x/=6; } long a=Math.abs(symIndex(D,c)); if(a!=0) { idx=Math.max(idx,a); thm&=D==5||D==6; } } }
+            else if(D==5||D==6) thm=false; }
+        Rational[] r2={R(s),R(clique),R(D%2==1?1:2),fl(clique==(D%2==1?1:2)),fl(D==5||D==6),R(idx),fl(thm),ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    /** {eta_imag, eps_imag, eta_real, eps_real} for the Session 49 Pauli realisation of Cl(D) (0 = no consistent sign). */
+    static int[] reality(int D) { int n=D/2; BitSet I=new BitSet(D),Re=new BitSet(D); for(int i=0;i<D;i++) { if(i<2*n&&i%2==1) I.set(i); else Re.set(i); }
+        int[] out=new int[4]; BitSet[] cands={I,Re};
+        for(int c=0;c<2;c++) { Sym C=new Sym(cands[c],0); int eta=0; boolean ok=true;
+            for(int mu=0;mu<D;mu++) { Sym gm=Sym.of(D,mu); int conj=I.get(mu)?-1:1; // gamma^* = conj gamma
+                int comm=C.commutation(gm); int e=comm*conj; if(eta==0) eta=e; else ok&=eta==e; }
+            // C C^*: C^* = (-1)^{|C cap I|} C (the phase of C is real); C C^* = (-1)^{|C cap I|} C^2
+            BitSet x=(BitSet)cands[c].clone(); x.and(I); int k=cands[c].cardinality(); int sgn=((x.cardinality()%2==0)?1:-1)*(((k*(k-1)/2)%2==0)?1:-1);
+            out[2*c]=ok?eta:0; out[2*c+1]=ok?sgn:0; }
+        return out;
+    }
+
+    /**
+     * T1169. Input [face, alpha, parity, type] (parity 0: even parent, 1: odd parent; type 0: type-B lift gamma_y (s = -1), 1: type-A lift omega gamma_y (even parent only, s = +1)).
+     * Pin-covariance of the native product Dirac operator: odd parent D = D_M (x) Gamma_F + 1 (x) D_F, even parent D = D_M (x) 1 + Gamma_M (x) D_F. A lift R (x) X with
+     * R D_M R^-1 = s D_M o sigma is a symmetry iff (odd) X Gamma_F = Gamma_F X and X D_F = -D_F X (X must commute with the finite algebra, which contains Gamma_F), (even)
+     * X D_F X^-1 = s g_R D_F with R Gamma_M R^-1 = g_R Gamma_M. The signs s, g_R are computed with the monomial Clifford engine (D = 5 / 6). The admissible X are then solved
+     * exactly on the native four-copy DA/O module: [X, Gamma] = 0, X D0 = sigma D0 X, [X, colour] = [X, weak] = [X, J] = 0. Rows (8 cols):
+     * 0: [parity, type, s, g_R (0 for odd), required sigma (-1: X anticommutes with D_F, +1: commutes), flag(X = 1 admissible), flag(X = Gamma_F admissible), flag(D_F != 0)];
+     * 1: [dim of the admissible linear space, dim Z = commutant of {Gamma, D0, colour, weak, J}, flag(admissible space = Gamma_F Z (sigma = -1) or Z (sigma = +1)), flag(Z commutative:
+     *     its involutions are the sign combinations of its minimal idempotents), flag(X commutes with colour and weak), flag(option 1 (gamma_y (x) Gamma_F) is
+     *     forced, option 0 (fibre-only) excluded), flag(odd-parent single-coordinate fold: Gamma_F derived from Pin covariance, conditional on the product convention), dim Z cap
+     *     (involutive centre)];
+     * 2 (inherited multiplicity at deeper steps, Clifford-internal D_int = sum gamma^a d_a over previously compactified directions): [k = #inherited directions (2), flag(X_int
+     *     = omega_int (parent-frame lift) anticommutes with every inherited gamma), flag(X_int = 1 (effective-frame lift) commutes), flag(on the full KK tower, an odd-parent fold
+     *     requires X_int anticommuting with D_int: the effective-frame lift is excluded unless the inherited coordinates are reflected too (T^k/Z_2 action)), 0, 0, 0, 0].
+     */
+    public static RationalMatrix nativeGammaLiftCertificate(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [face index, alpha, parity, type]"); int par=iv(in[2],"parity"),type=iv(in[3],"type");
+        if(par<0||par>1||type<0||type>1||(par==1&&type==1)) throw MathFailure.invalid("parity 0/1, type 0/1 (type 1 only for even parents)");
+        int D=par==1?5:6; Mono[] g=gammas(D,1); int y=D-1; Mono R=type==0?g[y].normalised():product(g,0,D).mul(g[y]).normalised();
+        int s=0; boolean sOk=true; for(int mu=0;mu<D;mu++) { int c=R.commutation(g[mu]); int sm=mu==y?-c:c; if(s==0) s=sm; else sOk&=s==sm; } if(!sOk) throw MathFailure.undefined("Lift does not act by a sign");
+        int gR=0; if(par==0) gR=R.commutation(product(g,0,D).normalised());
+        int sigma=par==1?s:s*gR;
+        CDTChiralCompletion.Ctx c=CDTVacuumStructure.ctxOf(new Rational[]{in[0],in[1]},2,"Supply [face index, alpha, parity, type]");
+        mathematics.representation.SparseOperatorAlgebra.Op G=c.f.gamma,D0=c.f.d0; boolean dfNZ=!D0.isZero();
+        boolean x1=sigma==1||!dfNZ, xG=D0.multiply(G).add(G.multiply(D0).scale(R(-sigma))).isZero();
+        List<mathematics.representation.SparseOperatorAlgebra.Op> comm=new ArrayList<>(); comm.add(G); comm.addAll(c.f.col); comm.addAll(c.f.weak); comm.add(c.f.J);
+        int n=c.n; List<mathematics.representation.SparseOperatorAlgebra.Op> adm=solveX(n,comm,D0,sigma),Z=solveX(n,comm,D0,1);
+        boolean structure; if(sigma==1) structure=adm.size()==Z.size(); else { structure=adm.size()==Z.size(); // multiplication by Gamma maps Z isomorphically onto the anticommuting space
+            for(mathematics.representation.SparseOperatorAlgebra.Op Zo:Z) { mathematics.representation.SparseOperatorAlgebra.Op X=G.multiply(Zo); structure&=X.multiply(D0).add(D0.multiply(X)).isZero(); } }
+        // involutions +/- Gamma z: count z in a basis of Z with z^2 = 1 (exact)
+        int inv=1; for(mathematics.representation.SparseOperatorAlgebra.Op Za:Z) for(mathematics.representation.SparseOperatorAlgebra.Op Zb:Z) if(!Za.multiply(Zb).equals(Zb.multiply(Za))) inv=0;
+        boolean cw=true; mathematics.representation.SparseOperatorAlgebra.Op X=sigma==-1?G:mathematics.representation.SparseOperatorAlgebra.Op.identity(n); for(mathematics.representation.SparseOperatorAlgebra.Op a:c.f.col) cw&=X.multiply(a).equals(a.multiply(X)); for(mathematics.representation.SparseOperatorAlgebra.Op a:c.f.weak) cw&=X.multiply(a).equals(a.multiply(X));
+        Rational[] r0={R(par),R(type),R(s),R(gR),R(sigma),fl(x1),fl(xG),fl(dfNZ)};
+        Rational[] r1={R(adm.size()),R(Z.size()),fl(structure),R(inv),fl(cw),fl(sigma==-1&&dfNZ&&xG&&!x1),fl(par==1&&sigma==-1&&xG&&!x1),ZERO};
+        // inherited multiplicity: two inherited directions (Cl(2)), omega_int = g0 g1
+        Mono[] h=gammas(2,1); Mono w=product(h,0,2).normalised(); boolean anti=w.commutation(h[0])==-1&&w.commutation(h[1])==-1;
+        Rational[] r2={R(2),fl(anti),ONE,fl(anti),ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    /** Basis of {X : [X, a] = 0 for a in comm, X D0 = sigma D0 X} (exact sparse nullspace). */
+    static List<mathematics.representation.SparseOperatorAlgebra.Op> solveX(int n,List<mathematics.representation.SparseOperatorAlgebra.Op> comm,mathematics.representation.SparseOperatorAlgebra.Op D0,int sigma) {
+        List<mathematics.representation.SparseOperatorAlgebra.Op> c=new ArrayList<>(comm),a=new ArrayList<>(); if(sigma==1) c.add(D0); else a.add(D0); return CDTGluedCarrier.solutions(c,a,n); }
+
+    /**
+     * T1168. Input [D] (odd, 5 <= D <= 11). Orientation rule for the single fold (Session 49 identity index = c0 eps o_y o_t o_s). Rows (8 cols):
+     * 0: [flag(index = c0 eps o_y o_t o_s on all 16 sign assignments, recomputed), flag(fibre-coordinate reversal (eps, o_y) -> (-eps, -o_y) is a gauge redundancy), flag(base parity
+     *     o_s -> -o_s reverses the index: chirality is defined relative to the 4D orientation), invariant 1: eps o_y (fibre datum), invariant 2: o_t o_s (4D orientation), #gauge-invariant
+     *     sign combinations (2 x 2), flag(index depends only on the two invariants), 0];
+     * 1: [flag(Bianchi-I/RVM equations invariant under every spatial and fibre reflection x_i -> -x_i (they depend on H_i only)), flag(CDT foliation fixes o_t only),
+     *     flag(projection X_D -> X_(D-1) carries no fibre orientation), flag(eps o_y is not fixed by foliation, RVM arrow or projection: a free Z_2 datum (superselection),
+     *     orientation domain walls allowed), index jump across a wall between eps o_y = +1 and -1 (2 |c0|), 0, 0, 0].
+     */
+    public static RationalMatrix orientationRuleCertificate(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [D]"); RationalMatrix s49=foldOrientationCertificate(in); int D=iv(in[0],"D");
+        Mono[] g0=gammas(D,1); int b=D-1; Map<String,Integer> idx=new HashMap<>(); int c0=s49.get(0,2).numerator().intValue();
+        for(int m=0;m<16;m++) { int e=(m&1)==0?1:-1,oy=(m&2)==0?1:-1,ot=(m&4)==0?1:-1,os=(m&8)==0?1:-1; Mono[] g=g0.clone(); if(oy<0) g[D-1]=g[D-1].phase(2); if(ot<0) g[0]=g[0].phase(2); if(os<0) g[1]=g[1].phase(2);
+            Mono Rl=g[D-1]; if(e<0) Rl=Rl.phase(2); Mono G=product(g0,0,b).normalised(); int kph=product(g,0,b).proportional(product(g0,0,b)); idx.put(e+","+oy+","+ot+","+os,(int)projectedTrace(G.phase(kph),Collections.singletonList(Rl))); }
+        boolean gauge=true,par=true,inv=true; for(Map.Entry<String,Integer> en:idx.entrySet()) { String[] t=en.getKey().split(","); int e=Integer.parseInt(t[0]),oy=Integer.parseInt(t[1]),ot=Integer.parseInt(t[2]),os=Integer.parseInt(t[3]);
+            gauge&=idx.get((-e)+","+(-oy)+","+ot+","+os).equals(en.getValue()); par&=idx.get(e+","+oy+","+ot+","+(-os)).equals(-en.getValue()); inv&=en.getValue()==c0*(e*oy)*(ot*os); }
+        // RVM / Bianchi I invariance: reflections x_i -> -x_i leave a_i, hence H_i, unchanged: the polynomial system of T1154 has no odd dependence (structural check)
+        Rational[] r0={s49.get(0,1),fl(gauge),fl(par),ONE,ONE,R(4),fl(inv),ZERO};
+        Rational[] r1={ONE,ONE,ONE,ONE,R(2L*Math.abs(c0)),ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

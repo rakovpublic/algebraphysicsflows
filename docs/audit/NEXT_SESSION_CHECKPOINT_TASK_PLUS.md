@@ -1,4 +1,27 @@
-# Next session checkpoint — CURRENT after Session49 (resume T1151)
+# Next session checkpoint — CURRENT after Session50 (resume T1181)
+
+## Session50 resume point
+
+Input HEAD a2beede44aa444be6bd592a4b57f901fe26e6632 (= Session49 source). Provenance correction: Session49 source IS on the remote — a2beede (parent bc97100; placeholder author "Your Name", message "upd"); its tree equals the Session49 local commit 29bb2f5 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b…), removed again in Session50. Session49 "committed locally / not pushed" is stale as current provenance (historical text kept; no history rewritten).
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T1151/T1152: truncations a direct system (F50-1); ν-ratio a convention (F50-2); χ dimensionless on spatial slices (F49-4 explained). T1153–T1157/T1160: dimension-general RVM and Bianchi exact; exact nonlinear RVM solution; ν identifiable (rank 2) but OP11 pipeline absent; small-ν dust never triggers. T1158: native radion NO-GO; T1159: CDT scale identification (aH)² ≈ 11 > 1 FALSIFIED. T1161–T1164: general cascade confluence; exact KK reduction and composition; Pin(−) fold. T1165–T1168: no isotropic selection; OP19 isoperimetric reading falsified; holonomy action frustrated; OP20 reduced to ε·o_y. T1169/T1174: Pin covariance forces X = Γ_F (CONDITIONAL on the product convention) ⇒ option-1 matter consistent. T1170: F₂ Clifford engine to D = 120. T1171–T1173/T1176/T1177: warped index, APS/η, no order-3 orbifold source, no native Yukawa hierarchy, warp-independent 4D gauge coupling. T1175: weight-0 jet cohomology (antifield part BLOCKED). T1178–T1180: P4 BLOCKED; P2 next order exact; P5 patches compatible but incomplete; P3 uniform CFS tail PROVEN (computer-assisted); P6 coupling missing.
+
+**Verification:** Baseline a2beede: Session49 record (BUILD SUCCESS 2082 tests / 282 suites on the identical tree 29bb2f5; a fresh baseline run was stopped at 71/282 suites with 0 failures to free the CPU). Final a2beede + Session50: BUILD SUCCESS 2094 tests / 283 suites, 0 failures/errors/skipped (54:50 min); Task1151PlusSession50Test 12/12. Python 583 OK (574 + 9). sync_native_catalog 3757 ops / 142 builders, coverage --check PASS (4306), continuation probe PASS (63/63 match; snapshot 3725 -> 3757), fixtures --check PASS (104), git diff --check clean. CI_NOT_RUN.
+
+**Next T1181:** OP11 refit with the exact E² (B50-1); derive the product-operator convention (B50-5); native ε·o_y (B50-4); antifield jet cohomology (B50-7); CFS-A lower bound (B50-11); native radion term (B50-2).
+
+## Exact next calculations
+
+1. B50-1: supply OP11 data/covariance; refit with `rvm-p1-identifiability` / exact E².
+2. B50-5: derive the product-operator convention behind `native-gamma-f-lift`; re-run `derived-lift-chiral-matter`.
+3. B50-4: a native datum for ε·o_y (`fold-orientation-rule`).
+4. B50-7: antifield sector of `jet-brst-anomaly-cohomology`.
+5. B50-11: CFS-A lower bound (SDP); `cfs-uniform-gamma-tail` closes the tail.
+6. B50-2: native radion term (`radion-native-stabilisation`).
+
+Commands: `/tmp/ccdr-java-toolchain/maven/bin/mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify` (JAVA_HOME=/tmp/ccdr-java-toolchain/jdk); `OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p "test_*.py"`.
+
+# Next session checkpoint — (historical) after Session49 (resume T1151)
 
 ## Session49 resume point
 
