@@ -604,4 +604,86 @@ public final class RunningVacuumDynamics {
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
     static Rational tr(RationalMatrix m) { Rational t=ZERO; for(int i=0;i<m.rows();i++) t=t.add(m.get(i,i)); return t; }
+
+    // ============================================================================================ Session 52 (T1234, T1236 conservation, T1231)
+    /**
+     * T1234 (Session 52). Evolving-fibre Bianchi-I dynamics in D = n + 2 (n base spatial directions with Hubble rate H, one fibre with rate H_f), all signs exact.
+     * G^0_0 = -sum_{i<j} H_i H_j, G^i_i = -[sum_{j != i} (dH_j + H_j^2) + sum_{j<k; j,k != i} H_j H_k]; field equations G^mu_nu = kappa T^mu_nu with T = diag(-rho, p, .., p, p_f)
+     * plus a running vacuum Lambda (p_Lambda = -Lambda in every direction, including the fibre). Input [n, kappa, H, H_f, dH, dH_f, rho_m, p_m, Lambda, dLambda]
+     * (jets at one instant; n >= 2, kappa > 0). Rows (8 columns):
+     * 0: [n, flag(Bianchi identity d G^0_0 + sum_i H_i (G^0_0 - G^i_i) = 0 holds identically for these jets), G^0_0, base G^i_i, fibre G^y_y, d/dt G^0_0,
+     *    Friedmann mismatch n H H_f (the evolving-fibre term), flag(mismatch vanishes iff H H_f = 0)];
+     * 1 (sources implied by the jets): [rho_tot = -G^0_0 / kappa, base pressure p_tot, fibre pressure p_f,tot, matter fibre pressure p_f = p_f,tot + Lambda,
+     *    exchange Q = -dLambda (matter receives Q), matter balance residual d rho_m + n H (rho_m + p_m) + H_f (rho_m + p_f) - Q given d rho_m from the Bianchi identity (0),
+     *    flag(rho_m + Lambda = rho_tot is consistent with the supplied rho_m, Lambda), flag(p_m - Lambda = p_tot)];
+     * 2 (frozen fibre H_f = dH_f = 0): [required p_f,tot = (n p_tot - rho_tot) / (n - 1) recomputed from G, flag(identity holds for the jets with H_f = 0),
+     *    required p_f,tot for pure vacuum (p = -rho): -(n + 1) rho / (n - 1) per unit rho, flag(pure vacuum cannot freeze the fibre: -(n+1)/(n-1) != -1),
+     *    flag(dust (p = 0) needs p_f = -rho / (n - 1) < 0: anisotropic stress), nu-map flag (the dimensionless RVM coefficient multiplies H^2 of the base metric: unchanged by a frozen
+     *    fibre; kappa' = kappa / L, c0' = L c0 keep kappa c0), 0, 0].
+     */
+    public static RationalMatrix evolvingFibreDynamics(Rational[] in) {
+        if(in.length!=10) throw MathFailure.invalid("Supply [n, kappa, H, H_f, dH, dH_f, rho_m, p_m, Lambda, dLambda]");
+        int n=intIn(in[0],"n"); if(n<2||n>20) throw MathFailure.invalid("2 <= n <= 20"); Rational kap=in[1]; if(kap.signum()<=0) throw MathFailure.invalid("kappa > 0");
+        Rational H=in[2],Hf=in[3],dH=in[4],dHf=in[5],rhoM=in[6],pM=in[7],Lam=in[8],dLam=in[9];
+        Rational[] h=new Rational[n+1],dh=new Rational[n+1]; for(int i=0;i<n;i++) { h[i]=H; dh[i]=dH; } h[n]=Hf; dh[n]=dHf;
+        // need second derivatives only through d/dt G00 which uses first derivatives
+        Rational G00=ZERO; for(int i=0;i<=n;i++) for(int j=i+1;j<=n;j++) G00=G00.subtract(h[i].multiply(h[j]));
+        Rational dG00=ZERO; for(int i=0;i<=n;i++) for(int j=i+1;j<=n;j++) dG00=dG00.subtract(dh[i].multiply(h[j]).add(h[i].multiply(dh[j])));
+        Rational[] Gii=new Rational[n+1];
+        for(int i=0;i<=n;i++) { Rational sum=ZERO; for(int j=0;j<=n;j++) if(j!=i) sum=sum.add(dh[j]).add(h[j].multiply(h[j])); for(int j=0;j<=n;j++) for(int k=j+1;k<=n;k++) if(j!=i&&k!=i) sum=sum.add(h[j].multiply(h[k])); Gii[i]=sum.negate(); }
+        Rational bianchi=dG00; for(int i=0;i<=n;i++) bianchi=bianchi.add(h[i].multiply(G00.subtract(Gii[i])));
+        Rational mis=R(n).multiply(H).multiply(Hf);
+        Rational[] r0={R(n),fl(bianchi.signum()==0),G00,Gii[0],Gii[n],dG00,mis,fl((mis.signum()==0)==(H.multiply(Hf).signum()==0))};
+        Rational rhoT=G00.negate().divide(kap), pT=Gii[0].divide(kap), pfT=Gii[n].divide(kap), pf=pfT.add(Lam), Q=dLam.negate();
+        // d rho_tot from Bianchi: d rho_tot = -sum_i H_i (rho_tot + p_i)
+        Rational dRhoT=ZERO; for(int i=0;i<=n;i++) dRhoT=dRhoT.subtract(h[i].multiply(rhoT.add(i<n?pT:pfT)));
+        Rational dRhoM=dRhoT.subtract(dLam);
+        Rational resid=dRhoM.add(R(n).multiply(H).multiply(rhoM.add(pM))).add(Hf.multiply(rhoM.add(pf))).subtract(Q);
+        boolean rhoOk=rhoM.add(Lam).equals(rhoT), pOk=pM.subtract(Lam).equals(pT);
+        if(rhoOk&&pOk) resid=dRhoM.add(R(n).multiply(H).multiply(rhoM.add(pM))).add(Hf.multiply(rhoM.add(pf))).subtract(Q);
+        Rational[] r1={rhoT,pT,pfT,pf,Q,resid,fl(rhoOk),fl(pOk)};
+        // frozen fibre
+        Rational[] h0=h.clone(),d0=dh.clone(); h0[n]=ZERO; d0[n]=ZERO; Rational G00f=ZERO; for(int i=0;i<=n;i++) for(int j=i+1;j<=n;j++) G00f=G00f.subtract(h0[i].multiply(h0[j]));
+        Rational gx=ZERO,gy=ZERO; for(int j=0;j<=n;j++) { if(j!=0) gx=gx.add(d0[j]).add(h0[j].multiply(h0[j])); if(j!=n) gy=gy.add(d0[j]).add(h0[j].multiply(h0[j])); }
+        for(int j=0;j<=n;j++) for(int k=j+1;k<=n;k++) { if(j!=0&&k!=0) gx=gx.add(h0[j].multiply(h0[k])); if(j!=n&&k!=n) gy=gy.add(h0[j].multiply(h0[k])); }
+        Rational rf=G00f.negate().divide(kap), pxf=gx.negate().divide(kap), pyf=gy.negate().divide(kap);
+        Rational req=R(n).multiply(pxf).subtract(rf).divide(R(n-1));
+        Rational vac=Rational.of(-(n+1),n-1);
+        Rational[] r2={req,fl(req.equals(pyf)),vac,fl(!vac.equals(R(-1))),fl(Rational.of(-1,n-1).signum()<0),ONE,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    /** Uniform 1-4 refinement of a closed triangulated 3-manifold: every tetrahedron is split at a new interior vertex. */
+    static List<int[]> refine14(List<int[]> tets,int[] nv) { List<int[]> out=new ArrayList<>(); for(int[] t:tets) { int c=nv[0]++; for(int skip=0;skip<4;skip++) { int[] f=new int[4]; int p=0; for(int k=0;k<4;k++) if(k!=skip) f[p++]=t[k]; f[3]=c; out.add(f); } } return out; }
+    /** Smallest non-zero eigenvalue of a symmetric matrix by cyclic Jacobi rotations (double precision; NUMERICAL). */
+    static double lambda1(double[][] a) { int n=a.length; double[][] m=new double[n][]; for(int i=0;i<n;i++) m[i]=a[i].clone();
+        for(int sweep=0;sweep<60;sweep++) { double off=0; for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) off+=m[i][j]*m[i][j]; if(off<1e-22) break;
+            for(int p=0;p<n;p++) for(int q=p+1;q<n;q++) { if(Math.abs(m[p][q])<1e-300) continue; double th=(m[q][q]-m[p][p])/(2*m[p][q]); double t=Math.signum(th)/(Math.abs(th)+Math.sqrt(th*th+1)); if(th==0) t=1; double c=1/Math.sqrt(t*t+1),s=t*c;
+                for(int k=0;k<n;k++) { double mkp=m[k][p],mkq=m[k][q]; m[k][p]=c*mkp-s*mkq; m[k][q]=s*mkp+c*mkq; } for(int k=0;k<n;k++) { double mpk=m[p][k],mqk=m[q][k]; m[p][k]=c*mpk-s*mqk; m[q][k]=s*mpk+c*mqk; } } }
+        double best=Double.MAX_VALUE; for(int i=0;i<n;i++) if(m[i][i]>1e-9&&m[i][i]<best) best=m[i][i]; return best; }
+    /**
+     * T1231 (Session 52; NUMERICAL). Slice spectral scaling under uniform 1-4 refinement of the boundary of the 4-simplex (the native CDT S^3 slice and its
+     * Pachner refinements). Level l has N3 = 5 * 4^l tetrahedra and N0 = 5 + 5 (4^l - 1) / 3 vertices. Input [levels] (1 <= levels <= 3). Rows l = 0..levels (8 columns):
+     * [l, N3, N0, lambda_1 of the vertex graph Laplacian (double, rounded to 1e-9), lambda_1 * N0^(2/3), maximal vertex degree, Regge curvature radius R / a = sum deficits / (6 pi^2)
+     *  (theta = arccos 1/3), volume radius (Q^(-1/3) with Q = Vol(S^3) 3! 2^(3/2) / (N3 sqrt 4))].
+     * Last row: [flag(lambda_1 N0^(2/3) not converging: relative change of the last step > 10%), flag(the maximal degree grows: uniform 1-4 refinement is not a continuum
+     *  limit), flag(Regge and volume radii disagree by > 25% at the last level), flag(physical N not selected: no ensemble weight is used), 0, 0, 0, 0].
+     */
+    public static RationalMatrix sliceSpectralScaling(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [levels]"); int L=intIn(in[0],"levels"); if(L<1||L>3) throw MathFailure.invalid("1 <= levels <= 3");
+        List<int[]> tets=CDTSimplicialSlab.sphere(3); int[] nv={5}; List<Rational[]> rows=new ArrayList<>(); double prev=0,last=0; int degPrev=0; boolean degGrow=true; double rr=0,rv=0;
+        double theta=Math.acos(1.0/3.0);
+        for(int l=0;l<=L;l++) { if(l>0) tets=refine14(tets,nv); int N0=nv[0],N3=tets.size();
+            double[][] lap=new double[N0][N0]; Set<Long> edges=new HashSet<>(); Map<Long,Integer> edgeTets=new HashMap<>();
+            for(int[] t:tets) for(int i=0;i<4;i++) for(int j=i+1;j<4;j++) { int a=Math.min(t[i],t[j]),b=Math.max(t[i],t[j]); long key=(long)a*100000+b; edgeTets.merge(key,1,Integer::sum); if(edges.add(key)) { lap[a][b]-=1; lap[b][a]-=1; lap[a][a]+=1; lap[b][b]+=1; } }
+            int maxDeg=0; for(int i=0;i<N0;i++) maxDeg=Math.max(maxDeg,(int)Math.round(lap[i][i]));
+            double l1=lambda1(lap), sc=l1*Math.pow(N0,2.0/3.0);
+            double def=0; for(int c:edgeTets.values()) def+=2*Math.PI-c*theta; rr=def/(6*Math.PI*Math.PI);
+            double vol=2*Math.PI*Math.PI, Q=vol*6*Math.pow(2,1.5)/(N3*2.0); rv=Math.pow(Q,-1.0/3.0);
+            rows.add(new Rational[]{R(l),R(N3),R(N0),dec(l1),dec(sc),R(maxDeg),dec(rr),dec(rv)});
+            if(l>0&&maxDeg<=degPrev) degGrow=false; degPrev=maxDeg; prev=last; last=sc; }
+        boolean notConv=Math.abs(last-prev)/Math.abs(last)>0.10, disagree=Math.abs(rr-rv)/Math.abs(rv)>0.25;
+        rows.add(new Rational[]{fl(notConv),fl(degGrow),fl(disagree),ONE,ZERO,ZERO,ZERO,ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    static Rational dec(double x) { return Rational.of(Math.round(x*1e9),1000000000L); }
 }

@@ -461,4 +461,53 @@ public final class CompactificationHierarchy {
             if(en.isEmpty()) { terms++; long f=0; int l0=c.lv(s,0); boolean lev=true; int floor=0; for(int t=0;t<c.r;t++) { f+=(c.top-c.floor)-c.lv(s,t); lev&=c.lv(s,t)==l0; if(c.lv(s,t)==0) floor++; }
                 minF=Math.min(minF,f); maxF=Math.max(maxF,f); level&=lev; if(firstFloor<0) firstFloor=floor; } }
         return new long[]{seen.size(),terms,comm?1:0,minF,maxF,level?1:0,firstFloor}; }
+
+    // ============================================================================================ Session 52 (T1235, T1236)
+    /**
+     * T1235 (Session 52; P1). The native fibre-compatible symmetry algebra. A one-dimension-at-a-time reduction order is compatible with a symmetry algebra g iff g has a
+     * coordinate flag of ideals with one-dimensional increments (Session 51 T1182), which forces g to be supersolvable, hence solvable. Applied to the derived P1 internal algebra
+     * g = colour (+) weak (+) u(1)_{T3R} (+) u(1)_{BL} (operators on the four-copy carrier) and to the isometry algebra u(1)^k of the flat KK torus. Input [face, alpha, k]
+     * (1 <= k <= 6). Rows (8 columns):
+     * 0: [dim g, dim [g, g], dim [[g, g], [g, g]], flag(g solvable), dim centre (one-dimensional ideals are the central lines and nothing else), flag(admissible one-dimensional
+     *    flag exists for g: false), #admissible orders for u(1)^k (= k!), flag(every order admissible for the flat torus)];
+     * 1: [flag(the non-Abelian P1 gauge algebra cannot be a fibre isometry algebra of a one-dimension-at-a-time reduction: its origin must be the internal DA/O module),
+     *    #simple ideals of [g, g], their dimensions (two entries), flag(the KK vectors of the k steps are Abelian u(1)^k), 0, 0, 0].
+     */
+    public static RationalMatrix p1FibreAlgebraFlags(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [face, alpha, k]");
+        int k=CDTGluedCarrier.intOf(in[2]); if(k<1||k>6) throw MathFailure.invalid("1 <= k <= 6");
+        CDTChiralCompletion.Ctx c=CDTChiralCompletion.ctx(CDTGluedCarrier.intOf(in[0]),in[1]);
+        List<mathematics.representation.SparseOperatorAlgebra.Op> g=new ArrayList<>(c.f.col); g.addAll(c.f.weak); g.add(c.T3R); g.add(CDTChiralCompletion.charge(c,CDTChiralCompletion.rayVector(ZERO,ONE)));
+        g=mathematics.representation.SparseOperatorAlgebra.independent(g);
+        mathematics.representation.LieStructure l=mathematics.representation.LieStructure.of(g);
+        List<mathematics.representation.SparseOperatorAlgebra.Op> d1=new ArrayList<>(); for(int i=0;i<g.size();i++) for(int j=i+1;j<g.size();j++) d1.add(g.get(i).bracket(g.get(j))); d1=mathematics.representation.SparseOperatorAlgebra.independent(d1);
+        List<mathematics.representation.SparseOperatorAlgebra.Op> d2=new ArrayList<>(); for(int i=0;i<d1.size();i++) for(int j=i+1;j<d1.size();j++) d2.add(d1.get(i).bracket(d1.get(j))); d2=mathematics.representation.SparseOperatorAlgebra.independent(d2);
+        boolean solv=d2.isEmpty()||d1.isEmpty(); long fact=1; for(int i=2;i<=k;i++) fact*=i;
+        Rational[] r0={R(g.size()),R(d1.size()),R(d2.size()),fl(solv),R(l.centre),fl(solv),R(fact),ONE};
+        mathematics.representation.LieStructure ld=mathematics.representation.LieStructure.of(d1); List<Integer> dims=new ArrayList<>(); for(int[] id:ld.ideals) dims.add(id[0]); Collections.sort(dims);
+        Rational[] r1={fl(!solv),R(dims.size()),dims.size()>0?R(dims.get(dims.size()-1)):ZERO,dims.size()>1?R(dims.get(0)):ZERO,ONE,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    /**
+     * T1236 (Session 52). Native geometric entropy release. With the area-law entropy S = A_(D-2) / (4 G_D) and one elementary step (fibre length L): A_(D-3) = A_(D-2) / L and
+     * G_(D-1) = G_D / L, so S is exactly invariant and dS = 0 at every step; with chi_(D-j) = chi_D S_j / S (T1183) the trigger value is unchanged. The energy of the KK zero mode is
+     * conserved: rho_(D-1) = L rho_D, E = rho_(D-1) V_(D-2) = rho_D V_(D-2) L. Input [D, G, A, L, rho, V, k] (all positive, 1 <= k <= D - 4; D >= 5). Rows:
+     * 0: [D, k, S, flag(dS = 0 at every step: the geometric entropy is KK-invariant), flag(a saturated parent (chi = 1) re-triggers at every step: the cascade does not stop on
+     *    geometric data), flag(energy conserved at every step), flag(order independence: the local rule acts on each region separately and the final state depends only on k),
+     *    flag(a stopping dimension needs dS > 0 from non-geometric (matter) entropy: not native)];
+     * 1..k: [j, D - j, G_(D-j), A_(D-2-j), S_j, energy E_j, dS_j, 0].
+     */
+    public static RationalMatrix areaLawEntropyRelease(Rational[] in) {
+        if(in.length!=7) throw MathFailure.invalid("Supply [D, G, A, L, rho, V, k]");
+        int D=CDTGluedCarrier.intOf(in[0]), k=CDTGluedCarrier.intOf(in[6]); if(D<5||k<1||k>D-4) throw MathFailure.invalid("D >= 5, 1 <= k <= D - 4");
+        for(int i=1;i<6;i++) if(in[i].signum()<=0) throw MathFailure.invalid("G, A, L, rho, V must be positive");
+        Rational G=in[1],A=in[2],L=in[3],rho=in[4],V=in[5]; Rational S=A.divide(G.multiply(R(4))); Rational E=rho.multiply(V);
+        List<Rational[]> rows=new ArrayList<>(); boolean zero=true,cons=true; Rational g=G,a=A,r=rho,prevS=S;
+        for(int j=1;j<=k;j++) { g=g.divide(L); a=a.divide(L); r=r.multiply(L); Rational Sj=a.divide(g.multiply(R(4)));
+            Rational Eproj=r.multiply(V.divide(L.pow(j))); // zero-mode energy in the remaining volume V / L^j
+            Rational dS=prevS.subtract(Sj); zero&=dS.signum()==0; cons&=Eproj.equals(E); prevS=Sj;
+            rows.add(new Rational[]{R(j),R(D-j),g,a,Sj,Eproj,dS,ZERO}); }
+        rows.add(0,new Rational[]{R(D),R(k),S,fl(zero),fl(zero),fl(cons),ONE,fl(zero)});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
 }

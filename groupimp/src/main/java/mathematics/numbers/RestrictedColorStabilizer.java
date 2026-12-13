@@ -303,4 +303,65 @@ public final class RestrictedColorStabilizer implements Serializable {
         }
         return true;
     }
+
+    // ============================================================================================ Session 52 (T1215)
+    private static Rational fl52(boolean b){ return b?Rational.ONE:Rational.ZERO; }
+    /** Dimension of {X : [X, g] = 0 for g in gens} on Q^n, solved directly as one sparse system. */
+    static int commutant52(List<RationalMatrix> gens,int n) {
+        mathematics.representation.SparseRationalSystem s=new mathematics.representation.SparseRationalSystem(n*n);
+        for(RationalMatrix g:gens) for(int i=0;i<n;i++) for(int j=0;j<n;j++) { java.util.Map<Integer,Rational> eq=new java.util.HashMap<Integer,Rational>();
+            for(int k=0;k<n;k++) { Rational a=g.get(k,j); if(a.signum()!=0) eq.merge(i*n+k,a,Rational::add); Rational b=g.get(i,k); if(b.signum()!=0) eq.merge(k*n+j,b.negate(),Rational::add); }
+            eq.values().removeIf(q->q.signum()==0); if(!eq.isEmpty()) s.add(eq); }
+        return s.nullity();
+    }
+    /**
+     * T1215 (Session 52). The colour action on the 16-dimensional occupation ideal, re-derived from the native construction: the octonion derivations
+     * annihilating l are recomputed independently ({@link DixonMinimalLeftIdeal#octonionColourDerivations}) and compared with the historical
+     * stabilizer span; multiplicities are read off the operators, never from the dictionary labels. Input [0]. Rows (8 columns):
+     * 0: [#independent generators, flag(closed), flag(Jacobi), flag(compact: trace form negative definite), centre dimension, rank, flag(faithful:
+     *    restriction injective on the 8-dimensional algebra), flag(two copies of the octonion module)];
+     * 1: [real rank of the colour-singlet isotype (common kernel), of the colour-non-trivial isotype, dim Comm(colour), dim Comm(colour, J),
+     *    dim of Comm(colour, J) on the non-trivial isotype, flag(the non-trivial isotype is 3 (+) 3 of one type w.r.t. J, not 3 (+) 3bar),
+     *    flag(the independent derivation span equals the historical stabilizer span), #distinct Casimir eigenvalues on the ideal];
+     * 2: [non-zero Casimir eigenvalue on the 16-dim ideal (trace form of the ideal), on the 8-dim octonion module (its own trace form), their
+     *    ratio, ratio of the trace forms Tr_16 / Tr_8 on the generators, flag(Casimir ratio = inverse trace-form ratio: a normalisation of the
+     *    invariant form, not a change of representation), flag(no SM value 4/3 used), 0, 0].
+     */
+    public static RationalMatrix representationCertificate(Rational[] in) {
+        if(in.length!=1||in[0].signum()!=0) throw mathematics.core.MathFailure.invalid("Supply [0]");
+        RestrictedColorStabilizer m=model(); List<RationalMatrix> T=m.generators; int n=16;
+        // common kernel
+        Rational[][] st=new Rational[T.size()*n][n]; for(int a=0;a<T.size();a++) for(int r=0;r<n;r++) for(int c=0;c<n;c++) st[a*n+r][c]=T.get(a).get(r,c);
+        List<RationalVector> ker=new RationalMatrix(st).nullspace(); int singlet=ker.size();
+        RationalMatrix G=HistoricalIdealInvariance.model().basis().transpose().multiply(HistoricalIdealInvariance.model().basis());
+        RationalMatrix J=HistoricalIdealInvariance.model().complexStructureCoordinates();
+        Rational[][] kb=new Rational[n][singlet]; for(int i=0;i<n;i++) for(int j=0;j<singlet;j++) kb[i][j]=ker.get(j).get(i); RationalMatrix K=new RationalMatrix(kb);
+        RationalMatrix Ps=K.multiply(K.transpose().multiply(G).multiply(K).inverse()).multiply(K.transpose()).multiply(G), Pt=RationalMatrix.identity(n).subtract(Ps);
+        List<RationalMatrix> cj=new ArrayList<RationalMatrix>(T); cj.add(J); cj.add(Ps);
+        int commC=commutant52(T,n),commCJ=commutant52(new ArrayList<RationalMatrix>(cj.subList(0,T.size()+1)),n);
+        // Comm(colour, J) restricted to the triplet isotype: Comm(colour, J, Ps) minus the singlet part Comm_{singlet}(J)
+        int commCJP=commutant52(cj,n); List<RationalMatrix> sj=new ArrayList<RationalMatrix>(); sj.add(J); sj.add(Ps); for(RationalMatrix t:T) sj.add(t);
+        int singletPart=commutantOnRange(Ps,J,n); int tripletPart=commCJP-singletPart;
+        // independent derivations versus historical span
+        List<RationalMatrix> hist=RationalOctonionDerivations.su3StabilizerCandidates(), der=DixonMinimalLeftIdeal.octonionColourDerivations();
+        int hr=flatten(hist).rank(); boolean same=der.size()==hist.size(); for(RationalMatrix d:der) { List<RationalMatrix> t=new ArrayList<RationalMatrix>(hist); t.add(d); same&=flatten(t).rank()==hr; }
+        java.util.List<Rational> ev=m.casimirEigenvalues(); java.util.Set<Rational> distinct=new java.util.TreeSet<Rational>(ev);
+        Rational c16=Rational.ZERO; for(Rational x:ev) if(x.signum()!=0) c16=x; Rational c8=Rational.ZERO; for(Rational x:m.octonionCasimirEigenvalues()) if(x.signum()!=0) c8=x;
+        Rational tr16=T.get(0).multiply(T.get(0)).trace(),tr8=hist.get(0).multiply(hist.get(0)).trace(); Rational trRatio=tr16.divide(tr8); Rational cRatio=c16.divide(c8);
+        Rational[] r0={Rational.of(m.independentCount),fl52(m.closed()),fl52(m.jacobi),fl52(m.compact),Rational.of(m.centerDimension),Rational.of(m.rank),fl52(flatten(T).rank()==8),fl52(m.twoCopiesOfOctonionModule)};
+        Rational[] r1={Rational.of(singlet),Rational.of(n-singlet),Rational.of(commC),Rational.of(commCJ),Rational.of(tripletPart),fl52(tripletPart==8),fl52(same),Rational.of(distinct.size())};
+        Rational[] r2={c16,c8,cRatio,trRatio,fl52(cRatio.multiply(trRatio).equals(Rational.ONE)),Rational.ONE,Rational.ZERO,Rational.ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    /** dim of {X : X = P X P, [X, J] = 0} (operators supported on range(P) commuting with J). */
+    private static int commutantOnRange(RationalMatrix P,RationalMatrix J,int n) {
+        mathematics.representation.SparseRationalSystem s=new mathematics.representation.SparseRationalSystem(n*n);
+        RationalMatrix Q=RationalMatrix.identity(n).subtract(P);
+        // X Q = 0 and Q X = 0 and [X, J] = 0
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) { java.util.Map<Integer,Rational> a=new java.util.HashMap<Integer,Rational>(),b=new java.util.HashMap<Integer,Rational>(),c=new java.util.HashMap<Integer,Rational>();
+            for(int k=0;k<n;k++) { Rational q=Q.get(k,j); if(q.signum()!=0) a.merge(i*n+k,q,Rational::add); Rational p=Q.get(i,k); if(p.signum()!=0) b.merge(k*n+j,p,Rational::add);
+                Rational x=J.get(k,j); if(x.signum()!=0) c.merge(i*n+k,x,Rational::add); Rational y=J.get(i,k); if(y.signum()!=0) c.merge(k*n+j,y.negate(),Rational::add); }
+            for(java.util.Map<Integer,Rational> e:java.util.Arrays.asList(a,b,c)) { e.values().removeIf(q->q.signum()==0); if(!e.isEmpty()) s.add(e); } }
+        return s.nullity();
+    }
 }

@@ -1,4 +1,30 @@
-# Next session checkpoint — CURRENT after Session51 (resume T1211)
+# Next session checkpoint — CURRENT after Session52 (resume T1241)
+
+## Session52 resume point
+
+Input HEAD 5128d81ca5f7a52a5a7c61d84416b19f63252b3f (= Session51 source). Provenance correction: Session51 source IS on the remote — 5128d81 (parent 27d8d44; placeholder author "Your Name", message "upd", unsigned); its tree equals the Session51 local commit 69f5b67 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b…), removed again in Session52. Session51 "committed locally / not pushed" is stale as current provenance (historical text kept; no history rewritten).
+
+**SM NOT_DERIVED; P1 OPEN (minimum unresolved cut 4); P2–P6 OPEN; 0/36.** Theme: P1 (CDT–DA/O) Standard Model convergence. T1214: the historical Dixon dictionary's Y, T3 and colour labels are supplied, not derived (12 hidden SM inputs; F52-1); native objects are O e, (C⊗O)e, the 32-dim principal ideal and Der(O)_l = su(3). T1215/T1216: colour representation and commutant re-derived independently (24/10/16; su(2)_a,b singlet-only, su(2)_c triplet-only). T1213: CDT + sector vs Dixon ideal — all real invariants agree, Q-rational bridge NO_GO (J² = −12 vs −1, square classes 3 vs 1), CONDITIONAL over Q(√γ). T1217: weak = diagonal of su(2)_s ⊕ su(2)_t, unique up to conjugation given the both-isotype requirement (CONDITIONAL); ideal-based selection NO_GO. T1218/T1219/T1222/T1223: charge plane P = span(T3R, B−L), anomalies vanish identically on P (no ray selection); Z6 and Majorana neutrality only for p = ±3q (comparison). T1225–T1230: one Higgs doublet with charge |p|, κ = 1/(2|Δ|); D0² scalar (N = 1, no CP phase); sin²θ = 1/(2 + 6(q/p)²) (3/8 at (3,1), comparison only). T1220/T1221/T1238: hypothesis H ⇔ constant radion and F = 0; sign = total-space orientation; tower index Π s_j, never 3. T1227: flag holonomy has no order-3 element (NO_GO for generations). T1224: BRST data exact, non-Abelian antifield classes OPEN. T1231 NUMERICAL no continuum; T1233 OP11 BLOCKED; T1234 vacuum cannot freeze the fibre; T1236 dS = 0 (cascade does not stop); T1237 native Casimir no minimum. T1212/T1232/T1240: P1 DAG 22 nodes / 38 edges, minimum cut {bridge, product Dirac H, generations, slice size N}. T1239: effective action consistent, 9 supplied/conditional parameters, not the SM.
+
+**Verification:** Maven clean verify on 5128d81 + Session52: BUILD SUCCESS, 2111 tests / 285 suites, 0 failures/errors/skipped (55:02 min), Task1211PlusSession52Test 9/9; Python 602 OK (1483 s); catalog 3809 ops / 142 builders; coverage 4358 PASS; continuation probe 63/63; reference fixtures 104; git diff --check clean; CI_NOT_RUN.
+
+**Next T1241:** close one node of the P1 cut — a native reason for Q(√γ) scalars or a carrier with γ ∈ −Q² (B52-2); a radion stabiliser making H native (B52-4); a non-flag holonomy / native Z3 for generations (B52-5); a native slice size N (B52-8). Also: native ray selector (B52-10), non-Abelian antifield cohomology (B52-7), OP11 inputs (B52-1).
+
+## Exact next calculations
+
+1. B52-2: `cdt-dao-module-bridge` — find a carrier/causal type with γ ∈ −Q² or a native Q(√3) scalar extension.
+2. B52-4: make hypothesis H native — a radion stabiliser (`product-dirac-kk-derivation`, `evolving-fibre-dynamics`, `native-casimir-radion`).
+3. B52-5: generations — non-flag holonomy or native Z3 (`flag-holonomy-exponent`, `fold-orientation-index-tower`).
+4. B52-8: native slice size N (`slice-spectral-scaling`).
+5. B52-10: native hypercharge-ray selector (`p1-charge-ray-certificate`, `p1-higgs-yukawa-gauge`).
+6. B52-7: non-Abelian antifield jet classes (`p1-brst-cohomology`).
+7. Re-run `p1-derivation-graph` after each change.
+
+New registrations go in `CCDRFinitePathSession52Operations` (or a further companion class): `CCDRFinitePathAlgebra` is at the 64 KB lambda-deserialisation limit.
+
+Commands: `/tmp/ccdr-java-toolchain/maven/bin/mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify` (JAVA_HOME=/tmp/ccdr-java-toolchain/jdk); `OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p "test_*.py"`.
+
+# Next session checkpoint — (historical) after Session51 (resume T1211)
 
 ## Session51 resume point
 

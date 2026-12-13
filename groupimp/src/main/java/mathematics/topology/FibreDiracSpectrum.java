@@ -427,4 +427,36 @@ public final class FibreDiracSpectrum {
         Rational[] r1={fl(order),ONE,ZERO,ZERO,ZERO,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ============================================================================================ Session 52 (T1237)
+    /**
+     * T1237 (Session 52). Native P1 one-loop radion term with the derived field content (no tuning). In D = d + 1 (one circle fibre), massless on-shell real degrees of
+     * freedom: graviton D(D - 3)/2, gauge (D - 2) dim g with dim g = 12 read off the P1 carrier (colour 8 + weak 3 + one u(1)), Higgs 4 real (one complex doublet from
+     * T1225), fermions 16 Weyl zero modes each lifted to a D-dimensional Dirac field with 2^floor(D/2) real on-shell degrees: N_F = 16 2^floor(D/2). The Casimir coefficient is
+     * proportional to -(N_B - N_F) for periodic fermions and to -(N_B + (1 - 2^-d) N_F) for antiperiodic fermions (positive universal factor). Together with the classical terms of
+     * T1158 (Lambda s^2 + T s^d + W s^(2(d-1)), Casimir s^(d(d-1))) the potential is classified by T1188. Input [face, alpha, d, Lambda, T, W] (4 <= d <= 12). Rows (8 columns):
+     * 0: [d, dim g (derived), N_B, N_F, Casimir sign (periodic fermions), Casimir sign (antiperiodic), flag(periodic sign = sign(N_F - N_B) > 0 because N_F > N_B), flag(dim g = 12)];
+     * 1 (periodic fermions): [#sign changes of V', nature (0 none, 1 maximum, 2 minimum, 3 undetermined), flag(no minimum)] + (antiperiodic): [#sign changes, nature,
+     *    flag(no minimum)], flag(no stable radius for either spin structure with Lambda, T, W >= 0), flag(the sign is fixed by the native content, not tuned)].
+     */
+    public static RationalMatrix nativeCasimirRadion(Rational[] in) {
+        if(in.length!=6) throw MathFailure.invalid("Supply [face, alpha, d, Lambda, T, W]");
+        int d=CDTGluedCarrier.intOf(in[2]); if(d<4||d>12) throw MathFailure.invalid("4 <= d <= 12"); int D=d+1;
+        Ctx c=CDTChiralCompletion.ctx(CDTGluedCarrier.intOf(in[0]),in[1]);
+        List<mathematics.representation.SparseOperatorAlgebra.Op> g=new ArrayList<>(c.f.col); g.addAll(c.f.weak); g.add(c.T3R);
+        int dimg=mathematics.representation.SparseOperatorAlgebra.independent(g).size();
+        long NB=(long)D*(D-3)/2+(long)(D-2)*dimg+4, NF=16L*(1L<<(D/2));
+        Rational cp=R(NF-NB), cap=R(NB).add(R(NF).multiply(ONE.subtract(Rational.of(1,1L<<d)))).negate();
+        Rational[] r0={R(d),R(dimg),R(NB),R(NF),R(cp.signum()),R(cap.signum()),fl(cp.signum()>0),fl(dimg==12)};
+        Rational[] base={in[3],in[4],in[5]}; Rational[] ex={R(2),R(d),R(2L*(d-1))};
+        Rational[] res=new Rational[6]; boolean bothNo=true;
+        for(int bc=0;bc<2;bc++) { List<Rational> args=new ArrayList<>(); int m=1; args.add(ZERO);
+            for(int i=0;i<3;i++) if(base[i].signum()!=0) { args.add(ex[i]); args.add(base[i]); m++; }
+            args.add(R((long)d*(d-1))); args.add(bc==0?cp:cap); args.set(0,R(m));
+            if(m<2) { res[3*bc]=ZERO; res[3*bc+1]=ZERO; res[3*bc+2]=ONE; continue; }
+            RationalMatrix q=RunningVacuumDynamics.radionQuantumClassification(args.toArray(new Rational[0]));
+            res[3*bc]=q.get(0,1); res[3*bc+1]=q.get(0,5); res[3*bc+2]=q.get(0,6); bothNo&=q.get(0,6).equals(ONE); }
+        Rational[] r1={res[0],res[1],res[2],res[3],res[4],res[5],fl(bothNo&&in[3].signum()>=0&&in[4].signum()>=0&&in[5].signum()>=0),ONE};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

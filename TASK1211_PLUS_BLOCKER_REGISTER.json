@@ -1,0 +1,114 @@
+{
+ "session": 52,
+ "date": "2026-12-13",
+ "input_head": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+ "parent": "27d8d44c84eb77e4c9189b5bee9443870c87386f",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session51 source IS on the remote: 5128d81 (parent 27d8d44; placeholder author \"Your Name\", message \"upd\", unsigned). Its tree equals the Session51 local commit 69f5b67 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...), removed again in Session52. Session51 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session52 committed locally on top of 5128d81 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (components derived or conditional, see SIX_PATH_MATRIX); P2-P6 OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1241",
+ "ci": "CI_NOT_RUN",
+ "theme": "P1 (CDT-DA/O) Standard Model convergence: Dixon input-origin audit, CDT-to-DA/O bridge, weak factor, charge plane, Higgs/Yukawa/gauge data, KK product Dirac operator, orientation index tower, generations, BRST, dependency graph, 4D effective action",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-51)",
+ "blockers": [
+  {
+   "id": "B52-1",
+   "path": "P1",
+   "blocker": "OP11 refit",
+   "exact_reason": "data vector, covariance and v14 resolver (git 4c23fdd) absent; interface implemented (Session51 T1186; re-checked T1233)",
+   "next": "supply the OP11 inputs"
+  },
+  {
+   "id": "B52-2",
+   "path": "P1",
+   "blocker": "CDT-DA/O bridge field",
+   "exact_reason": "J^2 = -12 vs -1: square classes 3 vs 1 (T1213); only real/Q(sqrt 3) isomorphism",
+   "next": "native reason for Q(sqrt(gamma)) scalars, or a carrier with gamma in -Q^2"
+  },
+  {
+   "id": "B52-3",
+   "path": "P1",
+   "blocker": "OP20 orientation sign",
+   "exact_reason": "index = prod s_j, one free bit per step (T1221); H does not fix eps (T1220)",
+   "next": "native S-odd / orientation datum"
+  },
+  {
+   "id": "B52-4",
+   "path": "core",
+   "blocker": "radion stabilisation (= hypothesis H)",
+   "exact_reason": "H iff constant radion and F = 0 (T1220); vacuum cannot freeze the fibre (T1234); native Casimir has no minimum (T1237)",
+   "next": "native negative classical term or fibre stabiliser"
+  },
+  {
+   "id": "B52-5",
+   "path": "P1",
+   "blocker": "generations",
+   "exact_reason": "flag holonomy has no order 3 (T1227); tower index |1| (T1221/T1238); N = 1 (T1228)",
+   "next": "non-flag holonomy or native Z3"
+  },
+  {
+   "id": "B52-6",
+   "path": "P1",
+   "blocker": "Yukawa hierarchy / CP",
+   "exact_reason": "D0^2 scalar: one singular value, Jarlskog 0 (T1228/T1229)",
+   "next": "species-dependent native D0"
+  },
+  {
+   "id": "B52-7",
+   "path": "P1",
+   "blocker": "non-Abelian antifield cohomology",
+   "exact_reason": "Lie-algebra, descent and rigid sectors exact (T1224); antifield jet classes OPEN",
+   "next": "non-Abelian BV jet engine"
+  },
+  {
+   "id": "B52-8",
+   "path": "P1",
+   "blocker": "physical slice size N",
+   "exact_reason": "no continuum scaling under 1-4 refinement up to N3 = 320 (T1231)",
+   "next": "native N or a continuum refinement"
+  },
+  {
+   "id": "B52-9",
+   "path": "core",
+   "blocker": "cascade stopping dimension",
+   "exact_reason": "area-law entropy is KK invariant: dS = 0 (T1236)",
+   "next": "native matter-entropy release"
+  },
+  {
+   "id": "B52-10",
+   "path": "P1",
+   "blocker": "hypercharge ray",
+   "exact_reason": "anomalies vanish on all of P (T1219); Higgs charge |p| for all rays (T1225); Z6 / Majorana only compare p = +-3q (T1222/T1223)",
+   "next": "native ray selector"
+  },
+  {
+   "id": "B52-11",
+   "path": "P1",
+   "blocker": "weak both-isotype requirement",
+   "exact_reason": "supplied by the P1 gluing (T1217); no Dixon ideal acts on both isotypes",
+   "next": "derive from the carrier"
+  },
+  {
+   "id": "B52-12",
+   "path": "P3",
+   "blocker": "CFS-A bracket",
+   "exact_reason": "unchanged since Session51 (LP saturates near 0.960766)",
+   "next": "SDP / three-point bounds"
+  },
+  {
+   "id": "B52-13",
+   "path": "P2,P4,P5,P6",
+   "blocker": "independent paths",
+   "exact_reason": "no Session52 work; Session51 blockers B51-9..B51-11 stand",
+   "next": "resume after the P1 cut"
+  }
+ ],
+ "closed": [
+  "B51-2 sharpened: hypothesis H derived to be equivalent to constant radion + zero flux (T1220) -> B52-4",
+  "B51-7 partially: non-Abelian ghost, descent and rigid sectors (T1224)"
+ ],
+ "historical": "Session51 B51-1..B51-13 remain recorded; B51-1 -> B52-1, B51-2 -> B52-4, B51-3 -> B52-3, B51-4 -> B52-4, B51-5 -> B52-5, B51-6 -> B52-6, B51-7 -> B52-7, B51-8 -> B52-12, B51-13 -> B52-8"
+}

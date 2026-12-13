@@ -1,0 +1,67 @@
+{
+ "session": 52,
+ "date": "2026-12-13",
+ "input_head": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+ "parent": "27d8d44c84eb77e4c9189b5bee9443870c87386f",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session51 source IS on the remote: 5128d81 (parent 27d8d44; placeholder author \"Your Name\", message \"upd\", unsigned). Its tree equals the Session51 local commit 69f5b67 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...), removed again in Session52. Session51 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session52 committed locally on top of 5128d81 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (components derived or conditional, see SIX_PATH_MATRIX); P2-P6 OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1241",
+ "ci": "CI_NOT_RUN",
+ "theme": "P1 (CDT-DA/O) Standard Model convergence: Dixon input-origin audit, CDT-to-DA/O bridge, weak factor, charge plane, Higgs/Yukawa/gauge data, KK product Dirac operator, orientation index tower, generations, BRST, dependency graph, 4D effective action",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-51)",
+ "falsifications": [
+  {
+   "id": "F52-1",
+   "claim": "The historical Dixon dictionary (Y, T3, colour labels) is derived from the algebra",
+   "status": "FALSIFIED",
+   "evidence": "T1214: 8 J-pairs with different Y; Y, T3 not J-commuting; 4 colour-label contradictions; the 16-span is not a left ideal"
+  },
+  {
+   "id": "F52-2",
+   "claim": "The CDT carrier and the Dixon ideal are isomorphic over Q as colour/J modules",
+   "status": "FALSIFIED",
+   "evidence": "T1213: J^2 = -12 vs -1, square classes 3 vs 1"
+  },
+  {
+   "id": "F52-3",
+   "claim": "An ideal of the Dixon colour commutant can be the weak factor",
+   "status": "FALSIFIED",
+   "evidence": "T1216/T1217: no ideal acts on both isotypes"
+  },
+  {
+   "id": "F52-4",
+   "claim": "Anomaly cancellation or the Higgs selects the hypercharge ray",
+   "status": "FALSIFIED",
+   "evidence": "T1219/T1225: anomalies identically 0 on P; Higgs charge |p| for every ray"
+  },
+  {
+   "id": "F52-5",
+   "claim": "A flag-compatible integral holonomy produces three generations",
+   "status": "FALSIFIED",
+   "evidence": "T1227: no element of order 3 (r = 3, 4; |entries| <= 1)"
+  },
+  {
+   "id": "F52-6",
+   "claim": "The native one-loop Casimir term stabilises the radion",
+   "status": "FALSIFIED",
+   "evidence": "T1237: periodic positive (no critical point), antiperiodic single maximum"
+  },
+  {
+   "id": "F52-7",
+   "claim": "Area-law entropy release stops the cascade at a dimension",
+   "status": "FALSIFIED",
+   "evidence": "T1236: S KK invariant, dS = 0"
+  },
+  {
+   "id": "F52-8",
+   "claim": "The vacuum energy alone can freeze the fibre",
+   "status": "FALSIFIED",
+   "evidence": "T1234: requires p_f = -(n+1)/(n-1) rho, inconsistent with vacuum p = -rho"
+  }
+ ],
+ "historical": "Session51 F51-1..F51-8 remain valid"
+}

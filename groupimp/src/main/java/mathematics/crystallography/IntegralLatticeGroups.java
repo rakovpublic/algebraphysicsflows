@@ -225,4 +225,38 @@ public final class IntegralLatticeGroups {
     static boolean isReducedEchelon(int[] a,int r) { for(int i=0;i<a.length;i++) { int li=31-Integer.numberOfLeadingZeros(a[i]); if(i>0&&a[i]<=a[i-1]) return false; for(int j=0;j<a.length;j++) { if(j==i) continue; int lj=31-Integer.numberOfLeadingZeros(a[j]); if(lj==li) return false; if(((a[j]>>li)&1)==1) return false; } } return true; }
     static Set<Integer> span(int[] g) { Set<Integer> s=new TreeSet<>(); for(int c=0;c<(1<<g.length);c++) { int x=0; for(int i=0;i<g.length;i++) if(((c>>i)&1)==1) x^=g[i]; s.add(x); } return s; }
     static int[] coords(int el,int[] g) { for(int c=0;c<(1<<g.length);c++) { int x=0; for(int i=0;i<g.length;i++) if(((c>>i)&1)==1) x^=g[i]; if(x==el) { int[] o=new int[g.length]; for(int i=0;i<g.length;i++) o[i]=(c>>i)&1; return o; } } throw new IllegalStateException(); }
+
+    // ============================================================================================ Session 52 (T1227, T1235)
+    static RationalMatrix power(RationalMatrix g,int k) { RationalMatrix o=RationalMatrix.identity(g.rows()); for(int i=0;i<k;i++) o=o.multiply(g); return o; }
+    /** Multiplicative order of g if g^k = 1 for some k <= 12, else 0. */
+    static int order(RationalMatrix g) { RationalMatrix I=RationalMatrix.identity(g.rows()),x=g; for(int k=1;k<=12;k++) { if(x.equals(I)) return k; x=x.multiply(g); } return 0; }
+    /**
+     * T1227 / T1235 (Session 52). Non-diagonal flag-compatible holonomy. The one-dimensional reduction flag (Session 51 T1182) requires every holonomy element to preserve the
+     * coordinate flag, i.e. to be upper triangular in GL(r, Z) (not necessarily diagonal). Theorem: such an element of finite order has diagonal entries +/- 1 (integer roots of unity),
+     * is semisimple (finite order) with eigenvalues +/- 1, hence g^2 = 1; the group is elementary abelian of exponent 2 and contains no element of order 3. The exhaustive check
+     * enumerates every upper-triangular integer matrix with diagonal +/- 1 and off-diagonal entries in [-B, B]. Input [r, B] (1 <= r <= 4, 0 <= B <= 2, (2B+1)^(r(r-1)/2) 2^r <= 50000).
+     * Rows (8 columns):
+     * 0: [r, B, #matrices, #of finite order, #finite-order with g^2 = 1, flag(every finite-order element is an involution or 1), #elements of order 3, #non-diagonal finite-order elements];
+     * 1: [flag(the order-3 coordinate permutation of T^3 preserves no rational full flag: its characteristic polynomial (x - 1)(x^2 + x + 1) does not split over Q),
+     *    flag(every finite-order flag-preserving element is an involution: it is orthogonal for an invariant flat metric with eigenvalues +/- 1, so its spin-lift supertrace
+     *    equals that of the diagonal element with the same eigenvalues and the Session 51 census values (0 or powers of two) apply; 3 unreachable), flag(non-flag holonomy is excluded by the
+     *    one-dimensional reduction rule: a full rational invariant flag exists iff the characteristic polynomial splits over Q), 0, 0, 0, 0, 0].
+     */
+    public static RationalMatrix flagHolonomyExponent(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [r, B]");
+        int r=in[0].numerator().intValueExact(), B=in[1].numerator().intValueExact(); if(!in[0].denominator().equals(BigInteger.ONE)||!in[1].denominator().equals(BigInteger.ONE)||r<1||r>4||B<0||B>2) throw MathFailure.invalid("1 <= r <= 4, 0 <= B <= 2");
+        int off=r*(r-1)/2; long total=(1L<<r)*(long)Math.pow(2*B+1,off); if(total>50000) throw MathFailure.invalid("Enumeration too large");
+        long fin=0,inv=0,ord3=0,nonDiag=0;
+        for(long code=0;code<total;code++) { long x=code; Rational[][] a=new Rational[r][r]; for(Rational[] row:a) Arrays.fill(row,ZERO);
+            for(int i=0;i<r;i++) { a[i][i]=(x&1)==0?ONE:R(-1); x>>=1; }
+            boolean diag=true; for(int i=0;i<r;i++) for(int j=i+1;j<r;j++) { int v=(int)(x%(2*B+1))-B; x/=(2*B+1); a[i][j]=R(v); if(v!=0) diag=false; }
+            RationalMatrix g=new RationalMatrix(a); int o=order(g); if(o==0) continue; fin++; if(o<=2) inv++; if(o%3==0) ord3++; if(!diag) nonDiag++; }
+        Rational[] r0={R(r),R(B),R(total),R(fin),R(inv),fl(fin==inv),R(ord3),R(nonDiag)};
+        // the cyclic permutation of T^3: rational eigenvectors only for eigenvalue 1
+        RationalMatrix P=new RationalMatrix(new Rational[][]{{ZERO,ZERO,ONE},{ONE,ZERO,ZERO},{ZERO,ONE,ZERO}});
+        int eig1=3-P.subtract(RationalMatrix.identity(3)).rank(); int other=3-P.multiply(P).add(P).add(RationalMatrix.identity(3)).rank();
+        boolean noFlag=eig1==1&&other==2&&order(P)==3; // invariant subspaces: line (eigenvalue 1) and the irreducible plane only
+        Rational[] r1={fl(noFlag),fl(fin==inv),fl(noFlag&&fin==inv),ZERO,ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

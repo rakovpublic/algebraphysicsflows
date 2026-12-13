@@ -1,0 +1,62 @@
+{
+ "session": 52,
+ "input_head": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+ "environment": {
+  "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+  "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+  "python": "Python 3.14.4 (sympy 1.14.0)",
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+ },
+ "baseline": {
+  "head": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+  "maven": {
+   "status": "STOPPED_AT_101_OF_284_SUITES",
+   "tests_run": 631,
+   "failures": 0,
+   "errors": 0,
+   "reason": "stopped to free CPU for the final run; Session51 recorded BUILD SUCCESS 2102 tests / 284 suites on the identical tree (69f5b67)"
+  },
+  "python": {
+   "status": "OK",
+   "tests": 592,
+   "seconds": 2119
+  }
+ },
+ "final": {
+  "head": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f + Session52 working tree (identical to the Session52 commit)",
+  "maven": {
+   "status": "BUILD SUCCESS",
+   "tests": 2111,
+   "suites": 285,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "time": "55:02 min",
+   "start": "2026-12-13T20:42:17Z",
+   "end": "2026-12-13T21:37:20Z"
+  },
+  "python": {
+   "status": "OK",
+   "tests": 602,
+   "seconds": 1483,
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p \"test_*.py\""
+  },
+  "targeted": {
+   "Task1211PlusSession52Test": "9/9 PASS",
+   "tools/test_task1211_plus_independent.py": "10/10 PASS"
+  },
+  "checks": {
+   "sync_native_catalog --check": "3809 operations, 142 builders",
+   "coverage --check": "4358 scoped concepts PASS",
+   "continuation_native_probe --check": "63/63 (snapshot 3791 -> 3809)",
+   "generate_reference_fixtures --check": "104 PASS",
+   "git diff --check": "clean"
+  }
+ },
+ "ci": {
+  "status": "CI_NOT_RUN",
+  "reason": "no check runs or workflows on 5128d81; nothing pushed"
+ },
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36"
+}

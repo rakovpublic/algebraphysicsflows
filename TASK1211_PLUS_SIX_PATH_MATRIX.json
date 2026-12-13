@@ -1,0 +1,139 @@
+{
+ "session": 52,
+ "date": "2026-12-13",
+ "input_head": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+ "parent": "27d8d44c84eb77e4c9189b5bee9443870c87386f",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session51 source IS on the remote: 5128d81 (parent 27d8d44; placeholder author \"Your Name\", message \"upd\", unsigned). Its tree equals the Session51 local commit 69f5b67 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...), removed again in Session52. Session51 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session52 committed locally on top of 5128d81 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (components derived or conditional, see SIX_PATH_MATRIX); P2-P6 OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1241",
+ "ci": "CI_NOT_RUN",
+ "theme": "P1 (CDT-DA/O) Standard Model convergence: Dixon input-origin audit, CDT-to-DA/O bridge, weak factor, charge plane, Higgs/Yukawa/gauge data, KK product Dirac operator, orientation index tower, generations, BRST, dependency graph, 4D effective action",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-51)",
+ "paths": [
+  {
+   "path": "P1",
+   "name": "CDT-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1212",
+    "T1213",
+    "T1214",
+    "T1215",
+    "T1216",
+    "T1217",
+    "T1218",
+    "T1219",
+    "T1220",
+    "T1221",
+    "T1222",
+    "T1223",
+    "T1224",
+    "T1225",
+    "T1226",
+    "T1227",
+    "T1228",
+    "T1229",
+    "T1230",
+    "T1231",
+    "T1232",
+    "T1233",
+    "T1234",
+    "T1235",
+    "T1238",
+    "T1239",
+    "T1240"
+   ],
+   "derived": [
+    "colour su(3) and isotypes",
+    "colour commutant",
+    "charge plane P",
+    "anomaly freedom on P",
+    "Higgs doublet from D0",
+    "BRST nilpotency / anomaly tensor",
+    "index tower"
+   ],
+   "conditional": [
+    "CDT-DA/O bridge over Q(sqrt(gamma))",
+    "weak factor (both-isotype requirement)",
+    "hypercharge ray and kappa",
+    "Higgs vacuum",
+    "gauge couplings",
+    "effective action"
+   ],
+   "no_go": [
+    "Q-rational bridge",
+    "ideal-based weak selection",
+    "flag-holonomy generations"
+   ],
+   "blocked": [
+    "OP11",
+    "physical N",
+    "OP20 sign / generations"
+   ],
+   "minimum_cut": [
+    "bridge",
+    "product Dirac H",
+    "generations",
+    "slice size N"
+   ],
+   "remaining": "close the 4-node cut; then hierarchy, CP, couplings at low energy."
+  },
+  {
+   "path": "P2",
+   "name": "CST-DA/O",
+   "status": "OPEN",
+   "tasks": [],
+   "concrete_progress": "none this session",
+   "remaining": "curved 4D; gauge/matter content."
+  },
+  {
+   "path": "P3",
+   "name": "CFS-DA/O",
+   "status": "OPEN",
+   "tasks": [],
+   "concrete_progress": "none this session (CFS-A >= 0.96076577 stands)",
+   "remaining": "SDP/three-point bound; minimiser."
+  },
+  {
+   "path": "P4",
+   "name": "CDT-Two-Tier",
+   "status": "OPEN",
+   "tasks": [],
+   "concrete_progress": "none this session",
+   "remaining": "absolute grading (BLOCKED)."
+  },
+  {
+   "path": "P5",
+   "name": "CST-Two-Tier",
+   "status": "OPEN",
+   "tasks": [],
+   "concrete_progress": "none this session",
+   "remaining": "patch algebra beyond M_4."
+  },
+  {
+   "path": "P6",
+   "name": "CFS-Two-Tier",
+   "status": "OPEN",
+   "tasks": [],
+   "concrete_progress": "none this session",
+   "remaining": "minimiser of S_TT."
+  },
+  {
+   "path": "core (cross-cutting)",
+   "name": "CCDR core",
+   "status": "OPEN",
+   "tasks": [
+    "T1234",
+    "T1236",
+    "T1237"
+   ],
+   "concrete_progress": "evolving-fibre Bianchi I exact; area-law entropy KK invariant; native Casimir no minimum.",
+   "remaining": "radion stabiliser; matter entropy."
+  }
+ ],
+ "rule": "A path closes only with every SM gate derived natively; none does. The six paths are kept separate; Session52 worked only on P1."
+}

@@ -234,4 +234,125 @@ public final class CompactificationAnomaly {
         Rational[] r1={tw.get(1,6),un.get(0,6),ONE,ONE,ONE,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ============================================================================================ Session 52 (T1224, T1212 / T1232 / T1240, T1239)
+    /**
+     * T1224 (Session 52; P1). Non-Abelian BRST data of the derived P1 gauge/matter system. g = colour (+) weak (+) u(1)_y (y = p T3R + q BL) acting on the four-copy carrier with
+     * chirality Gamma. The ghost differential s c = -1/2 [c, c] and the matter differential s psi = -c . psi are nilpotent iff the Jacobi identity holds and the carrier is a
+     * representation; both are verified exactly. Lie algebra (ghost) cohomology = invariant cochains (g reductive); descent candidates for H^(1,4)(s|d) are the symmetric invariant
+     * cubic tensors on g; the chiral anomaly tensor Tr(Gamma rho_(i) rho_j rho_k) (symmetrised) is evaluated on all of Sym^3. Antifield-dependent classes in the implemented scope: the
+     * rigid symmetries commuting with g, Gamma and D0 (Noether charges <-> H^(-1) classes); the free-Abelian Session 51 engine is used only as a control. Input [face, alpha, p, q].
+     * Rows (8 columns):
+     * 0: [dim g, dim centre, dim [g, g], #simple ideals, flag(Jacobi: s^2 c = 0), flag(representation: s^2 psi = 0), flag(Gamma commutes with g: chiral gauge action), dim Sym^3(g)^g];
+     * 1: [b0, b1, b2, b3, b4, b5, b6 (Betti numbers of g), flag(Poincare polynomial (1+t)(1+t^3)^2(1+t^5) through degree 6)];
+     * 2: [#non-zero components of the symmetrised chiral anomaly tensor, flag(anomaly tensor vanishes identically: no consistent anomaly class is excited), flag(Tr Gamma rho = 0:
+     *    mixed gravitational), dim of the rigid symmetry algebra commuting with g, Gamma, D0, flag(Abelian control: Session 51 Schwinger class survives, rank i_* = 1),
+     *    flag(antifield-dependent non-Abelian jet classes beyond the rigid-symmetry sector computed: false, OPEN), 0, 0].
+     */
+    public static RationalMatrix p1BRSTCohomology(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [face, alpha, p, q]"); if(in[2].signum()==0&&in[3].signum()==0) throw MathFailure.invalid("Non-zero ray required");
+        Ctx c=CDTChiralCompletion.ctx(CDTGluedCarrier.intOf(in[0]),in[1]);
+        List<Op> g=new ArrayList<>(c.f.col); g.addAll(c.f.weak); g.add(CDTChiralCompletion.charge(c,CDTChiralCompletion.rayVector(in[2],in[3])));
+        g=mathematics.representation.SparseOperatorAlgebra.independent(g); int n=g.size();
+        LieStructure l=LieStructure.of(g); Rational[][][] f=l.f;
+        boolean jac=true; for(int a=0;a<n&&jac;a++) for(int b=a+1;b<n;b++) for(int e=b+1;e<n;e++) { Rational[] t=new Rational[n]; Arrays.fill(t,ZERO);
+            for(int m=0;m<n;m++) for(int r=0;r<n;r++) t[r]=t[r].add(f[a][b][m].multiply(f[m][e][r])).add(f[b][e][m].multiply(f[m][a][r])).add(f[e][a][m].multiply(f[m][b][r]));
+            for(Rational x:t) jac&=x.signum()==0; }
+        boolean rep=true; for(int a=0;a<n;a++) for(int b=0;b<n;b++) { Op lhs=g.get(a).bracket(g.get(b)), rhs=new Op(c.n); for(int m=0;m<n;m++) if(f[a][b][m].signum()!=0) rhs=rhs.add(g.get(m).scale(f[a][b][m])); rep&=lhs.subtract(rhs).isZero(); }
+        boolean chiral=true; for(Op x:g) chiral&=x.commutesWith(c.f.gamma);
+        // Sym^3 invariants
+        List<int[]> mon=new ArrayList<>(); for(int i=0;i<n;i++) for(int j=i;j<n;j++) for(int k=j;k<n;k++) mon.add(new int[]{i,j,k});
+        Map<Integer,Integer> idx=new HashMap<>(); for(int t=0;t<mon.size();t++) { int[] m=mon.get(t); idx.put((m[0]*64+m[1])*64+m[2],t); }
+        SparseRationalSystem sys=new SparseRationalSystem(mon.size());
+        for(int a=0;a<n;a++) for(int[] m:mon) { Map<Integer,Rational> eq=new HashMap<>();
+            for(int sl=0;sl<3;sl++) for(int q=0;q<n;q++) { Rational fv=f[a][m[sl]][q]; if(fv.signum()==0) continue; int[] r=m.clone(); r[sl]=q; Arrays.sort(r); eq.merge(idx.get((r[0]*64+r[1])*64+r[2]),fv,Rational::add); }
+            eq.values().removeIf(x->x.signum()==0); if(!eq.isEmpty()) sys.add(eq); }
+        int sym3=sys.nullity();
+        Rational[] r0={R(n),R(l.centre),R(l.derived),R(l.ideals.size()),fl(jac),fl(rep),fl(chiral),R(sym3)};
+        int[] betti=new int[7]; for(int k=0;k<=6;k++) betti[k]=l.invariantCochains(k);
+        int[] expect={1,1,0,2,2,1,2};
+        Rational[] r1={R(betti[0]),R(betti[1]),R(betti[2]),R(betti[3]),R(betti[4]),R(betti[5]),R(betti[6]),fl(Arrays.equals(betti,expect))};
+        int nonzero=0; for(int[] m:mon) { Op A=g.get(m[0]),B=g.get(m[1]),C=g.get(m[2]);
+            Op sym=A.multiply(B.multiply(C).add(C.multiply(B))).add(B.multiply(C.multiply(A).add(A.multiply(C)))).add(C.multiply(A.multiply(B).add(B.multiply(A))));
+            if(c.f.gamma.multiply(sym).trace().signum()!=0) nonzero++; }
+        boolean grav=true; for(Op x:g) grav&=c.f.gamma.multiply(x).trace().signum()==0;
+        List<Op> fix=new ArrayList<>(g); fix.add(c.f.gamma); fix.add(c.f.d0); int rigid=mathematics.representation.SparseOperatorAlgebra.commutant(fix,c.n).size();
+        RationalMatrix bv=bvAntifieldJetCohomology(new Rational[]{R(2),R(1),R(2),R(1)});
+        Rational[] r2={R(nonzero),fl(nonzero==0),fl(grav),R(rigid),fl(bv.get(0,7).equals(ONE)),ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    /** Node statuses of the P1 dependency graph: 0 derived/proved, 1 conditional, 2 supplied, 3 falsified/no-go, 4 blocked/open. */
+    static final String[] P1_NODES={"CDT carrier","DA/O 16 ideal","CDT-DA/O bridge","colour","colour commutant","weak factor","u(1) ray","real structure/Majorana",
+        "product Dirac H","OP20 sign","chiral index","global group","local anomalies","BRST/BV","Higgs","Higgs potential","generations","Yukawa/flavour","gauge couplings",
+        "slice size N","RVM/KK matching","4D effective action"};
+    static final int[][] P1_EDGES={{0,2},{1,2},{2,3},{3,4},{4,5},{2,5},{5,6},{3,6},{6,7},{5,7},{0,8},{8,9},{9,10},{8,10},{5,10},{3,11},{5,11},{6,11},{11,12},{10,12},{12,13},
+        {5,14},{6,14},{8,14},{14,15},{0,16},{10,16},{16,17},{14,17},{15,18},{6,18},{0,19},{19,20},{18,21},{13,21},{17,21},{20,21},{15,21}};
+    /**
+     * T1212 / T1232 / T1240 (Session 52; P1). Proof-dependency DAG from the native CDT carrier to the 4D effective action with gate statuses recomputed from the Session 52
+     * operations at input [face, alpha]: bridge (T1213), weak selection (T1217), charge rays (T1218/T1219), Higgs/Yukawa/gauge data (T1225-T1230), index tower (T1221), holonomy
+     * exponent (T1227), BRST (T1224). A node is resolved when its status is derived (0); the minimal unresolved cut is the minimum vertex cut separating the source from the sink
+     * through unresolved intermediate nodes (max-flow with unit capacity on unresolved nodes other than the sink, infinite on resolved ones). Input [face, alpha]. Rows (8 columns):
+     * 0: [#nodes, #edges, flag(acyclic), longest chain, #derived, #conditional, #supplied, #falsified/no-go];
+     * 1: [#blocked/open, minimal unresolved vertex cut size, flag(P1 complete: cut size 0), flag(SM NOT_DERIVED), #hidden SM inputs found in the Dixon dictionary (T1214: J-pairs
+     *    with different supplied Y + colour-label contradictions), flag(no SM comparison value used as input), 0, 0];
+     * 2..: per node [node index, status, in-degree, out-degree, flag(on the minimal cut), 0, 0, 0].
+     */
+    public static RationalMatrix p1DerivationGraph(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face, alpha]");
+        Rational face=in[0], alpha=in[1];
+        RationalMatrix br=CDTChiralCompletion.moduleBridgeCertificate(new Rational[]{face,alpha});
+        RationalMatrix wk=CDTChiralCompletion.weakFactorSelectionCertificate(new Rational[]{face,alpha});
+        RationalMatrix sm=CDTChiralCompletion.chargeRayCertificate(new Rational[]{face,alpha,R(3),ONE}), t3=CDTChiralCompletion.chargeRayCertificate(new Rational[]{face,alpha,ONE,ZERO});
+        RationalMatrix hy=CDTChiralCompletion.higgsYukawaGaugeCertificate(new Rational[]{face,alpha,R(3),ONE});
+        RationalMatrix tw=SpinorCompactification.foldOrientationIndexTower(new Rational[]{R(2),R(2),R(2),ONE,ONE});
+        RationalMatrix ho=mathematics.crystallography.IntegralLatticeGroups.flagHolonomyExponent(new Rational[]{R(3),ONE});
+        RationalMatrix au=mathematics.numbers.DixonMinimalLeftIdeal.inputOriginAudit(new Rational[]{R(2)});
+        int[] st=new int[P1_NODES.length];
+        st[0]=0; st[1]=au.get(0,2).equals(R(32))?0:4; st[2]=br.get(0,7).equals(ONE)?3:1; st[3]=0; st[4]=0;
+        st[5]=wk.get(1,6).equals(ONE)?1:3; // unique up to conjugation once "one factor on both isotypes" is supplied
+        st[6]=sm.get(1,4).equals(ONE)?4:0; // anomaly-free plane, ray not selected
+        st[7]=1; st[8]=1; st[9]=tw.get(1,2).equals(ONE)?4:0; st[10]=tw.get(0,3).equals(ONE)?1:4;
+        st[11]=sm.get(2,7).equals(ONE)&&!t3.get(2,7).equals(ONE)?1:4; st[12]=sm.get(0,7).equals(ONE)?0:3; st[13]=1;
+        st[14]=hy.get(0,4).equals(ONE)?1:4; st[15]=1; st[16]=ho.get(0,5).equals(ONE)?3:4; st[17]=hy.get(1,4).equals(ONE)?3:4; st[18]=1; st[19]=4; st[20]=1; st[21]=1;
+        int N=P1_NODES.length; int[] indeg=new int[N],outdeg=new int[N]; List<List<Integer>> adj=new ArrayList<>(); for(int i=0;i<N;i++) adj.add(new ArrayList<>());
+        for(int[] e:P1_EDGES) { adj.get(e[0]).add(e[1]); indeg[e[1]]++; outdeg[e[0]]++; }
+        int[] longest=new int[N]; boolean acyclic=true; for(int[] e:P1_EDGES) acyclic&=e[0]<e[1]; for(int v=0;v<N;v++) for(int w:adj.get(v)) longest[w]=Math.max(longest[w],longest[v]+1);
+        int lc=0; for(int x:longest) lc=Math.max(lc,x);
+        int[] cnt=new int[5]; for(int x:st) cnt[x]++;
+        // vertex-split max flow: node v -> (2v in, 2v+1 out); capacity 1 if unresolved (v not source/sink), else large
+        int V=2*N+2, S=2*N, T=2*N+1; int INF=1000; int[][] cap=new int[V][V];
+        for(int v=0;v<N;v++) cap[2*v][2*v+1]=(st[v]==0||v==N-1)?INF:1; // the sink (assembled action) is not itself a cut candidate
+        for(int[] e:P1_EDGES) cap[2*e[0]+1][2*e[1]]=INF;
+        for(int v=0;v<N;v++) if(indeg[v]==0) cap[S][2*v]=INF; cap[2*(N-1)+1][T]=INF;
+        int flow=0; while(true) { int[] par=new int[V]; Arrays.fill(par,-1); par[S]=S; Deque<Integer> qu=new ArrayDeque<>(); qu.add(S);
+            while(!qu.isEmpty()&&par[T]<0) { int u=qu.poll(); for(int w=0;w<V;w++) if(par[w]<0&&cap[u][w]>0) { par[w]=u; qu.add(w); } }
+            if(par[T]<0) break; int b=INF; for(int w=T;w!=S;w=par[w]) b=Math.min(b,cap[par[w]][w]); for(int w=T;w!=S;w=par[w]) { cap[par[w]][w]-=b; cap[w][par[w]]+=b; } flow+=b; if(flow>=INF) break; }
+        boolean[] reach=new boolean[V]; Deque<Integer> qu=new ArrayDeque<>(); qu.add(S); reach[S]=true; while(!qu.isEmpty()) { int u=qu.poll(); for(int w=0;w<V;w++) if(!reach[w]&&cap[u][w]>0) { reach[w]=true; qu.add(w); } }
+        int hidden=au.get(1,3).numerator().intValueExact()+au.get(1,7).numerator().intValueExact();
+        List<Rational[]> rows=new ArrayList<>();
+        rows.add(new Rational[]{R(N),R(P1_EDGES.length),fl(acyclic),R(lc),R(cnt[0]),R(cnt[1]),R(cnt[2]),R(cnt[3])});
+        rows.add(new Rational[]{R(cnt[4]),R(flow),fl(flow==0),fl(flow>0),R(hidden),ONE,ZERO,ZERO});
+        for(int v=0;v<N;v++) rows.add(new Rational[]{R(v),R(st[v]),R(indeg[v]),R(outdeg[v]),fl(reach[2*v]&&!reach[2*v+1]),ZERO,ZERO,ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    /**
+     * T1239 (Session 52; P1). Consistency of the integrated 4D effective action assembled from the native chain at a supplied ray (p, q): gravitational/RVM sector (T1234 Bianchi),
+     * gauge sector (spectral normalisation T1230), chiral fermions (T1218/T1223), Higgs and Yukawa terms (T1225/T1228), KK tower. Input [face, alpha, p, q, n, H, dH, L].
+     * Rows (8 columns):
+     * 0: [flag(Bianchi identity of the evolving-fibre equations at the supplied jets, H_f = 0), flag(all local anomalies vanish on the ray), flag(Witten parity even),
+     *    #Yukawa terms (D0 block pairs), flag(each Yukawa term gauge invariant: |Delta| equal for all pairs), flag(g3 = g2 at the cutoff), first massive KK level 1 / L,
+     *    flag(KK masses positive: massive modes decouple below 1/L)];
+     * 1: [#supplied/conditional parameters left (spectral moments f0, f2, f4, ray (p, q), cutoff, c0, nu, L, OP20 sign: 9), flag(the action is not the SM: one generation, degenerate
+     *    Yukawas, ray not selected), sin^2 theta at the cutoff on this ray, 0, 0, 0, 0, 0].
+     */
+    public static RationalMatrix p1EffectiveAction(Rational[] in) {
+        if(in.length!=8) throw MathFailure.invalid("Supply [face, alpha, p, q, n, H, dH, L]"); if(in[7].signum()<=0) throw MathFailure.invalid("L > 0");
+        RationalMatrix ray=CDTChiralCompletion.chargeRayCertificate(new Rational[]{in[0],in[1],in[2],in[3]}), hy=CDTChiralCompletion.higgsYukawaGaugeCertificate(new Rational[]{in[0],in[1],in[2],in[3]});
+        Rational H=in[5],dH=in[6]; Rational rho=R(in[4].numerator().intValueExact()*(in[4].numerator().intValueExact()-1)/2).multiply(H).multiply(H);
+        RationalMatrix ev=RunningVacuumDynamics.evolvingFibreDynamics(new Rational[]{in[4],ONE,H,ZERO,dH,ZERO,rho,ZERO,ZERO,ZERO});
+        Rational kk=ONE.divide(in[7]);
+        Rational[] r0={ev.get(0,1),ray.get(0,7),ray.get(1,6),hy.get(0,0),fl(hy.get(0,1).equals(ONE)),hy.get(2,5),kk,fl(kk.signum()>0)};
+        Rational[] r1={R(9),fl(!(hy.get(1,4).numerator().intValueExact()>=3)),hy.get(2,2),ZERO,ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

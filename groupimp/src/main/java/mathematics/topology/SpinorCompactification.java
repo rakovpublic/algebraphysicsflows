@@ -428,4 +428,106 @@ public final class SpinorCompactification {
         List<Rational[]> rows=new ArrayList<>(); List<Rational[]> rhs=new ArrayList<>(); for(int k:keys) { rows.add(new Rational[]{fw.getOrDefault(k,ZERO),fe.getOrDefault(k,ZERO)}); rhs.add(new Rational[]{f2.getOrDefault(k,ZERO)}); }
         RationalMatrix Mx=new RationalMatrix(rows.toArray(new Rational[0][])),b=new RationalMatrix(rhs.toArray(new Rational[0][])); RationalMatrix Mt=Mx.transpose(),x=Mt.multiply(Mx).inverse().multiply(Mt.multiply(b));
         if(!Mx.multiply(x).equals(b)) return null; return new Rational[]{x.get(0,0),x.get(1,0)}; }
+
+    // ============================================================================================ Session 52 (T1220, T1221, T1238)
+    /** Polynomials in (x1, x2) with rational coefficients, keyed by 1000 * deg_x1 + deg_x2. */
+    static Map<Integer,Rational> pAdd(Map<Integer,Rational> a,Map<Integer,Rational> b,Rational s) { Map<Integer,Rational> o=new TreeMap<>(a); for(Map.Entry<Integer,Rational> e:b.entrySet()) o.merge(e.getKey(),e.getValue().multiply(s),Rational::add); o.values().removeIf(q->q.signum()==0); return o; }
+    static Map<Integer,Rational> pMul(Map<Integer,Rational> a,Map<Integer,Rational> b) { Map<Integer,Rational> o=new TreeMap<>(); for(Map.Entry<Integer,Rational> x:a.entrySet()) for(Map.Entry<Integer,Rational> y:b.entrySet()) o.merge(x.getKey()+y.getKey(),x.getValue().multiply(y.getValue()),Rational::add); o.values().removeIf(q->q.signum()==0); return o; }
+    static Map<Integer,Rational> pDiff(Map<Integer,Rational> a,int var) { Map<Integer,Rational> o=new TreeMap<>(); for(Map.Entry<Integer,Rational> e:a.entrySet()) { int d1=e.getKey()/1000,d2=e.getKey()%1000; int d=var==1?d1:d2; if(d==0) continue; o.merge(var==1?e.getKey()-1000:e.getKey()-1,e.getValue().multiply(R(d)),Rational::add); } o.values().removeIf(q->q.signum()==0); return o; }
+    static Map<Integer,Rational> quad(Rational[] in,int off) { Map<Integer,Rational> o=new TreeMap<>(); int[] keys={0,1000,1,2000,1001,2}; for(int i=0;i<6;i++) if(in[off+i].signum()!=0) o.put(keys[i],in[off+i]); return o; }
+    /** 4 x 4 matrix of polynomials. */
+    static final class PM { final Map<Integer,Rational>[][] e; @SuppressWarnings("unchecked") PM() { e=new Map[4][4]; for(int i=0;i<4;i++) for(int j=0;j<4;j++) e[i][j]=new TreeMap<>(); }
+        static PM of(RationalMatrix m,Map<Integer,Rational> f) { PM o=new PM(); for(int i=0;i<4;i++) for(int j=0;j<4;j++) if(m.get(i,j).signum()!=0) o.e[i][j]=pMul(f,Collections.singletonMap(0,m.get(i,j))); return o; }
+        PM add(PM b,Rational s) { PM o=new PM(); for(int i=0;i<4;i++) for(int j=0;j<4;j++) o.e[i][j]=pAdd(e[i][j],b.e[i][j],s); return o; }
+        PM mul(PM b) { PM o=new PM(); for(int i=0;i<4;i++) for(int j=0;j<4;j++) for(int k=0;k<4;k++) o.e[i][j]=pAdd(o.e[i][j],pMul(e[i][k],b.e[k][j]),ONE); return o; }
+        PM diff(int v) { PM o=new PM(); for(int i=0;i<4;i++) for(int j=0;j<4;j++) o.e[i][j]=pDiff(e[i][j],v); return o; }
+        boolean isZero() { for(int i=0;i<4;i++) for(int j=0;j<4;j++) if(!e[i][j].isEmpty()) return false; return true; }
+        boolean same(PM b) { return add(b,R(-1)).isZero(); } }
+    /** First- or second-order differential operator: index 0 (no derivative), 1 (d1), 2 (d2), 3 (d1 d1), 4 (d1 d2), 5 (d2 d2). */
+    static PM[] dZero() { PM[] o=new PM[6]; for(int i=0;i<6;i++) o[i]=new PM(); return o; }
+    static PM[] dCompose(PM[] P,PM[] Q) { // P first order
+        PM[] o=dZero(); for(int b=0;b<6;b++) o[b]=o[b].add(P[0].mul(Q[b]),ONE);
+        for(int a=1;a<=2;a++) { for(int b=0;b<6;b++) o[b]=o[b].add(P[a].mul(Q[b].diff(a)),ONE);
+            o[a]=o[a].add(P[a].mul(Q[0]),ONE); if(a==1) { o[3]=o[3].add(P[1].mul(Q[1]),ONE); o[4]=o[4].add(P[1].mul(Q[2]),ONE); } else { o[4]=o[4].add(P[2].mul(Q[1]),ONE); o[5]=o[5].add(P[2].mul(Q[2]),ONE); }
+            for(int b=3;b<6;b++) if(!Q[b].isZero()) throw MathFailure.undefined("Second operator must be first order"); }
+        return o;
+    }
+    static PM[] dAdd(PM[] a,PM[] b,Rational s) { PM[] o=new PM[6]; for(int i=0;i<6;i++) o[i]=a[i].add(b[i],s); return o; }
+    static boolean dIsZero(PM[] a) { for(PM x:a) if(!x.isZero()) return false; return true; }
+    /**
+     * T1220 (Session 52). Pythagorean product hypothesis H derived from a one-dimensional KK reduction. Base R^2 (coordinates x1, x2), one circle fibre
+     * of radius L(x) = 1 / m(x), fibre momentum k, KK vector A(x). Real 4-dimensional spinors: gamma1 = s1 (x) 1, gamma2 = (i s2) (x) (i s2), gamma3 = s3 (x) 1
+     * and the fibre complex structure Jc = 1 (x) (i s2) (commuting with all gamma, Jc^2 = -1). D = gamma_mu (d_mu - k A_mu Jc) + eps gamma3 k m Jc, eps = +/- 1.
+     * D^2 is computed symbolically (exact polynomial coefficients) and compared with D_{M,A}^2 + D_F^2, D_F = eps gamma3 k m Jc. Input
+     * [k, eps, m (6 coefficients of 1, x1, x2, x1^2, x1 x2, x2^2), A1 (6), A2 (6)]. Rows (8 columns):
+     * 0: [k, eps, flag(principal symbol of D^2 is the Laplacian), flag(cross term C = D^2 - D_{M,A}^2 - D_F^2 equals eps k Jc sum_mu gamma_mu gamma3 d_mu m exactly), flag(C = 0),
+     *    flag(dm = 0), flag(C = 0 iff dm = 0), F12 constant coefficient];
+     * 1: [flag(F12 identically 0), flag(H: D^2 = D_{M,A}^2 + D_F^2 with A locally pure gauge, i.e. dm = 0 and F = 0), flag(gamma3 = gamma1 gamma2 Jc: the fibre Clifford
+     *    generator is the base chirality times the fibre complex structure), flag(the same conditions hold for eps = -eps: H does not fix the sign),
+     *    flag(the sign eps is the orientation of the total space: gamma1 gamma2 (eps gamma3) Jc = eps 1), 0, 0, 0].
+     */
+    public static RationalMatrix productDiracKKDerivation(Rational[] in) {
+        if(in.length!=20) throw MathFailure.invalid("Supply [k, eps, m (6), A1 (6), A2 (6)]");
+        Rational k=in[0]; int eps=CDTGluedCarrier.intOf(in[1]); if(!(in[1].equals(ONE)||in[1].equals(R(-1)))) throw MathFailure.invalid("eps must be +1 or -1");
+        if(k.signum()==0) throw MathFailure.invalid("Use a non-zero fibre momentum k");
+        Map<Integer,Rational> m=quad(in,2),A1=quad(in,8),A2=quad(in,14), one=Collections.singletonMap(0,ONE);
+        RationalMatrix s1=new RationalMatrix(new Rational[][]{{ZERO,ONE},{ONE,ZERO}}),s3=new RationalMatrix(new Rational[][]{{ONE,ZERO},{ZERO,R(-1)}}),is2=new RationalMatrix(new Rational[][]{{ZERO,ONE},{R(-1),ZERO}}),I2=RationalMatrix.identity(2);
+        RationalMatrix g1=kron2(s1,I2),g2=kron2(is2,is2),g3=kron2(s3,I2),Jc=kron2(I2,is2);
+        RationalMatrix[] gam={g1,g2,g3};
+        // D_{M,A}
+        PM[] DM=dZero(); DM[1]=PM.of(g1,one); DM[2]=PM.of(g2,one); DM[0]=PM.of(g1.multiply(Jc),A1).add(PM.of(g2.multiply(Jc),A2),ONE).add(new PM(),ONE); DM[0]=new PM().add(DM[0],k.negate());
+        PM[] DF=dZero(); DF[0]=PM.of(g3.multiply(Jc).scale(R(eps)),m).add(new PM(),ONE); DF[0]=new PM().add(DF[0],k);
+        PM[] D=dAdd(DM,DF,ONE);
+        PM[] D2=dCompose(D,D), DM2=dCompose(DM,DM), DF2=dCompose(DF,DF);
+        PM[] C=dAdd(dAdd(D2,DM2,R(-1)),DF2,R(-1));
+        boolean symbol=D2[3].same(PM.of(RationalMatrix.identity(4),one))&&D2[5].same(PM.of(RationalMatrix.identity(4),one))&&D2[4].isZero();
+        PM expect=PM.of(g1.multiply(g3).multiply(Jc).scale(k.multiply(R(eps))),pDiff(m,1)).add(PM.of(g2.multiply(g3).multiply(Jc).scale(k.multiply(R(eps))),pDiff(m,2)),ONE);
+        PM[] E=dZero(); E[0]=expect; boolean crossOk=dIsZero(dAdd(C,E,R(-1)));
+        boolean cZero=dIsZero(C), dm0=pDiff(m,1).isEmpty()&&pDiff(m,2).isEmpty();
+        Map<Integer,Rational> F=pAdd(pDiff(A2,1),pDiff(A1,2),R(-1)); Rational F0=F.getOrDefault(0,ZERO);
+        Rational[] r0={k,R(eps),fl(symbol),fl(crossOk),fl(cZero),fl(dm0),fl(cZero==dm0),F0};
+        boolean g3chir=g3.equals(g1.multiply(g2).multiply(Jc));
+        // sign-flipped operator
+        PM[] DFm=dZero(); DFm[0]=new PM().add(DF[0],R(-1)); PM[] Dm=dAdd(DM,DFm,ONE); PM[] Cm=dAdd(dAdd(dCompose(Dm,Dm),DM2,R(-1)),dCompose(DFm,DFm),R(-1));
+        boolean signFree=dIsZero(Cm)==cZero;
+        RationalMatrix vol=g1.multiply(g2).multiply(g3.scale(R(eps))).multiply(Jc);
+        Rational[] r1={fl(F.isEmpty()),fl(dm0&&F.isEmpty()),fl(g3chir),fl(signFree),fl(vol.equals(RationalMatrix.identity(4).scale(R(eps)))),ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    /** Forward-difference chain operator: s = +1 gives N x (N + 1) (one extra site at the oriented boundary), s = -1 its (N + 1) x N transpose pattern. */
+    static RationalMatrix chain(int N,int s) { Rational[][] a=new Rational[N][N+1]; for(Rational[] r:a) Arrays.fill(r,ZERO); for(int i=0;i<N;i++) { a[i][i]=R(-1); a[i][i+1]=ONE; } RationalMatrix A=new RationalMatrix(a); return s>0?A:A.transpose(); }
+    /** Graded tensor product of chiral operators A1: V1+ -> V1-, A2: V2+ -> V2- (index multiplicative). */
+    static RationalMatrix gradedProduct(RationalMatrix A1,RationalMatrix A2) {
+        int p1=A1.columns(),m1=A1.rows(),p2=A2.columns(),m2=A2.rows();
+        // domain V1+ (x) V2+ (+) V1- (x) V2-, codomain V1- (x) V2+ (+) V1+ (x) V2-
+        int dom=p1*p2+m1*m2, cod=m1*p2+p1*m2; Rational[][] a=new Rational[cod][dom]; for(Rational[] r:a) Arrays.fill(r,ZERO);
+        for(int i=0;i<m1;i++) for(int j=0;j<p1;j++) if(A1.get(i,j).signum()!=0) for(int t=0;t<p2;t++) a[i*p2+t][j*p2+t]=a[i*p2+t][j*p2+t].add(A1.get(i,j));
+        for(int i=0;i<m2;i++) for(int j=0;j<p2;j++) if(A2.get(i,j).signum()!=0) for(int t=0;t<p1;t++) a[m1*p2+t*m2+i][t*p2+j]=a[m1*p2+t*m2+i][t*p2+j].add(A2.get(i,j));
+        for(int i=0;i<m2;i++) for(int j=0;j<p2;j++) if(A2.get(i,j).signum()!=0) for(int t=0;t<m1;t++) a[t*p2+j][p1*p2+t*m2+i]=a[t*p2+j][p1*p2+t*m2+i].subtract(A2.get(i,j));
+        for(int i=0;i<m1;i++) for(int j=0;j<p1;j++) if(A1.get(i,j).signum()!=0) for(int t=0;t<m2;t++) a[m1*p2+j*m2+t][p1*p2+i*m2+t]=a[m1*p2+j*m2+t][p1*p2+i*m2+t].add(A1.get(i,j));
+        return new RationalMatrix(a);
+    }
+    static int index(RationalMatrix A) { int r=A.rank(); return (A.columns()-r)-(A.rows()-r); }
+    static RationalMatrix tower(int[] N,int[] s) { RationalMatrix A=chain(N[0],s[0]); for(int j=1;j<N.length;j++) A=gradedProduct(A,chain(N[j],s[j])); return A; }
+    /**
+     * T1221 / T1238 (Session 52). Orientation datum, chiral index and finite-depth inheritance. Each elementary step j carries a discrete fold chain (N_j links)
+     * whose boundary orientation s_j = +/- 1 places the unpaired site at the future (+1) or past (-1) end of the causal ordering; the step operator is the
+     * forward difference A_j (N_j x (N_j + 1) for s_j = +1). The depth-k operator is the graded tensor product A = A_1 # ... # A_k (exact rational matrices).
+     * Input [k, N_1..N_k, s_1..s_k] (1 <= k <= 3, 1 <= N_j <= 3). Rows (8 columns):
+     * 0: [k, index of A (dim ker A - dim ker A^T, exact ranks), product of s_j, flag(index = product of s_j), index with every N_j -> N_j + 1 (refinement),
+     *    flag(refinement invariant), index after reversing every orientation, flag(reversed index = (-1)^k index)];
+     * 1: [flag(|index| = 1: exactly one net chiral zero mode at every depth, never 3), index after reversing only step 1, flag(it is -index: every step
+     *    carries its own independent orientation bit), #independent orientation data (k), domain dimension, codomain dimension, 0, 0].
+     */
+    public static RationalMatrix foldOrientationIndexTower(Rational[] in) {
+        if(in.length<3) throw MathFailure.invalid("Supply [k, N_1..N_k, s_1..s_k]");
+        int k=CDTGluedCarrier.intOf(in[0]); if(k<1||k>3||in.length!=1+2*k) throw MathFailure.invalid("1 <= k <= 3 and 2k entries after k");
+        int[] N=new int[k],s=new int[k],N1=new int[k],sr=new int[k]; int prod=1;
+        for(int j=0;j<k;j++) { N[j]=CDTGluedCarrier.intOf(in[1+j]); s[j]=CDTGluedCarrier.intOf(in[1+k+j]); if(N[j]<1||N[j]>3) throw MathFailure.invalid("1 <= N_j <= 3"); if(s[j]!=1&&s[j]!=-1) throw MathFailure.invalid("s_j = +/- 1"); N1[j]=N[j]+1; sr[j]=-s[j]; prod*=s[j]; }
+        RationalMatrix A=tower(N,s); int ind=index(A), indRef=index(tower(N1,s)), indRev=index(tower(N,sr));
+        Rational[] r0={R(k),R(ind),R(prod),fl(ind==prod),R(indRef),fl(indRef==ind),R(indRev),fl(indRev==(k%2==0?ind:-ind))};
+        int[] s1=s.clone(); s1[0]=-s1[0]; int indOne=index(tower(N,s1));
+        Rational[] r1={fl(Math.abs(ind)==1),R(indOne),fl(indOne==-ind),R(k),R(A.columns()),R(A.rows()),ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

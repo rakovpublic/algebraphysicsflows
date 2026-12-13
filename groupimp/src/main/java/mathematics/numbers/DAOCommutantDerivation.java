@@ -894,4 +894,108 @@ public final class DAOCommutantDerivation {
         combined.addAll(tested);
         return spanRank(combined) == rank;
     }
+
+    // ============================================================================================ Session 52 (T1216, T1217 Dixon side)
+    private static Rational fl52(boolean b) { return b ? Rational.ONE : Rational.ZERO; }
+    /** Operators X on Q^n with [X, g] = 0 for all g and (optionally) X^T G + G X = 0: one sparse system (independent of {@link #compute}). */
+    public static List<RationalMatrix> commutantSkew52(List<RationalMatrix> gens, RationalMatrix G, int n) {
+        mathematics.representation.SparseRationalSystem s = new mathematics.representation.SparseRationalSystem(n * n);
+        for (RationalMatrix g : gens) for (int i = 0; i < n; i++) for (int j = 0; j < n; j++) {
+            java.util.Map<Integer, Rational> eq = new java.util.HashMap<Integer, Rational>();
+            for (int k = 0; k < n; k++) { Rational a = g.get(k, j); if (a.signum() != 0) eq.merge(i * n + k, a, Rational::add); Rational b = g.get(i, k); if (b.signum() != 0) eq.merge(k * n + j, b.negate(), Rational::add); }
+            eq.values().removeIf(q -> q.signum() == 0); if (!eq.isEmpty()) s.add(eq); }
+        if (G != null) for (int i = 0; i < n; i++) for (int j = 0; j < n; j++) {
+            // (X^T G + G X)_{ij} = sum_k X_{ki} G_{kj} + G_{ik} X_{kj}
+            java.util.Map<Integer, Rational> eq = new java.util.HashMap<Integer, Rational>();
+            for (int k = 0; k < n; k++) { Rational a = G.get(k, j); if (a.signum() != 0) eq.merge(k * n + i, a, Rational::add); Rational b = G.get(i, k); if (b.signum() != 0) eq.merge(k * n + j, b, Rational::add); }
+            eq.values().removeIf(q -> q.signum() == 0); if (!eq.isEmpty()) s.add(eq); }
+        List<RationalMatrix> out = new ArrayList<RationalMatrix>();
+        for (RationalVector v : s.nullspace()) { Rational[][] m = new Rational[n][n]; for (int i = 0; i < n; i++) for (int j = 0; j < n; j++) m[i][j] = v.get(i * n + j); out.add(new RationalMatrix(m)); }
+        return out;
+    }
+    /** G-orthogonal projector onto the common kernel of the colour generators (the colour-singlet isotype). */
+    public static RationalMatrix singletProjector52(List<RationalMatrix> T, RationalMatrix G) {
+        int n = G.rows(); Rational[][] st = new Rational[T.size() * n][n];
+        for (int a = 0; a < T.size(); a++) for (int r = 0; r < n; r++) for (int c = 0; c < n; c++) st[a * n + r][c] = T.get(a).get(r, c);
+        List<RationalVector> ker = new RationalMatrix(st).nullspace(); if (ker.isEmpty()) return new RationalMatrix(zeros52(n));
+        Rational[][] kb = new Rational[n][ker.size()]; for (int i = 0; i < n; i++) for (int j = 0; j < ker.size(); j++) kb[i][j] = ker.get(j).get(i);
+        RationalMatrix K = new RationalMatrix(kb);
+        return K.multiply(K.transpose().multiply(G).multiply(K).inverse()).multiply(K.transpose()).multiply(G);
+    }
+    private static Rational[][] zeros52(int n) { Rational[][] z = new Rational[n][n]; for (Rational[] r : z) Arrays.fill(r, Rational.ZERO); return z; }
+    /** Simple ideals of a compact matrix Lie algebra (exact, through the centroid factorisation of {@link mathematics.representation.LieStructure}). */
+    public static List<List<RationalMatrix>> simpleIdeals52(List<RationalMatrix> basis) {
+        List<mathematics.representation.SparseOperatorAlgebra.Op> ops = new ArrayList<mathematics.representation.SparseOperatorAlgebra.Op>();
+        for (RationalMatrix x : basis) ops.add(mathematics.representation.SparseOperatorAlgebra.Op.of(x));
+        mathematics.representation.LieStructure l = mathematics.representation.LieStructure.of(ops);
+        List<List<RationalMatrix>> out = new ArrayList<List<RationalMatrix>>();
+        for (List<Rational[]> ib : l.idealBases) { List<RationalMatrix> id = new ArrayList<RationalMatrix>(); for (mathematics.representation.SparseOperatorAlgebra.Op o : l.subalgebra(ib)) id.add(o.dense()); out.add(id); }
+        return out;
+    }
+    static int spanRank52(List<RationalMatrix> xs) {
+        if (xs.isEmpty()) return 0; int n = xs.get(0).rows(); Rational[][] a = new Rational[xs.size()][n * n];
+        for (int t = 0; t < xs.size(); t++) for (int i = 0; i < n; i++) for (int j = 0; j < n; j++) a[t][i * n + j] = xs.get(t).get(i, j);
+        return new RationalMatrix(a).rank();
+    }
+    /**
+     * T1216 / T1217 (Session 52). Independent exact recomputation of the colour commutant of the occupation ideal and classification of its compact
+     * su(2) ideals with respect to the two colour isotypes and the complex structure J. Uses one sparse system per object (no shared code with the
+     * historical {@link #compute}) and the centroid ideal decomposition. Input [0]. Rows (8 columns):
+     * 0: [dim C, dim k = C cap so(G), dim associative centre of C, #primitive central idempotents (ranks in row 1), Lie centre of k, dim [k, k],
+     *    #simple ideals of [k, k], flag(agreement with the historical model: 24, 10, 1, 9)];
+     * 1: [rank of the singlet idempotent, of the triplet idempotent, dim Comm(colour, J), dim k_J = k cap Comm(J), #simple ideals of [k_J, k_J],
+     *    flag(J restricted to the singlet isotype lies in k), flag(the Lie centre of k is spanned by J on the triplet isotype), 0];
+     * 2..4 (one row per simple ideal of [k, k], ordered: J-noncommuting first): [dim, field degree 1 flag, rank of its singlet-isotype support,
+     *    rank of its triplet-isotype support, flag(commutes with J), flag(compact: Killing negative definite), flag(acts on both isotypes), flag(contains J_s)];
+     * 5: [#ideals acting on both isotypes, #J-commuting ideals, #J-commuting ideals acting on both isotypes, flag(no ideal of k can be the weak
+     *    factor acting on both colour isotypes), flag(the J-commuting compact part is su(2)_s (+) su(2)_t (+) u(1)^2), dim of the diagonal family
+     *    Hom(su(2)_s, su(2)_t) iso classes up to inner conjugation (0 = a single class), flag(supplied weak swap in Comm(colour)), flag(supplied Y in Comm(colour))].
+     */
+    public static RationalMatrix independentCommutantCertificate(Rational[] in) {
+        if (in.length != 1 || in[0].signum() != 0) throw mathematics.core.MathFailure.invalid("Supply [0]");
+        DAOCommutantDerivation m = model(); RationalMatrix G = m.metric; int n = DIM;
+        List<RationalMatrix> T = RestrictedColorStabilizer.model().generators(); RationalMatrix J = m.complexStructure;
+        List<RationalMatrix> C = commutantSkew52(T, null, n), k = commutantSkew52(T, G, n);
+        List<RationalMatrix> cj = new ArrayList<RationalMatrix>(T); cj.add(J);
+        List<RationalMatrix> CJ = commutantSkew52(cj, null, n), kJ = commutantSkew52(cj, G, n);
+        // associative centre of C
+        int centreDim; { List<RationalMatrix> Z = commutantSkew52(C, null, n); List<RationalMatrix> both = new ArrayList<RationalMatrix>(C); both.addAll(Z); centreDim = C.size() + Z.size() - spanRank52(both); }
+        RationalMatrix Ps = singletProjector52(T, G), Pt = RationalMatrix.identity(n).subtract(Ps);
+        boolean psCentral = true; for (RationalMatrix x : C) psCentral &= x.multiply(Ps).equals(Ps.multiply(x));
+        // Lie structure of k
+        mathematics.representation.LieStructure lk = mathematics.representation.LieStructure.of(toOps(k));
+        List<RationalMatrix> derived = new ArrayList<RationalMatrix>(); for (int i = 0; i < k.size(); i++) for (int j = i + 1; j < k.size(); j++) derived.add(k.get(i).multiply(k.get(j)).subtract(k.get(j).multiply(k.get(i))));
+        List<RationalMatrix> derivedBasis = independent52(derived);
+        List<List<RationalMatrix>> ideals = simpleIdeals52(derivedBasis);
+        List<RationalMatrix> kjDer = new ArrayList<RationalMatrix>(); for (int i = 0; i < kJ.size(); i++) for (int j = i + 1; j < kJ.size(); j++) kjDer.add(kJ.get(i).multiply(kJ.get(j)).subtract(kJ.get(j).multiply(kJ.get(i))));
+        List<RationalMatrix> kjDerBasis = independent52(kjDer); int kjIdeals = kjDerBasis.isEmpty() ? 0 : simpleIdeals52(kjDerBasis).size();
+        RationalMatrix Js = J.multiply(Ps), Jt = J.multiply(Pt);
+        boolean jsInK = spanRank52(appendOne(k, Js)) == k.size();
+        boolean centreIsJt = lk.centre == 1 && spanRank52(appendOne(k, Jt)) == k.size(); for (RationalMatrix x : k) centreIsJt &= x.multiply(Jt).equals(Jt.multiply(x));
+        Rational[] r0 = {Rational.of(C.size()), Rational.of(k.size()), Rational.of(centreDim), Rational.of(psCentral ? 2 : 0), Rational.of(lk.centre), Rational.of(lk.derived), Rational.of(ideals.size()),
+            fl52(C.size() == m.commutantDimension() && k.size() == m.metricSkewDimension() && lk.centre == m.lieCentreDimension() && lk.derived == m.derivedDimension())};
+        Rational[] r1 = {Rational.of(Ps.rank()), Rational.of(Pt.rank()), Rational.of(CJ.size()), Rational.of(kJ.size()), Rational.of(kjIdeals), fl52(jsInK), fl52(centreIsJt), Rational.ZERO};
+        List<Rational[]> rows = new ArrayList<Rational[]>(); rows.add(r0); rows.add(r1);
+        List<Rational[]> idealRows = new ArrayList<Rational[]>(); int both = 0, jComm = 0, jBoth = 0;
+        for (List<RationalMatrix> id : ideals) {
+            List<RationalMatrix> sp = new ArrayList<RationalMatrix>(), tp = new ArrayList<RationalMatrix>(); boolean commJ = true;
+            for (RationalMatrix x : id) { sp.add(Ps.multiply(x).multiply(Ps)); tp.add(Pt.multiply(x).multiply(Pt)); commJ &= x.multiply(J).equals(J.multiply(x)); }
+            int rs = spanRank52(sp), rt = spanRank52(tp);
+            mathematics.representation.LieStructure li = mathematics.representation.LieStructure.of(toOps(id));
+            boolean compact = li.killingInertiaDerived[1] == li.derived && li.derived == id.size();
+            boolean containsJs = spanRank52(appendOne(id, Js)) == id.size();
+            boolean onBoth = rs > 0 && rt > 0; if (onBoth) both++; if (commJ) jComm++; if (commJ && onBoth) jBoth++;
+            idealRows.add(new Rational[]{Rational.of(id.size()), Rational.ONE, Rational.of(rs), Rational.of(rt), fl52(commJ), fl52(compact), fl52(onBoth), fl52(containsJs)});
+        }
+        idealRows.sort((a, b) -> a[4].compareTo(b[4]) != 0 ? a[4].compareTo(b[4]) : b[2].compareTo(a[2]));
+        while (idealRows.size() < 3) idealRows.add(new Rational[]{Rational.ZERO, Rational.ZERO, Rational.ZERO, Rational.ZERO, Rational.ZERO, Rational.ZERO, Rational.ZERO, Rational.ZERO});
+        rows.addAll(idealRows.subList(0, 3));
+        boolean jPart = kJ.size() == 8 && kjIdeals == 2;
+        Rational[] r5 = {Rational.of(both), Rational.of(jComm), Rational.of(jBoth), fl52(both == 0), fl52(jPart), Rational.ZERO, fl52(m.suppliedWeakInCommutant), fl52(m.suppliedHyperchargeInCommutant)};
+        rows.add(r5);
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    private static List<RationalMatrix> appendOne(List<RationalMatrix> xs, RationalMatrix x) { List<RationalMatrix> o = new ArrayList<RationalMatrix>(xs); o.add(x); return o; }
+    private static List<mathematics.representation.SparseOperatorAlgebra.Op> toOps(List<RationalMatrix> xs) { List<mathematics.representation.SparseOperatorAlgebra.Op> o = new ArrayList<mathematics.representation.SparseOperatorAlgebra.Op>(); for (RationalMatrix x : xs) o.add(mathematics.representation.SparseOperatorAlgebra.Op.of(x)); return o; }
+    static List<RationalMatrix> independent52(List<RationalMatrix> xs) { List<RationalMatrix> out = new ArrayList<RationalMatrix>(); int r = 0; for (RationalMatrix x : xs) { List<RationalMatrix> t = appendOne(out, x); int rr = spanRank52(t); if (rr > r) { out.add(x); r = rr; } } return out; }
 }

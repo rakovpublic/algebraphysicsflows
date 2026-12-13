@@ -203,4 +203,104 @@ public final class DixonMinimalLeftIdeal implements Serializable {
         }
         return result;
     }
+
+    // ============================================================================================ Session 52 (T1214)
+    /** Q-rank of a list of Dixon elements (flattened to Q^128). */
+    static int qRank(List<RationalDixonZ2> xs) {
+        if(xs.isEmpty()) return 0; Rational[][] a=new Rational[xs.size()][];
+        for(int i=0;i<xs.size();i++) { RationalVector v=xs.get(i).toVector(); a[i]=new Rational[128]; for(int r=0;r<128;r++) a[i][r]=v.get(r); }
+        return new RationalMatrix(a).rank();
+    }
+    private static RationalDixonZ2 quaternionUnit(int q){ return RationalDixonZ2.basis(q,0); }
+    private static RationalDixonZ2 octonionUnit(int o){ return RationalDixonZ2.basis(0,o); }
+    /**
+     * The derivations of the rational octonions annihilating l = e_4, computed by solving D(xy) = D(x) y + x D(y) on the 64 basis pairs
+     * (8 x 8 unknowns). Nothing about su(3) is supplied; the dimension is read off the nullspace.
+     */
+    public static List<RationalMatrix> octonionColourDerivations() {
+        mathematics.representation.SparseRationalSystem s=new mathematics.representation.SparseRationalSystem(64);
+        RationalOctonion[] u=new RationalOctonion[8]; for(int k=0;k<8;k++) { Rational[] c=new Rational[8]; Arrays.fill(c,Rational.ZERO); c[k]=Rational.ONE; u[k]=new RationalOctonion(c); }
+        for(int a=0;a<8;a++) for(int b=0;b<8;b++) { RationalOctonion ab=u[a].multiply(u[b]);
+            for(int r=0;r<8;r++) { Map<Integer,Rational> eq=new HashMap<Integer,Rational>();
+                // (D(ab))_r = sum_k D[r][k] (ab)_k ; (D(a) b)_r = sum_k D[k][a] (e_k b)_r ; (a D(b))_r = sum_k D[k][b] (a e_k)_r
+                for(int k=0;k<8;k++) { Rational c=ab.coordinate(k); if(c.signum()!=0) eq.merge(r*8+k,c,Rational::add); }
+                for(int k=0;k<8;k++) { Rational c=u[k].multiply(u[b]).coordinate(r); if(c.signum()!=0) eq.merge(k*8+a,c.negate(),Rational::add); Rational d=u[a].multiply(u[k]).coordinate(r); if(d.signum()!=0) eq.merge(k*8+b,d.negate(),Rational::add); }
+                eq.values().removeIf(q->q.signum()==0); if(!eq.isEmpty()) s.add(eq); } }
+        for(int r=0;r<8;r++) { Map<Integer,Rational> eq=new HashMap<Integer,Rational>(); eq.put(r*8+4,Rational.ONE); s.add(eq); }
+        List<RationalMatrix> out=new ArrayList<RationalMatrix>();
+        for(RationalVector v:s.nullspace()) { Rational[][] m=new Rational[8][8]; for(int i=0;i<8;i++) for(int j=0;j<8;j++) m[i][j]=v.get(i*8+j); out.add(new RationalMatrix(m)); }
+        return out;
+    }
+    /** A derivation of O acting on the octonion tensor factor of an even Dixon element. */
+    static RationalDixonZ2 actOctonionFactor(RationalMatrix d,RationalDixonZ2 x) {
+        RationalDixonZ2 out=RationalDixonZ2.ZERO;
+        for(int q=0;q<4;q++) for(int o=0;o<8;o++) { RationalComplex c=x.coordinate(q*8+o); if(c.real.signum()==0&&c.imaginary.signum()==0) continue;
+            for(int r=0;r<8;r++) { Rational m=d.get(r,o); if(m.signum()==0) continue; out=out.add(RationalDixonZ2.fromComplex(c).multiply(RationalDixonZ2.basis(q,r)).scale(m)); } }
+        return out;
+    }
+    static boolean invariantUnder(List<RationalDixonZ2> span,java.util.function.UnaryOperator<RationalDixonZ2> op) {
+        int r=qRank(span); List<RationalDixonZ2> ext=new ArrayList<RationalDixonZ2>(span); for(RationalDixonZ2 x:span) ext.add(op.apply(x)); return qRank(ext)==r;
+    }
+    /**
+     * T1214 (Session 52). Line-by-line input-origin audit of the occupation ideal, separating what the rational Dixon algebra, the Witt idempotent
+     * e = (1 + i_C l)/2 and left-ideal theory give from what the occupation dictionary supplies. Input [q] in {1, 2, 3}: the quaternion unit used
+     * as the "weak bit" (the dictionary uses q = 2, the quaternion j). Rows (8 columns):
+     * 0 (native ideals): [Q-dim of O e, Q-dim of (C (x) O) e, Q-dim of (C (x) H (x) O) e (principal left ideal of the even block), Q-dim of the
+     *    crossed-product left ideal A e, Q-rank of span{1, q} (x) O e, flag(span{1, q} (x) O e closed under i_C), its Q(i)-rank, flag(it is a left
+     *    ideal of the even block)];
+     * 1 (the 16 dictionary states, q = 2 basis): [#states, Q-rank, Q(i)-rank, #J-pairs (J = i_C on the span) joining states with different supplied
+     *    hypercharge, #J-pairs with equal supplied T3, flag(supplied Y commutes with J), flag(supplied T3 commutes with J), #states whose supplied
+     *    colour label (occupation weight 0 or 3 = singlet) contradicts the derived colour action];
+     * 2 (native colour, from octonion derivations fixing l): [dim of the derivation algebra fixing l, Q-dim of the colour-invariant part of O e,
+     *    of span{1, q} (x) O e, of the principal ideal, flag(left H-multiplication preserves the principal ideal and commutes with colour and i_C),
+     *    rank of the left-H action on the colour-invariant part, on the colour-triplet part of the principal ideal, flag(span{1, q} (x) O e invariant
+     *    under left multiplication by all three quaternion units)].
+     */
+    public static RationalMatrix inputOriginAudit(Rational[] in) {
+        if(in.length!=1||!in[0].denominator().equals(java.math.BigInteger.ONE)) throw mathematics.core.MathFailure.invalid("Supply [q] with q in {1, 2, 3}");
+        int q=in[0].numerator().intValueExact(); if(q<1||q>3) throw mathematics.core.MathFailure.invalid("Weak-bit quaternion index q must be 1, 2 or 3");
+        RationalDixonZ2 e=wittVacuum(); RationalDixonZ2 iC=complexI();
+        List<RationalDixonZ2> oe=new ArrayList<>(),coe=new ArrayList<>(),he=new ArrayList<>(),ae=new ArrayList<>(),occ=new ArrayList<>();
+        for(int o=0;o<8;o++) { RationalDixonZ2 x=octonionUnit(o).multiply(e); oe.add(x); coe.add(x); coe.add(iC.multiply(octonionUnit(o)).multiply(e)); }
+        for(int k=0;k<4;k++) for(int o=0;o<8;o++) { RationalDixonZ2 b=RationalDixonZ2.basis(k,o); he.add(b.multiply(e)); he.add(iC.multiply(b).multiply(e)); ae.add(b.multiply(e)); ae.add(iC.multiply(b).multiply(e)); ae.add(RationalDixonZ2.U.multiply(b).multiply(e)); ae.add(RationalDixonZ2.U.multiply(iC.multiply(b)).multiply(e)); }
+        for(int o=0;o<8;o++) { occ.add(octonionUnit(o).multiply(e)); occ.add(quaternionUnit(q).multiply(octonionUnit(o)).multiply(e)); }
+        int rOcc=qRank(occ); boolean closedI=invariantUnder(occ,x->iC.multiply(x));
+        boolean leftIdeal=true; for(int k=0;k<4&&leftIdeal;k++) for(int o=0;o<8&&leftIdeal;o++) { final RationalDixonZ2 b=RationalDixonZ2.basis(k,o); leftIdeal&=invariantUnder(occ,x->b.multiply(x)); }
+        Rational[] r0={Rational.of(qRank(oe)),Rational.of(qRank(coe)),Rational.of(qRank(he)),Rational.of(qRank(ae)),Rational.of(rOcc),fl(closedI),Rational.of(closedI?rOcc/2:-1),fl(leftIdeal)};
+        // the dictionary states
+        DixonMinimalLeftIdeal m=model(); List<RationalDixonZ2> st=new ArrayList<>(); for(State s:m.states) st.add(s.vector);
+        List<RationalDixonZ2> sti=new ArrayList<>(st); for(RationalDixonZ2 x:st) sti.add(iC.multiply(x));
+        int qr=qRank(st),qir=qRank(sti)/2;
+        RationalMatrix J=HistoricalIdealInvariance.model().complexStructureCoordinates();
+        int diffY=0,sameT3=0; for(int c=0;c<16;c++) for(int r=c+1;r<16;r++) if(J.get(r,c).signum()!=0) { if(!m.states.get(r).hypercharge.equals(m.states.get(c).hypercharge)) diffY++; if(m.states.get(r).t3.equals(m.states.get(c).t3)) sameT3++; }
+        RationalMatrix Yd=diag(m,false),T3=diag(m,true);
+        List<RationalMatrix> T=RestrictedColorStabilizer.model().generators(); int contra=0;
+        for(int k=0;k<16;k++) { int w=m.states.get(k).occupation[0]+m.states.get(k).occupation[1]+m.states.get(k).occupation[2]; boolean labelSinglet=w==0||w==3;
+            boolean derivedSinglet=true; for(RationalMatrix t:T) for(int r=0;r<16;r++) derivedSinglet&=t.get(r,k).signum()==0; if(labelSinglet!=derivedSinglet) contra++; }
+        Rational[] r1={Rational.of(16),Rational.of(qr),Rational.of(qir),Rational.of(diffY),Rational.of(sameT3),fl(Yd.multiply(J).equals(J.multiply(Yd))),fl(T3.multiply(J).equals(J.multiply(T3))),Rational.of(contra)};
+        // native colour from derivations
+        List<RationalMatrix> der=octonionColourDerivations();
+        int invOe=colourInvariantDimension(oe,der),invOcc=colourInvariantDimension(occ,der),invHe=colourInvariantDimension(he,der);
+        boolean hOk=true; for(int k=1;k<4;k++) { final RationalDixonZ2 h=quaternionUnit(k); hOk&=invariantUnder(he,x->h.multiply(x));
+            for(RationalMatrix d:der) for(RationalDixonZ2 x:he) { hOk&=actOctonionFactor(d,h.multiply(x)).equals(h.multiply(actOctonionFactor(d,x))); } for(RationalDixonZ2 x:he) hOk&=iC.multiply(h.multiply(x)).equals(h.multiply(iC.multiply(x))); }
+        // left-H acting on invariant part / triplet part of the principal ideal (rank of the 3 operators restricted)
+        List<RationalDixonZ2> invPart=colourInvariantPart(he,der); int hInv=0,hTrip=0;
+        { List<RationalDixonZ2> img=new ArrayList<>(); for(int k=1;k<4;k++) for(RationalDixonZ2 x:invPart) img.add(quaternionUnit(k).multiply(x)); hInv=qRank(img); }
+        { List<RationalDixonZ2> trip=new ArrayList<>(); for(RationalMatrix d:der) for(RationalDixonZ2 x:he) trip.add(actOctonionFactor(d,x)); List<RationalDixonZ2> img=new ArrayList<>(); for(int k=1;k<4;k++) for(RationalDixonZ2 x:trip) img.add(quaternionUnit(k).multiply(x)); hTrip=qRank(img); }
+        boolean allH=true; for(int k=1;k<4;k++) { final RationalDixonZ2 h=quaternionUnit(k); allH&=invariantUnder(occ,x->h.multiply(x)); }
+        Rational[] r2={Rational.of(der.size()),Rational.of(invOe),Rational.of(invOcc),Rational.of(invHe),fl(hOk),Rational.of(hInv),Rational.of(hTrip),fl(allH)};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    private static Rational fl(boolean b){ return b?Rational.ONE:Rational.ZERO; }
+    private static RationalMatrix diag(DixonMinimalLeftIdeal m,boolean t3){ Rational[][] a=new Rational[16][16]; for(int i=0;i<16;i++) for(int j=0;j<16;j++) a[i][j]=i==j?(t3?m.states.get(i).t3:m.states.get(i).hypercharge):Rational.ZERO; return new RationalMatrix(a); }
+    /** Elements of span annihilated by every derivation (computed as a nullspace in the span coordinates). */
+    static List<RationalDixonZ2> colourInvariantPart(List<RationalDixonZ2> span,List<RationalMatrix> der) {
+        int n=span.size(); mathematics.representation.SparseRationalSystem s=new mathematics.representation.SparseRationalSystem(n);
+        List<RationalVector> img=new ArrayList<>(); for(RationalDixonZ2 x:span) img.add(null);
+        for(RationalMatrix d:der) { RationalVector[] cols=new RationalVector[n]; for(int i=0;i<n;i++) cols[i]=actOctonionFactor(d,span.get(i)).toVector();
+            for(int r=0;r<128;r++) { Rational[] eq=new Rational[n]; boolean nz=false; for(int i=0;i<n;i++) { eq[i]=cols[i].get(r); nz|=eq[i].signum()!=0; } if(nz) s.add(eq); } }
+        List<RationalDixonZ2> out=new ArrayList<>(); for(RationalVector v:s.nullspace()) { RationalDixonZ2 x=RationalDixonZ2.ZERO; for(int i=0;i<n;i++) if(v.get(i).signum()!=0) x=x.add(span.get(i).scale(v.get(i))); if(!x.isZero()) out.add(x); }
+        return out;
+    }
+    static int colourInvariantDimension(List<RationalDixonZ2> span,List<RationalMatrix> der) { return qRank(colourInvariantPart(span,der)); }
 }

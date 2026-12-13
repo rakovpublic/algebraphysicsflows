@@ -1399,4 +1399,76 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cfsTwoTierNormalisedCoupling(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-two-tier-normalised-coupling");
     }
+    /** T1214. dixon-input-origin-audit. Input [q] (quaternion unit 1, 2 or 3). (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> dixonInputOriginAudit(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dixon-input-origin-audit");
+    }
+    /** T1215. colour-representation-certificate. Input [0]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> colourRepresentationCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.colour-representation-certificate");
+    }
+    /** T1216. independent-colour-commutant. Input [0]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> independentColourCommutant(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.independent-colour-commutant");
+    }
+    /** T1213. cdt-dao-module-bridge. Input [face, alpha]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> cdtDaoModuleBridge(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-dao-module-bridge");
+    }
+    /** T1217. weak-factor-selection. Input [face, alpha]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> weakFactorSelection(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.weak-factor-selection");
+    }
+    /** T1218. p1-charge-ray-certificate. Input [face, alpha, p, q]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> p1ChargeRayCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-charge-ray-certificate");
+    }
+    /** T1225. p1-higgs-yukawa-gauge. Input [face, alpha, p, q]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> p1HiggsYukawaGauge(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-higgs-yukawa-gauge");
+    }
+    /** T1220. product-dirac-kk-derivation. Input [k, eps, m (6), A1 (6), A2 (6)]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> productDiracKKDerivation(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.product-dirac-kk-derivation");
+    }
+    /** T1221. fold-orientation-index-tower. Input [k, N_1..N_k, s_1..s_k]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> foldOrientationIndexTower(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-orientation-index-tower");
+    }
+    /** T1227. flag-holonomy-exponent. Input [r, B]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> flagHolonomyExponent(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.flag-holonomy-exponent");
+    }
+    /** T1235. p1-fibre-algebra-flags. Input [face, alpha, k]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> p1FibreAlgebraFlags(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-fibre-algebra-flags");
+    }
+    /** T1236. area-law-entropy-release. Input [D, G, A, L, rho, V, k]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> areaLawEntropyRelease(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.area-law-entropy-release");
+    }
+    /** T1234. evolving-fibre-dynamics. Input [n, kappa, H, H_f, dH, dH_f, rho_m, p_m, Lambda, dLambda]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> evolvingFibreDynamics(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.evolving-fibre-dynamics");
+    }
+    /** T1231. slice-spectral-scaling. Input [levels]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> sliceSpectralScaling(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.slice-spectral-scaling");
+    }
+    /** T1237. native-casimir-radion. Input [face, alpha, d, Lambda, T, W]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> nativeCasimirRadion(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-casimir-radion");
+    }
+    /** T1224. p1-brst-cohomology. Input [face, alpha, p, q]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> p1BrstCohomology(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-brst-cohomology");
+    }
+    /** T1212. p1-derivation-graph. Input [face, alpha]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> p1DerivationGraph(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph");
+    }
+    /** T1239. p1-effective-action. Input [face, alpha, p, q, n, H, dH, L]. (Session 52) */
+    public static IAlgebraFlow<RationalMatrix> p1EffectiveAction(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-effective-action");
+    }
 }
