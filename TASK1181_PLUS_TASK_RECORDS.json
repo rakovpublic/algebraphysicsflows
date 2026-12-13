@@ -1,0 +1,626 @@
+{
+ "session": 51,
+ "date": "2026-12-13",
+ "input_head": "27d8d44c84eb77e4c9189b5bee9443870c87386f",
+ "parent": "a2beede44aa444be6bd592a4b57f901fe26e6632",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session50 source IS on the remote: 27d8d44 (parent a2beede; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session50 local commit 9b6510b plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...; verified by git diff 9b6510b 27d8d44), removed again in Session51. Session50 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session51 committed locally on top of 27d8d44 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1211",
+ "ci": "CI_NOT_RUN",
+ "theme": "crystallography x RVM x recursive one-dimension-at-a-time compactification (crystallography subordinate to the chi_D^sat -> 1 local asynchronous hard core)",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-50)",
+ "tasks": [
+  {
+   "id": "T1181",
+   "topic": "audit",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED (audit; two findings)",
+   "result": "Session51 dependency graph: 30 tasks, 43 edges, acyclic (Kahn), depth 6, 1 root. Direct system of truncations and inverse system of projections recomputed through T1151 (kept distinct). Finding 1: the Session48 slice-2 'even subgroup' (Aut intersected with even vertex permutations) is NOT the orientation-preserving subgroup (both of order 36, different subgroups; T1189). Finding 2: the Session50 T1158 constant flag 'two-term Lambda + T extremum is a maximum' is confirmed by the T1188 Descartes classification for d = 4..12.",
+   "operations": [
+    "session51-audit-dependency-graph"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §1",
+   "junit": "Task1181PlusSession51Test.t1181t1183AuditTransitionsTrigger",
+   "independent_control": "none (exact combinatorics)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "J",
+    "d"
+   ]
+  },
+  {
+   "id": "T1182",
+   "topic": "one-dimension-at-a-time order",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED (scoped NO_GO for so(3))",
+   "result": "Compactifying the fibre directions one at a time in the order sigma is compatible with a fibre symmetry algebra g iff every partial span is an ideal (a coordinate flag of ideals with one-dimensional increments). Abelian (m = 3): all 6 orders; Heisenberg: 2 orders (the central direction first); so(3): none. Every step is D -> D-1 (parent, slice, boundary dimensions listed); Jacobi identity checked, invalid structure constants rejected.",
+   "operations": [
+    "one-dimensional-transition-flags"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §2",
+   "junit": "Task1181PlusSession51Test.t1181t1183AuditTransitionsTrigger",
+   "independent_control": "none (exact ideal test)",
+   "next_concrete_calculation": "native fibre symmetry algebra",
+   "supplied_inputs": [
+    "D0",
+    "structure constants"
+   ]
+  },
+  {
+   "id": "T1183",
+   "topic": "trigger under KK",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "With G_(D-j) = G_D/L^j and A_(D-2-j) = A/L^j, chi is dimensionless at every level and chi_(D-j) = chi_D S_j/S: KK-invariant up to the entropy release. A saturated parent with dS = 0 re-triggers immediately (cascade); chi_D = 1 with all dS > 0 makes every child strictly sub-saturated (e.g. chi = 9/10 after dS = 1/10). The hard core chi_D^sat -> 1 is the primary trigger.",
+   "operations": [
+    "trigger-kk-invariance"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §3",
+   "junit": "Task1181PlusSession51Test.t1181t1183AuditTransitionsTrigger",
+   "independent_control": "none (exact)",
+   "next_concrete_calculation": "native entropy release dS",
+   "supplied_inputs": [
+    "D",
+    "G",
+    "S",
+    "A",
+    "L",
+    "dS_j"
+   ]
+  },
+  {
+   "id": "T1184",
+   "topic": "RVM across one transition",
+   "path": "RVM",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Bianchi-I with n = D-2 expanding directions and one fibre: P_D = n(n-1)/2 H^2 + n H Hf. Frozen-fibre reduction kappa' = kappa/L, c0' = L c0 keeps kappa c0 continuous; nu is continuous in the pairwise convention and becomes nu (D-1)/(D-3) in the isotropic critical-density normalisation (convention, cf. F50-2). An evolving fibre leaves the exact mismatch n H Hf and the exchange source J = Hf (1 + w) rho.",
+   "operations": [
+    "rvm-transition-variable-map"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §4",
+   "junit": "Task1181PlusSession51Test.t1184t1188RvmTransitions",
+   "independent_control": "none (exact rational algebra)",
+   "next_concrete_calculation": "native Hf dynamics",
+   "supplied_inputs": [
+    "D",
+    "kappa",
+    "c0",
+    "nu",
+    "L",
+    "H",
+    "Hf",
+    "rho",
+    "w"
+   ]
+  },
+  {
+   "id": "T1185",
+   "topic": "KK chain matching",
+   "path": "RVM",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Sequential one-dimension-at-a-time reductions D -> D-1 -> ... -> D-k equal the simultaneous T^k reduction: K_iter = I + J/(d-2) exactly; the vacuum term scales as L_i^(-2/(d-2)) in every original radius, d = D-k the target dimension (e.g. -1 at d = 4).",
+   "operations": [
+    "rvm-kk-chain-matching"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §5",
+   "junit": "Task1181PlusSession51Test.t1184t1188RvmTransitions",
+   "independent_control": "tools/test_task1181_plus_independent.py (sympy sequential Weyl rescaling, D = 5..12)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "D",
+    "k"
+   ]
+  },
+  {
+   "id": "T1186",
+   "topic": "OP11 refit",
+   "path": "P1",
+   "classification": "BLOCKED_WITH_EXACT_REASON (interface implemented; NUMERICAL on synthetic data)",
+   "result": "GLS Gauss-Newton interface for (Omega_m, nu) with full covariance implemented and validated on synthetic data (recovers (0.3, 0.01) to 1e-9). The OP11 data vector, covariance and the v14 resolver (git 4c23fdd) are absent from the repository: the physical refit cannot be run.",
+   "operations": [
+    "op11-refit-interface"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §6",
+   "junit": "Task1181PlusSession51Test.t1184t1188RvmTransitions",
+   "independent_control": "none",
+   "next_concrete_calculation": "supply OP11 data, covariance and resolver",
+   "supplied_inputs": [
+    "data",
+    "covariance",
+    "start values"
+   ]
+  },
+  {
+   "id": "T1187",
+   "topic": "intrinsic CDT scale",
+   "path": "P1",
+   "classification": "PROVEN_COMPUTER_ASSISTED (certified intervals)",
+   "result": "No free calibration: N a^n sqrt(n+1)/(n! 2^(n/2)) = Vol(S^n) R^n gives (a/R)^n = Q; a < R iff N >= N* with N* = 168 (n = 3), 1130 (n = 4), 30 (n = 2). Regge-curvature and volume radii disagree at N = 5 (0.437 vs 0.310) and agree within 25% at N = 600, N0 = 120 (1.561 vs 1.530). Replaces the falsified identification of F50-3; the physical N is not native.",
+   "operations": [
+    "cdt-intrinsic-scale"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §7",
+   "junit": "Task1181PlusSession51Test.t1184t1188RvmTransitions",
+   "independent_control": "tools/test_task1181_plus_independent.py (N* from Vol(S^n))",
+   "next_concrete_calculation": "native slice size N",
+   "supplied_inputs": [
+    "n",
+    "N",
+    "N0"
+   ]
+  },
+  {
+   "id": "T1188",
+   "topic": "radion with Casimir",
+   "path": "core",
+   "classification": "NO_GO (native classical + one-loop Casimir)",
+   "result": "Generalised Descartes classification of V = sum c_i s^(p_i): classical exponents 2, d, 2(d-1) with non-negative coefficients plus a negative Casimir term s^(d(d-1)) give exactly one critical point, a maximum (d = 4..12); a minimum needs a negative classical term. Confirms the Session50 T1158 flag.",
+   "operations": [
+    "radion-quantum-classification"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §8",
+   "junit": "Task1181PlusSession51Test.t1184t1188RvmTransitions",
+   "independent_control": "none (sign-change count)",
+   "next_concrete_calculation": "a native negative classical term",
+   "supplied_inputs": [
+    "exponents",
+    "coefficients"
+   ]
+  },
+  {
+   "id": "T1189",
+   "topic": "slice symmetry audit",
+   "path": "crystal",
+   "classification": "PROVEN_AND_IMPLEMENTED (audit; Session48 finding)",
+   "result": "Independent backtracking reproduces |Aut| = 120, 48, 72 for the Session48 slices, |Aut+| from the fundamental class. Slice 2: Aut+ != Aut intersected with even permutations (F51-1). Slice 0: S_5 acts on the A_4 root lattice; V = 3 + 3' under Aut+.",
+   "operations": [
+    "slice-symmetry-audit"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpatialSliceSymmetry.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §9",
+   "junit": "Task1181PlusSession51Test.t1189t1193SliceSymmetry",
+   "independent_control": "tools/test_task1181_plus_independent.py (facet-preserving permutations)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "slice id"
+   ]
+  },
+  {
+   "id": "T1190",
+   "topic": "lattice groups",
+   "path": "crystal",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Crystallographic restriction: order n occurs in GL(r, Z) iff psi(n) <= r (rank 3: 1, 2, 3, 4, 6; rank 4: 9 orders up to 12). Point-group admissibility: finite, integral, Gram-preserving (hexagonal |G| = 6; flag group |G| = 4 with the flag theorem). Bieberbach: Hantzsche-Wendt torsion-free (holonomy Z_2^2); a rotation with a fixed point gives torsion. Combinatorial Aut, point groups <= GL(r, Z) and space groups are kept as distinct objects.",
+   "operations": [
+    "crystallographic-restriction",
+    "integral-point-group-admissibility",
+    "bieberbach-torsion-free"
+   ],
+   "source": "groupimp/src/main/java/mathematics/crystallography/IntegralLatticeGroups.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §10",
+   "junit": "Task1181PlusSession51Test.t1189t1193SliceSymmetry",
+   "independent_control": "tools/test_task1181_plus_independent.py (psi via Euler phi; diagonal fixed-point criterion)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "r",
+    "generators",
+    "Gram",
+    "translations"
+   ]
+  },
+  {
+   "id": "T1191",
+   "topic": "slice automorphism census",
+   "path": "crystal",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Aut/Aut+ of slice families: 16-cell 384/192, boundary of the 4-simplex 120, join C3*C4 48, C5*C5 200, codes 4 and 8: 24 and 12; character decomposition of V exact for E <= 32.",
+   "operations": [
+    "slice-automorphism-census"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpatialSliceSymmetry.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §11",
+   "junit": "Task1181PlusSession51Test.t1189t1193SliceSymmetry",
+   "independent_control": "tools/test_task1181_plus_independent.py (backtracking on facets)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "code",
+    "p",
+    "q"
+   ]
+  },
+  {
+   "id": "T1192",
+   "topic": "equivariant refinement",
+   "path": "crystal",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Edge inclusion I: C_1(K) -> C_1(K') intertwines rho(h) and rho'(phi h) exactly. One 1-4 move breaks S_5 to S_4 (|H| = 24); the all-stellar refinement preserves |Aut| = 120; a 3-2 move removes an edge (no chain inclusion: class destroyed). Refinement does not create symmetry from nothing: it preserves, restricts or destroys.",
+   "operations": [
+    "refinement-equivariant-representation"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpatialSliceSymmetry.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §12",
+   "junit": "Task1181PlusSession51Test.t1189t1193SliceSymmetry",
+   "independent_control": "none (exact intertwining)",
+   "next_concrete_calculation": "a native refinement rule",
+   "supplied_inputs": [
+    "code",
+    "move"
+   ]
+  },
+  {
+   "id": "T1193",
+   "topic": "order-parameter equivariance",
+   "path": "crystal",
+   "classification": "PROVEN_AND_IMPLEMENTED (theorem)",
+   "result": "Any order parameter built from the combinatorial data of K alone lies in (Sym^2 W)^Aut: all symmetry-breaking components vanish identically (boundary of the 4-simplex: dim Sym^2 V = 21, 1 invariant, 20 forced to zero). Slice-built invariants are S-even: crystalline slice data cannot select an orientation.",
+   "operations": [
+    "slice-order-parameter-invariants"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpatialSliceSymmetry.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §13",
+   "junit": "Task1181PlusSession51Test.t1189t1193SliceSymmetry",
+   "independent_control": "none (exact invariant theory)",
+   "next_concrete_calculation": "an S-odd native datum",
+   "supplied_inputs": [
+    "code",
+    "p",
+    "q"
+   ]
+  },
+  {
+   "id": "T1194",
+   "topic": "order parameter x fold",
+   "path": "chirality",
+   "classification": "NO_GO (sign selection)",
+   "result": "The most general S-invariant quartic F = (a + c q) phi^2 + b phi^4: the crystal shifts the transition (m = a + c q) but the minima are a degenerate pair +/- phi*; an S-odd coupling e q phi is not derivable from slice data (rejected).",
+   "operations": [
+    "order-parameter-fold-coupling"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FoldTransportDynamics.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §14",
+   "junit": "Task1181PlusSession51Test.t1194t1197FoldCouplingDiracPinIndex",
+   "independent_control": "none (exact)",
+   "next_concrete_calculation": "OP20 orientation datum",
+   "supplied_inputs": [
+    "a",
+    "b",
+    "c",
+    "q",
+    "code"
+   ]
+  },
+  {
+   "id": "T1195",
+   "topic": "covariant crystal coupling",
+   "path": "RVM",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Landau density of a symmetric traceless Q coupled to R: Q = 0 is an exact isotropic solution; tr Q^3 vanishes identically only at n = 2 (second order), first-order transition for n >= 3; homogeneous q is covariantly conserved on its equation of motion; ordered manifold RP^(n-1).",
+   "operations": [
+    "rvm-crystal-covariant-coupling"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §15",
+   "junit": "Task1181PlusSession51Test.t1194t1197FoldCouplingDiracPinIndex",
+   "independent_control": "none (exact samples)",
+   "next_concrete_calculation": "native a2..a4, xi",
+   "supplied_inputs": [
+    "n",
+    "a2",
+    "a3",
+    "a4",
+    "xi"
+   ]
+  },
+  {
+   "id": "T1196",
+   "topic": "product Dirac / Pin lifts",
+   "path": "P1",
+   "classification": "PARTIALLY_PROVEN (B50-5 reduced to hypothesis H + sign)",
+   "result": "Native commutant Z = Q(sqrt -3) + Q(sqrt -3) (dim 4, 2 primitive idempotents, discriminant -48): 4 involutive grading choices, reduced to +/- Gamma_F under hypothesis H (Pythagorean product D^2 = D_M^2 + D_F^2); the remaining sign is the OP20 datum. Pin lifts of Z_2^k mask groups classified ((x1, x2) reflections in Pin+: not liftable; inversion on T^4 liftable).",
+   "operations": [
+    "product-dirac-pythagorean",
+    "pin-lift-classification"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpinorCompactification.java, groupimp/src/main/java/mathematics/crystallography/IntegralLatticeGroups.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §16",
+   "junit": "Task1181PlusSession51Test.t1194t1197FoldCouplingDiracPinIndex",
+   "independent_control": "none (exact algebra)",
+   "next_concrete_calculation": "derive H; OP20 sign",
+   "supplied_inputs": [
+    "a",
+    "b",
+    "face 5, alpha 3/4",
+    "masks"
+   ]
+  },
+  {
+   "id": "T1197",
+   "topic": "crystal equivariant index",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Explicit Clifford matrices over Z[i]: zero-mode supertrace = fixed-point formula. Inversion on T^4 (periodic spin): str = -4, net chiral count -2 = 2^(r/2)/|G|; a twist h_4 = -1 removes all zero modes.",
+   "operations": [
+    "crystal-equivariant-index"
+   ],
+   "source": "groupimp/src/main/java/mathematics/crystallography/IntegralLatticeGroups.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §17",
+   "junit": "Task1181PlusSession51Test.t1194t1197FoldCouplingDiracPinIndex",
+   "independent_control": "none (exact)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "r",
+    "mask",
+    "holonomies"
+   ]
+  },
+  {
+   "id": "T1198",
+   "topic": "defect Kahler-Dirac index",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Index of d + d* = chi; combinatorial Gauss-Bonnet sum (6 - deg) = 6 chi; a dislocation dipole (5-7 pairs) on the torus leaves the index 0: lattice defects carry no chirality, only the total disclination charge enters.",
+   "operations": [
+    "defect-kahler-dirac-index"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §18",
+   "junit": "Task1181PlusSession51Test.t1198t1202DefectFibres",
+   "independent_control": "tools/test_task1181_plus_independent.py (Gauss-Bonnet)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "type",
+    "n",
+    "m"
+   ]
+  },
+  {
+   "id": "T1199",
+   "topic": "flag-compatible holonomy census",
+   "path": "P1",
+   "classification": "PROVEN_COMPUTER_ASSISTED (finite census, r <= 6; scoped NO_GO)",
+   "result": "All flag-compatible holonomy groups (subgroups of {+-1}^r, r <= 6; 2825 at r = 6): attained |net chiral counts| are 0 or powers of 2; 3 is never attained; no element of order 3.",
+   "operations": [
+    "flag-compatible-holonomy-census"
+   ],
+   "source": "groupimp/src/main/java/mathematics/crystallography/IntegralLatticeGroups.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §19",
+   "junit": "Task1181PlusSession51Test.t1198t1202DefectFibres",
+   "independent_control": "none (exhaustive enumeration)",
+   "next_concrete_calculation": "non-flag (non-diagonal) holonomy",
+   "supplied_inputs": [
+    "rmax",
+    "pin"
+   ]
+  },
+  {
+   "id": "T1200",
+   "topic": "defect Yukawa overlap",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (exact projector; physical reading CONDITIONAL)",
+   "result": "Exact harmonic projector on 1-cochains: without defects P_ee is constant on translation classes; one flipped diagonal on the 4 x 4 torus localises the overlap (flipped/mean = 16/11 ~ 1.45). An O(1) modulation, not a Yukawa hierarchy.",
+   "operations": [
+    "defect-yukawa-overlap"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §20",
+   "junit": "Task1181PlusSession51Test.t1198t1202DefectFibres",
+   "independent_control": "none (exact rational projector)",
+   "next_concrete_calculation": "species-dependent native data",
+   "supplied_inputs": [
+    "n",
+    "m",
+    "flip"
+   ]
+  },
+  {
+   "id": "T1201",
+   "topic": "slice spectral geometry",
+   "path": "crystal",
+   "classification": "PROVEN_COMPUTER_ASSISTED (Sturm-certified)",
+   "result": "Boundary of the 4-simplex: lambda_1(L_0) = mu_1 = 5; 16-cell: lambda_1 = 6, mu_1 = 4 (C4*C4 identical); lambda_1 >= 1 and the continuum S^3 ratio 4/3 is not reached: the finite slices are far from a continuum regime.",
+   "operations": [
+    "slice-spectral-geometry"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpatialSliceSymmetry.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §21",
+   "junit": "Task1181PlusSession51Test.t1198t1202DefectFibres",
+   "independent_control": "none (Sturm brackets)",
+   "next_concrete_calculation": "large-N slices",
+   "supplied_inputs": [
+    "code",
+    "p",
+    "q"
+   ]
+  },
+  {
+   "id": "T1202",
+   "topic": "discrete fold as KK step",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Twisted cycle complex C_N with Z_2 holonomy h and the fold R (d R0 = R1 d): Lefschetz number 2, R-invariant index 1 for h = +1; h = -1: no zero modes (no massless KK mode in the twisted sector); Kunneth on C_N x C_M verified.",
+   "operations": [
+    "discrete-fold-kk-transition"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §22",
+   "junit": "Task1181PlusSession51Test.t1198t1202DefectFibres",
+   "independent_control": "none (exact ranks)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "N",
+    "h",
+    "M",
+    "hb"
+   ]
+  },
+  {
+   "id": "T1203",
+   "topic": "crystal trigger cascade",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED (scoped)",
+   "result": "Cascades on slice cell complexes: local trigger rules (0, 2) are confluent (unique terminal state), the neighbour quench (1) and order propagation (3) are not (5 and 33 distinct terminal states).",
+   "operations": [
+    "crystal-trigger-cascade"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §23",
+   "junit": "Task1181PlusSession51Test.t1203t1206CascadeCasimirBvIntegration",
+   "independent_control": "none (exhaustive reachability)",
+   "next_concrete_calculation": "native trigger rule",
+   "supplied_inputs": [
+    "code",
+    "rule",
+    "D0",
+    "Dfloor",
+    "seed"
+   ]
+  },
+  {
+   "id": "T1204",
+   "topic": "crystal fibre Casimir",
+   "path": "core",
+   "classification": "NUMERICAL (sign CONDITIONAL)",
+   "result": "Epstein zeta of unit-area T^2: Z_hex < Z_square < Z_rect beyond the tail bound; no breathing-mode minimum (homogeneity); bosonic sign: runaway to thin tori shrinking one cycle first (one dimension at a time); fermionic periodic sign favours the hexagonal shape; the net sign is not fixed by CCDR data.",
+   "operations": [
+    "crystal-fibre-casimir"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §24",
+   "junit": "Task1181PlusSession51Test.t1203t1206CascadeCasimirBvIntegration",
+   "independent_control": "tools/test_task1181_plus_independent.py (vectorised lattice sums)",
+   "next_concrete_calculation": "native spectrum content",
+   "supplied_inputs": [
+    "D"
+   ]
+  },
+  {
+   "id": "T1205",
+   "topic": "BV antifield jet cohomology",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (free abelian sector; closes the abelian part of B50-7)",
+   "result": "Exact H^g(s|d) with antifields, no jet truncation (all derivative orders within weight w): n = 2, N = 1: the Schwinger class survives (H^1 = 1); the free Lagrangian class (g = 0) dies once antifields are included (sub 1 -> full 0); n = 2, N = 2: 3; n = 4, w = 4, g = 1: 21. s^2 = 0 checked on generators.",
+   "operations": [
+    "bv-antifield-jet-cohomology"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationAnomaly.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §25",
+   "junit": "Task1181PlusSession51Test.t1203t1206CascadeCasimirBvIntegration",
+   "independent_control": "none (exact ranks)",
+   "next_concrete_calculation": "non-abelian antifield sector",
+   "supplied_inputs": [
+    "n",
+    "N",
+    "w",
+    "g"
+   ]
+  },
+  {
+   "id": "T1206",
+   "topic": "P1 integration",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (certificate); P1 OPEN, 0 gates",
+   "result": "Recomputes T1196-T1205 through the owner ops: Gamma_F up to H + sign; no net 3; index chi; O(1) overlap; Schwinger class; twisted sector massless-free. 0 P1 gates closed; OP20 open.",
+   "operations": [
+    "p1-integration-certificate"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationAnomaly.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §26",
+   "junit": "Task1181PlusSession51Test.t1203t1206CascadeCasimirBvIntegration",
+   "independent_control": "none",
+   "next_concrete_calculation": "H, OP20 sign, generations",
+   "supplied_inputs": [
+    "face 5, alpha 3/4"
+   ]
+  },
+  {
+   "id": "T1207",
+   "topic": "P2 BD coefficients / P5 sprinklings",
+   "path": "P2,P5",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "P2: BD layer coefficients derived from the flat-sprinkling moment conditions (one-dimensional solution space): d = 2 (1, -2, 1), d = 4 (1, -9, 16, -8) as published; d = 6 (1, -34, 141, -189, 81) derived here (cross-checked by the product form in Python; not compared with a literature table in this session). P5: a generic 2D sprinkling (N = 8) has trivial order automorphism group: crystalline symmetry in CST must be imposed, not derived.",
+   "operations": [
+    "bd-layer-coefficients",
+    "cst-sprinkling-automorphisms"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/IndependentPathsSession49.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §27",
+   "junit": "Task1181PlusSession51Test.t1207t1210IndependentPaths",
+   "independent_control": "tools/test_task1181_plus_independent.py (product-form polynomial)",
+   "next_concrete_calculation": "P2: curved 4D; P5: native symmetry",
+   "supplied_inputs": [
+    "d",
+    "permutation"
+   ]
+  },
+  {
+   "id": "T1208",
+   "topic": "CFS-A lower bound",
+   "path": "P3",
+   "classification": "PROVEN_COMPUTER_ASSISTED (bound improved; bracket open)",
+   "result": "Delsarte-Yudin LP witness of degree 30, certified exactly by cfs-polarisation-global-bracket: lower bound 759347354/790356377 ~ 0.96076577 > 0.9607581. The LP saturates near 0.9607660 (degree 40: 0.96076598, NUMERICAL): the bracket [0.9607657, 1.0346028] cannot be closed by this LP.",
+   "operations": [
+    "cfs-polarisation-global-bracket (existing)"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/CFSTailAndCarrier.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §28",
+   "junit": "Task1181PlusSession51Test.t1208CfsLowerBoundImproved",
+   "independent_control": "tools/test_task1181_plus_independent.py (HiGHS LP re-solve; exact witness admissibility)",
+   "next_concrete_calculation": "SDP / three-point bounds",
+   "supplied_inputs": [
+    "a = 1, b = 1/3",
+    "LP witness"
+   ]
+  },
+  {
+   "id": "T1209",
+   "topic": "P4 relative grading",
+   "path": "P4",
+   "classification": "PARTIALLY_PROVEN (P4 still BLOCKED)",
+   "result": "Given alpha = Ad(e), the commutant of the centraliser C(e) in M_4(C) is span{1, e}: exactly 4 involutions +/-1, +/-e; the relative grading is finite, the absolute one is still not native (orbit dim 4k(4-k)).",
+   "operations": [
+    "two-tier-relative-grading"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/IndependentPathsSession49.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §29",
+   "junit": "Task1181PlusSession51Test.t1207t1210IndependentPaths",
+   "independent_control": "none (exact commutants)",
+   "next_concrete_calculation": "TT dynamics selecting e",
+   "supplied_inputs": [
+    "k"
+   ]
+  },
+  {
+   "id": "T1210",
+   "topic": "P5 patch capacity / P6 coupling",
+   "path": "P5,P6",
+   "classification": "NO_GO (P5, scoped) / PROVEN_AND_IMPLEMENTED (P6 normalisation); P5, P6 OPEN",
+   "result": "P5: corner compression is multiplicative iff the subset is convex; the radical of Inc(P) has nilpotency index = height, so a chain of >= 5 elements has no faithful M_4(C) patch. P6: the tau-normalised cross coupling is level independent; on the witness C = 0 with 2 components (partial locking), relative-rotation moduli of dimension 3; min S_TT only bracketed.",
+   "operations": [
+    "cst-incidence-patch-capacity",
+    "cfs-two-tier-normalised-coupling"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/IndependentPathsSession49.java, groupimp/src/main/java/mathematics/representation/CFSTailAndCarrier.java",
+   "proof": "docs/audit/TASK1181_PLUS_MATHEMATICAL_RESULTS.md §30",
+   "junit": "Task1181PlusSession51Test.t1207t1210IndependentPaths",
+   "independent_control": "none (exact)",
+   "next_concrete_calculation": "P5: larger patch algebras; P6: minimiser",
+   "supplied_inputs": [
+    "permutation",
+    "P6 witness"
+   ]
+  }
+ ],
+ "task_range": "T1181-T1210"
+}

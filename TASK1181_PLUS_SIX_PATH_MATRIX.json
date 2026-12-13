@@ -1,0 +1,114 @@
+{
+ "session": 51,
+ "date": "2026-12-13",
+ "input_head": "27d8d44c84eb77e4c9189b5bee9443870c87386f",
+ "parent": "a2beede44aa444be6bd592a4b57f901fe26e6632",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session50 source IS on the remote: 27d8d44 (parent a2beede; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session50 local commit 9b6510b plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...; verified by git diff 9b6510b 27d8d44), removed again in Session51. Session50 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session51 committed locally on top of 27d8d44 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1211",
+ "ci": "CI_NOT_RUN",
+ "theme": "crystallography x RVM x recursive one-dimension-at-a-time compactification (crystallography subordinate to the chi_D^sat -> 1 local asynchronous hard core)",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-50)",
+ "paths": [
+  {
+   "path": "P1",
+   "name": "CDT-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1186",
+    "T1187",
+    "T1196",
+    "T1197",
+    "T1198",
+    "T1199",
+    "T1200",
+    "T1205",
+    "T1206"
+   ],
+   "concrete_progress": "intrinsic CDT scale N* (no calibration); Gamma_F up to hypothesis H + sign; crystal indices and defects carry no net 3; abelian antifield cohomology exact; 0 gates.",
+   "remaining": "OP11 data; H; OP20 sign; generations; hierarchy; non-abelian antifields."
+  },
+  {
+   "path": "P2",
+   "name": "CST-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1207"
+   ],
+   "concrete_progress": "BD coefficients derived from moment conditions (d = 2, 4 reproduced, d = 6, 8, 10, 12 derived).",
+   "remaining": "curved 4D; gauge/matter content."
+  },
+  {
+   "path": "P3",
+   "name": "CFS-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1208"
+   ],
+   "concrete_progress": "CFS-A lower bound 0.96076577 (computer-assisted); LP saturation.",
+   "remaining": "SDP/three-point bound; minimiser."
+  },
+  {
+   "path": "P4",
+   "name": "CDT-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1209"
+   ],
+   "concrete_progress": "relative grading finite (4 involutions).",
+   "remaining": "absolute grading (BLOCKED)."
+  },
+  {
+   "path": "P5",
+   "name": "CST-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1207",
+    "T1210"
+   ],
+   "concrete_progress": "generic sprinklings have trivial Aut; M_4 patches limited to height <= 4.",
+   "remaining": "patch algebra beyond M_4."
+  },
+  {
+   "path": "P6",
+   "name": "CFS-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1210"
+   ],
+   "concrete_progress": "normalised coupling level independent; partial locking moduli.",
+   "remaining": "minimiser of S_TT."
+  },
+  {
+   "path": "crystallography/RVM/compactification (cross-cutting)",
+   "name": "CCDR core",
+   "status": "OPEN",
+   "tasks": [
+    "T1181",
+    "T1182",
+    "T1183",
+    "T1184",
+    "T1185",
+    "T1188",
+    "T1189",
+    "T1190",
+    "T1191",
+    "T1192",
+    "T1193",
+    "T1194",
+    "T1195",
+    "T1201",
+    "T1202",
+    "T1203",
+    "T1204"
+   ],
+   "concrete_progress": "flag-of-ideals criterion for one-at-a-time orders; trigger KK-invariant up to entropy release; RVM variables across one step; KK chain rule; slice symmetry engine; lattice/point/space groups; equivariance theorem (slice data S-even); Casimir runaway one dimension at a time.",
+   "remaining": "native refinement and trigger rules; radion term; S-odd datum."
+  }
+ ],
+ "rule": "A path closes only with every SM gate derived natively; none does."
+}

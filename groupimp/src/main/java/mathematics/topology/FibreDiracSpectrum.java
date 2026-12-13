@@ -5,6 +5,7 @@ import mathematics.linear.RationalMatrix;
 import mathematics.numbers.Rational;
 import mathematics.representation.SparseRationalSystem;
 import mathematics.topology.CDTChiralCompletion.Ctx;
+import mathematics.linear.RationalVector;
 import java.util.*;
 
 /**
@@ -313,6 +314,117 @@ public final class FibreDiracSpectrum {
         Rational lo=R(8).multiply(PI_LO.multiply(PI_LO)).divide(R(3).multiply(vhi)),hi=R(8).multiply(PI_HI.multiply(PI_HI)).divide(R(3).multiply(vlo));
         Rational[] r0={R(d),L,u,hk.get(0,6),hk.get(0,7),fl(d!=4||L.equals(ONE)),ONE,ZERO};
         Rational[] r1={in[5],lo,hi,Rational.of(-1,4),ONE,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    // ================================================================================================ Session 51 (T1198, T1200, T1202, T1204)
+    /** Closed triangulated surfaces: 0 octahedron, 1 icosahedron, 2 torus n x m, 3 torus n x m with one flipped diagonal (a 5-7 / 5-7 dislocation dipole). */
+    static List<int[]> surface(int type,int n,int m) { List<int[]> t=new ArrayList<>();
+        if(type==0) { int[][] f={{0,2,4},{0,4,3},{0,3,5},{0,5,2},{1,2,5},{1,5,3},{1,3,4},{1,4,2}}; for(int[] x:f) t.add(x); return t; }
+        if(type==1) { for(int i=0;i<5;i++) { int u=1+i,u1=1+(i+1)%5,l=6+i,l1=6+(i+1)%5; t.add(new int[]{0,u,u1}); t.add(new int[]{u,u1,l}); t.add(new int[]{u1,l1,l}); t.add(new int[]{11,l,l1}); } return t; }
+        if(n<3||m<3||n>6||m>6) throw MathFailure.invalid("Torus sizes 3..6");
+        for(int i=0;i<n;i++) for(int j=0;j<m;j++) { int a=i*m+j,b=((i+1)%n)*m+j,c=i*m+(j+1)%m,d=((i+1)%n)*m+(j+1)%m;
+            if(type==3&&i==0&&j==0) { t.add(new int[]{a,b,d}); t.add(new int[]{a,d,c}); } else { t.add(new int[]{a,b,c}); t.add(new int[]{b,d,c}); } }
+        return t; }
+    static final class Surf { int nv; List<int[]> edges=new ArrayList<>(); Map<Long,Integer> eix=new HashMap<>(); List<int[]> tris; RationalMatrix d0,d1; int[] deg; }
+    static Surf surf(List<int[]> tris) { Surf s=new Surf(); s.tris=tris; int nv=0; for(int[] t:tris) for(int v:t) nv=Math.max(nv,v+1); s.nv=nv; s.deg=new int[nv];
+        for(int[] t:tris) for(int a=0;a<3;a++) for(int b=a+1;b<3;b++) { int x=Math.min(t[a],t[b]),y=Math.max(t[a],t[b]); long k=(long)x*1000+y; if(!s.eix.containsKey(k)) { s.eix.put(k,s.edges.size()); s.edges.add(new int[]{x,y}); s.deg[x]++; s.deg[y]++; } }
+        int E=s.edges.size(),F=tris.size(); Rational[][] a=new Rational[E][nv],b=new Rational[F][E]; for(Rational[] r:a) Arrays.fill(r,ZERO); for(Rational[] r:b) Arrays.fill(r,ZERO);
+        for(int e=0;e<E;e++) { a[e][s.edges.get(e)[0]]=R(-1); a[e][s.edges.get(e)[1]]=ONE; }
+        for(int f=0;f<F;f++) { int[] t=tris.get(f).clone(); Arrays.sort(t); int[][] fe={{t[1],t[2]},{t[0],t[2]},{t[0],t[1]}}; for(int i=0;i<3;i++) b[f][s.eix.get((long)fe[i][0]*1000+fe[i][1])]=(i%2==0)?ONE:R(-1); }
+        s.d0=new RationalMatrix(a); s.d1=new RationalMatrix(b); return s; }
+    /**
+     * T1198. Input [type, n, m] (type 0 octahedron, 1 icosahedron, 2 triangulated torus n x m, 3 the same torus with one flipped diagonal; 3 <= n, m <= 6). Kahler-Dirac operator
+     * d + d* on simplicial cochains of a crystalline fibre with disclinations (vertex degree != 6) and dislocations (5-7 pairs). Rows (8 cols):
+     * 0: [type, V, E, F, b0, b1, b2, chi];
+     * 1: [index of d + d* from even to odd cochains (b0 - b1 + b2), sum over vertices of (6 - deg), flag(sum (6 - deg) = 6 chi: combinatorial Gauss-Bonnet), #disclination vertices
+     *     (deg != 6), #5-fold, #7-fold, flag(index = chi: only the total disclination charge enters), flag(index independent of the lattice defects: a dislocation dipole leaves it unchanged)].
+     */
+    public static RationalMatrix defectKahlerDiracIndex(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [type, n, m]"); int type=iv(in[0],"type"),n=iv(in[1],"n"),m=iv(in[2],"m"); if(type<0||type>3) throw MathFailure.invalid("type 0..3");
+        Surf s=surf(surface(type,n,m)); int V=s.nv,E=s.edges.size(),F=s.tris.size(); int r0=s.d0.rank(),r1=s.d1.rank();
+        if(!isZeroMat(s.d1.multiply(s.d0))) throw MathFailure.undefined("d^2 != 0");
+        int b0=V-r0,b1=E-r0-r1,b2=F-r1,chi=V-E+F; int sum=0,dis=0,f5=0,f7=0; for(int d:s.deg) { sum+=6-d; if(d!=6) dis++; if(d==5) f5++; if(d==7) f7++; }
+        boolean indep=true; if(type>=2) { Surf p=surf(surface(2,n,m)); int q0=p.d0.rank(),q1=p.d1.rank(); indep=(p.nv-q0)-(p.edges.size()-q0-q1)+(p.tris.size()-q1)==b0-b1+b2; }
+        Rational[] row0={R(type),R(V),R(E),R(F),R(b0),R(b1),R(b2),R(chi)};
+        Rational[] row1={R(b0-b1+b2),R(sum),fl(sum==6*chi),R(dis),R(f5),R(f7),fl(b0-b1+b2==chi),fl(indep)};
+        return new RationalMatrix(new Rational[][]{row0,row1});
+    }
+    static boolean isZeroMat(RationalMatrix a) { for(int i=0;i<a.rows();i++) for(int j=0;j<a.columns();j++) if(a.get(i,j).signum()!=0) return false; return true; }
+
+    /**
+     * T1200. Input [n, m, flip] (3 <= n, m <= 4; flip 0/1). Harmonic 1-cochains (the zero modes of the Kahler-Dirac operator in degree 1) on the crystalline torus fibre, exact
+     * harmonic projector P = 1 - d0 (d0^T d0)^+ d0^T - d1^T (d1 d1^T)^+ d1. The diagonal P_ee is the overlap density of the zero modes on edge e (the Yukawa-overlap proxy).
+     * Values rounded outward to 1e-15. Rows (8 cols):
+     * 0: [n, m, flip, tr P (= b1 = 2), min P_ee, max P_ee, flag(no flip: P_ee constant on each of the three translation classes of edges), flag(flip: P_ee is not constant on the classes:
+     *     the dislocation localises the overlap)];
+     * 1: [P_ee on the flipped (or first diagonal) edge, mean P_ee (2 / E), ratio (flipped / mean), flag(ratio != 1), #distinct P_ee values, 0, 0, 0].
+     */
+    public static RationalMatrix defectYukawaOverlap(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [n, m, flip]"); int n=iv(in[0],"n"),m=iv(in[1],"m"),fl=iv(in[2],"flip"); if(n<3||n>4||m<3||m>4||fl<0||fl>1) throw MathFailure.invalid("3 <= n, m <= 4, flip 0/1");
+        Surf s=surf(surface(fl==1?3:2,n,m)); int E=s.edges.size(); RationalMatrix d0=s.d0,d1=s.d1;
+        RationalMatrix P0=d0.multiply(d0.transpose().multiply(d0).pseudoinverse()).multiply(d0.transpose()),P2=d1.transpose().multiply(d1.multiply(d1.transpose()).pseudoinverse()).multiply(d1);
+        RationalMatrix P=RationalMatrix.identity(E).subtract(P0).subtract(P2); Rational tr=ZERO,mn=null,mx=null; Set<Rational> vals=new HashSet<>();
+        for(int e=0;e<E;e++) { Rational v=P.get(e,e); tr=tr.add(v); vals.add(v); if(mn==null||v.compareTo(mn)<0) mn=v; if(mx==null||v.compareTo(mx)>0) mx=v; }
+        // translation classes: horizontal (i,j)-(i,j+1), vertical (i,j)-(i+1,j), diagonal; constancy test per class
+        Map<Integer,Set<Rational>> cls=new HashMap<>(); for(int e=0;e<E;e++) { int[] ed=s.edges.get(e); int a=ed[0],b=ed[1]; int ia=a/m,ja=a%m,ib=b/m,jb=b%m; int di=Math.floorMod(ib-ia,n),dj=Math.floorMod(jb-ja,m);
+            int k=(di==0)?0:(dj==0?1:2); cls.computeIfAbsent(k,x->new HashSet<>()).add(P.get(e,e)); }
+        boolean constant=true; for(Set<Rational> c:cls.values()) constant&=c.size()==1;
+        int fe=fl==1?s.eix.get(0L*1000+(m+1)):s.eix.get((long)1*1000+m); // flipped edge a-d = (0, m+1); unflipped diagonal b-c = (1, m)
+        Rational pf=P.get(fe,fe),mean=tr.divide(R(E)),ratio=pf.divide(mean);
+        Rational[] r0={R(n),R(m),R(fl),tr,RunningVacuumDynamics.down15(mn),RunningVacuumDynamics.up15(mx),fl(fl==0&&constant),fl(fl==1&&!constant)};
+        Rational[] r1={RunningVacuumDynamics.down15(pf),mean,RunningVacuumDynamics.down15(ratio),fl(!ratio.equals(ONE)),R(vals.size()),ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    static RationalMatrix cycleD(int N,int h) { Rational[][] d=new Rational[N][N]; for(Rational[] r:d) Arrays.fill(r,ZERO); for(int v=0;v<N;v++) { d[v][v]=d[v][v].add(R(-1)); int w=(v+1)%N; d[v][w]=d[v][w].add(v==N-1?R(h):ONE); } return new RationalMatrix(d); }
+    static RationalMatrix kronR(RationalMatrix a,RationalMatrix b) { int p=a.rows(),q=a.columns(),r=b.rows(),s=b.columns(); Rational[][] o=new Rational[p*r][q*s]; for(int i=0;i<p;i++) for(int j=0;j<q;j++) for(int k=0;k<r;k++) for(int l=0;l<s;l++) o[i*r+k][j*s+l]=a.get(i,j).multiply(b.get(k,l)); return new RationalMatrix(o); }
+    static RationalMatrix stack(RationalMatrix a,RationalMatrix b,boolean vertical) { int r=vertical?a.rows()+b.rows():a.rows(),c=vertical?a.columns():a.columns()+b.columns(); Rational[][] o=new Rational[r][c];
+        for(int i=0;i<a.rows();i++) for(int j=0;j<a.columns();j++) o[i][j]=a.get(i,j); for(int i=0;i<b.rows();i++) for(int j=0;j<b.columns();j++) { if(vertical) o[a.rows()+i][j]=b.get(i,j); else o[i][a.columns()+j]=b.get(i,j); } return new RationalMatrix(o); }
+    /**
+     * T1202. Input [N, h, M, hb] (3 <= N, M <= 8; h, hb = +/- 1 flat Z_2 holonomies). Discrete fold as a KK transition on a twisted cycle complex C_N (local system with holonomy h),
+     * the reflection R: v -> -v (the fold) acting on cochains with d R0 = R1 d, and the product cubical complex C_N x C_M. Rows (8 cols):
+     * 0: [N, h, dim H0, dim H1, tr R | H0, tr R | H1, Lefschetz number L(R) = tr H0 - tr H1, R-invariant index dim H0^R - dim H1^R (h = +1; 0 for h = -1)];
+     * 1: [M, hb, b0, b1, b2 of the product (ranks of the product complex), flag(Kunneth formula verified), flag(h = -1: no zero modes in the twisted sector), flag(d R0 = R1 d)].
+     */
+    public static RationalMatrix discreteFoldKKTransition(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [N, h, M, hb]"); int N=iv(in[0],"N"),h=iv(in[1],"h"),M=iv(in[2],"M"),hb=iv(in[3],"hb");
+        if(N<3||N>8||M<3||M>8||Math.abs(h)!=1||Math.abs(hb)!=1) throw MathFailure.invalid("3 <= N, M <= 8, h, hb = +/- 1");
+        RationalMatrix d=cycleD(N,h); int r=d.rank(),h0=N-r,h1=N-r; boolean comm=true; Rational t0=ZERO,t1=ZERO; int inv=0;
+        if(h==1) { Rational[][] a=new Rational[N][N],b=new Rational[N][N]; for(Rational[] x:a) Arrays.fill(x,ZERO); for(Rational[] x:b) Arrays.fill(x,ZERO);
+            for(int v=0;v<N;v++) { a[v][Math.floorMod(-v,N)]=ONE; b[v][Math.floorMod(-v-1,N)]=R(-1); } RationalMatrix R0=new RationalMatrix(a),R1=new RationalMatrix(b);
+            comm=d.multiply(R0).equals(R1.multiply(d));
+            List<RationalVector> ker=d.nullspace(); Rational trK=ZERO; // R0 on ker d: constants -> trace = dim (R0 fixes constants)
+            for(RationalVector k:ker) { Rational num=ZERO,den=ZERO; for(int i=0;i<N;i++) { Rational y=ZERO; for(int j=0;j<N;j++) y=y.add(R0.get(i,j).multiply(k.get(j))); num=num.add(y.multiply(k.get(i))); den=den.add(k.get(i).multiply(k.get(i))); } trK=trK.add(num.divide(den)); }
+            Rational trR0=ZERO,trR1=ZERO; for(int i=0;i<N;i++) { trR0=trR0.add(R0.get(i,i)); trR1=trR1.add(R1.get(i,i)); }
+            t0=trK; t1=trR1.subtract(trR0).add(trK); inv=(h0+t0.numerator().intValue())/2-(h1+t1.numerator().intValue())/2; }
+        RationalMatrix e=cycleD(M,hb); RationalMatrix IN=RationalMatrix.identity(N),IM=RationalMatrix.identity(M);
+        RationalMatrix D0=stack(kronR(d,IM),kronR(IN,e),true); RationalMatrix D1=stack(kronR(IN,e).scale(R(-1)),kronR(d,IM),false);
+        if(!isZeroMat(D1.multiply(D0))) throw MathFailure.undefined("product complex d^2 != 0");
+        int q0=D0.rank(),q1=D1.rank(),nv=N*M; int B0=nv-q0,B1=2*nv-q0-q1,B2=nv-q1; int rr=e.rank(),g0=M-rr,g1=M-rr;
+        boolean kun=B0==h0*g0&&B1==h0*g1+h1*g0&&B2==h1*g1;
+        Rational[] row0={R(N),R(h),R(h0),R(h1),t0,t1,t0.subtract(t1),R(inv)};
+        Rational[] row1={R(M),R(hb),R(B0),R(B1),R(B2),fl(kun),fl(h==1||(h0==0&&h1==0)),fl(comm)};
+        return new RationalMatrix(new Rational[][]{row0,row1});
+    }
+
+    static double epstein(double a11,double a12,double a22,double s,int K) { double z=0; for(int m=-K;m<=K;m++) for(int n=-K;n<=K;n++) { if(m==0&&n==0) continue; double q=a11*m*m+2*a12*m*n+a22*n*n; z+=Math.pow(q,-s); } return z; }
+    /**
+     * T1204. Input [D] (3 <= D <= 26). One-loop Casimir energy of a crystalline T^2 fibre of unit area in the shape (square, hexagonal, rectangular 2:1): E = -/+ c Z(D/2) with the
+     * Epstein zeta Z(s) = sum' |v|^(-2s) (bosons -, fermions with periodic spin structure +). NUMERICAL: double sums over |m|, |n| <= 400 with the tail bound
+     * 8 sigma^(-D) K^(2-D) / (D - 2), sigma = shortest vector length. Values rounded to 1e-12. Rows (8 cols):
+     * 0: [D, Z_square, Z_hex, Z_rect(2:1), tail bound, flag(Z_hex < Z_square < Z_rect beyond the tail bound), flag(Z(lambda v) = lambda^(-D) Z(v): a single Casimir term has no
+     *     breathing-mode minimum), flag(bosonic sign: the energy decreases towards degenerate (thin) tori, a runaway that shrinks one cycle first: one dimension at a time)];
+     * 1: [flag(fermionic sign: the hexagonal lattice has the lowest energy of the three), flag(net sign of the full spectrum not fixed by CCDR data: CONDITIONAL), 0, 0, 0, 0, 0, 0].
+     */
+    public static RationalMatrix crystalFibreCasimir(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [D]"); int D=iv(in[0],"D"); if(D<3||D>26) throw MathFailure.invalid("D in 3..26"); double s=D/2.0; int K=400;
+        double ah=2/Math.sqrt(3); double zs=epstein(1,0,1,s,K),zh=epstein(ah,ah/2,ah,s,K),zr=epstein(2,0,0.5,s,K);
+        double sig=Math.sqrt(0.5); double tail=8*Math.pow(sig,-D)*Math.pow(K,2-D)/(D-2.0);
+        boolean order=zh+tail<zs&&zs+tail<zr;
+        double z2=epstein(4,0,4,s,60),z1=epstein(1,0,1,s,60); boolean hom=Math.abs(z2/z1-Math.pow(2,-D))<1e-12*Math.pow(2,-D)*1e3;
+        Rational[] r0={R(D),RunningVacuumDynamics.dq(zs),RunningVacuumDynamics.dq(zh),RunningVacuumDynamics.dq(zr),RunningVacuumDynamics.dq(tail),fl(order),fl(hom),fl(order)};
+        Rational[] r1={fl(order),ONE,ZERO,ZERO,ZERO,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
 }

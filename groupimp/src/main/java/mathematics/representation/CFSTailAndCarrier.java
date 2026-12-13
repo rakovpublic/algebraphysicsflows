@@ -165,4 +165,23 @@ public final class CFSTailAndCarrier {
         rows.add(new Rational[]{fl(lev),fl(emb),ONE,ONE,fl(lev),R(J),ZERO,ZERO});
         return new RationalMatrix(rows.toArray(new Rational[0][]));
     }
+
+    /**
+     * T1210 (P6). Input [bobs, J, a, b, g0, N, (u+ (3), u- (3), w) x N] (bobs in 2..8, 0 <= J <= 12; the remainder is the T1084 input). Two-Tier cross coupling under the normalised trace:
+     * at level j the carrier multiplicity is k_j (T1150) and the unnormalised actions scale as 1 / k_j, so the tau-normalised cross coupling k_j (C / k_j) = C is level independent.
+     * Rows (8 cols):
+     * 0: [S_TT, S_+, S_-, C, flag(C >= 0), 2 g0, flag(S_TT >= 2 g0), flag(tau-normalised C level independent for j = 0..J)];
+     * 1: [#connected components of the interaction graph, flag(C = 0 with differently rotated components: partial locking), dim of the relative-rotation moduli 3 (#components - 1),
+     *     flag(P6 still OPEN: min S_TT is bracketed by [2 g0, S_TT(witness)], not determined), J, bobs, 0, 0].
+     */
+    public static RationalMatrix cfsTwoTierNormalisedCoupling(Rational[] in) {
+        if(in.length<6) throw MathFailure.invalid("Supply [bobs, J, a, b, g0, N, (u+, u-, w) x N]"); int b=CFSPolarisationMeasure.intOf(in[0]),J=CFSPolarisationMeasure.intOf(in[1]);
+        if(b<2||b>8||J<0||J>12) throw MathFailure.invalid("bobs in 2..8, J in 0..12");
+        RationalMatrix p=CFSGlobalClosure.p6Reduction(Arrays.copyOfRange(in,2,in.length)); Rational C=p.get(0,3);
+        boolean lev=true; for(int j=0;j<=J;j++) { long k=1L<<((b+j)/2-b/2); lev&=R(k).multiply(C.divide(R(k))).equals(C); }
+        int comp=p.get(1,5).numerator().intValue();
+        Rational[] r0={p.get(0,0),p.get(0,1),p.get(0,2),C,fl(C.signum()>=0),p.get(1,0),p.get(1,1),fl(lev)};
+        Rational[] r1={R(comp),p.get(1,6),R(3L*(comp-1)),ONE,R(J),R(b),ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

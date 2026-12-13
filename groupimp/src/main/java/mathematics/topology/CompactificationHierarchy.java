@@ -345,4 +345,120 @@ public final class CompactificationHierarchy {
         Rational[] r1={s49.get(2,1),fl(m.signum()!=0&&!descends),ONE,ZERO,ZERO,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ================================================================================================ Session 51 (T1181-T1183, T1203)
+    static final int[][] DEPS51={{},{1181},{1182},{1181},{1184},{1184},{1185},{1185},{1181},{1189},{1189},{1191},{1192},{1193},{1193,1184},{1181},{1196,1190},{1197},{1190,1196},{1198},
+        {1191},{1196,1198},{1183,1191},{1188,1202},{1197},{1196,1197,1198,1199,1200,1202,1205},{1181},{1181},{1196},{1207,1208,1209}};
+    /**
+     * T1181. Input [J, d] (passed to the Session 50 audit T1151). Session 51 audit and dependency graph T1181-T1210. Rows (8 cols):
+     * 0: [#tasks 30, #dependency edges, longest dependency chain, flag(acyclic), #root tasks, flag(direct system of truncations and inverse system of projections both recomputed
+     *     by T1151), flag(Session 50 T1158 hard-coded flag "two-term Lambda + T extremum is a maximum" confirmed by the T1188 classification for d = 4..12, Lambda > 0 > T),
+     *     flag(Session 48 slice 2 "even subgroup" is not the orientation-preserving subgroup: audit finding recomputed by T1189)];
+     * 1: [d, Session 50 nu_d / nu_D ratio (recomputed), flag(no top dimension used: the audit runs for every supplied J), 0, 0, 0, 0, 0].
+     */
+    public static RationalMatrix session51AuditDependencyGraph(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [J, d]"); RationalMatrix s50=session50AuditCertificate(in);
+        int T=DEPS51.length,edges=0,roots=0; for(int[] dd:DEPS51) { edges+=dd.length; if(dd.length==0) roots++; } int[] depth=new int[T]; boolean[] done=new boolean[T]; int finished=0;
+        for(boolean progress=true;progress;) { progress=false; for(int t=0;t<T;t++) if(!done[t]) { boolean ready=true; int best=0;
+            for(int p:DEPS51[t]) { int q=p-1181; if(q==t||!done[q]) { ready=false; break; } best=Math.max(best,depth[q]+1); }
+            if(ready) { done[t]=true; depth[t]=best; finished++; progress=true; } } }
+        int longest=0; for(int v:depth) longest=Math.max(longest,v);
+        boolean twoTerm=true; for(int d=4;d<=12;d++) { RationalMatrix c=RunningVacuumDynamics.radionQuantumClassification(new Rational[]{R(2),R(2),ONE,R(d),R(-1)}); twoTerm&=c.get(0,5).equals(ONE); }
+        boolean s48=SpatialSliceSymmetry.sliceSymmetryAudit(new Rational[]{R(2)}).get(0,7).signum()==0;
+        Rational[] r0={R(T),R(edges),R(longest),fl(finished==T),R(roots),fl(s50.get(0,1).equals(ONE)&&s50.get(0,2).equals(ONE)),fl(twoTerm),fl(s48)};
+        Rational[] r1={s50.get(1,1),s50.get(1,2),ONE,ZERO,ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1182. Input [D0, m, c_ij^k (i < j, k = 1..m)] (1 <= m <= 6, D0 >= m + 3). A Lie algebra g of fibre symmetries with structure constants in the supplied basis. Compactifying
+     * one direction at a time in the order sigma is consistent with g iff every partial span h_j = span(e_sigma1 .. e_sigmaj) is an ideal of g (the compactified directions must
+     * form a normal subalgebra at every step), i.e. a coordinate flag of ideals with one-dimensional increments (supersolvable in this basis). Rows (8 cols):
+     * 0: [D0, m, #admissible orders, m!, flag(Jacobi identity), flag(some admissible one-dimension-at-a-time order exists), #admissible orders whose first two steps commute,
+     *     flag(abelian)];
+     * 1..m (first admissible order, zeros if none): [j, sigma_j, parent dimension D0 - j + 1, slice dimension D0 - j, boundary dimension D0 - j - 1, fibre dimension 1,
+     *     effective dimension D0 - j, flag(h_j ideal)].
+     */
+    public static RationalMatrix oneDimensionalTransitionFlags(Rational[] in) {
+        if(in.length<2) throw MathFailure.invalid("Supply [D0, m, c_ij^k]"); int D0=iv(in[0],"D0"),m=iv(in[1],"m"); if(m<1||m>6||D0<m+3||D0>60) throw MathFailure.invalid("1 <= m <= 6, m + 3 <= D0 <= 60");
+        int np=m*(m-1)/2; if(in.length!=2+np*m) throw MathFailure.invalid("Supply m(m-1)/2 x m structure constants");
+        Rational[][][] c=new Rational[m][m][m]; for(Rational[][] a:c) for(Rational[] b:a) Arrays.fill(b,ZERO); int pos=2; boolean ab=true;
+        for(int i=0;i<m;i++) for(int j=i+1;j<m;j++) for(int k=0;k<m;k++) { Rational v=in[pos++]; c[i][j][k]=v; c[j][i][k]=v.negate(); ab&=v.signum()==0; }
+        boolean jac=true; for(int a=0;a<m;a++) for(int b=0;b<m;b++) for(int d=0;d<m;d++) for(int k=0;k<m;k++) { Rational s=ZERO;
+            for(int l=0;l<m;l++) s=s.add(c[b][d][l].multiply(c[a][l][k])).add(c[d][a][l].multiply(c[b][l][k])).add(c[a][b][l].multiply(c[d][l][k])); jac&=s.signum()==0; }
+        if(!jac) throw MathFailure.invalid("Structure constants violate the Jacobi identity");
+        List<int[]> perms=new ArrayList<>(); permute(new int[m],new boolean[m],0,perms); int adm=0,comm=0; int[] first=null;
+        for(int[] s:perms) { boolean ok=true; boolean[] in2=new boolean[m]; for(int j=0;j<m&&ok;j++) { in2[s[j]]=true;
+                for(int x=0;x<m&&ok;x++) for(int y=0;y<m&&ok;y++) if(in2[y]) for(int k=0;k<m;k++) if(!in2[k]&&c[x][y][k].signum()!=0) { ok=false; break; } }
+            if(ok) { adm++; if(first==null) first=s; boolean cm=m<2; if(m>=2) { cm=true; for(int k=0;k<m;k++) cm&=c[s[0]][s[1]][k].signum()==0; } if(cm) comm++; } }
+        List<Rational[]> rows=new ArrayList<>(); long mf=1; for(int i=2;i<=m;i++) mf*=i;
+        rows.add(new Rational[]{R(D0),R(m),R(adm),R(mf),fl(jac),fl(adm>0),R(comm),fl(ab)});
+        for(int j=1;j<=m;j++) rows.add(first==null?new Rational[]{R(j),ZERO,ZERO,ZERO,ZERO,ZERO,ZERO,ZERO}:new Rational[]{R(j),R(first[j-1]+1),R(D0-j+1),R(D0-j),R(D0-j-1),ONE,R(D0-j),ONE});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    static void permute(int[] a,boolean[] used,int k,List<int[]> out) { if(k==a.length) { out.add(a.clone()); return; } for(int i=0;i<a.length;i++) if(!used[i]) { used[i]=true; a[k]=i; permute(a,used,k+1,out); used[i]=false; } }
+
+    /**
+     * T1183. Input [D, G, S, A, L, k, dS_1 .. dS_k] (G, S, A, L > 0; 1 <= k <= D - 3). Kaluza-Klein invariance of the saturation trigger chi_D = 4 G_D S / A_(D-2) through k
+     * elementary steps: G_(D-j) = G_D / L^j, A_(D-2-j) = A / L^j (one fibre of length L per step), S_j = S - sum_(i <= j) dS_i (entropy released at step i). Rows (8 cols):
+     * 0: [D, chi_D, flag(length dimensions [G] = [A] = D - 2 - j at every level: chi dimensionless), flag(chi_(D-j) = chi_D S_j / S for every j: chi is KK-invariant up to the entropy
+     *     release), flag(a step with dS = 0 leaves chi unchanged: a saturated parent re-triggers immediately), k, chi after k steps, flag(chi_D = 1 and all dS > 0 => every child is
+     *     strictly sub-saturated)];
+     * 1..k: [j, D - j, G_(D-j), A_(D-2-j), S_j, chi_(D-j), flag(chi_(D-j) >= 1: re-triggered), 0].
+     */
+    public static RationalMatrix triggerKKInvariance(Rational[] in) {
+        if(in.length<6) throw MathFailure.invalid("Supply [D, G, S, A, L, k, dS_1..dS_k]"); int D=iv(in[0],"D"),k=iv(in[5],"k"); if(D<4||D>60||k<1||k>D-3||in.length!=6+k) throw MathFailure.invalid("4 <= D <= 60, 1 <= k <= D - 3, k entropy releases");
+        Rational G=in[1],S=in[2],A=in[3],L=in[4]; if(G.signum()<=0||S.signum()<=0||A.signum()<=0||L.signum()<=0) throw MathFailure.invalid("G, S, A, L > 0");
+        Rational chi=R(4).multiply(G).multiply(S).divide(A); boolean inv=true,zero=true,strict=true; List<Rational[]> rows=new ArrayList<>(); Rational Sj=S,Gj=G,Aj=A,chij=chi;
+        for(int j=1;j<=k;j++) { Rational dS=in[5+j]; if(dS.signum()<0||dS.compareTo(Sj)>=0) throw MathFailure.invalid("0 <= dS_j < S_(j-1)"); Rational prev=chij;
+            Sj=Sj.subtract(dS); Gj=Gj.divide(L); Aj=Aj.divide(L); chij=R(4).multiply(Gj).multiply(Sj).divide(Aj);
+            inv&=chij.equals(chi.multiply(Sj).divide(S)); if(dS.signum()==0) zero&=chij.equals(prev); if(dS.signum()>0) strict&=chij.compareTo(prev)<0;
+            rows.add(new Rational[]{R(j),R(D-j),Gj,Aj,Sj,chij,fl(chij.compareTo(ONE)>=0),ZERO}); }
+        rows.add(0,new Rational[]{R(D),chi,ONE,fl(inv),fl(zero),R(k),chij,fl(strict)});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+
+    // ---- T1203 crystal-modified local trigger cascade
+    static final class Casc { int r; int[][] nb; int[] need0; int rule,floor,top;
+        int lv(long s,int t) { return (int)((s>>>(5*t))&3); } int ev(long s,int t) { return (int)((s>>>(5*t+2))&3); } int df(long s,int t) { return (int)((s>>>(5*t+4))&1); }
+        long set(long s,int t,int l,int e,int d) { long m=31L<<(5*t); return (s&~m)|(((long)l|((long)e<<2)|((long)d<<4))<<(5*t)); }
+        int need(long s,int t) { return rule>=2?1+df(s,t):1; }
+        boolean enabled(long s,int t) { int l=lv(s,t); if(l==0||ev(s,t)<need(s,t)) return false; for(int u:nb[t]) if(lv(s,u)>l) return false; return true; }
+        long fire(long s,int t) { int nd=need(s,t); s=set(s,t,lv(s,t)-1,ev(s,t)-nd,df(s,t)); for(int u:nb[t]) { if(rule==1) s=set(s,u,lv(s,u),0,df(s,u)); if(rule==3) s=set(s,u,lv(s,u),ev(s,u),1); } return s; } }
+    /**
+     * T1203. Input [code, rule, D0, Dfloor, seed] (code 0 = boundary of the 4-simplex, 1 = sphere(1), 2 = sphere(2), 7 = join C_3 * C_3; rule 0 local, 1 quench, 2 crystal-modified
+     * (a region containing a vertex of non-modal degree needs 1 + delta events), 3 order-propagating (firing marks the neighbours as ordered); 1 <= D0 - Dfloor <= 3, Dfloor >= 3).
+     * Regions = tetrahedra of the slice, adjacent when they share a triangle; each firing is one elementary step D -> D - 1 of that region, allowed when the region holds the
+     * events it needs and no neighbour is at a higher dimension (asynchronous hard core: neighbours differ by at most one step). The full state graph is explored. Rows (8 cols):
+     * 0: [code, rule, #regions, #defect regions, #reachable states, #terminal states, flag(confluent: unique terminal), flag(every pair of simultaneously enabled firings commutes)];
+     * 1: [min total firings over terminals, max total firings, flag(every terminal is level: all regions at one dimension), #regions at Dfloor in the first terminal,
+     *     flag(terminal set differs from rule 0 on the same data), D0, Dfloor, seed].
+     */
+    public static RationalMatrix crystalTriggerCascade(Rational[] in) {
+        if(in.length!=5) throw MathFailure.invalid("Supply [code, rule, D0, Dfloor, seed]"); int code=iv(in[0],"code"),rule=iv(in[1],"rule"),D0=iv(in[2],"D0"),Df=iv(in[3],"Dfloor"),seed=iv(in[4],"seed");
+        if(!(code==0||code==1||code==2||code==7)||rule<0||rule>3||Df<3||D0-Df<1||D0-Df>3||seed<0||seed>1000) throw MathFailure.invalid("code in {0,1,2,7}, rule 0..3, Dfloor >= 3, 1 <= D0 - Dfloor <= 3, seed 0..1000");
+        List<int[]> tets=SpatialSliceSymmetry.family(code,3,3); int r=tets.size(); if(r>12) throw MathFailure.invalid("At most 12 regions");
+        int nv=0; for(int[] t:tets) for(int v:t) nv=Math.max(nv,v+1); int[] deg=new int[nv]; for(int[] t:tets) for(int v:t) deg[v]++;
+        Map<Integer,Integer> cnt=new HashMap<>(); for(int d:deg) cnt.merge(d,1,Integer::sum); int mode=0,best=-1; for(Map.Entry<Integer,Integer> e:cnt.entrySet()) if(e.getValue()>best||(e.getValue()==best&&e.getKey()<mode)) { best=e.getValue(); mode=e.getKey(); }
+        int[][] nb=new int[r][]; for(int a=0;a<r;a++) { List<Integer> l=new ArrayList<>(); for(int b=0;b<r;b++) if(a!=b) { int sh=0; for(int x:tets.get(a)) for(int y:tets.get(b)) if(x==y) sh++; if(sh==3) l.add(b); } nb[a]=l.stream().mapToInt(Integer::intValue).toArray(); }
+        int defects=0; long s0=0; Casc c=new Casc(); c.r=r; c.nb=nb; c.rule=rule; c.floor=Df; c.top=D0;
+        for(int t=0;t<r;t++) { boolean d=false; for(int v:tets.get(t)) d|=deg[v]!=mode; if(d) defects++; int e=1+(int)(((long)seed*(t+1)*7+t)%3); s0=c.set(s0,t,D0-Df,e,d?1:0); }
+        long[] res=explore(c,s0);
+        Casc c0=new Casc(); c0.r=r; c0.nb=nb; c0.rule=0; c0.floor=Df; c0.top=D0; long[] res0=rule==0?res:explore(c0,s0);
+        Set<Long> t1=terms(c,s0),t0=rule==0?t1:terms(c0,s0); Set<Long> lv1=new HashSet<>(),lv0=new HashSet<>(); for(long s:t1) lv1.add(levels(c,s)); for(long s:t0) lv0.add(levels(c0,s));
+        Rational[] r0={R(code),R(rule),R(r),R(defects),R(res[0]),R(res[1]),fl(res[1]==1),fl(res[2]==1)};
+        Rational[] r1={R(res[3]),R(res[4]),fl(res[5]==1),R(res[6]),fl(!lv1.equals(lv0)),R(D0),R(Df),R(seed)};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    static long levels(Casc c,long s) { long m=0; for(int t=0;t<c.r;t++) m|=((long)c.lv(s,t))<<(2*t); return m; }
+    static Set<Long> terms(Casc c,long s0) { Set<Long> seen=new HashSet<>(),out=new HashSet<>(); Deque<Long> st=new ArrayDeque<>(); st.push(s0); seen.add(s0);
+        while(!st.isEmpty()) { long s=st.pop(); boolean any=false; for(int t=0;t<c.r;t++) if(c.enabled(s,t)) { any=true; long n=c.fire(s,t); if(seen.add(n)) { if(seen.size()>2000000) throw MathFailure.undefined("State space exceeds 2e6"); st.push(n); } } if(!any) out.add(s); } return out; }
+    /** [#states, #terminals, commute flag, min firings, max firings, level flag, #regions at floor in first terminal]. */
+    static long[] explore(Casc c,long s0) { Set<Long> seen=new HashSet<>(); Deque<Long> st=new ArrayDeque<>(); st.push(s0); seen.add(s0); long terms=0,minF=Long.MAX_VALUE,maxF=0; boolean comm=true,level=true; long firstFloor=-1;
+        while(!st.isEmpty()) { long s=st.pop(); List<Integer> en=new ArrayList<>(); for(int t=0;t<c.r;t++) if(c.enabled(s,t)) en.add(t);
+            for(int a=0;a<en.size();a++) for(int b=a+1;b<en.size();b++) { int x=en.get(a),y=en.get(b); long sx=c.fire(s,x),sy=c.fire(s,y); if(!c.enabled(sx,y)||!c.enabled(sy,x)||c.fire(sx,y)!=c.fire(sy,x)) comm=false; }
+            for(int t:en) { long n=c.fire(s,t); if(seen.add(n)) { if(seen.size()>2000000) throw MathFailure.undefined("State space exceeds 2e6"); st.push(n); } }
+            if(en.isEmpty()) { terms++; long f=0; int l0=c.lv(s,0); boolean lev=true; int floor=0; for(int t=0;t<c.r;t++) { f+=(c.top-c.floor)-c.lv(s,t); lev&=c.lv(s,t)==l0; if(c.lv(s,t)==0) floor++; }
+                minF=Math.min(minF,f); maxF=Math.max(maxF,f); level&=lev; if(firstFloor<0) firstFloor=floor; } }
+        return new long[]{seen.size(),terms,comm?1:0,minF,maxF,level?1:0,firstFloor}; }
 }

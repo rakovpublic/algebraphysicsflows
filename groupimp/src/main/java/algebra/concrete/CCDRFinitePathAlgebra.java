@@ -713,6 +713,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("cst-patch-overlap-compatibility",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.IndependentPathsSession49.patchOverlapCertificate(s45Array(v,-1,"Supply a permutation")));
         unary("cfs-uniform-gamma-tail",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.representation.CFSTailAndCarrier.uniformTailCertificate(s45Array(v,1,"Supply [L0]")));
         unary("cfs-renormalised-carrier",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.representation.CFSTailAndCarrier.renormalisedCarrierCertificate(s45Array(v,4,"Supply [S, T, b, J]")));
+        CCDRFinitePathSession51Operations.register(this,math);
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);
@@ -726,7 +727,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         law("Finite causal-set Mobius matrices invert their own order zeta matrices; CFS variations differentiate the actual n=1 action on smooth spectral branches.");
     }
     /** Session 45: the entries of a finite vector (length checked when len >= 0). */
-    private static mathematics.numbers.Rational[] s45Array(mathematics.linear.RationalVector v,int len,String msg) {
+    static mathematics.numbers.Rational[] s45Array(mathematics.linear.RationalVector v,int len,String msg) {
         if(len>=0&&v.dimension()!=len) throw mathematics.core.MathFailure.invalid(msg); mathematics.numbers.Rational[] a=new mathematics.numbers.Rational[v.dimension()]; for(int i=0;i<a.length;i++) a[i]=v.get(i); return a; }
     private static int task114Int(Rational x) {
         if(!x.denominator().equals(java.math.BigInteger.ONE)) throw mathematics.core.MathFailure.invalid("Integer entry required");

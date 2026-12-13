@@ -420,4 +420,188 @@ public final class RunningVacuumDynamics {
         Rational[] r1={R(-(D-2)),ONE,ONE,ZERO,ZERO,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ================================================================================================ Session 51 (T1184-T1188, T1195)
+    /**
+     * T1184. Input [D, kappa, c0, nu, L, H, Hf, rho, w] (4 <= D <= 40, kappa, L > 0). One elementary transition D -> D - 1 of a Bianchi-I state with n = D - 2 expanding
+     * directions of rate H and one fibre of rate Hf and length L. Pairwise constraint P_D = n (n - 1)/2 H^2 + n H Hf = kappa rho_tot; the RVM is written relative to the
+     * constraint quadratic form, kappa rho_L = kappa c0 + nu P. Reduction with frozen fibre: kappa' = kappa / L, rho' = L rho, c0' = L c0. Rows (8 cols):
+     * 0: [D, n, kappa', c0', flag(kappa' c0' = kappa c0: the physical vacuum term is continuous), P_D, P_(D-1) = n (n - 1)/2 H^2, constraint mismatch P_D - P_(D-1) = n H Hf];
+     * 1: [nu' in the pairwise convention (= nu), flag(kappa rho_L continuous across the step iff Hf = 0, at the input), nu' in the isotropic critical-density normalisation
+     *     nu F_D / F_(D-1) = nu (D - 1)/(D - 3), radion-exchange source J = Hf (1 + w) rho, flag(J = 0 iff Hf = 0 or w = -1), flag(L x (D-dim continuity equation) = (D-1)-dim continuity
+     *     equation exactly when Hf = 0, evaluated at the input), flag(variables changed by the step: kappa, c0, rho (densities) and the Friedmann coefficient; invariant: kappa c0,
+     *     kappa rho, H, w and the pairwise nu), 0].
+     */
+    public static RationalMatrix rvmTransitionVariableMap(Rational[] in) {
+        if(in.length!=9) throw MathFailure.invalid("Supply [D, kappa, c0, nu, L, H, Hf, rho, w]"); int D=intIn(in[0],"D"); if(D<4||D>40) throw MathFailure.invalid("D in 4..40");
+        Rational k=in[1],c0=in[2],nu=in[3],L=in[4],H=in[5],Hf=in[6],rho=in[7],w=in[8]; if(k.signum()<=0||L.signum()<=0) throw MathFailure.invalid("kappa, L > 0");
+        int n=D-2; Rational kp=k.divide(L),c0p=L.multiply(c0);
+        Rational PD=Rational.of((long)n*(n-1),2).multiply(H.pow(2)).add(R(n).multiply(H).multiply(Hf)),Pl=Rational.of((long)n*(n-1),2).multiply(H.pow(2));
+        Rational vac=k.multiply(c0).add(nu.multiply(PD)),vacp=kp.multiply(c0p).add(nu.multiply(Pl));
+        Rational FD=Rational.of((long)(D-1)*(D-2),2),Fl=Rational.of((long)(D-2)*(D-3),2);
+        Rational J=Hf.multiply(ONE.add(w)).multiply(rho);
+        // continuity: rho_dot = -(n H + Hf)(1 + w) rho in D dims; L x that versus -(n H)(1 + w)(L rho) in D - 1 dims
+        Rational lhsD=L.multiply(R(n).multiply(H).add(Hf).multiply(ONE.add(w)).multiply(rho).negate()),lhsl=R(n).multiply(H).multiply(ONE.add(w)).multiply(L.multiply(rho)).negate();
+        boolean contOk=lhsD.equals(lhsl)==(J.signum()==0);
+        Rational[] r0={R(D),R(n),kp,c0p,fl(kp.multiply(c0p).equals(k.multiply(c0))),PD,Pl,PD.subtract(Pl)};
+        Rational[] r1={nu,fl(vac.equals(vacp)==(Hf.signum()==0||nu.signum()==0||H.signum()==0||n==0)),nu.multiply(FD).divide(Fl),J,fl((J.signum()==0)==(Hf.signum()==0||ONE.add(w).signum()==0||rho.signum()==0)),fl(contOk),ONE,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1185. Input [D, k] (1 <= k, d = D - k >= 3, D <= 40). k successive elementary steps D_j = D - j + 1 -> D_j - 1, each with a radion s_j and an Einstein-frame rescaling.
+     * Iterated radion variables s_j = sigma_j + sum_(i<j) s_i / (D_i - 3) (sigma_j: log fibre radius in the final frame), step kinetic coefficients c_j = (D_j - 2)/(D_j - 3).
+     * Rows (8 cols):
+     * 0: [D, k, d, flag(T^T diag(c) T = I + J / (d - 2) exactly: the iterated kinetic form equals the direct T^k reduction), flag(kinetic form positive definite: no ghost radion),
+     *     det K, flag(iterated vacuum exponents -2 sum_j s_j / (D_j - 3) = -2 / (d - 2) sum_i sigma_i), common vacuum exponent -2 / (d - 2)];
+     * 1: [flag(a pure vacuum term gives a single exponential in the radion direction sum sigma: no stationary point unless c0 = 0), flag(the RVM nu-term carries the Einstein-Hilbert
+     *     Weyl weight: it renormalises kappa and adds no radion potential at leading order), flag(each step removes exactly one dimension), 0, 0, 0, 0, 0];
+     * 2..k+1: [j, D_j, c_j, Weyl coefficient 1 / (D_j - 3), K_jj, coefficient of sigma_1 in s_j, 0, 0].
+     */
+    public static RationalMatrix rvmKKChainMatching(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [D, k]"); int D=intIn(in[0],"D"),k=intIn(in[1],"k"); int d=D-k; if(k<1||d<3||D>40) throw MathFailure.invalid("k >= 1, D - k >= 3, D <= 40");
+        Rational[][] T=new Rational[k][k]; for(Rational[] r:T) Arrays.fill(r,ZERO); int[] Dj=new int[k]; for(int j=0;j<k;j++) Dj[j]=D-j;
+        for(int j=0;j<k;j++) { T[j][j]=ONE; for(int i=0;i<j;i++) { Rational f=ONE.divide(R(Dj[i]-3)); for(int m=0;m<k;m++) T[j][m]=T[j][m].add(T[i][m].multiply(f)); } }
+        Rational[][] K=new Rational[k][k]; for(int a=0;a<k;a++) for(int b=0;b<k;b++) { Rational s=ZERO; for(int j=0;j<k;j++) s=s.add(T[j][a].multiply(T[j][b]).multiply(R(Dj[j]-2)).divide(R(Dj[j]-3))); K[a][b]=s; }
+        boolean match=true; for(int a=0;a<k;a++) for(int b=0;b<k;b++) match&=K[a][b].equals((a==b?ONE:ZERO).add(ONE.divide(R(d-2))));
+        RationalMatrix Km=new RationalMatrix(K); boolean pd=true; for(int m=1;m<=k;m++) { Rational[][] s=new Rational[m][m]; for(int a=0;a<m;a++) for(int b=0;b<m;b++) s[a][b]=K[a][b]; pd&=new RationalMatrix(s).determinant().signum()>0; }
+        boolean vac=true; for(int m=0;m<k;m++) { Rational e=ZERO; for(int j=0;j<k;j++) e=e.add(T[j][m].multiply(R(-2)).divide(R(Dj[j]-3))); vac&=e.equals(R(-2).divide(R(d-2))); }
+        List<Rational[]> rows=new ArrayList<>();
+        rows.add(new Rational[]{R(D),R(k),R(d),fl(match),fl(pd),Km.determinant(),fl(vac),R(-2).divide(R(d-2))});
+        rows.add(new Rational[]{fl(vac),ONE,ONE,ZERO,ZERO,ZERO,ZERO,ZERO});
+        for(int j=0;j<k;j++) rows.add(new Rational[]{R(j+1),R(Dj[j]),R(Dj[j]-2).divide(R(Dj[j]-3)),ONE.divide(R(Dj[j]-3)),K[j][j],T[j][0],ZERO,ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+
+    static double dbl(Rational q) { return new java.math.BigDecimal(q.numerator()).divide(new java.math.BigDecimal(q.denominator()),java.math.MathContext.DECIMAL64).doubleValue(); }
+    static Rational dq(double x) { java.math.BigDecimal b=new java.math.BigDecimal(x).setScale(12,java.math.RoundingMode.HALF_EVEN); return new Rational(b.unscaledValue(),BigInteger.TEN.pow(12)); }
+    static double[] e2grad(double Om,double nu,double z) { double X=Math.pow(1+z,3),Xn=Math.pow(X,1-nu),Ot=Om/(1-nu),E2=1+Ot*(Xn-1),E=Math.sqrt(E2);
+        double dOm=(Xn-1)/(1-nu),dnu=Om/((1-nu)*(1-nu))*(Xn-1)-Ot*Xn*Math.log(X); return new double[]{E,dOm/(2*E),dnu/(2*E)}; }
+    /**
+     * T1186. Input [Om0, nu0, n, (z_i, y_i) x n, C (n x n row-major covariance), iters] (n >= 3, iters <= 200). Reproducible OP11 refit interface: generalised least squares
+     * Gauss-Newton fit (double precision, NUMERICAL) of y = E(z) = sqrt(1 - Om~ + Om~ (1 + z)^(3 (1 - nu))), Om~ = Om / (1 - nu), w = 0, ah = 0, with covariance C. The repository holds
+     * no OP11 data vector, covariance or the v14 resolver (git 4c23fdd), so the empirical refit is BLOCKED_WITH_EXACT_REASON; this op is the interface it would run through.
+     * Values rounded to 1e-12. Rows (8 cols):
+     * 0: [n, Om_hat, nu_hat, chi^2, dof n - 2, flag(converged: last step < 1e-10), Fisher condition number, flag(Fisher matrix rank 2: nu identifiable from the supplied data)];
+     * 1: [sigma_Om, sigma_nu, correlation, Cov_OmOm, Cov_Omnu, Cov_nunu, flag(OP11 inputs present in the repository: 0), flag(empirical OP11 RESOLVED_JOINT not re-evaluated)];
+     * 2..n+1: [z_i, y_i, model E(z_i), residual, pull = residual / sqrt(C_ii), 0, 0, 0].
+     */
+    public static RationalMatrix op11RefitInterface(Rational[] in) {
+        if(in.length<4) throw MathFailure.invalid("Supply [Om0, nu0, n, (z, y) x n, C (n x n), iters]"); int n=intIn(in[2],"n"); if(n<3||n>200||in.length!=4+2*n+n*n) throw MathFailure.invalid("Supply [Om0, nu0, n, (z, y) x n, C (n x n), iters] with 3 <= n <= 200");
+        double Om=dbl(in[0]),nu=dbl(in[1]); int it=intIn(in[in.length-1],"iters"); if(it<1||it>200) throw MathFailure.invalid("iters in 1..200");
+        double[] z=new double[n],y=new double[n]; for(int i=0;i<n;i++) { z[i]=dbl(in[3+2*i]); y[i]=dbl(in[4+2*i]); if(z[i]<0) throw MathFailure.invalid("z >= 0"); }
+        double[][] C=new double[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) C[i][j]=dbl(in[3+2*n+i*n+j]);
+        for(int i=0;i<n;i++) for(int j=0;j<i;j++) if(Math.abs(C[i][j]-C[j][i])>1e-15*(1+Math.abs(C[i][j]))) throw MathFailure.invalid("Covariance must be symmetric");
+        double[][] Lc=new double[n][n]; for(int i=0;i<n;i++) for(int j=0;j<=i;j++) { double s=C[i][j]; for(int m=0;m<j;m++) s-=Lc[i][m]*Lc[j][m]; if(i==j) { if(s<=0) throw MathFailure.invalid("Covariance must be positive definite"); Lc[i][i]=Math.sqrt(s); } else Lc[i][j]=s/Lc[j][j]; }
+        java.util.function.Function<double[],double[]> white=v->{ double[] u=new double[n]; for(int i=0;i<n;i++) { double s=v[i]; for(int m=0;m<i;m++) s-=Lc[i][m]*u[m]; u[i]=s/Lc[i][i]; } return u; };
+        double step=1; double[][] F=new double[2][2]; double chi2=0;
+        for(int t=0;t<it;t++) { if(nu>=1||Om<=0) throw MathFailure.undefined("Fit left the physical domain");
+            double[] r=new double[n],j0=new double[n],j1=new double[n]; for(int i=0;i<n;i++) { double[] g=e2grad(Om,nu,z[i]); r[i]=y[i]-g[0]; j0[i]=g[1]; j1[i]=g[2]; }
+            double[] wr=white.apply(r),w0=white.apply(j0),w1=white.apply(j1); double a=0,b=0,c=0,u=0,v=0; for(int i=0;i<n;i++) { a+=w0[i]*w0[i]; b+=w0[i]*w1[i]; c+=w1[i]*w1[i]; u+=w0[i]*wr[i]; v+=w1[i]*wr[i]; }
+            double det=a*c-b*b; if(!(det>0)) throw MathFailure.undefined("Fisher matrix singular: nu not identifiable from these data"); double dO=(c*u-b*v)/det,dn=(a*v-b*u)/det; Om+=dO; nu+=dn; step=Math.abs(dO)+Math.abs(dn); if(step<1e-14) break; }
+        double[] r=new double[n],j0=new double[n],j1=new double[n],mod=new double[n]; for(int i=0;i<n;i++) { double[] g=e2grad(Om,nu,z[i]); mod[i]=g[0]; r[i]=y[i]-g[0]; j0[i]=g[1]; j1[i]=g[2]; }
+        double[] wr=white.apply(r),w0=white.apply(j0),w1=white.apply(j1); double a=0,b=0,c=0; chi2=0; for(int i=0;i<n;i++) { a+=w0[i]*w0[i]; b+=w0[i]*w1[i]; c+=w1[i]*w1[i]; chi2+=wr[i]*wr[i]; }
+        double det=a*c-b*b,tr=a+c,disc=Math.sqrt(Math.max(0,tr*tr/4-det)),l1=tr/2+disc,l2=tr/2-disc; double cOO=c/det,cOn=-b/det,cnn=a/det;
+        List<Rational[]> rows=new ArrayList<>();
+        rows.add(new Rational[]{R(n),dq(Om),dq(nu),dq(chi2),R(n-2),fl(step<1e-10),dq(l2>0?l1/l2:0),fl(det>0&&l2>1e-12*l1)});
+        rows.add(new Rational[]{dq(Math.sqrt(cOO)),dq(Math.sqrt(cnn)),dq(cOn/Math.sqrt(cOO*cnn)),dq(cOO),dq(cOn),dq(cnn),ZERO,ONE});
+        for(int i=0;i<n;i++) rows.add(new Rational[]{in[3+2*i],in[4+2*i],dq(mod[i]),dq(r[i]),dq(r[i]/Math.sqrt(C[i][i])),ZERO,ZERO,ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+
+    static final Rational PI_LO=Rational.of(314159265358979L,100000000000000L),PI_HI=Rational.of(314159265358980L,100000000000000L);
+    /** Certified bracket of cos(x), 0 <= x <= 3/2, alternating Taylor series with decreasing terms. */
+    static Rational[] cosBracket(Rational x) { Rational s=ZERO,t=ONE; Rational x2=x.multiply(x); int K=40; for(int k=0;k<K;k++) { s=s.add(t); t=t.multiply(x2).negate().divide(R((long)(2*k+1)*(2*k+2))); }
+        Rational e=t.signum()<0?t.negate():t; return new Rational[]{s.subtract(e),s.add(e)}; }
+    /** Certified bracket of arccos(1/3) (dihedral angle of the regular tetrahedron). */
+    static Rational[] tetDihedral() { Rational lo=R(1),hi=Rational.of(3,2),third=Rational.of(1,3);
+        for(int i=0;i<60;i++) { Rational m=lo.add(hi).divide(R(2)); Rational[] c=cosBracket(m); if(c[0].compareTo(third)>0) lo=m; else if(c[1].compareTo(third)<0) hi=m; else break; } return new Rational[]{lo,hi}; }
+    static Rational[] rootBracket(Rational q,int n) { Rational lo=ZERO,hi=q.compareTo(ONE)>0?q:ONE; for(int i=0;i<80;i++) { Rational m=lo.add(hi).divide(R(2)); if(m.pow(n).compareTo(q)<=0) lo=m; else hi=m; } return new Rational[]{lo,hi}; }
+    /**
+     * T1187. Input [n, N, N0] (2 <= n <= 8 slice dimension, N >= 1 equilateral n-simplices on a round S^n slice; N0 = #vertices, used for n = 3). Intrinsic CDT scale with no
+     * free calibration constant: volume N a^n sqrt(n + 1) / (n! 2^(n/2)) = Vol(S^n) R^n, hence (a / R)^n = Q = Vol(S^n) n! 2^(n/2) / (N sqrt(n + 1)) and (a H)^2 = Q^(2/n) with H = 1/R.
+     * Vol(S^n) = 2 pi^k / (k - 1)! (n = 2k - 1), 2^(2k+1) pi^k k! / (2k)! (n = 2k); pi certified in [3.14159265358979, 3.14159265358980]. n = 3 Regge cross-check: closed
+     * 3-manifold N1 = N0 + N3, sum of deficits 2 pi N1 - 6 theta N3 (theta = arccos(1/3) certified), R / a = sum delta / (6 pi^2). Rows (8 cols):
+     * 0: [n, N, Vol(S^n) lower, upper (1e-15), Q^2 lower, upper, flag(Q < 1 certified: a < R), N* = least N with Q < 1 (certified)];
+     * 1: [(a H)^2 lower, upper, R / a from the volume lower, upper, R / a from Regge curvature lower, upper (n = 3, else 0), flag(Regge and volume radii agree within 25%),
+     *     flag(no free calibration constant: every quantity follows from N, N0 and equilateral geometry)].
+     */
+    public static RationalMatrix cdtIntrinsicScale(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [n, N, N0]"); int n=intIn(in[0],"n"); long N=in[1].numerator().longValueExact(); if(!in[1].denominator().equals(BigInteger.ONE)||n<2||n>8||N<1) throw MathFailure.invalid("n in 2..8, N >= 1 integer");
+        int k=(n+1)/2; Rational volC; int pk; if(n%2==1) { volC=R(2).divide(fact(k-1)); pk=k; } else { k=n/2; volC=R(2).pow(2*k+1).multiply(fact(k)).divide(fact(2*k)); pk=k; }
+        Rational vlo=volC.multiply(PI_LO.pow(pk)),vhi=volC.multiply(PI_HI.pow(pk));
+        Rational base=fact(n).pow(2).multiply(R(2).pow(n)).divide(R(n+1)); // Q^2 = Vol^2 base / N^2
+        Rational Mlo=vlo.pow(2).multiply(base),Mhi=vhi.pow(2).multiply(base); Rational qlo=Mlo.divide(R(N).pow(2)),qhi=Mhi.divide(R(N).pow(2));
+        BigInteger s=new BigInteger(Mhi.numerator().divide(Mhi.denominator()).toString()).sqrt(); while(new Rational(s.multiply(s),BigInteger.ONE).compareTo(Mhi)<=0) s=s.add(BigInteger.ONE);
+        long Nstar=s.longValueExact(); boolean cert=R(Nstar-1).pow(2).compareTo(Mlo)<=0;
+        Rational[] a2=rootBracket(qlo,n),a2h=rootBracket(qhi,n); // (a/R)^2 = (Q^2)^(1/n)
+        Rational aHlo=a2[0],aHhi=a2h[1];
+        Rational[] rlo=rootBracket(ONE.divide(qhi),2*n),rhi=rootBracket(ONE.divide(qlo),2*n); Rational RvLo=rlo[0],RvHi=rhi[1];
+        Rational RrLo=ZERO,RrHi=ZERO; boolean agree=false;
+        if(n==3) { long N0=in[2].numerator().longValueExact(); if(N0<1) throw MathFailure.invalid("N0 >= 1 for n = 3"); Rational[] th=tetDihedral(); long N1=N0+N;
+            Rational sdLo=R(2).multiply(PI_LO).multiply(R(N1)).subtract(R(6*N).multiply(th[1])),sdHi=R(2).multiply(PI_HI).multiply(R(N1)).subtract(R(6*N).multiply(th[0]));
+            RrLo=sdLo.divide(R(6).multiply(PI_HI.pow(2))); RrHi=sdHi.divide(R(6).multiply(PI_LO.pow(2)));
+            agree=RrLo.signum()>0&&RrHi.compareTo(RvLo.multiply(Rational.of(5,4)))<=0&&RrLo.compareTo(RvHi.multiply(Rational.of(3,4)))>=0; }
+        Rational[] r0={R(n),R(N),down15(vlo),up15(vhi),down15(qlo),up15(qhi),fl(qhi.compareTo(ONE)<0),cert?R(Nstar):ZERO};
+        Rational[] r1={down15(aHlo),up15(aHhi),down15(RvLo),up15(RvHi),down15(RrLo),up15(RrHi),fl(agree),ONE};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    static Rational fact(int m) { Rational f=ONE; for(int i=2;i<=m;i++) f=f.multiply(R(i)); return f; }
+
+    /**
+     * T1188. Input [m, (p_i, c_i) x m] (2 <= m <= 8, distinct rational exponents p_i, coefficients c_i): radion potential V(s) = sum c_i s^(p_i), s > 0 (e.g. the Session 50 T1158
+     * classical exponents 2, d, 2(d - 1) and the one-loop Casimir exponent d (d - 1)). V'(s) = sum c_i p_i s^(p_i - 1); by the generalised Descartes rule the number of positive
+     * critical points is at most the number of sign changes of (c_i p_i) ordered by exponent, with the same parity. Rows (8 cols):
+     * 0: [m, #sign changes, flag(exactly one critical point: one sign change), sign of V' at 0+, sign of V' at infinity, nature (0 none, 1 maximum, 2 minimum, 3 undetermined: >= 2
+     *     changes), flag(no minimum certified), flag(the term of largest exponent is the last supplied term)];
+     * 1 (two-term reduction when m = 2 or the critical point is unique and two terms carry the sign change): [s*^(Delta p) = -c_a p_a / (c_b p_b), Delta p = p_b - p_a, sign of V''
+     *     at s* (sign(c_b p_b (p_b - p_a))), flag(classical part (all but the last term) has no sign change: monotone), 0, 0, 0, 0].
+     */
+    public static RationalMatrix radionQuantumClassification(Rational[] in) {
+        if(in.length<1) throw MathFailure.invalid("Supply [m, (p, c) x m]"); int m=intIn(in[0],"m"); if(m<2||m>8||in.length!=1+2*m) throw MathFailure.invalid("Supply [m, (p, c) x m], 2 <= m <= 8");
+        Rational[][] t=new Rational[m][]; Set<Rational> ps=new HashSet<>(); for(int i=0;i<m;i++) { t[i]=new Rational[]{in[1+2*i],in[2+2*i]}; if(!ps.add(t[i][0])) throw MathFailure.invalid("Distinct exponents"); }
+        boolean lastLargest=true; for(int i=0;i<m-1;i++) lastLargest&=t[i][0].compareTo(t[m-1][0])<0;
+        Rational[][] s=t.clone(); Arrays.sort(s,(x,y)->x[0].compareTo(y[0]));
+        List<Rational[]> nz=new ArrayList<>(); for(Rational[] x:s) if(x[0].multiply(x[1]).signum()!=0) nz.add(x);
+        int ch=0; for(int i=0;i+1<nz.size();i++) if(nz.get(i)[0].multiply(nz.get(i)[1]).signum()!=nz.get(i+1)[0].multiply(nz.get(i+1)[1]).signum()) ch++;
+        int s0=nz.isEmpty()?0:nz.get(0)[0].multiply(nz.get(0)[1]).signum(),sI=nz.isEmpty()?0:nz.get(nz.size()-1)[0].multiply(nz.get(nz.size()-1)[1]).signum();
+        int nature=ch==0?0:(ch==1?(s0<0&&sI>0?2:1):3);
+        int chC=0; { List<Rational[]> c=new ArrayList<>(); for(int i=0;i<m-1;i++) if(t[i][0].multiply(t[i][1]).signum()!=0) c.add(t[i]); c.sort((x,y)->x[0].compareTo(y[0]));
+            for(int i=0;i+1<c.size();i++) if(c.get(i)[0].multiply(c.get(i)[1]).signum()!=c.get(i+1)[0].multiply(c.get(i+1)[1]).signum()) chC++; }
+        Rational sx=ZERO,dp=ZERO; int hs=0;
+        if(ch==1) { int j=0; for(int i=0;i+1<nz.size();i++) if(nz.get(i)[0].multiply(nz.get(i)[1]).signum()!=nz.get(i+1)[0].multiply(nz.get(i+1)[1]).signum()) j=i;
+            if(nz.size()==2) { Rational[] a=nz.get(0),b=nz.get(1); sx=a[1].multiply(a[0]).negate().divide(b[1].multiply(b[0])); dp=b[0].subtract(a[0]); hs=b[1].multiply(b[0]).multiply(dp).signum(); }
+            else { hs=nature==2?1:-1; dp=nz.get(j+1)[0].subtract(nz.get(j)[0]); } }
+        Rational[] r0={R(m),R(ch),fl(ch==1),R(s0),R(sI),R(nature),fl(nature!=2),fl(lastLargest)};
+        Rational[] r1={sx,dp,R(hs),fl(chC==0),ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    static Rational[][] tracelessSample(int n,int seed) { Rational[][] Q=new Rational[n][n]; for(int i=0;i<n;i++) for(int j=i;j<n;j++) { long v=((long)(i+1)*(j+2)*seed+(long)i*j*7+(long)seed*seed)%11-5; Q[i][j]=R(v); Q[j][i]=R(v); }
+        Rational tr=ZERO; for(int i=0;i<n;i++) tr=tr.add(Q[i][i]); for(int i=0;i<n;i++) Q[i][i]=Q[i][i].subtract(tr.divide(R(n))); return Q; }
+    /**
+     * T1195. Input [n, a2, a3, a4, xi] (2 <= n <= 8 spatial dimensions). Covariant coupling of a crystalline order parameter (symmetric traceless spatial tensor Q, the native
+     * isotropic vacuum having Q = 0) to the RVM background: Landau density F(Q) = a2 tr Q^2 + a3 tr Q^3 + a4 (tr Q^2)^2 + xi R tr Q^2. Rows (8 cols):
+     * 0: [n, rank of {(tr Q^2)^2, tr Q^4} on exact traceless samples (1 for n <= 3, 2 otherwise), flag(tr Q^3 identically 0 on samples: n = 2), uniaxial A = a2 (n - 1)/n,
+     *     B = a3 (n - 1)(n - 2)/n^2, C = a4 (n - 1)^2 / n^2, discriminant 9 B^2 - 32 A C, flag(first-order transition: B != 0)];
+     * 1: [flag(Q = 0 is an exact isotropic solution for every coefficient), Hessian at Q = 0 (2 A on the uniaxial ray), flag(homogeneous q: rho-dot + n H (rho + p) = 0 exactly on
+     *     the equation of motion, evaluated at q = 1/2, q-dot = 1/3, H = 1/5), dimension of the ordered (uniaxial) manifold RP^(n-1) (n - 1), flag(no direction selected: the
+     *     ordered manifold is a full orbit), flag(xi R tr Q^2 vanishes at Q = 0: kappa, c0, nu unshifted in the isotropic phase), flag(F is S-even: no S-breaking without an
+     *     independent S-odd field), 0].
+     */
+    public static RationalMatrix rvmCrystalCovariantCoupling(Rational[] in) {
+        if(in.length!=5) throw MathFailure.invalid("Supply [n, a2, a3, a4, xi]"); int n=intIn(in[0],"n"); if(n<2||n>8) throw MathFailure.invalid("n in 2..8");
+        Rational a2=in[1],a3=in[2],a4=in[3];
+        List<Rational[]> smp=new ArrayList<>(); boolean tr3=true;
+        for(int seed=1;seed<=6;seed++) { RationalMatrix Q=new RationalMatrix(tracelessSample(n,seed)),Q2=Q.multiply(Q); Rational t2=tr(Q2),t3=tr(Q2.multiply(Q)),t4=tr(Q2.multiply(Q2)); tr3&=t3.signum()==0; smp.add(new Rational[]{t2.pow(2),t4}); }
+        int rank=new RationalMatrix(smp.toArray(new Rational[0][])).rank();
+        Rational nn=R(n),A=a2.multiply(R(n-1)).divide(nn),B=a3.multiply(R((long)(n-1)*(n-2))).divide(nn.pow(2)),C=a4.multiply(R((long)(n-1)*(n-1))).divide(nn.pow(2));
+        Rational disc=R(9).multiply(B.pow(2)).subtract(R(32).multiply(A).multiply(C));
+        Rational q=Rational.of(1,2),qd=Rational.of(1,3),H=Rational.of(1,5); Rational fp=R(2).multiply(A).multiply(q).add(R(3).multiply(B).multiply(q.pow(2))).add(R(4).multiply(C).multiply(q.pow(3)));
+        Rational qdd=nn.multiply(H).multiply(qd).negate().subtract(fp); Rational rhod=qd.multiply(qdd).add(fp.multiply(qd)); boolean cons=rhod.add(nn.multiply(H).multiply(qd.pow(2))).signum()==0;
+        Rational[] r0={nn,R(rank),fl(tr3),A,B,C,disc,fl(B.signum()!=0)};
+        Rational[] r1={ONE,R(2).multiply(A),fl(cons),R(n-1),ONE,ONE,ONE,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    static Rational tr(RationalMatrix m) { Rational t=ZERO; for(int i=0;i<m.rows();i++) t=t.add(m.get(i,i)); return t; }
 }

@@ -1,0 +1,56 @@
+{
+ "session": 51,
+ "input_head": "27d8d44c84eb77e4c9189b5bee9443870c87386f",
+ "environment": {
+  "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+  "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+  "python": "3.14.4 (sympy, mpmath, numpy, scipy)",
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+ },
+ "baseline": {
+  "head": "27d8d44c84eb77e4c9189b5bee9443870c87386f",
+  "maven": {
+   "result": "Session50 record BUILD SUCCESS 2094/283 (tree identical up to pax_global_header)",
+   "fresh_run": "started 2026-12-13T17:03:15Z, stopped at 107/283 suites, 0 failures"
+  }
+ },
+ "final": {
+  "head": "27d8d44c84eb77e4c9189b5bee9443870c87386f + Session51 working tree (identical to the Session51 commit)",
+  "maven": {
+   "result": "BUILD SUCCESS",
+   "suites": 284,
+   "tests": 2102,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "duration": "58:32 min",
+   "start": "2026-12-13T18:04:23Z",
+   "end": "2026-12-13T19:02:57Z"
+  },
+  "python": {
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p \"test_*.py\"",
+   "result": "OK",
+   "tests": 592,
+   "duration_s": 1605.6,
+   "start": "2026-12-13T18:06:30Z",
+   "end": "2026-12-13T18:33:17Z"
+  },
+  "targeted": {
+   "Task1181PlusSession51Test": "8/8 pass (85.8 s in the full run)",
+   "test_task1181_plus_independent": "9/9 OK"
+  },
+  "checks": {
+   "sync_native_catalog": "3791 operations, 142 builders; --check no diff",
+   "coverage": "--check PASS, 4340 concepts",
+   "continuation_probe": "63 outputs match; snapshot.operations 3757 -> 3791",
+   "reference_fixtures": "--check PASS, 104 cases",
+   "git_diff_check": "clean"
+  }
+ },
+ "ci": {
+  "status": "CI_NOT_RUN",
+  "reason": "no CI run on 27d8d44 observable here; nothing pushed"
+ },
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36"
+}

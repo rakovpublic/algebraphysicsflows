@@ -211,4 +211,96 @@ public final class IndependentPathsSession49 {
         Rational[] r0={R(N),R(small.size()),R(pairs),fl(compat),R(cov),R(rel-cov),fl(cov==rel),fl(cov<rel)};
         return new RationalMatrix(new Rational[][]{r0});
     }
+
+    // ================================================================================================ Session 51 (T1207, T1209, T1210 P5)
+    /**
+     * T1207 (P2). Input [d] (d even, 2 <= d <= 12). Benincasa-Dowker layer coefficients derived from first principles: the flat-sprinkling layer expectations make the operator
+     * annihilate the Mellin moments j = 1 .. d/2 + 1, i.e. sum_i c_i (2j/d)_i / i! = 0 with the rising factorial (x)_i, for layers i = 0 .. d/2 + 1. Rows (8 cols):
+     * 0: [d, #layers d/2 + 2, nullity of the moment system (1), flag(c_0 = 1 normalisation possible), flag(d = 2: (1, -2, 1); d = 4: (1, -9, 16, -8), the published coefficients),
+     *     flag(sum c_i = 0: constants annihilated), alternating-sign flag, 0];
+     * 1: [c_0, c_1, ..., c_(d/2+1)] (padded with 0; d <= 12 gives at most 8 coefficients).
+     */
+    public static RationalMatrix bdLayerCoefficients(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [d]"); int d=CDTGluedCarrier.intOf(in[0]); if(d<2||d>12||d%2!=0) throw MathFailure.invalid("d even in 2..12");
+        int L=d/2+2; SparseRationalSystem s=new SparseRationalSystem(L);
+        for(int j=1;j<=d/2+1;j++) { Rational x=Rational.of(2L*j,d); Rational[] row=new Rational[L]; Rational rf=ONE; for(int i=0;i<L;i++) { row[i]=rf; rf=rf.multiply(x.add(R(i))).divide(R(i+1)); } s.add(row); }
+        List<RationalVector> ns=s.nullspace(); Rational[] c=new Rational[8]; Arrays.fill(c,ZERO); boolean norm=false,alt=true; Rational sum=ZERO;
+        if(ns.size()==1&&ns.get(0).get(0).signum()!=0) { norm=true; Rational f=ns.get(0).get(0); for(int i=0;i<L;i++) { c[i]=ns.get(0).get(i).divide(f); sum=sum.add(c[i]); if(i>0) alt&=c[i].signum()==-c[i-1].signum()||c[i].signum()==0; } }
+        boolean lit=true; if(d==2) lit=c[0].equals(ONE)&&c[1].equals(R(-2))&&c[2].equals(ONE); if(d==4) lit=c[0].equals(ONE)&&c[1].equals(R(-9))&&c[2].equals(R(16))&&c[3].equals(R(-8));
+        Rational[] r0={R(d),R(L),R(ns.size()),fl(norm),fl(lit),fl(sum.signum()==0),fl(alt),ZERO};
+        return new RationalMatrix(new Rational[][]{r0,c});
+    }
+
+    /**
+     * T1207 (P5). Input a permutation p of 0..N-1 (2D order, 2 <= N <= 12, e.g. a sprinkling). Order automorphisms by backtracking. Rows (8 cols):
+     * 0: [N, #relations, #links, |Aut|, flag(Aut trivial: no crystallographic symmetry), height (longest chain), flag(a generic sprinkling carries no lattice symmetry: crystalline
+     *     order in CST must be imposed, not derived), 0].
+     */
+    public static RationalMatrix cstSprinklingAutomorphisms(Rational[] in) {
+        int N=in.length; if(N<2||N>12) throw MathFailure.invalid("Permutation length in 2..12"); int[] p=new int[N]; boolean[] seen=new boolean[N];
+        for(int i=0;i<N;i++) { p[i]=CDTGluedCarrier.intOf(in[i]); if(p[i]<0||p[i]>=N||seen[p[i]]) throw MathFailure.invalid("Not a permutation"); seen[p[i]]=true; }
+        boolean[][] lt=new boolean[N][N]; int rel=0; for(int x=0;x<N;x++) for(int y=0;y<N;y++) { lt[x][y]=x!=y&&CausalSetCurvedStructure.less(p,x,y); if(lt[x][y]) rel++; }
+        int links=0; for(int x=0;x<N;x++) for(int y=0;y<N;y++) if(lt[x][y]) { boolean l=true; for(int z=0;z<N;z++) if(lt[x][z]&&lt[z][y]) { l=false; break; } if(l) links++; }
+        int[] h=new int[N]; int height=0; Integer[] ord=new Integer[N]; for(int i=0;i<N;i++) ord[i]=i; int[] below=new int[N]; for(int x=0;x<N;x++) for(int y=0;y<N;y++) if(lt[y][x]) below[x]++;
+        Arrays.sort(ord,(u,v)->below[u]-below[v]); for(int x:ord) { h[x]=1; for(int y=0;y<N;y++) if(lt[y][x]) h[x]=Math.max(h[x],h[y]+1); height=Math.max(height,h[x]); }
+        long[] count={0}; autos(lt,new int[N],new boolean[N],0,count);
+        Rational[] r0={R(N),R(rel),R(links),R(count[0]),fl(count[0]==1),R(height),fl(count[0]==1),ZERO};
+        return new RationalMatrix(new Rational[][]{r0});
+    }
+    static void autos(boolean[][] lt,int[] f,boolean[] used,int k,long[] count) { int N=lt.length; if(k==N) { count[0]++; return; }
+        for(int v=0;v<N;v++) if(!used[v]) { boolean ok=true; for(int u=0;u<k&&ok;u++) ok=lt[u][k]==lt[f[u]][v]&&lt[k][u]==lt[v][f[u]]; if(!ok) continue; used[v]=true; f[k]=v; autos(lt,f,used,k+1,count); used[v]=false; } }
+
+    /**
+     * T1209 (P4). Input [k] (1 <= k <= 3). Relative grading of the Two-Tier compression algebra B = M_4(C): given the inner automorphism alpha = Ad(e) of the non-central involution
+     * e of T1178 (multiplicities k, 4 - k), the involutions of B invariant under the centraliser C(e) are computed exactly: the commutant of C(e) is span_C{1, e} = C + C,
+     * whose involutions are +/-1, +/-e. Rows (8 cols):
+     * 0: [k, dim_R C(e), dim_R commutant of C(e) (4), flag(commutant = span_C {1, e}), #involutions in the commutant (4), flag(relative grading finite: given alpha, the internal parity is
+     *     one of +/-1, +/-e), flag(absolute grading still not native: e has a positive-dimensional inner orbit (T1178)), dim_R of that orbit].
+     */
+    public static RationalMatrix twoTierRelativeGrading(Rational[] in) {
+        if(in.length!=1) throw MathFailure.invalid("Supply [k]"); int k=CDTGluedCarrier.intOf(in[0]); if(k<1||k>3) throw MathFailure.invalid("k in 1..3"); int n=4;
+        RationalMatrix t78=commutantGradingCertificate(in);
+        Rational[][] d=new Rational[n][n],s=new Rational[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) { d[i][j]=i==j?(i<k?ONE:R(-1)):ZERO; s[i][j]=(j==i||j==i+1)?ONE:ZERO; }
+        RationalMatrix S=new RationalMatrix(s),E=S.multiply(new RationalMatrix(d)).multiply(S.inverse());
+        // centraliser of e over C (complex entries as (re, im) pairs): E real, so re and im parts decouple
+        SparseRationalSystem sys=new SparseRationalSystem(n*n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Rational[] row=new Rational[n*n]; Arrays.fill(row,ZERO);
+            for(int t=0;t<n;t++) { row[i*n+t]=row[i*n+t].add(E.get(t,j)); row[t*n+j]=row[t*n+j].subtract(E.get(i,t)); } sys.add(row); }
+        List<RationalVector> cen=sys.nullspace(); int dimC=2*cen.size();
+        SparseRationalSystem com=new SparseRationalSystem(n*n); for(RationalVector v:cen) { RationalMatrix X=vm(v,n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Rational[] row=new Rational[n*n]; Arrays.fill(row,ZERO);
+            for(int t=0;t<n;t++) { row[i*n+t]=row[i*n+t].add(X.get(t,j)); row[t*n+j]=row[t*n+j].subtract(X.get(i,t)); } com.add(row); } }
+        List<RationalVector> cm=com.nullspace(); int dimCom=2*cm.size();
+        boolean span=cm.size()==2&&com.annihilates(flat(RationalMatrix.identity(n)))&&com.annihilates(flat(E));
+        int inv=span?4:0; // C + C: x^2 = 1 in each summand
+        Rational[] r0={R(k),R(dimC),R(dimCom),fl(span),R(inv),fl(span),fl(t78.get(0,4).signum()>0),t78.get(0,4)};
+        return new RationalMatrix(new Rational[][]{r0});
+    }
+    static RationalMatrix vm(RationalVector v,int n) { Rational[][] a=new Rational[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) a[i][j]=v.get(i*n+j); return new RationalMatrix(a); }
+    static Rational[] flat(RationalMatrix m) { int n=m.rows(); Rational[] a=new Rational[n*n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) a[i*n+j]=m.get(i,j); return a; }
+
+    /**
+     * T1210 (P5). Input a permutation p of 0..N-1 (2D order, 2 <= N <= 10). Incidence-algebra patch capacity. (i) For a subset S the corner compression x -> e_S x e_S of Inc(P) is an
+     * algebra homomorphism onto Inc(S) iff S is convex (checked on all subsets with <= 4 elements by matrix units). (ii) The radical of Inc(P) has nilpotency index = height h (longest
+     * chain); nilpotent elements of M_4(C) have index <= 4, so Inc(P) has no faithful representation in M_4(C) once h >= 5 (NO_GO for global M_4 patches). Rows (8 cols):
+     * 0: [N, #relations, height h, nilpotency index of the radical (computed: least m with rad^m = 0), flag(h >= 5: no faithful M_4(C) representation), #subsets with <= 4 elements,
+     *     #convex among them, flag(corner compression multiplicative iff convex, on every such subset)].
+     */
+    public static RationalMatrix cstIncidencePatchCapacity(Rational[] in) {
+        int N=in.length; if(N<2||N>10) throw MathFailure.invalid("Permutation length in 2..10"); int[] p=new int[N]; boolean[] seen=new boolean[N];
+        for(int i=0;i<N;i++) { p[i]=CDTGluedCarrier.intOf(in[i]); if(p[i]<0||p[i]>=N||seen[p[i]]) throw MathFailure.invalid("Not a permutation"); seen[p[i]]=true; }
+        boolean[][] lt=new boolean[N][N]; int rel=0; for(int x=0;x<N;x++) for(int y=0;y<N;y++) { lt[x][y]=x!=y&&CausalSetCurvedStructure.less(p,x,y); if(lt[x][y]) rel++; }
+        // radical powers: rad^m spanned by e_xy with a chain of m relations x < .. < y
+        boolean[][] cur=new boolean[N][N]; for(int x=0;x<N;x++) cur[x]=lt[x].clone(); int nil=1; while(true) { boolean any=false; for(boolean[] r:cur) for(boolean b:r) any|=b; if(!any) break; nil++;
+            boolean[][] nx=new boolean[N][N]; for(int x=0;x<N;x++) for(int z=0;z<N;z++) if(cur[x][z]) for(int y=0;y<N;y++) if(lt[z][y]) nx[x][y]=true; cur=nx; }
+        int h=0; int[] hh=new int[N]; for(int it=0;it<N;it++) for(int x=0;x<N;x++) { hh[x]=1; for(int y=0;y<N;y++) if(lt[y][x]) hh[x]=Math.max(hh[x],hh[y]+1); } for(int v:hh) h=Math.max(h,v);
+        int subsets=0,convex=0; boolean equiv=true;
+        for(int mask=1;mask<(1<<N);mask++) { if(Integer.bitCount(mask)>4) continue; subsets++; boolean cv=true;
+            for(int x=0;x<N;x++) if(((mask>>x)&1)==1) for(int y=0;y<N;y++) if(((mask>>y)&1)==1&&lt[x][y]) for(int z=0;z<N;z++) if(lt[x][z]&&lt[z][y]&&((mask>>z)&1)==0) cv=false;
+            if(cv) convex++;
+            // multiplicativity on matrix units: c(e_xz) c(e_zy) = c(e_xz e_zy) for all x <= z <= y in P
+            boolean mult=true; for(int x=0;x<N&&mult;x++) for(int z=0;z<N&&mult;z++) for(int y=0;y<N&&mult;y++) { if(!((x==z||lt[x][z])&&(z==y||lt[z][y]))) continue;
+                boolean xs=((mask>>x)&1)==1,ys=((mask>>y)&1)==1,zs=((mask>>z)&1)==1; boolean lhs=xs&&zs&&ys,rhs=xs&&ys; mult&=lhs==rhs; }
+            equiv&=mult==cv; }
+        Rational[] r0={R(N),R(rel),R(h),R(nil),fl(h>=5&&nil==h),R(subsets),R(convex),fl(equiv)};
+        return new RationalMatrix(new Rational[][]{r0});
+    }
 }

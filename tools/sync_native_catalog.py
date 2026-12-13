@@ -2448,6 +2448,20 @@ def record(identifier, owner, concept, paths, operation=None):
         paths += ["groupimp/src/main/java/mathematics/crystallography/" + name + ".java" for name in CRYSTALLOGRAPHY_SOURCES[owner]]
     if owner == "CCDRFinitePathAlgebra":
         if operation and operation["id"].split(".")[-1] in (
+                "bd-layer-coefficients", "bieberbach-torsion-free", "bv-antifield-jet-cohomology", "cdt-intrinsic-scale",
+                "cfs-two-tier-normalised-coupling", "crystal-equivariant-index", "crystal-fibre-casimir", "crystal-trigger-cascade",
+                "crystallographic-restriction", "cst-incidence-patch-capacity", "cst-sprinkling-automorphisms", "defect-kahler-dirac-index",
+                "defect-yukawa-overlap", "discrete-fold-kk-transition", "flag-compatible-holonomy-census", "integral-point-group-admissibility",
+                "one-dimensional-transition-flags", "op11-refit-interface", "order-parameter-fold-coupling", "p1-integration-certificate",
+                "pin-lift-classification", "product-dirac-pythagorean", "radion-quantum-classification", "refinement-equivariant-representation",
+                "rvm-crystal-covariant-coupling", "rvm-kk-chain-matching", "rvm-transition-variable-map", "session51-audit-dependency-graph",
+                "slice-automorphism-census", "slice-order-parameter-invariants", "slice-spectral-geometry", "slice-symmetry-audit",
+                "trigger-kk-invariance", "two-tier-relative-grading",
+                ):
+            tests += ["groupimp/src/test/java/mathematics/numbers/Task1181PlusSession51Test.java", "tools/test_task1181_plus_independent.py"]
+            paths += ["groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession51Operations.java", "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java"]
+            paths += ["groupimp/src/main/java/mathematics/crystallography/IntegralLatticeGroups.java", "groupimp/src/main/java/mathematics/representation/CFSTailAndCarrier.java", "groupimp/src/main/java/mathematics/topology/CompactificationAnomaly.java", "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java", "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java", "groupimp/src/main/java/mathematics/topology/FoldTransportDynamics.java", "groupimp/src/main/java/mathematics/topology/IndependentPathsSession49.java", "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java", "groupimp/src/main/java/mathematics/topology/SpatialSliceSymmetry.java", "groupimp/src/main/java/mathematics/topology/SpinorCompactification.java"]
+        if operation and operation["id"].split(".")[-1] in (
                 "cdt-foliation-compact-real-form-certificate", "majorana-first-order-subalgebra-certificate",
                 "connes-order-zero-representation-classification", "native-hypercharge-unimodularity-certificate",
                 "octonion-unit-selector-orbit-certificate", "cdt-layered-sphere-circle-euler-index"):
@@ -2511,7 +2525,7 @@ def record(identifier, owner, concept, paths, operation=None):
                       "groupimp/src/test/java/mathematics/numbers/Task111NativeExtendedCliffordExactTest.java"]
             paths += ["groupimp/src/main/java/mathematics/topology/FiniteAlgebraConnection.java",
                       "groupimp/src/main/java/mathematics/numbers/FiniteCausalFermionSystem.java"]
-        if operation and operation["id"].endswith("semisimple-odd-scalar-channels"): 
+        if operation and operation["id"].endswith("semisimple-odd-scalar-channels"):
             tests.append("groupimp/src/test/java/mathematics/numbers/Task091SixFactorExactTest.java")
             paths.append("groupimp/src/main/java/mathematics/numbers/FiniteDiracSpectralAction.java")
         if operation and operation["id"].split(".")[-1] in ("field-native-anticommutator-potential", "field-native-order-three-automorphism", "finite-z2-gft-sextic-frg"):

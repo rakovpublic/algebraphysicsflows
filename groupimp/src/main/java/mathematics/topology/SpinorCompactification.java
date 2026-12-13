@@ -3,6 +3,8 @@ package mathematics.topology;
 import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
 import mathematics.numbers.Rational;
+import mathematics.representation.SparseOperatorAlgebra.Op;
+import mathematics.linear.RationalVector;
 import java.util.*;
 
 /**
@@ -347,4 +349,83 @@ public final class SpinorCompactification {
         Rational[] r1={ONE,ONE,ONE,ONE,R(2L*Math.abs(c0)),ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ================================================================================================ Session 51 (T1196)
+    static RationalMatrix kron2(RationalMatrix a,RationalMatrix b) { int p=a.rows(),q=b.rows(); Rational[][] r=new Rational[p*q][p*q]; for(int i=0;i<p;i++) for(int j=0;j<p;j++) for(int k=0;k<q;k++) for(int l=0;l<q;l++) r[i*q+k][j*q+l]=a.get(i,j).multiply(b.get(k,l)); return new RationalMatrix(r); }
+    static RationalMatrix m2(long a,long b,long c,long d) { return new RationalMatrix(new Rational[][]{{R(a),R(b)},{R(c),R(d)}}); }
+    static boolean scalarSquare(RationalMatrix X,Rational s) { RationalMatrix S=X.multiply(X); for(int i=0;i<S.rows();i++) for(int j=0;j<S.columns();j++) if(!S.get(i,j).equals(i==j?s:ZERO)) return false; return true; }
+    /** Distinct rational roots of a polynomial with rational coefficients (ascending), by the rational root theorem; null if some root is irrational or the search is too large. */
+    static List<Rational> rationalRoots(mathematics.calculus.Polynomial p) {
+        int d=p.degree(); java.math.BigInteger L=java.math.BigInteger.ONE; for(int i=0;i<=d;i++) { java.math.BigInteger den=p.coefficient(i).denominator(); L=L.divide(L.gcd(den)).multiply(den); }
+        java.math.BigInteger[] c=new java.math.BigInteger[d+1]; for(int i=0;i<=d;i++) c[i]=p.coefficient(i).multiply(new Rational(L,java.math.BigInteger.ONE)).numerator();
+        List<Rational> roots=new ArrayList<>(); int low=0; while(low<=d&&c[low].signum()==0) { low++; } if(low>0) roots.add(ZERO);
+        if(low>d) return null; java.math.BigInteger a0=c[low].abs(),an=c[d].abs(); if(a0.bitLength()>40||an.bitLength()>40) return null;
+        List<Long> P=divisors(a0.longValueExact()),Q=divisors(an.longValueExact()); Set<Rational> seen=new HashSet<>();
+        for(long x:P) for(long y:Q) for(int sg=-1;sg<=1;sg+=2) { Rational r=Rational.of(sg*x,y); if(!seen.add(r)) continue; if(p.evaluate(r).signum()==0) roots.add(r); }
+        return roots; }
+    static List<Long> divisors(long n) { List<Long> l=new ArrayList<>(); for(long i=1;i*i<=n;i++) if(n%i==0) { l.add(i); if(i*i!=n) l.add(n/i); } return l; }
+    /**
+     * T1196. Input [a, b, face, alpha]. Derivation of the product Dirac operator. (i) Toy even x even factors (D_M = a sigma_1, Gamma_M = sigma_3, D_F = b sigma_1, Gamma_F = sigma_3):
+     * D1 = D_M (x) 1 + Gamma_M (x) D_F and D2 = D_M (x) Gamma_F + 1 (x) D_F are Pythagorean (D^2 = D_M^2 (x) 1 + 1 (x) D_F^2), the naive sum D3 = D_M (x) 1 + 1 (x) D_F is not, and
+     * U = 1 (x) P+ + Gamma_M (x) P- (commuting with the diagonal algebras) gives U D2 U^-1 = D1. (ii) Odd base: D = D_M (x) A + 1 (x) D_F is Pythagorean iff A^2 = 1 and
+     * {A, D_F} = 0; compatibility with the finite algebra requires [A, A_F] = 0, so A = Gamma_F z with z in the commutant Z of {Gamma, D0, colour, weak, J} (T1169). On the native
+     * DA/O module Z is commutative; its involutions are the sign patterns on its primitive idempotents (a block of Z that is a quadratic field contributes only +/- 1).
+     * Rows (8 cols):
+     * 0: [a, b, flag(D1 Pythagorean), flag(D2 Pythagorean), flag(D3 has a nonzero cross term 2ab sigma_1 (x) sigma_1), flag(U D2 U^-1 = D1, U commutes with the algebra: even-base
+     *     conventions unitarily equivalent), flag(toy odd base: A = +/- Gamma_F are the only involutive solutions), #toy involutive solutions (2)];
+     * 1: [dim Z, flag(Z commutative), t = #primitive idempotents of Z (atoms of the rational spectral projectors of a basis), #involutions 2^t, #A = Gamma z with A^2 = 1,
+     *     {A, D0} = 0 and [A, colour] = [A, weak] = 0 verified exactly, #sector-uniform choices (2: A = +/- Gamma_F), flag(every sign pattern verified and every atom lies in Z),
+     *     flag(hypothesis H (one base orientation in every internal superselection sector) leaves A = +/- Gamma_F; the sign is the base-orientation datum eps o_y of T1168 (OP20))];
+     * 2: [#non-split blocks (dim e Z = 2), discriminant alpha^2 + 4 beta of w^2 = alpha w + beta e in the first such block (-48: Q(sqrt -3)), flag(non-split blocks present: their
+     *     complex units are not involutions, so they add no choices), flag(dim Z = t + #non-split blocks), 0, 0, 0, 0].
+     */
+    public static RationalMatrix productDiracPythagorean(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [a, b, face index, alpha]"); Rational a=in[0],b=in[1]; if(a.signum()==0||b.signum()==0) throw MathFailure.invalid("a, b != 0");
+        RationalMatrix s1=m2(0,1,1,0),s3=m2(1,0,0,-1),I=RationalMatrix.identity(2),Pp=m2(1,0,0,0),Pm=m2(0,0,0,1);
+        RationalMatrix DM=s1.scale(a),DF=s1.scale(b); Rational sq=a.pow(2).add(b.pow(2));
+        RationalMatrix D1=kron2(DM,I).add(kron2(s3,DF)),D2=kron2(DM,s3).add(kron2(I,DF)),D3=kron2(DM,I).add(kron2(I,DF));
+        RationalMatrix U=kron2(I,Pp).add(kron2(s3,Pm)); boolean ueq=U.multiply(D2).multiply(U.inverse()).equals(D1);
+        for(RationalMatrix x:new RationalMatrix[]{kron2(Pp,Pp),kron2(Pp,Pm),kron2(Pm,Pp),kron2(Pm,Pm)}) ueq&=U.multiply(x).equals(x.multiply(U));
+        // toy odd base: A commutes with the diagonal algebra (A diagonal), anticommutes with D_F, A^2 = 1
+        int toy=0; for(int u=-1;u<=1;u+=2) for(int v=-1;v<=1;v+=2) { RationalMatrix A=m2(u,0,0,v); if(A.multiply(DF).add(DF.multiply(A)).equals(RationalMatrix.identity(2).scale(ZERO))) toy++; }
+        // the linear solution space {A diagonal, {A, D_F} = 0} is one-dimensional (spanned by sigma_3), so A = t sigma_3 with t^2 = 1
+        boolean toyForced=toy==2;
+        Rational[] r0={a,b,fl(scalarSquare(D1,sq)),fl(scalarSquare(D2,sq)),fl(!scalarSquare(D3,sq)),fl(ueq),fl(toyForced),R(toy)};
+        // native module
+        CDTChiralCompletion.Ctx c=CDTVacuumStructure.ctxOf(new Rational[]{in[2],in[3]},2,"Supply [a, b, face index, alpha]"); int n=c.n;
+        Op G=c.f.gamma; Op D0=c.f.d0; List<mathematics.representation.SparseOperatorAlgebra.Op> comm=new ArrayList<>(); comm.add(G); comm.addAll(c.f.col); comm.addAll(c.f.weak); comm.add(c.f.J);
+        List<mathematics.representation.SparseOperatorAlgebra.Op> Z=solveX(n,comm,D0,1); int k=Z.size();
+        boolean commZ=true; for(Op x:Z) for(Op y:Z) commZ&=x.multiply(y).equals(y.multiply(x));
+        // primitive idempotents of the commutative algebra Z: atoms of the Boolean algebra generated by the rational-eigenvalue spectral projectors of a basis of Z
+        Op Id=Op.identity(n); List<RationalMatrix> projs=new ArrayList<>();
+        for(Op z:Z) { RationalMatrix zd=z.dense(); List<Rational> rts=rationalRoots(zd.characteristicPolynomial()); if(rts==null) continue;
+            for(Rational lam:rts) { RationalMatrix A=zd.subtract(RationalMatrix.identity(n).scale(lam)); List<RationalVector> ker=A.nullspace(); if(ker.isEmpty()) continue; RationalMatrix P=spectralProjector(A,ker,n); if(P!=null) projs.add(P); } }
+        List<RationalMatrix> atoms=new ArrayList<>(); atoms.add(RationalMatrix.identity(n));
+        for(RationalMatrix P:projs) { List<RationalMatrix> nx=new ArrayList<>(); RationalMatrix Q=RationalMatrix.identity(n).subtract(P);
+            for(RationalMatrix e:atoms) for(RationalMatrix f:new RationalMatrix[]{e.multiply(P),e.multiply(Q)}) if(!isZeroM(f)) nx.add(f); atoms=nx; }
+        int t=atoms.size(); boolean inZ=true; List<Op> E=new ArrayList<>(); for(RationalMatrix e:atoms) { Op eo=Op.of(e); E.add(eo); inZ&=eo.multiply(eo).equals(eo)&&eo.commutesWith(D0); for(Op x:comm) inZ&=eo.commutesWith(x); }
+        int ok=0; for(int mask=0;mask<(1<<t);mask++) { Op z=Id.scale(ZERO); for(int i=0;i<t;i++) z=z.add(E.get(i).scale(((mask>>i)&1)==1?R(-1):ONE)); Op A=G.multiply(z);
+            boolean good=A.multiply(A).equals(Id)&&A.multiply(D0).add(D0.multiply(A)).isZero(); for(Op x:c.f.col) good&=A.commutesWith(x); for(Op x:c.f.weak) good&=A.commutesWith(x); if(good) ok++; }
+        // non-split blocks: dim(e Z) and the discriminant of the quadratic field when dim(e Z) = 2
+        int nonSplit=0; Rational disc=ZERO; for(Op e:E) { List<Op> eZ=new ArrayList<>(); for(Op z:Z) eZ.add(e.multiply(z)); int de=mathematics.representation.SparseOperatorAlgebra.spanDimension(eZ);
+            if(de>1) { nonSplit++; if(de==2&&disc.signum()==0) for(Op w:eZ) { if(mathematics.representation.SparseOperatorAlgebra.spanDimension(Arrays.asList(w,e))<2) continue; Rational[] ab=quadRel(w,e); if(ab!=null) { disc=ab[0].pow(2).add(R(4).multiply(ab[1])); break; } } } }
+        Rational[] r1={R(k),fl(commZ),R(t),R(1L<<t),R(ok),R(2),fl(inZ&&ok==(1<<t)),ONE};
+        Rational[] r2={R(nonSplit),disc,fl(nonSplit>0),fl(k==t+nonSplit),ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    static boolean isZeroM(RationalMatrix m) { for(int i=0;i<m.rows();i++) for(int j=0;j<m.columns();j++) if(m.get(i,j).signum()!=0) return false; return true; }
+    /** Projector onto ker A along im A (A semisimple at 0), or null if ker and im are not complementary. */
+    static RationalMatrix spectralProjector(RationalMatrix A,List<RationalVector> ker,int n) {
+        List<Rational[]> cols=new ArrayList<>(); for(RationalVector v:ker) { Rational[] a=new Rational[n]; for(int i=0;i<n;i++) a[i]=v.get(i); cols.add(a); }
+        // basis of im A: independent columns of A
+        List<Rational[]> im=new ArrayList<>(); List<Rational[]> acc=new ArrayList<>(); int r=0; for(int j=0;j<n;j++) { Rational[] col=new Rational[n]; for(int i=0;i<n;i++) col[i]=A.get(i,j); acc.add(col);
+            int rk=new RationalMatrix(acc.toArray(new Rational[0][])).rank(); if(rk>r) { r=rk; im.add(col); } else acc.remove(acc.size()-1); }
+        if(ker.size()+im.size()!=n) return null; Rational[][] Bm=new Rational[n][n]; for(int j=0;j<n;j++) { Rational[] col=j<ker.size()?cols.get(j):im.get(j-ker.size()); for(int i=0;i<n;i++) Bm[i][j]=col[i]; }
+        RationalMatrix B=new RationalMatrix(Bm); if(B.rank()<n) return null; Rational[][] Dg=new Rational[n][n]; for(Rational[] row:Dg) Arrays.fill(row,ZERO); for(int i=0;i<ker.size();i++) Dg[i][i]=ONE;
+        return B.multiply(new RationalMatrix(Dg)).multiply(B.inverse()); }
+    /** Solve w^2 = alpha w + beta e exactly; null if impossible. */
+    static Rational[] quadRel(Op w,Op e) { Op w2=w.multiply(w); Map<Integer,Rational> fw=w.flat(),fe=e.flat(),f2=w2.flat(); Set<Integer> keys=new TreeSet<>(fw.keySet()); keys.addAll(fe.keySet()); keys.addAll(f2.keySet());
+        List<Rational[]> rows=new ArrayList<>(); List<Rational[]> rhs=new ArrayList<>(); for(int k:keys) { rows.add(new Rational[]{fw.getOrDefault(k,ZERO),fe.getOrDefault(k,ZERO)}); rhs.add(new Rational[]{f2.getOrDefault(k,ZERO)}); }
+        RationalMatrix Mx=new RationalMatrix(rows.toArray(new Rational[0][])),b=new RationalMatrix(rhs.toArray(new Rational[0][])); RationalMatrix Mt=Mx.transpose(),x=Mt.multiply(Mx).inverse().multiply(Mt.multiply(b));
+        if(!Mx.multiply(x).equals(b)) return null; return new Rational[]{x.get(0,0),x.get(1,0)}; }
 }

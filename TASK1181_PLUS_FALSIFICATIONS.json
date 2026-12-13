@@ -1,0 +1,67 @@
+{
+ "session": 51,
+ "date": "2026-12-13",
+ "input_head": "27d8d44c84eb77e4c9189b5bee9443870c87386f",
+ "parent": "a2beede44aa444be6bd592a4b57f901fe26e6632",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session50 source IS on the remote: 27d8d44 (parent a2beede; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session50 local commit 9b6510b plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...; verified by git diff 9b6510b 27d8d44), removed again in Session51. Session50 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session51 committed locally on top of 27d8d44 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1211",
+ "ci": "CI_NOT_RUN",
+ "theme": "crystallography x RVM x recursive one-dimension-at-a-time compactification (crystallography subordinate to the chi_D^sat -> 1 local asynchronous hard core)",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-50)",
+ "falsifications": [
+  {
+   "id": "F51-1",
+   "claim": "Session48: the slice-2 'even subgroup' is the orientation-preserving subgroup",
+   "status": "FALSIFIED",
+   "evidence": "T1189: different subgroups of the same order 36"
+  },
+  {
+   "id": "F51-2",
+   "claim": "A one-loop Casimir term with the native classical terms stabilises the radion",
+   "status": "FALSIFIED",
+   "evidence": "T1188: a single maximum for d = 4..12"
+  },
+  {
+   "id": "F51-3",
+   "claim": "Every one-dimension-at-a-time order is compatible with any fibre symmetry",
+   "status": "FALSIFIED",
+   "evidence": "T1182: so(3) admits none; Heisenberg only 2 of 6"
+  },
+  {
+   "id": "F51-4",
+   "claim": "Crystalline slice order selects the fold sign",
+   "status": "FALSIFIED",
+   "evidence": "T1193/T1194: slice-built invariants are S-even; +/- phi degenerate"
+  },
+  {
+   "id": "F51-5",
+   "claim": "Lattice defects (dislocations) change the fibre Dirac index",
+   "status": "FALSIFIED",
+   "evidence": "T1198: index = chi; dipole leaves it 0"
+  },
+  {
+   "id": "F51-6",
+   "claim": "A flag-compatible crystallographic holonomy yields net chiral count 3 (r <= 6)",
+   "status": "FALSIFIED",
+   "evidence": "T1199: attained values 0 or powers of 2"
+  },
+  {
+   "id": "F51-7",
+   "claim": "Generic CST sprinklings carry crystallographic symmetry",
+   "status": "FALSIFIED",
+   "evidence": "T1207: trivial Aut for the N = 8 sprinkling"
+  },
+  {
+   "id": "F51-8",
+   "claim": "M_4(C) patches can faithfully represent every causal interval",
+   "status": "FALSIFIED",
+   "evidence": "T1210: nilpotency index = height; height 5 exceeds M_4"
+  }
+ ],
+ "historical": "Session50 F50-1..F50-8 remain valid (F50-3 superseded in method by T1187, not reversed)"
+}

@@ -1,0 +1,114 @@
+{
+ "session": 51,
+ "date": "2026-12-13",
+ "input_head": "27d8d44c84eb77e4c9189b5bee9443870c87386f",
+ "parent": "a2beede44aa444be6bd592a4b57f901fe26e6632",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session50 source IS on the remote: 27d8d44 (parent a2beede; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session50 local commit 9b6510b plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b...; verified by git diff 9b6510b 27d8d44), removed again in Session51. Session50 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session51 committed locally on top of 27d8d44 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1211",
+ "ci": "CI_NOT_RUN",
+ "theme": "crystallography x RVM x recursive one-dimension-at-a-time compactification (crystallography subordinate to the chi_D^sat -> 1 local asynchronous hard core)",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-50)",
+ "blockers": [
+  {
+   "id": "B51-1",
+   "path": "P1",
+   "blocker": "OP11 refit",
+   "exact_reason": "data vector, covariance and v14 resolver (git 4c23fdd) absent; interface implemented (T1186)",
+   "next": "supply the OP11 inputs"
+  },
+  {
+   "id": "B51-2",
+   "path": "P1",
+   "blocker": "product Dirac convention",
+   "exact_reason": "Gamma_F forced up to hypothesis H (Pythagorean product) and a sign (T1196)",
+   "next": "derive H natively"
+  },
+  {
+   "id": "B51-3",
+   "path": "chirality",
+   "blocker": "OP20 sign",
+   "exact_reason": "slice data are S-even (T1193); the fold sign stays degenerate (T1194)",
+   "next": "native S-odd / orientation datum"
+  },
+  {
+   "id": "B51-4",
+   "path": "core",
+   "blocker": "radion stabilisation",
+   "exact_reason": "classical + negative Casimir: single maximum (T1188)",
+   "next": "native negative classical term"
+  },
+  {
+   "id": "B51-5",
+   "path": "P1",
+   "blocker": "generations",
+   "exact_reason": "no flag-compatible holonomy gives net 3 (r <= 6, T1199); defects carry no index (T1198)",
+   "next": "non-flag holonomy or native Z_3"
+  },
+  {
+   "id": "B51-6",
+   "path": "P1",
+   "blocker": "Yukawa hierarchy",
+   "exact_reason": "defect overlaps are O(1) (16/11, T1200)",
+   "next": "species-dependent native data"
+  },
+  {
+   "id": "B51-7",
+   "path": "P1",
+   "blocker": "non-abelian antifields",
+   "exact_reason": "abelian sector exact (T1205); non-abelian not implemented",
+   "next": "non-abelian BV engine"
+  },
+  {
+   "id": "B51-8",
+   "path": "P3",
+   "blocker": "CFS-A bracket",
+   "exact_reason": "Delsarte LP saturates near 0.960766 (T1208)",
+   "next": "SDP / three-point bounds"
+  },
+  {
+   "id": "B51-9",
+   "path": "P4",
+   "blocker": "absolute grading",
+   "exact_reason": "orbit dim 4k(4-k) > 0; only the relative grading is finite (T1209)",
+   "next": "TT dynamics"
+  },
+  {
+   "id": "B51-10",
+   "path": "P5",
+   "blocker": "patch capacity",
+   "exact_reason": "chains of height >= 5 have no faithful M_4(C) patch (T1210)",
+   "next": "larger patch algebras"
+  },
+  {
+   "id": "B51-11",
+   "path": "P6",
+   "blocker": "TT minimiser",
+   "exact_reason": "min S_TT bracketed by [2 g0, S_TT(witness)] (T1210)",
+   "next": "global minimisation"
+  },
+  {
+   "id": "B51-12",
+   "path": "crystal",
+   "blocker": "native refinement / trigger rule",
+   "exact_reason": "refinement restricts or destroys symmetry (T1192); quench and order propagation not confluent (T1203)",
+   "next": "native rule"
+  },
+  {
+   "id": "B51-13",
+   "path": "P1",
+   "blocker": "CDT slice size",
+   "exact_reason": "N* = 168 known, physical N not native; finite slices far from continuum (T1187, T1201)",
+   "next": "native N"
+  }
+ ],
+ "closed": [
+  "B50-7 abelian part (exact antifield cohomology, T1205)",
+  "B50-3 replaced: intrinsic CDT scale without calibration (T1187); F50-3 stands"
+ ],
+ "historical": "Session50 B50-1..B50-13 remain recorded; B50-1 -> B51-1, B50-2 -> B51-4, B50-4 -> B51-3, B50-5 -> B51-2 (sharpened), B50-6 -> B51-5, B50-8 -> B51-6, B50-11 -> B51-8 (bound improved), B50-12 -> B51-9, B50-13 -> B51-10/11"
+}

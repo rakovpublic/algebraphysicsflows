@@ -131,4 +131,26 @@ public final class FoldTransportDynamics {
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
     static Rational[][] mm(Rational[][] a,Rational[][] b) { int n=a.length; Rational[][] o=new Rational[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Rational s=ZERO; for(int k=0;k<n;k++) s=s.add(a[i][k].multiply(b[k][j])); o[i][j]=s; } return o; }
+
+    // ================================================================================================ Session 51 (T1194)
+    /**
+     * T1194. Input [a, b, c, q, e, code] (b > 0; code = slice family of SpatialSliceSymmetry, 0..5 or 8). Coupling of a slice-built crystalline order invariant q (S-even, T1193) to the
+     * fold/orientation field phi (S-odd): the most general quartic S-invariant density is F = (a + c q) phi^2 + b phi^4 + e q phi; an S-odd coupling e q phi needs an S-odd q, which slice
+     * data cannot supply, so e != 0 is rejected as not derivable. Rows (8 cols):
+     * 0: [m = a + c q, #stationary points, phi*^2 = -m / (2b) (0 if m >= 0), F(phi*) = -m^2 / (4b), flag(minima come in a degenerate pair +/- phi*: no unique sign selected),
+     *     Hessian at 0 (2m), Hessian at phi* (-4m), flag(the crystal order selects a unique physical fold sign)];
+     * 1: [code, |Aut|, |Aut+|, flag(slice achiral: an orientation-reversing automorphism exists), flag(the slice data are invariant under the fibre orientation flip eps o_y -> -eps o_y),
+     *     flag(OP20 remains open: crystallisation shifts the transition point (c q) but cannot orient the fold), 0, 0].
+     */
+    public static RationalMatrix orderParameterFoldCoupling(Rational[] in) {
+        if(in.length!=6) throw MathFailure.invalid("Supply [a, b, c, q, e, code]"); Rational a=in[0],b=in[1],c=in[2],q=in[3],e=in[4]; int code=iv(in[5],"code");
+        if(b.signum()<=0) throw MathFailure.invalid("b > 0"); if(e.signum()!=0) throw MathFailure.invalid("S-odd coupling e q phi not derivable: slice-built q is S-even (T1193)");
+        if(code<0||code>8||code==6||code==7) throw MathFailure.invalid("code in 0..5 or 8");
+        Rational m=a.add(c.multiply(q)); int st=m.signum()<0?3:1; Rational p2=m.signum()<0?m.negate().divide(R(2).multiply(b)):ZERO,Fs=m.signum()<0?m.pow(2).negate().divide(R(4).multiply(b)):ZERO;
+        SpatialSliceSymmetry.Cx cx=SpatialSliceSymmetry.cx(SpatialSliceSymmetry.family(code,0,0)); List<int[]> G=SpatialSliceSymmetry.automorphisms(cx,new long[]{0}),Gp=SpatialSliceSymmetry.orientationPreserving(cx,G);
+        boolean achiral=G.size()==2*Gp.size();
+        Rational[] r0={m,R(st),p2,Fs,fl(m.signum()<0),R(2).multiply(m),m.signum()<0?R(-4).multiply(m):ZERO,ZERO};
+        Rational[] r1={R(code),R(G.size()),R(Gp.size()),fl(achiral),ONE,ONE,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

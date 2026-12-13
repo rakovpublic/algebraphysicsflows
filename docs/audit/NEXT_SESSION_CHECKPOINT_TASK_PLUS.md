@@ -1,4 +1,29 @@
-# Next session checkpoint — CURRENT after Session50 (resume T1181)
+# Next session checkpoint — CURRENT after Session51 (resume T1211)
+
+## Session51 resume point
+
+Input HEAD 27d8d44c84eb77e4c9189b5bee9443870c87386f (= Session50 source). Provenance correction: Session50 source IS on the remote — 27d8d44 (parent a2beede; placeholder author "Your Name", message "upd"); its tree equals the Session50 local commit 9b6510b plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b…), removed again in Session51. Session50 "committed locally / not pushed" is stale as current provenance (historical text kept; no history rewritten).
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** Theme: crystallography × RVM × recursive one-dimension-at-a-time compactification (crystallography subordinate to the χ_D^sat → 1 hard core). T1181: audit (F51-1 Session48 even-subgroup finding; Session50 T1158 flag confirmed). T1182/T1183/T1202: flag-of-ideals criterion for one-at-a-time orders (so(3) none); χ KK-invariant up to entropy release; discrete fold as KK step. T1184–T1188/T1195: RVM variables across D → D−1; KK chain rule exact; OP11 refit BLOCKED (data absent); intrinsic CDT scale N* = 168; classical + Casimir radion NO_GO; covariant crystal coupling. T1189–T1193/T1201/T1203: slice Aut engine, crystallographic restriction, point/space groups, Bieberbach; equivariance theorem (slice data S-even); cascade confluence scoped. T1194/T1196–T1200/T1204: no crystal sign selection (NO_GO); Γ_F up to hypothesis H + OP20 sign (PARTIALLY_PROVEN); equivariant/defect indices; no net 3 (r ≤ 6); O(1) defect overlaps; Casimir ordering (NUMERICAL). T1205/T1206: exact abelian antifield H(s|d); P1 0 gates. T1207–T1210: P2 BD coefficients; P3 CFS-A lower bound 0.96076577 (computer-assisted), LP saturates; P4 relative grading finite; P5 M₄ patch NO_GO at height ≥ 5; P6 normalised coupling, minimiser open.
+
+**Verification:** Baseline 27d8d44: tree identical to the Session50 commit 9b6510b (+ pax_global_header), recorded BUILD SUCCESS 2094 tests / 283 suites; a fresh baseline run was stopped at 107/283 suites with 0 failures to free CPU. Final 27d8d44 + Session51: BUILD SUCCESS 2102 tests / 284 suites, 0 failures/errors/skipped (58:32 min); Task1181PlusSession51Test 8/8. Python 592 OK (583 + 9). sync_native_catalog 3791 ops / 142 builders, coverage --check PASS (4340), continuation probe PASS (63/63 match; snapshot 3757 -> 3791), fixtures --check PASS (104), git diff --check clean. CI_NOT_RUN.
+
+**Next T1211:** derive hypothesis H (B51-2); native S-odd/orientation datum for OP20 (B51-3); SDP/three-point CFS-A bound (B51-8); non-abelian antifield cohomology (B51-7); OP11 inputs (B51-1); native refinement/trigger rule (B51-12).
+
+## Exact next calculations
+
+1. B51-2: derive hypothesis H behind `product-dirac-pythagorean`; re-run `p1-integration-certificate`.
+2. B51-3: a native S-odd datum (`slice-order-parameter-invariants`, `order-parameter-fold-coupling`).
+3. B51-8: SDP / three-point bound beyond the saturated Delsarte LP (witness `session51_cfs_lp_witness_d30.txt`).
+4. B51-7: non-abelian sector of `bv-antifield-jet-cohomology`.
+5. B51-1: supply OP11 data/covariance/resolver to `op11-refit-interface`.
+6. B51-12: native refinement/trigger rule (`refinement-equivariant-representation`, `crystal-trigger-cascade`).
+
+New registrations go in `CCDRFinitePathSession51Operations` (or a further companion class): `CCDRFinitePathAlgebra` is at the 64 KB lambda-deserialisation limit.
+
+Commands: `/tmp/ccdr-java-toolchain/maven/bin/mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify` (JAVA_HOME=/tmp/ccdr-java-toolchain/jdk); `OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p "test_*.py"`.
+
+# Next session checkpoint — (historical) after Session50 (resume T1181)
 
 ## Session50 resume point
 
