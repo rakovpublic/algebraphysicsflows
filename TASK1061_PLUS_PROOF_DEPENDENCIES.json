@@ -1,0 +1,173 @@
+{
+  "session": 47,
+  "date": "2026-12-12",
+  "input_head": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+  "parent": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session46 source IS on the remote branch: 45648b8 (parent 1985d7a; author placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session46 local commit 087dd0b (checked file-by-file against the Session46 ZIP) plus one extra root file pax_global_header (git-archive metadata '52 comment=087dd0b274bc9407ba5b8cf320e23cbb47fb2e9a'), removed in Session47. The Session46 records' 'not pushed' statement is stale as CURRENT provenance; the historical record is kept unchanged.",
+  "working_tree": "Session47 committed locally on top of 45648b8 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1091",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46)",
+  "edges": [
+    [
+      "T1061",
+      "T1041"
+    ],
+    [
+      "T1061",
+      "T1043"
+    ],
+    [
+      "T1062",
+      "T1061"
+    ],
+    [
+      "T1063",
+      "T1061"
+    ],
+    [
+      "T1063",
+      "T1089"
+    ],
+    [
+      "T1064",
+      "T1063"
+    ],
+    [
+      "T1065",
+      "T1041"
+    ],
+    [
+      "T1065",
+      "T1059"
+    ],
+    [
+      "T1066",
+      "T1068"
+    ],
+    [
+      "T1066",
+      "T1034"
+    ],
+    [
+      "T1067",
+      "T1033"
+    ],
+    [
+      "T1068",
+      "T1067"
+    ],
+    [
+      "T1069",
+      "T1068"
+    ],
+    [
+      "T1069",
+      "T1038"
+    ],
+    [
+      "T1070",
+      "T1069"
+    ],
+    [
+      "T1071",
+      "T1008"
+    ],
+    [
+      "T1072",
+      "T1061"
+    ],
+    [
+      "T1073",
+      "T1041"
+    ],
+    [
+      "T1074",
+      "T1073"
+    ],
+    [
+      "T1075",
+      "T1027"
+    ],
+    [
+      "T1076",
+      "T1044"
+    ],
+    [
+      "T1077",
+      "T1044"
+    ],
+    [
+      "T1078",
+      "T1044"
+    ],
+    [
+      "T1079",
+      "T1052"
+    ],
+    [
+      "T1080",
+      "T1053"
+    ],
+    [
+      "T1081",
+      "T1054"
+    ],
+    [
+      "T1082",
+      "T1047"
+    ],
+    [
+      "T1083",
+      "T1082"
+    ],
+    [
+      "T1084",
+      "T1049"
+    ],
+    [
+      "T1084",
+      "T1082"
+    ],
+    [
+      "T1085",
+      "T1082"
+    ],
+    [
+      "T1086",
+      "T1061"
+    ],
+    [
+      "T1086",
+      "T1028"
+    ],
+    [
+      "T1087",
+      "T1082"
+    ],
+    [
+      "T1088",
+      "T1084"
+    ],
+    [
+      "T1088",
+      "T1087"
+    ],
+    [
+      "T1089",
+      "T1064"
+    ],
+    [
+      "T1089",
+      "T1061"
+    ],
+    [
+      "T1090",
+      "T1061..T1089"
+    ]
+  ],
+  "rule": "edge [A, B]: A uses B"
+}

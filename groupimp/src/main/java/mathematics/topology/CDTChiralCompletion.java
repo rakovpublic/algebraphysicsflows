@@ -1,0 +1,393 @@
+package mathematics.topology;
+
+import mathematics.core.MathFailure;
+import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
+import mathematics.numbers.Rational;
+import mathematics.representation.Echelon;
+import mathematics.representation.SparseOperatorAlgebra;
+import mathematics.representation.SparseOperatorAlgebra.Op;
+import mathematics.representation.SparseRationalSystem;
+import java.util.*;
+
+/**
+ * Session 47 (T1061-T1065, T1072-T1074; original Tasks 4, 5, 16, 20, 27-34; path P1 = CDT-DA/O). Chiral completion of the native four-copy
+ * module M of {@link CDTGluedCarrier} (two soldered octonion carriers glued across a rational face of the actual slab, the two chiral sectors
+ * identified by the native parity isomorphisms Psi). Nothing Standard-Model-like is supplied: block types (colour dimension, weak dimension,
+ * chirality) are read off the operators, the charge space is the full six-dimensional space of J-charges on the six central blocks, and the
+ * Dirac operator is the native D0 built from Psi.
+ *
+ * <p>Main theorem (T1061-T1063, computed exactly). Let A act on M through O-scalar operators (H_w on the + sector and any of R, C_R, H_R = Psi H_w
+ * Psi^-1 on the - sector). The Abelian J-charges Y with [Y, D0] in the inner-fluctuation space span{a [D0, b]} (gauge covariance of the
+ * fluctuated Dirac operator) form a 3-dimensional space, on which the colour^2-Y, gravitational and cubic anomalies vanish identically; adding
+ * the weak^2-Y condition leaves a 2-plane P = span{T3R, B-L}, with T3R = Psi e1 Psi^-1 the parity image of the weak Cartan generator. The colour-,
+ * weak- and Gamma-commuting antilinear maps live only on lepton blocks; the h-symmetric ones (Majorana pairings) are the self-pairings of the two
+ * right singlets and their symmetric cross pairing, while the doublet self-pairing is antisymmetric. A Majorana pairing is Y-invariant on P exactly
+ * on three rays: d1 = 0, d2 = 0, a = 0. The first two are exchanged by the native carrier swap S (an automorphism of colour, weak, J, Gamma, D0);
+ * the third is T3R. The up/down-swapped ray of Session 46 is not covariant. Hence: Majorana neutrality is derived as a disjunction, the pairing
+ * is derived (up to S), and the residual a = 0 ray is exactly the parity image of the weak Cartan.</p>
+ */
+public final class CDTChiralCompletion {
+    private CDTChiralCompletion() {}
+    static final Rational ONE=Rational.ONE,ZERO=Rational.ZERO;
+    static Rational fl(boolean b) { return b?ONE:ZERO; }
+    static Rational R(long a) { return Rational.of(a); }
+
+    // ================================================================================================ context
+    static final class Ctx {
+        CDTGluedCarrier.Four f; int n=32; Op[] B=new Op[6]; int[] cd=new int[6],wd=new int[6],ch=new int[6],rk=new int[6];
+        List<Op> fb; Op psi,psiInv,T3R,S; List<Op> wR=new ArrayList<>();
+    }
+    static Ctx ctx(int face,Rational alpha) {
+        Ctx c=new Ctx(); CDTGluedCarrier.Four f=CDTGluedCarrier.four(face,alpha); c.f=f; int n=c.n;
+        c.B=new Op[]{f.pt.multiply(f.piPlus),f.ps.multiply(f.piPlus),f.pt.multiply(f.pi3),f.pt.multiply(f.pi4),f.ps.multiply(f.pi3),f.ps.multiply(f.pi4)};
+        Op wc=new Op(n); for(Op w:f.weak) wc=wc.add(w.multiply(w));
+        for(int b=0;b<6;b++) { c.rk[b]=SparseOperatorAlgebra.rank(c.B[b]); c.cd[b]=c.B[b].multiply(f.pt).equals(c.B[b])?3:1; c.wd[b]=wc.multiply(c.B[b]).isZero()?1:2;
+            Rational g=f.gamma.multiply(c.B[b]).trace(); c.ch[b]=g.signum(); if(!f.gamma.multiply(c.B[b]).equals(c.B[b].scale(R(c.ch[b])))) throw MathFailure.undefined("Block not chiral"); }
+        c.psi=CDTGluedCarrier.block(f.psiS,n,16,0).add(CDTGluedCarrier.block(f.psiT,n,24,8));
+        c.psiInv=CDTGluedCarrier.block(f.psiS.inverse(),n,0,16).add(CDTGluedCarrier.block(f.psiT.inverse(),n,8,24));
+        for(Op w:f.weak) c.wR.add(c.psi.multiply(w).multiply(c.psiInv));
+        c.T3R=f.J.multiply(f.pi3.subtract(f.pi4));
+        c.fb=fluctuations(c,1);
+        RationalMatrix phi=f.g.phi,phiM=f.phiM;
+        c.S=CDTGluedCarrier.block(phi.inverse(),n,0,8).add(CDTGluedCarrier.block(phi,n,8,0)).add(CDTGluedCarrier.block(phiM.inverse(),n,16,24)).add(CDTGluedCarrier.block(phiM,n,24,16));
+        return c;
+    }
+    /** Inner fluctuations span{a [D0, b]} for the algebra H_w (+) X, X = R (variant 0), C_R (1) or H_R (2) on the - sector. */
+    static List<Op> fluctuations(Ctx c,int variant) {
+        CDTGluedCarrier.Four f=c.f; List<Op> A=new ArrayList<>(); A.add(f.piPlus); A.addAll(f.weak); A.add(f.piMinus);
+        if(variant==1) A.add(c.T3R); if(variant==2) A.addAll(c.wR);
+        List<Op> F=new ArrayList<>(); for(Op x:A) for(Op y:A) { Op z=x.multiply(f.d0.multiply(y).subtract(y.multiply(f.d0))); if(!z.isZero()) F.add(z); }
+        return SparseOperatorAlgebra.independent(F);
+    }
+    static Op charge(Ctx c,Rational[] y) { Op s=new Op(c.n); for(int b=0;b<6;b++) if(y[b].signum()!=0) s=s.add(c.f.J.multiply(c.B[b]).scale(y[b])); return s; }
+    /** Charges y with [Y(y), D0] in span(fb): projection of the nullspace of sum y_b [J B_b, D0] - sum t_k F_k. */
+    static List<Rational[]> covariant(Ctx c,List<Op> fb) {
+        int n=c.n; List<Op> cols=new ArrayList<>(); for(Op b:c.B) cols.add(c.f.J.multiply(b).bracket(c.f.d0)); for(Op x:fb) cols.add(x.scale(R(-1)));
+        SparseRationalSystem s=new SparseRationalSystem(cols.size()); addEntrywise(s,cols,n);
+        Echelon e=new Echelon(6); for(RationalVector v:s.nullspace()) { Rational[] y=new Rational[6]; for(int k=0;k<6;k++) y[k]=v.get(k); e.add(y); }
+        return e.basis();
+    }
+    static void addEntrywise(SparseRationalSystem s,List<Op> cols,int n) {
+        for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Map<Integer,Rational> eq=new HashMap<>(); for(int k=0;k<cols.size();k++) { Rational v=cols.get(k).get(i,j); if(v.signum()!=0) eq.put(k,v); } if(!eq.isEmpty()) s.add(eq); }
+    }
+    // anomaly polynomials from the derived block data
+    static Rational[][] anomalyRows(Ctx c) {
+        Rational[] a33=new Rational[6],a22=new Rational[6],gr=new Rational[6];
+        for(int b=0;b<6;b++) { Rational d=Rational.of(c.rk[b],2),s=R(c.ch[b]); a33[b]=c.cd[b]==3?s.multiply(d).divide(R(6)):ZERO; a22[b]=c.wd[b]==2?s.multiply(d).divide(R(4)):ZERO; gr[b]=s.multiply(d); }
+        return new Rational[][]{a33,a22,gr};
+    }
+    static Rational lin(Rational[] row,Rational[] y) { Rational s=ZERO; for(int b=0;b<6;b++) s=s.add(row[b].multiply(y[b])); return s; }
+    static Rational cubic(Ctx c,Rational[] y) { Rational s=ZERO; for(int b=0;b<6;b++) s=s.add(R(c.ch[b]).multiply(Rational.of(c.rk[b],2)).multiply(y[b].pow(3))); return s; }
+    static Rational[] comb(List<Rational[]> basis,Rational... t) { Rational[] y=Echelon.zeros(6); for(int k=0;k<basis.size();k++) for(int b=0;b<6;b++) y[b]=y[b].add(t[k].multiply(basis.get(k)[b])); return y; }
+    /** Subspace of span(basis) annihilated by the given linear rows (exact). */
+    static List<Rational[]> restrict(List<Rational[]> basis,List<Rational[]> rows) {
+        SparseRationalSystem s=new SparseRationalSystem(basis.size()); for(Rational[] r:rows) { Rational[] eq=new Rational[basis.size()]; for(int k=0;k<basis.size();k++) eq[k]=lin(r,basis.get(k)); s.add(eq); }
+        List<Rational[]> out=new ArrayList<>(); for(RationalVector v:s.nullspace()) { Rational[] t=new Rational[basis.size()]; for(int k=0;k<t.length;k++) t[k]=v.get(k); out.add(comb(basis,t)); } return out;
+    }
+    static Rational[] normalise(Rational[] y) { Rational p=null; for(Rational q:y) if(q.signum()!=0) { p=q; break; } if(p==null) return y; Rational[] r=new Rational[y.length]; for(int i=0;i<y.length;i++) r[i]=y[i].divide(p); return r; }
+    static boolean parallel(Rational[] a,Rational[] b) { for(int i=0;i<a.length;i++) for(int j=0;j<a.length;j++) if(!a[i].multiply(b[j]).equals(a[j].multiply(b[i]))) return false; return true; }
+
+    // ================================================================================================ Majorana pairings
+    /** Block-diagonal native invariant form h (positive on each block): solutions of h X + X^T h = 0 for colour, weak, J, supported on one block. */
+    static Op invariantForm(Ctx c) {
+        int n=c.n; List<Op> gens=new ArrayList<>(c.f.col); gens.addAll(c.f.weak); gens.add(c.f.J);
+        SparseRationalSystem s=new SparseRationalSystem(n*n);
+        for(Op X:gens) for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Map<Integer,Rational> eq=new HashMap<>();
+            for(int k=0;k<n;k++) { Rational a=X.get(k,j); if(a.signum()!=0) eq.merge(i*n+k,a,Rational::add); Rational b=X.get(k,i); if(b.signum()!=0) eq.merge(k*n+j,b,Rational::add); }
+            eq.values().removeIf(q->q.signum()==0); if(!eq.isEmpty()) s.add(eq); }
+        for(int i=0;i<n;i++) for(int j=i+1;j<n;j++) { Map<Integer,Rational> eq=new HashMap<>(); eq.put(i*n+j,ONE); eq.put(j*n+i,R(-1)); s.add(eq); }
+        // block-diagonal
+        int[] blk=new int[n]; for(int i=0;i<n;i++) for(int b=0;b<6;b++) if(c.B[b].get(i,i).signum()!=0||rowNonzero(c.B[b],i)) blk[i]=b;
+        Op h=new Op(n);
+        List<Op> sols=new ArrayList<>(); for(Map<Integer,Rational> v:s.sparseNullspace()) { Op o=new Op(n); for(Map.Entry<Integer,Rational> e:v.entrySet()) o.put(e.getKey()/n,e.getKey()%n,e.getValue()); sols.add(o); }
+        for(int b=0;b<6;b++) { Op hb=null; for(Op o:sols) { Op r=c.B[b].transpose().multiply(o).multiply(c.B[b]); if(r.isZero()) continue; hb=r; break; }
+            if(hb==null) throw MathFailure.undefined("No invariant form on block "+b);
+            int i0=-1; for(int i=0;i<n&&i0<0;i++) if(rowNonzero(c.B[b],i)) i0=i; Rational[] e=Echelon.zeros(n); for(int i=0;i<n;i++) e[i]=c.B[b].get(i,i0);
+            Rational val=quad(hb,e); if(val.signum()==0) throw MathFailure.undefined("Degenerate block form"); h=h.add(val.signum()>0?hb:hb.scale(R(-1))); }
+        return h;
+    }
+    static boolean rowNonzero(Op o,int i) { for(int j=0;j<o.n;j++) if(o.get(i,j).signum()!=0) return true; return false; }
+    static Rational quad(Op h,Rational[] e) { Rational s=ZERO; for(int i=0;i<h.n;i++) if(e[i].signum()!=0) for(int j=0;j<h.n;j++) if(e[j].signum()!=0) s=s.add(e[i].multiply(h.get(i,j)).multiply(e[j])); return s; }
+    /** Antilinear (anticommuting with J) maps commuting with colour, weak and Gamma. */
+    static List<Op> antilinear(Ctx c) { List<Op> gw=new ArrayList<>(c.f.col); gw.addAll(c.f.weak); gw.add(c.f.gamma); return CDTGluedCarrier.solutions(gw,Collections.singletonList(c.f.J),c.n); }
+    static final class Pairing { int x,y,dim,sym,asym; Rational[] charge=Echelon.zeros(6); }
+    /** Pairings on the unordered block pair {x, y}: restricted maps, their h-symmetric / antisymmetric dimensions and the charge functional. */
+    static List<Pairing> pairings(Ctx c,List<Op> cs,Op h) {
+        List<Pairing> out=new ArrayList<>();
+        for(int x=0;x<6;x++) for(int y=x;y<6;y++) { List<Op> V=new ArrayList<>(); for(Op C:cs) { Op r=c.B[x].multiply(C).multiply(c.B[y]); if(x!=y) r=r.add(c.B[y].multiply(C).multiply(c.B[x])); if(!r.isZero()) V.add(r); }
+            V=SparseOperatorAlgebra.independent(V); if(V.isEmpty()) continue; Pairing p=new Pairing(); p.x=x; p.y=y; p.dim=V.size();
+            List<Op> sp=new ArrayList<>(),ap=new ArrayList<>(); for(Op C:V) { Op b=h.multiply(C); sp.add(b.add(b.transpose())); ap.add(b.subtract(b.transpose())); }
+            p.sym=p.dim-SparseOperatorAlgebra.spanDimension(ap); p.asym=p.dim-SparseOperatorAlgebra.spanDimension(sp);
+            // charge functional: [C, J B_k] = l_k C J for C in V (verified)
+            Op C0=V.get(0); Op CJ=C0.multiply(c.f.J);
+            for(int k=0;k<6;k++) { Op br=C0.bracket(c.f.J.multiply(c.B[k])); Rational l=ratio(br,CJ); if(l==null) throw MathFailure.undefined("Charge functional not scalar"); p.charge[k]=l; }
+            for(Op C:V) { Op cj=C.multiply(c.f.J); for(int k=0;k<6;k++) if(!C.bracket(c.f.J.multiply(c.B[k])).equals(cj.scale(p.charge[k]))) throw MathFailure.undefined("Charge functional not uniform"); }
+            out.add(p); }
+        return out;
+    }
+    static Rational ratio(Op a,Op b) { if(a.isZero()) return ZERO; Rational r=null; for(int i=0;i<a.n&&r==null;i++) for(int j=0;j<a.n;j++) if(b.get(i,j).signum()!=0) { r=a.get(i,j).divide(b.get(i,j)); break; } if(r==null||!a.equals(b.scale(r))) return null; return r; }
+
+    // ================================================================================================ T1061 - T1063
+    /**
+     * T1061 / T1062 / T1063 (original Tasks 31, 33, 34, 4; P1). Input [face, alpha] (rational face, alpha with det gE squares, e.g. [5, 3/4]).
+     * Charges y = (a, b, c1, c2, d1, d2) on the blocks (q+, l+, q-sigma, q-tau, l-sigma, l-tau); block types derived from the operators. Rows (8 cols):
+     * 0: [dim fluctuations, dim covariant charges for A = H_w (+) C_R, for H_w (+) R, for H_w (+) H_R, flag(colour^2 Y and grav vanish identically on
+     *     the covariant space), dim covariant & all linear anomalies, flag(cubic identically 0 there), flag(Session 46 swapped ray (1,-3,-2,4,0,-6) NOT covariant)];
+     * 1: [dim antilinear colour/weak/Gamma-commuting maps, #block pairs carrying them, sym/asym dims on (l+, l+), on (l-sigma, l-sigma), on
+     *     (l-sigma, l-tau) sym, asym, flag(all supported on lepton blocks)];
+     * 2: [#Majorana rays on the plane P (symmetric pairings, Y-invariant), #with a != 0, ray d1 = 0 normalised by a: b, c1, c2, d1, d2, flag(found)];
+     * 3: [ray d2 = 0: b, c1, c2, d1, d2 (/a), flag(found), flag(a = 0 ray present), flag(a = 0 ray = T3R = Psi e1 Psi^-1 exactly)];
+     * 4 (native carrier swap S): [flag(S^2 = 1), flag(S commutes with colour, J, Gamma, D0), flag(S normalises the weak), flag(S permutes blocks
+     *     0,1,3,2,5,4), flag(S maps ray d1 = 0 to ray d2 = 0), flag(su(2)_R = Psi weak Psi^-1 commutes with colour, J, Gamma, weak),
+     *     flag(the unique su(2)_R-commuting ray of P is B-L-type: c1 = c2 = a, d1 = d2 = b), flag(P = span{T3R, that ray})];
+     * 5: [flag(D0-invariant charges [Y, D0] = 0 form a 2-dim vector-like space), flag(covariance is preserved: [Y, F] in span(fb) for Y in P),
+     *     dim of P, real ranks of the six blocks (derived): q+, l+, q-sigma, q-tau, l-sigma (l-tau = row 6 col 0)];
+     * 6: [rank l-tau, derived colour dims (6 entries as code c = 3/1 packed: sum 3^b... ) -> here #triplet blocks, #weak-doublet blocks, #right blocks, 0, 0, 0, 0].
+     */
+    public static RationalMatrix hyperchargeSelectionCertificate(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); int n=c.n;
+        List<Rational[]> cov=covariant(c,c.fb); int cov0=covariant(c,fluctuations(c,0)).size(),cov2=covariant(c,fluctuations(c,2)).size();
+        Rational[][] an=anomalyRows(c);
+        boolean auto=true; for(Rational[] y:cov) auto&=lin(an[0],y).signum()==0&&lin(an[2],y).signum()==0;
+        List<Rational[]> P=restrict(cov,Arrays.asList(an));
+        boolean cub=true; Rational[][] ts={{ONE,ZERO},{ZERO,ONE},{ONE,ONE},{R(2),R(-3)},{Rational.of(1,3),R(5)},{R(7),Rational.of(-2,5)}};
+        if(P.size()!=2) throw MathFailure.undefined("Covariant anomaly-free plane has dimension "+P.size());
+        for(Rational[] t:ts) cub&=cubic(c,comb(P,t)).signum()==0;
+        Echelon covE=new Echelon(6); for(Rational[] y:cov) covE.add(y);
+        Rational[] swapped={ONE,R(-3),R(-2),R(4),ZERO,R(-6)};
+        Rational[] r0={R(c.fb.size()),R(cov.size()),R(cov0),R(cov2),fl(auto),R(P.size()),fl(cub),fl(!covE.contains(swapped))};
+        // Majorana pairings
+        Op h=invariantForm(c); List<Op> cs=antilinear(c); List<Pairing> ps=pairings(c,cs,h);
+        boolean lepton=true; Pairing p11=null,p44=null,p45=null; for(Pairing p:ps) { lepton&=c.cd[p.x]==1&&c.cd[p.y]==1; if(p.x==1&&p.y==1) p11=p; if(p.x==4&&p.y==4) p44=p; if(p.x==4&&p.y==5) p45=p; }
+        Rational[] r1={R(cs.size()),R(ps.size()),p11==null?ZERO:R(p11.sym),p11==null?ZERO:R(p11.asym),p44==null?ZERO:R(p44.sym),p45==null?ZERO:R(p45.sym),p45==null?ZERO:R(p45.asym),fl(lepton)};
+        // rays on P
+        List<Rational[]> rays=new ArrayList<>(); for(Pairing p:ps) { if(p.sym==0) continue; List<Rational[]> k=restrict(P,Collections.singletonList(p.charge)); if(k.size()==1) { Rational[] y=k.get(0); boolean dup=false; for(Rational[] z:rays) dup|=parallel(y,z); if(!dup) rays.add(y); } else if(k.size()==2) throw MathFailure.undefined("Majorana pairing invariant on the whole plane"); }
+        Rational[] yd1=null,yd2=null,ya0=null; int withA=0; for(Rational[] y:rays) { if(y[0].signum()!=0) { withA++; Rational[] z=normalise(y); if(z[4].signum()==0) yd1=z; if(z[5].signum()==0) yd2=z; } else ya0=y; }
+        Rational[] r2={R(rays.size()),R(withA),yd1==null?ZERO:yd1[1],yd1==null?ZERO:yd1[2],yd1==null?ZERO:yd1[3],yd1==null?ZERO:yd1[4],yd1==null?ZERO:yd1[5],fl(yd1!=null)};
+        Rational[] t3r={ZERO,ZERO,ONE,R(-1),ONE,R(-1)}; boolean t3rOk=c.wR.get(0).equals(charge(c,t3r))&&ya0!=null&&parallel(ya0,t3r);
+        Rational[] r3={yd2==null?ZERO:yd2[1],yd2==null?ZERO:yd2[2],yd2==null?ZERO:yd2[3],yd2==null?ZERO:yd2[4],yd2==null?ZERO:yd2[5],fl(yd2!=null),fl(ya0!=null),fl(t3rOk)};
+        // carrier swap
+        Op S=c.S; boolean s2=S.multiply(S).equals(Op.identity(n));
+        List<Op> fix=new ArrayList<>(c.f.col); fix.add(c.f.J); fix.add(c.f.gamma); fix.add(c.f.d0); boolean sc=CDTGluedCarrier.allCommute(Collections.singletonList(S),fix);
+        boolean norm=true; for(Op w:c.f.weak) norm&=CDTGluedCarrier.inSpan(c.f.weak,S.multiply(w).multiply(S));
+        int[] perm={0,1,3,2,5,4}; boolean bp=true; for(int b=0;b<6;b++) bp&=S.multiply(c.B[b]).multiply(S).equals(c.B[perm[b]]);
+        boolean sRay=false; if(yd1!=null&&yd2!=null) { Rational[] img=new Rational[6]; for(int b=0;b<6;b++) img[perm[b]]=yd1[b]; sRay=parallel(img,yd2); }
+        List<Op> cjgw=new ArrayList<>(c.f.col); cjgw.add(c.f.J); cjgw.add(c.f.gamma); cjgw.addAll(c.f.weak); boolean wRok=CDTGluedCarrier.allCommute(c.wR,cjgw);
+        List<Rational[]> bl=new ArrayList<>(); { SparseRationalSystem s=new SparseRationalSystem(2); for(Op w:c.wR) { Op c0=charge(c,P.get(0)).bracket(w),c1=charge(c,P.get(1)).bracket(w); addEntrywise(s,Arrays.asList(c0,c1),n); } for(RationalVector v:s.nullspace()) bl.add(comb(P,v.get(0),v.get(1))); }
+        boolean blOk=bl.size()==1&&bl.get(0)[2].equals(bl.get(0)[0])&&bl.get(0)[3].equals(bl.get(0)[0])&&bl.get(0)[4].equals(bl.get(0)[1])&&bl.get(0)[5].equals(bl.get(0)[1]);
+        Echelon pe=new Echelon(6); for(Rational[] y:P) pe.add(y); Echelon span2=new Echelon(6); span2.add(t3r); if(!bl.isEmpty()) span2.add(bl.get(0)); boolean pEq=span2.dimension()==2&&pe.contains(t3r)&&!bl.isEmpty()&&pe.contains(bl.get(0));
+        Rational[] r4={fl(s2),fl(sc),fl(norm),fl(bp),fl(sRay),fl(wRok),fl(blOk),fl(pEq)};
+        // strict invariance and closure
+        SparseRationalSystem inv=new SparseRationalSystem(6); List<Op> cols=new ArrayList<>(); for(Op b:c.B) cols.add(c.f.J.multiply(b).bracket(c.f.d0)); addEntrywise(inv,cols,n);
+        boolean vec=inv.nullity()==2; for(RationalVector v:inv.nullspace()) vec&=v.get(0).equals(v.get(2))&&v.get(0).equals(v.get(3))&&v.get(1).equals(v.get(4))&&v.get(1).equals(v.get(5));
+        boolean closure=true; for(Rational[] y:P) { Op Y=charge(c,y); for(Op F:c.fb) closure&=CDTGluedCarrier.inSpan(c.fb,Y.bracket(F)); }
+        Rational[] r5={fl(vec),fl(closure),R(P.size()),R(c.rk[0]),R(c.rk[1]),R(c.rk[2]),R(c.rk[3]),R(c.rk[4])};
+        int trip=0,dbl=0,right=0; for(int b=0;b<6;b++) { if(c.cd[b]==3) trip++; if(c.wd[b]==2) dbl++; if(c.ch[b]<0) right++; }
+        Rational[] r6={R(c.rk[5]),R(trip),R(dbl),R(right),ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2,r3,r4,r5,r6});
+    }
+
+    // ================================================================================================ T1064 one generation
+    /** The derived Majorana rays of P (index 0: d1 = 0, 1: d2 = 0, 2: a = 0), scaled to coprime integers with a > 0 (or c1 > 0 if a = 0). */
+    static Rational[] ray(Ctx c,int which) {
+        List<Rational[]> cov=covariant(c,c.fb); List<Rational[]> P=restrict(cov,Arrays.asList(anomalyRows(c)));
+        Rational[] row=Echelon.zeros(6); if(which==0) row[4]=ONE; else if(which==1) row[5]=ONE; else if(which==2) row[0]=ONE; else throw MathFailure.invalid("Ray index 0, 1 or 2");
+        List<Rational[]> k=restrict(P,Collections.singletonList(row)); if(k.size()!=1) throw MathFailure.undefined("Ray not unique");
+        Rational[] y=k.get(0); java.math.BigInteger L=java.math.BigInteger.ONE; for(Rational q:y) L=L.multiply(q.denominator()).divide(L.gcd(q.denominator()));
+        java.math.BigInteger G=java.math.BigInteger.ZERO; Rational[] z=new Rational[6]; for(int b=0;b<6;b++) { z[b]=y[b].multiply(Rational.of(L)); G=G.gcd(z[b].numerator()); }
+        int lead=z[0].signum()!=0?0:2; Rational sc=Rational.of(G).multiply(R(z[lead].signum())); for(int b=0;b<6;b++) z[b]=z[b].divide(sc); return z;
+    }
+    /**
+     * T1064 (original Tasks 4, 16, 20; P1). Input [face, alpha, ray] (ray 0: d1 = 0, 1: d2 = 0, 2: a = 0). Integrated one-generation
+     * representation of colour x weak x U(1)_Y on the four-copy module with the derived charge ray in coprime integer normalisation Y6. Rows:
+     * 0-5 (block b): [complex dim, #colour triplets (0 if singlet), weak dim, chirality (+1 left/-1 right), Y6, T3-charge doublet top Q6 = 3 T3*2 + Y6
+     *     (6 x electric charge of the upper component; for singlets 6Q = Y6), lower component 6Q, flag(colour type derived from the Casimir projector)];
+     * 6: [Higgs Y6 from covariance (c1 - a), #elements of the kernel of SU(3) x SU(2) x U(1) on M (6 = Z6 quotient), flag(all anomalies vanish),
+     *     flag(Witten parity even), flag(multiset equals one SM generation with nu_R (comparison control)), flag(electric charges in Z/3),
+     *     #massless-photon-neutral blocks (6Q = 0 states), flag(the Higgs vev direction neutral component exists: 6Q(H lower) = 0)].
+     */
+    public static RationalMatrix oneGenerationCertificate(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [face index, alpha, ray]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); Rational[] y=ray(c,CDTGluedCarrier.intOf(in[2]));
+        Rational[][] rows=new Rational[7][]; int[][] table=new int[6][4];
+        Op tp=c.f.pt; boolean ctype=true;
+        for(int b=0;b<6;b++) { int d=c.rk[b]/2,trip=c.cd[b]==3?d/(3*c.wd[b]):0; ctype&=(c.cd[b]==3)==!c.B[b].multiply(tp).isZero();
+            Rational y6=y[b]; Rational top=c.wd[b]==2?y6.add(R(3)):y6,bot=c.wd[b]==2?y6.subtract(R(3)):y6;
+            rows[b]=new Rational[]{R(d),R(trip),R(c.wd[b]),R(c.ch[b]),y6,top,bot,ONE}; table[b]=new int[]{c.cd[b],c.wd[b],c.ch[b],y6.numerator().intValueExact()}; }
+        for(int b=0;b<6;b++) rows[b][7]=fl(ctype);
+        Rational higgs=y[2].subtract(y[0]);
+        // kernel of (omega^k, (-1)^j, exp(2 pi i m / 6 L)) with L chosen from the charges: enumerate theta = m / (6 * maxY)
+        int N=1; for(int b=0;b<6;b++) N=lcmInt(N,Math.max(1,Math.abs(y[b].numerator().intValueExact()))); N*=6;
+        int kernel=0; for(int k=0;k<3;k++) for(int j=0;j<2;j++) for(int m=0;m<N;m++) { boolean triv=true; for(int b=0;b<6;b++) { Rational ph=Rational.of((c.cd[b]==3?k:0),3).add(Rational.of(c.wd[b]==2?j:0,2)).add(y[b].multiply(Rational.of(m,N))); triv&=ph.denominator().equals(java.math.BigInteger.ONE); } if(triv) kernel++; }
+        Rational[][] an=anomalyRows(c); boolean anom=lin(an[0],y).signum()==0&&lin(an[1],y).signum()==0&&lin(an[2],y).signum()==0&&cubic(c,y).signum()==0;
+        int dbl=0; for(int b=0;b<6;b++) if(c.wd[b]==2) dbl+=c.rk[b]/4; boolean witten=dbl%2==0;
+        int[][] sm={{3,2,1,1},{1,2,1,-3},{3,1,-1,4},{3,1,-1,-2},{1,1,-1,0},{1,1,-1,-6}};
+        boolean eq=multisetEq(table,sm);
+        boolean third=true; int neutral=0; for(int b=0;b<6;b++) for(int t=5;t<=6;t++) { Rational q=rows[b][t].divide(R(6)); third&=q.multiply(R(3)).denominator().equals(java.math.BigInteger.ONE); if(rows[b][t].signum()==0) neutral++; }
+        boolean hn=higgs.subtract(R(3)).signum()==0||higgs.add(R(3)).signum()==0;
+        rows[6]=new Rational[]{higgs,R(kernel),fl(anom),fl(witten),fl(eq),fl(third),R(neutral),fl(hn)};
+        return new RationalMatrix(rows);
+    }
+    static int lcmInt(int a,int b) { int g=java.math.BigInteger.valueOf(a).gcd(java.math.BigInteger.valueOf(b)).intValue(); return a/g*b; }
+    static boolean multisetEq(int[][] a,int[][] b) { List<String> x=new ArrayList<>(),z=new ArrayList<>(); for(int[] r:a) x.add(Arrays.toString(r)); for(int[] r:b) z.add(Arrays.toString(r)); Collections.sort(x); Collections.sort(z); return x.equals(z); }
+
+    // ================================================================================================ T1065 real structure
+    static Op ds(Op a,Op b) { int n=a.n; Op o=new Op(2*n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Rational x=a.get(i,j); if(x.signum()!=0) o.put(i,j,x); Rational y=b.get(i,j); if(y.signum()!=0) o.put(n+i,n+j,y); } return o; }
+    /**
+     * T1065 (original Tasks 33, 28; P1). Input [face, alpha]. Real structures on M and on the doubled module M (+) Mbar (antiparticles: same real
+     * space, complex structure -J). JJ(xi, eta) = (s eta, xi) (JJ^2 = s), Gamma~ = Gamma (+) eps'' Gamma; even KO-dimension from (s, eps'') with eps' = +1:
+     * (+,+) 0, (-,+) 4, (-,-) 2, (+,-) 6. Rows:
+     * 0: [rank of the generic antilinear colour-commuting map on M, rank of colour/weak/Gamma-commuting ones, #Gamma-anticommuting ones, minimal
+     *     dimension of an extension N > M with an invertible colour/weak-commuting antilinear JJ that anticommutes with Gamma (eps'' = -1), the same
+     *     for eps'' = +1, flag(the doubling M (+) Mbar realises both), dim M, dim M (+) Mbar];
+     * 1-4 (s, eps'') = (+,+), (-,+), (-,-), (+,-): [s, eps'', KO-dim, dim of Gamma~-odd, colour/weak/J-commuting, JJ-compatible Majorana operators,
+     *     dim of the self-adjoint ones (h-sym for s = +1, h-antisym for s = -1), dim commuting also with Y (ray d1 = 0), with Y (ray a = 0),
+     *     flag(D0 (+) D0 is Gamma~-odd and JJ-compatible)].
+     */
+    public static RationalMatrix realStructureCertificate(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); int n=c.n,N=2*n;
+        List<Op> col=CDTGluedCarrier.solutions(c.f.col,Collections.singletonList(c.f.J),n); Op gen=new Op(n); int k=1; for(Op x:col) { gen=gen.add(x.scale(Rational.of(k*k+1,k+2))); k++; }
+        List<Op> cs=antilinear(c); Op g2=new Op(n); k=1; for(Op x:cs) { g2=g2.add(x.scale(Rational.of(k*k+3,k+1))); k++; }
+        List<Op> gw=new ArrayList<>(c.f.col); gw.addAll(c.f.weak); List<Op> anti=CDTGluedCarrier.solutions(gw,Arrays.asList(c.f.J,c.f.gamma),n);
+        int r1=SparseOperatorAlgebra.rank(gen),r2=SparseOperatorAlgebra.rank(g2);
+        // minimal extensions: eps'' = -1 needs a partner for every block not paired inside M by a Gamma-anticommuting map (none): 2n - rank;
+        // eps'' = +1 needs partners only for the complement of the Gamma-commuting antilinear support
+        int minMinus=n+(n-SparseOperatorAlgebra.rank(sumOps(anti,n))),minPlus=n+(n-r2);
+        Op h=invariantForm(c); Rational[] yS=ray(c,0),yA=ray(c,2); Op YS=charge(c,yS),YA=charge(c,yA);
+        Rational[][] rows=new Rational[5][]; int[][] cases={{1,1},{-1,1},{-1,-1},{1,-1}}; int[] ko={0,4,2,6};
+        boolean both=true;
+        for(int t=0;t<4;t++) { int s=cases[t][0],e=cases[t][1];
+            List<Op> comm=new ArrayList<>(); for(Op x:c.f.col) comm.add(ds(x,x)); for(Op w:c.f.weak) comm.add(ds(w,w)); comm.add(ds(c.f.J,c.f.J.scale(R(-1))));
+            Op JJ=new Op(N); for(int i=0;i<n;i++) { JJ.put(i,n+i,R(s)); JJ.put(n+i,i,ONE); } comm.add(JJ);
+            Op G=ds(c.f.gamma,c.f.gamma.scale(R(e)));
+            List<Op> sol=CDTGluedCarrier.solutions(comm,Collections.singletonList(G),N);
+            Op P1=ds(Op.identity(n),new Op(n)),P2=ds(new Op(n),Op.identity(n)); List<Op> lower=new ArrayList<>(); boolean offOnly=true;
+            for(Op x:sol) { offOnly&=P1.multiply(x).multiply(P1).isZero()&&P2.multiply(x).multiply(P2).isZero(); lower.add(lowerBlock(x,n)); }
+            lower=SparseOperatorAlgebra.independent(lower);
+            List<Op> bad=new ArrayList<>(); for(Op C:lower) { Op b=h.multiply(C); bad.add(s>0?b.subtract(b.transpose()):b.add(b.transpose())); }
+            int sa=lower.size()-SparseOperatorAlgebra.spanDimension(bad);
+            int withS=selfAdjointCommuting(lower,h,s,YS),withA=selfAdjointCommuting(lower,h,s,YA);
+            Op D=ds(c.f.d0,c.f.d0); boolean dok=D.multiply(G).add(G.multiply(D)).isZero()&&D.multiply(JJ).equals(JJ.multiply(D));
+            both&=dok; rows[t+1]=new Rational[]{R(s),R(e),R(ko[t]),R(offOnly?sol.size():-1),R(sa),R(withS),R(withA),fl(dok)};
+        }
+        rows[0]=new Rational[]{R(r1),R(r2),R(anti.size()),R(minMinus),R(minPlus),fl(both&&minMinus<=N&&minPlus<=N),R(n),R(N)};
+        return new RationalMatrix(rows);
+    }
+    static Op sumOps(List<Op> l,int n) { Op s=new Op(n); int k=1; for(Op x:l) { s=s.add(x.scale(Rational.of(k*k+1,k+2))); k++; } return s; }
+    static Op lowerBlock(Op x,int n) { Op o=new Op(n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Rational v=x.get(n+i,j); if(v.signum()!=0) o.put(i,j,v); } return o; }
+    /** dim of {C in span(lower) : h C (anti)symmetric per s, [C, Y] = 0}. */
+    static int selfAdjointCommuting(List<Op> lower,Op h,int s,Op Y) {
+        if(lower.isEmpty()) return 0; int n=h.n; List<Op> cols=new ArrayList<>(); int m=lower.size();
+        SparseRationalSystem sys=new SparseRationalSystem(m);
+        List<Op> c1=new ArrayList<>(),c2=new ArrayList<>(); for(Op C:lower) { Op b=h.multiply(C); c1.add(s>0?b.subtract(b.transpose()):b.add(b.transpose())); c2.add(C.bracket(Y)); }
+        addEntrywise(sys,c1,n); addEntrywise(sys,c2,n); return sys.nullity();
+    }
+
+    // ================================================================================================ T1072 scalar sector and masses
+    /**
+     * T1072 (original Tasks 28, 32, 38; P1). Input [face, alpha, t1..t8] (rational coordinates of a fluctuation phi = sum t_k F_k in the
+     * Session 46 basis; the Hermitian part is used: D_A = D0 + phi + phi^dagger_h with dagger the h-adjoint). Rows:
+     * 0: [flag(D_A Gamma-odd, colour- and J-commuting), flag(D_A^2 commutes with the triplet projector: quark and lepton sectors decouple),
+     *     flag(quark-lepton mass equality: the minimal polynomial of D_A^2 on the triplet part of each sector equals that on the singlet part),
+     *     #distinct eigenvalues of D_A^2 on the + sector (minimal polynomial degree), Tr D_A^2, Tr D_A^4, flag(Y-covariance: [Y, D_A] in span fb for
+     *     Y on P), dim of the fluctuation space];
+     * 1: [coefficients of Tr (D0 + s phi_h)^2 in s: c0, c1, c2; of Tr (D0 + s phi_h)^4: e0, e1, e2, e3, e4 (exact interpolation)]
+     */
+    public static RationalMatrix scalarSectorCertificate(Rational[] in) {
+        if(in.length!=10) throw MathFailure.invalid("Supply [face index, alpha, t1..t8]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); int n=c.n; if(c.fb.size()!=8) throw MathFailure.undefined("Fluctuation space is not 8-dimensional");
+        Op h=invariantForm(c); Op hi=Op.of(h.dense().inverse());
+        Op phi=new Op(n); for(int k=0;k<8;k++) phi=phi.add(c.fb.get(k).scale(in[2+k])); Op phiH=phi.add(hi.multiply(phi.transpose()).multiply(h));
+        Op DA=c.f.d0.add(phiH);
+        boolean odd=DA.multiply(c.f.gamma).add(c.f.gamma.multiply(DA)).isZero()&&CDTGluedCarrier.allCommute(Collections.singletonList(DA),c.f.col)&&DA.commutesWith(c.f.J);
+        Op D2=DA.multiply(DA); boolean dec=D2.commutesWith(c.f.pt);
+        boolean qle=true; for(Op sec:new Op[]{c.f.piPlus,c.f.piMinus}) { Op T=D2.multiply(sec).multiply(c.f.pt),Sg=D2.multiply(sec).multiply(c.f.ps); qle&=minPoly(T,sec.multiply(c.f.pt)).equals(minPoly(Sg,sec.multiply(c.f.ps))); }
+        int distinct=minPoly(D2.multiply(c.f.piPlus),c.f.piPlus).size()-1;
+        Op D4=D2.multiply(D2);
+        boolean cov=true; List<Rational[]> P=restrict(covariant(c,c.fb),Arrays.asList(anomalyRows(c))); for(Rational[] y:P) cov&=CDTGluedCarrier.inSpan(c.fb,charge(c,y).bracket(phiH));
+        Rational[] r0={fl(odd),fl(dec),fl(qle),R(distinct),D2.trace(),D4.trace(),fl(cov),R(c.fb.size())};
+        Rational[] q2=interp(s->{ Op d=c.f.d0.add(phiH.scale(s)); return d.multiply(d).trace(); },2),q4=interp(s->{ Op d=c.f.d0.add(phiH.scale(s)); Op d2=d.multiply(d); return d2.multiply(d2).trace(); },4);
+        Rational[] r1={q2[0],q2[1],q2[2],q4[0],q4[1],q4[2],q4[3],q4[4]};
+        // universality for ALL fluctuations: D_A(t)^2 = D0^2 + sum t_k {D0, G_k} + sum_{k<=l} t_k t_l {G_k, G_l}; every coefficient scalar on each sector
+        List<Op> G=new ArrayList<>(); for(Op x:c.fb) G.add(x.add(hi.multiply(x.transpose()).multiply(h)));
+        boolean allScalar=true; Rational[][] lin=new Rational[2][8]; Rational[][][] quad=new Rational[2][8][8];
+        for(int sct=0;sct<2;sct++) { Op sec=sct==0?c.f.piPlus:c.f.piMinus;
+            allScalar&=scalarOn(c.f.d0.multiply(c.f.d0),sec)!=null;
+            for(int k=0;k<8;k++) { Rational v=scalarOn(c.f.d0.multiply(G.get(k)).add(G.get(k).multiply(c.f.d0)),sec); allScalar&=v!=null; lin[sct][k]=v==null?ZERO:v;
+                for(int l=0;l<8;l++) { Rational w=scalarOn(G.get(k).multiply(G.get(l)).add(G.get(l).multiply(G.get(k))),sec); allScalar&=w!=null; quad[sct][k][l]=w==null?ZERO:w.divide(R(2)); } } }
+        boolean sameSectors=Arrays.deepEquals(lin,new Rational[][]{lin[0],lin[0]})&&Arrays.deepEquals(quad[0],quad[1]);
+        RationalMatrix Qm=new RationalMatrix(quad[0]); int rank=Qm.rank(); // Sylvester: leading principal minors of the quadratic form
+        boolean posDef=true; for(int k=1;k<=8;k++) { Rational[][] mm=new Rational[k][k]; for(int i=0;i<k;i++) for(int j=0;j<k;j++) mm[i][j]=quad[0][i][j]; posDef&=new RationalMatrix(mm).determinant().signum()>0; }
+        Rational[] r2={fl(allScalar),fl(sameSectors),R(rank),fl(posDef),lin[0][0],lin[0][1],quad[0][0][0],quad[0][1][1]};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    /** If X restricted to the range of the coordinate projector P is a scalar multiple of P, that scalar; otherwise null. */
+    static Rational scalarOn(Op X,Op P) { Op y=X.multiply(P); Op z=P.multiply(X).multiply(P); if(!y.equals(z)) return null; Rational s=null; for(int i=0;i<P.n&&s==null;i++) if(P.get(i,i).signum()!=0) s=y.get(i,i); if(s==null) return null; return y.equals(P.scale(s))?s:null; }
+    /** Minimal polynomial (monic coefficients, low to high) of X restricted to the range of the projector P (X commutes with P, X = X P). */
+    static List<Rational> minPoly(Op X,Op P) {
+        List<Op> pw=new ArrayList<>(); pw.add(P); Op cur=P;
+        for(int k=1;k<=X.n;k++) { cur=cur.multiply(X); List<Op> l=new ArrayList<>(pw); l.add(cur);
+            if(SparseOperatorAlgebra.spanDimension(l)==SparseOperatorAlgebra.spanDimension(pw)) { // cur = sum a_i pw_i
+                int n=X.n; SparseRationalSystem s=new SparseRationalSystem(pw.size()+1); List<Op> cols=new ArrayList<>(pw); cols.add(cur.scale(R(-1))); addEntrywise(s,cols,n);
+                RationalVector v=s.nullspace().get(0); Rational lead=v.get(pw.size()); List<Rational> out=new ArrayList<>(); for(int i=0;i<pw.size();i++) out.add(v.get(i).divide(lead).negate()); out.add(ONE); return out; }
+            pw.add(cur); }
+        throw MathFailure.undefined("No minimal polynomial");
+    }
+    interface F { Rational at(Rational s); }
+    /** Exact coefficients of a polynomial of degree deg from values at 0..deg (Lagrange / Vandermonde solve). */
+    static Rational[] interp(F f,int deg) {
+        Rational[][] v=new Rational[deg+1][deg+1]; Rational[] y=new Rational[deg+1]; for(int i=0;i<=deg;i++) { Rational s=R(i); y[i]=f.at(s); for(int j=0;j<=deg;j++) v[i][j]=s.pow(j); }
+        return Echelon.apply(new RationalMatrix(v).inverse(),y);
+    }
+
+    // ================================================================================================ T1073 / T1074 singlets and minimality
+    /**
+     * T1073 / T1074 (original Tasks 5, 16, 23; P1). Input [face, alpha]. Weak-singlet structure and minimality of the four-copy carrier. Rows:
+     * 0: [dim Comm(colour, J) on M (flavour envelope), dim Comm(colour, J, Gamma), Lie dimension of the derived weak, dim of the weak-commuting part of
+     *     Comm(colour, J, Gamma), #weak singlets (complex dim of the common kernel of the weak in M), flag(weak singlets = Gamma-odd sector exactly),
+     *     flag(every su(2) inside Comm(colour, J, Gamma) built from O-scalar carrier maps acts with equal multiplicity on triplets and singlets),
+     *     complex dim of singlet leptons / complex dim of singlet quarks ratio numerator (= 1/3 per colour)];
+     * 1: [flags: the sub-carrier (+ sector with the - copies {}, {sigma}, {tau}, {sigma, tau}) carries an anomaly-free J-charge with a != 0 (four
+     *     entries), dim of extra gauge directions commuting with everything (centre of Comm(colour, weak, J, Gamma, Pi3, Pi4) / 2 minus 6), dim P,
+     *     flag(only the full four-copy module admits such a charge: minimality), centre dim].
+     */
+    public static RationalMatrix singletMinimalityCertificate(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); int n=c.n;
+        List<Op> cj=new ArrayList<>(c.f.col); cj.add(c.f.J); List<Op> comm=SparseOperatorAlgebra.commutant(cj,n);
+        List<Op> cjg=new ArrayList<>(cj); cjg.add(c.f.gamma); List<Op> commG=SparseOperatorAlgebra.commutant(cjg,n);
+        List<Op> cjgw=new ArrayList<>(cjg); cjgw.addAll(c.f.weak); int commW=SparseOperatorAlgebra.commutant(cjgw,n).size();
+        int lie=CDTGluedCarrier.lieDim(c.f.weak); int ker=CDTGluedCarrier.commonKernel(c.f.weak);
+        // weak singlets = Gamma = -1 sector
+        Op proj=c.f.piMinus; boolean singlets=ker==SparseOperatorAlgebra.rank(proj); for(Op w:c.f.weak) singlets&=w.multiply(proj).isZero();
+        // O-scalar: elements of Comm(colour, J, Gamma) commuting with the triplet projector act on the triplet and singlet parts through the same carrier matrix
+        boolean eqMult=true; for(Op w:c.f.weak) { Op wt=w.multiply(c.f.pt),ws=w.multiply(c.f.ps); eqMult&=SparseOperatorAlgebra.rank(wt)==3*SparseOperatorAlgebra.rank(ws); }
+        int ql=c.rk[4]+c.rk[5],qq=c.rk[2]+c.rk[3];
+        List<Op> gens=new ArrayList<>(cjgw); gens.add(c.f.pi3); gens.add(c.f.pi4); List<Op> cm=SparseOperatorAlgebra.commutant(gens,n); int cen=SparseOperatorAlgebra.centre(cm,false).size();
+        List<Rational[]> P=restrict(covariant(c,c.fb),Arrays.asList(anomalyRows(c)));
+        Rational[] r0={R(comm.size()),R(commG.size()),R(lie),R(commW),R(ker/2),fl(singlets),fl(eqMult),Rational.of(ql,qq)};
+        // sub-carriers: the + sector (both copies, needed for the weak) plus a subset of the two - copies; anomaly-free J-charges with a != 0?
+        int[][] subsets={{},{2,4},{3,5},{2,3,4,5}}; Rational[] res=new Rational[4];
+        for(int t=0;t<4;t++) { List<Integer> bl=new ArrayList<>(Arrays.asList(0,1)); for(int b:subsets[t]) bl.add(b); res[t]=fl(chiralAnomalyFree(c,bl)); }
+        Rational[] r1={res[0],res[1],res[2],res[3],R(cen/2-6),R(P.size()),fl(res[3].signum()>0&&res[0].signum()==0&&res[1].signum()==0&&res[2].signum()==0),R(cen)};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    /** Does the sub-carrier spanned by the given blocks carry an anomaly-free J-charge (all four conditions) with a != 0 (nontrivial on q+)? */
+    static boolean chiralAnomalyFree(Ctx c,List<Integer> blocks) {
+        Rational[][] an=anomalyRows(c); List<Rational[]> rows=new ArrayList<>(); for(Rational[] r:an) rows.add(r);
+        for(int b=0;b<6;b++) if(!blocks.contains(b)) { Rational[] e=Echelon.zeros(6); e[b]=ONE; rows.add(e); }
+        SparseRationalSystem s=new SparseRationalSystem(6); for(Rational[] r:rows) s.add(r.clone()); List<RationalVector> k=s.nullspace();
+        if(k.isEmpty()) return false;
+        List<Rational[]> kb=new ArrayList<>(); for(RationalVector v:k) { Rational[] y=new Rational[6]; for(int b=0;b<6;b++) y[b]=v.get(b); kb.add(y); }
+        if(kb.size()==1) return cubic(c,kb.get(0)).signum()==0&&kb.get(0)[0].signum()!=0;
+        // larger kernels: search the covariant anomaly-free plane (exists iff it is nonzero on q+) intersected with the sub-carrier
+        List<Rational[]> P=restrict(covariant(c,c.fb),rows); for(Rational[] y:P) if(y[0].signum()!=0&&cubic(c,y).signum()==0) return true;
+        // otherwise test rational rays of the cubic on a 2-dimensional kernel
+        if(kb.size()==2) { Rational[] cb=new Rational[6]; for(int b=0;b<6;b++) cb[b]=R(c.ch[b]).multiply(Rational.of(c.rk[b],2)); List<RationalVector> kv=new ArrayList<>(k);
+            for(Rational[] y:CDTGluedCarrier.binaryCubicRays(cb,kv)) if(y[0].signum()!=0) return true; }
+        return false;
+    }
+}

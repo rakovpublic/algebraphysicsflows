@@ -1,0 +1,101 @@
+{
+  "session": 47,
+  "date": "2026-12-12",
+  "input_head": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+  "parent": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session46 source IS on the remote branch: 45648b8 (parent 1985d7a; author placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session46 local commit 087dd0b (checked file-by-file against the Session46 ZIP) plus one extra root file pax_global_header (git-archive metadata '52 comment=087dd0b274bc9407ba5b8cf320e23cbb47fb2e9a'), removed in Session47. The Session46 records' 'not pushed' statement is stale as CURRENT provenance; the historical record is kept unchanged.",
+  "working_tree": "Session47 committed locally on top of 45648b8 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1091",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46)",
+  "paths": [
+    {
+      "path": "P1",
+      "name": "CDT-DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T1061",
+        "T1062",
+        "T1063",
+        "T1064",
+        "T1065",
+        "T1066",
+        "T1067",
+        "T1068",
+        "T1069",
+        "T1070",
+        "T1072",
+        "T1073",
+        "T1074",
+        "T1086",
+        "T1089"
+      ],
+      "concrete_progress": "D0-covariant anomaly-free plane P derived; Majorana disjunction {d1=0, d2=0, a=0} with d1/d2 S-equivalent; SM one generation CONDITIONAL on Higgs neutrality; alpha conic family, Q(sqrt 6) forced and refinement-stable; Inv3 = 17 and anomaly vanishing on P; finite spectral couplings sin^2 = 3/8 CONDITIONAL.",
+      "remaining": "native Higgs-neutrality/ray selection; fold datum; continuum Dirac; generations; hierarchy."
+    },
+    {
+      "path": "P2",
+      "name": "CST-DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T1079",
+        "T1080"
+      ],
+      "concrete_progress": "exact first-order curved BD expectation; order-derivable spin data",
+      "remaining": "asymptotics; spin connection from density"
+    },
+    {
+      "path": "P3",
+      "name": "CFS-DA/O",
+      "status": "OPEN",
+      "tasks": [
+        "T1082",
+        "T1083",
+        "T1085",
+        "T1087"
+      ],
+      "concrete_progress": "scaling to K_gamma; bracket [0.9607581, 1.0354479]; uniform unstable; support >= 13 (no single polarisation)",
+      "remaining": "SDP bound / minimiser; continuum"
+    },
+    {
+      "path": "P4",
+      "name": "CDT-Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T1071",
+        "T1075",
+        "T1076",
+        "T1077",
+        "T1078"
+      ],
+      "concrete_progress": "no-gos: triality/colour, Der(TT) colour, unique hypercharge, z-odd Dirac",
+      "remaining": "colour mechanism; charge selection; real structure"
+    },
+    {
+      "path": "P5",
+      "name": "CST-Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T1081"
+      ],
+      "concrete_progress": "no faithful refinement-compatible Inc -> TT map",
+      "remaining": "non-faithful couplings"
+    },
+    {
+      "path": "P6",
+      "name": "CFS-Two-Tier",
+      "status": "OPEN",
+      "tasks": [
+        "T1084",
+        "T1085",
+        "T1088"
+      ],
+      "concrete_progress": "min S_TT = 2 min S_P3 exactly; partial locking; support >= 13",
+      "remaining": "minimiser; continuum"
+    }
+  ],
+  "rule": "A path closes only with every SM gate derived natively; none does."
+}

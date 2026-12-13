@@ -1,0 +1,62 @@
+{
+ "session": 47,
+ "input_head": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+ "environment": {
+  "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+  "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+  "python": "3.14",
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+ },
+ "baseline": {
+  "head": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+  "maven": {
+   "result": "BUILD SUCCESS",
+   "suites": 279,
+   "tests": 2040,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "duration": "01:19 h",
+   "start": "2026-12-12T22:06:33Z",
+   "end": "2026-12-12T23:25:39Z"
+  }
+ },
+ "final": {
+  "head": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b + Session47 working tree (identical to the Session47 commit)",
+  "maven": {
+   "result": "BUILD SUCCESS",
+   "suites": 280,
+   "tests": 2058,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "duration": "50:04 min",
+   "start": "2026-12-12T23:31:37Z",
+   "end": "2026-12-13T00:21:43Z"
+  },
+  "python": {
+   "tests": 551,
+   "result": "OK",
+   "duration": "1413 s",
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p \"test_*.py\"",
+   "note": "earlier run before probe regeneration: 1 expected failure (snapshot 3644 != 3668), fixed"
+  },
+  "targeted": {
+   "Task1061PlusSession47Test": "18/18 pass",
+   "test_task1061_plus_independent": "13/13 OK"
+  },
+  "checks": {
+   "sync_native_catalog --check": "PASS (3668 operations, 142 builders)",
+   "coverage --check": "PASS (4217 concepts, after regeneration)",
+   "continuation_native_probe --check": "PASS (63 outputs; snapshot.operations 3644 -> 3668)",
+   "generate_reference_fixtures --check": "PASS (104 cases)",
+   "git diff --check": "clean"
+  }
+ },
+ "ci": {
+  "status": "CI_NOT_RUN",
+  "reason": "no workflow run queried; nothing pushed"
+ },
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36"
+}

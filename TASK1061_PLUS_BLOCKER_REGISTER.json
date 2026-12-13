@@ -1,0 +1,100 @@
+{
+  "session": 47,
+  "date": "2026-12-12",
+  "input_head": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+  "parent": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session46 source IS on the remote branch: 45648b8 (parent 1985d7a; author placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session46 local commit 087dd0b (checked file-by-file against the Session46 ZIP) plus one extra root file pax_global_header (git-archive metadata '52 comment=087dd0b274bc9407ba5b8cf320e23cbb47fb2e9a'), removed in Session47. The Session46 records' 'not pushed' statement is stale as CURRENT provenance; the historical record is kept unchanged.",
+  "working_tree": "Session47 committed locally on top of 45648b8 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1091",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46)",
+  "blockers": [
+    {
+      "id": "B47-1",
+      "path": "P1",
+      "blocker": "Higgs-neutrality / ray selection",
+      "exact_reason": "T3R ray anomaly free and Majorana-compatible; excluded only by supplied Higgs neutrality (T1063); KO 6 does not select (T1065)",
+      "next": "native dynamics fixing the Higgs block charge"
+    },
+    {
+      "id": "B47-2",
+      "path": "P1",
+      "blocker": "fold datum",
+      "exact_reason": "no flat fold vector/line section on any refinement kind (T1066)",
+      "next": "action-based fold selection"
+    },
+    {
+      "id": "B47-3",
+      "path": "P1",
+      "blocker": "continuum Dirac",
+      "exact_reason": "no native refinement sequence with spectral control (T1069/T1070)",
+      "next": "define refinement tower and prove spectral convergence"
+    },
+    {
+      "id": "B47-4",
+      "path": "P1",
+      "blocker": "generations",
+      "exact_reason": "single four-copy module = one generation; triality incompatible with colour u(1) (T1071)",
+      "next": "another generation mechanism"
+    },
+    {
+      "id": "B47-5",
+      "path": "P1",
+      "blocker": "mass hierarchy",
+      "exact_reason": "D0 + inner fluctuations give universal masses (T1072)",
+      "next": "non-universal Yukawa source"
+    },
+    {
+      "id": "B47-6",
+      "path": "P3",
+      "blocker": "CFS-A gap",
+      "exact_reason": "LP saturates ~0.96077 (NUMERICAL); bracket [0.9607581, 1.0354479]",
+      "next": "three-point SDP or identified minimiser"
+    },
+    {
+      "id": "B47-7",
+      "path": "P3/P6",
+      "blocker": "CFS continuum",
+      "exact_reason": "no native carrier sequence of growing dimension (T1085)",
+      "next": "define carrier sequence"
+    },
+    {
+      "id": "B47-8",
+      "path": "P4",
+      "blocker": "colour on TT",
+      "exact_reason": "Der(TT) has no sl(3) real form (T1075)",
+      "next": "colour from non-derivation structure"
+    },
+    {
+      "id": "B47-9",
+      "path": "P4",
+      "blocker": "hypercharge on TT",
+      "exact_reason": "12-dim anomaly-free non-central family (T1076)",
+      "next": "selection principle"
+    },
+    {
+      "id": "B47-10",
+      "path": "P2",
+      "blocker": "boost connection",
+      "exact_reason": "order-invariant under local boosts (T1080)",
+      "next": "density-dependent connection"
+    },
+    {
+      "id": "B47-11",
+      "path": "P1",
+      "blocker": "antifield-dependent H^{1,4}",
+      "exact_reason": "not computed natively (T1086); BBH cited",
+      "next": "native BV complex"
+    },
+    {
+      "id": "B47-12",
+      "path": "P5",
+      "blocker": "Inc -> TT",
+      "exact_reason": "dimension/associativity obstruction (T1081)",
+      "next": "quotient couplings"
+    }
+  ]
+}

@@ -811,4 +811,100 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> gf3AxisStabilizerCertificate(ConcreteMathematics math,RationalVector input) {
         return math.flow(math.finiteVectors,Collections.singletonList(input)).performAlgebraTransfer("CCDRFinitePath.gf3-axis-stabilizer-certificate");
     }
+    /** T1061/T1062/T1063. D0-covariant anomaly-free hypercharge plane and Majorana-selected rays. Input [face, alpha]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtHyperchargeSelection(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-hypercharge-selection");
+    }
+    /** T1064. Integrated colour x weak x U(1) representation on a derived ray. Input [face, alpha, ray]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtOneGenerationRepresentation(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-one-generation-representation");
+    }
+    /** T1065. KO-dimension real structure obstruction and minimal doubling. Input [face, alpha]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtRealStructureObstruction(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-real-structure-obstruction");
+    }
+    /** T1072. Finite fluctuation scalar sector, spectral traces. Input [face, alpha, t1..t8]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtScalarSectorSpectrum(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-scalar-sector-spectrum");
+    }
+    /** T1073/T1074. Minimality of the four-copy completion among sub-carriers. Input [face, alpha]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtSingletMinimality(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-singlet-minimality");
+    }
+    /** T1067. Admissible alpha conic family and Q(sqrt 6) forcing. Input [alpha] or [0, m]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtTransportAlphaFamily(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-transport-alpha-family");
+    }
+    /** T1068. Transport field under temporal and Pachner refinement. Input [kind, alpha]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtTransportRefinement(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-transport-refinement");
+    }
+    /** T1066. Flat fold-section obstruction on refined slabs. Input [kind, alpha]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtFoldPatching(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-fold-patching");
+    }
+    /** T1069/T1070. Transported finite Dirac operator and its index. Input [kind, alpha]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtTransportDirac(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-transport-dirac");
+    }
+    /** T1086. Inv_3, anomaly tensor and descent data of the derived gauge algebra. Input [face, alpha]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtAnomalyDescent(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-anomaly-descent");
+    }
+    /** T1089. Spectral-action gauge normalisations on a derived ray. Input [face, alpha, ray]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cdtSpectralCoupling(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-spectral-coupling");
+    }
+    /** T1071. Triality versus colour-commuting u(1). Input [e]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> trialityColourCompatibility(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.triality-colour-compatibility");
+    }
+    /** T1075. Derivation algebra of TT versus su(3). Input [u]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> twoTierColourDerivation(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-colour-derivation");
+    }
+    /** T1076. Non-central anomaly-free charges on TT. Input [u]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> twoTierNoncentralCharges(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-noncentral-charges");
+    }
+    /** T1077. Chiral bimodule split of TT over its centre. Input [u]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> twoTierChiralBimodule(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-chiral-bimodule");
+    }
+    /** T1078. z-odd first-order Dirac no-go on TT. Input [u]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> twoTierDiracNoGo(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-dirac-no-go");
+    }
+    /** T1079. Exact first-order curved BD expectation. Input [N, T, (a, b, c) x T]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cstCurvedBdEnsemble(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-curved-bd-ensemble");
+    }
+    /** T1082. Exact scaling of the CFS polarisation kernel. Input [a, b]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cfsKernelScaling(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-kernel-scaling");
+    }
+    /** T1083. Uniform-measure instability via negative Legendre coefficients. Input [gamma, lmax]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cfsUniformInstability(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-uniform-instability");
+    }
+    /** T1084. Exact reduction of P6 to P3 and partial locking. Input [a, b, g0, N, (u+, u-, w) x N]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cfsTwoTierReduction(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-two-tier-reduction");
+    }
+    /** T1087/T1088. Minimum support size of CFS minimisers. Input [a, b, S_upper]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cfsSupportBound(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-support-bound");
+    }
+    /** T1085. Lipschitz/weak-* stability of finite-support measures. Input [a, b, N, (x, x', w) x N]. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cfsMeasureStability(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-measure-stability");
+    }
+    /** T1080. Order-derivable spin data and boost gauge. Input permutation p. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cstCurvedSpinStructure(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-curved-spin-structure");
+    }
+    /** T1081. Incidence algebra versus Two-Tier dimension obstruction. Input permutation p. (Session 47) */
+    public static IAlgebraFlow<RationalMatrix> cstIncidenceTwoTierObstruction(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-incidence-two-tier-obstruction");
+    }
 }

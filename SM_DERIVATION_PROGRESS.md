@@ -1,6 +1,18 @@
 # SM_DERIVATION_PROGRESS
 
-## Session46 CURRENT — T1031+ glued CDT carriers, four-copy chiral module, TT central chirality, CFS global bracket, CST P/T; next T1061 (2026-12-12)
+## Session47 CURRENT — T1061+ hypercharge plane, transport field, anomaly descent, TT no-gos, curved BD, CFS closure; next T1091 (2026-12-12)
+
+Input HEAD 45648b8dbe0de8c6bb6304421b444ec3e9f0555b (= Session46 source). Provenance correction: Session46 source IS on the remote — 45648b8 (parent 1985d7a; placeholder author "Your Name", message "upd"); its tree equals the Session46 local commit 087dd0b plus a root pax_global_header (git-archive metadata, comment=087dd0b…), removed in Session47. Session46 "committed locally / not pushed" is stale as current provenance (historical text kept).
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T1061–T1063 (Tasks 34/13/14): D0-covariant anomaly-free hypercharge plane P = span{T3R, B−L} (cubic ≡ 0); Majorana pairing only on rays d1 = 0, d2 = 0 (S-equivalent, T1062) or T3R; SM ray CONDITIONAL on Higgs neutrality (KO 6 does not select, T1065: no KO 2/6 real structure on M, doubling 64). T1064: conditional one generation + ν_R (comparison), Z6. T1066–T1070 (Tasks 15/22/24/40–42): α not selected (conic 3u²−2v²=−5, Q(√6) forced, Wick iff α>7/12), transport stable under temporal/1–4 Pachner refinement, no flat fold section, finite transported Dirac index 0, continuum BLOCKED. T1071: triality incompatible with colour-commuting u(1). T1072–T1074: universal masses (hierarchy FALSIFIED), minimal completion = 32-real four-copy module. T1075–T1078 (P4): no su(3) in Der(TT), no unique hypercharge, z-odd Dirac = 0. T1079–T1081: exact first-order curved BD, boost connection not order-derivable, no faithful Inc→TT. T1082–T1088 (CFS): exact scaling to K_γ, bracket [0.9607581, 1.0354479] (LP saturates, NUMERICAL), uniform unstable, min S_TT = 2 min S_P3 (partial locking), finite-support Γ-convergence (continuum BLOCKED), support ≥ 13. T1086: Inv₃ = 17, anomaly vanishes exactly on su3+su2+P (antifield-dependent part cited BBH). T1089: CONDITIONAL g₃ = g₂, sin²θ_W = 3/8. T1090: 0/36.
+
+**Verification:** Final clean verify on 45648b8+Session47: Maven 2058 tests / 280 suites, 0 failures, 0 errors, 0 skipped (50:04 min, JDK 17.0.21.1, Maven 3.9.11); baseline 45648b8: Maven 2040 / 279, 0 failures (1:19 h); Python 551 OK (1413 s; Session46 538 + 13 new); catalog (3668 ops / 142 builders) / coverage (4217) / probe (63, snapshot 3644 -> 3668) / fixtures (104) checks pass; git diff --check clean; CI_NOT_RUN.
+
+**Next T1091:** native Higgs-neutrality / ray selection on P1; action-based fold datum; refinement tower + continuum Dirac; generations and Yukawa hierarchy; CFS-A SDP bound / minimiser; native antifield-dependent H^{1,4}(s|d); curved BD asymptotics. Authoritative: SESSION47_REPORT_T1061_PLUS.md, docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md, docs/audit/TASK1061_PLUS_SOURCE_AUDIT.md, TASK1061_PLUS_*.json.
+
+> The Session46 'CURRENT' section below is now historical (preserved verbatim); its "committed locally / not pushed" statement is stale (Session46 is remote 45648b8).
+
+## Session46 (historical; was CURRENT) — T1031+ glued CDT carriers, four-copy chiral module, TT central chirality, CFS global bracket, CST P/T; next T1061 (2026-12-12)
 
 Input HEAD 1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37 (= Session45 source). Provenance correction: Session45 source IS on the remote — 1985d7a (parent bb3d3f5; placeholder author "Your Name", message "upd"); it differs from the Session45 local commit 84399be only in three stale generated reports (coverage --check failed on 1985d7a), regenerated in Session46. Session45 "committed locally / not pushed" is stale. Session46 committed locally on top of 1985d7a, not pushed; no history rewrites.
 

@@ -1,0 +1,595 @@
+{
+  "session": 47,
+  "date": "2026-12-12",
+  "input_head": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+  "parent": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session46 source IS on the remote branch: 45648b8 (parent 1985d7a; author placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session46 local commit 087dd0b (checked file-by-file against the Session46 ZIP) plus one extra root file pax_global_header (git-archive metadata '52 comment=087dd0b274bc9407ba5b8cf320e23cbb47fb2e9a'), removed in Session47. The Session46 records' 'not pushed' statement is stale as CURRENT provenance; the historical record is kept unchanged.",
+  "working_tree": "Session47 committed locally on top of 45648b8 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1091",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46)",
+  "tasks": [
+    {
+      "id": "T1061",
+      "original_tasks": [
+        34,
+        13,
+        14
+      ],
+      "path": "P1",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Covariant charges (with [Y,D0] in the variant-1 fluctuation span, dim 8) form a 3-dim space; intersected with the anomaly conditions this is the 2-plane P = span{T3R, B-L} on which the cubic anomaly vanishes identically. A symmetric colour-invariant Majorana pairing compatible with Y exists exactly on three rays of P: d1 = 0 (1,-3,4,-2,0,-6), d2 = 0 (1,-3,-2,4,-6,0), d1 + d2 = 0 (= T3R, a = 0). No single ray is selected natively: the selection is the disjunction {d1 = 0, d2 = 0, a = 0}.",
+      "operations": [
+        "cdt-hypercharge-selection"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §2",
+      "junit": "Task1061PlusSession47Test.t1061to1063HyperchargePlaneAndMajoranaRays",
+      "independent_control": "tools/test_task1061_plus_independent.py (T1061OctonionBlocks, T1061ChargePlane: ranks from G2 stabiliser, rays from anomaly rows)",
+      "next_concrete_calculation": "native exclusion of the T3R ray (a = 0) and of d1 vs d2",
+      "supplied_inputs": [
+        "face 5, alpha = 3/4 (S46 four-copy module)"
+      ]
+    },
+    {
+      "id": "T1062",
+      "original_tasks": [
+        34,
+        4,
+        20
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "The up/down pairing residual Z2 of T1043 is the native swap S (built from the face maps phi, phiM): S commutes with D0-covariance data and maps the d1 = 0 ray to the d2 = 0 ray; the two rays are equivalent descriptions of one module (pairing fixed up to the native isomorphism).",
+      "operations": [
+        "cdt-hypercharge-selection"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §2",
+      "junit": "Task1061PlusSession47Test.t1061to1063HyperchargePlaneAndMajoranaRays",
+      "independent_control": "tools/test_task1061_plus_independent.py (T1061ChargePlane: d1/d2 rays exchanged by block swap)",
+      "next_concrete_calculation": "none for the pairing; ray selection T1063",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1063",
+      "original_tasks": [
+        34
+      ],
+      "path": "P1",
+      "classification": "CONDITIONAL",
+      "result": "The remaining T3R ray (a = 0) is excluded only by an extra condition: on it the derived Higgs block is not electrically neutralisable (spectral normalisation fails, T1089) and the content is not one SM generation. KO-dimension 6 (after the supplied doubling, T1065) admits Y-commuting Majorana terms on both the d1 = 0 and the T3R rays, so it does not select. Hence SM hypercharge ratios are CONDITIONAL on Higgs neutrality.",
+      "operations": [
+        "cdt-hypercharge-selection",
+        "cdt-one-generation-representation"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §2",
+      "junit": "Task1061PlusSession47Test.t1064OneGenerationOnDerivedRays",
+      "independent_control": "tools/test_task1061_plus_independent.py (T1089Spectral.test_t3r_ray_fails_higgs_neutrality)",
+      "next_concrete_calculation": "derive Higgs neutrality or the Majorana block from P1 dynamics",
+      "supplied_inputs": [
+        "Higgs-neutrality condition (supplied)"
+      ]
+    },
+    {
+      "id": "T1064",
+      "original_tasks": [
+        4,
+        16,
+        20,
+        34
+      ],
+      "path": "P1",
+      "classification": "CONDITIONAL",
+      "result": "On the conditional ray the integrated colour x weak x U(1) representation is exactly one SM generation plus nu_R (comparison after derivation): Y6 = (1,-3,4,-2,0,-6), Higgs Y6 = 3, Z6 kernel of order 6, all anomalies vanish, Witten parity even, electric charges in Z/3; the T3R ray gives anomaly-free non-SM content.",
+      "operations": [
+        "cdt-one-generation-representation"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task1061PlusSession47Test.t1064OneGenerationOnDerivedRays",
+      "independent_control": "tools/test_task1061_plus_independent.py (T1089Spectral)",
+      "next_concrete_calculation": "generations (single copy only)",
+      "supplied_inputs": [
+        "ray choice from T1063"
+      ]
+    },
+    {
+      "id": "T1065",
+      "original_tasks": [
+        33,
+        26
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go on M); KO 6 CONDITIONAL on the supplied doubling",
+      "result": "Antilinear colour/weak/Gamma-commuting maps exist on M (rank 8) but none anticommutes with Gamma: no KO 2/6 real structure on M; the minimal extension with eps'' = -1 has dim 64 (doubling M + M-bar); in KO 6 Y-commuting self-adjoint Majorana operators exist on both the d1 = 0 ray (2) and the T3R ray (2), so KO 6 does not select the ray.",
+      "operations": [
+        "cdt-real-structure-obstruction"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §4",
+      "junit": "Task1061PlusSession47Test.t1065RealStructureObstruction",
+      "independent_control": "none (sign table recomputed in docs)",
+      "next_concrete_calculation": "native origin of the doubling",
+      "supplied_inputs": [
+        "doubling M + M-bar (supplied)"
+      ]
+    },
+    {
+      "id": "T1066",
+      "original_tasks": [
+        22,
+        24
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go)",
+      "result": "On all four refined slab kinds the only flat section of the transport field is the time normal (dim 1); no flat section lies in W, every hinge holonomy has a +1 axis but the axes disagree, so there is no flat fold vector and no flat projective fold line: the fold datum is not transport-selected.",
+      "operations": [
+        "cdt-fold-patching"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTTransportField.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task1061PlusSession47Test.t1068RefinementAndT1066FoldPatching",
+      "independent_control": "none",
+      "next_concrete_calculation": "dynamical (action-based) fold selection",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1067",
+      "original_tasks": [
+        15
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "alpha is not selected: rational transport on same-type faces for every alpha; for type-changing faces det g_E = (8a+3)/16, (12a+7)/16 and lambda^2 = 6(8a+3)(12a+7) up to squares, so Q(sqrt 6) is forced for every admissible alpha; carriers are rational iff alpha = (u^2-3)/8 with 3u^2 - 2v^2 = -5 (infinite conic family: 3/4 (13,16), 83/4, 479/4, ...); Wick-rotated Euclidean simplices exist iff alpha > 7/12.",
+      "operations": [
+        "cdt-transport-alpha-family"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTTransportField.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task1061PlusSession47Test.t1067AlphaFamily",
+      "independent_control": "tools/test_task1061_plus_independent.py (T1067AlphaConic, symbolic)",
+      "next_concrete_calculation": "none (alpha remains a free parameter of P1)",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1068",
+      "original_tasks": [
+        15,
+        42
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped: temporal and 1-4 Pachner refinements)",
+      "result": "Transport over Q(sqrt 6) is stable under temporal refinement and spatial 1-4 Pachner moves (kinds 0-3: 20/40/32/64 tops, 45/95/72/152 faces); the isomorphism and inverse laws hold on every face; hinge holonomies have degree 2 and fix the normal.",
+      "operations": [
+        "cdt-transport-refinement"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTTransportField.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task1061PlusSession47Test.t1068RefinementAndT1066FoldPatching",
+      "independent_control": "none",
+      "next_concrete_calculation": "2-3 Pachner moves and general refinement",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1069",
+      "original_tasks": [
+        40,
+        41
+      ],
+      "path": "P1",
+      "classification": "PARTIALLY_PROVEN; continuum BLOCKED_WITH_EXACT_REASON",
+      "result": "A transported finite Dirac operator on the refined slabs is covariant on all 45 faces, Gamma-odd and isometric; two-sided geometric hopping exists only on the 9 mirror faces, it is orientation-dependent on the 36 others. Continuum limit BLOCKED: no native sequence of refinements with controlled spectral convergence is defined.",
+      "operations": [
+        "cdt-transport-dirac"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTTransportField.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task1061PlusSession47Test.t1069t1070TransportDirac",
+      "independent_control": "none",
+      "next_concrete_calculation": "refinement sequence + spectral convergence",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1070",
+      "original_tasks": [
+        40
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (finite index 0); nonzero index BLOCKED_WITH_EXACT_REASON",
+      "result": "index = tr Gamma = 0 for every refined finite carrier (kinds 0-3); a nonzero chiral index needs boundary/continuum data absent natively.",
+      "operations": [
+        "cdt-transport-dirac"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTTransportField.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §5",
+      "junit": "Task1061PlusSession47Test.t1069t1070TransportDirac",
+      "independent_control": "none",
+      "next_concrete_calculation": "boundary conditions / continuum",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1071",
+      "original_tasks": [
+        38
+      ],
+      "path": "P4/P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go)",
+      "result": "For e = 1, 4, 7: the order-3 triality theta fixes su(3)_e pointwise, the centraliser c of su(3)_e in so(8) is 2-dim abelian containing L_e, R_e, and theta acts on c with order 3 and no fixed vector: no triality generation symmetry commutes with any colour-commuting u(1).",
+      "operations": [
+        "triality-colour-compatibility"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TrialityColourCompatibility.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §6",
+      "junit": "Task1061PlusSession47Test.t1071TrialityColour",
+      "independent_control": "none (uses repository OctonionTriality)",
+      "next_concrete_calculation": "generations from another mechanism",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1072",
+      "original_tasks": [
+        28,
+        32
+      ],
+      "path": "P1",
+      "classification": "PARTIALLY_PROVEN; hierarchy FALSIFIED (D0 + fluctuations)",
+      "result": "Inner fluctuations of D0 give a Higgs-type scalar sector; spectral traces exact (quadratic form rank 4, not positive definite); all fermion masses universal: no mass hierarchy arises from D0 plus inner fluctuations.",
+      "operations": [
+        "cdt-scalar-sector-spectrum"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task1061PlusSession47Test.t1072ScalarSector",
+      "independent_control": "none",
+      "next_concrete_calculation": "Yukawa hierarchy source",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1073",
+      "original_tasks": [
+        4,
+        20,
+        26
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped)",
+      "result": "Among sub-carriers of the four-copy module (+sector with {}, {sigma}, {tau}, {sigma,tau} minus copies) an anomaly-free a != 0 charge exists only for the full four-copy module; extra central directions 0.",
+      "operations": [
+        "cdt-singlet-minimality"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task1061PlusSession47Test.t1073t1074SingletMinimality",
+      "independent_control": "none",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1074",
+      "original_tasks": [
+        4,
+        20
+      ],
+      "path": "P1",
+      "classification": "PROVEN_AND_IMPLEMENTED (scoped)",
+      "result": "Minimal chiral completion = the full 32-real four-copy module (|P| = 2, centre 12); results identical at alpha = 83/4 (alpha-independent).",
+      "operations": [
+        "cdt-singlet-minimality"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §3",
+      "junit": "Task1061PlusSession47Test.t1073t1074SingletMinimality",
+      "independent_control": "none",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1075",
+      "original_tasks": [
+        11,
+        31
+      ],
+      "path": "P4",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go)",
+      "result": "Der(TT) = 26 = (u(1) + su(2)^4) tensor C: no real form of sl(3) embeds, D+D derivation subspace 3: no colour su(3) from derivations of the Two-Tier algebra.",
+      "operations": [
+        "two-tier-colour-derivation"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1061PlusSession47Test.t1075TwoTierColourDerivation",
+      "independent_control": "none",
+      "next_concrete_calculation": "colour from a non-derivation mechanism",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1076",
+      "original_tasks": [
+        13,
+        14
+      ],
+      "path": "P4",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness)",
+      "result": "Block multiplicities (2,2,4,4,4,8); explicit anomaly-free non-central skew charges in all six blocks; a 12-dim identically anomaly-free pair-antisymmetric space: no unique hypercharge; content matches 4 generations of SM + nu_R only as a comparison count.",
+      "operations": [
+        "two-tier-noncentral-charges"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1061PlusSession47Test.t1076t1078TwoTierChargesBimoduleDirac",
+      "independent_control": "none",
+      "next_concrete_calculation": "selection principle for charges",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1077",
+      "original_tasks": [
+        5,
+        6
+      ],
+      "path": "P4",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "R_N = e+ R_N + e- R_N (each dim 8, centre Q(i)); tier automorphism swapping e+-; order-zero condition holds; a split M2(Q(i)) idempotent was not exhibited (search negative), split flag 0.",
+      "operations": [
+        "two-tier-chiral-bimodule"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1061PlusSession47Test.t1076t1078TwoTierChargesBimoduleDirac",
+      "independent_control": "none",
+      "next_concrete_calculation": "decide splitting of e+- R_N",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1078",
+      "original_tasks": [
+        27
+      ],
+      "path": "P4",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Every z-odd first-order Dirac operator on TT with z = R_u central vanishes (exact); real structure on TT remains OPEN.",
+      "operations": [
+        "two-tier-dirac-no-go"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/TwoTierChiralCompletion.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §7",
+      "junit": "Task1061PlusSession47Test.t1076t1078TwoTierChargesBimoduleDirac",
+      "independent_control": "none",
+      "next_concrete_calculation": "real structure on TT",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1079",
+      "original_tasks": [
+        47,
+        42
+      ],
+      "path": "P2",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Exact first-order curved BD expectation for conformal densities on the 2D diamond: S0(N) = 1 for all N (matches exhaustive census N <= 7); S1 linear in w, vanishes for separable w (null reparametrisation); w = uv: S1(7) = 79/1120, S1(40) = 0.3389 (exact rational); large-N limit not proven (NUMERICAL extrapolation 0.48-0.54).",
+      "operations": [
+        "cst-curved-bd-ensemble"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CausalSetCurvedStructure.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task1061PlusSession47Test.t1079t1081CausalSets",
+      "independent_control": "tools/test_task1061_plus_independent.py (T1079CurvedBD: census by enumeration; independent sympy first-order coefficient)",
+      "next_concrete_calculation": "asymptotic S1(N) and comparison with int R",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1080",
+      "original_tasks": [
+        44,
+        45
+      ],
+      "path": "P2",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Order-derivable spin data: time orientation, Cl(1,1) null-frame module with chirality, parity exchanges null directions and flips chirality; the boost connection is not order-derivable (pure local boost gauge, trivial holonomy).",
+      "operations": [
+        "cst-curved-spin-structure"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CausalSetCurvedStructure.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task1061PlusSession47Test.t1079t1081CausalSets",
+      "independent_control": "none",
+      "next_concrete_calculation": "density-dependent spin connection",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1081",
+      "original_tasks": [
+        46
+      ],
+      "path": "P5",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go); independent carrier OPEN",
+      "result": "No faithful refinement-compatible map Inc(C) -> TT: dim Inc grows (a 16-chain gives > 128), Inc associative, TT non-associative.",
+      "operations": [
+        "cst-incidence-two-tier-obstruction"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CausalSetCurvedStructure.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §8",
+      "junit": "Task1061PlusSession47Test.t1079t1081CausalSets",
+      "independent_control": "none",
+      "next_concrete_calculation": "non-faithful/quotient couplings",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1082",
+      "original_tasks": [
+        9,
+        "CFS-A"
+      ],
+      "path": "P3",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Exact scaling L_{a,b} = 4(a+b)^4 (1+c)(c-gamma)_+: one-parameter family; certified bracket for (1,1/3): [0.9607581, 1.0354479] (Delsarte-Yudin D = 14 Sturm-certified; 60-point rational witness); LP bound saturates at ~0.96077 up to degree 40 (NUMERICAL), so LP cannot close the gap.",
+      "operations": [
+        "cfs-kernel-scaling",
+        "cfs-polarisation-global-bracket"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSGlobalClosure.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task1061PlusSession47Test.t1082CfsBracketAndScaling",
+      "independent_control": "tools/test_task1061_plus_independent.py (T1082Cfs: Sturm, exact S, scaling; LP saturation labelled NUMERICAL)",
+      "next_concrete_calculation": "three-point SDP bound / minimiser identification",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1083",
+      "original_tasks": [
+        9,
+        "CFS-B"
+      ],
+      "path": "P3",
+      "classification": "PARTIALLY_PROVEN",
+      "result": "Uniform measure is not a local minimiser for every tested gamma in {-99/100, -9/10, -1/2, -1/3, 0, 1/3, 1/2, 9/10} (exact negative Legendre coefficient, first l = 3..12); minimiser classification open.",
+      "operations": [
+        "cfs-uniform-instability"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSGlobalClosure.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task1061PlusSession47Test.t1083UniformInstability",
+      "independent_control": "tools/test_task1061_plus_independent.py (uniform_coefficient)",
+      "next_concrete_calculation": "all gamma in (-1, 1)",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1084",
+      "original_tasks": [
+        9,
+        "CFS-E"
+      ],
+      "path": "P6",
+      "classification": "PROVEN_AND_IMPLEMENTED",
+      "result": "min S_TT = 2 min S_P3 exactly for 0 < b < a: S_TT = S_+ + S_- + C with S_pm = S_P3 of the marginals and C >= 0; minimisers: optimal marginals with c+ = c- on every interacting pair (partial locking: components may rotate independently; example with C = 0).",
+      "operations": [
+        "cfs-two-tier-reduction"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSGlobalClosure.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task1061PlusSession47Test.t1084TwoTierReduction",
+      "independent_control": "none",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1085",
+      "original_tasks": [
+        9,
+        "CFS-F"
+      ],
+      "path": "P3/P6",
+      "classification": "PROVEN_AND_IMPLEMENTED (finite-support Gamma-convergence); CFS spacetime continuum BLOCKED_WITH_EXACT_REASON",
+      "result": "S is weak-* continuous with Lipschitz constant 16(a^2+b^2)(a+b)^2 = 4(a+b)^4(3-gamma); minimisers exist and finite-support minima converge (|S(mu)-S(mu')| <= 2 Lip delta). The CFS continuum (increasing Hilbert-space dimension) is BLOCKED: no native carrier sequence.",
+      "operations": [
+        "cfs-measure-stability"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSGlobalClosure.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task1061PlusSession47Test.t1085StabilityAndT1087SupportBound",
+      "independent_control": "none",
+      "next_concrete_calculation": "native carrier sequence",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1086",
+      "original_tasks": [
+        30
+      ],
+      "path": "P1",
+      "classification": "PARTIALLY_PROVEN (antifield-independent part PROVEN_AND_IMPLEMENTED; antifield-dependent part via cited BBH)",
+      "result": "g = su(3) + su(2) + u(1)^3 on the module: dim Inv_3 = 17; module anomaly tensor A lies in Inv_3 (12 nonzero components); A vanishes identically on su(3) + su(2) + P (all mixed Abelian components), P is the maximal such Abelian family; flavour commutant dim 12; descent representatives omega^1_4 = d_abc C^a d(A^b dA^c + 1/4 f^c_de A^b A^d A^e).",
+      "operations": [
+        "cdt-anomaly-descent"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTAnomalyDescent.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §10",
+      "junit": "Task1061PlusSession47Test.t1086AnomalyDescent",
+      "independent_control": "tools/test_task1061_plus_independent.py (T1086Inv3: abstract su3+su2+u1^3, dim 17)",
+      "next_concrete_calculation": "explicit antifield-dependent classes",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1087",
+      "original_tasks": [
+        9,
+        "CFS-A"
+      ],
+      "path": "P3",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go)",
+      "result": "Every P3 minimiser has >= ceil(L(1)/S_upper) = 13 support points: CFS selection never picks a single DA/O polarisation.",
+      "operations": [
+        "cfs-support-bound"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSGlobalClosure.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task1061PlusSession47Test.t1085StabilityAndT1087SupportBound",
+      "independent_control": "tools/test_task1061_plus_independent.py (support_bound)",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1088",
+      "original_tasks": [
+        9,
+        "CFS-E"
+      ],
+      "path": "P6",
+      "classification": "PROVEN_AND_IMPLEMENTED (no-go)",
+      "result": "Every P6 minimiser has >= 13 distinct polarisation pairs (2L(1)/(2 S_upper)); no global non-central charge selected by CFS.",
+      "operations": [
+        "cfs-support-bound"
+      ],
+      "source": "groupimp/src/main/java/mathematics/representation/CFSGlobalClosure.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §9",
+      "junit": "Task1061PlusSession47Test.t1085StabilityAndT1087SupportBound",
+      "independent_control": "none",
+      "next_concrete_calculation": "none",
+      "supplied_inputs": []
+    },
+    {
+      "id": "T1089",
+      "original_tasks": [
+        34,
+        36
+      ],
+      "path": "P1",
+      "classification": "CONDITIONAL",
+      "result": "On the conditional ray with Higgs-neutral normalisation: #triplets 4, k3 = k2 = 2, k1 = 10/3, sin^2 theta_W = 3/8, g3 = g2 = g1(GUT); T3R ray fails Higgs neutrality. Finite traces only; Seeley-DeWitt continuum coefficients need T1069 (BLOCKED).",
+      "operations": [
+        "cdt-spectral-coupling"
+      ],
+      "source": "groupimp/src/main/java/mathematics/topology/CDTAnomalyDescent.java",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §10",
+      "junit": "Task1061PlusSession47Test.t1089SpectralCouplings",
+      "independent_control": "tools/test_task1061_plus_independent.py (T1089Spectral)",
+      "next_concrete_calculation": "continuum heat kernel",
+      "supplied_inputs": [
+        "equal-coefficient spectral action (supplied)",
+        "ray from T1063"
+      ]
+    },
+    {
+      "id": "T1090",
+      "original_tasks": [
+        "SM gates"
+      ],
+      "path": "all",
+      "classification": "OPEN (SM NOT_DERIVED)",
+      "result": "0/36 gates passed. New: hypercharge plane and Majorana disjunction, conditional one generation, alpha conic family, refinement stability, P6 = 2 x P3, support >= 13, Inv_3 = 17; new no-gos: flat fold section, triality/colour, TT colour/charges/Dirac, incidence -> TT, D0 hierarchy.",
+      "operations": [],
+      "source": "SM_DERIVATION_STATUS.json",
+      "proof": "docs/audit/TASK1061_PLUS_MATHEMATICAL_RESULTS.md §11",
+      "junit": "none",
+      "independent_control": "none",
+      "next_concrete_calculation": "T1091: native Majorana/Higgs-neutrality selection; generations",
+      "supplied_inputs": []
+    }
+  ],
+  "task_range": "T1061-T1090 (30 records; no T1091)"
+}

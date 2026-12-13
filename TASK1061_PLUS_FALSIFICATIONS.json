@@ -1,0 +1,101 @@
+{
+  "session": 47,
+  "date": "2026-12-12",
+  "input_head": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+  "parent": "1985d7a4a66b2cef7e751e7444fd6b0cb26dcb37",
+  "branch": "ccdr-derivation-audit",
+  "provenance_correction": "Session46 source IS on the remote branch: 45648b8 (parent 1985d7a; author placeholder \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session46 local commit 087dd0b (checked file-by-file against the Session46 ZIP) plus one extra root file pax_global_header (git-archive metadata '52 comment=087dd0b274bc9407ba5b8cf320e23cbb47fb2e9a'), removed in Session47. The Session46 records' 'not pushed' statement is stale as CURRENT provenance; the historical record is kept unchanged.",
+  "working_tree": "Session47 committed locally on top of 45648b8 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+  "SM": "NOT_DERIVED",
+  "six_paths": "OPEN",
+  "gates_passed": "0/36",
+  "next_task": "T1091",
+  "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46)",
+  "falsifications": [
+    {
+      "id": "F47-1",
+      "claim": "A triality generation symmetry commuting with a colour-commuting u(1) exists",
+      "status": "FALSIFIED",
+      "evidence": "T1071: theta acts on the centraliser with order 3, no fixed vector"
+    },
+    {
+      "id": "F47-2",
+      "claim": "The CDT transport field has a flat fold vector or projective fold line",
+      "status": "FALSIFIED",
+      "evidence": "T1066: flat sections = time normal only, hinge axes disagree"
+    },
+    {
+      "id": "F47-3",
+      "claim": "Der(TT) contains a real form of su(3)/sl(3)",
+      "status": "FALSIFIED",
+      "evidence": "T1075: Der(TT) = (u1 + su2^4) x C"
+    },
+    {
+      "id": "F47-4",
+      "claim": "P4 has a unique hypercharge via non-central charges",
+      "status": "FALSIFIED",
+      "evidence": "T1076: 12-dim identically anomaly-free family"
+    },
+    {
+      "id": "F47-5",
+      "claim": "A nonzero z-odd first-order Dirac exists on TT with z central",
+      "status": "FALSIFIED",
+      "evidence": "T1078: all such D vanish"
+    },
+    {
+      "id": "F47-6",
+      "claim": "The Delsarte-Yudin LP bound closes the CFS-A gap",
+      "status": "FALSIFIED",
+      "evidence": "T1082: LP saturates near 0.96077 (NUMERICAL) below the certified upper 1.0354479"
+    },
+    {
+      "id": "F47-7",
+      "claim": "The uniform measure minimises S_P3 for some tested gamma",
+      "status": "FALSIFIED",
+      "evidence": "T1083: negative Legendre coefficient for every tested gamma"
+    },
+    {
+      "id": "F47-8",
+      "claim": "D0 + inner fluctuations produce a fermion mass hierarchy",
+      "status": "FALSIFIED",
+      "evidence": "T1072: universal masses"
+    },
+    {
+      "id": "F47-9",
+      "claim": "alpha = 3/4 is selected by rationality/transport",
+      "status": "FALSIFIED",
+      "evidence": "T1067: infinite conic family of admissible alpha"
+    },
+    {
+      "id": "F47-10",
+      "claim": "A single polarisation (Dirac measure) minimises the CFS polarisation action",
+      "status": "FALSIFIED",
+      "evidence": "T1087: support >= 13"
+    },
+    {
+      "id": "F47-11",
+      "claim": "KO-dimension 6 selects the SM hypercharge ray",
+      "status": "FALSIFIED",
+      "evidence": "T1065: KO 6 admits Y-commuting Majorana terms on both the d1 = 0 and T3R rays"
+    },
+    {
+      "id": "F47-12",
+      "claim": "A real structure of KO-dimension 2 or 6 exists on the 32-dim module M",
+      "status": "FALSIFIED",
+      "evidence": "T1065: no Gamma-anticommuting antilinear colour/weak-commuting map"
+    },
+    {
+      "id": "F47-13",
+      "claim": "A faithful refinement-compatible map Inc(C) -> TT exists",
+      "status": "FALSIFIED",
+      "evidence": "T1081"
+    },
+    {
+      "id": "F47-14",
+      "claim": "The order alone determines the 2D spin connection",
+      "status": "FALSIFIED",
+      "evidence": "T1080: local boost gauge"
+    }
+  ],
+  "historical": "Session46 F46-* entries remain valid and unchanged"
+}
