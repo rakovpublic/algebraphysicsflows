@@ -1,0 +1,575 @@
+{
+ "session": 49,
+ "date": "2026-12-13",
+ "input_head": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3",
+ "parent": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session48 source IS on the remote: bc97100 (parent f3a39da; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session48 local commit f9c53cf plus a root pax_global_header (git-archive metadata), removed in Session49. Session48 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session49 committed locally on top of bc97100 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1151",
+ "ci": "CI_NOT_RUN",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-48)",
+ "tasks": [
+  {
+   "id": "T1121",
+   "topic": "source audit",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED (audit)",
+   "result": "Session49 tasks mapped onto CCDR v7.10 (chi_k trigger, RVM, compactification principle, fold address, OP19/OP20, peak count) and Synthesis v3.9 (six paths, gates); printed formulas re-derived; three printed statements fail exact checks (T1122, T1127, T1131). Stale Session48 provenance corrected (bc97100 on remote). Verbatim Task 8/9 and CFS A-F still unrecoverable.",
+   "operations": [],
+   "source": "docs/audit/TASK1121_PLUS_SOURCE_AUDIT.md",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §0",
+   "junit": "none",
+   "independent_control": "none",
+   "next_concrete_calculation": "none",
+   "supplied_inputs": []
+  },
+  {
+   "id": "T1122",
+   "topic": "compactification hierarchy",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED (printed statements FALSIFIED)",
+   "result": "chi_k as printed has dimension L^1 (G_k ~ L^(k-2), A_(k-1)D ~ L^(k-1)); dimensionless only for a (k-2)-dimensional boundary measure. Weyl components n(n+1)(n+2)(n-3)/12 = 0, 10, 35 for n = 3, 4, 5: the printed '4D Weyl vanishes / 5D has 10' is false.",
+   "operations": [
+    "ccdr-canonical-dimension-audit"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §1",
+   "junit": "Task1121PlusSession49Test.t1122t1131CanonicalDimensionAudits",
+   "independent_control": "none (closed-form integer identities)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "level k"
+   ]
+  },
+  {
+   "id": "T1123",
+   "topic": "compactification hierarchy",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Inverse system without a top: every truncation J embeds in J+1; Myrheim-Meyer relation density f(d) = <R>/n^2 exact (1/20, 64/3003, 1/112, 512/138567, 1/660 for d = 4..8), strictly decreasing; Dirac copies 2^(floor((b+j)/2) - floor(b/2)); spectral dimension b+j (t << R^2) / b (t >> R^2). No level bounds j.",
+   "operations": [
+    "compactification-hierarchy-truncation"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §2",
+   "junit": "Task1121PlusSession49Test.t1123t1124HierarchyAndSingleTransition",
+   "independent_control": "tools/test_task1121_plus_independent.py (mm_fraction, dirac_copies; 2D control 2f(2) = 1/2)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "observed level b",
+    "truncation depth J"
+   ]
+  },
+  {
+   "id": "T1124",
+   "topic": "single transition",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "D(D+1)/2 = d(d+1)/2 + d + 1 and D(D-3)/2 = d(d-3)/2 + (d-2) + 1; fold projects the KK vector; periodic circle keeps all spinor components, antiperiodic none, fold half; causal order of the base preserved.",
+   "operations": [
+    "one-dimensional-transition"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §3",
+   "junit": "Task1121PlusSession49Test.t1123t1124HierarchyAndSingleTransition",
+   "independent_control": "tools/test_task1121_plus_independent.py (kk_counts d = 3..11)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "d",
+    "fibre type",
+    "spin structure"
+   ]
+  },
+  {
+   "id": "T1125",
+   "topic": "composition",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "All 36 parent-frame code pairs: d = 4: 17 admissible in both orders, 0 in only one; zero modes and index order independent on every admissible pair (d = 3: 9). Two type-B folds never compose.",
+   "operations": [
+    "transition-composition"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §4",
+   "junit": "Task1121PlusSession49Test.t1125t1126CompositionAndAsynchronousCascade",
+   "independent_control": "partly via the sweep (history)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "d",
+    "codes"
+   ]
+  },
+  {
+   "id": "T1126",
+   "topic": "asynchronous cascade",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED (scoped)",
+   "result": "Exhaustive firing orders on a cycle with wall condition: local trigger confluent (21 states, 1 terminal); neighbour-quench rule order dependent (7 states, 2 terminal).",
+   "operations": [
+    "asynchronous-cascade-confluence"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §5",
+   "junit": "Task1121PlusSession49Test.t1125t1126CompositionAndAsynchronousCascade",
+   "independent_control": "tools/test_task1121_plus_independent.py (cascade BFS)",
+   "next_concrete_calculation": "a native trigger rule (local vs shared budget)",
+   "supplied_inputs": [
+    "region levels and events (test states)",
+    "rule"
+   ]
+  },
+  {
+   "id": "T1127",
+   "topic": "RVM",
+   "path": "RVM",
+   "classification": "PROVEN_AND_IMPLEMENTED (printed form FALSIFIED)",
+   "result": "Printed v7.10 RVM terms have mass dimensions 4, 2, 2 (inconsistent); consistent Sola form rho_L = 3(c0 + nu H^2 + ah H^4); dH/dt = -(3/2)(1+w)F(H^2); exact E^2 = 1 - Om~ + Om~(1+z)^(3(1+w)(1-nu)); v1 P1 ansatz = LCDM with Om -> Om(1+nu) (nu degenerate); dE^2/dz|0 per Om 3 vs 3(1+nu).",
+   "operations": [
+    "rvm-canonical-equations"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §6",
+   "junit": "Task1121PlusSession49Test.t1127t1128RvmEquationsAndBranches",
+   "independent_control": "tools/test_task1121_plus_independent.py (rvm_ode_check: scipy integration of the Bianchi system)",
+   "next_concrete_calculation": "refit P1 with the exact E^2 (nu no longer degenerate)",
+   "supplied_inputs": [
+    "w",
+    "nu",
+    "c0",
+    "ah"
+   ]
+  },
+  {
+   "id": "T1128",
+   "topic": "RVM",
+   "path": "RVM",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Fixed points of dx/dt = -3(1+w) sqrt(x) F(x): lower root attractor, upper root repeller (Delta = (1-nu)^2 - 4 ah c0); ah = 0 unique attractor c0/(1-nu).",
+   "operations": [
+    "rvm-vacuum-branches"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §7",
+   "junit": "Task1121PlusSession49Test.t1127t1128RvmEquationsAndBranches",
+   "independent_control": "tools/test_task1121_plus_independent.py (rvm_branches)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "w",
+    "nu",
+    "c0",
+    "ah"
+   ]
+  },
+  {
+   "id": "T1129",
+   "topic": "RVM / alpha",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go; F(alpha) NUMERICAL)",
+   "result": "kappa4/kappa2 = F(alpha) = Lambda a^2 (F monotone 20.79..37.97 on alpha in {5/8,...,3}): the RVM fixes a(alpha), not alpha; alpha absent from the RVM equations.",
+   "operations": [
+    "rvm-alpha-ratio"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §8",
+   "junit": "Task1121PlusSession49Test.t1129t1130t1139RvmAlphaCouplingHiggs",
+   "independent_control": "none (F from Session48 NUMERICAL scan)",
+   "next_concrete_calculation": "a native lattice length",
+   "supplied_inputs": [
+    "alpha",
+    "RVM parameters",
+    "H^2"
+   ]
+  },
+  {
+   "id": "T1130",
+   "topic": "RVM / compactification",
+   "path": "RVM",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "result": "Einstein-frame radion a^2 = 1/(2(d-1)(d-2)); vacuum radion potential monotone (no stationary radius); nu_d/nu_D = d/(d-2) per step at frozen radius (telescoping); no native RVM-radion coupling.",
+   "operations": [
+    "rvm-compactification-coupling"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §9",
+   "junit": "Task1121PlusSession49Test.t1129t1130t1139RvmAlphaCouplingHiggs",
+   "independent_control": "none",
+   "next_concrete_calculation": "a radion-stabilising native term",
+   "supplied_inputs": [
+    "d"
+   ]
+  },
+  {
+   "id": "T1131",
+   "topic": "peak count",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED (printed values FALSIFIED)",
+   "result": "E_N = (1 - rho^(N-4))/(1 - rho) < 1/(1 - rho); N = 11: 1.428 (rho 0.3, printed 1.4 ok), 127/64 (rho 0.5, printed 3.0 false), 3.059 (rho 0.7, printed 5.0 false); bounded in N; no proven maximum dimension.",
+   "operations": [
+    "dimension-count-audit"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationHierarchy.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §10",
+   "junit": "Task1121PlusSession49Test.t1122t1131CanonicalDimensionAudits",
+   "independent_control": "tools/test_task1121_plus_independent.py (dimension_bound)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "N",
+    "rho"
+   ]
+  },
+  {
+   "id": "T1132",
+   "topic": "fibres",
+   "path": "dimensional",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Compact connected 1-dim fibres: circle (b = (1,1), 2 spin structures, 1 holonomy modulus) and interval (b = (1,0)); one metric modulus; fold of a 2m-gon has 2 fixed vertices; subdivision independent.",
+   "operations": [
+    "fibre-classification"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §11",
+   "junit": "Task1121PlusSession49Test.t1132t1134FibreClassificationAndIndex",
+   "independent_control": "none (Betti numbers by exact rank)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "N"
+   ]
+  },
+  {
+   "id": "T1133",
+   "topic": "spinor reduction",
+   "path": "chirality",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Exact Cl(D), D <= 20: even D Weyl halves are irreducible Cl(D-1) modules; odd D: gamma_D = i^k omega_(D-1), restriction vector-like, irreps exchanged by fibre orientation reversal; two steps double multiplicity.",
+   "operations": [
+    "clifford-dimensional-reduction"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpinorCompactification.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §12",
+   "junit": "Task1121PlusSession49Test.t1133t1135t1141CliffordReductionAndChirality",
+   "independent_control": "tools/test_task1121_plus_independent.py (independent Kronecker gamma matrices)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "D"
+   ]
+  },
+  {
+   "id": "T1134",
+   "topic": "fibre index",
+   "path": "chirality",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Fibre index = #vertices - #edges: closed interval 1, open -1, mixed 0, circle 0 for any spin structure/holonomy; refinement invariant; discrete = continuum zero modes.",
+   "operations": [
+    "fibre-dirac-index"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §13",
+   "junit": "Task1121PlusSession49Test.t1132t1134FibreClassificationAndIndex",
+   "independent_control": "tools/test_task1121_plus_independent.py (fibre_index: numpy incidence ranks)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "fibre type",
+    "n",
+    "end conditions"
+   ]
+  },
+  {
+   "id": "T1135",
+   "topic": "chirality inheritance",
+   "path": "chirality",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Exact zero modes and 4D index for any history: D = 5 fold index 2; circles vector-like; two type-B folds incompatible; Weyl parent unfoldable by single-coordinate lifts; D = 6 circle + parent-frame fold index 0; D = 7 circle, circle, effective-frame fold index 4.",
+   "operations": [
+    "chirality-inheritance"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpinorCompactification.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §14",
+   "junit": "Task1121PlusSession49Test.t1133t1135t1141CliffordReductionAndChirality",
+   "independent_control": "tools/test_task1121_plus_independent.py (history)",
+   "next_concrete_calculation": "see T1141",
+   "supplied_inputs": [
+    "history codes",
+    "parent type"
+   ]
+  },
+  {
+   "id": "T1136",
+   "topic": "fold orientation",
+   "path": "chirality",
+   "classification": "PROVEN_AND_IMPLEMENTED (OP20 preserved)",
+   "result": "index = c0 eps o_y o_t o_s (c0 = -2 at D = 5) over all 16 sign choices; no subset determines it; CCDRChiralFold agrees for o_y = o_s = +1; (eps, o_y) joint flip gauge; native incidence signs (-1, +1) derived, outward-normal bag data vector-like; lift sign not derived.",
+   "operations": [
+    "fold-orientation-derivation"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpinorCompactification.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §15",
+   "junit": "Task1121PlusSession49Test.t1136FoldOrientation",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "a native datum fixing eps (OP20)",
+   "supplied_inputs": [
+    "odd D"
+   ]
+  },
+  {
+   "id": "T1137",
+   "topic": "fold dynamics",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (scoped no-go)",
+   "result": "No flat projective fold section on slab kinds 0-3 (40/80/60/120 hinges); 13/13/13 local laws, 2-3/3-2 moves; hop^dagger hop scalar (9 mu): every transport-compatible non-local fold functional is frustrated.",
+   "operations": [
+    "fold-nonlocal-transport"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FoldTransportDynamics.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §16",
+   "junit": "Task1121PlusSession49Test.t1137NonlocalFoldTransport",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "a non-transport (e.g. curvature-weighted) fold action",
+   "supplied_inputs": [
+    "alpha"
+   ]
+  },
+  {
+   "id": "T1138",
+   "topic": "RVM / S-breaking",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go)",
+   "result": "S^2 = 1, [S, D0] = 0, S commutes with Gamma and J; tr D0^2 = tr D0^4 = 32; rays 0 <-> 1 with equal k1 = 10/3 (T3R 2): the canonical RVM has no S order parameter.",
+   "operations": [
+    "rvm-s-breaking-test"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §17",
+   "junit": "Task1121PlusSession49Test.t1138t1140t1145VacuumMatterAnomaly",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "native S-breaking datum (B48-1 stands)",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (Session46 four-copy module)"
+   ]
+  },
+  {
+   "id": "T1139",
+   "topic": "RVM / Higgs",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (coefficients CONDITIONAL)",
+   "result": "q* = f2 lambda2/(2 f4) unchanged by rho_L(H); EW vacuum shifts c0 only; nu untouched; separable.",
+   "operations": [
+    "rvm-higgs-coupling"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/RunningVacuumDynamics.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §18",
+   "junit": "Task1121PlusSession49Test.t1129t1130t1139RvmAlphaCouplingHiggs",
+   "independent_control": "none (algebraic identity)",
+   "next_concrete_calculation": "native spectral function",
+   "supplied_inputs": [
+    "f0, f2, f4, N, lambda2 (supplied)"
+   ]
+  },
+  {
+   "id": "T1140",
+   "topic": "compactification matter",
+   "path": "P1",
+   "classification": "CONDITIONAL",
+   "result": "Option 1 (lift gamma_y (x) Gamma_F): colour anomaly 0, Witten even, P' = P (dim 2), cubic 0, Yukawas survive; option 0 (fibre-only): colour anomaly 4, excluded. Gamma_F supplied by the finite module.",
+   "operations": [
+    "compactification-chiral-matter"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationAnomaly.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §19",
+   "junit": "Task1121PlusSession49Test.t1138t1140t1145VacuumMatterAnomaly",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "derive Gamma_F from the compactification",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (Session46 four-copy module)",
+    "lift option",
+    "eps"
+   ]
+  },
+  {
+   "id": "T1141",
+   "topic": "chirality sweep",
+   "path": "chirality",
+   "classification": "PROVEN_AND_IMPLEMENTED (physical reading CONDITIONAL on the lift frame)",
+   "result": "All 45768 histories D = 5..9 -> 4: parent-frame lifts give a non-zero index only for Dirac D in {5, 6} with every compact direction folded (theorem); effective-frame lifts (internal sign on inherited multiplicity) give chirality at every D <= 9; |index| in {2, 4, 8}, never 3; circles never chiral.",
+   "operations": [
+    "compactification-chirality-sweep"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpinorCompactification.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §20",
+   "junit": "Task1121PlusSession49Test.t1133t1135t1141CliffordReductionAndChirality",
+   "independent_control": "tools/test_task1121_plus_independent.py (chirality_sweep: independent gamma matrices, D <= 8, 13000 histories)",
+   "next_concrete_calculation": "a native rule fixing the lift frame / internal sign",
+   "supplied_inputs": [
+    "Dmax"
+   ]
+  },
+  {
+   "id": "T1142",
+   "topic": "Yukawa overlaps",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go for native flat profiles)",
+   "result": "Flat zero modes: universal O^2 = 1/(n+1), Yukawa moduli unchanged; supplied kinks: non-separable hierarchy (ratio ~543.7 at n = 10).",
+   "operations": [
+    "fibre-yukawa-overlaps"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §21",
+   "junit": "Task1121PlusSession49Test.t1142t1143t1144FibreSpectralData",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "native Z2-odd bulk mass",
+   "supplied_inputs": [
+    "profile ratios r (supplied for kinks)"
+   ]
+  },
+  {
+   "id": "T1143",
+   "topic": "continuum scale",
+   "path": "P1",
+   "classification": "PARTIALLY_PROVEN (base scale CONDITIONAL)",
+   "result": "Fibre at fixed L: sigma_1/pi in [0.990059, 100/101] at n = 100, |sigma_1/pi - 1| <= 2/n, sigma_max unbounded: fibre continuum limit with scale L; CDT base needs a = H^-1 N^(-1/4) (CONDITIONAL).",
+   "operations": [
+    "fibre-continuum-dirac-scale"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §22",
+   "junit": "Task1121PlusSession49Test.t1142t1143t1144FibreSpectralData",
+   "independent_control": "tools/test_task1121_plus_independent.py (lowest_dirac_scale: numpy SVD, NUMERICAL)",
+   "next_concrete_calculation": "native base length scale (B48-4)",
+   "supplied_inputs": [
+    "n"
+   ]
+  },
+  {
+   "id": "T1144",
+   "topic": "heat kernel",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (CONDITIONAL on product geometry)",
+   "result": "Theta_N - Theta_D = 1; k_i(u) = bulk + u chiral: ray 0 (2,2,10/3) + u (0,2,-2), sin^2 3/8 -> 33/80 at u = 1/10; T3R 1/2 -> 11/20; finite ratio = u -> 0 limit.",
+   "operations": [
+    "fibre-heat-kernel-coefficients"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/FibreDiracSpectrum.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §23",
+   "junit": "Task1121PlusSession49Test.t1142t1143t1144FibreSpectralData",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "warped / non-product heat kernel",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (Session46 four-copy module)",
+    "ray",
+    "u"
+   ]
+  },
+  {
+   "id": "T1145",
+   "topic": "anomaly inflow",
+   "path": "P1",
+   "classification": "PARTIALLY_PROVEN",
+   "result": "9 invariant cubic tensors on g_P (13); option-1 anomaly and gravitational entries 0, option 0: 91 non-zero; half per fixed point, no CS inflow; jet-space H^(1,4) still BLOCKED.",
+   "operations": [
+    "compactification-anomaly-inflow"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CompactificationAnomaly.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §24",
+   "junit": "Task1121PlusSession49Test.t1138t1140t1145VacuumMatterAnomaly",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "native jet-space H^(1,4)(s|d) (B48-7)",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (Session46 four-copy module)"
+   ]
+  },
+  {
+   "id": "T1146",
+   "topic": "P4 parity",
+   "path": "P4",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "result": "B = M_4(C) (dim 32, centre C): only idempotents 0, 1, no central Z2; non-central gradings have no fluctuations: no B-native fold parity.",
+   "operations": [
+    "two-tier-compactification-parity"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/IndependentPathsSession49.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §25",
+   "junit": "Task1121PlusSession49Test.t1146t1147t1149IndependentCausalPaths",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "a TT dynamics supplying a grading",
+   "supplied_inputs": []
+  },
+  {
+   "id": "T1147",
+   "topic": "P2 BD closed form",
+   "path": "P2",
+   "classification": "PROVEN_AND_IMPLEMENTED (closes B48-10)",
+   "result": "General-N symbolic closed form of S1(N; u^a v^b) via partial fractions + alternating binomial sums; lim = beta_(2,2) = 1/2 (ab > 0), 0 (ab = 0); equals the ensemble sum for N = 4..Nmax and the Session48 tabulated forms.",
+   "operations": [
+    "cst-bd-symbolic-closed-form"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/IndependentPathsSession49.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §26",
+   "junit": "Task1121PlusSession49Test.t1146t1147t1149IndependentCausalPaths",
+   "independent_control": "tools/test_task1121_plus_independent.py (bd_s1: direct Fraction sums; sympy region integrals)",
+   "next_concrete_calculation": "second order / 4D",
+   "supplied_inputs": [
+    "monomial density"
+   ]
+  },
+  {
+   "id": "T1148",
+   "topic": "CFS tail",
+   "path": "P3",
+   "classification": "PARTIALLY_PROVEN",
+   "result": "Certified f_l < 0 on [0.99, 0.999] with l = 54, 73, 99, 135 (windows z = l^2 eps in [16, 30]); uniform tail and CFS-A lower bound OPEN.",
+   "operations": [
+    "cfs-gamma-tail-cover"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/CFSTailAndCarrier.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §27",
+   "junit": "Task1121PlusSession49Test.t1148t1150CfsTailAndCarrier",
+   "independent_control": "tools/test_task1121_plus_independent.py (tail_interval_negative: sympy Sturm counts, l = 54, 73 in the suite; 99, 135 in the controls run)",
+   "next_concrete_calculation": "uniform Mehler-Heine error bound",
+   "supplied_inputs": [
+    "K"
+   ]
+  },
+  {
+   "id": "T1149",
+   "topic": "P5 radical quotient",
+   "path": "P5",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Inc/R^4 retains all links (order recoverable); 9-chain dim 30 (7/12 relations), 2D order 29 (all); <= 4-element intervals embed in T_4, presheaf of local patches.",
+   "operations": [
+    "cst-radical-quotient"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/IndependentPathsSession49.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §28",
+   "junit": "Task1121PlusSession49Test.t1146t1147t1149IndependentCausalPaths",
+   "independent_control": "tools/test_task1121_plus_independent.py (order_counts)",
+   "next_concrete_calculation": "physical content of local patch couplings",
+   "supplied_inputs": [
+    "2D order"
+   ]
+  },
+  {
+   "id": "T1150",
+   "topic": "carrier constraint",
+   "path": "P3/P6",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "result": "Hierarchy multiplicities 2^j unbounded: S/k, 2S/k, T/k -> 0; standard CFS constraints do not block; a native constraint needs a finite top.",
+   "operations": [
+    "cfs-hierarchy-carrier-constraint"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/CFSTailAndCarrier.java",
+   "proof": "docs/audit/TASK1121_PLUS_MATHEMATICAL_RESULTS.md §29",
+   "junit": "Task1121PlusSession49Test.t1148t1150CfsTailAndCarrier",
+   "independent_control": "tools/test_task1121_plus_independent.py (carrier_rows)",
+   "next_concrete_calculation": "a native finite top or fixed total multiplicity",
+   "supplied_inputs": [
+    "S, T (Session48 witness value)",
+    "b",
+    "J"
+   ]
+  }
+ ],
+ "task_range": "T1121-T1150"
+}

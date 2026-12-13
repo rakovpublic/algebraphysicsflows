@@ -1,4 +1,26 @@
-# Next session checkpoint — CURRENT after Session48 (resume T1121)
+# Next session checkpoint — CURRENT after Session49 (resume T1151)
+
+## Session49 resume point
+
+Input HEAD bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3 (= Session48 source). Provenance correction: Session48 source IS on the remote — bc97100 (parent f3a39da; placeholder author "Your Name", message "upd"); its tree equals the Session48 local commit f9c53cf plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b…), removed again in Session49. Session48 "committed locally / not pushed" is stale as current provenance (historical text kept; no history rewritten).
+
+**SM NOT_DERIVED; P1–P6 OPEN; 0/36.** T1121–T1126/T1131 (recursive 1D compactification): no derived top dimension (inverse system); transitions exact and order independent; local cascades confluent; printed χ_k (dimension L¹), Weyl counts and N = 11 peak counts falsified (F49-3..5). T1127–T1130/T1138/T1139 (RVM): printed form dimensionally inconsistent (F49-1); exact E² with Ω̃ = Ω_m/(1−ν); v1 P1 ansatz ≡ ΛCDM(Ω_m(1+ν)) (F49-2); attractor/repeller branches; RVM fixes a(α) not α; no radion stabilisation (BLOCKED); RVM cannot break S; separable from the Higgs potential. T1132–T1136/T1141 (chirality): fibre index ±1/0, circles never chiral; theorem — parent-frame single-coordinate lifts give a 4D index only for Dirac D ∈ {5,6} with every direction folded; effective-frame lifts (internal sign) give chirality up to D = 9 (45 768 histories); |index| ∈ {2,4,8}, never 3; handedness c0·ε·o_y·o_t·o_s (OP20 open). T1137: transported non-local fold functionals frustrated. T1140/T1144/T1145: γ_y⊗Γ_F lift anomaly-free with P' = P (Γ_F supplied, CONDITIONAL), fibre-only lift anomalous; boundary heat-kernel shift of sin² (3/8 → 33/80 at u = 1/10). T1142/T1143: flat Yukawa overlaps universal; fibre scale L native, base CONDITIONAL. T1146–T1150: no central parity in M₄(C); general-N BD closed form proven (B48-10 closed); CFS tail cover to 0.999; Inc/R⁴ keeps links; carrier dispersion along the hierarchy.
+
+**Verification:** Baseline bc97100: Maven BUILD SUCCESS 2069 tests / 281 suites, 0 failures/errors/skipped (51:29 min). Final bc97100 + Session49: BUILD SUCCESS 2082 tests / 282 suites, 0 failures/errors/skipped (49:27 min); Task1121PlusSession49Test 13/13. Python 574 OK (562 + 12). sync_native_catalog 3725 ops / 142 builders, coverage --check PASS (4274), continuation probe --check PASS (63; snapshot 3696 -> 3725), fixtures --check PASS (104), git diff --check clean. CI_NOT_RUN.
+
+**Next T1151:** native rule for the fold lift on the inherited multiplicity (B49-4); ε / OP20 (B49-5); non-RVM S-breaking (B48-1); refit P1 with the exact RVM E²; uniform CFS tail bound and CFS-A lower bound (B49-12); radion stabilisation (B49-2); jet-space H^{1,4} (B49-10).
+
+## Exact next calculations
+
+1. B49-4: a native rule for the fold lift on the multiplicity inherited from earlier steps; run `compactification-chirality-sweep [9]` and `chirality-inheritance` with the derived lift.
+2. B49-5 / OP20: a datum fixing ε (`fold-orientation-derivation`); B48-1: non-RVM S-breaking (`rvm-s-breaking-test`).
+3. Refit P1 with the exact E²(z) of `rvm-canonical-equations` (ν no longer degenerate with Ω_m).
+4. B49-12: uniform Mehler–Heine bound for `cfs-gamma-tail-cover`; SDP lower bound for CFS-A.
+5. B49-2: a radion stabilising term (`rvm-compactification-coupling`); B49-10: jet-space H^{1,4}(s|d).
+
+Commands: `/tmp/ccdr-java-toolchain/maven/bin/mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify` (JAVA_HOME=/tmp/ccdr-java-toolchain/jdk); `OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p "test_*.py"`.
+
+# Next session checkpoint — (historical) after Session48 (resume T1121)
 
 ## Session48 resume point
 

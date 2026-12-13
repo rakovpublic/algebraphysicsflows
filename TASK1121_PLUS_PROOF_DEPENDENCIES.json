@@ -1,0 +1,186 @@
+{
+ "session": 49,
+ "date": "2026-12-13",
+ "input_head": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3",
+ "parent": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session48 source IS on the remote: bc97100 (parent f3a39da; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session48 local commit f9c53cf plus a root pax_global_header (git-archive metadata), removed in Session49. Session48 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session49 committed locally on top of bc97100 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1151",
+ "ci": "CI_NOT_RUN",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-48)",
+ "edges": [
+  [
+   "T1123",
+   "T1133"
+  ],
+  [
+   "T1124",
+   "T1133"
+  ],
+  [
+   "T1125",
+   "T1135"
+  ],
+  [
+   "T1135",
+   "T1133"
+  ],
+  [
+   "T1136",
+   "T1135"
+  ],
+  [
+   "T1141",
+   "T1135"
+  ],
+  [
+   "T1141",
+   "T1133"
+  ],
+  [
+   "T1134",
+   "T1132"
+  ],
+  [
+   "T1128",
+   "T1127"
+  ],
+  [
+   "T1129",
+   "T1127"
+  ],
+  [
+   "T1129",
+   "T1095"
+  ],
+  [
+   "T1130",
+   "T1124"
+  ],
+  [
+   "T1130",
+   "T1127"
+  ],
+  [
+   "T1131",
+   "T1123"
+  ],
+  [
+   "T1137",
+   "T1066"
+  ],
+  [
+   "T1137",
+   "T1096"
+  ],
+  [
+   "T1137",
+   "T1097"
+  ],
+  [
+   "T1138",
+   "T1092"
+  ],
+  [
+   "T1138",
+   "T1103"
+  ],
+  [
+   "T1139",
+   "T1100"
+  ],
+  [
+   "T1139",
+   "T1127"
+  ],
+  [
+   "T1140",
+   "T1091"
+  ],
+  [
+   "T1140",
+   "T1135"
+  ],
+  [
+   "T1142",
+   "T1101"
+  ],
+  [
+   "T1142",
+   "T1134"
+  ],
+  [
+   "T1143",
+   "T1097"
+  ],
+  [
+   "T1143",
+   "T1130"
+  ],
+  [
+   "T1144",
+   "T1103"
+  ],
+  [
+   "T1144",
+   "T1140"
+  ],
+  [
+   "T1145",
+   "T1102"
+  ],
+  [
+   "T1145",
+   "T1140"
+  ],
+  [
+   "T1146",
+   "T1112"
+  ],
+  [
+   "T1146",
+   "T1109"
+  ],
+  [
+   "T1147",
+   "T1110"
+  ],
+  [
+   "T1148",
+   "T1114"
+  ],
+  [
+   "T1149",
+   "T1112"
+  ],
+  [
+   "T1150",
+   "T1115"
+  ],
+  [
+   "T1150",
+   "T1117"
+  ],
+  [
+   "T1150",
+   "T1123"
+  ],
+  [
+   "T1121",
+   "T1122"
+  ],
+  [
+   "T1121",
+   "T1127"
+  ],
+  [
+   "T1121",
+   "T1131"
+  ]
+ ],
+ "rule": "edge [A, B]: A uses B"
+}

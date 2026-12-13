@@ -1,0 +1,112 @@
+{
+ "session": 49,
+ "date": "2026-12-13",
+ "input_head": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3",
+ "parent": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session48 source IS on the remote: bc97100 (parent f3a39da; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session48 local commit f9c53cf plus a root pax_global_header (git-archive metadata), removed in Session49. Session48 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session49 committed locally on top of bc97100 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1151",
+ "ci": "CI_NOT_RUN",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-48)",
+ "blockers": [
+  {
+   "id": "B49-1",
+   "path": "core",
+   "blocker": "top dimension",
+   "exact_reason": "the hierarchy is an inverse system; no level bounds the depth (T1123); peak count bounded independently of N (T1131)",
+   "next": "a native finite-top principle"
+  },
+  {
+   "id": "B49-2",
+   "path": "core/RVM",
+   "blocker": "radion stabilisation",
+   "exact_reason": "vacuum radion potential monotone; no native RVM-radion coupling (T1130)",
+   "next": "a stabilising native term"
+  },
+  {
+   "id": "B49-3",
+   "path": "P1",
+   "blocker": "alpha",
+   "exact_reason": "RVM fixes a(alpha), not alpha (T1129)",
+   "next": "native lattice length"
+  },
+  {
+   "id": "B49-4",
+   "path": "chirality",
+   "blocker": "lift frame / internal sign",
+   "exact_reason": "parent-frame lifts give chirality only for D <= 6 with all directions folded; deeper chirality needs effective-frame lifts with an internal sign not fixed by the geometry (T1141); Gamma_F supplied (T1140)",
+   "next": "native rule for the lift on the inherited multiplicity space"
+  },
+  {
+   "id": "B49-5",
+   "path": "chirality",
+   "blocker": "OP20 orientation",
+   "exact_reason": "index = c0 eps o_y o_t o_s; eps not derived (T1136)",
+   "next": "native datum fixing eps"
+  },
+  {
+   "id": "B49-6",
+   "path": "P1",
+   "blocker": "S-breaking by RVM",
+   "exact_reason": "RVM scalars equal on the S-orbit (T1138)",
+   "next": "non-RVM S-breaking datum (B48-1)"
+  },
+  {
+   "id": "B49-7",
+   "path": "P1",
+   "blocker": "fold field dynamics",
+   "exact_reason": "transport-compatible non-local functionals frustrated (T1137)",
+   "next": "non-transport fold action"
+  },
+  {
+   "id": "B49-8",
+   "path": "P1",
+   "blocker": "Yukawa hierarchy",
+   "exact_reason": "flat zero modes universal (T1142)",
+   "next": "native Z2-odd bulk mass"
+  },
+  {
+   "id": "B49-9",
+   "path": "P1",
+   "blocker": "base continuum scale",
+   "exact_reason": "fibre has scale L; base needs a = H^-1 N^(-1/4) identification (T1143)",
+   "next": "derive the identification"
+  },
+  {
+   "id": "B49-10",
+   "path": "P1",
+   "blocker": "jet-space H^{1,4}",
+   "exact_reason": "antifield-dependent part not computed natively (T1145)",
+   "next": "infinite-jet computation"
+  },
+  {
+   "id": "B49-11",
+   "path": "P4",
+   "blocker": "fold parity",
+   "exact_reason": "B = M_4(C) has no central Z2 (T1146)",
+   "next": "TT dynamics"
+  },
+  {
+   "id": "B49-12",
+   "path": "P3",
+   "blocker": "CFS tail / lower bound",
+   "exact_reason": "uniform Mehler-Heine bound missing (T1148); lower bound 0.9607581 unchanged",
+   "next": "uniform asymptotic estimate; SDP"
+  },
+  {
+   "id": "B49-13",
+   "path": "P3/P6",
+   "blocker": "carrier constraint",
+   "exact_reason": "hierarchy multiplicities unbounded (T1150)",
+   "next": "native finite top"
+  }
+ ],
+ "closed": [
+  "B48-10 (symbolic BD closed form, T1147)"
+ ],
+ "historical": "Session48 B48-* entries remain recorded; B48-1 confirmed by T1138, B48-4 refined by T1143, B48-7 by T1145, B48-12 by T1148, B48-13 by T1150"
+}

@@ -1,0 +1,64 @@
+{
+ "session": 49,
+ "input_head": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3",
+ "environment": {
+  "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+  "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+  "python": "3.14.4 (sympy 1.14.0, numpy 2.5.5, scipy 1.18.1)",
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+ },
+ "baseline": {
+  "head": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3",
+  "maven": {
+   "result": "BUILD SUCCESS",
+   "suites": 281,
+   "tests": 2069,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "duration": "51:29 min",
+   "start": "2026-12-13T13:47:12Z",
+   "end": "2026-12-13T14:38:43Z",
+   "note": "a first baseline attempt (started 11:42Z, run concurrently with other jobs) was killed by a sandbox process reset at 141/281 suites with 0 failures; re-run alone"
+  }
+ },
+ "final": {
+  "head": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3 + Session49 working tree (identical to the Session49 commit)",
+  "maven": {
+   "result": "BUILD SUCCESS",
+   "suites": 282,
+   "tests": 2082,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "duration": "49:27 min",
+   "start": "2026-12-13T12:56:59Z",
+   "end": "2026-12-13T13:46:28Z"
+  },
+  "python": {
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p \"test_*.py\"",
+   "result": "OK",
+   "tests": 574,
+   "duration_s": 1431.2,
+   "start": "2026-12-13T12:57:06Z",
+   "end": "2026-12-13T13:20:58Z"
+  },
+  "targeted": {
+   "Task1121PlusSession49Test": "13/13 pass",
+   "test_task1121_plus_independent": "12/12 OK"
+  },
+  "checks": {
+   "sync_native_catalog": "3725 operations, 142 builders; --check no diff",
+   "coverage": "--check PASS, 4274 concepts",
+   "continuation_probe": "--check PASS, 63 outputs, snapshot.operations 3696 -> 3725",
+   "reference_fixtures": "--check PASS, 104 cases",
+   "git_diff_check": "clean"
+  }
+ },
+ "ci": {
+  "status": "CI_NOT_RUN",
+  "reason": "0 check runs / 0 Actions runs on bc97100; nothing pushed"
+ },
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36"
+}

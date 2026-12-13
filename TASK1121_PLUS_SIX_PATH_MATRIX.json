@@ -1,0 +1,111 @@
+{
+ "session": 49,
+ "date": "2026-12-13",
+ "input_head": "bc9710035fbba668b6bd6373ae4c0f2f49fc3ba3",
+ "parent": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session48 source IS on the remote: bc97100 (parent f3a39da; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session48 local commit f9c53cf plus a root pax_global_header (git-archive metadata), removed in Session49. Session48 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten).",
+ "working_tree": "Session49 committed locally on top of bc97100 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1151",
+ "ci": "CI_NOT_RUN",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-48)",
+ "paths": [
+  {
+   "path": "P1",
+   "name": "CDT-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1129",
+    "T1137",
+    "T1138",
+    "T1139",
+    "T1140",
+    "T1142",
+    "T1143",
+    "T1144",
+    "T1145"
+   ],
+   "concrete_progress": "RVM cannot break S; Higgs/RVM separable; non-local transport fold functionals frustrated; compactification matter anomaly-free only with supplied Gamma_F; flat-profile Yukawas universal; fibre continuum scale L; boundary heat-kernel shift of sin^2.",
+   "remaining": "ray selection (S-breaking); Gamma_F / lift frame; base continuum scale; generations; hierarchy; jet H^{1,4}."
+  },
+  {
+   "path": "P2",
+   "name": "CST-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1147"
+   ],
+   "concrete_progress": "general-N symbolic closed form of the curved first-order BD expectation (B48-10 closed).",
+   "remaining": "higher order / 4D; any gauge or matter content."
+  },
+  {
+   "path": "P3",
+   "name": "CFS-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1148",
+    "T1150"
+   ],
+   "concrete_progress": "instability cover extended to 0.999; hierarchy multiplicities make the carrier sequence degenerate.",
+   "remaining": "lower bound / minimiser; uniform tail; native carrier constraint."
+  },
+  {
+   "path": "P4",
+   "name": "CDT-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1146"
+   ],
+   "concrete_progress": "no central parity in B = M_4(C).",
+   "remaining": "TT dynamics; colour as derivation; charge selection."
+  },
+  {
+   "path": "P5",
+   "name": "CST-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1149"
+   ],
+   "concrete_progress": "link-preserving radical quotient; local patch presheaf in T_4.",
+   "remaining": "physical content of patch couplings."
+  },
+  {
+   "path": "P6",
+   "name": "CFS-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1150"
+   ],
+   "concrete_progress": "2S/k_j -> 0 along the hierarchy.",
+   "remaining": "P3 minimiser; native carrier constraint."
+  },
+  {
+   "path": "compactification/RVM (cross-cutting)",
+   "name": "CCDR core audit",
+   "status": "OPEN",
+   "tasks": [
+    "T1122",
+    "T1123",
+    "T1124",
+    "T1125",
+    "T1126",
+    "T1127",
+    "T1128",
+    "T1130",
+    "T1131",
+    "T1132",
+    "T1133",
+    "T1134",
+    "T1135",
+    "T1136",
+    "T1141"
+   ],
+   "concrete_progress": "hierarchy without derived top; transitions commute; local cascades confluent; consistent RVM dynamics and branches; chirality theorem for parent-frame lifts (D <= 6), effective-frame lifts chiral at every D <= 9; |index| never 3.",
+   "remaining": "lift frame / internal sign; OP20 eps; radion stabilisation; top dimension."
+  }
+ ],
+ "rule": "A path closes only with every SM gate derived natively; none does."
+}
