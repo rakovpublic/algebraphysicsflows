@@ -1,0 +1,615 @@
+{
+ "session": 48,
+ "date": "2026-12-13",
+ "input_head": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "parent": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session47 source IS on the remote: f3a39da (parent 45648b8; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session47 local commit 413cc52 plus a root pax_global_header (git-archive metadata, 52 comment=087dd0b…, i.e. the stale Session46 header re-uploaded), removed in Session48. Session47 \"committed locally / not pushed\" is stale as current provenance (historical text kept).",
+ "working_tree": "Session48 committed locally on top of f3a39da (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1121",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46/47)",
+ "crosswalk": [
+  {
+   "task": 1,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T969",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 2,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T969",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 3,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T969; S44 T982",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 4,
+   "status": "PARTIALLY_PROVEN (P1 one generation CONDITIONAL on ray choice; T3R exclusion withdrawn, T1092; four open premises, T1104)",
+   "already": "S43 T970; S44 T995",
+   "new": "T1026 CDT row: colour/weak incompatible on one soldered carrier",
+   "remaining": "chiral realisation conditional (T1043)",
+   "session46": "T1031 two glued carriers realise commuting colour x weak (vector-like)",
+   "session47": "T1062: PROVEN_AND_IMPLEMENTED; T1064: CONDITIONAL; T1073: PROVEN_AND_IMPLEMENTED (scoped); T1074: PROVEN_AND_IMPLEMENTED (scoped)",
+   "status_session46": "PARTIALLY_PROVEN",
+   "session48": "T1092: PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness); T1104: CONDITIONAL"
+  },
+  {
+   "task": 5,
+   "status": "PROVEN_AND_IMPLEMENTED (categories E, LA)",
+   "already": "S44 T981",
+   "new": "",
+   "remaining": "non-alternative Eilenberg bimodules (no constraint)",
+   "session46": "T1039 Eilenberg identities: T has none in degree 3",
+   "session47": "T1077: PARTIALLY_PROVEN",
+   "session48": "T1105: PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "task": 6,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S44 T982",
+   "new": "T1029 first order on (Env_L, R_N) solved",
+   "remaining": "",
+   "session47": "T1077: PARTIALLY_PROVEN",
+   "session48": "T1105: PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "task": 7,
+   "status": "PROVEN_AND_IMPLEMENTED (scoped no-go)",
+   "already": "S44 T981",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 8,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "",
+   "new": "T1022 Lorentz-cone self-adjoint fibre",
+   "remaining": "",
+   "session48": "T1107: PROVEN_AND_IMPLEMENTED (no-go: no unique hypercharge); T1112: PROVEN_AND_IMPLEMENTED (no-go: no faithful compression)"
+  },
+  {
+   "task": 9,
+   "status": "PARTIALLY_PROVEN (P3 bracket [0.9607581, 1.0346028]; instability cover (-1, 0.99]; carrier sequence degenerates; continuum BLOCKED)",
+   "already": "",
+   "new": "T1023 CFS polarisation penalty",
+   "remaining": "close the bracket",
+   "session46": "T1047 certified global bracket",
+   "session47": "T1082: PARTIALLY_PROVEN; T1083: PARTIALLY_PROVEN; T1084: PROVEN_AND_IMPLEMENTED; T1085: PROVEN_AND_IMPLEMENTED (finite-support Gamma-convergence); CFS spacetime continuum BLOCKED_WITH_EXACT_REASON; T1087: PROVEN_AND_IMPLEMENTED (no-go); T1088: PROVEN_AND_IMPLEMENTED (no-go)",
+   "status_session46": "PROVEN_AND_IMPLEMENTED (finite P3 scope)",
+   "session48": "T1113: PROVEN_AND_IMPLEMENTED (exact upper bound; witness found NUMERICALLY); T1114: PARTIALLY_PROVEN; T1115: BLOCKED_WITH_EXACT_REASON; T1116: PARTIALLY_PROVEN; T1117: BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "task": 10,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S44 T985",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 11,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S44 T986 lift criterion",
+   "new": "T1027 full-Leibniz Der(B)=13, Der(TT)=26, compact su(2)^4-type, centroid 4",
+   "remaining": "",
+   "session47": "T1075: PROVEN_AND_IMPLEMENTED (no-go)"
+  },
+  {
+   "task": 12,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S44 T987",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 13,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S44 T988",
+   "new": "T1027 TT abelian family = Phi(Dixon), m_TT = 6",
+   "remaining": "",
+   "session47": "T1061: PARTIALLY_PROVEN; T1076: PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness)"
+  },
+  {
+   "task": 14,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S44 T989",
+   "new": "T1027 TT anomaly re-run",
+   "remaining": "",
+   "session47": "T1061: PARTIALLY_PROVEN; T1076: PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness)"
+  },
+  {
+   "task": 15,
+   "status": "PROVEN_AND_IMPLEMENTED (alpha conic family; local face classification; alpha a coupling modulus, not selected)",
+   "already": "",
+   "new": "T1024 native soldered carrier from actual simplex",
+   "remaining": "refinement compatibility",
+   "session46": "T1033/T1035 transport field Q(sqrt 6) on type-changing faces",
+   "session47": "T1067: PROVEN_AND_IMPLEMENTED; T1068: PROVEN_AND_IMPLEMENTED (scoped: temporal and 1-4 Pachner refinements)",
+   "status_session46": "PROVEN_AND_IMPLEMENTED (D-square alpha); CONDITIONAL (Galois) otherwise",
+   "session48": "T1095: BLOCKED_WITH_EXACT_REASON; T1096: PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "task": 16,
+   "status": "PROVEN_AND_IMPLEMENTED (two-carrier, vector-like)",
+   "already": "S44 T991",
+   "new": "T1026 single O_eps carrier insufficient for colour x weak",
+   "remaining": "chirality via four-copy (T1041)",
+   "session46": "T1031/T1032",
+   "session47": "T1064: CONDITIONAL",
+   "session48": "T1104: CONDITIONAL"
+  },
+  {
+   "task": 17,
+   "status": "PROVEN_AND_IMPLEMENTED (scoped no-go)",
+   "already": "",
+   "new": "T1025 no commuting weak on one carrier",
+   "remaining": ""
+  },
+  {
+   "task": 18,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "",
+   "new": "T1025 Q+ cap Q- = Q, Comm(Q_eps) = Q_-eps",
+   "remaining": ""
+  },
+  {
+   "task": 19,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "",
+   "new": "T1025 Q_eps Q_-eps = End V",
+   "remaining": ""
+  },
+  {
+   "task": 20,
+   "status": "PARTIALLY_PROVEN (chiral CDT row CONDITIONAL, T1063/T1064)",
+   "already": "S43 T970; S44 T995",
+   "new": "T1026 CDT row",
+   "remaining": "chiral CDT row conditional",
+   "session46": "T1031 CDT row realised",
+   "session47": "T1062: PROVEN_AND_IMPLEMENTED; T1064: CONDITIONAL; T1073: PROVEN_AND_IMPLEMENTED (scoped); T1074: PROVEN_AND_IMPLEMENTED (scoped)",
+   "status_session46": "PARTIALLY_PROVEN",
+   "session48": "T1104: CONDITIONAL"
+  },
+  {
+   "task": 21,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S41/S43",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 22,
+   "status": "PROVEN_AND_IMPLEMENTED (scoped no-go; no flat fold section T1066; no transported curvature selector T1094)",
+   "already": "S42 T941; S44 T996",
+   "new": "T1026 minimal datum = CDT Sp(1) frame + fold",
+   "remaining": "dynamical fold datum",
+   "session46": "T1034 no native global fold datum",
+   "session47": "T1066: PROVEN_AND_IMPLEMENTED (no-go)",
+   "status_session46": "PROVEN_AND_IMPLEMENTED (scoped no-go)",
+   "session48": "T1094: PROVEN_AND_IMPLEMENTED (scoped no-go: no transported global fold selector)"
+  },
+  {
+   "task": 23,
+   "status": "PROVEN_AND_IMPLEMENTED (category E)",
+   "already": "S44 T997",
+   "new": "T1022 boundary of the cone = T997 projectors",
+   "remaining": "",
+   "session48": "T1105: PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "task": 24,
+   "status": "PARTIALLY_PROVEN (fold datum not transport-selected, T1066/T1094)",
+   "already": "S44 T998",
+   "new": "T1026 native soldering W -> I_eps",
+   "remaining": "fix u dynamically",
+   "session46": "T1034/T1040 relabelling symmetry inside colour",
+   "session47": "T1066: PROVEN_AND_IMPLEMENTED (no-go)",
+   "status_session46": "PARTIALLY_PROVEN (upgraded from CONDITIONAL)",
+   "session48": "T1094: PROVEN_AND_IMPLEMENTED (scoped no-go: no transported global fold selector)"
+  },
+  {
+   "task": 25,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S41/S43",
+   "new": "",
+   "remaining": "",
+   "session48": "T1106: CONDITIONAL; T1109: PROVEN_AND_IMPLEMENTED (no-go: no inner fluctuations)"
+  },
+  {
+   "task": 26,
+   "status": "PROVEN_AND_IMPLEMENTED (unordered double)",
+   "already": "S44 T999",
+   "new": "",
+   "remaining": "",
+   "session46": "T1031 native glued carrier",
+   "session47": "T1065: PROVEN_AND_IMPLEMENTED (no-go on M); KO 6 CONDITIONAL on the supplied doubling; T1073: PROVEN_AND_IMPLEMENTED (scoped)",
+   "session48": "T1106: CONDITIONAL; T1109: PROVEN_AND_IMPLEMENTED (no-go: no inner fluctuations)"
+  },
+  {
+   "task": 27,
+   "status": "PROVEN_AND_IMPLEMENTED (no-go)",
+   "already": "",
+   "new": "T1029 first-order D = R_iv",
+   "remaining": "",
+   "session47": "T1078: PARTIALLY_PROVEN",
+   "session48": "T1108: PROVEN_AND_IMPLEMENTED (splitting); idempotent choice CONDITIONAL; T1109: PROVEN_AND_IMPLEMENTED (no-go: no inner fluctuations)"
+  },
+  {
+   "task": 28,
+   "status": "PROVEN_AND_IMPLEMENTED (no-go: no native scalar fluctuation)",
+   "already": "",
+   "new": "T1029",
+   "remaining": "",
+   "session47": "T1072: PARTIALLY_PROVEN; hierarchy FALSIFIED (D0 + fluctuations)",
+   "session48": "T1093: PROVEN_AND_IMPLEMENTED (no-go: KO6 + S-naturality selects T3R, not the SM-like ray); T1100: PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "task": 29,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S42/S43",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 30,
+   "status": "PARTIALLY_PROVEN (antifield-independent descent explicit on P1, Inv3 = 17; antifield-dependent part via BBH, cited)",
+   "already": "S42 T951; S44 T1002",
+   "new": "T1028 Lie cohomology H^3=22, H^5=37, 69=Inv3",
+   "remaining": "explicit H^{1,4}",
+   "session46": "T1051 antifield sector CONDITIONAL (flavour dim 20)",
+   "session47": "T1086: PARTIALLY_PROVEN (antifield-independent part PROVEN_AND_IMPLEMENTED; antifield-dependent part via cited BBH)",
+   "status_session46": "PROVEN_AND_IMPLEMENTED (antifield-independent, BBH cited); CONDITIONAL in full",
+   "session48": "T1102: PARTIALLY_PROVEN"
+  },
+  {
+   "task": 31,
+   "status": "PROVEN_AND_IMPLEMENTED (Dixon, TT); BLOCKED_WITH_EXACT_REASON (CDT: no commuting colour x weak)",
+   "already": "S43 T975; S44 T1003",
+   "new": "T1027 TT re-run",
+   "remaining": "",
+   "session46": "T1059 four-copy anomalies; T1046 TT",
+   "session47": "T1075: PROVEN_AND_IMPLEMENTED (no-go)",
+   "session48": "T1091: PROVEN_AND_IMPLEMENTED; T1092: PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness)"
+  },
+  {
+   "task": 32,
+   "status": "PROVEN_AND_IMPLEMENTED (scoped: vector-like, no chiral Yukawa)",
+   "already": "S43 classifier",
+   "new": "T1029",
+   "remaining": "",
+   "session47": "T1072: PARTIALLY_PROVEN; hierarchy FALSIFIED (D0 + fluctuations)",
+   "session48": "T1100: PROVEN_AND_IMPLEMENTED; T1101: PROVEN_AND_IMPLEMENTED (no-go: no native mass hierarchy)"
+  },
+  {
+   "task": 33,
+   "status": "PROVEN_AND_IMPLEMENTED (no unique ray, no real structure)",
+   "already": "S43 control",
+   "new": "T1029",
+   "remaining": "",
+   "session46": "T1058 no real structure (four-copy)",
+   "session47": "T1065: PROVEN_AND_IMPLEMENTED (no-go on M); KO 6 CONDITIONAL on the supplied doubling",
+   "session48": "T1091: PROVEN_AND_IMPLEMENTED; T1093: PROVEN_AND_IMPLEMENTED (no-go: KO6 + S-naturality selects T3R, not the SM-like ray); T1104: CONDITIONAL"
+  },
+  {
+   "task": 34,
+   "status": "CONDITIONAL (P1: plane P derived, vacuum charges on all Majorana lines, KO6+S selects T3R; SM-like ray CONDITIONAL on S-breaking); no-go on P4",
+   "already": "S43 T975; S44 T1003/T1006",
+   "new": "T1027/T1029",
+   "remaining": "native reason for the Majorana condition",
+   "session46": "T1043/T1046",
+   "session47": "T1061: PARTIALLY_PROVEN; T1062: PROVEN_AND_IMPLEMENTED; T1063: CONDITIONAL; T1064: CONDITIONAL; T1089: CONDITIONAL",
+   "status_session46": "CONDITIONAL (P1 four-copy: SM ratios under Majorana d1 = 0, a != 0); no-go on P4",
+   "session48": "T1092: PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness); T1102: PARTIALLY_PROVEN; T1107: PROVEN_AND_IMPLEMENTED (no-go: no unique hypercharge)"
+  },
+  {
+   "task": 35,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T971",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 36,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T972; S44 T1007",
+   "new": "",
+   "remaining": "",
+   "session47": "T1089: CONDITIONAL",
+   "session48": "T1102: PARTIALLY_PROVEN"
+  },
+  {
+   "task": 37,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T973",
+   "new": "",
+   "remaining": "",
+   "session48": "T1103: CONDITIONAL"
+  },
+  {
+   "task": 38,
+   "status": "PROVEN_AND_IMPLEMENTED (scoped no-gos: triality/colour T1071, no generation number T1099, icosahedral 3+3' triangulation-dependent T1119) + CONDITIONAL",
+   "already": "S43 T974; S44 T1008",
+   "new": "",
+   "remaining": "native transitive triality",
+   "session46": "T1036/T1040",
+   "session47": "T1071: PROVEN_AND_IMPLEMENTED (no-go)",
+   "status_session46": "PROVEN_AND_IMPLEMENTED (scoped no-go) + CONDITIONAL",
+   "session48": "T1099: PROVEN_AND_IMPLEMENTED (no-go: no native generation number); T1101: PROVEN_AND_IMPLEMENTED (no-go: no native mass hierarchy); T1119: PROVEN_AND_IMPLEMENTED (scoped: triangulation-dependent, not a derivation)"
+  },
+  {
+   "task": 39,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T976",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 40,
+   "status": "PARTIALLY_PROVEN (finite transported Dirac, uniform bound 700, index 0; continuum BLOCKED_WITH_EXACT_REASON)",
+   "already": "S44 T1009 Kahler-Dirac index",
+   "new": "",
+   "remaining": "continuum Dirac",
+   "session46": "T1036/T1038 spinor transport covariant; Dirac blocks on mirror faces",
+   "session47": "T1069: PARTIALLY_PROVEN; continuum BLOCKED_WITH_EXACT_REASON; T1070: PROVEN_AND_IMPLEMENTED (finite index 0); nonzero index BLOCKED_WITH_EXACT_REASON",
+   "status_session46": "PARTIALLY_PROVEN",
+   "session48": "T1097: BLOCKED_WITH_EXACT_REASON; T1098: PROVEN_AND_IMPLEMENTED (no-go: every native index vanishes)"
+  },
+  {
+   "task": 41,
+   "status": "PROVEN_AND_IMPLEMENTED (Kahler-Dirac)",
+   "already": "S43 T977",
+   "new": "T1030 certified gap + overlap index",
+   "remaining": "",
+   "session47": "T1069: PARTIALLY_PROVEN; continuum BLOCKED_WITH_EXACT_REASON",
+   "session48": "T1098: PROVEN_AND_IMPLEMENTED (no-go: every native index vanishes)"
+  },
+  {
+   "task": 42,
+   "status": "PARTIALLY_PROVEN (local classification of all face configurations + 2-3 moves; general limit open)",
+   "already": "S44 T1011 (2D)",
+   "new": "",
+   "remaining": "refinement limit",
+   "session46": "T1033/T1035/T1037 Lorentzian transport over Q(sqrt 6), holonomies",
+   "session47": "T1068: PROVEN_AND_IMPLEMENTED (scoped: temporal and 1-4 Pachner refinements); T1079: PARTIALLY_PROVEN",
+   "status_session46": "PARTIALLY_PROVEN",
+   "session48": "T1096: PROVEN_AND_IMPLEMENTED; T1097: BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "task": 43,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S44 T1012",
+   "new": "",
+   "remaining": ""
+  },
+  {
+   "task": 44,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T979; S44 T1013",
+   "new": "",
+   "remaining": "",
+   "session46": "T1053 Pfaffian label",
+   "session47": "T1080: PARTIALLY_PROVEN"
+  },
+  {
+   "task": 45,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T979",
+   "new": "",
+   "remaining": "",
+   "session46": "T1054 time reversal",
+   "session47": "T1080: PARTIALLY_PROVEN"
+  },
+  {
+   "task": 46,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S43 T978",
+   "new": "",
+   "remaining": "",
+   "session47": "T1081: PROVEN_AND_IMPLEMENTED (no-go); independent carrier OPEN"
+  },
+  {
+   "task": 47,
+   "status": "PARTIALLY_PROVEN (closed forms verified N <= 60, limit (1/2) int d_u d_v w; boost connection from density)",
+   "already": "S43 T978; S44 T1014",
+   "new": "",
+   "remaining": "curved BD asymptotics",
+   "session46": "T1055 census; T1052 BLOCKED (curved BD)",
+   "session47": "T1079: PARTIALLY_PROVEN",
+   "status_session46": "PARTIALLY_PROVEN",
+   "session48": "T1110: PARTIALLY_PROVEN; T1111: PROVEN_AND_IMPLEMENTED (scoped: first order, 2D conformal); T1112: PROVEN_AND_IMPLEMENTED (no-go: no faithful compression)"
+  },
+  {
+   "task": "CFS-A",
+   "status": "PARTIALLY_PROVEN",
+   "new": "T1023 (b=0 exact; 0<b<a per configuration)",
+   "remaining": "close the bracket",
+   "session46": "T1047 certified bracket [0.96066, 1.03767]",
+   "session47": "T1082/T1087: bracket [0.9607581, 1.0354479] (LP saturates ~0.96077, NUMERICAL); support >= 13",
+   "session48": "T1113: PROVEN_AND_IMPLEMENTED (exact upper bound; witness found NUMERICALLY); T1116: PARTIALLY_PROVEN"
+  },
+  {
+   "task": "CFS-B",
+   "status": "PROVEN_AND_IMPLEMENTED (cover (-1, 0.99]); tail OPEN",
+   "new": "T1023",
+   "remaining": "",
+   "session46": "T1048 kink, Lipschitz, flat directions for 0<b<a",
+   "session47": "T1083: uniform measure unstable for all tested gamma",
+   "session48": "T1114: PARTIALLY_PROVEN"
+  },
+  {
+   "task": "CFS-C",
+   "status": "PROVEN_AND_IMPLEMENTED (no point selection)",
+   "new": "T1023",
+   "remaining": ""
+  },
+  {
+   "task": "CFS-D",
+   "status": "PROVEN_AND_IMPLEMENTED (no charge selection)",
+   "new": "T1029",
+   "remaining": ""
+  },
+  {
+   "task": "CFS-E",
+   "status": "PROVEN_AND_IMPLEMENTED (reduction); minimiser OPEN",
+   "new": "T1027 TT variety S^2 x S^2",
+   "remaining": "0<b<a on S^2 x S^2",
+   "session46": "T1049 P6 action, correlated minimisers",
+   "session47": "T1084/T1088: min S_TT = 2 min S_P3 exactly; partial locking; support >= 13",
+   "status_session46": "PROVEN_AND_IMPLEMENTED (b = 0); PARTIALLY_PROVEN (0<b<a)",
+   "session48": "T1115: BLOCKED_WITH_EXACT_REASON; T1117: BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "task": "CFS-F",
+   "status": "PARTIALLY_PROVEN",
+   "new": "",
+   "remaining": "continuum limit",
+   "session46": "T1050 Legendre indefiniteness, Lipschitz control",
+   "session47": "T1085: finite-support Gamma-convergence PROVEN; CFS continuum BLOCKED_WITH_EXACT_REASON",
+   "session48": "T1116: PARTIALLY_PROVEN"
+  },
+  {
+   "task": "CFS-G",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "already": "S44 T1021",
+   "new": "",
+   "remaining": ""
+  }
+ ],
+ "session48_tasks_by_original": {
+  "31": [
+   "T1091: PROVEN_AND_IMPLEMENTED",
+   "T1092: PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness)"
+  ],
+  "33": [
+   "T1091: PROVEN_AND_IMPLEMENTED",
+   "T1093: PROVEN_AND_IMPLEMENTED (no-go: KO6 + S-naturality selects T3R, not the SM-like ray)",
+   "T1104: CONDITIONAL"
+  ],
+  "4": [
+   "T1092: PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness)",
+   "T1104: CONDITIONAL"
+  ],
+  "34": [
+   "T1092: PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness)",
+   "T1102: PARTIALLY_PROVEN",
+   "T1107: PROVEN_AND_IMPLEMENTED (no-go: no unique hypercharge)"
+  ],
+  "28": [
+   "T1093: PROVEN_AND_IMPLEMENTED (no-go: KO6 + S-naturality selects T3R, not the SM-like ray)",
+   "T1100: PROVEN_AND_IMPLEMENTED"
+  ],
+  "22": [
+   "T1094: PROVEN_AND_IMPLEMENTED (scoped no-go: no transported global fold selector)"
+  ],
+  "24": [
+   "T1094: PROVEN_AND_IMPLEMENTED (scoped no-go: no transported global fold selector)"
+  ],
+  "15": [
+   "T1095: BLOCKED_WITH_EXACT_REASON",
+   "T1096: PROVEN_AND_IMPLEMENTED"
+  ],
+  "42": [
+   "T1096: PROVEN_AND_IMPLEMENTED",
+   "T1097: BLOCKED_WITH_EXACT_REASON"
+  ],
+  "40": [
+   "T1097: BLOCKED_WITH_EXACT_REASON",
+   "T1098: PROVEN_AND_IMPLEMENTED (no-go: every native index vanishes)"
+  ],
+  "41": [
+   "T1098: PROVEN_AND_IMPLEMENTED (no-go: every native index vanishes)"
+  ],
+  "38": [
+   "T1099: PROVEN_AND_IMPLEMENTED (no-go: no native generation number)",
+   "T1101: PROVEN_AND_IMPLEMENTED (no-go: no native mass hierarchy)",
+   "T1119: PROVEN_AND_IMPLEMENTED (scoped: triangulation-dependent, not a derivation)"
+  ],
+  "32": [
+   "T1100: PROVEN_AND_IMPLEMENTED",
+   "T1101: PROVEN_AND_IMPLEMENTED (no-go: no native mass hierarchy)"
+  ],
+  "30": [
+   "T1102: PARTIALLY_PROVEN"
+  ],
+  "36": [
+   "T1102: PARTIALLY_PROVEN"
+  ],
+  "37": [
+   "T1103: CONDITIONAL"
+  ],
+  "16": [
+   "T1104: CONDITIONAL"
+  ],
+  "20": [
+   "T1104: CONDITIONAL"
+  ],
+  "5": [
+   "T1105: PROVEN_AND_IMPLEMENTED"
+  ],
+  "6": [
+   "T1105: PROVEN_AND_IMPLEMENTED"
+  ],
+  "23": [
+   "T1105: PROVEN_AND_IMPLEMENTED"
+  ],
+  "25": [
+   "T1106: CONDITIONAL",
+   "T1109: PROVEN_AND_IMPLEMENTED (no-go: no inner fluctuations)"
+  ],
+  "26": [
+   "T1106: CONDITIONAL",
+   "T1109: PROVEN_AND_IMPLEMENTED (no-go: no inner fluctuations)"
+  ],
+  "8": [
+   "T1107: PROVEN_AND_IMPLEMENTED (no-go: no unique hypercharge)",
+   "T1112: PROVEN_AND_IMPLEMENTED (no-go: no faithful compression)"
+  ],
+  "27": [
+   "T1108: PROVEN_AND_IMPLEMENTED (splitting); idempotent choice CONDITIONAL",
+   "T1109: PROVEN_AND_IMPLEMENTED (no-go: no inner fluctuations)"
+  ],
+  "47": [
+   "T1110: PARTIALLY_PROVEN",
+   "T1111: PROVEN_AND_IMPLEMENTED (scoped: first order, 2D conformal)",
+   "T1112: PROVEN_AND_IMPLEMENTED (no-go: no faithful compression)"
+  ],
+  "9": [
+   "T1113: PROVEN_AND_IMPLEMENTED (exact upper bound; witness found NUMERICALLY)",
+   "T1114: PARTIALLY_PROVEN",
+   "T1115: BLOCKED_WITH_EXACT_REASON",
+   "T1116: PARTIALLY_PROVEN",
+   "T1117: BLOCKED_WITH_EXACT_REASON"
+  ],
+  "CFS-A": [
+   "T1113: PROVEN_AND_IMPLEMENTED (exact upper bound; witness found NUMERICALLY)",
+   "T1116: PARTIALLY_PROVEN"
+  ],
+  "CFS-B": [
+   "T1114: PARTIALLY_PROVEN"
+  ],
+  "CFS-E": [
+   "T1115: BLOCKED_WITH_EXACT_REASON",
+   "T1117: BLOCKED_WITH_EXACT_REASON"
+  ],
+  "CFS-F": [
+   "T1116: PARTIALLY_PROVEN"
+  ],
+  "six paths": [
+   "T1118: PROVEN_AND_IMPLEMENTED (audit: all six paths OPEN)"
+  ],
+  "SM gates": [
+   "T1120: OPEN (SM NOT_DERIVED)"
+  ]
+ },
+ "mapping_note": "Original-task numbers follow the Session46/47 crosswalk topics; T1091-T1120 mapping assigned by topic (as in the Javadoc of each certificate)."
+}

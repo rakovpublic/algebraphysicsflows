@@ -1,0 +1,99 @@
+{
+ "session": 48,
+ "date": "2026-12-13",
+ "input_head": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "parent": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session47 source IS on the remote: f3a39da (parent 45648b8; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session47 local commit 413cc52 plus a root pax_global_header (git-archive metadata, 52 comment=087dd0b…, i.e. the stale Session46 header re-uploaded), removed in Session48. Session47 \"committed locally / not pushed\" is stale as current provenance (historical text kept).",
+ "working_tree": "Session48 committed locally on top of f3a39da (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1121",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46/47)",
+ "paths": [
+  {
+   "path": "P1",
+   "name": "CDT-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1091",
+    "T1092",
+    "T1093",
+    "T1094",
+    "T1095",
+    "T1096",
+    "T1097",
+    "T1098",
+    "T1099",
+    "T1100",
+    "T1101",
+    "T1102",
+    "T1103",
+    "T1104",
+    "T1105",
+    "T1119"
+   ],
+   "concrete_progress": "Exact covariance rank (P derived), vacuum charges on all three Majorana lines, KO6 extension 64 (S-naturality selects T3R), curvature selector per simplex, alpha a coupling modulus, local face classification, uniform Dirac bound, index 0, one generation, Higgs doublet potential f(q), Yukawa moduli free, CE 1,2,1,2,4, sin^2 3/8 (SM-like) / 1/2 (T3R) native-normalised, matter certificate with 4 open premises, bimodule variants vector-like, icosahedral 3+3' only on the minimal slice.",
+   "remaining": "ray selection (S-breaking); fold datum; continuum Dirac/scale; generations; hierarchy; jet H^{1,4}."
+  },
+  {
+   "path": "P2",
+   "name": "CST-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1110",
+    "T1111"
+   ],
+   "concrete_progress": "closed-form first-order curved BD with limit (1/2) int d_u d_v w; density-derived boost connection with Stokes identity.",
+   "remaining": "general-N proof; higher order / 4D; any gauge or matter content."
+  },
+  {
+   "path": "P3",
+   "name": "CFS-DA/O",
+   "status": "OPEN",
+   "tasks": [
+    "T1113",
+    "T1114",
+    "T1115"
+   ],
+   "concrete_progress": "bracket [0.9607581, 1.0346028]; uniform measure unstable on (-1, 0.99]; carrier sequence degenerates (S/k).",
+   "remaining": "lower bound / minimiser; tail gamma -> 1; native carrier constraint."
+  },
+  {
+   "path": "P4",
+   "name": "CDT-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1106",
+    "T1107",
+    "T1108",
+    "T1109"
+   ],
+   "concrete_progress": "operator colour (compact su(3), not derivation); 15/35 anomaly-free central rays; e+ R_N = M_2(Q(i)) split; non-central Dirac no fluctuations.",
+   "remaining": "colour as derivation; charge selection; native idempotent; fluctuating Dirac."
+  },
+  {
+   "path": "P5",
+   "name": "CST-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1112"
+   ],
+   "concrete_progress": "B = M_4(C) in TT; no faithful Inc(C) -> B for chains of length >= 5.",
+   "remaining": "non-faithful couplings with physical content."
+  },
+  {
+   "path": "P6",
+   "name": "CFS-Two-Tier",
+   "status": "OPEN",
+   "tasks": [
+    "T1116",
+    "T1117"
+   ],
+   "concrete_progress": "minimisers through (u, Ru) couplings relative to P3; carrier sequence degenerates (2S/k).",
+   "remaining": "P3 minimiser; native carrier constraint."
+  }
+ ],
+ "rule": "A path closes only with every SM gate derived natively; none does."
+}

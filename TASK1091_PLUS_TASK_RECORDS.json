@@ -1,0 +1,648 @@
+{
+ "session": 48,
+ "date": "2026-12-13",
+ "input_head": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "parent": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session47 source IS on the remote: f3a39da (parent 45648b8; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session47 local commit 413cc52 plus a root pax_global_header (git-archive metadata, 52 comment=087dd0b…, i.e. the stale Session46 header re-uploaded), removed in Session48. Session47 \"committed locally / not pushed\" is stale as current provenance (historical text kept).",
+ "working_tree": "Session48 committed locally on top of f3a39da (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1121",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46/47)",
+ "tasks": [
+  {
+   "id": "T1091",
+   "original_tasks": [
+    31,
+    33
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Exact rank certificate of the covariance system sum_b y_b [J B_b, D0] = sum_k t_k F_k (dimF 8, 320 nonzero entry equations, 14 unknowns, rank 11, nullity 3): dim Cov = 3, cut by the derived anomaly rows to dim P = 2 with the cubic form identically 0; RREF basis of P = {(1,-3,0,2,-4,-2), (0,0,1,-1,1,-1)}. Construction lemma: U = diag(1, phi, Psi_s, Psi_t phi) conjugates J, colour, weak, D0, Gamma to the block-constant four-copy model of one octonion algebra. Identical at alpha = 83/4. Comparison after the derivation: P = span{T3R, B-L}.",
+   "operations": [
+    "cdt-covariance-rank-certificate"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTVacuumStructure.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §1",
+   "junit": "Task1091PlusSession48Test.t1091CovarianceRankAndChargePlane",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1091ChargePlane)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)"
+   ]
+  },
+  {
+   "id": "T1092",
+   "original_tasks": [
+    4,
+    31,
+    34
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go: non-uniqueness)",
+   "result": "Vacuum charges Q = x e1 + Y(y), y in P, [Q, D0] = 0 form a 2-dim space containing an element with x != 0; V cap P is the vector-like line. All three Majorana-compatible lines (d1 = 0, d2 = 0, a = 0 = T3R) admit a vacuum charge Q = e1 + kappa Y with kappa = 1/3, -1/3, 1 respectively, and D0 commutes with Q on each. The Session47 exclusion of the T3R line (fixed-normalisation test |c1 - a| = 3) is a normalisation artefact (FALSIFIED as a native exclusion, F48-1). The native swap S maps d1 = 0 to d2 = 0 and fixes T3R: two S-orbits of vacuum-compatible Majorana lines, so the vacuum does not select a ray.",
+   "operations": [
+    "cdt-vacuum-charge-selection"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTVacuumStructure.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §2",
+   "junit": "Task1091PlusSession48Test.t1092t1093VacuumChargesAndMajoranaNaturality",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1092VacuumKappa)",
+   "next_concrete_calculation": "a native S-breaking datum or an action that distinguishes the two S-orbits",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)"
+   ]
+  },
+  {
+   "id": "T1093",
+   "original_tasks": [
+    28,
+    33
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go: KO6 + S-naturality selects T3R, not the SM-like ray)",
+   "result": "e1^2 = -lambda Pi_+ and Gamma = -1 - (2/lambda) e1^2 exactly, so every weak-commuting map commutes with Gamma and no eps'' = -1 real structure exists on M (dim 32); every eps'' = -1 extension has dim >= 64, attained by the canonical doubling M (+) (M, -J), unique up to the 20-dim flavour commutant. On the doubling, self-adjoint KO6 Majorana operators commuting with Y exist on each of the three Majorana lines (dim 2 each) and not on the vector-like line; an S~-invariant one exists only on the a = 0 (T3R) line. KO6 + S-naturality therefore selects T3R, not the d1 = 0 orbit; selecting d1 = 0 requires breaking S.",
+   "operations": [
+    "cdt-majorana-naturality"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTVacuumStructure.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §3",
+   "junit": "Task1091PlusSession48Test.t1092t1093VacuumChargesAndMajoranaNaturality",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "a native reason to break S",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)",
+    "KO6 doubling M (+) (M, -J) (minimal, constructed)"
+   ]
+  },
+  {
+   "id": "T1094",
+   "original_tasks": [
+    22,
+    24
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (scoped no-go: no transported global fold selector)",
+   "result": "Curvature functional S_s(v) = sum_k |(H_k - 1) v|^2 over closed timelike-hinge loops: a gE-quadratic form invariant under frame change, loop reversal and relabelling; on every simplex with C_s != 0 it has a unique minimising line (kinds 0-3: 20/40/32/64 simplices, all with unique line), but on every face the Wick transport T_E fails to intertwine A_s and A_t (0 of 45/95/72/152 faces), and S_s is even (projective only). No global transported fold selector exists on any refinement kind.",
+   "operations": [
+    "cdt-curvature-fold-selector"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTRefinementDynamics.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §4",
+   "junit": "Task1091PlusSession48Test.t1094t1096CurvatureSelectorAlphaAndLocalFaces",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "action coupling fold lines across faces (non-local functional)",
+   "supplied_inputs": [
+    "alpha = 3/4 (83/4 cross-check)"
+   ]
+  },
+  {
+   "id": "T1095",
+   "original_tasks": [
+    15
+   ],
+   "path": "P1",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "result": "Euclidean CDT simplex volumes: 576 V41^2 = -3/16 + alpha/2, 576 V32^2 = -7/16 + 3 alpha/4 (exact, positive slope), 16 A_time^2 = 4 alpha - 1. Periodic S^3 x S^1 counts (30, 30, 120, 30) base and (48, 48, 180, 48) refined. NUMERICAL: the sum of timelike deficits has no zero for alpha in (7/12, 500) on either triangulation, so pure Regge gravity (kappa4 = 0) has no stationary alpha (F48-3); with kappa4/kappa2 ~ 28.8 any alpha becomes stationary: alpha is a coupling modulus, traded for the cosmological ratio. Exact reason: the Regge action fixes alpha only together with a supplied kappa4/kappa2.",
+   "operations": [
+    "cdt-alpha-dynamics"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTRefinementDynamics.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §5",
+   "junit": "Task1091PlusSession48Test.t1094t1096CurvatureSelectorAlphaAndLocalFaces",
+   "independent_control": "none",
+   "next_concrete_calculation": "a native origin of kappa4/kappa2 (no candidate in the finite data)",
+   "supplied_inputs": [
+    "alpha (input)",
+    "NUMERICAL deficit scan"
+   ]
+  },
+  {
+   "id": "T1096",
+   "original_tasks": [
+    15,
+    42
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Local classification: 13 local face configurations (12 timelike + 1 spacelike); all 13 satisfy isometry + normal law and the inverse law, 9 have rational T_E, all radicals in Q(sqrt 6): the transport laws hold for every face of every equilateral CDT triangulation (local theorem). The 2-3 move on the refined spatial sphere gives a closed pseudomanifold; 36/81 (2 slices) and 72/171 (3 slices) tops/faces, all laws hold, 66/132 closed hinges with gE-isometric holonomies fixing the base normal; the 3-2 inverse returns 32/72 with 60 hinges: holonomies change, laws are move-independent.",
+   "operations": [
+    "cdt-local-face-classification"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTRefinementDynamics.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §6",
+   "junit": "Task1091PlusSession48Test.t1094t1096CurvatureSelectorAlphaAndLocalFaces",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "none (closed); feeds T1097",
+   "supplied_inputs": [
+    "alpha = 3/4"
+   ]
+  },
+  {
+   "id": "T1097",
+   "original_tasks": [
+    40,
+    42
+   ],
+   "path": "P1",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "result": "On all 45 faces of the base slab hop^dagger hop = mu_q 1 exactly (9 distinct mu_q, max 28, all > 0), D_q = hop + hop^dagger is N-self-adjoint and Gamma-odd and depends on the side labelled sigma on every face; by the local classification (13 configurations, <= 5 faces per simplex) ||D||^2 <= 25 max mu = 700 uniformly over every equilateral CDT triangulation at fixed alpha. Edge lengths are fixed under refinement (no native length scale a -> 0), so uniformly bounded spectra cannot converge to an unbounded continuum Dirac operator without a supplied rescaling.",
+   "operations": [
+    "cdt-dirac-uniform-bound"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTContinuumObstruction.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §7",
+   "junit": "Task1091PlusSession48Test.t1097t1099ContinuumObstructions",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "a native length scale / rescaling",
+   "supplied_inputs": [
+    "alpha = 3/4"
+   ]
+  },
+  {
+   "id": "T1098",
+   "original_tasks": [
+    40,
+    41
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go: every native index vanishes)",
+   "result": "On the periodic S^3 x S^1 CDT complexes (15/60, 18/96, 18/108 vertices/tops for the three spatial spheres): Betti 1,1,0,1,1, chi = 0, b2 = 0, signature 0, Kahler-Dirac index 0 (weight independent), A-hat 0, every TM-twisted index 0. Boundary counting index 4(N3(a) - N3(b)) takes values -12, -16, -4: refinement dependent, not topological. A nonzero index needs a supplied bundle with c2 != 0.",
+   "operations": [
+    "cdt-chiral-index-obstruction"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTContinuumObstruction.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §8",
+   "junit": "Task1091PlusSession48Test.t1097t1099ContinuumObstructions",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "native non-flat bundle data (none available)",
+   "supplied_inputs": [
+    "spatial sphere index"
+   ]
+  },
+  {
+   "id": "T1099",
+   "original_tasks": [
+    38
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go: no native generation number)",
+   "result": "Comm(colour, weak, J, Gamma) on M has dim 20 with 4 isotypes, maximal multiplicity 2 (sigma/tau copies separated by the derived charges), module multiplicity 1: a single generation. Anomalies of n copies vanish for every n on P and Witten parity is even per copy: no selection of n. Tetrahedron census: N31 = N22 = N13 on all four slab kinds (staircase identity); time reversal swaps (3,1) and (1,3) and fixes (2,2), so no native symmetry permutes the three timelike types transitively and M is not graded by them.",
+   "operations": [
+    "cdt-generation-multiplicity"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTContinuumObstruction.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §9",
+   "junit": "Task1091PlusSession48Test.t1097t1099ContinuumObstructions",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "none on P1 finite data",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)"
+   ]
+  },
+  {
+   "id": "T1100",
+   "original_tasks": [
+    28,
+    32
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Scalar sector D_A = D0 + sum t_k G_k: real dimension 4, D_A^2 = q(t) 1 with q a rank-4 Gram form (q = |Phi|^2/|Phi_0|^2), Tr D_A^2 = 32 q, Tr D_A^4 = 32 q^2, a single quaternionic doublet; orbit of D0 under weak + P has dim 3 with 2-dim stabiliser = the vacuum-charge plane V of T1092; 3 Goldstone + 1 radial mode; q >= 0 attains 0. Any spectral potential is f(q): V = 32 (f4 q^2 - f2 q) (supplied spectral form).",
+   "operations": [
+    "cdt-higgs-potential"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTVacuumStructure.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §10",
+   "junit": "Task1091PlusSession48Test.t1100t1101HiggsPotentialAndYukawaModuli",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "native f2/f4 (spectral function) — not available",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)",
+    "spectral function coefficients f2, f4 (supplied, only for V)"
+   ]
+  },
+  {
+   "id": "T1101",
+   "original_tasks": [
+    32,
+    38
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go: no native mass hierarchy)",
+   "result": "Vacuum Dirac moduli commuting with colour and J: dim 16; commuting also with the vacuum charge of d1 = 0 or a = 0: dim 8. The Yukawa family D(y) (4 complex weights on the - sector blocks, real dim 8) spans the Q-commuting moduli, D(y)^2 = N(y_b) blockwise and the fluctuated D_A(y)^2 = q |y_b|^2; inner fluctuation space of D(y) has dim 8. The masses N(y_b) = Re^2 + lambda_J Im^2 are free moduli; D0 gives one universal mass (F47-8), and the spectral potential is separable with the same minimiser for every block, so no hierarchy is selected.",
+   "operations": [
+    "cdt-yukawa-moduli"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTVacuumStructure.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §11",
+   "junit": "Task1091PlusSession48Test.t1100t1101HiggsPotentialAndYukawaModuli",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "a non-separable native functional on the Yukawa moduli",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)",
+    "test Yukawa weights y = (1,0,2,1,3,0,0,5)"
+   ]
+  },
+  {
+   "id": "T1102",
+   "original_tasks": [
+    30,
+    34,
+    36
+   ],
+   "path": "P1",
+   "classification": "PARTIALLY_PROVEN",
+   "result": "g_P = colour + weak + Y(P): dim 13, centre 2, derived algebra 11; Chevalley-Eilenberg H^0..H^4 = 1, 2, 1, 2, 4 from exact ranks, equal to the invariant-cochain dimensions and to the Poincare series of su(3)+su(2)+u(1)^2. Global symmetries G (h-skew Comm(colour, weak, J, Gamma, D0)) dim 2, G cap g_P dim 1, n_glob = 1, n_ab = 2: BBH antifield-dependent candidates n_ab n_glob = 2. The jet-space H^{1,4}(s|d) itself is not computed natively.",
+   "operations": [
+    "cdt-bv-cohomology"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTGaugeCohomology.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §12",
+   "junit": "Task1091PlusSession48Test.t1102t1103CohomologyAndSpectralCoefficients",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1102Cohomology: exact CE Betti numbers + Kunneth)",
+   "next_concrete_calculation": "jet-space H^{1,4}(s|d) on the derived field content",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)",
+    "BBH theorem (cited) for the antifield-dependent count"
+   ]
+  },
+  {
+   "id": "T1103",
+   "original_tasks": [
+    37
+   ],
+   "path": "P1",
+   "classification": "CONDITIONAL",
+   "result": "Native normalisation from the vacuum charge Q = e1 + kappa Y: Y_n = kappa y / 2. SM-like ray d1 = 0 (and d2 = 0): k3 = k2 = 2, k1 = 10/3, sin^2 theta_W = 3/8, (5/3)k2/k1 = 1 (GUT-normalised). T3R ray: k1 = 2, sin^2 theta_W = 1/2 (Session47 value 9/10 used the SM normalisation y/6: F48-2). Ratios preserved by doubling; the a4 coefficient f0/(24 pi^2) assumes product geometry M4 x F (CONDITIONAL).",
+   "operations": [
+    "cdt-spectral-action-coefficients"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTGaugeCohomology.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §13",
+   "junit": "Task1091PlusSession48Test.t1102t1103CohomologyAndSpectralCoefficients",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1103Spectral)",
+   "next_concrete_calculation": "native ray choice (B48-1) and product-geometry heat kernel (B48-4)",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)",
+    "ray choice",
+    "product geometry M4 x F"
+   ]
+  },
+  {
+   "id": "T1104",
+   "original_tasks": [
+    4,
+    16,
+    20,
+    33
+   ],
+   "path": "P1",
+   "classification": "CONDITIONAL",
+   "result": "Integrated matter certificate per Majorana ray: block table (6 blocks), all linear and cubic anomalies vanish, Witten parity even, kernel order 6 (d1 = 0) / 1 (a = 0), vacuum charge exists (T1092), KO6 Majorana dim 2 (T1093), scalar dim 4 (T1100), Q-commuting Yukawa moduli 8 (T1101). Comparison control after the derivation: the d1 = 0 ray reproduces one SM generation + nu_R; the a = 0 ray does not. Four premises remain open: ray choice / S-breaking, KO6 doubling, spectral functional, product geometry. Weak singlets = Gamma-odd sector; no unpaired chiral block.",
+   "operations": [
+    "cdt-matter-integration"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTVacuumStructure.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §14",
+   "junit": "Task1091PlusSession48Test.t1104t1105MatterIntegrationAndNativeBimodules",
+   "independent_control": "none (aggregates T1091-T1103)",
+   "next_concrete_calculation": "close the four premises",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)",
+    "ray index"
+   ]
+  },
+  {
+   "id": "T1105",
+   "original_tasks": [
+    5,
+    6,
+    23
+   ],
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "result": "Derived right algebras B = {b in Comm(A, colour, J): [[D0, a], b] = 0} for A = H_w + X, X = R, C_R, H_R: dim Comm 20/12/8, dim B 4 in each case, B a commutative subalgebra (centre 4), Comm(A, B, colour, J) dims 20/12/8 with centres 8/12/8, B vector-like in all three variants. Weak-singlet sector: dims 16/8/4, 2/4/2 irreducible singlet isotypes, multiplicities 2/1/1, bimodule isotypes in M 4/6/4; singlets are distinguished by the X-character only for X = C_R. No variant yields a chiral bimodule.",
+   "operations": [
+    "cdt-native-bimodule"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CDTVacuumStructure.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §15",
+   "junit": "Task1091PlusSession48Test.t1104t1105MatterIntegrationAndNativeBimodules",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "none on the three native variants",
+   "supplied_inputs": [
+    "face 5, alpha = 3/4 (S46 four-copy module; alpha = 83/4 cross-check)",
+    "variant X"
+   ]
+  },
+  {
+   "id": "T1106",
+   "original_tasks": [
+    25,
+    26
+   ],
+   "path": "P4",
+   "classification": "CONDITIONAL",
+   "result": "Operator colour on TT: the z-compatible lift D (+) D of the 8 colour operators commutes with all of R_N (lies in Comm(R_N)), closes to an 8-dim Lie algebra with 8 negative Killing eigenvalues (compact su(3)), commutes with z, J and W; 4 combinations are TT derivations (operator symmetry, not automorphism); the other native lift C(D) fails z-compatibility. Triplet isotype rank 96 on TT (48 + 48), dim Comm(D+D, W, z, J) = 240. CONDITIONAL on admitting operator (non-derivation) symmetries.",
+   "operations": [
+    "two-tier-operator-colour"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/TwoTierRepresentationPackage.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §16",
+   "junit": "Task1091PlusSession48Test.t1106t1109TwoTierRepresentationPackage",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "derive operator symmetries from a TT dynamics",
+   "supplied_inputs": [
+    "colour index u = 1"
+   ]
+  },
+  {
+   "id": "T1107",
+   "original_tasks": [
+    8,
+    34
+   ],
+   "path": "P4",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go: no unique hypercharge)",
+   "result": "Central charges on the six central blocks (real ranks 24, 24, 16, 24, 24, 16): linear anomaly rank 3, kernel 3, cubic not identically zero; exact box search finds 15 primitive anomaly-free rays in |t| <= 2 (7 chiral) and 35 in |t| <= 3 (19 chiral), including vector-like rays (7,-3,-6,7,-3,-6). No unique hypercharge; non-central charges also exist (T1076).",
+   "operations": [
+    "two-tier-charge-family"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/TwoTierRepresentationPackage.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §17",
+   "junit": "Task1091PlusSession48Test.t1106t1109TwoTierRepresentationPackage",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "native selection principle on the cubic curve",
+   "supplied_inputs": [
+    "colour index u = 1",
+    "search box"
+   ]
+  },
+  {
+   "id": "T1108",
+   "original_tasks": [
+    27
+   ],
+   "path": "P4",
+   "classification": "PROVEN_AND_IMPLEMENTED (splitting); idempotent choice CONDITIONAL",
+   "result": "An explicit I in e+ R_N with I^2 = -e+, [I, J] = 0, I non-central exists (integer search in faithful unit-column coordinates); p = (e+ - J I)/2 is an idempotent of rank 32 on TT commuting with L_TT, colour and weak; p R_N p = Q(i) (dim 2), so e+ R_N = M_2(Q(i)) is split (closes the S47 T1077 gap); the same on e-. p TT has block ranks (12, 12, 8, 0, 0, 0): it halves the e+ blocks. p is not invariant under the unit group of e+ R_N: the choice is not native.",
+   "operations": [
+    "two-tier-split-idempotent"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/TwoTierRepresentationPackage.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §18",
+   "junit": "Task1091PlusSession48Test.t1106t1109TwoTierRepresentationPackage",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "a native datum fixing p (none found)",
+   "supplied_inputs": [
+    "colour index u = 1"
+   ]
+  },
+  {
+   "id": "T1109",
+   "original_tasks": [
+    25,
+    26,
+    27
+   ],
+   "path": "P4",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go: no inner fluctuations)",
+   "result": "gamma = J (I+ + I-) is an involution in R_N, commutes with L_TT, non-central; gamma-odd part of R_N has dim 8; every gamma-odd D in R_N has [D, L_x] = 0, so it produces no inner fluctuations (no gauge or Higgs fields); left-side colour, weak and L generators commute with gamma; tr gamma = 0 on TT.",
+   "operations": [
+    "two-tier-noncentral-dirac"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/TwoTierRepresentationPackage.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §19",
+   "junit": "Task1091PlusSession48Test.t1106t1109TwoTierRepresentationPackage",
+   "independent_control": "none (Java exact only)",
+   "next_concrete_calculation": "none (closed)",
+   "supplied_inputs": [
+    "colour index u = 1",
+    "idempotent from T1108"
+   ]
+  },
+  {
+   "id": "T1110",
+   "original_tasks": [
+    47
+   ],
+   "path": "P2",
+   "classification": "PARTIALLY_PROVEN",
+   "result": "Closed forms of the first-order curved BD expectation: S1(N; uv) = S1(N; u^2 v) = (N^2 + 6N + 1)/(2(N+1)^2) - 2 H_N/(N+1); (3,1) and (2,2) forms tabulated; verified exactly against the ensemble sum for every N <= 60 (and against the independent Session47 sympy integration for N = 3..6). Hence S1 -> 1/2 = (1/2) int int d_u d_v w for these monomials (deviation -55991/152460, -13684885/54318264 at N = 10, 20) and S1 = 0 for separable w. General-N proof of the closed form not given (finite verification + rational-function fit).",
+   "operations": [
+    "cst-bd-asymptotics"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CausalSetAsymptotics.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §20",
+   "junit": "Task1091PlusSession48Test.t1110t1112CausalSetAsymptotics",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1110ClosedForm)",
+   "next_concrete_calculation": "symbolic proof of the closed form for all N",
+   "supplied_inputs": [
+    "monomial density w = u^a v^b"
+   ]
+  },
+  {
+   "id": "T1111",
+   "original_tasks": [
+    47
+   ],
+   "path": "P2",
+   "classification": "PROVEN_AND_IMPLEMENTED (scoped: first order, 2D conformal)",
+   "result": "Density-derived boost connection for Omega^2 = 1 + eps w: omega = d_u sigma du - d_v sigma dv, F = -eps d_u d_v w; exact polynomial Stokes check on the diamond, int F = -d2, separable w has F = 0 (null-reparametrisation gauge), lim S1 = d2/2 = -(1/2) int F: the curved BD first-order term is the boost-holonomy of the density. The connection is a function of the density, not of the order alone (consistent with F47-14).",
+   "operations": [
+    "cst-boost-connection"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CausalSetAsymptotics.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §21",
+   "junit": "Task1091PlusSession48Test.t1110t1112CausalSetAsymptotics",
+   "independent_control": "none (exact polynomial identities in Java)",
+   "next_concrete_calculation": "second order / higher dimension",
+   "supplied_inputs": [
+    "density w (supplied field)"
+   ]
+  },
+  {
+   "id": "T1112",
+   "original_tasks": [
+    8,
+    47
+   ],
+   "path": "P5",
+   "classification": "PROVEN_AND_IMPLEMENTED (no-go: no faithful compression)",
+   "result": "B = C x H x H' closure in TT is associative of dim 32 with centre 2 and nondegenerate trace form: B = M_4(C). The radical of Inc(C) maps to nilpotents of M_4(C), so 4-fold products die and e_xy is in the kernel whenever [x, y] contains a 5-element chain; for the 8-chain dim Inc = 36, 10 forced kernel pairs, image <= 26, no faithful homomorphism; the explicit diagonal-character homomorphism has kernel 32.",
+   "operations": [
+    "cst-interval-compression"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/CausalSetAsymptotics.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §22",
+   "junit": "Task1091PlusSession48Test.t1110t1112CausalSetAsymptotics",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1112Incidence: dimensions)",
+   "next_concrete_calculation": "non-faithful compressions with controlled kernel",
+   "supplied_inputs": [
+    "2D order (permutation)"
+   ]
+  },
+  {
+   "id": "T1113",
+   "original_tasks": [
+    9,
+    "CFS-A"
+   ],
+   "path": "P3",
+   "classification": "PROVEN_AND_IMPLEMENTED (exact upper bound; witness found NUMERICALLY)",
+   "result": "New 60-point rational witness (session48_cfs_upper_witness.txt; L-BFGS basin hopping from the Session47 witness, NUMERICAL search) with exact action S = 1.0346027260... < 129431/125000 (Session47 bound) by 8.45e-4; support bound k_min = ceil(L(1)/S) = 13; 351 interacting pairs; KKT residual 0.031 (not a stationary point). Bracket now [0.9607581, 1.0346028].",
+   "operations": [
+    "cfs-improved-upper-witness"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/CFSCarrierSequence.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §23",
+   "junit": "Task1091PlusSession48Test.t1113t1117CfsCarrierSequence",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1113Cfs.test_witness: independent exact S)",
+   "next_concrete_calculation": "SDP / three-point lower bound to close the gap",
+   "supplied_inputs": [
+    "(a, b) = (1, 1/3)",
+    "rational witness (numerical search output)"
+   ]
+  },
+  {
+   "id": "T1114",
+   "original_tasks": [
+    9,
+    "CFS-B"
+   ],
+   "path": "P3",
+   "classification": "PARTIALLY_PROVEN",
+   "result": "Exact Sturm cover: (-1, 99/100] is covered by 8 rational intervals with one Legendre degree each (l = 3, 4, 6, 9, 14, 21, 26, 36) on which f_l < 0, so the uniform measure is unstable for every gamma in (-1, 0.99] (Session47: tested values only). The tail (0.99, 1) needs l -> infinity (open).",
+   "operations": [
+    "cfs-instability-cover"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/CFSCarrierSequence.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §24",
+   "junit": "Task1091PlusSession48Test.t1113t1117CfsCarrierSequence",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1113Cfs.test_cover_and_dispersion: sympy root counting on the (20, 9, 12) cover)",
+   "next_concrete_calculation": "asymptotic Legendre estimate for gamma -> 1",
+   "supplied_inputs": []
+  },
+  {
+   "id": "T1115",
+   "original_tasks": [
+    9,
+    "CFS-E"
+   ],
+   "path": "P3",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "result": "Carrier sequence C^{2k} = (C^2)^k: operators on different summands have x y = 0, hence L = 0; spreading a measure over k summands gives S_k = S/k exactly (checked with embedded 4k x 4k real matrices), so inf S on C^{2k} <= m(2)/k -> 0. Without an extra native constraint fixing k the carrier sequence degenerates; no native constraint is available.",
+   "operations": [
+    "cfs-dispersion-sequence"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/CFSCarrierSequence.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §25",
+   "junit": "Task1091PlusSession48Test.t1113t1117CfsCarrierSequence",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1113Cfs: cross products vanish)",
+   "next_concrete_calculation": "a native constraint (e.g. fixed spin dimension) on the carrier sequence",
+   "supplied_inputs": [
+    "k"
+   ]
+  },
+  {
+   "id": "T1116",
+   "original_tasks": [
+    9,
+    "CFS-A",
+    "CFS-F"
+   ],
+   "path": "P6",
+   "classification": "PARTIALLY_PROVEN",
+   "result": "P6 minimiser classification through the exact Session47 reduction S_TT = S_+ + S_- + C (C >= 0): couplings (u, u) and (u, R u) give C = 0 and S_TT = 2S; a non-isometric coupling has C > 0; componentwise rotations are minimisers only when no new interacting pair appears (largest component of the S47/S48 witnesses: 56/55 points, rotation alone fails). Classification is relative to the unknown P3 minimiser.",
+   "operations": [
+    "cfs-p6-minimiser-classification"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/CFSCarrierSequence.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §26",
+   "junit": "Task1091PlusSession48Test.t1113t1117CfsCarrierSequence",
+   "independent_control": "none",
+   "next_concrete_calculation": "P3 minimiser (B48-12)",
+   "supplied_inputs": [
+    "(a, b) = (1, 1/3)",
+    "witness measure"
+   ]
+  },
+  {
+   "id": "T1117",
+   "original_tasks": [
+    9,
+    "CFS-E"
+   ],
+   "path": "P6",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "result": "Two-Tier carrier sequence: S_TT,k = 2S/k -> 0 (same mechanism as T1115); Dirac value 2L(1) = 2048/81, k_min = 13 on one summand.",
+   "operations": [
+    "cfs-p6-dispersion"
+   ],
+   "source": "groupimp/src/main/java/mathematics/representation/CFSCarrierSequence.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §27",
+   "junit": "Task1091PlusSession48Test.t1113t1117CfsCarrierSequence",
+   "independent_control": "none (identity)",
+   "next_concrete_calculation": "native constraint on k",
+   "supplied_inputs": [
+    "k"
+   ]
+  },
+  {
+   "id": "T1118",
+   "original_tasks": [
+    "six paths"
+   ],
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED (audit: all six paths OPEN)",
+   "result": "Six-path audit (TASK1091_PLUS_SIX_PATH_MATRIX.json): P1 has the most structure (derived plane, vacuum charges, KO6 extension, Higgs doublet, Yukawa moduli, cohomology) but ray choice, generations, hierarchy and continuum remain blocked; P2 asymptotics closed-form; P3/P6 gap narrowed, carrier sequence degenerates; P4 colour only as operator symmetry, hypercharge non-unique; P5 compression no-go. No path closes.",
+   "operations": [],
+   "source": "TASK1091_PLUS_SIX_PATH_MATRIX.json",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §28",
+   "junit": "none",
+   "independent_control": "none",
+   "next_concrete_calculation": "see blocker register",
+   "supplied_inputs": []
+  },
+  {
+   "id": "T1119",
+   "original_tasks": [
+    38
+   ],
+   "path": "P1 (crystallographic substitution)",
+   "classification": "PROVEN_AND_IMPLEMENTED (scoped: triangulation-dependent, not a derivation)",
+   "result": "Point groups of the spatial slices: boundary of the 4-simplex has Aut = S5 (|Aut| = 120); on co-closed 1-cochains (dim 6) S5 acts irreducibly (<chi, chi> = 1) and the rotation subgroup A5 (icosahedral) splits it as 3 (+) 3' (<chi, chi> = 2, no invariant vector, A5 irreducible dimensions 1, 3, 3, 4, 5). After 1-4 refinement Aut has order 48 (dim 9, <chi, chi> = 3/5) and after the 2-3 move order 72 (dim 10, 3/4): the icosahedral three does not survive refinement (F48-11). Branch substitution: crystallographic point-group symmetry gives a triangulation-dependent 'three', not a generation number.",
+   "operations": [
+    "crystallographic-slice-symmetry"
+   ],
+   "source": "groupimp/src/main/java/mathematics/topology/SpatialSliceSymmetry.java",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §29",
+   "junit": "Task1091PlusSession48Test.t1119CrystallographicSliceSymmetry",
+   "independent_control": "tools/test_task1091_plus_independent.py (T1119SliceSymmetry: commutants by explicit intertwiner equations)",
+   "next_concrete_calculation": "none (closed as no-go for refinement-stable point-group generations)",
+   "supplied_inputs": [
+    "spatial sphere index"
+   ]
+  },
+  {
+   "id": "T1120",
+   "original_tasks": [
+    "SM gates"
+   ],
+   "path": "all",
+   "classification": "OPEN (SM NOT_DERIVED)",
+   "result": "Final 36-gate audit: 0/36 gates passed. New: exact covariance rank, vacuum charges on every Majorana line (T3R exclusion withdrawn), KO6 minimal extension 64 selecting T3R under S-naturality, Higgs doublet potential f(q), free Yukawa moduli, CE cohomology 1,2,1,2,4, native-normalised sin^2 (3/8 SM-like ray, 1/2 T3R), local CDT face classification, uniform Dirac bound, index and generation no-gos, TT splitting and no-fluctuation theorem, BD closed forms, boost connection, M4(C) compression no-go, CFS bracket [0.9607581, 1.0346028], instability cover to 0.99, carrier-sequence degeneration, icosahedral 3+3' (triangulation-dependent).",
+   "operations": [],
+   "source": "SM_DERIVATION_STATUS.json",
+   "proof": "docs/audit/TASK1091_PLUS_MATHEMATICAL_RESULTS.md §30",
+   "junit": "none",
+   "independent_control": "none",
+   "next_concrete_calculation": "T1121: native S-breaking / ray selection; non-separable Yukawa functional; continuum scale; CFS-A lower bound",
+   "supplied_inputs": []
+  }
+ ],
+ "task_range": "T1091-T1120"
+}

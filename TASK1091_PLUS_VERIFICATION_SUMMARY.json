@@ -1,0 +1,61 @@
+{
+ "session": 48,
+ "input_head": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "environment": {
+  "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+  "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+  "python": "3.14.4 (sympy 1.14, numpy, scipy)",
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+ },
+ "baseline": {
+  "head": "f3a39da6b85419823bd24d383c2a4e437e517468",
+  "maven": {
+   "result": "BUILD SUCCESS",
+   "suites": 280,
+   "tests": 2058,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "duration": "01:37 h (machine under load from parallel scratch work)",
+   "start": "2026-12-13T08:49:58Z",
+   "end": "2026-12-13T10:27:50Z"
+  }
+ },
+ "final": {
+  "head": "f3a39da6b85419823bd24d383c2a4e437e517468 + Session48 working tree (identical to the Session48 commit)",
+  "maven": {
+   "result": "BUILD SUCCESS",
+   "suites": 281,
+   "tests": 2069,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "duration": "52:58 min",
+   "start": "2026-12-13T10:39:52Z",
+   "end": "2026-12-13T11:32:51Z"
+  },
+  "python": {
+   "tests": 562,
+   "result": "OK",
+   "duration": "1703 s",
+   "command": "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p \"test_*.py\""
+  },
+  "targeted": {
+   "Task1091PlusSession48Test": "11/11 pass",
+   "test_task1091_plus_independent": "11/11 OK"
+  },
+  "checks": {
+   "sync_native_catalog": "PASS (3696 operations, 142 builders; no diff)",
+   "coverage --check": "PASS (4245 concepts, after regeneration)",
+   "continuation_native_probe --check": "PASS (63 outputs; snapshot.operations 3668 -> 3696)",
+   "generate_reference_fixtures --check": "PASS (104 cases)",
+   "git diff --check": "clean"
+  }
+ },
+ "ci": {
+  "status": "CI_NOT_RUN",
+  "reason": "0 check runs / 0 Actions runs on f3a39da; nothing pushed"
+ },
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36"
+}

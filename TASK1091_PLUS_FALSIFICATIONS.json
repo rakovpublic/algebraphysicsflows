@@ -1,0 +1,95 @@
+{
+ "session": 48,
+ "date": "2026-12-13",
+ "input_head": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "parent": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session47 source IS on the remote: f3a39da (parent 45648b8; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session47 local commit 413cc52 plus a root pax_global_header (git-archive metadata, 52 comment=087dd0b…, i.e. the stale Session46 header re-uploaded), removed in Session48. Session47 \"committed locally / not pushed\" is stale as current provenance (historical text kept).",
+ "working_tree": "Session48 committed locally on top of f3a39da (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1121",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46/47)",
+ "falsifications": [
+  {
+   "id": "F48-1",
+   "claim": "The T3R Majorana line is excluded natively by Higgs neutrality (Session47 T1063)",
+   "status": "FALSIFIED",
+   "evidence": "T1092: with the normalisation of Y free, Q = e1 + Y(T3R) commutes with D0; the S47 test |c1 - a| = 3 fixed an SM normalisation"
+  },
+  {
+   "id": "F48-2",
+   "claim": "sin^2 theta_W = 9/10 on the T3R ray (Session47 T1089 control)",
+   "status": "FALSIFIED",
+   "evidence": "T1103: native vacuum normalisation Y_n = kappa y/2, kappa = 1 gives 1/2; 9/10 arises only with the SM normalisation y/6"
+  },
+  {
+   "id": "F48-3",
+   "claim": "Pure Regge gravity (kappa4 = 0) selects alpha",
+   "status": "FALSIFIED",
+   "evidence": "T1095 (NUMERICAL scan of (7/12, 500)): no zero of the timelike deficit sum on either triangulation"
+  },
+  {
+   "id": "F48-4",
+   "claim": "The curvature functional gives a transported global fold selector",
+   "status": "FALSIFIED",
+   "evidence": "T1094: 0 intertwining faces on every kind"
+  },
+  {
+   "id": "F48-5",
+   "claim": "Anomaly cancellation fixes the number of generations",
+   "status": "FALSIFIED",
+   "evidence": "T1099: anomalies of n copies vanish for every n on P"
+  },
+  {
+   "id": "F48-6",
+   "claim": "A native nonzero index on S^3 x S^1 counts generations",
+   "status": "FALSIFIED",
+   "evidence": "T1098: all native indices 0; boundary index refinement dependent"
+  },
+  {
+   "id": "F48-7",
+   "claim": "The CFS carrier sequence C^{2k} has a positive infimum",
+   "status": "FALSIFIED",
+   "evidence": "T1115/T1117: S_k = S/k"
+  },
+  {
+   "id": "F48-8",
+   "claim": "Central Two-Tier charges have a unique anomaly-free hypercharge",
+   "status": "FALSIFIED",
+   "evidence": "T1107: 15 rays in box 2, 35 in box 3"
+  },
+  {
+   "id": "F48-9",
+   "claim": "Non-central Two-Tier Dirac operators carry inner fluctuations",
+   "status": "FALSIFIED",
+   "evidence": "T1109: [D, L_x] = 0 for every gamma-odd D in R_N"
+  },
+  {
+   "id": "F48-10",
+   "claim": "The 2D incidence algebra of a chain of length >= 5 embeds faithfully into the associative part M_4(C) of TT",
+   "status": "FALSIFIED",
+   "evidence": "T1112: radical nilpotency"
+  },
+  {
+   "id": "F48-11",
+   "claim": "The icosahedral 3 + 3' of the minimal spatial slice survives refinement",
+   "status": "FALSIFIED",
+   "evidence": "T1119: Aut order 120 -> 48 (1-4) / 72 (2-3)"
+  },
+  {
+   "id": "F48-12",
+   "claim": "The Session47 upper value 129431/125000 is (near-)optimal for CFS-A",
+   "status": "FALSIFIED",
+   "evidence": "T1113: exact witness S = 1.0346028 < 1.0354479"
+  },
+  {
+   "id": "F48-13",
+   "claim": "e+ R_N is a division algebra (no split idempotent)",
+   "status": "FALSIFIED",
+   "evidence": "T1108: explicit idempotent p of rank 32"
+  }
+ ],
+ "historical": "Session47 F47-* and earlier entries remain valid; F47-8, F47-11, F47-12, F47-14 confirmed (T1101, T1093, T1093, T1111)"
+}

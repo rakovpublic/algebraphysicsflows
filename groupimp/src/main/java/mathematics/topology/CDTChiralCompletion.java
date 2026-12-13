@@ -324,8 +324,9 @@ public final class CDTChiralCompletion {
         Rational[] r2={fl(allScalar),fl(sameSectors),R(rank),fl(posDef),lin[0][0],lin[0][1],quad[0][0][0],quad[0][1][1]};
         return new RationalMatrix(new Rational[][]{r0,r1,r2});
     }
-    /** If X restricted to the range of the coordinate projector P is a scalar multiple of P, that scalar; otherwise null. */
-    static Rational scalarOn(Op X,Op P) { Op y=X.multiply(P); Op z=P.multiply(X).multiply(P); if(!y.equals(z)) return null; Rational s=null; for(int i=0;i<P.n&&s==null;i++) if(P.get(i,i).signum()!=0) s=y.get(i,i); if(s==null) return null; return y.equals(P.scale(s))?s:null; }
+    /** If X restricted to the range of the projector P is a scalar multiple of P, that scalar; otherwise null (Session 48: the scalar is read as y_ii / P_ii, so
+     * non-coordinate projectors such as the triplet blocks are handled; for the coordinate projectors used in Session 47 P_ii = 1 and nothing changes). */
+    static Rational scalarOn(Op X,Op P) { Op y=X.multiply(P); Op z=P.multiply(X).multiply(P); if(!y.equals(z)) return null; Rational s=null; for(int i=0;i<P.n&&s==null;i++) if(P.get(i,i).signum()!=0) s=y.get(i,i).divide(P.get(i,i)); if(s==null) return null; return y.equals(P.scale(s))?s:null; }
     /** Minimal polynomial (monic coefficients, low to high) of X restricted to the range of the projector P (X commutes with P, X = X P). */
     static List<Rational> minPoly(Op X,Op P) {
         List<Op> pw=new ArrayList<>(); pw.add(P); Op cur=P;

@@ -1,0 +1,115 @@
+{
+ "session": 48,
+ "date": "2026-12-13",
+ "input_head": "f3a39da6b85419823bd24d383c2a4e437e517468",
+ "parent": "45648b8dbe0de8c6bb6304421b444ec3e9f0555b",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session47 source IS on the remote: f3a39da (parent 45648b8; placeholder author \"Your Name <you@example.com>\", message \"upd\", unsigned). Its tree equals the Session47 local commit 413cc52 plus a root pax_global_header (git-archive metadata, 52 comment=087dd0b…, i.e. the stale Session46 header re-uploaded), removed in Session48. Session47 \"committed locally / not pushed\" is stale as current provenance (historical text kept).",
+ "working_tree": "Session48 committed locally on top of f3a39da (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "OPEN",
+ "gates_passed": "0/36",
+ "next_task": "T1121",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Session46/47)",
+ "blockers": [
+  {
+   "id": "B48-1",
+   "path": "P1",
+   "blocker": "ray selection",
+   "exact_reason": "two S-orbits of vacuum-compatible Majorana lines (T1092); KO6 + S-naturality selects T3R (T1093); the SM-like orbit needs S-breaking",
+   "next": "native S-breaking datum or action"
+  },
+  {
+   "id": "B48-2",
+   "path": "P1",
+   "blocker": "fold datum",
+   "exact_reason": "curvature functional selects a line per simplex but T_E never intertwines A_s, A_t (T1094)",
+   "next": "non-local fold action"
+  },
+  {
+   "id": "B48-3",
+   "path": "P1",
+   "blocker": "alpha",
+   "exact_reason": "no pure-gravity stationary alpha (NUMERICAL, T1095); alpha traded for kappa4/kappa2",
+   "next": "native cosmological ratio"
+  },
+  {
+   "id": "B48-4",
+   "path": "P1",
+   "blocker": "continuum Dirac",
+   "exact_reason": "uniform bound ||D||^2 <= 700, fixed edge lengths (T1097)",
+   "next": "native length scale"
+  },
+  {
+   "id": "B48-5",
+   "path": "P1",
+   "blocker": "generations",
+   "exact_reason": "all native indices 0 (T1098); module multiplicity 1, anomalies hold for every n (T1099); icosahedral 3+3' triangulation dependent (T1119)",
+   "next": "refinement-stable generation datum"
+  },
+  {
+   "id": "B48-6",
+   "path": "P1",
+   "blocker": "Yukawa hierarchy",
+   "exact_reason": "Yukawa moduli free, spectral potential separable (T1101)",
+   "next": "non-separable native functional"
+  },
+  {
+   "id": "B48-7",
+   "path": "P1",
+   "blocker": "antifield-dependent cohomology",
+   "exact_reason": "jet-space H^{1,4}(s|d) not computed; BBH count 2 cited (T1102)",
+   "next": "native jet-space computation"
+  },
+  {
+   "id": "B48-8",
+   "path": "P1",
+   "blocker": "spectral coefficients",
+   "exact_reason": "a4 needs product geometry M4 x F (T1103)",
+   "next": "continuum heat kernel"
+  },
+  {
+   "id": "B48-9",
+   "path": "P4",
+   "blocker": "TT colour/charges/Dirac",
+   "exact_reason": "colour only as operator symmetry (T1106); 15+ anomaly-free rays (T1107); idempotent choice not native (T1108); no fluctuations (T1109)",
+   "next": "TT dynamics"
+  },
+  {
+   "id": "B48-10",
+   "path": "P2",
+   "blocker": "BD asymptotics proof",
+   "exact_reason": "closed form verified for N <= 60 only (T1110); connection depends on supplied density (T1111)",
+   "next": "symbolic proof"
+  },
+  {
+   "id": "B48-11",
+   "path": "P5",
+   "blocker": "Inc -> TT",
+   "exact_reason": "radical nilpotency in M_4(C) forces kernel (T1112)",
+   "next": "non-faithful physical coupling"
+  },
+  {
+   "id": "B48-12",
+   "path": "P3",
+   "blocker": "CFS-A gap",
+   "exact_reason": "bracket [0.9607581, 1.0346028] (T1113); cover tail (0.99, 1) (T1114)",
+   "next": "SDP lower bound; asymptotic Legendre estimate"
+  },
+  {
+   "id": "B48-13",
+   "path": "P3/P6",
+   "blocker": "carrier sequence",
+   "exact_reason": "S_k = S/k -> 0 (T1115, T1117)",
+   "next": "native carrier constraint"
+  },
+  {
+   "id": "B48-14",
+   "path": "P6",
+   "blocker": "P6 minimiser",
+   "exact_reason": "classification relative to the unknown P3 minimiser (T1116)",
+   "next": "P3 minimiser"
+  }
+ ],
+ "historical": "Session47 B47-* entries remain recorded; B47-1 refined by B48-1 (Higgs neutrality no longer excludes T3R)"
+}

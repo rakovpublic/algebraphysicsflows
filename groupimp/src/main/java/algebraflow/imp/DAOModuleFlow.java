@@ -907,4 +907,116 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> cstIncidenceTwoTierObstruction(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-incidence-two-tier-obstruction");
     }
+    /** T1091. P covariance rank and the derived charge plane. Input [face index, alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtCovarianceRankCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-covariance-rank-certificate");
+    }
+    /** T1092. Vacuum-charge selection on the Majorana lines. Input [face index, alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtVacuumChargeSelection(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-vacuum-charge-selection");
+    }
+    /** T1093. KO6/S-naturality of the Majorana pairing. Input [face index, alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtMajoranaNaturality(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-majorana-naturality");
+    }
+    /** T1094. Curvature (hinge-holonomy) fold selector. Input [kind, alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtCurvatureFoldSelector(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-curvature-fold-selector");
+    }
+    /** T1095. Regge dynamics of the Wick parameter alpha. Input [alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtAlphaDynamics(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-alpha-dynamics");
+    }
+    /** T1096. Local classification of CDT face transports and 2-3 moves. Input [alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtLocalFaceClassification(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-local-face-classification");
+    }
+    /** T1097. Uniform bound on transported Dirac hops. Input [alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtDiracUniformBound(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-dirac-uniform-bound");
+    }
+    /** T1098. Native index obstruction on S^3 x S^1. Input [spatial sphere 0, 1 or 2]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtChiralIndexObstruction(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-chiral-index-obstruction");
+    }
+    /** T1099. Generation multiplicity and tetrahedron census. Input [face index, alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtGenerationMultiplicity(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-generation-multiplicity");
+    }
+    /** T1100. Higgs potential of the inner-fluctuation scalar. Input [face index, alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtHiggsPotential(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-higgs-potential");
+    }
+    /** T1101. Yukawa moduli of the finite Dirac operator. Input [face index, alpha, y1..y8]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtYukawaModuli(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-yukawa-moduli");
+    }
+    /** T1102. Chevalley-Eilenberg cohomology and BBH candidates. Input [face index, alpha]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtBvCohomology(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-bv-cohomology");
+    }
+    /** T1103. Spectral-action gauge coefficients on a charge ray. Input [face index, alpha, ray]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtSpectralActionCoefficients(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-spectral-action-coefficients");
+    }
+    /** T1104. Matter integration table (post-derivation comparison). Input [face index, alpha, ray]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtMatterIntegration(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-matter-integration");
+    }
+    /** T1105. Native bimodule variants. Input [face index, alpha, variant]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cdtNativeBimodule(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-native-bimodule");
+    }
+    /** T1106. Two-Tier operator colour. Input [u]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> twoTierOperatorColour(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-operator-colour");
+    }
+    /** T1107. Two-Tier central charge family. Input [u, box]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> twoTierChargeFamily(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-charge-family");
+    }
+    /** T1108. Split idempotent of e+ R_N. Input [u]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> twoTierSplitIdempotent(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-split-idempotent");
+    }
+    /** T1109. Non-central Two-Tier chirality and Dirac no-fluctuation theorem. Input [u]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> twoTierNoncentralDirac(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-noncentral-dirac");
+    }
+    /** T1110. Closed forms and limit of the curved BD expectation. Input [N, a, b]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cstBdAsymptotics(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-bd-asymptotics");
+    }
+    /** T1111. Density-derived boost connection. Input [T, (a, b, c) x T]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cstBoostConnection(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-boost-connection");
+    }
+    /** T1112. Interval compression into M_4(C) inside TT. Input a permutation. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cstIntervalCompression(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-interval-compression");
+    }
+    /** T1113. Improved CFS upper witness. Input [a, b, N, (s, t, w, flip) x N]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cfsImprovedUpperWitness(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-improved-upper-witness");
+    }
+    /** T1114. Exact Sturm instability cover. Input [den, gmaxNum, lmax]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cfsInstabilityCover(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-instability-cover");
+    }
+    /** T1115. CFS carrier-sequence dispersion. Input [a, b, N, (s, t, w, flip) x N, k]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cfsDispersionSequence(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-dispersion-sequence");
+    }
+    /** T1116. P6 minimiser classification. Input [a, b, N, (s, t, w, flip) x N]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cfsP6MinimiserClassification(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-p6-minimiser-classification");
+    }
+    /** T1117. P6 dispersion. Input [a, b, N, (s, t, w, flip) x N, k]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> cfsP6Dispersion(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-p6-dispersion");
+    }
+    /** T1119. Point-group symmetry of spatial slices. Input [which]. (Session 48) */
+    public static IAlgebraFlow<RationalMatrix> crystallographicSliceSymmetry(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.crystallographic-slice-symmetry");
+    }
 }
