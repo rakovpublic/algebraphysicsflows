@@ -952,4 +952,47 @@ public final class CDTChiralCompletion {
         if(len==max) return;
         for(int a=0;a<L.length;a++) oddWords54(L,prefix.multiply(L[a]),len+1,tCount+(a==3?1:0),max,cnt,nz);
     }
+
+    // ============================================================================================ Session 55 (T1301-T1330): hyperspherical geometry
+    /**
+     * T1323/T1326 (Session 55; P1, HSP). Does the hypersurface normal / ambient orientation supply a native S-odd OP20 datum? The external spatial factor is the round S^3(R) with the
+     * lowest Dirac shell D_M = diag(3/2, 3/2, -3/2, -3/2) / R (eigenvalues +-3/(2R), the k = 0 shell of {@code HypersphereGeometry.s3DiracSpectrum}) and the orientation reversal P
+     * (normal reversal with the ambient orientation fixed reverses the induced orientation, hence D_M -> -D_M: P D_M P = -D_M, P^2 = 1). Product carrier H_M (x) H_F (dimension 128),
+     * D_tot = D_M (x) Gamma + 1 (x) D0, letters {D_tot, 1 (x) Y(T3R), P (x) 1, D_M (x) 1, 1 (x) J}. Since Tr(A (x) B) = Tr A Tr B and every letter is a sum of elementary tensors,
+     * every word with an odd number of Y(T3R) letters has trace equal to a sum of products containing an odd native trace, which vanishes by the Session 54 all-orders theorem. The
+     * extended swap S_1 = 1 (x) S commutes with D_tot, P, D_M, J and anticommutes with Y(T3R); S_2 = P (x) S is also a symmetry candidate that reverses the orientation. Hence: the
+     * geometric data (K, H, induced orientation, eta) are S-EVEN (S acts only on the internal factor); the orientation reversal acts only on the external factor; no trace word
+     * mixing them is S-odd and non-zero. On the round S^3: eta = 0 (symmetric spectrum), H^1(S^3; Z_2) = 0 (no S-monodromy, no S-twisted bundle), so no new S-odd datum arises.
+     * OP20 NO_GO EXTENDED (scoped to product geometries of this form; Berger/lens or non-product couplings are extra assumptions). Input [face, alpha, R] (R > 0). Rows (8 columns):
+     * 0: [flag(P^2 = 1), flag(P D_M P = -D_M), flag(D_tot^2 = D_M^2 (x) 1 + 1 (x) D0^2), flag(S_1 commutes with D_tot, P, D_M, J), flag(S_1 anticommutes with Y(T3R)),
+     *     flag(S_2^2 = 1 and S_2 anticommutes with D_M (x) 1), #odd words of length <= 4, #with non-zero trace];
+     * 1 (signs under normal reversal): [K_ij -1, H -1, shape operator -1, induced orientation -1, Dirac D_Sigma -1, eta -1, Scal +1, |K|^2 +1];
+     * 2: [flag(eta(round S^3) = 0: Tr D_M = 0 on the shell), flag(H^1(S^3; Z_2) = 0: no S-monodromy), flag(geometric data are S-even), flag(no native S-odd datum: OP20 NO_GO extended),
+     *     flag(normal choice is a convention: reversing it is the symmetry P), flag(candidate Berger / lens / non-product coupling = extra assumption), 0, 0].
+     */
+    public static RationalMatrix hypersurfaceOrientationOp20_55(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [face index, alpha, R]"); if(in[2].signum()<=0) throw MathFailure.invalid("R > 0");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n; Rational iR=ONE.divide(in[2]); Rational h=Rational.of(3,2).multiply(iR);
+        Op DM=new Op(4); DM.put(0,0,h); DM.put(1,1,h); DM.put(2,2,h.negate()); DM.put(3,3,h.negate());
+        Op P=new Op(4); P.put(0,2,ONE); P.put(2,0,ONE); P.put(1,3,ONE); P.put(3,1,ONE); Op I4=Op.identity(4), IF=Op.identity(n);
+        Op T=charge(c,rayVector(ONE,ZERO));
+        Op Dt=SparseOperatorAlgebra.kron(DM,f.gamma).add(SparseOperatorAlgebra.kron(I4,f.d0)), Tt=SparseOperatorAlgebra.kron(I4,T), Pt=SparseOperatorAlgebra.kron(P,IF), DMt=SparseOperatorAlgebra.kron(DM,IF), Jt=SparseOperatorAlgebra.kron(I4,f.J);
+        Op S1=SparseOperatorAlgebra.kron(I4,c.S), S2=SparseOperatorAlgebra.kron(P,c.S);
+        boolean p2=P.multiply(P).equals(I4), pd=P.multiply(DM).multiply(P).equals(DM.scale(R(-1)));
+        boolean sq=Dt.multiply(Dt).equals(SparseOperatorAlgebra.kron(DM.multiply(DM),IF).add(SparseOperatorAlgebra.kron(I4,f.d0.multiply(f.d0))));
+        boolean s1c=S1.commutesWith(Dt)&&S1.commutesWith(Pt)&&S1.commutesWith(DMt)&&S1.commutesWith(Jt), s1a=S1.multiply(Tt).add(Tt.multiply(S1)).isZero();
+        boolean s2=S2.multiply(S2).equals(Op.identity(4*n))&&S2.multiply(DMt).add(DMt.multiply(S2)).isZero();
+        Op[] L={Dt,Pt,DMt,Jt,Tt}; int[] cnt=new int[2]; int[] nz=new int[1]; oddWords55(L,Op.identity(4*n),0,0,4,cnt,nz);
+        boolean eta=DM.trace().signum()==0; boolean even=s1c&&s1a;
+        Rational m=R(-1);
+        Rational[] r0={fl(p2),fl(pd),fl(sq),fl(s1c),fl(s1a),fl(s2),R(cnt[1]),R(nz[0])};
+        Rational[] r1={m,m,m,m,m,m,ONE,ONE};
+        Rational[] r2={fl(eta),ONE,fl(even),fl(even&&eta&&nz[0]==0),fl(p2&&pd),ONE,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    static void oddWords55(Op[] L,Op prefix,int len,int tCount,int max,int[] cnt,int[] nz) {
+        if(len>0&&tCount%2==1) { cnt[1]++; if(prefix.trace().signum()!=0) nz[0]++; }
+        if(len==max) return;
+        for(int a=0;a<L.length;a++) oddWords55(L,prefix.multiply(L[a]),len+1,tCount+(a==L.length-1?1:0),max,cnt,nz);
+    }
 }

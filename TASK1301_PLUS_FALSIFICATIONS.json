@@ -1,0 +1,101 @@
+{
+ "session": 55,
+ "date": "2026-12-14",
+ "input_head": "10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67",
+ "input_tree": "47cf05f8b0e2b5374bffd2f46c0e2239498d0c19",
+ "parent": "b891e98d4b3adde7bed895475b97310886e87174",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Remote ccdr-derivation-audit HEAD 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67 (tree 47cf05f8b0e2b5374bffd2f46c0e2239498d0c19, parent b891e98d4b3adde7bed895475b97310886e87174; author/committer placeholder \"Your Name <you@example.com>\", message \"upd\", 2026-12-14 10:36:07 +0200, unsigned). Its tree is identical to the tree of the Session54 local commit 43e17a3 (author Academia Co-scientist), including the unchanged root file pax_global_header; only the commit metadata differ. The Session54 statement \"committed locally / not pushed\" is therefore stale as current provenance (historical text kept; no history rewritten). The Session54 tested working tree 95549eb1dc00 is not an object of this repository; by the Session54 source manifest (files_changed_after_test_run) it differs from 43e17a3 only in result records filled after the runs, so the Session54 test results are tied to 10e1b9b by that manifest, not by a re-hash. GitHub for 10e1b9b: 0 statuses, 0 check runs, no .github/workflows: CI_NOT_RUN.",
+ "working_tree": "Session55 committed locally on top of 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (HSP adds no derived ancestor; 16 non-derived ancestors in the HSP graph); P2-P6 OPEN and independent",
+ "gates_passed": "0/36",
+ "next_task": "T1331",
+ "ci": "CI_NOT_RUN",
+ "theme": "Hyperspherical Space Postulate (HSP): exact geometry of S^3(R_c), closed-FLRW dynamics, KK/Dirac/topology on spheres, and their effect on the open P1 blockers",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept",
+ "operations_added": [
+  "hypersphere-embedding-curvature",
+  "hypersphere-flat-limit",
+  "hypersphere-normal-deformation",
+  "sphere-cellular-topology",
+  "closed-flrw-gauss-codazzi",
+  "rvm-closed-curvature",
+  "s3-isometry-algebra",
+  "sphere-fibre-kk-reduction",
+  "sphere-flux-radion-potential",
+  "s3-dirac-spectrum",
+  "hopf-reduction-flux-index",
+  "hypersphere-diagonal-isotropy",
+  "hypersurface-orientation-op20",
+  "hypersphere-higgs-product"
+ ],
+ "operation_count": "3835 -> 3849 (142 builders)",
+ "falsifications": [
+  {
+   "id": "F55-1",
+   "origin": "T1301",
+   "claim": "Session54 'committed locally / not pushed'",
+   "finding": "stale: the identical tree is on the remote as 10e1b9b",
+   "action": "CORRECTED (provenance)",
+   "registry": "R55-T1301"
+  },
+  {
+   "id": "F55-2",
+   "origin": "T1323",
+   "claim": "the hypersurface normal / mean curvature supplies the S-odd OP20 datum",
+   "finding": "every product-geometry datum is S-even; all S-odd traces vanish",
+   "action": "FALSIFIED (scoped NO_GO)",
+   "registry": "R55-T1323"
+  },
+  {
+   "id": "F55-3",
+   "origin": "T1316",
+   "claim": "the isometry SU(2) of physical S^3 can be the weak gauge group",
+   "finding": "external isometries are global symmetries; gauge fields need an internal fibre",
+   "action": "FALSIFIED (scoped NO_GO)",
+   "registry": "R55-T1316"
+  },
+  {
+   "id": "F55-4",
+   "origin": "T1319",
+   "claim": "positive spatial curvature produces chiral fermion zero modes",
+   "finding": "S^3 Dirac spectrum has no zero modes (|lambda| >= 3/(2R)), odd dimension, eta = 0",
+   "action": "FALSIFIED",
+   "registry": "R55-T1319"
+  },
+  {
+   "id": "F55-5",
+   "origin": "T1327",
+   "claim": "curvature lifts the Higgs vacuum degeneracy",
+   "finding": "curvature only shifts rho*; V depends on rho only",
+   "action": "FALSIFIED (scoped NO_GO)",
+   "registry": "R55-T1327"
+  },
+  {
+   "id": "F55-6",
+   "origin": "T1308",
+   "claim": "S^3 supports a nontrivial U(1) flux or an S-twisted (Z_2) bundle",
+   "finding": "H^2(S^3; Z) = 0 and H^1(S^3; Z_2) = 0",
+   "action": "FALSIFIED",
+   "registry": "R55-T1308"
+  },
+  {
+   "id": "F55-7",
+   "origin": "T1303",
+   "claim": "a pure-tension S^3 brane in flat R^{1,4} gives an expanding HSP universe",
+   "finding": "H^2 + 1/a^2 = R_m^6/a^8: always recollapses",
+   "action": "FALSIFIED (scoped)",
+   "registry": "R55-T1303"
+  },
+  {
+   "id": "F55-8",
+   "origin": "T1309",
+   "claim": "a static HSP (Einstein) universe is a viable stationary state",
+   "finding": "exponentially unstable, rate^2 = 1/a0^2",
+   "action": "FALSIFIED (scoped)",
+   "registry": "R55-T1309"
+  }
+ ],
+ "session54_records": "no Session54 mathematical result was found false; F54-1..F54-11 stand"
+}

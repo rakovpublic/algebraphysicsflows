@@ -1575,4 +1575,60 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> p1DerivationGraph54(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-54");
     }
+    /** T1302/T1304/T1305. hypersphere-embedding-curvature. Input [D, R, u_1..u_D]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> hypersphereEmbeddingCurvature(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hypersphere-embedding-curvature");
+    }
+    /** T1306. hypersphere-flat-limit. Input [D, N]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> hypersphereFlatLimit(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hypersphere-flat-limit");
+    }
+    /** T1307/T1310. hypersphere-normal-deformation. Input [D, R, mode, u_1..u_D]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> hypersphereNormalDeformation(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hypersphere-normal-deformation");
+    }
+    /** T1308/T1320. sphere-cellular-topology. Input [D, p]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> sphereCellularTopology(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sphere-cellular-topology");
+    }
+    /** T1303/T1309. closed-flrw-gauss-codazzi. Input [a0, a1, a2, Rdot]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> closedFlrwGaussCodazzi(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.closed-flrw-gauss-codazzi");
+    }
+    /** T1311/T1329. rvm-closed-curvature. Input [w, nu, c0, k]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> rvmClosedCurvature(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.rvm-closed-curvature");
+    }
+    /** T1315/T1316/T1318. s3-isometry-algebra. Input [l1, l2, l3, u1, u2, u3]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> s3IsometryAlgebra(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.s3-isometry-algebra");
+    }
+    /** T1314/T1317/T1318. sphere-fibre-kk-reduction. Input [n, R_f^2, lmax]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> sphereFibreKkReduction(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sphere-fibre-kk-reduction");
+    }
+    /** T1312/T1328. sphere-flux-radion-potential. Input [n, a, b, Lambda]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> sphereFluxRadionPotential(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sphere-flux-radion-potential");
+    }
+    /** T1319. s3-dirac-spectrum. Input [R, K]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> s3DiracSpectrum(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.s3-dirac-spectrum");
+    }
+    /** T1313/T1320/T1321. hopf-reduction-flux-index. Input [R, p, u1, u2, u3]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> hopfReductionFluxIndex(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hopf-reduction-flux-index");
+    }
+    /** T1325/T1316. hypersphere-diagonal-isotropy. Input [x0..x3, a1..a3, b1..b3]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> hypersphereDiagonalIsotropy(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hypersphere-diagonal-isotropy");
+    }
+    /** T1323/T1326. hypersurface-orientation-op20. Input [face, alpha, R]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> hypersurfaceOrientationOp20(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hypersurface-orientation-op20");
+    }
+    /** T1327. hypersphere-higgs-product. Input [face, alpha, f2, f0, R, Lambda^2]. (Session 55) */
+    public static IAlgebraFlow<RationalMatrix> hypersphereHiggsProduct(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hypersphere-higgs-product");
+    }
 }

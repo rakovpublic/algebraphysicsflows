@@ -1,0 +1,589 @@
+{
+ "session": 55,
+ "date": "2026-12-14",
+ "input_head": "10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67",
+ "input_tree": "47cf05f8b0e2b5374bffd2f46c0e2239498d0c19",
+ "parent": "b891e98d4b3adde7bed895475b97310886e87174",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Remote ccdr-derivation-audit HEAD 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67 (tree 47cf05f8b0e2b5374bffd2f46c0e2239498d0c19, parent b891e98d4b3adde7bed895475b97310886e87174; author/committer placeholder \"Your Name <you@example.com>\", message \"upd\", 2026-12-14 10:36:07 +0200, unsigned). Its tree is identical to the tree of the Session54 local commit 43e17a3 (author Academia Co-scientist), including the unchanged root file pax_global_header; only the commit metadata differ. The Session54 statement \"committed locally / not pushed\" is therefore stale as current provenance (historical text kept; no history rewritten). The Session54 tested working tree 95549eb1dc00 is not an object of this repository; by the Session54 source manifest (files_changed_after_test_run) it differs from 43e17a3 only in result records filled after the runs, so the Session54 test results are tied to 10e1b9b by that manifest, not by a re-hash. GitHub for 10e1b9b: 0 statuses, 0 check runs, no .github/workflows: CI_NOT_RUN.",
+ "working_tree": "Session55 committed locally on top of 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (HSP adds no derived ancestor; 16 non-derived ancestors in the HSP graph); P2-P6 OPEN and independent",
+ "gates_passed": "0/36",
+ "next_task": "T1331",
+ "ci": "CI_NOT_RUN",
+ "theme": "Hyperspherical Space Postulate (HSP): exact geometry of S^3(R_c), closed-FLRW dynamics, KK/Dirac/topology on spheres, and their effect on the open P1 blockers",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept",
+ "operations_added": [
+  "hypersphere-embedding-curvature",
+  "hypersphere-flat-limit",
+  "hypersphere-normal-deformation",
+  "sphere-cellular-topology",
+  "closed-flrw-gauss-codazzi",
+  "rvm-closed-curvature",
+  "s3-isometry-algebra",
+  "sphere-fibre-kk-reduction",
+  "sphere-flux-radion-potential",
+  "s3-dirac-spectrum",
+  "hopf-reduction-flux-index",
+  "hypersphere-diagonal-isotropy",
+  "hypersurface-orientation-op20",
+  "hypersphere-higgs-product"
+ ],
+ "operation_count": "3835 -> 3849 (142 builders)",
+ "dispositions_legend": "NEW = new Session55 result; S54 CONFIRMED / EXTENDED / CORRECTED = relation to the Session54 record; classification gives CONDITIONAL, NO_GO (scoped), BLOCKED_WITH_EXACT_REASON or NUMERICAL where applicable",
+ "tasks": [
+  {
+   "id": "T1301",
+   "topic": "authoritative baseline and provenance",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED (verification record)",
+   "session54_disposition": "NEW (S54 provenance corrected)",
+   "result": "Remote ccdr-derivation-audit HEAD 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67 (tree 47cf05f8b0e2b5374bffd2f46c0e2239498d0c19, parent b891e98d4b3adde7bed895475b97310886e87174; author/committer placeholder \"Your Name <you@example.com>\", message \"upd\", 2026-12-14 10:36:07 +0200, unsigned). Its tree is identical to the tree of the Session54 local commit 43e17a3 (author Academia Co-scientist), including the unchanged root file pax_global_header; only the commit metadata differ. The Session54 statement \"committed locally / not pushed\" is therefore stale as current provenance (historical text kept; no history rewritten). The Session54 tested working tree 95549eb1dc00 is not an object of this repository; by the Session54 source manifest (files_changed_after_test_run) it differs from 43e17a3 only in result records filled after the runs, so the Session54 test results are tied to 10e1b9b by that manifest, not by a re-hash. GitHub for 10e1b9b: 0 statuses, 0 check runs, no .github/workflows: CI_NOT_RUN. Existing geometric code before Session55: no hypersurface, embedding, extrinsic-curvature or sphere-harmonic implementation; flat torus fibres (FibreDiracSpectrum, CompactificationHierarchy), flat RVM (RunningVacuumDynamics), CDT/CST/CFS combinatorial curvature only. Baseline: {{BASELINE}}",
+   "scalar_field": "n/a",
+   "assumptions": [],
+   "operations": [],
+   "junit": "none",
+   "independent_control": "tools/test_task1301_plus_independent.py :: git rev-parse / git diff-tree 43e17a3-tree vs 10e1b9b-tree (identical); GitHub REST statuses/check-runs",
+   "proof": "docs/audit/TASK1301_PLUS_HYPERSPHERICAL_GEOMETRY_REPORT.md §1",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1302",
+   "topic": "formal HSP specification",
+   "path": "all",
+   "classification": "CONDITIONAL (postulate; definitions PROVEN_AND_IMPLEMENTED)",
+   "session54_disposition": "NEW",
+   "result": "HSP stated as: physical space is a closed Riemannian 3-manifold (Sigma, h) isometric to S^3(R_c); distances d_h, volume element sqrt(h) d^3x, total volume 2 pi^2 R_c^3. An isometric embedding X: Sigma -> R^4, |X| = R_c, outward unit normal n = X/R_c, extrinsic curvature K_ij = h_ij/R_c, mean curvature H = 3/R_c (sign fixed by the normal choice) is auxiliary: fields are sections of bundles over Sigma, the ball B^4 carries no fields, and for D >= 3 K is determined by h up to sign (Beez-Killing rigidity: the Gauss equation R_ijkl = K_ik K_jl - K_il K_jk with rank K >= 3 fixes K up to sign), so the ONLY extrinsic datum beyond h is the sign of n. Time enters by R_c(t) = a(t) (T1309), with the flat limit eps = L^2/R_c^2 -> 0 (T1306). D, R_c and any internal radius stay symbolic; S^D(R) subset R^{D+1} is implemented for general D. Not derived from CDT, CST or CFS.",
+   "scalar_field": "Q (exact rational R; radicals only as exact square roots of rationals)",
+   "assumptions": [
+    "HSP itself",
+    "Riemannian (Euclidean-signature) spatial geometry"
+   ],
+   "operations": [
+    "hypersphere-embedding-curvature"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.sphere_geometry (sympy, hyperspherical angles)",
+   "proof": "docs/audit/TASK1301_PLUS_HYPERSPHERICAL_GEOMETRY_REPORT.md §2",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1303",
+   "topic": "embedding models A/B/C",
+   "path": "all",
+   "classification": "CONDITIONAL (model comparison; each model's equations PROVEN_AND_IMPLEMENTED)",
+   "session54_disposition": "NEW",
+   "result": "Model A (R x Sigma, FLRW k=+1): the spatial section is S^3(a(t)); Friedmann H^2 + 1/a^2 = rho/3 recomputed (G_tt = 3(a'^2+1)/a^2). The whole spacetime embeds in Minkowski R^{1,4} as X = (T(t), a(t) omega) with T' = sqrt(1 + a'^2) (induced metric exactly -dt^2 + a^2 dOmega_3^2), so the static Euclidean slice embedding and the time dependence are compatible without an inconsistent ambient time. Model B (Sigma = boundary of a 4D region, world-volume in R^{1,4}): a pure-tension Nambu-Goto S^3 brane obeys H^2 + 1/a^2 = R_m^6/a^8 (effective w = 5/3), so it always recollapses; it needs bulk or brane matter. Model C (internal S^n fibre on M^4): a separate KK assumption; it is not implied by HSP. Model A is the only one with no extra dynamical input; models B and C each add an assumption (bulk/brane action; internal fibre).",
+   "scalar_field": "Q / R (embedding time function involves sqrt(1 + a'^2))",
+   "assumptions": [
+    "model B: Nambu-Goto world-volume action",
+    "model C: internal fibre"
+   ],
+   "operations": [
+    "closed-flrw-gauss-codazzi"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.closed_flrw, C.flrw_extras (Minkowski embedding), C.nambu_goto_s3",
+   "proof": "docs/audit/TASK1301_PLUS_HYPERSPHERICAL_GEOMETRY_REPORT.md §3",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1304",
+   "topic": "exact intrinsic geometry of S^D",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "session54_disposition": "NEW",
+   "result": "Stereographic rational chart, exact rational jets: g_ij = 4R^4/(R^2+|u|^2)^2 delta_ij; Christoffels, Riemann R_ijkl = (g_ik g_jl - g_il g_jk)/R^2, Ric = (D-1) g/R^2, Scal = D(D-1)/R^2, G_ij = -(D-1)(D-2) g/(2R^2), volume element, geodesic equation (great circles: residual 0) for D = 2,3,4,5 at rational points; D=3, R=5/2: Scal = 24/25. Independently recomputed in hyperspherical angles (sympy) for D = 2,3 with total volume 2 pi^2 R^3.",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-embedding-curvature"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.sphere_geometry",
+   "proof": "docs/audit/TASK1301_PLUS_EMBEDDING_AND_CURVATURE_RESULTS.md §1",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1305",
+   "topic": "extrinsic geometry, Gauss-Codazzi, normal reversal",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "session54_disposition": "NEW",
+   "result": "n = X/R (unit, orthogonal to the tangent frame), K_ij = h_ij/R, shape operator id/R, H = D/R (D=3, R=5/2: 6/5), Gauss R_ijkl = K_ik K_jl - K_il K_jk and contracted Gauss Scal = H^2 - |K|^2 exact, Codazzi residual 0. Under n -> -n: K -> -K, H -> -H; Gauss (quadratic in K), Codazzi and the intrinsic geometry are unchanged. Beez-Killing: for D >= 3 the sign of n is the only extrinsic freedom.",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-embedding-curvature"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.sphere_geometry (reversed normal)",
+   "proof": "docs/audit/TASK1301_PLUS_EMBEDDING_AND_CURVATURE_RESULTS.md §2",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1306",
+   "topic": "nearly-flat limit",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "session54_disposition": "NEW",
+   "result": "eps = L^2/R^2. D=3: geodesic-sphere area ratio 1 - eps/3 + 2eps^2/45, ball volume ratio 1 - eps/5 + 2eps^2/105 (= Gray coefficient -Scal/(6(D+2)) R^2 = -1/5), Riemann-normal-coordinate metric coefficient -1/3, Jacobi field J(r)/r = 1 - eps/6, scalar Laplacian gap 3/R^2 = 3 eps/L^2, conformal scalar frequencies (l+1)/R (minimal coupling: curvature mass shift 1/R^2), Dirac gap 3/(2R). Every correction is O(eps); flat Euclidean geometry is recovered as eps -> 0. Checked symbolically for D = 2..5 (Gray coefficient).",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-flat-limit"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.flat_limit (sympy series)",
+   "proof": "docs/audit/TASK1301_PLUS_EMBEDDING_AND_CURVATURE_RESULTS.md §3",
+   "falsifiable_consequence": "volume deficit V(r)/V_flat = 1 - r^2/(5 R_c^2) in source counts (standard closed-universe test)"
+  },
+  {
+   "id": "T1307",
+   "topic": "weak deformations",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED (mathematics); CONDITIONAL (crystallographic interpretation)",
+   "session54_disposition": "NEW",
+   "result": "X_eps = (1 + eps phi) X_0 with phi a degree-l harmonic restricted to S^D, exact to O(eps^2): delta Scal = -2(D-1) phi (D - l(l+D-1))/R^2 confirmed against the deformed induced metric (D=3, R=2: l=0 gives -3 at the chart point; l=2 matches); l=1 and the rigid translation change nothing at first order (translation + tangential diffeomorphism); the Gauss equation holds order by order with the unnormalised normal. Jacobi operator of the area functional on S^3(R=2): eigenvalues (l(l+2) - 3)/R^2 = -3/4, 0, 5/4, 3, 21/4 (unit-R values -3, 0, 5, 12, 21). Topology, spin structure and every index are unchanged by any smooth deformation. Finite-group-invariant deformations are allowed as controlled perturbations; first-order Dirac shifts were not computed (OPEN).",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-normal-deformation"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.deformation_s2 (polar coordinates)",
+   "proof": "docs/audit/TASK1301_PLUS_EMBEDDING_AND_CURVATURE_RESULTS.md §4",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1308",
+   "topic": "global topology",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "session54_disposition": "NEW",
+   "result": "Own integer Smith normal form: H_*(S^D) = Z,0,..,0,Z (D = 1..4, boundary of the (D+1)-simplex); H^2(S^3; Z) = 0 (every complex line bundle trivial, no global U(1) flux through closed surfaces), H^3(S^3; Z) = Z (3-form flux / WZW level quantised), H^1(S^3; Z_2) = 0 (unique spin structure, no Z_2/S-twisted bundle), pi_1 = 0 (flat connections trivial). Every principal G-bundle over S^3 with G a connected Lie group is trivial (pi_2(G) = 0); S^3 is parallelizable (unit quaternions). Lens L(p,1): H_1 = Z_p, flat Z_p line bundles, two spin structures iff p even. Local field strengths, CS functionals (R/Z, gauge-shifted by pi_3(G) = Z) and nonzero local curvature remain allowed.",
+   "scalar_field": "Z (integral homology)",
+   "assumptions": [],
+   "operations": [
+    "sphere-cellular-topology"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.simplex_boundary_sphere, C.lens_homology (own SNF)",
+   "proof": "docs/audit/TASK1301_PLUS_EMBEDDING_AND_CURVATURE_RESULTS.md §5",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1309",
+   "topic": "time-dependent HSP",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED (k=+1 equations); CONDITIONAL (R_c(t) = a(t) identification)",
+   "session54_disposition": "NEW",
+   "result": "Closed FLRW: G_tt = 3(a'^2 + 1)/a^2, G_ij = -(2a''/a + a'^2/a^2 + 1/a^2) g_ij, G_ti = 0, Bianchi = continuity; Lorentzian Hamiltonian constraint 3R + K^2 - K_ij K^ij = 2 G_tt (a0=2, a1=1/3: G_tt = 5/6, constraint 5/3); the Euclidean Gauss constraint has the opposite sign of the K terms. Comoving observers are geodesic (Gamma^i_tt = 0). R_c(t) = a(t) is consistent with the Minkowski R^{1,4} embedding (T1303). Einstein static universe: exponential instability rate^2 = 1/a0^2.",
+   "scalar_field": "Q",
+   "assumptions": [
+    "Einstein equations with perfect fluid"
+   ],
+   "operations": [
+    "closed-flrw-gauss-codazzi"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.closed_flrw, C.flrw_extras",
+   "proof": "docs/audit/TASK1301_PLUS_HYPERSPHERICAL_GEOMETRY_REPORT.md §4",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1310",
+   "topic": "candidate HSP actions",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED (variations of the candidates); OPEN (native selection)",
+   "session54_disposition": "NEW",
+   "result": "(i) 4D Einstein-Hilbert on R x S^3: minisuperspace L = 2 pi^2 * 6(-a a'^2 + a) + total derivative (conformal-mode kinetic term negative); its variation gives T1309. (ii) Euclidean area/tension of Sigma in R^4: first variation -int H phi, Jacobi spectrum (l(l+2) - D)/R^2: l=0 negative (shrinking), l=1 zero (translations), l>=2 positive: the round sphere is a volume-constrained stable critical point only. (iii) Lorentzian Nambu-Goto: recollapse (T1303). Neither CCDR (trigger chi -> 1 is not a variational principle on Sigma) nor the RVM (a 4D effective rho_L(H)) fixes an embedding action or its coefficients: native HSP action OPEN (B55-11).",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-normal-deformation",
+    "closed-flrw-gauss-codazzi"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.flrw_extras (minisuperspace), C.nambu_goto_s3",
+   "proof": "docs/audit/TASK1301_PLUS_HYPERSPHERICAL_GEOMETRY_REPORT.md §5",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1311",
+   "topic": "RVM on closed hypersurface",
+   "path": "all",
+   "classification": "CONDITIONAL (RVM form) — PROVEN_AND_IMPLEMENTED given the form",
+   "session54_disposition": "NEW (extends S54 RVM records to k=+1)",
+   "result": "Variant A (rho_L = 3(c0 + nu H^2), Friedmann H^2 + k/a^2 = (rho_m + rho_L)/3): Bianchi exchange; background with a curvature coefficient A = -k/(1 - 3nu) for dust (general A_A = -k(1+3w)/(3(1+w)(1-nu) - 2); radiation -k/(1 - 2nu)); background H^2 = C a^{-p} + A a^{-2} + c0/(1-nu), p = 3(1+w)(1-nu); nu = 1/100, dust: A = -100/97; matter acquires an a^{-2} exchange component (1-nu)A + k, non-zero iff nu k != 0. Variant B (rho_L = 3(c0 + nu (H^2 + k/a^2))): curvature term not renormalised. k = 0 reproduces RunningVacuumDynamics dH/dt = -(3/2)(1+w)F, F = (1 - nu)H^2 - c0. Entropy release and dimension-dependent parameters: not derived.",
+   "scalar_field": "Q",
+   "assumptions": [
+    "RVM form A or B",
+    "matter with constant w"
+   ],
+   "operations": [
+    "rvm-closed-curvature"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.rvm_background, C.rvm_hdot_derivation",
+   "proof": "docs/audit/TASK1301_PLUS_HYPERSPHERICAL_GEOMETRY_REPORT.md §6",
+   "falsifiable_consequence": "Omega_k(dynamical)/Omega_k(geometric) = 1/(1 - 3 nu) (dust era, variant A)"
+  },
+  {
+   "id": "T1312",
+   "topic": "radius dynamics",
+   "path": "all",
+   "classification": "CONDITIONAL",
+   "session54_disposition": "NEW",
+   "result": "External R_c(t) = a(t): Friedmann + Raychaudhuri a''/a = -(rho + 3p)/6 + Lambda/3; kinetic term from (T1310) negative (conformal mode); static solutions unstable. Internal R_f (model C): V(x) = Lambda - a x + b x^n in x = R_f^{-2} (a = n(n-1)M^{n+2}/2, b proportional to Q^2): without flux no stationary point for any Lambda; with flux a unique global minimum along the radion (n=2, a=1, b=1/8, Lambda=1: x* = 4, V'' = 1/4, V* = -1). No equation relates R_c and R_f: they are independent quantities.",
+   "scalar_field": "Q",
+   "assumptions": [
+    "flux quantum Q supplied"
+   ],
+   "operations": [
+    "closed-flrw-gauss-codazzi",
+    "sphere-flux-radion-potential"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.flux_radion, C.closed_flrw",
+   "proof": "docs/audit/TASK1301_PLUS_HYPERSPHERICAL_GEOMETRY_REPORT.md §7",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1313",
+   "topic": "nested-sphere / D -> D-1 reduction",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (geometry); CONDITIONAL (identification with the CCDR step)",
+   "session54_disposition": "NEW",
+   "result": "Equatorial S^{D-1} is totally geodesic, latitude slices have kappa^2 = z^2/(R^2 r^2); a slice is NOT a KK reduction (no fibration, no isometry quotient). The Hopf map S^3(R) -> S^2(R/2) is a principal U(1) reduction along unit-speed Killing orbits: |xi|^2 = R^2 (constant: no radion gradient), base curvature K_B = 4/R^2 (R=3/2: 16/9), KK field strength |F|^2 = 4/R^4 (R=3/2: 64/81), c1 = 1. The fibre radius equals R (not independent). Spin structure restricts (unique on S^3). Whether the CCDR one-dimensional compactification is a Hopf-type step is not derived.",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hopf-reduction-flux-index"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.hopf_euler (Euler angles)",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §5",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1314",
+   "topic": "internal S^n KK reduction",
+   "path": "P1",
+   "classification": "PROVEN_AND_IMPLEMENTED (spectra and algebra); CONDITIONAL (model C not implied by HSP)",
+   "session54_disposition": "NEW",
+   "result": "Killing algebra so(n+1), dim n(n+1)/2 (n=3: 6 = su(2)+su(2)); KK gauge coupling g^2 M_4^2 R_f^2 = n+1 (n=3: 4) from the Killing-norm average <K_a K_b> = R_f^2 delta_ab/(n+1); scalar masses l(l+n-1)/R_f^2, transverse-vector masses (n=3) (l+1)^2 - 4 = 0, 5, 12, 21 with degeneracies 6, 16, 30, 48; radion (l=0) massless at tree level. Consistent truncation of pure gravity on S^n is not established here (OPEN, B55-12).",
+   "scalar_field": "Q",
+   "assumptions": [
+    "model C internal fibre"
+   ],
+   "operations": [
+    "sphere-fibre-kk-reduction"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.harmonic_dimension, C.sphere_moments",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §2",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1315",
+   "topic": "isometry group of S^3",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "session54_disposition": "NEW",
+   "result": "Quaternion left/right multiplications give so(4) = su(2)_L + su(2)_R (antisymmetric, [L,R] = 0, brackets closed, tangent to S^3); Killing equation in the stereographic chart. Left-invariant metrics: round (equal lambdas) 6, Berger (two equal) 4 (su(2) + u(1)), generic 3.",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "s3-isometry-algebra"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.so4_certificate, C.isometry_dim_left_invariant",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §1",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1316",
+   "topic": "external isometry vs gauge",
+   "path": "P1",
+   "classification": "NO_GO (scoped)",
+   "session54_disposition": "NEW",
+   "result": "Killing fields of the external S^3 generate global (spacetime) symmetries with conserved charges; no gauge field arises because S^3 is physical space, not an integrated-out fibre (no metric components g_{mu a} = A_mu^I K_I^a exist). Scope: external S^3 without an internal fibre. A weak SU(2) gauge field therefore cannot come from the external isometry.",
+   "scalar_field": "n/a (structural)",
+   "assumptions": [],
+   "operations": [
+    "s3-isometry-algebra",
+    "hypersphere-diagonal-isotropy"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: argument + C.so4_certificate",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §1",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1317",
+   "topic": "S^3 fibre: SU(2)_L x SU(2)_R",
+   "path": "P1",
+   "classification": "NO_GO (scoped) for removing a factor; CONDITIONAL (Berger squashing)",
+   "session54_disposition": "NEW",
+   "result": "On a round internal S^3 both SU(2) factors are massless at l=1 with equal coupling (g^2 M^2 R_f^2 = 4); no native mechanism makes one massive. Berger squashing reduces the isometry to su(2) + u(1) (dim 4), but the squashing modulus is not native and its stabilisation is not derived; chirality is still absent on a smooth compact fibre without flux.",
+   "scalar_field": "Q",
+   "assumptions": [
+    "model C"
+   ],
+   "operations": [
+    "sphere-fibre-kk-reduction",
+    "s3-isometry-algebra"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.so4_certificate, C.isometry_dim_left_invariant",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §2",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1318",
+   "topic": "harmonic analysis on S^n",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED (scalar/vector/spinor); OPEN (tensor harmonics)",
+   "session54_disposition": "NEW",
+   "result": "Scalar degeneracies dim H_l = C(n+l, n) - C(n+l-2, n) (S^3: (l+1)^2) by own harmonic-polynomial kernels; l=1 scalars form (1/2,1/2) of SU(2)_L x SU(2)_R with m^2 = 3/R_f^2 (minimally coupled bulk scalar); transverse vectors (S^3) (l+1)^2 - 4 with degeneracy 2l(l+2); spinors T1319. Unwanted massless modes on a round S^3 fibre: radion and both SU(2) vector multiplets. Flat circle limit: masses k^2/R^2 (FibreDiracSpectrum). Tensor (Lichnerowicz) harmonics not computed.",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "s3-isometry-algebra",
+    "sphere-fibre-kk-reduction"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.harmonic_dimension, C.sphere_moments",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §3",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1319",
+   "topic": "Dirac operator on S^3",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "session54_disposition": "NEW",
+   "result": "Eigenvalues +-(k + 3/2)/R with multiplicity (k+1)(k+2) each (explicit sigma.J on spin-j blocks, sympy square roots); spectrum symmetric (eta = 0), no zero modes; Lichnerowicz D^2 = nabla*nabla + Scal/4 and Friedrich bound lambda^2 >= (3/8) Scal = 9/(4R^2) (R=2: 9/16) attained by the Killing spinors. Odd dimension: no chirality index on S^3 itself.",
+   "scalar_field": "Q (eigenvalues rational multiples of 1/R)",
+   "assumptions": [],
+   "operations": [
+    "s3-dirac-spectrum"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.dirac_s3_spectrum",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §4",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1320",
+   "topic": "bundle classification",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "session54_disposition": "NEW",
+   "result": "Line bundles: S^3 trivial, S^2 by c1 in Z (Hopf c1 = 1), S^2 x S^1 and T^2 by H^2 = Z; lens L(p,1): flat Z_p; H^n(S^n) = Z (n-form flux). All principal bundles with connected G on S^3 are trivial. Twisted Dirac on S^2 with monopole m: zero modes |m| (index m).",
+   "scalar_field": "Z",
+   "assumptions": [],
+   "operations": [
+    "sphere-cellular-topology",
+    "hopf-reduction-flux-index"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.lens_homology, C.monopole_dirac_levels",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §5",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1321",
+   "topic": "generations from twisted index",
+   "path": "P1",
+   "classification": "NO_GO (scoped) for three; S54 EXTENDED (native unit flux)",
+   "session54_disposition": "S54 EXTENDED (B54-6)",
+   "result": "The Hopf geometry supplies a native unit monopole on the base S^2 (c1 = 1), so |index| = 1 is obtained without supplied flux (S54: zero-flux |index| <= 1). Three requires p = 3 (lens L(3,1) quotient or a degree-3 bundle), which is supplied, not derived (op with p = 3 gives index 3). In model A (external S^3) a 2D base index does not give 4D chiral families; the count is meaningful only for an internal fibre (model C).",
+   "scalar_field": "Z",
+   "assumptions": [
+    "model C for a 4D family interpretation"
+   ],
+   "operations": [
+    "hopf-reduction-flux-index"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.monopole_dirac_levels, C.hopf_euler",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §5",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1322",
+   "topic": "six-path curved extensions",
+   "path": "P1-P6",
+   "classification": "PARTIALLY_PROVEN (P1 product); OPEN (P2-P6)",
+   "session54_disposition": "NEW",
+   "result": "P1: product of R x S^3 spinors with the finite P1 carrier: D_tot^2 = D_M^2 (x) 1 + 1 (x) D_F^2 exact with the operator fixture; carrier, grading, colour and the internal actions are curvature-independent; curvature enters only the external factor. P2-P6: no curved extension constructed; nothing transfers (paths kept independent). Shared theorem (path-independent): all bundles over S^3 with connected structure group are trivial.",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-higgs-product"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.higgs_product (product square)",
+   "proof": "docs/audit/TASK1301_PLUS_SIX_PATH_GEOMETRY_MATRIX.md",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1323",
+   "topic": "geometric OP20 datum",
+   "path": "P1",
+   "classification": "NO_GO (scoped, extended)",
+   "session54_disposition": "S54 EXTENDED (B54-4)",
+   "result": "Every candidate geometric datum (normal sign eps = +-1, K = eps h/R, H = eps D/R, the S^3 Dirac spectrum, curvature) is S-even: S acts only on the finite factor and Tr(A (x) B) = Tr A Tr B, so every S-odd word of the product has trace (S-odd finite trace) x (geometric factor) = 0: face 5, alpha = 3/4: 330 odd words, 0 non-zero traces; eta(S^3) = 0; H^1(S^3; Z_2) = 0 excludes an S-twisted bundle. Beez-Killing: the normal sign is the only extrinsic datum, and it is a global Z_2 convention unless the ambient orientation is physical (B55-13).",
+   "scalar_field": "Q / Z_p (traces mod 1000003, corroborated exactly)",
+   "assumptions": [],
+   "operations": [
+    "hypersurface-orientation-op20"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.op20_product, C.kron_trace_identity",
+   "proof": "docs/audit/TASK1301_PLUS_SIX_PATH_GEOMETRY_MATRIX.md §OP20",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1324",
+   "topic": "curved bundle realisation of W_p / W_+",
+   "path": "P1",
+   "classification": "CONDITIONAL",
+   "session54_disposition": "S54 CONFIRMED (B54-2 retained)",
+   "result": "W_p and W_+ are realised as trivial bundles S^3 x W with connection spin (x) 1 + 1 (x) A_int; the algebra actions are fibrewise constant and commute with curvature. A smooth bundle forces real scalars: W (x)_Q R, on which the Q square-class obstruction is void; this passage is imposed by the smooth category, not selected natively, so the scoped bridge NO_GO over Q (B54-2) is unchanged. No intertwiner with the CDT modules was constructed.",
+   "scalar_field": "Q -> R (forced by the category)",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-higgs-product"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.higgs_product",
+   "proof": "docs/audit/TASK1301_PLUS_SIX_PATH_GEOMETRY_MATRIX.md",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1325",
+   "topic": "weak selection from geometry",
+   "path": "P1",
+   "classification": "CONDITIONAL",
+   "session54_disposition": "S54 CONFIRMED (B54-3 retained)",
+   "result": "The isotropy of a point of S^3 in SO(4) is the diagonal su(2) (dim 3, rank 3 in both factors): a canonical conjugacy class, but it lives in the external so(4), not in su(2)_s + su(2)_t of the CDT carrier, and no structure-preserving map identifies them. Premise (b) holds iff |a0| = |b0|, and then the solutions form a circle: no point is selected.",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-diagonal-isotropy"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.isotropy",
+   "proof": "docs/audit/TASK1301_PLUS_SIX_PATH_GEOMETRY_MATRIX.md",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1326",
+   "topic": "hypercharge ray",
+   "path": "P1",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "session54_disposition": "S54 CONFIRMED (B54-4 retained)",
+   "result": "No geometric datum distinguishes the rays (T1323). The ray needs a native S-odd datum that is not a trace of S-symmetric operators, or a physical ambient orientation coupled to an S-odd operator; neither is supplied.",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hypersurface-orientation-op20"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.op20_product",
+   "proof": "docs/audit/TASK1301_PLUS_SIX_PATH_GEOMETRY_MATRIX.md",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1327",
+   "topic": "Higgs on the curved product",
+   "path": "P1",
+   "classification": "NO_GO (scoped)",
+   "session54_disposition": "S54 CONFIRMED (B54-5 retained)",
+   "result": "Product spectral action on S^3(R) x F: D^2 = D_M^2 (x) 1 + 1 (x) D_F^2 with D_F^2 = rho 1 on the 4-dim self-adjoint fluctuation space; the curvature term a_4 is linear in Scal (Scal/12 per mode); the stationary point moves to rho* = f2/f0 - 1/(2R^2) (critical R^2 = f0/(2 f2)) but V still depends on rho only, so the vacuum set stays the degenerate ellipsoid (it contains the unbroken point whenever rho* <= 0). Candidate scalars: the normal deformation (gauge singlet; Jacobi spectrum; l=0 tachyonic shrinking mode) and, in model C, the l=1 bidoublet (1/2,1/2) with m^2 = +3/R_f^2: neither breaks a symmetry.",
+   "scalar_field": "Q",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-higgs-product"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.higgs_product",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §6",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1328",
+   "topic": "curved radion stabilisation",
+   "path": "P1",
+   "classification": "CONDITIONAL",
+   "session54_disposition": "S54 CONFIRMED (scope differs)",
+   "result": "Internal S^n with curvature only: no stationary point for any Lambda. With supplied flux: unique global minimum along the radion (AdS for Lambda <= 0; a dS window for Lambda above the threshold), decompactification costs Lambda - V* > 0. Only the radion direction is analysed: shape (l >= 2) modes and full stability OPEN (B55-12); Q not derived (B55-14). External curvature: conformal-scalar Casimir energy on R x S^3 is 1/(240 R_c) (zeta regularisation; CONDITIONAL). Not comparable to the S54 one-loop torus statement (different potential).",
+   "scalar_field": "Q",
+   "assumptions": [
+    "flux quantum supplied",
+    "zeta regularisation"
+   ],
+   "operations": [
+    "sphere-flux-radion-potential"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.flux_radion, C.flrw_extras (Casimir)",
+   "proof": "docs/audit/TASK1301_PLUS_KK_DIRAC_AND_SPECTRUM.md §7",
+   "falsifiable_consequence": "none"
+  },
+  {
+   "id": "T1329",
+   "topic": "HSP + CCDR integration",
+   "path": "P1",
+   "classification": "BLOCKED_WITH_EXACT_REASON (scale, N); CONDITIONAL (falsifiable ratio)",
+   "session54_disposition": "S54 CONFIRMED (B54-7 retained)",
+   "result": "HSP adds a curvature scale R_c whose value is free (Friedmann evolves it; nothing fixes it). N = 2 pi^2 R_c^3/l^3 would be a definition requiring a supplied cell size l, not a renormalisation condition: B54-7 retained. Falsifiable consequence, CONDITIONAL on RVM variant A: Omega_k^dyn/Omega_k^geo = 1/(1 - 3 nu) for dust, 1/(1 - 2 nu) for radiation; with the OP11 prior nu = 0.00508 the dust ratio is 1.0155 (numerical comparison, not a fit; NUMERICAL).",
+   "scalar_field": "Q",
+   "assumptions": [
+    "RVM variant A"
+   ],
+   "operations": [
+    "rvm-closed-curvature",
+    "hypersphere-flat-limit"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.rvm_background",
+   "proof": "docs/audit/TASK1301_PLUS_HYPERSPHERICAL_GEOMETRY_REPORT.md §8",
+   "falsifiable_consequence": "Omega_k^dyn/Omega_k^geo = 1/(1 - 3 nu)"
+  },
+  {
+   "id": "T1330",
+   "topic": "implementation and verification",
+   "path": "all",
+   "classification": "PROVEN_AND_IMPLEMENTED (verification record)",
+   "session54_disposition": "NEW",
+   "result": "14 registered operations (hypersphere-embedding-curvature, hypersphere-flat-limit, hypersphere-normal-deformation, sphere-cellular-topology, closed-flrw-gauss-codazzi, rvm-closed-curvature, s3-isometry-algebra, sphere-fibre-kk-reduction, sphere-flux-radion-potential, s3-dirac-spectrum, hopf-reduction-flux-index, hypersphere-diagonal-isotropy, hypersurface-orientation-op20, hypersphere-higgs-product) in CCDRFinitePathSession55Operations with DAOModuleFlow methods; Task1301PlusSession55Test 14/14; independent controls 21/21; HSP dependency graph (31 nodes, 63 edges, acyclic, longest chain 9; 16 non-derived ancestors of the SM node). Verification: {{VERIFICATION_LINE}}",
+   "scalar_field": "n/a",
+   "assumptions": [],
+   "operations": [
+    "hypersphere-embedding-curvature",
+    "hypersphere-flat-limit",
+    "hypersphere-normal-deformation",
+    "sphere-cellular-topology",
+    "closed-flrw-gauss-codazzi",
+    "rvm-closed-curvature",
+    "s3-isometry-algebra",
+    "sphere-fibre-kk-reduction",
+    "sphere-flux-radion-potential",
+    "s3-dirac-spectrum",
+    "hopf-reduction-flux-index",
+    "hypersphere-diagonal-isotropy",
+    "hypersurface-orientation-op20",
+    "hypersphere-higgs-product"
+   ],
+   "junit": "Task1301PlusSession55Test",
+   "independent_control": "tools/test_task1301_plus_independent.py :: C.hsp_graph_metrics",
+   "proof": "docs/audit/TASK1301_PLUS_INDEPENDENT_VERIFICATION.md",
+   "falsifiable_consequence": "none"
+  }
+ ]
+}

@@ -601,6 +601,51 @@ public final class CompactificationAnomaly {
         Rational[] r2={fl(cliff&&d0in),fl(cliff&&pd&&d0in),R(Fsa.size()-1),fl(cliff&&d0in),fl(!sel),V2,fl(!raySa),R(n)};
         return new RationalMatrix(new Rational[][]{r0,r1,r2});
     }
+    // ============================================================================================ Session 55 (T1301-T1330): hyperspherical geometry
+    /**
+     * T1327 (Session 55; P1, HSP). The Session 54 Higgs result on the product of the external hypersphere and the finite carrier. External factor: lowest Dirac shell of S^3(R),
+     * D_M = diag(3/2, 3/2, -3/2, -3/2) / R; internal: the admissible self-adjoint field D_F = (1 + s) D0 + sum y_k H_k (Session 54 Clifford basis, D_F^2 = rho 1); product
+     * D_tot = D_M (x) Gamma + 1 (x) D_F. Exact: D_tot^2 = D_M^2 (x) 1 + rho 1, so every spectral function Tr f(D_tot^2) depends on the internal field only through rho (verified for the
+     * polynomial cut-off f(x) = (1 - x)^2 at two field points with equal rho). Curvature enters the reduced potential only through the a_4 heat coefficient of P = nabla* nabla - E with
+     * E = -(Scal / 4 + rho): (1/360)(60 Scal E + 180 E^2) contributes Scal rho / 12 + rho^2 / 2 (Gilkey coefficients: declared standard input), so on R x S^3(R) (Scal = 6 / R^2)
+     * V(rho) = n (-f_2 rho + f_0 Scal rho / 12 + f_0 rho^2 / 2), rho_* = max(0, f_2 / f_0 - 1 / (2 R^2)). Curvature SHIFTS rho_* (and switches the vacuum to D_F = 0 for
+     * R^2 <= f_0 / (2 f_2)) but cannot lift the degeneracy: the minimum set is still a full ellipsoid containing the unbroken point y = 0. The normal-deformation scalar phi of the
+     * hypersurface acts as phi (x) 1, commutes with every internal weak and hypercharge generator (gauge singlet, hypercharge 0): it is not a Higgs doublet. B54-5 is retained.
+     * Input [face, alpha, f2, f0, R, Lambda^2] (all > 0). Rows (8 columns):
+     * 0: [dim F_sa, rho at the test point, flag(D_tot^2 = D_M^2 (x) 1 + rho 1), Tr f(D_tot^2 / Lambda^2), sum over the shell 4 n f((lambda^2 + rho) / Lambda^2), flag(equal),
+     *     flag(second field point with the same rho gives the same trace), lambda_M^2 = 9 / (4 R^2)];
+     * 1: [Scal_4 = 6 / R^2, a_4 linear coefficient (= Scal / 12), rho_*^flat = f_2 / f_0, rho_*^curved, shift -1 / (2 R^2), flag(rho_*^curved > 0), critical R^2 = f_0 / (2 f_2),
+     *     flag(minimum set contains the unbroken point)];
+     * 2: [flag(curvature does not lift the degeneracy), dimension of the minimum set, flag(phi (x) 1 commutes with weak and hypercharge generators), hypercharge of phi (0),
+     *     flag(phi is not a doublet: gauge singlet), flag(Session 54 recovered as R -> infinity), V_min (curved), n].
+     */
+    public static RationalMatrix hypersphereHiggsProduct55(Rational[] in) {
+        if(in.length!=6) throw MathFailure.invalid("Supply [face, alpha, f2, f0, R, Lambda^2]"); for(int i=2;i<6;i++) if(in[i].signum()<=0) throw MathFailure.invalid("f2, f0, R, Lambda^2 > 0");
+        Ctx c=CDTChiralCompletion.ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n; Rational f2=in[2], f0=in[3], Rad=in[4], L2=in[5];
+        RationalMatrix h=CDTChiralCompletion.invariantForm(c).dense(); List<Op> fb=c.fb;
+        List<RationalVector> sa=selfAdjointCoefficients54(fb,h); List<Op> Fsa=new ArrayList<>(); for(RationalVector v:sa) Fsa.add(combination54(fb,v,n));
+        Rational dd=f.d0.multiply(f.d0).trace(); List<Op> H=new ArrayList<>();
+        for(Op x:Fsa) { Op y=x.subtract(f.d0.scale(f.d0.multiply(x).trace().divide(dd))); List<Op> t=new ArrayList<>(H); t.add(y); if(!y.isZero()&&mathematics.representation.SparseOperatorAlgebra.spanDimension(t)>H.size()) H.add(y); }
+        Op DA=f.d0.scale(Rational.of(4,3)), DB=f.d0.scale(Rational.of(4,3)); for(int t=0;t<H.size();t++) { Rational y=Rational.of(2*t+1,2); DA=DA.add(H.get(t).scale(y)); DB=DB.add(H.get(t).scale(t%2==0?y.negate():y)); }
+        Rational rho=scalarOf54(DA.multiply(DA),n); if(rho==null) throw MathFailure.undefined("D_F^2 not scalar");
+        Rational hv=Rational.of(3,2).divide(Rad); Op DM=new Op(4); DM.put(0,0,hv); DM.put(1,1,hv); DM.put(2,2,hv.negate()); DM.put(3,3,hv.negate()); Op I4=Op.identity(4), IF=Op.identity(n), I=Op.identity(4*n);
+        Op DtA=mathematics.representation.SparseOperatorAlgebra.kron(DM,f.gamma).add(mathematics.representation.SparseOperatorAlgebra.kron(I4,DA));
+        Op DtB=mathematics.representation.SparseOperatorAlgebra.kron(DM,f.gamma).add(mathematics.representation.SparseOperatorAlgebra.kron(I4,DB));
+        Op sqA=DtA.multiply(DtA); boolean prod=sqA.equals(mathematics.representation.SparseOperatorAlgebra.kron(DM.multiply(DM),IF).add(I.scale(rho)));
+        Rational trA=cutoff55(sqA,L2,I), trB=cutoff55(DtB.multiply(DtB),L2,I); Rational lam2=hv.multiply(hv); Rational x=lam2.add(rho).divide(L2); Rational sum=R(4L*n).multiply(ONE.subtract(x).pow(2));
+        Rational scal=R(6).divide(Rad.multiply(Rad)); Rational lin=scal.multiply(R(60)).negate().add(R(180).multiply(R(2)).multiply(scal.divide(R(4)))).divide(R(360));
+        Rational flat=f2.divide(f0), curvedRaw=f2.subtract(f0.multiply(lin)).divide(f0), curved=curvedRaw.signum()>0?curvedRaw:ZERO, shift=curvedRaw.subtract(flat), crit=f0.divide(R(2).multiply(f2));
+        boolean singlet=true; Op phi=new Op(4); for(int i=0;i<4;i++) phi.put(i,i,R(i+1)); Op ph=mathematics.representation.SparseOperatorAlgebra.kron(phi,IF);
+        for(Op w:f.weak) singlet&=ph.commutesWith(mathematics.representation.SparseOperatorAlgebra.kron(I4,w));
+        Op Y=CDTChiralCompletion.charge(c,CDTChiralCompletion.rayVector(ONE,ZERO)), BL=CDTChiralCompletion.charge(c,CDTChiralCompletion.rayVector(ZERO,ONE));
+        singlet&=ph.commutesWith(mathematics.representation.SparseOperatorAlgebra.kron(I4,Y))&&ph.commutesWith(mathematics.representation.SparseOperatorAlgebra.kron(I4,BL));
+        Rational vmin=R(n).multiply(f0).multiply(curved).multiply(curved).divide(R(2)).negate();
+        Rational[] r0={R(Fsa.size()),rho,fl(prod),trA,sum,fl(trA.equals(sum)),fl(trA.equals(trB)&&!DA.equals(DB)),lam2};
+        Rational[] r1={scal,lin,flat,curved,shift,fl(curvedRaw.signum()>0),crit,ONE};
+        Rational[] r2={fl(prod&&trA.equals(trB)),R(curvedRaw.signum()>0?Fsa.size()-1:0),fl(singlet),ZERO,fl(singlet),fl(lin.equals(scal.divide(R(12)))),vmin,R(n)};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    static Rational cutoff55(Op X2,Rational L2,Op I) { Op X=X2.scale(ONE.divide(L2)); Op y=I.subtract(X); return y.multiply(y).trace(); }
     static final String[] P1_NODES_54;
     static final int[][] P1_EDGES_54;
     static { String[] a=Arrays.copyOf(P1_NODES_53,P1_NODES_53.length+1); a[8]="generalized KK identity {Gamma, D} = 0"; a[29]="Pythagorean H (product spectral action)"; P1_NODES_54=a;

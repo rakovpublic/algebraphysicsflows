@@ -1,0 +1,471 @@
+{
+ "session": 55,
+ "date": "2026-12-14",
+ "source_operation": "tools/task1301_plus_controls.py :: HSP_NODES / HSP_EDGES / hsp_graph_metrics (checked by tools/test_task1301_plus_independent.py)",
+ "semantics": "edge u -> v: v uses u; conjunctive (a node is derived only if all its premises are derived)",
+ "nodes": [
+  {
+   "id": "N0",
+   "name": "HSP postulate: physical space = hypersurface S^3(R_c) (postulate)",
+   "status": "CONDITIONAL"
+  },
+  {
+   "id": "N1",
+   "name": "Exact S^D embedding: h, n, K = h/R, H = D/R, Scal = D(D-1)/R^2",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N2",
+   "name": "Gauss/Codazzi/normal reversal identities",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N3",
+   "name": "Nearly-flat limit O(eps) corrections",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N4",
+   "name": "Weak deformations: delta Scal, l=1 translation, Jacobi spectrum",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N5",
+   "name": "Topology: H^2(S^3)=0, H^3=Z, unique spin, no S-twist",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N6",
+   "name": "Closed FLRW: Friedmann k=+1, Lorentzian vs Euclidean constraint, Bianchi",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N7",
+   "name": "Pure-tension S^3 brane in R^{1,4}: a^-8 term, recollapse",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N8",
+   "name": "Native HSP action (coefficients from CCDR/RVM)",
+   "status": "OPEN"
+  },
+  {
+   "id": "N9",
+   "name": "RVM on closed S^3: curvature renormalisation (variant A) / none (B)",
+   "status": "CONDITIONAL"
+  },
+  {
+   "id": "N10",
+   "name": "R_c(t) = a(t) dynamics from closed FLRW (+RVM)",
+   "status": "CONDITIONAL"
+  },
+  {
+   "id": "N11",
+   "name": "Internal S^n flux radion: minimum iff flux; Q not derived",
+   "status": "CONDITIONAL"
+  },
+  {
+   "id": "N12",
+   "name": "Hopf S^3 -> S^2 principal U(1) step: |F|^2=4/R^4, c1=1",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N13",
+   "name": "Equatorial slice is not a KK reduction",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N14",
+   "name": "Internal S^n KK: so(n+1), g^2 M^2 R_f^2 = n+1, spectra",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N15",
+   "name": "Isom(S^3) = SO(4) = SU(2)_L x SU(2)_R, Berger 4, generic 3",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N16",
+   "name": "External isometries are global, not gauge (no internal fibre)",
+   "status": "NO_GO"
+  },
+  {
+   "id": "N17",
+   "name": "S^3 fibre: both SU(2) massless; no native removal",
+   "status": "NO_GO"
+  },
+  {
+   "id": "N18",
+   "name": "Dirac on S^3: +-(k+3/2)/R, eta=0, no harmonic spinors",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N19",
+   "name": "Bundles on S^3/S^n/lens/products classified",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N20",
+   "name": "Twisted index on Hopf base = c1: |index|=1 native, 3 needs L(3,1)",
+   "status": "NO_GO"
+  },
+  {
+   "id": "N21",
+   "name": "Six-path curved extensions (P1 product only)",
+   "status": "PARTIALLY_PROVEN"
+  },
+  {
+   "id": "N22",
+   "name": "Geometric OP20 datum (product geometry)",
+   "status": "NO_GO"
+  },
+  {
+   "id": "N23",
+   "name": "Curved bundle realisation of W_p / W_+ (trivial bundle, scalar field)",
+   "status": "CONDITIONAL"
+  },
+  {
+   "id": "N24",
+   "name": "Weak diagonal from isotropy: class canonical, point/premise (b) not selected",
+   "status": "CONDITIONAL"
+  },
+  {
+   "id": "N25",
+   "name": "Hypercharge ray from geometry",
+   "status": "BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "id": "N26",
+   "name": "Higgs on curved product: rho* shift, degeneracy not lifted",
+   "status": "NO_GO"
+  },
+  {
+   "id": "N27",
+   "name": "Curved radion stabilisation (external/internal separate)",
+   "status": "CONDITIONAL"
+  },
+  {
+   "id": "N28",
+   "name": "HSP + CCDR integration: scale / stopping condition for N",
+   "status": "BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "id": "N29",
+   "name": "Falsifiable consequence: Omega_k^dyn / Omega_k^geo = 1/(1-3 nu) (RVM variant A)",
+   "status": "CONDITIONAL"
+  },
+  {
+   "id": "N30",
+   "name": "SM derivation (0/36 gates)",
+   "status": "OPEN"
+  }
+ ],
+ "edges": [
+  [
+   "N0",
+   "N1"
+  ],
+  [
+   "N1",
+   "N2"
+  ],
+  [
+   "N1",
+   "N3"
+  ],
+  [
+   "N1",
+   "N4"
+  ],
+  [
+   "N0",
+   "N5"
+  ],
+  [
+   "N0",
+   "N6"
+  ],
+  [
+   "N2",
+   "N6"
+  ],
+  [
+   "N1",
+   "N7"
+  ],
+  [
+   "N6",
+   "N7"
+  ],
+  [
+   "N4",
+   "N8"
+  ],
+  [
+   "N7",
+   "N8"
+  ],
+  [
+   "N6",
+   "N9"
+  ],
+  [
+   "N6",
+   "N10"
+  ],
+  [
+   "N9",
+   "N10"
+  ],
+  [
+   "N8",
+   "N10"
+  ],
+  [
+   "N14",
+   "N11"
+  ],
+  [
+   "N19",
+   "N11"
+  ],
+  [
+   "N15",
+   "N12"
+  ],
+  [
+   "N1",
+   "N13"
+  ],
+  [
+   "N12",
+   "N13"
+  ],
+  [
+   "N0",
+   "N14"
+  ],
+  [
+   "N1",
+   "N15"
+  ],
+  [
+   "N15",
+   "N16"
+  ],
+  [
+   "N14",
+   "N16"
+  ],
+  [
+   "N14",
+   "N17"
+  ],
+  [
+   "N15",
+   "N17"
+  ],
+  [
+   "N1",
+   "N18"
+  ],
+  [
+   "N5",
+   "N19"
+  ],
+  [
+   "N12",
+   "N19"
+  ],
+  [
+   "N19",
+   "N20"
+  ],
+  [
+   "N18",
+   "N20"
+  ],
+  [
+   "N12",
+   "N20"
+  ],
+  [
+   "N2",
+   "N21"
+  ],
+  [
+   "N18",
+   "N21"
+  ],
+  [
+   "N2",
+   "N22"
+  ],
+  [
+   "N5",
+   "N22"
+  ],
+  [
+   "N18",
+   "N22"
+  ],
+  [
+   "N21",
+   "N22"
+  ],
+  [
+   "N5",
+   "N23"
+  ],
+  [
+   "N21",
+   "N23"
+  ],
+  [
+   "N15",
+   "N24"
+  ],
+  [
+   "N16",
+   "N24"
+  ],
+  [
+   "N22",
+   "N25"
+  ],
+  [
+   "N21",
+   "N26"
+  ],
+  [
+   "N18",
+   "N26"
+  ],
+  [
+   "N4",
+   "N26"
+  ],
+  [
+   "N11",
+   "N27"
+  ],
+  [
+   "N10",
+   "N27"
+  ],
+  [
+   "N14",
+   "N27"
+  ],
+  [
+   "N3",
+   "N28"
+  ],
+  [
+   "N10",
+   "N28"
+  ],
+  [
+   "N12",
+   "N28"
+  ],
+  [
+   "N27",
+   "N28"
+  ],
+  [
+   "N9",
+   "N29"
+  ],
+  [
+   "N3",
+   "N29"
+  ],
+  [
+   "N24",
+   "N30"
+  ],
+  [
+   "N25",
+   "N30"
+  ],
+  [
+   "N26",
+   "N30"
+  ],
+  [
+   "N20",
+   "N30"
+  ],
+  [
+   "N27",
+   "N30"
+  ],
+  [
+   "N28",
+   "N30"
+  ],
+  [
+   "N17",
+   "N30"
+  ],
+  [
+   "N23",
+   "N30"
+  ]
+ ],
+ "metrics": {
+  "nodes": 31,
+  "edges": 63,
+  "acyclic": true,
+  "longest_chain": 9,
+  "status_counts": {
+   "CONDITIONAL": 8,
+   "PROVEN_AND_IMPLEMENTED": 13,
+   "OPEN": 2,
+   "NO_GO": 5,
+   "PARTIALLY_PROVEN": 1,
+   "BLOCKED_WITH_EXACT_REASON": 2
+  },
+  "ancestors_of_sink": 28,
+  "non_derived_ancestors": [
+   "N0",
+   "N8",
+   "N9",
+   "N10",
+   "N11",
+   "N16",
+   "N17",
+   "N20",
+   "N21",
+   "N22",
+   "N23",
+   "N24",
+   "N25",
+   "N26",
+   "N27",
+   "N28"
+  ],
+  "direct_unresolved_premises_of_sink": [
+   "N17",
+   "N20",
+   "N23",
+   "N24",
+   "N25",
+   "N26",
+   "N27",
+   "N28"
+  ]
+ },
+ "link_to_session54_P1_graph": {
+  "S54 node 6 (u(1) ray) / 9 (OP20 sign)": "N22/N25: unchanged (scope extended)",
+  "S54 node 5 (weak factor)": "N24: unchanged",
+  "S54 node 14/15 (Higgs)": "N26: unchanged",
+  "S54 node 16/27 (generations / family index)": "N20: extended (native |index| = 1)",
+  "S54 node 19 (slice size N)": "N28: unchanged",
+  "S54 node 24 (radion)": "N27: different scope (curved fibre with flux)",
+  "S54 node 20 (RVM/KK matching)": "N9/N10: closed-geometry background (conditional)",
+  "S54 node 13 (BRST/BV)": "not addressed"
+ },
+ "conclusion": "no S54 P1 bottleneck node is resolved by HSP; the P1 status remains OPEN with SM NOT_DERIVED (0/36)"
+}

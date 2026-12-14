@@ -1,0 +1,219 @@
+{
+ "session": 55,
+ "date": "2026-12-14",
+ "input_head": "10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67",
+ "input_tree": "47cf05f8b0e2b5374bffd2f46c0e2239498d0c19",
+ "parent": "b891e98d4b3adde7bed895475b97310886e87174",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Remote ccdr-derivation-audit HEAD 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67 (tree 47cf05f8b0e2b5374bffd2f46c0e2239498d0c19, parent b891e98d4b3adde7bed895475b97310886e87174; author/committer placeholder \"Your Name <you@example.com>\", message \"upd\", 2026-12-14 10:36:07 +0200, unsigned). Its tree is identical to the tree of the Session54 local commit 43e17a3 (author Academia Co-scientist), including the unchanged root file pax_global_header; only the commit metadata differ. The Session54 statement \"committed locally / not pushed\" is therefore stale as current provenance (historical text kept; no history rewritten). The Session54 tested working tree 95549eb1dc00 is not an object of this repository; by the Session54 source manifest (files_changed_after_test_run) it differs from 43e17a3 only in result records filled after the runs, so the Session54 test results are tied to 10e1b9b by that manifest, not by a re-hash. GitHub for 10e1b9b: 0 statuses, 0 check runs, no .github/workflows: CI_NOT_RUN.",
+ "working_tree": "Session55 committed locally on top of 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (HSP adds no derived ancestor; 16 non-derived ancestors in the HSP graph); P2-P6 OPEN and independent",
+ "gates_passed": "0/36",
+ "next_task": "T1331",
+ "ci": "CI_NOT_RUN",
+ "theme": "Hyperspherical Space Postulate (HSP): exact geometry of S^3(R_c), closed-FLRW dynamics, KK/Dirac/topology on spheres, and their effect on the open P1 blockers",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept",
+ "operations_added": [
+  "hypersphere-embedding-curvature",
+  "hypersphere-flat-limit",
+  "hypersphere-normal-deformation",
+  "sphere-cellular-topology",
+  "closed-flrw-gauss-codazzi",
+  "rvm-closed-curvature",
+  "s3-isometry-algebra",
+  "sphere-fibre-kk-reduction",
+  "sphere-flux-radion-potential",
+  "s3-dirac-spectrum",
+  "hopf-reduction-flux-index",
+  "hypersphere-diagonal-isotropy",
+  "hypersurface-orientation-op20",
+  "hypersphere-higgs-product"
+ ],
+ "operation_count": "3835 -> 3849 (142 builders)",
+ "blockers": [
+  {
+   "id": "B55-1",
+   "previous": "B54-1",
+   "title": "OP11 refit inputs",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "unchanged: covariance matrix, pantheon_plus_sn / planck_growth caches at the recorded SHA256, nanograv_15yr revision and 'resolver v14' missing",
+   "tasks": [
+    "T1329"
+   ],
+   "next": "obtain the cached datasets and covariances"
+  },
+  {
+   "id": "B55-2",
+   "previous": "B54-2",
+   "title": "CDT-DA/O bridge over Q",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "unchanged over Q; a smooth curved bundle forces R (T1324), which voids the obstruction only by the category, not natively",
+   "tasks": [
+    "T1324"
+   ],
+   "next": "a native mechanism producing sqrt 2 / sqrt 3, or a different carrier"
+  },
+  {
+   "id": "B55-3",
+   "previous": "B54-3",
+   "title": "weak selection premise",
+   "status": "CONDITIONAL",
+   "exact_reason": "external isotropy gives the diagonal class in so(4) of space, not in su(2)_s + su(2)_t; premise (b) iff |a0| = |b0|, then a circle (T1325)",
+   "tasks": [
+    "T1325"
+   ],
+   "next": "derive (a) and (b) from CDT gluing dynamics"
+  },
+  {
+   "id": "B55-4",
+   "previous": "B54-4",
+   "title": "hypercharge ray / OP20",
+   "status": "NO_GO (scoped, extended)",
+   "exact_reason": "every product-geometry datum is S-even; Tr(A (x) B) = Tr A Tr B; eta(S^3) = 0; H^1(S^3; Z_2) = 0 (T1323)",
+   "tasks": [
+    "T1323",
+    "T1326"
+   ],
+   "next": "a native S-odd datum (physical ambient orientation coupled to an S-odd operator, or a non-trace invariant)"
+  },
+  {
+   "id": "B55-5",
+   "previous": "B54-5",
+   "title": "Higgs symmetry breaking",
+   "status": "CONDITIONAL / OPEN",
+   "exact_reason": "curvature shifts rho* = f2/f0 - 1/(2R^2) but V(rho) keeps the degenerate vacuum set (T1327)",
+   "tasks": [
+    "T1327"
+   ],
+   "next": "a term breaking the Clifford degeneracy"
+  },
+  {
+   "id": "B55-6",
+   "previous": "B54-6",
+   "title": "generations / flux",
+   "status": "NO_GO (scoped) + OPEN (extended)",
+   "exact_reason": "native Hopf flux c1 = 1 gives |index| = 1; three needs a supplied L(3,1) / degree 3 (T1321)",
+   "tasks": [
+    "T1321"
+   ],
+   "next": "native origin of p = 3"
+  },
+  {
+   "id": "B55-7",
+   "previous": "B54-7",
+   "title": "slice size N",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "R_c is a free scale; N = 2 pi^2 R_c^3/l^3 needs a supplied l (T1329)",
+   "tasks": [
+    "T1329"
+   ],
+   "next": "renormalisation condition fixing a physical slice size"
+  },
+  {
+   "id": "B55-8",
+   "previous": "B54-8",
+   "title": "non-Abelian BV",
+   "status": "PARTIALLY_PROVEN",
+   "exact_reason": "unchanged (not addressed in Session55)",
+   "tasks": [],
+   "next": "jet-level computation"
+  },
+  {
+   "id": "B55-9",
+   "previous": "B54-9",
+   "title": "RVM / fibre dynamics",
+   "status": "OPEN",
+   "exact_reason": "closed-geometry RVM background derived given the form (T1311); no action gives RVM + radion + exchange",
+   "tasks": [
+    "T1311"
+   ],
+   "next": "derive the exchange from the D -> D-1 step"
+  },
+  {
+   "id": "B55-10",
+   "previous": "B54-10",
+   "title": "original Task 8/9 and CFS A-F text",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "unchanged",
+   "tasks": [],
+   "next": "author-provided originals"
+  },
+  {
+   "id": "B55-11",
+   "previous": null,
+   "title": "native HSP action",
+   "status": "OPEN",
+   "exact_reason": "neither CCDR nor the RVM fixes an embedding/extrinsic action or its coefficients (T1310)",
+   "tasks": [
+    "T1310"
+   ],
+   "next": "derive the action from the CDT/CCDR step"
+  },
+  {
+   "id": "B55-12",
+   "previous": null,
+   "title": "consistent truncation and full stability of a curved internal fibre",
+   "status": "OPEN",
+   "exact_reason": "only the radion direction analysed; shape modes and tensor harmonics not computed (T1314, T1318, T1328)",
+   "tasks": [
+    "T1314",
+    "T1318",
+    "T1328"
+   ],
+   "next": "Lichnerowicz spectrum and nonlinear truncation"
+  },
+  {
+   "id": "B55-13",
+   "previous": null,
+   "title": "physical status of the ambient orientation",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "under HSP the embedding is auxiliary; the normal sign is a convention (Beez-Killing) unless an ambient action is supplied (T1305, T1323)",
+   "tasks": [
+    "T1305",
+    "T1323"
+   ],
+   "next": "an ambient action making the orientation physical"
+  },
+  {
+   "id": "B55-14",
+   "previous": null,
+   "title": "flux quantum Q on the internal sphere",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "radion minimum exists only with flux; Q is supplied (T1312, T1328)",
+   "tasks": [
+    "T1312",
+    "T1328"
+   ],
+   "next": "native flux quantisation"
+  },
+  {
+   "id": "B55-15",
+   "previous": null,
+   "title": "lens quotient for three families",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "index 3 requires L(3,1) or degree 3; no native Z_3 action selected (T1321)",
+   "tasks": [
+    "T1321"
+   ],
+   "next": "a native free Z_3 action"
+  },
+  {
+   "id": "B55-16",
+   "previous": null,
+   "title": "P2-P6 curved extensions",
+   "status": "OPEN",
+   "exact_reason": "no curved extension constructed for CST/CFS/Two-Tier paths (T1322)",
+   "tasks": [
+    "T1322"
+   ],
+   "next": "path-specific constructions"
+  }
+ ],
+ "closed_or_changed": [
+  "B54-1..B54-10 renumbered B55-1..B55-10; none closed",
+  "B54-4 -> B55-4: NO_GO scope extended to product geometries (T1323)",
+  "B54-6 -> B55-6: native Hopf flux gives |index| = 1 (T1321); three still supplied",
+  "new: B55-11 (native HSP action), B55-12 (truncation/full stability), B55-13 (ambient orientation), B55-14 (flux quantum), B55-15 (lens quotient), B55-16 (P2-P6 curved extensions)"
+ ]
+}
