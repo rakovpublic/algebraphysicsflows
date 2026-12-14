@@ -617,7 +617,8 @@ public final class CDTChiralCompletion {
      * gamma_1 = -2 (8 alpha + 3), gamma_2 = -3 (12 alpha + 7) / 4, gamma_3 = -(12 alpha + 7) / 3, gamma_4 = -(8 alpha + 3) / 8. Hence D * (-gamma) has the alpha-independent square
      * class 2 (k = 1, 4) or 3 (k = 2, 3), so D and -gamma are never simultaneously rational squares: in the split regime (D a square, the only regime with two rational
      * simple ideals I_+, I_- and a rational chirality label) the class of -gamma is 2 or 3, never 1, so J^2 = gamma (on the carrier) is never -1 times a square and no Q-linear
-     * colour- and J-intertwining isometry with the Dixon J^2 = -1 exists (NO_GO for every alpha > 0 and every type). Conversely -gamma is a square exactly when 8 alpha + 3 in 2 Q^2
+     * colour- and J-intertwining isometry with the Dixon J^2 = -1 exists (NO_GO for every RATIONAL alpha > 0 and every type, base field Q;
+     * Session 54 scope correction: the obstruction is void over R and fails over Q(sqrt 2) (k = 1, 4) resp. Q(sqrt 3) (k = 2, 3), see bridgeScalarFieldAudit54). Conversely -gamma is a square exactly when 8 alpha + 3 in 2 Q^2
      * (k = 1, 4) or 12 alpha + 7 in 3 Q^2 (k = 2, 3); then D is not a square, the ideals are defined only over the native centroid field Q(sqrt D) and the chirality label is
      * exchanged by its Galois automorphism (route A: the only native scalar extension is Q(sqrt D), forced by the centroid, and it exists only where the label is not rational).
      * Input [k, alpha] (alpha > 0). Rows (8 columns):
@@ -701,7 +702,10 @@ public final class CDTChiralCompletion {
      *    part for h has dim < 3), dim of the h-skew part, flag(weak selection stays CONDITIONAL), flag(the h-skew O-linear operators (the antisymmetrised gluing transport e_2) lie in the
      *    diagonal weak algebra), flag(they act non-trivially on both isotypes, so every su(2) inside su(2)_s (+) su(2)_t that contains them is a diagonal graph), 0].
      * Consequence (scoped): the both-isotype premise is equivalent, on M_+, to the weaker premise "the weak algebra contains the native O-linear gluing generator"; that premise is
-     * itself not derived from CDT dynamics, so the weak selection stays CONDITIONAL.
+     * itself not derived from CDT dynamics, so the weak selection stays CONDITIONAL. Session 54 (T1280) precision: the h-skew O-linear direction is ONE generator (a u(1)); it does
+     * not by itself produce a three-dimensional weak algebra. The diagonal graph follows only with two further assumptions that CDT does not supply: (a) the weak algebra is a
+     * three-dimensional simple compact subalgebra of su(2)_s (+) su(2)_t, and (b) it contains the gluing generator; even then the graph is fixed only up to conjugation by the
+     * stabiliser of that generator.
      */
     public static RationalMatrix nativeWeakCovariance(Rational[] in) {
         if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
@@ -877,5 +881,75 @@ public final class CDTChiralCompletion {
         Rational[] r0={R(nf),R(distinct),R(blocks),fl(single),R(ang),R(ph),ZERO,fl(ph==0)};
         Rational[] r1={fl(nf==1),fl(single),ZERO,ZERO,ZERO,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    // ============================================================================================ Session 54 (T1271-T1300): consistency audit
+    /** x in Q* is a square in K = Q(sqrt d) (d squarefree; d = 1 means K = Q) iff its square class is 1 or d. */
+    static boolean squareInQuadraticField54(Rational x,java.math.BigInteger d) { java.math.BigInteger c=mathematics.numbers.MultiQuadraticNumber.squareClass(x); return c.equals(java.math.BigInteger.ONE)||c.equals(d); }
+    /**
+     * T1277 (Session 54; P1). Scalar-field and parameter-domain audit of the T1245 / T1246 bridge NO_GO. Corrected quantifiers: the parameter is alpha in Q_{>0} (the carrier is
+     * built over Q from a rational alpha; square classes are defined in Q* / Q*^2 and are NOT defined for an arbitrary real alpha); the closed forms are polynomial identities in alpha
+     * and D_1 (-gamma_1) = 2 ((8 alpha + 3) / 4)^2, D_4 (-gamma_4) = 2 ((8 alpha + 3) / 16)^2, D_2 (-gamma_2) = 3 ((12 alpha + 7) / 8)^2, D_3 (-gamma_3) = 3 ((12 alpha + 7) / 12)^2
+     * for every rational alpha with 8 alpha + 3 != 0 (resp. 12 alpha + 7 != 0).
+     * Over an extension K the statement changes: a rational x is a square in K = Q(sqrt d) iff class(x) is 1 or d, so the rational J-bridge and a K-rational chirality label coexist
+     * over K iff d = class(D (-gamma)) = 2 (k = 1, 4) or 3 (k = 2, 3) (witness alpha = 3/4: D a square, -gamma in c Q*^2). Over R both D > 0 and -gamma > 0 are squares for every
+     * alpha > 0, so the obstruction is void over R. The NO_GO is therefore scoped to K = Q (and to every quadratic field except Q(sqrt 2) resp. Q(sqrt 3)), not to all fields.
+     * Input [k, alpha, d] (k = 1..4, alpha > 0 rational, d a squarefree integer, d = 1 for Q). Rows (8 columns):
+     * 0: [k, alpha, d, D (simplex), -gamma (simplex), class(D), class(-gamma), class(D (-gamma))];
+     * 1: [flag(D square in K), flag(-gamma square in K), flag(both squares in K: J-bridge and K-rational chirality coexist), flag(obstruction persists over K), flag(d = class(D (-gamma)):
+     *    the unique quadratic field where coexistence is possible), flag(D > 0 and -gamma > 0: obstruction void over R), flag(closed forms equal the simplex values), flag(d squarefree)];
+     * 2: [witness alpha_w = 3/4, flag(at alpha_w D is a rational square and -gamma has class c, recomputed from the simplex), #squarefree d with |d| <= 30 (d != 0) for which the obstruction
+     *    fails at alpha_w, the only such d, lower end of the rational domain where the closed forms stay positive (-3/8 or -7/12), 0, 0, 0].
+     */
+    public static RationalMatrix bridgeScalarFieldAudit54(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [k, alpha, d]"); int k=CDTGluedCarrier.intOf(in[0]); if(k<1||k>4) throw MathFailure.invalid("Causal type k in 1..4");
+        Rational a=in[1]; if(a.signum()<=0) throw MathFailure.invalid("alpha > 0 (rational)"); if(!in[2].denominator().equals(java.math.BigInteger.ONE)||in[2].signum()==0) throw MathFailure.invalid("d must be a nonzero integer");
+        java.math.BigInteger d=in[2].numerator(); boolean sqf=mathematics.numbers.MultiQuadraticNumber.squareClass(Rational.of(d)).equals(d); if(!sqf) throw MathFailure.invalid("d must be squarefree");
+        CDTSolderedCarrier.Carrier c=CDTSolderedCarrier.build(CDTSolderedCarrier.simplex(k)[1],new int[]{0,1,2,3,4},a,null);
+        Rational D=c.D, mg=c.gamma.negate(); java.math.BigInteger cD=mathematics.numbers.MultiQuadraticNumber.squareClass(D), cg=mathematics.numbers.MultiQuadraticNumber.squareClass(mg), cp=mathematics.numbers.MultiQuadraticNumber.squareClass(D.multiply(mg));
+        boolean dS=squareInQuadraticField54(D,d), gS=squareInQuadraticField54(mg,d);
+        Rational[] r0={R(k),a,Rational.of(d),D,mg,Rational.of(cD),Rational.of(cg),Rational.of(cp)};
+        Rational[] r1={fl(dS),fl(gS),fl(dS&&gS),fl(!(dS&&gS)),fl(d.equals(cp)),fl(D.signum()>0&&mg.signum()>0),fl(D.equals(detClosedForm53(k,a))&&c.gamma.equals(gammaClosedForm53(k,a))),fl(sqf)};
+        Rational aw=Rational.of(3,4); CDTSolderedCarrier.Carrier w=CDTSolderedCarrier.build(CDTSolderedCarrier.simplex(k)[1],new int[]{0,1,2,3,4},aw,null);
+        java.math.BigInteger cw=mathematics.numbers.MultiQuadraticNumber.squareClass(w.gamma.negate()); boolean wok=CDTSolderedCarrier.isSquare(w.D)&&cw.equals(cp);
+        int fails=0; java.math.BigInteger only=java.math.BigInteger.ZERO;
+        for(int t=-30;t<=30;t++) { if(t==0) continue; java.math.BigInteger e=java.math.BigInteger.valueOf(t); if(!mathematics.numbers.MultiQuadraticNumber.squareClass(Rational.of(e)).equals(e)) continue;
+            if(squareInQuadraticField54(w.D,e)&&squareInQuadraticField54(w.gamma.negate(),e)) { fails++; if(t!=1) only=e; } }
+        Rational lower=(k==1||k==4)?Rational.of(-3,8):Rational.of(-7,12);
+        Rational[] r2={aw,fl(wok),R(fails),Rational.of(only),lower,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    /**
+     * T1284 (Session 54; P1). All-orders theorem behind OP20. The gluing swap S satisfies, exactly: S^2 = 1, S commutes with Gamma, D0, J, Y(BL) and every colour generator, maps the
+     * weak span and the fluctuation span to themselves, preserves the invariant form (S^T h S = h) and anticommutes with Y(T3R). Hence for every word w in {Gamma, D0, J, Y(T3R)} of ANY
+     * length with an odd number of Y(T3R) letters, Tr w = Tr (S w S^-1) = -Tr w = 0, and, more generally, every real function of the native data that is invariant under simultaneous
+     * conjugation takes equal values on the rays (p, q) and (-p, q). The Session 53 search (155 words of length <= 4) is therefore a special case and its length restriction is not
+     * essential; no conjugation-invariant native datum of any order distinguishes the two Majorana rays. Only a datum NOT preserved by S (an orientation of the gluing, a non-native
+     * holonomy) can, and none is native. The word census is recomputed explicitly up to length 6 as a check. Input [face, alpha]. Rows (8 columns):
+     * 0: [flag(S^2 = 1), flag(S Gamma = Gamma S), flag(S D0 = D0 S), flag(S J = J S), flag(S Y(T3R) = -Y(T3R) S), flag(S Y(BL) = Y(BL) S), flag(S commutes with every colour generator),
+     *    flag(S weak S^-1 in span(weak))];
+     * 1: [flag(S fluctuations S^-1 in span(fluctuations)), flag(S^T h S = h), #odd words of length <= 4 (155), #odd words of length <= 6, #of them with non-zero trace,
+     *    flag(theorem: every odd word of every length has zero trace), flag(no conjugation-invariant native selector of any order separates (p, q) from (-p, q)), 0].
+     */
+    public static RationalMatrix orientationOddInvariantTheorem54(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n; Op S=c.S, I=Op.identity(n);
+        Op T=charge(c,rayVector(ONE,ZERO)), BL=charge(c,rayVector(ZERO,ONE));
+        boolean s2=S.multiply(S).equals(I), sg=S.commutesWith(f.gamma), sd=S.commutesWith(f.d0), sj=S.commutesWith(f.J), st=S.multiply(T).add(T.multiply(S)).isZero(), sb=S.commutesWith(BL);
+        boolean sc=true; for(Op x:f.col) sc&=S.commutesWith(x);
+        int dw=SparseOperatorAlgebra.spanDimension(f.weak); boolean sw=true; for(Op w:f.weak) { List<Op> t=new ArrayList<>(f.weak); t.add(S.multiply(w).multiply(S)); sw&=SparseOperatorAlgebra.spanDimension(t)==dw; }
+        int df=SparseOperatorAlgebra.spanDimension(c.fb); boolean sf=true; for(Op x:c.fb) { List<Op> t=new ArrayList<>(c.fb); t.add(S.multiply(x).multiply(S)); sf&=SparseOperatorAlgebra.spanDimension(t)==df; }
+        RationalMatrix h=invariantForm(c).dense(), Sd=S.dense(); boolean sh=Sd.transpose().multiply(h).multiply(Sd).equals(h);
+        Op[] L={f.gamma,f.d0,f.J,T}; int[] cnt=new int[2]; int[] nz=new int[1];
+        oddWords54(L,I,0,0,6,cnt,nz);
+        boolean thm=s2&&st&&sg&&sd&&sj; boolean sel=thm&&sb&&sc&&sw&&sf&&sh;
+        Rational[] r0={fl(s2),fl(sg),fl(sd),fl(sj),fl(st),fl(sb),fl(sc),fl(sw)};
+        Rational[] r1={fl(sf),fl(sh),R(cnt[0]),R(cnt[1]),R(nz[0]),fl(thm&&nz[0]==0),fl(sel),ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    /** Depth-first enumeration of words in L (prefix products shared); counts words with an odd number of letters L[3] (length <= 4 in cnt[0], <= max in cnt[1]) and non-zero traces. */
+    static void oddWords54(Op[] L,Op prefix,int len,int tCount,int max,int[] cnt,int[] nz) {
+        if(len>0&&tCount%2==1) { if(len<=4) cnt[0]++; cnt[1]++; if(prefix.trace().signum()!=0) nz[0]++; }
+        if(len==max) return;
+        for(int a=0;a<L.length;a++) oddWords54(L,prefix.multiply(L[a]),len+1,tCount+(a==3?1:0),max,cnt,nz);
     }
 }

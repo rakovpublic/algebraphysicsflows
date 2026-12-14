@@ -197,3 +197,7 @@ These 28 new test methods are identity/negative/integration tests, not merely co
 - Evidence (not proof, P1): float sign-function Newton and SU(2)/real-fibre causal-set determinant census (no sign change, N ≤ 5).
 - Errata recorded: Pfaffian lift N ≤ 25 (was "N ≤ 40"); Var μ_f = 9/20; T216.1(iv) false → T216.1′.
 - Full verification on the final tree: `TASK242_PLUS_VERIFICATION_SUMMARY.json` (Maven 1 636 / 0 failures; Python 289 OK).
+
+## Session 54 (T1271–T1300, input b891e98)
+
+Canonical registry: `docs/audit/TASK1271_PLUS_RESULT_REGISTRY.json`. Verification: Maven (chunked, see verification summary): 2133 tests in 287 suites, 0 failures, 0 errors, 0 skipped, all 24 chunks BUILD SUCCESS (2026-12-14T07:02:15Z to 2026-12-14T07:41:25Z, wall 39:10); Python (per-module unittest discover, 3 parallel): 634 tests in 62/62 modules OK, 0 skipped; targeted Task1271PlusSession54Test 7/7, independent controls 20/20; catalogue 3835 ops / 142 builders, coverage, reference fixtures (104) and continuation probe (63) checks pass; tested working tree 95549eb1dc00; CI_NOT_RUN.

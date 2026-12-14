@@ -1,0 +1,115 @@
+{
+ "session": 54,
+ "date": "2026-12-14",
+ "input_head": "b891e98d4b3adde7bed895475b97310886e87174",
+ "input_tree": "0ca0633bd70518588bd2b57529d05b055343ce72",
+ "parent": "4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Remote ccdr-derivation-audit HEAD b891e98d4b3adde7bed895475b97310886e87174 (tree 0ca0633bd70518588bd2b57529d05b055343ce72, parent 4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a; author/committer placeholder \"Your Name <you@example.com>\", message \"upd\", 2026-12-14 07:28:20 +0200, unsigned). Its tree equals the Session53 local commit 50fc48780288e11644bb88f6ed73b202be9ad56a (tree 9422e9b49baaf67eed2bd5a4bea7562b18ee4e47, author Academia Co-scientist) plus one root file pax_global_header (content \"52 comment=087dd0b274bc9407ba5b8cf320e23cbb47fb2e9a\": stale git-archive metadata of the Session46 commit); it is the only difference. The Session53 statement \"committed locally / not pushed\" is therefore stale as current provenance (historical text kept, no history rewritten). The Session53 Maven/Python runs were executed on the working tree that was then committed as 50fc487 by the packaging script; the tested tree is thus tied to 50fc487 by procedure (package script order), not by a recorded tree hash taken during the run. GitHub for b891e98: combined status pending with 0 statuses, 0 check runs, 0 workflow runs, no .github/workflows: CI_NOT_RUN.",
+ "working_tree": "Session54 committed locally on top of b891e98d4b3adde7bed895475b97310886e87174 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (22 unresolved ancestors, bottleneck cut 6); P2-P6 OPEN and independent",
+ "gates_passed": "0/36",
+ "next_task": "T1301",
+ "ci": "CI_NOT_RUN",
+ "theme": "mathematical revision, consistency and independent verification of the P1 record through Session53",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept",
+ "operations_added": [
+  "historical-span-semantics",
+  "bridge-scalar-field-audit",
+  "orientation-odd-invariant-theorem",
+  "p1-higgs-full-fluctuation-form",
+  "p1-derivation-graph-54"
+ ],
+ "operation_count": "3830 -> 3835 (142 builders)",
+ "falsifications": [
+  {
+   "id": "F54-1",
+   "origin": "T1268",
+   "claim": "Higgs potential along Phi = sum Phi_i; 'symmetry breaking iff f2 > f0'",
+   "finding": "the ray is not self-adjoint for the invariant form; on the full self-adjoint space V = V(rho) with a degenerate vacuum containing the unbroken point",
+   "action": "WITHDRAWN",
+   "registry": "R54-T1295"
+  },
+  {
+   "id": "F54-2",
+   "origin": "T1242/T1270",
+   "claim": "every DAG status recomputed from operations",
+   "finding": "13 of 29 computed, 16 constants; node 8 merged derived and conditional statements",
+   "action": "CORRECTED",
+   "registry": "R54-T1298"
+  },
+  {
+   "id": "F54-3",
+   "origin": "T1245/T1246",
+   "claim": "rational bridge NO_GO 'for every alpha > 0'",
+   "finding": "valid for alpha in Q_{>0} over Q (and Q(sqrt d), d != 2 resp. 3); fails over Q(sqrt 2)/Q(sqrt 3); square classes undefined for real alpha",
+   "action": "SCOPE CORRECTED",
+   "registry": "R54-T1277"
+  },
+  {
+   "id": "F54-4",
+   "origin": "Session52-53 class doc",
+   "claim": "DixonMinimalLeftIdeal: 'sixteen charge eigenstates inside the principal left ideal'",
+   "finding": "H16 lies in A e (not a left ideal) and is not itself a left ideal; charges are supplied labels",
+   "action": "CORRECTED",
+   "registry": "R54-T1276"
+  },
+  {
+   "id": "F54-5",
+   "origin": "T1267",
+   "claim": "independent anomaly control",
+   "finding": "used the copied Session53 block table; replaced by an operator-level recomputation",
+   "action": "DOWNGRADED/REPLACED",
+   "registry": "R54-T1283"
+  },
+  {
+   "id": "F54-6",
+   "origin": "T1259",
+   "claim": "exact equivariant-index control",
+   "finding": "Python used floating complex characters; replaced by exact cyclotomic arithmetic",
+   "action": "CORRECTED",
+   "registry": "R54-T1290"
+  },
+  {
+   "id": "F54-7",
+   "origin": "T1270 control",
+   "claim": "independent DAG control",
+   "finding": "Python used a hard-coded status vector; now reads the canonical JSON record",
+   "action": "REPLACED",
+   "registry": "R54-T1298"
+  },
+  {
+   "id": "F54-8",
+   "origin": "T1265",
+   "claim": "4c23fdd absent from every reachable commit and from the GitHub API",
+   "finding": "the commit exists in rakovpublic/CCDR_claude_test; 422 was for a short hash on another repository",
+   "action": "FALSIFIED",
+   "registry": "R54-T1297"
+  },
+  {
+   "id": "F54-9",
+   "origin": "T1269",
+   "claim": "9 remaining parameters (as computed output)",
+   "finding": "declared constant; Session53 did not enumerate them",
+   "action": "PROVENANCE CORRECTED",
+   "registry": "R54-T1296"
+  },
+  {
+   "id": "F54-10",
+   "origin": "T1251",
+   "claim": "OP20 BLOCKED (155 words searched)",
+   "finding": "an all-orders theorem shows every S-odd native trace vanishes: NO_GO scoped",
+   "action": "UPGRADED",
+   "registry": "R54-T1284"
+  },
+  {
+   "id": "F54-11",
+   "origin": "S53 report",
+   "claim": "Session53 committed locally / not pushed",
+   "finding": "on the remote as b891e98 (+ pax_global_header)",
+   "action": "STALE",
+   "registry": "R54-T1271"
+  }
+ ]
+}

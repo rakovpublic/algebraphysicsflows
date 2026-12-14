@@ -1,0 +1,62 @@
+{
+ "session": 54,
+ "input_head": "b891e98d4b3adde7bed895475b97310886e87174",
+ "tested_working_tree": "95549eb1dc007d65f55f0c44e601990639f1e6c0",
+ "environment": {
+  "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly",
+  "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+  "python": "Python 3.14.4 (sympy 1.14.0)",
+  "commands": [
+   "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+   "OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p \"test_*.py\""
+  ]
+ },
+ "baseline": {
+  "head": "b891e98d4b3adde7bed895475b97310886e87174",
+  "maven": {
+   "suites": 286,
+   "tests": 2126,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "complete": true
+  },
+  "python": {
+   "modules": 61,
+   "modules_ok": 61,
+   "tests": 614
+  }
+ },
+ "final": {
+  "maven": {
+   "suites": 287,
+   "tests": 2133,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean test-compile, then 24 resumable chunks of 12 test classes: mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g -DforkCount=2 -DreuseForks=true -Dtest=<classes> -Dsurefire.failIfNoSpecifiedTests=false verify (scripts mvn_chunks.sh)",
+   "chunks": 24,
+   "chunks_build_success": 24,
+   "start": "2026-12-14T07:02:15Z",
+   "end": "2026-12-14T07:41:25Z",
+   "reason": "The single uninterrupted 'mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify' could not complete: the sandbox restarted at about 06:01, 06:34, 06:52 and 07:01 UTC, killing the baseline run (70 suites, 0 failures), a first final run (60 suites, 0 failures) and a forkCount=3 final run (89 suites, 0 failures). The authoritative result is therefore the chunked run: same pom, same tests (all 287 test classes matched by the surefire default includes), same -Xmx2g; clean test-compile once, then verify per chunk; every chunk BUILD SUCCESS; union of surefire XML reports."
+  },
+  "python": {
+   "modules": 62,
+   "modules_ok": 62,
+   "tests": 634,
+   "start": "2026-12-14T07:02:15Z"
+  },
+  "targeted": {
+   "Task1271PlusSession54Test": "7/7",
+   "test_task1271_plus_independent": "20/20"
+  },
+  "checks": "sync_native_catalog.py --check (3835 ops / 142 builders), coverage.py --check, generate_reference_fixtures.py --check (104), continuation_native_probe.py --check (63), git diff --check"
+ },
+ "ci": {
+  "status": "CI_NOT_RUN",
+  "reason": "no .github/workflows; GitHub check-runs 0, statuses 0, workflow runs 0 for b891e98"
+ },
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36"
+}

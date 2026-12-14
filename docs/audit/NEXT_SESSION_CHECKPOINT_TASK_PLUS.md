@@ -1,4 +1,30 @@
-# Next session checkpoint — CURRENT after Session53 (resume T1271)
+# Next session checkpoint — CURRENT after Session54 (resume T1301)
+
+## Session54 resume point
+
+Remote ccdr-derivation-audit HEAD b891e98d4b3adde7bed895475b97310886e87174 (tree 0ca0633bd70518588bd2b57529d05b055343ce72, parent 4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a; author/committer placeholder "Your Name <you@example.com>", message "upd", 2026-12-14 07:28:20 +0200, unsigned). Its tree equals the Session53 local commit 50fc48780288e11644bb88f6ed73b202be9ad56a (tree 9422e9b49baaf67eed2bd5a4bea7562b18ee4e47, author Academia Co-scientist) plus one root file pax_global_header (content "52 comment=087dd0b274bc9407ba5b8cf320e23cbb47fb2e9a": stale git-archive metadata of the Session46 commit); it is the only difference. The Session53 statement "committed locally / not pushed" is therefore stale as current provenance (historical text kept, no history rewritten). The Session53 Maven/Python runs were executed on the working tree that was then committed as 50fc487 by the packaging script; the tested tree is thus tied to 50fc487 by procedure (package script order), not by a recorded tree hash taken during the run. GitHub for b891e98: combined status pending with 0 statuses, 0 check runs, 0 workflow runs, no .github/workflows: CI_NOT_RUN.
+
+**SM NOT_DERIVED; P1 OPEN (22 unresolved ancestors of the 4D action, bottleneck cut 6); P2–P6 OPEN; 0/36.** Theme: mathematical revision and independent verification of the P1 record. T1295: Session53 Higgs ray not self-adjoint; on the full 4-dim self-adjoint fluctuation space D² = ρ·1, V = 32(−f2ρ + f0ρ²/2), bounded below, vacuum ellipsoid contains the unbroken point — 'breaking iff f2 > f0' WITHDRAWN. T1284: all-orders S-symmetry theorem: every S-odd native trace vanishes; OP20 NO_GO (scoped). T1277: bridge NO_GO only for α ∈ Q_{>0} over Q (fails over Q(√2)/Q(√3), void over R). T1275/T1276: W_p/W_+ independently rebuilt; historical 16-span = selected-operator-invariant subspace of A e, not a left ideal. T1278 intersection confirmed on random exact cases. T1283: anomaly control replaced by operator-level recomputation (455 + gravitational = 0). T1290: index control exact. T1297: commit 4c23fdd found in rakovpublic/CCDR_claude_test; OP11 refit still BLOCKED (covariance, caches). T1298: P1 DAG audited (node 8 split, node 29 Pythagorean H, 17 computed / 13 declared statuses, conjunctive semantics).
+
+**Verification:** Maven (chunked, see verification summary): 2133 tests in 287 suites, 0 failures, 0 errors, 0 skipped, all 24 chunks BUILD SUCCESS (2026-12-14T07:02:15Z to 2026-12-14T07:41:25Z, wall 39:10); Python (per-module unittest discover, 3 parallel): 634 tests in 62/62 modules OK, 0 skipped; targeted Task1271PlusSession54Test 7/7, independent controls 20/20; catalogue 3835 ops / 142 builders, coverage, reference fixtures (104) and continuation probe (63) checks pass; tested working tree 95549eb1dc00; CI_NOT_RUN.
+
+**Next T1301:** forward work on one unresolved ancestor with the corrected scopes: a non-S-invariant native datum (B54-4); a mechanism breaking the Higgs Clifford degeneracy (B54-5); native flux quantum (B54-6); renormalisation condition for N (B54-7); weak premise (a)+(b) from CDT gluing (B54-3); jet-level non-Abelian BV (B54-8); RVM fibre dynamics (B54-9). OP11 refit inputs BLOCKED (B54-1).
+
+## Exact next calculations
+
+1. B54-4: a native datum not invariant under S (the theorem `orientation-odd-invariant-theorem` excludes every S-invariant trace).
+2. B54-5: break the Clifford degeneracy of `p1-higgs-full-fluctuation-form` (non-anticommuting fluctuations, higher moments).
+3. B54-6: native flux quantum (`equivariant-family-index` with M).
+4. B54-7: renormalisation condition for N (`cdt2d-slice-ensemble`).
+5. B54-3: weak premise (a)+(b) (`native-weak-covariance`).
+6. B54-8/B54-9: jet-level BV; RVM fibre action.
+7. Re-run `p1-derivation-graph-54` and update `docs/audit/TASK1271_PLUS_CROSS_SESSION_DEPENDENCY_GRAPH.json` (declared statuses are cross-checked by JUnit).
+
+New registrations go in a further companion class (pattern `CCDRFinitePathSession54Operations`).
+
+Commands: `/tmp/ccdr-java-toolchain/maven/bin/mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify` (JAVA_HOME=/tmp/ccdr-java-toolchain/jdk); `OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p "test_*.py"`.
+
+# Next session checkpoint — (historical) after Session53 (resume T1271)
 
 ## Session53 resume point
 

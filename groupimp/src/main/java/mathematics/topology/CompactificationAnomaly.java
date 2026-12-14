@@ -411,6 +411,8 @@ public final class CompactificationAnomaly {
      * function has positive moments) the potential along the ray is V(t) = -f_2 P(t) + f_0 Q(t) / 2. Input [face, alpha, f2, f0] (f2, f0 > 0). Rows (8 columns):
      * 0: [flag(Phi Gamma-odd), flag(Phi commutes with colour and J), dim of the fluctuation space, P_0, P_1, P_2, flag(P_2 > 0), flag(weak covariance: [w, Phi] in span(fluctuations) + span [w, D0])];
      * 1: [Q_0, Q_1, Q_2, Q_3, Q_4, flag(Q_4 > 0: bounded below along the ray), V_2 = -f_2 P_2 + f_0 Q_2 / 2, flag(V_1 = -f_2 P_1 + f_0 Q_1 / 2 = 0: D0 is a critical point along the ray)].
+     * Session 54 audit (T1295): the ray Phi = sum Phi_i is NOT self-adjoint for the invariant form of the carrier, so this is not a physical Higgs direction and the conclusion
+     * "breaking iff f_2 > f_0" is withdrawn; the complete admissible field space is treated in {@link #p1HiggsFullFluctuationForm54}. Kept unchanged for reproducibility.
      */
     public static RationalMatrix p1HiggsSpectralPotential(Rational[] in) {
         if(in.length!=4) throw MathFailure.invalid("Supply [face, alpha, f2, f0]"); if(in[2].signum()<=0||in[3].signum()<=0) throw MathFailure.invalid("f2, f0 > 0 (moments of a positive cut-off)");
@@ -438,6 +440,8 @@ public final class CompactificationAnomaly {
      * I_Y(p, q) = sum_b (rank_b / 2) y_b^2 and b_Y = 2/3 I_Y + 1/3 * 2 p^2 (Higgs charge |p|), with coefficients of p^2, p q, q^2. Input [face, alpha]. Rows (8 columns):
      * 0: [N_colour, N_weak, I_3, I_2, flag(I_3 = I_2: g_3 = g_2 at the cutoff), b_3, b_2, #remaining supplied/conditional parameters];
      * 1: [I_Y coefficients of p^2, p q, q^2, b_Y coefficients of p^2, p q, q^2, flag(abelian normalisation depends on the unselected ray), flag(one-family spectrum: not the SM running)].
+     * Session 54 audit (T1296): the parameter count 9 (row 0, column 7) and the one-family flag (row 1, column 7) are DECLARED constants, not computed; Session 53 did not
+     * enumerate the nine parameters (see docs/audit/TASK1271_PLUS_RESULT_REGISTRY.json, R54-T1296, for the identifiable supplied inputs). g_3 = g_2 also presupposes the conditional weak selection (T1248) and the product spectral action (H).
      */
     public static RationalMatrix p1GaugeCouplingFlow(Rational[] in) {
         if(in.length!=2) throw MathFailure.invalid("Supply [face, alpha]");
@@ -471,6 +475,9 @@ public final class CompactificationAnomaly {
      * Rows: 0: [#nodes, #edges, flag(acyclic), longest chain, #derived, #conditional, #supplied, #falsified/no-go]; 1: [#blocked/open, cut size, flag(P1 complete), flag(SM NOT_DERIVED),
      * flag(the 4D action node is closed: it and every ancestor derived), 0, 0, 0]; 2..: per node [node, status, in-degree, out-degree, flag(on the cut), flag(closed: node and every
      * ancestor derived), 0, 0].
+     * Session 54 audit (T1298): contrary to the sentence above, only 13 of the 29 statuses are computed from operations (16 are constants); Node 8 merges the
+     * derived generalized identity with the conditional Pythagorean identity H that the edge 8 -> 14 actually uses. Both points are corrected in {@link #p1DerivationGraph54}, which
+     * supersedes this graph; this method is kept unchanged for reproducibility of the Session 53 record.
      */
     public static RationalMatrix p1DerivationGraph53(Rational[] in) {
         if(in.length!=2) throw MathFailure.invalid("Supply [face, alpha]"); Rational face=in[0], alpha=in[1];
@@ -515,6 +522,158 @@ public final class CompactificationAnomaly {
         rows.add(new Rational[]{R(N),R(P1_EDGES_53.length),fl(acyclic),R(lc),R(cnt[0]),R(cnt[1]),R(cnt[2]),R(cnt[3])});
         rows.add(new Rational[]{R(cnt[4]),R(flow),fl(flow==0),fl(flow>0),fl(closed[sink]),ZERO,ZERO,ZERO});
         for(int v=0;v<N;v++) rows.add(new Rational[]{R(v),R(st[v]),R(indeg[v]),R(outdeg[v]),fl(reach[2*v]&&!reach[2*v+1]),fl(closed[v]),ZERO,ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    // ============================================================================================ Session 54 (T1271-T1300): consistency audit
+    /**
+     * T1283 / T1295 / T1298 (Session 54; P1). Plain-text dump of the native four-copy carrier operators at [face, alpha] for the independent Python controls
+     * (tools/task1271_plus_controls.py). Only operators are written (colour, weak, J, Gamma, D0, swap S, the two charge-plane basis operators Y(T3R), Y(BL), the eight inner
+     * fluctuations and the invariant form h); block projectors, block tables and Java invariants are deliberately NOT written, so the controls must recompute the isotypes,
+     * chirality, charges, anomaly tensors and Higgs forms themselves. Format: "name rows cols" followed by the rows (exact rationals). The JUnit suite asserts that the committed
+     * resource equals this text, so the fixture cannot silently go stale.
+     */
+    public static String p1OperatorFixture54(int face,Rational alpha) {
+        Ctx c=CDTChiralCompletion.ctx(face,alpha); CDTGluedCarrier.Four f=c.f; StringBuilder sb=new StringBuilder();
+        sb.append("# Session 54 control fixture (T1283/T1295/T1298): native four-copy carrier operators at face ").append(face).append(", alpha ").append(alpha)
+          .append("; operators only (no block tables), regenerated by CompactificationAnomaly.p1OperatorFixture54\n");
+        Map<String,Op> m=new LinkedHashMap<>();
+        for(int k=0;k<f.col.size();k++) m.put("col"+k,f.col.get(k));
+        for(int k=0;k<f.weak.size();k++) m.put("weak"+k,f.weak.get(k));
+        m.put("J",f.J); m.put("gamma",f.gamma); m.put("d0",f.d0); m.put("S",c.S);
+        m.put("yT3R",CDTChiralCompletion.charge(c,CDTChiralCompletion.rayVector(ONE,ZERO))); m.put("yBL",CDTChiralCompletion.charge(c,CDTChiralCompletion.rayVector(ZERO,ONE)));
+        for(int k=0;k<c.fb.size();k++) m.put("fb"+k,c.fb.get(k));
+        m.put("h",CDTChiralCompletion.invariantForm(c));
+        for(Map.Entry<String,Op> e:m.entrySet()) { RationalMatrix d=e.getValue().dense(); sb.append(e.getKey()).append(' ').append(d.rows()).append(' ').append(d.columns()).append('\n');
+            for(int i=0;i<d.rows();i++) { for(int j=0;j<d.columns();j++) { if(j>0) sb.append(' '); sb.append(d.get(i,j)); } sb.append('\n'); } }
+        return sb.toString();
+    }
+    /** Rational positive-definiteness by leading principal minors (exact). */
+    static boolean positiveDefinite54(RationalMatrix h) { int d=h.rows(); for(int m=1;m<=d;m++) { Rational[][] s=new Rational[m][m]; for(int i=0;i<m;i++) for(int j=0;j<m;j++) s[i][j]=h.get(i,j); if(new RationalMatrix(s).determinant().signum()<=0) return false; } return true; }
+    /** Basis (coefficient vectors over the given operators) of the real subspace of span(ops) whose elements X satisfy h X = X^T h. */
+    static List<RationalVector> selfAdjointCoefficients54(List<Op> ops,RationalMatrix h) {
+        int n=h.rows(), k=ops.size(); Rational[][] m=new Rational[n*n][k];
+        for(int t=0;t<k;t++) { RationalMatrix X=ops.get(t).dense(), d=h.multiply(X).subtract(X.transpose().multiply(h)); for(int i=0;i<n;i++) for(int j=0;j<n;j++) m[i*n+j][t]=d.get(i,j); }
+        return new RationalMatrix(m).nullspace();
+    }
+    static Op combination54(List<Op> ops,RationalVector v,int n) { Op x=new Op(n); for(int t=0;t<ops.size();t++) if(v.get(t).signum()!=0) x=x.add(ops.get(t).scale(v.get(t))); return x; }
+    /** c with X = c 1, or null. */
+    static Rational scalarOf54(Op X,int n) { Rational c=X.get(0,0); return X.equals(Op.identity(n).scale(c))?c:null; }
+    /**
+     * T1295 (Session 54; P1). The spectral Higgs potential on the COMPLETE fluctuation space, replacing the Session 53 single-ray computation (T1268). The 8 basis elements
+     * Phi_i of span{a [D0, b]} are not self-adjoint for the invariant form h of the carrier (h X = X^T h fails for every Phi_i), and the Session 53 ray Phi = sum Phi_i is not
+     * self-adjoint either, so Tr (D0 + t Phi)^2 on that ray is not a norm and the ray is not an admissible (self-adjoint) Higgs field. The admissible field space is the real
+     * h-self-adjoint subspace F_sa of span(Phi_i). It contains D0 itself (the rescaling mode) and the Tr-orthogonal Higgs subspace F_H. Exact Clifford certificate: D0^2 = c_0 1,
+     * H_k^2 = c_k 1 and all of D0, H_1, H_2, ... pairwise anticommute, hence for every D = (1 + s) D0 + sum y_k H_k in D0 + F_sa one has D^2 = rho 1 with
+     * rho = (1 + s)^2 c_0 + sum y_k^2 c_k, and the spectral potential V = -f_2 Tr D^2 + (f_0 / 2) Tr D^4 = n (-f_2 rho + f_0 rho^2 / 2) depends on rho only. Consequences on the
+     * whole admissible space (not one ray): V is bounded below (V >= -n f_2^2 / (2 f_0)); the minimum set is the ellipsoid rho = f_2 / f_0 of dimension dim F_sa - 1, which
+     * contains the unbroken point y = 0 (pure rescaling of D0); hence the potential does NOT select electroweak symmetry breaking (the Session 53 statement "breaking iff f_2 > f_0"
+     * only says that the normalisation D0^2 = 1 is not at the minimum, which the rescaling mode s cures without breaking anything). Input [face, alpha, f2, f0] (f2, f0 > 0,
+     * supplied spectral moments). Rows (8 columns):
+     * 0: [dim span(Phi_i), dim F_sa, flag(Session 53 ray sum Phi_i is h-self-adjoint), flag(D0 in F_sa), dim F_H, flag(h positive definite), flag(Tr Phi^2 takes a negative value on
+     *    span(Phi_i): not a norm there), #basis elements Phi_i with Tr(D0 Phi_i) != 0 (linear terms in the 8-dim span)];
+     * 1: [flag(Clifford certificate: squares scalar and pairwise anticommuting), c_0, c_1, c_2, c_3 (0 when F_H is smaller), flag(D^2 = rho 1 verified at a test point), rho_* = f_2 / f_0,
+     *    V_min = -n f_2^2 / (2 f_0)];
+     * 2: [flag(V on D0 + F_sa depends on rho only), flag(bounded below on the whole admissible space), dimension of the minimum set, flag(minimum set contains the unbroken point y = 0),
+     *    flag(symmetry breaking NOT selected by the potential), Session 53 ray coefficient V_2 = 768 (f_0 - f_2) recomputed from the traces, flag(the Session 53 ray is not admissible), n].
+     */
+    public static RationalMatrix p1HiggsFullFluctuationForm54(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [face, alpha, f2, f0]"); if(in[2].signum()<=0||in[3].signum()<=0) throw MathFailure.invalid("f2, f0 > 0 (moments of a positive cut-off)");
+        Ctx c=CDTChiralCompletion.ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n; Rational f2=in[2], f0=in[3];
+        RationalMatrix h=CDTChiralCompletion.invariantForm(c).dense(); boolean pd=positiveDefinite54(h);
+        List<Op> fb=c.fb; int dspan=mathematics.representation.SparseOperatorAlgebra.spanDimension(fb);
+        List<RationalVector> sa=selfAdjointCoefficients54(fb,h); List<Op> Fsa=new ArrayList<>(); for(RationalVector v:sa) Fsa.add(combination54(fb,v,n));
+        Op ray=new Op(n); for(Op x:fb) ray=ray.add(x); RationalMatrix R=ray.dense(); boolean raySa=h.multiply(R).equals(R.transpose().multiply(h));
+        List<Op> withD0=new ArrayList<>(Fsa); withD0.add(f.d0); boolean d0in=mathematics.representation.SparseOperatorAlgebra.spanDimension(withD0)==mathematics.representation.SparseOperatorAlgebra.spanDimension(Fsa);
+        Rational dd=f.d0.multiply(f.d0).trace(); List<Op> H=new ArrayList<>();
+        for(Op x:Fsa) { Op y=x.subtract(f.d0.scale(f.d0.multiply(x).trace().divide(dd))); List<Op> t=new ArrayList<>(H); t.add(y); if(!y.isZero()&&mathematics.representation.SparseOperatorAlgebra.spanDimension(t)>H.size()) H.add(y); }
+        boolean neg=false; int k=fb.size(); for(int i=0;i<k&&!neg;i++) for(int j=i;j<k&&!neg;j++) for(int sg=-1;sg<=1&&!neg;sg+=2) { Op x=i==j?fb.get(i):fb.get(i).add(fb.get(j).scale(R(sg))); neg=x.multiply(x).trace().signum()<0; }
+        int lin=0; for(Op x:fb) if(f.d0.multiply(x).trace().signum()!=0) lin++;
+        List<Op> cl=new ArrayList<>(); cl.add(f.d0); cl.addAll(H); boolean cliff=true; Rational[] cs=new Rational[cl.size()];
+        for(int i=0;i<cl.size();i++) { cs[i]=scalarOf54(cl.get(i).multiply(cl.get(i)),n); cliff&=cs[i]!=null&&cs[i].signum()>0; for(int j=i+1;j<cl.size();j++) cliff&=cl.get(i).multiply(cl.get(j)).add(cl.get(j).multiply(cl.get(i))).isZero(); }
+        // test point s = 1/3, y_k = k + 1/2
+        Op D=f.d0.scale(Rational.of(4,3)); Rational rho=Rational.of(16,9).multiply(cs[0]==null?ZERO:cs[0]); for(int t=0;t<H.size();t++) { Rational y=Rational.of(2*t+1,2); D=D.add(H.get(t).scale(y)); if(cs[t+1]!=null) rho=rho.add(y.multiply(y).multiply(cs[t+1])); }
+        boolean testPt=cliff&&D.multiply(D).equals(Op.identity(n).scale(rho));
+        Rational rhoStar=f2.divide(f0), vmin=R(n).multiply(f2).multiply(f2).divide(f0.multiply(R(2))).negate();
+        Rational[] r0={R(dspan),R(Fsa.size()),fl(raySa),fl(d0in),R(H.size()),fl(pd),fl(neg),R(lin)};
+        Rational[] r1={fl(cliff),cs[0]==null?ZERO:cs[0],H.size()>0&&cs[1]!=null?cs[1]:ZERO,H.size()>1&&cs[2]!=null?cs[2]:ZERO,H.size()>2&&cs[3]!=null?cs[3]:ZERO,fl(testPt),rhoStar,vmin};
+        Op D2r=ray.multiply(ray); Rational P2=D2r.trace(); Rational Q2=f.d0.multiply(f.d0).multiply(D2r).trace().multiply(R(4)).add(f.d0.multiply(ray).multiply(f.d0).multiply(ray).trace().multiply(R(2)));
+        Rational V2=f2.negate().multiply(P2).add(f0.multiply(Q2).divide(R(2))); boolean sel=!(cliff&&pd&&d0in);
+        Rational[] r2={fl(cliff&&d0in),fl(cliff&&pd&&d0in),R(Fsa.size()-1),fl(cliff&&d0in),fl(!sel),V2,fl(!raySa),R(n)};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    static final String[] P1_NODES_54;
+    static final int[][] P1_EDGES_54;
+    static { String[] a=Arrays.copyOf(P1_NODES_53,P1_NODES_53.length+1); a[8]="generalized KK identity {Gamma, D} = 0"; a[29]="Pythagorean H (product spectral action)"; P1_NODES_54=a;
+        List<int[]> e=new ArrayList<>(); for(int[] x:P1_EDGES_53) if(!(x[0]==8&&x[1]==14)) e.add(x); e.add(new int[]{8,29}); e.add(new int[]{29,14}); e.add(new int[]{29,18}); P1_EDGES_54=e.toArray(new int[0][]); }
+    private static volatile RationalMatrix CARRIER54;
+    /**
+     * T1298 (Session 54; P1). Audited proof-dependency DAG. Corrections to the Session 53 graph: (i) node 8 was "product Dirac H / generalized identity" and was marked derived
+     * because the generalized identity D^2 = D_{M,a}^2 + D_F^2 + X holds, but the Session 52 edge 8 -> 14 (Higgs) uses the product heat-kernel structure, i.e. the Pythagorean
+     * identity H, which is only CONDITIONAL; node 8 is now the generalized identity and a new node 29 "Pythagorean H" (conditional, computed from recursive-kk-dirac row 1) carries
+     * the edges 29 -> 14 and 29 -> 18; (ii) the Session 53 documentation said every status is recomputed from operations, but most statuses were constants in the source; each
+     * status now carries a provenance flag (computed by an operation / declared), and the declared ones are mirrored in docs/audit/TASK1271_PLUS_CROSS_SESSION_DEPENDENCY_GRAPH.json;
+     * (iii) OP20 (node 9) is now NO_GO (scoped) from the all-orders theorem orientation-odd-invariant-theorem; the Higgs potential (node 15) stays CONDITIONAL but is computed from
+     * the complete-field-space operation p1-higgs-full-fluctuation-form; (iv) semantics: an edge (u, v) means "u is a premise of v" and a node is closed only if it and every ancestor
+     * are derived (conjunctive). Under these semantics the minimum vertex cut (unit capacity on unresolved nodes, as in Sessions 52-53) is only a bottleneck measure: closing the sink
+     * requires resolving EVERY non-derived ancestor, and every NO_GO ancestor must be re-scoped or replaced rather than derived. Both numbers are reported.
+     * Status codes 0 derived, 1 conditional, 2 supplied, 3 no-go (scoped), 4 blocked/open. Input [face, alpha]. Rows (8 columns):
+     * 0: [#nodes, #edges, flag(acyclic), longest chain, #derived, #conditional, #supplied, #no-go];
+     * 1: [#blocked/open, minimum unresolved vertex cut (bottleneck), #non-derived ancestors of the sink (conjunctive requirement), #NO_GO ancestors of the sink, flag(sink closable without
+     *    re-scoping a NO_GO node), #statuses computed by operations, #statuses declared, flag(SM NOT_DERIVED)];
+     * 2..: per node [node, status, in-degree, out-degree, flag(on the minimum cut), flag(closed), flag(status computed by an operation), flag(ancestor of the sink)].
+     */
+    public static RationalMatrix p1DerivationGraph54(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face, alpha]"); Rational face=in[0], alpha=in[1];
+        RationalMatrix wp=CARRIER54; if(wp==null) { wp=mathematics.numbers.DixonMinimalLeftIdeal.nativeGradedCarrier(new Rational[]{ZERO}); CARRIER54=wp; }
+        RationalMatrix ba=CDTChiralCompletion.bridgeArithmeticClassification(new Rational[]{R(2),alpha});
+        RationalMatrix cov=CDTChiralCompletion.nativeWeakCovariance(new Rational[]{face,alpha});
+        RationalMatrix ray=CDTChiralCompletion.hyperchargeRaySelector(new Rational[]{face,alpha});
+        RationalMatrix odd=CDTChiralCompletion.orientationOddInvariantTheorem54(new Rational[]{face,alpha});
+        RationalMatrix ten=CDTChiralCompletion.chiralSpectrumTensors(new Rational[]{face,alpha,R(3),ONE});
+        Rational[] kk=new Rational[41]; Arrays.fill(kk,ZERO); kk[0]=R(2); kk[1]=ONE; kk[2]=ONE; kk[3]=ONE; kk[5]=ONE; kk[6]=ONE; kk[11]=ONE; kk[13]=ONE; kk[18]=ONE; kk[25]=ONE;
+        RationalMatrix kd=SpinorCompactification.recursiveKKDirac(kk);
+        RationalMatrix rad=FibreDiracSpectrum.radionPotentialClassification(new Rational[]{face,alpha,R(4),ONE,ONE});
+        RationalMatrix frz=RunningVacuumDynamics.fibreFreezingCondition(new Rational[]{R(3),ONE,ONE,R(-1)});
+        RationalMatrix idx=mathematics.crystallography.IntegralLatticeGroups.equivariantFamilyIndex(new Rational[]{R(3),ZERO,ZERO});
+        RationalMatrix hol=CDTChiralCompletion.centroidUnitHolonomy(new Rational[]{face,alpha});
+        RationalMatrix hig=p1HiggsFullFluctuationForm54(new Rational[]{face,alpha,ONE,ONE});
+        int N=P1_NODES_54.length, sink=21; int[] st=new int[N]; boolean[] comp=new boolean[N];
+        // declared statuses (mirrored in TASK1271_PLUS_CROSS_SESSION_DEPENDENCY_GRAPH.json)
+        st[0]=0; st[7]=1; st[10]=1; st[11]=1; st[13]=1; st[14]=1; st[17]=3; st[18]=1; st[19]=4; st[20]=1; st[21]=1; st[26]=4; st[28]=4;
+        // computed statuses
+        st[22]=wp.get(1,1).equals(R(16))&&wp.get(2,6).equals(ONE)?0:4; comp[22]=true; st[1]=st[22]==0?0:4; comp[1]=true;
+        st[3]=wp.get(3,3).equals(ONE)?0:4; comp[3]=true; st[4]=wp.get(2,1).equals(R(24))?0:4; comp[4]=true;
+        st[2]=ba.get(1,4).equals(ONE)&&ba.get(1,1).equals(ONE)?3:1; comp[2]=true;
+        st[23]=cov.get(1,4).equals(ONE)?1:0; comp[23]=true; st[5]=st[23]==0?0:1; comp[5]=true;
+        st[6]=ray.get(2,5).equals(ONE)?4:0; comp[6]=true;
+        st[8]=kd.get(0,3).equals(ONE)&&kd.get(0,6).equals(ONE)?0:1; comp[8]=true;
+        st[29]=kd.get(1,5).equals(ONE)?0:1; comp[29]=true;
+        st[9]=odd.get(1,5).equals(ONE)&&odd.get(1,6).equals(ONE)?3:4; comp[9]=true;
+        st[12]=ten.get(7,2).equals(ONE)?0:3; comp[12]=true;
+        st[15]=hig.get(2,1).equals(ONE)&&hig.get(2,4).equals(ONE)?1:4; comp[15]=true;
+        st[27]=idx.get(0,7).equals(ONE)?3:4; comp[27]=true; st[16]=st[27]==3&&hol.get(1,2).equals(ONE)?3:4; comp[16]=true;
+        st[24]=rad.get(3,0).equals(ONE)?3:4; comp[24]=true; st[25]=frz.get(1,4).equals(ONE)?3:4; comp[25]=true;
+        int[] indeg=new int[N],outdeg=new int[N]; List<List<Integer>> adj=new ArrayList<>(), pre=new ArrayList<>(); for(int i=0;i<N;i++) { adj.add(new ArrayList<>()); pre.add(new ArrayList<>()); }
+        for(int[] e:P1_EDGES_54) { adj.get(e[0]).add(e[1]); pre.get(e[1]).add(e[0]); indeg[e[1]]++; outdeg[e[0]]++; }
+        int[] ind=indeg.clone(); Deque<Integer> qu=new ArrayDeque<>(); for(int v=0;v<N;v++) if(ind[v]==0) qu.add(v); List<Integer> order=new ArrayList<>();
+        while(!qu.isEmpty()) { int v=qu.poll(); order.add(v); for(int w:adj.get(v)) if(--ind[w]==0) qu.add(w); }
+        boolean acyclic=order.size()==N; int[] longest=new int[N]; for(int v:order) for(int w:adj.get(v)) longest[w]=Math.max(longest[w],longest[v]+1); int lc=0; for(int x:longest) lc=Math.max(lc,x);
+        int[] cnt=new int[5]; for(int x:st) cnt[x]++;
+        int V=2*N+2, S=2*N, T=2*N+1, INF=1000; int[][] cap=new int[V][V];
+        for(int v=0;v<N;v++) cap[2*v][2*v+1]=(st[v]==0||v==sink)?INF:1;
+        for(int[] e:P1_EDGES_54) cap[2*e[0]+1][2*e[1]]=INF;
+        for(int v=0;v<N;v++) if(indeg[v]==0) cap[S][2*v]=INF; cap[2*sink+1][T]=INF;
+        int flow=0; while(true) { int[] par=new int[V]; Arrays.fill(par,-1); par[S]=S; Deque<Integer> q2=new ArrayDeque<>(); q2.add(S);
+            while(!q2.isEmpty()&&par[T]<0) { int x=q2.poll(); for(int w=0;w<V;w++) if(par[w]<0&&cap[x][w]>0) { par[w]=x; q2.add(w); } }
+            if(par[T]<0) break; int b=INF; for(int w=T;w!=S;w=par[w]) b=Math.min(b,cap[par[w]][w]); for(int w=T;w!=S;w=par[w]) { cap[par[w]][w]-=b; cap[w][par[w]]+=b; } flow+=b; if(flow>=INF) break; }
+        boolean[] reach=new boolean[V]; Deque<Integer> q3=new ArrayDeque<>(); q3.add(S); reach[S]=true; while(!q3.isEmpty()) { int x=q3.poll(); for(int w=0;w<V;w++) if(!reach[w]&&cap[x][w]>0) { reach[w]=true; q3.add(w); } }
+        boolean[] closed=new boolean[N]; for(int v:order) { boolean ok=st[v]==0; for(int u:pre.get(v)) ok&=closed[u]; closed[v]=ok; }
+        boolean[] anc=new boolean[N]; Deque<Integer> q4=new ArrayDeque<>(); q4.add(sink); while(!q4.isEmpty()) { int x=q4.poll(); for(int u:pre.get(x)) if(!anc[u]) { anc[u]=true; q4.add(u); } }
+        int unres=0, nogo=0, nc=0; for(int v=0;v<N;v++) { if(comp[v]) nc++; if(anc[v]||v==sink) { if(st[v]!=0) unres++; if(st[v]==3) nogo++; } }
+        List<Rational[]> rows=new ArrayList<>();
+        rows.add(new Rational[]{R(N),R(P1_EDGES_54.length),fl(acyclic),R(lc),R(cnt[0]),R(cnt[1]),R(cnt[2]),R(cnt[3])});
+        rows.add(new Rational[]{R(cnt[4]),R(flow),R(unres),R(nogo),fl(nogo==0),R(nc),R(N-nc),fl(!closed[sink])});
+        for(int v=0;v<N;v++) rows.add(new Rational[]{R(v),R(st[v]),R(indeg[v]),R(outdeg[v]),fl(reach[2*v]&&!reach[2*v+1]),fl(closed[v]),fl(comp[v]),fl(anc[v])});
         return new RationalMatrix(rows.toArray(new Rational[0][]));
     }
 }
