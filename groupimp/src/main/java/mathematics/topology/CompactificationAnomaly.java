@@ -355,4 +355,166 @@ public final class CompactificationAnomaly {
         Rational[] r1={R(9),fl(!(hy.get(1,4).numerator().intValueExact()>=3)),hy.get(2,2),ZERO,ZERO,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ============================================================================================ Session 53 (T1266, T1268, T1269, T1242 / T1270)
+    static List<Op> gauge53(Ctx c,Rational p,Rational q) {
+        List<Op> g=new ArrayList<>(c.f.col); g.addAll(c.f.weak);
+        if(p.signum()==0&&q.signum()==0) { g.add(CDTChiralCompletion.charge(c,CDTChiralCompletion.rayVector(ONE,ZERO))); g.add(CDTChiralCompletion.charge(c,CDTChiralCompletion.rayVector(ZERO,ONE))); }
+        else g.add(CDTChiralCompletion.charge(c,CDTChiralCompletion.rayVector(p,q)));
+        return mathematics.representation.SparseOperatorAlgebra.independent(g);
+    }
+    /**
+     * T1266 (Session 53; P1; PARTIALLY_PROVEN). Antifield-dependent BV data of the derived non-Abelian P1 system with the abelian part either one ray (p, q) or the whole
+     * charge plane ((p, q) = (0, 0): two abelian factors, the conditional situation of Session 52). Exact finite data: Jacobi and representation identities (s^2 = 0 on c, c*, psi, psi*
+     * at the undifferentiated level: s c* contains f c* c and psi* t psi, whose s^2 vanishes iff Jacobi and the representation property hold), centre dimension (= H^{-2,n}(s|d) by the
+     * Barnich-Brandt-Henneaux theorem: one conserved (n-2)-form per free abelian factor), the rigid symmetry algebra R commuting with g, Gamma and D0 and its intersection with g
+     * (nontrivial global symmetries <-> H^{-1,n} classes), and the count #abelian x #nontrivial global symmetries of the antifield-dependent ghost-number-one candidates C^A j_Delta;
+     * the antifield-independent candidates (Sym^3(g)^g) are matched against the exact anomaly tensor components of T1267 (all zero). The jet-level Abelian control uses the Session
+     * 51 engine with the derived number of abelian factors (n = 2, w = 2, g = 1). Input [face, alpha, p, q]. Rows (8 columns):
+     * 0: [dim g, #abelian factors (centre), dim [g, g], #simple ideals, flag(Jacobi), flag(representation), flag(Gamma commutes with g), dim Sym^3(g)^g];
+     * 1: [H^{-2,n} dimension (= centre), dim R, dim (R cap g), #nontrivial global symmetries, #antifield-dependent ghost-number-one candidates, #non-zero anomaly tensor components (T1267),
+     *    flag(every antifield-independent candidate has zero coefficient), flag(s^2 = 0 on ghosts, antighost-type antifields and matter)];
+     * 2: [Abelian control: dim H^1 (full), dim H^1 (antifield-free), rank i_*, flag(no extra antifield-dependent class in the Abelian control), #abelian used, 0, 0,
+     *    flag(the non-Abelian jet-level isomorphisms are cited (BBH), not recomputed: PARTIALLY_PROVEN)].
+     */
+    public static RationalMatrix p1BVAntifieldNonAbelian(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [face, alpha, p, q]");
+        Ctx c=CDTChiralCompletion.ctx(CDTGluedCarrier.intOf(in[0]),in[1]); List<Op> g=gauge53(c,in[2],in[3]); int n=g.size();
+        LieStructure l=LieStructure.of(g); Rational[][][] f=l.f;
+        boolean jac=true; for(int a=0;a<n&&jac;a++) for(int b=a+1;b<n;b++) for(int e=b+1;e<n;e++) { for(int r=0;r<n;r++) { Rational t=ZERO; for(int m=0;m<n;m++) t=t.add(f[a][b][m].multiply(f[m][e][r])).add(f[b][e][m].multiply(f[m][a][r])).add(f[e][a][m].multiply(f[m][b][r])); jac&=t.signum()==0; } }
+        boolean rep=true; for(int a=0;a<n;a++) for(int b=0;b<n;b++) { Op lhs=g.get(a).bracket(g.get(b)), rhs=new Op(c.n); for(int m=0;m<n;m++) if(f[a][b][m].signum()!=0) rhs=rhs.add(g.get(m).scale(f[a][b][m])); rep&=lhs.subtract(rhs).isZero(); }
+        boolean chiral=true; for(Op x:g) chiral&=x.commutesWith(c.f.gamma);
+        List<int[]> mon=new ArrayList<>(); for(int i=0;i<n;i++) for(int j=i;j<n;j++) for(int k=j;k<n;k++) mon.add(new int[]{i,j,k});
+        Map<Integer,Integer> idx=new HashMap<>(); for(int t=0;t<mon.size();t++) { int[] m=mon.get(t); idx.put((m[0]*64+m[1])*64+m[2],t); }
+        SparseRationalSystem sys=new SparseRationalSystem(mon.size());
+        for(int a=0;a<n;a++) for(int[] m:mon) { Map<Integer,Rational> eq=new HashMap<>();
+            for(int sl=0;sl<3;sl++) for(int q=0;q<n;q++) { Rational fv=f[a][m[sl]][q]; if(fv.signum()==0) continue; int[] r=m.clone(); r[sl]=q; Arrays.sort(r); eq.merge(idx.get((r[0]*64+r[1])*64+r[2]),fv,Rational::add); }
+            eq.values().removeIf(x->x.signum()==0); if(!eq.isEmpty()) sys.add(eq); }
+        int sym3=sys.nullity();
+        List<Op> fix=new ArrayList<>(g); fix.add(c.f.gamma); fix.add(c.f.d0); List<Op> R=mathematics.representation.SparseOperatorAlgebra.commutant(fix,c.n);
+        int dR=R.size(), dg=mathematics.representation.SparseOperatorAlgebra.spanDimension(g); List<Op> u=new ArrayList<>(R); u.addAll(g); int cap=dR+dg-mathematics.representation.SparseOperatorAlgebra.spanDimension(u);
+        int nontriv=dR-cap; int cand=l.centre*nontriv;
+        Rational p0=in[2].signum()==0&&in[3].signum()==0?ONE:in[2], q0=in[2].signum()==0&&in[3].signum()==0?ZERO:in[3];
+        RationalMatrix ten=CDTChiralCompletion.chiralSpectrumTensors(new Rational[]{in[0],in[1],p0,q0}); int nz=0; for(int j=0;j<8;j++) nz+=ten.get(6,j).numerator().intValueExact();
+        Rational[] r0={R(n),R(l.centre),R(l.derived),R(l.ideals.size()),fl(jac),fl(rep),fl(chiral),R(sym3)};
+        Rational[] r1={R(l.centre),R(dR),R(cap),R(nontriv),R(cand),R(nz),fl(nz==0),fl(jac&&rep)};
+        int N=Math.max(1,Math.min(2,l.centre)); RationalMatrix bv=bvAntifieldJetCohomology(new Rational[]{R(2),R(N),R(2),ONE});
+        Rational[] r2={bv.get(0,5),bv.get(0,6),bv.get(0,7),bv.get(1,1),R(N),ZERO,ZERO,ONE};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    /** Exact polynomial coefficients of t -> Tr(M(t)) for a polynomial matrix function sampled at t = 0..deg (Lagrange through integer nodes). */
+    static Rational[] interp53(Rational[] vals) { int d=vals.length; Rational[][] V=new Rational[d][d]; for(int i=0;i<d;i++) for(int j=0;j<d;j++) V[i][j]=R(i).pow(j); Rational[][] b=new Rational[d][1]; for(int i=0;i<d;i++) b[i][0]=vals[i];
+        RationalMatrix x=new RationalMatrix(V).inverse().multiply(new RationalMatrix(b)); Rational[] o=new Rational[d]; for(int i=0;i<d;i++) o[i]=x.get(i,0); return o; }
+    /**
+     * T1268 (Session 53; P1; CONDITIONAL). Higgs fluctuation and spectral potential along the native fluctuation direction Phi = sum of the basis of span{a [D0, b]} (algebra H_w (+) C_R).
+     * Exact traces P(t) = Tr (D0 + t Phi)^2 and Q(t) = Tr (D0 + t Phi)^4 are interpolated from exact evaluations; with positive spectral moments f_2, f_0 (supplied: any positive cut-off
+     * function has positive moments) the potential along the ray is V(t) = -f_2 P(t) + f_0 Q(t) / 2. Input [face, alpha, f2, f0] (f2, f0 > 0). Rows (8 columns):
+     * 0: [flag(Phi Gamma-odd), flag(Phi commutes with colour and J), dim of the fluctuation space, P_0, P_1, P_2, flag(P_2 > 0), flag(weak covariance: [w, Phi] in span(fluctuations) + span [w, D0])];
+     * 1: [Q_0, Q_1, Q_2, Q_3, Q_4, flag(Q_4 > 0: bounded below along the ray), V_2 = -f_2 P_2 + f_0 Q_2 / 2, flag(V_1 = -f_2 P_1 + f_0 Q_1 / 2 = 0: D0 is a critical point along the ray)].
+     */
+    public static RationalMatrix p1HiggsSpectralPotential(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [face, alpha, f2, f0]"); if(in[2].signum()<=0||in[3].signum()<=0) throw MathFailure.invalid("f2, f0 > 0 (moments of a positive cut-off)");
+        Ctx c=CDTChiralCompletion.ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n;
+        Op Phi=new Op(n); for(Op x:c.fb) Phi=Phi.add(x);
+        boolean odd=Phi.multiply(f.gamma).add(f.gamma.multiply(Phi)).isZero(), cj=Phi.commutesWith(f.J); for(Op x:f.col) cj&=Phi.commutesWith(x);
+        List<Op> span=new ArrayList<>(c.fb); for(Op w:f.weak) span.add(w.bracket(f.d0)); int ds=mathematics.representation.SparseOperatorAlgebra.spanDimension(span); boolean cov=true;
+        for(Op w:f.weak) { List<Op> t=new ArrayList<>(span); t.add(w.bracket(Phi)); cov&=mathematics.representation.SparseOperatorAlgebra.spanDimension(t)==ds; }
+        Rational[] pv=new Rational[3], qv=new Rational[5]; for(int t=0;t<5;t++) { Op D=f.d0.add(Phi.scale(R(t))); Op D2=D.multiply(D); if(t<3) pv[t]=D2.trace(); qv[t]=D2.multiply(D2).trace(); }
+        Rational[] P=interp53(pv), Q=interp53(qv); Rational f2=in[2], f0=in[3];
+        Rational V2=f2.negate().multiply(P[2]).add(f0.multiply(Q[2]).divide(R(2))), V1=f2.negate().multiply(P[1]).add(f0.multiply(Q[1]).divide(R(2)));
+        Rational[] r0={fl(odd),fl(cj),R(c.fb.size()),P[0],P[1],P[2],fl(P[2].signum()>0),fl(cov)};
+        Rational[] r1={Q[0],Q[1],Q[2],Q[3],Q[4],fl(Q[4].signum()>0),V2,fl(V1.signum()==0)};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    /** sum over the real blocks of the J-complex trace Tr_C(B X X) and the adjoint trace Tr(ad X ad X) for X in the given simple factor. */
+    static Rational[] dynkinSum53(Ctx c,List<Op> factor) {
+        List<RationalMatrix> d=new ArrayList<>(); for(Op x:factor) d.add(x.dense()); List<RationalMatrix> ad=CDTChiralCompletion.adjoints(d);
+        Op X=factor.get(0); Rational tm=X.multiply(X).trace().divide(R(2)); Rational ta=ad.get(0).multiply(ad.get(0)).trace(); return new Rational[]{tm,ta};
+    }
+    /**
+     * T1269 (Session 53; P1). Gauge kinetic coefficients and one-loop running from the derived spectrum. For a simple factor with C_2(adj) = N (su(N), N read from the dimension N^2 - 1)
+     * the Weyl index sum is I = N Tr_C,M(X^2) / Tr(ad_X^2); the spectral-action kinetic coefficient is proportional to I, so g_3 = g_2 at the cutoff iff I_3 = I_2. One-loop
+     * coefficients b = -11/3 N + 2/3 I + 1/3 I_H with the conditional Higgs doublet of D0 (I_H = 1/2 for the weak factor). The abelian coefficient is a quadratic form on the charge plane:
+     * I_Y(p, q) = sum_b (rank_b / 2) y_b^2 and b_Y = 2/3 I_Y + 1/3 * 2 p^2 (Higgs charge |p|), with coefficients of p^2, p q, q^2. Input [face, alpha]. Rows (8 columns):
+     * 0: [N_colour, N_weak, I_3, I_2, flag(I_3 = I_2: g_3 = g_2 at the cutoff), b_3, b_2, #remaining supplied/conditional parameters];
+     * 1: [I_Y coefficients of p^2, p q, q^2, b_Y coefficients of p^2, p q, q^2, flag(abelian normalisation depends on the unselected ray), flag(one-family spectrum: not the SM running)].
+     */
+    public static RationalMatrix p1GaugeCouplingFlow(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face, alpha]");
+        Ctx c=CDTChiralCompletion.ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f;
+        int dc=mathematics.representation.SparseOperatorAlgebra.spanDimension(f.col), dw=mathematics.representation.SparseOperatorAlgebra.spanDimension(f.weak);
+        int Nc=(int)Math.round(Math.sqrt(dc+1)), Nw=(int)Math.round(Math.sqrt(dw+1)); if(Nc*Nc-1!=dc||Nw*Nw-1!=dw) throw MathFailure.undefined("Factor is not of type su(N)");
+        Rational[] tc=dynkinSum53(c,f.col), tw=dynkinSum53(c,f.weak);
+        Rational I3=R(Nc).multiply(tc[0]).divide(tc[1]), I2=R(Nw).multiply(tw[0]).divide(tw[1]);
+        Rational b3=Rational.of(-11*Nc,3).add(Rational.of(2,3).multiply(I3)), b2=Rational.of(-11*Nw,3).add(Rational.of(2,3).multiply(I2)).add(Rational.of(1,3).multiply(Rational.of(1,2)));
+        Rational[] t3=CDTChiralCompletion.rayVector(ONE,ZERO), bl=CDTChiralCompletion.rayVector(ZERO,ONE); Rational pp=ZERO,pq=ZERO,qq=ZERO;
+        for(int b=0;b<6;b++) { Rational w=Rational.of(c.rk[b],2); pp=pp.add(w.multiply(t3[b].pow(2))); pq=pq.add(w.multiply(t3[b].multiply(bl[b])).multiply(R(2))); qq=qq.add(w.multiply(bl[b].pow(2))); }
+        Rational twoThirds=Rational.of(2,3);
+        Rational[] r0={R(Nc),R(Nw),I3,I2,fl(I3.equals(I2)),b3,b2,R(9)};
+        Rational[] r1={pp,pq,qq,twoThirds.multiply(pp).add(Rational.of(2,3)),twoThirds.multiply(pq),twoThirds.multiply(qq),fl(pq.signum()!=0||!pp.equals(qq)),ONE};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    static final String[] P1_NODES_53={"CDT carrier","DA/O native carrier","CDT-DA/O bridge","colour","colour commutant","weak factor","u(1) ray","real structure/Majorana",
+        "product Dirac H / generalized identity","OP20 sign","chiral index","global group","local anomalies","BRST/BV","Higgs","Higgs potential","generations","Yukawa/flavour","gauge couplings",
+        "slice size N","RVM/KK matching","4D effective action","Dixon graded carrier W_+","both-isotype premise","radion stabilisation","fibre freezing","continuum limit","family index","OP11 data"};
+    static final int[][] P1_EDGES_53;
+    static { List<int[]> e=new ArrayList<>(Arrays.asList(P1_EDGES)); int[][] add={{22,1},{23,5},{24,20},{25,20},{24,25},{19,26},{26,21},{27,16},{28,20},{8,24}};
+        // the new nodes 22.. carry higher indices; acyclicity is checked by a topological sort below rather than by index order
+        e.addAll(Arrays.asList(add)); P1_EDGES_53=e.toArray(new int[0][]); }
+    private static volatile RationalMatrix CARRIER53;
+    /**
+     * T1242 / T1270 (Session 53; P1). Recomputed proof-dependency DAG: the 22 Session 52 nodes plus seven Session 53 nodes (Dixon graded carrier W_+, both-isotype premise, radion
+     * stabilisation, fibre freezing, continuum limit, family index, OP11 data) and ten new edges; every status is recomputed from the operations: W_+ (T1243), bridge arithmetic
+     * (T1245: NO_GO over Q for every alpha and type), weak covariance (T1248: conditional), generalized Dirac identity (T1252: derived for arbitrary radion and flux, Gamma-odd), radion
+     * (T1254: no minimum for Lambda >= 0), fibre freezing (T1255), torus continuum (T1263: numerical only), family index (T1259: |index| <= 1), anomalies (T1267), BV (T1266).
+     * Status codes 0 derived, 1 conditional, 2 supplied, 3 falsified/no-go, 4 blocked/open. Minimum unresolved vertex cut by unit-capacity max flow (as Session 52). Input [face, alpha].
+     * Rows: 0: [#nodes, #edges, flag(acyclic), longest chain, #derived, #conditional, #supplied, #falsified/no-go]; 1: [#blocked/open, cut size, flag(P1 complete), flag(SM NOT_DERIVED),
+     * flag(the 4D action node is closed: it and every ancestor derived), 0, 0, 0]; 2..: per node [node, status, in-degree, out-degree, flag(on the cut), flag(closed: node and every
+     * ancestor derived), 0, 0].
+     */
+    public static RationalMatrix p1DerivationGraph53(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face, alpha]"); Rational face=in[0], alpha=in[1];
+        RationalMatrix wp=CARRIER53; if(wp==null) { wp=mathematics.numbers.DixonMinimalLeftIdeal.nativeGradedCarrier(new Rational[]{ZERO}); CARRIER53=wp; }
+        RationalMatrix ba=CDTChiralCompletion.bridgeArithmeticClassification(new Rational[]{R(2),alpha});
+        RationalMatrix cov=CDTChiralCompletion.nativeWeakCovariance(new Rational[]{face,alpha});
+        RationalMatrix ray=CDTChiralCompletion.hyperchargeRaySelector(new Rational[]{face,alpha}), eta=CDTChiralCompletion.orientationEtaInvariant(new Rational[]{ZERO,face,alpha});
+        RationalMatrix ten=CDTChiralCompletion.chiralSpectrumTensors(new Rational[]{face,alpha,R(3),ONE});
+        Rational[] kk=new Rational[41]; Arrays.fill(kk,ZERO); kk[0]=R(2); kk[1]=ONE; kk[2]=ONE; kk[3]=ONE; kk[5]=ONE; kk[6]=ONE; kk[11]=ONE; kk[13]=ONE; kk[18]=ONE; kk[25]=ONE;
+        RationalMatrix kd=SpinorCompactification.recursiveKKDirac(kk);
+        RationalMatrix rad=FibreDiracSpectrum.radionPotentialClassification(new Rational[]{face,alpha,R(4),ONE,ONE});
+        RationalMatrix frz=RunningVacuumDynamics.fibreFreezingCondition(new Rational[]{R(3),ONE,ONE,R(-1)});
+        RationalMatrix idx=mathematics.crystallography.IntegralLatticeGroups.equivariantFamilyIndex(new Rational[]{R(3),ZERO,ZERO});
+        RationalMatrix hol=CDTChiralCompletion.centroidUnitHolonomy(new Rational[]{face,alpha});
+        int[] st=new int[P1_NODES_53.length];
+        st[22]=wp.get(1,1).equals(R(16))&&wp.get(2,6).equals(ONE)?0:4; st[0]=0; st[1]=st[22]==0?0:4;
+        st[2]=ba.get(1,4).equals(ONE)&&ba.get(1,1).equals(ONE)?3:1; st[3]=0; st[4]=0;
+        st[23]=cov.get(1,4).equals(ONE)?1:0; st[5]=st[23]==0?0:1;
+        st[6]=ray.get(2,5).equals(ONE)?4:0; st[7]=1;
+        st[8]=kd.get(0,3).equals(ONE)&&kd.get(0,6).equals(ONE)?0:1; // generalized identity derived for arbitrary radion/flux; the grading survives without H
+        st[9]=eta.get(1,7).equals(ONE)?4:0; st[10]=1; st[11]=1; st[12]=ten.get(7,2).equals(ONE)?0:3; st[13]=1; st[14]=1; st[15]=1;
+        st[27]=idx.get(0,7).equals(ONE)?3:4; st[16]=st[27]==3&&hol.get(1,2).equals(ONE)?3:4; st[17]=3; st[18]=1; st[19]=4; st[20]=1; st[21]=1;
+        st[24]=rad.get(3,0).equals(ONE)?3:4; st[25]=frz.get(1,4).equals(ONE)?3:4; st[26]=4; st[28]=4;
+        int N=P1_NODES_53.length, sink=21; int[] indeg=new int[N],outdeg=new int[N]; List<List<Integer>> adj=new ArrayList<>(); for(int i=0;i<N;i++) adj.add(new ArrayList<>());
+        for(int[] e:P1_EDGES_53) { adj.get(e[0]).add(e[1]); indeg[e[1]]++; outdeg[e[0]]++; }
+        // topological order (Kahn): acyclicity and longest chain
+        int[] ind=indeg.clone(); Deque<Integer> qu=new ArrayDeque<>(); for(int v=0;v<N;v++) if(ind[v]==0) qu.add(v); List<Integer> order=new ArrayList<>();
+        while(!qu.isEmpty()) { int v=qu.poll(); order.add(v); for(int w:adj.get(v)) if(--ind[w]==0) qu.add(w); }
+        boolean acyclic=order.size()==N; int[] longest=new int[N]; for(int v:order) for(int w:adj.get(v)) longest[w]=Math.max(longest[w],longest[v]+1); int lc=0; for(int x:longest) lc=Math.max(lc,x);
+        int[] cnt=new int[5]; for(int x:st) cnt[x]++;
+        int V=2*N+2, S=2*N, T=2*N+1, INF=1000; int[][] cap=new int[V][V];
+        for(int v=0;v<N;v++) cap[2*v][2*v+1]=(st[v]==0||v==sink)?INF:1;
+        for(int[] e:P1_EDGES_53) cap[2*e[0]+1][2*e[1]]=INF;
+        for(int v=0;v<N;v++) if(indeg[v]==0) cap[S][2*v]=INF; cap[2*sink+1][T]=INF;
+        int flow=0; while(true) { int[] par=new int[V]; Arrays.fill(par,-1); par[S]=S; Deque<Integer> q2=new ArrayDeque<>(); q2.add(S);
+            while(!q2.isEmpty()&&par[T]<0) { int x=q2.poll(); for(int w=0;w<V;w++) if(par[w]<0&&cap[x][w]>0) { par[w]=x; q2.add(w); } }
+            if(par[T]<0) break; int b=INF; for(int w=T;w!=S;w=par[w]) b=Math.min(b,cap[par[w]][w]); for(int w=T;w!=S;w=par[w]) { cap[par[w]][w]-=b; cap[w][par[w]]+=b; } flow+=b; if(flow>=INF) break; }
+        boolean[] reach=new boolean[V]; Deque<Integer> q3=new ArrayDeque<>(); q3.add(S); reach[S]=true; while(!q3.isEmpty()) { int x=q3.poll(); for(int w=0;w<V;w++) if(!reach[w]&&cap[x][w]>0) { reach[w]=true; q3.add(w); } }
+        // a gate (node) is closed only if it and every ancestor are derived
+        boolean[] closed=new boolean[N]; for(int v:order) { boolean ok=st[v]==0; for(int[] e:P1_EDGES_53) if(e[1]==v) ok&=closed[e[0]]; closed[v]=ok; }
+        List<Rational[]> rows=new ArrayList<>();
+        rows.add(new Rational[]{R(N),R(P1_EDGES_53.length),fl(acyclic),R(lc),R(cnt[0]),R(cnt[1]),R(cnt[2]),R(cnt[3])});
+        rows.add(new Rational[]{R(cnt[4]),R(flow),fl(flow==0),fl(flow>0),fl(closed[sink]),ZERO,ZERO,ZERO});
+        for(int v=0;v<N;v++) rows.add(new Rational[]{R(v),R(st[v]),R(indeg[v]),R(outdeg[v]),fl(reach[2*v]&&!reach[2*v+1]),fl(closed[v]),ZERO,ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
 }

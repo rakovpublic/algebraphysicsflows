@@ -1,18 +1,18 @@
 {
-  "session": 52,
-  "task_range": "T1211-T1240",
-  "last_completed_task": "Session52 scoped results; no physical completion",
-  "next_task": "T1241",
-  "input_head": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+  "session": 53,
+  "task_range": "T1241-T1270",
+  "last_completed_task": "Session53 scoped results; no physical completion",
+  "next_task": "T1271",
+  "input_head": "4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a",
   "provenance_correction_session37": "Executed on b17c5c0; output now committed in f71d2e8,tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37,Git2026-12-11T15:22:23Z=17:22:23+02:00. The source table time is the different parent. Preserve historical execution wording; do not reapply.",
   "branch": "ccdr-derivation-audit",
-  "committed_head": "Session52 local commit on top of 5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
-  "working_tree": "clean after Session52 commit; not pushed",
+  "committed_head": "Session53 local commit on top of 4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a",
+  "working_tree": "clean after Session53 commit; not pushed",
   "ci": "NOT_RUN",
-  "verification": "TASK1211_PLUS_VERIFICATION_SUMMARY.json",
-  "manifest": "TASK1211_PLUS_SOURCE_MANIFEST.json",
-  "proofs": "docs/audit/TASK1211_PLUS_MATHEMATICAL_RESULTS.md",
-  "source_audit": "docs/audit/TASK1211_PLUS_SOURCE_AUDIT.md",
+  "verification": "TASK1241_PLUS_VERIFICATION_SUMMARY.json",
+  "manifest": "TASK1241_PLUS_SOURCE_MANIFEST.json",
+  "proofs": "docs/audit/TASK1241_PLUS_MATHEMATICAL_RESULTS.md",
+  "source_audit": "docs/audit/TASK1241_PLUS_SOURCE_AUDIT.md",
   "checkpoint": "docs/audit/NEXT_SESSION_CHECKPOINT_TASK_PLUS.md",
   "physical_SM_derived": false,
   "gates_passed": "0/36",
@@ -30,7 +30,7 @@
     "excluded_swap": "oscillating-crystallisation",
     "DA/O_and_Two-Tier_separate": true
   },
-  "verification_status": "PASS",
+  "verification_status": "PASS (local; CI_NOT_RUN)",
   "session38_final_local_counts": {
     "maven_tests": 1944,
     "maven_suites": 266,
@@ -46,9 +46,9 @@
     "exit_code": 0
   },
   "session37_committed_tree_verification": "INCOMPLETE_INFRASTRUCTURE_INTERRUPTION; see TASK919_PLUS_COMMITTED_TREE_VERIFICATION.json",
-  "full_maven_tests": 2111,
-  "full_maven_suites": 285,
-  "full_python_tests": 602,
+  "full_maven_tests": 2126,
+  "full_maven_suites": 286,
+  "full_python_tests": 614,
   "historical_previous_status_for_session36": {
     "session": 35,
     "task_range": "T903-T910",
@@ -625,5 +625,25 @@
     "verification_status": "FINAL_PASS_LOCAL (2102/284); BASELINE = Session50 record (2094/283) + fresh partial run 107/283 suites, 0 failures; PYTHON 592 OK; CI_NOT_RUN",
     "stale_note": "Session51 'committed locally / not pushed' is stale: on the remote as 5128d81 (plus pax_global_header)"
   },
-  "provenance_correction_session52": "Input HEAD 5128d81ca5f7a52a5a7c61d84416b19f63252b3f (= Session51 source). Provenance correction: Session51 source IS on the remote — 5128d81 (parent 27d8d44; placeholder author \"Your Name\", message \"upd\", unsigned); its tree equals the Session51 local commit 69f5b67 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b…), removed again in Session52. Session51 \"committed locally / not pushed\" is stale as current provenance (historical text kept; no history rewritten)."
+  "provenance_correction_session52": "Input HEAD 5128d81ca5f7a52a5a7c61d84416b19f63252b3f (= Session51 source). Provenance correction: Session51 source IS on the remote — 5128d81 (parent 27d8d44; placeholder author \"Your Name\", message \"upd\", unsigned); its tree equals the Session51 local commit 69f5b67 plus a root pax_global_header (the Session46 git-archive header, comment=087dd0b…), removed again in Session52. Session51 \"committed locally / not pushed\" is stale as current provenance (historical text kept; no history rewritten).",
+  "historical_previous_status_for_session52": {
+    "session": 52,
+    "task_range": "T1211-T1240",
+    "last_completed_task": "Session52 scoped results; no physical completion",
+    "next_task": "T1241",
+    "input_head": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+    "committed_head": "Session52 local commit on top of 5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+    "working_tree": "clean after Session52 commit; not pushed",
+    "ci": "NOT_RUN",
+    "verification": "TASK1211_PLUS_VERIFICATION_SUMMARY.json",
+    "full_maven_tests": 2111,
+    "full_maven_suites": 285,
+    "full_python_tests": 602,
+    "manifest": "TASK1211_PLUS_SOURCE_MANIFEST.json",
+    "proofs": "docs/audit/TASK1211_PLUS_MATHEMATICAL_RESULTS.md",
+    "source_audit": "docs/audit/TASK1211_PLUS_SOURCE_AUDIT.md",
+    "verification_status": "PASS",
+    "stale_note": "Session52 'committed locally / not pushed' is stale: on the remote as 4473b80 (plus pax_global_header)"
+  },
+  "provenance_correction_session53": "Input HEAD 4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a (= Session52 source). Provenance correction: Session52 source IS on the remote — 4473b80 (parent 5128d81; placeholder author \"Your Name\", message \"upd\", unsigned); its tree equals the Session52 local commit 61a2bdd plus a root pax_global_header (git-archive metadata), removed again in Session53. Session52 \"committed locally / not pushed\" is stale as current provenance (historical text kept; no history rewritten). GitHub: 0 check runs for 4473b80 (CI_NOT_RUN)."
 }

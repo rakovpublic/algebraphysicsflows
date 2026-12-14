@@ -1,0 +1,28 @@
+{
+ "session": 53,
+ "input_head": "4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a",
+ "environment": {
+  "java": "OpenJDK 17.0.21.1 (Temurin) at /tmp/ccdr-java-toolchain/jdk, JAVA_HOME set explicitly (not on PATH)",
+  "maven": "Apache Maven 3.9.11 at /tmp/ccdr-java-toolchain/maven",
+  "python": "Python 3.14.4 (sympy, numpy)",
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify"
+ },
+ "baseline": {
+  "head": "4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a",
+  "maven": "INCOMPLETE: 2 runs killed by sandbox restarts; run 2 reached 83 suites / 478 tests, 0 failures. Session52 record 2111 tests / 285 suites.",
+  "python": "602 tests OK (1488 s)"
+ },
+ "final": {
+  "head": "4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a + Session53 working tree (identical to the Session53 commit)",
+  "maven": "BUILD SUCCESS: 2126 tests / 286 suites, 0 failures / 0 errors / 0 skipped, 55:49 min (first final run killed by a sandbox restart; rerun complete)",
+  "python": "614 tests OK (1487 s). An earlier final run failed 1 test (continuation snapshot operation count 3809 vs 3830); fixed by regenerating docs/audit/CONTINUATION_MATHEMATICS_PROBE.json and re-run in full.",
+  "targeted": "Task1241PlusSession53Test 15/15 (in Maven: 27.6 s); tools/test_task1241_plus_independent.py 12/12",
+  "checks": "sync_native_catalog.py --check (3830 ops / 142 builders), coverage.py --check, generate_reference_fixtures.py --check (104), continuation_native_probe.py --check (63), git diff --check"
+ },
+ "ci": {
+  "status": "CI_NOT_RUN",
+  "reason": "GitHub check-runs for 4473b80: total_count 0; nothing pushed"
+ },
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36"
+}

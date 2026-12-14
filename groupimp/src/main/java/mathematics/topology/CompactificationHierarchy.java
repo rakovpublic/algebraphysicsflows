@@ -510,4 +510,32 @@ public final class CompactificationHierarchy {
         rows.add(0,new Rational[]{R(D),R(k),S,fl(zero),fl(zero),fl(cons),ONE,fl(zero)});
         return new RationalMatrix(rows.toArray(new Rational[0][]));
     }
+
+    // ============================================================================================ Session 53 (T1257)
+    static void perms53(int[] a,int k,List<int[]> out) { if(k==a.length) { out.add(a.clone()); return; } for(int i=k;i<a.length;i++) { int t=a[k]; a[k]=a[i]; a[i]=t; perms53(a,k+1,out); t=a[k]; a[k]=a[i]; a[i]=t; } }
+    /**
+     * T1257 (Session 53; P1). Matter-mode entropy release along a cascade of one-dimensional steps. At the step that compactifies a circle of length L_j (cutoff Lambda), the
+     * one-particle modes of each field below the cutoff are the KK momenta |n| <= floor(Lambda L_j); only the zero mode survives the step, so the microcanonical mode-count entropy
+     * (one mode = one unit) retains the fraction r_j = 1 / (2 floor(Lambda L_j) + 1) and chi_{D-j} = chi_{D-j+1} r_j. Hard core: a step fires only while chi >= 1 (saturation).
+     * Then: the final ratio after all steps is the product of the r_j (order independent); a step with Lambda L_j < 1 releases nothing (r = 1, chi unchanged: re-triggering); the
+     * cascade terminates at the first step after which chi < 1 (sub-saturation); the number of executed steps depends on the order of the circles (no confluence). The highest parent
+     * dimension never enters. Input [chi, Lambda, L_1, ..., L_k] (chi > 0, Lambda > 0, L_j > 0, 1 <= k <= 6). Rows (8 columns):
+     * 0: [chi, Lambda, k, prod r_j, flag(prod r_j identical for every ordering), #orderings, min #executed steps over orderings, max #executed steps];
+     * 1: [flag(order dependent: min != max), flag(some step with r_j = 1: re-trigger without release), #executed steps in the given order, chi after the given order, flag(terminated: chi < 1),
+     *    flag(sub-saturated after the first executed step), flag(the parent dimension is not an input), 0].
+     */
+    public static RationalMatrix cascadeEntropyRelease(Rational[] in) {
+        if(in.length<3||in.length>8) throw MathFailure.invalid("Supply [chi, Lambda, L_1, ..., L_k] with 1 <= k <= 6");
+        Rational chi=in[0], lam=in[1]; if(chi.signum()<=0||lam.signum()<=0) throw MathFailure.invalid("chi > 0 and Lambda > 0"); int k=in.length-2;
+        Rational[] r=new Rational[k]; boolean noRelease=false; Rational prod=ONE;
+        for(int j=0;j<k;j++) { Rational L=in[2+j]; if(L.signum()<=0) throw MathFailure.invalid("L_j > 0"); java.math.BigInteger fl=lam.multiply(L).numerator().divide(lam.multiply(L).denominator());
+            r[j]=Rational.of(1).divide(Rational.of(fl.multiply(java.math.BigInteger.valueOf(2)).add(java.math.BigInteger.ONE))); noRelease|=r[j].equals(ONE); prod=prod.multiply(r[j]); }
+        int[] idx=new int[k]; for(int j=0;j<k;j++) idx[j]=j; List<int[]> ps=new ArrayList<>(); perms53(idx,0,ps);
+        int mn=Integer.MAX_VALUE,mx=0; boolean same=true;
+        for(int[] pm:ps) { Rational c=chi, all=ONE; int steps=0; for(int j:pm) { all=all.multiply(r[j]); if(c.compareTo(ONE)>=0) { c=c.multiply(r[j]); steps++; } } same&=all.equals(prod); mn=Math.min(mn,steps); mx=Math.max(mx,steps); }
+        Rational c=chi; int steps=0; boolean subFirst=false; for(int j=0;j<k;j++) { if(c.compareTo(ONE)>=0) { c=c.multiply(r[j]); steps++; if(steps==1) subFirst=c.compareTo(ONE)<0; } }
+        Rational[] r0={chi,lam,R(k),prod,fl(same),R(ps.size()),R(mn),R(mx)};
+        Rational[] r1={fl(mn!=mx),fl(noRelease),R(steps),c,fl(c.compareTo(ONE)<0),fl(subFirst),ONE,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

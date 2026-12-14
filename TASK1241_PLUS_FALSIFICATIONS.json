@@ -1,0 +1,79 @@
+{
+ "session": 53,
+ "date": "2026-12-13",
+ "input_head": "4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a",
+ "parent": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session52 source IS on the remote: 4473b80 (parent 5128d81; placeholder author \"Your Name\", message \"upd\", unsigned). Its tree equals the Session52 local commit 61a2bdd plus a root pax_global_header (git-archive metadata), removed again in Session53. Session52 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten). GitHub reports 0 check runs for 4473b80: CI_NOT_RUN.",
+ "working_tree": "Session53 committed locally on top of 4473b80 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (minimum unresolved cut 6, see SIX_PATH_MATRIX); P2-P6 OPEN and independent",
+ "gates_passed": "0/36",
+ "next_task": "T1271",
+ "ci": "CI_NOT_RUN",
+ "theme": "P1 (CDT-DA/O) cut closure attempts: native graded Dixon carrier, joint-commutant repair, bridge arithmetic over all alpha, weak covariance, chiral spectrum and anomaly tensors, ray selectors and OP20, recursive KK Dirac operator, radion/fibre freezing, cascade entropy, generations by equivariant index, flavour, 2D CDT and torus continuum, OP11 history, non-Abelian BV, Higgs potential, couplings, recomputed P1 DAG",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-52)",
+ "falsifications": [
+  {
+   "id": "F53-1",
+   "claim": "A e (32-dim) is a left ideal of the even Dixon block (Session52 wording)",
+   "status": "FALSIFIED",
+   "evidence": "T1243: one-step closure 56, two-step 64; 48 basis left multiplications leave A e"
+  },
+  {
+   "id": "F53-2",
+   "claim": "The historical 16-span is the native graded carrier",
+   "status": "FALSIFIED",
+   "evidence": "T1243: historical span cap W_+ = 0"
+  },
+  {
+   "id": "F53-3",
+   "claim": "The pre-Session53 joint-commutant intersection is correct",
+   "status": "FALSIFIED",
+   "evidence": "T1244: IndexOutOfBoundsException (172 / 76) on 4473b80; repaired dims 12 / 18"
+  },
+  {
+   "id": "F53-4",
+   "claim": "Some alpha > 0 gives a rational J-bridge with a rational chirality label",
+   "status": "FALSIFIED",
+   "evidence": "T1245/T1246: class(D (-gamma)) = 2 or 3 for every alpha, every type"
+  },
+  {
+   "id": "F53-5",
+   "claim": "Native CDT covariance selects the diagonal weak su(2)",
+   "status": "FALSIFIED",
+   "evidence": "T1248: Schur block-diagonality; 6-dim allowed space"
+  },
+  {
+   "id": "F53-6",
+   "claim": "An S-invariant native selector picks the hypercharge ray",
+   "status": "FALSIFIED",
+   "evidence": "T1250: S acts as (p, q) -> (-p, q); Majorana rays exchanged"
+  },
+  {
+   "id": "F53-7",
+   "claim": "The centroid order-3 element produces three families",
+   "status": "FALSIFIED",
+   "evidence": "T1258: Omega acts as a scalar on the Q(J)-module"
+  },
+  {
+   "id": "F53-8",
+   "claim": "A zero-flux crystallographic holonomy on T^2 gives three families",
+   "status": "FALSIFIED",
+   "evidence": "T1259: max |equivariant index| = 1"
+  },
+  {
+   "id": "F53-9",
+   "claim": "The cascade stops at an order-independent dimension (mode-count model)",
+   "status": "FALSIFIED",
+   "evidence": "T1257: executed steps 1..3 over orderings"
+  },
+  {
+   "id": "F53-10",
+   "claim": "The 2D CDT ensemble fixes the slice size",
+   "status": "FALSIFIED",
+   "evidence": "T1262: <l> ~ (1/2) delta^(-1/2)"
+  }
+ ],
+ "historical": "Session52 F52-1..F52-8 remain valid (F52-1 sharpened by F53-1/F53-2)"
+}

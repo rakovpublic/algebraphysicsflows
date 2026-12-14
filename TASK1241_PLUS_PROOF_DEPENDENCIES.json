@@ -1,0 +1,331 @@
+{
+ "session": 53,
+ "date": "2026-12-13",
+ "input_head": "4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a",
+ "parent": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session52 source IS on the remote: 4473b80 (parent 5128d81; placeholder author \"Your Name\", message \"upd\", unsigned). Its tree equals the Session52 local commit 61a2bdd plus a root pax_global_header (git-archive metadata), removed again in Session53. Session52 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten). GitHub reports 0 check runs for 4473b80: CI_NOT_RUN.",
+ "working_tree": "Session53 committed locally on top of 4473b80 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (minimum unresolved cut 6, see SIX_PATH_MATRIX); P2-P6 OPEN and independent",
+ "gates_passed": "0/36",
+ "next_task": "T1271",
+ "ci": "CI_NOT_RUN",
+ "theme": "P1 (CDT-DA/O) cut closure attempts: native graded Dixon carrier, joint-commutant repair, bridge arithmetic over all alpha, weak covariance, chiral spectrum and anomaly tensors, ray selectors and OP20, recursive KK Dirac operator, radion/fibre freezing, cascade entropy, generations by equivariant index, flavour, 2D CDT and torus continuum, OP11 history, non-Abelian BV, Higgs potential, couplings, recomputed P1 DAG",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-52)",
+ "edges": [
+  [
+   "T1242",
+   "T1241"
+  ],
+  [
+   "T1243",
+   "T1241"
+  ],
+  [
+   "T1244",
+   "T1241"
+  ],
+  [
+   "T1245",
+   "T1243"
+  ],
+  [
+   "T1246",
+   "T1245"
+  ],
+  [
+   "T1247",
+   "T1243"
+  ],
+  [
+   "T1248",
+   "T1247"
+  ],
+  [
+   "T1249",
+   "T1248"
+  ],
+  [
+   "T1250",
+   "T1249"
+  ],
+  [
+   "T1251",
+   "T1250"
+  ],
+  [
+   "T1252",
+   "T1241"
+  ],
+  [
+   "T1253",
+   "T1252"
+  ],
+  [
+   "T1254",
+   "T1253"
+  ],
+  [
+   "T1255",
+   "T1254"
+  ],
+  [
+   "T1256",
+   "T1254"
+  ],
+  [
+   "T1256",
+   "T1252"
+  ],
+  [
+   "T1257",
+   "T1241"
+  ],
+  [
+   "T1258",
+   "T1245"
+  ],
+  [
+   "T1259",
+   "T1258"
+  ],
+  [
+   "T1260",
+   "T1259"
+  ],
+  [
+   "T1260",
+   "T1249"
+  ],
+  [
+   "T1261",
+   "T1260"
+  ],
+  [
+   "T1262",
+   "T1241"
+  ],
+  [
+   "T1263",
+   "T1262"
+  ],
+  [
+   "T1264",
+   "T1263"
+  ],
+  [
+   "T1265",
+   "T1241"
+  ],
+  [
+   "T1266",
+   "T1249"
+  ],
+  [
+   "T1266",
+   "T1267"
+  ],
+  [
+   "T1267",
+   "T1249"
+  ],
+  [
+   "T1268",
+   "T1249"
+  ],
+  [
+   "T1269",
+   "T1249"
+  ],
+  [
+   "T1269",
+   "T1268"
+  ],
+  [
+   "T1270",
+   "T1243"
+  ],
+  [
+   "T1270",
+   "T1245"
+  ],
+  [
+   "T1270",
+   "T1248"
+  ],
+  [
+   "T1270",
+   "T1250"
+  ],
+  [
+   "T1270",
+   "T1251"
+  ],
+  [
+   "T1270",
+   "T1253"
+  ],
+  [
+   "T1270",
+   "T1254"
+  ],
+  [
+   "T1270",
+   "T1255"
+  ],
+  [
+   "T1270",
+   "T1259"
+  ],
+  [
+   "T1270",
+   "T1263"
+  ],
+  [
+   "T1270",
+   "T1265"
+  ],
+  [
+   "T1270",
+   "T1266"
+  ],
+  [
+   "T1270",
+   "T1267"
+  ],
+  [
+   "T1243",
+   "T1214"
+  ],
+  [
+   "T1245",
+   "T1213"
+  ],
+  [
+   "T1247",
+   "T1217"
+  ],
+  [
+   "T1250",
+   "T1218"
+  ],
+  [
+   "T1252",
+   "T1220"
+  ],
+  [
+   "T1254",
+   "T1237"
+  ],
+  [
+   "T1255",
+   "T1234"
+  ],
+  [
+   "T1257",
+   "T1236"
+  ],
+  [
+   "T1259",
+   "T1227"
+  ],
+  [
+   "T1262",
+   "T1231"
+  ],
+  [
+   "T1265",
+   "T1233"
+  ],
+  [
+   "T1266",
+   "T1224"
+  ],
+  [
+   "T1270",
+   "T1212"
+  ]
+ ],
+ "rule": "edge [A, B]: A uses B (cross-session edges at the end)",
+ "p1_dag": {
+  "nodes": [
+   "CDT carrier",
+   "DA/O native carrier",
+   "CDT-DA/O bridge",
+   "colour",
+   "colour commutant",
+   "weak factor",
+   "u(1) ray",
+   "real structure/Majorana",
+   "product Dirac H / generalized identity",
+   "OP20 sign",
+   "chiral index",
+   "global group",
+   "local anomalies",
+   "BRST/BV",
+   "Higgs",
+   "Higgs potential",
+   "generations",
+   "Yukawa/flavour",
+   "gauge couplings",
+   "slice size N",
+   "RVM/KK matching",
+   "4D effective action",
+   "Dixon graded carrier W_+",
+   "both-isotype premise",
+   "radion stabilisation",
+   "fibre freezing",
+   "continuum limit",
+   "family index",
+   "OP11 data"
+  ],
+  "status": [
+   0,
+   0,
+   3,
+   0,
+   0,
+   1,
+   4,
+   1,
+   0,
+   4,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   3,
+   3,
+   1,
+   4,
+   1,
+   1,
+   0,
+   1,
+   3,
+   3,
+   4,
+   3,
+   4
+  ],
+  "status_code": {
+   "0": "derived",
+   "1": "conditional",
+   "2": "supplied",
+   "3": "falsified/no-go",
+   "4": "blocked/open"
+  },
+  "minimum_cut": [
+   "u(1) ray",
+   "BRST/BV",
+   "Higgs",
+   "generations",
+   "slice size N",
+   "RVM/KK matching"
+  ],
+  "source": "CCDRFinitePath.p1-derivation-graph-53 at [5, 3/4]"
+ }
+}

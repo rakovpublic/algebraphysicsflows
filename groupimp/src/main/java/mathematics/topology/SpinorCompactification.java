@@ -530,4 +530,89 @@ public final class SpinorCompactification {
         Rational[] r1={fl(Math.abs(ind)==1),R(indOne),fl(indOne==-ind),R(k),R(A.columns()),R(A.rows()),ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ============================================================================================ Session 53 (T1252, T1253)
+    static Rational r1h(boolean b) { return b?ONE:ZERO; }
+    /** n x n matrix of polynomials in (x1, x2). */
+    static final class PMN { final int n; final Map<Integer,Rational>[][] e; @SuppressWarnings("unchecked") PMN(int n) { this.n=n; e=new Map[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) e[i][j]=new TreeMap<>(); }
+        static PMN of(RationalMatrix m,Map<Integer,Rational> f) { int n=m.rows(); PMN o=new PMN(n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(m.get(i,j).signum()!=0) o.e[i][j]=pMul(f,Collections.singletonMap(0,m.get(i,j))); return o; }
+        PMN add(PMN b,Rational s) { PMN o=new PMN(n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) o.e[i][j]=pAdd(e[i][j],b.e[i][j],s); return o; }
+        PMN mul(PMN b) { PMN o=new PMN(n); for(int i=0;i<n;i++) for(int k=0;k<n;k++) { if(e[i][k].isEmpty()) continue; for(int j=0;j<n;j++) if(!b.e[k][j].isEmpty()) o.e[i][j]=pAdd(o.e[i][j],pMul(e[i][k],b.e[k][j]),ONE); } return o; }
+        PMN diff(int v) { PMN o=new PMN(n); for(int i=0;i<n;i++) for(int j=0;j<n;j++) o.e[i][j]=pDiff(e[i][j],v); return o; }
+        boolean isZero() { for(int i=0;i<n;i++) for(int j=0;j<n;j++) if(!e[i][j].isEmpty()) return false; return true; }
+        boolean same(PMN b) { return add(b,R(-1)).isZero(); } }
+    static PMN[] nZero(int n) { PMN[] o=new PMN[6]; for(int i=0;i<6;i++) o[i]=new PMN(n); return o; }
+    /** Composition of a first-order operator P with a first-order operator Q (components 0, d1, d2, d1d1, d1d2, d2d2). */
+    static PMN[] nCompose(PMN[] P,PMN[] Q) { int n=P[0].n; PMN[] o=nZero(n); for(int b=0;b<3;b++) o[b]=o[b].add(P[0].mul(Q[b]),ONE);
+        for(int a=1;a<=2;a++) { for(int b=0;b<3;b++) o[b]=o[b].add(P[a].mul(Q[b].diff(a)),ONE);
+            o[a]=o[a].add(P[a].mul(Q[0]),ONE); if(a==1) { o[3]=o[3].add(P[1].mul(Q[1]),ONE); o[4]=o[4].add(P[1].mul(Q[2]),ONE); } else { o[4]=o[4].add(P[2].mul(Q[1]),ONE); o[5]=o[5].add(P[2].mul(Q[2]),ONE); } }
+        for(int b=3;b<6;b++) if(!Q[b].isZero()||!P[b].isZero()) throw MathFailure.undefined("First-order operators required");
+        return o; }
+    static PMN[] nAdd(PMN[] a,PMN[] b,Rational s) { PMN[] o=new PMN[6]; for(int i=0;i<6;i++) o[i]=a[i].add(b[i],s); return o; }
+    static boolean nIsZero(PMN[] a) { for(PMN x:a) if(!x.isZero()) return false; return true; }
+    /** Realification [[A, -B], [B, A]] of the complex matrix A + i B. */
+    static RationalMatrix realify53(RationalMatrix A,RationalMatrix B) { int n=A.rows(); Rational[][] o=new Rational[2*n][2*n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) { o[i][j]=A.get(i,j); o[i][n+j]=B.get(i,j).negate(); o[n+i][j]=B.get(i,j); o[n+i][n+j]=A.get(i,j); } return new RationalMatrix(o); }
+    static RationalMatrix kronR(RationalMatrix a,RationalMatrix b) { int p=a.rows(),q=b.rows(); Rational[][] o=new Rational[p*q][p*q]; for(int i=0;i<p;i++) for(int j=0;j<p;j++) for(int k=0;k<q;k++) for(int l=0;l<q;l++) o[i*q+k][j*q+l]=a.get(i,j).multiply(b.get(k,l)); return new RationalMatrix(o); }
+    /** Real 8 x 8 Clifford generators gamma_1..gamma_4 (symmetric, anticommuting, squares 1) and the commuting complex structure J (J^2 = -1): realification of
+     *  sigma_1 (x) 1, sigma_2 (x) 1, sigma_3 (x) sigma_1, sigma_3 (x) sigma_2 on C^4. Index 4 is J. */
+    static RationalMatrix[] clifford4R() {
+        RationalMatrix z=m2(0,0,0,0), s1=m2(0,1,1,0), s2i=m2(0,-1,1,0) /* imaginary part of sigma_2 */, s3=m2(1,0,0,-1), I=RationalMatrix.identity(2), z4=kronR(z,z);
+        RationalMatrix g1=realify53(kronR(s1,I),z4), g2=realify53(z4,kronR(s2i,I)), g3=realify53(kronR(s3,s1),z4), g4=realify53(z4,kronR(s3,s2i));
+        RationalMatrix J=realify53(z4,RationalMatrix.identity(4));
+        return new RationalMatrix[]{g1,g2,g3,g4,J};
+    }
+    /**
+     * T1252 / T1253 (Session 53; P1). Two successive one-dimensional reductions D -> D-1 -> D-2 with a twisted torus fibre: radions m_1(x), m_2(x) (inverse radii), KK vectors A, B,
+     * constant twist C (fibre metric (dy_2 + C dy_1 + B)), fibre momenta k_1, k_2 and the two step orientations eps_1, eps_2. On real 8-component spinors (gamma_1..gamma_4, J) the
+     * reduced operator is D = sum_mu gamma_mu (d_mu - a_mu J) + eps_1 gamma_3 kappa_1 m_1 J + eps_2 gamma_4 k_2 m_2 J with the generated connection a = k_1 A + k_2 (B - C A) and the
+     * generated charge kappa_1 = k_1 - C k_2. Exact symbolic identities (quadratic polynomial fields, every coefficient compared):
+     * D^2 = D_{M,a}^2 + D_F^2 + X, X = J sum_mu gamma_mu (eps_1 kappa_1 gamma_3 d_mu m_1 + eps_2 k_2 gamma_4 d_mu m_2) (radion terms, no derivative part),
+     * D_F^2 = -(kappa_1^2 m_1^2 + k_2^2 m_2^2), D_{M,a}^2 = sum (d_mu - a_mu J)^2 - gamma_1 gamma_2 J F_12(a) (flux term), {Gamma, D} = 0 for Gamma = gamma_1 gamma_2 gamma_3 gamma_4 and
+     * arbitrary fields, and the oriented volume element gamma_1 gamma_2 (eps_1 gamma_3) (eps_2 gamma_4) = eps_1 eps_2 Gamma. Hence H (D^2 = D_M^2 + D_F^2) holds iff kappa_1 dm_1 = 0,
+     * k_2 dm_2 = 0 and F(a) = 0; when it fails the generalized identity above replaces it, and the chiral grading survives without H.
+     * Input [k1, k2, eps1, eps2, C, m1 (6), m2 (6), A1 (6), A2 (6), B1 (6), B2 (6)] (41 entries; polynomial coefficients of 1, x1, x2, x1^2, x1 x2, x2^2). Rows (8 columns):
+     * 0: [kappa_1, k_2, flag(principal symbol of D^2 is the Laplacian), flag(D^2 = D_{M,a}^2 + D_F^2 + X exactly), flag(D_F^2 = -(kappa_1^2 m_1^2 + k_2^2 m_2^2)),
+     *    flag(D_{M,a}^2 = sum (d - aJ)^2 - gamma_1 gamma_2 J F_12), flag({Gamma, D} = 0), flag(volume element = eps_1 eps_2 Gamma)];
+     * 1: [flag(X = 0), flag(kappa_1 dm_1 = 0 and k_2 dm_2 = 0), flag(X = 0 iff those), F_12(a) constant coefficient, flag(F_12(a) = 0), flag(H holds), flag(the twist generates the
+     *    connection term -k_2 C A and the charge shift -C k_2), flag(eps_1 eps_2 is not fixed by H: the identities hold for every sign choice)].
+     */
+    public static RationalMatrix recursiveKKDirac(Rational[] in) { return kk53(in,true); }
+    static RationalMatrix kk53(Rational[] in,boolean flip) {
+        if(in.length!=41) throw MathFailure.invalid("Supply [k1, k2, eps1, eps2, C, m1 (6), m2 (6), A1 (6), A2 (6), B1 (6), B2 (6)]");
+        Rational k1=in[0],k2=in[1],e1=in[2],e2=in[3],C=in[4]; if(!e1.multiply(e1).equals(ONE)||!e2.multiply(e2).equals(ONE)) throw MathFailure.invalid("eps1, eps2 must be +1 or -1");
+        RationalMatrix[] g=clifford4R(); int n=8; RationalMatrix J=g[4], G=g[0].multiply(g[1]).multiply(g[2]).multiply(g[3]);
+        Map<Integer,Rational> m1=quad(in,5),m2=quad(in,11),A1=quad(in,17),A2=quad(in,23),B1=quad(in,29),B2=quad(in,35);
+        Rational kap=k1.subtract(C.multiply(k2));
+        Map<Integer,Rational> a1=pAdd(pAdd(pMul(A1,Collections.singletonMap(0,k1)),pMul(B1,Collections.singletonMap(0,k2)),ONE),pMul(A1,Collections.singletonMap(0,k2.multiply(C))),R(-1));
+        Map<Integer,Rational> a2=pAdd(pAdd(pMul(A2,Collections.singletonMap(0,k1)),pMul(B2,Collections.singletonMap(0,k2)),ONE),pMul(A2,Collections.singletonMap(0,k2.multiply(C))),R(-1));
+        Map<Integer,Rational> one=Collections.singletonMap(0,ONE);
+        PMN[] DM=nZero(n); DM[1]=PMN.of(g[0],one); DM[2]=PMN.of(g[1],one); DM[0]=PMN.of(g[0].multiply(J),a1).add(PMN.of(g[1].multiply(J),a2),ONE).add(new PMN(n),ONE); DM[0]=new PMN(n).add(DM[0],R(-1));
+        PMN F=PMN.of(g[2].multiply(J).scale(e1.multiply(kap)),m1).add(PMN.of(g[3].multiply(J).scale(e2.multiply(k2)),m2),ONE);
+        PMN[] DF=nZero(n); DF[0]=F; PMN[] D=nAdd(DM,DF,ONE);
+        PMN[] D2=nCompose(D,D), DM2=nCompose(DM,DM); PMN F2=F.mul(F);
+        boolean sym=D2[3].same(PMN.of(RationalMatrix.identity(n),one))&&D2[5].same(PMN.of(RationalMatrix.identity(n),one))&&D2[4].isZero();
+        PMN X=PMN.of(J.multiply(g[0]).multiply(g[2]).scale(e1.multiply(kap)),pDiff(m1,1)).add(PMN.of(J.multiply(g[1]).multiply(g[2]).scale(e1.multiply(kap)),pDiff(m1,2)),ONE)
+            .add(PMN.of(J.multiply(g[0]).multiply(g[3]).scale(e2.multiply(k2)),pDiff(m2,1)),ONE).add(PMN.of(J.multiply(g[1]).multiply(g[3]).scale(e2.multiply(k2)),pDiff(m2,2)),ONE);
+        PMN[] rest=nAdd(nAdd(D2,DM2,R(-1)),nZero(n),ONE); rest[0]=rest[0].add(F2,R(-1)).add(X,R(-1));
+        boolean ident=nIsZero(rest);
+        Map<Integer,Rational> sq=pAdd(pMul(pMul(m1,m1),Collections.singletonMap(0,kap.multiply(kap))),pMul(pMul(m2,m2),Collections.singletonMap(0,k2.multiply(k2))),ONE);
+        boolean fsq=F2.same(PMN.of(RationalMatrix.identity(n).scale(R(-1)),sq));
+        // D_{M,a}^2 = sum (d - a J)^2 - g1 g2 J F12
+        Map<Integer,Rational> F12=pAdd(pDiff(a2,1),pDiff(a1,2),R(-1));
+        PMN[] lap=nZero(n); lap[3]=PMN.of(RationalMatrix.identity(n),one); lap[5]=PMN.of(RationalMatrix.identity(n),one); lap[1]=PMN.of(J.scale(R(-2)),a1); lap[2]=PMN.of(J.scale(R(-2)),a2);
+        lap[0]=PMN.of(J.scale(R(-1)),pAdd(pDiff(a1,1),pDiff(a2,2),ONE)).add(PMN.of(RationalMatrix.identity(n).scale(R(-1)),pAdd(pMul(a1,a1),pMul(a2,a2),ONE)),ONE)
+            .add(PMN.of(g[0].multiply(g[1]).multiply(J).scale(R(-1)),F12),ONE);
+        boolean dm2=nIsZero(nAdd(DM2,lap,R(-1)));
+        boolean anti=true; PMN Gp=PMN.of(G,one); for(int b=0;b<3;b++) anti&=Gp.mul(D[b]).add(D[b].mul(Gp),ONE).isZero();
+        boolean vol=g[0].multiply(g[1]).multiply(g[2].scale(e1)).multiply(g[3].scale(e2)).equals(G.scale(e1.multiply(e2)));
+        Rational[] r0={kap,k2,fl(sym),fl(ident),fl(fsq),fl(dm2),fl(anti),fl(vol)};
+        boolean xz=X.isZero(); boolean dmz=(kap.signum()==0||(pDiff(m1,1).isEmpty()&&pDiff(m1,2).isEmpty()))&&(k2.signum()==0||(pDiff(m2,1).isEmpty()&&pDiff(m2,2).isEmpty()));
+        boolean H=ident&&xz&&F12.isEmpty();
+        // the twist terms: a - (k1 A + k2 B) = -k2 C A and kappa_1 - k1 = -C k2
+        boolean twist=pAdd(a1,pAdd(pMul(A1,Collections.singletonMap(0,k1)),pMul(B1,Collections.singletonMap(0,k2)),ONE),R(-1)).equals(pMul(A1,Collections.singletonMap(0,k2.multiply(C).negate())))&&kap.subtract(k1).equals(C.multiply(k2).negate());
+        boolean signFree=true; if(flip) { for(int t=1;t<4;t++) { Rational[] o=in.clone(); if((t&1)!=0) o[2]=o[2].negate(); if((t&2)!=0) o[3]=o[3].negate(); RationalMatrix q=kk53(o,false);
+            signFree&=q.get(0,3).equals(ONE)&&q.get(0,6).equals(ONE)&&q.get(1,5).equals(r1h(H)); } }
+        Rational[] r1={fl(xz),fl(dmz),fl(xz==dmz),F12.getOrDefault(0,ZERO),fl(F12.isEmpty()),fl(H),fl(twist),fl(signFree)};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

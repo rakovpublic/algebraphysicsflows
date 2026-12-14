@@ -303,4 +303,94 @@ public final class DixonMinimalLeftIdeal implements Serializable {
         return out;
     }
     static int colourInvariantDimension(List<RationalDixonZ2> span,List<RationalMatrix> der) { return qRank(colourInvariantPart(span,der)); }
+
+    // ============================================================================================ Session 53 (T1243)
+    /** Real 64-dim coordinates of an even Dixon element (the first 64 entries of {@link RationalDixonZ2#toVector}). */
+    static Rational[] even53(RationalDixonZ2 x) { RationalVector v=x.toVector(); for(int r=64;r<128;r++) if(v.get(r).signum()!=0) throw mathematics.core.MathFailure.undefined("Element not in the even block"); Rational[] o=new Rational[64]; for(int r=0;r<64;r++) o[r]=v.get(r); return o; }
+    static RationalDixonZ2 evenBasis53(int r) { int n=r/2; RationalDixonZ2 b=RationalDixonZ2.basis(n/8,n%8); return r%2==0?b:complexI().multiply(b); }
+    /** Matrix of y -> x y (left) or y -> y x (right) on the even block (64 x 64, exact). */
+    static RationalMatrix mult53(RationalDixonZ2 x,boolean left) { Rational[][] a=new Rational[64][64]; for(int c=0;c<64;c++) { Rational[] col=even53(left?x.multiply(evenBasis53(c)):evenBasis53(c).multiply(x)); for(int r=0;r<64;r++) a[r][c]=col[r]; } return new RationalMatrix(a); }
+    /** Matrix of a derivation of O acting on the octonion tensor factor (even block). */
+    static RationalMatrix derivation53(RationalMatrix d) { Rational[][] a=new Rational[64][64]; for(int c=0;c<64;c++) { Rational[] col=even53(actOctonionFactor(d,evenBasis53(c))); for(int r=0;r<64;r++) a[r][c]=col[r]; } return new RationalMatrix(a); }
+    /** Column basis of the column space of the horizontal concatenation of the given matrices. */
+    static RationalMatrix colBasis53(List<RationalMatrix> ms) { int rows=ms.get(0).rows(); List<Rational[]> cols=new ArrayList<>(); for(RationalMatrix m:ms) for(int j=0;j<m.columns();j++) { Rational[] c=new Rational[rows]; for(int i=0;i<rows;i++) c[i]=m.get(i,j); cols.add(c); }
+        Rational[][] t=cols.toArray(new Rational[0][]); List<RationalVector> rs=new RationalMatrix(t).rowSpace(); Rational[][] b=new Rational[rows][rs.size()]; for(int j=0;j<rs.size();j++) for(int i=0;i<rows;i++) b[i][j]=rs.get(j).get(i); return new RationalMatrix(b); }
+    static RationalMatrix hcat53(RationalMatrix a,RationalMatrix b) { Rational[][] o=new Rational[a.rows()][a.columns()+b.columns()]; for(int i=0;i<a.rows();i++) { for(int j=0;j<a.columns();j++) o[i][j]=a.get(i,j); for(int j=0;j<b.columns();j++) o[i][a.columns()+j]=b.get(i,j); } return new RationalMatrix(o); }
+    /** Restriction of L to the invariant column space of B (B full column rank); null when the space is not invariant. */
+    static RationalMatrix restrict53(RationalMatrix L,RationalMatrix B,RationalMatrix Bp) { RationalMatrix LB=L.multiply(B), c=Bp.multiply(LB); return B.multiply(c).equals(LB)?c:null; }
+    /** Projector onto the common kernel of the generators along the sum of their images (the isotypic splitting of a completely reducible action). */
+    static RationalMatrix isotypeProjector53(List<RationalMatrix> T,int n) {
+        Rational[][] st=new Rational[T.size()*n][n]; for(int a=0;a<T.size();a++) for(int r=0;r<n;r++) for(int c=0;c<n;c++) st[a*n+r][c]=T.get(a).get(r,c);
+        List<RationalVector> ker=new RationalMatrix(st).nullspace(); RationalMatrix Im=colBasis53(T); int k=ker.size();
+        if(k+Im.columns()!=n) throw mathematics.core.MathFailure.undefined("Kernel and image sum do not split the space");
+        Rational[][] b=new Rational[n][n]; for(int i=0;i<n;i++) { for(int j=0;j<k;j++) b[i][j]=ker.get(j).get(i); for(int j=0;j<Im.columns();j++) b[i][k+j]=Im.get(i,j); }
+        RationalMatrix B=new RationalMatrix(b); Rational[][] d=new Rational[n][n]; for(int i=0;i<n;i++) for(int j=0;j<n;j++) d[i][j]=(i==j&&i<k)?Rational.ONE:Rational.ZERO;
+        return B.multiply(new RationalMatrix(d)).multiply(B.inverse());
+    }
+    static RationalMatrix leftInverse53(RationalMatrix B) { RationalMatrix Bt=B.transpose(); return Bt.multiply(B).inverse().multiply(Bt); }
+    /**
+     * T1243 (Session 53; P1). The true native Dixon carrier. The span A e = {x e} of the even block C (x) H (x) O (e = (1 + i_C l)/2) is 32-dimensional but, the algebra
+     * being non-associative, it is NOT closed under left multiplication; its left-multiplication closure is the whole even block. The native submodules of the
+     * left-multiplication action are W_p = (C (x) H (x) O) p for primitive idempotents p of the associative factor C (x) H (right multiplication by p commutes with every
+     * left multiplication because C (x) H and O are separate tensor factors); here p = (1 + i_C i_H)/2. On W_p the native grading G = L_{i_C l} (G^2 = 1, the left action of
+     * the Witt element) splits W_p = W_+ (+) W_-, 16 + 16. W_+ is preserved by C (x) H, by L_l and by the colour derivations (the even part of the left action), and every
+     * octonion unit orthogonal to {1, l} maps W_+ to W_- (odd part). Input [0]. Rows (8 columns):
+     * 0: [Q-dim A e, Q-dim of its left-multiplication closure (one step), (two steps), #basis left multiplications not preserving A e, Q-dim W_p, flag(W_p invariant under all 64
+     *    basis left multiplications), dim of the commutant of the left action on W_p (field of scalars), flag(p idempotent and commutes with i_C)];
+     * 1: [flag(G^2 = 1), dim W_+, dim W_-, flag(W_+ invariant under the colour derivations fixing l, under L_{i_H}, L_{j_H}, L_{k_H}, L_{i_C}, L_l), #octonion units e_o (o not 0, 4)
+     *    mapping W_+ into W_-, flag(J = L_{i_C} on W_+ has J^2 = -1), Q-dim of (historical 16-span) cap W_+, flag(W_+ is not a left ideal: closure exceeds 16)];
+     * 2: [colour-singlet dim on W_+, dim Comm(colour) on W_+, dim Comm(colour, J), dim Comm(colour, J, left H), rank of left H on the singlet isotype, on the triplet isotype,
+     *    flag(left H acts on both colour isotypes with one parameter: the both-isotype weak action is native on W_+), flag(left H commutes with colour and J on W_+)];
+     * 3: [colour-singlet dim on W_-, dim Comm(colour) on W_-, dim Comm(colour, J) on W_-, flag(the real invariants of (W_+, colour, J) equal those of the CDT + sector and of the
+     *    historical span: 4 / 24 / 16), dim of the abelian generators commuting with colour, J and left H on W_+, 0, 0, 0].
+     */
+    private static volatile RationalMatrix GRADED53;
+    public static RationalMatrix nativeGradedCarrier(Rational[] in) {
+        if(in.length!=1||in[0].signum()!=0) throw mathematics.core.MathFailure.invalid("Supply [0]");
+        RationalMatrix memo=GRADED53; if(memo!=null) return memo; memo=nativeGradedCarrier53(); GRADED53=memo; return memo;
+    }
+    /** Uncached computation behind {@link #nativeGradedCarrier} (the result is input independent and immutable). */
+    static RationalMatrix nativeGradedCarrier53() {
+        RationalDixonZ2 e=wittVacuum(), iC=complexI(), l=octonionUnit(4), iH=quaternionUnit(1), jH=quaternionUnit(2), kH=quaternionUnit(3);
+        List<RationalMatrix> Ls=new ArrayList<>(); for(int r=0;r<64;r++) Ls.add(mult53(evenBasis53(r),true));
+        RationalMatrix Ae=colBasis53(Collections.singletonList(mult53(e,false))); int dAe=Ae.columns();
+        List<RationalMatrix> step=new ArrayList<>(); step.add(Ae); for(RationalMatrix L:Ls) step.add(L.multiply(Ae)); RationalMatrix C1=colBasis53(step);
+        List<RationalMatrix> step2=new ArrayList<>(); step2.add(C1); for(RationalMatrix L:Ls) step2.add(L.multiply(C1)); int c2=colBasis53(step2).columns();
+        RationalMatrix AeP=leftInverse53(Ae); int notPres=0; for(RationalMatrix L:Ls) if(restrict53(L,Ae,AeP)==null) notPres++;
+        RationalDixonZ2 p=RationalDixonZ2.ONE.add(iC.multiply(iH)).scale(HALF);
+        RationalMatrix W=colBasis53(Collections.singletonList(mult53(p,false))), Wp=leftInverse53(W); int dW=W.columns();
+        boolean allInv=true; List<RationalMatrix> LW=new ArrayList<>(); for(RationalMatrix L:Ls) { RationalMatrix r=restrict53(L,W,Wp); if(r==null) { allInv=false; break; } LW.add(r); }
+        List<RationalMatrix> gens=new ArrayList<>(); if(allInv) for(int r=0;r<64;r+=1) { int n=r/2; if(r%2==1&&n!=0) continue; if(n/8!=0&&n%8!=0) continue; gens.add(LW.get(r)); }
+        int field=DAOCommutantDerivation.commutantSkew52(gens,null,dW).size();
+        boolean pOk=p.isIdempotent()&&p.multiply(iC).equals(iC.multiply(p));
+        Rational[] r0={Rational.of(dAe),Rational.of(C1.columns()),Rational.of(c2),Rational.of(notPres),Rational.of(dW),fl(allInv),Rational.of(field),fl(pOk)};
+        RationalMatrix G=restrict53(mult53(iC.multiply(l),true),W,Wp); RationalMatrix I=RationalMatrix.identity(dW); boolean g2=G.multiply(G).equals(I);
+        RationalMatrix Pp=I.add(G).scale(HALF), Pm=I.subtract(G).scale(HALF);
+        RationalMatrix Wpl=W.multiply(colBasis53(Collections.singletonList(Pp))), Wmi=W.multiply(colBasis53(Collections.singletonList(Pm)));
+        RationalMatrix WplP=leftInverse53(Wpl), WmiP=leftInverse53(Wmi);
+        List<RationalMatrix> der=octonionColourDerivations(); List<RationalMatrix> colP=new ArrayList<>(),colM=new ArrayList<>(); boolean inv=true;
+        for(RationalMatrix d:der) { RationalMatrix D=derivation53(d); RationalMatrix a=restrict53(D,Wpl,WplP), b=restrict53(D,Wmi,WmiP); inv&=a!=null&&b!=null; if(a!=null) colP.add(a); if(b!=null) colM.add(b); }
+        RationalMatrix[] H=new RationalMatrix[3]; RationalDixonZ2[] hq={iH,jH,kH}; for(int t=0;t<3;t++) { H[t]=restrict53(mult53(hq[t],true),Wpl,WplP); inv&=H[t]!=null; }
+        RationalMatrix J=restrict53(mult53(iC,true),Wpl,WplP), Ll=restrict53(mult53(l,true),Wpl,WplP); inv&=J!=null&&Ll!=null;
+        int odd=0; for(int o=1;o<8;o++) { if(o==4) continue; RationalMatrix X=mult53(octonionUnit(o),true).multiply(Wpl); if(colBasis53(Arrays.asList(Wmi,X)).columns()==Wmi.columns()) odd++; }
+        int d16=Wpl.columns(); boolean j2=J!=null&&J.multiply(J).equals(RationalMatrix.identity(d16).scale(Rational.of(-1)));
+        List<RationalMatrix> occ=new ArrayList<>(); Rational[][] oc=new Rational[64][16]; for(int o=0;o<8;o++) { Rational[] a=even53(octonionUnit(o).multiply(e)), b=even53(quaternionUnit(2).multiply(octonionUnit(o)).multiply(e)); for(int r=0;r<64;r++) { oc[r][2*o]=a[r]; oc[r][2*o+1]=b[r]; } }
+        RationalMatrix Occ=new RationalMatrix(oc); int rOcc=Occ.rank(); int cap=rOcc+d16-colBasis53(Arrays.asList(Occ,Wpl)).columns();
+        List<RationalMatrix> stp=new ArrayList<>(); stp.add(Wpl); for(RationalMatrix L:Ls) stp.add(L.multiply(Wpl)); int clo=colBasis53(stp).columns();
+        Rational[] r1={fl(g2),Rational.of(d16),Rational.of(Wmi.columns()),fl(inv),Rational.of(odd),fl(j2),Rational.of(cap),fl(clo>16)};
+        RationalMatrix G16=RationalMatrix.identity(d16); RationalMatrix Ps=isotypeProjector53(colP,d16), Pt=G16.subtract(Ps);
+        // Ps is a projector commuting with colour (Euclidean coordinates on W_+ need not be invariant, so verify)
+        boolean psOk=Ps.multiply(Ps).equals(Ps); for(RationalMatrix t:colP) psOk&=t.multiply(Ps).equals(Ps.multiply(t));
+        int sP=Ps.rank(); int cc=DAOCommutantDerivation.commutantSkew52(colP,null,d16).size();
+        List<RationalMatrix> cj=new ArrayList<>(colP); cj.add(J); int ccj=DAOCommutantDerivation.commutantSkew52(cj,null,d16).size();
+        List<RationalMatrix> cjh=new ArrayList<>(cj); cjh.addAll(Arrays.asList(H)); int ccjh=DAOCommutantDerivation.commutantSkew52(cjh,null,d16).size();
+        int hs=0,ht=0; boolean hcomm=true; for(RationalMatrix h:H) { hs=Math.max(hs,Ps.multiply(h).multiply(Ps).rank()); ht=Math.max(ht,Pt.multiply(h).multiply(Pt).rank()); hcomm&=h.multiply(Ps).equals(Ps.multiply(h)); for(RationalMatrix x:cj) hcomm&=h.multiply(x).equals(x.multiply(h)); }
+        Rational[] r2={Rational.of(sP),Rational.of(cc),Rational.of(ccj),Rational.of(ccjh),Rational.of(hs),Rational.of(ht),fl(psOk&&hs>0&&ht>0&&hcomm),fl(hcomm)};
+        RationalMatrix Jm=restrict53(mult53(iC,true),Wmi,WmiP); RationalMatrix Gm=RationalMatrix.identity(Wmi.columns()); RationalMatrix Psm=isotypeProjector53(colM,Wmi.columns());
+        int ccm=DAOCommutantDerivation.commutantSkew52(colM,null,Wmi.columns()).size(); List<RationalMatrix> cjm=new ArrayList<>(colM); cjm.add(Jm); int ccjm=DAOCommutantDerivation.commutantSkew52(cjm,null,Wmi.columns()).size();
+        // abelian generators: elements of Comm(colour, J, H) that are skew for an invariant form are the J P_s, J P_t combinations; their span dimension over Q:
+        int ab=0; { List<RationalMatrix> zs=DAOCommutantDerivation.commutantSkew52(cjh,null,d16); List<RationalMatrix> cand=Arrays.asList(J.multiply(Ps),J.multiply(Pt)); int inSpan=0; for(RationalMatrix x:cand) { List<RationalMatrix> t=new ArrayList<>(zs); t.add(x); if(DAOCommutantDerivation.spanRank52(t)==DAOCommutantDerivation.spanRank52(zs)) inSpan++; } ab=inSpan; }
+        Rational[] r3={Rational.of(Psm.rank()),Rational.of(ccm),Rational.of(ccjm),fl(sP==4&&cc==24&&ccj==16),Rational.of(ab),Rational.ZERO,Rational.ZERO,Rational.ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2,r3});
+    }
 }

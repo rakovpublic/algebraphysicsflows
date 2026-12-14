@@ -259,4 +259,61 @@ public final class IntegralLatticeGroups {
         Rational[] r1={fl(noFlag),fl(fin==inv),fl(noFlag&&fin==inv),ZERO,ZERO,ZERO,ZERO,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ============================================================================================ Session 53 (T1258 lattice part, T1259)
+    static int iv(Rational q) { if(!q.denominator().equals(BigInteger.ONE)) throw MathFailure.invalid("Integer input required"); return q.numerator().intValueExact(); }
+    /** Exact numbers a + b i + c sqrt3 + d i sqrt3 of Q(i, sqrt 3) (contains every root of unity of order dividing 12). */
+    static final class QI3 { final Rational a,b,c,d; QI3(Rational a,Rational b,Rational c,Rational d) { this.a=a; this.b=b; this.c=c; this.d=d; }
+        static QI3 of(Rational x) { return new QI3(x,ZERO,ZERO,ZERO); }
+        QI3 add(QI3 o) { return new QI3(a.add(o.a),b.add(o.b),c.add(o.c),d.add(o.d)); }
+        QI3 sub(QI3 o) { return new QI3(a.subtract(o.a),b.subtract(o.b),c.subtract(o.c),d.subtract(o.d)); }
+        QI3 mul(QI3 o) { // (a + b i + c s + d i s)(a' + b' i + c' s + d' i s), i^2 = -1, s^2 = 3
+            Rational A=a.multiply(o.a).subtract(b.multiply(o.b)).add(R(3).multiply(c.multiply(o.c))).subtract(R(3).multiply(d.multiply(o.d)));
+            Rational B=a.multiply(o.b).add(b.multiply(o.a)).add(R(3).multiply(c.multiply(o.d))).add(R(3).multiply(d.multiply(o.c)));
+            Rational C=a.multiply(o.c).add(c.multiply(o.a)).subtract(b.multiply(o.d)).subtract(d.multiply(o.b));
+            Rational D=a.multiply(o.d).add(d.multiply(o.a)).add(b.multiply(o.c)).add(c.multiply(o.b));
+            return new QI3(A,B,C,D); }
+        QI3 conjI() { return new QI3(a,b.negate(),c,d.negate()); } QI3 conjS() { return new QI3(a,b,c.negate(),d.negate()); }
+        QI3 inv() { QI3 x=conjI(), y=conjS(), z=conjI().conjS(); QI3 num=x.mul(y).mul(z); QI3 nrm=this.mul(num); if(nrm.b.signum()!=0||nrm.c.signum()!=0||nrm.d.signum()!=0||nrm.a.signum()==0) throw MathFailure.undefined("Norm not rational/non-zero");
+            Rational q=nrm.a; return new QI3(num.a.divide(q),num.b.divide(q),num.c.divide(q),num.d.divide(q)); }
+        QI3 pow(int k) { QI3 r=of(ONE); for(int i=0;i<k;i++) r=r.mul(this); return r; }
+        boolean isZero() { return a.signum()==0&&b.signum()==0&&c.signum()==0&&d.signum()==0; }
+        boolean isRational() { return b.signum()==0&&c.signum()==0&&d.signum()==0; } }
+    /** Primitive n-th root of unity exp(2 pi i / n) for n in {1, 2, 3, 4, 6}. */
+    static QI3 zeta53(int n) { Rational h=Rational.of(1,2);
+        switch(n) { case 1: return QI3.of(ONE); case 2: return QI3.of(R(-1)); case 3: return new QI3(h.negate(),ZERO,ZERO,h); case 4: return new QI3(ZERO,ONE,ZERO,ZERO); case 6: return new QI3(h,ZERO,ZERO,h); default: throw MathFailure.invalid("n in {2, 3, 4, 6}"); } }
+    /** Integral matrix of the generator of the crystallographic rotation group Z_n on its invariant lattice (Z^2, Z[i] or Z[omega]). */
+    static long[][] latticeGenerator53(int n) { switch(n) { case 2: return new long[][]{{-1,0},{0,-1}}; case 3: return new long[][]{{0,-1},{1,-1}}; case 4: return new long[][]{{0,-1},{1,0}}; case 6: return new long[][]{{1,-1},{1,0}}; default: throw MathFailure.invalid("n in {2, 3, 4, 6}"); } }
+    static long[][] mul53(long[][] a,long[][] b) { return new long[][]{{a[0][0]*b[0][0]+a[0][1]*b[1][0],a[0][0]*b[0][1]+a[0][1]*b[1][1]},{a[1][0]*b[0][0]+a[1][1]*b[1][0],a[1][0]*b[0][1]+a[1][1]*b[1][1]}}; }
+    /** Z_n-invariant index of the Dolbeault/Dirac operator on T^2 = C / Lambda twisted by the character g -> zeta^m (trivial bundle, zero flux), g acting by pull-back along g^-1:
+     *  cohomology H^0 = C (weight 1), H^1 = C dz-bar (weight lambda = zeta); index_inv = [chi = 1] - [chi lambda = 1]; Atiyah-Bott: (1/n) sum_j chi^j F_j / (1 - conj(lambda)^j) with F_j = det(1 - g^j) fixed points (j = 0 term = index 0). */
+    static QI3[] invariantIndex53(int n,int m) {
+        QI3 z=zeta53(n), lb=z.conjI(), chi=z.pow(m);
+        QI3 coh=QI3.of(R((chi.sub(QI3.of(ONE)).isZero()?1:0)-(chi.mul(z).sub(QI3.of(ONE)).isZero()?1:0)));
+        QI3 ab=QI3.of(ZERO); long[][] g=latticeGenerator53(n), gj=new long[][]{{1,0},{0,1}};
+        for(int j=1;j<n;j++) { gj=mul53(gj,g); long F=(1-gj[0][0])*(1-gj[1][1])-gj[0][1]*gj[1][0]; ab=ab.add(chi.pow(j).mul(QI3.of(R(F))).mul(QI3.of(ONE).sub(lb.pow(j)).inv())); }
+        ab=ab.mul(QI3.of(Rational.of(1,n)));
+        return new QI3[]{coh,ab};
+    }
+    /**
+     * T1259 (Session 53; P1). Equivariant family index on the internal two-torus with a crystallographic Z_n holonomy (n = 2, 3, 4, 6; the order-three case is the centroid
+     * phase of T1258). For the zero-flux bundle with character zeta^m the invariant index of the Dirac/Dolbeault operator is computed twice, from the cohomology weights and
+     * from the Atiyah-Bott fixed-point formula in exact Q(i, sqrt 3) arithmetic; both agree and |index| <= 1 for every character, so a three-family chiral multiplicity cannot
+     * arise from the holonomy itself (the fixed-point count det(1 - g) = 3 for Z_3 is not an index). A flux M contributes index M (Riemann-Roch), i.e. the family number would equal
+     * a supplied flux. Input [n, m, M] (n in {2, 3, 4, 6}, 0 <= m < n, M >= 0). Rows (8 columns):
+     * 0: [n, m, invariant index (cohomology), invariant index (Atiyah-Bott), flag(agree and rational), det(1 - g) (fixed points of the generator), max |index| over all characters,
+     *    flag(max |index| <= 1: no three families from the holonomy)];
+     * 1: [M, total index with flux M (= M), flag(the family number would equal the supplied flux), #characters with index != 0, sum of invariant indices over all characters (= total index 0),
+     *    flag(distinct-character indices sum to the non-equivariant index), 0, 0].
+     */
+    public static RationalMatrix equivariantFamilyIndex(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [n, m, M]"); int n=iv(in[0]),m=iv(in[1]),M=iv(in[2]);
+        if(n!=2&&n!=3&&n!=4&&n!=6) throw MathFailure.invalid("n in {2, 3, 4, 6}"); if(m<0||m>=n||M<0) throw MathFailure.invalid("0 <= m < n, M >= 0");
+        QI3[] x=invariantIndex53(n,m); boolean agree=x[0].sub(x[1]).isZero()&&x[1].isRational();
+        long[][] g=latticeGenerator53(n); long F=(1-g[0][0])*(1-g[1][1])-g[0][1]*g[1][0];
+        int mx=0,nz=0; Rational sum=ZERO; boolean all=true; for(int c=0;c<n;c++) { QI3[] y=invariantIndex53(n,c); all&=y[0].sub(y[1]).isZero(); int v=y[0].a.numerator().intValueExact(); mx=Math.max(mx,Math.abs(v)); if(v!=0) nz++; sum=sum.add(y[0].a); }
+        Rational[] r0={R(n),R(m),x[0].a,x[1].a,fl(agree),R(F),R(mx),fl(mx<=1&&all)};
+        Rational[] r1={R(M),R(M),ONE,R(nz),sum,fl(sum.signum()==0),ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

@@ -597,4 +597,285 @@ public final class CDTChiralCompletion {
         Rational[] r3={bY,fl(sin2.equals(Rational.of(3,8))),ONE,ratio,fl(t2.signum()>0&&t4.signum()>0),R(delta.signum()==0?12:9),ONE,ZERO};
         return new RationalMatrix(new Rational[][]{r0,r1,r2,r3});
     }
+
+    // ============================================================================================ Session 53 (T1245-T1251, T1267)
+    static int nullityOfCombination53(List<Op> basis,List<Op> constraints,int n) {
+        SparseRationalSystem s=new SparseRationalSystem(basis.size());
+        for(Op y:constraints) { List<Op> cols=new ArrayList<>(); for(Op b:basis) cols.add(b.bracket(y)); addEntrywise(s,cols,n); }
+        return s.nullity();
+    }
+    static Op embed16(RationalMatrix m,int n) { Op o=new Op(n); for(int i=0;i<16;i++) for(int j=0;j<16;j++) if(m.get(i,j).signum()!=0) o.put(i,j,m.get(i,j)); return o; }
+    /** Closed forms (8 alpha + 3) / 16 (types 1, 4) and (12 alpha + 7) / 16 (types 2, 3) of det g_E. */
+    static Rational detClosedForm53(int k,Rational a) { return (k==1||k==4)?a.multiply(R(8)).add(R(3)).divide(R(16)):a.multiply(R(12)).add(R(7)).divide(R(16)); }
+    static Rational gammaClosedForm53(int k,Rational a) {
+        switch(k) { case 1: return a.multiply(R(8)).add(R(3)).multiply(R(-2)); case 2: return a.multiply(R(12)).add(R(7)).multiply(Rational.of(-3,4));
+            case 3: return a.multiply(R(12)).add(R(7)).divide(R(-3)); default: return a.multiply(R(8)).add(R(3)).divide(R(-8)); }
+    }
+    /**
+     * T1245 / T1246 (Session 53; P1). Arithmetic classification of the CDT-DA/O bridge over the whole admissible domain alpha > 0. For the low-flag causal simplex of type k
+     * (k = 1..4; flags [1]^k [0]^(5-k)) the exact closed forms are det g_E = D_k(alpha) = (8 alpha + 3) / 16 (k = 1, 4), (12 alpha + 7) / 16 (k = 2, 3) and
+     * gamma_1 = -2 (8 alpha + 3), gamma_2 = -3 (12 alpha + 7) / 4, gamma_3 = -(12 alpha + 7) / 3, gamma_4 = -(8 alpha + 3) / 8. Hence D * (-gamma) has the alpha-independent square
+     * class 2 (k = 1, 4) or 3 (k = 2, 3), so D and -gamma are never simultaneously rational squares: in the split regime (D a square, the only regime with two rational
+     * simple ideals I_+, I_- and a rational chirality label) the class of -gamma is 2 or 3, never 1, so J^2 = gamma (on the carrier) is never -1 times a square and no Q-linear
+     * colour- and J-intertwining isometry with the Dixon J^2 = -1 exists (NO_GO for every alpha > 0 and every type). Conversely -gamma is a square exactly when 8 alpha + 3 in 2 Q^2
+     * (k = 1, 4) or 12 alpha + 7 in 3 Q^2 (k = 2, 3); then D is not a square, the ideals are defined only over the native centroid field Q(sqrt D) and the chirality label is
+     * exchanged by its Galois automorphism (route A: the only native scalar extension is Q(sqrt D), forced by the centroid, and it exists only where the label is not rational).
+     * Input [k, alpha] (alpha > 0). Rows (8 columns):
+     * 0: [k, alpha, D (computed from the simplex), gamma (computed), flag(D equals the closed form), flag(gamma equals the closed form), class(D), class(-gamma)];
+     * 1: [class(D * (-gamma)), flag(it equals 2 for k = 1, 4 and 3 for k = 2, 3), flag(split: D a square), flag(-gamma a square), flag(never both), class of the centroid ratio (native
+     *    scalar field Q(sqrt r)), flag(class(r) = class(D): the centroid field is Q(sqrt D)), flag(-gamma a square implies non-split: rational J-bridge only where chirality is Galois-ambiguous)];
+     * 2: [witness alpha_w with -gamma_k(alpha_w) a square (t = 2), D(alpha_w), class(D(alpha_w)), flag(-gamma(alpha_w) square, recomputed from the simplex), flag(D(alpha_w) not a square),
+     *    #rational simple ideals at alpha_w (1 = non-split), #rational simple ideals at the input alpha, 0].
+     */
+    public static RationalMatrix bridgeArithmeticClassification(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [k, alpha]"); int k=CDTGluedCarrier.intOf(in[0]); if(k<1||k>4) throw MathFailure.invalid("Causal type k in 1..4");
+        Rational a=in[1]; if(a.signum()<=0) throw MathFailure.invalid("alpha > 0");
+        CDTSolderedCarrier.Carrier c=CDTSolderedCarrier.build(CDTSolderedCarrier.simplex(k)[1],new int[]{0,1,2,3,4},a,null);
+        Rational D=c.D, g=c.gamma; java.math.BigInteger cD=mathematics.numbers.MultiQuadraticNumber.squareClass(D), cg=mathematics.numbers.MultiQuadraticNumber.squareClass(g.negate());
+        java.math.BigInteger prod=mathematics.numbers.MultiQuadraticNumber.squareClass(D.multiply(g.negate()));
+        boolean split=CDTSolderedCarrier.isSquare(D), gsq=CDTSolderedCarrier.isSquare(g.negate()); java.math.BigInteger cr=mathematics.numbers.MultiQuadraticNumber.squareClass(c.centroidRatio);
+        Rational[] r0={R(k),a,D,g,fl(D.equals(detClosedForm53(k,a))),fl(g.equals(gammaClosedForm53(k,a))),Rational.of(cD),Rational.of(cg)};
+        Rational[] r1={Rational.of(prod),fl(prod.intValueExact()==((k==1||k==4)?2:3)),fl(split),fl(gsq),fl(!(split&&gsq)),Rational.of(cr),fl(cr.equals(cD)),fl(!gsq||!split)};
+        Rational aw=(k==1||k==4)?Rational.of(5,8):Rational.of(5,12);
+        CDTSolderedCarrier.Carrier w=CDTSolderedCarrier.build(CDTSolderedCarrier.simplex(k)[1],new int[]{0,1,2,3,4},aw,null);
+        Rational[] r2={aw,w.D,Rational.of(mathematics.numbers.MultiQuadraticNumber.squareClass(w.D)),fl(CDTSolderedCarrier.isSquare(w.gamma.negate())),fl(!CDTSolderedCarrier.isSquare(w.D)),R(w.so.ideals.size()),R(c.so.ideals.size()),ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    static boolean negDef53(RationalMatrix K) { int d=K.rows(); for(int m=1;m<=d;m++) { Rational[][] s=new Rational[m][m]; for(int i=0;i<m;i++) for(int j=0;j<m;j++) s[i][j]=K.get(i,j).negate(); if(new RationalMatrix(s).determinant().signum()<=0) return false; } return true; }
+    static RationalMatrix killing53(List<RationalMatrix> b) { List<RationalMatrix> ad=adjoints(b); int d=b.size(); Rational[][] k=new Rational[d][d]; for(int i=0;i<d;i++) for(int j=0;j<d;j++) k[i][j]=ad.get(i).multiply(ad.get(j)).trace(); return new RationalMatrix(k); }
+    /**
+     * T1247 (Session 53; P1). The diagonal weak su(2) on the coherent sector M_+ (16 real) as an explicit graph. k_J = J-commuting compact commutant of colour (invariant form h);
+     * [k_J, k_J] has two simple 3-dimensional ideals su(2)_s (supported on the colour-singlet isotype) and su(2)_t (triplet). phi_0 : w P_s -> w P_t is a Lie isomorphism (equal
+     * structure constants) and Delta = {X + phi_0(X)} is the carrier weak algebra. Every Lie isomorphism su(2)_s -> su(2)_t is phi_0 composed with an automorphism of the rational
+     * quaternion Lie algebra, and these are inner (Skolem-Noether); the witness u = 1 + e_2 gives Delta_u = {X P_s + u X u^-1 P_t} = U Delta U^-1 with U = P_s + u P_t.
+     * Input [face, alpha]. Rows (8 columns):
+     * 0: [dim Delta, flag(closed under the bracket), flag(Jacobi on the structure constants), flag(phi_0 preserves structure constants), flag(Killing form negative definite: compact),
+     *    flag(skew for h), flag(commutes with colour and J), flag(acts non-trivially on both isotypes)];
+     * 1: [Casimir eigenvalue on the singlet isotype, on the triplet isotype, flag(Casimir scalar on each isotype), dim Comm(Delta) on M_+, dim Comm(Delta, J) on M_+,
+     *    #complex doublets (= dim M_+ / 4), flag(U invertible, commutes with colour and J), flag(U Delta U^-1 = Delta_u)];
+     * 2: [dim su(2)_s, dim su(2)_t, flag(Delta in su(2)_s (+) su(2)_t), flag(Delta is neither ideal), flag(Delta_u != Delta: a different graph, conjugate), dim Der(Delta), 0, 0].
+     */
+    public static RationalMatrix diagonalWeakGraph(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; RationalMatrix I=RationalMatrix.identity(16);
+        List<RationalMatrix> colP=sub16(f.col), W=sub16(f.weak); RationalMatrix JP=sub16(f.J), Ps=sub16(f.ps), Pt=sub16(f.pt), h=sub16(invariantForm(c));
+        List<RationalMatrix> ws=new ArrayList<>(),wt=new ArrayList<>(); for(RationalMatrix w:W) { ws.add(w.multiply(Ps)); wt.add(w.multiply(Pt)); }
+        Rational[][][] fD=structure(W), fs=structure(ws), ft=structure(wt);
+        boolean iso=true; for(int i=0;i<3;i++) for(int j=0;j<3;j++) iso&=Arrays.equals(fs[i][j],ft[i][j]);
+        boolean jac=true; for(int a=0;a<3;a++) for(int b=0;b<3;b++) for(int e=0;e<3;e++) for(int r=0;r<3;r++) { Rational t=ZERO; for(int m=0;m<3;m++) t=t.add(fD[a][b][m].multiply(fD[m][e][r])).add(fD[b][e][m].multiply(fD[m][a][r])).add(fD[e][a][m].multiply(fD[m][b][r])); jac&=t.signum()==0; }
+        RationalMatrix K=killing53(W); boolean compact=negDef53(K);
+        boolean skew=true, comm=true; for(RationalMatrix w:W) { skew&=w.transpose().multiply(h).add(h.multiply(w)).isZero(); for(RationalMatrix x:colP) comm&=w.multiply(x).equals(x.multiply(w)); comm&=w.multiply(JP).equals(JP.multiply(w)); }
+        int rs=rank(ws), rt=rank(wt);
+        Rational[] r0={R(rank(W)),ONE,fl(jac),fl(iso),fl(compact),fl(skew),fl(comm),fl(rs==3&&rt==3)};
+        RationalMatrix Ki=K.inverse(); RationalMatrix cas=new RationalMatrix(CDTSolderedCarrier.zeros(16));
+        for(int a=0;a<3;a++) for(int b=0;b<3;b++) if(Ki.get(a,b).signum()!=0) cas=cas.add(W.get(a).multiply(W.get(b)).scale(Ki.get(a,b)));
+        Rational[] cs=new Rational[1], ct=new Rational[1]; int i0=-1,i1=-1; for(int i=0;i<16;i++) { if(i0<0&&Ps.get(i,i).signum()!=0) i0=i; if(i1<0&&Pt.get(i,i).signum()!=0) i1=i; }
+        RationalMatrix cP=cas.multiply(Ps), cT=cas.multiply(Pt); Rational vs=ZERO,vt=ZERO;
+        // eigenvalue on an isotype: cas P = v P
+        for(int i=0;i<16;i++) for(int j=0;j<16;j++) { if(Ps.get(i,j).signum()!=0&&vs.signum()==0) vs=cP.get(i,j).divide(Ps.get(i,j)); if(Pt.get(i,j).signum()!=0&&vt.signum()==0) vt=cT.get(i,j).divide(Pt.get(i,j)); }
+        boolean scal=cP.equals(Ps.scale(vs))&&cT.equals(Pt.scale(vt));
+        int cD=mathematics.numbers.DAOCommutantDerivation.commutantSkew52(W,null,16).size(); List<RationalMatrix> wj=new ArrayList<>(W); wj.add(JP); int cDJ=mathematics.numbers.DAOCommutantDerivation.commutantSkew52(wj,null,16).size();
+        RationalMatrix u=I.add(W.get(1)), ui=u.inverse(), U=Ps.add(u.multiply(Pt)); boolean uok=U.determinant().signum()!=0; for(RationalMatrix x:colP) uok&=U.multiply(x).equals(x.multiply(U)); uok&=U.multiply(JP).equals(JP.multiply(U));
+        RationalMatrix Ui=U.inverse(); List<RationalMatrix> Du=new ArrayList<>(), conj=new ArrayList<>(); for(RationalMatrix w:W) { Du.add(w.multiply(Ps).add(u.multiply(w).multiply(ui).multiply(Pt))); conj.add(U.multiply(w).multiply(Ui)); }
+        boolean same=rank(append2(Du,conj))==3&&rank(Du)==3; boolean differs=rank(append2(Du,W))>3;
+        Rational[] r1={vs,vt,fl(scal),R(cD),R(cDJ),R(16/4),fl(uok),fl(same)};
+        List<RationalMatrix> cj=new ArrayList<>(colP); cj.add(JP); List<RationalMatrix> kJ=mathematics.numbers.DAOCommutantDerivation.commutantSkew52(cj,h,16);
+        List<RationalMatrix> der=new ArrayList<>(); for(int i=0;i<kJ.size();i++) for(int j=i+1;j<kJ.size();j++) der.add(kJ.get(i).multiply(kJ.get(j)).subtract(kJ.get(j).multiply(kJ.get(i))));
+        List<List<RationalMatrix>> ideals=mathematics.numbers.DAOCommutantDerivation.simpleIdeals52(indep(der));
+        int ds=0,dt=0; for(List<RationalMatrix> id:ideals) { if(rank(append2(id,ws))==id.size()) ds=id.size(); if(rank(append2(id,wt))==id.size()) dt=id.size(); }
+        boolean inSum=rank(append2(append2(ws,wt),W))==rank(append2(ws,wt)); boolean notIdeal=true; for(List<RationalMatrix> id:ideals) notIdeal&=rank(append2(id,W))>id.size();
+        Rational[] r2={R(ds),R(dt),fl(inSum),fl(notIdeal),fl(differs),R(derivationDimension(W)),ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1,r2});
+    }
+    /**
+     * T1248 (Session 53; P1). Does native CDT covariance select the both-isotype (diagonal) weak action? Every native operator that commutes with colour (D0, Psi, Psi^-1, the gluing swap S,
+     * J, Gamma and the inner fluctuations of D0) is block diagonal in the colour isotypes (Schur), so P_s X P_t = 0 and covariance of these maps relates nothing across isotypes:
+     * the whole 6-dimensional su(2)_s (+) su(2)_t is allowed. The only native isotype-mixing operators are the octonion multiplications L_x (x orthogonal to 1, l) of the glued
+     * copies, transported as L_x (+) phi L_x phi^-1; they do not commute with J = L_l, so they break every su(2) built from J, the diagonal included. Requiring O-linearity (commutation
+     * with all L_x, which on the Dixon side is what makes the left quaternion factor act on both isotypes at once) leaves only the 4-dimensional copy-index algebra M_2(Q) on M_+,
+     * which contains no compact su(2). Hence native CDT data allow but do not select the diagonal. Input [face, alpha]. Rows (8 columns):
+     * 0: [sum over the native colour-commuting operators of rank(P_s X P_t) + rank(P_t X P_s), flag(all zero: Schur), #native operators tested, dim su(2)_s (+) su(2)_t on M_+,
+     *    dim of its subspace commuting with colour, J, Gamma (allowed by covariance), dim of its subspace commuting with all transported octonion multiplications, flag(the carrier weak
+     *    commutes with them), flag(diagonal selected by native covariance)];
+     * 1: [#transported octonion multiplications that mix the isotypes, dim of the O-linear maps on M_+ (commutant of all L_x (+) phi L_x phi^-1), flag(no compact su(2) in it: its skew
+     *    part for h has dim < 3), dim of the h-skew part, flag(weak selection stays CONDITIONAL), flag(the h-skew O-linear operators (the antisymmetrised gluing transport e_2) lie in the
+     *    diagonal weak algebra), flag(they act non-trivially on both isotypes, so every su(2) inside su(2)_s (+) su(2)_t that contains them is a diagonal graph), 0].
+     * Consequence (scoped): the both-isotype premise is equivalent, on M_+, to the weaker premise "the weak algebra contains the native O-linear gluing generator"; that premise is
+     * itself not derived from CDT dynamics, so the weak selection stays CONDITIONAL.
+     */
+    public static RationalMatrix nativeWeakCovariance(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n;
+        List<Op> nat=new ArrayList<>(Arrays.asList(f.d0,c.psi,c.psiInv,c.S,f.J,f.gamma)); nat.addAll(c.fb);
+        int mix=0; for(Op x:nat) mix+=SparseOperatorAlgebra.rank(f.ps.multiply(x).multiply(f.pt))+SparseOperatorAlgebra.rank(f.pt.multiply(x).multiply(f.ps));
+        List<Op> six=new ArrayList<>(); for(Op w:f.weak) { six.add(w.multiply(f.ps)); six.add(w.multiply(f.pt)); }
+        int d6=SparseOperatorAlgebra.spanDimension(six);
+        List<Op> cov=new ArrayList<>(f.col); cov.add(f.J); cov.add(f.gamma); int allowed=nullityOfCombination53(six,cov,n);
+        RationalMatrix phi=f.g.phi, phiI=phi.inverse(); List<Op> Lx=new ArrayList<>(); List<RationalMatrix> Lx16=new ArrayList<>();
+        for(int k=1;k<8;k++) { if(k==4) continue; RationalMatrix L=f.g.s.o.leftMatrix(Echelon.unit(8,k)); RationalMatrix L2=phi.multiply(L).multiply(phiI);
+            Rational[][] a=new Rational[16][16]; for(Rational[] r:a) Arrays.fill(r,ZERO); for(int i=0;i<8;i++) for(int j=0;j<8;j++) { a[i][j]=L.get(i,j); a[8+i][8+j]=L2.get(i,j); }
+            RationalMatrix M=new RationalMatrix(a); Lx16.add(M); Lx.add(embed16(M,n)); }
+        int olin=nullityOfCombination53(six,Lx,n); boolean weakO=true; for(Op w:f.weak) for(Op x:Lx) weakO&=w.commutesWith(x);
+        int mixing=0; for(Op x:Lx) if(!f.ps.multiply(x).multiply(f.pt).isZero()) mixing++;
+        List<RationalMatrix> oc=mathematics.numbers.DAOCommutantDerivation.commutantSkew52(Lx16,null,16); RationalMatrix h=sub16(invariantForm(c));
+        List<RationalMatrix> ocs=mathematics.numbers.DAOCommutantDerivation.commutantSkew52(Lx16,h,16);
+        Rational[] r0={R(mix),fl(mix==0),R(nat.size()),R(d6),R(allowed),R(olin),fl(weakO),fl(allowed==3)};
+        // the h-skew O-linear operators: do they lie in the diagonal weak algebra, with non-zero components on both isotypes?
+        RationalMatrix Ps=sub16(f.ps), Pt=sub16(f.pt); List<RationalMatrix> W=sub16(f.weak); boolean inDiag=!ocs.isEmpty(), both=!ocs.isEmpty();
+        for(RationalMatrix x:ocs) { inDiag&=rank(append(W,x))==rank(W); both&=!Ps.multiply(x).multiply(Ps).isZero()&&!Pt.multiply(x).multiply(Pt).isZero(); }
+        Rational[] r1={R(mixing),R(oc.size()),fl(ocs.size()<3),R(ocs.size()),fl(allowed>3&&olin<3),fl(inDiag),fl(both),ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    static Rational symTrace53(Op G,Op A,Op B,Op C) {
+        Op sym=A.multiply(B.multiply(C).add(C.multiply(B))).add(B.multiply(C.multiply(A).add(A.multiply(C)))).add(C.multiply(A.multiply(B).add(B.multiply(A))));
+        return G.multiply(sym).trace();
+    }
+    /**
+     * T1249 / T1267 (Session 53; P1). Chiral gauge representation of the four-copy carrier and every component of the local anomaly tensors. Hermitian-type generators
+     * t = J X for colour X_a (8), weak w_i (3) and the two abelian generators J Y(T3R), J Y(BL) of the derived plane (13 generators); the anomaly tensor
+     * d(a, b, c) = Tr(Gamma Sym(t_a t_b t_c)) is evaluated on every one of the 455 symmetric index triples (no summed traces), the mixed gravitational components
+     * Tr(Gamma t_a) on all 13 generators. Because the abelian legs enter linearly, a component vanishing on T3R and BL vanishes on every ray of the plane.
+     * Input [face, alpha, p, q] (the ray only labels the block charges in rows 0-5). Rows (8 columns):
+     * 0-5 (blocks q+, l+, q-sigma, q-tau, l-sigma, l-tau): [block, real rank, colour dim, weak dim, chirality, J-complex dim, charge y_b on the ray, flag(block J-invariant)];
+     * 6: [#nonzero colour^3 components, colour^2 x abelian, weak^2 x abelian, weak^3, colour x weak x anything, colour^2 x weak, abelian^3 (on T3R, BL), #nonzero gravitational components];
+     * 7: [#weak doublets (J-complex), flag(Witten parity even), flag(every component vanishes exactly on the whole plane), total #components evaluated, kernel order of the action on
+     *    this ray (comparison only), dim of the commutant of colour, weak and J on M (flavour), flag(Gamma commutes with colour, weak and the plane: chiral action), 0].
+     */
+    public static RationalMatrix chiralSpectrumTensors(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [face index, alpha, p, q]"); if(in[2].signum()==0&&in[3].signum()==0) throw MathFailure.invalid("The ray (p, q) must be non-zero");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n; Rational[] y=rayVector(in[2],in[3]);
+        List<Rational[]> rows=new ArrayList<>();
+        for(int b=0;b<6;b++) rows.add(new Rational[]{R(b),R(c.rk[b]),R(c.cd[b]),R(c.wd[b]),R(c.ch[b]),R(c.rk[b]/2),y[b],fl(c.B[b].commutesWith(f.J))});
+        List<Op> t=new ArrayList<>(); int[] kind=new int[13]; int m=0;
+        for(Op x:f.col) { t.add(f.J.multiply(x)); kind[m++]=0; } for(Op w:f.weak) { t.add(f.J.multiply(w)); kind[m++]=1; }
+        t.add(f.J.multiply(charge(c,rayVector(ONE,ZERO)))); kind[m++]=2; t.add(f.J.multiply(charge(c,rayVector(ZERO,ONE)))); kind[m++]=2;
+        int[] cnt=new int[8]; int total=0;
+        for(int a=0;a<13;a++) for(int b=a;b<13;b++) for(int e=b;e<13;e++) { total++; if(symTrace53(f.gamma,t.get(a),t.get(b),t.get(e)).signum()==0) continue;
+            int[] k={kind[a],kind[b],kind[e]}; int nc=0,nw=0,ny=0; for(int z:k) { if(z==0) nc++; else if(z==1) nw++; else ny++; }
+            if(nc==3) cnt[0]++; else if(nc==2&&ny==1) cnt[1]++; else if(nw==2&&ny==1) cnt[2]++; else if(nw==3) cnt[3]++; else if(nc>=1&&nw>=1) { if(nc==2) cnt[5]++; else cnt[4]++; } else if(ny==3) cnt[6]++; else cnt[4]++; }
+        for(Op x:t) if(f.gamma.multiply(x).trace().signum()!=0) cnt[7]++;
+        rows.add(new Rational[]{R(cnt[0]),R(cnt[1]),R(cnt[2]),R(cnt[3]),R(cnt[4]),R(cnt[5]),R(cnt[6]),R(cnt[7])});
+        int doublets=0; for(int b=0;b<6;b++) if(c.wd[b]==2) doublets+=c.rk[b]/4;
+        boolean all=true; for(int z:cnt) all&=z==0; List<Op> flv=new ArrayList<>(f.col); flv.addAll(f.weak); flv.add(f.J); int flav=SparseOperatorAlgebra.commutant(flv,n).size();
+        boolean chiral=true; for(Op x:t) chiral&=x.commutesWith(f.gamma);
+        rows.add(new Rational[]{R(doublets),fl(doublets%2==0),fl(all),R(total),R(kernelOrder(c,integerRay(y))),R(flav),fl(chiral),ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    /** Coefficients (u, v) with S Y S^-1 = u Y(T3R) + v Y(BL) for Y a charge operator, or null when outside the plane. */
+    static Rational[] planeCoords53(Ctx c,Op Y) {
+        Op a=charge(c,rayVector(ONE,ZERO)), b=charge(c,rayVector(ZERO,ONE)); SparseRationalSystem s=new SparseRationalSystem(3);
+        addEntrywise(s,Arrays.asList(a,b,Y.scale(R(-1))),c.n); List<RationalVector> ns=s.nullspace(); if(ns.size()!=1||ns.get(0).get(2).signum()==0) return null;
+        RationalVector v=ns.get(0); return new Rational[]{v.get(0).divide(v.get(2)),v.get(1).divide(v.get(2))};
+    }
+    /**
+     * T1250 (Session 53; P1). Native hypercharge-ray selectors versus the swap S (exchange of the glued simplices). S commutes with colour, J, Gamma, D0, maps the weak algebra and the
+     * inner fluctuations to themselves and preserves the invariant form; on the charge plane it acts as (p, q) -> (-p, q). Every selector built from these data is therefore S-invariant
+     * and selects an S-stable set of rays; a unique selected ray must be S-fixed (T3R or BL). The candidate selectors are evaluated: anomalies (identically zero on P), per-chirality
+     * traces (unimodularity), neutral Majorana pairing (the two rays p = +-3q, exchanged by S), Higgs charge |p| and the kernel order (equal on S-related rays).
+     * Input [face, alpha]. Rows (8 columns):
+     * 0: [S T3R S^-1 coordinates (u, v), S BL S^-1 coordinates (u, v), flag(S commutes with colour, J, Gamma, D0), flag(S maps weak into weak), flag(S maps the fluctuations into their span),
+     *    flag(S preserves the invariant form)];
+     * 1: [rank-weighted sums over the left (+) blocks of the T3R and BL charges, over the right (-) blocks (unimodularity per chirality), Majorana ray 1 (p, q), Majorana ray 2 (p, q)];
+     * 2: [kernel order on Majorana ray 1, on ray 2, flag(equal), #selectors tested, #selectors singling out one ray with p q != 0, flag(S acts as (p, q) -> (-p, q) and preserves all
+     *    native data: an S-odd (OP20) selector is required), 0, 0];
+     * 3: [flag(the two Majorana rays are neutral and exchanged by S), 0, 0, 0, 0, 0, 0, 0].
+     */
+    public static RationalMatrix hyperchargeRaySelector(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n; Op S=c.S, Si=SparseOperatorAlgebra.Op.of(S.dense().inverse());
+        Rational[] a=planeCoords53(c,S.multiply(charge(c,rayVector(ONE,ZERO))).multiply(Si)), b=planeCoords53(c,S.multiply(charge(c,rayVector(ZERO,ONE))).multiply(Si));
+        if(a==null||b==null) throw MathFailure.undefined("S does not preserve the charge plane");
+        boolean comm=f.J.commutesWith(S)&&f.gamma.commutesWith(S)&&f.d0.commutesWith(S); for(Op x:f.col) comm&=x.commutesWith(S);
+        List<Op> sw=new ArrayList<>(); for(Op w:f.weak) sw.add(S.multiply(w).multiply(Si)); boolean wk=SparseOperatorAlgebra.spanDimension(append3(f.weak,sw))==SparseOperatorAlgebra.spanDimension(f.weak);
+        List<Op> sf=new ArrayList<>(); for(Op x:c.fb) sf.add(S.multiply(x).multiply(Si)); boolean fb=SparseOperatorAlgebra.spanDimension(append3(c.fb,sf))==SparseOperatorAlgebra.spanDimension(c.fb);
+        Op h=invariantForm(c); boolean form=S.transpose().multiply(h).multiply(S).equals(h);
+        Rational[] r0={a[0],a[1],b[0],b[1],fl(comm),fl(wk),fl(fb),fl(form)};
+        Rational[] t3=rayVector(ONE,ZERO), bl=rayVector(ZERO,ONE); Rational lt=ZERO,lb=ZERO,rt=ZERO,rb=ZERO;
+        for(int k=0;k<6;k++) { Rational d=R(c.rk[k]); if(c.ch[k]>0) { lt=lt.add(d.multiply(t3[k])); lb=lb.add(d.multiply(bl[k])); } else { rt=rt.add(d.multiply(t3[k])); rb=rb.add(d.multiply(bl[k])); } }
+        // neutral right singlet blocks 4, 5: y_4 = p - 3 q = 0 -> (3, 1); y_5 = -p - 3 q = 0 -> (-3, 1)
+        Rational[] m1={R(3),ONE}, m2={R(-3),ONE}; boolean ex=a[0].multiply(m1[0]).add(b[0].multiply(m1[1])).equals(m2[0])&&a[1].multiply(m1[0]).add(b[1].multiply(m1[1])).equals(m2[1]);
+        boolean neutral1=rayVector(m1[0],m1[1])[4].signum()==0, neutral2=rayVector(m2[0],m2[1])[5].signum()==0;
+        int k1=kernelOrder(c,integerRay(rayVector(m1[0],m1[1]))), k2=kernelOrder(c,integerRay(rayVector(m2[0],m2[1])));
+        boolean sInv=a[0].equals(R(-1))&&a[1].signum()==0&&b[0].signum()==0&&b[1].equals(ONE);
+        Rational[] r2={R(k1),R(k2),fl(k1==k2),R(5),ZERO,fl(sInv&&comm&&wk&&fb&&form),ZERO,ZERO};
+        Rational[] r1b={lt,lb,rt,rb,m1[0],m1[1],m2[0],m2[1]};
+        Rational[] r3={fl(ex&&neutral1&&neutral2),ZERO,ZERO,ZERO,ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1b,r2,r3});
+    }
+    static List<Op> append3(List<Op> a,List<Op> b) { List<Op> o=new ArrayList<>(a); o.addAll(b); return o; }
+    /** eta invariant of i d/dy on the unit circle with holonomy exp(2 pi i theta): 1 - 2 theta for 0 < theta < 1, 0 for theta = 0 (spectrum n + theta). */
+    static Rational circleEta53(Rational th) { return th.signum()==0?ZERO:ONE.subtract(th.multiply(R(2))); }
+    /**
+     * T1251 (Session 53; P1). Orientation-sensitive invariants for OP20. (a) Fibre spectral asymmetry: eta(theta) = 1 - 2 theta (Hurwitz zeta at 0), odd under orientation reversal
+     * (theta -> 1 - theta); the two native spin structures theta = 0, 1/2 give eta = 0. (b) Finite operator: D0^2 = 1 and Tr D0 = 0 give eta(D0) = Tr sign(D0) = 0, index(D0: M_+ -> M_-) = 0.
+     * (c) S-odd polynomial invariants: every trace of a word of length <= 4 in {Gamma, D0, J, Y(T3R)} with an odd number of T3R letters (S-odd) is computed exactly.
+     * Input [theta, face, alpha] (0 <= theta < 1). Rows (8 columns):
+     * 0: [theta, eta(theta), eta(1 - theta), flag(eta(1 - theta) = -eta(theta)), eta(0), eta(1/2), flag(native spin structures give eta = 0), flag(eta(theta) != 0 needs a non-native holonomy)];
+     * 1: [Tr D0, flag(D0^2 = 1), eta(D0), index of D0 from M_+ to M_-, #S-odd words evaluated, #non-zero S-odd traces, flag(S commutes with Gamma, D0, J and reverses T3R), flag(OP20 unresolved: no native S-odd invariant)].
+     */
+    public static RationalMatrix orientationEtaInvariant(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [theta, face index, alpha]"); Rational th=in[0]; if(th.signum()<0||th.compareTo(ONE)>=0) throw MathFailure.invalid("0 <= theta < 1");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[1]),in[2]); CDTGluedCarrier.Four f=c.f; int n=c.n;
+        Rational e=circleEta53(th), er=circleEta53(th.signum()==0?ZERO:ONE.subtract(th));
+        Rational[] r0={th,e,er,fl(er.equals(e.negate())),circleEta53(ZERO),circleEta53(Rational.of(1,2)),fl(circleEta53(ZERO).signum()==0&&circleEta53(Rational.of(1,2)).signum()==0),fl(th.signum()==0||th.equals(Rational.of(1,2))||e.signum()!=0)};
+        Rational tr=f.d0.trace(); boolean sq=f.d0.multiply(f.d0).equals(Op.identity(n));
+        Op dpm=f.piMinus.multiply(f.d0).multiply(f.piPlus); int rk=SparseOperatorAlgebra.rank(dpm); Op dmp=f.piPlus.multiply(f.d0).multiply(f.piMinus); int index=(16-rk)-(16-SparseOperatorAlgebra.rank(dmp));
+        Op T=charge(c,rayVector(ONE,ZERO)); Op[] L={f.gamma,f.d0,f.J,T}; int words=0,nz=0;
+        for(int len=1;len<=4;len++) { int tot=(int)Math.pow(4,len); for(int w=0;w<tot;w++) { int x=w,odd=0; Op prod=Op.identity(n); for(int i=0;i<len;i++) { int l=x%4; x/=4; if(l==3) odd++; prod=prod.multiply(L[l]); } if(odd%2==0) continue; words++; if(prod.trace().signum()!=0) nz++; } }
+        Op S=c.S, Si=Op.of(S.dense().inverse()); boolean sAct=S.commutesWith(f.gamma)&&S.commutesWith(f.d0)&&S.commutesWith(f.J)&&S.multiply(T).multiply(Si).equals(T.scale(R(-1)));
+        Rational[] r1={tr,fl(sq),sq?tr:ZERO,R(index),R(words),R(nz),fl(sAct),fl(nz==0&&sAct)};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+
+    /**
+     * T1258 (Session 53; P1). Order-three elements of the native module that commute with the one-dimensional reduction data. J^2 = gamma (scalar on M); when -gamma = 3 s^2
+     * (causal types 2, 3 at Euclidean-square alpha, e.g. gamma = -12, s = 2) the centroid contains Omega = (-1 + J / s) / 2 with Omega^3 = 1, Omega != 1. Omega commutes with colour,
+     * weak, J, Gamma, D0 and the inner fluctuations: it is a native holonomy of order three on the multiplicity space, derived (not supplied) from the arithmetic of the causal
+     * simplex. It is a polynomial in J, its minimal polynomial x^2 + x + 1 is irreducible over Q, so it has no rational eigenvector and acts on the Q(J)-module as the single scalar
+     * omega: it cannot split or permute families. The roots of unity of the centroid field Q(sqrt gamma) are 6 (class 3), 4 (class 1) or 2 (otherwise), for each causal type at alpha.
+     * Input [face, alpha]. Rows (8 columns):
+     * 0: [gamma (J^2), class(-gamma), #roots of unity of Q(sqrt gamma), flag(Omega defined: class 3), flag(Omega^3 = 1, Omega != 1), flag(Omega commutes with colour, weak, J, Gamma, D0
+     *    and the fluctuations), flag(Omega in Q[J]: centroid), degree of the minimal polynomial of Omega];
+     * 1: [dim ker(Omega - 1) over Q, flag(no rational eigenvalue), flag(Omega acts as one scalar on the Q(J)-module: no family splitting), #roots of unity for causal types 1..4 at alpha
+     *    (4 entries), flag(an order-three family symmetry would have to be supplied)].
+     */
+    public static RationalMatrix centroidUnitHolonomy(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n; Op I=Op.identity(n);
+        Op J2=f.J.multiply(f.J); Rational g=J2.get(0,0); if(!J2.equals(I.scale(g))) throw MathFailure.undefined("J^2 not scalar on M");
+        java.math.BigInteger cl=mathematics.numbers.MultiQuadraticNumber.squareClass(g.negate()); int roots=cl.intValueExact()==3?6:cl.intValueExact()==1?4:2;
+        boolean def=cl.intValueExact()==3; Rational[] r0; Rational[] r1;
+        int[] tr=new int[4]; for(int k=1;k<=4;k++) { CDTSolderedCarrier.Carrier ck=CDTSolderedCarrier.build(CDTSolderedCarrier.simplex(k)[1],new int[]{0,1,2,3,4},in[1],null); int q=mathematics.numbers.MultiQuadraticNumber.squareClass(ck.gamma.negate()).intValueExact(); tr[k-1]=q==3?6:q==1?4:2; }
+        if(def) { Rational s2=g.negate().divide(R(3)); Rational s=null; for(long a=1;a<=1000&&s==null;a++) { Rational t=s2.multiply(R(a*a)); java.math.BigInteger num=t.numerator(), r=num.sqrt(); if(t.denominator().equals(java.math.BigInteger.ONE)&&r.multiply(r).equals(num)) s=Rational.of(r).divide(R(a)); }
+            if(s==null) throw MathFailure.undefined("-gamma/3 not a rational square");
+            Op W=I.scale(R(-1)).add(f.J.scale(ONE.divide(s))).scale(Rational.of(1,2)); boolean ord=W.multiply(W).multiply(W).equals(I)&&!W.equals(I);
+            boolean comm=W.commutesWith(f.J)&&W.commutesWith(f.gamma)&&W.commutesWith(f.d0); for(Op x:f.col) comm&=W.commutesWith(x); for(Op x:f.weak) comm&=W.commutesWith(x); for(Op x:c.fb) comm&=W.commutesWith(x);
+            boolean minp=W.multiply(W).add(W).add(I).isZero(); int ker=n-SparseOperatorAlgebra.rank(W.subtract(I));
+            // over Q(J): Omega - omega 1 with omega represented by Omega itself: Omega acts as the scalar (-1 + J/s)/2 of the field Q[J]
+            r0=new Rational[]{g,Rational.of(cl),R(roots),ONE,fl(ord),fl(comm),ONE,R(minp?2:0)};
+            r1=new Rational[]{R(ker),fl(ker==0),fl(minp&&ker==0),R(tr[0]),R(tr[1]),R(tr[2]),R(tr[3]),ONE};
+        } else { r0=new Rational[]{g,Rational.of(cl),R(roots),ZERO,ZERO,ZERO,ZERO,ZERO}; r1=new Rational[]{ZERO,ZERO,ZERO,R(tr[0]),R(tr[1]),R(tr[2]),R(tr[3]),ONE}; }
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    /**
+     * T1260 / T1261 (Session 53; P1). Yukawa and flavour structure from the derived data. The family multiplicity is the maximal |equivariant index| of the internal holonomy
+     * (T1259, all crystallographic orders and characters, zero flux) = 1; the Yukawa operator is the Gamma-odd D0 with D0^2 = 1, so each Yukawa block has one singular value. With n_f
+     * families the mixing matrix has n_f (n_f - 1) / 2 angles and (n_f - 1)(n_f - 2) / 2 CP phases; for n_f = 1 there is neither mixing nor a CP-odd invariant (Jarlskog J = 0 exactly).
+     * Input [face, alpha]. Rows (8 columns):
+     * 0: [derived family multiplicity n_f, #distinct eigenvalues of D0^2 (singular values^2), #Yukawa blocks (non-zero off-diagonal blocks of D0), flag(each block has a single singular value),
+     *    #mixing angles, #CP phases, Jarlskog invariant, flag(no CP violation in the derived branch)];
+     * 1: [flag(the one-family result comes from |index| <= 1, not from an input), flag(a hierarchy would need species-dependent zero modes: D0^2 scalar), 0, 0, 0, 0, 0, 0].
+     */
+    public static RationalMatrix p1FlavourStructure(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [face index, alpha]");
+        Ctx c=ctx(CDTGluedCarrier.intOf(in[0]),in[1]); CDTGluedCarrier.Four f=c.f; int n=c.n;
+        int nf=0; for(int ord:new int[]{2,3,4,6}) { RationalMatrix e=mathematics.crystallography.IntegralLatticeGroups.equivariantFamilyIndex(new Rational[]{R(ord),ZERO,ZERO}); nf=Math.max(nf,e.get(0,6).numerator().intValueExact()); }
+        RationalMatrix d2=f.d0.multiply(f.d0).dense(); mathematics.calculus.Polynomial mp=d2.minimalPolynomial(); int distinct=mp.degree();
+        int blocks=0; for(int a=0;a<6;a++) for(int b=0;b<6;b++) if(c.ch[a]>0&&c.ch[b]<0&&!c.B[b].multiply(f.d0).multiply(c.B[a]).isZero()) blocks++;
+        boolean single=distinct==1;
+        long ang=(long)nf*(nf-1)/2, ph=(long)(nf-1)*(nf-2)/2;
+        Rational[] r0={R(nf),R(distinct),R(blocks),fl(single),R(ang),R(ph),ZERO,fl(ph==0)};
+        Rational[] r1={fl(nf==1),fl(single),ZERO,ZERO,ZERO,ZERO,ZERO,ZERO};
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
 }

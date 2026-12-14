@@ -1,4 +1,30 @@
-# Next session checkpoint — CURRENT after Session52 (resume T1241)
+# Next session checkpoint — CURRENT after Session53 (resume T1271)
+
+## Session53 resume point
+
+Input HEAD 4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a (= Session52 source). Provenance correction: Session52 source IS on the remote — 4473b80 (parent 5128d81; placeholder author "Your Name", message "upd", unsigned); its tree equals the Session52 local commit 61a2bdd plus a root pax_global_header (git-archive metadata), removed again in Session53. Session52 "committed locally / not pushed" is stale as current provenance (historical text kept; no history rewritten). GitHub: 0 check runs for 4473b80 (CI_NOT_RUN).
+
+**SM NOT_DERIVED; P1 OPEN (minimum unresolved cut 6); P2–P6 OPEN; 0/36.** Theme: closing the Session52 P1 cut. T1243: A e (32) is not a left ideal (F53-1); native graded carrier W_+ (16) in W_p = (C⊗H⊗O)p, invariants 4/24/16, historical span ∩ W_+ = 0, left H on both isotypes. T1244: joint-commutant intersection bug (IndexOutOfBounds on 4473b80) repaired: 12/12/18. T1245/T1246: class(D·(−γ)) = 2 or 3 for every α and causal type — Q-rational bridge NO_GO everywhere; only native extension Q(√D), only where chirality is Galois-ambiguous. T1247/T1248: diagonal weak graph explicit; native covariance allows, does not select (premise: weak contains the O-linear gluing generator; CONDITIONAL). T1249/T1267: one family, all 455 anomaly components 0 on the plane. T1250/T1251: all native selectors S-invariant ((p,q)→(−p,q)); η = 0; OP20 BLOCKED. T1252/T1253: two-step twisted KK identity D² = D_M,a² + D_F² + X, {Γ,D} = 0: H replaced by the generalized identity. T1254–T1256: no radion minimum for Λ ≥ 0; no frozen fibre with stable radion and dS base; no flux at one step. T1257: cascade stopping order dependent. T1258/T1259: centroid Ω³ = 1 acts as a scalar; zero-flux equivariant index |·| ≤ 1 (generations NO_GO in scope). T1260/T1261: n_f = 1, no CP. T1262–T1264: N is a continuum-limit variable (⟨l⟩ ≈ ½δ^−½); regular torus λ₁M² → 8π² certified, Betti (1,2,1), index 0; random words: different constant. T1265: OP11/4c23fdd absent (BLOCKED). T1266 BV PARTIALLY_PROVEN; T1268 Higgs breaking iff f₂ > f₀; T1269 g₃ = g₂, b = (−29/3, −35/6). T1242/T1270: P1 DAG 29 nodes / 48 edges, minimum cut {u(1) ray, BRST/BV, Higgs, generations, slice size N, RVM/KK matching}.
+
+**Verification:** Final (4473b80 + Session53 tree): mvn -o -B clean verify BUILD SUCCESS — 2126 tests / 286 suites, 0 failures, 0 errors, 0 skipped (55:49 min; Task1241PlusSession53Test 15/15). Python unittest discover: 614 tests OK (602 baseline + 12 new). sync_native_catalog --check, coverage --check (4379 concepts), generate_reference_fixtures --check (104), continuation_native_probe --check (63), git diff --check: pass. CI_NOT_RUN.
+
+**Next T1271:** close one node of the 6-node cut — an orientation-odd native datum (ray/OP20, B53-4); a native flux quantum (generations, B53-6); a renormalisation condition for N (B53-7); a two-step flux radion potential (B53-5); jet-level non-Abelian BV (B53-8); the O-linear gluing premise (B53-3). OP11 inputs BLOCKED (B53-1).
+
+## Exact next calculations
+
+1. B53-4: an orientation-odd native invariant (`orientation-eta-invariant` with longer words / fibre holonomy; `hypercharge-ray-selector`).
+2. B53-6: a native flux quantum or index source (`equivariant-family-index` with M, `centroid-unit-holonomy`).
+3. B53-7: renormalisation condition for N; CDT-weighted torus averages (`cdt2d-slice-ensemble`, `causal-torus-continuum`).
+4. B53-5: two-step flux radion potential (`recursive-kk-dirac`, `radion-potential-classification`).
+5. B53-8: jet-level non-Abelian antifield classes (`p1-bv-antifield-nonabelian`).
+6. B53-3: derive the O-linear gluing premise (`native-weak-covariance`).
+7. Re-run `p1-derivation-graph-53` after each change.
+
+New registrations go in a further companion class (pattern `CCDRFinitePathSession53Operations`): `CCDRFinitePathAlgebra` is at the 64 KB lambda-deserialisation limit.
+
+Commands: `/tmp/ccdr-java-toolchain/maven/bin/mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify` (JAVA_HOME=/tmp/ccdr-java-toolchain/jdk); `OPENBLAS_NUM_THREADS=1 python3 -m unittest discover -s tools -p "test_*.py"`.
+
+# Next session checkpoint — (historical) after Session52 (resume T1241)
 
 ## Session52 resume point
 

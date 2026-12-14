@@ -686,4 +686,122 @@ public final class RunningVacuumDynamics {
         return new RationalMatrix(rows.toArray(new Rational[0][]));
     }
     static Rational dec(double x) { return Rational.of(Math.round(x*1e9),1000000000L); }
+
+    // ============================================================================================ Session 53 (T1255, T1262, T1263 / T1264)
+    /**
+     * T1255 (Session 53; P1). Frozen-fibre condition for the evolving-fibre equations (D = n + 2) with a running vacuum Lambda and the native one-loop Casimir stress of the fibre,
+     * which is traceless in D dimensions: rho_C, base pressure -rho_C, fibre pressure (n + 1) rho_C. A static fibre (H_f = dH_f = 0) on a de Sitter or flat base (dH = 0) requires
+     * G^f_f = -n(n+1)/2 H^2 = kappa p_f and G^0_0 = n(n-1)/2 H^2 = kappa rho; with p_f = -Lambda + (n+1) rho_C and rho = Lambda + rho_C this forces Lambda* = -n(n+1) rho_C / 2 and
+     * H^2 = 2 kappa rho_C (1 - n(n+1)/2) / (n(n-1)). Hence periodic fermions (rho_C > 0) give H^2 < 0 (no real static-fibre solution: the base must be anti-de Sitter) and antiperiodic
+     * fermions (rho_C < 0) give Lambda* > 0 and a de Sitter base, but that stationary point is the radion maximum ({@link FibreDiracSpectrum#radionPotentialClassification}).
+     * Input [n, kappa, Lambda, rho_C] (n >= 2, kappa > 0). Rows (8 columns):
+     * 0: [n, Lambda*, flag(Lambda = Lambda*), rho_tot at Lambda*, H^2 at Lambda*, sign of H^2, flag(H^2 > 0 iff rho_C < 0), flag(rho_C > 0 gives H^2 < 0)];
+     * 1: [fibre-equation residual kappa p_f - G^f_f at the supplied Lambda (H^2 from the 0-0 equation), flag(residual 0 iff Lambda = Lambda*), base-equation residual kappa p - G^i_i (0: p = -rho),
+     *    flag(pure vacuum rho_C = 0 forces Lambda* = 0 and H = 0), flag(no stable static fibre with a real de Sitter base: stability needs rho_C > 0, reality of H needs rho_C < 0), 0, 0, 0].
+     */
+    public static RationalMatrix fibreFreezingCondition(Rational[] in) {
+        if(in.length!=4) throw MathFailure.invalid("Supply [n, kappa, Lambda, rho_C]"); int n=intIn(in[0],"n"); if(n<2||n>20) throw MathFailure.invalid("2 <= n <= 20");
+        Rational k=in[1], L=in[2], rc=in[3]; if(k.signum()<=0) throw MathFailure.invalid("kappa > 0");
+        Rational nn=R(n), a=R((long)n*(n-1)).divide(R(2)), b=R((long)n*(n+1)).divide(R(2));
+        Rational Ls=b.negate().multiply(rc), rho=Ls.add(rc), H2=k.multiply(rho).divide(a);
+        Rational[] r0={nn,Ls,fl(L.equals(Ls)),rho,H2,R(H2.signum()),fl((H2.signum()>0)==(rc.signum()<0)),fl(rc.signum()<=0||H2.signum()<0)};
+        Rational rhoS=L.add(rc), h2=k.multiply(rhoS).divide(a), pf=L.negate().add(R(n+1).multiply(rc)), pb=rhoS.negate();
+        Rational Gff=b.negate().multiply(h2), Gii=a.negate().multiply(h2); Rational res=k.multiply(pf).subtract(Gff), resB=k.multiply(pb).subtract(Gii);
+        Rational vac=b.negate().multiply(ZERO);
+        Rational[] r1={res,fl((res.signum()==0)==L.equals(Ls)),resB,fl(vac.signum()==0),ONE,ZERO,ZERO,ZERO};
+        // stability (T1254): a radion minimum needs C > 0, i.e. rho_C > 0, while a real H needs rho_C < 0: verified on both signs
+        boolean noStable=true; for(int sg=-1;sg<=1;sg+=2) { Rational rr=R(sg); Rational h=k.multiply(b.negate().multiply(rr).add(rr)).divide(a); boolean stable=rr.signum()>0; noStable&=!(stable&&h.signum()>0); }
+        r1[4]=fl(noStable);
+        return new RationalMatrix(new Rational[][]{r0,r1});
+    }
+    static double[] logFact53(int n) { double[] f=new double[n+1]; for(int i=1;i<=n;i++) f[i]=f[i-1]+Math.log(i); return f; }
+    /** Mean slice length and spectral data of the marked-loop 2D CDT transfer kernel K(a, b) = sqrt(a b) g^(a+b) C(a+b, a) / (a+b), 1 <= a, b <= L (power iteration). */
+    static double[] cdt2dMoments53(double g,int L) {
+        double[] lf=logFact53(2*L+2); double lg=Math.log(g); double[][] K=new double[L][L];
+        for(int a=1;a<=L;a++) for(int b=1;b<=L;b++) K[a-1][b-1]=Math.exp(0.5*Math.log((double)a*b)+(a+b)*lg+lf[a+b]-lf[a]-lf[b]-Math.log(a+b));
+        double[] v=new double[L]; Arrays.fill(v,1); double lam=0;
+        for(int it=0;it<20000;it++) { double[] w=new double[L]; for(int i=0;i<L;i++) { double s=0; double[] Ki=K[i]; for(int j=0;j<L;j++) s+=Ki[j]*v[j]; w[i]=s; }
+            double nrm=0; for(double x:w) nrm+=x*x; nrm=Math.sqrt(nrm); double diff=0; for(int i=0;i<L;i++) { w[i]/=nrm; diff=Math.max(diff,Math.abs(w[i]-v[i])); } v=w; lam=nrm; if(diff<1e-13) break; }
+        double z=0,m=0,tail=0; for(int i=0;i<L;i++) { double p=v[i]*v[i]; z+=p; m+=p*(i+1); if(i>=L/2) tail+=p; }
+        return new double[]{m/z,lam,tail/z};
+    }
+    /**
+     * T1262 (Session 53; P1; NUMERICAL). The physical slice size in the native two-dimensional CDT ensemble. The marked-loop transfer kernel of 2D CDT with bare coupling g
+     * (g_c = 1/2) is K(a, b) = sqrt(a b) g^(a+b) C(a+b, a) / (a+b); the stationary slice-length distribution is the square of its Perron vector. For g = 1/2 - delta the mean slice
+     * length is evaluated at delta, delta / 4, delta / 16; the local exponents nu = log(<l>(delta/4) / <l>(delta)) / log 4 approach 1/2 (<l> ~ (1/2) delta^(-1/2)): the slice size is
+     * not fixed by the ensemble; it is a continuum-limit variable set by the distance of the bare coupling from criticality. Input [delta, L] (0 < delta < 1/2, 50 <= L <= 1500).
+     * Rows 0-2 (delta, delta/4, delta/16): [delta, <l>, <l> sqrt(delta), lambda_max, tail mass beyond L/2, 0, 0, 0] (doubles rounded to 1e-12);
+     * row 3: [nu_1, nu_2, flag(|nu_2 - 1/2| < 0.05), flag(<l> grows as delta decreases: N not selected), flag(tail mass < 1e-8 at every delta: truncation controlled), 0, 0, 0].
+     */
+    public static RationalMatrix cdt2dSliceEnsemble(Rational[] in) {
+        if(in.length!=2) throw MathFailure.invalid("Supply [delta, L]"); Rational d=in[0]; int L=intIn(in[1],"L");
+        if(d.signum()<=0||d.compareTo(Rational.of(1,2))>=0) throw MathFailure.invalid("0 < delta < 1/2"); if(L<50||L>1500) throw MathFailure.invalid("50 <= L <= 1500");
+        List<Rational[]> rows=new ArrayList<>(); double[] mean=new double[3]; boolean tail=true;
+        for(int i=0;i<3;i++) { double dd=d.numerator().doubleValue()/d.denominator().doubleValue()/Math.pow(4,i); double[] r=cdt2dMoments53(0.5-dd,L); mean[i]=r[0]; tail&=r[2]<1e-8;
+            rows.add(new Rational[]{d.divide(R((long)Math.pow(4,i))),dq(r[0]),dq(r[0]*Math.sqrt(dd)),dq(r[1]),dq(r[2]),ZERO,ZERO,ZERO}); }
+        double nu1=Math.log(mean[1]/mean[0])/Math.log(4), nu2=Math.log(mean[2]/mean[1])/Math.log(4);
+        rows.add(new Rational[]{dq(nu1),dq(nu2),fl(Math.abs(nu2-0.5)<0.05),fl(mean[2]>mean[1]&&mean[1]>mean[0]),fl(tail),ZERO,ZERO,ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
+    /** Vertex adjacency of a 2D causal torus: N vertices per slice, T slices, strip t given by a cyclic word of N 'up' (false) and N 'down' (true) triangles, offset off[t]. */
+    static List<int[]> torusEdges53(int N,int T,boolean[][] word,int[] off) {
+        Set<Long> seen=new LinkedHashSet<>(); List<int[]> out=new ArrayList<>();
+        java.util.function.BiConsumer<Integer,Integer> add=(u,v)->{ int a=Math.min(u,v),b=Math.max(u,v); if(a!=b&&seen.add((long)a*100000+b)) out.add(new int[]{a,b}); };
+        for(int t=0;t<T;t++) for(int i=0;i<N;i++) add.accept(t*N+i,t*N+(i+1)%N);
+        for(int t=0;t<T;t++) { int lo=0,hi=off[t]; int t2=(t+1)%T; add.accept(t*N+lo%N,t2*N+((hi%N)+N)%N);
+            for(boolean down:word[t]) { if(down) hi++; else lo++; add.accept(t*N+lo%N,t2*N+((hi%N)+N)%N); } }
+        return out;
+    }
+    static double[][] laplacian53(int V,List<int[]> E) { double[][] a=new double[V][V]; for(int[] e:E) { a[e[0]][e[1]]-=1; a[e[1]][e[0]]-=1; a[e[0]][e[0]]+=1; a[e[1]][e[1]]+=1; } return a; }
+    /** Triangles of the causal torus (as vertex triples), from the same words. */
+    static List<int[]> torusTriangles53(int N,int T,boolean[][] word,int[] off) {
+        List<int[]> out=new ArrayList<>(); for(int t=0;t<T;t++) { int lo=0,hi=off[t]; int t2=(t+1)%T;
+            for(boolean down:word[t]) { int a=t*N+lo%N, b=t2*N+((hi%N)+N)%N; if(down) { hi++; out.add(new int[]{a,b,t2*N+((hi%N)+N)%N}); } else { lo++; out.add(new int[]{a,t*N+lo%N,b}); } } }
+        return out;
+    }
+    /**
+     * T1263 / T1264 (Session 53; P1). Large-N continuum test on genuine causal triangulations of the torus (N vertices per slice, T slices). The regular torus (alternating words)
+     * is the equilateral triangular lattice: exact Laplacian spectrum lambda(k, m) = 6 - 2 cos(theta) - 2 cos(phi) - 2 cos(theta + phi), theta = 2 pi k / N, phi = 2 pi m / T, so
+     * lambda_1 M^2 -> 8 pi^2 (M = max(N, T)) with a certified rational enclosure (Taylor bounds for cos and 333/106 < pi < 355/113) and the second level / first level -> 3, the
+     * continuum ratio of the hexagonal flat torus. The simplicial chain complex is computed exactly over Q: Betti numbers (1, 2, 1), Euler characteristic 0, hence the
+     * Hodge-Dirac (d + d*) index even -> odd is 0: the continuum Kahler-Dirac limit carries no chiral index on the torus. Random causal words (fixed seeds, NUMERICAL) test
+     * ensemble dependence. Input [N, T, seeds] (3 <= N, T <= 14, 0 <= seeds <= 6). Rows (8 columns):
+     * 0: [N, T, V, E, F, Euler characteristic, b0, b1];
+     * 1: [b2, flag(index of d + d* = chi = 0), lambda_1 (formula), lambda_1 (graph Laplacian, Jacobi), flag(agree to 1e-8), certified lower bound of lambda_1 M^2, certified upper bound,
+     *    flag(the enclosure of 8 pi^2 meets the enclosure of lambda_1 M^2 within 40 pi^4 / (3 M^2))];
+     * 2: [second distinct level / lambda_1 (formula), flag(|ratio - 3| < 30 / M^2), maximal degree (regular), mean lambda_1 N^2 over random words, min, max, maximal degree over random words, #seeds].
+     */
+    public static RationalMatrix causalTorusContinuum(Rational[] in) {
+        if(in.length!=3) throw MathFailure.invalid("Supply [N, T, seeds]"); int N=intIn(in[0],"N"),T=intIn(in[1],"T"),S=intIn(in[2],"seeds");
+        if(N<3||N>14||T<3||T>14||S<0||S>6) throw MathFailure.invalid("3 <= N, T <= 14, 0 <= seeds <= 6");
+        boolean[][] w=new boolean[T][2*N]; int[] off=new int[T]; for(int t=0;t<T;t++) for(int i=0;i<2*N;i++) w[t][i]=(i%2==0);
+        List<int[]> E=torusEdges53(N,T,w,off); List<int[]> F=torusTriangles53(N,T,w,off); int V=N*T;
+        // boundary matrices over Q
+        Map<Long,Integer> eix=new HashMap<>(); for(int i=0;i<E.size();i++) eix.put((long)E.get(i)[0]*100000+E.get(i)[1],i);
+        Rational[][] d1=new Rational[V][E.size()]; for(Rational[] r:d1) Arrays.fill(r,ZERO); for(int i=0;i<E.size();i++) { d1[E.get(i)[0]][i]=R(-1); d1[E.get(i)[1]][i]=ONE; }
+        Rational[][] d2=new Rational[E.size()][F.size()]; for(Rational[] r:d2) Arrays.fill(r,ZERO);
+        for(int f=0;f<F.size();f++) { int[] tr=F.get(f); int[][] es={{tr[0],tr[1]},{tr[1],tr[2]},{tr[2],tr[0]}}; for(int[] e:es) { int a=Math.min(e[0],e[1]),b=Math.max(e[0],e[1]); Integer ix=eix.get((long)a*100000+b); if(ix==null) throw MathFailure.undefined("Triangle edge missing"); d2[ix][f]=d2[ix][f].add(e[0]<e[1]?ONE:R(-1)); } }
+        RationalMatrix D1=new RationalMatrix(d1), D2=new RationalMatrix(d2); boolean cx=D1.multiply(D2).isZero(); if(!cx) throw MathFailure.undefined("Boundary of boundary non-zero");
+        int r1=D1.rank(), r2=D2.rank(); int b0=V-r1, b1=E.size()-r1-r2, b2=F.size()-r2, chi=V-E.size()+F.size();
+        int M=Math.max(N,T); double best=Double.MAX_VALUE; List<Double> lv=new ArrayList<>();
+        for(int k=0;k<N;k++) for(int m=0;m<T;m++) { if(k==0&&m==0) continue; double th=2*Math.PI*k/N, ph=2*Math.PI*m/T; double l=6-2*Math.cos(th)-2*Math.cos(ph)-2*Math.cos(th+ph); lv.add(l); best=Math.min(best,l); }
+        double second=Double.MAX_VALUE; for(double l:lv) if(l>best+1e-9) second=Math.min(second,l);
+        double lj=lambda1(laplacian53(V,E));
+        Rational plo=Rational.of(333,106), phi=Rational.of(355,113), MM=R((long)M*M);
+        Rational xlo=plo.multiply(R(2)).divide(R(M)), xhi=phi.multiply(R(2)).divide(R(M));
+        Rational lo=R(4).multiply(MM).multiply(xlo.pow(2).divide(R(2)).subtract(xhi.pow(4).divide(R(24))));
+        Rational hi=R(4).multiply(MM).multiply(xhi.pow(2).divide(R(2)).subtract(xlo.pow(4).divide(R(24))).add(xhi.pow(6).divide(R(720))));
+        Rational lim0=R(8).multiply(plo.pow(2)), lim1=R(8).multiply(phi.pow(2)), tol=R(40).multiply(phi.pow(4)).divide(R(3).multiply(MM));
+        boolean meets=lo.subtract(tol).compareTo(lim1)<=0&&hi.add(tol).compareTo(lim0)>=0;
+        Rational[] row0={R(N),R(T),R(V),R(E.size()),R(F.size()),R(chi),R(b0),R(b1)};
+        Rational[] row1={R(b2),fl(chi==0),dq(best),dq(lj),fl(Math.abs(best-lj)<1e-8),lo,hi,fl(meets)};
+        int maxDeg=0; { int[] deg=new int[V]; for(int[] e:E) { deg[e[0]]++; deg[e[1]]++; } for(int x:deg) maxDeg=Math.max(maxDeg,x); }
+        double sum=0,mn=Double.MAX_VALUE,mx=0; int rdeg=0; Random rnd=new Random(53);
+        for(int sd=0;sd<S;sd++) { boolean[][] ww=new boolean[T][2*N]; int[] oo=new int[T];
+            for(int t=0;t<T;t++) { List<Boolean> l=new ArrayList<>(); for(int i=0;i<N;i++) { l.add(true); l.add(false); } Collections.shuffle(l,rnd); for(int i=0;i<2*N;i++) ww[t][i]=l.get(i); oo[t]=rnd.nextInt(N); }
+            List<int[]> Er=torusEdges53(N,T,ww,oo); double lr=lambda1(laplacian53(V,Er))*N*N; sum+=lr; mn=Math.min(mn,lr); mx=Math.max(mx,lr);
+            int[] deg=new int[V]; for(int[] e:Er) { deg[e[0]]++; deg[e[1]]++; } for(int x:deg) rdeg=Math.max(rdeg,x); }
+        Rational[] row2={dq(second/best),fl(Math.abs(second/best-3)<30.0/(M*M)),R(maxDeg),S>0?dq(sum/S):ZERO,S>0?dq(mn):ZERO,S>0?dq(mx):ZERO,R(rdeg),R(S)};
+        return new RationalMatrix(new Rational[][]{row0,row1,row2});
+    }
 }

@@ -459,4 +459,45 @@ public final class FibreDiracSpectrum {
         Rational[] r1={res[0],res[1],res[2],res[3],res[4],res[5],fl(bothNo&&in[3].signum()>=0&&in[4].signum()>=0&&in[5].signum()>=0),ONE};
         return new RationalMatrix(new Rational[][]{r0,r1});
     }
+
+    // ============================================================================================ Session 53 (T1254, T1256)
+    /** Rational interval [lo, hi] of width < 2^-40 containing r^(1/k) (r > 0, k >= 1), certified by exact comparison of powers. */
+    static Rational[] rootInterval53(Rational r,int k) {
+        Rational lo=ZERO, hi=ONE; while(hi.pow(k).compareTo(r)<0) hi=hi.multiply(R(2));
+        Rational eps=Rational.of(1,1L<<40); while(hi.subtract(lo).compareTo(eps)>0) { Rational mid=lo.add(hi).divide(R(2)); if(mid.pow(k).compareTo(r)<=0) lo=mid; else hi=mid; }
+        return new Rational[]{lo,hi};
+    }
+    /**
+     * T1254 / T1256 (Session 53; P1). Exact classification of the one-loop radion potential V(s) = Lambda s^2 + C s^p (s the inverse fibre radius, p = d(d - 1)) with the native
+     * Session 52 content (N_B, N_F recomputed through {@link #nativeCasimirRadion}): C = kappa (N_F - N_B) for periodic and C = -kappa (N_B + (1 - 2^-d) N_F) for antiperiodic fermions,
+     * kappa > 0 the universal positive factor. V'(s) = 2 Lambda s + p C s^(p-1) vanishes at s*^(p-2) = -2 Lambda / (p C), which needs sign(Lambda) = -sign(C); there
+     * V''(s*) = -2 Lambda (p - 2) and V(s*) = Lambda s*^2 (1 - 2 / p). So a minimum exists iff Lambda < 0 and C > 0 (periodic, N_F > N_B), and it is always anti-de Sitter
+     * (V(s*) < 0); with Lambda >= 0 (the RVM vacuum sign) no minimum exists for either spin structure; antiperiodic fermions give a maximum (Lambda > 0). A single circle step has
+     * b_2(S^1) = 0, so no flux term is available to the step (b_2(T^2) = 1 only after two steps). Input [face, alpha, d, Lambda, kappa] (4 <= d <= 12, kappa > 0). Rows (8 columns):
+     * 0: [d, N_B, N_F, C_periodic / kappa, C_antiperiodic / kappa, p, flag(C_periodic > 0), flag(C_antiperiodic < 0)];
+     * 1 (periodic) and 2 (antiperiodic): [flag(critical point), s*^(p-2) (0 if none), sign V''(s*), flag(minimum), sign V(s*), lower bound of s*, upper bound of s*, flag(V'(s*) brackets 0:
+     *    V' changes sign across [lo, hi])];
+     * 3: [flag(Lambda >= 0 implies no minimum for either spin structure), flag(every minimum has V(s*) < 0), radion kinetic coefficient (d - 1) / (d - 2) (Einstein frame, > 0),
+     *    b_2(S^1), b_2(T^2), flag(no flux at a single D -> D-1 step), flag(a minimum here needs Lambda < 0: not supplied by the native RVM sign), 0].
+     */
+    public static RationalMatrix radionPotentialClassification(Rational[] in) {
+        if(in.length!=5) throw MathFailure.invalid("Supply [face, alpha, d, Lambda, kappa]"); int d=iv(in[2],"d"); if(d<4||d>12) throw MathFailure.invalid("4 <= d <= 12");
+        Rational L=in[3], kap=in[4]; if(kap.signum()<=0) throw MathFailure.invalid("kappa > 0");
+        RationalMatrix nc=nativeCasimirRadion(new Rational[]{in[0],in[1],in[2],ZERO,ZERO,ZERO}); Rational NB=nc.get(0,2), NF=nc.get(0,3);
+        Rational cp=NF.subtract(NB), ca=NB.add(NF.multiply(ONE.subtract(Rational.of(1,1L<<d)))).negate(); int p=d*(d-1);
+        List<Rational[]> rows=new ArrayList<>(); rows.add(new Rational[]{R(d),NB,NF,cp,ca,R(p),fl(cp.signum()>0),fl(ca.signum()<0)});
+        boolean anyMinNonneg=false, minAds=true;
+        for(Rational c0:new Rational[]{cp,ca}) { Rational C=c0.multiply(kap); boolean crit=L.signum()!=0&&C.signum()!=0&&L.signum()==-C.signum();
+            if(!crit) { rows.add(new Rational[]{ZERO,ZERO,ZERO,ZERO,ZERO,ZERO,ZERO,ZERO}); continue; }
+            Rational r=L.multiply(R(-2)).divide(R(p).multiply(C)); int v2=L.signum()<0?1:-1; boolean min=v2>0; int vs=L.signum();
+            Rational[] iv=rootInterval53(r,p-2);
+            Rational dlo=L.multiply(R(2)).multiply(iv[0]).add(R(p).multiply(C).multiply(iv[0].pow(p-1))), dhi=L.multiply(R(2)).multiply(iv[1]).add(R(p).multiply(C).multiply(iv[1].pow(p-1)));
+            if(min&&L.signum()>=0) anyMinNonneg=true; if(min&&vs>=0) minAds=false;
+            rows.add(new Rational[]{ONE,r,R(v2),fl(min),R(vs),iv[0],iv[1],fl(dlo.signum()*dhi.signum()<=0)}); }
+        // the sign rule evaluated for Lambda in {0, 1} (any Lambda >= 0 has the sign of one of them): a minimum needs Lambda < 0 and C > 0
+        boolean noMinNonneg=true; for(Rational lt:new Rational[]{ZERO,ONE}) for(Rational c0:new Rational[]{cp,ca}) noMinNonneg&=!(lt.signum()<0&&c0.signum()>0)&&!(lt.signum()!=0&&lt.signum()==-c0.signum()&&lt.signum()<0);
+        boolean here=rows.get(1)[3].signum()!=0||rows.get(2)[3].signum()!=0;
+        rows.add(new Rational[]{fl(noMinNonneg&&!anyMinNonneg),fl(minAds),Rational.of(d-1,d-2),ZERO,ONE,ONE,fl(!here||L.signum()<0),ZERO});
+        return new RationalMatrix(rows.toArray(new Rational[0][]));
+    }
 }

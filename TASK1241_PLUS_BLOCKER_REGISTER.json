@@ -1,0 +1,129 @@
+{
+ "session": 53,
+ "date": "2026-12-13",
+ "input_head": "4473b800d2a82cd78dcc0e20baa5965f7b6d9b8a",
+ "parent": "5128d81ca5f7a52a5a7c61d84416b19f63252b3f",
+ "branch": "ccdr-derivation-audit",
+ "provenance_correction": "Session52 source IS on the remote: 4473b80 (parent 5128d81; placeholder author \"Your Name\", message \"upd\", unsigned). Its tree equals the Session52 local commit 61a2bdd plus a root pax_global_header (git-archive metadata), removed again in Session53. Session52 \"committed locally / not pushed\" is stale as current provenance (historical text kept, no history rewritten). GitHub reports 0 check runs for 4473b80: CI_NOT_RUN.",
+ "working_tree": "Session53 committed locally on top of 4473b80 (author Academia Co-scientist); no history rewrites; not pushed (no credentials)",
+ "SM": "NOT_DERIVED",
+ "six_paths": "P1 OPEN (minimum unresolved cut 6, see SIX_PATH_MATRIX); P2-P6 OPEN and independent",
+ "gates_passed": "0/36",
+ "next_task": "T1271",
+ "ci": "CI_NOT_RUN",
+ "theme": "P1 (CDT-DA/O) cut closure attempts: native graded Dixon carrier, joint-commutant repair, bridge arithmetic over all alpha, weak covariance, chiral spectrum and anomaly tensors, ray selectors and OP20, recursive KK Dirac operator, radion/fibre freezing, cascade entropy, generations by equivariant index, flavour, 2D CDT and torus continuum, OP11 history, non-Abelian BV, Higgs potential, couplings, recomputed P1 DAG",
+ "source_gap": "verbatim original Task 8/9 and CFS A-F statements still not recoverable; reconstructed working definitions kept (as Sessions46-52)",
+ "blockers": [
+  {
+   "id": "B53-1",
+   "title": "OP11 data",
+   "status": "OPEN",
+   "exact_reason": "commit 4c23fdd / resolver v14 / data vector and covariance absent from every reachable commit and from the GitHub API",
+   "tasks": [
+    "T1265"
+   ],
+   "next": "obtain the inputs from the author"
+  },
+  {
+   "id": "B53-2",
+   "title": "CDT-DA/O bridge over Q",
+   "status": "OPEN",
+   "exact_reason": "D (-gamma) has square class 2 or 3 for every alpha and type: rational J-bridge and rational chirality exclusive",
+   "tasks": [
+    "T1245",
+    "T1246"
+   ],
+   "next": "a native non-rational scalar mechanism or a different carrier"
+  },
+  {
+   "id": "B53-3",
+   "title": "weak premise",
+   "status": "OPEN",
+   "exact_reason": "native covariance allows su(2)_s + su(2)_t; the diagonal needs 'weak contains the O-linear gluing generator', not derived",
+   "tasks": [
+    "T1248"
+   ],
+   "next": "derive the premise from CDT gluing dynamics"
+  },
+  {
+   "id": "B53-4",
+   "title": "hypercharge ray / OP20",
+   "status": "OPEN",
+   "exact_reason": "every native selector is S-invariant; no S-odd invariant among 155 traces; eta = 0 for native spin structures",
+   "tasks": [
+    "T1250",
+    "T1251"
+   ],
+   "next": "an orientation-odd native datum"
+  },
+  {
+   "id": "B53-5",
+   "title": "radion stabilisation",
+   "status": "OPEN",
+   "exact_reason": "one-loop native potential has no minimum for Lambda >= 0; single step has no flux",
+   "tasks": [
+    "T1254",
+    "T1255",
+    "T1256"
+   ],
+   "next": "two-step flux potential or beyond one loop"
+  },
+  {
+   "id": "B53-6",
+   "title": "generations",
+   "status": "OPEN",
+   "exact_reason": "zero-flux equivariant index |index| <= 1; centroid Z3 acts as a scalar; flux would be supplied",
+   "tasks": [
+    "T1258",
+    "T1259"
+   ],
+   "next": "a native flux quantum"
+  },
+  {
+   "id": "B53-7",
+   "title": "slice size N / continuum",
+   "status": "OPEN",
+   "exact_reason": "N is a continuum-limit variable; torus continuum constant ensemble dependent",
+   "tasks": [
+    "T1262",
+    "T1263"
+   ],
+   "next": "renormalisation condition in the CDT ensemble"
+  },
+  {
+   "id": "B53-8",
+   "title": "non-Abelian BV jet cohomology",
+   "status": "OPEN",
+   "exact_reason": "antifield-dependent classes counted from BBH, not recomputed at jet level",
+   "tasks": [
+    "T1266"
+   ],
+   "next": "jet-level computation"
+  },
+  {
+   "id": "B53-9",
+   "title": "Higgs potential sign",
+   "status": "OPEN",
+   "exact_reason": "breaking iff f_2 > f_0 (moment ratio supplied)",
+   "tasks": [
+    "T1268"
+   ],
+   "next": "native cut-off function"
+  },
+  {
+   "id": "B53-10",
+   "title": "cascade stopping",
+   "status": "OPEN",
+   "exact_reason": "number of executed steps order dependent",
+   "tasks": [
+    "T1257"
+   ],
+   "next": "a confluent stopping rule"
+  }
+ ],
+ "closed": [
+  "B52-4 (hypothesis H native): replaced — the generalized identity holds for arbitrary radion/flux and the grading survives (T1252/T1253); dynamical content moved to B53-5",
+  "Session52 joint-commutant code defect (IndexOutOfBounds on 4473b80): repaired (T1244)"
+ ],
+ "historical": "Session52 B52-1..B52-13 remain recorded; B52-1 -> B53-1, B52-2 -> B53-2, B52-5 -> B53-6, B52-7 -> B53-8, B52-8 -> B53-7, B52-10 -> B53-4"
+}
