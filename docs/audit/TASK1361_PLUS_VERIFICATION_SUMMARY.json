@@ -1,0 +1,123 @@
+{
+ "session": 57,
+ "date": "2026-12-14",
+ "input_head": "2f7d8f01533ddec4b522aac53fab366543f9313a",
+ "input_tree": "e6a2214cf0f8ea0936a8d5c57a7a584f27863ca9",
+ "parent": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (algebraic nodes closed this session; physical gates not); P2-P6 OPEN, independent, unchanged",
+ "ci": "CI_NOT_RUN (no workflows; 0 statuses / check runs)",
+ "next_task": "T1391",
+ "toolchain": {
+  "java": "Eclipse Temurin 17.0.21.1 (JAVA_HOME=/tmp/ccdr-java-toolchain/jdk)",
+  "maven": "Apache Maven 3.9.11",
+  "python": "3.14.4",
+  "os": "Linux sandbox, 8 GB RAM"
+ },
+ "baseline_full": {
+  "suites": 290,
+  "tests": 2156,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "build": "FAILURE",
+  "exit": 1,
+  "elapsed_s": 3662,
+  "commit": "2f7d8f0",
+  "command": "mvn -o -B -f groupimp/pom.xml clean verify",
+  "log": "docs/audit/evidence/session57/logs/baseline_full_verify.log",
+  "note": "all tests pass; the offline run then failed at maven-jar-plugin (plugin dependencies absent from ~/.m2, PluginResolutionException) -> packaging re-run online with -DskipTests: BUILD SUCCESS (baseline_package_skipTests.log). Earlier attempt killed by sandbox restart: baseline_full_verify_ATTEMPT1_KILLED.log (not counted)"
+ },
+ "targeted": {
+  "suites": 5,
+  "tests": 40,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "build": "SUCCESS",
+  "exit": 0,
+  "elapsed_s": null,
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=ConcreteAlgebrasTest,Task1361PlusSession57Test,Task1342PlusSession56Test,Task1333ExactJetAdversarialTest,Task1301PlusSession55Test test",
+  "per_class": {
+   "ConcreteAlgebrasTest": 10,
+   "Task1361PlusSession57Test": 7,
+   "Task1342PlusSession56Test": 3,
+   "Task1333ExactJetAdversarialTest": 6,
+   "Task1301PlusSession55Test": 14
+  },
+  "log": "docs/audit/evidence/session57/logs/targeted_s57.log"
+ },
+ "final_full": {
+  "suites": 291,
+  "tests": 2163,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "build": "SUCCESS",
+  "exit": 0,
+  "elapsed_s": 5390,
+  "command": "mvn -B -f groupimp/pom.xml clean verify",
+  "tested_tree": "working tree = final commit tree (source hashes in TASK1361_PLUS_SOURCE_MANIFEST.json)",
+  "log": "docs/audit/evidence/session57/logs/final_full_verify.log"
+ },
+ "python_independent": {
+  "face5_full": {
+   "script": "tools/session57/test_task1361_plus_independent.py",
+   "assertions": "PASS",
+   "log": "docs/audit/evidence/session57/logs/py_independent_face5.log"
+  },
+  "domain": {
+   "carriers": 40,
+   "distinct_commutant_signatures (Comm C, CJ, CJG, CJGD, k, centre, derived)": [
+    [
+     96,
+     64,
+     32,
+     16,
+     4,
+     4,
+     0
+    ],
+    [
+     96,
+     64,
+     32,
+     16,
+     8,
+     2,
+     6
+    ]
+   ],
+   "all_explicit_basis_spans_k": false,
+   "all_class_rule": true,
+   "log": "docs/audit/evidence/session57/logs/py_independent_domain40.log"
+  },
+  "scalar_field_class_rule": {
+   "carriers": 216,
+   "failures": 0,
+   "log": "docs/audit/evidence/session57/logs/py_scalar_field_all.json"
+  },
+  "independence": "raw generator definitions only (dumps); no Java operation output read; generator construction shared with Java"
+ },
+ "python_repo_suite": {
+  "modules": 63,
+  "tests": 655,
+  "result": "all OK",
+  "detail": "python3 -m unittest per module in tools/ (pytest absent). Part 1 (test_campaign34..test_task1271) was interrupted by memory pressure at test_task1271 (python_suite_part1_INTERRUPTED.log); part 2 (test_task1301..test_task981) python_suite_part2.log; test_task1271 (20) and test_task919 (1) rerun individually OK (py_rerun.log). test_continuation_independent failed 1/8 before the probe fixture regeneration (snapshot.operations 3849 stale since Session56; also fails at 2f7d8f0) and passes 8/8 after."
+ },
+ "fixture_checks": {
+  "sync_native_catalog --check": 0,
+  "coverage.py --check": 0,
+  "generate_reference_fixtures.py --check": "104 OK",
+  "continuation_native_probe.py --check": "63 outputs OK (after regenerating snapshot.operations 3849->3859)"
+ },
+ "catalogue": {
+  "operations": 3859,
+  "builders": 142,
+  "sync_native_catalog_check_before": "stale at 2f7d8f0 (Session56's 3 ops absent from mathematics-coverage.json)",
+  "after": "synchronized, --check exit 0"
+ },
+ "git_diff_check": 0
+}

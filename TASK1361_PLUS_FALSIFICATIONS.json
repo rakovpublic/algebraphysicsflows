@@ -1,0 +1,57 @@
+{
+ "session": 57,
+ "date": "2026-12-14",
+ "input_head": "2f7d8f01533ddec4b522aac53fab366543f9313a",
+ "input_tree": "e6a2214cf0f8ea0936a8d5c57a7a584f27863ca9",
+ "parent": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (algebraic nodes closed this session; physical gates not); P2-P6 OPEN, independent, unchanged",
+ "ci": "CI_NOT_RUN",
+ "next_task": "T1391",
+ "falsifications": [
+  {
+   "id": "F57-1",
+   "target": "Session54 T1295 / Session56: 'the vacuum ellipsoid contains the unbroken point'",
+   "finding": "D0 in F_sa already breaks su2_w + u1_T3R (orbit dim 3); every point of the ellipsoid lies on one gauge orbit with u(1) stabiliser",
+   "status": "FALSIFIED (statement withdrawn)",
+   "task": "T1382"
+  },
+  {
+   "id": "F57-2",
+   "target": "Session56 weak-algebra family parametrisation",
+   "finding": "misses the member t = infinity (R = diag(-1,1,-1))",
+   "status": "CORRECTED",
+   "task": "T1370"
+  },
+  {
+   "id": "F57-3",
+   "target": "reading of Session56 'J^2 = -12' as a property of P1",
+   "finding": "J^2 = gamma is type/face dependent (-18, -9/8 on types 1/4 at alpha 3/4); only its square class is governed by the causal type",
+   "status": "SCOPED",
+   "task": "T1365/T1366"
+  },
+  {
+   "id": "F57-4",
+   "target": "tools/task1331_plus_session56_controls.py as independent verification",
+   "finding": "hardcodes the structure constants (2,2,24) and Clifford squares (1,12,1,12) it claims to verify",
+   "status": "FALSIFIED (as independent control)",
+   "task": "T1362"
+  },
+  {
+   "id": "F57-5",
+   "target": "Session56 evidence paths",
+   "finding": "docs/audit/evidence/session56/ and TASK1331_PLUS_SOURCE_MANIFEST.json never committed",
+   "status": "MISSING_ARTIFACT",
+   "task": "T1362"
+  },
+  {
+   "id": "F57-6",
+   "target": "Session56 'compact commutant k = su(2)+su(2)+u(1)^2' read as a P1 property",
+   "finding": "on all 9 sampled mixed-type (2|3) faces at alpha 3/4 the h-skew commutant k is 4-dim abelian; the su(2) ideals exist only on equal-type faces (31/31 sampled)",
+   "status": "SCOPED (domain restriction)",
+   "task": "T1365/T1368"
+  }
+ ]
+}

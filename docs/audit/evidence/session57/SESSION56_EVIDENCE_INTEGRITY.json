@@ -1,0 +1,69 @@
+{
+ "session": 57,
+ "date": "2026-12-14",
+ "input_head": "2f7d8f01533ddec4b522aac53fab366543f9313a",
+ "input_tree": "e6a2214cf0f8ea0936a8d5c57a7a584f27863ca9",
+ "parent": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (algebraic nodes closed this session; physical gates not); P2-P6 OPEN, independent, unchanged",
+ "ci": "CI_NOT_RUN",
+ "next_task": "T1391",
+ "missing_artifacts": [
+  {
+   "path": "docs/audit/evidence/session56/logs/maven_targeted_final.txt",
+   "referenced_by": [
+    "docs/audit/TASK1331_PLUS_VERIFICATION_SUMMARY.json"
+   ],
+   "in_any_commit": false
+  },
+  {
+   "path": "docs/audit/evidence/session56/",
+   "referenced_by": [
+    "TASK1331_PLUS_TASK_RECORDS.json",
+    "docs/audit/TASK1331_PLUS_RESULT_REGISTRY.json",
+    "docs/audit/TASK1331_PLUS_VERIFICATION_SUMMARY.json"
+   ],
+   "in_any_commit": false
+  },
+  {
+   "path": "TASK1331_PLUS_SOURCE_MANIFEST.json",
+   "referenced_by": [
+    "TASK1331_PLUS_TASK_RECORDS.json (working_tree field)",
+    "docs/audit/TASK1331_PLUS_VERIFICATION_SUMMARY.json"
+   ],
+   "in_any_commit": false
+  },
+  {
+   "path": "SESSION56 report",
+   "referenced_by": [
+    "campaign prompt"
+   ],
+   "in_any_commit": false
+  }
+ ],
+ "method": "git log --all --name-only over every reachable commit; git ls-tree -r on 2f7d8f0; filename search over history",
+ "classification": "never committed; existence in an uncommitted working tree undecidable from the repository (options 1/3 indistinguishable); option 4 (other path) excluded",
+ "corrected_session56_verification": {
+  "targeted_rerun_on_session56_sources": {
+   "tests": 33,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "per_class": {
+    "ConcreteAlgebrasTest": 10,
+    "Task1342PlusSession56Test": 3,
+    "Task1333ExactJetAdversarialTest": 6,
+    "Task1301PlusSession55Test": 14
+   },
+   "log": "docs/audit/evidence/session57/logs/targeted_s57.log (same JVM run as the Session57 class)"
+  },
+  "full_clean_verify_on_2f7d8f0": "see TASK1361_PLUS_VERIFICATION_SUMMARY.json baseline_full",
+  "independent_math": "reproduced (T1364); Session56 Python controls not independent (F57-4)",
+  "failed_runs_preserved": [
+   "logs/baseline_full_verify_ATTEMPT1_KILLED.log",
+   "logs/domain_scan_ATTEMPT1_KILLED.log"
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "session": 57,
+ "date": "2026-12-14",
+ "input_head": "2f7d8f01533ddec4b522aac53fab366543f9313a",
+ "input_tree": "e6a2214cf0f8ea0936a8d5c57a7a584f27863ca9",
+ "parent": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (algebraic nodes closed this session; physical gates not); P2-P6 OPEN, independent, unchanged",
+ "ci": "CI_NOT_RUN",
+ "next_task": "T1391",
+ "blockers": [
+  {
+   "id": "B57-1",
+   "previous": "B56 bridge",
+   "title": "CDT-DA/O bridge over Q",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "needs sqrt(-gamma) (class 3 or 2); native centre field K = Q(sqrt gamma) does not contain it (T1366)",
+   "graph_node": 2,
+   "downstream_non_derived": 21,
+   "next": "a native non-central structure with square class -gamma compatible with colour, J, Gamma, D0, or an accepted Q(sqrt(-gamma)) scalar extension recorded as an axiom"
+  },
+  {
+   "id": "B57-2",
+   "previous": "B56-1",
+   "title": "hypercharge ray / OP20",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "anomaly plane identically anomaly-free; right-neutral rays c = +-1 exchanged by S; all checked native data S-even (T1376/T1377)",
+   "graph_node": 35,
+   "next": "native S-odd datum (Hochschild orientation class, holonomy, eta) constructed from P1 data"
+  },
+  {
+   "id": "B57-3",
+   "title": "generations",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "End = K, rank 1; no native order-3 datum (T1379)",
+   "graph_node": 16,
+   "next": "native Z3 / flux quantum"
+  },
+  {
+   "id": "B57-4",
+   "title": "extra unbroken U(1)_{B-L}",
+   "status": "OPEN",
+   "exact_reason": "B-L commutes with D0; unbroken rank 2 (T1382)",
+   "graph_node": 33,
+   "next": "native Majorana / B-L breaking datum (real structure, node 7)"
+  },
+  {
+   "id": "B57-5",
+   "title": "internal geometry and chirality",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Gamma = 4D chirality via Pythagorean H (node 29 CONDITIONAL); fibre freezing NO_GO for Lambda >= 0",
+   "graph_node": 29
+  },
+  {
+   "id": "B57-6",
+   "title": "non-abelian jet BV",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "no non-abelian antifield jet-complex engine",
+   "graph_node": 13
+  },
+  {
+   "id": "B57-7",
+   "title": "slice size N / continuum",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "no native length l",
+   "graph_node": 19
+  },
+  {
+   "id": "B57-8",
+   "title": "common CCDR-RVM-KK action",
+   "status": "OPEN",
+   "exact_reason": "coefficients supplied",
+   "graph_node": 20
+  },
+  {
+   "id": "B57-9",
+   "title": "commutant structure over the full admissible domain; physical meaning of the mixed-type abelian k",
+   "status": "OPEN",
+   "exact_reason": "40 carriers computed exactly (31 equal-type: k = 8; 9 mixed-type: k = 4 abelian); the remaining 176 of the 216 admissible carriers and a general theorem are not done (first parallel scan killed by sandbox restart)",
+   "graph_node": null
+  }
+ ]
+}

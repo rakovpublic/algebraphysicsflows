@@ -1,0 +1,1114 @@
+{
+ "session": 57,
+ "date": "2026-12-14",
+ "input_head": "2f7d8f01533ddec4b522aac53fab366543f9313a",
+ "input_tree": "e6a2214cf0f8ea0936a8d5c57a7a584f27863ca9",
+ "parent": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (algebraic nodes closed this session; physical gates not); P2-P6 OPEN, independent, unchanged",
+ "ci": "CI_NOT_RUN",
+ "next_task": "T1391",
+ "semantics": "edge (u,v): u is a premise of v; a node is closed iff it and every ancestor are DERIVED (conjunctive); conditional nodes are not proven",
+ "source_operation": "CCDRFinitePath.p1-derivation-graph-57 at [face 5, alpha 3/4] (statuses of nodes 30-36, 14 and 17 recomputed from the Session57 operations; others from p1-derivation-graph-54)",
+ "gate_definitions_note": "N1-N6 working definitions reconstructed from TASK440_PLUS_SIX_PATH_MATRIX.json (original verbatim gate text not in the repository)",
+ "nodes": [
+  {
+   "id": 0,
+   "name": "CDT carrier",
+   "status": "DERIVED",
+   "in_degree": 0,
+   "out_degree": 5,
+   "on_min_cut": false,
+   "closed": true,
+   "non_derived_descendants": 29,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 1,
+   "name": "DA/O native carrier",
+   "status": "DERIVED",
+   "in_degree": 1,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": true,
+   "non_derived_descendants": 22,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 2,
+   "name": "CDT-DA/O bridge",
+   "status": "NO_GO",
+   "in_degree": 3,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 21,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 3,
+   "name": "colour",
+   "status": "DERIVED",
+   "in_degree": 1,
+   "out_degree": 4,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 20,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 4,
+   "name": "colour commutant",
+   "status": "DERIVED",
+   "in_degree": 1,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 15,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 5,
+   "name": "weak factor",
+   "status": "CONDITIONAL",
+   "in_degree": 4,
+   "out_degree": 5,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 14,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 6,
+   "name": "u(1) ray",
+   "status": "BLOCKED_OR_OPEN",
+   "in_degree": 3,
+   "out_degree": 4,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 11,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 7,
+   "name": "real structure/Majorana",
+   "status": "CONDITIONAL",
+   "in_degree": 2,
+   "out_degree": 0,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 0,
+   "ancestor_of_sink": false
+  },
+  {
+   "id": 8,
+   "name": "generalized KK identity {Gamma, D} = 0",
+   "status": "DERIVED",
+   "in_degree": 1,
+   "out_degree": 4,
+   "on_min_cut": false,
+   "closed": true,
+   "non_derived_descendants": 20,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 9,
+   "name": "OP20 sign",
+   "status": "NO_GO",
+   "in_degree": 1,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 15,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 10,
+   "name": "chiral index",
+   "status": "CONDITIONAL",
+   "in_degree": 3,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 5,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 11,
+   "name": "global group",
+   "status": "CONDITIONAL",
+   "in_degree": 3,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 3,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 12,
+   "name": "local anomalies",
+   "status": "DERIVED",
+   "in_degree": 2,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 2,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 13,
+   "name": "BRST/BV",
+   "status": "CONDITIONAL",
+   "in_degree": 1,
+   "out_degree": 1,
+   "on_min_cut": true,
+   "closed": false,
+   "non_derived_descendants": 1,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 14,
+   "name": "Higgs",
+   "status": "CONDITIONAL",
+   "in_degree": 3,
+   "out_degree": 2,
+   "on_min_cut": true,
+   "closed": false,
+   "non_derived_descendants": 6,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 15,
+   "name": "Higgs potential",
+   "status": "CONDITIONAL",
+   "in_degree": 1,
+   "out_degree": 3,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 5,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 16,
+   "name": "generations",
+   "status": "NO_GO",
+   "in_degree": 3,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 2,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 17,
+   "name": "Yukawa/flavour",
+   "status": "BLOCKED_OR_OPEN",
+   "in_degree": 4,
+   "out_degree": 1,
+   "on_min_cut": true,
+   "closed": false,
+   "non_derived_descendants": 1,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 18,
+   "name": "gauge couplings",
+   "status": "CONDITIONAL",
+   "in_degree": 3,
+   "out_degree": 1,
+   "on_min_cut": true,
+   "closed": false,
+   "non_derived_descendants": 1,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 19,
+   "name": "slice size N",
+   "status": "BLOCKED_OR_OPEN",
+   "in_degree": 1,
+   "out_degree": 2,
+   "on_min_cut": true,
+   "closed": false,
+   "non_derived_descendants": 3,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 20,
+   "name": "RVM/KK matching",
+   "status": "CONDITIONAL",
+   "in_degree": 4,
+   "out_degree": 1,
+   "on_min_cut": true,
+   "closed": false,
+   "non_derived_descendants": 1,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 21,
+   "name": "4D effective action",
+   "status": "CONDITIONAL",
+   "in_degree": 6,
+   "out_degree": 0,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 0,
+   "ancestor_of_sink": false
+  },
+  {
+   "id": 22,
+   "name": "Dixon graded carrier W_+",
+   "status": "DERIVED",
+   "in_degree": 0,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": true,
+   "non_derived_descendants": 22,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 23,
+   "name": "both-isotype premise",
+   "status": "CONDITIONAL",
+   "in_degree": 0,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 15,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 24,
+   "name": "radion stabilisation",
+   "status": "NO_GO",
+   "in_degree": 1,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 3,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 25,
+   "name": "fibre freezing",
+   "status": "NO_GO",
+   "in_degree": 1,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 2,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 26,
+   "name": "continuum limit",
+   "status": "BLOCKED_OR_OPEN",
+   "in_degree": 1,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 1,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 27,
+   "name": "family index",
+   "status": "NO_GO",
+   "in_degree": 0,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 3,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 28,
+   "name": "OP11 data",
+   "status": "BLOCKED_OR_OPEN",
+   "in_degree": 0,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 2,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 29,
+   "name": "Pythagorean H (product spectral action)",
+   "status": "CONDITIONAL",
+   "in_degree": 1,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 7,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 30,
+   "name": "native scalar field K = Q(sqrt gamma) (T1366)",
+   "status": "DERIVED",
+   "in_degree": 2,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": true,
+   "non_derived_descendants": 22,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 31,
+   "name": "compact commutant decomposition (T1368)",
+   "status": "DERIVED",
+   "in_degree": 2,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 18,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 32,
+   "name": "weak su(2) unique up to native automorphism (T1371)",
+   "status": "DERIVED",
+   "in_degree": 1,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 15,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 33,
+   "name": "Higgs vacuum = one gauge orbit (T1382)",
+   "status": "CONDITIONAL",
+   "in_degree": 2,
+   "out_degree": 2,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 3,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 34,
+   "name": "B-L central charge and anomaly plane (T1375/T1380)",
+   "status": "DERIVED",
+   "in_degree": 1,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 13,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 35,
+   "name": "hypercharge mixing c in Y = T3R + c BL (T1377)",
+   "status": "NO_GO",
+   "in_degree": 2,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 12,
+   "ancestor_of_sink": true
+  },
+  {
+   "id": 36,
+   "name": "fermion mass degeneracy D^2 = rho 1 (T1383)",
+   "status": "DERIVED",
+   "in_degree": 1,
+   "out_degree": 1,
+   "on_min_cut": false,
+   "closed": false,
+   "non_derived_descendants": 2,
+   "ancestor_of_sink": true
+  }
+ ],
+ "edges": [
+  {
+   "from": 0,
+   "to": 2
+  },
+  {
+   "from": 1,
+   "to": 2
+  },
+  {
+   "from": 2,
+   "to": 3
+  },
+  {
+   "from": 3,
+   "to": 4
+  },
+  {
+   "from": 4,
+   "to": 5
+  },
+  {
+   "from": 2,
+   "to": 5
+  },
+  {
+   "from": 5,
+   "to": 6
+  },
+  {
+   "from": 3,
+   "to": 6
+  },
+  {
+   "from": 6,
+   "to": 7
+  },
+  {
+   "from": 5,
+   "to": 7
+  },
+  {
+   "from": 0,
+   "to": 8
+  },
+  {
+   "from": 8,
+   "to": 9
+  },
+  {
+   "from": 9,
+   "to": 10
+  },
+  {
+   "from": 8,
+   "to": 10
+  },
+  {
+   "from": 5,
+   "to": 10
+  },
+  {
+   "from": 3,
+   "to": 11
+  },
+  {
+   "from": 5,
+   "to": 11
+  },
+  {
+   "from": 6,
+   "to": 11
+  },
+  {
+   "from": 11,
+   "to": 12
+  },
+  {
+   "from": 10,
+   "to": 12
+  },
+  {
+   "from": 12,
+   "to": 13
+  },
+  {
+   "from": 5,
+   "to": 14
+  },
+  {
+   "from": 6,
+   "to": 14
+  },
+  {
+   "from": 14,
+   "to": 15
+  },
+  {
+   "from": 0,
+   "to": 16
+  },
+  {
+   "from": 10,
+   "to": 16
+  },
+  {
+   "from": 16,
+   "to": 17
+  },
+  {
+   "from": 14,
+   "to": 17
+  },
+  {
+   "from": 15,
+   "to": 18
+  },
+  {
+   "from": 6,
+   "to": 18
+  },
+  {
+   "from": 0,
+   "to": 19
+  },
+  {
+   "from": 19,
+   "to": 20
+  },
+  {
+   "from": 18,
+   "to": 21
+  },
+  {
+   "from": 13,
+   "to": 21
+  },
+  {
+   "from": 17,
+   "to": 21
+  },
+  {
+   "from": 20,
+   "to": 21
+  },
+  {
+   "from": 15,
+   "to": 21
+  },
+  {
+   "from": 22,
+   "to": 1
+  },
+  {
+   "from": 23,
+   "to": 5
+  },
+  {
+   "from": 24,
+   "to": 20
+  },
+  {
+   "from": 25,
+   "to": 20
+  },
+  {
+   "from": 24,
+   "to": 25
+  },
+  {
+   "from": 19,
+   "to": 26
+  },
+  {
+   "from": 26,
+   "to": 21
+  },
+  {
+   "from": 27,
+   "to": 16
+  },
+  {
+   "from": 28,
+   "to": 20
+  },
+  {
+   "from": 8,
+   "to": 24
+  },
+  {
+   "from": 8,
+   "to": 29
+  },
+  {
+   "from": 29,
+   "to": 14
+  },
+  {
+   "from": 29,
+   "to": 18
+  },
+  {
+   "from": 0,
+   "to": 30
+  },
+  {
+   "from": 1,
+   "to": 30
+  },
+  {
+   "from": 30,
+   "to": 2
+  },
+  {
+   "from": 30,
+   "to": 31
+  },
+  {
+   "from": 3,
+   "to": 31
+  },
+  {
+   "from": 31,
+   "to": 32
+  },
+  {
+   "from": 32,
+   "to": 5
+  },
+  {
+   "from": 31,
+   "to": 34
+  },
+  {
+   "from": 34,
+   "to": 35
+  },
+  {
+   "from": 9,
+   "to": 35
+  },
+  {
+   "from": 35,
+   "to": 6
+  },
+  {
+   "from": 32,
+   "to": 33
+  },
+  {
+   "from": 15,
+   "to": 33
+  },
+  {
+   "from": 33,
+   "to": 17
+  },
+  {
+   "from": 33,
+   "to": 36
+  },
+  {
+   "from": 36,
+   "to": 17
+  }
+ ],
+ "metrics": {
+  "nodes": 37,
+  "edges": 66,
+  "acyclic": true,
+  "longest_chain": 14,
+  "derived": 12,
+  "conditional": 13,
+  "supplied": 0,
+  "no_go": 7,
+  "blocked_or_open": 5,
+  "minimum_unresolved_vertex_cut": 6,
+  "non_derived_ancestors_of_sink": 24,
+  "no_go_ancestors_of_sink": 7,
+  "bottleneck_node": 2,
+  "bottleneck_non_derived_descendants": 21,
+  "closed_nodes": 5,
+  "sink_not_closed": true,
+  "sink": 21
+ },
+ "minimum_cut_nodes": [
+  "BRST/BV",
+  "Higgs",
+  "Yukawa/flavour",
+  "gauge couplings",
+  "slice size N",
+  "RVM/KK matching"
+ ],
+ "critical_blocker": "node 2 (CDT-DA/O bridge over Q): 21 non-derived descendants; its removal needs a native element with square class -gamma, which T1366 proves is absent from the native centre",
+ "gates": [
+  {
+   "gate": "P1-N1",
+   "statement": "discrete spacetime carrier with a proven continuum/4D limit",
+   "result": "FAIL",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "kind": "dynamical",
+   "premises": [
+    "0 CDT carrier",
+    "19 slice size N",
+    "26 continuum limit"
+   ],
+   "evidence": "docs/audit/TASK1361_PLUS_MATHEMATICAL_RESULTS.md; Session57P1Derivation; Task1361PlusSession57Test; tools/session57/test_task1361_plus_independent.py",
+   "blockers": "no native length scale l; continuum limit OPEN (T1388)"
+  },
+  {
+   "gate": "P1-N2",
+   "statement": "compact gauge group selected natively (complex structure, factors, global form)",
+   "result": "FAIL",
+   "status": "CONDITIONAL",
+   "kind": "algebraic",
+   "premises": [
+    "2 bridge",
+    "3 colour",
+    "5 weak factor",
+    "23 both-isotype premise",
+    "30",
+    "31",
+    "32"
+   ],
+   "evidence": "docs/audit/TASK1361_PLUS_MATHEMATICAL_RESULTS.md; Session57P1Derivation; Task1361PlusSession57Test; tools/session57/test_task1361_plus_independent.py",
+   "blockers": "colour and weak derived up to native automorphism (T1368/T1371) but downstream of the bridge NO_GO over Q (T1366) and of the supplied premise node 23; global form not fixed (T1373)"
+  },
+  {
+   "gate": "P1-N3",
+   "statement": "chiral fermion representation derived (internal grading = 4D chirality)",
+   "result": "FAIL",
+   "status": "CONDITIONAL",
+   "kind": "representation-theoretic",
+   "premises": [
+    "10 chiral index",
+    "29 Pythagorean H"
+   ],
+   "evidence": "docs/audit/TASK1361_PLUS_MATHEMATICAL_RESULTS.md; Session57P1Derivation; Task1361PlusSession57Test; tools/session57/test_task1361_plus_independent.py",
+   "blockers": "weak chiral w.r.t. the internal grading Gamma (T1372); Gamma = 4D chirality only via node 29 (CONDITIONAL); internal geometry BLOCKED (T1378)"
+  },
+  {
+   "gate": "P1-N4",
+   "statement": "hypercharge ray, anomaly cancellation and three generations derived",
+   "result": "FAIL",
+   "status": "NO_GO",
+   "kind": "representation-theoretic",
+   "premises": [
+    "6 u(1) ray",
+    "9 OP20",
+    "12 local anomalies",
+    "16 generations",
+    "34",
+    "35"
+   ],
+   "evidence": "docs/audit/TASK1361_PLUS_MATHEMATICAL_RESULTS.md; Session57P1Derivation; Task1361PlusSession57Test; tools/session57/test_task1361_plus_independent.py",
+   "blockers": "anomalies vanish identically (T1380) but the ray is S-ambiguous (T1377 NO_GO scoped) and generations = 1 (T1379 NO_GO scoped)"
+  },
+  {
+   "gate": "P1-N5",
+   "statement": "Higgs field, symmetry breaking to U(1)_em and Yukawa structure derived",
+   "result": "FAIL",
+   "status": "CONDITIONAL",
+   "kind": "dynamical",
+   "premises": [
+    "14 Higgs",
+    "15 Higgs potential",
+    "17 Yukawa/flavour",
+    "33",
+    "36"
+   ],
+   "evidence": "docs/audit/TASK1361_PLUS_MATHEMATICAL_RESULTS.md; Session57P1Derivation; Task1361PlusSession57Test; tools/session57/test_task1361_plus_independent.py",
+   "blockers": "vacuum = one gauge orbit, su2+u1 -> u1 (T1382, CONDITIONAL on truncated potential); extra unbroken U(1)_{B-L}; masses degenerate, no hierarchy/CP (T1383)"
+  },
+  {
+   "gate": "P1-N6",
+   "statement": "quantum consistency (BRST/BV) and the 4D effective action with couplings derived",
+   "result": "FAIL",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "kind": "dynamical",
+   "premises": [
+    "13 BRST/BV",
+    "18 gauge couplings",
+    "20 RVM/KK matching",
+    "21 4D effective action"
+   ],
+   "evidence": "docs/audit/TASK1361_PLUS_MATHEMATICAL_RESULTS.md; Session57P1Derivation; Task1361PlusSession57Test; tools/session57/test_task1361_plus_independent.py",
+   "blockers": "non-abelian jet BV BLOCKED (T1384); common action OPEN (T1386); couplings one-family CONDITIONAL (T1387)"
+  },
+  {
+   "gate": "P2-N1",
+   "statement": "discrete spacetime carrier with a proven continuum/4D limit",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P2-N2",
+   "statement": "compact gauge group selected natively (complex structure, factors, global form)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P2-N3",
+   "statement": "chiral fermion representation derived (internal grading = 4D chirality)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P2-N4",
+   "statement": "hypercharge ray, anomaly cancellation and three generations derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P2-N5",
+   "statement": "Higgs field, symmetry breaking to U(1)_em and Yukawa structure derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P2-N6",
+   "statement": "quantum consistency (BRST/BV) and the 4D effective action with couplings derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P3-N1",
+   "statement": "discrete spacetime carrier with a proven continuum/4D limit",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P3-N2",
+   "statement": "compact gauge group selected natively (complex structure, factors, global form)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P3-N3",
+   "statement": "chiral fermion representation derived (internal grading = 4D chirality)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P3-N4",
+   "statement": "hypercharge ray, anomaly cancellation and three generations derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P3-N5",
+   "statement": "Higgs field, symmetry breaking to U(1)_em and Yukawa structure derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P3-N6",
+   "statement": "quantum consistency (BRST/BV) and the 4D effective action with couplings derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P4-N1",
+   "statement": "discrete spacetime carrier with a proven continuum/4D limit",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P4-N2",
+   "statement": "compact gauge group selected natively (complex structure, factors, global form)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P4-N3",
+   "statement": "chiral fermion representation derived (internal grading = 4D chirality)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P4-N4",
+   "statement": "hypercharge ray, anomaly cancellation and three generations derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P4-N5",
+   "statement": "Higgs field, symmetry breaking to U(1)_em and Yukawa structure derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P4-N6",
+   "statement": "quantum consistency (BRST/BV) and the 4D effective action with couplings derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P5-N1",
+   "statement": "discrete spacetime carrier with a proven continuum/4D limit",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P5-N2",
+   "statement": "compact gauge group selected natively (complex structure, factors, global form)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P5-N3",
+   "statement": "chiral fermion representation derived (internal grading = 4D chirality)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P5-N4",
+   "statement": "hypercharge ray, anomaly cancellation and three generations derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P5-N5",
+   "statement": "Higgs field, symmetry breaking to U(1)_em and Yukawa structure derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P5-N6",
+   "statement": "quantum consistency (BRST/BV) and the 4D effective action with couplings derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P6-N1",
+   "statement": "discrete spacetime carrier with a proven continuum/4D limit",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P6-N2",
+   "statement": "compact gauge group selected natively (complex structure, factors, global form)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P6-N3",
+   "statement": "chiral fermion representation derived (internal grading = 4D chirality)",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P6-N4",
+   "statement": "hypercharge ray, anomaly cancellation and three generations derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P6-N5",
+   "statement": "Higgs field, symmetry breaking to U(1)_em and Yukawa structure derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  },
+  {
+   "gate": "P6-N6",
+   "statement": "quantum consistency (BRST/BV) and the 4D effective action with couplings derived",
+   "result": "FAIL",
+   "status": "OPEN",
+   "kind": "-",
+   "premises": [],
+   "evidence": "unchanged since TASK1241_PLUS_SIX_PATH_MATRIX.json; not developed in Session57 (P1 only)",
+   "blockers": "path not active this session"
+  }
+ ]
+}

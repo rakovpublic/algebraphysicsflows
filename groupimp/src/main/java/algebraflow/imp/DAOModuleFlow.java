@@ -1643,4 +1643,32 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> weakAlgebraFamilyAudit(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.weak-algebra-family-audit");
     }
+    /** T1366/T1367. native-scalar-field-theorem. Input [face, alpha]. (Session 57) */
+    public static IAlgebraFlow<RationalMatrix> nativeScalarFieldTheorem(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-scalar-field-theorem");
+    }
+    /** T1368/T1373/T1374. compact-commutant-decomposition. Input [face, alpha]. (Session 57) */
+    public static IAlgebraFlow<RationalMatrix> compactCommutantDecomposition(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.compact-commutant-decomposition");
+    }
+    /** T1369. isotype-hom-classification. Input [face, alpha]. (Session 57) */
+    public static IAlgebraFlow<RationalMatrix> isotypeHomClassification(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.isotype-hom-classification");
+    }
+    /** T1370/T1371. weak-orbit-theorem. Input [face, alpha, p, q] (t = p/q; q = 0: t = infinity). (Session 57) */
+    public static IAlgebraFlow<RationalMatrix> weakOrbitTheorem(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.weak-orbit-theorem");
+    }
+    /** T1381-T1383. higgs-gauge-orbit. Input [face, alpha]. (Session 57) */
+    public static IAlgebraFlow<RationalMatrix> higgsGaugeOrbit(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.higgs-gauge-orbit");
+    }
+    /** T1375/T1377/T1380. hypercharge-anomaly-plane. Input [face, alpha]. (Session 57) */
+    public static IAlgebraFlow<RationalMatrix> hyperchargeAnomalyPlane(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hypercharge-anomaly-plane");
+    }
+    /** T1389. p1-derivation-graph-57. Input [face, alpha]. (Session 57) */
+    public static IAlgebraFlow<RationalMatrix> p1DerivationGraph57(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-57");
+    }
 }

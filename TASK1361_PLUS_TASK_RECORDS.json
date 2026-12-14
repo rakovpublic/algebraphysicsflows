@@ -1,0 +1,431 @@
+{
+ "session": 57,
+ "date": "2026-12-14",
+ "input_head": "2f7d8f01533ddec4b522aac53fab366543f9313a",
+ "input_tree": "e6a2214cf0f8ea0936a8d5c57a7a584f27863ca9",
+ "parent": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (algebraic nodes closed this session; physical gates not); P2-P6 OPEN, independent, unchanged",
+ "ci": "CI_NOT_RUN",
+ "next_task": "T1391",
+ "theme": "P1 derivation: native scalar field, explicit compact commutant, weak uniqueness up to automorphism, Higgs gauge orbit, B-L and the anomaly plane, extended P1 graph",
+ "operations_added": [
+  "native-scalar-field-theorem",
+  "compact-commutant-decomposition",
+  "isotype-hom-classification",
+  "weak-orbit-theorem",
+  "higgs-gauge-orbit",
+  "hypercharge-anomaly-plane",
+  "p1-derivation-graph-57"
+ ],
+ "catalogue": "3852 -> 3859 operations, 142 builders unchanged",
+ "tasks": [
+  {
+   "task": "T1361",
+   "title": "baseline and provenance",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "live HEAD = 2f7d8f0 = Session56 input; 0 commits since; tree e6a2214; author/committer 'Your Name <you@example.com>' 2026-12-14T14:36:42+02:00, unsigned; 0 statuses, 0 check runs, no workflows (CI_NOT_RUN)",
+   "scalar_field_and_domain": "-",
+   "implementation": "git ls-remote/fetch; GitHub REST",
+   "tests": "-",
+   "independent_verification": "docs/audit/evidence/session57/TASK1361_PLUS_SOURCE_MANIFEST.json",
+   "dependencies": [],
+   "falsification_condition": "a remote commit after 2f7d8f0 at fetch time"
+  },
+  {
+   "task": "T1362",
+   "title": "Session56 evidence integrity",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "docs/audit/evidence/session56/, TASK1331_PLUS_SOURCE_MANIFEST.json and a Session56 report were never committed (absent from every reachable tree); referenced by three Session56 records; Session56 targeted gate re-run: 33/33 pass; Session56 Python controls hardcode the constants they claim to verify",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "docs/audit/evidence/session57/SESSION56_EVIDENCE_INTEGRITY.json; logs/targeted_s57.log",
+   "dependencies": [],
+   "falsification_condition": "any reachable tree containing those paths"
+  },
+  {
+   "task": "T1363",
+   "title": "Maven baseline and full verification",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "see TASK1361_PLUS_VERIFICATION_SUMMARY.json (targeted 40/40; full clean verify baseline and final)",
+   "scalar_field_and_domain": "-",
+   "implementation": "mvn -B -f groupimp/pom.xml clean verify",
+   "tests": "-",
+   "independent_verification": "logs in docs/audit/evidence/session57/logs/",
+   "dependencies": [],
+   "falsification_condition": "a failing test in the recorded runs"
+  },
+  {
+   "task": "T1364",
+   "title": "independent reconstruction of Session56",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "commutant chain 96/64/32/16, k = 8 (centre 2, derived 6, negdef), J^2 = -12, weak span 3, Higgs Clifford <1,12,1,12> reproduced from raw generators; no numerical discrepancy",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "tools/session57/{exactlin,carrier,s57_structure}.py",
+   "tests": "tools/session57/test_task1361_plus_independent.py",
+   "independent_verification": "exact modular RREF + CRT + rational reconstruction verified over Q",
+   "dependencies": [],
+   "falsification_condition": "a different dimension from an exact recomputation"
+  },
+  {
+   "task": "T1365",
+   "title": "parameter domain",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "29/45 faces admissible at alpha 3/4 (16 need Q(sqrt6)); scalar-field class rule verified on 216 admissible carriers (12 alpha values), 0 failures; J^2 = -12 is type/face specific (J^2 = -18, -9/8 on types 1/4); full commutant scan over the domain NOT completed (killed by sandbox) -> OPEN for dimensions off face 5; Python exact on 40 carriers: chain 96/64/32/16 and centre(A)=4 everywhere; k = 8 (su2+su2+u1^2) on all 31 equal-type carriers, k = 4 abelian on all 9 mixed-type (2|3) carriers (rank jump; Java agrees at face 19); [X3,X1] = -2 gamma_sigma X2",
+   "scalar_field_and_domain": "admissible (f, alpha), alpha in {3/4, 1/6, 3/2, 7/2, 7/16, 19/2, 19/4, 27/2, 29/12, 31/4, 31/16, 37/6}",
+   "implementation": "Session57P1Derivation.nativeScalarFieldTheorem57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "logs/py_scalar_field_all.json",
+   "dependencies": [],
+   "falsification_condition": "an admissible carrier violating the class rule"
+  },
+  {
+   "task": "T1366",
+   "title": "Q(sqrt3) connection",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "J^2 = gamma_sigma 1; gamma ~ G(n,n) = -12/(12a+7) (types 2,3), -8/(8a+3) (types 1,4); admissibility forces class(-gamma) = 3 resp. 2 for all admissible alpha; centre(A) = K Ps + K Pt, K = Q(sqrt gamma) imaginary; sqrt(-1), sqrt(-gamma) not in K => bridge NOT removed natively (scoped NO_GO), CONDITIONAL over Q(sqrt(-gamma))",
+   "scalar_field_and_domain": "Q; every admissible (f, alpha)",
+   "implementation": "Session57P1Derivation.nativeScalarFieldTheorem57 / CCDRFinitePath.native-scalar-field-theorem",
+   "tests": "Task1361PlusSession57Test.t1366ScalarFieldIsTheCayleyDicksonClassOfTheCausalType",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py (SymPy Gram-matrix closed forms; J^2 from raw J)",
+   "dependencies": [
+    "T1364"
+   ],
+   "falsification_condition": "native central element with square class -gamma; class(D(-gamma)) = 1"
+  },
+  {
+   "task": "T1367",
+   "title": "rational complex structures",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "rational complex structures in k = {y_s + y_t : q(y) = 12x1^2 + x2^2 + 12x3^2 = 1}; none central (-1/gamma not a square); witness I = sym(e2) (I^2 = -1, in A, h-skew) breaks the weak; no canonical choice (Ad(exp k)-orbit); relation to the 16-dim DAOColorU1Centralizer J not established (OPEN)",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.nativeScalarFieldTheorem57 row 3",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1366",
+    "T1368"
+   ],
+   "falsification_condition": "a central rational I with I^2 = -1"
+  },
+  {
+   "task": "T1368",
+   "title": "compact commutant decomposition",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "k = su(2)_s + su(2)_t + u(1)_s + u(1)_t with basis sym(e_i Ps), sym(e_i Pt), J Ps, J Pt; constants (2,2,24); ideals distinguished by colour Casimir 0 vs 4/9 and support 8 vs 24; skew Comm(C,J,Gamma) = 16 (centre 4, derived 12)",
+   "scalar_field_and_domain": "Q; face 5 alpha 3/4 (Java+Python); 31 sampled equal-type carriers (Python); FAILS on mixed-type faces (k abelian)",
+   "implementation": "Session57P1Derivation.compactCommutantDecomposition57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1364"
+   ],
+   "falsification_condition": "explicit basis not spanning k"
+  },
+  {
+   "task": "T1369",
+   "title": "inter-isotype Hom",
+   "status": "NO_GO",
+   "statement": "dim Hom(M_s+, M_t+) = 48/24/0/0/12/6 under none/J/colour/colour+J/weak/weak+J; End_{C,J,weak}(M_s+) = 2; no colour-compatible identification; weak+J intertwiners a 6-dim family (scoped NO_GO for a canonical identification)",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.isotypeHomClassification57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1368"
+   ],
+   "falsification_condition": "a non-zero colour-equivariant intertwiner"
+  },
+  {
+   "task": "T1370",
+   "title": "weak-algebra family proof and correction",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Ad(1 + tK) e_i = g_{-t},i for all t in Q and t = infinity (K = sym(e2 Pt) in k); family = one native inner orbit; Session56 parametrisation misses t = infinity (corrected)",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.weakOrbitTheorem57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py (polynomial-identity argument, 5 points + infinity)",
+   "dependencies": [
+    "T1368"
+   ],
+   "falsification_condition": "Ad U(t) e_i != g_{-t},i for some t"
+  },
+  {
+   "task": "T1371",
+   "title": "unique weak su(2)",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "the weak su(2) is unique up to native automorphism Ad(exp k); selecting a member is impossible (NO_GO) and physically void (gauge-equivalent); premise node 23 (diagonal / both-isotype) remains supplied => weak factor CONDITIONAL in the graph",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.weakOrbitTheorem57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1370"
+   ],
+   "falsification_condition": "a native invariant distinguishing two family members"
+  },
+  {
+   "task": "T1372",
+   "title": "weak representation and chirality",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "weak acts on pi+ = (Gamma = +1) only: four real-4 doublets = (3,2)+(1,2); pi- singlets 2(3,1)+2(1,1); chiral w.r.t. the internal grading; blind comparison: one SM family + nu_R; Gamma = 4D chirality CONDITIONAL (node 29)",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.compactCommutantDecomposition57 rows 2-3",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1368",
+    "T1371"
+   ],
+   "falsification_condition": "a weak doublet with Gamma = -1"
+  },
+  {
+   "task": "T1373",
+   "title": "gauge algebra and global group",
+   "status": "PARTIALLY_PROVEN",
+   "statement": "D0-commuting k is vector-like; candidate g_A = su(3) + su(2)_w + span(T3R, B-L) (13 independent generators, faithful); skew Comm(C,J,Gamma) = 16+8 larger; physical choice and global quotient not decided natively (OPEN)",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1368",
+    "T1375"
+   ],
+   "falsification_condition": "-"
+  },
+  {
+   "task": "T1374",
+   "title": "colour representations",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "colour 8-dim, Killing negdef, Killing Casimir 4/9 on Pt (fundamental), 0 on Ps; Tr_M = (4/3) Killing (4 complex fundamentals); historical 2/3 not comparable without its block normalisation",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.compactCommutantDecomposition57 row 1",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1368"
+   ],
+   "falsification_condition": "Casimir not scalar on Pt"
+  },
+  {
+   "task": "T1375",
+   "title": "native U(1) and B-L",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "central torus span(J Ps, J Pt); unique anomaly-free ray b/a = -3: B-L = J(Pt/3 - Ps), central, D0-commuting, S-even; charge lattice of the torus = characters of J on the isotypes",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.hyperchargeAnomalyPlane57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1368"
+   ],
+   "falsification_condition": "a second anomaly-free central direction"
+  },
+  {
+   "task": "T1376",
+   "title": "native S-odd datum",
+   "status": "NO_GO",
+   "statement": "Gamma, D0, J, Ps, Pt, K all commute with S; no native S-odd datum among internal Clifford volume, KO data, Dirac/fluctuations, scalar field; Hochschild orientation, holonomy and eta not constructed natively (OPEN); scoped NO_GO",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped; candidate classes listed",
+   "implementation": "checks in tools/session57/test_task1361_plus_independent.py",
+   "tests": "-",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1366"
+   ],
+   "falsification_condition": "a native operator anticommuting with S with non-zero trace pairing"
+  },
+  {
+   "task": "T1377",
+   "title": "hypercharge ray",
+   "status": "NO_GO",
+   "statement": "plane span(T3R, B-L) anomaly-free identically; right-neutral rays c = +1, -1 exchanged by S; Session54 all-orders OP20 theorem stands; ray not selected (scoped NO_GO)",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.hyperchargeAnomalyPlane57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1375",
+    "T1376"
+   ],
+   "falsification_condition": "native S-odd datum (T1376)"
+  },
+  {
+   "task": "T1378",
+   "title": "internal chirality",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "native Gamma exists; identification with 4D chirality needs the Pythagorean H (node 29, CONDITIONAL); no native internal fibre geometry / Dirac (fibre freezing NO_GO for Lambda >= 0, Session53)",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1372"
+   ],
+   "falsification_condition": "-"
+  },
+  {
+   "task": "T1379",
+   "title": "three generations",
+   "status": "NO_GO",
+   "statement": "one family: End_{C,J,weak}(M_s+) = K (rank 1); all native indices 0 or 1; no native order-3 datum (scoped NO_GO)",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.isotypeHomClassification57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1369"
+   ],
+   "falsification_condition": "a native Z3 / index 3"
+  },
+  {
+   "task": "T1380",
+   "title": "anomaly cancellation",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "on g_A (13 gens) Tr(Gamma J X{Y,Z}) = 0 on all 1183 triples; gravitational 0; colour^3 0; Witten parity even (4 doublets); automatic, imposes no restriction",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.hyperchargeAnomalyPlane57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1373",
+    "T1375"
+   ],
+   "falsification_condition": "a non-zero anomaly component"
+  },
+  {
+   "task": "T1381",
+   "title": "Higgs fluctuations and potential",
+   "status": "CONDITIONAL",
+   "statement": "F_sa = 4, D^2 = rho 1 on F_sa (Clifford, q = <1,12,1,12>); every spectral term is a function of rho on F_sa => radial degeneracy at every order on F_sa; lifting requires fields outside F_sa (OPEN)",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped; truncated spectral potential, A_n = H_w + C_R",
+   "implementation": "Session57P1Derivation.higgsGaugeOrbit57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [],
+   "falsification_condition": "a direction-dependent term on F_sa"
+  },
+  {
+   "task": "T1382",
+   "title": "EWSB and Higgs selection",
+   "status": "CONDITIONAL",
+   "statement": "g_A acts on F_sa by q-isometries; orbit of D0 has dim 3 => minimum ellipsoid = one gauge orbit; stabiliser span(e1 + T3R); su2+u1 -> u1; Hessian rank 1, 3 flat = 3 broken; extra unbroken U(1)_{B-L}; corrects Session54 'unbroken point'",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.higgsGaugeOrbit57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1381"
+   ],
+   "falsification_condition": "a fixed vector of g_A in F_sa"
+  },
+  {
+   "task": "T1383",
+   "title": "Yukawa, masses, CP",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "on F_sa all fermion masses degenerate (D^2 = rho 1), one family, no mixing, no CP phase; hierarchy NO_GO (scoped to F_sa)",
+   "scalar_field_and_domain": "Q; face 5, alpha 3/4 (types 2|2); scoped",
+   "implementation": "Session57P1Derivation.higgsGaugeOrbit57 row 2",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "tools/session57/test_task1361_plus_independent.py",
+   "dependencies": [
+    "T1381",
+    "T1379"
+   ],
+   "falsification_condition": "D in F_sa with non-scalar D^2"
+  },
+  {
+   "task": "T1384",
+   "title": "non-abelian BRST/BV",
+   "status": "PARTIALLY_PROVEN",
+   "statement": "anomaly coefficients zero on g_A (T1380); jet-space H^{1,4}(s|d) with antifields for the 13-dim algebra BLOCKED (no non-abelian antifield jet engine)",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1380"
+   ],
+   "falsification_condition": "-"
+  },
+  {
+   "task": "T1385",
+   "title": "KK spectrum and truncation",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "no native internal geometry; sphere/Berger would be supplied; fibre freezing NO_GO for Lambda >= 0 (Session53)",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "dependencies": [],
+   "falsification_condition": "-"
+  },
+  {
+   "task": "T1386",
+   "title": "common CCDR-RVM-KK action",
+   "status": "OPEN",
+   "statement": "components exist separately with supplied coefficients (Sessions 49-53); single native action not constructed",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "dependencies": [],
+   "falsification_condition": "-"
+  },
+  {
+   "task": "T1387",
+   "title": "couplings and RG",
+   "status": "CONDITIONAL",
+   "statement": "Tr_M normalisation derived (colour (4/3) Killing); g3 = g2 under the product spectral action (node 29); beta coefficients one-family only",
+   "scalar_field_and_domain": "-",
+   "implementation": "Session57P1Derivation.compactCommutantDecomposition57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1373",
+    "T1374"
+   ],
+   "falsification_condition": "-"
+  },
+  {
+   "task": "T1388",
+   "title": "slice scale N",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "N = 2 pi^2 Rc^3 / l^3 has no native l; continuum limit OPEN",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "dependencies": [],
+   "falsification_condition": "-"
+  },
+  {
+   "task": "T1389",
+   "title": "P1 graph and 36 gates",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "37 nodes / 66 edges acyclic; derived 12, conditional 13, no-go 7, open 5; minimum cut 6; 24 non-derived ancestors of the 4D action (7 NO_GO); bottleneck node 2 (bridge, 21 descendants); 0/36 gates",
+   "scalar_field_and_domain": "-",
+   "implementation": "Session57P1Derivation.p1DerivationGraph57",
+   "tests": "Task1361PlusSession57Test",
+   "independent_verification": "docs/audit/TASK1361_PLUS_PROOF_DEPENDENCIES.json",
+   "dependencies": [],
+   "falsification_condition": "-"
+  },
+  {
+   "task": "T1390",
+   "title": "integration, audit, commit",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "report SESSION57_REPORT_T1361_PLUS.md; targeted + full Maven; independent Python; catalogue 3859 ops; git diff --check; local commit (push status in verification summary)",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "dependencies": [],
+   "falsification_condition": "-"
+  }
+ ]
+}

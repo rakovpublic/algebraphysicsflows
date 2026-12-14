@@ -1,0 +1,115 @@
+[
+ {
+  "file": "f5_a3_4.json",
+  "face": 5,
+  "alpha": "3/4",
+  "scalar_field": {
+   "types": [
+    2,
+    2
+   ],
+   "J2_scalar": "-12",
+   "J2_class_equals_closed_form_class": true,
+   "closed_form_sigma": "-3/4",
+   "closed_form_tau": "-3/4",
+   "admissible_det_gE_squares": true,
+   "class_minus_gamma": [
+    3,
+    3
+   ],
+   "class_minus_J2": 3,
+   "class_rule_holds": true,
+   "no_rational_central_complex_structure": true
+  },
+  "commutant": {
+   "dim_Comm_C": 96,
+   "dim_Comm_CJ": 64,
+   "dim_Comm_CJG": 32,
+   "dim_Comm_CJGD": 16,
+   "dim_k": 8,
+   "k_centre": 2,
+   "k_derived": 6,
+   "k_negdef": true,
+   "dim_centre_A": 4,
+   "explicit_basis_spans_k": true,
+   "su2_s_constants": [
+    "2",
+    "2",
+    "24"
+   ],
+   "su2_t_constants": [
+    "2",
+    "2",
+    "24"
+   ],
+   "cross_brackets_vanish": true,
+   "I_squared_minus_one": true,
+   "I_commutes_weak": false,
+   "dim_skew_Comm_CJG": 16,
+   "skew_Comm_CJG_centre": 4,
+   "skew_Comm_CJG_derived": 12
+  },
+  "colour": {
+   "TrM_over_Killing": "4/3",
+   "TrM_proportional": true,
+   "Casimir_on_Pt": "4/9",
+   "Casimir_annihilates_Ps": true
+  },
+  "hom": {
+   "Hom": [
+    48,
+    24,
+    0,
+    0,
+    12,
+    6
+   ],
+   "End_CJW_Ms": 2
+  },
+  "orbit": {
+   "K_in_k": true,
+   "P_idempotent": true,
+   "Ad_identity_five_t_hence_all_t": true,
+   "U_inf_invertible": true,
+   "Ad_identity_t_infinity": true
+  },
+  "higgs": {
+   "dim_span_fb": 8,
+   "dim_F_sa": 4,
+   "clifford": true,
+   "D0_in_F_sa": true,
+   "q_diagonal_rational": [
+    "1",
+    "12",
+    "1",
+    "12"
+   ],
+   "q_square_classes": [
+    1,
+    3,
+    1,
+    3
+   ],
+   "q_positive_definite": true,
+   "discriminant_class": 9,
+   "gA_preserves_F_sa": true,
+   "orbit_dim_at_D0": 3,
+   "stabiliser_e1_plus_T3R": true,
+   "fixed_vectors": 0
+  },
+  "anomaly": {
+   "central_anomaly_free_dim": 1,
+   "ratio_b_over_a": "-3",
+   "triples": 1183,
+   "max_anomaly": "0",
+   "grav_all_zero": true,
+   "cubic_on_plane": "0",
+   "S_T3R_minus": true,
+   "S_BL_plus": true,
+   "c_neutral_l_sigma": "1",
+   "c_neutral_l_tau": "-1",
+   "unbroken_rank_in_weak_T3R_BL": 2
+  },
+  "seconds": 190.3
+ }
+]
