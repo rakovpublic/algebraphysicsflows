@@ -1,0 +1,110 @@
+{
+ "session": 56,
+ "date": "2026-12-14",
+ "input_head": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+ "input_tree": "401670858af28cc58913772bbef9ff7739af6173",
+ "parent": "10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN; P2-P6 OPEN and independent",
+ "ci": "CI_NOT_RUN",
+ "falsifications": [
+  {
+   "id": "F56-1",
+   "origin": "T1334",
+   "claim": "the native J is a complex structure: J^2=-1",
+   "finding": "J^2=-12*1_32; rank(J^2+1)=32 full and 16 on M_+; only J/(2 sqrt 3) squares to -1",
+   "action": "FALSIFIED over Q; rescaling by 1/(2 sqrt 3) is required",
+   "scope": "native 32-dimensional carrier, face 5, alpha 3/4"
+  },
+  {
+   "id": "F56-2",
+   "origin": "T1344",
+   "claim": "the weak graph algebras fail closure",
+   "finding": "stale-class artefact: closure=1 for every tested t; R(t) is an exact automorphism and [g_i,g_j]=f_ij^k g_k",
+   "action": "CORRECTED (not a mathematical failure)",
+   "scope": "both-isotype graph"
+  },
+  {
+   "id": "F56-3",
+   "origin": "T1346",
+   "claim": "native data select a unique weak algebra containing X",
+   "finding": "conditional on the both-isotype premise, 5/5 tested parameters give distinct compact 3-dimensional algebras; a rational circle exists",
+   "action": "FALSIFIED (scoped NO_GO for uniqueness)",
+   "scope": "native carrier, both-isotype premise"
+  },
+  {
+   "id": "F56-4",
+   "origin": "T1354",
+   "claim": "curvature lifts the Higgs vacuum degeneracy",
+   "finding": "V depends on rho only; the minimum set is the ellipsoid rho=2 of dimension 3 and contains the central D0 directions 1+s=+/-sqrt(2); no non-central direction is selected",
+   "action": "FALSIFIED (scoped)",
+   "scope": "full self-adjoint fluctuation space"
+  },
+  {
+   "id": "F56-5",
+   "origin": "T1350",
+   "claim": "the full self-adjoint Higgs space violates D^2=rho*1",
+   "finding": "135/135 rational grid fields satisfy D^2=rho*1 with rho=(1+s)^2+12 y1^2+y2^2+12 y3^2",
+   "action": "FALSIFIED",
+   "scope": "complete self-adjoint fluctuation space"
+  },
+  {
+   "id": "F56-6",
+   "origin": "T1337",
+   "claim": "the compact commutant centre is 0",
+   "finding": "the older SparseOperatorAlgebra.centre returned 0; LieStructure.centre=2; the audit now reports 2",
+   "action": "CORRECTED (solver mismatch, not a physics claim)",
+   "scope": "compact h-skew commutant of (colour,J,Gamma,D0)"
+  },
+  {
+   "id": "F56-7",
+   "origin": "T1352",
+   "claim": "HSP resolves OP20 or supplies the hypercharge ray",
+   "finding": "every product-geometry datum is S-even; 330 S-odd words have 0 non-zero traces; no S-odd datum is added",
+   "action": "FALSIFIED (scoped NO_GO, B55-4 retained)",
+   "scope": "product geometry at face 5, alpha 3/4"
+  },
+  {
+   "id": "F56-8",
+   "origin": "T1353",
+   "claim": "the isometry SU(2) of external S^3 is the weak gauge group",
+   "finding": "external isometries are global symmetries; no g_{mu a}=A_mu^I K_I^a exists on physical space",
+   "action": "FALSIFIED (scoped NO_GO)",
+   "scope": "external S^3 without an internal fibre"
+  },
+  {
+   "id": "F56-9",
+   "origin": "T1355",
+   "claim": "the RVM curvature ratio 1/(1-3nu) is a fit or a derivation of nu",
+   "finding": "the ratio is conditional on variant A and dust; with the OP11 prior nu=0.00508 it is 25000/24619=1.0154758...",
+   "action": "NUMERICAL / CONDITIONAL (not a fit)",
+   "scope": "RVM variant A, dust"
+  },
+  {
+   "id": "F56-10",
+   "origin": "T1356",
+   "claim": "a curvature-only internal fibre has a stationary radion",
+   "finding": "V=Lambda-a x+b x^n has no stationary point for any Lambda; a unique minimum exists only with supplied flux",
+   "action": "FALSIFIED (scoped)",
+   "scope": "radion direction only"
+  },
+  {
+   "id": "F56-11",
+   "origin": "T1357",
+   "claim": "HSP fixes R_c or N",
+   "finding": "R_c is free; N=2 pi^2 R_c^3/l^3 needs a supplied l and is a definition",
+   "action": "BLOCKED_WITH_EXACT_REASON (B55-7 retained)",
+   "scope": "HSP + CCDR"
+  },
+  {
+   "id": "F56-12",
+   "origin": "T1332",
+   "claim": "Session55 literal placeholders are acceptable evidence",
+   "finding": "{{FINAL_HEAD}}, {{VERIFICATION}}, {{PYTIME}}, {{BASELINE}}, {{VERIFICATION_LINE}} were literal placeholders",
+   "action": "CORRECTED with measured run facts",
+   "scope": "Session55 report, records and registry"
+  }
+ ]
+}

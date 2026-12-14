@@ -1631,4 +1631,16 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> hypersphereHiggsProduct(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hypersphere-higgs-product");
     }
+    /** T1342. native-commutant-audit. Input [face index, alpha]. (Session 56) */
+    public static IAlgebraFlow<RationalMatrix> nativeCommutantAudit(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-commutant-audit");
+    }
+    /** T1348/T1349. higgs-full-field-audit. Input [face, alpha, f2, f0, L^2]. (Session 56) */
+    public static IAlgebraFlow<RationalMatrix> higgsFullFieldAudit(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.higgs-full-field-audit");
+    }
+    /** T1343/T1344. weak-algebra-family-audit. Input [face, alpha, #parameters]. (Session 56) */
+    public static IAlgebraFlow<RationalMatrix> weakAlgebraFamilyAudit(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.weak-algebra-family-audit");
+    }
 }

@@ -21,8 +21,8 @@
   "BLOCKED_WITH_EXACT_REASON",
   "OPEN"
  ],
- "baseline": "{{BASELINE}}",
- "verification": "{{VERIFICATION_LINE}}",
+ "baseline": "Session55 committed locally on 194fb3f1ac9e654e9c66b77d20df6e825c5c922b (tree 401670858af28cc58913772bbef9ff7739af6173, parent 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67; message 'upd'; author/committer Your Name <you@example.com>, unsigned).",
+ "verification": "Session55 tree 194fb3f re-run in an isolated worktree: Task1301PlusSession55Test 14/14 (Maven BUILD SUCCESS, 30.6 s, docs/audit/evidence/session55-hsp/maven_session55_tree_rerun.txt); independent Python controls 21/21 OK (docs/audit/evidence/session56/logs/python_task1301_plus_independent.txt); CI_NOT_RUN.",
  "entries": [
   {
    "id": "R-T919",
@@ -9676,7 +9676,7 @@
   {
    "id": "R55-T1301",
    "session": 55,
-   "formal_statement": "Remote ccdr-derivation-audit HEAD 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67 (tree 47cf05f8b0e2b5374bffd2f46c0e2239498d0c19, parent b891e98d4b3adde7bed895475b97310886e87174; author/committer placeholder \"Your Name <you@example.com>\", message \"upd\", 2026-12-14 10:36:07 +0200, unsigned). Its tree is identical to the tree of the Session54 local commit 43e17a3 (author Academia Co-scientist), including the unchanged root file pax_global_header; only the commit metadata differ. The Session54 statement \"committed locally / not pushed\" is therefore stale as current provenance (historical text kept; no history rewritten). The Session54 tested working tree 95549eb1dc00 is not an object of this repository; by the Session54 source manifest (files_changed_after_test_run) it differs from 43e17a3 only in result records filled after the runs, so the Session54 test results are tied to 10e1b9b by that manifest, not by a re-hash. GitHub for 10e1b9b: 0 statuses, 0 check runs, no .github/workflows: CI_NOT_RUN. Existing geometric code before Session55: no hypersurface, embedding, extrinsic-curvature or sphere-harmonic implementation; flat torus fibres (FibreDiracSpectrum, CompactificationHierarchy), flat RVM (RunningVacuumDynamics), CDT/CST/CFS combinatorial curvature only. Baseline: {{BASELINE}}",
+   "formal_statement": "Remote ccdr-derivation-audit HEAD 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67 (tree 47cf05f8b0e2b5374bffd2f46c0e2239498d0c19, parent b891e98d4b3adde7bed895475b97310886e87174; author/committer placeholder \"Your Name <you@example.com>\", message \"upd\", 2026-12-14 10:36:07 +0200, unsigned). Its tree is identical to the tree of the Session54 local commit 43e17a3 (author Academia Co-scientist), including the unchanged root file pax_global_header; only the commit metadata differ. The Session54 statement \"committed locally / not pushed\" is therefore stale as current provenance (historical text kept; no history rewritten). The Session54 tested working tree 95549eb1dc00 is not an object of this repository; by the Session54 source manifest (files_changed_after_test_run) it differs from 43e17a3 only in result records filled after the runs, so the Session54 test results are tied to 10e1b9b by that manifest, not by a re-hash. GitHub for 10e1b9b: 0 statuses, 0 check runs, no .github/workflows: CI_NOT_RUN. Existing geometric code before Session55: no hypersurface, embedding, extrinsic-curvature or sphere-harmonic implementation; flat torus fibres (FibreDiracSpectrum, CompactificationHierarchy), flat RVM (RunningVacuumDynamics), CDT/CST/CFS combinatorial curvature only. Baseline: Session55 committed locally on 194fb3f1ac9e654e9c66b77d20df6e825c5c922b (tree 401670858af28cc58913772bbef9ff7739af6173, parent 10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67; message 'upd'; author/committer Your Name <you@example.com>, unsigned).",
    "path": "all",
    "algebra_module": "n/a",
    "scalar_field": "n/a",
@@ -10285,7 +10285,7 @@
   {
    "id": "R55-T1330",
    "session": 55,
-   "formal_statement": "14 registered operations (hypersphere-embedding-curvature, hypersphere-flat-limit, hypersphere-normal-deformation, sphere-cellular-topology, closed-flrw-gauss-codazzi, rvm-closed-curvature, s3-isometry-algebra, sphere-fibre-kk-reduction, sphere-flux-radion-potential, s3-dirac-spectrum, hopf-reduction-flux-index, hypersphere-diagonal-isotropy, hypersurface-orientation-op20, hypersphere-higgs-product) in CCDRFinitePathSession55Operations with DAOModuleFlow methods; Task1301PlusSession55Test 14/14; independent controls 21/21; HSP dependency graph (31 nodes, 63 edges, acyclic, longest chain 9; 16 non-derived ancestors of the SM node). Verification: {{VERIFICATION_LINE}}",
+   "formal_statement": "14 registered operations (hypersphere-embedding-curvature, hypersphere-flat-limit, hypersphere-normal-deformation, sphere-cellular-topology, closed-flrw-gauss-codazzi, rvm-closed-curvature, s3-isometry-algebra, sphere-fibre-kk-reduction, sphere-flux-radion-potential, s3-dirac-spectrum, hopf-reduction-flux-index, hypersphere-diagonal-isotropy, hypersurface-orientation-op20, hypersphere-higgs-product) in CCDRFinitePathSession55Operations with DAOModuleFlow methods; Task1301PlusSession55Test 14/14; independent controls 21/21; HSP dependency graph (31 nodes, 63 edges, acyclic, longest chain 9; 16 non-derived ancestors of the SM node). Verification: Session55 tree 194fb3f re-run in an isolated worktree: Task1301PlusSession55Test 14/14 (Maven BUILD SUCCESS, 30.6 s, docs/audit/evidence/session55-hsp/maven_session55_tree_rerun.txt); independent Python controls 21/21 OK (docs/audit/evidence/session56/logs/python_task1301_plus_independent.txt); CI_NOT_RUN.",
    "path": "all",
    "algebra_module": "see implementation",
    "scalar_field": "n/a",

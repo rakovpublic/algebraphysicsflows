@@ -1,0 +1,155 @@
+{
+ "session": 56,
+ "date": "2026-12-14",
+ "input_head": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+ "input_tree": "401670858af28cc58913772bbef9ff7739af6173",
+ "parent": "10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN; P2-P6 OPEN and independent",
+ "ci": "CI_NOT_RUN",
+ "blockers": [
+  {
+   "id": "B56-1",
+   "previous": "B55-4",
+   "title": "hypercharge ray / OP20",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "every product-geometry datum is S-even; face 5, alpha 3/4 has 330 S-odd words and 0 non-zero traces; Session56 adds no S-odd datum",
+   "tasks": [
+    "T1352"
+   ],
+   "next": "a native S-odd invariant or a physical ambient orientation coupled to an S-odd operator"
+  },
+  {
+   "id": "B56-2",
+   "previous": "B55-5",
+   "title": "Higgs symmetry breaking",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "V depends on rho only; full-field minimum set is rho*=2 of dimension 3 (codim 1); curvature shifts rho* but does not lift the ellipsoid",
+   "tasks": [
+    "T1348",
+    "T1349",
+    "T1350",
+    "T1354"
+   ],
+   "next": "a native rho-dependent or direction-dependent term"
+  },
+  {
+   "id": "B56-3",
+   "previous": "B54-2",
+   "title": "CDT-DA/O bridge over Q",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "unchanged: the Q square-class obstruction stands; a smooth curved bundle forces R, which voids the obstruction only by the category",
+   "tasks": [
+    "T1331"
+   ],
+   "next": "an intrinsic real or complex structure selected natively"
+  },
+  {
+   "id": "B56-4",
+   "previous": "B55-3",
+   "title": "weak selection premise",
+   "status": "CONDITIONAL",
+   "exact_reason": "the both-isotype identification is not supplied by native data; conditional on it, the compact graph algebras form a rational circle #distinct=5/5",
+   "tasks": [
+    "T1340",
+    "T1343",
+    "T1344",
+    "T1345",
+    "T1346"
+   ],
+   "next": "a native commuting operator that identifies the two isotypes"
+  },
+  {
+   "id": "B56-5",
+   "previous": "B55-6",
+   "title": "generations / flux",
+   "status": "NO_GO (scoped) + OPEN",
+   "exact_reason": "native Hopf flux gives |index|=1; three requires a supplied L(3,1) or degree 3; no new generation count is derived",
+   "tasks": [
+    "T1352"
+   ],
+   "next": "a native free Z_3 action or degree-3 bundle"
+  },
+  {
+   "id": "B56-6",
+   "previous": "B55-7",
+   "title": "R_c and N",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "R_c is free; N=2 pi^2 R_c^3/l^3 needs a supplied l and is a definition, not a normalisation condition",
+   "tasks": [
+    "T1357"
+   ],
+   "next": "a native cell size or a normalisation principle"
+  },
+  {
+   "id": "B56-7",
+   "previous": "B55-11",
+   "title": "native HSP action",
+   "status": "OPEN",
+   "exact_reason": "neither CCDR nor RVM fixes an embedding/extrinsic action or its coefficients",
+   "tasks": [
+    "T1331"
+   ],
+   "next": "derive or exclude a native embedding action"
+  },
+  {
+   "id": "B56-8",
+   "previous": "B55-12",
+   "title": "consistent truncation and full stability of a curved fibre",
+   "status": "OPEN",
+   "exact_reason": "only the radion direction is analysed; shape modes and tensor harmonics are not computed",
+   "tasks": [
+    "T1356"
+   ],
+   "next": "Lichnerowicz tensor harmonics and shape-mode stability"
+  },
+  {
+   "id": "B56-9",
+   "previous": "B55-13",
+   "title": "physical status of the ambient orientation",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "under HSP the embedding is auxiliary; Beez-Killing leaves only the normal sign, a convention unless an ambient action is supplied",
+   "tasks": [
+    "T1352"
+   ],
+   "next": "a physical ambient orientation coupled to an S-odd operator"
+  },
+  {
+   "id": "B56-10",
+   "previous": "B55-14/15",
+   "title": "flux quantum Q and lens quotient",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "the radion minimum exists only with supplied flux; index 3 requires a supplied L(3,1) or degree 3",
+   "tasks": [
+    "T1356"
+   ],
+   "next": "a native flux quantum or Z_3 action"
+  },
+  {
+   "id": "B56-11",
+   "title": "J is not a Q-rational complex structure",
+   "status": "NO_GO (scoped, new)",
+   "exact_reason": "J^2=-12*1_32; rank(J^2+1)=32 (16 on M_+); only J/(2 sqrt 3) squares to -1, which requires adjoining sqrt 3",
+   "tasks": [
+    "T1334",
+    "T1338"
+   ],
+   "next": "a native operator with J^2=-1 over Q, or an intrinsic Q(sqrt 3)-structure"
+  },
+  {
+   "id": "B56-12",
+   "title": "no native unique weak algebra",
+   "status": "NO_GO (scoped, new)",
+   "exact_reason": "conditional on the both-isotype premise, a rational circle of distinct compact graph algebras contains X; no native operator selects a point",
+   "tasks": [
+    "T1343",
+    "T1344",
+    "T1345",
+    "T1346"
+   ],
+   "next": "a native selection functional on the family"
+  }
+ ]
+}

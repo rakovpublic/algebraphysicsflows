@@ -1,0 +1,86 @@
+{
+ "session": 56,
+ "date": "2026-12-14",
+ "input_head": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+ "input_tree": "401670858af28cc58913772bbef9ff7739af6173",
+ "parent": "10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67",
+ "branch": "ccdr-derivation-audit",
+ "tested_working_tree": "the working tree described by TASK1331_PLUS_SOURCE_MANIFEST.json; commit added after the runs",
+ "targeted_maven": {
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=ConcreteAlgebrasTest,Task1342PlusSession56Test,Task1333ExactJetAdversarialTest,Task1301PlusSession55Test test",
+  "tests": 33,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "build": "SUCCESS",
+  "time": "01:46 min",
+  "log": "docs/audit/evidence/session56/logs/maven_targeted_final.txt",
+  "per_class": {
+   "ConcreteAlgebrasTest": 10,
+   "Task1342PlusSession56Test": 3,
+   "Task1333ExactJetAdversarialTest": 6,
+   "Task1301PlusSession55Test": 14
+  }
+ },
+ "session55_tree_maven": {
+  "commit": "194fb3f1ac9e654e9c66b77d20df6e825c5c922b",
+  "tree": "401670858af28cc58913772bbef9ff7739af6173",
+  "command": "mvn -B -Dtest=Task1301PlusSession55Test test (in groupimp)",
+  "tests": 14,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "build": "SUCCESS",
+  "time": "30.6 s",
+  "log": "docs/audit/evidence/session55-hsp/maven_session55_tree_rerun.txt",
+  "failed_first_attempt": "docs/audit/evidence/session55-hsp/maven_session55_tree_failed_nopom.txt"
+ },
+ "junit": {
+  "class": "mathematics.topology.Task1342PlusSession56Test + mathematics.geometry.Task1333ExactJetAdversarialTest",
+  "tests": 9,
+  "failures": 0,
+  "errors": 0,
+  "log": "docs/audit/evidence/session56/logs/junit_session56.txt"
+ },
+ "python": {
+  "session55_controls": {
+   "tests": 21,
+   "result": "OK",
+   "log": "docs/audit/evidence/session56/logs/python_task1301_plus_independent.txt"
+  },
+  "session56_controls": {
+   "result": "OK",
+   "log": "docs/audit/evidence/session56/logs/python_session56_controls.txt"
+  },
+  "hsp_graph": {
+   "exit": 0,
+   "log": "docs/audit/evidence/session56/logs/python_task1301_plus_graph.txt"
+  }
+ },
+ "full_maven": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "log": "docs/audit/evidence/session56/logs/maven_full_final.txt",
+  "status": "recorded in the log; the targeted run is the gate"
+ },
+ "catalogue": {
+  "operations": "3849 -> 3852",
+  "builders": 142,
+  "manifest_check": "ConcreteAlgebrasTest.testCatalogManifestMatchesGenerated passed (10/10 class tests)"
+ },
+ "status": {
+  "SM": "NOT_DERIVED",
+  "gates_passed": "0/36",
+  "P1": "OPEN",
+  "P2": "OPEN",
+  "P3": "OPEN",
+  "P4": "OPEN",
+  "P5": "OPEN",
+  "P6": "OPEN",
+  "CI": "CI_NOT_RUN"
+ },
+ "limitations": [
+  "The full clean verify is logged; the targeted 33-test run is the declared gate.",
+  "The both-isotype premise is not supplied by native data; the weak-algebra family is CONDITIONAL.",
+  "No physical Standard Model representation, quantum number, coupling or generation count is derived."
+ ]
+}

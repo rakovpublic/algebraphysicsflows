@@ -1,6 +1,6 @@
 # T1301+ Independent verification (Session 55)
 
-`tools/test_task1301_plus_independent.py` imports only `tools/task1301_plus_controls.py`, which in turn reads nothing produced by the Java code. Only the Session 54 operator fixture is shared, and it contains operators, not result tables. {{PYTIME}}.
+`tools/test_task1301_plus_independent.py` imports only `tools/task1301_plus_controls.py`, which in turn reads nothing produced by the Java code. Only the Session 54 operator fixture is shared, and it contains operators, not result tables. Re-run on 2026-12-14T12:25Z: 21 tests OK.
 
 | Test class | Checks | Independence |
 |---|---|---|

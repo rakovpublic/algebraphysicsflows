@@ -1,6 +1,6 @@
 # Session 55 report — T1301–T1330: Hyperspherical Space Postulate (HSP) campaign
 
-Date 2026-12-14. Branch `ccdr-derivation-audit`, input HEAD `10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67`. Final state: {{FINAL_HEAD}}.
+Date 2026-12-14. Branch `ccdr-derivation-audit`, input HEAD `10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67`. Final state: `194fb3f1ac9e654e9c66b77d20df6e825c5c922b` (tree `401670858af28cc58913772bbef9ff7739af6173`, parent `10e1b9b373389b871c68fb5e1fa9a8a3fc0ccd67`).
 
 **SM: NOT_DERIVED. Gates: 0/36. P1–P6: OPEN. CI: CI_NOT_RUN.**
 
@@ -131,7 +131,13 @@ direct unresolved premises N17, N20, N23, N24, N25, N26, N27, N28. No Session 54
 
 ## 9. Verification
 
-{{VERIFICATION}}
+Verification of the Session 55 tree (filled after the run; no claim is made for a different tree):
+
+- The Session 55 commit `194fb3f1ac9e654e9c66b77d20df6e825c5c922b` (tree `401670858af28cc58913772bbef9ff7739af6173`) was checked out in an isolated worktree. `mvn -B -Dtest=Task1301PlusSession55Test test` in `groupimp` gave 14 tests, 0 failures, 0 errors, BUILD SUCCESS, 30.6 s. Log: `docs/audit/evidence/session55-hsp/maven_session55_tree_rerun.txt`. A first attempt without the `groupimp` working directory failed with "no POM in this directory"; that failed run is retained in `docs/audit/evidence/session55-hsp/maven_session55_tree_failed_nopom.txt`.
+- `python -m unittest discover -s tools -p test_task1301_plus_independent.py -v` gave 21 tests OK (66.2 s). The controls import only `tools/task1301_plus_controls.py`, which reads nothing produced by the Java code. Log: `docs/audit/evidence/session56/logs/python_task1301_plus_independent.txt`.
+- `python tools/task1301_plus_controls.py` (HSP graph metrics) exited 0. Log: `docs/audit/evidence/session56/logs/python_task1301_plus_graph.txt`.
+- Toolchain: Java 17.0.4.1, Maven 3.9.11, Python 3.13.12. Maven warns that the platform encoding is windows-1251 and that log4j-core is absent from the surefire classpath; the exact rational tests are unaffected.
+- CI: CI_NOT_RUN (no workflows, 0 statuses, 0 check runs). The repaired placeholders in this report are the only edits made to this file after `194fb3f`; the mathematical claims remain tied to `194fb3f`.
 
 Independent controls: `docs/audit/TASK1301_PLUS_INDEPENDENT_VERIFICATION.md`.
 

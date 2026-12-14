@@ -1,0 +1,184 @@
+{
+ "session": 56,
+ "date": "2026-12-14",
+ "note": "Separate from the HSP dependency graph in docs/audit/TASK1301_PLUS_PROOF_DEPENDENCIES.json; no HSP node is merged.",
+ "semantics": "edge u -> v: v uses u; a node is derived only if all its premises are derived",
+ "nodes": [
+  {
+   "id": "N56-1",
+   "name": "baseline provenance (194fb3f)",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-2",
+   "name": "Session55 independent verification and placeholder repair",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-3",
+   "name": "ExactJet adversarial audit",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-4",
+   "name": "nested commutant dimensions (96,64,32,16,8)",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-5",
+   "name": "J^2=-12*1: not a Q-rational complex structure",
+   "status": "NO_GO"
+  },
+  {
+   "id": "N56-6",
+   "name": "compact h-skew commutant: centre 2, two su(2)",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-7",
+   "name": "weak commutant and faithfulness (span=Lie dim=3)",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-8",
+   "name": "isotype ranks 8/24 full and 4/12 on M_+",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-9",
+   "name": "weak graph closure and rational automorphism",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-10",
+   "name": "weak graph family: 5/5 distinct compact algebras",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-11",
+   "name": "no native unique weak algebra",
+   "status": "NO_GO"
+  },
+  {
+   "id": "N56-12",
+   "name": "full-field Higgs space (dim 4, H-basis 3)",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-13",
+   "name": "Higgs Clifford certificate c=(1,12,1,12)",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "id": "N56-14",
+   "name": "Higgs degeneracy not lifted (minimum dim 3)",
+   "status": "NO_GO"
+  },
+  {
+   "id": "N56-15",
+   "name": "OP20/hypercharge S-odd NO_GO retained",
+   "status": "NO_GO"
+  },
+  {
+   "id": "N56-16",
+   "name": "final gate: targeted Maven, Python, catalogue",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  }
+ ],
+ "edges": [
+  {
+   "from": "N56-1",
+   "to": "N56-2"
+  },
+  {
+   "from": "N56-2",
+   "to": "N56-3"
+  },
+  {
+   "from": "N56-3",
+   "to": "N56-4"
+  },
+  {
+   "from": "N56-4",
+   "to": "N56-5"
+  },
+  {
+   "from": "N56-4",
+   "to": "N56-6"
+  },
+  {
+   "from": "N56-4",
+   "to": "N56-7"
+  },
+  {
+   "from": "N56-4",
+   "to": "N56-8"
+  },
+  {
+   "from": "N56-3",
+   "to": "N56-9"
+  },
+  {
+   "from": "N56-7",
+   "to": "N56-9"
+  },
+  {
+   "from": "N56-8",
+   "to": "N56-9"
+  },
+  {
+   "from": "N56-9",
+   "to": "N56-10"
+  },
+  {
+   "from": "N56-10",
+   "to": "N56-11"
+  },
+  {
+   "from": "N56-6",
+   "to": "N56-11"
+  },
+  {
+   "from": "N56-3",
+   "to": "N56-12"
+  },
+  {
+   "from": "N56-12",
+   "to": "N56-13"
+  },
+  {
+   "from": "N56-13",
+   "to": "N56-14"
+  },
+  {
+   "from": "N56-2",
+   "to": "N56-15"
+  },
+  {
+   "from": "N56-6",
+   "to": "N56-15"
+  },
+  {
+   "from": "N56-11",
+   "to": "N56-16"
+  },
+  {
+   "from": "N56-14",
+   "to": "N56-16"
+  },
+  {
+   "from": "N56-15",
+   "to": "N56-16"
+  },
+  {
+   "from": "N56-2",
+   "to": "N56-16"
+  }
+ ],
+ "metrics": {
+  "nodes": 16,
+  "edges": 22,
+  "acyclic": true,
+  "non_derived": 4
+ }
+}
