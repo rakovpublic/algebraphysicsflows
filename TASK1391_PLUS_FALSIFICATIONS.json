@@ -1,0 +1,36 @@
+{
+ "session": 58,
+ "date": "2026-12-14",
+ "input_head": "45fef8cadcbee7d199d1646d0b445011f0732f0d",
+ "input_tree": "48703c57a035cc727762f37bd7e26d772dcb29d0",
+ "parent": "4c15dc5054fe6a9ca00bcba58edf0eb1b6b1adec",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (bridge re-scoped to CONDITIONAL over the adjoined L_sigma; physical gates not passed); P2-P6 OPEN, independent, unchanged",
+ "ci": "CI_NOT_RUN",
+ "next_task": "T1421",
+ "falsifications": [
+  {
+   "id": "F58-1",
+   "target": "Session57 T1377: 'the right-neutral rays c = +-1 are exchanged by S and no native S-odd datum exists'",
+   "finding": "Holds only on equal-type carriers. On mixed (2|3) carriers S is not an h-isometry and does not commute with M = h^-1 D0^T h D0; M acts as 9/4 on Ps pi_3 and 1 on Ps pi_4, so the rays are natively inequivalent.",
+   "consequence": "Scope correction; no SM consequence because mixed carriers have abelian k and dim F_sa = 1.",
+   "evidence": "carrierScan58 row 4 (216 carriers) + s58_domain_scan.py"
+  },
+  {
+   "id": "F58-2",
+   "target": "Session57 T1365: the rank jump recorded without a cause",
+   "finding": "Cause identified: M != 1 exactly when gamma_s != gamma_t (equivalently, types differ).",
+   "consequence": "Refinement (not a falsification of the dimensions).",
+   "evidence": "rankJumpClassification58"
+  },
+  {
+   "id": "F58-3",
+   "target": "Session57 T1370/T1371 weak uniqueness read as domain-wide",
+   "finding": "Holds on equal types; on mixed types K is not in k.",
+   "consequence": "Scope correction.",
+   "evidence": "weakDomainAudit58 on face 4"
+  }
+ ]
+}

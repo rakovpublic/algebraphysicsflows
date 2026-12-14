@@ -128,6 +128,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final SemiFreeDGAMorphismAlgebra dgaMorphisms;
     public final FiniteHopfAlgebra finiteHopf;
     public final NumberFieldAlgebra numberFields;
+    public final NumberFieldMatrixAlgebra numberFieldMatrices;
     public final FusionCategoryAlgebra fusionCategories;
     public final NCQuotientAlgebra ncAlgebras;
     public final PoissonAlgebra poissonAlgebras;
@@ -300,6 +301,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         dgaMorphisms=new SemiFreeDGAMorphismAlgebra(this,semiFreeDGAs.algebra(),lieSuperalgebras.algebra()); values.add(dgaMorphisms);
         finiteHopf=new FiniteHopfAlgebra(this); values.add(finiteHopf);
         numberFields=new NumberFieldAlgebra(this); values.add(numberFields);
+        numberFieldMatrices=new NumberFieldMatrixAlgebra(this,numberFields); values.add(numberFieldMatrices);
         fusionCategories=new FusionCategoryAlgebra(this,numberFields.algebra()); values.add(fusionCategories);
         ncAlgebras=new NCQuotientAlgebra(this); values.add(ncAlgebras);
         poissonAlgebras=new PoissonAlgebra(this); values.add(poissonAlgebras);

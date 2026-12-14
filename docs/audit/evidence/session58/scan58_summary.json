@@ -1,0 +1,15 @@
+{
+ "carriers": 216,
+ "java": {
+  "tsv": "docs/audit/evidence/session58/scan58_java.tsv",
+  "exit": 0
+ },
+ "python": {
+  "json": "docs/audit/evidence/session58/scan58_py.json",
+  "violations": 0
+ },
+ "java_python_mismatches": 0,
+ "equal_type": 108,
+ "mixed_2_3": 108,
+ "summary": "216/216 carriers: chain 96/64/32/16; equal types (108): k=8, rho=1, M=1, S h-isometry; mixed 2|3 (108): k=4 abelian, rho=9/4, only e1 commutes with M, M separates Ps pi3 (9/4) / Ps pi4 (1), S not an h-isometry; Java and independent Python agree (0 mismatches)"
+}

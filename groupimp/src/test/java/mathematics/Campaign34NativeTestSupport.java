@@ -76,6 +76,14 @@ public final class Campaign34NativeTestSupport {
                 if(n.equals("closure-with-metric")){a=stack(so3().subList(0,2));b=RationalMatrix.identity(3);}
                 if(n.equals("casimir-spectrum"))b=n(0);
                 if(n.equals("stabilizer"))b=matrix(new long[][]{{1,0,0}});
+                if(n.equals("is-representation")||n.equals("intertwiner-dimension")||n.equals("intertwiner-basis")||n.equals("equivalence-certificate")||n.equals("polynomial-covariants-dimension"))b=stack(so3());
+                if(n.equals("is-invariant-subspace")||n.equals("restrict-to-subspace"))b=RationalMatrix.identity(3);
+                if(n.equals("polynomial-invariants"))b=n(2);
+                if(n.equals("invariant-hilbert-function"))b=n(4);
+                if(n.equals("invariant-product-closure"))b=v(2,2);
+                if(n.equals("stabilizer-at-point"))b=v(1,0,0);
+                if(n.equals("graded-complex-cohomology")){a=matrix(new long[][]{{0,0},{1,0}});b=v(0,1,1);}
+                if(n.equals("anticommutation-defects"))a=matrix(new long[][]{{0},{0}});
             }
             if(owner==m.cliffordIdeals){
                 if(n.equals("commuting-blades"))a=CliffordMinimalIdeal.compute(1,1);
@@ -94,6 +102,10 @@ public final class Campaign34NativeTestSupport {
                 if(n.equals("absolute-cohomology"))b=v(0,0,0);
                 if(n.startsWith("abelian-anomaly"))b=n(0);
                 if(n.equals("symmetrized-cubic-trace"))a=stack(so3());
+                if(n.equals("bv-from-lie-algebra")){a=so3Lie();b=v(2,4);}
+                if(n.equals("bv-su2")){a=n(2);b=n(4);}
+                if(n.startsWith("bv-differential")||n.startsWith("bv-classical")||n.startsWith("bv-generates"))a=new LocalBRSTCohomology(2,LocalBRSTCohomology.abelian(1),4,new Rational[][]{{Rational.ONE}});
+                if(n.equals("relative-representatives-summary"))b=v(1,2,0);
             }
             if(owner==m.kahlerDirac){
                 if(n.equals("from-facets"))a=matrix(new long[][]{{0,1},{1,2},{0,2}});

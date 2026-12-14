@@ -14,6 +14,7 @@ public final class MatrixLieRepresentationAlgebra extends ConcreteAlgebra<Matrix
     public MatrixLieRepresentationAlgebra(ConcreteMathematics m,NonAssociativeStructureAlgebra algebras,NonAssociativeBimoduleAlgebra modules) {
         super(carrier("MatrixLie(Q)",MatrixLieAlgebra.class,"Finite-dimensional Lie algebra of rational matrices closed under commutators (dim <= 80), with an optional invariant metric",l->l.dimension()>=0),m.unit);
         unary("closure",m.rectangularMatrices.algebra(),algebra(),true,st->MatrixLieAlgebra.closure("closure",blocks(st),null));
+        MatrixLieRepresentationSession58Operations.register(this,m);
         binary("closure-with-metric",m.rectangularMatrices.algebra(),m.rectangularMatrices.algebra(),algebra(),true,(st,g)->MatrixLieAlgebra.closure("closure",blocks(st),g));
         unary("derivation-algebra",algebras.algebra(),algebra(),true,a->MatrixLieAlgebra.closure("Der",a.derivations(),null));
         unary("compact-derivation-algebra",algebras.algebra(),algebra(),true,a->{ List<RationalMatrix> d=a.derivations(); RationalMatrix id=RationalMatrix.identity(a.dimension()); List<RationalMatrix> skew=MatrixLieAlgebra.metricSkewSubspace(d,id); if(skew.isEmpty()) throw MathFailure.undefined("No coordinate-metric-skew derivations"); return MatrixLieAlgebra.closure("Der∩so",skew,id); });

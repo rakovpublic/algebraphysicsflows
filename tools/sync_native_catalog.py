@@ -175,6 +175,11 @@ CAMPAIGN34 = {
     "FiniteTensorInvariantAlgebra": ("FiniteMatrixGroup(Q)", "Finite rational matrix groups (n<=8, order<=5000): exact tensor/symmetric/exterior invariants and elasticity tensors with independent Molien character counts; cubic, tetragonal and orthorhombic point groups; signed-permutation automorphisms of the native octonions with the invariant 3-form", "representation/FiniteMatrixGroup", "Campaign34GeometryInvariantExactTest"),
 }
 ADVANCED.update(CAMPAIGN34)
+# Session 58 (T1391-T1420): exact matrices over number fields.
+SESSION58 = {
+    "NumberFieldMatrixAlgebra": ("NumberFieldMatrix(K)", "Exact matrices over a proved number field K = Q[x]/(m) (n<=64): field-checked arithmetic, rank, inverse, kernel, solve, determinant, Weil restriction to Q, intertwiner spaces and block assembly; no floating-point or numerical eigen-solvers", "analytic/NumberFieldMatrix", "Session58CapabilityExactTest"),
+}
+ADVANCED.update(SESSION58)
 OWNERS.update({owner: (entry[0], entry[1]) for owner, entry in ADVANCED.items()})
 
 INTERFACES = {
@@ -2383,6 +2388,8 @@ def record(identifier, owner, concept, paths, operation=None):
             tests += ["groupimp/src/test/java/mathematics/Campaign33NativeTestSupport.java", "groupimp/src/test/java/mathematics/Campaign33NativeFlowExactTest.java"]
         if owner in CAMPAIGN34:
             tests += ["groupimp/src/test/java/mathematics/Campaign34NativeTestSupport.java", "groupimp/src/test/java/mathematics/Campaign34NativeFlowExactTest.java"]
+        if owner in SESSION58:
+            tests += ["groupimp/src/test/java/mathematics/Session58NativeTestSupport.java"]
         dependencies = {
             "FiniteKTheoryAlgebra": ["structures/FiniteBlockStarMap", "structures/FiniteKKClass", "linear/FiniteEvenFredholmCycle"],
             "ComplexOperatorAlgebra": ["linear/FiniteComplexSpectralTriple", "linear/FiniteComplexRealStructure", "linear/ComplexRationalMatrix"],
@@ -2394,6 +2401,7 @@ def record(identifier, owner, concept, paths, operation=None):
             "SuperRepresentationAlgebra": ["structures/ExactLinear", "structures/LieSuperElement"],
             "SemiFreeDGAMorphismAlgebra": ["structures/SemiFreeDGA", "structures/LieSuperElement"],
             "FiniteHopfAlgebra": ["structures/ExactLinear"],
+            "NumberFieldMatrixAlgebra": ["structures/NumberFieldElement", "structures/ExactScalarExtension", "linear/RationalMatrix"],
             "NumberFieldAlgebra": ["numbers/PolynomialFactorization", "numbers/PolynomialIrreducibility", "structures/ExactLinear", "structures/NumberFieldArithmetic"],
             "FusionCategoryAlgebra": ["structures/NumberFieldElement", "numbers/PolynomialFactorization"],
             "NCQuotientAlgebra": ["structures/FiniteAssociativeElement"],
@@ -2771,6 +2779,8 @@ def record(identifier, owner, concept, paths, operation=None):
             value["provenance"].update(generated_by_model="Opus 5.5", definition_source="docs/ANALYTIC_MATHEMATICS_CAMPAIGN_33_REPORT.md")
         if owner in CAMPAIGN34:
             value["provenance"].update(generated_by_model="Opus 5.5", date="2026-12-11", definition_source="docs/MATHEMATICAL_EXTENSION_CAMPAIGN_34_REPORT.md")
+        if owner in SESSION58:
+            value["provenance"].update(generated_by_model="Opus 5.5", date="2026-12-14", definition_source="SESSION58_REPORT_T1391_PLUS.md")
         value["known_limitations"].append(ADVANCED[owner][1])
         if not operation:
             value["implementation_status"] = "PARTIAL"

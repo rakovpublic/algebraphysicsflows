@@ -389,15 +389,20 @@ public final class Session57P1Derivation {
         st[b+6]=hg.get(2,0).equals(ONE)?0:4;                                   // derived (and it obstructs a Yukawa hierarchy)
         st[14]=st[b+3]==1?1:st[14];                                           // Higgs: conditional (vacuum orbit derived under the stated assumptions)
         st[17]=4;                                                             // Yukawa/flavour: blocked by the degeneracy theorem and the single family
+        return analyseGraph(P1_EDGES_57,st,sink);
+    }
+    /** Graph analysis shared by the Session 57 and Session 58 derivation graphs (row layout of {@link #p1DerivationGraph57}). */
+    static RationalMatrix analyseGraph(int[][] edges,int[] st,int sink) {
+        int N=st.length;
         int[] indeg=new int[N],outdeg=new int[N]; List<List<Integer>> adj=new ArrayList<>(), pre=new ArrayList<>(); for(int i=0;i<N;i++) { adj.add(new ArrayList<>()); pre.add(new ArrayList<>()); }
-        for(int[] e:P1_EDGES_57) { adj.get(e[0]).add(e[1]); pre.get(e[1]).add(e[0]); indeg[e[1]]++; outdeg[e[0]]++; }
+        for(int[] e:edges) { adj.get(e[0]).add(e[1]); pre.get(e[1]).add(e[0]); indeg[e[1]]++; outdeg[e[0]]++; }
         int[] ind=indeg.clone(); Deque<Integer> qu=new ArrayDeque<>(); for(int v=0;v<N;v++) if(ind[v]==0) qu.add(v); List<Integer> order=new ArrayList<>();
         while(!qu.isEmpty()) { int v=qu.poll(); order.add(v); for(int w:adj.get(v)) if(--ind[w]==0) qu.add(w); }
         boolean acyclic=order.size()==N; int[] longest=new int[N]; for(int v:order) for(int w:adj.get(v)) longest[w]=Math.max(longest[w],longest[v]+1); int lc=0; for(int x:longest) lc=Math.max(lc,x);
         int[] cnt=new int[5]; for(int x:st) cnt[x]++;
         int V=2*N+2, S=2*N, T=2*N+1, INF=1000; int[][] cap=new int[V][V];
         for(int v=0;v<N;v++) cap[2*v][2*v+1]=(st[v]==0||v==sink)?INF:1;
-        for(int[] e:P1_EDGES_57) cap[2*e[0]+1][2*e[1]]=INF;
+        for(int[] e:edges) cap[2*e[0]+1][2*e[1]]=INF;
         for(int v=0;v<N;v++) if(indeg[v]==0) cap[S][2*v]=INF; cap[2*sink+1][T]=INF;
         int flow=0; while(true) { int[] par=new int[V]; Arrays.fill(par,-1); par[S]=S; Deque<Integer> q2=new ArrayDeque<>(); q2.add(S);
             while(!q2.isEmpty()&&par[T]<0) { int x=q2.poll(); for(int w=0;w<V;w++) if(par[w]<0&&cap[x][w]>0) { par[w]=x; q2.add(w); } }
@@ -410,7 +415,7 @@ public final class Session57P1Derivation {
         int best=-1, bestC=-1; for(int v=0;v<N;v++) if(st[v]!=0&&desc[v]>bestC) { bestC=desc[v]; best=v; }
         int unres=0,nogo=0,nclosed=0; for(int v=0;v<N;v++) { if(closed[v]) nclosed++; if(anc[v]||v==sink) { if(st[v]!=0) unres++; if(st[v]==3) nogo++; } }
         List<Rational[]> rows=new ArrayList<>();
-        rows.add(new Rational[]{R(N),R(P1_EDGES_57.length),fl(acyclic),R(lc),R(cnt[0]),R(cnt[1]),R(cnt[2]),R(cnt[3])});
+        rows.add(new Rational[]{R(N),R(edges.length),fl(acyclic),R(lc),R(cnt[0]),R(cnt[1]),R(cnt[2]),R(cnt[3])});
         rows.add(new Rational[]{R(cnt[4]),R(flow),R(unres),R(nogo),R(best),R(bestC),R(nclosed),fl(!closed[sink])});
         for(int v=0;v<N;v++) rows.add(new Rational[]{R(v),R(st[v]),R(indeg[v]),R(outdeg[v]),fl(reach[2*v]&&!reach[2*v+1]),fl(closed[v]),R(desc[v]),fl(anc[v])});
         return new RationalMatrix(rows.toArray(new Rational[0][]));

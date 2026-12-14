@@ -2,6 +2,7 @@ package mathematics.representation;
 
 import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
 import mathematics.numbers.Rational;
 import mathematics.representation.SparseOperatorAlgebra.Op;
 import java.util.*;
@@ -108,4 +109,36 @@ public final class EquivariantFiniteIndex {
     static int[] compose(int[] a,int[] b) { int[] r=new int[a.length]; for(int i=0;i<a.length;i++) r[i]=a[b[i]]; return r; }
     static int[] inverse(int[] a) { int[] r=new int[a.length]; for(int i=0;i<a.length;i++) r[a[i]]=i; return r; }
     static boolean nextPerm(int[] a) { int i=a.length-2; while(i>=0&&a[i]>=a[i+1]) i--; if(i<0) return false; int j=a.length-1; while(a[j]<=a[i]) j--; int t=a[i]; a[i]=a[j]; a[j]=t; for(int l=i+1,r=a.length-1;l<r;l++,r--) { t=a[l]; a[l]=a[r]; a[r]=t; } return true; }
+
+    // ------------------------------------------------------------------ Session 58 (T1419): general equivariant chiral index certificate
+    /**
+     * For a grading Gamma (Gamma^2 = 1), an odd operator D ({Gamma, D} = 0; not necessarily self-adjoint) and group elements g_i commuting with Gamma and D,
+     * computes D+ = D|V+ : V+ -> V- and the virtual character ker D+ - coker D+ at every g_i. Row 0: [dim V+, dim V-, dim ker D+, dim coker D+,
+     * index D+, flag(index = dim V+ - dim V-), flag(all hypotheses), #group elements]; row i (i >= 1): [i, tr(g|ker D+) - tr(g|coker D+), Str(g) = tr(Gamma g),
+     * flag(equal: finite McKean-Singer), tr(g|V+), tr(g|V-), 0, 0]. The equality is a theorem in finite dimension (exactness of
+     * 0 -> ker -> V+ -> V- -> coker -> 0 as G-modules), so a finite index character is ALWAYS the supertrace of the supplied data and is independent of D:
+     * no generation number can come from it unless the graded G-module itself is supplied.
+     */
+    public static RationalMatrix chiralIndexCertificate(RationalMatrix D,RationalMatrix G,List<RationalMatrix> group) {
+        int n=D.rows(); if(D.columns()!=n||G.rows()!=n||G.columns()!=n) throw MathFailure.invalid("D and Gamma must be square of equal size");
+        RationalMatrix I=RationalMatrix.identity(n); boolean hyp=G.multiply(G).equals(I)&&G.multiply(D).add(D.multiply(G)).isZero();
+        for(RationalMatrix g:group) { if(g.rows()!=n||g.columns()!=n) throw MathFailure.invalid("Group elements must be n x n"); hyp&=g.multiply(G).equals(G.multiply(g))&&g.multiply(D).equals(D.multiply(g))&&g.determinant().signum()!=0; }
+        if(!hyp) throw MathFailure.invalid("Hypotheses fail: need Gamma^2 = 1, {Gamma, D} = 0 and invertible g commuting with Gamma and D");
+        RationalMatrix Pp=I.add(G).scale(Rational.of(1,2)), Pm=I.subtract(G).scale(Rational.of(1,2));
+        RationalMatrix Vp=cols(Pp.columnSpace(),n), Vm=cols(Pm.columnSpace(),n);
+        int dp=dimOf(Vp), dm=dimOf(Vm);
+        // ker D+ = ker(D) cap V+ ; compute from D restricted to V+
+        List<RationalVector> kp=new ArrayList<>(); if(Vp!=null) for(RationalVector c:D.multiply(Vp).nullspace()) kp.add(Vp.multiply(c));
+        RationalMatrix K=cols(kp,n); RationalMatrix im=Vp==null?null:cols(D.multiply(Vp).columnSpace(),n);
+        int dk=dimOf(K), di=dimOf(im), dc=dm-di; Rational[][] rows=new Rational[1+group.size()][8];
+        rows[0]=new Rational[]{Rational.of(dp),Rational.of(dm),Rational.of(dk),Rational.of(dc),Rational.of(dk-dc),fl(dk-dc==dp-dm),Rational.ONE,Rational.of(group.size())};
+        for(int t=0;t<group.size();t++) { RationalMatrix g=group.get(t); Rational tk=trace(g,K), ti=trace(g,im), tp=trace(g,Vp), tm=trace(g,Vm); Rational chi=tk.subtract(tm.subtract(ti)); Rational str=G.multiply(g).trace();
+            rows[1+t]=new Rational[]{Rational.of(t+1),chi,str,fl(chi.equals(str)),tp,tm,Rational.ZERO,Rational.ZERO}; }
+        return new RationalMatrix(rows);
+    }
+    static int dimOf(RationalMatrix b) { return b==null?0:b.columns(); }
+    /** Columns from vectors; null for the zero space. */
+    static RationalMatrix cols(List<RationalVector> vs,int n) { if(vs.isEmpty()) return null; Rational[][] a=new Rational[n][vs.size()]; for(int j=0;j<vs.size();j++) for(int i=0;i<n;i++) a[i][j]=vs.get(j).get(i); return new RationalMatrix(a); }
+    /** Trace of g restricted to the g-invariant column span of b (null = zero space). */
+    static Rational trace(RationalMatrix g,RationalMatrix b) { if(b==null) return Rational.ZERO; RationalMatrix bt=b.transpose(); RationalMatrix y=bt.multiply(b).inverse().multiply(bt).multiply(g).multiply(b); if(!b.multiply(y).equals(g.multiply(b))) throw MathFailure.undefined("Subspace is not invariant under the group element"); return y.trace(); }
 }

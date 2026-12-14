@@ -123,7 +123,19 @@ public final class Campaign32NativeTestSupport {
                 if(n.equals("jordan-block-sizes"))b=poly(-1,1);
                 if(n.equals("spectral-measure")||n.equals("state-expectation")||n.equals("state-variance"))b=matrix(new long[][]{{1,0},{0,0}});
             }
-            if(owner==m.numberFields){if(n.equals("with-coordinates"))b=v(1,2);}
+            if(owner==m.numberFields){if(n.equals("with-coordinates"))b=v(1,2);
+                if(n.equals("square-root-in")||n.equals("contains-square-root"))b=q(8);
+                if(n.equals("is-embedding")||n.equals("embed"))b=sample(NumberFieldElement.class);}
+            if(owner==m.rootSystems){
+                if(n.equals("reflect-weight"))b=v(1,0,0);
+                if(n.equals("dominant-conjugate"))b=v(1,-2);
+                if(n.equals("weight-multiplicity"))b=matrix(new long[][]{{1,1},{0,0}});
+                if(n.equals("coroot-pairing"))b=matrix(new long[][]{{1,0},{1,0}});
+                if(n.equals("weight-congruence")||n.equals("irreducible-character"))b=v(1,0);
+                if(n.equals("character-product"))b=matrix(new long[][]{{1,0,1},{-1,1,1},{0,-1,1},{0,0,0},{1,0,1},{-1,1,1},{0,-1,1}});
+                if(n.equals("character-difference"))b=matrix(new long[][]{{1,0,1},{-1,1,1},{0,-1,1},{0,0,0},{1,0,1}});
+                if(n.equals("decompose-character"))b=matrix(new long[][]{{1,0,1},{-1,1,1},{0,-1,1}});
+            }
             run(m,owner,n,a,b);
         }
     }

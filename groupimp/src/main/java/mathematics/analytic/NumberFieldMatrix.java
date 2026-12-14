@@ -38,6 +38,99 @@ public final class NumberFieldMatrix implements Serializable {
         return out;
     }
     public int rank() { return c-kernel().size(); }
+
+    // ------------------------------------------------------------------ Session 58 (T1393 / T1395): exact matrix algebra over K
+    private void sameField(NumberFieldMatrix b) { if(!k.equals(b.k)) throw MathFailure.invalid("Matrices over different fields "+k+" and "+b.k+" (embed one first)"); }
+    private void square() { if(r!=c) throw MathFailure.undefined("Square matrix required"); }
+    private NumberFieldElement zeroK() { return k.constant(Rational.ZERO); }
+    /** Field-checked sum (the inherited add assumes equal fields). */
+    public NumberFieldMatrix plus(NumberFieldMatrix b) { sameField(b); if(r!=b.r||c!=b.c) throw MathFailure.undefined("Shape mismatch"); return add(b); }
+    /** Field-checked product. */
+    public NumberFieldMatrix times(NumberFieldMatrix b) { sameField(b); return multiply(b); }
+    public NumberFieldMatrix commutator(NumberFieldMatrix b) { return times(b).subtract(b.multiply(this)); }
+    public NumberFieldMatrix anticommutator(NumberFieldMatrix b) { return times(b).add(b.multiply(this)); }
+    public NumberFieldMatrix power(int e) { square(); if(e<0) return inverse().power(-e); NumberFieldMatrix p=identity(k,r),b=this; while(e>0) { if((e&1)==1) p=p.multiply(b); b=b.multiply(b); e>>=1; } return p; }
+    public NumberFieldElement trace() { square(); NumberFieldElement s=zeroK(); for(int i=0;i<r;i++) s=s.add(a[i][i]); return s; }
+    /** Exact determinant by fraction-free-free Gaussian elimination over K. */
+    public NumberFieldElement determinant() {
+        square(); NumberFieldElement[][] m=new NumberFieldElement[r][]; for(int i=0;i<r;i++) m[i]=a[i].clone(); NumberFieldElement det=k.constant(Rational.ONE);
+        for(int col=0;col<r;col++) { int p=-1; for(int i=col;i<r;i++) if(!m[i][col].isZero()) { p=i; break; } if(p<0) return zeroK();
+            if(p!=col) { NumberFieldElement[] t=m[p]; m[p]=m[col]; m[col]=t; det=det.negate(); }
+            det=det.multiply(m[col][col]); NumberFieldElement inv=m[col][col].inverse();
+            for(int i=col+1;i<r;i++) if(!m[i][col].isZero()) { NumberFieldElement f=m[i][col].multiply(inv); for(int j=col;j<r;j++) if(!m[col][j].isZero()) m[i][j]=m[i][j].subtract(f.multiply(m[col][j])); } }
+        return det;
+    }
+    /** Exact inverse by Gauss-Jordan over K; MathFailure.undefined when singular. */
+    public NumberFieldMatrix inverse() {
+        square(); NumberFieldElement[][] m=new NumberFieldElement[r][2*r];
+        for(int i=0;i<r;i++) for(int j=0;j<2*r;j++) m[i][j]=j<r?a[i][j]:k.constant(i==j-r?Rational.ONE:Rational.ZERO);
+        for(int col=0;col<r;col++) { int p=-1; for(int i=col;i<r;i++) if(!m[i][col].isZero()) { p=i; break; } if(p<0) throw MathFailure.undefined("Singular matrix over "+k+": no inverse");
+            NumberFieldElement[] t=m[p]; m[p]=m[col]; m[col]=t; NumberFieldElement inv=m[col][col].inverse(); for(int j=0;j<2*r;j++) m[col][j]=m[col][j].multiply(inv);
+            for(int i=0;i<r;i++) if(i!=col&&!m[i][col].isZero()) { NumberFieldElement f=m[i][col]; for(int j=0;j<2*r;j++) if(!m[col][j].isZero()) m[i][j]=m[i][j].subtract(f.multiply(m[col][j])); } }
+        NumberFieldElement[][] o=new NumberFieldElement[r][r]; for(int i=0;i<r;i++) for(int j=0;j<r;j++) o[i][j]=m[i][j+r]; return new NumberFieldMatrix(k,o);
+    }
+    /** Columns form a K-basis of the right kernel (an r x 0 matrix when the kernel is zero is represented by a c x 1 zero column flagged by kernelDimension()). */
+    public NumberFieldMatrix kernelMatrix() { List<NumberFieldElement[]> ker=kernel(); if(ker.isEmpty()) return zero(k,c,1); NumberFieldElement[][] o=new NumberFieldElement[c][ker.size()]; for(int j=0;j<ker.size();j++) for(int i=0;i<c;i++) o[i][j]=ker.get(j)[i]; return new NumberFieldMatrix(k,o); }
+    public int kernelDimension() { return kernel().size(); }
+    /** A particular solution X of this * X = rhs (free variables set to zero); MathFailure.undefined when inconsistent. */
+    public NumberFieldMatrix solve(NumberFieldMatrix rhs) {
+        sameField(rhs); if(rhs.r!=r) throw MathFailure.undefined("Right-hand side row count must equal "+r);
+        int w=c+rhs.c; NumberFieldElement[][] m=new NumberFieldElement[r][w]; for(int i=0;i<r;i++) for(int j=0;j<w;j++) m[i][j]=j<c?a[i][j]:rhs.a[i][j-c];
+        int row=0; int[] piv=new int[r]; for(int col=0;col<c&&row<r;col++) { int p=-1; for(int i=row;i<r;i++) if(!m[i][col].isZero()) { p=i; break; } if(p<0) continue;
+            NumberFieldElement[] t=m[p]; m[p]=m[row]; m[row]=t; NumberFieldElement inv=m[row][col].inverse(); for(int j=0;j<w;j++) m[row][j]=m[row][j].multiply(inv);
+            for(int i=0;i<r;i++) if(i!=row&&!m[i][col].isZero()) { NumberFieldElement f=m[i][col]; for(int j=0;j<w;j++) if(!m[row][j].isZero()) m[i][j]=m[i][j].subtract(f.multiply(m[row][j])); } piv[row]=col; row++; }
+        for(int i=row;i<r;i++) for(int j=c;j<w;j++) if(!m[i][j].isZero()) throw MathFailure.undefined("Inconsistent linear system over "+k);
+        NumberFieldMatrix x=zero(k,c,rhs.c); for(int i=0;i<row;i++) for(int j=0;j<rhs.c;j++) x.a[piv[i]][j]=m[i][c+j]; return x;
+    }
+    /** P^-1 this P. */
+    public NumberFieldMatrix changeBasis(NumberFieldMatrix p) { square(); sameField(p); return p.inverse().multiply(this).multiply(p); }
+    /** Entrywise image under the field homomorphism K -> L determined by the image g of the generator (g must be a root of the modulus of K in L). */
+    public NumberFieldMatrix mapField(NumberFieldElement g) {
+        if(!NumberFieldElement.evaluate(k.modulus(),g).isZero()) throw MathFailure.undefined("Image of the generator is not a root of "+k.modulus()+": not a field homomorphism");
+        NumberFieldElement[][] o=new NumberFieldElement[r][c]; for(int i=0;i<r;i++) for(int j=0;j<c;j++) o[i][j]=NumberFieldElement.image(a[i][j],g); return new NumberFieldMatrix(g.field(),o);
+    }
+    /** Galois conjugate by an automorphism of K (given as the image of the generator in K). */
+    public NumberFieldMatrix conjugate(NumberFieldElement g) { if(!g.field().equals(k)) throw MathFailure.invalid("An automorphism of the same field is required"); return mapField(g); }
+    public boolean isRational() { for(NumberFieldElement[] row:a) for(NumberFieldElement x:row) if(!x.isRational()) return false; return true; }
+    /** Restriction to Q: defined only when every entry is rational. */
+    public RationalMatrix toRational() { if(!isRational()) throw MathFailure.undefined("Matrix has irrational entries; it is not defined over Q"); Rational[][] o=new Rational[r][c]; for(int i=0;i<r;i++) for(int j=0;j<c;j++) o[i][j]=a[i][j].coordinates().get(0); return new RationalMatrix(o); }
+    public static NumberFieldMatrix scalar(NumberFieldElement s,int n) { return identity(s.field(),n).scale(s); }
+    /** Q-linear (Weil restriction) matrix of this K-linear map on K^c = Q^{c d} (d = [K:Q]); block (i, j) is the multiplication matrix of a_ij. */
+    public RationalMatrix restrictionOfScalars() {
+        int d=k.degree(); Rational[][] o=new Rational[r*d][c*d]; for(int i=0;i<r;i++) for(int j=0;j<c;j++) { RationalMatrix m=a[i][j].multiplicationMatrix(); for(int p=0;p<d;p++) for(int q=0;q<d;q++) o[i*d+p][j*d+q]=m.get(p,q); } return new RationalMatrix(o);
+    }
+    /**
+     * dim_K { X in M_{m x n}(K) : X A_i = B_i X for all i } for A_i n x n and B_i m x m over K, computed exactly by restriction of scalars to a sparse rational
+     * system (the solution set is a K-subspace, so its Q-dimension is divisible by d = [K:Q]; this is checked).
+     */
+    public static int intertwinerDimension(List<NumberFieldMatrix> A,List<NumberFieldMatrix> B) {
+        int d=A.isEmpty()?1:A.get(0).k.degree(); int qd=intertwinerSystem(A,B).nullity(); if(qd%d!=0) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Q-dimension "+qd+" not divisible by [K:Q] = "+d);
+        return qd/d;
+    }
+    /** A Q-basis (hence a K-spanning set) of the intertwiner space of {@link #intertwinerDimension}, as m x n matrices over K. */
+    public static List<NumberFieldMatrix> intertwinerSpanningSet(List<NumberFieldMatrix> A,List<NumberFieldMatrix> B) {
+        NumberFieldElement.Field k=A.get(0).k; int n=A.get(0).r, m=B.get(0).r, d=k.degree(); List<NumberFieldMatrix> out=new ArrayList<>();
+        for(RationalVector v:intertwinerSystem(A,B).nullspace()) { NumberFieldElement[][] o=new NumberFieldElement[m][n]; for(int i=0;i<m;i++) for(int j=0;j<n;j++) { Rational[] c=new Rational[d]; for(int q=0;q<d;q++) c[q]=v.get((i*n+j)*d+q); o[i][j]=new NumberFieldElement(k,new RationalVector(c)); } out.add(new NumberFieldMatrix(k,o)); }
+        return out;
+    }
+    static mathematics.representation.SparseRationalSystem intertwinerSystem(List<NumberFieldMatrix> A,List<NumberFieldMatrix> B) {
+        if(A.size()!=B.size()||A.isEmpty()) throw MathFailure.invalid("Equal non-empty generator lists required");
+        NumberFieldElement.Field k=A.get(0).k; int n=A.get(0).r, m=B.get(0).r, d=k.degree();
+        for(int t=0;t<A.size();t++) { NumberFieldMatrix x=A.get(t), y=B.get(t); if(!x.k.equals(k)||!y.k.equals(k)) throw MathFailure.invalid("All generators must be over the same field"); if(x.r!=n||x.c!=n||y.r!=m||y.c!=m) throw MathFailure.invalid("Generator shapes must be n x n and m x m"); }
+        mathematics.representation.SparseRationalSystem s=new mathematics.representation.SparseRationalSystem(m*n*d);
+        for(int t=0;t<A.size();t++) { NumberFieldMatrix x=A.get(t), y=B.get(t);
+            RationalMatrix[][] MA=new RationalMatrix[n][n], MB=new RationalMatrix[m][m];
+            for(int i=0;i<n;i++) for(int j=0;j<n;j++) MA[i][j]=x.a[i][j].isZero()?null:x.a[i][j].multiplicationMatrix();
+            for(int i=0;i<m;i++) for(int j=0;j<m;j++) MB[i][j]=y.a[i][j].isZero()?null:y.a[i][j].multiplicationMatrix();
+            for(int i=0;i<m;i++) for(int j=0;j<n;j++) for(int p=0;p<d;p++) { java.util.Map<Integer,Rational> eq=new java.util.HashMap<>();
+                for(int l=0;l<n;l++) if(MA[l][j]!=null) for(int q=0;q<d;q++) { Rational v=MA[l][j].get(p,q); if(v.signum()!=0) eq.merge((i*n+l)*d+q,v,Rational::add); }
+                for(int l=0;l<m;l++) if(MB[i][l]!=null) for(int q=0;q<d;q++) { Rational v=MB[i][l].get(p,q); if(v.signum()!=0) eq.merge((l*n+j)*d+q,v.negate(),Rational::add); }
+                eq.values().removeIf(v->v.signum()==0); if(!eq.isEmpty()) s.add(eq); } }
+        return s;
+    }
+    /** Vertically stacked k blocks of size n x n -> list of blocks. */
+    public static List<NumberFieldMatrix> blocks(NumberFieldMatrix stacked) { int n=stacked.c; if(n==0||stacked.r%n!=0) throw MathFailure.invalid("Stacked input must have a multiple of its column count as row count"); List<NumberFieldMatrix> out=new ArrayList<>(); for(int b=0;b<stacked.r/n;b++) { NumberFieldElement[][] o=new NumberFieldElement[n][]; for(int i=0;i<n;i++) o[i]=stacked.a[b*n+i].clone(); out.add(new NumberFieldMatrix(stacked.k,o)); } return out; }
+    public static NumberFieldMatrix stack(List<NumberFieldMatrix> bl) { if(bl.isEmpty()) throw MathFailure.invalid("Nothing to stack"); NumberFieldElement.Field k=bl.get(0).k; int n=bl.get(0).c; List<NumberFieldElement[]> rows=new ArrayList<>(); for(NumberFieldMatrix b:bl) { if(!b.k.equals(k)||b.c!=n) throw MathFailure.invalid("Blocks must share field and column count"); for(NumberFieldElement[] row:b.a) rows.add(row.clone()); } return new NumberFieldMatrix(k,rows.toArray(new NumberFieldElement[0][])); }
     @Override public boolean equals(Object o) { if(!(o instanceof NumberFieldMatrix)) return false; NumberFieldMatrix b=(NumberFieldMatrix)o; if(!k.equals(b.k)||r!=b.r||c!=b.c) return false; for(int i=0;i<r;i++) for(int j=0;j<c;j++) if(!a[i][j].equals(b.a[i][j])) return false; return true; }
     @Override public int hashCode() { return Objects.hash(k,r,c); }
     @Override public String toString() { StringBuilder s=new StringBuilder("M_"+r+"x"+c+"(K)["); for(int i=0;i<r;i++) { s.append(i==0?"":"; "); for(int j=0;j<c;j++) s.append(j==0?"":", ").append(a[i][j].polynomial()); } return s.append("]").toString(); }

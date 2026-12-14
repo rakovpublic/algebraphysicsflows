@@ -150,6 +150,46 @@ public final class RootSystem implements Serializable {
         return out;
     }
 
+    // ---------- Session 58 (T1408): weight-lattice and character algebra ----------
+    /** Simple reflection s_j on Dynkin labels. */
+    public int[] reflectWeight(int[] lambda,int j) { if(lambda.length!=rank||j<0||j>=rank) throw MathFailure.invalid("Weight must have "+rank+" labels and node 0.."+(rank-1)); return reflect(lambda,j); }
+    /** [dominant conjugate labels..., length of the reducing word] by repeated reflection at a negative label (terminates: each step raises the weight). */
+    public int[] dominantConjugate(int[] lambda) {
+        if(lambda.length!=rank) throw MathFailure.invalid("Weight must have "+rank+" labels"); int[] x=lambda.clone(); int steps=0;
+        while(true) { int j=-1; for(int i=0;i<rank;i++) if(x[i]<0) { j=i; break; } if(j<0) break; x=reflect(x,j); if(++steps>MAX_ORBIT) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Dominance reduction did not terminate"); }
+        int[] out=Arrays.copyOf(x,rank+1); out[rank]=steps; return out;
+    }
+    /** Multiplicity of an arbitrary weight mu in V(lambda) (Weyl invariance + Freudenthal on the dominant conjugate). */
+    public int weightMultiplicity(int[] lambda,int[] mu) { for(int v:lambda) if(v<0) throw MathFailure.invalid("Highest weight must be dominant"); int[] d=Arrays.copyOf(dominantConjugate(mu),rank); Integer m=dominantMultiplicities(lambda).get(key(d)); return m==null?0:m; }
+    /** <lambda, beta^vee> = 2 (lambda, beta)/(beta, beta) for a root beta in simple-root coordinates (integral for every integral weight). */
+    public Rational corootPairing(int[] lambda,int[] beta) { int[] bl=labelsOfRoot(beta); Rational bb=inner(bl,bl); if(bb.signum()==0) throw MathFailure.invalid("Zero root"); return inner(lambda,bl).multiply(Rational.of(2)).divide(bb); }
+    /** [|P/Q| = det(Cartan), order of lambda + Q in P/Q, then the root coordinates of lambda times |P/Q| (integral)]. */
+    public int[] congruence(int[] lambda) {
+        Rational[][] a=new Rational[rank][rank]; for(int i=0;i<rank;i++) for(int j=0;j<rank;j++) a[i][j]=Rational.of(cartan[i][j]); int det=new RationalMatrix(a).determinant().numerator().intValueExact();
+        Rational[] x=rootCoordinates(lambda); BigInteger l=BigInteger.ONE; for(Rational v:x) { BigInteger dd=v.denominator(); l=l.divide(l.gcd(dd)).multiply(dd); }
+        int[] out=new int[rank+2]; out[0]=Math.abs(det); out[1]=l.intValueExact(); for(int i=0;i<rank;i++) out[2+i]=x[i].multiply(Rational.of(Math.abs(det))).numerator().intValueExact(); return out;
+    }
+    /** Product of two formal characters (weights in Dynkin labels). */
+    public static Map<List<Integer>,Integer> characterProduct(Map<List<Integer>,Integer> a,Map<List<Integer>,Integer> b) {
+        Map<List<Integer>,Integer> out=new HashMap<>(); for(Map.Entry<List<Integer>,Integer> x:a.entrySet()) for(Map.Entry<List<Integer>,Integer> y:b.entrySet()) { List<Integer> s=new ArrayList<>(); for(int i=0;i<x.getKey().size();i++) s.add(x.getKey().get(i)+y.getKey().get(i)); out.merge(s,x.getValue()*y.getValue(),Integer::sum); }
+        out.values().removeIf(v->v==0); return out;
+    }
+    public static Map<List<Integer>,Integer> characterSum(Map<List<Integer>,Integer> a,Map<List<Integer>,Integer> b,int sign) { Map<List<Integer>,Integer> out=new HashMap<>(a); for(Map.Entry<List<Integer>,Integer> y:b.entrySet()) out.merge(y.getKey(),sign*y.getValue(),Integer::sum); out.values().removeIf(v->v==0); return out; }
+    /**
+     * Decomposition of a Weyl-invariant virtual character into irreducible characters (highest weight -> signed multiplicity), by peeling the highest
+     * dominant weight; throws if the input is not Weyl invariant (a weight multiplicity differs from that of its dominant conjugate).
+     */
+    public Map<List<Integer>,Integer> decompose(Map<List<Integer>,Integer> ch) {
+        Map<List<Integer>,Integer> prod=new HashMap<>(ch); prod.values().removeIf(v->v==0);
+        for(Map.Entry<List<Integer>,Integer> e:prod.entrySet()) { int[] w=new int[rank]; for(int i=0;i<rank;i++) w[i]=e.getKey().get(i); List<Integer> d=key(Arrays.copyOf(dominantConjugate(w),rank)); if(!e.getValue().equals(prod.get(d))) throw MathFailure.undefined("Character is not Weyl invariant at weight "+e.getKey()); }
+        Map<List<Integer>,Integer> out=new TreeMap<>((u,v)->{ for(int i=0;i<u.size();i++) if(!u.get(i).equals(v.get(i))) return Integer.compare(u.get(i),v.get(i)); return 0; });
+        while(true) { prod.values().removeIf(v->v==0); if(prod.isEmpty()) break; List<Integer> best=null; Rational bh=null;
+            for(List<Integer> w:prod.keySet()) { boolean dom=true; for(int x:w) if(x<0) dom=false; if(!dom) continue; int[] wa=new int[rank]; for(int i=0;i<rank;i++) wa[i]=w.get(i); Rational h=Rational.ZERO; for(Rational r:rootCoordinates(wa)) h=h.add(r); if(best==null||h.compareTo(bh)>0) { best=w; bh=h; } }
+            if(best==null) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Residual character has no dominant weight");
+            int m=prod.get(best); int[] hw=new int[rank]; for(int i=0;i<rank;i++) hw[i]=best.get(i); out.merge(best,m,Integer::sum); for(Map.Entry<List<Integer>,Integer> e:character(hw).entrySet()) prod.merge(e.getKey(),-m*e.getValue(),Integer::sum); }
+        return out;
+    }
+
     // ---------- Lie algebras and quantum groups ----------
     /** Chevalley generators e_i,f_i in the defining representation of the classical types A_n (sl(n+1)), B_n (so(2n+1)), C_n (sp(2n)), D_n (so(2n)) and G_2 (7-dim). Lie algebra = generated subalgebra (dimension<=16). */
     public LieSuperElement.Structure lieAlgebra() {

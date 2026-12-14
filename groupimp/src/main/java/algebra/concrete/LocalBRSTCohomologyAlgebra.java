@@ -18,6 +18,7 @@ public final class LocalBRSTCohomologyAlgebra extends ConcreteAlgebra<LocalBRSTC
         binary("su2",m.naturals.algebra(),m.naturals.algebra(),algebra(),true,(n,b)->new LocalBRSTCohomology(small(n,1,4,"Dimension"),LocalBRSTCohomology.su2(),small(b,1,6,"Jet bound")));
         binary("from-lie-algebra",lie.algebra(),m.finiteVectors.algebra(),algebra(),true,(l,nb)->{ if(nb.dimension()!=2) throw MathFailure.invalid("(dimension n, jet bound)"); if(l.dimension()==0) throw MathFailure.undefined("Zero Lie algebra"); return new LocalBRSTCohomology(integer(nb.get(0),"Dimension"),LocalBRSTCohomology.fromStructure(l.structureConstants()),integer(nb.get(1),"Jet bound")); });
         unary("spacetime-dimension",algebra(),m.naturals.algebra(),false,c->nat(c.dimension()));
+        LocalBRSTSession58Operations.register(this,m,lie);
         unary("gauge-dimension",algebra(),m.naturals.algebra(),false,c->nat(c.gaugeDimension()));
         unary("generator-count",algebra(),m.naturals.algebra(),false,c->nat(c.generatorCount()));
         unary("jet-bound",algebra(),m.naturals.algebra(),false,c->nat(c.maxOrder()));

@@ -14,6 +14,7 @@ public final class NumberFieldAlgebra extends ConcreteAlgebra<NumberFieldElement
     public NumberFieldAlgebra(ConcreteMathematics m) {
         super(carrier("NumberField(Q)",NumberFieldElement.class,"Element of an algebraic number field Q[x]/(m), m monic and proved irreducible (degree<=24)",a->true),m.unit);
         unary("generator",m.polynomials.algebra(),algebra(),true,p->new NumberFieldElement.Field(p).generator());
+        NumberFieldSession58Operations.register(this,m);
         binary("element",m.polynomials.algebra(),m.polynomials.algebra(),algebra(),true,(mod,p)->new NumberFieldElement.Field(mod).fromPolynomial(p));
         binary("with-coordinates",algebra(),m.finiteVectors.algebra(),algebra(),true,(x,v)->new NumberFieldElement(x.field(),v));
         binary("constant",algebra(),m.rationals.algebra(),algebra(),false,(x,q)->x.field().constant(q));

@@ -1,0 +1,99 @@
+{
+ "session": 58,
+ "input_head": "45fef8cadcbee7d199d1646d0b445011f0732f0d",
+ "branch": "ccdr-derivation-audit",
+ "ci": "CI_NOT_RUN",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "3.9.11 (offline)",
+  "python": "3.14.4"
+ },
+ "maven_final_clean_verify": {
+  "log": "docs/audit/evidence/session58/logs/final_verify.log",
+  "suites": 293,
+  "tests": 2185,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "build": "SUCCESS",
+  "command": "MAVEN_OPTS=-Xmx1g mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify",
+  "exit_code": "0",
+  "start": "2026-12-14T18:54:31Z",
+  "end": "2026-12-14T19:56:26Z"
+ },
+ "maven_final_clean_test": {
+  "log": "docs/audit/evidence/session58/logs/final_test.log",
+  "suites": 293,
+  "tests": 2185,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "build": "SUCCESS",
+  "command": "MAVEN_OPTS=-Xmx1g mvn -o -B -f groupimp/pom.xml -DargLine=-Xmx2g clean test",
+  "exit_code": "0",
+  "start": "2026-12-14T20:01:37Z",
+  "end": "2026-12-14T21:05:13Z"
+ },
+ "maven_baseline": {
+  "log": "docs/audit/evidence/session58/logs/baseline_full_verify_PARTIAL.log",
+  "suites": 191,
+  "tests": null,
+  "failures": null,
+  "errors": null,
+  "skipped": null,
+  "build": "INCOMPLETE",
+  "command": "mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify (on a clean checkout of 45fef8c)",
+  "exit_code": null,
+  "note": "KILLED by a sandbox out-of-memory restart (concurrent probe JVMs) after the suites listed; 0 failures / 0 errors up to the kill. Not rerun (time); the input's Session 57 record reports 2163 tests / 291 suites passing."
+ },
+ "maven_targeted": [
+  {
+   "log": "docs/audit/evidence/session58/logs/targeted_initial_before_assertion_fixes.log",
+   "suites": 2,
+   "tests": 19,
+   "failures": 2,
+   "errors": 0,
+   "skipped": 0,
+   "build": "FAILURE"
+  }
+ ],
+ "domain_scan": {
+  "carriers": 216,
+  "java": {
+   "tsv": "docs/audit/evidence/session58/scan58_java.tsv",
+   "exit": 0
+  },
+  "python": {
+   "json": "docs/audit/evidence/session58/scan58_py.json",
+   "violations": 0
+  },
+  "java_python_mismatches": 0,
+  "equal_type": 108,
+  "mixed_2_3": 108,
+  "summary": "216/216 carriers: chain 96/64/32/16; equal types (108): k=8, rho=1, M=1, S h-isometry; mixed 2|3 (108): k=4 abelian, rho=9/4, only e1 commutes with M, M separates Ps pi3 (9/4) / Ps pi4 (1), S not an h-isometry; Java and independent Python agree (0 mismatches)"
+ },
+ "python_repo_suite": {
+  "modules": 64,
+  "tests": 659,
+  "result": "all OK",
+  "summary": "64 modules, 659 tests, all OK",
+  "command": "cd tools && python3 -m unittest <module> (per module; pytest absent)",
+  "detail": "test_task1271_plus_independent (20) run after Maven finished, to avoid memory pressure; new module test_task1391_plus_independent (4).",
+  "log": "docs/audit/evidence/session58/logs/python_suite.log"
+ },
+ "fixture_checks": {
+  "sync_native_catalog --check": 0,
+  "coverage.py --check": 0,
+  "generate_reference_fixtures.py --check": "104 OK",
+  "continuation_native_probe.py --check": "63 outputs OK (after regenerating snapshot 3859/142 -> 3956/143)"
+ },
+ "catalogue": {
+  "operations": 3956,
+  "builders": 143,
+  "before": "3859 / 142"
+ },
+ "git_diff_check": 0,
+ "memory_note": "8 GB, no swap: heavy JVMs were serialised after an OOM-induced sandbox restart; total heap kept <= ~6 GB"
+}

@@ -1671,4 +1671,64 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> p1DerivationGraph57(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-57");
     }
+    /** T1394/T1396/T1397. native-bridge-extension-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> nativeBridgeExtension58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-bridge-extension-58");
+    }
+    /** T1399-T1402. graded-real-spectral-p1-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> gradedRealSpectralP1(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.graded-real-spectral-p1-58");
+    }
+    /** T1403. commutant-chain-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> commutantChain58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.commutant-chain-58");
+    }
+    /** T1404. rank-jump-classification-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> rankJumpClassification58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.rank-jump-classification-58");
+    }
+    /** T1406. weak-domain-audit-58. Input [face, alpha, p, q]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> weakDomainAudit58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.weak-domain-audit-58");
+    }
+    /** T1407/T1409. gauge-group-charge-lattice-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> gaugeGroupChargeLattice58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gauge-group-charge-lattice-58");
+    }
+    /** T1410. anomaly-character-audit-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> anomalyCharacterAudit58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.anomaly-character-audit-58");
+    }
+    /** T1411. s-odd-selector-search-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> sOddSelectorSearch58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.s-odd-selector-search-58");
+    }
+    /** T1413. higgs-orbit-invariants-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> higgsOrbitInvariants58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.higgs-orbit-invariants-58");
+    }
+    /** T1414. b-minus-l-majorana-audit-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> bMinusLMajoranaAudit58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.b-minus-l-majorana-audit-58");
+    }
+    /** T1415. yukawa-flavour-audit-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> yukawaFlavourAudit58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.yukawa-flavour-audit-58");
+    }
+    /** T1417/T1418. bv-p1-sector-58. Input [face, alpha, n, w, subalgebra]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> bvP1Sector58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.bv-p1-sector-58");
+    }
+    /** T1419. equivariant-index-p1-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> equivariantIndexP158(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.equivariant-index-p1-58");
+    }
+    /** T1420. p1-derivation-graph-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> p1DerivationGraph58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-58");
+    }
+    /** T1403/T1404. carrier-scan-58. Input [face, alpha]. (Session 58) */
+    public static IAlgebraFlow<RationalMatrix> carrierScan58(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.carrier-scan-58");
+    }
 }

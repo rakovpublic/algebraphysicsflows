@@ -14,6 +14,7 @@ public final class FiniteKTheoryAlgebra extends ConcreteAlgebra<FiniteBlockK0>{
     public final Algebra<FiniteEvenFredholmCycle> cycles=carrier("FiniteEvenFredholm",FiniteEvenFredholmCycle.class,"Actual finite even scalar Fredholm cycles",a->true);
     public FiniteKTheoryAlgebra(ConcreteMathematics m){
         super(carrier("FiniteBlockK0",FiniteBlockK0.class,"Grothendieck classes over finite complex matrix-block algebras",a->true),m.unit);
+        FiniteKTheorySession58Operations.register(this,m);
         closed("add",true,FiniteBlockK0::add);unary("negate",algebra(),algebra(),false,FiniteBlockK0::negate);
         unary("unit-class",algebra(),algebra(),false,FiniteBlockK0::unitClass);
         unary("coordinates",algebra(),m.finiteVectors.algebra(),false,FiniteBlockK0::rationalCoordinates);

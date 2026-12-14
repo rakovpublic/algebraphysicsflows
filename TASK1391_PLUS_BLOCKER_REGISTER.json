@@ -1,0 +1,78 @@
+{
+ "session": 58,
+ "date": "2026-12-14",
+ "input_head": "45fef8cadcbee7d199d1646d0b445011f0732f0d",
+ "input_tree": "48703c57a035cc727762f37bd7e26d772dcb29d0",
+ "parent": "4c15dc5054fe6a9ca00bcba58edf0eb1b6b1adec",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (bridge re-scoped to CONDITIONAL over the adjoined L_sigma; physical gates not passed); P2-P6 OPEN, independent, unchanged",
+ "ci": "CI_NOT_RUN",
+ "next_task": "T1421",
+ "blockers": [
+  {
+   "id": "B58-1",
+   "previous": "B57-1",
+   "title": "bridge",
+   "status": "CONDITIONAL",
+   "exact_reason": "Removable over the ADJOINED field L_sigma = Q(sqrt(-gamma_sigma)) only, and only with the supplied colour identification psi (structure constants differ).",
+   "graph_node": 2,
+   "next": "a native element of square class -gamma, or a derivation of psi"
+  },
+  {
+   "id": "B58-2",
+   "previous": "B57 S-odd",
+   "title": "hypercharge ray selection",
+   "status": "NO_GO (scoped, equal types)",
+   "exact_reason": "Equal types: all 9 native candidates are S-even. Mixed types: the rays are separated by M, but k is abelian and F_sa has dim 1 (not SM-like).",
+   "graph_node": 41,
+   "next": "a native S-odd datum on equal-type carriers"
+  },
+  {
+   "id": "B58-3",
+   "previous": "B57 B-L",
+   "title": "B-L breaking / Majorana",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "No native B-L-breaking operator.",
+   "graph_node": 42,
+   "next": "new native sector"
+  },
+  {
+   "id": "B58-4",
+   "previous": "B57 generations",
+   "title": "order-3 datum",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "No native order-3 symmetry: the equivariant index is not defined; one family.",
+   "graph_node": 44,
+   "next": "native Z3 (not supplied)"
+  },
+  {
+   "id": "B58-5",
+   "previous": "T1401",
+   "title": "real structure",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "Order zero fails for Jhat and Jhat Gamma when the weak is in the algebra; no KO dimension.",
+   "graph_node": null,
+   "next": "antilinear real structure over L"
+  },
+  {
+   "id": "B58-6",
+   "previous": "B57 4D chirality",
+   "title": "4D chirality",
+   "status": "OPEN",
+   "exact_reason": "Internal chirality only.",
+   "graph_node": null,
+   "next": "P1 geometry"
+  },
+  {
+   "id": "B58-7",
+   "previous": "T1418",
+   "title": "BV all weights",
+   "status": "OPEN",
+   "exact_reason": "Only bounded sectors computed.",
+   "graph_node": null,
+   "next": "finiteness argument"
+  }
+ ]
+}

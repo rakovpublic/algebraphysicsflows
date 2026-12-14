@@ -1,0 +1,418 @@
+{
+ "session": 58,
+ "date": "2026-12-14",
+ "input_head": "45fef8cadcbee7d199d1646d0b445011f0732f0d",
+ "input_tree": "48703c57a035cc727762f37bd7e26d772dcb29d0",
+ "parent": "4c15dc5054fe6a9ca00bcba58edf0eb1b6b1adec",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (bridge re-scoped to CONDITIONAL over the adjoined L_sigma; physical gates not passed); P2-P6 OPEN, independent, unchanged",
+ "ci": "CI_NOT_RUN",
+ "next_task": "T1421",
+ "theme": "Exact scalar extensions, graded Clifford / spectral checks over number fields, representation and invariant theory, CE/DGA and non-Abelian antifield jet BV, equivariant index, P1 integration",
+ "catalogue": "3859 -> 3956 operations, 142 -> 143 builders",
+ "tasks": [
+  {
+   "task": "T1391",
+   "title": "baseline, provenance and exact scalar extensions",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Input 45fef8c (tree 48703c5, parent 4c15dc5; Session57 content arrived via 'upd' commits). ExactScalarExtension: canonical Q(sqrt d) with squarefree d, square classes, field-checked embedding of NumberField(Q) elements; no universal sqrt 3.",
+   "scalar_field_and_domain": "Q and K = Q[x]/(m), m proved irreducible",
+   "implementation": "mathematics.structures.ExactScalarExtension; NumberFieldSession58Operations",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1392",
+   "title": "gap register",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Gap register of the Session57 open nodes mapped to Session58 capabilities (docs/audit/TASK1391_PLUS_GAP_REGISTER.md).",
+   "scalar_field_and_domain": "-",
+   "implementation": "docs",
+   "tests": "-",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1391"
+   ]
+  },
+  {
+   "task": "T1393",
+   "title": "exact matrices over number fields",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "New builder NumberFieldMatrix(K) (142 -> 143): field-checked arithmetic, rank, inverse, kernel, solve, determinant, Weil restriction to Q, intertwiner systems and spanning sets, block assembly.",
+   "scalar_field_and_domain": "K number field, n <= 64",
+   "implementation": "mathematics.analytic.NumberFieldMatrix; algebra.concrete.NumberFieldMatrixAlgebra",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "Weil restriction identities checked in-test",
+   "dependencies": [
+    "T1391"
+   ]
+  },
+  {
+   "task": "T1394",
+   "title": "type-dependent bridge extension L_sigma",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "L_sigma = Q(sqrt(-gamma_sigma)) built from the actual J^2 = gamma 1: Q(sqrt 3) on types 2,3 (gamma = -12, -16/3), Q(sqrt 2) on types 1,4 (gamma = -18, -9/8). The field is ADJOINED, not native (native centre K = Q(sqrt gamma)).",
+   "scalar_field_and_domain": "all admissible (face, alpha); field adjoined",
+   "implementation": "mathematics.topology.Session58P1Integration.nativeBridgeExtension58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "tools/test_task1391_plus_independent.py test_bridge_extension_square_classes",
+   "dependencies": [
+    "T1391",
+    "T1393"
+   ]
+  },
+  {
+   "task": "T1395",
+   "title": "weights and characters",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "RootSystem: dominant conjugates with reducing-word length, weight multiplicities (Freudenthal + Weyl invariance), character products, congruence classes in P/Q.",
+   "scalar_field_and_domain": "simple root systems",
+   "implementation": "mathematics.structures.RootSystem; RootSystemSession58Operations",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "Weyl dimension formula cross-check in-test",
+   "dependencies": []
+  },
+  {
+   "task": "T1396",
+   "title": "bridge over L_sigma",
+   "status": "CONDITIONAL",
+   "statement": "Over Q the bridge stays NO_GO. Over L the rescaled Jhat = J/sqrt(-gamma) has Jhat^2 = -1, commutes with colour, Gamma, D0, weak and k and is h-skew. An L-linear bridge preserving the Casimirs exists (80-dimensional solution space, invertible witness), but the colour structure constants differ, so the identification psi must be supplied.",
+   "scalar_field_and_domain": "face 5 / 16 at alpha = 3/4 in tests; field L adjoined; psi supplied",
+   "implementation": "mathematics.topology.Session58P1Integration.nativeBridgeExtension58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1394"
+   ]
+  },
+  {
+   "task": "T1397",
+   "title": "re-scoping of bridge descendants",
+   "status": "CONDITIONAL",
+   "statement": "Graph node 2 moves NO_GO -> CONDITIONAL with the two new SUPPLIED premises (node 37 L_sigma, node 38 psi); every descendant carries these premises.",
+   "scalar_field_and_domain": "P1 graph",
+   "implementation": "mathematics.topology.Session58P1Integration.p1DerivationGraph58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1396"
+   ]
+  },
+  {
+   "task": "T1398",
+   "title": "graded Clifford modules",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Graded Clifford module checks over K; on the carrier (D0, H1, H2, H3) generate a 32-dimensional Clifford module with 16-dimensional commutant (not the regular module).",
+   "scalar_field_and_domain": "K number field",
+   "implementation": "mathematics.analytic.NumberFieldSpectralCertificate.clifford",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java; groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1393"
+   ]
+  },
+  {
+   "task": "T1399",
+   "title": "finite spectral triples over number fields",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Even finite spectral triple certificates (self-adjointness w.r.t. supplied form, grading, first order) over K.",
+   "scalar_field_and_domain": "K",
+   "implementation": "NumberFieldSpectralCertificate.triple",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1393"
+   ]
+  },
+  {
+   "task": "T1400",
+   "title": "adjoints and conjugation by antilinear J over K",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Adjoint w.r.t. a supplied Hermitian form and conjugation by J = U o (Galois conjugation).",
+   "scalar_field_and_domain": "K with a quadratic automorphism",
+   "implementation": "NumberFieldSpectralCertificate.adjoint/conjugateByJ",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1393"
+   ]
+  },
+  {
+   "task": "T1401",
+   "title": "real structure on the P1 triple",
+   "status": "NO_GO",
+   "statement": "Scoped: neither Jhat nor Jhat Gamma is a real structure: the order-zero condition fails (6 failures) when the weak generators are in the algebra, so no KO dimension is defined.",
+   "scalar_field_and_domain": "face 5 / 4 / 16, alpha = 3/4; linear Jhat",
+   "implementation": "mathematics.topology.Session58P1Integration.gradedRealSpectralP1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1396",
+    "T1400"
+   ]
+  },
+  {
+   "task": "T1402",
+   "title": "graded real spectral checks on P1",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Even triple over L on the equal-type carriers (D0 h-self-adjoint, Gamma grading). On mixed carriers D0 is NOT h-self-adjoint. Chirality is internal only: 4D chirality is not established.",
+   "scalar_field_and_domain": "faces 5, 16 (equal), 4 (mixed)",
+   "implementation": "mathematics.topology.Session58P1Integration.gradedRealSpectralP1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1398",
+    "T1399"
+   ]
+  },
+  {
+   "task": "T1403",
+   "title": "commutant chain on the domain",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Comm(C) > Comm(C,J) > Comm(C,J,Gamma) > Comm(C,J,Gamma,D0) = 96 > 64 > 32 > 16 on all 216 dumped admissible carriers; k = su(2)^2 + u(1)^2 (dim 8) on equal types, u(1)^4 on mixed (2|3).",
+   "scalar_field_and_domain": "216 carriers (the Session57 admissible list)",
+   "implementation": "mathematics.topology.Session58P1Integration.carrierScan58 + tools/session58/java/S58Scan.java",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "tools/session58/s58_domain_scan.py (216 carriers, fractions)",
+   "dependencies": [
+    "T1405"
+   ]
+  },
+  {
+   "task": "T1404",
+   "title": "cause of the rank jump",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "M = h^-1 D0^T h D0 (the h-adjoint defect of D0) has minimal polynomial dividing (x-1)(x-rho)(x-1/rho), rho = gamma_s/gamma_t. Equal types: M = 1, D0 h-self-adjoint, k dim 8. Mixed 2|3: rho = 9/4 at every alpha; only e1 commutes with M. An explicit candidate is h-skew iff it commutes with M, and k = span of the h-skew candidates, so k = u(1)^4.",
+   "scalar_field_and_domain": "216 carriers",
+   "implementation": "mathematics.topology.Session58P1Integration.rankJumpClassification58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "tools/test_task1391_plus_independent.py test_rank_jump_and_ray_separation_on_dumps; s58_domain_scan.py",
+   "dependencies": [
+    "T1403"
+   ]
+  },
+  {
+   "task": "T1405",
+   "title": "representations, intertwiners, isotypes",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "MatrixLieAlgebra: representation checks, intertwiner spaces, isotypic decomposition (trivial isotype fix), invariant forms, associative envelope, commutant centre via Dieudonne semisimplicity + double commutant for large commutants.",
+   "scalar_field_and_domain": "MatrixLie(Q)",
+   "implementation": "MatrixLieAlgebra; MatrixLieRepresentationSession58Operations",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1406",
+   "title": "weak algebra over the domain",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Equal types: the weak algebra is 3-dimensional, compact, faithful, with two isotypes (16 trivial, 16 doublet), and the orbit identity holds with K in k. Mixed types: K is not in k, so the Session57 uniqueness theorem does NOT extend (scope).",
+   "scalar_field_and_domain": "faces 5, 16 / 4 at alpha = 3/4",
+   "implementation": "mathematics.topology.Session58P1Integration.weakDomainAudit58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1404",
+    "T1405"
+   ]
+  },
+  {
+   "task": "T1407",
+   "title": "gauge algebra and charge lattice",
+   "status": "CONDITIONAL",
+   "statement": "g_A = colour + weak + span(T3R, B-L): dim 13, compact, derived 11. Block charges of (T3R, B-L) on the six isotypic blocks are derived; the lattice depends on choosing a hypercharge ray (conditional).",
+   "scalar_field_and_domain": "face 5 / 4 / 16",
+   "implementation": "mathematics.topology.Session58P1Integration.gaugeGroupChargeLattice58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1405",
+    "T1406"
+   ]
+  },
+  {
+   "task": "T1408",
+   "title": "weight lattice and character algebra",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Congruence classes, characters and products for the colour/weak factors.",
+   "scalar_field_and_domain": "simple root systems",
+   "implementation": "RootSystem",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1395"
+   ]
+  },
+  {
+   "task": "T1409",
+   "title": "global quotient",
+   "status": "CONDITIONAL",
+   "statement": "The kernel of the torus action on the carrier has order 6, both for T^2 and for each right-neutral ray: the global form (SU(3)xSU(2)xU(1))/Z6 holds for the ray once chosen.",
+   "scalar_field_and_domain": "face 5",
+   "implementation": "mathematics.topology.Session58P1Integration.gaugeGroupChargeLattice58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1407"
+   ]
+  },
+  {
+   "task": "T1410",
+   "title": "anomalies from characters",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "All 1183 anomaly components on g_A from block characters agree with the operator-tensor computation (all vanish); gravitational anomaly vanishes; Witten parity even.",
+   "scalar_field_and_domain": "face 5 / 4 / 16",
+   "implementation": "mathematics.topology.Session58P1Integration.anomalyCharacterAudit58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1407",
+    "T1408"
+   ]
+  },
+  {
+   "task": "T1411",
+   "title": "native S-odd selector search",
+   "status": "NO_GO",
+   "statement": "Scoped to equal-type carriers: 9 new candidates (M, colour Casimir, weak Casimir, k, isotype projectors, J P, F_sa, Gamma, S-average of D0, and h by congruence S^T h S) are all S-even, so no native S-odd datum. Mixed carriers: S is not an h-isometry and does not commute with M; M acts as 9/4 on Ps pi_3 and 1 on Ps pi_4, so the rays are natively inequivalent there (F58-1). These carriers have abelian k and dim F_sa = 1, so this is not a hypercharge selection.",
+   "scalar_field_and_domain": "faces 5 / 4 / 16 + 216-carrier scan",
+   "implementation": "mathematics.topology.Session58P1Integration.sOddSelectorSearch58, carrierScan58 row 4",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "tools/test_task1391_plus_independent.py",
+   "dependencies": [
+    "T1404",
+    "T1410"
+   ]
+  },
+  {
+   "task": "T1412",
+   "title": "continuous invariant theory",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "PolynomialLieInvariants: exact Lie actions on Sym^d(V*), invariants by degree, products of invariants, orbit/stabiliser dimensions.",
+   "scalar_field_and_domain": "MatrixLie(Q)",
+   "implementation": "mathematics.representation.PolynomialLieInvariants",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1405"
+   ]
+  },
+  {
+   "task": "T1413",
+   "title": "Higgs orbit by invariant theory",
+   "status": "CONDITIONAL",
+   "statement": "g = span(e1,e2,e3,T3R) on F_sa (dim 4, Clifford, q = diag(1,12,1,12) on face 5): Hilbert function of invariants 1,0,1,0,1 (degrees 0-4) generated by q; the orbit of D0 has dimension 3 = dim of the q-sphere (one orbit), stabiliser u(1) = span(e1 + T3R); B-L acts trivially (extra unbroken U(1)_{B-L}). Physical potential truncated, hence CONDITIONAL. Mixed carriers: dim F_sa = 1 (no doublet).",
+   "scalar_field_and_domain": "face 5 / 16 (face 4 degenerate)",
+   "implementation": "mathematics.topology.Session58P1Integration.higgsOrbitInvariants58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1412"
+   ]
+  },
+  {
+   "task": "T1414",
+   "title": "B-L and Majorana",
+   "status": "NO_GO",
+   "statement": "Scoped: among h-self-adjoint operators commuting with colour and weak (dim 16), 6 anticommute with J (change B-L); all are Gamma-even and supported on the singlet isotype (Majorana-type), so B-L breaking is ALLOWED by the symmetries, but F_sa has no J-anticommuting part and no native datum selects such a term.",
+   "scalar_field_and_domain": "face 5 / 4 / 16",
+   "implementation": "mathematics.topology.Session58P1Integration.bMinusLMajoranaAudit58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1407"
+   ]
+  },
+  {
+   "task": "T1415",
+   "title": "Yukawa and flavour",
+   "status": "NO_GO",
+   "statement": "Scoped: Dirac-type couplings compatible with colour and J form a 16-dim space, of which none commutes with the weak (Y_w = 0: Yukawas need the Higgs); D0^2 is scalar (degenerate masses); n_f = 1, so 0 CP phases and 0 mixing angles.",
+   "scalar_field_and_domain": "face 5",
+   "implementation": "mathematics.topology.Session58P1Integration.yukawaFlavourAudit58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1413"
+   ]
+  },
+  {
+   "task": "T1416",
+   "title": "DGA / Chevalley-Eilenberg",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "ExactGradedComplex: sparse exact differentials, d^2 = 0 checks, Betti numbers, explicit cocycle representatives; CE complexes of matrix Lie algebras.",
+   "scalar_field_and_domain": "Q",
+   "implementation": "mathematics.representation.ExactGradedComplex",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "tools/test_task1391_plus_independent.py test_ce_betti_su2_and_kunneth",
+   "dependencies": []
+  },
+  {
+   "task": "T1417",
+   "title": "non-Abelian antifield jet BV",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "LocalBRSTCohomology antifield mode: s_BV derived from the master action with invariant metric k_ab; (S,S) = 0 checked through Euler-Lagrange derivatives; H^{1,n}_w(s|d) per sector.",
+   "scalar_field_and_domain": "n <= 4, bounded jets",
+   "implementation": "LocalBRSTCohomology; LocalBRSTSession58Operations",
+   "tests": "groupimp/src/test/java/mathematics/Session58CapabilityExactTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1416"
+   ]
+  },
+  {
+   "task": "T1418",
+   "title": "BV sectors of the P1 gauge algebra",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "H^{1,n}_0: n=2: u(1)_BL 1, weak 1, colour 1, plane 3, full g_A 5 (additive); n=4: u(1)_BL 3, plane 22, weak 0; n=2 w=2 plane 0. CE Betti numbers of g_A (dim 13) = [1,2,1,2,4,3,3,3,3,4,2,1,2,1], equal to the Kunneth product. All-weight cohomology OPEN.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4, bounded jet sectors",
+   "implementation": "mathematics.topology.Session58P1Integration.bvP1Sector58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "tools/test_task1391_plus_independent.py (Kunneth)",
+   "dependencies": [
+    "T1417",
+    "T1407"
+   ]
+  },
+  {
+   "task": "T1419",
+   "title": "equivariant index",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "General equivariant chiral index certificate implemented. On the carrier D0 is invertible (16|16, index 0); the native involutions commuting with D0 and Gamma generate a Klein 4-group (no element of order 3), all index characters equal the supertraces (0). Generation counting needs an order-3 datum, which is absent natively and may not be supplied.",
+   "scalar_field_and_domain": "face 5",
+   "implementation": "EquivariantFiniteIndex; mathematics.topology.Session58P1Integration.equivariantIndexP158",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1402"
+   ]
+  },
+  {
+   "task": "T1420",
+   "title": "P1 derivation graph 58",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "45 nodes / 82 edges, acyclic. Derived 14, conditional 15, supplied 2, NO_GO 8, blocked 6. Cut 6, 29 unresolved ancestors of the 4D action. Largest non-derived descendant set: node 37 (L_sigma supplied, 27). SM NOT_DERIVED.",
+   "scalar_field_and_domain": "P1",
+   "implementation": "mathematics.topology.Session58P1Integration.p1DerivationGraph58",
+   "tests": "groupimp/src/test/java/mathematics/topology/Task1391PlusSession58Test.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1397",
+    "T1404",
+    "T1411",
+    "T1418",
+    "T1419"
+   ]
+  }
+ ],
+ "status_counts": {
+  "BLOCKED_WITH_EXACT_REASON": 1,
+  "CONDITIONAL": 5,
+  "NO_GO": 4,
+  "PROVEN_AND_IMPLEMENTED": 17,
+  "PROVEN_COMPUTER_ASSISTED": 3
+ }
+}

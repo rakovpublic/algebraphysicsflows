@@ -174,6 +174,90 @@ public final class MatrixLieAlgebra implements Serializable {
         List<RationalMatrix> gens=combinations(s.nullspace()); if(gens.isEmpty()) throw MathFailure.undefined("The stabilizer is zero");
         return closure(label+"_stab",gens,metric);
     }
+    // ------------------------------------------------------------------ Session 58 (T1405): representations, intertwiners, isotypes, invariant forms
+    /** Exact check that rho (one m x m matrix per basis element, in basis order) satisfies [rho_a, rho_b] = sum_c f_ab^c rho_c. */
+    public boolean isRepresentation(List<RationalMatrix> rho) {
+        int d=dimension(); if(rho.size()!=d) return false; int m=rho.get(0).rows(); for(RationalMatrix r:rho) if(r.rows()!=m||r.columns()!=m) return false;
+        Rational[][][] f=structureConstants();
+        for(int a=0;a<d;a++) for(int b=0;b<a;b++) { RationalMatrix lhs=bracket(rho.get(a),rho.get(b)), rhs=NonAssociativeBimodule.zero(m); for(int c=0;c<d;c++) if(f[a][b][c].signum()!=0) rhs=rhs.add(rho.get(c).scale(f[a][b][c])); if(!lhs.equals(rhs)) return false; }
+        return true;
+    }
+    private void requireRep(List<RationalMatrix> rho) { if(!isRepresentation(rho)) throw MathFailure.invalid("The supplied matrices violate the bracket relations of "+label+" (or have the wrong count "+rho.size()+" != "+dimension()+")"); }
+    /** Basis of Hom_L(V, W) = { X (m x n) : X X_a = rho_a X }, for a representation rho of L on W = Q^m given in the basis order of L. */
+    public List<RationalMatrix> intertwiners(List<RationalMatrix> rho) {
+        requireRep(rho); int m=rho.get(0).rows(); SparseRationalSystem s=new SparseRationalSystem(m*n);
+        for(int a=0;a<dimension();a++) { RationalMatrix x=basis.get(a), y=rho.get(a);
+            for(int i=0;i<m;i++) for(int j=0;j<n;j++) { Map<Integer,Rational> eq=new HashMap<>(); for(int k=0;k<n;k++) if(x.get(k,j).signum()!=0) eq.merge(i*n+k,x.get(k,j),Rational::add); for(int k=0;k<m;k++) if(y.get(i,k).signum()!=0) eq.merge(k*n+j,y.get(i,k).negate(),Rational::add); eq.values().removeIf(q->q.signum()==0); if(!eq.isEmpty()) s.add(eq); } }
+        List<RationalMatrix> out=new ArrayList<>(); for(RationalVector v:s.nullspace()) out.add(Echelon.unflatten(SparseAlgebra.toArray(v),m,n)); return out;
+    }
+    /** Basis of invariant bilinear forms B (X^T B + B X = 0 for all X); symmetricOnly restricts to B = B^T. */
+    public List<RationalMatrix> invariantBilinearForms(boolean symmetricOnly) {
+        SparseRationalSystem s=new SparseRationalSystem(n*n);
+        for(RationalMatrix x:basis) for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Map<Integer,Rational> eq=new HashMap<>(); for(int k=0;k<n;k++) { if(x.get(k,i).signum()!=0) eq.merge(k*n+j,x.get(k,i),Rational::add); if(x.get(k,j).signum()!=0) eq.merge(i*n+k,x.get(k,j),Rational::add); } eq.values().removeIf(q->q.signum()==0); if(!eq.isEmpty()) s.add(eq); }
+        if(symmetricOnly) for(int i=0;i<n;i++) for(int j=0;j<i;j++) { Map<Integer,Rational> eq=new HashMap<>(); eq.put(i*n+j,Rational.ONE); eq.put(j*n+i,Rational.of(-1)); s.add(eq); }
+        List<RationalMatrix> out=new ArrayList<>(); for(RationalVector v:s.nullspace()) out.add(Echelon.unflatten(SparseAlgebra.toArray(v),n,n)); return out;
+    }
+    /** True iff the column span of c is L-invariant. */
+    public boolean isInvariantSubspace(RationalMatrix c) {
+        if(c.rows()!=n) throw MathFailure.invalid("Subspace basis must have "+n+" rows"); Echelon e=new Echelon(n); for(int j=0;j<c.columns();j++) e.add(SparseAlgebra.toArray(c.column(j)));
+        for(RationalMatrix x:basis) for(int j=0;j<c.columns();j++) if(e.coordinates(Echelon.apply(x,SparseAlgebra.toArray(c.column(j))))==null) return false; return true;
+    }
+    /** Restriction of L to an invariant subspace (columns of c, independent): matrices Y_a with X_a C = C Y_a. */
+    public List<RationalMatrix> restrictTo(RationalMatrix c) {
+        if(!isInvariantSubspace(c)) throw MathFailure.undefined("Subspace is not invariant"); RationalMatrix ct=c.transpose(), left=ct.multiply(c).inverse().multiply(ct);
+        List<RationalMatrix> out=new ArrayList<>(); for(RationalMatrix x:basis) out.add(left.multiply(x).multiply(c)); return out;
+    }
+    /** Basis of the associative envelope A = Q[1, X_a] of L acting on V (closure under left multiplication by the generators). */
+    public List<RationalMatrix> associativeEnvelope() {
+        Echelon e=new Echelon(n*n); List<RationalMatrix> out=new ArrayList<>(); RationalMatrix id=RationalMatrix.identity(n); e.add(Echelon.flatten(id)); out.add(id);
+        for(int i=0;i<out.size();i++) for(RationalMatrix x:basis) { RationalMatrix y=x.multiply(out.get(i)); if(e.add(Echelon.flatten(y))) { out.add(y); if(out.size()>n*n) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Envelope overflow"); } }
+        return out;
+    }
+    /**
+     * Basis of the centre of the commutant algebra End_L(V). Small commutants (dim <= 64): solved directly. Otherwise via the associative envelope A:
+     * the trace form (x, y) -> Tr(xy) on A is tested for nondegeneracy (Dieudonne: its radical is the Jacobson radical of A in characteristic 0); when A is
+     * semisimple the double commutant theorem gives Z(End_L V) = Z(A) = {a in A : [a, X_b] = 0 for all b}; a degenerate trace form is reported as UNDEFINED.
+     */
+    public List<RationalMatrix> commutantCentre() {
+        List<RationalMatrix> e=moduleCommutant(); int k=e.size();
+        if(k<=64) { SparseRationalSystem s=new SparseRationalSystem(k);
+            for(RationalMatrix y:e) { List<RationalMatrix> br=new ArrayList<>(); for(RationalMatrix x:e) br.add(bracket(x,y)); for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Map<Integer,Rational> eq=new HashMap<>(); for(int a=0;a<k;a++) if(br.get(a).get(i,j).signum()!=0) eq.put(a,br.get(a).get(i,j)); if(!eq.isEmpty()) s.add(eq); } }
+            List<RationalMatrix> out=new ArrayList<>(); for(RationalVector v:s.nullspace()) { RationalMatrix z=NonAssociativeBimodule.zero(n); for(int a=0;a<k;a++) if(v.get(a).signum()!=0) z=z.add(e.get(a).scale(v.get(a))); out.add(z); } return out; }
+        List<RationalMatrix> A=associativeEnvelope(); int m=A.size(); Rational[][] tf=new Rational[m][m]; for(int i=0;i<m;i++) for(int j=0;j<m;j++) tf[i][j]=A.get(i).multiply(A.get(j)).trace();
+        if(new RationalMatrix(tf).rank()!=m) throw MathFailure.undefined("Associative envelope is not semisimple (degenerate trace form): V is not completely reducible");
+        SparseRationalSystem s=new SparseRationalSystem(m);
+        for(RationalMatrix x:basis) { List<RationalMatrix> br=new ArrayList<>(); for(RationalMatrix y:A) br.add(bracket(y,x)); for(int i=0;i<n;i++) for(int j=0;j<n;j++) { Map<Integer,Rational> eq=new HashMap<>(); for(int a=0;a<m;a++) if(br.get(a).get(i,j).signum()!=0) eq.put(a,br.get(a).get(i,j)); if(!eq.isEmpty()) s.add(eq); } }
+        List<RationalMatrix> out=new ArrayList<>(); for(RationalVector v:s.nullspace()) { RationalMatrix z=NonAssociativeBimodule.zero(n); for(int a=0;a<m;a++) if(v.get(a).signum()!=0) z=z.add(A.get(a).scale(v.get(a))); out.add(z); }
+        return out;
+    }
+    /**
+     * Rational isotypic decomposition V = (+)_i ker p_i(z), z a primitive element of the centre Z of End_L(V) (deterministic search; the factors p_i of the
+     * squarefree minimal polynomial of z are exact rational factors). Rows: [dim V_i, deg p_i (= degree over Q of the centre field of End_L(V_i)),
+     * dim_Q End_L(V_i), dim End_L(V_i) / deg p_i (= (multiplicity * Schur index)^2), flag(V_i invariant), coefficients of p_i (c_0, c_1, ... up to 3)].
+     * Throws if the centre is not reduced (V not completely reducible) or no primitive element is found.
+     */
+    public List<Rational[]> isotypicDecomposition() {
+        List<RationalMatrix> z=commutantCentre(); int k=z.size(); RationalMatrix gen=null; Polynomial mu=null;
+        for(int t=0;t<64&&gen==null;t++) { RationalMatrix c=NonAssociativeBimodule.zero(n); for(int a=0;a<k;a++) c=c.add(z.get(a).scale(Rational.of(1+((long)(a+1)*(t+3)*(a+t+1))%(7+t)))); Polynomial p=minimalPolynomialOf(c); if(p.degree()==k) { gen=c; mu=p; } }
+        if(gen==null) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"No primitive element of the commutant centre found in the deterministic search");
+        List<Polynomial> f=PolynomialFactorization.factor(mu); if(new HashSet<>(f).size()!=f.size()) throw MathFailure.undefined("Commutant centre is not reduced: V is not completely reducible");
+        List<Rational[]> out=new ArrayList<>(); int total=0;
+        for(Polynomial p:f) { List<RationalVector> ker=evaluate(gen,p).nullspace(); int dv=ker.size(); total+=dv; Rational[][] cols=new Rational[n][dv]; for(int j=0;j<dv;j++) for(int i=0;i<n;i++) cols[i][j]=ker.get(j).get(i); RationalMatrix c=new RationalMatrix(cols);
+            boolean inv=isInvariantSubspace(c); List<RationalMatrix> rs=restrictTo(c); boolean triv=true; for(RationalMatrix y:rs) triv&=y.isZero(); int de=triv?dv*dv:closure(label+"_iso",rs,null).moduleCommutant().size();
+            Rational[] row=new Rational[9]; Arrays.fill(row,Rational.ZERO); row[0]=Rational.of(dv); row[1]=Rational.of(p.degree()); row[2]=Rational.of(de); row[3]=Rational.of(de).divide(Rational.of(p.degree())); row[4]=inv?Rational.ONE:Rational.ZERO; for(int i=0;i<=Math.min(3,p.degree());i++) row[5+i]=p.coefficient(i); out.add(row); }
+        if(total!=n) throw new MathFailure(MathFailure.Kind.IMPLEMENTATION_FAILURE,"Isotypic components do not add up to V"); return out;
+    }
+    /**
+     * Equivalence certificate V ~ W for a representation rho on W. Row: [n, m, dim End_L(V), dim Hom_L(V,W), dim End_L(W), flag(Schur-count criterion: all three
+     * equal and n = m), flag(explicit invertible intertwiner found: an exact proof of equivalence), flag(V metric-compact certified)].
+     */
+    public Rational[] equivalenceCertificate(List<RationalMatrix> rho) {
+        List<RationalMatrix> hom=intertwiners(rho); int m=rho.get(0).rows(); int ev=moduleCommutant().size();
+        MatrixLieAlgebra w=closure(label+"_W",rho,null); int ew=w.moduleCommutant().size(); // End_L(W) = commutant of the image (rho is surjective onto its closure)
+        boolean witness=false; if(n==m&&!hom.isEmpty()) for(int t=0;t<16&&!witness;t++) { RationalMatrix x=NonAssociativeBimodule.zero(n); for(int a=0;a<hom.size();a++) x=x.add(hom.get(a).scale(Rational.of(1+((long)(a+2)*(t+5))%(11+t)))); witness=x.determinant().signum()!=0; }
+        boolean cnt=n==m&&ev==hom.size()&&ew==hom.size();
+        return new Rational[]{Rational.of(n),Rational.of(m),Rational.of(ev),Rational.of(hom.size()),Rational.of(ew),cnt?Rational.ONE:Rational.ZERO,witness?Rational.ONE:Rational.ZERO,(hasMetric()&&compactCertificate())?Rational.ONE:Rational.ZERO};
+    }
     @Override public String toString() { return "MatrixLie("+label+", dim "+dimension()+" on Q^"+n+")"; }
     @Override public boolean equals(Object o) { return o instanceof MatrixLieAlgebra&&((MatrixLieAlgebra)o).basis.equals(basis)&&Objects.equals(((MatrixLieAlgebra)o).metric,metric); }
     @Override public int hashCode() { return basis.hashCode(); }

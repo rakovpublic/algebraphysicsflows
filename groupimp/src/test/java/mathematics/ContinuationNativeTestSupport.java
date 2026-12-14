@@ -28,7 +28,7 @@ public final class ContinuationNativeTestSupport {
             if(owner==m.sweedler){if(n.equals("from-coordinates"))a=v(1,0,0,0);if(n.equals("q-binomial"))b=v(2,1);}
             if(owner==m.lieHigher){if(n.equals("strict-endomorphism"))b=RationalMatrix.identity(1);if(n.equals("maurer-cartan-residual")||n.equals("twist")||n.equals("unary-action"))b=v(0);}
             if(owner==m.canonicalBRST){if(n.equals("from-constraints")){a=new PolynomialMap(MultivariatePolynomial.variable(2,1));b=new RationalTensor(new int[]{1,1,1},q(0));}if(n.startsWith("cohomology-"))b=v(0,1);if(n.equals("with-coordinates"))b=CanonicalBRSTState.translation().coordinates();}
-            if(owner==m.finiteKTheory){if(n.equals("from-blocks-coordinates")){a=v(1);b=v(1);}if(n.equals("Morita-to-blocks"))b=v(1);if(n.equals("star-map-from-blocks")||n.equals("KK-from-blocks"))b=matrix(new long[][]{{1,1}});}
+            if(owner==m.finiteKTheory){if(n.equals("chiral-index-certificate"))a=matrix(new long[][]{{0,1},{1,0},{1,0},{0,-1},{1,0},{0,1}});if(n.equals("from-blocks-coordinates")){a=v(1);b=v(1);}if(n.equals("Morita-to-blocks"))b=v(1);if(n.equals("star-map-from-blocks")||n.equals("KK-from-blocks"))b=matrix(new long[][]{{1,1}});}
             if(owner==m.splitSpinors){if(n.equals("vacuum"))a=BigInteger.ONE;if(n.equals("spin-connection-coefficient"))b=matrix(new long[][]{{0,1},{1,0}});}
             if(owner==m.quantumSl2){if(n.equals("from-parameter-coordinates"))b=v(1,1,0);if(n.equals("with-coordinates"))b=v(1,0);if(n.equals("quantum-trace"))b=RationalMatrix.identity(2);if(n.equals("verify-Yang-Baxter"))b=v(1,1);}
             if(owner==m.complexOperators){

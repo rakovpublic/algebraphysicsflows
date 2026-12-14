@@ -20,7 +20,7 @@ public final class AdvancedNativeTestSupport {
     public static RationalVector v(long... a) { Rational[] c=new Rational[a.length]; for(int i=0;i<a.length;i++) c[i]=q(a[i]); return new RationalVector(c); }
     public static RationalMatrix matrix(long[][] a) { Rational[][] c=new Rational[a.length][]; for(int i=0;i<a.length;i++) { c[i]=new Rational[a[i].length]; for(int j=0;j<a[i].length;j++) c[i][j]=q(a[i][j]); } return new RationalMatrix(c); }
     public static RationalTensor ones(int... shape) { int n=1; for(int d:shape) n*=d; Rational[] c=new Rational[n]; Arrays.fill(c,Rational.ONE); return new RationalTensor(shape,c); }
-    public static boolean owns(ConcreteAlgebra<?> a) { return ContinuationNativeTestSupport.owns(a)||Campaign32NativeTestSupport.owns(a)||Campaign33NativeTestSupport.owns(a)||Campaign34NativeTestSupport.owns(a)||a instanceof RationalCliffordAlgebra||a instanceof FiniteGroupHopfAlgebra||a instanceof ExteriorDifferentialAlgebra||a instanceof RationalOperatorAlgebra||a instanceof TruncatedMoyalAlgebra||a instanceof RationalQuadraticField||a instanceof FiniteHochschildAlgebra||a instanceof PolynomialBVAlgebra||a instanceof PointedBraidedAlgebra||a instanceof BoundedAInfinityAlgebra||a instanceof TruncatedHeisenbergAlgebra||a instanceof RationalSuperMatrixAlgebra; }
+    public static boolean owns(ConcreteAlgebra<?> a) { return Session58NativeTestSupport.owns(a)||ContinuationNativeTestSupport.owns(a)||Campaign32NativeTestSupport.owns(a)||Campaign33NativeTestSupport.owns(a)||Campaign34NativeTestSupport.owns(a)||a instanceof RationalCliffordAlgebra||a instanceof FiniteGroupHopfAlgebra||a instanceof ExteriorDifferentialAlgebra||a instanceof RationalOperatorAlgebra||a instanceof TruncatedMoyalAlgebra||a instanceof RationalQuadraticField||a instanceof FiniteHochschildAlgebra||a instanceof PolynomialBVAlgebra||a instanceof PointedBraidedAlgebra||a instanceof BoundedAInfinityAlgebra||a instanceof TruncatedHeisenbergAlgebra||a instanceof RationalSuperMatrixAlgebra; }
     @SuppressWarnings({"rawtypes","unchecked"})
     public static Object run(ConcreteMathematics m,ConcreteAlgebra<?> owner,String name,Object first,Object second) {
         OperationRegistration e=owner.operations().get(name); assertNotNull(name,e);
@@ -50,6 +50,7 @@ public final class AdvancedNativeTestSupport {
         Rational[] a=new Rational[n]; Arrays.fill(a,Rational.ZERO); a[0]=Rational.ONE; return new FiniteGroupHopf(table,false,new RationalVector(a));
     }
     public static void exerciseBuilder(ConcreteMathematics m,ConcreteAlgebra<?> owner) {
+        if(Session58NativeTestSupport.owns(owner)) { Session58NativeTestSupport.exerciseBuilder(m,owner); return; }
         if(ContinuationNativeTestSupport.owns(owner)) { ContinuationNativeTestSupport.exerciseBuilder(m,owner); return; }
         if(Campaign32NativeTestSupport.owns(owner)) { Campaign32NativeTestSupport.exerciseBuilder(m,owner); return; }
         if(Campaign33NativeTestSupport.owns(owner)) { Campaign33NativeTestSupport.exerciseBuilder(m,owner); return; }
