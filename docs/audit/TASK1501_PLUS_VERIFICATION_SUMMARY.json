@@ -1,0 +1,149 @@
+{
+ "session": 61,
+ "date": "2026-12-15",
+ "input_head": "3a3e2aafb634fa3c3f8dfacea933cf8ba7b242db",
+ "input_tree": "55e1bd001006d5c78347d24bc9b8148e0f5b20c9",
+ "parent": "7c3ad6a94ec8b20f42fa58386230a0dca2874d11",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (L derived as the field of the CDT unit normal on the whole admissible domain; every L-realising root breaks U(1)_em; hypercharge rays CONDITIONAL on the Majorana criterion; electroweak stabiliser su(3) + u(1)_em; flux value and families not derived); P3: orbit on which every CFS spectral functional is constant (NO_GO for variational selection, scoped); P6 fold non-unique (BLOCKED); P2/P4/P5: necessary target-degree bounds; P1 colour/J commutant (degrees 4, 4) admits explicit faithful maps for chains 3, 4 and CDT [2,2], obstructed for CDT [3,3,3] and diamonds r >= 2; no fixed finite target for the continuum family",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1551",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "offline",
+  "heap": "-Xmx3g, one JVM at a time"
+ },
+ "maven_compile": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile",
+  "exit_code": 0,
+  "log": "docs/audit/evidence/session61/logs/compile.log"
+ },
+ "maven_targeted": {
+  "log": "docs/audit/evidence/session61/logs/targeted.log",
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session61CriticalDerivationTest -Dsurefire.failIfNoSpecifiedTests=false -DfailIfNoTests=false test",
+  "classes": {
+   "mathematics.topology.Session61CriticalDerivationTest": {
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 459.1
+   }
+  },
+  "build": "SUCCESS",
+  "wall_seconds": 470
+ },
+ "python": {
+  "script": "tools/session61/verify_session61.py",
+  "status": "PASS"
+ },
+ "probes": {
+  "scratch_run_all_ops": "docs/audit/evidence/session61/logs/scratch_run61.log (javac scratch build, one JVM)",
+  "graph61": "docs/audit/evidence/session61/logs/scratch_graph61.log (pre-fix draft had a cycle; see T1504)"
+ },
+ "questions": [
+  {
+   "id": "Q01",
+   "title": "root-direction selection",
+   "status": "NO_GO",
+   "basis": "scoped to spectral functionals of D0 + K(c): tau flat (T1508, T1511)"
+  },
+  {
+   "id": "Q02",
+   "title": "rational descent of the chiral bimodule",
+   "status": "PARTIALLY_PROVEN",
+   "basis": "bimodule, sigma, grading and first order descend (split model, T1513-T1514); the complex structure does not (T1516): L = Q(sqrt 3) is forced by g"
+  },
+  {
+   "id": "Q03",
+   "title": "hypercharge ray",
+   "status": "CONDITIONAL",
+   "basis": "rays T3R +- B-L derived from the Majorana-existence criterion; sign is the S-relabelling (T1517, T1522)"
+  },
+  {
+   "id": "Q04",
+   "title": "Majorana and B-L",
+   "status": "NO_GO",
+   "basis": "scoped: every first-order Majorana block breaks B-L; maximal admissible algebra dim 12 (T1521)"
+  },
+  {
+   "id": "Q05",
+   "title": "CFS selection of P3/P6 maps",
+   "status": "NO_GO",
+   "basis": "P3 orbit with constant CFS functionals (T1527); P6 fold non-unique, BLOCKED (T1528)"
+  },
+  {
+   "id": "Q06",
+   "title": "flux value",
+   "status": "CONDITIONAL",
+   "basis": "finite window 0 < A kappa q^2 < 4/3, Minkowski only at the tuning A kappa q^2 = 1 (T1545)"
+  },
+  {
+   "id": "Q07",
+   "title": "electroweak vacuum",
+   "status": "CONDITIONAL",
+   "basis": "su(3) + u(1)_em with Q_em = W_0 + Y_+, conditional on the ray (T1539)"
+  },
+  {
+   "id": "Q08",
+   "title": "Higgs potential and hierarchy",
+   "status": "NO_GO",
+   "basis": "masses degenerate at the native vacuum; 15 invariants free (T1543, T1544 OPEN)"
+  },
+  {
+   "id": "Q09",
+   "title": "native realisation of L",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "basis": "L = field of the unit normal on the whole admissible domain (T1505, T1519); realisation by a root is NO_GO (breaks U(1)_em, T1512)"
+  },
+  {
+   "id": "Q10",
+   "title": "anomalies as selector",
+   "status": "NO_GO",
+   "basis": "all anomaly traces vanish identically in c (T1525)"
+  },
+  {
+   "id": "Q11",
+   "title": "incidence target degree",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "basis": "necessary bounds + explicit embeddings (T1529-T1532); no fixed finite target for diamonds (T1548, NO_GO)"
+  },
+  {
+   "id": "Q12",
+   "title": "causal-set reduction map (P2/P4/P5)",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "basis": "no reduction map from a causal set to a finite window is constructed (T1533 OPEN)"
+  },
+  {
+   "id": "Q13",
+   "title": "RVM-KK product ansatz",
+   "status": "CONDITIONAL",
+   "basis": "used, not derived (T1538)"
+  },
+  {
+   "id": "Q14",
+   "title": "family index",
+   "status": "NO_GO",
+   "basis": "flux index not family-universal (T1537); generations BLOCKED (T1546)"
+  }
+ ],
+ "not_run": {
+  "maven_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "python_repo_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "session60_regression": "NOT_RUN_RESOURCE_LIMIT (Session60 sources unmodified)",
+  "unit_normal_other_alpha_java": "NOT_RUN_RESOURCE_LIMIT (alphas 3/4, 3/2, 21/104 in Java; 41 alphas per simplex type in Python)",
+  "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+ },
+ "fixture_checks": {
+  "sync_native_catalog --check": 0,
+  "coverage.py --check": 0,
+  "git diff --check": 0
+ },
+ "catalogue": {
+  "operations": 3993,
+  "builders": 143,
+  "before": "3984 / 143"
+ }
+}

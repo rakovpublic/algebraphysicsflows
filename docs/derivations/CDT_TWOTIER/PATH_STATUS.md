@@ -1,5 +1,9 @@
 # Path D — CDT–Two-Tier
 
+## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
+
+P4: necessary target-degree bounds; CDT [3,3,3] (|C| 9) exceeds the rank 8 of the P1 colour/J commutant and the Two-Tier degree-2 target; CDT [2,2] embeds explicitly into the P1 singlet component (colour/J-equivariant). Operation incidence-target-degree-61. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
 
 P4 NO_GO (scoped to left-multiplication representations). The induced causal order of the layered CDT triangulation [3,3,3] has dim N^2 = 5; the Two-Tier left nucleus is A + A u = A x A (A = C (x) H (x) 1 = M_2(Q(i))), so every such representation kills N^2. Operation causal-incidence-obstruction-60 row 1. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.

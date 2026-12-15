@@ -1,5 +1,9 @@
 # Path F — CFS–Two-Tier
 
+## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
+
+P6 BLOCKED: L_u splits Q^128 into E+ and E- (64 each, multiplicity 16), Hom(E+, E-) has dim 512, so the fold intertwiner is not unique; the fold (1 + L_u)/2 is multiplicative on the Pauli image but not CFS-selected. Operation cfs-orbit-selection-61 row 1. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
 
 P6 map PROVEN, boundary map BLOCKED. CFSToTwoTierOperatorMap.pauli(): s_k -> i (x) q_k (x) 1, i -> i; inside the left nucleus, 0 associators, L_phi a representation on Q^128, commutes with u and the octonion units, covariant. The physical boundary / fold map and vacuum selection remain UNRESOLVED. Operation cfs-two-tier-representation-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.

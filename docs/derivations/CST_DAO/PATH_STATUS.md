@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
+
+P2: the degree-2 NO_GO of Session60 is specific to the Dixon target. Necessary target-degree bounds (max degree >= ell, rank >= |C|) are implemented; the diamond r = 2 (|C| 15, ell 5) is obstructed also for the P1 colour/J commutant (degrees 4, 4), and ell grows with r (no fixed finite target). Reduction map BLOCKED. Operation incidence-target-degree-61. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
 
 P2 NO_GO (scoped). CSTToDAO_Coupling.of(C) records the actual incidence algebra; every homomorphism into Comm(colour_D, J_D) (two degree-2 components) kills N^2 (causal diamond r = 2: dim N^2 = 35), so no faithful map exists; maps see only the Hasse diagram. Earlier CST results (incidence/Mobius, order complex, Laguerre, Euler moments) are unchanged: the Session59 phrase 'stub' referred to the coupling class only. Operation causal-incidence-obstruction-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.

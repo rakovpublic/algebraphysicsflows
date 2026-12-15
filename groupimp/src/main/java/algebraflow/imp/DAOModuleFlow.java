@@ -1819,4 +1819,40 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> causalIncidenceObstruction60(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.causal-incidence-obstruction-60");
     }
+    /** T1505/T1519. unit-normal-domain-61. Input [alpha]. (Session 61) */
+    public static IAlgebraFlow<RationalMatrix> unitNormalDomain61(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.unit-normal-domain-61");
+    }
+    /** T1506-T1512. root-moduli-61. Input [face, alpha]. (Session 61) */
+    public static IAlgebraFlow<RationalMatrix> rootModuli61(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.root-moduli-61");
+    }
+    /** T1513-T1516/T1518/T1520. chiral-descent-61. Input [face, alpha]. (Session 61) */
+    public static IAlgebraFlow<RationalMatrix> chiralDescent61(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.chiral-descent-61");
+    }
+    /** T1517/T1521/T1524/T1525/T1542. majorana-hypercharge-61. Input [face, alpha]. (Session 61) */
+    public static IAlgebraFlow<RationalMatrix> majoranaHypercharge61(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.majorana-hypercharge-61");
+    }
+    /** T1522/T1539-T1541/T1543. electroweak-vacuum-61. Input [face, alpha]. (Session 61) */
+    public static IAlgebraFlow<RationalMatrix> electroweakVacuum61(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.electroweak-vacuum-61");
+    }
+    /** T1534-T1537/T1545. flux-index-61. Input [face, alpha, A kappa]. (Session 61) */
+    public static IAlgebraFlow<RationalMatrix> fluxIndex61(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.flux-index-61");
+    }
+    /** T1529-T1532/T1548. incidence-target-degree-61. Input [r, face, alpha]. (Session 61) */
+    public static IAlgebraFlow<RationalMatrix> incidenceTargetDegree61(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.incidence-target-degree-61");
+    }
+    /** T1527/T1528. cfs-orbit-selection-61. Input []. (Session 61) */
+    public static IAlgebraFlow<RationalMatrix> cfsOrbitSelection61(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-orbit-selection-61");
+    }
+    /** T1504/T1549. p1-derivation-graph-61. Input [face, alpha]. (Session 61) */
+    public static IAlgebraFlow<RationalMatrix> p1DerivationGraph61(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-61");
+    }
 }

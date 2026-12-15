@@ -1,6 +1,14 @@
 # SM_DERIVATION_PROGRESS
 
-## Session60 CURRENT — T1451–T1500 on 7c3ad6a, 2026-12-15 (native L, doubled carrier, six paths)
+## Session61 CURRENT — T1501–T1550 on 3a3e2aa, 2026-12-15 (root selection, rational descent, hypercharge rays)
+
+**SM NOT_DERIVED; 0/36; P1 OPEN (68-node acyclic graph). L is the field of the CDT unit normal on the whole admissible domain (D = -det G, class(-g(n,n)) = class(D det G_S): Q(sqrt 2) on types 1/4, Q(sqrt 3) on types 2/3, never Q); every L-realising root breaks U(1)_em, so L is geometric, not a root (node 47 NO_GO). Root modulus tau is spectrally flat but gauge-mass dependent (NO_GO for spectral selection). Rational descent: bimodule/sigma/grading/first order descend; no rational complex structure commutes with g (B-L forces J). Majorana existence selects Y = T3R +- B-L (CONDITIONAL; sign = S-relabelling); Majorana blocks break B-L; anomalies vanish identically. Electroweak stabiliser su(3) + u(1)_em, Q_em = W_0 + Y_+ (CONDITIONAL); masses degenerate (hierarchy NO_GO). B-L flux: n = 2 only, window 0 < A kappa q^2 < 4/3, index |q|/3 vs |q| not family-universal. P1 colour/J commutant degrees (4,4): explicit equivariant maps for chains 3, 4, CDT [2,2]; P3 CFS orbit flat (NO_GO), P6 fold non-unique (BLOCKED).** Catalogue 3993 ops / 143 builders.
+
+**Verification:** one Maven compile (exit 0); one targeted invocation `Session61CriticalDerivationTest`: 9 run / 0 fail / 0 err; Python `tools/session61/verify_session61.py` PASS; `sync_native_catalog --check` 0, `coverage.py --check` 0; `git diff --check` 0. Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+**Next T1551:** non-spectral potential for the root modulus tau, derivation of the Majorana-existence criterion, B-L breaking sector, reduction map for P2/P4/P5, CFS-derived P6 boundary map. Report: `SESSION61_REPORT_T1501_PLUS.md`.
+
+## Session60 (historical) — T1451–T1500 on 7c3ad6a, 2026-12-15 (native L, doubled carrier, six paths)
 
 **SM NOT_DERIVED; 0/36; P1 OPEN (60-node acyclic graph, cut 6, 34 non-derived ancestors of the 4D action, 0 supplied nodes). L = Q(sqrt(-g(n,n))) is the field of the CDT unit normal (J^2 = g(n,n) = e4^2), realised natively by the root family K(n) = I(n) J only after weak SU(2) -> U(1) breaking: node 37 supplied -> CONDITIONAL. Doubled carrier: the chiral bimodule satisfies order zero (Galois-diagonal fails, 60 pairs); first-order Majorana blocks exist only without T3R / B-L and carry B-L. Equal-type S-automorphism on all 20 equal faces (alpha 3/4), mixed faces reverse T3R: no hypercharge selector. One family (End_{g,J}(H) commutative, dim 12). Spectral action fixes 2 moments, 15 Higgs quadratics free. B-L flux quantised (q in 3Z), value free. RVM-KK radion: stable Minkowski needs Lambda_D and flux (product ansatz). Paths: P3/P6 explicit Pauli-presentation maps (not selected); P2/P4/P5 NO_GO (scoped) for faithful incidence maps (radical-square lemma).** Catalogue 3984 ops / 143 builders.
 

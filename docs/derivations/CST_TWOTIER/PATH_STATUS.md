@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
+
+P5: as P2 against the Two-Tier left nucleus (degrees 2, 2): diamonds obstructed; no fixed finite target for the diamond family. Operation incidence-target-degree-61 row 7. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
 
 P5 NO_GO (scoped as P4) for the causal diamond (dim N^2 = 35). CSTTwoTierConstruction remains a supplied encoding. Operation causal-incidence-obstruction-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.

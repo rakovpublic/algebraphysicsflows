@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
+
+P1 OPEN. L = Q(sqrt(-g(n,n))) is derived as the field of the unit normal on the whole admissible domain (Q(sqrt 2) or Q(sqrt 3), never Q); every L-realising root breaks U(1)_em (NO_GO for root realisation); root modulus tau spectrally flat (NO_GO, scoped); no rational complex structure commutes with g; hypercharge rays T3R +- B-L CONDITIONAL on Majorana existence; electroweak stabiliser su(3) + u(1)_em CONDITIONAL. Operations unit-normal-domain-61, root-moduli-61, chiral-descent-61, majorana-hypercharge-61, electroweak-vacuum-61, flux-index-61, p1-derivation-graph-61. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
 
 P1 OPEN. New: geometric coupling CDTToDAO_Coupling.fromSlabFace (face -> Gram -> unit normal -> O_gamma, e4^2 = g(n,n) -> J, colour -> M+ -> bridge X over L); Res_{L/Q}(X) 32 x 32, rank 32, relabelling invariant (240/240). L = field of the unit normal; native root K(n) only after weak breaking (CONDITIONAL). Operations cdt-dao-coupling-60, native-root-stabilizer-60, doubled-*-60, p1-derivation-graph-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.

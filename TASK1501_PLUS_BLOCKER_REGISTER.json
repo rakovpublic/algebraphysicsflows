@@ -1,0 +1,87 @@
+{
+ "session": 61,
+ "date": "2026-12-15",
+ "input_head": "3a3e2aafb634fa3c3f8dfacea933cf8ba7b242db",
+ "input_tree": "55e1bd001006d5c78347d24bc9b8148e0f5b20c9",
+ "parent": "7c3ad6a94ec8b20f42fa58386230a0dca2874d11",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (L derived as the field of the CDT unit normal on the whole admissible domain; every L-realising root breaks U(1)_em; hypercharge rays CONDITIONAL on the Majorana criterion; electroweak stabiliser su(3) + u(1)_em; flux value and families not derived); P3: orbit on which every CFS spectral functional is constant (NO_GO for variational selection, scoped); P6 fold non-unique (BLOCKED); P2/P4/P5: necessary target-degree bounds; P1 colour/J commutant (degrees 4, 4) admits explicit faithful maps for chains 3, 4 and CDT [2,2], obstructed for CDT [3,3,3] and diamonds r >= 2; no fixed finite target for the continuum family",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1551",
+ "blockers": [
+  {
+   "id": "B61-1",
+   "previous": "B60-1",
+   "title": "native L",
+   "status": "PROVEN_COMPUTER_ASSISTED (geometric) / NO_GO (root realisation)",
+   "exact_reason": "L is the field of the unit normal on every admissible face (Q(sqrt 2) or Q(sqrt 3)); no L-realising root preserves U(1)_em.",
+   "graph_node": 37,
+   "next": "none for L; root direction remains a flat modulus"
+  },
+  {
+   "id": "B61-2",
+   "previous": "B60-2",
+   "title": "rational descent",
+   "status": "PARTIALLY_PROVEN",
+   "exact_reason": "Bimodule data descend to Q; the complex structure commuting with g does not (class 3 on all 6 isotypes).",
+   "graph_node": 63,
+   "next": "accept L as the geometric field (done) or drop B-L from g"
+  },
+  {
+   "id": "B61-3",
+   "previous": "B60-3",
+   "title": "hypercharge ray",
+   "status": "CONDITIONAL",
+   "exact_reason": "Rays c = +-1 follow from Majorana existence; criterion itself not derived.",
+   "graph_node": 64,
+   "next": "derive the Majorana-existence requirement"
+  },
+  {
+   "id": "B61-4",
+   "previous": "B60-4",
+   "title": "Majorana / B-L",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "Every first-order Majorana block breaks B-L.",
+   "graph_node": 52,
+   "next": "spontaneous B-L breaking sector"
+  },
+  {
+   "id": "B61-5",
+   "previous": "B60-5",
+   "title": "flux value / generations",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Flux window finite, value free; index not family-universal.",
+   "graph_node": 66,
+   "next": "family mechanism beyond a single U(1) monopole"
+  },
+  {
+   "id": "B61-6",
+   "previous": "B60-6",
+   "title": "P2/P4/P5 maps",
+   "status": "OPEN",
+   "exact_reason": "P1 colour/J commutant (degrees 4, 4) admits small sources; diamonds need unbounded degree.",
+   "graph_node": null,
+   "next": "reduction map to finite windows"
+  },
+  {
+   "id": "B61-7",
+   "previous": "B60-7",
+   "title": "P3/P6 selection",
+   "status": "NO_GO (P3, scoped) / BLOCKED (P6)",
+   "exact_reason": "P3 CFS functionals constant on the orbit; P6 fold non-unique.",
+   "graph_node": null,
+   "next": "non-spectral selection principle"
+  },
+  {
+   "id": "B61-8",
+   "previous": "-",
+   "title": "root modulus tau",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "Spectrally flat; gauge Casimir tau-dependent.",
+   "graph_node": 61,
+   "next": "non-spectral potential for tau"
+  }
+ ]
+}

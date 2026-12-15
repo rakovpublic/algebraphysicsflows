@@ -1,5 +1,9 @@
 # Path C — CFS–DA/O
 
+## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
+
+P3: the Pauli-presentation map lies in an orbit (conjugation by the commutant, complex conjugation; dim 12) on which every CFS spectral functional is constant: NO_GO (scoped) for variational selection inside the orbit. Operation cfs-orbit-selection-61 row 0. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
 
 P3 map PROVEN, selection OPEN. CFSToDAO_Coupling.pauli(): Pauli presentation of the three-point Pauli CFS operator algebra (M_2(Q(i)), dim 8) -> Comm(colour_D, J_D) via derived matrix units, i -> J_D; injective, 0/64 homomorphism failures, covariant; unique up to conjugation (centraliser dim 4) and i -> -J_D; not selected by the CFS action. Earlier CFS minima/caps unchanged. Operation cfs-dao-representation-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.

@@ -1,0 +1,36 @@
+{
+ "session": 61,
+ "date": "2026-12-15",
+ "input_head": "3a3e2aafb634fa3c3f8dfacea933cf8ba7b242db",
+ "input_tree": "55e1bd001006d5c78347d24bc9b8148e0f5b20c9",
+ "parent": "7c3ad6a94ec8b20f42fa58386230a0dca2874d11",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (L derived as the field of the CDT unit normal on the whole admissible domain; every L-realising root breaks U(1)_em; hypercharge rays CONDITIONAL on the Majorana criterion; electroweak stabiliser su(3) + u(1)_em; flux value and families not derived); P3: orbit on which every CFS spectral functional is constant (NO_GO for variational selection, scoped); P6 fold non-unique (BLOCKED); P2/P4/P5: necessary target-degree bounds; P1 colour/J commutant (degrees 4, 4) admits explicit faithful maps for chains 3, 4 and CDT [2,2], obstructed for CDT [3,3,3] and diamonds r >= 2; no fixed finite target for the continuum family",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1551",
+ "falsifications": [
+  {
+   "id": "F61-1",
+   "target": "Session60 B60-1: 'L is realised natively by the root family after weak breaking'",
+   "finding": "Every L-realising root also breaks U(1)_em of the D0 vacuum (Q_em commutes with K(c) only for c || e_0, which realises Q).",
+   "consequence": "Node 47 -> NO_GO; L kept as geometric field (node 37 derived via node 60).",
+   "evidence": "root-moduli-61 row 10"
+  },
+  {
+   "id": "F61-2",
+   "target": "Session60 B60-3: 'no hypercharge ray is selected'",
+   "finding": "The Majorana-existence criterion selects exactly the rays T3R +- B-L (relabelled by S).",
+   "consequence": "Node 35 NO_GO -> CONDITIONAL.",
+   "evidence": "majorana-hypercharge-61 rows 0-4"
+  },
+  {
+   "id": "F61-3",
+   "target": "Session60 B60-6 framing 'degree-2 targets'",
+   "finding": "The P1 colour/J commutant has degree-4 components and receives faithful maps of chains 3, 4 and CDT [2,2]; the degree-2 obstruction is specific to the Dixon/Two-Tier targets.",
+   "consequence": "P2/P4/P5 NO_GO restricted to the degree-2 targets; P1 target OPEN.",
+   "evidence": "incidence-target-degree-61 rows 0-3"
+  }
+ ]
+}

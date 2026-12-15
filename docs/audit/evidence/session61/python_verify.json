@@ -1,0 +1,197 @@
+{
+ "unit_normal": {
+  "alphas": 41,
+  "det_lemma": true,
+  "block_identity": true,
+  "detGS_classes": {
+   "(4,1)": [
+    2
+   ],
+   "(3,2)": [
+    3
+   ],
+   "(2,3)": [
+    3
+   ],
+   "(1,4)": [
+    2
+   ]
+  },
+  "alpha_3_4": {
+   "(4,1)": {
+    "gamma": "-9/8",
+    "D": "9/16",
+    "detGS": "1/2",
+    "D_square": true,
+    "class": 2
+   },
+   "(3,2)": {
+    "gamma": "-16/3",
+    "D": "1",
+    "detGS": "3/4",
+    "D_square": true,
+    "class": 3
+   },
+   "(2,3)": {
+    "gamma": "-12",
+    "D": "1",
+    "detGS": "3/4",
+    "D_square": true,
+    "class": 3
+   },
+   "(1,4)": {
+    "gamma": "-18",
+    "D": "9/16",
+    "detGS": "1/2",
+    "D_square": true,
+    "class": 2
+   }
+  },
+  "admissible_classes": [
+   2,
+   3
+  ]
+ },
+ "roots": {
+  "lines": 289,
+  "roots": 29,
+  "distinct_tau": 7,
+  "tau0": 5,
+  "tau_values": [
+   "0",
+   "108/121",
+   "12/121",
+   "12/25",
+   "3/16",
+   "3/4",
+   "48/49"
+  ],
+  "tau1_absent": true
+ },
+ "flux": {
+  "sign_law": true,
+  "n_with_n_plus_4_eq_3n": [
+   2
+  ],
+  "window_Akappa_1_81": [
+   {
+    "q": 3,
+    "AC": "1/9",
+    "type": "AdS"
+   },
+   {
+    "q": 6,
+    "AC": "4/9",
+    "type": "AdS"
+   },
+   {
+    "q": 9,
+    "AC": "1",
+    "type": "Minkowski"
+   }
+  ],
+  "index_triplet_singlet": [
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "minkowski_AC1": true
+ },
+ "incidence": {
+  "chain3": {
+   "size": 3,
+   "ell": 3,
+   "dimI": 6,
+   "dimN2": 1,
+   "fits_dixon_2_2": false,
+   "fits_P1_4_4": true,
+   "fits_singlet_4": true
+  },
+  "chain4": {
+   "size": 4,
+   "ell": 4,
+   "dimI": 10,
+   "dimN2": 3,
+   "fits_dixon_2_2": false,
+   "fits_P1_4_4": true,
+   "fits_singlet_4": true
+  },
+  "layers22_complete": {
+   "size": 4,
+   "ell": 2,
+   "dimI": 8,
+   "dimN2": 0,
+   "fits_dixon_2_2": true,
+   "fits_P1_4_4": true,
+   "fits_singlet_4": true
+  },
+  "layers222_complete": {
+   "size": 6,
+   "ell": 3,
+   "dimI": 18,
+   "dimN2": 4,
+   "fits_dixon_2_2": false,
+   "fits_P1_4_4": true,
+   "fits_singlet_4": false
+  },
+  "layers333_complete": {
+   "size": 9,
+   "ell": 3,
+   "dimI": 36,
+   "dimN2": 9,
+   "fits_dixon_2_2": false,
+   "fits_P1_4_4": false,
+   "fits_singlet_4": false
+  },
+  "diamond2": {
+   "size": 15,
+   "ell": 5,
+   "dimI": 70,
+   "dimN2": 35,
+   "fits_dixon_2_2": false,
+   "fits_P1_4_4": false,
+   "fits_singlet_4": false
+  },
+  "diamonds": {
+   "1": {
+    "size": 6,
+    "ell": 3,
+    "dimI": 15,
+    "dimN2": 3
+   },
+   "2": {
+    "size": 15,
+    "ell": 5,
+    "dimI": 70,
+    "dimN2": 35
+   },
+   "3": {
+    "size": 28,
+    "ell": 7,
+    "dimI": 210,
+    "dimN2": 140
+   }
+  }
+ },
+ "majorana_rays": [
+  "-1",
+  "1"
+ ],
+ "Yplus_ratios_are_squares_of": [
+  "1",
+  "2/3",
+  "1/2",
+  "1/3",
+  "1/6"
+ ],
+ "status": "PASS"
+}
