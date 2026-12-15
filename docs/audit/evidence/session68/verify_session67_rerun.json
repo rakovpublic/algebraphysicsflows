@@ -1,0 +1,1393 @@
+{
+ "session": 67,
+ "part": "1+2+3",
+ "tasks": "T2121-T2620",
+ "checks": [
+  {
+   "check": "C1 M1(y=z=1,u) = Dhat (I + u^-3 A) Dhat with Dhat = diag(u^n3), A symmetric and u-independent (symbolic, m = 1..3)",
+   "pass": true,
+   "detail": null,
+   "t": 0.5
+  },
+  {
+   "check": "C2 M1 inertia at u = 1 (Fraction LDL): states 2,3,6,13,43 and (2,0,0),(3,0,0),(6,0,0),(12,1,0),(38,5,0)",
+   "pass": true,
+   "detail": {
+    "1": [
+     2,
+     [
+      2,
+      0,
+      0
+     ]
+    ],
+    "2": [
+     3,
+     [
+      3,
+      0,
+      0
+     ]
+    ],
+    "3": [
+     6,
+     [
+      6,
+      0,
+      0
+     ]
+    ],
+    "4": [
+     13,
+     [
+      12,
+      1,
+      0
+     ]
+    ],
+    "5": [
+     43,
+     [
+      38,
+      5,
+      0
+     ]
+    ]
+   },
+   "t": 5.1
+  },
+  {
+   "check": "C3 measure table m = 4: u=1 M0 (9,4,0) M1 (12,1,0) G1 (9,4,0) G4 (9,4,0); u=2 M0/M1/G1 (13,0,0), G4 (9,4,0)",
+   "pass": true,
+   "detail": {
+    "m=1,u=1": {
+     "M0": [
+      1,
+      0,
+      1
+     ],
+     "M1": [
+      2,
+      0,
+      0
+     ],
+     "G1": [
+      1,
+      1,
+      0
+     ],
+     "G4": [
+      1,
+      1,
+      0
+     ]
+    },
+    "m=1,u=2": {
+     "M0": [
+      2,
+      0,
+      0
+     ],
+     "M1": [
+      2,
+      0,
+      0
+     ],
+     "G1": [
+      2,
+      0,
+      0
+     ],
+     "G4": [
+      1,
+      1,
+      0
+     ]
+    },
+    "m=2,u=1": {
+     "M0": [
+      2,
+      1,
+      0
+     ],
+     "M1": [
+      3,
+      0,
+      0
+     ],
+     "G1": [
+      2,
+      1,
+      0
+     ],
+     "G4": [
+      2,
+      1,
+      0
+     ]
+    },
+    "m=2,u=2": {
+     "M0": [
+      3,
+      0,
+      0
+     ],
+     "M1": [
+      3,
+      0,
+      0
+     ],
+     "G1": [
+      3,
+      0,
+      0
+     ],
+     "G4": [
+      2,
+      1,
+      0
+     ]
+    },
+    "m=3,u=1": {
+     "M0": [
+      5,
+      1,
+      0
+     ],
+     "M1": [
+      6,
+      0,
+      0
+     ],
+     "G1": [
+      4,
+      2,
+      0
+     ],
+     "G4": [
+      4,
+      2,
+      0
+     ]
+    },
+    "m=3,u=2": {
+     "M0": [
+      6,
+      0,
+      0
+     ],
+     "M1": [
+      6,
+      0,
+      0
+     ],
+     "G1": [
+      6,
+      0,
+      0
+     ],
+     "G4": [
+      4,
+      2,
+      0
+     ]
+    },
+    "m=4,u=1": {
+     "M0": [
+      9,
+      4,
+      0
+     ],
+     "M1": [
+      12,
+      1,
+      0
+     ],
+     "G1": [
+      9,
+      4,
+      0
+     ],
+     "G4": [
+      9,
+      4,
+      0
+     ]
+    },
+    "m=4,u=2": {
+     "M0": [
+      13,
+      0,
+      0
+     ],
+     "M1": [
+      13,
+      0,
+      0
+     ],
+     "G1": [
+      13,
+      0,
+      0
+     ],
+     "G4": [
+      9,
+      4,
+      0
+     ]
+    }
+   },
+   "t": 9.2
+  },
+  {
+   "check": "C4 M0 at m = 1 is singular (1,0,1), not indefinite, at u = 1",
+   "pass": true,
+   "detail": [
+    1,
+    0,
+    1
+   ],
+   "t": 9.2
+  },
+  {
+   "check": "C5 M1 m = 4, u = 1 inertia (12,1,0) on the 9-point (y,z) grid (y,z enter only by diagonal congruence)",
+   "pass": true,
+   "detail": {
+    "1/8,1/4": [
+     12,
+     1,
+     0
+    ],
+    "1/8,1": [
+     12,
+     1,
+     0
+    ],
+    "1/8,4": [
+     12,
+     1,
+     0
+    ],
+    "1/2,1/4": [
+     12,
+     1,
+     0
+    ],
+    "1/2,1": [
+     12,
+     1,
+     0
+    ],
+    "1/2,4": [
+     12,
+     1,
+     0
+    ],
+    "2,1/4": [
+     12,
+     1,
+     0
+    ],
+    "2,1": [
+     12,
+     1,
+     0
+    ],
+    "2,4": [
+     12,
+     1,
+     0
+    ]
+   },
+   "t": 9.2
+  },
+  {
+   "check": "C6 minimal polynomials of 24*lambda_max (m=2: x^2-17, m=3: x^4-213x^2+196, m=4: degree 8, m=5: 18, m=6: 64); Java brackets contain the roots; u*(6) ~ 1.966898",
+   "pass": true,
+   "detail": {
+    "1": {
+     "states": 2,
+     "minpoly_degree": 1,
+     "lambda": 0.041666666666666664,
+     "u_star_NUMERICAL": 0.3466806371753174
+    },
+    "2": {
+     "states": 3,
+     "minpoly_degree": 2,
+     "lambda": 0.17179606773406664,
+     "u_star_NUMERICAL": 0.5559098974703659
+    },
+    "3": {
+     "states": 6,
+     "minpoly_degree": 4,
+     "lambda": 0.6067842751040714,
+     "u_star_NUMERICAL": 0.846599691380424
+    },
+    "4": {
+     "states": 13,
+     "minpoly_degree": 8,
+     "lambda": 1.8525128593745028,
+     "u_star_NUMERICAL": 1.2281565925178917
+    },
+    "5": {
+     "states": 43,
+     "minpoly_degree": 18,
+     "lambda": 4.298957492606783,
+     "u_star_NUMERICAL": 1.6260019058620834
+    },
+    "6": {
+     "states": 174,
+     "minpoly_degree": 64,
+     "lambda": 7.60931023565735,
+     "u_star_NUMERICAL": 1.9668976598758598
+    }
+   },
+   "t": 22.0
+  },
+  {
+   "check": "C7 A_m is a principal submatrix of A_(m+1) (m = 1..4), so lambda_max and u*(m) are non-decreasing",
+   "pass": true,
+   "detail": null,
+   "t": 22.8
+  },
+  {
+   "check": "C8 path-stacked P_k^4: stacked, |Aut| = 48, 12, 4 (k = 6, 7, 8) and 2 for k = 9..16; row-norm bound lambda_max(A_m) >= sqrt(3m+2)/2 (m >= 5) holds at m = 5, 6, so sup u* = infinity",
+   "pass": true,
+   "detail": {
+    "6": [
+     8,
+     48
+    ],
+    "7": [
+     11,
+     12
+    ],
+    "8": [
+     14,
+     4
+    ],
+    "9": [
+     17,
+     2
+    ],
+    "10": [
+     20,
+     2
+    ],
+    "11": [
+     23,
+     2
+    ],
+    "12": [
+     26,
+     2
+    ],
+    "13": [
+     29,
+     2
+    ],
+    "14": [
+     32,
+     2
+    ],
+    "15": [
+     35,
+     2
+    ],
+    "16": [
+     38,
+     2
+    ],
+    "17": [
+     41,
+     2
+    ]
+   },
+   "t": 22.8
+  },
+  {
+   "check": "C9 label-averaged local layer polynomials: c_up = u^-3+u^-1+u+u^3, c_flip = u^-1 + 3/2 u, B_stay 1 + 9/10 u^2, 24 of 120 orders empty for flips",
+   "pass": true,
+   "detail": {
+    "tau_stay": {
+     "2": "1"
+    },
+    "tau_up": {
+     "2": "1",
+     "4": "1",
+     "6": "1",
+     "8": "1"
+    },
+    "B_stay": {
+     "4": "1",
+     "6": "9/10"
+    },
+    "B_flip": {
+     "4": "1",
+     "6": "3/2"
+    },
+    "B_unflip": {
+     "4": "1",
+     "6": "3/2"
+    }
+   },
+   "t": 70.7
+  },
+  {
+   "check": "C10 all-layer M1: windows (bisection-refined, NUMERICAL; agree with the Java grid values to 4e-3) m=1 stacked/flips, m=2 stacked; exact never-positive certificates for m=2 flips, m=3 stacked and flips",
+   "pass": true,
+   "detail": {
+    "m=1,stacked": {
+     "states": 2,
+     "window_NUMERICAL": [
+      0.3634,
+      2.75176
+     ],
+     "never_positive_certificate": null
+    },
+    "m=1,flips": {
+     "states": 3,
+     "window_NUMERICAL": [
+      0.36863,
+      2.67914
+     ],
+     "never_positive_certificate": null
+    },
+    "m=2,stacked": {
+     "states": 3,
+     "window_NUMERICAL": [
+      0.6678,
+      1.49745
+     ],
+     "never_positive_certificate": null
+    },
+    "m=2,flips": {
+     "states": 8,
+     "window_NUMERICAL": null,
+     "never_positive_certificate": true
+    },
+    "m=3,stacked": {
+     "states": 6,
+     "window_NUMERICAL": null,
+     "never_positive_certificate": true
+    },
+    "m=3,flips": {
+     "states": 47,
+     "window_NUMERICAL": null,
+     "never_positive_certificate": true
+    }
+   },
+   "t": 85.0
+  },
+  {
+   "check": "C11 Z_T = tr W^T exact: m=2,T=3: 305/96, fixed-sphere 193/192; m=4,T=4: 14469041/165888, 335249/331776",
+   "pass": true,
+   "detail": [
+    "305/96",
+    "193/192",
+    "14469041/165888",
+    "335249/331776"
+   ],
+   "t": 85.0
+  },
+  {
+   "check": "C12 G4 = Delta + c_up(u) B_G1 with c_up >= 4 and 4 lambda_max(G1 kernel) > 1: exact indefiniteness certificate for every u > 0 (m = 1..4)",
+   "pass": true,
+   "detail": {
+    "1": {
+     "lambda_G1": 1.414213562373095,
+     "certificate": true
+    },
+    "2": {
+     "lambda_G1": 2.2803508501982765,
+     "certificate": true
+    },
+    "3": {
+     "lambda_G1": 3.016827771807418,
+     "certificate": true
+    },
+    "4": {
+     "lambda_G1": 3.757935771861369,
+     "certificate": true
+    }
+   },
+   "t": 85.2
+  },
+  {
+   "check": "E1 native D0 (S57, face 5, alpha 3/4): {D0,Gamma}=0, [D0,Gamma]!=0, [D0,J]=0, [D0,colour]=0, D0^2=1, h PD (32,0,0), D0 h-self-adjoint not Euclidean-symmetric, J^2=-12, [J,Gamma]=0, D0 breaks weak",
+   "pass": true,
+   "detail": {
+    "n": 32,
+    "h_inertia": [
+     32,
+     0,
+     0
+    ]
+   },
+   "t": 85.3
+  },
+  {
+   "check": "E2 product D = D_KD(x)1 + Gamma_KD(x)D0, Gamma = Gamma_KD(x)Gamma_int: {D,Gamma} = 1(x){D0,Gamma_int} = 0 exactly (KD factor: boundary of the 4-simplex, 30 cells)",
+   "pass": true,
+   "detail": {
+    "dim": 960
+   },
+   "t": 88.1
+  },
+  {
+   "check": "E3 doubled internal model: sigma^2 = 1, sigma D = D sigma, sigma Gamma = -Gamma sigma: signs (+,+,-), KO dimension 6",
+   "pass": true,
+   "detail": {
+    "signs": [
+     1,
+     1,
+     -1
+    ],
+    "KO": 6
+   },
+   "t": 88.2
+  },
+  {
+   "check": "E4 KD factor (boundary of the 4-simplex): first order with J = id (front/front) fails on some pairs, front/back opposite action holds for all pairs, front/back rank mismatch at some vertices",
+   "pass": true,
+   "detail": {
+    "front_front_failing_pairs": 25,
+    "front_back_failing_pairs": 0,
+    "rank_mismatch_vertices": 4
+   },
+   "t": 88.3
+  },
+  {
+   "check": "E5 species: omega^2 = s < 0, e+ idempotent, sigma e+ sigma = 1 - e+ (JPJ^-1 = 1-P), e+ not Euclidean-symmetric, rank 16, e+ commutes with delta and doubled Clifford/holonomies",
+   "pass": true,
+   "detail": {
+    "s": "-9/16",
+    "n": 16
+   },
+   "t": 88.4
+  },
+  {
+   "check": "E6 taste module decomposition on e+H: Comm(Clifford, delta) has Q-dim 8 (L-dim 4) and splits as M_2(L) via an explicit idempotent e (rank 8) with irreducible summands (commutant L, Q-dim 2): e+H = S (+) S, taste multiplicity 2; adding the 3 holonomies reduces the commutant to L (Q-dim 2)",
+   "pass": true,
+   "detail": {
+    "dim_Q_Cl": 8,
+    "dim_Q_all": 2,
+    "a": "-16/9",
+    "b": "-13/12",
+    "split_by": "y1",
+    "idempotent_rank": 8,
+    "commutant_dim_on_summand": 2
+   },
+   "t": 91.5
+  },
+  {
+   "check": "B1 typed graph: independent fixpoint propagation of the section-0.8 AND/OR rules from the exported JSON reproduces every status and CONDITIONAL_ON set",
+   "pass": true,
+   "detail": {
+    "rounds": 3
+   },
+   "t": 91.6
+  },
+  {
+   "check": "B2 typed graph (after Part 3): 191 nodes, 245 edges, 0 violations; counts DERIVED 36 / CONDITIONAL 41 / NUMERICAL 5 / FALSIFIED 0 / NO_GO 20 / UNDERDETERMINED 7 / BLOCKED 43 / OPEN 39",
+   "pass": true,
+   "detail": {
+    "CONDITIONAL": 41,
+    "DERIVED": 36,
+    "UNDERDETERMINED": 7,
+    "NO_GO_SCOPED": 20,
+    "OPEN": 39,
+    "BLOCKED": 43,
+    "NUMERICAL": 5
+   },
+   "t": 91.6
+  },
+  {
+   "check": "B3 36 gates: none DERIVED (SM NOT_DERIVED); 8 Level-A gates hold only counterfactually with all extensions; no sink holds",
+   "pass": true,
+   "detail": null,
+   "t": 91.6
+  },
+  {
+   "check": "B4 extension register: single-extension changes [0,0,3,1,1,1,2,1,0,1,1], synergy X1a+X1b = 1, X7a+X7b = 13; P1 repair set of 6; 36 single-node cuts; author_approved false",
+   "pass": true,
+   "detail": null,
+   "t": 91.6
+  },
+  {
+   "check": "B5 continuum rule probe: a FINITE_EXACT node cannot satisfy a continuum_required dependency (P1.L0.dynamics_root stays BLOCKED); the CONTINUUM control removes that blocker",
+   "pass": true,
+   "detail": {
+    "finite_probe": "BLOCKED",
+    "continuum_control": "BLOCKED"
+   },
+   "t": 91.6
+  },
+  {
+   "check": "B6 path isolation: no cross-path dependency outside MAP nodes in the exported graph",
+   "pass": true,
+   "detail": {
+    "violations": []
+   },
+   "t": 91.6
+  },
+  {
+   "check": "D1 coupling map k = A(kappa0, Delta, kappa4), det A = -1, integral inverse, S_count = S_CDT symbolically; N41 = 6N0 - 20T on all 192 stacked configs so dS/dDelta = -20T (a constant at fixed T) there; 368 flip configs: Xi in [0,4], affine rank at T = 4: stacked 3, with flips 4 (Delta identifiable only with flips)",
+   "pass": true,
+   "detail": {
+    "xi": [
+     0,
+     4
+    ],
+    "affine_rank_T4": [
+     3,
+     4
+    ]
+   },
+   "t": 93.9
+  },
+  {
+   "check": "D2 Gram det G41 = tau/2 - 3/16, G32 = 3tau/4 - 7/16 (thresholds 3/8, 7/12); tau = alpha Euclidean (4,0,0) at the S62 admissible alpha 3/4, 83/4, 327/100; tau = -alpha Lorentzian (3,1,0)",
+   "pass": true,
+   "detail": {
+    "det41": "tau/2 - 3/16",
+    "det32": "3*tau/4 - 7/16"
+   },
+   "t": 94.0
+  },
+  {
+   "check": "D3 finite branch by explicit path enumeration: m=1,T=4,M0,(1,1,1): Z=16, <N0>=22, <N41>=52, <N32>=46, Var N0=1, Var N41=36, Cov=6; m=2,T=3,M1: Z=305/96, Z_fix=193/192, <N4>=29448/305, <N0>/<N4>=1225/6544, unlabelled-labelled <N0> = -9/122; W inertia at (1/2,1/3,1/2): m=1 (2,0,0), m=2 (2,1,0) (u = 1/2 between u*(1) and u*(2))",
+   "pass": true,
+   "detail": {
+    "m1": {
+     "Z": "16",
+     "N0": "22",
+     "N41": "52",
+     "N32": "46",
+     "var0": "1",
+     "var41": "36",
+     "cov": "6"
+    },
+    "inertia": [
+     [
+      2,
+      0,
+      0
+     ],
+     [
+      2,
+      1,
+      0
+     ]
+    ]
+   },
+   "t": 94.0
+  },
+  {
+   "check": "D4 slice curvature: rho* = 5.69866; neighbourly bound n3 <= n0(n0-3)/2 gives n3/n0 < rho* for n0 <= 14 (first possible negative slice n0 = 15); stacked states have n3/n0 < 3 (max 11/7 at m = 2)",
+   "pass": true,
+   "detail": {
+    "rho*": 5.6986662857188275,
+    "nmin": 15
+   },
+   "t": 94.0
+  },
+  {
+   "check": "F1 sigma slice (independent traces): tD=64, qD=64, t2=48, t4=576, q2=192; numerical global minimum: w = 1 on the Higgs axis (V = -16, sigma = 0), w = 3 with sigma != 0 (weighted class witness)",
+   "pass": true,
+   "detail": {
+    "w1": [
+     -16.0,
+     0.5,
+     0.0
+    ],
+    "w3": [
+     -17.332800000000002,
+     0.41500000000000004,
+     0.055
+    ]
+   },
+   "t": 95.8
+  },
+  {
+   "check": "F2 product identity on the 30-cell KD factor (dim 1920): Tr P^2 = N_int Tr D_KD^2 + N_KD Tr X^2, Tr P^4 = N_int Tr D_KD^4 + 2 Tr D_KD^2 Tr X^2 + N_KD Tr X^4 (product potential = internal one with shifted f2)",
+   "pass": true,
+   "detail": {
+    "NK": 30,
+    "NI": 64
+   },
+   "t": 95.8
+  },
+  {
+   "check": "F3 [a T3R + b BL, A] = 0 has the one-dimensional solution a = b (Y+); 12 of the 13 gauge directions commute with A (su3 + su2 + u1_Y residual)",
+   "pass": true,
+   "detail": {
+    "ray": [
+     "1",
+     "1"
+    ]
+   },
+   "t": 95.8
+  },
+  {
+   "check": "G1 family flux: joint (Gamma, colour, t, l) decomposition gives 6 chiral blocks (real dims sum 32); no non-zero (a, b) makes |a t + b l| equal on all blocks (all sign patterns): no universal single abelian flux in span(T3R, B-L); index q Q is genus-independent (Riemann-Roch)",
+   "pass": true,
+   "detail": {
+    "(Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(-1, 1))": 4,
+    "(Fraction(1, 1), Fraction(1, 1), Fraction(0, 1), Fraction(1, 3))": 12,
+    "(Fraction(-1, 1), Fraction(0, 1), Fraction(1, 1), Fraction(-1, 1))": 2,
+    "(Fraction(-1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 3))": 6,
+    "(Fraction(-1, 1), Fraction(0, 1), Fraction(-1, 1), Fraction(-1, 1))": 2,
+    "(Fraction(-1, 1), Fraction(1, 1), Fraction(-1, 1), Fraction(1, 3))": 6
+   },
+   "t": 95.8
+  },
+  {
+   "check": "G2 lattice Wilson-Dirac (m = -1) twisted index on the L x L torus (independent numpy build, Landau gauge): index = -k for k = 1, 2, -1 at L = 4, 6, 8; spectral gap > 0.3 (NUMERICAL)",
+   "pass": true,
+   "detail": {
+    "(4, 1)": [
+     -1,
+     0.7986929152911133
+    ],
+    "(4, 2)": [
+     -2,
+     0.5926375438430251
+    ],
+    "(4, -1)": [
+     1,
+     0.798692915291114
+    ],
+    "(6, 1)": [
+     -1,
+     0.9115743795172976
+    ],
+    "(6, 2)": [
+     -2,
+     0.8214229046304452
+    ],
+    "(6, -1)": [
+     1,
+     0.9115743795172986
+    ],
+    "(8, 1)": [
+     -1,
+     0.9505173708871696
+    ],
+    "(8, 2)": [
+     -2,
+     0.9003853440184943
+    ],
+    "(8, -1)": [
+     1,
+     0.9505173708871696
+    ]
+   },
+   "t": 95.8
+  },
+  {
+   "check": "H1 native class {Lambda, B} (symbolic n): unique stationary point x* = -n Lambda/((n+2)B), Q' = (n+2)B, V = 2 Lambda b^-n/(n+2): every minimum AdS",
+   "pass": true,
+   "detail": null,
+   "t": 96.0
+  },
+  {
+   "check": "H2 window (symbolic n): disc Q = (n+2)^2 B^2 - 4n(n+4) Lambda C, so a minimum needs Lambda C/B^2 <= (n+2)^2/(4n(n+4)); P and Q share a root on Lambda C/B^2 = 1/4 (Minkowski, codim 1)",
+   "pass": true,
+   "detail": {
+    "disc": "B**2*n**2 + 4*B**2*n + 4*B**2 - 4*C*Lambda*n**2 - 16*C*Lambda*n"
+   },
+   "t": 96.0
+  },
+  {
+   "check": "H3 exact instances: n=2 r=3/10 dS, r=1/4 Minkowski, r=1/2 none (S^2 flux window 1/3), n=6 r=1/8 AdS, Casimir x^(n+2) witness (n=2: 3 - 3x + x^4) dS without flux, native n=1..8 AdS",
+   "pass": true,
+   "detail": {
+    "n2 r=3/10": [
+     "dS"
+    ],
+    "n2 r=1/4": [
+     "M"
+    ],
+    "n2 r=1/2": [],
+    "n6 r=1/8": [
+     "AdS"
+    ],
+    "n2 Casimir x^4": [
+     "dS"
+    ],
+    "native n=1..8": [
+     [
+      "AdS"
+     ],
+     [
+      "AdS"
+     ],
+     [
+      "AdS"
+     ],
+     [
+      "AdS"
+     ],
+     [
+      "AdS"
+     ],
+     [
+      "AdS"
+     ],
+     [
+      "AdS"
+     ],
+     [
+      "AdS"
+     ]
+    ]
+   },
+   "t": 96.0
+  },
+  {
+   "check": "K1 extension independence: 20 independent, 2 implied (X1b => X1a, X7b => X7a), 33 unknown; largest proved pairwise-independent set {X2, X4, X7b, X8} (size 4, brute force); witnesses recomputed: M0 vs M1 <N0> differ, S^2 flux without minimum, Casimir minimum without flux, sigma = 0 / sigma != 0 (weighted)",
+   "pass": true,
+   "detail": {
+    "best": [
+     "X2",
+     "X4",
+     "X7b",
+     "X8"
+    ],
+    "M0_N0": "97604552216199186/6506524337946625",
+    "M1_N0": "97497744154829586/6499848836346625"
+   },
+   "t": 96.0
+  },
+  {
+   "check": "I1 Higgs module (numpy on the exported Y, g): g preserves Y, colour acts trivially, ad-Casimir of the weak algebra = carrier doublet value on all 16 directions (4 complex doublets), B-L trivial, ad(T3R)^2 = -12 on Y, min|Y+^2|_H = 4/3 (charge-squared ratio 9), dim End_g(Y) = 32, 16 invariant quadratic forms",
+   "pass": true,
+   "detail": {
+    "cH": -25.0,
+    "T3R2": -11.999999999999993,
+    "End": 32,
+    "quadratics": 16
+   },
+   "t": 96.2
+  },
+  {
+   "check": "I2 quartic invariants on Y: dim ker of the Lie derivative on Sym^4 (3876 monomials) = 136 (= Sym^2 of the 16 Hermitian quadratics; spectral action fixes 1, 135 undetermined)",
+   "pass": true,
+   "detail": {
+    "q4": 136
+   },
+   "t": 100.7
+  },
+  {
+   "check": "I3 potential: h > 0 (bounded below), Tr D0^2 = Tr D0^4 = 32 = n (ratio 1/n: degenerate masses), tangent of {Phi^2 = 1} at D0 = 8, gauge orbit 3, Hessian (8 positive, 8 zero: 5 non-gauge flat), one squared-mass class",
+   "pass": true,
+   "detail": {
+    "tan": 8,
+    "orbit": 3,
+    "hessian": [
+     8,
+     8
+    ],
+    "mass_classes": [
+     4.0
+    ]
+   },
+   "t": 100.7
+  },
+  {
+   "check": "I4 product with the interval KD factor: [D, 1 x a] = Gamma_KD x [D0, a] for all 13 generators, D^2 = D_KD^2 x 1 + 1 x D0^2, ker D = 0 (index 0)",
+   "pass": true,
+   "detail": null,
+   "t": 100.7
+  },
+  {
+   "check": "J1 Kuhn T^3 P1 FEM by explicit assembly: lambda_1 (consistent, lumped) = (54, 27) at L = 3, (48, 32) at L = 4, (216/5, 36) at L = 6 (Java: exact symbol)",
+   "pass": true,
+   "detail": {
+    "3": [
+     53.99999999999989,
+     26.999999999999986
+    ],
+    "4": [
+     47.999999999999865,
+     31.999999999999975
+    ],
+    "6": [
+     43.19999999999812,
+     35.99999999999994
+    ]
+   },
+   "t": 100.9
+  },
+  {
+   "check": "J2 independent symbol (numpy): observed order p = 2.00 on L = 32/64/128 and Richardson value 4 pi^2 to relative 1e-6 (NUMERICAL convergence diagnostic, not a continuum proof)",
+   "pass": true,
+   "detail": {
+    "p": 2.0017274392275075,
+    "richardson": 39.478427708778426,
+    "rel_err": 2.5594797370409594e-07
+   },
+   "t": 100.9
+  },
+  {
+   "check": "J3 equilateral stacked S^3 (independent assembly): boundary of the 4-simplex lambda_1 = (30, 15/2, 5); after 30 stellar moves lambda_1 V^(2/3) = 7.293 vs round S^3 21.912 (no convergence in this class)",
+   "pass": true,
+   "detail": {
+    "s0": [
+     29.99999999999999,
+     7.5,
+     4.999999999999996,
+     21.08581663254372
+    ],
+    "s30": [
+     1.457241560669308,
+     1.271895641680254,
+     1.176045941647152,
+     7.292948054926768
+    ]
+   },
+   "t": 100.9
+  },
+  {
+   "check": "L1 all labelled posets n = 3, 4, 5 (19, 219, 4231): uniform and 2^-S_BD measures give different exact ordering fractions (no native measure selection)",
+   "pass": true,
+   "detail": {
+    "3": [
+     19,
+     "12/19",
+     "78/127"
+    ],
+    "4": [
+     219,
+     "44/73",
+     "4219/5581"
+    ],
+    "5": [
+     4231,
+     "2448/4231",
+     "477383532/633153743"
+    ]
+   },
+   "t": 102.8
+  },
+  {
+   "check": "L2 separate sampler (numpy RNG, N = 800, 20 seeds): Myrheim-Meyer 2D/4D consistent with 2 and 4 (NUMERICAL); retarded BD matrix unipotent in a linear extension; incidence commutant = #components; Pauli-Jordan rank even",
+   "pass": true,
+   "detail": {
+    "mm": {
+     "2": [
+      1.9858476642439058,
+      0.007311610988481374
+     ],
+     "4": [
+      3.9746374076905036,
+      0.02070057204067727
+     ]
+    },
+    "commutant": 2,
+    "components": 2,
+    "pj_rank": 8
+   },
+   "t": 104.6
+  },
+  {
+   "check": "M1 CFS spin dimension 2: quaternionic-line simplex (Hopf map S^4 -> HP^1, complex 4x4 projectors) attains S_lb(N) for N = 2..6; 300 random rank-two families per N = 3..9 never go below S_lb",
+   "pass": true,
+   "detail": {
+    "simplex": {
+     "2": 8.0,
+     "3": 6.000000000000009,
+     "4": 5.333333333333337,
+     "5": 4.999999999999998,
+     "6": 4.799999999999998
+    },
+    "random_min": {
+     "3": 7.363489497532587,
+     "4": 7.412631123614311,
+     "5": 7.405990835663217,
+     "6": 7.19947256464513,
+     "7": 7.2354134157275665,
+     "8": 7.45144430669367,
+     "9": 7.30593204035561
+    },
+    "S_lb": {
+     "2": 8.0,
+     "3": 6.0,
+     "4": 5.333333333333333,
+     "5": 5.0,
+     "6": 4.800000000000001,
+     "7": 4.666666666666667,
+     "8": 4.571428571428571,
+     "9": 4.5
+    }
+   },
+   "t": 107.5
+  },
+  {
+   "check": "M2/N1 octonions (independent Fano table): L_{e_i}^2 = -1, commutant of the left action = R (no commuting complex structure), one invariant symmetric form (definite); 168 non-associative basis triples, alternative-bimodule identities hold, R_o commutes with all L only for o in R, 42 non-commuting (L_a, R_b) pairs",
+   "pass": true,
+   "detail": {
+    "commL": 1,
+    "inv_forms": 1,
+    "vol_sign": -1.0,
+    "assoc": 168,
+    "rc": 1,
+    "lr": 42
+   },
+   "t": 107.6
+  },
+  {
+   "check": "M3 P6 fold count: M_2(Q(i)) (real simple module dim 4) on E+- of dim 64 gives multiplicity 16, Hom = 2*16*16 = 512; M_4(Q(i)) (dim 8) gives 8, Hom = 2*8*8 = 128 (non-unique)",
+   "pass": true,
+   "detail": null,
+   "t": 107.6
+  },
+  {
+   "check": "N2 Der(O) = 14, colour stabiliser of e_7 = 8 (independent table); lattice diamonds D_r (r = 1, 2, 3): |D| = 4, 9, 16, dim I = 9, 36, 100, |Aut| = 2, 2 anti-automorphisms",
+   "pass": true,
+   "detail": {
+    "der": 14,
+    "stab": 8,
+    "diamonds": {
+     "1": [
+      4,
+      9,
+      2,
+      2
+     ],
+     "2": [
+      9,
+      36,
+      2,
+      2
+     ],
+     "3": [
+      16,
+      100,
+      2,
+      2
+     ]
+    }
+   },
+   "t": 107.6
+  },
+  {
+   "check": "H1 pax_global_header is not tracked",
+   "pass": true,
+   "detail": null,
+   "t": 107.6
+  },
+  {
+   "check": "H2 typed-graph JSON validates against TASK2121_PLUS_TYPED_GRAPH.schema.json (+ NOT_APPLICABLE / NONE / scope rules)",
+   "pass": true,
+   "detail": null,
+   "t": 108.8
+  }
+ ],
+ "passed": 52,
+ "total": 52,
+ "seconds": 108.8,
+ "values": {
+  "M1_inertia_u1": {
+   "1": [
+    2,
+    [
+     2,
+     0,
+     0
+    ]
+   ],
+   "2": [
+    3,
+    [
+     3,
+     0,
+     0
+    ]
+   ],
+   "3": [
+    6,
+    [
+     6,
+     0,
+     0
+    ]
+   ],
+   "4": [
+    13,
+    [
+     12,
+     1,
+     0
+    ]
+   ],
+   "5": [
+    43,
+    [
+     38,
+     5,
+     0
+    ]
+   ]
+  },
+  "measure_table": {
+   "m=1,u=1": {
+    "M0": [
+     1,
+     0,
+     1
+    ],
+    "M1": [
+     2,
+     0,
+     0
+    ],
+    "G1": [
+     1,
+     1,
+     0
+    ],
+    "G4": [
+     1,
+     1,
+     0
+    ]
+   },
+   "m=1,u=2": {
+    "M0": [
+     2,
+     0,
+     0
+    ],
+    "M1": [
+     2,
+     0,
+     0
+    ],
+    "G1": [
+     2,
+     0,
+     0
+    ],
+    "G4": [
+     1,
+     1,
+     0
+    ]
+   },
+   "m=2,u=1": {
+    "M0": [
+     2,
+     1,
+     0
+    ],
+    "M1": [
+     3,
+     0,
+     0
+    ],
+    "G1": [
+     2,
+     1,
+     0
+    ],
+    "G4": [
+     2,
+     1,
+     0
+    ]
+   },
+   "m=2,u=2": {
+    "M0": [
+     3,
+     0,
+     0
+    ],
+    "M1": [
+     3,
+     0,
+     0
+    ],
+    "G1": [
+     3,
+     0,
+     0
+    ],
+    "G4": [
+     2,
+     1,
+     0
+    ]
+   },
+   "m=3,u=1": {
+    "M0": [
+     5,
+     1,
+     0
+    ],
+    "M1": [
+     6,
+     0,
+     0
+    ],
+    "G1": [
+     4,
+     2,
+     0
+    ],
+    "G4": [
+     4,
+     2,
+     0
+    ]
+   },
+   "m=3,u=2": {
+    "M0": [
+     6,
+     0,
+     0
+    ],
+    "M1": [
+     6,
+     0,
+     0
+    ],
+    "G1": [
+     6,
+     0,
+     0
+    ],
+    "G4": [
+     4,
+     2,
+     0
+    ]
+   },
+   "m=4,u=1": {
+    "M0": [
+     9,
+     4,
+     0
+    ],
+    "M1": [
+     12,
+     1,
+     0
+    ],
+    "G1": [
+     9,
+     4,
+     0
+    ],
+    "G4": [
+     9,
+     4,
+     0
+    ]
+   },
+   "m=4,u=2": {
+    "M0": [
+     13,
+     0,
+     0
+    ],
+    "M1": [
+     13,
+     0,
+     0
+    ],
+    "G1": [
+     13,
+     0,
+     0
+    ],
+    "G4": [
+     9,
+     4,
+     0
+    ]
+   }
+  },
+  "u_star": {
+   "1": {
+    "states": 2,
+    "minpoly_degree": 1,
+    "lambda": 0.041666666666666664,
+    "u_star_NUMERICAL": 0.3466806371753174
+   },
+   "2": {
+    "states": 3,
+    "minpoly_degree": 2,
+    "lambda": 0.17179606773406664,
+    "u_star_NUMERICAL": 0.5559098974703659
+   },
+   "3": {
+    "states": 6,
+    "minpoly_degree": 4,
+    "lambda": 0.6067842751040714,
+    "u_star_NUMERICAL": 0.846599691380424
+   },
+   "4": {
+    "states": 13,
+    "minpoly_degree": 8,
+    "lambda": 1.8525128593745028,
+    "u_star_NUMERICAL": 1.2281565925178917
+   },
+   "5": {
+    "states": 43,
+    "minpoly_degree": 18,
+    "lambda": 4.298957492606783,
+    "u_star_NUMERICAL": 1.6260019058620834
+   },
+   "6": {
+    "states": 174,
+    "minpoly_degree": 64,
+    "lambda": 7.60931023565735,
+    "u_star_NUMERICAL": 1.9668976598758598
+   }
+  },
+  "all_layer": {
+   "m=1,stacked": {
+    "states": 2,
+    "window_NUMERICAL": [
+     0.3634,
+     2.75176
+    ],
+    "never_positive_certificate": null
+   },
+   "m=1,flips": {
+    "states": 3,
+    "window_NUMERICAL": [
+     0.36863,
+     2.67914
+    ],
+    "never_positive_certificate": null
+   },
+   "m=2,stacked": {
+    "states": 3,
+    "window_NUMERICAL": [
+     0.6678,
+     1.49745
+    ],
+    "never_positive_certificate": null
+   },
+   "m=2,flips": {
+    "states": 8,
+    "window_NUMERICAL": null,
+    "never_positive_certificate": true
+   },
+   "m=3,stacked": {
+    "states": 6,
+    "window_NUMERICAL": null,
+    "never_positive_certificate": true
+   },
+   "m=3,flips": {
+    "states": 47,
+    "window_NUMERICAL": null,
+    "never_positive_certificate": true
+   }
+  }
+ },
+ "note": "Independent pure-Python recomputation (s65lib/s66lib ports, sympy, numpy). Java-written matrices are used only as data; Java conclusions are not read."
+}

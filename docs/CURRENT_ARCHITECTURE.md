@@ -112,6 +112,12 @@ they are not solved by labeling an arbitrary Java object with a mathematical nam
 
 This baseline is retained for comparison. Current code fixes registration/overload dispatch, shared flow state and flat transfers; adds native scalar/flat unary support; and changes ILeftProjectionOperation to A x B -> IAlgebraItem<B> as requested. Concrete builders in algebra/concrete register implementations from operations directly in MathTool. The optional mathematics.core prototype is not their executor. See [the current operation model](MATHEMATICAL_OPERATION_MODEL.md) and [implementation status](IMPLEMENTATION_STATUS.md) for current contracts and limits.
 
+### Session 68 CURRENT: adoption-aware graph and Session 68 operations
+
+- `mathematics.topology.Session68TypedGraph` reads `groupimp/src/main/resources/mathematics/session68-typed-graph.tsv` (Session 67 columns plus `adoption`; 14 EXT nodes X1a..X9, H1, H2, Y1). Propagation: EXT enabled -> CONDITIONAL{X:STATE}, otherwise OPEN; status order DERIVED < CONDITIONAL < NUMERICAL < FAIL. Operations `typed-graph-68` [query 0..4, mode 0 author / 1 all / 2 none] and `extension-register-68` [mode].
+- `mathematics.topology.Session68Derivation`: `whitney-forms-68`, `refinement-68`, `trajectory-68`, `scenario-matrix-68`. `mathematics.topology.Session68Part2Derivation`: `higgs-selection-68`, `family-commutant-68`, `local-gauge-68`, `vacuum-68`, `z2-structural-68` (sparse rational matrix helper for the Kuhn T^4 assemblies).
+- Registered in `CCDRFinitePathSession68Operations`, typed flows in `DAOModuleFlow`, exercised by `Session68CriticalDerivationTest` (which writes `docs/audit/evidence/session68/session68_runs.json`). Independent checks: `tools/session68/verify_session68.py`; generators in `tools/session68/`.
+
 ### Session67 Part 1 CURRENT: typed derivation graph API
 
 - `mathematics.topology.Session67TypedGraph` reads `groupimp/src/main/resources/mathematics/session67-typed-graph.tsv` (id, path, layer, regime, kind, own claim, evidence grade, all_of, any_of, continuum_required, level, source, operation, scope) and computes statuses by fixpoint propagation (AND over all_of, OR over complete any_of alternatives, CONTINUUM regime required for continuum_required, CONDITIONAL_ON unions, NUMERICAL propagation). `validate()` rejects cycles, missing evidence, cross-path edges without a MAP node.
@@ -124,6 +130,6 @@ This baseline is retained for comparison. Current code fixes registration/overlo
 - `mathematics.topology.Session67Part2Derivation` (registered in `CCDRFinitePathSession67Operations`, typed flows in `DAOModuleFlow`): `cdt-action-map-67` [kappa0, Delta, kappa4, alpha], `cdt-branch-67` [y, z, u, m <= 4, T <= 8, measure], `majorana-product-67` [face, alpha, w], `family-flux-67` [face, alpha, a, b, q], `lattice-twisted-index-67` [L, k], `radion-classify-67` [n, Lambda, B, C, F, p], `extension-independence-67` [mode]. All inputs explicit; extension flags are scenario inputs of the typed-graph queries only.
 - The typed-graph export carries `extension_independence` (relations with witnesses; unknown pairs listed, not counted).
 
-### Session67 Part 3 CURRENT: Part 3 operations
+### Session67 Part 3 (historical): Part 3 operations
 
 - `mathematics.topology.Session67Part3Derivation` (registered in `CCDRFinitePathSession67Operations`, typed flows in `DAOModuleFlow`): `higgs-product-67` [face, alpha], `fem-refinement-67` [geom, size], `cst-order-67` [mode, N, d, S], `cfs-spin2-67` [mode, N], `two-tier-module-67` [r]. All inputs explicit; NUMERICAL rows are marked in the Javadoc.

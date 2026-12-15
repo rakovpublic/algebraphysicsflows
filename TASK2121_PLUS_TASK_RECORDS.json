@@ -138,8 +138,7 @@
   "NUMERICAL": 15,
   "CONDITIONAL": 13,
   "NO_GO": 27,
-  "OPEN": 6,
-  "UNKNOWN": 1
+  "OPEN": 7
  },
  "tasks": [
   {
@@ -8260,10 +8259,10 @@
    "block": "N",
    "title": "Test whether P4 and P5 are independent of P1, P2 and each other.",
    "task_text": "Test whether P4 and P5 are independent of P1, P2 and each other. Prove each claimed independence with a path-native countermodel / no-map theorem; if the evidence does not decide it, record `UNKNOWN`. Do not infer path independence merely because no transfer map has yet been found.",
-   "classification": "UNKNOWN",
+   "classification": "OPEN",
    "regime": "FINITE_EXACT",
    "level": "A",
-   "statement": "UNKNOWN: P4 and P5 share the Two-Tier algebra result (P4.L1.two_tier_vectorlike, used by P5/P6 only through their MAP.chirality nodes); no path-native countermodel or no-map theorem separating P4, P5 from P1, P2 or each other was proved. Independence is not inferred from missing maps.",
+   "statement": "OPEN (reclassified from UNKNOWN in Session 68, T2624): P4 and P5 share the Two-Tier algebra result (P4.L1.two_tier_vectorlike, used by P5/P6 only through their MAP.chirality nodes); no path-native countermodel or no-map theorem separating P4, P5 from P1, P2 or each other was proved. Independence is not inferred from missing maps.",
    "domain_and_assumptions": "regime FINITE_EXACT; level A",
    "source_references": "records / analysis (no new operation)",
    "test_evidence": "-",
@@ -8273,7 +8272,15 @@
     "P5.MAP.chirality"
    ],
    "physical_meaning": "none claimed (finite mathematics; Level-B interpretation not asserted)",
-   "limitation_next": "countermodels / no-map theorems"
+   "limitation_next": "countermodels / no-map theorems",
+   "reclassified": {
+    "session": 68,
+    "task": "T2624",
+    "from": "UNKNOWN",
+    "to": "OPEN",
+    "reason": "no path-native countermodel or no-map theorem proved; independence not inferred from missing maps",
+    "scope": "P4/P5 vs P1/P2 and each other"
+   }
   },
   {
    "id": "T2562",

@@ -1,0 +1,98 @@
+{
+ "session": 68,
+ "task": "T2627",
+ "operation": "CCDRFinitePath.scenario-matrix-68",
+ "axes": {
+  "X2": [
+   "M0",
+   "M1",
+   "G1"
+  ],
+  "X1a": [
+   "BASELINE",
+   "ALT_HINGE",
+   "ALT_NONLOCAL"
+  ],
+  "X1b": "symbolic; evaluated at y = z = u = 1 only",
+  "G4": "excluded (Session 67 F67 exclusion)"
+ },
+ "status": "PARTIALLY_PROVEN: cells computed for the runs listed; X1b symbolic cells not computed",
+ "cells": [
+  {
+   "m": 1,
+   "T": 4,
+   "X2": "M0",
+   "X1a": "BASELINE",
+   "X1b": "y = z = u = 1",
+   "Z": "16",
+   "N0": "22",
+   "N41": "52",
+   "N32": "46",
+   "N3": "26",
+   "minus_cov_O_H": null
+  },
+  {
+   "m": 1,
+   "T": 4,
+   "X2": "M1",
+   "X1a": "BASELINE",
+   "X1b": "y = z = u = 1",
+   "Z": "335233/165888",
+   "N0": "22",
+   "N41": "52",
+   "N32": "17411368/335233",
+   "N3": "26",
+   "minus_cov_O_H": null
+  },
+  {
+   "m": 1,
+   "T": 4,
+   "X2": "G1",
+   "X1a": "BASELINE",
+   "X1b": "y = z = u = 1",
+   "Z": "6922705305600000000",
+   "N0": "3620/161",
+   "N41": "8840/161",
+   "N32": "1112/23",
+   "N3": "4420/161",
+   "minus_cov_O_H": null
+  },
+  {
+   "m": 2,
+   "T": 3,
+   "X2": "M1",
+   "X1a": "ALT_HINGE",
+   "X1b": "y = z = u = 1",
+   "Z": "305/96",
+   "N0": "2205/122",
+   "N41": "2955/61",
+   "N32": "14673/305",
+   "N3": "2955/122",
+   "minus_cov_O_H": {
+    "N0": "-17477163/37210",
+    "N41": "-52431489/18605",
+    "N32": "-259052229/93025",
+    "N3": "-52431489/37210"
+   }
+  },
+  {
+   "m": 3,
+   "T": 4,
+   "X2": "M1",
+   "X1a": "ALT_NONLOCAL",
+   "X1b": "y = z = u = 1",
+   "Z": "1776433/165888",
+   "N0": "51039734/1776433",
+   "N41": "164123764/1776433",
+   "N32": "159167272/1776433",
+   "N3": "82061882/1776433",
+   "minus_cov_O_H": {
+    "N0": "-3763680354925056/3155714203489",
+    "N41": "-22582082129550336/3155714203489",
+    "N32": "-22065955513092864/3155714203489",
+    "N3": "-11291041064775168/3155714203489"
+   }
+  }
+ ],
+ "scenario_invariance": "Whitney/Kuhn/refinement geometry independent of X1a, X2; depends on X3. Trajectory results depend on X2 = M1."
+}

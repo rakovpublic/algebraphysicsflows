@@ -1,0 +1,66 @@
+{
+ "session": 68,
+ "task": "T2634",
+ "date": "2026-12-15",
+ "branch": "ccdr-derivation-audit",
+ "tip": "1f01d25afa4fdee7da55709605fc173c945fd3d1",
+ "parent": "2f6b0d825cd7c4967a92319ba3ddff5e6f3c26bd",
+ "tree_note": "tree = Session-67 Part-3 local commit 88c54d8 plus a re-added tracked pax_global_header (7th recurrence); removed in T2622",
+ "true_task_pointer": "T2621",
+ "reproduced_checks": {
+  "verify_session67_fixed_tree": "52/52 PASS in 108.8 s",
+  "external_pre_fix_reproduction": "50/52 in 99 s (H1/H2 fail only because pax_global_header was tracked)"
+ },
+ "s67_counts": {
+  "graph": "191 nodes / 245 edges",
+  "all_extension_status": "DER 36 / COND 41 / NUM 5 / NOGO 20 / UNDET 7 / BLK 43 / OPEN 39",
+  "single_deltas_X1a_X9": [
+   0,
+   0,
+   3,
+   1,
+   1,
+   1,
+   2,
+   1,
+   0,
+   1,
+   1
+  ],
+  "records": "500 (UNKNOWN 1: T2561)"
+ },
+ "audit_findings": {
+  "B1": "Session-67 records contained UNKNOWN (T2561) -> OPEN in T2624",
+  "B2": "pax_global_header re-added -> removed, ignored, README note (T2622)",
+  "B3": "native local gauge obstruction for 1 (x) A_F -> theorem T2630",
+  "B4": "Leibniz defect of C(V) (x) A_F -> T2717",
+  "B5": "one-doublet selection was assumed at P1.L4 -> selectors H1/H2/Y1 (T2633, T2688)",
+  "B6": "family no-go scoped to span{T3R, B-L} -> full commutant (T2692)",
+  "B7": "author decisions recorded as adoption states (T2625)",
+  "B8": "X6 single delta 1 -> 2: added node P1.L6.yukawa_operator (T2631)"
+ },
+ "author_decisions": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL (alpha > 7/12)",
+  "X4": "ADOPTED",
+  "others": "NONE (incl. H1, H2, Y1)",
+  "decided_by": "author",
+  "date": "2026-12-15",
+  "legacy_author_approved": false
+ },
+ "scenarios": {
+  "X2": [
+   "M0",
+   "M1",
+   "G1"
+  ],
+  "X1a": [
+   "BASELINE (count/Regge)",
+   "ALT_HINGE",
+   "ALT_NONLOCAL"
+  ],
+  "X1b": "symbolic couplings (y, z, u); cells evaluated at y = z = u = 1"
+ },
+ "record_enum_check": "no UNKNOWN in TASK2121/TASK2621 records (verifier check 11)",
+ "timing_budget": "focused test < 10 min; full suites NOT_RUN_RESOURCE_LIMIT; CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+}

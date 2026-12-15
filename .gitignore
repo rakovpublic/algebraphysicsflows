@@ -20,3 +20,6 @@ __pycache__/
 *.log
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
+
+# Upload-process tar artefact (Session 68 audit B1): never track it
+pax_global_header
