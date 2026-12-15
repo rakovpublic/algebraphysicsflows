@@ -2,13 +2,13 @@
 X.X1a	X	L0	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Locality restricted to count/Regge actions
 X.X1b	X	L0	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Coupling point (kappa0, Delta, kappa4) and phase choice
 X.X2	X	L0	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Measure choice M1 (Session-66 representative convention)
-X.X3	X	L0	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Wick prescription alpha -> -alpha
+X.X3	X	L0	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Wick prescription t -> -t with t = alpha (repository Euclidean convention; Euclidean simplices iff alpha > 7/12)
 X.X4	X	L0	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Scale-setting datum
 X.X5	X	L1	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Species lift to one species (taste reduction 2 -> 1 on e+ H)
 X.X6	X	L2	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Product real structure J (KD factor has no unitary J; Axiom SS)
 X.X7a	X	L4	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Existence of gauge-covariant first-order Majorana block
 X.X7b	X	L3	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Vacuum selects sigma != 0 (fixes hypercharge ray)
-X.X8	X	L5	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Family source with chiral index 3
+X.X8	X	L5	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Candidate internal geometry / flux family mechanism (indices computed; 3 is a comparison target only)
 X.X9	X	L6	SCENARIO	EXT	INPUT	DECLARED_INPUT	-	-	-	X	CCDR_extension_register_v2.json	-	Radion stabiliser
 P1.L0.ensemble_stacked	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	-	-	-	-	S64 T1679+; S67 T2128	CCDRFinitePath.m1-threshold-67	stacked 3-sphere slices, <= 11 vertices
 P1.L0.ensemble_nonstacked	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	-	-	-	-	S66 T1838-T1848	CCDRFinitePath.action-rank-extended-66	catalogue with 2-3/3-2 flips, <= 8 vertices
@@ -21,7 +21,7 @@ P1.L0.m1rep_positivity_finite	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	P1.L0.measure
 P1.L0.m1rep_positivity_uniform	P1	L0	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S67 T2209/T2244	CCDRFinitePath.m1-threshold-67	sup_m u*(m) = infinity: no fixed coupling gives one-step M1-rep positivity for all slice sizes
 P1.L0.m1all_positivity	P1	L0	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S67 T2201-T2205	CCDRFinitePath.m1-all-layer-67	all-layer move-local M1: indefinite for all u at m = 2 (with flips) and m = 3 (stacked)
 P1.L0.transfer_rp_finite	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	P1.L0.m1rep_positivity_finite	-	-	-	S67 T2223-T2224	CCDRFinitePath.reflection-transfer-67	site RP always; link RP for u > u*(m) at fixed m
-P1.L0.wick	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	X.X3	-	-	-	S65 T1751	-	Wick map declared
+P1.L0.wick	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	X.X3,P1.L0.wick_convention	-	-	-	S65 T1751	-	Wick map declared
 P1.L0.scale	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	X.X4	-	-	-	S65 T1761	-	scale datum declared
 P1.L0.critical_point	P1	L0	NUMERICAL_FINITE	NODE	OPEN	NONE	P1.L0.action_selected	-	-	-	S64-S66	-	phase-C location on the native ensemble not established
 P1.CONT.M1_continuum_limit	P1	L0	CONTINUUM	NODE	OPEN	NONE	-	-	-	-	S66 audit M-1	-	existence of continuum limit
@@ -48,18 +48,18 @@ P1.L2.kd_real_structure	P1	L2	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	P1.L1.kd_tast
 P1.L2.product_triple	P1	L2	FINITE_EXACT	NODE	PROVED	EXACT	P1.L2.product_grading,P1.L2.product_ko,P1.L2.first_order_internal	P1.L2.kd_real_structure|X.X6	-	-	S67 T2297	-	finite product real spectral triple
 P1.L3.hypercharge_plane	P1	L3	ALGEBRAIC	NODE	PROVED	EXACT	P1.L2.internal_carrier	-	-	-	S57	-	span(T3R, B-L)
 P1.L3.hypercharge_ray_native	P1	L3	ALGEBRAIC	NODE	UNDERDETERMINED	EXACT	P1.L3.hypercharge_plane	-	-	-	S36/S61	-	no native ray selection
-P1.L4.majorana_block	P1	L4	ALGEBRAIC	NODE	PROVED	EXACT	X.X7a	-	-	-	S62 T1557-T1558	-	first-order Majorana block exists given X7a
-P1.L3.hypercharge_ray	P1	L3	ALGEBRAIC	NODE	PROVED	EXACT	P1.L3.hypercharge_plane	P1.L3.hypercharge_ray_native|X.X7b,P1.L4.majorana_block	-	-	S62/S63	-	hypercharge ray fixed
+P1.L4.majorana_block	P1	L4	ALGEBRAIC	NODE	PROVED	EXACT	-	P1.L4.majorana_native|X.X7a	-	-	S62 T1557-T1558; S67 T2484	-	first-order Majorana block exists given X7a
+P1.L3.hypercharge_ray	P1	L3	ALGEBRAIC	NODE	PROVED	EXACT	P1.L3.hypercharge_plane	P1.L3.hypercharge_ray_native|X.X7b,P1.L4.majorana_block,P1.L3.ray_under_sigma	-	-	S62/S63	-	hypercharge ray fixed
 P1.L3.chiral_rep	P1	L3	FINITE_EXACT	NODE	PROVED	EXACT	P1.L1.single_species,P1.L2.product_triple,P1.L2.colour,P1.L2.weak,P1.L3.hypercharge_ray	-	-	-	S57-S63	-	per-family chiral representation on the carrier
 P1.L3.anomaly_free	P1	L3	ALGEBRAIC	NODE	PROVED	EXACT	P1.L3.chiral_rep	-	-	-	S66 anomaly ledger	-	anomaly cancellation for the derived rep
 P1.L2.gauge_group_global	P1	L2	ALGEBRAIC	NODE	PROVED	EXACT	P1.L2.colour,P1.L2.weak,P1.L3.hypercharge_ray	-	-	-	S62	-	(SU3 x SU2 x U1)/Z6
 P1.L4.higgs_fluctuations	P1	L4	FINITE_EXACT	NODE	PROVED	EXACT	P1.L2.internal_carrier	-	-	-	S64	-	16 inner-fluctuation directions
-P1.L4.sigma_vacuum_native	P1	L4	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S63/S64	-	spectral Hessian (16,0,0): sigma = 0 minimum
+P1.L4.sigma_vacuum_native	P1	L4	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S63/S64; S67 T2331-T2345	CCDRFinitePath.majorana-product-67	sigma = 0 global minimum in the unweighted spectral class (KD product factor, a_2 curvature, chi and radion rescaling enter uniformly)
 P1.L4.one_higgs_doublet	P1	L4	FINITE_EXACT	NODE	OPEN	NONE	P1.L4.higgs_fluctuations	-	-	-	S67 T2183	-	reduction of the 16 directions to one doublet not proved
 P1.L4.ewsb	P1	L4	FINITE_EXACT	NODE	OPEN	NONE	P1.L4.one_higgs_doublet	-	-	-	S67	-	electroweak symmetry breaking vacuum
 P1.L5.family_index_native	P1	L5	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S62-S66	CCDRFinitePath.monopole-family-index-66	native index gives one family
 P1.L5.three_families	P1	L5	FINITE_EXACT	NODE	PROVED	EXACT	-	P1.L5.family_index_native|X.X8	-	-	S67	-	three families
-P1.L6.radion_native	P1	L6	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S65/S66	CCDRFinitePath.ccdr-rvm-kk-radion-66	runaway / AdS on declared sets
+P1.L6.radion_native	P1	L6	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S65/S66; S67 T2411-T2417	CCDRFinitePath.radion-classify-67	native class {Lambda, internal curvature}: every minimum AdS (all n), otherwise runaway
 P1.L6.radion_stable	P1	L6	FINITE_EXACT	NODE	PROVED	EXACT	-	P1.L6.radion_native|X.X9	-	-	S67	-	stabilised radion
 P1.L6.gauge_kinetic	P1	L6	CONTINUUM	NODE	PROVED	EXACT	P1.CONT.M1_continuum_limit,P1.L2.product_triple,P1.L6.radion_stable	-	P1.CONT.M1_continuum_limit	-	S66	-	spectral-action gauge kinetic terms / couplings
 P1.L6.yukawa_operator	P1	L6	FINITE_EXACT	NODE	BLOCKED	NONE	P1.L2.product_triple	-	-	-	B8b (S67)	-	Yukawa operator on the product carrier undefined
@@ -157,3 +157,15 @@ P6.N4	P6	GATE	FINITE_EXACT	GATE	PROVED	EXACT	P6.L4.higgs	-	-	A	-	-	one Higgs dou
 P6.N5	P6	GATE	FINITE_EXACT	GATE	PROVED	EXACT	P6.L6.yukawa	-	-	B	-	-	Yukawa / masses
 P6.N6	P6	GATE	CONTINUUM	GATE	PROVED	EXACT	P6.L6.kinetic	-	-	B	-	-	gauge kinetic / couplings
 P6.LEVEL_A	P6	SINK	CONTINUUM	SINK	PROVED	EXACT	P6.N1,P6.N2,P6.N3,P6.N4,P6.CONT.dynamics	-	-	A	-	-	Level-A SM on P6
+P1.L0.action_map	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	P1.L0.ensemble_stacked,P1.L0.ensemble_nonstacked	-	-	-	S67 T2251-T2260	CCDRFinitePath.cdt-action-map-67	unimodular map (k0, k41, k32) <-> (kappa0, Delta, kappa4); Delta unidentifiable on the stacked sector
+P1.L0.wick_convention	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	-	-	-	-	S67 T2271-T2277	CCDRFinitePath.cdt-action-map-67	Gram det tau/2 - 3/16 and 3 tau/4 - 7/16; t = alpha; Euclidean iff alpha > 7/12; tau = -alpha Lorentzian
+P1.L0.branch_Z	P1	L0	FINITE_EXACT	NODE	PROVED	EXACT	P1.L0.action_map,X.X1a,X.X1b,X.X2	-	-	-	S67 T2261-T2266	CCDRFinitePath.cdt-branch-67	exact finite stacked branch partition function, moments and fixed-boundary profile (m <= 4, T <= 8)
+P1.L0.branch_phase	P1	L0	NUMERICAL_FINITE	NODE	NUMERICAL	NUMERICAL	P1.L0.branch_Z	-	-	-	S67 T2267-T2268	CCDRFinitePath.cdt-branch-67	finite-size crossover map of <N0>/<N4> and susceptibilities; no phase transition established
+P1.L0.spectral_dimension_branch	P1	L0	FINITE_EXACT	NODE	BLOCKED	NONE	P1.L0.branch_Z	-	-	-	S67 T2269	-	return-probability spectral dimension needs a heat kernel on layered complexes (not implemented)
+P1.L1.slice_curvature_branch	P1	L1	FINITE_EXACT	NODE	PROVED	EXACT	P1.L0.ensemble_stacked	-	-	-	S67 T2278-T2279	CCDRFinitePath.cdt-branch-67	n0 <= 14 forces n3/n0 < rho*: negatively curved slices have zero finite-branch weight (finite-size artefact)
+P1.L4.sigma_weighted_class	P1	L4	FINITE_EXACT	NODE	UNDERDETERMINED	EXACT	-	-	-	-	S67 T2346-T2350	CCDRFinitePath.majorana-product-67	gauge-invariant weighted functionals: sigma = 0 (w = 1) and sigma != 0 (w = 3) both realised
+P1.L3.ray_under_sigma	P1	L3	ALGEBRAIC	NODE	PROVED	EXACT	P1.L3.hypercharge_plane	-	-	-	S67 T2351-T2358	CCDRFinitePath.majorana-product-67	[a T3R + b BL, A] = 0 has the one-dimensional solution Y+ = T3R + BL; residual algebra dimension 12
+P1.L4.majorana_native	P1	L4	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S62; S67 T2484	-	first order + KO6 admit D2 = D0 (+) D0 without Majorana block: A_M not implied
+P1.L5.flux_nonuniversal	P1	L5	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S67 T2371-T2380	CCDRFinitePath.family-flux-67	one abelian flux in span(T3R, B-L) on any closed oriented surface: no equal non-zero index on the 6 chiral blocks
+P1.L5.lattice_index	P1	L5	NUMERICAL_FINITE	NODE	NUMERICAL	NUMERICAL	-	-	-	-	S67 T2381-T2387	CCDRFinitePath.lattice-twisted-index-67	Wilson-Dirac twisted index on L x L torus equals -k (L = 4, 6, 8); spectral flow -1 per quantum
+P1.L6.radion_flux_window	P1	L6	FINITE_EXACT	NODE	PROVED	EXACT	-	-	-	-	S67 T2418-T2432	CCDRFinitePath.radion-classify-67	Lambda + B x + C x^2: minimum iff Lambda C/B^2 < (n+2)^2/(4n(n+4)); Minkowski codim 1; S^2 flux (n = 2) window 1/3

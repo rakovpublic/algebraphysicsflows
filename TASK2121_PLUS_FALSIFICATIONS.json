@@ -1,16 +1,17 @@
 {
  "session": 67,
- "part": 1,
+ "part": "1+2",
  "date": "2026-12-15",
- "input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
- "input_parent": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "input_head": "2431ab757d3468b54244f6b58f4d4202514068db",
+ "input_note": "user push of the Part 1 commit 45fe8ad (same tree plus a re-added pax_global_header)",
  "branch": "ccdr-derivation-audit",
  "SM": "NOT_DERIVED",
  "gates_passed": "0/36",
  "author_approved": false,
  "paths": "P1-P6 independent; nothing transferred between paths without an explicit MAP node",
  "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
- "next_part": "Part 2: Blocks D, F, G, H, K (T2251-T2290, T2331-T2440, T2481-T2500)",
+ "next_part": "Part 3: Blocks I, J, L, M, N, O, P (T2441-T2480, T2501-T2620); next task T2621 after Part 3 is assigned",
+ "part1_input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
  "falsifications": [
   {
    "id": "F67-1",

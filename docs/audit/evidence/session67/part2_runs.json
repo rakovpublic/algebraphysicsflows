@@ -1,0 +1,50 @@
+{
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "3.9.x offline (tools/java-env.sh)",
+  "MAVEN_OPTS": "-Xmx3g"
+ },
+ "compile_attempts": [
+  "1. mvn -o -B -q -f groupimp/pom.xml -DskipTests compile  -> SUCCESS (main sources incl. Session67Part2Derivation, 18.0 s wall)",
+  "2. focused test launch #1 (mvn -o -B -f groupimp/pom.xml -Dtest=Session67CriticalDerivationTest test) -> TEST COMPILATION FAILURE (unbalanced parentheses in new Part-2 test methods; no test executed)",
+  "3. after fixing parentheses: mvn -o -B -q -f groupimp/pom.xml -DskipTests test-compile -> one more parenthesis defect (4 lines) fixed, then SUCCESS",
+  "Development probes (not tests): direct java calls of the seven new operations against groupimp/target/classes to fix exact test expectations (values recorded in the test).",
+  "4. focused test run #2 (launch 19:08:26 UTC): Tests run 13, Failures 0, Errors 0; 691.3 s in class; wall 11m34.7s; BUILD SUCCESS. Note: Javadoc-only edits to Session67Part2Derivation.cdtActionMap67 made after launch (comments only; no recompile).",
+  "5. verify_session67.py (Parts 1+2) run #1: 39/39 PASS, 122.1 s (wall 2m3.1s); no rerun.",
+  "6. final incremental mvn -o -B -q -f groupimp/pom.xml -DskipTests test-compile on the committed sources (after the Javadoc edits): exit 0, 22 s."
+ ],
+ "maven_compile": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile",
+  "exit_code": 0,
+  "final_test_compile": "exit 0, 22 s (after Javadoc-only edits)"
+ },
+ "maven_focused": {
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session67CriticalDerivationTest test",
+  "exit_code": 0,
+  "result": "13/13 PASS, 691.3 s (run 2; run 1 failed at test compilation, no test executed)",
+  "log": "docs/audit/evidence/session67/s67_part2_focused_test.log (git-ignored *.log; shipped in the delivery folder)"
+ },
+ "python": {
+  "script": "tools/session67/verify_session67.py",
+  "seconds": 122.1,
+  "runs": "run 1: 39/39 (Parts 1+2; no rerun)",
+  "output": "docs/audit/evidence/session67/verify_session67.json",
+  "log": "docs/audit/evidence/session67/verify_session67_part2.log (git-ignored)"
+ },
+ "fixture_checks": {
+  "sync_native_catalog.py --check": 0,
+  "coverage.py --check (incl. check_typed_graph.py)": 0,
+  "generate_path_status.py --check": 0,
+  "git diff --check": "see handoff"
+ },
+ "not_run": {
+  "maven_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "python_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "session66_verifier": "not re-run in Part 2",
+  "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+ },
+ "catalogue": {
+  "before": "4070 / 143",
+  "after": "4077 / 143"
+ }
+}

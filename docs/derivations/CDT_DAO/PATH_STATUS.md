@@ -4,7 +4,7 @@
 
 ## Session67 Part 1 — typed graph status (T2121–T2250, T2291–T2330; input 2044a3f)
 
-Status counts on this path: DERIVED 16, CONDITIONAL 18, NO_GO_SCOPED 8, UNDERDETERMINED 3, BLOCKED 8, OPEN 8. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
+Status counts on this path: DERIVED 21, CONDITIONAL 19, NUMERICAL 2, NO_GO_SCOPED 10, UNDERDETERMINED 4, BLOCKED 9, OPEN 8. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
 
 | Layer | Node | Status | Conditional on | Regime | Evidence | Scope |
 |---|---|---|---|---|---|---|
@@ -26,6 +26,11 @@ Status counts on this path: DERIVED 16, CONDITIONAL 18, NO_GO_SCOPED 8, UNDERDET
 | L0 | `P1.CONT.M2_positivity_all_sizes` | OPEN | - | CONTINUUM | NONE | transfer positivity uniform in slice size (one-step M1-rep at fixed coupling excluded) |
 | L0 | `P1.CONT.M4_finite_size` | OPEN | - | CONTINUUM | NONE | finite-size scaling |
 | L0 | `P1.L0.dynamics_root` | BLOCKED | - | CONTINUUM | EXACT_FINITE_CERTIFICATE | continuum CDT dynamics |
+| L0 | `P1.L0.action_map` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | unimodular map (k0, k41, k32) <-> (kappa0, Delta, kappa4); Delta unidentifiable on the stacked sector |
+| L0 | `P1.L0.wick_convention` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | Gram det tau/2 - 3/16 and 3 tau/4 - 7/16; t = alpha; Euclidean iff alpha > 7/12; tau = -alpha Lorentzian |
+| L0 | `P1.L0.branch_Z` | CONDITIONAL | X.X1a, X.X1b, X.X2 | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | exact finite stacked branch partition function, moments and fixed-boundary profile (m <= 4, T <= 8) |
+| L0 | `P1.L0.branch_phase` | NUMERICAL | - | FINITE_ENSEMBLE | NUMERICAL | finite-size crossover map of <N0>/<N4> and susceptibilities; no phase transition established |
+| L0 | `P1.L0.spectral_dimension_branch` | BLOCKED | - | FINITE_EXACT | NONE | return-probability spectral dimension needs a heat kernel on layered complexes (not implemented) |
 | L1 | `P1.CONT.M3_spinor_limit` | OPEN | - | CONTINUUM | NONE | continuum spinor/KD limit |
 | L1 | `P1.L1.slice_s3` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | PL 3-sphere slices |
 | L1 | `P1.L1.slice_curvature_forced` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | S^3 topology does not force R > 0 |
@@ -36,6 +41,7 @@ Status counts on this path: DERIVED 16, CONDITIONAL 18, NO_GO_SCOPED 8, UNDERDET
 | L1 | `P1.L1.taste_count_eplus` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | 2 geometric tastes on e+ H |
 | L1 | `P1.L1.taste_reduction_native` | OPEN | - | FINITE_EXACT | NONE | native reduction 2 -> 1 taste not found |
 | L1 | `P1.L1.single_species` | CONDITIONAL | X.X5 | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | one chiral species |
+| L1 | `P1.L1.slice_curvature_branch` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | n0 <= 14 forces n3/n0 < rho*: negatively curved slices have zero finite-branch weight (finite-size artefact) |
 | L2 | `P1.L2.internal_carrier` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | 32-dim native carrier, D0, Gamma, J |
 | L2 | `P1.L2.colour` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | su(3) colour commutant |
 | L2 | `P1.L2.weak` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | native weak su(2) |
@@ -50,18 +56,24 @@ Status counts on this path: DERIVED 16, CONDITIONAL 18, NO_GO_SCOPED 8, UNDERDET
 | L3 | `P1.L3.hypercharge_ray` | CONDITIONAL | X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | hypercharge ray fixed |
 | L3 | `P1.L3.chiral_rep` | CONDITIONAL | X.X5, X.X6, X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | per-family chiral representation on the carrier |
 | L3 | `P1.L3.anomaly_free` | CONDITIONAL | X.X5, X.X6, X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | anomaly cancellation for the derived rep |
+| L3 | `P1.L3.ray_under_sigma` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | [a T3R + b BL, A] = 0 has the one-dimensional solution Y+ = T3R + BL; residual algebra dimension 12 |
 | L4 | `P1.L4.majorana_block` | CONDITIONAL | X.X7a | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | first-order Majorana block exists given X7a |
 | L4 | `P1.L4.higgs_fluctuations` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | 16 inner-fluctuation directions |
-| L4 | `P1.L4.sigma_vacuum_native` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | spectral Hessian (16,0,0): sigma = 0 minimum |
+| L4 | `P1.L4.sigma_vacuum_native` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | sigma = 0 global minimum in the unweighted spectral class (KD product factor, a_2 curvature, chi and radion rescaling enter uniformly) |
 | L4 | `P1.L4.one_higgs_doublet` | OPEN | - | FINITE_EXACT | NONE | reduction of the 16 directions to one doublet not proved |
 | L4 | `P1.L4.ewsb` | OPEN | - | FINITE_EXACT | NONE | electroweak symmetry breaking vacuum |
+| L4 | `P1.L4.sigma_weighted_class` | UNDERDETERMINED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | gauge-invariant weighted functionals: sigma = 0 (w = 1) and sigma != 0 (w = 3) both realised |
+| L4 | `P1.L4.majorana_native` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | first order + KO6 admit D2 = D0 (+) D0 without Majorana block: A_M not implied |
 | L5 | `P1.L5.family_index_native` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | native index gives one family |
 | L5 | `P1.L5.three_families` | CONDITIONAL | X.X8 | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | three families |
-| L6 | `P1.L6.radion_native` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | runaway / AdS on declared sets |
+| L5 | `P1.L5.flux_nonuniversal` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | one abelian flux in span(T3R, B-L) on any closed oriented surface: no equal non-zero index on the 6 chiral blocks |
+| L5 | `P1.L5.lattice_index` | NUMERICAL | - | FINITE_ENSEMBLE | NUMERICAL | Wilson-Dirac twisted index on L x L torus equals -k (L = 4, 6, 8); spectral flow -1 per quantum |
+| L6 | `P1.L6.radion_native` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | native class {Lambda, internal curvature}: every minimum AdS (all n), otherwise runaway |
 | L6 | `P1.L6.radion_stable` | CONDITIONAL | X.X9 | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | stabilised radion |
 | L6 | `P1.L6.gauge_kinetic` | BLOCKED | - | CONTINUUM | EXACT_FINITE_CERTIFICATE | spectral-action gauge kinetic terms / couplings |
 | L6 | `P1.L6.yukawa_operator` | BLOCKED | - | FINITE_EXACT | NONE | Yukawa operator on the product carrier undefined |
 | L6 | `P1.L6.yukawa` | BLOCKED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | Yukawa couplings / masses |
+| L6 | `P1.L6.radion_flux_window` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | Lambda + B x + C x^2: minimum iff Lambda C/B^2 < (n+2)^2/(4n(n+4)); Minkowski codim 1; S^2 flux (n = 2) window 1/3 |
 | GATE | `P1.N1` | CONDITIONAL | X.X5, X.X6, X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | chiral fermion carrier |
 | GATE | `P1.N2` | CONDITIONAL | X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | gauge group, global form, hypercharge |
 | GATE | `P1.N3` | CONDITIONAL | X.X5, X.X6, X.X7a, X.X7b, X.X8 | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | index / three families |

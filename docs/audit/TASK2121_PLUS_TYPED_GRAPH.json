@@ -21,17 +21,17 @@
   "cross_path": "dependencies across P1..P6 only from MAP nodes",
   "scenario": "sat(n,S): counterfactual predicate, never changes statuses; author_approved = false"
  },
- "n_nodes": 158,
- "n_edges": 209,
+ "n_nodes": 170,
+ "n_edges": 222,
  "violations": [],
  "status_counts": {
-  "DERIVED": 26,
-  "CONDITIONAL": 39,
-  "NUMERICAL": 1,
+  "DERIVED": 31,
+  "CONDITIONAL": 40,
+  "NUMERICAL": 3,
   "FALSIFIED": 0,
-  "NO_GO_SCOPED": 8,
-  "UNDERDETERMINED": 3,
-  "BLOCKED": 43,
+  "NO_GO_SCOPED": 10,
+  "UNDERDETERMINED": 4,
+  "BLOCKED": 44,
   "OPEN": 38
  },
  "extensions": [
@@ -140,7 +140,7 @@
    "level": "X",
    "source": "CCDR_extension_register_v2.json",
    "operation": "-",
-   "scope": "Wick prescription alpha -> -alpha",
+   "scope": "Wick prescription t -> -t with t = alpha (repository Euclidean convention; Euclidean simplices iff alpha > 7/12)",
    "status": "CONDITIONAL",
    "conditional_on": [
     "X.X3"
@@ -290,7 +290,7 @@
    "level": "X",
    "source": "CCDR_extension_register_v2.json",
    "operation": "-",
-   "scope": "Family source with chiral index 3",
+   "scope": "Candidate internal geometry / flux family mechanism (indices computed; 3 is a comparison target only)",
    "status": "CONDITIONAL",
    "conditional_on": [
     "X.X8"
@@ -625,7 +625,8 @@
    "evidence_grade": "EXACT_FINITE_CERTIFICATE",
    "evidence_grade_tsv": "EXACT",
    "all_of": [
-    "X.X3"
+    "X.X3",
+    "P1.L0.wick_convention"
    ],
    "any_of": [],
    "continuum_required": [],
@@ -1320,13 +1321,18 @@
    "own_claim": "PROVED",
    "evidence_grade": "EXACT_FINITE_CERTIFICATE",
    "evidence_grade_tsv": "EXACT",
-   "all_of": [
-    "X.X7a"
+   "all_of": [],
+   "any_of": [
+    [
+     "P1.L4.majorana_native"
+    ],
+    [
+     "X.X7a"
+    ]
    ],
-   "any_of": [],
    "continuum_required": [],
    "level": "-",
-   "source": "S62 T1557-T1558",
+   "source": "S62 T1557-T1558; S67 T2484",
    "operation": "-",
    "scope": "first-order Majorana block exists given X7a",
    "status": "CONDITIONAL",
@@ -1356,7 +1362,8 @@
     ],
     [
      "X.X7b",
-     "P1.L4.majorana_block"
+     "P1.L4.majorana_block",
+     "P1.L3.ray_under_sigma"
     ]
    ],
    "continuum_required": [],
@@ -1506,9 +1513,9 @@
    "any_of": [],
    "continuum_required": [],
    "level": "-",
-   "source": "S63/S64",
-   "operation": "-",
-   "scope": "spectral Hessian (16,0,0): sigma = 0 minimum",
+   "source": "S63/S64; S67 T2331-T2345",
+   "operation": "CCDRFinitePath.majorana-product-67",
+   "scope": "sigma = 0 global minimum in the unweighted spectral class (KD product factor, a_2 curvature, chi and radion rescaling enter uniformly)",
    "status": "NO_GO_SCOPED",
    "conditional_on": [],
    "sat_without_extensions": false,
@@ -1634,9 +1641,9 @@
    "any_of": [],
    "continuum_required": [],
    "level": "-",
-   "source": "S65/S66",
-   "operation": "CCDRFinitePath.ccdr-rvm-kk-radion-66",
-   "scope": "runaway / AdS on declared sets",
+   "source": "S65/S66; S67 T2411-T2417",
+   "operation": "CCDRFinitePath.radion-classify-67",
+   "scope": "native class {Lambda, internal curvature}: every minimum AdS (all n), otherwise runaway",
    "status": "NO_GO_SCOPED",
    "conditional_on": [],
    "sat_without_extensions": false,
@@ -4165,6 +4172,302 @@
    "conditional_on": [],
    "sat_without_extensions": false,
    "sat_with_all_extensions": false
+  },
+  {
+   "index": 158,
+   "id": "P1.L0.action_map",
+   "path": "P1",
+   "layer": "L0",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "FINITE_EXACT",
+   "kind": "NODE",
+   "own_claim": "PROVED",
+   "evidence_grade": "EXACT_FINITE_CERTIFICATE",
+   "evidence_grade_tsv": "EXACT",
+   "all_of": [
+    "P1.L0.ensemble_stacked",
+    "P1.L0.ensemble_nonstacked"
+   ],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2251-T2260",
+   "operation": "CCDRFinitePath.cdt-action-map-67",
+   "scope": "unimodular map (k0, k41, k32) <-> (kappa0, Delta, kappa4); Delta unidentifiable on the stacked sector",
+   "status": "DERIVED",
+   "conditional_on": [],
+   "sat_without_extensions": true,
+   "sat_with_all_extensions": true
+  },
+  {
+   "index": 159,
+   "id": "P1.L0.wick_convention",
+   "path": "P1",
+   "layer": "L0",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "FINITE_EXACT",
+   "kind": "NODE",
+   "own_claim": "PROVED",
+   "evidence_grade": "EXACT_FINITE_CERTIFICATE",
+   "evidence_grade_tsv": "EXACT",
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2271-T2277",
+   "operation": "CCDRFinitePath.cdt-action-map-67",
+   "scope": "Gram det tau/2 - 3/16 and 3 tau/4 - 7/16; t = alpha; Euclidean iff alpha > 7/12; tau = -alpha Lorentzian",
+   "status": "DERIVED",
+   "conditional_on": [],
+   "sat_without_extensions": true,
+   "sat_with_all_extensions": true
+  },
+  {
+   "index": 160,
+   "id": "P1.L0.branch_Z",
+   "path": "P1",
+   "layer": "L0",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "FINITE_EXACT",
+   "kind": "NODE",
+   "own_claim": "PROVED",
+   "evidence_grade": "EXACT_FINITE_CERTIFICATE",
+   "evidence_grade_tsv": "EXACT",
+   "all_of": [
+    "P1.L0.action_map",
+    "X.X1a",
+    "X.X1b",
+    "X.X2"
+   ],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2261-T2266",
+   "operation": "CCDRFinitePath.cdt-branch-67",
+   "scope": "exact finite stacked branch partition function, moments and fixed-boundary profile (m <= 4, T <= 8)",
+   "status": "CONDITIONAL",
+   "conditional_on": [
+    "X.X1a",
+    "X.X1b",
+    "X.X2"
+   ],
+   "sat_without_extensions": false,
+   "sat_with_all_extensions": true
+  },
+  {
+   "index": 161,
+   "id": "P1.L0.branch_phase",
+   "path": "P1",
+   "layer": "L0",
+   "regime": "FINITE_ENSEMBLE",
+   "regime_tsv": "NUMERICAL_FINITE",
+   "kind": "NODE",
+   "own_claim": "NUMERICAL",
+   "evidence_grade": "NUMERICAL",
+   "evidence_grade_tsv": "NUMERICAL",
+   "all_of": [
+    "P1.L0.branch_Z"
+   ],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2267-T2268",
+   "operation": "CCDRFinitePath.cdt-branch-67",
+   "scope": "finite-size crossover map of <N0>/<N4> and susceptibilities; no phase transition established",
+   "status": "NUMERICAL",
+   "conditional_on": [],
+   "sat_without_extensions": false,
+   "sat_with_all_extensions": false
+  },
+  {
+   "index": 162,
+   "id": "P1.L0.spectral_dimension_branch",
+   "path": "P1",
+   "layer": "L0",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "FINITE_EXACT",
+   "kind": "NODE",
+   "own_claim": "BLOCKED",
+   "evidence_grade": "NONE",
+   "evidence_grade_tsv": "NONE",
+   "all_of": [
+    "P1.L0.branch_Z"
+   ],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2269",
+   "operation": "-",
+   "scope": "return-probability spectral dimension needs a heat kernel on layered complexes (not implemented)",
+   "status": "BLOCKED",
+   "conditional_on": [],
+   "sat_without_extensions": false,
+   "sat_with_all_extensions": false
+  },
+  {
+   "index": 163,
+   "id": "P1.L1.slice_curvature_branch",
+   "path": "P1",
+   "layer": "L1",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "FINITE_EXACT",
+   "kind": "NODE",
+   "own_claim": "PROVED",
+   "evidence_grade": "EXACT_FINITE_CERTIFICATE",
+   "evidence_grade_tsv": "EXACT",
+   "all_of": [
+    "P1.L0.ensemble_stacked"
+   ],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2278-T2279",
+   "operation": "CCDRFinitePath.cdt-branch-67",
+   "scope": "n0 <= 14 forces n3/n0 < rho*: negatively curved slices have zero finite-branch weight (finite-size artefact)",
+   "status": "DERIVED",
+   "conditional_on": [],
+   "sat_without_extensions": true,
+   "sat_with_all_extensions": true
+  },
+  {
+   "index": 164,
+   "id": "P1.L4.sigma_weighted_class",
+   "path": "P1",
+   "layer": "L4",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "FINITE_EXACT",
+   "kind": "NODE",
+   "own_claim": "UNDERDETERMINED",
+   "evidence_grade": "EXACT_FINITE_CERTIFICATE",
+   "evidence_grade_tsv": "EXACT",
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2346-T2350",
+   "operation": "CCDRFinitePath.majorana-product-67",
+   "scope": "gauge-invariant weighted functionals: sigma = 0 (w = 1) and sigma != 0 (w = 3) both realised",
+   "status": "UNDERDETERMINED",
+   "conditional_on": [],
+   "sat_without_extensions": false,
+   "sat_with_all_extensions": false
+  },
+  {
+   "index": 165,
+   "id": "P1.L3.ray_under_sigma",
+   "path": "P1",
+   "layer": "L3",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "ALGEBRAIC",
+   "kind": "NODE",
+   "own_claim": "PROVED",
+   "evidence_grade": "EXACT_FINITE_CERTIFICATE",
+   "evidence_grade_tsv": "EXACT",
+   "all_of": [
+    "P1.L3.hypercharge_plane"
+   ],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2351-T2358",
+   "operation": "CCDRFinitePath.majorana-product-67",
+   "scope": "[a T3R + b BL, A] = 0 has the one-dimensional solution Y+ = T3R + BL; residual algebra dimension 12",
+   "status": "DERIVED",
+   "conditional_on": [],
+   "sat_without_extensions": true,
+   "sat_with_all_extensions": true
+  },
+  {
+   "index": 166,
+   "id": "P1.L4.majorana_native",
+   "path": "P1",
+   "layer": "L4",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "FINITE_EXACT",
+   "kind": "NODE",
+   "own_claim": "NO_GO_SCOPED",
+   "evidence_grade": "EXACT_FINITE_CERTIFICATE",
+   "evidence_grade_tsv": "EXACT",
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S62; S67 T2484",
+   "operation": "-",
+   "scope": "first order + KO6 admit D2 = D0 (+) D0 without Majorana block: A_M not implied",
+   "status": "NO_GO_SCOPED",
+   "conditional_on": [],
+   "sat_without_extensions": false,
+   "sat_with_all_extensions": false
+  },
+  {
+   "index": 167,
+   "id": "P1.L5.flux_nonuniversal",
+   "path": "P1",
+   "layer": "L5",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "FINITE_EXACT",
+   "kind": "NODE",
+   "own_claim": "NO_GO_SCOPED",
+   "evidence_grade": "EXACT_FINITE_CERTIFICATE",
+   "evidence_grade_tsv": "EXACT",
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2371-T2380",
+   "operation": "CCDRFinitePath.family-flux-67",
+   "scope": "one abelian flux in span(T3R, B-L) on any closed oriented surface: no equal non-zero index on the 6 chiral blocks",
+   "status": "NO_GO_SCOPED",
+   "conditional_on": [],
+   "sat_without_extensions": false,
+   "sat_with_all_extensions": false
+  },
+  {
+   "index": 168,
+   "id": "P1.L5.lattice_index",
+   "path": "P1",
+   "layer": "L5",
+   "regime": "FINITE_ENSEMBLE",
+   "regime_tsv": "NUMERICAL_FINITE",
+   "kind": "NODE",
+   "own_claim": "NUMERICAL",
+   "evidence_grade": "NUMERICAL",
+   "evidence_grade_tsv": "NUMERICAL",
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2381-T2387",
+   "operation": "CCDRFinitePath.lattice-twisted-index-67",
+   "scope": "Wilson-Dirac twisted index on L x L torus equals -k (L = 4, 6, 8); spectral flow -1 per quantum",
+   "status": "NUMERICAL",
+   "conditional_on": [],
+   "sat_without_extensions": false,
+   "sat_with_all_extensions": false
+  },
+  {
+   "index": 169,
+   "id": "P1.L6.radion_flux_window",
+   "path": "P1",
+   "layer": "L6",
+   "regime": "FINITE_EXACT",
+   "regime_tsv": "FINITE_EXACT",
+   "kind": "NODE",
+   "own_claim": "PROVED",
+   "evidence_grade": "EXACT_FINITE_CERTIFICATE",
+   "evidence_grade_tsv": "EXACT",
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": [],
+   "level": "-",
+   "source": "S67 T2418-T2432",
+   "operation": "CCDRFinitePath.radion-classify-67",
+   "scope": "Lambda + B x + C x^2: minimum iff Lambda C/B^2 < (n+2)^2/(4n(n+4)); Minkowski codim 1; S^2 flux (n = 2) window 1/3",
+   "status": "DERIVED",
+   "conditional_on": [],
+   "sat_without_extensions": true,
+   "sat_with_all_extensions": true
   }
  ],
  "gates": {
@@ -4592,20 +4895,26 @@
   "P1.CONT.M3_spinor_limit",
   "P1.CONT.M4_finite_size",
   "P1.L0.action_selection_native",
+  "P1.L0.branch_phase",
   "P1.L0.critical_point",
   "P1.L0.dynamics_root",
   "P1.L0.m1all_positivity",
   "P1.L0.m1rep_positivity_uniform",
   "P1.L0.measure_class",
+  "P1.L0.spectral_dimension_branch",
   "P1.L1.refinement",
   "P1.L1.slice_curvature_forced",
   "P1.L1.taste_reduction_native",
   "P1.L2.kd_real_structure",
   "P1.L3.hypercharge_ray_native",
   "P1.L4.ewsb",
+  "P1.L4.majorana_native",
   "P1.L4.one_higgs_doublet",
   "P1.L4.sigma_vacuum_native",
+  "P1.L4.sigma_weighted_class",
   "P1.L5.family_index_native",
+  "P1.L5.flux_nonuniversal",
+  "P1.L5.lattice_index",
   "P1.L6.gauge_kinetic",
   "P1.L6.radion_native",
   "P1.L6.yukawa",
@@ -4705,6 +5014,7 @@
   "P1.L0.scale",
   "P1.L0.transfer_rp_finite",
   "P1.L0.wick",
+  "P1.L0.wick_convention",
   "P1.L1.doubled_carrier",
   "P1.L1.kd_tastes",
   "P1.L1.single_species",
@@ -4727,6 +5037,322 @@
   "P1.L5.three_families"
  ],
  "gates_passed_without_extensions": 0,
+ "extension_independence": {
+  "semantics": "pairwise relation recorded only with a proof/countermodel inside the stated scoped classes (CCDRFinitePath.extension-independence-67); otherwise unknown",
+  "independent": [
+   {
+    "pair": [
+     "X4",
+     "X1a"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X1b"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X2"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X3"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X5"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X6"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X7a"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X7b"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X8"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X9"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X2",
+     "X1a"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X1b"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X3"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X5"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X6"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X7a"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X7b"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X8"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X7b",
+     "X8"
+    ],
+    "witness": "sigma witnesses: S^2 single-flux class gives sigma = 0 (unweighted) and the weighted w=3 class gives sigma != 0 with the family index unchanged"
+   },
+   {
+    "pair": [
+     "X8",
+     "X9"
+    ],
+    "witness": "radion witnesses: S^2 flux with Lambda C/B^2 = 1/2 >= 1/3 has no minimum; Casimir x^(n+2) term gives dS without flux"
+   }
+  ],
+  "implied": [
+   {
+    "from": "X1b",
+    "to": "X1a",
+    "reason": "definitional: a coupling point of the Regge/count action presupposes the count action"
+   },
+   {
+    "from": "X7b",
+    "to": "X7a",
+    "reason": "definitional: sigma != 0 is a vev of the Majorana block"
+   }
+  ],
+  "contradicted": [],
+  "unknown": [
+   [
+    "X1a",
+    "X3"
+   ],
+   [
+    "X1a",
+    "X5"
+   ],
+   [
+    "X1a",
+    "X6"
+   ],
+   [
+    "X1a",
+    "X7a"
+   ],
+   [
+    "X1a",
+    "X7b"
+   ],
+   [
+    "X1a",
+    "X8"
+   ],
+   [
+    "X1a",
+    "X9"
+   ],
+   [
+    "X1b",
+    "X3"
+   ],
+   [
+    "X1b",
+    "X5"
+   ],
+   [
+    "X1b",
+    "X6"
+   ],
+   [
+    "X1b",
+    "X7a"
+   ],
+   [
+    "X1b",
+    "X7b"
+   ],
+   [
+    "X1b",
+    "X8"
+   ],
+   [
+    "X1b",
+    "X9"
+   ],
+   [
+    "X2",
+    "X9"
+   ],
+   [
+    "X3",
+    "X5"
+   ],
+   [
+    "X3",
+    "X6"
+   ],
+   [
+    "X3",
+    "X7a"
+   ],
+   [
+    "X3",
+    "X7b"
+   ],
+   [
+    "X3",
+    "X8"
+   ],
+   [
+    "X3",
+    "X9"
+   ],
+   [
+    "X5",
+    "X6"
+   ],
+   [
+    "X5",
+    "X7a"
+   ],
+   [
+    "X5",
+    "X7b"
+   ],
+   [
+    "X5",
+    "X8"
+   ],
+   [
+    "X5",
+    "X9"
+   ],
+   [
+    "X6",
+    "X7a"
+   ],
+   [
+    "X6",
+    "X7b"
+   ],
+   [
+    "X6",
+    "X8"
+   ],
+   [
+    "X6",
+    "X9"
+   ],
+   [
+    "X7a",
+    "X8"
+   ],
+   [
+    "X7a",
+    "X9"
+   ],
+   [
+    "X7b",
+    "X9"
+   ]
+  ],
+  "counts": {
+   "independent": 20,
+   "implied": 2,
+   "contradicted": 0,
+   "unknown": 33
+  },
+  "largest_proved_pairwise_independent_set": [
+   "X2",
+   "X4",
+   "X7b",
+   "X8"
+  ],
+  "independent_of_all_others_jointly": {
+   "X4": "PROVED (scaling)",
+   "others": "UNKNOWN: joint consistency of all other scenarios not established (T2489)"
+  },
+  "minimal_level_A_union": [
+   "X5",
+   "X6",
+   "X7a",
+   "X7b",
+   "X8"
+  ],
+  "minimal_level_B": "undefined: no Level-B gate satisfiable with all extensions"
+ },
  "SM": "NOT_DERIVED",
  "author_approved": false
 }

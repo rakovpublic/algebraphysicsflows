@@ -1,4 +1,4 @@
-# Session 67 Part 1 — gap register
+# Session 67 Parts 1+2 — gap register
 
 ## Mathematical gaps (Level A)
 
@@ -26,6 +26,22 @@ T2141 (certified Schläfli sign), T2142 (hinge-rank saturation), T2147 (Two-Tier
 
 T2124 (per-record verdicts on the 81 analysis records), T2133 (first order on e₊H), T2138 (joint 11-column rank), T2139, T2140 (in-place downgrades), T2144, T2146 (pilot runs), T2158, T2159, T2174, T2176 (chain lengths), T2180 (S52–S66 NO_GO reclassification), T2187 (per-item Level-B fields), T2192 (per-node Java dump), T2198, T2216, T2217 (extended Z_T), T2220 (extended comparators), T2222 (convex combinations), T2224, T2246, T2305, T2306, T2311, T2316, T2317.
 
-## Not in Part 1
+## Part 2 gaps (Blocks D, F, G, H, K)
 
-Blocks D, F, G, H, K (Part 2) and I, J, L, M, N, O, P (Part 3): T2251–T2290, T2331–T2620.
+| Gap | Node | Status | Note |
+|---|---|---|---|
+| Spectral dimension on the branch | `P1.L0.spectral_dimension_branch` | BLOCKED | needs a metric heat-kernel operator (T2262) |
+| Phase / continuum of the branch | `P1.L0.branch_phase` | NUMERICAL | finite branch is analytic: crossovers only; programme specified (T2287) |
+| Schläfli certificate, Regge boundary terms | `P1.L0.action_rank`, `P1.L0.action_map` | BLOCKED | T2276, T2275 |
+| A_M inclusion | `P1.L4.majorana_native` | NO_GO_SCOPED | existence native, inclusion not forced (X7a) |
+| σ ≠ 0 vacuum | `P1.L4.sigma_vacuum_native`, `P1.L4.sigma_weighted_class` | NO_GO_SCOPED / UNDERDETERMINED | weighted functionals admit σ ≠ 0 (w ≥ 3) |
+| Product-carrier Majorana channels, one loop | — | BLOCKED | T2348, T2340 (1920-dim product carrier not enumerated) |
+| Family index | `P1.L5.flux_nonuniversal` | NO_GO_SCOPED | single abelian flux; non-abelian/orbifold/boundary routes not tested (T2381, T2382, T2400) |
+| Radion | `P1.L6.radion_native` | NO_GO_SCOPED | theorem: native terms give AdS only; Casimir sign not derived |
+| Joint independence | register | UNKNOWN | 33 pairs unknown; joint consistency of scenarios not established (T2489) |
+
+BLOCKED Part 2 tasks: T2262, T2265, T2275, T2276, T2340, T2348, T2357, T2358, T2359, T2362, T2381, T2382, T2390, T2400, T2402, T2404, T2405, T2425. OPEN: T2482.
+
+## Not in Parts 1+2
+
+Blocks I, J, L, M, N, O, P (Part 3): T2441–T2480, T2501–T2620.

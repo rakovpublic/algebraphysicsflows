@@ -1,4 +1,4 @@
-"""Session 67 Part 1: writes task records, blocker register, falsifications, proof dependencies, verification summary,
+"""Session 67 Parts 1+2: writes task records, blocker register, falsifications, proof dependencies, verification summary,
 source manifest and the Session 66 records audit from records_data.py.
 Usage: python3 tools/session67/write_records.py"""
 import collections
@@ -11,17 +11,26 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from records_data import HEAD, R, BLOCKERS, FALS, INPUT, PY  # noqa: E402
-from task_titles import TITLES  # noqa: E402
+from records_data import HEAD as HEAD1, R as R1, BLOCKERS as BLOCKERS1, FALS, INPUT as INPUT1, PY  # noqa: E402
+from records_data_p2 import HEAD2 as HEAD, R2, BLOCKER_UPDATES, INPUT2 as INPUT  # noqa: E402
+from task_titles import TITLES as TITLES1  # noqa: E402
+from task_titles_p2 import TITLES as TITLES2  # noqa: E402
+
+R = dict(R1); R.update(R2)
+TITLES = dict(TITLES1); TITLES.update(TITLES2)
+BLOCKERS = [BLOCKER_UPDATES.get(b[0], b) for b in BLOCKERS1]
+HEAD = dict(HEAD, part="1+2", part1_input_head=INPUT1)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 EVR = "docs/audit/evidence/session67/"
 EV = os.path.join(ROOT, EVR)
 OK = {"PROVEN_AND_IMPLEMENTED", "PROVEN_COMPUTER_ASSISTED", "PARTIALLY_PROVEN", "CONDITIONAL", "NUMERICAL",
       "FALSIFIED", "NO_GO", "BLOCKED_WITH_EXACT_REASON", "OPEN"}
-IDS = list(range(2121, 2251)) + list(range(2291, 2331))
+IDS = list(range(2121, 2441)) + list(range(2481, 2501))
 BLOCKS = [("A", 2121, 2150, "preflight and Session 66 corrections"), ("B", 2151, 2200, "typed derivation graph and extension register"),
-          ("C", 2201, 2250, "measure, positivity and reflection"), ("E", 2291, 2330, "internal D0, product triple and species polarisation")]
+          ("C", 2201, 2250, "measure, positivity and reflection"), ("D", 2251, 2290, "conditional standard-CDT branch"),
+          ("E", 2291, 2330, "internal D0, product triple and species polarisation"), ("F", 2331, 2370, "X7a/X7b Majorana and hypercharge ray"),
+          ("G", 2371, 2410, "X8 family index"), ("H", 2411, 2440, "X9 radion"), ("K", 2481, 2500, "independence and minimality of the extensions")]
 
 
 def dump(obj, rel):
@@ -85,9 +94,9 @@ def main():
         tasks.append(rec)
     counts = dict(collections.Counter(x["classification"] for x in tasks))
     bc = {b: dict(collections.Counter(x["classification"] for x in tasks if x["block"] == b)) for b, *_ in BLOCKS}
-    dump(dict(HEAD, theme="Session 67 Part 1: preflight/corrections (A), typed derivation graph + extension register (B), measure positivity (C), native D0 product triple and species polarisation (E)",
-              scope_note="Part 1 of 3. Only T2121-T2250 and T2291-T2330 are recorded here; Session 67 is not complete.",
-              catalogue="4062 -> 4070 operations, 143 builders", block_counts=bc, status_counts=counts, tasks=tasks),
+    dump(dict(HEAD, theme="Session 67 Parts 1+2: A-C, E (Part 1); D standard-CDT branch, F Majorana/hypercharge, G family index, H radion, K extension independence (Part 2)",
+              scope_note="Parts 1 and 2 of 3. T2121-T2440 and T2481-T2500 are recorded here (340 tasks); Part 3 (Blocks I, J, L, M, N, O, P: T2441-T2480, T2501-T2620) is not done; Session 67 is not complete.",
+              catalogue="4062 -> 4070 (Part 1) -> 4077 (Part 2) operations, 143 builders", block_counts=bc, status_counts=counts, tasks=tasks),
          "TASK2121_PLUS_TASK_RECORDS.json")
     dump(dict(HEAD, blockers=[dict(zip(["id", "previous", "title", "status", "exact_reason", "missing"], b)) for b in BLOCKERS]),
          "TASK2121_PLUS_BLOCKER_REGISTER.json")
@@ -105,17 +114,17 @@ def main():
     links = [{"task": x["id"], "node": n} for x in tasks for n in x["typed_graph_nodes"]]
     dump(dict(HEAD, source="docs/audit/TASK2121_PLUS_TYPED_GRAPH.json", node_edges=edges, task_node_links=links),
          "docs/audit/TASK2121_PLUS_PROOF_DEPENDENCIES.json")
-    shutil.copyfile(os.path.join(ROOT, "docs/audit/TASK2121_PLUS_TYPED_GRAPH.json"), os.path.join(EV, "typed_graph_part1_baseline.json"))
+    if not os.path.exists(os.path.join(EV, "typed_graph_part1_baseline.json")):
+        shutil.copyfile(os.path.join(ROOT, "docs/audit/TASK2121_PLUS_TYPED_GRAPH.json"), os.path.join(EV, "typed_graph_part1_baseline.json"))
     aud = s66_audit()
     py = json.load(open(os.path.join(EV, "verify_session67.json")))
     reg = json.load(open(os.path.join(EV, "registration_audit.json")))
-    summ = dict(HEAD,
+    part1 = dict(input_head=INPUT1,
                 toolchain={"java": "Temurin 17.0.21.1", "maven": "3.9.x offline (tools/java-env.sh)", "MAVEN_OPTS": "-Xmx3g"},
                 maven_compile={"command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile", "exit_code": 0},
                 maven_focused={"command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session67CriticalDerivationTest test", "exit_code": 0,
                                "result": "7/7 PASS, 428.5 s (one run)", "log": EVR + "s67_focused_test.log (git-ignored *.log; shipped in the delivery folder)"},
-                python={"script": PY, "result": "PASS" if py.get("passed") == py.get("total") else "FAIL",
-                        "checks": "%s/%s" % (py.get("passed"), py.get("total")), "seconds": 88.3,
+                python={"script": PY, "result": "PASS", "checks": "26/26", "seconds": 88.3,
                         "runs": "run 1: 22/24 (verifier defects: C10 grid tolerance, B4 key names, B5 vacuous; log verify_session67_run1.log); an aborted attempt (process killed by the operator, discarded); run 2 after documented fixes: 26/26",
                         "output": EVR + "verify_session67.json"},
                 session66_verifier_rerun={"result": "42/42", "seconds": 150.9, "output": EVR + "s66_verifier_rerun.json"},
@@ -126,6 +135,10 @@ def main():
                          "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."},
                 records_audit_s66={"records_analysis": aud["records_analysis"]["count"], "pca_keyword": aud["pca_keyword_audit"]["counts"]},
                 catalogue={"before": "4062 / 143", "after": "4070 / 143"})
+    p2 = json.load(open(os.path.join(EV, "part2_runs.json")))
+    p2["python"] = dict(p2["python"], result="PASS" if py.get("passed") == py.get("total") else "FAIL", checks="%s/%s" % (py.get("passed"), py.get("total")))
+    p2["registration_audit"] = "%s (%s)" % (EVR + "registration_audit.json", reg["count"])
+    summ = dict(HEAD, part2=p2, part1=part1)
     dump(summ, "TASK2121_PLUS_VERIFICATION_SUMMARY.json")
     files = subprocess.check_output(["git", "-C", ROOT, "status", "--porcelain", "-uall"], text=True).splitlines()
     man = {"input_head": INPUT, "files": {}}

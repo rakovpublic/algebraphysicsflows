@@ -60,3 +60,31 @@ Taste decomposition: Comm(Clifford, δ) on e₊H has Q-dim 8 and is the quaterni
 ## 8. Typed graph (Block B)
 
 158 nodes, 0 violations. DERIVED 26, CONDITIONAL 39, NUMERICAL 1, FALSIFIED 0, NO_GO_SCOPED 8, UNDERDETERMINED 3, BLOCKED 43, OPEN 38. P1 Level-A sink BLOCKED (55 ancestors, 40 non-derived); minimum cut 1 (`P1.CONT.M1_continuum_limit`), 33 single cuts. Single-extension changes X1a…X9: 0, 0, 3, 1, 1, 1, 1, 1, 0, 1, 1; synergy X1a+X1b +1, X7a+X7b +13. With all scenarios: P1 N1–N3 and P2–P6 N2 hold counterfactually; residual repair set {M-1, M-2, critical point, EWSB, one Higgs doublet}.
+
+---
+
+# Part 2 (Blocks D, F, G, H, K) — operations in `Session67Part2Derivation`
+
+Section 8 above is the Part 1 graph state; after Part 2 the graph has **170 nodes, 222 edges, 0 violations**: DERIVED 31, CONDITIONAL 40, NUMERICAL 3, FALSIFIED 0, NO_GO_SCOPED 10, UNDERDETERMINED 4, BLOCKED 44, OPEN 38; 34 single-node cuts of the P1 Level-A sink; gates, repair set and synergies unchanged.
+
+## 9. Standard-CDT branch (Block D; `cdt-action-map-67`, `cdt-branch-67`)
+
+Map: (k₀, k₄₁, k₃₂) = (−κ₀−6Δ, κ₄+Δ, κ₄), det −1, integral inverse; S_count = S_CDT symbolically. Δ-coefficient N₄₁ − 6N₀ = Ξ − 20T with flip excess Ξ ∈ [0, 4]: Ξ = 0 on all 192 stacked configurations (T = 3, 4, 5 samples), Ξ ≠ 0 on flips (368). Affine count rank at T = 4: stacked 3, with flips 4. 1↔4 move: ΔN = (1, 6, 0), ΔS = −κ₀ + 6κ₄.
+Gram (unit spacelike, timelike length² t): det Gram₄₁ = t/2 − 3/16, det Gram₃₂ = 3t/4 − 7/16 (thresholds 3/8, 7/12); Lorentzian data have inertia (3,1) for every α > 0; α → −α gives Euclidean-admissible data iff α > 7/12. Regge coefficients at α = 1: k₀ = 5.441399, k₄₁ = k₃₂ = −0.266212, V = 0.0232924 (NUMERICAL values).
+Exact branch (stacked transfer W, Z = tr W^T, cross-checked by path enumeration): m = 1, T = 4, M0, (1,1,1): Z = 16, Z_fix = 8, ⟨N₀⟩ = 22, ⟨N₄₁⟩ = 52, ⟨N₃₂⟩ = 46, Var N₀ = 1, Var N₄₁ = 36, Cov = 6; M1: Z = 335233/165888. m = 2, T = 3, M1, (1/2,1/3,1/2): Z = 305/96, Z_fix = 193/192, ⟨N₄⟩ = 29448/305; labelled/unlabelled ratio 1225/6544, Δ⟨N₀⟩ = −9/122. W inertia at (1/2,1/3,1/2): m = 1 (2,0), m = 2 (2,1). Slice densities: max n₃/n₀ = 4/3 (m = 1), 11/7 (m = 2) < ρ* = 5.69866; first negatively curved slice needs n₀ ≥ 15. Conditional on X1a, X1b, X2.
+
+## 10. Majorana / σ / hypercharge (Block F; `majorana-product-67`)
+
+Face 5, α = 3/4: 16 first-order KO-6 Majorana blocks, 2 Y₊-neutral. Invariants tD = 64, qD = 64, t₂ = 48, t₄ = 576, q₂ = 192; product identities for D_KD⊗1 + Γ⊗X hold exactly. Unweighted spectral class: argmin on the Higgs axis, σ = 0 (NO_GO_SCOPED for X7b); weighted class: least weight with σ ≠ 0 is 3 (UNDERDETERMINED). Under σ ≠ 0: ray a = b (Y₊ = T3R + (B−L)), residual algebra dim 12, kernel order 6, B−L anomaly traces 0, dim ker Y₊ = 2.
+
+## 11. Family index (Block G; `family-flux-67`, `lattice-twisted-index-67`)
+
+Chiral blocks (Γ, colour, Casimir, t, l, dim): (−1,1,0,−1,−1,2), (−1,1,0,1,−1,2), (−1,3,0,−1,1/3,6), (−1,3,0,1,1/3,6), (1,1,−25,0,−1,4), (1,3,−25,0,1/3,12). Universal rays in span{T3R, B−L}: 0. Index on a closed oriented surface = qQ per block, never uniform (NO_GO_SCOPED). Lattice Wilson–Dirac (m = −1) on L×L tori: index −k at L = 4, 6, 8 (k = 1: positive/negative 17/15, 37/35, 65/63), gap 0.80–0.95 (NUMERICAL).
+
+## 12. Radion (Block H; `radion-classify-67`)
+
+V = b^−n P(x), x = b^−2, Q = nP + 2xP′. Native {Λ, B}: x* = −nΛ/((n+2)B), Q′ = (n+2)B, V(b*) = 2Λb*^−n/(n+2) ⇒ every minimum AdS (symbolic n). Quadratic: disc Q = (n+2)²B² − 4n(n+4)ΛC; window r = ΛC/B² ≤ (n+2)²/(4n(n+4)) (w₂ = 1/3, w₆ = 4/15), Minkowski at r = 1/4 (x* = 2, m² = 4 at n = 2), dS for 1/4 < r < w_n; n = 2: r = 3/10 dS, 1/2 none; n = 6, r = 1/8 AdS. Casimir witness (n = 2, P = 3 − 3x + x⁴): dS.
+
+## 13. Extension independence (Block K; `extension-independence-67`)
+
+55 pairs: 20 independent (scoped countermodels), 2 implied (definitional), 0 contradicted, 33 unknown. Largest proved pairwise-independent set {X2, X4, X7b, X8} (brute force, mask 788). Level-A minimal union {X5, X6, X7a, X7b, X8} (mask 992); Level-B union empty (no gate reachable). Joint independence proved only for X4.

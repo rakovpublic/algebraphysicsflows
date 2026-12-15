@@ -118,3 +118,8 @@ This baseline is retained for comparison. Current code fixes registration/overlo
 - Registered operations `CCDRFinitePath.typed-graph-67` (query 0 counts, 1 nodes, 2 scenario mask, 3 rule probes, 4 cuts/repair) and `CCDRFinitePath.extension-register-67` (single-extension changes, pairwise synergy, minimal scenarios); typed flows `DAOModuleFlow.typedGraph67`, `DAOModuleFlow.extensionRegister67`. Scenario masks are explicit inputs; statuses never depend on them; author_approved is always false.
 - Export `docs/audit/TASK2121_PLUS_TYPED_GRAPH.json` (schema `TASK2121_PLUS_TYPED_GRAPH.schema.json`) by `tools/session67/typed_graph.py`; `tools/coverage.py --check` runs `tools/session67/check_typed_graph.py` (schema, export freshness, pax_global_header guard).
 - Measure / product operations: `m1-threshold-67`, `measure-comparison-67`, `m1-all-layer-67`, `reflection-transfer-67`, `product-triple-67`, `species-polarisation-67` (Session67Derivation).
+
+### Session67 Part 2 CURRENT: Part 2 operations
+
+- `mathematics.topology.Session67Part2Derivation` (registered in `CCDRFinitePathSession67Operations`, typed flows in `DAOModuleFlow`): `cdt-action-map-67` [kappa0, Delta, kappa4, alpha], `cdt-branch-67` [y, z, u, m <= 4, T <= 8, measure], `majorana-product-67` [face, alpha, w], `family-flux-67` [face, alpha, a, b, q], `lattice-twisted-index-67` [L, k], `radion-classify-67` [n, Lambda, B, C, F, p], `extension-independence-67` [mode]. All inputs explicit; extension flags are scenario inputs of the typed-graph queries only.
+- The typed-graph export carries `extension_independence` (relations with witnesses; unknown pairs listed, not counted).

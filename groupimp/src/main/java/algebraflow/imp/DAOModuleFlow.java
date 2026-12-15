@@ -2163,4 +2163,32 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> extensionRegister67(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.extension-register-67");
     }
+    /** T2251-T2260/T2271-T2280. cdt-action-map-67. Input [kappa0, Delta, kappa4, alpha]. (Session 67 Part 2) */
+    public static IAlgebraFlow<RationalMatrix> cdtActionMap67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-action-map-67");
+    }
+    /** T2261-T2270/T2281-T2290. cdt-branch-67. Input [y, z, u, m, T, meas]. (Session 67 Part 2) */
+    public static IAlgebraFlow<RationalMatrix> cdtBranch67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-branch-67");
+    }
+    /** T2331-T2370. majorana-product-67. Input [face, alpha, w]. (Session 67 Part 2) */
+    public static IAlgebraFlow<RationalMatrix> majoranaProduct67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.majorana-product-67");
+    }
+    /** T2371-T2400. family-flux-67. Input [face, alpha, a, b, q]. (Session 67 Part 2) */
+    public static IAlgebraFlow<RationalMatrix> familyFlux67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.family-flux-67");
+    }
+    /** T2381-T2387. lattice-twisted-index-67. Input [L, k]. (Session 67 Part 2) */
+    public static IAlgebraFlow<RationalMatrix> latticeTwistedIndex67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.lattice-twisted-index-67");
+    }
+    /** T2411-T2440. radion-classify-67. Input [n, Lambda, B, C, F, p]. (Session 67 Part 2) */
+    public static IAlgebraFlow<RationalMatrix> radionClassify67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.radion-classify-67");
+    }
+    /** T2481-T2500. extension-independence-67. Input [mode]. (Session 67 Part 2) */
+    public static IAlgebraFlow<RationalMatrix> extensionIndependence67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.extension-independence-67");
+    }
 }

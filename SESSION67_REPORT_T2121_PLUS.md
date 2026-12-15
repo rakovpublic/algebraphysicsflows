@@ -1,3 +1,30 @@
+# Session 67 report — Part 2 (T2251–T2290, T2331–T2440, T2481–T2500)
+
+**Session 67 is not complete.** Part 2 covers Blocks D, F, G, H, K (170 tasks) on input `2431ab757d3468b54244f6b58f4d4202514068db`. **SM NOT_DERIVED; 0/36 gates; no extension author-approved.**
+CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+## Headline results
+
+1. **Standard-CDT branch (Block D).** Exact map count action ↔ standard CDT action (det −1). On stacked configurations N₄₁ = 6N₀ − 20T, so Δ is identifiable only with flips (affine rank 3 → 4). det Gram₄₁ = t/2 − 3/16, det Gram₃₂ = 3t/4 − 7/16: α → −α yields Euclidean-admissible data **iff α > 7/12** (X3 is a consistent convention there, not a path-integral theorem). Exact finite branch (Z, profiles, order parameters; labelled ≠ unlabelled) is CONDITIONAL_ON[X1a, X1b, X2]. Finite branch is analytic (crossovers only); all slices positively curved (finite-size artefact). Spectral dimension BLOCKED.
+2. **Majorana / σ / hypercharge (Block F).** 16 native first-order KO-6 Majorana blocks; inclusion not forced → X7a is an inclusion choice. Product identity ⇒ σ = 0 for all positive moments (X7b NO_GO_SCOPED, unweighted); weighted functionals give σ ≠ 0 from weight 3 (UNDERDETERMINED). Under X7b: Y₊ = T3R + (B−L), algebra dim 12, Z₆, anomalies 0.
+3. **Family index (Block G).** Index qQ per chiral block for any single abelian flux in span{T3R, B−L}: never universal (X8 NO_GO_SCOPED); q is an input; lattice twisted index −k at L = 4, 6, 8 (NUMERICAL). 3 was only a comparison target.
+4. **Radion (Block H).** Theorem (symbolic n): native {Λ, B} gives AdS minima only (X9 NO_GO_SCOPED natively). Flux window ΛC/B² ≤ (n+2)²/(4n(n+4)), Minkowski at 1/4 (codimension 1); Casimir-type witness gives dS (sign not derived).
+5. **Independence (Block K).** 20 independent / 2 implied / 0 contradicted / 33 unknown pairs; largest proved independent set {X2, X4, X7b, X8}; joint independence proved only for X4; no candidate eliminated; Level-A minimal union {X5, X6, X7a, X7b, X8}; Level B unreachable.
+
+## Record counts (170)
+
+PROVEN_AND_IMPLEMENTED 80, PROVEN_COMPUTER_ASSISTED 32, PARTIALLY_PROVEN 19, BLOCKED_WITH_EXACT_REASON 18, CONDITIONAL 11, NO_GO 6, NUMERICAL 3, OPEN 1.
+
+## Verification
+
+Maven compile exit 0 (final test-compile 22 s); focused `Session67CriticalDerivationTest` **13/13** (691.3 s; launch 1 failed at test compilation, no test executed); `verify_session67.py` (Parts 1+2) **39/39** in 122.1 s (one run); registration audit 15/15; `sync_native_catalog --check` 0, `coverage.py --check` 0, `generate_path_status.py --check` 0, `git diff --check` 0. Full suites NOT_RUN_RESOURCE_LIMIT.
+
+## Files (Part 2)
+
+`groupimp/src/main/java/mathematics/topology/Session67Part2Derivation.java` (7 operations), records/registers updated in place (`TASK2121_PLUS_*`), typed graph 170 nodes with `extension_independence`, `docs/audit/TASK2121_PLUS_{AUTHOR_DECISION_PACKET,MATHEMATICAL_RESULTS,GAP_REGISTER}.md`, extension register (independence fields), `tools/session67/{records_data_p2,task_titles_p2,update_register_p2,update_status_p2}.py`, handoff `SESSION67_PART2_HANDOFF.md`.
+
+---
+
 # Session 67 report — Part 1 (T2121–T2250, T2291–T2330)
 
 **Session 67 is not complete.** This report covers Part 1 (Blocks A, B, C, E; 170 tasks). **SM NOT_DERIVED; 0/36 gates; no extension author-approved.**

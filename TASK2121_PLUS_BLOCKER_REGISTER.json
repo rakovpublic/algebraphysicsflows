@@ -1,16 +1,17 @@
 {
  "session": 67,
- "part": 1,
+ "part": "1+2",
  "date": "2026-12-15",
- "input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
- "input_parent": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "input_head": "2431ab757d3468b54244f6b58f4d4202514068db",
+ "input_note": "user push of the Part 1 commit 45fe8ad (same tree plus a re-added pax_global_header)",
  "branch": "ccdr-derivation-audit",
  "SM": "NOT_DERIVED",
  "gates_passed": "0/36",
  "author_approved": false,
  "paths": "P1-P6 independent; nothing transferred between paths without an explicit MAP node",
  "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
- "next_part": "Part 2: Blocks D, F, G, H, K (T2251-T2290, T2331-T2440, T2481-T2500)",
+ "next_part": "Part 3: Blocks I, J, L, M, N, O, P (T2441-T2480, T2501-T2620); next task T2621 after Part 3 is assigned",
+ "part1_input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
  "blockers": [
   {
    "id": "B1",
@@ -32,9 +33,9 @@
    "id": "B3",
    "previous": "S66 B3",
    "title": "Wick prescription",
-   "status": "BLOCKED (unchanged)",
-   "exact_reason": "alpha -> -alpha not derived",
-   "missing": "Part 2 Block D"
+   "status": "PARTIALLY_RESOLVED (Session 67 Part 2)",
+   "exact_reason": "convention table fixed; alpha -> -alpha maps Lorentzian (3,1) data to Euclidean-admissible Gram data iff alpha > 7/12; path-integral rotation not derived",
+   "missing": "X3 (author)"
   },
   {
    "id": "B4",
@@ -64,9 +65,9 @@
    "id": "B7",
    "previous": "S66 B7",
    "title": "Radion stabilisation",
-   "status": "BLOCKED (unchanged)",
-   "exact_reason": "declared parameter sets only",
-   "missing": "Part 2 Block H"
+   "status": "NO_GO_SCOPED natively (theorem, Session 67 Part 2)",
+   "exact_reason": "native {Lambda, B}: every minimum AdS for all n; flux window Lambda C/B^2 <= (n+2)^2/(4n(n+4)), Minkowski at 1/4 (codim 1); Casimir-type term gives dS without flux (sign not derived)",
+   "missing": "X9 (or X8 inside the window)"
   },
   {
    "id": "B8a",

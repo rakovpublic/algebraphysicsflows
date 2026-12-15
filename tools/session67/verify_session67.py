@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Session 67 Part 1 independent verifier (T2121-T2250, T2291-T2330).
+"""Session 67 Parts 1+2 independent verifier (Part 1: T2121-T2250, T2291-T2330; Part 2: T2251-T2290, T2331-T2440, T2481-T2500).
 
 Pure Python (fractions, sympy, numpy) over the Session-65/66 Python ports (tools/session65/s65lib.py, tools/session66/s66lib.py). It never calls Java and never
 reads a Java *conclusion*. Two inputs are Java-written *data* files: the native Session-57 internal factor matrices and the Session-66 field-base Clifford
@@ -409,18 +409,18 @@ def prop(nodes):
 st, rounds = prop(nodes)
 agree = all(st[k][0] == nodes[k]["status"] and sorted(st[k][1]) == nodes[k]["conditional_on"] for k in nodes)
 cnt = Counter(v[0] for v in st.values())
-want_c = {"DERIVED": 26, "CONDITIONAL": 39, "NUMERICAL": 1, "NO_GO_SCOPED": 8, "UNDERDETERMINED": 3, "BLOCKED": 43, "OPEN": 38}
-check("B1 typed graph: independent fixpoint propagation of the section-0.8 AND/OR rules from the exported JSON reproduces every status and CONDITIONAL_ON set", agree and len(st) == 158, {"rounds": rounds})
-check("B2 typed graph: 158 nodes, 209 edges, 0 violations; counts DERIVED 26 / CONDITIONAL 39 / NUMERICAL 1 / FALSIFIED 0 / NO_GO 8 / UNDERDETERMINED 3 / BLOCKED 43 / OPEN 38",
-      dict(cnt) == want_c and TG["n_edges"] == 209 and TG["violations"] == [], dict(cnt))
+want_c = {"DERIVED": 31, "CONDITIONAL": 40, "NUMERICAL": 3, "NO_GO_SCOPED": 10, "UNDERDETERMINED": 4, "BLOCKED": 44, "OPEN": 38}
+check("B1 typed graph: independent fixpoint propagation of the section-0.8 AND/OR rules from the exported JSON reproduces every status and CONDITIONAL_ON set", agree and len(st) == 170, {"rounds": rounds})
+check("B2 typed graph: 170 nodes, 222 edges, 0 violations; counts DERIVED 31 / CONDITIONAL 40 / NUMERICAL 3 / FALSIFIED 0 / NO_GO 10 / UNDERDETERMINED 4 / BLOCKED 44 / OPEN 38",
+      dict(cnt) == want_c and TG["n_edges"] == 222 and TG["violations"] == [], dict(cnt))
 gates = {k: v for k, v in nodes.items() if v["kind"] == "GATE"}
 okG = len(gates) == 36 and all(v["status"] != "DERIVED" for v in gates.values()) and sum(1 for v in gates.values() if v["sat_with_all_extensions"]) == 8 \
     and all(v["status"] != "DERIVED" for v in nodes.values() if v["kind"] == "SINK")
 check("B3 36 gates: none DERIVED (SM NOT_DERIVED); 8 Level-A gates hold only counterfactually with all extensions; no sink holds", okG)
 okX = TG["pairwise_synergy"] == {"X.X1a+X.X1b": 1, "X.X7a+X.X7b": 13} and [len(TG["load_bearing_single"][e]) for e in TG["extensions"]] == [0, 0, 3, 1, 1, 1, 1, 1, 0, 1, 1] \
     and TG["P1_minimum_repair_set_all_extensions"] == ["P1.CONT.M1_continuum_limit", "P1.CONT.M2_positivity_all_sizes", "P1.L0.critical_point", "P1.L4.ewsb", "P1.L4.one_higgs_doublet"] \
-    and len(TG["P1_single_node_cuts"]) == 33 and TG["author_approved"] is False and TG["SM"] == "NOT_DERIVED"
-check("B4 extension register: single-extension changes [0,0,3,1,1,1,1,1,0,1,1], synergy X1a+X1b = 1, X7a+X7b = 13; P1 repair set of 5; 33 single-node cuts; author_approved false", okX)
+    and len(TG["P1_single_node_cuts"]) == 34 and TG["author_approved"] is False and TG["SM"] == "NOT_DERIVED"
+check("B4 extension register: single-extension changes [0,0,3,1,1,1,1,1,0,1,1], synergy X1a+X1b = 1, X7a+X7b = 13; P1 repair set of 5; 34 single-node cuts; author_approved false", okX)
 # continuum rule probe: a FINITE_EXACT dependency listed in continuum_required never satisfies it
 # continuum rule probe on a copy: make P1.CONT.M1_continuum_limit a PROVED FINITE_EXACT leaf; P1.L0.dynamics_root (which lists it in continuum_required) must stay BLOCKED
 import copy  # noqa: E402
@@ -435,6 +435,168 @@ check("B5 continuum rule probe: a FINITE_EXACT node cannot satisfy a continuum_r
 viol = [(k, d) for k, v in nodes.items() for d in v["all_of"] + [x for a in v["any_of"] for x in a] if v["path"] != nodes[d]["path"] and "X" not in (v["path"], nodes[d]["path"]) and v["kind"] != "MAP"]
 check("B6 path isolation: no cross-path dependency outside MAP nodes in the exported graph", viol == [], {"violations": viol[:5]})
 
+
+# ====================================================================================== Session 67 Part 2 (Blocks D, F, G, H, K)
+sys.path.insert(0, str(ROOT / "tools/session66")); import s66lib as SL  # noqa: E402
+# D1 coupling map and stacked Delta-degeneracy (symbolic + ensembles)
+k0_, D_, k4_, N0s, N41s, N32s, Ts = sp.symbols('kappa0 Delta kappa4 N0 N41 N32 T')
+Amap = sp.Matrix([[-1, -6, 0], [0, 1, 1], [0, 0, 1]])
+S_rep = Amap * sp.Matrix([k0_, D_, k4_]); S_count = (S_rep.T * sp.Matrix([N0s, N41s, N32s]))[0]
+S_cdt = -(k0_ + 6 * D_) * N0s + k4_ * (N41s + N32s) + D_ * N41s
+okD1 = Amap.det() == -1 and all(x.is_integer for x in Amap.inv()) and sp.expand(S_count - S_cdt) == 0
+dS_dDelta = sp.expand(sp.diff(S_count.subs(N41s, 6 * N0s - 20 * Ts), D_))
+okD1 &= sp.simplify(dS_dDelta + 20 * Ts) == 0
+st_rows = []; x_rows = []; xi = []
+for TT in (3, 4, 5):
+    for sl, ly in L.configurations(TT, 1, 400 if TT == 3 else 120):
+        c, _ = L.invariants(L.build(sl, ly, TT), TT); st_rows.append(c)
+    for sl, ly in SL.xconfigs(TT, 1, 400):
+        c, _ = L.invariants(SL.xbuild(sl, ly, TT), TT); x_rows.append(c); xi.append(c['N41'] - 6 * c['N0'] + 20 * TT)
+stack_ok = all(c['N41'] == 6 * c['N0'] - 20 * c['T'] for c in st_rows)
+def aff_rank(rows_): return sp.Matrix([[c['N0'], c['N41'], c['N32'], 1] for c in rows_]).rank() if rows_ else 0
+r4s = aff_rank([c for c in st_rows if c['T'] == 4]); r4x = aff_rank([c for c in x_rows if c['T'] == 4])
+okD1 &= stack_ok and len(st_rows) == 192 and len(x_rows) == 368 and (min(xi), max(xi)) == (0, 4) and (r4s, r4x) == (3, 4)
+check("D1 coupling map k = A(kappa0, Delta, kappa4), det A = -1, integral inverse, S_count = S_CDT symbolically; N41 = 6N0 - 20T on all 192 stacked configs so dS/dDelta = -20T (a constant at fixed T) there; "
+      "368 flip configs: Xi in [0,4], affine rank at T = 4: stacked 3, with flips 4 (Delta identifiable only with flips)", okD1, {"xi": [min(xi), max(xi)], "affine_rank_T4": [r4s, r4x]})
+# D2 Gram determinants, thresholds, Lorentzian inertia
+tau = sp.symbols('tau')
+def gram5(lows, t):
+    v = [0] * lows + [1] * (5 - lows); d = lambda i, j: 0 if i == j else (1 if v[i] == v[j] else t)
+    return sp.Matrix(4, 4, lambda a, b: sp.Rational(1, 2) * (d(0, a + 1) + d(0, b + 1) - d(a + 1, b + 1)))
+g41 = sp.expand(gram5(4, tau).det()); g32 = sp.expand(gram5(3, tau).det())
+okD2 = g41 == tau / 2 - sp.Rational(3, 16) and g32 == 3 * tau / 4 - sp.Rational(7, 16) and sp.solve(g41, tau) == [sp.Rational(3, 8)] and sp.solve(g32, tau) == [sp.Rational(7, 12)]
+lor = [ldl_inertia([[F(str(e)) for e in r] for r in gram5(k, -a).tolist()]) for k in (4, 3) for a in (sp.Rational(1, 2), sp.Rational(3, 4), sp.Integer(1), sp.Rational(83, 4))]
+euc = [ldl_inertia([[F(str(e)) for e in r] for r in gram5(k, a).tolist()]) for k in (4, 3) for a in (sp.Rational(3, 4), sp.Rational(83, 4), sp.Rational(327, 100))]
+okD2 &= all(x == (3, 1, 0) for x in lor) and all(x == (4, 0, 0) for x in euc)
+check("D2 Gram det G41 = tau/2 - 3/16, G32 = 3tau/4 - 7/16 (thresholds 3/8, 7/12); tau = alpha Euclidean (4,0,0) at the S62 admissible alpha 3/4, 83/4, 327/100; tau = -alpha Lorentzian (3,1,0)", okD2, {"det41": str(g41), "det32": str(g32)})
+# D3 finite branch by path enumeration (independent of the Java trace formulas)
+def branch(m, T, y, z, u, meas):
+    Dm = stk(m); W = mats(Dm, orient(m), y, z, u)['M1' if meas else 'M0']; s = Dm['s']; n0, n3 = Dm['n0'], Dm['n3']
+    Z = F(0); m0 = m41 = m32 = F(0); q00 = q44 = q04 = F(0)
+    for path in itertools.product(range(s), repeat=T):
+        w = F(1); a0 = a41 = a32 = 0
+        for t in range(T):
+            i, j = path[t], path[(t + 1) % T]; w *= W[i][j]
+            if w == 0: break
+            nn = min(n3[i], n3[j]); a41 += 2 * nn + (0 if i == j else 3); a32 += 2 * nn
+        if w == 0: continue
+        a0 = sum(n0[p] for p in path); Z += w; m0 += w * a0; m41 += w * a41; m32 += w * a32; q00 += w * a0 * a0; q44 += w * a41 * a41; q04 += w * a0 * a41
+    e0, e41, e32 = m0 / Z, m41 / Z, m32 / Z
+    return dict(Z=Z, N0=e0, N41=e41, N32=e32, var0=q00 / Z - e0 ** 2, var41=q44 / Z - e41 ** 2, cov=q04 / Z - e0 * e41)
+b1 = branch(1, 4, F(1), F(1), F(1), 0); b2 = branch(2, 3, F(1), F(1), F(1), 1); b2u = branch(2, 3, F(1), F(1), F(1), 0)
+Dm2 = stk(2); i0 = Dm2['n0'].index(5); W2 = mats(Dm2, orient(2), F(1), F(1), F(1))['M1']
+P3 = sp.Matrix([[sp.Rational(e.numerator, e.denominator) for e in r] for r in W2]) ** 3; zfix = F(str(P3[i0, i0]))
+okD3 = (b1['Z'], b1['N0'], b1['N41'], b1['N32'], b1['var0'], b1['var41'], b1['cov']) == (16, 22, 52, 46, 1, 36, 6) and b2['Z'] == F(305, 96) and zfix == F(193, 192) \
+    and b2['N41'] + b2['N32'] == F(29448, 305) and b2['N0'] / (b2['N41'] + b2['N32']) == F(1225, 6544) and b2u['N0'] - b2['N0'] == F(-9, 122)
+inW = [ldl_inertia(mats(stk(m), orient(m), F(1, 2), F(1, 3), F(1, 2))['M1']) for m in (1, 2)]
+okD3 &= inW == [(2, 0, 0), (2, 1, 0)]
+check("D3 finite branch by explicit path enumeration: m=1,T=4,M0,(1,1,1): Z=16, <N0>=22, <N41>=52, <N32>=46, Var N0=1, Var N41=36, Cov=6; m=2,T=3,M1: Z=305/96, Z_fix=193/192, "
+      "<N4>=29448/305, <N0>/<N4>=1225/6544, unlabelled-labelled <N0> = -9/122; W inertia at (1/2,1/3,1/2): m=1 (2,0,0), m=2 (2,1,0) (u = 1/2 between u*(1) and u*(2))", okD3,
+      {"m1": {k: str(v) for k, v in b1.items()}, "inertia": inW})
+rho = 2 * math.pi / (6 * math.acos(1 / 3) - 2 * math.pi); nmin = next(n_ for n_ in range(4, 100) if (n_ - 3) / 2 > rho)
+okD4 = abs(rho - 5.69866) < 1e-4 and nmin == 15 and all(Dm['n3'][k] < 3 * Dm['n0'][k] for m in (1, 2, 3) for Dm in [stk(m)] for k in range(Dm['s'])) \
+    and max(F(stk(2)['n3'][k], stk(2)['n0'][k]) for k in range(stk(2)['s'])) == F(11, 7)
+check("D4 slice curvature: rho* = 5.69866; neighbourly bound n3 <= n0(n0-3)/2 gives n3/n0 < rho* for n0 <= 14 (first possible negative slice n0 = 15); stacked states have n3/n0 < 3 (max 11/7 at m = 2)", okD4, {"rho*": rho, "nmin": nmin})
+
+# F: Majorana sigma on the product (Java-written matrices used as data)
+p2 = json.loads((EV / "part2_internal_matrices.json").read_text())
+T3R, BLm, Pt, Am = jm(p2["T3R"]), jm(p2["BL"]), jm(p2["Pt"]), jm(p2["A"]); Yp = T3R + BLm
+Zn = sp.zeros(n, n); D2m = sp.diag(D0, D0); TA = sp.Matrix(sp.BlockMatrix([[Zn, Am], [Am, Zn]]))
+TA2 = TA * TA; D22 = D2m * D2m
+tD, qD, t2, t4 = D22.trace(), (D22 * D22).trace(), TA2.trace(), (TA2 * TA2).trace(); q2 = 4 * (D22 * TA2).trace() + 2 * (D2m * TA * D2m * TA).trace()
+okF1 = (Yp * Am - Am * Yp).is_zero_matrix and (tD, qD, t2, t4, q2) == (64, 64, 48, 576, 192) and (D2m * TA).trace() == 0
+def vmin(w):  # independent numerical global minimisation on x, y >= 0 (grid + local refinement)
+    f = lambda x, y_: -(float(tD) * x + w * float(t2) * y_) + float(qD) * x * x + float(q2) * x * y_ + float(t4) * y_ * y_
+    best = (0.0, 0.0, 0.0)
+    for x in np.linspace(0, 2, 401):
+        for y_ in np.linspace(0, 1, 401):
+            v = f(x, y_)
+            if v < best[0]: best = (v, x, y_)
+    return best
+v1, v3 = vmin(1.0), vmin(3.0)
+okF1 &= v1[2] < 1e-9 and v3[2] > 1e-3 and abs(v1[0] + 16.0) < 1e-6
+# product identity with the 30-cell KD factor (numpy, exact integer arithmetic in float64 range)
+DKn = np.array(DK.tolist(), dtype=float); GKn = np.array(GK.tolist(), dtype=float); Xn = np.array((D2m + TA).tolist(), dtype=float); NK = DKn.shape[0]; NI = Xn.shape[0]
+Pn = np.kron(DKn, np.eye(NI)) + np.kron(GKn, Xn); P2n = Pn @ Pn
+tK2, tK4, tX2, tX4 = np.trace(DKn @ DKn), np.trace(np.linalg.matrix_power(DKn, 4)), np.trace(Xn @ Xn), np.trace(np.linalg.matrix_power(Xn, 4))
+okF2 = abs(np.trace(P2n) - (NI * tK2 + NK * tX2)) < 1e-6 and abs(np.trace(P2n @ P2n) - (NI * tK4 + 2 * tK2 * tX2 + NK * tX4)) < 1e-3
+# hypercharge ray and residual algebra
+cA, cB = T3R * Am - Am * T3R, BLm * Am - Am * BLm; Mray = sp.Matrix.hstack(cA.reshape(n * n, 1), cB.reshape(n * n, 1)); ns_ = Mray.nullspace()
+gens13 = col + wk + [T3R, BLm]; Mg = sp.Matrix.hstack(*[(g_ * Am - Am * g_).reshape(n * n, 1) for g_ in gens13])
+okF3 = len(ns_) == 1 and ns_[0][0] == ns_[0][1] and len(Mg.nullspace()) == 12
+check("F1 sigma slice (independent traces): tD=64, qD=64, t2=48, t4=576, q2=192; numerical global minimum: w = 1 on the Higgs axis (V = -16, sigma = 0), w = 3 with sigma != 0 (weighted class witness)", okF1,
+      {"w1": v1, "w3": v3})
+check("F2 product identity on the 30-cell KD factor (dim 1920): Tr P^2 = N_int Tr D_KD^2 + N_KD Tr X^2, Tr P^4 = N_int Tr D_KD^4 + 2 Tr D_KD^2 Tr X^2 + N_KD Tr X^4 (product potential = internal one with shifted f2)", okF2,
+      {"NK": NK, "NI": NI})
+check("F3 [a T3R + b BL, A] = 0 has the one-dimensional solution a = b (Y+); 12 of the 13 gauge directions commute with A (su3 + su2 + u1_Y residual)", okF3, {"ray": [str(x) for x in ns_[0]] if ns_ else None})
+
+# G: family flux (numpy joint eigen-decomposition) and lattice index
+Jn = np.array(J.tolist(), dtype=float); ops = [np.array(G.tolist(), dtype=float), np.array(Pt.tolist(), dtype=float), -np.array(T3R.tolist(), dtype=float) @ Jn / 12, -np.array(BLm.tolist(), dtype=float) @ Jn / 12]
+rng = np.random.default_rng(67); comb = sum(c * o for c, o in zip(rng.normal(size=4), ops)); ev, V = np.linalg.eig(comb); blocks = {}
+for k_ in range(n):
+    v = V[:, k_]; lab = tuple(F(int(round(float(np.real(np.vdot(v, o @ v) / np.vdot(v, v))) * 3)), 3) for o in ops)
+    blocks[lab] = blocks.get(lab, 0) + 1
+tl = sorted({(b[2], b[3]) for b in blocks}); tls = [(sp.Rational(p_.numerator, p_.denominator), sp.Rational(q_.numerator, q_.denominator)) for p_, q_ in tl]; a_, b_ = sp.symbols('a b'); univ = []
+for signs in itertools.product((1, -1), repeat=len(tl) - 1):
+    eqs = [a_ * (tls[i][0] - s_ * tls[0][0]) + b_ * (tls[i][1] - s_ * tls[0][1]) for i, s_ in zip(range(1, len(tls)), signs)]
+    sol = sp.linsolve(eqs, [a_, b_])
+    for so in sol:
+        val = so[0] * tls[0][0] + so[1] * tls[0][1]
+        if sp.simplify(val) != 0: univ.append(so)
+okG1 = len(blocks) == 6 and sum(blocks.values()) == 32 and set(tl) == {(F(-1), F(-1)), (F(1), F(-1)), (F(-1), F(1, 3)), (F(1), F(1, 3)), (F(0), F(-1)), (F(0), F(1, 3))} and univ == []
+check("G1 family flux: joint (Gamma, colour, t, l) decomposition gives 6 chiral blocks (real dims sum 32); no non-zero (a, b) makes |a t + b l| equal on all blocks (all sign patterns): "
+      "no universal single abelian flux in span(T3R, B-L); index q Q is genus-independent (Riemann-Roch)", okG1, {str(k): v for k, v in blocks.items()})
+def wilson_index(Lx, k):
+    Vn = Lx * Lx; N = 2 * Vn; H = np.zeros((N, N), dtype=complex); phi = 2 * np.pi * k / Vn
+    s1 = np.array([[0, 1], [1, 0]], dtype=complex); s2 = np.array([[0, -1j], [1j, 0]]); s3 = np.diag([1.0, -1.0]).astype(complex); I2 = np.eye(2)
+    for x in range(Lx):
+        for y_ in range(Lx):
+            s_ = x * Lx + y_; H[2 * s_:2 * s_ + 2, 2 * s_:2 * s_ + 2] += (-1 + 2) * I2
+            for mu, sm in ((0, s1), (1, s2)):
+                xf, yf = (x + (mu == 0)) % Lx, (y_ + (mu == 1)) % Lx; sf = xf * Lx + yf
+                U = np.exp(1j * (phi * x if mu == 1 else (-phi * Lx * y_ if x == Lx - 1 else 0.0)))
+                H[2 * s_:2 * s_ + 2, 2 * sf:2 * sf + 2] += -0.5 * (I2 - sm) * U
+                H[2 * sf:2 * sf + 2, 2 * s_:2 * s_ + 2] += -0.5 * (I2 + sm) * np.conj(U)
+    Hh = np.kron(np.eye(Vn), s3) @ H; assert np.allclose(Hh, Hh.conj().T)
+    e = np.linalg.eigvalsh(Hh); return int((np.sum(e < 0) - np.sum(e > 0)) // 2), float(np.min(np.abs(e)))
+lat = {(Lx, k): wilson_index(Lx, k) for Lx in (4, 6, 8) for k in (1, 2, -1)}
+okG2 = all(lat[(Lx, k)][0] == -k for Lx in (4, 6, 8) for k in (1, 2, -1)) and min(v[1] for v in lat.values()) > 0.3
+check("G2 lattice Wilson-Dirac (m = -1) twisted index on the L x L torus (independent numpy build, Landau gauge): index = -k for k = 1, 2, -1 at L = 4, 6, 8; spectral gap > 0.3 (NUMERICAL)", okG2,
+      {f"{a}": v for a, v in lat.items()})
+
+# H: radion classification (symbolic n)
+nS, Ls, Bs, Cs, xs = sp.symbols('n Lambda B C x', real=True)
+Pn_ = Ls + Bs * xs; Qn_ = sp.expand(nS * Pn_ + 2 * xs * sp.diff(Pn_, xs)); xst = sp.solve(Qn_, xs)[0]
+okH1 = sp.simplify(Pn_.subs(xs, xst) - 2 * Ls / (nS + 2)) == 0 and sp.simplify(sp.diff(Qn_, xs) - (nS + 2) * Bs) == 0 and sp.simplify(xst + nS * Ls / ((nS + 2) * Bs)) == 0
+Pq = Ls + Bs * xs + Cs * xs ** 2; Qq = sp.expand(nS * Pq + 2 * xs * sp.diff(Pq, xs))
+disc = sp.factor(sp.discriminant(Qq, xs)); res = sp.factor(sp.resultant(Pq, Qq, xs))
+okH2 = sp.simplify(disc - ((nS + 2) ** 2 * Bs ** 2 - 4 * nS * (nS + 4) * Ls * Cs)) == 0 and sp.simplify(res.subs(Ls, Bs ** 2 / (4 * Cs))) == 0
+def classify(n_, P):
+    x = sp.symbols('x'); P = sp.sympify(P).subs(sp.Symbol('x'), x); Q = sp.expand(n_ * P + 2 * x * sp.diff(P, x)); out = []
+    for r_ in sp.Poly(Q, x).real_roots():
+        if r_ <= 0: continue
+        q1 = sp.sign(sp.N(sp.diff(Q, x).subs(x, r_), 60)); v_ = sp.N(P.subs(x, r_), 60)
+        if q1 > 0: out.append('AdS' if v_ < -1e-40 else 'M' if abs(v_) < 1e-40 else 'dS')
+    return out
+xx = sp.Symbol('x'); R_ = sp.Rational
+cases = {"n2 r=3/10": classify(2, 1 - xx + R_(3, 10) * xx ** 2), "n2 r=1/4": classify(2, 1 - xx + R_(1, 4) * xx ** 2), "n2 r=1/2": classify(2, 1 - xx + R_(1, 2) * xx ** 2),
+         "n6 r=1/8": classify(6, 1 - xx + R_(1, 8) * xx ** 2), "n2 Casimir x^4": classify(2, 3 - 3 * xx + xx ** 4), "native n=1..8": [classify(k, -1 + 2 * xx) for k in range(1, 9)]}
+okH3 = cases["n2 r=3/10"] == ['dS'] and cases["n2 r=1/4"] == ['M'] and cases["n2 r=1/2"] == [] and cases["n6 r=1/8"] == ['AdS'] and cases["n2 Casimir x^4"] == ['dS'] and all(c == ['AdS'] for c in cases["native n=1..8"])
+check("H1 native class {Lambda, B} (symbolic n): unique stationary point x* = -n Lambda/((n+2)B), Q' = (n+2)B, V = 2 Lambda b^-n/(n+2): every minimum AdS", okH1)
+check("H2 window (symbolic n): disc Q = (n+2)^2 B^2 - 4n(n+4) Lambda C, so a minimum needs Lambda C/B^2 <= (n+2)^2/(4n(n+4)); P and Q share a root on Lambda C/B^2 = 1/4 (Minkowski, codim 1)", okH2, {"disc": str(disc)})
+check("H3 exact instances: n=2 r=3/10 dS, r=1/4 Minkowski, r=1/2 none (S^2 flux window 1/3), n=6 r=1/8 AdS, Casimir x^(n+2) witness (n=2: 3 - 3x + x^4) dS without flux, native n=1..8 AdS", okH3, cases)
+
+# K: independence matrix bookkeeping and witnesses (recomputed here)
+EXTN = ["X1a", "X1b", "X2", "X3", "X4", "X5", "X6", "X7a", "X7b", "X8", "X9"]
+indep = {frozenset(p) for p in [("X4", e) for e in EXTN if e != "X4"] + [("X2", e) for e in ("X1a", "X1b", "X3", "X5", "X6", "X7a", "X7b", "X8")] + [("X7b", "X8"), ("X8", "X9")]}
+implied = {("X1b", "X1a"), ("X7b", "X7a")}; pairs = [frozenset(p) for p in itertools.combinations(EXTN, 2)]
+unknown = [p for p in pairs if p not in indep and p not in {frozenset(q) for q in implied}]
+best = max((c for r_ in range(1, 12) for c in itertools.combinations(EXTN, r_) if all(frozenset(q) in indep for q in itertools.combinations(c, 2))), key=len)
+bm0 = branch(1, 3, F(1, 2), F(1, 3), F(1, 2), 0)['N0']; bm1 = branch(1, 3, F(1, 2), F(1, 3), F(1, 2), 1)['N0']
+okK = len(indep) == 20 and len(implied) == 2 and len(unknown) == 33 and set(best) == {"X2", "X4", "X7b", "X8"} and bm0 != bm1 and cases["n2 r=1/2"] == [] and cases["n2 Casimir x^4"] == ['dS'] and okF1
+check("K1 extension independence: 20 independent, 2 implied (X1b => X1a, X7b => X7a), 33 unknown; largest proved pairwise-independent set {X2, X4, X7b, X8} (size 4, brute force); witnesses recomputed: "
+      "M0 vs M1 <N0> differ, S^2 flux without minimum, Casimir minimum without flux, sigma = 0 / sigma != 0 (weighted)", okK, {"best": best, "M0_N0": str(bm0), "M1_N0": str(bm1)})
+
 # ====================================================================================== repository hygiene
 import subprocess  # noqa: E402
 tracked = subprocess.run(["git", "ls-files", "pax_global_header"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
@@ -442,7 +604,7 @@ check("H1 pax_global_header is not tracked", tracked == "", tracked or None)
 sys.path.insert(0, str(ROOT / "tools/session67")); from check_typed_graph import errors as tg_errors  # noqa: E402
 te = tg_errors(); check("H2 typed-graph JSON validates against TASK2121_PLUS_TYPED_GRAPH.schema.json (+ NOT_APPLICABLE / NONE / scope rules)", te == [], te[:5] or None)
 
-summary = {"session": 67, "part": 1, "tasks": "T2121-T2250, T2291-T2330", "checks": checks, "passed": sum(c["pass"] for c in checks), "total": len(checks), "seconds": round(time.time() - t0, 1),
+summary = {"session": 67, "part": "1+2", "tasks": "T2121-T2440, T2481-T2500", "checks": checks, "passed": sum(c["pass"] for c in checks), "total": len(checks), "seconds": round(time.time() - t0, 1),
            "values": values, "note": "Independent pure-Python recomputation (s65lib/s66lib ports, sympy, numpy). Java-written matrices are used only as data; Java conclusions are not read."}
 OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text(json.dumps(summary, indent=1, default=str))
 print(f"{summary['passed']}/{summary['total']} checks passed in {summary['seconds']} s")

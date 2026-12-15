@@ -1,16 +1,17 @@
 {
  "session": 67,
- "part": 1,
+ "part": "1+2",
  "date": "2026-12-15",
- "input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
- "input_parent": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "input_head": "2431ab757d3468b54244f6b58f4d4202514068db",
+ "input_note": "user push of the Part 1 commit 45fe8ad (same tree plus a re-added pax_global_header)",
  "branch": "ccdr-derivation-audit",
  "SM": "NOT_DERIVED",
  "gates_passed": "0/36",
  "author_approved": false,
  "paths": "P1-P6 independent; nothing transferred between paths without an explicit MAP node",
  "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
- "next_part": "Part 2: Blocks D, F, G, H, K (T2251-T2290, T2331-T2440, T2481-T2500)",
+ "next_part": "Part 3: Blocks I, J, L, M, N, O, P (T2441-T2480, T2501-T2620); next task T2621 after Part 3 is assigned",
+ "part1_input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
  "source": "docs/audit/TASK2121_PLUS_TYPED_GRAPH.json",
  "node_edges": [
   {
@@ -75,6 +76,11 @@
   },
   {
    "from": "X.X3",
+   "to": "P1.L0.wick",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.wick_convention",
    "to": "P1.L0.wick",
    "type": "all_of"
   },
@@ -254,9 +260,14 @@
    "type": "all_of"
   },
   {
+   "from": "P1.L4.majorana_native",
+   "to": "P1.L4.majorana_block",
+   "type": "any_of[0]"
+  },
+  {
    "from": "X.X7a",
    "to": "P1.L4.majorana_block",
-   "type": "all_of"
+   "type": "any_of[1]"
   },
   {
    "from": "P1.L3.hypercharge_plane",
@@ -275,6 +286,11 @@
   },
   {
    "from": "P1.L4.majorana_block",
+   "to": "P1.L3.hypercharge_ray",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "P1.L3.ray_under_sigma",
    "to": "P1.L3.hypercharge_ray",
    "type": "any_of[1]"
   },
@@ -1097,6 +1113,56 @@
    "from": "P6.CONT.dynamics",
    "to": "P6.LEVEL_A",
    "type": "all_of"
+  },
+  {
+   "from": "P1.L0.ensemble_stacked",
+   "to": "P1.L0.action_map",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.ensemble_nonstacked",
+   "to": "P1.L0.action_map",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.action_map",
+   "to": "P1.L0.branch_Z",
+   "type": "all_of"
+  },
+  {
+   "from": "X.X1a",
+   "to": "P1.L0.branch_Z",
+   "type": "all_of"
+  },
+  {
+   "from": "X.X1b",
+   "to": "P1.L0.branch_Z",
+   "type": "all_of"
+  },
+  {
+   "from": "X.X2",
+   "to": "P1.L0.branch_Z",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.branch_Z",
+   "to": "P1.L0.branch_phase",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.branch_Z",
+   "to": "P1.L0.spectral_dimension_branch",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.ensemble_stacked",
+   "to": "P1.L1.slice_curvature_branch",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_plane",
+   "to": "P1.L3.ray_under_sigma",
+   "type": "all_of"
   }
  ],
  "task_node_links": [
@@ -1317,6 +1383,150 @@
    "node": "P1.L0.measure_class"
   },
   {
+   "task": "T2251",
+   "node": "P1.L0.action_map"
+  },
+  {
+   "task": "T2252",
+   "node": "X.X1a"
+  },
+  {
+   "task": "T2253",
+   "node": "X.X1b"
+  },
+  {
+   "task": "T2254",
+   "node": "P1.L0.wick_convention"
+  },
+  {
+   "task": "T2255",
+   "node": "P1.L0.wick_convention"
+  },
+  {
+   "task": "T2255",
+   "node": "P1.L0.wick"
+  },
+  {
+   "task": "T2256",
+   "node": "X.X4"
+  },
+  {
+   "task": "T2256",
+   "node": "P1.L0.scale"
+  },
+  {
+   "task": "T2257",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2258",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2259",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2260",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2261",
+   "node": "P1.L0.branch_phase"
+  },
+  {
+   "task": "T2262",
+   "node": "P1.L0.spectral_dimension_branch"
+  },
+  {
+   "task": "T2263",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2264",
+   "node": "P1.L0.branch_phase"
+  },
+  {
+   "task": "T2265",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2266",
+   "node": "P1.L0.action_map"
+  },
+  {
+   "task": "T2267",
+   "node": "P1.L0.action_map"
+  },
+  {
+   "task": "T2270",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2271",
+   "node": "P1.L0.action_map"
+  },
+  {
+   "task": "T2271",
+   "node": "P1.L0.ensemble_nonstacked"
+  },
+  {
+   "task": "T2272",
+   "node": "P1.L0.action_map"
+  },
+  {
+   "task": "T2273",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2274",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2275",
+   "node": "P1.L0.action_map"
+  },
+  {
+   "task": "T2276",
+   "node": "P1.L0.action_rank"
+  },
+  {
+   "task": "T2277",
+   "node": "X.X1a"
+  },
+  {
+   "task": "T2278",
+   "node": "P1.L1.slice_curvature_branch"
+  },
+  {
+   "task": "T2279",
+   "node": "P1.L1.slice_curvature_branch"
+  },
+  {
+   "task": "T2280",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2282",
+   "node": "P1.L0.m1rep_positivity_finite"
+  },
+  {
+   "task": "T2283",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2287",
+   "node": "P1.L0.critical_point"
+  },
+  {
+   "task": "T2289",
+   "node": "P1.L0.branch_Z"
+  },
+  {
+   "task": "T2290",
+   "node": "P1.L0.branch_Z"
+  },
+  {
    "task": "T2291",
    "node": "P1.L2.internal_carrier"
   },
@@ -1423,6 +1633,406 @@
   {
    "task": "T2330",
    "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2331",
+   "node": "X.X7a"
+  },
+  {
+   "task": "T2332",
+   "node": "X.X7b"
+  },
+  {
+   "task": "T2333",
+   "node": "P1.L4.majorana_block"
+  },
+  {
+   "task": "T2334",
+   "node": "P1.L4.majorana_native"
+  },
+  {
+   "task": "T2335",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2336",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2337",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2338",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2339",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2340",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2341",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2342",
+   "node": "P1.L3.ray_under_sigma"
+  },
+  {
+   "task": "T2343",
+   "node": "P1.L2.gauge_group_global"
+  },
+  {
+   "task": "T2344",
+   "node": "P1.L3.anomaly_free"
+  },
+  {
+   "task": "T2345",
+   "node": "P1.L3.hypercharge_plane"
+  },
+  {
+   "task": "T2346",
+   "node": "P1.L4.sigma_weighted_class"
+  },
+  {
+   "task": "T2347",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2348",
+   "node": "P1.L4.majorana_block"
+  },
+  {
+   "task": "T2349",
+   "node": "P1.L4.sigma_weighted_class"
+  },
+  {
+   "task": "T2350",
+   "node": "P1.L4.majorana_native"
+  },
+  {
+   "task": "T2355",
+   "node": "P1.L4.majorana_native"
+  },
+  {
+   "task": "T2356",
+   "node": "P1.L3.ray_under_sigma"
+  },
+  {
+   "task": "T2359",
+   "node": "P1.L4.ewsb"
+  },
+  {
+   "task": "T2360",
+   "node": "P1.L3.ray_under_sigma"
+  },
+  {
+   "task": "T2361",
+   "node": "P1.L3.hypercharge_ray"
+  },
+  {
+   "task": "T2363",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2364",
+   "node": "P1.L4.sigma_vacuum_native"
+  },
+  {
+   "task": "T2366",
+   "node": "P1.L4.sigma_weighted_class"
+  },
+  {
+   "task": "T2367",
+   "node": "P1.L3.hypercharge_ray"
+  },
+  {
+   "task": "T2369",
+   "node": "P1.L3.hypercharge_ray"
+  },
+  {
+   "task": "T2370",
+   "node": "P1.L3.hypercharge_ray"
+  },
+  {
+   "task": "T2371",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2372",
+   "node": "P1.L5.family_index_native"
+  },
+  {
+   "task": "T2373",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2374",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2375",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2376",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2377",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2378",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2379",
+   "node": "P1.L5.lattice_index"
+  },
+  {
+   "task": "T2380",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2381",
+   "node": "P1.L5.family_index_native"
+  },
+  {
+   "task": "T2382",
+   "node": "P1.L5.family_index_native"
+  },
+  {
+   "task": "T2383",
+   "node": "P1.L5.lattice_index"
+  },
+  {
+   "task": "T2384",
+   "node": "P1.L5.lattice_index"
+  },
+  {
+   "task": "T2385",
+   "node": "P1.L5.lattice_index"
+  },
+  {
+   "task": "T2386",
+   "node": "P1.L5.lattice_index"
+  },
+  {
+   "task": "T2387",
+   "node": "P1.L5.three_families"
+  },
+  {
+   "task": "T2388",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2389",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2391",
+   "node": "P1.L5.three_families"
+  },
+  {
+   "task": "T2393",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2398",
+   "node": "P1.L5.three_families"
+  },
+  {
+   "task": "T2399",
+   "node": "P1.L5.flux_nonuniversal"
+  },
+  {
+   "task": "T2400",
+   "node": "P1.L5.family_index_native"
+  },
+  {
+   "task": "T2401",
+   "node": "P1.L5.family_index_native"
+  },
+  {
+   "task": "T2407",
+   "node": "P1.L5.three_families"
+  },
+  {
+   "task": "T2408",
+   "node": "P1.L5.family_index_native"
+  },
+  {
+   "task": "T2409",
+   "node": "P1.L5.family_index_native"
+  },
+  {
+   "task": "T2410",
+   "node": "P1.L5.three_families"
+  },
+  {
+   "task": "T2411",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2412",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2413",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2414",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2415",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2416",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2417",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2418",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2419",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2420",
+   "node": "P1.L6.radion_stable"
+  },
+  {
+   "task": "T2421",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2422",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2423",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2424",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2426",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2431",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2432",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2433",
+   "node": "P1.L6.radion_flux_window"
+  },
+  {
+   "task": "T2434",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2435",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2437",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2438",
+   "node": "P1.L6.radion_native"
+  },
+  {
+   "task": "T2440",
+   "node": "P1.L6.radion_stable"
+  },
+  {
+   "task": "T2481",
+   "node": "X.X4"
+  },
+  {
+   "task": "T2482",
+   "node": "X.X5"
+  },
+  {
+   "task": "T2482",
+   "node": "X.X6"
+  },
+  {
+   "task": "T2483",
+   "node": "X.X5"
+  },
+  {
+   "task": "T2484",
+   "node": "X.X7a"
+  },
+  {
+   "task": "T2485",
+   "node": "X.X8"
+  },
+  {
+   "task": "T2485",
+   "node": "X.X9"
+  },
+  {
+   "task": "T2486",
+   "node": "X.X7b"
+  },
+  {
+   "task": "T2486",
+   "node": "X.X8"
+  },
+  {
+   "task": "T2487",
+   "node": "X.X1b"
+  },
+  {
+   "task": "T2487",
+   "node": "X.X2"
+  },
+  {
+   "task": "T2488",
+   "node": "X.X4"
+  },
+  {
+   "task": "T2488",
+   "node": "X.X8"
+  },
+  {
+   "task": "T2489",
+   "node": "X.X4"
+  },
+  {
+   "task": "T2490",
+   "node": "P1.LEVEL_A"
+  },
+  {
+   "task": "T2491",
+   "node": "P1.N5"
+  },
+  {
+   "task": "T2491",
+   "node": "P1.N6"
   }
  ]
 }

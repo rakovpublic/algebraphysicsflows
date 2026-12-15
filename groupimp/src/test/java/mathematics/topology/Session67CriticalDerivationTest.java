@@ -16,7 +16,8 @@ import java.util.List;
 import static org.junit.Assert.*;
 
 /**
- * Session 67 Part 1 (T2121-T2250, T2291-T2330): the single focused test of the part. Every Session-67 operation is called through its registered typed flow in
+ * Session 67 Part 1 (T2121-T2250, T2291-T2330) and Part 2 (T2251-T2290, T2331-T2440, T2481-T2500): the single focused test of the session. Part 2
+ * extended the typed graph by 12 nodes (158 -> 170); the Part-1 graph expectations below were updated accordingly (graph extension, not a defect). Every Session-67 operation is called through its registered typed flow in
  * {@link DAOModuleFlow}. Exact expectations are theorems stated in the operation Javadoc or values recomputed independently by tools/session67/verify_session67.py
  * (M1/M0/G1/G4 inertia via the Session-66 verifier construction, characteristic polynomials and brackets, path-stacked automorphisms, local layer polynomials,
  * extended transfer windows, typed-graph propagation). NUMERICAL entries are doubles rounded to 1e-6 and are only range-checked. The test also writes the native
@@ -108,19 +109,95 @@ public class Session67CriticalDerivationTest {
 
     /** T2151-T2200: typed graph counts, invariants, rule probes, gate matrix, repair set / cuts; extension register load-bearing, synergy, minimal scenarios; S66 regression. */
     @Test public void t2151TypedGraph(){
-        RationalMatrix a=show("typed-graph [0,0]",get(DAOModuleFlow.typedGraph67(M,q(i(0),i(0))))); row(a,0,158,209,15,28,11,0,1,36); row(a,1,26,39,1,0,8,3,43,38); row(a,2,0,0,0,0,26,0);
-        RationalMatrix b=show("typed-graph [0,2047]",get(DAOModuleFlow.typedGraph67(M,q(i(0),i(2047))))); row(b,2,0,8,8,0,54,2047);
+        RationalMatrix a=show("typed-graph [0,0]",get(DAOModuleFlow.typedGraph67(M,q(i(0),i(0))))); row(a,0,170,222,15,28,11,0,1,36); row(a,1,31,40,3,0,10,4,44,38); row(a,2,0,0,0,0,31,0);
+        RationalMatrix b=show("typed-graph [0,2047]",get(DAOModuleFlow.typedGraph67(M,q(i(0),i(2047))))); row(b,2,0,8,8,0,60,2047);
         RationalMatrix c=show("typed-graph [2,0]",get(DAOModuleFlow.typedGraph67(M,q(i(2),i(0))))); row(c,0,1,1,1,1,6,6,6,0); for(int p=1;p<6;p++) row(c,p,p+1,6,1,6,6,6,6,0);
         RationalMatrix c2=get(DAOModuleFlow.typedGraph67(M,q(i(2),i(2047)))); row(c2,0,1,null,null,null,null,null,null,3); for(int p=1;p<6;p++) row(c2,p,null,null,null,null,null,null,null,1);
         RationalMatrix pr=show("typed-graph [3,0]",get(DAOModuleFlow.typedGraph67(M,q(i(3),i(0))))); row(pr,0,6,1,2,0,1,1,6,1);
-        RationalMatrix ct=show("typed-graph [4,0]",get(DAOModuleFlow.typedGraph67(M,q(i(4),i(0))))); row(ct,0,5,25,26,24,57,1,33,25);
-        RationalMatrix nodes=get(DAOModuleFlow.typedGraph67(M,q(i(1),i(0)))); assertEquals(158,nodes.rows());
+        RationalMatrix ct=show("typed-graph [4,0]",get(DAOModuleFlow.typedGraph67(M,q(i(4),i(0))))); row(ct,0,5,25,26,24,57,1,34,25);
+        RationalMatrix nodes=get(DAOModuleFlow.typedGraph67(M,q(i(1),i(0)))); assertEquals(170,nodes.rows());
         RationalMatrix e0=show("extension-register [0]",get(DAOModuleFlow.extensionRegister67(M,q(i(0))))); int[] ch={0,0,3,1,1,1,1,1,0,1,1}; for(int k=0;k<11;k++) row(e0,k,k,ch[k],0,0,0,0);
         RationalMatrix e1=show("extension-register [1]",get(DAOModuleFlow.extensionRegister67(M,q(i(1))))); row(e1,0,0,1); row(e1,7,null,null,null,null,null,null,null,null,13); int nz=0; for(int x=0;x<11;x++) for(int y=0;y<11;y++) if(e1.get(x,y).signum()!=0) nz++; assertEquals(4,nz);
         RationalMatrix e2=show("extension-register [2]",get(DAOModuleFlow.extensionRegister67(M,q(i(2))))); row(e2,0,1,1,4,480,1,1); row(e2,1,1,2,2,384,1,1); row(e2,2,1,3,5,992,1,1); row(e2,3,1,4,-1,-1,0,6);
-        RationalMatrix e3=show("extension-register [3]",get(DAOModuleFlow.extensionRegister67(M,q(i(3))))); row(e3,0,93,0,8,8,28);
+        RationalMatrix e3=show("extension-register [3]",get(DAOModuleFlow.extensionRegister67(M,q(i(3))))); row(e3,0,99,0,8,8,29);
         RationalMatrix s66=show("six-path-graph-66 regression [5,3/4]",get(DAOModuleFlow.sixPathGraph66(M,q(i(5),r(3,4))))); row(s66,35,35,9,3,2,14,7);
         rejects(()->get(DAOModuleFlow.typedGraph67(M,q(i(5),i(0))))); rejects(()->get(DAOModuleFlow.extensionRegister67(M,q(i(4)))));
+    }
+
+    // ============================================================================================ Session 67 Part 2
+    /** T2251-T2260, T2271-T2277: unimodular coupling map, Delta unidentifiable on stacked configurations, 1-4 move, Gram determinants and Wick convention. */
+    @Test public void t2251ActionMapWick(){
+        RationalMatrix a=show("cdt-action-map [3/2,1/5,7/4,1]",get(DAOModuleFlow.cdtActionMap67(M,q(r(3,2),r(1,5),r(7,4),i(1)))));
+        row(a,0,r(-27,10),r(39,20),r(7,4),-1,1,r(3,2),r(1,5),r(7,4)); row(a,1,192,368,1,0,4,3,4,1); row(a,2,1,6,0,9,1); row(a,3,r(5,16),r(5,16),1,r(3,8),r(7,12),1,1,1);
+        near(a.get(4,0),5.441399,1e-5); near(a.get(4,1),-0.266212,1e-5); near(a.get(4,2),-0.266212,1e-5); near(a.get(4,6),0.0232924,1e-6);
+        RationalMatrix b=get(DAOModuleFlow.cdtActionMap67(M,q(i(0),i(0),i(0),r(3,4)))); row(b,3,r(3,16),r(1,8),1,r(3,8),r(7,12),1,1,1);
+        RationalMatrix c=show("cdt-action-map [0,0,0,1/2]",get(DAOModuleFlow.cdtActionMap67(M,q(i(0),i(0),i(0),r(1,2))))); row(c,3,r(1,16),r(-1,16),1,r(3,8),r(7,12),0,1,1); row(c,4,-1,-1,-1,-1,-1,-1,-1,-1);
+        rejects(()->get(DAOModuleFlow.cdtActionMap67(M,q(i(0),i(0),i(0),i(0))))); rejects(()->get(DAOModuleFlow.cdtActionMap67(M,q(i(0),i(0),i(0)))));
+    }
+
+    /** T2261-T2270, T2278-T2290: exact finite branch Z, moments, fixed-boundary profile, M1 inertia on the branch, labelled vs unlabelled, slice-curvature bound. */
+    @Test public void t2261Branch(){
+        RationalMatrix a=show("cdt-branch [1,1,1,1,4,0]",get(DAOModuleFlow.cdtBranch67(M,q(i(1),i(1),i(1),i(1),i(4),i(0)))));
+        row(a,0,1,4,0,2,1,16,8,1); row(a,1,22,52,46,1,36,6,r(43,2),49); row(a,2,r(13,2),r(13,2),r(13,2),0,0,0,0,1); row(a,3,98,r(11,49),1,0,0,r(4,3),1,15);
+        RationalMatrix b=show("cdt-branch [1,1,1,1,4,1]",get(DAOModuleFlow.cdtBranch67(M,q(i(1),i(1),i(1),i(1),i(4),i(1)))));
+        row(b,0,1,4,1,2,1,r(335233,165888),r(335233,331776),1); row(b,1,22,52,r(17411368,335233));
+        RationalMatrix c=show("cdt-branch [1,1,1,2,3,1]",get(DAOModuleFlow.cdtBranch67(M,q(i(1),i(1),i(1),i(2),i(3),i(1)))));
+        row(c,0,2,3,1,3,1,r(305,96),r(193,192),1); row(c,3,r(29448,305),r(1225,6544),3,0,r(-9,122),r(11,7),1,15);
+        RationalMatrix d=show("cdt-branch [1/2,1/3,1/2,2,6,1]",get(DAOModuleFlow.cdtBranch67(M,q(r(1,2),r(1,3),r(1,2),i(2),i(6),i(1)))));
+        row(d,0,2,6,1,3,1); row(d,2,null,null,null,null,null,0,0,1); row(d,3,null,null,2,1,null,r(11,7),1,15);
+        RationalMatrix e=get(DAOModuleFlow.cdtBranch67(M,q(r(1,2),r(1,3),r(1,2),i(1),i(4),i(1)))); row(e,3,null,null,2,0);
+        rejects(()->get(DAOModuleFlow.cdtBranch67(M,q(i(1),i(1),i(1),i(5),i(4),i(1))))); rejects(()->get(DAOModuleFlow.cdtBranch67(M,q(i(1),i(0),i(1),i(1),i(4),i(1)))));
+    }
+
+    /** T2331-T2370: product trace identity, sigma = 0 in the unweighted class (moment independence), weighted witness w = 3, hypercharge ray Y+, residual algebra 12. */
+    @Test public void t2331MajoranaProduct() throws Exception {
+        RationalMatrix a=show("majorana-product [5,3/4,1]",get(DAOModuleFlow.majoranaProduct67(M,q(i(5),r(3,4),i(1)))));
+        row(a,0,16,2,64,64,48,576,192,0); row(a,1,1,1,1,1,4,3,64,1); row(a,2,1,1,1,0,3,1,0,0); row(a,3,1,1,1,1,12,6,1,2);
+        RationalMatrix b=get(DAOModuleFlow.majoranaProduct67(M,q(i(5),r(3,4),i(3)))); row(b,2,1,1,3,1,3,3); RationalMatrix c=get(DAOModuleFlow.majoranaProduct67(M,q(i(5),r(3,4),i(2)))); row(c,2,1,1,1,0,3,2);
+        rejects(()->get(DAOModuleFlow.majoranaProduct67(M,q(i(5),r(3,4),i(0)))));
+        Session57P1Derivation.Data d=Session60P1Derivation.data(i(5),r(3,4)); RationalMatrix BL=Session60P1Derivation.bl(d), Yp=d.T3R.add(BL);
+        List<RationalMatrix> gens=Session60P1Derivation.leftGenerators(d,2); gens.add(Yp);
+        List<RationalMatrix> m6=Session58P1Integration.operatorSpace(d,java.util.Collections.singletonList(d.G),java.util.Collections.singletonList(d.J),true,null);
+        RationalMatrix A=null; for(RationalMatrix x:Session60P1Derivation.firstOrder(d,m6,gens)) if(Yp.multiply(x).equals(x.multiply(Yp))) { A=x; break; } assertNotNull(A);
+        StringBuilder js=new StringBuilder("{\n \"source\": \"Session57P1Derivation.data(face=5, alpha=3/4) + first Y+-neutral first-order KO6 block, written by Session67CriticalDerivationTest (Part 2)\",\n");
+        js.append(" \"T3R\": ").append(json(d.T3R)).append(",\n \"BL\": ").append(json(BL)).append(",\n \"Pt\": ").append(json(d.Pt)).append(",\n \"A\": ").append(json(A)).append("\n}\n");
+        write("part2_internal_matrices.json",js.toString());
+    }
+
+    /** T2371-T2387: six chiral blocks, no universal flux ray in span(T3R, B-L) (NO_GO_SCOPED), indices q Q, lattice twisted index -k with spectral flow. */
+    @Test public void t2371FamilyFluxLattice(){
+        RationalMatrix a=show("family-flux [5,3/4,1,1,6]",get(DAOModuleFlow.familyFlux67(M,q(i(5),r(3,4),i(1),i(1),i(6)))));
+        row(a,0,6,6,1,0,1,1,6,1); row(a,1,-1,1,0,-1,-1,2,-2,-12); row(a,2,-1,1,0,1,-1,2,0,0); row(a,3,-1,3,0,-1,r(1,3),6,r(-2,3),-4); row(a,4,-1,3,0,1,r(1,3),6,r(4,3),8);
+        row(a,5,1,1,-25,0,-1,4,-1,-6); row(a,6,1,3,-25,0,r(1,3),12,r(1,3),2); row(a,7,6,0,12,0,0,1,0,1);
+        RationalMatrix b=show("family-flux [5,3/4,0,1,3]",get(DAOModuleFlow.familyFlux67(M,q(i(5),r(3,4),i(0),i(1),i(3))))); row(b,0,6,6,1,0,0,1,3,1); row(b,7,2,1,3,0,0,1,0,1);
+        RationalMatrix c=get(DAOModuleFlow.familyFlux67(M,q(i(5),r(3,4),i(0),i(1),i(1)))); row(c,0,null,null,null,null,null,null,null,0);
+        int[][] pn={{17,15},{37,35},{65,63}};
+        for(int L=4;L<=8;L+=2) { RationalMatrix l=show("lattice-twisted-index ["+L+",1]",get(DAOModuleFlow.latticeTwistedIndex67(M,q(i(L),i(1)))));
+            row(l,0,L,1,2*L*L,pn[L/2-2][0],pn[L/2-2][1],-1,null,1); row(l,1,-2,-1,1,1); assertTrue(d(l.get(0,6))>0.5); }
+        rejects(()->get(DAOModuleFlow.latticeTwistedIndex67(M,q(i(2),i(1)))));
+    }
+
+    /** T2411-T2440: native {Lambda, B} class AdS-only, two-term criterion, exact window r < w_n with Minkowski at 1/4, S^2 flux window 1/3, Casimir dS witness. */
+    @Test public void t2411Radion(){
+        for(int n=1;n<=8;n++) { RationalMatrix a=get(DAOModuleFlow.radionClassify67(M,q(i(n),i(-1),i(2),i(0),i(0),i(0)))); row(a,0,n,1,1,0,0,1,0,0); row(a,1,2,1,1,1,1,-n,-n-2,1);
+            RationalMatrix b=get(DAOModuleFlow.radionClassify67(M,q(i(n),i(1),i(-1),i(0),i(0),i(0)))); row(b,0,n,1,0,1,0,0,0,0); row(b,1,2,1,1,0,1); }
+        RationalMatrix ds=show("radion [2,1,-1,3/10,0,0]",get(DAOModuleFlow.radionClassify67(M,q(i(2),i(1),i(-1),r(3,10),i(0),i(0))))); row(ds,0,2,2,1,1,0,0,0,1); row(ds,2,r(3,10),r(1,3),1,2,2,1,1,2); assertEquals(1,ds.get(3,4).signum());
+        RationalMatrix mk=get(DAOModuleFlow.radionClassify67(M,q(i(2),i(1),i(-1),r(1,4),i(0),i(0)))); row(mk,0,2,2,1,1,0,0,1,0); row(mk,2,r(1,4),r(1,3),1,1,1,1,1,2); row(mk,3,2,null,0,4,1);
+        RationalMatrix no=get(DAOModuleFlow.radionClassify67(M,q(i(2),i(1),i(-1),r(1,2),i(0),i(0)))); row(no,0,2,0,0,0,0,0,0,0); row(no,2,r(1,2),r(1,3),1,3,3,1);
+        RationalMatrix ads=get(DAOModuleFlow.radionClassify67(M,q(i(6),i(1),i(-1),r(1,8),i(0),i(0)))); row(ads,2,r(1,8),r(4,15),1,0,0,1,1,12);
+        RationalMatrix cas=show("radion [2,3,-3,0,1,4]",get(DAOModuleFlow.radionClassify67(M,q(i(2),i(3),i(-3),i(0),i(1),i(4))))); row(cas,0,2,2,1,1,0,0,0,1); row(cas,1,3,0);
+        rejects(()->get(DAOModuleFlow.radionClassify67(M,q(i(2),i(1),i(-1),i(0),i(1),i(2))))); rejects(()->get(DAOModuleFlow.radionClassify67(M,q(i(0),i(1),i(-1),i(0),i(0),i(0)))));
+    }
+
+    /** T2481-T2500: relation matrix (20 independent, 2 implied, 33 unknown), witnesses verified, largest proved clique {X2, X4, X7b, X8}, Level-A union X5..X8, native relations. */
+    @Test public void t2481ExtensionIndependence(){
+        RationalMatrix a=show("extension-independence [0]",get(DAOModuleFlow.extensionIndependence67(M,q(i(0)))));
+        row(a,0,9,3,1,0,1,0,0,0,0,0,0); row(a,4,1,1,1,1,9,1,1,1,1,1,1); row(a,7,0,0,1,0,1,0,0,9,3,0,0); row(a,9,0,0,1,0,1,0,0,0,1,9,1);
+        for(int x=0;x<11;x++) for(int y=0;y<11;y++) { int u=a.get(x,y).numerator().intValue(), v=a.get(y,x).numerator().intValue(); assertEquals(u==2?3:(u==3?2:u),v); }
+        RationalMatrix b=show("extension-independence [1]",get(DAOModuleFlow.extensionIndependence67(M,q(i(1))))); assertEquals(22,b.rows()); for(int k=0;k<22;k++) assertEquals(Rational.ONE,b.get(k,4));
+        RationalMatrix c=show("extension-independence [2]",get(DAOModuleFlow.extensionIndependence67(M,q(i(2))))); row(c,0,20,2,0,33,4,788,992,0);
+        RationalMatrix e=show("extension-independence [3]",get(DAOModuleFlow.extensionIndependence67(M,q(i(3))))); row(e,0,1,1,null,1); near(e.get(0,2),1.05935,1e-4);
+        rejects(()->get(DAOModuleFlow.extensionIndependence67(M,q(i(4)))));
     }
 
     static String json(RationalMatrix m){ StringBuilder b=new StringBuilder("["); for(int x=0;x<m.rows();x++) { b.append(x>0?",":"").append('['); for(int y=0;y<m.columns();y++) b.append(y>0?",":"").append('"').append(m.get(x,y)).append('"'); b.append(']'); } return b.append(']').toString(); }

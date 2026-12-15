@@ -1,6 +1,6 @@
 {
  "schema": "ccdr-extension-register-v3",
- "session": "67 Part 1",
+ "session": "67 Parts 1+2",
  "date": "2026-12-15",
  "basis_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
  "operation": "CCDRFinitePath.extension-register-67 (Session67TypedGraph)",
@@ -66,7 +66,11 @@
     "T1755",
     "T1759-T1762",
     "T2138: count family 3-dimensional at fixed T",
-    "T2181: upward-closure lemma"
+    "T2181: upward-closure lemma",
+    "T2251",
+    "T2252",
+    "T2258-T2260",
+    "T2266-T2267"
    ],
    "scope": "CDT count/Regge class, all m",
    "proof_obligation": "Show excluded hinge terms irrelevant at the chosen critical point, or keep as a declared choice",
@@ -78,10 +82,10 @@
    "scenario_enabled": false,
    "author_approved": false,
    "independence": {
-    "X1b": "UNKNOWN",
-    "X2": "UNKNOWN",
+    "X1b": "IMPLIED_BY",
+    "X2": "INDEPENDENT",
     "X3": "UNKNOWN",
-    "X4": "UNKNOWN",
+    "X4": "INDEPENDENT",
     "X5": "UNKNOWN",
     "X6": "UNKNOWN",
     "X7a": "UNKNOWN",
@@ -89,7 +93,15 @@
     "X8": "UNKNOWN",
     "X9": "UNKNOWN"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X1b": "definitional: a coupling point of the Regge/count action presupposes the count action",
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block D: exact map to standard CDT couplings (det -1); textual part Z = sum_T exp(-S_Regge), extension part = exclusion of hinge-local terms (dim >= 22); with X1b and X2 the finite branch partition functions are exact (CONDITIONAL).",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X1b",
@@ -102,7 +114,10 @@
    "layer": "L0",
    "evidence": [
     "T1752-T1758",
-    "T2246: running coupling would belong here"
+    "T2246: running coupling would belong here",
+    "T2253",
+    "T2282",
+    "T2487"
    ],
    "scope": "P1 L0 couplings",
    "proof_obligation": "Locate a critical point natively or keep as declared choice",
@@ -114,10 +129,10 @@
    "scenario_enabled": false,
    "author_approved": false,
    "independence": {
-    "X1a": "UNKNOWN",
-    "X2": "UNKNOWN",
+    "X1a": "IMPLIES",
+    "X2": "INDEPENDENT",
     "X3": "UNKNOWN",
-    "X4": "UNKNOWN",
+    "X4": "INDEPENDENT",
     "X5": "UNKNOWN",
     "X6": "UNKNOWN",
     "X7a": "UNKNOWN",
@@ -125,7 +140,15 @@
     "X8": "UNKNOWN",
     "X9": "UNKNOWN"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X1a": "definitional: a coupling point of the Regge/count action presupposes the count action",
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block D: coupling point is an input of cdt-branch-67; X2 + positivity gives kappa4 < -ln u*(m) at fixed m only (1.05935 at m = 1); no fixed point positive for all m.",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X2",
@@ -141,7 +164,8 @@
     "F67-1 (T2126-T2130): M1 not PD at m = 4, u = 1",
     "T2209: sup u* = infinity (NO_GO_SCOPED at fixed coupling)",
     "T2220-T2222: M0/G1 thresholds, G4 never PD",
-    "T2230: texts do not decide labelled vs unlabelled"
+    "T2230: texts do not decide labelled vs unlabelled",
+    "T2283"
    ],
    "scope": "stacked and all-layer transfer, m <= 6 / m <= 3",
    "proof_obligation": "Derive the measure from the CCDR texts or keep as declared choice; positivity does not select it",
@@ -156,18 +180,32 @@
    "scenario_enabled": false,
    "author_approved": false,
    "independence": {
-    "X1a": "UNKNOWN",
-    "X1b": "UNKNOWN",
-    "X3": "UNKNOWN",
-    "X4": "UNKNOWN",
-    "X5": "UNKNOWN",
-    "X6": "UNKNOWN",
-    "X7a": "UNKNOWN",
-    "X7b": "UNKNOWN",
-    "X8": "UNKNOWN",
+    "X1a": "INDEPENDENT",
+    "X1b": "INDEPENDENT",
+    "X3": "INDEPENDENT",
+    "X4": "INDEPENDENT",
+    "X5": "INDEPENDENT",
+    "X6": "INDEPENDENT",
+    "X7a": "INDEPENDENT",
+    "X7b": "INDEPENDENT",
+    "X8": "INDEPENDENT",
     "X9": "UNKNOWN"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X1a": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X1b": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X3": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X5": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X6": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X7a": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X7b": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X8": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Part 1 Block C; Block D: M0 vs M1 change finite observables (labelled/unlabelled ratio 1225/6544 at m = 2, T = 3).",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X3",
@@ -180,7 +218,9 @@
    "layer": "L0",
    "evidence": [
     "T1751",
-    "T1762"
+    "T1762",
+    "T2254",
+    "T2255"
    ],
    "scope": "P1 L0",
    "proof_obligation": "Derive the Wick map natively (Part 2 Block D)",
@@ -193,8 +233,8 @@
    "independence": {
     "X1a": "UNKNOWN",
     "X1b": "UNKNOWN",
-    "X2": "UNKNOWN",
-    "X4": "UNKNOWN",
+    "X2": "INDEPENDENT",
+    "X4": "INDEPENDENT",
     "X5": "UNKNOWN",
     "X6": "UNKNOWN",
     "X7a": "UNKNOWN",
@@ -202,7 +242,14 @@
     "X8": "UNKNOWN",
     "X9": "UNKNOWN"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block D: convention table fixed; alpha -> -alpha maps Lorentzian (3,1) data to Euclidean-admissible Gram data iff alpha > 7/12 (det41 = t/2 - 3/16, det32 = 3t/4 - 7/16). Consistent convention on alpha > 7/12; not a path-integral theorem.",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X4",
@@ -215,7 +262,10 @@
    "layer": "L0",
    "evidence": [
     "T1761",
-    "T1795"
+    "T1795",
+    "T2256",
+    "T2488",
+    "T2489"
    ],
    "scope": "P1 L0",
    "proof_obligation": "Identify a native scale or declare the datum",
@@ -226,18 +276,33 @@
    "scenario_enabled": false,
    "author_approved": false,
    "independence": {
-    "X1a": "UNKNOWN",
-    "X1b": "UNKNOWN",
-    "X2": "UNKNOWN",
-    "X3": "UNKNOWN",
-    "X5": "UNKNOWN",
-    "X6": "UNKNOWN",
-    "X7a": "UNKNOWN",
-    "X7b": "UNKNOWN",
-    "X8": "UNKNOWN",
-    "X9": "UNKNOWN"
+    "X1a": "INDEPENDENT",
+    "X1b": "INDEPENDENT",
+    "X2": "INDEPENDENT",
+    "X3": "INDEPENDENT",
+    "X5": "INDEPENDENT",
+    "X6": "INDEPENDENT",
+    "X7a": "INDEPENDENT",
+    "X7b": "INDEPENDENT",
+    "X8": "INDEPENDENT",
+    "X9": "INDEPENDENT"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X1a": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X1b": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X2": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X3": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X5": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X6": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7a": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7b": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X8": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X9": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "PROVED (scaling countermodel)",
+   "part2_consequences": "Block D/K: one scale datum; independent of every other candidate and of all others jointly (scaling countermodel).",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X5",
@@ -253,7 +318,9 @@
     "T1608",
     "T1617",
     "T2134/T2302: polarisation leaves 2 tastes (M_2(Q(i)))",
-    "T2303: holonomies reduce the commutant to L"
+    "T2303: holonomies reduce the commutant to L",
+    "T2482",
+    "T2483"
    ],
    "scope": "doubled KD carrier, face 5, alpha = 3/4, field Q(i)",
    "proof_obligation": "Derive 2 -> 1 taste reduction natively or keep the lift",
@@ -267,16 +334,23 @@
    "independence": {
     "X1a": "UNKNOWN",
     "X1b": "UNKNOWN",
-    "X2": "UNKNOWN",
+    "X2": "INDEPENDENT",
     "X3": "UNKNOWN",
-    "X4": "UNKNOWN",
+    "X4": "INDEPENDENT",
     "X6": "UNKNOWN",
     "X7a": "UNKNOWN",
     "X7b": "UNKNOWN",
     "X8": "UNKNOWN",
     "X9": "UNKNOWN"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block K: e+ polarisation + first order do not imply X5 (2 tastes remain); X5 => X6 UNKNOWN.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X6",
@@ -291,7 +365,8 @@
     "T911",
     "T1635",
     "F67-2/F67-A (T2131, T2293): native D0 anticommutes with Gamma_int; product grading native",
-    "T2296: first order fails for C(V)(x)A_F"
+    "T2296: first order fails for C(V)(x)A_F",
+    "T2482"
    ],
    "scope": "product with native D0, face 5, alpha = 3/4, CDT complex T = 3, m = 1",
    "proof_obligation": "Derive the first-order/algebra choice natively",
@@ -305,16 +380,23 @@
    "independence": {
     "X1a": "UNKNOWN",
     "X1b": "UNKNOWN",
-    "X2": "UNKNOWN",
+    "X2": "INDEPENDENT",
     "X3": "UNKNOWN",
-    "X4": "UNKNOWN",
+    "X4": "INDEPENDENT",
     "X5": "UNKNOWN",
     "X7a": "UNKNOWN",
     "X7b": "UNKNOWN",
     "X8": "UNKNOWN",
     "X9": "UNKNOWN"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block K: X5 => X6 UNKNOWN.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X7a",
@@ -327,7 +409,11 @@
    "layer": "L3",
    "evidence": [
     "T1557",
-    "T1558"
+    "T1558",
+    "T2333",
+    "T2334",
+    "T2355",
+    "T2484"
    ],
    "scope": "P1 L3",
    "proof_obligation": "Construct the Majorana block natively",
@@ -340,16 +426,24 @@
    "independence": {
     "X1a": "UNKNOWN",
     "X1b": "UNKNOWN",
-    "X2": "UNKNOWN",
+    "X2": "INDEPENDENT",
     "X3": "UNKNOWN",
-    "X4": "UNKNOWN",
+    "X4": "INDEPENDENT",
     "X5": "UNKNOWN",
     "X6": "UNKNOWN",
-    "X7b": "UNKNOWN",
+    "X7b": "IMPLIED_BY",
     "X8": "UNKNOWN",
     "X9": "UNKNOWN"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7b": "definitional: sigma != 0 is a vev of the Majorana block"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block F: existence native (16 first-order KO-6 blocks, 2 Y+-neutral); inclusion in D not forced (D2 countermodel): X7a reduced to the inclusion choice A_M.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X7b",
@@ -363,7 +457,10 @@
    "evidence": [
     "T1629",
     "T1630",
-    "T1725-T1732"
+    "T1725-T1732",
+    "T2341",
+    "T2342-T2344",
+    "T2366"
    ],
    "scope": "P1 L3",
    "proof_obligation": "Derive sigma != 0 from a native potential",
@@ -376,16 +473,25 @@
    "independence": {
     "X1a": "UNKNOWN",
     "X1b": "UNKNOWN",
-    "X2": "UNKNOWN",
+    "X2": "INDEPENDENT",
     "X3": "UNKNOWN",
-    "X4": "UNKNOWN",
+    "X4": "INDEPENDENT",
     "X5": "UNKNOWN",
     "X6": "UNKNOWN",
-    "X7a": "UNKNOWN",
-    "X8": "UNKNOWN",
+    "X7a": "IMPLIES",
+    "X8": "INDEPENDENT",
     "X9": "UNKNOWN"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7a": "definitional: sigma != 0 is a vev of the Majorana block",
+    "X8": "sigma witnesses: S^2 single-flux class gives sigma = 0 (unweighted) and the weighted w=3 class gives sigma != 0 with the family index unchanged"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block F: NO_GO_SCOPED in unweighted spectral class (sigma = 0 for all positive moments, uniform KD/curvature/chi/radion terms); UNDERDETERMINED in weighted gauge-invariant class (least weight 3). Under X7b: ray Y+ = T3R + (B-L), residual algebra dim 12, kernel Z6, anomalies zero.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X8",
@@ -400,7 +506,10 @@
     "T1563",
     "T1649-T1656",
     "T1592",
-    "T2135: round lens/Hopf sectors closed (Lichnerowicz)"
+    "T2135: round lens/Hopf sectors closed (Lichnerowicz)",
+    "T2371-T2377",
+    "T2383-T2386",
+    "T2409"
    ],
    "scope": "P1 L5",
    "proof_obligation": "Find a native family source with index 3",
@@ -413,16 +522,25 @@
    "independence": {
     "X1a": "UNKNOWN",
     "X1b": "UNKNOWN",
-    "X2": "UNKNOWN",
+    "X2": "INDEPENDENT",
     "X3": "UNKNOWN",
-    "X4": "UNKNOWN",
+    "X4": "INDEPENDENT",
     "X5": "UNKNOWN",
     "X6": "UNKNOWN",
     "X7a": "UNKNOWN",
-    "X7b": "UNKNOWN",
-    "X9": "UNKNOWN"
+    "X7b": "INDEPENDENT",
+    "X9": "INDEPENDENT"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7b": "sigma witnesses: S^2 single-flux class gives sigma = 0 (unweighted) and the weighted w=3 class gives sigma != 0 with the family index unchanged",
+    "X9": "radion witnesses: S^2 flux with Lambda C/B^2 = 1/2 >= 1/3 has no minimum; Casimir x^(n+2) term gives dS without flux"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block G: NO_GO_SCOPED for one abelian flux in span{T3R, B-L} on any closed oriented surface (index qQ per block, never universal); lattice index NUMERICAL; q is an input.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
   },
   {
    "id": "X9",
@@ -436,7 +554,11 @@
    "evidence": [
     "T1801-T1804",
     "T1562",
-    "T2139: only declared radion parameter sets tested"
+    "T2139: only declared radion parameter sets tested",
+    "T2417",
+    "T2416",
+    "T2424",
+    "T2438"
    ],
    "scope": "P1 L6",
    "proof_obligation": "Derive a stabilising second term",
@@ -451,14 +573,338 @@
     "X1b": "UNKNOWN",
     "X2": "UNKNOWN",
     "X3": "UNKNOWN",
-    "X4": "UNKNOWN",
+    "X4": "INDEPENDENT",
     "X5": "UNKNOWN",
     "X6": "UNKNOWN",
     "X7a": "UNKNOWN",
     "X7b": "UNKNOWN",
-    "X8": "UNKNOWN"
+    "X8": "INDEPENDENT"
    },
-   "independence_note": "to be filled by Block K (Part 2)"
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X8": "radion witnesses: S^2 flux with Lambda C/B^2 = 1/2 >= 1/3 has no minimum; Casimir x^(n+2) term gives dS without flux"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block H: native {Lambda, B} gives AdS only (theorem, symbolic n); flux window Lambda C/B^2 <= (n+2)^2/(4n(n+4)), Minkowski at 1/4 (codim 1); Casimir-type witness gives dS without flux.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
   }
- ]
+ ],
+ "basis_head_part2": "2431ab757d3468b54244f6b58f4d4202514068db",
+ "independence_summary": {
+  "semantics": "pairwise relation recorded only with a proof/countermodel inside the stated scoped classes (CCDRFinitePath.extension-independence-67); otherwise unknown",
+  "independent": [
+   {
+    "pair": [
+     "X4",
+     "X1a"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X1b"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X2"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X3"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X5"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X6"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X7a"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X7b"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X8"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X9"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X2",
+     "X1a"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X1b"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X3"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X5"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X6"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X7a"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X7b"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X8"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X7b",
+     "X8"
+    ],
+    "witness": "sigma witnesses: S^2 single-flux class gives sigma = 0 (unweighted) and the weighted w=3 class gives sigma != 0 with the family index unchanged"
+   },
+   {
+    "pair": [
+     "X8",
+     "X9"
+    ],
+    "witness": "radion witnesses: S^2 flux with Lambda C/B^2 = 1/2 >= 1/3 has no minimum; Casimir x^(n+2) term gives dS without flux"
+   }
+  ],
+  "implied": [
+   {
+    "from": "X1b",
+    "to": "X1a",
+    "reason": "definitional: a coupling point of the Regge/count action presupposes the count action"
+   },
+   {
+    "from": "X7b",
+    "to": "X7a",
+    "reason": "definitional: sigma != 0 is a vev of the Majorana block"
+   }
+  ],
+  "contradicted": [],
+  "unknown": [
+   [
+    "X1a",
+    "X3"
+   ],
+   [
+    "X1a",
+    "X5"
+   ],
+   [
+    "X1a",
+    "X6"
+   ],
+   [
+    "X1a",
+    "X7a"
+   ],
+   [
+    "X1a",
+    "X7b"
+   ],
+   [
+    "X1a",
+    "X8"
+   ],
+   [
+    "X1a",
+    "X9"
+   ],
+   [
+    "X1b",
+    "X3"
+   ],
+   [
+    "X1b",
+    "X5"
+   ],
+   [
+    "X1b",
+    "X6"
+   ],
+   [
+    "X1b",
+    "X7a"
+   ],
+   [
+    "X1b",
+    "X7b"
+   ],
+   [
+    "X1b",
+    "X8"
+   ],
+   [
+    "X1b",
+    "X9"
+   ],
+   [
+    "X2",
+    "X9"
+   ],
+   [
+    "X3",
+    "X5"
+   ],
+   [
+    "X3",
+    "X6"
+   ],
+   [
+    "X3",
+    "X7a"
+   ],
+   [
+    "X3",
+    "X7b"
+   ],
+   [
+    "X3",
+    "X8"
+   ],
+   [
+    "X3",
+    "X9"
+   ],
+   [
+    "X5",
+    "X6"
+   ],
+   [
+    "X5",
+    "X7a"
+   ],
+   [
+    "X5",
+    "X7b"
+   ],
+   [
+    "X5",
+    "X8"
+   ],
+   [
+    "X5",
+    "X9"
+   ],
+   [
+    "X6",
+    "X7a"
+   ],
+   [
+    "X6",
+    "X7b"
+   ],
+   [
+    "X6",
+    "X8"
+   ],
+   [
+    "X6",
+    "X9"
+   ],
+   [
+    "X7a",
+    "X8"
+   ],
+   [
+    "X7a",
+    "X9"
+   ],
+   [
+    "X7b",
+    "X9"
+   ]
+  ],
+  "counts": {
+   "independent": 20,
+   "implied": 2,
+   "contradicted": 0,
+   "unknown": 33
+  },
+  "largest_proved_pairwise_independent_set": [
+   "X2",
+   "X4",
+   "X7b",
+   "X8"
+  ],
+  "independent_of_all_others_jointly": {
+   "X4": "PROVED (scaling)",
+   "others": "UNKNOWN: joint consistency of all other scenarios not established (T2489)"
+  },
+  "minimal_level_A_union": [
+   "X5",
+   "X6",
+   "X7a",
+   "X7b",
+   "X8"
+  ],
+  "minimal_level_B": "undefined: no Level-B gate satisfiable with all extensions"
+ }
 }

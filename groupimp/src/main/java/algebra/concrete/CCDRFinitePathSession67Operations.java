@@ -2,7 +2,8 @@ package algebra.concrete;
 
 /**
  * Session 67 Part 1 (T2121-T2250, T2291-T2330: congruence-reduced M1 thresholds and unboundedness, comparator measures, all-layer M1 with flips, reflection /
- * transfer data, product-triple checks, species polarisation, typed six-path graph and extension register) registrations of the CCDR finite-path operations:
+ * transfer data, product-triple checks, species polarisation, typed six-path graph and extension register) and Part 2 (Blocks D, F, G, H, K: CDT action map and
+ * finite branch, Majorana sigma on the product triple, family flux and lattice index, radion classification, extension independence) registrations of the CCDR finite-path operations:
  * same algebra instance, same "CCDRFinitePath." prefix, registered from the {@link CCDRFinitePathAlgebra} constructor.
  */
 final class CCDRFinitePathSession67Operations {
@@ -16,5 +17,12 @@ final class CCDRFinitePathSession67Operations {
         a.unary("species-polarisation-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67Derivation.speciesPolarisation67(CCDRFinitePathAlgebra.s45Array(v,1,"Supply [alpha]")));
         a.unary("typed-graph-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67TypedGraph.typedGraph67(CCDRFinitePathAlgebra.s45Array(v,2,"Supply [query, scenarioMask]")));
         a.unary("extension-register-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67TypedGraph.extensionRegister67(CCDRFinitePathAlgebra.s45Array(v,1,"Supply [mode]")));
+        a.unary("cdt-action-map-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67Part2Derivation.cdtActionMap67(CCDRFinitePathAlgebra.s45Array(v,4,"Supply [kappa0, Delta, kappa4, alpha]")));
+        a.unary("cdt-branch-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67Part2Derivation.cdtBranch67(CCDRFinitePathAlgebra.s45Array(v,6,"Supply [y, z, u, m, T, meas]")));
+        a.unary("majorana-product-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67Part2Derivation.majoranaProduct67(CCDRFinitePathAlgebra.s45Array(v,3,"Supply [face, alpha, w]")));
+        a.unary("family-flux-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67Part2Derivation.familyFlux67(CCDRFinitePathAlgebra.s45Array(v,5,"Supply [face, alpha, a, b, q]")));
+        a.unary("lattice-twisted-index-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67Part2Derivation.latticeTwistedIndex67(CCDRFinitePathAlgebra.s45Array(v,2,"Supply [L, k]")));
+        a.unary("radion-classify-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67Part2Derivation.radionClassify67(CCDRFinitePathAlgebra.s45Array(v,6,"Supply [n, Lambda, B, C, F, p]")));
+        a.unary("extension-independence-67",math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,v->mathematics.topology.Session67Part2Derivation.extensionIndependence67(CCDRFinitePathAlgebra.s45Array(v,1,"Supply [mode]")));
     }
 }
