@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
+
+P2: finite-window reduction proven at the order level: restriction to convex windows is a surjective algebra map, F_2 = N^2, finitely many window types for each size bound (window-reduction-62). Target stage OPEN. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
 
 P2: the degree-2 NO_GO of Session60 is specific to the Dixon target. Necessary target-degree bounds (max degree >= ell, rank >= |C|) are implemented; the diamond r = 2 (|C| 15, ell 5) is obstructed also for the P1 colour/J commutant (degrees 4, 4), and ell grows with r (no fixed finite target). Reduction map BLOCKED. Operation incidence-target-degree-61. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.

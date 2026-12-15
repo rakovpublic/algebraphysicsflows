@@ -1,5 +1,9 @@
 # Path D — CDT–Two-Tier
 
+## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
+
+P4: window reduction as P2 on CDT [2,2,2], [3,3,3] (window-reduction-62); map of window types to the Two-Tier target OPEN. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
 
 P4: necessary target-degree bounds; CDT [3,3,3] (|C| 9) exceeds the rank 8 of the P1 colour/J commutant and the Two-Tier degree-2 target; CDT [2,2] embeds explicitly into the P1 singlet component (colour/J-equivariant). Operation incidence-target-degree-61. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.

@@ -1,5 +1,9 @@
 # Path C — CFS–DA/O
 
+## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
+
+P3: complex indefinite CFS on S^2 (f = 2): LP certificate S >= 8/3 at tau^2 = 2, attained by the octahedron; the action is unitarily invariant, so minimisers are not unique and cannot select the P3 orbit point (NO_GO, scoped). Operation cfs-sphere-minimizer-62. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
 
 P3: the Pauli-presentation map lies in an orbit (conjugation by the commutant, complex conjugation; dim 12) on which every CFS spectral functional is constant: NO_GO (scoped) for variational selection inside the orbit. Operation cfs-orbit-selection-61 row 0. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.

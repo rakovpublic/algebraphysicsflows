@@ -1,5 +1,9 @@
 # Path F — CFS–Two-Tier
 
+## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
+
+P6 BLOCKED: rotated octahedra are also minimisers (cfs-sphere-minimizer-62 row 2); missing datum: a non-invariant boundary state for the fold intertwiner. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
 
 P6 BLOCKED: L_u splits Q^128 into E+ and E- (64 each, multiplicity 16), Hom(E+, E-) has dim 512, so the fold intertwiner is not unique; the fold (1 + L_u)/2 is multiplicative on the Pauli image but not CFS-selected. Operation cfs-orbit-selection-61 row 1. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.

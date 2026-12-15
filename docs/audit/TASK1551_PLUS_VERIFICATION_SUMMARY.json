@@ -1,0 +1,64 @@
+{
+ "session": 62,
+ "date": "2026-12-15",
+ "input_head": "52979b8dc70f4d72fdfeec4b0a5fc761a9f9bcf0",
+ "input_tree": "765009101a69819735a09198fc2dbf588ad526e9",
+ "parent": "3a3e2aafb634fa3c3f8dfacea933cf8ba7b242db",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (native trace form fixes g3 = g2 and sin^2 theta_W = 3/8 at the cut-off conditional on the Majorana ray; global group (SU(3) x SU(2) x U(1))/Z6 from the native kernel; one-loop B-test with n_H <= 4 FALSIFIED against external data; Higgs spectral minima degenerate (NO_GO); KO6 selected by the chiral Pfaffian form; families/flux value/Yukawas not derived); P3/P6: complex indefinite CFS minimiser on S^2 is unitarily non-unique, so CFS minimisation cannot select a frame/orbit point/boundary map (NO_GO, scoped); P2/P4/P5: order-level finite-window reduction proven (projective system of window algebras, finite type catalogue), target stage OPEN",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1601",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "3.9.11 offline",
+  "heap": "-Xmx3g, one JVM at a time"
+ },
+ "maven_compile": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile",
+  "exit_code": 0,
+  "log": "docs/audit/evidence/session62/logs/compile.log"
+ },
+ "maven_targeted": {
+  "log": "docs/audit/evidence/session62/logs/targeted.log",
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session62CriticalDerivationTest -Dsurefire.failIfNoSpecifiedTests=false -DfailIfNoTests=false test",
+  "classes": {
+   "mathematics.topology.Session62CriticalDerivationTest": {
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 370.1
+   }
+  },
+  "build": "SUCCESS",
+  "wall_seconds": 381
+ },
+ "python": {
+  "script": "tools/session62/verify_session62.py",
+  "status": "PASS",
+  "output": "docs/audit/evidence/session62/python_verify.json"
+ },
+ "probes": {
+  "scratch_run_all_ops": "docs/audit/evidence/session62/logs/scratch_run62.log",
+  "graph62_draft": "docs/audit/evidence/session62/logs/scratch_graph62_draft.log (cycle; F62-2)",
+  "graph62": "docs/audit/evidence/session62/logs/scratch_graph62.log"
+ },
+ "not_run": {
+  "maven_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "python_repo_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "session61_regression": "NOT_RUN_RESOURCE_LIMIT (Session61 sources unmodified; graph61 recomputed inside graph62)",
+  "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+ },
+ "fixture_checks": {
+  "sync_native_catalog --check": 0,
+  "coverage.py --check": 0,
+  "git diff --check": 0
+ },
+ "catalogue": {
+  "operations": 4007,
+  "builders": 143,
+  "before": "3993 / 143"
+ }
+}

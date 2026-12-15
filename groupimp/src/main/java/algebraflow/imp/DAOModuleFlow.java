@@ -1855,4 +1855,60 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> p1DerivationGraph61(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-61");
     }
+    /** T1552/T1555. root-em-closure-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> rootEmClosure62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.root-em-closure-62");
+    }
+    /** T1556. rational-complex-partial-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> rationalComplexPartial62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.rational-complex-partial-62");
+    }
+    /** T1557/T1558. majorana-order-parameter-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> majoranaOrderParameter62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.majorana-order-parameter-62");
+    }
+    /** T1559. ko-pfaffian-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> koPfaffian62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ko-pfaffian-62");
+    }
+    /** T1560/T1561. higgs-spectral-vacuum-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> higgsSpectralVacuum62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.higgs-spectral-vacuum-62");
+    }
+    /** T1577-T1581. gauge-normalization-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> gaugeNormalization62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gauge-normalization-62");
+    }
+    /** T1576/T1582-T1585. global-group-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> globalGroup62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.global-group-62");
+    }
+    /** T1563. family-flux-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> familyFlux62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.family-flux-62");
+    }
+    /** T1554. root-modulus-loop-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> rootModulusLoop62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.root-modulus-loop-62");
+    }
+    /** T1562/T1592/T1593. flux-dimension-62. Input []. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> fluxDimension62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.flux-dimension-62");
+    }
+    /** T1567-T1569. alpha-domain-62. Input [H]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> alphaDomain62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.alpha-domain-62");
+    }
+    /** T1565/T1566/T1570-T1573. cfs-sphere-minimizer-62. Input []. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> cfsSphereMinimizer62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-sphere-minimizer-62");
+    }
+    /** T1564. window-reduction-62. Input [k]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> windowReduction62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.window-reduction-62");
+    }
+    /** T1553/T1600. p1-derivation-graph-62. Input [face, alpha]. (Session 62) */
+    public static IAlgebraFlow<RationalMatrix> p1DerivationGraph62(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-62");
+    }
 }

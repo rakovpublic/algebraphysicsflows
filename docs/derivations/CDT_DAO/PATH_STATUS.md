@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
+
+P1 OPEN. J realises L centrally; root class NO_GO for every c (scoped); tau -> 1 at one loop (CONDITIONAL); Majorana criterion reduced to axiom A_M; KO6 by the Pfaffian form; native gauge normalisation g3 = g2, sin^2 = 3/8 (CONDITIONAL on the ray); one-loop B-test FALSIFIED for n_H <= 4; global group (SU(3) x SU(2) x U(1))/Z6; Higgs masses degenerate at every spectral minimum (NO_GO); family flux NO_GO; alpha conic infinite (3/4 minimal height). Operations *-62. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
 
 P1 OPEN. L = Q(sqrt(-g(n,n))) is derived as the field of the unit normal on the whole admissible domain (Q(sqrt 2) or Q(sqrt 3), never Q); every L-realising root breaks U(1)_em (NO_GO for root realisation); root modulus tau spectrally flat (NO_GO, scoped); no rational complex structure commutes with g; hypercharge rays T3R +- B-L CONDITIONAL on Majorana existence; electroweak stabiliser su(3) + u(1)_em CONDITIONAL. Operations unit-normal-domain-61, root-moduli-61, chiral-descent-61, majorana-hypercharge-61, electroweak-vacuum-61, flux-index-61, p1-derivation-graph-61. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.

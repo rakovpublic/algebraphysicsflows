@@ -1,0 +1,36 @@
+{
+ "session": 62,
+ "date": "2026-12-15",
+ "input_head": "52979b8dc70f4d72fdfeec4b0a5fc761a9f9bcf0",
+ "input_tree": "765009101a69819735a09198fc2dbf588ad526e9",
+ "parent": "3a3e2aafb634fa3c3f8dfacea933cf8ba7b242db",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (native trace form fixes g3 = g2 and sin^2 theta_W = 3/8 at the cut-off conditional on the Majorana ray; global group (SU(3) x SU(2) x U(1))/Z6 from the native kernel; one-loop B-test with n_H <= 4 FALSIFIED against external data; Higgs spectral minima degenerate (NO_GO); KO6 selected by the chiral Pfaffian form; families/flux value/Yukawas not derived); P3/P6: complex indefinite CFS minimiser on S^2 is unitarily non-unique, so CFS minimisation cannot select a frame/orbit point/boundary map (NO_GO, scoped); P2/P4/P5: order-level finite-window reduction proven (projective system of window algebras, finite type catalogue), target stage OPEN",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1601",
+ "falsifications": [
+  {
+   "id": "F62-1",
+   "target": "one-loop gauge unification with the native normalisation and n_H <= 4",
+   "finding": "B(n_H) = 115/218 ... 65/106 < B_exp = 0.717 (external data, compared after the prediction).",
+   "consequence": "Node 76: prediction fixed natively; falsified in this scope.",
+   "evidence": "gauge-normalization-62 rows 3-6; verify_session62.py btest_external_comparison"
+  },
+  {
+   "id": "F62-2",
+   "target": "Session62 draft graph edge sigma -> native B-L breaking (node 42)",
+   "finding": "Closed the cycle 42 -> 52 -> 70 -> 71 -> 42.",
+   "consequence": "Edge re-routed to node 7 (real structure).",
+   "evidence": "scratch_graph62_draft.log row 0 col 2 = 0"
+  },
+  {
+   "id": "F62-3",
+   "target": "Session61 B-L flux minimum q_min = 3 as a global statement",
+   "finding": "In (SU(3) x U(1)_{B-L})/Z3 the minimal B-L flux is 1 with a Z3 colour 't Hooft flux.",
+   "consequence": "T1584 refines Session61 T1536.",
+   "evidence": "global-group-62 row 0 col 4"
+  }
+ ]
+}

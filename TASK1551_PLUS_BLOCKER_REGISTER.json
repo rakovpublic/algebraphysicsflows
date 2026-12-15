@@ -1,0 +1,96 @@
+{
+ "session": 62,
+ "date": "2026-12-15",
+ "input_head": "52979b8dc70f4d72fdfeec4b0a5fc761a9f9bcf0",
+ "input_tree": "765009101a69819735a09198fc2dbf588ad526e9",
+ "parent": "3a3e2aafb634fa3c3f8dfacea933cf8ba7b242db",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (native trace form fixes g3 = g2 and sin^2 theta_W = 3/8 at the cut-off conditional on the Majorana ray; global group (SU(3) x SU(2) x U(1))/Z6 from the native kernel; one-loop B-test with n_H <= 4 FALSIFIED against external data; Higgs spectral minima degenerate (NO_GO); KO6 selected by the chiral Pfaffian form; families/flux value/Yukawas not derived); P3/P6: complex indefinite CFS minimiser on S^2 is unitarily non-unique, so CFS minimisation cannot select a frame/orbit point/boundary map (NO_GO, scoped); P2/P4/P5: order-level finite-window reduction proven (projective system of window algebras, finite type catalogue), target stage OPEN",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1601",
+ "blockers": [
+  {
+   "id": "B62-1",
+   "previous": "B61-3",
+   "title": "Majorana existence",
+   "status": "CONDITIONAL",
+   "exact_reason": "Equivalent to a gauge-covariant real Majorana block; existence = axiom A_M, not implied.",
+   "graph_node": 70,
+   "next": "derive A_M from P1 data or adopt it as an axiom"
+  },
+  {
+   "id": "B62-2",
+   "previous": "B61-1",
+   "title": "root modulus",
+   "status": "CONDITIONAL",
+   "exact_reason": "One loop drives tau -> 1 (realises Q); L is carried centrally by J.",
+   "graph_node": 79,
+   "next": "two-loop / scalar contributions"
+  },
+  {
+   "id": "B62-3",
+   "previous": "-",
+   "title": "spectral mass degeneracy",
+   "status": "NO_GO",
+   "exact_reason": "Every spectral minimum has Phi^2 scalar.",
+   "graph_node": 74,
+   "next": "non-spectral term or family structure"
+  },
+  {
+   "id": "B62-4",
+   "previous": "-",
+   "title": "one-loop unification",
+   "status": "FALSIFIED",
+   "exact_reason": "B(n_H <= 4) <= 0.613 vs 0.717.",
+   "graph_node": 76,
+   "next": "threshold / intermediate scale / more doublets (not native)"
+  },
+  {
+   "id": "B62-5",
+   "previous": "B61-5",
+   "title": "families",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "No universal direction preserves colour + weak.",
+   "graph_node": 78,
+   "next": "internal geometry with universal index"
+  },
+  {
+   "id": "B62-6",
+   "previous": "B61-4",
+   "title": "CFS selection P3/P6",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Unitary invariance of the CFS action.",
+   "graph_node": 21,
+   "next": "non-invariant boundary state"
+  },
+  {
+   "id": "B62-7",
+   "previous": "B61-6",
+   "title": "P2/P4/P5 reduction",
+   "status": "OPEN",
+   "exact_reason": "Order-level window reduction proven; target stage open.",
+   "graph_node": 21,
+   "next": "map window types to Two-Tier targets"
+  },
+  {
+   "id": "B62-8",
+   "previous": "-",
+   "title": "alpha",
+   "status": "CONDITIONAL",
+   "exact_reason": "Infinite admissible set; 3/4 minimal height.",
+   "graph_node": 80,
+   "next": "simplicity principle or dynamics"
+  },
+  {
+   "id": "B62-9",
+   "previous": "B61-7",
+   "title": "flux value",
+   "status": "NO_GO",
+   "exact_reason": "Minkowski tuning in every dimension.",
+   "graph_node": 81,
+   "next": "native A"
+  }
+ ]
+}

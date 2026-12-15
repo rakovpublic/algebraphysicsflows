@@ -1,0 +1,869 @@
+{
+ "session": 62,
+ "date": "2026-12-15",
+ "input_head": "52979b8dc70f4d72fdfeec4b0a5fc761a9f9bcf0",
+ "input_tree": "765009101a69819735a09198fc2dbf588ad526e9",
+ "parent": "3a3e2aafb634fa3c3f8dfacea933cf8ba7b242db",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (native trace form fixes g3 = g2 and sin^2 theta_W = 3/8 at the cut-off conditional on the Majorana ray; global group (SU(3) x SU(2) x U(1))/Z6 from the native kernel; one-loop B-test with n_H <= 4 FALSIFIED against external data; Higgs spectral minima degenerate (NO_GO); KO6 selected by the chiral Pfaffian form; families/flux value/Yukawas not derived); P3/P6: complex indefinite CFS minimiser on S^2 is unitarily non-unique, so CFS minimisation cannot select a frame/orbit point/boundary map (NO_GO, scoped); P2/P4/P5: order-level finite-window reduction proven (projective system of window algebras, finite type catalogue), target stage OPEN",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1601",
+ "theme": "Dependency closure, central L, Majorana axiom, KO6, Higgs vacuum, native gauge normalisation and B-test, global group, alpha domain, CFS sphere minimiser, finite windows",
+ "catalogue": "3993 -> 4007 operations, 143 builders",
+ "tasks": [
+  {
+   "id": "T1551",
+   "title": "baseline, provenance, toolchain",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Input 52979b8 (msg 'upd', parent 3a3e2aa = Session61 input, tree 7650091, unsigned). Content equals the Session61 delivery (local commit bacb1fa) except a re-added tracked pax_global_header (removed again). JDK Temurin 17.0.21.1, Maven 3.9.11 offline; T1551 is the next task.",
+   "scalar_field_and_domain": "-",
+   "implementation": "git rev-parse/ls-tree; mvn -o compile",
+   "tests": "compile.log",
+   "independent_verification": "-",
+   "premises": [],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1552",
+   "title": "Session61 claim audit",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "All Session61 statements used here are recomputed through Session61 operations (p1-derivation-graph-61 inside p1-derivation-graph-62: 68 nodes, 134 edges, acyclic, statuses unchanged). Strengthened: the Session61 U(1)_em root obstruction (sampled roots) now holds for every c: ker(c -> [Q_em, K(c)]) = Q e_0 exactly.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.rootEmClosure62 row 0; .p1DerivationGraph62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1555RootEmClosure",
+   "independent_verification": "-",
+   "premises": [
+    "T1551"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1553",
+   "title": "Session62 dependency graph",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Graph61 + 14 nodes (68-81), 165 edges, acyclic (a draft edge sigma -> 'native B-L breaking' closed the cycle 42 -> 52 -> 70 -> 71 -> 42 and was re-routed to node 7). Status changes: 7 (real structure) and 11 (global group), 18 (couplings) blocked -> conditional; node 12 already derived.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.p1DerivationGraph62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1600Graph",
+   "independent_verification": "-",
+   "premises": [
+    "T1552"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1554",
+   "title": "one-loop root modulus",
+   "classification": "CONDITIONAL",
+   "statement": "For equal q the fermion spectrum of D0 + K(c) is tau-independent while the vector Casimir is -Tr G^-1 M = 48 q (3 - tau): d Str M^2 / d tau = -3 x 48 q = -2304 (q = 16). With a cut-off one-loop potential dV/dm_3^2 >= (3/64 pi^2) 2 Lambda^2 (1 - 1/e) > 0 for m_3 <= Lambda, so tau runs to 1 (root K(e_0), commuting with Q_em, realising Q). Conditional on the one-loop cut-off scheme; scalar loops are not computed.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.rootModulusLoop62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1554RootModulusLoop",
+   "independent_verification": "tools/session62/verify_session62.py (cw bound 1 - 1/e)",
+   "premises": [
+    "T1552"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1555",
+   "title": "root class and central realisation of L",
+   "classification": "NO_GO",
+   "statement": "Scoped NO_GO: no root K(c) both realises L and preserves U(1)_em (kernel Q e_0, K_0^2 = 144 a square). Positive part (PROVEN_COMPUTER_ASSISTED): J itself, J^2 = -12, realises L = Q(sqrt 3) = field of the unit normal, commutes with all of g, D0, Gamma, Q_em and is h-skew, and is not in g (span 14).",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.rootEmClosure62 rows 0-2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1555RootEmClosure",
+   "independent_verification": "-",
+   "premises": [
+    "T1552"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1556",
+   "title": "rational complex structures for partial algebras",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Code 1 (colour): I_1 = W_1 + D0 W_1 D0 is rational, I_1^2 = -1, commutes with colour, J, D0, Gamma, B-L, is h-skew; it fails weak and T3R. Codes 2, 3: P = P_t P_d is central in C_k (dims 30, 18), P C_k P = Q P + Q JP with (JP)^2 = -12 P, a copy of Q(sqrt -3) which contains no square root of -1: no rational complex structure.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.rationalComplexPartial62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1556RationalComplexPartial",
+   "independent_verification": "-",
+   "premises": [
+    "T1555"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1557",
+   "title": "Majorana criterion from covariance and reality",
+   "classification": "CONDITIONAL",
+   "statement": "Every admissible first-order KO6 block is J-antilinear; a Y_+-commuting block satisfies A Y_+ = Y_+ A = 0, so the kernel criterion is equivalent to the existence of a gauge-covariant, real, first-order Majorana block. Existence is not implied (D0 (+) D0 passes the Session61 axioms): reduced to one named axiom A_M (D_F mixes H and its conjugate).",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.majoranaOrderParameter62 row 1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1557MajoranaOrderParameter",
+   "independent_verification": "-",
+   "premises": [
+    "T1556"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1558",
+   "title": "native B-L order parameter",
+   "classification": "CONDITIONAL",
+   "statement": "The two Y-neutral Majorana blocks span a space closed under ad(B-L) with ad(B-L)^2 = -48 = 4 x (singlet B-L^2): a complex colour and weak singlet sigma of B-L charge 2. Quartic Tr((A^+A)^2) = 288 > 0, potential depends on |sigma|^2 only. Conditional on A_M.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.majoranaOrderParameter62 rows 0, 2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1557MajoranaOrderParameter",
+   "independent_verification": "-",
+   "premises": [
+    "T1557"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1559",
+   "title": "KO6 from the chiral Pfaffian form",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "On the doubled carrier restricted to H_2^+, KO6: B_1 symmetric of rank 32 (non-degenerate); KO0: identically zero. With the 4D spin factor (KO 4) the total form omega (x) B_1 is antisymmetric of rank 64: the fermionic Pfaffian exists only for KO6. Conditional on the Pfaffian action principle.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.koPfaffian62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1559KoPfaffian",
+   "independent_verification": "-",
+   "premises": [
+    "T1557"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1560",
+   "title": "spectral Higgs quadratic form",
+   "classification": "CONDITIONAL",
+   "statement": "On the fluctuation space Y (dim 16, D0 in Y) the spectral action gives V = a Tr Phi^2 + b Tr Phi^4: Tr(Phi_i Phi_j) is positive definite (rank 16, index 16); the other invariant quadratic Tr(D0 Phi D0 Phi) is independent (span 2) but has coefficient 0 in the spectral action. Conditional on the spectral action principle.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.higgsSpectralVacuum62 row 0",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1560HiggsSpectralVacuum",
+   "independent_verification": "-",
+   "premises": [
+    "T1559"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1561",
+   "title": "degenerate masses at every spectral minimum",
+   "classification": "NO_GO",
+   "statement": "N Tr Phi^4 >= (Tr Phi^2)^2 with equality iff Phi^2 scalar; D0^2 = 1 attains it, so for a < 0 every minimum has Phi^2 scalar: all fermion masses degenerate. Strengthens Session61 (single vacuum) to every spectral minimum. Higgs: y_H^2 = 1/4 uniform, 8 neutral directions, 4 real doublet units.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.higgsSpectralVacuum62 rows 1-2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1560HiggsSpectralVacuum",
+   "independent_verification": "-",
+   "premises": [
+    "T1560"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1562",
+   "title": "flux / radion vacuum",
+   "classification": "NO_GO",
+   "statement": "Scoped: for V(y) = y^(-n/2)(A - B/y + C/y^2) a Minkowski vacuum requires AC/B^2 = 1/4 at y = 2C/B for every n = 1..10 (one-parameter tuning); minima exist only in the window AC/B^2 <= (n+2)^2/(4n(n+4)). The flux value is not selected without tuning.",
+   "scalar_field_and_domain": "n = 1..10",
+   "implementation": "mathematics.topology.Session62Derivation.fluxDimension62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1562FluxDimension",
+   "independent_verification": "tools/session62/verify_session62.py (flux)",
+   "premises": [
+    "T1554"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1563",
+   "title": "family-universal abelian flux",
+   "classification": "NO_GO",
+   "statement": "Scoped: universal |charge| directions exist in the native Cartan (W_0 +- T3R, B-L + 4/3 X8, all squaring to -12) but none lies in span(T3R, B-L); their centralisers in g have dim 11 and 9, so each breaks SU(2) or SU(3). J is universal but not a gauge generator and Tr(Gamma W_0^2) = -192 makes U(1)_J anomalous.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.familyFlux62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1563FamilyFlux",
+   "independent_verification": "-",
+   "premises": [
+    "T1555"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1564",
+   "title": "finite-window reduction (P2/P4/P5)",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Restriction I(C) -> I(W) to convex windows is a surjective algebra map; the product over windows of size <= k has kernel F_k (an ideal), F_2 = N^2 on all six sources; windows of size <= k fall into finitely many types (3 at k = 2, 19-23 at k = 4) independent of C, replacing the disproved single fixed target. Order recovered from covers. The P4/P5 Two-Tier target stage is OPEN.",
+   "scalar_field_and_domain": "chain4, diamonds 1-3, CDT [2,2,2], [3,3,3]; k = 2, 4",
+   "implementation": "mathematics.topology.Session62Derivation.windowReduction62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1564WindowReduction",
+   "independent_verification": "tools/session62/verify_session62.py (windows)",
+   "premises": [
+    "T1553"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1565",
+   "title": "CFS selection of the P3 orbit point",
+   "classification": "NO_GO",
+   "statement": "Scoped: L is invariant under every unitary conjugation (checked on 768 rational triples), so any minimiser is mapped to minimisers by U(2); the minimiser cannot select a frame, a complex structure or a P3 orbit point. Missing datum: a non-invariant boundary state or frame.",
+   "scalar_field_and_domain": "S^2, tau in {3/2, 2, 5/4}",
+   "implementation": "mathematics.topology.Session62Derivation.cfsSphereMinimizer62 rows 0, 2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1571CfsSphereMinimizer",
+   "independent_verification": "tools/session62/verify_session62.py (cfs)",
+   "premises": [
+    "T1571"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1566",
+   "title": "CFS-derived P6 boundary map",
+   "classification": "NO_GO",
+   "statement": "Scoped: as T1565, rotated octahedra attain the same minimum 8/3; the minimiser is not unique and cannot define a P6 intertwiner. Missing datum: a non-invariant boundary state.",
+   "scalar_field_and_domain": "S^2, tau^2 = 2",
+   "implementation": "mathematics.topology.Session62Derivation.cfsSphereMinimizer62 row 2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1571CfsSphereMinimizer",
+   "independent_verification": "tools/session62/verify_session62.py (cfs)",
+   "premises": [
+    "T1565"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1567",
+   "title": "alpha admissibility conic",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Both type blocks admissible iff (s, t) = (sqrt(8 alpha + 3), sqrt(12 alpha + 7)) is a rational point of 2 t^2 - 3 s^2 = 5; the native Gram determinants match the closed forms at alpha = 3/4, 1, 83/4, 327/100 (29 admissible faces at the admissible values, 0 at alpha = 1).",
+   "scalar_field_and_domain": "alpha in {3/4, 1, 83/4, 327/100}",
+   "implementation": "mathematics.topology.Session62Derivation.alphaDomain62 rows 1-4",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1567AlphaDomain",
+   "independent_verification": "tools/session62/verify_session62.py (alpha)",
+   "premises": [
+    "T1552"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1568",
+   "title": "alpha by stationarity",
+   "classification": "NO_GO",
+   "statement": "Scoped: D_{1,4} and D_{2,3} increase strictly in alpha (slopes 1/2, 3/4), so the uniform-alpha action has no interior stationary point for lambda != 0: alpha is a bare CDT coupling.",
+   "scalar_field_and_domain": "alpha > 0",
+   "implementation": "mathematics.topology.Session62Derivation.alphaDomain62 row 5",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1567AlphaDomain",
+   "independent_verification": "-",
+   "premises": [
+    "T1567"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1569",
+   "title": "alpha = 3/4",
+   "classification": "CONDITIONAL",
+   "statement": "3/4 is the unique admissible alpha of minimal height (4) and the only one with height <= 30 (<= 400: 3 points); the admissible set is infinite (83/4, 327/100, 47/2116 from the parametrisation through (3, 4)). Selecting 3/4 needs a minimal-height (simplicity) principle.",
+   "scalar_field_and_domain": "height <= 30 (Java), <= 400 (Python)",
+   "implementation": "mathematics.topology.Session62Derivation.alphaDomain62 row 0",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1567AlphaDomain",
+   "independent_verification": "tools/session62/verify_session62.py (alpha)",
+   "premises": [
+    "T1567"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1570",
+   "title": "CFS model domain f = 2, spin dimension 1",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "F_tau = {1 + tau v.sigma}; the closed chain of the actual complex 2x2 matrices has Tr = 2(1 + tau^2 c), det = (1 - tau^2)^2 and L(c) = 2 tau^2 (1 + c)(2 - tau^2 (1 - c))_+ (768/768 Java and 867/867 Python matches; 264 spacelike).",
+   "scalar_field_and_domain": "tau in {3/2, 2, 5/4}",
+   "implementation": "mathematics.topology.Session62Derivation.cfsSphereMinimizer62 row 0",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1571CfsSphereMinimizer",
+   "independent_verification": "tools/session62/verify_session62.py (cfs)",
+   "premises": [
+    "T1552"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1571",
+   "title": "LP certificate at tau^2 = 2",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "P(c) = 8c(1 + c) = 8/3 + 8 P_1 + 16/3 P_2 <= L(c) on [-1, 1] with non-negative Legendre coefficients, so S[mu] >= 8/3 for every probability measure; the octahedron attains 8/3 (global minimiser). Existence of minimisers in the variable-spectrum class is by compactness (Finster 2010, cited).",
+   "scalar_field_and_domain": "tau^2 = 2",
+   "implementation": "mathematics.topology.Session62Derivation.cfsSphereMinimizer62 row 1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1571CfsSphereMinimizer",
+   "independent_verification": "tools/session62/verify_session62.py (cfs, Gegenbauer positivity)",
+   "premises": [
+    "T1570"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1572",
+   "title": "competitors and Euler-Lagrange",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Uniform 10/3, tetrahedron 4, cube 10/3, Dirac 16, antipodal pair 8, rotated octahedron 8/3; EL: ell(x) - 8/3 >= 0 on 16 rational test points with equality exactly on the 4 support points sampled; first and second moments of the octahedron are isotropic.",
+   "scalar_field_and_domain": "tau^2 = 2",
+   "implementation": "mathematics.topology.Session62Derivation.cfsSphereMinimizer62 rows 2-3",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1571CfsSphereMinimizer",
+   "independent_verification": "tools/session62/verify_session62.py (cfs)",
+   "premises": [
+    "T1571"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1573",
+   "title": "tau-independence of the certificate",
+   "classification": "NO_GO",
+   "statement": "Scoped: at tau^2 = 3 the certificate shape 4 tau^2 c (1 + c) exceeds L on (1/3, 1) and S_oct = 4; the octahedral certificate does not extend to all tau, so no tau-uniform minimiser statement is obtained.",
+   "scalar_field_and_domain": "tau^2 = 3",
+   "implementation": "mathematics.topology.Session62Derivation.cfsSphereMinimizer62 row 4",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1571CfsSphereMinimizer",
+   "independent_verification": "tools/session62/verify_session62.py (cfs)",
+   "premises": [
+    "T1571"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1574",
+   "title": "BV weight grading",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The BV differential preserves the weight grading because the master action is weight-homogeneous; at fixed (ghost number, weight) the space of local functionals is finite-dimensional (finitely many generators of positive weight; jets raise weight), so a jet bound equal to the weight is complete in each sector. Counts 2, 4, 7, 11, 16, 23 for weights 1..6 (example generator weights 1, 1, 2, 3).",
+   "scalar_field_and_domain": "-",
+   "implementation": "text proof",
+   "tests": "-",
+   "independent_verification": "tools/session62/verify_session62.py (bv)",
+   "premises": [
+    "T1552"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1575",
+   "title": "local BRST cohomology",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Given T1574, local BRST cohomology of Yang-Mills type theories in each finite sector is computed by the Barnich-Brandt-Henneaux theorem (cited, not re-implemented): anomalies are the descent of Tr(C (dA)^2)-type classes, i.e. the traces of T1582.",
+   "scalar_field_and_domain": "-",
+   "implementation": "citation",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1574"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1576",
+   "title": "chirality as 4D chirality",
+   "classification": "CONDITIONAL",
+   "statement": "Anomaly traces use Tr_R(Gamma J ...) as the real form of Tr_C(Gamma T^3); this is the 4D anomaly only if Gamma is the 4D chirality of the product carrier (product ansatz, not native).",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.globalGroup62 rows 2-3",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1582GlobalGroup",
+   "independent_verification": "-",
+   "premises": [
+    "T1559"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1577",
+   "title": "native gauge normalisation",
+   "classification": "CONDITIONAL",
+   "statement": "Tr_H / Killing is uniform on colour (4/3) and weak (2): Dynkin multiplicities l_3 = l_2 = 4; with the spectral action 1/g_i^2 proportional to -Tr_H T_i^2, g_3 = g_2 at the cut-off. Conditional on the spectral action and on the ray.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.gaugeNormalization62 row 0",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1577GaugeNormalization",
+   "independent_verification": "-",
+   "premises": [
+    "T1560"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1578",
+   "title": "weak angle at the cut-off",
+   "classification": "CONDITIONAL",
+   "statement": "Q_em = W_0 + Y_+, W_0^2 = 48 T_3^2: sin^2 theta_W = Tr W_0^2 / Tr Q_em^2 = 192/512 = 3/8; g_Y^2 / g_2^2 = 3/5; sum_C y^2 = 10/3, sum_C t_3^2 = 2 per family. Conditional on the ray (Majorana criterion).",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.gaugeNormalization62 row 1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1577GaugeNormalization",
+   "independent_verification": "tools/session62/verify_session62.py (sin2)",
+   "premises": [
+    "T1577"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1579",
+   "title": "Higgs hypercharge",
+   "classification": "CONDITIONAL",
+   "statement": "(ad Y_+)^2 on Y is the scalar -12 = -48 y_H^2: y_H^2 = 1/4 for every direction of Y (no inserted Higgs charge). Conditional on the ray.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.higgsSpectralVacuum62 row 2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1560HiggsSpectralVacuum",
+   "independent_verification": "-",
+   "premises": [
+    "T1578"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1580",
+   "title": "family cancellation in beta differences",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Per-family fermion contributions b_3 = b_2 = b_1 (GUT 3/5) = 4/3: N_g cancels from every difference b_i - b_j (same identity as the trace-form equality). Conditional on the ray.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.gaugeNormalization62 row 2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1577GaugeNormalization",
+   "independent_verification": "tools/session62/verify_session62.py (btest)",
+   "premises": [
+    "T1578"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1581",
+   "title": "one-loop B-test",
+   "classification": "FALSIFIED",
+   "statement": "Prediction (native, no data): B(n_H) = 115/218, 5/9, 125/214, 65/106 for n_H = 1..4 complex doublets. External comparison after the prediction (PDG-type inputs alpha_em^-1(MZ) = 127.95, sin^2 = 0.23122, alpha_s = 0.118): B_exp = 0.717; matching needs n_H ~ 7.4. FALSIFIED for: one loop, desert, single-scale equality g_3 = g_2, n_H <= 4.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.gaugeNormalization62 rows 3-6",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1577GaugeNormalization",
+   "independent_verification": "tools/session62/verify_session62.py (btest + separated external block)",
+   "premises": [
+    "T1580",
+    "T1579"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1582",
+   "title": "native global group",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Exact centre elements (Z_c = exp(2 pi X8/(3 sqrt 3)) rational, Z_c^3 = 1; 1 - 2 P_d; exp(2 pi theta Y_phys)): the kernel of SU(3) x SU(2) x U(1)_Y -> GL(H) is Z6 generated by (1, 1, 1); U(1)_Y has period 6. Global group (SU(3) x SU(2) x U(1))/Z6, conditional on the ray.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.globalGroup62 row 0",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1582GlobalGroup",
+   "independent_verification": "-",
+   "premises": [
+    "T1578"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1583",
+   "title": "charge lattice",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Q_phys^2 on colour triplets takes only 1/9 (12 dims) and 4/9 (12 dims); on singlets only 1 (4) and 0 (4): fractional charges occur exactly on triplets, consistent with the Z6 quotient. Conditional on the ray.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.globalGroup62 row 1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1582GlobalGroup",
+   "independent_verification": "-",
+   "premises": [
+    "T1582"
+   ],
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1584",
+   "title": "B-L flux quantisation",
+   "classification": "CONDITIONAL",
+   "statement": "Kernel of SU(3) x U(1)_{B-L} is Z3, so in (SU(3) x U(1)_{B-L})/Z3 the minimal B-L flux is 1 (in singlet units) when paired with a Z3 colour 't Hooft flux; this refines Session61's pure-U(1) q_min = 3. Conditional on a B-L monopole background (b_2 >= 1).",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.globalGroup62 row 0 col 4",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1582GlobalGroup",
+   "independent_verification": "-",
+   "premises": [
+    "T1582"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1585",
+   "title": "topology of the gauge group",
+   "classification": "CONDITIONAL",
+   "statement": "pi_1 = Z (one u(1) factor), pi_3 = Z^2 (two simple factors); 4 complex weak doublets (even): Witten SU(2) anomaly absent; all local anomaly traces vanish, all B-L traces vanish. Instanton effects / theta terms OPEN.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.globalGroup62 rows 0, 2, 3",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1582GlobalGroup",
+   "independent_verification": "-",
+   "premises": [
+    "T1582",
+    "T1576"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1586",
+   "title": "Yukawa hierarchy",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Every spectral minimum has degenerate masses (T1561); a hierarchy needs a non-spectral term or several families. Missing datum: a native non-spectral potential term.",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1561"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1587",
+   "title": "CKM / PMNS mixing",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "The carrier contains one family (T1597); mixing needs >= 2 families. Missing datum: a native family multiplicity.",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1597"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1588",
+   "title": "number of generations",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No family-universal flux preserves colour + weak (T1563); index-based family counts need a universal direction or a non-abelian flux. Missing datum: internal geometry with a universal index.",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1563"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1589",
+   "title": "Higgs quartic and mass",
+   "classification": "OPEN",
+   "statement": "The spectral quartic b = f_0/(8 pi^2) and the quadratic a depend on cut-off moments f_0, f_2 not fixed natively; with degenerate minima (T1561) no Higgs/top ratio is predicted.",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1560"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1590",
+   "title": "vacuum energy",
+   "classification": "OPEN",
+   "statement": "Minkowski needs the tuning AC/B^2 = 1/4 (T1562); no native mechanism fixes A (bulk vacuum energy).",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1562"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1591",
+   "title": "continuum limit of the window system",
+   "classification": "OPEN",
+   "statement": "The window algebras form a projective system (T1564); its limit and the map to the Two-Tier target are not constructed.",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1564"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1592",
+   "title": "flux value in general dimension",
+   "classification": "NO_GO",
+   "statement": "Scoped: as T1562 for every n = 1..10 (Minkowski tuning n-independent; window (n+2)^2/(4n(n+4)) shrinks to 9/35 at n = 10 and excludes the sample AC/B^2 = 0.26 for n >= 9).",
+   "scalar_field_and_domain": "n = 1..10",
+   "implementation": "mathematics.topology.Session62Derivation.fluxDimension62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1562FluxDimension",
+   "independent_verification": "tools/session62/verify_session62.py (flux)",
+   "premises": [
+    "T1562"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1593",
+   "title": "internal dimension",
+   "classification": "CONDITIONAL",
+   "statement": "Chirality from an index needs n even; a B-L monopole needs b_2 >= 1; among spheres only S^2 (b_2 computed by simplicial homology for n <= 6). Parent dimension 6 only within the sphere-product class (product ansatz, not native); parent dimension stays unknown.",
+   "scalar_field_and_domain": "spheres n = 1..10",
+   "implementation": "mathematics.topology.Session62Derivation.fluxDimension62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1562FluxDimension",
+   "independent_verification": "-",
+   "premises": [
+    "T1592",
+    "T1584"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1594",
+   "title": "P6 boundary state",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "T1566: unitary invariance of the CFS action; missing datum: a non-invariant boundary state or frame.",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1566"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1595",
+   "title": "P3 orbit point",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "T1565: same reason as T1594; missing datum: a non-invariant boundary state.",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1565"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1596",
+   "title": "strong CP / theta",
+   "classification": "OPEN",
+   "statement": "pi_3 = Z^2 allows two theta angles; their values are not fixed natively and instantons are not computed.",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "premises": [
+    "T1585"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1597",
+   "title": "one-family content",
+   "classification": "CONDITIONAL",
+   "statement": "Charges of one family with Q_phys^2 in {1/9, 4/9} on triplets and {0, 1} on singlets, y_H^2 = 1/4, no mirror states (all weak doublets of one chirality: Tr Gamma W_0^2 = -192 = -12 x 16). Conditional on the ray and on Gamma as 4D chirality.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.globalGroup62 rows 1-2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1582GlobalGroup",
+   "independent_verification": "-",
+   "premises": [
+    "T1583",
+    "T1576"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1598",
+   "title": "neutrino sector",
+   "classification": "CONDITIONAL",
+   "statement": "sigma (T1558) gives a seesaw structure, but its vev and the Dirac block are free moments: no neutrino mass prediction. Conditional on A_M.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.majoranaOrderParameter62",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1557MajoranaOrderParameter",
+   "independent_verification": "-",
+   "premises": [
+    "T1558"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1599",
+   "title": "colour centre and class(L)",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Z_c is a rational matrix on the class-3 face computed (class(L) = 3, types 2 and 3); the rotation numbers 1/3, 2/3 make it rational only through sqrt 3 in the colour normalisation. Class-2 faces are not computed: a scoped obstruction to using Z3 rationality to select L.",
+   "scalar_field_and_domain": "face 5, alpha = 3/4",
+   "implementation": "mathematics.topology.Session62Derivation.globalGroup62 row 0 cols 3, 5",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java#t1582GlobalGroup",
+   "independent_verification": "-",
+   "premises": [
+    "T1582"
+   ],
+   "limitation_next": "scoped: see statement"
+  },
+  {
+   "id": "T1600",
+   "title": "report, status, commit",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Records, report, status files, catalogue (3993 -> 4007 operations, 143 builders), one targeted Maven test, Python verifier, local commit.",
+   "scalar_field_and_domain": "-",
+   "implementation": "tools/session62/*",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session62CriticalDerivationTest.java",
+   "independent_verification": "tools/session62/verify_session62.py",
+   "premises": [
+    "T1553"
+   ],
+   "limitation_next": "none"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q01",
+   "title": "one-loop root modulus",
+   "status": "CONDITIONAL",
+   "basis": "tau -> 1 at one loop (cut-off), T1554"
+  },
+  {
+   "id": "Q02",
+   "title": "em closure / central L",
+   "status": "NO_GO",
+   "basis": "root class scoped NO_GO for all c; J realises L centrally (T1555)"
+  },
+  {
+   "id": "Q03",
+   "title": "rational complex structures (codes 1-3)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "basis": "code 1 exists; codes 2, 3 obstructed (T1556)"
+  },
+  {
+   "id": "Q04",
+   "title": "Majorana criterion",
+   "status": "CONDITIONAL",
+   "basis": "reduced to axiom A_M (T1557)"
+  },
+  {
+   "id": "Q05",
+   "title": "B-L order parameter",
+   "status": "CONDITIONAL",
+   "basis": "sigma singlet of charge 2 (T1558)"
+  },
+  {
+   "id": "Q06",
+   "title": "KO6 vs KO0",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "basis": "KO6 via the Pfaffian form, conditional on the Pfaffian action (T1559)"
+  },
+  {
+   "id": "Q07",
+   "title": "spectral Higgs sector",
+   "status": "CONDITIONAL",
+   "basis": "single quadratic invariant (T1560)"
+  },
+  {
+   "id": "Q08",
+   "title": "Higgs vacuum / masses",
+   "status": "NO_GO",
+   "basis": "degenerate masses at every minimum (T1561)"
+  },
+  {
+   "id": "Q09",
+   "title": "flux / dimension",
+   "status": "NO_GO",
+   "basis": "scoped: one-parameter tuning in every n (T1562, T1592); S^2 conditional (T1593)"
+  },
+  {
+   "id": "Q10",
+   "title": "family flux",
+   "status": "NO_GO",
+   "basis": "scoped (T1563)"
+  },
+  {
+   "id": "Q11",
+   "title": "finite-window reduction",
+   "status": "PARTIALLY_PROVEN",
+   "basis": "order level proven, target stage open (T1564)"
+  },
+  {
+   "id": "Q12",
+   "title": "CFS P3 selection",
+   "status": "NO_GO",
+   "basis": "scoped unitary invariance (T1565)"
+  },
+  {
+   "id": "Q13",
+   "title": "CFS P6 boundary map",
+   "status": "NO_GO",
+   "basis": "scoped (T1566)"
+  },
+  {
+   "id": "Q14",
+   "title": "gauge normalisation",
+   "status": "CONDITIONAL",
+   "basis": "g3 = g2, sin^2 = 3/8 (T1577-T1579)"
+  },
+  {
+   "id": "Q15",
+   "title": "one-loop B-test",
+   "status": "FALSIFIED",
+   "basis": "n_H <= 4, desert, one loop (T1581)"
+  },
+  {
+   "id": "Q16",
+   "title": "global group",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "basis": "Z6 kernel, conditional on the ray (T1582)"
+  },
+  {
+   "id": "Q17",
+   "title": "charge lattice / B-L flux",
+   "status": "CONDITIONAL",
+   "basis": "T1583, T1584"
+  },
+  {
+   "id": "Q18",
+   "title": "anomalies / topology",
+   "status": "CONDITIONAL",
+   "basis": "traces vanish; Witten OK; instantons open (T1585)"
+  },
+  {
+   "id": "Q19",
+   "title": "alpha",
+   "status": "CONDITIONAL",
+   "basis": "conic, infinite admissible set, 3/4 minimal height; bare coupling (T1567-T1569)"
+  },
+  {
+   "id": "Q20",
+   "title": "CFS domain",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "basis": "T1570"
+  },
+  {
+   "id": "Q21",
+   "title": "CFS minimiser",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "basis": "LP certificate, octahedron (T1571)"
+  },
+  {
+   "id": "Q22",
+   "title": "CFS competitors / EL",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "basis": "T1572"
+  },
+  {
+   "id": "Q23",
+   "title": "CFS tau dependence",
+   "status": "NO_GO",
+   "basis": "scoped (T1573)"
+  }
+ ],
+ "status_counts": {
+  "BLOCKED_WITH_EXACT_REASON": 5,
+  "CONDITIONAL": 14,
+  "FALSIFIED": 1,
+  "NO_GO": 9,
+  "OPEN": 4,
+  "PARTIALLY_PROVEN": 3,
+  "PROVEN_AND_IMPLEMENTED": 2,
+  "PROVEN_COMPUTER_ASSISTED": 12
+ }
+}

@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
+
+P5: window reduction as P2 on causal diamonds r = 1..3 (k = 2: 3 types; k = 4: 19 types); Two-Tier target stage OPEN. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session61 — 2026-12-15, input 3a3e2aa (T1527–T1533, T1548)
 
 P5: as P2 against the Two-Tier left nucleus (degrees 2, 2): diamonds obstructed; no fixed finite target for the diamond family. Operation incidence-target-degree-61 row 7. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1501_PLUS_MATHEMATICAL_RESULTS.md.
