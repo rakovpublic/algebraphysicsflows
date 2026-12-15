@@ -38,6 +38,9 @@ public final class Session58NativeTestSupport {
             if(n.equals("odd-spectral-triple-certificate"))a=stack(SX,ID,ID);
             if(n.equals("twisted-spectral-triple-certificate"))a=stack(SX,SZ,ID,ID);
             if(n.equals("real-structure-certificate")||n.equals("antilinear-real-structure-scan"))a=stack(ID,SX,SZ,ID,ID);
+            if(n.startsWith("semilinear")||n.equals("galois-restriction"))b=s2().negate();
+            if(n.equals("semilinear-compose"))a=stack(SX,SZ);
+            if(n.equals("semilinear-intertwiner-dimension"))a=stack(SX,SX);
             run(m,owner,n,a,b);
         }
     }

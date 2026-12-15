@@ -91,6 +91,36 @@ public final class NumberFieldMatrix implements Serializable {
     }
     /** Galois conjugate by an automorphism of K (given as the image of the generator in K). */
     public NumberFieldMatrix conjugate(NumberFieldElement g) { if(!g.field().equals(k)) throw MathFailure.invalid("An automorphism of the same field is required"); return mapField(g); }
+    // ------------------------------------------------------------------ Session 59 (T1424): Galois-semilinear maps v -> U sigma(v)
+    /** Checks that s (image of the generator, in the same field) defines an involutive automorphism sigma of K. */
+    public static void requireInvolution(NumberFieldElement.Field k,NumberFieldElement s) {
+        if(!s.field().equals(k)) throw MathFailure.invalid("The automorphism must be given in the same field");
+        if(!NumberFieldElement.evaluate(k.modulus(),s).isZero()) throw MathFailure.invalid("Image of the generator is not a root of the modulus: not an automorphism");
+        if(!NumberFieldElement.image(s,s).equals(k.generator())) throw MathFailure.invalid("sigma must be an involution (sigma^2 = id)");
+    }
+    /** Composition (U1 o sigma)(U2 o sigma) = U1 sigma(U2) (a K-linear matrix: two semilinear maps compose to a linear one). */
+    public static NumberFieldMatrix semilinearCompose(NumberFieldMatrix u1,NumberFieldMatrix u2,NumberFieldElement s) { u1.sameField(u2); requireInvolution(u1.k,s); return u1.multiply(u2.conjugate(s)); }
+    /** Square of the semilinear map U o sigma: U sigma(U). */
+    public static NumberFieldMatrix semilinearSquare(NumberFieldMatrix u,NumberFieldElement s) { return semilinearCompose(u,u,s); }
+    /** The matrix part of (U o sigma)^-1 = sigma(U^-1) o sigma. */
+    public static NumberFieldMatrix semilinearInverse(NumberFieldMatrix u,NumberFieldElement s) { requireInvolution(u.k,s); return u.inverse().conjugate(s); }
+    /** Q-matrix (d x d, d = [K:Q]) of sigma on K in the power basis 1, g, ..., g^(d-1): column q = coordinates of s^q. */
+    public static RationalMatrix galoisMatrix(NumberFieldElement.Field k,NumberFieldElement s) {
+        requireInvolution(k,s); int d=k.degree(); Rational[][] o=new Rational[d][d]; NumberFieldElement p=k.constant(Rational.ONE);
+        for(int q=0;q<d;q++) { RationalVector v=p.coordinates(); for(int i=0;i<d;i++) o[i][q]=v.get(i); p=p.multiply(s); } return new RationalMatrix(o);
+    }
+    /** Q-linear (Weil restriction) matrix of v -> U sigma(v) on K^c = Q^{c d}; coordinates of entry j occupy positions j d .. j d + d - 1. */
+    public static RationalMatrix semilinearRestriction(NumberFieldMatrix u,NumberFieldElement s) {
+        RationalMatrix g=galoisMatrix(u.k,s); int d=u.k.degree(), n=u.c; Rational[][] b=new Rational[n*d][n*d]; for(Rational[] row:b) Arrays.fill(row,Rational.ZERO);
+        for(int j=0;j<n;j++) for(int p=0;p<d;p++) for(int q=0;q<d;q++) b[j*d+p][j*d+q]=g.get(p,q); return u.restrictionOfScalars().multiply(new RationalMatrix(b));
+    }
+    /** dim_Q of the fixed space { v in K^n : U sigma(v) = v } (U square). For U sigma(U) = 1 this is n (Galois descent: Hilbert 90). */
+    public static int semilinearFixedDimension(NumberFieldMatrix u,NumberFieldElement s) { u.square(); RationalMatrix m=semilinearRestriction(u,s); return m.subtract(RationalMatrix.identity(m.rows())).nullspace().size(); }
+    /** dim_K { U : U sigma(A_i) = B_i U } (semilinear intertwiners; a K-subspace since the equations are K-linear in U). */
+    public static int semilinearIntertwinerDimension(List<NumberFieldMatrix> A,List<NumberFieldMatrix> B,NumberFieldElement s) { return intertwinerDimension(conjugateAll(A,s),B); }
+    /** Q-basis (K-spanning set) of the semilinear intertwiner space of {@link #semilinearIntertwinerDimension}. */
+    public static List<NumberFieldMatrix> semilinearIntertwiners(List<NumberFieldMatrix> A,List<NumberFieldMatrix> B,NumberFieldElement s) { return intertwinerSpanningSet(conjugateAll(A,s),B); }
+    static List<NumberFieldMatrix> conjugateAll(List<NumberFieldMatrix> A,NumberFieldElement s) { if(A.isEmpty()) throw MathFailure.invalid("Equal non-empty generator lists required"); requireInvolution(A.get(0).k,s); List<NumberFieldMatrix> o=new ArrayList<>(); for(NumberFieldMatrix x:A) o.add(x.conjugate(s)); return o; }
     public boolean isRational() { for(NumberFieldElement[] row:a) for(NumberFieldElement x:row) if(!x.isRational()) return false; return true; }
     /** Restriction to Q: defined only when every entry is rational. */
     public RationalMatrix toRational() { if(!isRational()) throw MathFailure.undefined("Matrix has irrational entries; it is not defined over Q"); Rational[][] o=new Rational[r][c]; for(int i=0;i<r;i++) for(int j=0;j<c;j++) o[i][j]=a[i][j].coordinates().get(0); return new RationalMatrix(o); }

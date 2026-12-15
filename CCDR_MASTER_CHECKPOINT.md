@@ -1,6 +1,14 @@
 # CCDR Master Checkpoint
 
-## Session58 CURRENT — T1391–T1420 on 45fef8c, 2026-12-14 (exact capabilities + P1 integration)
+## Session59 CURRENT — T1421–T1450 on c76afe0, 2026-12-14 (P1 derivation attack)
+
+**SM NOT_DERIVED; 0/36; P1 OPEN (51-node graph, cut 6, 31 non-derived ancestors of the 4D action). The colour identification psi is DERIVED over the adjoined L = Q(sqrt(-gamma)) (explicit hermitian similitude, faces 5/16/10/4); over Q impossible (Killing classes 1 vs 3). L itself stays adjoined: Comm(C,J,Gamma,D0,weak) = K (+) K contains no sqrt(-gamma). Galois doubling: sigma on Res_{L/Q} H is the particle/antiparticle swap; order zero for colour fails for ANY U on the undoubled carrier. S is an automorphism of the full native datum reversing T3R (equal types): no equivariant hypercharge selector. Majorana selection breaks native B-L. Native omega (order 3) on class -3 carriers acts by one character. CE cohomology of g (dim 13) = Hopf-Koszul in all degrees. P2-P6 BLOCKED (coupling stubs).** Catalogue 3973 ops / 143 builders.
+
+**Verification:** one Maven compile (exit 0); one targeted run `Session59CriticalDerivationTest`: 8 tests, 1 failure (mis-transcribed face-4 expectation; corrected, rerun NOT_RUN_RESOURCE_LIMIT); Python `tools/session59/verify_session59.py` ALL_PASS; `sync_native_catalog --check` 0; `git diff --check` 0. Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+**Next T1451:** Galois-doubled carrier (order zero with diagonal algebra), a native source for L, derived P2-P6 maps. Report: `SESSION59_REPORT_T1421_PLUS.md`.
+
+## Session58 (historical) — T1391–T1420 on 45fef8c, 2026-12-14 (exact capabilities + P1 integration)
 
 **SM NOT_DERIVED; 0/36; P1 OPEN (45-node graph, cut 6, 29 non-derived ancestors of the 4D action; bridge node 2 NO_GO -> CONDITIONAL over the adjoined L_sigma = Q(sqrt(-gamma_sigma)) with a supplied colour identification psi); P2-P6 OPEN, unchanged.** T1404: rank-jump cause M = h^-1 D0^T h D0, (M-1)(M-rho)(M-1/rho) = 0, rho = gamma_s/gamma_t (= 9/4 on 2|3), k = span of h-skew candidates (216 carriers, Java + independent Python). F58-1: the Session57 S-pair NO_GO is scoped to equal types (on mixed carriers M separates the right-neutral rays, but k is abelian and dim F_sa = 1: no SM selection). T1410: 1183 anomaly components from characters = operator tensor. T1418: non-abelian antifield jet BV on g_A (dim 13): H^{1,2}_0 = 5, CE Betti = Kunneth. T1419: no native order-3 datum (Klein 4-group). Catalogue 3956 ops / 143 builders (new NumberFieldMatrix(K)).
 

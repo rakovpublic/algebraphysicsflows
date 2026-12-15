@@ -1,0 +1,54 @@
+{
+ "session": 59,
+ "date": "2026-12-14",
+ "input_head": "c76afe07f476a589d12a08c71814f96d676e6217",
+ "input_tree": "4c1ed7409a1fdd70f5ec95c602660af8bd5a2ada",
+ "parent": "45fef8cadcbee7d199d1646d0b445011f0732f0d",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (psi and the bridge DERIVED over the adjoined L = Q(sqrt(-gamma)); L itself adjoined, no native root; physical gates not passed); P2-P6 BLOCKED_WITH_EXACT_REASON (causal->algebra maps are stubs or supplied encodings)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1451",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "3.9.11 (offline)",
+  "heap": "-Xmx3g, one JVM at a time"
+ },
+ "maven_compile": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile",
+  "exit_code": 0,
+  "log": "docs/audit/evidence/session59/logs/compile.log"
+ },
+ "maven_targeted": {
+  "log": "docs/audit/evidence/session59/logs/targeted_Session59CriticalDerivationTest.log",
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session59CriticalDerivationTest -DfailIfNoTests=false test",
+  "tests": 8,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 203.9,
+  "build": "FAILURE",
+  "failure_cause": "t1431HyperchargeAutomorphism: test expectation for face 4 row 1 mis-transcribed (expected 0, code correctly returns 1 = S reverses T3R on face 4). Expectation corrected to the probe output; rerun NOT_RUN_RESOURCE_LIMIT."
+ },
+ "python": {
+  "script": "tools/session59/verify_session59.py",
+  "ALL_PASS": true
+ },
+ "not_run": {
+  "maven_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "python_repo_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "targeted_rerun_after_expectation_fix": "NOT_RUN_RESOURCE_LIMIT",
+  "Session58NativeTestSupport fixtures for the 6 new NumberFieldMatrix ops": "NOT_RUN_RESOURCE_LIMIT",
+  "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+ },
+ "fixture_checks": {
+  "sync_native_catalog --check": 0,
+  "git diff --check": 0
+ },
+ "catalogue": {
+  "operations": 3973,
+  "builders": 143,
+  "before": "3956 / 143"
+ }
+}

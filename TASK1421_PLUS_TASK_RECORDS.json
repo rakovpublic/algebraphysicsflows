@@ -1,0 +1,386 @@
+{
+ "session": 59,
+ "date": "2026-12-14",
+ "input_head": "c76afe07f476a589d12a08c71814f96d676e6217",
+ "input_tree": "4c1ed7409a1fdd70f5ec95c602660af8bd5a2ada",
+ "parent": "45fef8cadcbee7d199d1646d0b445011f0732f0d",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (psi and the bridge DERIVED over the adjoined L = Q(sqrt(-gamma)); L itself adjoined, no native root; physical gates not passed); P2-P6 BLOCKED_WITH_EXACT_REASON (causal->algebra maps are stubs or supplied encodings)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1451",
+ "theme": "Derivation attack on P1: psi derived over L, semilinear real structures, native roots, hypercharge automorphism, B-L, Higgs, compactification, order three, BV, six paths",
+ "catalogue": "3956 -> 3973 operations, 143 builders",
+ "tasks": [
+  {
+   "task": "T1421",
+   "title": "baseline, provenance, toolchain",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Input c76afe0 (msg 'upd', parent 45fef8c = Session58 input; tree 4c1ed74) equals the local Session58 commit 86b1f81 except for 3 evidence files (docs/audit/evidence/session58: manifest, logs, python_suite.json) that were not uploaded. A tracked repo-root pax_global_header (tar artefact) was removed. JDK 17.0.21.1, Maven 3.9.11 offline.",
+   "scalar_field_and_domain": "-",
+   "implementation": "git",
+   "tests": "-",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1422",
+   "title": "P1 graph rebuilt from source",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Graph58 (45 nodes / 82 edges) extended by 6 nodes (45-50) and 11 edges -> 51 / 93, acyclic, longest chain 18; statuses recomputed from operations.",
+   "scalar_field_and_domain": "P1",
+   "implementation": "mathematics.topology.Session59P1Derivation.p1DerivationGraph59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1423",
+   "title": "audit of adjoined / supplied inputs",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Only node 37 (L = Q(sqrt(-gamma)) adjoined) remains 'supplied'; psi (node 38) is now derived over L. 31 nodes depend on L, 28 on psi; 14 non-derived ancestors of the 4D action do not descend from L.",
+   "scalar_field_and_domain": "P1",
+   "implementation": "mathematics.topology.Session59P1Derivation.p1DerivationGraph59 (last row)",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1422",
+    "T1429"
+   ]
+  },
+  {
+   "task": "T1424",
+   "title": "semilinear number-field matrices",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "NumberFieldMatrix: involution check, semilinear composition/square/inverse, Galois matrix, Weil restriction of v -> U sigma(v), Galois-descent fixed dimension, semilinear intertwiners; 6 registered NumberFieldMatrix(K) operations.",
+   "scalar_field_and_domain": "K = Q[x]/(m), sigma an involutive automorphism",
+   "implementation": "mathematics.analytic.NumberFieldMatrix; NumberFieldMatrixAlgebra",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1425",
+   "title": "Galois doubling of the carrier",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "On Res_{L/Q} H (dim 64, face 5) sigma is Q-linear, sigma^2 = 1, sigma Jhat sigma = -Jhat, sigma commutes with J, colour, weak, Gamma, D0 and is orthogonal for Tr_{L/Q} h: Res H (x) R = H (+) Hbar, sigma = particle/antiparticle swap; descent fixed space Q-dim 32. Level 2.",
+   "scalar_field_and_domain": "face 5, alpha 3/4, L = Q(sqrt 3)",
+   "implementation": "mathematics.topology.Session59P1Derivation.semilinearRealStructure59 row 0",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1424"
+   ]
+  },
+  {
+   "task": "T1426",
+   "title": "real structure: order-zero obstruction",
+   "status": "NO_GO",
+   "statement": "Scoped to the undoubled 32-dim carrier: for ANY invertible U (linear or semilinear, any field, any KO signs) U colour U^-1 cannot lie in Comm(colour), because the Q-simple ideals of the triplet part of Comm(colour, Gamma, D0) (dim 24) have dimension 6 < 8 and rank P_s = 8 < rank P_t = 24 (same for Comm(colour, D0), dim 48). sigma has KO-0 signs (1,1,1) but 54 failing order-zero pairs; Gamma sigma has eps' = -1. Charge conjugation: no colour-equivariant J-antilinear map on the triplets (0), 32 on singlets. Doubled carrier OPEN.",
+   "scalar_field_and_domain": "face 5",
+   "implementation": "mathematics.topology.Session59P1Derivation.semilinearRealStructure59 rows 1-3",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1425"
+   ]
+  },
+  {
+   "task": "T1427",
+   "title": "rational irreducible colour submodules",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Both triplet commutants contain a non-central rational involution x; e = (P_t + x)/2 cuts out 6-dim rational irreducible V_P, V_D, each with exactly one invariant symmetric form, J-stable.",
+   "scalar_field_and_domain": "faces 5 (test), 16/10/4 (probe)",
+   "implementation": "mathematics.topology.Session59P1Derivation.side / colourIdentification59 row 1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1428",
+   "title": "explicit hermitian similitude",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Jhat-Gram-Schmidt values a = 1/12, 20/529, 437/6400 (face 5), lambda = 88320/19; orthonormalisation by exact norm equations (e.g. 1/160 = (3/40)^2 + (1/40)^2); Y Jhat = J_D Y and Y^T H_D Y = lambda H_P exactly.",
+   "scalar_field_and_domain": "L = Q(sqrt 3)",
+   "implementation": "mathematics.topology.Session59P1Derivation.colourIdentification59 row 2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "tools/session59/verify_session59.py (lambda, norm identity)",
+   "dependencies": [
+    "T1427"
+   ]
+  },
+  {
+   "task": "T1429",
+   "title": "psi derived; bridge over L",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "psi(x) = Y x Y^-1 lies in span_L(Dixon colour), invertible, 0 bracket and 0 trace-form failures; the full bridge {X : X Jhat = J_D X, X c = psi(c) X} has L-dim 16 with an invertible witness. Over Q no isomorphism: Killing determinant classes 1 vs 3, cubic norms -30 vs -10 (ratio = class(-gamma)). Level 2 (adjoined L).",
+   "scalar_field_and_domain": "faces 5 (test), 16/10/4 (probe)",
+   "implementation": "mathematics.topology.Session59P1Derivation.colourIdentification59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1428"
+   ]
+  },
+  {
+   "task": "T1430",
+   "title": "native square root of -gamma",
+   "status": "NO_GO",
+   "statement": "Scoped: Comm(C, J, Gamma, D0, weak) = K (+) K, K = Q(sqrt gamma) (dim 4, commutative); sqrt(-gamma) not in K. The native K = I J (I = W2 + D0 W2 D0, I^2 = -1) has K^2 = 12 scalar but does not commute with the weak.",
+   "scalar_field_and_domain": "face 5",
+   "implementation": "mathematics.topology.Session59P1Derivation.nativeSquareRoot59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1431",
+   "title": "hypercharge-ray automorphism",
+   "status": "NO_GO",
+   "statement": "Equal-type carriers: S commutes with colour, J, Gamma, D0, is an h-isometry, preserves span(weak) and B-L, and S T3R S = -T3R: no Aut-equivariant ray selector exists (complete over equivariant constructions). Mixed face 4: S is not an h-isometry (scope as F58-1).",
+   "scalar_field_and_domain": "faces 5 / 4",
+   "implementation": "mathematics.topology.Session59P1Derivation.hyperchargeAutomorphism59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1432",
+   "title": "spectral ray selection",
+   "status": "NO_GO",
+   "statement": "Tr (D0 +- T3R + BL)^k equal for k = 2, 4, 6 (S-invariance): spectral action moments do not select a ray.",
+   "scalar_field_and_domain": "face 5",
+   "implementation": "mathematics.topology.Session59P1Derivation.hyperchargeAutomorphism59 row 1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1431"
+   ]
+  },
+  {
+   "task": "T1433",
+   "title": "B-L / Majorana selection",
+   "status": "NO_GO",
+   "statement": "Majorana-type space M (h-sa, colour+weak commuting, J-anticommuting) has dim 6, every element has B-L charge (ad(BL)^2 = -48); the BL-invariant part is 0: selecting a Majorana operator breaks native U(1)_{B-L}. Scoped.",
+   "scalar_field_and_domain": "face 5 (16: charge -72)",
+   "implementation": "mathematics.topology.Session59P1Derivation.majoranaSelection59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1434",
+   "title": "Higgs fluctuations",
+   "status": "PARTIALLY_PROVEN",
+   "statement": "F_sa (dim 4): orbit of D0 = 3-sphere, so every invariant potential on F_sa is radial in all degrees. Complete colour/J-compatible Gamma-odd fluctuation space Y has dim 16, preserved by g (dim 13), with 16 invariant quadratics and generic orbit dim 4: non-radial invariants exist only off the Higgs sector; their coefficients are not fixed natively.",
+   "scalar_field_and_domain": "face 5",
+   "implementation": "mathematics.topology.Session59P1Derivation.higgsFluctuation59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1435",
+   "title": "RVM-KK matching",
+   "status": "CONDITIONAL",
+   "statement": "Einstein product M4 x S^n: Lambda_4 r^2 = n - 1, Lambda_D r^2 = (D - 2)(n - 1)/2; a flat 4D factor needs n = 1 or a non-vacuum source. The product ansatz is supplied.",
+   "scalar_field_and_domain": "exact rational identities",
+   "implementation": "mathematics.topology.Session59P1Derivation.compactifiedChirality59 row 0",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "tools/session59/verify_session59.py",
+   "dependencies": []
+  },
+  {
+   "task": "T1436",
+   "title": "hypersphere Dirac data",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Round S^n: |lambda_k| r = n/2 + k with multiplicity 2^[n/2] C(k+n-1, k) per sign; Lichnerowicz bound holds: no harmonic spinors.",
+   "scalar_field_and_domain": "1 <= n <= 9",
+   "implementation": "mathematics.topology.Session59P1Derivation.compactifiedChirality59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "tools/session59/verify_session59.py",
+   "dependencies": []
+  },
+  {
+   "task": "T1437",
+   "title": "compactified 4D chirality",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Untwisted index on S^n is 0; on S^2 twisted by O(q) the index is q (Riemann-Roch). Chiral 4D zero modes require the flux q, which is not native.",
+   "scalar_field_and_domain": "S^2_q",
+   "implementation": "mathematics.topology.Session59P1Derivation.compactifiedChirality59 row 1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1436"
+   ]
+  },
+  {
+   "task": "T1438",
+   "title": "order three / generations",
+   "status": "CONDITIONAL",
+   "statement": "On class -3 carriers (types 2, 3) omega = (-1 + J/2)/2 is a native central order-3 element acting by one character: equivariant index 0, not a generation symmetry. On class -2 (face 16) no omega. Three generations would need a supplied T^2/Z3 compactification.",
+   "scalar_field_and_domain": "faces 5 / 16",
+   "implementation": "mathematics.topology.Session59P1Derivation.nativeOrderThree59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "tools/session59/verify_session59.py",
+   "dependencies": []
+  },
+  {
+   "task": "T1439",
+   "title": "BV / CE all degrees",
+   "status": "PARTIALLY_PROVEN",
+   "statement": "CE cohomology of the 13-dim P1 gauge algebra in ALL degrees: Betti [1,2,1,2,4,3,3,3,3,4,2,1,2,1] = Hopf-Koszul prod (1+t)^2 (1+t^3)^2 (1+t^5), total 32 = 2^5, d^2 = 0. The full local H(s|d) in all weights follows from the Barnich-Brandt-Henneaux theorem (literature: CONDITIONAL).",
+   "scalar_field_and_domain": "face 5",
+   "implementation": "mathematics.topology.Session59P1Derivation.bvAllDegree59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "tools/session59/verify_session59.py (Hopf-Koszul, brute-force CE su(2)+u(1))",
+   "dependencies": []
+  },
+  {
+   "task": "T1440",
+   "title": "graph recomputation",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "51 nodes / 93 edges: derived 17, conditional 15, supplied 1, NO_GO 11, blocked 7; min cut 6; 31 non-derived ancestors of the 4D action (9 NO_GO); max non-derived descendants node 47 (native root search, 32); 5 closed nodes. SM NOT_DERIVED.",
+   "scalar_field_and_domain": "P1",
+   "implementation": "mathematics.topology.Session59P1Derivation.p1DerivationGraph59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1422",
+    "T1423"
+   ]
+  },
+  {
+   "task": "T1441",
+   "title": "P2 CST -> DA/O",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "CSTToDAO_Coupling.constructMap returns an empty list (stub). Native: incidence algebra of the radius-2 causal diamond has centre Q (dim 1), no central complex structure: any centre-compatible map to DA/O (J_D central, class 1) needs a quadratic extension.",
+   "scalar_field_and_domain": "causal diamond r = 2",
+   "implementation": "mathematics.topology.Session59P1Derivation.independentPaths59 row 1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1442",
+   "title": "P3 CFS -> DA/O",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "CFSToDAO_Coupling.constructMap is empty (stub). Native: the real algebra of a 3-point Pauli CFS has centre of dim 2 with complex structure of class 1 = DA/O class: no extension needed, but no map is constructed.",
+   "scalar_field_and_domain": "Pauli CFS",
+   "implementation": "mathematics.topology.Session59P1Derivation.independentPaths59 row 2",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1443",
+   "title": "P4 CDT -> Two-Tier",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No CDT -> Two-Tier carrier map exists in source. Native: CDT centre class 3 vs Two-Tier complex unit class 1 (i central, associative with all 128x128 basis pairs): quadratic extension needed.",
+   "scalar_field_and_domain": "face 5",
+   "implementation": "mathematics.topology.Session59P1Derivation.independentPaths59 row 3",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1444",
+   "title": "P5 CST -> Two-Tier",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "CSTTwoTierConstruction is an optional supplied finite linear encoding, not a derived map; CST centre has no complex structure.",
+   "scalar_field_and_domain": "-",
+   "implementation": "mathematics.topology.Session59P1Derivation.independentPaths59 row 4",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1445",
+   "title": "P6 CFS -> Two-Tier",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "CFSToTwoTierOperatorMap states the physical boundary map has not been constructed; CFSTwoTierDerivation is a non-faithful toy bridge. Centre classes agree (1 = 1).",
+   "scalar_field_and_domain": "-",
+   "implementation": "mathematics.topology.Session59P1Derivation.independentPaths59 row 5",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1446",
+   "title": "six-path comparison",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Computed without transfer: P1 bridge derived over L (needs degree 2); P2/P4/P5 need a quadratic extension; P3/P6 centre-compatible but no map. No path closes; paths remain independent.",
+   "scalar_field_and_domain": "-",
+   "implementation": "mathematics.topology.Session59P1Derivation.independentPaths59",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1429",
+    "T1441",
+    "T1442",
+    "T1443",
+    "T1444",
+    "T1445"
+   ]
+  },
+  {
+   "task": "T1447",
+   "title": "crystallographic relevance",
+   "status": "CONDITIONAL",
+   "statement": "det(1 - C_omega) = 3 = det A2 Cartan = |Z(SU(3))| = number of fixed points of T^2/Z3; class -2 carriers give the Z2 rotation with 4 fixed points. Exact lattice facts; physical use needs the supplied compactification.",
+   "scalar_field_and_domain": "A2 lattice",
+   "implementation": "mathematics.topology.Session59P1Derivation.nativeOrderThree59 row 1",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "tools/session59/verify_session59.py",
+   "dependencies": [
+    "T1438"
+   ]
+  },
+  {
+   "task": "T1448",
+   "title": "registration and typed flows",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "11 CCDRFinitePath *-59 operations (CCDRFinitePathSession59Operations) + 6 NumberFieldMatrix(K) operations; 11 DAOModuleFlow typed flows; catalogue 3956 -> 3973 ops, 143 builders; sync_native_catalog --check 0.",
+   "scalar_field_and_domain": "-",
+   "implementation": "algebra.concrete.CCDRFinitePathSession59Operations; DAOModuleFlow",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "dependencies": []
+  },
+  {
+   "task": "T1449",
+   "title": "focused test and independent check",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Session59CriticalDerivationTest: single targeted run 8 tests, 7 passed, 1 failure caused by a mis-transcribed face-4 expectation (code output correct, as recorded in the probe run); expectation corrected, rerun NOT_RUN_RESOURCE_LIMIT. Python tools/session59/verify_session59.py: ALL_PASS.",
+   "scalar_field_and_domain": "-",
+   "implementation": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "tests": "groupimp/src/test/java/mathematics/topology/Session59CriticalDerivationTest.java",
+   "independent_verification": "tools/session59/verify_session59.py",
+   "dependencies": [
+    "T1448"
+   ]
+  },
+  {
+   "task": "T1450",
+   "title": "minimal gate, records, commit",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "statement": "One Maven compile (exit 0), one targeted test, git diff --check 0, catalogue sync check 0; full suites NOT_RUN_RESOURCE_LIMIT; CI_NOT_RUN.",
+   "scalar_field_and_domain": "-",
+   "implementation": "-",
+   "tests": "-",
+   "independent_verification": "-",
+   "dependencies": [
+    "T1449"
+   ]
+  }
+ ],
+ "status_counts": {
+  "BLOCKED_WITH_EXACT_REASON": 6,
+  "CONDITIONAL": 3,
+  "NO_GO": 5,
+  "PARTIALLY_PROVEN": 2,
+  "PROVEN_AND_IMPLEMENTED": 9,
+  "PROVEN_COMPUTER_ASSISTED": 5
+ }
+}

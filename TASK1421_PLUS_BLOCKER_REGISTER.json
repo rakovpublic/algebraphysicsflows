@@ -1,0 +1,87 @@
+{
+ "session": 59,
+ "date": "2026-12-14",
+ "input_head": "c76afe07f476a589d12a08c71814f96d676e6217",
+ "input_tree": "4c1ed7409a1fdd70f5ec95c602660af8bd5a2ada",
+ "parent": "45fef8cadcbee7d199d1646d0b445011f0732f0d",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (psi and the bridge DERIVED over the adjoined L = Q(sqrt(-gamma)); L itself adjoined, no native root; physical gates not passed); P2-P6 BLOCKED_WITH_EXACT_REASON (causal->algebra maps are stubs or supplied encodings)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1451",
+ "blockers": [
+  {
+   "id": "B59-1",
+   "previous": "B58-1",
+   "title": "bridge",
+   "status": "CONDITIONAL",
+   "exact_reason": "psi and the bridge are now derived over L; only L = Q(sqrt(-gamma)) is adjoined (Comm(C,J,Gamma,D0,weak) = K (+) K contains no sqrt(-gamma)).",
+   "graph_node": 37,
+   "next": "a native element of square class -gamma outside the weak-compatible commutant, or a physical reason for Galois doubling"
+  },
+  {
+   "id": "B59-2",
+   "previous": "B58-5",
+   "title": "real structure",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "Order zero impossible for any invertible U on the undoubled carrier (Q-simple ideals 6 < 8).",
+   "graph_node": 46,
+   "next": "doubled carrier H (+) Hbar with an algebra acting diagonally (OPEN)"
+  },
+  {
+   "id": "B59-3",
+   "previous": "B58-2",
+   "title": "hypercharge ray",
+   "status": "NO_GO (scoped, equal types)",
+   "exact_reason": "S is an automorphism of the full native datum reversing T3R.",
+   "graph_node": 48,
+   "next": "a non-equivariant (supplied) choice or a mixed-type carrier with SM content"
+  },
+  {
+   "id": "B59-4",
+   "previous": "B58-3",
+   "title": "B-L / Majorana",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "Every Majorana-type operator carries B-L charge; selection breaks native U(1)_{B-L}.",
+   "graph_node": 42,
+   "next": "spontaneous B-L breaking sector"
+  },
+  {
+   "id": "B59-5",
+   "previous": "B58-4",
+   "title": "generations",
+   "status": "CONDITIONAL",
+   "exact_reason": "Native omega exists on class -3 carriers but acts by one character; T^2/Z3 compactification supplied.",
+   "graph_node": 44,
+   "next": "native compactification datum"
+  },
+  {
+   "id": "B59-6",
+   "previous": "B58-6",
+   "title": "4D chirality",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Index 0 without twist; the required flux q is not native.",
+   "graph_node": 49,
+   "next": "native flux / twist"
+  },
+  {
+   "id": "B59-7",
+   "previous": "B58-7",
+   "title": "BV all weights",
+   "status": "PARTIALLY_PROVEN",
+   "exact_reason": "CE factor all degrees computed; full local cohomology by literature theorem.",
+   "graph_node": null,
+   "next": "in-repo proof of the descent theorem"
+  },
+  {
+   "id": "B59-8",
+   "previous": "-",
+   "title": "P2-P6 maps",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Coupling classes are stubs / supplied encodings.",
+   "graph_node": null,
+   "next": "derived causal -> algebra maps"
+  }
+ ]
+}

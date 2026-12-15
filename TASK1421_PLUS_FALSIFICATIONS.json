@@ -1,0 +1,29 @@
+{
+ "session": 59,
+ "date": "2026-12-14",
+ "input_head": "c76afe07f476a589d12a08c71814f96d676e6217",
+ "input_tree": "4c1ed7409a1fdd70f5ec95c602660af8bd5a2ada",
+ "parent": "45fef8cadcbee7d199d1646d0b445011f0732f0d",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (psi and the bridge DERIVED over the adjoined L = Q(sqrt(-gamma)); L itself adjoined, no native root; physical gates not passed); P2-P6 BLOCKED_WITH_EXACT_REASON (causal->algebra maps are stubs or supplied encodings)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1451",
+ "falsifications": [
+  {
+   "id": "F59-1",
+   "target": "Session58 T1394/B58-1: 'psi is supplied (structure constants differ)'",
+   "finding": "Over Q the colour algebras are not isomorphic as quadratic Lie algebras (Killing classes 1 vs 3), but over the adjoined L the identification psi is constructed and verified exactly.",
+   "consequence": "Node 38 supplied -> derived; node 2 bridge derived over L (still not closed, L adjoined).",
+   "evidence": "colour-identification-59"
+  },
+  {
+   "id": "F59-2",
+   "target": "Session58 B58-5 scoped to Jhat and Jhat Gamma",
+   "finding": "Strengthened: the obstruction holds for every invertible U, linear or semilinear.",
+   "consequence": "Refinement (not a falsification).",
+   "evidence": "semilinear-real-structure-59 row 2"
+  }
+ ]
+}
