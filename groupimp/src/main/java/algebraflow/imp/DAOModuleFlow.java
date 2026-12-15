@@ -2059,4 +2059,76 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> p1DerivationGraph65(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-65");
     }
+    /** T1838-T1848. action-rank-extended-66. Input [m]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> actionRankExtended66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.action-rank-extended-66");
+    }
+    /** T1831/T1841/T1842. regge-schlaefli-66. Input [alpha]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> reggeSchlaefli66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.regge-schlaefli-66");
+    }
+    /** T1866-T1878. layer-orbits-66. Input [region]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> layerOrbits66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.layer-orbits-66");
+    }
+    /** T1879-T1886. nonstacked-topology-66. Input [T, m]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> nonstackedTopology66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.nonstacked-topology-66");
+    }
+    /** T1827/T1859-T1862/T1889-T1893. transfer-inertia-66. Input [y, z, u, m, kind]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> transferInertia66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.transfer-inertia-66");
+    }
+    /** T1880/T1910-T1912. slice-curvature-sign-66. Input [m]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> sliceCurvatureSign66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.slice-curvature-sign-66");
+    }
+    /** T1926/T1927/T1930/T1944/T1945. simplex-metric-refinement-66. Input [alpha]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> simplexMetricRefinement66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.simplex-metric-refinement-66");
+    }
+    /** T1928-T1942/T1954. kahler-dirac-66. Input [T, m, alpha]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> kahlerDirac66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.kahler-dirac-66");
+    }
+    /** T1896-T1924. ccdr-rvm-kk-radion-66. Input [n, Lambda, k, g, f, chi, c]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> ccdrRvmKkRadion66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ccdr-rvm-kk-radion-66");
+    }
+    /** T2006-T2012. lens-dirac-66. Input [p, q, eps]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> lensDirac66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.lens-dirac-66");
+    }
+    /** T2013/T2017-T2020/T2027. monopole-family-index-66. Input [g, N]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> monopoleFamilyIndex66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.monopole-family-index-66");
+    }
+    /** T1956-T1965/T1975. doubled-species-66. Input [alpha]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> doubledSpecies66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.doubled-species-66");
+    }
+    /** T2057-T2066. cst-sprinkling-66. Input [N, kappa, S]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> cstSprinkling66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-sprinkling-66");
+    }
+    /** T2036-T2050. cfs-rank-one-66. Input [N]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> cfsRankOne66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-rank-one-66");
+    }
+    /** T2081-T2097. two-tier-operator-algebra-66. Input [k]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> twoTierOperatorAlgebra66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-operator-algebra-66");
+    }
+    /** T2107-T2115. crystal-triality-66. Input [n]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> crystalTriality66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.crystal-triality-66");
+    }
+    /** T2101-T2104. anomaly-ledger-66. Input [alpha]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> anomalyLedger66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.anomaly-ledger-66");
+    }
+    /** T2116-T2118. six-path-graph-66. Input [face, alpha]. (Session 66) */
+    public static IAlgebraFlow<RationalMatrix> sixPathGraph66(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.six-path-graph-66");
+    }
 }

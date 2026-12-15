@@ -1,5 +1,9 @@
 # Path C — CFS–DA/O
 
+## Session66 — 2026-12-15, input 1935038 (T1821–T2120)
+
+P3 BLOCKED (ledger status 4). Session 66 P1 results are NOT transferred to this path. New: cfs-rank-one-66 exact lower bound S >= S_lb(N) for uniform rank-one measures (attained for N <= 4; exact brackets for N = 5, 6). CFS-DA/O coupling BLOCKED: spin dimension 1 cannot carry an octonionic action. Session 48 bracket [0.9607581, 1.0346028] unchanged. Evidence: ../../audit/TASK1821_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session65 — 2026-12-15, input 20e4217 (T1745–T1820)
 
 P3 BLOCKED (ledger status 4). Session 65 P1 results (action/measure identifiability, local layers, non-stacked ensemble, extended transfer, species) are NOT transferred to this path. No CFS ensemble or transfer operator.

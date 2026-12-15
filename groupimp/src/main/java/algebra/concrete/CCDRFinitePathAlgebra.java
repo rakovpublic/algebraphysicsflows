@@ -728,6 +728,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         CCDRFinitePathSession63Operations.register(this,math);
         CCDRFinitePathSession64Operations.register(this,math);
         CCDRFinitePathSession65Operations.register(this,math);
+        CCDRFinitePathSession66Operations.register(this,math);
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

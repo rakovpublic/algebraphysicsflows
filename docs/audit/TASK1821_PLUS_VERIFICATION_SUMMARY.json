@@ -1,0 +1,63 @@
+{
+ "session": 66,
+ "date": "2026-12-15",
+ "input_head": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "input_tree": "d1578137",
+ "parent": "20e4217276d93ea0a3d2a7fc81b72ef365a9a9da",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "paths": "P1-P6 independent; nothing transferred between paths without an explicit map",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T2121",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "3.9.11 offline",
+  "MAVEN_OPTS": "-Xmx3g"
+ },
+ "maven_compile": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile",
+  "exit_code": 0,
+  "log": "docs/audit/evidence/session66/logs/maven_compile_run1.log",
+  "note": "run 1 PASS; the subsequent lens flag fix was compiled by the targeted test run"
+ },
+ "maven_targeted": {
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session66CriticalDerivationTest test",
+  "exit_code": 0,
+  "build": "SUCCESS",
+  "classes": {
+   "mathematics.topology.Session66CriticalDerivationTest": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 141.6
+   }
+  },
+  "log": "docs/audit/evidence/session66/logs/maven_targeted_test.log",
+  "runs": "2 (run 1: 17/18, t2011LensDirac test-expectation error (F4), log maven_targeted_test_run1.log; run 2: 18/18)"
+ },
+ "python": {
+  "script": "tools/session66/verify_session66.py",
+  "result": "PASS",
+  "checks": "42/42",
+  "runs": "3 (run 1: crash on verifier bugs, including the detection of the Java even-p eta orientation flag error (F3), log python_verify_run1.log; run 2: 41/41, log python_verify_run2.log; run 3 final with the kmin check: 42/42)",
+  "output": "docs/audit/evidence/session66/python_verify.json"
+ },
+ "registration_audit": "docs/audit/evidence/session66/registration_audit.json (18/18)",
+ "fixture_checks": {
+  "sync_native_catalog.py --check": 0,
+  "coverage.py --check": 0,
+  "git diff --check": 0
+ },
+ "not_run": {
+  "maven_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "python_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+ },
+ "note": "No javac probes. Expected values were taken from scratch Python prototypes (/tmp, not evidence) and confirmed by the single targeted Maven run. *.log files are git-ignored and shipped in the delivery folder.",
+ "catalogue": {
+  "before": "4044 / 143",
+  "after": "4062 / 143"
+ }
+}

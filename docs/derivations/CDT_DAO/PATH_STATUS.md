@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Session66 — 2026-12-15, input 1935038 (T1821–T2120)
+
+P1 OPEN. Action NON-UNIQUE on the combined 560-configuration ensemble (count rank 4, hinge rank 23, 5002 witness pairs); exact Schlaefli Jacobian; reflection positivity selects M1 on the stacked sector (exact LDL inertia), extended groupoid transfer indefinite; layer orbits exact, minimal-N32 representative rule falsified as canonical; PL certificates for all T = 3, 4 non-stacked configurations; no CDT-class refinement; Kaehler-Dirac index 0 with 4 tastes; radion minima AdS only; doubled real structure exchanges the species projectors. Operations *-66. Nothing transferred from another path. SM NOT_DERIVED. Evidence: ../../audit/TASK1821_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session65 — 2026-12-15, input 20e4217 (T1745–T1820)
 
 P1 OPEN. Action NON-UNIQUE (rank-3 count lattice, hinge witness); Regge exact closed form, couplings open; measure NON-UNIQUE (absorbable only at m = 1); exact local layers (cone 4 per pattern, 18/96 orders without flip layer); non-stacked ensemble constructed (closed S^3 x S^1, links certified); extended transfer primitive, not positive; 4D refinement leaves the CDT class; continuum/scale/criticality BLOCKED; radion runaway; global species obstruction. Operations *-65. Nothing transferred from another path. SM NOT_DERIVED. Evidence: ../../audit/TASK1745_PLUS_MATHEMATICAL_RESULTS.md.

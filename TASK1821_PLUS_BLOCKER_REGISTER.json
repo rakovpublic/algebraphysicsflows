@@ -1,0 +1,111 @@
+{
+ "session": 66,
+ "date": "2026-12-15",
+ "input_head": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "input_tree": "d1578137",
+ "parent": "20e4217276d93ea0a3d2a7fc81b72ef365a9a9da",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "paths": "P1-P6 independent; nothing transferred between paths without an explicit map",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T2121",
+ "blockers": [
+  {
+   "id": "B1",
+   "previous": "S65 B1",
+   "title": "Action selection",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Regge form stated, but the hinge-local class has dimension >= 22 on the combined ensemble and (G, Lambda, alpha) is an open 3-parameter family (T1854).",
+   "missing": "explicit action axiom + couplings"
+  },
+  {
+   "id": "B2",
+   "previous": "S65 B2",
+   "title": "Measure selection",
+   "status": "PARTIALLY_RESOLVED",
+   "exact_reason": "Manuscripts' sum_T ambiguous (M0 vs M1); reflection positivity selects M1 on the stacked sector (T1862); extended-sector M1 not built.",
+   "missing": "M1 extended transfer (T2121)"
+  },
+  {
+   "id": "B3",
+   "previous": "S65 B3",
+   "title": "Wick prescription",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "exp(-S_Regge) written without a continuation (T1863).",
+   "missing": "stated prescription"
+  },
+  {
+   "id": "B4",
+   "previous": "S65 B4",
+   "title": "Scale",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "No dimensionful native datum (T1864, T1912).",
+   "missing": "scale datum"
+  },
+  {
+   "id": "B5",
+   "previous": "S65 B5",
+   "title": "Continuum / metric refinement",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "No CDT-class refinement (Chebyshev obstruction T1944); diagonal Hodge star fails on (4,1) (T1930).",
+   "missing": "non-class refinement with a CDT interpretation, or a different continuum route"
+  },
+  {
+   "id": "B6",
+   "previous": "S65 B6",
+   "title": "Infinite-volume control",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Slice vertex cap bounds the state space (T1895).",
+   "missing": "unbounded transfer"
+  },
+  {
+   "id": "B7",
+   "previous": "S65 B7",
+   "title": "Radion stabilisation",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Minima need non-native inputs (internal curvature, GB, flux) and are AdS in all tested sets (T1915-T1921).",
+   "missing": "native second term"
+  },
+  {
+   "id": "B8",
+   "previous": "S65 B8",
+   "title": "Species / D_F",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Doubling gives projectors exchanged by J; no J-invariant projector (T1965); no native D_F, hence no Higgs / Yukawa / first-order data (T1960).",
+   "missing": "native finite Dirac operator"
+  },
+  {
+   "id": "B9",
+   "previous": "S65 B9",
+   "title": "RVM coefficients",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Need F(chi) and couplings (T1899).",
+   "missing": "B1, F"
+  },
+  {
+   "id": "B10",
+   "previous": "S65 B10",
+   "title": "SM gates 0/36",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "B1, B3-B8 precede every gate.",
+   "missing": "B1-B8"
+  },
+  {
+   "id": "B11",
+   "previous": "S65 B11",
+   "title": "P2 structure",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "No CST fibre, Dirac operator or dynamics (T2067-T2079); only numerical BD / dimension data.",
+   "missing": "CST fibre construction"
+  },
+  {
+   "id": "B12",
+   "previous": "new",
+   "title": "P3 / P4-P6 carrier maps",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "CFS spin dimension 1 cannot carry DA/O (T2032); Two-Tier algebra computed but no CDT/CST/CFS-to-Two-Tier map (T2081-T2083).",
+   "missing": "path-specific carrier maps"
+  }
+ ]
+}

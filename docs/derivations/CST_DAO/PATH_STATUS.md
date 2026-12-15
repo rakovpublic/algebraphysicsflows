@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Session66 — 2026-12-15, input 1935038 (T1821–T2120)
+
+P2 PARTIAL (ledger status 2). Session 66 P1 results are NOT transferred to this path. New: cst-sprinkling-66 (2D Benincasa-Dowker action, Myrheim-Meyer dimension, orientation counts on conformally curved diamonds; NUMERICAL, boundary-dominated at N = 200). CST fibre, Dirac operator, measure and dynamics BLOCKED (no construction). Evidence: ../../audit/TASK1821_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session65 — 2026-12-15, input 20e4217 (T1745–T1820)
 
 P2 PARTIAL (ledger status 2). Session 65 P1 results (action/measure identifiability, local layers, non-stacked ensemble, extended transfer, species) are NOT transferred to this path. No native CST action or measure.

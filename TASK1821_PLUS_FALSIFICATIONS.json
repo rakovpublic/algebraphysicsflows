@@ -1,0 +1,50 @@
+{
+ "session": 66,
+ "date": "2026-12-15",
+ "input_head": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "input_tree": "d1578137",
+ "parent": "20e4217276d93ea0a3d2a7fc81b72ef365a9a9da",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "paths": "P1-P6 independent; nothing transferred between paths without an explicit map",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T2121",
+ "falsifications": [
+  {
+   "id": "F1",
+   "target": "Session 65 T1771-T1782 implicit: the ensemble's single layer per pattern is canonical",
+   "finding": "The minimal-N32 rule has no invariant justification; N32 histograms over patterns take 7 distinct forms in the flip regions and the rule discards 166 of 250 layers per flip region.",
+   "consequence": "Session 65 non-stacked ensemble re-labelled 'representative ensemble'; transfer weights use all layers.",
+   "evidence": "layer-orbits-66 row 1; T1874"
+  },
+  {
+   "id": "F2",
+   "target": "Session 65 T1767/T1786 evidence class 'exact inertia' for eigenvalues",
+   "finding": "Counts were exact (Descartes on real-rooted characteristic polynomials), the eigenvalue values were floating point.",
+   "consequence": "Counts now doubly exact (LDL + Descartes); values labelled NUMERICAL.",
+   "evidence": "transfer-inertia-66; T1827"
+  },
+  {
+   "id": "F3",
+   "target": "Session 66 draft: eta(L(p,-q)) = -eta(L(p,q)) for the same spin label",
+   "finding": "False for even p (L(2,1): both -1/4); orientation reversal negates the eta multiset over spin structures, possibly exchanging them.",
+   "consequence": "Java flag corrected before the test run; Python check F1.",
+   "evidence": "lens-dirac-66 row 0 col 5; verifier F1 (run 1 failure)"
+  },
+  {
+   "id": "F4",
+   "target": "Session 66 test draft: smallest Dirac level on lens spaces is always 3/2",
+   "finding": "L(4,1) with eps = -1 projects out the whole k = 0 level (smallest |lambda| = 5/2).",
+   "consequence": "Test expectation corrected (targeted run 1 failure); operation unchanged.",
+   "evidence": "maven_targeted_test_run1.log; T2007"
+  },
+  {
+   "id": "F5",
+   "target": "Hypothesis: S^3 slices are positively curved (slightly closed)",
+   "finding": "C(4,15) is a PL 3-sphere with negative equilateral Regge curvature.",
+   "consequence": "Closed topology does not imply positive curvature; hypersphere hypothesis needs a measure on slice densities.",
+   "evidence": "slice-curvature-sign-66 row 1; verifier C1"
+  }
+ ]
+}

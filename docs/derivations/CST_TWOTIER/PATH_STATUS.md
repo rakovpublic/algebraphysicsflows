@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Session66 — 2026-12-15, input 1935038 (T1821–T2120)
+
+P5 PARTIAL (ledger status 0 for the Session 62 window homomorphism only). Session 66 P1 results are NOT transferred to this path. Algebraic Two-Tier data (two-tier-operator-algebra-66, shared, path-independent): Der(O) = 14, colour stabiliser 8, non-derivation u(4) = 16, envelope End(R^8), left commutant of C(x)H(x)O = 8, rank-one selector unique up to automorphism and exchanged by the declared Z2; carrier vector-like (anomaly-free automatically). No CST carrier map. Evidence: ../../audit/TASK1821_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session65 — 2026-12-15, input 20e4217 (T1745–T1820)
 
 P5 PARTIAL (ledger status 0 for the Session 62 window homomorphism only). Session 65 P1 results (action/measure identifiability, local layers, non-stacked ensemble, extended transfer, species) are NOT transferred to this path. No new map.
