@@ -1,6 +1,14 @@
 # CCDR Master Checkpoint
 
-## Session63 CURRENT — T1601–T1678 on 372d7fb, 2026-12-15 (spinor bridge, A_M vacuum, families, alpha conic, B-test extension)
+## Session64 CURRENT — T1679–T1744 on 20d94f5, 2026-12-15 (native CDT dynamics, phase transitions, RVM, temporal order)
+
+**SM NOT_DERIVED; 0/36; P1 OPEN (21-node Session 64 graph). Native CDT dynamics: variable-slice configuration family and moves derived (stacked sector only); gravitational action UNDERDETERMINED (3-dim count span, Regge one point, R3 another), measure UNDERDETERMINED (orbit vs Aut), Wick prescription not native, native refinement not metric-controlled: ONLY A CONDITIONAL CDT-INSPIRED MODEL. Conditional transfer matrix with exact gluing law; Hamiltonian measure dependent. No transition at bounded slice size (Perron-Frobenius): crossover only; FSS, continuum and 4D regime BLOCKED. Local asynchronous reduction law (abelian rule) CONDITIONAL; decoupled from phase structure. Covariant chi-RVM identity derived; coefficients BLOCKED; RVM cannot stabilise the radion (NO_GO). No temporal long-range order (NO_GO). Species projector NO_GO over real fields (commutant Q[omega], omega^2 = -9/16). sigma = 0 strict minimum in all 16 first-order Majorana directions; 13 physical Higgs directions; one family.** Catalogue 4034 ops / 143 builders.
+
+**Verification:** one Maven compile (exit 0); one targeted invocation `Session64CriticalDerivationTest`: 13 run / 0 fail / 0 err; Python `tools/session64/verify_session64.py` PASS (20/20); `sync_native_catalog --check` 0, `coverage.py --check` 0; `git diff --check` 0. Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+**Next T1745:** a CCDR principle selecting the action/measure (or a proof none exists beyond the stacked sector); non-stacked slice moves; real-structure-compatible species lifting; metric-controlled refinement. Report: `SESSION64_REPORT_T1679_PLUS.md`.
+
+## Session63 (historical) — T1601–T1678 on 372d7fb, 2026-12-15 (spinor bridge, A_M vacuum, families, alpha conic, B-test extension)
 
 **SM NOT_DERIVED; 0/36; P1 OPEN (16-node Session 63 chain). Spin: native slab S^3 x I spin (unique), S^3 x S^1 two structures. Clifford fibre: Cl(V,G) = M_4(Q) for c^2 = +g (rational Majorana fibre); DK transport Lambda(T) canonical and rational; irreducible lift needs Q(sqrt 5, sqrt 13). Chirality Gamma = omega J / sqrt(12(-det G)) is over L exactly at admissible alpha. Cochains = 4 vector-like species (reduction BLOCKED). Weak must be internal; A_M: spectral slice vacuum has sigma = 0 for all moments (NO_GO), B-L unbroken. Z6 kernel survives on spinor x H; -1 only via B-L. 16 invariant Higgs quadratics; splitting needs free weights (NO_GO). One family (multiplicity 1, b_2 = 0, index 0). alpha conic fully parametrised; alpha non-redundant. Single configuration class; d_s < 4 (NUMERICAL). Native B-L threshold leaves B unchanged: B-test FALSIFIED (extended).** Catalogue 4020 ops / 143 builders.
 

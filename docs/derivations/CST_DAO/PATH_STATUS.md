@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
+
+P2 PARTIAL. Session 64 P1 results (CDT dynamics, phase diagnostics, RVM, temporal order, species) are NOT transferred to this path. Native Myrheim-Meyer of the causal diamond r = 4: fraction 5/11, estimate 2.1262 (six-path-64). No CST dynamics.
+
 ## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
 
 P2: finite-window reduction proven at the order level: restriction to convex windows is a surjective algebra map, F_2 = N^2, finitely many window types for each size bound (window-reduction-62). Target stage OPEN. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.

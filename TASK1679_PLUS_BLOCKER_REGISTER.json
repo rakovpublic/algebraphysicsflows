@@ -1,0 +1,95 @@
+{
+ "session": 64,
+ "date": "2026-12-15",
+ "input_head": "20d94f5fc8a5f8ebc156a202487f29f37705193b",
+ "input_tree": "2f0632130aca4c3a1ea73771021ce5c64430435b",
+ "parent": "372d7fb743ac9cde7991f4c1229702b5a13e361d",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 independent, nothing transferred)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1745",
+ "blockers": [
+  {
+   "id": "B64-1",
+   "previous": "B63-7",
+   "title": "native gravitational action",
+   "status": "NO_GO",
+   "exact_reason": "Local additive actions span a 3-dimensional count space; Regge is one point with alpha-dependent coefficients; R3 is another admissible functional.",
+   "missing": "a CCDR principle selecting an action"
+  },
+  {
+   "id": "B64-2",
+   "previous": "B63-7",
+   "title": "native measure",
+   "status": "NO_GO",
+   "exact_reason": "Orbit and Aut-weighted measures differ; labelled histories non-normalisable.",
+   "missing": "a native counting principle"
+  },
+  {
+   "id": "B64-3",
+   "previous": "-",
+   "title": "Wick prescription",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "AJL continuation and slice-normal reflection give different Euclidean simplices.",
+   "missing": "native Euclideanisation"
+  },
+  {
+   "id": "B64-4",
+   "previous": "B63-8",
+   "title": "scale setting / continuum",
+   "status": "NO_GO",
+   "exact_reason": "Unit-edge refinement is not flat and multiplies volume by 4.",
+   "missing": "scale-setting condition"
+  },
+  {
+   "id": "B64-5",
+   "previous": "-",
+   "title": "phase transition",
+   "status": "NO_GO",
+   "exact_reason": "Positive-polynomial Z_T; Perron-Frobenius analyticity at bounded m.",
+   "missing": "m -> infinity with a native measure"
+  },
+  {
+   "id": "B64-6",
+   "previous": "B63-2",
+   "title": "species reduction",
+   "status": "NO_GO",
+   "exact_reason": "Holonomy commutant Q[omega_R], omega_R^2 = -9/16: no real idempotent.",
+   "missing": "real-structure-compatible lifting operator"
+  },
+  {
+   "id": "B64-7",
+   "previous": "B63-9",
+   "title": "RVM coefficients / radion",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "No continuum operator; RVM terms vanish at H = 0 (runaway).",
+   "missing": "continuum spectral data"
+  },
+  {
+   "id": "B64-8",
+   "previous": "B63-1",
+   "title": "Majorana / A_M",
+   "status": "NO_GO",
+   "exact_reason": "sigma = 0 strict minimum in all 16 first-order directions.",
+   "missing": "explicit axiom or new native term"
+  },
+  {
+   "id": "B64-9",
+   "previous": "B63-5",
+   "title": "families",
+   "status": "NO_GO",
+   "exact_reason": "b_2 = 0 on every native configuration; multiplicity 1.",
+   "missing": "new geometric multiplicity"
+  },
+  {
+   "id": "B64-10",
+   "previous": "-",
+   "title": "temporal order",
+   "status": "NO_GO",
+   "exact_reason": "Primitive transfer: exponential decay at every positive fugacity.",
+   "missing": "external drive or bath (non-native)"
+  }
+ ]
+}

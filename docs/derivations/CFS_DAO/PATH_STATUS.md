@@ -1,5 +1,9 @@
 # Path C — CFS–DA/O
 
+## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
+
+P3 BLOCKED. Session 64 P1 results (CDT dynamics, phase diagnostics, RVM, temporal order, species) are NOT transferred to this path. No CFS ensemble, transfer operator or dimensional order parameter exists.
+
 ## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
 
 P3: complex indefinite CFS on S^2 (f = 2): LP certificate S >= 8/3 at tau^2 = 2, attained by the octahedron; the action is unitarily invariant, so minimisers are not unique and cannot select the P3 orbit point (NO_GO, scoped). Operation cfs-sphere-minimizer-62. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.

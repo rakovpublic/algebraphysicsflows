@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
+
+P5 PARTIAL. Session 64 P1 results (CDT dynamics, phase diagnostics, RVM, temporal order, species) are NOT transferred to this path. Session 62 window restriction homomorphism re-executed (flag 1); no new map.
+
 ## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
 
 P5: window reduction as P2 on causal diamonds r = 1..3 (k = 2: 3 types; k = 4: 19 types); Two-Tier target stage OPEN. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.

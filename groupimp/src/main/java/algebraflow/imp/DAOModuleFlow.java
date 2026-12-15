@@ -1963,4 +1963,60 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> p1DerivationGraph63(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-63");
     }
+    /** T1680/T1681. spectral-audit-64. Input [L]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> spectralAudit64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.spectral-audit-64");
+    }
+    /** T1684/T1685/T1689. slice-catalogue-64. Input [d, nmax]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> sliceCatalogue64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.slice-catalogue-64");
+    }
+    /** T1684-T1688/T1714. layered-ensemble-64. Input [T, m, alpha]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> layeredEnsemble64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.layered-ensemble-64");
+    }
+    /** T1689-T1692. transfer-matrix-64. Input [y, z, u, m, meas]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> transferMatrix64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.transfer-matrix-64");
+    }
+    /** T1696/T1698-T1700. phase-diagnostics-64. Input [z, u, m, meas]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> phaseDiagnostics64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.phase-diagnostics-64");
+    }
+    /** T1710-T1714. temporal-order-64. Input [y, z, u, m]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> temporalOrder64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.temporal-order-64");
+    }
+    /** T1696/T1701/T1702. dimension-observables-64. Input [L]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> dimensionObservables64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dimension-observables-64");
+    }
+    /** T1697/T1703. reduction-law-64. Input [Dp, L]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> reductionLaw64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.reduction-law-64");
+    }
+    /** T1704-T1709. rvm-chi-radion-64. Input [D, nInt]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> rvmChiRadion64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.rvm-chi-radion-64");
+    }
+    /** T1715-T1717/T1722. species-projector-64. Input [alpha]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> speciesProjector64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.species-projector-64");
+    }
+    /** T1686/T1688/T1694/T1720/T1721. refinement-control-64. Input [alpha]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> refinementControl64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.refinement-control-64");
+    }
+    /** T1725-T1732. matter-vacuum-64. Input [face, alpha]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> matterVacuum64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.matter-vacuum-64");
+    }
+    /** T1733-T1738. six-path-64. Input [r]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> sixPath64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.six-path-64");
+    }
+    /** T1682/T1695/T1724/T1744. p1-derivation-graph-64. Input [face, alpha]. (Session 64) */
+    public static IAlgebraFlow<RationalMatrix> p1DerivationGraph64(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-64");
+    }
 }

@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
+
+P1 OPEN. Native: stacked variable-slice family, stellar moves, exact Gram data, conditional transfer matrix with gluing law. Underdetermined: action, measure, Wick prescription, scale (only a conditional CDT-inspired model). No transition at bounded slice size; crossover only; continuum BLOCKED. Reduction law (abelian rule) CONDITIONAL. chi-RVM identity derived, coefficients BLOCKED, radion runaway. No temporal order. Species projector NO_GO over real fields. sigma = 0 in all 16 Majorana directions; 13 physical Higgs directions; one family. Operations *-64. Nothing transferred from another path. SM NOT_DERIVED. Evidence: ../../audit/TASK1679_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session63 — 2026-12-15, input 372d7fb (T1601–T1678)
 
 P1 OPEN. Spin structure derived on the native slab; rational Majorana Clifford fibre (c^2 = +g); DK transport canonical; irreducible transport over Q(sqrt 5, sqrt 13); chirality over L iff alpha admissible; 4 DK species (reduction BLOCKED); weak internal and chiral; A_M NO_GO at the spectral vacuum; one family; alpha conic parametrised, alpha non-redundant; d_s < 4 (NUMERICAL); B-test FALSIFIED for every native threshold. Operations *-63. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1601_PLUS_MATHEMATICAL_RESULTS.md.

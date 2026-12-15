@@ -1,0 +1,60 @@
+{
+ "session": 64,
+ "date": "2026-12-15",
+ "input_head": "20d94f5fc8a5f8ebc156a202487f29f37705193b",
+ "input_tree": "2f0632130aca4c3a1ea73771021ce5c64430435b",
+ "parent": "372d7fb743ac9cde7991f4c1229702b5a13e361d",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 independent, nothing transferred)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1745",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "3.9.11 offline",
+  "MAVEN_OPTS": "-Xmx3g"
+ },
+ "maven_compile": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile",
+  "exit_code": 0,
+  "log": "docs/audit/evidence/session64/logs/maven_compile.log"
+ },
+ "maven_targeted": {
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session64CriticalDerivationTest test",
+  "exit_code": 0,
+  "build": "SUCCESS",
+  "classes": {
+   "mathematics.topology.Session64CriticalDerivationTest": {
+    "tests": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 24.5
+   }
+  },
+  "log": "docs/audit/evidence/session64/logs/maven_targeted_test.log"
+ },
+ "python": {
+  "script": "tools/session64/verify_session64.py",
+  "result": "PASS",
+  "checks": "20/20",
+  "output": "docs/audit/evidence/session64/python_verify.json"
+ },
+ "registration_audit": "docs/audit/evidence/session64/logs/registration_audit.json (14/14)",
+ "fixture_checks": {
+  "sync_native_catalog.py --check": 0,
+  "coverage.py --check": 0,
+  "git diff --check": 0
+ },
+ "not_run": {
+  "maven_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "python_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+ },
+ "note": "Development javac probes outside Maven fixed asserted values; they are not test evidence. *.log files are git-ignored and shipped in the delivery folder.",
+ "catalogue": {
+  "before": "4020 / 143",
+  "after": "4034 / 143"
+ }
+}

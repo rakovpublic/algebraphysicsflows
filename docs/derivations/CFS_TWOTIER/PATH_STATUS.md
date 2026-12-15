@@ -1,5 +1,9 @@
 # Path F — CFS–Two-Tier
 
+## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
+
+P6 BLOCKED. Session 64 P1 results (CDT dynamics, phase diagnostics, RVM, temporal order, species) are NOT transferred to this path. No CFS-Two-Tier action or boundary map beyond previous sessions.
+
 ## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
 
 P6 BLOCKED: rotated octahedra are also minimisers (cfs-sphere-minimizer-62 row 2); missing datum: a non-invariant boundary state for the fold intertwiner. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.

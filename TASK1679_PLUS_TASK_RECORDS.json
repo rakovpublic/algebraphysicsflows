@@ -1,0 +1,1046 @@
+{
+ "session": 64,
+ "date": "2026-12-15",
+ "input_head": "20d94f5fc8a5f8ebc156a202487f29f37705193b",
+ "input_tree": "2f0632130aca4c3a1ea73771021ce5c64430435b",
+ "parent": "372d7fb743ac9cde7991f4c1229702b5a13e361d",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 independent, nothing transferred)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1745",
+ "theme": "Native CDT dynamics, dimensional phase transitions, RVM-chi_D-radion, temporal order, spinor/continuum/matter bottlenecks",
+ "catalogue": "4020 -> 4034 operations, 143 builders",
+ "workstream_counts": {
+  "phase_transitions T1696-T1703": 8,
+  "rvm T1704-T1709": 6,
+  "time_crystal T1710-T1714": 5
+ },
+ "status_counts": {
+  "PROVEN_AND_IMPLEMENTED": 3,
+  "PROVEN_COMPUTER_ASSISTED": 11,
+  "NUMERICAL": 3,
+  "NO_GO": 18,
+  "CONDITIONAL": 8,
+  "BLOCKED_WITH_EXACT_REASON": 16,
+  "PARTIALLY_PROVEN": 7
+ },
+ "tasks": [
+  {
+   "id": "T1679",
+   "title": "Live branch checkpoint and provenance",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Fresh clone of ccdr-derivation-audit: HEAD 20d94f5fc8a5f8ebc156a202487f29f37705193b (tree 2f063213, parent 372d7fb = Session 62 HEAD, 2026-12-15 14:25 +0200, placeholder author 'Your Name <you@example.com>', message 'upd', unsigned). Expected HEAD confirmed. It differs from the Session 63 delivery commit b1cb5e60 only by a tracked pax_global_header (removed again). Session 63 present, not reapplied. Next unused task T1679; catalogue 4020 operations / 143 builders before this session.",
+   "domain_and_assumptions": "git clone; git diff b1cb5e60 20d94f5",
+   "dependencies": [],
+   "source_references": "git rev-parse / cat-file / diff",
+   "test_evidence": "docs/audit/evidence/session64/logs/maven_compile.log",
+   "independent_verification": "-",
+   "physical_meaning": "Provenance only.",
+   "limitation_next": "Placeholder commit metadata recorded as found."
+  },
+  {
+   "id": "T1680",
+   "title": "Session 63 source-to-claim audit",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Re-executed through new code paths: (i) finite-graph spectral dimension (spectral-audit-64 recomputes cdt-ensemble-63 by Jacobi diagonalisation: max difference 0 at 1e-4); (ii) spinor-norm obstruction (species-projector-64 re-walks the 40 closed rational hinges; [Q(sqrt3, sqrt5, sqrt13):Q] = 8); (iii) sigma = 0 spectral vacuum (matter-vacuum-64 extends it to all 16 first-order directions, Hessian (16,0,0)); (iv) four DK species (commutant of the left Clifford action = 16 = right Clifford algebra M_4); (v) minimal-slab causal census (slice-catalogue-64: one class with 5 vertices, 5!/|Aut| = 1). Source-inspected only: chirality over L (cliffordFibre63), one family (familyMultiplicity63). No discrepancy found.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1679"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java (spectralAudit64, speciesProjector64, matterVacuum64, sliceCatalogue64)",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1681SpectralAudit, #t1716SpeciesProjector, #t1727MatterVacuum",
+   "independent_verification": "tools/session64/verify_session64.py (spectral, field degree)",
+   "physical_meaning": "Session 64 builds on re-executed, not quoted, Session 63 claims.",
+   "limitation_next": "Chirality over L and multiplicity one were source-inspected, not re-run."
+  },
+  {
+   "id": "T1681",
+   "title": "Re-audit of the Session 63 spectral dimension",
+   "classification": "NUMERICAL",
+   "statement": "Dual graph of periodic S^3 x S^1 (L = 3): N = 60, 5-regular, connected, not bipartite, gap 0.0569. An independent Jacobi spectrum reproduces cdt-ensemble-63 (difference 0 at 1e-4); P(0) = 1, N P(10^6) = 1 (zero mode). The log-symmetric d_s peaks at 1.976 (s ~ 4) and falls to 0.35 at s = 128; d_s -> 0 on every finite graph; the connected d_s of P - 1/N diverges (to 42.6 on [1, 10^4]) because of the gap. The graph is the top-simplex adjacency of ONE periodic slab over the minimal slice (diameter 7). d_s < 4 is a statement about this graph; no physical phase, continuum dimension or dimensional reduction follows.",
+   "domain_and_assumptions": "native staircase CDT complexes on the minimal slice boundary(Delta^4); periodic S^3 x S^1 slabs",
+   "dependencies": [
+    "T1680"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.spectralAudit64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1681SpectralAudit",
+   "independent_verification": "tools/session64/verify_session64.py (numpy eigvalsh, agreement < 1e-4)",
+   "physical_meaning": "Rejects any inference from the S63 curve to a physical dimension.",
+   "limitation_next": "Single slab, minimal slice; no ensemble average (no native measure)."
+  },
+  {
+   "id": "T1682",
+   "title": "P1 dependency graph after Session 63",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "21-node, 30-edge acyclic P1 graph whose statuses are COMPUTED by the Session 64 operations (p1-derivation-graph-64): 4 derived (slice catalogue, layered configurations, covariant RVM identity, Higgs count), 2 conditional (transfer matrix, reduction law), 10 numerical/no-go (Regge angles, dimensional observables, action, measure, finite-volume phases, radion, temporal order, species projector, Majorana vacuum, families), 5 blocked (continuum, RVM coefficients, continuum Dirac, gravity constants, SM).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1680"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.p1DerivationGraph64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1738SixPathAndGraph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Graph size is not progress; statuses are outputs.",
+   "limitation_next": "Edges are a fixed declared dependency structure."
+  },
+  {
+   "id": "T1683",
+   "title": "Architecture and six-path preflight",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "All 14 new operations live in Session64Derivation, are registered by CCDRFinitePathSession64Operations on the existing CCDRFinitePathAlgebra (prefix CCDRFinitePath.), exposed as typed DAOModuleFlow flows and listed in concrete-catalog.tsv (4020 -> 4034 operations, 143 builders); the registration audit finds 14/14 registered, flowed, catalogued and tested; no second registry. Path inputs are disjoint (six-path-64).",
+   "domain_and_assumptions": "repository at 20d94f5 + Session 64 sources",
+   "dependencies": [
+    "T1679"
+   ],
+   "source_references": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession64Operations.java; DAOModuleFlow",
+   "test_evidence": "docs/audit/evidence/session64/logs/registration_audit.json",
+   "independent_verification": "sync_native_catalog --check, coverage.py --check",
+   "physical_meaning": "Architecture preserved.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1684",
+   "title": "Native variable-slice configuration space",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Spatial slices: closed combinatorial 3-spheres reachable from boundary(Delta^4) by bistellar moves; exact catalogue (canonical forms, |Aut|): 1, 2, 5 classes with 5, 6, 7 vertices (d = 2 control: 1, 1, 2, 5, 14 for 4..8 vertices). Slabs: the staircase rule gives constant-slice layers; the cone (boundary-stellar) layer realises K -> stellar(K, tau) and its reverse; all 16 periodic configurations with T = 3, m = 1 are closed foliated pseudomanifolds with F_2 Betti (1,1,0,1,1). CCDR data PERMIT this family but do not select it.",
+   "domain_and_assumptions": "layered variable-slice configurations (staircase + cone layers), T = 3..5 slices, <= 5 + m slice vertices; Regge weight with AJL continuation is a CONDITIONAL comparison",
+   "dependencies": [
+    "T1683"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.sliceCatalogue64, .layeredEnsemble64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1685SliceCatalogue, #t1687LayeredEnsemble",
+   "independent_verification": "tools/session64/verify_session64.py (independent bistellar BFS + canonical forms)",
+   "physical_meaning": "A finite exact variable-slice family exists natively.",
+   "limitation_next": "Only stacked slices are reachable by native layers (T1685)."
+  },
+  {
+   "id": "T1685",
+   "title": "Local causal moves and connectivity",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Every bistellar move has an inverse. With all moves the class graph is connected (d = 3, n <= 7: 8 classes, 9 edges). Stellar moves (k = 0, d) preserve f_1 - 4 f_0 + 10 while flips change it: a superselection invariant; the stellar component of boundary(Delta^4) is exactly the stacked sector (checked to n = 7 in Java and Python). The native cone layer realises only stellar moves; 2-3/3-2 flips have no native 4D layer realisation. A standard CDT move set is NOT imported.",
+   "domain_and_assumptions": "layered variable-slice configurations (staircase + cone layers), T = 3..5 slices, <= 5 + m slice vertices; Regge weight with AJL continuation is a CONDITIONAL comparison",
+   "dependencies": [
+    "T1684"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.sliceCatalogue64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1685SliceCatalogue",
+   "independent_verification": "tools/session64/verify_session64.py (stacked-sector check)",
+   "physical_meaning": "Native dynamics is confined to a superselection sector of tree-like slices.",
+   "limitation_next": "Connectivity beyond n = 8 (d = 2) / 7 (d = 3) not enumerated."
+  },
+  {
+   "id": "T1686",
+   "title": "Exact Regge geometry and curvature data",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Edge Gram matrices (spacelike 1, timelike alpha): Lorentzian det (4,1) = -9/16, (3,2) = -1 at alpha = 3/4; AJL Euclidean dets 3/16, 1/8 (positive iff alpha > 7/12); exact squared dihedral cosines. Hinge areas sqrt3/4 (spacelike), (1/2) sqrt(alpha - 1/4) (timelike); deficit angles are evaluated in double precision. Missing native inputs: Wick prescription (T1688), boundary terms, scale (T1694).",
+   "domain_and_assumptions": "layered variable-slice configurations (staircase + cone layers), T = 3..5 slices, <= 5 + m slice vertices; Regge weight with AJL continuation is a CONDITIONAL comparison",
+   "dependencies": [
+    "T1684"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.refinementControl64, .layeredEnsemble64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1720RefinementControl, #t1687LayeredEnsemble",
+   "independent_verification": "tools/session64/verify_session64.py (Fraction dets)",
+   "physical_meaning": "The geometric data are exact; angles enter only numerically.",
+   "limitation_next": "Determinants alone are not an action (T1687)."
+  },
+  {
+   "id": "T1687",
+   "title": "Native gravitational action derived or refuted",
+   "classification": "NO_GO",
+   "statement": "Underdetermination (scoped): on the native layered family local additive functionals are combinations of counts with a 3-dimensional span (N41 = 6 N0 - 20 T exactly). The AJL Regge sum R = sum A delta is numerically linear in (N0, N32, T) (residual 0, coefficients 3.6852, -0.3392, 2.5258 at alpha = 3/4; 192 configurations): ONE point of the span with alpha-dependent coefficients. The curvature-cubed functional R3 = sum A delta^3 is not in the span (residual 0.0907). Inequivalent admissible local actions exist and CCDR fixes neither coefficients nor choice; Regge is only a conditional comparison.",
+   "domain_and_assumptions": "layered variable-slice configurations (staircase + cone layers), T = 3..5 slices, <= 5 + m slice vertices; Regge weight with AJL continuation is a CONDITIONAL comparison",
+   "dependencies": [
+    "T1686"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.layeredEnsemble64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1687LayeredEnsemble",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "CCDR does not select an Einstein-Hilbert/Regge action.",
+   "limitation_next": "Linearity of R is numerical (fit), not proven symbolically."
+  },
+  {
+   "id": "T1688",
+   "title": "Dimensionally consistent configuration weights",
+   "classification": "CONDITIONAL",
+   "statement": "exp(-S_E), S_E = k0 N0 + k4 N41 + k3 N32 (fugacities y, z, u > 0, dimensionless), is positive and bounded on each finite space. The Euclidean weight needs a Wick prescription CCDR does not fix: AJL continuation (det (4,1) = 3/16) and slice-normal reflection (det 9/16) differ at alpha = 3/4. Euclidean weight and Lorentzian amplitude kept separate; no coupling inserted.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1687"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.refinementControl64, .transferMatrix64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1720RefinementControl",
+   "independent_verification": "tools/session64/verify_session64.py (dets)",
+   "physical_meaning": "The weight is a family of external choices.",
+   "limitation_next": "Lorentzian amplitude not summed."
+  },
+  {
+   "id": "T1689",
+   "title": "Measure, automorphisms and gauge counting",
+   "classification": "NO_GO",
+   "statement": "Relabelling redundancy n!/|Aut| computed exactly. Two natural measures: Aut-orbit counts and labelled counts / |Aut|; both give symmetric transfer (checked: up(K -> K') = down(K' -> K)) but they DIFFER. Labelled histories grow factorially (40, 440, ...): not normalisable on the unbounded family. CCDR selects none: the measure remains external.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1685"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.transferMatrix64, .sliceCatalogue64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1690TransferMatrix",
+   "independent_verification": "tools/session64/verify_session64.py (symmetry; measures differ)",
+   "physical_meaning": "No native measure exists in the CCDR data.",
+   "limitation_next": "Only two measures compared."
+  },
+  {
+   "id": "T1690",
+   "title": "Transfer matrix and gluing law",
+   "classification": "CONDITIONAL",
+   "statement": "For each declared measure and fugacity, T(K, K') on stacked slice classes satisfies Z_T = tr T^T exactly (brute-force periodic sums equal the trace). Example: orbit measure, y = 1/2, z = u = 1, m = 2: Z_3 = 8061/4398046511104 (recomputed in Python). Time step = one layer.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1689"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.transferMatrix64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1690TransferMatrix",
+   "independent_verification": "tools/session64/verify_session64.py (Z_3 exact)",
+   "physical_meaning": "Transfer dynamics exist conditionally on external choices.",
+   "limitation_next": "Slice classes only; fermions not in the state space."
+  },
+  {
+   "id": "T1691",
+   "title": "Transfer positivity and Hamiltonian",
+   "classification": "CONDITIONAL",
+   "statement": "Non-negative, symmetric, primitive. Positive definiteness is MEASURE DEPENDENT: orbit measure m = 2 has inertia (2, 1, 0), so H = -ln T does not exist (only T^2 is positive); Aut measure m = 3 is positive definite. Symmetry of a finite matrix is not unitarity.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1690"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.transferMatrix64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1690TransferMatrix",
+   "independent_verification": "tools/session64/verify_session64.py (negative eigenvalue)",
+   "physical_meaning": "Reflection positivity is not native.",
+   "limitation_next": "Only small m tested."
+  },
+  {
+   "id": "T1692",
+   "title": "Finite-volume partition function",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Exact rational Z_T for T = 3..8, polynomials with positive coefficients; state space exhaustive within 5 + m vertices; the S63 one-class result is the m = 0 case. Entropy enters only through class/orbit multiplicities.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1690"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.transferMatrix64, .phaseDiagnostics64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1699PhaseDiagnostics",
+   "independent_verification": "tools/session64/verify_session64.py (Z_3)",
+   "physical_meaning": "Finite partition functions are exact.",
+   "limitation_next": "Tiny volumes; no Monte Carlo."
+  },
+  {
+   "id": "T1693",
+   "title": "Native coarse-graining and blocking",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "The only native coarse-graining is vertex removal (down move): it keeps the stacked sector but is not unique and commutes with no derived measure; affine-RG and rooted-strip blocking are 1+1 constructions without proven relevance. Missing: a measure-preserving, foliation- and spin-compatible blocking map (needs T1689).",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1689"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.transferMatrix64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1690TransferMatrix",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No RG transformation is derived.",
+   "limitation_next": "Blocked by the measure."
+  },
+  {
+   "id": "T1694",
+   "title": "Lattice spacing and physical scale setting",
+   "classification": "NO_GO",
+   "statement": "Native refinement (stellar subdivision) with unit edges: cos dihedral 1/3, circumradius^2 3/8 != 1, 3D deficit 2.5903, volume x4: refinement changes the metric and does not send a -> 0. No dimensionless lattice parameter is tied to a length. Scoped NO_GO for native scale setting.",
+   "domain_and_assumptions": "regular unit simplices; refinedSphere3(k)",
+   "dependencies": [
+    "T1686"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.refinementControl64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1720RefinementControl",
+   "independent_verification": "tools/session64/verify_session64.py (deficit)",
+   "physical_meaning": "No continuum limit from native refinement.",
+   "limitation_next": "Non-unit edges are not native."
+  },
+  {
+   "id": "T1695",
+   "title": "Native-versus-conditional dynamics verdict",
+   "classification": "NO_GO",
+   "statement": "Verdict: ONLY A CONDITIONAL CDT-INSPIRED MODEL. Native: configuration family (stacked sector), moves, exact Gram data. Underdetermined: action (T1687), Wick prescription (T1688), measure (T1689), scale (T1694). No native dimensional phase transition may be claimed; T1696-T1703 are conditional analyses or exact blockers.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1687",
+    "T1688",
+    "T1689",
+    "T1690",
+    "T1694"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.p1DerivationGraph64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1738SixPathAndGraph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Gate: NO-GO for native phase claims.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1696",
+   "title": "Dimensional observables and order parameters",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Separated and computed: topological dimension; Myrheim-Meyer (slab causal order = chain(L) x chain(5): fraction 9/19, estimate 2.0718 at L = 4); Hausdorff (random stacked slices d_H 2.0287); spectral (T1681); CCDR local saturation chi_D^sat is a cell variable, not a geometric observable. Order parameter of the conditional model: extra-vertex density conjugate to ln y^2. No native order parameter is selected.",
+   "domain_and_assumptions": "layered variable-slice configurations (staircase + cone layers), T = 3..5 slices, <= 5 + m slice vertices; Regge weight with AJL continuation is a CONDITIONAL comparison",
+   "dependencies": [
+    "T1695"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.dimensionObservables64, .phaseDiagnostics64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1701DimensionObservables",
+   "independent_verification": "tools/session64/verify_session64.py (product order)",
+   "physical_meaning": "The observables measure different things and disagree.",
+   "limitation_next": "Native order parameter underdetermined."
+  },
+  {
+   "id": "T1697",
+   "title": "Dynamical local asynchronous reduction law",
+   "classification": "CONDITIONAL",
+   "statement": "Rule A on the 4-simplices of the periodic slab (cell dimension from the unknown parent Dp, load s_c): one event lowers one cell by one dimension and redistributes deg(c) units; threshold deg + (Dp - d_c). Checked: termination, one dimension per event, order independence (166 events in every order), exhaustive confluence on C_5 (abelian). Rule B (weight 2 neighbour threshold) is NOT confluent (2393/3125 loads; 24 distinct finals on the slab, 48 events). Saturation is reached locally (46 saturated cells), final state non-uniform. Thresholds and loads are not CCDR-selected.",
+   "domain_and_assumptions": "native staircase CDT complexes on the minimal slice boundary(Delta^4); periodic S^3 x S^1 slabs; Dp an input; seeded loads",
+   "dependencies": [
+    "T1696"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.reductionLaw64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1697ReductionLaw",
+   "independent_verification": "tools/session64/verify_session64.py (C5 exhaustive confluence)",
+   "physical_meaning": "The hard core admits a well-posed local asynchronous realisation.",
+   "limitation_next": "The law is not derived from an action."
+  },
+  {
+   "id": "T1698",
+   "title": "Phase boundaries and control parameters",
+   "classification": "NO_GO",
+   "statement": "Controls of the conditional model: (y, z, u) and the measure. Z_T is a positive polynomial, so ln Z_T is analytic at every finite T; at fixed slice bound m the transfer is primitive, lambda_0 simple (Perron-Frobenius), free energy analytic: NO transition at finite m. Only m -> infinity could produce one, where no native measure exists. No CDT phase label is used.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1695"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.phaseDiagnostics64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1699PhaseDiagnostics",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No native phase boundary.",
+   "limitation_next": "m -> infinity not controlled."
+  },
+  {
+   "id": "T1699",
+   "title": "First-order, second-order or crossover",
+   "classification": "NUMERICAL",
+   "statement": "Orbit measure, z = u = 1: chi_max(T) = 1.0667 -> 1.2052 for T = 3..8 approaching chi_inf(2) = 1.2071 (saturation, no divergence); Binder at the peak 0.4271 -> 0.2281; no double peak. Smooth crossover only.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1698"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.phaseDiagnostics64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1699PhaseDiagnostics",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Crossover, not a transition.",
+   "limitation_next": "Double precision; tiny volumes."
+  },
+  {
+   "id": "T1700",
+   "title": "Finite-size scaling and critical exponents",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "chi_max(T) converges to a finite chi_inf(m), so no exponent in T exists; chi_inf(2)/chi_inf(1) = 4.8284 grows with m but only m <= 3 is available. Exponents are not fitted. Missing: a native measure on the unbounded family and larger m.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1699"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.phaseDiagnostics64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1699PhaseDiagnostics",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No critical exponents.",
+   "limitation_next": "Exact blocker."
+  },
+  {
+   "id": "T1701",
+   "title": "Spectral, Hausdorff and causal-dimension flow",
+   "classification": "NUMERICAL",
+   "statement": "No measure, so no ensemble average. Single configurations: spectral d_s <= 1.9762 (T1681); slab dual d_H 1.5025 / 1.1979; random stacked slices d_H 2.0287; Myrheim-Meyer 2.0718 (product order). No regime with large-scale 4D behaviour; the observables disagree with each other and with the topological dimension.",
+   "domain_and_assumptions": "layered variable-slice configurations (staircase + cone layers), T = 3..5 slices, <= 5 + m slice vertices; Regge weight with AJL continuation is a CONDITIONAL comparison",
+   "dependencies": [
+    "T1696"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.dimensionObservables64, .spectralAudit64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1701DimensionObservables",
+   "independent_verification": "tools/session64/verify_session64.py (MM)",
+   "physical_meaning": "Finite graphs only.",
+   "limitation_next": "Seeded random stacking; small sizes."
+  },
+  {
+   "id": "T1702",
+   "title": "Critical continuum limit and 4D regime",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No candidate critical line: finite correlation length at fixed m (T1698), no scale setting (T1694), stacked tree-like slices (d_H ~ 2), 2D-like slab causal order. No macroscopic 4D regime or a -> 0 limit can be established. Missing: native measure, unbounded-slice control, scale.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1698",
+    "T1694",
+    "T1701"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.phaseDiagnostics64, .refinementControl64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1699PhaseDiagnostics",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Continuum blocked.",
+   "limitation_next": "Exact blocker."
+  },
+  {
+   "id": "T1703",
+   "title": "Phase structure versus the CCDR hard core",
+   "classification": "NO_GO",
+   "statement": "The reduction law runs on any fixed configuration and saturates locally whatever the fugacities; the conditional ensemble has no transition. Saturation is independent of the phase structure and not a critical point; no critical surface selects an effective dimension.",
+   "domain_and_assumptions": "native staircase CDT complexes on the minimal slice boundary(Delta^4); periodic S^3 x S^1 slabs",
+   "dependencies": [
+    "T1697",
+    "T1698"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.reductionLaw64, .phaseDiagnostics64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1697ReductionLaw",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Hard core and ensemble are decoupled.",
+   "limitation_next": "Scoped to the native family."
+  },
+  {
+   "id": "T1704",
+   "title": "Covariant RVM coupled to dimensional dynamics",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "For S = int sqrt(-g)[F(chi) R/2 - (d chi)^2/2 - V] + matter in D = n+1, minisuperspace Euler-Lagrange equations are solved exactly and energy conservation (Bianchi identity) is verified with exact dual numbers (Java and an independent Python route). The Friedmann equation takes RVM form with nu_eff = 1 - F/F_0 (-2/15 at the test point) plus an H chi' exchange term; matter separately conserved. H^4 needs a curvature-squared invariant (Gauss-Bonnet FLRW factor 0 in D = 4, 360 in D = 7). The printed v7.10 form is not used.",
+   "domain_and_assumptions": "flat FLRW minisuperspace in D = n + 1 dimensions; F, V are test functions for identity checks only; nInt internal dimensions an input",
+   "dependencies": [
+    "T1695"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.rvmChiRadion64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1704RvmChiRadion",
+   "independent_verification": "tools/session64/verify_session64.py (independent EL route, Fractions)",
+   "physical_meaning": "A consistent covariant chi-RVM coupling exists.",
+   "limitation_next": "Identity-level; F and V are test functions."
+  },
+  {
+   "id": "T1705",
+   "title": "RVM coefficients from the native spectrum",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "nu, alpha_h and the H^4 coefficient need heat-kernel coefficients of a continuum operator with derived field content; P1 has neither (T1721, T1718, T1732). Not hardcoded.",
+   "domain_and_assumptions": "flat FLRW minisuperspace in D = n + 1 dimensions; F, V are test functions for identity checks only; nInt internal dimensions an input",
+   "dependencies": [
+    "T1704",
+    "T1721"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.rvmChiRadion64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1704RvmChiRadion",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Coefficients remain free.",
+   "limitation_next": "Exact dependency."
+  },
+  {
+   "id": "T1706",
+   "title": "RVM coupling to the CCDR order parameter",
+   "classification": "CONDITIONAL",
+   "statement": "If coarse-grained chi_D enters as F(chi_D) R/2, its change yields nu_eff = 1 - F/F_0 and the H chi' term (T1704). Neither F nor a chi_D kinetic term follows from native data: chi_D is a discrete cell variable of a non-derived update law and no measure exists to coarse-grain it.",
+   "domain_and_assumptions": "flat FLRW minisuperspace in D = n + 1 dimensions; F, V are test functions for identity checks only; nInt internal dimensions an input",
+   "dependencies": [
+    "T1704",
+    "T1697"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.rvmChiRadion64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1704RvmChiRadion",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Conditional coupling structure only.",
+   "limitation_next": "F(chi_D) not derived."
+  },
+  {
+   "id": "T1707",
+   "title": "RVM backreaction on radion and internal geometry",
+   "classification": "NO_GO",
+   "statement": "Einstein-frame exponents of H^(2j) vacuum terms under internal volume b^nInt: (j - 1) nInt. On static backgrounds (H = 0) all H-dependent RVM terms vanish, leaving V_E = c_0 b^(-nInt) with nowhere-vanishing derivative: runaway. The native topology has b_2 = 0 (Betti (1,1,0,1,1) on all 16 configurations); no flux or S^2 assumed.",
+   "domain_and_assumptions": "flat FLRW minisuperspace in D = n + 1 dimensions; F, V are test functions for identity checks only; nInt internal dimensions an input",
+   "dependencies": [
+    "T1704"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.rvmChiRadion64, .layeredEnsemble64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1704RvmChiRadion",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "RVM cannot stabilise the radion.",
+   "limitation_next": "Scoped to RVM-type terms."
+  },
+  {
+   "id": "T1708",
+   "title": "Scalar, quantum and higher-loop stability",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "The (a, chi) kinetic matrix is non-degenerate at the tested jets, but scalar mass operators, interactions and a renormalisation scheme are not derived (T1705); the Session 62 root-modulus limitation stands.",
+   "domain_and_assumptions": "flat FLRW minisuperspace in D = n + 1 dimensions; F, V are test functions for identity checks only; nInt internal dimensions an input",
+   "dependencies": [
+    "T1705"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.rvmChiRadion64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1704RvmChiRadion",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Stability undecidable without derived operators.",
+   "limitation_next": "Exact dependency."
+  },
+  {
+   "id": "T1709",
+   "title": "Vacuum selection, flatness and branches",
+   "classification": "NO_GO",
+   "statement": "The Session 62 Minkowski condition AC/B^2 = 1/4 lives at H = 0, where every RVM contribution vanishes: the tuning remains. With the runaway of T1707 no branch is dynamically selected without inserting a flux or potential.",
+   "domain_and_assumptions": "flat FLRW minisuperspace in D = n + 1 dimensions; F, V are test functions for identity checks only; nInt internal dimensions an input",
+   "dependencies": [
+    "T1707"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.rvmChiRadion64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1704RvmChiRadion",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Tuning intact.",
+   "limitation_next": "Scoped NO_GO."
+  },
+  {
+   "id": "T1710",
+   "title": "Admissible temporal-order concepts",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Classified: equilibrium time-translation breaking (excluded for the Euclidean transfer system by T1712); Floquet (needs an external drive, none native); open/dissipative (no native bath); autonomous classical cosmological (needs derived higher-curvature terms, T1714); relational clocks (T1711). Each external no-go is cited as comparison only, within its assumptions.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1695"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.temporalOrder64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1712TemporalOrder",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Only the equilibrium case is natively testable.",
+   "limitation_next": "Literature is comparison only."
+  },
+  {
+   "id": "T1711",
+   "title": "Relational clock and invariant temporal order parameter",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "The only native clock is the foliation label modulo cyclic relabelling Z_T; the invariant observable is the connected slice-volume correlation G_T(dt) = tr(O T^dt O T^(T-dt))/Z - <n>^2, exactly shift invariant and reflection symmetric G(dt) = G(T - dt).",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1710"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.temporalOrder64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1712TemporalOrder",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Relational order parameter defined.",
+   "limitation_next": "Foliation time is a CDT premise."
+  },
+  {
+   "id": "T1712",
+   "title": "Temporal correlations from the transfer operator",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Primitive transfer: lambda_0 simple and dominant; lambda_1/lambda_0 = 0.1162, correlation time 0.4646 layers; correlations decay exponentially. A negative eigenvalue (orbit measure) only adds a decaying period-2 component.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1711"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.temporalOrder64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1712TemporalOrder",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No temporal long-range order.",
+   "limitation_next": "Decay theorem holds for all positive fugacities."
+  },
+  {
+   "id": "T1713",
+   "title": "Robustness and admissibility",
+   "classification": "NO_GO",
+   "statement": "No candidate temporal-order phase exists to test: by Perron-Frobenius the decay holds for every positive fugacity, every m and both measures. Stability, ghost and causality checks are vacuous.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1712"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.temporalOrder64, .transferMatrix64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1712TemporalOrder",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No time-crystal phase.",
+   "limitation_next": "Scoped to the conditional ensemble."
+  },
+  {
+   "id": "T1714",
+   "title": "Native time-crystal term or no-go",
+   "classification": "NO_GO",
+   "statement": "Scoped NO_GO: the tested CCDR transfer dynamics exclude temporal long-range order. A curvature-cubed functional is admissible but not selected (T1687), so Einstein-cubic terms are not derived and the Einstein-cubic time-crystal construction remains an external conditional comparison. Hard core unchanged.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1713",
+    "T1687"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.temporalOrder64, .layeredEnsemble64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1712TemporalOrder",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No native time crystal.",
+   "limitation_next": "Continuum cubic terms unexplored."
+  },
+  {
+   "id": "T1715",
+   "title": "Clifford and chirality number fields",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Square classes 3, 5, 13 are F_2-independent: [Q(sqrt3, sqrt5, sqrt13):Q] = 8 (computed). The right volume element on the base simplex has omega_R^2 = -9/16, so species splitting additionally needs sqrt(-1): minimal field Q(sqrt3, sqrt5, sqrt13, i), degree 16, non-real. Internal gauge/KO conclusions are rational and unaffected.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1680"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.speciesProjector64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1716SpeciesProjector",
+   "independent_verification": "tools/session64/verify_session64.py (square classes)",
+   "physical_meaning": "The spinor bridge needs a non-real field for species splitting.",
+   "limitation_next": "Minimal slab only."
+  },
+  {
+   "id": "T1716",
+   "title": "Holonomy-invariant primitive species projector",
+   "classification": "NO_GO",
+   "statement": "At the base simplex with 3 closed rational hinges (25 bases, 40 hinges) the commutant shrinks 16 -> 8 -> 2 = Q[omega_R], omega_R^2 = -9/16, a field isomorphic to Q(i). No non-trivial invariant idempotent over any real field; over Q(i) only a two-species one; a one-species invariant idempotent does not exist. One hinge alone leaves an 8-dimensional commutant.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1715"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.speciesProjector64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1716SpeciesProjector",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Scoped NO_GO for one-species reduction.",
+   "limitation_next": "Minimal slab at alpha = 3/4."
+  },
+  {
+   "id": "T1717",
+   "title": "Global irreducible spin transport",
+   "classification": "NO_GO",
+   "statement": "Minimal obstruction: idempotent non-existence (T1716), not monodromy. The omega_R line is transported on every face (29 faces up to sign, 16 up to an irrational proportionality factor, 0 otherwise).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1716"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.speciesProjector64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1716SpeciesProjector",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No irreducible spin bundle over a real field.",
+   "limitation_next": "Scoped to the minimal slab."
+  },
+  {
+   "id": "T1718",
+   "title": "Dirac-Kahler species doubling",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No native local species-lifting term: the only invariant splitting element is omega_R, which needs sqrt(-1) and conflicts with the real structure; Wilson-type terms are not native. Four species remain. Missing: a native real-structure-compatible lifting operator.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1716"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.speciesProjector64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1716SpeciesProjector",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Doubling persists.",
+   "limitation_next": "Exact blocker."
+  },
+  {
+   "id": "T1719",
+   "title": "Endpoint domains and boundary selection",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "The four Session 63 local domains remain; no fermionic transfer matrix (T1690 acts on slice classes only) and no native boundary action, so no variational selection.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1690"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.transferMatrix64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1690TransferMatrix",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No physical boundary selected.",
+   "limitation_next": "Exact blocker."
+  },
+  {
+   "id": "T1720",
+   "title": "Metric-controlled refinement",
+   "classification": "NO_GO",
+   "statement": "Native refinement with unit edges is not metric-controlled: cos dihedral 1/3, circumradius^2 3/8, volume x4 (exact), deficit 2.5903. The scale-setting condition is missing from CCDR.",
+   "domain_and_assumptions": "regular unit simplices",
+   "dependencies": [
+    "T1694"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.refinementControl64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1720RefinementControl",
+   "independent_verification": "tools/session64/verify_session64.py (deficit)",
+   "physical_meaning": "No continuum sequence natively.",
+   "limitation_next": "Scoped NO_GO."
+  },
+  {
+   "id": "T1721",
+   "title": "Resolvent and heat-kernel convergence",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No metric-controlled sequence (T1720). Graph-Laplacian lambda_1 of refinedSphere3(k) = 5, 4, 3.5858, 3.6972 (k = 0..3): no h^2 scaling, so no resolvent or heat-kernel convergence follows.",
+   "domain_and_assumptions": "refinedSphere3(k), k = 0..3",
+   "dependencies": [
+    "T1720"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.refinementControl64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1720RefinementControl",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No spectral convergence.",
+   "limitation_next": "Exact blocker."
+  },
+  {
+   "id": "T1722",
+   "title": "Lorentzian hyperbolicity and causal propagation",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "On the tested simplex G(n, n) = -18 < 0 for the slice normal (exact): the principal symbol is hyperbolic with respect to n. Lambda(G) is indefinite (8, 8); the reflected Lambda(g_E) is positive definite (16, 0). Finite statement only.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1715"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.speciesProjector64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1716SpeciesProjector",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Finite hyperbolic symbol.",
+   "limitation_next": "No continuum evolution problem."
+  },
+  {
+   "id": "T1723",
+   "title": "Chirality, anomalies and Pfaffian after species reduction",
+   "classification": "CONDITIONAL",
+   "statement": "Species reduction is blocked, so chirality/anomaly/Pfaffian statements hold only on the four-species DK carrier times the internal module. Internal chiral traces at the face-5 carrier (Gamma with B-L, Y_+ and cubic/mixed combinations) all vanish (computed).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1718"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.matterVacuum64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1727MatterVacuum",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Anomaly-free on the finite carrier.",
+   "limitation_next": "Continuum anomalies not addressed."
+  },
+  {
+   "id": "T1724",
+   "title": "Consolidated P1 spinor/Dirac verdict",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Geometry (exact) -> spin structure (S63) -> Clifford fibre (S63) -> DK transport -> irreducible species (NO_GO over real fields, T1716) -> Dirac (DK only) -> chirality (over L) -> internal matter (finite) -> anomalies (finite carrier) -> continuum (BLOCKED, T1720-T1721). The chain breaks at species reduction and continuum.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1716",
+    "T1720",
+    "T1722",
+    "T1723"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.p1DerivationGraph64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1738SixPathAndGraph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "P1 spinor bridge blocked.",
+   "limitation_next": "Exact blockers."
+  },
+  {
+   "id": "T1725",
+   "title": "Full admissible finite Dirac operator space",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "All first-order KO6 Majorana blocks compatible with order zero, first order, grading, real structure and gauge generators (no Y-neutrality imposed): 16 blocks. The vacuum gradient vanishes along all of them; anticommutation with D_2 not assumed.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1680"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.matterVacuum64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1727MatterVacuum",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Full first-order direction space computed.",
+   "limitation_next": "Non-first-order directions excluded by the axioms."
+  },
+  {
+   "id": "T1726",
+   "title": "Native non-spectral sigma interaction",
+   "classification": "NO_GO",
+   "statement": "Every natively available sigma-dependent invariant is a trace polynomial with free spectral-moment coefficients; no coefficient-free non-spectral term follows from geometry, algebra or the conditional CDT weights. A_M as an extra axiom is kept separate.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1725"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.matterVacuum64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1727MatterVacuum",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Underdetermination.",
+   "limitation_next": "Scoped."
+  },
+  {
+   "id": "T1727",
+   "title": "Full B-L vacuum and Majorana mechanism",
+   "classification": "NO_GO",
+   "statement": "Exact Hessian (O(N^2) trace formula) of V = -Tr X^2 + Tr X^4 at the Higgs-axis vacuum (v^2 = 1/2) on the 16 Majorana directions: inertia (16, 0, 0). sigma = 0 is a strict local minimum in the FULL first-order space; B-L unbroken; no Majorana mass; A_M does not follow.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1725",
+    "T1726"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.matterVacuum64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1727MatterVacuum",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Session 63 NO_GO extended.",
+   "limitation_next": "Local statement."
+  },
+  {
+   "id": "T1728",
+   "title": "Hypercharge, EM and global gauge group",
+   "classification": "CONDITIONAL",
+   "statement": "At the sigma = 0 vacuum B-L commutes with D (unbroken); the stabiliser of D is 9 of 13 gauge generators. No unique hypercharge ray is dynamically selected; the global group is unchanged from S63.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1727"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.matterVacuum64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1727MatterVacuum",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Hypercharge not derived.",
+   "limitation_next": "Conditional ray only."
+  },
+  {
+   "id": "T1729",
+   "title": "Full Higgs invariant and quartic potential",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Fluctuation space Y has dimension 16; the gauge orbit tangent {[x, D]} has rank 3 inside Y: 3 Goldstone and 13 physical Higgs directions. The full quartic basis was not enumerated.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1727"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.matterVacuum64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1727MatterVacuum",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Physical Higgs count derived.",
+   "limitation_next": "Quartic basis open."
+  },
+  {
+   "id": "T1730",
+   "title": "Yukawa and fermion mass operators",
+   "classification": "NO_GO",
+   "statement": "No new principle: admissible first-order operators keep free coefficients per isotype. The S63 no-go for a parameter-free hierarchy is preserved (source-inspected, not re-executed).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1729"
+   ],
+   "source_references": "Session63Derivation (inspected)",
+   "test_evidence": "Session63CriticalDerivationTest (not re-run)",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No hierarchy.",
+   "limitation_next": "Preserved, not extended."
+  },
+  {
+   "id": "T1731",
+   "title": "Geometric family multiplicity",
+   "classification": "NO_GO",
+   "statement": "All 16 native layered configurations have F_2 Betti (1,1,0,1,1): b_2 = 0 throughout the reachable ensemble; slices are stacked 3-spheres. No family index arises; multiplicity one stands.",
+   "domain_and_assumptions": "layered variable-slice configurations (staircase + cone layers), T = 3..5 slices, <= 5 + m slice vertices; Regge weight with AJL continuation is a CONDITIONAL comparison",
+   "dependencies": [
+    "T1684"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.layeredEnsemble64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1687LayeredEnsemble",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No geometric families.",
+   "limitation_next": "Scoped to the native family."
+  },
+  {
+   "id": "T1732",
+   "title": "Neutrinos, flavour and family verdict",
+   "classification": "NO_GO",
+   "statement": "Multiplicity one -> no CKM/PMNS matrix, vanishing Jarlskog invariant; sigma = 0 -> no Majorana mass; finite anomaly traces vanish. Generations are not manufactured from DK species.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1727",
+    "T1731"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.matterVacuum64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1727MatterVacuum",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No flavour structure.",
+   "limitation_next": "Scoped."
+  },
+  {
+   "id": "T1733",
+   "title": "P1 integration check",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "All Session 64 P1 operations take CDT-native complexes or the DA/O carrier as input; six-path-64 records no imported results.",
+   "domain_and_assumptions": "P1 sources",
+   "dependencies": [
+    "T1695",
+    "T1724"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.sixPath64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1738SixPathAndGraph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "P1 independent.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1734",
+   "title": "P2 CST-DA/O independent check",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "CST-native observable computed without CDT input: Myrheim-Meyer of the causal diamond r = 4 (fraction 5/11, estimate 2.1262). CDT ensemble, transfer, reduction law and spinor results have no CST analogue implemented; nothing transferred.",
+   "domain_and_assumptions": "FiniteCausalSet.causalDiamond",
+   "dependencies": [
+    "T1683"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.sixPath64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1738SixPathAndGraph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "P2 unchanged apart from a native MM value.",
+   "limitation_next": "No CST dynamics."
+  },
+  {
+   "id": "T1735",
+   "title": "P3 CFS-DA/O independent check",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No CFS ensemble, transfer operator or dimensional order parameter exists in the repository; existing CFS obstructions preserved; nothing transferred.",
+   "domain_and_assumptions": "CFS sources",
+   "dependencies": [
+    "T1683"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.sixPath64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1738SixPathAndGraph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Unchanged.",
+   "limitation_next": "Exact blocker."
+  },
+  {
+   "id": "T1736",
+   "title": "P4 CDT-Two-Tier independent check",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No source-grounded map from variable-slice CDT structures to (C x H x O) x| Z_2; finite-window reductions unchanged; nothing transferred.",
+   "domain_and_assumptions": "CDT + Two-Tier sources",
+   "dependencies": [
+    "T1683"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.sixPath64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1738SixPathAndGraph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Unchanged.",
+   "limitation_next": "Exact blocker."
+  },
+  {
+   "id": "T1737",
+   "title": "P5 CST-Two-Tier independent check",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Session 62 window restriction homomorphism re-executed (flag 1); no new CST-Two-Tier map; P4's CDT incidence map not reused.",
+   "domain_and_assumptions": "CST + Two-Tier sources",
+   "dependencies": [
+    "T1683"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.sixPath64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1738SixPathAndGraph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Unchanged.",
+   "limitation_next": "No new map."
+  },
+  {
+   "id": "T1738",
+   "title": "P6 CFS-Two-Tier independent check and ledger",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No CFS-Two-Tier action/boundary map beyond previous sessions. Ledger: P1 conditional dynamics + blockers, P2 partial, P3 blocked, P4 blocked, P5 partial, P6 blocked; zero cross-path imports.",
+   "domain_and_assumptions": "CFS + Two-Tier sources",
+   "dependencies": [
+    "T1733",
+    "T1734",
+    "T1735",
+    "T1736",
+    "T1737"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.sixPath64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1738SixPathAndGraph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Independent verdicts.",
+   "limitation_next": "Exact blocker."
+  },
+  {
+   "id": "T1739",
+   "title": "Higher-loop gauge RG and unification",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Two-loop running needs derived field content, scalar spectrum and continuum normalisation: species reduction blocked, quartics open, no continuum. The S62-S63 one-loop falsification stands.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1724",
+    "T1729"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No new RG verdict.",
+   "limitation_next": "Exact dependency."
+  },
+  {
+   "id": "T1740",
+   "title": "BV/BRST, anomalies and instantons",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No continuum action exists (T1695, T1724); the finite BRST analysis of S62-S63 is not extended. Theta/strong CP not addressed beyond vanishing finite chiral traces.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices, 45 interior faces) at alpha = 3/4; internal DA/O carrier of Sessions 57-63, face 5",
+   "dependencies": [
+    "T1723"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Blocked.",
+   "limitation_next": "Exact dependency."
+  },
+  {
+   "id": "T1741",
+   "title": "Lorentzian Hilbert space and unitarity",
+   "classification": "CONDITIONAL",
+   "statement": "A Euclidean transfer Hilbert space on slice classes exists only for measures with positive-definite transfer (Aut measure m = 3); the orbit measure (m = 2) forbids H = -ln T. No constraint analysis or Lorentzian unitarity established.",
+   "domain_and_assumptions": "stacked slice-class transfer model; fugacities y, z, u are external inputs; measure meas = 0 (Aut orbits) or 1 (labelled / |Aut|) is an external choice",
+   "dependencies": [
+    "T1691"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session64Derivation.java.transferMatrix64",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session64CriticalDerivationTest.java#t1690TransferMatrix",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No unitarity theorem.",
+   "limitation_next": "Measure dependent."
+  },
+  {
+   "id": "T1742",
+   "title": "Native gravity action and fundamental constants",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Einstein term, G_N, Planck scale and Lambda need a selected action (T1687), a scale (T1694) and heat-kernel moments (T1705). All remain arbitrary; none inserted.",
+   "domain_and_assumptions": "layered variable-slice configurations (staircase + cone layers), T = 3..5 slices, <= 5 + m slice vertices; Regge weight with AJL continuation is a CONDITIONAL comparison",
+   "dependencies": [
+    "T1687",
+    "T1694",
+    "T1705"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No constants derived.",
+   "limitation_next": "Exact dependency."
+  },
+  {
+   "id": "T1743",
+   "title": "Falsifiable predictions",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Frozen statements are only mathematical: no native transition at bounded slice size, no temporal order in transfer dynamics, RVM terms cannot stabilise the radion, sigma = 0 in the full first-order space. No physical prediction is fixed; no observational comparison made.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1695",
+    "T1703",
+    "T1709",
+    "T1724"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No physical predictions.",
+   "limitation_next": "Exact dependency."
+  },
+  {
+   "id": "T1744",
+   "title": "Integration, report, checkpoint and commit",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "66 task records, blocker register, falsifications, proof dependencies, verification summary, source manifest, PATH_STATUS, checkpoint and status files; catalogue 4034 / 143; one compile, one targeted test, one Python verifier; committed locally on ccdr-derivation-audit.",
+   "domain_and_assumptions": "repository",
+   "dependencies": [
+    "T1738",
+    "T1743"
+   ],
+   "source_references": "tools/session64/*",
+   "test_evidence": "docs/audit/evidence/session64/logs/*",
+   "independent_verification": "tools/session64/verify_session64.py",
+   "physical_meaning": "Integration only.",
+   "limitation_next": "Push requires credentials."
+  }
+ ]
+}

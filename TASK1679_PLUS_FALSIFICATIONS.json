@@ -1,0 +1,43 @@
+{
+ "session": 64,
+ "date": "2026-12-15",
+ "input_head": "20d94f5fc8a5f8ebc156a202487f29f37705193b",
+ "input_tree": "2f0632130aca4c3a1ea73771021ce5c64430435b",
+ "parent": "372d7fb743ac9cde7991f4c1229702b5a13e361d",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 independent, nothing transferred)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1745",
+ "falsifications": [
+  {
+   "id": "F64-1",
+   "target": "planning claim that the stacked-sector count degeneracy is N32 = 6 N0 - 20 T",
+   "finding": "Computed: the exact relation is N41 = 6 N0 - 20 T; N32 is independent.",
+   "consequence": "Corrected before any recorded test; the Regge fit uses (N0, N32, T).",
+   "evidence": "layered-ensemble-64"
+  },
+  {
+   "id": "F64-2",
+   "target": "draft rule B with weight-1 neighbour threshold as a non-confluent competing rule",
+   "finding": "Computed: weight 1 is still abelian (confluent on all C5 loads).",
+   "consequence": "Rule B uses weight 2 (2393 non-confluent loads).",
+   "evidence": "reduction-law-64"
+  },
+  {
+   "id": "F64-3",
+   "target": "'a symmetric non-negative transfer matrix defines a Hamiltonian'",
+   "finding": "Orbit measure m = 2 has a negative eigenvalue.",
+   "consequence": "Hamiltonian existence is measure dependent (T1691).",
+   "evidence": "transfer-matrix-64; verify_session64.py"
+  },
+  {
+   "id": "F64-4",
+   "target": "any reading of the S63 finite-graph d_s < 4 as physical dimensional reduction",
+   "finding": "d_s -> 0 on every finite graph; the peak 1.98 is a finite-size feature; connected d_s diverges.",
+   "consequence": "S63 NUMERICAL status kept, stronger readings rejected.",
+   "evidence": "spectral-audit-64"
+  }
+ ]
+}
