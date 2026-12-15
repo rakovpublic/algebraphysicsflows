@@ -1,0 +1,103 @@
+{
+ "session": 65,
+ "date": "2026-12-15",
+ "input_head": "20e4217276d93ea0a3d2a7fc81b72ef365a9a9da",
+ "input_tree": "30146982eaea7a68be39aaf341ff07ffcd35db7f",
+ "parent": "20d94f5fc8a5f8ebc156a202487f29f37705193b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 independent, nothing transferred)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1821",
+ "blockers": [
+  {
+   "id": "B1",
+   "previous": "S64 action",
+   "title": "Action-selection principle",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Count actions form a 3-parameter family and local hinge actions are richer (witness pair T1755); no manuscript states a selection rule.",
+   "missing": "explicit action axiom"
+  },
+  {
+   "id": "B2",
+   "previous": "S64 measure",
+   "title": "Measure-selection principle",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "M0, M1, G1, G4 differ and are not coupling-equivalent for m >= 2 (T1769).",
+   "missing": "explicit measure axiom"
+  },
+  {
+   "id": "B3",
+   "previous": "S64 Wick",
+   "title": "Wick prescription",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Euclidean weight needs alpha -> -alpha or another prescription; none stated (T1751, T1762).",
+   "missing": "stated prescription"
+  },
+  {
+   "id": "B4",
+   "previous": "S64 scale",
+   "title": "Couplings and scale",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "(G, Lambda, alpha) open family; no scale datum (T1761, T1795).",
+   "missing": "scale-setting datum"
+  },
+  {
+   "id": "B5",
+   "previous": "S64 continuum",
+   "title": "Continuum limit / metric-controlled refinement",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "4D refinement leaves the CDT length class (T1792); graph spectra are not geometric (T1794).",
+   "missing": "metric-controlled 4D refinement"
+  },
+  {
+   "id": "B6",
+   "previous": "S64 FSS",
+   "title": "Phase transitions and critical behaviour",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Finite primitive transfer matrices only (T1797, T1798).",
+   "missing": "infinite-volume control"
+  },
+  {
+   "id": "B7",
+   "previous": "S64 radion",
+   "title": "Radion stabilisation",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Single native term runs away; no second native term (T1802, T1803).",
+   "missing": "second potential term"
+  },
+  {
+   "id": "B8",
+   "previous": "S64 species",
+   "title": "Species lifting",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Global obstruction over real fields (T1807).",
+   "missing": "real-structure-compatible lift"
+  },
+  {
+   "id": "B9",
+   "previous": "S64 RVM",
+   "title": "RVM coefficients",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Need couplings (B1, B4).",
+   "missing": "B1, B4"
+  },
+  {
+   "id": "B10",
+   "previous": "all",
+   "title": "SM gates 0/36",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "B1-B8 precede every gate.",
+   "missing": "B1-B8"
+  },
+  {
+   "id": "B11",
+   "previous": "P2-P6",
+   "title": "Other paths",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "No native dynamics on P2-P6; nothing transferred from P1.",
+   "missing": "path-specific work"
+  }
+ ]
+}

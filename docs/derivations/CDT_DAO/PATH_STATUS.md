@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Session65 — 2026-12-15, input 20e4217 (T1745–T1820)
+
+P1 OPEN. Action NON-UNIQUE (rank-3 count lattice, hinge witness); Regge exact closed form, couplings open; measure NON-UNIQUE (absorbable only at m = 1); exact local layers (cone 4 per pattern, 18/96 orders without flip layer); non-stacked ensemble constructed (closed S^3 x S^1, links certified); extended transfer primitive, not positive; 4D refinement leaves the CDT class; continuum/scale/criticality BLOCKED; radion runaway; global species obstruction. Operations *-65. Nothing transferred from another path. SM NOT_DERIVED. Evidence: ../../audit/TASK1745_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
 
 P1 OPEN. Native: stacked variable-slice family, stellar moves, exact Gram data, conditional transfer matrix with gluing law. Underdetermined: action, measure, Wick prescription, scale (only a conditional CDT-inspired model). No transition at bounded slice size; crossover only; continuum BLOCKED. Reduction law (abelian rule) CONDITIONAL. chi-RVM identity derived, coefficients BLOCKED, radion runaway. No temporal order. Species projector NO_GO over real fields. sigma = 0 in all 16 Majorana directions; 13 physical Higgs directions; one family. Operations *-64. Nothing transferred from another path. SM NOT_DERIVED. Evidence: ../../audit/TASK1679_PLUS_MATHEMATICAL_RESULTS.md.

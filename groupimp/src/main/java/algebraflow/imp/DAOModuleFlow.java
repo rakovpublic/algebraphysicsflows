@@ -2019,4 +2019,44 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> p1DerivationGraph64(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-64");
     }
+    /** T1752-T1758. action-identifiability-65. Input [m]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> actionIdentifiability65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.action-identifiability-65");
+    }
+    /** T1759-T1762. regge-exact-65. Input [alpha]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> reggeExact65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.regge-exact-65");
+    }
+    /** T1763-T1770. measure-identifiability-65. Input [y, z, u, m]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> measureIdentifiability65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.measure-identifiability-65");
+    }
+    /** T1771-T1774. local-move-layers-65. Input [region]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> localMoveLayers65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.local-move-layers-65");
+    }
+    /** T1775-T1782. nonstacked-ensemble-65. Input [T, m]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> nonstackedEnsemble65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.nonstacked-ensemble-65");
+    }
+    /** T1783-T1790. extended-transfer-65. Input [y, z, u, m]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> extendedTransfer65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.extended-transfer-65");
+    }
+    /** T1791-T1796. refinement-metric-65. Input [alpha]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> refinementMetric65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.refinement-metric-65");
+    }
+    /** T1801-T1804. radion-stability-65. Input [nInt, p1, p2, s1, s2]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> radionStability65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.radion-stability-65");
+    }
+    /** T1805-T1808. species-global-65. Input [alpha]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> speciesGlobal65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.species-global-65");
+    }
+    /** T1809-T1816. p1-derivation-graph-65. Input [face, alpha]. (Session 65) */
+    public static IAlgebraFlow<RationalMatrix> p1DerivationGraph65(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-65");
+    }
 }

@@ -1,5 +1,9 @@
 # Path C — CFS–DA/O
 
+## Session65 — 2026-12-15, input 20e4217 (T1745–T1820)
+
+P3 BLOCKED (ledger status 4). Session 65 P1 results (action/measure identifiability, local layers, non-stacked ensemble, extended transfer, species) are NOT transferred to this path. No CFS ensemble or transfer operator.
+
 ## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
 
 P3 BLOCKED. Session 64 P1 results (CDT dynamics, phase diagnostics, RVM, temporal order, species) are NOT transferred to this path. No CFS ensemble, transfer operator or dimensional order parameter exists.

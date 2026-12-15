@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Session65 — 2026-12-15, input 20e4217 (T1745–T1820)
+
+P2 PARTIAL (ledger status 2). Session 65 P1 results (action/measure identifiability, local layers, non-stacked ensemble, extended transfer, species) are NOT transferred to this path. No native CST action or measure.
+
 ## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
 
 P2 PARTIAL. Session 64 P1 results (CDT dynamics, phase diagnostics, RVM, temporal order, species) are NOT transferred to this path. Native Myrheim-Meyer of the causal diamond r = 4: fraction 5/11, estimate 2.1262 (six-path-64). No CST dynamics.

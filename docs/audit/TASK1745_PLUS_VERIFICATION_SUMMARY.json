@@ -1,0 +1,61 @@
+{
+ "session": 65,
+ "date": "2026-12-15",
+ "input_head": "20e4217276d93ea0a3d2a7fc81b72ef365a9a9da",
+ "input_tree": "30146982eaea7a68be39aaf341ff07ffcd35db7f",
+ "parent": "20d94f5fc8a5f8ebc156a202487f29f37705193b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 independent, nothing transferred)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1821",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "3.9.11 offline",
+  "MAVEN_OPTS": "-Xmx3g"
+ },
+ "maven_compile": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile",
+  "exit_code": 0,
+  "log": "docs/audit/evidence/session65/logs/maven_compile.log"
+ },
+ "maven_targeted": {
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session65CriticalDerivationTest test",
+  "exit_code": 0,
+  "build": "SUCCESS",
+  "classes": {
+   "mathematics.topology.Session65CriticalDerivationTest": {
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 125.5
+   }
+  },
+  "log": "docs/audit/evidence/session65/logs/maven_targeted_test.log"
+ },
+ "python": {
+  "script": "tools/session65/verify_session65.py",
+  "result": "PASS",
+  "checks": "26/26",
+  "runs": "2 (run 1: 25/26, the failure was an integer-division bug in the verifier, not in Java; log python_verify_run1_verifier_bug.log)",
+  "output": "docs/audit/evidence/session65/python_verify.json"
+ },
+ "registration_audit": "docs/audit/evidence/session65/registration_audit.json (10/10)",
+ "fixture_checks": {
+  "sync_native_catalog.py --check": 0,
+  "coverage.py --check": 0,
+  "git diff --check": 0
+ },
+ "not_run": {
+  "maven_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "python_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+ },
+ "note": "No javac probes. Expected values were taken from scratch Python prototypes (/tmp, not evidence) and confirmed by the single targeted Maven run. *.log files are git-ignored and shipped in the delivery folder.",
+ "catalogue": {
+  "before": "4034 / 143",
+  "after": "4044 / 143"
+ }
+}

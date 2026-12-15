@@ -1,6 +1,14 @@
 # CCDR Master Checkpoint
 
-## Session64 CURRENT — T1679–T1744 on 20d94f5, 2026-12-15 (native CDT dynamics, phase transitions, RVM, temporal order)
+## Session65 CURRENT — T1745–T1820 on 20e4217, 2026-12-15 (action and measure identifiability, non-stacked ensemble)
+
+**SM NOT_DERIVED; 0/36; P1 OPEN (23-node Session 65 graph). Action NON-UNIQUE (count lattice rank 3 + hinge witness pair); exact Regge closed form, (G, Lambda, alpha) open family; Wick prescription external. Measure NON-UNIQUE (M0/M1/G1/G4 distinct, absorbable only at m = 1; negative transfer eigenvalues). Exact local layers: cone has 4 layers per pattern (S64 weights corrected), 18/96 label orders admit no flip layer. Non-stacked ensemble: closed S^3 x S^1, links certified, count rank 4. Extended transfer primitive but not positive. 4D refinement leaves the CDT length class; graph spectra not geometric; continuum, scale and critical behaviour BLOCKED. Radion runaway (exact two-term criterion). Global species obstruction. Next cycle needs an explicit axiom extension (action, measure, Wick, scale).** Catalogue 4044 ops / 143 builders.
+
+**Verification:** one Maven compile (exit 0); one targeted invocation `Session65CriticalDerivationTest`: 10 run / 0 fail / 0 err; Python `tools/session65/verify_session65.py` PASS (26/26, second run; run 1 failed on a verifier integer-division bug); `sync_native_catalog --check` 0, `coverage.py --check` 0; `git diff --check` 0. Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+**Next T1821:** an explicit author-stated axiom extension fixing action, measure, Wick prescription and scale (gap register B1-B4); without it P1 stays a conditional CDT-inspired model. Report: `SESSION65_REPORT_T1745_PLUS.md`.
+
+## Session64 (historical) — T1679–T1744 on 20d94f5, 2026-12-15 (native CDT dynamics, phase transitions, RVM, temporal order)
 
 **SM NOT_DERIVED; 0/36; P1 OPEN (21-node Session 64 graph). Native CDT dynamics: variable-slice configuration family and moves derived (stacked sector only); gravitational action UNDERDETERMINED (3-dim count span, Regge one point, R3 another), measure UNDERDETERMINED (orbit vs Aut), Wick prescription not native, native refinement not metric-controlled: ONLY A CONDITIONAL CDT-INSPIRED MODEL. Conditional transfer matrix with exact gluing law; Hamiltonian measure dependent. No transition at bounded slice size (Perron-Frobenius): crossover only; FSS, continuum and 4D regime BLOCKED. Local asynchronous reduction law (abelian rule) CONDITIONAL; decoupled from phase structure. Covariant chi-RVM identity derived; coefficients BLOCKED; RVM cannot stabilise the radion (NO_GO). No temporal long-range order (NO_GO). Species projector NO_GO over real fields (commutant Q[omega], omega^2 = -9/16). sigma = 0 strict minimum in all 16 first-order Majorana directions; 13 physical Higgs directions; one family.** Catalogue 4034 ops / 143 builders.
 

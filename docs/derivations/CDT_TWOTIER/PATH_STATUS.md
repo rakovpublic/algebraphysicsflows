@@ -1,5 +1,9 @@
 # Path D — CDT–Two-Tier
 
+## Session65 — 2026-12-15, input 20e4217 (T1745–T1820)
+
+P4 BLOCKED (ledger status 4). Session 65 P1 results (action/measure identifiability, local layers, non-stacked ensemble, extended transfer, species) are NOT transferred to this path. No map from the non-stacked CDT ensemble to the Two-Tier algebra.
+
 ## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
 
 P4 BLOCKED. Session 64 P1 results (CDT dynamics, phase diagnostics, RVM, temporal order, species) are NOT transferred to this path. No source-grounded map from variable-slice CDT structures to the Two-Tier algebra.

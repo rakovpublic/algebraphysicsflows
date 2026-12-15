@@ -1,0 +1,57 @@
+{
+ "session": 65,
+ "date": "2026-12-15",
+ "input_head": "20e4217276d93ea0a3d2a7fc81b72ef365a9a9da",
+ "input_tree": "30146982eaea7a68be39aaf341ff07ffcd35db7f",
+ "parent": "20d94f5fc8a5f8ebc156a202487f29f37705193b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 independent, nothing transferred)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1821",
+ "falsifications": [
+  {
+   "id": "F1",
+   "target": "Session 64 cone layer (transfer weights)",
+   "finding": "The cone region has 4 layers per side pattern (N32 = 2, 4, 6, 8), S64 used one.",
+   "consequence": "S64 transfer weights miss 1 + u^2 + u^4 + u^6; G4 corrects them; absorbable as a constant at u = 1 (T1769).",
+   "evidence": "local-move-layers-65 region 1; verifier T1773"
+  },
+  {
+   "id": "F2",
+   "target": "Session 65 scratch claim: M0/M1/G1 absorbable for m <= 2",
+   "finding": "Left-null criterion: absorbable only at m = 1.",
+   "consequence": "Claim withdrawn before recording; T1769 states m = 1 only.",
+   "evidence": "measure-identifiability-65 row 4; verifier T1769"
+  },
+  {
+   "id": "F3",
+   "target": "Implicit: native moves reach only the stacked sector",
+   "finding": "Exact 2-3/3-2 flip layers exist (250 each) and produce closed S^3 x S^1 configurations violating N41 = 6N0 - 20T.",
+   "consequence": "S64 sector statement holds for cone/removal layers only.",
+   "evidence": "nonstacked-ensemble-65; verifier T1778/T1779"
+  },
+  {
+   "id": "F4",
+   "target": "Positive transfer operator / H = -ln T",
+   "finding": "Groupoid and extended transfer matrices have negative eigenvalues (exact inertia).",
+   "consequence": "No native Hamiltonian for these measures.",
+   "evidence": "measure-identifiability-65 row 2; extended-transfer-65 row 1"
+  },
+  {
+   "id": "F5",
+   "target": "Graph Laplacian spectra as geometric limit",
+   "finding": "4^k lambda1(graph) tends to a different value than the FEM eigenvalue.",
+   "consequence": "S63/S64 graph spectral dimensions carry no geometric meaning.",
+   "evidence": "refinement-metric-65 rows 1-2; verifier T1794"
+  },
+  {
+   "id": "F6",
+   "target": "Flip layers for every labelling",
+   "finding": "18 of 96 total orders admit no flip layer.",
+   "consequence": "Native flip dynamics depends on the time order of labels.",
+   "evidence": "local-move-layers-65 rows 1 (regions 3, 4)"
+  }
+ ]
+}

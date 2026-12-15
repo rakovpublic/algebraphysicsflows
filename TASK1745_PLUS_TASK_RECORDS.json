@@ -1,0 +1,1209 @@
+{
+ "session": 65,
+ "date": "2026-12-15",
+ "input_head": "20e4217276d93ea0a3d2a7fc81b72ef365a9a9da",
+ "input_tree": "30146982eaea7a68be39aaf341ff07ffcd35db7f",
+ "parent": "20d94f5fc8a5f8ebc156a202487f29f37705193b",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 independent, nothing transferred)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1821",
+ "theme": "Native action and measure identifiability, exact local move layers, non-stacked causal ensemble, extended transfer, refinement/radion/species/six-path audits",
+ "catalogue": "4034 -> 4044 operations, 143 builders",
+ "workstream_counts": {
+  "action T1752-T1762": 11,
+  "measure T1763-T1770": 8,
+  "local_layers T1771-T1774": 4,
+  "nonstacked T1775-T1782": 8,
+  "extended_transfer T1783-T1790": 8,
+  "refinement_phase_rvm T1791-T1800": 10,
+  "radion_species T1801-T1808": 8,
+  "graph_ledger T1809-T1816": 8
+ },
+ "status_counts": {
+  "PROVEN_AND_IMPLEMENTED": 11,
+  "PROVEN_COMPUTER_ASSISTED": 35,
+  "NO_GO": 14,
+  "BLOCKED_WITH_EXACT_REASON": 10,
+  "PARTIALLY_PROVEN": 1,
+  "NUMERICAL": 3,
+  "CONDITIONAL": 1,
+  "OPEN": 1
+ },
+ "tasks": [
+  {
+   "id": "T1745",
+   "title": "Live branch checkpoint and provenance",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Fresh clone of ccdr-derivation-audit: HEAD 20e4217276d93ea0a3d2a7fc81b72ef365a9a9da (tree 30146982, parent 20d94f5, author 'Your Name', 2026-12-15 15:23:26 +0200, message 'upd'), clean. Versus the Session 64 delivery commit e17f7a6 it differs only by a re-added tracked pax_global_header (removed again with git rm) and the deletion of three session64 evidence files (accepted as found).",
+   "domain_and_assumptions": "git history of the live branch",
+   "dependencies": [],
+   "source_references": "git rev-parse / cat-file / diff e17f7a6 20e4217",
+   "test_evidence": "docs/audit/evidence/session65/logs/maven_compile.log",
+   "independent_verification": "-",
+   "physical_meaning": "Provenance only.",
+   "limitation_next": "Placeholder commit metadata recorded as found."
+  },
+  {
+   "id": "T1746",
+   "title": "Session 64 claim re-execution through new code",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Session 64 claims used by Session 65 are re-executed, not quoted: the layered-ensemble Regge fit (layered-ensemble-64 called inside regge-exact-65 and matched by the closed form), the stacked transfer data (Session64Derivation.stacked inside measure-identifiability-65; M0/M1 reproduce transfer-matrix-64 at m = 2: tr W^3 = 8061/4398046511104), the closed rational hinges (species-global-65 re-walks all 40), and the six-path statuses (sixPath64 inside p1-derivation-graph-65).",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1745"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.reggeExact65, measureIdentifiability65, speciesGlobal65, p1DerivationGraph65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1760ReggeExact, #t1766MeasureIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "S65 builds on re-executed S64 results.",
+   "limitation_next": "The S64 cone layer is corrected in T1773 (falsification F1)."
+  },
+  {
+   "id": "T1747",
+   "title": "Architecture preflight",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "All 10 new operations live in Session65Derivation, are registered by CCDRFinitePathSession65Operations on the existing CCDRFinitePathAlgebra (prefix CCDRFinitePath.), exposed as typed DAOModuleFlow flows and listed in concrete-catalog.tsv (4034 -> 4044 operations, 143 builders). No second registry or framework.",
+   "domain_and_assumptions": "repository at 20e4217 + Session 65 sources",
+   "dependencies": [
+    "T1745"
+   ],
+   "source_references": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession65Operations.java; DAOModuleFlow",
+   "test_evidence": "docs/audit/evidence/session65/registration_audit.json",
+   "independent_verification": "sync_native_catalog --check 0, coverage.py --check 0",
+   "physical_meaning": "Architecture preserved.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1748",
+   "title": "Registration, flow and catalogue audit",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Registration audit: 10/10 operations registered, flowed, catalogued and exercised by the targeted test through their DAOModuleFlow flow; rejection of out-of-domain inputs asserted for 7 of them.",
+   "domain_and_assumptions": "Session 65 sources",
+   "dependencies": [
+    "T1747"
+   ],
+   "source_references": "CCDRFinitePathSession65Operations; DAOModuleFlow; concrete-catalog.tsv",
+   "test_evidence": "docs/audit/evidence/session65/registration_audit.json; groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java",
+   "independent_verification": "tools/session65/registration_audit.py",
+   "physical_meaning": "Every result reachable through the typed flow.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1749",
+   "title": "No-hardcoding audit",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Session65Derivation fixes no coupling, fugacity, measure, threshold or physical constant: y, z, u, alpha, m, T, powers and signs are inputs; geometry uses the AJL squared-length convention (spacelike 1, timelike alpha) as in Session 64; numbers like 120, 5^(n-5) and N32 = 2..8 are computed, not set.",
+   "domain_and_assumptions": "Session 65 sources",
+   "dependencies": [
+    "T1747"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java",
+   "test_evidence": "source inspection (grep for literals)",
+   "independent_verification": "-",
+   "physical_meaning": "Results are statements about the native combinatorics, not fitted values.",
+   "limitation_next": "AJL length convention is itself a declared CDT ingredient (T1762)."
+  },
+  {
+   "id": "T1750",
+   "title": "Verification budget and evidence layout",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "One Maven compile (exit 0); one targeted Maven invocation Session65CriticalDerivationTest (10 tests, 0 failures, 125.5 s); Python verifier 26/26 on its second run (the first run had one FAIL caused by an integer division in the verifier itself; the Java value 39/100 was exact; log kept); sync/coverage --check 0; git diff --check 0. Full suites NOT_RUN_RESOURCE_LIMIT; CI_NOT_RUN.",
+   "domain_and_assumptions": "toolchain Temurin 17.0.21.1, Maven 3.9.11 offline",
+   "dependencies": [
+    "T1747"
+   ],
+   "source_references": "docs/audit/evidence/session65/logs/",
+   "test_evidence": "maven_compile.log, maven_targeted_test.log",
+   "independent_verification": "python_verify.log, python_verify_run1_verifier_bug.log",
+   "physical_meaning": "Evidence is reproducible from the commit.",
+   "limitation_next": "Full suites not run."
+  },
+  {
+   "id": "T1751",
+   "title": "Manuscript source audit: action, measure and Wick prescription",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Synthesis v3.9 §1.4 and §5 Layer 0 state Z = sum_T exp(-S_Regge) with Weyl^2 at k >= 5 as a Tier-2 external CDT ingredient; CCDR v7.10 states a local, asynchronous hard core (l.36), CDT foliation (l.400), a spectral action on CDT/Regge (l.3493-3519) and calls the cosmology a 'phenomenological story laid on top of CDT' (§25.5). No measure, no value of alpha, no coupling and no Wick prescription is stated anywhere.",
+   "domain_and_assumptions": "/tmp/s65 manuscript texts: CCDR v7.10 (l.36, l.400, l.3493-3519, l.4284-4296); Synthesis v3.9 §1.4 (l.232-239), §5 Layer 0 (l.619-623)",
+   "dependencies": [
+    "T1745"
+   ],
+   "source_references": "/tmp/s65 manuscript texts: CCDR v7.10 (l.36, l.400, l.3493-3519, l.4284-4296); Synthesis v3.9 §1.4 (l.232-239), §5 Layer 0 (l.619-623)",
+   "test_evidence": "-",
+   "independent_verification": "text search of both manuscripts",
+   "physical_meaning": "The action/measure are imported CDT ingredients, not CCDR derivations.",
+   "limitation_next": "Needs an explicit axiom extension (T1817)."
+  },
+  {
+   "id": "T1752",
+   "title": "Count lattice of the layered ensemble",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "On the 192 (m = 1) and 252 (m = 2) layered configurations the ten global counts {N0, N1s, N1t, N2s, N2t, N3s, N3t, N41, N32, T} have rank 3; (N0, N41, N32, T) rank 3; exact f-relations 2N1s = 2N0 + N41, 2N1t = 4N0 + N32, N2s = N41, N2t = 2N0 + N41 + 2N32, 2N3s = N41, 2N3t = 4N41 + 5N32 and N41 = 6N0 - 20T hold on all.",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1746"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.actionIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1755ActionIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py (rank 3 on 192 configurations)",
+   "physical_meaning": "Count-only actions form a 3-parameter family.",
+   "limitation_next": "Stacked sector only; non-stacked in T1779."
+  },
+  {
+   "id": "T1753",
+   "title": "Count-additive actions form a 3-parameter family",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Every local additive action depending only on global counts is k0 N0 + k41 N41 + k32 N32 restricted to the rank-3 lattice: a 3-parameter family; no native datum selects a point.",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1752"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.actionIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1755ActionIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "The EH/Regge action is one choice among a family.",
+   "limitation_next": "Selection principle missing (B1)."
+  },
+  {
+   "id": "T1754",
+   "title": "Local hinge-signature actions",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Local additive hinge-signature histograms (simplex type x low vertices, 20 classes at m = 1, 21 at m = 2) have rank 11 (m = 1) / 15 (m = 2); timelike part rank 9 / 13; counts lie in their span (rank counts + timelike = 9 / 13).",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1752"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.actionIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1755ActionIdentifiability",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Local actions are much richer than count actions.",
+   "limitation_next": "Higher-curvature hinge terms (Weyl^2) unconstrained."
+  },
+  {
+   "id": "T1755",
+   "title": "Action non-uniqueness witness",
+   "classification": "NO_GO",
+   "statement": "Configurations 1 and 2 of the m = 1 ensemble have equal (N0, N41, N32, T) but different timelike hinge histograms (sum of squared valences 1954 vs 1960; 38 vs 40 valence-4 hinges). A local additive action separating them exists, so the native data do not determine a unique local action (scoped NO_GO for uniqueness).",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1754"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.actionIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1755ActionIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py (witness (1, 2) recomputed)",
+   "physical_meaning": "Native CCDR does not fix the gravitational action.",
+   "limitation_next": "Scoped to the finite ensemble."
+  },
+  {
+   "id": "T1756",
+   "title": "Concatenation additivity",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Gluing the witness configurations along their shared labelled minimal slice gives a T = 6 closed configuration whose counts and timelike/spacelike histograms are exactly additive.",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1755"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.actionIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1755ActionIdentifiability",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Local actions are consistent with gluing (transfer-matrix compatibility).",
+   "limitation_next": "Gluing only along the minimal slice."
+  },
+  {
+   "id": "T1757",
+   "title": "Time-reversal symmetry of the counts",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "n41 = n14 and n32 = n23 on every configuration (m = 1, 2).",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1752"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.actionIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1755ActionIdentifiability",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No native arrow of time in the counts.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1758",
+   "title": "Action identifiability verdict",
+   "classification": "NO_GO",
+   "statement": "Combining T1753-T1757: no native principle selects the action; count actions are a 3-parameter family and local actions are strictly richer (witness). Action status: NON-UNIQUE.",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1753",
+    "T1755",
+    "T1756",
+    "T1757"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.actionIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1755ActionIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "P1 action node set to obstruction (status 3).",
+   "limitation_next": "Needs an action-selection axiom (B1)."
+  },
+  {
+   "id": "T1759",
+   "title": "Closed-form Regge coefficients",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "S_R = k0 N0 + k41 N41 + k32 N32 with k0 = 4 pi a_t, k41 = 2 pi (a_s + a_t) - Theta41, k32 = 4 pi a_t - Theta32 (a_s = sqrt3/4, a_t = sqrt(alpha - 1/4)/2; Theta area-weighted dihedral sums of one simplex). At alpha = 3/4: k0 = 4.4429, k41 = -0.1263, k32 = -0.3392; the closed form matches the hinge sum to < 1e-10 on all 192 configurations.",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120); alpha > 7/12",
+   "dependencies": [
+    "T1752"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.reggeExact65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1760ReggeExact",
+   "independent_verification": "tools/session65/verify_session65.py (mpmath, 40 digits)",
+   "physical_meaning": "The Regge action is one exact point of the count family.",
+   "limitation_next": "Analytic in alpha only through the dihedral angles."
+  },
+  {
+   "id": "T1760",
+   "title": "Regge closed form reproduces the Session 64 fit",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "c_N0 = k0 + 6k41 = 3.6852, c_N32 = k32 = -0.3392, c_T = -20k41 = 2.5258 equal the Session 64 least-squares coefficients 9213/2500, -212/625, 12629/5000 at 1e-4.",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1759"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.reggeExact65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1760ReggeExact",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Explains the S64 fit exactly.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1761",
+   "title": "R^3 separates the witness pair; (G, Lambda, alpha) open family",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The higher-curvature proxy R3 differs by 1.111 on the witness pair (not count-additive); the Jacobian det[R_c, V_c, dR_c/dalpha] = 0.098 != 0 (V41 = 0.018, V32 = 0.0147), so (G, Lambda, alpha) is a 3-parameter open family with no native selection.",
+   "domain_and_assumptions": "Session 64 layered staircase/cone configurations, periodic S^3 x S^1, T = 3..5 slices, <= 5 + m slice vertices (T = 3 cap 400, T = 4, 5 cap 120)",
+   "dependencies": [
+    "T1759",
+    "T1755"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.reggeExact65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1760ReggeExact",
+   "independent_verification": "none (exact Java computation only) (finite-difference derivative, NUMERICAL entries)",
+   "physical_meaning": "Couplings and alpha are free.",
+   "limitation_next": "Scale-setting datum missing (B4)."
+  },
+  {
+   "id": "T1762",
+   "title": "Wick prescription is external",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "The Euclidean weight requires the AJL continuation alpha -> -alpha (or another prescription); neither manuscript states one (T1751) and Session 64 showed AJL and slice-normal reflection give different Euclidean simplices.",
+   "domain_and_assumptions": "/tmp/s65 manuscript texts: CCDR v7.10 (l.36, l.400, l.3493-3519, l.4284-4296); Synthesis v3.9 §1.4 (l.232-239), §5 Layer 0 (l.619-623)",
+   "dependencies": [
+    "T1751",
+    "T1759"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.reggeExact65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1760ReggeExact",
+   "independent_verification": "source audit",
+   "physical_meaning": "Euclidean path integral is not native.",
+   "limitation_next": "Needs a stated Wick prescription (B3)."
+  },
+  {
+   "id": "T1763",
+   "title": "Four natural measures on the stacked sector",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "M0 = Aut-orbit counts, M1 = labelled/|Aut| (Session 64), G1 = groupoid (labelled layers between fixed labelled slices / |Aut| of the target, one cone layer), G4 = G1 with all four cone layers (factor 1 + u^2 + u^4 + u^6).",
+   "domain_and_assumptions": "stacked 3-sphere slice classes with <= 5 + m vertices; fugacities y, z, u are inputs (tested at y = 1/2, z = u = 1); no coupling fixed",
+   "dependencies": [
+    "T1746",
+    "T1773"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.measureIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1766MeasureIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Measures are explicit candidate choices.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1764",
+   "title": "Stay-layer count a(K) = 120 * 5^(n-5)",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The number of stay layers over a slice K equals the number of edge orientations acyclic on every triangle; on all stacked classes up to n = 9 (m = 4) it equals 120 * 5^(n-5) (enumeration). Over K5 the stay layers are injective in (orientation, identification): 120 x 120 distinct.",
+   "domain_and_assumptions": "stacked 3-sphere slice classes with <= 5 + m vertices; fugacities y, z, u are inputs (tested at y = 1/2, z = u = 1); no coupling fixed",
+   "dependencies": [
+    "T1763"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.measureIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1766MeasureIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py (m <= 3)",
+   "physical_meaning": "Groupoid weights carry an exponential entropy factor 5^n.",
+   "limitation_next": "Closed form proven by enumeration only on the finite catalogue."
+  },
+  {
+   "id": "T1765",
+   "title": "The four measures give different partition functions",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "tr W^3 at (y, z, u) = (1/2, 1, 1) is pairwise distinct for M0, M1, G1, G4 at m = 1..4 (e.g. m = 3: 516087/281474976710656, 1067443/1125899906842624, 229731859125/549755813888, 3289262846625/549755813888).",
+   "domain_and_assumptions": "stacked 3-sphere slice classes with <= 5 + m vertices; fugacities y, z, u are inputs (tested at y = 1/2, z = u = 1); no coupling fixed",
+   "dependencies": [
+    "T1763",
+    "T1764"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.measureIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1766MeasureIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py (exact Fractions, m = 1..3)",
+   "physical_meaning": "Measure choice changes the theory.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1766",
+   "title": "Symmetry and reversibility of the transfer matrices",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "M0 and M1 are symmetric; G1, G4 satisfy detailed balance W_ij |Aut_j| = W_ji |Aut_i| (m = 1..4).",
+   "domain_and_assumptions": "stacked 3-sphere slice classes with <= 5 + m vertices; fugacities y, z, u are inputs (tested at y = 1/2, z = u = 1); no coupling fixed",
+   "dependencies": [
+    "T1763"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.measureIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1766MeasureIdentifiability",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "All four admit a symmetric form.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1767",
+   "title": "Negative eigenvalues: no positive transfer operator",
+   "classification": "NO_GO",
+   "statement": "Exact inertia: G1 and G4 have 1, 1, 2, 4 negative eigenvalues at m = 1..4; M0 has 0, 1, 1, 4; M1 has 0, 0, 0, 1 (loses positive definiteness at m = 4). For these measures H = -ln T is undefined.",
+   "domain_and_assumptions": "stacked 3-sphere slice classes with <= 5 + m vertices; fugacities y, z, u are inputs (tested at y = 1/2, z = u = 1); no coupling fixed",
+   "dependencies": [
+    "T1765"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.measureIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1766MeasureIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py (numpy eigvalsh, G1)",
+   "physical_meaning": "No native Hamiltonian from these transfer matrices.",
+   "limitation_next": "Positivity would need reflection positivity of a different layer structure."
+  },
+  {
+   "id": "T1768",
+   "title": "Aut-dependence witness (m >= 3)",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "From the n = 7 class to two n = 8 classes with |Aut| = 4 and 12 the 2-cycle ratios G1/M1 are 432000000 and 1296000000 and M0/M1 are 4 and 16: ratios depend on the class, not only on fugacity-carrying counts.",
+   "domain_and_assumptions": "stacked 3-sphere slice classes with <= 5 + m vertices; fugacities y, z, u are inputs (tested at y = 1/2, z = u = 1); no coupling fixed",
+   "dependencies": [
+    "T1765"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.measureIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1766MeasureIdentifiability",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Measures differ by non-local class data.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1769",
+   "title": "Absorbability criterion and result",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Two measures are equivalent modulo coupling redefinitions iff prod rho^w = 1 for every w in the left null space of the cycle exponent matrix E. Result: G1 ~ M1 and M0 ~ M1 absorbable at m = 1 only; NOT absorbable at m = 2, 3, 4 (left null dims 2, 8, 26); G4 ~ G1 absorbable (constant cone factor).",
+   "domain_and_assumptions": "stacked 3-sphere slice classes with <= 5 + m vertices; fugacities y, z, u are inputs (tested at y = 1/2, z = u = 1); no coupling fixed",
+   "dependencies": [
+    "T1765",
+    "T1768"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.measureIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1766MeasureIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py (sympy nullspace, m = 1..3)",
+   "physical_meaning": "Measure choice is physical, not a coupling redefinition.",
+   "limitation_next": "Scratch prototype earlier claimed m <= 2: corrected (F2)."
+  },
+  {
+   "id": "T1770",
+   "title": "Measure identifiability verdict",
+   "classification": "NO_GO",
+   "statement": "No native principle selects among M0, M1, G1, G4; they are not coupling-equivalent for m >= 2. Measure status: NON-UNIQUE.",
+   "domain_and_assumptions": "stacked 3-sphere slice classes with <= 5 + m vertices; fugacities y, z, u are inputs (tested at y = 1/2, z = u = 1); no coupling fixed",
+   "dependencies": [
+    "T1767",
+    "T1769"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.measureIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1766MeasureIdentifiability",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "P1 measure node set to obstruction (status 3).",
+   "limitation_next": "Needs a measure-selection axiom (B2)."
+  },
+  {
+   "id": "T1771",
+   "title": "Exact local layer enumeration",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "All triangulations of region x [0,1] by 4-simplices on the two levels restricting to given slice triangulations, by exact rational orientation tests, interior-facet pairing and a volume certificate: tetrahedron stay 24, cone (1-4) 96, bipyramid stay 208, 2-3 250, 3-2 250 layers.",
+   "domain_and_assumptions": "regions tetrahedron and triangular bipyramid with exact rational coordinates, two time levels; layers = triangulations of region x [0,1] by 4-simplices with vertices on the levels",
+   "dependencies": [
+    "T1747"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.localMoveLayers65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1772LocalMoveLayers",
+   "independent_verification": "tools/session65/verify_session65.py (independent Fraction enumeration)",
+   "physical_meaning": "The native layer sample space is computed, not assumed.",
+   "limitation_next": "Only the two local regions."
+  },
+  {
+   "id": "T1772",
+   "title": "Pattern structure, symmetry and time reversal",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Side patterns 24, 24, 100, 84, 84; counts invariant under the region symmetry group and time-reversal consistent (N_r(o) = N_rev(r)(complement o)). Staircase is unique per pattern over a tetrahedron; bipyramid stay layers are not only products (96 of 208 are).",
+   "domain_and_assumptions": "regions tetrahedron and triangular bipyramid with exact rational coordinates, two time levels; layers = triangulations of region x [0,1] by 4-simplices with vertices on the levels",
+   "dependencies": [
+    "T1771"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.localMoveLayers65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1772LocalMoveLayers",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Layer counts respect native symmetries.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1773",
+   "title": "Cone layers: four per pattern",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The cone region has exactly 4 layers per side pattern with region-N32 = 2, 4, 6, 8; Session 64 used only N32 = 2, so its weights miss the factor 1 + u^2 + u^4 + u^6.",
+   "domain_and_assumptions": "regions tetrahedron and triangular bipyramid with exact rational coordinates, two time levels; layers = triangulations of region x [0,1] by 4-simplices with vertices on the levels",
+   "dependencies": [
+    "T1771"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.localMoveLayers65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1772LocalMoveLayers",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Corrects the Session 64 transfer weights (F1).",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1774",
+   "title": "Flip layers do not exist for every label order",
+   "classification": "NO_GO",
+   "statement": "For the 2-3 and 3-2 regions, 18 of the 96 total-order patterns of the five vertices admit no layer; flips with such labellings cannot be realised as a foliated layer.",
+   "domain_and_assumptions": "regions tetrahedron and triangular bipyramid with exact rational coordinates, two time levels; layers = triangulations of region x [0,1] by 4-simplices with vertices on the levels",
+   "dependencies": [
+    "T1771"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.localMoveLayers65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1772LocalMoveLayers",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Native flip dynamics depends on the labelling (time order).",
+   "limitation_next": "Scoped to minimal regions."
+  },
+  {
+   "id": "T1775",
+   "title": "Non-stacked layered ensemble",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Configurations with stay, cone, removal and exact 2-3/3-2 flip layers (minimal-N32 layer per label pattern) are generated; flip options without a layer are rejected and counted (24 at T = 3, 192 at T = 4, m = 1).",
+   "domain_and_assumptions": "layered configurations with stay, cone, removal and exact 2-3 / 3-2 flip layers (minimal-N32 layer per label pattern), T = 3..5, <= 5 + m vertices",
+   "dependencies": [
+    "T1771",
+    "T1774"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.nonstackedEnsemble65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1778NonstackedEnsemble",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "A native non-stacked sector exists.",
+   "limitation_next": "Choice of the minimal-N32 representative is a declared convention."
+  },
+  {
+   "id": "T1776",
+   "title": "Closed foliated S^3 x S^1",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "T = 4, m = 1: 76 configurations (20 with flip layers), all closed pseudomanifolds, foliated, F2 Betti (1,1,0,1,1); T = 3: 16, no flips.",
+   "domain_and_assumptions": "layered configurations with stay, cone, removal and exact 2-3 / 3-2 flip layers (minimal-N32 layer per label pattern), T = 3..5, <= 5 + m vertices",
+   "dependencies": [
+    "T1775"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.nonstackedEnsemble65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1778NonstackedEnsemble",
+   "independent_verification": "tools/session65/verify_session65.py (GF(2) Betti)",
+   "physical_meaning": "Flip layers preserve topology.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1777",
+   "title": "Vertex links are combinatorial 3-spheres",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Every vertex link of all 76 (T = 4) and 16 (T = 3) configurations is certified a 3-sphere by an explicit reduction (vertex removals and 3-2 moves) to the boundary of the 4-simplex.",
+   "domain_and_assumptions": "layered configurations with stay, cone, removal and exact 2-3 / 3-2 flip layers (minimal-N32 layer per label pattern), T = 3..5, <= 5 + m vertices",
+   "dependencies": [
+    "T1776"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.nonstackedEnsemble65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1778NonstackedEnsemble",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Configurations are combinatorial 4-manifolds.",
+   "limitation_next": "Greedy certificate (sufficient, not necessary)."
+  },
+  {
+   "id": "T1778",
+   "title": "Non-stacked count lattice",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Union T = 3..5 (368 configurations, m = 1): rank(N0, N41, N32) = 3, rank(N0, N41, N32, T) = 4; f-relations persist.",
+   "domain_and_assumptions": "layered configurations with stay, cone, removal and exact 2-3 / 3-2 flip layers (minimal-N32 layer per label pattern), T = 3..5, <= 5 + m vertices",
+   "dependencies": [
+    "T1776"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.nonstackedEnsemble65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1778NonstackedEnsemble",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Flip layers add an independent count direction.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1779",
+   "title": "Stacked degeneracy broken exactly by flips",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "N41 = 6N0 - 20T fails on exactly the 120 union configurations with flip layers.",
+   "domain_and_assumptions": "layered configurations with stay, cone, removal and exact 2-3 / 3-2 flip layers (minimal-N32 layer per label pattern), T = 3..5, <= 5 + m vertices",
+   "dependencies": [
+    "T1778"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.nonstackedEnsemble65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1778NonstackedEnsemble",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Non-stacked sector is geometrically distinct.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1780",
+   "title": "b2 = 0 on the native ensemble",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "F2 Betti b2 = 0 on all configurations: no native 2-cycle carrier (used in T1803).",
+   "domain_and_assumptions": "layered configurations with stay, cone, removal and exact 2-3 / 3-2 flip layers (minimal-N32 layer per label pattern), T = 3..5, <= 5 + m vertices",
+   "dependencies": [
+    "T1776"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.nonstackedEnsemble65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1778NonstackedEnsemble",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "No flux/radion carrier from topology.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1781",
+   "title": "Non-stacked action witness persists",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "The count rank rises to 4 but the hinge-histogram witness of T1755 lives in the stacked subensemble, which is contained in the non-stacked one; non-uniqueness persists.",
+   "domain_and_assumptions": "layered configurations with stay, cone, removal and exact 2-3 / 3-2 flip layers (minimal-N32 layer per label pattern), T = 3..5, <= 5 + m vertices",
+   "dependencies": [
+    "T1755",
+    "T1778"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.nonstackedEnsemble65, actionIdentifiability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1778NonstackedEnsemble",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Adding flips does not fix the action.",
+   "limitation_next": "Full hinge rank of the non-stacked ensemble not computed."
+  },
+  {
+   "id": "T1782",
+   "title": "Ensemble size and caps",
+   "classification": "NUMERICAL",
+   "statement": "Union counts 16 (T = 3), 76 (T = 4), 276 (T = 5) at m = 1, below the cap 400; m = 2, T = 4: 136 configurations.",
+   "domain_and_assumptions": "layered configurations with stay, cone, removal and exact 2-3 / 3-2 flip layers (minimal-N32 layer per label pattern), T = 3..5, <= 5 + m vertices",
+   "dependencies": [
+    "T1775"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.nonstackedEnsemble65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1778NonstackedEnsemble",
+   "independent_verification": "prototype count",
+   "physical_meaning": "Finite-size data only.",
+   "limitation_next": "Larger T, m out of budget."
+  },
+  {
+   "id": "T1783",
+   "title": "Extended slice catalogue",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "All 3-sphere classes with <= 6 (m = 1) / 7 (m = 2) vertices: 3 / 8 states (2 / 3 stacked); per state n0, f3, |Aut|, a = #stay layers (120, 824, 600 ... 7798), #2-3, #3-2 and stellar moves.",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1764"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Includes non-stacked slices.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1784",
+   "title": "Flip layer counts via orientations",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "W(2-3: i -> j) = sum over flips of sum over slice orientations o of N(o) u^(N32): local layer counts (T1771) times orientation patterns of the rest of the slice.",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1783",
+    "T1771"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Exact flip weights from local data.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1785",
+   "title": "Time-reversal consistency of flip counts",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "aut_j W23_ij = aut_i W32_ji computed independently from both sides (m = 1, 2).",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1784"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Detailed balance of the groupoid measure.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1786",
+   "title": "Extended transfer matrix: irreducible and aperiodic",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Irreducible, positive diagonal, primitivity exponent 2 (m = 1) and 5 (m = 2); 1 / 6 flip-connected state pairs.",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1784"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Perron-Frobenius: unique dominant eigenvalue, no transition at bounded size.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1787",
+   "title": "Extended vs stacked partition data",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "tr W^3 extended 538671331/134217728 vs stacked 58957875/134217728 (m = 1); 53279511866055/549755813888 vs 15490038375/8589934592 (m = 2).",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1784"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Non-stacked sector dominates the weight.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1788",
+   "title": "Spectral data",
+   "classification": "NUMERICAL",
+   "statement": "lambda0 2.1604 vs 0.8731, correlation length xi 5.9152 vs 2.7816 (m = 1); lambda0 6.7146 vs 1.5423, xi 9.2965 vs 4.4444 (m = 2) at (1/2, 1, 1).",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1786"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only) (Jacobi, 1e-4)",
+   "physical_meaning": "Finite correlation length.",
+   "limitation_next": "Two sizes only: no scaling."
+  },
+  {
+   "id": "T1789",
+   "title": "Negative eigenvalues of the extended transfer",
+   "classification": "NO_GO",
+   "statement": "Exact inertia: 1 (m = 1) and 4 (m = 2) negative eigenvalues; stacked restriction 1 and 1. No positive transfer operator, H = -ln T undefined.",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1786"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No native Hamiltonian.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1790",
+   "title": "Extended-transfer verdict",
+   "classification": "CONDITIONAL",
+   "statement": "Given the groupoid measure, the AJL counts and input fugacities, the extended transfer matrix is exact, primitive and time-reversal consistent; it is CONDITIONAL on the measure (T1770) and not reflection-positive (T1789).",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1785",
+    "T1786",
+    "T1789",
+    "T1770"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Model-level object, not derived.",
+   "limitation_next": "Needs measure selection (B2)."
+  },
+  {
+   "id": "T1791",
+   "title": "3D stellar refinement is metric-exact",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Stellar subdivision of the equilateral tetrahedron: new squared edge 3/8, sub-volumes exactly V/4, zero deficit at new edges.",
+   "domain_and_assumptions": "flat simplices, exact Gram data",
+   "dependencies": [
+    "T1747"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.refinementMetric65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1793RefinementMetric",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Refinement can preserve geometry when lengths change.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1792",
+   "title": "4D refinement leaves the CDT length class",
+   "classification": "NO_GO",
+   "statement": "Barycentric subdivision of the AJL (4,1) simplex at alpha = 3/4: new squared edges 39/100 and 6/25, not in {1, alpha}, and the new vertex is off every slice: refinement leaves the CDT foliation/length class.",
+   "domain_and_assumptions": "AJL (4,1) simplex, alpha input",
+   "dependencies": [
+    "T1791"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.refinementMetric65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1793RefinementMetric",
+   "independent_verification": "tools/session65/verify_session65.py (exact Fractions)",
+   "physical_meaning": "No native CDT-preserving refinement.",
+   "limitation_next": "Scoped to stellar/barycentric refinement."
+  },
+  {
+   "id": "T1793",
+   "title": "FEM spectral convergence on S^2",
+   "classification": "NUMERICAL",
+   "statement": "Midpoint-refined tetrahedron boundary: lambda_FEM = 5.3333, 10.6667, 12.4968, 12.9912 (k = 0..3), differences shrink ~3.70x per step (O(h^2)).",
+   "domain_and_assumptions": "equilateral triangulated S^2",
+   "dependencies": [
+    "T1791"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.refinementMetric65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1793RefinementMetric",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Metric-controlled refinement converges.",
+   "limitation_next": "2D model, not CDT."
+  },
+  {
+   "id": "T1794",
+   "title": "Graph Laplacian is not a geometric limit",
+   "classification": "NO_GO",
+   "statement": "4^k lambda1(graph) = 4.0, 9.7538, 16.2542, 18.8520 has a different limit (ratio to FEM 1.4511 at k = 3): graph spectra without a metric do not converge to the geometric eigenvalue.",
+   "domain_and_assumptions": "equilateral triangulated S^2",
+   "dependencies": [
+    "T1793"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.refinementMetric65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1793RefinementMetric",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "S63/S64 graph spectral dimensions are not geometric.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1795",
+   "title": "No scale selected",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No native datum fixes a lattice spacing or scale (T1761, T1792).",
+   "domain_and_assumptions": "native ensemble",
+   "dependencies": [
+    "T1761",
+    "T1792"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.refinementMetric65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1793RefinementMetric",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Continuum limit undefined.",
+   "limitation_next": "B4/B5."
+  },
+  {
+   "id": "T1796",
+   "title": "Continuum limit",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No continuum limit is established: refinement is not metric-controlled in 4D, the measure and action are non-unique and no scaling data exist.",
+   "domain_and_assumptions": "native ensemble",
+   "dependencies": [
+    "T1795",
+    "T1770",
+    "T1758"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.refinementMetric65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1793RefinementMetric",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "P1 continuum node BLOCKED.",
+   "limitation_next": "B5."
+  },
+  {
+   "id": "T1797",
+   "title": "Phase transition at bounded slice size",
+   "classification": "NO_GO",
+   "statement": "Every finite extended transfer matrix is primitive (T1786): Z_T is a positive polynomial and the free energy analytic; no transition exists at bounded slice size (crossover only).",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1786"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Transitions need infinite slices.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1798",
+   "title": "Finite-size scaling and critical behaviour",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Only two slice sizes (m = 1, 2) are exact; no scaling window; measure/action non-unique. Critical exponents cannot be defined.",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1797",
+    "T1788"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No critical behaviour derived.",
+   "limitation_next": "B6."
+  },
+  {
+   "id": "T1799",
+   "title": "RVM coefficients",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "The covariant chi-RVM identity (S64) is re-used; its coefficients need the action couplings, which are non-unique (T1758, T1761).",
+   "domain_and_assumptions": "flat FLRW minisuperspace (S64)",
+   "dependencies": [
+    "T1758",
+    "T1761"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.radionStability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1802RadionStability",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No RVM prediction.",
+   "limitation_next": "B9."
+  },
+  {
+   "id": "T1800",
+   "title": "Temporal long-range order",
+   "classification": "NO_GO",
+   "statement": "Primitivity of the extended transfer (T1786) gives exponentially decaying slice correlations (xi finite, T1788): no temporal long-range order on the extended ensemble.",
+   "domain_and_assumptions": "all 3-sphere slice classes with <= 5 + m vertices (m = 1, 2); groupoid measure; all cone and flip layers; fugacities inputs",
+   "dependencies": [
+    "T1786",
+    "T1788"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.extendedTransfer65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1786ExtendedTransfer",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No time-crystal order.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1801",
+   "title": "Two-term radion criterion",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "For V = s1 A b^p1 + s2 B b^p2 (A, B > 0): stationary point iff s1 p1 s2 p2 < 0; minimum iff s1 p1 (p1 - p2) > 0 (exact; checked symbolically).",
+   "domain_and_assumptions": "symbolic radion potential",
+   "dependencies": [
+    "T1747"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.radionStability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1802RadionStability",
+   "independent_verification": "tools/session65/verify_session65.py (sympy)",
+   "physical_meaning": "Exact stabilisation criterion.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1802",
+   "title": "Native radion potential runs away",
+   "classification": "NO_GO",
+   "statement": "The native potential has one term c0 b^(-nInt) (S64 rvm-chi-radion-64) and runs away for every nInt = 1..7.",
+   "domain_and_assumptions": "S64 minisuperspace",
+   "dependencies": [
+    "T1801"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.radionStability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1802RadionStability",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No native radion stabilisation.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1803",
+   "title": "No native second term",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No second native term: no internal metric, b2 = 0 on the native ensemble (T1780), no loop data.",
+   "domain_and_assumptions": "native ensemble",
+   "dependencies": [
+    "T1802",
+    "T1780"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.radionStability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1802RadionStability",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Stabilisation needs an extra ingredient.",
+   "limitation_next": "B7."
+  },
+  {
+   "id": "T1804",
+   "title": "Radion verdict",
+   "classification": "NO_GO",
+   "statement": "Radion stability not derivable natively (P1 radion node status 3).",
+   "domain_and_assumptions": "native ensemble",
+   "dependencies": [
+    "T1803"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.radionStability65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1802RadionStability",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Extra dimensions are not stabilised.",
+   "limitation_next": "B7."
+  },
+  {
+   "id": "T1805",
+   "title": "Species test at every base",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The Session 64 one-base commutant test is repeated at all 25 bases of the 40 closed rational hinges.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices) at alpha = 3/4; 40 closed rational hinges, 25 base simplices (Sessions 63-64)",
+   "dependencies": [
+    "T1746"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.speciesGlobal65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1806SpeciesGlobal",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Global, not single-base, audit.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1806",
+   "title": "Commutant structure",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Commutant dimension 2..8; 3 bases have commutant Q[omega_R] with omega_R^2 < 0 (fields); 22 bases have dimension >= 3; omega_R commutes everywhere.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices) at alpha = 3/4; 40 closed rational hinges, 25 base simplices (Sessions 63-64)",
+   "dependencies": [
+    "T1805"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.speciesGlobal65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1806SpeciesGlobal",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Holonomy constraint is base dependent.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1807",
+   "title": "Global species obstruction",
+   "classification": "NO_GO",
+   "statement": "A global holonomy-invariant species idempotent restricts to every base; at the field bases (e.g. omega_R^2 = -9/16 at the base with most hinges) only 0, 1 exist over real fields: no primitive global species projector over a real field.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices) at alpha = 3/4; 40 closed rational hinges, 25 base simplices (Sessions 63-64)",
+   "dependencies": [
+    "T1806"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.speciesGlobal65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1806SpeciesGlobal",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Species separation not native over R.",
+   "limitation_next": "omega_R^2 differs across field bases (flag 0)."
+  },
+  {
+   "id": "T1808",
+   "title": "Species verdict",
+   "classification": "NO_GO",
+   "statement": "P1 species node status 3 (global obstruction).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices) at alpha = 3/4; 40 closed rational hinges, 25 base simplices (Sessions 63-64)",
+   "dependencies": [
+    "T1807"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.speciesGlobal65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1806SpeciesGlobal",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "-",
+   "limitation_next": "Needs a real-structure-compatible lift (B8)."
+  },
+  {
+   "id": "T1809",
+   "title": "P1 derivation graph after Session 65",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "23-node, 36-edge acyclic graph; statuses computed by operations: 6 derived, 2 conditional, 9 numerical/obstruction, 6 blocked; SM node blocked.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices) at alpha = 3/4; 40 closed rational hinges, 25 base simplices (Sessions 63-64)",
+   "dependencies": [
+    "T1758",
+    "T1770",
+    "T1779",
+    "T1804",
+    "T1808"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.p1DerivationGraph65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1812P1Graph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Graph size is not progress.",
+   "limitation_next": "Edges are declared."
+  },
+  {
+   "id": "T1810",
+   "title": "New node: non-stacked ensemble",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Node 21 (non-stacked ensemble) status 0: all configurations closed, Betti-correct and link-certified.",
+   "domain_and_assumptions": "layered configurations with stay, cone, removal and exact 2-3 / 3-2 flip layers (minimal-N32 layer per label pattern), T = 3..5, <= 5 + m vertices",
+   "dependencies": [
+    "T1809",
+    "T1777"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.p1DerivationGraph65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1812P1Graph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "-",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1811",
+   "title": "New node: action/measure selection principle",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Node 22 status 4: no native principle; parents of the action and measure nodes.",
+   "domain_and_assumptions": "/tmp/s65 manuscript texts: CCDR v7.10 (l.36, l.400, l.3493-3519, l.4284-4296); Synthesis v3.9 §1.4 (l.232-239), §5 Layer 0 (l.619-623)",
+   "dependencies": [
+    "T1809",
+    "T1751"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.p1DerivationGraph65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1812P1Graph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "Root blocker of P1.",
+   "limitation_next": "B1/B2."
+  },
+  {
+   "id": "T1812",
+   "title": "Updated nodes 2, 3, 4, 12, 14",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Regge geometry 2 -> derived; native action 3 -> obstruction; measure 4 -> obstruction; radion 12 -> obstruction; species 14 -> obstruction.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 simplices) at alpha = 3/4; 40 closed rational hinges, 25 base simplices (Sessions 63-64)",
+   "dependencies": [
+    "T1809"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.p1DerivationGraph65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1812P1Graph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "-",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1813",
+   "title": "Six-path ledger",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Rows 24-29: declared source-inspection flags per path; statuses from sixPath64: P1 1, P2 2, P3 4, P4 4, P5 0 (window homomorphism), P6 4; P1 imports 0.",
+   "domain_and_assumptions": "six-path ledger",
+   "dependencies": [
+    "T1809"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.p1DerivationGraph65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1812P1Graph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No cross-path transfer.",
+   "limitation_next": "Flags are declared, not derived."
+  },
+  {
+   "id": "T1814",
+   "title": "P2 status",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "P2 CST-DA/O: no native CST action/measure; S65 P1 results not transferred.",
+   "domain_and_assumptions": "path P2",
+   "dependencies": [
+    "T1813"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.p1DerivationGraph65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1812P1Graph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "-",
+   "limitation_next": "B11."
+  },
+  {
+   "id": "T1815",
+   "title": "P3-P6 status",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "P3, P4, P6 BLOCKED; P5 partial (window homomorphism only); nothing transferred.",
+   "domain_and_assumptions": "paths P3-P6",
+   "dependencies": [
+    "T1813"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.p1DerivationGraph65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1812P1Graph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "-",
+   "limitation_next": "B11."
+  },
+  {
+   "id": "T1816",
+   "title": "SM gates",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "SM NOT_DERIVED, 0/36 gates: action, measure, continuum and species blockers precede every gate.",
+   "domain_and_assumptions": "all paths",
+   "dependencies": [
+    "T1809",
+    "T1815"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session65Derivation.java.p1DerivationGraph65",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session65CriticalDerivationTest.java#t1812P1Graph",
+   "independent_verification": "none (exact Java computation only)",
+   "physical_meaning": "No SM claim.",
+   "limitation_next": "B10."
+  },
+  {
+   "id": "T1817",
+   "title": "Required axiom extension for the next cycle",
+   "classification": "OPEN",
+   "statement": "Progress on P1 requires an explicit, stated extension: (i) an action-selection principle, (ii) a measure, (iii) a Wick prescription, (iv) a scale datum. Without it P1 is a conditional CDT-inspired model.",
+   "domain_and_assumptions": "/tmp/s65 manuscript texts: CCDR v7.10 (l.36, l.400, l.3493-3519, l.4284-4296); Synthesis v3.9 §1.4 (l.232-239), §5 Layer 0 (l.619-623)",
+   "dependencies": [
+    "T1758",
+    "T1770",
+    "T1762",
+    "T1795"
+   ],
+   "source_references": "TASK1745_PLUS_BLOCKER_REGISTER.json",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Defines the next session's entry condition.",
+   "limitation_next": "Decision belongs to the author."
+  },
+  {
+   "id": "T1818",
+   "title": "Independent Python verification",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "tools/session65/verify_session65.py recomputes 26 load-bearing facts with s65lib.py (ported from the scratch prototypes) without the Java code: 26/26 pass (second run; first run's single failure was a verifier integer-division bug).",
+   "domain_and_assumptions": "Python 3, Fractions, numpy, mpmath, sympy",
+   "dependencies": [
+    "T1771",
+    "T1765",
+    "T1779"
+   ],
+   "source_references": "tools/session65/verify_session65.py",
+   "test_evidence": "docs/audit/evidence/session65/python_verify.json",
+   "independent_verification": "tools/session65/verify_session65.py",
+   "physical_meaning": "Cross-implementation agreement.",
+   "limitation_next": "Python verifier shares the prototypes' algorithms (not fully independent in design)."
+  },
+  {
+   "id": "T1819",
+   "title": "Records, reports and status files",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Task records, blocker register, falsifications, mathematical results, proof dependencies, gap register, source manifest, verification summary, session report; progress, status, checkpoint, README and six PATH_STATUS files updated.",
+   "domain_and_assumptions": "repository",
+   "dependencies": [
+    "T1818"
+   ],
+   "source_references": "tools/session65/write_records.py; tools/session65/update_status.py",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Audit trail.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1820",
+   "title": "Local commit and delivery",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Local commit on ccdr-derivation-audit (push not possible without credentials); source ZIP and patch delivered; next task T1821.",
+   "domain_and_assumptions": "repository",
+   "dependencies": [
+    "T1819"
+   ],
+   "source_references": "git",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Delivery.",
+   "limitation_next": "Push by the author."
+  }
+ ]
+}

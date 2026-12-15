@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Session65 — 2026-12-15, input 20e4217 (T1745–T1820)
+
+P5 PARTIAL (ledger status 0 for the Session 62 window homomorphism only). Session 65 P1 results (action/measure identifiability, local layers, non-stacked ensemble, extended transfer, species) are NOT transferred to this path. No new map.
+
 ## Session64 — 2026-12-15, input 20d94f5 (T1679–T1744)
 
 P5 PARTIAL. Session 64 P1 results (CDT dynamics, phase diagnostics, RVM, temporal order, species) are NOT transferred to this path. Session 62 window restriction homomorphism re-executed (flag 1); no new map.
