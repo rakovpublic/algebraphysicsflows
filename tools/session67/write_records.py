@@ -1,4 +1,4 @@
-"""Session 67 Parts 1+2: writes task records, blocker register, falsifications, proof dependencies, verification summary,
+"""Session 67 Parts 1-3: writes task records, blocker register, falsifications, proof dependencies, verification summary,
 source manifest and the Session 66 records audit from records_data.py.
 Usage: python3 tools/session67/write_records.py"""
 import collections
@@ -12,25 +12,33 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from records_data import HEAD as HEAD1, R as R1, BLOCKERS as BLOCKERS1, FALS, INPUT as INPUT1, PY  # noqa: E402
-from records_data_p2 import HEAD2 as HEAD, R2, BLOCKER_UPDATES, INPUT2 as INPUT  # noqa: E402
+from records_data_p2 import R2, BLOCKER_UPDATES, INPUT2  # noqa: E402
+from records_data_p3 import HEAD3 as HEAD, R3, BLOCKER_UPDATES3, NEW_BLOCKERS3, FALS3  # noqa: E402
 from task_titles import TITLES as TITLES1  # noqa: E402
 from task_titles_p2 import TITLES as TITLES2  # noqa: E402
+from task_titles_p3 import TITLES as TITLES3  # noqa: E402
 
-R = dict(R1); R.update(R2)
-TITLES = dict(TITLES1); TITLES.update(TITLES2)
-BLOCKERS = [BLOCKER_UPDATES.get(b[0], b) for b in BLOCKERS1]
-HEAD = dict(HEAD, part="1+2", part1_input_head=INPUT1)
+R = dict(R1); R.update(R2); R.update(R3)
+TITLES = dict(TITLES1); TITLES.update(TITLES2); TITLES.update(TITLES3)
+BLOCKERS = [BLOCKER_UPDATES3.get(b[0], BLOCKER_UPDATES.get(b[0], b)) for b in BLOCKERS1] + NEW_BLOCKERS3
+FALS = list(FALS) + FALS3
+INPUT = subprocess.check_output(["git", "-C", os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")), "rev-parse", "2f6b0d82"], text=True).strip()
+HEAD = dict(HEAD, part="1+2+3", input_head=INPUT, part1_input_head=INPUT1, part2_input_head=INPUT2)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 EVR = "docs/audit/evidence/session67/"
 EV = os.path.join(ROOT, EVR)
 OK = {"PROVEN_AND_IMPLEMENTED", "PROVEN_COMPUTER_ASSISTED", "PARTIALLY_PROVEN", "CONDITIONAL", "NUMERICAL",
       "FALSIFIED", "NO_GO", "BLOCKED_WITH_EXACT_REASON", "OPEN"}
-IDS = list(range(2121, 2441)) + list(range(2481, 2501))
+UNKNOWN_OK = {2561}  # Part 3 prompt: T2561 may be recorded as UNKNOWN
+IDS = list(range(2121, 2621))
 BLOCKS = [("A", 2121, 2150, "preflight and Session 66 corrections"), ("B", 2151, 2200, "typed derivation graph and extension register"),
           ("C", 2201, 2250, "measure, positivity and reflection"), ("D", 2251, 2290, "conditional standard-CDT branch"),
           ("E", 2291, 2330, "internal D0, product triple and species polarisation"), ("F", 2331, 2370, "X7a/X7b Majorana and hypercharge ray"),
-          ("G", 2371, 2410, "X8 family index"), ("H", 2411, 2440, "X9 radion"), ("K", 2481, 2500, "independence and minimality of the extensions")]
+          ("G", 2371, 2410, "X8 family index"), ("H", 2411, 2440, "X9 radion"), ("I", 2441, 2460, "Higgs / Yukawa on the product candidate"), ("J", 2461, 2480, "continuum M-1 to M-4 and refinement"),
+          ("K", 2481, 2500, "independence and minimality of the extensions"), ("L", 2501, 2520, "P2 CST-DA/O"),
+          ("M", 2521, 2545, "P3 CFS-DA/O and P6 CFS-Two-Tier"), ("N", 2546, 2575, "P4 CDT-Two-Tier and P5 CST-Two-Tier"),
+          ("O", 2576, 2600, "gates, anomalies and integration"), ("P", 2601, 2620, "records, verification and commit")]
 
 
 def dump(obj, rel):
@@ -73,10 +81,14 @@ def main():
     assert sorted(R) == IDS and sorted(TITLES) == IDS
     graph = json.load(open(os.path.join(ROOT, "docs/audit/TASK2121_PLUS_TYPED_GRAPH.json")))
     node_ids = {n["id"] for n in graph["nodes"]}
+    p3 = json.load(open(os.path.join(EV, "part3_runs.json")))
     tasks = []
     for i in IDS:
         cls, qual, regime, level, st, src, ev, nodes, lim = R[i]
-        assert cls in OK, i
+        for k, v in p3["record_text"].items():
+            st = st.replace("@%s@" % k, v)
+        assert not re.search(r"@[A-Z]+@", st), i
+        assert cls in OK or (cls == "UNKNOWN" and i in UNKNOWN_OK), i
         assert all(n in node_ids for n in nodes), (i, nodes)
         rec = {"id": "T%d" % i, "block": next(b for b, lo, hi, _ in BLOCKS if lo <= i <= hi), "title": title(TITLES[i]),
                "task_text": TITLES[i].rstrip(" -"), "classification": cls, "regime": regime, "level": level, "statement": st,
@@ -94,9 +106,9 @@ def main():
         tasks.append(rec)
     counts = dict(collections.Counter(x["classification"] for x in tasks))
     bc = {b: dict(collections.Counter(x["classification"] for x in tasks if x["block"] == b)) for b, *_ in BLOCKS}
-    dump(dict(HEAD, theme="Session 67 Parts 1+2: A-C, E (Part 1); D standard-CDT branch, F Majorana/hypercharge, G family index, H radion, K extension independence (Part 2)",
-              scope_note="Parts 1 and 2 of 3. T2121-T2440 and T2481-T2500 are recorded here (340 tasks); Part 3 (Blocks I, J, L, M, N, O, P: T2441-T2480, T2501-T2620) is not done; Session 67 is not complete.",
-              catalogue="4062 -> 4070 (Part 1) -> 4077 (Part 2) operations, 143 builders", block_counts=bc, status_counts=counts, tasks=tasks),
+    dump(dict(HEAD, theme="Session 67 complete (Parts 1-3): A-C, E (Part 1); D, F, G, H, K (Part 2); I Higgs/Yukawa, J continuum M-1..M-4, L P2, M P3/P6, N P4/P5, O integration, P records (Part 3)",
+              scope_note="All three parts: T2121-T2620 (500 tasks), each exactly once. T2561 is recorded as UNKNOWN (allowed by the Part 3 prompt).",
+              catalogue="4062 -> 4070 (Part 1) -> 4077 (Part 2) -> 4082 (Part 3) operations, 143 builders", block_counts=bc, status_counts=counts, tasks=tasks),
          "TASK2121_PLUS_TASK_RECORDS.json")
     dump(dict(HEAD, blockers=[dict(zip(["id", "previous", "title", "status", "exact_reason", "missing"], b)) for b in BLOCKERS]),
          "TASK2121_PLUS_BLOCKER_REGISTER.json")
@@ -136,9 +148,10 @@ def main():
                 records_audit_s66={"records_analysis": aud["records_analysis"]["count"], "pca_keyword": aud["pca_keyword_audit"]["counts"]},
                 catalogue={"before": "4062 / 143", "after": "4070 / 143"})
     p2 = json.load(open(os.path.join(EV, "part2_runs.json")))
-    p2["python"] = dict(p2["python"], result="PASS" if py.get("passed") == py.get("total") else "FAIL", checks="%s/%s" % (py.get("passed"), py.get("total")))
-    p2["registration_audit"] = "%s (%s)" % (EVR + "registration_audit.json", reg["count"])
-    summ = dict(HEAD, part2=p2, part1=part1)
+    p3r = {k: v for k, v in p3.items() if k != "record_text"}
+    p3r["python"] = dict(p3r["python"], result="PASS" if py.get("passed") == py.get("total") else "FAIL", checks="%s/%s" % (py.get("passed"), py.get("total")), seconds=py.get("seconds"))
+    p3r["registration_audit"] = "%s (%s)" % (EVR + "registration_audit.json", reg["count"])
+    summ = dict(HEAD, part3=p3r, part2=p2, part1=part1)
     dump(summ, "TASK2121_PLUS_VERIFICATION_SUMMARY.json")
     files = subprocess.check_output(["git", "-C", ROOT, "status", "--porcelain", "-uall"], text=True).splitlines()
     man = {"input_head": INPUT, "files": {}}

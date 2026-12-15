@@ -1,17 +1,18 @@
 {
  "session": 67,
- "part": "1+2",
+ "part": "1+2+3",
  "date": "2026-12-15",
- "input_head": "2431ab757d3468b54244f6b58f4d4202514068db",
- "input_note": "user push of the Part 1 commit 45fe8ad (same tree plus a re-added pax_global_header)",
+ "input_note": "user push of the Part 2 commit 1a97b50 (same tree plus a re-added pax_global_header, 6th recurrence)",
  "branch": "ccdr-derivation-audit",
  "SM": "NOT_DERIVED",
  "gates_passed": "0/36",
  "author_approved": false,
  "paths": "P1-P6 independent; nothing transferred between paths without an explicit MAP node",
  "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
- "next_part": "Part 3: Blocks I, J, L, M, N, O, P (T2441-T2480, T2501-T2620); next task T2621 after Part 3 is assigned",
+ "next_task": "T2621",
+ "input_head": "2f6b0d825cd7c4967a92319ba3ddff5e6f3c26bd",
  "part1_input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
+ "part2_input_head": "2431ab757d3468b54244f6b58f4d4202514068db",
  "falsifications": [
   {
    "id": "F67-1",
@@ -40,6 +41,13 @@
    "finding": "{D0,Gamma_int} = 0 and [D0,Gamma_int] != 0; the phrase Comm(colour, J, Gamma, D0) in the S57 Javadoc denotes a commutant of four operators.",
    "consequence": "product grading holds; no grading obstruction",
    "evidence": "product-triple-67; verify_session67 E1, E2"
+  },
+  {
+   "id": "F67-4",
+   "target": "Session 64 Higgs count '16 directions, orbit 3: 3 Goldstone and 13 physical'",
+   "finding": "The exact Hessian at D0 has signature (8, 0, 8): 3 Goldstone, 5 non-gauge massless at quadratic order, 8 massive with one common mass. dim Y - orbit counts directions, not physical masses.",
+   "consequence": "Higgs spectrum corrected; P1.L4.mass_spectrum NO_GO_SCOPED",
+   "evidence": "higgs-product-67 row 7; verify_session67 I3"
   }
  ]
 }

@@ -16,8 +16,9 @@ import java.util.List;
 import static org.junit.Assert.*;
 
 /**
- * Session 67 Part 1 (T2121-T2250, T2291-T2330) and Part 2 (T2251-T2290, T2331-T2440, T2481-T2500): the single focused test of the session. Part 2
- * extended the typed graph by 12 nodes (158 -> 170); the Part-1 graph expectations below were updated accordingly (graph extension, not a defect). Every Session-67 operation is called through its registered typed flow in
+ * Session 67 Part 1 (T2121-T2250, T2291-T2330), Part 2 (T2251-T2290, T2331-T2440, T2481-T2500) and Part 3 (T2441-T2480, T2501-T2620): the single focused test of the session. Part 2
+ * extended the typed graph by 12 nodes (158 -> 170) and Part 3 (T2441-T2480, T2501-T2620) by 21 nodes (170 -> 191); the graph expectations below were updated accordingly
+ * (graph extension, not a defect). Every Session-67 operation is called through its registered typed flow in
  * {@link DAOModuleFlow}. Exact expectations are theorems stated in the operation Javadoc or values recomputed independently by tools/session67/verify_session67.py
  * (M1/M0/G1/G4 inertia via the Session-66 verifier construction, characteristic polynomials and brackets, path-stacked automorphisms, local layer polynomials,
  * extended transfer windows, typed-graph propagation). NUMERICAL entries are doubles rounded to 1e-6 and are only range-checked. The test also writes the native
@@ -109,17 +110,17 @@ public class Session67CriticalDerivationTest {
 
     /** T2151-T2200: typed graph counts, invariants, rule probes, gate matrix, repair set / cuts; extension register load-bearing, synergy, minimal scenarios; S66 regression. */
     @Test public void t2151TypedGraph(){
-        RationalMatrix a=show("typed-graph [0,0]",get(DAOModuleFlow.typedGraph67(M,q(i(0),i(0))))); row(a,0,170,222,15,28,11,0,1,36); row(a,1,31,40,3,0,10,4,44,38); row(a,2,0,0,0,0,31,0);
-        RationalMatrix b=show("typed-graph [0,2047]",get(DAOModuleFlow.typedGraph67(M,q(i(0),i(2047))))); row(b,2,0,8,8,0,60,2047);
+        RationalMatrix a=show("typed-graph [0,0]",get(DAOModuleFlow.typedGraph67(M,q(i(0),i(0))))); row(a,0,191,245,18,28,11,0,1,36); row(a,1,36,41,5,0,20,7,43,39); row(a,2,0,0,0,0,36,0);
+        RationalMatrix b=show("typed-graph [0,2047]",get(DAOModuleFlow.typedGraph67(M,q(i(0),i(2047))))); row(b,2,0,8,8,0,66,2047);
         RationalMatrix c=show("typed-graph [2,0]",get(DAOModuleFlow.typedGraph67(M,q(i(2),i(0))))); row(c,0,1,1,1,1,6,6,6,0); for(int p=1;p<6;p++) row(c,p,p+1,6,1,6,6,6,6,0);
         RationalMatrix c2=get(DAOModuleFlow.typedGraph67(M,q(i(2),i(2047)))); row(c2,0,1,null,null,null,null,null,null,3); for(int p=1;p<6;p++) row(c2,p,null,null,null,null,null,null,null,1);
         RationalMatrix pr=show("typed-graph [3,0]",get(DAOModuleFlow.typedGraph67(M,q(i(3),i(0))))); row(pr,0,6,1,2,0,1,1,6,1);
-        RationalMatrix ct=show("typed-graph [4,0]",get(DAOModuleFlow.typedGraph67(M,q(i(4),i(0))))); row(ct,0,5,25,26,24,57,1,34,25);
-        RationalMatrix nodes=get(DAOModuleFlow.typedGraph67(M,q(i(1),i(0)))); assertEquals(170,nodes.rows());
-        RationalMatrix e0=show("extension-register [0]",get(DAOModuleFlow.extensionRegister67(M,q(i(0))))); int[] ch={0,0,3,1,1,1,1,1,0,1,1}; for(int k=0;k<11;k++) row(e0,k,k,ch[k],0,0,0,0);
+        RationalMatrix ct=show("typed-graph [4,0]",get(DAOModuleFlow.typedGraph67(M,q(i(4),i(0))))); row(ct,0,6,25,26,24,57,1,36,25);
+        RationalMatrix nodes=get(DAOModuleFlow.typedGraph67(M,q(i(1),i(0)))); assertEquals(191,nodes.rows());
+        RationalMatrix e0=show("extension-register [0]",get(DAOModuleFlow.extensionRegister67(M,q(i(0))))); int[] ch={0,0,3,1,1,1,2,1,0,1,1}; for(int k=0;k<11;k++) row(e0,k,k,ch[k],0,0,0,0);
         RationalMatrix e1=show("extension-register [1]",get(DAOModuleFlow.extensionRegister67(M,q(i(1))))); row(e1,0,0,1); row(e1,7,null,null,null,null,null,null,null,null,13); int nz=0; for(int x=0;x<11;x++) for(int y=0;y<11;y++) if(e1.get(x,y).signum()!=0) nz++; assertEquals(4,nz);
         RationalMatrix e2=show("extension-register [2]",get(DAOModuleFlow.extensionRegister67(M,q(i(2))))); row(e2,0,1,1,4,480,1,1); row(e2,1,1,2,2,384,1,1); row(e2,2,1,3,5,992,1,1); row(e2,3,1,4,-1,-1,0,6);
-        RationalMatrix e3=show("extension-register [3]",get(DAOModuleFlow.extensionRegister67(M,q(i(3))))); row(e3,0,99,0,8,8,29);
+        RationalMatrix e3=show("extension-register [3]",get(DAOModuleFlow.extensionRegister67(M,q(i(3))))); row(e3,0,114,0,8,8,30);
         RationalMatrix s66=show("six-path-graph-66 regression [5,3/4]",get(DAOModuleFlow.sixPathGraph66(M,q(i(5),r(3,4))))); row(s66,35,35,9,3,2,14,7);
         rejects(()->get(DAOModuleFlow.typedGraph67(M,q(i(5),i(0))))); rejects(()->get(DAOModuleFlow.extensionRegister67(M,q(i(4)))));
     }
@@ -198,6 +199,64 @@ public class Session67CriticalDerivationTest {
         RationalMatrix c=show("extension-independence [2]",get(DAOModuleFlow.extensionIndependence67(M,q(i(2))))); row(c,0,20,2,0,33,4,788,992,0);
         RationalMatrix e=show("extension-independence [3]",get(DAOModuleFlow.extensionIndependence67(M,q(i(3))))); row(e,0,1,1,null,1); near(e.get(0,2),1.05935,1e-4);
         rejects(()->get(DAOModuleFlow.extensionIndependence67(M,q(i(4)))));
+    }
+
+    // ============================================================================================ Session 67 Part 3
+    /** T2441-T2460: product one-form identity, Y = 4 complex weak doublets (End_g(Y) = M_4(C)), B-L trivial, bounded-below potential with degenerate minima, Hessian (8, 0, 8),
+     *  invariant ring 16 / 136, universal native Yukawa, Level-B trace ratio 1/32. Writes the Higgs module matrices for the independent verifier. */
+    @Test public void t2441HiggsYukawa() throws Exception {
+        RationalMatrix a=show("higgs-product [5,3/4]",get(DAOModuleFlow.higgsProduct67(M,q(i(5),r(3,4)))));
+        row(a,0,16,1,1,0,0,1,32,2); row(a,1,2,-25,1,-25,1,16,0,4); row(a,2,1,-12,1,1,-12,r(4,3),9,6); row(a,3,1,32,32,r(1,32),1,8,3,1);
+        row(a,4,16,136,1,135,15,1,0,0); row(a,5,16,0,32,4,1,1,0,0); row(a,6,r(1,32),r(1,32),r(1,32),1,13,3,1,0); row(a,7,8,0,8,1,5,1,1,1);
+        rejects(()->get(DAOModuleFlow.higgsProduct67(M,q(i(5)))));
+        Session57P1Derivation.Data d=Session60P1Derivation.data(i(5),r(3,4));
+        List<RationalMatrix> Y=Session58P1Integration.operatorSpace(d,Session60P1Derivation.L(d.col,d.J),java.util.Collections.singletonList(d.G),true,null);
+        List<RationalMatrix> g=Session58P1Integration.gaugeGenerators(d,0);
+        StringBuilder js=new StringBuilder("{\n \"source\": \"Session57P1Derivation.data(face=5, alpha=3/4): Higgs module Y, gauge generators (colour 8, weak 3, T3R, B-L), D0, h; written by Session67CriticalDerivationTest (Part 3)\",\n");
+        js.append(" \"D0\": ").append(json(d.D)).append(",\n \"h\": ").append(json(d.h)).append(",\n \"ncol\": ").append(d.col.size()).append(",\n \"nweak\": ").append(d.W.size()).append(",\n \"Y\": [");
+        for(int k=0;k<Y.size();k++) js.append(k>0?",":"").append(json(Y.get(k))); js.append("],\n \"g\": ["); for(int k=0;k<g.size();k++) js.append(k>0?",":"").append(json(g.get(k))); js.append("]\n}\n");
+        write("part3_higgs_module.json",js.toString());
+    }
+
+    /** T2461-T2480: Kuhn T^3 FEM (exact symbols at L = 3, 4, 6; order 2; Richardson), heat-kernel window diagnostics, equilateral stacked S^3 (boundary of the 4-simplex exact values). */
+    @Test public void t2461FemRefinement(){
+        RationalMatrix a4=show("fem-refinement [0,4]",get(DAOModuleFlow.femRefinement67(M,q(i(0),i(4))))); row(a4,0,4,64,1,48,32); row(a4,1,null,null,null,null,null,null,1,1);
+        RationalMatrix a3=get(DAOModuleFlow.femRefinement67(M,q(i(0),i(3)))); row(a3,0,3,27,1,54,27); RationalMatrix a6=get(DAOModuleFlow.femRefinement67(M,q(i(0),i(6)))); row(a6,0,6,216,1,r(216,5),36);
+        RationalMatrix a=show("fem-refinement [0,32]",get(DAOModuleFlow.femRefinement67(M,q(i(0),i(32))))); row(a,0,32,32768,0); near(a.get(0,3),39.6054,1e-3); near(a.get(0,5),39.4784176,1e-6);
+        row(a,1,null,null,null,null,null,null,1,1); near(a.get(1,3),2.0,0.01); near(a.get(1,4),39.4784176,1e-4); near(a.get(1,5),2.56e-7,1e-8); near(a.get(2,1),0.91,0.01); near(a.get(2,3),2.92,0.02); near(a.get(2,4),0.95,0.01); row(a,2,null,null,null,null,null,null,null,0);
+        RationalMatrix s0=show("fem-refinement [1,0]",get(DAOModuleFlow.femRefinement67(M,q(i(1),i(0))))); row(s0,0,0,5,5); near(s0.get(0,3),30,1e-9); near(s0.get(0,4),7.5,1e-9); near(s0.get(0,5),5,1e-9); row(s0,1,5,null,null,1);
+        near(s0.get(0,7),21.91161636,1e-6);
+        RationalMatrix s30=show("fem-refinement [1,30]",get(DAOModuleFlow.femRefinement67(M,q(i(1),i(30))))); row(s30,0,30,35,95); near(s30.get(0,6),7.29295,1e-4);
+        rejects(()->get(DAOModuleFlow.femRefinement67(M,q(i(2),i(4))))); rejects(()->get(DAOModuleFlow.femRefinement67(M,q(i(0),i(1)))));
+    }
+
+    /** T2501-T2520: BD sample (2D, 4D; N = 1600) with bulk/boundary split and the T2146 protocol, order dimensions, exact symmetry/spectral data, exact measure comparison n <= 5. */
+    @Test public void t2501CstOrder(){
+        RationalMatrix a=show("cst-order [0,1600,2,200]",get(DAOModuleFlow.cstOrder67(M,q(i(0),i(1600),i(2),i(200))))); near(a.get(1,0),2.0,0.02); near(a.get(1,4),0.5,0.005); row(a,2,null,1);
+        RationalMatrix b=show("cst-order [0,1600,4,200]",get(DAOModuleFlow.cstOrder67(M,q(i(0),i(1600),i(4),i(200))))); near(b.get(1,0),4.0,0.05); near(b.get(1,4),0.1,0.003); row(b,2,null,1);
+        RationalMatrix c=show("cst-order [1,12,2,3]",get(DAOModuleFlow.cstOrder67(M,q(i(1),i(12),i(2),i(3))))); row(c,0,12,2,0,1,10,8,4,1); row(c,1,1,1,29);
+        RationalMatrix p3=get(DAOModuleFlow.cstOrder67(M,q(i(2),i(3),i(2),i(0)))); row(p3,0,3,19,r(12,19),r(78,127),r(21,19),r(-51,127),1);
+        RationalMatrix p4=get(DAOModuleFlow.cstOrder67(M,q(i(2),i(4),i(2),i(0)))); row(p4,0,4,219,r(44,73),r(4219,5581),r(100,73),r(-27752,5581),1);
+        RationalMatrix p5=show("cst-order [2,5,2,0]",get(DAOModuleFlow.cstOrder67(M,q(i(2),i(5),i(2),i(0))))); row(p5,0,5,4231,r(2448,4231),r(477383532,633153743),r(6435,4231),r(-6292587645L,633153743),1);
+        rejects(()->get(DAOModuleFlow.cstOrder67(M,q(i(0),i(100),i(3),i(4))))); rejects(()->get(DAOModuleFlow.cstOrder67(M,q(i(1),i(20),i(2),i(1)))));
+    }
+
+    /** T2521-T2545: spin-dimension-2 bound attained iff N <= 6, witnesses N = 7..9, exact isoclinic certificate, octonionic fibre (commutant R, definite form), P6 fold counts 512 / 128. */
+    @Test public void t2521CfsSpin2(){
+        Rational[] lb={i(8),i(6),r(16,3),i(5),r(24,5),r(14,3),r(32,7),r(9,2)}; Rational[] wit={null,null,null,null,null,r(176,35),i(5),r(400,81)};
+        for(int N=2;N<=9;N++) { RationalMatrix a=get(DAOModuleFlow.cfsSpin267(M,q(i(0),i(N)))); boolean re=N<=6; row(a,0,N,lb[N-2],N-1,re?1:0,re?lb[N-2]:Rational.ZERO,re?1:0,r(N-2,2L*(N-1)),re?lb[N-2]:wit[N-2]);
+            if(N==6) { show("cfs-spin2 [0,6]",a); row(a,1,3,3,r(9,25),r(3,4),r(67,100),1,1,0); } }
+        RationalMatrix o=show("cfs-spin2 [1,0]",get(DAOModuleFlow.cfsSpin267(M,q(i(1),i(0))))); row(o,0,1,0,1,0,1,8,-1,2);
+        RationalMatrix f=show("cfs-spin2 [2,0]",get(DAOModuleFlow.cfsSpin267(M,q(i(2),i(0))))); row(f,0,64,64,16,512,8,8,128,1);
+        rejects(()->get(DAOModuleFlow.cfsSpin267(M,q(i(0),i(1))))); rejects(()->get(DAOModuleFlow.cfsSpin267(M,q(i(3),i(2)))));
+    }
+
+    /** T2546-T2575: O as alternative bimodule (168 non-zero associators, identities hold), commuting right action C (x) H only, vector-like colour halves, Z2 automorphism, P5 diamonds. */
+    @Test public void t2546TwoTierModule(){
+        int[][] dia={{1,4,9,5},{2,9,36,27},{3,16,100,84}};
+        for(int r=1;r<=3;r++) { RationalMatrix a=show("two-tier-module ["+r+"]",get(DAOModuleFlow.twoTierModule67(M,q(i(r)))));
+            row(a,0,168,0,0,1,42,1,8,1); row(a,1,14,8,1,32,32,8,8,1); row(a,2,16,2,16,1,1,1,1,0); row(a,3,8,1,1,0,32,32,0,0); row(a,4,dia[r-1][0],dia[r-1][1],dia[r-1][2],dia[r-1][3],2,2,1,1); }
+        rejects(()->get(DAOModuleFlow.twoTierModule67(M,q(i(4)))));
     }
 
     static String json(RationalMatrix m){ StringBuilder b=new StringBuilder("["); for(int x=0;x<m.rows();x++) { b.append(x>0?",":"").append('['); for(int y=0;y<m.columns();y++) b.append(y>0?",":"").append('"').append(m.get(x,y)).append('"'); b.append(']'); } return b.append(']').toString(); }

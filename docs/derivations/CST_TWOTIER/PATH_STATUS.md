@@ -4,12 +4,13 @@
 
 ## Session67 Part 1 — typed graph status (T2121–T2250, T2291–T2330; input 2044a3f)
 
-Status counts on this path: DERIVED 2, CONDITIONAL 2, BLOCKED 7, OPEN 6. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
+Status counts on this path: DERIVED 3, CONDITIONAL 2, BLOCKED 7, OPEN 7. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
 
 | Layer | Node | Status | Conditional on | Regime | Evidence | Scope |
 |---|---|---|---|---|---|---|
-| L0 | `P5.L0.two_tier_cst` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | finite/algebraic root |
+| L0 | `P5.L0.two_tier_cst` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | finite/algebraic root; P5 ledger rests on a single finite window homomorphism (S45) - corrected scope (T2559) |
 | L0 | `P5.CONT.dynamics` | OPEN | - | CONTINUUM | NONE | continuum dynamics of P5 |
+| L1 | `P5.L1.diamond_reflection` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | Aut(D_r) = Z2 (r = 1..3), unique Z2 -> Z2 reflection-to-Dixon group map |
 | L2 | `P5.L2.product` | OPEN | - | FINITE_EXACT | NONE | product spectral triple on P5 |
 | L4 | `P5.L4.higgs` | OPEN | - | FINITE_EXACT | NONE | one Higgs doublet |
 | L5 | `P5.L5.families` | OPEN | - | FINITE_EXACT | NONE | three families |
@@ -18,6 +19,7 @@ Status counts on this path: DERIVED 2, CONDITIONAL 2, BLOCKED 7, OPEN 6. SM NOT_
 | MAP | `P5.MAP.internal` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | identity map of the finite internal algebra (regulator-independent) |
 | MAP | `P5.MAP.gauge` | CONDITIONAL | X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | gauge content transferred with the internal algebra |
 | MAP | `P5.MAP.chirality` | OPEN | - | FINITE_EXACT | NONE | no theorem transferring chirality/species to this regulator |
+| MAP | `P5.MAP.module` | OPEN | - | FINITE_EXACT | NONE | diamond incidence modules -> Two-Tier module maps beyond degree 2 not constructed |
 | GATE | `P5.N1` | BLOCKED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | chiral fermion carrier |
 | GATE | `P5.N2` | CONDITIONAL | X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | gauge group, global form, hypercharge |
 | GATE | `P5.N3` | BLOCKED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | three families |

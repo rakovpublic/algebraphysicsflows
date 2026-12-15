@@ -4,12 +4,14 @@
 
 ## Session67 Part 1 — typed graph status (T2121–T2250, T2291–T2330; input 2044a3f)
 
-Status counts on this path: DERIVED 2, CONDITIONAL 2, BLOCKED 7, OPEN 6. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
+Status counts on this path: DERIVED 2, CONDITIONAL 2, NO_GO_SCOPED 1, UNDERDETERMINED 1, BLOCKED 7, OPEN 6. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
 
 | Layer | Node | Status | Conditional on | Regime | Evidence | Scope |
 |---|---|---|---|---|---|---|
 | L0 | `P6.L0.two_tier_cfs` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | finite/algebraic root |
 | L0 | `P6.CONT.dynamics` | OPEN | - | CONTINUUM | NONE | continuum dynamics of P6 |
+| L1 | `P6.L1.fold_spin2` | UNDERDETERMINED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | fold intertwiner not unique: Hom(E+, E-) = 512 (spin 1), 128 (spin 2, M_4(Q(i)) multiplicity 8) |
+| L1 | `P6.L1.boundary_state` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | CFS functionals constant on unitary orbits: no native non-invariant boundary state selects the fold |
 | L2 | `P6.L2.product` | OPEN | - | FINITE_EXACT | NONE | product spectral triple on P6 |
 | L4 | `P6.L4.higgs` | OPEN | - | FINITE_EXACT | NONE | one Higgs doublet |
 | L5 | `P6.L5.families` | OPEN | - | FINITE_EXACT | NONE | three families |

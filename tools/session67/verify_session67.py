@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Session 67 Parts 1+2 independent verifier (Part 1: T2121-T2250, T2291-T2330; Part 2: T2251-T2290, T2331-T2440, T2481-T2500).
+"""Session 67 Parts 1-3 independent verifier (Part 1: T2121-T2250, T2291-T2330; Part 2: T2251-T2290, T2331-T2440, T2481-T2500; Part 3: T2441-T2480, T2501-T2620).
 
 Pure Python (fractions, sympy, numpy) over the Session-65/66 Python ports (tools/session65/s65lib.py, tools/session66/s66lib.py). It never calls Java and never
 reads a Java *conclusion*. Two inputs are Java-written *data* files: the native Session-57 internal factor matrices and the Session-66 field-base Clifford
@@ -409,18 +409,18 @@ def prop(nodes):
 st, rounds = prop(nodes)
 agree = all(st[k][0] == nodes[k]["status"] and sorted(st[k][1]) == nodes[k]["conditional_on"] for k in nodes)
 cnt = Counter(v[0] for v in st.values())
-want_c = {"DERIVED": 31, "CONDITIONAL": 40, "NUMERICAL": 3, "NO_GO_SCOPED": 10, "UNDERDETERMINED": 4, "BLOCKED": 44, "OPEN": 38}
-check("B1 typed graph: independent fixpoint propagation of the section-0.8 AND/OR rules from the exported JSON reproduces every status and CONDITIONAL_ON set", agree and len(st) == 170, {"rounds": rounds})
-check("B2 typed graph: 170 nodes, 222 edges, 0 violations; counts DERIVED 31 / CONDITIONAL 40 / NUMERICAL 3 / FALSIFIED 0 / NO_GO 10 / UNDERDETERMINED 4 / BLOCKED 44 / OPEN 38",
-      dict(cnt) == want_c and TG["n_edges"] == 222 and TG["violations"] == [], dict(cnt))
+want_c = {"DERIVED": 36, "CONDITIONAL": 41, "NUMERICAL": 5, "NO_GO_SCOPED": 20, "UNDERDETERMINED": 7, "BLOCKED": 43, "OPEN": 39}
+check("B1 typed graph: independent fixpoint propagation of the section-0.8 AND/OR rules from the exported JSON reproduces every status and CONDITIONAL_ON set", agree and len(st) == 191, {"rounds": rounds})
+check("B2 typed graph (after Part 3): 191 nodes, 245 edges, 0 violations; counts DERIVED 36 / CONDITIONAL 41 / NUMERICAL 5 / FALSIFIED 0 / NO_GO 20 / UNDERDETERMINED 7 / BLOCKED 43 / OPEN 39",
+      dict(cnt) == want_c and TG["n_edges"] == 245 and TG["violations"] == [], dict(cnt))
 gates = {k: v for k, v in nodes.items() if v["kind"] == "GATE"}
 okG = len(gates) == 36 and all(v["status"] != "DERIVED" for v in gates.values()) and sum(1 for v in gates.values() if v["sat_with_all_extensions"]) == 8 \
     and all(v["status"] != "DERIVED" for v in nodes.values() if v["kind"] == "SINK")
 check("B3 36 gates: none DERIVED (SM NOT_DERIVED); 8 Level-A gates hold only counterfactually with all extensions; no sink holds", okG)
-okX = TG["pairwise_synergy"] == {"X.X1a+X.X1b": 1, "X.X7a+X.X7b": 13} and [len(TG["load_bearing_single"][e]) for e in TG["extensions"]] == [0, 0, 3, 1, 1, 1, 1, 1, 0, 1, 1] \
-    and TG["P1_minimum_repair_set_all_extensions"] == ["P1.CONT.M1_continuum_limit", "P1.CONT.M2_positivity_all_sizes", "P1.L0.critical_point", "P1.L4.ewsb", "P1.L4.one_higgs_doublet"] \
-    and len(TG["P1_single_node_cuts"]) == 34 and TG["author_approved"] is False and TG["SM"] == "NOT_DERIVED"
-check("B4 extension register: single-extension changes [0,0,3,1,1,1,1,1,0,1,1], synergy X1a+X1b = 1, X7a+X7b = 13; P1 repair set of 5; 34 single-node cuts; author_approved false", okX)
+okX = TG["pairwise_synergy"] == {"X.X1a+X.X1b": 1, "X.X7a+X.X7b": 13} and [len(TG["load_bearing_single"][e]) for e in TG["extensions"]] == [0, 0, 3, 1, 1, 1, 2, 1, 0, 1, 1] \
+    and TG["P1_minimum_repair_set_all_extensions"] == ["P1.CONT.M1_continuum_limit", "P1.CONT.M2_positivity_all_sizes", "P1.L0.critical_point", "P1.L4.ewsb", "P1.L4.mass_spectrum", "P1.L4.one_higgs_doublet"] \
+    and len(TG["P1_single_node_cuts"]) == 36 and TG["author_approved"] is False and TG["SM"] == "NOT_DERIVED"
+check("B4 extension register: single-extension changes [0,0,3,1,1,1,2,1,0,1,1], synergy X1a+X1b = 1, X7a+X7b = 13; P1 repair set of 6; 36 single-node cuts; author_approved false", okX)
 # continuum rule probe: a FINITE_EXACT dependency listed in continuum_required never satisfies it
 # continuum rule probe on a copy: make P1.CONT.M1_continuum_limit a PROVED FINITE_EXACT leaf; P1.L0.dynamics_root (which lists it in continuum_required) must stay BLOCKED
 import copy  # noqa: E402
@@ -597,6 +597,286 @@ okK = len(indep) == 20 and len(implied) == 2 and len(unknown) == 33 and set(best
 check("K1 extension independence: 20 independent, 2 implied (X1b => X1a, X7b => X7a), 33 unknown; largest proved pairwise-independent set {X2, X4, X7b, X8} (size 4, brute force); witnesses recomputed: "
       "M0 vs M1 <N0> differ, S^2 flux without minimum, Casimir minimum without flux, sigma = 0 / sigma != 0 (weighted)", okK, {"best": best, "M0_N0": str(bm0), "M1_N0": str(bm1)})
 
+
+# ====================================================================================== Session 67 Part 3 (Blocks I, J, L, M, N)
+# I: Higgs module (Java-written matrices used as data; every identity re-derived here in numpy)
+hm = json.loads((EV / "part3_higgs_module.json").read_text())
+fm = lambda a: np.array([[float(F(e)) for e in r] for r in a])
+D0n, hn = fm(hm["D0"]), fm(hm["h"]); Yn = [fm(y) for y in hm["Y"]]; gn = [fm(x) for x in hm["g"]]; nI = D0n.shape[0]; dY = len(Yn); nc, nw = hm["ncol"], hm["nweak"]
+YB = np.array([y.reshape(-1) for y in Yn]).T
+def coords(Mx):
+    c, *_ = np.linalg.lstsq(YB, Mx.reshape(-1), rcond=None); return c, np.linalg.norm(YB @ c - Mx.reshape(-1))
+acts, res = [], 0.0
+for X in gn:
+    A = np.zeros((dY, dY))
+    for j, y in enumerate(Yn):
+        c, r_ = coords(X @ y - y @ X); A[:, j] = c; res = max(res, r_)
+    acts.append(A)
+sa = max(np.abs(hn @ y - y.T @ hn).max() for y in Yn)
+colz = max(np.abs(a).max() for a in acts[:nc]); CwH = sum(w @ w for w in gn[nc:nc + nw]); CwY = sum(a @ a for a in acts[nc:nc + nw])
+eH = np.round(np.linalg.eigvals(CwH).real, 8); cH = min(e for e in eH if abs(e) > 1e-8); eY = np.linalg.eigvals(CwY).real
+BLz = np.abs(acts[nc + nw + 1]).max(); T3Y = np.linalg.eigvals(acts[nc + nw] @ acts[nc + nw]).real; YpH = gn[nc + nw] + gn[nc + nw + 1]
+eYp = np.abs(np.linalg.eigvals(YpH @ YpH).real); yH = min(e for e in eYp if e > 1e-8)
+def nulldim(Mx, tol=1e-8):
+    sv = np.linalg.svd(Mx, compute_uv=False); return Mx.shape[1] - int((sv > tol * max(1.0, sv[0])).sum())
+I_ = np.eye(dY); endY = nulldim(np.vstack([np.kron(a, I_) - np.kron(I_, a.T) for a in acts]))
+symE = []
+for a in acts:
+    symE.append(np.kron(a.T, I_) + np.kron(I_, a.T))
+Psym = []
+for i_ in range(dY):
+    for j_ in range(i_ + 1, dY):
+        r_ = np.zeros(dY * dY); r_[i_ * dY + j_] = 1; r_[j_ * dY + i_] = -1; Psym.append(r_)
+q2 = nulldim(np.vstack(symE + [np.array(Psym)]))
+okI1 = res < 1e-9 and sa < 1e-12 and colz < 1e-12 and np.allclose(eY, cH) and BLz < 1e-12 and np.allclose(T3Y, -12) and abs(yH - 4 / 3) < 1e-9 and abs(12 / yH - 9) < 1e-9 and endY == 32 and q2 == 16
+check("I1 Higgs module (numpy on the exported Y, g): g preserves Y, colour acts trivially, ad-Casimir of the weak algebra = carrier doublet value on all 16 directions (4 complex doublets), "
+      "B-L trivial, ad(T3R)^2 = -12 on Y, min|Y+^2|_H = 4/3 (charge-squared ratio 9), dim End_g(Y) = 32, 16 invariant quadratic forms", okI1, {"cH": cH, "T3R2": float(T3Y[0]), "End": endY, "quadratics": q2})
+# quartic invariants: common kernel of the induced derivations on Sym^4(Y*) (monomial basis), via the positive operator sum rho^T rho
+mons = [m for m in itertools.combinations_with_replacement(range(dY), 4)]; mid = {m: k for k, m in enumerate(mons)}
+Ssum = np.zeros((len(mons), len(mons)))
+for a in acts:
+    if np.abs(a).max() < 1e-12: continue
+    R_ = np.zeros((len(mons), len(mons)))
+    for k, m in enumerate(mons):
+        for pos in range(4):
+            i_ = m[pos]; rest = m[:pos] + m[pos + 1:]
+            for j_ in range(dY):
+                if a[j_, i_] != 0: R_[mid[tuple(sorted(rest + (j_,)))], k] += a[j_, i_]
+    Ssum += R_.T @ R_
+ev4 = np.linalg.eigvalsh(Ssum); q4 = int((ev4 < 1e-7 * ev4.max()).sum())
+check("I2 quartic invariants on Y: dim ker of the Lie derivative on Sym^4 (3876 monomials) = 136 (= Sym^2 of the 16 Hermitian quadratics; spectral action fixes 1, 135 undetermined)", q4 == 136, {"q4": q4})
+D2n = D0n @ D0n; t2n, t4n = np.trace(D2n), np.trace(D2n @ D2n)
+tan = dY - np.linalg.matrix_rank(np.array([(y @ D0n + D0n @ y).reshape(-1) for y in Yn]).T, tol=1e-8)
+orb = np.linalg.matrix_rank(np.array([(X @ D0n - D0n @ X).reshape(-1) for X in gn]).T, tol=1e-8)
+sx = [y + D0n @ y @ D0n for y in Yn]; Hh = np.array([[np.trace(a @ b) for b in sx] for a in sx]); Gg = np.array([[np.trace(a @ b) for b in Yn] for a in Yn])
+eHh = np.linalg.eigvalsh(Hh); npos, nzero = int((eHh > 1e-8).sum()), int((np.abs(eHh) < 1e-8).sum()); mev = np.linalg.eigvals(np.linalg.solve(Gg, Hh)).real; mnz = sorted(set(np.round(mev[np.abs(mev) > 1e-8], 8)))
+okI3 = np.all(np.linalg.eigvalsh((hn + hn.T) / 2) > 0) and abs(t2n - 32) < 1e-9 and abs(t4n - 32) < 1e-9 and abs(t4n / t2n ** 2 - 1 / nI) < 1e-12 and tan == 8 and orb == 3 and npos == 8 and nzero == 8 and len(mnz) == 1
+check("I3 potential: h > 0 (bounded below), Tr D0^2 = Tr D0^4 = 32 = n (ratio 1/n: degenerate masses), tangent of {Phi^2 = 1} at D0 = 8, gauge orbit 3, Hessian (8 positive, 8 zero: 5 non-gauge flat), one squared-mass class",
+      okI3, {"tan": int(tan), "orbit": int(orb), "hessian": [npos, nzero], "mass_classes": mnz})
+DKI = np.array([[0, 0, -1], [0, 0, 1], [-1, 1, 0]], float); GKI = np.diag([1., 1., -1.]); Pp = np.kron(DKI, np.eye(nI)) + np.kron(GKI, D0n)
+okI4 = all(np.abs((Pp @ np.kron(np.eye(3), X) - np.kron(np.eye(3), X) @ Pp) - np.kron(GKI, D0n @ X - X @ D0n)).max() < 1e-12 for X in gn) \
+    and np.abs(Pp @ Pp - np.kron(DKI @ DKI, np.eye(nI)) - np.kron(np.eye(3), D2n)).max() < 1e-12 and np.linalg.matrix_rank(Pp) == 3 * nI
+check("I4 product with the interval KD factor: [D, 1 x a] = Gamma_KD x [D0, a] for all 13 generators, D^2 = D_KD^2 x 1 + 1 x D0^2, ker D = 0 (index 0)", okI4)
+
+# J: FEM by explicit assembly (independent of the Java stencil symbol) and an independent numpy symbol for convergence
+def kuhn_fem(Lk):
+    idx_ = lambda x, y, z: ((x % Lk) * Lk + (y % Lk)) * Lk + (z % Lk); N_ = Lk ** 3; K_ = np.zeros((N_, N_)); M_ = np.zeros((N_, N_)); Ml = np.zeros(N_); h = 1.0 / Lk; V = h ** 3 / 6
+    for x in range(Lk):
+        for y in range(Lk):
+            for z in range(Lk):
+                for perm in itertools.permutations(range(3)):
+                    pts = [np.array([x, y, z])]
+                    for ax in perm: q_ = pts[-1].copy(); q_[ax] += 1; pts.append(q_)
+                    P_ = np.array([np.append(p_ * h, 1.0) for p_ in pts]); Gr = np.linalg.inv(P_)[:3, :].T
+                    ids = [idx_(*p_) for p_ in pts]
+                    for a_ in range(4):
+                        Ml[ids[a_]] += V / 4
+                        for b_ in range(4):
+                            K_[ids[a_], ids[b_]] += V * Gr[a_] @ Gr[b_]; M_[ids[a_], ids[b_]] += V * (2 if a_ == b_ else 1) / 20
+    Lc = np.linalg.cholesky(M_); Li = np.linalg.inv(Lc); ec = np.sort(np.linalg.eigvalsh(Li @ K_ @ Li.T)); el = np.sort(np.linalg.eigvalsh(K_ / np.sqrt(np.outer(Ml, Ml))))
+    return ec[1], el[1]
+fem = {Lk: kuhn_fem(Lk) for Lk in (3, 4, 6)}
+okJ1 = abs(fem[3][0] - 54) < 1e-8 and abs(fem[3][1] - 27) < 1e-8 and abs(fem[4][0] - 48) < 1e-8 and abs(fem[4][1] - 32) < 1e-8 and abs(fem[6][0] - 43.2) < 1e-8 and abs(fem[6][1] - 36) < 1e-8
+check("J1 Kuhn T^3 P1 FEM by explicit assembly: lambda_1 (consistent, lumped) = (54, 27) at L = 3, (48, 32) at L = 4, (216/5, 36) at L = 6 (Java: exact symbol)", okJ1, {str(k): v for k, v in fem.items()})
+def sym_l1(Lk):  # independent symbol: Fourier transform of the explicitly assembled L = 3 stencil rows (translation invariance)
+    best = 1e18
+    for k in [(1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 1), (0, 1, 1), (1, 1, 1), (1, -1, 0), (1, 0, -1), (0, 1, -1), (1, 1, -1), (1, -1, 1), (-1, 1, 1)]:
+        cK = cM = 0.0
+        for off, (kv, mv) in STEN.items(): c_ = math.cos(2 * math.pi * (k[0] * off[0] + k[1] * off[1] + k[2] * off[2]) / Lk); cK += kv * c_; cM += mv * c_
+        best = min(best, Lk * Lk * cK / cM)
+    return best
+STEN = {}
+for perm in itertools.permutations(range(3)):
+    pts = [np.zeros(3, int)]
+    for ax in perm: q_ = pts[-1].copy(); q_[ax] += 1; pts.append(q_)
+    P_ = np.array([np.append(p_, 1.0) for p_ in pts]); Gr = np.linalg.inv(P_)[:3, :].T
+    for a_ in range(4):
+        for b_ in range(4):
+            off = tuple(pts[b_] - pts[a_]); kv, mv = STEN.get(off, (0.0, 0.0)); STEN[off] = (kv + Gr[a_] @ Gr[b_] / 6, mv + (2 if a_ == b_ else 1) / 120)
+l32, l64, l128 = sym_l1(32), sym_l1(64), sym_l1(128); pJ = math.log((l32 - l64) / (l64 - l128), 2); rich = l128 + (l128 - l64) / (2 ** pJ - 1)
+check("J2 independent symbol (numpy): observed order p = 2.00 on L = 32/64/128 and Richardson value 4 pi^2 to relative 1e-6 (NUMERICAL convergence diagnostic, not a continuum proof)",
+      abs(pJ - 2) < 0.01 and abs(rich / (4 * math.pi ** 2) - 1) < 1e-6, {"p": pJ, "richardson": rich, "rel_err": rich / (4 * math.pi ** 2) - 1})
+def s3fem(moves):
+    tets = [tuple(b for b in range(5) if b != a) for a in range(5)]; nv = 5
+    for j in range(moves):
+        t = tets.pop((7 * j + 3) % len(tets)); tets += [tuple(nv if i == q_ else t[i] for i in range(4)) for q_ in range(4)]; nv += 1
+    K_ = np.zeros((nv, nv)); M_ = np.zeros((nv, nv)); Ml = np.zeros(nv); A_ = np.zeros((nv, nv))
+    for t in tets:
+        for a_ in t:
+            Ml[a_] += .25
+            for b_ in t: K_[a_, b_] += 1.5 if a_ == b_ else -.5; M_[a_, b_] += .1 if a_ == b_ else .05; A_[a_, b_] = 1 if a_ != b_ else 0
+    Li = np.linalg.inv(np.linalg.cholesky(M_)); ec = np.sort(np.linalg.eigvalsh(Li @ K_ @ Li.T)); el = np.sort(np.linalg.eigvalsh(K_ / np.sqrt(np.outer(Ml, Ml))))
+    eg = np.sort(np.linalg.eigvalsh(np.diag(A_.sum(1)) - A_)); V = len(tets) / (6 * math.sqrt(2)); return ec[1], el[1], eg[1], ec[1] * V ** (2 / 3)
+s0, s30 = s3fem(0), s3fem(30)
+check("J3 equilateral stacked S^3 (independent assembly): boundary of the 4-simplex lambda_1 = (30, 15/2, 5); after 30 stellar moves lambda_1 V^(2/3) = 7.293 vs round S^3 21.912 (no convergence in this class)",
+      np.allclose(s0[:3], (30, 7.5, 5)) and abs(s30[3] - 7.29295) < 1e-4, {"s0": s0, "s30": s30})
+
+# L: causal sets (independent enumerations and a separate sampler)
+def posets(nP):
+    pairs_ = [(i_, j_) for i_ in range(nP) for j_ in range(nP) if i_ != j_]; out = []
+    for msk in range(1 << len(pairs_)):
+        C_ = {pairs_[t] for t in range(len(pairs_)) if msk >> t & 1}
+        if any((j_, i_) in C_ for (i_, j_) in C_): continue
+        if any((i_, k_) not in C_ for (i_, j_) in C_ for (jj, k_) in C_ if jj == j_): continue
+        out.append(C_)
+    return out
+okL1, pv = True, {}
+for nP, cnt_ in ((3, 19), (4, 219), (5, 4231)):
+    ps = posets(nP); su = sb = wb = ou = ob = F(0)
+    for C_ in ps:
+        nk = [0, 0, 0]
+        for (i_, j_) in C_:
+            c_ = sum(1 for z in range(nP) if (i_, z) in C_ and (z, j_) in C_)
+            if c_ < 3: nk[c_] += 1
+        S_ = nP - 2 * nk[0] + 4 * nk[1] - 2 * nk[2]; w_ = F(1, 2) ** S_ if S_ >= 0 else F(2) ** (-S_); of_ = F(len(C_), nP * (nP - 1) // 2)
+        su += S_; ou += of_; sb += w_ * S_; ob += w_ * of_; wb += w_
+    pv[nP] = (len(ps), str(ou / len(ps)), str(ob / wb)); okL1 &= len(ps) == cnt_ and ou / len(ps) != ob / wb
+okL1 &= pv[5][1] == "2448/4231" and pv[5][2] == "477383532/633153743"
+check("L1 all labelled posets n = 3, 4, 5 (19, 219, 4231): uniform and 2^-S_BD measures give different exact ordering fractions (no native measure selection)", okL1, pv)
+rng = np.random.default_rng(67)
+def sprinkle_np(Nn, d):
+    if d == 2: return rng.random((Nn, 2))
+    out = []
+    while len(out) < Nn:
+        p_ = rng.uniform(-1, 1, 4)
+        if abs(p_[0]) + np.linalg.norm(p_[1:]) <= 1: out.append(p_)
+    return np.array(out)
+def rel_np(P_, d):
+    if d == 2: return (P_[:, None, 0] < P_[None, :, 0]) & (P_[:, None, 1] < P_[None, :, 1])
+    dt = P_[None, :, 0] - P_[:, None, 0]; dx = np.linalg.norm(P_[None, :, 1:] - P_[:, None, 1:], axis=2); return (dt > 0) & (dt * dt > dx * dx)
+ordf = lambda d: math.exp(math.lgamma(d + 1) + math.lgamma(d / 2) - math.lgamma(3 * d / 2)) / 2
+def mm(r_):
+    lo, hi = 1.0, 12.0
+    for _ in range(200):
+        m_ = (lo + hi) / 2; lo, hi = (m_, hi) if ordf(m_) > r_ else (lo, m_)
+    return (lo + hi) / 2
+mmv = {}
+for d in (2, 4):
+    vals = []
+    for _ in range(20):
+        P_ = sprinkle_np(800, d); Cm = rel_np(P_, d); vals.append(mm(Cm.sum() / (800 * 799 / 2)))
+    mmv[d] = (float(np.mean(vals)), float(np.std(vals) / math.sqrt(20)))
+P_ = sprinkle_np(10, 2); Cm = rel_np(P_, 2); ordr = np.argsort(P_.sum(1)); Cs = Cm[np.ix_(ordr, ordr)]
+Bm = np.eye(10, dtype=int)
+for y in range(10):
+    for x in range(10):
+        if Cs[x, y]:
+            c_ = int((Cs[x, :] & Cs[:, y]).sum()); Bm[y, x] = {0: -2, 1: 4, 2: -2}.get(c_, 0)
+eqs = []
+for x in range(10):
+    for y in range(10):
+        if x == y or Cs[x, y]:
+            for a_ in range(10):
+                for b_ in range(10):
+                    r_ = [0] * 100
+                    if a_ == x: r_[y * 10 + b_] += 1
+                    if b_ == y: r_[a_ * 10 + x] -= 1
+                    if any(r_): eqs.append(r_)
+comm = 100 - sp.Matrix(eqs).rank(); import collections as _c  # noqa: E402
+par = list(range(10))
+def fnd(x):
+    while par[x] != x: x = par[x]
+    return x
+for x in range(10):
+    for y in range(10):
+        if Cs[x, y]: par[fnd(x)] = fnd(y)
+ncomp = len({fnd(x) for x in range(10)}); pjr = np.linalg.matrix_rank((Cs.astype(int) - Cs.T.astype(int)).astype(float))
+okL2 = abs(mmv[2][0] - 2) < 4 * mmv[2][1] + 0.02 and abs(mmv[4][0] - 4) < 4 * mmv[4][1] + 0.05 and np.all(np.triu(Bm, 1) == 0) and comm == ncomp and pjr % 2 == 0
+check("L2 separate sampler (numpy RNG, N = 800, 20 seeds): Myrheim-Meyer 2D/4D consistent with 2 and 4 (NUMERICAL); retarded BD matrix unipotent in a linear extension; incidence commutant = #components; Pauli-Jordan rank even",
+      okL2, {"mm": mmv, "commutant": comm, "components": ncomp, "pj_rank": int(pjr)})
+
+# M: CFS spin dimension 2 (complex 4x4 projectors from quaternionic lines; random rank-two families for the lower bound)
+def qmat(q):  # quaternion a + b i + c j + d k as 2x2 complex matrix
+    a_, b_, c_, d_ = q; return np.array([[a_ + 1j * b_, c_ + 1j * d_], [-c_ + 1j * d_, a_ - 1j * b_]])
+def hopf_line(nv):  # point on S^4 -> unit vector (a, b) in H^2 with |a|^2 - |b|^2 = n0, 2 a conj(b) = n_vec
+    n0, nvec = nv[0], nv[1:]; a_ = math.sqrt(max(0.0, (1 + n0) / 2))
+    b_ = np.zeros(4) if a_ < 1e-12 else np.array([nvec[0], -nvec[1], -nvec[2], -nvec[3]]) / (2 * a_)
+    if a_ < 1e-12: b_ = np.array([1.0, 0, 0, 0])
+    return np.vstack([qmat([a_, 0, 0, 0]), qmat(b_)])  # 4x2 complex: columns span the quaternionic line
+def Lag(x, y):
+    ev = np.linalg.eigvals(x @ y); return float(np.sum(np.abs(ev) ** 2) - np.sum(np.abs(ev)) ** 2 / 4)
+def Scfs(xs): return sum(Lag(a, b) for a in xs for b in xs) / len(xs) ** 2
+Slb = lambda N_: (16 * N_ + 4 * N_ * (N_ - 2) ** 2 / (N_ - 1)) / N_ ** 2
+okM1, mv1 = True, {}
+for N_ in range(2, 7):
+    G_ = np.full((N_, N_), -1 / (N_ - 1)); np.fill_diagonal(G_, 1); w_, V_ = np.linalg.eigh(G_); Xp = V_[:, w_ > 1e-9] * np.sqrt(w_[w_ > 1e-9]); Xp = np.hstack([Xp, np.zeros((N_, 5 - Xp.shape[1]))])
+    xs = []
+    for k in range(N_):
+        U_ = hopf_line(Xp[k]); Qo, _ = np.linalg.qr(U_); xs.append(2 * Qo @ Qo.conj().T)
+    mv1[N_] = Scfs(xs); okM1 &= abs(mv1[N_] - Slb(N_)) < 1e-9
+rl = {}
+for N_ in range(3, 10):
+    mn = 1e9
+    for _ in range(300):
+        xs = []
+        for k in range(N_):
+            Z_ = rng.normal(size=(4, 2)) + 1j * rng.normal(size=(4, 2)); Qo, _ = np.linalg.qr(Z_); xs.append(2 * Qo @ Qo.conj().T)
+        mn = min(mn, Scfs(xs))
+    rl[N_] = mn; okM1 &= mn >= Slb(N_) - 1e-9
+check("M1 CFS spin dimension 2: quaternionic-line simplex (Hopf map S^4 -> HP^1, complex 4x4 projectors) attains S_lb(N) for N = 2..6; 300 random rank-two families per N = 3..9 never go below S_lb",
+      okM1, {"simplex": mv1, "random_min": rl, "S_lb": {N_: Slb(N_) for N_ in range(2, 10)}})
+FANO = [(1, 2, 3), (1, 4, 5), (1, 7, 6), (2, 4, 6), (2, 5, 7), (3, 4, 7), (3, 6, 5)]  # an independent Cayley-Dickson-compatible table
+def om(a_, b_):
+    if a_ == 0: return 1, b_
+    if b_ == 0: return 1, a_
+    if a_ == b_: return -1, 0
+    for t in FANO:
+        for s_ in range(3):
+            if (t[s_], t[(s_ + 1) % 3]) == (a_, b_): return 1, t[(s_ + 2) % 3]
+            if (t[(s_ + 1) % 3], t[s_]) == (a_, b_): return -1, t[(s_ + 2) % 3]
+def omat(a_, right=False):
+    Mx = np.zeros((8, 8))
+    for b_ in range(8):
+        s_, c_ = om(b_, a_) if right else om(a_, b_); Mx[c_, b_] = s_
+    return Mx
+LO, RO = [omat(a_) for a_ in range(8)], [omat(a_, True) for a_ in range(8)]
+def omv(x, y):
+    out = np.zeros(8)
+    for a_ in range(8):
+        for b_ in range(8):
+            if x[a_] and y[b_]: s_, c_ = om(a_, b_); out[c_] += s_ * x[a_] * y[b_]
+    return out
+E8 = np.eye(8); nas = sum(1 for a_ in range(8) for b_ in range(8) for c_ in range(8) if np.abs(omv(omv(E8[a_], E8[b_]), E8[c_]) - omv(E8[a_], omv(E8[b_], E8[c_]))).max() > 0)
+alt_ok = all(np.allclose(LO[a_] @ LO[b_] + LO[b_] @ LO[a_], sum((omv(E8[a_], E8[b_]) + omv(E8[b_], E8[a_]))[c_] * LO[c_] for c_ in range(8))) and
+             np.allclose((LO[a_] @ RO[b_] - RO[b_] @ LO[a_]) + (LO[b_] @ RO[a_] - RO[a_] @ LO[b_]), 0) for a_ in range(8) for b_ in range(8))
+commL = nulldim(np.vstack([np.kron(L_, np.eye(8)) - np.kron(np.eye(8), L_.T) for L_ in LO[1:]]))
+rc = nulldim(np.array([[(RO[o] @ LO[x] - LO[x] @ RO[o])[i_, j_] for o in range(8)] for x in range(1, 8) for i_ in range(8) for j_ in range(8)]))
+lr = sum(1 for a_ in range(8) for b_ in range(8) if np.abs(LO[a_] @ RO[b_] - RO[b_] @ LO[a_]).max() > 0)
+vol = np.linalg.multi_dot(LO[1:]); invf = nulldim(np.vstack([np.kron(L_.T, np.eye(8)) + np.kron(np.eye(8), L_.T) for L_ in LO[1:]] + [np.array(Psym8) for Psym8 in [[np.eye(64)[i_ * 8 + j_] - np.eye(64)[j_ * 8 + i_] for i_ in range(8) for j_ in range(i_ + 1, 8)]]]))
+okM2 = all(np.allclose(LO[i_] @ LO[i_], -np.eye(8)) for i_ in range(1, 8)) and commL == 1 and invf == 1 and (np.allclose(vol, np.eye(8)) or np.allclose(vol, -np.eye(8))) and nas == 168 and alt_ok and rc == 1 and lr == 42
+check("M2/N1 octonions (independent Fano table): L_{e_i}^2 = -1, commutant of the left action = R (no commuting complex structure), one invariant symmetric form (definite); 168 non-associative basis triples, "
+      "alternative-bimodule identities hold, R_o commutes with all L only for o in R, 42 non-commuting (L_a, R_b) pairs", okM2, {"commL": commL, "inv_forms": invf, "vol_sign": float(vol[0, 0]), "assoc": nas, "rc": rc, "lr": lr})
+check("M3 P6 fold count: M_2(Q(i)) (real simple module dim 4) on E+- of dim 64 gives multiplicity 16, Hom = 2*16*16 = 512; M_4(Q(i)) (dim 8) gives 8, Hom = 2*8*8 = 128 (non-unique)",
+      2 * (64 // 4) ** 2 == 512 and 2 * (64 // 8) ** 2 == 128)
+# N: Der(O), colour stabiliser, diamonds
+derE = []
+for a_ in range(8):
+    for b_ in range(8):
+        s_, c_ = om(a_, b_)
+        for r0 in range(8):
+            row_ = np.zeros(64); row_[r0 * 8 + c_] += s_
+            for d_ in range(8): row_[d_ * 8 + a_] -= RO[b_][r0, d_]; row_[d_ * 8 + b_] -= LO[a_][r0, d_]
+            derE.append(row_)
+dDer = nulldim(np.array(derE)); stE = derE + [np.eye(64)[r0 * 8 + 7] for r0 in range(8)]; dSt = nulldim(np.array(stE))
+def autos(nP, rel, anti):
+    up = [sum(rel[i_][j_] for j_ in range(nP)) for i_ in range(nP)]; dn = [sum(rel[j_][i_] for j_ in range(nP)) for i_ in range(nP)]; cnt_ = 0
+    def rec(i_, f_, used):
+        nonlocal cnt_
+        if i_ == nP: cnt_ += 1; return
+        for v_ in range(nP):
+            if v_ in used: continue
+            if (up[i_], dn[i_]) != ((dn[v_], up[v_]) if anti else (up[v_], dn[v_])): continue
+            if all(rel[j_][i_] == (rel[v_][f_[j_]] if anti else rel[f_[j_]][v_]) and rel[i_][j_] == (rel[f_[j_]][v_] if anti else rel[v_][f_[j_]]) for j_ in range(i_)):
+                rec(i_ + 1, f_ + [v_], used | {v_})
+    rec(0, [], frozenset()); return cnt_
+dia = {}
+for r in (1, 2, 3):
+    pts = [(i_, j_) for i_ in range(r + 1) for j_ in range(r + 1)]; nP = len(pts)
+    rel = [[1 if a_ != b_ and a_[0] <= b_[0] and a_[1] <= b_[1] else 0 for b_ in pts] for a_ in pts]
+    dia[r] = (nP, nP + sum(map(sum, rel)), autos(nP, rel, False), autos(nP, rel, True))
+check("N2 Der(O) = 14, colour stabiliser of e_7 = 8 (independent table); lattice diamonds D_r (r = 1, 2, 3): |D| = 4, 9, 16, dim I = 9, 36, 100, |Aut| = 2, 2 anti-automorphisms",
+      dDer == 14 and dSt == 8 and dia == {1: (4, 9, 2, 2), 2: (9, 36, 2, 2), 3: (16, 100, 2, 2)}, {"der": dDer, "stab": dSt, "diamonds": dia})
+
 # ====================================================================================== repository hygiene
 import subprocess  # noqa: E402
 tracked = subprocess.run(["git", "ls-files", "pax_global_header"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
@@ -604,7 +884,7 @@ check("H1 pax_global_header is not tracked", tracked == "", tracked or None)
 sys.path.insert(0, str(ROOT / "tools/session67")); from check_typed_graph import errors as tg_errors  # noqa: E402
 te = tg_errors(); check("H2 typed-graph JSON validates against TASK2121_PLUS_TYPED_GRAPH.schema.json (+ NOT_APPLICABLE / NONE / scope rules)", te == [], te[:5] or None)
 
-summary = {"session": 67, "part": "1+2", "tasks": "T2121-T2440, T2481-T2500", "checks": checks, "passed": sum(c["pass"] for c in checks), "total": len(checks), "seconds": round(time.time() - t0, 1),
+summary = {"session": 67, "part": "1+2+3", "tasks": "T2121-T2620", "checks": checks, "passed": sum(c["pass"] for c in checks), "total": len(checks), "seconds": round(time.time() - t0, 1),
            "values": values, "note": "Independent pure-Python recomputation (s65lib/s66lib ports, sympy, numpy). Java-written matrices are used only as data; Java conclusions are not read."}
 OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text(json.dumps(summary, indent=1, default=str))
 print(f"{summary['passed']}/{summary['total']} checks passed in {summary['seconds']} s")

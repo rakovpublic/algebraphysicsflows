@@ -1,3 +1,29 @@
+# Session 67 report — Part 3 (T2441–T2480, T2501–T2620) — Session67 Part 3 CURRENT
+
+Input `2f6b0d825cd7c4967a92319ba3ddff5e6f3c26bd` (Part 2 commit 1a97b50 + re-added pax_global_header). SM NOT_DERIVED, 0/36 gates, author_approved false.
+
+## Headline results
+
+**SM NOT_DERIVED; 0/36; Session 67 complete (Parts 1-3, T2121–T2620).** **I:** Higgs module Y (dim 16) = 4 complex weak doublets (End_g(Y) = M_4(C)), B-L trivial; one doublet NO_GO_SCOPED natively; V = -a Tr Phi^2 + b Tr Phi^4 bounded below, every global minimum has degenerate masses (Tr D0^4/(Tr D0^2)^2 = 1/n); exact Hessian (8, 0, 8): 3 Goldstone + 5 non-gauge flat + 8 degenerate massive (corrects S64 '13 physical', F67-4); 16 quadratic / 136 quartic invariants; Yukawa operator defined on the product (B8b resolved for the interval factor), native Yukawa universal, n_f = 1: no mixing. **J:** M-1..M-4 stated, OPEN; Kuhn T^3 FEM lambda_1 order 2.00, Richardson 4 pi^2 (NUMERICAL); heat-kernel a0 window-unstable; stacked S^3 no convergence; one-step M1 positivity needs kappa4 -> -infinity; product index 0 under every KD refinement. **L:** P2 MM dimension 2D/4D NUMERICAL, measures differ exactly (n <= 5), no order symmetry / chiral Dirac candidate, module map non-selective. **M:** CFS spin dimension 2: S_lb(N) = N^-2[16N + 4N(N-2)^2/(N-1)] attained iff N <= 6; C^4 is not an O-module (commutant R, definite form); U(4)-invariance persists; P6 fold Hom 128 (spin 2) / 512 (spin 1). **N:** O alternative bimodule (168 associators, identities hold), commuting right action C (x) H only; colour halves vector-like under structural Z2; diamond reflection map unique; T2561 UNKNOWN. Typed graph 191 nodes (DERIVED 36 / CONDITIONAL 41 / NUMERICAL 5 / NO_GO_SCOPED 20 / UNDERDETERMINED 7 / BLOCKED 43 / OPEN 39). Catalogue 4082 ops / 143 builders.
+
+## Record counts
+
+Part 3 (160): BLOCKED_WITH_EXACT_REASON 7, CONDITIONAL 1, NO_GO 18, NUMERICAL 6, OPEN 2, PARTIALLY_PROVEN 8, PROVEN_AND_IMPLEMENTED 98, PROVEN_COMPUTER_ASSISTED 19, UNKNOWN 1. Session 67 total (500): BLOCKED_WITH_EXACT_REASON 44, CONDITIONAL 13, NO_GO 27, NUMERICAL 15, OPEN 6, PARTIALLY_PROVEN 53, PROVEN_AND_IMPLEMENTED 246, PROVEN_COMPUTER_ASSISTED 95, UNKNOWN 1.
+
+## Verification
+
+**Verification:** final incremental Maven compile exit 0; focused `Session67CriticalDerivationTest` 18/18 PASS, 446.9 s (run 2 after a documented test-expectation fix); `tools/session67/verify_session67.py` 52/52 (107.7 s; run 1 aborted (2 verifier defects); run 2 52/52); registration audit 20/20; `sync_native_catalog --check`, `coverage.py --check`, `generate_path_status.py --check`, `git diff --check`: 0. Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+## Files (Part 3)
+
+- `groupimp/src/main/java/mathematics/topology/Session67Part3Derivation.java` (5 operations)
+- `tools/session67/records_data_p3.py`, `task_titles_p3.py`, `update_status_p3.py`, `update_register_p3.py`
+- `docs/audit/evidence/session67/part3_runs.json`, `part3_higgs_module.json`
+
+**Next: T2621** — Whitney 1-/2-form mass matrices on the native (4,1)/(3,2) slabs and a three-level 4D FEM refinement (M-1 evidence route). Handoff: `SESSION67_PART3_HANDOFF.md`; report `SESSION67_REPORT_T2121_PLUS.md`.
+
+---
+
 # Session 67 report — Part 2 (T2251–T2290, T2331–T2440, T2481–T2500)
 
 **Session 67 is not complete.** Part 2 covers Blocks D, F, G, H, K (170 tasks) on input `2431ab757d3468b54244f6b58f4d4202514068db`. **SM NOT_DERIVED; 0/36 gates; no extension author-approved.**

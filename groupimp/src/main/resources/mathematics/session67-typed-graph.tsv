@@ -55,15 +55,15 @@ P1.L3.anomaly_free	P1	L3	ALGEBRAIC	NODE	PROVED	EXACT	P1.L3.chiral_rep	-	-	-	S66 
 P1.L2.gauge_group_global	P1	L2	ALGEBRAIC	NODE	PROVED	EXACT	P1.L2.colour,P1.L2.weak,P1.L3.hypercharge_ray	-	-	-	S62	-	(SU3 x SU2 x U1)/Z6
 P1.L4.higgs_fluctuations	P1	L4	FINITE_EXACT	NODE	PROVED	EXACT	P1.L2.internal_carrier	-	-	-	S64	-	16 inner-fluctuation directions
 P1.L4.sigma_vacuum_native	P1	L4	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S63/S64; S67 T2331-T2345	CCDRFinitePath.majorana-product-67	sigma = 0 global minimum in the unweighted spectral class (KD product factor, a_2 curvature, chi and radion rescaling enter uniformly)
-P1.L4.one_higgs_doublet	P1	L4	FINITE_EXACT	NODE	OPEN	NONE	P1.L4.higgs_fluctuations	-	-	-	S67 T2183	-	reduction of the 16 directions to one doublet not proved
-P1.L4.ewsb	P1	L4	FINITE_EXACT	NODE	OPEN	NONE	P1.L4.one_higgs_doublet	-	-	-	S67	-	electroweak symmetry breaking vacuum
+P1.L4.one_higgs_doublet	P1	L4	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	P1.L4.higgs_fluctuations	-	-	-	S67 T2441-T2442	CCDRFinitePath.higgs-product-67	native module Y (dim 16) = 4 copies of one complex weak doublet (End_g(Y) = M_4(C), Casimir ratio 1, B-L trivial): exactly one doublet is not native at (face 5, alpha 3/4)
+P1.L4.ewsb	P1	L4	FINITE_EXACT	NODE	OPEN	NONE	P1.L4.one_higgs_doublet,P1.L4.mass_spectrum	-	-	-	S67	-	electroweak symmetry breaking vacuum
 P1.L5.family_index_native	P1	L5	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S62-S66	CCDRFinitePath.monopole-family-index-66	native index gives one family
 P1.L5.three_families	P1	L5	FINITE_EXACT	NODE	PROVED	EXACT	-	P1.L5.family_index_native|X.X8	-	-	S67	-	three families
 P1.L6.radion_native	P1	L6	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S65/S66; S67 T2411-T2417	CCDRFinitePath.radion-classify-67	native class {Lambda, internal curvature}: every minimum AdS (all n), otherwise runaway
 P1.L6.radion_stable	P1	L6	FINITE_EXACT	NODE	PROVED	EXACT	-	P1.L6.radion_native|X.X9	-	-	S67	-	stabilised radion
 P1.L6.gauge_kinetic	P1	L6	CONTINUUM	NODE	PROVED	EXACT	P1.CONT.M1_continuum_limit,P1.L2.product_triple,P1.L6.radion_stable	-	P1.CONT.M1_continuum_limit	-	S66	-	spectral-action gauge kinetic terms / couplings
-P1.L6.yukawa_operator	P1	L6	FINITE_EXACT	NODE	BLOCKED	NONE	P1.L2.product_triple	-	-	-	B8b (S67)	-	Yukawa operator on the product carrier undefined
-P1.L6.yukawa	P1	L6	FINITE_EXACT	NODE	PROVED	EXACT	P1.L6.yukawa_operator,P1.L4.one_higgs_doublet	-	-	-	S67	-	Yukawa couplings / masses
+P1.L6.yukawa_operator	P1	L6	FINITE_EXACT	NODE	PROVED	EXACT	P1.L2.product_triple	-	-	-	S67 T2441, T2448	CCDRFinitePath.higgs-product-67	product with the KD factor: [D_KD x 1 + Gamma_KD x D0, 1 x a] = Gamma_KD x [D0, a]; Yukawa operator = internal D0 (B8b resolved for the interval factor)
+P1.L6.yukawa	P1	L6	FINITE_EXACT	NODE	PROVED	EXACT	P1.L6.yukawa_operator,P1.L4.one_higgs_doublet,P1.L6.yukawa_nonuniversal	-	-	-	S67	-	Yukawa couplings / masses
 P1.N1	P1	GATE	FINITE_EXACT	GATE	PROVED	EXACT	P1.L3.chiral_rep,P1.L3.anomaly_free	-	-	A	TASK161 matrix (reconstructed)	-	chiral fermion carrier
 P1.N2	P1	GATE	ALGEBRAIC	GATE	PROVED	EXACT	P1.L2.gauge_group_global,P1.L3.hypercharge_ray	-	-	A	-	-	gauge group, global form, hypercharge
 P1.N3	P1	GATE	FINITE_EXACT	GATE	PROVED	EXACT	P1.L5.three_families,P1.L3.chiral_rep	-	-	A	-	-	index / three families
@@ -72,12 +72,12 @@ P1.N5	P1	GATE	FINITE_EXACT	GATE	PROVED	EXACT	P1.L6.yukawa	-	-	B	-	-	Yukawa / mas
 P1.N6	P1	GATE	CONTINUUM	GATE	PROVED	EXACT	P1.L6.gauge_kinetic	-	-	B	-	-	gauge kinetic action / couplings
 P1.LEVEL_A	P1	SINK	CONTINUUM	SINK	PROVED	EXACT	P1.N1,P1.N2,P1.N3,P1.N4,P1.L0.dynamics_root	-	-	A	-	-	Level-A SM on P1
 P2.L0.sprinkling	P2	L0	FINITE_EXACT	NODE	PROVED	EXACT	-	-	-	-	S66 cst-sprinkling (Poisson, exact means)	CCDRFinitePath.cst-sprinkling-66	finite/algebraic root
-P2.L0.bd_action	P2	L0	NUMERICAL_FINITE	NODE	NUMERICAL	NUMERICAL	P2.L0.sprinkling	-	-	-	S66 T2057-T2066	-	BD action sprinkling means (numerical)
-P2.CONT.dynamics	P2	L0	CONTINUUM	NODE	OPEN	NONE	-	-	-	-	S67	-	continuum dynamics of P2
+P2.L0.bd_action	P2	L0	NUMERICAL_FINITE	NODE	NUMERICAL	NUMERICAL	P2.L0.sprinkling	-	-	-	S66 T2057-T2066; S67 T2502-T2503	CCDRFinitePath.cst-order-67	BD action means with bulk/boundary split (numerical; T2146 protocol)
+P2.CONT.dynamics	P2	L0	CONTINUUM	NODE	OPEN	NONE	P2.L0.measure_selection	-	-	-	S67	-	continuum dynamics of P2
 P2.MAP.internal	P2	MAP	ALGEBRAIC	MAP	PROVED	EXACT	P1.L2.internal_carrier	-	-	-	S67 T2147	-	identity map of the finite internal algebra (regulator-independent)
 P2.MAP.gauge	P2	MAP	ALGEBRAIC	MAP	PROVED	EXACT	P2.MAP.internal,P1.L2.gauge_group_global,P1.L3.hypercharge_ray	-	-	-	S67 T2147	-	gauge content transferred with the internal algebra
 P2.MAP.chirality	P2	MAP	FINITE_EXACT	MAP	OPEN	NONE	P2.MAP.internal	-	-	-	S67 T2147	-	no theorem transferring chirality/species to this regulator
-P2.L2.product	P2	L2	FINITE_EXACT	NODE	OPEN	NONE	P2.L0.sprinkling,P2.MAP.internal	-	-	-	S67	-	product spectral triple on P2
+P2.L2.product	P2	L2	FINITE_EXACT	NODE	OPEN	NONE	P2.L0.sprinkling,P2.MAP.internal,P2.L2.dirac_candidate	-	-	-	S67	-	product spectral triple on P2
 P2.L4.higgs	P2	L4	FINITE_EXACT	NODE	OPEN	NONE	P2.L2.product	-	-	-	S67	-	one Higgs doublet
 P2.L5.families	P2	L5	FINITE_EXACT	NODE	OPEN	NONE	P2.L2.product	-	-	-	S67	-	three families
 P2.L6.yukawa	P2	L6	FINITE_EXACT	NODE	OPEN	NONE	P2.L2.product	-	-	-	S67	-	Yukawa
@@ -110,7 +110,7 @@ P4.L0.two_tier_cdt	P4	L0	ALGEBRAIC	NODE	PROVED	EXACT	-	-	-	-	S66 Two-Tier operat
 P4.CONT.dynamics	P4	L0	CONTINUUM	NODE	OPEN	NONE	-	-	-	-	S67	-	continuum dynamics of P4
 P4.MAP.internal	P4	MAP	ALGEBRAIC	MAP	PROVED	EXACT	P1.L2.internal_carrier	-	-	-	S67 T2147	-	identity map of the finite internal algebra (regulator-independent)
 P4.MAP.gauge	P4	MAP	ALGEBRAIC	MAP	PROVED	EXACT	P4.MAP.internal,P1.L2.gauge_group_global,P1.L3.hypercharge_ray	-	-	-	S67 T2147	-	gauge content transferred with the internal algebra
-P4.MAP.chirality	P4	MAP	FINITE_EXACT	MAP	OPEN	NONE	P4.MAP.internal	-	-	-	S67 T2147	-	no theorem transferring chirality/species to this regulator
+P4.MAP.chirality	P4	MAP	FINITE_EXACT	MAP	OPEN	NONE	P4.MAP.internal,P4.L1.two_tier_vectorlike	-	-	-	S67 T2147	-	no theorem transferring chirality/species to this regulator
 P4.L2.product	P4	L2	FINITE_EXACT	NODE	OPEN	NONE	P4.L0.two_tier_cdt,P4.MAP.internal	-	-	-	S67	-	product spectral triple on P4
 P4.L4.higgs	P4	L4	FINITE_EXACT	NODE	OPEN	NONE	P4.L2.product	-	-	-	S67	-	one Higgs doublet
 P4.L5.families	P4	L5	FINITE_EXACT	NODE	OPEN	NONE	P4.L2.product	-	-	-	S67	-	three families
@@ -123,12 +123,12 @@ P4.N4	P4	GATE	FINITE_EXACT	GATE	PROVED	EXACT	P4.L4.higgs	-	-	A	-	-	one Higgs dou
 P4.N5	P4	GATE	FINITE_EXACT	GATE	PROVED	EXACT	P4.L6.yukawa	-	-	B	-	-	Yukawa / masses
 P4.N6	P4	GATE	CONTINUUM	GATE	PROVED	EXACT	P4.L6.kinetic	-	-	B	-	-	gauge kinetic / couplings
 P4.LEVEL_A	P4	SINK	CONTINUUM	SINK	PROVED	EXACT	P4.N1,P4.N2,P4.N3,P4.N4,P4.CONT.dynamics	-	-	A	-	-	Level-A SM on P4
-P5.L0.two_tier_cst	P5	L0	ALGEBRAIC	NODE	PROVED	EXACT	-	-	-	-	S66 Two-Tier operator algebras	CCDRFinitePath.two-tier-operator-algebra-66	finite/algebraic root
+P5.L0.two_tier_cst	P5	L0	ALGEBRAIC	NODE	PROVED	EXACT	-	-	-	-	S66 Two-Tier operator algebras	CCDRFinitePath.two-tier-operator-algebra-66	finite/algebraic root; P5 ledger rests on a single finite window homomorphism (S45) - corrected scope (T2559)
 P5.CONT.dynamics	P5	L0	CONTINUUM	NODE	OPEN	NONE	-	-	-	-	S67	-	continuum dynamics of P5
 P5.MAP.internal	P5	MAP	ALGEBRAIC	MAP	PROVED	EXACT	P1.L2.internal_carrier	-	-	-	S67 T2147	-	identity map of the finite internal algebra (regulator-independent)
 P5.MAP.gauge	P5	MAP	ALGEBRAIC	MAP	PROVED	EXACT	P5.MAP.internal,P1.L2.gauge_group_global,P1.L3.hypercharge_ray	-	-	-	S67 T2147	-	gauge content transferred with the internal algebra
-P5.MAP.chirality	P5	MAP	FINITE_EXACT	MAP	OPEN	NONE	P5.MAP.internal	-	-	-	S67 T2147	-	no theorem transferring chirality/species to this regulator
-P5.L2.product	P5	L2	FINITE_EXACT	NODE	OPEN	NONE	P5.L0.two_tier_cst,P5.MAP.internal	-	-	-	S67	-	product spectral triple on P5
+P5.MAP.chirality	P5	MAP	FINITE_EXACT	MAP	OPEN	NONE	P5.MAP.internal,P4.L1.two_tier_vectorlike	-	-	-	S67 T2147	-	no theorem transferring chirality/species to this regulator
+P5.L2.product	P5	L2	FINITE_EXACT	NODE	OPEN	NONE	P5.L0.two_tier_cst,P5.MAP.internal,P5.MAP.module	-	-	-	S67	-	product spectral triple on P5
 P5.L4.higgs	P5	L4	FINITE_EXACT	NODE	OPEN	NONE	P5.L2.product	-	-	-	S67	-	one Higgs doublet
 P5.L5.families	P5	L5	FINITE_EXACT	NODE	OPEN	NONE	P5.L2.product	-	-	-	S67	-	three families
 P5.L6.yukawa	P5	L6	FINITE_EXACT	NODE	OPEN	NONE	P5.L2.product	-	-	-	S67	-	Yukawa
@@ -144,8 +144,8 @@ P6.L0.two_tier_cfs	P6	L0	ALGEBRAIC	NODE	PROVED	EXACT	-	-	-	-	S66 Two-Tier operat
 P6.CONT.dynamics	P6	L0	CONTINUUM	NODE	OPEN	NONE	-	-	-	-	S67	-	continuum dynamics of P6
 P6.MAP.internal	P6	MAP	ALGEBRAIC	MAP	PROVED	EXACT	P1.L2.internal_carrier	-	-	-	S67 T2147	-	identity map of the finite internal algebra (regulator-independent)
 P6.MAP.gauge	P6	MAP	ALGEBRAIC	MAP	PROVED	EXACT	P6.MAP.internal,P1.L2.gauge_group_global,P1.L3.hypercharge_ray	-	-	-	S67 T2147	-	gauge content transferred with the internal algebra
-P6.MAP.chirality	P6	MAP	FINITE_EXACT	MAP	OPEN	NONE	P6.MAP.internal	-	-	-	S67 T2147	-	no theorem transferring chirality/species to this regulator
-P6.L2.product	P6	L2	FINITE_EXACT	NODE	OPEN	NONE	P6.L0.two_tier_cfs,P6.MAP.internal	-	-	-	S67	-	product spectral triple on P6
+P6.MAP.chirality	P6	MAP	FINITE_EXACT	MAP	OPEN	NONE	P6.MAP.internal,P4.L1.two_tier_vectorlike	-	-	-	S67 T2147	-	no theorem transferring chirality/species to this regulator
+P6.L2.product	P6	L2	FINITE_EXACT	NODE	OPEN	NONE	P6.L0.two_tier_cfs,P6.MAP.internal,P6.L1.fold_spin2	-	-	-	S67	-	product spectral triple on P6
 P6.L4.higgs	P6	L4	FINITE_EXACT	NODE	OPEN	NONE	P6.L2.product	-	-	-	S67	-	one Higgs doublet
 P6.L5.families	P6	L5	FINITE_EXACT	NODE	OPEN	NONE	P6.L2.product	-	-	-	S67	-	three families
 P6.L6.yukawa	P6	L6	FINITE_EXACT	NODE	OPEN	NONE	P6.L2.product	-	-	-	S67	-	Yukawa
@@ -169,3 +169,24 @@ P1.L4.majorana_native	P1	L4	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S62; S6
 P1.L5.flux_nonuniversal	P1	L5	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S67 T2371-T2380	CCDRFinitePath.family-flux-67	one abelian flux in span(T3R, B-L) on any closed oriented surface: no equal non-zero index on the 6 chiral blocks
 P1.L5.lattice_index	P1	L5	NUMERICAL_FINITE	NODE	NUMERICAL	NUMERICAL	-	-	-	-	S67 T2381-T2387	CCDRFinitePath.lattice-twisted-index-67	Wilson-Dirac twisted index on L x L torus equals -k (L = 4, 6, 8); spectral flow -1 per quantum
 P1.L6.radion_flux_window	P1	L6	FINITE_EXACT	NODE	PROVED	EXACT	-	-	-	-	S67 T2418-T2432	CCDRFinitePath.radion-classify-67	Lambda + B x + C x^2: minimum iff Lambda C/B^2 < (n+2)^2/(4n(n+4)); Minkowski codim 1; S^2 flux (n = 2) window 1/3
+P1.L4.higgs_potential	P1	L4	FINITE_EXACT	NODE	PROVED	EXACT	P1.L4.higgs_fluctuations	-	-	-	S67 T2444-T2447	CCDRFinitePath.higgs-product-67	h positive definite: V = -a Tr Phi^2 + b Tr Phi^4 bounded below; minima Phi^2 = a/(2b); invariant ring: 16 quadratics, 136 quartics
+P1.L4.mass_spectrum	P1	L4	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	P1.L4.higgs_potential	-	-	-	S67 T2444, T2446	CCDRFinitePath.higgs-product-67	every global minimum has Phi^2 scalar (degenerate masses); Hessian at D0 (8, 0, 8): 3 Goldstone + 5 non-gauge massless at quadratic order, 8 degenerate massive
+P1.L6.yukawa_nonuniversal	P1	L6	FINITE_EXACT	NODE	UNDERDETERMINED	EXACT	-	-	-	-	S58 T1415; S67 T2448-T2449	CCDRFinitePath.higgs-product-67	native D0^2 = 1 (universal); allowed Yukawa space dim 16 admits non-universal elements (generic 4 eigenvalue classes) without native selection
+P1.L6.mixing	P1	L6	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S67 T2450	CCDRFinitePath.higgs-product-67	n_f = 1: no mixing angles or CP phases
+P1.L1.fem_refinement	P1	L1	NUMERICAL_FINITE	NODE	NUMERICAL	NUMERICAL	-	-	-	-	S67 T2465-T2469	CCDRFinitePath.fem-refinement-67	Kuhn T^3 P1 FEM: lambda_1 order p = 2.00, Richardson 4 pi^2 to 1e-10; stacked equilateral S^3 does not converge; heat-kernel a0 window-dependent
+P1.L0.m1_refinement_scaling	P1	L0	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S67 T2473, T2128-T2131	CCDRFinitePath.m1-threshold-67	one-step M1-rep positivity needs kappa4 < -ln u*(m) -> -infinity (u* unbounded): no refinement scaling with kappa4 bounded below
+P2.L0.order_dimension	P2	L0	NUMERICAL_FINITE	NODE	NUMERICAL	NUMERICAL	P2.L0.sprinkling	-	-	-	S67 T2509	CCDRFinitePath.cst-order-67	Myrheim-Meyer and midpoint dimensions on 2D/4D diamonds (N = 1600, 20 seeds)
+P2.L0.measure_selection	P2	L0	FINITE_EXACT	NODE	UNDERDETERMINED	EXACT	-	-	-	-	S67 T2508	CCDRFinitePath.cst-order-67	uniform and BD-weighted measures on all labelled posets n <= 5 give different exact expectations; no native selection
+P2.L1.order_symmetry	P2	L1	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	P2.L0.sprinkling	-	-	-	S67 T2504	CCDRFinitePath.cst-order-67	order automorphism groups of sprinklings are small and sample-dependent: no internal symmetry group from the order alone
+P2.L2.dirac_candidate	P2	L2	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	P2.L0.sprinkling	-	-	-	S67 T2505, T2507	CCDRFinitePath.cst-order-67	retarded BD operator unipotent (spectrum {1}); Pauli-Jordan spectrum symmetric (index 0): no chiral Dirac candidate in this class
+P2.MAP.module	P2	MAP	ALGEBRAIC	MAP	PROVED	EXACT	P2.L0.sprinkling,P1.L2.internal_carrier	-	-	-	S67 T2506	CCDRFinitePath.cst-order-67	module map R^N (x) H_int: incidence commutant = #components (1), so End = 1 (x) End(H_int): non-selective
+P3.L0.cfs_spin2	P3	L0	FINITE_EXACT	NODE	PROVED	EXACT	-	-	-	-	S67 T2522-T2524	CCDRFinitePath.cfs-spin2-67	spin dimension 2 (rank-two x = 2P on C^4): S_lb(N) = N^-2[16N + 4N(N-2)^2/(N-1)] attained iff N <= 6 (quaternionic-line simplex); minimiser exists (compactness)
+P3.L0.cfs_spin2_large_N	P3	L0	FINITE_EXACT	NODE	OPEN	NONE	P3.L0.cfs_spin2	-	-	-	S67 T2524, T2530	CCDRFinitePath.cfs-spin2-67	N >= 7: bracket [S_lb, witness] open
+P3.MAP.octonion_fibre	P3	MAP	ALGEBRAIC	MAP	NO_GO_SCOPED	EXACT	P3.L0.cfs_spin2	-	-	-	S67 T2525-T2526	CCDRFinitePath.cfs-spin2-67	O left action on R^8 = C^4: commutant R, no commuting complex structure, only definite (8,0) invariant form: no O-module compatible with the (2,2) spin form
+P3.L1.unitary_invariance	P3	L1	FINITE_EXACT	NODE	NO_GO_SCOPED	EXACT	P3.L0.cfs_spin2	-	-	-	S67 T2527-T2528	CCDRFinitePath.cfs-spin2-67	S depends only on overlaps: U(4)-invariant, no native fundamental-symmetry or chirality datum
+P6.L1.fold_spin2	P6	L1	ALGEBRAIC	NODE	UNDERDETERMINED	EXACT	-	-	-	-	S61 T1528; S67 T2531	CCDRFinitePath.cfs-spin2-67	fold intertwiner not unique: Hom(E+, E-) = 512 (spin 1), 128 (spin 2, M_4(Q(i)) multiplicity 8)
+P6.L1.boundary_state	P6	L1	ALGEBRAIC	NODE	NO_GO_SCOPED	EXACT	-	-	-	-	S61 T1527; S67 T2532	CCDRFinitePath.cfs-spin2-67	CFS functionals constant on unitary orbits: no native non-invariant boundary state selects the fold
+P4.L1.opposite_action	P4	L1	ALGEBRAIC	NODE	PROVED	EXACT	P4.L0.two_tier_cdt	-	-	-	S67 T2550	CCDRFinitePath.two-tier-module-67	alternative-bimodule identities hold on generators; commuting right action on C x H x O is exactly C x H (dim 8), O-part only R
+P4.L1.two_tier_vectorlike	P4	L1	ALGEBRAIC	NODE	NO_GO_SCOPED	EXACT	P4.L0.two_tier_cdt	-	-	-	S66 K2; S67 T2551-T2555, T2571	CCDRFinitePath.two-tier-module-67	colour commutes with the selector; Z2 (algebra automorphism) maps eA onto (1-e)A: vector-like halves, no native Z2 breaking (left-module/selector class)
+P5.L1.diamond_reflection	P5	L1	FINITE_EXACT	NODE	PROVED	EXACT	P5.L0.two_tier_cst	-	-	-	S67 T2557	CCDRFinitePath.two-tier-module-67	Aut(D_r) = Z2 (r = 1..3), unique Z2 -> Z2 reflection-to-Dixon group map
+P5.MAP.module	P5	MAP	ALGEBRAIC	MAP	OPEN	NONE	P5.L1.diamond_reflection	-	-	-	S67 T2558	CCDRFinitePath.two-tier-module-67	diamond incidence modules -> Two-Tier module maps beyond degree 2 not constructed

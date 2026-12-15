@@ -4,14 +4,18 @@
 
 ## Session67 Part 1 — typed graph status (T2121–T2250, T2291–T2330; input 2044a3f)
 
-Status counts on this path: DERIVED 2, CONDITIONAL 2, NUMERICAL 1, BLOCKED 7, OPEN 6. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
+Status counts on this path: DERIVED 3, CONDITIONAL 2, NUMERICAL 2, NO_GO_SCOPED 2, UNDERDETERMINED 1, BLOCKED 7, OPEN 6. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
 
 | Layer | Node | Status | Conditional on | Regime | Evidence | Scope |
 |---|---|---|---|---|---|---|
 | L0 | `P2.L0.sprinkling` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | finite/algebraic root |
-| L0 | `P2.L0.bd_action` | NUMERICAL | - | FINITE_ENSEMBLE | NUMERICAL | BD action sprinkling means (numerical) |
+| L0 | `P2.L0.bd_action` | NUMERICAL | - | FINITE_ENSEMBLE | NUMERICAL | BD action means with bulk/boundary split (numerical; T2146 protocol) |
 | L0 | `P2.CONT.dynamics` | OPEN | - | CONTINUUM | NONE | continuum dynamics of P2 |
+| L0 | `P2.L0.order_dimension` | NUMERICAL | - | FINITE_ENSEMBLE | NUMERICAL | Myrheim-Meyer and midpoint dimensions on 2D/4D diamonds (N = 1600, 20 seeds) |
+| L0 | `P2.L0.measure_selection` | UNDERDETERMINED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | uniform and BD-weighted measures on all labelled posets n <= 5 give different exact expectations; no native selection |
+| L1 | `P2.L1.order_symmetry` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | order automorphism groups of sprinklings are small and sample-dependent: no internal symmetry group from the order alone |
 | L2 | `P2.L2.product` | OPEN | - | FINITE_EXACT | NONE | product spectral triple on P2 |
+| L2 | `P2.L2.dirac_candidate` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | retarded BD operator unipotent (spectrum {1}); Pauli-Jordan spectrum symmetric (index 0): no chiral Dirac candidate in this class |
 | L4 | `P2.L4.higgs` | OPEN | - | FINITE_EXACT | NONE | one Higgs doublet |
 | L5 | `P2.L5.families` | OPEN | - | FINITE_EXACT | NONE | three families |
 | L6 | `P2.L6.yukawa` | OPEN | - | FINITE_EXACT | NONE | Yukawa |
@@ -19,6 +23,7 @@ Status counts on this path: DERIVED 2, CONDITIONAL 2, NUMERICAL 1, BLOCKED 7, OP
 | MAP | `P2.MAP.internal` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | identity map of the finite internal algebra (regulator-independent) |
 | MAP | `P2.MAP.gauge` | CONDITIONAL | X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | gauge content transferred with the internal algebra |
 | MAP | `P2.MAP.chirality` | OPEN | - | FINITE_EXACT | NONE | no theorem transferring chirality/species to this regulator |
+| MAP | `P2.MAP.module` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | module map R^N (x) H_int: incidence commutant = #components (1), so End = 1 (x) End(H_int): non-selective |
 | GATE | `P2.N1` | BLOCKED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | chiral fermion carrier |
 | GATE | `P2.N2` | CONDITIONAL | X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | gauge group, global form, hypercharge |
 | GATE | `P2.N3` | BLOCKED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | three families |

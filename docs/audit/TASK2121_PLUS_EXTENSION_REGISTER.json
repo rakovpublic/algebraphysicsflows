@@ -1,6 +1,6 @@
 {
  "schema": "ccdr-extension-register-v3",
- "session": "67 Parts 1+2",
+ "session": "67 Parts 1-3 (register v3, final)",
  "date": "2026-12-15",
  "basis_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
  "operation": "CCDRFinitePath.extension-register-67 (Session67TypedGraph)",
@@ -70,7 +70,9 @@
     "T2251",
     "T2252",
     "T2258-T2260",
-    "T2266-T2267"
+    "T2266-T2267",
+    "T2469",
+    "T2579"
    ],
    "scope": "CDT count/Regge class, all m",
    "proof_obligation": "Show excluded hinge terms irrelevant at the chosen critical point, or keep as a declared choice",
@@ -101,7 +103,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Block D: exact map to standard CDT couplings (det -1); textual part Z = sum_T exp(-S_Regge), extension part = exclusion of hinge-local terms (dim >= 22); with X1b and X2 the finite branch partition functions are exact (CONDITIONAL).",
-   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block J: no 4D FEM on branch ensembles; Block O: P1 gates under X1a-X4 alone: none hold."
   },
   {
    "id": "X1b",
@@ -117,7 +120,8 @@
     "T2246: running coupling would belong here",
     "T2253",
     "T2282",
-    "T2487"
+    "T2487",
+    "T2473"
    ],
    "scope": "P1 L0 couplings",
    "proof_obligation": "Locate a critical point natively or keep as declared choice",
@@ -148,7 +152,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Block D: coupling point is an input of cdt-branch-67; X2 + positivity gives kappa4 < -ln u*(m) at fixed m only (1.05935 at m = 1); no fixed point positive for all m.",
-   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block J: one-step M1 positivity at bounded kappa4 impossible (kappa4 < -ln u*(m) -> -infinity); a running kappa4(m) is the only X1b-type escape."
   },
   {
    "id": "X2",
@@ -165,7 +170,8 @@
     "T2209: sup u* = infinity (NO_GO_SCOPED at fixed coupling)",
     "T2220-T2222: M0/G1 thresholds, G4 never PD",
     "T2230: texts do not decide labelled vs unlabelled",
-    "T2283"
+    "T2283",
+    "T2508"
    ],
    "scope": "stacked and all-layer transfer, m <= 6 / m <= 3",
    "proof_obligation": "Derive the measure from the CCDR texts or keep as declared choice; positivity does not select it",
@@ -205,7 +211,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Part 1 Block C; Block D: M0 vs M1 change finite observables (labelled/unlabelled ratio 1225/6544 at m = 2, T = 3).",
-   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block J/L: P2 has its own measure question (uniform vs BD-weighted differ exactly for n <= 5)."
   },
   {
    "id": "X3",
@@ -249,7 +256,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Block D: convention table fixed; alpha -> -alpha maps Lorentzian (3,1) data to Euclidean-admissible Gram data iff alpha > 7/12 (det41 = t/2 - 3/16, det32 = 3t/4 - 7/16). Consistent convention on alpha > 7/12; not a path-integral theorem.",
-   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "No Part 3 change."
   },
   {
    "id": "X4",
@@ -302,7 +310,8 @@
    },
    "independent_of_all_others_jointly": "PROVED (scaling countermodel)",
    "part2_consequences": "Block D/K: one scale datum; independent of every other candidate and of all others jointly (scaling countermodel).",
-   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "No Part 3 change."
   },
   {
    "id": "X5",
@@ -320,7 +329,8 @@
     "T2134/T2302: polarisation leaves 2 tastes (M_2(Q(i)))",
     "T2303: holonomies reduce the commutant to L",
     "T2482",
-    "T2483"
+    "T2483",
+    "T2471"
    ],
    "scope": "doubled KD carrier, face 5, alpha = 3/4, field Q(i)",
    "proof_obligation": "Derive 2 -> 1 taste reduction natively or keep the lift",
@@ -350,7 +360,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Block K: e+ polarisation + first order do not imply X5 (2 tastes remain); X5 => X6 UNKNOWN.",
-   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block I: index of the product is 0 for every KD factor; X5 still needed for 2 -> 1 tastes."
   },
   {
    "id": "X6",
@@ -366,7 +377,8 @@
     "T1635",
     "F67-2/F67-A (T2131, T2293): native D0 anticommutes with Gamma_int; product grading native",
     "T2296: first order fails for C(V)(x)A_F",
-    "T2482"
+    "T2482",
+    "T2458"
    ],
    "scope": "product with native D0, face 5, alpha = 3/4, CDT complex T = 3, m = 1",
    "proof_obligation": "Derive the first-order/algebra choice natively",
@@ -396,7 +408,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Block K: X5 => X6 UNKNOWN.",
-   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block I: no Higgs result uses X6; X6 only for the first order of C(V) (x) A_F."
   },
   {
    "id": "X7a",
@@ -443,7 +456,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Block F: existence native (16 first-order KO-6 blocks, 2 Y+-neutral); inclusion in D not forced (D2 countermodel): X7a reduced to the inclusion choice A_M.",
-   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "No Part 3 change."
   },
   {
    "id": "X7b",
@@ -460,7 +474,8 @@
     "T1725-T1732",
     "T2341",
     "T2342-T2344",
-    "T2366"
+    "T2366",
+    "T2443"
    ],
    "scope": "P1 L3",
    "proof_obligation": "Derive sigma != 0 from a native potential",
@@ -491,7 +506,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Block F: NO_GO_SCOPED in unweighted spectral class (sigma = 0 for all positive moments, uniform KD/curvature/chi/radion terms); UNDERDETERMINED in weighted gauge-invariant class (least weight 3). Under X7b: ray Y+ = T3R + (B-L), residual algebra dim 12, kernel Z6, anomalies zero.",
-   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block I: under X7b the Higgs module carries one |hypercharge| (ad(Y+)^2 = -12; ratio 9 to the smallest carrier value)."
   },
   {
    "id": "X8",
@@ -509,7 +525,9 @@
     "T2135: round lens/Hopf sectors closed (Lichnerowicz)",
     "T2371-T2377",
     "T2383-T2386",
-    "T2409"
+    "T2409",
+    "T2450",
+    "T2451"
    ],
    "scope": "P1 L5",
    "proof_obligation": "Find a native family source with index 3",
@@ -540,7 +558,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Block G: NO_GO_SCOPED for one abelian flux in span{T3R, B-L} on any closed oriented surface (index qQ per block, never universal); lattice index NUMERICAL; q is an input.",
-   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block I: with n_f = 1 no mixing (NO_GO_SCOPED); no index-3 construction, family Yukawa BLOCKED."
   },
   {
    "id": "X9",
@@ -587,7 +606,8 @@
    },
    "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
    "part2_consequences": "Block H: native {Lambda, B} gives AdS only (theorem, symbolic n); flux window Lambda C/B^2 <= (n+2)^2/(4n(n+4)), Minkowski at 1/4 (codim 1); Casimir-type witness gives dS without flux.",
-   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)"
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "No Part 3 change."
   }
  ],
  "basis_head_part2": "2431ab757d3468b54244f6b58f4d4202514068db",
@@ -906,5 +926,161 @@
    "X8"
   ],
   "minimal_level_B": "undefined: no Level-B gate satisfiable with all extensions"
- }
+ },
+ "basis_head_part3": "2f6b0d825cd7c4967a92319ba3ddff5e6f3c26bd",
+ "path_specific_analogues": [
+  {
+   "id": "P2.X1",
+   "path": "P2",
+   "role": "action",
+   "text": "BD action and its non-locality scale",
+   "author_approved": false,
+   "evidence": [
+    "T2512"
+   ]
+  },
+  {
+   "id": "P2.X2",
+   "path": "P2",
+   "role": "measure",
+   "text": "uniform vs BD-weighted measure on orders (differ exactly, n <= 5)",
+   "author_approved": false,
+   "evidence": [
+    "T2508",
+    "T2512"
+   ]
+  },
+  {
+   "id": "P2.X3",
+   "path": "P2",
+   "role": "continuation",
+   "text": "none needed (Lorentzian native); a Euclidean estimator would be a choice",
+   "author_approved": false,
+   "evidence": [
+    "T2512"
+   ]
+  },
+  {
+   "id": "P2.X4",
+   "path": "P2",
+   "role": "scale",
+   "text": "sprinkling density",
+   "author_approved": false,
+   "evidence": [
+    "T2512"
+   ]
+  },
+  {
+   "id": "P3.X1",
+   "path": "P3/P6",
+   "role": "action",
+   "text": "causal Lagrangian choice",
+   "author_approved": false,
+   "evidence": [
+    "T2533"
+   ]
+  },
+  {
+   "id": "P3.X2",
+   "path": "P3/P6",
+   "role": "measure",
+   "text": "number of points N and weights",
+   "author_approved": false,
+   "evidence": [
+    "T2533"
+   ]
+  },
+  {
+   "id": "P3.X3",
+   "path": "P3/P6",
+   "role": "continuation",
+   "text": "none (Lorentzian native)",
+   "author_approved": false,
+   "evidence": [
+    "T2533"
+   ]
+  },
+  {
+   "id": "P3.X4",
+   "path": "P3/P6",
+   "role": "scale",
+   "text": "regularisation / spin dimension",
+   "author_approved": false,
+   "evidence": [
+    "T2533"
+   ]
+  },
+  {
+   "id": "P3.S1",
+   "path": "P3/P6",
+   "role": "selection",
+   "text": "non-invariant datum (boundary state or fundamental symmetry) breaking U(4); fold selector in Hom(E+, E-) (128 / 512)",
+   "author_approved": false,
+   "evidence": [
+    "T2527",
+    "T2531",
+    "T2532"
+   ]
+  },
+  {
+   "id": "P4.X1-X4",
+   "path": "P4",
+   "role": "CDT data",
+   "text": "as P1 X1-X4",
+   "author_approved": false,
+   "evidence": [
+    "T2556"
+   ]
+  },
+  {
+   "id": "P4.S1",
+   "path": "P4/P5/P6",
+   "role": "chirality",
+   "text": "external datum breaking the structural Z2 of C (x) H (x) O, or a non-left-module construction",
+   "author_approved": false,
+   "evidence": [
+    "T2551",
+    "T2554"
+   ]
+  },
+  {
+   "id": "P5.X1-X4",
+   "path": "P5",
+   "role": "CST data",
+   "text": "as P2.X1-X4",
+   "author_approved": false,
+   "evidence": [
+    "T2560"
+   ]
+  }
+ ],
+ "part3_decisions": [
+  {
+   "id": "H1",
+   "question": "Select one Higgs doublet in the multiplicity space C^4 (End_g(Y) = M_4(C))?",
+   "consequence": "without it: 4 doublets, P1.L4.one_higgs_doublet NO_GO_SCOPED",
+   "evidence": [
+    "T2441",
+    "T2442"
+   ]
+  },
+  {
+   "id": "H2",
+   "question": "Add non-spectral potential terms (break Tr Phi^4 / (Tr Phi^2)^2 = 1/n equality)?",
+   "consequence": "without it: degenerate masses at every spectral minimum, 5 non-gauge flat directions",
+   "evidence": [
+    "T2446"
+   ]
+  },
+  {
+   "id": "Y1",
+   "question": "Select a non-universal Yukawa element in the 16-dimensional allowed space?",
+   "consequence": "without it: D0^2 = 1 (universal), no top dominance",
+   "evidence": [
+    "T2448",
+    "T2453"
+   ]
+  }
+ ],
+ "author_approved_any": false
 }

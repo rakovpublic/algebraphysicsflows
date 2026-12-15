@@ -74,3 +74,11 @@ Theorem (symbolic n): with only native terms {Λ, internal curvature B} the uniq
 Pairwise relations (55 pairs): **20 independent** (scoped countermodels: X4 with all; X2 with X1a, X1b, X3, X5, X6, X7a, X7b, X8; X7b–X8; X8–X9), **2 implied** (X1b ⇒ X1a, X7b ⇒ X7a; definitional), 0 contradicted, **33 unknown** (listed in the register; not counted). Largest proved pairwise-independent set: {X2, X4, X7b, X8}. Independence from all others jointly: proved only for X4.
 
 No candidate is eliminated. X7a is reduced to an inclusion choice; X5 is not implied by polarisation + first order. Minimal Level-A union (satisfiable Level-A gates, counterfactual): {X5, X6, X7a, X7b, X8}; the Level-A sink stays unsatisfied (continuum). Level B: no gate is reachable with all extensions, so no minimal set is defined.
+
+## Session 67 Part 3 (T2596): computed consequences added
+
+- **H1.** Select one Higgs doublet in the multiplicity space C^4 (End_g(Y) = M_4(C))? Without it: without it: 4 doublets, P1.L4.one_higgs_doublet NO_GO_SCOPED. Evidence: T2441, T2442.
+- **H2.** Add non-spectral potential terms (break Tr Phi^4 / (Tr Phi^2)^2 = 1/n equality)? Without it: without it: degenerate masses at every spectral minimum, 5 non-gauge flat directions. Evidence: T2446.
+- **Y1.** Select a non-universal Yukawa element in the 16-dimensional allowed space? Without it: without it: D0^2 = 1 (universal), no top dominance. Evidence: T2448, T2453.
+- **Path-specific analogues** (P2, P3/P6, P4, P5) are listed in the extension register v3 (`path_specific_analogues`); none approved.
+- Per-extension Part 3 consequences: `part3_consequences` in the register. `author_approved = false` for every entry; SM NOT_DERIVED, 0/36.

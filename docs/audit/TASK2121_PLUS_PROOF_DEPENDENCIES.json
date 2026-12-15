@@ -1,17 +1,18 @@
 {
  "session": 67,
- "part": "1+2",
+ "part": "1+2+3",
  "date": "2026-12-15",
- "input_head": "2431ab757d3468b54244f6b58f4d4202514068db",
- "input_note": "user push of the Part 1 commit 45fe8ad (same tree plus a re-added pax_global_header)",
+ "input_note": "user push of the Part 2 commit 1a97b50 (same tree plus a re-added pax_global_header, 6th recurrence)",
  "branch": "ccdr-derivation-audit",
  "SM": "NOT_DERIVED",
  "gates_passed": "0/36",
  "author_approved": false,
  "paths": "P1-P6 independent; nothing transferred between paths without an explicit MAP node",
  "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
- "next_part": "Part 3: Blocks I, J, L, M, N, O, P (T2441-T2480, T2501-T2620); next task T2621 after Part 3 is assigned",
+ "next_task": "T2621",
+ "input_head": "2f6b0d825cd7c4967a92319ba3ddff5e6f3c26bd",
  "part1_input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
+ "part2_input_head": "2431ab757d3468b54244f6b58f4d4202514068db",
  "source": "docs/audit/TASK2121_PLUS_TYPED_GRAPH.json",
  "node_edges": [
   {
@@ -355,6 +356,11 @@
    "type": "all_of"
   },
   {
+   "from": "P1.L4.mass_spectrum",
+   "to": "P1.L4.ewsb",
+   "type": "all_of"
+  },
+  {
    "from": "P1.L5.family_index_native",
    "to": "P1.L5.three_families",
    "type": "any_of[0]"
@@ -406,6 +412,11 @@
   },
   {
    "from": "P1.L4.one_higgs_doublet",
+   "to": "P1.L6.yukawa",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L6.yukawa_nonuniversal",
    "to": "P1.L6.yukawa",
    "type": "all_of"
   },
@@ -490,6 +501,11 @@
    "type": "all_of"
   },
   {
+   "from": "P2.L0.measure_selection",
+   "to": "P2.CONT.dynamics",
+   "type": "all_of"
+  },
+  {
    "from": "P1.L2.internal_carrier",
    "to": "P2.MAP.internal",
    "type": "all_of"
@@ -521,6 +537,11 @@
   },
   {
    "from": "P2.MAP.internal",
+   "to": "P2.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L2.dirac_candidate",
    "to": "P2.L2.product",
    "type": "all_of"
   },
@@ -765,6 +786,11 @@
    "type": "all_of"
   },
   {
+   "from": "P4.L1.two_tier_vectorlike",
+   "to": "P4.MAP.chirality",
+   "type": "all_of"
+  },
+  {
    "from": "P4.L0.two_tier_cdt",
    "to": "P4.L2.product",
    "type": "all_of"
@@ -890,12 +916,22 @@
    "type": "all_of"
   },
   {
+   "from": "P4.L1.two_tier_vectorlike",
+   "to": "P5.MAP.chirality",
+   "type": "all_of"
+  },
+  {
    "from": "P5.L0.two_tier_cst",
    "to": "P5.L2.product",
    "type": "all_of"
   },
   {
    "from": "P5.MAP.internal",
+   "to": "P5.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.MAP.module",
    "to": "P5.L2.product",
    "type": "all_of"
   },
@@ -1015,12 +1051,22 @@
    "type": "all_of"
   },
   {
+   "from": "P4.L1.two_tier_vectorlike",
+   "to": "P6.MAP.chirality",
+   "type": "all_of"
+  },
+  {
    "from": "P6.L0.two_tier_cfs",
    "to": "P6.L2.product",
    "type": "all_of"
   },
   {
    "from": "P6.MAP.internal",
+   "to": "P6.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L1.fold_spin2",
    "to": "P6.L2.product",
    "type": "all_of"
   },
@@ -1162,6 +1208,76 @@
   {
    "from": "P1.L3.hypercharge_plane",
    "to": "P1.L3.ray_under_sigma",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L4.higgs_fluctuations",
+   "to": "P1.L4.higgs_potential",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L4.higgs_potential",
+   "to": "P1.L4.mass_spectrum",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L0.sprinkling",
+   "to": "P2.L0.order_dimension",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L0.sprinkling",
+   "to": "P2.L1.order_symmetry",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L0.sprinkling",
+   "to": "P2.L2.dirac_candidate",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L0.sprinkling",
+   "to": "P2.MAP.module",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P2.MAP.module",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L0.cfs_spin2",
+   "to": "P3.L0.cfs_spin2_large_N",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L0.cfs_spin2",
+   "to": "P3.MAP.octonion_fibre",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L0.cfs_spin2",
+   "to": "P3.L1.unitary_invariance",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L0.two_tier_cdt",
+   "to": "P4.L1.opposite_action",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L0.two_tier_cdt",
+   "to": "P4.L1.two_tier_vectorlike",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L0.two_tier_cst",
+   "to": "P5.L1.diamond_reflection",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L1.diamond_reflection",
+   "to": "P5.MAP.module",
    "type": "all_of"
   }
  ],
@@ -1967,6 +2083,166 @@
    "node": "P1.L6.radion_stable"
   },
   {
+   "task": "T2441",
+   "node": "P1.L4.higgs_fluctuations"
+  },
+  {
+   "task": "T2441",
+   "node": "P1.L4.one_higgs_doublet"
+  },
+  {
+   "task": "T2442",
+   "node": "P1.L4.one_higgs_doublet"
+  },
+  {
+   "task": "T2443",
+   "node": "P1.L4.higgs_fluctuations"
+  },
+  {
+   "task": "T2444",
+   "node": "P1.L4.higgs_potential"
+  },
+  {
+   "task": "T2445",
+   "node": "P1.L4.higgs_potential"
+  },
+  {
+   "task": "T2446",
+   "node": "P1.L4.mass_spectrum"
+  },
+  {
+   "task": "T2447",
+   "node": "P1.L4.higgs_potential"
+  },
+  {
+   "task": "T2448",
+   "node": "P1.L6.yukawa_operator"
+  },
+  {
+   "task": "T2448",
+   "node": "P1.L6.yukawa_nonuniversal"
+  },
+  {
+   "task": "T2449",
+   "node": "P1.L6.yukawa_nonuniversal"
+  },
+  {
+   "task": "T2450",
+   "node": "P1.L6.mixing"
+  },
+  {
+   "task": "T2451",
+   "node": "P1.L6.mixing"
+  },
+  {
+   "task": "T2452",
+   "node": "P1.L4.higgs_potential"
+  },
+  {
+   "task": "T2453",
+   "node": "P1.L6.yukawa_nonuniversal"
+  },
+  {
+   "task": "T2454",
+   "node": "P1.L4.one_higgs_doublet"
+  },
+  {
+   "task": "T2458",
+   "node": "P1.L4.higgs_fluctuations"
+  },
+  {
+   "task": "T2459",
+   "node": "P1.L4.one_higgs_doublet"
+  },
+  {
+   "task": "T2459",
+   "node": "P1.L4.ewsb"
+  },
+  {
+   "task": "T2460",
+   "node": "P1.L4.one_higgs_doublet"
+  },
+  {
+   "task": "T2461",
+   "node": "P1.CONT.M1_continuum_limit"
+  },
+  {
+   "task": "T2462",
+   "node": "P1.CONT.M2_positivity_all_sizes"
+  },
+  {
+   "task": "T2463",
+   "node": "P1.CONT.M3_spinor_limit"
+  },
+  {
+   "task": "T2464",
+   "node": "P1.CONT.M4_finite_size"
+  },
+  {
+   "task": "T2465",
+   "node": "P1.L1.fem_refinement"
+  },
+  {
+   "task": "T2466",
+   "node": "P1.L1.fem_refinement"
+  },
+  {
+   "task": "T2467",
+   "node": "P1.L1.fem_refinement"
+  },
+  {
+   "task": "T2468",
+   "node": "P1.L1.fem_refinement"
+  },
+  {
+   "task": "T2469",
+   "node": "P1.L0.spectral_dimension_branch"
+  },
+  {
+   "task": "T2470",
+   "node": "P1.CONT.M3_spinor_limit"
+  },
+  {
+   "task": "T2471",
+   "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2472",
+   "node": "P1.CONT.M2_positivity_all_sizes"
+  },
+  {
+   "task": "T2473",
+   "node": "P1.L0.m1_refinement_scaling"
+  },
+  {
+   "task": "T2474",
+   "node": "P1.CONT.M1_continuum_limit"
+  },
+  {
+   "task": "T2474",
+   "node": "P1.CONT.M2_positivity_all_sizes"
+  },
+  {
+   "task": "T2474",
+   "node": "P1.CONT.M3_spinor_limit"
+  },
+  {
+   "task": "T2474",
+   "node": "P1.CONT.M4_finite_size"
+  },
+  {
+   "task": "T2475",
+   "node": "P1.CONT.M1_continuum_limit"
+  },
+  {
+   "task": "T2475",
+   "node": "P1.CONT.M2_positivity_all_sizes"
+  },
+  {
+   "task": "T2480",
+   "node": "P1.CONT.M1_continuum_limit"
+  },
+  {
    "task": "T2481",
    "node": "X.X4"
   },
@@ -2033,6 +2309,214 @@
   {
    "task": "T2491",
    "node": "P1.N6"
+  },
+  {
+   "task": "T2501",
+   "node": "P2.L2.product"
+  },
+  {
+   "task": "T2502",
+   "node": "P2.L0.bd_action"
+  },
+  {
+   "task": "T2503",
+   "node": "P2.L0.bd_action"
+  },
+  {
+   "task": "T2504",
+   "node": "P2.L1.order_symmetry"
+  },
+  {
+   "task": "T2505",
+   "node": "P2.L2.dirac_candidate"
+  },
+  {
+   "task": "T2506",
+   "node": "P2.MAP.module"
+  },
+  {
+   "task": "T2507",
+   "node": "P2.L2.dirac_candidate"
+  },
+  {
+   "task": "T2508",
+   "node": "P2.L0.measure_selection"
+  },
+  {
+   "task": "T2509",
+   "node": "P2.L0.order_dimension"
+  },
+  {
+   "task": "T2510",
+   "node": "P2.L2.product"
+  },
+  {
+   "task": "T2511",
+   "node": "P2.L2.product"
+  },
+  {
+   "task": "T2519",
+   "node": "P2.L2.product"
+  },
+  {
+   "task": "T2520",
+   "node": "P2.L2.product"
+  },
+  {
+   "task": "T2522",
+   "node": "P3.L0.cfs_spin2"
+  },
+  {
+   "task": "T2523",
+   "node": "P3.L0.cfs_spin2"
+  },
+  {
+   "task": "T2524",
+   "node": "P3.L0.cfs_spin2"
+  },
+  {
+   "task": "T2524",
+   "node": "P3.L0.cfs_spin2_large_N"
+  },
+  {
+   "task": "T2525",
+   "node": "P3.MAP.octonion_fibre"
+  },
+  {
+   "task": "T2526",
+   "node": "P3.MAP.octonion_fibre"
+  },
+  {
+   "task": "T2527",
+   "node": "P3.L1.unitary_invariance"
+  },
+  {
+   "task": "T2528",
+   "node": "P3.L1.unitary_invariance"
+  },
+  {
+   "task": "T2529",
+   "node": "P3.L2.product"
+  },
+  {
+   "task": "T2530",
+   "node": "P3.L0.cfs_spin2_large_N"
+  },
+  {
+   "task": "T2531",
+   "node": "P6.L1.fold_spin2"
+  },
+  {
+   "task": "T2532",
+   "node": "P6.L1.boundary_state"
+  },
+  {
+   "task": "T2535",
+   "node": "P3.L0.cfs_spin2"
+  },
+  {
+   "task": "T2535",
+   "node": "P6.L1.fold_spin2"
+  },
+  {
+   "task": "T2544",
+   "node": "P3.L0.cfs_spin2"
+  },
+  {
+   "task": "T2547",
+   "node": "P4.MAP.chirality"
+  },
+  {
+   "task": "T2548",
+   "node": "P4.MAP.chirality"
+  },
+  {
+   "task": "T2549",
+   "node": "P4.MAP.chirality"
+  },
+  {
+   "task": "T2550",
+   "node": "P4.L1.opposite_action"
+  },
+  {
+   "task": "T2551",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2552",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2553",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2554",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2555",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2557",
+   "node": "P5.L1.diamond_reflection"
+  },
+  {
+   "task": "T2558",
+   "node": "P5.MAP.module"
+  },
+  {
+   "task": "T2559",
+   "node": "P5.L0.two_tier_cst"
+  },
+  {
+   "task": "T2561",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2561",
+   "node": "P5.MAP.chirality"
+  },
+  {
+   "task": "T2562",
+   "node": "P4.MAP.chirality"
+  },
+  {
+   "task": "T2562",
+   "node": "P5.MAP.chirality"
+  },
+  {
+   "task": "T2569",
+   "node": "P4.MAP.chirality"
+  },
+  {
+   "task": "T2570",
+   "node": "P5.MAP.chirality"
+  },
+  {
+   "task": "T2571",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2572",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2573",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2574",
+   "node": "P4.L1.two_tier_vectorlike"
+  },
+  {
+   "task": "T2575",
+   "node": "P4.MAP.chirality"
+  },
+  {
+   "task": "T2588",
+   "node": "P1.CONT.M1_continuum_limit"
   }
  ]
 }

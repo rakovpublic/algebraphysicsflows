@@ -88,3 +88,35 @@ V = b^−n P(x), x = b^−2, Q = nP + 2xP′. Native {Λ, B}: x* = −nΛ/((n+2)
 ## 13. Extension independence (Block K; `extension-independence-67`)
 
 55 pairs: 20 independent (scoped countermodels), 2 implied (definitional), 0 contradicted, 33 unknown. Largest proved pairwise-independent set {X2, X4, X7b, X8} (brute force, mask 788). Level-A minimal union {X5, X6, X7a, X7b, X8} (mask 992); Level-B union empty (no gate reachable). Joint independence proved only for X4.
+
+# Session67 Part 3 CURRENT — mathematical results (T2441–T2480, T2501–T2620)
+
+Input `2f6b0d8`. New operations (5): `higgs-product-67`, `fem-refinement-67`, `cst-order-67`, `cfs-spin2-67`, `two-tier-module-67`. NUMERICAL values are marked; all others exact.
+
+## 14. Higgs module of the product candidate (Block I)
+
+**Theorem I1.** At (face 5, alpha 3/4) the inner-fluctuation module Y (commuting with colour and J) has dim 16; the weak ad-Casimir equals the carrier doublet value on all of Y, colour and B-L act trivially, and End_g(Y) = M_4(C). Hence Y = C^2 (x) C^4 (4 complex doublets); one doublet is not native.
+
+**Theorem I2.** h > 0, so V = -a Tr Phi^2 + b Tr Phi^4 is bounded below; Tr Phi^4 >= (Tr Phi^2)^2/n with equality iff Phi^2 is scalar; at D0 the ratio is 1/n, so every global minimum has degenerate masses. Hessian at D0 (a = 2b): (8, 0, 8); kernel = {X D0 + D0 X = 0}; orbit 3, so 5 non-gauge flat directions; one massive value. Invariant ring: 16 quadratics, 136 quartics (spectral action fixes 1).
+
+**Proposition I3.** [D_KD (x) 1 + Gamma_KD (x) D0, 1 (x) a] = Gamma_KD (x) [D0, a]: the Yukawa operator is D0 (D0^2 = 1, universal); allowed Yukawa space dim 16 (generic: 4 classes); D invertible for every KD factor, index 0.
+
+## 15. Refinement (Block J; NUMERICAL unless stated)
+
+Kuhn T^3 P1 FEM: exact lambda_1 (consistent/lumped) 54/27 (L=3), 48/32 (L=4), 216/5/36 (L=6); order 2.00 and Richardson 4 pi^2 (rel. 2.6e-7). Heat kernel in [4h^2, 20.25h^2]: a0 = 0.910, d_s = 2.917; window x2: 0.947, 2.955 (window-unstable). Stacked S^3: lambda_1 V^(2/3) 21.08 -> 7.29 (k = 30) vs 21.91: no convergence. **Theorem J1 (exact).** One-step stacked M1 positivity requires kappa4 < -ln u*(m) -> -infinity.
+
+## 16. P2 orders (Block L)
+
+Exact: all labelled posets n = 3, 4, 5 (19, 219, 4231): uniform vs BD-weighted ordering fractions differ (n = 5: 2448/4231 vs 477383532/633153743). Retarded BD operator unipotent; Pauli-Jordan spectrum symmetric; incidence commutant = #components (module map non-selective). NUMERICAL: N = 1600, 200 sprinklings: 2D Myrheim-Meyer 1.99918 (s.e. 0.00153), midpoint 2.00575 (0.00247), ordering fraction 0.50036 (r(2) = 1/2); 4D Myrheim-Meyer 3.99966 (0.00440), midpoint 4.1308 (0.0087; finite-size bias), ordering fraction 0.10016 (r(4) = 1/10). 5% relative target met (95% half-widths 0.15% and 0.22%). Separate numpy sampler (N = 800, 20 seeds): 1.986 (0.007), 3.975 (0.021). NUMERICAL.
+
+## 17. CFS spin dimension 2 and octonionic fibre (Block M)
+
+**Theorem M1.** S_lb(N) = N^-2[16N + 4N(N-2)^2/(N-1)], attained by quaternionic-line simplices iff N <= 6; witnesses 176/35, 5, 400/81 for N = 7, 8, 9. Minimisers exist (compactness).
+
+**Theorem M2.** The left O-action on R^8 has commutant R and a unique (definite) invariant form: C^4 with its spin form is not an O-module. P6: Hom(E+, E-) = 128 at spin 2 (512 at spin 1).
+
+## 18. Two-Tier modules (Block N)
+
+O is an alternative bimodule over itself (168 non-zero associators; identities verified on generators); commuting right actions on C (x) H (x) O = C (x) H (dim 8). Colour (dim 8 in Der O = 14) commutes with the selector; structural Z2 exchanges eA and (1-e)A: vector-like (Z2-odd traces 0). Diamonds D_r: Aut = Z2, unique reflection map. T2561: UNKNOWN.
+
+Part 3 record counts: BLOCKED_WITH_EXACT_REASON 7, CONDITIONAL 1, NO_GO 18, NUMERICAL 6, OPEN 2, PARTIALLY_PROVEN 8, PROVEN_AND_IMPLEMENTED 98, PROVEN_COMPUTER_ASSISTED 19, UNKNOWN 1.

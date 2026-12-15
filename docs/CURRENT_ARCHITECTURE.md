@@ -123,3 +123,7 @@ This baseline is retained for comparison. Current code fixes registration/overlo
 
 - `mathematics.topology.Session67Part2Derivation` (registered in `CCDRFinitePathSession67Operations`, typed flows in `DAOModuleFlow`): `cdt-action-map-67` [kappa0, Delta, kappa4, alpha], `cdt-branch-67` [y, z, u, m <= 4, T <= 8, measure], `majorana-product-67` [face, alpha, w], `family-flux-67` [face, alpha, a, b, q], `lattice-twisted-index-67` [L, k], `radion-classify-67` [n, Lambda, B, C, F, p], `extension-independence-67` [mode]. All inputs explicit; extension flags are scenario inputs of the typed-graph queries only.
 - The typed-graph export carries `extension_independence` (relations with witnesses; unknown pairs listed, not counted).
+
+### Session67 Part 3 CURRENT: Part 3 operations
+
+- `mathematics.topology.Session67Part3Derivation` (registered in `CCDRFinitePathSession67Operations`, typed flows in `DAOModuleFlow`): `higgs-product-67` [face, alpha], `fem-refinement-67` [geom, size], `cst-order-67` [mode, N, d, S], `cfs-spin2-67` [mode, N], `two-tier-module-67` [r]. All inputs explicit; NUMERICAL rows are marked in the Javadoc.

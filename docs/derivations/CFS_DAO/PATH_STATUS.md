@@ -4,12 +4,15 @@
 
 ## Session67 Part 1 — typed graph status (T2121–T2250, T2291–T2330; input 2044a3f)
 
-Status counts on this path: DERIVED 2, CONDITIONAL 2, BLOCKED 7, OPEN 6. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
+Status counts on this path: DERIVED 3, CONDITIONAL 2, NO_GO_SCOPED 2, BLOCKED 7, OPEN 7. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
 
 | Layer | Node | Status | Conditional on | Regime | Evidence | Scope |
 |---|---|---|---|---|---|---|
 | L0 | `P3.L0.cfs_rank_one` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | finite/algebraic root |
 | L0 | `P3.CONT.dynamics` | OPEN | - | CONTINUUM | NONE | continuum dynamics of P3 |
+| L0 | `P3.L0.cfs_spin2` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | spin dimension 2 (rank-two x = 2P on C^4): S_lb(N) = N^-2[16N + 4N(N-2)^2/(N-1)] attained iff N <= 6 (quaternionic-line simplex); minimiser exists (compactness) |
+| L0 | `P3.L0.cfs_spin2_large_N` | OPEN | - | FINITE_EXACT | NONE | N >= 7: bracket [S_lb, witness] open |
+| L1 | `P3.L1.unitary_invariance` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | S depends only on overlaps: U(4)-invariant, no native fundamental-symmetry or chirality datum |
 | L2 | `P3.L2.product` | OPEN | - | FINITE_EXACT | NONE | product spectral triple on P3 |
 | L4 | `P3.L4.higgs` | OPEN | - | FINITE_EXACT | NONE | one Higgs doublet |
 | L5 | `P3.L5.families` | OPEN | - | FINITE_EXACT | NONE | three families |
@@ -18,6 +21,7 @@ Status counts on this path: DERIVED 2, CONDITIONAL 2, BLOCKED 7, OPEN 6. SM NOT_
 | MAP | `P3.MAP.internal` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | identity map of the finite internal algebra (regulator-independent) |
 | MAP | `P3.MAP.gauge` | CONDITIONAL | X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | gauge content transferred with the internal algebra |
 | MAP | `P3.MAP.chirality` | OPEN | - | FINITE_EXACT | NONE | no theorem transferring chirality/species to this regulator |
+| MAP | `P3.MAP.octonion_fibre` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | O left action on R^8 = C^4: commutant R, no commuting complex structure, only definite (8,0) invariant form: no O-module compatible with the (2,2) spin form |
 | GATE | `P3.N1` | BLOCKED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | chiral fermion carrier |
 | GATE | `P3.N2` | CONDITIONAL | X.X7a, X.X7b | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | gauge group, global form, hypercharge |
 | GATE | `P3.N3` | BLOCKED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | three families |

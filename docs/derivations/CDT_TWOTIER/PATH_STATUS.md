@@ -4,12 +4,14 @@
 
 ## Session67 Part 1 — typed graph status (T2121–T2250, T2291–T2330; input 2044a3f)
 
-Status counts on this path: DERIVED 2, CONDITIONAL 2, BLOCKED 7, OPEN 6. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
+Status counts on this path: DERIVED 3, CONDITIONAL 2, NO_GO_SCOPED 1, BLOCKED 7, OPEN 6. SM NOT_DERIVED; gates derived on this path: 0/6. Nothing is transferred from another path without a MAP node.
 
 | Layer | Node | Status | Conditional on | Regime | Evidence | Scope |
 |---|---|---|---|---|---|---|
 | L0 | `P4.L0.two_tier_cdt` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | finite/algebraic root |
 | L0 | `P4.CONT.dynamics` | OPEN | - | CONTINUUM | NONE | continuum dynamics of P4 |
+| L1 | `P4.L1.opposite_action` | DERIVED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | alternative-bimodule identities hold on generators; commuting right action on C x H x O is exactly C x H (dim 8), O-part only R |
+| L1 | `P4.L1.two_tier_vectorlike` | NO_GO_SCOPED | - | FINITE_EXACT | EXACT_FINITE_CERTIFICATE | colour commutes with the selector; Z2 (algebra automorphism) maps eA onto (1-e)A: vector-like halves, no native Z2 breaking (left-module/selector class) |
 | L2 | `P4.L2.product` | OPEN | - | FINITE_EXACT | NONE | product spectral triple on P4 |
 | L4 | `P4.L4.higgs` | OPEN | - | FINITE_EXACT | NONE | one Higgs doublet |
 | L5 | `P4.L5.families` | OPEN | - | FINITE_EXACT | NONE | three families |

@@ -2191,4 +2191,24 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> extensionIndependence67(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.extension-independence-67");
     }
+    /** T2441-T2460. higgs-product-67. Input [face, alpha]. (Session 67 Part 3) */
+    public static IAlgebraFlow<RationalMatrix> higgsProduct67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.higgs-product-67");
+    }
+    /** T2461-T2480. fem-refinement-67. Input [geom, size]. (Session 67 Part 3) */
+    public static IAlgebraFlow<RationalMatrix> femRefinement67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fem-refinement-67");
+    }
+    /** T2501-T2520. cst-order-67. Input [mode, N, d, S]. (Session 67 Part 3) */
+    public static IAlgebraFlow<RationalMatrix> cstOrder67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-order-67");
+    }
+    /** T2521-T2545. cfs-spin2-67. Input [mode, N]. (Session 67 Part 3) */
+    public static IAlgebraFlow<RationalMatrix> cfsSpin267(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-spin2-67");
+    }
+    /** T2546-T2575. two-tier-module-67. Input [r]. (Session 67 Part 3) */
+    public static IAlgebraFlow<RationalMatrix> twoTierModule67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.two-tier-module-67");
+    }
 }

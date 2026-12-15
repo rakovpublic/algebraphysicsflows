@@ -45,3 +45,23 @@ BLOCKED Part 2 tasks: T2262, T2265, T2275, T2276, T2340, T2348, T2357, T2358, T2
 ## Not in Parts 1+2
 
 Blocks I, J, L, M, N, O, P (Part 3): T2441–T2480, T2501–T2620.
+
+## Session67 Part 3 CURRENT — gaps after Part 3
+
+| Gap | Status | Missing |
+|---|---|---|
+| Higgs multiplicity (one doublet) | NO_GO_SCOPED natively | selector of a line in C^4 (decision H1) |
+| Higgs mass spectrum | NO_GO_SCOPED (degenerate) | non-spectral potential (H2) |
+| Non-universal Yukawa | UNDERDETERMINED | selection in the 16-dim Yukawa space (Y1) |
+| Family Yukawa (X8) | BLOCKED | index > 1 construction |
+| M-1 .. M-4 | OPEN | 4D slab FEM, Whitney forms (B14), running kappa4 |
+| Whitney Dirac (T2470) | BLOCKED | Whitney 1-/2-form mass matrices |
+| P2 Dirac / symmetry / measure | NO_GO / UNDET | P2 extensions P2.X1-X4 |
+| CFS large N (N >= 7), CFS-A bracket | OPEN | exact certificates |
+| CFS-DA/O coupling | NO_GO_SCOPED on C^4 | different fibre / non-C-linear coupling |
+| P6 fold selection | UNDERDETERMINED | non-invariant datum |
+| P4 CDT-Two-Tier map (T2547-T2549) | BLOCKED | CDT-native bimodule source |
+| P5 module maps beyond degree 2 | OPEN | construction |
+| P4/P5 independence (T2561) | UNKNOWN | countermodels / no-map theorems |
+
+The T2148 suggestion map of Part 1 is unchanged.
