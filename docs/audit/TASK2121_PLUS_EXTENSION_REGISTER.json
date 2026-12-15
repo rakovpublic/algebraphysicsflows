@@ -1,0 +1,464 @@
+{
+ "schema": "ccdr-extension-register-v3",
+ "session": "67 Part 1",
+ "date": "2026-12-15",
+ "basis_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
+ "operation": "CCDRFinitePath.extension-register-67 (Session67TypedGraph)",
+ "author_approved_all": false,
+ "necessity_semantics": {
+  "F": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+  "S": "scoped no-go only: a native derivation remains possible outside the tested construction"
+ },
+ "note": "scenario_enabled is a counterfactual query input only; no entry is author-adopted.",
+ "load_bearing_single": {
+  "X.X1a": [],
+  "X.X1b": [],
+  "X.X2": [
+   "P1.L0.m1rep_positivity_finite",
+   "P1.L0.measure_M1rep",
+   "P1.L0.transfer_rp_finite"
+  ],
+  "X.X3": [
+   "P1.L0.wick"
+  ],
+  "X.X4": [
+   "P1.L0.scale"
+  ],
+  "X.X5": [
+   "P1.L1.single_species"
+  ],
+  "X.X6": [
+   "P1.L2.product_triple"
+  ],
+  "X.X7a": [
+   "P1.L4.majorana_block"
+  ],
+  "X.X7b": [],
+  "X.X8": [
+   "P1.L5.three_families"
+  ],
+  "X.X9": [
+   "P1.L6.radion_stable"
+  ]
+ },
+ "pairwise_synergy": {
+  "X.X1a+X.X1b": 1,
+  "X.X7a+X.X7b": 13
+ },
+ "P1_minimum_repair_set_all_extensions": [
+  "P1.CONT.M1_continuum_limit",
+  "P1.CONT.M2_positivity_all_sizes",
+  "P1.L0.critical_point",
+  "P1.L4.ewsb",
+  "P1.L4.one_higgs_doublet"
+ ],
+ "extensions": [
+  {
+   "id": "X1a",
+   "graph_node": "X.X1a",
+   "candidate_content": "Locality restricted to count/Regge actions (exclude higher hinge terms)",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1755",
+    "T1759-T1762",
+    "T2138: count family 3-dimensional at fixed T",
+    "T2181: upward-closure lemma"
+   ],
+   "scope": "CDT count/Regge class, all m",
+   "proof_obligation": "Show excluded hinge terms irrelevant at the chosen critical point, or keep as a declared choice",
+   "alternatives": [
+    "count/Regge action (candidate)",
+    "hinge-local higher terms (curvature-squared, R^2-type)",
+    "non-local terms"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X1b",
+   "graph_node": "X.X1b",
+   "candidate_content": "Choice of (kappa0, Delta) and phase; kappa4 critical; count action (k0,k41,k32)",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1752-T1758",
+    "T2246: running coupling would belong here"
+   ],
+   "scope": "P1 L0 couplings",
+   "proof_obligation": "Locate a critical point natively or keep as declared choice",
+   "alternatives": [
+    "(kappa0, Delta) in the de Sitter phase with kappa4 critical (candidate)",
+    "running coupling u(m) > u*(m) (Block C T2246)",
+    "other phase"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X2",
+   "graph_node": "X.X2",
+   "candidate_content": "Measure = M1 (labelled/|Aut| = 1/C(T)) extended to the non-stacked ensemble",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1763-T1770",
+    "F67-1 (T2126-T2130): M1 not PD at m = 4, u = 1",
+    "T2209: sup u* = infinity (NO_GO_SCOPED at fixed coupling)",
+    "T2220-T2222: M0/G1 thresholds, G4 never PD",
+    "T2230: texts do not decide labelled vs unlabelled"
+   ],
+   "scope": "stacked and all-layer transfer, m <= 6 / m <= 3",
+   "proof_obligation": "Derive the measure from the CCDR texts or keep as declared choice; positivity does not select it",
+   "alternatives": [
+    "M1 labelled/|Aut| = 1/C(T) (candidate; stacked PD iff u > u*(m), u* unbounded)",
+    "M0 unlabelled (PD above its own threshold, singular at m = 1, u = 1)",
+    "G1 (PD above its own threshold)",
+    "G4 (never PD: excluded by exact certificate)",
+    "all-layer M1 (no PD window from m = 2 with flips / m = 3)",
+    "two-step transfer T^2 (trivially PSD; selects nothing)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X3",
+   "graph_node": "X.X3",
+   "candidate_content": "Wick prescription alpha -> -alpha with a_s, a_t conventions",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1751",
+    "T1762"
+   ],
+   "scope": "P1 L0",
+   "proof_obligation": "Derive the Wick map natively (Part 2 Block D)",
+   "alternatives": [
+    "alpha -> -alpha with a_s, a_t conventions (candidate)",
+    "other analytic continuation"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X4",
+   "graph_node": "X.X4",
+   "candidate_content": "Scale-setting datum",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1761",
+    "T1795"
+   ],
+   "scope": "P1 L0",
+   "proof_obligation": "Identify a native scale or declare the datum",
+   "alternatives": [
+    "external scale datum (candidate)",
+    "none (dimensionless predictions only)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X5",
+   "graph_node": "X.X5",
+   "candidate_content": "Species lift: complexification or irreducible Q(sqrt5,sqrt13) transport",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A+M",
+   "layer": "L1",
+   "evidence": [
+    "T1805-T1808",
+    "T1608",
+    "T1617",
+    "T2134/T2302: polarisation leaves 2 tastes (M_2(Q(i)))",
+    "T2303: holonomies reduce the commutant to L"
+   ],
+   "scope": "doubled KD carrier, face 5, alpha = 3/4, field Q(i)",
+   "proof_obligation": "Derive 2 -> 1 taste reduction natively or keep the lift",
+   "alternatives": [
+    "complexification + polarisation e+ (4 -> 2 tastes, Session 67)",
+    "irreducible Q(sqrt5,sqrt13) transport (untested in Part 1)",
+    "a further native 2 -> 1 reduction (OPEN)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X6",
+   "graph_node": "X.X6",
+   "candidate_content": "Carrier / product-grading premise (Axiom SS; J as product imaginary unit)",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A+M",
+   "layer": "L2",
+   "evidence": [
+    "T911",
+    "T1635",
+    "F67-2/F67-A (T2131, T2293): native D0 anticommutes with Gamma_int; product grading native",
+    "T2296: first order fails for C(V)(x)A_F"
+   ],
+   "scope": "product with native D0, face 5, alpha = 3/4, CDT complex T = 3, m = 1",
+   "proof_obligation": "Derive the first-order/algebra choice natively",
+   "alternatives": [
+    "product D = D_KD(x)1 + Gamma_KD(x)D0 with algebra 1(x)A_F (first order holds)",
+    "full algebra C(V)(x)A_F (first order fails; no unitary front/back J)",
+    "other carrier"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X7a",
+   "graph_node": "X.X7a",
+   "candidate_content": "Existence of gauge-covariant real first-order Majorana block (A_M)",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A+M",
+   "layer": "L3",
+   "evidence": [
+    "T1557",
+    "T1558"
+   ],
+   "scope": "P1 L3",
+   "proof_obligation": "Construct the Majorana block natively",
+   "alternatives": [
+    "gauge-covariant real first-order Majorana block (candidate)",
+    "none"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X7b",
+   "graph_node": "X.X7b",
+   "candidate_content": "Vacuum selects sigma != 0 (breaks B-L, fixes hypercharge ray)",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "M_else_A",
+   "layer": "L3",
+   "evidence": [
+    "T1629",
+    "T1630",
+    "T1725-T1732"
+   ],
+   "scope": "P1 L3",
+   "proof_obligation": "Derive sigma != 0 from a native potential",
+   "alternatives": [
+    "sigma != 0 vacuum (candidate)",
+    "sigma = 0 (B-L unbroken)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X8",
+   "graph_node": "X.X8",
+   "candidate_content": "Family source giving chiral index 3",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "M_else_A",
+   "layer": "L5",
+   "evidence": [
+    "T1563",
+    "T1649-T1656",
+    "T1592",
+    "T2135: round lens/Hopf sectors closed (Lichnerowicz)"
+   ],
+   "scope": "P1 L5",
+   "proof_obligation": "Find a native family source with index 3",
+   "alternatives": [
+    "flux / T^2 / genus family source (untested)",
+    "round lens / Hopf (CLOSED: Lichnerowicz, positive scalar curvature)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  },
+  {
+   "id": "X9",
+   "graph_node": "X.X9",
+   "candidate_content": "Radion stabiliser (second potential term)",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "M_else_A",
+   "layer": "L6",
+   "evidence": [
+    "T1801-T1804",
+    "T1562",
+    "T2139: only declared radion parameter sets tested"
+   ],
+   "scope": "P1 L6",
+   "proof_obligation": "Derive a stabilising second term",
+   "alternatives": [
+    "second potential term (candidate)",
+    "derived two-term potential (Session 65 criterion; Part 2 Block H)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "UNKNOWN",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN"
+   },
+   "independence_note": "to be filled by Block K (Part 2)"
+  }
+ ]
+}

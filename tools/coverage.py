@@ -242,6 +242,10 @@ def main():
     args = parser.parse_args()
     data = json.loads(DATABASE.read_text(encoding="utf-8"))
     errors = validate(data)
+    import sys as _sys
+    _sys.path.insert(0, str(ROOT / "tools" / "session67"))
+    from check_typed_graph import errors as session67_checks  # Session 67 (T2122, T2177): pax_global_header untracked, typed-graph schema
+    errors += session67_checks()
     if not errors:
         for path, content in reports(data).items():
             target = ROOT / path

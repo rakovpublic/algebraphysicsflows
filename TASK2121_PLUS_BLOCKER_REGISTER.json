@@ -1,0 +1,120 @@
+{
+ "session": 67,
+ "part": 1,
+ "date": "2026-12-15",
+ "input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
+ "input_parent": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "author_approved": false,
+ "paths": "P1-P6 independent; nothing transferred between paths without an explicit MAP node",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_part": "Part 2: Blocks D, F, G, H, K (T2251-T2290, T2331-T2440, T2481-T2500)",
+ "blockers": [
+  {
+   "id": "B1",
+   "previous": "S66 B1",
+   "title": "Action selection",
+   "status": "UNDERDETERMINED (unchanged)",
+   "exact_reason": "count rank 4 = (N0,N41,N32,T); hinge-local freedom; X1a/X1b are candidate specifications, not forced",
+   "missing": "author choice X1a/X1b"
+  },
+  {
+   "id": "B2",
+   "previous": "S66 B2",
+   "title": "Measure selection",
+   "status": "CORRECTED (F67-1)",
+   "exact_reason": "Unconditional 'reflection positivity selects M1' FALSIFIED at m = 4, u = 1. Certified: stacked M1 PD iff u > u*(m), u*(m) algebraic, non-decreasing, unbounded (NO_GO_SCOPED at fixed coupling); M0, G1 PD above their own thresholds; G4 never PD; all-layer M1 has no window from m = 2 (flips) / m = 3. Positivity selects no measure; labelled vs unlabelled undecided by the texts.",
+   "missing": "author choice X2; running coupling or different transfer (Part 2 Block D)"
+  },
+  {
+   "id": "B3",
+   "previous": "S66 B3",
+   "title": "Wick prescription",
+   "status": "BLOCKED (unchanged)",
+   "exact_reason": "alpha -> -alpha not derived",
+   "missing": "Part 2 Block D"
+  },
+  {
+   "id": "B4",
+   "previous": "S66 B4",
+   "title": "Scale",
+   "status": "BLOCKED (unchanged)",
+   "exact_reason": "no native scale",
+   "missing": "X4"
+  },
+  {
+   "id": "B5",
+   "previous": "S66 B5",
+   "title": "Continuum / metric refinement",
+   "status": "OPEN (M-1)",
+   "exact_reason": "Chebyshev no-go scoped to two-length-class subdivisions",
+   "missing": "Part 3 Block J"
+  },
+  {
+   "id": "B6",
+   "previous": "S66 B6",
+   "title": "Infinite-volume control",
+   "status": "OPEN (M-2, M-4)",
+   "exact_reason": "sup u* = infinity: one-step positivity at fixed coupling impossible",
+   "missing": "Part 3 Block J"
+  },
+  {
+   "id": "B7",
+   "previous": "S66 B7",
+   "title": "Radion stabilisation",
+   "status": "BLOCKED (unchanged)",
+   "exact_reason": "declared parameter sets only",
+   "missing": "Part 2 Block H"
+  },
+  {
+   "id": "B8a",
+   "previous": "S66 B8",
+   "title": "Species projector",
+   "status": "RESOLVED as polarisation (F67-3)",
+   "exact_reason": "e+H (+) J e+H with J e+ J^-1 = 1 - e+; 2 tastes remain on e+H (module decomposition)",
+   "missing": "X5 for 2 -> 1"
+  },
+  {
+   "id": "B8b",
+   "previous": "S66 B8",
+   "title": "Product Dirac operator",
+   "status": "PARTIALLY_RESOLVED (F67-2)",
+   "exact_reason": "D = D_KD(x)1 + Gamma_KD(x)D0 built with native D0: {D,Gamma} = 0, KO-6 signs, internal first order vacuous; first order fails for C(V)(x)A_F (no unitary front/back J)",
+   "missing": "X6; gauge algebra and fluctuations (Part 3 Block I)"
+  },
+  {
+   "id": "B9",
+   "previous": "S66 B9",
+   "title": "RVM coefficients",
+   "status": "BLOCKED (unchanged)",
+   "exact_reason": "-",
+   "missing": "Part 2 Block H"
+  },
+  {
+   "id": "B10",
+   "previous": "S66 B10",
+   "title": "SM gates 0/36",
+   "status": "BLOCKED (unchanged)",
+   "exact_reason": "typed-graph queries: 0 derived; counterfactually with all extensions P1 N1-N3 and P2-P6 N2 hold",
+   "missing": "M-1, M-2, critical point, EWSB, one Higgs doublet"
+  },
+  {
+   "id": "B11",
+   "previous": "S66 B11",
+   "title": "P2 structure",
+   "status": "BLOCKED (unchanged)",
+   "exact_reason": "-",
+   "missing": "Part 3 Block L"
+  },
+  {
+   "id": "B12",
+   "previous": "S66 B12",
+   "title": "P3 / P4-P6 carrier maps",
+   "status": "BLOCKED (unchanged)",
+   "exact_reason": "P3 obstruction scoped to spin dimension 1",
+   "missing": "Part 3 Blocks M, N"
+  }
+ ]
+}

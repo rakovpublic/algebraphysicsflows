@@ -1,0 +1,44 @@
+{
+ "session": 67,
+ "part": 1,
+ "date": "2026-12-15",
+ "input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
+ "input_parent": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "author_approved": false,
+ "paths": "P1-P6 independent; nothing transferred between paths without an explicit MAP node",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_part": "Part 2: Blocks D, F, G, H, K (T2251-T2290, T2331-T2440, T2481-T2500)",
+ "falsifications": [
+  {
+   "id": "F67-1",
+   "target": "Session 66 T1862 / T1892 / T1893 and B2 headline",
+   "finding": "Stacked M1 at m = 4, (y,z,u) = (1/2,1,1) has inertia (12,1,0); 'reflection positivity selects M1' is false as an unconditional statement; T1893 ln(T^2) needs T invertible.",
+   "consequence": "B2 corrected; M1 PD iff u > u*(m), u* unbounded",
+   "evidence": "measure-comparison-67, m1-threshold-67; verify_session67 C2-C8"
+  },
+  {
+   "id": "F67-2",
+   "target": "Session 66 T1960 / T1970 'no native D_F'",
+   "finding": "A native internal D0 (Session57P1Derivation.data) exists; the S66 statement holds only for the doubled spinor carrier.",
+   "consequence": "B8 split into B8a / B8b; product candidate built",
+   "evidence": "product-triple-67; verify_session67 E1"
+  },
+  {
+   "id": "F67-3",
+   "target": "Session 66 T1965 requirement of a J-invariant projector",
+   "finding": "The real-structure condition is J P J^-1 = 1 - P (polarisation), which e+ satisfies; J-invariance was the wrong requirement.",
+   "consequence": "B8a resolved as polarisation; 2 tastes remain",
+   "evidence": "species-polarisation-67; verify_session67 E5, E6"
+  },
+  {
+   "id": "F67-A",
+   "target": "External audit premise (A4 / T2293): 'D0 commutes with Gamma_int'",
+   "finding": "{D0,Gamma_int} = 0 and [D0,Gamma_int] != 0; the phrase Comm(colour, J, Gamma, D0) in the S57 Javadoc denotes a commutant of four operators.",
+   "consequence": "product grading holds; no grading obstruction",
+   "evidence": "product-triple-67; verify_session67 E1, E2"
+  }
+ ]
+}

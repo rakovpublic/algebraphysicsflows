@@ -1,0 +1,113 @@
+{
+ "session": "67 Part 1",
+ "date": "2026-12-15",
+ "branch": "ccdr-derivation-audit",
+ "tip": "2044a3f10b541b6b97930c2bd836ef13125d070c",
+ "parent": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "tree_tracked_files": 15651,
+ "author_metadata": "Your Name <you@example.com> (placeholder, unchanged)",
+ "worktree_clean_at_clone": true,
+ "true_task_pointer": "T2121",
+ "reproduced_checks": {
+  "maven_compile_baseline": "exit 0",
+  "session66_verifier": "42/42, 150.9 s (docs/audit/evidence/session67/s66_verifier_rerun.json)",
+  "s66_delta": "35 files, +10327 / -21 (git diff 1935038..2044a3f)",
+  "six_path_graph_66_regression": "35 = 9/3/2/14/7 (focused test t2151TypedGraph)"
+ },
+ "audit_findings": {
+  "A1": {
+   "finding": "pax_global_header tracked again",
+   "disposition": "CONFIRMED; removed (git rm --cached); guard in coverage.py --check",
+   "tasks": [
+    "T2122"
+   ]
+  },
+  "A2": {
+   "finding": "compile and verifier reproduce",
+   "disposition": "CONFIRMED (compile exit 0; 42/42)",
+   "tasks": [
+    "T2121",
+    "T2125"
+   ]
+  },
+  "A3": {
+   "finding": "M1 (12,1,0) at m = 4, (1/2,1,1); B2 headline falsified",
+   "disposition": "CONFIRMED and extended: congruence theorem, unique crossing, u* algebraic m <= 6, sup u* = infinity; F67-1",
+   "tasks": [
+    "T2126-T2130",
+    "T2201-T2250"
+   ]
+  },
+  "A4": {
+   "finding": "native D0 exists; B8 split",
+   "disposition": "CONFIRMED (F67-2); premise '[D0,Gamma_int] = 0' CORRECTED: {D0,Gamma_int} = 0 (F67-A); product candidate built",
+   "tasks": [
+    "T2131",
+    "T2132",
+    "T2291-T2330"
+   ]
+  },
+  "A5": {
+   "finding": "e+- may be the particle/antiparticle polarisation",
+   "disposition": "CONFIRMED (F67-3): J e+ J^-1 = 1 - e+; 2 tastes remain",
+   "tasks": [
+    "T2133",
+    "T2134",
+    "T2300-T2307"
+   ]
+  },
+  "A6": {
+   "finding": "lens/Hopf positive curvature forbids harmonic spinors",
+   "disposition": "CONFIRMED; sectors closed for X8",
+   "tasks": [
+    "T2135"
+   ]
+  },
+  "A7": {
+   "finding": "P3 obstruction scoped to spin dimension 1",
+   "disposition": "CONFIRMED; changes at spin dimension 2 listed",
+   "tasks": [
+    "T2136"
+   ]
+  },
+  "A8": {
+   "finding": "six-path graph untyped; P2-P6 declared",
+   "disposition": "FIXED by the typed graph (statuses computed, path isolation)",
+   "tasks": [
+    "T2137",
+    "T2151-T2200"
+   ]
+  },
+  "A9": {
+   "finding": "fourth count direction is T",
+   "disposition": "PARTIALLY CONFIRMED: rank(N0,N41,N32,T) = 4 and the action family is 3-dimensional at fixed T; joint 11-column rank not recomputed",
+   "tasks": [
+    "T2138"
+   ]
+  },
+  "A10": {
+   "finding": "only declared radion parameters tested",
+   "disposition": "CONFIRMED; untested region listed; derived exponents in Part 2 Block H",
+   "tasks": [
+    "T2139"
+   ]
+  }
+ },
+ "mapping": {
+  "S66 Next: M1 extended non-stacked transfer with flips": "T2201-T2205, T2219 (done)",
+  "S66 Next: B8 native finite Dirac operator": "T2131, T2132, T2291-T2330 (done in Part 1, Higgs/Yukawa Part 3 Block I)",
+  "S66 Next: push by the author": "unchanged (no credentials); local commit only",
+  "remaining-work report M-1 continuum limit": "typed node P1.CONT.M1_continuum_limit; Part 3 Block J",
+  "remaining-work report M-2 positivity at all sizes": "P1.CONT.M2_positivity_all_sizes; T2209 (sup u* = infinity)",
+  "remaining-work report M-3 continuum spinor limit": "P1.CONT.M3_spinor_limit; Part 3 Block J (gap register: Level-A placement)",
+  "remaining-work report M-4 finite-size scaling": "P1.CONT.M4_finite_size; Part 3 Block J",
+  "extension ledger v2 / register v2 X1a-X9": "TASK2121_PLUS_EXTENSION_REGISTER.json (v3); author packet; Block K (Part 2) for independence",
+  "audit A1-A10": "see audit_findings"
+ },
+ "s66_graph_migration": {
+  "source": "six-path-graph-66 (35 nodes)",
+  "rule": "23 Session 65 node names and 12 NODES_66 each map to one typed node (same name prefix in session67-typed-graph.tsv) or are merged; species node reclassified (F67-3)",
+  "older_graphs": "Sessions 52-62 P1 graphs superseded at the Session 63 reset (merged/obsolete); Sessions 63-65 contained in the Session 66 graph"
+ },
+ "implementation_order": "Part 1: A -> B -> C -> E; Part 2: D, F, G, H, K; Part 3: I, J, L, M, N, O, P"
+}

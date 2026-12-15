@@ -111,3 +111,10 @@ they are not solved by labeling an arbitrary Java object with a mathematical nam
 ## Changes since the audit
 
 This baseline is retained for comparison. Current code fixes registration/overload dispatch, shared flow state and flat transfers; adds native scalar/flat unary support; and changes ILeftProjectionOperation to A x B -> IAlgebraItem<B> as requested. Concrete builders in algebra/concrete register implementations from operations directly in MathTool. The optional mathematics.core prototype is not their executor. See [the current operation model](MATHEMATICAL_OPERATION_MODEL.md) and [implementation status](IMPLEMENTATION_STATUS.md) for current contracts and limits.
+
+### Session67 Part 1 CURRENT: typed derivation graph API
+
+- `mathematics.topology.Session67TypedGraph` reads `groupimp/src/main/resources/mathematics/session67-typed-graph.tsv` (id, path, layer, regime, kind, own claim, evidence grade, all_of, any_of, continuum_required, level, source, operation, scope) and computes statuses by fixpoint propagation (AND over all_of, OR over complete any_of alternatives, CONTINUUM regime required for continuum_required, CONDITIONAL_ON unions, NUMERICAL propagation). `validate()` rejects cycles, missing evidence, cross-path edges without a MAP node.
+- Registered operations `CCDRFinitePath.typed-graph-67` (query 0 counts, 1 nodes, 2 scenario mask, 3 rule probes, 4 cuts/repair) and `CCDRFinitePath.extension-register-67` (single-extension changes, pairwise synergy, minimal scenarios); typed flows `DAOModuleFlow.typedGraph67`, `DAOModuleFlow.extensionRegister67`. Scenario masks are explicit inputs; statuses never depend on them; author_approved is always false.
+- Export `docs/audit/TASK2121_PLUS_TYPED_GRAPH.json` (schema `TASK2121_PLUS_TYPED_GRAPH.schema.json`) by `tools/session67/typed_graph.py`; `tools/coverage.py --check` runs `tools/session67/check_typed_graph.py` (schema, export freshness, pax_global_header guard).
+- Measure / product operations: `m1-threshold-67`, `measure-comparison-67`, `m1-all-layer-67`, `reflection-transfer-67`, `product-triple-67`, `species-polarisation-67` (Session67Derivation).

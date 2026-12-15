@@ -1,0 +1,731 @@
+{
+ "session": 66,
+ "tasks": "T1821-T2120",
+ "checks": [
+  {
+   "check": "K1 D4: 24 roots, det Cartan 4, tau order 3 / det 1, preserves roots and Cartan, cycles V,S,C (outer)",
+   "pass": true,
+   "detail": "(4, 1, True)"
+  },
+  {
+   "check": "K1 A4: Cartan determinant 5 (no isometry with D4, det 4)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "K1 crystallographic restriction: rank 4 orders {1,2,3,4,5,6,8,10,12}; rank 2 {1,2,3,4,6}",
+   "pass": true,
+   "detail": "[1, 2, 3, 4, 5, 6, 8, 10, 12]"
+  },
+  {
+   "check": "K1 brute-force GL(2,Z) finite orders = {1,2,3,4,6} (independent of psi)",
+   "pass": true,
+   "detail": "[1, 2, 3, 4, 6]"
+  },
+  {
+   "check": "J1 Fano octonions: alternative (basis and random integer elements), composition, non-associative",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "J1 Der(O)=14, stab(e7)=8, so(8) cap comm(L_e7)=16, envelope 64, comm(L_O)=1, comm(L_O,R_O)=1",
+   "pass": true,
+   "detail": "(14, 8, 16, 64, 1, 1)"
+  },
+  {
+   "check": "J1 comm(L_C)=2, comm(L_H)=4, comm(L_H,R_H)=1; DIRECT 64x64 left commutant of C(x)H(x)O = 8 (mod p rank); selector idempotent, Z2 maps e -> 1-e",
+   "pass": true,
+   "detail": "(2, 4, 1, 8, np.True_, np.True_)"
+  },
+  {
+   "check": "I1 N=2: S_lb = 4, witness S = 4, numerical minimum 4.000001 in [S_lb, S_w]",
+   "pass": true,
+   "detail": "('4', '4', np.float64(4.000001))"
+  },
+  {
+   "check": "I1 N=3: S_lb = 3, witness S = 3, numerical minimum 3.000000 in [S_lb, S_w]",
+   "pass": true,
+   "detail": "('3', '3', np.float64(3.0))"
+  },
+  {
+   "check": "I1 N=4: S_lb = 8/3, witness S = 8/3, numerical minimum 2.666667 in [S_lb, S_w]",
+   "pass": true,
+   "detail": "('8/3', '8/3', np.float64(2.666667))"
+  },
+  {
+   "check": "I1 N=5: S_lb = 5/2, witness S = 67/25, numerical minimum 2.680000 in [S_lb, S_w]",
+   "pass": true,
+   "detail": "('5/2', '67/25', np.float64(2.68))"
+  },
+  {
+   "check": "I1 N=6: S_lb = 12/5, witness S = 8/3, numerical minimum 2.666667 in [S_lb, S_w]",
+   "pass": true,
+   "detail": "('12/5', '8/3', np.float64(2.666667))"
+  },
+  {
+   "check": "I1 Pauli orthonormal triple: S = 4 > 3 = S_lb(3)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F1 L(1,1) eps=1: eta(0) = 0 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(0, [0], [0])"
+  },
+  {
+   "check": "F1 L(2,1) eps=1: eta(0) = -1/4 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(-1/4, [-1/4, 1/4], [-1/4, 1/4])"
+  },
+  {
+   "check": "F1 L(2,1) eps=-1: eta(0) = 1/4 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(1/4, [-1/4, 1/4], [-1/4, 1/4])"
+  },
+  {
+   "check": "F1 L(3,1) eps=1: eta(0) = -4/9 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(-4/9, [-4/9], [-4/9])"
+  },
+  {
+   "check": "F1 L(4,1) eps=1: eta(0) = -5/8 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(-5/8, [-5/8, 3/8], [-5/8, 3/8])"
+  },
+  {
+   "check": "F1 L(4,1) eps=-1: eta(0) = 3/8 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(3/8, [-5/8, 3/8], [-5/8, 3/8])"
+  },
+  {
+   "check": "F1 L(5,1) eps=1: eta(0) = -4/5 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(-4/5, [-4/5], [-4/5])"
+  },
+  {
+   "check": "F1 L(5,2) eps=1: eta(0) = 0 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(0, [0], [0])"
+  },
+  {
+   "check": "F1 L(5,3) eps=1: eta(0) = 0 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(0, [0], [0])"
+  },
+  {
+   "check": "F1 L(7,3) eps=1: eta(0) = -4/7 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(-4/7, [-4/7], [-4/7])"
+  },
+  {
+   "check": "F1 L(6,1) eps=1: eta(0) = -35/36 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(-35/36, [-35/36, 19/36], [-35/36, 19/36])"
+  },
+  {
+   "check": "F1 L(6,1) eps=-1: eta(0) = 19/36 (generating function); orientation reversal L(p,-q) negates the eta multiset over spin structures",
+   "pass": true,
+   "detail": "(19/36, [-35/36, 19/36], [-35/36, 19/36])"
+  },
+  {
+   "check": "F1 S^3 multiplicities (k+1)(k+2) for both chiralities, eta(S^3) = 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F1 smallest Dirac level |lambda| = k + 3/2 with modes: k = 0 for L(3,1), L(4,1) eps=+1; k = 1 for L(4,1) eps=-1 (no zero modes anywhere)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F2 monopole: #zero modes = |g|; g=3,N=1 -> one character with multiplicity 3 (inserted through g)",
+   "pass": true,
+   "detail": "((3, 1, 3, 3, True, 3), (5, 2, 3, 2, True, 3), (4, 3, 2, 1, False, 0))"
+  },
+  {
+   "check": "E1 radion classification (sympy roots of V'(b), sign of V''): (2,-1,-1,0,0) one AdS minimum; single native term runs away",
+   "pass": true,
+   "detail": "{'(2, -1, -1, 0, 0)': (1, 1, 0, 1, 0, 0, 0), '(2, 1, 1, 0, 1)': (0, 0, 0, 0, 0, 0, 0), '(2, -1, 1, 0, 1)': (1, 1, 0, 1, 0, 0, 0), '(1, 1, 0, 0, 0)': (0, 0, 0, 0, 0, 0, 0), '(6, 1, 1, Fraction(1, 10), 0)': (1, 0, 1, 0, 0, 0, 0), '(6, -1, -1, Fraction(1, 10), 0)': (2, 1, 1, 1, 0, 0, 0), '(4, 0, 1, Fraction(-1, 4), 1)': (1, 1, 0, 1, 0, 0, 0), '(3, 1, 1, 0, 2)': (2, 1, 1, 1, 0, 0, 0), '(5, -1, 1, 0, 1)': (1, 1, 0, 1, 0, 0, 0)}"
+  },
+  {
+   "check": "E1 Einstein-frame radion kinetic coefficient n(n+2)/4 > 0 for n = 1..24",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C1 cyclic polytope: first negatively curved C(4,n) at n=15, N3=90, pseudomanifold, neighbourly; rho*=5.698666; 2pi-6theta<0",
+   "pass": true,
+   "detail": "(15, 90, 5.6986662857188275)"
+  },
+  {
+   "check": "C1 slice catalogue m=1,2: 3 and 8 classes, all positively curved, Dehn-Sommerville N1 = N0 + N3",
+   "pass": true,
+   "detail": "{1: (3, 3, 0, '3/2', True), 2: (8, 8, 0, '2', True)}"
+  },
+  {
+   "check": "D1 Gram inertia (Fraction LDL) = numpy eigenvalue signs: Euclid (0,0) negative, Lorentz (1,1)",
+   "pass": true,
+   "detail": "((0, 0, 1, 1), [-3/16, 1/2], [-7/16, 3/4])"
+  },
+  {
+   "check": "D1 Chebyshev: denominator of T_k(1/3) is 3^k (k<=24): no regular unit tetrahedral subdivision",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D1 midpoint subdivision (4,1) alpha=3/4: inner diagonals leave the scaled class {1/4, alpha/4}",
+   "pass": true,
+   "detail": "['7/16', '1/2']"
+  },
+  {
+   "check": "D2 Clifford relations on Lambda(R^4); commutant of the left Clifford action has dimension 16 -> 4 tastes",
+   "pass": true,
+   "detail": "16"
+  },
+  {
+   "check": "G1 doubled structure: e+- idempotent, sigma e+ sigma = e-, sigma^2 = 1, J'^2 = s < 0, J' swaps e+-, sigma-invariant idempotents only {0,1}",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "H1 BD sprinklings reproduced with the identical LCG (values recorded; compared with Java in the targeted test log)",
+   "pass": true,
+   "detail": "{'200,0,5': {'S': np.float64(83.2), 'se': np.float64(19.5612), 'N0': np.float64(776.2), 'N1': np.float64(605.2), 'N2': np.float64(492.6), 'frac': np.float64(0.2524), 'd': 1.9871, 'orient': np.float64(1.0)}, '200,1,5': {'S': np.float64(-10.8), 'se': np.float64(19.9359), 'N0': np.float64(787.0), 'N1': np.float64(588.4), 'N2': np.float64(495.2), 'frac': np.float64(0.2697), 'd': 1.8981, 'orient': np.float64(-2.0)}, '200,-1,5': {'S': np.float64(10.4), 'se': np.float64(34.6606), 'N0': np.float64(760.4), 'N1': np.float64(576.0), 'N2': np.float64(486.4), 'frac': np.float64(0.2223), 'd': 2.1551, 'orient': np.float64(-1.0)}, '400,1,4': {'S': np.float64(-11.5), 'se': np.float64(113.9777), 'N0': np.float64(1847.5), 'N1': np.float64(1434.25), 'N2': np.float64(1226.75), 'frac': np.float64(0.2771), 'd': 1.8619, 'orient': np.float64(-2.25)}}"
+  },
+  {
+   "check": "B1 layer orbits under the region group (Python enumeration)",
+   "pass": true,
+   "detail": "{0: (24, 24, 1, 1, 1, 2, True), 1: (24, 96, 4, 1, 1, 8, True), 2: (12, 208, 20, 1, 3, 36, True), 3: (12, 250, 26, 1, 6, 45, True), 4: (12, 250, 26, 1, 6, 45, True), 5: (24, 96, 4, 1, 1, 8, True)}"
+  },
+  {
+   "check": "B2 non-stacked T=3,4 (m=1): all orientable, chi = 0, F2 Betti (1,1,0,1,1)",
+   "pass": true,
+   "detail": "{3: (16, 16, 16, 16, 0), 4: (76, 76, 76, 76, 20)}"
+  },
+  {
+   "check": "A1 combined ensemble (m=1): ranks of counts / histograms and number of non-stacked witness pairs (values compared with Java)",
+   "pass": true,
+   "detail": "{'n': 560, 'nS': 192, 'nN': 368, 'r10': 4, 'r4': 4, 'rH': 23, 'rHt': 21, 'rHs': 4, 'rCT': 22, 'classes': 27, 'pairs': 5002}"
+  },
+  {
+   "check": "B3 stacked transfers: Fraction LDL inertia = numpy eigenvalue signs where detailed balance holds; G1 negatives 1 (m=1), 2 (m=3)",
+   "pass": true,
+   "detail": "{'M0,m=1': (2, True, (1, 0, 1), True), 'M1,m=1': (2, True, (2, 0, 0), True), 'G1,m=1': (2, True, (1, 1, 0), True), 'G4,m=1': (2, True, (1, 1, 0), True), 'M0,m=2': (3, True, (2, 1, 0), True), 'M1,m=2': (3, True, (3, 0, 0), True), 'G1,m=2': (3, True, (2, 1, 0), True), 'G4,m=2': (3, True, (2, 1, 0), True), 'M0,m=3': (6, True, (5, 1, 0), True), 'M1,m=3': (6, True, (6, 0, 0), True), 'G1,m=3': (6, True, (4, 2, 0), True), 'G4,m=3': (6, True, (4, 2, 0), True)}"
+  }
+ ],
+ "passed": 42,
+ "total": 42,
+ "seconds": 150.9,
+ "values": {
+  "crystal": {
+   "1": [
+    2,
+    2
+   ],
+   "2": [
+    5,
+    6
+   ],
+   "3": [
+    5,
+    6
+   ],
+   "4": [
+    9,
+    12
+   ],
+   "5": [
+    9,
+    12
+   ],
+   "6": [
+    17,
+    30
+   ],
+   "7": [
+    17,
+    30
+   ],
+   "8": [
+    24,
+    60
+   ]
+  },
+  "cfs": {
+   "2": [
+    "4",
+    "4",
+    4.000001
+   ],
+   "3": [
+    "3",
+    "3",
+    3.0
+   ],
+   "4": [
+    "8/3",
+    "8/3",
+    2.666667
+   ],
+   "5": [
+    "5/2",
+    "67/25",
+    2.68
+   ],
+   "6": [
+    "12/5",
+    "8/3",
+    2.666667
+   ]
+  },
+  "lens": {
+   "1,1,1": "0",
+   "2,1,1": "-1/4",
+   "2,1,-1": "1/4",
+   "3,1,1": "-4/9",
+   "4,1,1": "-5/8",
+   "4,1,-1": "3/8",
+   "5,1,1": "-4/5",
+   "5,2,1": "0",
+   "5,3,1": "0",
+   "7,3,1": "-4/7",
+   "6,1,1": "-35/36",
+   "6,1,-1": "19/36"
+  },
+  "lens_mult_3_1_1": [
+   [
+    0,
+    2
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    6,
+    4
+   ]
+  ],
+  "mono": {
+   "3,1": [
+    3,
+    1,
+    3,
+    3,
+    true,
+    3
+   ],
+   "5,2": [
+    5,
+    2,
+    3,
+    2,
+    true,
+    3
+   ],
+   "4,3": [
+    4,
+    3,
+    2,
+    1,
+    false,
+    0
+   ],
+   "6,3": [
+    6,
+    3,
+    2,
+    2,
+    false,
+    0
+   ],
+   "-2,5": [
+    2,
+    2,
+    1,
+    1,
+    false,
+    0
+   ]
+  },
+  "radion": {
+   "(2, -1, -1, 0, 0)": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "(2, 1, 1, 0, 1)": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "(2, -1, 1, 0, 1)": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "(1, 1, 0, 0, 0)": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "(6, 1, 1, Fraction(1, 10), 0)": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "(6, -1, -1, Fraction(1, 10), 0)": [
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "(4, 0, 1, Fraction(-1, 4), 1)": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "(3, 1, 1, 0, 2)": [
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "(5, -1, 1, 0, 1)": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "slice": {
+   "1": [
+    3,
+    3,
+    0,
+    "3/2",
+    true
+   ],
+   "2": [
+    8,
+    8,
+    0,
+    "2",
+    true
+   ]
+  },
+  "detgram": {
+   "41": [
+    "-3/16",
+    "1/2"
+   ],
+   "32": [
+    "-7/16",
+    "3/4"
+   ]
+  },
+  "circ": {
+   "41": [
+    "1/4",
+    "1/4",
+    "1/4",
+    "1/4",
+    "0"
+   ],
+   "32": [
+    "1/4",
+    "1/4",
+    "1/4",
+    "1/8",
+    "1/8"
+   ]
+  },
+  "diag": [
+   "7/16",
+   "1/2"
+  ],
+  "cst": {
+   "200,0,5": {
+    "S": 83.2,
+    "se": 19.5612,
+    "N0": 776.2,
+    "N1": 605.2,
+    "N2": 492.6,
+    "frac": 0.2524,
+    "d": 1.9871,
+    "orient": 1.0
+   },
+   "200,1,5": {
+    "S": -10.8,
+    "se": 19.9359,
+    "N0": 787.0,
+    "N1": 588.4,
+    "N2": 495.2,
+    "frac": 0.2697,
+    "d": 1.8981,
+    "orient": -2.0
+   },
+   "200,-1,5": {
+    "S": 10.4,
+    "se": 34.6606,
+    "N0": 760.4,
+    "N1": 576.0,
+    "N2": 486.4,
+    "frac": 0.2223,
+    "d": 2.1551,
+    "orient": -1.0
+   },
+   "400,1,4": {
+    "S": -11.5,
+    "se": 113.9777,
+    "N0": 1847.5,
+    "N1": 1434.25,
+    "N2": 1226.75,
+    "frac": 0.2771,
+    "d": 1.8619,
+    "orient": -2.25
+   }
+  },
+  "orbits": {
+   "0": [
+    24,
+    24,
+    1,
+    1,
+    1,
+    2,
+    true
+   ],
+   "1": [
+    24,
+    96,
+    4,
+    1,
+    1,
+    8,
+    true
+   ],
+   "2": [
+    12,
+    208,
+    20,
+    1,
+    3,
+    36,
+    true
+   ],
+   "3": [
+    12,
+    250,
+    26,
+    1,
+    6,
+    45,
+    true
+   ],
+   "4": [
+    12,
+    250,
+    26,
+    1,
+    6,
+    45,
+    true
+   ],
+   "5": [
+    24,
+    96,
+    4,
+    1,
+    1,
+    8,
+    true
+   ]
+  },
+  "topology": {
+   "3": [
+    16,
+    16,
+    16,
+    16,
+    0
+   ],
+   "4": [
+    76,
+    76,
+    76,
+    76,
+    20
+   ]
+  },
+  "action": {
+   "n": 560,
+   "nS": 192,
+   "nN": 368,
+   "r10": 4,
+   "r4": 4,
+   "rH": 23,
+   "rHt": 21,
+   "rHs": 4,
+   "rCT": 22,
+   "classes": 27,
+   "pairs": 5002
+  },
+  "inertia": {
+   "M0,m=1": [
+    2,
+    true,
+    [
+     1,
+     0,
+     1
+    ],
+    true
+   ],
+   "M1,m=1": [
+    2,
+    true,
+    [
+     2,
+     0,
+     0
+    ],
+    true
+   ],
+   "G1,m=1": [
+    2,
+    true,
+    [
+     1,
+     1,
+     0
+    ],
+    true
+   ],
+   "G4,m=1": [
+    2,
+    true,
+    [
+     1,
+     1,
+     0
+    ],
+    true
+   ],
+   "M0,m=2": [
+    3,
+    true,
+    [
+     2,
+     1,
+     0
+    ],
+    true
+   ],
+   "M1,m=2": [
+    3,
+    true,
+    [
+     3,
+     0,
+     0
+    ],
+    true
+   ],
+   "G1,m=2": [
+    3,
+    true,
+    [
+     2,
+     1,
+     0
+    ],
+    true
+   ],
+   "G4,m=2": [
+    3,
+    true,
+    [
+     2,
+     1,
+     0
+    ],
+    true
+   ],
+   "M0,m=3": [
+    6,
+    true,
+    [
+     5,
+     1,
+     0
+    ],
+    true
+   ],
+   "M1,m=3": [
+    6,
+    true,
+    [
+     6,
+     0,
+     0
+    ],
+    true
+   ],
+   "G1,m=3": [
+    6,
+    true,
+    [
+     4,
+     2,
+     0
+    ],
+    true
+   ],
+   "G4,m=3": [
+    6,
+    true,
+    [
+     4,
+     2,
+     0
+    ],
+    true
+   ]
+  }
+ },
+ "note": "Independent pure-Python recomputation (s65lib/s66lib ports, sympy, numpy); does not call the Java code."
+}

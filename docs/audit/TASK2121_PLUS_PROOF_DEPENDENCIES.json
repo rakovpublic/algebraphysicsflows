@@ -1,0 +1,1428 @@
+{
+ "session": 67,
+ "part": 1,
+ "date": "2026-12-15",
+ "input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
+ "input_parent": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "author_approved": false,
+ "paths": "P1-P6 independent; nothing transferred between paths without an explicit MAP node",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_part": "Part 2: Blocks D, F, G, H, K (T2251-T2290, T2331-T2440, T2481-T2500)",
+ "source": "docs/audit/TASK2121_PLUS_TYPED_GRAPH.json",
+ "node_edges": [
+  {
+   "from": "P1.L0.ensemble_stacked",
+   "to": "P1.L0.action_rank",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.ensemble_nonstacked",
+   "to": "P1.L0.action_rank",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.action_rank",
+   "to": "P1.L0.action_selected",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.action_selection_native",
+   "to": "P1.L0.action_selected",
+   "type": "any_of[0]"
+  },
+  {
+   "from": "X.X1a",
+   "to": "P1.L0.action_selected",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "X.X1b",
+   "to": "P1.L0.action_selected",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "P1.L0.ensemble_stacked",
+   "to": "P1.L0.measure_class",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.ensemble_stacked",
+   "to": "P1.L0.measure_M1rep",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.measure_class",
+   "to": "P1.L0.measure_M1rep",
+   "type": "any_of[0]"
+  },
+  {
+   "from": "X.X2",
+   "to": "P1.L0.measure_M1rep",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "P1.L0.measure_M1rep",
+   "to": "P1.L0.m1rep_positivity_finite",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.m1rep_positivity_finite",
+   "to": "P1.L0.transfer_rp_finite",
+   "type": "all_of"
+  },
+  {
+   "from": "X.X3",
+   "to": "P1.L0.wick",
+   "type": "all_of"
+  },
+  {
+   "from": "X.X4",
+   "to": "P1.L0.scale",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.action_selected",
+   "to": "P1.L0.critical_point",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.action_selected",
+   "to": "P1.L0.dynamics_root",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.measure_M1rep",
+   "to": "P1.L0.dynamics_root",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.transfer_rp_finite",
+   "to": "P1.L0.dynamics_root",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.wick",
+   "to": "P1.L0.dynamics_root",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.scale",
+   "to": "P1.L0.dynamics_root",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.critical_point",
+   "to": "P1.L0.dynamics_root",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.CONT.M1_continuum_limit",
+   "to": "P1.L0.dynamics_root",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.CONT.M2_positivity_all_sizes",
+   "to": "P1.L0.dynamics_root",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.CONT.M1_continuum_limit",
+   "to": "P1.L0.dynamics_root",
+   "type": "continuum_required"
+  },
+  {
+   "from": "P1.CONT.M2_positivity_all_sizes",
+   "to": "P1.L0.dynamics_root",
+   "type": "continuum_required"
+  },
+  {
+   "from": "P1.L0.ensemble_stacked",
+   "to": "P1.L1.slice_s3",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.ensemble_stacked",
+   "to": "P1.L1.kd_tastes",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L1.kd_tastes",
+   "to": "P1.L1.doubled_carrier",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L1.doubled_carrier",
+   "to": "P1.L1.species_polarisation",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L1.species_polarisation",
+   "to": "P1.L1.taste_count_eplus",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L1.taste_count_eplus",
+   "to": "P1.L1.taste_reduction_native",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L1.species_polarisation",
+   "to": "P1.L1.single_species",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L1.taste_reduction_native",
+   "to": "P1.L1.single_species",
+   "type": "any_of[0]"
+  },
+  {
+   "from": "X.X5",
+   "to": "P1.L1.single_species",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P1.L2.colour",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P1.L2.weak",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P1.L2.product_grading",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L1.kd_tastes",
+   "to": "P1.L2.product_grading",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.product_grading",
+   "to": "P1.L2.product_ko",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P1.L2.first_order_internal",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L1.kd_tastes",
+   "to": "P1.L2.kd_real_structure",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.product_grading",
+   "to": "P1.L2.product_triple",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.product_ko",
+   "to": "P1.L2.product_triple",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.first_order_internal",
+   "to": "P1.L2.product_triple",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.kd_real_structure",
+   "to": "P1.L2.product_triple",
+   "type": "any_of[0]"
+  },
+  {
+   "from": "X.X6",
+   "to": "P1.L2.product_triple",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P1.L3.hypercharge_plane",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_plane",
+   "to": "P1.L3.hypercharge_ray_native",
+   "type": "all_of"
+  },
+  {
+   "from": "X.X7a",
+   "to": "P1.L4.majorana_block",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_plane",
+   "to": "P1.L3.hypercharge_ray",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_ray_native",
+   "to": "P1.L3.hypercharge_ray",
+   "type": "any_of[0]"
+  },
+  {
+   "from": "X.X7b",
+   "to": "P1.L3.hypercharge_ray",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "P1.L4.majorana_block",
+   "to": "P1.L3.hypercharge_ray",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "P1.L1.single_species",
+   "to": "P1.L3.chiral_rep",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.product_triple",
+   "to": "P1.L3.chiral_rep",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.colour",
+   "to": "P1.L3.chiral_rep",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.weak",
+   "to": "P1.L3.chiral_rep",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_ray",
+   "to": "P1.L3.chiral_rep",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.chiral_rep",
+   "to": "P1.L3.anomaly_free",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.colour",
+   "to": "P1.L2.gauge_group_global",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.weak",
+   "to": "P1.L2.gauge_group_global",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_ray",
+   "to": "P1.L2.gauge_group_global",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P1.L4.higgs_fluctuations",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L4.higgs_fluctuations",
+   "to": "P1.L4.one_higgs_doublet",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L4.one_higgs_doublet",
+   "to": "P1.L4.ewsb",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L5.family_index_native",
+   "to": "P1.L5.three_families",
+   "type": "any_of[0]"
+  },
+  {
+   "from": "X.X8",
+   "to": "P1.L5.three_families",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "P1.L6.radion_native",
+   "to": "P1.L6.radion_stable",
+   "type": "any_of[0]"
+  },
+  {
+   "from": "X.X9",
+   "to": "P1.L6.radion_stable",
+   "type": "any_of[1]"
+  },
+  {
+   "from": "P1.CONT.M1_continuum_limit",
+   "to": "P1.L6.gauge_kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.product_triple",
+   "to": "P1.L6.gauge_kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L6.radion_stable",
+   "to": "P1.L6.gauge_kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.CONT.M1_continuum_limit",
+   "to": "P1.L6.gauge_kinetic",
+   "type": "continuum_required"
+  },
+  {
+   "from": "P1.L2.product_triple",
+   "to": "P1.L6.yukawa_operator",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L6.yukawa_operator",
+   "to": "P1.L6.yukawa",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L4.one_higgs_doublet",
+   "to": "P1.L6.yukawa",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.chiral_rep",
+   "to": "P1.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.anomaly_free",
+   "to": "P1.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.gauge_group_global",
+   "to": "P1.N2",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_ray",
+   "to": "P1.N2",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L5.three_families",
+   "to": "P1.N3",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.chiral_rep",
+   "to": "P1.N3",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L4.one_higgs_doublet",
+   "to": "P1.N4",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L4.ewsb",
+   "to": "P1.N4",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L6.yukawa",
+   "to": "P1.N5",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L6.gauge_kinetic",
+   "to": "P1.N6",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.N1",
+   "to": "P1.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.N2",
+   "to": "P1.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.N3",
+   "to": "P1.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.N4",
+   "to": "P1.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L0.dynamics_root",
+   "to": "P1.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L0.sprinkling",
+   "to": "P2.L0.bd_action",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P2.MAP.internal",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.MAP.internal",
+   "to": "P2.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.gauge_group_global",
+   "to": "P2.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_ray",
+   "to": "P2.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.MAP.internal",
+   "to": "P2.MAP.chirality",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L0.sprinkling",
+   "to": "P2.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.MAP.internal",
+   "to": "P2.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L2.product",
+   "to": "P2.L4.higgs",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L2.product",
+   "to": "P2.L5.families",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L2.product",
+   "to": "P2.L6.yukawa",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.CONT.dynamics",
+   "to": "P2.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L2.product",
+   "to": "P2.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.CONT.dynamics",
+   "to": "P2.L6.kinetic",
+   "type": "continuum_required"
+  },
+  {
+   "from": "P2.MAP.chirality",
+   "to": "P2.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L2.product",
+   "to": "P2.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.MAP.gauge",
+   "to": "P2.N2",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L5.families",
+   "to": "P2.N3",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L4.higgs",
+   "to": "P2.N4",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L6.yukawa",
+   "to": "P2.N5",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.L6.kinetic",
+   "to": "P2.N6",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.N1",
+   "to": "P2.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.N2",
+   "to": "P2.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.N3",
+   "to": "P2.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.N4",
+   "to": "P2.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P2.CONT.dynamics",
+   "to": "P2.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P3.MAP.internal",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.MAP.internal",
+   "to": "P3.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.gauge_group_global",
+   "to": "P3.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_ray",
+   "to": "P3.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.MAP.internal",
+   "to": "P3.MAP.chirality",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L0.cfs_rank_one",
+   "to": "P3.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.MAP.internal",
+   "to": "P3.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L2.product",
+   "to": "P3.L4.higgs",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L2.product",
+   "to": "P3.L5.families",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L2.product",
+   "to": "P3.L6.yukawa",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.CONT.dynamics",
+   "to": "P3.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L2.product",
+   "to": "P3.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.CONT.dynamics",
+   "to": "P3.L6.kinetic",
+   "type": "continuum_required"
+  },
+  {
+   "from": "P3.MAP.chirality",
+   "to": "P3.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L2.product",
+   "to": "P3.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.MAP.gauge",
+   "to": "P3.N2",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L5.families",
+   "to": "P3.N3",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L4.higgs",
+   "to": "P3.N4",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L6.yukawa",
+   "to": "P3.N5",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.L6.kinetic",
+   "to": "P3.N6",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.N1",
+   "to": "P3.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.N2",
+   "to": "P3.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.N3",
+   "to": "P3.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.N4",
+   "to": "P3.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P3.CONT.dynamics",
+   "to": "P3.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P4.MAP.internal",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.MAP.internal",
+   "to": "P4.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.gauge_group_global",
+   "to": "P4.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_ray",
+   "to": "P4.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.MAP.internal",
+   "to": "P4.MAP.chirality",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L0.two_tier_cdt",
+   "to": "P4.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.MAP.internal",
+   "to": "P4.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L2.product",
+   "to": "P4.L4.higgs",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L2.product",
+   "to": "P4.L5.families",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L2.product",
+   "to": "P4.L6.yukawa",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.CONT.dynamics",
+   "to": "P4.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L2.product",
+   "to": "P4.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.CONT.dynamics",
+   "to": "P4.L6.kinetic",
+   "type": "continuum_required"
+  },
+  {
+   "from": "P4.MAP.chirality",
+   "to": "P4.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L2.product",
+   "to": "P4.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.MAP.gauge",
+   "to": "P4.N2",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L5.families",
+   "to": "P4.N3",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L4.higgs",
+   "to": "P4.N4",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L6.yukawa",
+   "to": "P4.N5",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.L6.kinetic",
+   "to": "P4.N6",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.N1",
+   "to": "P4.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.N2",
+   "to": "P4.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.N3",
+   "to": "P4.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.N4",
+   "to": "P4.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P4.CONT.dynamics",
+   "to": "P4.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P5.MAP.internal",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.MAP.internal",
+   "to": "P5.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.gauge_group_global",
+   "to": "P5.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_ray",
+   "to": "P5.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.MAP.internal",
+   "to": "P5.MAP.chirality",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L0.two_tier_cst",
+   "to": "P5.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.MAP.internal",
+   "to": "P5.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L2.product",
+   "to": "P5.L4.higgs",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L2.product",
+   "to": "P5.L5.families",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L2.product",
+   "to": "P5.L6.yukawa",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.CONT.dynamics",
+   "to": "P5.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L2.product",
+   "to": "P5.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.CONT.dynamics",
+   "to": "P5.L6.kinetic",
+   "type": "continuum_required"
+  },
+  {
+   "from": "P5.MAP.chirality",
+   "to": "P5.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L2.product",
+   "to": "P5.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.MAP.gauge",
+   "to": "P5.N2",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L5.families",
+   "to": "P5.N3",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L4.higgs",
+   "to": "P5.N4",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L6.yukawa",
+   "to": "P5.N5",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.L6.kinetic",
+   "to": "P5.N6",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.N1",
+   "to": "P5.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.N2",
+   "to": "P5.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.N3",
+   "to": "P5.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.N4",
+   "to": "P5.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P5.CONT.dynamics",
+   "to": "P5.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.internal_carrier",
+   "to": "P6.MAP.internal",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.MAP.internal",
+   "to": "P6.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L2.gauge_group_global",
+   "to": "P6.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P1.L3.hypercharge_ray",
+   "to": "P6.MAP.gauge",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.MAP.internal",
+   "to": "P6.MAP.chirality",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L0.two_tier_cfs",
+   "to": "P6.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.MAP.internal",
+   "to": "P6.L2.product",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L2.product",
+   "to": "P6.L4.higgs",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L2.product",
+   "to": "P6.L5.families",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L2.product",
+   "to": "P6.L6.yukawa",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.CONT.dynamics",
+   "to": "P6.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L2.product",
+   "to": "P6.L6.kinetic",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.CONT.dynamics",
+   "to": "P6.L6.kinetic",
+   "type": "continuum_required"
+  },
+  {
+   "from": "P6.MAP.chirality",
+   "to": "P6.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L2.product",
+   "to": "P6.N1",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.MAP.gauge",
+   "to": "P6.N2",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L5.families",
+   "to": "P6.N3",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L4.higgs",
+   "to": "P6.N4",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L6.yukawa",
+   "to": "P6.N5",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.L6.kinetic",
+   "to": "P6.N6",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.N1",
+   "to": "P6.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.N2",
+   "to": "P6.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.N3",
+   "to": "P6.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.N4",
+   "to": "P6.LEVEL_A",
+   "type": "all_of"
+  },
+  {
+   "from": "P6.CONT.dynamics",
+   "to": "P6.LEVEL_A",
+   "type": "all_of"
+  }
+ ],
+ "task_node_links": [
+  {
+   "task": "T2126",
+   "node": "P1.L0.m1rep_positivity_finite"
+  },
+  {
+   "task": "T2127",
+   "node": "P1.L0.measure_class"
+  },
+  {
+   "task": "T2128",
+   "node": "P1.L0.m1rep_positivity_finite"
+  },
+  {
+   "task": "T2129",
+   "node": "P1.L0.m1rep_positivity_finite"
+  },
+  {
+   "task": "T2130",
+   "node": "P1.L0.measure_class"
+  },
+  {
+   "task": "T2130",
+   "node": "P1.L0.m1rep_positivity_finite"
+  },
+  {
+   "task": "T2131",
+   "node": "P1.L2.internal_carrier"
+  },
+  {
+   "task": "T2132",
+   "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2132",
+   "node": "P1.L1.species_polarisation"
+  },
+  {
+   "task": "T2133",
+   "node": "P1.L1.species_polarisation"
+  },
+  {
+   "task": "T2134",
+   "node": "P1.L1.taste_count_eplus"
+  },
+  {
+   "task": "T2135",
+   "node": "P1.L5.three_families"
+  },
+  {
+   "task": "T2136",
+   "node": "P3.L0.cfs_rank_one"
+  },
+  {
+   "task": "T2138",
+   "node": "P1.L0.action_rank"
+  },
+  {
+   "task": "T2139",
+   "node": "P1.L6.radion_stable"
+  },
+  {
+   "task": "T2141",
+   "node": "P1.L0.action_rank"
+  },
+  {
+   "task": "T2142",
+   "node": "P1.L0.action_rank"
+  },
+  {
+   "task": "T2143",
+   "node": "P1.L1.slice_curvature_forced"
+  },
+  {
+   "task": "T2144",
+   "node": "P1.L1.refinement"
+  },
+  {
+   "task": "T2145",
+   "node": "P1.L1.kd_tastes"
+  },
+  {
+   "task": "T2146",
+   "node": "P2.L0.bd_action"
+  },
+  {
+   "task": "T2147",
+   "node": "P4.L0.two_tier_cdt"
+  },
+  {
+   "task": "T2160",
+   "node": "P1.LEVEL_A"
+  },
+  {
+   "task": "T2161",
+   "node": "P1.LEVEL_A"
+  },
+  {
+   "task": "T2165",
+   "node": "P1.CONT.M1_continuum_limit"
+  },
+  {
+   "task": "T2165",
+   "node": "P1.CONT.M2_positivity_all_sizes"
+  },
+  {
+   "task": "T2201",
+   "node": "P1.L0.m1all_positivity"
+  },
+  {
+   "task": "T2202",
+   "node": "P1.L0.m1all_positivity"
+  },
+  {
+   "task": "T2203",
+   "node": "P1.L0.m1all_positivity"
+  },
+  {
+   "task": "T2204",
+   "node": "P1.L0.m1all_positivity"
+  },
+  {
+   "task": "T2205",
+   "node": "P1.L0.m1all_positivity"
+  },
+  {
+   "task": "T2206",
+   "node": "P1.L0.m1rep_positivity_finite"
+  },
+  {
+   "task": "T2207",
+   "node": "P1.L0.m1rep_positivity_finite"
+  },
+  {
+   "task": "T2208",
+   "node": "P1.L0.m1rep_positivity_uniform"
+  },
+  {
+   "task": "T2209",
+   "node": "P1.L0.m1rep_positivity_uniform"
+  },
+  {
+   "task": "T2210",
+   "node": "P1.L0.action_selected"
+  },
+  {
+   "task": "T2212",
+   "node": "P1.L0.transfer_rp_finite"
+  },
+  {
+   "task": "T2213",
+   "node": "P1.L0.transfer_rp_finite"
+  },
+  {
+   "task": "T2215",
+   "node": "P1.L0.transfer_rp_finite"
+  },
+  {
+   "task": "T2216",
+   "node": "P1.L0.transfer_rp_finite"
+  },
+  {
+   "task": "T2217",
+   "node": "P1.L0.transfer_rp_finite"
+  },
+  {
+   "task": "T2218",
+   "node": "P1.L0.m1rep_positivity_finite"
+  },
+  {
+   "task": "T2219",
+   "node": "P1.L0.m1all_positivity"
+  },
+  {
+   "task": "T2220",
+   "node": "P1.L0.measure_class"
+  },
+  {
+   "task": "T2221",
+   "node": "P1.L0.measure_class"
+  },
+  {
+   "task": "T2222",
+   "node": "P1.L0.measure_class"
+  },
+  {
+   "task": "T2223",
+   "node": "P1.L0.m1rep_positivity_finite"
+  },
+  {
+   "task": "T2224",
+   "node": "P1.L0.critical_point"
+  },
+  {
+   "task": "T2225",
+   "node": "P1.L0.transfer_rp_finite"
+  },
+  {
+   "task": "T2229",
+   "node": "P1.L0.measure_M1rep"
+  },
+  {
+   "task": "T2230",
+   "node": "P1.L0.measure_class"
+  },
+  {
+   "task": "T2231",
+   "node": "P1.L0.measure_M1rep"
+  },
+  {
+   "task": "T2244",
+   "node": "P1.L0.m1rep_positivity_uniform"
+  },
+  {
+   "task": "T2250",
+   "node": "P1.L0.measure_class"
+  },
+  {
+   "task": "T2291",
+   "node": "P1.L2.internal_carrier"
+  },
+  {
+   "task": "T2291",
+   "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2292",
+   "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2293",
+   "node": "P1.L2.product_grading"
+  },
+  {
+   "task": "T2294",
+   "node": "P1.L2.product_ko"
+  },
+  {
+   "task": "T2294",
+   "node": "P1.L2.kd_real_structure"
+  },
+  {
+   "task": "T2295",
+   "node": "P1.L2.first_order_internal"
+  },
+  {
+   "task": "T2296",
+   "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2296",
+   "node": "P1.L2.kd_real_structure"
+  },
+  {
+   "task": "T2298",
+   "node": "P1.L4.higgs_fluctuations"
+  },
+  {
+   "task": "T2299",
+   "node": "P1.L4.higgs_fluctuations"
+  },
+  {
+   "task": "T2300",
+   "node": "P1.L1.species_polarisation"
+  },
+  {
+   "task": "T2301",
+   "node": "P1.L1.species_polarisation"
+  },
+  {
+   "task": "T2302",
+   "node": "P1.L1.taste_count_eplus"
+  },
+  {
+   "task": "T2303",
+   "node": "P1.L1.taste_count_eplus"
+  },
+  {
+   "task": "T2305",
+   "node": "P1.L2.product_ko"
+  },
+  {
+   "task": "T2306",
+   "node": "P1.L1.species_polarisation"
+  },
+  {
+   "task": "T2307",
+   "node": "P1.L1.species_polarisation"
+  },
+  {
+   "task": "T2309",
+   "node": "P1.L5.three_families"
+  },
+  {
+   "task": "T2310",
+   "node": "P1.L3.anomaly_free"
+  },
+  {
+   "task": "T2311",
+   "node": "P1.L2.gauge_group_global"
+  },
+  {
+   "task": "T2316",
+   "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2317",
+   "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2318",
+   "node": "P1.L1.single_species"
+  },
+  {
+   "task": "T2319",
+   "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2328",
+   "node": "P1.L2.product_triple"
+  },
+  {
+   "task": "T2330",
+   "node": "P1.L2.product_triple"
+  }
+ ]
+}

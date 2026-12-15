@@ -1,0 +1,66 @@
+{
+ "session": 67,
+ "part": 1,
+ "date": "2026-12-15",
+ "input_head": "2044a3f10b541b6b97930c2bd836ef13125d070c",
+ "input_parent": "1935038b13f459fc62aa45af92ada5d2cd19c677",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "author_approved": false,
+ "paths": "P1-P6 independent; nothing transferred between paths without an explicit MAP node",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_part": "Part 2: Blocks D, F, G, H, K (T2251-T2290, T2331-T2440, T2481-T2500)",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1",
+  "maven": "3.9.x offline (tools/java-env.sh)",
+  "MAVEN_OPTS": "-Xmx3g"
+ },
+ "maven_compile": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile",
+  "exit_code": 0
+ },
+ "maven_focused": {
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session67CriticalDerivationTest test",
+  "exit_code": 0,
+  "result": "7/7 PASS, 428.5 s (one run)",
+  "log": "docs/audit/evidence/session67/s67_focused_test.log (git-ignored *.log; shipped in the delivery folder)"
+ },
+ "python": {
+  "script": "tools/session67/verify_session67.py",
+  "result": "PASS",
+  "checks": "26/26",
+  "seconds": 88.3,
+  "runs": "run 1: 22/24 (verifier defects: C10 grid tolerance, B4 key names, B5 vacuous; log verify_session67_run1.log); an aborted attempt (process killed by the operator, discarded); run 2 after documented fixes: 26/26",
+  "output": "docs/audit/evidence/session67/verify_session67.json"
+ },
+ "session66_verifier_rerun": {
+  "result": "42/42",
+  "seconds": 150.9,
+  "output": "docs/audit/evidence/session67/s66_verifier_rerun.json"
+ },
+ "registration_audit": "docs/audit/evidence/session67/registration_audit.json (8/8)",
+ "fixture_checks": {
+  "sync_native_catalog.py --check": 0,
+  "coverage.py --check (incl. check_typed_graph.py)": 0,
+  "generate_path_status.py --check": 0,
+  "git diff --check": 0
+ },
+ "not_run": {
+  "maven_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "python_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+ },
+ "records_audit_s66": {
+  "records_analysis": 81,
+  "pca_keyword": {
+   "exact certificate only": 55,
+   "declared value present": 32,
+   "floating comparison present": 28
+  }
+ },
+ "catalogue": {
+  "before": "4062 / 143",
+  "after": "4070 / 143"
+ }
+}

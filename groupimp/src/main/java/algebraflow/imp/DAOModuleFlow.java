@@ -2131,4 +2131,36 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> sixPathGraph66(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.six-path-graph-66");
     }
+    /** T2128-T2131/T2206-T2209. m1-threshold-67. Input [m]. (Session 67) */
+    public static IAlgebraFlow<RationalMatrix> m1Threshold67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.m1-threshold-67");
+    }
+    /** T2220-T2222. measure-comparison-67. Input [y, z, u, m, kind]. (Session 67) */
+    public static IAlgebraFlow<RationalMatrix> measureComparison67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.measure-comparison-67");
+    }
+    /** T2201-T2205. m1-all-layer-67. Input [m, u, flips]. (Session 67) */
+    public static IAlgebraFlow<RationalMatrix> m1AllLayer67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.m1-all-layer-67");
+    }
+    /** T2223-T2228/T2246-T2248. reflection-transfer-67. Input [m, u, T]. (Session 67) */
+    public static IAlgebraFlow<RationalMatrix> reflectionTransfer67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.reflection-transfer-67");
+    }
+    /** T2291-T2299. product-triple-67. Input [face, alpha, T, m]. (Session 67) */
+    public static IAlgebraFlow<RationalMatrix> productTriple67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.product-triple-67");
+    }
+    /** T2300-T2307. species-polarisation-67. Input [alpha]. (Session 67) */
+    public static IAlgebraFlow<RationalMatrix> speciesPolarisation67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.species-polarisation-67");
+    }
+    /** T2151-T2200. typed-graph-67. Input [query, scenarioMask]. (Session 67) */
+    public static IAlgebraFlow<RationalMatrix> typedGraph67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.typed-graph-67");
+    }
+    /** T2161-T2168. extension-register-67. Input [mode]. (Session 67) */
+    public static IAlgebraFlow<RationalMatrix> extensionRegister67(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.extension-register-67");
+    }
 }

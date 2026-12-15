@@ -1,0 +1,36 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "docs/audit/TASK2121_PLUS_TYPED_GRAPH.schema.json",
+ "title": "Session 67 typed six-path dependency graph (section 0.8)",
+ "type": "object",
+ "required": ["session", "status_codes", "rules", "n_nodes", "n_edges", "violations", "status_counts", "extensions", "nodes", "gates", "SM", "author_approved"],
+ "properties": {
+  "session": {"const": 67},
+  "status_codes": {"const": ["DERIVED", "CONDITIONAL", "NUMERICAL", "FALSIFIED", "NO_GO_SCOPED", "UNDERDETERMINED", "BLOCKED", "OPEN"]},
+  "violations": {"type": "array", "maxItems": 0},
+  "SM": {"const": "NOT_DERIVED"},
+  "author_approved": {"const": false},
+  "extensions": {"type": "array", "items": {"type": "string", "pattern": "^X\\.X[0-9]+[ab]?$"}},
+  "nodes": {"type": "array", "minItems": 1, "items": {
+   "type": "object",
+   "required": ["index", "id", "path", "layer", "regime", "kind", "own_claim", "evidence_grade", "all_of", "any_of", "continuum_required", "level", "source", "operation", "scope", "status", "conditional_on"],
+   "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "path": {"enum": ["P1", "P2", "P3", "P4", "P5", "P6", "X"]},
+    "layer": {"type": "string", "pattern": "^(L[0-7]|CONT|EXT|GATE|SINK|MAP)$"},
+    "regime": {"enum": ["FINITE_EXACT", "FINITE_ENSEMBLE", "CONTINUUM", "NOT_APPLICABLE"]},
+    "kind": {"enum": ["NODE", "MAP", "EXT", "GATE", "SINK"]},
+    "own_claim": {"enum": ["PROVED", "INPUT", "NUMERICAL", "FALSIFIED", "NO_GO_SCOPED", "UNDERDETERMINED", "BLOCKED", "OPEN"]},
+    "evidence_grade": {"enum": ["EXACT_PROOF", "EXACT_FINITE_CERTIFICATE", "INDEPENDENT_REPRODUCTION", "NUMERICAL", "DECLARED_INPUT", "NONE"]},
+    "all_of": {"type": "array", "items": {"type": "string"}},
+    "any_of": {"type": "array", "items": {"type": "array", "minItems": 1, "items": {"type": "string"}}},
+    "continuum_required": {"type": "array", "items": {"type": "string"}},
+    "level": {"type": "string"},
+    "scope": {"type": "string", "minLength": 1},
+    "status": {"enum": ["DERIVED", "CONDITIONAL", "NUMERICAL", "FALSIFIED", "NO_GO_SCOPED", "UNDERDETERMINED", "BLOCKED", "OPEN"]},
+    "conditional_on": {"type": "array", "items": {"type": "string"}}
+   }}},
+  "gates": {"type": "object", "minProperties": 36, "maxProperties": 36}
+ },
+ "allOf": [{"description": "NOT_APPLICABLE regime only on EXT (extension input) nodes; evidence grade NONE only on OPEN/BLOCKED own claims (checked by tools/session67/check_typed_graph.py)"}]
+}
