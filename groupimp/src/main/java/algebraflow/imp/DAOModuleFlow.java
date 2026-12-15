@@ -1775,4 +1775,48 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> p1DerivationGraph59(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-59");
     }
+    /** T1456/T1457/T1460/T1461. doubled-real-structure-60. Input [face, alpha]. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> doubledRealStructure60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.doubled-real-structure-60");
+    }
+    /** T1458/T1459/T1471/T1472. doubled-order-zero-60. Input [face, alpha]. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> doubledOrderZero60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.doubled-order-zero-60");
+    }
+    /** T1463-T1465/T1468. native-root-stabilizer-60. Input [face, alpha]. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> nativeRootStabilizer60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-root-stabilizer-60");
+    }
+    /** T1466/T1467. equal-type-domain-60. Input [alpha, from, to]. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> equalTypeDomain60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.equal-type-domain-60");
+    }
+    /** T1469/T1470/T1473/T1474/T1478. higgs-yukawa-spectral-60. Input [face, alpha]. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> higgsYukawaSpectral60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.higgs-yukawa-spectral-60");
+    }
+    /** T1475-T1477. rvm-kk-radion-60. Input [n]. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> rvmKKRadion60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.rvm-kk-radion-60");
+    }
+    /** T1462/T1498. p1-derivation-graph-60. Input [face, alpha]. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> p1DerivationGraph60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-60");
+    }
+    /** T1484/T1485. cdt-dao-coupling-60. Input [face, alpha]. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> cdtDaoCoupling60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-dao-coupling-60");
+    }
+    /** T1488/T1489/T1496. cfs-dao-representation-60. Input []. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> cfsDaoRepresentation60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-dao-representation-60");
+    }
+    /** T1494/T1495/T1496. cfs-two-tier-representation-60. Input []. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> cfsTwoTierRepresentation60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-two-tier-representation-60");
+    }
+    /** T1486/T1487/T1490-T1493/T1497. causal-incidence-obstruction-60. Input [r]. (Session 60) */
+    public static IAlgebraFlow<RationalMatrix> causalIncidenceObstruction60(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.causal-incidence-obstruction-60");
+    }
 }

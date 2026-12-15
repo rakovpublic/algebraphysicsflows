@@ -1,5 +1,9 @@
 # Path B — CST–DA/O
 
+## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
+
+P2 NO_GO (scoped). CSTToDAO_Coupling.of(C) records the actual incidence algebra; every homomorphism into Comm(colour_D, J_D) (two degree-2 components) kills N^2 (causal diamond r = 2: dim N^2 = 35), so no faithful map exists; maps see only the Hasse diagram. Earlier CST results (incidence/Mobius, order complex, Laguerre, Euler moments) are unchanged: the Session59 phrase 'stub' referred to the coupling class only. Operation causal-incidence-obstruction-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Current Tasks078–083 — input a38c4ecc
 
 Physical SM **NOT DERIVED**. Actual Cayley algebra and independent causal order/incidence/Mobius structures retained.078/079 constrain only an identical supplied complex bimodule; they select neither O subalgebra nor causal-order matter. The conditional15-component graph has anomaly-selected charge ratios but its minimal real double fails spectral nondegeneracy. CST Hasse versus order-complex spin transport, endpoint domains, physical grading and continuum are independently open; no CDT foliation imported.080 supplies an anomaly-complement condition, not an order-to-spinor map. Proofs/matrix/evidence: ../../audit/TASK078_MATHEMATICAL_RESULTS.md, ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md, ../../audit/evidence/task078/verification-summary.json. Older active sections below are historical.

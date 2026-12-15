@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
+
+P1 OPEN. New: geometric coupling CDTToDAO_Coupling.fromSlabFace (face -> Gram -> unit normal -> O_gamma, e4^2 = g(n,n) -> J, colour -> M+ -> bridge X over L); Res_{L/Q}(X) 32 x 32, rank 32, relabelling invariant (240/240). L = field of the unit normal; native root K(n) only after weak breaking (CONDITIONAL). Operations cdt-dao-coupling-60, native-root-stabilizer-60, doubled-*-60, p1-derivation-graph-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Current Tasks078–083 — input a38c4ecc
 
 Physical SM **NOT DERIVED**. Actual octonion product and CDT finite causal complexes retained. Conditional supplied-complex-bimodule anomalies, minimal15 graph/hypercharge line and graded first-order projection are new; the minimal30-dimensional real double has rank2 intersection and fails stated spectral nondegeneracy. No proper algebra/module is selected from O or CDT. Actual CDT spin transport, both endpoint domains, physical gamma5 and refinement remain open;080 adds the necessary anomaly-free-complement test for any future projection. No CFS minimiser theorem is transferred to CDT. Proofs: ../../audit/TASK078_MATHEMATICAL_RESULTS.md; independent path/layer matrix: ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md; execution evidence: ../../audit/evidence/task078/verification-summary.json. All older active labels below are historical.

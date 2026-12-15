@@ -1,5 +1,9 @@
 # Path F — CFS–Two-Tier
 
+## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
+
+P6 map PROVEN, boundary map BLOCKED. CFSToTwoTierOperatorMap.pauli(): s_k -> i (x) q_k (x) 1, i -> i; inside the left nucleus, 0 associators, L_phi a representation on Q^128, commutes with u and the octonion units, covariant. The physical boundary / fold map and vacuum selection remain UNRESOLVED. Operation cfs-two-tier-representation-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Current Tasks078–083 — input a38c4ecc
 
 Physical SM **NOT DERIVED**.081 establishes full-measure minimiser existence only for the identical scalar fixed-C2,n1 causal action with standard volume/trace/finite-cap constraints. The native128-coordinate Two-Tier product is retained but no coupled action/spin/matter selector is supplied, so this is not a coupled vacuum theorem. Fixed-depth equality requires extra compactness and has an exact loss counterexample.078/079 conditionally constrain supplied internal spectra and reject the minimal real candidate's nondegenerate-triple claim.080 requires anomaly-preserving physical chiral reduction. Coupled minimiser, native real form, physical chirality, interactions and continuum remain open. Proofs/matrix/evidence: ../../audit/TASK078_MATHEMATICAL_RESULTS.md, ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md, ../../audit/evidence/task078/verification-summary.json. Earlier active sections are historical.

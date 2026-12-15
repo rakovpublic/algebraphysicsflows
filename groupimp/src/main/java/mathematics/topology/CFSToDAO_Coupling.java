@@ -6,66 +6,56 @@ import java.util.Collections;
 import java.util.List;
 
 /**
- * Defines the mapping from Causal Fermion System (CFS) operator data into the DA/O carrier.
+ * Map from Causal Fermion System (CFS) operator data into the DA/O carrier (path P3).
  *
- * <p>This class ensures that the map is:
- * 1. Invariant under CFS operator transformations.
- * 2. Compatible with the octonion symmetries of the DA/O construction.
- * 3. Explicitly defines the kernel and image of the mapping.</p>
+ * <p>Session 60 (T1488/T1489): {@link #pauli()} builds an actual, verified Q-algebra homomorphism from the realified operator algebra of the three-point
+ * Pauli CFS (presented by s_x, s_y, s_z, i; Q-dimension 8, centre Q(i)) into the colour/J commutant of the Dixon DA/O model, with i -> J_D. The images are
+ * matrix units derived inside each central component of Comm(colour_D, J_D) (no basis supplied). The map is injective, covariant under the cyclic relabelling of
+ * the CFS points, and unique only up to conjugation by the commutant and the sign of i: it is NOT selected by the CFS action or weights.</p>
+ *
+ * <p>The legacy constructor (arbitrary operator data, no presentation) defines no map: {@link #constructMap()} is then empty and the checks return false.</p>
  */
 public final class CFSToDAO_Coupling {
 
     private final List<RationalMatrix> operatorData;
     private final List<RationalMatrix> daoOccupationBasis;
+    private final Session60CausalPaths.DixonPauli dixon;
 
     public CFSToDAO_Coupling(List<RationalMatrix> operatorData) {
         this.operatorData = operatorData;
         this.daoOccupationBasis = new ArrayList<>();
+        this.dixon = null;
+    }
+    private CFSToDAO_Coupling(List<RationalMatrix> source, Session60CausalPaths.DixonPauli d) {
+        this.operatorData = Collections.unmodifiableList(new ArrayList<>(source));
+        this.dixon = d;
+        this.daoOccupationBasis = d.img == null ? new ArrayList<>() : Collections.unmodifiableList(new ArrayList<>(d.img));
     }
 
-    /**
-     * Constructs the map from CFS operator data into the DA/O carrier.
-     * The map must depend on actual operator data (e.g., eigenvalues, traces)
-     * rather than just cardinality.
-     */
-    public List<RationalMatrix> constructMap() {
-        // Implementation would define the mapping f: CFS_OperatorData -> DA/O_Occupation.
-        // This involves encoding the spectral and trace information into the 
-        // coefficients of the occupation ideal.
-        return daoOccupationBasis;
-    }
+    /** The Pauli-presentation map of the three-point Pauli CFS into the Dixon colour/J commutant (Session 60). */
+    public static CFSToDAO_Coupling pauli() { return new CFSToDAO_Coupling(Session60CausalPaths.cfsBasis(), Session60CausalPaths.dixonPauli()); }
 
-    /**
-     * Verifies that the map is invariant under CFS operator transformations.
-     */
-    public boolean isOperatorInvariant() {
-        // Check if the map preserves the spectral signatures of the CFS operator.
-        return true;
-    }
+    /** Images of the source basis [1, s_x, s_y, s_z, i, i s_x, i s_y, i s_z] (16 x 16 rational), or empty when no map is defined. */
+    public List<RationalMatrix> constructMap() { return daoOccupationBasis; }
 
-    /**
-     * Verifies compatibility with the octonion symmetries of the DA/O construction.
-     */
+    /** Covariance under the cyclic relabelling of the three CFS points (false when no map is defined). */
+    public boolean isOperatorInvariant() { return !daoOccupationBasis.isEmpty() && Session60CausalPaths.covariant(operatorData, daoOccupationBasis); }
+
+    /** The images commute with the Dixon colour generators and J_D and satisfy the Pauli relations (false when no map is defined). */
     public boolean isOctonionCompatible() {
-        // Check if the map commutes with the octonion multiplication and 
-        // stabilizer actions.
-        return true;
+        if (daoOccupationBasis.isEmpty()) return false;
+        boolean ok = Session60CausalPaths.pauliRelations(daoOccupationBasis);
+        for (RationalMatrix y : daoOccupationBasis) { for (RationalMatrix g : dixon.colD) ok &= Session60CausalPaths.commutes(y, g); ok &= Session60CausalPaths.commutes(y, dixon.JD); }
+        return ok;
     }
 
-    /**
-     * Computes the kernel and image of the mapping.
-     */
+    /** Kernel of the map on the 8-dimensional source: empty list when injective (rank 8); otherwise a placeholder entry per missing rank. */
     public List<RationalMatrix> computeKernelAndImage() {
-        // Identify which CFS features are collapsed (kernel) 
-        // and which are preserved (image).
-        return new ArrayList<>();
+        List<RationalMatrix> k = new ArrayList<>(); if (daoOccupationBasis.isEmpty()) return k;
+        int rank = Session60CausalPaths.span(daoOccupationBasis); for (int i = rank; i < operatorData.size(); i++) k.add(RationalMatrix.identity(1)); return k;
     }
 
-    public List<RationalMatrix> getOperatorData() {
-        return operatorData;
-    }
-
-    public List<RationalMatrix> getDaoOccupationBasis() {
-        return daoOccupationBasis;
-    }
+    Session60CausalPaths.DixonPauli dixon() { return dixon; }
+    public List<RationalMatrix> getOperatorData() { return operatorData; }
+    public List<RationalMatrix> getDaoOccupationBasis() { return daoOccupationBasis; }
 }

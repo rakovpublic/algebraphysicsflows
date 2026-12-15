@@ -1,6 +1,14 @@
 # CCDR Master Checkpoint
 
-## Session59 CURRENT — T1421–T1450 on c76afe0, 2026-12-14 (P1 derivation attack)
+## Session60 CURRENT — T1451–T1500 on 7c3ad6a, 2026-12-15 (native L, doubled carrier, six paths)
+
+**SM NOT_DERIVED; 0/36; P1 OPEN (60-node acyclic graph, cut 6, 34 non-derived ancestors of the 4D action, 0 supplied nodes). L = Q(sqrt(-g(n,n))) is the field of the CDT unit normal (J^2 = g(n,n) = e4^2), realised natively by the root family K(n) = I(n) J only after weak SU(2) -> U(1) breaking: node 37 supplied -> CONDITIONAL. Doubled carrier: the chiral bimodule satisfies order zero (Galois-diagonal fails, 60 pairs); first-order Majorana blocks exist only without T3R / B-L and carry B-L. Equal-type S-automorphism on all 20 equal faces (alpha 3/4), mixed faces reverse T3R: no hypercharge selector. One family (End_{g,J}(H) commutative, dim 12). Spectral action fixes 2 moments, 15 Higgs quadratics free. B-L flux quantised (q in 3Z), value free. RVM-KK radion: stable Minkowski needs Lambda_D and flux (product ansatz). Paths: P3/P6 explicit Pauli-presentation maps (not selected); P2/P4/P5 NO_GO (scoped) for faithful incidence maps (radical-square lemma).** Catalogue 3984 ops / 143 builders.
+
+**Verification:** one Maven compile (exit 0); one targeted invocation `Session59CriticalDerivationTest,Session60CriticalDerivationTest`: S59 8 run / 0 fail / 0 err, S60 9 run / 0 fail / 0 err; Python `tools/session60/verify_session60.py` PASS; `sync_native_catalog --check` 0, `coverage.py --check` 0; `git diff --check` 0. Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+**Next T1501:** dynamical selection of the root direction (potential on K(n)), rational descent of the chiral bimodule, larger-degree targets for P2/P4/P5, variational selection for P3/P6. Report: `SESSION60_REPORT_T1451_PLUS.md`.
+
+## Session59 (historical) — T1421–T1450 on c76afe0, 2026-12-14 (P1 derivation attack)
 
 **SM NOT_DERIVED; 0/36; P1 OPEN (51-node graph, cut 6, 31 non-derived ancestors of the 4D action). The colour identification psi is DERIVED over the adjoined L = Q(sqrt(-gamma)) (explicit hermitian similitude, faces 5/16/10/4); over Q impossible (Killing classes 1 vs 3). L itself stays adjoined: Comm(C,J,Gamma,D0,weak) = K (+) K contains no sqrt(-gamma). Galois doubling: sigma on Res_{L/Q} H is the particle/antiparticle swap; order zero for colour fails for ANY U on the undoubled carrier. S is an automorphism of the full native datum reversing T3R (equal types): no equivariant hypercharge selector. Majorana selection breaks native B-L. Native omega (order 3) on class -3 carriers acts by one character. CE cohomology of g (dim 13) = Hopf-Koszul in all degrees. P2-P6 BLOCKED (coupling stubs).** Catalogue 3973 ops / 143 builders.
 

@@ -1,0 +1,36 @@
+{
+ "session": 60,
+ "date": "2026-12-15",
+ "input_head": "7c3ad6a94ec8b20f42fa58386230a0dca2874d11",
+ "input_tree": "648bdf3e7e38a689e9eb788ac133c1e4aaa27433",
+ "parent": "c76afe07f476a589d12a08c71814f96d676e6217",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (L now has a native geometric origin: field of the CDT unit normal; realised by the native root family only after weak breaking; doubled carrier and first order solved; physical gates not passed); P3 and P6: explicit Pauli-presentation maps (PROVEN, not variationally selected); P2, P4, P5: NO_GO (scoped) for faithful incidence-algebra maps into the degree-2 targets (radical-square lemma)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1501",
+ "falsifications": [
+  {
+   "id": "F60-1",
+   "target": "Session59 B58-1/B59-1: 'L = Q(sqrt(-gamma)) is adjoined with no native source'",
+   "finding": "L is the field of the unit normal of the CDT simplex (J^2 = g(n,n)); the native root family realises it after weak breaking.",
+   "consequence": "Node 37 supplied -> conditional.",
+   "evidence": "native-root-stabilizer-60 rows 0-2"
+  },
+  {
+   "id": "F60-2",
+   "target": "Session59 independent-paths rows P3/P6: 'no map is constructed'",
+   "finding": "Explicit Pauli-presentation homomorphisms exist for P3 and P6.",
+   "consequence": "P3/P6 BLOCKED -> map PROVEN, selection OPEN.",
+   "evidence": "cfs-dao-representation-60, cfs-two-tier-representation-60"
+  },
+  {
+   "id": "F60-3",
+   "target": "Session59 targeted test 'failure' (T1449)",
+   "finding": "The failure was a test transcription error, not a code defect.",
+   "consequence": "No code change.",
+   "evidence": "Session59CriticalDerivationTest rerun"
+  }
+ ]
+}

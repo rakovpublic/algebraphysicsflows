@@ -1,5 +1,9 @@
 # Path C — CFS–DA/O
 
+## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
+
+P3 map PROVEN, selection OPEN. CFSToDAO_Coupling.pauli(): Pauli presentation of the three-point Pauli CFS operator algebra (M_2(Q(i)), dim 8) -> Comm(colour_D, J_D) via derived matrix units, i -> J_D; injective, 0/64 homomorphism failures, covariant; unique up to conjugation (centraliser dim 4) and i -> -J_D; not selected by the CFS action. Earlier CFS minima/caps unchanged. Operation cfs-dao-representation-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Current Tasks078–083 — input a38c4ecc
 
 Physical SM **NOT DERIVED**.081 proves full positive-Borel-measure minimiser existence for fixed H=C2,n=1, standard V/T and finite boundedness cap, via second-moment coercivity/tightness/lower semicontinuity. This goes beyond fixed support but neither locates a minimiser nor selects a vacuum, O fibre, spin connection or matter. A fixed-depth equality is not weakly closed; explicit escape sequence preserved. Native coercivity certificates verify finite instances.078/079 internal gauge/graded constraints apply only after an algebra/module is supplied;080 anomaly preservation remains required of a future physical chiral projector. Coupled O action and continuum remain open; cap interval unchanged. Proofs/matrix/evidence: ../../audit/TASK078_MATHEMATICAL_RESULTS.md, ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md, ../../audit/evidence/task078/verification-summary.json. Earlier active sections are historical.

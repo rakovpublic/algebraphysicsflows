@@ -558,7 +558,8 @@ public final class Session59P1Derivation {
      * Input [face, alpha]. Same row layout as p1-derivation-graph-57; one extra final row [#nodes depending on node 37 (L), #nodes depending on node 38 (psi),
      * #non-derived ancestors of the sink not descending from 37, #descendants of 37 that are derived, 0, 0, 0, 0].
      */
-    public static RationalMatrix p1DerivationGraph59(Rational[] in) {
+    public static RationalMatrix p1DerivationGraph59(Rational[] in) { return memo("p1DerivationGraph59",in,()->p1DerivationGraph59Impl(in)); }
+    static RationalMatrix p1DerivationGraph59Impl(Rational[] in) {
         if(in.length!=2) throw MathFailure.invalid("Supply [face, alpha]");
         RationalMatrix g58=Session58P1Integration.p1DerivationGraph58(in), ci=colourIdentification59(in), rs=semilinearRealStructure59(in), sq=nativeSquareRoot59(in), hy=hyperchargeAutomorphism59(in);
         RationalMatrix cc=compactifiedChirality59(new Rational[]{R(2),ZERO,R(2)});

@@ -1,0 +1,87 @@
+{
+ "session": 60,
+ "date": "2026-12-15",
+ "input_head": "7c3ad6a94ec8b20f42fa58386230a0dca2874d11",
+ "input_tree": "648bdf3e7e38a689e9eb788ac133c1e4aaa27433",
+ "parent": "c76afe07f476a589d12a08c71814f96d676e6217",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "six_paths": "P1 OPEN (L now has a native geometric origin: field of the CDT unit normal; realised by the native root family only after weak breaking; doubled carrier and first order solved; physical gates not passed); P3 and P6: explicit Pauli-presentation maps (PROVEN, not variationally selected); P2, P4, P5: NO_GO (scoped) for faithful incidence-algebra maps into the degree-2 targets (radical-square lemma)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1501",
+ "blockers": [
+  {
+   "id": "B60-1",
+   "previous": "B59-1",
+   "title": "native L",
+   "status": "CONDITIONAL",
+   "exact_reason": "L is the field of the CDT unit normal (derived class); its native realisation K(n) exists only after weak SU(2) -> U(1) breaking; no native point selection.",
+   "graph_node": 37,
+   "next": "a dynamical selection of the root direction (potential on the root family)"
+  },
+  {
+   "id": "B60-2",
+   "previous": "B59-2",
+   "title": "real structure / order zero",
+   "status": "CONDITIONAL",
+   "exact_reason": "Galois-diagonal action fails order zero (60 pairs); the chiral bimodule satisfies order zero and first order (colour / colour+weak) but is defined only over L.",
+   "graph_node": 51,
+   "next": "rational descent of the chiral bimodule or acceptance of L as native (B60-1)"
+  },
+  {
+   "id": "B60-3",
+   "previous": "B59-3",
+   "title": "hypercharge ray",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "Equal-type S-automorphism on all 20 equal faces; mixed faces reverse T3R; root family separates no ray.",
+   "graph_node": 56,
+   "next": "non-equivariant selection or physical input"
+  },
+  {
+   "id": "B60-4",
+   "previous": "B59-4",
+   "title": "Majorana / B-L",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "First-order Majorana blocks require excluding T3R and B-L and carry B-L charge.",
+   "graph_node": 52,
+   "next": "spontaneous B-L breaking sector"
+  },
+  {
+   "id": "B60-5",
+   "previous": "B59-6",
+   "title": "4D chirality / generations",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Flux quantised q in 3Z but value free; one family.",
+   "graph_node": 49,
+   "next": "native flux value"
+  },
+  {
+   "id": "B60-6",
+   "previous": "B59-8",
+   "title": "P2/P4/P5 maps",
+   "status": "NO_GO (scoped)",
+   "exact_reason": "Radical-square lemma: incidence algebras of orders with 3-chains have no faithful map into degree-2 targets.",
+   "graph_node": null,
+   "next": "larger target algebras (degree >= chain length) or non-algebra maps"
+  },
+  {
+   "id": "B60-7",
+   "previous": "B59-8",
+   "title": "P3/P6 selection",
+   "status": "OPEN",
+   "exact_reason": "Maps exist but are not selected by the CFS action.",
+   "graph_node": null,
+   "next": "variational selection of the presentation map"
+  },
+  {
+   "id": "B60-8",
+   "previous": "B59-7",
+   "title": "BV all weights",
+   "status": "PARTIALLY_PROVEN",
+   "exact_reason": "Unchanged from Session59.",
+   "graph_node": null,
+   "next": "in-repo descent theorem"
+  }
+ ]
+}

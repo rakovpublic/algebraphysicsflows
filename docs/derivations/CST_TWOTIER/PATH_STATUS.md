@@ -1,5 +1,9 @@
 # Path E — CST–Two-Tier
 
+## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
+
+P5 NO_GO (scoped as P4) for the causal diamond (dim N^2 = 35). CSTTwoTierConstruction remains a supplied encoding. Operation causal-incidence-obstruction-60. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Current Tasks078–083 — input a38c4ecc
 
 Physical SM **NOT DERIVED**. Actual native crossed product and independent causal-order calculus retained. New078/079 supplied-bimodule anomaly/charge/first-order results are internal constraints only; the minimal candidate's rank2 intersection is a scoped spectral obstruction, not selected native matter. CST-derived spin transport, domains, grading and continuum remain independently open. No CDT foliation or CFS vacuum transferred.080/082 constrain future order-boundary maps by discarded-sector anomaly traces. Proofs/matrix/evidence: ../../audit/TASK078_MATHEMATICAL_RESULTS.md, ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md, ../../audit/evidence/task078/verification-summary.json. Earlier active sections are historical.

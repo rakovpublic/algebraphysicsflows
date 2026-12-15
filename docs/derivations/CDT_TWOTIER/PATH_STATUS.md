@@ -1,5 +1,9 @@
 # Path D — CDT–Two-Tier
 
+## Session60 — 2026-12-15, input 7c3ad6a (T1483–T1497)
+
+P4 NO_GO (scoped to left-multiplication representations). The induced causal order of the layered CDT triangulation [3,3,3] has dim N^2 = 5; the Two-Tier left nucleus is A + A u = A x A (A = C (x) H (x) 1 = M_2(Q(i))), so every such representation kills N^2. Operation causal-incidence-obstruction-60 row 1. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1451_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Current Tasks078–083 — input a38c4ecc
 
 Physical SM **NOT DERIVED**. Native128-rational-dimensional twisted crossed product is unchanged.078 conditionally reconstructs a minimal15-component anomaly-free representation/central line/globalZ6 kernel from supplied M3+M2+C+C and explicit minimality hypotheses, not from native Two-Tier or CDT.079 gives complete graded first-order projection; its minimal real double has72 odd directions but intersection rank2. Actual native real-form/module selection, scalar identification and CDT spin transport/domains/refinement remain open.080/082 add anomaly-complement tests for boundary maps, not physical encodings. Proofs/matrix/evidence: ../../audit/TASK078_MATHEMATICAL_RESULTS.md, ../../audit/TASK078_PATHS_LAYERS_AND_GAPS.md, ../../audit/evidence/task078/verification-summary.json. Older active sections are historical.
