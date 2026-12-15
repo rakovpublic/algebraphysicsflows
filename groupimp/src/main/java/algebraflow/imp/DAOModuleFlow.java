@@ -1911,4 +1911,56 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> p1DerivationGraph62(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-62");
     }
+    /** T1605/T1606/T1621/T1663. spin-structure-63. Input [k, L, periodic]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> spinStructure63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.spin-structure-63");
+    }
+    /** T1606/T1607/T1613/T1614/T1617. clifford-fibre-63. Input [alpha]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> cliffordFibre63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.clifford-fibre-63");
+    }
+    /** T1608/T1609/T1611. spin-transport-63. Input [alpha]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> spinTransport63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.spin-transport-63");
+    }
+    /** T1610/T1612/T1617/T1618. dirac-kahler-boundary-63. Input [d, L]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> diracKahlerBoundary63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dirac-kahler-boundary-63");
+    }
+    /** T1613/T1615/T1616/T1623-T1626/T1628/T1634/T1635. combined-carrier-63. Input [face, alpha]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> combinedCarrier63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.combined-carrier-63");
+    }
+    /** T1629-T1631/T1636/T1646. majorana-vacuum-63. Input [face, alpha]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> majoranaVacuum63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.majorana-vacuum-63");
+    }
+    /** T1638-T1645/T1647. higgs-invariants-63. Input [face, alpha]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> higgsInvariants63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.higgs-invariants-63");
+    }
+    /** T1649-T1656. family-multiplicity-63. Input [face, alpha]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> familyMultiplicity63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.family-multiplicity-63");
+    }
+    /** T1657-T1659. alpha-conic-63. Input [H]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> alphaConic63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.alpha-conic-63");
+    }
+    /** T1660-T1664. cdt-ensemble-63. Input [L]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> cdtEnsemble63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-ensemble-63");
+    }
+    /** T1671/T1672. rg-threshold-63. Input [face, alpha]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> rgThreshold63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.rg-threshold-63");
+    }
+    /** T1669/T1670/T1673. hilbert-brst-63. Input [face, alpha]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> hilbertBrst63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.hilbert-brst-63");
+    }
+    /** T1604/T1622/T1637/T1648/T1656/T1667/T1678. p1-derivation-graph-63. Input [face, alpha]. (Session 63) */
+    public static IAlgebraFlow<RationalMatrix> p1DerivationGraph63(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-derivation-graph-63");
+    }
 }

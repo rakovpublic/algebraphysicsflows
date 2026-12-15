@@ -1,0 +1,1239 @@
+{
+ "session": 63,
+ "date": "2026-12-15",
+ "input_head": "372d7fb743ac9cde7991f4c1229702b5a13e361d",
+ "input_tree": "b801c13149fd78351dfd02a0c65f4b71f0a622be",
+ "parent": "52979b8dc70f4d72fdfeec4b0a5fc761a9f9bcf0",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 untouched)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1679",
+ "theme": "Physical spinor bridge, electroweak/Majorana vacuum, Higgs/Yukawa, families, CDT alpha/ensemble, RG threshold, positivity/BRST/theta",
+ "catalogue": "4007 -> 4020 operations, 143 builders",
+ "tasks": [
+  {
+   "id": "T1601",
+   "title": "Live branch checkpoint",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "HEAD 372d7fb743ac9cde7991f4c1229702b5a13e361d (tree b801c131, parent 52979b8 = Session 62 input, 2026-12-15 13:28 +0200), clean tree; Session 62 artefacts present (SESSION62_REPORT_T1551_PLUS.md, TASK1551_PLUS_*); next unused task T1601. Toolchain Temurin 17.0.21.1 + Maven 3.9.11 offline; baseline compile exit 0. A tracked pax_global_header was present again and is removed.",
+   "domain_and_assumptions": "git clone of ccdr-derivation-audit",
+   "dependencies": [],
+   "source_references": "git rev-parse / cat-file; mvn -o compile",
+   "test_evidence": "docs/audit/evidence/session63/logs/maven_compile.log",
+   "independent_verification": "-",
+   "physical_meaning": "Provenance only.",
+   "limitation_next": "none"
+  },
+  {
+   "id": "T1602",
+   "title": "Session 62 mathematical and source reconciliation",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The Session 62 values reused in Session 63 were recomputed through Session 62 code paths, not copied: one-loop B values 115/218, 5/9, 125/214, 65/106 (gauge-normalization-62 inside rg-threshold-63), two Y_+-neutral KO6 Majorana blocks with Tr T_A^4 = 576 = 2 x 288 on the doubled carrier, J^2 = -12, Tr Gamma W_0^2 = -192 (U(1)_J anomaly), commutant of g of dimension 12. No report/source discrepancy was found in these quantities. Session 62's '15 invariants vs one spectral trace' is reconciled exactly in T1639 (16 = 1 + 15).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1601"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java (rgThreshold63, majoranaVacuum63, hilbertBrst63, familyMultiplicity63)",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1671RgThreshold, #t1629MajoranaVacuum",
+   "independent_verification": "tools/session63/verify_session63.py (threshold.B)",
+   "physical_meaning": "Session 63 rests on recomputed, not quoted, Session 62 numbers.",
+   "limitation_next": "Only the Session 62 quantities used here were re-derived; the other 50 records were read, not re-executed."
+  },
+  {
+   "id": "T1603",
+   "title": "P1 physical source audit and source-to-claim table",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Source-to-claim table (docs/audit/TASK1601_PLUS_MATHEMATICAL_RESULTS.md section B0): CDTSimplicialSlab/CDTGluedCarrier carry the Lorentzian edge Gram matrices, unit normals, Regge face maps and hinge holonomies (geometry, not spinors); CDTSpectralOperator/cochain Hodge-Dirac act on simplicial cochains (Dirac-Kahler type); CDTChiralCompletion/SpinorCompactification/Session 57-62 act on the internal DA/O module H (not spacetime spinors). Session 63 adds the missing layer explicitly: exterior-algebra Clifford modules Lambda(V) (DK fibre, 4 species), irreducible Clifford modules decided by Hilbert symbols, and the product fibre Lambda(V) (x) H.",
+   "domain_and_assumptions": "repository sources at 372d7fb",
+   "dependencies": [
+    "T1601"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java (class javadoc; cliffordLambda, rightLambda, ramified)",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java",
+   "independent_verification": "-",
+   "physical_meaning": "Prevents renaming cochains or internal modules as physical Weyl spinors.",
+   "limitation_next": "The table covers the P1 classes named in the prompt; P2-P6 classes not audited."
+  },
+  {
+   "id": "T1604",
+   "title": "Post-Session-62 P1 dependency graph",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "16-node, 20-edge acyclic P1 chain whose statuses are recomputed from the Session 63 operations: 5 derived (spin structure, Clifford fibre, DK transport, DK endpoint index, alpha conic), 3 conditional (chirality over L, combined chiral fibre, positivity/BRST hypotheses), 5 NO_GO/falsified (Majorana vacuum, Higgs weights, families, spectral dimension, B-test), 3 blocked (continuum spinor limit, native CDT measure, 4D gravity/RVM). Critical cuts: native measure (node 14) feeds both the continuum (13) and gravity (15).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1602",
+    "T1603"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.p1DerivationGraph63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1678Graph",
+   "independent_verification": "-",
+   "physical_meaning": "Graph expansion is not counted as progress; statuses are outputs of computations.",
+   "limitation_next": "Nodes 13-15 have no implemented derivation."
+  },
+  {
+   "id": "T1605",
+   "title": "Spin structures of the actual CDT complexes",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "From exact boundary ranks over Q and F_2 of the native staircase complexes: S^3 x I (L = 2, 20 simplices) has b(Q) = b(F_2) = (1,0,0,1,0), relative top homology Q (orientable), H^2(M;F_2) = 0, hence w_2 = 0 and exactly one spin structure; S^3 x S^1 (L = 3 periodic, 60 simplices) has b(F_2) = (1,1,0,1,1): spin, two spin structures (|H^1(F_2)| = 2). Codimension-one faces lie in at most two simplices (pseudomanifold) and the one-sided faces are exactly the end slices. Spin^c is not needed.",
+   "domain_and_assumptions": "native staircase complexes; premise: standard theorem that an orientable PL 4-manifold with H^2(M;F_2) = 0 is spin with spin structures a torsor over H^1(M;F_2)",
+   "dependencies": [
+    "T1603"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.spinStructure63 (class Cx)",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1605SpinStructure",
+   "independent_verification": "tools/session63/verify_session63.py (topology: independent prism triangulation, Q and F_2 Betti)",
+   "physical_meaning": "The CDT complexes support spinors without any choice (S^3 x I) or with a binary periodicity choice (S^3 x S^1); no Clifford matrix was used.",
+   "limitation_next": "Checked for the minimal slice and one stellar refinement; general slices only via the topological theorem."
+  },
+  {
+   "id": "T1606",
+   "title": "Native discrete spinor fibres",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Each simplex sigma carries V_sigma = Q^4 (edge basis) with Lorentzian Gram G_sigma; the exterior algebra Lambda(V_sigma) (dim 16) with c(v) = eps(v) + s iota(G v) is a Clifford module, and the native face maps T give Lambda(T) on overlaps. Lambda is a functor, so the fibres are independent of the vertex ordering (frame change R acts by Lambda(R)) and compatible on shared faces. For s = +1 (c^2 = +g) Cl(V_sigma, G_sigma) ~ M_4(Q) on every causal type (no ramified place): a rational irreducible 4-dimensional spinor fibre exists, unique up to isomorphism (Wedderburn); for s = -1 it is ramified at two places (real place and one prime).",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1605"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.cliffordFibre63 rows 0-5",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1607CliffordFibre",
+   "independent_verification": "tools/session63/verify_session63.py (independent Hilbert symbols)",
+   "physical_meaning": "A native spinor fibre exists over Q in the mostly-plus convention; it is derived from the edge-length data, not supplied.",
+   "limitation_next": "The irreducible fibre is unique only up to isomorphism; its gluing needs T1608."
+  },
+  {
+   "id": "T1607",
+   "title": "Clifford action from the native CDT metric",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "{c(v), c(w)} = 2 s G(v, w) holds exactly on all 20 simplices for both conventions s = +1 and s = -1; the antisymmetrised volume element satisfies omega^2 = det G and anticommutes with every c(v); under every vertex relabelling of a simplex omega -> det(R) omega (orientation covariance). The normal n enters through G (gE = reflected metric), and J acts on the internal factor, commuting with c(v) (x) 1. Field: Lambda(T) and c are rational at alpha = 3/4.",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1606"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.cliffordFibre63 rows 0, 4",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1607CliffordFibre",
+   "independent_verification": "tools/session63/verify_session63.py (Clifford module, 16 x 16 Fractions)",
+   "physical_meaning": "The spacetime Clifford action is fixed by the native edge lengths.",
+   "limitation_next": "Signature convention is declared (both computed); the physical choice between Cl(3,1) and Cl(1,3) affects rationality (T1606)."
+  },
+  {
+   "id": "T1608",
+   "title": "Spin connection and edge transport",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "For all 45 interior faces Lambda(T) intertwines the Clifford actions, Lambda(T) c_sigma(v) = c_tau(T v) Lambda(T), and Lambda(T_rev) Lambda(T) = 1; composition is functorial and all Lambda(T) are rational at alpha = 3/4: the Dirac-Kahler spin transport is canonical. For irreducible spinors the transport is unique up to scale; around the 40 closed hinges the holonomy H = r_b r_a has the explicit lift S = c(b) c(a) with S c(v) = c(H v) S, spinor norm theta = G(a,a)G(b,b): square on 4 hinges, non-square on 36, classes {1, 5, 13, 65}. Exact obstruction: the irreducible Spin transport is not rational; it is defined over Q(sqrt 5, sqrt 13) (degree 4).",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1607"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.spinTransport63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1608SpinTransport",
+   "independent_verification": "tools/session63/verify_session63.py (spinor-norm classes form a group of order 4)",
+   "physical_meaning": "Spinors can be parallel transported natively; the irreducible version needs a specific biquadratic extension, not L.",
+   "limitation_next": "Extension field derived only at alpha = 3/4 on the minimal slab."
+  },
+  {
+   "id": "T1609",
+   "title": "Spin curvature and holonomy",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Finite identities: every hinge holonomy fixes the hinge, acts on the G-orthogonal plane (positive definite on all 40 hinges) as a rotation with cos delta = (tr H - 2)/2 (10 distinct rational values, none trivial), and lifts to Spin via S = c(b)c(a) with the spinor norm above; the discrete spin curvature of a hinge is the Spin lift of the Regge deficit rotation. Continuum scaling (delta ~ area x curvature) is not established.",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1608"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.spinTransport63 rows 1-4",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1608SpinTransport",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Spin curvature equals the lifted Regge curvature on the native complex.",
+   "limitation_next": "No refinement sequence with metric control (T1619)."
+  },
+  {
+   "id": "T1610",
+   "title": "Endpoint maps and domains",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "The end slices give four local endpoint domains for the DK operator D = d + d*: absolute, relative, Dirichlet at either end. Each is self-adjoint (finite Hodge theorem), kernels = (relative) cohomology, index = relative Euler characteristic. On S^3 x I all four indices vanish (kernels dims 2, 2, 0, 0); on S^2 x I the indices are 2, -2, 0, 0, so the endpoint condition changes the index; mixed domains carry no zero modes. Lefschetz duality checked. No boundary condition is preferred by zero-mode counting.",
+   "domain_and_assumptions": "slabs S^d x I, d = 2, 3; local subcomplex domains only",
+   "dependencies": [
+    "T1605"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.diracKahlerBoundary63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1610DiracKahlerBoundary",
+   "independent_verification": "tools/session63/verify_session63.py (relative Euler characteristics)",
+   "physical_meaning": "On the native 4D slab no endpoint condition produces chiral zero modes.",
+   "limitation_next": "Non-local self-adjoint extensions (boundary unitaries) not classified."
+  },
+  {
+   "id": "T1611",
+   "title": "Physical CDT spin-Dirac operator",
+   "classification": "CONDITIONAL",
+   "statement": "The native Dirac operator on Lambda-fibres is the DK operator built from c(v) and Lambda(T) (rational, self-adjoint on each domain, D^2 = Hodge Laplacian). The irreducible spin-Dirac operator is obtained by restricting to a right ideal; it exists on the slab only after adjoining sqrt 5 and sqrt 13 (T1608) and after a choice of primitive idempotent of the right Clifford algebra compatible with all holonomies (T1618).",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1608",
+    "T1610"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.spinTransport63, .cliffordFibre63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1608SpinTransport",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "A native DK operator exists; the irreducible spin-Dirac operator needs two explicit extra data.",
+   "limitation_next": "Conditional on the right-ideal choice; not constructed."
+  },
+  {
+   "id": "T1612",
+   "title": "Self-adjointness and propagation",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Finite self-adjointness holds on all four endpoint domains for every positive weight (Hodge). For the Lorentzian structure, the Wick-reflected metric gE = G - 2(Gn)(Gn)^T/G(n,n) built from the native normal is positive definite on all 20 simplices while G has signature (3,1): the slice inner product is positive. Hyperbolicity / finite propagation speed are not proved.",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1610"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.hilbertBrst63 row 0",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1673HilbertBrst",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Euclidean-type positivity is native; causal propagation is not yet a theorem.",
+   "limitation_next": "No exceptional triangulation found in the slab; general triangulations untested."
+  },
+  {
+   "id": "T1613",
+   "title": "Physical 4D chirality",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "omega^2 = det G < 0, so omega/sqrt(-det G) is a complex structure and Lorentzian chirality needs sqrt(-1). With the native central J (J^2 = -12) as imaginary unit on Lambda (x) H, Gamma = omega J / sqrt(12 (-det G)) satisfies Gamma^2 = 1, anticommutes with c(v) (x) 1, commutes with g, and is defined over L = Q(sqrt 3) exactly when -det G is a rational square. At alpha = 3/4 this holds on all 20 simplices (det G = -9/16, -1); at alpha = 1 on none (-det G = 11/16, 19/16). Orientation covariance omega -> det(R) omega under relabelling. Hence Session 62's alpha-admissibility is exactly the condition for chirality over the native field.",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1607"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.cliffordFibre63 rows 0-4",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1607CliffordFibre",
+   "independent_verification": "tools/session63/verify_session63.py (det G and square test at 3/4 and 1)",
+   "physical_meaning": "The chirality operator is intrinsic (volume form) and native-field rational; the CDT admissibility condition acquires a physical meaning.",
+   "limitation_next": "Stability under refinement not proved; it uses J as the imaginary unit (central in the internal module)."
+  },
+  {
+   "id": "T1614",
+   "title": "Charge conjugation, real structure, KO6 and the Pfaffian principle",
+   "classification": "CONDITIONAL",
+   "statement": "Because Cl(V,G) ~ M_4(Q) for c^2 = +g (T1606), the irreducible spinor fibre is real (Majorana) over Q: the spacetime real structure is the identity on the real module, and a real Grassmann field on a real module has a Pfaffian, not a determinant, as its Gaussian integral. This justifies the Pfaffian action principle for the real spinor (x) H carrier. KO6 selection on the complete carrier follows from Session 62's rank computation under that principle; the Pfaffian is gauge invariant (T1636). For c^2 = -g the module is quaternionic and the argument fails.",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1606",
+    "T1615"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.cliffordFibre63 row 5, .majoranaVacuum63 row 3",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1607CliffordFibre, #t1629MajoranaVacuum",
+   "independent_verification": "tools/session63/verify_session63.py (Hilbert symbols)",
+   "physical_meaning": "The fermion integral over real native spinors is naturally a Pfaffian.",
+   "limitation_next": "Conditional on the mostly-plus convention being the physical one."
+  },
+  {
+   "id": "T1615",
+   "title": "Combined CDT spinor / DA/O carrier",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The combined fibre is Lambda(V) (x)_Q H (16 x 32): the spacetime algebra acts as Cl (x) 1 and every internal operator as 1 (x) X with X a rational 32 x 32 matrix; their commutation is the tensor identity. The octonion product is never used as an operator identity: non-associativity enters only through the Session 57-62 construction of H and its operator algebra, which is associative (matrices). The Lorentz commutant is Cl' (x) End(H) (Cl' = right Clifford action, dim 16).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1606",
+    "T1603"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.combinedCarrier63 rows 0-1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1623CombinedCarrier",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Matter fields are sections of a native product bundle without identifying End(H) with the octonions.",
+   "limitation_next": "Tensor product taken fibrewise; global bundle = trivial on the slab (T1605)."
+  },
+  {
+   "id": "T1616",
+   "title": "Internal action and gauge-compatible intertwiner",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Every g-generator acts as 1 (x) X: it commutes with Clifford multiplication, with the transport Lambda(T) (x) 1, with the endpoint domains (fibrewise) and, since [g, Gamma_int] = 0 and [J, Gamma_int] = 0, with the product grading; D0 anticommutes with Gamma_int. Algebra representations (colour, weak) and connection actions (link variables, T1627) are kept separate.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1615"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.combinedCarrier63 row 0",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1623CombinedCarrier",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The internal gauge action is compatible with the native spinor geometry.",
+   "limitation_next": "Real-structure compatibility only on the internal factor (Session 61/62)."
+  },
+  {
+   "id": "T1617",
+   "title": "Dirac-Kahler versus physical spinors",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The cochain Hodge-Dirac operator is a DK operator: on Lambda(V) the left Clifford action has commutant of dimension 16 (= the right action Cl'), so Lambda = 4 copies of the irreducible spinor module: exactly four species. The right (species) action commutes with omega, so the species algebra is vector-like (does not distinguish chirality).",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1606"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.cliffordFibre63 row 4, .combinedCarrier63 row 1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1607CliffordFibre",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Cochains are not Weyl spinors: they carry four degenerate species.",
+   "limitation_next": "Physical species reduction open (T1618)."
+  },
+  {
+   "id": "T1618",
+   "title": "Doubling and unwanted modes",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Exact content: 4 DK species (3 unwanted), no zero modes on the mixed domains and none of non-zero index on S^3 x I. Lifting the extra species natively requires a primitive idempotent e of the right Clifford algebra invariant under all hinge holonomies (so that Lambda(T) maps the ideal Lambda e consistently); no such idempotent is constructed, and all 40 holonomies are non-trivial.",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1617",
+    "T1608"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.cliffordFibre63, .spinTransport63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1607CliffordFibre",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Species doubling is the DK four-fold one; it is not removed by the native data.",
+   "limitation_next": "Missing: holonomy-invariant species projector."
+  },
+  {
+   "id": "T1619",
+   "title": "Spectral/resolvent convergence",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No refinement sequence with metric control exists in the repository: native refinements are combinatorial (stellar) and the edge lengths are fixed (1, -alpha), so lattice spacing does not go to zero relative to a background metric. Resolvent convergence cannot be formulated.",
+   "domain_and_assumptions": "native CDT code",
+   "dependencies": [
+    "T1611"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Continuum limit of spinors is not available.",
+   "limitation_next": "Missing: native scaling refinement + measure."
+  },
+  {
+   "id": "T1620",
+   "title": "Four-dimensional spinor continuum theorem",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Blocked by T1619 and by the absence of a native ensemble with a 4D regime (T1664: NUMERICAL spectral dimension < 4 on the periodic slab).",
+   "domain_and_assumptions": "native CDT code",
+   "dependencies": [
+    "T1619",
+    "T1664"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.cdtEnsemble63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1660CdtEnsemble",
+   "independent_verification": "-",
+   "physical_meaning": "No 4D continuum spin-Dirac system is derived.",
+   "limitation_next": "Missing: dynamics/measure."
+  },
+  {
+   "id": "T1621",
+   "title": "Refinement covariance of spin and internal data",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Under a stellar (1-4) refinement of the slice the slab keeps b(Q) = b(F_2) = (1,0,0,1,0) and a unique spin structure (32 simplices); Lambda is functorial under the induced simplicial maps; the internal action is fibrewise and refinement-invariant. Convergence statements are not available.",
+   "domain_and_assumptions": "k = 0, 1 stellar subdivisions",
+   "dependencies": [
+    "T1605"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.spinStructure63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1605SpinStructure",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Topological spin data are refinement stable.",
+   "limitation_next": "Metric/transport covariance under refinement not proved."
+  },
+  {
+   "id": "T1622",
+   "title": "End-to-end physical spinor bridge verdict",
+   "classification": "CONDITIONAL",
+   "statement": "CDT geometry -> spin structure: DERIVED (T1605). -> spinor fibre: DERIVED over Q in the mostly-plus convention (T1606). -> transport: DERIVED for DK; irreducible needs Q(sqrt 5, sqrt 13) (T1608). -> Dirac operator: DK DERIVED; irreducible CONDITIONAL on a species projector (T1611, T1618). -> chirality: DERIVED over L at admissible alpha using J (T1613). -> chiral DA/O matter: CONDITIONAL (product grading, 4 species). Continuum: BLOCKED.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1605",
+    "T1606",
+    "T1608",
+    "T1611",
+    "T1613",
+    "T1618"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.p1DerivationGraph63 nodes 0-5, 13",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1678Graph",
+   "independent_verification": "-",
+   "physical_meaning": "The bridge exists at the finite DK level; its irreducible and continuum forms are not derived.",
+   "limitation_next": "Species projector; continuum."
+  },
+  {
+   "id": "T1623",
+   "title": "Weak su(2) on the combined carrier",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Operators commuting with the spacetime Clifford action are Cl' (x) End(H). Any su(2) inside Cl' (species) commutes with omega and is vector-like, so a chiral weak action must be of the form 1 (x) W with W in End(H); the Session 61/62 search then gives the weak triple, which acts only on Gamma = +1 (rank 16 on Gamma+, 0 on Gamma-).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1615",
+    "T1617"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.combinedCarrier63 rows 0-1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1623CombinedCarrier",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The weak interaction cannot come from spacetime species; it is internal.",
+   "limitation_next": "Uniqueness inside End(H) is the Session 61/62 commutant result."
+  },
+  {
+   "id": "T1624",
+   "title": "Weak representation structure",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "W_i act on the Gamma = +1 sector only, T3R on Gamma = -1 only, colour on both; [g, Gamma] = 0, [J, Gamma] = 0; 4 complex doublets internally; on the product carrier the weak doublets lie in Gamma_int = +1 for every species (32 on Gamma_tot = +1 including species and spinor components, even).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1623"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.combinedCarrier63 rows 0, 2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1623CombinedCarrier",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The weak force is left-chiral relative to Gamma_int.",
+   "limitation_next": "Chirality identification is the product-grading premise (T1635)."
+  },
+  {
+   "id": "T1625",
+   "title": "Weak invariance of the physical carrier",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "1 (x) W preserves Lambda (x) H, commutes with Lambda(T) (x) 1 and preserves all four endpoint domains (they are defined fibrewise in the spacetime factor). The historical quaternion-adjoint obstruction is not used.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1624",
+    "T1610"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.combinedCarrier63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1623CombinedCarrier",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The weak action is compatible with the spinor carrier and domains.",
+   "limitation_next": "No carrier extension needed at this level."
+  },
+  {
+   "id": "T1626",
+   "title": "Joint colour/weak/complex-phase centraliser",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The commutant of g in End(H) has dimension 12, is commutative and equals that of (g, Gamma) and (g, Gamma, J); its h-self-adjoint part is spanned by 6 isotype projectors. The abelian gauge generators are the centre z(g) = span(T3R, B-L) (dim 2); J commutes with everything but is not in g.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1623"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.higgsInvariants63 row 0, .hilbertBrst63 row 1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1639HiggsInvariants, #t1673HilbertBrst",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Two abelian gauge directions are native; J is a global phase, not hypercharge.",
+   "limitation_next": "Normaliser not computed beyond the commutant."
+  },
+  {
+   "id": "T1627",
+   "title": "Local gauge covariance",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "With link variables U_e in exp(g) acting as 1 (x) U_e, the covariant transport Lambda(T) (x) U_e transforms by conjugation with gauge transformations at the endpoints because [Cl (x) 1, 1 (x) g] = 0 and the endpoint domains are fibrewise; curvature (plaquette holonomy) transforms by conjugation. This is the standard lattice identity on the native carrier; link variables are not implemented as an operation.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1616"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.combinedCarrier63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1623CombinedCarrier",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Gauge fields can be added without breaking spinor transport.",
+   "limitation_next": "Not implemented as explicit link-variable code."
+  },
+  {
+   "id": "T1628",
+   "title": "Order-zero and first-order conditions on the combined carrier",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "For D = D_spin (x) 1 + Gamma_spin (x) D_F and algebra 1 (x) A, [[D, a], b'] = Gamma_spin (x) [[D_F, a], b'] + 0 because Cl (x) 1 commutes with 1 (x) A and 1 (x) JAJ^-1: the conditions on the combined carrier are equivalent to those on H (explicit tensor intertwiner). Session 61/62 internal results therefore apply unchanged.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1616"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.combinedCarrier63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1623CombinedCarrier",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The internal NCG axioms transfer to the product carrier.",
+   "limitation_next": "Product form of D is the premise."
+  },
+  {
+   "id": "T1629",
+   "title": "Derive or refute axiom A_M",
+   "classification": "NO_GO",
+   "statement": "Scoped NO_GO. On the slice X = v D_2 + s T_A of the doubled carrier the spectral potential V = -f_2 Lambda^2 Tr X^2 + f_0 Tr X^4 (f_0, f_2 > 0) reduces exactly to -(64 x + 48 y) + 64 x^2 + 192 x y + 576 y^2 (x = v^2, y = s^2, scale f_2 Lambda^2/f_0 removed). Delta = 110592 > 0 but y* = -1/18 < 0, so the global minimum is on the Higgs axis (depth 16 vs 1 on the sigma axis), for every positive moments: the spectral dynamics does not make D_F mix H with its conjugate. A_M does not follow from the current P1 axioms + spectral action; the smallest addition is A_M itself or a non-spectral sigma term (not inserted).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62; spectral action principle",
+   "dependencies": [
+    "T1628"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.majoranaVacuum63 rows 0-2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1629MajoranaVacuum",
+   "independent_verification": "tools/session63/verify_session63.py (majorana_slice: quadrant minimisation and rational grid)",
+   "physical_meaning": "Majorana masses are not generated by the native spectral dynamics.",
+   "limitation_next": "Slice restricted to span(D_2, T_A, T_X); full 16 + 2 dimensional potential not minimised."
+  },
+  {
+   "id": "T1630",
+   "title": "Native B-L order parameter and spontaneous breaking",
+   "classification": "NO_GO",
+   "statement": "At the Higgs-axis minimum the sigma curvature is q_2 t_D/(2 q_D) - t_2 = 48 > 0 (times f_2 Lambda^2): sigma = 0 is locally and globally stable on the slice; B-L is not spontaneously broken. Quartic positivity (Session 62) is consistent with this. No negative mass term is inserted.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1629"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.majoranaVacuum63 row 2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1629MajoranaVacuum",
+   "independent_verification": "tools/session63/verify_session63.py (sigma_curvature = 48)",
+   "physical_meaning": "No native B-L breaking scale.",
+   "limitation_next": "Scoped to the slice."
+  },
+  {
+   "id": "T1631",
+   "title": "Majorana mass after B-L breaking",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No native B-L-breaking vacuum exists (T1630), so no Majorana mass term is generated; the exact obstruction is <sigma> = 0 at the global minimum of the slice potential.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1630"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.majoranaVacuum63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1629MajoranaVacuum",
+   "independent_verification": "-",
+   "physical_meaning": "Right-handed neutrinos stay massless at this order.",
+   "limitation_next": "Needs A_M or a non-spectral sigma potential."
+  },
+  {
+   "id": "T1632",
+   "title": "Hypercharge on the physical carrier",
+   "classification": "CONDITIONAL",
+   "statement": "The abelian gauge directions on the combined carrier are z(g) = span(T3R, B-L) with Tr T3R^2 = -192, Tr (B-L)^2 = -128, Tr T3R (B-L) = 0. Since <sigma> = 0, both U(1)'s remain unbroken by the native vacuum and the ray Y = T3R + (B-L) is not selected dynamically; it is selected only by A_M (sigma Y_+-neutral, Session 62). Charges and commutators recomputed on the product carrier are the internal ones (tensor with 1).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1626",
+    "T1629"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.rgThreshold63 rows 0-1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1671RgThreshold",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Hypercharge is not uniquely derived.",
+   "limitation_next": "Conditional on adopting A_M."
+  },
+  {
+   "id": "T1633",
+   "title": "Electroweak vacuum and EM preservation",
+   "classification": "CONDITIONAL",
+   "statement": "On the slice the vacuum is v D_2 (Higgs axis); its stabiliser in g is the Session 62 one, containing Q_em (conditional on the ray); J commutes with D0, Gamma and g, so the vacuum, spinor action, module and J preserve U(1)_em. The root family is not used.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1629",
+    "T1632"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.majoranaVacuum63, .hilbertBrst63 row 2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1629MajoranaVacuum",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "EM survives the native vacuum given the ray.",
+   "limitation_next": "Ray conditional."
+  },
+  {
+   "id": "T1634",
+   "title": "Global group on the physical carrier",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Extended to the spinor (x) internal carrier: among Z3 x Z2 x U(1)_Y (all rational points, step 1/24) exactly 6 elements act trivially (the Z6 kernel survives) and none acts as -1 on H, so with gauged Y alone there is no spin-charge identification: G = Spin(3,1) x (SU(3) x SU(2) x U(1))/Z6. With U(1)_{B-L} gauged, 18 elements of Z3 x Z2 x U(1)_Y x U(1)_{B-L} act as -1, so (-1_Spin, g) acts trivially and the global group admits the quotient (Spin x G)/Z2.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1615"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.combinedCarrier63 row 3",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1623CombinedCarrier",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Fermion parity is a gauge element only if B-L is gauged.",
+   "limitation_next": "Conditional on the ray for the Y statement."
+  },
+  {
+   "id": "T1635",
+   "title": "Anomaly cancellation with physical chirality",
+   "classification": "CONDITIONAL",
+   "statement": "For the product grading Gamma_4 (x) Gamma_int (Gamma_4 = Euclidean volume grading of the face simplex, rational since det gE = 9/16, tr Gamma_4 = 0, Gamma_4^2 = 1), tr((Gamma_4 (x) 1) P_+ (1 (x) X)) = tr(Gamma_4) tr X/2 + tr(Gamma_4^2) tr(Gamma X)/2 = 8 tr(Gamma X): the Session 62 internal traces (all 0: Y^3, Y W^2, Y col^2, Y) are the 4D chirality traces up to the factor dim S/2 = 8. Witten: 32 doublets on Gamma_tot = +1, even. Inherited: internal traces; conditional: product grading; not derived: full P1 spinor theory (species projector).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1613",
+    "T1624"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.combinedCarrier63 rows 1-2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1623CombinedCarrier",
+   "independent_verification": "tools/session63/verify_session63.py (Kronecker trace identity)",
+   "physical_meaning": "Anomaly freedom transfers to the physical chirality on the product fibre.",
+   "limitation_next": "Product-grading premise; gravitational anomaly = tr(Gamma Y) = 0 inherited."
+  },
+  {
+   "id": "T1636",
+   "title": "Physical fermionic Pfaffian and KO verdict",
+   "classification": "CONDITIONAL",
+   "statement": "On H_2^+ the KO6 form B_1 is invariant under all 9 generators commuting with D_2 and all 13 generators are traceless there (det exp = 1), so Pf(B) is gauge invariant under simultaneous transformation of D; W_0 alone does not preserve B_1 because D0 is not weak invariant (the Higgs fluctuation restores covariance). With T1614 the Pfaffian principle is justified for real spinors; KO6 uniquely admits the form (Session 62).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1614"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.majoranaVacuum63 row 3",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1629MajoranaVacuum",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The fermion Pfaffian is a gauge-invariant native object.",
+   "limitation_next": "Non-vanishing on the full physical sector not proved."
+  },
+  {
+   "id": "T1637",
+   "title": "Electroweak derivation verdict",
+   "classification": "CONDITIONAL",
+   "statement": "Colour: derived on H, vector-like. Weak: derived, chiral on H (internal), compatible with spinor transport. Abelian: span(T3R, B-L) derived; hypercharge ray CONDITIONAL (A_M not implied, T1629). EM: CONDITIONAL on the ray. Global group: Z6 kernel survives on the product carrier; spin-charge only through B-L.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1623",
+    "T1629",
+    "T1632",
+    "T1634"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.p1DerivationGraph63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1678Graph",
+   "independent_verification": "-",
+   "physical_meaning": "Electroweak structure partly derived.",
+   "limitation_next": "A_M."
+  },
+  {
+   "id": "T1638",
+   "title": "Higgs representation on the physical carrier",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Lorentz scalars on Lambda (x) H are Cl' (x) End(H); species-diagonal scalars 1 (x) Y reproduce the 16-dimensional fluctuation space Y of Session 62 (dim recomputed 16); species-mixing scalars Cl' (x) Y are additional vector-like fields present only because of DK doubling.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1615",
+    "T1617"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.higgsInvariants63 row 0",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1639HiggsInvariants",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The Higgs content survives the spinor bridge; DK adds species-mixing scalars.",
+   "limitation_next": "Species-mixing scalars not analysed."
+  },
+  {
+   "id": "T1639",
+   "title": "Complete invariant quadratic basis",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "The g-invariant symmetric bilinear forms on Y (ad^T B + B ad = 0) form a space of dimension exactly 16 (also with J): the spectral action selects one (Tr Phi^2), leaving 15 independent invariant quadratics; this reconciles the earlier 15 count with Session 62's single spectral trace. The quartic basis is not computed.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1638"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.higgsInvariants63 row 0",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1639HiggsInvariants",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The spectral action is a very special point in a 16-dim space of invariant mass terms.",
+   "limitation_next": "Quartic invariants open."
+  },
+  {
+   "id": "T1640",
+   "title": "Why the spectral minimum is degenerate",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The spectral action depends on Phi only through the spectrum of D^2 (invariance under all unitaries of H, not only g), so its minima are characterised by Session 62's Cauchy-Schwarz equality (Phi^2 scalar). A viable additional term must break this U(N) invariance down to g: it must be of the form Tr(Z f(D^2)) with Z a non-scalar element of the h-self-adjoint commutant, which is spanned by the 6 isotype projectors.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1639"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.higgsInvariants63 rows 0-1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1639HiggsInvariants",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Degeneracy is a symmetry statement (spectral unitary invariance).",
+   "limitation_next": "None beyond scope."
+  },
+  {
+   "id": "T1641",
+   "title": "Native non-spectral interaction",
+   "classification": "NO_GO",
+   "statement": "Scoped NO_GO. The native quadratic Casimirs (colour, weak, T3R^2, (B-L)^2, Y_+^2) lie in the self-adjoint commutant and jointly separate all 6 isotypes, so Casimir-weighted functionals can split the spectrum, but each weight enters with an independent coefficient that no P1 datum fixes; the only coefficient-free choice is Z = 1 (the spectral action). No native term with fixed coefficients splits the fermion spectrum.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1640"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.higgsInvariants63 row 1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1639HiggsInvariants",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Mass splitting requires new free parameters.",
+   "limitation_next": "Search limited to commutant-weighted spectral functionals and native Casimirs."
+  },
+  {
+   "id": "T1642",
+   "title": "Complete Higgs potential and vacuum stability",
+   "classification": "CONDITIONAL",
+   "statement": "On the slice the potential is bounded below (q_D, t_4 > 0, Delta > 0), the minimum is v^2 = (f_2 Lambda^2/f_0) t_D/(2 q_D) on the Higgs axis, sigma is massive (curvature 48 f_2 Lambda^2). Goldstone directions of the full 16-dimensional space are not computed here. Conditional on the spectral action.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1629"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.majoranaVacuum63 rows 1-2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1629MajoranaVacuum",
+   "independent_verification": "tools/session63/verify_session63.py (majorana_slice)",
+   "physical_meaning": "Stable Higgs vacuum on the slice without a Mexican hat ansatz.",
+   "limitation_next": "Full potential not minimised."
+  },
+  {
+   "id": "T1643",
+   "title": "Native Yukawa operators",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Yukawa operators are odd first-order operators linking isotypes: D0 connects 8 ordered isotype pairs among the 6 isotypes; selection rule: links join isotypes of opposite Gamma only (D0 anticommutes with Gamma). The invariant coupling space for the weighted functionals is the 6-dim isotype span (T1641).",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1641"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.higgsInvariants63 row 1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1639HiggsInvariants",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Yukawa structure is fixed up to isotype weights.",
+   "limitation_next": "Coupling space dimension for generic first-order operators not tabulated."
+  },
+  {
+   "id": "T1644",
+   "title": "Lift the degenerate spectrum",
+   "classification": "NO_GO",
+   "statement": "Every coefficient-free native operator (spectral action) keeps the degeneracy (Session 62) and every lifting functional needs a free isotype weight (T1641): no native, parameter-free lifting exists in the current P1 action.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1641",
+    "T1643"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.higgsInvariants63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1639HiggsInvariants",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Stronger mass no-go.",
+   "limitation_next": "Scoped to the current action."
+  },
+  {
+   "id": "T1645",
+   "title": "Fermion mass hierarchy and predictions",
+   "classification": "NO_GO",
+   "statement": "No mass ratio follows without inserting values: all ratios are functions of the free isotype weights; the only fixed relation is the spectral degeneracy itself. No prediction is claimed.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1644"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "No native mass hierarchy.",
+   "limitation_next": "Needs native weights."
+  },
+  {
+   "id": "T1646",
+   "title": "Neutrino sector",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Dirac neutrino masses are degenerate with the other fermions at the spectral minimum; Majorana masses vanish because <sigma> = 0 (T1630); no seesaw structure is native.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1630",
+    "T1644"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.majoranaVacuum63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1629MajoranaVacuum",
+   "independent_verification": "-",
+   "physical_meaning": "Neutrino masses are not derived.",
+   "limitation_next": "A_M / non-spectral sigma term."
+  },
+  {
+   "id": "T1647",
+   "title": "Spectral moments and quartic/mass selection",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Exact parameter dependence: on the slice the vacuum DIRECTION (Higgs axis, sigma = 0) is independent of f_0, f_2, Lambda; the vacuum SIZE scales as f_2 Lambda^2/f_0 and the sigma mass^2 as 48 f_2 Lambda^2 (times normalisation). No P1 datum fixes f_0, f_2 or Lambda: they remain free.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1642"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.majoranaVacuum63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1629MajoranaVacuum",
+   "independent_verification": "tools/session63/verify_session63.py",
+   "physical_meaning": "Qualitative vacuum structure is predictive; scales are not.",
+   "limitation_next": "Moments free."
+  },
+  {
+   "id": "T1648",
+   "title": "Higgs/Yukawa/mass verdict",
+   "classification": "NO_GO",
+   "statement": "Predictions: vacuum direction (Higgs axis), B-L unbroken, degenerate masses; conditional parameters: f_0, f_2, Lambda, isotype weights; unwanted modes: DK species-mixing scalars; scoped NO_GO for a native mass hierarchy.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1641",
+    "T1644",
+    "T1647"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.p1DerivationGraph63 node 7",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1678Graph",
+   "independent_verification": "-",
+   "physical_meaning": "Mass sector not derived.",
+   "limitation_next": "Non-spectral native principle."
+  },
+  {
+   "id": "T1649",
+   "title": "Full multiplicity algebra",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The intertwiner algebra of g on H is commutative of dimension 12 = 6 x dim Q(J): each of the 6 isotypes (separated by Casimirs and Gamma) has End_g = Q(J), i.e. multiplicity one; Hom_g between distinct isotypes is 0. On the product carrier the additional multiplicity is the 4-fold DK species (vector-like), not family replication.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1626"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.familyMultiplicity63 row 0",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1649FamilyMultiplicity",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "One family in H.",
+   "limitation_next": "Species multiplicity is not chiral."
+  },
+  {
+   "id": "T1650",
+   "title": "Flux quantisation and B-L monopole background",
+   "classification": "NO_GO",
+   "statement": "Scoped NO_GO: the native complexes S^3 x I and S^3 x S^1 have b_2 = 0 over Q and H^2(M;F_2) = 0, so every complex line bundle is trivial (c_1 in H^2(M;Z) is torsion-free zero for b_2 = 0 and no 2-torsion): no B-L monopole background exists on the native 4D topology; Session 62's Z3-refined minimum flux has no carrier.",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1605"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.spinStructure63 rows 1-2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1605SpinStructure",
+   "independent_verification": "tools/session63/verify_session63.py (topology)",
+   "physical_meaning": "Flux-based family mechanisms have no native base.",
+   "limitation_next": "Odd torsion of H^2(M;Z) not computed (would only give flat bundles)."
+  },
+  {
+   "id": "T1651",
+   "title": "Higher-rank bundles and non-Abelian flux",
+   "classification": "NO_GO",
+   "statement": "Scoped NO_GO: no higher-rank multiplicity space exists (End_g of every isotype is Q(J), dimension 2). A non-Abelian instanton in SU(3) or SU(2) gives zero modes proportional to the Dynkin index of each isotype; 3 of 6 isotypes are colour singlets and 4 are weak singlets, so neither sector is family universal.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1649"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.familyMultiplicity63 rows 0-1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1649FamilyMultiplicity",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Non-Abelian backgrounds cannot replicate complete families.",
+   "limitation_next": "Mixed colour-weak instantons not enumerated."
+  },
+  {
+   "id": "T1652",
+   "title": "Equivariant index and zero-mode count",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "On the native 4D slab the DK index vanishes on all four endpoint domains (kernels of dims 2, 2, 0, 0, index 0) and, by the tensor structure, the equivariant index with values in H is index x [H] = 0: no chiral zero-mode families.",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1610",
+    "T1649"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.diracKahlerBoundary63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1610DiracKahlerBoundary",
+   "independent_verification": "tools/session63/verify_session63.py (dk_index)",
+   "physical_meaning": "No index-generated families.",
+   "limitation_next": "Twisted (gauge-background) indices vanish by T1650/T1651 scope."
+  },
+  {
+   "id": "T1653",
+   "title": "Family multiplicity",
+   "classification": "NO_GO",
+   "statement": "The native construction selects one family: multiplicity one (T1649), zero index (T1652), no flux background (T1650), non-universal instantons (T1651). Three families do not follow.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1649",
+    "T1650",
+    "T1651",
+    "T1652"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.familyMultiplicity63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1649FamilyMultiplicity",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "N_g = 1 natively.",
+   "limitation_next": "Needs a new geometric multiplicity source."
+  },
+  {
+   "id": "T1654",
+   "title": "Inter-family mixing algebra",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Hom_g between distinct isotypes is zero and each isotype has multiplicity one: the only gauge-compatible mixing operators are the J-phases inside each isotype.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1649"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.familyMultiplicity63 row 0",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1649FamilyMultiplicity",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "No flavour mixing.",
+   "limitation_next": "-"
+  },
+  {
+   "id": "T1655",
+   "title": "CKM, PMNS and CP",
+   "classification": "NO_GO",
+   "statement": "With one family, CKM/PMNS reduce to phases removable by the 6 isotype U(1)_J rotations; the Jarlskog invariant vanishes identically; no flavour CP violation.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1654"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.familyMultiplicity63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1649FamilyMultiplicity",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "No CKM/PMNS/CP prediction.",
+   "limitation_next": "Requires families."
+  },
+  {
+   "id": "T1656",
+   "title": "Family mechanism verdict",
+   "classification": "NO_GO",
+   "statement": "One family; universal charges and anomaly cancellation hold for that family; mass structure degenerate; refinement stability of the count holds for the topological inputs. Scoped NO_GO for native family replication.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1653",
+    "T1655"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.p1DerivationGraph63 node 8",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1678Graph",
+   "independent_verification": "-",
+   "physical_meaning": "Families not derived.",
+   "limitation_next": "New multiplicity source."
+  },
+  {
+   "id": "T1657",
+   "title": "Full admissible alpha conic",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Every rational point of 2 t^2 - 3 s^2 = 5 other than (3, 4) lies on a unique line of rational slope m through (3, 4): u = (18 - 16 m)/(2 m^2 - 3), s = 3 + u, alpha = (s^2 - 3)/8 (2 m^2 - 3 never vanishes over Q). The 47 slopes of height <= 6 give 21 distinct positive alpha, all admissible; the parametrisation recovers every admissible alpha with max(p, q) <= 200 (Java: 3/4, 83/4) and <= 400 (Python: 3/4, 83/4, 327/100). Face/type constraint: both block determinants 8 alpha + 3 and 12 alpha + 7 squares (types 1, 4 and 2, 3).",
+   "domain_and_assumptions": "alpha > 0",
+   "dependencies": [
+    "T1602"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.alphaConic63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1657AlphaConic",
+   "independent_verification": "tools/session63/verify_session63.py (conic)",
+   "physical_meaning": "The admissible set is infinite and explicitly parametrised.",
+   "limitation_next": "No geometric selection within the set."
+  },
+  {
+   "id": "T1658",
+   "title": "Alpha as a bare coupling",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Within the finite native action alpha is non-redundant: the ratio D_{1,4}/D_{2,3} = (8 alpha + 3)/(12 alpha + 7) (native determinants 9/16 at 3/4, 169/256 at 83/4) has derivative 20/(12 alpha + 7)^2 > 0 (5/64 at 3/4), so alpha couples to the type asymmetry N_{14} - N_{23} and cannot be absorbed in the cosmological coupling. Relevance/marginality in a continuum is not decidable without an ensemble.",
+   "domain_and_assumptions": "uniform alpha, slab",
+   "dependencies": [
+    "T1657"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.alphaConic63 row 2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1657AlphaConic",
+   "independent_verification": "tools/session63/verify_session63.py (derivative 5/64)",
+   "physical_meaning": "alpha is a genuine bare coupling.",
+   "limitation_next": "Continuum scaling class open."
+  },
+  {
+   "id": "T1659",
+   "title": "Alpha renormalisation and selection",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "No RG flow for alpha can be derived: the native configuration space over the minimal slice is a single class (T1660) and no measure is native, so the effective action for alpha is not defined. 3/4 remains the minimal-height admissible value only.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1658",
+    "T1660"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.alphaConic63, .cdtEnsemble63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1657AlphaConic",
+   "independent_verification": "-",
+   "physical_meaning": "alpha remains free.",
+   "limitation_next": "Native measure."
+  },
+  {
+   "id": "T1660",
+   "title": "Native causal configuration space",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "Staircase triangulations of a prism layer over the boundary of the 4-simplex are labelled by the 120 total orders of the slice vertices; all 120 give the same causal-type census (10 of types (1,4)+(4,1), 10 of (2,3)+(3,2) per layer): over this slice the configuration space is a single class. The probability measure/transfer dynamics are not part of it.",
+   "domain_and_assumptions": "minimal slice",
+   "dependencies": [
+    "T1605"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.cdtEnsemble63 row 0",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1660CdtEnsemble",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The kinematic ensemble carries no geometric selection.",
+   "limitation_next": "Variable slices not enumerated."
+  },
+  {
+   "id": "T1661",
+   "title": "Native CDT action and transfer operator",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Implemented: kinematics (slabs, Gram matrices, determinants, Regge transports). Supplied/missing: the weight of a configuration (Regge-type action with cosmological and alpha couplings) and the transfer operator between slices; CCDR data do not fix them.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1660"
+   ],
+   "source_references": "CDTSimplicialSlab, CDTGluedCarrier",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "No native dynamics.",
+   "limitation_next": "Native action derivation."
+  },
+  {
+   "id": "T1662",
+   "title": "Sum over triangulations and measure",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Over the minimal slice the sum over triangulations is trivial (single class); the sum over slices of variable geometry is not implemented and no normalised measure is native.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1660",
+    "T1661"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Partition function not defined.",
+   "limitation_next": "Measure."
+  },
+  {
+   "id": "T1663",
+   "title": "Refinement and coarse-graining maps",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Stellar (1-4) refinement maps of the slice extend to slab maps preserving topology and spin structure (T1621); locality and composition hold (simplicial maps). Compatibility with the one-dimension-at-a-time reduction is not established.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1621"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.spinStructure63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1605SpinStructure",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Refinement is topologically consistent.",
+   "limitation_next": "Coarse-graining of spinor/internal data not constructed."
+  },
+  {
+   "id": "T1664",
+   "title": "Four-dimensional spectral dimension",
+   "classification": "NUMERICAL",
+   "statement": "Lazy random walk on the 5-regular dual graph of the periodic slab S^3 x S^1 (L = 6, 120 vertices), double precision (rounding < 1e-12), d_s by symmetric log differences, rounded to 1e-4: d_s = 1.9208, 1.7901, 1.3440, 1.0606, 1.0181, 1.0064 at s = 4..128; maximum 1.9208 < 4. No four-dimensional regime; the long-walk value approaches 1 (the S^1 direction).",
+   "domain_and_assumptions": "fixed minimal slice, uniform weights",
+   "dependencies": [
+    "T1660"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.cdtEnsemble63 row 1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1660CdtEnsemble",
+   "independent_verification": "tools/session63/verify_session63.py (cycle sanity d_s = 0.9961)",
+   "physical_meaning": "The native kinematic geometry is not 4D at large scales.",
+   "limitation_next": "Uniform measure; tiny slice."
+  },
+  {
+   "id": "T1665",
+   "title": "Dirac continuum under refinement",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Requires T1619/T1620 (blocked).",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1619",
+    "T1620"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "No continuum Dirac theory.",
+   "limitation_next": "Native refinement + measure."
+  },
+  {
+   "id": "T1666",
+   "title": "Parent dimension and asynchronous compactification",
+   "classification": "OPEN",
+   "statement": "No Session 63 result constrains the parent dimension; native complexes are 4-dimensional by construction of the slab code, and the RVM sector does not act on them.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1664"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Parent dimension unknown.",
+   "limitation_next": "Hard-core reduction dynamics."
+  },
+  {
+   "id": "T1667",
+   "title": "Native 4D continuum verdict",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "CDT action: missing. Causal ensemble: single class over the minimal slice. Refinement: topological only. Stable 4D geometry: NUMERICAL d_s < 4. Physical Dirac theory: DK finite only. Supplied: edge lengths (1, -alpha), alpha, boundary slices.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1659",
+    "T1662",
+    "T1664",
+    "T1665"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.p1DerivationGraph63 nodes 9-14",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1678Graph",
+   "independent_verification": "-",
+   "physical_meaning": "No native 4D continuum.",
+   "limitation_next": "Native measure."
+  },
+  {
+   "id": "T1668",
+   "title": "Higher-loop root-modulus stability",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Scalar loops require the tau-dependence of the scalar mass matrix, which depends on the free spectral moments and quartic normalisation (T1647); no renormalisation prescription is native, so no higher-loop statement is made. L stays carried by J.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1647"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Root-modulus result stays one-loop conditional.",
+   "limitation_next": "Renormalisation prescription."
+  },
+  {
+   "id": "T1669",
+   "title": "BV/BRST on the physical field content",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "Hypotheses of the local BRST cohomology theorem checked for the finite Lie-algebra part: g = [g, g] (+) z(g) with dims 13 = 11 + 2 (reductive), trace form negative definite on g and Killing form negative definite on [g, g] (compact). Locality/jet-space hypotheses for the field theory are not checkable without a continuum.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1626"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.hilbertBrst63 row 1",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1673HilbertBrst",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "The finite gauge part satisfies the reductive-compact hypothesis.",
+   "limitation_next": "Field-theoretic hypotheses."
+  },
+  {
+   "id": "T1670",
+   "title": "Anomaly and instanton consistency, theta",
+   "classification": "CONDITIONAL",
+   "statement": "U(1)_J (exact without a Majorana block; broken by every Majorana block, which is J-antilinear) has anomaly coefficients Tr(Gamma W_0^2) = -192 and Tr(Gamma col_0^2) = 0: a U(1)_J rotation shifts theta_SU(2) only. Hence theta_SU(2) is removable while U(1)_J is exact, and theta_SU(3) is physical and not selected (no native strong-CP solution). Characteristic classes: instanton sectors need pi_3 = Z^2 bundles over a compactified base; on S^3 x S^1 they exist only after compactification.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62; product chirality",
+   "dependencies": [
+    "T1635"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.hilbertBrst63 row 2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1673HilbertBrst",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Strong CP is unresolved natively.",
+   "limitation_next": "Product chirality premise."
+  },
+  {
+   "id": "T1671",
+   "title": "Native intermediate scale and gauge-coupling RG",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "statement": "The only native candidate threshold is U(1)_{T3R} x U(1)_{B-L} -> U(1)_Y by sigma. Matching 1/g_Y^2 = y^T K y with y = (1, 1) and one-loop b_ab ~ sum q_a q_b gives d(y^T K y) ~ sum (Y_+)^2: identical to the running below. sigma has q_R + q_BL = 0 (ad^2 eigenvalues -48, -48, 0 on Y_+) and is a colour/weak singlet, so delta b_1 = delta b_2 = delta b_3 = 0; Tr T3R (B-L) = 0 gives no kinetic mixing at Lambda. Hence B is independent of the breaking scale.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62; one loop",
+   "dependencies": [
+    "T1630"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.rgThreshold63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1671RgThreshold",
+   "independent_verification": "tools/session63/verify_session63.py (threshold matching identity)",
+   "physical_meaning": "Native thresholds cannot change the unification test.",
+   "limitation_next": "One loop; also <sigma> = 0 natively."
+  },
+  {
+   "id": "T1672",
+   "title": "Falsified B-test in the extended scope",
+   "classification": "FALSIFIED",
+   "statement": "The Session 62 falsification (B <= 65/106 = 0.613 for n_H <= 4 vs external 0.717) extends to every native B-L breaking scale (T1671), and no other native threshold exists (sigma has no VEV, no native extra particles, no native extra doublets). The unification prediction is FALSIFIED in the extended one-loop scope; no threshold is fitted.",
+   "domain_and_assumptions": "one loop, n_H <= 4, any native M_I",
+   "dependencies": [
+    "T1671"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.rgThreshold63 row 2",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1671RgThreshold",
+   "independent_verification": "tools/session63/verify_session63.py (external comparison in a separate block)",
+   "physical_meaning": "The native P1 gauge normalisation fails the B-test.",
+   "limitation_next": "Two-loop not computed (would need native thresholds anyway)."
+  },
+  {
+   "id": "T1673",
+   "title": "Physical Hilbert space and positivity",
+   "classification": "PARTIALLY_PROVEN",
+   "statement": "The slice inner product built from the native normal (gE) is positive definite on all 20 simplices and so is its Lambda^2 extension; hence the finite fermion and form fibres carry a positive inner product. Ghost/negative-norm sectors of a gauge-fixed theory are not constructed.",
+   "domain_and_assumptions": "CDT slab S^3 x I at alpha = 3/4 (20 simplices); alpha = 1 as non-admissible control",
+   "dependencies": [
+    "T1612"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.hilbertBrst63 row 0",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1673HilbertBrst",
+   "independent_verification": "none (no independent check; exact Java computation only)",
+   "physical_meaning": "Finite positivity is native.",
+   "limitation_next": "Gauge-fixed Hilbert space."
+  },
+  {
+   "id": "T1674",
+   "title": "Self-adjoint evolution, causality, unitarity",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Requires a Lorentzian transfer matrix / Hamiltonian on the native ensemble (T1661) and a continuum (T1620); a finite Hermitian DK operator is not a unitarity theorem.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1661",
+    "T1620"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Unitarity not established.",
+   "limitation_next": "Transfer matrix."
+  },
+  {
+   "id": "T1675",
+   "title": "Native 4D gravitational action",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "Needs the native measure and continuum (T1662, T1667); the Regge-type determinants exist but are not an Einstein-Hilbert limit.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1662",
+    "T1667"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Gravity not derived.",
+   "limitation_next": "Measure."
+  },
+  {
+   "id": "T1676",
+   "title": "Newton, Planck and cosmological constants",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "All depend on the free spectral moments f_0, f_2, f_4, Lambda (T1647) and on missing continuum normalisation; none is derived and none is fitted.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1647",
+    "T1675"
+   ],
+   "source_references": "-",
+   "test_evidence": "-",
+   "independent_verification": "-",
+   "physical_meaning": "Constants not derived.",
+   "limitation_next": "Native moments."
+  },
+  {
+   "id": "T1677",
+   "title": "RVM vacuum, flux, radion and compactification",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "statement": "The Session 62 Minkowski condition AC/B^2 = 1/4 stays a tuning condition; in addition the native 4D complexes have b_2 = 0 (T1650), so the flux term B has no native carrier. A, flux value, internal dimension and radion mass are not derived; the product ansatz stays conditional.",
+   "domain_and_assumptions": "-",
+   "dependencies": [
+    "T1650"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.spinStructure63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java#t1605SpinStructure",
+   "independent_verification": "-",
+   "physical_meaning": "RVM compactification not native.",
+   "limitation_next": "Native internal geometry."
+  },
+  {
+   "id": "T1678",
+   "title": "End-to-end P1 integration, report and commit",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "statement": "Chain: native CDT dynamics [BLOCKED: no measure] -> causal geometry and spin structure [DERIVED] -> spinor bundle and Dirac operator [DK DERIVED; irreducible CONDITIONAL] -> chiral DA/O matter [CONDITIONAL: product grading, 4 species] -> colour/weak/abelian [colour, weak DERIVED; Y CONDITIONAL on A_M, A_M not implied: NO_GO for the spectral vacuum] -> Higgs/Yukawa/families [NO_GO: degenerate masses, one family] -> quantum-consistent 4D theory [anomalies CONDITIONAL; B-test FALSIFIED in extended scope; unitarity/gravity BLOCKED] -> predictions [none positive]. SM NOT_DERIVED, 0/36 gates. 13 operations (4007 -> 4020), one focused test class (14 tests), Python verifier, local commit.",
+   "domain_and_assumptions": "CDT slab S^3 x I (20 top simplices, 45 interior faces), face 5 (types 2|2), alpha = 3/4; internal DA/O carrier H (32 real dims) of Sessions 57-62",
+   "dependencies": [
+    "T1622",
+    "T1637",
+    "T1648",
+    "T1656",
+    "T1667",
+    "T1672"
+   ],
+   "source_references": "groupimp/src/main/java/mathematics/topology/Session63Derivation.java.p1DerivationGraph63",
+   "test_evidence": "groupimp/src/test/java/mathematics/topology/Session63CriticalDerivationTest.java",
+   "independent_verification": "tools/session63/verify_session63.py",
+   "physical_meaning": "The native CDT-DA/O construction yields a finite chiral bridge but not the physical SM.",
+   "limitation_next": "See gap register."
+  }
+ ],
+ "status_counts": {
+  "BLOCKED_WITH_EXACT_REASON": 15,
+  "CONDITIONAL": 10,
+  "FALSIFIED": 1,
+  "NO_GO": 11,
+  "NUMERICAL": 1,
+  "OPEN": 1,
+  "PARTIALLY_PROVEN": 11,
+  "PROVEN_AND_IMPLEMENTED": 3,
+  "PROVEN_COMPUTER_ASSISTED": 25
+ }
+}

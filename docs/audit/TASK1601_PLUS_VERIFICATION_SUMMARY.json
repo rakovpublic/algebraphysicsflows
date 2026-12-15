@@ -1,0 +1,66 @@
+{
+ "session": 63,
+ "date": "2026-12-15",
+ "input_head": "372d7fb743ac9cde7991f4c1229702b5a13e361d",
+ "input_tree": "b801c13149fd78351dfd02a0c65f4b71f0a622be",
+ "parent": "52979b8dc70f4d72fdfeec4b0a5fc761a9f9bcf0",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 untouched)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1679",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1 (/tmp/ccdr-java-toolchain/jdk)",
+  "maven": "3.9.11 offline",
+  "heap": "-Xmx3g"
+ },
+ "maven_compile": {
+  "command": "mvn -o -B -f groupimp/pom.xml -DskipTests compile",
+  "exit_code": 0,
+  "log": "docs/audit/evidence/session63/logs/maven_compile.log"
+ },
+ "maven_targeted": {
+  "log": "docs/audit/evidence/session63/logs/maven_targeted_test.log",
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Session63CriticalDerivationTest -Dsurefire.failIfNoSpecifiedTests=false -DfailIfNoTests=false test",
+  "classes": {
+   "mathematics.topology.Session63CriticalDerivationTest": {
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 84.14
+   }
+  },
+  "build": "SUCCESS"
+ },
+ "python": {
+  "script": "tools/session63/verify_session63.py",
+  "status": "PASS",
+  "output": "docs/audit/evidence/session63/python_verify.json"
+ },
+ "probes": {
+  "scratch_run_ops": [
+   "docs/audit/evidence/session63/logs/scratch_run63_a.log",
+   "docs/audit/evidence/session63/logs/scratch_run63_b.log"
+  ],
+  "note": "development probes ran the operations through javac outside Maven; they are not test evidence"
+ },
+ "not_run": {
+  "maven_full_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "python_repo_suite": "NOT_RUN_RESOURCE_LIMIT",
+  "session62_regression": "NOT_RUN_RESOURCE_LIMIT (Session62 sources unmodified)",
+  "CI": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session."
+ },
+ "fixture_checks": {
+  "sync_native_catalog --check": 0,
+  "coverage.py --check": 0,
+  "git diff --check": 0
+ },
+ "log_policy": "*.log files are git-ignored by the repository; they are shipped in the delivery folder (evidence logs) and the committed surefire summary is docs/audit/evidence/session63/logs/mathematics.topology.Session63CriticalDerivationTest.txt",
+ "catalogue": {
+  "operations": 4020,
+  "builders": 143,
+  "before": "4007 / 143"
+ }
+}

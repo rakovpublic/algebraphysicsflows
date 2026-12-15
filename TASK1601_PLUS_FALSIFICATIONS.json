@@ -1,0 +1,36 @@
+{
+ "session": 63,
+ "date": "2026-12-15",
+ "input_head": "372d7fb743ac9cde7991f4c1229702b5a13e361d",
+ "input_tree": "b801c13149fd78351dfd02a0c65f4b71f0a622be",
+ "parent": "52979b8dc70f4d72fdfeec4b0a5fc761a9f9bcf0",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 untouched)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1679",
+ "falsifications": [
+  {
+   "id": "F63-1",
+   "target": "one-loop unification with native normalisation, extended by every native B-L breaking threshold",
+   "finding": "B independent of M_I; max B = 65/106 < 0.717 (external, after prediction).",
+   "consequence": "T1672: FALSIFIED in the extended scope.",
+   "evidence": "rg-threshold-63 rows 1-2; verify_session63.py threshold/external_comparison"
+  },
+  {
+   "id": "F63-2",
+   "target": "draft expectation (planning note) that sigma's Hessian vanishes at the spectral vacuum with q_2/t_2 = 2 and that T_A anticommutes with D_2",
+   "finding": "Computed: {D_2, T_A} != 0, q_2/t_2 = 4, sigma curvature +48 at the Higgs-axis minimum.",
+   "consequence": "The A_M analysis was redone as an exact quadrant minimisation (T1629).",
+   "evidence": "majorana-vacuum-63 rows 0-2; docs/audit/evidence/session63/logs/scratch_run63_b.log"
+  },
+  {
+   "id": "F63-3",
+   "target": "draft volume element as the plain product c(e_1)..c(e_4) in a non-orthogonal edge basis",
+   "finding": "Not basis covariant (only for orthogonal bases).",
+   "consequence": "Replaced by the antisymmetrised Clifford image of e_1 ^ .. ^ e_4 before any recorded run.",
+   "evidence": "Session63Derivation.volume javadoc"
+  }
+ ]
+}

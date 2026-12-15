@@ -1,0 +1,203 @@
+{
+ "topology": {
+  "S3xI": {
+   "tops": 20,
+   "betti_Q": [
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "betti_F2": [
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "H2_F2_zero": true,
+   "spin_structures": 1
+  },
+  "S3xS1": {
+   "tops": 60,
+   "betti_Q": [
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "betti_F2": [
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "H2_F2_zero": true,
+   "spin_structures": 2
+  }
+ },
+ "clifford": {
+  "3/4": {
+   "1": {
+    "det": "-9/16",
+    "ram_plus": [],
+    "ram_minus": [
+     0,
+     2
+    ],
+    "Qsqrt-3_splits_plus": true,
+    "Qsqrt-3_splits_minus": true,
+    "minus_det_square": true
+   },
+   "2": {
+    "det": "-1",
+    "ram_plus": [],
+    "ram_minus": [
+     0,
+     2
+    ],
+    "Qsqrt-3_splits_plus": true,
+    "Qsqrt-3_splits_minus": true,
+    "minus_det_square": true
+   },
+   "3": {
+    "det": "-1",
+    "ram_plus": [],
+    "ram_minus": [
+     0,
+     2
+    ],
+    "Qsqrt-3_splits_plus": true,
+    "Qsqrt-3_splits_minus": true,
+    "minus_det_square": true
+   },
+   "4": {
+    "det": "-9/16",
+    "ram_plus": [],
+    "ram_minus": [
+     0,
+     2
+    ],
+    "Qsqrt-3_splits_plus": true,
+    "Qsqrt-3_splits_minus": true,
+    "minus_det_square": true
+   }
+  },
+  "1": {
+   "1": {
+    "det": "-11/16",
+    "ram_plus": [],
+    "ram_minus": [
+     0,
+     11
+    ],
+    "Qsqrt-3_splits_plus": true,
+    "Qsqrt-3_splits_minus": true,
+    "minus_det_square": false
+   },
+   "2": {
+    "det": "-19/16",
+    "ram_plus": [],
+    "ram_minus": [
+     0,
+     19
+    ],
+    "Qsqrt-3_splits_plus": true,
+    "Qsqrt-3_splits_minus": false,
+    "minus_det_square": false
+   },
+   "3": {
+    "det": "-19/16",
+    "ram_plus": [],
+    "ram_minus": [
+     0,
+     19
+    ],
+    "Qsqrt-3_splits_plus": true,
+    "Qsqrt-3_splits_minus": false,
+    "minus_det_square": false
+   },
+   "4": {
+    "det": "-11/16",
+    "ram_plus": [],
+    "ram_minus": [
+     0,
+     11
+    ],
+    "Qsqrt-3_splits_plus": true,
+    "Qsqrt-3_splits_minus": true,
+    "minus_det_square": false
+   }
+  }
+ },
+ "clifford_module_ok": true,
+ "dk_index": {
+  "S2xI": {
+   "abs": 2,
+   "rel": -2,
+   "mixed": 0
+  },
+  "S3xI": {
+   "abs": 0,
+   "rel": 0,
+   "mixed": 0
+  }
+ },
+ "conic": {
+  "enumerated_le_400": [
+   "3/4",
+   "327/100",
+   "83/4"
+  ],
+  "recovered": 3,
+  "complete": true,
+  "produced_H6": 21,
+  "all_produced_admissible": true,
+  "derivative_at_3_4": "5/64"
+ },
+ "majorana_slice": {
+  "Delta": "110592",
+  "y_star": "-1/18",
+  "interior": false,
+  "global": "higgs",
+  "values": {
+   "origin": "0",
+   "higgs": "-16",
+   "sigma": "-1"
+  },
+  "grid_min_has_y0": true,
+  "sigma_curvature": "48"
+ },
+ "kronecker_trace": true,
+ "threshold": {
+  "yKy_equals_sumY2": true,
+  "sigma_Y2": 0,
+  "B": {
+   "1": "115/218",
+   "2": "5/9",
+   "3": "125/214",
+   "4": "65/106"
+  },
+  "B_max": "65/106"
+ },
+ "external_comparison": {
+  "B_observed_approx": 0.717,
+  "B_max_native": 0.6132075471698113,
+  "consistent": false
+ },
+ "spinor_norm": {
+  "classes": [
+   1,
+   5,
+   13,
+   65
+  ],
+  "group_closed": true,
+  "order": 4
+ },
+ "cycle_ds_64": 0.9961,
+ "status": "PASS"
+}

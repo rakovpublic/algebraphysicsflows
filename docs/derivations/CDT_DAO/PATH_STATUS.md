@@ -1,5 +1,9 @@
 # Path A — CDT–DA/O
 
+## Session63 — 2026-12-15, input 372d7fb (T1601–T1678)
+
+P1 OPEN. Spin structure derived on the native slab; rational Majorana Clifford fibre (c^2 = +g); DK transport canonical; irreducible transport over Q(sqrt 5, sqrt 13); chirality over L iff alpha admissible; 4 DK species (reduction BLOCKED); weak internal and chiral; A_M NO_GO at the spectral vacuum; one family; alpha conic parametrised, alpha non-redundant; d_s < 4 (NUMERICAL); B-test FALSIFIED for every native threshold. Operations *-63. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1601_PLUS_MATHEMATICAL_RESULTS.md.
+
 ## Session62 — 2026-12-15, input 52979b8 (T1551–T1600)
 
 P1 OPEN. J realises L centrally; root class NO_GO for every c (scoped); tau -> 1 at one loop (CONDITIONAL); Majorana criterion reduced to axiom A_M; KO6 by the Pfaffian form; native gauge normalisation g3 = g2, sin^2 = 3/8 (CONDITIONAL on the ray); one-loop B-test FALSIFIED for n_H <= 4; global group (SU(3) x SU(2) x U(1))/Z6; Higgs masses degenerate at every spectral minimum (NO_GO); family flux NO_GO; alpha conic infinite (3/4 minimal height). Operations *-62. No result is transferred from another path. Physical SM NOT_DERIVED. Evidence: ../../audit/TASK1551_PLUS_MATHEMATICAL_RESULTS.md.

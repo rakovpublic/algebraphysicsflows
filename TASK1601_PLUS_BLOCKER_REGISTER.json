@@ -1,0 +1,105 @@
+{
+ "session": 63,
+ "date": "2026-12-15",
+ "input_head": "372d7fb743ac9cde7991f4c1229702b5a13e361d",
+ "input_tree": "b801c13149fd78351dfd02a0c65f4b71f0a622be",
+ "parent": "52979b8dc70f4d72fdfeec4b0a5fc761a9f9bcf0",
+ "branch": "ccdr-derivation-audit",
+ "SM": "NOT_DERIVED",
+ "gates_passed": "0/36",
+ "primary_path": "P1 CDT-DA/O (P2-P6 untouched)",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "next_task": "T1679",
+ "blockers": [
+  {
+   "id": "B63-1",
+   "previous": "B62-1",
+   "title": "Majorana existence (A_M)",
+   "status": "NO_GO",
+   "exact_reason": "Spectral vacuum on the slice has sigma = 0 for all positive moments.",
+   "graph_node": 6,
+   "next": "non-spectral native sigma term or explicit axiom"
+  },
+  {
+   "id": "B63-2",
+   "previous": "-",
+   "title": "DK species reduction",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Needs a holonomy-invariant primitive idempotent of the right Clifford algebra.",
+   "graph_node": 13,
+   "next": "construct or refute"
+  },
+  {
+   "id": "B63-3",
+   "previous": "-",
+   "title": "rational irreducible spin transport",
+   "status": "CONDITIONAL",
+   "exact_reason": "Spinor norms in classes {5, 13, 65}: needs Q(sqrt 5, sqrt 13).",
+   "graph_node": 2,
+   "next": "check whether L-compatible choices exist on other slabs"
+  },
+  {
+   "id": "B63-4",
+   "previous": "B62-3",
+   "title": "mass hierarchy",
+   "status": "NO_GO",
+   "exact_reason": "Splitting needs free isotype weights.",
+   "graph_node": 7,
+   "next": "native weight principle"
+  },
+  {
+   "id": "B63-5",
+   "previous": "B62-5",
+   "title": "families",
+   "status": "NO_GO",
+   "exact_reason": "Multiplicity 1, index 0, b_2 = 0, non-universal instantons.",
+   "graph_node": 8,
+   "next": "new geometric multiplicity"
+  },
+  {
+   "id": "B63-6",
+   "previous": "B62-4",
+   "title": "unification",
+   "status": "FALSIFIED",
+   "exact_reason": "Native threshold leaves B unchanged.",
+   "graph_node": 11,
+   "next": "none native"
+  },
+  {
+   "id": "B63-7",
+   "previous": "-",
+   "title": "native measure / ensemble",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Single configuration class; no native weight.",
+   "graph_node": 14,
+   "next": "derive action/transfer"
+  },
+  {
+   "id": "B63-8",
+   "previous": "-",
+   "title": "continuum spinors",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "No metric refinement.",
+   "graph_node": 13,
+   "next": "scaling refinement"
+  },
+  {
+   "id": "B63-9",
+   "previous": "B62-9",
+   "title": "RVM/flux",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "b_2 = 0 on native complexes; tuning AC/B^2 = 1/4.",
+   "graph_node": 15,
+   "next": "native internal geometry"
+  },
+  {
+   "id": "B63-10",
+   "previous": "B62-8",
+   "title": "alpha",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "exact_reason": "Non-redundant bare coupling; no RG.",
+   "graph_node": 9,
+   "next": "measure"
+  }
+ ]
+}
