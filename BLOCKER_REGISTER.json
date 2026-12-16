@@ -1,47 +1,57 @@
 {
- "session": 70,
+ "session": 71,
  "blockers": [
   {
-   "id": "B70-1",
+   "id": "B71-1",
    "tasks": [
-    "T2980"
+    "T3226",
+    "T3227"
    ],
-   "reason": "exact u*(6), u*(7): exact rational LDL on 174/969 states exceeded the 10-minute budget",
-   "next": "modular / interval Cholesky certificate"
+   "reason": "no operation constructs the irreducible K-spinor face transport on S_K (x) H with J/e+; building it needs per-face spin-lift sign choices",
+   "next": "construct the face spin lift and its sign cocycle"
   },
   {
-   "id": "B70-2",
+   "id": "B71-2",
    "tasks": [
-    "T3001-T3023"
+    "T3142"
    ],
-   "reason": "Block C not executed: S63 Q(sqrt5, sqrt13) spinor transport and product-triple stack not loaded within budget",
-   "next": "T3001"
+   "reason": "combinedCarrier63 stack entry passed [5] instead of [face, alpha]; entry fixed in source after the single budgeted run",
+   "next": "re-run tools/session71/run_p1_stack.sh (cache hits for the 6 cached entries)"
   },
   {
-   "id": "B70-3",
+   "id": "B71-3",
    "tasks": [
-    "T3027-T3039"
+    "T3245"
    ],
-   "reason": "Block D not executed (priority)",
-   "next": "T3027"
+   "reason": "S66 lambda_1 configuration not stored; N = 450 rerun outside budget",
+   "next": "store and re-run on one mesh"
   },
   {
-   "id": "B70-4",
+   "id": "B71-4",
    "tasks": [
-    "T2966"
+    "T3211"
    ],
-   "reason": "S66 lambda_1 run configuration not recorded in repository docs",
-   "next": "re-run S66 and S68 lambda_1 on one stored mesh"
+   "reason": "no CDT-transported Kahler-Dirac operator on W-valued Whitney forms",
+   "next": "implement W-valued cochain transport"
   },
   {
-   "id": "B70-5",
+   "id": "B71-5",
    "tasks": [
-    "T3073",
-    "T3093",
-    "T3108"
+    "T3295"
    ],
-   "reason": "F4/S3-invariant actions cannot select a frame (structural)",
-   "next": "a non-invariant but path-native selector or a no-go for all native data"
+   "reason": "focused Maven invocation hit the 600 s limit (AlbertJordanPairExactTest 384.8 s plus a full module recompile)",
+   "next": "S72 focused list without AlbertJordanPairExactTest, Session71 test first"
+  },
+  {
+   "id": "B71-6",
+   "tasks": [
+    "T3156",
+    "T3158",
+    "T3162",
+    "T3163"
+   ],
+   "reason": "selection between orbit types is UNDERDETERMINED (X14, X10.*); Michel criticality and orbit invariance do not select",
+   "next": "a path-native non-invariant selector or a scoped no-go over all native potentials"
   }
  ]
 }

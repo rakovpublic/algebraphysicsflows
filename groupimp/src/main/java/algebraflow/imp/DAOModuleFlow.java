@@ -2375,4 +2375,68 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> ejpTripotentOrder70(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-tripotent-order-70");
     }
+    /** T3143. [m, c] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> mtwoCertificate71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.mtwo-certificate-71");
+    }
+    /** T3137. [n, q, labelFlag, s, assignments..., r, generators...] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> orbitChecker71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.orbit-checker-71");
+    }
+    /** T3162, T3256 (P7). [slices, length, beta] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> selectorOrbits71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.selector-orbits-71");
+    }
+    /** T3163, T3269 (P8). [poset code] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> bdOrbits71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.bd-orbits-71");
+    }
+    /** T3251, T3267 (S10). [0] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> vertexConnection71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.vertex-connection-71");
+    }
+    /** T3164, T3276-T3279 (P9). [0] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> cfsIsotropy71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-isotropy-71");
+    }
+    /** T3136, T3287, T3289. [query, mode] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> typedGraph71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.typed-graph-71");
+    }
+    /** T3135, T3286. [path, mode] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> structGate71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.struct-gate-71");
+    }
+    /** T3138, T3290. [mode] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> extensionRegister71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.extension-register-71");
+    }
+    /** T3146-T3150. [0] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> ejpStabiliserChain71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-stabiliser-chain-71");
+    }
+    /** T3151-T3157. [0] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> ejpAlbertIsotropy71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-albert-isotropy-71");
+    }
+    /** T3176-T3184. [0] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> ejpRealStructure71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-real-structure-71");
+    }
+    /** T3186-T3196. [0] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> ejpHiggsSector71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-higgs-sector-71");
+    }
+    /** T3189-T3193. [0] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> ejpYukawaInventory71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-yukawa-inventory-71");
+    }
+    /** T3166-T3169. [0] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> ejpNativePotential71(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-native-potential-71");
+    }
+    /** T3202, T3205. [0] (Session 71) */
+    public static IAlgebraFlow<RationalMatrix> ejpFtsE771(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-fts-e7-71");
+    }
 }

@@ -1,0 +1,26 @@
+{
+ "session": 71,
+ "falsifications": [],
+ "carried": [
+  "F70-1 (T2979: S68 T2649 restatement)",
+  "F69 T2844 (literal Albert formula)",
+  "F69 T2863 (literal column reading)"
+ ],
+ "notes": [
+  {
+   "id": "N71-1",
+   "task": "T3148",
+   "note": "g'' is not the full so(10)-stabiliser of the colinear 6-dim sector (13-dim); it is that stabiliser cut by one trace condition, i.e. Stab(vector e1) cap Stab(line e2). Refines the S69/S70 wording; not a falsification."
+  },
+  {
+   "id": "N71-2",
+   "task": "T3146",
+   "note": "The vector stabiliser V1 of e1 differs from the S69 g' (same su(5), different centre). Not a falsification."
+  },
+  {
+   "id": "N71-3",
+   "task": "T3142",
+   "note": "Stack-definition input error in combinedCarrier63 (own tool bug), recorded as a failed entry, not a mathematical falsification."
+  }
+ ]
+}

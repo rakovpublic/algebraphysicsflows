@@ -1,0 +1,433 @@
+{
+ "schema": "extension_register_v6",
+ "session": 71,
+ "date": "2026-12-16",
+ "basis_head": "b91db42c7ea09a280b7786157352488ff4e4e510",
+ "operation": "CCDRFinitePath.extension-register-71 (Session71TypedGraph)",
+ "adoption_states": [
+  "NONE",
+  "PROVISIONAL",
+  "ADOPTED"
+ ],
+ "author_decisions": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL",
+  "X4": "ADOPTED"
+ },
+ "decided_by": "author",
+ "author_approved_all": false,
+ "resolution_semantics": "resolution (NATIVE_RESOLUTION) is metadata about a native proof; it never changes adoption and never enables an extension",
+ "counts_mode1": null,
+ "extensions": [
+  {
+   "id": "X1a",
+   "adoption": "PROVISIONAL",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 5,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X1b",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 3,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X2",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 7,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X3",
+   "adoption": "PROVISIONAL",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 5,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X4",
+   "adoption": "ADOPTED",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 4,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X5",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 9,
+   "struct_nodes_conditional_on_it": [
+    "P1.STRUCT.S3",
+    "P1.STRUCT.S5",
+    "P1.STRUCT.S6"
+   ]
+  },
+  {
+   "id": "X6",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 13,
+   "struct_nodes_conditional_on_it": [
+    "P1.STRUCT.S3",
+    "P1.STRUCT.S5",
+    "P1.STRUCT.S6",
+    "P1.STRUCT.S8"
+   ]
+  },
+  {
+   "id": "X7a",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 40,
+   "struct_nodes_conditional_on_it": [
+    "P1.STRUCT.S1",
+    "P1.STRUCT.S2",
+    "P1.STRUCT.S3",
+    "P1.STRUCT.S4",
+    "P1.STRUCT.S5",
+    "P1.STRUCT.S6",
+    "P2.STRUCT.S1",
+    "P2.STRUCT.S2",
+    "P2.STRUCT.S4",
+    "P3.STRUCT.S1",
+    "P3.STRUCT.S2",
+    "P3.STRUCT.S4",
+    "P4.STRUCT.S1",
+    "P4.STRUCT.S2",
+    "P4.STRUCT.S4",
+    "P5.STRUCT.S1",
+    "P5.STRUCT.S2",
+    "P5.STRUCT.S4",
+    "P6.STRUCT.S1",
+    "P6.STRUCT.S2",
+    "P6.STRUCT.S4"
+   ]
+  },
+  {
+   "id": "X7b",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 39,
+   "struct_nodes_conditional_on_it": [
+    "P1.STRUCT.S1",
+    "P1.STRUCT.S2",
+    "P1.STRUCT.S3",
+    "P1.STRUCT.S4",
+    "P1.STRUCT.S5",
+    "P1.STRUCT.S6",
+    "P2.STRUCT.S1",
+    "P2.STRUCT.S2",
+    "P2.STRUCT.S4",
+    "P3.STRUCT.S1",
+    "P3.STRUCT.S2",
+    "P3.STRUCT.S4",
+    "P4.STRUCT.S1",
+    "P4.STRUCT.S2",
+    "P4.STRUCT.S4",
+    "P5.STRUCT.S1",
+    "P5.STRUCT.S2",
+    "P5.STRUCT.S4",
+    "P6.STRUCT.S1",
+    "P6.STRUCT.S2",
+    "P6.STRUCT.S4"
+   ]
+  },
+  {
+   "id": "X8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 3,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "H1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 6,
+   "struct_nodes_conditional_on_it": [
+    "P1.STRUCT.S7",
+    "P1.STRUCT.S8"
+   ]
+  },
+  {
+   "id": "H2",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "Y1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 5,
+   "struct_nodes_conditional_on_it": [
+    "P1.STRUCT.S8"
+   ]
+  },
+  {
+   "id": "X10.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "tripotent/frame selection on P7",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 20,
+   "struct_nodes_conditional_on_it": [
+    "P7.STRUCT.S1",
+    "P7.STRUCT.S2",
+    "P7.STRUCT.S3",
+    "P7.STRUCT.S4",
+    "P7.STRUCT.S5",
+    "P7.STRUCT.S6",
+    "P7.STRUCT.S7",
+    "P7.STRUCT.S8"
+   ]
+  },
+  {
+   "id": "X10.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "tripotent/frame selection on P8",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 20,
+   "struct_nodes_conditional_on_it": [
+    "P8.STRUCT.S1",
+    "P8.STRUCT.S2",
+    "P8.STRUCT.S3",
+    "P8.STRUCT.S4",
+    "P8.STRUCT.S5",
+    "P8.STRUCT.S6",
+    "P8.STRUCT.S7",
+    "P8.STRUCT.S8"
+   ]
+  },
+  {
+   "id": "X10.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "tripotent/frame selection on P9",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 20,
+   "struct_nodes_conditional_on_it": [
+    "P9.STRUCT.S1",
+    "P9.STRUCT.S2",
+    "P9.STRUCT.S3",
+    "P9.STRUCT.S4",
+    "P9.STRUCT.S5",
+    "P9.STRUCT.S6",
+    "P9.STRUCT.S7",
+    "P9.STRUCT.S8"
+   ]
+  },
+  {
+   "id": "X11",
+   "adoption": "NONE",
+   "resolution": "NATIVE_RESOLUTION",
+   "scope": "charge lattice / hypercharge normalisation (resolved natively: Z6, T3044; kept for audit)",
+   "session_added": 70,
+   "note": "charge lattice / hypercharge normalisation: resolution NATIVE_RESOLUTION (Z6, S70 T3044), kept for audit",
+   "conditional_nodes_all_extensions": 1,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X12.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SpatialDimensionBridge on P7",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X12.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SpatialDimensionBridge on P8",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X12.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SpatialDimensionBridge on P9",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X13",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "H3(C) -> H3(O) embedding unit (P9)",
+   "session_added": 70,
+   "note": "H3(C)->H3(O) embedding unit (P9): G2 transitive on S^6 with stabiliser su(3) = colour; within-orbit ORBIT_INVARIANT, choice not selected",
+   "conditional_nodes_all_extensions": 8,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X14",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "U(5) -> SM orbit-type selection: mixed vector/line stabiliser type V(e1) & L(e2) (including the determinant-phase / volume-form condition)",
+   "session_added": 71,
+   "note": "U(5)->SM orbit-type selection (second tripotent: colinear e2 vs orthogonal f); within-orbit ORBIT_INVARIANT, orbit type NO_GO[UNDERDETERMINED]",
+   "conditional_nodes_all_extensions": 23,
+   "struct_nodes_conditional_on_it": [
+    "P7.STRUCT.S1",
+    "P7.STRUCT.S2",
+    "P7.STRUCT.S3",
+    "P7.STRUCT.S4",
+    "P7.STRUCT.S5",
+    "P7.STRUCT.S7",
+    "P7.STRUCT.S8",
+    "P8.STRUCT.S1",
+    "P8.STRUCT.S2",
+    "P8.STRUCT.S3",
+    "P8.STRUCT.S4",
+    "P8.STRUCT.S5",
+    "P8.STRUCT.S7",
+    "P8.STRUCT.S8",
+    "P9.STRUCT.S1",
+    "P9.STRUCT.S2",
+    "P9.STRUCT.S3",
+    "P9.STRUCT.S4",
+    "P9.STRUCT.S5",
+    "P9.STRUCT.S7",
+    "P9.STRUCT.S8"
+   ]
+  },
+  {
+   "id": "X15",
+   "adoption": "NONE",
+   "resolution": "NATIVE_RESOLUTION",
+   "scope": "Peirce-0 real structure (natively resolved up to the U(1)_k phase orbit: so(10)-compatible J0, J0^2 = +1; kept for audit)",
+   "session_added": 71,
+   "note": "Peirce-0 real structure: so(10)-compatible J0 unique up to phase, J0^2 = +1 -> one complex doublet; resolution NATIVE_RESOLUTION (orbit-invariant), adoption NONE",
+   "conditional_nodes_all_extensions": 1,
+   "struct_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X16.P1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P1",
+   "session_added": 71,
+   "note": "three-family mechanism on P1 (OPEN)",
+   "conditional_nodes_all_extensions": 3,
+   "struct_nodes_conditional_on_it": [
+    "P1.STRUCT.S6"
+   ]
+  },
+  {
+   "id": "X16.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P7",
+   "session_added": 71,
+   "note": "three-family mechanism on P7 (OPEN)",
+   "conditional_nodes_all_extensions": 3,
+   "struct_nodes_conditional_on_it": [
+    "P7.STRUCT.S6"
+   ]
+  },
+  {
+   "id": "X16.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P8",
+   "session_added": 71,
+   "note": "three-family mechanism on P8 (OPEN)",
+   "conditional_nodes_all_extensions": 3,
+   "struct_nodes_conditional_on_it": [
+    "P8.STRUCT.S6"
+   ]
+  },
+  {
+   "id": "X16.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P9",
+   "session_added": 71,
+   "note": "three-family mechanism on P9 (OPEN; e7 route vector-like)",
+   "conditional_nodes_all_extensions": 3,
+   "struct_nodes_conditional_on_it": [
+    "P9.STRUCT.S6"
+   ]
+  },
+  {
+   "id": "X17",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "candidate: independent link variables (imposed connection); not native S10",
+   "session_added": 71,
+   "note": "independent link variables (imposed connection); vertex-built links are flat, so a local gauge field needs X17 - not native S10",
+   "conditional_nodes_all_extensions": 9,
+   "struct_nodes_conditional_on_it": [
+    "P1.STRUCT.S10",
+    "P7.STRUCT.S10",
+    "P8.STRUCT.S10",
+    "P9.STRUCT.S10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "session": 71,
+ "blockers": [
+  {
+   "id": "B71-1",
+   "tasks": [
+    "T3226",
+    "T3227"
+   ],
+   "reason": "no operation constructs the irreducible K-spinor face transport on S_K (x) H with J/e+; building it needs per-face spin-lift sign choices",
+   "next": "construct the face spin lift and its sign cocycle"
+  },
+  {
+   "id": "B71-2",
+   "tasks": [
+    "T3142"
+   ],
+   "reason": "combinedCarrier63 stack entry passed [5] instead of [face, alpha]; entry fixed in source after the single budgeted run",
+   "next": "re-run tools/session71/run_p1_stack.sh (cache hits for the 6 cached entries)"
+  },
+  {
+   "id": "B71-3",
+   "tasks": [
+    "T3245"
+   ],
+   "reason": "S66 lambda_1 configuration not stored; N = 450 rerun outside budget",
+   "next": "store and re-run on one mesh"
+  },
+  {
+   "id": "B71-4",
+   "tasks": [
+    "T3211"
+   ],
+   "reason": "no CDT-transported Kahler-Dirac operator on W-valued Whitney forms",
+   "next": "implement W-valued cochain transport"
+  },
+  {
+   "id": "B71-5",
+   "tasks": [
+    "T3295"
+   ],
+   "reason": "focused Maven invocation hit the 600 s limit (AlbertJordanPairExactTest 384.8 s plus a full module recompile)",
+   "next": "S72 focused list without AlbertJordanPairExactTest, Session71 test first"
+  },
+  {
+   "id": "B71-6",
+   "tasks": [
+    "T3156",
+    "T3158",
+    "T3162",
+    "T3163"
+   ],
+   "reason": "selection between orbit types is UNDERDETERMINED (X14, X10.*); Michel criticality and orbit invariance do not select",
+   "next": "a path-native non-invariant selector or a scoped no-go over all native potentials"
+  }
+ ]
+}

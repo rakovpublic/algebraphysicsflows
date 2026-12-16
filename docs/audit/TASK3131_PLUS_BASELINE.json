@@ -1,0 +1,67 @@
+{
+ "session": 71,
+ "date": "2026-12-16",
+ "branch": "ccdr-derivation-audit",
+ "input_head": "b91db42c7ea09a280b7786157352488ff4e4e510",
+ "input_parent": "ad2461c8",
+ "head_author": "Your Name <you@example.com> (placeholder; message 'upd')",
+ "s70_counts": {
+  "typed_graph_nodes": 322,
+  "typed_graph_edges": 417,
+  "operations": 4131,
+  "builders": 144,
+  "gates": "0/54"
+ },
+ "s70_provenance": {
+  "Session70_audit.md": "absent from the repository",
+  "external_reproduction": "compile EXIT 0; verify_session70.py --quick 22/23, only check 0 (pax_global_header tracked) failing",
+  "committed_evidence": "docs/audit/evidence/session70 (compile/focused/verify logs)"
+ },
+ "audit_items": {
+  "D1": "pax_global_header untracked (T3132)",
+  "D2": "P1 stack profiled and cached outside surefire (T3141-T3142)",
+  "D5": "P7 selector re-analysed with full symmetry (T3162)",
+  "D7": "X13 as colour selection: G2 transitive on S^6, stabiliser su(3) (T3276)",
+  "D10": "typed graph moved into Java (T3136)",
+  "D11": "colour-singlet part of A0 = h2(C)_C (T3184)"
+ },
+ "starting_struct_table": {
+  "P1": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P2": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P3": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P4": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P5": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P6": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P7": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P8": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P9": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  }
+ },
+ "register": "v6 (X14, X15, X16.P1/P7/P8/P9, X17 added with adoption NONE)"
+}

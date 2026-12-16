@@ -3,6 +3,8 @@ package algebra.concrete;
 import mathematics.jordan.JordanPairElement;
 import mathematics.jordan.Session69Certificates;
 import mathematics.jordan.Session70ExceptionalAlgebra;
+import mathematics.jordan.Session71StructuralChain;
+import mathematics.jordan.Session71Families;
 
 /**
  * Session 69 (T2801-T2915): Jordan pairs over Q(i) with distinct carriers V+ and V- (matrix control pair, Albert pair, bi-Cayley pair) and
@@ -39,6 +41,13 @@ public final class ExceptionalJordanPairAlgebra extends ConcreteAlgebra<JordanPa
         unary("ejp-yukawa-70", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session70ExceptionalAlgebra::yukawa);
         unary("ejp-structure-group-70", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session70ExceptionalAlgebra::structureGroup);
         unary("ejp-tripotent-order-70", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session70ExceptionalAlgebra::tripotentOrder);
+        unary("ejp-stabiliser-chain-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71StructuralChain::stabiliserChain);
+        unary("ejp-albert-isotropy-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71StructuralChain::albertIsotropy);
+        unary("ejp-real-structure-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71StructuralChain::realStructure);
+        unary("ejp-higgs-sector-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71StructuralChain::higgsSector);
+        unary("ejp-yukawa-inventory-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71StructuralChain::yukawaInventory);
+        unary("ejp-native-potential-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71StructuralChain::nativePotential);
+        unary("ejp-fts-e7-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71Families::ftsE7);
         law("V+ and V- are distinct carriers; {x,y,z}_sigma takes (V_sigma, V_-sigma, V_sigma). Structure tensors are rational Q-forms; Q(i) enters through coordinates and the antilinear involution kappa = K o conj.");
         law("Pair identity checked exhaustively on basis 5-tuples in the linear form {a,b,{c,d,e}} - {c,d,{a,b,e}} = {{a,b,c},d,e} - {c,{b,a,d},e} plus outer symmetry; hermitian triple on W = V-: [x,y,z] = {x, kappa y, z}.");
         law("Certificate rows begin with the task number they certify; statuses are assigned in docs from these exact values, never from literature dimensions.");

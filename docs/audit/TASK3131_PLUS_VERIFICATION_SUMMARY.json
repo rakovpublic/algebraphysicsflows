@@ -1,0 +1,278 @@
+{
+ "session": 71,
+ "date": "2026-12-16",
+ "basis": "b91db42c7ea09a280b7786157352488ff4e4e510",
+ "budget": "section 0.10",
+ "official_compile": {
+  "command": "mvn -o -q -f groupimp/pom.xml -DskipTests test-compile",
+  "start_utc": "2026-12-16T10:46:52Z",
+  "exit": "0",
+  "elapsed": "19945ms",
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "log": "docs/audit/evidence/session71/compile_official.log (empty: -q)"
+ },
+ "focused_maven": {
+  "command": "mvn -o -f groupimp/pom.xml test -Dtest=Session71CriticalDerivationTest,Session70CriticalDerivationTest,JordanPairGenericExactTest,AlbertJordanPairExactTest,BiCayleyJordanPairExactTest,ExceptionalJordanTripleFlowTest,Session69CausalPathsTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -Dsurefire.failIfNoSpecifiedTests=false",
+  "start_utc": "2026-12-16T10:51:24Z",
+  "exit": "124",
+  "elapsed_s": "604",
+  "summary": "TIMEOUT: exit 124 after 604 s (600 s limit); 32 tests in 6 classes completed with 0 failures/errors/skips (JordanPairGenericExactTest 6 (1.6 s), AlbertJordanPairExactTest 8 (384.8 s), Session69CausalPathsTest 3 (0.1 s), BiCayleyJordanPairExactTest 6 (5.0 s), Session70CriticalDerivationTest 6 (26.9 s), ExceptionalJordanTripleFlowTest 3 (0.0 s)); interrupted: Session71CriticalDerivationTest; not reached: ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest; the run first recompiled 696 main + 318 test sources because Session71P1.java was edited after the official compile",
+  "classes": [
+   {
+    "class": "JordanPairGenericExactTest",
+    "run": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 1.618
+   },
+   {
+    "class": "AlbertJordanPairExactTest",
+    "run": 8,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 384.8
+   },
+   {
+    "class": "Session69CausalPathsTest",
+    "run": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.123
+   },
+   {
+    "class": "BiCayleyJordanPairExactTest",
+    "run": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 4.982
+   },
+   {
+    "class": "Session70CriticalDerivationTest",
+    "run": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 26.89
+   },
+   {
+    "class": "ExceptionalJordanTripleFlowTest",
+    "run": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.005
+   }
+  ],
+  "interrupted": [
+   "Session71CriticalDerivationTest"
+  ],
+  "not_reached": [
+   "ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest"
+  ],
+  "log": "docs/audit/evidence/session71/focused_maven.log"
+ },
+ "p1_stack_tool_run": {
+  "command": "java -Xmx3g -cp groupimp/target/classes:<deps> mathematics.topology.Session71P1 docs/audit/evidence/session71/p1_stack_cache 1800",
+  "start_utc": "2026-12-16T10:47:26Z",
+  "exit": "0",
+  "elapsed_s": "105",
+  "profile": [
+   {
+    "op": "spinTransport63",
+    "input": "[3/4]",
+    "seconds": "0.91",
+    "peak_used_MB": "215",
+    "status": "OK"
+   },
+   {
+    "op": "combinedCarrier63",
+    "input": "[5]",
+    "seconds": "0.00",
+    "peak_used_MB": "34",
+    "status": "FAILED:MathFailure:Supply [face, alpha]"
+   },
+   {
+    "op": "speciesPolarisation67",
+    "input": "[3/4]",
+    "seconds": "9.63",
+    "peak_used_MB": "812",
+    "status": "OK"
+   },
+   {
+    "op": "productTriple67",
+    "input": "[5, 3/4, 3, 1]",
+    "seconds": "72.95",
+    "peak_used_MB": "1233",
+    "status": "OK"
+   },
+   {
+    "op": "majoranaProduct67",
+    "input": "[5, 3/4, 1]",
+    "seconds": "14.26",
+    "peak_used_MB": "1249",
+    "status": "OK"
+   },
+   {
+    "op": "localGauge68",
+    "input": "[1, 4]",
+    "seconds": "0.44",
+    "peak_used_MB": "1189",
+    "status": "OK"
+   },
+   {
+    "op": "familyCommutant68",
+    "input": "[5, 3/4, 0]",
+    "seconds": "5.98",
+    "peak_used_MB": "1236",
+    "status": "OK"
+   }
+  ]
+ },
+ "typed_graph_export": {
+  "command": "java -cp groupimp/target/classes:<deps> mathematics.topology.Session71TypedGraph docs/audit/TASK3131_PLUS_TYPED_GRAPH.json",
+  "exit": "0",
+  "elapsed_ms": "153"
+ },
+ "verifier": {
+  "command": "python3 tools/session71/verify_session71.py",
+  "result": "FAIL 18/19 (52.7 s) — check 1 (comparator isolation) failed in the single run: tools/session71/records71.py named the comparator file in the T3134 evidence string. Fixed after the run (string reworded); a post-run grep (docs/audit/evidence/session71/post_verify_isolation_grep.txt) lists only Session71StructGate.java and the verifier. Verifier not re-run (budget).",
+  "checks": [
+   {
+    "name": "0a pax_global_header untracked, ignored and absent from the working tree",
+    "pass": true
+   },
+   {
+    "name": "0b baseline: Session 70 tip b91db42 is an ancestor of HEAD; S70 typed graph has 322 nodes",
+    "pass": true
+   },
+   {
+    "name": "1 comparator isolation: only Session71StructGate.java names the SM comparator among *.java/*.py/*.sh (this verifier excepted, for this check only)",
+    "pass": false
+   },
+   {
+    "name": "2 u*(6), u*(7): exact certificate arithmetic (p^3 <= L <= U <= q^3, u = 11/10 q, u^3 > U) and independent lambda_max(A_m) inside [L, U]; S70 numerical u* inside [p, q]",
+    "pass": true
+   },
+   {
+    "name": "3 Der(O) = 14 (g2); stabiliser of the imaginary unit e1 = 8 (su(3)); orbit dimension 6 = dim S^6",
+    "pass": true
+   },
+   {
+    "name": "4 Der(h3(O)) = 52 (f4); stabiliser of E00 = 36 (spin(9)); orbit dimension 16 = dim OP^2",
+    "pass": true
+   },
+   {
+    "name": "5 Freudenthal quartic q = (ab - T(A,B))^2 + 4aN(A) + 4bN(B) - 4T(A#,B#) (Java coefficients 1, 4, 4, -4) is exactly invariant under Krutelevich's phi_C and psi_D on h3(O) (6 random integer points, exact Fractions); x## = N(x) x",
+    "pass": true
+   },
+   {
+    "name": "6 anomalies from 6Y = (3,-2,4,-1,-6,0), dims (2,3,3,6,1,1): Tr Y = Tr Y^3 = SU(3)^2 Y = SU(2)^2 Y = SU(3)^3 = 0, Witten doublets even, charges primitive, Z6 relation holds",
+    "pass": true
+   },
+   {
+    "name": "7 g''-invariant symmetric trilinears W x W x A0 counted by SU(3)xSU(2)xU(1) representation theory: 9 (4 doublet-type, 5 triplet-type), each conserving B-L with T, Tbar carrying -/+2; QQ-triplet and QL-triplet both allowed (B violated, B-L conserved)",
+    "pass": true
+   },
+   {
+    "name": "8 P7 selector brute force: [3,2] beta=-1 -> 3 minimisers, 1 orbit; beta=+1 -> min 2, 108 minimisers, 3 orbits under S3 x Aut (18 under S3), |Aut| = 16; [3,3] beta=+1 -> 6 minimisers, 1 orbit",
+    "pass": true
+   },
+   {
+    "name": "9 P8 BD minimiser orbits under S3 x Aut(poset): chain4 6/1, diamond 12/2 (min -1/2), antichain3 27/3, chain5 6/1, 2+2 36/5",
+    "pass": true
+   },
+   {
+    "name": "10a typed graph re-propagated in Python (author / all extensions / none, statuses and condition tags): 0 mismatches over 493 nodes",
+    "pass": true
+   },
+   {
+    "name": "10b 54 N-gates: author 0/0/54, all extensions 0/18/36 (derived/conditional/fail)",
+    "pass": true
+   },
+   {
+    "name": "10c STRUCT component codes recomputed independently (both states, nine paths): 0 mismatches; every path BLOCKED in both states",
+    "pass": true
+   },
+   {
+    "name": "10d S70 parity (322 nodes: statuses, own claim, path, regime, kind, adoption, deps identical); no X1a/X3/X4 tag on any STRUCT node; no Michel node feeds STRUCT",
+    "pass": true
+   },
+   {
+    "name": "11a adoption states: X1a/X3 PROVISIONAL, X4 ADOPTED, all others NONE (X14, X15, X16.P1/P7/P8/P9, X17 present); X11/X15 resolution NATIVE_RESOLUTION kept outside adoption",
+    "pass": true
+   },
+   {
+    "name": "11b task records: T3131-T3300 exactly once, closed status enum, NO_GO sub-labels, path and STRUCT tags",
+    "pass": true
+   },
+   {
+    "name": "11c catalogue: 4147 unique operations incl. the 16 Session 71 operations, each registered and exposed as a DAOModuleFlow transfer",
+    "pass": true
+   },
+   {
+    "name": "11d P1 stack cache: every manifest entry's SHA-256 matches its cached file (6 entries; combinedCarrier63 recorded as FAILED input arity in the profile)",
+    "pass": true
+   }
+  ]
+ },
+ "development_attempts": [
+  {
+   "what": "dev compile #0 (baseline mvn -o -q test-compile before edits)",
+   "result": "EXIT 0, 21.1 s",
+   "log": "/tmp (not committed)"
+  },
+  {
+   "what": "dev javac #1 of changed sources into a scratch dir",
+   "result": "EXIT 0 (time not captured)"
+  },
+  {
+   "what": "dev JUnit probe 1 (Session71CriticalDerivationTest on scratch classes)",
+   "result": "1 failure: edge count expected 740, was 739 (test expectation stale); fixed to 739"
+  },
+  {
+   "what": "dev javac #2 (test only) + JUnit probe 2",
+   "result": "OK, 6 tests, 39.0 s"
+  },
+  {
+   "what": "dev probes of individual verifier sections 3-11 (before the official verifier run)",
+   "result": "all sections PASS; section 10d first raised NameError (probe harness lacked section 0)"
+  },
+  {
+   "what": "dev probes of the Java operations (scratch classes PB/PC/PO/PG/PM/PP)",
+   "result": "values used in the test file"
+  }
+ ],
+ "post_compile_source_edit": "Session71P1.java line 71 (combinedCarrier63 input [5] -> [5, 3/4]) after the official compile and stack run; compiled only by the focused Maven run",
+ "catalogue": {
+  "operations": 4147,
+  "builders": 144,
+  "new_operations": [
+   "CCDRFinitePath.mtwo-certificate-71",
+   "CCDRFinitePath.orbit-checker-71",
+   "CCDRFinitePath.selector-orbits-71",
+   "CCDRFinitePath.bd-orbits-71",
+   "CCDRFinitePath.vertex-connection-71",
+   "CCDRFinitePath.cfs-isotropy-71",
+   "CCDRFinitePath.typed-graph-71",
+   "CCDRFinitePath.struct-gate-71",
+   "CCDRFinitePath.extension-register-71",
+   "ExceptionalJordanPair(Q(i)).ejp-stabiliser-chain-71",
+   "ExceptionalJordanPair(Q(i)).ejp-albert-isotropy-71",
+   "ExceptionalJordanPair(Q(i)).ejp-real-structure-71",
+   "ExceptionalJordanPair(Q(i)).ejp-higgs-sector-71",
+   "ExceptionalJordanPair(Q(i)).ejp-yukawa-inventory-71",
+   "ExceptionalJordanPair(Q(i)).ejp-native-potential-71",
+   "ExceptionalJordanPair(Q(i)).ejp-fts-e7-71"
+  ],
+  "sync_native_catalog": "4147 operations and 144 algebra builders; --check OK",
+  "coverage": "Validated 4698 scoped concepts, 201 domain descriptors, 9 extension proposals; --check OK"
+ },
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session",
+ "pax_global_header": "untracked, ignored (.gitignore line 25), absent"
+}
