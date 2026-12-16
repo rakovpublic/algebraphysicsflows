@@ -1,0 +1,204 @@
+{
+ "session": 75,
+ "blocked": [
+  {
+   "task": "T3853",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: kappa is the coefficient of -(P1 - P2)^2 in the native selector-Higgs quadratic operator, but no native selector-phi action exists (D_F = 0; phi in A0 is not a native field, X25 NONE). Computed: {1, P1, P2, P1P2} has rank 4 on the sectors, S in its span; a portal would split doublets by -kappa/4. PR-DT-5 neither confirmed nor falsified.",
+   "next_dependency": "native selector-phi action (X25 / T3881)"
+  },
+  {
+   "task": "T3854",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: the F8 sign method requires the native action of T3853, which does not exist; sign of kappa not derivable in this session.",
+   "next_dependency": "native selector-phi action"
+  },
+  {
+   "task": "T3860",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: no bosonic fluctuation operator / regulator / action for the selectors exists natively.",
+   "next_dependency": "native selector action"
+  },
+  {
+   "task": "T3861",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: the full quadratic operator needs mu^2 and kappa from a native action; only the operator basis {1, P1, P2, P1P2} and S are computed.",
+   "next_dependency": "native selector-phi action"
+  },
+  {
+   "task": "T3862",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: no positive heavy triplet mass is derived and the Yukawa intertwiners are not native (S8).",
+   "next_dependency": "S11 triplet mass, S8"
+  },
+  {
+   "task": "T3864",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: Hessian needs a native selector potential; only the kinematic tangent (dim 19, moduli 0) is computed.",
+   "next_dependency": "native selector potential"
+  },
+  {
+   "task": "T3865",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: same missing selector potential as T3864.",
+   "next_dependency": "native selector potential"
+  },
+  {
+   "task": "T3872",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "Falsification rule not triggered: kappa does not exist natively (no action); PR-DT-5 status BLOCKED, not FALSIFIED.",
+   "next_dependency": "native action"
+  },
+  {
+   "task": "T3875",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "The portal sign does not follow from an existing native X18 definition (X18 adoption unchanged); it would need a new action (X25-type).",
+   "next_dependency": "native action"
+  },
+  {
+   "task": "T3876",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "Whether a non-spectral (H2) term is needed cannot be decided without the full action; no isolated term compared.",
+   "next_dependency": "native action"
+  },
+  {
+   "task": "T3881",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "No native A0-valued bosonic field: D_F = 0 and A0 is a representation space; the selector-pair data (T3836) give labels, not a field with configuration space and action. S9 is CONDITIONAL_ON[X25] at best.",
+   "next_dependency": "X25 or native construction"
+  },
+  {
+   "task": "T3884",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: F8 with selector background needs the native phi action.",
+   "next_dependency": "native phi"
+  },
+  {
+   "task": "T3885",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: no field/action, so no kinetic operator.",
+   "next_dependency": "native phi"
+  },
+  {
+   "task": "T3886",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: no operator whose spectrum would bound the expansion.",
+   "next_dependency": "native phi"
+  },
+  {
+   "task": "T3890",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: higher-order terms tie (T3882) and no expansion domain exists.",
+   "next_dependency": "native phi"
+  },
+  {
+   "task": "T3893",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "BLOCKED: neither action is defined.",
+   "next_dependency": "native actions"
+  },
+  {
+   "task": "T3896",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "X18.P7: BLOCKED (no native action supplies S11 or S9 inputs); adoption unchanged.",
+   "next_dependency": "native action"
+  },
+  {
+   "task": "T3906",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "Lie algebra of the point + line stabiliser: 12 in so(10) (= g''), 13 in k; group components, topology and centre not computed (requires a group-level stabiliser routine not present).",
+   "next_dependency": "group-level stabiliser implementation"
+  }
+ ],
+ "open": [
+  {
+   "task": "T3863",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. Dimension-four operator enumeration with bosonic phi and fermionic W not performed."
+  },
+  {
+   "task": "T3889",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3901",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3902",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3903",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3904",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3907",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3908",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. X7b stays REJECTED (AD-7)."
+  },
+  {
+   "task": "T3909",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3910",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3911",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3925",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3926",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3927",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3928",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3929",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3930",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3934",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3943",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3945",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  },
+  {
+   "task": "T3951",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. No path-derived order-native candidate was pre-registered."
+  },
+  {
+   "task": "T3954",
+   "reason": "Not attempted in Session 75: the session budget was spent on the gated ★ Blocks B and C, PR-SH-3 and the cheap exact Block E-G operations (timing table T3849); no computation, no claim. "
+  }
+ ],
+ "session74_p1_closures": "docs/audit/TASK3811_PLUS_S74_P1_CLOSURES.json"
+}
