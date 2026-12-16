@@ -180,6 +180,11 @@ SESSION58 = {
     "NumberFieldMatrixAlgebra": ("NumberFieldMatrix(K)", "Exact matrices over a proved number field K = Q[x]/(m) (n<=64): field-checked arithmetic, rank, inverse, kernel, solve, determinant, Weil restriction to Q, intertwiner spaces and block assembly; no floating-point or numerical eigen-solvers", "analytic/NumberFieldMatrix", "Session58CapabilityExactTest"),
 }
 ADVANCED.update(SESSION58)
+# Session 69 (T2791-T2960): exact Jordan pairs over Q(i) (matrix control, Albert, bi-Cayley), TKK/inner structure and exceptional certificates.
+SESSION69 = {
+    "ExceptionalJordanPairAlgebra": ("ExceptionalJordanPair(Q(i))", "Jordan pairs (V+, V-) over Q(i) with distinct carriers and rational structure tensors: matrix control pair, Albert pair h3(O_C) and bi-Cayley pair O_C^2; exhaustive pair identity, inner structure algebras, hermitian involution and positive trace form, tripotents and Peirce projectors, TKK algebras with Jacobi/Killing/rank certificates (e6, e7), f4 = Der(Albert), compact real forms, the bi-Cayley real-form chain with exact hypercharge eigenvalue ratios and Z6 kernel", "jordan/JordanPairElement", "jordan/AlbertJordanPairExactTest"),
+}
+ADVANCED.update(SESSION69)
 OWNERS.update({owner: (entry[0], entry[1]) for owner, entry in ADVANCED.items()})
 
 INTERFACES = {
@@ -2407,6 +2412,7 @@ def record(identifier, owner, concept, paths, operation=None):
             "NCQuotientAlgebra": ["structures/FiniteAssociativeElement"],
             "PoissonAlgebra": ["structures/ExactLinear"],
             "JordanAlgebra": ["structures/ExactLinear", "structures/FiniteAssociativeElement"],
+            "ExceptionalJordanPairAlgebra": ["jordan/JordanPairStructure", "jordan/ExceptionalJordanPairs", "jordan/JordanTripleAnalysis", "jordan/ExactLieAlgebra", "jordan/ExceptionalLieCertificates", "jordan/BiCayleyStandardModelChain", "jordan/Session69Certificates", "jordan/RationalEchelon", "jordan/Qi", "jordan/ModPrimeRank", "numbers/Bioctonion"],
             "QuadraticSpaceAlgebra": ["linear/RationalClifford", "structures/NumberFieldElement", "structures/OrthogonalGroupTools"],
             "RootSystemAlgebra": ["structures/LieSuperElement", "structures/NCQuotientElement"],
             "MatrixAlgebraAlgebra": ["structures/MatrixAlgebraElement", "structures/ExactLinear", "numbers/PolynomialFactorization"],

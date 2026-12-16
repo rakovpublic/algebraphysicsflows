@@ -1,0 +1,51 @@
+{
+ "session": 69,
+ "input_head": "df5d735fb81e054723e90ba88fcc8c89f57dddbe",
+ "toolchain": {
+  "java": "OpenJDK 17.0.21.1 (project targets Java 8)",
+  "maven": "Apache Maven 3.9.11, offline (-o)"
+ },
+ "focused_final": {
+  "id": "focused_final",
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=JordanPairGenericExactTest,AlbertJordanPairExactTest,BiCayleyJordanPairExactTest,ExceptionalJordanTripleFlowTest,Session69CausalPathsTest,Campaign32JordanExactTest,ContinuationIntegrationExactTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest test",
+  "exit": 0,
+  "tests": 37,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "wall_s": 105,
+  "log": "focused_test_final.log",
+  "per_class": {
+   "JordanPairGenericExactTest": 6,
+   "AlbertJordanPairExactTest": 8,
+   "BiCayleyJordanPairExactTest": 6,
+   "ExceptionalJordanTripleFlowTest": 3,
+   "Session69CausalPathsTest": 3,
+   "Campaign32JordanExactTest": 4,
+   "ContinuationIntegrationExactTest": 6,
+   "ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest": 1
+  }
+ },
+ "baseline": {
+  "id": "baseline_T2798",
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest=Campaign32JordanExactTest,ContinuationIntegrationExactTest test (on a clean worktree of df5d735)",
+  "exit": 0,
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "wall_s": 24,
+  "log": "baseline_T2798.log"
+ },
+ "catalogue": {
+  "operations": 4117,
+  "builders": 144,
+  "added_ops": 24
+ },
+ "checks": {
+  "sync_native_catalog --check": 0,
+  "coverage.py --check": 0
+ },
+ "full_suite": "NOT_RUN_RESOURCE_LIMIT (focused selection only, per prompt \u00a72)",
+ "ci": "CI_NOT_RUN \u2014 Co-Scientist cannot launch CI in this session"
+}

@@ -1,0 +1,19 @@
+{
+ "session": 69,
+ "falsifications": [
+  {
+   "id": "F69-1",
+   "task": "T2844",
+   "claim": "Literal matrix display 1/2(x(yz)+z(yx)) on M3(O) gives the Albert triple",
+   "result": "FALSIFIED as written: non-Hermitian output on 1512/10206 basis triples (witness (4,5,15)); agrees with the Jordan triple whenever Hermitian (0 differ)",
+   "regression": "AlbertJordanPairExactTest#literalMatrixFormulaIsFalsifiedAsWritten"
+  },
+  {
+   "id": "F69-2",
+   "task": "T2863",
+   "claim": "Bi-Cayley product with the column reading x(yz)",
+   "result": "FALSIFIED: pair identity fails on 245,952 (V-) and 100,800 (V+) basis tuples; kappa defects 1344; corrected 1/2((xy)z+(zy)x) passes exhaustively",
+   "regression": "BiCayleyJordanPairExactTest#literalColumnReadingIsACounterexample"
+  }
+ ]
+}

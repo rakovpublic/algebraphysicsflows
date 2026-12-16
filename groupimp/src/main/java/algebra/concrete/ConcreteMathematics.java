@@ -133,6 +133,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final NCQuotientAlgebra ncAlgebras;
     public final PoissonAlgebra poissonAlgebras;
     public final JordanAlgebra jordanAlgebras;
+    public final ExceptionalJordanPairAlgebra exceptionalJordanPairs;
     public final QuadraticSpaceAlgebra quadraticSpaces;
     public final RootSystemAlgebra rootSystems;
     public final MatrixAlgebraAlgebra matrixAlgebras;
@@ -306,6 +307,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         ncAlgebras=new NCQuotientAlgebra(this); values.add(ncAlgebras);
         poissonAlgebras=new PoissonAlgebra(this); values.add(poissonAlgebras);
         jordanAlgebras=new JordanAlgebra(this); values.add(jordanAlgebras);
+        exceptionalJordanPairs=new ExceptionalJordanPairAlgebra(this); values.add(exceptionalJordanPairs);
         quadraticSpaces=new QuadraticSpaceAlgebra(this); values.add(quadraticSpaces);
         rootSystems=new RootSystemAlgebra(this,lieSuperalgebras.algebra(),ncAlgebras.algebra()); values.add(rootSystems);
         matrixAlgebras=new MatrixAlgebraAlgebra(this); values.add(matrixAlgebras);

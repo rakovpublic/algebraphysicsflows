@@ -1,0 +1,160 @@
+{
+ "session": 69,
+ "nodes": [
+  "T2809",
+  "T2819",
+  "T2820",
+  "T2827",
+  "T2831",
+  "T2850",
+  "T2852",
+  "T2853",
+  "T2829",
+  "T2851",
+  "T2856",
+  "T2873",
+  "T2874",
+  "T2875",
+  "T2877",
+  "T2880",
+  "T2881",
+  "T2885",
+  "T2886",
+  "T2887",
+  "T2890",
+  "T2889",
+  "T2896",
+  "T2897",
+  "T2898",
+  "T2899",
+  "T2859",
+  "T2858",
+  "T2893",
+  "T2894",
+  "T2922",
+  "T2939",
+  "T2953"
+ ],
+ "edges": [
+  {
+   "source": "T2809",
+   "target": "T2820",
+   "kind": "theorem",
+   "status": "PROVEN"
+  },
+  {
+   "source": "T2819",
+   "target": "T2820",
+   "kind": "theorem",
+   "status": "PROVEN"
+  },
+  {
+   "source": "T2827",
+   "target": "T2831",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2850",
+   "target": "T2852",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2852",
+   "target": "T2853",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2829",
+   "target": "T2856",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2851",
+   "target": "T2856",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2873",
+   "target": "T2874",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2874",
+   "target": "T2875",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2874",
+   "target": "T2877",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2877",
+   "target": "T2880",
+   "kind": "theorem",
+   "status": "BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "source": "T2880",
+   "target": "T2881",
+   "kind": "theorem",
+   "status": "BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "source": "T2885",
+   "target": "T2886",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2886",
+   "target": "T2887",
+   "kind": "theorem",
+   "status": "OPEN"
+  },
+  {
+   "source": "T2890",
+   "target": "T2889",
+   "kind": "theorem",
+   "status": "CONDITIONAL"
+  },
+  {
+   "source": "T2896",
+   "target": "T2897",
+   "kind": "code",
+   "status": "PROVEN_AND_IMPLEMENTED"
+  },
+  {
+   "source": "T2897",
+   "target": "T2898",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2897",
+   "target": "T2899",
+   "kind": "theorem",
+   "status": "PROVEN_COMPUTER_ASSISTED"
+  },
+  {
+   "source": "T2856",
+   "target": "T2858",
+   "kind": "theorem",
+   "status": "UNDERDETERMINED"
+  },
+  {
+   "source": "T2893",
+   "target": "T2894",
+   "kind": "theorem",
+   "status": "NO_GO_SCOPED"
+  }
+ ]
+}

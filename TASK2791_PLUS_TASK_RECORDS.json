@@ -1,0 +1,1624 @@
+{
+ "session": 69,
+ "date": "2026-12-16",
+ "branch": "ccdr-derivation-audit",
+ "input_head": "df5d735fb81e054723e90ba88fcc8c89f57dddbe",
+ "SM": "NOT_DERIVED",
+ "spatial_3_to_2": "NOT_PROVED (UNDERDETERMINED in P7, P8, P9)",
+ "three_families": "NOT_CLAIMED (T2894 NO_GO_SCOPED)",
+ "next_task": "T2961",
+ "enum": [
+  "PROVEN_AND_IMPLEMENTED",
+  "PROVEN_COMPUTER_ASSISTED",
+  "PARTIALLY_PROVEN",
+  "CONDITIONAL",
+  "FALSIFIED",
+  "NO_GO_SCOPED",
+  "BLOCKED_WITH_EXACT_REASON",
+  "UNDERDETERMINED",
+  "OPEN"
+ ],
+ "status_counts": {
+  "PROVEN_AND_IMPLEMENTED": 40,
+  "PROVEN_COMPUTER_ASSISTED": 72,
+  "PARTIALLY_PROVEN": 23,
+  "CONDITIONAL": 2,
+  "FALSIFIED": 2,
+  "NO_GO_SCOPED": 6,
+  "BLOCKED_WITH_EXACT_REASON": 2,
+  "UNDERDETERMINED": 9,
+  "OPEN": 14
+ },
+ "block_counts": {
+  "A": {
+   "PROVEN_COMPUTER_ASSISTED": 5,
+   "PROVEN_AND_IMPLEMENTED": 4,
+   "PARTIALLY_PROVEN": 1
+  },
+  "B": {
+   "PROVEN_AND_IMPLEMENTED": 16,
+   "PARTIALLY_PROVEN": 4,
+   "PROVEN_COMPUTER_ASSISTED": 15
+  },
+  "C": {
+   "PROVEN_AND_IMPLEMENTED": 7,
+   "PARTIALLY_PROVEN": 2,
+   "PROVEN_COMPUTER_ASSISTED": 14,
+   "FALSIFIED": 1,
+   "UNDERDETERMINED": 1
+  },
+  "D": {
+   "PROVEN_AND_IMPLEMENTED": 6,
+   "FALSIFIED": 1,
+   "PROVEN_COMPUTER_ASSISTED": 18,
+   "PARTIALLY_PROVEN": 4,
+   "CONDITIONAL": 2,
+   "BLOCKED_WITH_EXACT_REASON": 2,
+   "OPEN": 1,
+   "NO_GO_SCOPED": 1
+  },
+  "E": {
+   "PROVEN_AND_IMPLEMENTED": 2,
+   "PROVEN_COMPUTER_ASSISTED": 8,
+   "PARTIALLY_PROVEN": 7,
+   "OPEN": 3
+  },
+  "F": {
+   "PROVEN_AND_IMPLEMENTED": 2,
+   "PROVEN_COMPUTER_ASSISTED": 6,
+   "NO_GO_SCOPED": 2,
+   "OPEN": 2,
+   "UNDERDETERMINED": 2,
+   "PARTIALLY_PROVEN": 1
+  },
+  "G": {
+   "PROVEN_AND_IMPLEMENTED": 2,
+   "PARTIALLY_PROVEN": 3,
+   "NO_GO_SCOPED": 1,
+   "PROVEN_COMPUTER_ASSISTED": 2,
+   "OPEN": 5,
+   "UNDERDETERMINED": 2
+  },
+  "H": {
+   "PARTIALLY_PROVEN": 1,
+   "PROVEN_COMPUTER_ASSISTED": 4,
+   "UNDERDETERMINED": 4,
+   "NO_GO_SCOPED": 2,
+   "OPEN": 3,
+   "PROVEN_AND_IMPLEMENTED": 1
+  }
+ },
+ "certificate_convention": "Each certificate matrix row starts with the task number it certifies; values exact (Rational).",
+ "tasks": [
+  {
+   "id": "T2791",
+   "block": "A",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "HEAD df5d735fb81e054723e90ba88fcc8c89f57dddbe ('upd', parent 1f01d25): Session 68 has landed. Tracked pax_global_header reappeared (8th recurrence) and was removed from the index.",
+   "evidence": "git rev-parse/log",
+   "test_evidence": null
+  },
+  {
+   "id": "T2792",
+   "block": "A",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "T2791-T2960 are unused in source registers, typed graphs, handoffs and reports; no renumbering.",
+   "evidence": "git grep T2791..T2960 on df5d735",
+   "test_evidence": null
+  },
+  {
+   "id": "T2793",
+   "block": "A",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Insertion points: new builder ExceptionalJordanPairAlgebra registered in ConcreteMathematics after jordanAlgebras; P7/P8/P9 ops in CCDRFinitePathSession69Operations registered by CCDRFinitePathAlgebra; 16 typed DAOModuleFlow entry points. No new engine/registry.",
+   "evidence": "ConcreteMathematics.java, CCDRFinitePathAlgebra.java, DAOModuleFlow.java",
+   "test_evidence": null
+  },
+  {
+   "id": "T2794",
+   "block": "A",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Audit: Campaign32JordanExactTest (4 tests) and ContinuationIntegrationExactTest (6) test generic Jordan(Q) (dim<=16) and AlbertJordanElement product/norm/adjoint on examples; Jordan(Q) cannot carry the 27-dim Albert algebra, so the pair engine reads AlbertJordanElement#jordan directly.",
+   "evidence": "baseline_T2798.log",
+   "test_evidence": null
+  },
+  {
+   "id": "T2795",
+   "block": "A",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Q(i)=RationalComplex and RationalOctonion exist; no tensor carrier composes them multiplicatively, so a minimal value type Bioctonion (product table read from RationalOctonion) was added.",
+   "evidence": "numbers/Bioctonion.java; JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2796",
+   "block": "A",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Real rational Albert: unit and commutativity exhaustive on 27x27 basis pairs; polarised cubic (generic minimal polynomial) identity on 3654 basis triples, 0 failures, degree 3. No sign/parenthesisation defect found in AlbertJordanElement.",
+   "evidence": "ejp-albert-rank-certificate row 2856; AlbertJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2797",
+   "block": "A",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "The new engine does not use JordanElement.triple; its triple is checked independently by the exhaustive pair identity. JordanElement.triple itself was not re-derived (baseline tests pass).",
+   "evidence": "baseline_T2798.log",
+   "test_evidence": null
+  },
+  {
+   "id": "T2798",
+   "block": "A",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Baseline on df5d735: mvn -o -B -f groupimp/pom.xml -Dtest=Campaign32JordanExactTest,ContinuationIntegrationExactTest test -> 10 tests, 0 failures/errors/skips, exit 0, 24 s wall; JDK 17.0.21.1, Maven 3.9.11 offline.",
+   "evidence": "docs/audit/evidence/session69/baseline_T2798.log",
+   "test_evidence": null
+  },
+  {
+   "id": "T2799",
+   "block": "A",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "P7=CDT_EJP, P8=CST_EJP, P9=CFS_EJP under docs/derivations/; ops CCDRFinitePath.{cdt,cst,cfs}-exceptional-jordan-69; evidence docs/audit/evidence/session69; closed status vocabulary. P1-P6 files untouched.",
+   "evidence": "docs/derivations/*_EJP/PATH_STATUS.md",
+   "test_evidence": null
+  },
+  {
+   "id": "T2800",
+   "block": "A",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Gap matrix written before implementation (existing vs missing machinery, files, expected dimensions, acceptance tests).",
+   "evidence": "docs/audit/TASK2791_PLUS_GAP_MATRIX.md",
+   "test_evidence": null
+  },
+  {
+   "id": "T2801",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "JordanPairStructure: distinct carriers V+ (nP) and V- (nM), base field Q(i), rational structure tensors per sign, declared basis order.",
+   "evidence": "JordanPairStructure.java; JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2802",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Products typed V_s x V_-s x V_s -> V_s; wrong-sign operands rejected with typed SIGN failures.",
+   "evidence": "JordanPairGenericExactTest, ExceptionalJordanTripleFlowTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2803",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Exact sparse structure constants over Q (Q-forms) with Q(i) coordinates; complex dimensions are ranks over Q.",
+   "evidence": "JordanPairStructure.java",
+   "test_evidence": null
+  },
+  {
+   "id": "T2804",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "JordanPairElement: immutable, dimension/sign/pair checks, equals/hashCode, Serializable; from-coordinates/coordinates ops.",
+   "evidence": "ExceptionalJordanTripleFlowTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2805",
+   "block": "B",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Positive triple implemented per sign and exposed through registered D(x,y) (d-operator-realified) and Q_x (quadratic); the framework has no ternary registered operation (n-ary RFC), so {x,y,z} is obtained as D(x,y) applied to z.",
+   "evidence": "ExceptionalJordanTripleFlowTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2806",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Negative product stored and checked independently of the positive one (different tensors for bi-Cayley rows/columns).",
+   "evidence": "BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2807",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Outer symmetry on every basis triple of both signs: 432 (M23), 8192 (bi-Cayley), 39366 (Albert).",
+   "evidence": "row 2807",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2808",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "delta(x,y) = (D(x,y), -D(y,x)) on V+ (+) V-; sign convention fixed in the linear identity.",
+   "evidence": "JordanPairStructure#innerDerivationVector",
+   "test_evidence": null
+  },
+  {
+   "id": "T2809",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Pair identity {a,b,{c,d,e}}-{c,d,{a,b,e}} = {{a,b,c},d,e}-{c,{b,a,d},e} on every basis 5-tuple per sign: 7776 (M23), 1,048,576 (bi-Cayley), 14,348,907 (Albert), 0 failures. Multilinearity makes the basis certificate complete.",
+   "evidence": "row 2809; AlbertJordanPairExactTest, BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2810",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Quadratic identities JP2 and JP3 hold exactly on mixed Gaussian-rational elements of the control pair, both signs; the linear identity is the standard 5-linear Jordan pair identity (Loos), equivalent to JP1-JP3 in characteristic 0.",
+   "evidence": "JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2811",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Inner derivations as exact block matrices; dim inn = 12 (M23), 46 (bi-Cayley), 79 (Albert).",
+   "evidence": "row 2811",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2812",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "The verified linear identity is literally 'delta(a,b) is a derivation of both products' on basis inputs; exhaustive for all three carriers.",
+   "evidence": "row 2809",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2813",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "inn is closed under commutators: ExactLieAlgebra built from the operator span; Jacobi 15180 (bi-Cayley inn) and 79079 (Albert inn) basis triples, 0 failures.",
+   "evidence": "row 2873",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2814",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "The commutator identity [delta(a,b),delta(c,d)] = delta(delta(a,b)c,d) - delta(c,delta(b,a)d) is the same linear identity; covered by the exhaustive check.",
+   "evidence": "row 2809",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2815",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "inn is defined as the faithful operator image (kernel 0 by construction); centre dimension 1 (the grading element) for bi-Cayley and Albert.",
+   "evidence": "row 2873",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2816",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Pair morphisms (f+,f-) with exact defect count: identity and (2,1/2) are automorphisms, (2,1) is not.",
+   "evidence": "JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2817",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Opposite pair V^op=(V-,V+); (V^op)^op = V; for M_{2,3} the sign swap is an isomorphism V -> V^op via transposition, and V^op equals M_{3,2}.",
+   "evidence": "JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2818",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "kappa_s(x)=K_s conj(x) antilinear exchange; kappa^2=1 for all three carriers; typed KAPPA_INVOLUTION failure otherwise.",
+   "evidence": "row 2818; JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2819",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "kappa preserves both products on every basis triple (0 defects); hermitian triple is linear in outer slots and antilinear in the middle slot (tested).",
+   "evidence": "row 2818; JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2820",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Hermitian triple identity: exhaustive on M23 (7776 tuples), deterministic sample on bi-Cayley (19,785 tuples), 0 failures; in general it follows from the pair identity plus kappa compatibility (proof in the results document).",
+   "evidence": "JordanPairGenericExactTest, BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2821",
+   "block": "B",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Pair -> hermitian triple on W=V- implemented; the reverse construction (W, conj W) -> pair is not implemented as an operation.",
+   "evidence": "JordanPairStructure#herm",
+   "test_evidence": null
+  },
+  {
+   "id": "T2822",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Q_x returned as matrix M with Q_x(y)=M conj(y); antilinearity Q_x(iy)=-iQ_x(y) tested.",
+   "evidence": "JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2823",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "D(x,y) and self-adjointness defects relative to the trace form; the compact inner algebra k is skew-Hermitian (bi-Cayley).",
+   "evidence": "row 2876; BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2824",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "<x|y>=Tr D(x,y) Hermitian for all three carriers.",
+   "evidence": "row 2824",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2825",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Positivity by exact symmetric Gaussian elimination on the realified Gram matrix (all pivots >0): 12, 32 and 54 real coordinates; no floating point.",
+   "evidence": "RationalEchelon#positiveDefinite",
+   "test_evidence": null
+  },
+  {
+   "id": "T2826",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Exact kernels, images, complements and projectors over Q and Q(i) (RationalEchelon, Qi), returning projector-defect certificates.",
+   "evidence": "Qi.java, RationalEchelon.java",
+   "test_evidence": null
+  },
+  {
+   "id": "T2827",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Tripotent [e,e,e]=e and real idempotent e o e = e are separate operations; -E00 is a tripotent but not an idempotent; iE00 is a tripotent and is rejected by the real test with SCALAR_FIELD.",
+   "evidence": "JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2828",
+   "block": "B",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Orthogonality via D(e,f)=0 and colinearity via mutual Peirce-1/2 membership implemented and tested; the partial order of tripotents is not implemented.",
+   "evidence": "BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2829",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Maximal orthogonal frames: Albert E00,E11,E22 rank 3; bi-Cayley (u,0),(u*,0) rank 2 (P0 of the frame sum = 0).",
+   "evidence": "row 2829",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2830",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "For every tested tripotent the projectors built from D(e,e) are complete orthogonal idempotents (projector defects 0), i.e. D(e,e) is annihilated by t(t-1/2)(t-1).",
+   "evidence": "row 2831",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2831",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "P1=Q^2, P1/2=2(D-Q^2), P0=1-2D+Q^2: idempotent, orthogonal, complete; dims Albert 1/16/10, bi-Cayley minimal 1/10/5, bi-Cayley (1,0) 8/8/0.",
+   "evidence": "row 2831",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2832",
+   "block": "B",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Peirce multiplication rules on all basis-sector triples: 0 defects (Albert E00, bi-Cayley minimal tripotents).",
+   "evidence": "row 2884",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2833",
+   "block": "B",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Peirce projectors are self-adjoint for the trace form (Albert E00, bi-Cayley (u,0)); compatibility with morphisms and inner derivations not separately certified.",
+   "evidence": "AlbertJordanPairExactTest, BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2834",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Matrix control pair M_{p,q}(Q(i)) (p*q<=36) validated with all axioms; TKK(M23) has dim 24 and compact form (10,14).",
+   "evidence": "JordanPairGenericExactTest, BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2835",
+   "block": "B",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Typed failures: DIMENSION, SCALAR_FIELD, SIGN, OUTER_SYMMETRY, PAIR_IDENTITY, KAPPA_INVOLUTION, NOT_TRIPOTENT, NOT_POSITIVE, each tested.",
+   "evidence": "JordanPairGenericExactTest, ExceptionalJordanTripleFlowTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2836",
+   "block": "C",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Existing AlbertJordanAlgebra interface and coordinate order unchanged; ContinuationIntegrationExactTest passes.",
+   "evidence": "focused_test_final.log",
+   "test_evidence": null
+  },
+  {
+   "id": "T2837",
+   "block": "C",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Unit, commutativity (all basis pairs) and the cubic identity (3654 triples) checked exactly; the full Jordan identity, trace form and adjoint were not re-exhausted on all basis tuples in this session.",
+   "evidence": "AlbertJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2838",
+   "block": "C",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "h3(O_C) realised as Q(i) coordinates on the rational Albert structure tensors (27 x 27 x 27 read from AlbertJordanElement).",
+   "evidence": "ExceptionalJordanPairs#albertPair",
+   "test_evidence": null
+  },
+  {
+   "id": "T2839",
+   "block": "C",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "27 complex coordinates, 54 rational real coordinates (realified Gram 54x54); kept separate in APIs.",
+   "evidence": "AlbertJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2840",
+   "block": "C",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Bioctonion: pairwise product, complex, octonionic and combined (dagger) conjugations as distinct operations.",
+   "evidence": "JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2841",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Associator alternating on all 512 basis triples; 168 nonzero associators (witnesses).",
+   "evidence": "JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2842",
+   "block": "C",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Complex-bilinear norm and trace; norm multiplicative on test elements; (1+ie1)/2 is isotropic, so the bilinear norm is not a positive Hermitian norm.",
+   "evidence": "JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2843",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "dagger = octonionic + complex conjugation (+transpose on matrices); kappa on h3(O_C) is involutive and preserves the triple (0 defects).",
+   "evidence": "row 2818",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2844",
+   "block": "C",
+   "classification": "FALSIFIED",
+   "regime": "FINITE_EXACT",
+   "statement": "The paper's literal matrix display 1/2(x(yz)+z(yx)) on M3(O) is not Hermitian-valued on 1512 of 10206 basis triples (witness (4,5,15)); whenever Hermitian it agrees with the Jordan triple (0 differ). The Jordan-triple form is used.",
+   "evidence": "row 2844; AlbertJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2845",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Albert pair: dims 27/27, outer symmetry 39366, pair identity 14,348,907 basis tuples per sign, 0 failures.",
+   "evidence": "AlbertJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2846",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Albert hermitian triple: kappa compatibility 0 defects on all basis triples; triple identity follows from the pair identity + kappa (proof); not separately exhausted.",
+   "evidence": "AlbertJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2847",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Trace form Hermitian and positive definite on the 54-dim realification (exact pivots; reproducible via realGram + positiveDefinite).",
+   "evidence": "row 2824",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2848",
+   "block": "C",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "E00 checked as tripotent in h3(O_C) and as idempotent in H3(O_Q) by separate operations.",
+   "evidence": "JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2849",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Real Peirce of E00: eigenspaces 0, 1/2, 1 of L_e with dims 10, 16, 1; minimal polynomial t(t-1/2)(t-1) holds.",
+   "evidence": "row 2849",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2850",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Complex triple Peirce of E00: 1/16/10 with exact projectors (defects 0).",
+   "evidence": "row 2831 (Albert)",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2851",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Peirce-0 corner: closed under the product (55 basis pairs), generic degree 2, i.e. rank 2 (H2(O_Q) in coordinates); complex: E11,E22 frame of rank 2.",
+   "evidence": "row 2851",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2852",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Image of the bi-Cayley carrier = W_1/2(E22) (16 of 16); induced product is the bi-Cayley triple (homomorphism certificate).",
+   "evidence": "row 2852",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2853",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Injective hermitian-triple homomorphism bi-Cayley -> Albert (A02=x0, A12=x1): 2176 basis triples (outer symmetry reduced), 0 defects.",
+   "evidence": "row 2853",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2854",
+   "block": "C",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "The inverse is coordinate extraction from W_1/2(E22); image equality certified, but the two compositions were not tested as separate operations.",
+   "evidence": "row 2852",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2855",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "All Peirce rules among 1, 1/2, 0 sectors of E00: 0 defects.",
+   "evidence": "row 2884 (Albert)",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2856",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Jordan rank 3 (Albert) -> rank 2 (Peirce-0 corner) with the 16-dim bi-Cayley interface. Jordan-rank result only; no spatial meaning.",
+   "evidence": "rows 2856, 2851",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2857",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Real H3(O_Q) (10,16,1) and complex h3(O_C) (1,16,10 as P1,P1/2,P0) have equal dimensions; base extension adds phase tripotents (iE00 is a tripotent, not an idempotent).",
+   "evidence": "AlbertJordanPairExactTest, JordanPairGenericExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2858",
+   "block": "C",
+   "classification": "UNDERDETERMINED",
+   "regime": null,
+   "statement": "SpatialDimensionBridge contract documented: requires an independent spatial carrier and a proved structure-preserving map to Jordan rank; none exists, so the answer is UNDERDETERMINED (CDT row 2926 shows Jordan rank 3 for slice dimensions 1, 2, 3).",
+   "evidence": "docs/derivations/CDT_EJP/PATH_STATUS.md",
+   "test_evidence": null
+  },
+  {
+   "id": "T2859",
+   "block": "C",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Der(Albert) = 52: inner derivations [L_a,L_b] span 52 with 0 derivation defects, mod-p upper bound 52; Killing nondegenerate, rank <= 4, only F4 fits. Distinct from the structure algebra (79).",
+   "evidence": "row 2859",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2860",
+   "block": "C",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "AlbertJordanPairExactTest (8 tests) through registered operations and DAOModuleFlow.",
+   "evidence": "focused_test_final.log",
+   "test_evidence": null
+  },
+  {
+   "id": "T2861",
+   "block": "D",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "V+ = M_{1,2}(O_C): 16 complex / 32 real coordinates.",
+   "evidence": "BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2862",
+   "block": "D",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "V- = M_{2,1}(O_C): separate carrier, 16 complex / 32 real.",
+   "evidence": "BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2863",
+   "block": "D",
+   "classification": "FALSIFIED",
+   "regime": "FINITE_EXACT",
+   "statement": "The literal parenthesisation x(yz) of 1/2(x(yz)+z(yx)) (y z read as a 2x2 octonion matrix) violates the pair identity: 245,952 failures (V-, witness (-1,0,1,0,2,12)) and 100,800 (V+); kappa defects 1344; kept as a regression counterexample.",
+   "evidence": "rows 2863, 2809; BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2864",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Corrected products 1/2((xy)z+(zy)x) (inner product first, a scalar in O_C) for both signs, stored independently; exhaustive identity holds.",
+   "evidence": "BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2865",
+   "block": "D",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Only nested pairwise O_C products are used; no reassociation or inverses; the literal/corrected difference is exactly the non-associativity witness.",
+   "evidence": "ExceptionalJordanPairs#biCayleyPair",
+   "test_evidence": null
+  },
+  {
+   "id": "T2866",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Trilinear by construction (tensors); outer symmetry on 8192 basis triples.",
+   "evidence": "row 2807",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2867",
+   "block": "D",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "kappa = row-column dagger (octonionic + complex conjugation), distinct from complex conjugation alone.",
+   "evidence": "Bioctonion#dagger",
+   "test_evidence": null
+  },
+  {
+   "id": "T2868",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "kappa^2=1 and kappa compatibility on all basis triples (0 defects).",
+   "evidence": "row 2818",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2869",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Hermitian triple on W=M_{2,1}(O_C) from the pair: [x,y,z]={x,kappa y,z}_-.",
+   "evidence": "BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2870",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Pair identity 1,048,576 basis tuples per sign + hermitian identity sample 19,785, 0 failures.",
+   "evidence": "BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2871",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Trace form Hermitian and positive definite on the 32-dim realification (exact pivots).",
+   "evidence": "row 2824",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2872",
+   "block": "D",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Q_x (antilinear matrix), D(x,y) and delta implemented with linear/antilinear typing.",
+   "evidence": "JordanPairStructure",
+   "test_evidence": null
+  },
+  {
+   "id": "T2873",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "inn(bi-Cayley): dim 46, grading element inner, Jacobi 15180/0, centre 1, derived 45, Killing rank 45.",
+   "evidence": "row 2873",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2874",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Derived algebra: Killing nondegenerate, rank <= 5, only D5 fits (native RootSystem enumeration); so(10) = traceless part, 45, D5. Lie-algebra level over C.",
+   "evidence": "rows 2874",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2875",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Compact real form via the rational involution Theta: E+ 36, E- 10, involutive automorphism, negative definite -> so(10) + u(1).",
+   "evidence": "row 2875",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2876",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Real k (46) has complex rank 46, is skew-Hermitian for the positive form and compact; orbit tangent of (u,0) has dim 21.",
+   "evidence": "row 2876",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2877",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "W is so(10)-irreducible (sector graph connected 6/6, g'' sectors pairwise non-isomorphic) and D5 has exactly two 16-dim irreps (half-spins): W is a half-spin module. Equivalent exact representation = the action matrices; explicit Clifford generators not built.",
+   "evidence": "row 2877, 2898",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2878",
+   "block": "D",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Lie-algebra action faithful (so(10) simple, action nonzero; k has complex rank 46). Group-level kernel not computed.",
+   "evidence": "row 2876",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2879",
+   "block": "D",
+   "classification": "CONDITIONAL",
+   "regime": "FINITE_EXACT",
+   "statement": "U(1) eigenvalue ratios on the six sectors are exact (-1/2, 1/3, -2/3, 1/6, 1, 0 after normalising); the overall normalisation is fixed only by the primitive integer charge-lattice convention.",
+   "evidence": "row 2879",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2880",
+   "block": "D",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "regime": null,
+   "statement": "Needs an explicit Cartan subalgebra and weight decomposition of W under so(10)+u(1) over Q(i) (or explicit Spin(10) central elements); not implemented. Lie algebra alone does not fix the global group.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2881",
+   "block": "D",
+   "classification": "BLOCKED_WITH_EXACT_REASON",
+   "regime": null,
+   "statement": "Z4 quotient not certified (depends on T2880); global form unresolved. The paper's eq. (70) Z4 vs eq. (73) Z2 normalisations are inconsistent.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2882",
+   "block": "D",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Four minimal tripotents (u,0),(0,u),(u*,0),(0,u*) have identical Peirce data 1/10/5; orbit tangent dim 21 (stabiliser 25). Full classification up to the group not certified.",
+   "evidence": "rows 2831, 2876",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2883",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Peirce projectors of (u,0): defects 0, rules 0, dims 1/10/5.",
+   "evidence": "row 2831",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2884",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Peirce-1 space of each minimal tripotent has dim 1 (minimal criterion).",
+   "evidence": "row 2884",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2885",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "(u,0) and (0,u) are colinear: each lies in the other's Peirce-1/2 space (exact), and they are not orthogonal.",
+   "evidence": "BiCayleyJordanPairExactTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2886",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Common subtriple W_1/2(e1) n W_1/2(e2) has dim 6 (sector (1,1)); closed under the triple by the two exact Peirce-rule certificates.",
+   "evidence": "row 2879",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2887",
+   "block": "D",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "An explicit isomorphism of the 6-dim subtriple with M_{3,2}(C) preserving the triple product was not constructed (dimension matches).",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2888",
+   "block": "D",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "The joint stabiliser g'' (dim 12) has derived algebra 11 = ideals 8 + 3 (su3 + su2) and centre 1; its identification with inn of the 6-dim subtriple was not computed directly.",
+   "evidence": "rows 2888",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2889",
+   "block": "D",
+   "classification": "CONDITIONAL",
+   "regime": "FINITE_EXACT",
+   "statement": "Kernel of SU(3)xSU(2)xU(1) on W by exact enumeration of sector data: order 6, cyclic (Z6), conditional on the primitive integer charge lattice.",
+   "evidence": "row 2889",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2890",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "W splits into 6 g''-invariant sectors (dims 2,3,3,6,1,1); Hom matrix = identity (pairwise non-isomorphic, irreducible).",
+   "evidence": "row 2890",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2891",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Sector data (triality, doublet, 6Y): (0,1,-3), (2,0,2), (2,0,-4), (1,1,1), (0,0,6), (0,0,0): the representation content of one generation including a singlet. Representation-theory check only; no physical derivation.",
+   "evidence": "row 2891",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2892",
+   "block": "D",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Conjugate sectors from the action: 3-dim sectors are 3-bar relative to the 6-dim sector (same-Hom 0, dual-Hom 2); charges from eigenvalues of the explicit action.",
+   "evidence": "row 2892",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2893",
+   "block": "D",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "E00, E11, E22 have identical Peirce/frame invariants; an explicit automorphism permuting them was not constructed. Equivalence would not derive three generations.",
+   "evidence": "rows 2831, 2939",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2894",
+   "block": "D",
+   "classification": "NO_GO_SCOPED",
+   "regime": "FINITE_EXACT",
+   "statement": "No computed invariant (Peirce dimensions, frame data, trace/norm values, order-invariant labels) distinguishes the three diagonal tripotents or the flags: symmetry obstruction to a dynamical three-family selection within these invariants.",
+   "evidence": "rows 2831, 2939",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2895",
+   "block": "D",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "BiCayleyJordanPairExactTest (6) and ExceptionalJordanTripleFlowTest (3) call registered operations through typed flows.",
+   "evidence": "focused_test_final.log",
+   "test_evidence": null
+  },
+  {
+   "id": "T2896",
+   "block": "E",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Generic TKK V- + inn + V+ with exact bracket dispatch and grading element.",
+   "evidence": "row 2896",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2897",
+   "block": "E",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Jacobi on all basis triples: 2024 (M23), 76076 (bi-Cayley), 383,306 (Albert), 0 failures; grading eigenvalues -1,0,1 verified.",
+   "evidence": "row 2897",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2898",
+   "block": "E",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "TKK(bi-Cayley) = 16+46+16 = 78, Killing nondegenerate, rank <= 6 -> {B6, C6, E6}; B6/C6 excluded because so(10) inside has a 16-dim constituent while their natural representations restrict to 1s and 10s (10x10 = 1+45+54). E6 at the Lie-algebra level; no explicit root-space basis exported.",
+   "evidence": "rows 2898",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2899",
+   "block": "E",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "TKK(Albert) = 27+79+27 = 133, Jacobi 383,306/0, Killing rank 133, rank <= 7 -> E7 only.",
+   "evidence": "row 2898 (Albert)",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2900",
+   "block": "E",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Compact real forms from the hermitian involution (s=-1): (E+,E-) = (52,26) for e6, (79,54) for e7, (10,14) for the control; s=+1 not compact.",
+   "evidence": "row 2900",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2901",
+   "block": "E",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "f4 = Der(Albert) (52) and str = inn(Albert pair) = e6 + C (79) are distinct; e6 confirmed by irreducibility of the 27 (commutant 1) and absence of 27-dim B6/C6 irreps.",
+   "evidence": "rows 2859, 2901, 2898",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2902",
+   "block": "E",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Native RootSystem reused for type enumeration and Weyl dimensions; explicit Cartan/root data of the constructed algebras not extracted.",
+   "evidence": "ExactLieAlgebra#semisimpleTypes",
+   "test_evidence": null
+  },
+  {
+   "id": "T2903",
+   "block": "E",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Independent constructions give 45, 46, 78, 133, 52.",
+   "evidence": "rows 2874, 2873, 2896, 2859",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2904",
+   "block": "E",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Trace forms Hermitian; trace and cubic norm invariant under all 52 f4 derivations; quartic invariant on the 56 not implemented.",
+   "evidence": "rows 2904, 2929",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2905",
+   "block": "E",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "Structure-group covariance of norm and adjoint not tested.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2906",
+   "block": "E",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Bi-Cayley trace form is positive and the compact generators are skew-Hermitian for it; the normalisation factor relative to the standard O_C^2 Hermitian product was not exported in tests.",
+   "evidence": "rows 2824, 2876",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2907",
+   "block": "E",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "D5: 10x10 = 1+45+54 by Weyl dimensions; End(W) decomposition not computed.",
+   "evidence": "row 2907",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2908",
+   "block": "E",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Commutant of str(Albert) on 27 is 1-dim (mod-p upper bound + identity); on W the so(10) commutant is scalar by irreducibility; Peirce subspaces not done.",
+   "evidence": "row 2901",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2909",
+   "block": "E",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "Invariant complex/real structures on W not analysed.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2910",
+   "block": "E",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "Representation traces not computed in this session.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2911",
+   "block": "E",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Nested flag in h3(O_C): 27 -> W_1/2(E22) 16 -> 10 -> 6 (complex dims), with explicit Peirce maps.",
+   "evidence": "row 2911",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2912",
+   "block": "E",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Dimensions and stabilisers along Albert (79) -> bi-Cayley (46) -> g' (25) -> g'' (12) computed; g'' inside so(10) (12/12); not every embedding exported as a map.",
+   "evidence": "rows 2911, 2877, 2888",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2913",
+   "block": "E",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Stabilisers g', g'' computed from linear equations; reconciliation with root-system subalgebra tables not done.",
+   "evidence": "row 2888",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2914",
+   "block": "E",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Obstruction search: no non-positive form, no unexpected centre, faithful actions, embeddings preserve products; found two FALSIFIED literal formulas (T2844, T2863) and an unresolved global quotient (T2881).",
+   "evidence": "rows 2809, 2844, 2863",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2915",
+   "block": "E",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Dependency graph published with theorem vs code dependencies; unproved arrows marked OPEN/UNDERDETERMINED.",
+   "evidence": "docs/audit/TASK2791_PLUS_DEPENDENCY_GRAPH.md",
+   "test_evidence": null
+  },
+  {
+   "id": "T2916",
+   "block": "F",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "P7 fibre: Albert pair per CDT vertex ([3,2]: 6 vertices, 162 complex dims), defined separately from the shared algebra.",
+   "evidence": "row 2916; Session69CausalPathsTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2917",
+   "block": "F",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Vertex -> section map; section pair is a direct product (identity 1024 tuples on the control fibre, 0 failures); refinement pullback is a homomorphism. Scope: small triangulations.",
+   "evidence": "rows 2917, 2928",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2918",
+   "block": "F",
+   "classification": "NO_GO_SCOPED",
+   "regime": "FINITE_EXACT",
+   "statement": "Forward causal incidence is neither a pair homomorphism (24 defects) nor a derivation (32).",
+   "evidence": "row 2918",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2919",
+   "block": "F",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Time reversal induces a linear vertex-permutation automorphism (0 defects), not kappa (antilinear exchange) and not an anti-isomorphism; it is not a derivation (18 defects).",
+   "evidence": "row 2919",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2920",
+   "block": "F",
+   "classification": "NO_GO_SCOPED",
+   "regime": "FINITE_EXACT",
+   "statement": "The averaging transfer fails product preservation on 32/32 tested triples; Hermitian form, Peirce filtration and inner derivations not separately reported.",
+   "evidence": "row 2918",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2921",
+   "block": "F",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "No CDT-derived chi_D^sat candidate constructed.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2922",
+   "block": "F",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "No variational tripotent selector derived from the CDT action.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2923",
+   "block": "F",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Asynchronous local selection: different E_kk at 5 of 6 vertices form a tripotent of the section triple with Peirce dims 5/80/77; no global flag needed.",
+   "evidence": "row 2923",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2924",
+   "block": "F",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Each selected vertex carries the Albert split 1/16/10 (5x1, 5x16, 5x10+27).",
+   "evidence": "row 2923",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2925",
+   "block": "F",
+   "classification": "UNDERDETERMINED",
+   "regime": null,
+   "statement": "No structure-preserving map from the spatial slice to Jordan rank/Peirce sectors; missing: a spatial carrier with a Jordan structure.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2926",
+   "block": "F",
+   "classification": "UNDERDETERMINED",
+   "regime": null,
+   "statement": "Slice dims 1, 2, 3 (vertices 2, 4, 8): fibre Jordan rank 3 throughout, section ranks 6, 12, 24; spatial dimension, Jordan rank and Peirce dimension are distinct outputs.",
+   "evidence": "row 2926",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2927",
+   "block": "F",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Interface candidate: the per-vertex W_1/2 (bi-Cayley) sector with its induced triple (T2852-T2853); boundary incidence compatibility not tested.",
+   "evidence": "rows 2852, 2853",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2928",
+   "block": "F",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Refinement: pullback commutes (0 defects); midpoint averaging defect 16 (quantified).",
+   "evidence": "row 2928",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2929",
+   "block": "F",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Action density from trace and cubic norm is invariant under all 52 f4 derivations (0, 0); coefficients symbolic.",
+   "evidence": "row 2929",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2930",
+   "block": "F",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "P7 test and flow: CDT input -> Albert sections -> transfer -> Peirce/selector via CCDRFinitePath.cdt-exceptional-jordan-69.",
+   "evidence": "Session69CausalPathsTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2931",
+   "block": "G",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "P8 fibre over finite posets (chain4, diamond, antichain3), separate prefix.",
+   "evidence": "Session69CausalPathsTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2932",
+   "block": "G",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Elements -> sections and induced-subposet restriction implemented; Alexandrov-interval operators not implemented separately.",
+   "evidence": "Session69CausalPathsTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2933",
+   "block": "G",
+   "classification": "NO_GO_SCOPED",
+   "regime": "FINITE_EXACT",
+   "statement": "Link operator is a pair homomorphism exactly when each element has at most one past link (chain: 0 defects; diamond: 6); causal matrix never (30, 24); neither is a derivation.",
+   "evidence": "row 2933",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2934",
+   "block": "G",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Causal matrix support = strict order (exact); the causal matrix is not symmetric, hence not self-adjoint; retarded Green operator not implemented.",
+   "evidence": "row 2933",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2935",
+   "block": "G",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Order automorphisms (1, 2, 6) induce pair automorphisms (0 defects); faithful on the tested posets.",
+   "evidence": "row 2935",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2936",
+   "block": "G",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Restriction to an induced subposet is a pair homomorphism (0 defects).",
+   "evidence": "row 2936",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2937",
+   "block": "G",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "Order-invariant local labels (past cardinality) available as selector inputs; no continuum dimension estimator used.",
+   "evidence": "row 2939",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2938",
+   "block": "G",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "No CST saturation functional constructed.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2939",
+   "block": "G",
+   "classification": "UNDERDETERMINED",
+   "regime": null,
+   "statement": "Two distinct Aut-invariant selections (all E00, all E11) exist on each poset: order-naturality does not select a tripotent.",
+   "evidence": "row 2939",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2940",
+   "block": "G",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "Overlapping-interval asynchronous selection not tested.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2941",
+   "block": "G",
+   "classification": "UNDERDETERMINED",
+   "regime": null,
+   "statement": "Ordering fractions 1, 5/6, 0 vs Jordan rank 3 in all cases: no map from order geometry to Jordan rank.",
+   "evidence": "row 2941",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2942",
+   "block": "G",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "CST interface from the Peirce-1/2 sector not constructed.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2943",
+   "block": "G",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "Refinement/sprinkling stability not tested.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2944",
+   "block": "G",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "No explicit structure-preserving CST <-> CDT map; no comparison made.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2945",
+   "block": "G",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "P8 test and flow via CCDRFinitePath.cst-exceptional-jordan-69.",
+   "evidence": "Session69CausalPathsTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2946",
+   "block": "H",
+   "classification": "PARTIALLY_PROVEN",
+   "regime": "FINITE_EXACT",
+   "statement": "P9 input type: finite Hermitian 3x3 observables over Q(i) as CFS-local data; a full audit of the existing CFS carriers for P9 was not written.",
+   "evidence": "Session69CausalJordanPaths",
+   "test_evidence": null
+  },
+  {
+   "id": "T2947",
+   "block": "H",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Jordan product A o B on H3(C) observables; the two embeddings into H3(O) are Jordan homomorphisms (0 defects).",
+   "evidence": "row 2949",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2948",
+   "block": "H",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Structure-preserving maps H3(C) -> H3(O) exist (R-linear Jordan homomorphisms through a unit e_k).",
+   "evidence": "row 2949",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2949",
+   "block": "H",
+   "classification": "UNDERDETERMINED",
+   "regime": null,
+   "statement": "The map is not fixed by the CFS data: units e1 and e2 give different images on 3 basis elements (S^6 of choices).",
+   "evidence": "row 2949",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2950",
+   "block": "H",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Characteristic polynomial: S on 45 pairs and det = N on 165 triples agree; sum lambda_i^2 = T(U_x y, y) (-11 = -11).",
+   "evidence": "rows 2950",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2951",
+   "block": "H",
+   "classification": "NO_GO_SCOPED",
+   "regime": "FINITE_EXACT",
+   "statement": "sum |lambda| (the CFS Lagrangian ingredient) is not a polynomial Jordan invariant: f(-1)=3 vs degree<=4 interpolation 1. Scope: the 3x3 model.",
+   "evidence": "row 2951",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2952",
+   "block": "H",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "First variation not derived.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2953",
+   "block": "H",
+   "classification": "UNDERDETERMINED",
+   "regime": null,
+   "statement": "On idempotents the pair functional is degenerate: S(E00,E11)=S(E00,E22)=0, S(E00,E00)=1, S(E00,p)=1/4: no tripotent selection.",
+   "evidence": "row 2953",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2954",
+   "block": "H",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "Compatibility of minimisers with positivity/compact algebra not tested.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2955",
+   "block": "H",
+   "classification": "NO_GO_SCOPED",
+   "regime": "FINITE_EXACT",
+   "statement": "L_x are not derivations (313 defects); commutators [L_x,L_y] are (0 defects): only inner derivations arise.",
+   "evidence": "row 2955",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2956",
+   "block": "H",
+   "classification": "OPEN",
+   "regime": null,
+   "statement": "No CFS-native saturation functional constructed.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2957",
+   "block": "H",
+   "classification": "UNDERDETERMINED",
+   "regime": null,
+   "statement": "Operator rank drop 3 -> 2 on the Peirce-0 corner exists; no map from a CFS spatial carrier.",
+   "evidence": "row 2957",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2958",
+   "block": "H",
+   "classification": "UNDERDETERMINED",
+   "regime": null,
+   "statement": "The finite models represent operator rank only; neither a 2D boundary observable nor a 2D bulk carrier is represented.",
+   "evidence": "-",
+   "test_evidence": null
+  },
+  {
+   "id": "T2959",
+   "block": "H",
+   "classification": "PROVEN_COMPUTER_ASSISTED",
+   "regime": "FINITE_EXACT",
+   "statement": "Witnesses recorded: non-unique causal-to-Jordan maps (T2949) and degenerate minimisers (T2953).",
+   "evidence": "rows 2949, 2953",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  },
+  {
+   "id": "T2960",
+   "block": "H",
+   "classification": "PROVEN_AND_IMPLEMENTED",
+   "regime": "FINITE_EXACT",
+   "statement": "P9 test and flow via CCDRFinitePath.cfs-exceptional-jordan-69.",
+   "evidence": "Session69CausalPathsTest",
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+  }
+ ]
+}

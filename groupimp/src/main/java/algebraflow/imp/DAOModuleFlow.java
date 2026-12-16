@@ -2255,4 +2255,68 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> extensionRegister68(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.extension-register-68");
     }
+    /** T2801-T2825, T2834, T2845-T2847, T2866-T2871. [pair code (, p, q)] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpPairCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-pair-certificate");
+    }
+    /** T2844, T2863-T2865 (literal formulas kept as counterexamples). [0] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpLiteralFormulaAudit(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-literal-formula-audit");
+    }
+    /** T2827, T2830-T2832, T2848-T2850, T2883-T2884. [kind, tripotent code] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpPeirceCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-peirce-certificate");
+    }
+    /** T2828-T2829, T2885. [kind] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpFrameCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-frame-certificate");
+    }
+    /** T2849, T2851, T2856. [diagonal index] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpAlbertRankCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-albert-rank-certificate");
+    }
+    /** T2852-T2854. [0] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpBiCayleyEmbeddingCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-bicayley-embedding-certificate");
+    }
+    /** T2911. [0] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpNestedPeirceFlag(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-nested-peirce-flag");
+    }
+    /** T2873-T2875, T2901. [pair code 2|3] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpInnerStructureCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-inner-structure-certificate");
+    }
+    /** T2896-T2900. [pair code (, p, q)] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpTkkCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-tkk-certificate");
+    }
+    /** T2859, T2901-T2904. [0] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpF4Certificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-f4-certificate");
+    }
+    /** T2876, T2879, T2888-T2892. [0] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpStandardModelChain(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-standard-model-chain");
+    }
+    /** T2874, T2877-T2878, T2898. [0] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpSo10SpinorCertificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-so10-spinor-certificate");
+    }
+    /** T2898, T2901, T2907. [0] (Session 69, ExceptionalJordanPair builder) */
+    public static IAlgebraFlow<RationalMatrix> ejpE6Discriminator(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-e6-discriminator");
+    }
+    /** T2916-T2930 (P7 CDT). [slices, length] (Session 69) */
+    public static IAlgebraFlow<RationalMatrix> cdtExceptionalJordan69(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cdt-exceptional-jordan-69");
+    }
+    /** T2931-T2945 (P8 CST). [poset code] (Session 69) */
+    public static IAlgebraFlow<RationalMatrix> cstExceptionalJordan69(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cst-exceptional-jordan-69");
+    }
+    /** T2946-T2960 (P9 CFS). [octonion unit] (Session 69) */
+    public static IAlgebraFlow<RationalMatrix> cfsExceptionalJordan69(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.cfs-exceptional-jordan-69");
+    }
 }

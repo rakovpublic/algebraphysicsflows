@@ -1,0 +1,191 @@
+{
+ "session": 69,
+ "blockers": [
+  {
+   "id": "S69-B1",
+   "tasks": [
+    "T2880",
+    "T2881",
+    "T2889",
+    "T2879"
+   ],
+   "title": "Global group forms (Z4 for Spin(10)xU(1), Z6 normalisation)",
+   "obligation": "Construct a Cartan subalgebra of so(10)+u(1) acting on W over Q(i) and the exact weight multiset of W (or explicit Spin(10) central elements); derive the kernel lattice without the primitive-charge convention.",
+   "status": "BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "id": "S69-B2",
+   "tasks": [
+    "T2858",
+    "T2925",
+    "T2926",
+    "T2941",
+    "T2957",
+    "T2958"
+   ],
+   "title": "Spatial carrier -> Jordan rank map",
+   "obligation": "Define a Jordan (or Jordan-pair) structure on an independently defined spatial tangent/causal carrier and prove a structure-preserving map to the Peirce sectors that is natural under refinement and local dynamics. Without it 3->2 stays UNDERDETERMINED.",
+   "status": "UNDERDETERMINED"
+  },
+  {
+   "id": "S69-B3",
+   "tasks": [
+    "T2921",
+    "T2922",
+    "T2938",
+    "T2939",
+    "T2951",
+    "T2952",
+    "T2953",
+    "T2956"
+   ],
+   "title": "Dynamical tripotent selection",
+   "obligation": "A path-native functional that selects a minimal tripotent (CDT action, CST order-natural functional, or CFS Lagrangian). Tested invariants are symmetric (T2894) and the CFS |lambda| term is not a polynomial Jordan invariant (T2951).",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2880",
+   "tasks": [
+    "T2880"
+   ],
+   "title": "Needs an explicit Cartan subalgebra and weight decomposition of W under so(10)+u(1) over Q",
+   "obligation": "Needs an explicit Cartan subalgebra and weight decomposition of W under so(10)+u(1) over Q(i) (or explicit Spin(10) central elements); not implemented. Lie algebra alone does not fix the global group.",
+   "status": "BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "id": "S69-T2881",
+   "tasks": [
+    "T2881"
+   ],
+   "title": "Z4 quotient not certified (depends on T2880); global form unresolved. The paper's eq. (70)",
+   "obligation": "Z4 quotient not certified (depends on T2880); global form unresolved. The paper's eq. (70) Z4 vs eq. (73) Z2 normalisations are inconsistent.",
+   "status": "BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "id": "S69-T2887",
+   "tasks": [
+    "T2887"
+   ],
+   "title": "An explicit isomorphism of the 6-dim subtriple with M_{3,2}(C) preserving the triple produ",
+   "obligation": "An explicit isomorphism of the 6-dim subtriple with M_{3,2}(C) preserving the triple product was not constructed (dimension matches).",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2905",
+   "tasks": [
+    "T2905"
+   ],
+   "title": "Structure-group covariance of norm and adjoint not tested.",
+   "obligation": "Structure-group covariance of norm and adjoint not tested.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2909",
+   "tasks": [
+    "T2909"
+   ],
+   "title": "Invariant complex/real structures on W not analysed.",
+   "obligation": "Invariant complex/real structures on W not analysed.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2910",
+   "tasks": [
+    "T2910"
+   ],
+   "title": "Representation traces not computed in this session.",
+   "obligation": "Representation traces not computed in this session.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2921",
+   "tasks": [
+    "T2921"
+   ],
+   "title": "No CDT-derived chi_D^sat candidate constructed.",
+   "obligation": "No CDT-derived chi_D^sat candidate constructed.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2922",
+   "tasks": [
+    "T2922"
+   ],
+   "title": "No variational tripotent selector derived from the CDT action.",
+   "obligation": "No variational tripotent selector derived from the CDT action.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2938",
+   "tasks": [
+    "T2938"
+   ],
+   "title": "No CST saturation functional constructed.",
+   "obligation": "No CST saturation functional constructed.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2940",
+   "tasks": [
+    "T2940"
+   ],
+   "title": "Overlapping-interval asynchronous selection not tested.",
+   "obligation": "Overlapping-interval asynchronous selection not tested.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2942",
+   "tasks": [
+    "T2942"
+   ],
+   "title": "CST interface from the Peirce-1/2 sector not constructed.",
+   "obligation": "CST interface from the Peirce-1/2 sector not constructed.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2943",
+   "tasks": [
+    "T2943"
+   ],
+   "title": "Refinement/sprinkling stability not tested.",
+   "obligation": "Refinement/sprinkling stability not tested.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2944",
+   "tasks": [
+    "T2944"
+   ],
+   "title": "No explicit structure-preserving CST <-> CDT map; no comparison made.",
+   "obligation": "No explicit structure-preserving CST <-> CDT map; no comparison made.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2952",
+   "tasks": [
+    "T2952"
+   ],
+   "title": "First variation not derived.",
+   "obligation": "First variation not derived.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2954",
+   "tasks": [
+    "T2954"
+   ],
+   "title": "Compatibility of minimisers with positivity/compact algebra not tested.",
+   "obligation": "Compatibility of minimisers with positivity/compact algebra not tested.",
+   "status": "OPEN"
+  },
+  {
+   "id": "S69-T2956",
+   "tasks": [
+    "T2956"
+   ],
+   "title": "No CFS-native saturation functional constructed.",
+   "obligation": "No CFS-native saturation functional constructed.",
+   "status": "OPEN"
+  }
+ ]
+}
