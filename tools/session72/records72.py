@@ -167,11 +167,21 @@ def titles():
     return out
 
 
+PATH_EXPLICIT = {"T3399": "P7", "T3400": "P7"}   # Session 73 T3476: reduction-residual links are P7 tasks
+
+
+def path_fix(task, title, path):
+    if task in PATH_EXPLICIT: return PATH_EXPLICIT[task]
+    ks = set(re.findall(r"\bP([1-9])\b", title))
+    return "P" + ks.pop() if len(ks) == 1 else path
+
+
 def records(verify=None, focused=None, compile_meta=None, stack=None):
     T = titles(); out = []
     for t, s, sub, path, struct, res, ev in R:
         r = {"task": "T%d" % t, "title": T.get(t, ""), "status": s, "path": path, "struct": struct, "result": res, "evidence": ev}
         if s == "NO_GO": r["sub_label"] = sub
+        r["path"] = path_fix(r["task"], r["title"], r["path"])   # Session 73 T3476 (audit F11): path tag follows the task's path keyword
         if t == 3464 and compile_meta: r["result"] = "One official offline compile: exit %s, %s s." % (compile_meta.get("exit"), compile_meta.get("elapsed_s"))
         if t == 3465 and focused: r["result"] = "Single focused Maven invocation: %s." % focused
         if t == 3466 and verify: r["result"] = "verify_session72.py run once: %s." % verify

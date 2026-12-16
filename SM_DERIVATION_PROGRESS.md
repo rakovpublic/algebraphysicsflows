@@ -1,8 +1,16 @@
 # SM_DERIVATION_PROGRESS
 
-## Session 72 CURRENT — T3301–T3470 on 7706b2e, 2026-12-16
+## Session 73 CURRENT — T3471–T3640 on c563872, 2026-12-16
 
-**Session 72 CURRENT (T3301–T3470) — input `7706b2e` (2026-12-16):** **SM NOT_DERIVED; STRUCT BLOCKED on all nine paths (author and all-extensions); 0/54 N-gates; no three-family claim.** Native witnesses S1–S5, S7, S9 match the comparator (gate repaired: no hardcoded witnesses, missing comparator never good). X14 orbit type UNDERDETERMINED (bounded for c > -6b, both signs); P1 spectral action: lambda > 0 native, mu^2 sign UNDERDETERMINED; native A0 real structure J0 (one doublet + one triplet); no native triplet mass (S11 NO_GO_SCOPED); e7 56 irreducible, triality vector-like, slab index 0 (families NO_GO_SCOPED); Bergman links not a connection; slab spin lift unique (X19 NATIVE_RESOLUTION); exact u*(8) certificate. +13 operations (4147 -> 4160), 144 builders.
+**Session 73 CURRENT (T3471–T3640) — input `c563872` (2026-12-16):** **SM NOT_DERIVED; STRUCT BLOCKED on all nine paths (author and all-extensions); 0/54 N-gates; no three-family claim.** P1 first: face normalisation complete; route (b) gives two tastes (X5 not native); relaxed first order 150 edge one-forms, twist fails; J KO 6 reconciles product KO 2; bridge obstructed (square class -3 vs -1); mu^2 < 0 in the heat-kernel domain (C_Y = 6); X7b no native sign. FALSIFICATION WATCH: PR-MIN, PR-SH-1, PR-P8-3, PR-P9-3 select the orthogonal relation u(4); only PR-SEQ gives g''. D_EJP built (52-dim); no native doublet–triplet splitting; e8 = E8(-24) from the FTS, families (27,3)+(27bar,3bar) vector-like. P7 S1/S2 UNDERDETERMINED vs P8/P9 FALSIFIED. +20 operations (4160 -> 4180), 144 builders.
+
+**Verification:** compile clean, exit 0, 20.3 s; focused Maven PASS, 20 tests, 0 failures, 0 errors, 0 skipped, exit 0, 240 s; P1 stack PASS, exit 0, 414 s; 18 entries OK (11 Session 72 entries REPRODUCED incl. m = 8 certificate 202.5 s; 7 Session 73 entries NEW); total 413.8 s; verify_session73 PASS 11/11 (0.5 s). Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+**Next: T3641 — W-valued Kähler–Dirac operator on P7 (third deferral), then the Yukawa Clebsch–Gordan decomposition and the algebra action on H_F.**
+
+## Session 72 (historical) — T3301–T3470 on 7706b2e, 2026-12-16
+
+**Session 72 (historical) (T3301–T3470) — input `7706b2e` (2026-12-16):** **SM NOT_DERIVED; STRUCT BLOCKED on all nine paths (author and all-extensions); 0/54 N-gates; no three-family claim.** Native witnesses S1–S5, S7, S9 match the comparator (gate repaired: no hardcoded witnesses, missing comparator never good). X14 orbit type UNDERDETERMINED (bounded for c > -6b, both signs); P1 spectral action: lambda > 0 native, mu^2 sign UNDERDETERMINED; native A0 real structure J0 (one doublet + one triplet); no native triplet mass (S11 NO_GO_SCOPED); e7 56 irreducible, triality vector-like, slab index 0 (families NO_GO_SCOPED); Bergman links not a connection; slab spin lift unique (X19 NATIVE_RESOLUTION); exact u*(8) certificate. +13 operations (4147 -> 4160), 144 builders.
 
 **Verification:** compile exit 0, 2.2 s (incremental: classes were up to date from development compiles of the same sources); focused Maven PASS, 13 tests, 0 failures, 0 errors, 0 skipped, exit 0, 49.3 s; P1 stack PASS, exit 0, 172 s; 11 OK, 0 failed/skipped; REPRODUCED 6, NEW 5; verify_session72 PASS 15/15 (23.5 s). Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
 

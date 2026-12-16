@@ -1,58 +1,57 @@
 {
- "session": 72,
+ "session": 73,
  "blockers": [
   {
-   "id": "B72-1",
+   "id": "B73-1",
    "tasks": [
-    "T3327",
-    "T3328",
-    "T3329"
+    "T3594",
+    "T3595",
+    "T3596",
+    "T3517"
    ],
-   "reason": "no native Dirac operator on W + A0 + W*: the EJP spectral action (PR-SH-1) cannot be formed",
-   "next": "construct a finite Dirac operator on the EJP carrier from the Jordan-pair structure"
+   "reason": "W-valued Kaehler-Dirac operator on CDT Whitney cochains not implemented (third deferral)",
+   "next": "T3641: implement it first"
   },
   {
-   "id": "B72-2",
+   "id": "B73-2",
    "tasks": [
-    "T3417",
-    "T3418"
+    "T3543",
+    "T3542"
    ],
-   "reason": "route (b): topological obstruction absent (T3416) but the explicit K-spinor/Clifford face normalisation is not implemented",
-   "next": "implement the face Clifford normalisation and the transport cocycle"
+   "reason": "no native algebra representation on H_F with order zero: inner fluctuations and first order of D_EJP cannot be tested",
+   "next": "construct the algebra action on W + W* + A0"
+  },
+  {
+   "id": "B73-3",
+   "tasks": [
+    "T3571"
+   ],
+   "reason": "QQT / QLT~ need the Yukawa Clebsch-Gordan decomposition (T3574)",
+   "next": "decompose the native Yukawa into g'' monomials"
+  },
+  {
+   "id": "B73-4",
+   "tasks": [
+    "T3505"
+   ],
+   "reason": "no native boundary operator breaking the Kaehler-Dirac grading on the slab",
+   "next": "none native; a wall would be an input"
+  },
+  {
+   "id": "B73-5",
+   "tasks": [
+    "T3507"
+   ],
+   "reason": "Session 66 lambda_1 configuration (N = 450) not reconstructible: closed permanently",
+   "next": "none"
   },
   {
    "id": "B72-3",
    "tasks": [
     "T3306"
    ],
-   "reason": "m = 9 certificate: OutOfMemoryError in Session64Derivation.stacked(9) at -Xmx6g",
-   "next": "sparse/streamed stacked-sphere catalogue"
-  },
-  {
-   "id": "B72-4",
-   "tasks": [
-    "T3404"
-   ],
-   "reason": "CFS spin spaces do not carry the EJP fibre, so g'' cannot be located in the local unitary group",
-   "next": "finite CFS model with S_x = W + A0"
-  },
-  {
-   "id": "B72-5",
-   "tasks": [
-    "T3431"
-   ],
-   "reason": "Session 66 lambda1 configuration (N = 450) never stored; provenance gap permanent",
-   "next": "none (recorded permanently)"
-  },
-  {
-   "id": "B72-6",
-   "tasks": [
-    "T3419",
-    "T3420",
-    "T3434"
-   ],
-   "reason": "mandatory P1 items not executed in Session 72 (budget)",
-   "next": "first tasks of Session 73"
+   "reason": "m = 9 certificate: OutOfMemoryError at -Xmx6g (carried)",
+   "next": "streamed catalogue"
   }
  ]
 }

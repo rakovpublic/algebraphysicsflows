@@ -2491,4 +2491,65 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> ejpStructWitness72(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-struct-witness-72");
     }
+    // ---- Session 73 (T3471-T3640) typed flows
+    public static IAlgebraFlow<RationalMatrix> faceNormalisation73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.face-normalisation-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> routeB73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.route-b-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> kdFirstOrder73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.kd-first-order-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> p1Internal73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-internal-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> p1Mu2Domain73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-mu2-domain-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> p1HyperchargeX7b73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-hypercharge-x7b-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> p1Bridge73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.p1-bridge-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> ejpCohomogeneity73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ejp-cohomogeneity-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> peirceSequence73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.peirce-sequence-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> ejpPairInvariants73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ejp-pair-invariants-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> ejpIdempotentRoute73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ejp-idempotent-route-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> pairFunctionals73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.pair-functionals-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> pairSelectionP773(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.pair-selection-p7-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> pairSelectionP873(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.pair-selection-p8-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> pairSelectionP973(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.pair-selection-p9-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> ejpSpectralAction73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ejp-spectral-action-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> doubletTripletPortal73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.doublet-triplet-portal-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> e8Construction73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.e8-construction-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> typedGraph73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.typed-graph-73");
+    }
+    public static IAlgebraFlow<RationalMatrix> structGate73(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.struct-gate-73");
+    }
 }

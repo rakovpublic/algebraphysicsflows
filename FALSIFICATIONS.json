@@ -1,26 +1,60 @@
 {
- "session": 72,
- "falsifications": [],
+ "session": 73,
+ "preregistration_commit": "642d0f2fedf2f67d6a2ad6b4d35a50bd8a1070df",
+ "falsifications": [
+  {
+   "id": "F73-1",
+   "task": "T3526",
+   "principle": "PR-MIN",
+   "sha256": "d184febcfd78c82afc3b5b25c931d94982e24578a6914c8b671a34f5e25be51c",
+   "verdict": "selects u(5) -> u(4) (removes 9) over g'' (13): ORTHOGONAL relation",
+   "scope": "selector pairs in W under k; SM-selection principle falsified"
+  },
+  {
+   "id": "F73-2",
+   "task": "T3546",
+   "principle": "PR-SH-1",
+   "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+   "verdict": "induced I3 sign: square minimum 0 only at the orthogonal corner",
+   "scope": "fourth-order spectral action of D_EJP"
+  },
+  {
+   "id": "F73-3",
+   "task": "T3522",
+   "principle": "PR-P8-3",
+   "sha256": "1dced517ce6dfd82e98f7caadc73f7e178366dfc4148d5f3ff5c676fc66693d0",
+   "verdict": "sigma8 = +1 selects ORTHOGONAL on chain4, diamond, chain5, 2+2, 2x3 grid; no sign selects colinear",
+   "scope": "P8 BD-weighted tau_B on the tested posets"
+  },
+  {
+   "id": "F73-4",
+   "task": "T3524",
+   "principle": "PR-P9-3",
+   "sha256": "22d3e2d2e8a52f7399b5de04d69e0a800b448c824732d254a9e3760acaa79177",
+   "verdict": "L_B selects ORTHOGONAL (N = 2 min 640/27; continuum min 320/27 only at the orthogonal corner)",
+   "scope": "P9 CFS-type pair Lagrangian"
+  },
+  {
+   "id": "F73-5",
+   "task": "T3533/T3557",
+   "principle": "watch summary",
+   "verdict": "four principles select u(4); only PR-SEQ selects colinear; real-triplet orientation degenerate with the doublet",
+   "scope": "summary"
+  }
+ ],
+ "adverse_native_verdicts": [
+  {
+   "task": "T3547",
+   "note": "single-field induced gamma = 2/27 > 0 selects the rank-2 orbit e1+f, not e1"
+  },
+  {
+   "task": "T3567",
+   "note": "PR-DT-2 anti-splitting: T massless, doublets massive"
+  }
+ ],
  "carried": [
   "F70-1 (T2979)",
   "F69 T2844",
   "F69 T2863"
- ],
- "notes": [
-  {
-   "id": "N72-1",
-   "task": "T3454",
-   "note": "Session 71 gate defects (hardcoded witnesses; a missing comparator counted as good) corrected; no Session 71 outcome changes (all BLOCKED before and after)."
-  },
-  {
-   "id": "N72-2",
-   "task": "T3305",
-   "note": "Session 71 stack manifest keyed by op only (cache hits impossible) corrected to (op, input); combinedCarrier63 input fixed."
-  },
-  {
-   "id": "N72-3",
-   "task": "T3341/T3394",
-   "note": "No principle selected an orbit type and no route produced three chiral copies: nothing to falsify."
-  }
  ]
 }

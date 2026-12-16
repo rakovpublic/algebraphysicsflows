@@ -157,14 +157,16 @@ public final class Session72P1 {
      * Cache key = (op, input) in both the lookup and the reloaded manifest (Session 71 reloaded the manifest keyed by op name only, so a cache hit was impossible).
      * With --fresh every entry is recomputed; with a reference manifest each result hash is compared (REPRODUCED / MISMATCH / NEW). Per-entry timeout = remaining budget.
      */
-    public static void main(String[] args) throws Exception {
-        if (args.length < 2) { System.err.println("usage: Session72P1 <cache-dir> <budget-seconds> [reference-manifest] [--fresh]"); System.exit(2); }
+    public static void main(String[] args) throws Exception { runStack(args, stack(), "Session72P1"); }
+    /** Shared budgeted runner (Session 73 reuses it with its own stack, T3479). */
+    static void runStack(String[] args, List<Session71P1.Entry> entries, String usage) throws Exception {
+        if (args.length < 2) { System.err.println("usage: " + usage + " <cache-dir> <budget-seconds> [reference-manifest] [--fresh]"); System.exit(2); }
         Path dir = Paths.get(args[0]); Files.createDirectories(dir); long budget = Long.parseLong(args[1]); boolean fresh = Arrays.asList(args).contains("--fresh");
         Map<String, String> ref = new LinkedHashMap<>(); for (int i = 2; i < args.length; i++) if (!args[i].startsWith("--")) ref = readManifest(Paths.get(args[i]));
         Path mf = dir.resolve("manifest.tsv"); Map<String, String> manifest = fresh ? new LinkedHashMap<>() : readManifest(mf);
         long start = System.nanoTime(); List<String> report = new ArrayList<>(); report.add("# op\tinput\tsha256\trows\tcolumns\tseconds\tpeak_used_MB\tstatus\treference");
         int failed = 0;
-        for (Session71P1.Entry e : stack()) {
+        for (Session71P1.Entry e : entries) {
             String k = key(e); String file = e.name + "__" + Arrays.toString(e.in).replaceAll("[\\[\\] ]", "").replace('/', '_').replace(',', '_') + ".tsv"; Path f = dir.resolve(file);
             String refH = ref.get(k);
             if (!fresh && Files.exists(f) && manifest.containsKey(k)) { String h = Session71P1.sha256(new String(Files.readAllBytes(f), StandardCharsets.UTF_8));
@@ -184,7 +186,7 @@ public final class Session72P1 {
             if (timedOut) break; // the worker thread cannot be stopped safely; remaining entries are reported as skipped
         }
         Set<String> seen = new HashSet<>(); for (String r : report) if (!r.startsWith("#")) { String[] p = r.split("\t"); seen.add(p[0] + "\t" + p[1]); }
-        for (Session71P1.Entry e : stack()) if (!seen.contains(key(e))) { report.add(key(e) + "\t-\t-\t-\t-\t-\tSKIPPED_AFTER_TIMEOUT\t" + (ref.containsKey(key(e)) ? "NOT_RUN" : "NEW")); failed++; }
+        for (Session71P1.Entry e : entries) if (!seen.contains(key(e))) { report.add(key(e) + "\t-\t-\t-\t-\t-\tSKIPPED_AFTER_TIMEOUT\t" + (ref.containsKey(key(e)) ? "NOT_RUN" : "NEW")); failed++; }
         List<String> ml = new ArrayList<>(); ml.add("# op\tinput\tsha256"); for (Map.Entry<String, String> me : manifest.entrySet()) ml.add(me.getKey() + "\t" + me.getValue());
         Files.write(mf, ml, StandardCharsets.UTF_8); Files.write(dir.resolve("profile.tsv"), report, StandardCharsets.UTF_8);
         System.out.println("total seconds " + String.format(Locale.ROOT, "%.1f", (System.nanoTime() - start) / 1e9) + " failed_or_skipped " + failed);

@@ -1,0 +1,294 @@
+{
+ "session": 73,
+ "date": "2026-12-16",
+ "basis": "c563872f3b6e665e1a842e2b444d01f11f4251b6",
+ "budget": "one clean compile, one focused Maven < 10 min, one P1 stack <= 30 min, one verifier",
+ "official_compile": {
+  "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+  "started_utc": "2026-12-16T17:38:57Z",
+  "exit": "0",
+  "elapsed_s": "20.3",
+  "jdk": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "head": "642d0f2fedf2f67d6a2ad6b4d35a50bd8a1070df (+ staged/working Session 73 sources)",
+  "note": "clean (target/ removed by the clean phase); no source edited afterwards",
+  "log": "docs/audit/evidence/session73/compile_official.log.txt (empty: -q)"
+ },
+ "focused_maven": {
+  "started_utc": "2026-12-16T17:39:22Z",
+  "command": "timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false",
+  "exit": "0",
+  "elapsed_s": "240",
+  "result": "20 tests, 0 failures, 0 errors, 0 skipped (Session73CriticalDerivationTest 7 / 60.97 s, Session72CriticalDerivationTest 6 / 150.4 s, Session71CriticalDerivationTest 6 / 24.01 s, ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest 1 / 0.09 s)",
+  "excluded": "AlbertJordanPairExactTest NOT_RUN_RESOURCE_LIMIT; full suites NOT_RUN_RESOURCE_LIMIT",
+  "sources_edited_between_compile_and_run": "none",
+  "note": "Session72CriticalDerivationTest took 150.4 s here vs 21.7 s in the Session 72 run (same test source; not investigated)",
+  "log": "docs/audit/evidence/session73/focused_maven.log.txt"
+ },
+ "p1_stack_tool_run": {
+  "command": "sh tools/session73/run_p1_stack.sh <log4j-api-2.17.1.jar:log4j-core-2.17.1.jar>",
+  "started_utc": "2026-12-16T17:28:34Z",
+  "exit": "0",
+  "elapsed_s": "414",
+  "entries": "18 entries OK (11 Session 72 entries REPRODUCED incl. m = 8 certificate 202.5 s; 7 Session 73 entries NEW); total 413.8 s",
+  "budget_s": "1800",
+  "log": "docs/audit/evidence/session73/p1_stack.log.txt",
+  "note": "first launch at 17:27:13Z exited 127 before Java started (/usr/bin/time not installed); relaunched without it at 17:28:34Z",
+  "profile": [
+   {
+    "op": "spinTransport63",
+    "input": "[3/4]",
+    "seconds": "0.93",
+    "peak_used_MB": "190",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "combinedCarrier63",
+    "input": "[5, 3/4]",
+    "seconds": "10.03",
+    "peak_used_MB": "825",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "speciesPolarisation67",
+    "input": "[3/4]",
+    "seconds": "9.30",
+    "peak_used_MB": "1164",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "productTriple67",
+    "input": "[5, 3/4, 3, 1]",
+    "seconds": "71.44",
+    "peak_used_MB": "1804",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "majoranaProduct67",
+    "input": "[5, 3/4, 1]",
+    "seconds": "14.06",
+    "peak_used_MB": "1813",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "localGauge68",
+    "input": "[1, 4]",
+    "seconds": "0.42",
+    "peak_used_MB": "1601",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "familyCommutant68",
+    "input": "[5, 3/4, 0]",
+    "seconds": "6.00",
+    "peak_used_MB": "1821",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "mtwoCertificate71",
+    "input": "[6, 11/10]",
+    "seconds": "1.14",
+    "peak_used_MB": "1825",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "mtwoCertificate71",
+    "input": "[7, 11/10]",
+    "seconds": "6.77",
+    "peak_used_MB": "1632",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "spinTopology72",
+    "input": "[0]",
+    "seconds": "0.01",
+    "peak_used_MB": "1638",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "mtwoCertificate72",
+    "input": "[8, 11/10]",
+    "seconds": "202.54",
+    "peak_used_MB": "2000",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "faceNormalisation73",
+    "input": "[3/4]",
+    "seconds": "0.98",
+    "peak_used_MB": "2058",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "routeB73",
+    "input": "[3/4]",
+    "seconds": "13.73",
+    "peak_used_MB": "2355",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "kdFirstOrder73",
+    "input": "[3, 1]",
+    "seconds": "0.01",
+    "peak_used_MB": "1984",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "p1Internal73",
+    "input": "[5, 3/4]",
+    "seconds": "1.71",
+    "peak_used_MB": "2302",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "p1Mu2Domain73",
+    "input": "[5, 3/4]",
+    "seconds": "0.47",
+    "peak_used_MB": "2258",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "p1Bridge73",
+    "input": "[5, 3/4]",
+    "seconds": "59.09",
+    "peak_used_MB": "2291",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "p1HyperchargeX7b73",
+    "input": "[5, 3/4]",
+    "seconds": "14.54",
+    "peak_used_MB": "2389",
+    "status": "OK",
+    "reference": "NEW"
+   }
+  ]
+ },
+ "typed_graph_export": {
+  "command": "java -cp groupimp/target/classes:<log4j> mathematics.topology.Session73TypedGraph docs/audit/TASK3471_PLUS_TYPED_GRAPH.json",
+  "exit": "0",
+  "elapsed_s": "4",
+  "result": "nodes=691 edges=1200 violations=0"
+ },
+ "verifier": {
+  "command": "python3 tools/session73/verify_session73.py (tree = staged index)",
+  "result": "PASS 11/11 (0.5 s)",
+  "checks": [
+   {
+    "name": "0 pax_global_header absent from the checked tree (STAGED) and the working tree, ignored; pre-commit hook present and installed",
+    "pass": true
+   },
+   {
+    "name": "1 evidence bundle: compile / focused / stack logs inlined, pre-registration files, isolation grep, restored Session 71 (15) + 72 (27) evidence; listed file hashes match",
+    "pass": true
+   },
+   {
+    "name": "2 comparator isolation: only Session71StructGate.java names the comparator (verifiers exempt); no Session 73 main source contains a comparator witness literal",
+    "pass": true
+   },
+   {
+    "name": "3 pre-registration: 12 ledger hashes match their files; commit 642d0f2f touches only principle files + ledger, is an ancestor of HEAD; principle files unchanged in the checked tree; every selection record carries the ledger hash and the prereg commit",
+    "pass": true
+   },
+   {
+    "name": "4 task records: T3471..T3640 exactly once, closed enum, NO_GO sub-labels, STRUCT tags, path tag = path keyword (Session 73 and repaired Session 72); SM NOT_DERIVED; gates 0/54",
+    "pass": true
+   },
+   {
+    "name": "5 independent u(5) pair model: Peirce dims, stabilisers 12/16/11/7, mixed 7, PR-MIN 9 vs 13, triangle-free label graph",
+    "pass": true
+   },
+   {
+    "name": "6 sign / arithmetic checks: r range, mu^2 thresholds, Fourier + q-line, portal tie, moment portal, e8 arithmetic",
+    "pass": true
+   },
+   {
+    "name": "7 typed graph v8 (691 nodes / 1200 edges / 0 violations, 102 Session 73 nodes): independent re-propagation reproduces every node status; recomputed STRUCT table (tier STRUCT73) equals the Java table on all nine paths; X20.*/X21.* NONE; X1a/X3/X4 unchanged; all paths BLOCKED (author); P8/P9 S1 FALSIFIED-blocked, P7 not",
+    "pass": true
+   },
+   {
+    "name": "8 gate mutation tests: tampered P7 S1 witness -> comparator code 2, S1 blocks; empty comparator -> no path DERIVED",
+    "pass": true
+   },
+   {
+    "name": "9 P1 stack: 18 entries OK, cache hashes match the manifest, the 11 Session 72 entries REPRODUCED, 7 new Session 73 entries",
+    "pass": true
+   },
+   {
+    "name": "10 catalogue: twenty CCDRFinitePath.*-73 operations in concrete-catalog.tsv, identical to the registration class; every ledger operation registered",
+    "pass": true
+   }
+  ]
+ },
+ "development_attempts": [
+  {
+   "what": "baseline: clean compile, verify_session72, focused S72/S71/catalogue",
+   "result": "see baseline"
+  },
+  {
+   "what": "dev javac compiles and reflection runs of the *-73 ops (/tmp scratch runner)",
+   "result": "values used in the test; spectral-action rows and DT verdict logic corrected before the test was fixed"
+  },
+  {
+   "what": "dev JUnit run of Session73CriticalDerivationTest",
+   "result": "7/7 OK, 75.8 s"
+  },
+  {
+   "what": "first P1 stack launch",
+   "result": "exit 127 before Java (/usr/bin/time not installed); relaunched once"
+  },
+  {
+   "what": "development run of verify_session73 (before the official run)",
+   "result": "7/11: FAIL 0 (tools/hooks/pre-commit had mode 644 in the input tree; restored to 755), FAIL 2 (the writer names the comparator as its isolation-grep pattern; verifier now allows exactly that and nothing else), FAIL 5/6 (verifier expected a 'PASS' line; the checks print JSON with ok = true; criterion fixed, no check logic changed)"
+  }
+ ],
+ "preregistration_disclosure": "Principles were registered in commit 642d0f2f after the Block B star tasks and before Block C-E evaluation; the Block C-E operations were written after commit 1; no principle file changed afterwards (ledger hashes).",
+ "catalogue": {
+  "operations": 4180,
+  "builders": 144,
+  "new_operations": [
+   "CCDRFinitePath.doublet-triplet-portal-73",
+   "CCDRFinitePath.e8-construction-73",
+   "CCDRFinitePath.ejp-cohomogeneity-73",
+   "CCDRFinitePath.ejp-idempotent-route-73",
+   "CCDRFinitePath.ejp-pair-invariants-73",
+   "CCDRFinitePath.ejp-spectral-action-73",
+   "CCDRFinitePath.face-normalisation-73",
+   "CCDRFinitePath.kd-first-order-73",
+   "CCDRFinitePath.p1-bridge-73",
+   "CCDRFinitePath.p1-hypercharge-x7b-73",
+   "CCDRFinitePath.p1-internal-73",
+   "CCDRFinitePath.p1-mu2-domain-73",
+   "CCDRFinitePath.pair-functionals-73",
+   "CCDRFinitePath.pair-selection-p7-73",
+   "CCDRFinitePath.pair-selection-p8-73",
+   "CCDRFinitePath.pair-selection-p9-73",
+   "CCDRFinitePath.peirce-sequence-73",
+   "CCDRFinitePath.route-b-73",
+   "CCDRFinitePath.struct-gate-73",
+   "CCDRFinitePath.typed-graph-73"
+  ],
+  "sync_native_catalog": "4180 operations and 144 algebra builders",
+  "coverage": "tools/coverage.py --check rc 0"
+ },
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session",
+ "pax_global_header": "untracked, ignored, absent; tools/hooks/pre-commit installed"
+}

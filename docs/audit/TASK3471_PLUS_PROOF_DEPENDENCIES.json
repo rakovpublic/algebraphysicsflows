@@ -1,0 +1,1389 @@
+{
+ "session": 73,
+ "basis": "c563872f3b6e665e1a842e2b444d01f11f4251b6",
+ "struct73": {
+  "P1.STRUCT73.S1": {
+   "all_of": [
+    "P1.L2.colour",
+    "P1.L2.weak",
+    "P1.L3.hypercharge_ray"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P1.STRUCT73.S1",
+    "P1.L3.hypercharge_ray",
+    "P1.L3.ray_under_sigma",
+    "P1.L3.hypercharge_plane",
+    "P1.L2.internal_carrier",
+    "P1.L4.majorana_block",
+    "X.X7a",
+    "X.X7b",
+    "P1.L2.weak",
+    "P1.L2.colour"
+   ],
+   "blockers_author": [
+    "P1.L3.hypercharge_ray_native"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P1.STRUCT73.S2": {
+   "all_of": [
+    "P1.L2.gauge_group_global"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P1.STRUCT73.S2",
+    "P1.L2.gauge_group_global",
+    "P1.L3.hypercharge_ray",
+    "P1.L3.ray_under_sigma",
+    "P1.L3.hypercharge_plane",
+    "P1.L2.internal_carrier",
+    "P1.L4.majorana_block",
+    "X.X7a",
+    "X.X7b",
+    "P1.L2.weak",
+    "P1.L2.colour"
+   ],
+   "blockers_author": [
+    "P1.L3.hypercharge_ray_native"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P1.STRUCT73.S3": {
+   "all_of": [
+    "P1.L3.chiral_rep"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P1.STRUCT73.S3",
+    "P1.L3.chiral_rep",
+    "P1.L3.hypercharge_ray",
+    "P1.L3.ray_under_sigma",
+    "P1.L3.hypercharge_plane",
+    "P1.L2.internal_carrier",
+    "P1.L4.majorana_block",
+    "X.X7a",
+    "X.X7b",
+    "P1.L2.weak",
+    "P1.L2.colour",
+    "P1.L2.product_triple",
+    "X.X6",
+    "P1.L2.first_order_internal",
+    "P1.L2.product_ko",
+    "P1.L2.product_grading",
+    "P1.L1.kd_tastes",
+    "P1.L0.ensemble_stacked",
+    "P1.L1.single_species",
+    "X.X5",
+    "P1.L1.species_polarisation",
+    "P1.L1.doubled_carrier"
+   ],
+   "blockers_author": [
+    "P1.L1.taste_reduction_native",
+    "P1.L2.kd_real_structure",
+    "P1.L3.hypercharge_ray_native"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P1.STRUCT73.S4": {
+   "all_of": [
+    "P1.L3.hypercharge_ray"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P1.STRUCT73.S4",
+    "P1.L3.hypercharge_ray",
+    "P1.L3.ray_under_sigma",
+    "P1.L3.hypercharge_plane",
+    "P1.L2.internal_carrier",
+    "P1.L4.majorana_block",
+    "X.X7a",
+    "X.X7b"
+   ],
+   "blockers_author": [
+    "P1.L3.hypercharge_ray_native"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P1.STRUCT73.S5": {
+   "all_of": [
+    "P1.L3.anomaly_free"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P1.STRUCT73.S5",
+    "P1.L3.anomaly_free",
+    "P1.L3.chiral_rep",
+    "P1.L3.hypercharge_ray",
+    "P1.L3.ray_under_sigma",
+    "P1.L3.hypercharge_plane",
+    "P1.L2.internal_carrier",
+    "P1.L4.majorana_block",
+    "X.X7a",
+    "X.X7b",
+    "P1.L2.weak",
+    "P1.L2.colour",
+    "P1.L2.product_triple",
+    "X.X6",
+    "P1.L2.first_order_internal",
+    "P1.L2.product_ko",
+    "P1.L2.product_grading",
+    "P1.L1.kd_tastes",
+    "P1.L0.ensemble_stacked",
+    "P1.L1.single_species",
+    "X.X5",
+    "P1.L1.species_polarisation",
+    "P1.L1.doubled_carrier"
+   ],
+   "blockers_author": [
+    "P1.L1.taste_reduction_native",
+    "P1.L2.kd_real_structure",
+    "P1.L3.hypercharge_ray_native"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P1.STRUCT73.S6": {
+   "all_of": [
+    "P1.L5.families72",
+    "P1.L3.chiral_rep"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P1.STRUCT73.S6",
+    "P1.L3.chiral_rep",
+    "P1.L3.hypercharge_ray",
+    "P1.L3.ray_under_sigma",
+    "P1.L3.hypercharge_plane",
+    "P1.L2.internal_carrier",
+    "P1.L4.majorana_block",
+    "X.X7a",
+    "X.X7b",
+    "P1.L2.weak",
+    "P1.L2.colour",
+    "P1.L2.product_triple",
+    "X.X6",
+    "P1.L2.first_order_internal",
+    "P1.L2.product_ko",
+    "P1.L2.product_grading",
+    "P1.L1.kd_tastes",
+    "P1.L0.ensemble_stacked",
+    "P1.L1.single_species",
+    "X.X5",
+    "P1.L1.species_polarisation",
+    "P1.L1.doubled_carrier",
+    "P1.L5.families72",
+    "X.X16.P1"
+   ],
+   "blockers_author": [
+    "P1.L1.taste_reduction_native",
+    "P1.L2.kd_real_structure",
+    "P1.L3.hypercharge_ray_native",
+    "P1.L5.family_index_native"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P1.STRUCT73.S7": {
+   "all_of": [
+    "P1.L4.one_higgs_doublet_selected"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P1.STRUCT73.S7",
+    "P1.L4.one_higgs_doublet_selected",
+    "X.H1",
+    "P1.L4.higgs_fluctuations",
+    "P1.L2.internal_carrier"
+   ],
+   "blockers_author": [
+    "P1.L4.one_higgs_doublet"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P1.STRUCT73.S8": {
+   "all_of": [
+    "P1.L6.yukawa"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P1.STRUCT73.S8",
+    "P1.L6.yukawa",
+    "P1.L6.yukawa_nonuniversal_selected",
+    "X.Y1",
+    "P1.L4.one_higgs_doublet_selected",
+    "X.H1",
+    "P1.L4.higgs_fluctuations",
+    "P1.L2.internal_carrier",
+    "P1.L6.yukawa_operator",
+    "P1.L2.product_triple",
+    "X.X6",
+    "P1.L2.first_order_internal",
+    "P1.L2.product_ko",
+    "P1.L2.product_grading",
+    "P1.L1.kd_tastes",
+    "P1.L0.ensemble_stacked"
+   ],
+   "blockers_author": [
+    "P1.L2.kd_real_structure",
+    "P1.L4.one_higgs_doublet",
+    "P1.L6.yukawa_nonuniversal"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P1.STRUCT73.S9": {
+   "all_of": [
+    "P1.L4.ewsb",
+    "P1.L4.vacuum73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED",
+   "cone_all_extensions": [],
+   "blockers_author": [
+    "P1.L4.ewsb"
+   ],
+   "blockers_all_extensions": [
+    "P1.L4.ewsb"
+   ]
+  },
+  "P1.STRUCT73.S10": {
+   "all_of": [
+    "P1.L3.local_gauge72"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P1.STRUCT73.S10",
+    "P1.L3.local_gauge72",
+    "X.X17",
+    "P1.L3.link_gauge_fields",
+    "P1.L1.kd_tastes",
+    "P1.L0.ensemble_stacked"
+   ],
+   "blockers_author": [
+    "P1.L3.local_gauge_fields"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P1.STRUCT73.S11": {
+   "all_of": [
+    "P1.L4.exotics71"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED",
+   "cone_all_extensions": [],
+   "blockers_author": [
+    "P1.L4.exotics71"
+   ],
+   "blockers_all_extensions": [
+    "P1.L4.exotics71"
+   ]
+  },
+  "P7.STRUCT73.S1": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.selection_chain71",
+    "SHARED.roots71",
+    "P7.L4.pair_selection73",
+    "P7.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S1",
+    "P7.L1.selector_carrier73",
+    "X.X20.P7",
+    "P7.L4.pair_selection73",
+    "X.X21.P7",
+    "SHARED.roots71",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P7",
+    "P7.L2.selector71",
+    "X.X10.P7",
+    "P7.L2.frame_orbit71",
+    "P7.L0.action",
+    "P7.L0.carrier",
+    "P7.L1.transport"
+   ],
+   "blockers_author": [
+    "P7.L1.bosonic_carrier73",
+    "P7.L2.tripotent_native71",
+    "P7.L4.relation73",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S2": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.global_form",
+    "P7.L4.pair_selection73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S2",
+    "P7.L4.pair_selection73",
+    "X.X21.P7",
+    "SHARED.global_form",
+    "SHARED.z6_native",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P7",
+    "P7.L2.selector71",
+    "X.X10.P7",
+    "P7.L2.frame_orbit71",
+    "P7.L0.action",
+    "P7.L0.carrier",
+    "P7.L1.transport"
+   ],
+   "blockers_author": [
+    "P7.L2.tripotent_native71",
+    "P7.L4.relation73",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S3": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.selection_chain71",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S3",
+    "SHARED.chirality",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P7",
+    "P7.L2.selector71",
+    "X.X10.P7",
+    "P7.L2.frame_orbit71",
+    "P7.L0.action",
+    "P7.L0.carrier",
+    "P7.L1.transport"
+   ],
+   "blockers_author": [
+    "P7.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S4": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.charges71"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S4",
+    "SHARED.charges71",
+    "SHARED.stab_lattice71",
+    "SHARED.z6_native",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "MAP.SHARED->P7",
+    "P7.L2.selector71",
+    "X.X10.P7",
+    "P7.L2.frame_orbit71",
+    "P7.L0.action",
+    "P7.L0.carrier",
+    "P7.L1.transport"
+   ],
+   "blockers_author": [
+    "P7.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S5": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.selection_chain71",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S5",
+    "SHARED.anomaly_free",
+    "SHARED.chirality",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P7",
+    "P7.L2.selector71",
+    "X.X10.P7",
+    "P7.L2.frame_orbit71",
+    "P7.L0.action",
+    "P7.L0.carrier",
+    "P7.L1.transport"
+   ],
+   "blockers_author": [
+    "P7.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S6": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L5.families73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S6",
+    "P7.L5.families73",
+    "P7.L5.families72",
+    "X.X16.P7",
+    "MAP.SHARED->P7",
+    "P7.L2.selector71",
+    "X.X10.P7",
+    "P7.L2.frame_orbit71",
+    "P7.L0.action",
+    "P7.L0.carrier",
+    "P7.L1.transport"
+   ],
+   "blockers_author": [
+    "P7.L2.tripotent_native71",
+    "SHARED.e8_families73"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S7": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.selection_chain71",
+    "SHARED.peirce0_higgs",
+    "SHARED.real_structure72",
+    "SHARED.colour_singlet71",
+    "P7.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S7",
+    "P7.L1.selector_carrier73",
+    "X.X20.P7",
+    "SHARED.colour_singlet71",
+    "SHARED.real_structure72",
+    "SHARED.peirce0_higgs",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P7",
+    "P7.L2.selector71",
+    "X.X10.P7",
+    "P7.L2.frame_orbit71",
+    "P7.L0.action",
+    "P7.L0.carrier",
+    "P7.L1.transport"
+   ],
+   "blockers_author": [
+    "P7.L1.bosonic_carrier73",
+    "P7.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S8": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.selection_chain71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.bl71"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S8",
+    "SHARED.bl71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.yukawa_so10",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P7",
+    "P7.L2.selector71",
+    "X.X10.P7",
+    "P7.L2.frame_orbit71",
+    "P7.L0.action",
+    "P7.L0.carrier",
+    "P7.L1.transport"
+   ],
+   "blockers_author": [
+    "P7.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S9": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.selection_chain71",
+    "SHARED.higgs_orbit71",
+    "P7.L4.vacuum72",
+    "P7.L4.orientation73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S9",
+    "P7.L4.orientation73",
+    "X.X18.P7",
+    "P7.L4.vacuum72",
+    "SHARED.higgs_orbit71",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P7",
+    "P7.L2.selector71",
+    "X.X10.P7",
+    "P7.L2.frame_orbit71",
+    "P7.L0.action",
+    "P7.L0.carrier",
+    "P7.L1.transport"
+   ],
+   "blockers_author": [
+    "P7.L2.tripotent_native71",
+    "SHARED.ewsb_vacuum71",
+    "SHARED.selection_types71",
+    "SHARED.sh_orientation73"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S10": {
+   "all_of": [
+    "P7.L1.local_gauge72"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P7.STRUCT73.S10",
+    "P7.L1.local_gauge72",
+    "X.X17"
+   ],
+   "blockers_author": [
+    "P7.L1.vertex_connection71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P7.STRUCT73.S11": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.exotics71",
+    "SHARED.goldstone71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71",
+    "P7.L4.triplet_fate73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED",
+   "cone_all_extensions": [],
+   "blockers_author": [
+    "P7.L2.tripotent_native71",
+    "SHARED.dt_moment73",
+    "SHARED.exotics71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71"
+   ],
+   "blockers_all_extensions": [
+    "SHARED.exotics71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71"
+   ]
+  },
+  "P8.STRUCT73.S1": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.roots71",
+    "P8.L4.pair_selection73",
+    "P8.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S1",
+    "P8.L1.selector_carrier73",
+    "X.X20.P8",
+    "P8.L4.pair_selection73",
+    "X.X21.P8",
+    "SHARED.roots71",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P8",
+    "P8.L2.selector71",
+    "X.X10.P8",
+    "P8.L0.action",
+    "P8.L0.carrier",
+    "P8.L1.transport"
+   ],
+   "blockers_author": [
+    "P8.L1.bosonic_carrier73",
+    "P8.L2.bd_orbits71",
+    "P8.L4.relation73",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S2": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.global_form",
+    "P8.L4.pair_selection73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S2",
+    "P8.L4.pair_selection73",
+    "X.X21.P8",
+    "SHARED.global_form",
+    "SHARED.z6_native",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P8",
+    "P8.L2.selector71",
+    "X.X10.P8",
+    "P8.L0.action",
+    "P8.L0.carrier",
+    "P8.L1.transport"
+   ],
+   "blockers_author": [
+    "P8.L2.bd_orbits71",
+    "P8.L4.relation73",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S3": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S3",
+    "SHARED.chirality",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P8",
+    "P8.L2.selector71",
+    "X.X10.P8",
+    "P8.L0.action",
+    "P8.L0.carrier",
+    "P8.L1.transport"
+   ],
+   "blockers_author": [
+    "P8.L2.bd_orbits71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S4": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.charges71"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S4",
+    "SHARED.charges71",
+    "SHARED.stab_lattice71",
+    "SHARED.z6_native",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "MAP.SHARED->P8",
+    "P8.L2.selector71",
+    "X.X10.P8",
+    "P8.L0.action",
+    "P8.L0.carrier",
+    "P8.L1.transport"
+   ],
+   "blockers_author": [
+    "P8.L2.bd_orbits71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S5": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S5",
+    "SHARED.anomaly_free",
+    "SHARED.chirality",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P8",
+    "P8.L2.selector71",
+    "X.X10.P8",
+    "P8.L0.action",
+    "P8.L0.carrier",
+    "P8.L1.transport"
+   ],
+   "blockers_author": [
+    "P8.L2.bd_orbits71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S6": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "P8.L5.families73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S6",
+    "P8.L5.families73",
+    "P8.L5.families72",
+    "X.X16.P8",
+    "MAP.SHARED->P8",
+    "P8.L2.selector71",
+    "X.X10.P8",
+    "P8.L0.action",
+    "P8.L0.carrier",
+    "P8.L1.transport"
+   ],
+   "blockers_author": [
+    "P8.L2.bd_orbits71",
+    "SHARED.e8_families73"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S7": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.peirce0_higgs",
+    "SHARED.real_structure72",
+    "SHARED.colour_singlet71",
+    "P8.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S7",
+    "P8.L1.selector_carrier73",
+    "X.X20.P8",
+    "SHARED.colour_singlet71",
+    "SHARED.real_structure72",
+    "SHARED.peirce0_higgs",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P8",
+    "P8.L2.selector71",
+    "X.X10.P8",
+    "P8.L0.action",
+    "P8.L0.carrier",
+    "P8.L1.transport"
+   ],
+   "blockers_author": [
+    "P8.L1.bosonic_carrier73",
+    "P8.L2.bd_orbits71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S8": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.bl71"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S8",
+    "SHARED.bl71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.yukawa_so10",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P8",
+    "P8.L2.selector71",
+    "X.X10.P8",
+    "P8.L0.action",
+    "P8.L0.carrier",
+    "P8.L1.transport"
+   ],
+   "blockers_author": [
+    "P8.L2.bd_orbits71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S9": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.higgs_orbit71",
+    "P8.L4.vacuum72",
+    "P8.L4.orientation73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S9",
+    "P8.L4.orientation73",
+    "X.X18.P8",
+    "P8.L4.vacuum72",
+    "SHARED.higgs_orbit71",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P8",
+    "P8.L2.selector71",
+    "X.X10.P8",
+    "P8.L0.action",
+    "P8.L0.carrier",
+    "P8.L1.transport"
+   ],
+   "blockers_author": [
+    "P8.L2.bd_orbits71",
+    "SHARED.ewsb_vacuum71",
+    "SHARED.selection_types71",
+    "SHARED.sh_orientation73"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S10": {
+   "all_of": [
+    "P8.L1.local_gauge72"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P8.STRUCT73.S10",
+    "P8.L1.local_gauge72",
+    "X.X17"
+   ],
+   "blockers_author": [
+    "P8.L1.vertex_connection71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P8.STRUCT73.S11": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.exotics71",
+    "SHARED.goldstone71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71",
+    "P8.L4.triplet_fate73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED",
+   "cone_all_extensions": [],
+   "blockers_author": [
+    "P8.L2.bd_orbits71",
+    "SHARED.dt_moment73",
+    "SHARED.exotics71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71"
+   ],
+   "blockers_all_extensions": [
+    "SHARED.exotics71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71"
+   ]
+  },
+  "P9.STRUCT73.S1": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.roots71",
+    "P9.L4.pair_selection73",
+    "P9.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S1",
+    "P9.L1.selector_carrier73",
+    "X.X20.P9",
+    "P9.L4.pair_selection73",
+    "X.X21.P9",
+    "SHARED.roots71",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P9",
+    "P9.L2.selector71",
+    "X.X10.P9",
+    "P9.L0.embedding71",
+    "SHARED.colour_g2_71",
+    "P9.L1.f4_isotropy71",
+    "P9.L0.action",
+    "P9.L0.carrier",
+    "P9.L1.transport"
+   ],
+   "blockers_author": [
+    "P9.L1.bosonic_carrier73",
+    "P9.L2.tripotent_native71",
+    "P9.L4.relation73",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S2": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.global_form",
+    "P9.L4.pair_selection73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S2",
+    "P9.L4.pair_selection73",
+    "X.X21.P9",
+    "SHARED.global_form",
+    "SHARED.z6_native",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P9",
+    "P9.L2.selector71",
+    "X.X10.P9",
+    "P9.L0.embedding71",
+    "SHARED.colour_g2_71",
+    "P9.L1.f4_isotropy71",
+    "P9.L0.action",
+    "P9.L0.carrier",
+    "P9.L1.transport"
+   ],
+   "blockers_author": [
+    "P9.L2.tripotent_native71",
+    "P9.L4.relation73",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S3": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S3",
+    "SHARED.chirality",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P9",
+    "P9.L2.selector71",
+    "X.X10.P9",
+    "P9.L0.embedding71",
+    "SHARED.colour_g2_71",
+    "P9.L1.f4_isotropy71",
+    "P9.L0.action",
+    "P9.L0.carrier",
+    "P9.L1.transport"
+   ],
+   "blockers_author": [
+    "P9.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S4": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.charges71"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S4",
+    "SHARED.charges71",
+    "SHARED.stab_lattice71",
+    "SHARED.z6_native",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "MAP.SHARED->P9",
+    "P9.L2.selector71",
+    "X.X10.P9",
+    "P9.L0.embedding71",
+    "SHARED.colour_g2_71",
+    "P9.L1.f4_isotropy71",
+    "P9.L0.action",
+    "P9.L0.carrier",
+    "P9.L1.transport"
+   ],
+   "blockers_author": [
+    "P9.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S5": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S5",
+    "SHARED.anomaly_free",
+    "SHARED.chirality",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P9",
+    "P9.L2.selector71",
+    "X.X10.P9",
+    "P9.L0.embedding71",
+    "SHARED.colour_g2_71",
+    "P9.L1.f4_isotropy71",
+    "P9.L0.action",
+    "P9.L0.carrier",
+    "P9.L1.transport"
+   ],
+   "blockers_author": [
+    "P9.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S6": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "P9.L5.families73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S6",
+    "P9.L5.families73",
+    "P9.L5.families72",
+    "X.X16.P9",
+    "MAP.SHARED->P9",
+    "P9.L2.selector71",
+    "X.X10.P9",
+    "P9.L0.embedding71",
+    "SHARED.colour_g2_71",
+    "P9.L1.f4_isotropy71",
+    "P9.L0.action",
+    "P9.L0.carrier",
+    "P9.L1.transport"
+   ],
+   "blockers_author": [
+    "P9.L2.tripotent_native71",
+    "SHARED.e8_families73"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S7": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.peirce0_higgs",
+    "SHARED.real_structure72",
+    "SHARED.colour_singlet71",
+    "P9.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S7",
+    "P9.L1.selector_carrier73",
+    "X.X20.P9",
+    "SHARED.colour_singlet71",
+    "SHARED.real_structure72",
+    "SHARED.peirce0_higgs",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P9",
+    "P9.L2.selector71",
+    "X.X10.P9",
+    "P9.L0.embedding71",
+    "SHARED.colour_g2_71",
+    "P9.L1.f4_isotropy71",
+    "P9.L0.action",
+    "P9.L0.carrier",
+    "P9.L1.transport"
+   ],
+   "blockers_author": [
+    "P9.L1.bosonic_carrier73",
+    "P9.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S8": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.bl71"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S8",
+    "SHARED.bl71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.yukawa_so10",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P9",
+    "P9.L2.selector71",
+    "X.X10.P9",
+    "P9.L0.embedding71",
+    "SHARED.colour_g2_71",
+    "P9.L1.f4_isotropy71",
+    "P9.L0.action",
+    "P9.L0.carrier",
+    "P9.L1.transport"
+   ],
+   "blockers_author": [
+    "P9.L2.tripotent_native71",
+    "SHARED.selection_types71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S9": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.higgs_orbit71",
+    "P9.L4.vacuum72",
+    "P9.L4.orientation73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S9",
+    "P9.L4.orientation73",
+    "X.X18.P9",
+    "P9.L4.vacuum72",
+    "SHARED.higgs_orbit71",
+    "SHARED.selection_chain71",
+    "X.X14",
+    "SHARED.selection_orbit71",
+    "SHARED.albert_isotropy71",
+    "SHARED.roots71",
+    "SHARED.stab_lattice71",
+    "MAP.SHARED->P9",
+    "P9.L2.selector71",
+    "X.X10.P9",
+    "P9.L0.embedding71",
+    "SHARED.colour_g2_71",
+    "P9.L1.f4_isotropy71",
+    "P9.L0.action",
+    "P9.L0.carrier",
+    "P9.L1.transport"
+   ],
+   "blockers_author": [
+    "P9.L2.tripotent_native71",
+    "SHARED.ewsb_vacuum71",
+    "SHARED.selection_types71",
+    "SHARED.sh_orientation73"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S10": {
+   "all_of": [
+    "P9.L1.local_gauge72"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "CONDITIONAL",
+   "cone_all_extensions": [
+    "P9.STRUCT73.S10",
+    "P9.L1.local_gauge72",
+    "X.X17"
+   ],
+   "blockers_author": [
+    "P9.L1.local_covariance71"
+   ],
+   "blockers_all_extensions": []
+  },
+  "P9.STRUCT73.S11": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.exotics71",
+    "SHARED.goldstone71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71",
+    "P9.L4.triplet_fate73"
+   ],
+   "any_of": [],
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED",
+   "cone_all_extensions": [],
+   "blockers_author": [
+    "P9.L2.tripotent_native71",
+    "SHARED.dt_moment73",
+    "SHARED.exotics71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71"
+   ],
+   "blockers_all_extensions": [
+    "SHARED.exotics71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71"
+   ]
+  }
+ }
+}

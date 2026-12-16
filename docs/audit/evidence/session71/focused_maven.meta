@@ -1,0 +1,5 @@
+command: mvn -o -f groupimp/pom.xml test -Dtest=Session71CriticalDerivationTest,Session70CriticalDerivationTest,JordanPairGenericExactTest,AlbertJordanPairExactTest,BiCayleyJordanPairExactTest,ExceptionalJordanTripleFlowTest,Session69CausalPathsTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -Dsurefire.failIfNoSpecifiedTests=false
+start_utc: 2026-12-16T10:51:24Z
+exit: 124
+elapsed_s: 604
+timeout_s: 600

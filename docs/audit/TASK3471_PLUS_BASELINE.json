@@ -1,0 +1,73 @@
+{
+ "session": 73,
+ "date": "2026-12-16",
+ "branch": "ccdr-derivation-audit",
+ "input_head": "c563872f3b6e665e1a842e2b444d01f11f4251b6",
+ "input_parent": "7706b2e6",
+ "head_message": "upd",
+ "s72_counts": {
+  "records": {
+   "PROVEN_AND_IMPLEMENTED": 55,
+   "PROVEN_COMPUTER_ASSISTED": 6,
+   "PARTIALLY_PROVEN": 20,
+   "NO_GO": 11,
+   "BLOCKED_WITH_EXACT_REASON": 7,
+   "OPEN": 71
+  },
+  "typed_graph_nodes": 589,
+  "typed_graph_edges": 963,
+  "operations": 4160,
+  "builders": 144
+ },
+ "baseline_runs": {
+  "compile": "mvn -o -q clean test-compile exit 0, 22 s (before edits)",
+  "verify_session72": "11/15 (FAIL 0 pax tracked, 1/3/11 evidence absent from the input tree)",
+  "focused": "Session72 + Session71 CriticalDerivationTest + catalogue: 13/13, 45.5 s"
+ },
+ "audit_items": {
+  "F1": "pax_global_header tracked again (12th): untracked + hook",
+  "F2": "session71/72 evidence absent from the input tree: restored from the Session 72 commit",
+  "F10": "P7/P8/P9 rows identical: path-specific relation sources added",
+  "F11": "path tags wrong in Session 72 records: repaired (T3476)",
+  "F12": "Session 72 compile was incremental: Session 73 compile is clean"
+ },
+ "starting_struct_table": {
+  "P1": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P2": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P3": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P4": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P5": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P6": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P7": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P8": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P9": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  }
+ },
+ "starting_rows_identical_P7_P8_P9": true
+}

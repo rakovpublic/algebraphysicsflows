@@ -1,0 +1,347 @@
+{
+ "session": 73,
+ "verifier": "tools/session73/verify_session73.py",
+ "tree": "STAGED",
+ "checks": [
+  {
+   "check": "0 pax_global_header absent from the checked tree (STAGED) and the working tree, ignored; pre-commit hook present and installed",
+   "pass": true,
+   "detail": {
+    "check_tree": {
+     "tree": "24ab767154d00fbf7589314907c49928cf83f132",
+     "pax_in_tree": false,
+     "pax_in_worktree": false,
+     "ignored": true,
+     "files_in_tree": 16001,
+     "ok": true
+    },
+    "hook_ok": true,
+    "hook_installed": true
+   }
+  },
+  {
+   "check": "1 evidence bundle: compile / focused / stack logs inlined, pre-registration files, isolation grep, restored Session 71 (15) + 72 (27) evidence; listed file hashes match",
+   "pass": true,
+   "detail": {
+    "missing_keys": [],
+    "hash_mismatch": []
+   }
+  },
+  {
+   "check": "2 comparator isolation: only Session71StructGate.java names the comparator (verifiers exempt); no Session 73 main source contains a comparator witness literal",
+   "pass": true,
+   "detail": {
+    "readers": [
+     "groupimp/src/main/java/mathematics/topology/Session71StructGate.java"
+    ],
+    "hardcoded": [],
+    "scanned": 1335
+   }
+  },
+  {
+   "check": "3 pre-registration: 12 ledger hashes match their files; commit 642d0f2f touches only principle files + ledger, is an ancestor of HEAD; principle files unchanged in the checked tree; every selection record carries the ledger hash and the prereg commit",
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "PR-DT-2": true,
+     "PR-MIN": true,
+     "PR-P1-2": true,
+     "PR-P7-2": true,
+     "PR-P7-3": true,
+     "PR-P8-2": true,
+     "PR-P8-3": true,
+     "PR-P9-2": true,
+     "PR-P9-3": true,
+     "PR-SEQ": true,
+     "PR-SH-1": true,
+     "PR-X7b": true
+    },
+    "prereg_commit": [
+     "642d0f2fedf2f67d6a2ad6b4d35a50bd8a1070df"
+    ],
+    "touched": [
+     "docs/audit/TASK3471_PLUS_PREREGISTRATION_LEDGER.json",
+     "docs/audit/evidence/session73/preregistration/PR-DT-2.md",
+     "docs/audit/evidence/session73/preregistration/PR-MIN.md",
+     "docs/audit/evidence/session73/preregistration/PR-P1-2.md",
+     "docs/audit/evidence/session73/preregistration/PR-P7-2.md",
+     "docs/audit/evidence/session73/preregistration/PR-P7-3.md",
+     "docs/audit/evidence/session73/preregistration/PR-P8-2.md",
+     "docs/audit/evidence/session73/preregistration/PR-P8-3.md",
+     "docs/audit/evidence/session73/preregistration/PR-P9-2.md",
+     "docs/audit/evidence/session73/preregistration/PR-P9-3.md",
+     "docs/audit/evidence/session73/preregistration/PR-SEQ.md",
+     "docs/audit/evidence/session73/preregistration/PR-SH-1.md",
+     "docs/audit/evidence/session73/preregistration/PR-X7b.md"
+    ],
+    "ancestor": true,
+    "strict": true,
+    "immutable": true,
+    "record_hashes_match": true,
+    "ids_used": [
+     "PR-DT-2",
+     "PR-MIN",
+     "PR-P1-2",
+     "PR-P7-2",
+     "PR-P7-3",
+     "PR-P8-2",
+     "PR-P8-3",
+     "PR-P9-2",
+     "PR-P9-3",
+     "PR-SEQ",
+     "PR-SH-1",
+     "PR-X7b"
+    ]
+   }
+  },
+  {
+   "check": "4 task records: T3471..T3640 exactly once, closed enum, NO_GO sub-labels, STRUCT tags, path tag = path keyword (Session 73 and repaired Session 72); SM NOT_DERIVED; gates 0/54",
+   "pass": true,
+   "detail": {
+    "counts": {
+     "PROVEN_AND_IMPLEMENTED": 50,
+     "PROVEN_COMPUTER_ASSISTED": 35,
+     "NO_GO": 15,
+     "CONDITIONAL": 3,
+     "PARTIALLY_PROVEN": 17,
+     "BLOCKED_WITH_EXACT_REASON": 8,
+     "FALSIFIED": 6,
+     "OPEN": 36
+    },
+    "s72_bad": []
+   }
+  },
+  {
+   "check": "5 independent u(5) pair model: Peirce dims, stabilisers 12/16/11/7, mixed 7, PR-MIN 9 vs 13, triangle-free label graph",
+   "pass": true,
+   "detail": {
+    "tail": [
+     "{\"peirce_dims\": [1, 10, 5], \"colinear_e2_decomposable\": 12, \"orthogonal_f_in_V0\": 16, \"rank4_equal\": 11, \"rank4_unequal\": 7, \"mixed_V1_plus_V0\": 7, \"pr_min_removed\": {\"orthogonal\": 9, \"colinear\": 13}, \"orthogonality_triangles\": 0, \"ok\": true}"
+    ],
+    "stderr": ""
+   }
+  },
+  {
+   "check": "6 sign / arithmetic checks: r range, mu^2 thresholds, Fourier + q-line, portal tie, moment portal, e8 arithmetic",
+   "pass": true,
+   "detail": {
+    "tail": [
+     "{\"r_range\": [\"1/12\", \"1/6\"], \"mu2_thresholds\": [\"3\", \"12\", \"3/2\"], \"P_second_derivatives\": [\"-2/3\", \"2/3\", \"-4/9\", \"4/9\"], \"q_line\": [\"1/324\", \"2/27\"], \"real_triplet_portal\": \"5/54\", \"ok\": [true, true, true, true, true, true]}"
+    ],
+    "stderr": ""
+   }
+  },
+  {
+   "check": "7 typed graph v8 (691 nodes / 1200 edges / 0 violations, 102 Session 73 nodes): independent re-propagation reproduces every node status; recomputed STRUCT table (tier STRUCT73) equals the Java table on all nine paths; X20.*/X21.* NONE; X1a/X3/X4 unchanged; all paths BLOCKED (author); P8/P9 S1 FALSIFIED-blocked, P7 not",
+   "pass": true,
+   "detail": {
+    "status_diffs": [],
+    "struct_mismatch": [],
+    "adoption": {
+     "X20.P7": "NONE",
+     "X21.P7": "NONE",
+     "X20.P8": "NONE",
+     "X21.P8": "NONE",
+     "X20.P9": "NONE",
+     "X21.P9": "NONE"
+    },
+    "kept": {
+     "X1a": "PROVISIONAL",
+     "X3": "PROVISIONAL",
+     "X4": "ADOPTED"
+    },
+    "author": {
+     "P1": "BLOCKED",
+     "P2": "BLOCKED",
+     "P3": "BLOCKED",
+     "P4": "BLOCKED",
+     "P5": "BLOCKED",
+     "P6": "BLOCKED",
+     "P7": "BLOCKED",
+     "P8": "BLOCKED",
+     "P9": "BLOCKED"
+    },
+    "path_falsified_S1": {
+     "P7": false,
+     "P8": true,
+     "P9": true
+    }
+   }
+  },
+  {
+   "check": "8 gate mutation tests: tampered P7 S1 witness -> comparator code 2, S1 blocks; empty comparator -> no path DERIVED",
+   "pass": true,
+   "detail": {
+    "tampered_P7": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "check": "9 P1 stack: 18 entries OK, cache hashes match the manifest, the 11 Session 72 entries REPRODUCED, 7 new Session 73 entries",
+   "pass": true,
+   "detail": {
+    "status": {
+     "spinTransport63 [3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "combinedCarrier63 [5, 3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "speciesPolarisation67 [3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "productTriple67 [5, 3/4, 3, 1]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "majoranaProduct67 [5, 3/4, 1]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "localGauge68 [1, 4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "familyCommutant68 [5, 3/4, 0]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "mtwoCertificate71 [6, 11/10]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "mtwoCertificate71 [7, 11/10]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "spinTopology72 [0]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "mtwoCertificate72 [8, 11/10]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "faceNormalisation73 [3/4]": [
+      "OK",
+      "NEW"
+     ],
+     "routeB73 [3/4]": [
+      "OK",
+      "NEW"
+     ],
+     "kdFirstOrder73 [3, 1]": [
+      "OK",
+      "NEW"
+     ],
+     "p1Internal73 [5, 3/4]": [
+      "OK",
+      "NEW"
+     ],
+     "p1Mu2Domain73 [5, 3/4]": [
+      "OK",
+      "NEW"
+     ],
+     "p1Bridge73 [5, 3/4]": [
+      "OK",
+      "NEW"
+     ],
+     "p1HyperchargeX7b73 [5, 3/4]": [
+      "OK",
+      "NEW"
+     ]
+    },
+    "hash_ok": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "check": "10 catalogue: twenty CCDRFinitePath.*-73 operations in concrete-catalog.tsv, identical to the registration class; every ledger operation registered",
+   "pass": true,
+   "detail": {
+    "catalog73": [
+     "CCDRFinitePath.doublet-triplet-portal-73",
+     "CCDRFinitePath.e8-construction-73",
+     "CCDRFinitePath.ejp-cohomogeneity-73",
+     "CCDRFinitePath.ejp-idempotent-route-73",
+     "CCDRFinitePath.ejp-pair-invariants-73",
+     "CCDRFinitePath.ejp-spectral-action-73",
+     "CCDRFinitePath.face-normalisation-73",
+     "CCDRFinitePath.kd-first-order-73",
+     "CCDRFinitePath.p1-bridge-73",
+     "CCDRFinitePath.p1-hypercharge-x7b-73",
+     "CCDRFinitePath.p1-internal-73",
+     "CCDRFinitePath.p1-mu2-domain-73",
+     "CCDRFinitePath.pair-functionals-73",
+     "CCDRFinitePath.pair-selection-p7-73",
+     "CCDRFinitePath.pair-selection-p8-73",
+     "CCDRFinitePath.pair-selection-p9-73",
+     "CCDRFinitePath.peirce-sequence-73",
+     "CCDRFinitePath.route-b-73",
+     "CCDRFinitePath.struct-gate-73",
+     "CCDRFinitePath.typed-graph-73"
+    ],
+    "registered73": [
+     "CCDRFinitePath.doublet-triplet-portal-73",
+     "CCDRFinitePath.e8-construction-73",
+     "CCDRFinitePath.ejp-cohomogeneity-73",
+     "CCDRFinitePath.ejp-idempotent-route-73",
+     "CCDRFinitePath.ejp-pair-invariants-73",
+     "CCDRFinitePath.ejp-spectral-action-73",
+     "CCDRFinitePath.face-normalisation-73",
+     "CCDRFinitePath.kd-first-order-73",
+     "CCDRFinitePath.p1-bridge-73",
+     "CCDRFinitePath.p1-hypercharge-x7b-73",
+     "CCDRFinitePath.p1-internal-73",
+     "CCDRFinitePath.p1-mu2-domain-73",
+     "CCDRFinitePath.pair-functionals-73",
+     "CCDRFinitePath.pair-selection-p7-73",
+     "CCDRFinitePath.pair-selection-p8-73",
+     "CCDRFinitePath.pair-selection-p9-73",
+     "CCDRFinitePath.peirce-sequence-73",
+     "CCDRFinitePath.route-b-73",
+     "CCDRFinitePath.struct-gate-73",
+     "CCDRFinitePath.typed-graph-73"
+    ],
+    "ledger_ops": [
+     "CCDRFinitePath.doublet-triplet-portal-73",
+     "CCDRFinitePath.ejp-spectral-action-73",
+     "CCDRFinitePath.p1-hypercharge-x7b-73",
+     "CCDRFinitePath.p1-mu2-domain-73",
+     "CCDRFinitePath.pair-selection-p7-73",
+     "CCDRFinitePath.pair-selection-p8-73",
+     "CCDRFinitePath.pair-selection-p9-73",
+     "CCDRFinitePath.peirce-sequence-73"
+    ],
+    "catalog_lines": 4181
+   }
+  }
+ ],
+ "passed": 11,
+ "total": 11,
+ "seconds": 0.5,
+ "never_calls_java": true
+}

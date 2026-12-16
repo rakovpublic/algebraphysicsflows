@@ -1,0 +1,8 @@
+command: sh tools/session73/run_p1_stack.sh <log4j-api-2.17.1.jar:log4j-core-2.17.1.jar>
+started_utc: 2026-12-16T17:28:34Z
+exit: 0
+elapsed_s: 414
+entries: 18 entries OK (11 Session 72 entries REPRODUCED incl. m = 8 certificate 202.5 s; 7 Session 73 entries NEW); total 413.8 s
+budget_s: 1800
+log: docs/audit/evidence/session73/p1_stack.log.txt
+note: first launch at 17:27:13Z exited 127 before Java started (/usr/bin/time not installed); relaunched without it at 17:28:34Z

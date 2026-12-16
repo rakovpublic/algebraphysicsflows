@@ -1,0 +1,456 @@
+{
+ "session": 73,
+ "basis": "c563872f3b6e665e1a842e2b444d01f11f4251b6",
+ "note": "logs inlined as text; verifiers read this bundle first",
+ "compile": {
+  "meta": {
+   "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+   "started_utc": "2026-12-16T17:38:57Z",
+   "exit": "0",
+   "elapsed_s": "20.3",
+   "jdk": "openjdk version \"17.0.21.1\" 2026-11-17",
+   "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+   "head": "642d0f2fedf2f67d6a2ad6b4d35a50bd8a1070df (+ staged/working Session 73 sources)",
+   "note": "clean (target/ removed by the clean phase); no source edited afterwards"
+  },
+  "log": ""
+ },
+ "focused_maven": {
+  "meta": {
+   "started_utc": "2026-12-16T17:39:22Z",
+   "command": "timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false",
+   "exit": "0",
+   "elapsed_s": "240",
+   "result": "20 tests, 0 failures, 0 errors, 0 skipped (Session73CriticalDerivationTest 7 / 60.97 s, Session72CriticalDerivationTest 6 / 150.4 s, Session71CriticalDerivationTest 6 / 24.01 s, ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest 1 / 0.09 s)",
+   "excluded": "AlbertJordanPairExactTest NOT_RUN_RESOURCE_LIMIT; full suites NOT_RUN_RESOURCE_LIMIT",
+   "sources_edited_between_compile_and_run": "none",
+   "note": "Session72CriticalDerivationTest took 150.4 s here vs 21.7 s in the Session 72 run (same test source; not investigated)"
+  },
+  "log_tail": "[INFO] Scanning for projects...\n[INFO] \n[INFO] ----------------------< com.rakovpublic:groupimp >----------------------\n[INFO] Building groupimp 1.0-SNAPSHOT\n[INFO]   from pom.xml\n[INFO] --------------------------------[ jar ]---------------------------------\n[INFO] \n[INFO] --- resources:3.3.1:resources (default-resources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 3 resources from src/main/resources to target/classes\n[INFO] \n[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---\n[INFO] Nothing to compile - all classes are up to date.\n[INFO] \n[INFO] --- resources:3.3.1:testResources (default-testResources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 11 resources from src/test/resources to target/test-classes\n[INFO] \n[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ groupimp ---\n[INFO] Nothing to compile - all classes are up to date.\n[INFO] \n[INFO] --- surefire:3.2.5:test (default-test) @ groupimp ---\n[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider\n[INFO] \n[INFO] -------------------------------------------------------\n[INFO]  T E S T S\n[INFO] -------------------------------------------------------\n[INFO] Running mathematics.jordan.Session72CriticalDerivationTest\nERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...\n[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 150.4 s -- in mathematics.jordan.Session72CriticalDerivationTest\n[INFO] Running mathematics.jordan.Session73CriticalDerivationTest\n[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 60.97 s -- in mathematics.jordan.Session73CriticalDerivationTest\n[INFO] Running mathematics.jordan.Session71CriticalDerivationTest\n[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 24.01 s -- in mathematics.jordan.Session71CriticalDerivationTest\n[INFO] Running mathematics.ConcreteAlgebrasTest\n[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 s -- in mathematics.ConcreteAlgebrasTest\n[INFO] \n[INFO] Results:\n[INFO] \n[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0\n[INFO] \n[INFO] ------------------------------------------------------------------------\n[INFO] BUILD SUCCESS\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  03:57 min\n[INFO] Finished at: 2026-12-16T17:43:22Z\n[INFO] ------------------------------------------------------------------------\n"
+ },
+ "p1_stack": {
+  "meta": {
+   "command": "sh tools/session73/run_p1_stack.sh <log4j-api-2.17.1.jar:log4j-core-2.17.1.jar>",
+   "started_utc": "2026-12-16T17:28:34Z",
+   "exit": "0",
+   "elapsed_s": "414",
+   "entries": "18 entries OK (11 Session 72 entries REPRODUCED incl. m = 8 certificate 202.5 s; 7 Session 73 entries NEW); total 413.8 s",
+   "budget_s": "1800",
+   "log": "docs/audit/evidence/session73/p1_stack.log.txt",
+   "note": "first launch at 17:27:13Z exited 127 before Java started (/usr/bin/time not installed); relaunched without it at 17:28:34Z"
+  },
+  "log": "spinTransport63\t[3/4]\tb901dddeaef8721aba72b29735f80b08311b611c8d553d2f27ae28303bf3c9c2\t5\t8\t0.93\t190\tOK\tREPRODUCED\ncombinedCarrier63\t[5, 3/4]\t0a8e8b5ed44e8bd57de81a5d455a3663a9f58cfe0226c3d2454314cff720d19a\t4\t8\t10.03\t825\tOK\tREPRODUCED\nspeciesPolarisation67\t[3/4]\t571eb9bc9af0dfa0104adbcc63baead836a7a8d7287225ea7c71df81d5dd8e45\t3\t8\t9.30\t1164\tOK\tREPRODUCED\nproductTriple67\t[5, 3/4, 3, 1]\t4a8c154a4005ee80d752475500561d57f565bec5617ed616256a0418470620a4\t6\t8\t71.44\t1804\tOK\tREPRODUCED\nmajoranaProduct67\t[5, 3/4, 1]\t6ebf433c70193bfd76d4345c0c9f475b6414fd973bfbe59f56584355f811fa33\t4\t8\t14.06\t1813\tOK\tREPRODUCED\nlocalGauge68\t[1, 4]\t42dd900b60462ffec807db9818ffa402a12726c4b6a7cc37c22b4ccf6b921342\t1\t8\t0.42\t1601\tOK\tREPRODUCED\nfamilyCommutant68\t[5, 3/4, 0]\t4ca33e551edea6d18a41503a1ebe03e8093f3b3798a469b0618070ba441686e8\t7\t8\t6.00\t1821\tOK\tREPRODUCED\nmtwoCertificate71\t[6, 11/10]\tf50d3961d37170cca7c3a324caf7ec53bd6e094bf6a99530649a13848a6091f2\t3\t8\t1.14\t1825\tOK\tREPRODUCED\nmtwoCertificate71\t[7, 11/10]\t1874fc965780fe3885e67c51ffba011bfb7abeb9e99fb92661ffdd2c8911b371\t3\t8\t6.77\t1632\tOK\tREPRODUCED\nspinTopology72\t[0]\t493caf29899fc07ad0979999239a37f2a79222b7f155a9646eefe621138eaccd\t4\t9\t0.01\t1638\tOK\tREPRODUCED\nmtwoCertificate72\t[8, 11/10]\t6a3d7024633f3e185a8bcb62b82e442e3a380c101659cd22520a15727e90deab\t3\t8\t202.54\t2000\tOK\tREPRODUCED\nfaceNormalisation73\t[3/4]\t9352188b1c8b8a60dacc6e11c2cf609fc337cb00b93e983d6d3b4dc41d80c037\t4\t9\t0.98\t2058\tOK\tNEW\nrouteB73\t[3/4]\tc18a32b3e36561d77f68de5fa6a5dde9c7dfb26770e1af61af6d770de1a3f8aa\t4\t9\t13.73\t2355\tOK\tNEW\nkdFirstOrder73\t[3, 1]\t96d4473ca364af412193fb6449d42b981777d9e74e5a919999051e1b7cda3dc8\t4\t9\t0.01\t1984\tOK\tNEW\np1Internal73\t[5, 3/4]\tb46314cd478fbc45bd1f4aeb07f51d73caaafa17474cba27744fcb4087dbffdf\t17\t9\t1.71\t2302\tOK\tNEW\np1Mu2Domain73\t[5, 3/4]\tab25b6388b4f4d2c12b6be8cd8d7f20c2a05ff552d7b14529e93d355b251a407\t6\t8\t0.47\t2258\tOK\tNEW\np1Bridge73\t[5, 3/4]\t1f7cb7a018153c7ad9b17d7d1f5a198858e8d3a8df786b1acba621990c87a272\t4\t7\t59.09\t2291\tOK\tNEW\np1HyperchargeX7b73\t[5, 3/4]\tdd91e72dd018ef91f05a7e40b6efea2d4727c4aa528c2f0c490d034b9c9585c9\t1\t7\t14.54\t2389\tOK\tNEW\ntotal seconds 413.8 failed_or_skipped 0\nEXIT 0 ELAPSED 414 s\n",
+  "manifest": "# op\tinput\tsha256\nspinTransport63\t[3/4]\tb901dddeaef8721aba72b29735f80b08311b611c8d553d2f27ae28303bf3c9c2\ncombinedCarrier63\t[5, 3/4]\t0a8e8b5ed44e8bd57de81a5d455a3663a9f58cfe0226c3d2454314cff720d19a\nspeciesPolarisation67\t[3/4]\t571eb9bc9af0dfa0104adbcc63baead836a7a8d7287225ea7c71df81d5dd8e45\nproductTriple67\t[5, 3/4, 3, 1]\t4a8c154a4005ee80d752475500561d57f565bec5617ed616256a0418470620a4\nmajoranaProduct67\t[5, 3/4, 1]\t6ebf433c70193bfd76d4345c0c9f475b6414fd973bfbe59f56584355f811fa33\nlocalGauge68\t[1, 4]\t42dd900b60462ffec807db9818ffa402a12726c4b6a7cc37c22b4ccf6b921342\nfamilyCommutant68\t[5, 3/4, 0]\t4ca33e551edea6d18a41503a1ebe03e8093f3b3798a469b0618070ba441686e8\nmtwoCertificate71\t[6, 11/10]\tf50d3961d37170cca7c3a324caf7ec53bd6e094bf6a99530649a13848a6091f2\nmtwoCertificate71\t[7, 11/10]\t1874fc965780fe3885e67c51ffba011bfb7abeb9e99fb92661ffdd2c8911b371\nspinTopology72\t[0]\t493caf29899fc07ad0979999239a37f2a79222b7f155a9646eefe621138eaccd\nmtwoCertificate72\t[8, 11/10]\t6a3d7024633f3e185a8bcb62b82e442e3a380c101659cd22520a15727e90deab\nfaceNormalisation73\t[3/4]\t9352188b1c8b8a60dacc6e11c2cf609fc337cb00b93e983d6d3b4dc41d80c037\nrouteB73\t[3/4]\tc18a32b3e36561d77f68de5fa6a5dde9c7dfb26770e1af61af6d770de1a3f8aa\nkdFirstOrder73\t[3, 1]\t96d4473ca364af412193fb6449d42b981777d9e74e5a919999051e1b7cda3dc8\np1Internal73\t[5, 3/4]\tb46314cd478fbc45bd1f4aeb07f51d73caaafa17474cba27744fcb4087dbffdf\np1Mu2Domain73\t[5, 3/4]\tab25b6388b4f4d2c12b6be8cd8d7f20c2a05ff552d7b14529e93d355b251a407\np1Bridge73\t[5, 3/4]\t1f7cb7a018153c7ad9b17d7d1f5a198858e8d3a8df786b1acba621990c87a272\np1HyperchargeX7b73\t[5, 3/4]\tdd91e72dd018ef91f05a7e40b6efea2d4727c4aa528c2f0c490d034b9c9585c9\n"
+ },
+ "typed_graph_export": {
+  "command": "java -cp groupimp/target/classes:<log4j> mathematics.topology.Session73TypedGraph docs/audit/TASK3471_PLUS_TYPED_GRAPH.json",
+  "exit": "0",
+  "elapsed_s": "4",
+  "result": "nodes=691 edges=1200 violations=0"
+ },
+ "preregistration": {
+  "commit": "642d0f2fedf2f67d6a2ad6b4d35a50bd8a1070df",
+  "ledger": {
+   "session": 73,
+   "protocol": "section 0.8 two-commit",
+   "entries": [
+    {
+     "id": "PR-DT-2",
+     "file": "docs/audit/evidence/session73/preregistration/PR-DT-2.md",
+     "sha256": "1e87fde25ec2c978126bbbc9249c7b622d565cf0ff1c3bb4c1018dde74acefe1",
+     "operation": "CCDRFinitePath.doublet-triplet-portal-73",
+     "tasks": [
+      "T3566",
+      "T3567",
+      "T3570"
+     ],
+     "registered_utc": "2026-12-16T16:30:32Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-MIN",
+     "file": "docs/audit/evidence/session73/preregistration/PR-MIN.md",
+     "sha256": "d184febcfd78c82afc3b5b25c931d94982e24578a6914c8b671a34f5e25be51c",
+     "operation": "CCDRFinitePath.peirce-sequence-73",
+     "tasks": [
+      "T3526",
+      "T3535",
+      "T3533"
+     ],
+     "registered_utc": "2026-12-16T16:30:32Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P1-2",
+     "file": "docs/audit/evidence/session73/preregistration/PR-P1-2.md",
+     "sha256": "5e06d129c6ba9724de06875538485d2cf227ee57fb18187d76ccde36b75daa5b",
+     "operation": "CCDRFinitePath.p1-mu2-domain-73",
+     "tasks": [
+      "T3497"
+     ],
+     "registered_utc": "2026-12-16T16:30:32Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P7-2",
+     "file": "docs/audit/evidence/session73/preregistration/PR-P7-2.md",
+     "sha256": "570765320aebec7ff398a916dd23b19ee2b11cb6e94a36e20550d934ee458fde",
+     "operation": "CCDRFinitePath.pair-selection-p7-73",
+     "tasks": [
+      "T3519",
+      "T3520",
+      "T3536"
+     ],
+     "registered_utc": "2026-12-16T16:30:33Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P7-3",
+     "file": "docs/audit/evidence/session73/preregistration/PR-P7-3.md",
+     "sha256": "fcb60e93aee04038c10d5ac6555f0d252c550f217636764d182e58f332da2685",
+     "operation": "CCDRFinitePath.pair-selection-p7-73",
+     "tasks": [
+      "T3519",
+      "T3520",
+      "T3536"
+     ],
+     "registered_utc": "2026-12-16T16:30:33Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P8-2",
+     "file": "docs/audit/evidence/session73/preregistration/PR-P8-2.md",
+     "sha256": "4635e5ae10daee1b329c923d0b6b1fdd5fad37744119b38f8174413c503f3748",
+     "operation": "CCDRFinitePath.pair-selection-p8-73",
+     "tasks": [
+      "T3521",
+      "T3522",
+      "T3536"
+     ],
+     "registered_utc": "2026-12-16T16:30:33Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P8-3",
+     "file": "docs/audit/evidence/session73/preregistration/PR-P8-3.md",
+     "sha256": "1dced517ce6dfd82e98f7caadc73f7e178366dfc4148d5f3ff5c676fc66693d0",
+     "operation": "CCDRFinitePath.pair-selection-p8-73",
+     "tasks": [
+      "T3521",
+      "T3522",
+      "T3536"
+     ],
+     "registered_utc": "2026-12-16T16:30:33Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P9-2",
+     "file": "docs/audit/evidence/session73/preregistration/PR-P9-2.md",
+     "sha256": "50a36f54ab157e019de3a3d2f4afccb9e44f055a1512409190e6feed16d7110a",
+     "operation": "CCDRFinitePath.pair-selection-p9-73",
+     "tasks": [
+      "T3523",
+      "T3524",
+      "T3536"
+     ],
+     "registered_utc": "2026-12-16T16:30:33Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P9-3",
+     "file": "docs/audit/evidence/session73/preregistration/PR-P9-3.md",
+     "sha256": "22d3e2d2e8a52f7399b5de04d69e0a800b448c824732d254a9e3760acaa79177",
+     "operation": "CCDRFinitePath.pair-selection-p9-73",
+     "tasks": [
+      "T3523",
+      "T3524",
+      "T3536"
+     ],
+     "registered_utc": "2026-12-16T16:30:33Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-SEQ",
+     "file": "docs/audit/evidence/session73/preregistration/PR-SEQ.md",
+     "sha256": "5b0508ddb5451d62a64fb38e44ce7b8119388fbec83f412aaef00e042ea894e5",
+     "operation": "CCDRFinitePath.peirce-sequence-73",
+     "tasks": [
+      "T3525",
+      "T3535"
+     ],
+     "registered_utc": "2026-12-16T16:30:33Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-SH-1",
+     "file": "docs/audit/evidence/session73/preregistration/PR-SH-1.md",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "operation": "CCDRFinitePath.ejp-spectral-action-73",
+     "tasks": [
+      "T3541",
+      "T3544",
+      "T3545",
+      "T3546",
+      "T3547",
+      "T3548",
+      "T3549",
+      "T3550"
+     ],
+     "registered_utc": "2026-12-16T16:30:33Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-X7b",
+     "file": "docs/audit/evidence/session73/preregistration/PR-X7b.md",
+     "sha256": "f49ebb017d9558b50cd0267ab8b83633b03132390b3c484d5eff004da20bccc9",
+     "operation": "CCDRFinitePath.p1-hypercharge-x7b-73",
+     "tasks": [
+      "T3501",
+      "T3502"
+     ],
+     "registered_utc": "2026-12-16T16:30:33Z",
+     "disclosure": "infrastructure (carriers, Peirce projectors, quadrangle frame, invariant forms, trilinear invariance) computed before registration; no selection outcome evaluated"
+    }
+   ]
+  },
+  "files": {
+   "PR-DT-2": "# PR-DT-2\n\nOperation: `CCDRFinitePath.doublet-triplet-portal-73`; tasks: T3566, T3567, T3570.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nFunctional 1 (moment-map portal): Pi(s) = - mu_A(s)^2 on A0, mu(s) = i (a1 D(e1, e1) + a2 D(y, y)) in k (the native Jordan-triple moment map), mu_A\nits lift to A0 (Session71StructuralChain.onA0), a1, a2 > 0 free magnitudes; y = the selected second selector (e2 for the colinear class).\nFunctional 2 (spectral portal, from PR-SH-1): M(s)_{r r'} = Tr(Y_r^dag Y_r' (T_{e1}^dag T_{e1} + T_y^dag T_y)) on A0.\nRelation data: eigenvalues on the g''-isotypic components H (6Y = +3), H~ (6Y = -3), T, T~ of A0.\nClaim tested: doublet masslessness with massive triplets. Native iff the doublet eigenvalue vanishes for all a1, a2 > 0 (relation-forced);\ntuning iff it vanishes only on a ratio condition (boundary recorded); absent otherwise.\nTie-break: none. Exact computation: exact eigenvalues (scalars on isotypic components, verified by commutation with g'') for (a1, a2) in {(1, 0), (0, 1), (1, 1)}.\n",
+   "PR-MIN": "# PR-MIN\n\nOperation: `CCDRFinitePath.peirce-sequence-73`; tasks: T3526, T3535, T3533.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nPrinciple (competitor): minimal symmetry reduction per step: among the second-selector relation classes reachable from e1 (rank-one tripotent in\nV1(e1) colinear, rank-one tripotent in V0(e1) orthogonal, and the rank-two / Pati-Salam type pairs of T3527), choose the one removing the\nfewest generators of stab_k(e1) (dim stab_k(e1) - dim stab_k(e1, y)).\nExact computation: exact stabiliser dimensions in k for each class representative; reported regardless of outcome. Tie-break: if two classes\nremove the same number, UNDERDETERMINED. A selection of u(4) or Pati-Salam is reported as a falsification-watch item (T3533).\n",
+   "PR-P1-2": "# PR-P1-2\n\nOperation: `CCDRFinitePath.p1-mu2-domain-73`; tasks: T3497.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nFunctional: P1 spectral-action Higgs mass term mu^2(H) = f0 e(H) - 2 f2 Lambda^2 a(H) on the Session 73 fluctuation space Y (dim 4,\np1-internal-73), with a(H) = Tr(H^2)-type Yukawa trace and e(H) the quartic-order trace, both from the Session 60/72 P1 data ([5,3/4]).\nCarrier: P1 internal triple (A_F, H = e+ H, D0, Y) at face 5, alpha = 3/4.\nCoefficient provenance: f0 = f(0) > 0, f2 = int_0^oo f(u) u du > 0 for any f >= 0 not identically zero (native positivity); magnitudes free.\nRelation data: the trace inequality e <= C_Y ||D0||^2 a with C_Y the largest generalised eigenvalue of the pencil (m, a) on Y (T3496, computed C_Y = 6).\nClaim tested: mu^2(H) < 0 for every H != 0 in Y whenever Lambda^2 > C_Y f0 ||D0||^2 / (2 f2) (expansion domain Lambda >> ||D_F||).\nTie-break: none needed (sign statement). Outcome NATIVE_DOMAIN_SCOPED if the inequality holds on all of Y; FALSIFIED if some H gives mu^2 >= 0 inside the domain.\nExact computation: (i) symbolic: mu^2(H) <= (f0 C_Y ||D0||^2 - 2 f2 Lambda^2) a(H) with a(H) > 0; (ii) witnesses f = step cut-offs giving\n(f0, f2) = (1, 1), (2, 1/2), (3/2, 3): evaluate mu^2 on a rational basis of Y and on D0 at Lambda^2 = threshold * (1 + 1/10) and at the threshold\n(boundary: mu^2 = 0 exactly on the top generalised eigenspace, negative elsewhere); (iii) report the complement Lambda^2 <= threshold as outside the domain (no claim).\n",
+   "PR-P7-2": "# PR-P7-2\n\nOperation: `CCDRFinitePath.pair-selection-p7-73`; tasks: T3519, T3520, T3536.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nFunctional: S_P7 = beta * sum_{edges (i,j)} tau_A(x_i, x_j), tau_A(x, y) = |G(x, y)|^2 / (G(x, x) G(y, y)), G = trace form (gram) of the bi-Cayley triple.\nThis is the W-valued analogue of the Session 70 CDT selector S = beta sum T(e_v o e_w) (for rank-one idempotents T(e o f) is the squared overlap).\nCarrier: bosonic W-valued vertex field on the 1+1 CDT strips (Session70CausalEJP.Strip) [3,2], [3,3], [4,3]; labels Omega = {e1, e2, v, w}\n(unit rank-one tripotents forming the quadrangle; e1 _|_ w, e2 _|_ v, all other pairs colinear).\nCoefficient provenance: beta = +1 and beta = -1 (Session 70/71: sign of beta not native); tau_A >= 0. Peirce orthogonality (structural, known):\nG(x, y) depends only on the V2(x) component of y, so the coefficient of the V1 and of the V0 Peirce norm in tau_A is identically 0.\nRelation data: relation of each edge in each minimiser: identical (V2), colinear (V1), orthogonal (V0).\nTie-break: X21 on P7 NATIVELY_SELECTED only if both signs of beta give minimisers whose non-identical edges all carry one relation; if the\nfunctional cannot distinguish V1 from V0 (equal values) the verdict is NO_GO_SCOPED / UNDERDETERMINED with coefficient identically zero.\nExact computation: exhaustive enumeration of 4^n assignments (n = 6, 9, 12) with exact rational tau; minimum, #minimisers, relation counts on\nedges of minimisers, orbit count under Aut(strip) x relabelings preserving the quadrangle (when #minimisers <= 200000).\n",
+   "PR-P7-3": "# PR-P7-3\n\nOperation: `CCDRFinitePath.pair-selection-p7-73`; tasks: T3519, T3520, T3536.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nFunctional: S_P7' = beta * sum_{edges} tau_B(x_i, x_j), tau_B(x, y) = tr(D(x, x) D(y, y)) / tr(D(x, x)^2), D = hermitian triple operator of W\n(the Peirce-operator correlation: D(x, x) carries the full Peirce grading of x, so tau_B sees the V1 and V0 components).\nCarrier, labels, strips, beta, relation data, tie-break and exact computation: as PR-P7-2 with tau_B in place of tau_A.\nCoefficient provenance: beta = +-1 (not native), tr(D(x, x)^2) > 0 (trace form positive). The values tau_B on the three relation classes are\ncomputed in the run (not before registration).\n",
+   "PR-P8-2": "# PR-P8-2\n\nOperation: `CCDRFinitePath.pair-selection-p8-73`; tasks: T3521, T3522, T3536.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nFunctional: S_P8 = sigma8 * ( sum_{links x<.y} tau_A(x_x, x_y) - (1/2) sum_{non-link relations x<y} tau_A(x_x, x_y) ), the Session 70/71\nBenincasa-Dowker-type layer action with BD coefficients (1, -1/2) applied to the W-valued element data.\nCarrier: bosonic W-valued element field on the posets chain4, diamond, antichain3, chain5, 2+2 (Session71CausalOrbits codes 1..5) and the\nlarger poset 2x3 grid (6 elements, product order of a 2-chain and a 3-chain); labels Omega = {e1, e2, v, w}.\nCoefficient provenance: BD coefficients (1, -1/2) native (Session 70); sigma8 = +1 is the Session 70/71 sign; sigma8 = -1 reported as a sensitivity variant.\nRelation data, tie-break: as PR-P7-2 (both sigma8 must agree for NATIVELY_SELECTED; otherwise CONDITIONAL_ON[sigma8] or UNDERDETERMINED).\nExact computation: exhaustive 4^n enumeration (n <= 6), minimum, #minimisers, relation counts on related pairs of minimisers, orbit count under Aut(poset).\n",
+   "PR-P8-3": "# PR-P8-3\n\nOperation: `CCDRFinitePath.pair-selection-p8-73`; tasks: T3521, T3522, T3536.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nFunctional: as PR-P8-2 with tau_B (Peirce-operator correlation, see PR-P7-3) in place of tau_A. Same posets, labels, coefficients, tie-break and computation.\n",
+   "PR-P9-2": "# PR-P9-2\n\nOperation: `CCDRFinitePath.pair-selection-p9-73`; tasks: T3523, T3524, T3536.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nFunctional: S_P9 = sum_{i != j} L_A(x_i, x_j), L_A = tau_A^2 / 2, the Session 70 CFS-type Lagrangian of the rank-one closed chain (spectrum {tau, 0, ...}).\nCarrier: finite CFS configurations of N = 2, 3, 4 frame points with W-valued frame data in Omega = {e1, e2, v, w}; and the N = 2 continuum\ny(c1, s1, c2, s2) on the pair square (rational points c = (1 - t^2)/(1 + t^2), s = 2t/(1 + t^2), t in {0, 1/4, 1/3, 1/2, 2/3, 3/4, 1}).\nCoefficient provenance: CFS Lagrangian positivity (L >= 0), no free coefficient. Relation data and tie-break as PR-P7-2; the CFS action has no sign\nchoice, so NATIVELY_SELECTED iff the minimisers' distinct pairs carry one relation; if V1 and V0 give equal values, UNDERDETERMINED with coefficient 0.\nExact computation: exhaustive over 4^N (N = 2, 3, 4) assignments with the constraint that the frame points are pairwise distinct labels\n(a CFS configuration of N distinct points); minimum, minimisers, relation types; continuum: min over the rational grid with the corner values.\n",
+   "PR-P9-3": "# PR-P9-3\n\nOperation: `CCDRFinitePath.pair-selection-p9-73`; tasks: T3523, T3524, T3536.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nFunctional: S_P9' = sum_{i != j} L_B(x_i, x_j), L_B(x, y) = tr(A^2) - (1/16) tr(A)^2, A = F(x) F(y), F(z) = 16 D(z, z) / tr D(z, z)\n(the CFS spectral Lagrangian sum |lambda|^2 - (1/n)(sum lambda)^2 of the closed chain of Peirce operators, n = 16).\nCarrier, N, continuum grid, tie-break and computation as PR-P9-2.\n",
+   "PR-SEQ": "# PR-SEQ\n\nOperation: `CCDRFinitePath.peirce-sequence-73`; tasks: T3525, T3535.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nPrinciple (CCDR hard core: local asynchronous reduction, one step at a time): after e1 is selected, the next selection acts on the interface of the\nselected sector. Native definition: Interface(e1) = V1(e1), the unique Peirce space with {V2, V1, V0} != 0 couplings to both V2(e1) and V0(e1)\nin the triple product (Peirce rules {V_i, V_j, V_k} in V_{i-j+k}).\nFunctional: none (relation principle): the second selector e2 is a unit rank-one tripotent of W lying in Interface(e1).\nRelation data: V1 relation (colinear). Exact computation: verify the coupling property of V1 from the Peirce projectors (dims of\n{V_i, V_j, V_k} images), then compute dim stab_k(e1, e2) for e2 = (0, u) (decomposable) and for a rank-one tripotent in V0(e1) (w), and the\nisotropy type selected. Tie-break: none (the relation is fixed by the principle).\n",
+   "PR-SH-1": "# PR-SH-1\n\nOperation: `CCDRFinitePath.ejp-spectral-action-73`; tasks: T3541, T3544, T3545, T3546, T3547, T3548, T3549, T3550.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nOperator: D_EJP on H_F = W (+) W* (+) A0* (x) C^2 (dims 16 + 16 + 20), self-adjoint for the forms (gram on W, gram^-1 on W*, HA^-1 on A0*),\nwith off-diagonal blocks from the unique so(10) trilinear Phi(x, y, a) = T((X x Y) o A) (Freudenthal cross product in the complexified Albert algebra):\nY_h : W -> W*, (Y_h x)(y) = Phi(x, y, h) (Higgs h in A0); T_{s_k} : W -> A0*, (T_s x)(a) = Phi(x, s, a) (selector s_k in W, k = 1, 2);\nD = [[0, Y_h^dag, T_1^dag, T_2^dag], [Y_h, 0, 0, 0], [T_1, 0, 0, 0], [T_2, 0, 0, 0]] (W* and A0* blocks are the V- side; grading +1 on W, -1 on the rest).\nFunctional: spectral action Tr f(D^2 / Lambda^2) = f4 Lambda^4 Tr 1 - f2 Lambda^2 Tr D^2 + (f0 / 2) Tr D^4 + O(Lambda^-2) with\nf0, f2, f4 > 0 natively (f >= 0); magnitudes free. With M = Y^dag Y + T1^dag T1 + T2^dag T2 on W: Tr D^2 = 2 Tr M, Tr D^4 = Tr M^2 + Tr N^2 = 2 Tr M^2 (N = D^2 on the\nV- side, Tr N^2 = Tr M^2); all signs below are read from these exact traces.\nRelation data (X21 SHARED): the relation term R(s1, s2) = Tr(T_1^dag T_1 T_2^dag T_2) enters Tr D^4 with coefficient +4 (so +2 f0 > 0 in the action): the\ninduced potential prefers the pair relation minimising P_SH(e1, y) = Tr(T_{e1}^dag T_{e1} T_y^dag T_y) over the unit rank-one orbit square\ny(c1, s1, c2, s2) = c1 c2 e1 + s1 c2 e2 + c1 s2 v + s2 s1 w (corners: e1 identical, e2 and v colinear, w orthogonal).\nTie-break: NATIVELY_SELECTED (SHARED) iff the argmin over the square lies on one relation class (corner type) strictly; if V1 and V0 corners tie,\nUNDERDETERMINED with boundary. Variants: none (the coefficient sign is fixed by f0 > 0).\nFurther induced signs (exact): c (single-field quartic Tr((T_s^dag T_s)^2) relative to (Tr T_s^dag T_s)^2 at e1 vs a generic single-field point),\nI3-type coefficient = the relation term above, Higgs mu^2(h) = -2 f2 Lambda^2 ||Y_h||^2 + f0 Tr(Y_h^dag Y_h (T1^dag T1 + T2^dag T2)) (F8 method: sign in\nthe domain Lambda^2 > f0 m_max / (2 f2 y_min)), vacuum orientation from the quartic Tr((Y_h^dag Y_h)^2) / ||Y_h||^4 on doublet vs triplet directions\n(the smaller ratio is preferred for a negative mu^2 with positive quartic).\nExact computation: exact matrices over Q(i); polynomial traces evaluated on rational points of the square (grid t in {0, 1/4, 1/3, 1/2, 2/3, 3/4, 1}\nfor both angles) and on the corners.\n",
+   "PR-X7b": "# PR-X7b\n\nOperation: `CCDRFinitePath.p1-hypercharge-x7b-73`; tasks: T3501, T3502.\n\nSession 73 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome. Infrastructure computed before this file (disclosed): carriers, Peirce projectors, the frame/quadrangle (e1, e2, v, w) with e2, v in V1(e1),\nw in V0(e1), the k-invariant hermitian form on A0, and so(10)-invariance of the native trilinear Phi (0 defects). No value of the functional below on\ncompeting configurations was computed before registration. This file is never edited after its result is known.\nCriterion: the P1 hypercharge ray sigma (Y_c = T3R + c (B - L)) is fixed natively iff the Session 61 Majorana-admissible first-order space\n(majoranaHypercharge61 at [5, 3/4], rows 1-2, column 3 = dim admissible KO6) is non-zero for exactly one of the two derived rays c+, c-.\nOtherwise X7b stays CONDITIONAL (convention). Exact computation: read the two dimensions from the Session 61 operation (exact), plus the\nSession 73 EWSB stabiliser (p1-internal-73: [B - L, D0] = 0) as context. Tie-break: both non-zero or both zero -> not native.\n"
+  }
+ },
+ "isolation_grep": {
+  "command": "git grep -l TASK3131_PLUS_SM_COMPARATOR -- '*.java' '*.py' '*.sh'",
+  "files": [
+   "groupimp/src/main/java/mathematics/topology/Session71StructGate.java",
+   "tools/session71/verify_session71.py",
+   "tools/session72/verify_session72.py",
+   "tools/session73/verify_session73.py",
+   "tools/session73/write_session73.py"
+  ]
+ },
+ "restored_evidence": {
+  "source": "Session 72 local commit (refs/s72/local), blob-identical",
+  "session71": [
+   "docs/audit/evidence/session71/compile_official.meta",
+   "docs/audit/evidence/session71/focused_maven.meta",
+   "docs/audit/evidence/session71/p1_stack_cache/familyCommutant68__5_3_4_0.tsv",
+   "docs/audit/evidence/session71/p1_stack_cache/localGauge68__1_4.tsv",
+   "docs/audit/evidence/session71/p1_stack_cache/majoranaProduct67__5_3_4_1.tsv",
+   "docs/audit/evidence/session71/p1_stack_cache/manifest.tsv",
+   "docs/audit/evidence/session71/p1_stack_cache/productTriple67__5_3_4_3_1.tsv",
+   "docs/audit/evidence/session71/p1_stack_cache/profile.tsv",
+   "docs/audit/evidence/session71/p1_stack_cache/speciesPolarisation67__3_4.tsv",
+   "docs/audit/evidence/session71/p1_stack_cache/spinTransport63__3_4.tsv",
+   "docs/audit/evidence/session71/p1_stack_run.meta",
+   "docs/audit/evidence/session71/post_verify_isolation_grep.txt",
+   "docs/audit/evidence/session71/typed_graph_export.meta",
+   "docs/audit/evidence/session71/verify_session71.json",
+   "docs/audit/evidence/session71/verify_session71.meta"
+  ],
+  "session72": [
+   "docs/audit/evidence/session72/compile_official.log.txt",
+   "docs/audit/evidence/session72/compile_official.meta",
+   "docs/audit/evidence/session72/focused_maven.log.txt",
+   "docs/audit/evidence/session72/focused_maven.meta",
+   "docs/audit/evidence/session72/p1_stack_cache/combinedCarrier63__5_3_4.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/familyCommutant68__5_3_4_0.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/localGauge68__1_4.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/majoranaProduct67__5_3_4_1.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/manifest.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/mtwoCertificate71__6_11_10.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/mtwoCertificate71__7_11_10.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/mtwoCertificate72__8_11_10.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/productTriple67__5_3_4_3_1.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/profile.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/speciesPolarisation67__3_4.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/spinTopology72__0.tsv",
+   "docs/audit/evidence/session72/p1_stack_cache/spinTransport63__3_4.tsv",
+   "docs/audit/evidence/session72/p1_stack_run.log.txt",
+   "docs/audit/evidence/session72/p1_stack_run.meta",
+   "docs/audit/evidence/session72/preregistration/PR-DT-1.md",
+   "docs/audit/evidence/session72/preregistration/PR-P1-1.md",
+   "docs/audit/evidence/session72/preregistration/PR-SH-0.md",
+   "docs/audit/evidence/session72/typed_graph_export.log.txt",
+   "docs/audit/evidence/session72/typed_graph_export.meta",
+   "docs/audit/evidence/session72/verify_session72.json",
+   "docs/audit/evidence/session72/verify_session72.log.txt",
+   "docs/audit/evidence/session72/verify_session72.meta"
+  ]
+ },
+ "files": [
+  {
+   "path": "docs/audit/evidence/session73/compile_official.log.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "docs/audit/evidence/session73/compile_official.meta",
+   "sha256": "5985238567051354d67ebc9b0c2de63d7b89b91486b52ca5a58997907691e1b4"
+  },
+  {
+   "path": "docs/audit/evidence/session73/focused_maven.log.txt",
+   "sha256": "f597e2712213924311efb8e4b606b1fac10f17b92528322de1c39d8a629805d8"
+  },
+  {
+   "path": "docs/audit/evidence/session73/focused_maven.meta",
+   "sha256": "6ea3fc87d5b93a4d87d5ed6803e6baf6a617deb79f91ed39b5cd1a2fcc83000c"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack.log.txt",
+   "sha256": "600791164e9fb1e7d8d8fce9fa4205713b1fc35816a5f428130f5bc5be8b82c6"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/combinedCarrier63__5_3_4.tsv",
+   "sha256": "0a8e8b5ed44e8bd57de81a5d455a3663a9f58cfe0226c3d2454314cff720d19a"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/faceNormalisation73__3_4.tsv",
+   "sha256": "9352188b1c8b8a60dacc6e11c2cf609fc337cb00b93e983d6d3b4dc41d80c037"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/familyCommutant68__5_3_4_0.tsv",
+   "sha256": "4ca33e551edea6d18a41503a1ebe03e8093f3b3798a469b0618070ba441686e8"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/kdFirstOrder73__3_1.tsv",
+   "sha256": "96d4473ca364af412193fb6449d42b981777d9e74e5a919999051e1b7cda3dc8"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/localGauge68__1_4.tsv",
+   "sha256": "42dd900b60462ffec807db9818ffa402a12726c4b6a7cc37c22b4ccf6b921342"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/majoranaProduct67__5_3_4_1.tsv",
+   "sha256": "6ebf433c70193bfd76d4345c0c9f475b6414fd973bfbe59f56584355f811fa33"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/manifest.tsv",
+   "sha256": "b02eac3e951102ec7744db2a4003bebd1ca5fe16433489a89ed7f1bab66d2d3e"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/mtwoCertificate71__6_11_10.tsv",
+   "sha256": "f50d3961d37170cca7c3a324caf7ec53bd6e094bf6a99530649a13848a6091f2"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/mtwoCertificate71__7_11_10.tsv",
+   "sha256": "1874fc965780fe3885e67c51ffba011bfb7abeb9e99fb92661ffdd2c8911b371"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/mtwoCertificate72__8_11_10.tsv",
+   "sha256": "6a3d7024633f3e185a8bcb62b82e442e3a380c101659cd22520a15727e90deab"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/p1Bridge73__5_3_4.tsv",
+   "sha256": "1f7cb7a018153c7ad9b17d7d1f5a198858e8d3a8df786b1acba621990c87a272"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/p1HyperchargeX7b73__5_3_4.tsv",
+   "sha256": "dd91e72dd018ef91f05a7e40b6efea2d4727c4aa528c2f0c490d034b9c9585c9"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/p1Internal73__5_3_4.tsv",
+   "sha256": "b46314cd478fbc45bd1f4aeb07f51d73caaafa17474cba27744fcb4087dbffdf"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/p1Mu2Domain73__5_3_4.tsv",
+   "sha256": "ab25b6388b4f4d2c12b6be8cd8d7f20c2a05ff552d7b14529e93d355b251a407"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/productTriple67__5_3_4_3_1.tsv",
+   "sha256": "4a8c154a4005ee80d752475500561d57f565bec5617ed616256a0418470620a4"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/profile.tsv",
+   "sha256": "5ae7b2f54bccab4e6cd80c7973efdba273e13776c35534a15d319d042218fb49"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/routeB73__3_4.tsv",
+   "sha256": "c18a32b3e36561d77f68de5fa6a5dde9c7dfb26770e1af61af6d770de1a3f8aa"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/speciesPolarisation67__3_4.tsv",
+   "sha256": "571eb9bc9af0dfa0104adbcc63baead836a7a8d7287225ea7c71df81d5dd8e45"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/spinTopology72__0.tsv",
+   "sha256": "493caf29899fc07ad0979999239a37f2a79222b7f155a9646eefe621138eaccd"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_cache/spinTransport63__3_4.tsv",
+   "sha256": "b901dddeaef8721aba72b29735f80b08311b611c8d553d2f27ae28303bf3c9c2"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_run.meta",
+   "sha256": "f9fa2fe71d0cf384d693a6d443cfe24cf8e9c008fce40dc82a170bf87f9775b5"
+  },
+  {
+   "path": "docs/audit/evidence/session73/p1_stack_start.txt",
+   "sha256": "6a431aa24c54e685fca6d57feff83abeffa482e43f6da7c3f5972c5ad2f24097"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-DT-2.md",
+   "sha256": "1e87fde25ec2c978126bbbc9249c7b622d565cf0ff1c3bb4c1018dde74acefe1"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-MIN.md",
+   "sha256": "d184febcfd78c82afc3b5b25c931d94982e24578a6914c8b671a34f5e25be51c"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-P1-2.md",
+   "sha256": "5e06d129c6ba9724de06875538485d2cf227ee57fb18187d76ccde36b75daa5b"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-P7-2.md",
+   "sha256": "570765320aebec7ff398a916dd23b19ee2b11cb6e94a36e20550d934ee458fde"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-P7-3.md",
+   "sha256": "fcb60e93aee04038c10d5ac6555f0d252c550f217636764d182e58f332da2685"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-P8-2.md",
+   "sha256": "4635e5ae10daee1b329c923d0b6b1fdd5fad37744119b38f8174413c503f3748"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-P8-3.md",
+   "sha256": "1dced517ce6dfd82e98f7caadc73f7e178366dfc4148d5f3ff5c676fc66693d0"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-P9-2.md",
+   "sha256": "50a36f54ab157e019de3a3d2f4afccb9e44f055a1512409190e6feed16d7110a"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-P9-3.md",
+   "sha256": "22d3e2d2e8a52f7399b5de04d69e0a800b448c824732d254a9e3760acaa79177"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-SEQ.md",
+   "sha256": "5b0508ddb5451d62a64fb38e44ce7b8119388fbec83f412aaef00e042ea894e5"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-SH-1.md",
+   "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a"
+  },
+  {
+   "path": "docs/audit/evidence/session73/preregistration/PR-X7b.md",
+   "sha256": "f49ebb017d9558b50cd0267ab8b83633b03132390b3c484d5eff004da20bccc9"
+  },
+  {
+   "path": "docs/audit/evidence/session73/typed_graph_export.meta",
+   "sha256": "342f3be385a9e117ca25a29a9f3c2a32f3e94e6806880d61ed8f9acb99fe1577"
+  },
+  {
+   "path": "docs/audit/evidence/session73/verify_session73.log.txt",
+   "sha256": "4d2b59118fe0a7eca76f194487352f2544361718f9242d0c72be1c2b1901bdc1"
+  }
+ ]
+}

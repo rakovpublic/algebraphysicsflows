@@ -1,0 +1,16 @@
+PASS 0 pax_global_header absent from the checked tree (STAGED) and the working tree, ignored; pre-commit hook present, executable and installed
+PASS 1 evidence present: Session 71 restored set + Session 72 compile/stack/focused/graph metadata and pre-registration files
+PASS 2 comparator isolation: only Session71StructGate.java names the comparator (verifiers exempt); no Session 72 main source contains a comparator witness literal (witnesses are computed natively; '6Y:primitive' is the agreed format label)
+PASS 3 pre-registration: every ledger entry's SHA-256 matches its principle file; PR-SH-0, PR-P1-1, PR-DT-1 registered
+PASS 4 A0 = Peirce-0(E22) (10 real); B inertia (1,9); r_u reflection with r_u u = -u; -r_u is a Jordan automorphism, r_u is not; r_u preserves the Jordan triple; Fix(J0) = u-perp + i u is B-definite (0,10) (one complex doublet + one complex triplet); su(3) = stab(e1) (8) Casimir on A0: kernel 4 (doublet directions), rank 6 (triplets)
+PASS 5 Der(O) = 14, antisymmetric (orthogonal action: 8v real, vector-like); stab(e1) = 8 with a 2-dim invariant subspace (8 = 1+1+3+3bar under su(3)); (D,D,D) local triality triples
+PASS 6 Freudenthal quartic: among (ab - T(A,B))^2, aN(A), bN(B), T(A#,B#) the combination annihilated by all 54 infinitesimal generators phi'(C), psi'(D) is unique, (1, 4, 4, -4) (exact rational evaluation at 2 seeded points; the symbolic identity itself is the Java operation)
+PASS 7 S^3 x I slab (own prism triangulation of bd(Delta^4) x I): f-vector (10,35,60,55,20), Z2 Betti (1,0,0,1,0), relative (0,1,0,0,1), chi = 0: H^1 = H^2 = 0 so the spin lift exists and is unique; any flat-bundle Kaehler-Dirac index (rank x chi) vanishes
+PASS 8 CFS: local S-unitaries U_x (Cayley transforms) preserve the Bargmann invariant tr P(x,y)P(y,z)P(z,x) = -13 - 33i (non-real: kernel transport is not pure gauge)
+PASS 9 spectral action (PR-P1-1): lambda = b f0 / 2 > 0 natively; mu^2 = e f0 - 2 a f2 Lambda^2 takes both signs, flipping at Lambda^2 = e f0 / (2 a f2): UNDERDETERMINED
+PASS 10 single-field phase diagram on the frame (r(e1) = 1/6, r(e1+f) = 1/12): bounded iff c > -6b (b > 0); rank-1 minimum for c < 0, rank-2 for c > 0, degenerate at c = 0; witness rows reproduced (the frame ratios themselves are Java-computed, not rebuilt here)
+PASS 11 P1 stack: all entries OK, cache hashes match the (op, input)-keyed manifest; the six Session 71 entries REPRODUCED; m = 8 certificate arithmetic exact (independent lambda_max(A_8) NOT_RUN_RESOURCE_LIMIT in Python)
+PASS 12 typed graph v7 (589 nodes, 0 violations): independent re-propagation reproduces every node status (author + all extensions); recomputed STRUCT table (codes, comparator codes, blocking, outcomes) equals the Java table for all nine paths; X18.* NONE, X19 NONE + NATIVE_RESOLUTION; all nine paths BLOCKED (author)
+PASS 13 gate mutation tests: a tampered S1 witness on P7 gives comparator code 2 and blocks S1; an empty comparator gives code 3 on every witnessed component and no path is DERIVED
+PASS 14 task records: T3301..T3470 exactly once, closed status enum, NO_GO sub-labels, path and STRUCT tags
+SUMMARY 15/15 PASS in 23.5 s

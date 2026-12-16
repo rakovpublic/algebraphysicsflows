@@ -1,0 +1,542 @@
+{
+ "schema": "extension_register_v8",
+ "session": 73,
+ "date": "2026-12-16",
+ "basis_head": "c563872f3b6e665e1a842e2b444d01f11f4251b6",
+ "operation": "CCDRFinitePath.typed-graph-73 (Session73TypedGraph)",
+ "adoption_states": [
+  "NONE",
+  "PROVISIONAL",
+  "ADOPTED"
+ ],
+ "author_decisions": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL",
+  "X4": "ADOPTED"
+ },
+ "decided_by": "author",
+ "author_approved_all": false,
+ "resolution_semantics": "resolution (NATIVE_RESOLUTION) is metadata about a native proof; it never changes adoption and never enables an extension",
+ "extensions": [
+  {
+   "id": "X1a",
+   "adoption": "PROVISIONAL",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 5,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X1b",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 3,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X2",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 7,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X3",
+   "adoption": "PROVISIONAL",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 5,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X4",
+   "adoption": "ADOPTED",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 4,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X5",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "one taste: route (b) gives taste multiplicity 2 (T3487/T3488) - not natively resolved",
+   "conditional_nodes_all_extensions": 15,
+   "struct73_nodes_conditional_on_it": [
+    "P1.STRUCT73.S3",
+    "P1.STRUCT73.S5",
+    "P1.STRUCT73.S6"
+   ]
+  },
+  {
+   "id": "X6",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 21,
+   "struct73_nodes_conditional_on_it": [
+    "P1.STRUCT73.S3",
+    "P1.STRUCT73.S5",
+    "P1.STRUCT73.S6",
+    "P1.STRUCT73.S8"
+   ]
+  },
+  {
+   "id": "X7a",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 52,
+   "struct73_nodes_conditional_on_it": [
+    "P1.STRUCT73.S1",
+    "P1.STRUCT73.S2",
+    "P1.STRUCT73.S3",
+    "P1.STRUCT73.S4",
+    "P1.STRUCT73.S5",
+    "P1.STRUCT73.S6"
+   ]
+  },
+  {
+   "id": "X7b",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "hypercharge sign: both signs admissible and exchanged by a native symmetry (PR-X7b, T3501)",
+   "conditional_nodes_all_extensions": 51,
+   "struct73_nodes_conditional_on_it": [
+    "P1.STRUCT73.S1",
+    "P1.STRUCT73.S2",
+    "P1.STRUCT73.S3",
+    "P1.STRUCT73.S4",
+    "P1.STRUCT73.S5",
+    "P1.STRUCT73.S6"
+   ]
+  },
+  {
+   "id": "X8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 3,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "H1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 10,
+   "struct73_nodes_conditional_on_it": [
+    "P1.STRUCT73.S7",
+    "P1.STRUCT73.S8"
+   ]
+  },
+  {
+   "id": "H2",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "Y1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 7,
+   "struct73_nodes_conditional_on_it": [
+    "P1.STRUCT73.S8"
+   ]
+  },
+  {
+   "id": "X10.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "tripotent/frame selection on P7",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 38,
+   "struct73_nodes_conditional_on_it": [
+    "P7.STRUCT73.S1",
+    "P7.STRUCT73.S2",
+    "P7.STRUCT73.S3",
+    "P7.STRUCT73.S4",
+    "P7.STRUCT73.S5",
+    "P7.STRUCT73.S6",
+    "P7.STRUCT73.S7",
+    "P7.STRUCT73.S8",
+    "P7.STRUCT73.S9"
+   ]
+  },
+  {
+   "id": "X10.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "tripotent/frame selection on P8",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 38,
+   "struct73_nodes_conditional_on_it": [
+    "P8.STRUCT73.S1",
+    "P8.STRUCT73.S2",
+    "P8.STRUCT73.S3",
+    "P8.STRUCT73.S4",
+    "P8.STRUCT73.S5",
+    "P8.STRUCT73.S6",
+    "P8.STRUCT73.S7",
+    "P8.STRUCT73.S8",
+    "P8.STRUCT73.S9"
+   ]
+  },
+  {
+   "id": "X10.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "tripotent/frame selection on P9",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 38,
+   "struct73_nodes_conditional_on_it": [
+    "P9.STRUCT73.S1",
+    "P9.STRUCT73.S2",
+    "P9.STRUCT73.S3",
+    "P9.STRUCT73.S4",
+    "P9.STRUCT73.S5",
+    "P9.STRUCT73.S6",
+    "P9.STRUCT73.S7",
+    "P9.STRUCT73.S8",
+    "P9.STRUCT73.S9"
+   ]
+  },
+  {
+   "id": "X11",
+   "adoption": "NONE",
+   "resolution": "NATIVE_RESOLUTION",
+   "scope": "charge lattice / hypercharge normalisation (resolved natively: Z6, T3044; kept for audit)",
+   "session_added": 70,
+   "note": "charge lattice / hypercharge normalisation: resolution NATIVE_RESOLUTION (Z6, S70 T3044), kept for audit",
+   "conditional_nodes_all_extensions": 1,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X12.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SpatialDimensionBridge on P7",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X12.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SpatialDimensionBridge on P8",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X12.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SpatialDimensionBridge on P9",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X13",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "H3(C) -> H3(O) embedding unit (P9)",
+   "session_added": 70,
+   "note": "H3(C)->H3(O) embedding unit (P9): G2 transitive on S^6 with stabiliser su(3) = colour; within-orbit ORBIT_INVARIANT, choice not selected",
+   "conditional_nodes_all_extensions": 8,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X14",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "U(5) -> SM orbit-type selection: mixed vector/line stabiliser type V(e1) & L(e2) (including the determinant-phase / volume-form condition)",
+   "session_added": 71,
+   "note": "orbit type of the second tripotent: induced single-field quartic gamma = 2/27 > 0 selects the rank-2 orbit e1+f (T3547) - native sign, adverse; adoption NONE",
+   "conditional_nodes_all_extensions": 71,
+   "struct73_nodes_conditional_on_it": [
+    "P7.STRUCT73.S1",
+    "P7.STRUCT73.S2",
+    "P7.STRUCT73.S3",
+    "P7.STRUCT73.S4",
+    "P7.STRUCT73.S5",
+    "P7.STRUCT73.S7",
+    "P7.STRUCT73.S8",
+    "P7.STRUCT73.S9",
+    "P8.STRUCT73.S1",
+    "P8.STRUCT73.S2",
+    "P8.STRUCT73.S3",
+    "P8.STRUCT73.S4",
+    "P8.STRUCT73.S5",
+    "P8.STRUCT73.S7",
+    "P8.STRUCT73.S8",
+    "P8.STRUCT73.S9",
+    "P9.STRUCT73.S1",
+    "P9.STRUCT73.S2",
+    "P9.STRUCT73.S3",
+    "P9.STRUCT73.S4",
+    "P9.STRUCT73.S5",
+    "P9.STRUCT73.S7",
+    "P9.STRUCT73.S8",
+    "P9.STRUCT73.S9"
+   ]
+  },
+  {
+   "id": "X15",
+   "adoption": "NONE",
+   "resolution": "NATIVE_RESOLUTION",
+   "scope": "Peirce-0 real structure (natively resolved up to the U(1)_k phase orbit: so(10)-compatible J0, J0^2 = +1; kept for audit)",
+   "session_added": 71,
+   "note": "Peirce-0 real structure: so(10)-compatible J0 unique up to phase, J0^2 = +1 -> one complex doublet; resolution NATIVE_RESOLUTION (orbit-invariant), adoption NONE",
+   "conditional_nodes_all_extensions": 1,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X16.P1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P1",
+   "session_added": 71,
+   "note": "three-family mechanism on P1 (OPEN)",
+   "conditional_nodes_all_extensions": 6,
+   "struct73_nodes_conditional_on_it": [
+    "P1.STRUCT73.S6"
+   ]
+  },
+  {
+   "id": "X16.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P7",
+   "session_added": 71,
+   "note": "three-family mechanism on P7 (OPEN)",
+   "conditional_nodes_all_extensions": 7,
+   "struct73_nodes_conditional_on_it": [
+    "P7.STRUCT73.S6"
+   ]
+  },
+  {
+   "id": "X16.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P8",
+   "session_added": 71,
+   "note": "three-family mechanism on P8 (OPEN)",
+   "conditional_nodes_all_extensions": 7,
+   "struct73_nodes_conditional_on_it": [
+    "P8.STRUCT73.S6"
+   ]
+  },
+  {
+   "id": "X16.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P9",
+   "session_added": 71,
+   "note": "three-family mechanism on P9 (OPEN; e7 route vector-like)",
+   "conditional_nodes_all_extensions": 7,
+   "struct73_nodes_conditional_on_it": [
+    "P9.STRUCT73.S6"
+   ]
+  },
+  {
+   "id": "X17",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "candidate: independent link variables (imposed connection); not native S10",
+   "session_added": 71,
+   "note": "independent link variables; no native S10 route succeeded in Session 73 (relaxed first order needs dropping the first-order condition; twist fails)",
+   "conditional_nodes_all_extensions": 21,
+   "struct73_nodes_conditional_on_it": [
+    "P1.STRUCT73.S10",
+    "P7.STRUCT73.S10",
+    "P8.STRUCT73.S10",
+    "P9.STRUCT73.S10"
+   ]
+  },
+  {
+   "id": "X18.P1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "sign data of the effective potential on P1 (sign c / I3 coefficient, sign beta, sign mu^2, sign of the triplet-mass operator) when the path action does not fix them",
+   "session_added": 72,
+   "note": "P1 vacuum: mu^2 < 0 natively inside the heat-kernel domain Lambda^2 > C_Y f0/(2 f2) ||D_F||^2, C_Y = 6 (T3497); outside undetermined",
+   "conditional_nodes_all_extensions": 2,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X18.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "sign data of the effective potential on P7 (sign c / I3 coefficient, sign beta, sign mu^2, sign of the triplet-mass operator) when the path action does not fix them",
+   "session_added": 72,
+   "note": "EWSB vacuum / triplet fate on P7",
+   "conditional_nodes_all_extensions": 7,
+   "struct73_nodes_conditional_on_it": [
+    "P7.STRUCT73.S9"
+   ]
+  },
+  {
+   "id": "X18.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "sign data of the effective potential on P8 (sign c / I3 coefficient, sign beta, sign mu^2, sign of the triplet-mass operator) when the path action does not fix them",
+   "session_added": 72,
+   "note": "EWSB vacuum / triplet fate on P8",
+   "conditional_nodes_all_extensions": 7,
+   "struct73_nodes_conditional_on_it": [
+    "P8.STRUCT73.S9"
+   ]
+  },
+  {
+   "id": "X18.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "sign data of the effective potential on P9 (sign c / I3 coefficient, sign beta, sign mu^2, sign of the triplet-mass operator) when the path action does not fix them",
+   "session_added": 72,
+   "note": "EWSB vacuum / triplet fate on P9",
+   "conditional_nodes_all_extensions": 7,
+   "struct73_nodes_conditional_on_it": [
+    "P9.STRUCT73.S9"
+   ]
+  },
+  {
+   "id": "X19",
+   "adoption": "NONE",
+   "resolution": "NATIVE_RESOLUTION",
+   "scope": "spin-lift / spin-structure class of the P1 face transport: not needed, H^1(M; Z2) = 0 and H^2(M; Z2) = 0 on the slab carrier (unique spin structure); kept for audit",
+   "session_added": 72,
+   "note": "slab spin lift: NATIVE_RESOLUTION (H^1 = H^2 = 0 with Z2 coefficients on S^3 x I, T3416); adoption NONE",
+   "conditional_nodes_all_extensions": 1,
+   "struct73_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X20.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "bosonic W-valued selector carrier on P7 separate from the fermionic W-valued matter (statistics separation not derived natively)",
+   "session_added": 73,
+   "note": "bosonic W-valued selector carrier on P7 (CDT vertex 0-cochains definable; not separated natively from the fermionic W; T3516)",
+   "conditional_nodes_all_extensions": 4,
+   "struct73_nodes_conditional_on_it": [
+    "P7.STRUCT73.S1",
+    "P7.STRUCT73.S7"
+   ]
+  },
+  {
+   "id": "X21.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "Peirce relation of the second selector on P7: V1 (colinear, stabiliser g'') rather than V0 (orthogonal, u(4))",
+   "session_added": 73,
+   "note": "selector-pair relation on P7: UNDERDETERMINED (tau_A blind, tau_B mixed minimisers; T3520)",
+   "conditional_nodes_all_extensions": 4,
+   "struct73_nodes_conditional_on_it": [
+    "P7.STRUCT73.S1",
+    "P7.STRUCT73.S2"
+   ]
+  },
+  {
+   "id": "X20.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "bosonic W-valued selector carrier on P8 separate from the fermionic W-valued matter (statistics separation not derived natively)",
+   "session_added": 73,
+   "note": "bosonic W-valued selector carrier on P8 (causal-set element data; T3516)",
+   "conditional_nodes_all_extensions": 4,
+   "struct73_nodes_conditional_on_it": [
+    "P8.STRUCT73.S1",
+    "P8.STRUCT73.S7"
+   ]
+  },
+  {
+   "id": "X21.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "Peirce relation of the second selector on P8: V1 (colinear, stabiliser g'') rather than V0 (orthogonal, u(4))",
+   "session_added": 73,
+   "note": "selector-pair relation on P8: natively ORTHOGONAL at sigma8 = +1 (T3522) - adopting colinear overrides a falsification",
+   "conditional_nodes_all_extensions": 4,
+   "struct73_nodes_conditional_on_it": [
+    "P8.STRUCT73.S1",
+    "P8.STRUCT73.S2"
+   ]
+  },
+  {
+   "id": "X20.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "bosonic W-valued selector carrier on P9 separate from the fermionic W-valued matter (statistics separation not derived natively)",
+   "session_added": 73,
+   "note": "bosonic W-valued selector carrier on P9 (CFS frame data; T3516)",
+   "conditional_nodes_all_extensions": 4,
+   "struct73_nodes_conditional_on_it": [
+    "P9.STRUCT73.S1",
+    "P9.STRUCT73.S7"
+   ]
+  },
+  {
+   "id": "X21.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "Peirce relation of the second selector on P9: V1 (colinear, stabiliser g'') rather than V0 (orthogonal, u(4))",
+   "session_added": 73,
+   "note": "selector-pair relation on P9: natively ORTHOGONAL under L_B (T3524) - adopting colinear overrides a falsification",
+   "conditional_nodes_all_extensions": 4,
+   "struct73_nodes_conditional_on_it": [
+    "P9.STRUCT73.S1",
+    "P9.STRUCT73.S2"
+   ]
+  }
+ ]
+}

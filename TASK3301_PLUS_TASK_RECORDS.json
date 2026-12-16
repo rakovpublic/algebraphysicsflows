@@ -43,13 +43,13 @@
   "BLOCKED_WITH_EXACT_REASON": 7
  },
  "path_counts": {
-  "INFRA": 22,
-  "P1": 28,
-  "ALL": 29,
-  "SHARED": 59,
-  "P9": 9,
-  "P7": 9,
-  "P8": 14
+  "INFRA": 20,
+  "P1": 32,
+  "ALL": 28,
+  "SHARED": 53,
+  "P9": 10,
+  "P7": 18,
+  "P8": 9
  },
  "prompt_source": "docs/audit/SESSION72_PROMPT_T3301-T3470.md",
  "records": [
@@ -75,7 +75,7 @@
    "task": "T3303",
    "title": "AUDIT E2 — restore docs/audit/evidence/session71/ (P1 stack cache, manifest, isolation grep) by regenerating it from the Session 71 tools",
    "status": "PROVEN_AND_IMPLEMENTED",
-   "path": "INFRA",
+   "path": "P1",
    "struct": [],
    "result": "docs/audit/evidence/session71/ restored from the Session 71 commit 008992a (blob-identical; SHA-256 list kept); verify_session71.py now reports FAIL (not a crash) on missing stack evidence and tolerates later operation counts; verify_session72.py check 1 reports missing evidence as FAIL.",
    "evidence": "docs/audit/evidence/session72/t3304_restored_session71_sha256.txt; verify_session72 check 1"
@@ -205,7 +205,7 @@
    "task": "T3315",
    "title": "Write the Block A summary, and record the exact P1 stack state that Block F will use",
    "status": "PROVEN_AND_IMPLEMENTED",
-   "path": "INFRA",
+   "path": "P1",
    "struct": [],
    "result": "Block A summary in the Session 72 report.",
    "evidence": "SESSION72_REPORT_T3301_PLUS.md"
@@ -453,7 +453,7 @@
    "task": "T3336",
    "title": "Colour-breaking check, P1",
    "status": "OPEN",
-   "path": "SHARED",
+   "path": "P1",
    "struct": [
     "S1"
    ],
@@ -932,7 +932,7 @@
    "task": "T3379",
    "title": "P7 W-valued Kähler–Dirac operator (unblock T3211)",
    "status": "OPEN",
-   "path": "SHARED",
+   "path": "P7",
    "struct": [
     "S6"
    ],
@@ -943,7 +943,7 @@
    "task": "T3380",
    "title": "P7 taste and family route",
    "status": "NO_GO",
-   "path": "SHARED",
+   "path": "P7",
    "struct": [
     "S6"
    ],
@@ -955,7 +955,7 @@
    "task": "T3381",
    "title": "P7 dimension route (T3212)",
    "status": "OPEN",
-   "path": "SHARED",
+   "path": "P7",
    "struct": [
     "S6"
    ],
@@ -966,7 +966,7 @@
    "task": "T3382",
    "title": "P8 order-native multiplicity (T3213)",
    "status": "OPEN",
-   "path": "SHARED",
+   "path": "P8",
    "struct": [
     "S6"
    ],
@@ -977,7 +977,7 @@
    "task": "T3383",
    "title": "P9 N = 3 CFS minimiser route (T3214)",
    "status": "OPEN",
-   "path": "SHARED",
+   "path": "P9",
    "struct": [
     "S6"
    ],
@@ -1152,7 +1152,7 @@
    "task": "T3399",
    "title": "Reduction-residual links (CCDR-native)",
    "status": "OPEN",
-   "path": "P8",
+   "path": "P7",
    "struct": [
     "S10"
    ],
@@ -1163,7 +1163,7 @@
    "task": "T3400",
    "title": "Gauge algebra of reduction-residual links",
    "status": "OPEN",
-   "path": "P8",
+   "path": "P7",
    "struct": [
     "S10"
    ],
@@ -1240,7 +1240,7 @@
    "task": "T3407",
    "title": "P7 plaquette action (T3253) for each native non-flat candidate (Regge-induced, reduction-residual)",
    "status": "OPEN",
-   "path": "P8",
+   "path": "P7",
    "struct": [
     "S10"
    ],
@@ -1251,7 +1251,7 @@
    "task": "T3408",
    "title": "P7 link Higgs mechanism (T3252)",
    "status": "OPEN",
-   "path": "P8",
+   "path": "P7",
    "struct": [
     "S10"
    ],
@@ -1285,7 +1285,7 @@
    "task": "T3411",
    "title": "P1 local gauge fields",
    "status": "PARTIALLY_PROVEN",
-   "path": "ALL",
+   "path": "P1",
    "struct": [
     "S10"
    ],
@@ -1607,7 +1607,7 @@
    "task": "T3441",
    "title": "P9 frame + unit → selected flag (T3278)",
    "status": "OPEN",
-   "path": "P7",
+   "path": "P9",
    "struct": [],
    "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
    "evidence": "-"
@@ -1616,7 +1616,7 @@
    "task": "T3442",
    "title": "P9 CFS minimisers N = 5, 6 (T3282)",
    "status": "OPEN",
-   "path": "P7",
+   "path": "P9",
    "struct": [],
    "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
    "evidence": "-"
@@ -1625,7 +1625,7 @@
    "task": "T3443",
    "title": "P9 STRUCT row with Block B–E inputs",
    "status": "PROVEN_AND_IMPLEMENTED",
-   "path": "P7",
+   "path": "P9",
    "struct": [
     "S1",
     "S2",
@@ -1646,7 +1646,7 @@
    "task": "T3444",
    "title": "P7 κ as time reversal (T3257)",
    "status": "OPEN",
-   "path": "P8",
+   "path": "P7",
    "struct": [],
    "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
    "evidence": "-"
@@ -1655,7 +1655,7 @@
    "task": "T3445",
    "title": "P7 asynchronous reduction compatibility (T3258)",
    "status": "OPEN",
-   "path": "P8",
+   "path": "P7",
    "struct": [],
    "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
    "evidence": "-"
@@ -1664,7 +1664,7 @@
    "task": "T3446",
    "title": "P7 exotics (T3261) with fates",
    "status": "OPEN",
-   "path": "P8",
+   "path": "P7",
    "struct": [],
    "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
    "evidence": "-"
@@ -1673,7 +1673,7 @@
    "task": "T3447",
    "title": "P7 matter, Higgs and link fields assembled on [3,2] and [3,3]: the full structural field content per vertex and edge, through MAPs",
    "status": "OPEN",
-   "path": "P8",
+   "path": "P7",
    "struct": [],
    "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
    "evidence": "-"
@@ -1682,7 +1682,7 @@
    "task": "T3448",
    "title": "P7 STRUCT row",
    "status": "PROVEN_AND_IMPLEMENTED",
-   "path": "P8",
+   "path": "P7",
    "struct": [
     "S1",
     "S2",
@@ -1703,7 +1703,7 @@
    "task": "T3449",
    "title": "P8 sprinkling stability (T3270)",
    "status": "OPEN",
-   "path": "P9",
+   "path": "P8",
    "struct": [],
    "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); no timing measured.",
    "evidence": "-"
@@ -1712,7 +1712,7 @@
    "task": "T3450",
    "title": "P8 exotics (T3272) with fates",
    "status": "OPEN",
-   "path": "P9",
+   "path": "P8",
    "struct": [],
    "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
    "evidence": "-"
@@ -1721,7 +1721,7 @@
    "task": "T3451",
    "title": "P8 STRUCT row",
    "status": "PROVEN_AND_IMPLEMENTED",
-   "path": "P9",
+   "path": "P8",
    "struct": [
     "S1",
     "S2",
@@ -1941,5 +1941,131 @@
    "result": "git diff --check clean; commit with range, results, op count; next pointer T3471.",
    "evidence": "git log"
   }
- ]
+ ],
+ "path_tag_repair": {
+  "session": 73,
+  "task": "T3476",
+  "changes": [
+   {
+    "task": "T3303",
+    "from": "INFRA",
+    "to": "P1"
+   },
+   {
+    "task": "T3315",
+    "from": "INFRA",
+    "to": "P1"
+   },
+   {
+    "task": "T3336",
+    "from": "SHARED",
+    "to": "P1"
+   },
+   {
+    "task": "T3379",
+    "from": "SHARED",
+    "to": "P7"
+   },
+   {
+    "task": "T3380",
+    "from": "SHARED",
+    "to": "P7"
+   },
+   {
+    "task": "T3381",
+    "from": "SHARED",
+    "to": "P7"
+   },
+   {
+    "task": "T3382",
+    "from": "SHARED",
+    "to": "P8"
+   },
+   {
+    "task": "T3383",
+    "from": "SHARED",
+    "to": "P9"
+   },
+   {
+    "task": "T3399",
+    "from": "P8",
+    "to": "P7"
+   },
+   {
+    "task": "T3400",
+    "from": "P8",
+    "to": "P7"
+   },
+   {
+    "task": "T3407",
+    "from": "P8",
+    "to": "P7"
+   },
+   {
+    "task": "T3408",
+    "from": "P8",
+    "to": "P7"
+   },
+   {
+    "task": "T3411",
+    "from": "ALL",
+    "to": "P1"
+   },
+   {
+    "task": "T3441",
+    "from": "P7",
+    "to": "P9"
+   },
+   {
+    "task": "T3442",
+    "from": "P7",
+    "to": "P9"
+   },
+   {
+    "task": "T3443",
+    "from": "P7",
+    "to": "P9"
+   },
+   {
+    "task": "T3444",
+    "from": "P8",
+    "to": "P7"
+   },
+   {
+    "task": "T3445",
+    "from": "P8",
+    "to": "P7"
+   },
+   {
+    "task": "T3446",
+    "from": "P8",
+    "to": "P7"
+   },
+   {
+    "task": "T3447",
+    "from": "P8",
+    "to": "P7"
+   },
+   {
+    "task": "T3448",
+    "from": "P8",
+    "to": "P7"
+   },
+   {
+    "task": "T3449",
+    "from": "P9",
+    "to": "P8"
+   },
+   {
+    "task": "T3450",
+    "from": "P9",
+    "to": "P8"
+   },
+   {
+    "task": "T3451",
+    "from": "P9",
+    "to": "P8"
+   }
+  ]
+ }
 }

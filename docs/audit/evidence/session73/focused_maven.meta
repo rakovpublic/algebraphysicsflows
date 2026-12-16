@@ -1,0 +1,8 @@
+started_utc: 2026-12-16T17:39:22Z
+command: timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false
+exit: 0
+elapsed_s: 240
+result: 20 tests, 0 failures, 0 errors, 0 skipped (Session73CriticalDerivationTest 7 / 60.97 s, Session72CriticalDerivationTest 6 / 150.4 s, Session71CriticalDerivationTest 6 / 24.01 s, ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest 1 / 0.09 s)
+excluded: AlbertJordanPairExactTest NOT_RUN_RESOURCE_LIMIT; full suites NOT_RUN_RESOURCE_LIMIT
+sources_edited_between_compile_and_run: none
+note: Session72CriticalDerivationTest took 150.4 s here vs 21.7 s in the Session 72 run (same test source; not investigated)

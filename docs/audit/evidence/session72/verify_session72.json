@@ -1,0 +1,323 @@
+{
+ "session": 72,
+ "verifier": "tools/session72/verify_session72.py",
+ "tree": "STAGED",
+ "checks": [
+  {
+   "check": "0 pax_global_header absent from the checked tree (STAGED) and the working tree, ignored; pre-commit hook present, executable and installed",
+   "pass": true,
+   "detail": {
+    "tree": "dc75467e1536472a2e5a76498c302945e5354f7f",
+    "check_tree": {
+     "tree": "dc75467e1536472a2e5a76498c302945e5354f7f",
+     "pax_in_tree": false,
+     "pax_in_worktree": false,
+     "ignored": true,
+     "files_in_tree": 15919,
+     "ok": true
+    },
+    "hook_ok": true,
+    "hook_installed": true
+   }
+  },
+  {
+   "check": "1 evidence present: Session 71 restored set + Session 72 compile/stack/focused/graph metadata and pre-registration files",
+   "pass": true,
+   "detail": {
+    "missing": []
+   }
+  },
+  {
+   "check": "2 comparator isolation: only Session71StructGate.java names the comparator (verifiers exempt); no Session 72 main source contains a comparator witness literal (witnesses are computed natively; '6Y:primitive' is the agreed format label)",
+   "pass": true,
+   "detail": {
+    "readers": [
+     "groupimp/src/main/java/mathematics/topology/Session71StructGate.java"
+    ],
+    "hardcoded": [],
+    "scanned": 1319
+   }
+  },
+  {
+   "check": "3 pre-registration: every ledger entry's SHA-256 matches its principle file; PR-SH-0, PR-P1-1, PR-DT-1 registered",
+   "pass": true,
+   "detail": {
+    "entries": [
+     [
+      "PR-DT-1",
+      true
+     ],
+     [
+      "PR-P1-1",
+      true
+     ],
+     [
+      "PR-SH-0",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "check": "4 A0 = Peirce-0(E22) (10 real); B inertia (1,9); r_u reflection with r_u u = -u; -r_u is a Jordan automorphism, r_u is not; r_u preserves the Jordan triple; Fix(J0) = u-perp + i u is B-definite (0,10) (one complex doublet + one complex triplet); su(3) = stab(e1) (8) Casimir on A0: kernel 4 (doublet directions), rank 6 (triplets)",
+   "pass": true,
+   "detail": {
+    "A0": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "inertia_B": [
+     1,
+     9
+    ],
+    "aut(-r_u)_defects": 0,
+    "aut(r_u)_defects": 42,
+    "triple_defects": 0,
+    "inertia_FixJ0": [
+     0,
+     10
+    ],
+    "su3_dim": 8,
+    "casimir_kernel": 4
+   }
+  },
+  {
+   "check": "5 Der(O) = 14, antisymmetric (orthogonal action: 8v real, vector-like); stab(e1) = 8 with a 2-dim invariant subspace (8 = 1+1+3+3bar under su(3)); (D,D,D) local triality triples",
+   "pass": true,
+   "detail": {
+    "der": 14,
+    "stab_e1": 8,
+    "antisymmetric": true,
+    "su3_invariants_on_O": 2,
+    "triality_defects": 0
+   }
+  },
+  {
+   "check": "6 Freudenthal quartic: among (ab - T(A,B))^2, aN(A), bN(B), T(A#,B#) the combination annihilated by all 54 infinitesimal generators phi'(C), psi'(D) is unique, (1, 4, 4, -4) (exact rational evaluation at 2 seeded points; the symbolic identity itself is the Java operation)",
+   "pass": true,
+   "detail": {
+    "nullspace": [
+     "1",
+     "4",
+     "4",
+     "-4"
+    ],
+    "rows": 108,
+    "defects": 0
+   }
+  },
+  {
+   "check": "7 S^3 x I slab (own prism triangulation of bd(Delta^4) x I): f-vector (10,35,60,55,20), Z2 Betti (1,0,0,1,0), relative (0,1,0,0,1), chi = 0: H^1 = H^2 = 0 so the spin lift exists and is unique; any flat-bundle Kaehler-Dirac index (rank x chi) vanishes",
+   "pass": true,
+   "detail": {
+    "f": [
+     10,
+     35,
+     60,
+     55,
+     20
+    ],
+    "betti": [
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "relative": [
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "chi": 0
+   }
+  },
+  {
+   "check": "8 CFS: local S-unitaries U_x (Cayley transforms) preserve the Bargmann invariant tr P(x,y)P(y,z)P(z,x) = -13 - 33i (non-real: kernel transport is not pure gauge)",
+   "pass": true,
+   "detail": {
+    "unitary": true,
+    "B3": "-13 - 33*I",
+    "B3_gauged": "-13 - 33*I"
+   }
+  },
+  {
+   "check": "9 spectral action (PR-P1-1): lambda = b f0 / 2 > 0 natively; mu^2 = e f0 - 2 a f2 Lambda^2 takes both signs, flipping at Lambda^2 = e f0 / (2 a f2): UNDERDETERMINED",
+   "pass": true,
+   "detail": {
+    "rows": [
+     [
+      "1/2",
+      "1/2"
+     ],
+     [
+      "-1",
+      "1/2"
+     ],
+     [
+      "-1",
+      "1/2"
+     ],
+     [
+      "-1",
+      "2"
+     ]
+    ],
+    "flip": true
+   }
+  },
+  {
+   "check": "10 single-field phase diagram on the frame (r(e1) = 1/6, r(e1+f) = 1/12): bounded iff c > -6b (b > 0); rank-1 minimum for c < 0, rank-2 for c > 0, degenerate at c = 0; witness rows reproduced (the frame ratios themselves are Java-computed, not rebuilt here)",
+   "pass": true,
+   "detail": {
+    "rows": {
+     "(-1, 1, 3)": [
+      "1",
+      "2",
+      "-1/5",
+      "5/4"
+     ],
+     "(-1, 1, -3)": [
+      "1",
+      "1",
+      "-1/2",
+      "1/2"
+     ],
+     "(-1, 1, 0)": [
+      "1",
+      "0",
+      "-1/4",
+      "1"
+     ],
+     "(1, 1, 3)": [
+      "1",
+      "-1",
+      "0",
+      "5/4"
+     ],
+     "(-1, 1, -12)": [
+      "0",
+      "1",
+      "0",
+      "-1"
+     ]
+    }
+   }
+  },
+  {
+   "check": "11 P1 stack: all entries OK, cache hashes match the (op, input)-keyed manifest; the six Session 71 entries REPRODUCED; m = 8 certificate arithmetic exact (independent lambda_max(A_8) NOT_RUN_RESOURCE_LIMIT in Python)",
+   "pass": true,
+   "detail": {
+    "status": {
+     "spinTransport63 [3/4]": "OK",
+     "combinedCarrier63 [5, 3/4]": "OK",
+     "speciesPolarisation67 [3/4]": "OK",
+     "productTriple67 [5, 3/4, 3, 1]": "OK",
+     "majoranaProduct67 [5, 3/4, 1]": "OK",
+     "localGauge68 [1, 4]": "OK",
+     "familyCommutant68 [5, 3/4, 0]": "OK",
+     "mtwoCertificate71 [6, 11/10]": "OK",
+     "mtwoCertificate71 [7, 11/10]": "OK",
+     "spinTopology72 [0]": "OK",
+     "mtwoCertificate72 [8, 11/10]": "OK"
+    },
+    "hash_ok": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "m8": {
+     "s": "6121",
+     "L": "3560967080/259129861",
+     "U": "5816723/423279",
+     "p": "1197623/500000",
+     "q": "2395249/1000000",
+     "u": "26347739/10000000"
+    }
+   }
+  },
+  {
+   "check": "12 typed graph v7 (589 nodes, 0 violations): independent re-propagation reproduces every node status (author + all extensions); recomputed STRUCT table (codes, comparator codes, blocking, outcomes) equals the Java table for all nine paths; X18.* NONE, X19 NONE + NATIVE_RESOLUTION; all nine paths BLOCKED (author)",
+   "pass": true,
+   "detail": {
+    "status_diffs": [],
+    "struct_mismatch": [],
+    "adoption": {
+     "X18.P1": "NONE",
+     "X18.P7": "NONE",
+     "X18.P8": "NONE",
+     "X18.P9": "NONE",
+     "X19": "NONE"
+    },
+    "author": {
+     "P1": "BLOCKED",
+     "P2": "BLOCKED",
+     "P3": "BLOCKED",
+     "P4": "BLOCKED",
+     "P5": "BLOCKED",
+     "P6": "BLOCKED",
+     "P7": "BLOCKED",
+     "P8": "BLOCKED",
+     "P9": "BLOCKED"
+    }
+   }
+  },
+  {
+   "check": "13 gate mutation tests: a tampered S1 witness on P7 gives comparator code 2 and blocks S1; an empty comparator gives code 3 on every witnessed component and no path is DERIVED",
+   "pass": true,
+   "detail": {
+    "tampered_P7": [
+     2,
+     2
+    ],
+    "empty_cmp_P7": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     0,
+     3,
+     0,
+     3,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "check": "14 task records: T3301..T3470 exactly once, closed status enum, NO_GO sub-labels, path and STRUCT tags",
+   "pass": true,
+   "detail": {
+    "PROVEN_AND_IMPLEMENTED": 55,
+    "PARTIALLY_PROVEN": 20,
+    "PROVEN_COMPUTER_ASSISTED": 6,
+    "OPEN": 71,
+    "NO_GO": 11,
+    "BLOCKED_WITH_EXACT_REASON": 7
+   }
+  }
+ ],
+ "passed": 15,
+ "total": 15,
+ "seconds": 23.5,
+ "never_calls_java": true
+}

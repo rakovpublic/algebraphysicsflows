@@ -1,0 +1,2304 @@
+{
+ "session": 73,
+ "date": "2026-12-16",
+ "branch": "ccdr-derivation-audit",
+ "input_head": "c563872f3b6e665e1a842e2b444d01f11f4251b6",
+ "SM": "NOT_DERIVED",
+ "structural_sm": {
+  "P1": "BLOCKED",
+  "P7": "BLOCKED",
+  "P8": "BLOCKED",
+  "P9": "BLOCKED"
+ },
+ "gates_passed": "0/54",
+ "author_decisions": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL",
+  "X4": "ADOPTED"
+ },
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session",
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "next_task": "T3641",
+ "enum": [
+  "PROVEN_AND_IMPLEMENTED",
+  "PROVEN_COMPUTER_ASSISTED",
+  "PARTIALLY_PROVEN",
+  "CONDITIONAL",
+  "NUMERICAL",
+  "FALSIFIED",
+  "NO_GO",
+  "BLOCKED_WITH_EXACT_REASON",
+  "OPEN"
+ ],
+ "no_go_sublabels": [
+  "UNDERDETERMINED",
+  "NO_GO_SCOPED"
+ ],
+ "status_counts": {
+  "PROVEN_AND_IMPLEMENTED": 51,
+  "PROVEN_COMPUTER_ASSISTED": 35,
+  "NO_GO": 15,
+  "CONDITIONAL": 3,
+  "PARTIALLY_PROVEN": 16,
+  "BLOCKED_WITH_EXACT_REASON": 8,
+  "FALSIFIED": 6,
+  "OPEN": 36
+ },
+ "path_counts": {
+  "INFRA": 25,
+  "P1": 28,
+  "ALL": 22,
+  "SHARED": 71,
+  "P7": 14,
+  "P8": 5,
+  "P9": 5
+ },
+ "preregistration_commit": "642d0f2fedf2f67d6a2ad6b4d35a50bd8a1070df",
+ "prompt_source": "docs/audit/SESSION73_PROMPT_T3471-T3640.md",
+ "records": [
+  {
+   "task": "T3471",
+   "title": "Inspect the live repository",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "HEAD c563872 (parent 7706b2e), branch ccdr-derivation-audit, clean; author metadata Dmytro Rakovskyi; T3471-T3640 unused (no record, ledger or source mentions).",
+   "evidence": "git log/status; TASK3471_PLUS_BASELINE.json"
+  },
+  {
+   "task": "T3472",
+   "title": "AUDIT F1 (pax, 12th) — untrack pax_global_header",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "pax_global_header untracked (git rm --cached; 12th recurrence), working copy removed, .gitignore + tools/hooks/pre-commit (mode 644 in the input tree restored to 755, installed); delivery is git archive --format=zip only; tools/session73/check_tree.py runs inside the verifier.",
+   "evidence": "verify_session73 check 0; SESSION73_HANDOFF.md"
+  },
+  {
+   "task": "T3473",
+   "title": "AUDIT F1 (evidence, 2nd loss) — create a single top-level evidence bundle docs/audit/TASK3471_PLUS_EVIDENCE_BUNDLE.json",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "docs/audit/TASK3471_PLUS_EVIDENCE_BUNDLE.json inlines the compile / focused / stack logs (text), the P1 stack manifest with SHA-256, the pre-registration files, the isolation grep and the restored Session 71/72 evidence; verifiers read the bundle first. docs/audit/evidence/session71 and session72 restored blob-identically from the Session 72 local commit.",
+   "evidence": "TASK3471_PLUS_EVIDENCE_BUNDLE.json; verify_session73 check 1"
+  },
+  {
+   "task": "T3474",
+   "title": "AUDIT F2 — two-commit pre-registration protocol",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Two-commit protocol: commit 1 642d0f2f 'prereg: ...' (12 principle files + ledger only, 16:30:38Z), commit 2 = operations + results; the verifier checks hashes, strict ancestry and immutability of the principle files.",
+   "evidence": "verify_session73 check 3; TASK3471_PLUS_PREREGISTRATION_LEDGER.json"
+  },
+  {
+   "task": "T3475",
+   "title": "Reproduce the baseline once",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Baseline reproduced once: clean compile exit 0 (22 s); verify_session72 11/15 (FAIL 0, 1, 3, 11, all packaging/evidence, as audited); focused S72 + S71 + catalogue 13/13 in 45.5 s.",
+   "evidence": "TASK3471_PLUS_BASELINE.json"
+  },
+  {
+   "task": "T3476",
+   "title": "AUDIT F11 — repair the path tags in the Session 72 records and gap register (T3399, T3400 → P7; T3407, T3408 → P7; T3441, T3442 → P9; Block ",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Session 72 path tags repaired (24 records: T3399, T3400, T3407, T3408 -> P7; T3441-T3443 -> P9; Block D routes T3379-T3383 -> P7/P8/P9; P1-titled tasks -> P1); gap register updated; records72.path_fix + verifier check of keyword/tag agreement for Sessions 72 and 73.",
+   "evidence": "TASK3301_PLUS_TASK_RECORDS.json (path_tag_repair); verify_session73 check 4"
+  },
+  {
+   "task": "T3477",
+   "title": "Register v8",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [
+    "S1",
+    "S2",
+    "S7"
+   ],
+   "result": "Register v8: states carried (X1a PROVISIONAL, X3 PROVISIONAL alpha > 7/12, X4 ADOPTED, X11/X15/X19 NATIVE_RESOLUTION); new X20.P7/P8/P9 and X21.P7/P8/P9 with adoption NONE (attacked natively in Block C).",
+   "evidence": "TASK3471_PLUS_EXTENSION_REGISTER.json; typed graph v8"
+  },
+  {
+   "task": "T3478",
+   "title": "Author Decision Packet v6",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Decision Packet v6: S9a/S9b, S11, X17 carried; new items X20, X21 and 'are P7/P8/P9 independent paths?' (rows now differ in S1/S2 blockers only).",
+   "evidence": "TASK3471_PLUS_AUTHOR_DECISION_PACKET.md"
+  },
+  {
+   "task": "T3479",
+   "title": "Run the P1 stack tool once, standalone (≤ 30 min), with the new Block B entries",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P1",
+   "struct": [
+    "S9",
+    "S10"
+   ],
+   "result": "P1 stack run standalone: PASS, exit 0, 414 s; 18 entries OK (11 Session 72 entries REPRODUCED incl. m = 8 certificate 202.5 s; 7 Session 73 entries NEW); total 413.8 s.",
+   "evidence": "docs/audit/evidence/session73/p1_stack_cache/{manifest,profile}.tsv; evidence bundle"
+  },
+  {
+   "task": "T3480",
+   "title": "Session73CriticalDerivationTest",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Session73CriticalDerivationTest: 7 tests through the registered flows (Albert exhaustive excluded); one clean offline compile recorded at the end.",
+   "evidence": "groupimp/src/test/java/mathematics/jordan/Session73CriticalDerivationTest.java"
+  },
+  {
+   "task": "T3481",
+   "title": "Write docs/audit/TASK3471_PLUS_BASELINE.json",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "TASK3471_PLUS_BASELINE.json: tips, Session 72 counts (PAI 55, PCA 6, PARTIAL 20, NO_GO 11, BLOCKED 7, OPEN 71; 589 nodes / 963 edges; 4160 ops / 144 builders), audit F1-F12, starting STRUCT table, reproduction.",
+   "evidence": "TASK3471_PLUS_BASELINE.json"
+  },
+  {
+   "task": "T3482",
+   "title": "Starting STRUCT table for P1, P7, P8 and P9, with blockers",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "Starting STRUCT table (Session 72 graph): P1, P7, P8, P9 all BLOCKED (author); the P7, P8, P9 rows are identical (same component codes and blocker classes); every EJP gate input was path-independent (SHARED via MAP).",
+   "evidence": "TASK3471_PLUS_BASELINE.json (start_struct)"
+  },
+  {
+   "task": "T3483",
+   "title": "Sign and relation inventory v2",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2",
+    "S9",
+    "S11"
+   ],
+   "result": "Sign and relation inventory v2: I3 coefficient, single-field c, mu^2, portal, Peirce relation of the selector pair (X21), statistics carrier (X20), with provenance (native / domain-scoped / free).",
+   "evidence": "TASK3471_PLUS_MATHEMATICAL_RESULTS.md (inventory)"
+  },
+  {
+   "task": "T3484",
+   "title": "Verifier scaffold tools/session73/verify_session73.py",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "tools/session73/verify_session73.py: delivery/pax, evidence bundle (FAIL not crash), two-commit pre-registration, comparator isolation, record enum + path tags, independent checks, STRUCT recomputation.",
+   "evidence": "tools/session73/verify_session73.py"
+  },
+  {
+   "task": "T3485",
+   "title": "Write the Block A summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block A summary.",
+   "evidence": "SESSION73_REPORT_T3471_PLUS.md"
+  },
+  {
+   "task": "T3486",
+   "title": "★ Face Clifford/K-spinor normalisation (the T3417 blocker)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Face Clifford/K-spinor normalisation on the slab with the unique lift: 45/45 faces and 40/40 hinges normalised; hinge holonomy classes {1, 5, 13, 65}; H^1 = 0. Star task closed before any Block C-G code (16:2x Z).",
+   "evidence": "op CCDRFinitePath.face-normalisation-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3486"
+  },
+  {
+   "task": "T3487",
+   "title": "★ Route (b)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S3",
+    "S7"
+   ],
+   "result": "Route (b): irreducible K-spinor face transport on S_K x H: commutant on e+H gives taste multiplicity k_b = 2, identical on two gauge-equivalent lifts (rows 3487: dims 8/4/2 on both lifts).",
+   "evidence": "op CCDRFinitePath.route-b-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3487"
+  },
+  {
+   "task": "T3488",
+   "title": "If one taste",
+   "status": "NO_GO",
+   "path": "P1",
+   "struct": [
+    "S3"
+   ],
+   "result": "Two tastes: one-taste polarisation fails; X5 not natively resolved. Scope: irreducible face transport on the slab with the unique spin lift.",
+   "evidence": "op CCDRFinitePath.route-b-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3488",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3489",
+   "title": "★ Relaxed first order",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Relaxed first order on C(V) x A_F (T = 3, m = 1): 450 edges in the support count, 150 independent edge one-forms (local vector components), omega^2 support 165; scalar content per vertex as listed.",
+   "evidence": "op CCDRFinitePath.kd-first-order-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3489"
+  },
+  {
+   "task": "T3490",
+   "title": "★ Twisted spectral triple",
+   "status": "NO_GO",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Twist rho compatible with the Kaehler-Dirac grading: twisted first-order condition fails on 165 entries (H+-); no twisted local gauge content. Scope: twists by the grading automorphism on C(V) x A_F.",
+   "evidence": "op CCDRFinitePath.kd-first-order-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3490",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3491",
+   "title": "Lattice J on a doubled carrier",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S3"
+   ],
+   "result": "Lattice J on the doubled carrier: order zero holds, signs (eps, eps', eps'') = (1, 1, -1): KO 6; reconciled with the product KO = 2 mod 8 as 4 + 6 = 10 = 2 mod 8 (spacetime KO 4 x internal KO 6).",
+   "evidence": "op CCDRFinitePath.kd-first-order-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3491"
+  },
+  {
+   "task": "T3492",
+   "title": "Taste–doublet decomposition of Y (16) under M₂(Q(i)), with the H1 ⇔ X5 implication",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S7"
+   ],
+   "result": "Y (16) under M2(Q(i)): exactly one complex doublet (rows 3492: 1, 1, 4, 0, 1; 25, 4); H1 <=> X5 implication recorded.",
+   "evidence": "op CCDRFinitePath.p1-internal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3492"
+  },
+  {
+   "task": "T3493",
+   "title": "H1",
+   "status": "CONDITIONAL",
+   "path": "P1",
+   "struct": [
+    "S7"
+   ],
+   "result": "CONDITIONAL_ON[X5]: doublet multiplicity on e+H + J e+H is 1 under one taste; route (b) gives two tastes, so without X5 the multiplicity doubles (taste partner doublet).",
+   "evidence": "op CCDRFinitePath.route-b-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest, op CCDRFinitePath.p1-internal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3494",
+   "title": "★ P1 ↔ EJP bridge",
+   "status": "NO_GO",
+   "path": "P1",
+   "struct": [],
+   "result": "P1 -> EJP bridge obstructed: square class of the real structure is -3 on the P1 side vs -1 on the EJP side (rows 3494); MAP node P1.MAP.bridge73 recorded NO_GO_SCOPED. Scope: maps preserving representation, Yukawa and J0.",
+   "evidence": "op CCDRFinitePath.p1-bridge-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3494",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3495",
+   "title": "Bridge consequences",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P1",
+   "struct": [],
+   "result": "Consequence: no P1 STRUCT component becomes MAP-supported; the obstructing invariant is the square class (row 3495).",
+   "evidence": "op CCDRFinitePath.p1-bridge-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3495"
+  },
+  {
+   "task": "T3496",
+   "title": "★ AUDIT F8 — trace inequality",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S9"
+   ],
+   "result": "Trace inequality e <= C_Y ||D_F||^2 a with exact C_Y = 6 for the P1 D0 data (rows 3496).",
+   "evidence": "op CCDRFinitePath.p1-internal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3496"
+  },
+  {
+   "task": "T3497",
+   "title": "P1 μ² sign in the expansion domain",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S9"
+   ],
+   "result": "PR-P1-2: mu^2 = e f0 - 2 a f2 Lambda^2 < 0 for all Lambda^2 > C_Y f0 / (2 f2) ||D_F||^2 at every f >= 0; witnesses (f0, f2) = (1, 1), (2, 1/2), (3/2, 3): thresholds 3, 12, 3/2, mu^2 < 0 at 11/10 x threshold, = 0 on the top eigenspace at threshold. Native, domain-scoped; outside the heat-kernel domain the sign is not determined.",
+   "evidence": "op CCDRFinitePath.p1-mu2-domain-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3497",
+   "preregistration": [
+    {
+     "id": "PR-P1-2",
+     "sha256": "5e06d129c6ba9724de06875538485d2cf227ee57fb18187d76ccde36b75daa5b",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3498",
+   "title": "Spectral-action kinetic signs",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S9"
+   ],
+   "result": "Gauge- and Higgs-kinetic coefficients positive (f0 x positive traces 13, 13).",
+   "evidence": "op CCDRFinitePath.p1-internal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3498"
+  },
+  {
+   "task": "T3499",
+   "title": "EWSB stabiliser of the D0-vacuum direction in the residual algebra (u(1)_em check), given μ² < 0 in the domain",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S7",
+    "S9"
+   ],
+   "result": "Stabiliser of the D0-vacuum direction in the residual algebra: dim 10 = su(3) + u(1)_em + u(1)_(B-L) (u(1)_em present; B-L also unbroken).",
+   "evidence": "op CCDRFinitePath.p1-internal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3499"
+  },
+  {
+   "task": "T3500",
+   "title": "P1 vacuum orientation",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S9"
+   ],
+   "result": "Vacuum orientation: most negative eigenspace dim 3, colour invariant, a single doublet orbit (transitive, span 4): minimum on the doublet orbit, no colour or charge breaking.",
+   "evidence": "op CCDRFinitePath.p1-mu2-domain-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3500"
+  },
+  {
+   "task": "T3501",
+   "title": "X7b structural",
+   "status": "NO_GO",
+   "path": "P1",
+   "struct": [
+    "S4"
+   ],
+   "result": "PR-X7b: c = +1 and c = -1 both Majorana-admissible (dim 16 each) and exchanged by the native symmetry S: no native sign; X7b stays CONDITIONAL.",
+   "evidence": "op CCDRFinitePath.p1-hypercharge-x7b-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3501",
+   "sub_label": "NO_GO_SCOPED",
+   "preregistration": [
+    {
+     "id": "PR-X7b",
+     "sha256": "f49ebb017d9558b50cd0267ab8b83633b03132390b3c484d5eff004da20bccc9",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3502",
+   "title": "P1 hypercharge lattice (S4)",
+   "status": "CONDITIONAL",
+   "path": "P1",
+   "struct": [
+    "S4"
+   ],
+   "result": "CONDITIONAL_ON[X7b]: the hypercharge lattice is the derived ray up to the X7b sign (conventional).",
+   "evidence": "op CCDRFinitePath.p1-hypercharge-x7b-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest",
+   "preregistration": [
+    {
+     "id": "PR-X7b",
+     "sha256": "f49ebb017d9558b50cd0267ab8b83633b03132390b3c484d5eff004da20bccc9",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3503",
+   "title": "P1 anomaly traces from the action matrices on the P1 matter carrier under the residual algebra (S5), exactly",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S5"
+   ],
+   "result": "Anomaly traces of the residual algebra on the P1 matter carrier vanish identically (rows 3503).",
+   "evidence": "op CCDRFinitePath.p1-internal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3503"
+  },
+  {
+   "task": "T3504",
+   "title": "P1 exotic inventory (16 Majorana blocks, 2 Y₊-neutral states, extra doublets, taste partners) with fates",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P1",
+   "struct": [
+    "S11"
+   ],
+   "result": "Exotic inventory: 144 Majorana-block entries, 0 extra, 4 Y+-neutral singlets, 3 classes (row 3504); fates of the taste-partner doublet depend on X5.",
+   "evidence": "op CCDRFinitePath.p1-internal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3504"
+  },
+  {
+   "task": "T3505",
+   "title": "Domain-wall / taste chirality on the slab (index 0 known)",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P1",
+   "struct": [
+    "S6"
+   ],
+   "result": "Domain-wall / taste chirality: no native boundary operator breaking the Kaehler-Dirac grading on the slab exists in the code base; the slab index is 0 (Session 72). Exact reason: a wall construction requires a non-native mass profile (input).",
+   "evidence": "Session72 spin-topology-72 (index 0)"
+  },
+  {
+   "task": "T3506",
+   "title": "Interactions X5–X7a and X6–X7a",
+   "status": "CONDITIONAL",
+   "path": "P1",
+   "struct": [
+    "S3",
+    "S4"
+   ],
+   "result": "CONDITIONAL_ON[X5, X6, X7a]: X5-X7a and X6-X7a interactions recorded as graph dependencies (P1 chirality and hypercharge nodes).",
+   "evidence": "typed graph v8"
+  },
+  {
+   "task": "T3507",
+   "title": "λ₁ final decision",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P1",
+   "struct": [],
+   "result": "lambda_1: the Session 66 N = 450 configuration cannot be reconstructed (no seed or provenance in any commit); closed permanently as BLOCKED, no further carry-over (third and last time).",
+   "evidence": "git history search (Sessions 66-72)"
+  },
+  {
+   "task": "T3508",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P1",
+   "struct": [
+    "S9"
+   ],
+   "result": "Python: mu^2 thresholds and signs at the pre-registered witnesses recomputed exactly (check_signs73 item 2); route (b) multiplicity, relaxed counts, twist and bridge are not rebuilt in Python (Java exact only).",
+   "evidence": "tools/session73/check_signs73.py"
+  },
+  {
+   "task": "T3509",
+   "title": "P1 STRUCT row S1–S11 with witnesses; decision-packet entries for X5, X6, X7a, X7b, H1, X16.P1, X17, X18.P1",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P1",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "P1 STRUCT row with witnesses '-' (no native witness on P1); decision entries X5, X6, X7a, X7b, H1, X16.P1, X17, X18.P1 updated.",
+   "evidence": "op CCDRFinitePath.struct-gate-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3510",
+   "title": "Block B summary, with per-task timing",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P1",
+   "struct": [],
+   "result": "Block B summary with timing: every star task (T3486, T3487, T3489, T3490, T3494, T3496) non-OPEN by about 16:25Z, before Block C-G code; commit 1 at 16:30:38Z.",
+   "evidence": "SESSION73_REPORT_T3471_PLUS.md"
+  },
+  {
+   "task": "T3511",
+   "title": "AUDIT F5 — prove that Spin(10)·U(1) acts on the unit sphere of W with cohomogeneity one",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Cohomogeneity one: k (46) on S(W): orbit types e1 (stab 25), e1+f (22), generic (16), tangents 21/24/30; normal slice {e1, f} of dim 2, polar (Dadok defects 0); r = F/|x|^4 in [1/12, 1/6] with r(e1) = 1/6, r(e1+f) = 1/12: the Session 72 frame phase diagram is complete (closes T3333 for one field).",
+   "evidence": "op CCDRFinitePath.ejp-cohomogeneity-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3511"
+  },
+  {
+   "task": "T3512",
+   "title": "Peirce decomposition of W relative to a rank-1 tripotent e₁ under g′ = u(5)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Peirce decomposition of W relative to e1 with the native triple product: dims (1, 10, 5), g'-irreducible (commutants 1, 1), 0 Peirce-rule violations.",
+   "evidence": "op CCDRFinitePath.peirce-sequence-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3512"
+  },
+  {
+   "task": "T3513",
+   "title": "Two-selector classification",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Two-selector isotropy in k: colinear e2 in V1 12 (derived 11 + centre 1: su(3)+su(2)+u(1)); orthogonal f in V0 16 = u(4); V1 rank-4 types 7 and 11; generic, mixed and triples 7. Note: stab_k(e1, e2) is isomorphic to g'' but not the same span as the Session 69 line-stabiliser g'' (different u(1)).",
+   "evidence": "op CCDRFinitePath.peirce-sequence-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3513"
+  },
+  {
+   "task": "T3514",
+   "title": "Two-field invariant ring",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Nine exact K0-invariants on W x W up to degree 4 (including I1-I4); only I3 separates V1 from V0 (values 6, 3, 3, 0 on identical / colinear / v / orthogonal); rank 4 on the square.",
+   "evidence": "op CCDRFinitePath.ejp-pair-invariants-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3514"
+  },
+  {
+   "task": "T3515",
+   "title": "Jordan-pair idempotent route (X21)",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Idempotent route: both the colinear and the orthogonal configurations are fixed by coefficient-free Jordan-pair relations (k_C stabilisers 27 / 24): the algebra does not force X21.",
+   "evidence": "op CCDRFinitePath.ejp-idempotent-route-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3515",
+   "sub_label": "UNDERDETERMINED"
+  },
+  {
+   "task": "T3516",
+   "title": "AUDIT F6 — statistics separation",
+   "status": "NO_GO",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S7"
+   ],
+   "result": "Statistics separation: bosonic W-valued selector data are definable on each path (P7 CDT vertex 0-cochains, P8 causal-set element data, P9 CFS frame data), but the same W carries the fermionic matter and no native construction separates a bosonic copy: X20 needed on P7, P8, P9.",
+   "evidence": "typed graph v8 (Pk.L1.bosonic_carrier73)",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3517",
+   "title": "Fermionic matter carrier per path",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "ALL",
+   "struct": [
+    "S6",
+    "S7"
+   ],
+   "result": "Fermionic carriers: the W-valued Kaehler-Dirac field (P7) is not implemented (T3594), the W-valued causal-set field (P8) and the CFS spin space carrying W (P9) are not constructed; typed MAPs bosonic <-> fermionic therefore not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3518",
+   "title": "P7 selector pairs from edges",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1"
+   ],
+   "result": "Edge observable: Peirce components of x_j relative to x_i on the quadrangle labels; tau_A, tau_B, L_A, L_B tables (identical 1, 1, 1/2, 3520/81; colinear 0, 5/7, 0, 1984/81; orthogonal 0, 3/7, 0, 320/27), Peirce norms 6.",
+   "evidence": "op CCDRFinitePath.pair-functionals-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3518"
+  },
+  {
+   "task": "T3519",
+   "title": "P7 CDT edge action",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S1"
+   ],
+   "result": "PR-P7-2 / PR-P7-3 pre-registered before evaluation: CDT edge action beta x tau (tau_A from the Session 70-71 f4 selector term, tau_B its Peirce-norm variant); the sign beta is X18.P7 data.",
+   "evidence": "op CCDRFinitePath.pair-selection-p7-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest",
+   "preregistration": [
+    {
+     "id": "PR-P7-2",
+     "sha256": "570765320aebec7ff398a916dd23b19ee2b11cb6e94a36e20550d934ee458fde",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P7-3",
+     "sha256": "fcb60e93aee04038c10d5ac6555f0d252c550f217636764d182e58f332da2685",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3520",
+   "title": "Compute PR-P7-2 on [3,2], [3,3] and [4,3]: the edge-relation minimiser (colinear / orthogonal / mixed), the orbit count and the stabiliser o",
+   "status": "NO_GO",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "PR-P7-2/3 on [3,2], [3,3], [4,3]: tau_A blind (colinear = orthogonal = 0: mixed minimisers); tau_B with beta > 0 min 58/7, 13, 130/7 with mixed minimisers (3, 44, 314 orbits; the orthogonality graph of the labels is triangle-free, so triangulated strips are frustrated); beta < 0 constant. X21 on P7 UNDERDETERMINED.",
+   "evidence": "op CCDRFinitePath.pair-selection-p7-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3520",
+   "sub_label": "UNDERDETERMINED",
+   "preregistration": [
+    {
+     "id": "PR-P7-2",
+     "sha256": "570765320aebec7ff398a916dd23b19ee2b11cb6e94a36e20550d934ee458fde",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P7-3",
+     "sha256": "fcb60e93aee04038c10d5ac6555f0d252c550f217636764d182e58f332da2685",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3521",
+   "title": "P8 selector pairs from causal pairs",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P8",
+   "struct": [
+    "S1"
+   ],
+   "result": "PR-P8-2 / PR-P8-3 pre-registered: BD-weighted action (+sigma8 on links, -sigma8/2 on non-link relations) on tau_A / tau_B.",
+   "evidence": "op CCDRFinitePath.pair-selection-p8-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest",
+   "preregistration": [
+    {
+     "id": "PR-P8-2",
+     "sha256": "4635e5ae10daee1b329c923d0b6b1fdd5fad37744119b38f8174413c503f3748",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P8-3",
+     "sha256": "1dced517ce6dfd82e98f7caadc73f7e178366dfc4148d5f3ff5c676fc66693d0",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3522",
+   "title": "Compute PR-P8-2 on chain4, diamond, antichain3, chain5, 2+2 and one larger poset",
+   "status": "FALSIFIED",
+   "path": "P8",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Structural falsification watch (P8): PR-P8-3 at sigma8 = +1 selects the ORTHOGONAL relation (u(4)) on chain4, diamond, chain5, 2+2 and the 2x3 grid (antichain trivial); at sigma8 = -1 orthogonal / constant / mixed; no sign selects colinear. tau_A blind/mixed.",
+   "evidence": "op CCDRFinitePath.pair-selection-p8-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3522",
+   "preregistration": [
+    {
+     "id": "PR-P8-2",
+     "sha256": "4635e5ae10daee1b329c923d0b6b1fdd5fad37744119b38f8174413c503f3748",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P8-3",
+     "sha256": "1dced517ce6dfd82e98f7caadc73f7e178366dfc4148d5f3ff5c676fc66693d0",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3523",
+   "title": "P9 selector pairs from the kernel",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P9",
+   "struct": [
+    "S1"
+   ],
+   "result": "PR-P9-2 / PR-P9-3 pre-registered: CFS-type pair Lagrangians L_A, L_B with native positivity.",
+   "evidence": "op CCDRFinitePath.pair-selection-p9-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest",
+   "preregistration": [
+    {
+     "id": "PR-P9-2",
+     "sha256": "50a36f54ab157e019de3a3d2f4afccb9e44f055a1512409190e6feed16d7110a",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P9-3",
+     "sha256": "22d3e2d2e8a52f7399b5de04d69e0a800b448c824732d254a9e3760acaa79177",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3524",
+   "title": "Compute PR-P9-2",
+   "status": "FALSIFIED",
+   "path": "P9",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Structural falsification watch (P9): L_B natively selects the ORTHOGONAL relation (N = 2: min 640/27, one orbit; continuum minimum 320/27 only at the orthogonal corner); N = 3, 4 forced mixtures; L_A blind.",
+   "evidence": "op CCDRFinitePath.pair-selection-p9-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3524",
+   "preregistration": [
+    {
+     "id": "PR-P9-2",
+     "sha256": "50a36f54ab157e019de3a3d2f4afccb9e44f055a1512409190e6feed16d7110a",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P9-3",
+     "sha256": "22d3e2d2e8a52f7399b5de04d69e0a800b448c824732d254a9e3760acaa79177",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3525",
+   "title": "Sequential-selection principle (CCDR hard core, pre-registered PR-SEQ)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "PR-SEQ: the interface of the selected sector is V1(e1) (the only Peirce space with non-zero {V1, V2, V1} and {V1, V0, V1}, 54 each); it forces the colinear relation with stab_k(e1, e2) = 12 (su(3)+su(2)+u(1)).",
+   "evidence": "op CCDRFinitePath.peirce-sequence-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3512, 3525",
+   "preregistration": [
+    {
+     "id": "PR-SEQ",
+     "sha256": "5b0508ddb5451d62a64fb38e44ce7b8119388fbec83f412aaef00e042ea894e5",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3526",
+   "title": "Competing principle (pre-registered PR-MIN)",
+   "status": "FALSIFIED",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "PR-MIN selects u(5) -> u(4) (removes 9) over g'' (13): the ORTHOGONAL relation; reported as a structural falsification of PR-MIN as an SM-selection principle. Both PR-SEQ and PR-MIN reported.",
+   "evidence": "op CCDRFinitePath.peirce-sequence-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3526",
+   "preregistration": [
+    {
+     "id": "PR-MIN",
+     "sha256": "d184febcfd78c82afc3b5b25c931d94982e24578a6914c8b671a34f5e25be51c",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3527",
+   "title": "Pati–Salam branch",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Pati-Salam: so(6)+so(4) (21, semisimple) has no non-zero invariant in W: not reachable by W selectors under any principle.",
+   "evidence": "op CCDRFinitePath.peirce-sequence-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3527",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3528",
+   "title": "Complete enumeration of the isotropy types reachable from pairs (and triples) of W selectors; include every type in every principle's compar",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "All isotropy types reachable from pairs and triples: 12, 16, 11, 7 (pairs), 7 (triples); included in every principle's comparison.",
+   "evidence": "op CCDRFinitePath.peirce-sequence-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3513"
+  },
+  {
+   "task": "T3529",
+   "title": "Second-order stability",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Second order along the square edges: P_SH(e1, .) = A + B cos 2t + C cos 4t with (7/18, 1/6, 0) on e1 -> e2 and (1/9, 1/9, 0) on e2 -> w; P'' = 4/9 > 0 at w (true local minimum along both edges), -4/9 at e2 along e2 -> w (colinear corner is a saddle).",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3529",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3530",
+   "title": "Michel versus minimum for all Michel-critical pair orbits",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Michel vs minimum: the colinear pair (isotropy 12) is MICHEL_CRITICAL but a saddle of P_SH; the orthogonal pair (16) is MICHEL_CRITICAL and the P_SH minimum (NATIVELY_SELECTED under PR-SH-1). Kept separate.",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3531",
+   "title": "Hierarchy of steps",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Hierarchy: relation data do not order E6 -> SO(10)xU(1) -> U(5) -> SM: the induced single-field sign selects e1+f (not e1) and every energy principle selects u(4) at the second step; only PR-SEQ gives the SM order.",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest, op CCDRFinitePath.peirce-sequence-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest",
+   "sub_label": "NO_GO_SCOPED",
+   "preregistration": [
+    {
+     "id": "PR-SEQ",
+     "sha256": "5b0508ddb5451d62a64fb38e44ce7b8119388fbec83f412aaef00e042ea894e5",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-MIN",
+     "sha256": "d184febcfd78c82afc3b5b25c931d94982e24578a6914c8b671a34f5e25be51c",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3532",
+   "title": "Path differentiation (audit F10)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Path differentiation (F10): P7 S1/S2 now blocked by UNDERDETERMINED (PR-P7), P8 and P9 by FALSIFIED (PR-P8-3, PR-P9-3); the other nine components remain path-independent (SHARED via MAP). typed-graph-73 query 2: P7/P8 differ in 2 components, P7/P9 in 2, P8/P9 in 0.",
+   "evidence": "op CCDRFinitePath.typed-graph-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; query 2"
+  },
+  {
+   "task": "T3533",
+   "title": "Falsification watch",
+   "status": "FALSIFIED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "FALSIFICATION WATCH: PR-MIN, PR-SH-1, PR-P8-3 (sigma8 = +1) and PR-P9-3 each select the orthogonal relation (u(4)) - a structural falsification of these principles as routes to g''; only PR-SEQ selects colinear. No principle selects Pati-Salam; the real-triplet orientation tie (T3549) leaves a colour-breaking direction degenerate.",
+   "evidence": "TASK3471_PLUS_FALSIFICATIONS.json",
+   "preregistration": [
+    {
+     "id": "PR-MIN",
+     "sha256": "d184febcfd78c82afc3b5b25c931d94982e24578a6914c8b671a34f5e25be51c",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P8-3",
+     "sha256": "1dced517ce6dfd82e98f7caadc73f7e178366dfc4148d5f3ff5c676fc66693d0",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P9-3",
+     "sha256": "22d3e2d2e8a52f7399b5de04d69e0a800b448c824732d254a9e3760acaa79177",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3534",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Python (independent u(5) model on L^0 + L^2 + L^4): Peirce dims (1, 10, 5), stabilisers 12 / 16 / 11 / 7 / mixed 7, PR-MIN counts 9 vs 13, triangle-free orthogonality graph; r range [1/12, 1/6]. The k-level Albert computations, the invariant ring and the path actions are Java-only.",
+   "evidence": "tools/session73/check_pairs73.py, check_signs73.py"
+  },
+  {
+   "task": "T3535",
+   "title": "Coincidence table",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Coincidence table (no averaging): PR-SEQ colinear; PR-MIN orthogonal; PR-P7-2 blind; PR-P7-3 mixed/constant; PR-P8-2 blind; PR-P8-3 orthogonal (sigma8 = +1); PR-P9-2 blind; PR-P9-3 orthogonal; PR-SH-1 orthogonal.",
+   "evidence": "TASK3471_PLUS_MATHEMATICAL_RESULTS.md",
+   "preregistration": [
+    {
+     "id": "PR-SEQ",
+     "sha256": "5b0508ddb5451d62a64fb38e44ce7b8119388fbec83f412aaef00e042ea894e5",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-MIN",
+     "sha256": "d184febcfd78c82afc3b5b25c931d94982e24578a6914c8b671a34f5e25be51c",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P7-2",
+     "sha256": "570765320aebec7ff398a916dd23b19ee2b11cb6e94a36e20550d934ee458fde",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P7-3",
+     "sha256": "fcb60e93aee04038c10d5ac6555f0d252c550f217636764d182e58f332da2685",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P8-2",
+     "sha256": "4635e5ae10daee1b329c923d0b6b1fdd5fad37744119b38f8174413c503f3748",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P8-3",
+     "sha256": "1dced517ce6dfd82e98f7caadc73f7e178366dfc4148d5f3ff5c676fc66693d0",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P9-2",
+     "sha256": "50a36f54ab157e019de3a3d2f4afccb9e44f055a1512409190e6feed16d7110a",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P9-3",
+     "sha256": "22d3e2d2e8a52f7399b5de04d69e0a800b448c824732d254a9e3760acaa79177",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3536",
+   "title": "X20 and X21 verdicts per path",
+   "status": "NO_GO",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S7"
+   ],
+   "result": "Verdicts: X20 needed on P7, P8, P9; X21 UNDERDETERMINED on P7 and SHARED (PR-SEQ vs energy principles), natively ORTHOGONAL on P8 (sigma8 = +1) and P9 (against g''). Adoption states unchanged (NONE).",
+   "evidence": "TASK3471_PLUS_EXTENSION_REGISTER.json",
+   "sub_label": "UNDERDETERMINED",
+   "preregistration": [
+    {
+     "id": "PR-P7-2",
+     "sha256": "570765320aebec7ff398a916dd23b19ee2b11cb6e94a36e20550d934ee458fde",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P7-3",
+     "sha256": "fcb60e93aee04038c10d5ac6555f0d252c550f217636764d182e58f332da2685",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P8-2",
+     "sha256": "4635e5ae10daee1b329c923d0b6b1fdd5fad37744119b38f8174413c503f3748",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P8-3",
+     "sha256": "1dced517ce6dfd82e98f7caadc73f7e178366dfc4148d5f3ff5c676fc66693d0",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P9-2",
+     "sha256": "50a36f54ab157e019de3a3d2f4afccb9e44f055a1512409190e6feed16d7110a",
+     "ancestor_commit": "642d0f2f"
+    },
+    {
+     "id": "PR-P9-3",
+     "sha256": "22d3e2d2e8a52f7399b5de04d69e0a800b448c824732d254a9e3760acaa79177",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3537",
+   "title": "STRUCT S1–S5, S7 and S8 re-evaluation per path",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S7",
+    "S8"
+   ],
+   "result": "STRUCT S1-S5, S7, S8 re-evaluated per path: still BLOCKED (author); S1/S2 blockers differ by path.",
+   "evidence": "op CCDRFinitePath.struct-gate-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3538",
+   "title": "Typed-graph update",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S7"
+   ],
+   "result": "Typed graph: selector-carrier, statistics and relation nodes per path (Pk.L1.bosonic_carrier73, Pk.L1.selector_carrier73, Pk.L4.relation73, Pk.L4.pair_selection73) and MAP.SHARED->Pk requirements; 0 violations.",
+   "evidence": "op CCDRFinitePath.typed-graph-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3539",
+   "title": "Author-decision consequences if X21 stays UNDERDETERMINED on some path",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Consequences: adopting X21.P7 (colinear) fills an underdetermination; adopting X21.P8 or X21.P9 would override a native orthogonal verdict (an author choice against a falsification, to be labelled as such).",
+   "evidence": "TASK3471_PLUS_AUTHOR_DECISION_PACKET.md"
+  },
+  {
+   "task": "T3540",
+   "title": "Block C summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block C summary.",
+   "evidence": "SESSION73_REPORT_T3471_PLUS.md"
+  },
+  {
+   "task": "T3541",
+   "title": "Construct a finite Dirac-type operator D_EJP natively",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S9"
+   ],
+   "result": "D_EJP on W + W* + A0 (+ conjugate blocks): dim 52 over Q(i), self-adjoint, odd for the pair grading, Yukawa block from the native trilinear symmetric, 188 non-zeros.",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3541",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3542",
+   "title": "Axioms",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S9"
+   ],
+   "result": "Axioms: self-adjointness and oddness exact; real-structure KO signs, order zero and first order with respect to a native algebra not verified (no algebra representation on H_F constructed).",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3543",
+   "title": "Inner fluctuations of D_EJP: identify which fluctuation fields are A0-valued (Higgs) and which are selector-valued",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "SHARED",
+   "struct": [
+    "S9"
+   ],
+   "result": "Inner fluctuations need a native algebra acting on H_F with order zero; none is constructed, so A0- vs selector-valued fluctuations cannot be separated.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3544",
+   "title": "Pre-register PR-SH-1 (commit 1)",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S9"
+   ],
+   "result": "PR-SH-1 pre-registered (commit 1): Tr f(D^2/Lambda^2), f >= 0, fourth order; f0, f2, f4 > 0 natively, magnitudes free.",
+   "evidence": "preregistration/PR-SH-1.md",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3545",
+   "title": "Compute Tr D², Tr D⁴ exactly as polynomials in (h, e₁, e₂)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S9"
+   ],
+   "result": "Trace identities exact; ||T_e1||^2 = 5/3; Higgs coefficient k_Y = 4/9 and selector coefficient kappa_T = 5/18 constant on the orbits.",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3545",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3546",
+   "title": "Sign of the induced I3 coefficient",
+   "status": "FALSIFIED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Induced I3 sign native: P_SH(e1, y) = 5/9, 2/9, 2/9, 0 at y = e1, e2, v, w; with f4 > 0 the minimum over the square is 0, only at the orthogonal corner: X21 (SHARED) natively ORTHOGONAL - structural falsification of the PR-SH-1 route to g''.",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3546",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3547",
+   "title": "Sign of the induced c",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Induced single-field quartic q = 1/324 + (2/27) r (q(e1) = 5/324, q(e1+f) = 1/108): gamma > 0 natively selects the rank-2 orbit e1+f (stab 22), not the u(5) orbit e1: X14 sign now native (resolution) but adverse to the SM single-field step; listed in the falsification watch (T3557).",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3547",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3548",
+   "title": "Induced μ² for the A0 Higgs",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S9"
+   ],
+   "result": "Induced A0 portal: eigenvalues m_H = m_H~ = 5/54, m_T = 4/27, m_T~ = 1/27 (same for y* = w); commutes with g''; mu^2 < 0 throughout the expansion domain (domain constant 1/3). Native, domain-scoped.",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3548",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3549",
+   "title": "Vacuum orientation",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S7",
+    "S9"
+   ],
+   "result": "Orientation: the quartic is 1/8 on the four charged (null) directions and 1/16 on J0-real directions (preferred); the real doublet and the real triplet both have portal 5/54 (= (m_T + m_T~)/2): doublet vs colour-breaking real-triplet orientation is a tie at fourth order (stabilisers 9 vs 7).",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3549",
+   "sub_label": "UNDERDETERMINED",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3550",
+   "title": "Joint minimisation over (h, e₁, e₂) of the induced potential",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S9"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); joint stationary-point classification over (h, e1, e2) not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3551",
+   "title": "Hessians at the joint minimum",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S9"
+   ],
+   "result": "Goldstone counts from orbit tangents: 21 (k at e1), 13 (stab_k(e1) at e2), 3 (g'' at the null and at the real doublet), matching the broken-generator table; full Hessian at a joint minimum not computed.",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3551"
+  },
+  {
+   "task": "T3552",
+   "title": "Uniqueness of D_EJP: classify all native D satisfying the axioms (dimension of the moduli)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S9"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); moduli of native D satisfying the axioms not classified.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3553",
+   "title": "Comparison with P1",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P1",
+   "struct": [
+    "S9"
+   ],
+   "result": "Coincidence only (bridge obstructed, T3494): both P1 (C_Y = 6) and EJP (constant 1/3) give mu^2 < 0 inside their expansion domains; no transfer.",
+   "evidence": "rows 3497, 3548"
+  },
+  {
+   "task": "T3554",
+   "title": "Higher orders",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S9"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); f6 bound not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3555",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S9"
+   ],
+   "result": "Python: Fourier/edge identities, q-line (alpha 1/324, gamma 2/27), portal tie and domain constant recomputed exactly; D_EJP matrices and traces not rebuilt in Python.",
+   "evidence": "tools/session73/check_signs73.py"
+  },
+  {
+   "task": "T3556",
+   "title": "Typed-graph update",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2",
+    "S9"
+   ],
+   "result": "Typed graph: SHARED.ejp_dirac73, sh_i3_73 (FALSIFIED), sh_c73, sh_mu2_73, sh_orientation73 (UNDERDETERMINED) feeding X21, X14 and S9 via MAP.",
+   "evidence": "op CCDRFinitePath.typed-graph-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3557",
+   "title": "Falsification watch",
+   "status": "FALSIFIED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S7"
+   ],
+   "result": "FALSIFICATION WATCH (Block D): the induced potential selects u(4) for the pair and the rank-2 orbit for one field; a colour-breaking real-triplet vacuum is degenerate with the doublet at fourth order.",
+   "evidence": "TASK3471_PLUS_FALSIFICATIONS.json",
+   "preregistration": [
+    {
+     "id": "PR-SH-1",
+     "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3558",
+   "title": "STRUCT S1, S2 and S9 re-evaluation (SHARED inputs per path)",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S9"
+   ],
+   "result": "STRUCT S1, S2, S9 re-evaluated (SHARED inputs per path): BLOCKED in the author state.",
+   "evidence": "op CCDRFinitePath.struct-gate-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3559",
+   "title": "Decision consequences for X18 per path if signs remain UNDERDETERMINED.",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S9"
+   ],
+   "result": "X18 consequences: mu^2 sign now native in the domain; the remaining free sign data are the orientation (tie) and beta / sigma8.",
+   "evidence": "TASK3471_PLUS_AUTHOR_DECISION_PACKET.md"
+  },
+  {
+   "task": "T3560",
+   "title": "Statistics consistency",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S7"
+   ],
+   "result": "Statistics: D_EJP acts on the fermionic H_F while selectors and Higgs enter as bosonic parameters; consistent only with a separate bosonic carrier (X20).",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3561",
+   "title": "Order-one obstruction analysis",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); order-one violating terms not computed (no algebra representation).",
+   "evidence": "-"
+  },
+  {
+   "task": "T3562",
+   "title": "Real-structure compatibility",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S7"
+   ],
+   "result": "J0 maps H <-> H~ and T <-> T~ (row 3549 flag); compatibility with an induced J on H_F not proven.",
+   "evidence": "op CCDRFinitePath.ejp-spectral-action-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3549"
+  },
+  {
+   "task": "T3563",
+   "title": "Literature anchors as labels only (Chamseddine–Connes–Marcolli; Boyle–Farnsworth for Jordan geometries), with exact correspondence to what w",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "SHARED",
+   "struct": [],
+   "result": "Labels only: Chamseddine-Connes-Marcolli (spectral action expansion; implemented: Tr D^2, Tr D^4 on finite data), Boyle-Farnsworth (Jordan geometries; not implemented).",
+   "evidence": "TASK3471_PLUS_MATHEMATICAL_RESULTS.md"
+  },
+  {
+   "task": "T3564",
+   "title": "Author-facing summary table",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S9"
+   ],
+   "result": "Author table: native signs (I3 -> orthogonal, c -> rank 2, mu^2 < 0 in domain), domain-scoped (mu^2), free (orientation tie, magnitudes).",
+   "evidence": "TASK3471_PLUS_MATHEMATICAL_RESULTS.md"
+  },
+  {
+   "task": "T3565",
+   "title": "Block D summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block D summary.",
+   "evidence": "SESSION73_REPORT_T3471_PLUS.md"
+  },
+  {
+   "task": "T3566",
+   "title": "Moment map",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Moment maps mu(e1), mu(e2) lie in k, commute with g'', span a rank-2 subspace of its 3-dim centraliser (span(Y, B-L, X)).",
+   "evidence": "op CCDRFinitePath.doublet-triplet-portal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3566",
+   "preregistration": [
+    {
+     "id": "PR-DT-2",
+     "sha256": "1e87fde25ec2c978126bbbc9249c7b622d565cf0ff1c3bb4c1018dde74acefe1",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3567",
+   "title": "Quadratic portal A0†μ(s)²A0",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "PR-DT-2: -mu^2 eigenvalues (H, H~, T, T~) = (0, 1/4, 0, 1/4), (1/4, 0, 0, 1/4), (1/4, 1/4, 0, 1) at (1,0), (0,1), (1,1): T is identically massless and the doublets are massive for a1, a2 > 0 - anti-splitting; no native DT and no tuning ratio.",
+   "evidence": "op CCDRFinitePath.doublet-triplet-portal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3567",
+   "sub_label": "NO_GO_SCOPED",
+   "preregistration": [
+    {
+     "id": "PR-DT-2",
+     "sha256": "1e87fde25ec2c978126bbbc9249c7b622d565cf0ff1c3bb4c1018dde74acefe1",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3568",
+   "title": "Native trilinear mass matrix",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Trilinear mass matrix: pairing ranks (H, H~, T, T~) = (2, 0, 3, 0) for e1, (0, 2, 3, 0) for e2, (2, 2, 3, 0) for e1 + e2: T~ never paired; doublets paired - not a missing-partner pattern.",
+   "evidence": "op CCDRFinitePath.doublet-triplet-portal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3568",
+   "preregistration": [
+    {
+     "id": "PR-DT-2",
+     "sha256": "1e87fde25ec2c978126bbbc9249c7b622d565cf0ff1c3bb4c1018dde74acefe1",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3569",
+   "title": "Higgs–lepton mixing check",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Higgs-lepton mixing under <e2>: rank 2 (present); with bosonic Higgs and fermionic L it requires separate carriers (X20); not removed natively.",
+   "evidence": "op CCDRFinitePath.doublet-triplet-portal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3569"
+  },
+  {
+   "task": "T3570",
+   "title": "Combined A0 mass matrix (portal plus trilinear) with the Block D induced signs",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Combined: doublets massive in both portal and trilinear; T massive only via the trilinear, T~ only via the portal: no light doublet with heavy triplets natively. S11 triplet fate NO_GO_SCOPED on every EJP path.",
+   "evidence": "op CCDRFinitePath.doublet-triplet-portal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3570",
+   "sub_label": "NO_GO_SCOPED",
+   "preregistration": [
+    {
+     "id": "PR-DT-2",
+     "sha256": "1e87fde25ec2c978126bbbc9249c7b622d565cf0ff1c3bb4c1018dde74acefe1",
+     "ancestor_commit": "642d0f2f"
+    }
+   ]
+  },
+  {
+   "task": "T3571",
+   "title": "Proton (S11)",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "QQT / QLT~ couplings need the Yukawa Clebsch-Gordan decomposition (T3574, not done); dimension-4 violation from the Higgs-lepton mixing listed qualitatively only.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3572",
+   "title": "Broken-generator table",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Broken generators 21, 13, 3 (k -> stab(e1) -> g'' -> stab_g''(h)), Goldstone counts match.",
+   "evidence": "op CCDRFinitePath.doublet-triplet-portal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3572"
+  },
+  {
+   "task": "T3573",
+   "title": "A0 charges",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S4"
+   ],
+   "result": "A0 charges from the native isotropy: 6Y = -3 (dim 2), -2 (3), 2 (3), 3 (2).",
+   "evidence": "op CCDRFinitePath.doublet-triplet-portal-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; rows 3573"
+  },
+  {
+   "task": "T3574",
+   "title": "Yukawa Clebsch–Gordan",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S8"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); Yukawa Clebsch-Gordan decomposition into the 9 g'' monomials not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3575",
+   "title": "Triplet Yukawas",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S8"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); triplet Yukawa ratios not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3576",
+   "title": "M_{3,2}(C) explicit basis isomorphism on all basis triples, and the group-level automorphism group of the triple (Z₅ / Z₆ reconciliation)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S2"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); M_{3,2}(C) basis isomorphism and the Z5 / Z6 reconciliation not redone.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3577",
+   "title": "Group-level stabiliser of the selected flag",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S2"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); group-level flag stabiliser not certified this session.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3578",
+   "title": "Variety of 6-dim colinear subtriples",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); variety of colinear subtriples not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3579",
+   "title": "e₆ and e₇ under g′ with exact centre",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S11"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); e6 / e7 under g' with exact centre not tabulated.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3580",
+   "title": "Neutral-singlet Majorana",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); Majorana selector coupling not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3581",
+   "title": "Remaining real forms",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S7"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); hermitian-triple involution / h2(O) restriction not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3582",
+   "title": "Exotic inventory (S11), complete",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Exotic inventory (partial): A0 triplet fates (T3570), Higgs-lepton mixing (T3569), single-field rank-2 vacuum (T3547); remaining states as in Session 72.",
+   "evidence": "rows 3567-3570, 3547"
+  },
+  {
+   "task": "T3583",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Python: moment-portal pattern (T massless, doublets massive) and portal tie recomputed; trilinear matrix and flag group not rebuilt.",
+   "evidence": "tools/session73/check_signs73.py"
+  },
+  {
+   "task": "T3584",
+   "title": "STRUCT S2, S8 and S11 evidence per path; typed-graph update",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S2",
+    "S8",
+    "S11"
+   ],
+   "result": "STRUCT S2, S8, S11 evidence per path; Pk.L4.triplet_fate73 nodes added.",
+   "evidence": "op CCDRFinitePath.typed-graph-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3585",
+   "title": "Block E summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block E summary.",
+   "evidence": "SESSION73_REPORT_T3471_PLUS.md"
+  },
+  {
+   "task": "T3586",
+   "title": "Build the 5-graded algebra g = C ⊕ 56 ⊕ (e₇⊕C) ⊕ 56 ⊕ C from the native Freudenthal triple (Session 71/72)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "e8 = e7 + sl2 + 56 x C^2 (133 + 3 + 112 = 248) from the native FTS; the odd^3 Jacobi identity fixes c1/c2 = -24 uniquely; sampled Jacobi on general elements: 0 defects (2 triples in development, 1 in the focused test), antisymmetry 0. Exhaustive Jacobi not run (cost).",
+   "evidence": "op CCDRFinitePath.e8-construction-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3586"
+  },
+  {
+   "task": "T3587",
+   "title": "Killing form and real form of the constructed e₈ (compact or split, natively)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Invariant form: lambda_sl2/lambda_e7 = 12, lambda_odd/lambda_e7 = -24 (unique); signature (112, 136): E8(-24) (maximal compact e7 + su2), not compact, not split.",
+   "evidence": "op CCDRFinitePath.e8-construction-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3587"
+  },
+  {
+   "task": "T3588",
+   "title": "Centraliser of the native e₆ in e₈: prove it is su(3), and give the decomposition (78,1) ⊕ (1,8) ⊕ (27,3) ⊕ (27̄,3̄)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Centraliser of e6 (derived grade-0 part of e7) in e8: dim 8, derived 8 (semisimple, su(3)-type), parts 1 (e7) + 3 (sl2) + 4 (odd). Real form of the centraliser not identified.",
+   "evidence": "op CCDRFinitePath.e8-construction-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3588"
+  },
+  {
+   "task": "T3589",
+   "title": "Family content on e₈: restrict to so(10)⊕u(1) and g″. Count W-copies and conjugate copies exactly",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Family content: 6 copies of 27 (dims e7[H = +-2] = 27/27, M[H = +-1] = 27/27), H-charge balance 0: (27, 3) + (27bar, 3bar), 6 W-copies counting conjugates: vector-like.",
+   "evidence": "op CCDRFinitePath.e8-construction-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3589"
+  },
+  {
+   "task": "T3590",
+   "title": "Distler–Garibaldi test, computed",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Distler-Garibaldi: computed vector-likeness of the e6 x su(3) content (balance 0); the sl(2,C) Lorentz-embedding search was not run, so the obstruction is the literature theorem plus the computed balance. Scope: E8(-24) from the native FTS.",
+   "evidence": "op CCDRFinitePath.e8-construction-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest; row 3589",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3591",
+   "title": "Chirality rescue via path gradings",
+   "status": "OPEN",
+   "path": "ALL",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); path-grading projections of the 27bar copies not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3592",
+   "title": "AUDIT F12 — vector-likeness criterion",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Lemma (proved): an antilinear involution commuting with the gauge algebra intertwines R with its conjugate, so the content is vector-like. Applied: e8 (omega pairing, balance 0), the FTS 56 (Session 72), W + W* of D_EJP; not yet applied to every Session 70-73 carrier.",
+   "evidence": "op CCDRFinitePath.e8-construction-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3593",
+   "title": "Consequence",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Typed criterion: three families need three V+ pair copies related by a native family symmetry, or a chiral e8 grading; node SHARED.e8_families73.",
+   "evidence": "op CCDRFinitePath.typed-graph-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3594",
+   "title": "P7 W-valued Kähler–Dirac operator (deferred twice)",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "result": "W-valued Kaehler-Dirac operator on CDT Whitney cochains not implemented (third deferral): budget went to the gated Block B and the pre-registered Blocks C-E; exact next task T3641.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3595",
+   "title": "P7 tastes",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "result": "Depends on T3594 (no operator, no zero modes).",
+   "evidence": "-"
+  },
+  {
+   "task": "T3596",
+   "title": "P7 spatial-dimension route (hypothesis-scoped, SpatialDimensionBridge contract)",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "result": "Depends on T3594 (spatial 1-form components of a W-valued field need the operator).",
+   "evidence": "-"
+  },
+  {
+   "task": "T3597",
+   "title": "P8 order-native multiplicity",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); order-native multiplicity not tested.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3598",
+   "title": "P9 N = 3 CFS minimiser route",
+   "status": "OPEN",
+   "path": "P9",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); N = 3 CFS minimiser route not run.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3599",
+   "title": "Trinification route",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); trinification su(3)^3 not constructed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3600",
+   "title": "Rank-3 route",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); rank-3 route not tested.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3601",
+   "title": "DVT gauge subalgebra",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); DVT subalgebra not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3602",
+   "title": "Order-3 outer triality automorphism implemented (Session 72 had only the local triples); its action on the three off-diagonal sectors",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); outer triality automorphism not implemented.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3603",
+   "title": "Family-number integrality",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "e8 route: the count 3 is the su(3) fundamental dimension of the centraliser (forced by e8 > e6 + su(3)), but paired with 3bar (vector-like); other routes not evaluated.",
+   "evidence": "op CCDRFinitePath.e8-construction-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3604",
+   "title": "Anomalies for every candidate three-family content, including extra states",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S5",
+    "S6"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); anomalies of candidate three-family contents not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3605",
+   "title": "Mirror and vector-like accounting per route, with native pairing masses where they exist",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "e8 route: three mirror 27bar copies, no native pairing mass computed.",
+   "evidence": "op CCDRFinitePath.e8-construction-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3606",
+   "title": "Family symmetry and the Yukawa space for every surviving route; generation mixing (structural)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6",
+    "S8"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); family symmetry / Yukawa space not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3607",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Python: e8 dimension and real-form arithmetic (248 = 133 + 3 + 112, index -24, 6 x 27 = 2 x 81) checked; Jacobi sample, centraliser and KD zero modes not rebuilt in Python.",
+   "evidence": "tools/session73/check_signs73.py"
+  },
+  {
+   "task": "T3608",
+   "title": "X16 verdicts per path, with scope",
+   "status": "NO_GO",
+   "path": "ALL",
+   "struct": [
+    "S6"
+   ],
+   "result": "X16 per path: e8 vector-like (scoped), P7 Kaehler-Dirac route blocked, P8/P9 routes not run: X16 needed on P1, P7, P8, P9.",
+   "evidence": "typed graph v8",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3609",
+   "title": "STRUCT S6 per path; typed-graph update",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S6"
+   ],
+   "result": "STRUCT S6 per path via Pk.L5.families73 (BLOCKED).",
+   "evidence": "op CCDRFinitePath.struct-gate-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3610",
+   "title": "Block F summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block F summary: best candidate e8 (E8(-24), (27,3)+(27bar,3bar)); exact obstruction: H-balance 0 (vector-like).",
+   "evidence": "SESSION73_REPORT_T3471_PLUS.md"
+  },
+  {
+   "task": "T3611",
+   "title": "P7 Regge spin-connection holonomy",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); Regge spin-connection holonomy not computed this session.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3612",
+   "title": "P7 graviweak map",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); graviweak map not decided.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3613",
+   "title": "P7 colour and u(1) from geometry",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); colour/u(1) obstruction not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3614",
+   "title": "P7 reduction-residual links (CCDR-native)",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); reduction-residual links not constructed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3615",
+   "title": "P7 gauge algebra of reduction-residual links",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); depends on T3614.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3616",
+   "title": "P7 edge-frame transport (follow-up to the T3409 Bergman no-go)",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); edge-frame transport not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3617",
+   "title": "P9 CFS spin spaces carrying the EJP fibre (unblocks T3404)",
+   "status": "OPEN",
+   "path": "P9",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); CFS spin spaces carrying W not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3618",
+   "title": "P9 polar-decomposition connection",
+   "status": "OPEN",
+   "path": "P9",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); polar-decomposition connection not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3619",
+   "title": "P8 kernel or Green-operator induced transport on causal sets with W-fibres",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); causal-set transport not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3620",
+   "title": "P8 covariant finite-difference operator with independent transport",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); covariant finite-difference operator not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3621",
+   "title": "P7 plaquette action for each native non-flat candidate",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); plaquette action not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3622",
+   "title": "P7 link Higgs mechanism",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); link Higgs count not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3623",
+   "title": "Kaluza–Klein isometry route (symbolic compact candidates, hypothesis-scoped)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); KK isometry route not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3624",
+   "title": "Independence ranks",
+   "status": "OPEN",
+   "path": "ALL",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); independence ranks not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3625",
+   "title": "P1 local gauge fields from the Block B relaxed and twisted results",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "P1 local gauge content: relaxed first order supplies 150 edge one-forms (T3489) but only after dropping the first-order condition (an author-level choice); the twisted route fails (T3490). S10 on P1 unchanged.",
+   "evidence": "op CCDRFinitePath.kd-first-order-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3626",
+   "title": "X17 decision item updated with all native attempts; minimal form unchanged unless a native route succeeds",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S10"
+   ],
+   "result": "X17 item updated: no native S10 route succeeded in Session 73; minimal form unchanged.",
+   "evidence": "TASK3471_PLUS_AUTHOR_DECISION_PACKET.md"
+  },
+  {
+   "task": "T3627",
+   "title": "Independent Python cross-check",
+   "status": "OPEN",
+   "path": "ALL",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 73 (ranked below the gated Block B star tasks, the pre-registered selector-pair selection (Block C), D_EJP / PR-SH-1 (Block D), PR-DT-2 and the e8 construction); Block G Python cross-checks not applicable (no Block G computation).",
+   "evidence": "-"
+  },
+  {
+   "task": "T3628",
+   "title": "STRUCT S10 per path",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S10"
+   ],
+   "result": "STRUCT S10 per path: unchanged (BLOCKED; X17).",
+   "evidence": "op CCDRFinitePath.struct-gate-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3629",
+   "title": "Typed-graph update for all S10 nodes",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S10"
+   ],
+   "result": "Typed graph: P1.L3.relaxed73, P1.L3.twisted73 added; S10 wiring unchanged elsewhere.",
+   "evidence": "op CCDRFinitePath.typed-graph-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3630",
+   "title": "Block G summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block G summary.",
+   "evidence": "SESSION73_REPORT_T3471_PLUS.md"
+  },
+  {
+   "task": "T3631",
+   "title": "Evaluate STRUCT (unchanged definition) for all nine paths in the author state and the all-extensions counterfactual, plus the labelled gate-",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "STRUCT (unchanged definition): author state BLOCKED on all nine paths; all-extensions counterfactual: P7, P8, P9 S1-S10 CONDITIONAL_ON, S11 BLOCKED (gate BLOCKED); P1 S9 and S11 BLOCKED. N-gates unchanged (0/54).",
+   "evidence": "op CCDRFinitePath.struct-gate-73; typed flow DAOModuleFlow; Session73CriticalDerivationTest"
+  },
+  {
+   "task": "T3632",
+   "title": "Minimum STRUCT repair sets per path",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "Minimum repair sets per path listed; P7 vs P8/P9 rows now differ (S1/S2: UNDERDETERMINED vs FALSIFIED blockers) because the relation source is path-specific.",
+   "evidence": "TASK3471_PLUS_STRUCTURAL_SM_REPORT.md"
+  },
+  {
+   "task": "T3633",
+   "title": "Regenerate the typed graph from Java (docs/audit/TASK3471_PLUS_TYPED_GRAPH.json + schema + .md), the nine PATH_STATUS files and the proof de",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Typed graph v8 regenerated from Java (691 nodes, 1200 edges, 0 violations) + schema + .md, nine PATH_STATUS files, proof dependencies; Python re-propagation identical (verifier).",
+   "evidence": "docs/audit/TASK3471_PLUS_TYPED_GRAPH.json"
+  },
+  {
+   "task": "T3634",
+   "title": "Finalise register v8 and Decision Packet v6 (X17, X18, X20, X21, the path-independence item), with adoption states unchanged",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Register v8 and Decision Packet v6 finalised (X17, X18, X20, X21, path independence); adoption states unchanged.",
+   "evidence": "TASK3471_PLUS_EXTENSION_REGISTER.json; AUTHOR_DECISION_PACKET.md"
+  },
+  {
+   "task": "T3635",
+   "title": "Write docs/audit/TASK3471_PLUS_STRUCTURAL_SM_REPORT.md (main deliverable), …_MATHEMATICAL_RESULTS.md, …_GAP_REGISTER.md, …_SCENARIO_MATRIX.j",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "STRUCTURAL_SM_REPORT (main), MATHEMATICAL_RESULTS, GAP_REGISTER, SCENARIO_MATRIX, PREREGISTRATION_LEDGER and EVIDENCE_BUNDLE written.",
+   "evidence": "docs/audit/TASK3471_PLUS_*"
+  },
+  {
+   "task": "T3636",
+   "title": "Write TASK3471_PLUS_TASK_RECORDS.json (T3471–T3640 exactly once, closed enum, correct path tags, STRUCT tags, pre-registration hash and ance",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "TASK3471_PLUS_TASK_RECORDS.json (T3471-T3640 once, closed enum, path/STRUCT tags, prereg hash + ancestor commit), BLOCKER_REGISTER, FALSIFICATIONS.",
+   "evidence": "TASK3471_PLUS_TASK_RECORDS.json"
+  },
+  {
+   "task": "T3637",
+   "title": "One clean offline compile, recorded",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Clean offline compile: clean, exit 0, 20.3 s. Focused Maven: PASS, 20 tests, 0 failures, 0 errors, 0 skipped, exit 0, 240 s.",
+   "evidence": "TASK3471_PLUS_VERIFICATION_SUMMARY.json"
+  },
+  {
+   "task": "T3638",
+   "title": "One run of tools/session73/verify_session73.py (delivery, evidence bundle, two-commit pre-registration, path tags, all cross-checks, STRUCT ",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "verify_session73.py official run (staged tree): PASS 11/11 (0.5 s); one earlier development run (7/11, packaging/criterion defects, fixed) is disclosed in the verification summary. CI_NOT_RUN - Co-Scientist cannot launch CI in this session.",
+   "evidence": "TASK3471_PLUS_VERIFICATION_SUMMARY.json"
+  },
+  {
+   "task": "T3639",
+   "title": "Edit in place the master checkpoint, README, SM progress/status and catalogue",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Master checkpoint, README, SM progress/status and catalogue edited in place; SESSION73_REPORT_T3471_PLUS.md and SESSION73_HANDOFF.md written (Block B star outcomes first).",
+   "evidence": "SESSION73_*.md"
+  },
+  {
+   "task": "T3640",
+   "title": "git diff --check",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "git diff --check clean; prereg commit 642d0f2f + result commit; ZIP via git archive (pax absent); next pointer T3641.",
+   "evidence": "git log; SESSION73_HANDOFF.md"
+  }
+ ]
+}
