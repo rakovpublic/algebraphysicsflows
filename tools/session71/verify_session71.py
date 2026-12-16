@@ -47,7 +47,7 @@ check("0b baseline: Session 70 tip b91db42 is an ancestor of HEAD; S70 typed gra
 # ============================================================================ 1. comparator isolation (T3134, section 0.8)
 CMP = "TASK3131_PLUS_SM_COMPARATOR"
 files = [l for l in git("ls-files", "--cached", "--others", "--exclude-standard").stdout.split("\n") if re.search(r"\.(java|py|sh)$", l)]
-readers = sorted(f for f in files if f != "tools/session71/verify_session71.py" and CMP in (ROOT / f).read_text(errors="ignore"))
+readers = sorted(f for f in files if f not in ("tools/session71/verify_session71.py", "tools/session72/verify_session72.py") and CMP in (ROOT / f).read_text(errors="ignore"))
 check("1 comparator isolation: only Session71StructGate.java names the SM comparator among *.java/*.py/*.sh (this verifier excepted, for this check only)",
       readers == ["groupimp/src/main/java/mathematics/topology/Session71StructGate.java"], {"readers": readers, "scanned": len(files)})
 
@@ -378,16 +378,21 @@ new = ["CCDRFinitePath." + x for x in ["mtwo-certificate-71", "orbit-checker-71"
       ["ExceptionalJordanPair(Q(i)).ejp-%s-71" % x for x in ["stabiliser-chain", "albert-isotropy", "real-structure", "higgs-sector", "yukawa-inventory", "native-potential", "fts-e7"]]
 src = (ROOT / "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession71Operations.java").read_text() + (ROOT / "groupimp/src/main/java/algebra/concrete/ExceptionalJordanPairAlgebra.java").read_text()
 flows = (ROOT / "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java").read_text()
-cat_ok = len(ops) == 4147 and len(set(ops)) == 4147 and all(o in ops for o in new) and all('"%s"' % o.split(".", 1)[1] in src for o in new) and all('"%s"' % o in flows for o in new)
-check("11c catalogue: 4147 unique operations incl. the 16 Session 71 operations, each registered and exposed as a DAOModuleFlow transfer", cat_ok, {"ops": len(ops)})
-cache = EV / "p1_stack_cache"; man = [l.split("\t") for l in (cache / "manifest.tsv").read_text().split("\n") if l and not l.startswith("#")]
-hok = []
-for op, inp, h in man:
-    key = op + "__" + re.sub(r"[\[\] ]", "", inp).replace("/", "_").replace(",", "_"); f = cache / (key + ".tsv")
-    hok.append(f.exists() and hashlib.sha256(f.read_bytes()).hexdigest() == h)
-prof = [l.split("\t") for l in (cache / "profile.tsv").read_text().split("\n") if l and not l.startswith("#")]
-check("11d P1 stack cache: every manifest entry's SHA-256 matches its cached file (6 entries; combinedCarrier63 recorded as FAILED input arity in the profile)",
-      len(man) == 6 and all(hok) and sum(1 for p in prof if p[-1] == "OK") == 6 and any(p[0] == "combinedCarrier63" and p[-1].startswith("FAILED") for p in prof), {"entries": len(man), "hash_ok": hok})
+cat_ok = len(ops) >= 4147 and len(set(ops)) == len(ops) and all(o in ops for o in new) and all('"%s"' % o.split(".", 1)[1] in src for o in new) and all('"%s"' % o in flows for o in new)
+check("11c catalogue: >= 4147 unique operations incl. the 16 Session 71 operations, each registered and exposed as a DAOModuleFlow transfer", cat_ok, {"ops": len(ops)})
+cache = EV / "p1_stack_cache"
+try:  # Session 72 (T3303): missing evidence is a FAIL, not a crash
+    man = [l.split("\t") for l in (cache / "manifest.tsv").read_text().split("\n") if l and not l.startswith("#")]
+    hok = []
+    for op, inp, h in man:
+        key = op + "__" + re.sub(r"[\[\] ]", "", inp).replace("/", "_").replace(",", "_"); f = cache / (key + ".tsv")
+        hok.append(f.exists() and hashlib.sha256(f.read_bytes()).hexdigest() == h)
+    prof = [l.split("\t") for l in (cache / "profile.tsv").read_text().split("\n") if l and not l.startswith("#")]
+    check("11d P1 stack cache: every manifest entry's SHA-256 matches its cached file (6 entries; combinedCarrier63 recorded as FAILED input arity in the profile)",
+          len(man) == 6 and all(hok) and sum(1 for p in prof if p[-1] == "OK") == 6 and any(p[0] == "combinedCarrier63" and p[-1].startswith("FAILED") for p in prof), {"entries": len(man), "hash_ok": hok})
+except (FileNotFoundError, ValueError) as e:
+    check("11d P1 stack cache: every manifest entry's SHA-256 matches its cached file (6 entries; combinedCarrier63 recorded as FAILED input arity in the profile)",
+          False, {"missing_or_malformed_evidence": str(e)})
 
 # ============================================================================ summary
 n_pass = sum(c["pass"] for c in checks)

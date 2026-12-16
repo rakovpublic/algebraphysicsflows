@@ -2439,4 +2439,56 @@ public final class DAOModuleFlow {
     public static IAlgebraFlow<RationalMatrix> ejpFtsE771(ConcreteMathematics m,RationalVector v) {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-fts-e7-71");
     }
+    /** T3306. [m, c] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> mtwoCertificate72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.mtwo-certificate-72");
+    }
+    /** T3416, T3426. [0] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> spinTopology72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.spin-topology-72");
+    }
+    /** T3325-T3326, T3429. [a, e, b] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> spectralMoments72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.spectral-moments-72");
+    }
+    /** T3454, T3459. [query, mode] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> typedGraph72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.typed-graph-72");
+    }
+    /** T3456. [path, mode] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> structGate72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.struct-gate-72");
+    }
+    /** T3316-T3337. [0] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> ejpSelectionClass72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-selection-class-72");
+    }
+    /** T3352, T3358. [0] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> ejpHiggsRealStructure72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-higgs-real-structure-72");
+    }
+    /** T3346-T3349. [0] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> ejpDoubletTriplet72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-doublet-triplet-72");
+    }
+    /** T3405, T3409. [0] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> ejpBergmanLinks72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-bergman-links-72");
+    }
+    /** T3366, T3385. [0] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> ejpFreudenthalSymbolic72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-freudenthal-symbolic-72");
+    }
+    /** T3402-T3403. [0] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> ejpCfsConnection72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-cfs-connection-72");
+    }
+    /** T3373-T3374. [0] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> ejpTriality72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-triality-72");
+    }
+    /** T3456. [0] (Session 72) */
+    public static IAlgebraFlow<RationalMatrix> ejpStructWitness72(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("ExceptionalJordanPair(Q(i)).ejp-struct-witness-72");
+    }
 }

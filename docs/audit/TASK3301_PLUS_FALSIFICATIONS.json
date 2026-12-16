@@ -1,0 +1,26 @@
+{
+ "session": 72,
+ "falsifications": [],
+ "carried": [
+  "F70-1 (T2979)",
+  "F69 T2844",
+  "F69 T2863"
+ ],
+ "notes": [
+  {
+   "id": "N72-1",
+   "task": "T3454",
+   "note": "Session 71 gate defects (hardcoded witnesses; a missing comparator counted as good) corrected; no Session 71 outcome changes (all BLOCKED before and after)."
+  },
+  {
+   "id": "N72-2",
+   "task": "T3305",
+   "note": "Session 71 stack manifest keyed by op only (cache hits impossible) corrected to (op, input); combinedCarrier63 input fixed."
+  },
+  {
+   "id": "N72-3",
+   "task": "T3341/T3394",
+   "note": "No principle selected an orbit type and no route produced three chiral copies: nothing to falsify."
+  }
+ ]
+}

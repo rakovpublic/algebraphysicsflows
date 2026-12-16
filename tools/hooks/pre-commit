@@ -1,0 +1,10 @@
+#!/bin/sh
+# Session 72 (T3302, audit E1): reject commits that track pax_global_header (11 recurrences through tar-based uploads).
+# Install: cp tools/hooks/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+if git diff --cached --name-only --diff-filter=ACMR | grep -qx 'pax_global_header'; then
+  echo "pre-commit: refusing to commit pax_global_header (tar metadata; see SESSION72 audit E1)" >&2; exit 1
+fi
+if git ls-files --error-unmatch pax_global_header >/dev/null 2>&1 && ! git diff --cached --name-only --diff-filter=D | grep -qx 'pax_global_header'; then
+  echo "pre-commit: pax_global_header is tracked; run 'git rm --cached pax_global_header'" >&2; exit 1
+fi
+exit 0

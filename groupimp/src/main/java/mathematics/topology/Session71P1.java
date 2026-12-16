@@ -37,6 +37,10 @@ public final class Session71P1 {
     static RationalMatrix mtwoCertificate71Impl(Rational[] in) {
         if (in.length != 2) throw MathFailure.invalid("Supply [m, c]"); if (!in[0].denominator().equals(java.math.BigInteger.ONE)) throw MathFailure.invalid("m must be an integer");
         int m = in[0].numerator().intValueExact(); if (m < 1 || m > 7) throw MathFailure.invalid("1 <= m <= 7"); Rational c = in[1]; if (c.compareTo(ONE) <= 0) throw MathFailure.invalid("c > 1");
+        return certificate(m, c, 3143, 3144);
+    }
+    /** The Collatz-Wielandt certificate for A_m (shared by mtwo-certificate-71 and Session 72's mtwo-certificate-72; ta/tb = row task ids). */
+    static RationalMatrix certificate(int m, Rational c, long ta, long tb) {
         Session64Derivation.TM t = Session64Derivation.stacked(m); Rational[][] A = Session67Derivation.kernelA(t); int s = A.length;
         boolean sym = true, nonneg = true; for (int i = 0; i < s; i++) for (int j = 0; j < s; j++) { if (!A[i][j].equals(A[j][i])) sym = false; if (A[i][j].signum() < 0) nonneg = false; }
         int comps = components(A);
@@ -50,10 +54,10 @@ public final class Session71P1 {
         for (int i = 0; i < s; i++) { Rational acc = ZERO; int[] ci = idx.get(i); Rational[] cv = val.get(i); for (int k = 0; k < ci.length; k++) acc = acc.add(cv[k].multiply(x[ci[k]])); Rational r = acc.divide(x[i]); if (lo == null || r.compareTo(lo) < 0) lo = r; if (hi == null || r.compareTo(hi) > 0) hi = r; }
         Rational p = Session68Derivation.cbrtLower(lo), q = Session68Derivation.cbrtUpper(hi), um = c.multiply(q);
         List<Rational[]> out = new ArrayList<>();
-        out.add(Session60P1Derivation.row(R(3143), R(m), R(s), fl(sym), fl(nonneg), R(comps), fl(pos)));
-        out.add(Session60P1Derivation.row(R(3143), lo, hi, p, q, fl(p.pow(3).compareTo(lo) <= 0), fl(q.pow(3).compareTo(hi) >= 0)));
+        out.add(Session60P1Derivation.row(R(ta), R(m), R(s), fl(sym), fl(nonneg), R(comps), fl(pos)));
+        out.add(Session60P1Derivation.row(R(ta), lo, hi, p, q, fl(p.pow(3).compareTo(lo) <= 0), fl(q.pow(3).compareTo(hi) >= 0)));
         boolean certified = sym && nonneg && pos;
-        out.add(Session60P1Derivation.row(R(3144), um, fl(certified && um.pow(3).compareTo(hi) > 0), fl(certified && p.pow(3).compareTo(lo) < 0), Session67Part2Derivation.dec(dbl(hi.subtract(lo)))));
+        out.add(Session60P1Derivation.row(R(tb), um, fl(certified && um.pow(3).compareTo(hi) > 0), fl(certified && p.pow(3).compareTo(lo) < 0), Session67Part2Derivation.dec(dbl(hi.subtract(lo)))));
         return Session60P1Derivation.rows(out);
     }
     static double dbl(Rational r) { return new java.math.BigDecimal(r.numerator()).divide(new java.math.BigDecimal(r.denominator()), java.math.MathContext.DECIMAL64).doubleValue(); }

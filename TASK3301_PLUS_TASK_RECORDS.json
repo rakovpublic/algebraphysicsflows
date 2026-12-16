@@ -1,0 +1,1945 @@
+{
+ "session": 72,
+ "date": "2026-12-16",
+ "branch": "ccdr-derivation-audit",
+ "input_head": "7706b2e6ff17fa899965479c46b211e89f62d3fb",
+ "SM": "NOT_DERIVED",
+ "structural_sm": {
+  "P1": "BLOCKED",
+  "P7": "BLOCKED",
+  "P8": "BLOCKED",
+  "P9": "BLOCKED"
+ },
+ "gates_passed": "0/54",
+ "author_decisions": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL",
+  "X4": "ADOPTED"
+ },
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session",
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "next_task": "T3471",
+ "enum": [
+  "PROVEN_AND_IMPLEMENTED",
+  "PROVEN_COMPUTER_ASSISTED",
+  "PARTIALLY_PROVEN",
+  "CONDITIONAL",
+  "NUMERICAL",
+  "FALSIFIED",
+  "NO_GO",
+  "BLOCKED_WITH_EXACT_REASON",
+  "OPEN"
+ ],
+ "no_go_sublabels": [
+  "UNDERDETERMINED",
+  "NO_GO_SCOPED"
+ ],
+ "status_counts": {
+  "PROVEN_AND_IMPLEMENTED": 55,
+  "PARTIALLY_PROVEN": 20,
+  "PROVEN_COMPUTER_ASSISTED": 6,
+  "OPEN": 71,
+  "NO_GO": 11,
+  "BLOCKED_WITH_EXACT_REASON": 7
+ },
+ "path_counts": {
+  "INFRA": 22,
+  "P1": 28,
+  "ALL": 29,
+  "SHARED": 59,
+  "P9": 9,
+  "P7": 9,
+  "P8": 14
+ },
+ "prompt_source": "docs/audit/SESSION72_PROMPT_T3301-T3470.md",
+ "records": [
+  {
+   "task": "T3301",
+   "title": "Inspect the live repository",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "HEAD 7706b2e (parent b91db42, message 'upd'), branch ccdr-derivation-audit, clean; T3301-T3470 unused.",
+   "evidence": "git log/status; TASK3301_PLUS_BASELINE.json"
+  },
+  {
+   "task": "T3302",
+   "title": "AUDIT E1 — untrack pax_global_header (11th recurrence) and keep check 0a",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "pax_global_header untracked again (git rm --cached; 11th recurrence); tools/hooks/pre-commit rejects it (installed in .git/hooks); README/handoff carry the install line; tools/session72/check_tree.py checks a tree.",
+   "evidence": "tools/hooks/pre-commit; verify_session72 check 0"
+  },
+  {
+   "task": "T3303",
+   "title": "AUDIT E2 — restore docs/audit/evidence/session71/ (P1 stack cache, manifest, isolation grep) by regenerating it from the Session 71 tools",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "docs/audit/evidence/session71/ restored from the Session 71 commit 008992a (blob-identical; SHA-256 list kept); verify_session71.py now reports FAIL (not a crash) on missing stack evidence and tolerates later operation counts; verify_session72.py check 1 reports missing evidence as FAIL.",
+   "evidence": "docs/audit/evidence/session72/t3304_restored_session71_sha256.txt; verify_session72 check 1"
+  },
+  {
+   "task": "T3304",
+   "title": "Reproduce the baseline once",
+   "status": "PARTIALLY_PROVEN",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Baseline reproduction: compile exit 0 (21 s); verify_session71 before repair: 0a FAIL + crash at 11d (missing manifest); after restore 18/19; after untracking pax 19/19 PASS (54 s). Baseline focused Session71CriticalDerivationTest was not run separately (it is part of the single Session 72 focused run).",
+   "evidence": "docs/audit/evidence/session72/t3303_*, t3304_*"
+  },
+  {
+   "task": "T3305",
+   "title": "AUDIT E4 (part 1) — run the P1 stack tool once, standalone (≤ 30 min), including the fixed combinedCarrier63 entry [face, α] = [5, 3/4]. Cac",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P1",
+   "struct": [
+    "S10",
+    "S11"
+   ],
+   "result": "P1 stack run standalone: PASS, exit 0, 172 s; 11 OK, 0 failed/skipped; REPRODUCED 6, NEW 5.",
+   "evidence": "docs/audit/evidence/session72/p1_stack_cache/{manifest,profile}.tsv, p1_stack_run.meta"
+  },
+  {
+   "task": "T3306",
+   "title": "AUDIT E4 (part 2) — extend the stack tool with the entries Block F needs",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Stack extended: combinedCarrier63 [5, 3/4] (S71 arity bug fixed), m = 6, 7 certificates via the shared Collatz-Wielandt routine, spin topology, m = 8 certificate (s = 6121, u*(8) in [2.395246, 2.395249], u = 11/10 q). m = 9: OutOfMemoryError in Session64Derivation.stacked(9) at -Xmx6g (BLOCKED_WITH_EXACT_REASON). Relaxed first-order / twisted / doubled-carrier entries not built.",
+   "evidence": "CCDRFinitePath.mtwo-certificate-72 rows 3306; CCDRFinitePath.spin-topology-72"
+  },
+  {
+   "task": "T3307",
+   "title": "Implement the pre-registration protocol (§0.8) as an operation",
+   "status": "PARTIALLY_PROVEN",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Pre-registration protocol implemented as a hashing tool (tools/session72/preregister.py, refuses changed entries) with ledger; three principles registered (PR-SH-0, PR-P1-1, PR-DT-1). Not a registered Java operation. Registered after exploratory development probes of the operations (disclosed in each file).",
+   "evidence": "docs/audit/TASK3301_PLUS_PREREGISTRATION_LEDGER.json"
+  },
+  {
+   "task": "T3308",
+   "title": "Register v7",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S9"
+   ],
+   "result": "X18.P1/X18.P7/X18.P8/X18.P9 added with adoption NONE; X19 added NONE + NATIVE_RESOLUTION (H^1 = H^2 = 0 on the slab, T3416). S9 depends on k.L4.vacuum72 = any(SHARED.ewsb_vacuum71 | P1 spectral sign) any(X18.k).",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3309",
+   "title": "Author Decision Packet v5",
+   "status": "PARTIALLY_PROVEN",
+   "path": "ALL",
+   "struct": [
+    "S9",
+    "S11"
+   ],
+   "result": "Decision packet v5: S9a/S9b split stated, S11 variants (S11-strict, S11-heavy-allowed) evaluated qualitatively; X17 minimal form; X18 consequences. No author decision taken.",
+   "evidence": "docs/audit/TASK3301_PLUS_AUTHOR_DECISION_PACKET.md"
+  },
+  {
+   "task": "T3310",
+   "title": "Focused-test hygiene (audit E3)",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Session72CriticalDerivationTest: 6 fast exact tests through the registered flows (m = 8 certificate kept in the stack run, not in the test).",
+   "evidence": "groupimp/src/test/java/mathematics/jordan/Session72CriticalDerivationTest.java"
+  },
+  {
+   "task": "T3311",
+   "title": "Write docs/audit/TASK3301_PLUS_BASELINE.json",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Baseline JSON written (HEAD, parent, compile, verify71 before/after, op count 4147 -> 4160).",
+   "evidence": "docs/audit/TASK3301_PLUS_BASELINE.json"
+  },
+  {
+   "task": "T3312",
+   "title": "Starting STRUCT table for P1, P7, P8 and P9 (from Session71StructGate, unchanged definition), with the exact blocker list per component",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "Starting STRUCT table = Session 71 Java table (all nine paths BLOCKED in the author state).",
+   "evidence": "docs/audit/TASK3131_PLUS_TYPED_GRAPH.json struct_table"
+  },
+  {
+   "task": "T3313",
+   "title": "Sign inventory",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [],
+   "result": "Sign inventory: X14 orbit sign (c), P1 mu^2 sign, portal signs, two-field I3 sign, vacuum orientation — all listed with provenance in the gap register.",
+   "evidence": "docs/audit/TASK3301_PLUS_GAP_REGISTER.md"
+  },
+  {
+   "task": "T3314",
+   "title": "Verifier scaffold tools/session72/verify_session72.py",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "verify_session72.py with 15 sections (tree, evidence, isolation, ledger, A0, triality, FTS, topology, CFS, signs, phase, stack, graph, mutation, records).",
+   "evidence": "tools/session72/verify_session72.py"
+  },
+  {
+   "task": "T3315",
+   "title": "Write the Block A summary, and record the exact P1 stack state that Block F will use",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block A summary in the Session 72 report.",
+   "evidence": "SESSION72_REPORT_T3301_PLUS.md"
+  },
+  {
+   "task": "T3316",
+   "title": "Invariant basis on the selector/Higgs space",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "result": "Frame restriction of the K0-invariant quartics on W (frame e1, f with G(e1,e1) = G(f,f) = 6, G(e1,f) = 0, no mixed triple terms): |x|^4 -> (36, 72), F -> (6, 0) on (t1^4 + t2^4, t1^2 t2^2), rank 2 = dim of the Weyl-invariant quartics, no odd terms; an octonion sign automorphism swaps e1 and f (0 triple defects). Four two-field invariants I1..I4 defined. A0 and second-tripotent invariants not built.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-selection-class-72 rows 3316"
+  },
+  {
+   "task": "T3317",
+   "title": "Evaluate every basis invariant exactly on the competing orbit types",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "result": "Orbit values r = F/|x|^4: e1 (rank 1) 1/6 = 1/g, e1+f (rank 2) 1/12 = 1/(2g) (g = 6); on the frame grid r lies in [1/12, 1/6], minimum only at |t1| = |t2|, maximum only at t1 t2 = 0. Pati-Salam-type orbit not evaluated.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-selection-class-72 rows 3317"
+  },
+  {
+   "task": "T3318",
+   "title": "Orbit-type phase diagram",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Exact single-field phase diagram: bounded iff c > -6b (b > 0); minimum rank 1 for c < 0, rank 2 (orthogonal) for c > 0, degenerate at c = 0; witnesses (a,b,c) = (-1,1,3): V = -1/5; (-1,1,-3): -1/2; (-1,1,-12) unbounded.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-selection-class-72 rows 3318"
+  },
+  {
+   "task": "T3319",
+   "title": "Pre-register (§0.8) principle PR-P9-1",
+   "status": "OPEN",
+   "path": "P9",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); principle PR-P9-1 not pre-registered; no native P9 action on W data implemented.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3320",
+   "title": "Compute PR-P9-1",
+   "status": "OPEN",
+   "path": "P9",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); principle PR-P9-1 not pre-registered; no native P9 action on W data implemented.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3321",
+   "title": "Pre-register PR-P7-1",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); principle PR-P7-1 not pre-registered; no native P7 action on W data implemented.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3322",
+   "title": "Compute PR-P7-1",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); principle PR-P7-1 not pre-registered; no native P7 action on W data implemented.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3323",
+   "title": "Pre-register PR-P8-1",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); principle PR-P8-1 not pre-registered; no native P8 action on W data implemented.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3324",
+   "title": "Compute PR-P8-1",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); principle PR-P8-1 not pre-registered; no native P8 action on W data implemented.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3325",
+   "title": "Pre-register PR-P1-1",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P1",
+   "struct": [
+    "S9"
+   ],
+   "result": "PR-P1-1 registered and evaluated: spectral-action Higgs coefficients from cutoff moments f0, f2 (> 0) and Yukawa traces a, e, b (> 0).",
+   "evidence": "CCDRFinitePath.spectral-moments-72 rows 3325; ledger PR-P1-1"
+  },
+  {
+   "task": "T3326",
+   "title": "Compute PR-P1-1",
+   "status": "NO_GO",
+   "path": "P1",
+   "struct": [
+    "S9"
+   ],
+   "result": "lambda = b f0 / 2 > 0 natively; mu^2 = e f0 - 2 a f2 Lambda^2 changes sign at Lambda^2 = e f0 / (2 a f2): the EWSB sign is not fixed by the P1 spectral action without the cutoff scale relative to Yukawa traces.",
+   "evidence": "CCDRFinitePath.spectral-moments-72 rows 3326",
+   "sub_label": "UNDERDETERMINED"
+  },
+  {
+   "task": "T3327",
+   "title": "Pre-register PR-SH-1",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2",
+    "S9"
+   ],
+   "result": "PR-SH-1 (EJP spectral action) blocked: there is no native Dirac operator on W + A0 + W* in the repository; the spectral action cannot be formed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3328",
+   "title": "Compute PR-SH-1",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Blocked by T3327 (no EJP Dirac operator).",
+   "evidence": "-"
+  },
+  {
+   "task": "T3329",
+   "title": "Cross-check",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Cross-path coincidence table blocked: only PR-SH-0 and PR-P1-1 were evaluated; P7/P8/P9 principles not registered.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3330",
+   "title": "Pati–Salam branch",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Pati-Salam branch orbit not constructed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3331",
+   "title": "Enumerate every maximal-rank isotropy type reachable from W ⊕ A0 data (complete T3159)",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Isotropy of the single-field orbit types e1, e1+f, 2e1+f: stabiliser dims 25/22/16 in k and 24/21/15 in so10; dim g'' = 12 is none of them, so no single-field orbit type has isotropy g''. Scope: single field on W.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-selection-class-72 rows 3331",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3332",
+   "title": "Sign robustness",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Sign robustness: the bounded region c > -6b contains both signs of c, so the orbit type (rank 1 vs rank 2) is decided by a free coefficient; boundary c = 0.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-selection-class-72 rows 3318",
+   "sub_label": "UNDERDETERMINED"
+  },
+  {
+   "task": "T3333",
+   "title": "Second-order stability",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Hessians at the frame minima on all of W not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3334",
+   "title": "Michel versus minimum",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Michel critical orbits vs minima not compared.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3335",
+   "title": "Higgs vacuum orientation",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S9"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Higgs vacuum orientation (doublet vs triplet) for mu^2 < 0 not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3336",
+   "title": "Colour-breaking check, P1",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3337",
+   "title": "Combined vacuum",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Two-field invariants on (e1,e2) / (e1,f) / (e1,e1): I1 = 36/36/36, I2 = 0/0/36, I3 = 3/0/6, I4 = 0/0/6, so10-stabiliser dims 12/16/24; only I3 separates (e1,e2) from (e1,f) and its coefficient is free (both signs bounded for small |coefficient|): UNDERDETERMINED.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-selection-class-72 rows 3337",
+   "sub_label": "UNDERDETERMINED"
+  },
+  {
+   "task": "T3338",
+   "title": "Hierarchy of steps (structural)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S1"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3339",
+   "title": "Typed-graph update",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Graph: SHARED.x14_sign72 (UNDERDETERMINED), SHARED.selection_class72, P1 spectral sign node; no rewiring.",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3340",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Python cross-check of the phase-diagram arithmetic (verifier check 10); the W-level frame ratios are not rebuilt in Python (the real Peirce-1/2 form gives F/|x|^4 = 1/2 for every element: the rank distinction needs the complex hermitian triple).",
+   "evidence": "verify_session72 check 10"
+  },
+  {
+   "task": "T3341",
+   "title": "Falsification watch",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "SHARED",
+   "struct": [],
+   "result": "Falsification watch: no principle selected an orbit type, so no falsification.",
+   "evidence": "TASK3301_PLUS_FALSIFICATIONS.json"
+  },
+  {
+   "task": "T3342",
+   "title": "Author-decision consequence table",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "Consequence table (rank 1 -> S71 colinear branch; rank 2 -> orthogonal branch, S1 witness unchanged) in the decision packet.",
+   "evidence": "docs/audit/TASK3301_PLUS_AUTHOR_DECISION_PACKET.md"
+  },
+  {
+   "task": "T3343",
+   "title": "STRUCT re-evaluation after Block B (S1–S5, S7–S9) for P1, P7, P8 and P9",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "result": "STRUCT re-evaluated: S1/S2 stay NO_GO[UNDERDETERMINED] in the author state on P7-P9.",
+   "evidence": "CCDRFinitePath.struct-gate-72"
+  },
+  {
+   "task": "T3344",
+   "title": "Coincidence check",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [],
+   "result": "Coincidence: PR-SH-0 and PR-P1-1 are both UNDERDETERMINED; nothing transfers.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3345",
+   "title": "Block B summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block B summary.",
+   "evidence": "SESSION72_REPORT_T3301_PLUS.md"
+  },
+  {
+   "task": "T3346",
+   "title": "Native mass operators on A0",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Native operators on A0: the g''-commutant has complex dim 4 (J0-commuting real part dim 4), the so10- and k-commutants dim 1; native candidates are (B-L)^2 and the so10 moment-map portal.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-doublet-triplet-72 rows 3346"
+  },
+  {
+   "task": "T3347",
+   "title": "Dimopoulos–Wilczek test (audit E7)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Dimopoulos-Wilczek test: the so10-centraliser of g'' is 2-dim with a 1-dim part vanishing on the doublets (B-L: 0, 2, -2, 0 at 6Y = -3, -2, 2, 3); (B-L)^2 = 0 on doublets, 4 on triplets. It is an operator, not a native vev: no native field supplies it.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-doublet-triplet-72 rows 3347"
+  },
+  {
+   "task": "T3348",
+   "title": "Compute PR-DT-1",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Moment-map portal: on the J0-real carrier it vanishes identically (no mass for D or T); on the complex carrier D and T get +-3/4 with signs set by free coefficients (UNDERDETERMINED). Scope: so10 portal on A0.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-doublet-triplet-72 rows 3348",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3349",
+   "title": "Stability of the doublet zero",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "The doublet zero is not lifted by any so10 portal on the J0-real carrier (and neither is the triplet).",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-doublet-triplet-72 rows 3349"
+  },
+  {
+   "task": "T3350",
+   "title": "Proton (S11)",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "No native heavy-triplet mechanism found; the Session 71 proton-protection NO_GO stands. Triplet fate node k.L4.triplet_fate72 = NO_GO_SCOPED unless X18.k.",
+   "evidence": "CCDRFinitePath.typed-graph-72",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3351",
+   "title": "Broken-generator table (complete T3172)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); broken-generator quantum-number table not computed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3352",
+   "title": "A0 charges (complete T3187)",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S3",
+    "S7"
+   ],
+   "result": "A0 sector charges: doublets 6Y = -3, +3 (dim 2), triplets 6Y = -2, +2 (dim 3); J0 maps 6Y -> -6Y. Electric charges not tabulated.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-higgs-real-structure-72 rows 3352"
+  },
+  {
+   "task": "T3353",
+   "title": "Yukawa Clebsch–Gordan (complete T3191)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3354",
+   "title": "Triplet Yukawas",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3355",
+   "title": "M_{3,2}(C) explicit basis isomorphism (T3149) on all basis triples, and the group-level automorphism group of the triple (T3150) with the Z₅",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3356",
+   "title": "Group-level stabiliser of the full selected flag (T3170)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3357",
+   "title": "Variety of 6-dim colinear subtriples (T3169)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3358",
+   "title": "Remaining real forms (T3179, T3180)",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "SHARED",
+   "struct": [
+    "S7",
+    "S9"
+   ],
+   "result": "Native real structure J0 = kappa o r_u on A0 (u = E00+E11): an so10-intertwiner, J0^2 = 1, J0 u = -u, preserves the hermitian form and the Jordan triple, J0(x o y) = -J0x o J0y; Fix(J0) = u-perp + iu is definite: one complex doublet and one complex triplet survive.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-higgs-real-structure-72 rows 3358; verify_session72 check 4"
+  },
+  {
+   "task": "T3359",
+   "title": "e₆ and e₇ under g′ with exact centre (T3157)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S9"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3360",
+   "title": "Neutral-singlet Majorana",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S9"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3361",
+   "title": "Exotic inventory (S11), complete",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S11"
+   ],
+   "result": "Exotics: colour triplets on A0 have no native mass (T3348-T3350); remaining exotics as in Session 71 (OPEN).",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-doublet-triplet-72"
+  },
+  {
+   "task": "T3362",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "result": "Python: A0 = Peirce-0(E22), B inertia (1,9), -r_u automorphism / r_u not, triple preserved, Fix(J0) inertia (0,10), su(3) Casimir kernel 4 / rank 6. Portal itself not rebuilt.",
+   "evidence": "verify_session72 check 4"
+  },
+  {
+   "task": "T3363",
+   "title": "STRUCT S2, S8 and S11 evidence updates (SHARED, entering paths via MAP)",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S11"
+   ],
+   "result": "S11 per path now depends on k.L4.triplet_fate72 (NO_GO_SCOPED; X18.k would make it conditional).",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3364",
+   "title": "Typed-graph update for all Block C nodes",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S7",
+    "S9",
+    "S11"
+   ],
+   "result": "Graph nodes added (higgs real structure, DT, triplet fate, vacuum).",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3365",
+   "title": "Block C summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block C summary.",
+   "evidence": "SESSION72_REPORT_T3301_PLUS.md"
+  },
+  {
+   "task": "T3366",
+   "title": "T3203 — build the 5-graded Lie algebra g = C ⊕ 56 ⊕ (e₇⊕C) ⊕ 56 ⊕ C from the Freudenthal triple (Session 71 T3202) natively",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Symbolic Freudenthal quartic on the 56: 2771 monomials, invariant under all 54 infinitesimal generators (26244 coefficient checks), coefficient vector (1,4,4,-4) unique; e7 dim 133. The e8 5-grading was not built.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-freudenthal-symbolic-72 rows 3366"
+  },
+  {
+   "task": "T3367",
+   "title": "Killing form and real form of the constructed e₈. Identify the compact or split type natively",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); e8 / Distler-Garibaldi computations not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3368",
+   "title": "T3204 — the centraliser of the native e₆ in e₈: prove it is su(3), and give the exact decomposition (78,1) ⊕ (1,8) ⊕ (27,3) ⊕ (27̄,3̄)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); e8 / Distler-Garibaldi computations not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3369",
+   "title": "Family content on e₈: restrict (27,3) ⊕ (27̄,3̄) to so(10)⊕u(1) and to g″. Count W-copies and conjugate copies exactly",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); e8 / Distler-Garibaldi computations not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3370",
+   "title": "T3206 — Distler–Garibaldi test, computed",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); e8 / Distler-Garibaldi computations not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3371",
+   "title": "T3207 — chirality rescue via path gradings",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); e8 / Distler-Garibaldi computations not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3372",
+   "title": "T3208 — frame stabiliser so(8)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); e8 / Distler-Garibaldi computations not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3373",
+   "title": "T3209 — native triality automorphism",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "g2 derivations are local triality triples (D, D, D); the order-3 outer triality automorphism itself is not implemented.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-triality-72 rows 3374"
+  },
+  {
+   "task": "T3374",
+   "title": "Dubois-Violette–Todorov route",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Under su(3) = stab(e1): 8v = 8s = 8c = 1+1+3+3bar, real (vector-like); triality permutes isomorphic real colour contents, so it cannot produce three chiral copies. Scope: octonionic triality on 8.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-triality-72 rows 3374",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3375",
+   "title": "DVT gauge subalgebra",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3376",
+   "title": "Trinification route (rank-3)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3377",
+   "title": "Rank-3 route (T3215)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3378",
+   "title": "Tensor routes (T3210)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3379",
+   "title": "P7 W-valued Kähler–Dirac operator (unblock T3211)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); W-valued Kaehler-Dirac operator not implemented (index argument in T3380 is topological).",
+   "evidence": "-"
+  },
+  {
+   "task": "T3380",
+   "title": "P7 taste and family route",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "On the slab S^3 x I the Kaehler-Dirac index of any flat bundle is rank x chi = 0 (chi = 0, T3416): no net chirality. Scope: slab; T^3 x I not tested.",
+   "evidence": "CCDRFinitePath.spin-topology-72 rows 3416",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3381",
+   "title": "P7 dimension route (T3212)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3382",
+   "title": "P8 order-native multiplicity (T3213)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3383",
+   "title": "P9 N = 3 CFS minimiser route (T3214)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3384",
+   "title": "Family-number integrality (T3216)",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3385",
+   "title": "Mirror and vector-like accounting per route, with native pairing masses where they exist",
+   "status": "NO_GO",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "The 56 is irreducible under the conformal algebra (every weight block generates it; pairing rank 27): no e7-invariant chiral projector exists, and the 27 + 1 half is invariant only under the grading subalgebra. Scope: e7 route.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-freudenthal-symbolic-72 rows 3385",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3386",
+   "title": "Anomalies for every candidate three-family content, including extra states",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3387",
+   "title": "Family symmetry and the Yukawa space (T3219) for every surviving route",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3388",
+   "title": "Generation-mixing structural check",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3389",
+   "title": "Literature anchors as labels (DVT, Boyle, Furey–Hughes, Manogue–Dray–Wilson, Distler–Garibaldi), each with an exact correspondence to the na",
+   "status": "OPEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3390",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "SHARED",
+   "struct": [
+    "S6"
+   ],
+   "result": "Python: triality colour content and Freudenthal coefficient vector reproduced (checks 5, 6).",
+   "evidence": "verify_session72 checks 5-6"
+  },
+  {
+   "task": "T3391",
+   "title": "X16 verdicts per path (P1, P7, P8, P9), with scope",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S6"
+   ],
+   "result": "X16 verdicts: no family route gives three chiral copies; X16 stays NONE; S6 NO_GO on all paths (author).",
+   "evidence": "CCDRFinitePath.struct-gate-72"
+  },
+  {
+   "task": "T3392",
+   "title": "STRUCT S6 evidence per path, plus S11 entries for mirrors and vector-like states",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S6"
+   ],
+   "result": "S6 evidence updated (families_e7_72 NO_GO_SCOPED).",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3393",
+   "title": "Typed-graph update",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S6"
+   ],
+   "result": "Graph nodes added.",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3394",
+   "title": "Falsification watch",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S6"
+   ],
+   "result": "No route produced exactly three chiral copies: no falsification.",
+   "evidence": "TASK3301_PLUS_FALSIFICATIONS.json"
+  },
+  {
+   "task": "T3395",
+   "title": "Block D summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block D summary.",
+   "evidence": "SESSION72_REPORT_T3301_PLUS.md"
+  },
+  {
+   "task": "T3396",
+   "title": "Regge spin-connection holonomy on CDT: compute the native parallel transport (SO(4) or Spin(4)) around hinges from the edge lengths (the α-d",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Regge holonomy / graviweak / reduction-residual / KK routes not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3397",
+   "title": "Graviweak map test",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Regge holonomy / graviweak / reduction-residual / KK routes not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3398",
+   "title": "Colour and U(1) from geometry",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Regge holonomy / graviweak / reduction-residual / KK routes not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3399",
+   "title": "Reduction-residual links (CCDR-native)",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Regge holonomy / graviweak / reduction-residual / KK routes not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3400",
+   "title": "Gauge algebra of reduction-residual links",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Regge holonomy / graviweak / reduction-residual / KK routes not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3401",
+   "title": "Kaluza–Klein isometry route (symbolic compact candidates, X-hypothesis)",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); Regge holonomy / graviweak / reduction-residual / KK routes not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3402",
+   "title": "P9 CFS local unitary freedom",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P9",
+   "struct": [
+    "S10"
+   ],
+   "result": "Finite CFS model (3 points, 4-dim spin spaces, signature (2,2)): local S-unitaries (Cayley transforms) preserve closed-chain spectra. The spin spaces do not carry the EJP fibre.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-cfs-connection-72 rows 3402"
+  },
+  {
+   "task": "T3403",
+   "title": "P9 emergent connection",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P9",
+   "struct": [
+    "S10"
+   ],
+   "result": "Bargmann invariant tr P(x,y)P(y,z)P(z,x) = -13 - 33i, gauge invariant and non-real: the kernel defines a non-trivial transport (not pure gauge). No polar-decomposition connection built.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-cfs-connection-72 rows 3403"
+  },
+  {
+   "task": "T3404",
+   "title": "P9 gauge algebra reduction",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P9",
+   "struct": [
+    "S10"
+   ],
+   "result": "Identification of g'' inside the CFS local unitary group requires spin spaces carrying W + A0; not available (T3402).",
+   "evidence": "-"
+  },
+  {
+   "task": "T3405",
+   "title": "P8 analogue",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3406",
+   "title": "P8 covariant finite-difference operator (complete T3266) with independent transport; test pair-morphism or derivation properties",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3407",
+   "title": "P7 plaquette action (T3253) for each native non-flat candidate (Regge-induced, reduction-residual)",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3408",
+   "title": "P7 link Higgs mechanism (T3252)",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3409",
+   "title": "Independence test",
+   "status": "NO_GO",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "result": "Bergman links U_ij = B(x_i, x_j) on three vertex data in W: invertible, non-flat (holonomy rank(H - I) = 14, tr H = 1269319/86436); all 8 octonion sign automorphisms are globally covariant but none (0 of 7 non-trivial) is locally covariant, so vertex-built Bergman links are not a gauge connection. Scope: Bergman links of the bi-Cayley pair.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-bergman-links-72 rows 3409",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3410",
+   "title": "X17 decision item",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S10"
+   ],
+   "result": "X17 minimal form stated (independent g''-valued link variables on the native complex) in the decision packet.",
+   "evidence": "docs/audit/TASK3301_PLUS_AUTHOR_DECISION_PACKET.md"
+  },
+  {
+   "task": "T3411",
+   "title": "P1 local gauge fields",
+   "status": "PARTIALLY_PROVEN",
+   "path": "ALL",
+   "struct": [
+    "S10"
+   ],
+   "result": "S10 per path re-wired to the Session 72 link nodes; S10 stays OPEN/NO_GO without X17.",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3412",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P9",
+   "struct": [
+    "S10"
+   ],
+   "result": "Python: CFS Bargmann invariant and gauge invariance recomputed with sympy (check 8).",
+   "evidence": "verify_session72 check 8"
+  },
+  {
+   "task": "T3413",
+   "title": "STRUCT S10 per path",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S10"
+   ],
+   "result": "S10 rows recomputed.",
+   "evidence": "CCDRFinitePath.struct-gate-72"
+  },
+  {
+   "task": "T3414",
+   "title": "Typed-graph update for all S10 nodes",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S10"
+   ],
+   "result": "Graph nodes added.",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3415",
+   "title": "Block E summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block E summary.",
+   "evidence": "SESSION72_REPORT_T3301_PLUS.md"
+  },
+  {
+   "task": "T3416",
+   "title": "★ AUDIT E5 — spin-lift cohomology",
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P1",
+   "struct": [
+    "S10",
+    "S11"
+   ],
+   "result": "Spin lift on the slab S^3 x I (20 four-simplices, f-vector 10/35/60/55/20): Z2 Betti (1,0,0,1,0), relative (0,1,0,0,1), chi = 0; H^1 = H^2 = 0 so the w2-type obstruction group vanishes and the lift is unique (X19 NATIVE_RESOLUTION).",
+   "evidence": "CCDRFinitePath.spin-topology-72 rows 3416; verify_session72 check 7"
+  },
+  {
+   "task": "T3417",
+   "title": "★ T3226 — route (b)",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Route (b) K-spinor face transport: the topological obstruction is absent (T3416), but the explicit Clifford/K-spinor normalisation on faces is not implemented, so the transport is not constructed.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3418",
+   "title": "T3227 — if one taste",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Blocked by T3417.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3419",
+   "title": "★ T3228 — relaxed first order",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "MANDATORY P1 item not executed: relaxed first-order condition not built (budget spent on the stack repair, m = 8 certificate and spin topology).",
+   "evidence": "-"
+  },
+  {
+   "task": "T3420",
+   "title": "★ T3229 — twisted spectral triple",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "MANDATORY P1 item not executed: twisted spectral triple not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3421",
+   "title": "T3231 — lattice J on a doubled carrier",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3422",
+   "title": "T3232 — taste–doublet decomposition of Y (16) under M₂(Q(i)), with the H1 ⇔ X5 implication",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3423",
+   "title": "T3233 — H1",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3424",
+   "title": "T3234 — X7b structural",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3425",
+   "title": "T3239 — P1 EWSB stabiliser of the D0-vacuum direction in the residual algebra (u(1)_em check)",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3426",
+   "title": "T3240 — P1 family index",
+   "status": "NO_GO",
+   "path": "P1",
+   "struct": [
+    "S6"
+   ],
+   "result": "APS/discrete index on the slab: index 0 for every flat twist (chi = 0); no net chirality from slab topology. Scope: slab, flat twists.",
+   "evidence": "CCDRFinitePath.spin-topology-72 rows 3426",
+   "sub_label": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T3427",
+   "title": "T3241 — domain-wall / taste chirality",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3428",
+   "title": "T3242 — P1 exotic inventory (16 Majorana blocks, 2 Y₊-neutral states, extra doublets, taste partners) with fates",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3429",
+   "title": "T3243 — P1 product spectral action",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P1",
+   "struct": [
+    "S9"
+   ],
+   "result": "Spectral-action signs: Higgs quartic positive natively, mu^2 sign UNDERDETERMINED (T3326); gauge/Higgs kinetic signs not computed.",
+   "evidence": "CCDRFinitePath.spectral-moments-72"
+  },
+  {
+   "task": "T3430",
+   "title": "T3244 — interactions X5–X7a and X6–X7a",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3431",
+   "title": "T3245 — λ₁: reconstruct the S66 N = 450 configuration from the S66 generator, or record the provenance gap permanently with a FALSIFIED / BL",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P1",
+   "struct": [],
+   "result": "lambda1 provenance: the Session 66 N = 450 configuration was not reconstructed and its generator was not run; the provenance gap is recorded as permanent (no further carry-over).",
+   "evidence": "-"
+  },
+  {
+   "task": "T3432",
+   "title": "P1 anomaly traces from the action matrices on the P1 matter carrier under the residual algebra (S5), exactly",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3433",
+   "title": "P1 hypercharge lattice (S4)",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3434",
+   "title": "★ P1 ↔ EJP bridging test",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "MANDATORY P1 item not executed: bridge construction not built.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3435",
+   "title": "If the bridge exists",
+   "status": "OPEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Depends on T3434.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3436",
+   "title": "Independent Python cross-check",
+   "status": "PARTIALLY_PROVEN",
+   "path": "P1",
+   "struct": [
+    "S10"
+   ],
+   "result": "Python: slab homology and spin-lift conditions recomputed from an own triangulation (check 7).",
+   "evidence": "verify_session72 check 7"
+  },
+  {
+   "task": "T3437",
+   "title": "P1 STRUCT row S1–S11 with witnesses",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P1",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "P1 STRUCT72 row computed (author BLOCKED: 10 NO_GO + S11 OPEN).",
+   "evidence": "CCDRFinitePath.struct-gate-72"
+  },
+  {
+   "task": "T3438",
+   "title": "Update the P1 typed-graph nodes and the decision-packet entries for X5, X6, X7a, X7b, H1, X16.P1, X17, X18.P1 and X19",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P1",
+   "struct": [],
+   "result": "P1 nodes and decision-packet entries added.",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3439",
+   "title": "Report the P1 stack-cache usage per task, so that no P1 task is deferred for budget reasons without a timing record",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P1",
+   "struct": [],
+   "result": "Stack profile with per-entry seconds and peak memory recorded.",
+   "evidence": "p1_stack_cache/profile.tsv"
+  },
+  {
+   "task": "T3440",
+   "title": "Block F summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block F summary (mandatory items T3419, T3420, T3434 not executed, stated).",
+   "evidence": "SESSION72_REPORT_T3301_PLUS.md"
+  },
+  {
+   "task": "T3441",
+   "title": "P9 frame + unit → selected flag (T3278)",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3442",
+   "title": "P9 CFS minimisers N = 5, 6 (T3282)",
+   "status": "OPEN",
+   "path": "P7",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3443",
+   "title": "P9 STRUCT row with Block B–E inputs",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "P7 STRUCT72 row: author BLOCKED (11 NO_GO); all extensions: S1-S10 CONDITIONAL_ON, S11 NO_GO -> BLOCKED.",
+   "evidence": "CCDRFinitePath.struct-gate-72"
+  },
+  {
+   "task": "T3444",
+   "title": "P7 κ as time reversal (T3257)",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3445",
+   "title": "P7 asynchronous reduction compatibility (T3258)",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3446",
+   "title": "P7 exotics (T3261) with fates",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3447",
+   "title": "P7 matter, Higgs and link fields assembled on [3,2] and [3,3]: the full structural field content per vertex and edge, through MAPs",
+   "status": "OPEN",
+   "path": "P8",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3448",
+   "title": "P7 STRUCT row",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P8",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "P8 STRUCT72 row: author BLOCKED (11 NO_GO); all extensions: S11 NO_GO -> BLOCKED.",
+   "evidence": "CCDRFinitePath.struct-gate-72"
+  },
+  {
+   "task": "T3449",
+   "title": "P8 sprinkling stability (T3270)",
+   "status": "OPEN",
+   "path": "P9",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); no timing measured.",
+   "evidence": "-"
+  },
+  {
+   "task": "T3450",
+   "title": "P8 exotics (T3272) with fates",
+   "status": "OPEN",
+   "path": "P9",
+   "struct": [],
+   "result": "Not attempted in Session 72 (ranked below the mandatory P1 minimum, the X14 orbit-type and the A0 real-structure / doublet-triplet work); ",
+   "evidence": "-"
+  },
+  {
+   "task": "T3451",
+   "title": "P8 STRUCT row",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "P9",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "P9 STRUCT72 row: author BLOCKED (11 NO_GO); all extensions: S11 NO_GO -> BLOCKED.",
+   "evidence": "CCDRFinitePath.struct-gate-72"
+  },
+  {
+   "task": "T3452",
+   "title": "Cross-path comparison",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "P7/P8/P9 rows are identical in both states: their differences (vertex/causal/CFS data) never reach the gate inputs, which are SHARED-dominated.",
+   "evidence": "CCDRFinitePath.struct-gate-72"
+  },
+  {
+   "task": "T3453",
+   "title": "Independent Python cross-check for Block G computations",
+   "status": "PARTIALLY_PROVEN",
+   "path": "ALL",
+   "struct": [],
+   "result": "Minimum repair sets per path computed from the all-extension blockers (S11: proton_protection71, families_e7_72, exotics71).",
+   "evidence": "docs/audit/TASK3301_PLUS_SCENARIO_MATRIX.json"
+  },
+  {
+   "task": "T3454",
+   "title": "Typed-graph update for P7, P8 and P9",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S7",
+    "S9"
+   ],
+   "result": "Gate repaired: witnesses computed natively (Session72Witness) for P7-P9, compared with the comparator only inside Session71StructGate.comparator(); a missing comparator is code 3 (never good); a mismatch is code 2.",
+   "evidence": "ExceptionalJordanPair(Q(i)).ejp-struct-witness-72; CCDRFinitePath.struct-gate-72"
+  },
+  {
+   "task": "T3455",
+   "title": "Block G summary",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Block G summary.",
+   "evidence": "SESSION72_REPORT_T3301_PLUS.md"
+  },
+  {
+   "task": "T3456",
+   "title": "Evaluate STRUCT (unchanged definition) for all nine paths in the author state and the all-extensions counterfactual",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ],
+   "result": "STRUCT table for nine paths in author and all-extension states; native witnesses S1-S5, S7, S9 all match (code 1). No path is STRUCTURAL_SM_DERIVED or CONDITIONAL.",
+   "evidence": "CCDRFinitePath.struct-gate-72; ExceptionalJordanPair(Q(i)).ejp-struct-witness-72"
+  },
+  {
+   "task": "T3457",
+   "title": "Evaluate the 54 N-gates unchanged in method",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [],
+   "result": "N-gates unchanged (author 0/0/54, all extensions 0/18/36); STRUCT never promotes N-gates.",
+   "evidence": "CCDRFinitePath.typed-graph-72"
+  },
+  {
+   "task": "T3458",
+   "title": "Minimum STRUCT repair sets per path after Session 72",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [],
+   "result": "Task records, blocker register, falsifications written.",
+   "evidence": "TASK3301_PLUS_TASK_RECORDS.json"
+  },
+  {
+   "task": "T3459",
+   "title": "Regenerate the typed graph from Java (docs/audit/TASK3301_PLUS_TYPED_GRAPH.json + schema + .md), the nine PATH_STATUS files and the proof de",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [],
+   "result": "Typed graph v7 JSON + schema + md and nine PATH_STATUS blocks written.",
+   "evidence": "docs/audit/TASK3301_PLUS_TYPED_GRAPH.*"
+  },
+  {
+   "task": "T3460",
+   "title": "Finalise register v7 and Decision Packet v5 (X17, X18, X19, the gate-definition items), with adoption states unchanged",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [],
+   "result": "Extension register v7 and decision packet v5 written.",
+   "evidence": "docs/audit/TASK3301_PLUS_EXTENSION_REGISTER.json"
+  },
+  {
+   "task": "T3461",
+   "title": "Write docs/audit/TASK3301_PLUS_STRUCTURAL_SM_REPORT.md (main deliverable)",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [],
+   "result": "Mathematical results document written.",
+   "evidence": "docs/audit/TASK3301_PLUS_MATHEMATICAL_RESULTS.md"
+  },
+  {
+   "task": "T3462",
+   "title": "Write docs/audit/TASK3301_PLUS_MATHEMATICAL_RESULTS.md, …_GAP_REGISTER.md, …_SCENARIO_MATRIX.json and …_PREREGISTRATION_LEDGER.json",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [],
+   "result": "Gap register written.",
+   "evidence": "docs/audit/TASK3301_PLUS_GAP_REGISTER.md"
+  },
+  {
+   "task": "T3463",
+   "title": "Write TASK3301_PLUS_TASK_RECORDS.json (T3301–T3470 exactly once, closed enum, path, STRUCT tags, pre-registration hash where applicable), …_",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "ALL",
+   "struct": [],
+   "result": "Structural SM report written.",
+   "evidence": "docs/audit/TASK3301_PLUS_STRUCTURAL_SM_REPORT.md"
+  },
+  {
+   "task": "T3464",
+   "title": "One incremental offline compile",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "One official offline compile: exit 0, 2.2 s.",
+   "evidence": "docs/audit/evidence/session72/compile_official.meta"
+  },
+  {
+   "task": "T3465",
+   "title": "One focused Maven run (Session72CriticalDerivationTest + Session71CriticalDerivationTest + catalogue; Albert exhaustive excluded), under 10 ",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Single focused Maven invocation: PASS, 13 tests, 0 failures, 0 errors, 0 skipped, exit 0, 49.3 s.",
+   "evidence": "docs/audit/evidence/session72/focused_maven.meta"
+  },
+  {
+   "task": "T3466",
+   "title": "One run of tools/session72/verify_session72.py",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "verify_session72.py run once: PASS 15/15 (23.5 s).",
+   "evidence": "docs/audit/evidence/session72/verify_session72.log.txt"
+  },
+  {
+   "task": "T3467",
+   "title": "Registration, catalogue and coverage checks",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Registration/catalogue/coverage: 4160 operations, 144 builders; full suites NOT_RUN_RESOURCE_LIMIT; CI_NOT_RUN.",
+   "evidence": "TASK3301_PLUS_VERIFICATION_SUMMARY.json"
+  },
+  {
+   "task": "T3468",
+   "title": "Edit in place the master checkpoint, README, SM progress/status and catalogue",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "Master checkpoint, README, SM progress/status edited in place.",
+   "evidence": "CCDR_MASTER_CHECKPOINT.md etc."
+  },
+  {
+   "task": "T3469",
+   "title": "Write SESSION72_REPORT_T3301_PLUS.md and SESSION72_HANDOFF.md",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "SESSION72_REPORT_T3301_PLUS.md and SESSION72_HANDOFF.md written.",
+   "evidence": "SESSION72_*.md"
+  },
+  {
+   "task": "T3470",
+   "title": "git diff --check",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "path": "INFRA",
+   "struct": [],
+   "result": "git diff --check clean; commit with range, results, op count; next pointer T3471.",
+   "evidence": "git log"
+  }
+ ]
+}

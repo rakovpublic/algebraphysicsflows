@@ -1,0 +1,245 @@
+{
+ "session": 72,
+ "date": "2026-12-16",
+ "basis": "7706b2e6ff17fa899965479c46b211e89f62d3fb",
+ "budget": "section 0.11",
+ "official_compile": {
+  "command": "mvn -o -q -f groupimp/pom.xml -DskipTests test-compile",
+  "started_utc": "2026-12-16T15:34:06Z",
+  "exit": "0",
+  "elapsed_s": "2.2",
+  "jdk": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "head": "7706b2e6ff17fa899965479c46b211e89f62d3fb",
+  "note": "incremental: target classes were up to date from development compiles of the same sources",
+  "log": "docs/audit/evidence/session72/compile_official.log.txt (empty: -q)"
+ },
+ "focused_maven": {
+  "started_utc": "2026-12-16T15:37:31Z",
+  "command": "timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false",
+  "exit": "0",
+  "elapsed_s": "49.3",
+  "result": "13 tests, 0 failures, 0 errors, 0 skipped (Session72CriticalDerivationTest 6 / 21.66 s, Session71CriticalDerivationTest 6 / 24.03 s, ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest 1 / 0.09 s)",
+  "excluded": "AlbertJordanPairExactTest NOT_RUN_RESOURCE_LIMIT; full suites NOT_RUN_RESOURCE_LIMIT",
+  "recompiled_sources": "0",
+  "log": "docs/audit/evidence/session72/focused_maven.log.txt"
+ },
+ "p1_stack_tool_run": {
+  "started_utc": "2026-12-16T15:34:19Z",
+  "command": "sh tools/session72/run_p1_stack.sh <log4j classpath>  (java -Xmx6g mathematics.topology.Session72P1 docs/audit/evidence/session72/p1_stack_cache 1800 docs/audit/evidence/session71/p1_stack_cache/manifest.tsv --fresh)",
+  "exit": "0",
+  "elapsed_s": "172",
+  "entries": "11 OK, 0 failed/skipped; REPRODUCED 6, NEW 5",
+  "budget_s": "1800",
+  "profile": [
+   {
+    "op": "spinTransport63",
+    "input": "[3/4]",
+    "seconds": "0.95",
+    "peak_used_MB": "206",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "combinedCarrier63",
+    "input": "[5, 3/4]",
+    "seconds": "10.37",
+    "peak_used_MB": "858",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "speciesPolarisation67",
+    "input": "[3/4]",
+    "seconds": "9.58",
+    "peak_used_MB": "1204",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "productTriple67",
+    "input": "[5, 3/4, 3, 1]",
+    "seconds": "75.19",
+    "peak_used_MB": "1900",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "majoranaProduct67",
+    "input": "[5, 3/4, 1]",
+    "seconds": "14.83",
+    "peak_used_MB": "1907",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "localGauge68",
+    "input": "[1, 4]",
+    "seconds": "0.40",
+    "peak_used_MB": "681",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "familyCommutant68",
+    "input": "[5, 3/4, 0]",
+    "seconds": "6.01",
+    "peak_used_MB": "1912",
+    "status": "OK",
+    "reference": "REPRODUCED"
+   },
+   {
+    "op": "mtwoCertificate71",
+    "input": "[6, 11/10]",
+    "seconds": "1.41",
+    "peak_used_MB": "1913",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "mtwoCertificate71",
+    "input": "[7, 11/10]",
+    "seconds": "6.27",
+    "peak_used_MB": "1532",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "spinTopology72",
+    "input": "[0]",
+    "seconds": "0.01",
+    "peak_used_MB": "1538",
+    "status": "OK",
+    "reference": "NEW"
+   },
+   {
+    "op": "mtwoCertificate72",
+    "input": "[8, 11/10]",
+    "seconds": "46.28",
+    "peak_used_MB": "2069",
+    "status": "OK",
+    "reference": "NEW"
+   }
+  ]
+ },
+ "typed_graph_export": {
+  "command": "java -cp groupimp/target/classes:<log4j> mathematics.topology.Session72TypedGraph docs/audit/TASK3301_PLUS_TYPED_GRAPH.json",
+  "started_utc": "2026-12-16T15:38:49Z",
+  "exit": "0",
+  "elapsed_s": "3.0",
+  "sha256": "e1d41b5bec87bbaa67bebc9929fa95c8b984fc87af3dd589fd628a6630077530"
+ },
+ "verifier": {
+  "command": "python3 tools/session72/verify_session72.py --out docs/audit/evidence/session72/verify_session72.json (tree = staged index)",
+  "result": "PASS 15/15 (23.5 s)",
+  "checks": [
+   {
+    "name": "0 pax_global_header absent from the checked tree (STAGED) and the working tree, ignored; pre-commit hook present, executable and installed",
+    "pass": true
+   },
+   {
+    "name": "1 evidence present: Session 71 restored set + Session 72 compile/stack/focused/graph metadata and pre-registration files",
+    "pass": true
+   },
+   {
+    "name": "2 comparator isolation: only Session71StructGate.java names the comparator (verifiers exempt); no Session 72 main source contains a comparator witness literal (witnesses are computed natively; '6Y:primitive' is the agreed format label)",
+    "pass": true
+   },
+   {
+    "name": "3 pre-registration: every ledger entry's SHA-256 matches its principle file; PR-SH-0, PR-P1-1, PR-DT-1 registered",
+    "pass": true
+   },
+   {
+    "name": "4 A0 = Peirce-0(E22) (10 real); B inertia (1,9); r_u reflection with r_u u = -u; -r_u is a Jordan automorphism, r_u is not; r_u preserves the Jordan triple; Fix(J0) = u-perp + i u is B-definite (0,10) (one complex doublet + one complex triplet); su(3) = stab(e1) (8) Casimir on A0: kernel 4 (doublet directions), rank 6 (triplets)",
+    "pass": true
+   },
+   {
+    "name": "5 Der(O) = 14, antisymmetric (orthogonal action: 8v real, vector-like); stab(e1) = 8 with a 2-dim invariant subspace (8 = 1+1+3+3bar under su(3)); (D,D,D) local triality triples",
+    "pass": true
+   },
+   {
+    "name": "6 Freudenthal quartic: among (ab - T(A,B))^2, aN(A), bN(B), T(A#,B#) the combination annihilated by all 54 infinitesimal generators phi'(C), psi'(D) is unique, (1, 4, 4, -4) (exact rational evaluation at 2 seeded points; the symbolic identity itself is the Java operation)",
+    "pass": true
+   },
+   {
+    "name": "7 S^3 x I slab (own prism triangulation of bd(Delta^4) x I): f-vector (10,35,60,55,20), Z2 Betti (1,0,0,1,0), relative (0,1,0,0,1), chi = 0: H^1 = H^2 = 0 so the spin lift exists and is unique; any flat-bundle Kaehler-Dirac index (rank x chi) vanishes",
+    "pass": true
+   },
+   {
+    "name": "8 CFS: local S-unitaries U_x (Cayley transforms) preserve the Bargmann invariant tr P(x,y)P(y,z)P(z,x) = -13 - 33i (non-real: kernel transport is not pure gauge)",
+    "pass": true
+   },
+   {
+    "name": "9 spectral action (PR-P1-1): lambda = b f0 / 2 > 0 natively; mu^2 = e f0 - 2 a f2 Lambda^2 takes both signs, flipping at Lambda^2 = e f0 / (2 a f2): UNDERDETERMINED",
+    "pass": true
+   },
+   {
+    "name": "10 single-field phase diagram on the frame (r(e1) = 1/6, r(e1+f) = 1/12): bounded iff c > -6b (b > 0); rank-1 minimum for c < 0, rank-2 for c > 0, degenerate at c = 0; witness rows reproduced (the frame ratios themselves are Java-computed, not rebuilt here)",
+    "pass": true
+   },
+   {
+    "name": "11 P1 stack: all entries OK, cache hashes match the (op, input)-keyed manifest; the six Session 71 entries REPRODUCED; m = 8 certificate arithmetic exact (independent lambda_max(A_8) NOT_RUN_RESOURCE_LIMIT in Python)",
+    "pass": true
+   },
+   {
+    "name": "12 typed graph v7 (589 nodes, 0 violations): independent re-propagation reproduces every node status (author + all extensions); recomputed STRUCT table (codes, comparator codes, blocking, outcomes) equals the Java table for all nine paths; X18.* NONE, X19 NONE + NATIVE_RESOLUTION; all nine paths BLOCKED (author)",
+    "pass": true
+   },
+   {
+    "name": "13 gate mutation tests: a tampered S1 witness on P7 gives comparator code 2 and blocks S1; an empty comparator gives code 3 on every witnessed component and no path is DERIVED",
+    "pass": true
+   },
+   {
+    "name": "14 task records: T3301..T3470 exactly once, closed status enum, NO_GO sub-labels, path and STRUCT tags",
+    "pass": true
+   }
+  ]
+ },
+ "development_attempts": [
+  {
+   "what": "baseline compile + verify_session71 x3 (T3303/T3304)",
+   "result": "see baseline"
+  },
+  {
+   "what": "dev compiles and JUnit probes of Session72CriticalDerivationTest",
+   "result": "one failure (8-column row truncation dropped the orientability flag; fixed by a non-truncating row helper), then 6/6 OK 21.9 s"
+  },
+  {
+   "what": "dev probes of the Java operations (/tmp scratch Probe72/ProbeM/ProbeC/ProbeG)",
+   "result": "values used in the test; m = 9 OutOfMemoryError"
+  },
+  {
+   "what": "Python stackedTM(8) attempt",
+   "result": "> 400 s, abandoned: independent lambda_max(A_8) NOT_RUN_RESOURCE_LIMIT"
+  },
+  {
+   "what": "dev run of verify_session72 before the official runs",
+   "result": "12/15 (missing run evidence only)"
+  }
+ ],
+ "preregistration_disclosure": "PR-SH-0, PR-P1-1, PR-DT-1 were written after exploratory development probes of the same operations; no principle was changed afterwards (ledger hashes).",
+ "catalogue": {
+  "operations": 4160,
+  "builders": 144,
+  "new_operations": [
+   "CCDRFinitePath.mtwo-certificate-72",
+   "CCDRFinitePath.spin-topology-72",
+   "CCDRFinitePath.spectral-moments-72",
+   "CCDRFinitePath.typed-graph-72",
+   "CCDRFinitePath.struct-gate-72",
+   "ExceptionalJordanPair(Q(i)).ejp-selection-class-72",
+   "ExceptionalJordanPair(Q(i)).ejp-higgs-real-structure-72",
+   "ExceptionalJordanPair(Q(i)).ejp-doublet-triplet-72",
+   "ExceptionalJordanPair(Q(i)).ejp-bergman-links-72",
+   "ExceptionalJordanPair(Q(i)).ejp-freudenthal-symbolic-72",
+   "ExceptionalJordanPair(Q(i)).ejp-cfs-connection-72",
+   "ExceptionalJordanPair(Q(i)).ejp-triality-72",
+   "ExceptionalJordanPair(Q(i)).ejp-struct-witness-72"
+  ],
+  "sync_native_catalog": "4160 operations and 144 algebra builders",
+  "coverage": "tools/coverage.py --check rc 0"
+ },
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session",
+ "pax_global_header": "untracked, ignored, absent; tools/hooks/pre-commit installed"
+}

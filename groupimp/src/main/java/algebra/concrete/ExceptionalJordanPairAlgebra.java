@@ -5,6 +5,8 @@ import mathematics.jordan.Session69Certificates;
 import mathematics.jordan.Session70ExceptionalAlgebra;
 import mathematics.jordan.Session71StructuralChain;
 import mathematics.jordan.Session71Families;
+import mathematics.jordan.Session72Selection;
+import mathematics.jordan.Session72Witness;
 
 /**
  * Session 69 (T2801-T2915): Jordan pairs over Q(i) with distinct carriers V+ and V- (matrix control pair, Albert pair, bi-Cayley pair) and
@@ -48,6 +50,14 @@ public final class ExceptionalJordanPairAlgebra extends ConcreteAlgebra<JordanPa
         unary("ejp-yukawa-inventory-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71StructuralChain::yukawaInventory);
         unary("ejp-native-potential-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71StructuralChain::nativePotential);
         unary("ejp-fts-e7-71", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session71Families::ftsE7);
+        unary("ejp-selection-class-72", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session72Selection::selectionClass72);
+        unary("ejp-higgs-real-structure-72", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session72Selection::higgsRealStructure72);
+        unary("ejp-doublet-triplet-72", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session72Selection::doubletTriplet72);
+        unary("ejp-bergman-links-72", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session72Selection::bergmanLinks72);
+        unary("ejp-freudenthal-symbolic-72", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session72Selection::freudenthalSymbolic72);
+        unary("ejp-cfs-connection-72", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session72Selection::cfsConnection72);
+        unary("ejp-triality-72", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session72Selection::triality72);
+        unary("ejp-struct-witness-72", m.finiteVectors.algebra(), m.rectangularMatrices.algebra(), true, Session72Witness::structWitness72);
         law("V+ and V- are distinct carriers; {x,y,z}_sigma takes (V_sigma, V_-sigma, V_sigma). Structure tensors are rational Q-forms; Q(i) enters through coordinates and the antilinear involution kappa = K o conj.");
         law("Pair identity checked exhaustively on basis 5-tuples in the linear form {a,b,{c,d,e}} - {c,d,{a,b,e}} = {{a,b,c},d,e} - {c,{b,a,d},e} plus outer symmetry; hermitian triple on W = V-: [x,y,z] = {x, kappa y, z}.");
         law("Certificate rows begin with the task number they certify; statuses are assigned in docs from these exact values, never from literature dimensions.");

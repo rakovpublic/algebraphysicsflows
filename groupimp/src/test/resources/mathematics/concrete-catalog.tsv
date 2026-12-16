@@ -1447,6 +1447,11 @@ CCDRFinitePath.cfs-isotropy-71	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-isotropy
 CCDRFinitePath.typed-graph-71	CCDRFinitePathAlgebra	CCDRFinitePath.typed-graph-71	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.struct-gate-71	CCDRFinitePathAlgebra	CCDRFinitePath.struct-gate-71	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.extension-register-71	CCDRFinitePathAlgebra	CCDRFinitePath.extension-register-71	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.mtwo-certificate-72	CCDRFinitePathAlgebra	CCDRFinitePath.mtwo-certificate-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.spin-topology-72	CCDRFinitePathAlgebra	CCDRFinitePath.spin-topology-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.spectral-moments-72	CCDRFinitePathAlgebra	CCDRFinitePath.spectral-moments-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.typed-graph-72	CCDRFinitePathAlgebra	CCDRFinitePath.typed-graph-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.struct-gate-72	CCDRFinitePathAlgebra	CCDRFinitePath.struct-gate-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-geometry	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-geometry	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-from-self-extent	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-from-self-extent	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-scores	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-scores	CCDRBoxFoldGeometry	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
@@ -3688,6 +3693,14 @@ ExceptionalJordanPair(Q(i)).ejp-higgs-sector-71	ExceptionalJordanPairAlgebra	Exc
 ExceptionalJordanPair(Q(i)).ejp-yukawa-inventory-71	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-yukawa-inventory-71	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 ExceptionalJordanPair(Q(i)).ejp-native-potential-71	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-native-potential-71	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 ExceptionalJordanPair(Q(i)).ejp-fts-e7-71	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-fts-e7-71	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-selection-class-72	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-selection-class-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-higgs-real-structure-72	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-higgs-real-structure-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-doublet-triplet-72	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-doublet-triplet-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-bergman-links-72	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-bergman-links-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-freudenthal-symbolic-72	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-freudenthal-symbolic-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-cfs-connection-72	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-cfs-connection-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-triality-72	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-triality-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-struct-witness-72	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-struct-witness-72	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 QuadraticSpace(Q).vector	QuadraticSpaceAlgebra	QuadraticSpace(Q).vector	Mat(Q)	Vec(Q)	QuadraticSpace(Q)	SCALAR	PARTIAL	IUnsafeOperation
 QuadraticSpace(Q).with-vector	QuadraticSpaceAlgebra	with-vector	QuadraticSpace(Q)	Vec(Q)	QuadraticSpace(Q)	SCALAR	PARTIAL	ICustomMemberOperation
 QuadraticSpace(Q).add	QuadraticSpaceAlgebra	add	QuadraticSpace(Q)	QuadraticSpace(Q)	QuadraticSpace(Q)	SCALAR	PARTIAL	IOperation

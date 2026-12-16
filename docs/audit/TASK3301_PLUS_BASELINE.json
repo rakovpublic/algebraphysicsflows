@@ -1,0 +1,65 @@
+{
+ "session": 72,
+ "date": "2026-12-16",
+ "branch": "ccdr-derivation-audit",
+ "input_head": "7706b2e6ff17fa899965479c46b211e89f62d3fb",
+ "input_parent": "b91db42c",
+ "head_message": "upd",
+ "s71_counts": {
+  "typed_graph_nodes": 493,
+  "typed_graph_edges": 739,
+  "operations": 4147,
+  "builders": 144
+ },
+ "baseline_runs": {
+  "compile": "mvn -o -q test-compile exit 0, 21 s (before edits)",
+  "verify_session71_prerepair": "0a FAIL (pax tracked) + crash at 11d (docs/audit/evidence/session71/p1_stack_cache/manifest.tsv missing)",
+  "verify_session71_restored": "18/19 (0a FAIL)",
+  "verify_session71_repaired": "19/19 PASS, 54 s",
+  "evidence": "docs/audit/evidence/session72/t3303_*, t3304_*"
+ },
+ "audit_items": {
+  "E1": "pax_global_header untracked + pre-commit hook (T3302)",
+  "E2": "session71 evidence restored (T3303)",
+  "E3": "S71 stack cache keyed by op only (fixed: (op, input))",
+  "E4": "S71 gate witnesses hardcoded and comparator-absent counted as good (fixed: native witnesses, code 3)"
+ },
+ "starting_struct_table": {
+  "P1": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P2": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P3": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P4": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P5": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P6": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P7": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P8": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P9": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  }
+ }
+}

@@ -1,57 +1,58 @@
 {
- "session": 71,
+ "session": 72,
  "blockers": [
   {
-   "id": "B71-1",
+   "id": "B72-1",
    "tasks": [
-    "T3226",
-    "T3227"
+    "T3327",
+    "T3328",
+    "T3329"
    ],
-   "reason": "no operation constructs the irreducible K-spinor face transport on S_K (x) H with J/e+; building it needs per-face spin-lift sign choices",
-   "next": "construct the face spin lift and its sign cocycle"
+   "reason": "no native Dirac operator on W + A0 + W*: the EJP spectral action (PR-SH-1) cannot be formed",
+   "next": "construct a finite Dirac operator on the EJP carrier from the Jordan-pair structure"
   },
   {
-   "id": "B71-2",
+   "id": "B72-2",
    "tasks": [
-    "T3142"
+    "T3417",
+    "T3418"
    ],
-   "reason": "combinedCarrier63 stack entry passed [5] instead of [face, alpha]; entry fixed in source after the single budgeted run",
-   "next": "re-run tools/session71/run_p1_stack.sh (cache hits for the 6 cached entries)"
+   "reason": "route (b): topological obstruction absent (T3416) but the explicit K-spinor/Clifford face normalisation is not implemented",
+   "next": "implement the face Clifford normalisation and the transport cocycle"
   },
   {
-   "id": "B71-3",
+   "id": "B72-3",
    "tasks": [
-    "T3245"
+    "T3306"
    ],
-   "reason": "S66 lambda_1 configuration not stored; N = 450 rerun outside budget",
-   "next": "store and re-run on one mesh"
+   "reason": "m = 9 certificate: OutOfMemoryError in Session64Derivation.stacked(9) at -Xmx6g",
+   "next": "sparse/streamed stacked-sphere catalogue"
   },
   {
-   "id": "B71-4",
+   "id": "B72-4",
    "tasks": [
-    "T3211"
+    "T3404"
    ],
-   "reason": "no CDT-transported Kahler-Dirac operator on W-valued Whitney forms",
-   "next": "implement W-valued cochain transport"
+   "reason": "CFS spin spaces do not carry the EJP fibre, so g'' cannot be located in the local unitary group",
+   "next": "finite CFS model with S_x = W + A0"
   },
   {
-   "id": "B71-5",
+   "id": "B72-5",
    "tasks": [
-    "T3295"
+    "T3431"
    ],
-   "reason": "focused Maven invocation hit the 600 s limit (AlbertJordanPairExactTest 384.8 s plus a full module recompile)",
-   "next": "S72 focused list without AlbertJordanPairExactTest, Session71 test first"
+   "reason": "Session 66 lambda1 configuration (N = 450) never stored; provenance gap permanent",
+   "next": "none (recorded permanently)"
   },
   {
-   "id": "B71-6",
+   "id": "B72-6",
    "tasks": [
-    "T3156",
-    "T3158",
-    "T3162",
-    "T3163"
+    "T3419",
+    "T3420",
+    "T3434"
    ],
-   "reason": "selection between orbit types is UNDERDETERMINED (X14, X10.*); Michel criticality and orbit invariance do not select",
-   "next": "a path-native non-invariant selector or a scoped no-go over all native potentials"
+   "reason": "mandatory P1 items not executed in Session 72 (budget)",
+   "next": "first tasks of Session 73"
   }
  ]
 }

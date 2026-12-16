@@ -1,26 +1,26 @@
 {
- "session": 71,
+ "session": 72,
  "falsifications": [],
  "carried": [
-  "F70-1 (T2979: S68 T2649 restatement)",
-  "F69 T2844 (literal Albert formula)",
-  "F69 T2863 (literal column reading)"
+  "F70-1 (T2979)",
+  "F69 T2844",
+  "F69 T2863"
  ],
  "notes": [
   {
-   "id": "N71-1",
-   "task": "T3148",
-   "note": "g'' is not the full so(10)-stabiliser of the colinear 6-dim sector (13-dim); it is that stabiliser cut by one trace condition, i.e. Stab(vector e1) cap Stab(line e2). Refines the S69/S70 wording; not a falsification."
+   "id": "N72-1",
+   "task": "T3454",
+   "note": "Session 71 gate defects (hardcoded witnesses; a missing comparator counted as good) corrected; no Session 71 outcome changes (all BLOCKED before and after)."
   },
   {
-   "id": "N71-2",
-   "task": "T3146",
-   "note": "The vector stabiliser V1 of e1 differs from the S69 g' (same su(5), different centre). Not a falsification."
+   "id": "N72-2",
+   "task": "T3305",
+   "note": "Session 71 stack manifest keyed by op only (cache hits impossible) corrected to (op, input); combinedCarrier63 input fixed."
   },
   {
-   "id": "N71-3",
-   "task": "T3142",
-   "note": "Stack-definition input error in combinedCarrier63 (own tool bug), recorded as a failed entry, not a mathematical falsification."
+   "id": "N72-3",
+   "task": "T3341/T3394",
+   "note": "No principle selected an orbit type and no route produced three chiral copies: nothing to falsify."
   }
  ]
 }

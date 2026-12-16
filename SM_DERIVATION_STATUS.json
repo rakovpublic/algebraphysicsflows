@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION71_T3131_PLUS_ON_b91db42",
-  "current_path": "STRUCT gate S1-S11 on P1, P7, P8, P9 (SHARED selection chain, Higgs, families)",
-  "current_task_id": "T3131-T3300 (Session 71 complete)",
-  "current_task_status": "SM NOT_DERIVED; STRUCT BLOCKED on all paths; 0/54 N-gates; X14 UNDERDETERMINED; X15 NATIVE_RESOLUTION",
-  "last_completed_action_id": "Session71 (T3131-T3300); no physical promotion",
-  "last_source_change": "+16 operations (4131 -> 4147), 144 builders; Session71 Lie/StructuralChain/Families/CausalOrbits/P1/TypedGraph/StructGate",
-  "last_successful_test": "TIMEOUT: exit 124 after 604 s (600 s limit); 32 tests in 6 classes completed with 0 failures/errors/skips (JordanPairGenericExactTest 6 (1.6 s), AlbertJordanPairExactTest 8 (384.8 s), Session69CausalPathsTest 3 (0.1 s), BiCayleyJordanPairExactTest 6 (5.0 s), Session70CriticalDerivationTest 6 (26.9 s), ExceptionalJordanTripleFlowTest 3 (0.0 s)); interrupted: Session71CriticalDerivationTest; not reached: ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest; the run first recompiled 696 main + 318 test sources because Session71P1.java was edited after the official compile",
+  "current_phase": "SESSION72_T3301_PLUS_ON_7706b2e",
+  "current_path": "STRUCT gate S1-S11 on P1, P7, P8, P9 (native mechanisms: selection, Higgs real structure, doublet-triplet, families, links, P1 minimum)",
+  "current_task_id": "T3301-T3470 (Session 72 complete)",
+  "current_task_status": "SM NOT_DERIVED; STRUCT BLOCKED on all paths; 0/54 N-gates; native witnesses match; X14 UNDERDETERMINED",
+  "last_completed_action_id": "Session72 (T3301-T3470); no physical promotion",
+  "last_source_change": "+13 operations (4147 -> 4160), 144 builders; Session72 Selection/Witness/P1/TypedGraph/StructGate",
+  "last_successful_test": "PASS, 13 tests, 0 failures, 0 errors, 0 skipped, exit 0, 49.3 s",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T3301",
-  "current_input_head": "b91db42c7ea09a280b7786157352488ff4e4e510",
+  "next_task_id": "T3471",
+  "current_input_head": "7706b2e6ff17fa899965479c46b211e89f62d3fb",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "SESSION67_PART3_HANDOFF.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -1268,5 +1268,76 @@
       "BLOCKED_WITH_EXACT_REASON": 4,
       "CONDITIONAL": 8
     }
+  },
+  "session72": {
+    "struct": {
+      "P1": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P2": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P3": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P4": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P5": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P6": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P7": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P8": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P9": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      }
+    },
+    "n_gates_author": [
+      0,
+      0,
+      54
+    ],
+    "n_gates_all_extensions": [
+      0,
+      18,
+      36
+    ],
+    "verification": {
+      "compile": "exit 0, 2.2 s (incremental: classes were up to date from development compiles of the same sources)",
+      "focused": "PASS, 13 tests, 0 failures, 0 errors, 0 skipped, exit 0, 49.3 s",
+      "p1_stack": "PASS, exit 0, 172 s; 11 OK, 0 failed/skipped; REPRODUCED 6, NEW 5",
+      "verify": "PASS 15/15 (23.5 s)"
+    },
+    "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session",
+    "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+    "task_status_counts": {
+      "PROVEN_AND_IMPLEMENTED": 55,
+      "PARTIALLY_PROVEN": 20,
+      "PROVEN_COMPUTER_ASSISTED": 6,
+      "OPEN": 71,
+      "NO_GO": 11,
+      "BLOCKED_WITH_EXACT_REASON": 7
+    },
+    "mandatory_p1_not_executed": [
+      "T3419",
+      "T3420",
+      "T3434"
+    ]
   }
 }
