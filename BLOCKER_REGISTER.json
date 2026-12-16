@@ -1,57 +1,51 @@
 {
- "session": 73,
+ "session": 74,
  "blockers": [
   {
-   "id": "B73-1",
+   "id": "B74-1",
    "tasks": [
-    "T3594",
-    "T3595",
-    "T3596",
-    "T3517"
+    "T3658"
    ],
-   "reason": "W-valued Kaehler-Dirac operator on CDT Whitney cochains not implemented (third deferral)",
-   "next": "T3641: implement it first"
+   "reason": "no native T^3 x I triangulation in the repository",
+   "next": "add a T^3 slab builder to CDTSimplicialSlab"
   },
   {
-   "id": "B73-2",
+   "id": "B74-2",
    "tasks": [
-    "T3543",
-    "T3542"
+    "T3754",
+    "T3755",
+    "T3756",
+    "T3757",
+    "T3758",
+    "T3759"
    ],
-   "reason": "no native algebra representation on H_F with order zero: inner fluctuations and first order of D_EJP cannot be tested",
-   "next": "construct the algebra action on W + W* + A0"
+   "reason": "trinification / triality / E8 Lorentz search / exhaustive Jacobi not implemented (budget)",
+   "next": "e6 with su(3)^3 on the carrier; so(8) triality on W"
   },
   {
-   "id": "B73-3",
+   "id": "B74-3",
    "tasks": [
-    "T3571"
+    "T3776"
    ],
-   "reason": "QQT / QLT~ need the Yukawa Clebsch-Gordan decomposition (T3574)",
-   "next": "decompose the native Yukawa into g'' monomials"
-  },
-  {
-   "id": "B73-4",
-   "tasks": [
-    "T3505"
-   ],
-   "reason": "no native boundary operator breaking the Kaehler-Dirac grading on the slab",
-   "next": "none native; a wall would be an input"
-  },
-  {
-   "id": "B73-5",
-   "tasks": [
-    "T3507"
-   ],
-   "reason": "Session 66 lambda_1 configuration (N = 450) not reconstructible: closed permanently",
-   "next": "none"
-  },
-  {
-   "id": "B72-3",
-   "tasks": [
-    "T3306"
-   ],
-   "reason": "m = 9 certificate: OutOfMemoryError at -Xmx6g (carried)",
+   "reason": "m = 9 certificate OOM at 6 GB (S72); no streamed implementation; sandbox 8 GB",
    "next": "streamed catalogue"
+  },
+  {
+   "id": "B74-4",
+   "tasks": [
+    "T3685",
+    "T3763"
+   ],
+   "reason": "Java rational sampling misses the P^3 cone-plane family and non-null line triples (Python Fock model shows P^3 exists)",
+   "next": "explicit Fock-coordinate map in Java"
+  },
+  {
+   "id": "B74-5",
+   "tasks": [
+    "T3740"
+   ],
+   "reason": "triality sign (3 vs 3-bar) not checked: Z6 quotient not fully proven",
+   "next": "su(3) centre element on W"
   }
  ]
 }

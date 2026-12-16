@@ -1,60 +1,41 @@
 {
- "session": 73,
- "preregistration_commit": "642d0f2fedf2f67d6a2ad6b4d35a50bd8a1070df",
- "falsifications": [
+ "session": 74,
+ "preregistration_commit": "5f3898e73da2a2b00168d4f32794c00e2f852265",
+ "falsifications": [],
+ "preregistered_verdicts": [
   {
-   "id": "F73-1",
-   "task": "T3526",
-   "principle": "PR-MIN",
-   "sha256": "d184febcfd78c82afc3b5b25c931d94982e24578a6914c8b671a34f5e25be51c",
-   "verdict": "selects u(5) -> u(4) (removes 9) over g'' (13): ORTHOGONAL relation",
-   "scope": "selector pairs in W under k; SM-selection principle falsified"
+   "principle": "PR-P7-LIN",
+   "sha256": "6b86938484a73d922b9c0706b05b9c4e5aeb74913026f496e2de0aa9eddd3b22",
+   "verdict": "CONDITIONAL_ON[X22.P7, X23a.P7, X23b.P7]: colinear-decomposable relation selected only with affine Whitney + cone admissibility"
   },
   {
-   "id": "F73-2",
-   "task": "T3546",
-   "principle": "PR-SH-1",
-   "sha256": "81c97d273d1aa0a0c298fc072a914a6a9ee3eec8cfba9a64463d0da70c98f60a",
-   "verdict": "induced I3 sign: square minimum 0 only at the orthogonal corner",
-   "scope": "fourth-order spectral action of D_EJP"
+   "principle": "PR-P9-LIN",
+   "sha256": "ecc42079a1332b8448455ad918f72fdffa0f252d98b75b916b912ccdc6dd5933",
+   "verdict": "UNDERDETERMINED: minimisers mixed for N = 3..6"
   },
   {
-   "id": "F73-3",
-   "task": "T3522",
-   "principle": "PR-P8-3",
-   "sha256": "1dced517ce6dfd82e98f7caadc73f7e178366dfc4148d5f3ff5c676fc66693d0",
-   "verdict": "sigma8 = +1 selects ORTHOGONAL on chain4, diamond, chain5, 2+2, 2x3 grid; no sign selects colinear",
-   "scope": "P8 BD-weighted tau_B on the tested posets"
+   "principle": "PR-P8-LIN",
+   "sha256": "f0299d1b0d66f02976a1703b4f6d8c33ba4c3eb6ad184d6393650343420d0082",
+   "verdict": "NO_GO_SCOPED: no native interpolation"
   },
   {
-   "id": "F73-4",
-   "task": "T3524",
-   "principle": "PR-P9-3",
-   "sha256": "22d3e2d2e8a52f7399b5de04d69e0a800b448c824732d254a9e3760acaa79177",
-   "verdict": "L_B selects ORTHOGONAL (N = 2 min 640/27; continuum min 320/27 only at the orthogonal corner)",
-   "scope": "P9 CFS-type pair Lagrangian"
+   "principle": "PR-SH-2",
+   "sha256": "851f8502804691872a47fefc2ec4afc3eb58bad76961bf74958e52f4c882f013",
+   "verdict": "mu^2 < 0; real doublet / real triplet tie at 4th and 6th order (UNDERDETERMINED); phi only a bosonic parameter"
   },
   {
-   "id": "F73-5",
-   "task": "T3533/T3557",
-   "principle": "watch summary",
-   "verdict": "four principles select u(4); only PR-SEQ selects colinear; real-triplet orientation degenerate with the doublet",
-   "scope": "summary"
+   "principle": "PR-DT-3",
+   "sha256": "bee690ca5a0021eb4a114aa0727f20ca026ba24a3295e4f07320bb2a887fdc45",
+   "verdict": "not HIGGS_CARRIER_SELECTION (H + H~ not one joint component); no exclusion; no splitting"
+  },
+  {
+   "principle": "PR-P1-BR2",
+   "sha256": "c0dafd6fe6363f2191602705f56fb9285307c68e6974fcc4c58a774bf869d94b",
+   "verdict": "no MAP: Higgs-content mismatch survives the extension to Q(i, sqrt 3)"
   }
  ],
- "adverse_native_verdicts": [
-  {
-   "task": "T3547",
-   "note": "single-field induced gamma = 2/27 > 0 selects the rank-2 orbit e1+f, not e1"
-  },
-  {
-   "task": "T3567",
-   "note": "PR-DT-2 anti-splitting: T massless, doublets massive"
-  }
- ],
+ "note": "No Session 74 pre-registered principle selected the orthogonal relation; none is recorded FALSIFIED. Adverse results are recorded as NO_GO / UNDERDETERMINED with scope.",
  "carried": [
-  "F70-1 (T2979)",
-  "F69 T2844",
-  "F69 T2863"
+  "F73-1 .. F73-5 (Session 73; F73-2 re-scoped by the statistics audit)"
  ]
 }

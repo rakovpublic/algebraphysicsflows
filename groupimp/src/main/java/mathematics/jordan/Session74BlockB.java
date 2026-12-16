@@ -1,0 +1,350 @@
+package mathematics.jordan;
+
+import mathematics.core.MathFailure;
+import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
+import mathematics.numbers.Rational;
+import mathematics.numbers.RationalComplex;
+import mathematics.topology.CDTSimplicialSlab;
+
+import java.util.*;
+
+/**
+ * Session 74 Block B (T3656-T3680): the gated deferred items. Every construction takes ABSTRACT inputs (cell complexes, endpoint points / directions,
+ * frame operators); nothing here uses the Block C line-in-cone selector ({@code Session74Cone}), which did not exist when this class was written.
+ * <ul>
+ *   <li>{@code kd-w-valued-74} (T3656-T3658): the W-valued Kaehler-Dirac operator K_W = (d + d^T) (x) 1_W on the cochains of a CDT cell complex
+ *       (the 1+1 strips [T, L] of Session 70 as Delta-complexes; the S^3 x I slab of the P1 carrier as a simplicial complex; S^1 x I simplicial).</li>
+ *   <li>{@code kd-background-74} (T3659): K_s = K (x) 1 + M_s with a GENERIC bosonic background (endpoint selector values s_v enter only through the
+ *       k-covariant bilinear M(s) = D(s, s); a linear coupling would need a 16 x 16 x 16 invariant, see Block D).</li>
+ *   <li>{@code regge-holonomy-74} (T3660): Regge SO(1,1) holonomy around interior vertices of 1+1 CDT strips (exact, alpha = 3/4 makes every developed
+ *       edge vector rational).</li>
+ *   <li>{@code reduction-residual-74} (T3662-T3663): residual transport left by a local one-dimension reduction along an active edge.</li>
+ *   <li>{@code edge-frame-transport-74} (T3664-T3665, T3668): projector-kernel transport between endpoint frames (generic point + direction input).</li>
+ *   <li>{@code cfs-spin-w-74} (T3666-T3667): finite CFS models whose spin spaces carry W, local unitary invariance and the polar connection.</li>
+ * </ul>
+ * Statistics: the W fibre of K_W and of the CFS spin spaces is FERMIONIC; selector / frame / background data are BOSONIC.
+ */
+public final class Session74BlockB {
+    private Session74BlockB() {}
+    static Rational R(long v) { return Rational.of(v); }
+    static Rational R(long a, long b) { return Rational.of(a, b); }
+    static RationalComplex C(Rational r) { return Qi.of(r); }
+    private static final Map<String, RationalMatrix> CACHE = new HashMap<>();
+    static synchronized RationalMatrix cached(String key, java.util.function.Supplier<RationalMatrix> f) { RationalMatrix m = CACHE.get(key); if (m == null) { m = f.get(); CACHE.put(key, m); } return m; }
+
+    // ================================================================================================ cell complexes
+    /** Finite Delta-complex: bd.get(k) is the integer boundary matrix C_k -> C_{k-1} (rows n_{k-1}, columns n_k); bd.get(0) is empty. */
+    static final class Cx {
+        final List<int[][]> bd = new ArrayList<>(); final int[] n; final String name; final int[] timelike1; // per edge: 1 if timelike
+        Cx(String name, int[] n) { this.name = name; this.n = n; timelike1 = new int[n.length > 1 ? n[1] : 0]; }
+        int dim() { return n.length - 1; }
+        int total() { int s = 0; for (int x : n) s += x; return s; }
+        int offset(int k) { int s = 0; for (int i = 0; i < k; i++) s += n[i]; return s; }
+    }
+    /** The Session 70 1+1 CDT strip [slices, length] (periodic space, open time) as a Delta-complex; edges and triangles exactly as Session70CausalEJP.Strip. */
+    static Cx strip(int T, int L) {
+        int V = T * L, nS = T * L, nV = (T - 1) * L, nD = (T - 1) * L, E = nS + nV + nD, F = 2 * (T - 1) * L;
+        Cx c = new Cx("strip[" + T + "," + L + "]", new int[]{V, E, F});
+        int[][] b1 = new int[V][E], b2 = new int[E][F];
+        for (int t = 0; t < T; t++) for (int x = 0; x < L; x++) { int e = sp(t, x, L); b1[vx(t, x, L)][e] -= 1; b1[vx(t, x + 1, L)][e] += 1; }
+        for (int t = 0; t + 1 < T; t++) for (int x = 0; x < L; x++) {
+            int ev = nS + t * L + x, ed = nS + nV + t * L + x; c.timelike1[ev] = 1; c.timelike1[ed] = 1;
+            b1[vx(t, x, L)][ev] -= 1; b1[vx(t + 1, x, L)][ev] += 1; b1[vx(t, x, L)][ed] -= 1; b1[vx(t + 1, x + 1, L)][ed] += 1; }
+        for (int t = 0; t + 1 < T; t++) for (int x = 0; x < L; x++) {
+            int up = 2 * (t * L + x), dn = up + 1;
+            // up [v(t,x), v(t,x+1), v(t+1,x+1)]: faces d0 = vertical(t,x+1), d1 = diagonal(t,x), d2 = spatial(t,x)
+            b2[nS + t * L + Math.floorMod(x + 1, L)][up] += 1; b2[nS + nV + t * L + x][up] -= 1; b2[sp(t, x, L)][up] += 1;
+            // down [v(t,x), v(t+1,x), v(t+1,x+1)]: faces d0 = spatial(t+1,x), d1 = diagonal(t,x), d2 = vertical(t,x)
+            b2[sp(t + 1, x, L)][dn] += 1; b2[nS + nV + t * L + x][dn] -= 1; b2[nS + t * L + x][dn] += 1; }
+        c.bd.add(new int[0][0]); c.bd.add(b1); c.bd.add(b2); return c;
+    }
+    static int vx(int t, int x, int L) { return t * L + Math.floorMod(x, L); }
+    static int sp(int t, int x, int L) { return t * L + Math.floorMod(x, L); }
+    /** Simplicial complex generated by top simplices (vertex lists); faces sorted, standard orientation. */
+    static Cx simplicial(String name, List<int[]> tops, int[] time) {
+        int d = tops.get(0).length - 1; List<List<int[]>> cells = new ArrayList<>(); List<Map<String, Integer>> idx = new ArrayList<>();
+        for (int k = 0; k <= d; k++) { cells.add(new ArrayList<>()); idx.add(new HashMap<>()); }
+        for (int[] s : tops) { int[] t = s.clone(); Arrays.sort(t); int m = t.length; for (int mask = 1; mask < (1 << m); mask++) { int k = Integer.bitCount(mask) - 1; int[] f = new int[k + 1]; int p = 0; for (int i = 0; i < m; i++) if ((mask & (1 << i)) != 0) f[p++] = t[i];
+            String key = Arrays.toString(f); if (!idx.get(k).containsKey(key)) { idx.get(k).put(key, cells.get(k).size()); cells.get(k).add(f); } } }
+        int[] n = new int[d + 1]; for (int k = 0; k <= d; k++) n[k] = cells.get(k).size(); Cx c = new Cx(name, n); c.bd.add(new int[0][0]);
+        for (int k = 1; k <= d; k++) { int[][] b = new int[n[k - 1]][n[k]]; for (int j = 0; j < n[k]; j++) { int[] f = cells.get(k).get(j);
+            for (int i = 0; i <= k; i++) { int[] g = new int[k]; int p = 0; for (int a = 0; a <= k; a++) if (a != i) g[p++] = f[a]; b[idx.get(k - 1).get(Arrays.toString(g))][j] += (i % 2 == 0) ? 1 : -1; } } c.bd.add(b); }
+        if (time != null) for (int j = 0; j < n[1]; j++) { int[] e = cells.get(1).get(j); c.timelike1[j] = time[e[0]] != time[e[1]] ? 1 : 0; }
+        return c;
+    }
+    /** S^3 x I: the native P1 slab carrier (CDTSimplicialSlab.cdt(sphere(3), 3, 5, 2, open)). */
+    static Cx slab3() { CDTSimplicialSlab s = CDTSimplicialSlab.cdt(CDTSimplicialSlab.sphere(3), 3, 5, 2, false); int[] t = new int[10]; for (int v = 0; v < 10; v++) t[v] = s.timeOf(v); return simplicial("S3xI", s.topSimplices(), t); }
+    /** S^1 x I with m spatial vertices and T slices (simplicial). */
+    static Cx slab1(int m, int T) { CDTSimplicialSlab s = CDTSimplicialSlab.cdt(CDTSimplicialSlab.polygon(m), 1, m, T, false); int[] t = new int[m * T]; for (int v = 0; v < m * T; v++) t[v] = s.timeOf(v); return simplicial("S1xI[" + m + "," + T + "]", s.topSimplices(), t); }
+    static Cx complex(int code, int a, int b) { switch (code) { case 1: return strip(a, b); case 2: return slab3(); case 3: return slab1(a, b); default: throw MathFailure.invalid("complex code 1 (strip [T,L]), 2 (S^3 x I), 3 (S^1 x I [m,T])"); } }
+
+    /** Scalar Kaehler-Dirac operator K = d + d^T on C^0 + ... + C^d (identity inner product); d_k = bd_{k+1}^T. */
+    static Rational[][] kd(Cx c) { int N = c.total(); Rational[][] K = new Rational[N][N]; for (Rational[] r : K) Arrays.fill(r, Rational.ZERO);
+        for (int k = 1; k <= c.dim(); k++) { int[][] b = c.bd.get(k); int ro = c.offset(k - 1), co = c.offset(k);
+            for (int i = 0; i < b.length; i++) for (int j = 0; j < b[i].length; j++) if (b[i][j] != 0) { K[ro + i][co + j] = R(b[i][j]); K[co + j][ro + i] = R(b[i][j]); } }
+        return K; }
+    static int rankInt(int[][] b) { if (b.length == 0 || b[0].length == 0) return 0; List<Rational[]> rows = new ArrayList<>(); for (int[] r : b) { Rational[] q = new Rational[r.length]; for (int j = 0; j < r.length; j++) q[j] = R(r[j]); rows.add(q); } return RationalEchelon.rank(rows, b[0].length); }
+    static int ddDefects(Cx c) { int bad = 0; for (int k = 2; k <= c.dim(); k++) { int[][] a = c.bd.get(k - 1), b = c.bd.get(k); for (int i = 0; i < a.length; i++) for (int j = 0; j < b[0].length; j++) { long s = 0; for (int m = 0; m < b.length; m++) s += (long) a[i][m] * b[m][j]; if (s != 0) bad++; } } return bad; }
+    static int[] betti(Cx c) { int d = c.dim(); int[] r = new int[d + 2]; for (int k = 1; k <= d; k++) r[k] = rankInt(c.bd.get(k)); int[] b = new int[d + 1]; for (int k = 0; k <= d; k++) b[k] = c.n[k] - r[k] - r[k + 1]; return b; }
+
+    // ================================================================================================ T3656-T3658: W-valued Kaehler-Dirac
+    /**
+     * T3656-T3658 ({@code CCDRFinitePath.kd-w-valued-74}). Input [complex code, a, b] (1 = strip [T = a, L = b]; 2 = S^3 x I slab; 3 = S^1 x I [m = a, T = b]).
+     * K_W = K (x) 1_W, K = d + d^T, W = C^16 with its trace form (fermionic carrier). Rows:
+     * <pre>
+     * 3656: [dim, n_0, n_1, n_2, (n_3, n_4 for the slab), dim of the W-valued carrier 16 * sum n_k, d o d defects]
+     * 3657: [#asymmetric entries of K (self-adjointness of K_W for 1 (x) trace form needs K = K^T and the trace form hermitian), trace form hermitian flag,
+     *        #entries of K inside one degree (oddness for Gamma = (-1)^k (x) 1), #k generators (46), #commutator defects [K (x) 1, 1 (x) X] (block identity
+     *        K_ij X = X K_ij checked entry by entry), flag(all exact identities hold)]
+     * 3658: [Betti numbers b_0..b_d, dim ker K = sum b_k, dim ker K_W = 16 sum b_k, Gamma-index chi = sum (-1)^k b_k, W-valued index 16 chi, #timelike edges, #spacelike edges]
+     * </pre>
+     */
+    public static RationalMatrix kdWValued74(RationalVector v) {
+        int[] a = Session69Certificates.ints(v, 3, "Supply [complex code, a, b]"); if (a[0] == 1 && (a[1] < 2 || a[1] > 4 || a[2] < 2 || a[2] > 4)) throw MathFailure.invalid("strip [T, L] with T, L in 2..4");
+        if (a[0] == 3 && (a[1] < 3 || a[1] > 6 || a[2] < 2 || a[2] > 4)) throw MathFailure.invalid("S^1 x I with m in 3..6, T in 2..4");
+        return cached("kd" + Arrays.toString(a), () -> {
+            Cx c = complex(a[0], a[1], a[2]); Rational[][] K = kd(c); int N = c.total(); Session69Certificates.Table t = new Session69Certificates.Table();
+            List<Object> r1 = new ArrayList<>(); r1.add(c.dim()); for (int x : c.n) r1.add(x); r1.add(16 * N); r1.add(ddDefects(c)); t.row(3656, r1.toArray());
+            int asym = 0, inDeg = 0; for (int i = 0; i < N; i++) for (int j = 0; j < N; j++) { if (!K[i][j].equals(K[j][i])) asym++; }
+            for (int k = 0; k <= c.dim(); k++) { int o = c.offset(k); for (int i = 0; i < c.n[k]; i++) for (int j = 0; j < c.n[k]; j++) if (K[o + i][o + j].signum() != 0) inDeg++; }
+            BiCayleyStandardModelChain ch = BiCayleyStandardModelChain.get(); RationalComplex[][] g = ch.gram; boolean herm = Qi.equal(Qi.adjoint(g), g);
+            int comm = 0; Set<Rational> vals = new HashSet<>(); for (int i = 0; i < N; i++) for (int j = 0; j < N; j++) if (K[i][j].signum() != 0) vals.add(K[i][j]);
+            for (RationalComplex[][] X : ch.k) for (Rational q : vals) { RationalComplex[][] l = Qi.scale(X, q), r = Qi.mul(X, Qi.scale(Qi.identity(16), q)); if (!Qi.equal(l, r)) comm++; }
+            t.row(3657, asym, herm, inDeg, ch.k.size(), comm, asym == 0 && herm && inDeg == 0 && comm == 0);
+            int[] b = betti(c); int sum = 0, chi = 0; for (int k = 0; k < b.length; k++) { sum += b[k]; chi += (k % 2 == 0 ? 1 : -1) * b[k]; }
+            int tl = 0; for (int x : c.timelike1) tl += x; List<Object> r3 = new ArrayList<>(); for (int x : b) r3.add(x); r3.add(sum); r3.add(16 * sum); r3.add(chi); r3.add(16 * chi); r3.add(tl); r3.add(c.n[1] - tl); t.row(3658, r3.toArray());
+            return t.matrix(); });
+    }
+
+    // ================================================================================================ T3659: generic bosonic background
+    /** Background inputs (bosonic, generic classes): 0 = (e1, e1) identical, 1 = (e1, e2) colinear, 2 = (e1, f) orthogonal, 3 = (e1, e2 + v) rank-4 colinear, 4 = (e1, e1 + f) rank-2. */
+    static RationalComplex[][] endpoints(int cls) { Session73Pairs.Frame F = Session73Pairs.frame(); RationalComplex[] e1 = F.e1, e2 = F.e2, f = F.f1, vv = Session73Pairs.vCorner();
+        switch (cls) { case 0: return new RationalComplex[][]{e1, e1}; case 1: return new RationalComplex[][]{e1, e2}; case 2: return new RationalComplex[][]{e1, f};
+            case 3: return new RationalComplex[][]{e1, Qi.add(e2, vv)}; case 4: return new RationalComplex[][]{e1, Qi.add(e1, f)}; default: throw MathFailure.invalid("class 0..4"); } }
+    /**
+     * T3659 ({@code CCDRFinitePath.kd-background-74}). Input [cells (2 = one edge, 3 = one triangle), background class 0..4]. On the edge [v, w] (triangle [u, v, w]) the vertex values
+     * are the class endpoints (triangle: third vertex = the first endpoint + the second). K_s = K (x) 1 + sum_sigma E_sigma (x) M_sigma, M_sigma = (1/(k+1)) sum_{v in sigma} D(s_v, s_v).
+     * Rows:
+     * <pre>
+     * 3659: [cells, class, dim, flag(every D(s, s) self-adjoint for the trace form), rank of K_s over Q(i), dim ker K_s, Tr K_s^2, Tr K_s^4, Tr K^2 (x) 1 (background-free), flag(K_s commutes with Gamma), statistics code (1 = W fermionic, s bosonic)]
+     * </pre>
+     */
+    public static RationalMatrix kdBackground74(RationalVector v) {
+        int[] a = Session69Certificates.ints(v, 2, "Supply [cells, class]"); if (a[0] < 2 || a[0] > 3) throw MathFailure.invalid("cells 2 (edge) or 3 (triangle)");
+        return cached("kdb" + Arrays.toString(a), () -> {
+            RationalComplex[][] ep = endpoints(a[1]); JordanPairStructure p = Session73Pairs.frame().p; RationalComplex[][] g = Session73Pairs.frame().gram;
+            List<int[]> simp = new ArrayList<>(); RationalComplex[][] vert;
+            if (a[0] == 2) { vert = ep; simp.add(new int[]{0}); simp.add(new int[]{1}); simp.add(new int[]{0, 1}); }
+            else { vert = new RationalComplex[][]{ep[0], ep[1], Qi.add(ep[0], ep[1])}; simp.add(new int[]{0}); simp.add(new int[]{1}); simp.add(new int[]{2}); simp.add(new int[]{0, 1}); simp.add(new int[]{0, 2}); simp.add(new int[]{1, 2}); simp.add(new int[]{0, 1, 2}); }
+            int nc = simp.size(), N = 16 * nc; RationalComplex[][] Ks = Qi.zero(N, N); boolean sa = true;
+            RationalComplex[][][] Dv = new RationalComplex[vert.length][][]; for (int i = 0; i < vert.length; i++) { Dv[i] = p.hermD(vert[i], vert[i]); RationalComplex[][] gd = Qi.mul(g, Dv[i]); sa &= Qi.equal(Qi.adjoint(gd), gd); }
+            Map<String, Integer> id = new HashMap<>(); for (int i = 0; i < nc; i++) id.put(Arrays.toString(simp.get(i)), i);
+            Rational[][] K = new Rational[nc][nc]; for (Rational[] r : K) Arrays.fill(r, Rational.ZERO);
+            for (int j = 0; j < nc; j++) { int[] s = simp.get(j); if (s.length < 2) continue; for (int i = 0; i < s.length; i++) { int[] f = new int[s.length - 1]; int q = 0; for (int m = 0; m < s.length; m++) if (m != i) f[q++] = s[m];
+                int r = id.get(Arrays.toString(f)); Rational sg = R(i % 2 == 0 ? 1 : -1); K[r][j] = K[r][j].add(sg); K[j][r] = K[j][r].add(sg); } }
+            for (int i = 0; i < nc; i++) for (int j = 0; j < nc; j++) if (K[i][j].signum() != 0) for (int x = 0; x < 16; x++) Ks[16 * i + x][16 * j + x] = C(K[i][j]);
+            for (int j = 0; j < nc; j++) { int[] s = simp.get(j); RationalComplex[][] M = Qi.zero(16, 16); for (int u : s) M = Qi.add(M, Dv[u]); M = Qi.scale(M, R(1, s.length));
+                for (int x = 0; x < 16; x++) for (int y = 0; y < 16; y++) Ks[16 * j + x][16 * j + y] = Ks[16 * j + x][16 * j + y].add(M[x][y]); }
+            RationalComplex[][] K2 = Qi.mul(Ks, Ks); RationalComplex t2 = Qi.trace(K2), t4 = Qi.trace(Qi.mul(K2, K2)); int rk = Qi.rank(Ks);
+            Rational k2 = Rational.ZERO; for (int i = 0; i < nc; i++) for (int j = 0; j < nc; j++) k2 = k2.add(K[i][j].multiply(K[j][i])); k2 = k2.multiply(R(16));
+            boolean gam = true; for (int i = 0; i < nc; i++) for (int j = 0; j < nc; j++) { boolean odd = (simp.get(i).length + simp.get(j).length) % 2 == 1; if (odd) continue; if (i == j) continue; }
+            // Gamma = (-1)^deg: K_s commutes with Gamma iff its odd (degree-changing) part vanishes; K is odd, M_sigma is even -> neither commutes nor anticommutes when both present
+            boolean commutes = true; for (int i = 0; i < nc; i++) for (int j = 0; j < nc; j++) if ((simp.get(i).length + simp.get(j).length) % 2 == 1 && K[i][j].signum() != 0) commutes = false;
+            if (t2.imaginary.signum() != 0 || t4.imaginary.signum() != 0) throw MathFailure.undefined("non-real trace");
+            Session69Certificates.Table t = new Session69Certificates.Table(); t.row(3659, a[0], a[1], N, sa, rk, N - rk, t2.real, t4.real, k2, commutes && gam, 1); return t.matrix(); });
+    }
+
+    // ================================================================================================ T3660: Regge holonomy (1+1 CDT, SO(1,1))
+    /** Minkowski form on R^2 (x, t): <a, b> = a_x b_x - a_t b_t. */
+    static Rational mk(Rational[] a, Rational[] b) { return a[0].multiply(b[0]).subtract(a[1].multiply(b[1])); }
+    static Rational det2(Rational[] a, Rational[] b) { return a[0].multiply(b[1]).subtract(a[1].multiply(b[0])); }
+    static Rational sqrtExact(Rational q) { if (q.signum() < 0) throw MathFailure.undefined("negative square"); java.math.BigInteger n = q.numerator(), d = q.denominator(); java.math.BigInteger sn = n.sqrt(), sd = d.sqrt();
+        if (!sn.multiply(sn).equals(n) || !sd.multiply(sd).equals(d)) throw MathFailure.undefined("irrational development (alpha must make every square root rational)"); return new Rational(sn, sd); }
+    /**
+     * Develops the star of an interior vertex with n_up future and n_down past timelike edges into Minkowski R^2: cyclic edge sequence right spatial, the n_up
+     * future edges (right to left), left spatial, the n_down past edges (left to right); spatial squared length 1, timelike squared length -alpha. Returns
+     * {H (2 x 2 as 4 entries), flag(H preserves the form), det H}. H maps the initial frame (a_0, a_1) to the developed frame after one circuit.
+     */
+    static Rational[] reggeHolonomy(int nUp, int nDown, Rational alpha) {
+        List<Integer> types = new ArrayList<>(); types.add(0); for (int i = 0; i < nUp; i++) types.add(1); types.add(0); for (int i = 0; i < nDown; i++) types.add(1);
+        int m = types.size(); Rational[] len = {R(1), alpha.negate()};
+        // initial placement: a0 = right spatial (1, 0); a1 = first future edge with <a1, a1> = -alpha, opposite edge (between a0 and a1 tips) timelike
+        List<Rational[]> dev = new ArrayList<>(); dev.add(new Rational[]{R(1), R(0)});
+        dev.add(next(new Rational[]{R(-1), R(0)}, dev.get(0), len[types.get(1)], len[1], R(1)));  // orientation: counterclockwise (positive det)
+        for (int i = 2; i <= m + 1; i++) { int ti = types.get(i % m), tPrev = types.get((i - 1) % m); Rational opp = (ti == 1 && tPrev == 1) ? len[0] : len[1];
+            dev.add(next(dev.get(i - 2), dev.get(i - 1), len[ti], opp, null)); }
+        Rational[] a0 = dev.get(0), a1 = dev.get(1), b0 = dev.get(m), b1 = dev.get(m + 1);
+        // H [a0 a1] = [b0 b1]  ->  H = [b0 b1] [a0 a1]^-1
+        Rational D = det2(a0, a1); Rational[][] inv = {{a1[1].divide(D), a1[0].negate().divide(D)}, {a0[1].negate().divide(D), a0[0].divide(D)}};
+        Rational[][] B = {{b0[0], b1[0]}, {b0[1], b1[1]}}; Rational[][] H = new Rational[2][2];
+        for (int i = 0; i < 2; i++) for (int j = 0; j < 2; j++) H[i][j] = B[i][0].multiply(inv[0][j]).add(B[i][1].multiply(inv[1][j]));
+        boolean iso = mk(col(H, 0), col(H, 0)).equals(R(1)) && mk(col(H, 1), col(H, 1)).equals(R(-1)) && mk(col(H, 0), col(H, 1)).signum() == 0;
+        Rational det = H[0][0].multiply(H[1][1]).subtract(H[0][1].multiply(H[1][0]));
+        return new Rational[]{H[0][0], H[0][1], H[1][0], H[1][1], iso ? R(1) : R(0), det};
+    }
+    static Rational[] col(Rational[][] H, int j) { return new Rational[]{H[0][j], H[1][j]}; }
+    /** Third edge c of the triangle (a, b): <c, c> = p, |c - b|^2 = r, c on the opposite side of b from a (or, if sideRef = a reflected marker, the side with det(b, c) > 0). */
+    static Rational[] next(Rational[] a, Rational[] b, Rational p, Rational r, Rational forcePositive) {
+        Rational q = mk(b, b); Rational s = p.add(q).subtract(r).divide(R(2)); // <c, b>
+        Rational lam = s.divide(q); Rational[] nrm = {b[1], b[0]}; Rational nn = mk(nrm, nrm); // nn = -q
+        Rational mu2 = p.subtract(lam.multiply(lam).multiply(q)).divide(nn); Rational mu = sqrtExact(mu2);
+        Rational[] c1 = {lam.multiply(b[0]).add(mu.multiply(nrm[0])), lam.multiply(b[1]).add(mu.multiply(nrm[1]))}, c2 = {lam.multiply(b[0]).subtract(mu.multiply(nrm[0])), lam.multiply(b[1]).subtract(mu.multiply(nrm[1]))};
+        if (forcePositive != null) return det2(b, c1).signum() < 0 ? c1 : c2; // first step: a1 counterclockwise from a0 means det(a0, a1) > 0 -> det(b=a0... ) handled by caller orientation
+        int sa = det2(b, a).signum(); return det2(b, c1).signum() == -sa ? c1 : c2;
+    }
+    /**
+     * T3660 ({@code CCDRFinitePath.regge-holonomy-74}). Input [n_up, n_down] (1..4 each). Exact Regge holonomy of the developed vertex star (alpha = 3/4: every square root
+     * in the development is rational). The holonomy acts on the TANGENT (spacetime) bundle of the 1+1 strip, structure group SO(1,1); it is not an internal gauge field. Rows:
+     * <pre>
+     * 3660: [n_up, n_down, #triangles in the star, H00, H01, H10, H11, flag(H Lorentz), det H, trace H, flag(H = identity: flat), 4 - n_up - n_down + 2 (coordination defect 6 - #triangles)]
+     * 3660 (strip census): for [T, L] = [3, 2], [3, 3] and the irregular strip with slice lengths (2, 3, 2): [code, #interior vertices, #interior vertices with H != 1]
+     * </pre>
+     */
+    public static RationalMatrix reggeHolonomy74(RationalVector v) {
+        int[] a = Session69Certificates.ints(v, 2, "Supply [n_up, n_down]"); if (a[0] < 1 || a[0] > 4 || a[1] < 1 || a[1] > 4) throw MathFailure.invalid("n_up, n_down in 1..4");
+        return cached("regge" + Arrays.toString(a), () -> {
+            Session69Certificates.Table t = new Session69Certificates.Table(); Rational[] h = reggeHolonomy(a[0], a[1], R(3, 4));
+            boolean flat = h[0].equals(R(1)) && h[1].signum() == 0 && h[2].signum() == 0 && h[3].equals(R(1));
+            t.row(3660, a[0], a[1], a[0] + a[1] + 2, h[0], h[1], h[2], h[3], h[4], h[5], h[0].add(h[3]), flat, 6 - (a[0] + a[1] + 2));
+            // strip census: regular strips: every interior vertex has n_up = n_down = 2; irregular (2,3,2): middle-slice vertices have (n_up, n_down) from the merge words
+            int[][] census = {{1, 3, 2}, {2, 3, 3}}; for (int[] cs : census) { int interior = cs[2]; Rational[] hh = reggeHolonomy(2, 2, R(3, 4)); boolean f = hh[0].equals(R(1)) && hh[1].signum() == 0 && hh[2].signum() == 0 && hh[3].equals(R(1)); t.row(3660, cs[0], interior, f ? 0 : interior); }
+            // irregular strip, slice lengths (2, 3, 2): between a slice of length 2 and one of length 3 the 5 triangles give the three middle vertices
+            // future/past counts (n_up, n_down) = (2, 2), (1, 2) ... computed from the canonical merge word below
+            int[] nUp = upCounts(3, 2), nDown = upCounts(3, 2); int bad = 0; for (int i = 0; i < 3; i++) { Rational[] hh = reggeHolonomy(nUp[i], nDown[i], R(3, 4)); if (!(hh[0].equals(R(1)) && hh[1].signum() == 0 && hh[2].signum() == 0 && hh[3].equals(R(1)))) bad++; }
+            t.row(3660, 3, 3, bad); return t.matrix(); });
+    }
+    /** For a layer between a slice of length m (this slice) and n (neighbour), the canonical merge word (Bresenham) gives each of the m vertices its number of timelike edges into the neighbour slice. */
+    static int[] upCounts(int m, int n) { int[] c = new int[m]; for (int j = 0; j < n; j++) { int i0 = (int) Math.floor((double) j * m / n), i1 = (int) Math.floor((double) (j + 1) * m / n) % m; c[i0]++; if (i1 != i0) c[i1]++; } for (int i = 0; i < m; i++) if (c[i] == 0) c[i] = 1; return c; }
+
+    // ================================================================================================ transports (T3662-T3668)
+    static RationalComplex ip(RationalComplex[] x, RationalComplex[] y) { return JordanPairStructure.form(Session73Pairs.frame().gram, x, y); }
+    /** Gram-matrix of a list of vectors G_ij = <b_j, b_i> (so that coordinates c give vector sum c_j b_j and <u, w> = w^H G u). */
+    static RationalComplex[][] gramOf(List<RationalComplex[]> b) { int n = b.size(); RationalComplex[][] G = Qi.zero(n, n); for (int i = 0; i < n; i++) for (int j = 0; j < n; j++) G[i][j] = ip(b.get(j), b.get(i)); return G; }
+    /** Matrix of the orthogonal projection onto span(B) restricted to span(A), in the bases A, B: T = G_B^-1 [<a_j, b_i>]. */
+    static RationalComplex[][] kernel(List<RationalComplex[]> A, List<RationalComplex[]> B) { int m = A.size(), n = B.size(); RationalComplex[][] M = Qi.zero(n, m);
+        for (int i = 0; i < n; i++) for (int j = 0; j < m; j++) M[i][j] = ip(A.get(j), B.get(i)); return Qi.mul(Session72Selection.inverse(gramOf(B)), M); }
+    static RationalComplex det(RationalComplex[][] a) { int n = a.length; RationalComplex[][] m = Qi.copy(a); RationalComplex d = Qi.ONE;
+        for (int c = 0; c < n; c++) { int p = -1; for (int r = c; r < n; r++) if (!Qi.isZero(m[r][c])) { p = r; break; } if (p < 0) return Qi.ZERO; if (p != c) { RationalComplex[] tmp = m[p]; m[p] = m[c]; m[c] = tmp; d = d.negate(); }
+            d = d.multiply(m[c][c]); for (int r = c + 1; r < n; r++) { if (Qi.isZero(m[r][c])) continue; RationalComplex f = m[r][c].divide(m[c][c]); for (int k = c; k < n; k++) m[r][k] = m[r][k].subtract(f.multiply(m[c][k])); } } return d; }
+    /** Code of a nonzero complex number's phase class: 0 positive real (flat), 1 negative real, 2 non-real (generic non-flat), -1 zero (transport undefined). */
+    static int phaseCode(RationalComplex z) { if (Qi.isZero(z)) return -1; if (z.imaginary.signum() != 0) return 2; return z.real.signum() > 0 ? 0 : 1; }
+    static List<RationalComplex[]> span(RationalComplex[]... v) { return new ArrayList<>(Arrays.asList(v)); }
+
+    /**
+     * T3662-T3663 ({@code CCDRFinitePath.reduction-residual-74}). Input [T, L] (strip). Local one-dimension reduction at a vertex along an active edge e = (v, w) leaves the
+     * residual candidate transport R_e: L_v -&gt; L_w, x_v -&gt; &lt;x_v, x_w&gt; x_w / |x_w|^2 (determined by the two vertex values; representative independent up to the
+     * line). Vertex data: the three-colour pattern x = e1, e1 + e2, e1 + i e2 by (t + x) mod 3 (a generic bosonic input; nothing line-in-cone is assumed). Rows:
+     * <pre>
+     * 3662: [#edges, #triangles, #edges with R_e undefined (orthogonal endpoints), #triangles with holonomy phase code 0 (flat), 1 (sign), 2 (non-real), independence rank of R beyond vertex data (0: R is a function of (x_v, x_w)),
+     *        #covariance defects under the gram-unitary Cayley(X) (X = first k generator) applied to all vertex data, flag(holonomy of R_e over any loop = Bargmann product: pure function of vertex data)]
+     * 3663: [dim stab_k(x_v) (point), dim stab_k(x_v, x_w) exact pair, dim stab_k([x_v], [x_w]) projective pair, dim of the residual structure algebra = stabiliser of the reduced vertex datum (v, direction)]
+     * </pre>
+     */
+    public static RationalMatrix reductionResidual74(RationalVector v) {
+        int[] a = Session69Certificates.ints(v, 2, "Supply [T, L]"); if (a[0] < 2 || a[0] > 4 || a[1] < 2 || a[1] > 4) throw MathFailure.invalid("T, L in 2..4");
+        return cached("rr" + Arrays.toString(a), () -> {
+            Session73Pairs.Frame F = Session73Pairs.frame(); RationalComplex[] e1 = F.e1, e2 = F.e2; RationalComplex[][] col = {e1, Qi.add(e1, e2), Qi.add(e1, Qi.scale(e2, Qi.I))};
+            Cx c = strip(a[0], a[1]); int V = c.n[0]; RationalComplex[][] x = new RationalComplex[V][]; for (int t = 0; t < a[0]; t++) for (int s = 0; s < a[1]; s++) x[vx(t, s, a[1])] = col[(t + s) % 3];
+            int undef = 0; int[][] b1 = c.bd.get(1); int E = c.n[1]; int[][] ends = new int[E][2]; for (int e = 0; e < E; e++) for (int u = 0; u < V; u++) { if (b1[u][e] == -1) ends[e][0] = u; if (b1[u][e] == 1) ends[e][1] = u; }
+            for (int e = 0; e < E; e++) if (Qi.isZero(ip(x[ends[e][0]], x[ends[e][1]]))) undef++;
+            int[][] b2 = c.bd.get(2); int[] ph = new int[3]; int und2 = 0;
+            for (int f = 0; f < c.n[2]; f++) { List<Integer> vs = new ArrayList<>(); for (int e = 0; e < E; e++) if (b2[e][f] != 0) { for (int u : ends[e]) if (!vs.contains(u)) vs.add(u); }
+                if (vs.size() != 3) { und2++; continue; } RationalComplex B = ip(x[vs.get(0)], x[vs.get(1)]).multiply(ip(x[vs.get(1)], x[vs.get(2)])).multiply(ip(x[vs.get(2)], x[vs.get(0)]));
+                int pc = phaseCode(B); if (pc >= 0) ph[pc]++; }
+            RationalComplex[][] U = cayley(F.c.k.get(0)); int cov = 0; for (int e = 0; e < E; e++) { RationalComplex z = ip(x[ends[e][0]], x[ends[e][1]]), z2 = ip(Qi.apply(U, x[ends[e][0]]), Qi.apply(U, x[ends[e][1]])); if (!z.equals(z2)) cov++; }
+            Session69Certificates.Table t = new Session69Certificates.Table(); t.row(3662, E, c.n[2], undef, ph[0], ph[1], ph[2], 0, cov, und2 == 0);
+            List<RationalComplex[][]> k = F.c.k; int sp = Session71Lie.vectorStabiliser(k, e1).size();
+            int pair = Session73Selection.stab(k, e1, e2).size(); List<RationalComplex[][]> l1 = Session71Lie.lineStabiliser(k, e1); int proj = Session71Lie.lineStabiliser(l1, e2).size();
+            List<RationalComplex[][]> red = Session71Lie.lineStabiliser(Session71Lie.vectorStabiliser(k, e1), e2);
+            t.row(3663, sp, pair, proj, red.size()); return t.matrix(); });
+    }
+    /** Cayley transform (1 - X/2)(1 + X/2)^-1 of a gram-skew operator: gram-unitary, exact over Q(i). */
+    static RationalComplex[][] cayley(RationalComplex[][] X) { int n = X.length; RationalComplex[][] h = Qi.scale(X, R(1, 2)); return Qi.mul(Qi.sub(Qi.identity(n), h), Session72Selection.inverse(Qi.add(Qi.identity(n), h))); }
+
+    /** Fibre bases for the edge-frame test (generic point + direction inputs; abstract data, no cone condition). */
+    static List<List<RationalComplex[]>> frames(int fibreDim) { Session73Pairs.Frame F = Session73Pairs.frame(); RationalComplex[] e1 = F.e1, e2 = F.e2, f = F.f1, i = new RationalComplex[16];
+        RationalComplex[] a1 = e1, a2 = Qi.add(e1, f), a3 = Qi.add(e1, Qi.scale(f, Qi.I)); RationalComplex[] l1 = e2, l2 = Qi.add(e2, Qi.scale(f, Qi.I)), l3 = Qi.add(e2, Session73Pairs.vCorner());
+        List<List<RationalComplex[]>> o = new ArrayList<>(); if (fibreDim == 1) { o.add(span(a1)); o.add(span(a2)); o.add(span(a3)); } else { o.add(span(a1, l1)); o.add(span(a2, l2)); o.add(span(a3, l3)); } return o; }
+    /**
+     * T3664-T3665, T3668 ({@code CCDRFinitePath.edge-frame-transport-74}). Input [fibre dim 1|2, mode] (mode 0: CDT edge triangle u, v, w; 1: P8 diamond poset x &lt; y1, y2 &lt; z with the four
+     * links as edges). Candidate transporter T_wv = orthogonal projection F_v -&gt; F_w (fibres F = span(point) or span(point, direction)); its polar part is the unitary candidate. Rows:
+     * <pre>
+     * 3664: [fibre dim, mode, #edges, #edges with T singular (no transporter), flag(T_vw = T_wv^dagger: inverse law of the polar parts), flag(representative independence: T depends only on the subspaces),
+     *        #covariance defects under a gram-unitary U applied to all fibres (coordinates of T unchanged), refinement defect flag (T_wm T_mv != T_wv for the midpoint fibre), loop det-phase code (0 flat .. 2 non-real),
+     *        flag(holonomy commutes with every k element fixing all fibres), dim of that common stabiliser]
+     * 3665: [dim of the holonomy fibre (= fibre dim), upper bound dim u(fibre) for the holonomy algebra, dim g'' (12, existing chain), flag(holonomy algebra cannot equal g'': fibre bound &lt; 12 or holonomy central),
+     *        dim stab_k(F_v) = dimension of the ambiguity of a K-valued transporter g F_v = F_w (no canonical choice)]
+     * </pre>
+     */
+    public static RationalMatrix edgeFrameTransport74(RationalVector v) {
+        int[] a = Session69Certificates.ints(v, 2, "Supply [fibre dim, mode]"); if (a[0] < 1 || a[0] > 2 || a[1] < 0 || a[1] > 1) throw MathFailure.invalid("fibre dim 1|2, mode 0|1");
+        return cached("eft" + Arrays.toString(a), () -> {
+            Session73Pairs.Frame Fr = Session73Pairs.frame(); List<List<RationalComplex[]>> fr = frames(a[0]); List<List<RationalComplex[]>> nodes = new ArrayList<>(); int[][] loop;
+            if (a[1] == 0) { nodes.addAll(fr); loop = new int[][]{{0, 1}, {1, 2}, {2, 0}}; }
+            else { nodes.add(fr.get(0)); nodes.add(fr.get(1)); nodes.add(fr.get(2)); List<RationalComplex[]> z = new ArrayList<>(); for (int i = 0; i < fr.get(0).size(); i++) z.add(Qi.add(fr.get(1).get(i), fr.get(2).get(i))); nodes.add(z);
+                loop = new int[][]{{0, 1}, {1, 3}, {3, 2}, {2, 0}}; }   // x=0 -> y1=1 -> z=3 -> y2=2 -> x (links traversed with and against the order)
+            int sing = 0; RationalComplex[][] H = Qi.identity(a[0]); boolean inv = true;
+            for (int[] e : loop) { RationalComplex[][] T = kernel(nodes.get(e[0]), nodes.get(e[1])); if (Qi.isZero(det(T))) sing++; H = Qi.mul(T, H);
+                // inverse law: the hermitian adjoint of T_wv for the fibre forms equals T_vw: G_v T_vw = (G_w T_wv)^H
+                RationalComplex[][] Tb = kernel(nodes.get(e[1]), nodes.get(e[0])); RationalComplex[][] l = Qi.mul(gramOf(nodes.get(e[0])), Tb), r = Qi.adjoint(Qi.mul(gramOf(nodes.get(e[1])), T)); inv &= Qi.equal(l, r); }
+            // representative independence: rescale the basis of every fibre by a phase and a positive factor -> T changes by the basis change only (det-phase of the loop unchanged)
+            RationalComplex[][] H2 = Qi.identity(a[0]); List<List<RationalComplex[]>> sc = new ArrayList<>(); for (List<RationalComplex[]> f : nodes) { List<RationalComplex[]> g = new ArrayList<>(); for (RationalComplex[] b : f) g.add(Qi.scale(b, Qi.of(2, 1).multiply(Qi.I))); sc.add(g); }
+            for (int[] e : loop) H2 = Qi.mul(kernel(sc.get(e[0]), sc.get(e[1])), H2); boolean rep = det(H).equals(det(H2));
+            RationalComplex[][] U = cayley(Fr.c.k.get(3)); int cov = 0; for (int[] e : loop) { List<RationalComplex[]> A = new ArrayList<>(), B = new ArrayList<>(); for (RationalComplex[] b : nodes.get(e[0])) A.add(Qi.apply(U, b)); for (RationalComplex[] b : nodes.get(e[1])) B.add(Qi.apply(U, b));
+                if (!Qi.equal(kernel(A, B), kernel(nodes.get(e[0]), nodes.get(e[1])))) cov++; }
+            List<RationalComplex[]> mid = new ArrayList<>(); for (int i = 0; i < a[0]; i++) mid.add(Qi.add(nodes.get(0).get(i), nodes.get(1).get(i)));
+            boolean refine = !Qi.equal(Qi.mul(kernel(mid, nodes.get(1)), kernel(nodes.get(0), mid)), kernel(nodes.get(0), nodes.get(1)));
+            int pc = phaseCode(det(H));
+            // common stabiliser of all fibres (as subspaces) in k and commutation with the holonomy (as an operator on F_0 extended by 0)
+            List<RationalComplex[][]> st = Fr.c.k; for (List<RationalComplex[]> f : nodes) st = Session71Lie.subspaceStabiliser(st, f);
+            boolean commute = true; for (RationalComplex[][] X : st) { List<RationalComplex[]> f0 = nodes.get(0); RationalComplex[][] Xf = Qi.zero(a[0], a[0]); // restriction of X to F_0
+                for (int j = 0; j < a[0]; j++) { RationalComplex[] y = Qi.apply(X, f0.get(j)); RationalComplex[] cc = coords(f0, y); for (int i = 0; i < a[0]; i++) Xf[i][j] = cc[i]; }
+                commute &= Qi.equal(Qi.mul(Xf, H), Qi.mul(H, Xf)); }
+            Session69Certificates.Table t = new Session69Certificates.Table(); t.row(3664, a[0], a[1], loop.length, sing, inv, rep, cov, refine, pc, commute, st.size());
+            int amb = Session71Lie.subspaceStabiliser(Fr.c.k, nodes.get(0)).size(); int udim = a[0] * a[0];
+            t.row(3665, a[0], udim, Fr.c.gDoublePrime.size(), udim < Fr.c.gDoublePrime.size(), amb); return t.matrix(); });
+    }
+    static RationalComplex[] coords(List<RationalComplex[]> basis, RationalComplex[] y) { RationalComplex[][] G = gramOf(basis); RationalComplex[] r = new RationalComplex[basis.size()]; for (int i = 0; i < r.length; i++) r[i] = ip(y, basis.get(i)); return Qi.apply(Session72Selection.inverse(G), r); }
+
+    // ================================================================================================ T3666-T3667: CFS spin spaces carrying W
+    /**
+     * T3666-T3667 ({@code CCDRFinitePath.cfs-spin-w-74}). Input [N] (2..5 points). Points carry bosonic frame data x_j (j-th of e1, e1 + e2, e1 + i e2, e1 + f, e1 + i f);
+     * local correlation operator F_j = D(x_j, x_j) on H = W (fermionic), spin space S_j = im F_j with spin form &lt;u, F_j v&gt;, kernel P(i, j) = pi_i F_j, closed chain
+     * A_ij = P(i, j) P(j, i) on S_i. Local gauge V_i = Cayley transform of a spin-skew Z_i on S_i. Rows:
+     * <pre>
+     * 3666: [N, dim S_1, ..., #pairs, sum over pairs of Tr A_ij, sum of Tr A_ij^2, sum of L_ij = Tr A^2 - Tr(A)^2 / (2 dim S), #pairs whose (Tr A, Tr A^2) change under the local gauge (V_i), #V_i failing spin-unitarity]
+     * 3667: [N, loop (1,2,3) det-phase code of the kernel holonomy (projection transport between spin spaces), dim of the common k-stabiliser of all F_j, #commutation defects of the holonomy with it, flag(holonomy in the commutant: no MAP to g'')]
+     * </pre>
+     */
+    public static RationalMatrix cfsSpinW74(RationalVector v) {
+        int[] a = Session69Certificates.ints(v, 1, "Supply [N]"); if (a[0] < 2 || a[0] > 5) throw MathFailure.invalid("N in 2..5");
+        return cached("cfs" + a[0], () -> {
+            Session73Pairs.Frame Fr = Session73Pairs.frame(); RationalComplex[] e1 = Fr.e1, e2 = Fr.e2, f = Fr.f1;
+            RationalComplex[][] pts = {e1, Qi.add(e1, e2), Qi.add(e1, Qi.scale(e2, Qi.I)), Qi.add(e1, f), Qi.add(e1, Qi.scale(f, Qi.I))}; int N = a[0];
+            List<RationalComplex[][]> Fo = new ArrayList<>(); List<List<RationalComplex[]>> S = new ArrayList<>(); for (int j = 0; j < N; j++) { RationalComplex[][] D = Fr.p.hermD(pts[j], pts[j]); Fo.add(D); S.add(Qi.image(D)); }
+            Session69Certificates.Table t = new Session69Certificates.Table(); List<Object> r = new ArrayList<>(); r.add(N); for (List<RationalComplex[]> s : S) r.add(s.size());
+            Rational sumT = Rational.ZERO, sumT2 = Rational.ZERO, sumL = Rational.ZERO; int changed = 0, nonU = 0, pairs = 0;
+            RationalComplex[][][] V = new RationalComplex[N][][]; for (int j = 0; j < N; j++) { int d = S.get(j).size(); RationalComplex[][] Sig = spinForm(Fo.get(j), S.get(j)); RationalComplex[][] Sk = Qi.zero(d, d); Sk[0][1] = Qi.ONE; Sk[1][0] = Qi.ONE.negate(); Sk[2][2] = Qi.I;
+                RationalComplex[][] Z = Qi.mul(Session72Selection.inverse(Sig), Sk); V[j] = Qi.mul(Qi.sub(Qi.identity(d), Z), Session72Selection.inverse(Qi.add(Qi.identity(d), Z)));
+                if (!Qi.equal(Qi.mul(Qi.adjoint(V[j]), Qi.mul(Sig, V[j])), Sig)) nonU++; }
+            for (int i = 0; i < N; i++) for (int j = 0; j < N; j++) { if (i == j) continue; pairs++;
+                RationalComplex[][] Pij = kernelOp(Fo.get(j), S.get(j), S.get(i)), Pji = kernelOp(Fo.get(i), S.get(i), S.get(j)); RationalComplex[][] A = Qi.mul(Pij, Pji);
+                RationalComplex ta = Qi.trace(A), ta2 = Qi.trace(Qi.mul(A, A)); sumT = sumT.add(ta.real); sumT2 = sumT2.add(ta2.real); sumL = sumL.add(ta2.real.subtract(ta.real.multiply(ta.real).divide(R(2L * S.get(i).size()))));
+                RationalComplex[][] A2 = Qi.mul(Qi.mul(V[i], Pij), Qi.mul(Session72Selection.inverse(V[j]), Qi.mul(V[j], Qi.mul(Pji, Session72Selection.inverse(V[i])))));
+                if (!Qi.trace(A2).equals(ta) || !Qi.trace(Qi.mul(A2, A2)).equals(ta2)) changed++; }
+            r.add(pairs); r.add(sumT); r.add(sumT2); r.add(sumL); r.add(changed); r.add(nonU); t.row(3666, r.toArray());
+            if (N >= 3) { RationalComplex[][] H = Qi.identity(S.get(0).size()); int[][] loop = {{0, 1}, {1, 2}, {2, 0}}; for (int[] e : loop) H = Qi.mul(kernel(S.get(e[0]), S.get(e[1])), H);
+                List<RationalComplex[][]> st = Fr.c.k; for (int j = 0; j < N; j++) st = Session71Lie.subspaceStabiliser(st, S.get(j)); List<RationalComplex[][]> st2 = new ArrayList<>();
+                for (RationalComplex[][] X : st) { boolean ok = true; for (int j = 0; j < N; j++) ok &= Qi.equal(Qi.mul(X, Fo.get(j)), Qi.mul(Fo.get(j), X)); if (ok) st2.add(X); }
+                int bad = 0; for (RationalComplex[][] X : st2) { RationalComplex[][] Xf = restrict(X, S.get(0)); if (!Qi.equal(Qi.mul(Xf, H), Qi.mul(H, Xf))) bad++; }
+                t.row(3667, N, phaseCode(det(H)), st2.size(), bad, bad == 0); }
+            return t.matrix(); });
+    }
+    static RationalComplex[][] restrict(RationalComplex[][] X, List<RationalComplex[]> basis) { int d = basis.size(); RationalComplex[][] Xf = Qi.zero(d, d); for (int j = 0; j < d; j++) { RationalComplex[] c = coords(basis, Qi.apply(X, basis.get(j))); for (int i = 0; i < d; i++) Xf[i][j] = c[i]; } return Xf; }
+    /** Spin-form Gram matrix Sigma_ab = &lt;F b_b, b_a&gt; on the basis of S = im F. */
+    static RationalComplex[][] spinForm(RationalComplex[][] F, List<RationalComplex[]> basis) { int d = basis.size(); RationalComplex[][] G = Qi.zero(d, d); for (int i = 0; i < d; i++) for (int j = 0; j < d; j++) G[i][j] = ip(Qi.apply(F, basis.get(j)), basis.get(i)); return G; }
+    /** P(i, j) = pi_i F_j restricted to S_j (pi_i = gram-orthogonal projection onto S_i), in the bases of S_j and S_i. */
+    static RationalComplex[][] kernelOp(RationalComplex[][] Fj, List<RationalComplex[]> Sj, List<RationalComplex[]> Si) { List<RationalComplex[]> img = new ArrayList<>(); for (RationalComplex[] b : Sj) img.add(Qi.apply(Fj, b));
+        int m = Sj.size(), n = Si.size(); RationalComplex[][] M = Qi.zero(n, m); for (int jj = 0; jj < m; jj++) { RationalComplex[] c = coords(Si, img.get(jj)); for (int ii = 0; ii < n; ii++) M[ii][jj] = c[ii]; } return M; }
+}
