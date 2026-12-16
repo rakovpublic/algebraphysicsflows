@@ -1,0 +1,1302 @@
+{
+ "schema": "extension_register_v5",
+ "session": 70,
+ "date": "2026-12-16",
+ "basis_head": "ad2461c8",
+ "operation": "CCDRFinitePath.extension-register-68 (Session68TypedGraph)",
+ "adoption_states": [
+  "NONE",
+  "PROVISIONAL",
+  "ADOPTED"
+ ],
+ "author_decisions": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL",
+  "X4": "ADOPTED"
+ },
+ "decided_by": "author",
+ "decision_date": "2026-12-15",
+ "author_approved_all": false,
+ "note": "adoption_state (author decision, 15 Dec 2026) is distinct from the legacy author_approved flag (false everywhere). scenario_enabled remains a counterfactual query input.",
+ "conditional_tag": "CONDITIONAL_ON[X1a:PROVISIONAL, X3:PROVISIONAL, X4:ADOPTED, X2:SCENARIO=...]",
+ "necessity_semantics": {
+  "F": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+  "S": "scoped no-go only: a native derivation remains possible outside the tested construction"
+ },
+ "load_bearing_single": {
+  "X.X1a": [],
+  "X.X1b": [],
+  "X.X2": [
+   "P1.L0.m1rep_positivity_finite",
+   "P1.L0.measure_M1rep",
+   "P1.L0.trajectory_entropy",
+   "P1.L0.transfer_rp_finite"
+  ],
+  "X.X3": [
+   "P1.L0.wick",
+   "P1.L1.whitney_dec"
+  ],
+  "X.X4": [
+   "P1.L0.scale"
+  ],
+  "X.X5": [
+   "P1.L1.single_species"
+  ],
+  "X.X6": [
+   "P1.L2.product_triple",
+   "P1.L6.yukawa_operator"
+  ],
+  "X.X7a": [
+   "P1.L4.majorana_block"
+  ],
+  "X.X7b": [],
+  "X.X8": [
+   "P1.L5.three_families"
+  ],
+  "X.X9": [
+   "P1.L6.radion_stable"
+  ],
+  "X.H1": [
+   "P1.L4.one_higgs_doublet_selected"
+  ],
+  "X.H2": [
+   "P1.L4.mass_spectrum_selected"
+  ],
+  "X.Y1": [
+   "P1.L6.yukawa_nonuniversal_selected"
+  ]
+ },
+ "single_extension_change_sizes": [
+  0,
+  0,
+  4,
+  2,
+  1,
+  1,
+  2,
+  1,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "pairwise_synergy": {
+  "X.X1a+X.X1b": [
+   "P1.L0.action_selected"
+  ],
+  "X.X7a+X.X7b": [
+   "P1.L2.gauge_group_global",
+   "P1.L3.hypercharge_ray",
+   "P1.N2",
+   "P2.MAP.gauge",
+   "P2.N2",
+   "P3.MAP.gauge",
+   "P3.N2",
+   "P4.MAP.gauge",
+   "P4.N2",
+   "P5.MAP.gauge",
+   "P5.N2",
+   "P6.MAP.gauge",
+   "P6.N2"
+  ]
+ },
+ "P1_minimum_repair_set_all_extensions": [
+  "P1.CONT.M1_continuum_limit",
+  "P1.CONT.M2_positivity_all_sizes",
+  "P1.L0.critical_point",
+  "P1.L4.ewsb"
+ ],
+ "P1_minimum_repair_sets_all": [
+  [
+   "P1.CONT.M1_continuum_limit",
+   "P1.CONT.M2_positivity_all_sizes",
+   "P1.L0.critical_point",
+   "P1.L4.ewsb"
+  ]
+ ],
+ "extensions": [
+  {
+   "id": "X1a",
+   "graph_node": "X.X1a",
+   "candidate_content": "Locality restricted to count/Regge actions (exclude higher hinge terms)",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1755",
+    "T1759-T1762",
+    "T2138: count family 3-dimensional at fixed T",
+    "T2181: upward-closure lemma",
+    "T2251",
+    "T2252",
+    "T2258-T2260",
+    "T2266-T2267",
+    "T2469",
+    "T2579"
+   ],
+   "scope": "CDT count/Regge class, all m",
+   "proof_obligation": "Show excluded hinge terms irrelevant at the chosen critical point, or keep as a declared choice",
+   "alternatives": [
+    "count/Regge action (candidate)",
+    "hinge-local higher terms (curvature-squared, R^2-type)",
+    "non-local terms"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1b": "IMPLIED_BY",
+    "X2": "INDEPENDENT",
+    "X3": "UNKNOWN",
+    "X4": "INDEPENDENT",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X1b": "definitional: a coupling point of the Regge/count action presupposes the count action",
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block D: exact map to standard CDT couplings (det -1); textual part Z = sum_T exp(-S_Regge), extension part = exclusion of hinge-local terms (dim >= 22); with X1b and X2 the finite branch partition functions are exact (CONDITIONAL).",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block J: no 4D FEM on branch ensembles; Block O: P1 gates under X1a-X4 alone: none hold.",
+   "adoption_state": "PROVISIONAL",
+   "decided_by": "author",
+   "decision_date": "2026-12-15",
+   "adoption_scope": "count/Regge locality class; revocable on evidence (packet v2)",
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": []
+  },
+  {
+   "id": "X1b",
+   "graph_node": "X.X1b",
+   "candidate_content": "Choice of (kappa0, Delta) and phase; kappa4 critical; count action (k0,k41,k32)",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1752-T1758",
+    "T2246: running coupling would belong here",
+    "T2253",
+    "T2282",
+    "T2487",
+    "T2473"
+   ],
+   "scope": "P1 L0 couplings",
+   "proof_obligation": "Locate a critical point natively or keep as declared choice",
+   "alternatives": [
+    "(kappa0, Delta) in the de Sitter phase with kappa4 critical (candidate)",
+    "running coupling u(m) > u*(m) (Block C T2246)",
+    "other phase"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "IMPLIES",
+    "X2": "INDEPENDENT",
+    "X3": "UNKNOWN",
+    "X4": "INDEPENDENT",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X1a": "definitional: a coupling point of the Regge/count action presupposes the count action",
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block D: coupling point is an input of cdt-branch-67; X2 + positivity gives kappa4 < -ln u*(m) at fixed m only (1.05935 at m = 1); no fixed point positive for all m.",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block J: one-step M1 positivity at bounded kappa4 impossible (kappa4 < -ln u*(m) -> -infinity); a running kappa4(m) is the only X1b-type escape.",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": []
+  },
+  {
+   "id": "X2",
+   "graph_node": "X.X2",
+   "candidate_content": "Measure = M1 (labelled/|Aut| = 1/C(T)) extended to the non-stacked ensemble",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1763-T1770",
+    "F67-1 (T2126-T2130): M1 not PD at m = 4, u = 1",
+    "T2209: sup u* = infinity (NO_GO_SCOPED at fixed coupling)",
+    "T2220-T2222: M0/G1 thresholds, G4 never PD",
+    "T2230: texts do not decide labelled vs unlabelled",
+    "T2283",
+    "T2508"
+   ],
+   "scope": "stacked and all-layer transfer, m <= 6 / m <= 3",
+   "proof_obligation": "Derive the measure from the CCDR texts or keep as declared choice; positivity does not select it",
+   "alternatives": [
+    "M1 labelled/|Aut| = 1/C(T) (candidate; stacked PD iff u > u*(m), u* unbounded)",
+    "M0 unlabelled (PD above its own threshold, singular at m = 1, u = 1)",
+    "G1 (PD above its own threshold)",
+    "G4 (never PD: excluded by exact certificate)",
+    "all-layer M1 (no PD window from m = 2 with flips / m = 3)",
+    "two-step transfer T^2 (trivially PSD; selects nothing)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "INDEPENDENT",
+    "X1b": "INDEPENDENT",
+    "X3": "INDEPENDENT",
+    "X4": "INDEPENDENT",
+    "X5": "INDEPENDENT",
+    "X6": "INDEPENDENT",
+    "X7a": "INDEPENDENT",
+    "X7b": "INDEPENDENT",
+    "X8": "INDEPENDENT",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X1a": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X1b": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X3": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X5": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X6": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X7a": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X7b": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X8": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Part 1 Block C; Block D: M0 vs M1 change finite observables (labelled/unlabelled ratio 1225/6544 at m = 2, T = 3).",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block J/L: P2 has its own measure question (uniform vs BD-weighted differ exactly for n <= 5).",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L0.m1rep_positivity_finite",
+    "P1.L0.measure_M1rep",
+    "P1.L0.trajectory_entropy",
+    "P1.L0.transfer_rp_finite"
+   ]
+  },
+  {
+   "id": "X3",
+   "graph_node": "X.X3",
+   "candidate_content": "Wick prescription alpha -> -alpha with a_s, a_t conventions",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1751",
+    "T1762",
+    "T2254",
+    "T2255"
+   ],
+   "scope": "P1 L0",
+   "proof_obligation": "Derive the Wick map natively (Part 2 Block D)",
+   "alternatives": [
+    "alpha -> -alpha with a_s, a_t conventions (candidate)",
+    "other analytic continuation"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "INDEPENDENT",
+    "X4": "INDEPENDENT",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block D: convention table fixed; alpha -> -alpha maps Lorentzian (3,1) data to Euclidean-admissible Gram data iff alpha > 7/12 (det41 = t/2 - 3/16, det32 = 3t/4 - 7/16). Consistent convention on alpha > 7/12; not a path-integral theorem.",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "No Part 3 change.",
+   "adoption_state": "PROVISIONAL",
+   "decided_by": "author",
+   "decision_date": "2026-12-15",
+   "adoption_scope": "Euclidean Gram with alpha > 7/12; alpha <= 7/12 rejected with exact reason",
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L0.wick",
+    "P1.L1.whitney_dec"
+   ]
+  },
+  {
+   "id": "X4",
+   "graph_node": "X.X4",
+   "candidate_content": "Scale-setting datum",
+   "logical_need": "SOME additional specification is logically required (underdetermination proven); the particular candidate option is NOT forced",
+   "v2_necessity_code": "F",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A",
+   "layer": "L0",
+   "evidence": [
+    "T1761",
+    "T1795",
+    "T2256",
+    "T2488",
+    "T2489"
+   ],
+   "scope": "P1 L0",
+   "proof_obligation": "Identify a native scale or declare the datum",
+   "alternatives": [
+    "external scale datum (candidate)",
+    "none (dimensionless predictions only)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "INDEPENDENT",
+    "X1b": "INDEPENDENT",
+    "X2": "INDEPENDENT",
+    "X3": "INDEPENDENT",
+    "X5": "INDEPENDENT",
+    "X6": "INDEPENDENT",
+    "X7a": "INDEPENDENT",
+    "X7b": "INDEPENDENT",
+    "X8": "INDEPENDENT",
+    "X9": "INDEPENDENT"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X1a": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X1b": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X2": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X3": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X5": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X6": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7a": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7b": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X8": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X9": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "PROVED (scaling countermodel)",
+   "part2_consequences": "Block D/K: one scale datum; independent of every other candidate and of all others jointly (scaling countermodel).",
+   "final_necessity_class": "F (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "No Part 3 change.",
+   "adoption_state": "ADOPTED",
+   "decided_by": "author",
+   "decision_date": "2026-12-15",
+   "adoption_scope": "lattice scale as a symbolic convention a (no numerical value)",
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L0.scale"
+   ]
+  },
+  {
+   "id": "X5",
+   "graph_node": "X.X5",
+   "candidate_content": "Species lift: complexification or irreducible Q(sqrt5,sqrt13) transport",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A+M",
+   "layer": "L1",
+   "evidence": [
+    "T1805-T1808",
+    "T1608",
+    "T1617",
+    "T2134/T2302: polarisation leaves 2 tastes (M_2(Q(i)))",
+    "T2303: holonomies reduce the commutant to L",
+    "T2482",
+    "T2483",
+    "T2471"
+   ],
+   "scope": "doubled KD carrier, face 5, alpha = 3/4, field Q(i)",
+   "proof_obligation": "Derive 2 -> 1 taste reduction natively or keep the lift",
+   "alternatives": [
+    "complexification + polarisation e+ (4 -> 2 tastes, Session 67)",
+    "irreducible Q(sqrt5,sqrt13) transport (untested in Part 1)",
+    "a further native 2 -> 1 reduction (OPEN)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "INDEPENDENT",
+    "X3": "UNKNOWN",
+    "X4": "INDEPENDENT",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block K: e+ polarisation + first order do not imply X5 (2 tastes remain); X5 => X6 UNKNOWN.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block I: index of the product is 0 for every KD factor; X5 still needed for 2 -> 1 tastes.",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L1.single_species"
+   ]
+  },
+  {
+   "id": "X6",
+   "graph_node": "X.X6",
+   "candidate_content": "Carrier / product-grading premise (Axiom SS; J as product imaginary unit)",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A+M",
+   "layer": "L2",
+   "evidence": [
+    "T911",
+    "T1635",
+    "F67-2/F67-A (T2131, T2293): native D0 anticommutes with Gamma_int; product grading native",
+    "T2296: first order fails for C(V)(x)A_F",
+    "T2482",
+    "T2458"
+   ],
+   "scope": "product with native D0, face 5, alpha = 3/4, CDT complex T = 3, m = 1",
+   "proof_obligation": "Derive the first-order/algebra choice natively",
+   "alternatives": [
+    "product D = D_KD(x)1 + Gamma_KD(x)D0 with algebra 1(x)A_F (first order holds)",
+    "full algebra C(V)(x)A_F (first order fails; no unitary front/back J)",
+    "other carrier"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "INDEPENDENT",
+    "X3": "UNKNOWN",
+    "X4": "INDEPENDENT",
+    "X5": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block K: X5 => X6 UNKNOWN.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block I: no Higgs result uses X6; X6 only for the first order of C(V) (x) A_F.",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L2.product_triple",
+    "P1.L6.yukawa_operator"
+   ]
+  },
+  {
+   "id": "X7a",
+   "graph_node": "X.X7a",
+   "candidate_content": "Existence of gauge-covariant real first-order Majorana block (A_M)",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "A+M",
+   "layer": "L3",
+   "evidence": [
+    "T1557",
+    "T1558",
+    "T2333",
+    "T2334",
+    "T2355",
+    "T2484"
+   ],
+   "scope": "P1 L3",
+   "proof_obligation": "Construct the Majorana block natively",
+   "alternatives": [
+    "gauge-covariant real first-order Majorana block (candidate)",
+    "none"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "INDEPENDENT",
+    "X3": "UNKNOWN",
+    "X4": "INDEPENDENT",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7b": "IMPLIED_BY",
+    "X8": "UNKNOWN",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7b": "definitional: sigma != 0 is a vev of the Majorana block"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block F: existence native (16 first-order KO-6 blocks, 2 Y+-neutral); inclusion in D not forced (D2 countermodel): X7a reduced to the inclusion choice A_M.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "No Part 3 change.",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L4.majorana_block"
+   ]
+  },
+  {
+   "id": "X7b",
+   "graph_node": "X.X7b",
+   "candidate_content": "Vacuum selects sigma != 0 (breaks B-L, fixes hypercharge ray)",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "M_else_A",
+   "layer": "L3",
+   "evidence": [
+    "T1629",
+    "T1630",
+    "T1725-T1732",
+    "T2341",
+    "T2342-T2344",
+    "T2366",
+    "T2443"
+   ],
+   "scope": "P1 L3",
+   "proof_obligation": "Derive sigma != 0 from a native potential",
+   "alternatives": [
+    "sigma != 0 vacuum (candidate)",
+    "sigma = 0 (B-L unbroken)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "INDEPENDENT",
+    "X3": "UNKNOWN",
+    "X4": "INDEPENDENT",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "IMPLIES",
+    "X8": "INDEPENDENT",
+    "X9": "UNKNOWN"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7a": "definitional: sigma != 0 is a vev of the Majorana block",
+    "X8": "sigma witnesses: S^2 single-flux class gives sigma = 0 (unweighted) and the weighted w=3 class gives sigma != 0 with the family index unchanged"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block F: NO_GO_SCOPED in unweighted spectral class (sigma = 0 for all positive moments, uniform KD/curvature/chi/radion terms); UNDERDETERMINED in weighted gauge-invariant class (least weight 3). Under X7b: ray Y+ = T3R + (B-L), residual algebra dim 12, kernel Z6, anomalies zero.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block I: under X7b the Higgs module carries one |hypercharge| (ad(Y+)^2 = -12; ratio 9 to the smallest carrier value).",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": []
+  },
+  {
+   "id": "X8",
+   "graph_node": "X.X8",
+   "candidate_content": "Family source giving chiral index 3",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "M_else_A",
+   "layer": "L5",
+   "evidence": [
+    "T1563",
+    "T1649-T1656",
+    "T1592",
+    "T2135: round lens/Hopf sectors closed (Lichnerowicz)",
+    "T2371-T2377",
+    "T2383-T2386",
+    "T2409",
+    "T2450",
+    "T2451"
+   ],
+   "scope": "P1 L5",
+   "proof_obligation": "Find a native family source with index 3",
+   "alternatives": [
+    "flux / T^2 / genus family source (untested)",
+    "round lens / Hopf (CLOSED: Lichnerowicz, positive scalar curvature)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "INDEPENDENT",
+    "X3": "UNKNOWN",
+    "X4": "INDEPENDENT",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "INDEPENDENT",
+    "X9": "INDEPENDENT"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X2": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent",
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X7b": "sigma witnesses: S^2 single-flux class gives sigma = 0 (unweighted) and the weighted w=3 class gives sigma != 0 with the family index unchanged",
+    "X9": "radion witnesses: S^2 flux with Lambda C/B^2 = 1/2 >= 1/3 has no minimum; Casimir x^(n+2) term gives dS without flux"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block G: NO_GO_SCOPED for one abelian flux in span{T3R, B-L} on any closed oriented surface (index qQ per block, never universal); lattice index NUMERICAL; q is an input.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "Block I: with n_f = 1 no mixing (NO_GO_SCOPED); no index-3 construction, family Yukawa BLOCKED.",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L5.three_families"
+   ]
+  },
+  {
+   "id": "X9",
+   "graph_node": "X.X9",
+   "candidate_content": "Radion stabiliser (second potential term)",
+   "logical_need": "scoped no-go only: a native derivation remains possible outside the tested construction",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (not forced, not adopted)",
+   "owner": "M_else_A",
+   "layer": "L6",
+   "evidence": [
+    "T1801-T1804",
+    "T1562",
+    "T2139: only declared radion parameter sets tested",
+    "T2417",
+    "T2416",
+    "T2424",
+    "T2438"
+   ],
+   "scope": "P1 L6",
+   "proof_obligation": "Derive a stabilising second term",
+   "alternatives": [
+    "second potential term (candidate)",
+    "derived two-term potential (Session 65 criterion; Part 2 Block H)"
+   ],
+   "scenario_enabled": false,
+   "author_approved": false,
+   "independence": {
+    "X1a": "UNKNOWN",
+    "X1b": "UNKNOWN",
+    "X2": "UNKNOWN",
+    "X3": "UNKNOWN",
+    "X4": "INDEPENDENT",
+    "X5": "UNKNOWN",
+    "X6": "UNKNOWN",
+    "X7a": "UNKNOWN",
+    "X7b": "UNKNOWN",
+    "X8": "INDEPENDENT"
+   },
+   "independence_note": "Block K (Session 67 Part 2): relations only with proof/scoped countermodel (extension-independence-67); otherwise UNKNOWN",
+   "independence_witness": {
+    "X4": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed",
+    "X8": "radion witnesses: S^2 flux with Lambda C/B^2 = 1/2 >= 1/3 has no minimum; Casimir x^(n+2) term gives dS without flux"
+   },
+   "independent_of_all_others_jointly": "UNKNOWN: joint consistency of the other scenarios not established (T2489)",
+   "part2_consequences": "Block H: native {Lambda, B} gives AdS only (theorem, symbolic n); flux window Lambda C/B^2 <= (n+2)^2/(4n(n+4)), Minkowski at 1/4 (codim 1); Casimir-type witness gives dS without flux.",
+   "final_necessity_class": "S (not eliminated; candidate option not shown necessary)",
+   "part3_consequences": "No Part 3 change.",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L6.radion_stable"
+   ]
+  },
+  {
+   "id": "H1",
+   "graph_node": "X.H1",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved": false,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L4.one_higgs_doublet_selected"
+   ],
+   "candidate_content": "One Higgs doublet selected from the four native doublets (restriction of the electroweak algebra or an added selector)",
+   "logical_need": "S (scoped no-go only: native selection not found in the tested class)",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (registered Session 68)",
+   "owner": "A",
+   "layer": "L4",
+   "evidence": "T2667 (Omega^1 = Y = 16), T2673, T2674",
+   "scope": "native carrier, face 5, alpha = 3/4",
+   "proof_obligation": "native selector of one doublet (Block C T2668-T2672 open)",
+   "alternatives": [
+    "four doublets (native)",
+    "restricted algebra weak + T3R (one doublet)"
+   ],
+   "consequences": "enables P1.L4.one_higgs_doublet_selected"
+  },
+  {
+   "id": "H2",
+   "graph_node": "X.H2",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved": false,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L4.mass_spectrum_selected"
+   ],
+   "candidate_content": "Non-spectral Higgs potential term (quartic outside the spectral class)",
+   "logical_need": "S (scoped no-go only: native selection not found in the tested class)",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (registered Session 68)",
+   "owner": "A",
+   "layer": "L4",
+   "evidence": "T2676, T2681",
+   "scope": "native carrier, face 5, alpha = 3/4",
+   "proof_obligation": "derive or exclude non-spectral terms",
+   "alternatives": [
+    "spectral only (degenerate or cutoff-dependent)",
+    "added non-spectral quartic"
+   ],
+   "consequences": "enables P1.L4.mass_spectrum_selected"
+  },
+  {
+   "id": "Y1",
+   "graph_node": "X.Y1",
+   "adoption_state": "NONE",
+   "decided_by": null,
+   "decision_date": null,
+   "adoption_scope": null,
+   "author_approved": false,
+   "author_approved_note": "legacy field, distinct from adoption_state; stays false",
+   "scenario_enabled_counterfactual_only": true,
+   "single_extension_change": [
+    "P1.L6.yukawa_nonuniversal_selected"
+   ],
+   "candidate_content": "Non-universal Yukawa operator beyond D0 (mass splitting)",
+   "logical_need": "S (scoped no-go only: native selection not found in the tested class)",
+   "v2_necessity_code": "S",
+   "candidate_status": "CANDIDATE (registered Session 68)",
+   "owner": "A",
+   "layer": "L6",
+   "evidence": "T2679, T2681",
+   "scope": "native carrier, face 5, alpha = 3/4",
+   "proof_obligation": "derive non-universal Yukawa data natively",
+   "alternatives": [
+    "universal D0 (degenerate masses)",
+    "taste-split / added operators"
+   ],
+   "consequences": "enables P1.L6.yukawa_nonuniversal_selected"
+  },
+  {
+   "id": "X10.P7",
+   "graph_node": "X.X10.P7",
+   "candidate_content": "explicit tripotent / frame selection on P7",
+   "logical_need": "UNDERDETERMINED: F4/S3-invariant actions have degenerate minimisers",
+   "adoption_state": "NONE",
+   "evidence": [
+    "T3072-T3075"
+   ],
+   "native_attack": "T3072-T3075",
+   "session70_outcome": "UNDERDETERMINED",
+   "scope": "P7"
+  },
+  {
+   "id": "X10.P8",
+   "graph_node": "X.X10.P8",
+   "candidate_content": "explicit tripotent / frame selection on P8",
+   "logical_need": "UNDERDETERMINED: F4/S3-invariant actions have degenerate minimisers",
+   "adoption_state": "NONE",
+   "evidence": [
+    "T3093"
+   ],
+   "native_attack": "T3093",
+   "session70_outcome": "UNDERDETERMINED",
+   "scope": "P8"
+  },
+  {
+   "id": "X10.P9",
+   "graph_node": "X.X10.P9",
+   "candidate_content": "explicit tripotent / frame selection on P9",
+   "logical_need": "UNDERDETERMINED: F4/S3-invariant actions have degenerate minimisers",
+   "adoption_state": "NONE",
+   "evidence": [
+    "T3108"
+   ],
+   "native_attack": "T3108",
+   "session70_outcome": "UNDERDETERMINED",
+   "scope": "P9"
+  },
+  {
+   "id": "X11",
+   "graph_node": "X.X11",
+   "candidate_content": "charge lattice / hypercharge normalisation",
+   "logical_need": "resolved natively: faithful charges from the weight lattice give Z6 (T3044)",
+   "adoption_state": "NONE",
+   "native_resolution": "NATIVE_RESOLUTION (T3044); no node depends on X11",
+   "evidence": [
+    "T3041-T3044"
+   ],
+   "session70_outcome": "RESOLVED_NATIVELY",
+   "scope": "SHARED"
+  },
+  {
+   "id": "X12.P7",
+   "graph_node": "X.X12.P7",
+   "candidate_content": "SpatialDimensionBridge (carrier, structure-preserving map, naturality) on P7",
+   "logical_need": "UNDERDETERMINED per section 0.6",
+   "adoption_state": "NONE",
+   "evidence": [
+    "T3077"
+   ],
+   "native_attack": "T3077",
+   "session70_outcome": "UNDERDETERMINED",
+   "scope": "P7"
+  },
+  {
+   "id": "X12.P8",
+   "graph_node": "X.X12.P8",
+   "candidate_content": "SpatialDimensionBridge (carrier, structure-preserving map, naturality) on P8",
+   "logical_need": "UNDERDETERMINED per section 0.6",
+   "adoption_state": "NONE",
+   "evidence": [
+    "T3096"
+   ],
+   "native_attack": "T3096",
+   "session70_outcome": "UNDERDETERMINED",
+   "scope": "P8"
+  },
+  {
+   "id": "X12.P9",
+   "graph_node": "X.X12.P9",
+   "candidate_content": "SpatialDimensionBridge (carrier, structure-preserving map, naturality) on P9",
+   "logical_need": "UNDERDETERMINED per section 0.6",
+   "adoption_state": "NONE",
+   "evidence": [
+    "T3111"
+   ],
+   "native_attack": "T3111",
+   "session70_outcome": "UNDERDETERMINED",
+   "scope": "P9"
+  },
+  {
+   "id": "X13",
+   "graph_node": "X.X13",
+   "candidate_content": "unit of the H3(C) -> H3(O) embedding",
+   "logical_need": "UNDERDETERMINED: G2 transitive on the unit S^6 and action-preserving",
+   "adoption_state": "NONE",
+   "evidence": [
+    "T3109"
+   ],
+   "native_attack": "T3109",
+   "session70_outcome": "UNDERDETERMINED",
+   "scope": "P9"
+  }
+ ],
+ "independence_summary": {
+  "semantics": "pairwise relation recorded only with a proof/countermodel inside the stated scoped classes (CCDRFinitePath.extension-independence-67); otherwise unknown",
+  "independent": [
+   {
+    "pair": [
+     "X4",
+     "X1a"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X1b"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X2"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X3"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X5"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X6"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X7a"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X7b"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X8"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X4",
+     "X9"
+    ],
+    "witness": "scaling countermodel: all data dimensionless in lattice units; rescaling a leaves every other scenario fixed"
+   },
+   {
+    "pair": [
+     "X2",
+     "X1a"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X1b"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X3"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X5"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X6"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X7a"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X7b"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X2",
+     "X8"
+    ],
+    "witness": "measure product countermodel: M0 vs M1 branch weights differ (<N0> at m=1, T=3, (1/2,1/3,1/2)); the other scenario is measure-independent"
+   },
+   {
+    "pair": [
+     "X7b",
+     "X8"
+    ],
+    "witness": "sigma witnesses: S^2 single-flux class gives sigma = 0 (unweighted) and the weighted w=3 class gives sigma != 0 with the family index unchanged"
+   },
+   {
+    "pair": [
+     "X8",
+     "X9"
+    ],
+    "witness": "radion witnesses: S^2 flux with Lambda C/B^2 = 1/2 >= 1/3 has no minimum; Casimir x^(n+2) term gives dS without flux"
+   }
+  ],
+  "implied": [
+   {
+    "from": "X1b",
+    "to": "X1a",
+    "reason": "definitional: a coupling point of the Regge/count action presupposes the count action"
+   },
+   {
+    "from": "X7b",
+    "to": "X7a",
+    "reason": "definitional: sigma != 0 is a vev of the Majorana block"
+   }
+  ],
+  "contradicted": [],
+  "unknown": [
+   [
+    "X1a",
+    "X3"
+   ],
+   [
+    "X1a",
+    "X5"
+   ],
+   [
+    "X1a",
+    "X6"
+   ],
+   [
+    "X1a",
+    "X7a"
+   ],
+   [
+    "X1a",
+    "X7b"
+   ],
+   [
+    "X1a",
+    "X8"
+   ],
+   [
+    "X1a",
+    "X9"
+   ],
+   [
+    "X1b",
+    "X3"
+   ],
+   [
+    "X1b",
+    "X5"
+   ],
+   [
+    "X1b",
+    "X6"
+   ],
+   [
+    "X1b",
+    "X7a"
+   ],
+   [
+    "X1b",
+    "X7b"
+   ],
+   [
+    "X1b",
+    "X8"
+   ],
+   [
+    "X1b",
+    "X9"
+   ],
+   [
+    "X2",
+    "X9"
+   ],
+   [
+    "X3",
+    "X5"
+   ],
+   [
+    "X3",
+    "X6"
+   ],
+   [
+    "X3",
+    "X7a"
+   ],
+   [
+    "X3",
+    "X7b"
+   ],
+   [
+    "X3",
+    "X8"
+   ],
+   [
+    "X3",
+    "X9"
+   ],
+   [
+    "X5",
+    "X6"
+   ],
+   [
+    "X5",
+    "X7a"
+   ],
+   [
+    "X5",
+    "X7b"
+   ],
+   [
+    "X5",
+    "X8"
+   ],
+   [
+    "X5",
+    "X9"
+   ],
+   [
+    "X6",
+    "X7a"
+   ],
+   [
+    "X6",
+    "X7b"
+   ],
+   [
+    "X6",
+    "X8"
+   ],
+   [
+    "X6",
+    "X9"
+   ],
+   [
+    "X7a",
+    "X8"
+   ],
+   [
+    "X7a",
+    "X9"
+   ],
+   [
+    "X7b",
+    "X9"
+   ]
+  ],
+  "counts": {
+   "independent": 20,
+   "implied": 2,
+   "contradicted": 0,
+   "unknown": 33
+  },
+  "largest_proved_pairwise_independent_set": [
+   "X2",
+   "X4",
+   "X7b",
+   "X8"
+  ],
+  "independent_of_all_others_jointly": {
+   "X4": "PROVED (scaling)",
+   "others": "UNKNOWN: joint consistency of all other scenarios not established (T2489)"
+  },
+  "minimal_level_A_union": [
+   "X5",
+   "X6",
+   "X7a",
+   "X7b",
+   "X8"
+  ],
+  "minimal_level_B": "undefined: no Level-B gate satisfiable with all extensions"
+ },
+ "pair_countermodels_session68": "OPEN (T2632)",
+ "session70_note": "Adoption states unchanged (X1a PROVISIONAL, X3 PROVISIONAL, X4 ADOPTED, others NONE). X10-X13 added with state NONE.",
+ "single_extension_change_sizes_session70": {
+  "H1": 2,
+  "H2": 2,
+  "X10.P7": 10,
+  "X10.P8": 10,
+  "X10.P9": 4,
+  "X11": 1,
+  "X12.P7": 2,
+  "X12.P8": 2,
+  "X12.P9": 2,
+  "X13": 2,
+  "X1b": 2,
+  "X2": 6,
+  "X5": 2,
+  "X6": 3,
+  "X7a": 2,
+  "X7b": 1,
+  "X8": 2,
+  "X9": 2,
+  "Y1": 2
+ }
+}

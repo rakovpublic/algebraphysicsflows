@@ -1,0 +1,366 @@
+{
+ "session": 70,
+ "verifier": "tools/session70/verify_session70.py",
+ "quick": false,
+ "checks": [
+  {
+   "name": "0 C1: pax_global_header is not tracked and is listed in .gitignore",
+   "pass": true,
+   "detail": {
+    "tracked": ""
+   }
+  },
+  {
+   "name": "1 octonions (Cayley-Dickson): alternative, norm multiplicative, non-associative",
+   "pass": true,
+   "detail": {
+    "alt": 0.0,
+    "norm": 0.0,
+    "assoc": 2.0
+   }
+  },
+  {
+   "name": "2 S69 T2844 regression: the literal Albert formula 1/2(X(YZ)+Z(YX)) is non-Hermitian on 1512 of 10206 basis triples (FALSIFIED reading reproduced)",
+   "pass": true,
+   "detail": {
+    "total": 10206,
+    "non_hermitian": 1512,
+    "hermitian_but_different": 0
+   }
+  },
+  {
+   "name": "3 bi-Cayley pair identity exhaustive on 16^5 basis tuples per sign: 0 failures (V+, V-), outer symmetry exact",
+   "pass": true,
+   "detail": {
+    "failures": [
+     [
+      0,
+      1048576
+     ],
+     [
+      0,
+      1048576
+     ]
+    ],
+    "outer_symmetry_defect": 0.0
+   }
+  },
+  {
+   "name": "4 S69 T2863 regression: literal column parenthesisation x_i(y_k z_k) violates the pair identity with 100,800 (V+) and 245,952 (V-) failing basis tuples",
+   "pass": true,
+   "detail": {
+    "failures": [
+     [
+      100800,
+      1048576
+     ],
+     [
+      245952,
+      1048576
+     ]
+    ]
+   }
+  },
+  {
+   "name": "5 sampled pair identity: Albert (100000 Gaussian-integer 5-tuples), bi-Cayley (100000 per sign): defect 0; Albert outer symmetry exact",
+   "pass": true,
+   "detail": {
+    "albert": 0.0,
+    "bicayley": [
+     0.0,
+     0.0
+    ],
+    "samples": 100000
+   }
+  },
+  {
+   "name": "6 Peirce dimensions (P1, P1/2, P0): Albert E22 = (1,16,10); bi-Cayley minimal tripotent (u,0) = (1,10,5)",
+   "pass": true,
+   "detail": {
+    "albert": [
+     1,
+     16,
+     10
+    ],
+    "bicayley": [
+     1,
+     10,
+     5
+    ]
+   }
+  },
+  {
+   "name": "7 inner structure algebras: dim inn(Albert pair) = 79, dim inn(bi-Cayley pair) = 46; dim Der(Albert) = 52 (f4)",
+   "pass": true,
+   "detail": {
+    "inn_albert": 79,
+    "inn_bicayley": 46,
+    "der_albert": 52
+   }
+  },
+  {
+   "name": "8 TKK algebras: bi-Cayley dim 78 (e6), Albert dim 133 (e7); Jacobi identity holds; Killing form non-degenerate (rank = dim)",
+   "pass": true,
+   "detail": {
+    "bicayley": [
+     78,
+     78,
+     5.995204332975845e-14
+    ],
+    "albert": [
+     133,
+     133,
+     5.595524044110789e-13
+    ]
+   }
+  },
+  {
+   "name": "9 bi-Cayley chain rebuilt: dim k = 46, g' = 25 (u(5)), g'' = 12, centre of g'' 1-dim; hypercharges 6Y with multiplicities {1:6, -4:3, 2:3, -3:2, 6:1, 0:1}; Tr Y = Tr Y^3 = 0",
+   "pass": true,
+   "detail": {
+    "dims": [
+     46,
+     25,
+     12,
+     1
+    ],
+    "6Y": {
+     "-3.0": 2,
+     "-0.0": 1,
+     "6.0": 1,
+     "1.0": 6,
+     "-4.0": 3,
+     "2.0": 3
+    },
+    "trY": 0.0,
+    "trY3": 0.0
+   }
+  },
+  {
+   "name": "10 anomaly traces on W from the rebuilt sectors: SU(3)^2 Y = SU(2)^2 Y = grav^2 Y = Y^3 = 0; 4 SU(2) doublets (3 from Q, 1 from L): Witten parity even",
+   "pass": true,
+   "detail": {
+    "su3^2Y": 0,
+    "su2^2Y": 0
+   }
+  },
+  {
+   "name": "11 Cartan of k (centraliser of a generic element): rank 6, 40 roots, 5 simple roots with D5 Cartan matrix; the highest weight of W has Dynkin labels a permutation of (1,0,0,0,0) on a spinor node",
+   "pass": true,
+   "detail": {
+    "roots": 40,
+    "simple": 5,
+    "labels": [
+     0.0,
+     -0.0,
+     0.0,
+     -0.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "12 Spin(10) centre on W: the coweights that act by scalars on W give scalars of order 4 (+-i) and 2 (-1): the centre Z4 acts faithfully on the half-spin W; the U(1) acts by a scalar on W and with the opposite charge on V- = W*, so ker((Spin(10) x U(1)) -> GL(W + V-)) = Z4 (the Z2 quotient of eq. (73) is excluded)",
+   "pass": true,
+   "detail": {
+    "scalar_phases": [
+     "(1-0j)",
+     "(-1+0j)",
+     "(-1+0j)",
+     "1j",
+     "(-0-1j)"
+    ],
+    "orders": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "name": "13 Peirce-0 Higgs test (C10): dim L = 46, lifted hypercharge on the 10-dim Peirce-0 space of E22 has 6Y = -3 (x2), -2 (x3), +2 (x3), +3 (x2): H + H~ + T + T-bar, the SO(10) vector with SM Higgs quantum numbers",
+   "pass": true,
+   "detail": {
+    "dimL": 46,
+    "lift_residual": 3.4305648444212903e-15,
+    "6Y_A0": {
+     "-3.0": 2,
+     "-2.0": 3,
+     "3.0": 2,
+     "2.0": 3
+    }
+   }
+  },
+  {
+   "name": "14 real form of the Peirce-0 sector: the native kappa commutes with a 9-dim subalgebra of g'' (of 12) and a 36-dim subalgebra (so(9)) of k (of 46): kappa is not a g''-real structure, so the real-form doublet count is not native (T3048)",
+   "pass": true,
+   "detail": {
+    "g''": 9,
+    "k": 36
+   }
+  },
+  {
+   "name": "15 Yukawa-type invariants: the space of g''-invariant symmetric trilinear maps W x W x A0 -> C has dimension 9",
+   "pass": true,
+   "detail": {
+    "dim": 9
+   }
+  },
+  {
+   "name": "16 structure group / F4: N(U_s x) = N(s)^2 N(x) on 12 random pairs; exp of a random f4 element preserves T, S2 and N (spectral functions are F4-invariant: T3053, T3103)",
+   "pass": true,
+   "detail": {
+    "U_failures": 0,
+    "f4_invariance_defect": 4.263256414560601e-14
+   }
+  },
+  {
+   "name": "17 coupling dictionary (C4): on every stacked state m <= 7 the layer weight equals (zu)^-20 x^(n0i+n0j) (delta + u^-3 A)_ij with x = y z^3 u^3 (n3 = 3 n0 - 10, N41 = 2 N3); ln x = kappa0/2 - 6 kappa4 (Delta cancels), ln u = -kappa4, Jacobian 1/2; closed T = 4 walks 16/35/104/449 for m = 1..4",
+   "pass": true,
+   "detail": {
+    "ln_x": [
+     0.5,
+     -6.0,
+     0.0
+    ],
+    "det": 0.5,
+    "walks": [
+     16,
+     35,
+     104,
+     449
+    ]
+   }
+  },
+  {
+   "name": "18 u*(m) = lambda_max(A)^(1/3), m = 1..7 (NUMERICAL for m = 6, 7): 0.346681 ... 1.966898, 2.214534; the trajectory u_m = 1.1 u*(m), x = 1/4 is positive and convergent (x^2 < 27/256)",
+   "pass": true,
+   "detail": {
+    "ustar": [
+     0.3466806371753174,
+     0.5559098974703687,
+     0.8465996913804243,
+     1.2281565925178912,
+     1.6260019058620827,
+     1.9668976598758605,
+     2.214533905950819
+    ]
+   }
+  },
+  {
+   "name": "19 entropy window: stacked classes per n0 = 1,1,1,3,7,30,131,795 lie between degree<=5 trees 1,1,1,2,3,6,10,21 and slot trees 1,5,30,200,1425,10626,81900,647280; caterpillar root z in [0.5187, 0.5189] gives mu_low = 1/z >= 1.927 (window [1.927, 256/27])",
+   "pass": true,
+   "detail": {
+    "stacked": [
+     1,
+     1,
+     1,
+     3,
+     7,
+     30,
+     131,
+     795
+    ],
+    "trees5": [
+     1,
+     1,
+     1,
+     2,
+     3,
+     6,
+     10,
+     21
+    ],
+    "slot": [
+     1,
+     5,
+     30,
+     200,
+     1425,
+     10626,
+     81900,
+     647280
+    ]
+   }
+  },
+  {
+   "name": "20 sector parity (T2983): S = diag((-1)^n0) anticommutes with A and the support graph is connected for m = 1..5, so the spectrum is symmetric and only scalar diagonal symmetries exist (no Aut/parity sector removes the negative eigenvectors)",
+   "pass": true,
+   "detail": {
+    "per_m": [
+     [
+      true,
+      true
+     ],
+     [
+      true,
+      true
+     ],
+     [
+      true,
+      true
+     ],
+     [
+      true,
+      true
+     ],
+     [
+      true,
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "name": "21 P8 sprinkling statistic (NUMERICAL, 20 seeds, N = 25..200): the fraction of elements with >= 2 past links (where the untransported link operator is not a morphism) grows with N, while structure-group transport is exact per instance",
+   "pass": true,
+   "detail": {
+    "fraction_multi_past": {
+     "25": 0.584,
+     "50": 0.7150000000000001,
+     "100": 0.8315000000000001,
+     "200": 0.8915
+    }
+   }
+  },
+  {
+   "name": "22 record enum: Session 69 (T2791-T2960, normalised: C6) and Session 70 (T2961-T3130) records use only the closed enum, every NO_GO carries a sub-label, ids complete and unique",
+   "pass": true,
+   "detail": {
+    "TASK2791_PLUS_TASK_RECORDS.json": {
+     "n": 170,
+     "bad": [],
+     "bad_sublabel": [],
+     "counts": {
+      "PROVEN_COMPUTER_ASSISTED": 72,
+      "PROVEN_AND_IMPLEMENTED": 40,
+      "PARTIALLY_PROVEN": 23,
+      "FALSIFIED": 2,
+      "NO_GO": 15,
+      "CONDITIONAL": 2,
+      "BLOCKED_WITH_EXACT_REASON": 2,
+      "OPEN": 14
+     }
+    },
+    "TASK2961_PLUS_TASK_RECORDS.json": {
+     "n": 170,
+     "bad": [],
+     "bad_sublabel": [],
+     "counts": {
+      "PROVEN_COMPUTER_ASSISTED": 46,
+      "PROVEN_AND_IMPLEMENTED": 31,
+      "OPEN": 56,
+      "PARTIALLY_PROVEN": 12,
+      "FALSIFIED": 1,
+      "NUMERICAL": 4,
+      "NO_GO": 16,
+      "CONDITIONAL": 4
+     }
+    }
+   }
+  }
+ ],
+ "n_checks": 23,
+ "n_pass": 23,
+ "seconds": 240.9
+}

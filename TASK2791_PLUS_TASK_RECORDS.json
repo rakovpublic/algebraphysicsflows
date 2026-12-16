@@ -12,21 +12,20 @@
   "PROVEN_COMPUTER_ASSISTED",
   "PARTIALLY_PROVEN",
   "CONDITIONAL",
+  "NUMERICAL",
   "FALSIFIED",
-  "NO_GO_SCOPED",
+  "NO_GO",
   "BLOCKED_WITH_EXACT_REASON",
-  "UNDERDETERMINED",
   "OPEN"
  ],
  "status_counts": {
-  "PROVEN_AND_IMPLEMENTED": 40,
   "PROVEN_COMPUTER_ASSISTED": 72,
+  "PROVEN_AND_IMPLEMENTED": 40,
   "PARTIALLY_PROVEN": 23,
-  "CONDITIONAL": 2,
   "FALSIFIED": 2,
-  "NO_GO_SCOPED": 6,
+  "NO_GO": 15,
+  "CONDITIONAL": 2,
   "BLOCKED_WITH_EXACT_REASON": 2,
-  "UNDERDETERMINED": 9,
   "OPEN": 14
  },
  "block_counts": {
@@ -696,11 +695,14 @@
   {
    "id": "T2858",
    "block": "C",
-   "classification": "UNDERDETERMINED",
+   "classification": "NO_GO",
    "regime": null,
    "statement": "SpatialDimensionBridge contract documented: requires an independent spatial carrier and a proved structure-preserving map to Jordan rank; none exists, so the answer is UNDERDETERMINED (CDT row 2926 shows Jordan rank 3 for slice dimensions 1, 2, 3).",
    "evidence": "docs/derivations/CDT_EJP/PATH_STATUS.md",
-   "test_evidence": null
+   "test_evidence": null,
+   "no_go_sublabel": "UNDERDETERMINED",
+   "no_go_scope": "Session 69 finite instance as stated: SpatialDimensionBridge contract documented: requires an independent spatial carrier and a proved structure-preserving map to Jordan rank; none exists, so the answer is UNDERDETERMINED (CDT row 2926 shows Jordan rank 3 fo",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label UNDERDETERMINED -> NO_GO + sub-label"
   },
   {
    "id": "T2859",
@@ -1020,11 +1022,14 @@
   {
    "id": "T2894",
    "block": "D",
-   "classification": "NO_GO_SCOPED",
+   "classification": "NO_GO",
    "regime": "FINITE_EXACT",
    "statement": "No computed invariant (Peirce dimensions, frame data, trace/norm values, order-invariant labels) distinguishes the three diagonal tripotents or the flags: symmetry obstruction to a dynamical three-family selection within these invariants.",
    "evidence": "rows 2831, 2939",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "NO_GO_SCOPED",
+   "no_go_scope": "Session 69 finite instance as stated: No computed invariant (Peirce dimensions, frame data, trace/norm values, order-invariant labels) distinguishes the three diagonal tripotents or the flags: symmetry obstruction to a dynamical three-family selection within",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label NO_GO_SCOPED -> NO_GO + sub-label"
   },
   {
    "id": "T2895",
@@ -1236,11 +1241,14 @@
   {
    "id": "T2918",
    "block": "F",
-   "classification": "NO_GO_SCOPED",
+   "classification": "NO_GO",
    "regime": "FINITE_EXACT",
    "statement": "Forward causal incidence is neither a pair homomorphism (24 defects) nor a derivation (32).",
    "evidence": "row 2918",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "NO_GO_SCOPED",
+   "no_go_scope": "Session 69 finite instance as stated: Forward causal incidence is neither a pair homomorphism (24 defects) nor a derivation (32)",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label NO_GO_SCOPED -> NO_GO + sub-label"
   },
   {
    "id": "T2919",
@@ -1254,11 +1262,14 @@
   {
    "id": "T2920",
    "block": "F",
-   "classification": "NO_GO_SCOPED",
+   "classification": "NO_GO",
    "regime": "FINITE_EXACT",
    "statement": "The averaging transfer fails product preservation on 32/32 tested triples; Hermitian form, Peirce filtration and inner derivations not separately reported.",
    "evidence": "row 2918",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "NO_GO_SCOPED",
+   "no_go_scope": "Session 69 finite instance as stated: The averaging transfer fails product preservation on 32/32 tested triples; Hermitian form, Peirce filtration and inner derivations not separately reported",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label NO_GO_SCOPED -> NO_GO + sub-label"
   },
   {
    "id": "T2921",
@@ -1299,20 +1310,26 @@
   {
    "id": "T2925",
    "block": "F",
-   "classification": "UNDERDETERMINED",
+   "classification": "NO_GO",
    "regime": null,
    "statement": "No structure-preserving map from the spatial slice to Jordan rank/Peirce sectors; missing: a spatial carrier with a Jordan structure.",
    "evidence": "-",
-   "test_evidence": null
+   "test_evidence": null,
+   "no_go_sublabel": "UNDERDETERMINED",
+   "no_go_scope": "Session 69 finite instance as stated: No structure-preserving map from the spatial slice to Jordan rank/Peirce sectors; missing: a spatial carrier with a Jordan structure",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label UNDERDETERMINED -> NO_GO + sub-label"
   },
   {
    "id": "T2926",
    "block": "F",
-   "classification": "UNDERDETERMINED",
+   "classification": "NO_GO",
    "regime": null,
    "statement": "Slice dims 1, 2, 3 (vertices 2, 4, 8): fibre Jordan rank 3 throughout, section ranks 6, 12, 24; spatial dimension, Jordan rank and Peirce dimension are distinct outputs.",
    "evidence": "row 2926",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "UNDERDETERMINED",
+   "no_go_scope": "Session 69 finite instance as stated: Slice dims 1, 2, 3 (vertices 2, 4, 8): fibre Jordan rank 3 throughout, section ranks 6, 12, 24; spatial dimension, Jordan rank and Peirce dimension are distinct outputs",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label UNDERDETERMINED -> NO_GO + sub-label"
   },
   {
    "id": "T2927",
@@ -1371,11 +1388,14 @@
   {
    "id": "T2933",
    "block": "G",
-   "classification": "NO_GO_SCOPED",
+   "classification": "NO_GO",
    "regime": "FINITE_EXACT",
    "statement": "Link operator is a pair homomorphism exactly when each element has at most one past link (chain: 0 defects; diamond: 6); causal matrix never (30, 24); neither is a derivation.",
    "evidence": "row 2933",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "NO_GO_SCOPED",
+   "no_go_scope": "Session 69 finite instance as stated: Link operator is a pair homomorphism exactly when each element has at most one past link (chain: 0 defects; diamond: 6); causal matrix never (30, 24); neither is a derivation",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label NO_GO_SCOPED -> NO_GO + sub-label"
   },
   {
    "id": "T2934",
@@ -1425,11 +1445,14 @@
   {
    "id": "T2939",
    "block": "G",
-   "classification": "UNDERDETERMINED",
+   "classification": "NO_GO",
    "regime": null,
    "statement": "Two distinct Aut-invariant selections (all E00, all E11) exist on each poset: order-naturality does not select a tripotent.",
    "evidence": "row 2939",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "UNDERDETERMINED",
+   "no_go_scope": "Session 69 finite instance as stated: Two distinct Aut-invariant selections (all E00, all E11) exist on each poset: order-naturality does not select a tripotent",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label UNDERDETERMINED -> NO_GO + sub-label"
   },
   {
    "id": "T2940",
@@ -1443,11 +1466,14 @@
   {
    "id": "T2941",
    "block": "G",
-   "classification": "UNDERDETERMINED",
+   "classification": "NO_GO",
    "regime": null,
    "statement": "Ordering fractions 1, 5/6, 0 vs Jordan rank 3 in all cases: no map from order geometry to Jordan rank.",
    "evidence": "row 2941",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "UNDERDETERMINED",
+   "no_go_scope": "Session 69 finite instance as stated: Ordering fractions 1, 5/6, 0 vs Jordan rank 3 in all cases: no map from order geometry to Jordan rank",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label UNDERDETERMINED -> NO_GO + sub-label"
   },
   {
    "id": "T2942",
@@ -1515,11 +1541,14 @@
   {
    "id": "T2949",
    "block": "H",
-   "classification": "UNDERDETERMINED",
+   "classification": "NO_GO",
    "regime": null,
    "statement": "The map is not fixed by the CFS data: units e1 and e2 give different images on 3 basis elements (S^6 of choices).",
    "evidence": "row 2949",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "UNDERDETERMINED",
+   "no_go_scope": "Session 69 finite instance as stated: The map is not fixed by the CFS data: units e1 and e2 give different images on 3 basis elements (S^6 of choices)",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label UNDERDETERMINED -> NO_GO + sub-label"
   },
   {
    "id": "T2950",
@@ -1533,11 +1562,14 @@
   {
    "id": "T2951",
    "block": "H",
-   "classification": "NO_GO_SCOPED",
+   "classification": "NO_GO",
    "regime": "FINITE_EXACT",
    "statement": "sum |lambda| (the CFS Lagrangian ingredient) is not a polynomial Jordan invariant: f(-1)=3 vs degree<=4 interpolation 1. Scope: the 3x3 model.",
    "evidence": "row 2951",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "NO_GO_SCOPED",
+   "no_go_scope": "Session 69 finite instance as stated: sum |lambda| (the CFS Lagrangian ingredient) is not a polynomial Jordan invariant: f(-1)=3 vs degree<=4 interpolation 1",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label NO_GO_SCOPED -> NO_GO + sub-label"
   },
   {
    "id": "T2952",
@@ -1551,11 +1583,14 @@
   {
    "id": "T2953",
    "block": "H",
-   "classification": "UNDERDETERMINED",
+   "classification": "NO_GO",
    "regime": null,
    "statement": "On idempotents the pair functional is degenerate: S(E00,E11)=S(E00,E22)=0, S(E00,E00)=1, S(E00,p)=1/4: no tripotent selection.",
    "evidence": "row 2953",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "UNDERDETERMINED",
+   "no_go_scope": "Session 69 finite instance as stated: On idempotents the pair functional is degenerate: S(E00,E11)=S(E00,E22)=0, S(E00,E00)=1, S(E00,p)=1/4: no tripotent selection",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label UNDERDETERMINED -> NO_GO + sub-label"
   },
   {
    "id": "T2954",
@@ -1569,11 +1604,14 @@
   {
    "id": "T2955",
    "block": "H",
-   "classification": "NO_GO_SCOPED",
+   "classification": "NO_GO",
    "regime": "FINITE_EXACT",
    "statement": "L_x are not derivations (313 defects); commutators [L_x,L_y] are (0 defects): only inner derivations arise.",
    "evidence": "row 2955",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "NO_GO_SCOPED",
+   "no_go_scope": "Session 69 finite instance as stated: L_x are not derivations (313 defects); commutators [L_x,L_y] are (0 defects): only inner derivations arise",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label NO_GO_SCOPED -> NO_GO + sub-label"
   },
   {
    "id": "T2956",
@@ -1587,20 +1625,26 @@
   {
    "id": "T2957",
    "block": "H",
-   "classification": "UNDERDETERMINED",
+   "classification": "NO_GO",
    "regime": null,
    "statement": "Operator rank drop 3 -> 2 on the Peirce-0 corner exists; no map from a CFS spatial carrier.",
    "evidence": "row 2957",
-   "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
+   "test_evidence": "groupimp/src/test/java/mathematics/jordan/",
+   "no_go_sublabel": "UNDERDETERMINED",
+   "no_go_scope": "Session 69 finite instance as stated: Operator rank drop 3 -> 2 on the Peirce-0 corner exists; no map from a CFS spatial carrier",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label UNDERDETERMINED -> NO_GO + sub-label"
   },
   {
    "id": "T2958",
    "block": "H",
-   "classification": "UNDERDETERMINED",
+   "classification": "NO_GO",
    "regime": null,
    "statement": "The finite models represent operator rank only; neither a 2D boundary observable nor a 2D bulk carrier is represented.",
    "evidence": "-",
-   "test_evidence": null
+   "test_evidence": null,
+   "no_go_sublabel": "UNDERDETERMINED",
+   "no_go_scope": "Session 69 finite instance as stated: The finite models represent operator rank only; neither a 2D boundary observable nor a 2D bulk carrier is represented",
+   "normalised_in": "Session 70 T2964 (audit C6): top-level label UNDERDETERMINED -> NO_GO + sub-label"
   },
   {
    "id": "T2959",
@@ -1620,5 +1664,9 @@
    "evidence": "Session69CausalPathsTest",
    "test_evidence": "groupimp/src/test/java/mathematics/jordan/"
   }
+ ],
+ "no_go_sublabels": [
+  "UNDERDETERMINED",
+  "NO_GO_SCOPED"
  ]
 }

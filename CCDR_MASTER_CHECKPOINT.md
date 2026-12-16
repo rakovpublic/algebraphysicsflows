@@ -1,6 +1,15 @@
 # CCDR Master Checkpoint
 
-## Session 69 CURRENT — T2791–T2960 on df5d735, 2026-12-16 (exceptional Jordan pairs: Albert, bi-Cayley, TKK; paths P7 CDT-EJP, P8 CST-EJP, P9 CFS-EJP)
+## Session 70 CURRENT — T2961–T3130 on ad2461c8, 2026-12-16 (P1 coupling dictionary / M-2; shared exceptional algebra; P7–P9 transport and selectors)
+
+**Session 70 CURRENT (T2961–T3130) — input `ad2461c8` (2026-12-16):** **SM NOT_DERIVED; 0/54 gates; no spatial 3->2 claim; no three-family claim.** B: exact coupling dictionary W = (zu)^-20 Q(I + u^-3 A)Q, x = e^(kappa0/2 - 6 kappa4); positivity (kappa4) and convergence (x) independent; M-2 finite compatible (m <= 5 exact, m = 6, 7 NUMERICAL); F70-1 falsifies the S68 T2649 restatement. E: K0 = (Spin(10) x U(1))/Z4 certified; Z6 native (X11 resolved); Peirce-0 = vector 10 (SM Higgs numbers), real doublet count UNDERDETERMINED; W chiral, anomaly-free, unique so(10) Yukawa. F-H: P7/P8/P9 structure-group transport exact; selectors F4/S3-degenerate (X10 UNDERDETERMINED); X12, X13 UNDERDETERMINED. Blocks C/D mostly not executed (deviation recorded). Counts: PCA 46 / P&I 31 / PART 12 / COND 4 / NUM 4 / FALS 1 / NO_GO 16 / OPEN 56. Catalogue 4131 ops / 144 builders. Focused Maven 33/33; verify_session70 23/23. Handoff `SESSION70_HANDOFF.md`; report `SESSION70_REPORT_T2961_PLUS.md`. Next: T3131.
+
+**Verification:** compile EXIT 0; focused Maven 33/33 (5:30); verify_session70 23/23 (240.9 s); verify_session68 12/12 rerun; sync/coverage --check PASS. Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+**Next: T3131** — T3001 (X5 route (b)), exact u*(6), u*(7), native selector or no-go for X10.
+
+
+## Session 69 (historical) — T2791–T2960 on df5d735, 2026-12-16 (exceptional Jordan pairs: Albert, bi-Cayley, TKK; paths P7 CDT-EJP, P8 CST-EJP, P9 CFS-EJP)
 
 **SM NOT_DERIVED; no spatial 3->2 claim; no three-family claim; P1-P6 statuses unchanged.** 170 tasks: PROVEN_AND_IMPLEMENTED 40 / PROVEN_COMPUTER_ASSISTED 72 / PARTIALLY_PROVEN 23 / CONDITIONAL 2 / FALSIFIED 2 / NO_GO_SCOPED 6 / BLOCKED 2 / UNDERDETERMINED 9 / OPEN 14. New builder ExceptionalJordanPair(Q(i)) (21 ops) + CCDRFinitePath.{cdt,cst,cfs}-exceptional-jordan-69; catalogue 4117 ops / 144 builders. Exact: Albert pair identity 14,348,907 tuples/sign and bi-Cayley 1,048,576/sign, 0 failures; Albert Peirce 1/16/10, rank 3 -> corner rank 2; bi-Cayley = W_1/2(E22); inn(bi-Cayley) = D5+C (46) compact; f4 = Der(Albert) 52; e6 = TKK(bi-Cayley) 78 and str(Albert)'; e7 = TKK(Albert) 133 (Lie-algebra level); W: 6 sectors with exact U(1) ratios, kernel Z6 CONDITIONAL; Z4 BLOCKED. Literal formulas (51b) and bi-Cayley x(yz) FALSIFIED (regressions kept). P7/P8/P9: incidence/averaging/link maps NO_GO_SCOPED (link hom iff unique past link), selectors UNDERDETERMINED, CFS sum|lambda| not a polynomial Jordan invariant.
 

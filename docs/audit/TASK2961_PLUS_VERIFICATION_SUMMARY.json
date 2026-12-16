@@ -1,0 +1,48 @@
+{
+ "session": 70,
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "compile": "mvn -o -q -DskipTests compile/test-compile: EXIT 0",
+ "focused_maven": {
+  "command": "mvn -o -B -f groupimp/pom.xml -Dtest='Session70CriticalDerivationTest,JordanPairGenericExactTest,AlbertJordanPairExactTest,BiCayleyJordanPairExactTest,ExceptionalJordanTripleFlowTest,Session69CausalPathsTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -Dsurefire.failIfNoSpecifiedTests=false test",
+  "tests": 33,
+  "failures": 0,
+  "errors": 0,
+  "wall": "5:30 min",
+  "session70_class": "6/6"
+ },
+ "catalogue": {
+  "operations": 4131,
+  "builders": 144,
+  "new_operations": 14,
+  "sync_native_catalog": "PASS",
+  "coverage_check": "PASS"
+ },
+ "typed_graph": {
+  "nodes": 322,
+  "edges": 417,
+  "gates": 54,
+  "gates_derived_author": 0,
+  "monotonicity_violations": 0,
+  "session68_nodes_unchanged": true
+ },
+ "verify_session70": {
+  "passed": 23,
+  "total": 23,
+  "seconds": 240.9,
+  "quick": false
+ },
+ "records": {
+  "tasks": 170,
+  "status_counts": {
+   "PROVEN_COMPUTER_ASSISTED": 46,
+   "PROVEN_AND_IMPLEMENTED": 31,
+   "OPEN": 56,
+   "PARTIALLY_PROVEN": 12,
+   "FALSIFIED": 1,
+   "NUMERICAL": 4,
+   "NO_GO": 16,
+   "CONDITIONAL": 4
+  }
+ }
+}

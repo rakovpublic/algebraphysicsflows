@@ -169,7 +169,7 @@ ok2 = abs(fem[3][0] - 54) < 1e-8 and abs(fem[3][1] - 27) < 1e-8 and abs(fem[4][0
     and bK == [1, 4, 6, 4, 1] and fK == [81 * c for c in (1, 15, 50, 60, 24)]
 check("2 Kuhn T^4 by explicit assembly: lambda_1 (consistent, lumped) = (54, 27) at L = 3, (48, 32) at L = 4, multiplicity 8; f-vector 81 (1,15,50,60,24), Betti (1,4,6,4,1)",
       ok2, {"fem": {str(k): v for k, v in fem.items()}, "betti": bK})
-check("6b X5 route (b): Kaehler-Dirac zero modes on T^4 = sum of Betti numbers = 16 = 2^4 tastes (harmonic forms of every degree)", sum(bK) == 16, {"sum_betti": sum(bK)})
+check("6b T^4 Kaehler-Dirac zero modes = sum of Betti numbers = 16 = 2^4 tastes (harmonic forms of every degree; renamed in Session 70 T2965 / audit C3: this is NOT X5 route (b), T2724 stays OPEN)", sum(bK) == 16, {"sum_betti": sum(bK)})
 
 # ====================================================================================== 3. stacked counts m <= 7 and link-RP thresholds
 cnt = {}; ttot = time.time()
@@ -380,9 +380,15 @@ r67 = json.loads((ROOT / "TASK2121_PLUS_TASK_RECORDS.json").read_text())["tasks"
 bad = [t["id"] for t in r67 + r68 if t["classification"] not in ENUM]
 badsub = [t["id"] for t in r68 if (t["classification"] == "NO_GO") != (t.get("no_go_sublabel") in ("UNDERDETERMINED", "NO_GO_SCOPED"))]
 ids = [t["id"] for t in r68]; t2561 = [t["classification"] for t in r67 if t["id"] == "T2561"]
-ok11 = not bad and not badsub and ids == ["T%d" % n for n in range(2621, 2791)] and t2561 == ["OPEN"]
-check("11 record enum: TASK2121 (500) and TASK2621 (170) records use only the closed enum (no UNKNOWN), every NO_GO carries UNDERDETERMINED or NO_GO_SCOPED, "
-      "Session-68 ids T2621..T2790 unique and complete, T2561 = OPEN", ok11, {"bad": bad, "bad_sublabel": badsub, "n67": len(r67), "n68": len(ids), "T2561": t2561})
+# Session 70 T2964 (audit C6): the Session 69 records are covered too
+p69 = ROOT / "TASK2791_PLUS_TASK_RECORDS.json"
+r69 = json.loads(p69.read_text())["tasks"] if p69.exists() else []
+bad += [t["id"] for t in r69 if t["classification"] not in ENUM]
+badsub += [t["id"] for t in r69 if (t["classification"] == "NO_GO") != (t.get("no_go_sublabel") in ("UNDERDETERMINED", "NO_GO_SCOPED"))]
+ids69 = [t["id"] for t in r69]
+ok11 = not bad and not badsub and ids == ["T%d" % n for n in range(2621, 2791)] and t2561 == ["OPEN"] and ids69 == ["T%d" % n for n in range(2791, 2961)]
+check("11 record enum: TASK2121 (500), TASK2621 (170) and TASK2791 (170, Session 70 extension) records use only the closed enum (no UNKNOWN), every NO_GO carries UNDERDETERMINED or NO_GO_SCOPED, "
+      "Session-68 ids T2621..T2790 unique and complete, T2561 = OPEN", ok11, {"bad": bad, "bad_sublabel": badsub, "n67": len(r67), "n68": len(ids), "n69": len(ids69), "T2561": t2561})
 
 summary = {"session": 68, "verifier": "tools/session68/verify_session68.py", "checks": checks, "n_checks": len(checks), "n_pass": sum(c["pass"] for c in checks), "seconds": round(time.time() - t0, 1)}
 OUT.parent.mkdir(parents=True, exist_ok=True); OUT.write_text(json.dumps(summary, indent=1, default=str))

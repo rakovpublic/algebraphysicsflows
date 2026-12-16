@@ -1,0 +1,23 @@
+{
+ "session": 70,
+ "falsifications": [
+  {
+   "id": "F70-1",
+   "task": "T2979",
+   "falsifies": "T2649 restatement 'convergence needs kappa4 > ln mu' (S68)",
+   "evidence": "coupling dictionary: the entropic bound constrains x = e^(kappa0/2 - 6 kappa4), not u = e^-kappa4; the S67 J1 statement kappa4 < -ln u*(m) is correct",
+   "operation": "CCDRFinitePath.coupling-dictionary-70 / m2-decision-70"
+  }
+ ],
+ "carried": [
+  "F69 T2844 (literal Albert formula, 1512/10206)",
+  "F69 T2863 (literal column reading, 100,800 / 245,952)"
+ ],
+ "notes": [
+  {
+   "id": "C11",
+   "task": "T2973",
+   "note": "paper arXiv:2607.10833v1 assigns Z4 (eqs. 70, 77) and Z2 (eq. 73) to the same group; the computation certifies Z4. Recorded as a source inconsistency, not a CCDR falsification."
+  }
+ ]
+}

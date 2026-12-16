@@ -1,0 +1,876 @@
+{
+ "session": 70,
+ "proof_dependencies": {
+  "X.X10.P7": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "X.X10.P8": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "X.X10.P9": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "X.X11": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "X.X12.P7": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "X.X12.P8": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "X.X12.P9": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "X.X13": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P1.L0.coupling_dictionary": {
+   "all_of": [
+    "P1.L0.ensemble_stacked",
+    "P1.L0.action_map"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P1.L0.m2_compatibility_finite": {
+   "all_of": [
+    "P1.L0.coupling_dictionary",
+    "P1.L0.m1rep_positivity_finite"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P1.L0.m2_trajectory_m67": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P1.L0.entropy_window": {
+   "all_of": [
+    "P1.L0.ensemble_stacked"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P1.L0.sector_parity": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P1.L0.delta_inertia": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P1.L2.product_ko_value": {
+   "all_of": [
+    "P1.L2.product_ko"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P1.L5.commutant_flux_anomaly": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.global_form": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.z6_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.subtriple_m32": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.peirce0_higgs": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.real_form_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.doublet_triplet": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.chirality": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.structure_group": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.freudenthal": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.yukawa_so10": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.families_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "SHARED.anomaly_free": {
+   "all_of": [
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "COIN.sector_table": {
+   "all_of": [
+    "SHARED.chirality",
+    "P1.L2.internal_carrier"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "COIN.higgs_doublets": {
+   "all_of": [
+    "SHARED.peirce0_higgs",
+    "P1.L4.higgs_fluctuations"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "MAP.CDT_dynamics->P7": {
+   "all_of": [
+    "P1.L0.action_map",
+    "X.X1a",
+    "X.X3",
+    "X.X4"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L0.carrier": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L1.transport": {
+   "all_of": [
+    "P7.L0.carrier"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L1.gauge_covariance": {
+   "all_of": [
+    "P7.L1.transport"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L0.action": {
+   "all_of": [
+    "P7.L0.carrier"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L2.selector_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L2.selector": {
+   "all_of": [
+    "P7.L0.action"
+   ],
+   "any_of": [
+    [
+     "P7.L2.selector_native"
+    ],
+    [
+     "X.X10.P7"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P7.L2.spatial_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L2.spatial": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P7.L2.spatial_native"
+    ],
+    [
+     "X.X12.P7"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P7.L3.matter_W": {
+   "all_of": [
+    "P7.L0.carrier",
+    "P7.L2.selector",
+    "P7.L1.transport",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L3.anomaly_free": {
+   "all_of": [
+    "P7.L3.matter_W",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L3.gauge_local": {
+   "all_of": [
+    "P7.L1.gauge_covariance",
+    "P7.L2.selector",
+    "SHARED.global_form"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L4.higgs": {
+   "all_of": [
+    "P7.L0.carrier",
+    "P7.L2.selector",
+    "SHARED.peirce0_higgs"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L4.one_doublet": {
+   "all_of": [
+    "P7.L4.higgs",
+    "SHARED.real_form_native",
+    "SHARED.doublet_triplet"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L4.ewsb": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L5.families": {
+   "all_of": [],
+   "any_of": [
+    [
+     "SHARED.families_native"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P7.L6.yukawa": {
+   "all_of": [
+    "P7.L3.matter_W",
+    "P7.L4.higgs",
+    "SHARED.yukawa_so10"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.CONT.dynamics": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L6.gauge_kinetic": {
+   "all_of": [
+    "P7.L0.action",
+    "P7.CONT.dynamics"
+   ],
+   "any_of": [],
+   "continuum_required": [
+    "P7.CONT.dynamics"
+   ]
+  },
+  "P7.N1": {
+   "all_of": [
+    "P7.L3.matter_W",
+    "P7.L3.anomaly_free"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.N2": {
+   "all_of": [
+    "P7.L3.gauge_local"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.N3": {
+   "all_of": [
+    "P7.L5.families",
+    "P7.L3.matter_W"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.N4": {
+   "all_of": [
+    "P7.L4.one_doublet",
+    "P7.L4.ewsb"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.N5": {
+   "all_of": [
+    "P7.L6.yukawa"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.N6": {
+   "all_of": [
+    "P7.L6.gauge_kinetic"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.LEVEL_A": {
+   "all_of": [
+    "P7.N1",
+    "P7.N2",
+    "P7.N3",
+    "P7.N4",
+    "P7.CONT.dynamics",
+    "P7.L2.spatial",
+    "P7.L0.dynamics_import"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L0.carrier": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L1.transport": {
+   "all_of": [
+    "P8.L0.carrier"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L1.gauge_covariance": {
+   "all_of": [
+    "P8.L1.transport"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L0.action": {
+   "all_of": [
+    "P8.L0.carrier"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L2.selector_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L2.selector": {
+   "all_of": [
+    "P8.L0.action"
+   ],
+   "any_of": [
+    [
+     "P8.L2.selector_native"
+    ],
+    [
+     "X.X10.P8"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P8.L2.spatial_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L2.spatial": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P8.L2.spatial_native"
+    ],
+    [
+     "X.X12.P8"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P8.L3.matter_W": {
+   "all_of": [
+    "P8.L0.carrier",
+    "P8.L2.selector",
+    "P8.L1.transport",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L3.anomaly_free": {
+   "all_of": [
+    "P8.L3.matter_W",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L3.gauge_local": {
+   "all_of": [
+    "P8.L1.gauge_covariance",
+    "P8.L2.selector",
+    "SHARED.global_form"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L4.higgs": {
+   "all_of": [
+    "P8.L0.carrier",
+    "P8.L2.selector",
+    "SHARED.peirce0_higgs"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L4.one_doublet": {
+   "all_of": [
+    "P8.L4.higgs",
+    "SHARED.real_form_native",
+    "SHARED.doublet_triplet"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L4.ewsb": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L5.families": {
+   "all_of": [],
+   "any_of": [
+    [
+     "SHARED.families_native"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P8.L6.yukawa": {
+   "all_of": [
+    "P8.L3.matter_W",
+    "P8.L4.higgs",
+    "SHARED.yukawa_so10"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.CONT.dynamics": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L6.gauge_kinetic": {
+   "all_of": [
+    "P8.L0.action",
+    "P8.CONT.dynamics"
+   ],
+   "any_of": [],
+   "continuum_required": [
+    "P8.CONT.dynamics"
+   ]
+  },
+  "P8.N1": {
+   "all_of": [
+    "P8.L3.matter_W",
+    "P8.L3.anomaly_free"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.N2": {
+   "all_of": [
+    "P8.L3.gauge_local"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.N3": {
+   "all_of": [
+    "P8.L5.families",
+    "P8.L3.matter_W"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.N4": {
+   "all_of": [
+    "P8.L4.one_doublet",
+    "P8.L4.ewsb"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.N5": {
+   "all_of": [
+    "P8.L6.yukawa"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.N6": {
+   "all_of": [
+    "P8.L6.gauge_kinetic"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.LEVEL_A": {
+   "all_of": [
+    "P8.N1",
+    "P8.N2",
+    "P8.N3",
+    "P8.N4",
+    "P8.CONT.dynamics",
+    "P8.L2.spatial"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L0.carrier": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L1.transport": {
+   "all_of": [
+    "P9.L0.carrier"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L1.gauge_covariance": {
+   "all_of": [
+    "P9.L1.transport"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L0.action": {
+   "all_of": [
+    "P9.L0.carrier"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L2.selector_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L2.selector": {
+   "all_of": [
+    "P9.L0.action"
+   ],
+   "any_of": [
+    [
+     "P9.L2.selector_native"
+    ],
+    [
+     "X.X10.P9"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P9.L2.spatial_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L2.spatial": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P9.L2.spatial_native"
+    ],
+    [
+     "X.X12.P9"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P9.L3.matter_W": {
+   "all_of": [
+    "P9.L0.carrier",
+    "P9.L0.embedding",
+    "P9.L2.selector",
+    "P9.L1.transport",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L3.anomaly_free": {
+   "all_of": [
+    "P9.L3.matter_W",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L3.gauge_local": {
+   "all_of": [
+    "P9.L1.gauge_covariance",
+    "P9.L2.selector",
+    "SHARED.global_form"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L4.higgs": {
+   "all_of": [
+    "P9.L0.carrier",
+    "P9.L0.embedding",
+    "P9.L2.selector",
+    "SHARED.peirce0_higgs"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L4.one_doublet": {
+   "all_of": [
+    "P9.L4.higgs",
+    "SHARED.real_form_native",
+    "SHARED.doublet_triplet"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L4.ewsb": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L5.families": {
+   "all_of": [],
+   "any_of": [
+    [
+     "SHARED.families_native"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P9.L6.yukawa": {
+   "all_of": [
+    "P9.L3.matter_W",
+    "P9.L4.higgs",
+    "SHARED.yukawa_so10"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.CONT.dynamics": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L6.gauge_kinetic": {
+   "all_of": [
+    "P9.L0.action",
+    "P9.CONT.dynamics"
+   ],
+   "any_of": [],
+   "continuum_required": [
+    "P9.CONT.dynamics"
+   ]
+  },
+  "P9.N1": {
+   "all_of": [
+    "P9.L3.matter_W",
+    "P9.L3.anomaly_free"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.N2": {
+   "all_of": [
+    "P9.L3.gauge_local"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.N3": {
+   "all_of": [
+    "P9.L5.families",
+    "P9.L3.matter_W"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.N4": {
+   "all_of": [
+    "P9.L4.one_doublet",
+    "P9.L4.ewsb"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.N5": {
+   "all_of": [
+    "P9.L6.yukawa"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.N6": {
+   "all_of": [
+    "P9.L6.gauge_kinetic"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.LEVEL_A": {
+   "all_of": [
+    "P9.N1",
+    "P9.N2",
+    "P9.N3",
+    "P9.N4",
+    "P9.CONT.dynamics",
+    "P9.L2.spatial"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L1.kappa_reversal": {
+   "all_of": [
+    "P7.L0.carrier"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L1.refinement_transport": {
+   "all_of": [
+    "P7.L1.transport"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L2.async_rule": {
+   "all_of": [
+    "P7.L0.carrier"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P7.L0.dynamics_import": {
+   "all_of": [
+    "MAP.CDT_dynamics->P7"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L1.summed_operator": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L1.green_operator": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.MAP.cst_cdt": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P8.L1.sprinkling_stats": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L0.embedding_native": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L0.embedding": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P9.L0.embedding_native"
+    ],
+    [
+     "X.X13"
+    ]
+   ],
+   "continuum_required": []
+  },
+  "P9.L1.euler_lagrange": {
+   "all_of": [
+    "P9.L0.action"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L2.minimisers_small": {
+   "all_of": [
+    "P9.L0.action"
+   ],
+   "any_of": [],
+   "continuum_required": []
+  },
+  "P9.L2.minimisers_n6": {
+   "all_of": [],
+   "any_of": [],
+   "continuum_required": []
+  }
+ }
+}

@@ -1430,6 +1430,14 @@ CCDRFinitePath.extension-register-68	CCDRFinitePathAlgebra	CCDRFinitePath.extens
 CCDRFinitePath.cdt-exceptional-jordan-69	CCDRFinitePathAlgebra	CCDRFinitePath.cdt-exceptional-jordan-69	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.cst-exceptional-jordan-69	CCDRFinitePathAlgebra	CCDRFinitePath.cst-exceptional-jordan-69	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.cfs-exceptional-jordan-69	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-exceptional-jordan-69	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.coupling-dictionary-70	CCDRFinitePathAlgebra	CCDRFinitePath.coupling-dictionary-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.m2-decision-70	CCDRFinitePathAlgebra	CCDRFinitePath.m2-decision-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.entropy-window-70	CCDRFinitePathAlgebra	CCDRFinitePath.entropy-window-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.sector-parity-70	CCDRFinitePathAlgebra	CCDRFinitePath.sector-parity-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cdt-transport-70	CCDRFinitePathAlgebra	CCDRFinitePath.cdt-transport-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cdt-selector-70	CCDRFinitePathAlgebra	CCDRFinitePath.cdt-selector-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cst-transport-70	CCDRFinitePathAlgebra	CCDRFinitePath.cst-transport-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+CCDRFinitePath.cfs-action-70	CCDRFinitePathAlgebra	CCDRFinitePath.cfs-action-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-geometry	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-geometry	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-from-self-extent	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-from-self-extent	Vec(Q)	-	CCDRBoxFoldGeometry	SCALAR	PARTIAL	ITransferOperation
 CCDRFinitePath.box-fold-scores	CCDRFinitePathAlgebra	CCDRFinitePath.box-fold-scores	CCDRBoxFoldGeometry	-	Mat(Q)	SCALAR	TOTAL	ITransferOperation
@@ -3658,6 +3666,12 @@ ExceptionalJordanPair(Q(i)).ejp-f4-certificate	ExceptionalJordanPairAlgebra	Exce
 ExceptionalJordanPair(Q(i)).ejp-standard-model-chain	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-standard-model-chain	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 ExceptionalJordanPair(Q(i)).ejp-so10-spinor-certificate	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-so10-spinor-certificate	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 ExceptionalJordanPair(Q(i)).ejp-e6-discriminator	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-e6-discriminator	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-global-form-70	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-global-form-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-albert-higgs-70	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-albert-higgs-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-chirality-anomaly-70	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-chirality-anomaly-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-yukawa-70	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-yukawa-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-structure-group-70	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-structure-group-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
+ExceptionalJordanPair(Q(i)).ejp-tripotent-order-70	ExceptionalJordanPairAlgebra	ExceptionalJordanPair(Q(i)).ejp-tripotent-order-70	Vec(Q)	-	Mat(Q)	SCALAR	PARTIAL	ITransferOperation
 QuadraticSpace(Q).vector	QuadraticSpaceAlgebra	QuadraticSpace(Q).vector	Mat(Q)	Vec(Q)	QuadraticSpace(Q)	SCALAR	PARTIAL	IUnsafeOperation
 QuadraticSpace(Q).with-vector	QuadraticSpaceAlgebra	with-vector	QuadraticSpace(Q)	Vec(Q)	QuadraticSpace(Q)	SCALAR	PARTIAL	ICustomMemberOperation
 QuadraticSpace(Q).add	QuadraticSpaceAlgebra	add	QuadraticSpace(Q)	QuadraticSpace(Q)	QuadraticSpace(Q)	SCALAR	PARTIAL	IOperation

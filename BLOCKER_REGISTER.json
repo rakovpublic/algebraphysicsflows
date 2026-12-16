@@ -1,0 +1,47 @@
+{
+ "session": 70,
+ "blockers": [
+  {
+   "id": "B70-1",
+   "tasks": [
+    "T2980"
+   ],
+   "reason": "exact u*(6), u*(7): exact rational LDL on 174/969 states exceeded the 10-minute budget",
+   "next": "modular / interval Cholesky certificate"
+  },
+  {
+   "id": "B70-2",
+   "tasks": [
+    "T3001-T3023"
+   ],
+   "reason": "Block C not executed: S63 Q(sqrt5, sqrt13) spinor transport and product-triple stack not loaded within budget",
+   "next": "T3001"
+  },
+  {
+   "id": "B70-3",
+   "tasks": [
+    "T3027-T3039"
+   ],
+   "reason": "Block D not executed (priority)",
+   "next": "T3027"
+  },
+  {
+   "id": "B70-4",
+   "tasks": [
+    "T2966"
+   ],
+   "reason": "S66 lambda_1 run configuration not recorded in repository docs",
+   "next": "re-run S66 and S68 lambda_1 on one stored mesh"
+  },
+  {
+   "id": "B70-5",
+   "tasks": [
+    "T3073",
+    "T3093",
+    "T3108"
+   ],
+   "reason": "F4/S3-invariant actions cannot select a frame (structural)",
+   "next": "a non-invariant but path-native selector or a no-go for all native data"
+  }
+ ]
+}

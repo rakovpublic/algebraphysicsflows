@@ -1,0 +1,15 @@
+{
+ "session": 70,
+ "tasks": ["T3047", "T3050", "T3059", "T3060"],
+ "operation": "ExceptionalJordanPair(Q(i)).ejp-albert-higgs-70, ejp-yukawa-70",
+ "albert_27": {"A1 (Peirce-1/2 of E22)": {"dim": 16, "e6_traceless_charge": 1, "so10": "16 (half-spin)"},
+               "A0 (Peirce-0 of E22)": {"dim": 10, "e6_traceless_charge": -2, "so10": "10 (vector)"},
+               "A2 (Peirce-1 of E22)": {"dim": 1, "e6_traceless_charge": 4, "so10": "1"}},
+ "lifted_k_centre_ratio": "1 : 2/3 : 4/3 = (1/9) e6-u(1) + (8/9) phase; Im tr lift(Y) = 0",
+ "peirce0_under_gpp": [{"rep": "(1,2)", "6Y": -3}, {"rep": "(3,1)", "6Y": -2}, {"rep": "(3bar,1)", "6Y": 2}, {"rep": "(1,2)", "6Y": 3}],
+ "W_sectors_6Y": {"1": 6, "-4": 3, "2": 3, "-3": 2, "6": 1, "0": 1},
+ "kappa_commuting_dims": {"g''": [9, 12], "k": [36, 46]},
+ "hom_A0_A0": {"g''": 4, "so10+u1": 1},
+ "invariant_trilinears_WxWxA0": {"g''": 9, "so10": 1, "k": 0},
+ "verifier_checks": [9, 13, 14, 15]
+}

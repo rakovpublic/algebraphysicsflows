@@ -1,0 +1,60 @@
+{
+ "session": 70,
+ "date": "2026-12-16",
+ "branch": "ccdr-derivation-audit",
+ "input_head": "ad2461c8",
+ "parent": "df5d735f",
+ "grandparent": "1f01d25a",
+ "tracked_files_at_input": 15782,
+ "toolchain": {
+  "java": "Temurin 17.0.21",
+  "maven": "3.9.11",
+  "offline_repo": true,
+  "baseline_test_compile": "EXIT 0, 21.8 s"
+ },
+ "session68_counts": {
+  "tasks": 170,
+  "typed_graph": "203 nodes / 259 edges",
+  "gates": "0/36"
+ },
+ "session69_counts": {
+  "tasks": 170,
+  "records_normalised": 15
+ },
+ "pax_global_header": "tracked at input (9th recurrence); removed from index; .gitignore line kept",
+ "audit_findings": {
+  "C1": "M-2 dictionary missing -> T2976-T2979 (resolved: dictionary exact, F70-1)",
+  "C2": "u*(7) -> T2980 NUMERICAL",
+  "C3": "check 6b misnamed -> renamed (T2965)",
+  "C4": "selector degeneracy -> X10 UNDERDETERMINED",
+  "C5": "lambda_1 discrepancy -> T2966 OPEN",
+  "C6": "top-level NO_GO_SCOPED/UNDERDETERMINED in S69 records -> normalised (T2964)",
+  "C7": "typed graph six paths -> nine (T2967)",
+  "C8": "global form -> Z4 certified (T3043)",
+  "C9": "Z6 convention -> native (T3044)",
+  "C10": "Peirce-0 Higgs -> vector 10 (T3047)",
+  "C11": "paper Z2/Z4 inconsistency confirmed verbatim (T2973)"
+ },
+ "adoption_states": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL",
+  "X4": "ADOPTED",
+  "others": "NONE",
+  "decided_by": "author",
+  "date": "2026-12-15"
+ },
+ "new_extensions": [
+  "X10.P7",
+  "X10.P8",
+  "X10.P9",
+  "X11",
+  "X12.P7",
+  "X12.P8",
+  "X12.P9",
+  "X13"
+ ],
+ "timing": {
+  "test_budget_per_method_s": 600,
+  "focused_invocation": "5:30 min"
+ }
+}

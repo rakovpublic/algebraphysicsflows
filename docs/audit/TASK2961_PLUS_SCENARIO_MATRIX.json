@@ -1,0 +1,293 @@
+{
+ "session": 70,
+ "states": {
+  "author": {
+   "extensions": [
+    "X1a",
+    "X3",
+    "X4"
+   ],
+   "counts": {
+    "CONDITIONAL": 8,
+    "OPEN": 66,
+    "DERIVED": 67,
+    "UNDERDETERMINED": 16,
+    "BLOCKED": 128,
+    "NO_GO_SCOPED": 28,
+    "NUMERICAL": 9
+   },
+   "gates_derived": 0
+  },
+  "all_extensions": {
+   "counts": {
+    "CONDITIONAL": 93,
+    "DERIVED": 67,
+    "UNDERDETERMINED": 16,
+    "NO_GO_SCOPED": 28,
+    "OPEN": 47,
+    "BLOCKED": 62,
+    "NUMERICAL": 9
+   },
+   "gates_derived": 0,
+   "gates_conditional": 18
+  },
+  "none": {
+   "counts": {
+    "OPEN": 69,
+    "DERIVED": 67,
+    "UNDERDETERMINED": 16,
+    "BLOCKED": 133,
+    "NO_GO_SCOPED": 28,
+    "NUMERICAL": 9
+   }
+  }
+ },
+ "per_path_gates": {
+  "P1": {
+   "N1": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N2": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N3": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N4": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N5": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N6": [
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  },
+  "P2": {
+   "N1": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N2": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N3": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N4": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N5": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N6": [
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  },
+  "P3": {
+   "N1": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N2": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N3": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N4": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N5": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N6": [
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  },
+  "P4": {
+   "N1": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N2": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N3": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N4": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N5": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N6": [
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  },
+  "P5": {
+   "N1": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N2": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N3": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N4": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N5": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N6": [
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  },
+  "P6": {
+   "N1": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N2": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N3": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N4": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N5": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N6": [
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  },
+  "P7": {
+   "N1": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N2": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N3": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N4": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N5": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N6": [
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  },
+  "P8": {
+   "N1": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N2": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N3": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N4": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N5": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N6": [
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  },
+  "P9": {
+   "N1": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N2": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N3": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N4": [
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "N5": [
+    "BLOCKED",
+    "CONDITIONAL"
+   ],
+   "N6": [
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  }
+ },
+ "block_B_scenario_invariance": {
+  "robust_across_X2": [
+   "coupling dictionary",
+   "positivity/convergence independence",
+   "sector parity no-go",
+   "Delta inertia no-go",
+   "entropy window"
+  ],
+  "depends_on_X2_representative": [
+   "trajectory values q_m, u*(m)"
+  ]
+ }
+}
