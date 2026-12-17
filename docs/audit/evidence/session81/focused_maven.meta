@@ -1,0 +1,6 @@
+command: mvn -o -f groupimp/pom.xml surefire:test -Dtest=Session81CriticalDerivationTest,Session80CriticalDerivationTest,Session79CriticalDerivationTest,Session78CriticalDerivationTest,Session77CriticalDerivationTest,Session76CriticalDerivationTest,Session75CriticalDerivationTest,Session74CriticalDerivationTest,Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest
+start: 2026-12-17T19:47:05Z
+exit: 0
+elapsed_s: 265.2
+result: [INFO] Tests run: 84, Failures: 0, Errors: 0, Skipped: 0
+note: single official focused invocation on the classes of the official clean compile (no edits in between); budget 12 min

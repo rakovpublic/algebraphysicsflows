@@ -1,0 +1,65 @@
+{
+ "session": 81,
+ "compile_official": {
+  "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+  "start": "2026-12-17T19:45:54Z",
+  "exit": "0",
+  "elapsed_s": "23.5",
+  "jdk": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "note": "single official clean offline compile of the S81-RESULTS tree (7f36a1d9)",
+  "log": "docs/audit/evidence/session81/compile_official.log.txt"
+ },
+ "focused_maven": {
+  "command": "mvn -o -f groupimp/pom.xml surefire:test -Dtest=Session81CriticalDerivationTest,Session80CriticalDerivationTest,Session79CriticalDerivationTest,Session78CriticalDerivationTest,Session77CriticalDerivationTest,Session76CriticalDerivationTest,Session75CriticalDerivationTest,Session74CriticalDerivationTest,Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest",
+  "start": "2026-12-17T19:47:05Z",
+  "exit": "0",
+  "elapsed_s": "265.2",
+  "result": "[INFO] Tests run: 84, Failures: 0, Errors: 0, Skipped: 0",
+  "note": "single official focused invocation on the classes of the official clean compile (no edits in between); budget 12 min",
+  "log": "docs/audit/evidence/session81/focused_maven.log.txt"
+ },
+ "independent_python": {
+  "tool": "tools/session81/check_independent81.py",
+  "result": "PASS 12/12 (1.4 s)"
+ },
+ "verifier": {
+  "command": "python3 tools/session81/verify_session81.py --bundle session81.bundle",
+  "result": "PASS 18/18"
+ },
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "catalogue": {
+  "operations": 4310,
+  "new_operations": [
+   "CCDRFinitePath.annihilator-81",
+   "CCDRFinitePath.ca-a3-81",
+   "CCDRFinitePath.ca-sigma-81",
+   "CCDRFinitePath.clifford-fold-81",
+   "CCDRFinitePath.dstrat-remainder-81",
+   "CCDRFinitePath.family-index-81",
+   "CCDRFinitePath.family-screens-81",
+   "CCDRFinitePath.finite-index-81",
+   "CCDRFinitePath.gate-antichain-81",
+   "CCDRFinitePath.lattice-index-81",
+   "CCDRFinitePath.native-map-81",
+   "CCDRFinitePath.premise-classes-81",
+   "CCDRFinitePath.sedenion-s3-81",
+   "CCDRFinitePath.struct-gate-81",
+   "CCDRFinitePath.typed-graph-81"
+  ]
+ },
+ "n_gates": {
+  "author": [
+   0,
+   0,
+   54
+  ],
+  "all_extensions": [
+   0,
+   18,
+   36
+  ],
+  "same_as_v15": true
+ }
+}

@@ -1,0 +1,16 @@
+**Push session81.bundle history, not a squashed tree.**
+
+# Session 81 handoff
+
+**Session 81 CURRENT (T4831–T5000) — input `012be2a9` + Session 80 tip `49e9db4e`, structural mode, gate v16 (2026-12-17):** **SM NOT_DERIVED; D-AX and D1 NOT reached; D-AX-1F / D1-1F CONDITIONAL on A3; 0/54 N-gates.** Selection: pair theorem (dims 5 / 3 / 1) and CA-A3 proved; CA-Σ M3 falsified; Clifford-fold realisations exist but are not unique; no native fold→A0 map (NO_GO_SCOPED); descent blocked; X-CLIFFOLD + DESCENT ≡ A3 (R1), A3 stays TARGET_SHAPED. D-STRAT: remainder reduced to Stab([p])-orbits on Gr(k, Λ²C⁵); k ∈ {0, 1, 9, 10} and generic strata closed, special loci 2 ≤ k ≤ 8 BLOCKED; Σ_SM still 6 types. Families: finite graded index fixed by input; T² / scalar flux / lattice attain every integer (MECHANISM_INSERTED); CP¹, Gr(3,5), OG(5,10) MECHANISM_FAILS; Gresnigt Cl(10)-S₃ reproduced only with Q₁ → −Q₁, sectors W ⊕ W*, MECHANISM_INSERTED; triality / E8 / Jordan NO_GO_SCOPED. P7 STRUCT81 GATE: author BLOCKED, all extensions CONDITIONAL, NTS UNDERDETERMINED, NTS + A3 BLOCKED. +15 operations (4310).
+
+**Verification:** compile clean offline, exit 0, 23.5 s; focused Maven PASS 84/84 (failures 0, errors 0, skipped 0), exit 0, 265.2 s; independent Python PASS 12/12 (1.4 s); verify_session81 PASS 18/18. Full suite NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+- Next task pointer: **T5001**. Next: T5001 — a registered native map from fold data to A0 (or its exact absence on a larger catalogue), enumeration of the special D-STRAT loci 2 ≤ k ≤ 8, and a native compact X_F with transport; no physical gate without a dynamics phase.
+- Commits: S81-PREREG `d7696a03` (two-parent merge of public `012be2a9` and the verified Session 80 tip `49e9db4e`; prompt, AUTHOR_DECISIONS_S81.json, PR-CA-1, PR-CLF-1, PR-DESC-1, PR-NATSRC-2, PR-FAMGEN-1, PR-IDX-1, PR-NUM-1, PR-GATE-16, PR-DSTRAT-2, ledger, tree reconciliation, hygiene; no code); S81-RESULTS and S81-VERIFY on top (see `git log`).
+- Primary delivery: `session81.bundle` with refs `session81`, `session80` (49e9db4e), `session79` (bb9e8c57). Import: `git fetch session81.bundle session81:session81 && git checkout ccdr-derivation-audit && git merge --ff-only session81 && git push origin ccdr-derivation-audit`. The public HEAD 012be2a9 is a squashed upload whose tree equals 49e9db4e up to hygiene; the merge keeps both histories.
+- Fallbacks: small source ZIP and tar.xz (git archive of the final tree, evidence bulk excluded from the ZIP), patch.txt from `012be2a9`; after upload run `python3 tools/session81/upload_manifest.py check docs/audit/UPLOAD_MANIFEST.json .` (`docs/audit/UPLOAD_CHECKLIST.md`).
+- Adoption states unchanged; new EXT nodes (adoption NONE): CLIFFOLD.P7, D0_EQ_M.P7, DESCENT.P7, EXT_SEDS3.P7, EXT_TRIALITY.P7, FOLDNORMAL.P7, INT_CP1.P7, INT_FLUX_SELECT.P7, INT_GR35.P7, INT_OG510.P7, INT_T2FLUX.P7, SCALAR_U1_FLUX.P7.
+- Full suite: NOT_RUN_RESOURCE_LIMIT (`mvn -o -f groupimp/pom.xml test` not run). CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+- Verifier: `python3 tools/session81/verify_session81.py --bundle session81.bundle`.
+- Upload hygiene: `cp tools/hooks/pre-commit .git/hooks/ && chmod +x .git/hooks/pre-commit`; never re-add `pax_global_header`; keep executable modes (68 restored in S81-PREREG).

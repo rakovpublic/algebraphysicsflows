@@ -1,0 +1,209 @@
+{
+ "tool": "tools/session81/verify_session81.py",
+ "tree": "STAGED",
+ "bundle": null,
+ "zip": null,
+ "passed": 18,
+ "total": 18,
+ "seconds": 1.9,
+ "checks": [
+  {
+   "check": "0 hygiene: pax_global_header absent (tree 5292f28d, worktree, manifest), .gitattributes tracked, Session 81 tools + hook 100755; upload manifest (16516 files) == tree",
+   "pass": true,
+   "detail": {
+    "pax": [],
+    "not_executable": [],
+    "manifest_diff": []
+   }
+  },
+  {
+   "check": "1 ancestry: 012be2a9 <- d7696a03 (S81-PREREG, parents 012be2a9 + 49e9db4e, strict ancestor of HEAD); Session 80 / 79 tips reachable",
+   "pass": true,
+   "detail": {
+    "parents": [
+     "d7696a031ac23aa21f72c9003611c6884c7d9cfc",
+     "012be2a917ee64e3b4e46c883e75265ee296f78a",
+     "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36"
+    ],
+    "reachable": {
+     "49e9db4e ancestor of HEAD": true,
+     "bb9e8c57 ancestor of HEAD": true,
+     "f34352b9 ancestor of HEAD": true
+    },
+    "bundle": null
+   }
+  },
+  {
+   "check": "2 pre-registration: 21 ledger hashes match; frozen files unchanged since d7696a03; nine PR files + prompt + AD file in the prereg commit; no code in it; 15 registered operations all preregistered; deviations disclosed: ['CCDRFinitePath.pair-intersection-81']",
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "changed": [],
+    "missing": [],
+    "code_in_prereg": [],
+    "unpreregistered_ops": [],
+    "not_registered": [
+     "CCDRFinitePath.pair-intersection-81"
+    ]
+   }
+  },
+  {
+   "check": "3 report-named files: 55 required present, nine PATH_STATUS Session 81 blocks, status docs current, next T5001, handoff bold first line, report sections 1-12 in prompt order",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "path_status": [],
+    "not_current": [],
+    "next": "T5001",
+    "handoff_line": true,
+    "sections": [
+     "1. Input, provenance, tree diff and hygiene",
+     "2. AD-28\u2026AD-33 dispositions",
+     "3. Preregistration, ancestry and comparator isolation",
+     "4. Selection",
+     "5. D-STRAT closure",
+     "6. Families",
+     "7. Class table v81 and ratification packet",
+     "8. STRUCT81 and terminal objectives",
+     "9. P1 / P8 / P9",
+     "10. Totals",
+     "11. Verification",
+     "12. Limitations, exact blockers, decisions, next"
+    ]
+   }
+  },
+  {
+   "check": "4 title fidelity: 170 prompt tasks, 170 records, ids T4831-T5000 exactly once, 0 title mismatches",
+   "pass": true,
+   "detail": {
+    "mismatch": []
+   }
+  },
+  {
+   "check": "5 verdict enum / NO_GO sub-labels / CONDITIONAL_ON / tags; 9 mechanism verdicts in the prompt vocabulary; every result carries a prompt label; no SM-derived / native-A3 claim; placeholders filled",
+   "pass": true,
+   "detail": {
+    "errors": []
+   }
+  },
+  {
+   "check": "6 evidence references: every file and registered *-81 operation cited by a record resolves",
+   "pass": true,
+   "detail": {
+    "missing": []
+   }
+  },
+  {
+   "check": "7 comparator isolation: only Session71StructGate.java names the comparator; no SM charge / Table 2 label / family numeral in the 11 Session 81 main sources (Gresnigt Table 2 lives only in check_independent81.py)",
+   "pass": true,
+   "detail": {
+    "readers": [
+     "groupimp/src/main/java/mathematics/topology/Session71StructGate.java"
+    ],
+    "hardcoded": []
+   }
+  },
+  {
+   "check": "8 adoption immutability: changed none, 12 new EXT nodes all NONE, none removed",
+   "pass": true,
+   "detail": {
+    "changed": {},
+    "new": [
+     "X.CLIFFOLD.P7",
+     "X.D0_EQ_M.P7",
+     "X.DESCENT.P7",
+     "X.EXT_SEDS3.P7",
+     "X.EXT_TRIALITY.P7",
+     "X.FOLDNORMAL.P7",
+     "X.INT_CP1.P7",
+     "X.INT_FLUX_SELECT.P7",
+     "X.INT_GR35.P7",
+     "X.INT_OG510.P7",
+     "X.INT_T2FLUX.P7",
+     "X.SCALAR_U1_FLUX.P7"
+    ],
+    "removed": []
+   }
+  },
+  {
+   "check": "9 typed graph v16 (1364 nodes / 3014 edges / 0 violations, regression [0, 0, 0, 0, 0, 0, 1, 0]): own re-propagation reproduces every node status (author / all / none), all seven STRUCT81 columns incl. the S6 split and every antichain on P1 / P7 / P8 / P9; P7 author BLOCKED, all CONDITIONAL, NTS UNDERDETERMINED; STRUCT81 == STRUCT80; DSTRAT81 DERIVED / FULL BLOCKED",
+   "pass": true,
+   "detail": {
+    "status_diffs": [],
+    "column_mismatch": [],
+    "struct81_vs_80": []
+   }
+  },
+  {
+   "check": "10 mutation tests (8): every injected defect is detected: M1_paraphrased_title, M2_adoption_tampering, M3_cliffold_misclassified_GENERIC, M4_integer_sources_admitted_to_NTS, M5_provisional_read_as_adopted, M6_fake_antichain_completeness, M7_external_S3_alone_wired_to_completeW_detected, M8_mechanism_verdict_outside_vocabulary",
+   "pass": true,
+   "detail": {
+    "M1_paraphrased_title": true,
+    "M2_adoption_tampering": true,
+    "M3_cliffold_misclassified_GENERIC": true,
+    "M4_integer_sources_admitted_to_NTS": true,
+    "M5_provisional_read_as_adopted": true,
+    "M6_fake_antichain_completeness": true,
+    "M7_external_S3_alone_wired_to_completeW_detected": true,
+    "M8_mechanism_verdict_outside_vocabulary": true
+   }
+  },
+  {
+   "check": "11 certificates: compile exit 0; focused [INFO] Tests run: 84, Failures: 0, Errors: 0, Skipped: 0 in 265.2 s; independent Python 12/12; 15 operations registered in catalogue + coverage with typed flows, all exercised by Session81CriticalDerivationTest",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "no_flow": [],
+    "untested": []
+   }
+  },
+  {
+   "check": "12 structural mode + N-gates: no dynamics operation; 54 physical N-gates, 0 derived, statuses identical to v15, no Session 81 node in any N-gate cone",
+   "pass": true,
+   "detail": {
+    "ops": [],
+    "changed_gates": [],
+    "session81_in_gate_cone": []
+   }
+  },
+  {
+   "check": "13 historical files: 19 paths modified since S81-PREREG, all on the allowed list (status docs, PATH_STATUS, registration files); 7 Session 79 / 80 files byte-identical (PR-TS-1, PR-FAM-79, S79 / S80 class tables, v15 graph, S80 records, S80 stratification)",
+   "pass": true,
+   "detail": {
+    "not_allowed": [],
+    "historical_changed": []
+   }
+  },
+  {
+   "check": "14 premises: class table == graph classes for every EXT, PR-TS-1 rule reproduces every class, 12 Session 81 premises TARGET_SHAPED with adoption NONE, SP_3 / SP_9 / X_TENSOR_SECT provisional (AD-28), A3 / MULT_F_3 / F_ALIGN TARGET_SHAPED",
+   "pass": true,
+   "detail": {
+    "problems": []
+   }
+  },
+  {
+   "check": "15 schema validation: stratification v2 (0 errors) and typed-graph v16 (0 errors) validate; mutated stratification rejected; Sigma_SM multiple (6), 5 special k-values BLOCKED, full D-STRAT BLOCKED",
+   "pass": true,
+   "detail": {
+    "strat": [],
+    "graph": []
+   }
+  },
+  {
+   "check": "16 no time-crystal / oscillating-crystallisation node, operation or claim (sources 12, Session 81 graph nodes, records; T4959 records the absence)",
+   "pass": true,
+   "detail": {
+    "sources": [],
+    "graph": [],
+    "records": []
+   }
+  },
+  {
+   "check": "17 archive: no --zip given (archives are built from the final commit after this run and checked with upload_manifest.py check)",
+   "pass": true,
+   "detail": {
+    "zip": null
+   }
+  }
+ ]
+}

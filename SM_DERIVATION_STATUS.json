@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION80_T4661_PLUS_ON_f34352b9_STRUCTURAL_STRATIFICATION",
-  "current_path": "P7 D-STRAT, Sigma_SM, selection irreducibility, sector-wise family schema, mass bilinears, projector theory",
-  "current_task_id": "T4661-T4830 (Session 80 complete)",
-  "current_task_status": "SM NOT_DERIVED; D-AX / D1 not reached; D-AX-1F / D1-1F CONDITIONAL on A3 (TARGET_SHAPED); Sigma_SM multiple; 0/54 N-gates",
-  "last_completed_action_id": "Session80 (T4661-T4830); no physical promotion",
-  "last_source_change": "+11 operations (4295); Session80 Strata/Selection/Family/Collapse/Export/Premises/TypedGraph/StructGate",
-  "last_successful_test": "PASS 73/73 (failures 0, errors 0, skipped 0), exit 0, 241.3 s",
+  "current_phase": "SESSION81_T4831_PLUS_ON_012be2a9_ANNIHILATOR_DSTRAT_FAMGEN",
+  "current_path": "P7 annihilator selection, Clifford-fold bridge, D-STRAT closure, family generation (index, Cl(10)-S3)",
+  "current_task_id": "T4831-T5000 (Session 81 complete)",
+  "current_task_status": "SM NOT_DERIVED; D-AX / D1 not reached; D-AX-1F / D1-1F CONDITIONAL on A3 (TARGET_SHAPED); family integer an input; 0/54 N-gates",
+  "last_completed_action_id": "Session81 (T4831-T5000); no physical promotion",
+  "last_source_change": "+15 operations (4310); Session81 Annihilator/Fold/Strata/Index/Sedenion/Screens/Export/Premises/TypedGraph/StructGate",
+  "last_successful_test": "PASS 84/84 (failures 0, errors 0, skipped 0), exit 0, 265.2 s",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T4831",
-  "current_input_head": "f34352b94e32866890e57d7ec3b4e760120d3632",
+  "next_task_id": "T5001",
+  "current_input_head": "012be2a917ee64e3b4e46c883e75265ee296f78a",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "SESSION67_PART3_HANDOFF.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -1976,5 +1976,121 @@
     "d_ax_1f": "CONDITIONAL_ON_A3",
     "d_strat": "SCOPED (pure + torus-stable + generic moduli); special remainder OPEN",
     "sigma_sm": "SM-b (multiple)"
+  },
+  "session81": {
+    "struct81": {
+      "P1": {
+        "author": "BLOCKED",
+        "all_extensions": "CONDITIONAL",
+        "non_target_shaped": "UNDERDETERMINED",
+        "no_extension": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "dstrat": "DERIVED",
+        "nts_plus_cliffold": "BLOCKED"
+      },
+      "P7": {
+        "author": "BLOCKED",
+        "all_extensions": "CONDITIONAL",
+        "non_target_shaped": "UNDERDETERMINED",
+        "no_extension": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "dstrat": "DERIVED",
+        "nts_plus_cliffold": "BLOCKED"
+      },
+      "P8": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED",
+        "non_target_shaped": "BLOCKED",
+        "no_extension": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "dstrat": "DERIVED",
+        "nts_plus_cliffold": "BLOCKED"
+      },
+      "P9": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED",
+        "non_target_shaped": "BLOCKED",
+        "no_extension": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "dstrat": "DERIVED",
+        "nts_plus_cliffold": "BLOCKED"
+      }
+    },
+    "s6_split_P7": {
+      "S6_count": {
+        "author": "BLOCKED",
+        "all_extensions": "CONDITIONAL",
+        "non_target_shaped": "UNDERDETERMINED",
+        "no_extension": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "dstrat": "DERIVED",
+        "nts_plus_cliffold": "BLOCKED"
+      },
+      "S6_completeW": {
+        "author": "BLOCKED",
+        "all_extensions": "CONDITIONAL",
+        "non_target_shaped": "UNDERDETERMINED",
+        "no_extension": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "dstrat": "DERIVED",
+        "nts_plus_cliffold": "BLOCKED"
+      },
+      "S6_align": {
+        "author": "BLOCKED",
+        "all_extensions": "CONDITIONAL",
+        "non_target_shaped": "UNDERDETERMINED",
+        "no_extension": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "dstrat": "DERIVED",
+        "nts_plus_cliffold": "BLOCKED"
+      }
+    },
+    "n_gates_author": [
+      0,
+      0,
+      54
+    ],
+    "n_gates_all_extensions": [
+      0,
+      18,
+      36
+    ],
+    "n_gates_same_as_v15": true,
+    "verification": {
+      "compile": "clean offline, exit 0, 23.5 s",
+      "focused": "PASS 84/84 (failures 0, errors 0, skipped 0), exit 0, 265.2 s",
+      "verify": "PASS 18/18",
+      "independent_python": "PASS 12/12 (1.4 s)"
+    },
+    "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+    "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+    "verdict_counts": {
+      "PROVEN_AND_IMPLEMENTED": 83,
+      "PROVEN_COMPUTER_ASSISTED": 39,
+      "FALSIFIED": 3,
+      "NO_GO": 11,
+      "BLOCKED_WITH_EXACT_REASON": 14,
+      "PARTIALLY_PROVEN": 19,
+      "CONDITIONAL": 1
+    },
+    "path_counts": {
+      "CROSS_PATH": 40,
+      "P7": 127,
+      "P1": 1,
+      "P8": 1,
+      "P9": 1
+    },
+    "mechanism_counts": {
+      "MECHANISM_INSERTED": 3,
+      "MECHANISM_FAILS": 6
+    },
+    "preregistration_commit": "d7696a031ac23aa21f72c9003611c6884c7d9cfc",
+    "mode": "STRUCTURAL (AD-13)",
+    "d_ax": "NOT_REACHED",
+    "d_ax_1f": "CONDITIONAL_ON_A3",
+    "d_strat": "SCOPED DERIVED; special loci 2<=k<=8 BLOCKED",
+    "sigma_sm": "SM-b (multiple, 6)",
+    "selection": "UNDERDETERMINED natively; X-CLIFFOLD + DESCENT = R1 relabelling of A3",
+    "families": "integer always inserted (flux / MULT_F_3 / EXT_SEDS3)"
   }
 }

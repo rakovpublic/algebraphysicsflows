@@ -1,0 +1,438 @@
+{
+ "session": 81,
+ "protocol": "single pre-registration commit S81-PREREG, strict ancestor of S81-RESULTS and S81-VERIFY",
+ "base": "012be2a917ee64e3b4e46c883e75265ee296f78a",
+ "session80_tip_merged": "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36",
+ "results": "none (pre-registration only)",
+ "immutable": true,
+ "path_notes": {
+  "PR-TS-1": "actual path docs/audit/evidence/session79/preregistration/PR-TS-1.md (no root-level docs/audit/PR-TS-1.md exists); contains G1-G6; blob fd145ecf... = verified Session 79 blob",
+  "PR-SELP-1/PR-NATSRC-1": "root-level docs/audit/ paths verified"
+ },
+ "entries": [
+  {
+   "id": "PR-CA-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session81/preregistration/PR-CA-1.md",
+   "sha256": "4eca7f621c28cc79b888ec8b8dcf020808685c6a89c6d4864a126d02b58fc935",
+   "git_blob": "fc90c9db90a9f48059adf531430daef752f9b3ba",
+   "operations": [
+    "CCDRFinitePath.annihilator-81",
+    "CCDRFinitePath.pair-intersection-81",
+    "CCDRFinitePath.ca-a3-81",
+    "CCDRFinitePath.ca-sigma-81"
+   ],
+   "tasks": [
+    "T4846",
+    "T4847",
+    "T4848",
+    "T4849",
+    "T4850",
+    "T4851",
+    "T4868",
+    "T4870",
+    "T4871",
+    "T4872",
+    "T4873",
+    "T4874",
+    "T4875",
+    "T4878"
+   ],
+   "registered_utc": "2026-12-17T18:31:06Z",
+   "disclosure": "Session 69-80 objects/results and the revised Session 81 prompt known; scratch exploration (not committed) of a Fock-space Cl(10) model and of the published Gresnigt construction preceded this registration; no Session 81 repository operation existed or was run"
+  },
+  {
+   "id": "PR-CLF-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session81/preregistration/PR-CLF-1.md",
+   "sha256": "bb76eba60c8019d426d3a62107f5272d536823c328db67ed1040701dc09dcd86",
+   "git_blob": "1b8ed5b4645c87bea2e2efe01f865597e1f02dd7",
+   "operations": [
+    "CCDRFinitePath.clifford-fold-81",
+    "CCDRFinitePath.native-map-81"
+   ],
+   "tasks": [
+    "T4852",
+    "T4853",
+    "T4854",
+    "T4856",
+    "T4860",
+    "T4863",
+    "T4865",
+    "T4866",
+    "T4867",
+    "T4956",
+    "T4958"
+   ],
+   "registered_utc": "2026-12-17T18:31:06Z",
+   "disclosure": "Session 69-80 objects/results and the revised Session 81 prompt known; scratch exploration (not committed) of a Fock-space Cl(10) model and of the published Gresnigt construction preceded this registration; no Session 81 repository operation existed or was run"
+  },
+  {
+   "id": "PR-DESC-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session81/preregistration/PR-DESC-1.md",
+   "sha256": "6daf4cb075383a5a257ac7d56c9c987dbe1be28bb02fccd1e3e445c23fea6808",
+   "git_blob": "4418764a95669dcf0018b83aa34d2568b85c1ecc",
+   "operations": [
+    "CCDRFinitePath.ca-a3-81",
+    "CCDRFinitePath.native-map-81",
+    "CCDRFinitePath.premise-classes-81"
+   ],
+   "tasks": [
+    "T4855",
+    "T4857",
+    "T4858",
+    "T4859",
+    "T4861",
+    "T4862",
+    "T4864",
+    "T4880"
+   ],
+   "registered_utc": "2026-12-17T18:31:06Z",
+   "disclosure": "Session 69-80 objects/results and the revised Session 81 prompt known; scratch exploration (not committed) of a Fock-space Cl(10) model and of the published Gresnigt construction preceded this registration; no Session 81 repository operation existed or was run"
+  },
+  {
+   "id": "PR-DSTRAT-2",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session81/preregistration/PR-DSTRAT-2.md",
+   "sha256": "db87272f3c3084cf5366da6b6bc5f0658f45d4b723c46fe03ab9b9fabc8e6e74",
+   "git_blob": "6722d90ca302f13a20729d56d4a3c98f0cf94201",
+   "operations": [
+    "CCDRFinitePath.dstrat-remainder-81"
+   ],
+   "tasks": [
+    "T4876",
+    "T4877",
+    "T4879",
+    "T4881",
+    "T4882",
+    "T4883",
+    "T4884",
+    "T4886",
+    "T4890"
+   ],
+   "registered_utc": "2026-12-17T18:31:06Z",
+   "disclosure": "Session 69-80 objects/results and the revised Session 81 prompt known; scratch exploration (not committed) of a Fock-space Cl(10) model and of the published Gresnigt construction preceded this registration; no Session 81 repository operation existed or was run"
+  },
+  {
+   "id": "PR-FAMGEN-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session81/preregistration/PR-FAMGEN-1.md",
+   "sha256": "734e8cfcc1ef754d15761584fc7043ea9470b8e2bcff38f7d666b57bf09ed085",
+   "git_blob": "2482e466f69d8815a31f639d06243b5daaee7cf5",
+   "operations": [
+    "CCDRFinitePath.family-index-81",
+    "CCDRFinitePath.lattice-index-81",
+    "CCDRFinitePath.finite-index-81",
+    "CCDRFinitePath.sedenion-s3-81",
+    "CCDRFinitePath.family-screens-81"
+   ],
+   "tasks": [
+    "T4897",
+    "T4898",
+    "T4899",
+    "T4900",
+    "T4906",
+    "T4907",
+    "T4908",
+    "T4909",
+    "T4910",
+    "T4911",
+    "T4912",
+    "T4913",
+    "T4914",
+    "T4915",
+    "T4916",
+    "T4917",
+    "T4918",
+    "T4931",
+    "T4932",
+    "T4933",
+    "T4934",
+    "T4935",
+    "T4936",
+    "T4937",
+    "T4938",
+    "T4939",
+    "T4940",
+    "T4941",
+    "T4942"
+   ],
+   "registered_utc": "2026-12-17T18:31:06Z",
+   "disclosure": "Session 69-80 objects/results and the revised Session 81 prompt known; scratch exploration (not committed) of a Fock-space Cl(10) model and of the published Gresnigt construction preceded this registration; no Session 81 repository operation existed or was run"
+  },
+  {
+   "id": "PR-GATE-16",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session81/preregistration/PR-GATE-16.md",
+   "sha256": "1257e33d60845ef816b4a2968fa79de7dfffee7093b5bd9effcc5ff8c8f525e7",
+   "git_blob": "8708354141e69d7968a97afec2f62bca088345f6",
+   "operations": [
+    "CCDRFinitePath.typed-graph-81",
+    "CCDRFinitePath.struct-gate-81",
+    "CCDRFinitePath.gate-antichain-81",
+    "CCDRFinitePath.premise-classes-81"
+   ],
+   "tasks": [
+    "T4842",
+    "T4843",
+    "T4869",
+    "T4885",
+    "T4921",
+    "T4944",
+    "T4960",
+    "T4966",
+    "T4967",
+    "T4968",
+    "T4969",
+    "T4970",
+    "T4971",
+    "T4972",
+    "T4973",
+    "T4974",
+    "T4976",
+    "T4982",
+    "T4984"
+   ],
+   "registered_utc": "2026-12-17T18:31:06Z",
+   "disclosure": "Session 69-80 objects/results and the revised Session 81 prompt known; scratch exploration (not committed) of a Fock-space Cl(10) model and of the published Gresnigt construction preceded this registration; no Session 81 repository operation existed or was run"
+  },
+  {
+   "id": "PR-IDX-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session81/preregistration/PR-IDX-1.md",
+   "sha256": "3003c3596370522d49e2e6b71ad7556d7329491e5dd9df082e17578fd29e022c",
+   "git_blob": "507c9ce5ec6f3136332dddeb0398ef5cde9fe7f7",
+   "operations": [
+    "CCDRFinitePath.finite-index-81",
+    "CCDRFinitePath.lattice-index-81",
+    "CCDRFinitePath.family-index-81"
+   ],
+   "tasks": [
+    "T4896",
+    "T4901",
+    "T4902",
+    "T4903",
+    "T4904",
+    "T4905",
+    "T4919",
+    "T4920",
+    "T4927"
+   ],
+   "registered_utc": "2026-12-17T18:31:06Z",
+   "disclosure": "Session 69-80 objects/results and the revised Session 81 prompt known; scratch exploration (not committed) of a Fock-space Cl(10) model and of the published Gresnigt construction preceded this registration; no Session 81 repository operation existed or was run"
+  },
+  {
+   "id": "PR-NATSRC-2",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session81/preregistration/PR-NATSRC-2.md",
+   "sha256": "d9e9ed7c84d0540169acee4203718331abccf99f213adc059152c3240ee27cf2",
+   "git_blob": "8aa1413a15b283857134f53d6221a80db42586e4",
+   "operations": [
+    "CCDRFinitePath.native-map-81"
+   ],
+   "tasks": [
+    "T4854",
+    "T4858",
+    "T4953",
+    "T4957"
+   ],
+   "registered_utc": "2026-12-17T18:31:06Z",
+   "disclosure": "Session 69-80 objects/results and the revised Session 81 prompt known; scratch exploration (not committed) of a Fock-space Cl(10) model and of the published Gresnigt construction preceded this registration; no Session 81 repository operation existed or was run"
+  },
+  {
+   "id": "PR-NUM-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session81/preregistration/PR-NUM-1.md",
+   "sha256": "505d92f92f7af9fd787629b62234752919ece54b87873d7d22a63602e3e8846d",
+   "git_blob": "306cff0f98d8e2652427b96334d468af23d5f05f",
+   "operations": [
+    "CCDRFinitePath.family-index-81",
+    "CCDRFinitePath.premise-classes-81"
+   ],
+   "tasks": [
+    "T4906",
+    "T4924",
+    "T4925",
+    "T4947"
+   ],
+   "registered_utc": "2026-12-17T18:31:06Z",
+   "disclosure": "Session 69-80 objects/results and the revised Session 81 prompt known; scratch exploration (not committed) of a Fock-space Cl(10) model and of the published Gresnigt construction preceded this registration; no Session 81 repository operation existed or was run"
+  },
+  {
+   "id": "AUTHOR_DECISIONS_S81",
+   "kind": "administrative",
+   "file": "docs/audit/AUTHOR_DECISIONS_S81.json",
+   "sha256": "057ad2e5453c6f947c1f9545a800830cd1e3087a481624e629128b8cdd32845b",
+   "git_blob": "b71ed577c2b76120ed55fdb7c3405274c5b4d46c",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "PROMPT_S81",
+   "kind": "administrative",
+   "file": "docs/prompts/SESSION81_PROMPT_T4831-T5000.md",
+   "sha256": "caa1412f54077b7ae2cf647d1f0bdd3eda081c7227a9692533629526bdb53a60",
+   "git_blob": "903315fc8533be4a8ca5f385abfef7439f52cfc8",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "TREE_RECONCILIATION_S80",
+   "kind": "administrative",
+   "file": "docs/audit/evidence/session81/TREE_RECONCILIATION_S80.md",
+   "sha256": "d2426d93d9c6cdc2d038dd815e474ec8a99e6932931f5547e5b8f4c5f0cf32d5",
+   "git_blob": "5648ec24dc71ff2d59824b8cc4295cc04480e502",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "PR-TS-1",
+   "kind": "historical_immutable",
+   "file": "docs/audit/evidence/session79/preregistration/PR-TS-1.md",
+   "sha256": "7a22bffdaf8fbfe28073961fb6792ca648a8ccc22fa73da3ea502b759d090ade",
+   "git_blob": "fd145ecfaf89f7f27356ecfc7bf14aa2e6ef0181",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "PR-SELP-1",
+   "kind": "historical_immutable",
+   "file": "docs/audit/PR-SELP-1.md",
+   "sha256": "6b9b33ff39498738d6d7dce217012d1c30407da25b6e56b89d6e45daf505fd02",
+   "git_blob": "dfae7a79ea8f2d0767aaa7666d9281b67410786f",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "PR-NATSRC-1",
+   "kind": "historical_immutable",
+   "file": "docs/audit/PR-NATSRC-1.md",
+   "sha256": "f66fd7ed9d8b24bd22e6af45f070beb5f44f9b4c20f03aa9b9c43b72637205b8",
+   "git_blob": "42591cec321148aa5a15e546d1f7034f98d8abbe",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "PR-DSTRAT-1",
+   "kind": "historical_immutable",
+   "file": "docs/audit/evidence/session80/preregistration/PR-DSTRAT-1.md",
+   "sha256": "96e860a9d90c426028610eb895b155ef84e030313eb9f43cb8366ec88a99cf53",
+   "git_blob": "1f1eb827beea9905bd1d767259d9b4f776174365",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "PR-FAM-80",
+   "kind": "historical_immutable",
+   "file": "docs/audit/evidence/session80/preregistration/PR-FAM-80.md",
+   "sha256": "712158f6f04be186ce92a5500667be002045c52a447ceae47251fde1c5ba939a",
+   "git_blob": "fbcf931ad68bbcc4c4ebd8fc779125f0bfe503ec",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "PR-GATE-15",
+   "kind": "historical_immutable",
+   "file": "docs/audit/evidence/session80/preregistration/PR-GATE-15.md",
+   "sha256": "29adbd29c10d6f2074e5ee021ffe5109114661ef51622d9e10b27e7b936c207b",
+   "git_blob": "ed28e719fb78b49ed73347435ef269d7c37919c0",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "PR-FAM-79",
+   "kind": "historical_immutable",
+   "file": "docs/audit/evidence/session79/preregistration/PR-FAM-79.md",
+   "sha256": "5c329412f73573dec1491eec8cffc608de4144f0977eeb7242a58cca27b51a7f",
+   "git_blob": "dc327945bfaf8829fb4c9e5fecab646de4584fa5",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "S79_PREMISE_CLASSES",
+   "kind": "historical_immutable",
+   "file": "docs/audit/TASK4491_PLUS_PREMISE_CLASSES.json",
+   "sha256": "7434d5aada2342efcd419365b36dbdf221299a87dda0fef8ff9a96021cf26a8d",
+   "git_blob": "5b83f4ba6b59f3cfdc6a77ba1a519dc569c59422",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  },
+  {
+   "id": "S80_PREMISE_CLASSES",
+   "kind": "historical_immutable",
+   "file": "docs/audit/TASK4661_PLUS_PREMISE_CLASSES.json",
+   "sha256": "8eac881ac7e9815b0f8b232f946e2acb262315b5456c49f305b2127898176bd8",
+   "git_blob": "8b17a3402fb06e8afd99de331dbd3fdf547fbf37",
+   "registered_utc": "2026-12-17T18:31:06Z"
+  }
+ ],
+ "ancestor_registrations": [
+  {
+   "id": "PR-SELP-1",
+   "session": 80,
+   "sha256": "6b9b33ff39498738d6d7dce217012d1c30407da25b6e56b89d6e45daf505fd02",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-NATSRC-1",
+   "session": 80,
+   "sha256": "f66fd7ed9d8b24bd22e6af45f070beb5f44f9b4c20f03aa9b9c43b72637205b8",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-DSTRAT-1",
+   "session": 80,
+   "sha256": "96e860a9d90c426028610eb895b155ef84e030313eb9f43cb8366ec88a99cf53",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-FAM-80",
+   "session": 80,
+   "sha256": "712158f6f04be186ce92a5500667be002045c52a447ceae47251fde1c5ba939a",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-GATE-15",
+   "session": 80,
+   "sha256": "29adbd29c10d6f2074e5ee021ffe5109114661ef51622d9e10b27e7b936c207b",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-PROJ-80",
+   "session": 80,
+   "sha256": "9f81d4fc1e02dc2b9bd1e76690ddc39c0cfa840f72ba0dc39717fe8d69422b1a",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "AUTHOR_DECISIONS_S80",
+   "session": 80,
+   "sha256": "2c7e49e74acbe0d69f587653c2817a814fd32271945ba63a43d4e058f753dde7",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PROMPT_S80",
+   "session": 80,
+   "sha256": "050354b23c5098ecdd9ff6a83f98531d9526810c49907f2a347f262cdaf10143",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "TREE_RECONCILIATION_S79",
+   "session": 80,
+   "sha256": "7f993997769610400bd6ad6993ef2bff5b1ffbebd79b5cf3488c1555daa957cf",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-TS-1",
+   "session": 80,
+   "sha256": "7a22bffdaf8fbfe28073961fb6792ca648a8ccc22fa73da3ea502b759d090ade",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "S79_PREMISE_CLASSES",
+   "session": 80,
+   "sha256": "7434d5aada2342efcd419365b36dbdf221299a87dda0fef8ff9a96021cf26a8d",
+   "ancestor_commit": "3d2e84f1 (S80-PREREG, reachable via second parent 49e9db4e of S81-PREREG)",
+   "file_matches": true
+  }
+ ]
+}

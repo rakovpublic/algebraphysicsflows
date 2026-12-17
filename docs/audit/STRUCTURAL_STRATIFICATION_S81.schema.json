@@ -1,0 +1,71 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Session 81 D-STRAT closure (scoped) with remainder reduction",
+ "type": "object",
+ "required": [
+  "session",
+  "version",
+  "session80_reference",
+  "remainder_reduction",
+  "per_k",
+  "rank6_invariant",
+  "stabiliser_jumps",
+  "annihilator_profiles",
+  "sigma_sm",
+  "status",
+  "labels"
+ ],
+ "properties": {
+  "session": {
+   "const": 81
+  },
+  "per_k": {
+   "type": "array",
+   "minItems": 11,
+   "maxItems": 11,
+   "items": {
+    "type": "object",
+    "required": [
+     "k",
+     "dim_Gr",
+     "generic_orbit_dim",
+     "generic_moduli",
+     "status"
+    ]
+   }
+  },
+  "sigma_sm": {
+   "type": "object",
+   "required": [
+    "result",
+    "count",
+    "M3_single_splitting"
+   ],
+   "properties": {
+    "result": {
+     "enum": [
+      "SM-a (unique)",
+      "SM-b (multiple)",
+      "SM-c (empty)",
+      "SM-d (scoped-underdetermined)"
+     ]
+    }
+   }
+  },
+  "status": {
+   "type": "object",
+   "additionalProperties": {
+    "enum": [
+     "DERIVED",
+     "CONDITIONAL",
+     "NUMERICAL",
+     "FALSIFIED",
+     "NO_GO_SCOPED",
+     "UNDERDETERMINED",
+     "BLOCKED",
+     "OPEN"
+    ]
+   }
+  }
+ }
+}

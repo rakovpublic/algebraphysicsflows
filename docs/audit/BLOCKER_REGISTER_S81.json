@@ -1,0 +1,631 @@
+{
+ "session": 81,
+ "blocked": [
+  {
+   "task": "T4857",
+   "path": "P7",
+   "missing_object_and_reason": "Descent / holonomy of the N-field: no native transport of N between vertices exists in the registered inventory (no connection on the edge-annihilator bundle); holonomy is undefined natively. Missing object: a transport map L_x cap ... -> L_y cap ... along edges supplied by CCDR data. [exactly blocked]"
+  },
+  {
+   "task": "T4862",
+   "path": "P7",
+   "missing_object_and_reason": "Fold-direction transport and local-to-global assembly: blocked by the absence of a native fold-to-A0 map (T4854) and of a connection (T4857). Missing objects: the registered map and the transport. [exactly blocked]"
+  },
+  {
+   "task": "T4891",
+   "path": "CROSS_PATH",
+   "missing_object_and_reason": "P8 / P9 analogues: no registered map from the CST (P8) or CFS (P9) data to pairs ([p], S); remainder classification is not transferred. Missing object: path-specific analogue of the vertex-star incidence variety. [exactly blocked]"
+  },
+  {
+   "task": "T4897",
+   "path": "P7",
+   "missing_object_and_reason": "X_F existence: no compact oriented even-dimensional internal space is derived from native CCDR data (folded directions carry no registered compact fibre; P(l), Gr(3, L_p), OG(5,10) are homogeneous spaces of the selected data, introduced as premises). Missing object: native fibre / transport. [exactly blocked]"
+  },
+  {
+   "task": "T4898",
+   "path": "P7",
+   "missing_object_and_reason": "Native bundle and transport on X_F: no transition functions derivable (no X_F, no native transport; T4857). [exactly blocked]"
+  },
+  {
+   "task": "T4903",
+   "path": "P7",
+   "missing_object_and_reason": "Overlap / Wilson index on a CCDR complex: blocked - no registered chirality operator, spinor Hilbert space or U(1) connection on the CCDR simplicial / fold complex. [exactly blocked]"
+  },
+  {
+   "task": "T4913",
+   "path": "P7",
+   "missing_object_and_reason": "Folded-direction fibre: v7.10 3.7 attaches a fold address (n_k, eps_k) to each step but no compact fibre with a bundle; missing object: the fibre and its transport. [exactly blocked]"
+  },
+  {
+   "task": "T4915",
+   "path": "P7",
+   "missing_object_and_reason": "Heterotic analogue (label): requires a compact Calabi-Yau 3-fold and an SU(4) bundle with (1/2) int c3 = 3; none is native; recorded as comparison only. [exactly blocked]"
+  },
+  {
+   "task": "T4916",
+   "path": "P7",
+   "missing_object_and_reason": "Euler-characteristic route |chi(X)|/2 (label): relevant only under standard embedding on a derived X; X not derived (T4897). [exactly blocked]"
+  },
+  {
+   "task": "T4917",
+   "path": "P7",
+   "missing_object_and_reason": "Yukawa overlaps: no surviving native candidate with zero-mode wavefunctions; blocked by T4897. [exactly blocked]"
+  },
+  {
+   "task": "T4980",
+   "path": "P8",
+   "missing_object_and_reason": "P8 row: STRUCT81 = STRUCT80 (S1, S2, S11, GATE BLOCKED under all extensions; others CONDITIONAL); no Session 81 map to CST data. [exactly blocked]"
+  },
+  {
+   "task": "T4981",
+   "path": "P9",
+   "missing_object_and_reason": "P9 row: STRUCT81 = STRUCT80 (same pattern as P8); no Session 81 map to CFS data. [exactly blocked]"
+  },
+  {
+   "task": "T4990",
+   "path": "CROSS_PATH",
+   "missing_object_and_reason": "Full Maven suite NOT_RUN_RESOURCE_LIMIT (omitted: mvn -o -f groupimp/pom.xml test; exceeds the sandbox time budget); no partial evidence reported as a full pass. [exactly blocked]"
+  },
+  {
+   "task": "T4991",
+   "path": "CROSS_PATH",
+   "missing_object_and_reason": "CI_NOT_RUN - Co-Scientist cannot launch CI in this session; no workflow run is claimed. [exactly blocked]"
+  }
+ ],
+ "no_go_scopes": [
+  {
+   "task": "T4854",
+   "sublabel": "NO_GO_SCOPED",
+   "scope": "PR-NATSRC-2: no native map from CCDR reduction data to A0: so(10) has End = 1 and no fixed vector on A0, Stab([p]) (dim 26) has End = 2 with only L_p invariant (N not invariant); N, M invariant only under h(e1,l) (dim 14, itself the line stabiliser); catalogue scan: no registered operation outputs an A0-typed fold normal. Scope: registered catalogue + equivariant linear maps of the three groups. [scoped no-go]"
+  },
+  {
+   "task": "T4855",
+   "sublabel": "UNDERDETERMINED",
+   "scope": "Selection terminal (Session 81): outcome (b) only as a relabelling: X-CLIFFOLD + DESCENT + A1 select the line (P7.L4.cliffold_route81) because, by CA-A3, they are equivalent to A3 (R1); no native predating source and no native fold-to-A0 map exist (T4854); hard-core-compatible countermodels with several fold planes exist (T4856). A3 stays TARGET_SHAPED; native selection UNDERDETERMINED over U80. [scoped no-go]"
+  },
+  {
+   "task": "T4858",
+   "sublabel": "UNDERDETERMINED",
+   "scope": "Locality (v7.10 1.2), X23a refinement and asynchronous events do not force descent: the plane star satisfies all three with a non-constant N; descent is therefore an added premise (X.DESCENT.P7, first formulated in Session 81, fails G6). Scope: the three principles as stated in v7.10 and AD-2. [scoped no-go]"
+  },
+  {
+   "task": "T4906",
+   "sublabel": "NO_GO_SCOPED",
+   "scope": "Index-three search: T^2 / scalar flux / lattice attain every integer in range; CP^1 attains every k + 1 >= 1; Gr(3,5) and OG(5,10) never attain 3 (k in -12..12); no native constraint selects 3. Scope: the registered candidates. [scoped no-go]"
+  },
+  {
+   "task": "T4910",
+   "sublabel": "UNDERDETERMINED",
+   "scope": "FAM-GEN index terminal: T^2 / scalar flux / lattice: MECHANISM_INSERTED (integer = chosen flux); CP^1: MECHANISM_FAILS[one irreducible module, not copies]; Gr(3,5), OG(5,10): MECHANISM_FAILS[3 never attained]; native X_F: BLOCKED (T4897). S6.count, completeW, align not derived natively. [scoped no-go]"
+  },
+  {
+   "task": "T4914",
+   "sublabel": "NO_GO_SCOPED",
+   "scope": "Parent-hypersphere fibre S^n (hypothesis, not fact): the untwisted Dirac operator on a round S^n has trivial kernel (Lichnerowicz, positive scalar curvature), so no zero modes without an inserted twisting bundle; no native twist exists. Scope: round metric, untwisted. [scoped no-go]"
+  },
+  {
+   "task": "T4937",
+   "sublabel": "NO_GO_SCOPED",
+   "scope": "Triality: 8v, 8s, 8c are equivalent only on the rank-2 (g2) Cartan subspace fixed by the diagram automorphism; rank g'' = 4 (real dim 12), so no subgroup on which the three are equivalent contains g''; su(3) rank 2; psi not O(8)-induced. Scope: Spin(8) triality acting on the Cl(8) frame. [scoped no-go]"
+  },
+  {
+   "task": "T4939",
+   "sublabel": "NO_GO_SCOPED",
+   "scope": "E8 > E6 x SU(3): 248 = (78,1) + (1,8) + (27,3) + (27bar,3bar) is vector-like; no native index selects a chiral part (no X_F). Scope: the branching itself. [scoped no-go]"
+  },
+  {
+   "task": "T4940",
+   "sublabel": "NO_GO_SCOPED",
+   "scope": "Exceptional Jordan Peirce slots carry 8v, 8s, 8c (inequivalent); an operator making them equivalent W copies would have to be chosen (no native internal operator). [scoped no-go]"
+  },
+  {
+   "task": "T4970",
+   "sublabel": "UNDERDETERMINED",
+   "scope": "D-AX not reached: every antichain of P7.L5.families81 contains a TARGET_SHAPED integer source (MULT_F_3, INT flux, EXT_SEDS3; minimal antichain size 2) and the GATE needs A3 or a relabelling. [scoped no-go]"
+  },
+  {
+   "task": "T4973",
+   "sublabel": "UNDERDETERMINED",
+   "scope": "D1 (definition unchanged) not reached: NTS UNDERDETERMINED on every P7 STRUCT81 component; D1-1F conditional on {A1, A3, X23a, X10, SEL-B, X-GAUGE, X-TENSOR} as in Session 80. [scoped no-go]"
+  }
+ ],
+ "struct81_blockers": {
+  "P1": {
+   "S1": {
+    "author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S2": {
+    "author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S3": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S4": {
+    "author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S5": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S6": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "all_extensions": []
+   },
+   "S7": {
+    "author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "all_extensions": []
+   },
+   "S8": {
+    "author": [
+     "P1.L2.kd_real_structure",
+     "P1.L4.one_higgs_doublet",
+     "P1.L6.yukawa_nonuniversal"
+    ],
+    "all_extensions": []
+   },
+   "S9": {
+    "author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "all_extensions": []
+   },
+   "S10": {
+    "author": [
+     "P1.L3.local_gauge_fields"
+    ],
+    "all_extensions": []
+   },
+   "S11": {
+    "author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "all_extensions": []
+   },
+   "GATE": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L3.local_gauge_fields",
+     "P1.L4.one_higgs_doublet",
+     "P1.L5.family_index_native",
+     "P1.L6.yukawa_nonuniversal"
+    ],
+    "all_extensions": []
+   },
+   "S6_count": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "all_extensions": []
+   },
+   "S6_completeW": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "all_extensions": []
+   },
+   "S6_align": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "all_extensions": []
+   }
+  },
+  "P7": {
+   "S1": {
+    "author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S2": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S3": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   },
+   "S4": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S5": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S6": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   },
+   "S7": {
+    "author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   },
+   "S8": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   },
+   "S9": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S10": {
+    "author": [
+     "X.X14",
+     "X.X_GAUGE.P7"
+    ],
+    "all_extensions": []
+   },
+   "S11": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "GATE": {
+    "author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_GAUGE.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   },
+   "S6_count": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7"
+    ],
+    "all_extensions": []
+   },
+   "S6_completeW": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   },
+   "S6_align": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7",
+     "X.F_ALIGN.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   }
+  },
+  "P8": {
+   "S1": {
+    "author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": [
+     "P8.L4.line_rule74"
+    ]
+   },
+   "S2": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": [
+     "P8.L4.line_rule74"
+    ]
+   },
+   "S3": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S4": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S5": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S6": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   },
+   "S7": {
+    "author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S8": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S9": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74"
+    ],
+    "all_extensions": []
+   },
+   "S10": {
+    "author": [
+     "P8.L1.vertex_connection71"
+    ],
+    "all_extensions": []
+   },
+   "S11": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "X.X20.P8"
+    ],
+    "all_extensions": [
+     "P8.L4.line_rule74"
+    ]
+   },
+   "GATE": {
+    "author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L1.vertex_connection71",
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.families74",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74",
+     "X.X20.P8"
+    ],
+    "all_extensions": [
+     "P8.L4.line_rule74"
+    ]
+   },
+   "S6_count": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   },
+   "S6_completeW": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   },
+   "S6_align": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   }
+  },
+  "P9": {
+   "S1": {
+    "author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": [
+     "P9.L4.line_rule74"
+    ]
+   },
+   "S2": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": [
+     "P9.L4.line_rule74"
+    ]
+   },
+   "S3": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S4": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S5": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S6": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   },
+   "S7": {
+    "author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S8": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S9": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74"
+    ],
+    "all_extensions": []
+   },
+   "S10": {
+    "author": [
+     "P9.L1.local_covariance71"
+    ],
+    "all_extensions": []
+   },
+   "S11": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "X.X20.P9"
+    ],
+    "all_extensions": [
+     "P9.L4.line_rule74"
+    ]
+   },
+   "GATE": {
+    "author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L1.local_covariance71",
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.families74",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74",
+     "X.X20.P9"
+    ],
+    "all_extensions": [
+     "P9.L4.line_rule74"
+    ]
+   },
+   "S6_count": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   },
+   "S6_completeW": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   },
+   "S6_align": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   }
+  }
+ }
+}

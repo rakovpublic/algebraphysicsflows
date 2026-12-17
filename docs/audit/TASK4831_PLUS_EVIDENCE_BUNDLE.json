@@ -1,0 +1,201 @@
+{
+ "session": 81,
+ "evidence": [
+  {
+   "path": "docs/audit/evidence/session81/compile_official.log.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "docs/audit/evidence/session81/compile_official.meta",
+   "sha256": "80dcfa042251bb85f07c97188a519c0cebcce6f4ff6c04a3efb8bff72804de77",
+   "bytes": 303
+  },
+  {
+   "path": "docs/audit/evidence/session81/focused_maven.log.txt",
+   "sha256": "bf27c9d20413e4fa26bf5cd09862e6ed4986bcf4f58dc98acdfcc4f660bf9dd9",
+   "bytes": 3533
+  },
+  {
+   "path": "docs/audit/evidence/session81/focused_maven.meta",
+   "sha256": "a67f5af88d669c89f7065e48d60bd835222c2cb2da0f14772c3e8486b25f09e6",
+   "bytes": 716
+  },
+  {
+   "path": "docs/audit/evidence/session81/check_independent81.json",
+   "sha256": "052910bec077d64cb1f2281f4c39ff63eec9bbc1000d2178c0185ddcc8ca0652",
+   "bytes": 4475
+  },
+  {
+   "path": "docs/audit/evidence/session81/OPS_ROWS_S81.json",
+   "sha256": "3e4c182c4aa2b51897591ecd3bbcbaef1d940ec1a1baa656f3faffe6d4b08c1c",
+   "bytes": 19727
+  },
+  {
+   "path": "docs/audit/evidence/session81/TREE_RECONCILIATION_S80.md",
+   "sha256": "d2426d93d9c6cdc2d038dd815e474ec8a99e6932931f5547e5b8f4c5f0cf32d5",
+   "bytes": 6854
+  },
+  {
+   "path": "docs/audit/evidence/session81/HARDCORE_TEXT_AUDIT_S81.md",
+   "sha256": "7418f3fa15344a683a009d2d14f46d2f0ce3739e2d5575aff3e0f23700778dbc",
+   "bytes": 2398
+  }
+ ],
+ "preregistration_files": [
+  {
+   "path": "docs/audit/evidence/session81/preregistration/PR-CA-1.md",
+   "sha256": "4eca7f621c28cc79b888ec8b8dcf020808685c6a89c6d4864a126d02b58fc935",
+   "bytes": 3354
+  },
+  {
+   "path": "docs/audit/evidence/session81/preregistration/PR-CLF-1.md",
+   "sha256": "bb76eba60c8019d426d3a62107f5272d536823c328db67ed1040701dc09dcd86",
+   "bytes": 2061
+  },
+  {
+   "path": "docs/audit/evidence/session81/preregistration/PR-DESC-1.md",
+   "sha256": "6daf4cb075383a5a257ac7d56c9c987dbe1be28bb02fccd1e3e445c23fea6808",
+   "bytes": 1418
+  },
+  {
+   "path": "docs/audit/evidence/session81/preregistration/PR-DSTRAT-2.md",
+   "sha256": "db87272f3c3084cf5366da6b6bc5f0658f45d4b723c46fe03ab9b9fabc8e6e74",
+   "bytes": 1107
+  },
+  {
+   "path": "docs/audit/evidence/session81/preregistration/PR-FAMGEN-1.md",
+   "sha256": "734e8cfcc1ef754d15761584fc7043ea9470b8e2bcff38f7d666b57bf09ed085",
+   "bytes": 2535
+  },
+  {
+   "path": "docs/audit/evidence/session81/preregistration/PR-GATE-16.md",
+   "sha256": "1257e33d60845ef816b4a2968fa79de7dfffee7093b5bd9effcc5ff8c8f525e7",
+   "bytes": 1198
+  },
+  {
+   "path": "docs/audit/evidence/session81/preregistration/PR-IDX-1.md",
+   "sha256": "3003c3596370522d49e2e6b71ad7556d7329491e5dd9df082e17578fd29e022c",
+   "bytes": 1801
+  },
+  {
+   "path": "docs/audit/evidence/session81/preregistration/PR-NATSRC-2.md",
+   "sha256": "d9e9ed7c84d0540169acee4203718331abccf99f213adc059152c3240ee27cf2",
+   "bytes": 1341
+  },
+  {
+   "path": "docs/audit/evidence/session81/preregistration/PR-NUM-1.md",
+   "sha256": "505d92f92f7af9fd787629b62234752919ece54b87873d7d22a63602e3e8846d",
+   "bytes": 1029
+  }
+ ],
+ "preregistration_ledger": {
+  "path": "docs/audit/TASK4831_PLUS_PREREGISTRATION_LEDGER.json",
+  "sha256": "fc48bae5e509456aba89b1cadd869db4f891db35e6781829468e0d9d22ff9a23",
+  "bytes": 15303
+ },
+ "source_hashes": [
+  {
+   "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession81Operations.java",
+   "sha256": "9c8d63baf51a035c8b12d2ec923b5c9695df97de8a04fa691ddabfd257228bde",
+   "bytes": 3509
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session81Annihilator.java",
+   "sha256": "a009a2c774af1937fad40b5b2713d4139213eb6edaa9506c889f4a0129bc460b",
+   "bytes": 37475
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session81Export.java",
+   "sha256": "67da7b9a93e218b53b92ceda56bb7aaf7c92aeb7158cbd6f0258af2537420d48",
+   "bytes": 3327
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session81Fold.java",
+   "sha256": "b6736ee0b73677cc5ed1bda34220eb412f263bb66cbc845c4b1fc62f67b9a19b",
+   "bytes": 20120
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session81Index.java",
+   "sha256": "46d292dcb0eeb91b90c8dd4bccf8fe221717023bb1d91bf916fc02be2d5d0912",
+   "bytes": 19972
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session81Screens.java",
+   "sha256": "6b583697b0469fc13f2f62085d8e32eaf8c0447271ee3de1d36071ac60501f82",
+   "bytes": 6026
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session81Sedenion.java",
+   "sha256": "4916cdf3fced0db8b5d6d5d5ab60bc63564623460f29b3417b6b1433fa1a6b72",
+   "bytes": 30450
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session81Strata.java",
+   "sha256": "2a443470ec8826e149ea4d2990a9e8c9755540ae691c523c53b346f4d37a9e9f",
+   "bytes": 13623
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/topology/Session81Premises.java",
+   "sha256": "a87fed8506180148e67205edb2eca98192ee35a6907241ebbd964c800c5f7c68",
+   "bytes": 9071
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/topology/Session81StructGate.java",
+   "sha256": "b08ef2cdf0ca7cad71474c5f28ecf07ca581eaad4c85f70923d8a07c5a84d5d4",
+   "bytes": 10532
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/topology/Session81TypedGraph.java",
+   "sha256": "98a3f12eb0e78cfffdba5521b878fcb95de86849e90bda28a32e8c911d5d50b7",
+   "bytes": 21564
+  },
+  {
+   "path": "groupimp/src/test/java/mathematics/jordan/Session81CriticalDerivationTest.java",
+   "sha256": "50d037d0dd3a44b3b07878c25e93a6696f68d6d130c825259e19dab53bf9a57b",
+   "bytes": 13000
+  },
+  {
+   "path": "tools/session81/check_independent81.py",
+   "sha256": "3bf56590be19f10759a1fe1c1f88621a9fc0a2ec619598fbfa05ab2d50bcf866",
+   "bytes": 27792
+  },
+  {
+   "path": "tools/session81/ops81.tsv",
+   "sha256": "0001fb96de0ab67395ba8e31551c5e6da4bf7f7d741eea005f9e55363bcde2e8",
+   "bytes": 1378
+  },
+  {
+   "path": "tools/session81/preregister.py",
+   "sha256": "cde185a3f601fee4da3d455cf5488301d320ec77de8ee4e4d28ec97c1c93f926",
+   "bytes": 4780
+  },
+  {
+   "path": "tools/session81/records81.py",
+   "sha256": "108cb51637669eff8f2b55cec86a9dfda7516f8b74048b8d04589c50b6ec43e7",
+   "bytes": 59342
+  },
+  {
+   "path": "tools/session81/register_ops81.py",
+   "sha256": "c46c6ed0bd4cf23688bb4f0706f0158f79e3971c8fe4ef508f2729b7ff60fff2",
+   "bytes": 5618
+  },
+  {
+   "path": "tools/session81/upload_manifest.py",
+   "sha256": "9d1090ea5365b23f17e9de68677a11fa3925cdd54e4ba23692a0894533ce78eb",
+   "bytes": 10494
+  },
+  {
+   "path": "tools/session81/verify_session81.py",
+   "sha256": "c33e2360ca7888eab2978851534ba23ea57b2b923150dba898fdefdafb72d82c",
+   "bytes": 39257
+  },
+  {
+   "path": "tools/session81/write_session81.py",
+   "sha256": "34cf7249f28206899a8fd401ca9c04890b9d55083700c6d896965d053c0c6909",
+   "bytes": 43873
+  }
+ ],
+ "comparator_isolation": "verify_session81: Session 81 Java sources contain no SM charge table or literal family number; Table 2 of Gresnigt 2026 appears only in check_independent81.py and the reports",
+ "development_runs_disclosed": "the Session 81 test, Java mains and check_independent81.py were exercised during development with outputs in /tmp; only the official runs are committed"
+}

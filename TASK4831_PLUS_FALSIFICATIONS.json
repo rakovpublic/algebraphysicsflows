@@ -1,0 +1,20 @@
+{
+ "session": 81,
+ "falsified": [
+  {
+   "task": "T4850",
+   "claim_and_counterexample": "CA-Sigma: compact stabilisers of the six Sigma_SM types equal G_N = G_M = G_NM (dim 14) [proved on the 6 types]; claim M3 (all six encode the same N + M splitting at the complex level) refuted: complex stabilisers (dims 30 / 30 / 24) encode N for ranks 2, 8, M for ranks 4, 10 and the split for ranks 5, 7; dim N = 3, dim M = 2, orthogonal; e1-fixing part of G_NM has dim 13 and trace-free part g'' (12). [counterexample/falsified]",
+   "evidence": "op CCDRFinitePath.ca-sigma-81 rows 4850, 14850; DAOModuleFlow; Session81CriticalDerivationTest.java"
+  },
+  {
+   "task": "T4861",
+   "claim_and_counterexample": "H-RANK1 vs fold planes: rank-one vertex projectors [x_v] do not determine the fold plane (two planes with the same N, T4853); the proposed correspondence 'rank-one projector <-> fold plane' is refuted; SHARED.hrank1_80 stays a candidate for the rank statements only. [counterexample/falsified]",
+   "evidence": "op CCDRFinitePath.clifford-fold-81 rows 14852; DAOModuleFlow; Session81CriticalDerivationTest.java"
+  },
+  {
+   "task": "T4938",
+   "claim_and_counterexample": "CP^1 / O(2): H^0(CP^1, O(2)) = Sym^2 l is one irreducible 3-dim module of the line stabiliser (commutant 1), not three equivalent copies of W; claim refuted. [counterexample/falsified]",
+   "evidence": "op CCDRFinitePath.family-index-81 rows 4938; DAOModuleFlow; Session81CriticalDerivationTest.java"
+  }
+ ]
+}

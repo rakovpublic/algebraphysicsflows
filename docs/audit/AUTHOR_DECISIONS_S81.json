@@ -1,0 +1,55 @@
+{
+ "session": 81,
+ "source": "docs/prompts/SESSION81_PROMPT_T4831-T5000.md section 2 (verbatim, author-revised prompt uploaded 17 Dec 2026)",
+ "given_utc": "2026-12-17",
+ "binding": true,
+ "carried": "AD-1..AD-27 unchanged (AD-22 anti-laundering binding; AD-23..AD-27 as disposed for Session 80)",
+ "section_2_verbatim": "## 2. AUTHOR DECISIONS FOR SESSION 81 (AD-28 THROUGH AD-33)\n\nAD-1 through AD-27 are carried unchanged, including AD-22 anti-laundering and AD-23 through AD-27 as disposed for Session 80. The following six decisions are **answered YES/NOT YET exactly as stated below**. Commit verbatim in `docs/audit/AUTHOR_DECISIONS_S81.json`. These decisions authorise investigations and classifications; they do not adopt any new theory premise or make a TARGET_SHAPED premise GENERIC.\n\n| AD | Final disposition | Binding implementation consequence |\n|---|---|---|\n| **AD-28** | **NOT YET** — do not ratify SP-3, SP-9 or `X_TENSOR_SECT` as GENERIC. | Keep all three `PROVISIONAL_CLASS`. SP-3 invariance has only four previous witnesses; expand it to the declared universe. Test SP-9 and `X_TENSOR_SECT` for portability and primacy. No provisional class may be read by code as adopted. |\n| **AD-29** | **YES — candidate only** for X-CLIFFOLD. | Model an elementary codimension-one event as a Clifford reflection only as a candidate. CCDR v7.10 §1.1 and §3.7 may be considered predating text only after exact version/commit/date provenance establishes that the wording predates Session 74. The identification “fold normal belongs to A₀” is a separate premise unless a registered native map proves it. AD-17 is relaxed only to state/classify X-CLIFFOLD; adoption stays NONE. |\n| **AD-30** | **YES** — open FAM-GEN. | Topological index is the primary family candidate. Register `X.INT.*` candidates with adoption NONE and apply PR-NUM-1 before calculations. Add the 2026 Cl(10)-S₃ construction as a major external algebraic candidate, not as a native candidate by default. |\n| **AD-31** | **YES** — index and zero-mode calculations are structural. | Index, zero-mode, Chern and certified spectral-flow calculations are structural/topological rather than dynamics. Fluxes/degrees/topologies are never fitted or minimised. A value selected because it is 3 is `MECHANISM_INSERTED`. |\n| **AD-32** | **YES** — family number is common charged multiplicity; F_ALIGN only concerns diagonal family symmetry. | Split `S6.count` from `S6.align`. Report charged multiplicity `m` separately from neutral-singlet multiplicity `d₀`. Three charged family patterns do not imply three complete copies of the 16-dimensional P7 `W` unless the neutral-singlet multiplicity also equals 3 and the full modules align. |\n| **AD-33** | **YES** — attempt to close the D-STRAT special remainder in this session. | Block C must attempt the full classification. If it cannot close, deliver the strongest exact scoped theorem and `BLOCKED_WITH_EXACT_REASON` for the remainder, including the algebraic variety, unclassified locus, missing invariant/method and why the blocker is indispensable. Do not report global closure. |\n\n**AD-22 anti-laundering remains binding.** Author ratification never converts a TARGET_SHAPED premise into GENERIC; G1–G6 and R1–R5 still control classification.",
+ "decisions": [
+  {
+   "id": "AD-28",
+   "final_disposition_verbatim": "**NOT YET** — do not ratify SP-3, SP-9 or `X_TENSOR_SECT` as GENERIC.",
+   "binding_consequence_verbatim": "Keep all three `PROVISIONAL_CLASS`. SP-3 invariance has only four previous witnesses; expand it to the declared universe. Test SP-9 and `X_TENSOR_SECT` for portability and primacy. No provisional class may be read by code as adopted.",
+   "adoption_change": "NONE"
+  },
+  {
+   "id": "AD-29",
+   "final_disposition_verbatim": "**YES — candidate only** for X-CLIFFOLD.",
+   "binding_consequence_verbatim": "Model an elementary codimension-one event as a Clifford reflection only as a candidate. CCDR v7.10 §1.1 and §3.7 may be considered predating text only after exact version/commit/date provenance establishes that the wording predates Session 74. The identification “fold normal belongs to A₀” is a separate premise unless a registered native map proves it. AD-17 is relaxed only to state/classify X-CLIFFOLD; adoption stays NONE.",
+   "adoption_change": "NONE"
+  },
+  {
+   "id": "AD-30",
+   "final_disposition_verbatim": "**YES** — open FAM-GEN.",
+   "binding_consequence_verbatim": "Topological index is the primary family candidate. Register `X.INT.*` candidates with adoption NONE and apply PR-NUM-1 before calculations. Add the 2026 Cl(10)-S₃ construction as a major external algebraic candidate, not as a native candidate by default.",
+   "adoption_change": "NONE"
+  },
+  {
+   "id": "AD-31",
+   "final_disposition_verbatim": "**YES** — index and zero-mode calculations are structural.",
+   "binding_consequence_verbatim": "Index, zero-mode, Chern and certified spectral-flow calculations are structural/topological rather than dynamics. Fluxes/degrees/topologies are never fitted or minimised. A value selected because it is 3 is `MECHANISM_INSERTED`.",
+   "adoption_change": "NONE"
+  },
+  {
+   "id": "AD-32",
+   "final_disposition_verbatim": "**YES** — family number is common charged multiplicity; F_ALIGN only concerns diagonal family symmetry.",
+   "binding_consequence_verbatim": "Split `S6.count` from `S6.align`. Report charged multiplicity `m` separately from neutral-singlet multiplicity `d₀`. Three charged family patterns do not imply three complete copies of the 16-dimensional P7 `W` unless the neutral-singlet multiplicity also equals 3 and the full modules align.",
+   "adoption_change": "NONE"
+  },
+  {
+   "id": "AD-33",
+   "final_disposition_verbatim": "**YES** — attempt to close the D-STRAT special remainder in this session.",
+   "binding_consequence_verbatim": "Block C must attempt the full classification. If it cannot close, deliver the strongest exact scoped theorem and `BLOCKED_WITH_EXACT_REASON` for the remainder, including the algebraic variety, unclassified locus, missing invariant/method and why the blocker is indispensable. Do not report global closure.",
+   "adoption_change": "NONE"
+  }
+ ],
+ "implementation_notes": {
+  "AD-28": "SP-3, SP-9, X_TENSOR_SECT stay PROVISIONAL_CLASS; no code path reads PROVISIONAL as adopted (verifier mutation test).",
+  "AD-29": "X.CLIFFOLD.P7 and X.FOLDNORMAL.A0 registered separately, adoption NONE; AD-17 relaxed only to state/classify.",
+  "AD-30": "X.INT.* and X.EXT.SEDS3 registered adoption NONE in PR-FAMGEN-1 before calculation.",
+  "AD-31": "index/zero-mode/Chern/certified spectral flow are structural; no flux/degree fitted.",
+  "AD-32": "S6 split into S6.count / S6.completeW / S6.align; m and d0 reported separately.",
+  "AD-33": "Block C attempts full closure; otherwise scoped theorem + BLOCKED_WITH_EXACT_REASON."
+ },
+ "adoption_changes": []
+}

@@ -2911,4 +2911,51 @@ public final class DAOModuleFlow {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.premise-classes-80");
     }
     // Session 80 typed flows END
+    // Session 81 typed flows BEGIN
+    public static IAlgebraFlow<RationalMatrix> annihilator81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.annihilator-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> caA381(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ca-a3-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> caSigma81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ca-sigma-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> cliffordFold81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.clifford-fold-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> nativeMap81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.native-map-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> dstratRemainder81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dstrat-remainder-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> finiteIndex81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.finite-index-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> latticeIndex81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.lattice-index-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> familyIndex81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.family-index-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> sedenionS381(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sedenion-s3-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> familyScreens81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.family-screens-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> typedGraph81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.typed-graph-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> structGate81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.struct-gate-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> gateAntichain81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gate-antichain-81");
+    }
+    public static IAlgebraFlow<RationalMatrix> premiseClasses81(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.premise-classes-81");
+    }
+    // Session 81 typed flows END
 }

@@ -1,0 +1,520 @@
+{
+ "session": 81,
+ "version": "D-STRAT v2 (PR-DSTRAT-2, AD-33): Session 80 scoped classification + remainder reduction",
+ "generator": "tools/session81/write_session81.py from OPS_ROWS_S81.json (dstrat-remainder-81, ca-sigma-81, ca-a3-81)",
+ "session80_reference": {
+  "file": "docs/audit/STRUCTURAL_STRATIFICATION_S80.json",
+  "sha256": "35e6856db69c57dcb85b06c92a7642573341c014d6049a204e4e23dc4e2abbb0",
+  "n_torus_stable_types": 34
+ },
+ "remainder_reduction": {
+  "statement": "non-pure, non-torus-stable star orbits <-> Stab_C([p])-orbits on Gr(k, K_p/p), K_p = ker B(p, .)",
+  "dim_stab_C_p": 35,
+  "image_dim": 25,
+  "kernel_dim": 10,
+  "kernel_unipotent_abelian": true,
+  "K_p_mod_p_dim": 10,
+  "K_p_mod_p_note": "dim ker B(p, .) = 11 (Session 80 row 4677)",
+  "row_4876": [
+   35,
+   25,
+   10,
+   1,
+   24,
+   1,
+   10,
+   10,
+   0,
+   5,
+   1
+  ]
+ },
+ "per_k": [
+  {
+   "k": 0,
+   "dim_Gr": 0,
+   "generic_orbit_dim": 0,
+   "generic_moduli": 0,
+   "status": "CLOSED (computed)"
+  },
+  {
+   "k": 1,
+   "dim_Gr": 9,
+   "generic_orbit_dim": 9,
+   "generic_moduli": 0,
+   "status": "CLOSED (computed)"
+  },
+  {
+   "k": 2,
+   "dim_Gr": 16,
+   "generic_orbit_dim": 16,
+   "generic_moduli": 0,
+   "status": "CLOSED by cited finite-orbit theorem (Kronecker pencils) + computed generic stratum"
+  },
+  {
+   "k": 3,
+   "dim_Gr": 21,
+   "generic_orbit_dim": 21,
+   "generic_moduli": 0,
+   "status": "BLOCKED_WITH_EXACT_REASON (special loci not classified)"
+  },
+  {
+   "k": 4,
+   "dim_Gr": 24,
+   "generic_orbit_dim": 24,
+   "generic_moduli": 0,
+   "status": "BLOCKED_WITH_EXACT_REASON (special loci not classified)"
+  },
+  {
+   "k": 5,
+   "dim_Gr": 25,
+   "generic_orbit_dim": 24,
+   "generic_moduli": 1,
+   "status": "BLOCKED_WITH_EXACT_REASON (special loci not classified)"
+  },
+  {
+   "k": 6,
+   "dim_Gr": 24,
+   "generic_orbit_dim": 24,
+   "generic_moduli": 0,
+   "status": "BLOCKED_WITH_EXACT_REASON (special loci not classified)"
+  },
+  {
+   "k": 7,
+   "dim_Gr": 21,
+   "generic_orbit_dim": 21,
+   "generic_moduli": 0,
+   "status": "BLOCKED_WITH_EXACT_REASON (special loci not classified)"
+  },
+  {
+   "k": 8,
+   "dim_Gr": 16,
+   "generic_orbit_dim": 16,
+   "generic_moduli": 0,
+   "status": "CLOSED by cited finite-orbit theorem (Kronecker pencils) + computed generic stratum"
+  },
+  {
+   "k": 9,
+   "dim_Gr": 9,
+   "generic_orbit_dim": 9,
+   "generic_moduli": 0,
+   "status": "CLOSED (computed)"
+  },
+  {
+   "k": 10,
+   "dim_Gr": 0,
+   "generic_orbit_dim": 0,
+   "generic_moduli": 0,
+   "status": "CLOSED (computed)"
+  }
+ ],
+ "k1_k9_orbits": [
+  {
+   "k": 1,
+   "witness": "decomposable",
+   "B_uu_zero": true,
+   "pair_orbit_dim": 16,
+   "orbit_dim_in_Gr": 6,
+   "dim_Gr": 9
+  },
+  {
+   "k": 1,
+   "witness": "generic",
+   "B_uu_zero": false,
+   "pair_orbit_dim": 19,
+   "orbit_dim_in_Gr": 9,
+   "dim_Gr": 9
+  },
+  {
+   "k": 9,
+   "witness": "decomposable",
+   "B_uu_zero": true,
+   "pair_orbit_dim": 16,
+   "orbit_dim_in_Gr": 6,
+   "dim_Gr": 9
+  },
+  {
+   "k": 9,
+   "witness": "generic",
+   "B_uu_zero": false,
+   "pair_orbit_dim": 19,
+   "orbit_dim_in_Gr": 9,
+   "dim_Gr": 9
+  }
+ ],
+ "duality_rows": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   1,
+   9,
+   9,
+   0,
+   0,
+   1
+  ],
+  [
+   2,
+   16,
+   16,
+   0,
+   0,
+   1
+  ],
+  [
+   3,
+   21,
+   21,
+   0,
+   0,
+   1
+  ],
+  [
+   4,
+   24,
+   24,
+   0,
+   0,
+   1
+  ],
+  [
+   5,
+   24,
+   25,
+   1,
+   1,
+   1
+  ],
+  [
+   6,
+   24,
+   24,
+   0,
+   0,
+   1
+  ],
+  [
+   7,
+   21,
+   21,
+   0,
+   0,
+   1
+  ],
+  [
+   8,
+   16,
+   16,
+   0,
+   0,
+   1
+  ],
+  [
+   9,
+   9,
+   9,
+   0,
+   0,
+   1
+  ],
+  [
+   10,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "rank6_invariant": {
+  "k": 5,
+  "hilbert_function": [
+   5,
+   10,
+   15,
+   20
+  ],
+  "reading": "degree-5 genus-one curve cut by 5 Pfaffian quadrics (Buchsbaum-Eisenbud); j-invariant the candidate modulus (cited, not proved to separate orbits)"
+ },
+ "stabiliser_jumps": {
+  "k=1,9": "decomposable vs generic (stabiliser dims differ by 3)",
+  "2<=k<=8": "generic stabiliser dim 25 - generic orbit dim; special loci not enumerated"
+ },
+ "annihilator_profiles": {
+  "torus_stable": [
+   {
+    "index": 0,
+    "rank": 1,
+    "common_N_dim": -1
+   },
+   {
+    "index": 1,
+    "rank": 2,
+    "common_N_dim": 3
+   },
+   {
+    "index": 2,
+    "rank": 3,
+    "common_N_dim": 1
+   },
+   {
+    "index": 3,
+    "rank": 3,
+    "common_N_dim": 2
+   },
+   {
+    "index": 4,
+    "rank": 4,
+    "common_N_dim": 0
+   },
+   {
+    "index": 5,
+    "rank": 4,
+    "common_N_dim": 1
+   },
+   {
+    "index": 6,
+    "rank": 4,
+    "common_N_dim": 1
+   },
+   {
+    "index": 7,
+    "rank": 4,
+    "common_N_dim": 2
+   },
+   {
+    "index": 8,
+    "rank": 5,
+    "common_N_dim": 0
+   },
+   {
+    "index": 9,
+    "rank": 5,
+    "common_N_dim": 0
+   },
+   {
+    "index": 10,
+    "rank": 5,
+    "common_N_dim": 0
+   },
+   {
+    "index": 11,
+    "rank": 5,
+    "common_N_dim": 1
+   },
+   {
+    "index": 12,
+    "rank": 5,
+    "common_N_dim": 1
+   },
+   {
+    "index": 13,
+    "rank": 5,
+    "common_N_dim": 0
+   },
+   {
+    "index": 14,
+    "rank": 6,
+    "common_N_dim": 0
+   },
+   {
+    "index": 15,
+    "rank": 6,
+    "common_N_dim": 0
+   },
+   {
+    "index": 16,
+    "rank": 6,
+    "common_N_dim": 0
+   },
+   {
+    "index": 17,
+    "rank": 6,
+    "common_N_dim": 0
+   },
+   {
+    "index": 18,
+    "rank": 6,
+    "common_N_dim": 1
+   },
+   {
+    "index": 19,
+    "rank": 6,
+    "common_N_dim": 0
+   },
+   {
+    "index": 20,
+    "rank": 7,
+    "common_N_dim": 0
+   },
+   {
+    "index": 21,
+    "rank": 7,
+    "common_N_dim": 0
+   },
+   {
+    "index": 22,
+    "rank": 7,
+    "common_N_dim": 0
+   },
+   {
+    "index": 23,
+    "rank": 7,
+    "common_N_dim": 0
+   },
+   {
+    "index": 24,
+    "rank": 7,
+    "common_N_dim": 0
+   },
+   {
+    "index": 25,
+    "rank": 7,
+    "common_N_dim": 1
+   },
+   {
+    "index": 26,
+    "rank": 8,
+    "common_N_dim": 0
+   },
+   {
+    "index": 27,
+    "rank": 8,
+    "common_N_dim": 0
+   },
+   {
+    "index": 28,
+    "rank": 8,
+    "common_N_dim": 0
+   },
+   {
+    "index": 29,
+    "rank": 8,
+    "common_N_dim": 0
+   },
+   {
+    "index": 30,
+    "rank": 9,
+    "common_N_dim": 0
+   },
+   {
+    "index": 31,
+    "rank": 9,
+    "common_N_dim": 0
+   },
+   {
+    "index": 32,
+    "rank": 10,
+    "common_N_dim": 0
+   },
+   {
+    "index": 33,
+    "rank": 11,
+    "common_N_dim": 0
+   }
+  ],
+  "summary_row_4849": [
+   34,
+   1,
+   2,
+   7,
+   23,
+   0
+  ],
+  "generic_labels": [
+   {
+    "k": 1,
+    "rank": 2,
+    "common_N_dim": 3
+   },
+   {
+    "k": 2,
+    "rank": 3,
+    "common_N_dim": 1
+   },
+   {
+    "k": 3,
+    "rank": 4,
+    "common_N_dim": 0
+   },
+   {
+    "k": 4,
+    "rank": 5,
+    "common_N_dim": 0
+   },
+   {
+    "k": 5,
+    "rank": 6,
+    "common_N_dim": 0
+   }
+  ]
+ },
+ "sigma_sm": {
+  "result": "SM-b (multiple)",
+  "count": 6,
+  "compact_stabiliser_dims": [
+   14,
+   14,
+   14
+  ],
+  "complex_stabiliser_encoding": [
+   {
+    "rank": 2,
+    "complex_dim": 30,
+    "encodes": "N"
+   },
+   {
+    "rank": 4,
+    "complex_dim": 30,
+    "encodes": "M"
+   },
+   {
+    "rank": 5,
+    "complex_dim": 24,
+    "encodes": "N + M split"
+   },
+   {
+    "rank": 7,
+    "complex_dim": 24,
+    "encodes": "N + M split"
+   },
+   {
+    "rank": 8,
+    "complex_dim": 30,
+    "encodes": "N"
+   },
+   {
+    "rank": 10,
+    "complex_dim": 30,
+    "encodes": "M"
+   }
+  ],
+  "M3_single_splitting": "FALSIFIED (T4850)",
+  "over_remainder": {
+   "dim_h": 14,
+   "End_h_K_mod_p": 3,
+   "h_invariant_spans": 8,
+   "with_stab_h": 6,
+   "all_torus_stable": true,
+   "no_remainder_type": true
+  }
+ },
+ "status": {
+  "P7.DSTRAT81": "DERIVED",
+  "P7.DSTRAT81_FULL": "BLOCKED",
+  "SHARED.dstrat_special81": "OPEN"
+ },
+ "labels": {
+  "remainder_reduction": "computer-assisted on a finite declared class",
+  "k in {0,1,9,10}": "computer-assisted (closed)",
+  "generic strata": "computer-assisted",
+  "special loci 2<=k<=8": "exactly blocked",
+  "sigma_sm_multiple": "counterexample/falsified (uniqueness)"
+ }
+}

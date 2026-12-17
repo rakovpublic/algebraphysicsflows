@@ -1,0 +1,81 @@
+{
+ "session": 81,
+ "rule": "historical Session 80 records unchanged; each supersession is a new Session 81 record that points to the immutable historical record",
+ "historical_file": {
+  "path": "TASK4661_PLUS_TASK_RECORDS.json",
+  "sha256": "9daf2202ea10813b399e6ab29167d02f7b9b23517bbe9a10f245ff2988ee6927"
+ },
+ "supersessions": [
+  {
+   "session80_task": "T4679",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Classify stabiliser jump loci.",
+   "superseded_by": "T4879",
+   "session81_verdict": "PARTIALLY_PROVEN"
+  },
+  {
+   "session80_task": "T4682",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Compute orbit invariants.",
+   "superseded_by": "T4877",
+   "session81_verdict": "PARTIALLY_PROVEN"
+  },
+  {
+   "session80_task": "T4697",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Test refinement invariance.",
+   "superseded_by": "T4880",
+   "session81_verdict": "PARTIALLY_PROVEN"
+  },
+  {
+   "session80_task": "T4704",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Audit H-RANK1.",
+   "superseded_by": "T4861",
+   "session81_verdict": "FALSIFIED"
+  },
+  {
+   "session80_task": "T4720",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Test higher-order independence.",
+   "superseded_by": "T4881",
+   "session81_verdict": "PARTIALLY_PROVEN"
+  },
+  {
+   "session80_task": "T4742",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Prove builder-grammar completeness or scope it.",
+   "superseded_by": "T4854",
+   "session81_verdict": "NO_GO"
+  },
+  {
+   "session80_task": "T4750",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Audit h3(O) exceptional Jordan candidates.",
+   "superseded_by": "T4940",
+   "session81_verdict": "NO_GO"
+  },
+  {
+   "session80_task": "T4786",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Prove or bound H-RANK1 correspondence.",
+   "superseded_by": "T4861",
+   "session81_verdict": "FALSIFIED"
+  },
+  {
+   "session80_task": "T4788",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Audit local versus global collapse.",
+   "superseded_by": "T4862",
+   "session81_verdict": "BLOCKED_WITH_EXACT_REASON"
+  },
+  {
+   "session80_task": "T4803",
+   "session80_verdict": "PARTIALLY_PROVEN",
+   "session80_title": "Integrate D-STRAT result.",
+   "superseded_by": "T4883",
+   "session81_verdict": "PARTIALLY_PROVEN"
+  }
+ ],
+ "family_routes_reclassified": "T4928: Session 72-80 family routes checked against the finite-index limitation (T4896); none fixes m natively"
+}
