@@ -1,0 +1,206 @@
+{
+ "tool": "tools/session79/verify_session79.py",
+ "tree": "STAGED",
+ "bundle": "/tmp/s79/session79.bundle",
+ "zip": "/tmp/s79/session79-results-source.zip",
+ "passed": 18,
+ "total": 19,
+ "seconds": 1.9,
+ "checks": [
+  {
+   "check": "0 hygiene: pax_global_header absent (tree 5644df6f, worktree, bundle, manifest), .gitattributes tracked, executable modes; upload manifest (16405 files) == tree",
+   "pass": true,
+   "detail": {
+    "pax": [],
+    "not_executable": [],
+    "manifest_diff": []
+   }
+  },
+  {
+   "check": "1 ancestry: a9c0ceb5 <- 83fc4a0b (S79-PREREG, parents a9c0ceb5 + 92b6ccbb, strict ancestor of HEAD); Session 74-78 commits reachable; bundle verifies, carries HEAD and refs session78 / session77 / session76-results / session75-results / session74-results",
+   "pass": true,
+   "detail": {
+    "parents": [
+     "83fc4a0bd0b138b760564e63eaf39caafde115ba",
+     "a9c0ceb5d54e89d059eb49555f7b260c62f89e5e",
+     "92b6ccbbb1defb68910c3fb06e77928a5723389d"
+    ],
+    "reachable": {
+     "92de968e": true,
+     "4a80296a": true,
+     "202e9853": true,
+     "cd82deed": true,
+     "92b6ccbb": true,
+     "92b6ccbb ancestor of HEAD": true
+    },
+    "bundle": {
+     "verify_rc": 0,
+     "heads": [
+      "071dfb48793d0082f5924303b035b08d17757938 refs/heads/session79",
+      "92b6ccbbb1defb68910c3fb06e77928a5723389d refs/heads/session78",
+      "cd82deed32df3bdc7bd0b67a914ef0b5cf2a9637 refs/heads/session77",
+      "202e9853c31afdc3f666e0b40405cc11d32a953b refs/heads/session76-results",
+      "4a80296a6ba03df43b61cd1affe89e83b470f0d2 refs/heads/session75-results",
+      "92de968e7ebed567faceb376cf3bd2a17889cc0e refs/heads/session74-results",
+      ""
+     ],
+     "missing_or_wrong_refs": [],
+     "carries_HEAD": true
+    }
+   }
+  },
+  {
+   "check": "2 pre-registration: 16 ledger hashes match; ledger, PR files, AD file, structural-mode file, packet v12 and prompt unchanged since 83fc4a0b; 10 PR files + register snapshot in the prereg commit; no code in it",
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "changed": [],
+    "missing": [],
+    "code_in_prereg": []
+   }
+  },
+  {
+   "check": "3 report-named files: 51 required present, nine PATH_STATUS Session 79 blocks, status docs current, next T4661",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "path_status": [],
+    "not_current": [],
+    "next": "T4661"
+   }
+  },
+  {
+   "check": "4 title fidelity: 170 prompt tasks, 170 records, ids T4491-T4660 exactly once, 0 title mismatches",
+   "pass": true,
+   "detail": {
+    "mismatch": []
+   }
+  },
+  {
+   "check": "5 verdict enum / sub-labels / CONDITIONAL_ON / statistics / Lorentz / path tags; path budget {'P1': 3, 'P7': 115, 'P8': 4, 'P9': 3, 'CROSS_PATH': 45} (P7>=102, P8+P9<=25, P1<=17); star flags == prompt star set (30); no OPEN; no P7 star BLOCKED",
+   "pass": true,
+   "detail": {
+    "errors": []
+   }
+  },
+  {
+   "check": "6 evidence references: every file and registered *-79 operation cited by a record resolves",
+   "pass": true,
+   "detail": {
+    "missing": []
+   }
+  },
+  {
+   "check": "7 comparator isolation: only Session71StructGate.java names the comparator; no forbidden SM literal in the 10 Session 79 main sources",
+   "pass": true,
+   "detail": {
+    "readers": [
+     "groupimp/src/main/java/mathematics/topology/Session71StructGate.java"
+    ],
+    "hardcoded": []
+   }
+  },
+  {
+   "check": "8 adoption immutability: changed none, new EXT nodes ['X.N_DIST.P7', 'X.SEL_B.P7', 'X.T_COLL.P7', 'X.X_GAUGE.P7', 'X.X_TENSOR.P7'] all NONE, none removed",
+   "pass": true,
+   "detail": {
+    "changed": {},
+    "new": [
+     "X.N_DIST.P7",
+     "X.SEL_B.P7",
+     "X.T_COLL.P7",
+     "X.X_GAUGE.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "removed": []
+   }
+  },
+  {
+   "check": "9 typed graph v14 (1177 nodes / 2558 edges / 0 violations, regression [0, 0, 0, 0, 0, 0]): own re-propagation reproduces every node status, the five STRUCT79 columns (NTS via antichains and the PR-TS-1 TARGET_SHAPED set), complete antichains with TS tags, antichain nonempty <=> all-extension pass, and the comparator gate in three states; P7 author BLOCKED / all-extensions CONDITIONAL / NTS UNDERDETERMINED; no OPEN column entry on P7",
+   "pass": true,
+   "detail": {
+    "status_diffs": [],
+    "column_mismatch": [],
+    "gate_mismatch": []
+   }
+  },
+  {
+   "check": "10 mutation tests: paraphrased title, ledger hash, adoption tampering, removed countermodel, misclassified premise (A3 GENERIC), X14 admitted to NTS, plane countermodel omitted, fake antichain completeness, Majorana deletion, correspondence consumer: all detected",
+   "pass": true,
+   "detail": {
+    "title": true,
+    "ledger": true,
+    "adoption": true,
+    "removed_countermodel": true,
+    "misclassified_premise": true,
+    "X14_in_NTS": true,
+    "plane_omitted": true,
+    "fake_completeness": true,
+    "majorana_deletion": true,
+    "correspondence_consumer": true
+   }
+  },
+  {
+   "check": "11 certificates: compile exit 0; focused [INFO] Tests run: 64, Failures: 0, Errors: 0, Skipped: 0 in 352.3 s (< 720); independent Python 33/33; 14 operations registered in catalogue + coverage with typed flows, all exercised by Session79CriticalDerivationTest",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "no_flow": [],
+    "untested": []
+   }
+  },
+  {
+   "check": "12 structural-mode compliance (AD-13): no Session 79 operation on actions / signs / vacua / regulators / minimisers / masses; no STRUCT79 cone contains X26 / S11-DYN / X18; no proven record claims a dynamical result",
+   "pass": true,
+   "detail": {
+    "ops": [],
+    "dynamical_dependants": [],
+    "proven_dynamical": []
+   }
+  },
+  {
+   "check": "13 correspondence isolation (AD-17): 6 CORRESPONDENCE nodes, no consumer, none in a STRUCT / STRUCT79 cone; CPT label (T4592) recorded in the dictionary",
+   "pass": true,
+   "detail": {
+    "violations": []
+   }
+  },
+  {
+   "check": "14 wiring and premises: S11 cone free of exotics71 / proton_protection71 / families_e7_72 / S11-DYN / family nodes; every P7 antichain premise and every EXT classified; countermodel for each of ['A1', 'A3', 'X23a', 'X10', 'SEL_B', 'X_GAUGE', 'X_TENSOR', 'X16']; plane countermodel (T4506) present; S6 NO_GO_SCOPED (T4607) and every S6 antichain needs X16",
+   "pass": true,
+   "detail": {
+    "problems": []
+   }
+  },
+  {
+   "check": "15 cross-path contamination: P8 / P9 STRUCT79 reach P7 nodes only inside MAP.SHARED cones; P1 STRUCT79 cones contain no P7 node (no MAP.CDT_dynamics bridge)",
+   "pass": true,
+   "detail": {
+    "violations": []
+   }
+  },
+  {
+   "check": "16 no family-numeral or normalisation literal in the 10 Session 79 sources (object grammar, constructors, witnesses)",
+   "pass": true,
+   "detail": {
+    "hits": []
+   }
+  },
+  {
+   "check": "17 Majorana completeness: one neutral channel (nu^c nu^c, rank 1) recorded in T4587 / T4594 and re-checked by the independent Python; no blanket prohibition anywhere",
+   "pass": true,
+   "detail": {
+    "problems": []
+   }
+  },
+  {
+   "check": "18 archive: session79-results-source.zip (43.0 MB) has no pax_global_header, no .git, no surefire XML, and lists exactly the 16407 files of tree 5644df6f",
+   "pass": false,
+   "detail": {
+    "bad": [],
+    "extra": [],
+    "missing": []
+   }
+  }
+ ]
+}

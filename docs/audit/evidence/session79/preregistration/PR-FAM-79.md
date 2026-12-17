@@ -1,0 +1,14 @@
+# PR-FAM-79 — native object class, net chiral multiplicity, no numerology
+
+Operation: `CCDRFinitePath.family-index-79`; tasks: T4606, T4607, T4608, T4609, T4610, T4611, T4612.
+
+Session 79 pre-registration (prompt section 0.9: S79-PREREG commit, strict ancestor of every result commit; first parent a9c0ceb5 = live public HEAD, second parent 92b6ccbb = verified Session 78 bundle tip). Written before any Session 79 implementation code exists and before any statistic below is evaluated. Never edited after its result is known: revisions are new files with new ids (errata). Infrastructure known before registration (disclosed): Session 69-78 objects (W = C^16 bi-Cayley Peirce-1/2 triple with the covector-valued quadratic q / polarisation B, k = so(10)+u(1) (46), A0 = C^10, frame e1, e2, l = span(e1, e2), g'' (12), the S77 6Y lattice, the S78 normal carrier N_e, the S78 Whitney transport), the external Session 78 audit findings M1-M10 and the expectations and competing outcomes written in the prompt (including the prompt's statement that full-W pure planes are a concrete competing outcome). Provenance (section 0.10): each principle is a test hypothesis, not a native constraint. AD-13 structural mode applies.
+
+## Native object class (fixed before computation)
+Objects: the carrier types produced by registered builders / operations of the repository that act on the P7 data: W, A0 (= C^10), k (adjoint), the Albert-algebra / bi-Cayley objects, the Kahler-Dirac module, cochain spaces C^p(X; V) of a complex X with coefficients V in the above, line bundles O(m) over P(l), torsor/link data, and the tensor-product / direct-sum / dual / Hom constructions of these. Independent elementary fermionic carriers are those field spaces declared with Grassmann statistics; composite operators (tensor products of fields) and representation-theoretic multiplicities are NOT independent carriers.
+Completeness standard: either a theorem that the grammar covers every native constructor that outputs a carrier object (all registered builders), or an explicitly bounded class with every S6 theorem restricted to it.
+## Family multiplicity (functorial)
+For a native fermionic carrier M (Lorentz x g''-module), family multiplicity n_L(M) = dim Hom_{Lorentz x g''}(S_L (x) W, M), n_R(M) = dim Hom(S_R (x) W*, M); net index nu(M) = n_L - n_R. A multiplicity space must commute with g'' and Lorentz. Raw dimensions, numbers of spatial directions, tensor degree or h^0 values do not count.
+## Competing outcomes
+- FM-a: some native M has nu(M) >= 2 (construction, value, field interpretation) / FM-b: every native M in the (complete / bounded) class has nu(M) <= 1 => NO_GO over that class (NO_GO_SCOPED if only bounded).
+- External candidates (adoption NONE): triality (so(8)/Cl(8)), E8 > E6 x SU(3), h3(O) off-diagonal / Peirce: each with its own net index, commutation, anomaly and import-premise class.

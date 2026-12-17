@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION78_T4321_PLUS_ON_f4cdfe22_STRUCTURAL_CLOSEOUT",
-  "current_path": "P7 selection reduction (line constancy), Whitney transport (S10), selector normal carrier (S11-ALG), fermionic MAP, families; S74-S78 close-out",
-  "current_task_id": "T4321-T4490 (Session 78 complete)",
-  "current_task_status": "SM NOT_DERIVED; STRUCT BLOCKED on all paths; 0/54 N-gates; D1 not reached; D1-1F CONDITIONAL (classification)",
-  "last_completed_action_id": "Session78 (T4321-T4490); no physical promotion",
-  "last_source_change": "+10 operations (4260 -> 4270); Session78 Base/Reduction/Transport/Carrier/Fermion/TypedGraph/StructGate",
-  "last_successful_test": "PASS 55/55, exit 0, 254.6 s",
+  "current_phase": "SESSION79_T4491_PLUS_ON_a9c0ceb5_STRUCTURAL_DECISIVE",
+  "current_path": "P7 selection closure (N-DIST, pure planes), X-GAUGE, SEL-B carrier, X-TENSOR fermions, families; decisive classification",
+  "current_task_id": "T4491-T4660 (Session 79 complete)",
+  "current_task_status": "SM NOT_DERIVED; D-AX / D-AX-1F / D1 / D1-1F not reached; one-family theorem CONDITIONAL on A3 (TARGET_SHAPED); 0/54 N-gates",
+  "last_completed_action_id": "Session79 (T4491-T4660); no physical promotion",
+  "last_source_change": "+14 operations (4284); Session79 Lattice/Group/Selection/Gauge/Carrier/Fermion/TypedGraph/Premises/StructGate",
+  "last_successful_test": "PASS 64/64 (failures 0, errors 0, skipped 0), exit 0, 352.3 s",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T4491",
-  "current_input_head": "f4cdfe2273911aa6317d2e5d37b75730274c70df",
+  "next_task_id": "T4661",
+  "current_input_head": "a9c0ceb5d54e89d059eb49555f7b260c62f89e5e",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "SESSION67_PART3_HANDOFF.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -1778,5 +1778,110 @@
     },
     "preregistration_commit": "6ee648fcd96c265fbd4b6b832f97085b2fb7fd9a",
     "mode": "STRUCTURAL (AD-13)"
+  },
+  "session79": {
+    "struct79": {
+      "P1": {
+        "author": "BLOCKED",
+        "all_extensions": "CONDITIONAL",
+        "non_target_shaped": "UNDERDETERMINED",
+        "nts_plus_A3": "BLOCKED",
+        "no_extension": "BLOCKED"
+      },
+      "P7": {
+        "author": "BLOCKED",
+        "all_extensions": "CONDITIONAL",
+        "non_target_shaped": "UNDERDETERMINED",
+        "nts_plus_A3": "BLOCKED",
+        "no_extension": "BLOCKED"
+      },
+      "P8": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED",
+        "non_target_shaped": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "no_extension": "BLOCKED"
+      },
+      "P9": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED",
+        "non_target_shaped": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "no_extension": "BLOCKED"
+      }
+    },
+    "comparator_gate": {
+      "author": {
+        "P1": "BLOCKED",
+        "P2": "BLOCKED",
+        "P3": "BLOCKED",
+        "P4": "BLOCKED",
+        "P5": "BLOCKED",
+        "P6": "BLOCKED",
+        "P7": "BLOCKED",
+        "P8": "BLOCKED",
+        "P9": "BLOCKED"
+      },
+      "all_extensions": {
+        "P1": "STRUCTURAL_SM_CONDITIONAL",
+        "P2": "BLOCKED",
+        "P3": "BLOCKED",
+        "P4": "BLOCKED",
+        "P5": "BLOCKED",
+        "P6": "BLOCKED",
+        "P7": "STRUCTURAL_SM_CONDITIONAL",
+        "P8": "BLOCKED",
+        "P9": "BLOCKED"
+      },
+      "no_extension": {
+        "P1": "BLOCKED",
+        "P2": "BLOCKED",
+        "P3": "BLOCKED",
+        "P4": "BLOCKED",
+        "P5": "BLOCKED",
+        "P6": "BLOCKED",
+        "P7": "BLOCKED",
+        "P8": "BLOCKED",
+        "P9": "BLOCKED"
+      }
+    },
+    "n_gates_author": [
+      0,
+      0,
+      54
+    ],
+    "n_gates_all_extensions": [
+      0,
+      18,
+      36
+    ],
+    "verification": {
+      "compile": "clean offline, exit 0, 22.2 s",
+      "focused": "PASS 64/64 (failures 0, errors 0, skipped 0), exit 0, 352.3 s",
+      "verify": "FAIL 18/19: 18 archive: session79-results-source.zip (43.0 MB) has no pa — the single failure is the ZIP size bound (< 10 MB) of check 18, a verifier specification error: the prompt requires a full git archive of the tree, which is 43.0 MB; the content criteria of check 18 passed (no pax_global_header, no .git, no surefire XML, ZIP file list == tree). The bound is removed in the S79-VERIFY commit (erratum); the verifier was not re-run.",
+      "independent_python": "33/33"
+    },
+    "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+    "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+    "verdict_counts": {
+      "PROVEN_AND_IMPLEMENTED": 98,
+      "PROVEN_COMPUTER_ASSISTED": 42,
+      "PARTIALLY_PROVEN": 5,
+      "NO_GO": 11,
+      "CONDITIONAL": 9,
+      "FALSIFIED": 1,
+      "BLOCKED_WITH_EXACT_REASON": 4
+    },
+    "path_counts": {
+      "CROSS_PATH": 45,
+      "P7": 115,
+      "P8": 4,
+      "P9": 3,
+      "P1": 3
+    },
+    "preregistration_commit": "83fc4a0bd0b138b760564e63eaf39caafde115ba",
+    "mode": "STRUCTURAL (AD-13)",
+    "d_ax": "NOT_REACHED",
+    "d_ax_1f": "NOT_REACHED"
   }
 }

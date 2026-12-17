@@ -1,0 +1,66 @@
+{
+ "session": 79,
+ "falsifications": [
+  {
+   "task": "T4531",
+   "prereg": "Session 75 X14-content claim (S75 record)",
+   "result": "Erratum: the Session 75 implication X22 + X23a + X23b => one line per star (node P7.L4.x14_content75) is FALSIFIED by the plane model span(e1, e2, w_c) (T4506). Historical records are kept; new node SHARED.x14_content75_gap79 (FALSIFIED) and the route P7.L4.x14_content75_79 that never holds; the reduced-model statements of S75 / S78 keep their reduced-model scope.",
+   "type": "erratum of an earlier positive claim"
+  }
+ ],
+ "refuted_candidate_implications": [
+  {
+   "id": "A1 + N-DIST + X23a + X10 => A3",
+   "task": "T4506",
+   "prereg": "PR-NDIST-1 @ 83fc4a0b",
+   "result": "refuted: pure planes give rank-3 stars with every edge pure and projectively distinct labels (stabiliser 9 vs 13)"
+  },
+  {
+   "id": "MAP (a) Lorentz inside k commuting with g''",
+   "task": "T4589",
+   "prereg": "PR-XT-1 @ 83fc4a0b",
+   "result": "refuted: the centraliser of g'' in k is 3-dim Abelian"
+  },
+  {
+   "id": "a native carrier with net chiral index >= 2",
+   "task": "T4607",
+   "prereg": "PR-FAM-79 @ 83fc4a0b",
+   "result": "refuted over the declared carrier class: nu = 1"
+  },
+  {
+   "id": "SEL-B <=> X22-BG + X20",
+   "task": "T4561",
+   "prereg": "PR-SELB-1 @ 83fc4a0b",
+   "result": "only the strict implication SEL-B + X-TENSOR => X22-BG + X20 holds"
+  }
+ ],
+ "falsification_watch": {
+  "T4526": "Falsification watch: TRIGGERED - a pure plane realised as an A1 star with distinct labels (T4506) falsifies A1 + N-DIST => A3 and the Session 75 one-line implication (T4531). Not triggered: non-single line orbit, pi_0 != 1 (connected), non-primitive Y (gcd 1), Lie / group kernel mismatch (Gamma = Z6 both ways).",
+  "T4551": "Falsification watch S10: curvature closure (algebra = g''), group kernel (Z6 both ways), cocycle (Bianchi exact) and S10-COMP class (Abelian for every family member): no falsifier triggered.",
+  "T4577": "Falsification watch D: missing Yukawa sector (no: all four doublet types present), extra invariants (counts exact), little group != su3 + u1 (no), non-unique projector (no), absent normal support (no), conjugation closure (holds with the declared real structure): none triggered.",
+  "T4599": "Falsification watch E: hidden Lorentz / gauge non-commutation (no: the product commutes), W = W* (no), nonzero conjugate multiplicity (0), absent singlet channel (present), extra Majorana channels (none), wrong bilinear rank (rank 1): none triggered.",
+  "T4618": "Falsification watch F: a hidden commuting multiplicity space (none), chiral index >= 2 (no), a missed builder (registry audit), tensor-product false positive (multiplicities up to 6 flagged as composites), spatial-rotation obstruction (taste): no falsifier of the scoped theorem triggered."
+ },
+ "confirmed_predictions": [
+  {
+   "prereg": "PR-SELB-1",
+   "task": "T4562",
+   "result": "normal doublet + triplet, unique projector"
+  },
+  {
+   "prereg": "PR-XT-1",
+   "task": "T4587",
+   "result": "chiral, one Majorana channel"
+  },
+  {
+   "prereg": "PR-S9A-1",
+   "task": "T4564",
+   "result": "little group su3 + u1 derived"
+  },
+  {
+   "prereg": "PR-YUK-1",
+   "task": "T4563",
+   "result": "8 + 9 invariants"
+  }
+ ]
+}

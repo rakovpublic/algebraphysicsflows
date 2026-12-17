@@ -1,0 +1,5168 @@
+{
+ "session": 79,
+ "basis": "a9c0ceb5d54e89d059eb49555f7b260c62f89e5e",
+ "generator": "tools/session79/write_session79.py (Python re-propagation of the Java typed graph v14 with graph71.Ev and an antichain closure)",
+ "python_matches_java": true,
+ "columns": [
+  "author",
+  "all_extensions",
+  "non_target_shaped",
+  "nts_plus_A3",
+  "no_extension"
+ ],
+ "struct79": {
+  "P1": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X5",
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X5",
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X16.P1:SCENARIO",
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X7a"
+      ]
+     },
+     {
+      "premises": [
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b",
+       "X.X8"
+      ],
+      "target_shaped": [
+       "X.X5",
+       "X.X7a",
+       "X.X8"
+      ]
+     }
+    ]
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1"
+      ],
+      "target_shaped": [
+       "X.H1"
+      ]
+     }
+    ]
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO",
+     "X6:SCENARIO",
+     "Y1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L2.kd_real_structure",
+     "P1.L4.one_higgs_doublet",
+     "P1.L6.yukawa_nonuniversal"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1",
+       "X.X6",
+       "X.Y1"
+      ],
+      "target_shaped": [
+       "X.H1",
+       "X.Y1"
+      ]
+     }
+    ]
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1"
+      ],
+      "target_shaped": [
+       "X.H1"
+      ]
+     }
+    ]
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "CONDITIONAL",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X17:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L3.local_gauge_fields"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X17"
+      ],
+      "target_shaped": []
+     }
+    ]
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1"
+      ],
+      "target_shaped": [
+       "X.H1"
+      ]
+     }
+    ]
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO",
+     "X16.P1:SCENARIO",
+     "X17:SCENARIO",
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO",
+     "Y1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L3.local_gauge_fields",
+     "P1.L4.one_higgs_doublet",
+     "P1.L5.family_index_native",
+     "P1.L6.yukawa_nonuniversal"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1",
+       "X.X16.P1",
+       "X.X17",
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b",
+       "X.Y1"
+      ],
+      "target_shaped": [
+       "X.H1",
+       "X.X16.P1",
+       "X.X5",
+       "X.X7a",
+       "X.Y1"
+      ]
+     },
+     {
+      "premises": [
+       "X.H1",
+       "X.X17",
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b",
+       "X.X8",
+       "X.Y1"
+      ],
+      "target_shaped": [
+       "X.H1",
+       "X.X5",
+       "X.X7a",
+       "X.X8",
+       "X.Y1"
+      ]
+     }
+    ]
+   }
+  },
+  "P7": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14",
+       "X.X20.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P7:SCENARIO",
+     "X16.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "SHARED.families75"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X16.P7"
+      ],
+      "target_shaped": [
+       "X.X16.P7"
+      ]
+     }
+    ]
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14",
+       "X.X20.P7",
+       "X.X22_BG.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X14:SCENARIO",
+     "X_GAUGE.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "X.X14",
+     "X.X_GAUGE.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X14",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO",
+     "X16.P7:SCENARIO",
+     "X_GAUGE.P7:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "SHARED.families75",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_GAUGE.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14",
+       "X.X16.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.X14",
+       "X.X16.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X16.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.X16.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X16.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7",
+       "X.X16.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X16.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.X16.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X16.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7",
+       "X.X16.P7"
+      ]
+     }
+    ]
+   }
+  },
+  "P8": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [
+     "P8.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [
+     "P8.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X16.P8:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X16.P8"
+      ],
+      "target_shaped": [
+       "X.X16.P8"
+      ]
+     }
+    ]
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO",
+     "X20.P8:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14",
+       "X.X20.P8"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO",
+     "X18.P8:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14",
+       "X.X18.P8"
+      ],
+      "target_shaped": [
+       "X.X14",
+       "X.X18.P8"
+      ]
+     }
+    ]
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "CONDITIONAL",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X17:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L1.vertex_connection71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X17"
+      ],
+      "target_shaped": []
+     }
+    ]
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "X.X20.P8"
+    ],
+    "blockers_all_extensions": [
+     "P8.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L1.vertex_connection71",
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.families74",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74",
+     "X.X20.P8"
+    ],
+    "blockers_all_extensions": [
+     "P8.L4.line_rule74"
+    ],
+    "antichain": []
+   }
+  },
+  "P9": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [
+     "P9.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [
+     "P9.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X16.P9:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X16.P9"
+      ],
+      "target_shaped": [
+       "X.X16.P9"
+      ]
+     }
+    ]
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO",
+     "X20.P9:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14",
+       "X.X20.P9"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO",
+     "X18.P9:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14",
+       "X.X18.P9"
+      ],
+      "target_shaped": [
+       "X.X14",
+       "X.X18.P9"
+      ]
+     }
+    ]
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "CONDITIONAL",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X17:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L1.local_covariance71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X17"
+      ],
+      "target_shaped": []
+     }
+    ]
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "X.X20.P9"
+    ],
+    "blockers_all_extensions": [
+     "P9.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L1.local_covariance71",
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.families74",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74",
+     "X.X20.P9"
+    ],
+    "blockers_all_extensions": [
+     "P9.L4.line_rule74"
+    ],
+    "antichain": []
+   }
+  }
+ },
+ "comparator_gate": {
+  "comparator_available": true,
+  "states": {
+   "author": {
+    "P1": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P1.STRUCT79.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P1.STRUCT79.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P1.STRUCT79.S3",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P1.STRUCT79.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P1.STRUCT79.S5",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P1.STRUCT79.S6",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P1.STRUCT79.S7",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P1.STRUCT79.S8",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P1.STRUCT79.S9",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P1.STRUCT79.S10",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P1.STRUCT79.S11",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P2": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P2.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P2.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P2.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P2.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P2.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P2.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P2.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P2.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P2.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P2.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P2.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P3": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P3.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P3.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P3.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P3.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P3.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P3.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P3.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P3.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P3.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P3.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P3.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P4": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P4.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P4.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P4.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P4.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P4.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P4.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P4.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P4.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P4.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P4.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P4.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P5": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P5.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P5.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P5.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P5.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P5.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P5.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P5.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P5.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P5.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P5.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P5.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P6": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P6.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P6.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P6.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P6.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P6.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P6.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P6.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P6.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P6.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P6.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P6.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P7": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P7.STRUCT79.S1",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3:8,su2:3,u1:1"
+      },
+      "S2": {
+       "id": "P7.STRUCT79.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "Z6"
+      },
+      "S3": {
+       "id": "P7.STRUCT79.S3",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "1:0,1:6,2:-3,3:-4,3:2,6:1"
+      },
+      "S4": {
+       "id": "P7.STRUCT79.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "6Y:primitive"
+      },
+      "S5": {
+       "id": "P7.STRUCT79.S5",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "TrY=0,TrY3=0,mixed=0,Witten=even"
+      },
+      "S6": {
+       "id": "P7.STRUCT79.S6",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P7.STRUCT79.S7",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "(1,2)_1/2:1"
+      },
+      "S8": {
+       "id": "P7.STRUCT79.S8",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P7.STRUCT79.S9",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3+u1em:9"
+      },
+      "S10": {
+       "id": "P7.STRUCT79.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P7.STRUCT79.S11",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P8": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P8.STRUCT79.S1",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3:8,su2:3,u1:1"
+      },
+      "S2": {
+       "id": "P8.STRUCT79.S2",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "Z6"
+      },
+      "S3": {
+       "id": "P8.STRUCT79.S3",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "1:0,1:6,2:-3,3:-4,3:2,6:1"
+      },
+      "S4": {
+       "id": "P8.STRUCT79.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "6Y:primitive"
+      },
+      "S5": {
+       "id": "P8.STRUCT79.S5",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "TrY=0,TrY3=0,mixed=0,Witten=even"
+      },
+      "S6": {
+       "id": "P8.STRUCT79.S6",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P8.STRUCT79.S7",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "(1,2)_1/2:1"
+      },
+      "S8": {
+       "id": "P8.STRUCT79.S8",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P8.STRUCT79.S9",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3+u1em:9"
+      },
+      "S10": {
+       "id": "P8.STRUCT79.S10",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P8.STRUCT79.S11",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P9": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P9.STRUCT79.S1",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3:8,su2:3,u1:1"
+      },
+      "S2": {
+       "id": "P9.STRUCT79.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "Z6"
+      },
+      "S3": {
+       "id": "P9.STRUCT79.S3",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "1:0,1:6,2:-3,3:-4,3:2,6:1"
+      },
+      "S4": {
+       "id": "P9.STRUCT79.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "6Y:primitive"
+      },
+      "S5": {
+       "id": "P9.STRUCT79.S5",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "TrY=0,TrY3=0,mixed=0,Witten=even"
+      },
+      "S6": {
+       "id": "P9.STRUCT79.S6",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P9.STRUCT79.S7",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "(1,2)_1/2:1"
+      },
+      "S8": {
+       "id": "P9.STRUCT79.S8",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P9.STRUCT79.S9",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3+u1em:9"
+      },
+      "S10": {
+       "id": "P9.STRUCT79.S10",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P9.STRUCT79.S11",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    }
+   },
+   "all_extensions": {
+    "P1": {
+     "outcome": "STRUCTURAL_SM_CONDITIONAL",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P1.STRUCT79.S1",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P1.STRUCT79.S2",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P1.STRUCT79.S3",
+       "status": "CONDITIONAL_ON[X5:SCENARIO, X6:SCENARIO, X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P1.STRUCT79.S4",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P1.STRUCT79.S5",
+       "status": "CONDITIONAL_ON[X5:SCENARIO, X6:SCENARIO, X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P1.STRUCT79.S6",
+       "status": "CONDITIONAL_ON[X16.P1:SCENARIO, X5:SCENARIO, X6:SCENARIO, X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P1.STRUCT79.S7",
+       "status": "CONDITIONAL_ON[H1:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P1.STRUCT79.S8",
+       "status": "CONDITIONAL_ON[H1:SCENARIO, X6:SCENARIO, Y1:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P1.STRUCT79.S9",
+       "status": "CONDITIONAL_ON[H1:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P1.STRUCT79.S10",
+       "status": "CONDITIONAL_ON[X17:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P1.STRUCT79.S11",
+       "status": "CONDITIONAL_ON[H1:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P2": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P2.STRUCT.S1",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P2.STRUCT.S2",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P2.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P2.STRUCT.S4",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P2.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P2.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P2.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P2.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P2.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P2.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P2.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P3": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P3.STRUCT.S1",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P3.STRUCT.S2",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P3.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P3.STRUCT.S4",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P3.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P3.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P3.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P3.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P3.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P3.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P3.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P4": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P4.STRUCT.S1",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P4.STRUCT.S2",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P4.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P4.STRUCT.S4",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P4.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P4.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P4.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P4.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P4.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P4.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P4.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P5": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P5.STRUCT.S1",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P5.STRUCT.S2",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P5.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P5.STRUCT.S4",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P5.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P5.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P5.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P5.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P5.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P5.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P5.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P6": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P6.STRUCT.S1",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P6.STRUCT.S2",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P6.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P6.STRUCT.S4",
+       "status": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P6.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P6.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P6.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P6.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P6.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P6.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P6.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P7": {
+     "outcome": "STRUCTURAL_SM_CONDITIONAL",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P7.STRUCT79.S1",
+       "status": "CONDITIONAL_ON[SEL_B.P7:SCENARIO, X10.P7:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "su3:8,su2:3,u1:1"
+      },
+      "S2": {
+       "id": "P7.STRUCT79.S2",
+       "status": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "Z6"
+      },
+      "S3": {
+       "id": "P7.STRUCT79.S3",
+       "status": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO, X_TENSOR.P7:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "1:0,1:6,2:-3,3:-4,3:2,6:1"
+      },
+      "S4": {
+       "id": "P7.STRUCT79.S4",
+       "status": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "6Y:primitive"
+      },
+      "S5": {
+       "id": "P7.STRUCT79.S5",
+       "status": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "TrY=0,TrY3=0,mixed=0,Witten=even"
+      },
+      "S6": {
+       "id": "P7.STRUCT79.S6",
+       "status": "CONDITIONAL_ON[X10.P7:SCENARIO, X16.P7:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P7.STRUCT79.S7",
+       "status": "CONDITIONAL_ON[SEL_B.P7:SCENARIO, X10.P7:SCENARIO, X14:SCENARIO, X_TENSOR.P7:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "(1,2)_1/2:1"
+      },
+      "S8": {
+       "id": "P7.STRUCT79.S8",
+       "status": "CONDITIONAL_ON[SEL_B.P7:SCENARIO, X10.P7:SCENARIO, X14:SCENARIO, X_TENSOR.P7:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P7.STRUCT79.S9",
+       "status": "CONDITIONAL_ON[SEL_B.P7:SCENARIO, X10.P7:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "su3+u1em:9"
+      },
+      "S10": {
+       "id": "P7.STRUCT79.S10",
+       "status": "CONDITIONAL_ON[X14:SCENARIO, X_GAUGE.P7:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P7.STRUCT79.S11",
+       "status": "CONDITIONAL_ON[SEL_B.P7:SCENARIO, X10.P7:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P8": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P8.STRUCT79.S1",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3:8,su2:3,u1:1"
+      },
+      "S2": {
+       "id": "P8.STRUCT79.S2",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "Z6"
+      },
+      "S3": {
+       "id": "P8.STRUCT79.S3",
+       "status": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "1:0,1:6,2:-3,3:-4,3:2,6:1"
+      },
+      "S4": {
+       "id": "P8.STRUCT79.S4",
+       "status": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "6Y:primitive"
+      },
+      "S5": {
+       "id": "P8.STRUCT79.S5",
+       "status": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "TrY=0,TrY3=0,mixed=0,Witten=even"
+      },
+      "S6": {
+       "id": "P8.STRUCT79.S6",
+       "status": "CONDITIONAL_ON[X10.P8:SCENARIO, X16.P8:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P8.STRUCT79.S7",
+       "status": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO, X20.P8:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "(1,2)_1/2:1"
+      },
+      "S8": {
+       "id": "P8.STRUCT79.S8",
+       "status": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P8.STRUCT79.S9",
+       "status": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO, X18.P8:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "su3+u1em:9"
+      },
+      "S10": {
+       "id": "P8.STRUCT79.S10",
+       "status": "CONDITIONAL_ON[X17:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P8.STRUCT79.S11",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P9": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P9.STRUCT79.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3:8,su2:3,u1:1"
+      },
+      "S2": {
+       "id": "P9.STRUCT79.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "Z6"
+      },
+      "S3": {
+       "id": "P9.STRUCT79.S3",
+       "status": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "1:0,1:6,2:-3,3:-4,3:2,6:1"
+      },
+      "S4": {
+       "id": "P9.STRUCT79.S4",
+       "status": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "6Y:primitive"
+      },
+      "S5": {
+       "id": "P9.STRUCT79.S5",
+       "status": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "TrY=0,TrY3=0,mixed=0,Witten=even"
+      },
+      "S6": {
+       "id": "P9.STRUCT79.S6",
+       "status": "CONDITIONAL_ON[X10.P9:SCENARIO, X16.P9:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P9.STRUCT79.S7",
+       "status": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO, X20.P9:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "(1,2)_1/2:1"
+      },
+      "S8": {
+       "id": "P9.STRUCT79.S8",
+       "status": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P9.STRUCT79.S9",
+       "status": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO, X18.P9:SCENARIO]",
+       "code": 2,
+       "comparator": 1,
+       "witness": "su3+u1em:9"
+      },
+      "S10": {
+       "id": "P9.STRUCT79.S10",
+       "status": "CONDITIONAL_ON[X17:SCENARIO]",
+       "code": 2,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P9.STRUCT79.S11",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    }
+   },
+   "no_extension": {
+    "P1": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P1.STRUCT79.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P1.STRUCT79.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P1.STRUCT79.S3",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P1.STRUCT79.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P1.STRUCT79.S5",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P1.STRUCT79.S6",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P1.STRUCT79.S7",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P1.STRUCT79.S8",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P1.STRUCT79.S9",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P1.STRUCT79.S10",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P1.STRUCT79.S11",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P2": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P2.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P2.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P2.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P2.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P2.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P2.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P2.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P2.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P2.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P2.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P2.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P3": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P3.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P3.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P3.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P3.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P3.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P3.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P3.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P3.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P3.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P3.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P3.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P4": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P4.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P4.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P4.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P4.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P4.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P4.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P4.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P4.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P4.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P4.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P4.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P5": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P5.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P5.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P5.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P5.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P5.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P5.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P5.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P5.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P5.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P5.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P5.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P6": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P6.STRUCT.S1",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S2": {
+       "id": "P6.STRUCT.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S3": {
+       "id": "P6.STRUCT.S3",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S4": {
+       "id": "P6.STRUCT.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S5": {
+       "id": "P6.STRUCT.S5",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S6": {
+       "id": "P6.STRUCT.S6",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P6.STRUCT.S7",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S8": {
+       "id": "P6.STRUCT.S8",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P6.STRUCT.S9",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S10": {
+       "id": "P6.STRUCT.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P6.STRUCT.S11",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P7": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P7.STRUCT79.S1",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3:8,su2:3,u1:1"
+      },
+      "S2": {
+       "id": "P7.STRUCT79.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "Z6"
+      },
+      "S3": {
+       "id": "P7.STRUCT79.S3",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "1:0,1:6,2:-3,3:-4,3:2,6:1"
+      },
+      "S4": {
+       "id": "P7.STRUCT79.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "6Y:primitive"
+      },
+      "S5": {
+       "id": "P7.STRUCT79.S5",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "TrY=0,TrY3=0,mixed=0,Witten=even"
+      },
+      "S6": {
+       "id": "P7.STRUCT79.S6",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P7.STRUCT79.S7",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "(1,2)_1/2:1"
+      },
+      "S8": {
+       "id": "P7.STRUCT79.S8",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P7.STRUCT79.S9",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3+u1em:9"
+      },
+      "S10": {
+       "id": "P7.STRUCT79.S10",
+       "status": "OPEN",
+       "code": 4,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P7.STRUCT79.S11",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P8": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P8.STRUCT79.S1",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3:8,su2:3,u1:1"
+      },
+      "S2": {
+       "id": "P8.STRUCT79.S2",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "Z6"
+      },
+      "S3": {
+       "id": "P8.STRUCT79.S3",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "1:0,1:6,2:-3,3:-4,3:2,6:1"
+      },
+      "S4": {
+       "id": "P8.STRUCT79.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "6Y:primitive"
+      },
+      "S5": {
+       "id": "P8.STRUCT79.S5",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "TrY=0,TrY3=0,mixed=0,Witten=even"
+      },
+      "S6": {
+       "id": "P8.STRUCT79.S6",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P8.STRUCT79.S7",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "(1,2)_1/2:1"
+      },
+      "S8": {
+       "id": "P8.STRUCT79.S8",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P8.STRUCT79.S9",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3+u1em:9"
+      },
+      "S10": {
+       "id": "P8.STRUCT79.S10",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P8.STRUCT79.S11",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    },
+    "P9": {
+     "outcome": "BLOCKED",
+     "blocking": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11"
+     ],
+     "components": {
+      "S1": {
+       "id": "P9.STRUCT79.S1",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3:8,su2:3,u1:1"
+      },
+      "S2": {
+       "id": "P9.STRUCT79.S2",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "Z6"
+      },
+      "S3": {
+       "id": "P9.STRUCT79.S3",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "1:0,1:6,2:-3,3:-4,3:2,6:1"
+      },
+      "S4": {
+       "id": "P9.STRUCT79.S4",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "6Y:primitive"
+      },
+      "S5": {
+       "id": "P9.STRUCT79.S5",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "TrY=0,TrY3=0,mixed=0,Witten=even"
+      },
+      "S6": {
+       "id": "P9.STRUCT79.S6",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S7": {
+       "id": "P9.STRUCT79.S7",
+       "status": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "(1,2)_1/2:1"
+      },
+      "S8": {
+       "id": "P9.STRUCT79.S8",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S9": {
+       "id": "P9.STRUCT79.S9",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 1,
+       "witness": "su3+u1em:9"
+      },
+      "S10": {
+       "id": "P9.STRUCT79.S10",
+       "status": "NO_GO[NO_GO_SCOPED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      },
+      "S11": {
+       "id": "P9.STRUCT79.S11",
+       "status": "NO_GO[UNDERDETERMINED]",
+       "code": 3,
+       "comparator": 0,
+       "witness": "-"
+      }
+     }
+    }
+   }
+  }
+ },
+ "author_plus_single_extension_gate": {
+  "A1.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "A3.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "H1": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "H2": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "N_DIST.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "S11_ALG": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "S11_DYN": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "SEL_B.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "T_COLL.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X10-SEL": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X10.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X10.P8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X10.P9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X11": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X12.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X12.P8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X12.P9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X13": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X14": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X15": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X16.P1": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X16.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X16.P8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X16.P9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X17": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X18.P1": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X18.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X18.P8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X18.P9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X19": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X1b": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X2": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X20.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X20.P8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X20.P9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X21.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X21.P8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X21.P9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X22.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X22.P8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X22.P9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X22_BG.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X22_CFG.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X23a.P8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X23a.P9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X23b.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X23b.P8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X23b.P9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X24.P1": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X25": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X26.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X27_FOLD.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X5": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X6": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X7a": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X7b": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X8": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X9": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X_GAUGE.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X_MAXISO.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "X_TENSOR.P7": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  },
+  "Y1": {
+   "P1": "BLOCKED",
+   "P7": "BLOCKED",
+   "P8": "BLOCKED",
+   "P9": "BLOCKED"
+  }
+ },
+ "repair_sets": {
+  "P1": {
+   "minimal_sets": [
+    [
+     "H1",
+     "X16.P1",
+     "X17",
+     "X5",
+     "X6",
+     "X7a",
+     "X7b",
+     "Y1"
+    ],
+    [
+     "H1",
+     "X17",
+     "X5",
+     "X6",
+     "X7a",
+     "X7b",
+     "X8",
+     "Y1"
+    ]
+   ],
+   "minimum_cardinality": 8,
+   "minimum_cardinality_sets": [
+    [
+     "H1",
+     "X16.P1",
+     "X17",
+     "X5",
+     "X6",
+     "X7a",
+     "X7b",
+     "Y1"
+    ],
+    [
+     "H1",
+     "X17",
+     "X5",
+     "X6",
+     "X7a",
+     "X7b",
+     "X8",
+     "Y1"
+    ]
+   ],
+   "note": "minimal = every antichain member; minimum = members of least cardinality"
+  },
+  "P7": {
+   "minimal_sets": [
+    [
+     "SEL_B.P7",
+     "X10.P7",
+     "X14",
+     "X16.P7",
+     "X_GAUGE.P7",
+     "X_TENSOR.P7"
+    ],
+    [
+     "A1.P7",
+     "A3.P7",
+     "SEL_B.P7",
+     "X10.P7",
+     "X16.P7",
+     "X23a.P7",
+     "X_GAUGE.P7",
+     "X_TENSOR.P7"
+    ],
+    [
+     "A1.P7",
+     "N_DIST.P7",
+     "SEL_B.P7",
+     "T_COLL.P7",
+     "X10.P7",
+     "X16.P7",
+     "X23a.P7",
+     "X_GAUGE.P7",
+     "X_TENSOR.P7"
+    ],
+    [
+     "A3.P7",
+     "SEL_B.P7",
+     "X10.P7",
+     "X16.P7",
+     "X22.P7",
+     "X23a.P7",
+     "X23b.P7",
+     "X_GAUGE.P7",
+     "X_TENSOR.P7"
+    ],
+    [
+     "N_DIST.P7",
+     "SEL_B.P7",
+     "T_COLL.P7",
+     "X10.P7",
+     "X16.P7",
+     "X22.P7",
+     "X23a.P7",
+     "X23b.P7",
+     "X_GAUGE.P7",
+     "X_TENSOR.P7"
+    ]
+   ],
+   "minimum_cardinality": 6,
+   "minimum_cardinality_sets": [
+    [
+     "SEL_B.P7",
+     "X10.P7",
+     "X14",
+     "X16.P7",
+     "X_GAUGE.P7",
+     "X_TENSOR.P7"
+    ]
+   ],
+   "note": "minimal = every antichain member; minimum = members of least cardinality"
+  },
+  "P8": {
+   "minimal_sets": [],
+   "minimum_cardinality": null,
+   "minimum_cardinality_sets": [],
+   "note": "no repair set: the gate is BLOCKED in the all-extensions column (terminal blocker)"
+  },
+  "P9": {
+   "minimal_sets": [],
+   "minimum_cardinality": null,
+   "minimum_cardinality_sets": [],
+   "note": "no repair set: the gate is BLOCKED in the all-extensions column (terminal blocker)"
+  }
+ },
+ "n_gates": {
+  "author": {
+   "derived": 0,
+   "conditional": 0,
+   "fail": 54
+  },
+  "all_extensions": {
+   "derived": 0,
+   "conditional": 18,
+   "fail": 36
+  }
+ },
+ "deferred_unpassed": [
+  "S9-DYN",
+  "S10-COMP (dynamics beyond the invariant class)",
+  "S11-DYN"
+ ],
+ "note": "STRUCT never promotes N-gates; P2-P6 keep their Session 71 STRUCT nodes; structural mode (AD-13); CORRESPONDENCE nodes never enter a STRUCT cone; NTS = all extensions minus the PR-TS-1 TARGET_SHAPED set."
+}

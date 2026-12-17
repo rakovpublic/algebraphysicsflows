@@ -1,0 +1,56 @@
+{
+ "session": 79,
+ "source": "docs/prompts/SESSION79_PROMPT_T4491-T4660.md section 0.15 (verbatim) and section 0.7 (register v14)",
+ "given_utc": "2026-12-17",
+ "binding": true,
+ "section_0_15_verbatim": "## 0.15 Author Decision Inputs — binding\n\nCommit verbatim as `docs/audit/AUTHOR_DECISIONS_S79.json`. Carried decisions AD-1..AD-17 are unchanged. New AD-18..AD-22 are answered YES below and are binding for evaluation. Adoption of the four new EXT entries remains NONE unless separately ratified; a decision to evaluate a premise is not adoption.\n\n### Carried decisions\n\n| ID | Decision |\n|---|---|\n| AD-1 | Saturation does not imply purity. |\n| AD-2 | X23a is an author definition. |\n| AD-3 | Historical only. |\n| AD-4 | X25 is NONE. |\n| AD-5 | X17 not adopted. |\n| AD-6 | Native family search; no three-copy adoption. |\n| AD-7 | Consolidation unchanged. |\n| AD-8 | Links are not native unless path, section and connection are derived from path data. |\n| AD-9 | Free signs remain open in X26.P7; no new sign work. |\n| AD-10 | Induced actions historical only; no induced-action work. |\n| AD-11 | YES: S11-ALG is structural gate; S11-DYN deferred. Native carrier and complete inventory required. |\n| AD-12 | NO: labels are not pure by definition; A1 is not a definition. Any later full-field definition is AUTHOR_DEFINITION, never native. |\n| AD-13 | Structural mode; no new dynamics. |\n| AD-14 | Evaluate X22-CFG and X22-BG; adopt neither. X22-CFG: tangent variations only. X22-BG: ambient W-valued selector retained, selected background pure; normal fluctuations are candidate carrier, not automatically native. |\n| AD-15 | NO to X-MAXISO adoption. Test all star types; keep NONE. |\n| AD-16 | YES to D1-1F classification only. S6 separately reported and unchanged; no gate promotion or derived-SM claim. |\n| AD-17 | Synthesis fold-address picture as CORRESPONDENCE only; X27.FOLD candidate, adoption NONE; cannot redefine hard core. |\n\n### New decisions (binding defaults and author answers)\n\n| ID | Question | Binding answer |\n|---|---|---|\n| AD-18 | Split S9 like S11: S9-ALG structural gate, S9-DYN vacuum existence/signs/minimisation deferred? | **YES.** S9-ALG is little group of a nonzero doublet direction, orbit, coset directions and Q. S9-DYN remains excluded. |\n| AD-19 | Split S10: S10-ALG global principal bundle/torsor, local gauge law and independent G″ link field under X-GAUGE; S10-COMP recorded separately? | **YES.** X-GAUGE adoption NONE; classify generic schema versus P7 instantiation. Torsor/link field conditional on X-GAUGE unless native construction independently proved. |\n| AD-20 | Replace graviGUT fermion MAP (a) with matter in S_L ⊗ W for D-AX evaluation? | **YES.** Product Spin(1,3) × G″ action; X-TENSOR is an independent field premise, not a native CCDR result. MAP (a) remains flagged inconsistent with Lorentz × gauge commutation. |\n| AD-21 | Add report classifications D-AX / D-AX-1F? | **YES.** Report classifications only; no gate promotion, STRUCTURAL_SM_DERIVED claim or N-gate effect. |\n| AD-22 | Fix premise-class criteria PR-TS-1 before evaluation; author ratifies final table? | **YES, with anti-laundering rule.** Classify mathematical content/rationale, not premise name. Author ratification cannot convert TARGET_SHAPED into GENERIC. Universal schema and target-specific instantiation must be classified separately. |\n\nDependent task records must carry the relevant decision and branch. AD-18..AD-22 do not authorize adoption of N-DIST, SEL-B, X-GAUGE, X-TENSOR or any other extension. Only explicit author adoption changes the register.",
+ "decisions": {
+  "AD-1": "Saturation does not imply purity.",
+  "AD-2": "X23a is an author definition (affine Whitney interpolation); it is not retroactively native.",
+  "AD-3": "Historical only; superseded for the operative structural gate by AD-11. Preserve old records.",
+  "AD-4": "X25 NONE; native carrier must be proved before use.",
+  "AD-5": "X17 not adopted.",
+  "AD-6": "Native family search; no three-copy adoption.",
+  "AD-7": "Consolidation in section 0.7.",
+  "AD-8": "Links are not native unless path, section and connection are derived from the path's data.",
+  "AD-9": "Free signs stay open in X26.P7; no new sign work in this session.",
+  "AD-10": "Induced actions are historical only; no induced-action work in this session.",
+  "AD-11": "YES: S11-ALG is the structural gate. Scenario A is S11-DYN, unpassed. A native carrier and complete inventory are required.",
+  "AD-12": "NO: labels are not pure by definition; A1 is not a definition. A later full-field definition would be AUTHOR_DEFINITION, never native.",
+  "AD-13": "Structural mode; no new dynamics.",
+  "AD-14": {
+   "question": "Is purity a constraint on all configurations (X22-CFG) or only on the selected background (X22-BG)?",
+   "answer": "EVALUATE BOTH BRANCHES; ADOPT NEITHER",
+   "detail": "X22-CFG: variations tangent to the cone; still test tangent representation. X22-BG: ambient W-valued bosonic selector space retained, selected background pure; test normal fluctuations as a candidate bosonic carrier. X22-BG is not automatically native.",
+   "author_state": "NONE"
+  },
+  "AD-15": {
+   "question": "Adopt X-MAXISO as the source of A3?",
+   "answer": "NO",
+   "detail": "Test exactly what it implies, all admitted star types and the look-elsewhere issue. Keep adoption NONE.",
+   "author_state": "NONE"
+  },
+  "AD-16": {
+   "question": "Accept D1-1F as a close-out report classification?",
+   "answer": "YES, classification only",
+   "detail": "S6 remains separately reported and unchanged; D1 is still reported independently. D1-1F is never a gate promotion or a derived-SM claim."
+  },
+  "AD-17": {
+   "question": "May the fold-address picture enter as a labelled dictionary and as a candidate extension?",
+   "answer": "YES, limited",
+   "detail": "Synthesis dictionary as CORRESPONDENCE only; X27.FOLD is preregistered and tested, adoption NONE. It cannot redefine the CCDR hard core.",
+   "author_state": "NONE"
+  },
+  "AD-18": "YES. Split S9 like S11: S9-ALG (little group of a nonzero doublet direction, single orbit, coset directions, electric-charge generator Q) is the structural gate; S9-DYN (vacuum existence, signs, minimisation) remains excluded.",
+  "AD-19": "YES. Split S10: S10-ALG = global principal bundle/torsor, local gauge law and an independent G''-valued link field under X-GAUGE; S10-COMP (configuration-derived composite connection) recorded separately. X-GAUGE adoption NONE; classify generic schema versus P7 instantiation. Torsor/link field conditional on X-GAUGE unless a native construction is independently proved.",
+  "AD-20": "YES. Replace graviGUT fermion MAP (a) with matter in S_L (x) W for D-AX evaluation. Product Spin(1,3) x G'' action; X-TENSOR is an independent field premise, not a native CCDR result. MAP (a) remains flagged inconsistent with Lorentz x gauge commutation.",
+  "AD-21": "YES. Add report classifications D-AX / D-AX-1F. Report classifications only; no gate promotion, STRUCTURAL_SM_DERIVED claim or N-gate effect.",
+  "AD-22": "YES, with anti-laundering rule. Fix premise-class criteria PR-TS-1 before evaluation; author ratifies final table. Classify mathematical content/rationale, not premise name. Author ratification cannot convert TARGET_SHAPED into GENERIC. Universal schema and target-specific instantiation must be classified separately."
+ },
+ "provenance": {
+  "AD-1..AD-17": "carried unchanged from AUTHOR_DECISIONS_S78.json",
+  "AD-18..AD-22": "author answers of 17 Dec 2026 for Session 79 (all YES; AD-22 with the stricter anti-laundering rule)"
+ },
+ "branch_rule": "Every dependent task records the relevant decision and branch (S9-ALG/S9-DYN, S10-ALG/S10-COMP, X-TENSOR vs MAP (a), D-AX/D-AX-1F, PR-TS-1 class).",
+ "rule": "AD-18..AD-22 do not authorize adoption of N-DIST, SEL-B, X-GAUGE, X-TENSOR or any other extension. Only explicit author adoption changes the register. Computation never changes adoption."
+}

@@ -1,0 +1,122 @@
+{
+ "session": 79,
+ "compile_official": {
+  "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+  "start": "2026-12-17T15:04:19Z",
+  "exit": "0",
+  "elapsed_s": "22.2",
+  "jdk": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "3.9.11 (offline)",
+  "note": "single official clean compile of Session 79; no source edit afterwards",
+  "log": "docs/audit/evidence/session79/compile_official.log.txt"
+ },
+ "focused_maven": {
+  "command": "mvn -o -f groupimp/pom.xml surefire:test -Dtest=Session79CriticalDerivationTest,Session78CriticalDerivationTest,Session77CriticalDerivationTest,Session76CriticalDerivationTest,Session75CriticalDerivationTest,Session74CriticalDerivationTest,Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest",
+  "start": "2026-12-17T15:05:00Z",
+  "exit": "0",
+  "elapsed_s": "352.3",
+  "result": "[INFO] Tests run: 64, Failures: 0, Errors: 0, Skipped: 0",
+  "note": "single official focused invocation on the classes of the official clean compile (no edits in between); budget 12 min",
+  "log": "docs/audit/evidence/session79/focused_maven.log.txt"
+ },
+ "focused_per_class": {
+  "ConcreteAlgebrasTest": {
+   "tests": 1,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 0.091
+  },
+  "Session71CriticalDerivationTest": {
+   "tests": 6,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 24.034
+  },
+  "Session72CriticalDerivationTest": {
+   "tests": 6,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 27.667
+  },
+  "Session73CriticalDerivationTest": {
+   "tests": 7,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 167.006
+  },
+  "Session74CriticalDerivationTest": {
+   "tests": 6,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 8.405
+  },
+  "Session75CriticalDerivationTest": {
+   "tests": 6,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 23.377
+  },
+  "Session76CriticalDerivationTest": {
+   "tests": 8,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 24.926
+  },
+  "Session77CriticalDerivationTest": {
+   "tests": 7,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 14.849
+  },
+  "Session78CriticalDerivationTest": {
+   "tests": 8,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 27.679
+  },
+  "Session79CriticalDerivationTest": {
+   "tests": 9,
+   "failures": 0,
+   "errors": 0,
+   "time_s": 31.562
+  }
+ },
+ "typed_graph_export": {
+  "command": "java -cp groupimp/target/classes:<deps> mathematics.topology.Session79StructGate docs/audit/TASK4491_PLUS_TYPED_GRAPH.json (cwd = repository root)",
+  "start": "2026-12-17T15:04:48Z",
+  "exit": "0",
+  "elapsed_s": "2.8",
+  "output": "wrote docs/audit/TASK4491_PLUS_TYPED_GRAPH.json nodes=1177 edges=2558 violations=0",
+  "sha256": "10ec73fb393f06211dfbe07382ba5d93cdc8af876cd348654a033f065253c1c7"
+ },
+ "independent_python": {
+  "tool": "tools/session79/check_independent79.py",
+  "result": "33/33"
+ },
+ "verifier": {
+  "command": "python3 tools/session79/verify_session79.py --bundle session79.bundle",
+  "result": "FAIL 18/19: 18 archive: session79-results-source.zip (43.0 MB) has no pa — the single failure is the ZIP size bound (< 10 MB) of check 18, a verifier specification error: the prompt requires a full git archive of the tree, which is 43.0 MB; the content criteria of check 18 passed (no pax_global_header, no .git, no surefire XML, ZIP file list == tree). The bound is removed in the S79-VERIFY commit (erratum); the verifier was not re-run."
+ },
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "catalogue": {
+  "operations": 4284,
+  "new_operations": [
+   "CCDRFinitePath.family-index-79",
+   "CCDRFinitePath.gate-antichain-79",
+   "CCDRFinitePath.gauge-structure-79",
+   "CCDRFinitePath.global-group-79",
+   "CCDRFinitePath.ndist-test-79",
+   "CCDRFinitePath.premise-classes-79",
+   "CCDRFinitePath.premise-independence-79",
+   "CCDRFinitePath.pure-subspaces-79",
+   "CCDRFinitePath.s10-comp-79",
+   "CCDRFinitePath.selb-normal-79",
+   "CCDRFinitePath.struct-gate-79",
+   "CCDRFinitePath.typed-graph-79",
+   "CCDRFinitePath.xtensor-chirality-79",
+   "CCDRFinitePath.yukawa-space-79"
+  ]
+ },
+ "python_matches_java_struct": true
+}

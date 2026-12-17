@@ -1,0 +1,390 @@
+{
+ "tool": "tools/session79/check_independent79.py",
+ "passed": 33,
+ "total": 33,
+ "checks": [
+  {
+   "check": "model: Clifford relations on Lambda(C^5), symmetric so(10)-equivariant q: W x W -> C^10 found",
+   "pass": true,
+   "equivariance_defect": 1.9860273225978185e-15
+  },
+  {
+   "check": "frame: e1, e2, f1 pure; q(e1, e2) = 0 (colinear: e1 + t e2 pure); q(e1, f1) != 0, h(e1, f1) = 0 (orthogonal)",
+   "pass": true
+  },
+  {
+   "check": "baseline T4168 stabilisers: so10 e1 24 (su5), so10 line 25 (u5), point+line 12; in k = so10 + u1: vector 25, line 26, point+line 13",
+   "pass": true,
+   "dims": [
+    24,
+    25,
+    12,
+    25,
+    26,
+    13
+   ]
+  },
+  {
+   "check": "baseline T4169 commutant of so(10) on W = C (real dim 2): the only native complex structure is i; no native object selects e1, J or a line",
+   "pass": true,
+   "real_dim": 2
+  },
+  {
+   "check": "baseline T4267 primitive hypercharge from the faithful lattice (gcd over W + A0, no multiplicity normalisation): W {-4:3, -3:2, 0:1, 1:6, 2:3, 6:1}, A0 {+-3:2, +-2:3}, gcd 1",
+   "pass": true,
+   "W": {
+    "-4": 3,
+    "-3": 2,
+    "0": 1,
+    "1": 6,
+    "2": 3,
+    "6": 1
+   },
+   "A0": {
+    "-3": 2,
+    "-2": 3,
+    "2": 3,
+    "3": 2
+   }
+  },
+  {
+   "check": "baseline T4266 six g''-sectors of W (distinct primitive charges) with dims {1, 1, 2, 3, 3, 6}",
+   "pass": true,
+   "dims": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    6
+   ]
+  },
+  {
+   "check": "baseline T4268 anomaly traces on W: tr Y = 0, tr Y^3 = 0, tr Y X^2 = 0 and tr X^3 = 0 for X in [g'', g'']",
+   "pass": true,
+   "trY": 0.0,
+   "trY3": 2.842170943040401e-14,
+   "mixed": 1.0771032778577837e-14,
+   "cubic": 8.531077575364012e-14
+  },
+  {
+   "check": "baseline T4270 u(1)_em = centre of Stab_g''(Higgs doublet vector) (dim 9 = su3 + u1): 3Q multiplicities on W {-3:1, -2:3, -1:3, 0:2, 1:3, 2:3, 3:1}",
+   "pass": true,
+   "stab": 9,
+   "counts": {
+    "-3": 1,
+    "-2": 3,
+    "-1": 3,
+    "0": 2,
+    "1": 3,
+    "2": 3,
+    "3": 1
+   }
+  },
+  {
+   "check": "baseline T4273 z_so10(g'') dim 2; unique B-L (kills the A0 doublets); primitive B-L per 6Y sector {-3:-3, 2:-1, -4:-1, 1:1, 6:3, 0:3}",
+   "pass": true,
+   "zso": 2,
+   "BL": {
+    "0": 3,
+    "6": 3,
+    "1": 1,
+    "-4": -1,
+    "2": -1,
+    "-3": -3
+   }
+  },
+  {
+   "check": "T4331/T4332 stabiliser conventions (so10 / k) for the eight data e1, [e1], l, (e1,l), ([e1],l), ([e1],[e2]), (e1,e2), (e1,[e2])",
+   "pass": true,
+   "dims": {
+    "e1": [
+     24,
+     25
+    ],
+    "[e1]": [
+     25,
+     26
+    ],
+    "l": [
+     15,
+     16
+    ],
+    "(e1,l)": [
+     12,
+     13
+    ],
+    "([e1],l)": [
+     13,
+     14
+    ],
+    "([e1],[e2])": [
+     13,
+     14
+    ],
+    "(e1,e2)": [
+     11,
+     12
+    ],
+    "(e1,[e2])": [
+     12,
+     13
+    ]
+   }
+  },
+  {
+   "check": "T4338 Stab_so10(l) 15 = derived 14 + centre 1; derived = su3 (8) + su2_L (3) + su2_R (3); commutant of the derived algebra on W real dim 8 (four distinct irreducibles); su2_L in g'', su2_R cap g'' = 0",
+   "pass": true,
+   "stab": 15,
+   "derived": 14,
+   "centre": 1,
+   "dims": [
+    8,
+    3,
+    3
+   ],
+   "commutant_real": 8
+  },
+  {
+   "check": "T4340 Y = -T3R + (B-L)/2 with T3R normalised +1/2 on e1 (S70 labels): T3R := (B-L)/2 - Y lies in the derived algebra of Stab(l) (Y does not); T3R(e1) = 1/2, T3R(e2) = -1/2, Y(e1) = 0, Y(e2) = 1, B-L(e1) = B-L(e2) = 1; T3R = 0 on the L and Q sectors",
+   "pass": true,
+   "t3_e1": 0.5000000000000001,
+   "t3_e2": -0.5000000000000016
+  },
+  {
+   "check": "T4392 T_e C = ker q(e1, .) has dim 11 = dim k_C e1 (equal subspaces); rank q(e1, .) = 5; tangent 6Y content {0, 6, -4 x3, 1 x6} (nu^c, e^c, u^c, Q: no colour-singlet doublet); normal 6Y {-3 x2, 2 x3}",
+   "pass": true,
+   "tangent": [
+    -4,
+    -4,
+    -4,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    6
+   ],
+   "normal": [
+    -3,
+    -3,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "check": "T4393 normal quotient: doublet Y = -1/2, B-L = -1 (L-like); triplet Y = 1/3, B-L = -1/3 (d^c-like)",
+   "pass": true
+  },
+  {
+   "check": "T4393/T4395 q-image q(e1, W) in A0: B-L labels {0, 0 (doublet), 2/3 x3 (triplet)} so the quotient -> image map shifts B-L by BL(e1) = 1 on the doublet; the A0 doublet projector has rank 2 on the image",
+   "pass": true,
+   "bl_image": [
+    -0.0,
+    0.0,
+    0.666667,
+    0.666667,
+    0.666667
+   ],
+   "rank_PD": 2
+  },
+  {
+   "check": "T4507 full-W weight graph: 16 weights (multiplicity one), 80 q-orthogonal pairs, deg(e1) = 10, T_e1 = 11; maximal q-isotropic weight cliques 56 (16 of size 5, 40 of size 4), all totally pure, 15 through e1",
+   "pass": true,
+   "pairs": "80",
+   "cliques": 56,
+   "sizes": {
+    "5": 16,
+    "4": 40
+   },
+   "through_e1": 15
+  },
+  {
+   "check": "T4507/T4518 the line l = span(e1, e2) lies in pure planes: weights q-orthogonal to e1 and e2 exist (6); span(e1, e2, w_c) is totally pure",
+   "pass": true,
+   "plane_weights": 6
+  },
+  {
+   "check": "T4506/T4510 plane countermodel on cylinder complexes (V, E, T) = (9, 21, 12), (12, 30, 18), (16, 40, 24): moment labels e1 + t e2 + t^2 w_c satisfy A1, N-DIST and X23b (affine fillings pure) but every vertex violates A3 (star rank 3) and T-COLL fails",
+   "pass": true,
+   "data": [
+    {
+     "V": 9,
+     "E": 21,
+     "T": 12,
+     "A1": true,
+     "NDIST": true,
+     "X23b": true,
+     "A3": false,
+     "TCOLL": false,
+     "maxrank": 3,
+     "violA3": 9
+    },
+    {
+     "V": 12,
+     "E": 30,
+     "T": 18,
+     "A1": true,
+     "NDIST": true,
+     "X23b": true,
+     "A3": false,
+     "TCOLL": false,
+     "maxrank": 3,
+     "violA3": 12
+    },
+    {
+     "V": 16,
+     "E": 40,
+     "T": 24,
+     "A1": true,
+     "NDIST": true,
+     "X23b": true,
+     "A3": false,
+     "TCOLL": false,
+     "maxrank": 3,
+     "violA3": 16
+    }
+   ]
+  },
+  {
+   "check": "T4509 premise independence (own models): line labels A1+N-DIST+A3; constant labels A1+A3 without N-DIST; labels on the non-pure line span(e1, f1) N-DIST+A3 without A1; plane labels A1+N-DIST without A3 (above)",
+   "pass": true
+  },
+  {
+   "check": "T4531 erratum: X22 (rank-one labels) + X23a (affine interpolation) + X23b (pure fillings) do not imply one line per star (plane model)",
+   "pass": true
+  },
+  {
+   "check": "T4512-T4514 exp(2 pi i Y0 / 6) acts on every W and A0 sector as an element of Z(SU3) x Z(SU2) (Q: zeta (-1) with zeta^3 = 1; u^c, d^c: conj zeta; L: -1; singlets 1; A0 doublets -1, triplets zeta^{+-1}) and has order 6: Gamma = Z6, Y0 = 6Y primitive",
+   "pass": true,
+   "order": 6
+  },
+  {
+   "check": "T4516 SU(2)_L doublets on W: 4 (L + 3 Q; even, no global anomaly); traces vanish (baseline T4268)",
+   "pass": true
+  },
+  {
+   "check": "T4562 g'' preserves T_e C (11) and acts on N_e = W / T_e C (5); End_g''(N_e) = 2 (doublet + triplet, distinct)",
+   "pass": true,
+   "end": 2
+  },
+  {
+   "check": "T4563 Hom_g''(W W N_e, C) = 8 (Sym 4, Lambda 4); with the conjugate carrier 9 (Sym 5, Lambda 4)",
+   "pass": true,
+   "N": [
+    8,
+    4,
+    4
+   ],
+   "Nbar": [
+    9,
+    5,
+    4
+   ]
+  },
+  {
+   "check": "T4594 Majorana structure: g''-invariant bilinears on W: symmetric 1 (supported on the 6Y = 0 singlet), antisymmetric 0; k-invariant symmetric 0; Lorentz (1/2, 0): symmetric 0, antisymmetric 1 (Grassmann sign needs the symmetric internal form)",
+   "pass": true,
+   "dims": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "check": "T4589 MAP-L: centraliser of g'' in k is 3-dim and Abelian, so no nonzero so(1,3) -> k commuting with g'' (so(1,3) is perfect)",
+   "pass": true
+  },
+  {
+   "check": "T4587 chirality: a generic element of g'' has spectrum on W different from its negative (W not isomorphic to W*), so S_L (x) W is chiral; one declared carrier gives net index 1; the only symmetric invariant (T4594) lives on the self-conjugate 6Y = 0 singlet, so it pairs no non-singlet sector",
+   "pass": true
+  },
+  {
+   "check": "T4536-T4544 S10-ALG under X-GAUGE (own links): links exp(X), X in g'', fix e1; two links do not commute; plaquette holonomy covariant under vertex gauge maps; [g'', g''] has dim 11 and a link exp(s Y) adds the centre, so the curvature algebra is all of g'' (12); strip [3,3]: (V, E, T) = (9, 21, 12), b1 = 1, b2 = 0, no torsion (mod 2, 3, 5, 7 ranks), so H^2(X; Z) = 0 and the G''-bundle is trivial; gauge dim 12V - 1 = 107, link space 12E = 252, moduli 12(E - V) + 1 = 145; X-GAUGE countermodel: the same labels carry trivial and non-trivial links",
+   "pass": true,
+   "derived": 11,
+   "b": [
+    1,
+    0
+   ],
+   "dims": [
+    107,
+    252,
+    145
+   ]
+  },
+  {
+   "check": "T4561 SEL-B (own feature model, 216 models): SEL-B => X22-BG; SEL-B and X-TENSOR => X20; SEL-B alone does not imply X20; X22-BG and X20 and A1 do not imply SEL-B (the 2 separating models differ only in the Lorentz-scalar clause): strict implication, not equivalence",
+   "pass": true
+  },
+  {
+   "check": "T4607/T4615 Brauer-Klimyk (own D5 code): multiplicity of W in W (x) k = 2, in W (x) W (x) W* = 3, in W (x) k (x) k = 6, in W (x) W = 0 (bounded-degree composites, not independent species)",
+   "pass": true,
+   "mult": [
+    2,
+    3,
+    6,
+    0
+   ]
+  },
+  {
+   "check": "T4642 gate v14 re-propagation (own encoding + own antichains): antichain nonempty <=> all-extension pass on all 1177 nodes; P7 all-extension S1-S11 CONDITIONAL; NTS column UNDERDETERMINED for S1-S11 and GATE; minimal target-shaped set size 1 ({A3} for S1-S5, S7-S11; {X16.P7} for S6); NTS + A3 closure: all but S6 CONDITIONAL",
+   "pass": true,
+   "mismatches": [],
+   "nts": {
+    "1": "UNDERDETERMINED",
+    "2": "UNDERDETERMINED",
+    "3": "UNDERDETERMINED",
+    "4": "UNDERDETERMINED",
+    "5": "UNDERDETERMINED",
+    "6": "UNDERDETERMINED",
+    "7": "UNDERDETERMINED",
+    "8": "UNDERDETERMINED",
+    "9": "UNDERDETERMINED",
+    "10": "UNDERDETERMINED",
+    "11": "UNDERDETERMINED",
+    "GATE": "UNDERDETERMINED"
+   },
+   "col4": [
+    "CONDITIONAL",
+    "CONDITIONAL",
+    "CONDITIONAL",
+    "CONDITIONAL",
+    "CONDITIONAL",
+    "BLOCKED",
+    "CONDITIONAL",
+    "CONDITIONAL",
+    "CONDITIONAL",
+    "CONDITIONAL",
+    "CONDITIONAL"
+   ]
+  },
+  {
+   "check": "T4503/T4630 premise classes re-derived from the PR-TS-1 rule and this file's feature table: 66 EXT, 0 unclassified; T-COLL, A3, X14, X16, H1 TARGET_SHAPED; A1, N-DIST, SEL-B, X-GAUGE, X-TENSOR GENERIC; X23a.P7 AUTHOR_DEFINITION; no author-enabled premise TARGET_SHAPED",
+   "pass": true,
+   "classes": {
+    "GENERIC": 30,
+    "TARGET_SHAPED": 24,
+    "CONVENTION": 10,
+    "AUTHOR_DEFINITION": 2
+   },
+   "unclassified": []
+  },
+  {
+   "check": "T4646 P8/P9 S1, S2, S11 fail at the line rule (P8 NO_GO_SCOPED / P9 UNDERDETERMINED terminal blockers); P1 S9-ALG / S11-ALG need H1 (TARGET_SHAPED): NTS UNDERDETERMINED",
+   "pass": true,
+   "p8": {
+    "1": "BLOCKED",
+    "2": "BLOCKED",
+    "11": "BLOCKED"
+   },
+   "p1": {
+    "9": "UNDERDETERMINED",
+    "11": "UNDERDETERMINED"
+   }
+  }
+ ]
+}

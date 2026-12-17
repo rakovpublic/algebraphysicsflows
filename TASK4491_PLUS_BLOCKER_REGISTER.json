@@ -1,0 +1,77 @@
+{
+ "session": 79,
+ "blocked": [
+  {
+   "task": "T4549",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P8",
+   "missing_object_and_reason": "P8 / P9 S10-ALG on own data: BLOCKED_WITH_EXACT_REASON. Missing object: a selected frame (e1, l) on P8 / P9 (their line rules are NO_GO_SCOPED / UNDERDETERMINED, T4524), without which there is no structure group G'' to build a torsor over; no own X-GAUGE premise exists and MAP.SHARED does not carry the P7 bundle. Indispensable: a gauge structure group needs a stabiliser.",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4597",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P8",
+   "missing_object_and_reason": "P8 / P9 fermionic realisation: BLOCKED_WITH_EXACT_REASON. Missing object: an own fermionic carrier premise (X-TENSOR.P8 / .P9 is not in register v14), and MAP.SHARED does not carry the P7 carrier. Indispensable: a realised fermion field needs a carrier.",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4616",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P9",
+   "missing_object_and_reason": "X16.P8 / X16.P9: BLOCKED_WITH_EXACT_REASON. Missing object: an own fermionic carrier on P8 / P9 (T4597), so no multiplicity can be defined; X16.Pk is TARGET_SHAPED and NONE; no P7 multiplicity is imported.",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4639",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P1",
+   "missing_object_and_reason": "P1 terminal row: all-extensions CONDITIONAL (X7a, X7b; S9-ALG / S11-ALG need H1); NTS UNDERDETERMINED except S10 (CONDITIONAL_ON[X17]). MAP.CDT_dynamics->P7: BLOCKED_WITH_EXACT_REASON - missing object: a map from CDT dimensions to P7 internal directions, which no P1 datum supplies; the hypercharge ray is not native (X7a TARGET_SHAPED) and the KD index is 0 (T4596).",
+   "next_dependency": "none"
+  }
+ ],
+ "open": [],
+ "p7_star_blocked": [],
+ "struct_blockers_author": {
+  "P1": [
+   "P1.L1.taste_reduction_native",
+   "P1.L2.kd_real_structure",
+   "P1.L3.hypercharge_ray_native",
+   "P1.L3.local_gauge_fields",
+   "P1.L4.one_higgs_doublet",
+   "P1.L5.family_index_native",
+   "P1.L6.yukawa_nonuniversal"
+  ],
+  "P7": [
+   "P7.L1.bosonic_carrier73",
+   "P7.L2.tripotent_native71",
+   "SHARED.families75",
+   "X.SEL_B.P7",
+   "X.X14",
+   "X.X_GAUGE.P7",
+   "X.X_TENSOR.P7"
+  ],
+  "P8": [
+   "P8.L1.bosonic_carrier73",
+   "P8.L1.vertex_connection71",
+   "P8.L2.bd_orbits71",
+   "P8.L4.line_rule74",
+   "SHARED.ewsb_vacuum71",
+   "SHARED.families74",
+   "SHARED.selection_types71",
+   "SHARED.sh2_orientation74",
+   "X.X20.P8"
+  ],
+  "P9": [
+   "P9.L1.bosonic_carrier73",
+   "P9.L1.local_covariance71",
+   "P9.L2.tripotent_native71",
+   "P9.L4.line_rule74",
+   "SHARED.ewsb_vacuum71",
+   "SHARED.families74",
+   "SHARED.selection_types71",
+   "SHARED.sh2_orientation74",
+   "X.X20.P9"
+  ]
+ }
+}

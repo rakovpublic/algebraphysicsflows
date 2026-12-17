@@ -1,0 +1,58 @@
+{
+ "session": 79,
+ "final_premise_set": [
+  "A1",
+  "A3",
+  "X23a",
+  "X10",
+  "SEL_B",
+  "X_GAUGE",
+  "X_TENSOR",
+  "X16"
+ ],
+ "countermodels": {
+  "A1": {
+   "countermodel": "edge with a non-pure-pair label (B != 0); A3, N-DIST, X23a, X10 hold",
+   "row": "4509 (premise-independence-79)"
+  },
+  "A3": {
+   "countermodel": "[3,3] strip with moment labels: A1 and N-DIST hold, star rank 3",
+   "row": "14509"
+  },
+  "N_DIST": {
+   "countermodel": "edge with proportional labels (e1, 3 e1): A1 and A3 hold",
+   "row": "24509"
+  },
+  "X23a": {
+   "countermodel": "cone-valued, non-affine interpolation inside the pure plane",
+   "row": "34509"
+  },
+  "X10": {
+   "countermodel": "conjugate frame g(e1, l), g in K: same stabiliser dimensions and spectra, different frame",
+   "row": "44509 (with S78 T4336)"
+  },
+  "T_COLL": {
+   "countermodel": "not independent of A3 given N-DIST (equivalent, T4508); independent of A1 + N-DIST (row 14509 model violates it)",
+   "row": "4508, 14509"
+  },
+  "SEL_B": {
+   "countermodel": "feature model with no selector field (all other premises hold)",
+   "row": "4561 (selb-normal-79, 216 models)"
+  },
+  "X_GAUGE": {
+   "countermodel": "trivial versus non-trivial links on fixed labels (both satisfy the selection and carrier premises)",
+   "row": "4540 (gauge-structure-79)"
+  },
+  "X_TENSOR": {
+   "countermodel": "model with no fermionic field",
+   "row": "4589 (xtensor-chirality-79) / independence argument"
+  },
+  "X16": {
+   "countermodel": "one-family model nu = 1",
+   "row": "4607 (family-index-79)"
+  }
+ },
+ "joint_row": "54509 (combined consistency of the selection countermodels)",
+ "limitation": "selection countermodels are relative to the fixed native theory and the other selection premises; no joint model violating two selection premises at once (T4629, PARTIALLY_PROVEN)",
+ "carrier_premises": "SEL-B, X-GAUGE, X-TENSOR concern different fields: product models give joint independence"
+}

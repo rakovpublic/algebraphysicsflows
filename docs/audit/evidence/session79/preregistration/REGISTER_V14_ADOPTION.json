@@ -1,0 +1,80 @@
+{
+ "schema": "extension-register v14 (pre-registration snapshot; adoption states and proposed premise classes only)",
+ "session": 79,
+ "carried_from_v13": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL (alpha > 7/12)",
+  "X4": "ADOPTED",
+  "X23a.P7": "AUTHOR_DEFINITION (AD-2)",
+  "NATIVE_RESOLUTION": [
+   "X11",
+   "X15",
+   "X19"
+  ],
+  "NONE": [
+   "X10-SEL",
+   "X16.Pk",
+   "X17",
+   "X20.Pk",
+   "X22.Pk",
+   "X22-CFG.P7",
+   "X22-BG.P7",
+   "X23b.Pk",
+   "X24.P1",
+   "X25",
+   "A1.P7",
+   "A3.P7",
+   "X-MAXISO.P7",
+   "X27.FOLD.P7",
+   "S11-DYN"
+  ],
+  "X26.P7": "frozen dynamics register (AD-13)",
+  "AD-7": "consolidation unchanged"
+ },
+ "ad7_v13": {
+  "X13": "representative convention",
+  "X10": "representative convention only; X10-SEL open",
+  "X8": "alias under X16.P1",
+  "X9": "frozen",
+  "Y1": "frozen",
+  "X1b": "symbolic",
+  "X7b": "physical; NONE",
+  "X2": "not adopted"
+ },
+ "new": {
+  "N-DIST.P7": {
+   "adoption": "NONE",
+   "meaning": "adjacent vertex labels are projectively distinct",
+   "proposed_class": "GENERIC (subject to PR-TS-1 and countermodel review; TARGET_SHAPED if selected to suppress multi-line configurations for the desired stabiliser)",
+   "role": "candidate replacement for A3 only if A1 + N-DIST => A3 is proved in full W (PR-NDIST-1)"
+  },
+  "SEL-B.P7": {
+   "adoption": "NONE",
+   "meaning": "selector is a bosonic, Lorentz-scalar, W-valued field whose backgrounds satisfy A1",
+   "proposed_class": {
+    "schema": "GENERIC (universal scalar-field schema)",
+    "instantiation": "to be assessed (W-valued, purity sector) under PR-TS-1"
+   },
+   "role": "candidate merger of X22-BG and X20 (PR-SELB-1)"
+  },
+  "X-GAUGE.P7": {
+   "adoption": "NONE",
+   "meaning": "local symmetry group of the selected background is gauged by an independent bosonic G''-valued link field transforming by the torsor law",
+   "proposed_class": {
+    "schema": "GENERIC (universal compact-group gauge-field schema)",
+    "instantiation": "to be assessed under PR-TS-1"
+   },
+   "role": "refines X17-min (X17-min alias); no claim of native connection (PR-S10A-1)"
+  },
+  "X-TENSOR.P7": {
+   "adoption": "NONE",
+   "meaning": "matter field takes values in S_L (x) W with Spin(1,3) acting on the left-handed Weyl spinor and commuting with k",
+   "proposed_class": {
+    "schema": "GENERIC (universal Weyl-matter schema)",
+    "instantiation": "assignment to this W to be checked under PR-TS-1"
+   },
+   "role": "replaces fermionic MAP (a) for D-AX evaluation (AD-20); MAP (a) kept with the T4417 inconsistency flag (PR-XT-1)"
+  }
+ },
+ "rule": "Only the author changes adoption. Implication / equivalence / independence edges are structural facts, not adoptions. CORRESPONDENCE edges never feed STRUCT."
+}

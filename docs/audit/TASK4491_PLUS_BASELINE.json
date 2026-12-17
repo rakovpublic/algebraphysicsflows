@@ -1,0 +1,37 @@
+{
+ "session": 79,
+ "input_head_live": "a9c0ceb5d54e89d059eb49555f7b260c62f89e5e",
+ "branch": "ccdr-derivation-audit",
+ "preregistration_commit": "83fc4a0bd0b138b760564e63eaf39caafde115ba",
+ "session78_tip": "92b6ccbbb1defb68910c3fb06e77928a5723389d",
+ "session78_recovery": "EXACT from session78.bundle (tip 92b6ccbb); merged as second parent of the prereg commit; tree reconciliation 53 hygiene paths, 0 content differences (docs/audit/evidence/session79/TREE_RECONCILIATION_S78.md)",
+ "upload_hygiene": {
+  "pax_global_header": "absent from tree, index and worktree"
+ },
+ "source_hashes": {
+  "docs/prompts/SESSION79_PROMPT_T4491-T4660.md": "88e09ae362995ce35dabb1901d91032c250c23d6097cabab39b33de2ece7e73d",
+  "docs/audit/AUTHOR_DECISIONS_S79.json": "43492723bde3f42bcc48845116d6a4cfbf8288ab21790d0e60ad9601970887d3",
+  "docs/audit/STRUCTURAL_MODE_S79.md": "71f08733ac6776e1ab1432cea553db61092f3219ebe44fdffb176e4ff2da65ff",
+  "groupimp/pom.xml": "9375178c5e3551015c23d28be82e6d23bde86e3dbb4411bb1aedf9a35a728e6e"
+ },
+ "session78_verification_recorded": {
+  "compile": "21.8 s exit 0",
+  "focused": "55/55 in 254.6 s",
+  "python": "24/24",
+  "verify78": "14/14",
+  "operations": 4270,
+  "typed_graph_v13": "1091 nodes / 2304 edges / 0 violations"
+ },
+ "toolchain": {
+  "jdk": "17",
+  "maven": "3.9.11",
+  "mode": "offline (-o)",
+  "source_target": "1.8"
+ },
+ "verification_budget_plan": [
+  "one clean offline compile",
+  "one focused Maven invocation (S79 + S78-S71 critical + catalogue)",
+  "one check_independent79.py run",
+  "one verify_session79.py run (final tree + bundle)"
+ ]
+}

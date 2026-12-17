@@ -1,0 +1,319 @@
+{
+ "session": 78,
+ "protocol": "section 0.9: single pre-registration commit S79-PREREG then results commit S79-RESULTS",
+ "base": "a9c0ceb5d54e89d059eb49555f7b260c62f89e5e",
+ "session78_tip_merged": "92b6ccbbb1defb68910c3fb06e77928a5723389d",
+ "results": "none (pre-registration only)",
+ "immutable": true,
+ "entries": [
+  {
+   "id": "PR-FAM-79",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-FAM-79.md",
+   "sha256": "5c329412f73573dec1491eec8cffc608de4144f0977eeb7242a58cca27b51a7f",
+   "operation": "CCDRFinitePath.family-index-79",
+   "tasks": [
+    "T4606",
+    "T4607",
+    "T4608",
+    "T4609",
+    "T4610",
+    "T4611",
+    "T4612"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "PR-GATE-14",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-GATE-14.md",
+   "sha256": "8cba06225504e2c67b81f9fe3116459cf2add33df775ae40e3691080cfc027b0",
+   "operation": "CCDRFinitePath.gate-antichain-79",
+   "tasks": [
+    "T4500",
+    "T4501",
+    "T4502",
+    "T4628",
+    "T4636",
+    "T4642",
+    "T4646",
+    "T4647"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "PR-IND-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-IND-1.md",
+   "sha256": "be4ed96a30e66b834060eca7c56f82efa706a8ba22098b0d746117cc21446654",
+   "operation": "CCDRFinitePath.premise-independence-79",
+   "tasks": [
+    "T4509",
+    "T4540",
+    "T4566",
+    "T4589",
+    "T4609",
+    "T4629"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "PR-NDIST-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-NDIST-1.md",
+   "sha256": "783f33f6cf8edbbfe0b7357a410e5df4b47dd3134b9260ad5749638a949540d8",
+   "operation": "CCDRFinitePath.pure-subspaces-79",
+   "tasks": [
+    "T4506",
+    "T4507",
+    "T4508",
+    "T4509",
+    "T4518",
+    "T4519",
+    "T4520"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "PR-S10A-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-S10A-1.md",
+   "sha256": "ec17f1485dc7dd852eac1c898f4e2ec2266f37015b461a4102a6abbd87c7f7d2",
+   "operation": "CCDRFinitePath.gauge-structure-79",
+   "tasks": [
+    "T4536",
+    "T4537",
+    "T4538",
+    "T4539",
+    "T4541"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "PR-S9A-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-S9A-1.md",
+   "sha256": "3e4cf8d63b07f21cc2a83ff5f80074f4c5ea22ba3c5bfc666b729e07249cad7b",
+   "operation": "CCDRFinitePath.s9-alg-79",
+   "tasks": [
+    "T4564",
+    "T4573"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "PR-SELB-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-SELB-1.md",
+   "sha256": "3c76a7d39107b09fcfa77a973ccba930b1e1b9255a5ddc37d7cb2b499cea8bfd",
+   "operation": "CCDRFinitePath.selb-normal-79",
+   "tasks": [
+    "T4561",
+    "T4562",
+    "T4566",
+    "T4588"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "PR-TS-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-TS-1.md",
+   "sha256": "7a22bffdaf8fbfe28073961fb6792ca648a8ccc22fa73da3ea502b759d090ade",
+   "operation": "CCDRFinitePath.premise-classes-79",
+   "tasks": [
+    "T4503",
+    "T4510",
+    "T4540",
+    "T4566",
+    "T4586",
+    "T4609",
+    "T4630"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "PR-XT-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-XT-1.md",
+   "sha256": "d47e005f42184b8baba747319e527112f2b5fe4f204188a97c588fc8d62d5f10",
+   "operation": "CCDRFinitePath.xtensor-chirality-79",
+   "tasks": [
+    "T4586",
+    "T4587",
+    "T4588",
+    "T4589",
+    "T4591",
+    "T4594"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "PR-YUK-1",
+   "kind": "principle",
+   "file": "docs/audit/evidence/session79/preregistration/PR-YUK-1.md",
+   "sha256": "ff31e1b9616ca6250b665b35489723227a79e3fd8a4a3939421b009a5e384cc3",
+   "operation": "CCDRFinitePath.yukawa-space-79",
+   "tasks": [
+    "T4563",
+    "T4569",
+    "T4570",
+    "T4571",
+    "T4593"
+   ],
+   "registered_utc": "2026-12-17T14:00:04Z",
+   "disclosure": "infrastructure (Session 69-78 objects, audit M1-M10, prompt expectations) known before registration; no Session 79 statistic evaluated"
+  },
+  {
+   "id": "REGISTER_V14_ADOPTION",
+   "kind": "administrative",
+   "file": "docs/audit/evidence/session79/preregistration/REGISTER_V14_ADOPTION.json",
+   "sha256": "c24be8b8451bcea1d4125e7fe26432f9d3b1283686b2b6ef5274b1bcf39166b7",
+   "registered_utc": "2026-12-17T14:00:04Z"
+  },
+  {
+   "id": "AUTHOR_DECISIONS_S79",
+   "kind": "administrative",
+   "file": "docs/audit/AUTHOR_DECISIONS_S79.json",
+   "sha256": "43492723bde3f42bcc48845116d6a4cfbf8288ab21790d0e60ad9601970887d3",
+   "registered_utc": "2026-12-17T14:00:04Z"
+  },
+  {
+   "id": "STRUCTURAL_MODE_S79",
+   "kind": "administrative",
+   "file": "docs/audit/STRUCTURAL_MODE_S79.md",
+   "sha256": "71f08733ac6776e1ab1432cea553db61092f3219ebe44fdffb176e4ff2da65ff",
+   "registered_utc": "2026-12-17T14:00:04Z"
+  },
+  {
+   "id": "DECISION_PACKET_V12",
+   "kind": "administrative",
+   "file": "docs/audit/TASK4491_PLUS_AUTHOR_DECISION_PACKET.md",
+   "sha256": "83cd5aa1a384b935cf4df7f94726b87a404b22192821e5c3d5224ae6c222381d",
+   "registered_utc": "2026-12-17T14:00:04Z"
+  },
+  {
+   "id": "TREE_RECONCILIATION_S78",
+   "kind": "administrative",
+   "file": "docs/audit/evidence/session79/TREE_RECONCILIATION_S78.md",
+   "sha256": "660269a137c6f218968e2199f021f8c14d1e6678ae6d67d4e86fc4438abee44c",
+   "registered_utc": "2026-12-17T14:00:04Z"
+  },
+  {
+   "id": "PROMPT_S79",
+   "kind": "administrative",
+   "file": "docs/prompts/SESSION79_PROMPT_T4491-T4660.md",
+   "sha256": "88e09ae362995ce35dabb1901d91032c250c23d6097cabab39b33de2ece7e73d",
+   "registered_utc": "2026-12-17T14:00:04Z"
+  }
+ ],
+ "ancestor_registrations": [
+  {
+   "id": "PR-FAM-78",
+   "session": 78,
+   "sha256": "0949fe3d986bef7db465ac7df362908b3209f8a3aec473c097930d035a76a6a7",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-FOLD-1",
+   "session": 78,
+   "sha256": "c86c78b928ff7a994ee0fec60867bbc582175b435052d3db8dd0381ffaff2cca",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-KD-1",
+   "session": 78,
+   "sha256": "ce7c1758907aba7b3e5f3c2b3ebf14a338fdd84e876fc4352951788b4fb4f18c",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-LINE-2",
+   "session": 78,
+   "sha256": "603cecfe966fd16fdab28c4aba65d3d4b48a02373029c2ddd3e0a305880e1279",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-MAXISO-1",
+   "session": 78,
+   "sha256": "996fd83f9e1a3b8a96bb95486752ca0112699a4008b7a1fd59aaf46570e5481e",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-NM-1",
+   "session": 78,
+   "sha256": "3f017030fca331f4e7a49b1643dfbacc39f669f8082f7c60a47a970d04178e6c",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-OCT-1",
+   "session": 78,
+   "sha256": "974e281fd305a42bfe37f70e5f4e94c4f2e0ee7c611b42b159930d02ce59a41f",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PR-WPT-1",
+   "session": 78,
+   "sha256": "6468208b05a6ab6570445412e55a6ff256b393c549603f1f3456decb733932d5",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "REGISTER_V13_ADOPTION",
+   "session": 78,
+   "sha256": "4161c212adb6f6c62abcfed00d75316c33491a83d8fdd935acd3415d4da0d2a1",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "AUTHOR_DECISIONS_S78",
+   "session": 78,
+   "sha256": "67213cfcc573c294b8be6e9a8c5c694ab2b3190054d8ed0e396a058f4ca89f25",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "STRUCTURAL_MODE_S78",
+   "session": 78,
+   "sha256": "597c4a01f06702d9f4f94ec0752935be6e0959fe60e86bef96c85f03f29dcf76",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "DECISION_PACKET_V11",
+   "session": 78,
+   "sha256": "138398f0ea290b74bd3d58edc8ea1e83f17d385d87e49ce939f9ae54b022cd31",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "TREE_RECONCILIATION_S77",
+   "session": 78,
+   "sha256": "0fcfbb36076e026eee34b613a48e871adecd07033b17b12be421a025488f9dd9",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  },
+  {
+   "id": "PROMPT_S78",
+   "session": 78,
+   "sha256": "9688f4381aed533021bcaad6390acb2a543afc2f278896d8b1b352a24d95fa31",
+   "ancestor_commit": "6ee648fc (S78-PREREG, reachable via second parent 92b6ccbb of S79-PREREG)",
+   "file_matches": true
+  }
+ ]
+}

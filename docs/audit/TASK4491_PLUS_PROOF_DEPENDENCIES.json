@@ -1,0 +1,1220 @@
+{
+ "session": 79,
+ "generator": "typed graph v14 closure",
+ "nodes": {
+  "X.N_DIST.P7": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "INPUT",
+   "source": "Session 79 T4506, T4510"
+  },
+  "X.T_COLL.P7": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "INPUT",
+   "source": "Session 79 T4510"
+  },
+  "X.SEL_B.P7": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "INPUT",
+   "source": "Session 79 T4561"
+  },
+  "X.X_GAUGE.P7": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "INPUT",
+   "source": "Session 79 T4540"
+  },
+  "X.X_TENSOR.P7": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "INPUT",
+   "source": "Session 79 T4586"
+  },
+  "SHARED.pure_planes79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4507, T4518"
+  },
+  "SHARED.ndist_route79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 79 T4506, T4510"
+  },
+  "SHARED.line_constancy79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4508"
+  },
+  "SHARED.global_group79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4512-T4516"
+  },
+  "P7.L4.ndist_chain79": {
+   "all_of": [
+    "SHARED.ndist_route79",
+    "P7.L4.a1_77",
+    "X.X23a.P7",
+    "X.N_DIST.P7"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4506"
+  },
+  "P7.L4.tcoll_chain79": {
+   "all_of": [
+    "P7.L4.a1_77",
+    "X.X23a.P7",
+    "X.N_DIST.P7",
+    "X.T_COLL.P7",
+    "SHARED.line_constancy79",
+    "P7.L4.vertex_star75",
+    "SHARED.isotropy77"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4510"
+  },
+  "P7.L4.ndist_a3_chain79": {
+   "all_of": [
+    "P7.L4.a1_77",
+    "X.X23a.P7",
+    "X.N_DIST.P7",
+    "X.A3.P7",
+    "SHARED.line_constancy79",
+    "P7.L4.vertex_star75",
+    "SHARED.isotropy77"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4508"
+  },
+  "SHARED.x14_content75_gap79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "FALSIFIED",
+   "source": "Session 79 T4507, T4531"
+  },
+  "P7.L4.x14_content75_79": {
+   "all_of": [
+    "SHARED.x14_content75_gap79",
+    "P7.L4.x14_content75"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4531"
+  },
+  "P7.L4.selection_chain79": {
+   "all_of": [],
+   "any_of": [
+    [
+     "X.X14"
+    ],
+    [
+     "P7.L4.x14_content78"
+    ],
+    [
+     "P7.L4.maxiso_chain78"
+    ],
+    [
+     "P7.L4.fold_chain78"
+    ],
+    [
+     "P7.L4.x14_content75_79"
+    ],
+    [
+     "P7.L4.ndist_chain79"
+    ],
+    [
+     "P7.L4.tcoll_chain79"
+    ],
+    [
+     "P7.L4.ndist_a3_chain79"
+    ]
+   ],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4533"
+  },
+  "SHARED.gauge79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4536-T4547"
+  },
+  "SHARED.s10comp79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 79 T4539"
+  },
+  "P7.L1.s10_alg79": {
+   "all_of": [
+    "SHARED.gauge79",
+    "SHARED.global_group79",
+    "X.X_GAUGE.P7",
+    "P7.L4.selection_chain79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4541"
+  },
+  "P7.L1.s10_comp79": {
+   "all_of": [
+    "SHARED.s10comp79",
+    "P7.L4.selection_chain79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4539"
+  },
+  "SHARED.selb79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4561, T4566"
+  },
+  "SHARED.normal79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4562, T4567-T4569"
+  },
+  "SHARED.s9alg79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4564, T4573"
+  },
+  "SHARED.s11alg79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4565"
+  },
+  "SHARED.yukawa79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4563, T4570-T4572"
+  },
+  "P7.L1.selector_carrier79": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P7.L1.selector_carrier73"
+    ],
+    [
+     "SHARED.selb79",
+     "X.SEL_B.P7"
+    ]
+   ],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4562"
+  },
+  "P7.L4.normal_carrier79": {
+   "all_of": [],
+   "any_of": [
+    [
+     "SHARED.normal78",
+     "SHARED.normal79",
+     "X.SEL_B.P7",
+     "X.X_TENSOR.P7"
+    ],
+    [
+     "SHARED.normal78",
+     "X.X22_BG.P7",
+     "X.X20.P7"
+    ]
+   ],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4562"
+  },
+  "P7.L4.s9_alg79": {
+   "all_of": [
+    "SHARED.s9alg79",
+    "SHARED.normal79",
+    "SHARED.selb79",
+    "X.SEL_B.P7",
+    "P7.L4.selection_chain79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4564"
+  },
+  "P7.L4.s11_alg79": {
+   "all_of": [
+    "SHARED.s11alg79",
+    "SHARED.normal79",
+    "X.SEL_B.P7",
+    "P7.L4.selection_chain79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4565"
+  },
+  "P7.L6.yukawa79": {
+   "all_of": [
+    "SHARED.yukawa79",
+    "X.SEL_B.P7",
+    "X.X_TENSOR.P7",
+    "P7.L4.selection_chain79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4563"
+  },
+  "P1.L4.s9_alg79": {
+   "all_of": [
+    "P1.L4.one_higgs_doublet_selected"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4564, T4639"
+  },
+  "P8.L4.s11_alg79": {
+   "all_of": [
+    "SHARED.s11alg79",
+    "SHARED.normal79",
+    "X.X20.P8",
+    "P8.L4.line_selection74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4575"
+  },
+  "P9.L4.s11_alg79": {
+   "all_of": [
+    "SHARED.s11alg79",
+    "SHARED.normal79",
+    "X.X20.P9",
+    "P9.L4.line_selection74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4575"
+  },
+  "P1.L4.s11_alg79": {
+   "all_of": [
+    "P1.L4.one_higgs_doublet_selected"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4565, T4639"
+  },
+  "SHARED.xtensor79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4586-T4588, T4594"
+  },
+  "SHARED.mapl79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 79 T4589"
+  },
+  "SHARED.family79": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 79 T4606, T4607, T4609"
+  },
+  "P7.L4.s3_real79": {
+   "all_of": [],
+   "any_of": [
+    [
+     "SHARED.xtensor79",
+     "X.X_TENSOR.P7"
+    ],
+    [
+     "SHARED.mapl79"
+    ]
+   ],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4589"
+  },
+  "P7.L5.families79": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P7.L5.families78"
+    ],
+    [
+     "SHARED.family79"
+    ]
+   ],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4609"
+  },
+  "P1.STRUCT79.S1": {
+   "all_of": [
+    "P1.L2.colour",
+    "P1.L2.weak",
+    "P1.L3.hypercharge_ray"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S2": {
+   "all_of": [
+    "P1.L2.gauge_group_global"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S3": {
+   "all_of": [
+    "P1.L3.chiral_rep"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S4": {
+   "all_of": [
+    "P1.L3.hypercharge_ray"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S5": {
+   "all_of": [
+    "P1.L3.anomaly_free"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S6": {
+   "all_of": [
+    "P1.L5.families72",
+    "P1.L3.chiral_rep"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S7": {
+   "all_of": [
+    "P1.L4.one_higgs_doublet_selected"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S8": {
+   "all_of": [
+    "P1.L6.yukawa"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S9": {
+   "all_of": [
+    "P1.L4.s9_alg79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S10": {
+   "all_of": [
+    "P1.L3.local_gauge72"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.S11": {
+   "all_of": [
+    "P1.L4.s11_alg79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P1.STRUCT79.GATE": {
+   "all_of": [
+    "P1.STRUCT79.S1",
+    "P1.STRUCT79.S2",
+    "P1.STRUCT79.S3",
+    "P1.STRUCT79.S4",
+    "P1.STRUCT79.S5",
+    "P1.STRUCT79.S6",
+    "P1.STRUCT79.S7",
+    "P1.STRUCT79.S8",
+    "P1.STRUCT79.S9",
+    "P1.STRUCT79.S10",
+    "P1.STRUCT79.S11"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S1": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain79",
+    "SHARED.roots71",
+    "P7.L1.selector_carrier79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S2": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain79",
+    "SHARED.z6_native",
+    "SHARED.global_form",
+    "SHARED.group_stab76"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S3": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain79",
+    "SHARED.chirality",
+    "SHARED.one_family77",
+    "P7.L4.s3_real79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S4": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain79",
+    "SHARED.z6_native",
+    "SHARED.charges71",
+    "SHARED.one_family77"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S5": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain79",
+    "SHARED.anomaly_free",
+    "SHARED.one_family77"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S6": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L5.families79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S7": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain79",
+    "SHARED.peirce0_higgs",
+    "SHARED.real_structure72",
+    "SHARED.colour_singlet71",
+    "P7.L1.selector_carrier79",
+    "P7.L4.normal_carrier79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S8": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain79",
+    "SHARED.yukawa_inventory71",
+    "SHARED.bl71",
+    "SHARED.yukawa_cg76",
+    "P7.L6.yukawa79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S9": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain79",
+    "P7.L4.s9_alg79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S10": {
+   "all_of": [
+    "P7.L1.s10_alg79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.S11": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.s11_alg79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P7.STRUCT79.GATE": {
+   "all_of": [
+    "P7.STRUCT79.S1",
+    "P7.STRUCT79.S2",
+    "P7.STRUCT79.S3",
+    "P7.STRUCT79.S4",
+    "P7.STRUCT79.S5",
+    "P7.STRUCT79.S6",
+    "P7.STRUCT79.S7",
+    "P7.STRUCT79.S8",
+    "P7.STRUCT79.S9",
+    "P7.STRUCT79.S10",
+    "P7.STRUCT79.S11"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S1": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.roots71",
+    "P8.L4.line_selection74",
+    "P8.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S2": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.global_form",
+    "P8.L4.line_selection74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S3": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S4": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.charges71"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S5": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S6": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "P8.L5.families74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S7": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.peirce0_higgs",
+    "SHARED.real_structure72",
+    "SHARED.colour_singlet71",
+    "P8.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S8": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.bl71"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S9": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.higgs_orbit71",
+    "P8.L4.vacuum72",
+    "P8.L4.orientation74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S10": {
+   "all_of": [
+    "P8.L1.local_gauge72"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.S11": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "P8.L4.s11_alg79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P8.STRUCT79.GATE": {
+   "all_of": [
+    "P8.STRUCT79.S1",
+    "P8.STRUCT79.S2",
+    "P8.STRUCT79.S3",
+    "P8.STRUCT79.S4",
+    "P8.STRUCT79.S5",
+    "P8.STRUCT79.S6",
+    "P8.STRUCT79.S7",
+    "P8.STRUCT79.S8",
+    "P8.STRUCT79.S9",
+    "P8.STRUCT79.S10",
+    "P8.STRUCT79.S11"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S1": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.roots71",
+    "P9.L4.line_selection74",
+    "P9.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S2": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.global_form",
+    "P9.L4.line_selection74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S3": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S4": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.charges71"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S5": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S6": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "P9.L5.families74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S7": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.peirce0_higgs",
+    "SHARED.real_structure72",
+    "SHARED.colour_singlet71",
+    "P9.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S8": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.bl71"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S9": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.higgs_orbit71",
+    "P9.L4.vacuum72",
+    "P9.L4.orientation74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S10": {
+   "all_of": [
+    "P9.L1.local_gauge72"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.S11": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "P9.L4.s11_alg79"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  },
+  "P9.STRUCT79.GATE": {
+   "all_of": [
+    "P9.STRUCT79.S1",
+    "P9.STRUCT79.S2",
+    "P9.STRUCT79.S3",
+    "P9.STRUCT79.S4",
+    "P9.STRUCT79.S5",
+    "P9.STRUCT79.S6",
+    "P9.STRUCT79.S7",
+    "P9.STRUCT79.S8",
+    "P9.STRUCT79.S9",
+    "P9.STRUCT79.S10",
+    "P9.STRUCT79.S11"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 79 T4636, T4646"
+  }
+ },
+ "struct79": {
+  "P1": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "CONDITIONAL",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   }
+  },
+  "P7": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   }
+  },
+  "P8": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "CONDITIONAL",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   }
+  },
+  "P9": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "CONDITIONAL",
+    "nts_plus_A3": "CONDITIONAL",
+    "no_extension": "BLOCKED"
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "no_extension": "BLOCKED"
+   }
+  }
+ }
+}

@@ -20,3 +20,12 @@ Every entry is a `COIN.CORR78.*` node in typed graph v13 with no dependants; ver
 - Literature labels: Synthesis section 21.2.2 crystallographic directions <-> T4437 (control only); staggered tastes <-> T4436; Borel-Weil <-> T4441.
 
 Fold-address dictionary: Fold-address dictionary: Stab([e1], l) cap su2_R = 1 (the T3R direction), cap su2_L = 3; su2_L in g'', g'' cap su2_R = 0; a V4 reflection (det -1) swaps su2_L and su2_R. Correspondence only (label edges COIN.CORR78.*), no STRUCT dependant.
+
+<!-- BEGIN SESSION79 CORRESPONDENCE -->
+
+## Session 79 (label-only)
+
+- CPT: S_L (x) W <-> S_R (x) W* is recorded as a CORRESPONDENCE label to the Synthesis section 21.9 orientation epsilon (T4592); no STRUCT edge.
+- Literature labels (T4530, T4555, T4581, T4603, T4622) are listed in `docs/audit/TASK4491_PLUS_MATHEMATICAL_RESULTS.md`; none is a proof input.
+
+<!-- END SESSION79 CORRESPONDENCE -->
