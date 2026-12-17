@@ -1,0 +1,188 @@
+{
+ "session": 82,
+ "tool": "tools/session82/check_independent82.py",
+ "passed": 11,
+ "total": 11,
+ "elapsed_s": 2.2,
+ "checks": [
+  {
+   "check": "C1 root gradings: E8 mark-5 node [40, 40, 30, 20, 10, 4], Z/5 [48, 50, 50, 50, 50], D5 (25,10), E6 (28,20,5), E7 (33,30,15,5) present",
+   "pass": true,
+   "detail": {
+    "E6": [
+     [
+      46,
+      16
+     ],
+     [
+      36,
+      20,
+      1
+     ],
+     [
+      28,
+      20,
+      5
+     ],
+     [
+      20,
+      18,
+      9,
+      2
+     ],
+     [
+      28,
+      20,
+      5
+     ],
+     [
+      46,
+      16
+     ]
+    ],
+    "E7": [
+     [
+      67,
+      32,
+      1
+     ],
+     [
+      49,
+      35,
+      7
+     ],
+     [
+      39,
+      30,
+      15,
+      2
+     ],
+     [
+      27,
+      24,
+      18,
+      8,
+      3
+     ],
+     [
+      33,
+      30,
+      15,
+      5
+     ],
+     [
+      49,
+      32,
+      10
+     ],
+     [
+      79,
+      27
+     ]
+    ]
+   }
+  },
+  {
+   "check": "C2 G16 from degrees (20, 30): order 600, reflections 48",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C3 GL(5,F2) orbits on Gr(1|2, Lambda^2 F2^5): 2, 6 (over C 2, 5; extra F2 pencil with F4-conjugate eigenvalues)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C4 Fock model A1 edge: dim N 3, rank g|L_x x L_y 2, radicals = N True, tau perfect True, rank on (L_x+L_y)/N 4",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C5 line star: common N True, loop transport scalar True, value -1.000000-0.000000i; plane star N non-constant True",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C6 tau-bundle model: Pl\u00fccker degree 2, E = O(-1)^2, chi(E(k)) = [-6, -4, -2, 0, 2, 4, 6] all even",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C7 Spin-Z4 mod-16 solution set: {0: [0], 1: [1], 2: [2], 3: [3], 4: [4], 5: [5], 6: [6]} (d0 = m for every m)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C8 premise classes v82: 4 Session 82 premises re-classified by PR-TS-1 (0 mismatches); adopted 0",
+   "pass": true,
+   "detail": {
+    "new": [
+     "X.CITED_GR_CLASS.P7",
+     "X.CURIE.P7",
+     "X.SPINZ4.P7",
+     "X.TAU_TRANSPORT.P7"
+    ]
+   }
+  },
+  {
+   "check": "C9 STRUCT82 re-propagation: 180 node-mode evaluations (0 mismatches); 12 MCDT parts sufficient + independent (0 failures); NTS alone derives gate: False",
+   "pass": true,
+   "detail": {
+    "mismatch": [],
+    "bad": [],
+    "nts_deletion": {
+     "X.N_DIST.P7": [
+      2,
+      4,
+      8,
+      10
+     ],
+     "X.X23a.P7": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      10
+     ],
+     "X.X10.P7": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "X.SP_3.P7": [],
+     "X.SP_9.P7": []
+    },
+    "nts_necessary_all": [
+     "X.SEL_B.P7",
+     "X.X10.P7",
+     "X.X_GAUGE.P7",
+     "X.X_TENSOR.P7"
+    ]
+   }
+  },
+  {
+   "check": "C10 preregistration ledger: 7 sha256 entries match commit d3391fd0 (0 mismatches); block DAG acyclic True",
+   "pass": true,
+   "detail": {
+    "bad": []
+   }
+  },
+  {
+   "check": "C11 Java rows agree with C1-C7: E8 [40, 40, 30, 20, 10, 4], Z/5 [48, 50, 50, 50, 50], G16 [600, 48], 15/15 A1 edges, loop value -1, d0 = m, Pl\u00fccker 2, orbit counts C [2, 5] vs F2 (2, 6)",
+   "pass": true,
+   "detail": null
+  }
+ ]
+}

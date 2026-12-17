@@ -1,0 +1,4381 @@
+{
+ "session": 82,
+ "graph": "v17",
+ "columns": [
+  "author",
+  "all_extensions",
+  "non_target_shaped",
+  "no_extension",
+  "nts_plus_A3",
+  "dstrat",
+  "nts_plus_tau_transport",
+  "nts_plus_spinz4"
+ ],
+ "paths": {
+  "P1": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X5",
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X5",
+       "X.X7a"
+      ]
+     }
+    ]
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X16.P1:SCENARIO",
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X7a"
+      ]
+     },
+     {
+      "premises": [
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b",
+       "X.X8"
+      ],
+      "target_shaped": [
+       "X.X5",
+       "X.X7a",
+       "X.X8"
+      ]
+     }
+    ]
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1"
+      ],
+      "target_shaped": [
+       "X.H1"
+      ]
+     }
+    ]
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO",
+     "X6:SCENARIO",
+     "Y1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L2.kd_real_structure",
+     "P1.L4.one_higgs_doublet",
+     "P1.L6.yukawa_nonuniversal"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1",
+       "X.X6",
+       "X.Y1"
+      ],
+      "target_shaped": [
+       "X.H1",
+       "X.Y1"
+      ]
+     }
+    ]
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1"
+      ],
+      "target_shaped": [
+       "X.H1"
+      ]
+     }
+    ]
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "CONDITIONAL",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "CONDITIONAL",
+    "nts_plus_spinz4": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X17:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L3.local_gauge_fields"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X17"
+      ],
+      "target_shaped": []
+     }
+    ]
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1"
+      ],
+      "target_shaped": [
+       "X.H1"
+      ]
+     }
+    ]
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "H1:SCENARIO",
+     "X16.P1:SCENARIO",
+     "X17:SCENARIO",
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO",
+     "Y1:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L3.local_gauge_fields",
+     "P1.L4.one_higgs_doublet",
+     "P1.L5.family_index_native",
+     "P1.L6.yukawa_nonuniversal"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.H1",
+       "X.X16.P1",
+       "X.X17",
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b",
+       "X.Y1"
+      ],
+      "target_shaped": [
+       "X.H1",
+       "X.X16.P1",
+       "X.X5",
+       "X.X7a",
+       "X.Y1"
+      ]
+     },
+     {
+      "premises": [
+       "X.H1",
+       "X.X17",
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b",
+       "X.X8",
+       "X.Y1"
+      ],
+      "target_shaped": [
+       "X.H1",
+       "X.X5",
+       "X.X7a",
+       "X.X8",
+       "X.Y1"
+      ]
+     }
+    ]
+   },
+   "S6_count": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X16.P1:SCENARIO",
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X7a"
+      ]
+     },
+     {
+      "premises": [
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b",
+       "X.X8"
+      ],
+      "target_shaped": [
+       "X.X5",
+       "X.X7a",
+       "X.X8"
+      ]
+     }
+    ]
+   },
+   "S6_completeW": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X16.P1:SCENARIO",
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X7a"
+      ]
+     },
+     {
+      "premises": [
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b",
+       "X.X8"
+      ],
+      "target_shaped": [
+       "X.X5",
+       "X.X7a",
+       "X.X8"
+      ]
+     }
+    ]
+   },
+   "S6_align": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X16.P1:SCENARIO",
+     "X5:SCENARIO",
+     "X6:SCENARIO",
+     "X7a:SCENARIO",
+     "X7b:SCENARIO"
+    ],
+    "blockers_author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b"
+      ],
+      "target_shaped": [
+       "X.X16.P1",
+       "X.X5",
+       "X.X7a"
+      ]
+     },
+     {
+      "premises": [
+       "X.X5",
+       "X.X6",
+       "X.X7a",
+       "X.X7b",
+       "X.X8"
+      ],
+      "target_shaped": [
+       "X.X5",
+       "X.X7a",
+       "X.X8"
+      ]
+     }
+    ]
+   }
+  },
+  "P7": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "CONDITIONAL",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14",
+       "X.X20.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     }
+    ]
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "CONDITIONAL",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     }
+    ]
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "CONDITIONAL",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     }
+    ]
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "CONDITIONAL",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     }
+    ]
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "CONDITIONAL",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     }
+    ]
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "EXT_SEDS3.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.EXT_SEDS3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.EXT_SEDS3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.EXT_SEDS3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.EXT_SEDS3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.MULT_F_3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.MULT_F_3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.EXT_SEDS3.P7",
+       "X.SPINZ4.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.EXT_SEDS3.P7",
+       "X.SPINZ4.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.MULT_F_3.P7",
+       "X.SPINZ4.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.MULT_F_3.P7",
+       "X.SPINZ4.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.MULT_F_3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.MULT_F_3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.SPINZ4.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.SPINZ4.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.SPINZ4.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.SPINZ4.P7"
+      ]
+     }
+    ]
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "CONDITIONAL",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.X10.P7",
+       "X.X14",
+       "X.X20.P7",
+       "X.X22_BG.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CURIE.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CURIE.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SP_2.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.SP_2.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.TAU_TRANSPORT.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.TAU_TRANSPORT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7",
+       "X.N_DIST.P7",
+       "X.X10.P7",
+       "X.X20.P7",
+       "X.X22.P7",
+       "X.X22_BG.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.CLIFFOLD.P7",
+       "X.DESCENT.P7"
+      ]
+     }
+    ]
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X14:SCENARIO",
+     "X_GAUGE.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "X.X14",
+     "X.X_GAUGE.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X14",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.T_COLL.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7"
+      ],
+      "target_shaped": [
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "EXT_SEDS3.P7:SCENARIO",
+     "SEL_B.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X14:SCENARIO",
+     "X_GAUGE.P7:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_GAUGE.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.EXT_SEDS3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.EXT_SEDS3.P7",
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.MULT_F_3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X14",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.MULT_F_3.P7",
+       "X.X14"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.EXT_SEDS3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.EXT_SEDS3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.A3.P7",
+       "X.MULT_F_3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.MULT_F_3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.EXT_SEDS3.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.EXT_SEDS3.P7",
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.EXT_SEDS3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.EXT_SEDS3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.N_DIST.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A1.P7",
+       "X.MULT_F_3.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X23a.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.MULT_F_3.P7",
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.A3.P7",
+       "X.MULT_F_3.P7",
+       "X.SEL_B.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.A3.P7",
+       "X.MULT_F_3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.EXT_SEDS3.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.EXT_SEDS3.P7",
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.N_DIST.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.T_COLL.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.MULT_F_3.P7",
+       "X.N_DIST.P7",
+       "X.SEL_B.P7",
+       "X.T_COLL.P7",
+       "X.X10.P7",
+       "X.X22.P7",
+       "X.X23a.P7",
+       "X.X23b.P7",
+       "X.X_GAUGE.P7",
+       "X.X_TENSOR.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.MULT_F_3.P7",
+       "X.T_COLL.P7"
+      ]
+     }
+    ]
+   },
+   "S6_count": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "EXT_SEDS3.P7:SCENARIO",
+     "X10.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.EXT_SEDS3.P7",
+       "X.X10.P7"
+      ],
+      "target_shaped": [
+       "X.EXT_SEDS3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.X10.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.X10.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.MULT_F_3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.MULT_F_3.P7"
+      ]
+     }
+    ]
+   },
+   "S6_completeW": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "EXT_SEDS3.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.EXT_SEDS3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.EXT_SEDS3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.EXT_SEDS3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.EXT_SEDS3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.MULT_F_3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.MULT_F_3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.EXT_SEDS3.P7",
+       "X.SPINZ4.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.EXT_SEDS3.P7",
+       "X.SPINZ4.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.MULT_F_3.P7",
+       "X.SPINZ4.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.MULT_F_3.P7",
+       "X.SPINZ4.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.MULT_F_3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.MULT_F_3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.SPINZ4.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.SPINZ4.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.SPINZ4.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.SPINZ4.P7"
+      ]
+     }
+    ]
+   },
+   "S6_align": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "EXT_SEDS3.P7:SCENARIO",
+     "F_ALIGN.P7:SCENARIO",
+     "X10.P7:SCENARIO",
+     "X_TENSOR.P7:SCENARIO"
+    ],
+    "blockers_author": [
+     "P7.L2.tripotent_native71",
+     "X.EXT_SEDS3.P7",
+     "X.F_ALIGN.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.EXT_SEDS3.P7",
+       "X.F_ALIGN.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.EXT_SEDS3.P7",
+       "X.F_ALIGN.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.EXT_SEDS3.P7",
+       "X.F_ALIGN.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.EXT_SEDS3.P7",
+       "X.F_ALIGN.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.F_ALIGN.P7",
+       "X.MULT_F_3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.F_ALIGN.P7",
+       "X.MULT_F_3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.F_ALIGN.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.F_ALIGN.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.F_ALIGN.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7"
+      ],
+      "target_shaped": [
+       "X.F_ALIGN.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.F_ALIGN.P7",
+       "X.MULT_F_3.P7",
+       "X.X10.P7",
+       "X.X_TENSOR.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.F_ALIGN.P7",
+       "X.MULT_F_3.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.F_ALIGN.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.F_ALIGN.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.INT_T2FLUX.P7"
+      ]
+     },
+     {
+      "premises": [
+       "X.D0_EQ_M.P7",
+       "X.F_ALIGN.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7",
+       "X.X10.P7",
+       "X.X_TENSOR_SECT.P7"
+      ],
+      "target_shaped": [
+       "X.D0_EQ_M.P7",
+       "X.F_ALIGN.P7",
+       "X.INT_FLUX_SELECT.P7",
+       "X.SCALAR_U1_FLUX.P7"
+      ]
+     }
+    ]
+   }
+  },
+  "P8": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [
+     "P8.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [
+     "P8.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X16.P8:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X16.P8"
+      ],
+      "target_shaped": [
+       "X.X16.P8"
+      ]
+     }
+    ]
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO",
+     "X20.P8:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14",
+       "X.X20.P8"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X14:SCENARIO",
+     "X18.P8:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X14",
+       "X.X18.P8"
+      ],
+      "target_shaped": [
+       "X.X14",
+       "X.X18.P8"
+      ]
+     }
+    ]
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "CONDITIONAL",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "CONDITIONAL",
+    "nts_plus_spinz4": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X17:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L1.vertex_connection71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X17"
+      ],
+      "target_shaped": []
+     }
+    ]
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "X.X20.P8"
+    ],
+    "blockers_all_extensions": [
+     "P8.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L1.vertex_connection71",
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.families74",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74",
+     "X.X20.P8"
+    ],
+    "blockers_all_extensions": [
+     "P8.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S6_count": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X16.P8:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X16.P8"
+      ],
+      "target_shaped": [
+       "X.X16.P8"
+      ]
+     }
+    ]
+   },
+   "S6_completeW": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X16.P8:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X16.P8"
+      ],
+      "target_shaped": [
+       "X.X16.P8"
+      ]
+     }
+    ]
+   },
+   "S6_align": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P8:SCENARIO",
+     "X16.P8:SCENARIO"
+    ],
+    "blockers_author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P8",
+       "X.X16.P8"
+      ],
+      "target_shaped": [
+       "X.X16.P8"
+      ]
+     }
+    ]
+   }
+  },
+  "P9": {
+   "S1": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [
+     "P9.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S2": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [
+     "P9.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S3": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S4": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S5": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S6": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X16.P9:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X16.P9"
+      ],
+      "target_shaped": [
+       "X.X16.P9"
+      ]
+     }
+    ]
+   },
+   "S7": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO",
+     "X20.P9:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14",
+       "X.X20.P9"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S8": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14"
+      ],
+      "target_shaped": [
+       "X.X14"
+      ]
+     }
+    ]
+   },
+   "S9": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X14:SCENARIO",
+     "X18.P9:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X14",
+       "X.X18.P9"
+      ],
+      "target_shaped": [
+       "X.X14",
+       "X.X18.P9"
+      ]
+     }
+    ]
+   },
+   "S10": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "CONDITIONAL",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "CONDITIONAL",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "CONDITIONAL",
+    "nts_plus_spinz4": "CONDITIONAL",
+    "conditions_all_extensions": [
+     "X17:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L1.local_covariance71"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X17"
+      ],
+      "target_shaped": []
+     }
+    ]
+   },
+   "S11": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "X.X20.P9"
+    ],
+    "blockers_all_extensions": [
+     "P9.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "GATE": {
+    "author": "BLOCKED",
+    "all_extensions": "BLOCKED",
+    "non_target_shaped": "BLOCKED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [],
+    "blockers_author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L1.local_covariance71",
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.families74",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74",
+     "X.X20.P9"
+    ],
+    "blockers_all_extensions": [
+     "P9.L4.line_rule74"
+    ],
+    "antichain": []
+   },
+   "S6_count": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X16.P9:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X16.P9"
+      ],
+      "target_shaped": [
+       "X.X16.P9"
+      ]
+     }
+    ]
+   },
+   "S6_completeW": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X16.P9:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X16.P9"
+      ],
+      "target_shaped": [
+       "X.X16.P9"
+      ]
+     }
+    ]
+   },
+   "S6_align": {
+    "author": "BLOCKED",
+    "all_extensions": "CONDITIONAL",
+    "non_target_shaped": "UNDERDETERMINED",
+    "no_extension": "BLOCKED",
+    "nts_plus_A3": "BLOCKED",
+    "dstrat": "DERIVED",
+    "nts_plus_tau_transport": "BLOCKED",
+    "nts_plus_spinz4": "BLOCKED",
+    "conditions_all_extensions": [
+     "X10.P9:SCENARIO",
+     "X16.P9:SCENARIO"
+    ],
+    "blockers_author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "blockers_all_extensions": [],
+    "antichain": [
+     {
+      "premises": [
+       "X.X10.P9",
+       "X.X16.P9"
+      ],
+      "target_shaped": [
+       "X.X16.P9"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "s6_split_separate": [
+  "S6_count",
+  "S6_completeW",
+  "S6_align"
+ ],
+ "mcdt_pmin": [
+  [
+   "X.A3.P7",
+   "X.EXT_SEDS3.P7"
+  ],
+  [
+   "X.A3.P7",
+   "X.MULT_F_3.P7"
+  ],
+  [
+   "X.EXT_SEDS3.P7",
+   "X.T_COLL.P7"
+  ],
+  [
+   "X.EXT_SEDS3.P7",
+   "X.X14"
+  ],
+  [
+   "X.MULT_F_3.P7",
+   "X.T_COLL.P7"
+  ],
+  [
+   "X.MULT_F_3.P7",
+   "X.X14"
+  ],
+  [
+   "X.A3.P7",
+   "X.INT_FLUX_SELECT.P7",
+   "X.INT_T2FLUX.P7"
+  ],
+  [
+   "X.A3.P7",
+   "X.INT_FLUX_SELECT.P7",
+   "X.SCALAR_U1_FLUX.P7"
+  ],
+  [
+   "X.INT_FLUX_SELECT.P7",
+   "X.INT_T2FLUX.P7",
+   "X.T_COLL.P7"
+  ],
+  [
+   "X.INT_FLUX_SELECT.P7",
+   "X.INT_T2FLUX.P7",
+   "X.X14"
+  ],
+  [
+   "X.INT_FLUX_SELECT.P7",
+   "X.SCALAR_U1_FLUX.P7",
+   "X.T_COLL.P7"
+  ],
+  [
+   "X.INT_FLUX_SELECT.P7",
+   "X.SCALAR_U1_FLUX.P7",
+   "X.X14"
+  ]
+ ],
+ "dstrat_by_k": [
+  {
+   "k": 0,
+   "orbits": 1,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "point",
+   "theta": "-",
+   "note": "-"
+  },
+  {
+   "k": 1,
+   "orbits": 2,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "exact NF + pool screen 55 -> 2",
+   "theta": "D5 θ-group",
+   "note": "rank 2 / rank 4"
+  },
+  {
+   "k": 2,
+   "orbits": 5,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Kronecker types 5/5; screen 1485 -> 5; closure 7/10",
+   "theta": "E6 θ-group",
+   "note": "complete"
+  },
+  {
+   "k": 3,
+   "orbits": 17,
+   "status": "CONDITIONAL [X.CITED_GR_CLASS]",
+   "evidence": "lower bound 17 certified; screen 26190 -> 17; closure 53/131",
+   "theta": "E7 θ-group",
+   "note": "cited completeness"
+  },
+  {
+   "k": 4,
+   "orbits": 38,
+   "status": "CONDITIONAL [X.CITED_GR_CLASS]",
+   "evidence": "lower bound 38 certified; screen 337365 -> 38; closure 173/668",
+   "theta": "E8 θ-group",
+   "note": "cited completeness"
+  },
+  {
+   "k": 5,
+   "orbits": "∞ (1 modulus)",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "generic: scalar stabiliser, orbit dim 24, Hilbert h(2..4) = 10, 15, 20",
+   "theta": "E8-Z/5 θ-group, W = G16",
+   "note": "106 nilpotent orbits + mixed strata not enumerated"
+  },
+  {
+   "k": 6,
+   "orbits": 38,
+   "status": "CONDITIONAL [X.CITED_GR_CLASS]",
+   "evidence": "duality with k = 4 (38/38)",
+   "theta": "dual E8",
+   "note": "via k = 4"
+  },
+  {
+   "k": 7,
+   "orbits": 17,
+   "status": "CONDITIONAL [X.CITED_GR_CLASS]",
+   "evidence": "duality with k = 3 (17/17)",
+   "theta": "dual E7",
+   "note": "via k = 3"
+  },
+  {
+   "k": 8,
+   "orbits": 5,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "duality with k = 2",
+   "theta": "dual E6",
+   "note": "complete"
+  },
+  {
+   "k": 9,
+   "orbits": 2,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "duality with k = 1",
+   "theta": "dual D5",
+   "note": "complete"
+  },
+  {
+   "k": 10,
+   "orbits": 1,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "point",
+   "theta": "-",
+   "note": "-"
+  }
+ ]
+}

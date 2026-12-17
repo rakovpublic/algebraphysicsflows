@@ -1,0 +1,47 @@
+{
+ "session": 82,
+ "base": "5044d5f765b6b80dfe0de1d016c590d4e9085aa4",
+ "session81_tip": "05d0594eb74de3a6ddef76128c50015d07ef6973",
+ "prereg": "d3391fd0ced8359daafbf1a5f631d70398bcb552",
+ "compile": "clean offline, exit 0, 21.8 s",
+ "focused_maven": "PASS 92/92 (failures 0, errors 0, skipped 0), exit 0, 261.7 s",
+ "independent_python": "PASS 11/11 (2.2 s)",
+ "verifier": "PASS 13/13",
+ "full_maven": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN",
+ "operations": 4324,
+ "new_operations": [
+  "CCDRFinitePath.curie-selector-82",
+  "CCDRFinitePath.dstrat-orbits-82",
+  "CCDRFinitePath.family-census-82",
+  "CCDRFinitePath.gate-antichain-82",
+  "CCDRFinitePath.mcdt-endpoint-82",
+  "CCDRFinitePath.premise-classes-82",
+  "CCDRFinitePath.root-grading-82",
+  "CCDRFinitePath.selector-grammar-82",
+  "CCDRFinitePath.spin-z4-anomaly-82",
+  "CCDRFinitePath.struct-gate-82",
+  "CCDRFinitePath.tau-pairing-82",
+  "CCDRFinitePath.tau-transport-82",
+  "CCDRFinitePath.theta-identify-82",
+  "CCDRFinitePath.typed-graph-82"
+ ],
+ "graph": {
+  "nodes": 1452,
+  "edges": 3260,
+  "violations": 0,
+  "ext": 94
+ },
+ "verdict_counts": {
+  "PROVEN_AND_IMPLEMENTED": 80,
+  "CONDITIONAL": 25,
+  "PROVEN_COMPUTER_ASSISTED": 38,
+  "BLOCKED_WITH_EXACT_REASON": 15,
+  "NO_GO_SCOPED": 8,
+  "UNDERDETERMINED": 4
+ },
+ "sm": "NOT_DERIVED",
+ "n_gates": "0/54",
+ "adoption": "NOT_YET",
+ "next": "T5171"
+}

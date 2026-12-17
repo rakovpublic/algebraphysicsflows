@@ -1,0 +1,102 @@
+{
+ "session": 82,
+ "tool": "tools/session82/verify_session82.py",
+ "tree": "HEAD",
+ "head": "5ee48e29b36289dacd776c6f914436cc92dedf1d",
+ "passed": 13,
+ "total": 13,
+ "checks": [
+  {
+   "check": "0 hygiene: pax_global_header absent (16577 files); manifest == tree: yes",
+   "pass": true,
+   "detail": {
+    "diff": []
+   }
+  },
+  {
+   "check": "1 ancestry: 5044d5f7, 05d0594e, d3391fd0 ancestors of HEAD [True, True, True]; prereg parents ['5044d5f7', '05d0594e']; bundle None",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "2 preregistration: 7 ledger hashes match; frozen files unchanged since d3391fd0 (0 changed); prereg commit has 0 Java files",
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "changed": [],
+    "java": []
+   }
+  },
+  {
+   "check": "3 required files (18, missing 0); report sections (missing 0); next T5171; handoff first line consistent with bundle verification (True)",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "sections": [],
+    "first": "Push session82.bundle history, not a squashed tree."
+   }
+  },
+  {
+   "check": "4 170 task IDs T5001-T5170 exactly once; 0 title mismatches",
+   "pass": true,
+   "detail": {
+    "bad": []
+   }
+  },
+  {
+   "check": "5 flat vocabulary, PARTIALLY_PROVEN 0, CONDITIONAL with conditions, no SM-derived claim, no placeholders (0 errors)",
+   "pass": true,
+   "detail": {
+    "err": []
+   }
+  },
+  {
+   "check": "6 14 registered *-82 operations in coverage + catalogue (missing 0); exported rows for all non-graph ops (missing 0); flow methods present",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "noexport": []
+   }
+  },
+  {
+   "check": "7 no hardcoded SM data in the 11 Session 82 main sources",
+   "pass": true,
+   "detail": {
+    "hard": []
+   }
+  },
+  {
+   "check": "8 adoption immutability: author-enabled set unchanged (True); 4 Session 82 premises, adopted 0",
+   "pass": true,
+   "detail": {
+    "adopted": []
+   }
+  },
+  {
+   "check": "9 typed graph v17 (1452 nodes / 3260 edges / 0 violations): STRUCT82 re-propagation, v16 statuses unchanged, S6 split separate, 12 P_min parts sufficient + independent (0 errors)",
+   "pass": true,
+   "detail": {
+    "err": []
+   }
+  },
+  {
+   "check": "10 physical firewall: 54 v16 GATE nodes unchanged (changed 0); N-gates 0/54; SM NOT_DERIVED",
+   "pass": true,
+   "detail": {
+    "changed": []
+   }
+  },
+  {
+   "check": "11 official runs: compile exit 0; focused exit 0 ([INFO] Tests run: 92, Failures: 0, Errors: 0, Skipped: 0)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "12 mutation tests: 10/10 injected defects detected",
+   "pass": true,
+   "detail": {
+    "undetected": []
+   }
+  }
+ ]
+}

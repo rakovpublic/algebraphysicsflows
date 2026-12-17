@@ -389,3 +389,7 @@ Frozen path: STRUCT unchanged from Session 71; Session 81 adds no node on this p
 No Session 81 task has this primary path.
 
 <!-- END SESSION81 STRUCT STATUS -->
+
+## Session 82 (T5001–T5170)
+
+No proof map from P7; no status imported (T5143, T5145–T5147 BLOCKED_WITH_EXACT_REASON). SM NOT_DERIVED; 0/54 N-gates.

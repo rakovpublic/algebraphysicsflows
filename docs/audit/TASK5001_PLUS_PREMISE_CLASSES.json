@@ -1,0 +1,772 @@
+{
+ "session": 82,
+ "rule": "PR-TS-1 (AD-22 default TARGET_SHAPED; GENERIC only if G1-G6 all hold and no R1-R5 relabelling)",
+ "count": 94,
+ "class_counts": {
+  "GENERIC": 34,
+  "TARGET_SHAPED": 48,
+  "AUTHOR_DEFINITION": 2,
+  "CONVENTION": 10
+ },
+ "session82_entries": [
+  "X.CITED_GR_CLASS.P7",
+  "X.CURIE.P7",
+  "X.SPINZ4.P7",
+  "X.TAU_TRANSPORT.P7"
+ ],
+ "adopted_session82": [],
+ "classes": {
+  "X.A1.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "rank-one (minimal-orbit) labels; uniform, no SM datum; G6 holds because A1 is not equivalent to A3 (plane countermodel T4506/T4507)"
+  },
+  "X.A3.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "single-line stars: selects the star orbit type whose stabiliser yields the SM (fails G5); equivalent to T-COLL under N-DIST (G6)"
+  },
+  "X.CITED_GR_CLASS.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": true,
+   "primacy": "Gauger 1973; Galitski-Timashev, J. Lie Theory 9 (1999) 125-156 (predates CCDR; AD-36: counts are labels)",
+   "argument": "completeness of the cited GL(5)-orbit classification of Gr(k, Lambda^2 C^5) for k = 3, 4 (17, 38 orbits): uniform, no SM datum, not formulated against the target, predating source (G1-G6); it only closes D-STRAT completeness, the lower bounds are certified natively (dstrat-orbits-82)"
+  },
+  "X.CLIFFOLD.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "candidate first stated in the Session 81 prompt (AD-29); v7.10 sections 1.1-1.2 describe fold events but contain no Clifford reflection or A0 normal",
+   "argument": "X-CLIFFOLD: each edge of a star is realised by a non-isotropic two-reflection lift whose fold plane determines N = L_x cap Pi^perp; realisation exists for every A1 edge but the plane is not unique (clifford-fold-81 mode 0) and with descent it is equivalent to A3 (ca-a3-81 mode 0): R1 relabelling (G5), formulated to recover the 3|2 split (G3), no predating source (G6)"
+  },
+  "X.CURIE.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": true,
+   "primacy": "first formulated in Session 82 (Curie principle at a star)",
+   "argument": "Curie selection (select the unique joint-stabiliser-invariant member of the edge annihilators): selects on U82_star exactly the A3 models (curie-selector-82 mode 0); the vertex stabiliser acts irreducibly on L_x and selects nothing (R1 relabelling, G5, G6)"
+  },
+  "X.D0_EQ_M.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "first formulated in Session 81 (AD-32 split S6.count / S6.completeW)",
+   "argument": "neutral singlet multiplicity d_0 equals the charged multiplicity m; not forced by anomalies (S80 anomaly lattice: singlet free); uniform statement, no SM datum, but introduced to complete W (G6)"
+  },
+  "X.DESCENT.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "first formulated in Session 81 (PR-DESC-1)",
+   "argument": "descent / constancy of the edge annihilator N over a star or connected link; with A1 equivalent to A3 on stars (CA-A3), hence a relabelling of A3 (R1, fails G5 and G6)"
+  },
+  "X.EXT_SEDS3.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "Gresnigt, Phys. Lett. B 880 (2026) 140782 (external, 2026)",
+   "argument": "sedenion-induced Cl(10) S3 (psi_3 = Ad(v) o sigma): reproduced exactly (sedenion-s3-81); three linearly independent 32-dim sectors, each W (+) W* as g''-module; the order 3 is the order of the imported automorphism (G2, G3), external (G6)"
+  },
+  "X.EXT_TRIALITY.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "standard Spin(8) triality (external label)",
+   "argument": "standard triality: 8v, 8s, 8c are equivalent only on a rank-2 (g2-type) Cartan subspace; rank g'' = 4, so no common subgroup contains g'' (family-screens-81 mode 0): NO-GO; the 3 is the order of the outer automorphism (G2)"
+  },
+  "X.FOLDNORMAL.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "first formulated in Session 81 (map from fold normals to A0 vectors)",
+   "argument": "fold-normal-to-A0 map: no native K- or Stab([p])-equivariant source of a vector or a 3-plane in A0 (native-map-81 mode 0); a map must be inserted (G3, G5, G6)"
+  },
+  "X.F_ALIGN.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "introduced in Session 80 to state the uniform schema X-TENSOR(F)",
+   "argument": "cross-sector identification of the multiplicity spaces F_lambda (alignment maps); not native (no native map identifies them, family-schema-80), introduced to recover the uniform schema (G6 not evidenced)"
+  },
+  "X.H1": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "restriction to weak + T3R selecting one doublet: the extension is the SM answer (G2, G3, G5)"
+  },
+  "X.H2": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "mass-spectrum selection (G2, G3, G5)"
+  },
+  "X.INT_CP1.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "first formulated in Session 81 (CP^1 = P(l))",
+   "argument": "CP^1 = P(l) as internal space with O(k): chi = k + 1 for all k; H^0(O(2)) is one irreducible 3-dim module of the line stabiliser, not three copies of W (family-index-81 mode 1); degree is a choice (G5, G6)"
+  },
+  "X.INT_FLUX_SELECT.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "Session 71 X16 (three families) restated as a flux / degree choice",
+   "argument": "choice of flux / degree / bundle so that the index equals 3: SM datum (G2), formulated against the target (G3), selects by outcome (G5)"
+  },
+  "X.INT_GR35.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "first formulated in Session 81",
+   "argument": "Gr(3, L_p) as internal space: c1 = 5 (not spin, Spin^c via the complex structure); chi(O(k)) never equals 3 (family-index-81 mode 2); not derived from the hard core (G6)"
+  },
+  "X.INT_OG510.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "first formulated in Session 81",
+   "argument": "OG(5,10) (the pure-spinor variety) as internal space: c1 = 8, spin; chi(O(k)) never equals 3 (family-index-81 mode 2); not derived from the hard core (G6)"
+  },
+  "X.INT_T2FLUX.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "magnetised torus is an external pilot (Session 81)",
+   "argument": "flat T^2 with line-bundle flux M as internal space: index M for every integer M (family-index-81 mode 0, lattice-index-81); no native X_F; the integer is the chosen flux (G2 fails only if M = 3 is chosen; G3)"
+  },
+  "X.MULT_F_3.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "Session 71 X16 (three-family input)",
+   "argument": "MULT-F(3): charged multiplicity dimension 3; SM datum '3' (G2, G3)"
+  },
+  "X.N_DIST.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "adjacent labels projectively distinct; uniform non-degeneracy condition (PR-NDIST-1), admits plane stars (T4506)"
+  },
+  "X.S11_ALG": {
+   "class": "AUTHOR_DEFINITION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "operative S11 definition fixed by the author (AD-11)"
+  },
+  "X.S11_DYN": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "dynamical doublet-triplet splitting with protected light doublet (scenario A), formulated against the SM spectrum (G3, G5)"
+  },
+  "X.SCALAR_U1_FLUX.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "first formulated in the Session 81 prompt (T4900)",
+   "argument": "flux of the scalar u(1) in h acting uniformly on W: commutes with g'' (family-index-81 mode 4); index = M copies of W for any M; not native (no native bundle), the integer is the flux"
+  },
+  "X.SEL_B.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "bosonic Lorentz-scalar W-valued selector (PR-SELB-1); uniform, admits non-SM backgrounds on the panel, strict over X22-BG + X20 + A1"
+  },
+  "X.SPINZ4.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110110",
+   "provisional_class": false,
+   "session82_entry": true,
+   "primacy": "AD-37: Spin-Z4 identification of the P7 structure is a premise; bordism group cited from Garcia-Etxebarria-Montero 2019",
+   "argument": "the P7 symmetry structure is Spin x_{Z2} Z4 with Z4 generated by the native Clifford volume element (spin-z4-anomaly-82 mode 0: omega scalar, omega-hat^2 = -1, uniform charge); the identification and Omega_5 = Z16 are imported (G3: chosen because it constrains d_0; G6)"
+  },
+  "X.SP_1.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "first stated as a selection rule as X-MAXISO in Session 78 (T4342), i.e. after Session 74",
+   "argument": "maximal residual symmetry; uniform and portable (panel rows 14722), but G6 not evidenced (first formulated as a selection rule after the failed line derivation); on U80 it does not select the line (rows 14723 sp=1)"
+  },
+  "X.SP_2.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "first formulated in the Session 80 prompt",
+   "argument": "minimal star rank; with N-DIST it selects exactly the line type and coincides with A3 on stars (row 4723: R1 relabelling of A3), G5/G6 fail"
+  },
+  "X.SP_3.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session82_entry": false,
+   "primacy": "SESSION16_REPORT_Tasks123-160.md: 'Locality on refinement: not established (P0).' (refinement behaviour required of constructions before Session 74)",
+   "argument": "refinement stability of realised strata; uniform, no SM datum, portable; holds on both the line and the plane witnesses (rows 14725), non-selective"
+  },
+  "X.SP_4.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "no pre-Session-74 formulation as a constraint on configurations found (keyword hits concern unrelated rigid orders, Session 43)",
+   "argument": "infinitesimal rigidity; every pure stratum is rigid (dstrat modes 0/1), non-selective; G6 not evidenced"
+  },
+  "X.SP_5.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "Session 21 'N_g-homogeneous' concerns polynomial homogeneity, not local uniformity of configurations",
+   "argument": "homogeneity of local strata; holds on the line and the plane witnesses (rows 14725), non-selective; G6 not evidenced"
+  },
+  "X.SP_6.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "no pre-Session-74 formulation found",
+   "argument": "generic face non-degeneracy (triangle labels of rank 3); excludes every line configuration (row 4725), G6 not evidenced"
+  },
+  "X.SP_7.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "Session 16 seeks chirality as an SM target property ('no native taste-singlet chirality')",
+   "argument": "chirality of the stabiliser module; holds on all 34 torus-stable types (row 4698), non-selective; chirality is an SM comparator datum (G2) and was sought as a target (G3)"
+  },
+  "X.SP_8.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "Session 18 lists Higgs/Yukawa as an SM target ('228 Higgs/Yukawa | not derived')",
+   "argument": "complete invariant (Yukawa) coupling; SM comparator datum (G2, G3); evaluated only where the normal carrier is defined (line stratum, Session 79 Yukawa space)"
+  },
+  "X.SP_9.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session82_entry": false,
+   "primacy": "SESSION19_REPORT_Tasks242-305.md: 'Dynkin-index anomaly checks' applied to candidate modules before Session 74",
+   "argument": "gauge anomaly freedom on the stabiliser algebra; uniform consistency rule; panel returns each group's own data (SU(5) on C^5 and SU(3) on C^3 anomalous, rows 14722); holds on h0 for all 34 types (row 4698), non-selective"
+  },
+  "X.TAU_TRANSPORT.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": true,
+   "primacy": "first formulated in Session 82 (PR-TAU-82)",
+   "argument": "transport of edge fibres along two-step paths via tau_wv^{-1} tau_uv: defined iff the incident edge annihilators coincide (tau-transport-82 mode 0, equivariant Hom = 0 otherwise), i.e. it presupposes the common-N stratum = A3 by CA-A3 (R1 relabelling: G5), no predating source (G6)"
+  },
+  "X.T_COLL.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "triangle collinearity; proved equivalent to A3 under N-DIST on connected links (T4508, T4520), hence a relabelling of A3 (R1, fails G6)"
+  },
+  "X.X10-SEL": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "X10 read as a selection principle: picks the representative frame by the SM target (G3, G5)"
+  },
+  "X.X10.P7": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "choice of frame inside one Aut-orbit: native symmetry acts transitively on the choices (single line orbit, S78 T4336; representative-independent outputs, row 44509, T4509/T4521)"
+  },
+  "X.X10.P8": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "choice of frame inside one Aut-orbit: native symmetry acts transitively on the choices (single line orbit, S78 T4336; representative-independent outputs, row 44509, T4509/T4521)"
+  },
+  "X.X10.P9": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "choice of frame inside one Aut-orbit: native symmetry acts transitively on the choices (single line orbit, S78 T4336; representative-independent outputs, row 44509, T4509/T4521)"
+  },
+  "X.X11": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "natively resolved (NATIVE_RESOLUTION); residual choice exchanged by a native symmetry"
+  },
+  "X.X12.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "spatial-carrier to Jordan-rank bridge; no SM datum (spatial dimension is not an SM datum)"
+  },
+  "X.X12.P8": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "spatial-carrier to Jordan-rank bridge; no SM datum (spatial dimension is not an SM datum)"
+  },
+  "X.X12.P9": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "spatial-carrier to Jordan-rank bridge; no SM datum (spatial dimension is not an SM datum)"
+  },
+  "X.X13": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "embedding unit; orbit-invariant (claims recorded ORBIT_INVARIANT)"
+  },
+  "X.X14": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "content selection of the line orbit (Session 77); reverse-engineered from the SM comparator (fails G3) and selects by stabiliser (G5)"
+  },
+  "X.X15": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "natively resolved (NATIVE_RESOLUTION)"
+  },
+  "X.X16.P1": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "three families as an input multiplicity (SM datum '3', fails G2, G3)"
+  },
+  "X.X16.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "three families as an input multiplicity (SM datum '3', fails G2, G3)"
+  },
+  "X.X16.P8": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "three families as an input multiplicity (SM datum '3', fails G2, G3)"
+  },
+  "X.X16.P9": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "three families as an input multiplicity (SM datum '3', fails G2, G3)"
+  },
+  "X.X17": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "Whitney gauge schema; uniform (subsumed by X-GAUGE)"
+  },
+  "X.X18.P1": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "vacuum sign premise chosen for the target vacuum (G3, G5)"
+  },
+  "X.X18.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "vacuum sign premise chosen for the target vacuum (G3, G5)"
+  },
+  "X.X18.P8": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "vacuum sign premise chosen for the target vacuum (G3, G5)"
+  },
+  "X.X18.P9": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "vacuum sign premise chosen for the target vacuum (G3, G5)"
+  },
+  "X.X19": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "natively resolved (NATIVE_RESOLUTION)"
+  },
+  "X.X1a": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "count / Regge locality (dynamics, author PROVISIONAL); uniform"
+  },
+  "X.X1b": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "symbolic couplings; uniform"
+  },
+  "X.X2": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "measure M1; uniform"
+  },
+  "X.X20.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "bosonic W-valued field exists; uniform carrier statement, no SM datum"
+  },
+  "X.X20.P8": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "bosonic W-valued field exists; uniform carrier statement, no SM datum"
+  },
+  "X.X20.P9": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "bosonic W-valued field exists; uniform carrier statement, no SM datum"
+  },
+  "X.X21.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "orientation / sign selection of the doublet (Session 76); chosen to reproduce the SM sign (G3, G5)"
+  },
+  "X.X21.P8": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "orientation / sign selection of the doublet (Session 76); chosen to reproduce the SM sign (G3, G5)"
+  },
+  "X.X21.P9": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "orientation / sign selection of the doublet (Session 76); chosen to reproduce the SM sign (G3, G5)"
+  },
+  "X.X22.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "rank-one labels as a configuration space (Session 76); component of A1, uniform"
+  },
+  "X.X22.P8": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "rank-one labels as a configuration space (Session 76); component of A1, uniform"
+  },
+  "X.X22.P9": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "rank-one labels as a configuration space (Session 76); component of A1, uniform"
+  },
+  "X.X22_BG.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "background labels in the minimal orbit; uniform, no SM datum (implied by SEL-B, T4561)"
+  },
+  "X.X22_CFG.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "configuration-level rank-one condition; uniform"
+  },
+  "X.X23a.P7": {
+   "class": "AUTHOR_DEFINITION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "author definition AD-1 (interpolation on P7)"
+  },
+  "X.X23a.P8": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "interpolation / polarisation premise on P8, P9; uniform (on P7 it is the author definition)"
+  },
+  "X.X23a.P9": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "interpolation / polarisation premise on P8, P9; uniform (on P7 it is the author definition)"
+  },
+  "X.X23b.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "cone admissibility; uniform"
+  },
+  "X.X23b.P8": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "cone admissibility; uniform"
+  },
+  "X.X23b.P9": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "cone admissibility; uniform"
+  },
+  "X.X24.P1": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "scalar extension of the coefficient field; Galois-invariant choice"
+  },
+  "X.X25": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "carrier extension premise (Session 77); uniform"
+  },
+  "X.X26.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "kinetic positivity of scenario coefficients; uniform, no SM datum"
+  },
+  "X.X27_FOLD.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "fold correspondence premise; formulated against the SM table (G3) and stabiliser-selective (G5)"
+  },
+  "X.X3": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "Euclidean Gram positivity alpha > 7/12 (author PROVISIONAL); fixed by positive-definiteness, not by an SM datum"
+  },
+  "X.X4": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "symbolic lattice scale (author ADOPTED)"
+  },
+  "X.X5": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "one taste selected out of 16 to obtain one family (G3, G5)"
+  },
+  "X.X6": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "product fluctuation base; base-independent (B3 theorem)"
+  },
+  "X.X7a": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "hypercharge ray selected to match SM hypercharge (G2, G3, G5)"
+  },
+  "X.X7b": {
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "sigma sign: the two signs are exchanged by a native symmetry"
+  },
+  "X.X8": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "family number '3' as an input (G2, G3)"
+  },
+  "X.X9": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "Casimir sign fixed by the spin structure; uniform"
+  },
+  "X.X_GAUGE.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "independent G''-valued link field with the standard lattice law (PR-S10A-1); G'' is computed, not named"
+  },
+  "X.X_MAXISO.P7": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "maximal-isotropy selection; selects the orbit by stabiliser type (G5) and relabels the A3 route (AD-15 NO)"
+  },
+  "X.X_TENSOR.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "one fermionic S_L (x) W carrier (PR-XT-1); odd Peirce-graded native module, provisional class"
+  },
+  "X.X_TENSOR_SECT.P7": {
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session82_entry": false,
+   "primacy": "Session 79 X-TENSOR (PR-XT-1) generalised sector-wise by AD-24",
+   "argument": "sector-wise fermionic carrier (+)_lambda S_L (x) W_lambda (x) F_lambda with independent F_lambda; uniform schema, no SM datum (provisional, AD-25 NOT YET)"
+  },
+  "X.Y1": {
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session82_entry": false,
+   "primacy": "-",
+   "argument": "taste-splitting premise chosen to split degenerate masses toward the SM spectrum (G2, G3)"
+  }
+ }
+}

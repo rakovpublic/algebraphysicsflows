@@ -1,0 +1,57 @@
+{
+  "session": 82,
+  "date": "2026-12-17",
+  "carried": "AD-1..AD-33 (AD-28..AD-33 answered 17 Dec 2026 for Session 81)",
+  "decisions": {
+    "AD-34": {
+      "question": "Define the decisive S82 endpoint as the Minimal Conditional Derivation Theorem (full S1–S11 from native core + P_min, each member INDEPENDENT_OF, NECESSARY_IN, IRREDUCIBLE_IN the declared scope); a native derivation supersedes it.",
+      "status": "ANSWERED",
+      "default": "YES",
+      "answer": "YES",
+      "author_text": "Make the minimal conditional derivation the decisive endpoint.",
+      "answered": "2026-12-17"
+    },
+    "AD-35": {
+      "question": "Admit the pairing transport tau_uv: L_u/N -> (L_v/N)* induced by q on an A1 edge as candidate native object NAT.PAIRTRANS.P7?",
+      "status": "ANSWERED",
+      "default": "YES, candidate; NATIVE only if T5041–T5043 prove canonicity and equivariance; any flatness/triviality requirement is a new premise (fails G6)",
+      "answer": "YES",
+      "author_text": "Test canonicality and equivariance, but do not confuse a pairing with a connection.",
+      "answered": "2026-12-17"
+    },
+    "AD-36": {
+      "question": "Use theta-group (Vinberg) theory, Kronecker skew pencils and carrier-algebra/characteristic methods for D-STRAT closure, with every orbit list computer-verified?",
+      "status": "ANSWERED",
+      "default": "YES; literature orbit counts are labels only",
+      "answer": "YES",
+      "author_text": "Use exceptional Lie algebra gradings and verify orbit data computationally.",
+      "answered": "2026-12-17"
+    },
+    "AD-37": {
+      "question": "Treat global-anomaly/cobordism computations (Witten parity; Spin-Z4 Z16 via native centre Z4 of Spin(10)) as structural under AD-31?",
+      "status": "ANSWERED",
+      "default": "YES; Spin-Z4 spacetime structure is itself premise X.SPINZ4.P7 (classified); congruences reported as congruences",
+      "answer": "YES",
+      "author_text": "Treat bordism calculations as structural; classify Spin–Z4 as a premise.",
+      "answered": "2026-12-17"
+    },
+    "AD-38": {
+      "question": "Freeze the external sedenion/Cl(10)-S3 line?",
+      "status": "ANSWERED",
+      "default": "YES; no further S3 work unless a native P7 embedding is exhibited; S81 reproduction kept as external audit record",
+      "answer": "YES",
+      "author_text": "Freeze the sedenion line. Keep its Session 81 results as an external audit.",
+      "answered": "2026-12-17"
+    },
+    "AD-39": {
+      "question": "Prepare an axiom-adoption packet for A3 and the family-integer source?",
+      "status": "ANSWERED",
+      "default": "Packet YES, adoption NOT YET; adoption never changes class",
+      "answer": "YES, adoption NOT YET",
+      "author_text": "Prepare A3 and family-integer choices without changing their classes.",
+      "answered": "2026-12-17"
+    }
+  },
+  "prompt_section_2_verbatim": "Treat these as the author’s binding scope decisions. Store them verbatim in a versioned machine-readable decision file and in the report.\n\n- **AD-34 — MCDT endpoint: YES.** Session 82 must deliver the formal MCDT endpoint \\(T_{nat}\\cup P_{min}\\vdash S_1\\land\\cdots\\land S_{11}\\), with every premise's status, necessity, independence and irreducibility classified inside a finite declared grammar. This is a structural/logical endpoint, not a claim that the Standard Model has been natively derived.\n- **AD-35 — canonical pairing candidate: YES.** The A1 edge quotient pairing is a candidate. It is `NATIVE_EDGE_PAIRING` only if it is canonical, well-defined and equivariant, and its inputs originate in an actual registered P7-native builder/operation chain. It is not automatically `NATIVE_PATH_TRANSPORT`, `NATIVE_CONNECTION` or `NATIVE_HOLONOMY`.\n- **AD-36 — θ-group methods: YES.** Use θ-group / exceptional Lie grading methods and code the orbit lists/normal forms. A θ-group method counts as a classification of the P7 remainder only after the exact P7 action is identified with the representation in question, or an explicit equivariant reduction/slice is proved.\n- **AD-37 — anomaly/cobordism structure: YES.** Carry out the anomaly and cobordism classification. Do not assume a Spin-Z4 or Spin^Z4 structure merely because a centre contains an abstract Z4; identify the actual spacetime/gauge structure and prove the premise or leave it conditional.\n- **AD-38 — external S3 line: FREEZE.** Freeze the external Cl(10)-S3/sedenion mechanism as `MECHANISM_INSERTED` / `TARGET_SHAPED`, adoption NONE. Reproduce it only as a historical/external comparison if needed for regression. Do not reopen it as a native candidate unless genuinely new native provenance is established independently of the frozen construction.\n- **AD-39 — adoption packet: YES; adoption NOT YET.** Produce an adoption decision packet for every new candidate, but do not adopt any candidate in Session 82. Adoption is explicitly deferred. Do not change `TARGET_SHAPED` to `GENERIC` via the packet.",
+  "adoption_change": "NONE (AD-39: adoption NOT_YET)"
+}

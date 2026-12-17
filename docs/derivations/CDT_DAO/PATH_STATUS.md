@@ -569,3 +569,7 @@ Session 80 tasks with this primary path: T4791 BLOCKED_WITH_EXACT_REASON
 Session 81 tasks with this primary path: T4979 PROVEN_COMPUTER_ASSISTED
 
 <!-- END SESSION81 STRUCT STATUS -->
+
+## Session 82 (T5001–T5170)
+
+P7: gate v17 GATE row — Author BLOCKED, All ext. CONDITIONAL, NTS UNDERDETERMINED, No ext. BLOCKED, NTS + A3 BLOCKED, D-STRAT (scoped) DERIVED, NTS + τ-transport BLOCKED, NTS + Spin-Z4 BLOCKED. MCDT endpoint CONDITIONAL; SM NOT_DERIVED; 0/54 N-gates.

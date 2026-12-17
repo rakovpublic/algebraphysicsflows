@@ -1,0 +1,34 @@
+# Structural SM decisive matrix (Session 82)
+
+**Session 82 CURRENT (T5001–T5170) — input `5044d5f7` + Session 81 tip `05d0594e`, structural mode, gate v17 (2026-12-17):** **SM NOT_DERIVED; D-AX and D1 NOT reached; D-AX-1F / D1-1F CONDITIONAL on A3; 0/54 N-gates.** θ-groups: Gr(k, Λ²C⁵) = θ-groups of D5, E6, E7, E8, E8-Z/5 (k = 1..5; module identification CONDITIONAL on cited irreducibility); D-STRAT: k = 1, 2, 8, 9 complete, k = 3, 4, 6, 7 CONDITIONAL on the cited count (lower bounds 17, 38 certified), k = 5 special strata BLOCKED (106 nilpotent orbits not enumerated). τ: edge pairing PROVEN (radicals = N, perfect, canonical); transport/connection only on the common-N (A3) stratum, holonomy −1 there. G_min: no generic selector, A3 irreducible on U82_star. Spin-Z4 (premise): d0 ≡ m mod 16, every m admissible; S6.count UNDERDETERMINED. MCDT endpoint CONDITIONAL (12 independent sufficient parts; minimality BLOCKED for the S6 premises outside G_min). Adoption NOT_YET; S3 frozen.
+
+## Gate v17 by path (GATE row)
+
+| path | Author | All ext. | NTS | No ext. | NTS + A3 | D-STRAT (scoped) | NTS + τ-transport | NTS + Spin-Z4 |
+|---|---|---|---|---|---|---|---|---|
+| P1 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | BLOCKED | DERIVED | BLOCKED | BLOCKED |
+| P7 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | BLOCKED | DERIVED | BLOCKED | BLOCKED |
+| P8 | BLOCKED | BLOCKED | BLOCKED | BLOCKED | BLOCKED | DERIVED | BLOCKED | BLOCKED |
+| P9 | BLOCKED | BLOCKED | BLOCKED | BLOCKED | BLOCKED | DERIVED | BLOCKED | BLOCKED |
+
+## P7 components
+
+| component | Author | All ext. | NTS | No ext. | NTS + A3 | D-STRAT (scoped) | NTS + τ-transport | NTS + Spin-Z4 |
+|---|---|---|---|---|---|---|---|---|
+| S1 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | CONDITIONAL | BLOCKED |
+| S2 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | CONDITIONAL | BLOCKED |
+| S3 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | CONDITIONAL | BLOCKED |
+| S4 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | CONDITIONAL | BLOCKED |
+| S5 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | CONDITIONAL | BLOCKED |
+| S6 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | BLOCKED | DERIVED | BLOCKED | BLOCKED |
+| S7 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | CONDITIONAL | BLOCKED |
+| S8 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | BLOCKED | BLOCKED |
+| S9 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | BLOCKED | BLOCKED |
+| S10 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | BLOCKED | BLOCKED |
+| S11 | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | CONDITIONAL | DERIVED | BLOCKED | BLOCKED |
+| GATE | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | BLOCKED | DERIVED | BLOCKED | BLOCKED |
+| S6_count | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | BLOCKED | DERIVED | BLOCKED | BLOCKED |
+| S6_completeW | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | BLOCKED | DERIVED | BLOCKED | BLOCKED |
+| S6_align | BLOCKED | CONDITIONAL | UNDERDETERMINED | BLOCKED | BLOCKED | DERIVED | BLOCKED | BLOCKED |
+
+P1/P8/P9: no proof map from P7 (T5143, T5145–T5147 BLOCKED_WITH_EXACT_REASON); no status imported. Physical N-gates 0/54 (no dynamics phase). SM NOT_DERIVED.

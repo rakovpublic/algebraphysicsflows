@@ -1,0 +1,410 @@
+{
+  "session": 82,
+  "protocol": "single pre-registration commit S82-PREREG, strict ancestor of S82-RESULTS and S82-VERIFY",
+  "base": "5044d5f765b6b80dfe0de1d016c590d4e9085aa4",
+  "session81_tip_merged": "05d0594eb74de3a6ddef76128c50015d07ef6973",
+  "results": "none (pre-registration only)",
+  "immutable": true,
+  "prior_preregistrations_immutable": [
+    "docs/audit/evidence/session79/preregistration/",
+    "docs/audit/evidence/session80/preregistration/",
+    "docs/audit/evidence/session81/preregistration/"
+  ],
+  "entries": [
+    {
+      "id": "PR-THETA-82",
+      "file": "docs/audit/evidence/session82/preregistration/PR-THETA-82.md",
+      "operations": [
+        "CCDRFinitePath.root-grading-82",
+        "CCDRFinitePath.theta-identify-82",
+        "CCDRFinitePath.dstrat-orbits-82"
+      ],
+      "tasks": "T5016-T5040",
+      "disclosure": "Session 69-81 objects/results and the Session 82 prompt known; scratch exploration (not committed, outside the repository) of a mod-p orbit-fingerprint search on Gr(k, Lambda^2 C^5) for k <= 3 and the Galitski-Timashev counts preceded this registration; no Session 82 repository operation existed or was run",
+      "sha256": "0a4b5dd5102dd52956f64f83bcc2f7f92e76ead467eeea80ab99dd4276a6fdb7"
+    },
+    {
+      "id": "PR-TAU-82",
+      "file": "docs/audit/evidence/session82/preregistration/PR-TAU-82.md",
+      "operations": [
+        "CCDRFinitePath.tau-pairing-82",
+        "CCDRFinitePath.tau-transport-82"
+      ],
+      "tasks": "T5041-T5060",
+      "disclosure": "Session 69-81 objects/results and the Session 82 prompt known; scratch exploration (not committed, outside the repository) of a mod-p orbit-fingerprint search on Gr(k, Lambda^2 C^5) for k <= 3 and the Galitski-Timashev counts preceded this registration; no Session 82 repository operation existed or was run",
+      "sha256": "28a949e782dc28f2d19f9103fa23afb43f0820e83fe81ee9f1ebd2ef40a30d1b"
+    },
+    {
+      "id": "PR-MINSEL-82",
+      "file": "docs/audit/evidence/session82/preregistration/PR-MINSEL-82.md",
+      "operations": [
+        "CCDRFinitePath.selector-grammar-82",
+        "CCDRFinitePath.curie-selector-82"
+      ],
+      "tasks": "T5061-T5085",
+      "disclosure": "Session 69-81 objects/results and the Session 82 prompt known; scratch exploration (not committed, outside the repository) of a mod-p orbit-fingerprint search on Gr(k, Lambda^2 C^5) for k <= 3 and the Galitski-Timashev counts preceded this registration; no Session 82 repository operation existed or was run",
+      "sha256": "a5a0309e7bbc19db2651bc8fb3143c1e98e605dea495253ec70bbfde74e8f256"
+    },
+    {
+      "id": "PR-FAMIDX-82",
+      "file": "docs/audit/evidence/session82/preregistration/PR-FAMIDX-82.md",
+      "operations": [
+        "CCDRFinitePath.spin-z4-anomaly-82",
+        "CCDRFinitePath.family-census-82"
+      ],
+      "tasks": "T5086-T5115",
+      "disclosure": "Session 69-81 objects/results and the Session 82 prompt known; scratch exploration (not committed, outside the repository) of a mod-p orbit-fingerprint search on Gr(k, Lambda^2 C^5) for k <= 3 and the Galitski-Timashev counts preceded this registration; no Session 82 repository operation existed or was run",
+      "sha256": "e3e701d419c2747c6bd0611d89ad7d51eacb00b610aa75ee6c0329ac195cbc4c"
+    },
+    {
+      "id": "PR-MCDT-82",
+      "file": "docs/audit/evidence/session82/preregistration/PR-MCDT-82.md",
+      "operations": [
+        "CCDRFinitePath.mcdt-endpoint-82",
+        "CCDRFinitePath.gate-antichain-82",
+        "CCDRFinitePath.premise-classes-82"
+      ],
+      "tasks": "T5116-T5135",
+      "disclosure": "Session 69-81 objects/results and the Session 82 prompt known; scratch exploration (not committed, outside the repository) of a mod-p orbit-fingerprint search on Gr(k, Lambda^2 C^5) for k <= 3 and the Galitski-Timashev counts preceded this registration; no Session 82 repository operation existed or was run",
+      "sha256": "a067ccf6dfde637d529c88bd64cd323bb53cec5ffe3005a8520549027c7173b9"
+    },
+    {
+      "id": "PR-GATE-17",
+      "file": "docs/audit/evidence/session82/preregistration/PR-GATE-17.md",
+      "operations": [
+        "CCDRFinitePath.typed-graph-82",
+        "CCDRFinitePath.struct-gate-82"
+      ],
+      "tasks": "T5115, T5136-T5155",
+      "disclosure": "Session 69-81 objects/results and the Session 82 prompt known; scratch exploration (not committed, outside the repository) of a mod-p orbit-fingerprint search on Gr(k, Lambda^2 C^5) for k <= 3 and the Galitski-Timashev counts preceded this registration; no Session 82 repository operation existed or was run",
+      "sha256": "9f6198219c3e95e9a537ddb7c48c710064a107164b4cb8d64a40bc76017f1ec1"
+    },
+    {
+      "id": "PR-NATSRC-3",
+      "file": "docs/audit/evidence/session82/preregistration/PR-NATSRC-3.md",
+      "operations": [
+        "CCDRFinitePath.premise-classes-82"
+      ],
+      "tasks": "T5010, T5111, T5126",
+      "disclosure": "Session 69-81 objects/results and the Session 82 prompt known; scratch exploration (not committed, outside the repository) of a mod-p orbit-fingerprint search on Gr(k, Lambda^2 C^5) for k <= 3 and the Galitski-Timashev counts preceded this registration; no Session 82 repository operation existed or was run",
+      "sha256": "c60bea4d1791f7f6e0665c2b39c229667f08d3c6cf3d277f54013541a05dd08a"
+    }
+  ],
+  "carry_forward_S81": [
+    {
+      "old": "T4857",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5054,T5055",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4860",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5144",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4865",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5074",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4876",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5016",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4877",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5032",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4879",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5037",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4880",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5070",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4881",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5079,T5081",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4883",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5040",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4891",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5146,T5147",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4897",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5089",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4898",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5088,T5090",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4899",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5091",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4903",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5093",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4905",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5093",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4908",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5103",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4913",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5089",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4915",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5110",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4916",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5110",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4917",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5110",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4918",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5106",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4919",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5112",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4934",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5102",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4952",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5078",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4953",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5126",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4956",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5144",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4957",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5144",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4971",
+      "old_status": "CONDITIONAL",
+      "new": "T5140",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4972",
+      "old_status": "PARTIALLY_PROVEN",
+      "new": "T5142",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4980",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5146",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4981",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5147",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4990",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5163",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    },
+    {
+      "old": "T4991",
+      "old_status": "BLOCKED_WITH_EXACT_REASON",
+      "new": "T5164",
+      "relation": "re-examined (supersedes only if the S82 evidence closes it; otherwise carried with exact blocker)"
+    }
+  ],
+  "blocks": {
+    "A": [
+      "T5001",
+      "T5015",
+      15
+    ],
+    "B": [
+      "T5016",
+      "T5040",
+      25
+    ],
+    "C": [
+      "T5041",
+      "T5060",
+      20
+    ],
+    "D": [
+      "T5061",
+      "T5085",
+      25
+    ],
+    "E": [
+      "T5086",
+      "T5115",
+      30
+    ],
+    "F": [
+      "T5116",
+      "T5135",
+      20
+    ],
+    "G": [
+      "T5136",
+      "T5155",
+      20
+    ],
+    "H": [
+      "T5156",
+      "T5170",
+      15
+    ]
+  },
+  "task_count": 170,
+  "dependency_dag": {
+    "nodes": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "T5115",
+      "F",
+      "G",
+      "H"
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "B",
+        "E"
+      ],
+      [
+        "C",
+        "E"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "T5115"
+      ],
+      [
+        "T5115",
+        "F"
+      ],
+      [
+        "F",
+        "G"
+      ],
+      [
+        "G",
+        "H"
+      ]
+    ],
+    "note": "Block F consumes only the T5115 pre-pass; no edge G -> F (the earlier circular reference T5116 <- STRUCT82 is removed)."
+  },
+  "regression_plan": {
+    "compile": "mvn -o -q -f groupimp/pom.xml clean compile",
+    "focused": "Session82CriticalDerivationTest + Session71..81 critical tests + ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest",
+    "independent": "tools/session82/check_independent82.py",
+    "verifier": "tools/session82/verify_session82.py (with mutation tests)",
+    "full_suite": "expected NOT_RUN_RESOURCE_LIMIT (sandbox command budget 10 min)",
+    "ci": "CI_NOT_RUN (no CI launch capability)"
+  },
+  "minsel_signature_sha256": "f92c04a970aabd3dba1c935bd3bb3b796d4aac89c682cf7c150aab4384e74649",
+  "s1_s11_source": {
+    "file": "docs/audit/SESSION71_PROMPT_T3131-T3300.md",
+    "sha256": "99b3b8731a5b86ba806657f6dac5a8e199f5ec8f7b81bd9257845ad38d900075"
+  },
+  "registered_utc": "2026-12-17T21:13:38Z"
+}

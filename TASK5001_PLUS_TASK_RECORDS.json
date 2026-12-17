@@ -1,0 +1,1949 @@
+{
+ "session": 82,
+ "tasks": "T5001-T5170",
+ "count": 170,
+ "verdict_counts": {
+  "PROVEN_AND_IMPLEMENTED": 80,
+  "CONDITIONAL": 25,
+  "PROVEN_COMPUTER_ASSISTED": 38,
+  "BLOCKED_WITH_EXACT_REASON": 15,
+  "NO_GO_SCOPED": 8,
+  "UNDERDETERMINED": 4
+ },
+ "vocabulary": [
+  "PROVEN_AND_IMPLEMENTED",
+  "PROVEN_COMPUTER_ASSISTED",
+  "PARTIALLY_PROVEN",
+  "CONDITIONAL",
+  "NUMERICAL",
+  "FALSIFIED",
+  "NO_GO_SCOPED",
+  "UNDERDETERMINED",
+  "BLOCKED_WITH_EXACT_REASON",
+  "OPEN"
+ ],
+ "records": [
+  {
+   "task": "T5001",
+   "title": "Branch and input snapshot",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "git",
+   "result": "Branch session82 = merge of public ccdr-derivation-audit HEAD 5044d5f7 with the verified Session 81 bundle tip 05d0594e; snapshot in the prereg ledger.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5002",
+   "title": "Session 81 bundle verification",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "git bundle verify",
+   "result": "session81.bundle verified: refs session81 05d0594e, session80 49e9db4e, session79 bb9e8c57; ancestry 49e9db4e <= 05d0594e checked.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5003",
+   "title": "Full tree reconciliation",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "git diff",
+   "result": "Tree reconciliation recomputed for the merge (prereg commit d3391fd0); no content conflict; pax_global_header absent.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5004",
+   "title": "S81 source audit",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "docs/audit/TASK4831_PLUS_*",
+   "result": "S81 sources (ops *-81, graph v16 1364/3014/90 EXT, 4310 ops) audited and hashed in the ledger; no S81 verdict rewritten.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5005",
+   "title": "Baseline reproduction",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "compile",
+   "result": "Baseline offline compile reproduced on Temurin 17.0.21.1 / Maven 3.9.11 (exit 0); S81 critical tests re-run inside the S82 focused run (PASS 92/92 (failures 0, errors 0, skipped 0), exit 0, 261.7 s).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5006",
+   "title": "Immutable evidence and errata",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "errata",
+   "result": "Immutable S81 evidence untouched; S82 erratum: the prompt's E8 grading list omits one 40 (computed 40, 40, 30, 20, 10, 4).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5007",
+   "title": "AD-34…AD-39 decision file",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "docs/audit/AUTHOR_DECISIONS_S82.json",
+   "result": "AD-34..AD-39 recorded verbatim at the preregistration commit.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5008",
+   "title": "Native operation inventory",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "concrete-catalog.tsv",
+   "result": "Native operation inventory 4310 (S81) -> 4324 (+14 CCDRFinitePath.*-82).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5009",
+   "title": "Frozen S1–S11 source",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "prereg",
+   "result": "S1-S11 frozen from the S81 struct table (s1_s11_source in the ledger); S6 split into S6.count / S6.completeW / S6.align.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5010",
+   "title": "T_nat inventory",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "Session82Selector",
+   "result": "T_nat inventory: the hard-core atoms realised on U82_star (labelled star models), exported with the selector census.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5011",
+   "title": "Finite selector signature",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "PR-MINSEL-82",
+   "result": "Finite selector signature frozen before evaluation: d<=3, radius<=1, <=3 quantified variables, <=2 alternations, size<=12; sha256 f92c04a9.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5012",
+   "title": "Typed graph v17 schema",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "TASK5001_PLUS_TYPED_GRAPH.json",
+   "result": "Typed graph v17 schema: v16 + STRUCT82 nodes, S6 three-node split, GATE nodes, mcdt_pmin export.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5013",
+   "title": "Task/claim ledger",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "TASK5001_PLUS_TASK_RECORDS.json",
+   "result": "Task/claim ledger: 170 IDs T5001-T5170, no gaps, no duplicates.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5014",
+   "title": "Regression and resource plan",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "prereg",
+   "result": "Regression plan: v16 node statuses unchanged under v17; focused S71-S82 tests + coverage manifest; full suite labelled NOT_RUN_RESOURCE_LIMIT.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5015",
+   "title": "S82 preregistration commit",
+   "block": "A",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "commit d3391fd0",
+   "result": "S82-PREREG committed (7 PR files, ledger, DAG A->B,C->D->E->T5115->F->G->H) before any implementation.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5016",
+   "title": "Actual stabiliser representation",
+   "block": "B",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "theta-identify-82 (5016)",
+   "result": "Psi: gl(5) -> End(Lambda^2 C^5) exact over Q; kernel 0, image dim 25; Psi = actual stabiliser representation on the P7 Grassmannian (row [35,25,10,0,1]).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5017",
+   "title": "Root-data engine",
+   "block": "B",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "root-grading-82",
+   "result": "Root-data engine from Cartan matrices: D5 20, E6 36, E7 63, E8 120 positive roots; all single-node Z-gradings computed.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5018",
+   "title": "D5 grading census",
+   "block": "B",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "root-grading-82 (15017)",
+   "result": "D5 spinor-node grading g0 = gl5 (25), g1 = 10 = dim Lambda^2 C^5.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5019",
+   "title": "E6 grading census",
+   "block": "B",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "root-grading-82 (15017)",
+   "result": "E6 grading with g0 = gl5+sl2 (28), g1 = 20 = 10 x 2.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5020",
+   "title": "E7 grading census",
+   "block": "B",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "root-grading-82 (15017)",
+   "result": "E7 grading with g0 = gl5+sl3 (33), g1 = 30 = 10 x 3.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5021",
+   "title": "E8 grading census",
+   "block": "B",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "root-grading-82 (15017)",
+   "result": "E8 mark-5 node: dims 40, 40, 30, 20, 10, 4 (g0 = gl5+sl4, g1 = 40 = 10 x 4); prompt list omitted one 40 (erratum).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5022",
+   "title": "E8 Z/5 θ-representation audit",
+   "block": "B",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "root-grading-82 (5022)",
+   "result": "E8 Z/5 grading: g0 = 48 (sl5+sl5), g_j = 50 for j = 1..4; g1 = 10 x 5.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5023",
+   "title": "Identify candidate θ-group equivalences",
+   "block": "B",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "cited: Kac/Vinberg irreducibility of g1 for a single-node grading"
+   ],
+   "evidence": "theta-identify-82 (5023)",
+   "result": "Gr(k, Lambda^2 C^5) <-> theta-group (G0, g1) of D5 (k=1), E6 (2), E7 (3), E8 (4), E8-Z/5 (5): d0 = 24 + k^2, g1 = 10k and Levi type computed for all 5; identification of g1 as Lambda^2 C^5 (x) C^k as a module rests on the cited irreducibility (row [10,0,0,0,0,0,1]).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5024",
+   "title": "P7-to-θ slice map",
+   "block": "B",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "theta-identify-82 (15024, 25024)",
+   "result": "Slice map: GL5 orbit of U in Gr(k) = GL5 x GLk orbit of rank-k tensors; orbit dims of all 24 k<=3 representatives match the theta-side count (24/24).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5025",
+   "title": "Cartan subspaces",
+   "block": "B",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "cited: Vinberg Cartan subspace theory"
+   ],
+   "evidence": "theta-identify-82",
+   "result": "k <= 4 (Z-gradings): finitely many orbits, Cartan subspace 0; k = 5 (Z/5): Cartan subspace dim 2 (rank of G16); the Cartan-subspace statement is cited.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5026",
+   "title": "Little Weyl groups",
+   "block": "B",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "root-grading-82 (5026)",
+   "result": "Complex reflection group G16 built over Q(zeta5): order 600, 48 reflections, degrees 20, 30; its identity as the little Weyl group of E8-Z/5 is a cited label (AD-36).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5027",
+   "title": "Invariant-ring cross-check",
+   "block": "B",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "dstrat-orbits-82 (5032)",
+   "result": "Generic k = 5 point: scalar stabiliser, orbit dim 24 = dim Gr(5,10) - 1, so one modulus = Krull dim of C[f20, f30] projectivised; Hilbert function 5, 10, 15, 20.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5028",
+   "title": "Nilpotent-orbit theorem scope",
+   "block": "B",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "dstrat-orbits-82",
+   "result": "The k = 5 nilpotent cone of the E8-Z/5 theta-group has 106 orbits (Galitski-Timashev, label only); they are not enumerated natively, so the special k = 5 strata are not classified.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5029",
+   "title": "Special locus k=2",
+   "block": "B",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "dstrat-orbits-82, m20",
+   "result": "k = 2: 5 orbits, complete (Kronecker types L1+J1, L0+2J1, L0+J2, L1+2L0, L2 with stabiliser dims 14, 12, 11, 8, 16).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5030",
+   "title": "Special locus k=3",
+   "block": "B",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.CITED_GR_CLASS"
+   ],
+   "evidence": "dstrat-orbits-82, m22",
+   "result": "k = 3: 17 distinct orbits certified (lower bound, pool search 26190 subsets); completeness = 17 rests on the cited Galitski-Timashev count.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5031",
+   "title": "Special locus k=4",
+   "block": "B",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.CITED_GR_CLASS"
+   ],
+   "evidence": "dstrat-orbits-82",
+   "result": "k = 4: 38 distinct orbits certified (lower bound); completeness cited.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5032",
+   "title": "Special locus k=5",
+   "block": "B",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "dstrat-orbits-82",
+   "result": "k = 5: generic stratum classified (1 modulus); special strata blocked by T5028 (106 nilpotent orbits plus mixed strata not enumerated).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5033",
+   "title": "Special locus k=6",
+   "block": "B",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.CITED_GR_CLASS"
+   ],
+   "evidence": "dstrat-orbits-82 (5035)",
+   "result": "k = 6 by annihilator duality with k = 4 (38): duality proven, completeness of k = 4 cited.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5034",
+   "title": "Special locus k=7",
+   "block": "B",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.CITED_GR_CLASS"
+   ],
+   "evidence": "dstrat-orbits-82 (5035)",
+   "result": "k = 7 by duality with k = 3 (17); completeness cited.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5035",
+   "title": "Special locus k=8",
+   "block": "B",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "dstrat-orbits-82 (5035)",
+   "result": "k = 8 by duality with k = 2: 5 orbits, complete (k = 9 <-> 1: 2 orbits).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5036",
+   "title": "Kronecker finite-orbit cases",
+   "block": "B",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "dstrat-orbits-82 (5036)",
+   "result": "All 5 Kronecker block lists of 5 x 5 skew pencils enumerated and each realised (row [5,5,1]); finite-orbit cases k = 1, 2, 8, 9 complete.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5037",
+   "title": "Orbit stabilisers and dimensions",
+   "block": "B",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "dstrat-orbits-82 (5037)",
+   "result": "Exact stabiliser dims for all 62 normal forms (k <= 4); closure edges certified by one-parameter limits: k = 2 7 of 10 dimension-allowed pairs, k = 3 53 of 131, k = 4 173 of 668 (Hasse diagram lower bound; remaining pairs undecided).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5038",
+   "title": "Completeness certificate",
+   "block": "B",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.CITED_GR_CLASS"
+   ],
+   "evidence": "dstrat-orbits-82 (5038)",
+   "result": "Exhaustive pool screen: k = 1 55 -> 2, k = 2 1485 -> 5, k = 3 26190 -> 17, k = 4 337365 -> 38 fingerprints; complete for k <= 2; for k = 3, 4 (6, 7 by duality) the pool screen is not a proof of completeness and equality with the cited count rests on X.CITED_GR_CLASS.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5039",
+   "title": "Comparator and six-strata isolation",
+   "block": "B",
+   "verdict": "NO_GO_SCOPED",
+   "conditions": [],
+   "evidence": "ca-sigma-81 + dstrat-orbits-82",
+   "result": "The six Sigma_SM strata (S81) lie in torus-stable coordinate orbits; the orbit classification does not isolate the comparator (6 types, no orbit-intrinsic choice).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5040",
+   "title": "D-STRAT terminal",
+   "block": "B",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "graph P7.DSTRAT82_FULL",
+   "result": "D-STRAT terminal: k = 0, 10 PROVEN; 1, 2, 8, 9 PROVEN_COMPUTER_ASSISTED; 3, 4, 6, 7 CONDITIONAL on X.CITED_GR_CLASS; k = 5 special strata blocked (T5028).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5041",
+   "title": "Define the A1 edge data",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tau-pairing-82",
+   "result": "A1 edge data: pure spinors x, y with dim(L_x cap L_y) = 3, N = L_x cap L_y, form g restricted to L_x x L_y.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5042",
+   "title": "Left/right radical theorem",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tau-pairing-82 (5042, 15042)",
+   "result": "Left and right radicals of g|L_x x L_y equal N (L_y = L_y^perp); verified on all 15 A1 edges (row [15,15,3,1]).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5043",
+   "title": "Perfect quotient pairing",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tau-pairing-82",
+   "result": "tau: L_x/N x L_y/N -> C perfect (rank 2) on 15/15 edges; (L_x + L_y)/N rank 4 with complementary Lagrangians.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5044",
+   "title": "Equivariance and canonicity",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tau-pairing-82 (15044, 25044)",
+   "result": "tau is invariant under the edge stabiliser h (dim 28); Hom_h(L_x/N, L_y/N) = 0 and Hom_h(L_x/N, (L_y/N)*) = 1: tau is canonical up to scalar.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5045",
+   "title": "Reverse-edge duality",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tau-pairing-82",
+   "result": "Reverse edge: tau_yx = tau_xy^T on all edges.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5046",
+   "title": "Native builder provenance",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tau-pairing-82 (5046)",
+   "result": "Builder provenance: only native Clifford data and Session 78-81 builders used (row [1,1,1,1]).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5047",
+   "title": "Registered edge-pairing operation",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "CCDRFinitePath.tau-pairing-82",
+   "result": "Registered operation tau-pairing-82 in DAOModuleFlow (adoption NOT_YET, AD-35).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5048",
+   "title": "Edge-pairing test matrix",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "Session82CriticalDerivationTest",
+   "result": "Edge-pairing test matrix: 15 A1 edges positive, non-A1 pairs rejected; focused test.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5049",
+   "title": "Consecutive-edge fibre comparison",
+   "block": "C",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "tau-transport-82 (5049, 15049)",
+   "result": "Consecutive edges (u,v), (v,w): fibres L_u/N_uv and L_w/N_vw comparable iff N_uv = N_vw; per model pairs/defined LINE4 12/12, LINE2 2/2, PLANE4 12/0, TWOLINE 12/4, GENERIC3 6/0.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5050",
+   "title": "Transport candidate",
+   "block": "C",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.A3 (common-N stratum)"
+   ],
+   "evidence": "tau-transport-82",
+   "result": "Transport T = tau_vw^{-1} tau_uv (= projection along L_v) defined and h-equivariant exactly on the common-N stratum; Hom_h3 = 0 off it.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5051",
+   "title": "Composition law",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tau-transport-82 (5055)",
+   "result": "Composition law: transports along a fixed centre compose (projection argument); cocycle checked 24/24.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5052",
+   "title": "Duality obstruction",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tau-pairing-82 (25044)",
+   "result": "Duality obstruction: the h-equivariant maps L_x/N -> L_y/N vanish; tau gives only L_x/N -> (L_y/N)*, so a pairing is not a transport (AD-35).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5053",
+   "title": "Common-N special case",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tau-transport-82",
+   "result": "Common-N case: transport defined, equals the projection, h-equivariant (Hom = 1).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5054",
+   "title": "Bundle construction",
+   "block": "C",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "family-census-82 (15088)",
+   "result": "On the common-N label line P(Ann N) = P^1 the fibres L_y/N form E = O(-1)^2 (Plücker degree 2).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5055",
+   "title": "Holonomy and path dependence",
+   "block": "C",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "tau-transport-82 (15055)",
+   "result": "Loop holonomy on LINE4 is the scalar -1 (non-trivial, so the transport is not flat); off the common-N stratum the holonomy is undefined.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5056",
+   "title": "Native catalogue scan",
+   "block": "C",
+   "verdict": "NO_GO_SCOPED",
+   "conditions": [],
+   "evidence": "concrete-catalog.tsv scan",
+   "result": "No registered operation (4324) produces an edge transport or connection off the common-N stratum.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5057",
+   "title": "Hard-core-compatible obstruction model",
+   "block": "C",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "tau-transport-82",
+   "result": "Obstruction models PLANE4, TWOLINE_B0/BNZ, GENERIC3 satisfy the hard core and admit no equivariant transport on non-common-N pairs.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5058",
+   "title": "Scoped transport no-go",
+   "block": "C",
+   "verdict": "NO_GO_SCOPED",
+   "conditions": [],
+   "evidence": "tau-transport-82",
+   "result": "Scoped no-go: no native h-equivariant transport between distinct annihilator fibres (Hom = 0).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5059",
+   "title": "Four-level status matrix",
+   "block": "C",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "ANNIHILATOR_TRANSPORT_S82.md",
+   "result": "Four-level matrix: edge pairing PROVEN; path transport CONDITIONAL (A3) / NO_GO_SCOPED off; connection CONDITIONAL (A3); holonomy -1 on stratum, undefined off.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5060",
+   "title": "Pairing/transport terminal",
+   "block": "C",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.A3"
+   ],
+   "evidence": "tau-transport-82",
+   "result": "Terminal: tau-pairing native (adoption NOT_YET); transport/connection exist only with A3; S81 blocked rows stay blocked.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5061",
+   "title": "Freeze G_min",
+   "block": "D",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "PR-MINSEL-82",
+   "result": "G_min frozen (sha256 f92c04a9...) before the census.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5062",
+   "title": "Grammar enumerator",
+   "block": "D",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "selector-grammar-82 (5062)",
+   "result": "Enumerator: 56 atom instances, 50083 syntactic formulas, 3318 distinct truth matrices, 60 sentence extensions.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5063",
+   "title": "Semantic equivalence quotient",
+   "block": "D",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "selector-grammar-82",
+   "result": "Semantic quotient on U82_star: 7 Gamma classes, 21 model pairs all separated; minimality judged on extensions, not syntax.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5064",
+   "title": "Candidate selector census",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "selector-grammar-82 (5064)",
+   "result": "Census: 128 realisable extensions; A3 extension = models {LINE4, LINE2, EDGE1}, cost 0 over A3 itself; no T_nat-implied formula selects it.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5065",
+   "title": "Selector independence",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "selector-grammar-82",
+   "result": "A3 independent of T_nat: 4 countermodels (PLANE4, TWOLINE_B0, TWOLINE_BNZ, GENERIC3).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5066",
+   "title": "Curie/stabiliser principle",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "curie-selector-82 (5066)",
+   "result": "Vertex stabiliser (dim 35) acts irreducibly on L_x (dim 5): the Curie principle selects no proper subspace at a vertex.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5067",
+   "title": "Curie implication proof",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "curie-selector-82 (5067)",
+   "result": "Curie selection on stars holds iff A3 (7 models, 4 countermodels).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5068",
+   "title": "Curie countermodels",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "curie-selector-82",
+   "result": "Curie countermodels: 4 models where the star stabiliser fixes no common annihilator (h dims 21, 21, 19, 14).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5069",
+   "title": "Invariant-ring selector basis",
+   "block": "D",
+   "verdict": "NO_GO_SCOPED",
+   "conditions": [],
+   "evidence": "theta-identify-82 + selector-grammar-82",
+   "result": "For k <= 4 the invariant ring is C (finite orbits): invariant selectors are orbit unions; selecting the A3 orbit is a naming (R1), not a generic selector.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5070",
+   "title": "Selector under refinement",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "curie-selector-82 (5070)",
+   "result": "Refinement: selector extensions stable under the 28/28 star refinements.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5071",
+   "title": "Selector under asynchronous patching",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "selector-grammar-82",
+   "result": "Asynchronous patching: the extension of A3 is closed under gluing of compatible stars (locality radius 1).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5072",
+   "title": "Selector locality",
+   "block": "D",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "Session82Selector",
+   "result": "Locality: every atom reads only radius-1 star data (by construction of the signature).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5073",
+   "title": "Selector portability",
+   "block": "D",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "-",
+   "result": "Portability to P1/P8/P9: those branches carry no star/annihilator structure, so no proof map exists.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5074",
+   "title": "A3 independence",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "selector-grammar-82",
+   "result": "A3 independent (4 countermodels satisfy T_nat and not A3).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5075",
+   "title": "N-DIST independence",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "graph v17 mcdt_pmin + check_independent82 C9",
+   "result": "N-DIST (GENERIC, in NTS) is necessary exactly for the 4 parts containing T-COLL (T-COLL = A3 only under N-DIST); the other 8 parts survive its deletion.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5076",
+   "title": "X23a independence",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "graph v17 mcdt_pmin + C9",
+   "result": "X23a.P7 (AUTHOR_DEFINITION, AD-1) is necessary for the 8 parts containing A3 or T-COLL; the 4 count-only parts survive its deletion.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5077",
+   "title": "X10 independence",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "graph v17 mcdt_pmin + C9",
+   "result": "X10.P7 (CONVENTION) is necessary for all 12 parts (no part derives the gate without it).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5078",
+   "title": "SP-3 / SP-9 independence",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "graph v17 mcdt_pmin + C9",
+   "result": "SP-3 / SP-9 (provisional GENERIC, NOT_YET per AD-28) are redundant: all 12 parts derive the gate without either; neither is adopted.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5079",
+   "title": "Necessary-premise deletion tests",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "struct-gate-82 (mcdtEndpoint82)",
+   "result": "No TARGET_SHAPED premise is necessary across all packages (A3 occurs in 4 of 12); the NTS premises necessary for every part are SEL_B, X10, X_GAUGE, X_TENSOR (all non-target-shaped); within each part every premise is necessary.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5080",
+   "title": "Weaker-replacement tests",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "selector-grammar-82",
+   "result": "Weaker replacement: no G_min formula strictly weaker than A3 (on U82_star) yields the selection (A3 irreducible).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5081",
+   "title": "Minimal antichains",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "struct-gate-82 (gateAntichain82)",
+   "result": "Minimal antichains for P7.STRUCT82.GATE: 20 members, 12 minimal TARGET_SHAPED parts, sizes 2-3.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5082",
+   "title": "Grammar sensitivity",
+   "block": "D",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "selector-grammar-82 (15082)",
+   "result": "Sensitivity: enlarging atoms to 83 adds 0 extensions; radius 2 not evaluated (outside the frozen signature).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5083",
+   "title": "Selector target firewall",
+   "block": "D",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "selector-grammar-82 (5083)",
+   "result": "Target firewall: no atom names S1-S11 or SM data (row [8,0,1,1]).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5084",
+   "title": "Selector theorem terminal",
+   "block": "D",
+   "verdict": "NO_GO_SCOPED",
+   "conditions": [],
+   "evidence": "selector-grammar-82",
+   "result": "Selector terminal: no generic G_min selector; A3 irreducible in G_min on U82_star.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5085",
+   "title": "Minimality ledger",
+   "block": "D",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "MINIMAL_SELECTOR_S82.md",
+   "result": "Minimality ledger written.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5086",
+   "title": "Family mechanism inventory",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "family-census-82 (15086)",
+   "result": "7 family mechanisms inventoried (5 carry an integer as input, 0 produce 3 natively).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5087",
+   "title": "Integer-source theorem",
+   "block": "E",
+   "verdict": "UNDERDETERMINED",
+   "conditions": [],
+   "evidence": "family-census-82",
+   "result": "Every integer in the census is an input (flux, degree, multiplicity, order of an imported automorphism); m is not determined.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5088",
+   "title": "τ-associated bundle candidate",
+   "block": "E",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "family-census-82 (15088, 25088)",
+   "result": "tau-bundle candidate E = O(-1)^2 on P^1: chi(E(k)) = 2k, always even; 3 not attained.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5089",
+   "title": "Native compact internal space",
+   "block": "E",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "-",
+   "result": "No native compact internal space carrying an odd index; the label line P^1 exists only on the A3 stratum and gives even indices.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5090",
+   "title": "Bundle and K-theory classification",
+   "block": "E",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "family-census-82",
+   "result": "Bundles on P^1 = sums of O(a), K(P^1) = Z^2 (rank, degree); E classified.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5091",
+   "title": "Index theorem hypotheses",
+   "block": "E",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "family-census-82",
+   "result": "Index hypotheses: Riemann-Roch on P^1 checked from section counts (h0 = k + 1).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5092",
+   "title": "Exact index census",
+   "block": "E",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "family-census-82 (5088)",
+   "result": "Index census: tau-bundle 2Z; T^2 flux any M (input); CP^1 twists k + 1 (input k); Gr/OG never 3 (S81).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5093",
+   "title": "Lattice index/spectral flow",
+   "block": "E",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "lattice-index-81",
+   "result": "Lattice index = -Q (S81 exact inertia), flux Q chosen: spectral flow carries the input integer.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5094",
+   "title": "Spin-Z4 structure identification",
+   "block": "E",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.SPINZ4.P7"
+   ],
+   "evidence": "spin-z4-anomaly-82 (5094)",
+   "result": "Native volume element omega: scalar on S+ and S- with c^2 = -prod g and c- = -c+, commutes with so(10), uniform charge 1; identification as a Spin-Z4 structure is the premise.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5095",
+   "title": "Spin-Z4 bordism theorem",
+   "block": "E",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.SPINZ4.P7",
+    "cited: Omega5^{Spin-Z4} = Z16"
+   ],
+   "evidence": "spin-z4-anomaly-82",
+   "result": "Bordism theorem cited (Garcia-Etxebarria-Montero) as a premise (AD-37).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5096",
+   "title": "Weyl Z4 charge assignment",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "spin-z4-anomaly-82 (15096)",
+   "result": "Z4 charges: all 16 Weyl components charge 1; sector dims 6, 3, 3, 2, 1 (neutral), 1.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5097",
+   "title": "Mod-16 anomaly formula",
+   "block": "E",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.SPINZ4.P7"
+   ],
+   "evidence": "spin-z4-anomaly-82 (5097)",
+   "result": "nu = 15 m + d0 mod 16 (15 charged + neutral counts, correct signs).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5098",
+   "title": "Anomaly solution set",
+   "block": "E",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.SPINZ4.P7"
+   ],
+   "evidence": "spin-z4-anomaly-82 (25098)",
+   "result": "Solution set d0 = m mod 16 for every m = 0..6: the anomaly admits every family number.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5099",
+   "title": "Gauge and gravitational anomalies",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "spin-z4-anomaly-82 (5099)",
+   "result": "Perturbative g'' anomalies cancel per copy; scalar U(1) Tr q^3 = 16 != 0 (not gaugeable as U(1)).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5100",
+   "title": "Witten SU(2) anomaly",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "spin-z4-anomaly-82",
+   "result": "Witten SU(2): even number of doublets per copy (cancels).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5101",
+   "title": "Irreducibility of family sectors",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "S80 sectors",
+   "result": "Family sectors pairwise inequivalent (S80 result reproduced).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5102",
+   "title": "Fermion-field criterion",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "S80 stats",
+   "result": "Fermion-field criterion: W carries the (1/2,0) spinor (carried S80).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5103",
+   "title": "Neutral singlet and Majorana channel",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "spin-z4-anomaly-82",
+   "result": "Neutral singlet: one Y = 0 component per copy; single Majorana channel.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5104",
+   "title": "S6.count",
+   "block": "E",
+   "verdict": "UNDERDETERMINED",
+   "conditions": [],
+   "evidence": "family-census-82 (5104)",
+   "result": "S6.count underdetermined: no native constraint fixes m (all m anomaly-free under Spin-Z4).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5105",
+   "title": "S6.completeW",
+   "block": "E",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "S6.count premise (MULT_F_3 or alternative)",
+    "X.SPINZ4.P7 or D0_EQ_M"
+   ],
+   "evidence": "graph P7.STRUCT82.S6_completeW",
+   "result": "S6.completeW conditional.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5106",
+   "title": "S6.align",
+   "block": "E",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "F_ALIGN premise"
+   ],
+   "evidence": "graph P7.STRUCT82.S6_align",
+   "result": "S6.align conditional.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5107",
+   "title": "D0_EQ_M and X_TENSOR",
+   "block": "E",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.SPINZ4.P7"
+   ],
+   "evidence": "spin-z4-anomaly-82",
+   "result": "D0_EQ_M follows mod 16 from Spin-Z4; X_TENSOR is not implied (independent).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5108",
+   "title": "Family integer independence",
+   "block": "E",
+   "verdict": "UNDERDETERMINED",
+   "conditions": [],
+   "evidence": "family-census-82",
+   "result": "Family integer independent of all native constraints (every m realised).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5109",
+   "title": "Flux insertion audit",
+   "block": "E",
+   "verdict": "NO_GO_SCOPED",
+   "conditions": [],
+   "evidence": "family-census-82",
+   "result": "Flux insertion: the flux integer is chosen, not derived (scoped no-go for a native 3).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5110",
+   "title": "Candidate mechanism status matrix",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "FAMILY_INDEX_ANOMALY_S82.md",
+   "result": "Mechanism status matrix written.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5111",
+   "title": "PR-NATSRC-3",
+   "block": "E",
+   "verdict": "NO_GO_SCOPED",
+   "conditions": [],
+   "evidence": "family-census-82",
+   "result": "PR-NATSRC-3: no native source of the family integer.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5112",
+   "title": "Family and anomaly typed operations",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "CCDRFinitePath.family-census-82, spin-z4-anomaly-82",
+   "result": "Family and anomaly typed operations registered.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5113",
+   "title": "AD-38 freeze audit",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "premise classes v82",
+   "result": "AD-38: external S3 frozen, TARGET_SHAPED, non-native, not adopted.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5114",
+   "title": "Adoption packet preparation",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "SESSION82_HANDOFF.md",
+   "result": "Adoption packet prepared; adoption NOT_YET (AD-39).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5115",
+   "title": "STRUCT82 pre-pass / gate v17 freeze",
+   "block": "E",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "graph v17 pre-pass",
+   "result": "STRUCT82 pre-pass: v17 frozen before Block F; v16 regression 0 changes.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5116",
+   "title": "MCDT endpoint contract",
+   "block": "F",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "MCDT_ENDPOINT_S82.md",
+   "result": "MCDT contract: sufficiency, necessity, independence, irreducibility in G_min (§8.9).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5117",
+   "title": "MCDT universe",
+   "block": "F",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "graph v17",
+   "result": "Universe: 94 EXT premises of graph v17 plus G_min on U82_star.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5118",
+   "title": "Premise universe enumeration",
+   "block": "F",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "premise-classes-82",
+   "result": "Premise universe enumerated with classes (94 EXT, 34 TARGET_SHAPED ...).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5119",
+   "title": "Entailment engine",
+   "block": "F",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "Session82StructGate + C9",
+   "result": "Entailment engine: graph evaluator (Java) reproduced by the independent Python evaluator.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5120",
+   "title": "Target dependency matrix",
+   "block": "F",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "struct-gate-82",
+   "result": "Target dependency matrix STRUCT82 x modes exported.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5121",
+   "title": "Candidate premise packages",
+   "block": "F",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "struct-gate-82",
+   "result": "Candidate packages: 12 minimal TARGET_SHAPED parts (sizes 2-3) over NTS.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5122",
+   "title": "Necessity of every selected premise",
+   "block": "F",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "struct-gate-82",
+   "result": "Necessity: 0 premises necessary across all packages; each premise necessary within its package.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5123",
+   "title": "Independence of every selected premise",
+   "block": "F",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "struct-gate-82",
+   "result": "Independence: 12/12 parts independent by deletion.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5124",
+   "title": "Irreducibility under weaker replacement",
+   "block": "F",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "selector-grammar-82 + graph",
+   "result": "Irreducibility in G_min holds for A3; the S6 premises (multiplicity, alignment, external S3) are not expressible in the star grammar, so weaker replacements cannot be tested.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5125",
+   "title": "Minimality antichain",
+   "block": "F",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "struct-gate-82",
+   "result": "Minimality antichain: 12 parts, pairwise incomparable.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5126",
+   "title": "T_nat primacy audit",
+   "block": "F",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "premise-classes-82",
+   "result": "T_nat primacy: no NTS premise alone derives the gate (0 NTS in parts).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5127",
+   "title": "Countermodel coverage",
+   "block": "F",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "struct-gate-82 + selector-grammar-82",
+   "result": "Countermodel coverage: every deletion has a graph countermodel; A3 has 4 semantic countermodels.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5128",
+   "title": "S1–S5 endpoint proof",
+   "block": "F",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.A3 + package"
+   ],
+   "evidence": "graph P7.STRUCT82.S1-S5",
+   "result": "S1-S5 derivable under NTS + A3.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5129",
+   "title": "S6.count endpoint proof",
+   "block": "F",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "S6.count premise"
+   ],
+   "evidence": "graph P7.STRUCT82.S6_count",
+   "result": "S6.count only with a multiplicity premise.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5130",
+   "title": "S6.completeW endpoint proof",
+   "block": "F",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "S6.count + completion premise"
+   ],
+   "evidence": "graph",
+   "result": "S6.completeW conditional.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5131",
+   "title": "S6.align endpoint proof",
+   "block": "F",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "F_ALIGN"
+   ],
+   "evidence": "graph",
+   "result": "S6.align conditional.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5132",
+   "title": "S7–S11 endpoint proof",
+   "block": "F",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.A3 + package"
+   ],
+   "evidence": "graph P7.STRUCT82.S7-S11",
+   "result": "S7-S11 conditional.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5133",
+   "title": "MCDT proof certificate",
+   "block": "F",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "TASK5001_PLUS_TYPED_GRAPH.json mcdt_pmin",
+   "result": "Certificate: P_min exported and re-propagated independently (C9).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5134",
+   "title": "MCDT irreducibility terminal",
+   "block": "F",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "as T5124",
+   "result": "Irreducibility terminal: blocked for the S6 premises (outside G_min); the 'minimal' claim is limited to the antichain sense (§8.9).",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5135",
+   "title": "MCDT endpoint verdict",
+   "block": "F",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "one P_min part"
+   ],
+   "evidence": "struct-gate-82 (row 2)",
+   "result": "MCDT endpoint CONDITIONAL: NTS + any one of the 12 parts derives the gate; not minimal in the §8.9 sense.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5136",
+   "title": "Final gate v17 construction",
+   "block": "G",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "typed-graph-82",
+   "result": "Graph v17: 1452 nodes, 3260 edges, 94 EXT, 0 violations.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5137",
+   "title": "Gate v16 regression",
+   "block": "G",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "typed-graph-82",
+   "result": "v16 regression: 0 node statuses changed.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5138",
+   "title": "STRUCT82 mode matrix",
+   "block": "G",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "struct-gate-82",
+   "result": "STRUCT82 mode matrix (8 columns) exported.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5139",
+   "title": "P7 D-AX assessment",
+   "block": "G",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "multiplicity premise"
+   ],
+   "evidence": "graph",
+   "result": "P7 D-AX not reached natively; conditional.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5140",
+   "title": "P7 D-AX-1F assessment",
+   "block": "G",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.A3"
+   ],
+   "evidence": "graph",
+   "result": "P7 D-AX-1F conditional on A3.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5141",
+   "title": "P7 D1 and D1-1F assessment",
+   "block": "G",
+   "verdict": "CONDITIONAL",
+   "conditions": [
+    "X.A3 + package"
+   ],
+   "evidence": "graph",
+   "result": "D1 / D1-1F classification conditional (AD-17).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5142",
+   "title": "P7 full D-STRAT gate",
+   "block": "G",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "as T5040",
+   "result": "Full D-STRAT gate blocked by the k = 5 special strata.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5143",
+   "title": "P1 CDT correspondence",
+   "block": "G",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "-",
+   "result": "P1 CDT: no proof map from P7; no import.",
+   "critical": true,
+   "path": "P1/P8/P9"
+  },
+  {
+   "task": "T5144",
+   "title": "P1 one-dimension-at-a-time consistency",
+   "block": "G",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "typed-graph-82",
+   "result": "P1 rows unchanged (regression).",
+   "critical": false,
+   "path": "P1/P8/P9"
+  },
+  {
+   "task": "T5145",
+   "title": "P1 native algebra route",
+   "block": "G",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "-",
+   "result": "P1 native algebra route: no proof map.",
+   "critical": false,
+   "path": "P1/P8/P9"
+  },
+  {
+   "task": "T5146",
+   "title": "P8 CST correspondence",
+   "block": "G",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "-",
+   "result": "P8 CST: no proof map; no import.",
+   "critical": false,
+   "path": "P1/P8/P9"
+  },
+  {
+   "task": "T5147",
+   "title": "P9 CFS correspondence",
+   "block": "G",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "-",
+   "result": "P9 CFS: no proof map; no import.",
+   "critical": false,
+   "path": "P1/P8/P9"
+  },
+  {
+   "task": "T5148",
+   "title": "Cross-branch common-core audit",
+   "block": "G",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "typed-graph-82",
+   "result": "Cross-branch audit: no S82 node feeds P1/P8/P9.",
+   "critical": false,
+   "path": "P1/P8/P9"
+  },
+  {
+   "task": "T5149",
+   "title": "P7 selection terminal theorem",
+   "block": "G",
+   "verdict": "NO_GO_SCOPED",
+   "conditions": [],
+   "evidence": "selector-grammar-82",
+   "result": "P7 selection terminal: selection requires the TARGET_SHAPED A3.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5150",
+   "title": "P7 family terminal theorem",
+   "block": "G",
+   "verdict": "UNDERDETERMINED",
+   "conditions": [],
+   "evidence": "family-census-82",
+   "result": "P7 family terminal: m underdetermined.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5151",
+   "title": "D-STRAT / θ-group terminal theorem",
+   "block": "G",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "as T5040",
+   "result": "D-STRAT / theta terminal blocked at k = 5 special strata.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5152",
+   "title": "Structural SM terminal matrix",
+   "block": "G",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "STRUCTURAL_SM_DECISIVE_S82.md",
+   "result": "Structural SM terminal matrix: SM NOT_DERIVED.",
+   "critical": true,
+   "path": "P7"
+  },
+  {
+   "task": "T5153",
+   "title": "Physical-gate firewall",
+   "block": "G",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "graph",
+   "result": "Physical-gate firewall: N-gates 0/54.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5154",
+   "title": "Final typed graph and machine-readable exports",
+   "block": "G",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "docs/audit",
+   "result": "Final typed graph and exports written.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5155",
+   "title": "Final structural report",
+   "block": "G",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "SESSION82_REPORT_T5001_PLUS.md",
+   "result": "Final structural report.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5156",
+   "title": "Clean compile",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "compile_official.meta",
+   "result": "Clean compile: clean offline, exit 0, 21.8 s.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5157",
+   "title": "Focused Maven tests",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "focused_maven.meta",
+   "result": "Focused Maven: PASS 92/92 (failures 0, errors 0, skipped 0), exit 0, 261.7 s.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5158",
+   "title": "Independent finite checks",
+   "block": "H",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "conditions": [],
+   "evidence": "check_independent82.json",
+   "result": "Independent checks: PASS 11/11 (2.2 s).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5159",
+   "title": "Session82 verifier",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "verify_session82.json",
+   "result": "Verifier: PASS 13/13.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5160",
+   "title": "Mutation tests",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "verify_session82.json",
+   "result": "Mutation tests inside the verifier.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5161",
+   "title": "Type/graph validation",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "typed-graph-82",
+   "result": "Type/graph validation: 0 violations.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5162",
+   "title": "No-hardcode/source audit",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "verify_session82.py",
+   "result": "No-hardcode audit of S82 sources.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5163",
+   "title": "Full Maven suite",
+   "block": "H",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "-",
+   "result": "Full Maven suite NOT_RUN_RESOURCE_LIMIT.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5164",
+   "title": "CI status",
+   "block": "H",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "conditions": [],
+   "evidence": "-",
+   "result": "CI_NOT_RUN: Co-Scientist cannot launch CI.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5165",
+   "title": "Operation and graph telemetry",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "report",
+   "result": "Telemetry: 4324 ops, graph v17 1452/3260.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5166",
+   "title": "Reproduction script",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "tools/session82/reproduce82.sh",
+   "result": "Reproduction script.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5167",
+   "title": "Evidence manifest and hashes",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "UPLOAD_MANIFEST.json",
+   "result": "Evidence manifest and hashes.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5168",
+   "title": "Bundle/history delivery",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "session82.bundle",
+   "result": "Bundle/history delivery (verified after creation).",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5169",
+   "title": "Handoff and adoption packet",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "SESSION82_HANDOFF.md",
+   "result": "Handoff and adoption packet.",
+   "critical": false,
+   "path": "P7"
+  },
+  {
+   "task": "T5170",
+   "title": "Independent final audit",
+   "block": "H",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "conditions": [],
+   "evidence": "verify_session82.py",
+   "result": "Final audit.",
+   "critical": false,
+   "path": "P7"
+  }
+ ]
+}

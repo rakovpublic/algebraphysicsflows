@@ -1,0 +1,98 @@
+{
+ "parts": [
+  [
+   "X.A3.P7",
+   "X.EXT_SEDS3.P7"
+  ],
+  [
+   "X.A3.P7",
+   "X.MULT_F_3.P7"
+  ],
+  [
+   "X.EXT_SEDS3.P7",
+   "X.T_COLL.P7"
+  ],
+  [
+   "X.EXT_SEDS3.P7",
+   "X.X14"
+  ],
+  [
+   "X.MULT_F_3.P7",
+   "X.T_COLL.P7"
+  ],
+  [
+   "X.MULT_F_3.P7",
+   "X.X14"
+  ],
+  [
+   "X.A3.P7",
+   "X.INT_FLUX_SELECT.P7",
+   "X.INT_T2FLUX.P7"
+  ],
+  [
+   "X.A3.P7",
+   "X.INT_FLUX_SELECT.P7",
+   "X.SCALAR_U1_FLUX.P7"
+  ],
+  [
+   "X.INT_FLUX_SELECT.P7",
+   "X.INT_T2FLUX.P7",
+   "X.T_COLL.P7"
+  ],
+  [
+   "X.INT_FLUX_SELECT.P7",
+   "X.INT_T2FLUX.P7",
+   "X.X14"
+  ],
+  [
+   "X.INT_FLUX_SELECT.P7",
+   "X.SCALAR_U1_FLUX.P7",
+   "X.T_COLL.P7"
+  ],
+  [
+   "X.INT_FLUX_SELECT.P7",
+   "X.SCALAR_U1_FLUX.P7",
+   "X.X14"
+  ]
+ ],
+ "parts_lost_on_deletion": {
+  "X.N_DIST.P7": [
+   2,
+   4,
+   8,
+   10
+  ],
+  "X.X23a.P7": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7,
+   8,
+   10
+  ],
+  "X.X10.P7": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "X.SP_3.P7": [],
+  "X.SP_9.P7": []
+ },
+ "nts_necessary_for_every_part": [
+  "X.SEL_B.P7",
+  "X.X10.P7",
+  "X.X_GAUGE.P7",
+  "X.X_TENSOR.P7"
+ ]
+}

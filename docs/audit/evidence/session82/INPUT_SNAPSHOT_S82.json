@@ -1,0 +1,44 @@
+{
+  "task": "T5001",
+  "branch": "ccdr-derivation-audit",
+  "head": "5044d5f765b6b80dfe0de1d016c590d4e9085aa4",
+  "parent": "012be2a917ee64e3b4e46c883e75265ee296f78a",
+  "tree": "8dd3096557248d73af4438f41d83d1845d507d43",
+  "clean_before_changes": true,
+  "java": "Temurin OpenJDK 17.0.21.1 (/tmp/ccdr-java-toolchain/jdk; java not on default PATH)",
+  "maven": "Apache Maven 3.9.11 (/tmp/ccdr-java-toolchain/maven)",
+  "baseline_offline_compile": {
+    "command": "mvn -o -q -f groupimp/pom.xml compile",
+    "exit": 0,
+    "real_s": 19.5
+  },
+  "task_pointer": "T5001 (S81 handoff: next T5001)",
+  "operations_before": 4310,
+  "graph_before": {
+    "version": "v16",
+    "nodes": 1364,
+    "edges": 3014,
+    "violations": 0
+  },
+  "session81_bundle": {
+    "sha256": "f7919ab2ec75fbb660fda118a5c8203571c04d97e096cbf2bff824613a0341c5",
+    "verify": "OK",
+    "heads": {
+      "session81": "05d0594eb74de3a6ddef76128c50015d07ef6973",
+      "session80": "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36",
+      "session79": "bb9e8c57e4c7f2dd808f776bd8ab90a2502dff0e"
+    }
+  },
+  "s81_sources": {
+    "SESSION81_REPORT_T4831_PLUS.md": "b505e0559ed367b0b7625bd51e0bd875504b501d",
+    "SESSION81_HANDOFF.md": "e78d1a3a93c22d6c957538ee80d9671f85856d09",
+    "docs/prompts/SESSION81_PROMPT_T4831-T5000.md": "903315fc8533be4a8ca5f385abfef7439f52cfc8",
+    "docs/audit/STRUCTURAL_SM_DECISIVE_S81.md": "7c51e2b9be7cd39155266f0818654da903c4dd68",
+    "docs/audit/ANNIHILATOR_SELECTION_S81.md": "19b41db8ac727ee3688aa2a3428b4e9e6d21a3eb",
+    "docs/audit/FAMILY_GENERATION_S81.md": "d72e511764c77eb8cfcec85b6a78815be06afb77",
+    "docs/audit/TASK4831_PLUS_PREMISE_CLASSES.json": "e08ce8d8229d8fd1fd7f91e9c095b56e72eeba96",
+    "docs/audit/TASK4831_PLUS_TYPED_GRAPH.json": "d5e5c3b34ddcd8e373ac20526b1fcc6c87cbb99f",
+    "docs/audit/STRUCTURAL_STRATIFICATION_S81.json": "a25f22f7a4aa9923dfe1bddeaf53d0f97aca7bef",
+    "docs/audit/TASK4831_PLUS_VERIFICATION_SUMMARY.json": "70ff730041e81d62b4e28d01549cd50b13b7c0a5"
+  }
+}
