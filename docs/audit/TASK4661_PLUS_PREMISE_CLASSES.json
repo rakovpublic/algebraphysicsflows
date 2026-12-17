@@ -1,0 +1,1393 @@
+{
+ "session": 80,
+ "version": "PR-TS-1 table v2 (Session 80); the Session 79 table TASK4491_PLUS_PREMISE_CLASSES.json is preserved byte-for-byte",
+ "rule": "PR-TS-1 (docs/audit/evidence/session79/preregistration/PR-TS-1.md, blob fd145ecf; G1-G6 on its line 17, R1-R5 below): type CONVENTION / AUTHOR_DEFINITION keep their type; otherwise GENERIC iff all of G1..G6 are evidenced (features '111111'), else TARGET_SHAPED; default for Session 80 SP premises TARGET_SHAPED (PR-SELP-1); ratification never moves TARGET_SHAPED to GENERIC (R5)",
+ "generator": "tools/session80/write_session80.py from Session80Premises (premise_classes of the v15 graph export)",
+ "counts": {
+  "GENERIC": 33,
+  "TARGET_SHAPED": 33,
+  "AUTHOR_DEFINITION": 2,
+  "CONVENTION": 10
+ },
+ "n_premises": 78,
+ "provisional": [
+  "X.A1.P7",
+  "X.SP_3.P7",
+  "X.SP_9.P7",
+  "X.X25",
+  "X.X_TENSOR.P7",
+  "X.X_TENSOR_SECT.P7"
+ ],
+ "session80_entries": [
+  "X.F_ALIGN.P7",
+  "X.MULT_F_3.P7",
+  "X.SP_1.P7",
+  "X.SP_2.P7",
+  "X.SP_3.P7",
+  "X.SP_4.P7",
+  "X.SP_5.P7",
+  "X.SP_6.P7",
+  "X.SP_7.P7",
+  "X.SP_8.P7",
+  "X.SP_9.P7",
+  "X.X_TENSOR_SECT.P7"
+ ],
+ "changed_from_session79": [],
+ "jointly_target_shaped": [],
+ "author_enabled": [
+  "X.X1a",
+  "X.X23a.P7",
+  "X.X3",
+  "X.X4"
+ ],
+ "author_enabled_target_shaped": [],
+ "premises": {
+  "X.A1.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "rank-one (minimal-orbit) labels; uniform, no SM datum; G6 holds because A1 is not equivalent to A3 (plane countermodel T4506/T4507)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S10",
+    "P7.S11",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9"
+   ]
+  },
+  "X.A3.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "single-line stars: selects the star orbit type whose stabiliser yields the SM (fails G5); equivalent to T-COLL under N-DIST (G6)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S10",
+    "P7.S11",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9"
+   ]
+  },
+  "X.F_ALIGN.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session80_entry": true,
+   "primacy": "introduced in Session 80 to state the uniform schema X-TENSOR(F)",
+   "argument": "cross-sector identification of the multiplicity spaces F_lambda (alignment maps); not native (no native map identifies them, family-schema-80), introduced to recover the uniform schema (G6 not evidenced)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S6"
+   ]
+  },
+  "X.H1": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "restriction to weak + T3R selecting one doublet: the extension is the SM answer (G2, G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P1.GATE",
+    "P1.S11",
+    "P1.S7",
+    "P1.S8",
+    "P1.S9"
+   ]
+  },
+  "X.H2": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "mass-spectrum selection (G2, G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.MULT_F_3.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session80_entry": true,
+   "primacy": "Session 71 X16 (three-family input)",
+   "argument": "MULT-F(3): charged multiplicity dimension 3; SM datum '3' (G2, G3)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S6"
+   ]
+  },
+  "X.N_DIST.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "adjacent labels projectively distinct; uniform non-degeneracy condition (PR-NDIST-1), admits plane stars (T4506)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S10",
+    "P7.S11",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9"
+   ]
+  },
+  "X.S11_ALG": {
+   "type": "AUTHOR_DEFINITION",
+   "class": "AUTHOR_DEFINITION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "operative S11 definition fixed by the author (AD-11)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.S11_DYN": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "dynamical doublet-triplet splitting with protected light doublet (scenario A), formulated against the SM spectrum (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.SEL_B.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "bosonic Lorentz-scalar W-valued selector (PR-SELB-1); uniform, admits non-SM backgrounds on the panel, strict over X22-BG + X20 + A1",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S11",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9"
+   ]
+  },
+  "X.SP_1.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session80_entry": true,
+   "primacy": "first stated as a selection rule as X-MAXISO in Session 78 (T4342), i.e. after Session 74",
+   "argument": "maximal residual symmetry; uniform and portable (panel rows 14722), but G6 not evidenced (first formulated as a selection rule after the failed line derivation); on U80 it does not select the line (rows 14723 sp=1)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.SP_2.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session80_entry": true,
+   "primacy": "first formulated in the Session 80 prompt",
+   "argument": "minimal star rank; with N-DIST it selects exactly the line type and coincides with A3 on stars (row 4723: R1 relabelling of A3), G5/G6 fail",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.S1",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S7"
+   ]
+  },
+  "X.SP_3.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session80_entry": true,
+   "primacy": "SESSION16_REPORT_Tasks123-160.md: 'Locality on refinement: not established (P0).' (refinement behaviour required of constructions before Session 74)",
+   "argument": "refinement stability of realised strata; uniform, no SM datum, portable; holds on both the line and the plane witnesses (rows 14725), non-selective",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.SP_4.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session80_entry": true,
+   "primacy": "no pre-Session-74 formulation as a constraint on configurations found (keyword hits concern unrelated rigid orders, Session 43)",
+   "argument": "infinitesimal rigidity; every pure stratum is rigid (dstrat modes 0/1), non-selective; G6 not evidenced",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.SP_5.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session80_entry": true,
+   "primacy": "Session 21 'N_g-homogeneous' concerns polynomial homogeneity, not local uniformity of configurations",
+   "argument": "homogeneity of local strata; holds on the line and the plane witnesses (rows 14725), non-selective; G6 not evidenced",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.SP_6.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session80_entry": true,
+   "primacy": "no pre-Session-74 formulation found",
+   "argument": "generic face non-degeneracy (triangle labels of rank 3); excludes every line configuration (row 4725), G6 not evidenced",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.SP_7.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session80_entry": true,
+   "primacy": "Session 16 seeks chirality as an SM target property ('no native taste-singlet chirality')",
+   "argument": "chirality of the stabiliser module; holds on all 34 torus-stable types (row 4698), non-selective; chirality is an SM comparator datum (G2) and was sought as a target (G3)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.SP_8.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session80_entry": true,
+   "primacy": "Session 18 lists Higgs/Yukawa as an SM target ('228 Higgs/Yukawa | not derived')",
+   "argument": "complete invariant (Yukawa) coupling; SM comparator datum (G2, G3); evaluated only where the normal carrier is defined (line stratum, Session 79 Yukawa space)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.SP_9.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session80_entry": true,
+   "primacy": "SESSION19_REPORT_Tasks242-305.md: 'Dynkin-index anomaly checks' applied to candidate modules before Session 74",
+   "argument": "gauge anomaly freedom on the stabiliser algebra; uniform consistency rule; panel returns each group's own data (SU(5) on C^5 and SU(3) on C^3 anomalous, rows 14722); holds on h0 for all 34 types (row 4698), non-selective",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S6"
+   ]
+  },
+  "X.T_COLL.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111110",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "triangle collinearity; proved equivalent to A3 under N-DIST on connected links (T4508, T4520), hence a relabelling of A3 (R1, fails G6)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S10",
+    "P7.S11",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9"
+   ]
+  },
+  "X.X10-SEL": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "X10 read as a selection principle: picks the representative frame by the SM target (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X10.P7": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "choice of frame inside one Aut-orbit: native symmetry acts transitively on the choices (single line orbit, S78 T4336; representative-independent outputs, row 44509, T4509/T4521)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S11",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S6",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9"
+   ]
+  },
+  "X.X10.P8": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "choice of frame inside one Aut-orbit: native symmetry acts transitively on the choices (single line orbit, S78 T4336; representative-independent outputs, row 44509, T4509/T4521)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P8.S3",
+    "P8.S4",
+    "P8.S5",
+    "P8.S6",
+    "P8.S7",
+    "P8.S8",
+    "P8.S9"
+   ]
+  },
+  "X.X10.P9": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "choice of frame inside one Aut-orbit: native symmetry acts transitively on the choices (single line orbit, S78 T4336; representative-independent outputs, row 44509, T4509/T4521)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P9.S3",
+    "P9.S4",
+    "P9.S5",
+    "P9.S6",
+    "P9.S7",
+    "P9.S8",
+    "P9.S9"
+   ]
+  },
+  "X.X11": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "natively resolved (NATIVE_RESOLUTION); residual choice exchanged by a native symmetry",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X12.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "spatial-carrier to Jordan-rank bridge; no SM datum (spatial dimension is not an SM datum)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X12.P8": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "spatial-carrier to Jordan-rank bridge; no SM datum (spatial dimension is not an SM datum)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X12.P9": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "spatial-carrier to Jordan-rank bridge; no SM datum (spatial dimension is not an SM datum)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X13": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "embedding unit; orbit-invariant (claims recorded ORBIT_INVARIANT)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X14": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "content selection of the line orbit (Session 77); reverse-engineered from the SM comparator (fails G3) and selects by stabiliser (G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S10",
+    "P7.S11",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9",
+    "P8.S3",
+    "P8.S4",
+    "P8.S5",
+    "P8.S7",
+    "P8.S8",
+    "P8.S9",
+    "P9.S3",
+    "P9.S4",
+    "P9.S5",
+    "P9.S7",
+    "P9.S8",
+    "P9.S9"
+   ]
+  },
+  "X.X15": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "natively resolved (NATIVE_RESOLUTION)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X16.P1": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "three families as an input multiplicity (SM datum '3', fails G2, G3)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P1.GATE",
+    "P1.S6"
+   ]
+  },
+  "X.X16.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "three families as an input multiplicity (SM datum '3', fails G2, G3)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S6"
+   ]
+  },
+  "X.X16.P8": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "three families as an input multiplicity (SM datum '3', fails G2, G3)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P8.S6"
+   ]
+  },
+  "X.X16.P9": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "three families as an input multiplicity (SM datum '3', fails G2, G3)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P9.S6"
+   ]
+  },
+  "X.X17": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "Whitney gauge schema; uniform (subsumed by X-GAUGE)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P1.GATE",
+    "P1.S10",
+    "P8.S10",
+    "P9.S10"
+   ]
+  },
+  "X.X18.P1": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "vacuum sign premise chosen for the target vacuum (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X18.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "vacuum sign premise chosen for the target vacuum (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X18.P8": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "vacuum sign premise chosen for the target vacuum (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P8.S9"
+   ]
+  },
+  "X.X18.P9": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "vacuum sign premise chosen for the target vacuum (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P9.S9"
+   ]
+  },
+  "X.X19": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "natively resolved (NATIVE_RESOLUTION)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X1a": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "count / Regge locality (dynamics, author PROVISIONAL); uniform",
+   "adoption": "PROVISIONAL",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X1b": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "symbolic couplings; uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X2": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "measure M1; uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X20.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "bosonic W-valued field exists; uniform carrier statement, no SM datum",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.S1",
+    "P7.S7"
+   ]
+  },
+  "X.X20.P8": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "bosonic W-valued field exists; uniform carrier statement, no SM datum",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P8.S7"
+   ]
+  },
+  "X.X20.P9": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "bosonic W-valued field exists; uniform carrier statement, no SM datum",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P9.S7"
+   ]
+  },
+  "X.X21.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "orientation / sign selection of the doublet (Session 76); chosen to reproduce the SM sign (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X21.P8": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "orientation / sign selection of the doublet (Session 76); chosen to reproduce the SM sign (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X21.P9": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "orientation / sign selection of the doublet (Session 76); chosen to reproduce the SM sign (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X22.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "rank-one labels as a configuration space (Session 76); component of A1, uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S10",
+    "P7.S11",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9"
+   ]
+  },
+  "X.X22.P8": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "rank-one labels as a configuration space (Session 76); component of A1, uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X22.P9": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "rank-one labels as a configuration space (Session 76); component of A1, uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X22_BG.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "background labels in the minimal orbit; uniform, no SM datum (implied by SEL-B, T4561)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.S7"
+   ]
+  },
+  "X.X22_CFG.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "configuration-level rank-one condition; uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X23a.P7": {
+   "type": "AUTHOR_DEFINITION",
+   "class": "AUTHOR_DEFINITION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "author definition AD-1 (interpolation on P7)",
+   "adoption": "AUTHOR_DEFINITION",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S10",
+    "P7.S11",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9"
+   ]
+  },
+  "X.X23a.P8": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "interpolation / polarisation premise on P8, P9; uniform (on P7 it is the author definition)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X23a.P9": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "interpolation / polarisation premise on P8, P9; uniform (on P7 it is the author definition)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X23b.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "cone admissibility; uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S1",
+    "P7.S10",
+    "P7.S11",
+    "P7.S2",
+    "P7.S3",
+    "P7.S4",
+    "P7.S5",
+    "P7.S7",
+    "P7.S8",
+    "P7.S9"
+   ]
+  },
+  "X.X23b.P8": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "cone admissibility; uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X23b.P9": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "cone admissibility; uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X24.P1": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "scalar extension of the coefficient field; Galois-invariant choice",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X25": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "carrier extension premise (Session 77); uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X26.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "kinetic positivity of scenario coefficients; uniform, no SM datum",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X27_FOLD.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "fold correspondence premise; formulated against the SM table (G3) and stabiliser-selective (G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X3": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "Euclidean Gram positivity alpha > 7/12 (author PROVISIONAL); fixed by positive-definiteness, not by an SM datum",
+   "adoption": "PROVISIONAL",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X4": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "symbolic lattice scale (author ADOPTED)",
+   "adoption": "ADOPTED",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X5": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "110100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "one taste selected out of 16 to obtain one family (G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P1.GATE",
+    "P1.S3",
+    "P1.S5",
+    "P1.S6"
+   ]
+  },
+  "X.X6": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "product fluctuation base; base-independent (B3 theorem)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P1.GATE",
+    "P1.S3",
+    "P1.S5",
+    "P1.S6",
+    "P1.S8"
+   ]
+  },
+  "X.X7a": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "hypercharge ray selected to match SM hypercharge (G2, G3, G5)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P1.GATE",
+    "P1.S1",
+    "P1.S2",
+    "P1.S3",
+    "P1.S4",
+    "P1.S5",
+    "P1.S6"
+   ]
+  },
+  "X.X7b": {
+   "type": "CONVENTION",
+   "class": "CONVENTION",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "sigma sign: the two signs are exchanged by a native symmetry",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P1.GATE",
+    "P1.S1",
+    "P1.S2",
+    "P1.S3",
+    "P1.S4",
+    "P1.S5",
+    "P1.S6"
+   ]
+  },
+  "X.X8": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "family number '3' as an input (G2, G3)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P1.GATE",
+    "P1.S6"
+   ]
+  },
+  "X.X9": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "Casimir sign fixed by the spin structure; uniform",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X_GAUGE.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "independent G''-valued link field with the standard lattice law (PR-S10A-1); G'' is computed, not named",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S10"
+   ]
+  },
+  "X.X_MAXISO.P7": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "111100",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "maximal-isotropy selection; selects the orbit by stabiliser type (G5) and relabels the A3 route (AD-15 NO)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": []
+  },
+  "X.X_TENSOR.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "one fermionic S_L (x) W carrier (PR-XT-1); odd Peirce-graded native module, provisional class",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S3",
+    "P7.S7",
+    "P7.S8"
+   ]
+  },
+  "X.X_TENSOR_SECT.P7": {
+   "type": "PREMISE",
+   "class": "GENERIC",
+   "features_G1_G6": "111111",
+   "provisional_class": true,
+   "session80_entry": true,
+   "primacy": "Session 79 X-TENSOR (PR-XT-1) generalised sector-wise by AD-24",
+   "argument": "sector-wise fermionic carrier (+)_lambda S_L (x) W_lambda (x) F_lambda with independent F_lambda; uniform schema, no SM datum (provisional, AD-25 NOT YET)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P7.GATE",
+    "P7.S6"
+   ]
+  },
+  "X.Y1": {
+   "type": "PREMISE",
+   "class": "TARGET_SHAPED",
+   "features_G1_G6": "100110",
+   "provisional_class": false,
+   "session80_entry": false,
+   "primacy": "-",
+   "argument": "taste-splitting premise chosen to split degenerate masses toward the SM spectrum (G2, G3)",
+   "adoption": "NONE",
+   "session79_class": null,
+   "antichain_membership": [
+    "P1.GATE",
+    "P1.S8"
+   ]
+  }
+ },
+ "selectivity": {
+  "X.SP_3.P7": {
+   "selects_line": false,
+   "evidence": "selection-panel-80 rows 14725 c = 2, 3 / 4725: the moment-curve plane model satisfies SP-3"
+  },
+  "X.SP_9.P7": {
+   "selects_line": false,
+   "evidence": "sigma-sm-80 row 4698: h0 anomaly freedom on all 34 torus-stable types; plane model satisfies SP-9 (row 4725)"
+  },
+  "X.X_TENSOR_SECT.P7": {
+   "selects_line": false,
+   "evidence": "carrier schema, not a stratum predicate: it is evaluated on the selected stabiliser and selects no stratum"
+  }
+ },
+ "recheck_session79": [
+  {
+   "premise": "A1",
+   "change": "unchanged",
+   "reason": "GENERIC, provisional class (AD-25 NOT YET); not equivalent to A3 (plane countermodel re-run, rows 14725)"
+  },
+  {
+   "premise": "A3",
+   "change": "unchanged",
+   "reason": "TARGET_SHAPED; SP-2 + N-DIST coincides with A3 on stars (row 4723)"
+  },
+  {
+   "premise": "N_DIST",
+   "change": "unchanged",
+   "reason": "GENERIC; on the four Session 80 witnesses N-DIST survives barycentric refinement (row 4725 third flag 0); no general refinement theorem is claimed"
+  },
+  {
+   "premise": "T_COLL",
+   "change": "unchanged",
+   "reason": "TARGET_SHAPED (R1 relabelling of A3)"
+  },
+  {
+   "premise": "X23a",
+   "change": "unchanged",
+   "reason": "AUTHOR_DEFINITION on P7 (AD-2)"
+  },
+  {
+   "premise": "X10",
+   "change": "unchanged",
+   "reason": "CONVENTION (single line orbit; the Sigma_SM line type is one Weyl / K orbit, row 4701)"
+  },
+  {
+   "premise": "SEL_B",
+   "change": "unchanged",
+   "reason": "GENERIC"
+  },
+  {
+   "premise": "X_GAUGE",
+   "change": "unchanged",
+   "reason": "GENERIC"
+  },
+  {
+   "premise": "X_TENSOR",
+   "change": "unchanged",
+   "reason": "GENERIC, provisional; read as the uniform schema X-TENSOR(F) = X-TENSOR({F_lambda}) + F_ALIGN + equal dimensions (AD-24); node kept"
+  },
+  {
+   "premise": "X16",
+   "change": "unchanged",
+   "reason": "TARGET_SHAPED; X16 == MULT-F(3) only under the uniform aligned schema (row 4753)"
+  },
+  {
+   "premise": "X14",
+   "change": "unchanged",
+   "reason": "TARGET_SHAPED"
+  },
+  {
+   "premise": "X_MAXISO",
+   "change": "unchanged",
+   "reason": "TARGET_SHAPED; SP-1 over U80 is not equivalent to X-MAXISO (it does not select the line, rows 14723)"
+  }
+ ],
+ "sp_primacy": {
+  "X.SP_1.P7": "first stated as a selection rule as X-MAXISO in Session 78 (T4342), i.e. after Session 74",
+  "X.SP_2.P7": "first formulated in the Session 80 prompt",
+  "X.SP_3.P7": "SESSION16_REPORT_Tasks123-160.md: 'Locality on refinement: not established (P0).' (refinement behaviour required of constructions before Session 74)",
+  "X.SP_4.P7": "no pre-Session-74 formulation as a constraint on configurations found (keyword hits concern unrelated rigid orders, Session 43)",
+  "X.SP_5.P7": "Session 21 'N_g-homogeneous' concerns polynomial homogeneity, not local uniformity of configurations",
+  "X.SP_6.P7": "no pre-Session-74 formulation found",
+  "X.SP_7.P7": "Session 16 seeks chirality as an SM target property ('no native taste-singlet chirality')",
+  "X.SP_8.P7": "Session 18 lists Higgs/Yukawa as an SM target ('228 Higgs/Yukawa | not derived')",
+  "X.SP_9.P7": "SESSION19_REPORT_Tasks242-305.md: 'Dynkin-index anomaly checks' applied to candidate modules before Session 74"
+ },
+ "portability_panel": {
+  "rows": "selection-panel-80 mode 2 (rows 14722)",
+  "pairs": [
+   "(Spin(10), 16)",
+   "(SU(5), C^5)",
+   "(SO(10), C^10)",
+   "(SU(3), C^3)",
+   "(Spin(8), 8_s)",
+   "(E6, 27)"
+  ],
+  "columns": "[g (0 Spin(10)/16, 1 SU(5)/C^5, 2 SO(10)/C^10, 3 SU(3)/C^3, 4 Spin(8)/8_s, 5 E6/27), dim g, dim V, minimal-cone dim, generic orbit dim, stabiliser dim of a minimal vector, stabiliser dim of a generic vector, flag(Tr_V X = 0), cubic anomaly of the traceless part nonzero, flag(self-dual)]",
+  "data": [
+   [
+    0,
+    45,
+    16,
+    11,
+    16,
+    34,
+    29,
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    24,
+    5,
+    5,
+    5,
+    19,
+    19,
+    1,
+    1,
+    0
+   ],
+   [
+    2,
+    45,
+    10,
+    9,
+    9,
+    36,
+    36,
+    1,
+    0,
+    1
+   ],
+   [
+    3,
+    8,
+    3,
+    3,
+    3,
+    5,
+    5,
+    1,
+    1,
+    0
+   ],
+   [
+    4,
+    28,
+    8,
+    7,
+    7,
+    21,
+    21,
+    1,
+    0,
+    1
+   ],
+   [
+    5,
+    79,
+    27,
+    17,
+    27,
+    62,
+    52,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "ratification": "NOT YET (AD-25): A1, X-TENSOR, X25 and the Session 80 GENERIC classes stay provisional"
+}

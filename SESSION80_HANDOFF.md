@@ -1,0 +1,14 @@
+# Session 80 handoff
+
+**Session 80 CURRENT (T4661–T4830) — input `f34352b9` + Session 79 tip `bb9e8c57`, structural mode, gate v15 (2026-12-17):** **SM NOT_DERIVED; D-AX and D1 NOT reached; D-AX-1F / D1-1F CONDITIONAL on A3; 0/54 N-gates.** D-STRAT scoped: pure strata and the 34 torus-stable star types complete, generic moduli exact for every rank (1-dim only at r = 6), special non-pure remainder OPEN. Σ_SM multiple (6 types, ranks 2, 4, 5, 7, 8, 10): uniqueness falsified; irreducible TARGET_SHAPED selector A3 (relabellings SP-2 + N-DIST, T-COLL). Family: sector-wise X-TENSOR({F_λ}), commutant ∏ End(F_λ); anomaly forces equal charged multiplicities, singlet free; MULT-F(m) consistent for every m; X16 ≡ MULT-F(3) only under the uniform aligned schema; S6 NO_GO[UNDERDETERMINED]. One sterile Majorana channel (rank 1, radical 15 per copy). P7 STRUCT80: author BLOCKED, all-extensions CONDITIONAL, NTS UNDERDETERMINED, NTS + A3 BLOCKED. +11 operations (4295).
+
+**Verification:** compile clean offline, exit 0, 22.1 s; focused Maven PASS 73/73 (failures 0, errors 0, skipped 0), exit 0, 241.3 s; independent Python PASS 12/12 (3.5 s); verify_session80 PASS 21/21. Full suite NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+- Next task pointer: **T4831**. Next: T4831 — author decisions on the provisional GENERIC classes (SP-3, SP-9, X_TENSOR_SECT, A1, X-TENSOR, X25), on F_ALIGN and MULT-F(m) as inputs, and on the D-STRAT special remainder; no physical gate without a dynamics phase.
+- Commits: S80-PREREG `3d2e84f1` (merge of live `f34352b9` with the Session 79 tip `bb9e8c57`; prompt, AUTHOR_DECISIONS_S80.json, PR-SELP-1, PR-NATSRC-1, PR-DSTRAT-1, PR-FAM-80, PR-PROJ-80, PR-GATE-15, ledger, tree reconciliation, hygiene; no code); S80-RESULTS and S80-VERIFY on top.
+- Primary delivery: `session80.bundle` = `f34352b9..session80` plus ref `session79` (bb9e8c57). Import: `git fetch session80.bundle session80:session80 && git checkout ccdr-derivation-audit && git merge --ff-only session80 && git push origin ccdr-derivation-audit`.
+- Fallback: small source ZIP (git archive of the final tree without .git and docs/audit evidence) + full tar.xz + patch.txt; after upload run `python3 tools/session80/upload_manifest.py check docs/audit/UPLOAD_MANIFEST.json .` (see `docs/audit/UPLOAD_CHECKLIST.md`).
+- Adoption states unchanged; new EXT nodes (adoption NONE): F_ALIGN.P7, MULT_F_3.P7, SP_1.P7, SP_2.P7, SP_3.P7, SP_4.P7, SP_5.P7, SP_6.P7, SP_7.P7, SP_8.P7, SP_9.P7, X_TENSOR_SECT.P7.
+- Full suite: NOT_RUN_RESOURCE_LIMIT (`mvn -o -f groupimp/pom.xml test` not run). CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+- Verifier: `python3 tools/session80/verify_session80.py --bundle session80.bundle`.
+- Upload hygiene: `cp tools/hooks/pre-commit .git/hooks/ && chmod +x .git/hooks/pre-commit`; never re-add `pax_global_header`.

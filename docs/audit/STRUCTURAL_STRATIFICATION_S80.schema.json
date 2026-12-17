@@ -1,0 +1,123 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Session 80 D-STRAT parameterised stratification",
+ "type": "object",
+ "required": [
+  "session",
+  "version",
+  "ambient",
+  "link_universe",
+  "parameters",
+  "pure_strata",
+  "torus_stable",
+  "jump_loci",
+  "sigma_sm",
+  "shared_properties",
+  "status",
+  "labels"
+ ],
+ "properties": {
+  "session": {
+   "const": 80
+  },
+  "link_universe": {
+   "type": "object",
+   "required": [
+    "grammar",
+    "size_bound",
+    "reduction"
+   ],
+   "properties": {
+    "size_bound": {
+     "type": "null"
+    }
+   }
+  },
+  "parameters": {
+   "type": "object",
+   "required": [
+    "discrete",
+    "continuous",
+    "quotient"
+   ]
+  },
+  "pure_strata": {
+   "type": "object",
+   "required": [
+    "by_k",
+    "orbits",
+    "scope"
+   ],
+   "properties": {
+    "by_k": {
+     "type": "array",
+     "minItems": 5,
+     "items": {
+      "type": "object",
+      "required": [
+       "k",
+       "torus_fixed",
+       "weyl_orbits"
+      ]
+     }
+    }
+   }
+  },
+  "torus_stable": {
+   "type": "object",
+   "required": [
+    "n_types",
+    "types"
+   ],
+   "properties": {
+    "types": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "index",
+       "rank",
+       "pure",
+       "orbit_dim_pS",
+       "package"
+      ]
+     }
+    }
+   }
+  },
+  "sigma_sm": {
+   "type": "object",
+   "required": [
+    "definition",
+    "result",
+    "torus_stable_types",
+    "over_U80"
+   ],
+   "properties": {
+    "result": {
+     "enum": [
+      "SM-a (unique)",
+      "SM-b (multiple)",
+      "SM-c (empty)",
+      "SM-d (scoped-underdetermined)"
+     ]
+    }
+   }
+  },
+  "status": {
+   "type": "object",
+   "additionalProperties": {
+    "enum": [
+     "DERIVED",
+     "CONDITIONAL",
+     "NUMERICAL",
+     "FALSIFIED",
+     "NO_GO_SCOPED",
+     "UNDERDETERMINED",
+     "BLOCKED",
+     "OPEN"
+    ]
+   }
+  }
+ }
+}

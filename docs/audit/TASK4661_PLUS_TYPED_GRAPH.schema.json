@@ -1,0 +1,145 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Session 80 nine-path typed graph v15 (Java export, Session80StructGate)",
+ "type": "object",
+ "required": [
+  "session",
+  "version",
+  "n_nodes",
+  "n_edges",
+  "violations",
+  "author_enabled",
+  "premise_classes",
+  "regression",
+  "struct_table",
+  "comparator_gate",
+  "nodes"
+ ],
+ "properties": {
+  "session": {
+   "const": 80
+  },
+  "version": {
+   "type": "string"
+  },
+  "n_nodes": {
+   "type": "integer"
+  },
+  "n_edges": {
+   "type": "integer"
+  },
+  "violations": {
+   "type": "array",
+   "maxItems": 0
+  },
+  "author_enabled": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "premise_classes": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "class",
+     "features_G1_G6",
+     "provisional_class",
+     "argument"
+    ],
+    "properties": {
+     "class": {
+      "enum": [
+       "GENERIC",
+       "TARGET_SHAPED",
+       "CONVENTION",
+       "AUTHOR_DEFINITION"
+      ]
+     }
+    }
+   }
+  },
+  "regression": {
+   "type": "array",
+   "minItems": 7,
+   "maxItems": 7,
+   "items": {
+    "type": "integer"
+   }
+  },
+  "struct_table": {
+   "type": "object",
+   "required": [
+    "P1",
+    "P7",
+    "P8",
+    "P9"
+   ],
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7",
+     "S8",
+     "S9",
+     "S10",
+     "S11",
+     "GATE"
+    ],
+    "additionalProperties": {
+     "type": "object",
+     "required": [
+      "author",
+      "all_extensions",
+      "non_target_shaped",
+      "no_extension",
+      "nts_plus_A3",
+      "antichain"
+     ],
+     "properties": {
+      "antichain": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "premises",
+         "target_shaped"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "comparator_gate": {
+   "type": "object",
+   "required": [
+    "comparator_available",
+    "states"
+   ]
+  },
+  "nodes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "session",
+     "path",
+     "kind",
+     "own_claim",
+     "all_of",
+     "any_of",
+     "status_author",
+     "status_all_extensions"
+    ]
+   }
+  }
+ }
+}

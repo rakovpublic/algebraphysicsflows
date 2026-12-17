@@ -1,0 +1,204 @@
+{
+ "session": 80,
+ "preregistration": "docs/audit/PR-NATSRC-1.md",
+ "invariants": [
+  {
+   "f": 1,
+   "name": "rank",
+   "distinct_values": 11,
+   "line_level_set_size": 1,
+   "isolates_line": true,
+   "level_set_is_sigma_sm": false
+  },
+  {
+   "f": 2,
+   "name": "purity",
+   "distinct_values": 2,
+   "line_level_set_size": 6,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": false
+  },
+  {
+   "f": 3,
+   "name": "edges in the zero graph",
+   "distinct_values": 20,
+   "line_level_set_size": 3,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": false
+  },
+  {
+   "f": 4,
+   "name": "P1 dim h",
+   "distinct_values": 7,
+   "line_level_set_size": 6,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": true
+  },
+  {
+   "f": 5,
+   "name": "P2 dim centre",
+   "distinct_values": 5,
+   "line_level_set_size": 8,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": false
+  },
+  {
+   "f": 6,
+   "name": "P3 dim [h,h]",
+   "distinct_values": 7,
+   "line_level_set_size": 6,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": true
+  },
+  {
+   "f": 7,
+   "name": "P4 dim End_h0(W)",
+   "distinct_values": 7,
+   "line_level_set_size": 6,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": true
+  },
+  {
+   "f": 8,
+   "name": "orbit dim",
+   "distinct_values": 10,
+   "line_level_set_size": 4,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": false
+  },
+  {
+   "f": 9,
+   "name": "maximality",
+   "distinct_values": 2,
+   "line_level_set_size": 32,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": false
+  },
+  {
+   "f": 10,
+   "name": "Weyl orbit size",
+   "distinct_values": 8,
+   "line_level_set_size": 6,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": true
+  },
+  {
+   "f": 11,
+   "name": "P5 chirality",
+   "distinct_values": 1,
+   "line_level_set_size": 34,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": false
+  },
+  {
+   "f": 12,
+   "name": "P6 anomaly",
+   "distinct_values": 1,
+   "line_level_set_size": 34,
+   "isolates_line": false,
+   "level_set_is_sigma_sm": false
+  }
+ ],
+ "summary": {
+  "isolating": 1,
+  "isolating_is_rank_function": true,
+  "level_set_sigma_sm": 4
+ },
+ "tensor_grammar": {
+  "bound": "degree <= 3 over {10, 16, 16bar, 45}",
+  "rows_14740": [
+   [
+    1,
+    4,
+    0,
+    1,
+    2,
+    0
+   ],
+   [
+    2,
+    10,
+    0,
+    1,
+    2,
+    0
+   ],
+   [
+    3,
+    20,
+    0,
+    3,
+    3,
+    1
+   ]
+  ],
+  "row_4743": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "triality_row_4749": [
+  1,
+  1,
+  1
+ ],
+ "catalogue_inventory": {
+  "search": "CCDRFinitePath operations whose names match ferm|spinor|carrier|multiplic|family|xtensor",
+  "count": 47,
+  "operations": [
+   "CCDRFinitePath.carrier-anticommutation-graph",
+   "CCDRFinitePath.carrier-clifford-system-certificate",
+   "CCDRFinitePath.carrier-native-moment-energy-certificate",
+   "CCDRFinitePath.carrier-odd-clifford-volume-certificate",
+   "CCDRFinitePath.carrier-scan-58",
+   "CCDRFinitePath.carrier-spin-centraliser-profile",
+   "CCDRFinitePath.carrier-spin-right-complex-compatibility-form",
+   "CCDRFinitePath.carrier-spin-vector-centre-certificate",
+   "CCDRFinitePath.carriers-76",
+   "CCDRFinitePath.cdt-generation-multiplicity",
+   "CCDRFinitePath.cdt-glued-carrier-transport",
+   "CCDRFinitePath.cdt-native-soldered-carrier",
+   "CCDRFinitePath.cdt-quaternionic-structure-full-carrier-audit",
+   "CCDRFinitePath.cdt-spinor-dirac-transport",
+   "CCDRFinitePath.cdt-transport-alpha-family",
+   "CCDRFinitePath.cdt-two-carrier-colour-weak",
+   "CCDRFinitePath.cfs-hierarchy-carrier-constraint",
+   "CCDRFinitePath.cfs-renormalised-carrier",
+   "CCDRFinitePath.charge-family-classification",
+   "CCDRFinitePath.combined-carrier-63",
+   "CCDRFinitePath.composite-carriers-77",
+   "CCDRFinitePath.dixon-derived-charge-family",
+   "CCDRFinitePath.equivariant-family-index",
+   "CCDRFinitePath.family-commutant-68",
+   "CCDRFinitePath.family-flux-62",
+   "CCDRFinitePath.family-flux-67",
+   "CCDRFinitePath.family-index-77",
+   "CCDRFinitePath.family-index-79",
+   "CCDRFinitePath.family-multiplicity-63",
+   "CCDRFinitePath.family-routes-76",
+   "CCDRFinitePath.family-routes-78",
+   "CCDRFinitePath.family-schema-80",
+   "CCDRFinitePath.fermionic-map-78",
+   "CCDRFinitePath.field-kinetic-multiplicity-certificate",
+   "CCDRFinitePath.generation-multiplicity-sources",
+   "CCDRFinitePath.monopole-family-index-66",
+   "CCDRFinitePath.native-carrier-category-certificate",
+   "CCDRFinitePath.native-carrier-chirality-certificate",
+   "CCDRFinitePath.native-graded-carrier",
+   "CCDRFinitePath.octonion-left-multiplication-trace-law",
+   "CCDRFinitePath.one-family-spine-77",
+   "CCDRFinitePath.orientation-torsor-carrier-certificate",
+   "CCDRFinitePath.pure-spinor-cone-74",
+   "CCDRFinitePath.separate-slot-carrier-certificate",
+   "CCDRFinitePath.two-tier-charge-family",
+   "CCDRFinitePath.weak-algebra-family-audit",
+   "CCDRFinitePath.xtensor-chirality-79"
+  ],
+  "finding": "no registered operation constructs a multiplicity space of fixed dimension or an identification of sector multiplicity spaces"
+ },
+ "verdict": "NO_GO[NO_GO_SCOPED] for a non-circular native line selector (T4703) and for a native dim F (T4743); scope = the 12 invariants, the bounded grammar and this inventory"
+}

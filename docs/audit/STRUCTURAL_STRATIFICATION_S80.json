@@ -1,0 +1,1286 @@
+{
+ "session": 80,
+ "version": "D-STRAT v1 (PR-DSTRAT-1, erratum ER-DSTRAT-1a)",
+ "generator": "tools/session80/write_session80.py from OPS_ROWS_S80.json (CCDRFinitePath.dstrat-orbits-80, sigma-sm-80)",
+ "ambient": {
+  "W": "S+ of Spin(10), dim 16, weights (+-1/2)^5 with an even number of minus signs",
+  "pairing": "10-valued B; B(w_I, w_J) != 0 iff |I ^ J| = 4",
+  "group": "K = Spin(10) x U(1) (complexified on spans)",
+  "dim_ker_B_e1": 11,
+  "pure_cone_affine_dim": 11,
+  "pure_cone_homogeneous": true,
+  "weyl_order": 1920
+ },
+ "link_universe": {
+  "name": "U80",
+  "grammar": "every finite link graph (cycles, paths, pinched wedges, arbitrary finite graphs) of any size with pure labels in ker B(p, .)",
+  "size_bound": null,
+  "reduction": "the vertex-star orbit type depends only on ([p], span of the labels); max star rank min(n + 1, 11) for every link size n",
+  "max_rank_by_link_size": [
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    11
+   ]
+  ]
+ },
+ "parameters": {
+  "discrete": {
+   "rank_r": [
+    1,
+    11
+   ],
+   "torus_type": "isomorphism class of the zero graph on the 5-index labels (34 types)"
+  },
+  "continuous": {
+   "family_dim": "10 + (r - 1)(11 - r)",
+   "generic_moduli_dim_by_rank": {
+    "3": {
+     "ambient": 26,
+     "max_orbit_dim": 26,
+     "upper_bound": 0,
+     "lower_bound": 0
+    },
+    "4": {
+     "ambient": 31,
+     "max_orbit_dim": 31,
+     "upper_bound": 0,
+     "lower_bound": 0
+    },
+    "5": {
+     "ambient": 34,
+     "max_orbit_dim": 34,
+     "upper_bound": 0,
+     "lower_bound": 0
+    },
+    "6": {
+     "ambient": 35,
+     "max_orbit_dim": 34,
+     "upper_bound": 1,
+     "lower_bound": 1
+    },
+    "7": {
+     "ambient": 34,
+     "max_orbit_dim": 34,
+     "upper_bound": 0,
+     "lower_bound": 0
+    },
+    "8": {
+     "ambient": 31,
+     "max_orbit_dim": 31,
+     "upper_bound": 0,
+     "lower_bound": 0
+    },
+    "9": {
+     "ambient": 26,
+     "max_orbit_dim": 26,
+     "upper_bound": 0,
+     "lower_bound": 0
+    },
+    "10": {
+     "ambient": 19,
+     "max_orbit_dim": 19,
+     "upper_bound": 0,
+     "lower_bound": 0
+    },
+    "11": {
+     "ambient": 10,
+     "max_orbit_dim": 10,
+     "upper_bound": 0,
+     "lower_bound": 0
+    }
+   },
+   "lower_bound_source": "dim image of Stab_so10([e1]) in pgl(ker B(e1,.)/C e1) = 24 (row 4678)"
+  },
+  "quotient": "K-orbits of pairs ([p], S); type count separate from configuration count"
+ },
+ "pure_strata": {
+  "by_k": [
+   {
+    "k": 1,
+    "torus_fixed": 16,
+    "weyl_orbits": 1,
+    "orbit_dim_eq_tangent": true
+   },
+   {
+    "k": 2,
+    "torus_fixed": 80,
+    "weyl_orbits": 1,
+    "orbit_dim_eq_tangent": true
+   },
+   {
+    "k": 3,
+    "torus_fixed": 160,
+    "weyl_orbits": 1,
+    "orbit_dim_eq_tangent": true
+   },
+   {
+    "k": 4,
+    "torus_fixed": 120,
+    "weyl_orbits": 2,
+    "orbit_dim_eq_tangent": true
+   },
+   {
+    "k": 5,
+    "torus_fixed": 16,
+    "weyl_orbits": 1,
+    "orbit_dim_eq_tangent": true
+   }
+  ],
+  "orbits": [
+   {
+    "k": 1,
+    "j": 0,
+    "orbit_size": 16,
+    "orbit_dim": 10,
+    "tangent_dim": 10,
+    "maximal": false
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "orbit_size": 80,
+    "orbit_dim": 15,
+    "tangent_dim": 15,
+    "maximal": false
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "orbit_size": 160,
+    "orbit_dim": 16,
+    "tangent_dim": 16,
+    "maximal": false
+   },
+   {
+    "k": 4,
+    "j": 0,
+    "orbit_size": 80,
+    "orbit_dim": 14,
+    "tangent_dim": 14,
+    "maximal": false
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "orbit_size": 40,
+    "orbit_dim": 13,
+    "tangent_dim": 13,
+    "maximal": true
+   },
+   {
+    "k": 5,
+    "j": 0,
+    "orbit_size": 16,
+    "orbit_dim": 10,
+    "tangent_dim": 10,
+    "maximal": true
+   }
+  ],
+  "marked_pairs": [
+   {
+    "k": 1,
+    "torus_fixed": 16,
+    "weyl_orbits": 1,
+    "pair_dim_eq_tangent": true
+   },
+   {
+    "k": 2,
+    "torus_fixed": 160,
+    "weyl_orbits": 1,
+    "pair_dim_eq_tangent": true
+   },
+   {
+    "k": 3,
+    "torus_fixed": 480,
+    "weyl_orbits": 1,
+    "pair_dim_eq_tangent": true
+   },
+   {
+    "k": 4,
+    "torus_fixed": 480,
+    "weyl_orbits": 2,
+    "pair_dim_eq_tangent": true
+   },
+   {
+    "k": 5,
+    "torus_fixed": 80,
+    "weyl_orbits": 1,
+    "pair_dim_eq_tangent": true
+   }
+  ],
+  "marked_pair_orbits": [
+   {
+    "k": 1,
+    "j": 0,
+    "orbit_size": 16,
+    "pair_orbit_dim": 10,
+    "F_k_orbit_dim": 10,
+    "stab_transitive_on_PS": true
+   },
+   {
+    "k": 2,
+    "j": 0,
+    "orbit_size": 160,
+    "pair_orbit_dim": 16,
+    "F_k_orbit_dim": 15,
+    "stab_transitive_on_PS": true
+   },
+   {
+    "k": 3,
+    "j": 0,
+    "orbit_size": 480,
+    "pair_orbit_dim": 18,
+    "F_k_orbit_dim": 16,
+    "stab_transitive_on_PS": true
+   },
+   {
+    "k": 4,
+    "j": 0,
+    "orbit_size": 320,
+    "pair_orbit_dim": 17,
+    "F_k_orbit_dim": 14,
+    "stab_transitive_on_PS": true
+   },
+   {
+    "k": 4,
+    "j": 1,
+    "orbit_size": 160,
+    "pair_orbit_dim": 16,
+    "F_k_orbit_dim": 13,
+    "stab_transitive_on_PS": true
+   },
+   {
+    "k": 5,
+    "j": 0,
+    "orbit_size": 80,
+    "pair_orbit_dim": 14,
+    "F_k_orbit_dim": 10,
+    "stab_transitive_on_PS": true
+   }
+  ],
+  "scope": "complete and finite (Borel fixed point + tangent equality); proved"
+ },
+ "torus_stable": {
+  "n_spans_p_fixed": 1024,
+  "n_types": 34,
+  "n_pure": 6,
+  "n_nonpure": 28,
+  "types": [
+   {
+    "index": 0,
+    "rank": 1,
+    "edges_in_zero_graph": 0,
+    "pure": true,
+    "torus_orbit_size_of_1024": 1,
+    "orbit_dim_pS": 10,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 26,
+     "P2_dim_centre": 2,
+     "P3_dim_derived": 24,
+     "P4_dim_End_h0_W": 3,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 1,
+    "rank": 2,
+    "edges_in_zero_graph": 0,
+    "pure": true,
+    "torus_orbit_size_of_1024": 10,
+    "orbit_dim_pS": 16,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 14,
+     "P2_dim_centre": 3,
+     "P3_dim_derived": 11,
+     "P4_dim_End_h0_W": 6,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": true
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 2,
+    "rank": 3,
+    "edges_in_zero_graph": 0,
+    "pure": false,
+    "torus_orbit_size_of_1024": 15,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 3,
+    "rank": 3,
+    "edges_in_zero_graph": 1,
+    "pure": true,
+    "torus_orbit_size_of_1024": 30,
+    "orbit_dim_pS": 18,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 4,
+    "rank": 4,
+    "edges_in_zero_graph": 1,
+    "pure": false,
+    "torus_orbit_size_of_1024": 30,
+    "orbit_dim_pS": 24,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 5,
+    "rank": 4,
+    "edges_in_zero_graph": 2,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 6,
+     "P2_dim_centre": 6,
+     "P3_dim_derived": 0,
+     "P4_dim_End_h0_W": 16,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 6,
+    "rank": 4,
+    "edges_in_zero_graph": 3,
+    "pure": true,
+    "torus_orbit_size_of_1024": 20,
+    "orbit_dim_pS": 17,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 12,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 8,
+     "P4_dim_End_h0_W": 8,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 7,
+    "rank": 4,
+    "edges_in_zero_graph": 3,
+    "pure": true,
+    "torus_orbit_size_of_1024": 10,
+    "orbit_dim_pS": 16,
+    "maximal_pure": true,
+    "package": {
+     "P1_dim_h": 14,
+     "P2_dim_centre": 3,
+     "P3_dim_derived": 11,
+     "P4_dim_End_h0_W": 6,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": true
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 8,
+    "rank": 5,
+    "edges_in_zero_graph": 3,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 26,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 6,
+     "P2_dim_centre": 6,
+     "P3_dim_derived": 0,
+     "P4_dim_End_h0_W": 16,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 9,
+    "rank": 5,
+    "edges_in_zero_graph": 3,
+    "pure": false,
+    "torus_orbit_size_of_1024": 10,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 14,
+     "P2_dim_centre": 3,
+     "P3_dim_derived": 11,
+     "P4_dim_End_h0_W": 6,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": true
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 10,
+    "rank": 5,
+    "edges_in_zero_graph": 4,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 8,
+     "P2_dim_centre": 5,
+     "P3_dim_derived": 3,
+     "P4_dim_End_h0_W": 12,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 11,
+    "rank": 5,
+    "edges_in_zero_graph": 4,
+    "pure": false,
+    "torus_orbit_size_of_1024": 15,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 12,
+    "rank": 5,
+    "edges_in_zero_graph": 5,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 19,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 8,
+     "P2_dim_centre": 5,
+     "P3_dim_derived": 3,
+     "P4_dim_End_h0_W": 12,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 13,
+    "rank": 5,
+    "edges_in_zero_graph": 6,
+    "pure": true,
+    "torus_orbit_size_of_1024": 5,
+    "orbit_dim_pS": 14,
+    "maximal_pure": true,
+    "package": {
+     "P1_dim_h": 18,
+     "P2_dim_centre": 3,
+     "P3_dim_derived": 15,
+     "P4_dim_End_h0_W": 5,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 14,
+    "rank": 6,
+    "edges_in_zero_graph": 5,
+    "pure": false,
+    "torus_orbit_size_of_1024": 12,
+    "orbit_dim_pS": 30,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 6,
+     "P2_dim_centre": 6,
+     "P3_dim_derived": 0,
+     "P4_dim_End_h0_W": 16,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 15,
+    "rank": 6,
+    "edges_in_zero_graph": 6,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 24,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 8,
+     "P2_dim_centre": 5,
+     "P3_dim_derived": 3,
+     "P4_dim_End_h0_W": 12,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 16,
+    "rank": 6,
+    "edges_in_zero_graph": 6,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 24,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 8,
+     "P2_dim_centre": 5,
+     "P3_dim_derived": 3,
+     "P4_dim_End_h0_W": 12,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 17,
+    "rank": 6,
+    "edges_in_zero_graph": 7,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 6,
+     "P2_dim_centre": 6,
+     "P3_dim_derived": 0,
+     "P4_dim_End_h0_W": 16,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 18,
+    "rank": 6,
+    "edges_in_zero_graph": 8,
+    "pure": false,
+    "torus_orbit_size_of_1024": 30,
+    "orbit_dim_pS": 18,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 19,
+    "rank": 6,
+    "edges_in_zero_graph": 8,
+    "pure": false,
+    "torus_orbit_size_of_1024": 30,
+    "orbit_dim_pS": 18,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 20,
+    "rank": 7,
+    "edges_in_zero_graph": 9,
+    "pure": false,
+    "torus_orbit_size_of_1024": 10,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 14,
+     "P2_dim_centre": 3,
+     "P3_dim_derived": 11,
+     "P4_dim_End_h0_W": 6,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": true
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 21,
+    "rank": 7,
+    "edges_in_zero_graph": 9,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 26,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 6,
+     "P2_dim_centre": 6,
+     "P3_dim_derived": 0,
+     "P4_dim_End_h0_W": 16,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 22,
+    "rank": 7,
+    "edges_in_zero_graph": 10,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 8,
+     "P2_dim_centre": 5,
+     "P3_dim_derived": 3,
+     "P4_dim_End_h0_W": 12,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 23,
+    "rank": 7,
+    "edges_in_zero_graph": 10,
+    "pure": false,
+    "torus_orbit_size_of_1024": 15,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 24,
+    "rank": 7,
+    "edges_in_zero_graph": 11,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 19,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 8,
+     "P2_dim_centre": 5,
+     "P3_dim_derived": 3,
+     "P4_dim_End_h0_W": 12,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 25,
+    "rank": 7,
+    "edges_in_zero_graph": 12,
+    "pure": false,
+    "torus_orbit_size_of_1024": 5,
+    "orbit_dim_pS": 14,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 18,
+     "P2_dim_centre": 3,
+     "P3_dim_derived": 15,
+     "P4_dim_End_h0_W": 5,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 26,
+    "rank": 8,
+    "edges_in_zero_graph": 13,
+    "pure": false,
+    "torus_orbit_size_of_1024": 30,
+    "orbit_dim_pS": 24,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 27,
+    "rank": 8,
+    "edges_in_zero_graph": 14,
+    "pure": false,
+    "torus_orbit_size_of_1024": 60,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 6,
+     "P2_dim_centre": 6,
+     "P3_dim_derived": 0,
+     "P4_dim_End_h0_W": 16,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 28,
+    "rank": 8,
+    "edges_in_zero_graph": 15,
+    "pure": false,
+    "torus_orbit_size_of_1024": 20,
+    "orbit_dim_pS": 17,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 12,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 8,
+     "P4_dim_End_h0_W": 8,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 29,
+    "rank": 8,
+    "edges_in_zero_graph": 15,
+    "pure": false,
+    "torus_orbit_size_of_1024": 10,
+    "orbit_dim_pS": 16,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 14,
+     "P2_dim_centre": 3,
+     "P3_dim_derived": 11,
+     "P4_dim_End_h0_W": 6,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": true
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 30,
+    "rank": 9,
+    "edges_in_zero_graph": 18,
+    "pure": false,
+    "torus_orbit_size_of_1024": 15,
+    "orbit_dim_pS": 22,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 31,
+    "rank": 9,
+    "edges_in_zero_graph": 19,
+    "pure": false,
+    "torus_orbit_size_of_1024": 30,
+    "orbit_dim_pS": 18,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 10,
+     "P2_dim_centre": 4,
+     "P3_dim_derived": 6,
+     "P4_dim_End_h0_W": 9,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 32,
+    "rank": 10,
+    "edges_in_zero_graph": 24,
+    "pure": false,
+    "torus_orbit_size_of_1024": 10,
+    "orbit_dim_pS": 16,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 14,
+     "P2_dim_centre": 3,
+     "P3_dim_derived": 11,
+     "P4_dim_End_h0_W": 6,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": true
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   },
+   {
+    "index": 33,
+    "rank": 11,
+    "edges_in_zero_graph": 30,
+    "pure": false,
+    "torus_orbit_size_of_1024": 1,
+    "orbit_dim_pS": 10,
+    "maximal_pure": false,
+    "package": {
+     "P1_dim_h": 26,
+     "P2_dim_centre": 2,
+     "P3_dim_derived": 24,
+     "P4_dim_End_h0_W": 3,
+     "P5_dim_Hom_h0_W_Wstar": 0,
+     "P6a_scalar_u1_in_h": true,
+     "P6b_h0_anomaly_free": true,
+     "P6c_h_anomaly_free": false,
+     "P7_package_equals_line": false
+    },
+    "shared_with_line": [
+     "chirality",
+     "h0_anomaly_freedom",
+     "scalar_u1"
+    ]
+   }
+  ],
+  "scope": "complete and finite on the torus-stable class; computer-assisted"
+ },
+ "jump_loci": {
+  "closed": "pure strata (closed K-orbits)",
+  "torus_stable": "orbit dims per type above",
+  "generic_nonpure": "open orbit for r != 6; one-parameter family for r = 6",
+  "special_nonpure": "OPEN (SHARED.nonpure_special80): non-generic, non-torus-stable non-pure orbits are not classified"
+ },
+ "sigma_sm": {
+  "definition": "joint equality of P1-P7 with the line package (PR-DSTRAT-1, ER-DSTRAT-1a)",
+  "result": "SM-b (multiple)",
+  "torus_stable_types": [
+   1,
+   7,
+   9,
+   20,
+   29,
+   32
+  ],
+  "ranks": [
+   2,
+   4,
+   5,
+   7,
+   8,
+   10
+  ],
+  "over_U80": {
+   "dim_h_e1_l": 14,
+   "invariant_points": 2,
+   "invariant_spans": 16,
+   "members": 12,
+   "weyl_types": 6
+  },
+  "members": [
+   {
+    "p": 0,
+    "rank": 4,
+    "stab_eq_h": true,
+    "line_type": false
+   },
+   {
+    "p": 0,
+    "rank": 2,
+    "stab_eq_h": true,
+    "line_type": true
+   },
+   {
+    "p": 0,
+    "rank": 5,
+    "stab_eq_h": true,
+    "line_type": false
+   },
+   {
+    "p": 0,
+    "rank": 7,
+    "stab_eq_h": true,
+    "line_type": false
+   },
+   {
+    "p": 0,
+    "rank": 10,
+    "stab_eq_h": true,
+    "line_type": false
+   },
+   {
+    "p": 0,
+    "rank": 8,
+    "stab_eq_h": true,
+    "line_type": false
+   },
+   {
+    "p": 8,
+    "rank": 2,
+    "stab_eq_h": true,
+    "line_type": true
+   },
+   {
+    "p": 8,
+    "rank": 7,
+    "stab_eq_h": true,
+    "line_type": false
+   },
+   {
+    "p": 8,
+    "rank": 8,
+    "stab_eq_h": true,
+    "line_type": false
+   },
+   {
+    "p": 8,
+    "rank": 4,
+    "stab_eq_h": true,
+    "line_type": false
+   },
+   {
+    "p": 8,
+    "rank": 5,
+    "stab_eq_h": true,
+    "line_type": false
+   },
+   {
+    "p": 8,
+    "rank": 10,
+    "stab_eq_h": true,
+    "line_type": false
+   }
+  ]
+ },
+ "shared_properties": {
+  "n_types": 34,
+  "chiral": 34,
+  "h0_anomaly_free": 34,
+  "h_anomaly_free": 0,
+  "full_package_equals_line": 6,
+  "note": "chirality and h0 anomaly freedom are not line-exclusive (ER-DSTRAT-1a)"
+ },
+ "status": {
+  "P7.DSTRAT80": "DERIVED",
+  "P7.DSTRAT80_FULL": "BLOCKED",
+  "SHARED.nonpure_moduli80": "DERIVED",
+  "SHARED.nonpure_special80": "OPEN"
+ },
+ "labels": {
+  "pure_strata": "proved on the declared class",
+  "torus_stable": "computer-assisted on a finite declared class",
+  "generic_moduli": "computer-assisted (lower bound from the stabiliser image, upper bound from witnesses)",
+  "special_remainder": "OPEN",
+  "sigma_sm_multiple": "counterexample/falsified (uniqueness)"
+ }
+}

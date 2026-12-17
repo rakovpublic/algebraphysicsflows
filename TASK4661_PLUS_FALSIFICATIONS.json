@@ -1,0 +1,25 @@
+{
+ "session": 80,
+ "falsified": [
+  {
+   "task": "T4702",
+   "claim_and_counterexample": "Uniqueness of Sigma_SM is false: 6 orbit types share the complete package (ranks 2, 4 (maximal P^3), 5, 7, 8, 10); result SM-b (multiple). Rank 2 (or minimality) singles out the line, i.e. a selection premise is needed. Independent C6 reproduces the 6 types. [counterexample/falsified]",
+   "evidence": "op CCDRFinitePath.sigma-sm-80 rows 4698, 4701; DAOModuleFlow; Session80CriticalDerivationTest.java; tools/session80/check_independent80.py C6"
+  },
+  {
+   "task": "T4781",
+   "claim_and_counterexample": "Residual product formula without commutation is false: for non-commuting P1, P2, (I - P1)(I - P2) is not idempotent and differs from (I - P2)(I - P1); corrected identity: residual = I - P_span. [counterexample/falsified]",
+   "evidence": "op CCDRFinitePath.projector-collapse-80 rows 4781; DAOModuleFlow; Session80CriticalDerivationTest.java; tools/session80/check_independent80.py C9"
+  },
+  {
+   "task": "T4783",
+   "claim_and_counterexample": "Claim 'the projector / commutation algebra excludes simultaneous multi-direction collapse' is false: for orthogonal directions the simultaneous collapse I - P1 - P2 equals both sequential orders (SHARED.one_at_a_time80 FALSIFIED). [counterexample/falsified]",
+   "evidence": "op CCDRFinitePath.projector-collapse-80 rows 4783; DAOModuleFlow; Session80CriticalDerivationTest.java; tools/session80/check_independent80.py C9"
+  },
+  {
+   "task": "T4787",
+   "claim_and_counterexample": "Interior purity is not entailed: the barycentric interior state has rank 2 on a line edge and 3 on a plane triangle (rank one only at vertices or on equal-label edges). [counterexample/falsified]",
+   "evidence": "op CCDRFinitePath.projector-collapse-80 rows 4787; DAOModuleFlow; Session80CriticalDerivationTest.java; tools/session80/check_independent80.py C9"
+  }
+ ]
+}

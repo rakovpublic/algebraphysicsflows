@@ -1,0 +1,435 @@
+{
+ "session": 80,
+ "blocked": [
+  {
+   "task": "T4791",
+   "path": "P1",
+   "missing_object_and_reason": "P1 STRUCT80 = STRUCT79 (no Session 80 node on P1): author BLOCKED, all extensions CONDITIONAL, NTS UNDERDETERMINED except S10 (CONDITIONAL); blockers are the Session 79 author blockers of P1 (graph JSON). No physical gate passed. [exactly blocked]"
+  },
+  {
+   "task": "T4792",
+   "path": "P8",
+   "missing_object_and_reason": "P8 (CST): no CST -> structural map exists for S1, S2, S11 (BLOCKED even with all extensions); STRUCT80 = STRUCT79; nothing inherited from P7. [exactly blocked]"
+  },
+  {
+   "task": "T4793",
+   "path": "P9",
+   "missing_object_and_reason": "P9 (CFS): no CFS -> structural map exists for S1, S2, S11 (BLOCKED even with all extensions); STRUCT80 = STRUCT79; nothing inherited from P7. [exactly blocked]"
+  },
+  {
+   "task": "T4820",
+   "path": "CROSS_PATH",
+   "missing_object_and_reason": "Full Maven suite NOT_RUN_RESOURCE_LIMIT (omitted: mvn -o -f groupimp/pom.xml test; the full suite exceeds the sandbox time budget); no partial evidence is reported as a full pass. [exactly blocked]"
+  },
+  {
+   "task": "T4821",
+   "path": "CROSS_PATH",
+   "missing_object_and_reason": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session; no workflow run is claimed. [exactly blocked]"
+  }
+ ],
+ "struct80_blockers": {
+  "P1": {
+   "S1": {
+    "author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S2": {
+    "author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S3": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S4": {
+    "author": [
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S5": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native"
+    ],
+    "all_extensions": []
+   },
+   "S6": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L5.family_index_native"
+    ],
+    "all_extensions": []
+   },
+   "S7": {
+    "author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "all_extensions": []
+   },
+   "S8": {
+    "author": [
+     "P1.L2.kd_real_structure",
+     "P1.L4.one_higgs_doublet",
+     "P1.L6.yukawa_nonuniversal"
+    ],
+    "all_extensions": []
+   },
+   "S9": {
+    "author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "all_extensions": []
+   },
+   "S10": {
+    "author": [
+     "P1.L3.local_gauge_fields"
+    ],
+    "all_extensions": []
+   },
+   "S11": {
+    "author": [
+     "P1.L4.one_higgs_doublet"
+    ],
+    "all_extensions": []
+   },
+   "GATE": {
+    "author": [
+     "P1.L1.taste_reduction_native",
+     "P1.L2.kd_real_structure",
+     "P1.L3.hypercharge_ray_native",
+     "P1.L3.local_gauge_fields",
+     "P1.L4.one_higgs_doublet",
+     "P1.L5.family_index_native",
+     "P1.L6.yukawa_nonuniversal"
+    ],
+    "all_extensions": []
+   }
+  },
+  "P7": {
+   "S1": {
+    "author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S2": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S3": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   },
+   "S4": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S5": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S6": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "SHARED.families75"
+    ],
+    "all_extensions": []
+   },
+   "S7": {
+    "author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   },
+   "S8": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   },
+   "S9": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "S10": {
+    "author": [
+     "X.X14",
+     "X.X_GAUGE.P7"
+    ],
+    "all_extensions": []
+   },
+   "S11": {
+    "author": [
+     "P7.L2.tripotent_native71",
+     "X.SEL_B.P7",
+     "X.X14"
+    ],
+    "all_extensions": []
+   },
+   "GATE": {
+    "author": [
+     "P7.L1.bosonic_carrier73",
+     "P7.L2.tripotent_native71",
+     "SHARED.families75",
+     "X.SEL_B.P7",
+     "X.X14",
+     "X.X_GAUGE.P7",
+     "X.X_TENSOR.P7"
+    ],
+    "all_extensions": []
+   }
+  },
+  "P8": {
+   "S1": {
+    "author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": [
+     "P8.L4.line_rule74"
+    ]
+   },
+   "S2": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": [
+     "P8.L4.line_rule74"
+    ]
+   },
+   "S3": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S4": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S5": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S6": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   },
+   "S7": {
+    "author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S8": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S9": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74"
+    ],
+    "all_extensions": []
+   },
+   "S10": {
+    "author": [
+     "P8.L1.vertex_connection71"
+    ],
+    "all_extensions": []
+   },
+   "S11": {
+    "author": [
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "X.X20.P8"
+    ],
+    "all_extensions": [
+     "P8.L4.line_rule74"
+    ]
+   },
+   "GATE": {
+    "author": [
+     "P8.L1.bosonic_carrier73",
+     "P8.L1.vertex_connection71",
+     "P8.L2.bd_orbits71",
+     "P8.L4.line_rule74",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.families74",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74",
+     "X.X20.P8"
+    ],
+    "all_extensions": [
+     "P8.L4.line_rule74"
+    ]
+   }
+  },
+  "P9": {
+   "S1": {
+    "author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": [
+     "P9.L4.line_rule74"
+    ]
+   },
+   "S2": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": [
+     "P9.L4.line_rule74"
+    ]
+   },
+   "S3": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S4": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S5": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S6": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.families74"
+    ],
+    "all_extensions": []
+   },
+   "S7": {
+    "author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S8": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.selection_types71"
+    ],
+    "all_extensions": []
+   },
+   "S9": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74"
+    ],
+    "all_extensions": []
+   },
+   "S10": {
+    "author": [
+     "P9.L1.local_covariance71"
+    ],
+    "all_extensions": []
+   },
+   "S11": {
+    "author": [
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "X.X20.P9"
+    ],
+    "all_extensions": [
+     "P9.L4.line_rule74"
+    ]
+   },
+   "GATE": {
+    "author": [
+     "P9.L1.bosonic_carrier73",
+     "P9.L1.local_covariance71",
+     "P9.L2.tripotent_native71",
+     "P9.L4.line_rule74",
+     "SHARED.ewsb_vacuum71",
+     "SHARED.families74",
+     "SHARED.selection_types71",
+     "SHARED.sh2_orientation74",
+     "X.X20.P9"
+    ],
+    "all_extensions": [
+     "P9.L4.line_rule74"
+    ]
+   }
+  }
+ }
+}

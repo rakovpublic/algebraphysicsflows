@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION79_T4491_PLUS_ON_a9c0ceb5_STRUCTURAL_DECISIVE",
-  "current_path": "P7 selection closure (N-DIST, pure planes), X-GAUGE, SEL-B carrier, X-TENSOR fermions, families; decisive classification",
-  "current_task_id": "T4491-T4660 (Session 79 complete)",
-  "current_task_status": "SM NOT_DERIVED; D-AX / D-AX-1F / D1 / D1-1F not reached; one-family theorem CONDITIONAL on A3 (TARGET_SHAPED); 0/54 N-gates",
-  "last_completed_action_id": "Session79 (T4491-T4660); no physical promotion",
-  "last_source_change": "+14 operations (4284); Session79 Lattice/Group/Selection/Gauge/Carrier/Fermion/TypedGraph/Premises/StructGate",
-  "last_successful_test": "PASS 64/64 (failures 0, errors 0, skipped 0), exit 0, 352.3 s",
+  "current_phase": "SESSION80_T4661_PLUS_ON_f34352b9_STRUCTURAL_STRATIFICATION",
+  "current_path": "P7 D-STRAT, Sigma_SM, selection irreducibility, sector-wise family schema, mass bilinears, projector theory",
+  "current_task_id": "T4661-T4830 (Session 80 complete)",
+  "current_task_status": "SM NOT_DERIVED; D-AX / D1 not reached; D-AX-1F / D1-1F CONDITIONAL on A3 (TARGET_SHAPED); Sigma_SM multiple; 0/54 N-gates",
+  "last_completed_action_id": "Session80 (T4661-T4830); no physical promotion",
+  "last_source_change": "+11 operations (4295); Session80 Strata/Selection/Family/Collapse/Export/Premises/TypedGraph/StructGate",
+  "last_successful_test": "PASS 73/73 (failures 0, errors 0, skipped 0), exit 0, 241.3 s",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T4661",
-  "current_input_head": "a9c0ceb5d54e89d059eb49555f7b260c62f89e5e",
+  "next_task_id": "T4831",
+  "current_input_head": "f34352b94e32866890e57d7ec3b4e760120d3632",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "SESSION67_PART3_HANDOFF.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -1883,5 +1883,98 @@
     "mode": "STRUCTURAL (AD-13)",
     "d_ax": "NOT_REACHED",
     "d_ax_1f": "NOT_REACHED"
+  },
+  "session80": {
+    "struct80": {
+      "P1": {
+        "author": "BLOCKED",
+        "all_extensions": "CONDITIONAL",
+        "non_target_shaped": "UNDERDETERMINED",
+        "nts_plus_A3": "BLOCKED",
+        "no_extension": "BLOCKED"
+      },
+      "P7": {
+        "author": "BLOCKED",
+        "all_extensions": "CONDITIONAL",
+        "non_target_shaped": "UNDERDETERMINED",
+        "nts_plus_A3": "BLOCKED",
+        "no_extension": "BLOCKED"
+      },
+      "P8": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED",
+        "non_target_shaped": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "no_extension": "BLOCKED"
+      },
+      "P9": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED",
+        "non_target_shaped": "BLOCKED",
+        "nts_plus_A3": "BLOCKED",
+        "no_extension": "BLOCKED"
+      }
+    },
+    "comparator_gate": {
+      "author": {
+        "P1": "BLOCKED",
+        "P7": "BLOCKED",
+        "P8": "BLOCKED",
+        "P9": "BLOCKED"
+      },
+      "all_extensions": {
+        "P1": "STRUCTURAL_SM_CONDITIONAL",
+        "P7": "STRUCTURAL_SM_CONDITIONAL",
+        "P8": "BLOCKED",
+        "P9": "BLOCKED"
+      },
+      "no_extension": {
+        "P1": "BLOCKED",
+        "P7": "BLOCKED",
+        "P8": "BLOCKED",
+        "P9": "BLOCKED"
+      }
+    },
+    "n_gates_author": [
+      0,
+      0,
+      54
+    ],
+    "n_gates_all_extensions": [
+      0,
+      18,
+      36
+    ],
+    "n_gates_same_as_v14": true,
+    "verification": {
+      "compile": "clean offline, exit 0, 22.1 s",
+      "focused": "PASS 73/73 (failures 0, errors 0, skipped 0), exit 0, 241.3 s",
+      "verify": "PASS 21/21",
+      "independent_python": "PASS 12/12 (3.5 s)"
+    },
+    "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+    "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+    "verdict_counts": {
+      "PROVEN_AND_IMPLEMENTED": 92,
+      "PARTIALLY_PROVEN": 10,
+      "PROVEN_COMPUTER_ASSISTED": 50,
+      "FALSIFIED": 4,
+      "NO_GO": 7,
+      "BLOCKED_WITH_EXACT_REASON": 5,
+      "CONDITIONAL": 2
+    },
+    "path_counts": {
+      "CROSS_PATH": 36,
+      "P7": 131,
+      "P1": 1,
+      "P8": 1,
+      "P9": 1
+    },
+    "preregistration_commit": "3d2e84f1d976446344cec6b253b5ddc1b901efac",
+    "mode": "STRUCTURAL (AD-13)",
+    "d_ax": "NOT_REACHED",
+    "d_ax_1f": "CONDITIONAL_ON_A3",
+    "d_strat": "SCOPED (pure + torus-stable + generic moduli); special remainder OPEN",
+    "sigma_sm": "SM-b (multiple)"
   }
 }

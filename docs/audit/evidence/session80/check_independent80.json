@@ -1,0 +1,182 @@
+{
+ "session": 80,
+ "tool": "tools/session80/check_independent80.py",
+ "passed": 12,
+ "total": 12,
+ "elapsed_s": 3.5,
+ "checks": [
+  {
+   "check": "C1 pairing criterion B(w_I, w_J) != 0 iff |I ^ J| = 4 (80 ordered pairs); |N(p)| = 10 and dim ker B(p, .) = 11 at every weight",
+   "pass": true,
+   "detail": {
+    "nonzero_pairs": 80,
+    "neighbour_counts": [
+     10
+    ]
+   }
+  },
+  {
+   "check": "C2 pure k-cliques k = 1..5: [16, 80, 160, 120, 16], W(D5)-orbits [1, 1, 1, 2, 1] (|W| = 1920)",
+   "pass": true,
+   "detail": {
+    "counts": [
+     16,
+     80,
+     160,
+     120,
+     16
+    ],
+    "orbit_sizes": [
+     [
+      16
+     ],
+     [
+      80
+     ],
+     [
+      160
+     ],
+     [
+      40,
+      80
+     ],
+     [
+      16
+     ]
+    ]
+   }
+  },
+  {
+   "check": "C3 torus-stable star spans: 34 graph types on 5 vertices (sizes sum 1024), 6 pure (pairwise-intersecting edge sets)",
+   "pass": true,
+   "detail": {
+    "pure_edge_counts": [
+     0,
+     1,
+     2,
+     3,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "check": "C4 star-rank theorem on torus-stable labels: max star rank min(n + 1, 11) for n = 3..12 (compatibility graph T(5) of degree 6)",
+   "pass": true,
+   "detail": {
+    "max_rank": {
+     "3": 4,
+     "4": 5,
+     "5": 6,
+     "6": 7,
+     "7": 8,
+     "8": 9,
+     "9": 10,
+     "10": 11,
+     "11": 11,
+     "12": 11
+    }
+   }
+  },
+  {
+   "check": "C5 line stabiliser from roots: 8 reductive roots (so10 part 13, compact h 14 with the scalar); sectors [1, 1, 2, 3, 3, 6]; charges of the e1-fixing abelian generator (x6, 6-dim sector = 1): [(1, 0), (1, 6), (2, -3), (3, -4), (3, 2), (6, 1)]",
+   "pass": true,
+   "detail": {
+    "sectors_dim_charge": [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      2,
+      -3
+     ],
+     [
+      3,
+      -4
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      6,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "check": "C6 Sigma_SM over the 34 torus-stable types: package (dim h, centre, [h,h]) = line's (14, 3, 11) for 6 types of ranks [2, 4, 5, 7, 8, 10] (multiple)",
+   "pass": true,
+   "detail": {
+    "ranks": [
+     2,
+     4,
+     5,
+     7,
+     8,
+     10
+    ]
+   }
+  },
+  {
+   "check": "C7 anomaly lattice over d_lambda: rank 4, kernel = span(charged all equal, charge-0 singlet) (True); su(2) doublets per copy 4 (Witten parity even)",
+   "pass": true,
+   "detail": {
+    "rank": 4,
+    "doublets": 4
+   }
+  },
+  {
+   "check": "C8 invariant bilinears under g'': only the charge-0 singlet self-pairing (pairs [(0, 0)]); W not self-dual",
+   "pass": true,
+   "detail": {
+    "pairs": [
+     [
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "check": "C9 projectors: orthogonal fold sum idempotent rank 3, P1P2P3 = 0, residual product = I - sum; Gram projector rank 2 with a dependent vector; non-commuting counterexample; simultaneous = sequential (orthogonal)",
+   "pass": true,
+   "detail": {
+    "orthogonal": true,
+    "gram": true,
+    "noncommuting": true,
+    "simultaneous": true
+   }
+  },
+  {
+   "check": "C10 R4 class audit: 78 premises recomputed from the written rule, 0 mismatches; R2: Session 80 GENERIC premises ['X.SP_3.P7', 'X.SP_9.P7', 'X.X_TENSOR_SECT.P7'] non-selective on the witnesses (no JOINTLY_TARGET_SHAPED)",
+   "pass": true,
+   "detail": {
+    "mismatch": [],
+    "selective_generic": []
+   }
+  },
+  {
+   "check": "C11 typed graph v15: 1261 nodes, no dangling ids, 78 EXT all classified, 12 Session 80 EXT with adoption NONE, MULT_F_3 explicit, no back-edges into pre-80 nodes",
+   "pass": true,
+   "detail": {
+    "dangling": [],
+    "unclassified": [],
+    "adopted": [],
+    "implicit": [],
+    "back": []
+   }
+  },
+  {
+   "check": "C12 Java certificate rows agree with the independent recomputation (clique counts, 34/6 types, 6 Sigma_SM types, sectors and 6Y, anomaly rank 4 / kernel 2, one mass channel, fold rank 3)",
+   "pass": true,
+   "detail": null
+  }
+ ]
+}

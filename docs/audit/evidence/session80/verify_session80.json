@@ -1,0 +1,227 @@
+{
+ "tool": "tools/session80/verify_session80.py",
+ "tree": "HEAD",
+ "bundle": "/tmp/s80/v1.bundle",
+ "zip": "/tmp/s80/full1.zip",
+ "passed": 21,
+ "total": 21,
+ "seconds": 2.1,
+ "checks": [
+  {
+   "check": "0 hygiene: pax_global_header absent (tree de8758d7, worktree, bundle, manifest), .gitattributes tracked, Session 80 tools 100755; upload manifest (16457 files) == tree",
+   "pass": true,
+   "detail": {
+    "pax": [],
+    "not_executable": [],
+    "manifest_diff": []
+   }
+  },
+  {
+   "check": "1 ancestry: f34352b9 <- 3d2e84f1 (S80-PREREG, parents f34352b9 + bb9e8c57, strict ancestor of HEAD); Session 79 commits reachable; bundle verifies, carries HEAD and ref session79",
+   "pass": true,
+   "detail": {
+    "parents": [
+     "3d2e84f1d976446344cec6b253b5ddc1b901efac",
+     "f34352b94e32866890e57d7ec3b4e760120d3632",
+     "bb9e8c57e4c7f2dd808f776bd8ab90a2502dff0e"
+    ],
+    "reachable": {
+     "83fc4a0b": true,
+     "071dfb48": true,
+     "bb9e8c57": true,
+     "bb9e8c57 ancestor of HEAD": true
+    },
+    "bundle": {
+     "verify_rc": 0,
+     "heads": [
+      "f9a21552ab504021843e4fd6a8c2e52ee3da4d9c refs/heads/session80",
+      "bb9e8c57e4c7f2dd808f776bd8ab90a2502dff0e refs/heads/session79",
+      ""
+     ],
+     "missing_or_wrong_refs": [],
+     "carries_HEAD": true
+    }
+   }
+  },
+  {
+   "check": "2 pre-registration: 11 ledger hashes match; ledger, PR files, AD file, prompt and tree reconciliation unchanged since 3d2e84f1; PR-SELP-1, PR-NATSRC-1, PR-DSTRAT-1, PR-FAM-80, PR-PROJ-80, PR-GATE-15 in the prereg commit; no code in it",
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "changed": [],
+    "missing": [],
+    "code_in_prereg": []
+   }
+  },
+  {
+   "check": "3 report-named files: 49 required present, nine PATH_STATUS Session 80 blocks, status docs current, next T4831",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "path_status": [],
+    "not_current": [],
+    "next": "T4831"
+   }
+  },
+  {
+   "check": "4 title fidelity: 170 prompt tasks, 170 records, ids T4661-T4830 exactly once, 0 title mismatches",
+   "pass": true,
+   "detail": {
+    "mismatch": []
+   }
+  },
+  {
+   "check": "5 verdict enum / NO_GO sub-labels / CONDITIONAL_ON / statistics / Lorentz / path tags {'P1': 1, 'P7': 131, 'P8': 1, 'P9': 1, 'CROSS_PATH': 36}; every result carries a prompt label; no SM-derived claim; placeholders filled",
+   "pass": true,
+   "detail": {
+    "errors": []
+   }
+  },
+  {
+   "check": "6 evidence references: every file and registered *-80 operation cited by a record resolves",
+   "pass": true,
+   "detail": {
+    "missing": []
+   }
+  },
+  {
+   "check": "7 comparator isolation: only Session71StructGate.java names the comparator; no forbidden SM literal in the 9 Session 80 main sources",
+   "pass": true,
+   "detail": {
+    "readers": [
+     "groupimp/src/main/java/mathematics/topology/Session71StructGate.java"
+    ],
+    "hardcoded": []
+   }
+  },
+  {
+   "check": "8 adoption immutability: changed none, 12 new EXT nodes all NONE, none removed",
+   "pass": true,
+   "detail": {
+    "changed": {},
+    "new": [
+     "X.F_ALIGN.P7",
+     "X.MULT_F_3.P7",
+     "X.SP_1.P7",
+     "X.SP_2.P7",
+     "X.SP_3.P7",
+     "X.SP_4.P7",
+     "X.SP_5.P7",
+     "X.SP_6.P7",
+     "X.SP_7.P7",
+     "X.SP_8.P7",
+     "X.SP_9.P7",
+     "X.X_TENSOR_SECT.P7"
+    ],
+    "removed": []
+   }
+  },
+  {
+   "check": "9 typed graph v15 (1261 nodes / 2770 edges / 0 violations, regression [0, 0, 0, 0, 0, 0, 1] = [changed pre-80, STRUCT80 != STRUCT79, antichain failures, non-minimal, unclassified, permuted diffs, permuted edges equal]): own re-propagation reproduces every node status, the STRUCT80 columns (NTS via antichains and the class table), antichains with TS tags, the comparator gate in three states; STRUCT80 == STRUCT79 (author / all-ext / NTS / none); P7 author BLOCKED / all-ext CONDITIONAL / NTS UNDERDETERMINED; D-STRAT scoped DERIVED, full BLOCKED (blocked by the OPEN special remainder)",
+   "pass": true,
+   "detail": {
+    "status_diffs": [],
+    "column_mismatch": [],
+    "gate_mismatch": [],
+    "struct80_vs_79": []
+   }
+  },
+  {
+   "check": "10 mutation tests: paraphrased title, adoption tampering, SP-2 misclassified GENERIC, MULT_F_3 / X16 admitted to NTS, plane countermodel omitted, fake antichain completeness, Majorana deletion, correspondence consumer, G1-G6 removed from PR-TS-1: all detected",
+   "pass": true,
+   "detail": {
+    "title": true,
+    "ledger_intact_and_nonzero": true,
+    "adoption": true,
+    "SP2_misclassified_GENERIC": true,
+    "MULT_F_3_in_NTS": true,
+    "plane_omitted": true,
+    "fake_completeness": true,
+    "majorana_deletion": true,
+    "correspondence_consumer": true,
+    "PR_TS_1_G_tests_removed": true
+   }
+  },
+  {
+   "check": "11 certificates: compile exit 0; focused [INFO] Tests run: 73, Failures: 0, Errors: 0, Skipped: 0 in 241.3 s; independent Python 12/12; 11 operations registered in catalogue + coverage with typed flows, all exercised by Session80CriticalDerivationTest",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "no_flow": [],
+    "untested": []
+   }
+  },
+  {
+   "check": "12 structural mode + N-gates: no dynamics operation, no proven dynamical claim; 54 physical N-gates, 0 derived, all statuses identical to v14, no Session 80 node in any N-gate cone",
+   "pass": true,
+   "detail": {
+    "ops": [],
+    "proven_dynamical": [],
+    "changed_gates": [],
+    "session80_in_gate_cone": []
+   }
+  },
+  {
+   "check": "13 correspondence isolation: 6 CORRESPONDENCE nodes, no consumer, none in a STRUCT cone",
+   "pass": true,
+   "detail": {
+    "violations": []
+   }
+  },
+  {
+   "check": "14 premises: class table == graph classes for every EXT, written PR-TS-1 rule reproduces every class, Session 80 GENERIC premises non-selective, SP-1/2/7/8, F_ALIGN, MULT_F_3, A3 TARGET_SHAPED; PR-TS-1 contains G1-G6; S79 blobs fd145ecf / 5b83f4ba unchanged; plane countermodel, Sigma_SM uniqueness falsified, S6 UNDERDETERMINED",
+   "pass": true,
+   "detail": {
+    "problems": [],
+    "changed_blobs": []
+   }
+  },
+  {
+   "check": "15 cross-path contamination: P8 / P9 STRUCT80 reach P7 nodes only inside MAP.SHARED cones; P1 STRUCT80 cones contain no P7 node",
+   "pass": true,
+   "detail": {
+    "violations": []
+   }
+  },
+  {
+   "check": "16 no family-numeral or normalisation literal in the 9 Session 80 main sources",
+   "pass": true,
+   "detail": {
+    "hits": []
+   }
+  },
+  {
+   "check": "17 Majorana completeness: one invariant channel (charge-0 singlet, Sym^2 F), rank 1 / radical 15 per copy, re-checked by the independent C8; no blanket prohibition",
+   "pass": true,
+   "detail": {
+    "problems": []
+   }
+  },
+  {
+   "check": "18 schema validation: stratification JSON (0 errors) and typed-graph v15 JSON (0 errors) validate; mutated stratification (unique / bounded links) rejected; 34 types, Sigma_SM multiple (6), unbounded link universe",
+   "pass": true,
+   "detail": {
+    "strat": [],
+    "graph": []
+   }
+  },
+  {
+   "check": "19 no time-crystal / oscillating-crystallisation node, operation or claim (sources 10, graph, records; T4785 records the absence)",
+   "pass": true,
+   "detail": {
+    "sources": [],
+    "graph": [],
+    "records": []
+   }
+  },
+  {
+   "check": "20 archive: full1.zip (42.5 MB) has no pax_global_header, no .git, no surefire XML, lists exactly the 16459 files of tree de8758d7; no size ceiling (43 MB regression accepted)",
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "extra": [],
+    "missing": []
+   }
+  }
+ ]
+}

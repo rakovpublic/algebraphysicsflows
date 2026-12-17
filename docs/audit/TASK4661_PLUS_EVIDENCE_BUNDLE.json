@@ -1,0 +1,94 @@
+{
+ "session": 80,
+ "evidence": [
+  {
+   "path": "docs/audit/evidence/session80/compile_official.log.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "docs/audit/evidence/session80/compile_official.meta",
+   "sha256": "7e93666695c29555f10cfe4216c353de43c558b2c97b90ac1440a96935133330",
+   "bytes": 303
+  },
+  {
+   "path": "docs/audit/evidence/session80/focused_maven.log.txt",
+   "sha256": "920f0eaed6650de8ed956fc72192d3c2febb407627b6a5b220f83a35c1dea68e",
+   "bytes": 3330
+  },
+  {
+   "path": "docs/audit/evidence/session80/focused_maven.meta",
+   "sha256": "2e0376cf92fd6d7b77785acbc04b3e634027f7728df95e1f2ee1f11e6bb3fd50",
+   "bytes": 684
+  },
+  {
+   "path": "docs/audit/evidence/session80/typed_graph_export.meta",
+   "sha256": "6efb3590e2568e016fdd1aed43b4d31b59f15fc80d8eaa325c9b8edcf969bf14",
+   "bytes": 404
+  },
+  {
+   "path": "docs/audit/evidence/session80/check_independent80.json",
+   "sha256": "aec37ac6113a9c9e1be1dee48c0cbdddbad98575fe1391611e1dde457229b2fe",
+   "bytes": 3900
+  },
+  {
+   "path": "docs/audit/evidence/session80/OPS_ROWS_S80.json",
+   "sha256": "6b2287c54109cf44082bb423cdad7ed15f2344f9c4a4f37468f7548471a15f68",
+   "bytes": 12619
+  },
+  {
+   "path": "docs/audit/evidence/session80/NATSRC_EVALUATION.json",
+   "sha256": "754dd1408a27e9b2c7a704bf671ee72902645c3713dafae9219bfa8de7515681",
+   "bytes": 5236
+  },
+  {
+   "path": "docs/audit/evidence/session80/TREE_RECONCILIATION_S79.md",
+   "sha256": "7f993997769610400bd6ad6993ef2bff5b1ffbebd79b5cf3488c1555daa957cf",
+   "bytes": 4159
+  }
+ ],
+ "preregistration_files": [
+  {
+   "path": "docs/audit/evidence/session80/preregistration/PR-DSTRAT-1.md",
+   "sha256": "96e860a9d90c426028610eb895b155ef84e030313eb9f43cb8366ec88a99cf53",
+   "bytes": 3483
+  },
+  {
+   "path": "docs/audit/evidence/session80/preregistration/PR-FAM-80.md",
+   "sha256": "712158f6f04be186ce92a5500667be002045c52a447ceae47251fde1c5ba939a",
+   "bytes": 2402
+  },
+  {
+   "path": "docs/audit/evidence/session80/preregistration/PR-GATE-15.md",
+   "sha256": "29adbd29c10d6f2074e5ee021ffe5109114661ef51622d9e10b27e7b936c207b",
+   "bytes": 1307
+  },
+  {
+   "path": "docs/audit/evidence/session80/preregistration/PR-PROJ-80.md",
+   "sha256": "9f81d4fc1e02dc2b9bd1e76690ddc39c0cfa840f72ba0dc39717fe8d69422b1a",
+   "bytes": 1799
+  },
+  {
+   "path": "docs/audit/PR-SELP-1.md",
+   "sha256": "6b9b33ff39498738d6d7dce217012d1c30407da25b6e56b89d6e45daf505fd02",
+   "bytes": 7364
+  },
+  {
+   "path": "docs/audit/PR-NATSRC-1.md",
+   "sha256": "f66fd7ed9d8b24bd22e6af45f070beb5f44f9b4c20f03aa9b9c43b72637205b8",
+   "bytes": 2901
+  }
+ ],
+ "preregistration_ledger": {
+  "path": "docs/audit/TASK4661_PLUS_PREREGISTRATION_LEDGER.json",
+  "sha256": "fea3da395ea3dacb5b2095afb8a3d9b042cfaa27e4b7b6b86d1848dabc3c50e8",
+  "bytes": 10183
+ },
+ "erratum": {
+  "path": "docs/audit/ER-DSTRAT-1a.md",
+  "sha256": "a5d181ddea2af912c605b0a90328d34c13ef9ca4269d78e4e3d2a0e9150b80ca",
+  "bytes": 1149
+ },
+ "comparator_isolation": "verify_session80 comparator check: the SM comparator is read only by Session71StructGate; Session 80 sources contain no SM literal",
+ "development_runs_disclosed": "the Session 80 test and check_independent80.py were exercised during development with outputs in /tmp; only the official runs are committed"
+}

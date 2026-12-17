@@ -1,0 +1,31 @@
+{
+ "session": 80,
+ "source": "docs/prompts/SESSION80_PROMPT_T4661-T4830.md section 2 (verbatim, author-revised prompt uploaded 17 Dec 2026)",
+ "given_utc": "2026-12-17",
+ "binding": true,
+ "section_2_verbatim": "# 2. AUTHOR DECISIONS FOR SESSION 80 (AD-23 THROUGH AD-27)\n\nThese are the controlling Session 80 author decisions. They authorise work/classification, not automatic adoption of premises.\n\n| AD | Decision | Binding interpretation |\n|---|---|---|\n| AD-23 | YES | Produce a D-STRAT structural report. Interpret finite classification as finite structural/orbit-type schemas **only where proved**; allow explicit discrete link-size parameters and continuous moduli. Do not claim a finite list over unbounded links/moduli without proof. |\n| AD-24 | YES | Split universal `X-TENSOR(F)` from the family-multiplicity claim `MULT-F(m)`. A common F on the whole W-block is a uniform replication schema, not the most general sector-wise multiplicity structure. |\n| AD-25 | NOT YET | A1, X-TENSOR schema/instantiation, X25 and related premises remain provisional unless separately ratified by the author after seeing the evidence. No automatic adoption. |\n| AD-26 | YES | Preserve the CCDR hard core. Investigate history independence. Treat H-RANK1 as a candidate/correspondence until its exact hypotheses and proof close. Correct the commuting-projector formula; do not multiply orthogonal rank-one projectors to obtain the fold projector. |\n| AD-27 | YES, bounded | Preregister and evaluate SP-1…SP-9 under PR-TS-1 before inspecting target-selection results. This is approval of the panel and procedure, **not** approval that the principles are GENERIC. Each class must pass G1–G6 and anti-laundering independently. |\n\nAD-22 anti-laundering remains binding. No task result changes adoption state. Do not infer AD-25 adoption from an author-facing packet or from a successful calculation.",
+ "decisions": {
+  "AD-23": {
+   "decision": "YES",
+   "binding_interpretation": "Produce a D-STRAT structural report. Interpret finite classification as finite structural/orbit-type schemas **only where proved**; allow explicit discrete link-size parameters and continuous moduli. Do not claim a finite list over unbounded links/moduli without proof."
+  },
+  "AD-24": {
+   "decision": "YES",
+   "binding_interpretation": "Split universal `X-TENSOR(F)` from the family-multiplicity claim `MULT-F(m)`. A common F on the whole W-block is a uniform replication schema, not the most general sector-wise multiplicity structure."
+  },
+  "AD-25": {
+   "decision": "NOT YET",
+   "binding_interpretation": "A1, X-TENSOR schema/instantiation, X25 and related premises remain provisional unless separately ratified by the author after seeing the evidence. No automatic adoption."
+  },
+  "AD-26": {
+   "decision": "YES",
+   "binding_interpretation": "Preserve the CCDR hard core. Investigate history independence. Treat H-RANK1 as a candidate/correspondence until its exact hypotheses and proof close. Correct the commuting-projector formula; do not multiply orthogonal rank-one projectors to obtain the fold projector."
+  },
+  "AD-27": {
+   "decision": "YES, bounded",
+   "binding_interpretation": "Preregister and evaluate SP-1…SP-9 under PR-TS-1 before inspecting target-selection results. This is approval of the panel and procedure, **not** approval that the principles are GENERIC. Each class must pass G1–G6 and anti-laundering independently."
+  }
+ },
+ "carried": "AD-1..AD-22 unchanged (docs/audit/AUTHOR_DECISIONS_S79.json); AD-22 anti-laundering binding",
+ "adoption_changes": "none: AD-23..AD-27 authorise work and classification only; AD-25 NOT YET keeps A1, X-TENSOR (schema and instantiation) and X25 PROVISIONAL / non-adopted"
+}

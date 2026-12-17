@@ -1,0 +1,69 @@
+{
+ "session": 80,
+ "compile_official": {
+  "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+  "start": "2026-12-17T17:06:23Z",
+  "exit": "0",
+  "elapsed_s": "22.1",
+  "jdk": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "note": "single official clean offline compile of the S80-RESULTS tree (eadc4160)",
+  "log": "docs/audit/evidence/session80/compile_official.log.txt"
+ },
+ "focused_maven": {
+  "command": "mvn -o -f groupimp/pom.xml surefire:test -Dtest=Session80CriticalDerivationTest,Session79CriticalDerivationTest,Session78CriticalDerivationTest,Session77CriticalDerivationTest,Session76CriticalDerivationTest,Session75CriticalDerivationTest,Session74CriticalDerivationTest,Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest",
+  "start": "2026-12-17T17:07:43Z",
+  "exit": "0",
+  "elapsed_s": "241.3",
+  "result": "[INFO] Tests run: 73, Failures: 0, Errors: 0, Skipped: 0",
+  "note": "single official focused invocation on the classes of the official clean compile (no edits in between); budget 12 min",
+  "log": "docs/audit/evidence/session80/focused_maven.log.txt"
+ },
+ "typed_graph_export": {
+  "command": "java -cp groupimp/target/classes:<deps> mathematics.topology.Session80StructGate docs/audit/TASK4661_PLUS_TYPED_GRAPH.json (cwd = repository root, classes of the official compile)",
+  "start": "2026-12-17T17:06:59Z",
+  "exit": "0",
+  "elapsed_s": "3.4",
+  "output": "wrote docs/audit/TASK4661_PLUS_TYPED_GRAPH.json nodes=1261 edges=2770 violations=0",
+  "sha256": "b668f971a532179defc872c79690b943b6674e3e12d1494c3de24859d3051fc2"
+ },
+ "independent_python": {
+  "tool": "tools/session80/check_independent80.py",
+  "result": "PASS 12/12 (3.5 s)"
+ },
+ "verifier": {
+  "command": "python3 tools/session80/verify_session80.py --bundle session80.bundle",
+  "result": "PASS 21/21"
+ },
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "catalogue": {
+  "operations": 4295,
+  "new_operations": [
+   "CCDRFinitePath.dstrat-orbits-80",
+   "CCDRFinitePath.family-schema-80",
+   "CCDRFinitePath.gate-antichain-80",
+   "CCDRFinitePath.mass-bilinear-80",
+   "CCDRFinitePath.native-sources-80",
+   "CCDRFinitePath.premise-classes-80",
+   "CCDRFinitePath.projector-collapse-80",
+   "CCDRFinitePath.selection-panel-80",
+   "CCDRFinitePath.sigma-sm-80",
+   "CCDRFinitePath.struct-gate-80",
+   "CCDRFinitePath.typed-graph-80"
+  ]
+ },
+ "n_gates": {
+  "author": [
+   0,
+   0,
+   54
+  ],
+  "all_extensions": [
+   0,
+   18,
+   36
+  ],
+  "same_as_v14": true
+ }
+}
