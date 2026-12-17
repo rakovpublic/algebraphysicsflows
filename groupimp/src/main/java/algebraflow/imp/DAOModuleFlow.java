@@ -2800,4 +2800,36 @@ public final class DAOModuleFlow {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.struct-gate-77");
     }
     // Session 77 typed flows END
+    // Session 78 typed flows BEGIN
+    public static IAlgebraFlow<RationalMatrix> lineConstancy78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.line-constancy-78");
+    }
+    public static IAlgebraFlow<RationalMatrix> lineStabiliser78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.line-stabiliser-78");
+    }
+    public static IAlgebraFlow<RationalMatrix> octonionUnit78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.octonion-unit-78");
+    }
+    public static IAlgebraFlow<RationalMatrix> maxisoFold78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.maxiso-fold-78");
+    }
+    public static IAlgebraFlow<RationalMatrix> whitneyTransport78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.whitney-transport-78");
+    }
+    public static IAlgebraFlow<RationalMatrix> selectorNormal78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.selector-normal-78");
+    }
+    public static IAlgebraFlow<RationalMatrix> fermionicMap78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fermionic-map-78");
+    }
+    public static IAlgebraFlow<RationalMatrix> familyRoutes78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.family-routes-78");
+    }
+    public static IAlgebraFlow<RationalMatrix> typedGraph78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.typed-graph-78");
+    }
+    public static IAlgebraFlow<RationalMatrix> structGate78(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.struct-gate-78");
+    }
+    // Session 78 typed flows END
 }

@@ -1,0 +1,766 @@
+{
+ "schema": "extension-register v13",
+ "session": 78,
+ "date": "2026-12-17",
+ "basis_head": "f4cdfe2273911aa6317d2e5d37b75730274c70df",
+ "author_decisions": "docs/audit/AUTHOR_DECISIONS_S78.json (sha256 67213cfcc573c294b8be6e9a8c5c694ab2b3190054d8ed0e396a058f4ca89f25)",
+ "preregistered_snapshot": "docs/audit/evidence/session78/preregistration/REGISTER_V13_ADOPTION.json",
+ "adoption_changes_vs_v12": [],
+ "added_vs_v12": [
+  "X22_CFG.P7 (NONE; AD-14)",
+  "X22_BG.P7 (NONE; AD-14)",
+  "X_MAXISO.P7 (NONE; AD-15)",
+  "X27_FOLD.P7 (NONE; AD-17)"
+ ],
+ "nativeness_verdicts": {
+  "X22_CFG.P7": "NO_GO_SCOPED as a doublet carrier: the tangent T_e C has no colour-singlet doublet (T4393)",
+  "X22_BG.P7": "NONE: native construction, transformation law and doublet support; statistics needs X20 (T4394-T4396)",
+  "X_MAXISO.P7": "NONE (AD-15): X-L implies one line per star at star level but selects a class (T4342)",
+  "X27_FOLD.P7": "NONE (AD-17): no fold datum implies A3 or is native (T4343)",
+  "A3.P7": "NONE: needed only across equal-label edges (T4336, T4351)",
+  "X17": "NONE: Whitney transport needs a complement choice (T4370)",
+  "X20.P7": "NONE: statistics separation of the normal field (T4396)",
+  "X16.P7": "NONE: no Session 78 family route (T4439)",
+  "X26.P7": "frozen (AD-13)"
+ },
+ "extensions": [
+  {
+   "id": "X1a",
+   "adoption": "PROVISIONAL",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 5,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X1b",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 3,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X2",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 7,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X3",
+   "adoption": "PROVISIONAL",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 5,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X4",
+   "adoption": "ADOPTED",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 4,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X5",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "one taste: route (b) gives taste multiplicity 2 (T3487/T3488) - not natively resolved",
+   "conditional_nodes_all_extensions": 18,
+   "struct78_nodes_conditional_on_it": [
+    "P1.STRUCT78.S3",
+    "P1.STRUCT78.S5",
+    "P1.STRUCT78.S6"
+   ]
+  },
+  {
+   "id": "X6",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 25,
+   "struct78_nodes_conditional_on_it": [
+    "P1.STRUCT78.S3",
+    "P1.STRUCT78.S5",
+    "P1.STRUCT78.S6",
+    "P1.STRUCT78.S8"
+   ]
+  },
+  {
+   "id": "X7a",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 58,
+   "struct78_nodes_conditional_on_it": [
+    "P1.STRUCT78.S1",
+    "P1.STRUCT78.S2",
+    "P1.STRUCT78.S3",
+    "P1.STRUCT78.S4",
+    "P1.STRUCT78.S5",
+    "P1.STRUCT78.S6"
+   ]
+  },
+  {
+   "id": "X7b",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "hypercharge sign: both signs admissible and exchanged by a native symmetry (PR-X7b, T3501)",
+   "conditional_nodes_all_extensions": 57,
+   "struct78_nodes_conditional_on_it": [
+    "P1.STRUCT78.S1",
+    "P1.STRUCT78.S2",
+    "P1.STRUCT78.S3",
+    "P1.STRUCT78.S4",
+    "P1.STRUCT78.S5",
+    "P1.STRUCT78.S6"
+   ]
+  },
+  {
+   "id": "X8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 3,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "H1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 12,
+   "struct78_nodes_conditional_on_it": [
+    "P1.STRUCT78.S7",
+    "P1.STRUCT78.S8"
+   ]
+  },
+  {
+   "id": "H2",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "Y1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "",
+   "session_added": 68,
+   "note": "",
+   "conditional_nodes_all_extensions": 8,
+   "struct78_nodes_conditional_on_it": [
+    "P1.STRUCT78.S8"
+   ]
+  },
+  {
+   "id": "X10.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "tripotent/frame selection on P7",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 47,
+   "struct78_nodes_conditional_on_it": [
+    "P7.STRUCT78.S1",
+    "P7.STRUCT78.S2",
+    "P7.STRUCT78.S3",
+    "P7.STRUCT78.S4",
+    "P7.STRUCT78.S5",
+    "P7.STRUCT78.S6",
+    "P7.STRUCT78.S7",
+    "P7.STRUCT78.S8",
+    "P7.STRUCT78.S9"
+   ]
+  },
+  {
+   "id": "X10.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "tripotent/frame selection on P8",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 45,
+   "struct78_nodes_conditional_on_it": [
+    "P8.STRUCT78.S3",
+    "P8.STRUCT78.S4",
+    "P8.STRUCT78.S5",
+    "P8.STRUCT78.S6",
+    "P8.STRUCT78.S7",
+    "P8.STRUCT78.S8",
+    "P8.STRUCT78.S9"
+   ]
+  },
+  {
+   "id": "X10.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "tripotent/frame selection on P9",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 45,
+   "struct78_nodes_conditional_on_it": [
+    "P9.STRUCT78.S3",
+    "P9.STRUCT78.S4",
+    "P9.STRUCT78.S5",
+    "P9.STRUCT78.S6",
+    "P9.STRUCT78.S7",
+    "P9.STRUCT78.S8",
+    "P9.STRUCT78.S9"
+   ]
+  },
+  {
+   "id": "X11",
+   "adoption": "NONE",
+   "resolution": "NATIVE_RESOLUTION",
+   "scope": "charge lattice / hypercharge normalisation (resolved natively: Z6, T3044; kept for audit)",
+   "session_added": 70,
+   "note": "charge lattice / hypercharge normalisation: resolution NATIVE_RESOLUTION (Z6, S70 T3044), kept for audit",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X12.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SpatialDimensionBridge on P7",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X12.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SpatialDimensionBridge on P8",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X12.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SpatialDimensionBridge on P9",
+   "session_added": 70,
+   "note": "",
+   "conditional_nodes_all_extensions": 2,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X13",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "H3(C) -> H3(O) embedding unit (P9)",
+   "session_added": 70,
+   "note": "H3(C)->H3(O) embedding unit (P9): G2 transitive on S^6 with stabiliser su(3) = colour; within-orbit ORBIT_INVARIANT, choice not selected",
+   "conditional_nodes_all_extensions": 8,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X14",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "U(5) -> SM orbit-type selection: mixed vector/line stabiliser type V(e1) & L(e2) (including the determinant-phase / volume-form condition)",
+   "session_added": 71,
+   "note": "orbit type of the second tripotent: induced single-field quartic gamma = 2/27 > 0 selects the rank-2 orbit e1+f (T3547) - native sign, adverse; adoption NONE",
+   "conditional_nodes_all_extensions": 91,
+   "struct78_nodes_conditional_on_it": [
+    "P7.STRUCT78.S1",
+    "P7.STRUCT78.S2",
+    "P7.STRUCT78.S3",
+    "P7.STRUCT78.S4",
+    "P7.STRUCT78.S5",
+    "P7.STRUCT78.S7",
+    "P7.STRUCT78.S8",
+    "P7.STRUCT78.S9",
+    "P8.STRUCT78.S3",
+    "P8.STRUCT78.S4",
+    "P8.STRUCT78.S5",
+    "P8.STRUCT78.S7",
+    "P8.STRUCT78.S8",
+    "P8.STRUCT78.S9",
+    "P9.STRUCT78.S3",
+    "P9.STRUCT78.S4",
+    "P9.STRUCT78.S5",
+    "P9.STRUCT78.S7",
+    "P9.STRUCT78.S8",
+    "P9.STRUCT78.S9"
+   ]
+  },
+  {
+   "id": "X15",
+   "adoption": "NONE",
+   "resolution": "NATIVE_RESOLUTION",
+   "scope": "Peirce-0 real structure (natively resolved up to the U(1)_k phase orbit: so(10)-compatible J0, J0^2 = +1; kept for audit)",
+   "session_added": 71,
+   "note": "Peirce-0 real structure: so(10)-compatible J0 unique up to phase, J0^2 = +1 -> one complex doublet; resolution NATIVE_RESOLUTION (orbit-invariant), adoption NONE",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X16.P1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P1",
+   "session_added": 71,
+   "note": "three-family mechanism on P1 (OPEN)",
+   "conditional_nodes_all_extensions": 7,
+   "struct78_nodes_conditional_on_it": [
+    "P1.STRUCT78.S6"
+   ]
+  },
+  {
+   "id": "X16.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P7",
+   "session_added": 71,
+   "note": "families: no native three-family source (T3753, T3764)",
+   "conditional_nodes_all_extensions": 9,
+   "struct78_nodes_conditional_on_it": [
+    "P7.STRUCT78.S6"
+   ]
+  },
+  {
+   "id": "X16.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P8",
+   "session_added": 71,
+   "note": "three-family mechanism on P8 (OPEN)",
+   "conditional_nodes_all_extensions": 9,
+   "struct78_nodes_conditional_on_it": [
+    "P8.STRUCT78.S6"
+   ]
+  },
+  {
+   "id": "X16.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "three-family mechanism on P9",
+   "session_added": 71,
+   "note": "three-family mechanism on P9 (OPEN; e7 route vector-like)",
+   "conditional_nodes_all_extensions": 9,
+   "struct78_nodes_conditional_on_it": [
+    "P9.STRUCT78.S6"
+   ]
+  },
+  {
+   "id": "X17",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "candidate: independent link variables (imposed connection); not native S10",
+   "session_added": 71,
+   "note": "independent link variables; Block B: edge transformations are functions of vertex data, projector transports lack a canonical g'' connection (K ambiguity 26 / 16), CFS holonomy in the commutant (T3662-T3669)",
+   "conditional_nodes_all_extensions": 25,
+   "struct78_nodes_conditional_on_it": [
+    "P1.STRUCT78.S10",
+    "P7.STRUCT78.S10",
+    "P8.STRUCT78.S10",
+    "P9.STRUCT78.S10"
+   ]
+  },
+  {
+   "id": "X18.P1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "sign data of the effective potential on P1 (sign c / I3 coefficient, sign beta, sign mu^2, sign of the triplet-mass operator) when the path action does not fix them",
+   "session_added": 72,
+   "note": "P1 vacuum: mu^2 < 0 natively inside the heat-kernel domain Lambda^2 > C_Y f0/(2 f2) ||D_F||^2, C_Y = 6 (T3497); outside undetermined",
+   "conditional_nodes_all_extensions": 2,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X18.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "sign data of the effective potential on P7 (sign c / I3 coefficient, sign beta, sign mu^2, sign of the triplet-mass operator) when the path action does not fix them",
+   "session_added": 72,
+   "note": "orientation: real doublet / real triplet tie at 4th and 6th order in the statistics-consistent action (T3719)",
+   "conditional_nodes_all_extensions": 10,
+   "struct78_nodes_conditional_on_it": [
+    "P7.STRUCT78.S9"
+   ]
+  },
+  {
+   "id": "X18.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "sign data of the effective potential on P8 (sign c / I3 coefficient, sign beta, sign mu^2, sign of the triplet-mass operator) when the path action does not fix them",
+   "session_added": 72,
+   "note": "orientation (as P7)",
+   "conditional_nodes_all_extensions": 10,
+   "struct78_nodes_conditional_on_it": [
+    "P8.STRUCT78.S9"
+   ]
+  },
+  {
+   "id": "X18.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "sign data of the effective potential on P9 (sign c / I3 coefficient, sign beta, sign mu^2, sign of the triplet-mass operator) when the path action does not fix them",
+   "session_added": 72,
+   "note": "orientation (as P7)",
+   "conditional_nodes_all_extensions": 10,
+   "struct78_nodes_conditional_on_it": [
+    "P9.STRUCT78.S9"
+   ]
+  },
+  {
+   "id": "X19",
+   "adoption": "NONE",
+   "resolution": "NATIVE_RESOLUTION",
+   "scope": "spin-lift / spin-structure class of the P1 face transport: not needed, H^1(M; Z2) = 0 and H^2(M; Z2) = 0 on the slab carrier (unique spin structure); kept for audit",
+   "session_added": 72,
+   "note": "slab spin lift: NATIVE_RESOLUTION (H^1 = H^2 = 0 with Z2 coefficients on S^3 x I, T3416); adoption NONE",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X20.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "bosonic W-valued selector carrier on P7 separate from the fermionic W-valued matter (statistics separation not derived natively)",
+   "session_added": 73,
+   "note": "bosonic W-valued selector carrier on P7 (CDT vertex 0-cochains definable; not separated natively from the fermionic W; T3516)",
+   "conditional_nodes_all_extensions": 6,
+   "struct78_nodes_conditional_on_it": [
+    "P7.STRUCT78.S1",
+    "P7.STRUCT78.S7"
+   ]
+  },
+  {
+   "id": "X21.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "Peirce relation of the second selector on P7: V1 (colinear, stabiliser g'') rather than V0 (orthogonal, u(4))",
+   "session_added": 73,
+   "note": "selector-pair relation on P7: UNDERDETERMINED (tau_A blind, tau_B mixed minimisers; T3520)",
+   "conditional_nodes_all_extensions": 4,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X20.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "bosonic W-valued selector carrier on P8 separate from the fermionic W-valued matter (statistics separation not derived natively)",
+   "session_added": 73,
+   "note": "bosonic W-valued selector carrier on P8 (causal-set element data; T3516)",
+   "conditional_nodes_all_extensions": 5,
+   "struct78_nodes_conditional_on_it": [
+    "P8.STRUCT78.S7"
+   ]
+  },
+  {
+   "id": "X21.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "Peirce relation of the second selector on P8: V1 (colinear, stabiliser g'') rather than V0 (orthogonal, u(4))",
+   "session_added": 73,
+   "note": "selector-pair relation on P8: natively ORTHOGONAL at sigma8 = +1 (T3522) - adopting colinear overrides a falsification",
+   "conditional_nodes_all_extensions": 4,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X20.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "bosonic W-valued selector carrier on P9 separate from the fermionic W-valued matter (statistics separation not derived natively)",
+   "session_added": 73,
+   "note": "bosonic W-valued selector carrier on P9 (CFS frame data; T3516)",
+   "conditional_nodes_all_extensions": 5,
+   "struct78_nodes_conditional_on_it": [
+    "P9.STRUCT78.S7"
+   ]
+  },
+  {
+   "id": "X21.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "Peirce relation of the second selector on P9: V1 (colinear, stabiliser g'') rather than V0 (orthogonal, u(4))",
+   "session_added": 73,
+   "note": "selector-pair relation on P9: natively ORTHOGONAL under L_B (T3524) - adopting colinear overrides a falsification",
+   "conditional_nodes_all_extensions": 4,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X22.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "vertex / element / frame labels on P7 restricted to native Jordan rank-one elements (pure spinors)",
+   "session_added": 74,
+   "note": "labels restricted to native rank-one elements (pure spinors) on P7 (T3687): needed for PR-P7-LIN",
+   "conditional_nodes_all_extensions": 4,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X23a.P7",
+   "adoption": "AUTHOR_DEFINITION",
+   "resolution": "-",
+   "scope": "affine Whitney interpolation of the labels along links on P7 (geodesic / substitute interpolations are different principles)",
+   "session_added": 74,
+   "note": "affine Whitney interpolation of P7 vertex labels (T3688); geodesic interpolation admits every relation, so this is a choice",
+   "conditional_nodes_all_extensions": 4,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X23b.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "admissibility: the interpolated field stays in the pure-spinor cone on every link on P7",
+   "session_added": 74,
+   "note": "cone admissibility of the interpolated field on P7 (T3688)",
+   "conditional_nodes_all_extensions": 4,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X22.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "vertex / element / frame labels on P8 restricted to native Jordan rank-one elements (pure spinors)",
+   "session_added": 74,
+   "note": "rank-one labels on P8 causal-set elements",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X23a.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "affine Whitney interpolation of the labels along links on P8 (geodesic / substitute interpolations are different principles)",
+   "session_added": 74,
+   "note": "label interpolation on P8: no native construction (T3697)",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X23b.P8",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "admissibility: the interpolated field stays in the pure-spinor cone on every link on P8",
+   "session_added": 74,
+   "note": "cone admissibility on P8",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X22.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "vertex / element / frame labels on P9 restricted to native Jordan rank-one elements (pure spinors)",
+   "session_added": 74,
+   "note": "rank-one frames on P9",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X23a.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "affine Whitney interpolation of the labels along links on P9 (geodesic / substitute interpolations are different principles)",
+   "session_added": 74,
+   "note": "label interpolation on P9 (kernel minimisers mixed, T3696)",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X23b.P9",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "admissibility: the interpolated field stays in the pure-spinor cone on every link on P9",
+   "session_added": 74,
+   "note": "cone admissibility on P9",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X24.P1",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "scalar extension Q(i) -> K = Q(i, sqrt 3) for the P1 -> EJP bridge (not part of the P1 code's own field)",
+   "session_added": 74,
+   "note": "scalar extension Q(i) -> Q(i, sqrt 3) for the P1 bridge: norm equation solvable over K, Higgs content mismatch field-invariant (T3771-T3773)",
+   "conditional_nodes_all_extensions": 1,
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X25",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SCENARIO",
+   "session_added": 75,
+   "note": "Session 75 T3818, T3881",
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X10-SEL",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SCENARIO",
+   "session_added": 75,
+   "note": "Session 75 T3819",
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X26.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "SCENARIO",
+   "session_added": 76,
+   "note": "Session 76 T3987, T4012",
+   "coefficients": {
+    "a (Dirichlet / kinetic)": {
+     "status": "NONZERO_FIXED_SIGN",
+     "region": "a > 0 (kinetic positivity, cotangent weights positive iff alpha > 1/2; CONDITIONAL_ON[X3])",
+     "task": "T3998"
+    },
+    "m (vertex mass)": {
+     "status": "NONZERO_SIGN_OPEN",
+     "region": "zero field is the minimum iff m >= 0",
+     "task": "T4000"
+    },
+    "g1 (h^2)": {
+     "status": "NONZERO_SIGN_OPEN",
+     "region": "g1 >= 0 (boundedness)",
+     "task": "T3999"
+    },
+    "gamma (|q|^2)": {
+     "status": "NONZERO_SIGN_OPEN",
+     "region": "g1 + 8 gamma >= 0 (rho_max = 8, necessary and sufficient)",
+     "task": "T3999"
+    },
+    "eps (edge |q(x_i, x_j)|^2)": {
+     "status": "NONZERO_SIGN_OPEN",
+     "region": "sufficient g1 + 8 gamma^- + 4 d_max eps^- >= 0",
+     "task": "T3999"
+    },
+    "kappa (portal, coefficient of -(P1 - P2)^2)": {
+     "status": "UNCONSTRAINED",
+     "region": "-",
+     "task": "T4003; link version kappa_8b = 0 (T4031)"
+    },
+    "mu^2": {
+     "status": "UNCONSTRAINED",
+     "region": "-",
+     "task": "T4004"
+    },
+    "phi-sector quartics (2, X25-conditional)": {
+     "status": "UNCONSTRAINED",
+     "region": "-",
+     "task": "T4003"
+    }
+   },
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "A1.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "A1: cone-valued Whitney field (X23a-extended selector takes values in the cone of minimal tripotents); A1 <=> X23b (edge cone-valued) <=> X22 + B-admissibility is a theorem (T4166), not an adoption (AD-12)",
+   "session_added": 77,
+   "note": "Session 77 T4166, T4178",
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "A3.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "A3: one projective line per vertex star; hard-core analysis (T4171) finds admissible stars with 0, 1, 2, >= 3 lines: A3 has no native source (outcome ii)",
+   "session_added": 77,
+   "note": "Session 77 T4171, T4184",
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "S11_ALG",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "AD-11 structural S11 criterion marker (native bosonic carrier + native g''-equivariant doublet/triplet separation, companions inventoried, no mass ordering); operative definition of the STRUCT77 S11 row (P7.L4.AD11_S11_STRUCTURAL)",
+   "session_added": 77,
+   "note": "Session 77 T4221, T4226",
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "S11_DYN",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "deferred dynamical S11 (scenario A: protected light doublet, mass ordering); separate dependency, never a Session 77 gate",
+   "session_added": 77,
+   "note": "Session 77 T4226",
+   "struct78_nodes_conditional_on_it": []
+  },
+  {
+   "id": "X22_CFG.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "X22-CFG: the selector configuration fluctuation (tangent T_e C) as bosonic carrier; T_e C = k_C e1 has no colour-singlet doublet (T4393): NO_GO_SCOPED as a doublet carrier (AD-14: evaluated, not adopted)",
+   "session_added": 78,
+   "note": "Session 78 T4394, T4400"
+  },
+  {
+   "id": "X22_BG.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "X22-BG: bosonic normal-fluctuation field valued in N_e = W / T_e C (L-like doublet + d^c-like triplet; H_d-like under q); conditions configuration, map, transformation, support native, statistics needs X20 (AD-14: evaluated, not adopted)",
+   "session_added": 78,
+   "note": "Session 78 T4394, T4400"
+  },
+  {
+   "id": "X_MAXISO.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "X-MAXISO: maximal non-constant isotropy selects the configuration; X-P maximum 14 attained by 3 single-neighbour sets, X-L maximum 13 by the 13 one-line sets: not unique, not native (AD-15: NOT adopted)",
+   "session_added": 78,
+   "note": "Session 78 T4341, T4342, T4345"
+  },
+  {
+   "id": "X27_FOLD.P7",
+   "adoption": "NONE",
+   "resolution": "-",
+   "scope": "X27.FOLD: a fold / orientation datum (F-S9, F-S2, F-S6) supplying point or line; F-S2 supplies a point only given the line, F-S6 the line only; none implies A3, none native (AD-17: candidate / correspondence, adoption NONE)",
+   "session_added": 78,
+   "note": "Session 78 T4343, T4420, T4458"
+  }
+ ]
+}

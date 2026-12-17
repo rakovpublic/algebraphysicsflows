@@ -1,0 +1,967 @@
+{
+ "session": 78,
+ "generator": "typed graph v13 closure",
+ "nodes": {
+  "X.X22_CFG.P7": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "INPUT",
+   "source": "Session 78 T4394, T4400"
+  },
+  "X.X22_BG.P7": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "INPUT",
+   "source": "Session 78 T4394, T4400"
+  },
+  "X.X_MAXISO.P7": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "INPUT",
+   "source": "Session 78 T4341, T4342, T4345"
+  },
+  "X.X27_FOLD.P7": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "INPUT",
+   "source": "Session 78 T4343, T4420, T4458"
+  },
+  "SHARED.line_constancy78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4336, T4337, T4349, T4350"
+  },
+  "SHARED.stab_conventions78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4331, T4332, T4338, T4340"
+  },
+  "SHARED.octonion_unit78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4339, T4346, T4352"
+  },
+  "SHARED.maxiso78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 78 T4341, T4342"
+  },
+  "SHARED.fold78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 78 T4343, T4344"
+  },
+  "P7.L4.maxiso_chain78": {
+   "all_of": [
+    "SHARED.maxiso78",
+    "X.X_MAXISO.P7",
+    "P7.L4.a1_77",
+    "X.X23a.P7"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4345"
+  },
+  "P7.L4.fold_chain78": {
+   "all_of": [
+    "SHARED.fold78",
+    "X.X27_FOLD.P7",
+    "P7.L4.a1_77",
+    "X.X23a.P7",
+    "X.A3.P7"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4343, T4345"
+  },
+  "P7.L4.x14_content78": {
+   "all_of": [
+    "P7.L4.a1_77",
+    "X.X23a.P7",
+    "SHARED.line_constancy78",
+    "X.A3.P7",
+    "P7.L4.vertex_star75",
+    "SHARED.isotropy77"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4336, T4350"
+  },
+  "P7.L4.selection_chain78": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P7.L4.selection_chain77"
+    ],
+    [
+     "P7.L4.x14_content78"
+    ],
+    [
+     "P7.L4.maxiso_chain78"
+    ],
+    [
+     "P7.L4.fold_chain78"
+    ]
+   ],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4350"
+  },
+  "SHARED.whitney78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4366, T4367, T4368, T4375"
+  },
+  "SHARED.holonomy78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 78 T4369, T4370, T4371"
+  },
+  "P7.L1.whitney78": {
+   "all_of": [
+    "SHARED.whitney78",
+    "X.X17"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4372"
+  },
+  "P7.L1.s10_78": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P7.L1.s10_77"
+    ],
+    [
+     "P7.L1.whitney78"
+    ]
+   ],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4372"
+  },
+  "SHARED.normal78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4391-T4399"
+  },
+  "SHARED.cfg_nogo78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 78 T4393, T4394"
+  },
+  "P7.L4.s11_bg78": {
+   "all_of": [
+    "SHARED.normal78",
+    "X.X22_BG.P7",
+    "X.X20.P7"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4400"
+  },
+  "P7.L4.s11_78": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P7.L4.AD11_S11_STRUCTURAL"
+    ],
+    [
+     "P7.L4.s11_bg78"
+    ]
+   ],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4400"
+  },
+  "SHARED.kd_map78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 78 T4416-T4419"
+  },
+  "SHARED.family78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "NO_GO_SCOPED",
+   "source": "Session 78 T4436-T4441"
+  },
+  "P7.L5.families78": {
+   "all_of": [],
+   "any_of": [
+    [
+     "P7.L5.families77"
+    ],
+    [
+     "SHARED.family78"
+    ]
+   ],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4439"
+  },
+  "SHARED.d1_1f78": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4461, T4466"
+  },
+  "COIN.CORR78.cdt_fold": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4458"
+  },
+  "COIN.CORR78.kd_taste": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4458"
+  },
+  "COIN.CORR78.fock": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4458"
+  },
+  "COIN.CORR78.octonion": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4458"
+  },
+  "COIN.CORR78.higgs": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4458"
+  },
+  "COIN.CORR78.crystal": {
+   "all_of": [],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4458"
+  },
+  "P1.STRUCT78.S1": {
+   "all_of": [
+    "P1.L2.colour",
+    "P1.L2.weak",
+    "P1.L3.hypercharge_ray"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S2": {
+   "all_of": [
+    "P1.L2.gauge_group_global"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S3": {
+   "all_of": [
+    "P1.L3.chiral_rep"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S4": {
+   "all_of": [
+    "P1.L3.hypercharge_ray"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S5": {
+   "all_of": [
+    "P1.L3.anomaly_free"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S6": {
+   "all_of": [
+    "P1.L5.families72",
+    "P1.L3.chiral_rep"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S7": {
+   "all_of": [
+    "P1.L4.one_higgs_doublet_selected"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S8": {
+   "all_of": [
+    "P1.L6.yukawa"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S9": {
+   "all_of": [
+    "P1.L4.ewsb",
+    "P1.L4.vacuum73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S10": {
+   "all_of": [
+    "P1.L3.local_gauge72"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.S11": {
+   "all_of": [
+    "P1.L4.exotics71"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P1.STRUCT78.GATE": {
+   "all_of": [
+    "P1.STRUCT78.S1",
+    "P1.STRUCT78.S2",
+    "P1.STRUCT78.S3",
+    "P1.STRUCT78.S4",
+    "P1.STRUCT78.S5",
+    "P1.STRUCT78.S6",
+    "P1.STRUCT78.S7",
+    "P1.STRUCT78.S8",
+    "P1.STRUCT78.S9",
+    "P1.STRUCT78.S10",
+    "P1.STRUCT78.S11"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S1": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain78",
+    "SHARED.roots71",
+    "P7.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S2": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain78",
+    "SHARED.z6_native",
+    "SHARED.global_form",
+    "SHARED.group_stab76"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S3": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain78",
+    "SHARED.chirality",
+    "SHARED.one_family77"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S4": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain78",
+    "SHARED.z6_native",
+    "SHARED.charges71",
+    "SHARED.one_family77"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S5": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain78",
+    "SHARED.anomaly_free",
+    "SHARED.one_family77"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S6": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L5.families78"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S7": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain78",
+    "SHARED.peirce0_higgs",
+    "SHARED.real_structure72",
+    "SHARED.colour_singlet71",
+    "P7.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S8": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain78",
+    "SHARED.yukawa_inventory71",
+    "SHARED.bl71",
+    "SHARED.yukawa_cg76"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S9": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "P7.L4.selection_chain78",
+    "SHARED.higgs_orbit71",
+    "P7.L4.vacuum72",
+    "P7.L4.orientation76"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S10": {
+   "all_of": [
+    "P7.L1.s10_78"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.S11": {
+   "all_of": [
+    "MAP.SHARED->P7",
+    "SHARED.exotics71",
+    "SHARED.goldstone71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71",
+    "P7.L4.s11_78"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P7.STRUCT78.GATE": {
+   "all_of": [
+    "P7.STRUCT78.S1",
+    "P7.STRUCT78.S2",
+    "P7.STRUCT78.S3",
+    "P7.STRUCT78.S4",
+    "P7.STRUCT78.S5",
+    "P7.STRUCT78.S6",
+    "P7.STRUCT78.S7",
+    "P7.STRUCT78.S8",
+    "P7.STRUCT78.S9",
+    "P7.STRUCT78.S10",
+    "P7.STRUCT78.S11"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S1": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.roots71",
+    "P8.L4.line_selection74",
+    "P8.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S2": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.global_form",
+    "P8.L4.line_selection74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S3": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S4": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.charges71"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S5": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S6": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "P8.L5.families74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S7": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.peirce0_higgs",
+    "SHARED.real_structure72",
+    "SHARED.colour_singlet71",
+    "P8.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S8": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.bl71"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S9": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.selection_chain71",
+    "SHARED.higgs_orbit71",
+    "P8.L4.vacuum72",
+    "P8.L4.orientation74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S10": {
+   "all_of": [
+    "P8.L1.local_gauge72"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.S11": {
+   "all_of": [
+    "MAP.SHARED->P8",
+    "SHARED.exotics71",
+    "SHARED.goldstone71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71",
+    "P8.L4.triplet_fate74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P8.STRUCT78.GATE": {
+   "all_of": [
+    "P8.STRUCT78.S1",
+    "P8.STRUCT78.S2",
+    "P8.STRUCT78.S3",
+    "P8.STRUCT78.S4",
+    "P8.STRUCT78.S5",
+    "P8.STRUCT78.S6",
+    "P8.STRUCT78.S7",
+    "P8.STRUCT78.S8",
+    "P8.STRUCT78.S9",
+    "P8.STRUCT78.S10",
+    "P8.STRUCT78.S11"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S1": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.roots71",
+    "P9.L4.line_selection74",
+    "P9.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S2": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.global_form",
+    "P9.L4.line_selection74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S3": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.chirality"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S4": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.z6_native",
+    "SHARED.charges71"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S5": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.anomaly_free"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S6": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "P9.L5.families74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S7": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.peirce0_higgs",
+    "SHARED.real_structure72",
+    "SHARED.colour_singlet71",
+    "P9.L1.selector_carrier73"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S8": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.yukawa_inventory71",
+    "SHARED.bl71"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S9": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.selection_chain71",
+    "SHARED.higgs_orbit71",
+    "P9.L4.vacuum72",
+    "P9.L4.orientation74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S10": {
+   "all_of": [
+    "P9.L1.local_gauge72"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.S11": {
+   "all_of": [
+    "MAP.SHARED->P9",
+    "SHARED.exotics71",
+    "SHARED.goldstone71",
+    "SHARED.families_e7_72",
+    "SHARED.proton_protection71",
+    "P9.L4.triplet_fate74"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  },
+  "P9.STRUCT78.GATE": {
+   "all_of": [
+    "P9.STRUCT78.S1",
+    "P9.STRUCT78.S2",
+    "P9.STRUCT78.S3",
+    "P9.STRUCT78.S4",
+    "P9.STRUCT78.S5",
+    "P9.STRUCT78.S6",
+    "P9.STRUCT78.S7",
+    "P9.STRUCT78.S8",
+    "P9.STRUCT78.S9",
+    "P9.STRUCT78.S10",
+    "P9.STRUCT78.S11"
+   ],
+   "any_of": [],
+   "own_claim": "PROVED",
+   "source": "Session 78 T4471"
+  }
+ },
+ "struct78": {
+  "P1": {
+   "S1": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]"
+   },
+   "S2": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]"
+   },
+   "S3": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X5:SCENARIO, X6:SCENARIO, X7a:SCENARIO, X7b:SCENARIO]"
+   },
+   "S4": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X7a:SCENARIO, X7b:SCENARIO]"
+   },
+   "S5": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X5:SCENARIO, X6:SCENARIO, X7a:SCENARIO, X7b:SCENARIO]"
+   },
+   "S6": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X16.P1:SCENARIO, X5:SCENARIO, X6:SCENARIO, X7a:SCENARIO, X7b:SCENARIO]"
+   },
+   "S7": {
+    "author": "NO_GO[NO_GO_SCOPED]",
+    "all_extensions": "CONDITIONAL_ON[H1:SCENARIO]"
+   },
+   "S8": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[H1:SCENARIO, X6:SCENARIO, Y1:SCENARIO]"
+   },
+   "S9": {
+    "author": "OPEN",
+    "all_extensions": "OPEN"
+   },
+   "S10": {
+    "author": "NO_GO[NO_GO_SCOPED]",
+    "all_extensions": "CONDITIONAL_ON[X17:SCENARIO]"
+   },
+   "S11": {
+    "author": "OPEN",
+    "all_extensions": "OPEN"
+   }
+  },
+  "P7": {
+   "S1": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO, X20.P7:SCENARIO]"
+   },
+   "S2": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO]"
+   },
+   "S3": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO]"
+   },
+   "S4": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO]"
+   },
+   "S5": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO]"
+   },
+   "S6": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P7:SCENARIO, X16.P7:SCENARIO]"
+   },
+   "S7": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO, X20.P7:SCENARIO]"
+   },
+   "S8": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO]"
+   },
+   "S9": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P7:SCENARIO, X14:SCENARIO, X18.P7:SCENARIO]"
+   },
+   "S10": {
+    "author": "NO_GO[NO_GO_SCOPED]",
+    "all_extensions": "CONDITIONAL_ON[X17:SCENARIO]"
+   },
+   "S11": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "NO_GO[NO_GO_SCOPED]"
+   }
+  },
+  "P8": {
+   "S1": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "NO_GO[NO_GO_SCOPED]"
+   },
+   "S2": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "NO_GO[NO_GO_SCOPED]"
+   },
+   "S3": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO]"
+   },
+   "S4": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO]"
+   },
+   "S5": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO]"
+   },
+   "S6": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P8:SCENARIO, X16.P8:SCENARIO]"
+   },
+   "S7": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO, X20.P8:SCENARIO]"
+   },
+   "S8": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO]"
+   },
+   "S9": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P8:SCENARIO, X14:SCENARIO, X18.P8:SCENARIO]"
+   },
+   "S10": {
+    "author": "NO_GO[NO_GO_SCOPED]",
+    "all_extensions": "CONDITIONAL_ON[X17:SCENARIO]"
+   },
+   "S11": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "NO_GO[NO_GO_SCOPED]"
+   }
+  },
+  "P9": {
+   "S1": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "NO_GO[UNDERDETERMINED]"
+   },
+   "S2": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "NO_GO[UNDERDETERMINED]"
+   },
+   "S3": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO]"
+   },
+   "S4": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO]"
+   },
+   "S5": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO]"
+   },
+   "S6": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P9:SCENARIO, X16.P9:SCENARIO]"
+   },
+   "S7": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO, X20.P9:SCENARIO]"
+   },
+   "S8": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO]"
+   },
+   "S9": {
+    "author": "NO_GO[UNDERDETERMINED]",
+    "all_extensions": "CONDITIONAL_ON[X10.P9:SCENARIO, X14:SCENARIO, X18.P9:SCENARIO]"
+   },
+   "S10": {
+    "author": "NO_GO[NO_GO_SCOPED]",
+    "all_extensions": "CONDITIONAL_ON[X17:SCENARIO]"
+   },
+   "S11": {
+    "author": "NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+    "all_extensions": "NO_GO[NO_GO_SCOPED]"
+   }
+  }
+ }
+}

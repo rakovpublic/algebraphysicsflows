@@ -1,0 +1,115 @@
+{
+ "session": 78,
+ "evidence": [
+  {
+   "path": "docs/audit/evidence/session78/compile_official.log.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "docs/audit/evidence/session78/compile_official.meta",
+   "sha256": "a9e4e2a0cbbc550ca1feb20cea9db35ea1e4561754093a19fdbe15da23ca2983",
+   "bytes": 387
+  },
+  {
+   "path": "docs/audit/evidence/session78/focused_maven.log.txt",
+   "sha256": "14082705685d63cac42f4faffe181189753b1a3dae88aa2522078ca4998f0368",
+   "bytes": 2926
+  },
+  {
+   "path": "docs/audit/evidence/session78/focused_maven.meta",
+   "sha256": "ccd7d26e31123c03a91852cd592f06f34f7e765693aad037e19b5960cd6fc9df",
+   "bytes": 1098
+  },
+  {
+   "path": "docs/audit/evidence/session78/typed_graph_export.meta",
+   "sha256": "c2b087d70aadf655453f329a013d7d8235a29fb56bb1809023cb2006cf3f73a8",
+   "bytes": 291
+  },
+  {
+   "path": "docs/audit/evidence/session78/line_constancy_44.log.txt",
+   "sha256": "517d7c2ee51c08c030a1aa854cdcd2db005391b8d0a3a10c0c07b54369dceb3f",
+   "bytes": 122
+  },
+  {
+   "path": "docs/audit/evidence/session78/line_constancy_44.meta",
+   "sha256": "cb0622e541d7870f53e756bc75d9cd218540e2ff29068b97ca3cd691e0cd0e18",
+   "bytes": 666
+  },
+  {
+   "path": "docs/audit/evidence/session78/check_independent78.json",
+   "sha256": "3bba2868328c0041da41b6018577b5934cba5a8280d43a022423712ade10b5ce",
+   "bytes": 6790
+  }
+ ],
+ "preregistration_files": [
+  {
+   "path": "docs/audit/evidence/session78/preregistration/PR-FAM-78.md",
+   "sha256": "0949fe3d986bef7db465ac7df362908b3209f8a3aec473c097930d035a76a6a7",
+   "bytes": 3015
+  },
+  {
+   "path": "docs/audit/evidence/session78/preregistration/PR-FOLD-1.md",
+   "sha256": "c86c78b928ff7a994ee0fec60867bbc582175b435052d3db8dd0381ffaff2cca",
+   "bytes": 2665
+  },
+  {
+   "path": "docs/audit/evidence/session78/preregistration/PR-KD-1.md",
+   "sha256": "ce7c1758907aba7b3e5f3c2b3ebf14a338fdd84e876fc4352951788b4fb4f18c",
+   "bytes": 2756
+  },
+  {
+   "path": "docs/audit/evidence/session78/preregistration/PR-LINE-2.md",
+   "sha256": "603cecfe966fd16fdab28c4aba65d3d4b48a02373029c2ddd3e0a305880e1279",
+   "bytes": 3325
+  },
+  {
+   "path": "docs/audit/evidence/session78/preregistration/PR-MAXISO-1.md",
+   "sha256": "996fd83f9e1a3b8a96bb95486752ca0112699a4008b7a1fd59aaf46570e5481e",
+   "bytes": 3146
+  },
+  {
+   "path": "docs/audit/evidence/session78/preregistration/PR-NM-1.md",
+   "sha256": "3f017030fca331f4e7a49b1643dfbacc39f669f8082f7c60a47a970d04178e6c",
+   "bytes": 3287
+  },
+  {
+   "path": "docs/audit/evidence/session78/preregistration/PR-OCT-1.md",
+   "sha256": "974e281fd305a42bfe37f70e5f4e94c4f2e0ee7c611b42b159930d02ce59a41f",
+   "bytes": 3455
+  },
+  {
+   "path": "docs/audit/evidence/session78/preregistration/PR-WPT-1.md",
+   "sha256": "6468208b05a6ab6570445412e55a6ff256b393c549603f1f3456decb733932d5",
+   "bytes": 3617
+  },
+  {
+   "path": "docs/audit/evidence/session78/preregistration/REGISTER_V13_ADOPTION.json",
+   "sha256": "4161c212adb6f6c62abcfed00d75316c33491a83d8fdd935acd3415d4da0d2a1",
+   "bytes": 2421
+  }
+ ],
+ "preregistration_ledger": {
+  "path": "docs/audit/TASK4321_PLUS_PREREGISTRATION_LEDGER.json",
+  "sha256": "8cc70bc8433015fce8a6400768061fbc48a093d00fb1f745923a858ae30ed9e7",
+  "bytes": 9186
+ },
+ "timing": {
+  "source": "development runs of the registered operations through DAOModuleFlow typed flows (one JVM, JDK 17, -Xmx3g), before the official runs; official Maven timing in focused_maven.meta",
+  "line-constancy-78 mode 0 ([3,3], [4,3], reduction certificate)": 3.6,
+  "line-constancy-78 mode 1 (admissibility, refinement)": 2.1,
+  "line-constancy-78 mode 2 ([4,4] evidence; official evidence run)": "384",
+  "line-stabiliser-78 modes 0-3": 0.7,
+  "octonion-unit-78 modes 0-3": 6.1,
+  "maxiso-fold-78 modes 0-2": 4.2,
+  "whitney-transport-78 modes 0-3": 9.6,
+  "selector-normal-78 modes 0-2": 0.25,
+  "fermionic-map-78 modes 0-1": 0.46,
+  "family-routes-78": 0.03,
+  "Session78CriticalDerivationTest (official focused run)": 27.52
+ },
+ "comparator_isolation": "verify_session78 comparator check (grep + mutation)",
+ "independent_python": "docs/audit/evidence/session78/check_independent78.json",
+ "development_runs_disclosed": "check_independent78.py was exercised during development with its output redirected to /tmp (CHECK78_OUT); only the single official run is committed",
+ "verifier": "docs/audit/evidence/session78/verify_session78.json (written by the single verifier run)"
+}

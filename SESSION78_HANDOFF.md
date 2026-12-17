@@ -1,0 +1,14 @@
+# Session 78 handoff
+
+**Session 78 CURRENT (T4321–T4490) — input `f4cdfe22` + Session 77 tip `cd82deed`, structural mode (2026-12-17), close-out of S74–S78:** **SM NOT_DERIVED; STRUCT BLOCKED on all nine paths (author and all-extensions); 0/54 N-gates; no three-family claim; D1 not reached; D1-1F CONDITIONAL (classification only).** Block B: line-constancy theorem (0 violations on [3,3], [4,3], [4,4]) — A3 needed only across equal-label edges; reduction to line components + point fields; left-right reading su3 + su2_L + su2_R + u(1); Y = −T3R + (B−L)/2; X-L ⇒ A3 at star level (X-MAXISO not adopted); no fold implies A3. Block C: Whitney transport native along pencils, path dependent, Abelian holonomy; S10 CONDITIONAL_ON[X17-min]. Block D: tangent = 10 + 1 (no doublet, X22-CFG NO_GO_SCOPED); normal = L-like doublet + d^c-like triplet; S11-ALG CONDITIONAL_ON[X22-BG, X20]. Block E: no native fermionic MAP; candidate (b) falsified as Lorentz. Block F: no family route. +10 operations (4260 -> 4270).
+
+**Verification:** compile clean offline, exit 0, 21.8 s; focused Maven PASS 55/55, exit 0, 254.6 s; [4,4] evidence exit 0, 384 s; independent Python 24/24; verify_session78 PASS 14/14. Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+- Next task pointer: **T4491**. Next: T4491 — author decisions Q-78.P1 (X22-BG + X20), Q-78.P2 (fermionic MAP (a)) and Q-77.2 (A3 across equal-label edges); a native group-level K (pi0); dynamics only after an author decision lifting AD-13.
+- Commits: S78-PREREG `6ee648fc` (prompt, AUTHOR_DECISIONS_S78.json, STRUCTURAL_MODE_S78.md, 8 principle files, register v13 snapshot, packet v11, ledger; merge of live `f4cdfe22` with the Session 77 tip `cd82deed` as second parent; no code); result commit S78-RESULTS and the verifier record on top.
+- Primary delivery: `session78.bundle` = `f4cdfe22..session78` plus refs `session77` (cd82deed), `session76-results` (202e9853), `session75-results` (4a80296a), `session74-results` (92de968e). Import: `git fetch session78.bundle session78:session78 && git checkout ccdr-derivation-audit && git merge --ff-only session78 && git push origin ccdr-derivation-audit`.
+- Fallback: source ZIP (git archive of the final tree, no .git, no pax_global_header) + patch text; after upload run `python3 tools/session78/upload_manifest.py check docs/audit/UPLOAD_MANIFEST.json .` (see `docs/audit/UPLOAD_CHECKLIST.md`).
+- Adoption states: unchanged. New EXT nodes X22_CFG.P7, X22_BG.P7, X_MAXISO.P7, X27_FOLD.P7 with adoption NONE; X26.P7 frozen (AD-13).
+- Decision questions Q-78.P1, Q-78.P2 (and carried Q-77.2): `docs/audit/TASK4321_PLUS_AUTHOR_DECISION_PACKET_CONSEQUENCES.md`.
+- Verifier: `python3 tools/session78/verify_session78.py --bundle session78.bundle`.
+- Upload hygiene: `cp tools/hooks/pre-commit .git/hooks/ && chmod +x .git/hooks/pre-commit`; never re-add `pax_global_header`.

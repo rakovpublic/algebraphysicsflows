@@ -1,0 +1,72 @@
+{
+ "session": 78,
+ "blocked": [
+  {
+   "task": "T4379",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P8 / P9 S10: Whitney transport needs a simplicial interpolant of pure labels; P9 (CFS) and P8 (causal sets) have none on their own data, so the construction is undefined there; STRUCT S10 on P8 / P9 keeps its Session 77 status. Needed: an interpolation structure on the path's own data.",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4405",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P8 / P9 rows S7 / S11-ALG: the normal carrier is defined at a selected pure background e1; P8 and P9 have no selected background on their own data (no interpolation, T4186; no native unit, T4295), so N_e is undefined there; the SHARED projector algebra applies via MAP.SHARED only. Needed: a background selection on the path's own data.",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4420",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "Oriented-fold chirality on P1: the Spin(2m+1) -> Spin(2m) lemma (T4352) needs an oriented normal; CDT time orientation / foliation would supply it only through a proved MAP.CDT_dynamics -> P7 internal, which does not exist (T4170). Blocked; X27.FOLD remains a candidate / correspondence (COIN.CORR78.cdt_fold). Kappa / time reversal recorded only as frozen history.",
+   "next_dependency": "MAP.CDT_dynamics->P7"
+  },
+  {
+   "task": "T4425",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P1 MAP content for the fermionic carrier: the KD module lives on the CDT complex, but no proved MAP.CDT_dynamics -> P7 internal identifies its taste / spin data with internal directions; P1 contributes only through that missing map.",
+   "next_dependency": "MAP.CDT_dynamics->P7"
+  },
+  {
+   "task": "T4437",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "Crystallographic route: no native repository object carries inequivalent high-symmetry directions linked to W (no point-group representation of a CDT spatial complex is registered). Control computation: hexagonal M-star (3 points) = A1 + E (commutant 2, one orbit), K-star and square X-star (2 points) = A1 + one 1-dim irrep; no continuum SO(2) acts on a star. Needed: a native point-group object with a MAP to the internal space.",
+   "next_dependency": "native point-group object + MAP"
+  },
+  {
+   "task": "T4440",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "pi0 of Stab_K(p) (third deferral, closed with an exact blocker): Lie-algebra data native (Stab_k(p) = 13 = derived 11 + centre 2; central kernel Z6 on W + A0, Session 77); the group-level component group needs the global form K = (Spin(10) x U(1)) / kernel and the stabiliser of p inside it, which the repository does not construct (only Lie algebras and their representations). The standard identification Stab_Spin(10)(pure spinor) = SU(5) would give pi0 = 1 but is external, not native.",
+   "next_dependency": "native group-level construction of K"
+  },
+  {
+   "task": "T4459",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "D1 (structural SM with three families) not reached: S6 has no route (X16.P7 target-shaped) and the author-state STRUCT gate is BLOCKED on all paths.",
+   "next_dependency": "X16.P7"
+  },
+  {
+   "task": "T4464",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P8 row: no interpolation and no selected background on causal-set data (T4186): the Session 78 reductions and the normal carrier are undefined on P8 own data.",
+   "next_dependency": "P8 interpolation structure"
+  },
+  {
+   "task": "T4466",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P9 row: the octonionic-unit form of the line needs a unit datum outside l (T4339 (ii)-(iii)); P9 has no native unit (T4295), so the line is not defined from P9 own data.",
+   "next_dependency": "native octonionic unit"
+  },
+  {
+   "task": "T4468",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P1 MAP content: P1 enters only through MAP.CDT_dynamics -> P7 internal, which is not proved (T4170, T4420, T4425); CDT orientation / foliation are correspondences only.",
+   "next_dependency": "MAP.CDT_dynamics->P7"
+  },
+  {
+   "task": "T4339 (ii)-(iii)",
+   "verdict": "PARTIALLY_PROVEN sub-item",
+   "reason": "octonionic-unit form of the line needs an Albert unit datum outside l (Stab(l) has no fixed vector on A0)",
+   "next_dependency": "native unit or author definition"
+  }
+ ],
+ "open": []
+}

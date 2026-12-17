@@ -1,0 +1,54 @@
+{
+ "session": 78,
+ "falsifications": [],
+ "refuted_candidate_implications": [
+  {
+   "id": "X-P (max non-constant stabiliser) => A3",
+   "task": "T4342",
+   "prereg": "PR-MAXISO-1 @ 6ee648fc",
+   "result": "refuted: the X-P maximum 14 is attained by 3 single-neighbour sets, not by the one-line class; X-L does imply one line per star"
+  },
+  {
+   "id": "a fold datum => A3",
+   "task": "T4343",
+   "prereg": "PR-FOLD-1 @ 6ee648fc",
+   "result": "refuted: Spin(9) fold has no fixed point; the point fold needs the line; the line fold gives no point"
+  },
+  {
+   "id": "X22-CFG (tangent fluctuations) carries a doublet",
+   "task": "T4393",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "refuted: T_e C = nu^c + e^c + u^c + Q has no colour-singlet doublet"
+  },
+  {
+   "id": "three spatial lines => three families",
+   "task": "T4438",
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "refuted: the direction multiplicity is the SO(3) vector (does not commute with rotations); line constancy gives one line per component"
+  },
+  {
+   "id": "candidate (b) so4_sigma = spacetime Lorentz",
+   "task": "T4417",
+   "prereg": "PR-KD-1 @ 6ee648fc",
+   "result": "FALSIFIER: identifies Lorentz with the internal weak so(4) ideal containing the g'' su(2); W iso Lambda(C^4) only for the spin-left action (reported prominently)"
+  }
+ ],
+ "confirmed_predictions": [
+  {
+   "prereg": "PR-LINE-2",
+   "task": "T4336",
+   "result": "0 line-constancy violations on [3,3], [4,3], [4,4]"
+  },
+  {
+   "prereg": "PR-WPT-1",
+   "task": "T4369",
+   "result": "fixed-line holonomy Abelian (1-dim central)"
+  },
+  {
+   "prereg": "PR-NM-1",
+   "task": "T4393",
+   "result": "normal doublet present"
+  }
+ ],
+ "note": "No pre-registered hypothesis was FALSIFIED as a task verdict in Session 78; refuted candidate implications are recorded with their scoped NO_GO / PROVEN records."
+}

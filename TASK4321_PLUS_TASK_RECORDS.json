@@ -1,0 +1,2762 @@
+{
+ "session": 78,
+ "date": "2026-12-17",
+ "branch": "ccdr-derivation-audit",
+ "input_head": "f4cdfe2273911aa6317d2e5d37b75730274c70df",
+ "preregistration_commit": "6ee648fcd96c265fbd4b6b832f97085b2fb7fd9a",
+ "mode": "STRUCTURAL (AD-13)",
+ "SM": "NOT_DERIVED",
+ "structural_sm": {
+  "P1": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P2": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P3": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P4": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P5": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P6": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P7": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P8": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P9": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  }
+ },
+ "gates_passed": "0/54",
+ "author_decisions": "docs/audit/AUTHOR_DECISIONS_S78.json",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "next_task": "T4491",
+ "enum": [
+  "PROVEN_AND_IMPLEMENTED",
+  "PROVEN_COMPUTER_ASSISTED",
+  "PARTIALLY_PROVEN",
+  "CONDITIONAL",
+  "NUMERICAL",
+  "FALSIFIED",
+  "NO_GO",
+  "BLOCKED_WITH_EXACT_REASON",
+  "OPEN"
+ ],
+ "no_go_sublabels": [
+  "UNDERDETERMINED",
+  "NO_GO_SCOPED"
+ ],
+ "statistics_tags": [
+  "FERMIONIC_W",
+  "BOSONIC_A0",
+  "BOSONIC_SELECTOR",
+  "GEOMETRIC",
+  "NOT_APPLICABLE"
+ ],
+ "path_tags": [
+  "P1",
+  "P7",
+  "P8",
+  "P9",
+  "CROSS_PATH"
+ ],
+ "title_source": "bold lead of each task in docs/prompts/SESSION78_PROMPT_T4321-T4490.md, verbatim with the star marker removed",
+ "verdict_counts": {
+  "PROVEN_AND_IMPLEMENTED": 80,
+  "PROVEN_COMPUTER_ASSISTED": 58,
+  "PARTIALLY_PROVEN": 5,
+  "NO_GO": 9,
+  "CONDITIONAL": 8,
+  "BLOCKED_WITH_EXACT_REASON": 10
+ },
+ "path_counts": {
+  "CROSS_PATH": 30,
+  "P7": 128,
+  "P8": 5,
+  "P9": 4,
+  "P1": 3
+ },
+ "verification": {
+  "compile": "clean offline, exit 0, 21.8 s",
+  "focused": "PASS 55/55, exit 0, 254.6 s",
+  "verify": "PASS 14/14",
+  "independent_python": "24/24",
+  "line_constancy_44_evidence": "exit 0, 384 s"
+ },
+ "records": [
+  {
+   "task": "T4321",
+   "title": "Inspect the live repository and establish the Session 78 input state.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Live ccdr-derivation-audit HEAD f4cdfe22 (published snapshot) inspected; session77.bundle tip cd82deed fetched with refs session76-results 202e9853, session75-results 4a80296a, session74-results 92de968e; T4321-T4490 unused in the live tree; JDK 17.0.21.1 + Maven 3.9.11 offline toolchain verified before Commit 1.",
+   "evidence": "git log; docs/audit/TASK4321_PLUS_BASELINE.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4322",
+   "title": "Establish Session 77 ancestry.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Ancestry restored: Commit 1 (6ee648fc) has parents f4cdfe22 and cd82deed, so the Session 74-77 commits (S77 prereg 58f39808, S77 results 9bec4f9b) are reachable; the 11 Session 77 ledger registrations re-checked against their ancestor commit (11/11).",
+   "evidence": "git show --format=%P 6ee648fc; docs/audit/evidence/session78/TREE_RECONCILIATION_S77.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4323",
+   "title": "Repository hygiene before preregistration.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Hygiene: the live snapshot differs from the bundle tip in 43 hygiene-only paths (modes, .gitattributes, pax_global_header); Commit 1 takes the bundle-tip tree, pax_global_header absent from tree, index and worktree.",
+   "evidence": "docs/audit/evidence/session78/TREE_RECONCILIATION_S77.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4324",
+   "title": "Reconcile the Session 77 baseline from telemetry and source evidence.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Session 77 baseline reconciled from recorded telemetry (clean compile 21.7 s, focused 47/47 in 344.1 s, Python 21/21, verifier 13/13, 4260 catalogue ops, graph v12 1012 nodes / 2080 edges / 0 violations; verdicts PI 82, PC 47, NO_GO 20, COND 13, PP 4, BLOCKED 4) without a baseline re-run.",
+   "evidence": "docs/audit/TASK4321_PLUS_BASELINE.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4325",
+   "title": "Commit the canonical author decisions.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-14..AD-17",
+   "prereg": null,
+   "result": "AUTHOR_DECISIONS_S78.json in Commit 1: AD-1..AD-13 carried; AD-14 evaluate X22-CFG and X22-BG, adopt neither; AD-15 X-MAXISO NOT adopted; AD-16 D1-1F classification only; AD-17 CORRESPONDENCE edges plus X27.FOLD, adoption NONE.",
+   "evidence": "docs/audit/AUTHOR_DECISIONS_S78.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4326",
+   "title": "Declare the structural-mode freeze and correspondence policy.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-13, AD-17",
+   "prereg": null,
+   "result": "STRUCTURAL_MODE_S78.md in Commit 1: dynamics frozen (X26.P7), no signs / actions / vacua / Hessians / mass ordering; CORRESPONDENCE edges are label-only, have no dependants and never enter a STRUCT cone (validate78 rule correspondence-feeds-struct).",
+   "evidence": "docs/audit/STRUCTURAL_MODE_S78.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4327",
+   "title": "Finalise register v13 and create preregistration Commit 1.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-14..AD-17",
+   "prereg": null,
+   "result": "Commit 1 S78-PREREG 6ee648fc: prompt copy, eight principle files (PR-LINE-2, PR-OCT-1, PR-MAXISO-1, PR-FOLD-1, PR-WPT-1, PR-NM-1, PR-KD-1, PR-FAM-78), register v13 snapshot, Decision Packet v11, structural-mode freeze, ledger (14 entries); strict ancestor of all result code.",
+   "evidence": "docs/audit/evidence/session78/preregistration/; docs/audit/TASK4321_PLUS_PREREGISTRATION_LEDGER.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4328",
+   "title": "Decision Packet v11.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-14..AD-17",
+   "prereg": null,
+   "result": "Packet v11 verified: AD-14..AD-17 branches with STRUCT consequences, carried questions Q-77.1..Q-77.4 answered or carried, new questions Q-78.P1 (adopt X22-BG + X20?) and Q-78.P2 (adopt a fermionic MAP?); prereg hashes re-checked by the verifier; Commit 1 not amended.",
+   "evidence": "docs/audit/TASK4321_PLUS_AUTHOR_DECISION_PACKET.md; verify_session78 prereg check",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4329",
+   "title": "Create Session78CriticalDerivationTest scaffold after Commit 1.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Session78CriticalDerivationTest (8 tests, all 10 *-78 operations through DAOModuleFlow typed flows) committed after Commit 1.",
+   "evidence": "groupimp/src/test/java/mathematics/jordan/Session78CriticalDerivationTest.java",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4330",
+   "title": "Write `docs/audit/TASK4321_PLUS_BASELINE.json`.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "TASK4321_PLUS_BASELINE.json written (input state, ancestry, Session 77 telemetry, starting STRUCT table, S11 versions).",
+   "evidence": "docs/audit/TASK4321_PLUS_BASELINE.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4331",
+   "title": "Create verifier scaffold `tools/session78/verify_session78.py` after Commit 1.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Verifier tools/session78/verify_session78.py (ancestry incl. Session 74-77 refs, pax / manifest, prereg hashes, report files, verbatim titles, enum, path budget, evidence, comparator isolation, adoption immutability, correspondence isolation, re-propagation, mutation, structural-mode compliance); a missing input is FAIL.",
+   "evidence": "tools/session78/verify_session78.py",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4332",
+   "title": "Stabiliser convention table (audit L3).",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-OCT-1 @ 6ee648fc",
+   "result": "Stabiliser convention table (so10 / k): e1 24/25, [e1] 25/26, l 15/16, (e1,l) 12/13, ([e1],l) 13/14, ([e1],[e2]) 13/14, (e1,e2) 11/12, (e1,[e2]) 12/13. g'' (12) = Stab_so10(e1, l) and g'' = Stab_k([e1],[e2]) cap ker Tr_W cap ker Tr(P1/2(e1) .); Stab_k(p) = H (13). Independently recomputed in the Fock model (all eight pairs).",
+   "evidence": "op CCDRFinitePath.line-stabiliser-78 rows 4332-94332; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py; docs/audit/TASK4321_PLUS_STABILISER_CONVENTIONS.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4333",
+   "title": "Terminology erratum: colinear versus Jordan collinear (audit L2).",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Erratum (audit L2): 'colinear' = q(x, y) = 0 = dim(L_x cap L_y) = 3 (pencil pure); 'Jordan collinear' = colinear and h-orthogonal (strictly stronger). Session 77 records T4167/T4176 already distinguish them; Session 74-76 prose using 'collinear' for q = 0 is re-labelled 'colinear' in the errata section (no verdict changes).",
+   "evidence": "docs/audit/TASK4321_PLUS_SELECTION_REDUCTION.md (terminology); op CCDRFinitePath.octonion-unit-78 rows 4346; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4334",
+   "title": "Rewire S11 under AD-11 (audit L8).",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "BOSONIC_A0",
+   "author_decision": "AD-11, AD-14",
+   "prereg": null,
+   "result": "S11 rewired under AD-11: STRUCT78.S11 on P7 consumes P7.L4.s11_78 = any-of(AD-11 row P7.L4.AD11_S11_STRUCTURAL [X25], P7.L4.s11_bg78 [SHARED.normal78, X22-BG, X20]); historical AD-3 row (triplet_fate76) and the Session 77 AD-11 row preserved; 0 Session 77 node status changes, 0 violations.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4335",
+   "title": "Publish Block A summary.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Block A complete: input tree, bundle provenance, Commit 1 hash, prereg hashes, AD-14..AD-17, conventions table, S11 rewiring, task-ID check, structural-mode freeze.",
+   "evidence": "SESSION78_REPORT_T4321_PLUS.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4336",
+   "title": "Line-constancy theorem under A3.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "THEOREM (line constancy): on an A1 configuration two distinct q-colinear pure labels span a unique pure projective line, so the line of a vertex star is constant along every distinct-label edge; under A3 (one line per star) the line is constant on each distinct-label component. Exhaustive check in the certified reduced label model: [3,3] 42061 A1 / 39365 A1+A3, [4,3] 1193953 / 1064233, [4,4] 97746561 / 86111425 (evidence run): 0 line-constancy violations on all three strips.",
+   "evidence": "op CCDRFinitePath.line-constancy-78 rows 4336, 14336; typed flow DAOModuleFlow; Session78CriticalDerivationTest; [4,4]: mode 2 evidence log; tools/session78/check_independent78.py",
+   "next_dependency": "T4337"
+  },
+  {
+   "task": "T4337",
+   "title": "Reduction to line components plus point fields.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "Reduction: an A1 + A3 configuration = one line per distinct-label component plus a point field on P(l) per vertex. Reduced model certified natively (Q(e1) = Q(e2) = Q(y) = 0, B(e1, e2) = B(e1, y) = 0, B(e2, y) != 0): q(a, b) = 0 iff a2 b3 + a3 b2 = 0; 5-label alphabet, 17 admissible ordered pairs (Python 17). Multi-line configurations arise only through equal-label edges (1352 on [4,3], 17984 on [4,4]); max 2 lines, max components 9 / 12 / 16.",
+   "evidence": "op CCDRFinitePath.line-constancy-78 rows 4337, 14336; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4345"
+  },
+  {
+   "task": "T4338",
+   "title": "Left-right reading of the line.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-OCT-1 @ 6ee648fc",
+   "result": "Left-right reading: Stab_so10(l) = 15 (k: 16) = derived 14 + centre 1 (k centre 2); derived = su3 (8) + su2_L (3) + su2_R (3); projectively trivial ideal 11; su2_L and su3 kill e1, e2; su2_R cap Stab([e1]) = 1. W = (1,2,1)_{B-L -1} + (1,1,2)_{+1} + (3,2,1)_{1/3} + (3bar,1,2)_{-1/3}; A0 = (1,2,2)_0 + (3,1,1)_{-2/3} + (3bar,1,1)_{2/3}. su3 = g'' su3, su2_L = g'' su2; g'' in Stab_k(l).",
+   "evidence": "op CCDRFinitePath.line-stabiliser-78 rows 4338, 14338-15340; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4340"
+  },
+  {
+   "task": "T4339",
+   "title": "Line ↔ (sigma, ±J6) ↔ octonionic unit; point ↔ SU(2)_R unit (complete T4168(b) as a definability equivalence).",
+   "star": true,
+   "verdict": "PARTIALLY_PROVEN",
+   "path": "P7",
+   "struct": [
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-OCT-1 @ 6ee648fc",
+   "result": "Definability equivalences (completes T4168(b) as far as native): (i) PROVEN l = annihilated(cN) with N = +i eigenspace of J6 on V6 (dims 3, 6); Stab_so10(l) = Stab(V6) cap C(J6); J_L(e1) = J4 + J6 with J4^2 = -1, J4 e2 = -J4 e1; u5_J cap Stab(V6) cap Stab(N) = 13. (iv) PROVEN point <-> SU(2)_R unit: T3R_A0 proportional to J4 (+) 0. (ii)-(iii) NOT native: l does not determine an Albert real unit n (Stab(l) has 0 fixed vectors on A0); a frame n = E00 +- E11 in V4 gives Stab(n, l) = 12 != g'' (der 11, centre 1; DVT-2). The octonionic-unit form needs a unit datum outside l.",
+   "evidence": "op CCDRFinitePath.octonion-unit-78 rows 4339, 14339, 24339; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/CORRESPONDENCE_DICTIONARY.md",
+   "next_dependency": "T4458"
+  },
+  {
+   "task": "T4340",
+   "title": "Derive g'' from the decorated point + line with explicit u(1) bookkeeping.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-OCT-1 @ 6ee648fc",
+   "result": "g'' from the decorated point + line with explicit u(1) bookkeeping: g'' = Stab_k([e1],[e2]) cap ker Tr_W cap ker Tr(P1/2(e1) .) (all 4 flags); centre(Stab_k(p)) = 2 = span(Y, zk - (zk(e1)/T3R(e1)) T3R), zk scalar 3i on W. With T3R normalised +1/2 on e1 and B-L = -1 on L (S70 labels): Y = -T3R + (B-L)/2, zk coefficient 0 (standard Y = T3R_std + (B-L)/2 with T3R_std = -T3R). Y(e1) = 0, Y(e2) = 1, B-L(e1) = B-L(e2) = 1. Python: T3R := (B-L)/2 - Y lies in the derived algebra of Stab(l), Y does not.",
+   "evidence": "op CCDRFinitePath.line-stabiliser-78 rows 4340, 14340, 94332; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4345"
+  },
+  {
+   "task": "T4341",
+   "title": "ORBIT_INVARIANT test for S1 under A1 + A3.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-MAXISO-1 @ 6ee648fc",
+   "result": "ORBIT_INVARIANT for S1 under A1 + A3: Stab_k(l) = 16, the k-orbit of l has real dim 30 = 2 dim_C OG(3,10) (single orbit); Stab_k([e1]) cap Stab_k(l) = 14 and the lines through [e1] form one orbit of real dim 12 = 2 dim_C Gr(3,5); incidence 32; Michel criticality 1; natively selected representatives 0. Within the A1 + A3 data S1 is ORBIT_INVARIANT, not native.",
+   "evidence": "op CCDRFinitePath.maxiso-fold-78 rows 4341, 14341; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4345"
+  },
+  {
+   "task": "T4342",
+   "title": "X-MAXISO: star-level criterion (X).",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-15",
+   "prereg": "PR-MAXISO-1 @ 6ee648fc",
+   "result": "X-MAXISO at star level (127 neighbour sets around e1): X-P maximum non-constant stabiliser 14, attained by 3 sets (single h-orthogonal neighbours e2, y, y'); X-L maximum 13, attained by exactly the 13 one-line sets (constant star 26 / 25). By #lines: 1 line 13 sets (XP 13-14, XL 13), 2 lines 51 (XP 6-10, XL 7-9), 3 lines 63 (XP 5-8, XL 7). So criterion X-L implies one line per star (A3) at star level but selects a class, not a configuration; X-P does not imply A3. AD-15: X-MAXISO not adopted.",
+   "evidence": "op CCDRFinitePath.maxiso-fold-78 rows 4342, 15342-17342, 24342; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4345"
+  },
+  {
+   "task": "T4343",
+   "title": "X27.FOLD definition and test.",
+   "star": true,
+   "verdict": "NO_GO",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-17",
+   "prereg": "PR-FOLD-1 @ 6ee648fc",
+   "result": "X27.FOLD candidates: F-S9 (Spin(9) fold, Stab 36, 0 fixed points), F-S2 (Stab 14 = Stab([e1], l), 2 fixed points on P(l): supplies a point only given the line), F-S6 (Stab 12, supplies the line only); none implies A3 and none is native. Scope: the three listed fold data; X27.FOLD stays a candidate / correspondence with adoption NONE (AD-17).",
+   "evidence": "op CCDRFinitePath.maxiso-fold-78 rows 4343, 14343, 24343; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4420",
+   "sublabel": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T4344",
+   "title": "Fold-address correspondence dictionary.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-17",
+   "prereg": "PR-FOLD-1 @ 6ee648fc",
+   "result": "Fold-address dictionary: Stab([e1], l) cap su2_R = 1 (the T3R direction), cap su2_L = 3; su2_L in g'', g'' cap su2_R = 0; a V4 reflection (det -1) swaps su2_L and su2_R. Correspondence only (label edges COIN.CORR78.*), no STRUCT dependant.",
+   "evidence": "op CCDRFinitePath.maxiso-fold-78 rows 4344; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/CORRESPONDENCE_DICTIONARY.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4345",
+   "title": "P7 S1/S2 status after the reduction.",
+   "star": true,
+   "verdict": "CONDITIONAL",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-14, AD-15",
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "P7 S1/S2 after the reduction: line constancy removes the per-edge line choice but not A3 across equal-label edges; S1 ORBIT_INVARIANT within the premises, S2 via the convention table. STRUCT78 S1/S2 on P7: author NO_GO[NO_GO_SCOPED|UNDERDETERMINED] / NO_GO[UNDERDETERMINED] (gate-blocking), all-extensions CONDITIONAL (no Session 77 status change).",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); docs/audit/TASK4321_PLUS_SELECTION_REDUCTION.md",
+   "next_dependency": "T4458",
+   "conditional_on": "CONDITIONAL_ON[A1 or (X22, X23b), X23a (AUTHOR_DEFINITION), A3, X10]"
+  },
+  {
+   "task": "T4346",
+   "title": "Jordan-collinearity of the selected pair.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-OCT-1 @ 6ee648fc",
+   "result": "Selected pair (e1, e2) is Jordan collinear; on 10 test points of l (90 ordered pairs, all colinear) Jordan collinearity <=> h-orthogonality (8 = 8); all 10 points are minimal tripotents.",
+   "evidence": "op CCDRFinitePath.octonion-unit-78 rows 4346; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4347",
+   "title": "Lines variety.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-MAXISO-1 @ 6ee648fc",
+   "result": "Lines variety: the pure lines through [e1] are a single Stab_k([e1]) orbit of real dim 12 (Gr(3,5)); all pure lines form one K-orbit of real dim 30 (OG(3,10)); incidence variety real dim 32.",
+   "evidence": "op CCDRFinitePath.maxiso-fold-78 rows 4341; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4348",
+   "title": "Admissibility on P(ell).",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "Admissibility on P(l): 12 Gaussian-integer points of l, 144 ordered pairs all q-colinear; 40 / 40 barycentric samples of triangles in l pure. Every point field on P(l) is A1-admissible.",
+   "evidence": "op CCDRFinitePath.line-constancy-78 rows 34337; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4349",
+   "title": "Refinement of the reduced configuration.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "Refinement of the reduced configuration: all 39365 A1 + A3 configurations on [3,3] refined; A1 kept 39365, A3 kept 39365, line set kept 39365.",
+   "evidence": "op CCDRFinitePath.line-constancy-78 rows 4349; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4350",
+   "title": "Degenerate edges and line changes.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "Degenerate edges: a line change requires an equal-label edge (theorem); counts: [3,3] 0, [4,3] 1352, [4,4] 17984 configurations with an equal-label line change, all of them the multi-line configurations. [5,4] not enumerated: >= 3^20 = 3486784401 labellings (budget limit recorded, not a claim).",
+   "evidence": "op CCDRFinitePath.line-constancy-78 rows 4336, 14336, 4350; typed flow DAOModuleFlow; Session78CriticalDerivationTest; [4,4] evidence log",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4351",
+   "title": "Global gluing on the reduced space.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "Global gluing on the reduced space: the configuration space is the product over distinct-label components of (line) x (point fields on P(line)), glued only at equal-label vertices where the line may jump; no native constraint forces equal lines on different components, so a global single line is exactly A3 across equal-label edges.",
+   "evidence": "op CCDRFinitePath.line-constancy-78 rows 14336; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_SELECTION_REDUCTION.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4352",
+   "title": "Spin(2m+1) → Spin(2m) oriented-normal chirality lemma.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S8"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-FOLD-1 @ 6ee648fc",
+   "result": "Spin(2m+1) -> Spin(2m) lemma (corrected T4352): for m = 2..5 the Clifford module has dim 2^m, the two halves have equal dimension 2^(m-1), the volume element omega is central and gamma_{2m+1} is proportional to omega; commutants 1 / 2 / 1; so(9) commutant on W 1, on A0 2. Chirality of the restriction needs an oriented normal (the fold datum).",
+   "evidence": "op CCDRFinitePath.octonion-unit-78 rows 4352, 16352-19352; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4420"
+  },
+  {
+   "task": "T4353",
+   "title": "Independent Python cross-check of Block B.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Independent Python (Fock model of so(10) on Lambda^even(C^5)): convention table 8/8, Stab(l) 15 = 14 + 1 with su3 + su2_L + su2_R, Y = -T3R + (B-L)/2, reduced-model certificate and 17 pairs, line constancy on random pencils.",
+   "evidence": "tools/session78/check_independent78.py (checks T4331/T4332, T4338, T4340, T4337, T4336)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4354",
+   "title": "P8 / P9 rows for the reduction.",
+   "star": false,
+   "verdict": "NO_GO",
+   "path": "P8",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "P8 / P9: the reduction needs a Whitney interpolant on a simplicial complex (A1); P8 (causal sets) has no interpolation on its own data (Session 77 T4186) and P9 has no simplicial selector; the SHARED algebraic results (conventions, octonionic unit) apply via MAP.SHARED, the reduction does not. Scope: own data of P8 / P9.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none",
+   "sublabel": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T4355",
+   "title": "Typed-graph update for Block B.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Typed graph v13 Block B: SHARED.line_constancy78, stab_conventions78, octonion_unit78, maxiso78 (NO_GO_SCOPED), fold78 (NO_GO_SCOPED), P7.L4.x14_content78, maxiso_chain78, fold_chain78, selection_chain78; X.X_MAXISO.P7 and X.X27_FOLD.P7 adoption NONE; 0 violations.",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4356",
+   "title": "Falsification watch for Block B.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "Falsification watch Block B: PR-LINE-2 predicted 0 line-constancy violations: confirmed on three strips; candidate implications 'X-P implies A3' and 'a fold datum implies A3' refuted (recorded in the falsifications file); no pre-registered hypothesis FALSIFIED.",
+   "evidence": "TASK4321_PLUS_FALSIFICATIONS.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4357",
+   "title": "Statistics audit for Block B.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Statistics audit Block B: labels, lines, points and stars are bosonic selector data; W decompositions are representation content only (no field statistics claimed).",
+   "evidence": "docs/audit/TASK4321_PLUS_STATISTICS_AUDIT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4358",
+   "title": "Comparator isolation for Block B.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Comparator isolation Block B: no Session 78 operation reads the SM comparator; STRUCT comparator codes come only from Session71StructGate.comparator().",
+   "evidence": "verify_session78 comparator check",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4359",
+   "title": "Decision-packet entries for AD-15 and AD-17.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-15, AD-17",
+   "prereg": null,
+   "result": "Decision-packet consequences for AD-15 (X-L implies A3 at star level, non-unique configuration; not adopted) and AD-17 (fold candidates, none native; correspondence edges isolated).",
+   "evidence": "docs/audit/TASK4321_PLUS_AUTHOR_DECISION_PACKET_CONSEQUENCES.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4360",
+   "title": "Literature labels for Block B.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Literature labels (correspondence only): Baez-Huerta SU(5) cap Spin(4) x Spin(6) <-> T4338; Dubois-Violette-Todorov / Krasnov octonionic unit <-> T4339; Boyle-Farnsworth left-right reading <-> T4338; Michel <-> T4341.",
+   "evidence": "docs/audit/CORRESPONDENCE_DICTIONARY.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4361",
+   "title": "Errata for earlier records.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Errata: (1) colinear vs Jordan collinear (T4333); (2) charge convention: labels are eigenvalues of -iX (Session78Base.iTimes), giving the S70 hypercharge 6Y = 6y; (3) the Session 77 T4168 table lacked the k column for ([e1],[e2]) and (e1,[e2]) (now 14 / 13).",
+   "evidence": "docs/audit/TASK4321_PLUS_SELECTION_REDUCTION.md; docs/audit/TASK4321_PLUS_STABILISER_CONVENTIONS.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4362",
+   "title": "Timing record for every task.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Timing of every Block B star task recorded (dev JVM: line-constancy-78 mode 0 3.6 s, mode 2 [4,4] evidence run separate; line-stabiliser-78 < 0.3 s per mode; octonion-unit-78 <= 4.6 s; maxiso-fold-78 <= 3.8 s).",
+   "evidence": "docs/audit/TASK4321_PLUS_EVIDENCE_BUNDLE.json (timing)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4363",
+   "title": "Write the reduction theorem chain.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Reduction theorem chain written: definitions -> line constancy -> reduction -> conventions -> left-right reading -> octonionic unit -> orbit invariance -> X-MAXISO / fold -> premises.",
+   "evidence": "docs/audit/TASK4321_PLUS_SELECTION_REDUCTION.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4364",
+   "title": "P7 selection premise ledger.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P7 selection premise ledger: A1 or (X22, X23b); X23a (AUTHOR_DEFINITION); A3 (now only across equal-label edges); X10 (representative convention); optional alternatives X-MAXISO (implies A3 at star level) and X27.FOLD (needs A3), both NONE.",
+   "evidence": "docs/audit/TASK4321_PLUS_SELECTION_REDUCTION.md; docs/audit/TASK4321_PLUS_AUTHOR_DECISION_PACKET_CONSEQUENCES.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4365",
+   "title": "Block B summary.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Block B summary: line constancy proven and checked; reduction to line components + point fields; conventions, left-right reading and u(1) bookkeeping exact; octonionic-unit form partial; S1/S2 CONDITIONAL on the selection premises.",
+   "evidence": "SESSION78_REPORT_T4321_PLUS.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4366",
+   "title": "Trace-form complement.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": "AD-8",
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Trace-form complements of h (13) in k: m_W, m_A0, m_WA, m_Killing all of dim 33 and direct (h cap m = 0); Ad(H)-invariant for the W and W+A0 forms; m_W != m_WA, m_W != m_Killing; Hom_h(m, h) = 2; B_W, B_A0 and Killing are non-degenerate on h (rank 13). No native complement.",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4366; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4370"
+  },
+  {
+   "task": "T4367",
+   "title": "Decorated Whitney path.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": "AD-8",
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Decorated Whitney path along the pure pencil e1 -> e2: 6 phases give 5 distinct paths with equal endpoints; two paths coincide iff the ratio of the decorations is positive; globally covariant, not locally covariant; all segments horizontal for every tested alphabet; e1 and e2 are antipodal (h-orthogonal).",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4367; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4368"
+  },
+  {
+   "task": "T4368",
+   "title": "Parallel transport and the torsor.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": "AD-8",
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Transport and torsor: m_P (2) inside m_W; X with X e1 = e2, X^2 = -1 on the doublets and 0 on singlets; U = P0 + X unitary with U e1 = e2; the generators form a 2-parameter family, so the endpoints do not determine the transport; the Session 76 X2 is not in m_W (it lies in Stab(l)); U differs from the Session 76 U; A0 part consistent.",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4368; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4369"
+  },
+  {
+   "task": "T4369",
+   "title": "Holonomy and the holonomy algebra.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": "AD-8",
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Holonomy: span [m, m]_h = 13, so hol(K/H) = h only when all of m is used. Fixed-line holonomy is 1-dimensional, central in h, not in g'', not Y and not C'; its generator depends on the form (Y + C'/18 for B_W, Y + 3C'/46 for B_W+A0). Over P(l) with structure group 14 the holonomy is span(T3R), Abelian. Structure group H != restricted holonomy u(1).",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4369, 14369; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4370"
+  },
+  {
+   "task": "T4370",
+   "title": "AD-8 verdict and the A3–S10 relation.",
+   "star": true,
+   "verdict": "CONDITIONAL",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": "AD-8",
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "AD-8 verdict: Whitney transport is natively defined along pure pencils but path / phase dependent and needs a complement choice (Hom_h(m, h) = 2): S10 CONDITIONAL_ON[X17-min]. Non-Abelian g'' holonomy from fixed-line paths: NO_GO_SCOPED (holonomy Abelian, T4369). A3 enters S10 only through the choice of the line whose pencils carry the transport.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); op CCDRFinitePath.whitney-transport-78 rows 4369; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4385",
+   "conditional_on": "CONDITIONAL_ON[X17-min]"
+  },
+  {
+   "task": "T4371",
+   "title": "Principal-connection versus solder-form content.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": "AD-8",
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Principal-connection vs solder-form content: dim m = 33; Whitney transport explores 2 directions (m_P) plus the phase (3 in total), all inside su2_R + centre; 30 directions unexplored. The construction is a solder-form datum on P(l), not a principal connection on K/H.",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4371; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4372",
+   "title": "Relation to Session 71 pure-gauge result and T4197.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Relation to Session 71 (pure gauge) and T4197: transport along pencils is globally covariant (pure gauge in the Session 71 sense) and its holonomy is Abelian; consistent with T4197 ((k, h) not symmetric; curvature rank 13 only with all of m).",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4367, 4369; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4373",
+   "title": "Berry-phase form of Abelian restricted holonomy.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Abelian restricted holonomy as a Bargmann invariant: B(e1, e1+e2, e1+ie2) = 216 + 216i exactly (argument pi/4), gauge invariant; antipodal triples give B = 0. Python on normalised states: arg = pi/4.",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4373; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4374",
+   "title": "Multi-line control.",
+   "star": false,
+   "verdict": "PARTIALLY_PROVEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Multi-line control: in the 1352 ([4,3]) / 17984 ([4,4]) multi-line configurations the transport is defined on each line separately; across an equal-label edge the pencil changes line and no Whitney segment joins the two P(l): holonomy is defined per component only. Proven from line constancy; no dedicated transport enumeration on multi-line configurations (limitation).",
+   "evidence": "op CCDRFinitePath.line-constancy-78 rows 14336; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_SELECTION_REDUCTION.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4375",
+   "title": "Refinement of Whitney-path transport.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Refinement: subdivision preserves the transport and horizontality on all 39365 [3,3] A1 + A3 configurations.",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4375; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4376",
+   "title": "Matter covariance.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Matter covariance: transport of W and A0 matter along the pencil is covariant (both flags).",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4376; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4377",
+   "title": "Anomaly bookkeeping with composite gauge content.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S5",
+    "S10"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Anomaly bookkeeping on W: Tr T3R = Tr T3R^3 = Tr Y = Tr Y^3 = Tr(Y C_L) = Tr(Y C_3) = 0; Tr zk^3 != 0 (zk is not part of the gauged g''; recorded, not hidden).",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4377; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4378",
+   "title": "Independent Python cross-check of Block C.",
+   "star": false,
+   "verdict": "PARTIALLY_PROVEN",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Independent Python for Block C covers the Bargmann invariant on normalised pencil states and the h-orthogonality of the antipodal pair; complement / holonomy dimensions are not independently recomputed in Session 78 (Session 77 T4196 Python covers Hom_h(m, h) = 2 and dim m = 33).",
+   "evidence": "tools/session78/check_independent78.py (check T4373)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4379",
+   "title": "P8 / P9 rows for S10.",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P9",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P8 / P9 S10: Whitney transport needs a simplicial interpolant of pure labels; P9 (CFS) and P8 (causal sets) have none on their own data, so the construction is undefined there; STRUCT S10 on P8 / P9 keeps its Session 77 status. Needed: an interpolation structure on the path's own data.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4380",
+   "title": "Typed-graph update for S10.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Typed graph v13 Block C: SHARED.whitney78, SHARED.holonomy78 (NO_GO_SCOPED), P7.L1.whitney78 (needs X17), P7.L1.s10_78 any-of(s10_77, whitney78); STRUCT78.S10 on P7 all-extensions CONDITIONAL.",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4381",
+   "title": "Falsification watch for S10.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": "PR-WPT-1 @ 6ee648fc",
+   "result": "Falsification watch S10: PR-WPT-1 expected path dependence and Abelian fixed-line holonomy: confirmed; no falsification.",
+   "evidence": "TASK4321_PLUS_FALSIFICATIONS.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4382",
+   "title": "Statistics audit for S10.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Statistics audit S10: transport acts on geometric selector data; matter covariance is a representation statement.",
+   "evidence": "docs/audit/TASK4321_PLUS_STATISTICS_AUDIT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4383",
+   "title": "Comparator isolation for S10.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Comparator isolation S10: no comparator read.",
+   "evidence": "verify_session78 comparator check",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4384",
+   "title": "Decision-packet entry for X17.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-5, AD-8",
+   "prereg": null,
+   "result": "Decision-packet entry X17: X17-min (complement choice + edge paths) remains the only S10 premise; the Whitney transport removes the need for edge transport along pencils but not the complement choice.",
+   "evidence": "docs/audit/TASK4321_PLUS_AUTHOR_DECISION_PACKET_CONSEQUENCES.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4385",
+   "title": "STRUCT S10 per path.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S10"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": null,
+   "result": "STRUCT S10 per path (Java gate, Python re-propagated): author NO_GO[NO_GO_SCOPED] on P1, P7, P8, P9; all-extensions CONDITIONAL_ON[X17] on all four.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); tools/session78/check_independent78.py",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4386",
+   "title": "Literature labels for S10.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Literature labels: Kobayashi-Nomizu canonical connections <-> T4366; Berry / Bargmann invariant <-> T4373; Pancharatnam phase <-> T4367.",
+   "evidence": "docs/audit/CORRESPONDENCE_DICTIONARY.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4387",
+   "title": "Timing record for every task.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Timing of every Block C star task recorded (whitney-transport-78 mode 0 8.6 s, modes 1-3 <= 0.8 s, dev JVM).",
+   "evidence": "docs/audit/TASK4321_PLUS_EVIDENCE_BUNDLE.json (timing)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4388",
+   "title": "Write the S10 theorem chain.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "S10 theorem chain written: complements -> decorated path -> torsor -> holonomy -> AD-8 verdict.",
+   "evidence": "docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4389",
+   "title": "Errata and history for S10.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Errata and history S10: the Session 76 transporter X2 lies in Stab(l), not in m_W (T4368); Session 77 composite-connection verdict unchanged.",
+   "evidence": "docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4390",
+   "title": "Block C summary.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Block C summary: Whitney transport native along pencils, path dependent, Abelian holonomy; S10 CONDITIONAL_ON[X17-min]; non-Abelian g'' holonomy NO_GO_SCOPED.",
+   "evidence": "SESSION78_REPORT_T4321_PLUS.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4391",
+   "title": "Native selector field space.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-14",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Native selector field space: the S73 W-valued 0-cochain space exists natively (dim_C W = 16 per vertex) with K acting pointwise; the pure cone has dim_C 11 per vertex; bosonic statistics of a W-valued field is NOT natively proven (flag 0).",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4391; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4396"
+  },
+  {
+   "task": "T4392",
+   "title": "Tangent / normal decomposition at the selected background.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-14",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Tangent / normal at e1: T_e C = ker q(e1, .) has dim 11 and equals k_C e1; rank q(e1, .) = 5 = dim N_e; q(e1, X w) = -X_A0^T q(e1, w) for X in Stab_so10(e1) (dual action), the vector action fails; for Stab_k(e1) the two differ by a scalar k-centre character. T is Stab_k([e1])-invariant; its h-orthogonal complement (5) is Stab_k(e1)-invariant; the quotient action has the character of the dual action on q(e1, W). Python: T = ker q(e1, .) = k_C e1 (11), rank 5.",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4392; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4393"
+  },
+  {
+   "task": "T4393",
+   "title": "Doublet content of tangent and normal representations.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-14",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Doublet content: T_e C = nu^c (6Y 0, B-L 1) + e^c (6, 1) + u^c (3; -4, -1/3) + Q (6; 1, 1/3): no colour-singlet doublet. N_e = W / T = L-like doublet (6Y -3, B-L -1, t3r 0) + d^c-like triplet (6Y 2, B-L -1/3, t3r -1/2). Under q(e1, .) N_e maps onto the A0* doublet (6Y -3, B-L 0: H_d-like) + triplet (6Y 2, B-L 2/3); g'' contents agree, B-L shifts by B-L(e1) = +1 (B-L is broken by the background). Python: tangent / normal 6Y and B-L labels identical.",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 14393-16394, 4393; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4394"
+  },
+  {
+   "task": "T4394",
+   "title": "Native-carrier verdict under each AD-14 branch.",
+   "star": true,
+   "verdict": "CONDITIONAL",
+   "path": "P7",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-14",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "AD-14 branches: X22-CFG (tangent configuration fluctuations as carrier): NO_GO_SCOPED, T_e C has no colour-singlet doublet. X22-BG (normal fluctuation field valued in N_e): configuration space, construction map, transformation law and nontrivial doublet support native; statistics not native: native-carrier verdict CONDITIONAL_ON[X22-BG, X20]. Neither branch adopted (AD-14).",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4394, 4393; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "T4395",
+   "conditional_on": "CONDITIONAL_ON[X22-BG, X20]"
+  },
+  {
+   "task": "T4395",
+   "title": "S11-ALG on the actual tangent / normal carrier.",
+   "star": true,
+   "verdict": "CONDITIONAL",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "BOSONIC_A0",
+   "author_decision": "AD-11, AD-14",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "S11-ALG on the actual carrier: the Session 77 projector P_D = (36Y^2 - 4)/5 restricted to q(e1, W) has rank 2, is idempotent, leaves q(e1, W) invariant and commutes with dual g''; commutant of dual g'' on q(e1, W) = 2, so the rank-2 g''-equivariant idempotent is unique; its pull-back q^-1 P_D q is the quotient doublet projector. Algebraic separation native on N_e; S11-ALG CONDITIONAL_ON[X22-BG, X20].",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4395; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py (rank 2)",
+   "next_dependency": "T4411",
+   "conditional_on": "CONDITIONAL_ON[X22-BG, X20]"
+  },
+  {
+   "task": "T4396",
+   "title": "Statistics separation and X20 (P7.L1.bosonic_carrier73).",
+   "star": true,
+   "verdict": "CONDITIONAL",
+   "path": "P7",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-14",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Statistics separation (P7.L1.bosonic_carrier73): N_e is a quotient of W, the same representation space as the fermion content; no native object assigns bosonic statistics to the normal field, so separation from the fermionic W content is CONDITIONAL_ON[X20] (the bosonic W-valued selector carrier of register v8).",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4391; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "T4422",
+   "conditional_on": "CONDITIONAL_ON[X20]"
+  },
+  {
+   "task": "T4397",
+   "title": "Tangent directions and coset geometry.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S7"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Tangent directions and coset geometry: real orbit K e1 has dim 21; T_R (real dim 22) = Lie(K) e1 + R e1 (the radial direction is the only non-orbit tangent).",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4397; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4398",
+   "title": "Normal bundle along the global line.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Normal bundle along the global line: q(e1, W) cap q(e2, W) = 3, sum 7, so N_e1 != N_e2 as subspaces of A0*; t3r weights of the quotient: doublet 0, triplet -1/2 (homogeneous bundle over P(l) = SU(2)_R / U(1)).",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4398; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4441"
+  },
+  {
+   "task": "T4399",
+   "title": "A0 composites revisited under X22-BG.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "BOSONIC_A0",
+   "author_decision": "AD-14",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "A0 composites under X22-BG: q(x, x) = 0 on pure labels and q(x_v, x_w) = 0 on A1 edges, so selector-only composites vanish on edges; rank of q(e1, .) on the normal quotient 5, doublet support 2: the doublet is reached only through the normal field (X22-BG).",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4399; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4400",
+   "title": "Yukawa intertwiner on the candidate normal carrier.",
+   "star": false,
+   "verdict": "PARTIALLY_PROVEN",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "BOSONIC_A0",
+   "author_decision": "AD-14",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Yukawa intertwiner on the candidate normal carrier: the only so10-equivariant symmetric W x W -> A0* map is q (Session 76); restricted to the normal carrier it has rank 5 with doublet support 2, so a g''-invariant fermion-fermion-normal tensor exists as a representation tensor. No native interaction (structural mode); the count of independent g''-invariant tensors on N_e is not computed.",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4399; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4401",
+   "title": "Exotic inventory under X22-BG.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": "AD-14",
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Exotic inventory under X22-BG: N_e = doublet + one colour triplet (d^c-like, 6Y 2, B-L -1/3); its A0* image adds the triplet (6Y 2, B-L 2/3); no other companion. Triplet fates are structural only (no mass ordering, AD-13).",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 16394, 14394; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4463"
+  },
+  {
+   "task": "T4402",
+   "title": "Algebraic baryon-number structure.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Algebraic baryon-number structure: the colour-singlet triplet^3 (epsilon) has 18y = 6, not Y-neutral, so no g''-invariant cubic triplet term exists; no invariant cubic monomial type in the normal triplet / doublet.",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4402; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4403",
+   "title": "B−L on tangent and normal representations.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "B-L on tangent and normal: tangent nu^c 1, e^c 1, u^c -1/3, Q 1/3; normal L -1, d^c -1/3; q-image doublet 0, triplet 2/3 (shift +1 = B-L(e1)). Python identical.",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 14393-16394; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4404",
+   "title": "Independent Python cross-check of Block D.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Independent Python Block D: ker q(e1, .) = k_C e1 (11), rank 5, tangent / normal 6Y and B-L labels, q-image B-L {0, 0, 2/3 x3}, A0 doublet projector rank 2 on the image.",
+   "evidence": "tools/session78/check_independent78.py (checks T4392, T4393, T4393/T4395)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4405",
+   "title": "P8 / P9 rows for S7 / S11-ALG.",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P8",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P8 / P9 rows S7 / S11-ALG: the normal carrier is defined at a selected pure background e1; P8 and P9 have no selected background on their own data (no interpolation, T4186; no native unit, T4295), so N_e is undefined there; the SHARED projector algebra applies via MAP.SHARED only. Needed: a background selection on the path's own data.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4406",
+   "title": "Typed-graph update for S7 / S11-ALG.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Typed graph v13 Block D: SHARED.normal78, SHARED.cfg_nogo78 (NO_GO_SCOPED), X.X22_CFG.P7 / X.X22_BG.P7 (NONE), P7.L4.s11_bg78 [normal78, X22-BG, X20], P7.L4.s11_78 any-of(AD-11 row, s11_bg78).",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4407",
+   "title": "Falsification watch for S7 / S11-ALG.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": "PR-NM-1 @ 6ee648fc",
+   "result": "Falsification watch Block D: 'X22-CFG carries a doublet' refuted (T4393); PR-NM-1 expected the normal doublet: confirmed; no falsification of a pre-registered hypothesis.",
+   "evidence": "TASK4321_PLUS_FALSIFICATIONS.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4408",
+   "title": "Statistics audit for S7 / S11-ALG.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Statistics audit Block D: N_e and T_e C are quotient / sub-spaces of the W fibre (selector data); bosonic statistics only with X20 (T4396).",
+   "evidence": "docs/audit/TASK4321_PLUS_STATISTICS_AUDIT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4409",
+   "title": "Comparator isolation for S7 / S11-ALG.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Comparator isolation Block D: no comparator read.",
+   "evidence": "verify_session78 comparator check",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4410",
+   "title": "Decision-packet entry for AD-14.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-14",
+   "prereg": null,
+   "result": "Decision-packet entry AD-14: X22-CFG NO_GO_SCOPED; X22-BG gives S11-ALG CONDITIONAL_ON[X22-BG, X20]; question Q-78.P1 (adopt X22-BG together with X20?).",
+   "evidence": "docs/audit/TASK4321_PLUS_AUTHOR_DECISION_PACKET_CONSEQUENCES.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4411",
+   "title": "STRUCT S7 and S11-ALG per path.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S7",
+    "S11"
+   ],
+   "statistics": "BOSONIC_A0",
+   "author_decision": null,
+   "prereg": null,
+   "result": "STRUCT S7 / S11-ALG per path: STRUCT78.S11 on P7: author NO_GO[NO_GO_SCOPED|UNDERDETERMINED], all-extensions NO_GO[NO_GO_SCOPED] through the inherited nodes SHARED.exotics71, families_e7_72, proton_protection71, although P7.L4.s11_78 itself is CONDITIONAL; S7 unchanged (all-extensions CONDITIONAL).",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); tools/session78/check_independent78.py",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4412",
+   "title": "Literature labels for S7 / S11-ALG.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Literature labels: normal bundle of the pure-spinor variety / OG(5,10) <-> T4392; Higgs as a selector fluctuation (labels only) <-> T4393.",
+   "evidence": "docs/audit/CORRESPONDENCE_DICTIONARY.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4413",
+   "title": "Timing record for every task.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Timing of every Block D star task recorded (selector-normal-78 <= 0.14 s per mode, dev JVM).",
+   "evidence": "docs/audit/TASK4321_PLUS_EVIDENCE_BUNDLE.json (timing)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4414",
+   "title": "Write the S7 / S11-ALG theorem chain.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "S7 / S11-ALG theorem chain written: field space -> tangent / normal -> doublet content -> AD-14 branches -> pulled-back projector -> statistics.",
+   "evidence": "docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4415",
+   "title": "Block D summary.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Block D summary: tangent = 10 + 1 of su(5) (no doublet), normal = 5bar (L-like doublet + d^c-like triplet); S11-ALG CONDITIONAL_ON[X22-BG, X20]; X22-CFG NO_GO_SCOPED.",
+   "evidence": "SESSION78_REPORT_T4321_PLUS.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4416",
+   "title": "Candidate MAPs.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-KD-1 @ 6ee648fc",
+   "result": "Candidate MAPs Kahler-Dirac Lambda(C^4) -> W: (a) Witt/Fock: the centre of Stab_so10([e1]) = u(5) grades W as Lambda^0 + Lambda^2 + Lambda^4 (dims 1, 10, 5); a splitting C^5 = C^4 + C gives a linear isomorphism Lambda^even(C^5) = Lambda^even(C^4) + Lambda^odd(C^4) ^ u5 -> Lambda(C^4), equivariant for gl(4) up to the det twist (exact for sl(4)); the splitting and a metric on C^4 are extra data. (b) via sigma: so4_sigma = su2_L + su2_R. (c) native: none, since commutant of g'' on W = 6 (multiplicity-free) and the centraliser of g'' is Abelian (so10 2, k 3). Any su(4) in su(5) meets g'' in dim >= 3.",
+   "evidence": "op CCDRFinitePath.fermionic-map-78 rows 4416; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4417"
+  },
+  {
+   "task": "T4417",
+   "title": "Lorentz compatibility.",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-KD-1 @ 6ee648fc",
+   "result": "Lorentz compatibility: (a) Lorentz so(4) inside su(4) in su(5) cannot commute with g'' (centraliser Abelian): graviGUT-type mixing. (b) W = 8 (2,1) + 8 (1,2) under so4_sigma (commutant 32, centraliser in so10 = so(6), 15); the KD module has commutant 32 for spin-left and 10 for the form action, so W iso Lambda(C^4) only for the spin-left action, with taste su(4) <-> so(6) (Pati-Salam). FALSIFIER (reported prominently): candidate (b) identifies spacetime Lorentz with the internal weak so(4) ideal containing the g'' su(2). (c) none.",
+   "evidence": "op CCDRFinitePath.fermionic-map-78 rows 4417; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4419"
+  },
+  {
+   "task": "T4418",
+   "title": "Chirality and real structure on mapped content.",
+   "star": true,
+   "verdict": "NO_GO",
+   "path": "P7",
+   "struct": [
+    "S3",
+    "S8"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-KD-1 @ 6ee648fc",
+   "result": "Chirality: W is not iso W* as a g''-module (abstract chiral representation), but tr of the so4_sigma chirality on W = 8 - 8 = 0 and tr gamma5 on the KD module = 0 (taste index 0, T4269): no native chiral fermion field on any candidate. Scope: candidates (a)-(c) with the native real structure c.",
+   "evidence": "op CCDRFinitePath.fermionic-map-78 rows 4418; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4419",
+   "sublabel": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T4419",
+   "title": "Fermionic MAP verdict.",
+   "star": true,
+   "verdict": "NO_GO",
+   "path": "P7",
+   "struct": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-KD-1 @ 6ee648fc",
+   "result": "Fermionic MAP verdict: (a) Witt/Fock CONDITIONAL_ON[X-Witt splitting, graviGUT Lorentz embedding] (not native); (b) NO_GO_SCOPED (falsifier: Lorentz = weak ideal; form action not matched); (c) NO_GO_SCOPED (no native map). No candidate is NATIVE: native fermionic MAP NO_GO_SCOPED. T4266 / T4269 dependencies updated: the S3-S5 realisation and D1-1F need candidate (a) as a premise.",
+   "evidence": "op CCDRFinitePath.fermionic-map-78 rows 4416, 4417, 4418; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13) (SHARED.kd_map78)",
+   "next_dependency": "T4432",
+   "sublabel": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T4420",
+   "title": "Oriented-fold chirality on P1.",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P1",
+   "struct": [
+    "S8"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": "AD-17",
+   "prereg": "PR-FOLD-1 @ 6ee648fc",
+   "result": "Oriented-fold chirality on P1: the Spin(2m+1) -> Spin(2m) lemma (T4352) needs an oriented normal; CDT time orientation / foliation would supply it only through a proved MAP.CDT_dynamics -> P7 internal, which does not exist (T4170). Blocked; X27.FOLD remains a candidate / correspondence (COIN.CORR78.cdt_fold). Kappa / time reversal recorded only as frozen history.",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); docs/audit/CORRESPONDENCE_DICTIONARY.md",
+   "next_dependency": "MAP.CDT_dynamics->P7"
+  },
+  {
+   "task": "T4421",
+   "title": "Spin–taste structure under the foliation.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "Spin-taste under the foliation: Lambda(R^4) under the spatial SO(3) with the form action = 4.1 + 4.3 (spin-0 dim 4, spin-1 dim 12), commutant 32; under spin-left = 8 doublets (16 states spin 1/2), commutant 64; the form action is the spin + taste diagonal. Python identical.",
+   "evidence": "op CCDRFinitePath.fermionic-map-78 rows 4421; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4436"
+  },
+  {
+   "task": "T4422",
+   "title": "Statistics audit for the fermionic MAP.",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "path": "P7",
+   "struct": [
+    "S7"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-KD-1 @ 6ee648fc",
+   "result": "Statistics for the fermionic MAP: the fermionic carrier (W via candidate (a)) and the bosonic selector normal N_e = W / T share the representation space W; they are distinct carriers only with X20 (T4396).",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 4391; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none",
+   "conditional_on": "CONDITIONAL_ON[X20]"
+  },
+  {
+   "task": "T4423",
+   "title": "Yukawa structure with the mapped carrier.",
+   "star": false,
+   "verdict": "PARTIALLY_PROVEN",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-KD-1 @ 6ee648fc",
+   "result": "Yukawa structure with the mapped carrier: the allowed representation tensor is q (symmetric, unique at so10 level) paired with the Block D carrier; with candidate (a) this is a W x W x N_e* tensor. No native interaction; the g''-invariant tensor count is not computed.",
+   "evidence": "docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4424",
+   "title": "Independent Python cross-check of Block E.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Independent Python Block E: commutant of g'' 6, centralisers 2 / 3, so4_sigma commutant 32 and centraliser 15, W content 8 + 8, Fock grading 1 / 5 / 10, KD commutants 32 / 10 / 64 / 32, tr gamma5 = 0.",
+   "evidence": "tools/session78/check_independent78.py (checks T4416/T4417, T4416, T4417/T4421/T4436)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4425",
+   "title": "P1 MAP content for the fermionic carrier.",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P1",
+   "struct": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P1 MAP content for the fermionic carrier: the KD module lives on the CDT complex, but no proved MAP.CDT_dynamics -> P7 internal identifies its taste / spin data with internal directions; P1 contributes only through that missing map.",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "MAP.CDT_dynamics->P7"
+  },
+  {
+   "task": "T4426",
+   "title": "P8 / P9 rows for the fermionic MAP.",
+   "star": false,
+   "verdict": "NO_GO",
+   "path": "P8",
+   "struct": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-KD-1 @ 6ee648fc",
+   "result": "P8 / P9 fermionic MAP: the W-side algebra is SHARED, so the native-MAP no-go (T4419) applies verbatim via MAP.SHARED; P8 / P9 have no Kahler-Dirac module of their own. Scope: candidates (a)-(c).",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none",
+   "sublabel": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T4427",
+   "title": "Typed-graph update for the fermionic MAP.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Typed graph v13 Block E: SHARED.kd_map78 (NO_GO_SCOPED), correspondence nodes COIN.CORR78.kd_taste and COIN.CORR78.fock (label-only).",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4428",
+   "title": "Falsification watch for the fermionic MAP.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": "PR-KD-1 @ 6ee648fc",
+   "result": "Falsification watch Block E: falsifier flag raised for candidate (b) (Lorentz = internal weak so(4) ideal); recorded prominently in the falsifications file as a refuted identification (candidate rejected), not as a falsified Session 78 hypothesis.",
+   "evidence": "TASK4321_PLUS_FALSIFICATIONS.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4429",
+   "title": "Comparator isolation for the fermionic MAP.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Comparator isolation Block E: no comparator read.",
+   "evidence": "verify_session78 comparator check",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4430",
+   "title": "Decision-packet entry for the fermionic MAP.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Decision-packet entry: Q-78.P2 (adopt candidate (a) with an explicit splitting and graviGUT Lorentz embedding as the fermionic MAP?); candidate (b) is excluded by the falsifier.",
+   "evidence": "docs/audit/TASK4321_PLUS_AUTHOR_DECISION_PACKET_CONSEQUENCES.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4431",
+   "title": "Literature labels for the fermionic MAP.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Literature labels: Kahler-Dirac / staggered taste <-> T4421; graviGUT (Nesti-Percacci) <-> candidate (a); Pati-Salam so(6) <-> taste su(4); Furey / Boyle Witt decompositions <-> T4416.",
+   "evidence": "docs/audit/CORRESPONDENCE_DICTIONARY.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4432",
+   "title": "STRUCT S3–S5 realisation dependency per path.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": null,
+   "result": "STRUCT S3-S5 realisation dependency: S3-S5 content is native on W (Session 77 one-family spine); its realisation as fermion fields depends on the fermionic MAP (candidate (a), not native); the STRUCT78 S3-S5 statuses are unchanged (author NO_GO[UNDERDETERMINED], all-extensions CONDITIONAL on P7).",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4433",
+   "title": "Timing record for every task.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Timing of every Block E star task recorded (fermionic-map-78 0.4 s, dev JVM).",
+   "evidence": "docs/audit/TASK4321_PLUS_EVIDENCE_BUNDLE.json (timing)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4434",
+   "title": "Write the fermionic-MAP theorem chain.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Fermionic-MAP theorem chain written: candidates -> Lorentz compatibility -> chirality -> verdict.",
+   "evidence": "docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4435",
+   "title": "Block E summary.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Block E summary: no native fermionic MAP; Witt/Fock candidate conditional with graviGUT mixing; so4_sigma candidate falsified as Lorentz; no native chirality.",
+   "evidence": "SESSION78_REPORT_T4321_PLUS.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4436",
+   "title": "Spin–taste foliation route.",
+   "star": true,
+   "verdict": "NO_GO",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": "AD-6",
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "Spin-taste route: taste multiplicity 4 (spin-left commutant 32 = 2 x 4^2) does not commute with the twisted (form) rotations; KD taste index 0, every taste copy vector-like. No multiplicity space commuting with g'' and the rotations: NO_GO_SCOPED. Taste multiplicity is not a family count.",
+   "evidence": "op CCDRFinitePath.family-routes-78 rows 4436; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "T4439",
+   "sublabel": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T4437",
+   "title": "Crystallographic-direction route (Synthesis §21.2.2).",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": "AD-6",
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "Crystallographic route: no native repository object carries inequivalent high-symmetry directions linked to W (no point-group representation of a CDT spatial complex is registered). Control computation: hexagonal M-star (3 points) = A1 + E (commutant 2, one orbit), K-star and square X-star (2 points) = A1 + one 1-dim irrep; no continuum SO(2) acts on a star. Needed: a native point-group object with a MAP to the internal space.",
+   "evidence": "op CCDRFinitePath.family-routes-78 rows 4437; typed flow DAOModuleFlow; Session78CriticalDerivationTest; tools/session78/check_independent78.py",
+   "next_dependency": "native point-group object + MAP"
+  },
+  {
+   "task": "T4438",
+   "title": "Three-lines / SpatialDimensionBridge route.",
+   "star": true,
+   "verdict": "NO_GO",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": "AD-6",
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "Three lines / SpatialDimensionBridge: three spatial directions give a multiplicity space R^3 that is the vector of SO(3) (commutant 1), so copies of W indexed by directions rotate into each other and do not commute with spatial rotations; by line constancy there is one internal line per distinct-label component, not three independent copies. NO_GO_SCOPED.",
+   "evidence": "op CCDRFinitePath.family-routes-78 rows 4438; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.line-constancy-78 rows 14336; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4439",
+   "sublabel": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T4439",
+   "title": "Family verdict X16.P7.",
+   "star": true,
+   "verdict": "NO_GO",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": "AD-6",
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "Family verdict X16.P7: spin-taste NO_GO_SCOPED (vector-like), crystallographic BLOCKED (no native object), three lines NO_GO_SCOPED, same-line cohomology no multiplicity 3 (T4441); with Session 72-77 routes (index, grids, Peirce, same line) no route yields three chiral families. Final S72-S78 family ledger: all routes NO_GO_SCOPED or BLOCKED; no raw count of 3 promoted.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); op CCDRFinitePath.family-routes-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "T4451",
+   "sublabel": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T4440",
+   "title": "Group-level stabiliser component group (T4250 carried).",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P7",
+   "struct": [
+    "S2",
+    "S6"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": null,
+   "result": "pi0 of Stab_K(p) (third deferral, closed with an exact blocker): Lie-algebra data native (Stab_k(p) = 13 = derived 11 + centre 2; central kernel Z6 on W + A0, Session 77); the group-level component group needs the global form K = (Spin(10) x U(1)) / kernel and the stabiliser of p inside it, which the repository does not construct (only Lie algebras and their representations). The standard identification Stab_Spin(10)(pure spinor) = SU(5) would give pi0 = 1 but is external, not native.",
+   "evidence": "op CCDRFinitePath.line-stabiliser-78 rows 34332; typed flow DAOModuleFlow; Session78CriticalDerivationTest; Session 77 T4250",
+   "next_dependency": "native group-level construction of K"
+  },
+  {
+   "task": "T4441",
+   "title": "Same-line multiplicity on the reduced space.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "Same-line multiplicity: h0(P1, O(d)) = d + 1 for d >= 0 and h1 = -d - 1 for d <= -2 (d = -3..3: (0,2), (0,1), (0,0), (1,0), (2,0), (3,0), (4,0)); the normal pieces have t3r weights 0 (doublet) and -1/2 (triplet), giving degrees 0 and -+1 depending on the representative convention: h0 in {1} and {0, 2}. The only 3 is h0(T P1) = h0(O(2)) = the su(2)_R adjoint, not a family.",
+   "evidence": "op CCDRFinitePath.family-routes-78 rows 4441-10441; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.selector-normal-78 rows 4398; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4442",
+   "title": "Family integrality and anomalies per route.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S5",
+    "S6"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "Integrality and anomalies per route: no route survives with chiral multiplicity; the spin-taste control is vector-like (anomaly-free trivially); one W copy is anomaly-free (Session 77 T4268; T4377).",
+   "evidence": "op CCDRFinitePath.whitney-transport-78 rows 4377; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.family-routes-78 rows 4436; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4443",
+   "title": "Family symmetry and Yukawa space per surviving route.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "Family symmetry and Yukawa space: no surviving route; for the spin-taste control the commuting taste symmetry is u(4) on each chirality (commutant 32) and the Yukawa space is not defined without a MAP. No Yukawa matrices or masses inferred.",
+   "evidence": "op CCDRFinitePath.fermionic-map-78 rows 4417; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4444",
+   "title": "Independent Python cross-check of Block F.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Independent Python Block F: KD commutants and taste / form non-commutation, star permutation representations (commutant 2, one orbit each).",
+   "evidence": "tools/session78/check_independent78.py (checks T4417/T4421/T4436, T4437)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4445",
+   "title": "X16.P8 / X16.P9 rows.",
+   "star": false,
+   "verdict": "NO_GO",
+   "path": "P9",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": "AD-6",
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "X16.P8 / X16.P9: the P7 routes have no analogue on P8 / P9 own data (no KD module, no simplicial lines); the SHARED W algebra gives one copy. NO_GO_SCOPED for the listed routes.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none",
+   "sublabel": "NO_GO_SCOPED"
+  },
+  {
+   "task": "T4446",
+   "title": "Typed-graph update for families.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Typed graph v13 Block F: SHARED.family78 (NO_GO_SCOPED), P7.L5.families78 any-of(families77, family78), COIN.CORR78.crystal.",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4447",
+   "title": "Falsification watch for families.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": "PR-FAM-78 @ 6ee648fc",
+   "result": "Falsification watch Block F: 'three spatial lines give three families' refuted (vector multiplicity, line constancy); no falsification of a pre-registered hypothesis.",
+   "evidence": "TASK4321_PLUS_FALSIFICATIONS.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4448",
+   "title": "Statistics audit for families.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Statistics audit Block F: family candidates are fermionic-W multiplicities; bosonic selector copies are never counted.",
+   "evidence": "docs/audit/TASK4321_PLUS_STATISTICS_AUDIT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4449",
+   "title": "Comparator isolation for families.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Comparator isolation Block F: no comparator read.",
+   "evidence": "verify_session78 comparator check",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4450",
+   "title": "Literature labels for families.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Literature labels: Synthesis section 21.2.2 crystallographic directions <-> T4437 (control only); staggered tastes <-> T4436; Borel-Weil <-> T4441.",
+   "evidence": "docs/audit/CORRESPONDENCE_DICTIONARY.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4451",
+   "title": "STRUCT S6 per path.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": null,
+   "prereg": null,
+   "result": "STRUCT S6 per path: P7 author NO_GO[NO_GO_SCOPED|UNDERDETERMINED], all-extensions CONDITIONAL through the Session 77 any-of alternative (families77) while SHARED.family78 is NO_GO_SCOPED; P1 / P8 / P9 unchanged.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); tools/session78/check_independent78.py",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4452",
+   "title": "Decision-packet entry for X16.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-6",
+   "prereg": null,
+   "result": "Decision-packet entry X16: every S72-S78 route NO_GO_SCOPED or BLOCKED; X16.P7 remains target-shaped; no question for adoption.",
+   "evidence": "docs/audit/TASK4321_PLUS_AUTHOR_DECISION_PACKET_CONSEQUENCES.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4453",
+   "title": "Timing record for every task.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Timing of every Block F star task recorded (family-routes-78 0.03 s, dev JVM).",
+   "evidence": "docs/audit/TASK4321_PLUS_EVIDENCE_BUNDLE.json (timing)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4454",
+   "title": "Write the S6 ledger.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [
+    "S6"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "S6 ledger S72-S78 written (index, grids, Peirce, same line, spin-taste, crystallographic, three lines, cohomology).",
+   "evidence": "docs/audit/STRATEGY_CLOSEOUT_S74_S78.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4455",
+   "title": "Block F summary.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Block F summary: no family route; crystallographic route blocked for lack of a native object; pi0 blocked at group level.",
+   "evidence": "SESSION78_REPORT_T4321_PLUS.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4456",
+   "title": "P7 end-to-end structural typed flow.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P7 end-to-end structural typed flow: all ten *-78 operations reached through DAOModuleFlow typed flows in Session78CriticalDerivationTest (8 tests) inside the official focused run (55/55).",
+   "evidence": "op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/evidence/session78/focused_maven.log.txt",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4457",
+   "title": "Refinement robustness of integrated flow.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1",
+    "S2",
+    "S10"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": "PR-LINE-2 @ 6ee648fc",
+   "result": "Refinement robustness: line constancy holds on [3,3], [4,3], [4,4] (0 violations); refinement of [3,3] keeps A1, A3 and the line set (39365 / 39365) and the Whitney transport (39365).",
+   "evidence": "op CCDRFinitePath.line-constancy-78 rows 4336, 14336, 4349; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.whitney-transport-78 rows 4375; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4458",
+   "title": "P7 minimum premise set.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P7 minimum premise set (structural): A1 or (X22, X23b); X23a (AD-2); A3 (equal-label edges only); X10; X17-min (S10); X22-BG + X20 (S11-ALG carrier and statistics); fermionic MAP candidate (a) (S3-S5 realisation); X16.P7 (S6, target-shaped, no route). Correspondences (CDT fold, KD taste, Fock grading, octonionic unit) are labels only.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); docs/audit/STRATEGY_CLOSEOUT_S74_S78.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4459",
+   "title": "D1 assessment.",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P7",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-16",
+   "prereg": null,
+   "result": "D1 (structural SM with three families) not reached: S6 has no route (X16.P7 target-shaped) and the author-state STRUCT gate is BLOCKED on all paths.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "X16.P7"
+  },
+  {
+   "task": "T4460",
+   "title": "D1-1F assessment.",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "path": "P7",
+   "struct": [
+    "S1-S5",
+    "S7-S11"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": "AD-16",
+   "prereg": null,
+   "result": "D1-1F (one-family structural SM) as a classification only (AD-16): every component except S6 is native or reduces to the listed premises; D1-1F holds CONDITIONAL_ON the premise set; not a gate input.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13) (SHARED.d1_1f78)",
+   "next_dependency": "none",
+   "conditional_on": "CONDITIONAL_ON[A1 or (X22, X23b), X23a (AUTHOR_DEFINITION), A3, X10, X17-min, X22-BG, X20, fermionic MAP (X-Witt splitting + graviGUT Lorentz embedding)]"
+  },
+  {
+   "task": "T4461",
+   "title": "Structural SM theorem statement (one family).",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "path": "P7",
+   "struct": [
+    "S1-S5",
+    "S7-S11"
+   ],
+   "statistics": "FERMIONIC_W",
+   "author_decision": "AD-16",
+   "prereg": null,
+   "result": "Structural SM theorem (one family): given the premises, the selected background (e1, l) has stabiliser g'' = su(3) + su(2) + u(1)_Y (Y = -T3R + (B-L)/2), W carries one anomaly-free family with primitive hypercharges (6Y = -3, 2, -4, 1, 6, 0), the normal carrier supplies one H_d-like doublet with a d^c-like triplet companion and a unique g''-equivariant doublet projector, and Whitney transport gives Abelian solder-form data along P(l).",
+   "evidence": "docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md; op CCDRFinitePath.line-stabiliser-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.selector-normal-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none",
+   "conditional_on": "CONDITIONAL_ON[A1 or (X22, X23b), X23a (AUTHOR_DEFINITION), A3, X10, X17-min, X22-BG, X20, fermionic MAP (X-Witt splitting + graviGUT Lorentz embedding)]"
+  },
+  {
+   "task": "T4462",
+   "title": "What the theorem does not say.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "What the theorem does not say: no dynamics, masses, mixing, vacuum, coupling values, three families, native chirality, native fermionic MAP or native selection; the premises are not derived.",
+   "evidence": "docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4463",
+   "title": "P7 exotics, algebraic fates.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S11"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P7 exotics (algebraic fates): the d^c-like normal triplet (6Y 2) and its A0* image (B-L 2/3); no g''-invariant cubic triplet term (18y = 6); fates are structural only.",
+   "evidence": "op CCDRFinitePath.selector-normal-78 rows 16394, 4402; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4464",
+   "title": "P8 row.",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P8",
+   "struct": [
+    "S1",
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P8 row: no interpolation and no selected background on causal-set data (T4186): the Session 78 reductions and the normal carrier are undefined on P8 own data.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "P8 interpolation structure"
+  },
+  {
+   "task": "T4465",
+   "title": "P8 STRUCT row.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P8",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P8 STRUCT row: author gate BLOCKED (11 blocking components, all NO_GO); all-extensions S1, S2, S11 NO_GO[NO_GO_SCOPED], S3-S10 CONDITIONAL; gate BLOCKED (Java gate = Python re-propagation).",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); tools/session78/check_independent78.py",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4466",
+   "title": "P9 row.",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P9",
+   "struct": [
+    "S2"
+   ],
+   "statistics": "BOSONIC_SELECTOR",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P9 row: the octonionic-unit form of the line needs a unit datum outside l (T4339 (ii)-(iii)); P9 has no native unit (T4295), so the line is not defined from P9 own data.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); op CCDRFinitePath.octonion-unit-78 rows 24339; typed flow DAOModuleFlow; Session78CriticalDerivationTest",
+   "next_dependency": "native octonionic unit"
+  },
+  {
+   "task": "T4467",
+   "title": "P9 STRUCT row.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P9",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P9 STRUCT row: author gate BLOCKED (11 blocking components); all-extensions S1, S2 NO_GO[UNDERDETERMINED], S11 NO_GO[NO_GO_SCOPED], S3-S10 CONDITIONAL; gate BLOCKED.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); tools/session78/check_independent78.py",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4468",
+   "title": "P1 MAP content.",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "path": "P1",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "GEOMETRIC",
+   "author_decision": null,
+   "prereg": null,
+   "result": "P1 MAP content: P1 enters only through MAP.CDT_dynamics -> P7 internal, which is not proved (T4170, T4420, T4425); CDT orientation / foliation are correspondences only.",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "MAP.CDT_dynamics->P7"
+  },
+  {
+   "task": "T4469",
+   "title": "Cross-path table.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Cross-path table (P1 / P7 / P8 / P9): differences trace to own data (interpolation only on P7; unit on P9; order on P8; P1 via the missing MAP).",
+   "evidence": "docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4470",
+   "title": "Typed-graph update for integration.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Typed graph v13 integration: 1091 nodes, 2304 edges, 61 EXT, 0 violations, 79 Session 78 nodes, 0 Session 77 status changes; SHARED.d1_1f78 outside every STRUCT cone.",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4471",
+   "title": "Independent re-propagation of integrated STRUCT table.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "P7",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Independent re-propagation (Python graph71.Ev) of all 1091 nodes in author and all-extension modes equals the Java statuses; STRUCT78 gates not DERIVED; 6 CORRESPONDENCE nodes with no dependants.",
+   "evidence": "tools/session78/check_independent78.py (check T4474)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4472",
+   "title": "Strategy close-out S74–S78.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Strategy close-out S74-S78: the four bottlenecks (selection, connection, carrier, families) end as: selection CONDITIONAL on A1 / A3 / X10 / X23a (line constancy proven, reduction exact); S10 CONDITIONAL_ON[X17-min]; S11-ALG CONDITIONAL_ON[X22-BG, X20]; S6 NO_GO_SCOPED / BLOCKED. D1 not reached; D1-1F conditional classification; D2 / D3 not reached.",
+   "evidence": "docs/audit/STRATEGY_CLOSEOUT_S74_S78.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4473",
+   "title": "Next-phase register.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Next-phase register: (1) author decisions Q-78.P1 (X22-BG + X20), Q-78.P2 (fermionic MAP (a)), Q-77.2 (A3); (2) native group-level K for pi0; (3) a native point-group object for the crystallographic route; (4) MAP.CDT_dynamics -> P7; (5) dynamics only after a new author decision lifting AD-13.",
+   "evidence": "docs/audit/STRATEGY_CLOSEOUT_S74_S78.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4474",
+   "title": "Comparator isolation for integration.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Comparator isolation for integration: comparator read only by Session71StructGate.comparator(); mutation test (tampered witness) gives comparator code 2 and blocks S1.",
+   "evidence": "verify_session78 comparator check; Session78CriticalDerivationTest.blockHTypedGraphV13AndStruct78",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4475",
+   "title": "Block G summary.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "P7",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Block G summary: one-family structural theorem conditional on an explicit premise set; D1 not reached; strategy S74-S78 closed.",
+   "evidence": "SESSION78_REPORT_T4321_PLUS.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4476",
+   "title": "Evaluate STRUCT for all nine paths.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "CROSS_PATH",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "STRUCT for all nine paths (Java gate, Python re-propagated): gate BLOCKED on P1-P9 in author and all-extensions modes (all-extensions blockers: S11 NO_GO via inherited Session 71-72 nodes on P7-P9, S1/S2 on P8 / P9, S9 and S11 OPEN on P1); no change versus Session 77.",
+   "evidence": "op CCDRFinitePath.struct-gate-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; op CCDRFinitePath.typed-graph-78; typed flow DAOModuleFlow; Session78CriticalDerivationTest; docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); tools/session78/check_independent78.py",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4477",
+   "title": "Minimum STRUCT repair sets.",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "path": "CROSS_PATH",
+   "struct": [
+    "S1-S11"
+   ],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Minimum STRUCT repair sets per active path written to the scenario matrix (all-extension tags and blocking nodes); new Session 78 alternatives (X22-BG + X20 for S11, X-MAXISO / X27.FOLD for S1 / S2) do not change any author outcome.",
+   "evidence": "docs/audit/TASK4321_PLUS_SCENARIO_MATRIX.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4478",
+   "title": "Regenerate typed graph and path statuses.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Typed graph v13 regenerated by mathematics.topology.Session78TypedGraph from the official clean compile; nine PATH_STATUS blocks regenerated.",
+   "evidence": "docs/audit/TASK4321_PLUS_TYPED_GRAPH.json (Session78TypedGraph v13); docs/derivations/CDT_EJP/PATH_STATUS.md (and the eight other PATH_STATUS files)",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4479",
+   "title": "Finalise register v13 and Decision Packet v11.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": "AD-14..AD-17",
+   "prereg": null,
+   "result": "Register v13 finalised (X22_CFG, X22_BG, X_MAXISO, X27_FOLD added with adoption NONE; no adoption change); Decision Packet v11 consequences written separately (packet itself unchanged).",
+   "evidence": "docs/audit/TASK4321_PLUS_EXTENSION_REGISTER.json; docs/audit/TASK4321_PLUS_AUTHOR_DECISION_PACKET_CONSEQUENCES.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4480",
+   "title": "Write the main structural report.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Main structural report written.",
+   "evidence": "docs/audit/TASK4321_PLUS_STRUCTURAL_SM_REPORT.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4481",
+   "title": "Write mathematical and evidence artifacts.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Mathematical and evidence artifacts written: mathematical results, selection reduction, stabiliser conventions, correspondence dictionary, gap register, scenario matrix, proof dependencies, evidence bundle, statistics audit.",
+   "evidence": "docs/audit/TASK4321_PLUS_*",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4482",
+   "title": "Write task, blocker and falsification records.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Task, blocker and falsification records written (170 records, verbatim titles, closed enum, path budget).",
+   "evidence": "TASK4321_PLUS_TASK_RECORDS.json; TASK4321_PLUS_BLOCKER_REGISTER.json; TASK4321_PLUS_FALSIFICATIONS.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4483",
+   "title": "One final clean offline compile.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "One clean offline compile (mvn -o -q clean test-compile): exit 0 in 21.8 s.",
+   "evidence": "docs/audit/evidence/session78/compile_official.meta",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4484",
+   "title": "One final focused Maven invocation.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "One focused Maven invocation (Session 78 + Session 77-71 critical tests + catalogue registration test): 55/55, exit 0 in 254.6 s.",
+   "evidence": "docs/audit/evidence/session78/focused_maven.meta",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4485",
+   "title": "One final verifier invocation.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "One verifier invocation (tools/session78/verify_session78.py --bundle session78.bundle); result recorded in verify_session78.json and the verification summary.",
+   "evidence": "docs/audit/evidence/session78/verify_session78.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4486",
+   "title": "Registration, catalogue and coverage checks.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Registration, catalogue and coverage: 10 *-78 operations registered in CCDRFinitePathSession78Operations, catalogue rows after struct-gate-77, coverage manifest records; catalogue registration test passed in the focused run.",
+   "evidence": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession78Operations.java; mathematics-coverage.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4487",
+   "title": "Update project documentation in place.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "README, CCDR_MASTER_CHECKPOINT, SM_DERIVATION_PROGRESS and SM_DERIVATION_STATUS updated in place (Session 77 entries marked historical).",
+   "evidence": "README.md; CCDR_MASTER_CHECKPOINT.md; SM_DERIVATION_PROGRESS.md; SM_DERIVATION_STATUS.json",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4488",
+   "title": "Write Session 78 report and handoff.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Session 78 report and handoff written.",
+   "evidence": "SESSION78_REPORT_T4321_PLUS.md; SESSION78_HANDOFF.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4489",
+   "title": "Final commits, diff and delivery.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Final commits S78-RESULTS and verifier record on top of Commit 1; session78.bundle (prerequisite f4cdfe22) with refs session74-77; full git-archive ZIP and patch text.",
+   "evidence": "SESSION78_HANDOFF.md; docs/audit/UPLOAD_CHECKLIST.md",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4490",
+   "title": "Confirm archive hygiene and next pointer.",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "path": "CROSS_PATH",
+   "struct": [],
+   "statistics": "NOT_APPLICABLE",
+   "author_decision": null,
+   "prereg": null,
+   "result": "Archive hygiene confirmed (git status clean before bundling; pax_global_header absent; upload manifest); next pointer T4491.",
+   "evidence": "docs/audit/UPLOAD_CHECKLIST.md; docs/audit/UPLOAD_MANIFEST.json",
+   "next_dependency": "none"
+  }
+ ]
+}

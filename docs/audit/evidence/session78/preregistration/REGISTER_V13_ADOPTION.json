@@ -1,0 +1,81 @@
+{
+ "schema": "extension-register v13 (pre-registration snapshot; adoption states only)",
+ "session": 78,
+ "carried_from_v12": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL (alpha > 7/12)",
+  "X4": "ADOPTED",
+  "X23a.P7": "AUTHOR_DEFINITION (AD-2)",
+  "NATIVE_RESOLUTION": [
+   "X11",
+   "X15",
+   "X19"
+  ],
+  "NONE": [
+   "X10-SEL",
+   "X16.Pk",
+   "X17",
+   "X20.Pk",
+   "X22.Pk",
+   "X23b.Pk",
+   "X24.P1",
+   "X25",
+   "A1.P7",
+   "A3.P7",
+   "S11-DYN"
+  ],
+  "X26.P7": "frozen dynamics register (AD-13); no entry evaluated"
+ },
+ "ad7": {
+  "X13": "representative convention",
+  "X10": "representative convention only; X10-SEL open",
+  "X8": "alias under X16.P1",
+  "X9": "frozen",
+  "Y1": "frozen",
+  "X1b": "symbolic",
+  "X7b": "physical; NONE",
+  "X2": "not adopted"
+ },
+ "new": {
+  "X-MAXISO.P7": {
+   "adoption": "NONE (AD-15 NO)",
+   "meaning": "every vertex star lies in the preregistered maximal non-constant isotropy stratum (criterion X of PR-MAXISO-1, star by star)",
+   "disclosure": "look-elsewhere: criterion X was one of three Session 77 criteria (X, Michel M, principal P) and the only one reported to select the one-line type"
+  },
+  "X27.FOLD.P7": {
+   "adoption": "NONE (AD-17 limited)",
+   "meaning": "one fold address per reduction step: per vertex a unit direction n_v in a specified imaginary-unit sphere with orientation epsilon_v; exact candidates fixed in PR-FOLD-1",
+   "rule": "cannot redefine the CCDR hard core; never native evidence"
+  },
+  "X22-BG.P7": {
+   "adoption": "NONE (AD-14 evaluate both, adopt neither)",
+   "meaning": "purity as a selected-background condition: ambient W-valued bosonic selector field space retained, background constrained to the pure cone, transverse variations allowed",
+   "contrast": "X22-CFG: every configuration restricted to the cone (variations tangent)"
+  }
+ },
+ "status_systems": {
+  "task_verdicts": [
+   "PROVEN_AND_IMPLEMENTED",
+   "PROVEN_COMPUTER_ASSISTED",
+   "PARTIALLY_PROVEN",
+   "CONDITIONAL",
+   "NUMERICAL",
+   "FALSIFIED",
+   "NO_GO",
+   "BLOCKED_WITH_EXACT_REASON",
+   "OPEN"
+  ],
+  "struct_components": [
+   "NATIVE",
+   "ORBIT_INVARIANT",
+   "CONDITIONAL_ON[...]",
+   "NO_GO",
+   "OPEN"
+  ],
+  "report_classifications": [
+   "D1: STRUCTURAL_SM_CONDITIONAL(P7)",
+   "D1-1F (AD-16, classification only)"
+  ]
+ },
+ "correspondence_rule": "CORRESPONDENCE edges (Synthesis v3.9 dictionary) are labels, never MAPs, never feed STRUCT"
+}

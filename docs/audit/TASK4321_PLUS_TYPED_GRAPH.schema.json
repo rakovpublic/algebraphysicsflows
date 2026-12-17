@@ -1,0 +1,108 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Session 78 nine-path typed graph v13 (Java export)",
+ "type": "object",
+ "required": [
+  "session",
+  "n_nodes",
+  "n_edges",
+  "violations",
+  "extensions",
+  "struct_table",
+  "nodes"
+ ],
+ "properties": {
+  "session": {
+   "const": 78
+  },
+  "n_nodes": {
+   "type": "integer"
+  },
+  "n_edges": {
+   "type": "integer"
+  },
+  "violations": {
+   "type": "array"
+  },
+  "extensions": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "struct_table": {
+   "type": "object",
+   "required": [
+    "comparator_available",
+    "states",
+    "choices"
+   ]
+  },
+  "nodes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "session",
+     "path",
+     "layer",
+     "regime",
+     "kind",
+     "own_claim",
+     "all_of",
+     "any_of",
+     "continuum_required",
+     "adoption",
+     "resolution",
+     "orbit",
+     "michel",
+     "struct",
+     "status_author",
+     "status_all_extensions",
+     "status_no_extension"
+    ],
+    "properties": {
+     "own_claim": {
+      "enum": [
+       "PROVED",
+       "INPUT",
+       "NUMERICAL",
+       "FALSIFIED",
+       "NO_GO_SCOPED",
+       "UNDERDETERMINED",
+       "BLOCKED",
+       "OPEN"
+      ]
+     },
+     "adoption": {
+      "enum": [
+       "-",
+       "NONE",
+       "PROVISIONAL",
+       "ADOPTED"
+      ]
+     },
+     "resolution": {
+      "enum": [
+       "-",
+       "NATIVE_RESOLUTION"
+      ]
+     },
+     "status_author": {
+      "enum": [
+       "DERIVED",
+       "CONDITIONAL",
+       "NUMERICAL",
+       "FALSIFIED",
+       "NO_GO_SCOPED",
+       "UNDERDETERMINED",
+       "BLOCKED",
+       "OPEN"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

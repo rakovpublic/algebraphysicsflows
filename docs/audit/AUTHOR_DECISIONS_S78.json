@@ -1,0 +1,51 @@
+{
+ "session": 78,
+ "source": "docs/prompts/SESSION78_PROMPT_T4321-T4490.md section 0.15 (verbatim) and section 0.7 (register v13)",
+ "given_utc": "2026-12-17",
+ "binding": true,
+ "section_0_15_verbatim": "### 0.15 Author Decision Inputs — binding\n\nCommit verbatim as `docs/audit/AUTHOR_DECISIONS_S78.json`. Every dependent task records its branch.\n\n**Carried decisions:**\n\n| ID | Binding decision |\n|---|---|\n| AD-1 | Saturation does not imply purity. |\n| AD-2 | X23a is an author definition (affine Whitney interpolation); it is not retroactively native. |\n| AD-3 | Historical only; superseded for the operative structural gate by AD-11. Preserve old records. |\n| AD-4 | X25 `NONE`; native carrier must be proved before use. |\n| AD-5 | X17 not adopted. |\n| AD-6 | Native family search; no three-copy adoption. |\n| AD-7 | Consolidation in §0.7. |\n| AD-8 | Links are not native unless path, section and connection are derived from the path's data. |\n| AD-9 | Free signs stay open in X26.P7; no new sign work in this session. |\n| AD-10 | Induced actions are historical only; no induced-action work in this session. |\n| AD-11 | YES: S11-ALG is the structural gate. Scenario A is S11-DYN, unpassed. A native carrier and complete inventory are required. |\n| AD-12 | NO: labels are not pure by definition; A1 is not a definition. A later full-field definition would be `AUTHOR_DEFINITION`, never native. |\n| AD-13 | Structural mode; no new dynamics. |\n\n**New decisions (binding defaults for Session 78):**\n\n| ID | Question | Binding answer |\n|---|---|---|\n| AD-14 | Is purity a constraint on all configurations (X22-CFG) or only on the selected background (X22-BG)? | **Evaluate both branches; adopt neither.** X22-CFG: variations tangent to the cone; still test tangent representation. X22-BG: ambient W-valued bosonic selector space retained, selected background pure; test normal fluctuations as a candidate bosonic carrier. X22-BG is not automatically native. |\n| AD-15 | Adopt X-MAXISO as the source of A3? | **NO.** Test exactly what it implies, all admitted star types and the look-elsewhere issue. Keep adoption `NONE`. |\n| AD-16 | Accept D1-1F as a close-out report classification? | **YES, classification only.** S6 remains separately reported and unchanged; D1 is still reported independently. D1-1F is never a gate promotion or a derived-SM claim. |\n| AD-17 | May the fold-address picture enter as a labelled dictionary and as a candidate extension? | **YES, limited.** Synthesis dictionary as `CORRESPONDENCE` only; X27.FOLD is preregistered and tested, adoption `NONE`. It cannot redefine the CCDR hard core. |\n\nThese decisions do not authorize any unlisted adoption. Every task states the applicable AD-14 branch and the AD-15 / AD-17 status. Only the author can change adoption states.",
+ "decisions": {
+  "AD-1": "Saturation does not imply purity.",
+  "AD-2": "X23a is an author definition (affine Whitney interpolation); it is not retroactively native.",
+  "AD-3": "Historical only; superseded for the operative structural gate by AD-11. Preserve old records.",
+  "AD-4": "X25 NONE; native carrier must be proved before use.",
+  "AD-5": "X17 not adopted.",
+  "AD-6": "Native family search; no three-copy adoption.",
+  "AD-7": "Consolidation in section 0.7.",
+  "AD-8": "Links are not native unless path, section and connection are derived from the path's data.",
+  "AD-9": "Free signs stay open in X26.P7; no new sign work in this session.",
+  "AD-10": "Induced actions are historical only; no induced-action work in this session.",
+  "AD-11": "YES: S11-ALG is the structural gate. Scenario A is S11-DYN, unpassed. A native carrier and complete inventory are required.",
+  "AD-12": "NO: labels are not pure by definition; A1 is not a definition. A later full-field definition would be AUTHOR_DEFINITION, never native.",
+  "AD-13": "Structural mode; no new dynamics.",
+  "AD-14": {
+   "question": "Is purity a constraint on all configurations (X22-CFG) or only on the selected background (X22-BG)?",
+   "answer": "EVALUATE BOTH BRANCHES; ADOPT NEITHER",
+   "detail": "X22-CFG: variations tangent to the cone; still test tangent representation. X22-BG: ambient W-valued bosonic selector space retained, selected background pure; test normal fluctuations as a candidate bosonic carrier. X22-BG is not automatically native.",
+   "author_state": "NONE"
+  },
+  "AD-15": {
+   "question": "Adopt X-MAXISO as the source of A3?",
+   "answer": "NO",
+   "detail": "Test exactly what it implies, all admitted star types and the look-elsewhere issue. Keep adoption NONE.",
+   "author_state": "NONE"
+  },
+  "AD-16": {
+   "question": "Accept D1-1F as a close-out report classification?",
+   "answer": "YES, classification only",
+   "detail": "S6 remains separately reported and unchanged; D1 is still reported independently. D1-1F is never a gate promotion or a derived-SM claim."
+  },
+  "AD-17": {
+   "question": "May the fold-address picture enter as a labelled dictionary and as a candidate extension?",
+   "answer": "YES, limited",
+   "detail": "Synthesis dictionary as CORRESPONDENCE only; X27.FOLD is preregistered and tested, adoption NONE. It cannot redefine the CCDR hard core.",
+   "author_state": "NONE"
+  }
+ },
+ "provenance": {
+  "AD-1..AD-13": "carried unchanged from AUTHOR_DECISIONS_S77.json (AD-3 historical, superseded by AD-11)",
+  "AD-14..AD-17": "author answers of 17 Dec 2026 given for Session 78; binding defaults in prompt section 0.15"
+ },
+ "branch_rule": "Every dependent task records its AD-14 branch (X22-CFG / X22-BG / author state) and the AD-15 / AD-17 status. Computation never changes an adoption state.",
+ "rule": "These decisions do not authorize any unlisted adoption. Only the author can change adoption states."
+}

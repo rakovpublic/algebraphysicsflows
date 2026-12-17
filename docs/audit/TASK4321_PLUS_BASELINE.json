@@ -1,0 +1,41 @@
+{
+ "session": 78,
+ "input_head_live": "f4cdfe2273911aa6317d2e5d37b75730274c70df",
+ "branch": "ccdr-derivation-audit",
+ "preregistration_commit": "6ee648fcd96c265fbd4b6b832f97085b2fb7fd9a",
+ "session77_tip": "cd82deed32df3bdc7bd0b67a914ef0b5cf2a9637",
+ "session77_results_commit": "9bec4f9b2744d75e4bfe2ab52cdc764efb248466",
+ "session77_prereg_commit": "58f39808a52fcc456d476149d381f2c1e009328d",
+ "session77_recovery": "EXACT from session77.bundle (tip cd82deed); merged as second parent of the prereg commit; refs session74/75/76-results fetched",
+ "upload_hygiene": {
+  "pax_global_header": "absent from tree, index and worktree",
+  "hygiene_only_paths_vs_live": 43
+ },
+ "source_hashes": {
+  "docs/prompts/SESSION78_PROMPT_T4321-T4490.md": "9688f4381aed533021bcaad6390acb2a543afc2f278896d8b1b352a24d95fa31",
+  "docs/audit/AUTHOR_DECISIONS_S78.json": "67213cfcc573c294b8be6e9a8c5c694ab2b3190054d8ed0e396a058f4ca89f25",
+  "docs/audit/STRUCTURAL_MODE_S78.md": "597c4a01f06702d9f4f94ec0752935be6e0959fe60e86bef96c85f03f29dcf76",
+  "groupimp/pom.xml": "9375178c5e3551015c23d28be82e6d23bde86e3dbb4411bb1aedf9a35a728e6e"
+ },
+ "session77_verification_recorded": {
+  "compile": "21.7 s exit 0",
+  "focused": "47/47 in 344.1 s",
+  "python": "21/21",
+  "verify77": "13/13",
+  "operations": 4260,
+  "typed_graph_v12": "1012 nodes / 2080 edges / 0 violations"
+ },
+ "starting_struct": "identical to Session 77: gate BLOCKED on all nine paths (author and all-extensions)",
+ "toolchain": {
+  "jdk": "17.0.21.1",
+  "maven": "3.9.11",
+  "mode": "offline (-o)"
+ },
+ "verification_budget_plan": [
+  "one clean offline compile",
+  "one focused Maven invocation (S78 + S77/76/75/74/73/72/71 critical + catalogue)",
+  "one [4,4] line-constancy evidence run",
+  "one check_independent78.py run",
+  "one verify_session78.py run"
+ ]
+}
