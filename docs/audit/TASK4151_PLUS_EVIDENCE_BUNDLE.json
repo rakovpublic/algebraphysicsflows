@@ -1,0 +1,94 @@
+{
+ "session": 77,
+ "evidence": [
+  {
+   "path": "docs/audit/evidence/session77/compile_official.log.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "docs/audit/evidence/session77/compile_official.meta",
+   "sha256": "6960470f09f00b72665d074bb52cd7e310567d8c220f2dd182c8e6f31db15471",
+   "bytes": 387
+  },
+  {
+   "path": "docs/audit/evidence/session77/focused_maven.log.txt",
+   "sha256": "76ff095e2bb4ba43a85a75490fbbe82fd385a8c08905609bdf5d224e14c07cb7",
+   "bytes": 3535
+  },
+  {
+   "path": "docs/audit/evidence/session77/focused_maven.meta",
+   "sha256": "a3968067fd18e2ba29a659ab96c657f423d069f140295ffadcd0a0702196b629",
+   "bytes": 955
+  },
+  {
+   "path": "docs/audit/evidence/session77/typed_graph_export.meta",
+   "sha256": "69b7d43b9816185c577ad7f02764360ba4430e5da52815fa61b127e760ea933e",
+   "bytes": 291
+  },
+  {
+   "path": "docs/audit/evidence/session77/check_independent77.json",
+   "sha256": "7ab10e0cd5351693c046abc816d0ec741d8b98f102ce3f7f16075b6ed455d0ee",
+   "bytes": 4866
+  }
+ ],
+ "preregistration_files": [
+  {
+   "path": "docs/audit/evidence/session77/preregistration/PR-AX-1.md",
+   "sha256": "f6714e68670e2353c72bc5584db3653051c76730fa65cfe9dcc7a49c2b72c225",
+   "bytes": 2882
+  },
+  {
+   "path": "docs/audit/evidence/session77/preregistration/PR-CONN-1.md",
+   "sha256": "fd1efec49480efd47309d423c3c42de606c2a2baf56938611c0ce00216dab563",
+   "bytes": 2650
+  },
+  {
+   "path": "docs/audit/evidence/session77/preregistration/PR-FAM-77.md",
+   "sha256": "5e8389cd7c1f0fbc83b19db89f35bba9e634892c9fbdcffed730779143bb245b",
+   "bytes": 2430
+  },
+  {
+   "path": "docs/audit/evidence/session77/preregistration/PR-HC-1.md",
+   "sha256": "01010c855652a001030c66c941b455a50af65f6820ec5b919e7721d05cb79f58",
+   "bytes": 2268
+  },
+  {
+   "path": "docs/audit/evidence/session77/preregistration/PR-LINE-1.md",
+   "sha256": "261208ba5788eda3cff7227e33102226350910d5890e9089f04d19474872f273",
+   "bytes": 2271
+  },
+  {
+   "path": "docs/audit/evidence/session77/preregistration/PR-SEL-ALG.md",
+   "sha256": "9086daa433b2075c9b37a7e4a65a9950d758c2c028a1267bfa4f5ac74e740e51",
+   "bytes": 4027
+  },
+  {
+   "path": "docs/audit/evidence/session77/preregistration/REGISTER_V12_ADOPTION.json",
+   "sha256": "44492c0d6647daee081d831d26e83e8ac1ad0a7411be00e339852e97c02759e7",
+   "bytes": 1847
+  }
+ ],
+ "preregistration_ledger": {
+  "path": "docs/audit/TASK4151_PLUS_PREREGISTRATION_LEDGER.json",
+  "sha256": "7ece3f8e4ad4791160fdfa0b6e1421f7ba308a7cb917d05c5887ccb7eeeeb765",
+  "bytes": 7478
+ },
+ "timing": {
+  "source": "development runs of the registered operations through DAOModuleFlow typed flows (one JVM, JDK 17, -Xmx3g); official Maven timing in focused_maven.meta",
+  "all 14 *-77 operations, every mode (one JVM)": 17.7,
+  "polarisation-77": 3.6,
+  "hard-core-line-77 (four strips)": 3.2,
+  "isotropy-strata-77": 2.9,
+  "composite-connection-77": 3.6,
+  "composite-carriers-77": 0.1,
+  "family-index-77": 0.7,
+  "peirce-copies-77": 0.3,
+  "one-family-spine-77": 0.3,
+  "typed-graph-77": 1.1,
+  "Session77CriticalDerivationTest (dev JUnitCore run before the official Maven run)": 17.2
+ },
+ "comparator_isolation": "verify_session77 check 7 (grep + mutation)",
+ "independent_python": "docs/audit/evidence/session77/check_independent77.json",
+ "verifier": "docs/audit/evidence/session77/verify_session77.json (written by the single verifier run)"
+}

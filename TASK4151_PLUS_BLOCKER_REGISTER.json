@@ -1,0 +1,36 @@
+{
+ "session": 77,
+ "blocked": [
+  {
+   "task": "T4226",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "S11-DYN inventory: ALGEBRAIC_PROTECTION_CANDIDATE (P_D) but NO_NATIVE_PROTECTION (no symmetry forces a doublet kernel). Exact blocker: mass ordering / dynamics frozen by AD-13; deferred to S11-DYN.",
+   "next_dependency": "S11-DYN"
+  },
+  {
+   "task": "T4278",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P1 MAP supplies Kaehler-Dirac and foliation, not a chiral carrier: no map from KD tastes to the W content.",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4289",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "D1 not reached: S6 needs X16 (target-shaped) and the gate evaluates BLOCKED in author mode.",
+   "next_dependency": "T4321"
+  },
+  {
+   "task": "T4291",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "kappa as time reversal: no relation derivable without a native fermionic carrier map.",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4168(b)",
+   "verdict": "BLOCKED_WITH_EXACT_REASON (sub-item)",
+   "reason": "octonionic-unit characterisation needs a complex unit of O in the repository Albert model; none is native",
+   "next_dependency": "native unit or author definition"
+  }
+ ],
+ "open": []
+}

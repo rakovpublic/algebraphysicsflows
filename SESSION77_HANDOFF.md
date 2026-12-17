@@ -1,0 +1,14 @@
+# Session 77 handoff
+
+**Session 77 CURRENT (T4151–T4320) — input `d2861775`, structural mode (2026-12-17):** **SM NOT_DERIVED; STRUCT BLOCKED on all nine paths (author baseline and all-extensions); 0/54 N-gates; no three-family claim; D1 not reached.** Block B: theorem A1 ⇔ X22 + X23b-edge ⇔ X22 + B-admissibility for the X23a interpolant (exact polarisation identity); no native source for e1 / J / l / p or E22; the hard core admits multi-line stars, so A3 is an explicit premise (Session 75 implicit premise found); criterion (X) selects the one-line orbit type, Michel criticality does not. Block C: homogeneous-space connection data native (complement non-unique, curvature rank 13); S10 CONDITIONAL_ON[X17-min]. Block D: selector composites are triplet-only, no native bosonic doublet carrier (X25 NONE); S11-ALG projector P_D = (36Y² − 4)/5 native on A0 → S11-ALG CONDITIONAL_ON[X25]; S11-DYN deferred. Block E: index / grid / Peirce routes give one or overlapping copies (NO_GO_SCOPED). Block F: six-sector content, primitive lattice hypercharge (6Y = −3, 2, −4, 1, 6, 0), anomalies vanish, B−L — matter realisation CONDITIONAL on a fermionic MAP. +14 operations (4246 -> 4260).
+
+**Verification:** compile clean offline, exit 0, 21.7 s; focused Maven PASS 47/47, exit 0, 344.1 s; independent Python 21/21; verify_session77 PASS 13/13. Full suites NOT_RUN_RESOURCE_LIMIT. CI_NOT_RUN — Co-Scientist cannot launch CI in this session.
+
+- Next task pointer: **T4321**. Next: T4321 — a native source (or an author decision) for A3 / A1, then a native bosonic A0 carrier (X25) and a fermionic MAP for the W content.
+- Commits: S77-PREREG `58f39808` (prompt, AUTHOR_DECISIONS_S77.json, STRUCTURAL_MODE_S77.md, 6 principle files, register v12 snapshot, packet v10, ledger; hygiene merge with the Session 76 tip `202e9853` as second parent; no code) on `d2861775`; result commit S77-RESULTS on top.
+- Primary delivery: `session77.bundle` = `55cbaaf..HEAD` plus refs `session76-results` (202e9853), `session75-results` (4a80296a) and `session74-results` (92de968e). Import: `git fetch session77.bundle ccdr-derivation-audit:session77 && git merge --ff-only session77`.
+- Fallback: changed-files ZIP overlay (no Git ancestry, no pax_global_header) + patch text; after upload run `python3 tools/session77/upload_manifest.py check docs/audit/UPLOAD_MANIFEST.json .` (see `docs/audit/UPLOAD_CHECKLIST.md`).
+- Adoption states: unchanged. New EXT nodes A1.P7, A3.P7, S11_ALG, S11_DYN with adoption NONE; X17, X25, X16.P7 NONE; X26.P7 frozen (AD-13).
+- Decision questions Q-77.1..Q-77.4: `docs/audit/TASK4151_PLUS_AUTHOR_DECISION_PACKET_CONSEQUENCES.md`.
+- Verifier: `python3 tools/session77/verify_session77.py --bundle session77.bundle`.
+- Upload hygiene: `cp tools/hooks/pre-commit .git/hooks/ && chmod +x .git/hooks/pre-commit`; never re-add `pax_global_header`.

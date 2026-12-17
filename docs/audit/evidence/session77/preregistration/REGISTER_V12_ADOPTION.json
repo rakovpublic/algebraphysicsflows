@@ -1,0 +1,52 @@
+{
+ "schema": "extension-register v12 (pre-registration snapshot; adoption states only)",
+ "session": 77,
+ "carried_from_v11": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL (alpha > 7/12)",
+  "X4": "ADOPTED",
+  "X23a.P7": "AUTHOR_DEFINITION (AD-2)",
+  "NATIVE_RESOLUTION": [
+   "X11",
+   "X15",
+   "X19"
+  ],
+  "X22.Pk": "NONE",
+  "X23b.Pk": "NONE",
+  "X24.P1": "NONE",
+  "X25": "NONE (AD-4)",
+  "X10-SEL": "NONE (open)",
+  "X17": "NONE (AD-5; X17-min conditional only)",
+  "X26.P7": "NONE (frozen dynamics register, AD-13; no new entries evaluated)"
+ },
+ "ad7": {
+  "X13": "representative convention",
+  "X10": "representative convention only; X10-SEL open",
+  "X8": "alias under X16.P1",
+  "X9": "frozen",
+  "Y1": "frozen",
+  "X1b": "symbolic",
+  "X7b": "physical; NONE",
+  "X2": "not adopted"
+ },
+ "new": {
+  "A1.P7": {
+   "adoption": "NONE",
+   "meaning": "cone-valued Whitney field: the X23a-extended selector field takes values in the cone of minimal tripotents of W; A1 <-> X22.P7 AND X23b.P7 is a theorem to be proved/refuted (PR-AX-1); not adopted by AD-12 (NO)"
+  },
+  "A3.P7": {
+   "adoption": "NONE",
+   "meaning": "one projective line per vertex star (X14 content of the S75 star criterion); native source tested in Block B (PR-LINE-1)"
+  },
+  "S11-ALG": {
+   "adoption": "NONE",
+   "meaning": "AD-11 structural S11 criterion: native bosonic carrier + native g''-equivariant separation of exactly the doublet pair from the triplets, companions inventoried; no mass ordering",
+   "gate": "operative Session 77 S11 (node AD11_S11_STRUCTURAL)"
+  },
+  "S11-DYN": {
+   "adoption": "NONE",
+   "meaning": "deferred scenario A (protected light doublet, mass ordering); separate dependency, not a Session 77 gate"
+  }
+ },
+ "rule": "Only the author changes adoption states; implication/equivalence edges are structural facts, not adoptions."
+}

@@ -1,0 +1,62 @@
+{
+ "session": 77,
+ "compile_official": {
+  "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+  "started_utc": "2026-12-17T09:10:45Z",
+  "exit": "0",
+  "elapsed_s": "21.7",
+  "head_at_run": "58f39808a52fcc456d476149d381f2c1e009328d (S77-PREREG; working tree = Session 77 sources, uncommitted)",
+  "result": "BUILD OK (quiet mode)",
+  "mode": "clean (target/ removed), offline",
+  "jdk": "17.0.21.1 Temurin, maven 3.9.11, MAVEN_OPTS=-Xmx3g",
+  "runs": "1 (official, single run)",
+  "log": "docs/audit/evidence/session77/compile_official.log.txt"
+ },
+ "focused_maven": {
+  "command": "timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session77CriticalDerivationTest,Session76CriticalDerivationTest,Session75CriticalDerivationTest,Session74CriticalDerivationTest,Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false",
+  "started_utc": "2026-12-17T09:11:17Z",
+  "exit": "0",
+  "elapsed_s": "344.1",
+  "head_at_run": "58f39808a52fcc456d476149d381f2c1e009328d (S77-PREREG; working tree = Session 77 sources, uncommitted, compiled by the official clean compile; no source edit in between)",
+  "result": "47/47 (Session77 7 in 14.5 s, Session76 8 in 22.2 s, Session75 6 in 14.7 s, Session74 6 in 126.5 s, Session73 7 in 114.8 s, Session72 6 in 25.8 s, Session71 6 in 22.7 s, catalogue 1 in 0.1 s); BUILD SUCCESS",
+  "excluded": "full module suites (NOT_RUN_RESOURCE_LIMIT)",
+  "runs": "1 (official, single run)",
+  "log": "docs/audit/evidence/session77/focused_maven.log.txt"
+ },
+ "typed_graph_export": {
+  "command": "java -cp groupimp/target/classes mathematics.topology.Session77TypedGraph docs/audit/TASK4151_PLUS_TYPED_GRAPH.json",
+  "started_utc": "2026-12-17T09:11:14Z",
+  "result": "wrote docs/audit/TASK4151_PLUS_TYPED_GRAPH.json nodes=1012 edges=2080 violations=0",
+  "classes": "from the official clean compile"
+ },
+ "independent_python": {
+  "tool": "tools/session77/check_independent77.py",
+  "result": "21/21"
+ },
+ "verifier": {
+  "command": "python3 tools/session77/verify_session77.py --bundle session77.bundle",
+  "result": "PASS 13/13"
+ },
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "catalogue": {
+  "operations": 4260,
+  "new_operations": [
+   "CCDRFinitePath.composite-carriers-77",
+   "CCDRFinitePath.composite-connection-77",
+   "CCDRFinitePath.family-index-77",
+   "CCDRFinitePath.hard-core-line-77",
+   "CCDRFinitePath.isotropy-strata-77",
+   "CCDRFinitePath.jordan-collinearity-77",
+   "CCDRFinitePath.native-sources-77",
+   "CCDRFinitePath.neher-grids-77",
+   "CCDRFinitePath.one-family-spine-77",
+   "CCDRFinitePath.peirce-copies-77",
+   "CCDRFinitePath.polarisation-77",
+   "CCDRFinitePath.stabiliser-characterisations-77",
+   "CCDRFinitePath.struct-gate-77",
+   "CCDRFinitePath.typed-graph-77"
+  ]
+ },
+ "python_matches_java_struct": true
+}

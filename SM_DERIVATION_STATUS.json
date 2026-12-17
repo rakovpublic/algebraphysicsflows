@@ -1,15 +1,15 @@
 {
-  "current_phase": "SESSION76_T3981_PLUS_ON_ef08672",
-  "current_path": "P7 native bosonic action and X26.P7 signs; transporter torsors (AD-8); anti-splitting / S11 carriers; Yukawa CG; families",
-  "current_task_id": "T3981-T4150 (Session 76 complete)",
-  "current_task_status": "SM NOT_DERIVED; STRUCT BLOCKED on all paths; 0/54 N-gates",
-  "last_completed_action_id": "Session76 (T3981-T4150); no physical promotion",
-  "last_source_change": "+21 operations (4225 -> 4246); Session76 Action/Torsor/S11/Groups/TypedGraph/StructGate",
-  "last_successful_test": "PASS 40/40, exit 0, 147.4 s",
+  "current_phase": "SESSION77_T4151_PLUS_ON_d2861775_STRUCTURAL",
+  "current_path": "P7 algebraic selection spine (A1 / A3), composite connection (S10), composite carriers and S11-ALG, families, one-family spine",
+  "current_task_id": "T4151-T4320 (Session 77 complete)",
+  "current_task_status": "SM NOT_DERIVED; STRUCT BLOCKED on all paths; 0/54 N-gates; D1 not reached",
+  "last_completed_action_id": "Session77 (T4151-T4320); no physical promotion",
+  "last_source_change": "+14 operations (4246 -> 4260); Session77 Base/Spine/Connection/Family/TypedGraph/StructGate",
+  "last_successful_test": "PASS 47/47, exit 0, 344.1 s",
   "consecutive_no_progress_cycles": 0,
   "phase_exit_status": "NOT_SATISFIED_ZERO_PHYSICAL_SM_DERIVATIONS",
-  "next_task_id": "T4151",
-  "current_input_head": "ef086728a1b34a1ec28bb0b7097f4746e57461f7",
+  "next_task_id": "T4321",
+  "current_input_head": "d2861775d2dc3ccc8995948080d450f4e2da2988",
   "session38_provenance_correction": "Session37 executed on b17c5c0 and is now committed in f71d2e8, tree09d4c40a489f5c8ad49e14227003207381ca3bf4,parent b17c5c0be40411ed4ba3c8ca393d837323f44e37. Git time2026-12-11T15:22:23Z=17:22:23+02:00. The source table's13:53:05Z belongs to the different parent commit. Historical uncommitted wording preserved; do not reapply. Session38 intentional uncommitted work, no history writes.",
   "authoritative_checkpoint": "SESSION67_PART3_HANDOFF.md",
   "machine_readable_checkpoint": "docs/audit/AUTONOMOUS_RESEARCH_STATUS.json",
@@ -1627,5 +1627,80 @@
       "P1": 1
     },
     "preregistration_commit": "099471e9bf4ba078d2f6f43e89ba312b71f9708b"
+  },
+  "session77": {
+    "struct": {
+      "P1": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P2": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P3": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P4": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P5": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P6": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P7": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P8": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      },
+      "P9": {
+        "author": "BLOCKED",
+        "all_extensions": "BLOCKED"
+      }
+    },
+    "n_gates_author": [
+      0,
+      0,
+      54
+    ],
+    "n_gates_all_extensions": [
+      0,
+      18,
+      36
+    ],
+    "verification": {
+      "compile": "clean offline, exit 0, 21.7 s",
+      "focused": "PASS 47/47, exit 0, 344.1 s",
+      "verify": "PASS 13/13",
+      "independent_python": "21/21"
+    },
+    "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+    "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+    "verdict_counts": {
+      "PROVEN_AND_IMPLEMENTED": 82,
+      "PROVEN_COMPUTER_ASSISTED": 47,
+      "PARTIALLY_PROVEN": 4,
+      "NO_GO": 20,
+      "CONDITIONAL": 13,
+      "BLOCKED_WITH_EXACT_REASON": 4
+    },
+    "path_counts": {
+      "CROSS_PATH": 38,
+      "P7": 121,
+      "P8": 5,
+      "P9": 4,
+      "P1": 2
+    },
+    "preregistration_commit": "58f39808a52fcc456d476149d381f2c1e009328d",
+    "mode": "STRUCTURAL (AD-13)"
   }
 }

@@ -1,0 +1,40 @@
+{
+ "session": 77,
+ "input_head": "d2861775d2dc3ccc8995948080d450f4e2da2988",
+ "parent": "ef086728a1b34a1ec28bb0b7097f4746e57461f7",
+ "branch": "ccdr-derivation-audit",
+ "preregistration_commit": "58f39808a52fcc456d476149d381f2c1e009328d",
+ "session76_tip": "202e9853c31afdc3f666e0b40405cc11d32a953b",
+ "session76_recovery": "EXACT from session76.bundle (tip 202e9853); merged as second parent of the prereg commit",
+ "upload_hygiene": {
+  "pax_global_header": "removed in the prereg commit",
+  ".gitattributes": "restored",
+  "executable_modes": "restored in the prereg commit"
+ },
+ "source_hashes": {
+  "docs/prompts/SESSION77_PROMPT_T4151-T4320.md": "6490a77f84e15e9fa94c8b1d4b5ee4e6dedb1b6f70a5934ac05c4abb31d92ed8",
+  "docs/audit/AUTHOR_DECISIONS_S77.json": "9cb7fe56893c0081b4b9e98061e4568c81ab1bc23de752569646bdd7f6861173",
+  "docs/audit/STRUCTURAL_MODE_S77.md": "f7d9d98e470a3dc90c0c9237fe47de55ee62d47268d7fa38ad4c98d8ad5515f2",
+  "groupimp/pom.xml": "9375178c5e3551015c23d28be82e6d23bde86e3dbb4411bb1aedf9a35a728e6e"
+ },
+ "session76_verification_recorded": {
+  "compile": "21.5 s exit 0",
+  "focused": "40/40 in 147.4 s",
+  "python": "21/21",
+  "verify76": "12/12",
+  "operations": 4246,
+  "typed_graph_v11": "940 nodes / 1864 edges"
+ },
+ "starting_struct": "identical to Session 76: author BLOCKED on all nine paths; historical S11-v1 = NO_GO[NO_GO_SCOPED|UNDERDETERMINED]",
+ "toolchain": {
+  "jdk": "17.0.21.1",
+  "maven": "3.9.11",
+  "mode": "offline (-o)"
+ },
+ "verification_budget_plan": [
+  "one clean offline compile",
+  "one focused Maven invocation (S77 + S76/75/74/73/72/71 critical + catalogue)",
+  "one check_independent77.py run",
+  "one verify_session77.py run"
+ ]
+}

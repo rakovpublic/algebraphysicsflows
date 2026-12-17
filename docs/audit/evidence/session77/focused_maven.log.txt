@@ -1,0 +1,55 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.rakovpublic:groupimp >----------------------
+[INFO] Building groupimp 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ groupimp ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ groupimp ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 11 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ groupimp ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ groupimp ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running mathematics.jordan.Session75CriticalDerivationTest
+ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.70 s -- in mathematics.jordan.Session75CriticalDerivationTest
+[INFO] Running mathematics.jordan.Session77CriticalDerivationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.47 s -- in mathematics.jordan.Session77CriticalDerivationTest
+[INFO] Running mathematics.jordan.Session74CriticalDerivationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 126.5 s -- in mathematics.jordan.Session74CriticalDerivationTest
+[INFO] Running mathematics.jordan.Session72CriticalDerivationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 25.80 s -- in mathematics.jordan.Session72CriticalDerivationTest
+[INFO] Running mathematics.jordan.Session73CriticalDerivationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 114.8 s -- in mathematics.jordan.Session73CriticalDerivationTest
+[INFO] Running mathematics.jordan.Session76CriticalDerivationTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.17 s -- in mathematics.jordan.Session76CriticalDerivationTest
+[INFO] Running mathematics.jordan.Session71CriticalDerivationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.66 s -- in mathematics.jordan.Session71CriticalDerivationTest
+[INFO] Running mathematics.ConcreteAlgebrasTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 s -- in mathematics.ConcreteAlgebrasTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 47, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  05:42 min
+[INFO] Finished at: 2026-12-17T09:17:01Z
+[INFO] ------------------------------------------------------------------------

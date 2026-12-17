@@ -1,0 +1,43 @@
+{
+ "session": 77,
+ "falsifications": [],
+ "refuted_candidate_implications": [
+  {
+   "id": "X22 => A1",
+   "task": "T4166",
+   "prereg": "PR-AX-1 @ 58f39808",
+   "result": "refuted: 588 X22-only triples have an impure interior point; A1 needs every edge pencil pure"
+  },
+  {
+   "id": "hard core => one line per star (A3)",
+   "task": "T4171",
+   "prereg": "PR-LINE-1 @ 58f39808",
+   "result": "refuted: 434760 two-line and 12861120 >= 3-line admissible interior labellings (PR-LINE-1 outcome ii)"
+  },
+  {
+   "id": "Michel criticality selects the one-line type",
+   "task": "T4181",
+   "prereg": "PR-SEL-ALG @ 58f39808",
+   "result": "refuted: all five tested orbit types are critical (T^H = 0)"
+  },
+  {
+   "id": "Neher grids single out (E22, e1, e2)",
+   "task": "T4173",
+   "prereg": "PR-SEL-ALG @ 58f39808",
+   "result": "refuted: collinear and orthogonal pairs are both minimal grids"
+  },
+  {
+   "id": "Peirce copies give three independent families",
+   "task": "T4248",
+   "prereg": "PR-FAM-77 @ 58f39808",
+   "result": "refuted: pairwise overlaps 8, common g'' only su3"
+  },
+  {
+   "id": "selector-only composites carry a doublet",
+   "task": "T4223",
+   "prereg": "PR-HC-1 @ 58f39808",
+   "result": "refuted: selector-only composites are triplet-only"
+  }
+ ],
+ "note": "No pre-registered hypothesis was FALSIFIED as a task verdict in Session 77; refuted candidate implications are recorded with their scoped NO_GO / PROVEN records. Prominent finding: the Session 75 node x14_content75 relied on one line per star implicitly (T4171)."
+}

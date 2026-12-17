@@ -1,0 +1,125 @@
+{
+ "session": 77,
+ "source": "docs/prompts/SESSION77_PROMPT_T4151-T4320.md section 0.15 (verbatim) and section 0.7 (register v12)",
+ "given_utc": "2026-12-17",
+ "binding": true,
+ "section_0_15_verbatim": "### 0.15 Author Decision Inputs — binding\n\nCommit verbatim as `docs/audit/AUTHOR_DECISIONS_S77.json`. Each dependent task records its branch.\n\n**Carried:**\n\n- AD-1: saturation does not imply purity.\n- AD-2: X23a is the author definition.\n- AD-3: historical Session 75 / 76 choice made scenario A binding for S11. This is retained as historical provenance only and is superseded for the Session 77 structural gate by AD-11.\n- AD-4: X25 `NONE`; attempt a native bosonic A0 carrier first.\n- AD-5: X17 not adopted.\n- AD-6: native family search, no three-copy adoption.\n- AD-7: consolidation (§0.7).\n- AD-8: torsor links are not native unless sections and connection are derived by the path.\n- AD-9: free signs stay open in X26.P7 with four-way status.\n- AD-10: induced actions are native only if all seven ingredients are native and the sign is regulator-independent. This is historical / carried but no induced-action work is permitted in Session 77.\n\n**New binding answers:**\n\n| ID | Question | Binding answer |\n|---|---|---|\n| AD-11 | For the structural goal, is S11 scenario A binding, or is S11-ALG (native \\(\\mathfrak g''\\)-equivariant doublet / triplet separation, with mass ordering moved to dynamics) the S11 gate target? | **YES: S11-ALG is the Session 77 structural S11 target.** Scenario A is moved to the separate deferred requirement S11-DYN. This is an explicit versioned amendment to the historical AD-3 gate interpretation. A native carrier and native equivariant separation are still required; a bare projector on an abstract module is not enough. |\n| AD-12 | Are P7 selector labels, by definition, minimal tripotents (pure states), thereby making A1 a definition? | **NO.** Do not define the labels as minimal tripotents by author stipulation. Test native sources and prove / refute the A1 ↔ X22 ∧ X23b equivalence. Pure vertex labels alone would not define cone-valued interpolation on all simplices. A1 remains `NONE` unless the author later explicitly defines the entire interpolated field as cone-valued; such a definition would be an author premise, never native evidence. |\n| AD-13 | Structural mode: no new action / sign / vacuum / regulator / minimisation / induced-action work in Session 77. | Binding (author, 17 Dec 2026): “the goal is algebraic / structural derivation, not physics check”. |\n\nEach branch-dependent task must state whether it uses the historical AD-3 record, the operative AD-11 S11-ALG branch, or the deferred S11-DYN condition. Do not silently mix them.\n\n---\n\n",
+ "decisions": [
+  {
+   "id": "AD-1",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "saturation does not imply purity.",
+   "text_verbatim_s76": "Do not assume CCDR saturation implies pointwise purity; Session 75 found a saturated rank-2 fixed point.",
+   "status": "BINDING (carried)"
+  },
+  {
+   "id": "AD-2",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "X23a is the author definition.",
+   "text_verbatim_s76": "X23a is the intended P7 definition (author-defined affine Whitney extension); it is not retroactively native to the pre-Session-74 implementation.",
+   "status": "BINDING (carried)"
+  },
+  {
+   "id": "AD-3",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "historical Session 75 / 76 choice made scenario A binding for S11. This is retained as historical provenance only and is superseded for the Session 77 structural gate by AD-11.",
+   "text_verbatim_s76": "S11 scenario A is the binding STRUCT target; a native symmetry-protected light doublet is required. Scenario B is intermediate only.",
+   "status": "HISTORICAL_SUPERSEDED_FOR_S77_STRUCTURAL_GATE (by AD-11); value preserved verbatim; Session 71-76 gate outputs not mutated"
+  },
+  {
+   "id": "AD-4",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "X25 `NONE`; attempt a native bosonic A0 carrier first.",
+   "text_verbatim_s76": "X25 NONE initially; attempt a native A0-valued bosonic field construction first.",
+   "status": "BINDING (carried)"
+  },
+  {
+   "id": "AD-5",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "X17 not adopted.",
+   "text_verbatim_s76": "X17 is not adopted in the native baseline; any X17-min link model is labelled conditional separately.",
+   "status": "BINDING (carried)"
+  },
+  {
+   "id": "AD-6",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "native family search, no three-copy adoption.",
+   "text_verbatim_s76": "continue the native family search; do not adopt a three-copy P7 construction.",
+   "status": "BINDING (carried)"
+  },
+  {
+   "id": "AD-7",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "consolidation (§0.7).",
+   "text_verbatim_s76": "consolidation exactly as §0.6.",
+   "status": "BINDING (carried)"
+  },
+  {
+   "id": "AD-8",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "torsor links are not native unless sections and connection are derived by the path.",
+   "text_verbatim_s76": "**NO** for native S10. Native transporter-torsor geometry may be reported as native geometry. Choosing edge sections, independent link variables, a connection and gauge dynamics remains `CONDITIONAL_ON[X17-min]` unless the path itself derives those choices and dynamics.",
+   "status": "BINDING (carried)"
+  },
+  {
+   "id": "AD-9",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "free signs stay open in X26.P7 with four-way status.",
+   "text_verbatim_s76": "**Keep open as X26.P7.** Every sign not uniquely fixed by a native theorem remains unresolved, including zero/nonzero status and any bounded coefficient region. Do not select a convenient sign.",
+   "status": "BINDING (carried)"
+  },
+  {
+   "id": "AD-10",
+   "origin": "carried (Session 75/76)",
+   "text_verbatim_s77": "induced actions are native only if all seven ingredients are native and the sign is regulator-independent. This is historical / carried but no induced-action work is permitted in Session 77.",
+   "text_verbatim_s76": "**YES, only if every ingredient is native**: fermionic carrier, Dirac/Kähler–Dirac operator, Yukawa intertwiner, bosonic field, fermion measure, regulator/cutoff and continuation convention. The sign must be regulator-independent over the declared admissible regulator class. If it depends on a regulator choice, counterterm or non-native ingredient, it is conditional / blocked and the residual sign remains in X26.P7.",
+   "status": "BINDING (carried)"
+  },
+  {
+   "id": "AD-11",
+   "origin": "new binding answer (author, 17 Dec 2026)",
+   "question_verbatim": "For the structural goal, is S11 scenario A binding, or is S11-ALG (native \\(\\mathfrak g''\\)-equivariant doublet / triplet separation, with mass ordering moved to dynamics) the S11 gate target?",
+   "answer_verbatim": "**YES: S11-ALG is the Session 77 structural S11 target.** Scenario A is moved to the separate deferred requirement S11-DYN. This is an explicit versioned amendment to the historical AD-3 gate interpretation. A native carrier and native equivariant separation are still required; a bare projector on an abstract module is not enough.",
+   "status": "BINDING"
+  },
+  {
+   "id": "AD-12",
+   "origin": "new binding answer (author, 17 Dec 2026)",
+   "question_verbatim": "Are P7 selector labels, by definition, minimal tripotents (pure states), thereby making A1 a definition?",
+   "answer_verbatim": "**NO.** Do not define the labels as minimal tripotents by author stipulation. Test native sources and prove / refute the A1 ↔ X22 ∧ X23b equivalence. Pure vertex labels alone would not define cone-valued interpolation on all simplices. A1 remains `NONE` unless the author later explicitly defines the entire interpolated field as cone-valued; such a definition would be an author premise, never native evidence.",
+   "status": "BINDING"
+  },
+  {
+   "id": "AD-13",
+   "origin": "new binding answer (author, 17 Dec 2026)",
+   "question_verbatim": "Structural mode: no new action / sign / vacuum / regulator / minimisation / induced-action work in Session 77.",
+   "answer_verbatim": "Binding (author, 17 Dec 2026): “the goal is algebraic / structural derivation, not physics check”.",
+   "status": "BINDING"
+  }
+ ],
+ "provenance": {
+  "canonical_answers_file": "co-scientist-outputs/CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S77.json (author answers AD-11/12/13, 17 Dec 2026; reproduced verbatim in the prompt)",
+  "prior": [
+   "docs/audit/AUTHOR_DECISIONS_S75.json",
+   "docs/audit/AUTHOR_DECISIONS_S76.json"
+  ]
+ },
+ "s11_versioning": {
+  "historical": "AD-3 / S11-v1 (scenario A binding): preserved in the Session 71-76 outputs; not re-propagated",
+  "operative_s77": "AD-11 S11-ALG = structural S11 gate target (graph node AD11_S11_STRUCTURAL)",
+  "deferred": "S11-DYN = scenario A (protected light doublet, mass ordering); not evaluated in Session 77"
+ },
+ "adoption_state_v12": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL (alpha > 7/12)",
+  "X4": "ADOPTED",
+  "X23a.P7": "AUTHOR_DEFINITION (AD-2)",
+  "NATIVE_RESOLUTION": [
+   "X11",
+   "X15",
+   "X19"
+  ],
+  "NONE": "all other extensions, including X22.Pk, X23b.Pk, X24.P1, X25, X10-SEL, X17, X26.P7 (frozen dynamics register) and the new A1.P7, A3.P7, S11-ALG"
+ },
+ "rule": "Only the author changes adoption states. Computation never changes an adoption state. Equivalences are structural facts, not adoptions."
+}

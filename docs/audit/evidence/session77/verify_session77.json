@@ -1,0 +1,156 @@
+{
+ "tool": "tools/session77/verify_session77.py",
+ "tree": "HEAD",
+ "bundle": "/tmp/s77/session77.bundle",
+ "passed": 13,
+ "total": 13,
+ "seconds": 1.5,
+ "checks": [
+  {
+   "check": "0 hygiene: pax_global_header absent (tree HEAD, worktree, bundle, manifest), .gitattributes tracked, executable modes; upload manifest (16263 files) == tree",
+   "pass": true,
+   "detail": {
+    "pax": [],
+    "not_executable": [],
+    "manifest_diff": []
+   }
+  },
+  {
+   "check": "1 ancestry: d2861775 <- 58f39808 (S77-PREREG, parents d2861775 + 202e9853, strict ancestor of HEAD); Session 74-76 commits reachable; bundle verifies and carries HEAD",
+   "pass": true,
+   "detail": {
+    "parents": [
+     "58f39808a52fcc456d476149d381f2c1e009328d",
+     "d2861775d2dc3ccc8995948080d450f4e2da2988",
+     "202e9853c31afdc3f666e0b40405cc11d32a953b"
+    ],
+    "reachable": {
+     "082c1cb": true,
+     "4a80296a": true,
+     "92de968e": true,
+     "5878683b": true,
+     "099471e9": true,
+     "202e9853": true,
+     "202e9853 ancestor of HEAD": true
+    },
+    "bundle": {
+     "verify_rc": 0,
+     "heads": [
+      "9bec4f9b2744d75e4bfe2ab52cdc764efb248466 refs/heads/ccdr-derivation-audit",
+      "9bec4f9b2744d75e4bfe2ab52cdc764efb248466 HEAD",
+      "202e9853c31afdc3f666e0b40405cc11d32a953b refs/heads/session76-results",
+      "4a80296a6ba03df43b61cd1affe89e83b470f0d2 refs/heads/session75-results",
+      "92de968e7ebed567faceb376cf3bd2a17889cc0e refs/heads/session74-results",
+      ""
+     ]
+    }
+   }
+  },
+  {
+   "check": "2 pre-registration: 11 ledger hashes match; ledger, principle files, AD file, structural-mode file, packet v10 and prompt unchanged since 58f39808; 6 principles + register snapshot in the prereg commit; no code in it",
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "changed": [],
+    "missing": [],
+    "code_in_prereg": []
+   }
+  },
+  {
+   "check": "3 report-named files: 43 required present, nine PATH_STATUS Session 77 blocks, status docs current, next T4321",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "path_status": [],
+    "not_current": [],
+    "next": "T4321"
+   }
+  },
+  {
+   "check": "4 title fidelity: 170 prompt tasks, 170 records, ids T4151-T4320 exactly once, 0 title mismatches",
+   "pass": true,
+   "detail": {
+    "mismatch": []
+   }
+  },
+  {
+   "check": "5 verdict enum / sub-labels / CONDITIONAL_ON / tags; path budget {'P1': 2, 'P7': 121, 'P8': 5, 'P9': 4, 'CROSS_PATH': 38} (P7>=102, P8+P9<=25, P1<=17); star flags == prompt star set (30); no star task OPEN",
+   "pass": true,
+   "detail": {
+    "errors": []
+   }
+  },
+  {
+   "check": "6 evidence references: every file and registered *-77 operation cited by a record resolves",
+   "pass": true,
+   "detail": {
+    "missing": []
+   }
+  },
+  {
+   "check": "7 comparator isolation: only Session71StructGate.java names the comparator; no forbidden SM literal in the 7 Session 77 main sources",
+   "pass": true,
+   "detail": {
+    "readers": [
+     "groupimp/src/main/java/mathematics/topology/Session71StructGate.java"
+    ],
+    "hardcoded": []
+   }
+  },
+  {
+   "check": "8 adoption immutability: changed none, new EXT nodes ['X.A1.P7', 'X.A3.P7', 'X.S11_ALG', 'X.S11_DYN'] all NONE, none removed",
+   "pass": true,
+   "detail": {
+    "changed": {},
+    "new": [
+     "X.A1.P7",
+     "X.A3.P7",
+     "X.S11_ALG",
+     "X.S11_DYN"
+    ],
+    "removed": []
+   }
+  },
+  {
+   "check": "9 typed graph v12 (1012 nodes / 2080 edges / 0 violations): re-propagation reproduces every status and the STRUCT77 table; operative S11 = AD11_S11_STRUCTURAL (needs X.X25), triplet_fate76 preserved but not operative; A3 explicit in selection_chain77; composite connection needs X.X17; new EXT nodes NONE; no Session 76 author status changed; author outcome BLOCKED on all paths",
+   "pass": true,
+   "detail": {
+    "diffs": [],
+    "mism": [],
+    "s11": true,
+    "a3": true,
+    "s10": true,
+    "exts": true,
+    "changed": {}
+   }
+  },
+  {
+   "check": "10 mutation tests: paraphrased title detected, ledger hash sensitive, adoption tampering detected, tampered P7 S1 witness blocks, empty comparator gives no DERIVED",
+   "pass": true,
+   "detail": {
+    "title": true,
+    "ledger": true,
+    "adoption": true,
+    "witness": true
+   }
+  },
+  {
+   "check": "11 certificates: compile exit 0; focused 47/47; independent Python 21/21; 14 operations registered in catalogue + coverage with typed flows, all exercised by Session77CriticalDerivationTest",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "no_flow": [],
+    "untested": []
+   }
+  },
+  {
+   "check": "12 structural-mode compliance (AD-13): no Session 77 operation on actions / signs / vacua / regulators / minimisers; no Session 77 node depends on X.X26.P7; X26.P7 NONE (frozen); no proven record claims a dynamical result",
+   "pass": true,
+   "detail": {
+    "ops": [],
+    "x26_dependants": [],
+    "proven_dynamical": []
+   }
+  }
+ ]
+}
