@@ -1,0 +1,15 @@
+# PR-DT-6
+
+Operation: `CCDRFinitePath.pseudo-goldstone-75`; tasks: T3857, T3858, T3864, T3866.
+
+Session 75 pre-registration (prompt section 0.8, single pre-registration commit S75-PREREG followed by one results commit). Base: 55cbaaf (Session 74 upstream squash, parent f2a210e). This file is committed before any Session 75 implementation code exists and before any evaluation of the statistic below; it is never edited after its result is known (revisions must be new files with new ids). Infrastructure known before registration (disclosed): Session 69-74 carriers and frame (e1, e2 colinear rank-one pair, f1 in V0(e1)), k (46), g'' (12), A0 = C^10 with rho_A0, the native trilinear Phi, Session 74 joint Peirce eigenvalues H (0,1/2), H~ (1/2,0), T (0,0), T~ (1/2,1/2) (T3733), and the external Session 74 audit statements H5 (q(e1,e2)=0) and H6 ((P1-P2)^2 = 1/4 on doublets, 0 on triplets, computed in the audit environment and therefore EXPLORATORY, not pre-registered evidence). Provenance (section 0.9): any principle below is a test hypothesis, not a native constraint; it carries weight only where the path structure derives it.
+
+Principle (prompt T3857): H+H~ directions arise from actual deformations of the selector line configuration through a native map from the line-configuration tangent space to A0.
+Configuration: the pair (e1, e2) of rank-one (pure) selector labels with q(e1, e2) = 0 (line in the cone); line-configuration variety M = {(s1, s2) : q(s1) = q(s2) = 0, q(s1, s2) = 0}; k (46) acting diagonally.
+Native maps considered (exhaustive list of native W x W -> A0 data): the bilinear q (from the so(10)-invariant trilinear Phi) and its linearisation dq_{(e1,e2)}(d1, d2) = q(d1, e2) + q(e1, d2); also q(e_i, .) separately.
+Observables: tangent space T_(e1,e2) M (complex dimension), k-orbit tangent (real dimension), image of each native map restricted to T M and to T(cone x cone), decomposed into the g'' isotypic sectors H, H~, T, T~ (6Y = +3, -3, -2, +2 sectors of A0).
+Classification of directions: (i) global symmetry-orbit directions, (ii) gauge-orbit directions (only in the conditional X17 model; no native connection exists), (iii) physical scalar moduli (tangent directions modulo k-orbit).
+Pass criterion: some native map sends T M onto a space containing exactly H+H~ (not T, T~), the directions are physical moduli (not removable by k), normalisable, and protected by a symmetry of an actual native action.
+Null alternatives: (N1) the native map vanishes on T M; (N2) the image contains triplets or misses a doublet; (N3) the directions are pure k-orbit directions; (N4) no native action exists, so protection cannot be shown (BLOCKED for the protection clause).
+Falsification / scope (prompt T3858): failure is reported as NO_GO_SCOPED for the tested domain or BLOCKED if native action data is absent; an untested model is never relabelled FALSIFIED.
+Stopping rule: one evaluation at (e1, e2) plus the orbit-invariance check on k-translates (T3866). Tie-break: none.

@@ -1,0 +1,115 @@
+{
+ "session": 75,
+ "source": "docs/prompts/SESSION75_PROMPT_T3811-T3980.md section 0.6 and 0.13 (single canonical author-decision table; replaces all older or duplicated AD tables)",
+ "given_utc": "2026-12-16",
+ "binding": true,
+ "decisions": [
+  {
+   "id": "AD-1",
+   "decision": "No assumption that chi_D^sat -> 1 means local rank-one purity at vertices or simplex interiors.",
+   "treatment": "Attempt a theorem from the repository's saturation definition in T3828-T3829. A failed implication remains failed; do not redefine saturation to force purity.",
+   "tasks": [
+    "T3828",
+    "T3829",
+    "T3842"
+   ]
+  },
+  {
+   "id": "AD-2",
+   "decision": "YES: the intended P7 bosonic selector is a Whitney 0-cochain with canonical affine / barycentric extension.",
+   "treatment": "Verify historical implementation and provenance in T3826-T3827. If already implemented, it may be NATIVE. If introduced now, it remains AUTHOR_DEFINITION and downstream results are conditional on that new definition. Do not retrospectively call it native.",
+   "status_of_X23a_P7": "AUTHOR_DEFINITION",
+   "note": "AD-2 is an intended author definition, NOT a retroactive proof of nativeness.",
+   "tasks": [
+    "T3826",
+    "T3827",
+    "T3839",
+    "T3842",
+    "T3845"
+   ]
+  },
+  {
+   "id": "AD-3",
+   "decision": "Scenario A is the binding S11 gate: a native mechanism protecting a light doublet is required. Scenario B (native sign + doublet-below-triplet ordering + selection-scale gap) is an intermediate result only.",
+   "treatment": "Keep A binding; report B separately. A tuned near-zero doublet without a native protection mechanism does not satisfy A.",
+   "tasks": [
+    "T3855",
+    "T3856",
+    "T3857",
+    "T3869",
+    "T3879"
+   ]
+  },
+  {
+   "id": "AD-4",
+   "decision": "phi in A0: X25 = NONE initially.",
+   "treatment": "First test whether a native, independent A0-valued bosonic field follows from P7 data. A0 being a representation space is not itself a field. If not, report CONDITIONAL_ON[X25].",
+   "tasks": [
+    "T3881",
+    "T3882",
+    "T3884",
+    "T3885"
+   ]
+  },
+  {
+   "id": "AD-5",
+   "decision": "No adoption of X17 in the native baseline.",
+   "treatment": "Evaluate minimal X17 as a conditional model with an independently assumed link/connection sector and the structure group derived from the point-and-line stabiliser. Do not insert the group by hand.",
+   "tasks": [
+    "T3941",
+    "T3942",
+    "T3943",
+    "T3944",
+    "T3947",
+    "T3960"
+   ]
+  },
+  {
+   "id": "AD-6",
+   "decision": "Continue the native family search; do not adopt a three-copy P7 construction.",
+   "treatment": "Test candidate routes and list minimal declared routes without selecting one as native.",
+   "tasks": [
+    "T3921",
+    "T3924",
+    "T3935",
+    "T3937"
+   ]
+  },
+  {
+   "id": "AD-7",
+   "decision": "Partial consolidation only, as specified here.",
+   "treatment": "Apply the exact state/metadata changes; do not treat all suggested changes as approved conventions.",
+   "exact_treatment": {
+    "X13": "coordinate / gauge representative within the proven transitive G2 orbit is a convention if all claimed observables are orbit-invariant; no claim that dynamics selected a unit",
+    "X10": "representative convention within an already proven single orbit permitted; native frame selection remains open as X10-SEL",
+    "X8": "historical alias / topological-index sub-problem under X16.P1; provenance preserved; family-index question not erased",
+    "X9": "frozen for this session's structural scope; retained as a compactification-consistency requirement",
+    "Y1": "frozen for this session's structural scope; retained for physical N5 / flavour analysis",
+    "X1b": "coupling variables symbolic; no phase or critical trajectory chosen",
+    "X7b": "NONE; sigma != 0 is physical B-L breaking, not a sign convention; c=+1 <-> c=-1 exchange is a separate convention question",
+    "X2": "not adopted; M0, M1, G1 compared symbolically; metadata SYMBOLIC_UNSELECTED (not an adoption state)"
+   },
+   "tasks": [
+    "T3819",
+    "T3957"
+   ]
+  }
+ ],
+ "adoption_state_v10": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL (symbolic alpha > 7/12; no phase or trajectory)",
+  "X4": "ADOPTED",
+  "X11": "NATIVE_RESOLUTION",
+  "X15": "NATIVE_RESOLUTION",
+  "X19": "NATIVE_RESOLUTION",
+  "X23a.P7": "AUTHOR_DEFINITION (pending T3826 provenance; not NATIVE by adoption)",
+  "X25": "NONE",
+  "X22.Pk": "NONE",
+  "X23b.Pk": "NONE",
+  "X24.P1": "NONE",
+  "X7b": "NONE",
+  "X2": "NONE (metadata SYMBOLIC_UNSELECTED)",
+  "all_other": "NONE"
+ },
+ "stale_tables_removed": "No second AD table is carried; any earlier duplicated / contradictory AD table is superseded by this file."
+}

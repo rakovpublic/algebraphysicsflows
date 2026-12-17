@@ -1,0 +1,42 @@
+{
+ "session": 76,
+ "input_head": "ef086728a1b34a1ec28bb0b7097f4746e57461f7",
+ "parent": "55cbaaf85eac898826df017572fca6004465364f",
+ "branch": "ccdr-derivation-audit",
+ "preregistration_commit": "099471e9bf4ba078d2f6f43e89ba312b71f9708b",
+ "session75_commits": {
+  "S75-PREREG": "082c1cb27b25811ca23f8ce61ecff26ed76d611c",
+  "S75-RESULTS": "4a80296a6ba03df43b61cd1affe89e83b470f0d2"
+ },
+ "session75_recovery": "EXACT from session75.bundle; merged as second parent of the prereg commit",
+ "upload_loss": {
+  "files_restored": 103,
+  "executable_modes_restored": 24,
+  "pax_global_header": "removed in the prereg commit",
+  ".gitattributes": "restored"
+ },
+ "source_hashes": {
+  "docs/prompts/SESSION76_PROMPT_T3981-T4150.md": "917e93764404eadbeeaa8e89ebe9ecf0e20927821a253c1ac4b1bbb72842d308",
+  "docs/audit/AUTHOR_DECISIONS_S76.json": "1ba2b899d6a433ed89301593ca88a1d29a9dfa832b4f51e6164296d65db4087c",
+  "groupimp/pom.xml": "9375178c5e3551015c23d28be82e6d23bde86e3dbb4411bb1aedf9a35a728e6e"
+ },
+ "session75_verification_recorded": {
+  "compile": "20.9 s exit 0",
+  "focused": "32/32 in 300.3 s",
+  "python": "16/16",
+  "verify75": "12/12",
+  "operations": 4225,
+  "typed_graph_v10": "862 nodes / 1646 edges"
+ },
+ "toolchain": {
+  "jdk": "17.0.21.1",
+  "maven": "3.9.11",
+  "mode": "offline (-o)"
+ },
+ "verification_budget_plan": [
+  "one clean offline compile",
+  "one focused Maven invocation (S76 + S75/74/73/72/71 critical + catalogue)",
+  "one check_independent76.py run",
+  "one verify_session76.py run"
+ ]
+}

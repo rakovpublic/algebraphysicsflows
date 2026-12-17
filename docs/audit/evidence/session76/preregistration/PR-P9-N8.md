@@ -1,0 +1,9 @@
+# PR-P9-N8 — P9 kernel-based purity / line candidate beyond N = 7
+
+Operation: `CCDRFinitePath.p9-n8-76`; tasks: T4126, T4128.
+
+Session 76 pre-registration (prompt section 0.8: S76-PREREG commit, strict ancestor of every result commit; base ef08672, Session 75 history 082c1cb/4a80296a recovered exactly from session75.bundle and merged as second parent). Written before any Session 76 implementation code exists and before any statistic below is evaluated; never edited after its result is known (revisions are new files with new ids). Infrastructure known before registration (disclosed): the Session 69-75 carriers and frame (e1, e2 colinear pure pair, f1 orthogonal), k (46) and so(10) (45) actions on W = C^16, g'' (12), A0 = C^10 with rho_A0 and the invariant form B, the native trilinear Phi and q, the Session 75 sector spectra of P1, P2, (P1 - P2)^2 and (P1 + P2)^2 (1/4,1/4,0,1 on H, H~, T, T~), the Session 75 every-edge theorem, star stabilisers and pure-label alphabet, and the external Session 75 audit statements J1-J8. Provenance (section 0.9): every principle below is a test hypothesis, not a native constraint.
+
+Candidate (one, fixed): the Session 74/75 CFS kernel action S = sum_{i != j} L_ij on the same pure-label alphabet and Block B kernel; hypothesis H_P9: "all minimisers of S at N = 8 have only identical or colinear pair relations (a line condition)". Reproducibility checks N = 3, 4 (must reproduce Session 74/75 rows); beyond-range case N = 8.
+Outcomes: (P1) line-only minimisers (verdict code 1); (P2) orthogonal-only (2); (P3) mixed (3); (P4) identical-only (4). Additionally: does any CFS-native invariant computed have zero set equal to the line relation? (recorded, not selected).
+Rule: mixed or non-line minimisers at N = 8 keep P9 S1 NO_GO[UNDERDETERMINED]; a line-only result at N = 8 alone does not establish a principle (it must hold for every N tested).

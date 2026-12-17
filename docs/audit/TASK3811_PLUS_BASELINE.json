@@ -1,0 +1,64 @@
+{
+ "session": 75,
+ "input_head": "55cbaaf85eac898826df017572fca6004465364f",
+ "parent": "f2a210e40430346c3749c919a0139b34cc1bea98",
+ "branch": "ccdr-derivation-audit",
+ "preregistration_commit": "082c1cb27b25811ca23f8ce61ecff26ed76d611c",
+ "session74_result_commit": "92de968e7ebed567faceb376cf3bd2a17889cc0e",
+ "source_hashes": {
+  "docs/prompts/SESSION75_PROMPT_T3811-T3980.md": "2e417e0901e2d1c0f14827d8b89014a4661dfbe839ff0e60e7fadeaa443f7771",
+  "docs/audit/AUTHOR_DECISIONS_S75.json": "3d11c98e53f8dac3f8c31f3c1ae34626105c300e0533a0be2f76f9a30bf791aa",
+  "groupimp/pom.xml": "9375178c5e3551015c23d28be82e6d23bde86e3dbb4411bb1aedf9a35a728e6e"
+ },
+ "session74_counts": {
+  "status": {
+   "PROVEN_AND_IMPLEMENTED": 64,
+   "PARTIALLY_PROVEN": 9,
+   "PROVEN_COMPUTER_ASSISTED": 48,
+   "NO_GO": 16,
+   "CONDITIONAL": 3,
+   "OPEN": 23,
+   "BLOCKED_WITH_EXACT_REASON": 7
+  },
+  "path": {
+   "INFRA": 40,
+   "P7": 22,
+   "P9": 6,
+   "P8": 4,
+   "ALL": 18,
+   "SHARED": 61,
+   "P1": 19
+  },
+  "operations": 4202
+ },
+ "session74_verification_recorded": {
+  "compile": "20.6 s exit 0",
+  "focused": "26/26 118.6 s",
+  "verify74": "12/12",
+  "external_audit": "26/26 in 113 s; verify 5/11 on the squashed upload"
+ },
+ "audit_H1_H10": {
+  "H1": "upstream squash dropped Session 74 provenance -> restored exactly (T3812)",
+  "H2": "pax_global_header tracked -> removed (T3813)",
+  "H3": ".gitattributes / modes lost -> restored (T3813)",
+  "H4": "Session 74 titles paraphrased; prompt not stored -> recovered candidate + map (T3814)",
+  "H5": "13 invented P1 OPEN records -> closed in S75 file (T3956)",
+  "H6": "X14 content double-counting risk -> selection_chain75 (T3816)",
+  "H7": "stale AD table -> single canonical AUTHOR_DECISIONS_S75.json (T3817)",
+  "H8": "X23a provenance unverified -> AUTHOR_DEFINITION (T3826)",
+  "H9": "isotropic T vs T~ naming -> repository T~ = 6Y +2 sector (T3851)",
+  "H10": "breaking-chain convention mix -> 21/12/3 in both conventions (T3944)"
+ },
+ "recovered_vs_regenerated": {
+  "recovered_exact_from_session74_bundle": "57 files + 17 modes + mathematics-coverage.json + 2 catalogue docs + Session 74 ledger/principles",
+  "regenerated": "mathematics-coverage.json / catalogue docs re-generated after adding 23 Session 75 operations (tools/coverage.py)"
+ },
+ "gate_rewiring_diff": {
+  "X.X23a.P7": "OPEN->CONDITIONAL"
+ },
+ "verification_budget_plan": [
+  "one clean offline compile",
+  "one focused Maven invocation (S75 + S74/73/72/71 critical + catalogue)",
+  "one verify_session75.py run"
+ ]
+}

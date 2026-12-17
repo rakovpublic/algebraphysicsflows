@@ -1,0 +1,5 @@
+command: timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false
+start_utc: 2026-12-16T19:18:27Z
+exit: 0
+elapsed_s: 102.2
+head: f2a210e40430346c3749c919a0139b34cc1bea98

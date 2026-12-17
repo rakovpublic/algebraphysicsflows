@@ -1,0 +1,12 @@
+FAIL 0 pax_global_header absent from the checked tree (HEAD) and the working tree, ignored; pre-commit hook present and installed
+PASS 1 evidence bundle: compile / focused / stack logs inlined, pre-registration files, isolation grep, restored Session 71 (15) + 72 (27) evidence; listed file hashes match
+PASS 2 comparator isolation: only Session71StructGate.java names the comparator (verifiers exempt); no Session 73 main source contains a comparator witness literal
+FAIL 3 pre-registration: exactly one prereg commit in history
+PASS 4 task records: T3471..T3640 exactly once, closed enum, NO_GO sub-labels, STRUCT tags, path tag = path keyword (Session 73 and repaired Session 72); SM NOT_DERIVED; gates 0/54
+PASS 5 independent u(5) pair model: Peirce dims, stabilisers 12/16/11/7, mixed 7, PR-MIN 9 vs 13, triangle-free label graph
+PASS 6 sign / arithmetic checks: r range, mu^2 thresholds, Fourier + q-line, portal tie, moment portal, e8 arithmetic
+PASS 7 typed graph v8 (691 nodes / 1200 edges / 0 violations, 102 Session 73 nodes): independent re-propagation reproduces every node status; recomputed STRUCT table (tier STRUCT73) equals the Java table on all nine paths; X20.*/X21.* NONE; X1a/X3/X4 unchanged; all paths BLOCKED (author); P8/P9 S1 FALSIFIED-blocked, P7 not
+PASS 8 gate mutation tests: tampered P7 S1 witness -> comparator code 2, S1 blocks; empty comparator -> no path DERIVED
+PASS 9 P1 stack: 18 entries OK, cache hashes match the manifest, the 11 Session 72 entries REPRODUCED, 7 new Session 73 entries
+PASS 10 catalogue: twenty CCDRFinitePath.*-73 operations in concrete-catalog.tsv, identical to the registration class; every ledger operation registered
+SUMMARY 9/11 PASS in 0.3 s

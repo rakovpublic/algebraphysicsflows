@@ -1,0 +1,13 @@
+PASS 0 hygiene: pax_global_header absent (tree 1107835f, worktree), .gitattributes tracked, executable modes
+PASS 1 ancestry: 55cbaaf <- 082c1cb (S75-PREREG, strict ancestor of HEAD); Session 74 commits reachable
+PASS 2 pre-registration: 7 ledger hashes match; ledger, principle files, AD file and prompt unchanged since 082c1cb; 7 principles in the prereg commit; no code in it
+PASS 3 report-named files: 31 required present, nine PATH_STATUS Session 75 blocks, status docs current, next T3981
+PASS 4 title fidelity: 170 prompt tasks, 170 records, ids T3811-T3980 exactly once, 0 title mismatches
+PASS 5 verdict enum / sub-labels / CONDITIONAL_ON / tags; path budget {'P1': 2, 'P7': 122, 'P8': 4, 'P9': 4, 'CROSS_PATH': 38} (P7>=102, P8+P9<=25, P1<=17, P1 only T3956-T3957); no star task OPEN
+PASS 6 evidence references: every file and registered *-75 operation cited by a record resolves
+PASS 7 comparator isolation: only Session71StructGate.java names the comparator; no forbidden SM literal in the 7 Session 75 main sources
+PASS 8 adoption immutability: changed {'X.X23a.P7': ('NONE', 'AUTHOR_DEFINITION')} (AD-2 only), 2 new EXT nodes all NONE, none removed
+FAIL 9 typed graph v10 (862 nodes / 1646 edges / 0 violations): re-propagation reproduces every status and the STRUCT75 table; implication edge present, S1 consumes the chain only; x17_min75 not in native STRUCT; author outcome BLOCKED on all paths
+PASS 10 mutation tests: paraphrased title detected, ledger hash sensitive, adoption tampering detected, tampered P7 S1 witness blocks, empty comparator gives no DERIVED
+PASS 11 certificates: compile exit 0; focused 32/32; independent Python 16/16; 23 operations registered in catalogue + coverage with typed flows
+verify_session75: 11/12 (0.4 s)

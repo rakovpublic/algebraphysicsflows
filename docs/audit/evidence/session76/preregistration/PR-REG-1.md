@@ -1,0 +1,9 @@
+# PR-REG-1 — admissible regulator class for AD-10 induced actions
+
+Operation: `CCDRFinitePath.portal-nolink-76`; tasks: T4004, T4008.
+
+Session 76 pre-registration (prompt section 0.8: S76-PREREG commit, strict ancestor of every result commit; base ef08672, Session 75 history 082c1cb/4a80296a recovered exactly from session75.bundle and merged as second parent). Written before any Session 76 implementation code exists and before any statistic below is evaluated; never edited after its result is known (revisions are new files with new ids). Infrastructure known before registration (disclosed): the Session 69-75 carriers and frame (e1, e2 colinear pure pair, f1 orthogonal), k (46) and so(10) (45) actions on W = C^16, g'' (12), A0 = C^10 with rho_A0 and the invariant form B, the native trilinear Phi and q, the Session 75 sector spectra of P1, P2, (P1 - P2)^2 and (P1 + P2)^2 (1/4,1/4,0,1 on H, H~, T, T~), the Session 75 every-edge theorem, star stabilisers and pure-label alphabet, and the external Session 75 audit statements J1-J8. Provenance (section 0.9): every principle below is a test hypothesis, not a native constraint.
+
+Admissible regulator class R_adm (fixed before computation): spectral cutoffs Tr f(D^2 / Lambda^2) with f >= 0 smooth, monotone, f(0) > 0 and compact or rapidly decaying support (heat kernel f = e^-t, smooth step); sharp cutoff as a limit; zeta-function regularisation as a separate member. Counterterms are not admissible ingredients.
+Rule (AD-10): an induced sign is native only if carrier, Dirac/Kaehler-Dirac operator, Yukawa intertwiner, bosonic field, measure, regulator and continuation are native and the sign is the same over all of R_adm. Otherwise CONDITIONAL / BLOCKED and the sign stays in X26.P7.
+Outcomes: (R1) BLOCKED (an ingredient is not native); (R2) sign regulator-independent over R_adm; (R3) regulator-dependent.

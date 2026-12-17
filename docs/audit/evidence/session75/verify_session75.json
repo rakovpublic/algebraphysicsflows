@@ -1,0 +1,127 @@
+{
+ "tool": "tools/session75/verify_session75.py",
+ "tree": "STAGED",
+ "bundle": null,
+ "passed": 12,
+ "total": 12,
+ "seconds": 0.4,
+ "checks": [
+  {
+   "check": "0 hygiene: pax_global_header absent (tree 4cdeef7f, worktree), .gitattributes tracked, executable modes",
+   "pass": true,
+   "detail": {
+    "pax": [],
+    "not_executable": []
+   }
+  },
+  {
+   "check": "1 ancestry: 55cbaaf <- 082c1cb (S75-PREREG, strict ancestor of HEAD); Session 74 commits reachable",
+   "pass": true,
+   "detail": {
+    "s74": {
+     "5878683b": true,
+     "5f3898e7": true,
+     "92de968e": true
+    },
+    "bundle": null
+   }
+  },
+  {
+   "check": "2 pre-registration: 7 ledger hashes match; ledger, principle files, AD file and prompt unchanged since 082c1cb; 7 principles in the prereg commit; no code in it",
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "changed": [],
+    "missing": [],
+    "code_in_prereg": []
+   }
+  },
+  {
+   "check": "3 report-named files: 31 required present, nine PATH_STATUS Session 75 blocks, status docs current, next T3981",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "path_status": [],
+    "not_current": [],
+    "next": "T3981"
+   }
+  },
+  {
+   "check": "4 title fidelity: 170 prompt tasks, 170 records, ids T3811-T3980 exactly once, 0 title mismatches",
+   "pass": true,
+   "detail": {
+    "mismatch": []
+   }
+  },
+  {
+   "check": "5 verdict enum / sub-labels / CONDITIONAL_ON / tags; path budget {'P1': 2, 'P7': 122, 'P8': 4, 'P9': 4, 'CROSS_PATH': 38} (P7>=102, P8+P9<=25, P1<=17, P1 only T3956-T3957); no star task OPEN",
+   "pass": true,
+   "detail": {
+    "errors": []
+   }
+  },
+  {
+   "check": "6 evidence references: every file and registered *-75 operation cited by a record resolves",
+   "pass": true,
+   "detail": {
+    "missing": []
+   }
+  },
+  {
+   "check": "7 comparator isolation: only Session71StructGate.java names the comparator; no forbidden SM literal in the 7 Session 75 main sources",
+   "pass": true,
+   "detail": {
+    "readers": [
+     "groupimp/src/main/java/mathematics/topology/Session71StructGate.java"
+    ],
+    "hardcoded": []
+   }
+  },
+  {
+   "check": "8 adoption immutability: changed {'X.X23a.P7': ('NONE', 'AUTHOR_DEFINITION')} (AD-2 only), 2 new EXT nodes all NONE, none removed",
+   "pass": true,
+   "detail": {
+    "changed": {
+     "X.X23a.P7": [
+      "NONE",
+      "AUTHOR_DEFINITION"
+     ]
+    },
+    "new": [
+     "X.X10-SEL",
+     "X.X25"
+    ],
+    "removed": []
+   }
+  },
+  {
+   "check": "9 typed graph v10 (862 nodes / 1646 edges / 0 violations): re-propagation reproduces every status and the STRUCT75 table; implication edge present, S1 consumes the chain only; x17_min75 not in native STRUCT; author outcome BLOCKED on all paths",
+   "pass": true,
+   "detail": {
+    "diffs": [],
+    "mism": [],
+    "impl": true,
+    "double": false,
+    "x17_wired": []
+   }
+  },
+  {
+   "check": "10 mutation tests: paraphrased title detected, ledger hash sensitive, adoption tampering detected, tampered P7 S1 witness blocks, empty comparator gives no DERIVED",
+   "pass": true,
+   "detail": {
+    "title": true,
+    "ledger": true,
+    "adoption": true,
+    "witness": true
+   }
+  },
+  {
+   "check": "11 certificates: compile exit 0; focused 32/32; independent Python 16/16; 23 operations registered in catalogue + coverage with typed flows",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "no_flow": []
+   }
+  }
+ ]
+}

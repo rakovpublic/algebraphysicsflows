@@ -1,0 +1,34 @@
+{
+ "session": 76,
+ "falsifications": [
+  {
+   "id": "PR-DT-8b",
+   "task": "T4031",
+   "prereg": "PR-DT-8b @ 099471e9",
+   "statement": "a covariant link term P2 phi2 - U P1 phi1 generates the S-portal",
+   "result": "FALSIFIED: rho_A0(U) P1 rho_A0(U)^-1 = P2, so the covariant difference is P2(phi2 - U phi1) and kappa_8b = 0 (10/10 samples)"
+  },
+  {
+   "id": "AS_univ",
+   "task": "T4052",
+   "prereg": "PR-REG-1 @ 099471e9",
+   "statement": "every selector-built quadratic operator makes the doublets heavier than the triplets",
+   "result": "FALSIFIED in C1 (O* = -P1 - P2 + 4 P1P2) and in C2 ((P1 + P2)^2 puts T~ at 1)"
+  },
+  {
+   "id": "AS_both (C1)",
+   "task": "T4052",
+   "prereg": "PR-REG-1 @ 099471e9",
+   "statement": "in the full commutant C1 both doublets are at least as heavy as T",
+   "result": "FALSIFIED by O* (doublets -1/2, T 0); holds in C2"
+  },
+  {
+   "id": "line selection by the full action",
+   "task": "T4019",
+   "prereg": "PR-ACT-1 @ 099471e9",
+   "statement": "the full candidate action selects one-line-per-star configurations",
+   "result": "FALSIFIED for every a > 0 chamber (sign-only theorem T4002)"
+  }
+ ],
+ "note": "NO_GO results carry their scope in the task records; FALSIFIED is used only for pre-registered hypotheses refuted by an exact computation."
+}

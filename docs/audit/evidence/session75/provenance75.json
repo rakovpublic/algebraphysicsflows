@@ -1,0 +1,116 @@
+{
+ "task": "T3826",
+ "files": [
+  {
+   "file": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+   "session": null,
+   "whitney_lines": 6,
+   "lines_with_label_terms": [],
+   "role": "registry / flow glue"
+  },
+  {
+   "file": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession68Operations.java",
+   "session": 68,
+   "whitney_lines": 2,
+   "lines_with_label_terms": [],
+   "role": "registry / flow glue"
+  },
+  {
+   "file": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession75Operations.java",
+   "session": 75,
+   "whitney_lines": 2,
+   "lines_with_label_terms": [],
+   "role": "registry / flow glue"
+  },
+  {
+   "file": "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+   "session": null,
+   "whitney_lines": 14,
+   "lines_with_label_terms": [],
+   "role": "registry / flow glue"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/jordan/Session74Cone.java",
+   "session": 74,
+   "whitney_lines": 2,
+   "lines_with_label_terms": [],
+   "role": "mathematics"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/jordan/Session75BlockB.java",
+   "session": 75,
+   "whitney_lines": 1,
+   "lines_with_label_terms": [
+    12
+   ],
+   "role": "mathematics"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/topology/Session66Derivation.java",
+   "session": 66,
+   "whitney_lines": 3,
+   "lines_with_label_terms": [],
+   "role": "mathematics"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/topology/Session67Part3Derivation.java",
+   "session": 67,
+   "whitney_lines": 1,
+   "lines_with_label_terms": [],
+   "role": "mathematics"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/topology/Session68Derivation.java",
+   "session": 68,
+   "whitney_lines": 26,
+   "lines_with_label_terms": [],
+   "role": "mathematics"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/topology/Session74TypedGraph.java",
+   "session": 74,
+   "whitney_lines": 3,
+   "lines_with_label_terms": [
+    12,
+    51
+   ],
+   "role": "mathematics"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/topology/Session75TypedGraph.java",
+   "session": 75,
+   "whitney_lines": 1,
+   "lines_with_label_terms": [
+    36
+   ],
+   "role": "mathematics"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/topology/Session75Whitney.java",
+   "session": 75,
+   "whitney_lines": 7,
+   "lines_with_label_terms": [],
+   "role": "mathematics"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/topology/SimplexEdgeGeometry.java",
+   "session": null,
+   "whitney_lines": 5,
+   "lines_with_label_terms": [],
+   "role": "mathematics"
+  },
+  {
+   "file": "groupimp/src/main/java/mathematics/topology/SimplicialCochain.java",
+   "session": null,
+   "whitney_lines": 11,
+   "lines_with_label_terms": [],
+   "role": "mathematics"
+  }
+ ],
+ "first_commit_introducing_whitneyLocal": [
+  "df5d735f upd"
+ ],
+ "pre_session74_files_applying_whitney_to_labels": [],
+ "finding": "Whitney interpolation appears before Session 74 only on scalar simplicial cochains (SimplicialCochain, SimplexEdgeGeometry, Session66/67/68 derivations: whitneyLocal(C, k) mass matrices). No pre-Session-74 code interpolates P7 rank-one / pure-spinor labels; the label interpolation first appears with the Session 74 PR-P7-LIN cone code.",
+ "verdict": "X23a = AUTHOR_DEFINITION (not pre-existing native); adopted by AD-2 for Session 75"
+}

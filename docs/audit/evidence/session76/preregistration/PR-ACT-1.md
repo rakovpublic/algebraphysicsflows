@@ -1,0 +1,26 @@
+# PR-ACT-1 — candidate invariant basis and provenance of the P7 bosonic action
+
+Operation: `CCDRFinitePath.invariant-algebra-76`; tasks: T3996, T3997, T3998, T3999, T4000, T4001, T4002, T4004, T4005, T4006, T4007, T4012, T4018, T4019.
+
+Session 76 pre-registration (prompt section 0.8: S76-PREREG commit, strict ancestor of every result commit; base ef08672, Session 75 history 082c1cb/4a80296a recovered exactly from session75.bundle and merged as second parent). Written before any Session 76 implementation code exists and before any statistic below is evaluated; never edited after its result is known (revisions are new files with new ids). Infrastructure known before registration (disclosed): the Session 69-75 carriers and frame (e1, e2 colinear pure pair, f1 orthogonal), k (46) and so(10) (45) actions on W = C^16, g'' (12), A0 = C^10 with rho_A0 and the invariant form B, the native trilinear Phi and q, the Session 75 sector spectra of P1, P2, (P1 - P2)^2 and (P1 + P2)^2 (1/4,1/4,0,1 on H, H~, T, T~), the Session 75 every-edge theorem, star stabilisers and pure-label alphabet, and the external Session 75 audit statements J1-J8. Provenance (section 0.9): every principle below is a test hypothesis, not a native constraint.
+
+## (i) Declared candidate invariant basis (to be verified by T3996; a discrepancy is recorded and supersedes this list only through a new file)
+Field domains: selector x_v in W (a 0-cochain on the vertices of the P7 complex; bosonic background data), its conjugate x_v-bar only if W carries a k-invariant (or so(10)-invariant) Hermitian form h; candidate Higgs phi in A0 only as X25-conditional sector (X25 NONE, AD-4).
+Expected decomposition data (standard so(10) facts, to be recomputed natively): Sym^2 W = 10 + 126, Alt^2 W = 120, W (x) W-bar = 1 + 45 + 210; no holomorphic so(10) invariants on W (prehomogeneous).
+- Vertex, order 2: I2 = h(x, x). Order 4: I4a = h(x, x)^2, I4b = |q(x)|^2_B (the B-Hermitian norm of the A0*-valued quadric q(x)). Odd orders / holomorphic: none.
+- Edge (i, j), order 2: E2 = Re h(x_i, x_j) (Im h(x_i, x_j) is orientation-odd). Order 4: all Hermitian k-invariant forms on Sym^2(W_i + W_j) minus vertex terms; expected count 19 - 4 = 15 real, including |q(x_i, x_j)|^2_B, Re B(q(x_i), q(x_j)-bar), h(x_i,x_i) h(x_j,x_j), |h(x_i,x_j)|^2, (Re h(x_i,x_j))^2.
+- Derivative: the discrete Dirichlet form D[x] = sum_e w_e h(delta x, delta x)_e built from the native coboundary delta and Hodge weights w_e = (star 1-form) of the CDT complex; it lies in the span of I2 and E2.
+- phi-sector (CONDITIONAL_ON[X25]): h_A0(phi, phi), quartic |phi|^4 and the so(10) 54-channel, mixed h(x,x) h_A0(phi,phi), phi-bar rho_A0(D(x,x)) phi, |q(x).phi|-type cubic/quartic contractions as allowed by the u(1) charges.
+Competing structural outcomes for the basis: (C0) no k-invariant Hermitian form on W exists (e.g. the central element of k acts by a real grading), so the k-invariant real basis is trivial and only so(10)- (or so(10)+u(1)_compact-) invariant functionals exist; (C1) the declared basis is complete; (C2) the native computation finds additional or fewer invariants.
+
+## (ii) Hypothesis
+If a native P7 action exists in the repository, it lies in the span of the basis of (i).
+
+## (iii) Provenance outcomes (exactly one is reported)
+(O1) NO_NATIVE_ACTION_PRINCIPLE: no repository object or proven variational principle selects any bosonic selector action; (O2) PARAMETRISED_FAMILY: native objects define some terms (e.g. the Dirichlet form from delta and star) but the coefficients of the other basis elements are free; (O3) UNIQUELY_INDUCED (AD-10): an action induced from the native fermionic sector with every ingredient native and regulator-independent sign; (O4) UNIQUELY_NATIVE: a native definition fixes the action including all coefficient signs.
+Selecting object (definition): a term has action provenance only if a registered repository operation / class defines it as part of a selector functional, or a proven native variational principle (Euler-Lagrange or spectral) produces it. A general linear combination with arbitrary coefficients is not an action.
+Coefficient status vocabulary (AD-9): ZERO, NONZERO_FIXED_SIGN, NONZERO_SIGN_OPEN, UNCONSTRAINED, plus allowed region; every non-fixed entry enters X26.P7.
+
+## Vacuum protocol (T4000-T4002, T4019)
+Domain D_fin: vertex values in the Session 75 pure-label alphabet (18 labels) plus the non-pure control labels e1 + f1 and 0 (zero field), amplitude fixed by h(x,x) = const where a native norm exists (the zero field is tested separately); complexes [3,2], [3,3], [4,3] and one size beyond the last positive case ([4,4]); action S = a D[x] + sum_v (m I2 + g1 I4a + gamma I4b) + sum_e epsilon |q(x_i, x_j)|^2_B with coefficients in each sign chamber allowed by T3999. Outcomes per chamber: minimisers = constant configuration (u(5)-type stabiliser), one-line-per-star configurations (g'' stabiliser), orthogonal/mixed, zero field, or degenerate set. The result is reported as a phase table over sign chambers; no chamber is selected.
+Stopping rule: one enumeration per complex and chamber; no change of alphabet, weights or normalisation after inspection. Tie-break: none (ties are reported as degenerate sets).

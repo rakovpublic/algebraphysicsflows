@@ -1,0 +1,106 @@
+{
+ "schema": "extension-register v11 (pre-registration snapshot; adoption states only)",
+ "session": 76,
+ "carried_from_v10": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL (alpha > 7/12)",
+  "X4": "ADOPTED",
+  "X23a.P7": "AUTHOR_DEFINITION (AD-2)",
+  "NATIVE_RESOLUTION": [
+   "X11",
+   "X15",
+   "X19"
+  ],
+  "X25": "NONE",
+  "X10-SEL": "NONE (open)",
+  "X17": "NONE (not adopted; X17-min conditional only, AD-5)",
+  "X22.Pk": "NONE",
+  "X23b.Pk": "NONE",
+  "X24.P1": "NONE"
+ },
+ "ad7": {
+  "X13": "representative convention within the transitive G2 orbit",
+  "X10": "representative convention only; X10-SEL open",
+  "X8": "historical alias / topological-index subproblem under X16.P1",
+  "X9": "frozen (compactification requirement)",
+  "Y1": "frozen (physical N5 requirement)",
+  "X1b": "symbolic",
+  "X7b": "physical B-L breaking; NONE (not a convention)",
+  "X2": "not adopted; M0/M1/G1 symbolic alternatives"
+ },
+ "new": {
+  "X26.P7": {
+   "adoption": "NONE",
+   "meaning": "register of unresolved P7 bosonic-action data (AD-9); not a licence to select",
+   "entries": [
+    {
+     "id": "X26.P7.gamma",
+     "what": "coefficient of |q(x)|^2_B (purity summand)",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.edge",
+     "what": "coefficient epsilon of |q(x_i,x_j)|^2_B (edge-admissibility summand)",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.dirichlet",
+     "what": "overall sign / normalisation a of the Dirichlet form (beyond the sign fixed by the Hermitian form and Hodge weights)",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.m2_selector",
+     "what": "selector mass coefficient m of h(x,x)",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.quartic_g1",
+     "what": "coefficient g1 of h(x,x)^2",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.edge_quartics",
+     "what": "coefficients of the remaining mixed edge quartic invariants",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.kappa",
+     "what": "portal coefficient kappa of -(P1-P2)^2 (binding convention)",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.mu2",
+     "what": "quadratic phi coefficient mu^2",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.orientation",
+     "what": "vacuum orientation H vs H~ vs triplet directions",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.mixed_signs",
+     "what": "independent mixed selector-phi coupling signs (54/45 channels, P1, P2, P1P2 operators)",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    },
+    {
+     "id": "X26.P7.regulator",
+     "what": "regulator-dependent induced contributions (AD-10)",
+     "adoption": "NONE",
+     "status": "to be determined by Block B (ZERO / NONZERO_FIXED_SIGN / NONZERO_SIGN_OPEN / UNCONSTRAINED + region)"
+    }
+   ]
+  }
+ },
+ "rule": "Only the author changes adoption states; computation never does."
+}

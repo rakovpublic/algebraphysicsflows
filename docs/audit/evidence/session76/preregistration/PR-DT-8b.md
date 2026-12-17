@@ -1,0 +1,9 @@
+# PR-DT-8b — transporter-dependent portal (conditional on sections, AD-8)
+
+Operation: `CCDRFinitePath.covariant-portal-76`; tasks: T4031, T4003, T4055, T4061.
+
+Session 76 pre-registration (prompt section 0.8: S76-PREREG commit, strict ancestor of every result commit; base ef08672, Session 75 history 082c1cb/4a80296a recovered exactly from session75.bundle and merged as second parent). Written before any Session 76 implementation code exists and before any statistic below is evaluated; never edited after its result is known (revisions are new files with new ids). Infrastructure known before registration (disclosed): the Session 69-75 carriers and frame (e1, e2 colinear pure pair, f1 orthogonal), k (46) and so(10) (45) actions on W = C^16, g'' (12), A0 = C^10 with rho_A0 and the invariant form B, the native trilinear Phi and q, the Session 75 sector spectra of P1, P2, (P1 - P2)^2 and (P1 + P2)^2 (1/4,1/4,0,1 on H, H~, T, T~), the Session 75 every-edge theorem, star stabilisers and pure-label alphabet, and the external Session 75 audit statements J1-J8. Provenance (section 0.9): every principle below is a test hypothesis, not a native constraint.
+
+Hypothesis: on a declared torsor/section model (CONDITIONAL_ON[X17-min] unless sections and dynamics are native, AD-8), the covariant edge functional F_8b = sum_e | rho_A0(D(x_j, x_j)) U_e phi - U_e rho_A0(D(x_i, x_i)) phi |^2_B-Hermitian (selector-weighted covariant difference, U_e in the transporter set) expands at a vertex pair with trivialised section U_e = 1 to + c phi-bar (P_j - P_i)^2 phi with c > 0, i.e. kappa_8b = -c < 0 in the binding convention (anti-splitting: raises the doublets).
+Outcomes: (B1) kappa_8b < 0 (anti-splitting); (B2) kappa_8b > 0; (B3) section-dependent sign; (B4) no covariant functional (torsor empty / not composable).
+Rule: the result may update only the conditional Block B analysis; it never makes the no-link result native.

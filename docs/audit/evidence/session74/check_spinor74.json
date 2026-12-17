@@ -1,0 +1,42 @@
+{
+ "tool": "check_spinor74.py",
+ "results": {
+  "cone_dim_at_vacuum": 11,
+  "rank_q_vac_dot": 5,
+  "line_criterion": [
+   300,
+   300
+  ],
+  "gr25_cone_complex_dim": 7,
+  "gr25_real_cone": 14,
+  "su5_dim": 24,
+  "u5_dim": 25,
+  "su5_exact_point_projective_line": 12,
+  "su5_exact_point_exact_line": 11,
+  "u5_projective_point_projective_line": 13,
+  "family_P4": {
+   "dim_U": 4,
+   "isotropic": true,
+   "maximal": true,
+   "all_pure": true
+  },
+  "family_P3": {
+   "dim_U": 3,
+   "isotropic": true,
+   "maximal": true,
+   "all_pure": true
+  }
+ },
+ "checks": {
+  "cone_dim_11": true,
+  "rank_5": true,
+  "line_criterion": true,
+  "gr25_real_cone_14": true,
+  "su5_point_line_12": true,
+  "su5_exact_both_11": true,
+  "u5_projective_both_13": true,
+  "P4_family": true,
+  "P3_family_exists": true
+ },
+ "pass": true
+}

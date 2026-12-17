@@ -1,0 +1,15 @@
+# PR-DT-5
+
+Operation: `CCDRFinitePath.portal-kappa-75`; tasks: T3853, T3854, T3855, T3856, T3861, T3872.
+
+Session 75 pre-registration (prompt section 0.8, single pre-registration commit S75-PREREG followed by one results commit). Base: 55cbaaf (Session 74 upstream squash, parent f2a210e). This file is committed before any Session 75 implementation code exists and before any evaluation of the statistic below; it is never edited after its result is known (revisions must be new files with new ids). Infrastructure known before registration (disclosed): Session 69-74 carriers and frame (e1, e2 colinear rank-one pair, f1 in V0(e1)), k (46), g'' (12), A0 = C^10 with rho_A0, the native trilinear Phi, Session 74 joint Peirce eigenvalues H (0,1/2), H~ (1/2,0), T (0,0), T~ (1/2,1/2) (T3733), and the external Session 74 audit statements H5 (q(e1,e2)=0) and H6 ((P1-P2)^2 = 1/4 on doublets, 0 on triplets, computed in the audit environment and therefore EXPLORATORY, not pre-registered evidence). Provenance (section 0.9): any principle below is a test hypothesis, not a native constraint; it carries weight only where the path structure derives it.
+
+Principle (verbatim, prompt T3853): "S11 portal ordering is controlled by the coefficient κ of `−(P1−P2)^2` in the native selector–Higgs quadratic operator, with selectors treated as bosonic background data and φ an independently established bosonic A0 field."
+
+Binding sign convention (prompt Block C): S := (P1 − P2)^2 with P1 = rho_A0(D(e1,e1)), P2 = rho_A0(D(e2,e2)) in the repository normalisation (Session74Spectral, rho(D) = -i rho(i D)). If S = 1/4 on H+H~ and S = 0 on T+T~ is confirmed in repository conventions, M²_portal := −κ S and Δ_portal := m²_D − m²_T = −κ/4. κ > 0 lowers the doublet portal contribution. If P1, P2 or S are normalised differently the rescaling is derived explicitly before κ is computed. The definition of κ is never reversed.
+Domain: path P7; selector background = the line configuration (e1, e2) (bosonic background data); φ an A0-valued bosonic field only if T3881 establishes it natively, otherwise CONDITIONAL_ON[X25]; expansion to quadratic order in φ and second order in selectors.
+Observables: existence of a native selector–φ action; the coefficient κ (sign: positive, negative, zero, non-real, undefined); every other native quadratic operator shown separately; total sector masses.
+Null alternatives: (N1) no native portal exists (κ undefined); (N2) κ = 0; (N3) κ < 0; (N4) another native quadratic term reverses the ordering.
+Falsification rule (prompt T3872): native action exists and κ < 0 => PR-DT-5 FALSIFIED for the stated domain. κ absent because no native portal exists => BLOCKED_WITH_EXACT_REASON / CONDITIONAL, never FALSIFIED. κ = 0 => INACTIVE under the hypothesis (not falsified).
+Scenario rule (AD-3): scenario A requires a native light-doublet protection mechanism; scenario B (sign + ordering + gap) is intermediate only. A tuned cancellation does not satisfy A.
+Stopping rule: one expansion in the stated domain; no change of trace, normalisation or sign convention after the result. Tie-break: none.

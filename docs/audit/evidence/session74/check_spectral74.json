@@ -1,0 +1,30 @@
+{
+ "tool": "check_spectral74.py",
+ "results": {
+  "dim_W": 16,
+  "zero_pairs_WW": 0,
+  "zero_pairs_WWbar": 16,
+  "zero_triples_WWW": 0,
+  "zero_triples_WWWbar": 0,
+  "chi_strip_3_2": 0,
+  "chi_S3xI": 0,
+  "regge_det": "1",
+  "regge_H2_cosh": "41/9",
+  "regge_cosh_double": "41/9",
+  "12_sum_two_rational_squares": false,
+  "norm_2sqrt3": 12
+ },
+ "checks": {
+  "WW_no_invariant": true,
+  "WWbar_16": true,
+  "WWW_no_invariant": true,
+  "WWWbar_zero": true,
+  "chi_strip_0": true,
+  "chi_slab_0": true,
+  "regge_SO11": true,
+  "regge_additive": true,
+  "norm_obstruction_Qi": true,
+  "norm_solvable_K": true
+ },
+ "pass": true
+}

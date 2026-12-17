@@ -1,0 +1,140 @@
+{
+ "tool": "tools/session76/verify_session76.py",
+ "tree": "HEAD",
+ "bundle": "/tmp/s76/session76.bundle",
+ "passed": 12,
+ "total": 12,
+ "seconds": 1.6,
+ "checks": [
+  {
+   "check": "0 hygiene: pax_global_header absent (tree HEAD, worktree, bundle, manifest), .gitattributes tracked, executable modes; upload manifest (16203 files) == tree",
+   "pass": true,
+   "detail": {
+    "pax": [],
+    "not_executable": [],
+    "manifest_diff": []
+   }
+  },
+  {
+   "check": "1 ancestry: ef08672 <- 099471e9 (S76-PREREG, parents ef08672 + 4a80296a, strict ancestor of HEAD); Session 75 commits ancestors, Session 74 commits reachable; bundle verifies and carries HEAD",
+   "pass": true,
+   "detail": {
+    "parents": [
+     "099471e9bf4ba078d2f6f43e89ba312b71f9708b",
+     "ef086728a1b34a1ec28bb0b7097f4746e57461f7",
+     "4a80296a6ba03df43b61cd1affe89e83b470f0d2"
+    ],
+    "s74_75": {
+     "082c1cb": true,
+     "4a80296a": true,
+     "92de968e": true,
+     "5878683b": true
+    },
+    "bundle": {
+     "verify_rc": 0,
+     "heads": [
+      "fdbcd8102ad8d4668c6f9569f7c537fe53271bee refs/heads/ccdr-derivation-audit",
+      "4a80296a6ba03df43b61cd1affe89e83b470f0d2 refs/heads/session75-results",
+      "92de968e7ebed567faceb376cf3bd2a17889cc0e refs/heads/session74-results",
+      ""
+     ]
+    }
+   }
+  },
+  {
+   "check": "2 pre-registration: 10 ledger hashes match; ledger, principle files, AD file and prompt unchanged since 099471e9; 7 principles + register snapshot in the prereg commit; no code in it",
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "changed": [],
+    "missing": [],
+    "code_in_prereg": []
+   }
+  },
+  {
+   "check": "3 report-named files: 39 required present, nine PATH_STATUS Session 76 blocks, status docs current, next T4151",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "path_status": [],
+    "not_current": [],
+    "next": "T4151"
+   }
+  },
+  {
+   "check": "4 title fidelity: 170 prompt tasks, 170 records, ids T3981-T4150 exactly once, 0 title mismatches",
+   "pass": true,
+   "detail": {
+    "mismatch": []
+   }
+  },
+  {
+   "check": "5 verdict enum / sub-labels / CONDITIONAL_ON / tags; path budget {'P1': 1, 'P7': 123, 'P8': 5, 'P9': 4, 'CROSS_PATH': 37} (P7>=102, P8+P9<=25, P1<=17, P1 only T4129); no star task OPEN",
+   "pass": true,
+   "detail": {
+    "errors": []
+   }
+  },
+  {
+   "check": "6 evidence references: every file and registered *-76 operation cited by a record resolves",
+   "pass": true,
+   "detail": {
+    "missing": []
+   }
+  },
+  {
+   "check": "7 comparator isolation: only Session71StructGate.java names the comparator; no forbidden SM literal in the 7 Session 76 main sources",
+   "pass": true,
+   "detail": {
+    "readers": [
+     "groupimp/src/main/java/mathematics/topology/Session71StructGate.java"
+    ],
+    "hardcoded": []
+   }
+  },
+  {
+   "check": "8 adoption immutability: changed none, new EXT nodes ['X.X26.P7'] all NONE, none removed",
+   "pass": true,
+   "detail": {
+    "changed": {},
+    "new": [
+     "X.X26.P7"
+    ],
+    "removed": []
+   }
+  },
+  {
+   "check": "9 typed graph v11 (940 nodes / 1864 edges / 0 violations): re-propagation reproduces every status and the STRUCT76 table; s10_torsor76 needs X.X17 and feeds S10 only as an alternative; X.X26.P7 EXT NONE; S1 consumes selection_chain76; PR-DT-8b node FALSIFIED; no Session 75 author status changed; author outcome BLOCKED on all paths",
+   "pass": true,
+   "detail": {
+    "diffs": [],
+    "mism": [],
+    "torsor_wiring": true,
+    "s10": true,
+    "x26": true,
+    "chain": true,
+    "falsified_node": true,
+    "changed": {}
+   }
+  },
+  {
+   "check": "10 mutation tests: paraphrased title detected, ledger hash sensitive, adoption tampering detected, tampered P7 S1 witness blocks, empty comparator gives no DERIVED",
+   "pass": true,
+   "detail": {
+    "title": true,
+    "ledger": true,
+    "adoption": true,
+    "witness": true
+   }
+  },
+  {
+   "check": "11 certificates: compile exit 0; focused 40/40; independent Python 21/21; 21 operations registered in catalogue + coverage with typed flows, all exercised by Session76CriticalDerivationTest",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "no_flow": [],
+    "untested": []
+   }
+  }
+ ]
+}

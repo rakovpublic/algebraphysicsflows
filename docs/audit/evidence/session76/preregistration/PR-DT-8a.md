@@ -1,0 +1,10 @@
+# PR-DT-8a — no-link native portal
+
+Operation: `CCDRFinitePath.portal-nolink-76`; tasks: T4003, T4004, T4005, T4009, T4061.
+
+Session 76 pre-registration (prompt section 0.8: S76-PREREG commit, strict ancestor of every result commit; base ef08672, Session 75 history 082c1cb/4a80296a recovered exactly from session75.bundle and merged as second parent). Written before any Session 76 implementation code exists and before any statistic below is evaluated; never edited after its result is known (revisions are new files with new ids). Infrastructure known before registration (disclosed): the Session 69-75 carriers and frame (e1, e2 colinear pure pair, f1 orthogonal), k (46) and so(10) (45) actions on W = C^16, g'' (12), A0 = C^10 with rho_A0 and the invariant form B, the native trilinear Phi and q, the Session 75 sector spectra of P1, P2, (P1 - P2)^2 and (P1 + P2)^2 (1/4,1/4,0,1 on H, H~, T, T~), the Session 75 every-edge theorem, star stabilisers and pure-label alphabet, and the external Session 75 audit statements J1-J8. Provenance (section 0.9): every principle below is a test hypothesis, not a native constraint.
+
+Hypothesis: a selector-phi portal can be formed from existing native P7 data without transporter sections (global k symmetry, selectors at neighbouring vertices contracted directly), and it fixes the sign of kappa in the binding convention M^2_portal = mu^2 I - kappa S + M^2_other, S = (P1 - P2)^2, Delta m_D^2 - Delta m_T^2 = -kappa/4 from the portal alone.
+Domain: P7 [3,3] line configuration (e1, e2), phi in A0 CONDITIONAL_ON[X25]; quadratic order in phi, selectors as bosonic background. Every other independent quadratic operator is listed separately.
+Outcomes: (N1) no native portal functional exists (kappa undefined / BLOCKED); (N2) portal operators exist but kappa is a free coefficient (X26.P7, NONZERO_SIGN_OPEN or UNCONSTRAINED); (N3) native data fix kappa > 0; (N4) fix kappa < 0; (N5) kappa = 0.
+Rule: positive kinetic squares are never assumed to give positive kappa; the sign is expanded in the fixed convention. kappa absent because no native functional exists is BLOCKED, never FALSIFIED.

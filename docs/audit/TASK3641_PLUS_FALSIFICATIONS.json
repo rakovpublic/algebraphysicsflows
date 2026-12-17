@@ -1,0 +1,41 @@
+{
+ "session": 74,
+ "preregistration_commit": "5f3898e73da2a2b00168d4f32794c00e2f852265",
+ "falsifications": [],
+ "preregistered_verdicts": [
+  {
+   "principle": "PR-P7-LIN",
+   "sha256": "6b86938484a73d922b9c0706b05b9c4e5aeb74913026f496e2de0aa9eddd3b22",
+   "verdict": "CONDITIONAL_ON[X22.P7, X23a.P7, X23b.P7]: colinear-decomposable relation selected only with affine Whitney + cone admissibility"
+  },
+  {
+   "principle": "PR-P9-LIN",
+   "sha256": "ecc42079a1332b8448455ad918f72fdffa0f252d98b75b916b912ccdc6dd5933",
+   "verdict": "UNDERDETERMINED: minimisers mixed for N = 3..6"
+  },
+  {
+   "principle": "PR-P8-LIN",
+   "sha256": "f0299d1b0d66f02976a1703b4f6d8c33ba4c3eb6ad184d6393650343420d0082",
+   "verdict": "NO_GO_SCOPED: no native interpolation"
+  },
+  {
+   "principle": "PR-SH-2",
+   "sha256": "851f8502804691872a47fefc2ec4afc3eb58bad76961bf74958e52f4c882f013",
+   "verdict": "mu^2 < 0; real doublet / real triplet tie at 4th and 6th order (UNDERDETERMINED); phi only a bosonic parameter"
+  },
+  {
+   "principle": "PR-DT-3",
+   "sha256": "bee690ca5a0021eb4a114aa0727f20ca026ba24a3295e4f07320bb2a887fdc45",
+   "verdict": "not HIGGS_CARRIER_SELECTION (H + H~ not one joint component); no exclusion; no splitting"
+  },
+  {
+   "principle": "PR-P1-BR2",
+   "sha256": "c0dafd6fe6363f2191602705f56fb9285307c68e6974fcc4c58a774bf869d94b",
+   "verdict": "no MAP: Higgs-content mismatch survives the extension to Q(i, sqrt 3)"
+  }
+ ],
+ "note": "No Session 74 pre-registered principle selected the orthogonal relation; none is recorded FALSIFIED. Adverse results are recorded as NO_GO / UNDERDETERMINED with scope.",
+ "carried": [
+  "F73-1 .. F73-5 (Session 73; F73-2 re-scoped by the statistics audit)"
+ ]
+}

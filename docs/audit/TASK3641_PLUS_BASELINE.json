@@ -1,0 +1,96 @@
+{
+ "session": 74,
+ "date": "2026-12-16",
+ "branch": "ccdr-derivation-audit",
+ "input_head": "f2a210e40430346c3749c919a0139b34cc1bea98",
+ "input_parent": "c563872f",
+ "head_message": "upd",
+ "author_metadata_input": "f2a210e, c563872, 7706b2e carry placeholder author 'Your Name <you@example.com>' (upstream; not rewritten)",
+ "s73_counts": {
+  "records": {
+   "PROVEN_AND_IMPLEMENTED": 51,
+   "PROVEN_COMPUTER_ASSISTED": 35,
+   "PARTIALLY_PROVEN": 16,
+   "NO_GO": 15,
+   "BLOCKED_WITH_EXACT_REASON": 8,
+   "FALSIFIED": 6,
+   "CONDITIONAL": 3,
+   "OPEN": 36
+  },
+  "typed_graph_nodes": 691,
+  "typed_graph_edges": 1200,
+  "operations": 4180,
+  "builders": 144
+ },
+ "baseline_runs": {
+  "compile": "mvn -o -q clean test-compile exit 0, 20.2 s (before edits)",
+  "verify_session73": "9/11 (FAIL 0 pax tracked + hook mode, FAIL 3 prereg ancestry after the upstream squash)",
+  "focused": "Session73 + Session72 + Session71 CriticalDerivationTest + catalogue: 20/20, 102.2 s",
+  "metas": {
+   "compile": {
+    "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+    "start_utc": "2026-12-16T19:22:44Z",
+    "exit": "0",
+    "elapsed_s": "20.2",
+    "head": "f2a210e40430346c3749c919a0139b34cc1bea98"
+   },
+   "verify73": {
+    "command": "python3 tools/session73/verify_session73.py --tree HEAD --out /tmp/s74/logs/baseline_verify73.json",
+    "start_utc": "2026-12-16T19:18:22Z",
+    "exit": "1",
+    "elapsed_s": "0.4",
+    "head": "f2a210e40430346c3749c919a0139b34cc1bea98"
+   },
+   "focused": {
+    "command": "timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false",
+    "start_utc": "2026-12-16T19:18:27Z",
+    "exit": "0",
+    "elapsed_s": "102.2",
+    "head": "f2a210e40430346c3749c919a0139b34cc1bea98"
+   }
+  }
+ },
+ "delivery_diff_vs_local_s73": [
+  "pax_global_header added",
+  ".gitattributes deleted",
+  "executable bits lost on hook, tools/session73/*.py, run_p1_stack.sh"
+ ],
+ "starting_struct_table": {
+  "P1": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P2": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P3": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P4": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P5": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P6": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P7": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P8": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  },
+  "P9": {
+   "author": "BLOCKED",
+   "all_extensions": "BLOCKED"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+# PR-P7-REF
+
+Operation: `CCDRFinitePath.every-edge-75`; tasks: T3834.
+
+Session 75 pre-registration (prompt section 0.8, single pre-registration commit S75-PREREG followed by one results commit). Base: 55cbaaf (Session 74 upstream squash, parent f2a210e). This file is committed before any Session 75 implementation code exists and before any evaluation of the statistic below; it is never edited after its result is known (revisions must be new files with new ids). Infrastructure known before registration (disclosed): Session 69-74 carriers and frame (e1, e2 colinear rank-one pair, f1 in V0(e1)), k (46), g'' (12), A0 = C^10 with rho_A0, the native trilinear Phi, Session 74 joint Peirce eigenvalues H (0,1/2), H~ (1/2,0), T (0,0), T~ (1/2,1/2) (T3733), and the external Session 74 audit statements H5 (q(e1,e2)=0) and H6 ((P1-P2)^2 = 1/4 on doublets, 0 on triplets, computed in the audit environment and therefore EXPLORATORY, not pre-registered evidence). Provenance (section 0.9): any principle below is a test hypothesis, not a native constraint; it carries weight only where the path structure derives it.
+
+Hypothesis (prompt T3834): under barycentric subdivision with the affine (Whitney / barycentric, AD-2 AUTHOR_DEFINITION) map, the admissible-relation set (identical / colinear-decomposable only), the vertex-star stabilisers and the global selection are preserved.
+Test: for every admissible simplex class from T3830-T3831 (identical edge, colinear edge, cone-plane triangle, degenerate triangle) compute the labels of the subdivided vertices (affine combinations), their purity, all new edge relations, and the stabiliser of the refined star; plus one inadmissible control (orthogonal edge) whose subdivision must show the failure.
+Null alternatives: (N1) a subdivided vertex leaves the cone; (N2) a new orthogonal or other relation appears; (N3) a refined star stabiliser differs from the unrefined one.
+Stopping rule: one level of barycentric subdivision on the listed classes. Tie-break: none.

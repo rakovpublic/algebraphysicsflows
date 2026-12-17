@@ -1,0 +1,8 @@
+# PR-FAM-76 — family principle (carried rule, re-registered for Session 76)
+
+Operation: `CCDRFinitePath.family-routes-76`; tasks: T4096, T4097, T4098, T4099, T4103, T4104, T4105, T4108, T4110.
+
+Session 76 pre-registration (prompt section 0.8: S76-PREREG commit, strict ancestor of every result commit; base ef08672, Session 75 history 082c1cb/4a80296a recovered exactly from session75.bundle and merged as second parent). Written before any Session 76 implementation code exists and before any statistic below is evaluated; never edited after its result is known (revisions are new files with new ids). Infrastructure known before registration (disclosed): the Session 69-75 carriers and frame (e1, e2 colinear pure pair, f1 orthogonal), k (46) and so(10) (45) actions on W = C^16, g'' (12), A0 = C^10 with rho_A0 and the invariant form B, the native trilinear Phi and q, the Session 75 sector spectra of P1, P2, (P1 - P2)^2 and (P1 + P2)^2 (1/4,1/4,0,1 on H, H~, T, T~), the Session 75 every-edge theorem, star stabilisers and pure-label alphabet, and the external Session 75 audit statements J1-J8. Provenance (section 0.9): every principle below is a test hypothesis, not a native constraint.
+
+Rule (carried): a family multiplicity counts only if it is chiral (non-zero index / not vector-like after Lorentz and real-structure constraints) and commutes with g''. The value 3 enters only as the labelled hypothesis X12; X8 remains the topological-index subproblem of X16.P1. No route is selected because it yields three.
+Outcomes per route (E8(-24) reconciliation, trinification, order-3 automorphism, mirror pairing, same-line multiplicity, torsor holonomy): CHIRAL_COMMUTING(n), VECTOR_LIKE, NOT_COMMUTING, NO_MULTIPLICITY, CONDITIONAL (route uses an extension), BLOCKED.

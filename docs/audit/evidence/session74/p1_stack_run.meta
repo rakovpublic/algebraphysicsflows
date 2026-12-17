@@ -1,0 +1,8 @@
+command: sh tools/session74/run_p1_stack.sh <log4j-api-2.17.1.jar:log4j-core-2.25.4.jar> /tmp/s74/p1classes
+started_utc: 2026-12-16T20:05:33Z
+exit: 0
+elapsed_s: 321
+entries: 20 entries OK (18 Session 73 entries REPRODUCED incl. m = 8 certificate 116.0 s; 2 Session 74 entries NEW: p1BridgeExt74, p1Boundary74); 0 MISMATCH; total 321.0 s
+budget_s: 1800
+classes: copy of groupimp/target/classes taken after all Block G code compiled (so the later clean compile could not interfere)
+log: docs/audit/evidence/session74/p1_stack.log.txt

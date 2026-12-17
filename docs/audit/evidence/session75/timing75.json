@@ -1,0 +1,98 @@
+{
+ "task": "T3849",
+ "source": "surefire report of the single official focused run (per test method, wall clock incl. shared frame construction) + development notes",
+ "test_method_seconds": {
+  "blockBGatedNativeness": 3.876,
+  "blockHTypedGraphV10AndStruct75": 1.114,
+  "blockDTraceAndVacuum": 0.088,
+  "blockBEdgesTrianglesStars": 3.067,
+  "blockCIsotropicSeparatorPortal": 0.599,
+  "blocksEFGGroupFamiliesPaths": 7.217
+ },
+ "star_tasks": {
+  "T3826": {
+   "test_method": "blockBGatedNativeness",
+   "method_seconds": 3.876,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3827": {
+   "test_method": "blockBGatedNativeness",
+   "method_seconds": 3.876,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3828": {
+   "test_method": "blockBGatedNativeness",
+   "method_seconds": 3.876,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3829": {
+   "test_method": "blockBGatedNativeness",
+   "method_seconds": 3.876,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3830": {
+   "test_method": "blockBEdgesTrianglesStars",
+   "method_seconds": 3.067,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3851": {
+   "test_method": "blockCIsotropicSeparatorPortal",
+   "method_seconds": 0.599,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3852": {
+   "test_method": "blockCIsotropicSeparatorPortal",
+   "method_seconds": 0.599,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3853": {
+   "test_method": "blockCIsotropicSeparatorPortal",
+   "method_seconds": 0.599,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "native selector-phi action (kappa undefined)"
+  },
+  "T3854": {
+   "test_method": "blockCIsotropicSeparatorPortal",
+   "method_seconds": 0.599,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "native selector-phi action (kappa undefined)"
+  },
+  "T3855": {
+   "test_method": "blockCIsotropicSeparatorPortal",
+   "method_seconds": 0.599,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3856": {
+   "test_method": "blockCIsotropicSeparatorPortal",
+   "method_seconds": 0.599,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3857": {
+   "test_method": "blockCIsotropicSeparatorPortal",
+   "method_seconds": 0.599,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  },
+  "T3858": {
+   "test_method": "blockCIsotropicSeparatorPortal",
+   "method_seconds": 0.599,
+   "implementation": "Session 75 (this session), Java + test",
+   "unavailable_prerequisites": "none"
+  }
+ },
+ "star_governance": {
+  "T3849": "this file",
+  "T3850": "report"
+ },
+ "largest_enumeration": "every-edge-75 mode 1 [4,3]: 1920367 admissible configurations (dev run ~3.4 s); vertex-star-75 mode 1 ~3.7 s",
+ "budget_deferrals": "none for star tasks; non-star tasks marked OPEN carry no budget claim beyond 'not attempted'"
+}

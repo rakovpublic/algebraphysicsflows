@@ -1,0 +1,109 @@
+{
+ "session": 75,
+ "protocol": "section 0.8: single pre-registration commit S75-PREREG then results commit S75-RESULTS",
+ "base": "55cbaaf85eac898826df017572fca6004465364f",
+ "results": "none (pre-registration only)",
+ "entries": [
+  {
+   "id": "PR-DT-5",
+   "file": "docs/audit/evidence/session75/preregistration/PR-DT-5.md",
+   "sha256": "c113f58a0bafbcd973bb4a527459ecb2bbe40a59901683b3b92bc148a9b907aa",
+   "operation": "CCDRFinitePath.portal-kappa-75",
+   "tasks": [
+    "T3853",
+    "T3854",
+    "T3855",
+    "T3856",
+    "T3861",
+    "T3872"
+   ],
+   "registered_utc": "2026-12-16T21:17:36Z",
+   "disclosure": "infrastructure (Session 69-74 carriers, frame, Peirce values T3733, Phi, external audit H5/H6 exploratory statements) known before registration; no Session 75 statistic evaluated"
+  },
+  {
+   "id": "PR-DT-6",
+   "file": "docs/audit/evidence/session75/preregistration/PR-DT-6.md",
+   "sha256": "373a418e235e74cb016c9f67de9d66a8367df4ba998f52c77778e5cc68ab0781",
+   "operation": "CCDRFinitePath.pseudo-goldstone-75",
+   "tasks": [
+    "T3857",
+    "T3858",
+    "T3864",
+    "T3866"
+   ],
+   "registered_utc": "2026-12-16T21:17:36Z",
+   "disclosure": "infrastructure (Session 69-74 carriers, frame, Peirce values T3733, Phi, external audit H5/H6 exploratory statements) known before registration; no Session 75 statistic evaluated"
+  },
+  {
+   "id": "PR-MP-1",
+   "file": "docs/audit/evidence/session75/preregistration/PR-MP-1.md",
+   "sha256": "0736aea1b5ed8cdb5d188d8890525222896058ab30f461e21ed8c09c39dc2963",
+   "operation": "CCDRFinitePath.missing-partner-75",
+   "tasks": [
+    "T3859"
+   ],
+   "registered_utc": "2026-12-16T21:17:36Z",
+   "disclosure": "infrastructure (Session 69-74 carriers, frame, Peirce values T3733, Phi, external audit H5/H6 exploratory statements) known before registration; no Session 75 statistic evaluated"
+  },
+  {
+   "id": "PR-P7-REF",
+   "file": "docs/audit/evidence/session75/preregistration/PR-P7-REF.md",
+   "sha256": "fa026e61c371b14c5f12846afce664004c59acfa88c2b931a1851baf2bd41fc7",
+   "operation": "CCDRFinitePath.every-edge-75",
+   "tasks": [
+    "T3834"
+   ],
+   "registered_utc": "2026-12-16T21:17:36Z",
+   "disclosure": "infrastructure (Session 69-74 carriers, frame, Peirce values T3733, Phi, external audit H5/H6 exploratory statements) known before registration; no Session 75 statistic evaluated"
+  },
+  {
+   "id": "PR-P7-STAR",
+   "file": "docs/audit/evidence/session75/preregistration/PR-P7-STAR.md",
+   "sha256": "2853d27e413262c311d6b3516ab1289c26269048cde1afb9e27b1c73de58bde8",
+   "operation": "CCDRFinitePath.vertex-star-75",
+   "tasks": [
+    "T3832",
+    "T3833"
+   ],
+   "registered_utc": "2026-12-16T21:17:36Z",
+   "disclosure": "infrastructure (Session 69-74 carriers, frame, Peirce values T3733, Phi, external audit H5/H6 exploratory statements) known before registration; no Session 75 statistic evaluated"
+  },
+  {
+   "id": "PR-P9-N7",
+   "file": "docs/audit/evidence/session75/preregistration/PR-P9-N7.md",
+   "sha256": "b495e1d3541b9ff89d5be62b4d6d373ce22812a3fa71dc5b4500019efaa2e716",
+   "operation": "CCDRFinitePath.p9-n7-75",
+   "tasks": [
+    "T3953"
+   ],
+   "registered_utc": "2026-12-16T21:17:36Z",
+   "disclosure": "infrastructure (Session 69-74 carriers, frame, Peirce values T3733, Phi, external audit H5/H6 exploratory statements) known before registration; no Session 75 statistic evaluated"
+  },
+  {
+   "id": "PR-SH-3",
+   "file": "docs/audit/evidence/session75/preregistration/PR-SH-3.md",
+   "sha256": "f2879d81baa92cebb28845af6644a12f582ed1e3c25b8c85650b0b8111fac95e",
+   "operation": "CCDRFinitePath.sh3-trace-75",
+   "tasks": [
+    "T3882",
+    "T3883",
+    "T3884",
+    "T3885",
+    "T3886"
+   ],
+   "registered_utc": "2026-12-16T21:17:36Z",
+   "disclosure": "infrastructure (Session 69-74 carriers, frame, Peirce values T3733, Phi, external audit H5/H6 exploratory statements) known before registration; no Session 75 statistic evaluated"
+  }
+ ],
+ "ancestor_registrations": [
+  {
+   "id": "PR-P7-LIN",
+   "session": 74,
+   "sha256": "6b86938484a73d922b9c0706b05b9c4e5aeb74913026f496e2de0aa9eddd3b22",
+   "ancestor_commit": "5f3898e7 (Session 74 prereg, recovered from session74.bundle)",
+   "ledger_present_in_tree": true,
+   "note": "historical registration carried by reference; not rewritten, no new hash substituted",
+   "ledger_match": true
+  }
+ ]
+}

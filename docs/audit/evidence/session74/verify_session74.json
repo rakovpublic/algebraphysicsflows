@@ -1,0 +1,391 @@
+{
+ "session": 74,
+ "verifier": "tools/session74/verify_session74.py",
+ "tree": "STAGED",
+ "bundle": null,
+ "checks": [
+  {
+   "check": "0 hygiene: pax_global_header absent (tree STAGED, worktree), ignored; .gitattributes tracked; 17 hook/tool scripts 100755; hook installed",
+   "pass": true,
+   "detail": {
+    "check_tree": {
+     "tree": "f790b8f336ea7de8d8cb0eda5a9b204077589d7b",
+     "pax_in_tree": false,
+     "pax_in_worktree": false,
+     "ignored": true,
+     "files_in_tree": 16085,
+     "ok": true
+    },
+    "bad_mode": [],
+    "gitattributes": true,
+    "hook_installed": true,
+    "bundle": null
+   }
+  },
+  {
+   "check": "1 evidence bundle: baseline / compile / focused / stack / python checks / graph export / prereg / isolation grep present; 11 evidence files present; listed hashes match; exits {'compile': '0', 'focused_maven': '0', 'p1_stack': '0'}",
+   "pass": true,
+   "detail": {
+    "missing_keys": [],
+    "absent": [],
+    "hash_mismatch": [],
+    "exits": {
+     "compile": "0",
+     "focused_maven": "0",
+     "p1_stack": "0"
+    }
+   }
+  },
+  {
+   "check": "2 comparator isolation: only Session71StructGate.java names the comparator; no forbidden SM literal in the 8 Session 74 main sources",
+   "pass": true,
+   "detail": {
+    "readers": [
+     "groupimp/src/main/java/mathematics/topology/Session71StructGate.java"
+    ],
+    "hardcoded": [],
+    "s74_main": [
+     "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession74Operations.java",
+     "groupimp/src/main/java/mathematics/jordan/Session74BlockB.java",
+     "groupimp/src/main/java/mathematics/jordan/Session74Cone.java",
+     "groupimp/src/main/java/mathematics/jordan/Session74Families.java",
+     "groupimp/src/main/java/mathematics/jordan/Session74Spectral.java",
+     "groupimp/src/main/java/mathematics/topology/Session74P1.java",
+     "groupimp/src/main/java/mathematics/topology/Session74StructGate.java",
+     "groupimp/src/main/java/mathematics/topology/Session74TypedGraph.java"
+    ]
+   }
+  },
+  {
+   "check": "3 gated order + pre-registration: f2a210e -> 5878683b (Block B, no Block C-G source) -> 5f3898e7 (principle files + ledger only) is an ancestor of HEAD; 6 ledger hashes match; principle files unchanged; every selection record carries the ledger hash",
+   "pass": true,
+   "detail": {
+    "hashes": {
+     "PR-DT-3": true,
+     "PR-P1-BR2": true,
+     "PR-P7-LIN": true,
+     "PR-P8-LIN": true,
+     "PR-P9-LIN": true,
+     "PR-SH-2": true
+    },
+    "touched": [
+     "docs/audit/TASK3641_PLUS_PREREGISTRATION_LEDGER.json",
+     "docs/audit/evidence/session74/preregistration/PR-DT-3.md",
+     "docs/audit/evidence/session74/preregistration/PR-P1-BR2.md",
+     "docs/audit/evidence/session74/preregistration/PR-P7-LIN.md",
+     "docs/audit/evidence/session74/preregistration/PR-P8-LIN.md",
+     "docs/audit/evidence/session74/preregistration/PR-P9-LIN.md",
+     "docs/audit/evidence/session74/preregistration/PR-SH-2.md"
+    ],
+    "parents_ok": true,
+    "ancestor": true,
+    "late_sources_in_blockB": [],
+    "immutable": true,
+    "record_hashes_match": true,
+    "ids_used": [
+     "PR-DT-3",
+     "PR-P1-BR2",
+     "PR-P7-LIN",
+     "PR-P8-LIN",
+     "PR-P9-LIN",
+     "PR-SH-2"
+    ]
+   }
+  },
+  {
+   "check": "4 Session 73 pre-registration: ledger file hashes still match (12); commit ancestry ANCESTRY_UNVERIFIABLE_AFTER_SQUASH (reported, not claimed)",
+   "pass": true,
+   "detail": {
+    "status": "ANCESTRY_UNVERIFIABLE_AFTER_SQUASH",
+    "commit_present": true
+   }
+  },
+  {
+   "check": "5 task records: T3641..T3810 exactly once in order (170), closed enum, NO_GO sub-labels, statistics tags; SM NOT_DERIVED; gates 0/54; no FALSIFIED; next T3811",
+   "pass": true,
+   "detail": {
+    "counts": {
+     "PROVEN_AND_IMPLEMENTED": 64,
+     "PARTIALLY_PROVEN": 9,
+     "PROVEN_COMPUTER_ASSISTED": 48,
+     "NO_GO": 16,
+     "CONDITIONAL": 3,
+     "OPEN": 23,
+     "BLOCKED_WITH_EXACT_REASON": 7
+    }
+   }
+  },
+  {
+   "check": "6 independent Fock model: pure-spinor cone 11, line criterion, Gr(2,5), point+line stabiliser 12 (k 13), P^4 and P^3 cone-plane families",
+   "pass": true,
+   "detail": {
+    "tail": [
+     "  \"su5_point_line_12\": true,",
+     "  \"su5_exact_both_11\": true,",
+     "  \"u5_projective_both_13\": true,",
+     "  \"P4_family\": true,",
+     "  \"P3_family_exists\": true",
+     " },",
+     " \"pass\": true",
+     "}"
+    ],
+    "stderr": ""
+   }
+  },
+  {
+   "check": "7 statistics-consistent triple: WW / WWW invariants 0, chi of slabs 0, Regge cosh, norm equation over Q(i) vs Q(i, sqrt 3)",
+   "pass": true,
+   "detail": {
+    "tail": [
+     "  \"chi_slab_0\": true,",
+     "  \"regge_SO11\": true,",
+     "  \"regge_additive\": true,",
+     "  \"norm_obstruction_Qi\": true,",
+     "  \"norm_solvable_K\": true",
+     " },",
+     " \"pass\": true",
+     "}"
+    ],
+    "stderr": ""
+   }
+  },
+  {
+   "check": "8 typed graph v9 (783 / 1432 / 0 violations, 92 Session 74 nodes): re-propagation reproduces every status; Session 73 statuses unchanged; STRUCT table (tier STRUCT74) equals the Java table; X22-X24 NONE; X1a/X3/X4 unchanged; all BLOCKED (author); all-extensions S1 conditional on P7 only",
+   "pass": true,
+   "detail": {
+    "status_diffs": [],
+    "struct_mismatch": [],
+    "new_ext": {
+     "X22.P7": "NONE",
+     "X23a.P7": "NONE",
+     "X23b.P7": "NONE",
+     "X22.P8": "NONE",
+     "X23a.P8": "NONE",
+     "X23b.P8": "NONE",
+     "X22.P9": "NONE",
+     "X23a.P9": "NONE",
+     "X23b.P9": "NONE",
+     "X24.P1": "NONE"
+    },
+    "kept": {
+     "X1a": "PROVISIONAL",
+     "X3": "PROVISIONAL",
+     "X4": "ADOPTED"
+    },
+    "author": {
+     "P1": "BLOCKED",
+     "P2": "BLOCKED",
+     "P3": "BLOCKED",
+     "P4": "BLOCKED",
+     "P5": "BLOCKED",
+     "P6": "BLOCKED",
+     "P7": "BLOCKED",
+     "P8": "BLOCKED",
+     "P9": "BLOCKED"
+    },
+    "changed73": [],
+    "S1_all_ext_codes": {
+     "P7": 2,
+     "P8": 3,
+     "P9": 3
+    }
+   }
+  },
+  {
+   "check": "9 mutation tests (tampered P7 S1 witness blocks; empty comparator -> no DERIVED) and statistics exclusion: 6 excluded Session 73 nodes kept, 0 STRUCT74 leaks",
+   "pass": true,
+   "detail": {
+    "tampered_P7": [
+     2,
+     2
+    ],
+    "leaks": [],
+    "present": [
+     "SHARED.sh_i3_73",
+     "SHARED.sh_c73",
+     "SHARED.sh_mu2_73",
+     "SHARED.sh_orientation73",
+     "SHARED.dt_trilinear73",
+     "SHARED.higgs_lepton73"
+    ]
+   }
+  },
+  {
+   "check": "10 P1 stack: 20 entries OK, cache hashes match the manifest, 18 earlier entries REPRODUCED, 2 new Session 74 entries",
+   "pass": true,
+   "detail": {
+    "status": {
+     "spinTransport63 [3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "combinedCarrier63 [5, 3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "speciesPolarisation67 [3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "productTriple67 [5, 3/4, 3, 1]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "majoranaProduct67 [5, 3/4, 1]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "localGauge68 [1, 4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "familyCommutant68 [5, 3/4, 0]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "mtwoCertificate71 [6, 11/10]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "mtwoCertificate71 [7, 11/10]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "spinTopology72 [0]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "mtwoCertificate72 [8, 11/10]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "faceNormalisation73 [3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "routeB73 [3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "kdFirstOrder73 [3, 1]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "p1Internal73 [5, 3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "p1Mu2Domain73 [5, 3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "p1Bridge73 [5, 3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "p1HyperchargeX7b73 [5, 3/4]": [
+      "OK",
+      "REPRODUCED"
+     ],
+     "p1BridgeExt74 [5, 3/4]": [
+      "OK",
+      "NEW"
+     ],
+     "p1Boundary74 [1]": [
+      "OK",
+      "NEW"
+     ]
+    },
+    "hash_ok": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "check": "11 catalogue: 22 CCDRFinitePath.*-74 operations identical in concrete-catalog.tsv, registration class and ops74.tsv; ledger operations registered; 4202 catalogue rows",
+   "pass": true,
+   "detail": {
+    "catalog74": [
+     "CCDRFinitePath.cfs-spin-w-74",
+     "CCDRFinitePath.cone-planes-74",
+     "CCDRFinitePath.dt-joint-peirce-74",
+     "CCDRFinitePath.edge-frame-transport-74",
+     "CCDRFinitePath.families-74",
+     "CCDRFinitePath.kd-background-74",
+     "CCDRFinitePath.kd-w-valued-74",
+     "CCDRFinitePath.line-in-cone-p7-74",
+     "CCDRFinitePath.line-in-cone-p8-74",
+     "CCDRFinitePath.line-in-cone-p9-74",
+     "CCDRFinitePath.overlap-frustration-74",
+     "CCDRFinitePath.p1-boundary-74",
+     "CCDRFinitePath.p1-bridge-ext-74",
+     "CCDRFinitePath.point-line-stabiliser-74",
+     "CCDRFinitePath.pure-spinor-cone-74",
+     "CCDRFinitePath.reduction-residual-74",
+     "CCDRFinitePath.regge-holonomy-74",
+     "CCDRFinitePath.spectral-action-sc-74",
+     "CCDRFinitePath.spectral-triple-sc-74",
+     "CCDRFinitePath.struct-gate-74",
+     "CCDRFinitePath.typed-graph-74",
+     "CCDRFinitePath.yukawa-cg-74"
+    ],
+    "registered74": [
+     "CCDRFinitePath.cfs-spin-w-74",
+     "CCDRFinitePath.cone-planes-74",
+     "CCDRFinitePath.dt-joint-peirce-74",
+     "CCDRFinitePath.edge-frame-transport-74",
+     "CCDRFinitePath.families-74",
+     "CCDRFinitePath.kd-background-74",
+     "CCDRFinitePath.kd-w-valued-74",
+     "CCDRFinitePath.line-in-cone-p7-74",
+     "CCDRFinitePath.line-in-cone-p8-74",
+     "CCDRFinitePath.line-in-cone-p9-74",
+     "CCDRFinitePath.overlap-frustration-74",
+     "CCDRFinitePath.p1-boundary-74",
+     "CCDRFinitePath.p1-bridge-ext-74",
+     "CCDRFinitePath.point-line-stabiliser-74",
+     "CCDRFinitePath.pure-spinor-cone-74",
+     "CCDRFinitePath.reduction-residual-74",
+     "CCDRFinitePath.regge-holonomy-74",
+     "CCDRFinitePath.spectral-action-sc-74",
+     "CCDRFinitePath.spectral-triple-sc-74",
+     "CCDRFinitePath.struct-gate-74",
+     "CCDRFinitePath.typed-graph-74",
+     "CCDRFinitePath.yukawa-cg-74"
+    ],
+    "ledger_ops": [
+     "CCDRFinitePath.dt-joint-peirce-74",
+     "CCDRFinitePath.line-in-cone-p7-74",
+     "CCDRFinitePath.line-in-cone-p8-74",
+     "CCDRFinitePath.line-in-cone-p9-74",
+     "CCDRFinitePath.p1-bridge-ext-74",
+     "CCDRFinitePath.spectral-action-sc-74"
+    ],
+    "rows": 4202
+   }
+  }
+ ],
+ "passed": 12,
+ "total": 12,
+ "seconds": 0.7,
+ "never_calls_java": true
+}

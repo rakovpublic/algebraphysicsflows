@@ -1,0 +1,60 @@
+{
+ "session": 76,
+ "blocked": [
+  {
+   "task": "T4003",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "Fixed convention M^2 = mu^2 I - kappa S + M^2_other with S = (P1 - P2)^2 = (1/4, 1/4, 0, 0) on (H, H~, T, T~): m_H^2 - m_T^2 = -kappa/4. No-link branch (PR-DT-8a): no native selector-phi action exists (phi not native, X25 NONE; Phi centre-charged forbids the cubic), 2 X25-conditional quartic invariants with free coefficients: sign(kappa) is not fixed -> X26.P7.kappa. Link branch (PR-DT-8b, T4031): FALSIFIED on genuine transporters (kappa_8b = 0). Exact reason: no native bosonic phi field and no native coefficient.",
+   "next_dependency": "native A0 bosonic field (X25) and coefficient principle"
+  },
+  {
+   "task": "T4004",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "mu^2: no native determination; the induced (fermion-loop) action needs phi (X25 NONE) and a regulator, so its sign is not regulator-independent over a declared native class (AD-10). Entry X26.P7.mu2.",
+   "next_dependency": "native phi + regulator class"
+  },
+  {
+   "task": "T4008",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "Induced action under AD-10 is not native: of the seven required ingredients the bosonic field phi (X25 NONE) and the regulator class are not native; residual signs stay in X26.P7.",
+   "next_dependency": "native phi"
+  },
+  {
+   "task": "T4020",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P8/P9 action status: no action principle on the P8 order structure or the P9 frame + unit data exists in the repository; only the invariant family carries over (shared algebra). Exact reason: no native variational principle on P8/P9.",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4042",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P8/P9 transporter status: no decorated point + line stars on P8/P9 (P9 line rule underdetermined, N = 8), so no torsor is defined. Exact reason: missing native line data on P8/P9.",
+   "next_dependency": "P9 line condition"
+  },
+  {
+   "task": "T4084",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "M_{3,2}(C) isomorphism: not re-verified on every generator this session (budget spent on the gated blocks); the Session 75 vector-space statement is carried without an equivariant-algebra certificate. Exact reason: no generator-by-generator check implemented.",
+   "next_dependency": "equivariant check (T4151+)"
+  },
+  {
+   "task": "T4111",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "X16.P8 / X16.P9: no family construction exists on P8/P9 beyond the shared W; exact reason: no P8/P9 replication mechanism in the repository.",
+   "next_dependency": "none"
+  },
+  {
+   "task": "T4120",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P7 exotic fates: T, T~ remain degenerate with H, H~ up to the non-native kappa; their fate needs the X26 kappa sign and a native phi.",
+   "next_dependency": "kappa"
+  },
+  {
+   "task": "T4123",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "reason": "P8 row: STRUCT BLOCKED (unchanged); no Session 76 P8 construction.",
+   "next_dependency": "native P8 action"
+  }
+ ],
+ "open": []
+}

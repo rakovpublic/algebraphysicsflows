@@ -1,0 +1,374 @@
+{
+ "session": 74,
+ "basis": "f2a210e40430346c3749c919a0139b34cc1bea98",
+ "note": "logs inlined as text; verifiers read this bundle first",
+ "baseline": {
+  "compile": {
+   "meta": {
+    "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+    "start_utc": "2026-12-16T19:22:44Z",
+    "exit": "0",
+    "elapsed_s": "20.2",
+    "head": "f2a210e40430346c3749c919a0139b34cc1bea98"
+   },
+   "log_tail": ""
+  },
+  "verify73": {
+   "meta": {
+    "command": "python3 tools/session73/verify_session73.py --tree HEAD --out /tmp/s74/logs/baseline_verify73.json",
+    "start_utc": "2026-12-16T19:18:22Z",
+    "exit": "1",
+    "elapsed_s": "0.4",
+    "head": "f2a210e40430346c3749c919a0139b34cc1bea98"
+   },
+   "log_tail": "FAIL 0 pax_global_header absent from the checked tree (HEAD) and the working tree, ignored; pre-commit hook present and installed\nPASS 1 evidence bundle: compile / focused / stack logs inlined, pre-registration files, isolation grep, restored Session 71 (15) + 72 (27) evidence; listed file hashes match\nPASS 2 comparator isolation: only Session71StructGate.java names the comparator (verifiers exempt); no Session 73 main source contains a comparator witness literal\nFAIL 3 pre-registration: exactly one prereg commit in history\nPASS 4 task records: T3471..T3640 exactly once, closed enum, NO_GO sub-labels, STRUCT tags, path tag = path keyword (Session 73 and repaired Session 72); SM NOT_DERIVED; gates 0/54\nPASS 5 independent u(5) pair model: Peirce dims, stabilisers 12/16/11/7, mixed 7, PR-MIN 9 vs 13, triangle-free label graph\nPASS 6 sign / arithmetic checks: r range, mu^2 thresholds, Fourier + q-line, portal tie, moment portal, e8 arithmetic\nPASS 7 typed graph v8 (691 nodes / 1200 edges / 0 violations, 102 Session 73 nodes): independent re-propagation reproduces every node status; recomputed STRUCT table (tier STRUCT73) equals the Java table on all nine paths; X20.*/X21.* NONE; X1a/X3/X4 unchanged; all paths BLOCKED (author); P8/P9 S1 FALSIFIED-blocked, P7 not\nPASS 8 gate mutation tests: tampered P7 S1 witness -> comparator code 2, S1 blocks; empty comparator -> no path DERIVED\nPASS 9 P1 stack: 18 entries OK, cache hashes match the manifest, the 11 Session 72 entries REPRODUCED, 7 new Session 73 entries\nPASS 10 catalogue: twenty CCDRFinitePath.*-73 operations in concrete-catalog.tsv, identical to the registration class; every ledger operation registered\nSUMMARY 9/11 PASS in 0.3 s\n"
+  },
+  "focused": {
+   "meta": {
+    "command": "timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false",
+    "start_utc": "2026-12-16T19:18:27Z",
+    "exit": "0",
+    "elapsed_s": "102.2",
+    "head": "f2a210e40430346c3749c919a0139b34cc1bea98"
+   },
+   "log_tail": "[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 3 resources from src/main/resources to target/classes\n[INFO] \n[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---\n[INFO] Nothing to compile - all classes are up to date.\n[INFO] \n[INFO] --- resources:3.3.1:testResources (default-testResources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 11 resources from src/test/resources to target/test-classes\n[INFO] \n[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ groupimp ---\n[INFO] Nothing to compile - all classes are up to date.\n[INFO] \n[INFO] --- surefire:3.2.5:test (default-test) @ groupimp ---\n[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider\n[INFO] \n[INFO] -------------------------------------------------------\n[INFO]  T E S T S\n[INFO] -------------------------------------------------------\n[INFO] Running mathematics.jordan.Session72CriticalDerivationTest\nERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...\n[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.02 s -- in mathematics.jordan.Session72CriticalDerivationTest\n[INFO] Running mathematics.jordan.Session73CriticalDerivationTest\n[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 54.80 s -- in mathematics.jordan.Session73CriticalDerivationTest\n[INFO] Running mathematics.jordan.Session71CriticalDerivationTest\n[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 24.40 s -- in mathematics.jordan.Session71CriticalDerivationTest\n[INFO] Running mathematics.ConcreteAlgebrasTest\n[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.091 s -- in mathematics.ConcreteAlgebrasTest\n[INFO] \n[INFO] Results:\n[INFO] \n[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0\n[INFO] \n[INFO] ------------------------------------------------------------------------\n[INFO] BUILD SUCCESS\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  01:40 min\n[INFO] Finished at: 2026-12-16T19:20:09Z\n[INFO] ------------------------------------------------------------------------\n"
+  }
+ },
+ "compile": {
+  "meta": {
+   "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+   "started_utc": "2026-12-16T20:18:47Z",
+   "exit": "0",
+   "elapsed_s": "20.6",
+   "head_at_run": "5f3898e73da2a2b00168d4f32794c00e2f852265 (working tree = Session 74 sources, uncommitted)",
+   "result": "BUILD OK (quiet mode; empty log)",
+   "mode": "clean (target/ removed), offline",
+   "jdk": "17, maven 3.9.11, MAVEN_OPTS=-Xmx3g"
+  },
+  "log": ""
+ },
+ "focused_maven": {
+  "meta": {
+   "command": "timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session74CriticalDerivationTest,Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false",
+   "started_utc": "2026-12-16T20:19:11Z",
+   "exit": "0",
+   "elapsed_s": "118.6",
+   "head_at_run": "5f3898e73da2a2b00168d4f32794c00e2f852265 (working tree = Session 74 sources, uncommitted)",
+   "result": "26/26 (Session74 6 in 12.8 s, Session73 7 in 60.5 s, Session72 6 in 17.1 s, Session71 6 in 25.3 s, catalogue 1); BUILD SUCCESS",
+   "excluded": "full module suites (NOT_RUN_RESOURCE_LIMIT)",
+   "runs": "1 (official, single run)"
+  },
+  "log_tail": "[INFO] Scanning for projects...\n[INFO] \n[INFO] ----------------------< com.rakovpublic:groupimp >----------------------\n[INFO] Building groupimp 1.0-SNAPSHOT\n[INFO]   from pom.xml\n[INFO] --------------------------------[ jar ]---------------------------------\n[INFO] \n[INFO] --- resources:3.3.1:resources (default-resources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 3 resources from src/main/resources to target/classes\n[INFO] \n[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---\n[INFO] Nothing to compile - all classes are up to date.\n[INFO] \n[INFO] --- resources:3.3.1:testResources (default-testResources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 11 resources from src/test/resources to target/test-classes\n[INFO] \n[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ groupimp ---\n[INFO] Nothing to compile - all classes are up to date.\n[INFO] \n[INFO] --- surefire:3.2.5:test (default-test) @ groupimp ---\n[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider\n[INFO] \n[INFO] -------------------------------------------------------\n[INFO]  T E S T S\n[INFO] -------------------------------------------------------\n[INFO] Running mathematics.jordan.Session74CriticalDerivationTest\nERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...\n[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.80 s -- in mathematics.jordan.Session74CriticalDerivationTest\n[INFO] Running mathematics.jordan.Session72CriticalDerivationTest\n[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.08 s -- in mathematics.jordan.Session72CriticalDerivationTest\n[INFO] Running mathematics.jordan.Session73CriticalDerivationTest\n[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 60.52 s -- in mathematics.jordan.Session73CriticalDerivationTest\n[INFO] Running mathematics.jordan.Session71CriticalDerivationTest\n[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 25.29 s -- in mathematics.jordan.Session71CriticalDerivationTest\n[INFO] Running mathematics.ConcreteAlgebrasTest\n[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 s -- in mathematics.ConcreteAlgebrasTest\n[INFO] \n[INFO] Results:\n[INFO] \n[INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0\n[INFO] \n[INFO] ------------------------------------------------------------------------\n[INFO] BUILD SUCCESS\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  01:57 min\n[INFO] Finished at: 2026-12-16T20:21:10Z\n[INFO] ------------------------------------------------------------------------\n"
+ },
+ "p1_stack": {
+  "meta": {
+   "command": "sh tools/session74/run_p1_stack.sh <log4j-api-2.17.1.jar:log4j-core-2.25.4.jar> /tmp/s74/p1classes",
+   "started_utc": "2026-12-16T20:05:33Z",
+   "exit": "0",
+   "elapsed_s": "321",
+   "entries": "20 entries OK (18 Session 73 entries REPRODUCED incl. m = 8 certificate 116.0 s; 2 Session 74 entries NEW: p1BridgeExt74, p1Boundary74); 0 MISMATCH; total 321.0 s",
+   "budget_s": "1800",
+   "classes": "copy of groupimp/target/classes taken after all Block G code compiled (so the later clean compile could not interfere)",
+   "log": "docs/audit/evidence/session74/p1_stack.log.txt"
+  },
+  "log": "spinTransport63\t[3/4]\tb901dddeaef8721aba72b29735f80b08311b611c8d553d2f27ae28303bf3c9c2\t5\t8\t0.98\t224\tOK\tREPRODUCED\ncombinedCarrier63\t[5, 3/4]\t0a8e8b5ed44e8bd57de81a5d455a3663a9f58cfe0226c3d2454314cff720d19a\t4\t8\t10.49\t828\tOK\tREPRODUCED\nspeciesPolarisation67\t[3/4]\t571eb9bc9af0dfa0104adbcc63baead836a7a8d7287225ea7c71df81d5dd8e45\t3\t8\t9.65\t1161\tOK\tREPRODUCED\nproductTriple67\t[5, 3/4, 3, 1]\t4a8c154a4005ee80d752475500561d57f565bec5617ed616256a0418470620a4\t6\t8\t75.69\t1845\tOK\tREPRODUCED\nmajoranaProduct67\t[5, 3/4, 1]\t6ebf433c70193bfd76d4345c0c9f475b6414fd973bfbe59f56584355f811fa33\t4\t8\t15.22\t1859\tOK\tREPRODUCED\nlocalGauge68\t[1, 4]\t42dd900b60462ffec807db9818ffa402a12726c4b6a7cc37c22b4ccf6b921342\t1\t8\t0.44\t1295\tOK\tREPRODUCED\nfamilyCommutant68\t[5, 3/4, 0]\t4ca33e551edea6d18a41503a1ebe03e8093f3b3798a469b0618070ba441686e8\t7\t8\t6.53\t1867\tOK\tREPRODUCED\nmtwoCertificate71\t[6, 11/10]\tf50d3961d37170cca7c3a324caf7ec53bd6e094bf6a99530649a13848a6091f2\t3\t8\t1.33\t861\tOK\tREPRODUCED\nmtwoCertificate71\t[7, 11/10]\t1874fc965780fe3885e67c51ffba011bfb7abeb9e99fb92661ffdd2c8911b371\t3\t8\t6.58\t1869\tOK\tREPRODUCED\nspinTopology72\t[0]\t493caf29899fc07ad0979999239a37f2a79222b7f155a9646eefe621138eaccd\t4\t9\t0.01\t926\tOK\tREPRODUCED\nmtwoCertificate72\t[8, 11/10]\t6a3d7024633f3e185a8bcb62b82e442e3a380c101659cd22520a15727e90deab\t3\t8\t115.96\t2121\tOK\tREPRODUCED\nfaceNormalisation73\t[3/4]\t9352188b1c8b8a60dacc6e11c2cf609fc337cb00b93e983d6d3b4dc41d80c037\t4\t9\t3.41\t2087\tOK\tREPRODUCED\nrouteB73\t[3/4]\tc18a32b3e36561d77f68de5fa6a5dde9c7dfb26770e1af61af6d770de1a3f8aa\t4\t9\t23.77\t2473\tOK\tREPRODUCED\nkdFirstOrder73\t[3, 1]\t96d4473ca364af412193fb6449d42b981777d9e74e5a919999051e1b7cda3dc8\t4\t9\t0.01\t1333\tOK\tREPRODUCED\np1Internal73\t[5, 3/4]\tb46314cd478fbc45bd1f4aeb07f51d73caaafa17474cba27744fcb4087dbffdf\t17\t9\t1.87\t2414\tOK\tREPRODUCED\np1Mu2Domain73\t[5, 3/4]\tab25b6388b4f4d2c12b6be8cd8d7f20c2a05ff552d7b14529e93d355b251a407\t6\t8\t0.51\t2421\tOK\tREPRODUCED\np1Bridge73\t[5, 3/4]\t1f7cb7a018153c7ad9b17d7d1f5a198858e8d3a8df786b1acba621990c87a272\t4\t7\t2.50\t2422\tOK\tREPRODUCED\np1HyperchargeX7b73\t[5, 3/4]\tdd91e72dd018ef91f05a7e40b6efea2d4727c4aa528c2f0c490d034b9c9585c9\t1\t7\t45.38\t2455\tOK\tREPRODUCED\np1BridgeExt74\t[5, 3/4]\t775f143d160bb074305e58eff0c783c9817bcda9a4eeffd4f2d54be8e57e6b90\t4\t11\t0.00\t1276\tOK\tNEW\np1Boundary74\t[1]\t258db031e712f6197edfa3d69c2e562f0f3d3861da01d98a33c4d6eab6f79774\t5\t11\t0.02\t1278\tOK\tNEW\ntotal seconds 321.0 failed_or_skipped 0\n",
+  "manifest": "# op\tinput\tsha256\nspinTransport63\t[3/4]\tb901dddeaef8721aba72b29735f80b08311b611c8d553d2f27ae28303bf3c9c2\ncombinedCarrier63\t[5, 3/4]\t0a8e8b5ed44e8bd57de81a5d455a3663a9f58cfe0226c3d2454314cff720d19a\nspeciesPolarisation67\t[3/4]\t571eb9bc9af0dfa0104adbcc63baead836a7a8d7287225ea7c71df81d5dd8e45\nproductTriple67\t[5, 3/4, 3, 1]\t4a8c154a4005ee80d752475500561d57f565bec5617ed616256a0418470620a4\nmajoranaProduct67\t[5, 3/4, 1]\t6ebf433c70193bfd76d4345c0c9f475b6414fd973bfbe59f56584355f811fa33\nlocalGauge68\t[1, 4]\t42dd900b60462ffec807db9818ffa402a12726c4b6a7cc37c22b4ccf6b921342\nfamilyCommutant68\t[5, 3/4, 0]\t4ca33e551edea6d18a41503a1ebe03e8093f3b3798a469b0618070ba441686e8\nmtwoCertificate71\t[6, 11/10]\tf50d3961d37170cca7c3a324caf7ec53bd6e094bf6a99530649a13848a6091f2\nmtwoCertificate71\t[7, 11/10]\t1874fc965780fe3885e67c51ffba011bfb7abeb9e99fb92661ffdd2c8911b371\nspinTopology72\t[0]\t493caf29899fc07ad0979999239a37f2a79222b7f155a9646eefe621138eaccd\nmtwoCertificate72\t[8, 11/10]\t6a3d7024633f3e185a8bcb62b82e442e3a380c101659cd22520a15727e90deab\nfaceNormalisation73\t[3/4]\t9352188b1c8b8a60dacc6e11c2cf609fc337cb00b93e983d6d3b4dc41d80c037\nrouteB73\t[3/4]\tc18a32b3e36561d77f68de5fa6a5dde9c7dfb26770e1af61af6d770de1a3f8aa\nkdFirstOrder73\t[3, 1]\t96d4473ca364af412193fb6449d42b981777d9e74e5a919999051e1b7cda3dc8\np1Internal73\t[5, 3/4]\tb46314cd478fbc45bd1f4aeb07f51d73caaafa17474cba27744fcb4087dbffdf\np1Mu2Domain73\t[5, 3/4]\tab25b6388b4f4d2c12b6be8cd8d7f20c2a05ff552d7b14529e93d355b251a407\np1Bridge73\t[5, 3/4]\t1f7cb7a018153c7ad9b17d7d1f5a198858e8d3a8df786b1acba621990c87a272\np1HyperchargeX7b73\t[5, 3/4]\tdd91e72dd018ef91f05a7e40b6efea2d4727c4aa528c2f0c490d034b9c9585c9\np1BridgeExt74\t[5, 3/4]\t775f143d160bb074305e58eff0c783c9817bcda9a4eeffd4f2d54be8e57e6b90\np1Boundary74\t[1]\t258db031e712f6197edfa3d69c2e562f0f3d3861da01d98a33c4d6eab6f79774\n"
+ },
+ "python_checks": {
+  "check_spinor74": "{\n \"tool\": \"check_spinor74.py\",\n \"results\": {\n  \"cone_dim_at_vacuum\": 11,\n  \"rank_q_vac_dot\": 5,\n  \"line_criterion\": [\n   300,\n   300\n  ],\n  \"gr25_cone_complex_dim\": 7,\n  \"gr25_real_cone\": 14,\n  \"su5_dim\": 24,\n  \"u5_dim\": 25,\n  \"su5_exact_point_projective_line\": 12,\n  \"su5_exact_point_exact_line\": 11,\n  \"u5_projective_point_projective_line\": 13,\n  \"family_P4\": {\n   \"dim_U\": 4,\n   \"isotropic\": true,\n   \"maximal\": true,\n   \"all_pure\": true\n  },\n  \"family_P3\": {\n   \"dim_U\": 3,\n   \"isotropic\": true,\n   \"maximal\": true,\n   \"all_pure\": true\n  }\n },\n \"checks\": {\n  \"cone_dim_11\": true,\n  \"rank_5\": true,\n  \"line_criterion\": true,\n  \"gr25_real_cone_14\": true,\n  \"su5_point_line_12\": true,\n  \"su5_exact_both_11\": true,\n  \"u5_projective_both_13\": true,\n  \"P4_family\": true,\n  \"P3_family_exists\": true\n },\n \"pass\": true\n}\n",
+  "check_spectral74": "{\n \"tool\": \"check_spectral74.py\",\n \"results\": {\n  \"dim_W\": 16,\n  \"zero_pairs_WW\": 0,\n  \"zero_pairs_WWbar\": 16,\n  \"zero_triples_WWW\": 0,\n  \"zero_triples_WWWbar\": 0,\n  \"chi_strip_3_2\": 0,\n  \"chi_S3xI\": 0,\n  \"regge_det\": \"1\",\n  \"regge_H2_cosh\": \"41/9\",\n  \"regge_cosh_double\": \"41/9\",\n  \"12_sum_two_rational_squares\": false,\n  \"norm_2sqrt3\": 12\n },\n \"checks\": {\n  \"WW_no_invariant\": true,\n  \"WWbar_16\": true,\n  \"WWW_no_invariant\": true,\n  \"WWWbar_zero\": true,\n  \"chi_strip_0\": true,\n  \"chi_slab_0\": true,\n  \"regge_SO11\": true,\n  \"regge_additive\": true,\n  \"norm_obstruction_Qi\": true,\n  \"norm_solvable_K\": true\n },\n \"pass\": true\n}\n"
+ },
+ "typed_graph_export": {
+  "command": "java -cp groupimp/target/classes:<log4j-api,log4j-core> mathematics.topology.Session74TypedGraph docs/audit/TASK3641_PLUS_TYPED_GRAPH.json",
+  "started_utc": "2026-12-16T20:21:25Z",
+  "exit": "0",
+  "elapsed_s": "2.6",
+  "classes": "official clean build (compile_official)",
+  "result": "nodes=783 edges=1432 violations=0"
+ },
+ "preregistration": {
+  "commit": "5f3898e73da2a2b00168d4f32794c00e2f852265",
+  "block_b_commit": "5878683b",
+  "ledger": {
+   "session": 74,
+   "protocol": "section 0.8 two-commit",
+   "entries": [
+    {
+     "id": "PR-DT-3",
+     "file": "docs/audit/evidence/session74/preregistration/PR-DT-3.md",
+     "sha256": "bee690ca5a0021eb4a114aa0727f20ca026ba24a3295e4f07320bb2a887fdc45",
+     "operation": "CCDRFinitePath.dt-joint-peirce-74",
+     "tasks": [
+      "T3733",
+      "T3734",
+      "T3735"
+     ],
+     "registered_utc": "2026-12-16T19:34:33Z",
+     "disclosure": "infrastructure (Session 69-73 carriers, frame, Peirce, Phi invariance, Block B outputs at base 5878683) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P1-BR2",
+     "file": "docs/audit/evidence/session74/preregistration/PR-P1-BR2.md",
+     "sha256": "c0dafd6fe6363f2191602705f56fb9285307c68e6974fcc4c58a774bf869d94b",
+     "operation": "CCDRFinitePath.p1-bridge-ext-74",
+     "tasks": [
+      "T3771",
+      "T3772"
+     ],
+     "registered_utc": "2026-12-16T19:34:33Z",
+     "disclosure": "infrastructure (Session 69-73 carriers, frame, Peirce, Phi invariance, Block B outputs at base 5878683) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P7-LIN",
+     "file": "docs/audit/evidence/session74/preregistration/PR-P7-LIN.md",
+     "sha256": "6b86938484a73d922b9c0706b05b9c4e5aeb74913026f496e2de0aa9eddd3b22",
+     "operation": "CCDRFinitePath.line-in-cone-p7-74",
+     "tasks": [
+      "T3687",
+      "T3688",
+      "T3689",
+      "T3693"
+     ],
+     "registered_utc": "2026-12-16T19:34:33Z",
+     "disclosure": "infrastructure (Session 69-73 carriers, frame, Peirce, Phi invariance, Block B outputs at base 5878683) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P8-LIN",
+     "file": "docs/audit/evidence/session74/preregistration/PR-P8-LIN.md",
+     "sha256": "f0299d1b0d66f02976a1703b4f6d8c33ba4c3eb6ad184d6393650343420d0082",
+     "operation": "CCDRFinitePath.line-in-cone-p8-74",
+     "tasks": [
+      "T3697",
+      "T3698"
+     ],
+     "registered_utc": "2026-12-16T19:34:33Z",
+     "disclosure": "infrastructure (Session 69-73 carriers, frame, Peirce, Phi invariance, Block B outputs at base 5878683) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-P9-LIN",
+     "file": "docs/audit/evidence/session74/preregistration/PR-P9-LIN.md",
+     "sha256": "ecc42079a1332b8448455ad918f72fdffa0f252d98b75b916b912ccdc6dd5933",
+     "operation": "CCDRFinitePath.line-in-cone-p9-74",
+     "tasks": [
+      "T3695",
+      "T3696",
+      "T3789"
+     ],
+     "registered_utc": "2026-12-16T19:34:33Z",
+     "disclosure": "infrastructure (Session 69-73 carriers, frame, Peirce, Phi invariance, Block B outputs at base 5878683) computed before registration; no selection outcome evaluated"
+    },
+    {
+     "id": "PR-SH-2",
+     "file": "docs/audit/evidence/session74/preregistration/PR-SH-2.md",
+     "sha256": "851f8502804691872a47fefc2ec4afc3eb58bad76961bf74958e52f4c882f013",
+     "operation": "CCDRFinitePath.spectral-action-sc-74",
+     "tasks": [
+      "T3717",
+      "T3718",
+      "T3719"
+     ],
+     "registered_utc": "2026-12-16T19:34:33Z",
+     "disclosure": "infrastructure (Session 69-73 carriers, frame, Peirce, Phi invariance, Block B outputs at base 5878683) computed before registration; no selection outcome evaluated"
+    }
+   ]
+  },
+  "files": {
+   "PR-DT-3": "# PR-DT-3\n\nOperation: `CCDRFinitePath.dt-joint-peirce-74`; tasks: T3733, T3734, T3735.\n\nSession 74 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome; commit 1 contains only the principle files and the ledger. Base: 5878683 (Block A hygiene + gated Block B operations; no Block C-G code exists at\nregistration). Infrastructure known before this file (disclosed): the Session 69-73 carriers and frame (e1, e2 = colinear rank-one pair, f1 in V0(e1),\nquadrangle v, w), k (46), Peirce (1, 10, 5), the native trilinear Phi and its so(10) invariance, the Block B outputs (Kaehler-Dirac, transports, CFS spin spaces).\nProvenance (section 0.9): the line-in-cone idea was supplied by the external audit (G7) knowing that a point-plus-line stabiliser can give g; it carries\nweight only where the path structure derives it. No value of the statistic below on competing configurations was computed before registration. This\nfile is never edited after its result is known.\n\nConfiguration: the point-plus-line datum (e1, [e2]) (e2 = the colinear rank-one partner of the existing frame); bosonic carrier A0 = C^10 with the k action\nrho_A0 (Session71StructuralChain.onA0). Joint Peirce decomposition: the simultaneous eigenspaces of the commuting operators P1 = rho_A0(D(e1, e1)) and\nP2 = rho_A0(D(e2, e2)) (and, as a third label, of the E22 Peirce operator of the Albert embedding where defined).\nPrinciple (registered): the Higgs carrier is the joint Peirce component of A0 compatible with the configuration. Admissible operator class: real-linear\ncombinations of P1, P2, their products, the Casimirs of k, so(10)+u(1), u(5) and the g''-isotypic projections (all native, coefficients free).\nCompeting carriers: every joint eigenspace and every g''-isotypic component (H, H-tilde, T, T-tilde).\nStatistic: exact joint eigenvalue pairs and dimensions; whether H + H-tilde is an entire joint eigenspace; whether T, T-tilde lie in different components.\nClassification (registered): HIGGS_CARRIER_SELECTION iff the doublets form an entire joint component disjoint from the triplets; SCALAR_SECTOR_EXCLUSION only\nif the triplets are absent from the complete bosonic scalar spectrum (they are not removed by a decomposition); MASS_SPLITTING only if a native scalar\nquadratic operator with derived (not chosen) coefficients gives nonzero triplet and zero doublet masses. Tie-break: none.\n",
+   "PR-P1-BR2": "# PR-P1-BR2\n\nOperation: `CCDRFinitePath.p1-bridge-ext-74`; tasks: T3771, T3772.\n\nSession 74 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome; commit 1 contains only the principle files and the ledger. Base: 5878683 (Block A hygiene + gated Block B operations; no Block C-G code exists at\nregistration). Infrastructure known before this file (disclosed): the Session 69-73 carriers and frame (e1, e2 = colinear rank-one pair, f1 in V0(e1),\nquadrangle v, w), k (46), Peirce (1, 10, 5), the native trilinear Phi and its so(10) invariance, the Block B outputs (Kaehler-Dirac, transports, CFS spin spaces).\nProvenance (section 0.9): the line-in-cone idea was supplied by the external audit (G7) knowing that a point-plus-line stabiliser can give g; it carries\nweight only where the path structure derives it. No value of the statistic below on competing configurations was computed before registration. This\nfile is never edited after its result is known.\n\nField extension (X24 candidate): K = Q(i, sqrt 3) = Q(zeta_12), with the involution c (complex conjugation: i -> -i, sqrt 3 -> sqrt 3, hence sqrt(-3) -> -sqrt(-3)).\nIntended maps: a c-semilinear bridge B from the P1 internal carrier (Session 73 p1-internal / p1-bridge data: J_P1 with J^2 class -3, the Yukawa block Y with\none complex doublet, the P1 colour-moved Higgs content) to the EJP carrier (bi-Cayley pair, J0 with J0^2 class -1, the native Yukawa tensor), after scalar extension to K.\nRequired preserved data, tested separately: (1) square classes of -3 and -1 in K (trivialised?); (2) a product-preserving algebra map; (3) Jordan-pair\nproducts; (4) conjugation / *-structure (c-semilinearity, B J_P1 = J0 B up to a K-scalar of norm one); (5) the Yukawa tensor (Higgs content: P1 colour-moved\nHiggs multiplicity versus EJP triplet multiplicity, dimension counts are field-extension invariant); (6) J0 / KO data; (7) equivariance under the relevant\ngroup; (8) naturality under CDT dynamics and refinement.\nDecision rule: a MAP is recorded only if (1)-(8) all hold. The extension is NATIVE only if P1's own scalar field (as implemented in the Session 72/73 P1 code)\nalready contains i and sqrt 3 and the map is forced; otherwise CONDITIONAL_ON[X24]. Transfer only what the proved map supports.\n",
+   "PR-P7-LIN": "# PR-P7-LIN\n\nOperation: `CCDRFinitePath.line-in-cone-p7-74`; tasks: T3687, T3688, T3689, T3693.\n\nSession 74 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome; commit 1 contains only the principle files and the ledger. Base: 5878683 (Block A hygiene + gated Block B operations; no Block C-G code exists at\nregistration). Infrastructure known before this file (disclosed): the Session 69-73 carriers and frame (e1, e2 = colinear rank-one pair, f1 in V0(e1),\nquadrangle v, w), k (46), Peirce (1, 10, 5), the native trilinear Phi and its so(10) invariance, the Block B outputs (Kaehler-Dirac, transports, CFS spin spaces).\nProvenance (section 0.9): the line-in-cone idea was supplied by the external audit (G7) knowing that a point-plus-line stabiliser can give g; it carries\nweight only where the path structure derives it. No value of the statistic below on competing configurations was computed before registration. This\nfile is never edited after its result is known.\n\nCarrier (bosonic): P7 vertex labels x_v in W = C^16 (bi-Cayley triple, Session 70 rank-one idempotent labels) on the Session 70 strips [T, L] = [3, 2], [3, 3], [4, 3].\nRank-one cone (X22.P7): R1 = { x != 0 : {x, y, x} in C x for every y in W^- } (Jordan-pair rank one); T3681 must separately prove R1 = { q(x) = 0 } with q the\nnative symmetric map W x W -> C^10 read off the so(10)-invariant trilinear Phi (q(x, y)_r = Phi(x, y, u_r)).\nInterpolation rules (X23a.P7), each evaluated separately:\n  (W)  affine / Whitney: x(s) = (1 - s) x_v + s x_w on an edge, barycentric on a triangle;\n  (G)  orbit-path (geodesic-type): x(s) = exp(s N) x_v with N in the complexified k (any path inside R1).\nCone preservation (X23b.P7): x(s) in R1 for every s in [0, 1] on every edge (variant A) and on every 2-simplex (variant B: every barycentric point).\nCompeting edge relations (classified up to K x C^*): identical (x_w in C^* x_v); colinear-decomposable (x_w in R1 \\ C x_v, x_v + x_w rank one); orthogonal\n(x_w in R1, x_v + x_w of Jordan rank 2); higher-rank combinations (x_v + x_w of rank > 2, e.g. rank-4 colinear); every other algebraically allowed type found.\nStatistic: (i) for (W)+X23b and (G)+X23b, the set of admissible relations (exact criterion, proven symbolically from the t-expansion of q, checked on the finite\nlabel alphabet A = the members of {e1, e2, f1, v, w, e1 + e2, e1 + v, e1 + f1, e2 + v} that lie in R1); (ii) the exact k-stabiliser of each admissible\npoint + edge datum under the conventions: exact point + projective line, exact point + exact second vector, projective point + projective line;\n(iii) variant B triangles computed directly from the quadratic expansion on the 2-simplex (not inferred from edges); (iv) T3693 counts of label\nassignments on the strips satisfying each constraint, with orbits under the strip automorphism group.\nVerdict rule: \"(rule) selects colinear-decomposable\" iff its admissible non-identical relations are exactly the colinear-decomposable class; the\nselection is NATIVE only if X22.P7 and the rule (X23a, X23b) are proven native in T3690/T3691; otherwise CONDITIONAL_ON[X22.P7, X23a.P7, X23b.P7].\nTie-break: none (constant / all-identical configurations are reported as admissible if they are).\n",
+   "PR-P8-LIN": "# PR-P8-LIN\n\nOperation: `CCDRFinitePath.line-in-cone-p8-74`; tasks: T3697, T3698.\n\nSession 74 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome; commit 1 contains only the principle files and the ledger. Base: 5878683 (Block A hygiene + gated Block B operations; no Block C-G code exists at\nregistration). Infrastructure known before this file (disclosed): the Session 69-73 carriers and frame (e1, e2 = colinear rank-one pair, f1 in V0(e1),\nquadrangle v, w), k (46), Peirce (1, 10, 5), the native trilinear Phi and its so(10) invariance, the Block B outputs (Kaehler-Dirac, transports, CFS spin spaces).\nProvenance (section 0.9): the line-in-cone idea was supplied by the external audit (G7) knowing that a point-plus-line stabiliser can give g; it carries\nweight only where the path structure derives it. No value of the statistic below on competing configurations was computed before registration. This\nfile is never edited after its result is known.\n\nStatement registered before evaluation: the P8 definition (Sessions 69-73 causal-set carriers: posets, links, causal matrices, BD weights) contains no\ninterpolation of element labels along chains, intervals or links; no order-native interpolation is mathematically defined by P8. A P8 line-in-cone\nmechanism is therefore ABSENT unless the computation finds an operation in the P8 definition that defines one.\nExplicitly non-native comparison (labelled, never fed to STRUCT as native): the substitute link condition \"the affine segment between the labels of the\ntwo ends of every link lies in R1\" on the Session 73 posets (Session73Selection.poset codes 1..6) with labels from the rank-one alphabet A of PR-P7-LIN.\nStatistic: (i) presence/absence of a native interpolation (operation inventory); (ii) for the substitute, the number of admissible labellings, orbits under\norder automorphisms and the relation census on links. Verdict rule: P8 imposes the line condition natively only under (i) = present.\n",
+   "PR-P9-LIN": "# PR-P9-LIN\n\nOperation: `CCDRFinitePath.line-in-cone-p9-74`; tasks: T3695, T3696, T3789.\n\nSession 74 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome; commit 1 contains only the principle files and the ledger. Base: 5878683 (Block A hygiene + gated Block B operations; no Block C-G code exists at\nregistration). Infrastructure known before this file (disclosed): the Session 69-73 carriers and frame (e1, e2 = colinear rank-one pair, f1 in V0(e1),\nquadrangle v, w), k (46), Peirce (1, 10, 5), the native trilinear Phi and its so(10) invariance, the Block B outputs (Kaehler-Dirac, transports, CFS spin spaces).\nProvenance (section 0.9): the line-in-cone idea was supplied by the external audit (G7) knowing that a point-plus-line stabiliser can give g; it carries\nweight only where the path structure derives it. No value of the statistic below on competing configurations was computed before registration. This\nfile is never edited after its result is known.\n\nCarrier: N bosonic frames x_j in the label alphabet A of PR-P7-LIN (rank-one members only); fermionic spin spaces S_j = im F_j, F_j = D(x_j, x_j) acting on\nW (Block B cfs-spin-w-74). Kernel operator P(i, j) = pi_i F_j : S_j -> S_i (pi_i the trace-form orthogonal projection onto S_i), closed chain\nA_ij = P(i, j) P(j, i) on S_i, Lagrangian L_ij = Tr A_ij^2 - (Tr A_ij)^2 / (2 dim S_i), action S = sum_{i != j} L_ij.\nCandidate line: for a pair (i, j) the kernel defines the line span(x_i, x_j) only through A_ij; no interpolation or cone condition is added by P9.\nStatistic: for N = 2, 3, 4, 5, 6 the complete enumeration of multisets of N frames from the rank-one alphabet, the minimisers of S and the relation\ncensus (identical / colinear-decomposable / orthogonal / other) of every pair in every minimiser.\nVerdict rule: the kernel construction \"imposes the line condition\" iff every minimiser at every tested N has only identical or colinear-decomposable\npairs and the colinear-decomposable relation occurs; \"selects orthogonal\" iff all minimiser pairs are orthogonal; otherwise mixed (record the census).\nScope: the stated alphabet and N only; no general P9 statement from one N. Tie-break: none.\n",
+   "PR-SH-2": "# PR-SH-2\n\nOperation: `CCDRFinitePath.spectral-action-sc-74`; tasks: T3717, T3718, T3719.\n\nSession 74 pre-registration (prompt section 0.8, two-commit protocol). Registered in commit 1 (\"prereg: ...\") before any evaluation of the selection\noutcome; commit 1 contains only the principle files and the ledger. Base: 5878683 (Block A hygiene + gated Block B operations; no Block C-G code exists at\nregistration). Infrastructure known before this file (disclosed): the Session 69-73 carriers and frame (e1, e2 = colinear rank-one pair, f1 in V0(e1),\nquadrangle v, w), k (46), Peirce (1, 10, 5), the native trilinear Phi and its so(10) invariance, the Block B outputs (Kaehler-Dirac, transports, CFS spin spaces).\nProvenance (section 0.9): the line-in-cone idea was supplied by the external audit (G7) knowing that a point-plus-line stabiliser can give g; it carries\nweight only where the path structure derives it. No value of the statistic below on competing configurations was computed before registration. This\nfile is never edited after its result is known.\n\nStatistics-consistent finite data (Block D construction order): H_F = W + W-bar (fermionic, complex dimension 32; A0 is NOT in H_F), grading +1 on W,\n-1 on W-bar, J = antilinear swap W <-> W-bar; D_F the unfluctuated native operator built from native invariant bilinears W x W -> C (if none exists,\nD_F = 0 and the result is recorded as such). The bosonic Higgs enters only as a field phi in A0 = C^10 (bosonic) through the Yukawa block\nD(phi) = [[0, Y(phi)^dag], [Y(phi), 0]], Y(phi)_ab = sum_r phi_r Phi(e_a, e_b, u_r) (Phi = native so(10)-invariant trilinear). If D(phi) is not produced by\ninner fluctuations of D_F, the computation is recorded as CONDITIONAL (phi a bosonic parameter), not as a fluctuation-generated Higgs.\nSpectral action: Tr f(D^2 / Lambda^2) = f4 Lambda^4 Tr 1 + f2 Lambda^2 Tr D^2 * (-1) + (f0 / 2) Tr D^4 + O(Lambda^-2), trace over H_F (complex dimension 32),\nmoments f4, f2, f0 > 0 (f >= 0 not identically 0), full domain f2 > 0, f0 > 0. Coefficients: mu^2 = -(f2 Lambda^2) c2, lambda = (f0 / 2) c4 from\nTr D(phi)^2 = c2 |phi|^2 and Tr D(phi)^4 = alpha |phi|^4 + beta |phi^T phi|^2 (alpha, beta exact).\nOrientation statistic: sign of beta (beta > 0 -> isotropic phi^T phi = 0 minimises; beta < 0 -> real phi), and for directions in the minimising class,\nwhether doublet and triplet directions lie in one SO(10) orbit (exact all-order tie) or are separated (energy gap). Sixth order only if an exact\nfourth-order tie survives: Tr D^6 evaluated on the same directions.\nTie-break: none.\n"
+  }
+ },
+ "isolation_grep": {
+  "command": "git grep -l TASK3131_PLUS_SM_COMPARATOR -- '*.java' '*.py' '*.sh'",
+  "files": [
+   "groupimp/src/main/java/mathematics/topology/Session71StructGate.java",
+   "tools/session71/verify_session71.py",
+   "tools/session72/verify_session72.py",
+   "tools/session73/verify_session73.py",
+   "tools/session73/write_session73.py",
+   "tools/session74/verify_session74.py",
+   "tools/session74/write_session74.py"
+  ]
+ },
+ "files": [
+  {
+   "path": "docs/audit/evidence/session74/baseline_compile.log.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "docs/audit/evidence/session74/baseline_compile.meta",
+   "sha256": "954c406ab921f820bd6cfba3cd51d22ecc2401964af34391ba41072283e62ae5"
+  },
+  {
+   "path": "docs/audit/evidence/session74/baseline_focused.log.txt",
+   "sha256": "e9d94b81a1adaec75217d61f7d17d656e5389b6bc739ba38ba48e4bc57881f8c"
+  },
+  {
+   "path": "docs/audit/evidence/session74/baseline_focused.meta",
+   "sha256": "6e62997de2220151026ade1197c2754b64408289ae572015dc921b793c52dfd2"
+  },
+  {
+   "path": "docs/audit/evidence/session74/baseline_verify73.log.txt",
+   "sha256": "fbf48e34d3cb80687e9a1b70c7ac3653947843227a51a14cff5d5b4cd9861851"
+  },
+  {
+   "path": "docs/audit/evidence/session74/baseline_verify73.meta",
+   "sha256": "c7be3ac054a83ef6f5385819a513a32fa1f702e0af0b13abf4e77294926a30c6"
+  },
+  {
+   "path": "docs/audit/evidence/session74/check_spectral74.json",
+   "sha256": "a7e70bfb820cd6d7142f4614bd69911db948cbeba44911d960255a109e7760f5"
+  },
+  {
+   "path": "docs/audit/evidence/session74/check_spinor74.json",
+   "sha256": "d735f3d9e274c3cbeb43c405b2d70cca4156a48184f6439d6ff147651198553d"
+  },
+  {
+   "path": "docs/audit/evidence/session74/compile_official.log.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "docs/audit/evidence/session74/compile_official.meta",
+   "sha256": "4a61d9c3a1610a1dbbdf56e2be7a82a2a9e5aca22ca22fa2d86f72d9dd71bd09"
+  },
+  {
+   "path": "docs/audit/evidence/session74/focused_maven.log.txt",
+   "sha256": "683c09777a71801bf27a15378beaf651b3719d423121efddbd080c895bb5ce29"
+  },
+  {
+   "path": "docs/audit/evidence/session74/focused_maven.meta",
+   "sha256": "d8a06da28da8d297c814493a3f3f92a9064dbbe4e827d9b1d9db9fd9cd2a50d8"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack.log.txt",
+   "sha256": "114fd49954d0a9b7da5926cb1691cfdb616d9ac02083d30fd7dc38fab74e1666"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/combinedCarrier63__5_3_4.tsv",
+   "sha256": "0a8e8b5ed44e8bd57de81a5d455a3663a9f58cfe0226c3d2454314cff720d19a"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/faceNormalisation73__3_4.tsv",
+   "sha256": "9352188b1c8b8a60dacc6e11c2cf609fc337cb00b93e983d6d3b4dc41d80c037"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/familyCommutant68__5_3_4_0.tsv",
+   "sha256": "4ca33e551edea6d18a41503a1ebe03e8093f3b3798a469b0618070ba441686e8"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/kdFirstOrder73__3_1.tsv",
+   "sha256": "96d4473ca364af412193fb6449d42b981777d9e74e5a919999051e1b7cda3dc8"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/localGauge68__1_4.tsv",
+   "sha256": "42dd900b60462ffec807db9818ffa402a12726c4b6a7cc37c22b4ccf6b921342"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/majoranaProduct67__5_3_4_1.tsv",
+   "sha256": "6ebf433c70193bfd76d4345c0c9f475b6414fd973bfbe59f56584355f811fa33"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/manifest.tsv",
+   "sha256": "b4a618cae31210a3b66bbd901a5bcc2af7baeb9ef3fb9a5b6a219095d28e28f6"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/mtwoCertificate71__6_11_10.tsv",
+   "sha256": "f50d3961d37170cca7c3a324caf7ec53bd6e094bf6a99530649a13848a6091f2"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/mtwoCertificate71__7_11_10.tsv",
+   "sha256": "1874fc965780fe3885e67c51ffba011bfb7abeb9e99fb92661ffdd2c8911b371"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/mtwoCertificate72__8_11_10.tsv",
+   "sha256": "6a3d7024633f3e185a8bcb62b82e442e3a380c101659cd22520a15727e90deab"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/p1Boundary74__1.tsv",
+   "sha256": "258db031e712f6197edfa3d69c2e562f0f3d3861da01d98a33c4d6eab6f79774"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/p1Bridge73__5_3_4.tsv",
+   "sha256": "1f7cb7a018153c7ad9b17d7d1f5a198858e8d3a8df786b1acba621990c87a272"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/p1BridgeExt74__5_3_4.tsv",
+   "sha256": "775f143d160bb074305e58eff0c783c9817bcda9a4eeffd4f2d54be8e57e6b90"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/p1HyperchargeX7b73__5_3_4.tsv",
+   "sha256": "dd91e72dd018ef91f05a7e40b6efea2d4727c4aa528c2f0c490d034b9c9585c9"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/p1Internal73__5_3_4.tsv",
+   "sha256": "b46314cd478fbc45bd1f4aeb07f51d73caaafa17474cba27744fcb4087dbffdf"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/p1Mu2Domain73__5_3_4.tsv",
+   "sha256": "ab25b6388b4f4d2c12b6be8cd8d7f20c2a05ff552d7b14529e93d355b251a407"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/productTriple67__5_3_4_3_1.tsv",
+   "sha256": "4a8c154a4005ee80d752475500561d57f565bec5617ed616256a0418470620a4"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/profile.tsv",
+   "sha256": "aa9353d6b755e2f9c20f52a105cc4fc4b4e1c8c03c2b1debbe3aa225f5936932"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/routeB73__3_4.tsv",
+   "sha256": "c18a32b3e36561d77f68de5fa6a5dde9c7dfb26770e1af61af6d770de1a3f8aa"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/speciesPolarisation67__3_4.tsv",
+   "sha256": "571eb9bc9af0dfa0104adbcc63baead836a7a8d7287225ea7c71df81d5dd8e45"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/spinTopology72__0.tsv",
+   "sha256": "493caf29899fc07ad0979999239a37f2a79222b7f155a9646eefe621138eaccd"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_cache/spinTransport63__3_4.tsv",
+   "sha256": "b901dddeaef8721aba72b29735f80b08311b611c8d553d2f27ae28303bf3c9c2"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_run.meta",
+   "sha256": "aa942bf106d29d1b97378fb594e601ee466376b50ef0947e692b55a0ddbe8ada"
+  },
+  {
+   "path": "docs/audit/evidence/session74/p1_stack_start.txt",
+   "sha256": "dbbf8c736d22a3ca2774bfd9ee2d44991a9699f2373ad50ceeb20919d29c8222"
+  },
+  {
+   "path": "docs/audit/evidence/session74/preregistration/PR-DT-3.md",
+   "sha256": "bee690ca5a0021eb4a114aa0727f20ca026ba24a3295e4f07320bb2a887fdc45"
+  },
+  {
+   "path": "docs/audit/evidence/session74/preregistration/PR-P1-BR2.md",
+   "sha256": "c0dafd6fe6363f2191602705f56fb9285307c68e6974fcc4c58a774bf869d94b"
+  },
+  {
+   "path": "docs/audit/evidence/session74/preregistration/PR-P7-LIN.md",
+   "sha256": "6b86938484a73d922b9c0706b05b9c4e5aeb74913026f496e2de0aa9eddd3b22"
+  },
+  {
+   "path": "docs/audit/evidence/session74/preregistration/PR-P8-LIN.md",
+   "sha256": "f0299d1b0d66f02976a1703b4f6d8c33ba4c3eb6ad184d6393650343420d0082"
+  },
+  {
+   "path": "docs/audit/evidence/session74/preregistration/PR-P9-LIN.md",
+   "sha256": "ecc42079a1332b8448455ad918f72fdffa0f252d98b75b916b912ccdc6dd5933"
+  },
+  {
+   "path": "docs/audit/evidence/session74/preregistration/PR-SH-2.md",
+   "sha256": "851f8502804691872a47fefc2ec4afc3eb58bad76961bf74958e52f4c882f013"
+  },
+  {
+   "path": "docs/audit/evidence/session74/typed_graph_export.meta",
+   "sha256": "c0aa9f60cd780ee2fd79328db75f8e0e0d9533213c0ce8c16fe2b3f5cec4043c"
+  }
+ ]
+}

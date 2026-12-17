@@ -1,0 +1,69 @@
+{
+ "session": 76,
+ "compile_official": {
+  "command": "mvn -o -q -f groupimp/pom.xml clean test-compile",
+  "started_utc": "2026-12-16T23:53:56Z",
+  "exit": "0",
+  "elapsed_s": "21.5",
+  "head_at_run": "099471e9bf4ba078d2f6f43e89ba312b71f9708b (S76-PREREG; working tree = Session 76 sources, uncommitted)",
+  "result": "BUILD OK (quiet mode)",
+  "mode": "clean (target/ removed), offline",
+  "jdk": "17.0.21.1 Temurin, maven 3.9.11, MAVEN_OPTS=-Xmx3g",
+  "runs": "1 (official, single run)",
+  "log": "docs/audit/evidence/session76/compile_official.log.txt"
+ },
+ "focused_maven": {
+  "command": "timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session76CriticalDerivationTest,Session75CriticalDerivationTest,Session74CriticalDerivationTest,Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false",
+  "started_utc": "2026-12-16T23:54:24Z",
+  "exit": "0",
+  "elapsed_s": "147.4",
+  "head_at_run": "099471e9bf4ba078d2f6f43e89ba312b71f9708b (S76-PREREG; working tree = Session 76 sources, uncommitted, compiled by the official clean compile; no source edit in between)",
+  "result": "40/40 (Session76 8 in 21.7 s, Session75 6 in 17.2 s, Session74 6 in 7.9 s, Session73 7 in 55.2 s, Session72 6 in 17.7 s, Session71 6 in 24.6 s, catalogue 1 in 0.1 s); BUILD SUCCESS",
+  "excluded": "full module suites (NOT_RUN_RESOURCE_LIMIT)",
+  "runs": "1 (official, single run)",
+  "log": "docs/audit/evidence/session76/focused_maven.log.txt"
+ },
+ "typed_graph_export": {
+  "command": "java -cp groupimp/target/classes mathematics.topology.Session76TypedGraph docs/audit/TASK3981_PLUS_TYPED_GRAPH.json",
+  "started_utc": "2026-12-16T23:57:10Z",
+  "result": "wrote docs/audit/TASK3981_PLUS_TYPED_GRAPH.json nodes=940 edges=1864 violations=0",
+  "classes": "from the official clean compile"
+ },
+ "independent_python": {
+  "tool": "tools/session76/check_independent76.py",
+  "result": "21/21"
+ },
+ "verifier": {
+  "command": "python3 tools/session76/verify_session76.py --bundle session76.bundle",
+  "result": "PASS 12/12"
+ },
+ "full_suites": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN — Co-Scientist cannot launch CI in this session.",
+ "catalogue": {
+  "operations": 4246,
+  "new_operations": [
+   "CCDRFinitePath.accidental-symmetry-76",
+   "CCDRFinitePath.anti-splitting-76",
+   "CCDRFinitePath.boundedness-76",
+   "CCDRFinitePath.carriers-76",
+   "CCDRFinitePath.covariant-portal-76",
+   "CCDRFinitePath.family-routes-76",
+   "CCDRFinitePath.group-stabiliser-76",
+   "CCDRFinitePath.groupoid-76",
+   "CCDRFinitePath.invariant-algebra-76",
+   "CCDRFinitePath.kinetic-form-76",
+   "CCDRFinitePath.p9-n8-76",
+   "CCDRFinitePath.portal-nolink-76",
+   "CCDRFinitePath.protected-kernel-76",
+   "CCDRFinitePath.purity-vacuum-76",
+   "CCDRFinitePath.selector-hessian-76",
+   "CCDRFinitePath.strip-vacua-76",
+   "CCDRFinitePath.struct-gate-76",
+   "CCDRFinitePath.torsor-76",
+   "CCDRFinitePath.typed-graph-76",
+   "CCDRFinitePath.wilson-76",
+   "CCDRFinitePath.yukawa-cg-76"
+  ]
+ },
+ "python_matches_java_struct": true
+}

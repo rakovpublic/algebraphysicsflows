@@ -1,0 +1,109 @@
+{
+ "session": 76,
+ "source": "docs/prompts/SESSION76_PROMPT_T3981-T4150.md section 0.13 (verbatim) and section 0.6 (register v11)",
+ "given_utc": "2026-12-16",
+ "binding": true,
+ "section_0_13_verbatim": "### 0.13 Author Decision Inputs — binding\n\nCommit this canonical table verbatim as `docs/audit/AUTHOR_DECISIONS_S76.json`. Each dependent task records the branch it executes.\n\nCarried from Session 75:\n\n- **AD-1:** Do not assume CCDR saturation implies pointwise purity; Session 75 found a saturated rank-2 fixed point.\n- **AD-2:** X23a is the intended P7 definition (author-defined affine Whitney extension); it is not retroactively native to the pre-Session-74 implementation.\n- **AD-3:** S11 scenario A is the binding STRUCT target; a native symmetry-protected light doublet is required. Scenario B is intermediate only.\n- **AD-4:** X25 NONE initially; attempt a native A0-valued bosonic field construction first.\n- **AD-5:** X17 is not adopted in the native baseline; any X17-min link model is labelled conditional separately.\n- **AD-6:** continue the native family search; do not adopt a three-copy P7 construction.\n- **AD-7:** consolidation exactly as §0.6.\n\nNew binding answers (defaults adopted for Session 76):\n\n| ID | Question | Binding answer |\n|---|---|---|\n| AD-8 | Do links drawn from native transporter torsors count as native for S10? | **NO** for native S10. Native transporter-torsor geometry may be reported as native geometry. Choosing edge sections, independent link variables, a connection and gauge dynamics remains `CONDITIONAL_ON[X17-min]` unless the path itself derives those choices and dynamics. |\n| AD-9 | Should signs left free by the native action remain open or be declared? | **Keep open as X26.P7.** Every sign not uniquely fixed by a native theorem remains unresolved, including zero/nonzero status and any bounded coefficient region. Do not select a convenient sign. |\n| AD-10 | Does an action induced from the native fermionic sector count as native? | **YES, only if every ingredient is native**: fermionic carrier, Dirac/Kähler–Dirac operator, Yukawa intertwiner, bosonic field, fermion measure, regulator/cutoff and continuation convention. The sign must be regulator-independent over the declared admissible regulator class. If it depends on a regulator choice, counterterm or non-native ingredient, it is conditional / blocked and the residual sign remains in X26.P7. |\n\n---\n",
+ "decisions": [
+  {
+   "id": "AD-1",
+   "origin": "carried from Session 75",
+   "text_verbatim": "Do not assume CCDR saturation implies pointwise purity; Session 75 found a saturated rank-2 fixed point."
+  },
+  {
+   "id": "AD-2",
+   "origin": "carried from Session 75",
+   "text_verbatim": "X23a is the intended P7 definition (author-defined affine Whitney extension); it is not retroactively native to the pre-Session-74 implementation."
+  },
+  {
+   "id": "AD-3",
+   "origin": "carried from Session 75",
+   "text_verbatim": "S11 scenario A is the binding STRUCT target; a native symmetry-protected light doublet is required. Scenario B is intermediate only."
+  },
+  {
+   "id": "AD-4",
+   "origin": "carried from Session 75",
+   "text_verbatim": "X25 NONE initially; attempt a native A0-valued bosonic field construction first."
+  },
+  {
+   "id": "AD-5",
+   "origin": "carried from Session 75",
+   "text_verbatim": "X17 is not adopted in the native baseline; any X17-min link model is labelled conditional separately."
+  },
+  {
+   "id": "AD-6",
+   "origin": "carried from Session 75",
+   "text_verbatim": "continue the native family search; do not adopt a three-copy P7 construction."
+  },
+  {
+   "id": "AD-7",
+   "origin": "carried from Session 75",
+   "text_verbatim": "consolidation exactly as §0.6."
+  },
+  {
+   "id": "AD-8",
+   "origin": "new binding answer (default adopted for Session 76)",
+   "short": "NO",
+   "tasks": [
+    "T4026",
+    "T4027",
+    "T4028",
+    "T4029",
+    "T4030",
+    "T4031",
+    "T4040",
+    "T4041",
+    "T4049",
+    "T4055",
+    "T4058",
+    "T4104"
+   ],
+   "question": "Do links drawn from native transporter torsors count as native for S10?",
+   "binding_answer_verbatim": "**NO** for native S10. Native transporter-torsor geometry may be reported as native geometry. Choosing edge sections, independent link variables, a connection and gauge dynamics remains `CONDITIONAL_ON[X17-min]` unless the path itself derives those choices and dynamics."
+  },
+  {
+   "id": "AD-9",
+   "origin": "new binding answer (default adopted for Session 76)",
+   "short": "KEEP_OPEN_AS_X26.P7",
+   "tasks": [
+    "T3999",
+    "T4000",
+    "T4001",
+    "T4003",
+    "T4004",
+    "T4005",
+    "T4012",
+    "T4021",
+    "T4022"
+   ],
+   "question": "Should signs left free by the native action remain open or be declared?",
+   "binding_answer_verbatim": "**Keep open as X26.P7.** Every sign not uniquely fixed by a native theorem remains unresolved, including zero/nonzero status and any bounded coefficient region. Do not select a convenient sign."
+  },
+  {
+   "id": "AD-10",
+   "origin": "new binding answer (default adopted for Session 76)",
+   "short": "YES_ONLY_IF_EVERY_INGREDIENT_NATIVE",
+   "tasks": [
+    "T4004",
+    "T4008"
+   ],
+   "question": "Does an action induced from the native fermionic sector count as native?",
+   "binding_answer_verbatim": "**YES, only if every ingredient is native**: fermionic carrier, Dirac/Kähler–Dirac operator, Yukawa intertwiner, bosonic field, fermion measure, regulator/cutoff and continuation convention. The sign must be regulator-independent over the declared admissible regulator class. If it depends on a regulator choice, counterterm or non-native ingredient, it is conditional / blocked and the residual sign remains in X26.P7."
+  }
+ ],
+ "adoption_state_v11": {
+  "X1a": "PROVISIONAL",
+  "X3": "PROVISIONAL (alpha > 7/12)",
+  "X4": "ADOPTED",
+  "X23a.P7": "AUTHOR_DEFINITION (AD-2)",
+  "NATIVE_RESOLUTION": [
+   "X11",
+   "X15",
+   "X19"
+  ],
+  "NONE": "all other extensions, including X22.Pk, X23b.Pk, X24.P1, X25, X10-SEL and new X26.P7",
+  "X17": "not adopted in the native baseline (AD-5); X17-min conditional only"
+ },
+ "x26_p7_policy": "X26.P7 records every sign / nonzero / zero choice / bounded region that the native P7 bosonic construction fails to determine; it is a register of unresolved data, never a licence to select (AD-9). Per-coefficient status values: ZERO, NONZERO_FIXED_SIGN, NONZERO_SIGN_OPEN, UNCONSTRAINED, plus allowed region.",
+ "rule": "Only the author changes adoption states. Computation never changes an adoption state."
+}

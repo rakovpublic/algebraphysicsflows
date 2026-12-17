@@ -1,0 +1,8 @@
+command: timeout 600 mvn -o -f groupimp/pom.xml test -Dtest='Session74CriticalDerivationTest,Session73CriticalDerivationTest,Session72CriticalDerivationTest,Session71CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest' -DfailIfNoTests=false -Dsurefire.failIfNoSpecifiedTests=false
+started_utc: 2026-12-16T20:19:11Z
+exit: 0
+elapsed_s: 118.6
+head_at_run: 5f3898e73da2a2b00168d4f32794c00e2f852265 (working tree = Session 74 sources, uncommitted)
+result: 26/26 (Session74 6 in 12.8 s, Session73 7 in 60.5 s, Session72 6 in 17.1 s, Session71 6 in 25.3 s, catalogue 1); BUILD SUCCESS
+excluded: full module suites (NOT_RUN_RESOURCE_LIMIT)
+runs: 1 (official, single run)
