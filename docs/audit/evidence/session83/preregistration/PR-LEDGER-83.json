@@ -1,0 +1,22 @@
+{
+  "id": "PR-LEDGER-83",
+  "task": 5183,
+  "membership_rule": "Lambda_all = every EXT premise occurring in any sufficient package or antichain member of P7.STRUCT82.GATE (v17) or P7.STRUCT83.GATE (v18), plus premises of every route that is sufficient for the gate (CURIE, TAU_TRANSPORT, DESCENT, CLIFFOLD packages) and every S6 premise (SPINZ4, D0_EQ_M, F_ALIGN), and the Block C dictionary/history premises",
+  "partition": "Lambda_all = [SEL] disjoint-union [FAM] disjoint-union Lambda_gen; [SEL] = R1 class of A3, [FAM] = R1 class of MULT_F_3; every other premise in Lambda_gen; nothing counted twice",
+  "r1_standard": "p ~ q iff p and q are inter-derivable under HC + T_pre + (Lambda_all - {p, q}) on the declared universe, by a symbolic proof; a one-way entailment is NOT R1 (recorded as 'strictly stronger'); finite agreement is never promoted to R1",
+  "necessity": {
+    "containment": "NECESSARY[U] as defined in the prompt: every sufficient package contains a member of the R1 class",
+    "entailment": "recorded separately: every sufficient package entails a member of the class"
+  },
+  "lambda_gen_verdicts": [
+    "DERIVED_FROM_HC",
+    "ELIMINABLE",
+    "INDEPENDENT[U]",
+    "BLOCKED_WITH_EXACT_REASON"
+  ],
+  "provisional_vocabulary_v18": [
+    "X.D_FOLD.P7 (dictionary premise, Block C)",
+    "X.H_UNIQUE.P7 (unique-history premise, Block C)"
+  ],
+  "erratum_rule": "if v18 antichains contain a premise absent from the preliminary ledger, issue a versioned ledger addendum and re-run the affected certificates"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "PR-NUM-3",
+  "task": 5183,
+  "supersedes": "PR-NUM-2 (carried, with typed semantics)",
+  "census_entries": [
+    "dim N (colour 3-plane)",
+    "intersection-dimension classes {5,3,1}",
+    "projective rigidity on the label line (3 rigid, 4 cross-ratio)",
+    "cascade integers (fold steps from the declared start dimension to 4)",
+    "tau-bundle indices",
+    "theta-group invariants",
+    "Euler characteristics",
+    "Z4 / bordism integers"
+  ],
+  "fields": [
+    "definition",
+    "canonicity",
+    "value set",
+    "source",
+    "proof status",
+    "carrier status",
+    "counts independent complete chirality-correct W carriers"
+  ],
+  "freeze_rule": "the census is hashed and frozen after T5264-T5268 and before any comparison with 3; the comparison runs in a separate later step; an integer equal to 3 without a carrier construction is NUMERICAL_COINCIDENCE",
+  "neutral_convention": "d0 in nu = 15m + d0 (mod 16) is d0_total; d0_extra = d0_total - m for complete W carriers; the congruence d0_total == m (mod 16) has solutions d0_total = m + 16n, n >= 0"
+}

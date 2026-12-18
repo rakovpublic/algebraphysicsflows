@@ -1,0 +1,211 @@
+{
+  "id": "PR-CHR-83",
+  "task": 5181,
+  "frozen_before": "any fold-geometry computation (Block C)",
+  "predating_sources": {
+    "CCDR_v7_10_EN.docx": {
+      "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+      "sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+      "earliest_commit": "1c44b70d3018327646e246ea5ebc156a729cef8c",
+      "earliest_commit_date": "2026-12-07T16:54:25+02:00",
+      "distinct_blobs_in_history": [
+        "6ed065041d3ac1cce157be1cbbd0314666bc6ae3"
+      ],
+      "core_properties_note": "docProps/core.xml created/modified 2026-05-27 (supporting evidence only)"
+    },
+    "Synthesis_v3_9_EN.docx": {
+      "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+      "sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+      "earliest_commit": "30755c7cd3abeffbd27843ea1c67e5ea032e2eb4",
+      "earliest_commit_date": "2026-12-02T18:17:17+02:00",
+      "distinct_blobs_in_history": [
+        "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199"
+      ],
+      "core_properties_note": "docProps/core.xml created/modified 2026-05-27 (supporting evidence only)"
+    }
+  },
+  "quote_locators": [
+    {
+      "id": "Q1.1",
+      "file": "CCDR_v7_10_EN.docx",
+      "heading": "1.1 The Single Rule",
+      "offset": 1
+    },
+    {
+      "id": "Q1.2",
+      "file": "CCDR_v7_10_EN.docx",
+      "heading": "1.2 Locality and Asynchrony",
+      "offset": 1
+    },
+    {
+      "id": "Q1.2b",
+      "file": "CCDR_v7_10_EN.docx",
+      "heading": "1.2 Locality and Asynchrony",
+      "offset": 2
+    },
+    {
+      "id": "Q3.6",
+      "file": "CCDR_v7_10_EN.docx",
+      "heading": "3.6 Compactification Principle",
+      "offset": 1
+    },
+    {
+      "id": "Q3.7.1",
+      "file": "CCDR_v7_10_EN.docx",
+      "heading": "3.7.1 The reduction co-vector",
+      "offset": 2
+    },
+    {
+      "id": "Q3.7.2",
+      "file": "CCDR_v7_10_EN.docx",
+      "heading": "3.7.2 The least-matter-occupancy",
+      "offset": 1
+    },
+    {
+      "id": "Q3.7.3",
+      "file": "CCDR_v7_10_EN.docx",
+      "heading": "3.7.3 Chirality from the oriented terminal fold",
+      "offset": 1
+    },
+    {
+      "id": "Q3.7.3s2",
+      "file": "CCDR_v7_10_EN.docx",
+      "heading": "3.7.3 Chirality from the oriented terminal fold",
+      "offset": 3
+    },
+    {
+      "id": "QS21.9.1",
+      "file": "Synthesis_v3_9_EN.docx",
+      "heading": "21.9.1 Dimension-identity",
+      "offset": 1
+    },
+    {
+      "id": "QS21.9.2",
+      "file": "Synthesis_v3_9_EN.docx",
+      "heading": "21.9.2 Least-matter",
+      "offset": 1
+    },
+    {
+      "id": "QS21.9.3",
+      "file": "Synthesis_v3_9_EN.docx",
+      "heading": "21.9.3 The oriented fold",
+      "offset": 1
+    },
+    {
+      "id": "QHC",
+      "file": "Synthesis_v3_9_EN.docx",
+      "heading": "The architecture follows Lakatos",
+      "offset": 0
+    }
+  ],
+  "g6_rule": "G6 credit only for content literally present in the quoted sentence; every formalisation choice made in Session 83 is Session-83 content and is listed per reading.",
+  "readings": {
+    "CHR-a": {
+      "content": "Elementary event = one reflection r_n.",
+      "formal_P7": "every edge of the cascade complex is L -> r_n L for one non-isotropic n in A0",
+      "text_supplied": [
+        "one direction removed per k->k-1 step (Q3.7.1)"
+      ],
+      "s83_choices": [
+        "identify the physical removed direction with a vector of A0 (requires D_fold)",
+        "identify the step with a reflection"
+      ]
+    },
+    "CHR-b": {
+      "content": "Elementary same-chirality event = minimal chirality-preserving composite of folds (two folds).",
+      "formal_P7": "every A1 edge at a vertex is L -> r_m r_n L for non-isotropic n, m",
+      "text_supplied": [
+        "fold addresses (n_k, eps_k) (Q3.7.1)",
+        "chirality fixed by the oriented terminal fold (Q3.7.3)"
+      ],
+      "s83_choices": [
+        "D_fold",
+        "pairing consecutive folds into one event"
+      ]
+    },
+    "CHR-c": {
+      "content": "One event per vertex (descent).",
+      "formal_P7": "the edge annihilator N is constant over the star (DESCENT)",
+      "text_supplied": [],
+      "s83_choices": [
+        "vertex = locality",
+        "one event per vertex"
+      ]
+    },
+    "CHR-d": {
+      "content": "One cascade history per locality; the fold sequence is unique at a locality, and every A1 step at a vertex uses the last two folds of that history.",
+      "formal_P7": "D_fold and H_unique: every A1 neighbour of p is r_{m'} r_{n'} L_p with n', m' in the fold plane Pi spanned by the images of the last two fold addresses of the unique history at p",
+      "text_supplied": [
+        "fold addresses (Q3.7.1)",
+        "locally triggered stages (Q1.2)"
+      ],
+      "s83_choices": [
+        "D_fold",
+        "H_unique",
+        "steps at a vertex use the last two folds"
+      ]
+    },
+    "CHR-e": {
+      "content": "Temporal reading only: one event at a time (asynchrony), no spatial constraint.",
+      "formal_P7": "no constraint on the star",
+      "text_supplied": [
+        "local, asynchronous (QHC, Q1.2)"
+      ],
+      "s83_choices": []
+    },
+    "CHR-f": {
+      "content": "No per-vertex constraint.",
+      "formal_P7": "no constraint on the star",
+      "text_supplied": [],
+      "s83_choices": []
+    }
+  },
+  "per_reading_report": [
+    "formal P7 statement",
+    "implied star type",
+    "A3 verdict",
+    "SM-package verdict",
+    "text-supplied content",
+    "Session-83 formalisation choices",
+    "G1-G6",
+    "R1-R5",
+    "dependence on D_fold",
+    "dependence on H_unique",
+    "preserves one-dimension-at-a-time collapse"
+  ],
+  "dictionary_search_scope": {
+    "texts": [
+      "CCDR_v7_10_EN.docx",
+      "Synthesis_v3_9_EN.docx"
+    ],
+    "patterns": [
+      "fold address",
+      "co-vector",
+      "n_k",
+      "A_0",
+      "A0",
+      "Cl(10)",
+      "Clifford",
+      "spinor",
+      "reflection",
+      "Spin(10)"
+    ],
+    "author_definitions": [
+      "X23a / AD-1 (docs/audit/AUTHOR_DECISIONS_S75.json)"
+    ],
+    "catalogue": "groupimp/src/test/resources/mathematics/concrete-catalog.tsv operation names containing 'fold'",
+    "acceptance": "a map counts only if it is stated with domain {n_k, eps_k}, codomain A0 (or a registered P7 builder output), and is canonical and equivariant; Session81Fold.realise is excluded by AD-41 (endpoint-adaptive, free parameter)"
+  },
+  "separate_questions": {
+    "D_fold": "canonical equivariant map (n_k, eps_k) -> A0",
+    "H_unique": "all A1 steps at one locality use one shared history and its last two fold addresses"
+  },
+  "outcomes": [
+    "NATIVE_A3 (requires D_fold and H_unique from predating text)",
+    "CONDITIONAL_A3 on named D_fold/H_unique premises",
+    "NO_GO_SCOPED",
+    "UNDERDETERMINED",
+    "BLOCKED_WITH_EXACT_REASON"
+  ],
+  "patching_test": "exact models of two locally triggered patches with different last fold planes meeting at one vertex (T5213/T5214/T5220)"
+}

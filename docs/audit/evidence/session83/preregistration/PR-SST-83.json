@@ -1,0 +1,23 @@
+{
+  "id": "PR-SST-83",
+  "task": 5183,
+  "form_a": "HC + T_pre + Lambda_gen + [FAM] |- S1..S11, only if native A3 from predating text through a canonical equivariant native dictionary (T5217)",
+  "form_b": "HC + T_pre + Lambda_gen + [SEL] + [FAM] |- S1..S11, only if [SEL] and [FAM] are R1 classes with INDEPENDENT[U], NECESSARY[U] (containment) and IRREDUCIBLE[G,U] with non-triviality certificates, every Lambda_gen member has a verdict, and the S1..S11 chain is certified",
+  "terminal_guard": "otherwise SST83_NOT_CLOSED_WITH_EXACT_REASON with the strongest proved conditional theorem and the failed certificate",
+  "certificate_standard": [
+    "sufficiency: gate v18 evaluation",
+    "independence: certified models",
+    "necessity: package audit with countermodels",
+    "irreducibility: frozen grammar, non-triviality certificate, weaker-replacement test",
+    "derivation chain: registered operation per step"
+  ],
+  "non_claims": [
+    "dynamics",
+    "masses",
+    "mixing",
+    "measured values",
+    "N-gates",
+    "author adoption",
+    "native status of unresolved residues"
+  ]
+}

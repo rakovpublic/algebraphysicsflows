@@ -1,0 +1,150 @@
+{
+ "session": 83,
+ "head": "174c98e332e532e34588a02aef3c427ab71244ac",
+ "passed": 14,
+ "total": 14,
+ "mutations": "14/14",
+ "checks": [
+  {
+   "check": "required files present (25)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "170 task records, vocabulary, 43 stars, no starred PARTIALLY_PROVEN",
+   "pass": true,
+   "detail": {
+    "n": 170,
+    "bad": [],
+    "star_pp": []
+   }
+  },
+  {
+   "check": "typed graph v18: 0 violations, no dangling edge, no Session 83 N-gate",
+   "pass": true,
+   "detail": {
+    "violations": [],
+    "dangling": [],
+    "regression": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "nodes": 1542,
+    "s83": 90
+   }
+  },
+  {
+   "check": "ledger partition [SEL] | [FAM] | Lambda_gen",
+   "pass": true,
+   "detail": {
+    "sel": 7,
+    "fam": 1,
+    "gen": 20,
+    "all": 28
+   }
+  },
+  {
+   "check": "Session 83 premises TARGET_SHAPED, not adopted",
+   "pass": true,
+   "detail": {
+    "new": [
+     "X.D_FOLD.P7",
+     "X.H_UNIQUE.P7"
+    ]
+   }
+  },
+  {
+   "check": "STRUCT83 matrix: one status per cell, 10 columns, gate statuses",
+   "pass": true,
+   "detail": {
+    "bad": []
+   }
+  },
+  {
+   "check": "census: entries equal to 3 are #0, #3, both coincidences",
+   "pass": true,
+   "detail": {
+    "eq3": [
+     0,
+     3
+    ],
+    "carriers": 0
+   }
+  },
+  {
+   "check": "AD-45 NOT YET",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "report top line and non-claims",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "no-hardcode audit on 9 production files",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "preregistration 11774ac3 is an ancestor of HEAD",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "independent Python 9/9",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "16 Session 83 operations exported",
+   "pass": true,
+   "detail": [
+    "chr-reading-83",
+    "dictionary-search-83",
+    "family-census-83",
+    "fold-pair-83",
+    "fold-reflect-83",
+    "fold-star-83",
+    "gfam-grammar-83",
+    "ledger-83",
+    "premise-classes-83",
+    "sigma-summand-83",
+    "sst83-certificate-83",
+    "struct-gate-83",
+    "theta-character-83",
+    "theta-characteristic-83",
+    "typed-graph-83",
+    "universe-u83-finite-83"
+   ]
+  },
+  {
+   "check": "mutation tests: 14/14 mutants detected",
+   "pass": true,
+   "detail": {
+    "killed": [
+     "mut_records",
+     "mut_records2",
+     "mut_vocab",
+     "mut_graph",
+     "mut_graph2",
+     "mut_ledger",
+     "mut_ledger2",
+     "mut_adopt",
+     "mut_class",
+     "mut_matrix",
+     "mut_matrix2",
+     "mut_census",
+     "mut_ad",
+     "mut_report"
+    ]
+   }
+  }
+ ]
+}

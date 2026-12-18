@@ -1,0 +1,15 @@
+{
+  "id": "PR-GATE-18",
+  "task": 5184,
+  "schema": "v18 = v17 + Session 83 nodes: theorem nodes (line-span, summands, tau ladder corrected, fold geometry, chirality parity), premise nodes X.D_FOLD.P7 and X.H_UNIQUE.P7 (adoption NONE), route node P7.L4.chr_route83 = all(D_FOLD, H_UNIQUE, fold-plane theorem, line-span theorem), selection chain P7.L4.selection_chain83 = any(v17 selection chain, chr_route83), STRUCT83 tier mirroring STRUCT82 with selection_chain83, ledger / universe / grammar / census / D-STRAT nodes",
+  "matrix_columns": [
+    "author",
+    "all_extensions",
+    "HC+T_pre+Lambda_gen",
+    "+[SEL]",
+    "+[SEL]+[FAM]",
+    "+D_FOLD+H_UNIQUE+[FAM]"
+  ],
+  "rows": "S1..S11 components of P7, P7 GATE, and P7.DSTRAT83 as its own row; P1/P8/P9 shown separately (no transfer without a proved map)",
+  "one_status_per_cell": "each cell = status of the row's own node under the column's extension set; verified by an independent re-propagation"
+}

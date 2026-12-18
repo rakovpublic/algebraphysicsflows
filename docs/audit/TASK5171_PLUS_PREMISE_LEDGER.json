@@ -1,0 +1,210 @@
+{
+ "session": 83,
+ "source": "Session83StructGate.ledger (Java)",
+ "lambda_all": [
+  "X.A1.P7",
+  "X.A3.P7",
+  "X.CLIFFOLD.P7",
+  "X.CURIE.P7",
+  "X.D0_EQ_M.P7",
+  "X.DESCENT.P7",
+  "X.D_FOLD.P7",
+  "X.EXT_SEDS3.P7",
+  "X.F_ALIGN.P7",
+  "X.H_UNIQUE.P7",
+  "X.INT_FLUX_SELECT.P7",
+  "X.INT_T2FLUX.P7",
+  "X.MULT_F_3.P7",
+  "X.N_DIST.P7",
+  "X.SCALAR_U1_FLUX.P7",
+  "X.SEL_B.P7",
+  "X.SPINZ4.P7",
+  "X.SP_2.P7",
+  "X.TAU_TRANSPORT.P7",
+  "X.T_COLL.P7",
+  "X.X10.P7",
+  "X.X14",
+  "X.X22.P7",
+  "X.X23a.P7",
+  "X.X23b.P7",
+  "X.X_GAUGE.P7",
+  "X.X_TENSOR.P7",
+  "X.X_TENSOR_SECT.P7"
+ ],
+ "sel": [
+  "X.A3.P7",
+  "X.CURIE.P7",
+  "X.DESCENT.P7",
+  "X.SP_2.P7",
+  "X.TAU_TRANSPORT.P7",
+  "X.T_COLL.P7",
+  "X.X14"
+ ],
+ "fam": [
+  "X.MULT_F_3.P7"
+ ],
+ "lambda_gen": [
+  "X.A1.P7",
+  "X.CLIFFOLD.P7",
+  "X.D0_EQ_M.P7",
+  "X.D_FOLD.P7",
+  "X.EXT_SEDS3.P7",
+  "X.F_ALIGN.P7",
+  "X.H_UNIQUE.P7",
+  "X.INT_FLUX_SELECT.P7",
+  "X.INT_T2FLUX.P7",
+  "X.N_DIST.P7",
+  "X.SCALAR_U1_FLUX.P7",
+  "X.SEL_B.P7",
+  "X.SPINZ4.P7",
+  "X.X10.P7",
+  "X.X22.P7",
+  "X.X23a.P7",
+  "X.X23b.P7",
+  "X.X_GAUGE.P7",
+  "X.X_TENSOR.P7",
+  "X.X_TENSOR_SECT.P7"
+ ],
+ "lambda_gen_minus": [
+  "X.A1.P7",
+  "X.CLIFFOLD.P7",
+  "X.D0_EQ_M.P7",
+  "X.F_ALIGN.P7",
+  "X.N_DIST.P7",
+  "X.SEL_B.P7",
+  "X.SPINZ4.P7",
+  "X.X10.P7",
+  "X.X22.P7",
+  "X.X23a.P7",
+  "X.X23b.P7",
+  "X.X_GAUGE.P7",
+  "X.X_TENSOR.P7",
+  "X.X_TENSOR_SECT.P7"
+ ],
+ "verdicts": {
+  "X.A1.P7": {
+   "verdict": "INDEPENDENT[U83]",
+   "class": "GENERIC",
+   "reason": "U83 witness: N_DIST holds and A1 fails (non-A1 star), and T_nat models where both hold (universe-u83-finite-83, independence83)"
+  },
+  "X.CLIFFOLD.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "edge realisability by two reflections is a theorem (fold-pair-83: every A1 edge, free lambda), but the dictionary clause fold = A0 normal is the D_FOLD content, absent from the predating texts"
+  },
+  "X.D0_EQ_M.P7": {
+   "verdict": "INDEPENDENT[Ufam]",
+   "class": "TARGET_SHAPED",
+   "reason": "Ufam: models with the remaining T-conditions and d0_total != m (nu16 = 0 still possible: d0_total = m + 16 n)"
+  },
+  "X.D_FOLD.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "jointly entail A3 (fold-plane theorem) but are not R1-equivalent to A3 (A3 is a star property; they constrain cascade histories); absent from the predating texts (dictionary-search-83): stronger than [SEL], not adopted"
+  },
+  "X.EXT_SEDS3.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "sufficient for S6 in a v17 package; R1 equivalence with MULT_F_3 is not representable on Ufam (flux / external degree data are not Ufam atoms): stronger than or equal to [FAM], uncertified"
+  },
+  "X.F_ALIGN.P7": {
+   "verdict": "INDEPENDENT[Ufam]",
+   "class": "TARGET_SHAPED",
+   "reason": "Ufam: models with the remaining T-conditions and no alignment"
+  },
+  "X.H_UNIQUE.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "jointly entail A3 (fold-plane theorem) but are not R1-equivalent to A3 (A3 is a star property; they constrain cascade histories); absent from the predating texts (dictionary-search-83): stronger than [SEL], not adopted"
+  },
+  "X.INT_FLUX_SELECT.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "sufficient for S6 in a v17 package; R1 equivalence with MULT_F_3 is not representable on Ufam (flux / external degree data are not Ufam atoms): stronger than or equal to [FAM], uncertified"
+  },
+  "X.INT_T2FLUX.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "sufficient for S6 in a v17 package; R1 equivalence with MULT_F_3 is not representable on Ufam (flux / external degree data are not Ufam atoms): stronger than or equal to [FAM], uncertified"
+  },
+  "X.N_DIST.P7": {
+   "verdict": "INDEPENDENT[U83]",
+   "class": "GENERIC",
+   "reason": "U83 witness: A1 holds and N_DIST fails (repeated label), and T_nat models where both hold"
+  },
+  "X.SCALAR_U1_FLUX.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "sufficient for S6 in a v17 package; R1 equivalence with MULT_F_3 is not representable on Ufam (flux / external degree data are not Ufam atoms): stronger than or equal to [FAM], uncertified"
+  },
+  "X.SEL_B.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "bosonic W-valued selector: no certified universe of selector fields; derivation from HC + T_pre not found"
+  },
+  "X.SPINZ4.P7": {
+   "verdict": "ELIMINABLE",
+   "class": "TARGET_SHAPED",
+   "reason": "entailed by D0_EQ_M and mbar = 0 (nu16 = 15 (m - mbar) + d0_total = 16 m = 0 mod 16): eliminable relative to Lambda_gen, not independent"
+  },
+  "X.X10.P7": {
+   "verdict": "ELIMINABLE",
+   "class": "CONVENTION",
+   "reason": "convention: native symmetry acts transitively on the frame choices and the endpoint outputs are representative-independent (S78 T4336, T4509/T4521)"
+  },
+  "X.X22.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "component of the A1 label definition (rank-one labels / cone admissibility); every U83 model satisfies it by construction, so U83 certifies no countermodel"
+  },
+  "X.X23a.P7": {
+   "verdict": "INDEPENDENT[U83]",
+   "class": "AUTHOR_DEFINITION",
+   "reason": "U83 witness: N_DIST holds and A1 fails (non-A1 star), and T_nat models where both hold (universe-u83-finite-83, independence83); X23a is the A1 admissibility clause of the label definition (author definition in its predating part)"
+  },
+  "X.X23b.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "component of the A1 label definition (rank-one labels / cone admissibility); every U83 model satisfies it by construction, so U83 certifies no countermodel"
+  },
+  "X.X_GAUGE.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "G'' is computed, but the existence of an independent G''-valued link field is a field-content premise with no certified universe"
+  },
+  "X.X_TENSOR.P7": {
+   "verdict": "INDEPENDENT[Ufam]",
+   "class": "GENERIC",
+   "reason": "Ufam: models with the remaining T-conditions and no independent carrier (product universe; scope: flag encoding)"
+  },
+  "X.X_TENSOR_SECT.P7": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "sector-wise generalisation (AD-24, SP panel NOT YET under AD-28): not separately represented on Ufam"
+  }
+ },
+ "counts": {
+  "lambda_all": 28,
+  "sel": 7,
+  "fam": 1,
+  "lambda_gen": 20,
+  "lambda_gen_minus": 14
+ },
+ "v18_gate_antichain_members": 60,
+ "v17_gate_antichain_members": 20,
+ "new_premises_in_v18_antichains": 7,
+ "dropped": 0,
+ "r1_certificates_u83": [
+  [
+   84,
+   84,
+   84,
+   84,
+   84,
+   84,
+   1,
+   1,
+   167415771072250
+  ]
+ ]
+}

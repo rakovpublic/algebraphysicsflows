@@ -1,0 +1,213 @@
+{
+ "session": 83,
+ "tool": "tools/session83/check_independent83.py",
+ "passed": 9,
+ "total": 9,
+ "elapsed_s": 0.3,
+ "checks": [
+  {
+   "check": "C1 root counts [40, 72, 126, 240] (Java [40, 72, 126, 240]); |W/W0| [16, 216, 4032, 241920] (Java [16, 216, 4032, 241920])",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C2 Fock folds: single fold dim 4; two folds A1 iff Pi cap L = 0 (12/12), N = L cap Pi^perp, same plane -> same N, new plane -> new N; defects []",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C3 Ufam: 34560 models, 20 T-models, MULT_F_3 = endpoint on T True, weaker-and-sufficient [], Spin-Z4 box 48 congruence True admissible m 20, SPINZ4 entailed True",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C4 Fock-model loop transport L0 -> L2 (along L1) -> L0 (along L3) on 12 line quadruples equals the cross-ratio (0 failures); (inf, 1, 2, 3) gives -1.0; Java rows [8, 8, 1]",
+   "pass": true,
+   "detail": {
+    "values": [
+     [
+      [
+       null,
+       1,
+       2,
+       3
+      ],
+      -1.0,
+      "-1"
+     ],
+     [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      -0.333333333,
+      "-1/3"
+     ],
+     [
+      [
+       null,
+       0,
+       1,
+       -1
+      ],
+      2.0,
+      "2"
+     ],
+     [
+      [
+       6,
+       -9,
+       -2,
+       4
+      ],
+      -6.428571429,
+      "-45/7"
+     ],
+     [
+      [
+       -9,
+       7,
+       -2,
+       3
+      ],
+      0.740740741,
+      "20/27"
+     ],
+     [
+      [
+       5,
+       -1,
+       7,
+       -3
+      ],
+      0.9375,
+      "15/16"
+     ],
+     [
+      [
+       6,
+       -1,
+       -4,
+       5
+      ],
+      21.0,
+      "21"
+     ],
+     [
+      [
+       7,
+       8,
+       -3,
+       -1
+      ],
+      -0.022727273,
+      "-1/44"
+     ],
+     [
+      [
+       2,
+       8,
+       5,
+       3
+      ],
+      -4.0,
+      "-4"
+     ],
+     [
+      [
+       -5,
+       -8,
+       3,
+       9
+      ],
+      0.116883117,
+      "9/77"
+     ],
+     [
+      [
+       5,
+       7,
+       4,
+       3
+      ],
+      0.333333333,
+      "1/3"
+     ],
+     [
+      [
+       -9,
+       6,
+       -1,
+       5
+      ],
+      0.918367347,
+      "45/49"
+     ]
+    ]
+   }
+  },
+  {
+   "check": "C5 predating texts (own extraction): [('CCDR_v7_10_EN.docx', 865, 50, 26, 2), ('Synthesis_v3_9_EN.docx', 852, 41, 22, 0)]; blobs {'CCDR_v7_10_EN.docx': '6ed06504', 'Synthesis_v3_9_EN.docx': '9ac4bba1'}",
+   "pass": true,
+   "detail": {
+    "rows": [
+     [
+      "CCDR_v7_10_EN.docx",
+      865,
+      50,
+      26,
+      2,
+      [
+       865,
+       50,
+       26,
+       2
+      ]
+     ],
+     [
+      "Synthesis_v3_9_EN.docx",
+      852,
+      41,
+      22,
+      0,
+      [
+       852,
+       41,
+       22,
+       0
+      ]
+     ]
+    ],
+    "blobs": {
+     "CCDR_v7_10_EN.docx": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+     "Synthesis_v3_9_EN.docx": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199"
+    }
+   }
+  },
+  {
+   "check": "C6 STRUCT83 re-propagation: 180 node-mode evaluations (0 mismatches), 630 matrix cells over 10 columns (0 mismatches); own gate antichain 60 members (= Java True), [SEL] containment 52, [FAM] 15",
+   "pass": true,
+   "detail": {
+    "mism": [],
+    "cells": []
+   }
+  },
+  {
+   "check": "C7 ledger: |Lambda_all| 28 = |SEL| 7 + |FAM| 1 + |Lambda_gen| 20, disjoint True, verdicts complete True and in vocabulary True; Session 83 premises ['X.D_FOLD.P7', 'X.H_UNIQUE.P7'] TARGET_SHAPED True, adopted 0",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C8 preregistration commit 11774ac3 ancestor of HEAD True; 10 preregistered files present (0 missing); 170 tasks, 531 DAG edges, acyclic True",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C9 census freeze: sha48 11057418654996 (Java 11057418654996); entries equal to 3: [0, 3]; carriers 0",
+   "pass": true,
+   "detail": null
+  }
+ ]
+}

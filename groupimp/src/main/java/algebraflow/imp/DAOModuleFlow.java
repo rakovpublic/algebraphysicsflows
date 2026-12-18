@@ -3002,4 +3002,54 @@ public final class DAOModuleFlow {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.mcdt-endpoint-82");
     }
     // Session 82 typed flows END
+    // Session 83 typed flows BEGIN
+    public static IAlgebraFlow<RationalMatrix> universeU83Finite83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.universe-u83-finite-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> sigmaSummand83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sigma-summand-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldReflect83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-reflect-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldPair83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-pair-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldStar83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-star-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> dictionarySearch83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.dictionary-search-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> chrReading83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.chr-reading-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> gfamGrammar83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gfam-grammar-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> familyCensus83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.family-census-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> thetaCharacter83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.theta-character-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> thetaCharacteristic83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.theta-characteristic-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> typedGraph83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.typed-graph-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> struct83Gate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.struct-gate-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> ledger83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ledger-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> sst83Certificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sst83-certificate-83");
+    }
+    public static IAlgebraFlow<RationalMatrix> premiseClasses83(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.premise-classes-83");
+    }
+    // Session 83 typed flows END
 }

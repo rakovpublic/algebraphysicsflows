@@ -1,0 +1,47 @@
+{
+  "id": "PR-U83",
+  "task": 5182,
+  "finite_universe_rules": [
+    "labels are p + Psi(u) with u in Lambda^2 C^5 (rho model, Session82Theta.ident Psi; exact rationals); every label is checked natively (purity, L_p cap L_y)",
+    "line stars with 1..5 labels on one decomposable line, including the point at infinity, a harmonic quadruple and at least three non-harmonic quadruples, and a repeated-label degeneracy witness",
+    "summand-sum stars: for every non-zero proper sum of the summands produced by sigma-summand-83 (derived, not listed), the star of weight decomposables spanning it (up to 9 neighbours)",
+    "one-fold (P4-type) stars ell ^ x with 2..4 labels; plane stars (Lambda^2 of a 3-space); two-line stars (common point / skew); generic stars of 3 random decomposables (fixed seeds)",
+    "the seven historical U82 models (LINE4, LINE2, EDGE1, PLANE4, TWOLINE_B0, TWOLINE_BNZ, GENERIC3) transported into rho coordinates through Psi^-1",
+    "D-STRAT representatives: every S82 normal form (k = 1..3) whose span is certified to be spanned by decomposables (decomposable {-1,0,1}-combinations spanning U); others recorded as not certified with the reason",
+    "degeneracy witnesses: a non-A1 edge (u not decomposable) and an equal-label pair"
+  ],
+  "recorded_per_model": [
+    "id",
+    "certificate sha256",
+    "HC compatible",
+    "T_nat predicates (A1 per edge, N_DIST, X23a, X10)",
+    "A3",
+    "Sigma_SM (comparator, read after freeze)",
+    "D-STRAT fingerprint",
+    "tau data",
+    "#neighbours",
+    "vector span dim mod p",
+    "vector span dim incl. p",
+    "projective span dim",
+    "parametrised family id"
+  ],
+  "sigma_comparator": "decision procedure frozen here: Sigma(U) iff some Levi gl(M)+gl(N') (dim M = 2) stabilises U and U is a non-zero proper sum of its isotypic summands; exact negative test dim stab_gl5(U) < 13; exact positive test for torus-stable U over the 10 coordinate 2-planes; otherwise UNDECIDED (counted, never guessed). Cross-checked against the six S81 aligned Sigma spans.",
+  "param_universe_rules": [
+    "families: line stars (labels in P^1 modulo PGL2, cross-ratio moduli, coincidence/infinity loci), P4 stars (labels in P(L/ell)), plane stars, two-line stars, summand-sum stars (GL(M)xGL(N') orbits of label sets), generic stars",
+    "grammar semantics over a family must be given by a symbolic theorem (plane-incidence reduction) or the claim is BLOCKED_WITH_EXACT_REASON"
+  ],
+  "gmin_raw": {
+    "grammar": "PR-MINSEL-82 verbatim: G_min(3,1,3,2,12), atoms A1E, EQL, BNZ, NEQ3, NGE2, NGE1, TCOMP, ID",
+    "signature_sha256_prefix": "f92c04a9",
+    "use": "historical diagnostic only"
+  },
+  "gmin_r1_neutral": {
+    "construction": "raw grammar with every atom whose semantics on the A1 domain is the common-annihilator relation (or presupposes it) quotiented into [SEL]; candidates audited: NEQ3 (dim N_e cap N_f = 3), TCOMP (transport compatibility); a formula is R1 iff it is equivalent to A3 under T_nat by a symbolic proof",
+    "freeze": "the quotient (removed atoms) is fixed by the alias audit theorem, before any irreducibility evaluation"
+  },
+  "non_triviality_certificate": "E = number of realised extensions; since every sentence is a function of the model's type tree Gamma, E <= 2^{#Gamma classes}; vacuous iff E = 2^{|U|}; weaker-replacement test exact over unions of Gamma classes",
+  "endpoints": {
+    "E_A": "line endpoint (A3 itself)",
+    "E_Sigma": "Sigma_SM membership of the star span"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "task": [
+    5171,
+    5172,
+    5173,
+    5174
+  ],
+  "public_branch": "ccdr-derivation-audit",
+  "public_head": "ea571a9d118a800bc83a201cd10b1f4d353acd8e",
+  "public_head_parent": "5044d5f765b6b80dfe0de1d016c590d4e9085aa4",
+  "public_head_tree": "a963e601a4dfac36b5255c8f9119dbe16f68fc47",
+  "public_head_author": "Your Name <you@example.com> 2026-12-18T00:37:36+02:00",
+  "public_head_committer": "Your Name <you@example.com> 2026-12-18T00:37:36+02:00",
+  "public_head_message": "upd",
+  "bundle": {
+    "file": "session82.bundle (Session 82 delivery)",
+    "refs": {
+      "session82": "57d5a306d0451f3106f211727ca59bef7a841cef",
+      "session81": "05d0594eb74de3a6ddef76128c50015d07ef6973",
+      "session80": "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36"
+    },
+    "session82_tree": "111e8fff4ecf0bf5b5f744e867cbe49fa72307dd",
+    "parents": {
+      "57d5a306": "953235b810d42ed5ed041369bbc2b6d090cee438",
+      "953235b8": "479f864514c5443871257e07062287d451714def",
+      "479f8645": "d3391fd0ced8359daafbf1a5f631d70398bcb552",
+      "d3391fd0": "5044d5f765b6b80dfe0de1d016c590d4e9085aa4 05d0594eb74de3a6ddef76128c50015d07ef6973",
+      "05d0594e": "7f36a1d9ce6016aa61e1ec346ba864853e98851c",
+      "49e9db4e": "d0ff0eed77ecf6ffb6096a7cbb575b8bb7825635"
+    },
+    "status": "VERIFIED (git bundle verify OK; all six claimed commits resolve with the claimed parent links)"
+  },
+  "reconciliation_public_vs_bundle": {
+    "paths_differing": 86,
+    "summary": "pax_global_header added in public (content '52 comment=<sha>', a tar-archive artefact); .gitattributes deleted in public; 83 executable-mode changes 100755->100644; .gitignore differs by removal of a duplicated 'pax_global_header' ignore line and its Session 80 comment (the prompt said no other content difference: corrected here)",
+    "restoration": "S83-PREREG tree = verified bundle tree 111e8fff (restores .gitattributes, executable modes and .gitignore from verified history; pax_global_header removed) + Session 83 preregistration files",
+    "two_parent_merge": "S83-PREREG parents = public HEAD ea571a9 and bundle tip 57d5a306 (both resolve)"
+  },
+  "runtime": {
+    "java": "Temurin 17.0.21.1 (OpenJDK 64-Bit Server VM)",
+    "maven": "Apache Maven 3.9.11",
+    "baseline_offline_compile": "exit 0 (23 s) on 57d5a306"
+  },
+  "task_pointer": 5171,
+  "registered_operations_s82": 4324,
+  "graph_v17": {
+    "nodes": 1452,
+    "edges": 3260,
+    "ext": 94,
+    "violations": 0
+  },
+  "s82_sources_sha256": {
+    "SESSION82_REPORT_T5001_PLUS.md": "d5f9ee9eb3c5e4564dbc3f021dad661f6639ab54de5725731038d7149a827bdf",
+    "SESSION82_HANDOFF.md": "f2fe22454437329c9e8fe98de30ee3064af7a0ff3a3acf9160477bbac38ba92b",
+    "docs/prompts/SESSION82_PROMPT_T5001-T5170.md": "5764e67be00b2a7ca81f8da0881d0816c3b9de8210b60f4a6236b19ebf427784",
+    "docs/audit/AUTHOR_DECISIONS_S82.json": "cee8c2e24c552c107bfb6fe715a38b46d07337f630f9cf326d613437e1ec511b",
+    "docs/audit/STRUCTURAL_SM_DECISIVE_S82.md": "3b071c777c80fd18951bb193b278b93d08b403dc0f14bfaf222ab859c0ab7e1f",
+    "docs/audit/DSTRAT_THETA_GROUPS_S82.md": "934a3e0cd90b8d1f97ba0aa8736d727747bc9b56443d0ad548fe2d9ba22bc0b5",
+    "docs/audit/ANNIHILATOR_TRANSPORT_S82.md": "bc89f8d0777d46e4af74e103f6689601cabc261c4aff7745973eb5656f2e8136",
+    "docs/audit/MINIMAL_SELECTOR_S82.md": "7063b7260b925228e226da0517e4f29eb73a4aad9def1a84f655236d93db7a71",
+    "docs/audit/FAMILY_INDEX_ANOMALY_S82.md": "9526c6c6f034033919f64fcf23ed8fa9c2c53637e36667ea3db530fbecf50708",
+    "docs/audit/MCDT_ENDPOINT_S82.md": "8f61f6e13fca438720336c93bba257eb9377ee56f3a4c98936173d329cd1ec00",
+    "docs/audit/TASK5001_PLUS_PREMISE_CLASSES.json": "017501550165d2dd85ab32a2882ae7b0dc9b68afd6f501ecc1238005e724a9a1",
+    "docs/audit/TASK5001_PLUS_TYPED_GRAPH.json": "f8c5aa0ca7c26d10523691dc6108ed5f6c3ab5378109c68a7ab00ebbf5851a29",
+    "docs/audit/STRUCTURAL_STRATIFICATION_S82.json": "1338e017a2e40c2201e0c695f762f8d59adc4659067490510588e648919cd9cd",
+    "docs/audit/TASK5001_PLUS_VERIFICATION_SUMMARY.json": "16c5d6379b00d0ea263476bb5ea574bd25d557a701e526961f7a0593698eaa58",
+    "docs/audit/TASK5001_PLUS_PREREGISTRATION_LEDGER.json": "1daefa4bd51f069d541b8d03a28da0d81925925b3ac5f5f4f1e69878979af880"
+  },
+  "s82_source_blobs": {
+    "SESSION82_REPORT_T5001_PLUS.md": "7cfb8719aef20f55156a69eca2ae225cb1e0fcef",
+    "SESSION82_HANDOFF.md": "ee7d577b0045f1657590c9c675b3e570f53200f0",
+    "docs/prompts/SESSION82_PROMPT_T5001-T5170.md": "6b80bd694dde62dab38723d457959df3e0a8f0cf"
+  },
+  "s1_s11_source": {
+    "path": "docs/audit/SESSION71_PROMPT_T3131-T3300.md",
+    "sha256": "99b3b8731a5b86ba806657f6dac5a8e199f5ec8f7b81bd9257845ad38d900075",
+    "expected_prefix": "99b3b873"
+  },
+  "pr_minsel_82_signature_sha256_prefix": "f92c04a9"
+}

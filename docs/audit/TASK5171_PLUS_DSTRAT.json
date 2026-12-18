@@ -1,0 +1,124 @@
+{
+ "session": 83,
+ "theta": [
+  {
+   "k": 1,
+   "roots": 40,
+   "rank": 5,
+   "g": [
+    25,
+    10,
+    0,
+    0,
+    0,
+    0
+   ],
+   "character_ok": 1
+  },
+  {
+   "k": 2,
+   "roots": 72,
+   "rank": 6,
+   "g": [
+    28,
+    20,
+    5,
+    0,
+    0,
+    0
+   ],
+   "character_ok": 1
+  },
+  {
+   "k": 3,
+   "roots": 126,
+   "rank": 7,
+   "g": [
+    33,
+    30,
+    15,
+    5,
+    0,
+    0
+   ],
+   "character_ok": 1
+  },
+  {
+   "k": 4,
+   "roots": 240,
+   "rank": 8,
+   "g": [
+    40,
+    40,
+    30,
+    20,
+    10,
+    4
+   ],
+   "character_ok": 1
+  }
+ ],
+ "cosets": [
+  {
+   "k": 1,
+   "W_over_W0": 16,
+   "W0": 120,
+   "W": 1920
+  },
+  {
+   "k": 2,
+   "W_over_W0": 216,
+   "W0": 240,
+   "W": 51840
+  },
+  {
+   "k": 3,
+   "W_over_W0": 4032,
+   "W0": 720,
+   "W": 2903040
+  },
+  {
+   "k": 4,
+   "W_over_W0": 241920,
+   "W0": 2880,
+   "W": 696729600
+  }
+ ],
+ "characteristics": [
+  {
+   "k": 1,
+   "orbits_lower_bound": 2,
+   "status": "PROVEN (rank theorem)",
+   "W_over_W0": 16,
+   "labellings": 243,
+   "blocker": null
+  },
+  {
+   "k": 2,
+   "orbits_lower_bound": 5,
+   "status": "PROVEN (Kronecker)",
+   "W_over_W0": 216,
+   "labellings": 729,
+   "blocker": null
+  },
+  {
+   "k": 3,
+   "orbits_lower_bound": 17,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "W_over_W0": 4032,
+   "labellings": 2187,
+   "blocker": "bracket g1 x g-1 -> g0 not built natively"
+  },
+  {
+   "k": 4,
+   "orbits_lower_bound": 38,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "W_over_W0": 241920,
+   "labellings": 6561,
+   "blocker": "bracket g1 x g-1 -> g0 not built natively"
+  }
+ ],
+ "k5": "BLOCKED_WITH_EXACT_REASON: Cartan subspace of the Z/5-graded E8 needs g1 x g1 -> g2",
+ "irrelevance_lemma": "line-span theorem: A3 depends only on the k = 1 stratum; D-STRAT k >= 2 off the SM-selection path",
+ "X.CITED_GR_CLASS": "not adopted; retired from the SM path"
+}

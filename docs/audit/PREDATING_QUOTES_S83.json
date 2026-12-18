@@ -1,0 +1,137 @@
+{
+ "session": 83,
+ "rule": "verbatim paragraphs (index = non-empty w:p paragraphs of word/document.xml, 0-based, as in dictionary-search-83); no paraphrase",
+ "quotes": [
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 9,
+   "text": "Empirical content from Round-7 (T13–T17) and Round-8 (T1–T12) public-data tests is preserved and folded into the reshape. After seven rounds of public-data testing on Planck PR3/PR4, ACT DR6, Pantheon+, DESI DR2, NANOGrav 15-yr, SPARC, KMOS3D, HEPData, LHCb, CMS, ALICE, XENONnT, LZ, PandaX-4T, Euclid Q1, and the public VAST VoidFinder void catalogue: one robust confirmation (local a₀ → Milgrom, n = 171 SPARC curves, gap fraction 0.45); three suggestive positives — (i) density-correlated κ in Euclid Q1 with sixfold subset stability, cross-access-path stability, and now Round-8 sign-stability against ACT DR6 (Δκ = +0.110, Spearman ρ = 0.221, p ≈ 10⁻⁵⁶); (ii) PTA × density-κ correlation triply anchored across rounds (Round-5 proxy r = +0.524, Round-7 real Planck PR4 r = +0.314, Round-8 replication r = +0.266); (iii) density-stratified void-wall kurtosis k₄ = 4.235 above the k₄ > 4 threshold on the public VAST VoidFinder catalogue and density-stratified filament texture Δr_texture(high − low) = +933 Mpc/h on the public cosmic-web filament catalogue — both first publicly confirmed in Round 7. One sign inversion under investigation** (P33 density-BAO on the Round-7 LRG proxy: δr_d/r_d = −0.186, opposite to predicted; Open Problem 12)."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 18,
+   "text": "The framework rests on one idea: dimensional reduction is a local, scale-dependent phase transition that fires whenever the information content of a region saturates the holographic bound for its current dimensionality. The dimension-general order parameter of CCDR is"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 26,
+   "text": "Earlier versions (v5, v6) treated the cascade either as a single Big Bang event or as a fast early-universe succession. That treatment was internally inconsistent with identifying black-hole formation and de Sitter radiation as ongoing reductions. v7 resolved the inconsistency: each cascade stage is a locally triggered event. The Big Bang is just the earliest, most-globally-synchronised reduction in our patch, not the only one."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 27,
+   "text": "Each reduction k → k−1 may be: completed (the residue DM_k is a frozen relic), ongoing (the residue mass m_k(t) drifts, ε_k(t) grows), or not yet triggered globally. Different patches of the universe may have different cascade histories, predicting density-correlated spatial variation in the local composition of the dark sector. The Round-7 and Round-8 results, taken together, are increasingly consistent with this picture: the empirical pattern emerging across rounds is one of density-stratified excesses in multiple independent observables (P30 κ, P3 filament texture, P38 void-wall kurtosis, CL2 PTA-residual × κ cross-link), all in the predicted direction, against a still-undetermined heavy-DM peak structure."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 67,
+   "text": "Statement. Given a local region approaching χ_k → 1, the reduction selects a boundary geometry that extremises holographic encoding efficiency: it minimises interface/boundary area A_{k−1} while maximising the stabilised interior volume V_k, subject to fixed entropy, flux, curvature, topology, and causal constraints. The leading-order variational object is the isoperimetric ratio"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 116,
+   "text": "We promote the folded direction to a primary datum of each reduction. Let the pre-reduction region V_k carry, at the trigger, an orthonormal frame {e_0 (time), e_1, …, e_{k−1}} (unit vectors; hats suppressed) adapted to the local cascade geometry. The k → k−1 reduction removes one spatial direction; label the unit vector along it the reduction co-vector n_k ∈ {e_1, …, e_{k−1}}, together with a cascade orientation ε_k = ±1 fixing the arrow along n_k (defined in §3.7.3). The pair (n_k, ε_k) is the fold address of the step. The post-reduction physics is a functional of the fold address, not only of k:"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 120,
+   "text": "Selection statement. Among the (k−1) candidate spatial directions, the k → k−1 reduction folds the direction of least matter occupancy — the direction along which the region’s substance, particles, and content are most sparsely distributed. Equivalently, and provably so under the bridging proposition below, it folds the direction whose removal yields the lowest area-to-volume ratio of the resulting (k−1)-configuration, i.e. the smallest isoperimetric deformation from the round ball. This is the directional companion of §3.6: §3.6 chose the shape, §3.7.2 chooses the axis, by the same holographic-efficiency logic."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 133,
+   "text": "The fact to be explained. The weak interaction is maximally parity-violating: SU(2)_L acts on left-handed doublets only. The companion Synthesis §21.2(b) already roots this in a Z₂ broken by the CDT global time foliation. §3.7.3 supplies the missing spatial half of that mechanism and shows that handedness is born at the 5 → 4 reduction, fixed by the fold address (n_5, ε_5) — i.e. chirality in 3+1D derives directly from which exact dimension has been compactified, and how it was oriented."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 134,
+   "text": "Step 1 — 4+1D is non-chiral. In odd spacetime dimension d = 5 the Clifford algebra admits a single irreducible Dirac representation and no independent chirality operator: the product γ⁰γ¹γ²γ³γ⁴ is proportional to the identity, so there is no γ⁵-analogue anticommuting with the 5D Dirac operator. A 4+1D bulk fermion is therefore vector-like — it carries both 4D chiralities on an equal footing. The pre-reduction bulk has no preferred handedness, exactly as required: chirality cannot be an input to the cascade, it must be produced by the fold."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "earliest_commit": "1c44b70d",
+   "earliest_date": "2026-12-07",
+   "paragraph_index": 135,
+   "text": "Step 2 — The oriented fold produces a 4D Weyl zero mode. Compactifying the terminal direction n_5 as a closed or orbifolded fiber — the slightly-closed hyperspherical geometry of §3.6 specialised to k = 5, an S¹/Z₂ interval — splits the 5D Dirac field into 4D KK modes. The orbifold parity assignment P : ψ(y) → ε_5 γ⁵ ψ(−y) keeps exactly one 4D chirality as the massless zero mode and lifts the other into the massive tower. Which chirality survives is the sign of the parity, i.e. the cascade orientation ε_5. This is the standard domain-wall / orbifold-fermion outcome (Kaplan domain-wall fermions; the Ginsparg–Wilson / Neuberger overlap chirality already invoked in OP5, SM-D10, and Resolution Path 4) — read here as a consequence of the oriented compactification of the exact 5th direction rather than as an externally imposed boundary condition."
+  },
+  {
+   "source": "Synthesis_v3_9_EN.docx",
+   "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+   "earliest_commit": "30755c7c",
+   "earliest_date": "2026-12-02",
+   "paragraph_index": 653,
+   "text": "The χ_k → 1 trigger is dimension-general but scalar: it records the count k, not which spatial direction is removed at the k → k−1 step (CCDR §3.7.1). In an anisotropic bulk the identity of the folded direction is physical — it fixes the induced boundary metric, the KK spectrum, and which automorphisms of the C ⊗ H ⊗ O structure survive as unbroken gauge symmetry. The folded direction is promoted to a primary datum, the fold address (n_k, ε_k): a reduction co-vector n_k (the unit vector along the removed direction) and a cascade orientation ε_k = ±1. For the SM-derivation chain the consequence is that which gauge factor is chiral, and with which handedness, is a function of the terminal fold address — not merely of the simplex combinatorics of Stage 1."
+  },
+  {
+   "source": "Synthesis_v3_9_EN.docx",
+   "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+   "earliest_commit": "30755c7c",
+   "earliest_date": "2026-12-02",
+   "paragraph_index": 655,
+   "text": "Among the (k−1) candidate spatial directions the reduction folds the one of least matter occupancy U_a = ∫ (ρ_matter + (c_W/G_k) W_k) · ω_a (CCDR §3.7.2). Under the self-extent correlation — matter content swells geometric extent, registered as OP19 — this coincides with the direction whose removal yields the lowest area-to-volume ratio of the residual configuration, so the same holographic-efficiency logic that §3.6 uses to fix the boundary shape now fixes the axis. Applied across the cascade, the direction folded last — at the terminal 5 → 4 step that produced our slice — is the most-occupied, hence largest-radius, surviving extra direction; its orientation sets 3+1D chirality (§21.9.3) and its KK modes are the lightest (P-A31)."
+  },
+  {
+   "source": "Synthesis_v3_9_EN.docx",
+   "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+   "earliest_commit": "30755c7c",
+   "earliest_date": "2026-12-02",
+   "paragraph_index": 657,
+   "text": "Step 1 — 4+1D is non-chiral. In odd spacetime dimension d = 5 there is no independent chirality operator (the product γ⁰γ¹γ²γ³γ⁴ ∝ 1), so a 4+1D bulk fermion is vector-like, carrying both 4D chiralities equally. Chirality cannot be an input to the cascade; it must be produced by the fold."
+  },
+  {
+   "source": "Synthesis_v3_9_EN.docx",
+   "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+   "earliest_commit": "30755c7c",
+   "earliest_date": "2026-12-02",
+   "paragraph_index": 726,
+   "text": "The architecture follows Lakatos: a hard core (χ_k → 1 triggers dimensional reduction, locally and asynchronously, in dimension-general form), a protective belt (CDT geometry, TN entanglement, RVM dynamics, GFT condensate, AQN dark matter, SSM Lagrangian, DA/O cross-check, TGFT-RG rigour, HaPPY QEC), alternative branches (CST, EG, CFS, eternal-attractor) that can replace belt components if falsified, resolution paths (Swampland, discrete flavours, Sorkin–HH, overlap Dirac, Diósi–Penrose, Bahr–Steinhaus, conformal bootstrap, quantum simulator, Diósi–Penrose × reducing-volume) that close remaining gaps using existing external tools, and five cross-framework bridges (CL1–CL5) providing independent consistency triangulation."
+  }
+ ],
+ "dictionary_search": [
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "paragraphs": 865,
+   "fold": 50,
+   "A0": 26,
+   "both": 2,
+   "map_verb_candidates": 1
+  },
+  {
+   "source": "Synthesis_v3_9_EN.docx",
+   "paragraphs": 852,
+   "fold": 41,
+   "A0": 22,
+   "both": 0,
+   "map_verb_candidates": 0
+  }
+ ],
+ "verdict": "no predating sentence maps fold addresses (n_k, eps_k) to vectors of A0; the only map-verb co-occurrence (CCDR 9) is the idiom 'folded into the reshape'"
+}

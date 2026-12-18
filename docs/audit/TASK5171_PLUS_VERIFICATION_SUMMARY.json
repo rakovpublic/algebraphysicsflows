@@ -1,0 +1,80 @@
+{
+ "session": 83,
+ "compile": {
+  "command": "mvn -o -q clean compile (groupimp)",
+  "exit": "0",
+  "elapsed_s": "18",
+  "date": "2026-12-18T00:30:50Z",
+  "jdk": "openjdk version \"17.0.21.1\" 2026-11-17"
+ },
+ "focused_maven": {
+  "command": "mvn -o test -Dtest=Session71CriticalDerivationTest,Session72CriticalDerivationTest,Session73CriticalDerivationTest,Session74CriticalDerivationTest,Session75CriticalDerivationTest,Session76CriticalDerivationTest,Session77CriticalDerivationTest,Session78CriticalDerivationTest,Session79CriticalDerivationTest,Session80CriticalDerivationTest,Session81CriticalDerivationTest,Session82CriticalDerivationTest,Session83CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest (groupimp)",
+  "exit": "0",
+  "elapsed_s": "295",
+  "result": "Tests run: 98, Failures: 0, Errors: 0, Skipped: 0",
+  "classes": "14",
+  "date": "2026-12-18T00:36:04Z"
+ },
+ "independent": {
+  "passed": 9,
+  "total": 9,
+  "elapsed_s": 0.3
+ },
+ "verifier": {
+  "passed": 14,
+  "total": 14
+ },
+ "full_suite": "NOT_RUN_RESOURCE_LIMIT",
+ "ci": "CI_NOT_RUN",
+ "ops_total": 4340,
+ "new_ops": [
+  "CCDRFinitePath.universe-u83-finite-83",
+  "CCDRFinitePath.sigma-summand-83",
+  "CCDRFinitePath.fold-reflect-83",
+  "CCDRFinitePath.fold-pair-83",
+  "CCDRFinitePath.fold-star-83",
+  "CCDRFinitePath.dictionary-search-83",
+  "CCDRFinitePath.chr-reading-83",
+  "CCDRFinitePath.gfam-grammar-83",
+  "CCDRFinitePath.family-census-83",
+  "CCDRFinitePath.theta-character-83",
+  "CCDRFinitePath.theta-characteristic-83",
+  "CCDRFinitePath.typed-graph-83",
+  "CCDRFinitePath.struct-gate-83",
+  "CCDRFinitePath.ledger-83",
+  "CCDRFinitePath.sst83-certificate-83",
+  "CCDRFinitePath.premise-classes-83"
+ ],
+ "graph": {
+  "nodes": 1542,
+  "edges": 3502,
+  "ext": 96,
+  "violations": 0
+ },
+ "regression": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0
+ ],
+ "evidence_sha256": {
+  "docs/audit/TASK5171_PLUS_DSTRAT.json": "34cffa85f2228a4711cb69564b6e24436394607491bebdb87462901a9bb325f8",
+  "docs/audit/TASK5171_PLUS_FAMILY_CENSUS.json": "8802ed5f8d12f5cc6c4df2a62122596b8768d3286f38b98e9b1f794883004869",
+  "docs/audit/TASK5171_PLUS_PREMISE_LEDGER.json": "324792f11f7b48ac4a96184b8c26c862a621adb3b7d2e45b79666a6f9f85e48e",
+  "docs/audit/TASK5171_PLUS_PREREGISTRATION_LEDGER.json": "dec688284eb5f21397de662756b3636051b7cbe9b2c4d76bcdff5436b1b27a17",
+  "docs/audit/TASK5171_PLUS_STRUCT83_MATRIX.json": "4f61df369b2af209566e04e3f33c5166f6e234acfe5cb3b2f95e5481349271a9",
+  "docs/audit/TASK5171_PLUS_TASK_RECORDS.json": "8c4397eee92e3033b7eaeaa67df92175a386c9152f94482ccb069835ec5c3ad1",
+  "docs/audit/TASK5171_PLUS_TYPED_GRAPH.json": "1aec4540545073de4a7c83197b7310452c1630c9e65b0404d91a583f0f7a4a3b",
+  "docs/audit/TASK5171_PLUS_UNIVERSES.json": "0042eb623fa5085a339e03cdf0a05b4e4e283138ceab3a846903f0c2e21ba377",
+  "docs/audit/evidence/session83/OPS_ROWS_S83.json": "9089a882767ba74051e7c0792b4e27db9ae8fac011910afd3785cb982f49a81a",
+  "docs/audit/evidence/session83/bundle.meta": "6c507c472e0d7afc946f23b8103631fe9c27c1802d9c4e4937dbdd6583437933",
+  "docs/audit/evidence/session83/check_independent83.json": "e5368b8049edde043461e6056343fcaa2cc8037117ced21386d500be1fb058d8",
+  "docs/audit/evidence/session83/compile_official.meta": "518649a68bfbe6f47215c16dfb03b7f8215695fc8ad3127526416bedc0b36432",
+  "docs/audit/evidence/session83/focused_maven.meta": "fcbd8c1f374391eb52e840cb5777add4116cd339080de597e6a46cb6de2e970c",
+  "docs/audit/evidence/session83/verify_session83.json": "071305b9f1ffb6549ff191b1cde645e17cd11a199c0b6470e7901494eddcd4bf"
+ }
+}
