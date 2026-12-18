@@ -1,0 +1,67 @@
+{
+ "session": 89,
+ "live_head": "90169fc3",
+ "s88_final": "4d529a4d",
+ "focused": "mvn -o test -Dtest=Session89CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine=\"-Xmx5g -Dccdr.root=...\": Tests run: 7, Failures: 0, Errors: 0, Skipped: 0 (BUILD SUCCESS, 1:01 min; Session89CriticalDerivationTest 6/0 in 59.6 s) on S89-RESULTS",
+ "regression": "mvn -o test -Dtest=Session7*CriticalDerivationTest,Session8*CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest: Tests run: 140, Failures: 0, Errors: 0, Skipped: 0 (BUILD SUCCESS, 15:08 min; 19 critical classes S70-S86, S88, S89 + manifest); run on S89-FLOW code + scanner fixes, before the one-line Lean header change in S89-RESULTS (op rows identical apart from timings)",
+ "preexisting": "ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues: NPE at ConcreteAlgebrasTest.java:516 also on the unmodified S88 base tree (1 test, 1 error); not in the S88 selection; not caused by S89",
+ "lean": {
+  "version": "4.15.0 (elan, core only, no Mathlib)",
+  "files": {
+   "HornKernel89.lean": {
+    "exit": 0,
+    "theorems": 12,
+    "seconds": 29
+   },
+   "LocalSM89.lean": {
+    "exit": 0,
+    "theorems": 5,
+    "seconds": 0
+   }
+  },
+  "negative_control": "LocalSM89 with an extra (1,7) charge: decide reports the proposition false, exit 1"
+ },
+ "commits": "S89-PREREG f8a4fd3f -> S89-FLOW b79de23f -> S89-RESULTS 2d63dbdd -> S89-VERIFY -> S89-FINAL",
+ "verdicts": {
+  "focused": [
+   "PASS",
+   "7/0 (Session89 6/0 + manifest 1/0), BUILD SUCCESS"
+  ],
+  "regression": [
+   "PASS",
+   "140/0, BUILD SUCCESS, 15:08 min"
+  ],
+  "python": [
+   "PASS",
+   "check_independent89 27/27"
+  ],
+  "verifier": [
+   "PASS",
+   "verify_session89 12/12; mutants 22/22 killed; CI_NOT_RUN"
+  ],
+  "packaging": [
+   "PROVEN_AND_IMPLEMENTED",
+   "git archive ZIP of session89; ZIP == tree checked at delivery (SHA256SUMS)"
+  ],
+  "commits": [
+   "COMMITTED",
+   "PREREG -> FLOW -> RESULTS -> VERIFY -> FINAL, tagged"
+  ],
+  "bundle": [
+   "VERIFIED",
+   "session89.bundle: git bundle verify + fresh clone checkout of session89 (refs session80..86, session88, session89)"
+  ],
+  "handoff": [
+   "RECORDED",
+   "SESSION89_HANDOFF.md"
+  ],
+  "sha": [
+   "RECORDED",
+   "SHA256SUMS over all deliverables"
+  ],
+  "final": [
+   "RECORDED",
+   "final response in \u00a79 order"
+  ]
+ }
+}

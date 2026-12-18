@@ -1,0 +1,36 @@
+{
+ "id": "PR-B89",
+ "session": 89,
+ "base": "B88-A[I86] (bi-Cayley triple W, Clifford model, U86-BLD complexes, X10/X22/X23b with DERIVED_OVER[I86], X23a as the AD-2 definition) plus X_TENSOR^alg = C^0(K; S+) with exact scope DERIVED_OVER[I88] (AD-90 default)",
+ "variants": {
+  "A": "X23a in base (AD-76 default)",
+  "B": "X23a as a pool atom (S86 arrangement)",
+  "S88_POOL_COMPAT": "S88 pool (X_TENSOR as an atom, no S2_orient goal), Variant A base, for comparison only"
+ },
+ "pool": [
+  "A1",
+  "CLIFFOLD",
+  "D_FOLD",
+  "EXT_SEDS3",
+  "H_UNIQUE",
+  "INT_FLUX_SELECT",
+  "INT_T2FLUX",
+  "ISO_CARRIER",
+  "N_DIST",
+  "SCALAR_U1_FLUX",
+  "SEL_B",
+  "X23a",
+  "X_GAUGE",
+  "X_TENSOR_SECT",
+  "NPU",
+  "FSB",
+  "MULT_F_3",
+  "P_KN_DEG",
+  "MAX_INSTABILITY",
+  "X_TENSOR_LORENTZ",
+  "F_UPDATE",
+  "ORIENT"
+ ],
+ "pool_rule": "U_PM89 = U_PM88 - {X_TENSOR} + {X_TENSOR_LORENTZ, F_UPDATE, ORIENT}; no name-keyed STRICT exemption (rule 41): X_TENSOR^alg enters through rule R3.carrier.base with empty premises and tag UNIVERSAL_DERIVED_OVER[I88]",
+ "scope_rule": "every imported result keeps its source scope (AD-80); LOCAL is stated over B89_scoped + one oriented A1 edge"
+}

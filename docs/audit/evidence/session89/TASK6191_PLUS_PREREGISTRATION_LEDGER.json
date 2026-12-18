@@ -1,0 +1,21 @@
+{
+ "session": 89,
+ "tasks": "T6191-T6360",
+ "n_tasks": 170,
+ "n_star": 55,
+ "next_pointer": "T6361",
+ "pr_hashes": {
+  "PR-B89": "38ea1ee1a48add547ff4141603ca6267c2bf016b7bf77351659ea50da1daa166",
+  "PR-SEM89": "518879dd8c1ff03d819aa3baa67f085e6ab1a9a1378d1ef87eb35a1beaba438a",
+  "PR-CAS89": "5975c539951f19f4aca52ce278ed10745e637a1313b3e7140c17caa668f62372",
+  "PR-LOCAL89": "b23584215f47526d55c435b57ce57a2309aac729af3e097648bedb6ae400067f",
+  "PR-FLOW89": "76909bbf740fa9b86d46c85089ca1822b53815178cc5f67504ad414bc96332b1",
+  "PR-CMP89": "5ad500c0711029e7a1371c3e25ce7520c891dbe1daaee252a90a74e61f705828",
+  "PR-GATE-24": "4401a4e360ce7c11ca21e406a175920547f0d4db342262ca8705df0de1999af9"
+ },
+ "prompt_sha256": "d451debd0a9986209d9134c94956956b80eb83b8cccd6a5357321852d4980d6d",
+ "rules_hash": "bf568430eb3002ef4309fc539e1097177f6ca9269a06caf7fd2e1f85ae45ee36",
+ "atoms_hash": "edf0816b823a0c47d46502e49a2ba5fbcda1c1b12149355c3ab079a2ca98e300",
+ "target_table_hash": "a9a7fefea31ae33c2c87a18f2b15f2a8f12d057d305eab87b62d3eaed4bffa1d",
+ "dag": "every dependency precedes its task; all result tasks depend on T6205 (preregistration commit)"
+}

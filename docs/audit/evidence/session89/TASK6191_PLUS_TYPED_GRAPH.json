@@ -1,0 +1,222 @@
+{
+ "gate_v24": [
+  [
+   "6335",
+   "27",
+   "27",
+   "272348207186224"
+  ],
+  [
+   "16335",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "16335",
+   "1",
+   "0",
+   "0"
+  ],
+  [
+   "16335",
+   "2",
+   "0",
+   "0"
+  ],
+  [
+   "16335",
+   "3",
+   "1",
+   "0"
+  ],
+  [
+   "16335",
+   "4",
+   "3",
+   "0"
+  ],
+  [
+   "16335",
+   "5",
+   "1",
+   "0"
+  ],
+  [
+   "16335",
+   "6",
+   "6",
+   "0"
+  ],
+  [
+   "16335",
+   "7",
+   "2",
+   "0"
+  ],
+  [
+   "16335",
+   "8",
+   "0",
+   "0"
+  ],
+  [
+   "16335",
+   "9",
+   "0",
+   "0"
+  ],
+  [
+   "16335",
+   "10",
+   "1",
+   "0"
+  ],
+  [
+   "16335",
+   "11",
+   "6",
+   "0"
+  ],
+  [
+   "16335",
+   "12",
+   "5",
+   "0"
+  ],
+  [
+   "16335",
+   "13",
+   "0",
+   "0"
+  ],
+  [
+   "16335",
+   "14",
+   "2",
+   "0"
+  ],
+  [
+   "16335",
+   "15",
+   "1",
+   "0"
+  ],
+  [
+   "16335",
+   "16",
+   "0",
+   "0"
+  ],
+  [
+   "16335",
+   "17",
+   "0",
+   "0"
+  ],
+  [
+   "16335",
+   "18",
+   "6",
+   "0"
+  ],
+  [
+   "16335",
+   "19",
+   "6",
+   "0"
+  ],
+  [
+   "16335",
+   "20",
+   "6",
+   "0"
+  ],
+  [
+   "16335",
+   "21",
+   "1",
+   "0"
+  ],
+  [
+   "16335",
+   "22",
+   "4",
+   "0"
+  ],
+  [
+   "16335",
+   "23",
+   "2",
+   "0"
+  ],
+  [
+   "16335",
+   "24",
+   "3",
+   "0"
+  ],
+  [
+   "16335",
+   "25",
+   "1",
+   "0"
+  ],
+  [
+   "16335",
+   "26",
+   "5",
+   "0"
+  ]
+ ],
+ "diagram": [
+  {
+   "arrow": "B89 -> oriented A1 edge",
+   "status": "CONDITIONAL"
+  },
+  {
+   "arrow": "oriented edge -> endpoint cut [1:-5]/[5:-1]",
+   "status": "UNDERDETERMINED"
+  },
+  {
+   "arrow": "cut -> SM16 per orientation",
+   "status": "CONDITIONAL"
+  },
+  {
+   "arrow": "S-FRAME selector -> fold plane",
+   "status": "NOT_DERIVED"
+  },
+  {
+   "arrow": "fold plane -> two-fold A1 edge",
+   "status": "CONDITIONAL"
+  },
+  {
+   "arrow": "update F_UPDATE -> next selector",
+   "status": "DERIVED"
+  },
+  {
+   "arrow": "retrigger -> cascade continuation",
+   "status": "CONDITIONAL"
+  },
+  {
+   "arrow": "history -> plane (H_UNIQUE)",
+   "status": "DERIVED"
+  },
+  {
+   "arrow": "D_FOLD -> plane at A1",
+   "status": "DERIVED"
+  },
+  {
+   "arrow": "coherence -> NPU/A3",
+   "status": "NOT_DERIVED"
+  },
+  {
+   "arrow": "fold transport -> X_GAUGE connection",
+   "status": "NO_GO_SCOPED"
+  },
+  {
+   "arrow": "families -> F (3)",
+   "status": "UNDERDETERMINED"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "PR-LOCAL89",
+ "session": 89,
+ "edge_set": "all oriented A1 edges of U86-BLD (both orientations of every unoriented A1 edge)",
+ "objects": [
+  "l_c = stabiliser of the ordered pair (L_x, L_y) in compact so(10)",
+  "derived algebra and centre z(l_c)",
+  "central cut candidates at each endpoint: Peirce-grading element, Killing-dual of the Peirce projector, pure-spinor normal",
+  "orientation reversal element T (compact, swaps L_x and L_y)",
+  "joint Peirce cells of S+",
+  "root data / Cartan matrices / Dynkin labels of every simple ideal"
+ ],
+ "candidates_frozen_before_results": true,
+ "unoriented_invariants": [
+  "[1:1] cut",
+  "[1:-1] cut",
+  "intersection of the two endpoint g''"
+ ],
+ "certificate": "every oriented edge: cut equality across the three endpoint candidates, reversal T exchanges the endpoint cuts, charge table of each orientation, anomaly sums"
+}

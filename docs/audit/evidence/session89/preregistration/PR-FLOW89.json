@@ -1,0 +1,25 @@
+{
+ "id": "PR-FLOW89",
+ "session": 89,
+ "outputs": [
+  "gauge_algebra",
+  "hypercharge_on_oriented_edge",
+  "chirality_assignment",
+  "sector_content",
+  "family_structure",
+  "w_internal_trilinears",
+  "doublet_triplet_sector",
+  "anomaly_sums",
+  "s11_graded_doublet_triplet",
+  "gauge_link",
+  "orientation_datum",
+  "ideal_root_data"
+ ],
+ "routes": {
+  "selector": "every oriented edge of every complex whose selector role object is satisfied everywhere",
+  "cascade": "edges constructed from all labels by D_FOLD histories"
+ },
+ "no_first_pick": "no first complex / vertex / neighbour pick (rule 43); representative independence checked over all edges of the route",
+ "digests": "source-relative cell digests; invariance across routes recorded",
+ "ablation": "every primary run x every atom removal, cell-wise CHANGED / UNCHANGED / UNDEFINED / status"
+}

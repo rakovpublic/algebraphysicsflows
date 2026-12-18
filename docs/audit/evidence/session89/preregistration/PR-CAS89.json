@@ -1,0 +1,39 @@
+{
+ "id": "PR-CAS89",
+ "session": 89,
+ "transition_state": "TransitionState(d, ordered labels l_1 < ... < l_d, Cayley data) on BOX GRID and SIMP3-89 families",
+ "selectors": {
+  "S-FRAME": "verbatim S85/S86 rule (AD-58 primary)",
+  "S-EIG-1": "simple lowest eigenspace of M_ab (AD-89 reading)",
+  "S-EIG-M": "full lowest eigenspace (multiplicity recorded)"
+ },
+ "updates": [
+  "U-NONE",
+  "U-RESTRICT",
+  "U-RECOMPUTE",
+  "U-ISO-RELAX"
+ ],
+ "retrigger": {
+  "LC-1": "chi' = S/(S - x_a)",
+  "LC-2": "chi' = S/(2(S - x_a))"
+ },
+ "d_fold_candidates": {
+  "DF-WITT": "axis a -> f_a - sigma f_a in the Gram-Schmidt h-orthogonal Witt frame of L_x",
+  "DF-PEIRCE": "Peirce-normal vectors",
+  "DF-TRIPOTENT": "tripotent-frame vectors"
+ },
+ "families": {
+  "BOX": "integer boxes (l_1..l_d), d = 3,4,5",
+  "SIMP3-89": "tetrahedra with vertex 0 and v_i in {0,1,2}^3, nondegenerate"
+ },
+ "ts89": "BOX (2,3,4): frozen test state",
+ "verdict_vocabulary": [
+  "COVARIANT",
+  "UNDERDETERMINED",
+  "RETRIGGER_CONDITIONAL",
+  "HISTORY_PATH_DEPENDENT",
+  "TARGET_SHAPED",
+  "UNIVERSAL"
+ ],
+ "firewall": "sequential cascade results and simultaneous selector results are reported separately; no sequential result upgrades a simultaneous statement (rule 44)"
+}

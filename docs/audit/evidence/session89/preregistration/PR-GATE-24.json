@@ -1,0 +1,25 @@
+{
+ "id": "PR-GATE-24",
+ "session": 89,
+ "layers": [
+  "LOCAL",
+  "CASCADE",
+  "SELECTION",
+  "FIELD",
+  "FAMILY"
+ ],
+ "layer_codes": {
+  "0": "DERIVED",
+  "1": "CONDITIONAL (typed premises, certified)",
+  "2": "GRAPH_ONLY / RULE_ONLY / UNDERDETERMINED / BLOCKED",
+  "3": "CONTRADICTED"
+ },
+ "truth_table": [
+  "D = SM_STRUCT_OBSTRUCTED if some layer is CONTRADICTED and the contradiction is not resource-limited",
+  "A = SM_STRUCT_DERIVED_OVER[I89] if every layer is DERIVED, P* and Q* are empty, the global orientation is native and every comparator category is EXACT",
+  "B = SM_STRUCT_CONDITIONAL[P*; Q*; L1..L4] if every layer is DERIVED or CONDITIONAL and L1-L4 pass (Q* omitted when the cascade layer is not conditional)",
+  "C = SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*] otherwise"
+ ],
+ "precedence": "D before A before B before C; the code assigns the terminal (Session89Terminal.choose); STRICT is the binding-provisional reading, SPLIT_ALL is reported as the alternative (AD-85 pending)",
+ "scope_rule7": "Higgs / Yukawa / families excluded from the structural chain: the theorem is titled a local gauge-and-fermion representation theorem"
+}

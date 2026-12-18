@@ -1,0 +1,68 @@
+{
+ "id": "PR-CMP89",
+ "session": 89,
+ "version": "v2.1",
+ "target": {
+  "SM16_colour_weak_6Y": [
+   [
+    3,
+    2,
+    1
+   ],
+   [
+    3,
+    1,
+    -4
+   ],
+   [
+    3,
+    1,
+    2
+   ],
+   [
+    1,
+    2,
+    -3
+   ],
+   [
+    1,
+    1,
+    6
+   ],
+   [
+    1,
+    1,
+    0
+   ]
+  ]
+ },
+ "target_sha256": "a9a7fefea31ae33c2c87a18f2b15f2a8f12d057d305eab87b62d3eaed4bffa1d",
+ "categories": [
+  "gauge_algebra_root_data",
+  "sm16_multiset",
+  "charge_lattice_primitive",
+  "chirality",
+  "anomalies",
+  "sm15",
+  "global_group",
+  "higgs",
+  "yukawa",
+  "doublet_triplet",
+  "families",
+  "orientation_assignment"
+ ],
+ "verdicts": [
+  "EXACT_MATCH",
+  "MATCH_WITH_EXTRA_COUPLINGS",
+  "PARTIAL_MATCH",
+  "MISMATCH",
+  "NOT_DERIVED"
+ ],
+ "rules": [
+  "read-only; runs after LOCAL and flow hashes are written",
+  "both orientations compared separately; endpoint assignment reported separately from the unordered multiset",
+  "dimensions from root data: colour/weak dimension = sector dimension / highest-weight multiplicity",
+  "matching up to the A2 diagram automorphism, reported as a separate equivalence",
+  "U(1) normalisation = native primitive lattice (AD-82)"
+ ]
+}

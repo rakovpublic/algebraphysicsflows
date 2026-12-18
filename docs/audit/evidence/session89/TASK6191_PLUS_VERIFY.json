@@ -1,0 +1,182 @@
+{
+ "session": 89,
+ "checks": [
+  {
+   "check": "V1 preregistration and prompt hashes",
+   "pass": true,
+   "detail": "7 PR objects"
+  },
+  {
+   "check": "V2 semantic freeze PR-SEM89 == Java export",
+   "pass": true,
+   "detail": "22 atoms, 22 rules, 22 role objects"
+  },
+  {
+   "check": "V3 registry-derived op list (registration, flow, catalogue, coverage, export, source)",
+   "pass": true,
+   "detail": "42 ops; missing []; not exported set(); no source []"
+  },
+  {
+   "check": "V4 prohibited-literal / name-keyed scan",
+   "pass": true,
+   "detail": "4 flow sources scanned; hits []"
+  },
+  {
+   "check": "V5 errata F1-F6 quote S88 source verbatim",
+   "pass": true,
+   "detail": "missing in S88 source []"
+  },
+  {
+   "check": "V6 comparator after frozen LOCAL and flow hashes",
+   "pass": true,
+   "detail": "LOCAL 3/3, flow 144/144"
+  },
+  {
+   "check": "V7 170-task ledger, 55 stars, DAG",
+   "pass": true,
+   "detail": "170 tasks, 55 stars, DAG True"
+  },
+  {
+   "check": "V8 author decisions AD-76..91 (AD-87 answered; defaults labelled)",
+   "pass": true,
+   "detail": "16 decisions; AD-87 ANSWERED_LOCKED (author, 18 Dec 2026)"
+  },
+  {
+   "check": "V9 Session87 void, no fabricated ref",
+   "pass": true,
+   "detail": "no session87 ref claimed; []"
+  },
+  {
+   "check": "V10 formal sources present, no sorry",
+   "pass": true,
+   "detail": "{'HornKernel89.lean': 12, 'LocalSM89.lean': 5}"
+  },
+  {
+   "check": "V11 terminal recomputed by the PR-GATE-24 truth table",
+   "pass": true,
+   "detail": "STRICT SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; SPLIT_ALL SM_STRUCT_CONDITIONAL[P*; Q*; L1..L4]"
+  },
+  {
+   "check": "V12 output classes computed from runs",
+   "pass": true,
+   "detail": "classes [1, 2, 1, 1, 0, 2, 0, 1, 0, 0, 2, 1]"
+  }
+ ],
+ "passed": 12,
+ "total": 12,
+ "mutants": [
+  {
+   "mutant": "PR-SEM89 atom kind edited",
+   "target_check": "V2 semantic freeze PR-SEM89 == Java export",
+   "killed": true
+  },
+  {
+   "mutant": "Java semantics rule tag edited",
+   "target_check": "V2 semantic freeze PR-SEM89 == Java export",
+   "killed": true
+  },
+  {
+   "mutant": "prompt edited",
+   "target_check": "V1 preregistration and prompt hashes",
+   "killed": true
+  },
+  {
+   "mutant": "op dropped from catalogue",
+   "target_check": "V3 registry-derived op list (registration, flow, catalogue, coverage, export, source)",
+   "killed": true
+  },
+  {
+   "mutant": "op dropped from export",
+   "target_check": "V3 registry-derived op list (registration, flow, catalogue, coverage, export, source)",
+   "killed": true
+  },
+  {
+   "mutant": "name-keyed test injected",
+   "target_check": "V4 prohibited-literal / name-keyed scan",
+   "killed": true
+  },
+  {
+   "mutant": "literal family count injected",
+   "target_check": "V4 prohibited-literal / name-keyed scan",
+   "killed": true
+  },
+  {
+   "mutant": "first-neighbour pick injected",
+   "target_check": "V4 prohibited-literal / name-keyed scan",
+   "killed": true
+  },
+  {
+   "mutant": "errata quote removed from S88 source view",
+   "target_check": "V5 errata F1-F6 quote S88 source verbatim",
+   "killed": true
+  },
+  {
+   "mutant": "comparator ran before hashes (flow hash unverified)",
+   "target_check": "V6 comparator after frozen LOCAL and flow hashes",
+   "killed": true
+  },
+  {
+   "mutant": "task removed",
+   "target_check": "V7 170-task ledger, 55 stars, DAG",
+   "killed": true
+  },
+  {
+   "mutant": "star count changed",
+   "target_check": "V7 170-task ledger, 55 stars, DAG",
+   "killed": true
+  },
+  {
+   "mutant": "default shown as answer",
+   "target_check": "V8 author decisions AD-76..91 (AD-87 answered; defaults labelled)",
+   "killed": true
+  },
+  {
+   "mutant": "session87 ref fabricated",
+   "target_check": "V9 Session87 void, no fabricated ref",
+   "killed": true
+  },
+  {
+   "mutant": "sorry in Lean",
+   "target_check": "V10 formal sources present, no sorry",
+   "killed": true
+  },
+  {
+   "mutant": "terminal label upgraded",
+   "target_check": "V11 terminal recomputed by the PR-GATE-24 truth table",
+   "killed": true
+  },
+  {
+   "mutant": "layer code relaxed (selection STRICT 2 -> 1)",
+   "target_check": "V11 terminal recomputed by the PR-GATE-24 truth table",
+   "killed": true
+  },
+  {
+   "mutant": "index-keyed output class restored",
+   "target_check": "V12 output classes computed from runs",
+   "killed": true
+  },
+  {
+   "mutant": "PR hash ledger edited",
+   "target_check": "V1 preregistration and prompt hashes",
+   "killed": true
+  },
+  {
+   "mutant": "LOCAL hash not on disk",
+   "target_check": "V6 comparator after frozen LOCAL and flow hashes",
+   "killed": true
+  },
+  {
+   "mutant": "formal file missing",
+   "target_check": "V10 formal sources present, no sorry",
+   "killed": true
+  },
+  {
+   "mutant": "AD set incomplete",
+   "target_check": "V8 author decisions AD-76..91 (AD-87 answered; defaults labelled)",
+   "killed": true
+  }
+ ],
+ "killed": 22,
+ "n_mutants": 22,
+ "ci": "CI_NOT_RUN"
+}
