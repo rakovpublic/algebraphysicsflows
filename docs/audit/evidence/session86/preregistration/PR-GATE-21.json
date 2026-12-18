@@ -1,0 +1,8 @@
+{
+ "register": "PR-GATE-21",
+ "task": "T5694",
+ "schema": "v20 rebuilt fresh plus Session 86 nodes; no pre-86 node edited; EXT X.NPU.P7, X.FSB.P7, X.MAX_INSTABILITY.P7 (adoption NONE); theorem nodes SHARED.npu_theorem86, SHARED.deg_theorem86, SHARED.fsb_theorem86; route nodes P7.L4.npu_chain86, P7.L4.maxinst_chain86, P7.L4.fsb_chain86 (mirrors of the A3 route P7.L4.x14_content78 with A3 replaced); P7.L4.selection_chain86 = any(selection_chain84, the three routes); block nodes for B..F; STRUCT86 tier (S1..S11, S6 split, GATE) = STRUCT85 dependencies with selection_chain84 -> selection_chain86",
+ "one_status_per_cell": true,
+ "firewall": "Stream T node keeps no dependants; no S86 node depends on an N-gate",
+ "terminal_row": "P7.STRUCT86.GATE under columns author, all extensions, I86, I86 + P*"
+}

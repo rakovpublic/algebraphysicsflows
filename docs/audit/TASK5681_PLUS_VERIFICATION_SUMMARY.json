@@ -1,0 +1,70 @@
+{
+ "session": 86,
+ "terminal": "SM_STRUCT_CONDITIONAL[P*]",
+ "compile": "javac+mvn -o -q compile: OK (JDK 17.0.21.1, Maven 3.9.11; 0 errors)",
+ "focused_maven": "Session86CriticalDerivationTest: Tests run: 8, Failures: 0, Errors: 0, Skipped: 0 (266.9 s; mvn -o test -Dtest=Session86CriticalDerivationTest, BUILD SUCCESS)",
+ "regression_maven": "127 tests, 0 failures, 0 errors (Session70-86 CriticalDerivationTest x17 + ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest; 10:28 min; S85 baseline 119/0 reproduced + 8 S86)",
+ "independent": "12/12 PASS (2.8 s)",
+ "lean": "Lean 4.15.0: 3/3 files FINITE_CERTIFICATE_CHECKED (native_decide), 0 PROVEN_FORMALLY_CHECKED",
+ "verify": "28/28 PASS",
+ "mutations": "22/22 mutations rejected",
+ "bundle": "VERIFIED (refs session80..86 + tags; git bundle verify okay; fresh clone of session86 re-opened; session85 and public d6707584 are ancestors of session86, fast-forward possible)",
+ "verdict_counts": {
+  "PROVEN_AND_IMPLEMENTED": 90,
+  "PROVEN_COMPUTER_ASSISTED": 27,
+  "NO_GO_SCOPED[I86^{<=3}]": 10,
+  "CONDITIONAL": 9,
+  "NO_GO_SCOPED[CCDR_v7_10, Synthesis_v3_9]": 1,
+  "OPEN": 2,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]": 2,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Atiyah-Bott; Kaehler Dirac = Dolbeault]": 1,
+  "NO_GO_SCOPED[AD-62 bundles x PR-NUM-6]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott; Kaehler Dirac = Dolbeault]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Atiyah-Bott]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Pittie-Steinberg]": 1,
+  "NO_GO_SCOPED[U86-BLD x FL86]": 5,
+  "NO_GO_SCOPED[U86-BLD]": 2,
+  "BLOCKED_WITH_EXACT_REASON": 15,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Springer-Vinberg (realisation of Z_W(w) as N_G0(c)/Z_G0(c))]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Vinberg (graded nilpotent orbits via characteristics)]": 1
+ },
+ "star_verdict_counts": {
+  "PROVEN_AND_IMPLEMENTED": 25,
+  "PROVEN_COMPUTER_ASSISTED": 12,
+  "NO_GO_SCOPED[I86^{<=3}]": 5,
+  "CONDITIONAL": 3,
+  "NO_GO_SCOPED[CCDR_v7_10, Synthesis_v3_9]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Atiyah-Bott; Kaehler Dirac = Dolbeault]": 1,
+  "NO_GO_SCOPED[AD-62 bundles x PR-NUM-6]": 1,
+  "NO_GO_SCOPED[U86-BLD x FL86]": 4,
+  "NO_GO_SCOPED[U86-BLD]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Springer-Vinberg (realisation of Z_W(w) as N_G0(c)/Z_G0(c))]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Vinberg (graded nilpotent orbits via characteristics)]": 1,
+  "BLOCKED_WITH_EXACT_REASON": 2
+ },
+ "commits": {
+  "S86-PREREG": "3e1360dc",
+  "S86-RESULTS": "a75dbfb5"
+ },
+ "ops_after": 4458,
+ "graph": {
+  "nodes": "1804",
+  "edges": "4232",
+  "ext": "101",
+  "violations": "0"
+ },
+ "pmt": {
+  "subsets": "1048576",
+  "entailing": "45864",
+  "minimal": 20,
+  "min_card": 6
+ },
+ "telemetry": {
+  "theta-dual-cert-86 s": 155,
+  "closure-86 s": 88,
+  "sm-flow-86 s": 30,
+  "pmt s": 7,
+  "independent s": 2.8
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "register": "PR-I86",
+ "task": "T5691",
+ "base": "I85 (PR-I85, Session 85) by hash; every native/external tag of I85 preserved",
+ "pr_i85_sha256": "b162a4f7906be30ac8c9a26a4fe42314c08088bf7ca56dc9082ab93738936987",
+ "additions": {
+  "23": {
+   "name": "NPU predicate on stars and complexes",
+   "tag": "NATIVE_PREDICATE (not a selector premise)",
+   "definition": "PR-SEL86.npu"
+  },
+  "24": {
+   "name": "spherical building of the native vertex parabolics",
+   "tag": "NATIVE_COMBINATORIAL (AD-61) only as generated from P_x and A1 incidence",
+   "definition": "PR-GAU86.building"
+  },
+  "25": {
+   "name": "OG+(5,10) and the AD-62 bundles",
+   "tag": "base NATIVE since PR-I85 (points = pure-spinor labels); bundle list NATIVE by AD-62 only within the PR-FAM86 bound",
+   "definition": "PR-FAM86"
+  },
+  "26": {
+   "name": "typed constructor grammar G86 and its depth-3 closure",
+   "tag": "REGISTERED, FROZEN in PR-CL86 before enumeration"
+  },
+  "27": {
+   "name": "end-to-end flow schema",
+   "tag": "TYPED SCHEMA ONLY (PR-PMT86.flow_schema); contains no expected SM value"
+  },
+  "28": {
+   "name": "Lean toolchain / checker",
+   "tag": "CHECKER ONLY (AD-55); install attempted via cos-install manual; otherwise checker-ready sources in formal/session86/"
+  }
+ },
+ "stream_t_inventory_correction": {
+  "native": [
+   "chi_k",
+   "U_a",
+   "omega_a",
+   "M_ab",
+   "I_k",
+   "stated G_k matching (G_5 ~ G_4/k_RS)",
+   "fold address (n_k^fold, eps_k)"
+  ],
+  "not_native_readings": [
+   "U_hat_ab (covariant completion)",
+   "F_k",
+   "J_k",
+   "rank-n projection",
+   "post-fold update rules U-RESTRICT / U-RECOMPUTE / U-ISO-RELAX"
+  ],
+  "excluded": "no full occupancy tensor U_ab (the source defines none); no action functional",
+  "rule": "rule 30 (AD-52 binding)"
+ },
+ "moment_map_correction": {
+  "rule": "the moment-map constructor needs a positive Hermitian form; H-STD and H-DIAG12345 are EXTERNAL frozen inputs (PR-I85); moment-map constructions live in the separately tagged conditional extension I86|H and are not counted in I86^{<=3}",
+  "external_forms": [
+   "H-STD",
+   "H-DIAG12345",
+   "H-SPIN"
+  ]
+ },
+ "og_plus_boundary": {
+  "native_base": "OG+(5,10) = Spin(10)/P5 (already native in PR-I85)",
+  "native_bundles_AD62": "exactly the PR-FAM86 list",
+  "external": "every other twist, highest weight, flag space, compact form, tangential structure (rule 31)"
+ }
+}

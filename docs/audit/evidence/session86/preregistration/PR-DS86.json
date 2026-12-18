@@ -1,0 +1,13 @@
+{
+ "register": "PR-DS86",
+ "task": "T5693",
+ "k4": "the S85 ambiguous candidate h: M f = h_coroot with M = ad e restricted to g(-1,-2) -> g(0,0) at the S85 integer e (open orbit); an exact left-null vector y (y M = 0) with y . rhs != 0 certifies insolubility; otherwise the candidate is reopened/accepted by an exact solution",
+ "k5_normaliser": "elements of Z_W(w) (S85) as exact 8 x 8 integer matrices; lemma: z in W preserves the zeta_5-eigenspace c iff z commutes with w (rationality + w diagonalisable with Galois-conjugate eigenspaces); realisation by elements of G0 = (SL5 x SL5)/mu5 requires Tits lifts commuting with theta: attempted; if not certified, MODULO[Springer-Vinberg] retained",
+ "k5_nilpotent": "Z/5 grading of E8 by the mark-5 node coefficient mod 5 (g0 48, g1 50); characteristics h in t: W0-classes (W0 = Weyl group of the grade-0 roots) of W.h_O for every certified E8 nilpotent characteristic h_O (Session 84 G-level list); necessary sl2 filter on diagonals c = (2i - j) mod 10; exact certificate = homogeneous triple [e, f] = h with e in g1 cap g_2(h), f in g_-1 cap g_-2(h); exact rejection = left-null certificate at an open-orbit e; count = #certified classes (Vinberg: MODULO[Vinberg])",
+ "k5_mixed": "mixed orbits and j-invariant separation: attempted only if the nilpotent classification completes; else BLOCKED_WITH_EXACT_REASON",
+ "closure_order": "necessary-condition order by orbit dimension and ranks of (ad e)^i on g (exact); sufficiency only if certified",
+ "resource": {
+  "max_classes": 3000000,
+  "max_wall_seconds": 3600
+ }
+}

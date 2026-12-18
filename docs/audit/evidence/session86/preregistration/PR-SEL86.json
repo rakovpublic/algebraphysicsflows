@@ -1,0 +1,118 @@
+{
+ "register": "PR-SEL86",
+ "task": "T5693",
+ "npu": {
+  "definition": "for a vertex x with A1-neighbours y_1..y_r, q_x(y) = N_xy = L_x cap L_y (3-dim isotropic, equivalently the Pluecker point of the chart difference omega_y - omega_x, equivalently the 2-plane M(u) with N = 0 + M(u)^0 at the vacuum centre); NPU(x) iff q_x(y_1) = ... = q_x(y_r)",
+  "boundary": "r = 0: NPU vacuously true (convention recorded; S83 eval gives A3 vacuously true, S85 a3At returns false: the mismatch is reported, the main theorem is for r >= 1); r = 1: NPU true",
+  "scope": "native predicate; not a selector premise; not an output of any constructor seed (rule 34)"
+ },
+ "theorem_routes": {
+  "T1 (A3 <=> NPU)": "symbolic: S83 A3 = equality of the N_i; N_i <-> q(y_i) bijectively (annihilator duality inside L_x); r >= 1; field Q(i); plus LINE: rank{p, y_i} = 1 + dim span{u_i}",
+  "T2 (moment map, H-conditional)": "for each fixed positive H in {H-STD, H-DIAG12345}: P_i the H-orthogonal projector onto M(u_i), mu_i = P_i - (2/5) I, <A,B>_H = tr(A^* B) with the H-adjoint; ||mu_i||^2 = 6/5, <mu_i, mu_j> = tr(P_i P_j) - 4/5, ||P_i - P_j||^2 = 4 - 2 tr(P_i P_j); equality in the triangle bound iff all P_i equal iff NPU. Conditional on H (EXTERNAL); H-independence stated only if proved",
+  "T3 (DEG)": "frozen DEG functionals: DEG_T(W) = m_T(W)^2 / k^2 for the given representative (S84 hm-weight-84: torus min-norm point of the Pluecker support weights of W = span{u_i} in Gr(k, Lambda^2 C^5), SL5 torus weights chi_ij, k = dim W) and DEG_G(W) = sup_{g in SL5} DEG_T(gW). Claim to test: DEG_G-maximal (value 6/5) iff k = 1 iff NPU; DEG_T is tested separately (both directions)",
+  "T4 (routes)": "LINE, TRI on cliques, single-patch Cech, MIN_SPAN, Peirce-2, tripotent class, KN-DEG, moment map: each reduced to NPU on its declared domain (symbolic where proved, otherwise census-level on T_nat with the row reference)"
+ },
+ "fsb": {
+  "label": "CONDITIONAL_ON_PRINCIPLE[FSB] (AD-60); never native, never adopted",
+  "statement": "FSB: (i) every vertex x of a complex carries a fold history h(x), the finite sequence of fold addresses (n_j^fold, eps_j) of the one-step cascade of its locality (AD-59 NONE: every one-step fold is its own event); (ii) there is a fold dictionary delta from histories to Pluecker points (non-native, AD-41 strict, AD-47 NOT YET); (iii) for every vertex x and every A1-neighbour y of x, q_x(y) = delta(h(x)); (iv) locality clause: A1-adjacent vertices lie in one locality and share h.",
+  "readings": {
+   "FSB-FREE": "the history assignment h is unconstrained",
+   "FSB-SFRAME": "S-FRAME primary (AD-58): all vertices of a complex inside one cascade region share the history of that region (the 5 -> 4 step has one one-step event)"
+  },
+  "questions": [
+   "FSB => NPU",
+   "NPU (at every vertex) => FSB under each reading",
+   "equivalence / incomparability",
+   "countermodels from U86-CX"
+  ]
+ },
+ "building_form": "NPU(x) iff all N_xy (y ~ x) are one isotropic 3-space N, i.e. all neighbours lie in the residue (star) of the simplex {N, L_x}; equivalently all A1 relative positions at x factor through one type-3 vertex. Nativeness per AD-61.",
+ "propagation": "local NPU (one vertex) vs NPU at every vertex vs one global plane per connected component; edge planes N_xy are symmetric",
+ "text_search": {
+  "sources": {
+   "CCDR_v7_10_EN.docx": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "Synthesis_v3_9_EN.docx": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199"
+  },
+  "terms": [
+   "same plane",
+   "common plane",
+   "one plane",
+   "single plane",
+   "neighbour",
+   "neighbor",
+   "Plücker",
+   "Plucker",
+   "A3",
+   "uniform",
+   "pencil",
+   "projective line",
+   "fold plane",
+   "star"
+  ],
+  "rule": "case-insensitive search over the non-empty w:p paragraphs of word/document.xml; hits reported verbatim with paragraph index and XML byte offset; an NPU-equivalent statement must state equality of all neighbour planes/points"
+ },
+ "u86cx": {
+  "model": "PR-CX85 Lambda^even C^5 model, chart 0 (p = exp(omega) . 1), A1 edges by dim(L_x cap L_y) = 3",
+  "complexes": {
+   "CX86-2COMP": {
+    "omega": [
+     "0",
+     "e12",
+     "e13 + e24",
+     "e13 + e24 + e15"
+    ],
+    "purpose": "two NPU components with different planes (FSB-SFRAME countermodel candidate)"
+   },
+   "CX86-PROP": {
+    "omega": [
+     "0",
+     "e12",
+     "2 e12",
+     "2 e12 + e34"
+    ],
+    "purpose": "NPU at 0 and e12, non-NPU at 2 e12 (local does not propagate)"
+   },
+   "CX86-TRI": {
+    "omega": [
+     "0",
+     "e12",
+     "2 e12"
+    ],
+    "purpose": "NPU triangle"
+   },
+   "CX86-PROP-REF": {
+    "omega": [
+     "0",
+     "e12/2",
+     "e12",
+     "3 e12/2",
+     "2 e12",
+     "2 e12 + e34/2",
+     "2 e12 + e34"
+    ],
+    "purpose": "refinement of CX86-PROP"
+   },
+   "CX86-PLANE3": {
+    "omega": [
+     "0",
+     "e23",
+     "e24",
+     "e34"
+    ],
+    "purpose": "clique star, non-NPU"
+   },
+   "CX86-PENCIL": {
+    "omega": [
+     "0",
+     "e12",
+     "e13",
+     "e14",
+     "e15"
+    ],
+    "purpose": "pencil star through e1 (P4 type), non-NPU, r = 4"
+   }
+  },
+  "rule": "frozen before evaluation; no countermodel is added after results without a new preregistration"
+ },
+ "orders": "T5707 event-order invariance: all vertex orders of CX86-PROP (24) and CX86-TRI (6); refinement pairs (CX86-PROP, CX86-PROP-REF), (CX-LINE4, CX-LINE4-REF), (CX-C4, CX-C4-REF)"
+}

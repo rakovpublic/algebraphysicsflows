@@ -1,0 +1,326 @@
+{
+ "session": 86,
+ "checks": {
+  "I1.grammar_count_and_hash": {
+   "pass": true,
+   "detail": [
+    257078,
+    191429363974897,
+    [
+     257078,
+     191429363974897
+    ]
+   ]
+  },
+  "I2.residue_rules_and_coverage": {
+   "pass": true,
+   "detail": {
+    "n": 257078,
+    "R": 189,
+    "s6count_fails": 257078
+   }
+  },
+  "I3.closure_file_hash_and_s6count": {
+   "pass": true,
+   "detail": [
+    257078,
+    0,
+    257078
+   ]
+  },
+  "I4.deg_maxima": {
+   "pass": true,
+   "detail": {
+    "1": "6/5",
+    "2": "7/10",
+    "3": "8/15",
+    "4": "9/20",
+    "5": "6/25",
+    "6": "1/5",
+    "7": "24/245",
+    "8": "7/160",
+    "9": "2/135",
+    "10": "0"
+   }
+  },
+  "I5.normaliser_600": {
+   "pass": true,
+   "detail": [
+    600,
+    48,
+    [
+     20,
+     30
+    ]
+   ]
+  },
+  "I6.borel_weil_dims": {
+   "pass": true,
+   "detail": {
+    "weyl": [
+     1,
+     16,
+     126,
+     672,
+     2772,
+     9504,
+     28314
+    ],
+    "export": {
+     "0": 1,
+     "1": 16,
+     "2": 126,
+     "3": 672,
+     "4": 2772,
+     "5": 9504,
+     "6": 28314
+    }
+   }
+  },
+  "I7.pmt_exhaustive_bitset": {
+   "pass": true,
+   "detail": {
+    "entailing": 45864,
+    "minimal": 20,
+    "min_card": 6
+   }
+  },
+  "I7.atoms": {
+   "in_every_minimal_set": [
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "in_no_minimal_set": [
+    "A1",
+    "CLIFFOLD",
+    "ISO_CARRIER"
+   ],
+   "minimal_sets": [
+    [
+     "D_FOLD",
+     "EXT_SEDS3",
+     "H_UNIQUE",
+     "N_DIST",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR"
+    ],
+    [
+     "D_FOLD",
+     "H_UNIQUE",
+     "INT_FLUX_SELECT",
+     "INT_T2FLUX",
+     "N_DIST",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR"
+    ],
+    [
+     "D_FOLD",
+     "H_UNIQUE",
+     "INT_FLUX_SELECT",
+     "N_DIST",
+     "SCALAR_U1_FLUX",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR"
+    ],
+    [
+     "EXT_SEDS3",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "NPU"
+    ],
+    [
+     "INT_FLUX_SELECT",
+     "INT_T2FLUX",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "NPU"
+    ],
+    [
+     "INT_FLUX_SELECT",
+     "SCALAR_U1_FLUX",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "NPU"
+    ],
+    [
+     "EXT_SEDS3",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "FSB"
+    ],
+    [
+     "INT_FLUX_SELECT",
+     "INT_T2FLUX",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "FSB"
+    ],
+    [
+     "INT_FLUX_SELECT",
+     "SCALAR_U1_FLUX",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "FSB"
+    ],
+    [
+     "D_FOLD",
+     "H_UNIQUE",
+     "N_DIST",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "X_TENSOR_SECT",
+     "MULT_F_3"
+    ],
+    [
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "X_TENSOR_SECT",
+     "NPU",
+     "MULT_F_3"
+    ],
+    [
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "X_TENSOR_SECT",
+     "FSB",
+     "MULT_F_3"
+    ],
+    [
+     "EXT_SEDS3",
+     "N_DIST",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "P_KN_DEG"
+    ],
+    [
+     "INT_FLUX_SELECT",
+     "INT_T2FLUX",
+     "N_DIST",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "P_KN_DEG"
+    ],
+    [
+     "INT_FLUX_SELECT",
+     "N_DIST",
+     "SCALAR_U1_FLUX",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "P_KN_DEG"
+    ],
+    [
+     "N_DIST",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "X_TENSOR_SECT",
+     "MULT_F_3",
+     "P_KN_DEG"
+    ],
+    [
+     "EXT_SEDS3",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "MAX_INSTABILITY"
+    ],
+    [
+     "INT_FLUX_SELECT",
+     "INT_T2FLUX",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "MAX_INSTABILITY"
+    ],
+    [
+     "INT_FLUX_SELECT",
+     "SCALAR_U1_FLUX",
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "MAX_INSTABILITY"
+    ],
+    [
+     "SEL_B",
+     "X23a",
+     "X_GAUGE",
+     "X_TENSOR",
+     "X_TENSOR_SECT",
+     "MULT_F_3",
+     "MAX_INSTABILITY"
+    ]
+   ]
+  },
+  "I8.jacobi": {
+   "pass": true,
+   "detail": [
+    12,
+    0
+   ]
+  },
+  "I8.anomaly_from_spectrum": {
+   "pass": true,
+   "detail": [
+    "0",
+    "0"
+   ]
+  },
+  "I8.flow_hashes_frozen_at_S86_RESULTS": {
+   "pass": true,
+   "detail": ""
+  },
+  "I8.comparator_after_results_and_isolated": {
+   "pass": true,
+   "detail": ""
+  },
+  "I9.graph_v21": {
+   "pass": true,
+   "detail": [
+    1804,
+    4232,
+    false,
+    0
+   ]
+  }
+ },
+ "n_checks": 12,
+ "n_fail": 0,
+ "failed": [],
+ "seconds": 2.8
+}

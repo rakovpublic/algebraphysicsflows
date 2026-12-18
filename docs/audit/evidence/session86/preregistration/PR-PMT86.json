@@ -1,0 +1,102 @@
+{
+ "register": "PR-PMT86",
+ "task": "T5694",
+ "pool_U_PM86": [
+  "A1",
+  "CLIFFOLD",
+  "D_FOLD",
+  "EXT_SEDS3",
+  "H_UNIQUE",
+  "INT_FLUX_SELECT",
+  "INT_T2FLUX",
+  "ISO_CARRIER",
+  "N_DIST",
+  "SCALAR_U1_FLUX",
+  "SEL_B",
+  "X23a",
+  "X_GAUGE",
+  "X_TENSOR",
+  "X_TENSOR_SECT",
+  "NPU",
+  "FSB",
+  "MULT_F_3",
+  "P_KN_DEG",
+  "MAX_INSTABILITY"
+ ],
+ "pool_size": 20,
+ "pool_sha256": "4cea22052c4456ccf7db47c8f9a9abaf80d4517026beaf262d890c4540a20d92",
+ "source": "S85 R85 list (15 atoms, docs/audit/TASK5511_PLUS_TYPED_GRAPH.json ledger.r85_atoms) + the five explicit additional candidates of prompt section 3.8; source-ledger reconciliation: no further named S85 atom outside the pool is a structural residue (lambda_all minus R85 = [SEL] class members, MULT_F_3 (included), and atoms DERIVED_OVER[I85] or DERIVED_OVER[I85|ISO_CARRIER])",
+ "classification": {
+  "A1": "premise (configuration)",
+  "N_DIST": "premise (configuration)",
+  "X23a": "premise (configuration)",
+  "ISO_CARRIER": "premise (carrier)",
+  "SEL_B": "premise (field)",
+  "X_GAUGE": "premise (field)",
+  "X_TENSOR": "premise (field)",
+  "X_TENSOR_SECT": "premise (field)",
+  "CLIFFOLD": "principle (dictionary)",
+  "D_FOLD": "principle (dictionary)",
+  "H_UNIQUE": "principle (history)",
+  "EXT_SEDS3": "external principle",
+  "INT_FLUX_SELECT": "external choice",
+  "INT_T2FLUX": "external principle",
+  "SCALAR_U1_FLUX": "external principle",
+  "NPU": "predicate used as candidate premise: every vertex star of the P7 complex satisfies NPU",
+  "FSB": "principle (PR-SEL86.fsb, CONDITIONAL_ON_PRINCIPLE)",
+  "MULT_F_3": "premise (target instantiation, TARGET_SHAPED)",
+  "P_KN_DEG": "principle: select the star of maximal DEG_T (S84 definition)",
+  "MAX_INSTABILITY": "principle: every vertex star attains the global maximum of DEG_G (PR-SEL86 T3)"
+ },
+ "chain": {
+  "steps": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6.count",
+   "S6.completeW",
+   "S6.align",
+   "S7",
+   "S8",
+   "S9",
+   "S10",
+   "S11"
+  ],
+  "semantics": "P entails the structural chain iff status(P7.STRUCT86.GATE) <= 1 (DERIVED or CONDITIONAL) in typed graph v21 evaluated with enabled set E(P) = {X.<p> : p in P} + D_native + D_iso(P); D_native = {X10, X22, X23b} (DERIVED_OVER[I85], S85 ledger); D_iso(P) = {D0_EQ_M, F_ALIGN, SPINZ4} iff ISO_CARRIER in P (DERIVED_OVER[I85|ISO_CARRIER]); every other EXT atom (retired routes CURIE, DESCENT, SP_2, TAU_TRANSPORT, T_COLL, A3, X14 and all non-P7 atoms) is disabled. NPU, MAX_INSTABILITY and FSB enter only through v21 nodes whose theorem nodes are certified by registered Session 86 operations; an uncertified implication contributes nothing",
+  "gate_components": "S1..S11 with S6 split; gauge (S10), Yukawa (S8), doublet (S7) sectors are components of the gate"
+ },
+ "protocol": [
+  "exhaustive evaluation of all 2^20 subsets of U_PM86 by direct graph evaluation (resource budget 4 h); if exceeded: exact DNF from the v21 antichains plus direct evaluation of every minimal set, every leave-one-out, every subset of size <= 2 and of co-size <= 2, and a deterministic sample of 65536 subsets",
+  "all inclusion-minimal entailing sets; minimum cardinality reported separately",
+  "for every P* and p in P*: P* \\ {p} fails with the first failing chain step (leave-one-out independence; by monotonicity every proper subset fails)",
+  "consistency model: one native model realising all P* atoms simultaneously (configuration atoms on a frozen complex, carrier atom on C^0(K; S+), field atoms by their defining kinematic data)",
+  "minimality is relative to U_PM86 only"
+ ],
+ "flow_schema": {
+  "inputs": "I86 native operations + P* premise nodes (typed); no comparator rows, no target values",
+  "outputs": [
+   "gpp_structure_constants",
+   "hypercharge_generator_and_spectrum_on_W",
+   "chirality_assignment",
+   "sector_content_and_multiplicities",
+   "family_structure",
+   "yukawa_selection_pattern",
+   "doublet_triplet_sector",
+   "anomaly_sums"
+  ],
+  "hashing": "each output table SHA-256; output hashes committed (S86-RESULTS) before the comparator runs"
+ },
+ "comparator": {
+  "operation": "sm-comparator-86 (separate, read-only on the frozen output rows)",
+  "target_table": "textbook SM one-generation table (hypercharges of Q, u^c, d^c, L, e^c, nu^c with SU(3) x SU(2) labels), versioned and hashed inside the comparator only",
+  "rule": "may report mismatch; no write path into flow nodes"
+ },
+ "terminals": [
+  "SM_STRUCT_DERIVED_OVER[I86]",
+  "SM_STRUCT_CONDITIONAL[P*]",
+  "SM_STRUCT_OBSTRUCTED",
+  "SM_STRUCT_INCOMPLETE_WITH_EXACT_BLOCKER"
+ ]
+}

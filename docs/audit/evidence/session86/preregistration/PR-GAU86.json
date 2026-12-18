@@ -1,0 +1,26 @@
+{
+ "register": "PR-GAU86",
+ "task": "T5693",
+ "building": "spherical building of type D5 realised as the oriflamme complex of totally isotropic subspaces of (V + V*, q), q((w,xi),(w',xi')) = xi(w') + xi'(w); native labels L_x (family +); P_x = Stab(L_x); residue R_x = star of the vertex L_x (chambers containing L_x = complete flags of L_x)",
+ "relative_position": "for two family-+ maximal isotropics: dim(L_x cap L_y) in {5, 3, 1}; Weyl-distance class j = (5 - dim)/2 (double coset W_P \\ W / W_P); A1 edge <=> j = 1",
+ "projection": "combinatorial residue projection proj_{R_y}(R_x) = R_{N_xy subset L_y} (residue of the flag N_xy = L_x cap L_y in L_y); chamber-level 'unique closest chamber' statement cited (Abramenko-Brown projection lemma) => MODULO for that part",
+ "fibres": {
+  "FL-TAUT": "F_x = L_x (tautological U)",
+  "FL-DUAL": "F_x = (V + V*)/L_x = L_x^* via q (U*)",
+  "FL-L2": "F_x = Lambda^2 L_x",
+  "FL-SPLINE": "F_x = C p_x (spinor line)",
+  "FL-SPLUS": "F_x = S+ (constant carrier fibre)"
+ },
+ "lift_stages": [
+  "S1 existence: dim Hom_{h_xy}(F_x, F_y) > 0, h_xy = stab(L_x) cap stab(L_y) in so(10)",
+  "S2 invertible element in Hom_{h_xy}",
+  "S3 choice-independence: dim Hom_{h_xy} = 1 and a canonical normalisation without non-native choice",
+  "S4 inverse/composition on edges and triangles",
+  "S5 nontrivial loop holonomy",
+  "S6 comparison with g''"
+ ],
+ "so10_model": "so(10) spanned by X_ab = [c(a), c(b)] (Clifford products on the 32-dim model); the vector action defined by [X, c(v)] = c(X v); stabilisers exact",
+ "loops": "U85-CX and U86-CX cycles/triangles; combinatorial loop composite = composite of residue projections, reported separately from fibre holonomy",
+ "selb": "test whether the edge flag N_e subset L_x supplies a native N_e field and a doublet/triplet splitting (filtration vs splitting decided exactly)",
+ "tensor": "X_TENSOR algebraic carrier S+ (x) C^V (clifford-carrier-84) vs S_L factor (AD-49 BLOCKED)"
+}

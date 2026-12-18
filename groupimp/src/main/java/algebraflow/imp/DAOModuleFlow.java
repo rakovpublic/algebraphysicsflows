@@ -3281,4 +3281,135 @@ public final class DAOModuleFlow {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.export-session85");
     }
     // Session 85 typed flows END
+    // Session 86 typed flows BEGIN
+    public static IAlgebraFlow<RationalMatrix> npu86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.npu-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> npuMm86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.npu-mm-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> npuDeg86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.npu-deg-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> npuRoutes86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.npu-routes-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> fsb86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fsb-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> npuBuilding86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.npu-building-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> npuPropagation86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.npu-propagation-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> npuText86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.npu-text-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> selTerminal86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sel-terminal-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> ogNative86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.og-native-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> bwbNative86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.bwb-native-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> indexCensus86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.index-census-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> carrierTest86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.carrier-test-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> familyClosure86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.family-closure-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> famTerminal86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fam-terminal-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> building86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.building-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> titsProjection86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.tits-projection-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> fibreLift86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fibre-lift-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> holonomyBuilding86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.holonomy-building-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> curvature86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.curvature-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> gaugeTerminal86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gauge-terminal-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> selbBuilding86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.selb-building-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> tensorTerminal86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.tensor-terminal-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> thetaNormaliser86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.theta-normaliser-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> thetaDualCert86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.theta-dual-cert-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> thetaNilp86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.theta-nilp-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> thetaMixed86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.theta-mixed-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> orbitClosure86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.orbit-closure-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> streamTConsolidate86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.stream-t-consolidate-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> grammar86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.grammar-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> closure86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.closure-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> residueMatrix86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.residue-matrix-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> pmtEntail86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.pmt-entail-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> pmtMinimal86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.pmt-minimal-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> smFlow86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sm-flow-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> smComparator86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sm-comparator-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> sst86Certificate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.sst86-certificate-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> gateV21(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gate-v21");
+    }
+    public static IAlgebraFlow<RationalMatrix> struct86Matrix(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.struct86-matrix");
+    }
+    public static IAlgebraFlow<RationalMatrix> ledger86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.ledger-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> premiseClasses86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.premise-classes-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> formalExport86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.formal-export-86");
+    }
+    public static IAlgebraFlow<RationalMatrix> exportSession86(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.export-session86");
+    }
+    // Session 86 typed flows END
 }

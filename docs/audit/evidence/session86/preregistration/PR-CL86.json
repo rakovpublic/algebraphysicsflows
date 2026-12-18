@@ -1,0 +1,288 @@
+{
+ "register": "PR-CL86",
+ "task": "T5692",
+ "field": "Q(i) exact (Session82Rho QI)",
+ "evaluation_universe": "the 84 U83 T_nat stars in Session84Base.tnat() order (vacuum centre p = 1, labels y_i = s_i + Psi(u_i)); star data: planes M_i = M(u_i) in V = C^5, Pluecker labels u_i in Lambda^2 V, annihilators L_x, L_{y_i} in V + V* (10 coordinates: w then xi)",
+ "sorts": {
+  "V": "subspace of V (5)",
+  "D": "subspace of V* (5)",
+  "L2": "subspace of Lambda^2 V (10)",
+  "L3": "subspace of Lambda^3 V (10)",
+  "S2": "subspace of Sym^2 V (15)",
+  "S3": "subspace of Sym^3 V (35)",
+  "G": "subspace of gl(V) (25)",
+  "A": "subspace of V + V* (10)",
+  "T": "U (x) U' in V (x) V (25, terminal)",
+  "P": "U + U' in V + V (10, terminal)",
+  "Q": "quotient U / (U cap U') (terminal)",
+  "R": "virtual Spin(10)-module (index of an AD-62 bundle, terminal)"
+ },
+ "seeds": {
+  "SUMP": "V: sum of the neighbour planes M_i",
+  "CAPP": "V: intersection of the neighbour planes",
+  "TOP": "V: V itself",
+  "W": "L2: span{u_i}",
+  "GL": "G: gl(V) (the Levi of P_x)",
+  "LX": "A: L_x"
+ },
+ "constructors": [
+  [
+   "ann",
+   "V -> D",
+   "annihilator U^0 (incidence / dual)"
+  ],
+  [
+   "annD",
+   "D -> V",
+   "annihilator of a subspace of V*"
+  ],
+  [
+   "w2",
+   "V -> L2",
+   "Lambda^2 U"
+  ],
+  [
+   "w3",
+   "V -> L3",
+   "Lambda^3 U"
+  ],
+  [
+   "s2",
+   "V -> S2",
+   "Sym^2 U"
+  ],
+  [
+   "s3",
+   "V -> S3",
+   "Sym^3 U"
+  ],
+  [
+   "supp",
+   "L2 -> V",
+   "smallest U with W in Lambda^2 U (incidence)"
+  ],
+  [
+   "core",
+   "L2 -> V",
+   "{v : v ^ w = 0 for all w in W} (kernel)"
+  ],
+  [
+   "stabV",
+   "V -> G",
+   "stabiliser {X : X U in U}"
+  ],
+  [
+   "stabL",
+   "L2 -> G",
+   "stabiliser {X : rho(X) W in W}"
+  ],
+  [
+   "cent",
+   "G -> G",
+   "centraliser in gl(V) (= commutant of the generated associative algebra; the commutant constructor is this one, rule NF3)"
+  ],
+  [
+   "norm",
+   "G -> G",
+   "normaliser in gl(V)"
+  ],
+  [
+   "der",
+   "G -> G",
+   "[g, g]"
+  ],
+  [
+   "fix",
+   "G -> V",
+   "invariants V^g (Hom_g(C, V))"
+  ],
+  [
+   "img",
+   "G -> V",
+   "g . V (image)"
+  ],
+  [
+   "inv2",
+   "G -> L2",
+   "invariants (Lambda^2 V)^g"
+  ],
+  [
+   "titsS",
+   "A -> A",
+   "Tits projection aggregate: sum_i (U cap L_{y_i}) (projection of the neighbour residues to the residue of U, summed)"
+  ],
+  [
+   "titsC",
+   "A -> A",
+   "intersection_i (U cap L_{y_i})"
+  ],
+  [
+   "avec",
+   "A -> V",
+   "U cap (V + 0) (restriction)"
+  ],
+  [
+   "aproj",
+   "A -> V",
+   "projection of U to V (image)"
+  ],
+  [
+   "adual",
+   "A -> D",
+   "U cap (0 + V*)"
+  ],
+  [
+   "sum",
+   "X x X -> X for X in {V, D, L2, G, A}",
+   "span (commutative)"
+  ],
+  [
+   "cap",
+   "X x X -> X for X in {V, D, L2, G, A}",
+   "intersection (commutative; restriction to a native subgroup = cap on G, rule NF3)"
+  ],
+  [
+   "tensor",
+   "V x V -> T",
+   "tensor product (ordered)"
+  ],
+  [
+   "dsum",
+   "V x V -> P",
+   "direct sum (ordered)"
+  ],
+  [
+   "quot",
+   "V x V -> Q",
+   "quotient by the specified native subspace U cap U' (ordered, U != U' syntactically)"
+  ],
+  [
+   "idx",
+   "() -> R, parameter b in 0..188 (PR-FAM86 list)",
+   "representation-valued Euler characteristic of the AD-62 bundle b (BWB, MODULO[BWB])"
+  ]
+ ],
+ "excluded": [
+  "moment map (needs a positive Hermitian form: conditional extension I86|H only)",
+  "arbitrary subspaces, weights, twists, bases, frames, charts",
+  "U_ab, U_hat_ab, F_k, J_k, update laws, event histories",
+  "fold dictionaries (firewall)"
+ ],
+ "depth": "depth(seed) = 0; depth(c(t1..tn)) = 1 + max depth(ti); depth(idx[b]) = 1; enumerate every well-typed term of depth <= 3",
+ "normal_forms": {
+  "NF1": "commutative constructors sum, cap: arguments ordered by canonical id (string order)",
+  "NF2": "idempotence: sum(t,t) and cap(t,t) are not formed",
+  "NF3": "aliases: commutant = cent, restriction to a native subgroup = cap on G (no separate constructors)",
+  "NF4": "double annihilator: ann(annD(t)) and annD(ann(t)) are not formed (equal to t)",
+  "NF5": "quot(t, t) is not formed (zero quotient)",
+  "rule": "only these syntactic rules; no semantic merging"
+ },
+ "ordering": "by depth, then generation order: unary constructors in the listed order over the previous terms in order, then commutative binary per sort (V, D, L2, G, A) over sorted pairs, then ordered binary (tensor, dsum, quot) over ordered pairs; idx terms after depth-1 generation",
+ "canonical_id": "prefix string c(arg1,arg2,...) of the constructor names and seed ids; term hash = SHA-256 of the newline-joined id list",
+ "budget": {
+  "max_terms": 1000000,
+  "max_cells": 25000000,
+  "max_wall_seconds": 7200,
+  "heap": "3 GB",
+  "stop": "if exceeded: CLOSURE_INCOMPLETE_WITH_EXACT_BLOCKER with the last enumerated id as cursor; never truncate and call complete"
+ },
+ "residues": [
+  [
+   "NPU",
+   "predicate",
+   "FAILS[CM-NPU] for every term: CM-NPU = first U83 T_nat model (registry order) with NPU false; all G86 constructors are total, so every term is defined at CM-NPU, which satisfies all native axioms and violates NPU"
+  ],
+  [
+   "A1",
+   "predicate",
+   "FAILS[CM-A1]: first U83 model with N_DIST true and A1 false"
+  ],
+  [
+   "N_DIST",
+   "predicate",
+   "FAILS[CM-NDIST]: first U83 model with A1 true and N_DIST false"
+  ],
+  [
+   "X23a",
+   "predicate",
+   "FAILS[CM-A1] (X23a = A1 clause on U83)"
+  ],
+  [
+   "ISO_CARRIER",
+   "predicate",
+   "FAILS[CM-ISO]: the native non-isotypic carrier S+ + S- (iso-carrier-85)"
+  ],
+  [
+   "S6.count",
+   "dimension census",
+   "FAILS[(star, dim)] at the first evaluation star with dim t != 3; if dim t = 3 on all 84 stars: NOT_APPLICABLE[type: not a multiplicity space of the fermion carrier (rule 21)]; R-sort: FAILS[IDX-VALUE] (multiplicity of S+ / S- in the index is the computed exact value)"
+  ],
+  [
+   "S6.completeW",
+   "carrier module",
+   "R-sort: FAILS[CM-ISO]; other sorts NOT_APPLICABLE[type: not a Spin(10)-carrier module]"
+  ],
+  [
+   "S6.align",
+   "carrier module",
+   "R-sort: FAILS[CM-ISO]; other sorts NOT_APPLICABLE[type: not a multiplicity space]"
+  ],
+  [
+   "X_GAUGE",
+   "object",
+   "NOT_APPLICABLE[type: edge-indexed G''-valued link field (PR-S10A-1); G86 has no edge-map sort]"
+  ],
+  [
+   "SEL_B",
+   "object",
+   "NOT_APPLICABLE[type: bosonic Lorentz-scalar W-valued field (PR-SELB-1); no spacetime sort]"
+  ],
+  [
+   "X_TENSOR",
+   "object",
+   "NOT_APPLICABLE[type: fermion field in S_L (x) W; no Lorentz-spinor sort (AD-49)]"
+  ],
+  [
+   "X_TENSOR_SECT",
+   "object",
+   "NOT_APPLICABLE[type: sector-wise S_L (x) W_l (x) F_l; no Lorentz-spinor sort]"
+  ],
+  [
+   "CLIFFOLD",
+   "object",
+   "NOT_APPLICABLE[type: fold-plane dictionary (D_FOLD content); firewalled]"
+  ],
+  [
+   "D_FOLD",
+   "object",
+   "NOT_APPLICABLE[type: map from fold addresses to A0 vectors; firewalled]"
+  ],
+  [
+   "H_UNIQUE",
+   "object",
+   "NOT_APPLICABLE[type: cascade-history uniqueness clause; no history sort]"
+  ],
+  [
+   "EXT_SEDS3",
+   "object",
+   "NOT_APPLICABLE[type: external sedenion construction]"
+  ],
+  [
+   "INT_FLUX_SELECT",
+   "object",
+   "NOT_APPLICABLE[type: flux / degree choice]"
+  ],
+  [
+   "INT_T2FLUX",
+   "object",
+   "NOT_APPLICABLE[type: internal T^2 with flux]"
+  ],
+  [
+   "SCALAR_U1_FLUX",
+   "object",
+   "NOT_APPLICABLE[type: scalar u(1) flux]"
+  ]
+ ],
+ "diagnostic": "separation (not derivation): for every term of depth <= 2, whether dim t takes one value on all NPU stars and other values on all non-NPU stars (NPU definable by t); reported separately from the matrix",
+ "independent_check": "Python re-enumerates the grammar syntactically (same count, same id hash), re-derives every cell code from the rules and the exported per-term certificates, and recomputes a deterministic sample of dimensions with its own rational linear algebra"
+}

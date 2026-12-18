@@ -1,0 +1,27 @@
+{
+ "lean": "Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)",
+ "binary": "/home/kernel/.elan/toolchains/leanprover--lean4---v4.15.0/bin/lean",
+ "install": "cos-install manual apps/ccdr-research-toolchain/setup/lean.sh --app ccdr-research-toolchain",
+ "files": {
+  "DEG86.lean": {
+   "exit": 0,
+   "seconds": 0.39,
+   "status": "FINITE_CERTIFICATE_CHECKED",
+   "stderr": ""
+  },
+  "Jacobi86.lean": {
+   "exit": 0,
+   "seconds": 3.0,
+   "status": "FINITE_CERTIFICATE_CHECKED",
+   "stderr": ""
+  },
+  "PMT86.lean": {
+   "exit": 0,
+   "seconds": 0.19,
+   "status": "FINITE_CERTIFICATE_CHECKED",
+   "stderr": ""
+  }
+ },
+ "proven_formally_checked_claims": 0,
+ "note": "native_decide trusts the compiled evaluator; finite statements only"
+}

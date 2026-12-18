@@ -1,0 +1,66 @@
+{
+  "session": 86,
+  "date": "2026-12-18",
+  "status": "ANSWERED_LOCKED",
+  "source": "docs/prompts/SESSION86_PROMPT_T5681-T5850.md section 2 (author-supplied answers, locked)",
+  "carried": "AD-1..AD-57 carried; AD-41 strict; AD-47 NOT YET; AD-51 NOT YET; AD-52..AD-57 as locked in Session 85; S3 frozen (AD-38); HC unchanged (AD-54). The S85-internal AD-58..61 labels are void.",
+  "decisions": [
+    {
+      "id": "AD-58",
+      "locked_answer_verbatim": "YES — S-FRAME verbatim is primary; S-EIG-M is the comparison reading; neither is adopted.",
+      "binding_consequences_verbatim": "Report `n_geom` per reading only. Preserve the remaining S85 readings in the historical comparison table. Do not collapse readings into one preferred result.",
+      "locked": true,
+      "answer": "YES",
+      "adopts_premise": false
+    },
+    {
+      "id": "AD-59",
+      "locked_answer_verbatim": "YES — NONE.",
+      "binding_consequences_verbatim": "No event-grouping rule is adopted. Consecutive one-step folds remain separate steps; do not reclassify them as a single rank-n event.",
+      "locked": true,
+      "answer": "YES",
+      "adopts_premise": false
+    },
+    {
+      "id": "AD-60",
+      "locked_answer_verbatim": "YES — FSB is studied only as `CONDITIONAL_ON_PRINCIPLE[FSB]`.",
+      "binding_consequences_verbatim": "Determine exactly what FSB implies for NPU. FSB is never native and is not adopted.",
+      "locked": true,
+      "answer": "YES",
+      "adopts_premise": false
+    },
+    {
+      "id": "AD-61",
+      "locked_answer_verbatim": "YES — building transport is native only if it uses vertex parabolics and A1 incidence without chart, frame, basis or other non-native choices.",
+      "binding_consequences_verbatim": "A canonical building projection may be native as combinatorial data. A field-fibre transport needs the additional proofs required by Rule 32. Any choice-dependent lift is a reading.",
+      "locked": true,
+      "answer": "YES",
+      "adopts_premise": false
+    },
+    {
+      "id": "AD-62",
+      "locked_answer_verbatim": "YES — OG⁺ and the explicitly listed label-built bundles are native.",
+      "binding_consequences_verbatim": "Native: OG⁺ base, tautological rank-five bundle, its exterior powers, spinor line, and bundles induced from a native label stabiliser, within frozen weight bound. Other twists/weights remain external.",
+      "locked": true,
+      "answer": "YES",
+      "adopts_premise": false
+    },
+    {
+      "id": "AD-63",
+      "locked_answer_verbatim": "YES — `SM_STRUCT_CONDITIONAL[P*]` is an acceptable decisive terminal result if P* is certified minimal, consistent and its flow is reproducible.",
+      "binding_consequences_verbatim": "Do not force native closure. A clean conditional theorem with exact premises and closure certificate is decisive.",
+      "locked": true,
+      "answer": "YES",
+      "adopts_premise": false
+    },
+    {
+      "id": "AD-64",
+      "locked_answer_verbatim": "NOT YET.",
+      "binding_consequences_verbatim": "No adoption. S3 frozen. D_FOLD, H_UNIQUE, P_KN_DEG and ISO_CARRIER remain unadopted. Produce the adoption packet only. P* is stated and tested, not adopted.",
+      "locked": true,
+      "answer": "NOT YET",
+      "adopts_premise": false
+    }
+  ],
+  "note": "No AD decision adopts a physical compactification mechanism, a family premise, a gauge premise, NPU, FSB, P_KN_DEG, D_FOLD, H_UNIQUE or ISO_CARRIER. Next AD number: AD-65."
+}

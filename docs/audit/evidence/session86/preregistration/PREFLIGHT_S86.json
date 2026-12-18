@@ -1,0 +1,50 @@
+{
+ "task": "T5681-T5683",
+ "public_head": "d67075847ea7595c9de5e8b141b8a7b8e8a36276",
+ "public_parent": "9e1fbcfb0384391e11f9baaf5357ffc3367489f3",
+ "public_tree": "5b762aeb7554421e9b67b3a0b1584dd47ee8f165",
+ "public_time": "2026-12-18T13:13:06+02:00",
+ "s85_tip": "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e",
+ "s85_tree": "1c365696bbcdc3a591f4c5ce286700cb1842167b",
+ "bundle": {
+  "path": "co-scientist-outputs/Session 85 Maven Java toolchain check/session85.bundle",
+  "sha256": "970fa990 (see PREFLIGHT log)",
+  "verify": "git bundle verify: okay",
+  "refs": {
+   "session80": "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36",
+   "session81": "05d0594eb74de3a6ddef76128c50015d07ef6973",
+   "session82": "57d5a306d0451f3106f211727ca59bef7a841cef",
+   "session83": "b7a4d694e2704f23bf23e19aeead707e464742a0",
+   "session84": "1bb59ababb7896f9e135d3e23f7847e622d4259c",
+   "session85": "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e",
+   "S85-PREREG": "f30257f2da19028394084177838f75d4ce596622",
+   "S85-RESULTS": "31a4cfe36e28c6029819f8eaa86e01cff75d36a0",
+   "S85-VERIFY": "faac2c09c1d6ac85c8ff04e07823a4ad9fd21672",
+   "S85-FINAL": "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e"
+  }
+ },
+ "tenth_squash_diff": {
+  "paths_differing": 90,
+  "mode_only": 86,
+  "raw": [
+   ":100644 100755 cdd8d41e cdd8d41e M\ttools/session82/upload_manifest.py",
+   ":100644 100755 f92ecc6b f92ecc6b M\ttools/session82/verify_session82.py",
+   ":100644 100755 c04dc741 c04dc741 M\ttools/session82/write_session82.py",
+   ":100644 100755 b502b940 b502b940 M\ttools/session83/reproduce83.sh",
+   ":100644 100755 c83bf117 c83bf117 M\ttools/session84/reproduce84.sh",
+   ":100644 100755 e852ad0d e852ad0d M\ttools/session85/reproduce85.sh"
+  ],
+  "prompt_claim": "90 paths, 87 mode-only",
+  "recomputed_note": "recomputed from the actual objects"
+ },
+ "ops_before": 4415,
+ "graph_v20": [
+  1718,
+  3976,
+  98,
+  0
+ ],
+ "task_pointer": "T5681",
+ "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+ "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)"
+}

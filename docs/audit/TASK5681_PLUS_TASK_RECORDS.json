@@ -1,0 +1,1400 @@
+{
+ "session": 86,
+ "vocabulary": "prompt section 0.5",
+ "records": [
+  {
+   "task": 5681,
+   "title": "Branch and input snapshot",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PREFLIGHT_S86.json: public ccdr-derivation-audit d6707584 (parent 9e1fbcfb, tree 5b762aeb), S85 tip 2989e8b7 (tree 1c365696); JDK 17.0.21.1, Maven 3.9.11; 4415 operations; graph v20 1718/3976/98 EXT/0 violations; pointer T5681."
+  },
+  {
+   "task": 5682,
+   "title": "Session 85 bundle and object verification",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "session85.bundle: git bundle verify okay; refs session80..85 and S85-PREREG/RESULTS/VERIFY/FINAL resolved (PREFLIGHT_S86.json bundle.refs); every parent link present."
+  },
+  {
+   "task": 5683,
+   "title": "Merge/restoration and repository hygiene",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S86-PREREG 3e1360dc is a two-parent merge (2989e8b7, d6707584) keeping the S85 tree; tenth-squash diff recomputed from the objects: 90 paths, 86 mode-only (prompt said 87: corrected in PREFLIGHT_S86.json). No pax_global_header tracked."
+  },
+  {
+   "task": 5684,
+   "title": "Session 85 source audit",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S85 report, handoff, SST-85 note, errata, JSON exports, Session85 Java classes and tools hashed in PR-I86.json (sha256)."
+  },
+  {
+   "task": 5685,
+   "title": "Baseline reproduction and determinism",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S85 baseline reproduced: ops 4415 before S86 (registry), v20 1718/3976/98/0 = gate-v21 regression column; S85 focused + S70-S85 critical tests re-run on the S86 tree: 127 tests, 0 failures, 0 errors (Session70-86 CriticalDerivationTest x17 + ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest; 10:28 min; S85 baseline 119/0 reproduced + 8 S86)."
+  },
+  {
+   "task": 5686,
+   "title": "Erratum F1: NPU/moment map/A3",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Erratum F1 (ERRATA_S85_IN_S86.md): NPU is the equal-plane predicate; the S85 moment-map equality row is the H-conditional statement (npu-mm-86 rows 5705/15705/25705); A3 is a label, not a selector."
+  },
+  {
+   "task": 5687,
+   "title": "Erratum F2: Stream T frame",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Erratum F2: S85 TT-2 code 1 for S-FRAME is frame-dependent (stream-t-consolidate-86 row 15786: rotated frame (3/5, 4/5) changes the S-FRAME direction) and is relabelled TT_CONDITIONAL[frame]; S85 rows preserved."
+  },
+  {
+   "task": 5688,
+   "title": "Erratum F3/F10: X_GAUGE scope and ISO_CARRIER labels",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Errata F3/F10: X_GAUGE no-go scoped to U85-CX x TR85 only; ISO_CARRIER labels restated as DERIVED_OVER[I85|ISO_CARRIER] (conditional), not native."
+  },
+  {
+   "task": 5689,
+   "title": "Errata F4/F5/F8",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Errata F4/F5/F8: k = 5 little Weyl group order and reflection count restated from theta-normaliser-86 (600 / 48); k = 4 rejection re-done by an exact dual certificate (T5772); S85 three-column counts recomputed (ledger-86)."
+  },
+  {
+   "task": 5690,
+   "title": "AD-58..AD-64 decision file",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "docs/audit/AUTHOR_DECISIONS_S86.json: AD-58..AD-63 YES with the locked readings, AD-64 NOT YET; stored verbatim; committed in S86-PREREG."
+  },
+  {
+   "task": 5691,
+   "title": "Freeze PR-I86",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-I86.json frozen in S86-PREREG 3e1360dc before any result: native objects, external objects (U_ab excluded, rule 30) and hashes."
+  },
+  {
+   "task": 5692,
+   "title": "Freeze PR-CL86",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-CL86.json frozen in S86-PREREG: 21 unary constructors, commutative sum/cap on 5 sorts, ordered tensor/dsum/quot on V, 6 seeds, 189 bundle parameters, depth 3, NF1-NF5, residue rules."
+  },
+  {
+   "task": 5693,
+   "title": "Freeze PR-SEL86, PR-FAM86, PR-GAU86 and PR-DS86",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-SEL86 (NPU, DEG, FSB readings, route status rule), PR-FAM86 (189 AD-62 bundles), PR-GAU86 (stages S1-S6, fibres FL86), PR-DS86 frozen in S86-PREREG."
+  },
+  {
+   "task": 5694,
+   "title": "Freeze PR-PMT86 and PR-GATE-21",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-PMT86 (20-atom pool U_PM86, chain semantics) and PR-GATE-21 frozen in S86-PREREG before Blocks B-G."
+  },
+  {
+   "task": 5695,
+   "title": "S86 preregistration commit",
+   "block": "A",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S86-PREREG 3e1360dc: prompt, AD file, all PR files, 170-task ledger (58 stars), DAG 358 edges acyclic; no implementation code; ancestor of S86-RESULTS a75dbfb5 (verifier check A2)."
+  },
+  {
+   "task": 5696,
+   "title": "NPU all-r equivalence theorem",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "npu-86: symbolic certificate rows 25696 steps 1-4 verified exactly (L_vac = 0 + V*; L_vac cap L_y = 0 + M(u)^0; M(u) = M(u') iff u ~ u'; r = 0, 1 boundary), giving NPU <=> dim span{u_i} = 1 <=> A3 <=> LINE for every r; census row 15696: 84/84 stars agree with A3 and LINE, 13 NPU. Lean: DEG86.lean (DEG part) Lean 4.15.0: 3/3 files FINITE_CERTIFICATE_CHECKED (native_decide), 0 PROVEN_FORMALLY_CHECKED."
+  },
+  {
+   "task": 5697,
+   "title": "Reduction of prior selection routes to NPU",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "npu-routes-86 rows 5697: routes 0-6 agree with NPU on 84/84 stars (status 0, symbolic equivalence); route 7 (DEG_T = 6/5) one direction only (status 1; representative-dependent, countermodel npu-deg-86 row 35698); route 8 (clique) not equivalent (68/84, 16 clique-not-NPU)."
+  },
+  {
+   "task": 5698,
+   "title": "NPU over native closure",
+   "block": "B",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "residue-matrix-86 row 5798 residue NPU: 257078 FAILS, 0 DERIVES over the complete I86^{<=3} (closure-86 row 5797 complete); DEG_G theorem (npu-deg-86 rows 5698/15698: max |chi_I|^2/k^2 = 6/5 only at k = 1, exact over all 1023 subsets; Python I4; Lean DEG86.lean)."
+  },
+  {
+   "task": 5699,
+   "title": "Fold-to-star bridge (FSB)",
+   "block": "B",
+   "star": true,
+   "verdict": "CONDITIONAL",
+   "evidence": "CONDITIONAL_ON_PRINCIPLE[FSB] (fsb-86 row 15699): FSB-FREE => NPU and FSB-SFRAME => NPU on all 16 complexes of U85-CX + U86-CX; NPU => FSB-FREE holds; NPU-everywhere with FSB-SFRAME failing: 1 countermodel (complex 10). FSB not adopted (AD-60)."
+  },
+  {
+   "task": 5700,
+   "title": "Building form of NPU",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "npu-building-86 rows 5700: on all 16 complexes NPU at a vertex <=> all neighbours lie in the residue of one isotropic 3-space (agreement column = #vertices on every complex); scope U86-BLD."
+  },
+  {
+   "task": 5701,
+   "title": "NPU propagation on complexes",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "npu-propagation-86 rows 5701 + lemma row 15701 = 1: on every complex, NPU everywhere implies one edge plane per component; local NPU without global NPU occurs (rows with flag 1). Scope U85-CX + U86-CX."
+  },
+  {
+   "task": 5702,
+   "title": "Predating-text form of NPU",
+   "block": "B",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[CCDR_v7_10, Synthesis_v3_9]",
+   "evidence": "npu-text-86 rows 15702/25702: 865 + 852 paragraphs searched, 0 NPU-equivalent statements in the predating texts (flag 0)."
+  },
+  {
+   "task": 5703,
+   "title": "[SEL] terminal",
+   "block": "B",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "sel-terminal-86 row 5703: code 2 NO_GO_SCOPED[I86^{<=3}] (0 closure terms derive NPU; A3 <=> NPU, DEG_G and FSB => NPU certified; FSB adopted 0; predating text 0). The FSB route is recorded as CONDITIONAL_ON_PRINCIPLE[FSB], never the terminal."
+  },
+  {
+   "task": 5704,
+   "title": "U86-CX extension",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "fsb-86 rows 5704: U86-CX = 16 complexes registered with vertex / edge / triangle / component / NPU-vertex counts and sha48 per complex."
+  },
+  {
+   "task": 5705,
+   "title": "NPU and moment-map strata",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "npu-mm-86: identities rows 5705 verified for both frozen Hermitian forms; strata rows 15705 (NPU class: 13 stars, one value 6/5; non-NPU: 71 stars); H-independence row 25705 = 1. The moment-map statement is H-conditional (F1)."
+  },
+  {
+   "task": 5706,
+   "title": "NPU and Stream T fold address",
+   "block": "B",
+   "star": false,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "fsb-86 row 5706: 0 of the 12 G86 sorts / constructors take a Stream T fold-address input; the fold address is not reachable from I86^{<=3}."
+  },
+  {
+   "task": 5707,
+   "title": "NPU under refinement and event ordering",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "npu-propagation-86 rows 5707 (24 and 6 vertex orders: one final NPU vector each) and 25707 (3 refinements: NPU-everywhere status preserved)."
+  },
+  {
+   "task": 5708,
+   "title": "NPU and derived incidence",
+   "block": "B",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "No S86 operation for derived incidence (no registered derived-incidence-86); S85 derived-descent-85 remains the only evidence. Not attempted: open."
+  },
+  {
+   "task": 5709,
+   "title": "NPU and deformation complex",
+   "block": "B",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "No S86 deformation-complex operation; open."
+  },
+  {
+   "task": 5710,
+   "title": "Minimal non-NPU countermodel catalogue",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "fsb-86 row 5710: 71 non-NPU T_nat stars, minimal r = 2; 413 two-substars with meeting planes (dim cap 1) and 275 with skew planes."
+  },
+  {
+   "task": 5711,
+   "title": "Text-ready NPU and FSB statements",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Text-ready NPU and FSB statements in docs/audit/SELECTION_NPU_S86.md (generated from PR-SEL86 and the certified rows); labelled definitions, not adopted premises."
+  },
+  {
+   "task": 5712,
+   "title": "Register Block B operations",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "9 Block B operations registered (ops86.tsv; CCDRFinitePathSession86Operations; coverage manifest test)."
+  },
+  {
+   "task": 5713,
+   "title": "Independent Python cross-check of Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "check_independent86 I4 (DEG maxima re-enumerated in Python) and I7 (gate re-evaluation): 12/12 PASS (2.8 s)."
+  },
+  {
+   "task": 5714,
+   "title": "Typed-graph update for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Typed graph v21: SEL86 nodes (sel_native86 NO_GO_SCOPED, FSB/NPU/MAX_INSTABILITY as EXT, TARGET_SHAPED)."
+  },
+  {
+   "task": 5715,
+   "title": "Falsification watch for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Falsification watch: no selector use of A3/NPU in a builder (verifier R7 source audit), no FSB adoption, no symbolic claim from census rows."
+  },
+  {
+   "task": 5716,
+   "title": "Narrative/evidence check for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Rule 24: verifier narrative checks on the Block B rows (28/28 PASS)."
+  },
+  {
+   "task": 5717,
+   "title": "Statistics and comparator-isolation audit for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Comparator isolation: no Block B operation reads Session86Comparator (verifier source audit); all counts reported (rows 5697, 5710)."
+  },
+  {
+   "task": 5718,
+   "title": "Literature provenance for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Literature: Kempf-Ness (1979), Kirwan (1984), Mumford-Fogarty-Kirwan GIT, Ness (1984); used as context only, no theorem step relies on them (DEG proved by enumeration)."
+  },
+  {
+   "task": 5719,
+   "title": "Decision packet for [SEL]",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "[SEL] decision packet in SELECTION_NPU_S86.md: NPU proved equivalent to A3; not native over I86^{<=3}; FSB conditional only; adoption NOT YET (AD-64)."
+  },
+  {
+   "task": 5720,
+   "title": "Block B summary",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B summary: [SEL] = NO_GO_SCOPED[I86^{<=3}] with NPU theorem, DEG theorem, FSB conditional, building form and propagation certified on U86-BLD."
+  },
+  {
+   "task": 5721,
+   "title": "OG⁺ nativeness and bundle list",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "og-native-86 rows 5721/15721: 189 AD-62 tuples (Levi weights {-1,0,1}^5 x spinor twists -4..4 per PR-FAM86), 147 distinct D5 weights, 21 Levi weights."
+  },
+  {
+   "task": 5722,
+   "title": "Native Weyl/BWB computation",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]",
+   "evidence": "bwb-native-86 rows 5722/15722: 147 weights, 71 non-singular, Weyl dimensions exact; Python I6 re-derives the line-bundle dims 1, 16, 126, 672, 2772, ..."
+  },
+  {
+   "task": 5723,
+   "title": "Index census with both chiral kernels",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Atiyah-Bott; Kaehler Dirac = Dolbeault]",
+   "evidence": "bwb-native-86 row 15722: both kernels (bundle chi and twisted Dirac with K^(1/2) = O(-4)); 34 non-zero Dirac indices, sum 924; AB localisation agrees 147/147 for bundles and twists."
+  },
+  {
+   "task": 5724,
+   "title": "Rule-21 carrier tests",
+   "block": "C",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[AD-62 bundles x PR-NUM-6]",
+   "evidence": "carrier-test-86 rows 5724/15724: 0 candidate objects of value 3 across the five sources; 0 pass rule 21."
+  },
+  {
+   "task": 5725,
+   "title": "Family object over native closure",
+   "block": "C",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "family-closure-86 row 5725: S6.count FAILS on all 257078 closure terms (21594552 cells), 0 terms of constant dimension 3."
+  },
+  {
+   "task": 5726,
+   "title": "ISO_CARRIER over native closure",
+   "block": "C",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "residue-matrix-86 row 5798 residue ISO_CARRIER: 257078 FAILS, 0 DERIVES; ISO_CARRIER remains conditional (DERIVED_OVER[I86|ISO_CARRIER] for D0_EQ_M, F_ALIGN, SPINZ4)."
+  },
+  {
+   "task": 5727,
+   "title": "Commutants with building transport",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "family-closure-86 row 5727: dim End_h(S+) = 1 on all 16 tested building edges (mod-p upper bound + identity lower bound); End_so10(S+) = 1 (Schur). No family symmetry from building transport."
+  },
+  {
+   "task": 5728,
+   "title": "[FAM] terminal",
+   "block": "C",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "fam-terminal-86 row 5735: code 2 NO_GO_SCOPED (0 value-3 candidates, 0 pass rule 21, closure complete, AB agreement complete). Scope I86^{<=3} x AD-62 bundle list."
+  },
+  {
+   "task": 5729,
+   "title": "Dirac/twisted Dirac on OG⁺",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott; Kaehler Dirac = Dolbeault]",
+   "evidence": "bwb-native-86 rows 5722 Dirac-twist columns: kernels of D+ / D- per weight; no kernel of dimension 3 (row 15722)."
+  },
+  {
+   "task": 5730,
+   "title": "Label-built partial flag varieties",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "index-census-86 rows 5730: OG+ dim 10 with |W/W_P| = 16; edge flag {N in L} dim 16 with |W/W_P| = 160."
+  },
+  {
+   "task": 5731,
+   "title": "Fixed-point cross-check",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Atiyah-Bott]",
+   "evidence": "bwb-native-86 row 15722: AB fixed-point sum equals signed Weyl character at the torus point s = (2,3,5,7,11) for 147/147 bundles and 147/147 twists."
+  },
+  {
+   "task": 5732,
+   "title": "Net-chirality accounting",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]",
+   "evidence": "bwb-native-86 row 15722: net chiral indices: 34 non-zero, sum 924; none equals 3 (carrier-test-86)."
+  },
+  {
+   "task": 5733,
+   "title": "Spin(10)-equivariant K-classes",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Pittie-Steinberg]",
+   "evidence": "index-census-86 rows 5730: rank of K_G(G/P) over R(G) = |W/W_P| (16 for OG+, 160 for the edge flag); no Spin(10)-equivariant class singles out a rank-3 object."
+  },
+  {
+   "task": 5734,
+   "title": "PR-NUM-6 census",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "index-census-86 rows 5734: PR-NUM-6 values in frozen order (147, 71, 0, 0, 257078, 19, -1 (not applicable) x3, 6)."
+  },
+  {
+   "task": 5735,
+   "title": "S6.count terminal",
+   "block": "C",
+   "star": false,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "residue-matrix-86 residue S6.count: 257078 FAILS (cell code F:s<star>d<dim>), 0 DERIVES."
+  },
+  {
+   "task": 5736,
+   "title": "S6.completeW terminal",
+   "block": "C",
+   "star": false,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "residue-matrix-86 residue S6.completeW: 189 type-applicable cells (index sort), all FAILS; 256889 NOT_APPLICABLE (type)."
+  },
+  {
+   "task": 5737,
+   "title": "S6.align terminal",
+   "block": "C",
+   "star": false,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "residue-matrix-86 residue S6.align: 189 type-applicable cells, all FAILS; 256889 NOT_APPLICABLE."
+  },
+  {
+   "task": 5738,
+   "title": "Register Block C operations",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "6 Block C operations registered (og-native-86, bwb-native-86, index-census-86, carrier-test-86, family-closure-86, fam-terminal-86)."
+  },
+  {
+   "task": 5739,
+   "title": "Independent Python cross-check of Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "check_independent86 I3 (closure file + S6.count cells) and I6 (D5 Weyl dimensions): 12/12 PASS (2.8 s)."
+  },
+  {
+   "task": 5740,
+   "title": "Typed-graph update for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Typed graph v21: FAM86 nodes (fam_native86 NO_GO_SCOPED; MULT_F_3 TARGET_SHAPED EXT)."
+  },
+  {
+   "task": 5741,
+   "title": "Falsification watch for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Falsification watch: no family number, no 3 and no sector list in Block C builders (verifier R7)."
+  },
+  {
+   "task": 5742,
+   "title": "Narrative/evidence check for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Rule 24 on Block C rows (28/28 PASS)."
+  },
+  {
+   "task": 5743,
+   "title": "Statistics/comparator-isolation audit for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Comparator isolation: Block C reads no comparator data; all counts reported (rows 15722, 5734)."
+  },
+  {
+   "task": 5744,
+   "title": "Literature provenance for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Literature: Bott (1957), Kostant (1961), Atiyah-Bott (1967/68), Pittie (1972), Steinberg (1975); every theorem step carries MODULO (rule 29)."
+  },
+  {
+   "task": 5745,
+   "title": "Block C summary and [FAM] packet",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C summary and [FAM] packet in FAMILY_OGPLUS_S86.md: [FAM] NO_GO_SCOPED; no value 3 in the AD-62 census; S6 terminals separate."
+  },
+  {
+   "task": 5746,
+   "title": "Building of label parabolics",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "building-86 rows 5746/15746: 16 complexes, 129 edges; vertex stabiliser dim 35, edge algebra dim 28 on every edge; so(10) realised by 45 independent Z_ab; Weyl distance 1 on every edge."
+  },
+  {
+   "task": 5747,
+   "title": "Tits projection and fibre-lift separation",
+   "block": "D",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[U86-BLD x FL86]",
+   "evidence": "tits-projection-86 rows 5754: the combinatorial projection L_x -> L_x cap L_y is defined on every ordered adjacent pair (native), last column 0: it induces no linear fibre isomorphism; fibre-lift-86 rows 5749: TAUT, DUAL, L2, SPLINE have no h-equivariant edge map (Hom_h = 0), only the constant SPLUS fibre passes S1-S3."
+  },
+  {
+   "task": 5748,
+   "title": "Loop composites and holonomy",
+   "block": "D",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[U86-BLD x FL86]",
+   "evidence": "holonomy-building-86 rows 5758: combinatorial projections close on some triangles and not on others (columns 6/7); the only composable canonical transport (SPLUS identity) has trivial holonomy on every triangle (column 4 = 0)."
+  },
+  {
+   "task": 5749,
+   "title": "Discrete curvature",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "curvature-86 row 5759: 1 fibre with a canonical transport (SPLUS), curvature zero on all 94 triangles; 0 fibres with non-zero curvature. A flat identity transport, not a gauge connection."
+  },
+  {
+   "task": 5750,
+   "title": "X_GAUGE terminal",
+   "block": "D",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[U86-BLD x FL86]",
+   "evidence": "gauge-terminal-86 row 5762: code 2 NO_GO_SCOPED[U86-BLD x FL86]: building geometry native; projection native; fibre lift only for the constant fibre; no non-trivial invertible connection; holonomy trivial; no comparison with g'' possible."
+  },
+  {
+   "task": 5751,
+   "title": "SEL_B / N_e via building residues",
+   "block": "D",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[U86-BLD]",
+   "evidence": "selb-building-86 rows 5751/15751: on all 129 edges N = L_x cap L_y (dim 3) has no h_xy-invariant complement in L_x (quotient dim 2): filtration only, SEL_B code 1; no native N_e field."
+  },
+  {
+   "task": 5752,
+   "title": "X_TENSOR / X_TENSOR_SECT terminal",
+   "block": "D",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[U86-BLD x FL86]",
+   "evidence": "tensor-terminal-86 row 5764: 0 Hom_h dimensions equal to 3 among the tested pairs; X_TENSOR code 2 NO_GO_SCOPED[U86-BLD x FL86]; Lorentz factor not native (BLOCKED under AD-49)."
+  },
+  {
+   "task": 5753,
+   "title": "TR85 regression",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "TR85 regression: S85 holonomy-cx85 rows reproduced by Session85CriticalDerivationTest (127 tests, 0 failures, 0 errors (Session70-86 CriticalDerivationTest x17 + ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest; 10:28 min; S85 baseline 119/0 reproduced + 8 S86)); its no-go stays scoped to U85-CX x TR85."
+  },
+  {
+   "task": 5754,
+   "title": "Gauge covariance tests",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "tits-projection-86 rows 5754 and fibre-lift-86: projection equivariant and defined on inverse edges; fibre lifts fail S1 (no equivariant map) for 4 of 5 fibres."
+  },
+  {
+   "task": 5755,
+   "title": "Building transport and NPU",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "npu-building-86 rows 5700: NPU constrains residues (all neighbours in one isotropic 3-space) but does not produce a fibre transport (fibre-lift-86 unchanged on NPU complexes)."
+  },
+  {
+   "task": 5756,
+   "title": "Yukawa with building transport",
+   "block": "D",
+   "star": false,
+   "verdict": "NO_GO_SCOPED[U86-BLD x FL86]",
+   "evidence": "No transported Yukawa coupling: only algebraic selection (sm-flow-86 yukawa rows: 21 pairs, 17 allowed structural couplings, values not derived); building transport is the SPLUS identity only."
+  },
+  {
+   "task": 5757,
+   "title": "Doublet–triplet via panels",
+   "block": "D",
+   "star": false,
+   "verdict": "NO_GO_SCOPED[U86-BLD]",
+   "evidence": "selb-building-86: panel residues give the filtration N in L only; no invariant doublet/triplet splitting on any edge."
+  },
+  {
+   "task": 5758,
+   "title": "Anomaly sums on flow outputs",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Anomaly sums from the typed flow outputs (sm-flow-86 anomaly rows): all zero; Python I8 recomputes Tr Y and Tr Y^3 from the exported spectrum. Consistency only."
+  },
+  {
+   "task": 5759,
+   "title": "Chern–Weil",
+   "block": "D",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Chern-Weil not computed: no non-trivial discrete connection exists on U86-BLD x FL86 (curvature-86 row 5759); dependency T5749/T5750."
+  },
+  {
+   "task": 5760,
+   "title": "Bordism status",
+   "block": "D",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Bordism: AD-49 external tangential structure; no native Spin / Spin-Z4 input (unchanged)."
+  },
+  {
+   "task": 5761,
+   "title": "Package-core recomputation",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "ledger-86 row 0: |R86| = 15 = |R85|; core atoms in every minimal P*: SEL_B, X23a, X_GAUGE, X_TENSOR; three-column counts evidence 2 / scope 2 / relabel 1."
+  },
+  {
+   "task": 5762,
+   "title": "Register Block D operations",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "8 Block D operations registered (building-86, tits-projection-86, fibre-lift-86, holonomy-building-86, curvature-86, gauge-terminal-86, selb-building-86, tensor-terminal-86)."
+  },
+  {
+   "task": 5763,
+   "title": "Independent Python cross-check of Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Independent check: gate re-propagation I7/I9 include the Block D nodes (12/12 PASS (2.8 s)); Weyl-distance and Hom tables are integer rows re-checked by the Maven focused test."
+  },
+  {
+   "task": 5764,
+   "title": "Typed-graph update for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Typed graph v21: distinct nodes for building geometry, projection, fibre lift, connection, curvature, holonomy and gauge terminal."
+  },
+  {
+   "task": 5765,
+   "title": "Falsification watch for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Falsification watch: no chart/basis choice in the transport (S3 test), projection never called a fibre map (tits-projection-86 last column 0), no gauge field asserted."
+  },
+  {
+   "task": 5766,
+   "title": "Narrative/evidence check for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Rule 24 on Block D rows (28/28 PASS)."
+  },
+  {
+   "task": 5767,
+   "title": "Statistics/comparator-isolation audit for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "No target gauge group or charge enters Block D builders (verifier R7); all relative-position and loop counts reported."
+  },
+  {
+   "task": 5768,
+   "title": "Literature provenance for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Literature: Tits (1974), Abramenko-Brown (2008), Lusztig, Kobayashi-Nomizu; no theorem step relies on them."
+  },
+  {
+   "task": 5769,
+   "title": "Decision packet for gauge",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Gauge decision packet in GAUGE_BUILDING_S86.md: building native; projection native; fibre lift fails S1 for 4/5 fibres; no connection; X_GAUGE / X_TENSOR NO_GO_SCOPED; SEL_B filtration only."
+  },
+  {
+   "task": 5770,
+   "title": "Block D summary",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block D summary: X_GAUGE NO_GO_SCOPED[U86-BLD x FL86]; SEL_B NO_GO_SCOPED[U86-BLD] (filtration only); X_TENSOR NO_GO_SCOPED, Lorentz BLOCKED."
+  },
+  {
+   "task": 5771,
+   "title": "k=5 native normaliser",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Springer-Vinberg (realisation of Z_W(w) as N_G0(c)/Z_G0(c))]",
+   "evidence": "theta-normaliser-86 row 5771: 600 stored elements, closed, inverses, root-preserving, commuting with w; 48 reflections; degrees 20, 30 (20 x 30 = 600). Python I5 re-derives 600 / 48 / (20, 30)."
+  },
+  {
+   "task": 5772,
+   "title": "k=4 dual certificate",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "theta-dual-cert-86 row 5772: exact rank 12, left-null y with y M = 0 and y . h = 6 (non-zero): the ambiguous S84 k = 4 candidate is rejected by an exact dual certificate."
+  },
+  {
+   "task": 5773,
+   "title": "k=5 nilpotent orbits",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Vinberg (graded nilpotent orbits via characteristics)]",
+   "evidence": "theta-nilp-86 row 5773: 70 E8 characteristics, 259550 W0-classes, 114 pass the Z/5 sl2 filter, 106 certified by exact triples, 7 + 1 rejected, 0 ambiguous, complete."
+  },
+  {
+   "task": 5774,
+   "title": "k=5 mixed orbits and j-invariant separation",
+   "block": "E",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "theta-mixed-86 row 5774: nilpotent part complete; mixed orbits and j-invariant separation not computed: no native algorithm for Z_G0(s)-orbits on graded centralisers over the strata of c/W."
+  },
+  {
+   "task": 5775,
+   "title": "Closure-order operation",
+   "block": "E",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "orbit-closure-86 rows 5775: necessary-condition order computed (k = 5: 106 classes, 5274 pairs, 248 covers, 33 equal-invariant pairs); sufficiency not certified: no native orbit-closure membership test."
+  },
+  {
+   "task": 5776,
+   "title": "Component groups",
+   "block": "E",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "theta-mixed-86 row 5776: component groups not computed (status 3); same missing algorithm as T5774."
+  },
+  {
+   "task": 5777,
+   "title": "Sigma_SM on closed universe",
+   "block": "E",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Sigma_SM on the closed universe depends on the mixed-orbit classification (T5774, blocked)."
+  },
+  {
+   "task": 5778,
+   "title": "Realisability on U85-CX/U86-CX",
+   "block": "E",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Realisability on U85-CX / U86-CX needs a native map from complexes to theta-group strata; none exists in I86."
+  },
+  {
+   "task": 5779,
+   "title": "X.CITED_GR_CLASS retirement",
+   "block": "E",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "X.CITED_GR_CLASS not retired: the nilpotent part is native modulo Vinberg; the mixed part (T5774) still needs the cited classification."
+  },
+  {
+   "task": 5780,
+   "title": "Register Block E operations",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "5 Block E operations registered (theta-normaliser-86, theta-dual-cert-86, theta-nilp-86, theta-mixed-86, orbit-closure-86)."
+  },
+  {
+   "task": 5781,
+   "title": "Independent Python cross-check of Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "check_independent86 I5 (E8 normaliser from an independent root system): 12/12 PASS (2.8 s)."
+  },
+  {
+   "task": 5782,
+   "title": "Typed-graph update for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Typed graph v21: DSTRAT86 (nilpotent) PROVED, DSTRAT86_FULL BLOCKED."
+  },
+  {
+   "task": 5783,
+   "title": "Falsification and comparator isolation for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "No SM data in Block E builders; theta-dual-cert-86 hashes e and y (row 15772)."
+  },
+  {
+   "task": 5784,
+   "title": "Literature provenance for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Literature: Vinberg (1976), Springer (1974), Levy (2009), Reeder-Levy-Yu-Gross (2012); MODULO labels applied."
+  },
+  {
+   "task": 5785,
+   "title": "Block E summary",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E summary: normaliser MODULO[Springer-Vinberg]; k = 4 dual certificate exact; k = 5 nilpotent complete MODULO[Vinberg]; mixed / closure sufficiency / component groups BLOCKED."
+  },
+  {
+   "task": 5786,
+   "title": "TT-2 correction and table consolidation",
+   "block": "F",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "stream-t-consolidate-86 rows 5786/15786: S-FRAME TT-2 code 1 -> 6 TT_CONDITIONAL[frame] (frame certificate: rotation (3/5, 4/5) changes the selected direction)."
+  },
+  {
+   "task": 5787,
+   "title": "n_geom per AD-58 readings",
+   "block": "F",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "stream-t-consolidate-86 rows 5786: n_geom = 1 under S-FRAME (primary, AD-58), 1..6 under S-EIG-M (comparison) and S-EIG-U; no reading adopted."
+  },
+  {
+   "task": 5788,
+   "title": "Stream T Part I final statement",
+   "block": "F",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Stream T Part I final statement (STREAM_T_PART_I_S86.md): overall N_PRESCRIBED_ONLY (row 5795 code 3, unchanged from S85); fields n_enc, n_geom, n_large, n_retrig, N_events, n_peaks kept separate (rows 5787), AD-59 grouping maps 0."
+  },
+  {
+   "task": 5789,
+   "title": "TT-1 native local trigger in the closure",
+   "block": "F",
+   "star": false,
+   "verdict": "NO_GO_SCOPED[I86^{<=3}]",
+   "evidence": "stream-t-consolidate-86 row 5789: 0 G86 constructors with a Stream T domain or codomain; no native vertex -> region map: TT-1 has no native trigger in I86^{<=3}."
+  },
+  {
+   "task": 5790,
+   "title": "TT-5 on U86-CX",
+   "block": "F",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "row 5790: TT-5 on U86-CX BLOCKED (missing map vertex -> region V_k)."
+  },
+  {
+   "task": 5791,
+   "title": "FSB consistency with Block B",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "row 5791: FSB => NPU certified on all complexes (fsb-86 row 15699); fold dictionary adopted 0; premise adopted 0."
+  },
+  {
+   "task": 5792,
+   "title": "HC firewall audit",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "row 5792: HC edits 0; Stream T edges into the structural graph 0; CCDR_DIMENSIONAL_TRANSITION firewalled (gate-v21 transition column 1, regression column 6 = 1 node)."
+  },
+  {
+   "task": 5793,
+   "title": "Register Block F operations and independent check",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "stream-t-consolidate-86 registered; checked by the focused test and verifier."
+  },
+  {
+   "task": 5794,
+   "title": "Typed-graph update for Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Typed graph v21: Stream T node unchanged except the TT-2 relabel (F2)."
+  },
+  {
+   "task": 5795,
+   "title": "Block F summary",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F summary: Stream T N_PRESCRIBED_ONLY; S-FRAME primary / S-EIG-M comparison; HC unchanged; AD-59 NONE."
+  },
+  {
+   "task": 5796,
+   "title": "Constructor grammar G86",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "grammar-86 row 15796: 257078 terms, sha48 191429363974897 of the canonical id list; Python I1 re-enumerates the grammar from PR-CL86 and reproduces count and hash."
+  },
+  {
+   "task": 5797,
+   "title": "Closure enumerator I86^{≤3}",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "closure-86 row 5797: 257078 terms x 84 stars = 21594552 cells, complete (flag 1, within budget); CLOSURE_MATRIX_S86.tsv.gz uncompressed sha256 8498625a...; Python I3 re-hashes it and re-derives every S6.count cell."
+  },
+  {
+   "task": 5798,
+   "title": "Residue×term matrix",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "residue-matrix-86 rows 5798/15798: 19 residues x 257078 terms = 4884482 cells, one status each, 0 DERIVES; residues 0-7 tested (FAILS with countermodel codes), residues 8-18 NOT_APPLICABLE (no closure term has the field / premise type); Python I2."
+  },
+  {
+   "task": 5799,
+   "title": "Candidate premise sets and chain entailment",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "pmt-entail-86: all 2^20 = 1048576 subsets of U_PM86 evaluated on gate v21; 45864 entail P7.STRUCT86.GATE; empty set does not, full pool does; 0 monotonicity violations; Python I7 bitset re-evaluation agrees."
+  },
+  {
+   "task": 5800,
+   "title": "Premise minimality, independence and consistency",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "pmt-minimal-86: 20 inclusion-minimal sets (min cardinality 6), every proper subset fails with failing step (S1, S3, S6_count or S10); consistency model T_nat model 0 for every P*; minimality relative to U_PM86 only (rule 27). Lean PMT86.lean (antichain, min card, core atoms) Lean 4.15.0: 3/3 files FINITE_CERTIFICATE_CHECKED (native_decide), 0 PROVEN_FORMALLY_CHECKED."
+  },
+  {
+   "task": 5801,
+   "title": "End-to-end typed flow from I86 plus P*",
+   "block": "G",
+   "star": true,
+   "verdict": "CONDITIONAL",
+   "evidence": "sm-flow-86 row 5801 + output rows: the flow runs from I86 plus P* (typed premise nodes) with no target data; 8 outputs computed; every output is CONDITIONAL_ON_PRINCIPLE[P*]."
+  },
+  {
+   "task": 5802,
+   "title": "Output hashing and separate SM comparator",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "FLOW_HASHES_S86.json committed in S86-RESULTS a75dbfb5 before sm-comparator-86 ran; COMPARATOR_S86.json: 8/8 frozen hashes verified; outputs 0,1,2,3,5,6,7 MATCH, output 4 (family) NOT_DERIVED_IN_FLOW; Python I8 checks order and isolation."
+  },
+  {
+   "task": 5803,
+   "title": "SST-86 terminal theorem",
+   "block": "G",
+   "star": true,
+   "verdict": "CONDITIONAL",
+   "evidence": "sst86-certificate-86 row 5803: SM_STRUCT_CONDITIONAL[P*] (code 1); 20 minimal P*, min 6; struct86-matrix column I86+P* gate CONDITIONAL; native column BLOCKED."
+  },
+  {
+   "task": 5804,
+   "title": "SST-86 certificate pack",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "SST-86 certificate pack: closure, residue matrix, PMT bitmap, minimal sets, leave-one-out table, consistency rows, flow hashes, comparator, Lean finite certificates, Python I1-I9."
+  },
+  {
+   "task": 5805,
+   "title": "Gate v21 and STRUCT86",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "gate-v21: 1804 nodes, 4232 edges, 101 EXT, 0 violations, 86 S86 nodes, 44 STRUCT86, 0 pre-86 nodes changed; Python I9 re-validates the JSON."
+  },
+  {
+   "task": 5806,
+   "title": "Flow output: g'' structure constants",
+   "block": "G",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "sm-flow-86 rows 5806/15806/25806/35806: g'' dim 12 = derived 11 + centre 1, minimal ideals of dims 8 and 3; 220 Jacobi triples, 0 violations (Python I8, Lean Jacobi86.lean Lean 4.15.0: 3/3 files FINITE_CERTIFICATE_CHECKED (native_decide), 0 PROVEN_FORMALLY_CHECKED). CONDITIONAL_ON_PRINCIPLE[P*]."
+  },
+  {
+   "task": 5807,
+   "title": "Flow output: hypercharge generator and spectrum",
+   "block": "G",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "sm-flow-86 rows 5807/15807: centre generator spectrum on W, primitive integer normalisation (CONVENTION) relative to the largest sector. CONDITIONAL_ON_PRINCIPLE[P*]."
+  },
+  {
+   "task": 5808,
+   "title": "Flow output: chirality assignment",
+   "block": "G",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "sm-flow-86 rows 5808/15808: W vs W*: 16 dims, 1 self-conjugate pair, 15 unpaired dims (chiral). CONDITIONAL_ON_PRINCIPLE[P*]."
+  },
+  {
+   "task": 5809,
+   "title": "Flow output: sector content/multiplicities",
+   "block": "G",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "sm-flow-86 rows 5809/15809: 6 irreducible inequivalent sectors (computed); multiplicities: family structure End_g''(W) = 6 with [FAM] NO_GO_SCOPED, so no family multiplicity is derived (comparator: NOT_DERIVED_IN_FLOW)."
+  },
+  {
+   "task": 5810,
+   "title": "Flow output: Yukawa selection rules",
+   "block": "G",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "sm-flow-86 Yukawa rows (tag 5811): 21 pairs, 17 allowed structural couplings; coupling values not derived. (Row tags 5810-5813 are shifted by one against the ledger titles because the family output occupies tag 5810.)"
+  },
+  {
+   "task": 5811,
+   "title": "Flow output: doublet/triplet sector",
+   "block": "G",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "sm-flow-86 doublet/triplet rows (tag 5812): irreducible dimensions per minimal ideal computed: (1,2), (3,1), (3,1), (3,2), (1,1), (1,1)."
+  },
+  {
+   "task": 5812,
+   "title": "Flow output: anomaly sums",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "sm-flow-86 anomaly rows (tag 5813): all anomaly sums 0 from the derived spectrum; consistency only, not a selector (Python I8)."
+  },
+  {
+   "task": 5813,
+   "title": "R86 ledger and three-column counting",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "ledger-86: |Lambda_all| 33, [SEL] 11, [FAM] 1, Lambda_gen 21, Lambda_gen- 15; 3 DERIVED, 6 NO_GO, 9 BLOCKED, 3 DERIVED|ISO; |R86| 15 = |R85|; three columns: evidence 2 (X_GAUGE, SEL_B), scope 2, relabel 1 (ISO_CARRIER -> CM-ISO)."
+  },
+  {
+   "task": 5814,
+   "title": "Derivation chain S1–S11",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "struct86-matrix: S1-S11 statuses per path in 9 columns (TASK5681_PLUS_STRUCT86_MATRIX.json); P7 gate: author BLOCKED, all extensions CONDITIONAL, I86 BLOCKED, I86 + P* CONDITIONAL."
+  },
+  {
+   "task": 5815,
+   "title": "D-AX, D-AX-1F, D1 and D1-1F recomputation",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Recomputed from the final terminals: SM NOT_DERIVED natively; D-AX and D1 NOT reached; D-AX-1F / D1-1F CONDITIONAL on P* (TARGET_SHAPED atoms, not adopted)."
+  },
+  {
+   "task": 5816,
+   "title": "Gate v20 regression",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "gate-v21 regression row [0,0,0,0,0,0,1,0,0]: no pre-86 node changed; the 1 is the firewalled transition node."
+  },
+  {
+   "task": 5817,
+   "title": "Structural SM terminal matrix",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Structural SM terminal matrix (SST86 note): SST-86 SM_STRUCT_CONDITIONAL[P*]; [SEL] NO_GO_SCOPED[I86^{<=3}]; [FAM] NO_GO_SCOPED; X_GAUGE NO_GO_SCOPED[U86-BLD x FL86]; SEL_B filtration only; X_TENSOR NO_GO_SCOPED."
+  },
+  {
+   "task": 5818,
+   "title": "Text-ready P* wording",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Text-ready P* wording for all 20 minimal sets in PMT86_PREMISE_MINIMAL_THEOREM.md (definitions from PR-PMT86; classes from premise-classes-86)."
+  },
+  {
+   "task": 5819,
+   "title": "Robustness under AD-58 readings",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Robustness: the structural gate does not depend on the Stream T reading (no Stream T edge into STRUCT86; Python I9 closure check: 0 transition nodes in STRUCT86 closures)."
+  },
+  {
+   "task": 5820,
+   "title": "P1 CDT correspondence",
+   "block": "G",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "P1 CDT correspondence: no proved map from the S86 structural objects to CDT data; no delta reported."
+  },
+  {
+   "task": 5821,
+   "title": "P8 CST correspondence",
+   "block": "G",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "P8 CST correspondence: no proved map; no delta."
+  },
+  {
+   "task": 5822,
+   "title": "P9 CFS correspondence",
+   "block": "G",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "P9 CFS correspondence: no proved map; no delta."
+  },
+  {
+   "task": 5823,
+   "title": "Cross-branch common-core audit",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Cross-branch common core: only P7 STRUCT86 changes; P1/P8/P9 statuses equal v20 (regression row)."
+  },
+  {
+   "task": 5824,
+   "title": "Physical-gate firewall",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Physical-gate firewall: 0/54 N-gates touched; no N node in any STRUCT86 closure (Python I9)."
+  },
+  {
+   "task": 5825,
+   "title": "Adoption packet",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Adoption packet: 3 new S86 premises (NPU, MAX_INSTABILITY, FSB) all TARGET_SHAPED, 0 adopted (premise-classes-86); AD-64 NOT YET."
+  },
+  {
+   "task": 5826,
+   "title": "Lean installation attempt",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Lean attempted: cos-install manual apps/ccdr-research-toolchain/setup/lean.sh --app ccdr-research-toolchain installed elan + Lean 4.15.0 (core, no mathlib) - Lean 4.15.0: 3/3 files FINITE_CERTIFICATE_CHECKED (native_decide), 0 PROVEN_FORMALLY_CHECKED."
+  },
+  {
+   "task": 5827,
+   "title": "Formal certificate: NPU theorem",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "formal-export-86 rows 5827 (84 NPU obligations) and DEG86.lean (DEG table + unique line maximum) checked by Lean native_decide: finite certificate, not a formal proof of the all-r theorem."
+  },
+  {
+   "task": 5828,
+   "title": "Formal certificate: moment-map triangle theorem",
+   "block": "G",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Moment-map triangle rows exported (formal-export-86 rows 5828) but no Lean statement: core Lean without mathlib has no rationals/Hermitian forms library; checker-ready rows only."
+  },
+  {
+   "task": 5829,
+   "title": "Formal certificates: native bracket and Peirce identities",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "formal-export-86 rows 5829/15829 (12-dim, 220 triples, 0 violations; Peirce flags) and Jacobi86.lean checked by Lean native_decide (finite)."
+  },
+  {
+   "task": 5830,
+   "title": "Formal certificate: PMT entailment/minimality",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "formal-export-86 rows 5830/15830 and PMT86.lean: antichain, minimum cardinality 6, core atoms checked by Lean native_decide; entailment itself is the Java PMT re-checked by Python I7."
+  },
+  {
+   "task": 5831,
+   "title": "Formalisation status",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Formalisation status (FORMAL_CERTIFICATES_S86.md): 3 Lean files FINITE_CERTIFICATE_CHECKED (native_decide), 0 PROVEN_FORMALLY_CHECKED claims."
+  },
+  {
+   "task": 5832,
+   "title": "Global narrative/evidence check",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Global narrative/evidence check: verifier (28/28 PASS)."
+  },
+  {
+   "task": 5833,
+   "title": "Exports and independent re-propagation",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Exports and independent re-propagation: check_independent86 12/12 PASS (2.8 s)."
+  },
+  {
+   "task": 5834,
+   "title": "Non-claims",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Non-claims listed in the report and SST86 note."
+  },
+  {
+   "task": 5835,
+   "title": "Final structural report and next tasks",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Final structural report SESSION86_REPORT_T5681_PLUS.md; next pointer T5851; next AD AD-65."
+  },
+  {
+   "task": 5836,
+   "title": "Clean compile",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Clean compile: javac+mvn -o -q compile: OK (JDK 17.0.21.1, Maven 3.9.11; 0 errors)."
+  },
+  {
+   "task": 5837,
+   "title": "Focused Maven tests",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Focused Maven Session86CriticalDerivationTest: Session86CriticalDerivationTest: Tests run: 8, Failures: 0, Errors: 0, Skipped: 0 (266.9 s; mvn -o test -Dtest=Session86CriticalDerivationTest, BUILD SUCCESS)."
+  },
+  {
+   "task": 5838,
+   "title": "Independent finite checks",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "check_independent86: 12/12 PASS (2.8 s)."
+  },
+  {
+   "task": 5839,
+   "title": "Session 86 verifier",
+   "block": "H",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "verify_session86.py --bundle: 28/28 PASS."
+  },
+  {
+   "task": 5840,
+   "title": "Mutation tests",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Mutations: 22/22 mutations rejected."
+  },
+  {
+   "task": 5841,
+   "title": "Type and graph validation",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Type and graph validation: gate-v21 0 violations; Python I9."
+  },
+  {
+   "task": 5842,
+   "title": "No-hardcode/source audit",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "No-hardcode / source audit: verifier R7 over the Session86 builders listed in ops86.tsv."
+  },
+  {
+   "task": 5843,
+   "title": "Full Maven suite",
+   "block": "H",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Full Maven suite not run in this sandbox (S85 timing: hours; resource limit). Scope run instead: S70-S86 critical derivation tests + coverage manifest (127 tests, 0 failures, 0 errors (Session70-86 CriticalDerivationTest x17 + ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest; 10:28 min; S85 baseline 119/0 reproduced + 8 S86))."
+  },
+  {
+   "task": 5844,
+   "title": "CI status",
+   "block": "H",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "CI status: no CI runner reachable from the sandbox (push credentials absent); local results only."
+  },
+  {
+   "task": 5845,
+   "title": "Telemetry",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Telemetry in TASK5681_PLUS_VERIFICATION_SUMMARY.json (op timings, test durations)."
+  },
+  {
+   "task": 5846,
+   "title": "Reproduction script",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "tools/session86/reproduce86.sh (compile, export flow, comparator, focused test, Python check, Lean check, verifier)."
+  },
+  {
+   "task": 5847,
+   "title": "Evidence manifest and hashes",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Evidence manifest and SHA-256 hashes in SHA256SUMS_S86.txt and the verification summary."
+  },
+  {
+   "task": 5848,
+   "title": "Bundle and history delivery",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "session86.bundle: VERIFIED (refs session80..86 + tags; git bundle verify okay; fresh clone of session86 re-opened; session85 and public d6707584 are ancestors of session86, fast-forward possible)."
+  },
+  {
+   "task": 5849,
+   "title": "Handoff",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "SESSION86_HANDOFF.md first line states the bundle outcome; SST-86 terminal, P*, HC unchanged, AD-64 NOT YET, S3 frozen, next T5851."
+  },
+  {
+   "task": 5850,
+   "title": "Independent final audit",
+   "block": "H",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Independent final audit: verifier re-opens the bundle in a fresh clone and re-checks ancestry, hashes and narrative (28/28 PASS)."
+  }
+ ],
+ "verdict_counts": {
+  "PROVEN_AND_IMPLEMENTED": 90,
+  "PROVEN_COMPUTER_ASSISTED": 27,
+  "NO_GO_SCOPED[I86^{<=3}]": 10,
+  "CONDITIONAL": 9,
+  "NO_GO_SCOPED[CCDR_v7_10, Synthesis_v3_9]": 1,
+  "OPEN": 2,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]": 2,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Atiyah-Bott; Kaehler Dirac = Dolbeault]": 1,
+  "NO_GO_SCOPED[AD-62 bundles x PR-NUM-6]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott; Kaehler Dirac = Dolbeault]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Atiyah-Bott]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Pittie-Steinberg]": 1,
+  "NO_GO_SCOPED[U86-BLD x FL86]": 5,
+  "NO_GO_SCOPED[U86-BLD]": 2,
+  "BLOCKED_WITH_EXACT_REASON": 15,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Springer-Vinberg (realisation of Z_W(w) as N_G0(c)/Z_G0(c))]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Vinberg (graded nilpotent orbits via characteristics)]": 1
+ },
+ "star_verdict_counts": {
+  "PROVEN_AND_IMPLEMENTED": 25,
+  "PROVEN_COMPUTER_ASSISTED": 12,
+  "NO_GO_SCOPED[I86^{<=3}]": 5,
+  "CONDITIONAL": 3,
+  "NO_GO_SCOPED[CCDR_v7_10, Synthesis_v3_9]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Atiyah-Bott; Kaehler Dirac = Dolbeault]": 1,
+  "NO_GO_SCOPED[AD-62 bundles x PR-NUM-6]": 1,
+  "NO_GO_SCOPED[U86-BLD x FL86]": 4,
+  "NO_GO_SCOPED[U86-BLD]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Springer-Vinberg (realisation of Z_W(w) as N_G0(c)/Z_G0(c))]": 1,
+  "PROVEN_COMPUTER_ASSISTED_MODULO[Vinberg (graded nilpotent orbits via characteristics)]": 1,
+  "BLOCKED_WITH_EXACT_REASON": 2
+ }
+}

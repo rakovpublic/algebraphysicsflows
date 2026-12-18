@@ -1,0 +1,22 @@
+{
+ "session": 86,
+ "task": "T5695",
+ "rule": "every register below is committed in S86-PREREG, a strict ancestor of every Session 86 result; the commit contains no implementation code or result",
+ "files": {
+  "docs/audit/evidence/session86/preregistration/DAG_S86.json": "15f8fc0392e3331e9477ee7937b4f72921a101e698c7d6452bb1a7f18d92efe9",
+  "docs/audit/evidence/session86/preregistration/PR-CL86.json": "e82cc1710503aae5e43ff700f4ee92ce49273942e397036a49a776a9078da2a9",
+  "docs/audit/evidence/session86/preregistration/PR-DS86.json": "c84e3c6b83ffee4fa94132eb83f7ad594bfcbb23be01f175aed065b13bffed10",
+  "docs/audit/evidence/session86/preregistration/PR-FAM86.json": "bfa76076e4d07cbf4250bde6be0a38da4144bb758ff589d9e0d4d9dd6c2f4372",
+  "docs/audit/evidence/session86/preregistration/PR-GATE-21.json": "3ce07396519afe8bd6f59d5cf872a58b7f60d09f564ea28ffefd05f7435d26f8",
+  "docs/audit/evidence/session86/preregistration/PR-GAU86.json": "4d68ce3e1636f03fb1dbe255561068c89dd6aea5c1282fad759dcd75cc044d7a",
+  "docs/audit/evidence/session86/preregistration/PR-I86.json": "955a9c0d0d5fc3d5e2d32076e0f79d4215a4a1b9aa104d1f83c0dbfc93951b4e",
+  "docs/audit/evidence/session86/preregistration/PR-PMT86.json": "73b40f9a82bc9b9d26eff79a7052d1c3cf18a46d4afcc90f5269b6ce1a384303",
+  "docs/audit/evidence/session86/preregistration/PR-SEL86.json": "ecb242b1861df845d33a7ae785c80a71dfed4ab2ff1bb3e1100d8d5a2ffa5717",
+  "docs/audit/evidence/session86/preregistration/PREFLIGHT_S86.json": "89ee0b6344a62fa1a45ce28cc3b922d77c6eb1d2f7af0964edd4883917c99d66",
+  "docs/audit/evidence/session86/preregistration/TASK_LEDGER_S86.json": "6e7eabad047623588edfeba5d80f7769ca8177d6eb681dcf9f17c6bc25546a4f",
+  "docs/audit/AUTHOR_DECISIONS_S86.json": "6b958d03bbe420e0522d0d1e62f3265e3a935314739c87b8f4eebe1212f427d6",
+  "docs/audit/ERRATA_S85_IN_S86.md": "558a8e817675dd17e435077bcb695f00b4ae20687e6572d59e91efe96ad3b694",
+  "docs/prompts/SESSION86_PROMPT_T5681-T5850.md": "e728d18492fe0fd56d27c643167c61bd35f51f434936ffee9d4358751063fa5c",
+  "tools/session86/preregister86.py": "d8d8b50a2537363f158e76c1d9c6f01926194f82e40a430ef4cda99cdc46e217"
+ }
+}

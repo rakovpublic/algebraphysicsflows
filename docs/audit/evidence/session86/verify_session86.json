@@ -1,0 +1,259 @@
+{
+ "session": 86,
+ "head": "a49525b7ce9662c38371d3b395f8e04a12f57b07",
+ "passed": 28,
+ "total": 28,
+ "mutations": 22,
+ "mutations_rejected": 22,
+ "checks": [
+  {
+   "check": "A1 required section-7 files present (30)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "A2 S86-PREREG 3e1360dc ancestor of S86-RESULTS a75dbfb5 ancestor of HEAD; prereg is a two-parent merge",
+   "pass": true,
+   "detail": [
+    "3e1360dcfe6cf6eeec5dea69bc02f5d78ffc10f2",
+    "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e",
+    "d67075847ea7595c9de5e8b141b8a7b8e8a36276"
+   ]
+  },
+  {
+   "check": "A3 preregistration commit contains no Session 86 implementation code",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "A4 every result file postdates the preregistration",
+   "pass": true,
+   "detail": [
+    "a75dbfb560409ed67351138610e332d8d8344a60"
+   ]
+  },
+  {
+   "check": "A5 hygiene: no pax_global_header tracked, .gitattributes present",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "B1 170 tasks once, vocabulary, 58 stars, no star PARTIAL, no formal claim",
+   "pass": true,
+   "detail": {
+    "n": 170,
+    "bad": [],
+    "star_pp": [],
+    "formal": []
+   }
+  },
+  {
+   "check": "B2 graph v21: 0 violations, transition firewalled, no HC node",
+   "pass": true,
+   "detail": {
+    "violations": 0,
+    "dangling": [],
+    "transition_dependants": [],
+    "hc86": []
+   }
+  },
+  {
+   "check": "B3 one status per cell, 9 columns",
+   "pass": true,
+   "detail": {
+    "bad": []
+   }
+  },
+  {
+   "check": "B4 exactly one SST-86 terminal matching the gate",
+   "pass": true,
+   "detail": {
+    "terminal": "SM_STRUCT_CONDITIONAL[P*]",
+    "gate": {
+     "author": "BLOCKED",
+     "all_extensions": "CONDITIONAL",
+     "lambda_gen_minus": "BLOCKED",
+     "plus_sel": "BLOCKED",
+     "plus_fam": "BLOCKED",
+     "plus_sel_fam": "CONDITIONAL",
+     "I86": "BLOCKED",
+     "I86_plus_R86": "CONDITIONAL",
+     "I86_plus_Pstar": "CONDITIONAL"
+    }
+   }
+  },
+  {
+   "check": "B5 flow hashes committed before the comparator (rule 28)",
+   "pass": true,
+   "detail": {
+    "results": "a75dbfb5"
+   }
+  },
+  {
+   "check": "B6 comparator isolation (no flow reader)",
+   "pass": true,
+   "detail": {
+    "readers": []
+   }
+  },
+  {
+   "check": "B7 PMT exhaustive, antichain, leave-one-out, pool-relative scope (rule 27)",
+   "pass": true,
+   "detail": {
+    "minimal": 20,
+    "antichain": true,
+    "loo": true
+   }
+  },
+  {
+   "check": "B8 closure complete, one status per residue x term cell (rule 26)",
+   "pass": true,
+   "detail": {
+    "cells": 21594552,
+    "one_status": true
+   }
+  },
+  {
+   "check": "B9 [SEL] NO_GO_SCOPED, FSB conditional only",
+   "pass": true,
+   "detail": {
+    "row": [
+     "2",
+     "0",
+     "1",
+     "1",
+     "1",
+     "0",
+     "0"
+    ]
+   }
+  },
+  {
+   "check": "B10 projection is not a connection (rule 32)",
+   "pass": true,
+   "detail": {
+    "bad": []
+   }
+  },
+  {
+   "check": "B11 cited theorems carry MODULO (rule 29)",
+   "pass": true,
+   "detail": {
+    "bad": []
+   }
+  },
+  {
+   "check": "B12 AD-58..63 YES, AD-64 NOT YET, no adoption",
+   "pass": true,
+   "detail": {
+    "AD-58": "YES",
+    "AD-59": "YES",
+    "AD-60": "YES",
+    "AD-61": "YES",
+    "AD-62": "YES",
+    "AD-63": "YES",
+    "AD-64": "NOT YET"
+   }
+  },
+  {
+   "check": "B13 S86 premises TARGET_SHAPED, not adopted",
+   "pass": true,
+   "detail": {
+    "new": [
+     "X.FSB.P7",
+     "X.MAX_INSTABILITY.P7",
+     "X.NPU.P7"
+    ]
+   }
+  },
+  {
+   "check": "B14 Stream T: S-FRAME TT_CONDITIONAL, no grouping, HC untouched",
+   "pass": true,
+   "detail": {
+    "sframe": [
+     "1",
+     "1",
+     "1",
+     "6",
+     "1",
+     "1",
+     "1",
+     "1",
+     "0"
+    ]
+   }
+  },
+  {
+   "check": "B15 report: 27 tables, 170 tasks, non-claims",
+   "pass": true,
+   "detail": {
+    "tables": true,
+    "tasks": true
+   }
+  },
+  {
+   "check": "B16 handoff first line and contents",
+   "pass": true,
+   "detail": "HISTORY: session86.bundle VERIFIED (refs session80..86). The author must fast-forward ccdr-derivation-audit to the session86 ref. Do not upload a squashed snapshot."
+  },
+  {
+   "check": "B17 Lean: finite checks only, 0 formal claims",
+   "pass": true,
+   "detail": {
+    "DEG86.lean": "FINITE_CERTIFICATE_CHECKED",
+    "Jacobi86.lean": "FINITE_CERTIFICATE_CHECKED",
+    "PMT86.lean": "FINITE_CERTIFICATE_CHECKED"
+   }
+  },
+  {
+   "check": "B18 rule 24 narrative numbers equal summary rows",
+   "pass": true,
+   "detail": {
+    "missing": []
+   }
+  },
+  {
+   "check": "H no-hardcode audit on 11 registry-generated production files (R7, rule 34)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "H2 43 operations registered",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "I independent Python 12/12",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "K bundle verifies, carries session80..86, re-opens in a fresh clone, session85 ancestor of session86",
+   "pass": true,
+   "detail": {
+    "tip": "a49525b7",
+    "heads": [
+     "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36 refs/heads/session80",
+     "05d0594eb74de3a6ddef76128c50015d07ef6973 refs/heads/session81",
+     "57d5a306d0451f3106f211727ca59bef7a841cef refs/heads/session82",
+     "b7a4d694e2704f23bf23e19aeead707e464742a0 refs/heads/session83",
+     "1bb59ababb7896f9e135d3e23f7847e622d4259c refs/heads/session84",
+     "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e refs/heads/session85",
+     "a49525b7ce9662c38371d3b395f8e04a12f57b07 refs/heads/session86",
+     "1bb59ababb7896f9e135d3e23f7847e622d4259c refs/tags/S84-FINAL",
+     "76853866de45fafcc7080f30f8a2368e819e7319 refs/tags/S84-PREREG",
+     "42c6a6e9d1aab4300d2414096579d2af4c01b30b refs/tags/S84-RESULTS",
+     "e57abb0eed50190f27895950fbbfb9825549c65c refs/tags/S84-VERIFY",
+     "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e refs/tags/S85-FINAL"
+    ]
+   }
+  },
+  {
+   "check": "M mutation tests: 22/22 mutants detected",
+   "pass": true,
+   "detail": {
+    "survived": []
+   }
+  }
+ ]
+}
