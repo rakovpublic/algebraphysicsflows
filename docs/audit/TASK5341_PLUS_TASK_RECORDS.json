@@ -1,0 +1,1366 @@
+{
+ "session": 84,
+ "vocabulary": "prompt section 0.3",
+ "records": [
+  {
+   "task": 5341,
+   "title": "Branch and input snapshot",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Branch ccdr-derivation-audit at public head 65cb2c51; bundle tip b7a4d694 (session83); PREFLIGHT_S84.json records both trees."
+  },
+  {
+   "task": 5342,
+   "title": "Session 83 bundle verification",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "session83.bundle refs session80..session83, S83-PREREG/RESULTS/VERIFY/BUNDLE verified (git bundle verify) and recorded in PREFLIGHT_S84.json."
+  },
+  {
+   "task": 5343,
+   "title": "Tree reconciliation, hygiene and restoration",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Trees reconciled by an -s ours merge (S84-PREREG 76853866): SST83_STRUCTURAL_SM_THEOREM.md restored, pax_global_header removed, .gitattributes kept, 84 mode-only diffs recorded."
+  },
+  {
+   "task": 5344,
+   "title": "Session 83 source audit",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "19 Session 83 sources hashed (sha256) in PREFLIGHT_S84.json; predating blobs CCDR 6ed06504, Synthesis 9ac4bba1."
+  },
+  {
+   "task": 5345,
+   "title": "Baseline reproduction",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Baseline: 4340 operations, graph v18 1542/3502/96 EXT/0 violations reproduced; S83 census sha48 11057418654996 recomputed by census-84 (row 5410). Focused S71-S83 tests: focused Maven (Session70-84 critical derivation tests + ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest): exit 0, Tests run: 111, Failures: 0, Errors: 0, Skipped: 0, 400 s."
+  },
+  {
+   "task": 5346,
+   "title": "Erratum R2 and SST-83(b-ent) registration",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Erratum R2 + SST-83(b-ent): own antichain of P7.STRUCT83.GATE over the S83 export: 60 members, [SEL] containment 52 but entailment 60/60, [FAM] containment 15 but entailment 60/60 (check C10). Registered under AD-46."
+  },
+  {
+   "task": 5347,
+   "title": "Erratum R3",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Erratum R3: S83 [SEL] irreducibility in G_min^R1 restated as 'no native selector at radius 1, aliases excluded'; raw G_min k = 7 stays OPEN (T5482)."
+  },
+  {
+   "task": 5348,
+   "title": "Erratum R4",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Erratum R4: S83 INDEPENDENT[Ufam] verdicts of X_TENSOR, D0_EQ_M, F_ALIGN relabelled FLAG_LEVEL; field-level replacements in T5427/T5435."
+  },
+  {
+   "task": 5349,
+   "title": "Erratum R6",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Erratum R6: dim(N1 cap N2) = 1 recomputed from foldPair83 mode 3 row 5220 (cech-84 row 25359); the census entry 'N - 4' has no stated N and is removed as ill-defined (index-84 row 5405 flag)."
+  },
+  {
+   "task": 5350,
+   "title": "AD-46..AD-51 decision file",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "docs/audit/AUTHOR_DECISIONS_S84.json: AD-46 YES, AD-47 NOT YET, AD-48 GIT YES (no action functional), AD-49 algebraic carriers only, AD-50 investigate-only, AD-51 NOT YET."
+  },
+  {
+   "task": 5351,
+   "title": "Freeze PR-I84",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-I84 frozen in S84-PREREG 76853866 (grammar hash, universes and bounds) before any result."
+  },
+  {
+   "task": 5352,
+   "title": "Freeze PR-A84",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-A84 frozen (Stream A conditions, GIT norms / linearisations, extremal-principle list of 8 principles) before any result."
+  },
+  {
+   "task": 5353,
+   "title": "Freeze PR-B84, PR-CAR-84 and PR-C84",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-B84, PR-CAR-84 (CAR-1..CAR-9) and PR-C84 frozen before any result; PR-NUM-4 census entries frozen in the same commit."
+  },
+  {
+   "task": 5354,
+   "title": "Typed graph v19 schema and PR-SST-84",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Typed graph v19 schema + PR-SST-84 + PR-GATE-19 frozen; v19 enforces one status per cell, FLAG_LEVEL, scope tags on NO_GO, HC as formal premise."
+  },
+  {
+   "task": 5355,
+   "title": "S84 preregistration commit",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S84-PREREG commit 76853866de45fafcc7080f30f8a2368e819e7319 (ancestor of HEAD; check C8): 11 preregistered files, 170 tasks, 398 DAG edges, acyclic."
+  },
+  {
+   "task": 5356,
+   "title": "Plücker encoding",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "plucker-84 row 5356: on all 84 T_nat models of U83, 741 label pairs satisfy dim(N_i cap N_j) = 1 + dim(P_i cap P_j) and (N_i = N_j iff P_i = P_j); A3 native = A3 via planes on 84/84. X22/X23b: row 25356."
+  },
+  {
+   "task": 5357,
+   "title": "Clique theorem",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "clique-84 row 5357: native A1 iff u_i ^ u_j = 0 iff Gamma(y_i, y_j) = 0 on 741/741 pairs; 29 cliques, all with linear span in the pure cone; types P4 4, P3 4, both 21. Mode 1: PG(4,2) shadow."
+  },
+  {
+   "task": 5358,
+   "title": "Triangle-compatibility theorem",
+   "block": "B",
+   "star": true,
+   "verdict": "NO_GO_SCOPED",
+   "evidence": "[U83] triangle-84 row 5358: TRI holds on 26 models, A3 on 13; 13 countermodels TRI and not A3; on cliques TRI = A3 (R1). TRI does not derive A3 over U83."
+  },
+  {
+   "task": 5359,
+   "title": "Čech descent",
+   "block": "B",
+   "star": true,
+   "verdict": "NO_GO_SCOPED",
+   "evidence": "[U83] cech-84 row 5359: CECH on 26 models, 13 without A3 (multi-patch, no global section); on the 29 single-patch models CECH = A3 (R1)."
+  },
+  {
+   "task": 5360,
+   "title": "Gröbner elimination certificates",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "groebner-84 row 5360: 7 conditions; 3 R1 to A3 by membership certificates (generator inclusion / unimodular column operation), 4 strictly weaker with exact countermodels, 0 strictly stronger."
+  },
+  {
+   "task": 5361,
+   "title": "Hilbert–Mumford weights",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "hm-weight-84 row 5361: SL5 torus rates of all 84 representatives; DEG maximum 6/5 attained by 13 models, exactly the decomposable lines (= A3). Spin(10) mode: DEG max 3/4 (j >= 2) attained by 13, all A3."
+  },
+  {
+   "task": 5362,
+   "title": "Kempf–Ness stratification",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "kempf-ness-84 row 5362: all 1023 coordinate subspaces of Lambda^2 C^5 (k = 1..10, incl. k = 7): RAW max 36/5 at k = 4 (and 6), DEG max 6/5 only at k = 1 (10 weight lines); Spin(10) 65535 subsets: j = 2 max 3/4 on 80 adjacent pairs, j >= 3 below."
+  },
+  {
+   "task": 5363,
+   "title": "Linearisation and compact-form dependence",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Linearisation dependence (kempf-ness-84 rows 5362/5363): RAW selects k = 4/6 strata, DEG selects k = 1; the selection depends on the linearisation, an input (rule 5). P_KN_DEG classified TARGET_SHAPED."
+  },
+  {
+   "task": 5364,
+   "title": "Deformation rigidity",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "deform-star-84 row 5364: d1 d0 = 0 and unobstructed on 84/84; rigid (H1 = 0) on 10 models: 4 A3, 6 not; A3 not open in 9 of 13 A3 models. Rigidity does not select A3."
+  },
+  {
+   "task": 5365,
+   "title": "Extremal-principle classification",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "extremal-84: 8 principles recorded before the A3 join (row 15365 shas unchanged in 25365); MAX_DEG_SL5, MAX_DEG_SPIN, MIN_SPAN select exactly A3 (R1 / TARGET_SHAPED), MAX_STAB a 4-model subset of A3, RIGID / MIN_H1 / MAX_RAW_SL5 / MAX_RAW_SPIN select non-A3 models (row 35365 = 3, 1, 4)."
+  },
+  {
+   "task": 5366,
+   "title": "Refinement invariance",
+   "block": "B",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "Refinement invariance needs subdivision maps between complexes; U83 consists of single-vertex stars and no refinement operator is registered."
+  },
+  {
+   "task": 5367,
+   "title": "Event-ordering invariance",
+   "block": "B",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "Event-ordering invariance needs ordered fold histories; the one-at-a-time rule is a premise of this branch (section 0.1) and no ordering universe is frozen."
+  },
+  {
+   "task": 5368,
+   "title": "Plane (Λ²N) countermodel under all Block B conditions",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Plane star PLANE3 (U83 model 12, k = 3) evaluated under every Block B condition (per-model rows 15356-15364); table 5 of the report."
+  },
+  {
+   "task": 5369,
+   "title": "Two-line countermodels under all Block B conditions",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Two-line stars (U83 models 13, 14) evaluated under every Block B condition; table 5."
+  },
+  {
+   "task": 5370,
+   "title": "ℓ ∧ L (P⁴) stars under all Block B conditions",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "l ^ L (P4-type) stars (U83 models 9-11) evaluated under every Block B condition; table 5."
+  },
+  {
+   "task": 5371,
+   "title": "k = 7 parabolic-invariant summand star under all Block B conditions",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "k = 7 parabolic-invariant summand star (U83 model 25) evaluated under every Block B condition; table 5. Raw G_min k = 7 stays OPEN (T5482)."
+  },
+  {
+   "task": 5372,
+   "title": "Register Block B operations",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B operations registered: plucker-84, clique-84, triangle-84, cech-84, groebner-84, hm-weight-84, kempf-ness-84, deform-star-84, extremal-84."
+  },
+  {
+   "task": 5373,
+   "title": "Bounded SAT/SMT countermodel search",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Bounded countermodel search = exhaustive enumeration of U83 (84 T_nat), 1023 SL5 and 65535 Spin(10) coordinate subspaces; no external SAT/SMT solver is used."
+  },
+  {
+   "task": 5374,
+   "title": "Independent Python cross-check of Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Independent Python C1-C3, C6 (10/10 PASS (58.3 s))."
+  },
+  {
+   "task": 5375,
+   "title": "Typed-graph update for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Graph v19 nodes for Block B (SHARED.git_deg84, P7.L4.git_route84)."
+  },
+  {
+   "task": 5376,
+   "title": "Falsification watch for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Falsification watch: no preregistered Block B prediction failed."
+  },
+  {
+   "task": 5377,
+   "title": "Statistics audit for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "No statistics used: every Block B number is exact."
+  },
+  {
+   "task": 5378,
+   "title": "Comparator isolation for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Comparator isolation: A3 / Sigma columns joined only in mode 1 after the mode-0 freeze (sha flags 1 on 8/8 principles)."
+  },
+  {
+   "task": 5379,
+   "title": "Literature labels for Block B",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Literature labels: Hilbert-Mumford, Kempf-Ness, Kirwan stratification; Pluecker relations (classical)."
+  },
+  {
+   "task": 5380,
+   "title": "Block B summary",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B summary: incidence / GIT / deformation conditions are R1 to A3 or strictly weaker; no native selector."
+  },
+  {
+   "task": 5381,
+   "title": "Native Jordan pair from the D5 3-grading",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "jordan-pair-84 row 5381: Alt5 Jordan pair of the D5 3-grading (Loos / TKK); JP1-JP3 and (1/2)[R(x),[R(x),Lambda(y)]] = R(Q_x y) exact on 40 seeded samples, constant 1."
+  },
+  {
+   "task": 5382,
+   "title": "Star conditions in Peirce language",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "peirce-84 row 5382: all 360 labels have Peirce dims (1, 6, 3); V2 = span(u) canonical, V0 depends on the dual for 234 labels; Peirce-2 equivalence holds on exactly the 13 A3 models (R1)."
+  },
+  {
+   "task": 5383,
+   "title": "Event → tripotent",
+   "block": "C",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "tripotent-star-84 row 5383: a unique per-vertex tripotent class holds on exactly the 13 A3 models (R1); the event -> tripotent map is BLOCKED: no native map from fold events to vertex-level Jordan elements (blocker 1)."
+  },
+  {
+   "task": 5384,
+   "title": "Native reduction functional and Stream A selection terminal",
+   "block": "C",
+   "star": true,
+   "verdict": "NO_GO_SCOPED",
+   "evidence": "[U83] Stream A terminal: functional-search-84 finds 0 candidate reduction functionals in the predating texts (row 5384); every principle selecting A3 is R1 / TARGET_SHAPED (T5363, T5365); [SEL] stays NO_GO_SCOPED[U83]."
+  },
+  {
+   "task": 5385,
+   "title": "Orthogonal-tripotent and frame stars",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Orthogonal-tripotent / frame stars: tripotent-star-84 row 5383, unique class = A3 (R1)."
+  },
+  {
+   "task": 5386,
+   "title": "Peirce data and the τ pairing",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "tau pairing at Peirce level needs the dual: V0 dual-dependent on 234/360 labels (row 5382); not canonical."
+  },
+  {
+   "task": 5387,
+   "title": "Exceptional Jordan reachability",
+   "block": "C",
+   "star": false,
+   "verdict": "UNDERDETERMINED",
+   "evidence": "AD-50 investigate-only: the D5 3-grading gives the Alt5 pair; Albert (E6 / E7 TKK) structures appear in the E8 theta-modules (T5400) but no native route selects them."
+  },
+  {
+   "task": 5388,
+   "title": "χ_D^sat formalisations",
+   "block": "C",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "chi_D^sat: no formal definition on star configurations in the predating texts (functional-search-84 rows 15384: 0 candidates); kept as a premise of the branch."
+  },
+  {
+   "task": 5389,
+   "title": "Register Block C operations",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C operations registered: jordan-pair-84, peirce-84, tripotent-star-84, functional-search-84."
+  },
+  {
+   "task": 5390,
+   "title": "Independent Python cross-check of Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Independent Python C2, C5 (10/10 PASS (58.3 s))."
+  },
+  {
+   "task": 5391,
+   "title": "Typed-graph update for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Graph v19: Block C nodes."
+  },
+  {
+   "task": 5392,
+   "title": "Falsification watch for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Falsification watch: none failed."
+  },
+  {
+   "task": 5393,
+   "title": "Statistics audit and comparator isolation for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Exact; selections recorded before comparison."
+  },
+  {
+   "task": 5394,
+   "title": "Literature labels for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Literature labels: Loos (Jordan pairs), Koecher-Tits-Kantor, Faulkner."
+  },
+  {
+   "task": 5395,
+   "title": "Block C summary",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C summary: Jordan / Peirce conditions are R1 to A3; no native functional."
+  },
+  {
+   "task": 5396,
+   "title": "θ-frame absorption theorem",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "chevalley-84 mode 1 rows 15396 + theta-frame-84 row 5397: theta-frame absorption computed on all 17 k = 3 orbits; the frame is fully absorbed on 2, the Lambda^2 N frame has residual 0, A3 (k = 1) trivially (sl1 = 0)."
+  },
+  {
+   "task": 5397,
+   "title": "Stabiliser images on all k = 3 orbits",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "theta-frame-84 rows 15397: stabiliser images in gl(U) for every k = 1..4 normal form, incl. all 17 k = 3 orbits."
+  },
+  {
+   "task": 5398,
+   "title": "Selection–family incompatibility",
+   "block": "D",
+   "star": true,
+   "verdict": "NO_GO_SCOPED",
+   "evidence": "[U84-CAR] selection-family incompatibility: the k = 1 (A3) stratum carries no frame; the k = 3 theta-module g1 (dim 30) is three copies of the 10 with no SL5 singlet and no complete W (row 25397 flag 0)."
+  },
+  {
+   "task": 5399,
+   "title": "θ-module inside the fermion carrier",
+   "block": "D",
+   "star": true,
+   "verdict": "NO_GO_SCOPED",
+   "evidence": "[U84-CAR] theta-module inside the fermion carrier: g1 = 3 x 10 only, complete W absent (row 25397); no native multi-copy chiral carrier (carrier-search-84)."
+  },
+  {
+   "task": 5400,
+   "title": "E8 ⊃ SU(3) × E6 decomposition and chirality",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "e8-branch-84 row 15400: mark-3 Kac node, g0 86 / g1 81 / g2 81; g1 = (3, 27) as 3 A2 classes of 27 and 27 E6 classes of multiplicity 3; g2 = -g1 (real); net 27 chirality 0. Row 5400: 3 x 16 in g1, 3 x 16bar in g2, net 0."
+  },
+  {
+   "task": 5401,
+   "title": "Reachability and grading index",
+   "block": "D",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Grading index: the mark-3 Kac node is a choice of grading (rule 5); no native selector (AD-50 investigate-only)."
+  },
+  {
+   "task": 5402,
+   "title": "Commutant and multiplicity spaces",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "commutant-84 row 5402: dim stab 19, l_M 13, commutant of l_M on S+ dim 6 with 6 isotypic types of multiplicity 1 (no multiplicity space); so(10) commutant on S+ dim 1."
+  },
+  {
+   "task": 5403,
+   "title": "Schur–Weyl / F_ALIGN",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "F_ALIGN DERIVED_OVER[I84]: Schur-Weyl on S+ (x) F, so(10)-commutant = End(F), restricting diagonally to the six F_lambda (row 5402 flag 1; check C9)."
+  },
+  {
+   "task": 5404,
+   "title": "Carrier search beyond the census",
+   "block": "D",
+   "star": true,
+   "verdict": "NO_GO_SCOPED",
+   "evidence": "[U84-CAR] carrier-search-84 row 5404: 0 of the 9 frozen candidates CAR-1..CAR-9 is a native chiral carrier with multiplicity >= 2 (so none with 3)."
+  },
+  {
+   "task": 5405,
+   "title": "Reduction-filtration index",
+   "block": "D",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "index-84 row 5405: the reduction-filtration index needs N, a fitted posterior in the texts (blocker 1), and the n_j, which are not native (blocker 2)."
+  },
+  {
+   "task": 5406,
+   "title": "E6 27 under SO(10) × U(1)",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "e8-branch-84 rows 25400: an E6 node splits the 27 as 16 + 10 + 1 under SO(10) x U(1)."
+  },
+  {
+   "task": 5407,
+   "title": "Zero-mode spectra",
+   "block": "D",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Zero-mode spectra need a Dirac operator and dynamics (AD-49: algebraic carriers only)."
+  },
+  {
+   "task": 5408,
+   "title": "Equivariant indices on OG⁺ and Gr(2,5)",
+   "block": "D",
+   "star": false,
+   "verdict": "UNDERDETERMINED",
+   "evidence": "Borel-Weil: H0(Gr(2,5), O(1)) = 10, H0(OG+, O(1)) = 16 (row 25404); an equivariant index needs a bundle / flux choice, an input (rule 5)."
+  },
+  {
+   "task": 5409,
+   "title": "R1 status of EXT_SEDS3 and flux packages",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "EXT_SEDS3 and flux packages keep their S83 premise classes (TARGET_SHAPED / BLOCKED) in v19; EXT_SEDS3 lies in one of the two minimal residual sets."
+  },
+  {
+   "task": 5410,
+   "title": "PR-NUM-4 census extension",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "census-84 (PR-NUM-4): the 14 frozen entries evaluated in order before comparison (sha48 131246533644246); 12 defined, 2 removed as ill-defined (N - 4: R6; sl2 strings: sl2 unspecified); entries 0-6 equal 3, none a native copy count: 0 carriers, all NUMERICAL_COINCIDENCE (row 35410)."
+  },
+  {
+   "task": 5411,
+   "title": "Anomaly filter",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Anomaly filter is vacuous on so(10) carriers: D5 has no cubic invariant, so every candidate is anomaly-free; it removes nothing."
+  },
+  {
+   "task": 5412,
+   "title": "W ⊕ W rejection audit",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "W (+) W rejection: carrier-search-84 rows 15404 report net chirality per candidate; mixed S+ / S- candidates have net chirality 0 and are rejected."
+  },
+  {
+   "task": 5413,
+   "title": "S6.count terminal",
+   "block": "D",
+   "star": false,
+   "verdict": "NO_GO_SCOPED",
+   "evidence": "[U84-CAR] S6.count: needs MULT_F_3 ([FAM]); no native carrier (T5404)."
+  },
+  {
+   "task": 5414,
+   "title": "S6.completeW terminal",
+   "block": "D",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "S6.completeW: one complete W per S+ copy natively (clifford-carrier-84, SHARED.completew84), three full copies conditional on [FAM] (graph node P7.L5.s6_completew84)."
+  },
+  {
+   "task": 5415,
+   "title": "S6.align terminal",
+   "block": "D",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "S6.align: F_ALIGN derived; the align terminal inherits the [FAM] condition of completeW (P7.L5.s6_align84)."
+  },
+  {
+   "task": 5416,
+   "title": "AD-38 freeze audit",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "AD-38 freeze audit: frozen dictionaries / S3 untouched (AD-51)."
+  },
+  {
+   "task": 5417,
+   "title": "Register Block D operations",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block D operations registered: theta-frame-84, e8-branch-84, commutant-84, carrier-search-84, index-84, census-84."
+  },
+  {
+   "task": 5418,
+   "title": "Independent Python cross-check of Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Independent Python C1, C9 (10/10 PASS (58.3 s))."
+  },
+  {
+   "task": 5419,
+   "title": "Typed-graph update for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Graph v19: Block D nodes."
+  },
+  {
+   "task": 5420,
+   "title": "Falsification watch for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Falsification watch: none failed."
+  },
+  {
+   "task": 5421,
+   "title": "Statistics audit for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Exact."
+  },
+  {
+   "task": 5422,
+   "title": "Comparator isolation for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Census frozen before comparison (sha unchanged flag 1)."
+  },
+  {
+   "task": 5423,
+   "title": "Decision packet for [FAM]",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Decision packet for [FAM] in SST84 document: MULT_F_3 remains the only [FAM] member; adoption NOT YET."
+  },
+  {
+   "task": 5424,
+   "title": "Literature labels for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Literature labels: Kac coordinates, Vinberg theta-groups, Borel-Weil, Schur-Weyl."
+  },
+  {
+   "task": 5425,
+   "title": "Block D summary",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block D summary: no native family carrier in U84-CAR; F_ALIGN derived."
+  },
+  {
+   "task": 5426,
+   "title": "Native algebraic fermion carrier",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "clifford-carrier-84 row 5426: U_fer = C^0(K; S+) = S+ (x) C^V on 84/84 complexes, d0 = m, 0 Clifford defects, chirality omega = +1 on S+, -1 on S-, order 2."
+  },
+  {
+   "task": 5427,
+   "title": "Field-level universe U_fer",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Field-level U_fer: D0_EQ_M holds natively on 84/84 (replaces FLAG_LEVEL, DERIVED_OVER[I84]); X_TENSOR at field level needs the Lorentz factor S_L (AD-49), recorded BLOCKED in T5435."
+  },
+  {
+   "task": 5428,
+   "title": "Neutral singlet and completeW at carrier level",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "One SL5-singlet weight per S+ copy (row 5426), complete W per copy at carrier level."
+  },
+  {
+   "task": 5429,
+   "title": "Deformation complex of A1-labellings",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "deform-labels-84 row 5429: dim T_p = 11, N_e = 5, P_p-irreducible (0 invariant proper subspaces); l_M blocks 3 + 2 with Y = 2, -3 appear only after the A3 line ([SEL])."
+  },
+  {
+   "task": 5430,
+   "title": "Canonical projector and complementary-sector separation",
+   "block": "E",
+   "star": true,
+   "verdict": "NO_GO_SCOPED",
+   "evidence": "[U84-GAU] no canonical projector separating the 3 and 2 blocks of N_e without the line: N_e is P_p-irreducible (row 5429)."
+  },
+  {
+   "task": 5431,
+   "title": "Canonical unipotent transporters",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "unipotent-transport-84 row 5431: 772 A1 edges, g_xy x ~ y and g_yx = g_xy^-1 on 772/772; transporters commute; 20 labels outside the chart reported."
+  },
+  {
+   "task": 5432,
+   "title": "Holonomy algebra",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "holonomy-84 row 5432: 678 triangles with trivial holonomy; holonomy Lie algebra dim 0; no G''-valued non-abelian link field."
+  },
+  {
+   "task": 5433,
+   "title": "Discrete curvature and Bianchi identity",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Discrete curvature zero on 678/678 triangles, Bianchi identity trivial; check C4 (defects < 1e-14)."
+  },
+  {
+   "task": 5434,
+   "title": "Clifford intertwiner",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "yukawa-clifford-84 row 5434: Hom(S+ (x) S+, C) = 0, V once; Gamma(psi, psi) = 0 on 360/360 labels; Gamma(y_i, y_j) = 0 iff A1 on 741/741 pairs."
+  },
+  {
+   "task": 5435,
+   "title": "Field-residue terminal",
+   "block": "E",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Field-residue terminal: X_TENSOR and X_TENSOR_SECT need Lorentz / statistics content (AD-49); X_GAUGE NO_GO_SCOPED[U84-GAU]; D0_EQ_M, F_ALIGN, SPINZ4 DERIVED_OVER[I84]."
+  },
+  {
+   "task": 5436,
+   "title": "Statistics / Grassmann structure",
+   "block": "E",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Statistics / Grassmann structure: AD-49 (algebraic carriers only)."
+  },
+  {
+   "task": 5437,
+   "title": "Lorentz content",
+   "block": "E",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Lorentz content: AD-49."
+  },
+  {
+   "task": 5438,
+   "title": "Algebraic real-structure / Majorana candidate",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "so(10)-invariant bilinear forms on S+: dim 0 (check C9); no invariant Majorana form on S+."
+  },
+  {
+   "task": 5439,
+   "title": "Transporter composition and refinement",
+   "block": "E",
+   "star": false,
+   "verdict": "PARTIALLY_PROVEN",
+   "evidence": "Composition: cocycle and inverse exact on 772 edges (row 5431, C4); refinement not available (T5366)."
+  },
+  {
+   "task": 5440,
+   "title": "A3-everywhere versus mixed complexes",
+   "block": "E",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "Mixed complexes with A3 and non-A3 vertices are not in the frozen universe (only single-vertex stars)."
+  },
+  {
+   "task": 5441,
+   "title": "S82 Abelian obstruction reconciliation",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "S82 Abelian obstruction reconciled: holonomy algebra abelian (dim 0) on 678 triangles."
+  },
+  {
+   "task": 5442,
+   "title": "Higgs triplet deformation class",
+   "block": "E",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "Higgs-triplet deformation class: the 3 + 2 split of N_e exists only after the A3 line ([SEL]) (row 5429)."
+  },
+  {
+   "task": 5443,
+   "title": "Yukawa with Higgs in N_e versus V",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Yukawa with Higgs in V exists once (row 5434); N_e is not an so(10)-module, so no so(10)-equivariant Yukawa into N_e."
+  },
+  {
+   "task": 5444,
+   "title": "X22 / X23b field-level universes",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "X22 / X23b DERIVED_OVER[I84] from the A1 dim-3 clause: non-pure spinors have dim L_y = 1 < 3 (row 25356: 12/12), all 360 labels pure and decomposable. A1 stays in R84."
+  },
+  {
+   "task": 5445,
+   "title": "X_TENSOR_SECT at field level",
+   "block": "E",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "X_TENSOR_SECT at field level: AD-49."
+  },
+  {
+   "task": 5446,
+   "title": "Interaction audit among field premises",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Interaction audit: package-level residual sets computed over the v19 antichain (ledger-84; 2 minimal sets of size 4, core of 3)."
+  },
+  {
+   "task": 5447,
+   "title": "Register Block E operations",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E operations registered: clifford-carrier-84, deform-labels-84, unipotent-transport-84, holonomy-84, yukawa-clifford-84."
+  },
+  {
+   "task": 5448,
+   "title": "Independent Python cross-check of Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Independent Python C4, C9 (10/10 PASS (58.3 s))."
+  },
+  {
+   "task": 5449,
+   "title": "Typed-graph update for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Graph v19: Block E nodes."
+  },
+  {
+   "task": 5450,
+   "title": "Falsification watch for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Falsification watch: none failed."
+  },
+  {
+   "task": 5451,
+   "title": "Statistics audit for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Exact (Python C4 is floating-point with stated tolerance; Java exact)."
+  },
+  {
+   "task": 5452,
+   "title": "Comparator isolation for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Doublet-triplet labels compared only after the native quotient (row 5429 order)."
+  },
+  {
+   "task": 5453,
+   "title": "Decision packet for field premises",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Decision packet for field premises in SST84 document."
+  },
+  {
+   "task": 5454,
+   "title": "Literature labels for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Literature labels: Clifford modules, pure spinors (Cartan, Chevalley), lattice holonomy."
+  },
+  {
+   "task": 5455,
+   "title": "Block E summary",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E summary: four S83 non-derived atoms derived; X_GAUGE scoped no-go; X_TENSOR / X_TENSOR_SECT blocked."
+  },
+  {
+   "task": 5456,
+   "title": "Native Chevalley bracket",
+   "block": "F",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "chevalley-84 row 5456: native Chevalley bracket (Frenkel-Kac sign cocycle) for k = 1..4 (A4, D5, E7, E8); Jacobi and antisymmetry exhaustive on all basis triples, 0 failures (erratum R5)."
+  },
+  {
+   "task": 5457,
+   "title": "k = 3 by characteristics",
+   "block": "F",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "theta-char-84 k = 3 row 25457: 22940 W0-classes, 25 candidates, 25 characteristics certified, 0 ambiguous, 17 full-rank orbits (sha48 10691027489250)."
+  },
+  {
+   "task": 5458,
+   "title": "k = 4 by characteristics",
+   "block": "F",
+   "star": true,
+   "verdict": "NUMERICAL",
+   "evidence": "theta-char-84 k = 4: 64 candidates, 63 certified, 1 ambiguous (dims 12 / 18, passes post-hoc screens), 38 full-rank; completeness not certified."
+  },
+  {
+   "task": 5459,
+   "title": "k = 5 θ-group",
+   "block": "F",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "theta-z5-84: Z/5 grading of E8 at node 7 exact (g0 48, g_i 50); Cartan-subspace dim 2 NUMERICAL; little Weyl group BLOCKED (no native normaliser algorithm, blocker 3)."
+  },
+  {
+   "task": 5460,
+   "title": "Closure relations",
+   "block": "F",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "Closure relations not computed."
+  },
+  {
+   "task": 5461,
+   "title": "Stabilisers and component groups",
+   "block": "F",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "Stabilisers and component groups not computed."
+  },
+  {
+   "task": 5462,
+   "title": "Duality k ↔ 10 − k re-check",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Duality k <-> 10 - k: SL5 RAW maxima symmetric (k and 10 - k equal for k = 1..9; check C3)."
+  },
+  {
+   "task": 5463,
+   "title": "Realisability by A1 neighbours update",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Realisability by A1 neighbours: S83 universeU83Finite83 mode 2 rows reused by hash; unchanged."
+  },
+  {
+   "task": 5464,
+   "title": "Σ_SM on the closed universe",
+   "block": "F",
+   "star": false,
+   "verdict": "UNDERDETERMINED",
+   "evidence": "Sigma_SM on the closed universe needs k = 4 completeness (1 ambiguous) and k >= 5."
+  },
+  {
+   "task": 5465,
+   "title": "D5 3-grading consistency with the Jordan pair",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "D5 3-grading consistent with the Jordan pair: constant c = 1 (row 5381)."
+  },
+  {
+   "task": 5466,
+   "title": "E8 ⊃ SU(3) × E6 sub-decomposition",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "E8 > SU(3) x E6 sub-decomposition rows 15400 / 25400."
+  },
+  {
+   "task": 5467,
+   "title": "X.CITED_GR_CLASS final status",
+   "block": "F",
+   "star": false,
+   "verdict": "NUMERICAL",
+   "evidence": "X.CITED_GR_CLASS: k = 3 replaced natively (exact), k = 4 NUMERICAL (1 ambiguous); k >= 5 cited."
+  },
+  {
+   "task": 5468,
+   "title": "Register Block F operations",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F operations registered: chevalley-84, theta-char-84, theta-z5-84."
+  },
+  {
+   "task": 5469,
+   "title": "Independent Python cross-check of Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Independent Python C1 (10/10 PASS (58.3 s))."
+  },
+  {
+   "task": 5470,
+   "title": "Typed-graph update for Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Graph v19: SHARED.theta_k4_84, SHARED.dstrat_k5_84, P7.DSTRAT84(_FULL)."
+  },
+  {
+   "task": 5471,
+   "title": "Falsification watch for Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Falsification watch: none failed."
+  },
+  {
+   "task": 5472,
+   "title": "Statistics audit for Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "k = 4 F_p screens preregistered (seeds 841..844); post-hoc screens diagnostic only."
+  },
+  {
+   "task": 5473,
+   "title": "Comparator isolation for Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Comparator isolation: Sigma_SM not consulted by the classification."
+  },
+  {
+   "task": 5474,
+   "title": "Literature labels for Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Literature labels: Vinberg, Kac, Frenkel-Kac, Djokovic (cited, not used as evidence)."
+  },
+  {
+   "task": 5475,
+   "title": "Block F summary",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F summary: native bracket; k = 3 exact; k = 4 NUMERICAL; k = 5 blocked."
+  },
+  {
+   "task": 5476,
+   "title": "Residue ledger R84",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "R84 = [SEL] (8) + [FAM] (1) + 14 Lambda_gen atoms (4 NO_GO_SCOPED, 10 BLOCKED); 6 Lambda_gen atoms DERIVED_OVER[I84] (ledger-84 row 0)."
+  },
+  {
+   "task": 5477,
+   "title": "SST-84 statement",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "SST-84 statement over the frozen v19 graph: sst84-certificate-84 row 5477 = 2 classes + 14 atoms vs S83 2 classes + 12 BLOCKED; package level: minimal residual size 4, 2 minimal sets, core {SEL_B, X_GAUGE, X_TENSOR} (row 25477)."
+  },
+  {
+   "task": 5478,
+   "title": "SST-84 certificates",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Certificates: all 68 antichain members of P7.STRUCT84.GATE entail a [SEL] and a [FAM] member (row 5478); package-to-entailed-atom mapping exported; check C6."
+  },
+  {
+   "task": 5479,
+   "title": "Derivation chain S1–S11",
+   "block": "G",
+   "star": true,
+   "verdict": "CONDITIONAL",
+   "evidence": "Derivation chain S1-S11: each step CONDITIONAL on R84 + [SEL] + [FAM]; top level SM NOT_DERIVED."
+  },
+  {
+   "task": 5480,
+   "title": "D-AX, D-AX-1F, D1 and D1-1F recomputation",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "D-AX, D-AX-1F, D1, D1-1F recomputed on v19: statuses over the 8 columns 6 1 6 6 6 1 6 1 (row 5480)."
+  },
+  {
+   "task": 5481,
+   "title": "Gate v19 and STRUCT84 matrix",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Gate v19: 1636 nodes, 3756 edges, 97 EXT, 0 violations; STRUCT84 matrix 8 columns x 63 cells, one status per cell (C6 re-propagation 504 cells)."
+  },
+  {
+   "task": 5482,
+   "title": "Raw G_min k = 7 class",
+   "block": "G",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "Raw G_min k = 7 class: OPEN (carried)."
+  },
+  {
+   "task": 5483,
+   "title": "Gate v18 regression",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Gate v18 regression: pre-84 node statuses unchanged (typed-graph-84 mode 2)."
+  },
+  {
+   "task": 5484,
+   "title": "Full D-STRAT gate status",
+   "block": "G",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Full D-STRAT: P7.DSTRAT84_FULL BLOCKED (k = 4 exact completeness and k = 5 little Weyl group)."
+  },
+  {
+   "task": 5485,
+   "title": "P1 CDT correspondence",
+   "block": "G",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "P1 CDT correspondence: no S84 construction; carried."
+  },
+  {
+   "task": 5486,
+   "title": "P1 formal-HC consistency audit",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "HC used only as formal premise; v19 separates formal HC premises from physical claims."
+  },
+  {
+   "task": 5487,
+   "title": "P8 CST correspondence",
+   "block": "G",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "P8 CST correspondence: no S84 construction; carried."
+  },
+  {
+   "task": 5488,
+   "title": "P9 CFS correspondence",
+   "block": "G",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "P9 CFS correspondence: no S84 construction; carried."
+  },
+  {
+   "task": 5489,
+   "title": "Cross-branch common-core audit",
+   "block": "G",
+   "star": false,
+   "verdict": "PARTIALLY_PROVEN",
+   "evidence": "Common core computed for P7 only ({SEL_B, X_GAUGE, X_TENSOR}); P1 / P8 / P9 not recomputed."
+  },
+  {
+   "task": 5490,
+   "title": "Structural SM terminal matrix",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Structural SM terminal matrix = STRUCT84 matrix (TASK5341_PLUS_STRUCT84_MATRIX.json)."
+  },
+  {
+   "task": 5491,
+   "title": "Physical-gate firewall",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Physical-gate firewall: 0/54 N-gates; no N node added in S84."
+  },
+  {
+   "task": 5492,
+   "title": "Final adoption packet (AD-51)",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Adoption packet: AD-51 NOT YET; P_KN_DEG TARGET_SHAPED, not adopted; S3 frozen."
+  },
+  {
+   "task": 5493,
+   "title": "Exports and independent re-propagation",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Exports + independent re-propagation: 180 node-mode evaluations, 504 matrix cells, 0 mismatches (C6)."
+  },
+  {
+   "task": 5494,
+   "title": "Non-claims and T5511 transition-mechanism handoff",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Non-claims and COMPACTIFICATION_TRANSITION_RESEARCH_BRIEF_T5511.md."
+  },
+  {
+   "task": 5495,
+   "title": "Final structural report",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Final structural report SESSION84_REPORT_T5341_PLUS.md (row 5495: SM NOT_DERIVED, 0 N-gates)."
+  },
+  {
+   "task": 5496,
+   "title": "Clean compile",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Clean compile: mvn -o -q clean compile: exit 0, 20 s, 2026-12-18T03:01:22Z, Temurin 17.0.21.1, Maven 3.9.11."
+  },
+  {
+   "task": 5497,
+   "title": "Focused Maven tests",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Focused Maven: focused Maven (Session70-84 critical derivation tests + ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest): exit 0, Tests run: 111, Failures: 0, Errors: 0, Skipped: 0, 400 s."
+  },
+  {
+   "task": 5498,
+   "title": "Independent finite checks",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Independent finite checks: 10/10 PASS (58.3 s)."
+  },
+  {
+   "task": 5499,
+   "title": "Session 84 verifier",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "verify_session84.py: 22/22 PASS, mutations 19/19."
+  },
+  {
+   "task": 5500,
+   "title": "Mutation tests",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Mutation tests: in verify_session84.py and Session84CriticalDerivationTest#mutationTests."
+  },
+  {
+   "task": 5501,
+   "title": "Type and graph validation",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Type and graph validation: v19 validate84 0 violations, no dangling edge."
+  },
+  {
+   "task": 5502,
+   "title": "No-hardcode and source audit",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "No-hardcode audit on the Session 84 production files (verifier); census entries computed from registered operations (no literal values)."
+  },
+  {
+   "task": 5503,
+   "title": "Full Maven suite",
+   "block": "H",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Full Maven suite NOT_RUN_RESOURCE_LIMIT: the sandbox cannot complete the full suite in the session budget; focused suite run instead."
+  },
+  {
+   "task": 5504,
+   "title": "CI status",
+   "block": "H",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "CI_NOT_RUN: no push credentials in the sandbox."
+  },
+  {
+   "task": 5505,
+   "title": "Telemetry",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Telemetry: per-operation timings in the export log (OPS_ROWS_S84.json ms fields)."
+  },
+  {
+   "task": 5506,
+   "title": "Reproduction script",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "tools/session84/reproduce84.sh."
+  },
+  {
+   "task": 5507,
+   "title": "Evidence manifest and hashes",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Evidence manifest and sha256 hashes in TASK5341_PLUS_VERIFICATION_SUMMARY.json."
+  },
+  {
+   "task": 5508,
+   "title": "Bundle and history delivery",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "session84.bundle with refs session80..session84 and S84-* tags, verified."
+  },
+  {
+   "task": 5509,
+   "title": "Handoff",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "SESSION84_HANDOFF.md, next pointer T5511."
+  },
+  {
+   "task": 5510,
+   "title": "Independent final audit",
+   "block": "H",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "Independent final audit requires an external auditor; the internal verifier is not independent."
+  }
+ ]
+}

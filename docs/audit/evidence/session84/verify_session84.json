@@ -1,0 +1,260 @@
+{
+ "session": 84,
+ "head": "e57abb0eed50190f27895950fbbfb9825549c65c",
+ "passed": 22,
+ "total": 22,
+ "mutations": "19/19",
+ "checks": [
+  {
+   "check": "required files present (30)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "170 task records once each, vocabulary, 44 stars, no starred PARTIALLY_PROVEN, NO_GO scoped",
+   "pass": true,
+   "detail": {
+    "n": 170,
+    "bad": [],
+    "star_pp": [],
+    "unscoped_nogo": []
+   }
+  },
+  {
+   "check": "typed graph v19: 0 violations, no dangling edge, regression clean, no Session 84 N-gate",
+   "pass": true,
+   "detail": {
+    "violations": [],
+    "dangling": [],
+    "regression": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "nodes": 1636,
+    "s84": 94,
+    "version": "v19"
+   }
+  },
+  {
+   "check": "ledger partition [SEL] | [FAM] | Lambda_gen, residue labels, no I84-wide NO_GO",
+   "pass": true,
+   "detail": {
+    "sel": 8,
+    "fam": 1,
+    "gen": 20,
+    "all": 29,
+    "bad": [],
+    "r84": 14
+   }
+  },
+  {
+   "check": "P_KN_DEG TARGET_SHAPED, not adopted (AD-51)",
+   "pass": true,
+   "detail": {
+    "new": [
+     "X.P_KN_DEG.P7"
+    ]
+   }
+  },
+  {
+   "check": "STRUCT84 matrix: 8 columns, one status per cell, gate statuses",
+   "pass": true,
+   "detail": {
+    "bad": [],
+    "gate": [
+     "BLOCKED",
+     "CONDITIONAL",
+     "BLOCKED",
+     "BLOCKED",
+     "BLOCKED",
+     "CONDITIONAL",
+     "BLOCKED",
+     "CONDITIONAL"
+    ]
+   }
+  },
+  {
+   "check": "residues: package-to-entailed-atom mapping, v18 60/60, FLAG_LEVEL",
+   "pass": true,
+   "detail": {
+    "packages": 68,
+    "unmapped": []
+   }
+  },
+  {
+   "check": "AD-46..AD-51 present, AD-47 and AD-51 NOT YET",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "report: 25 tables, 170 tasks, top line, non-claims",
+   "pass": true,
+   "detail": {
+    "tables": true,
+    "tasks": true
+   }
+  },
+  {
+   "check": "extremal selections recorded before the A3 join (8/8 sha flags)",
+   "pass": true,
+   "detail": {
+    "principles": 8
+   }
+  },
+  {
+   "check": "census: 14 PR-NUM-4 entries in frozen order, entries 0-6 equal 3, 0 carriers, 2 removed, frozen before comparison",
+   "pass": true,
+   "detail": {
+    "eq3": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "carriers": 0,
+    "removed": [
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "check": "GIT norm, linearisation and compact form frozen (PR-A84)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "finite universes and bounds frozen (PR-I84)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "9 preregistration registers committed in S84-PREREG",
+   "pass": true,
+   "detail": [
+    "docs/audit/evidence/session84/preregistration/PR-A84.json",
+    "docs/audit/evidence/session84/preregistration/PR-B84.json",
+    "docs/audit/evidence/session84/preregistration/PR-C84.json",
+    "docs/audit/evidence/session84/preregistration/PR-CAR-84.json",
+    "docs/audit/evidence/session84/preregistration/PR-GATE-19.json",
+    "docs/audit/evidence/session84/preregistration/PR-I84.json",
+    "docs/audit/evidence/session84/preregistration/PR-NUM-4.json",
+    "docs/audit/evidence/session84/preregistration/PR-SST-84.json",
+    "docs/audit/evidence/session84/preregistration/PREFLIGHT_S84.json"
+   ]
+  },
+  {
+   "check": "preregistration 76853866 is an ancestor of HEAD",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "SST83 document restored, hash equals the S83 source",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "no claim that S84 derives the physical k -> k-1 mechanism",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "no-hardcode audit on 10 production files",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "independent Python 10/10",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "32 Session 84 operations exported",
+   "pass": true,
+   "detail": [
+    "carrier-search-84",
+    "cech-84",
+    "census-84",
+    "chevalley-84",
+    "clifford-carrier-84",
+    "clique-84",
+    "commutant-84",
+    "deform-labels-84",
+    "deform-star-84",
+    "e8-branch-84",
+    "extremal-84",
+    "functional-search-84",
+    "gate-v19-84",
+    "groebner-84",
+    "hm-weight-84",
+    "holonomy-84",
+    "index-84",
+    "jordan-pair-84",
+    "kempf-ness-84",
+    "ledger-84",
+    "peirce-84",
+    "plucker-84",
+    "premise-classes-84",
+    "sst84-certificate-84",
+    "struct-matrix-84",
+    "theta-char-84",
+    "theta-frame-84",
+    "theta-z5-84",
+    "triangle-84",
+    "tripotent-star-84",
+    "unipotent-transport-84",
+    "yukawa-clifford-84"
+   ]
+  },
+  {
+   "check": "bundle verifies and carries session80..session84",
+   "pass": true,
+   "detail": [
+    "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36 refs/heads/session80",
+    "05d0594eb74de3a6ddef76128c50015d07ef6973 refs/heads/session81",
+    "57d5a306d0451f3106f211727ca59bef7a841cef refs/heads/session82",
+    "b7a4d694e2704f23bf23e19aeead707e464742a0 refs/heads/session83",
+    "e57abb0eed50190f27895950fbbfb9825549c65c refs/heads/session84",
+    "76853866de45fafcc7080f30f8a2368e819e7319 refs/tags/S84-PREREG",
+    "42c6a6e9d1aab4300d2414096579d2af4c01b30b refs/tags/S84-RESULTS",
+    "e57abb0eed50190f27895950fbbfb9825549c65c refs/tags/S84-VERIFY"
+   ]
+  },
+  {
+   "check": "mutation tests: 19/19 mutants detected",
+   "pass": true,
+   "detail": {
+    "killed": [
+     "mut_star_pp",
+     "mut_drop",
+     "mut_vocab",
+     "mut_unscoped",
+     "mut_dangling",
+     "mut_violation",
+     "mut_ledger",
+     "mut_i84",
+     "mut_adopt",
+     "mut_class",
+     "mut_matrix",
+     "mut_cols",
+     "mut_census",
+     "mut_census_order",
+     "mut_pmap",
+     "mut_extremal",
+     "mut_ad",
+     "mut_report",
+     "mut_report2"
+    ]
+   }
+  }
+ ]
+}

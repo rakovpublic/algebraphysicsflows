@@ -1,0 +1,57 @@
+{
+ "task": "T5341-T5344",
+ "public_head": "65cb2c5181cf54e8fd1c023d6fb1cfe2f8ccd883",
+ "public_parents": "ea571a9d118a800bc83a201cd10b1f4d353acd8e",
+ "public_tree": "bdba3d94a293ad1b9110a1d62aaed4c1dd3fc2fe",
+ "bundle_tip": "b7a4d694e2704f23bf23e19aeead707e464742a0",
+ "bundle_tip_tree": "551d380fad6343e32927261349d325e55467760d",
+ "bundle_refs": {
+  "session83": "b7a4d694e2704f23bf23e19aeead707e464742a0",
+  "S83-BUNDLE": "174c98e332e532e34588a02aef3c427ab71244ac",
+  "S83-VERIFY": "0f0ffe0725605d63ecc9b81d94d24354b70eb23e",
+  "S83-RESULTS": "28e8d43f4cb6d9f59f807f88b3b7437de3304f29",
+  "S83-PREREG": "11774ac34bf45e78fecab8519358aca9789c2345",
+  "session82": "57d5a306d0451f3106f211727ca59bef7a841cef",
+  "session81": "05d0594eb74de3a6ddef76128c50015d07ef6973",
+  "session80": "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36"
+ },
+ "diff_public_vs_bundle": "88 files changed, 45 insertions(+), 1 deletion(-)",
+ "diff_summary_nonmode": [
+  "create mode 100644 .gitattributes",
+  " create mode 100644 docs/audit/SST83_STRUCTURAL_SM_THEOREM.md",
+  " delete mode 100644 pax_global_header"
+ ],
+ "mode_changes": 84,
+ "java": "Temurin 17.0.21.1 (/tmp/ccdr-java-toolchain/jdk)",
+ "maven": "Apache Maven 3.9.11 (offline repository)",
+ "ops_before": 4340,
+ "graph_before": "v18 1542 nodes / 3502 edges / 96 EXT / 0 violations",
+ "task_pointer": "T5341",
+ "s83_sources": {
+  "SESSION83_REPORT_T5171_PLUS.md": "7388f3794ca62bcc47066d71b34a741350dc8e0faedafeb66b32c363a0ceae67",
+  "SESSION83_HANDOFF.md": "6853fae34442968c4c18f2cf747c41bf2ec7972f29d585749363cec54183daf8",
+  "docs/audit/SST83_STRUCTURAL_SM_THEOREM.md": "e46104bd529467e4da910a58f7afc74c9ba2fae74c0f4c74502409a20b8ef024",
+  "docs/audit/LINE_SPAN_AND_SUMMANDS_S83.md": "8fe16e28ce9d6cf86336a934bba1198992b4b653a093fa5b221df4ef5cbe30d9",
+  "docs/audit/CASCADE_HISTORY_ROUTE_S83.md": "365e50de966013796af828d2f8abfa3113b74a20fab7484b52d2cfb999f5a2cd",
+  "docs/audit/PREMISE_LEDGER_S83.md": "65836ff326686e6df4e96153c171cc53b37856e1716f7c3a74f3823e6a4a1430",
+  "docs/audit/FAMILY_ENDGAME_S83.md": "f325383129cd2330954bc54c093f7866a18e3aa1e3618161c5d4cb390b49fd13",
+  "docs/audit/DSTRAT_CHARACTERISTICS_S83.md": "fb4d8213cf8361be38a065e18bd7badcb8f7426aff59dc450d974cefcda70881",
+  "docs/audit/ERRATA_S82_IN_S83.md": "ef3be745a992d7b36ed21c9efe7ed40d852d01eaa7da0033887bb34f0a293a85",
+  "docs/audit/TASK5171_PLUS_PREMISE_LEDGER.json": "324792f11f7b48ac4a96184b8c26c862a621adb3b7d2e45b79666a6f9f85e48e",
+  "docs/audit/TASK5171_PLUS_UNIVERSES.json": "0042eb623fa5085a339e03cdf0a05b4e4e283138ceab3a846903f0c2e21ba377",
+  "docs/audit/TASK5171_PLUS_FAMILY_CENSUS.json": "8802ed5f8d12f5cc6c4df2a62122596b8768d3286f38b98e9b1f794883004869",
+  "docs/audit/TASK5171_PLUS_DSTRAT.json": "34cffa85f2228a4711cb69564b6e24436394607491bebdb87462901a9bb325f8",
+  "docs/audit/TASK5171_PLUS_TYPED_GRAPH.json": "1aec4540545073de4a7c83197b7310452c1630c9e65b0404d91a583f0f7a4a3b",
+  "docs/audit/TASK5171_PLUS_STRUCT83_MATRIX.json": "4f61df369b2af209566e04e3f33c5166f6e234acfe5cb3b2f95e5481349271a9",
+  "docs/audit/TASK5171_PLUS_VERIFICATION_SUMMARY.json": "ef2c2cdc1824cb75250a59067eded28c8941770f2b453b0b1f68afb1443a7dc1",
+  "docs/audit/TASK5171_PLUS_PREREGISTRATION_LEDGER.json": "dec688284eb5f21397de662756b3636051b7cbe9b2c4d76bcdff5436b1b27a17",
+  "docs/audit/PREDATING_QUOTES_S83.json": "1092e36794175daede5039857067adc0b3c8c1bf0e2c7a7daf1477fe317ef265",
+  "tools/session83/check_independent83.py": "2ffe88ee2f30859d421f2964e592e42a5683e22e99830d9fe1bc7c60fe070ee5",
+  "tools/session83/verify_session83.py": "212d2c3fce4f5d62c00f1767f5571657b0d082666e875deff940f497e41edbef"
+ },
+ "predating_blobs": {
+  "CCDR_v7_10_EN.docx": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+  "Synthesis_v3_9_EN.docx": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199"
+ },
+ "prompt_status": "author-supplied draft; committed verbatim in S84-PREREG at docs/prompts/SESSION84_PROMPT_T5341-T5510.md"
+}

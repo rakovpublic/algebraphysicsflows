@@ -1,0 +1,24 @@
+{
+ "register": "PR-B84",
+ "task": "T5353",
+ "theta_candidates": {
+  "E7_k3": "Z-grading of roots(3) by d (grade = (sum a)/2); candidate g0 = gl5 + sl3, g1 = Lambda^2 C^5 (x) C^3; to verify: all graded pieces, sum 133, degree rule via the native bracket, g0 at Lie-algebra level",
+  "E8_k4": "Z-grading of roots(4); g1 = Lambda^2 C^5 (x) C^4",
+  "E8_Z5": "Z/5 grading for k = 5 (g1 = Lambda^2 C^5 (x) C^5) obtained from a grading element in the E8 lattice: derived first, else BLOCKED"
+ },
+ "e8_subalgebra": "A2 x E6 from removing the mark-3 node of the extended E8 diagram of roots(4); all Borel-de Siebenthal options enumerated (prime marks)",
+ "k3_orbits": "17 NF of Session 82 (Session82Theta.NF[3]) + 5 (k=2) + 2 (k=1)",
+ "rules": [
+  "E8-adjoint branching is never a fermion carrier (rule 15)",
+  "a frame factor sl_k is family only under rule 14",
+  "normal-space decomposition and SM labels are outputs, not inputs"
+ ],
+ "theta_characteristics": {
+  "method": "Vinberg characteristics: candidate h = W0-dominant elements of W.h_O over the characteristics h_O of the nilpotent G-orbits (Dynkin labels in {0,1,2}, each tested); W0-classes of W.h_O by reflection graph search with W0-re-dominantisation",
+  "filters_rigorous": "bigraded sl2 condition: on every diagonal 2i - j = c the dimensions D(i, j) are symmetric (j <-> -j) and unimodal",
+  "positive_certificate": "explicit integer e in g1(h,2) and exact rational f in g_-1(h,-2) with [e, f] = h (Q arithmetic)",
+  "negative_screen": "up to 4 pseudo-random e over F_p (p = 2^31 - 1, seeds 841..844); a candidate passing the rigorous filter but failing all screens is AMBIGUOUS and counted, never silently dropped",
+  "k5": "Z/5 grading from the mark-5 node of the extended E8 diagram of roots(4) (Kac coordinates), derived before any orbit computation; Cartan subspace dimension at a pseudo-random point over F_p is NUMERICAL"
+ },
+ "g_double_prime": "l_M = gl(M) + gl(N) (M = span(e0, e1), N = span(e2, e3, e4)), the Levi of the stabiliser of the A3 line [e01] in gl5, acting on S+ = Lambda^even C^5 (x) det^-1/2 (derived, Session 83 summands)"
+}

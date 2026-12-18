@@ -1,0 +1,51 @@
+{
+  "session": 84,
+  "date": "2026-12-18",
+  "source": "docs/prompts/SESSION84_PROMPT_T5341-T5510.md section 2 (author-approved, locked)",
+  "carried": "AD-1..AD-45 unchanged; AD-41 strict and AD-45 NOT YET remain in force; S3 frozen (AD-38)",
+  "decisions": [
+    {
+      "id": "AD-46",
+      "question": "Replace containment necessity by **entailment necessity** (§0.3), and register **SST-83(b-ent)** by erratum as the closed S83 structural theorem?",
+      "decision_verbatim": "**YES — LOCKED.** Replace containment necessity by entailment necessity. Register SST-83(b-ent) by a versioned erratum, reuse the S83 entailment 60/60, independence and irreducibility certificates by hash, and preserve the original S83 record. Apply the explicit package-to-entailed-atom quantifier in §0.3; a derived disjunction alone is not enough.",
+      "locked": true
+    },
+    {
+      "id": "AD-47",
+      "question": "D_FOLD / H_UNIQUE (S83 handoff T5343)",
+      "decision_verbatim": "**NOT YET — LOCKED.** Do not adopt D_FOLD or H_UNIQUE. They remain TARGET_SHAPED and may appear only as explicitly labelled premises in [SEL]-entailing sufficient packages.",
+      "locked": true,
+      "adopted": false
+    },
+    {
+      "id": "AD-48",
+      "question": "Admit **algebraic extremal principles** (GIT stability or instability, closed orbits, Kempf–Ness strata, rigidity) as objects of study under rule 13, without adding any action functional?",
+      "decision_verbatim": "**YES — LOCKED.** Study GIT stability/instability, closed orbits, Kempf–Ness strata, rigidity and similar algebraic extremal principles. No new action functional is authorised. Any principle absent from predating text and not proved from HC is `CONDITIONAL_ON_PRINCIPLE[P]`; χ_D^sat may be formalised only through its actual predating content.",
+      "locked": true,
+      "scope": "investigation of algebraic extremal principles only; no action functional authorised"
+    },
+    {
+      "id": "AD-49",
+      "question": "Field-realisation scope",
+      "decision_verbatim": "**LOCKED SCOPE:** representation content, algebraic carriers, deformation complexes and discrete connections/holonomy only. Lorentz structure, physical spin–statistics and dynamics are `BLOCKED_WITH_EXACT_REASON` unless natively derivable in structural mode. Formal Clifford representation theory may be computed; do not infer physical statistics or Lorentzian spacetime from it.",
+      "locked": true,
+      "scope": "representation content, algebraic carriers, deformation complexes, discrete connections/holonomy; Lorentz, spin-statistics, dynamics BLOCKED unless native"
+    },
+    {
+      "id": "AD-50",
+      "question": "Exceptional family routes (θ-frame sl₃ for k = 3; E8 ⊃ SU(3) × E6)",
+      "decision_verbatim": "**INVESTIGATE, NEVER ADOPT — LOCKED.** The θ-frame sl₃ and E8 ⊃ SU(3)×E6 routes are candidate investigations only. The complete grading (including its order/index and all graded components) and any chiral projection must be native. A chosen grading, frame factor or projection is not an adopted premise.",
+      "locked": true,
+      "adopted": false,
+      "scope": "investigate only; chosen grading/frame/projection never adopted"
+    },
+    {
+      "id": "AD-51",
+      "question": "Adoption",
+      "decision_verbatim": "**NOT YET — LOCKED.** Carry AD-45 NOT YET. No new premise is adopted. S₃ remains frozen. Produce a complete adoption packet for the SST-84 residue list, but do not adopt anything in S84.",
+      "locked": true,
+      "adopted": false
+    }
+  ],
+  "note": "These decisions authorise investigation and classification only. No target-shaped premise is adopted; no N-gate moves."
+}

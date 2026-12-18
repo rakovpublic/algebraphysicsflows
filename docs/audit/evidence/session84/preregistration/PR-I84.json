@@ -1,0 +1,37 @@
+{
+ "register": "PR-I84",
+ "task": "T5351",
+ "grammar": {
+  "description": "I84 = registered P7 builder chain (CCDRFinitePath operations up to *-83, 4340 ops) plus the native constructions 1-10 of prompt section 3.1. Closure operations: exact linear algebra over Q and Q(i) (span, intersection, kernel, quotient, tensor, wedge), restriction of a registered group action to an invariant subspace, Lie bracket of registered matrices, root-lattice arithmetic. Anything else entering a stream is a new premise and is classified (G1-G6).",
+  "items": {
+   "1": "pure-spinor geometry of OG+(5,10): pure spinors of S+ (Session 80 weight builder, Session 81 annihilators L(y)), lines (dim L cap L' = 3), maximal linear subspaces",
+   "2": "Pluecker/Grassmannian incidence of annihilators N_uv and star spans: labels y = s p + Psi(u), u in Lambda^2 C^5 (Session 82 Psi), Pluecker quadrics u ^ u = 0",
+   "3": "simplicial incidence / Cech data on finite labelled complexes (clique complex of the A1-adjacency graph)",
+   "4": "GL5, SL5, Spin(10,C) actions (Session 82 rho model; Session 81 Clifford maps); Hilbert-Mumford one-parameter subgroups of the diagonal torus and its Weyl conjugates; Kempf-Ness rate for the DECLARED compact form (input, rule 5)",
+   "5": "deformation complex of A1-labelled stars (section A-DEF): C0 = gl5 + C^n, C1 = (C + Lambda^2 C^5)^n, C2 = (Lambda^4 C^5)^n",
+   "6": "canonical unipotent transporters exp(u), y = p + Psi(u), u in Lambda^2 L_p (acting on S+ = Lambda^even by wedge with u)",
+   "7": "Clifford multiplication and pairings S+ x S+ -> V, S+ x V -> S- (Session 81 maps M, N)",
+   "8": "D5/E6/E7/E8 root data from the Session 83 reflection closure (roots(k), k = 1..4) and the Chevalley bracket N_{a,b} = eps(a,b) of a bimultiplicative sign cocycle (Frenkel-Kac)",
+   "9": "Jordan/Peirce structures only if built from 1-8 (the D5 3-grading Jordan pair of alternating 5x5 matrices)",
+   "10": "reduction filtrations/flags built from the predating cascade text only"
+  },
+  "full_grammar_claims": "Only results with a general mathematical proof (stated in the stream documents) may be labelled over I84; computer results are labelled with the exact universe id below."
+ },
+ "finite_universes": {
+  "U83": "Session 83 universe reused by hash: 86 star models (84 T_nat), labels over Q(i), definitions in Session83Universe.models()",
+  "U84-PAIRS": "all ordered label pairs of the 84 T_nat models of U83 (Pluecker encoding test)",
+  "U84-PLANES-F2": "all 155 two-dimensional subspaces of F_2^5 and all 2-subsets/3-subsets of them (pairwise-meeting lemma, exhaustive)",
+  "U84-STRATA": "D-STRAT representatives: k = 1 (2 NF), 2 (5 NF), 3 (17 NF), 4 (38 NF) of Session 82 (pool tuples), the six Levi summand sums k = 1,3,4,6,7,9 of Session 83, the U83 star spans; k = 5: the pool search tuples of Session 82 mode 15 if present, else BLOCKED; k = 7 computed directly (no duality reduction assumed)",
+  "U84-DEF": "deformation complexes of the 84 T_nat models of U83 (n <= 7 labels per star)",
+  "U84-CAR": "carrier candidates frozen in PR-CAR-84",
+  "U84-FER": "field-level algebraic universe: C0(K; S+) for K the clique complexes of the U83 T_nat stars with the centre (vertices <= 8)",
+  "U84-GAU": "finite complexes for holonomy: the U83 T_nat stars (centre p plus labels, edges = A1 adjacencies) and the closed loops of their clique complexes (triangles)",
+  "U84-ROOTS": "root systems of roots(k), k = 1..4 (D5, E6, E7, E8); Jacobi check over all unordered triples of basis elements"
+ },
+ "bounds": {
+  "field": "Q, Q(i); F_p with p = 2^31 - 1 only for screening, never as certificate",
+  "max_labels_per_star": 7,
+  "max_vertices": 8,
+  "sl2_screen_prime": 2147483647
+ }
+}

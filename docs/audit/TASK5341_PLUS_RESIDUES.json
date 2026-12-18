@@ -1,0 +1,1951 @@
+{
+ "session": 84,
+ "statement": "SST-84",
+ "classes": {
+  "[SEL]": [
+   "A3",
+   "CURIE",
+   "DESCENT",
+   "P_KN_DEG",
+   "SP_2",
+   "TAU_TRANSPORT",
+   "T_COLL",
+   "X14"
+  ],
+  "[FAM]": [
+   "MULT_F_3"
+  ]
+ },
+ "class_verdicts": {
+  "[SEL]": "NO_GO_SCOPED[U83] (no native selector; GIT / extremal / Jordan selections are R1 or TARGET_SHAPED)",
+  "[FAM]": "NO_GO_SCOPED[U84-CAR] (0/9 carriers); Ufam independence FLAG_LEVEL"
+ },
+ "atoms": {
+  "A1": {
+   "verdict": "NO_GO_SCOPED[U83]",
+   "s83": "INDEPENDENT[U83]",
+   "class": "GENERIC",
+   "reason": "U83 countermodels: N_DIST holds and A1 fails, and T_nat models where both hold (independence83): not derivable over I84 at scope U83"
+  },
+  "CLIFFOLD": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "its dictionary clause fold = A0 normal is the D_FOLD content (AD-47 NOT YET)"
+  },
+  "D0_EQ_M": {
+   "verdict": "DERIVED_OVER[I84]",
+   "s83": "INDEPENDENT[Ufam]",
+   "class": "TARGET_SHAPED",
+   "reason": "on the native carrier every multiplicity copy is one S+: d0 = m on 84/84 (clifford-carrier-84); the S83 Ufam countermodels use carriers that are not native"
+  },
+  "D_FOLD": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "AD-47 NOT YET: not in the predating texts (dictionary-search-83, functional-search-84); stronger than [SEL]"
+  },
+  "EXT_SEDS3": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "AD-50 investigate-only exceptional / external route; flux and external degree data are not I84 objects"
+  },
+  "F_ALIGN": {
+   "verdict": "DERIVED_OVER[I84]",
+   "s83": "INDEPENDENT[Ufam]",
+   "class": "TARGET_SHAPED",
+   "reason": "native algebraic carrier C^0(K; S+) = S+ (x) C^V (clifford-carrier-84) and End_so10(S+) = C (commutant-84): Schur-Weyl gives one multiplicity space for every component (align flag 1)"
+  },
+  "H_UNIQUE": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "AD-47 NOT YET: not in the predating texts (dictionary-search-83, functional-search-84); stronger than [SEL]"
+  },
+  "INT_FLUX_SELECT": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "AD-50 investigate-only exceptional / external route; flux and external degree data are not I84 objects"
+  },
+  "INT_T2FLUX": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "AD-50 investigate-only exceptional / external route; flux and external degree data are not I84 objects"
+  },
+  "N_DIST": {
+   "verdict": "NO_GO_SCOPED[U83]",
+   "s83": "INDEPENDENT[U83]",
+   "class": "GENERIC",
+   "reason": "U83 countermodels: A1 holds and N_DIST fails (repeated label): not derivable over I84 at scope U83"
+  },
+  "SCALAR_U1_FLUX": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "reason": "AD-50 investigate-only exceptional / external route; flux and external degree data are not I84 objects"
+  },
+  "SEL_B": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "N_e is P_p-irreducible (deform-labels-84: gl5 commutant 1, 0 invariant proper subspaces): no bosonic selector without [SEL]; the Lorentz-scalar property is BLOCKED (AD-49)"
+  },
+  "SPINZ4": {
+   "verdict": "DERIVED_OVER[I84]",
+   "s83": "ELIMINABLE",
+   "class": "TARGET_SHAPED",
+   "reason": "nu16 = 15 (m - mbar) + d0_total with D0_EQ_M derived and mbar = 0 (the native carrier is S+ only: omega = +1, clifford-carrier-84)"
+  },
+  "X10": {
+   "verdict": "DERIVED_OVER[I84]",
+   "s83": "ELIMINABLE",
+   "class": "CONVENTION",
+   "reason": "convention: native symmetry transitive on the frame choices, endpoint outputs representative-independent (S78 T4336, T4509/T4521)"
+  },
+  "X22": {
+   "verdict": "DERIVED_OVER[I84]",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "entailed by the A1 clause dim(L_p cap L_y) = 3: Pluecker theorem (plucker-84 5356) gives y = s p + Psi(u) with u decomposable (rank one) on 360/360 labels"
+  },
+  "X23a": {
+   "verdict": "NO_GO_SCOPED[U83]",
+   "s83": "INDEPENDENT[U83]",
+   "class": "AUTHOR_DEFINITION",
+   "reason": "U83 countermodels: N_DIST holds and A1 fails, and T_nat models where both hold (independence83): not derivable over I84 at scope U83"
+  },
+  "X23b": {
+   "verdict": "DERIVED_OVER[I84]",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "entailed by the A1 clause: a non-pure D5 spinor has dim L_y = 1 (L_y = span Q(y); plucker-84 25356, 12/12), so dim(L_p cap L_y) = 3 forces purity (cone admissibility)"
+  },
+  "X_GAUGE": {
+   "verdict": "NO_GO_SCOPED[U84-GAU]",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "U84-GAU (native chart transport): 772/772 unipotent transporters commute, 678/678 triangles have trivial holonomy (unipotent-transport-84, holonomy-84): the native transport is flat abelian, no independent G''-valued link field"
+  },
+  "X_TENSOR": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "INDEPENDENT[Ufam]",
+   "class": "GENERIC",
+   "reason": "algebraic content derived (native carrier S+ (x) C^V); the remaining S_L Lorentz-spinor factor is outside the algebraic scope (AD-49: Lorentz BLOCKED)"
+  },
+  "X_TENSOR_SECT": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s83": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "reason": "sector-wise split subsumed by the aligned native carrier; the S_L Lorentz factor is BLOCKED (AD-49)"
+  }
+ },
+ "r84_atoms": [
+  "A1",
+  "CLIFFOLD",
+  "D_FOLD",
+  "EXT_SEDS3",
+  "H_UNIQUE",
+  "INT_FLUX_SELECT",
+  "INT_T2FLUX",
+  "N_DIST",
+  "SCALAR_U1_FLUX",
+  "SEL_B",
+  "X23a",
+  "X_GAUGE",
+  "X_TENSOR",
+  "X_TENSOR_SECT"
+ ],
+ "derived_over_I84": [
+  "D0_EQ_M",
+  "F_ALIGN",
+  "SPINZ4",
+  "X10",
+  "X22",
+  "X23b"
+ ],
+ "s83_non_derived_now_derived": [
+  "D0_EQ_M",
+  "F_ALIGN",
+  "X22",
+  "X23b"
+ ],
+ "count": {
+  "ledger_level": {
+   "classes": 2,
+   "atoms": 14,
+   "no_go": 4,
+   "blocked": 10
+  },
+  "s83": {
+   "classes": 2,
+   "blocked": 12
+  },
+  "package_level": {
+   "minimal_residual_size": 4,
+   "minimal_sets": [
+    [
+     "EXT_SEDS3",
+     "SEL_B",
+     "X_GAUGE",
+     "X_TENSOR"
+    ],
+    [
+     "SEL_B",
+     "X_GAUGE",
+     "X_TENSOR",
+     "X_TENSOR_SECT"
+    ]
+   ],
+   "core_every_package": [
+    "SEL_B",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "size_histogram": {
+    "4": 2,
+    "5": 4,
+    "6": 14,
+    "7": 24,
+    "8": 16,
+    "9": 6,
+    "10": 2
+   }
+  }
+ },
+ "entailment": {
+  "preregistered_universe": "v18 gate antichain (PR-SST-84)",
+  "v18": {
+   "members": 60,
+   "sel": "60/60",
+   "fam": "60/60",
+   "check": "C10 SST-83(b-ent): v18 gate antichain 60 members; [SEL] containment 52, entailment 60; [FAM] containment 15, entailment 60"
+  },
+  "v19_extension": {
+   "members": 68,
+   "sel": "68/68",
+   "fam": "68/68"
+  }
+ },
+ "package_to_entailed_atom": [
+  {
+   "package": [
+    "EXT_SEDS3",
+    "SEL_B",
+    "X10",
+    "X14",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "X14",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "EXT_SEDS3",
+    "SEL_B",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "SEL_B",
+    "X10",
+    "X14",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "X14",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "SEL_B",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X14",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "X14",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "MULT_F_3",
+    "SEL_B",
+    "X10",
+    "X14",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "X14",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "SEL_B",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "A3",
+    "EXT_SEDS3",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "A3",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "A1",
+    "EXT_SEDS3",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "A3",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "A3",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "A3",
+    "INT_FLUX_SELECT",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "A3",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "A3",
+    "MULT_F_3",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "A3",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "A1",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "CURIE",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "CURIE",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "A1",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "EXT_SEDS3",
+    "N_DIST",
+    "P_KN_DEG",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "P_KN_DEG",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "A1",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "SP_2",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "SP_2",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "A1",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "TAU_TRANSPORT",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "TAU_TRANSPORT",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "A1",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "T_COLL",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "T_COLL",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "A1",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A3",
+    "EXT_SEDS3",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "A3",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "EXT_SEDS3",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "CLIFFOLD",
+    "DESCENT",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "DESCENT",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "A1",
+    "CLIFFOLD",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "CURIE",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "CURIE",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "CURIE",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "CURIE",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "CURIE",
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "CURIE",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "A1",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "D_FOLD",
+    "EXT_SEDS3",
+    "H_UNIQUE",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "D_FOLD+H_UNIQUE",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "A1",
+    "D_FOLD",
+    "EXT_SEDS3",
+    "H_UNIQUE",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "P_KN_DEG",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "P_KN_DEG",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "SP_2",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "SP_2",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "TAU_TRANSPORT",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "TAU_TRANSPORT",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "T_COLL",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "T_COLL",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "P_KN_DEG",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "P_KN_DEG",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "SP_2",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "SP_2",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "TAU_TRANSPORT",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "TAU_TRANSPORT",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "T_COLL",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "T_COLL",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "MULT_F_3",
+    "N_DIST",
+    "P_KN_DEG",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "P_KN_DEG",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "A1",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "SP_2",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "SP_2",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "A1",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "TAU_TRANSPORT",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "TAU_TRANSPORT",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "A1",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "T_COLL",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "T_COLL",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "A1",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "A3",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "A3",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A3",
+    "INT_FLUX_SELECT",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "A3",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A3",
+    "MULT_F_3",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "A3",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "CURIE",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "CURIE",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "EXT_SEDS3",
+    "N_DIST",
+    "P_KN_DEG",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "P_KN_DEG",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "SP_2",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "SP_2",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "TAU_TRANSPORT",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "TAU_TRANSPORT",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "T_COLL",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "T_COLL",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "CLIFFOLD",
+    "DESCENT",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "DESCENT",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "CLIFFOLD",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "CLIFFOLD",
+    "DESCENT",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "DESCENT",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "CLIFFOLD",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "CLIFFOLD",
+    "DESCENT",
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "DESCENT",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "A1",
+    "CLIFFOLD",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "D_FOLD",
+    "H_UNIQUE",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "D_FOLD+H_UNIQUE",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "D_FOLD",
+    "H_UNIQUE",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "D_FOLD",
+    "H_UNIQUE",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "D_FOLD+H_UNIQUE",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "A1",
+    "D_FOLD",
+    "H_UNIQUE",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "A1",
+    "D_FOLD",
+    "H_UNIQUE",
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "D_FOLD+H_UNIQUE",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "A1",
+    "D_FOLD",
+    "H_UNIQUE",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "CLIFFOLD",
+    "DESCENT",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "DESCENT",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "CLIFFOLD",
+    "EXT_SEDS3",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "CURIE",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "CURIE",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "CURIE",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "CURIE",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "CURIE",
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "CURIE",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "D_FOLD",
+    "EXT_SEDS3",
+    "H_UNIQUE",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "D_FOLD+H_UNIQUE",
+   "entails_FAM_member": "EXT_SEDS3",
+   "residual_lambda_gen": [
+    "D_FOLD",
+    "EXT_SEDS3",
+    "H_UNIQUE",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "P_KN_DEG",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "P_KN_DEG",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "SP_2",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "SP_2",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "TAU_TRANSPORT",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "TAU_TRANSPORT",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "T_COLL",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "T_COLL",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "P_KN_DEG",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "P_KN_DEG",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "SP_2",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "SP_2",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "TAU_TRANSPORT",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "TAU_TRANSPORT",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "T_COLL",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "T_COLL",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "MULT_F_3",
+    "N_DIST",
+    "P_KN_DEG",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "P_KN_DEG",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "SP_2",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "SP_2",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "TAU_TRANSPORT",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "TAU_TRANSPORT",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "T_COLL",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "T_COLL",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "CLIFFOLD",
+    "DESCENT",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "DESCENT",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "CLIFFOLD",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "CLIFFOLD",
+    "DESCENT",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "DESCENT",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "CLIFFOLD",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "CLIFFOLD",
+    "DESCENT",
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "DESCENT",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "CLIFFOLD",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  },
+  {
+   "package": [
+    "D_FOLD",
+    "H_UNIQUE",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "D_FOLD+H_UNIQUE",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "D_FOLD",
+    "H_UNIQUE",
+    "INT_FLUX_SELECT",
+    "INT_T2FLUX",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "D_FOLD",
+    "H_UNIQUE",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "entails_SEL_member": "D_FOLD+H_UNIQUE",
+   "entails_FAM_member": "INT_FLUX_SELECT",
+   "residual_lambda_gen": [
+    "D_FOLD",
+    "H_UNIQUE",
+    "INT_FLUX_SELECT",
+    "N_DIST",
+    "SCALAR_U1_FLUX",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ]
+  },
+  {
+   "package": [
+    "D_FOLD",
+    "H_UNIQUE",
+    "MULT_F_3",
+    "N_DIST",
+    "SEL_B",
+    "X10",
+    "X22",
+    "X23a",
+    "X23b",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "entails_SEL_member": "D_FOLD+H_UNIQUE",
+   "entails_FAM_member": "MULT_F_3",
+   "residual_lambda_gen": [
+    "D_FOLD",
+    "H_UNIQUE",
+    "N_DIST",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ]
+  }
+ ]
+}

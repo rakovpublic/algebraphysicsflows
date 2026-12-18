@@ -1,0 +1,34 @@
+{
+ "session": 84,
+ "frozen_in": "76853866de45fafcc7080f30f8a2368e819e7319",
+ "universes": {
+  "U83": "Session 83 universe reused by hash: 86 star models (84 T_nat), labels over Q(i), definitions in Session83Universe.models()",
+  "U84-PAIRS": "all ordered label pairs of the 84 T_nat models of U83 (Pluecker encoding test)",
+  "U84-PLANES-F2": "all 155 two-dimensional subspaces of F_2^5 and all 2-subsets/3-subsets of them (pairwise-meeting lemma, exhaustive)",
+  "U84-STRATA": "D-STRAT representatives: k = 1 (2 NF), 2 (5 NF), 3 (17 NF), 4 (38 NF) of Session 82 (pool tuples), the six Levi summand sums k = 1,3,4,6,7,9 of Session 83, the U83 star spans; k = 5: the pool search tuples of Session 82 mode 15 if present, else BLOCKED; k = 7 computed directly (no duality reduction assumed)",
+  "U84-DEF": "deformation complexes of the 84 T_nat models of U83 (n <= 7 labels per star)",
+  "U84-CAR": "carrier candidates frozen in PR-CAR-84",
+  "U84-FER": "field-level algebraic universe: C0(K; S+) for K the clique complexes of the U83 T_nat stars with the centre (vertices <= 8)",
+  "U84-GAU": "finite complexes for holonomy: the U83 T_nat stars (centre p plus labels, edges = A1 adjacencies) and the closed loops of their clique complexes (triangles)",
+  "U84-ROOTS": "root systems of roots(k), k = 1..4 (D5, E6, E7, E8); Jacobi check over all unordered triples of basis elements"
+ },
+ "bounds": {
+  "field": "Q, Q(i); F_p with p = 2^31 - 1 only for screening, never as certificate",
+  "max_labels_per_star": 7,
+  "max_vertices": 8,
+  "sl2_screen_prime": 2147483647
+ },
+ "evaluated": {
+  "U83_T_nat_models": 84,
+  "U84-PAIRS": 741,
+  "SL5_coordinate_subspaces": 1023,
+  "Spin10_weight_subsets": 65535,
+  "U84-DEF": 84,
+  "U84-CAR": 9,
+  "U84-FER": 84,
+  "U84-GAU_edges": 772,
+  "U84-GAU_triangles": 678,
+  "U84-ROOTS_k": 4
+ },
+ "scope_rule": "NO_GO results over these universes are labelled NO_GO_SCOPED[U84-...] or [U83], never [I84]"
+}

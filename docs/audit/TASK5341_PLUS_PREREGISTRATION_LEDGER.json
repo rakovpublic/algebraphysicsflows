@@ -1,0 +1,2814 @@
+{
+ "session": 84,
+ "allocation": "T5341-T5510",
+ "n_tasks": 170,
+ "n_star": 44,
+ "prompt": {
+  "path": "docs/prompts/SESSION84_PROMPT_T5341-T5510.md",
+  "sha256": "c57a36552b33c9545b860c019257339e20eb5b4493979b2aa960cb4928cc08f8"
+ },
+ "author_decisions": {
+  "path": "docs/audit/AUTHOR_DECISIONS_S84.json",
+  "sha256": "8bb6ce1cddb74c47dbe272a057f01d280db898f6d7055296240aa020658a065d"
+ },
+ "registers": {
+  "PR-A84.json": "75433a3fd2d3fd49ba03eff314502069156a03160bd50a8f524507456bd0fe75",
+  "PR-B84.json": "872c75989fcce2d1dcb97549c380ee0b331d9be7f87523b9c3123fac819df74b",
+  "PR-C84.json": "cef9ef7c5887726309060639a193a34caafaec829619114df4a270290f03666d",
+  "PR-CAR-84.json": "8e030f4d0bb1fe127bbe72c67758054a53c2565f41cdbe42331312c82551af4f",
+  "PR-GATE-19.json": "45d92a8fe480abb9b64c4ac04046c14dd5a253be94c5f2c00b365f4558cee9ef",
+  "PR-I84.json": "83e9f859489824af6800cebf5e795b9124ff7710edfe6bea8ae1870272f0e2e4",
+  "PR-NUM-4.json": "114d0d934c9a849728131e6e8bc2061c2dc79f2f3ab0a3f95c0452bbe6970682",
+  "PR-SST-84.json": "dc73881a7a91900e61900ffa6283c1c02a48ae85bb2475c0fc8a160cb36b3fba",
+  "PREFLIGHT_S84.json": "8679db73cee27d9f1d32aeea875b8ae9a663f83b06dcb594353845aff5bb85b6"
+ },
+ "tasks": [
+  {
+   "id": 5341,
+   "star": false,
+   "title": "Branch and input snapshot",
+   "block": "A"
+  },
+  {
+   "id": 5342,
+   "star": false,
+   "title": "Session 83 bundle verification",
+   "block": "A"
+  },
+  {
+   "id": 5343,
+   "star": false,
+   "title": "Tree reconciliation, hygiene and restoration",
+   "block": "A"
+  },
+  {
+   "id": 5344,
+   "star": false,
+   "title": "Session 83 source audit",
+   "block": "A"
+  },
+  {
+   "id": 5345,
+   "star": false,
+   "title": "Baseline reproduction",
+   "block": "A"
+  },
+  {
+   "id": 5346,
+   "star": false,
+   "title": "Erratum R2 and SST-83(b-ent) registration",
+   "block": "A"
+  },
+  {
+   "id": 5347,
+   "star": false,
+   "title": "Erratum R3",
+   "block": "A"
+  },
+  {
+   "id": 5348,
+   "star": false,
+   "title": "Erratum R4",
+   "block": "A"
+  },
+  {
+   "id": 5349,
+   "star": false,
+   "title": "Erratum R6",
+   "block": "A"
+  },
+  {
+   "id": 5350,
+   "star": false,
+   "title": "AD-46..AD-51 decision file",
+   "block": "A"
+  },
+  {
+   "id": 5351,
+   "star": false,
+   "title": "Freeze PR-I84",
+   "block": "A"
+  },
+  {
+   "id": 5352,
+   "star": false,
+   "title": "Freeze PR-A84",
+   "block": "A"
+  },
+  {
+   "id": 5353,
+   "star": false,
+   "title": "Freeze PR-B84, PR-CAR-84 and PR-C84",
+   "block": "A"
+  },
+  {
+   "id": 5354,
+   "star": false,
+   "title": "Typed graph v19 schema and PR-SST-84",
+   "block": "A"
+  },
+  {
+   "id": 5355,
+   "star": false,
+   "title": "S84 preregistration commit",
+   "block": "A"
+  },
+  {
+   "id": 5356,
+   "star": true,
+   "title": "Plücker encoding",
+   "block": "B"
+  },
+  {
+   "id": 5357,
+   "star": true,
+   "title": "Clique theorem",
+   "block": "B"
+  },
+  {
+   "id": 5358,
+   "star": true,
+   "title": "Triangle-compatibility theorem",
+   "block": "B"
+  },
+  {
+   "id": 5359,
+   "star": true,
+   "title": "Čech descent",
+   "block": "B"
+  },
+  {
+   "id": 5360,
+   "star": true,
+   "title": "Gröbner elimination certificates",
+   "block": "B"
+  },
+  {
+   "id": 5361,
+   "star": true,
+   "title": "Hilbert–Mumford weights",
+   "block": "B"
+  },
+  {
+   "id": 5362,
+   "star": true,
+   "title": "Kempf–Ness stratification",
+   "block": "B"
+  },
+  {
+   "id": 5363,
+   "star": true,
+   "title": "Linearisation and compact-form dependence",
+   "block": "B"
+  },
+  {
+   "id": 5364,
+   "star": true,
+   "title": "Deformation rigidity",
+   "block": "B"
+  },
+  {
+   "id": 5365,
+   "star": true,
+   "title": "Extremal-principle classification",
+   "block": "B"
+  },
+  {
+   "id": 5366,
+   "star": false,
+   "title": "Refinement invariance",
+   "block": "B"
+  },
+  {
+   "id": 5367,
+   "star": false,
+   "title": "Event-ordering invariance",
+   "block": "B"
+  },
+  {
+   "id": 5368,
+   "star": false,
+   "title": "Plane (Λ²N) countermodel under all Block B conditions",
+   "block": "B"
+  },
+  {
+   "id": 5369,
+   "star": false,
+   "title": "Two-line countermodels under all Block B conditions",
+   "block": "B"
+  },
+  {
+   "id": 5370,
+   "star": false,
+   "title": "ℓ ∧ L (P⁴) stars under all Block B conditions",
+   "block": "B"
+  },
+  {
+   "id": 5371,
+   "star": false,
+   "title": "k = 7 parabolic-invariant summand star under all Block B conditions",
+   "block": "B"
+  },
+  {
+   "id": 5372,
+   "star": false,
+   "title": "Register Block B operations",
+   "block": "B"
+  },
+  {
+   "id": 5373,
+   "star": false,
+   "title": "Bounded SAT/SMT countermodel search",
+   "block": "B"
+  },
+  {
+   "id": 5374,
+   "star": false,
+   "title": "Independent Python cross-check of Block B",
+   "block": "B"
+  },
+  {
+   "id": 5375,
+   "star": false,
+   "title": "Typed-graph update for Block B",
+   "block": "B"
+  },
+  {
+   "id": 5376,
+   "star": false,
+   "title": "Falsification watch for Block B",
+   "block": "B"
+  },
+  {
+   "id": 5377,
+   "star": false,
+   "title": "Statistics audit for Block B",
+   "block": "B"
+  },
+  {
+   "id": 5378,
+   "star": false,
+   "title": "Comparator isolation for Block B",
+   "block": "B"
+  },
+  {
+   "id": 5379,
+   "star": false,
+   "title": "Literature labels for Block B",
+   "block": "B"
+  },
+  {
+   "id": 5380,
+   "star": false,
+   "title": "Block B summary",
+   "block": "B"
+  },
+  {
+   "id": 5381,
+   "star": true,
+   "title": "Native Jordan pair from the D5 3-grading",
+   "block": "C"
+  },
+  {
+   "id": 5382,
+   "star": true,
+   "title": "Star conditions in Peirce language",
+   "block": "C"
+  },
+  {
+   "id": 5383,
+   "star": true,
+   "title": "Event → tripotent",
+   "block": "C"
+  },
+  {
+   "id": 5384,
+   "star": true,
+   "title": "Native reduction functional and Stream A selection terminal",
+   "block": "C"
+  },
+  {
+   "id": 5385,
+   "star": false,
+   "title": "Orthogonal-tripotent and frame stars",
+   "block": "C"
+  },
+  {
+   "id": 5386,
+   "star": false,
+   "title": "Peirce data and the τ pairing",
+   "block": "C"
+  },
+  {
+   "id": 5387,
+   "star": false,
+   "title": "Exceptional Jordan reachability",
+   "block": "C"
+  },
+  {
+   "id": 5388,
+   "star": false,
+   "title": "χ_D^sat formalisations",
+   "block": "C"
+  },
+  {
+   "id": 5389,
+   "star": false,
+   "title": "Register Block C operations",
+   "block": "C"
+  },
+  {
+   "id": 5390,
+   "star": false,
+   "title": "Independent Python cross-check of Block C",
+   "block": "C"
+  },
+  {
+   "id": 5391,
+   "star": false,
+   "title": "Typed-graph update for Block C",
+   "block": "C"
+  },
+  {
+   "id": 5392,
+   "star": false,
+   "title": "Falsification watch for Block C",
+   "block": "C"
+  },
+  {
+   "id": 5393,
+   "star": false,
+   "title": "Statistics audit and comparator isolation for Block C",
+   "block": "C"
+  },
+  {
+   "id": 5394,
+   "star": false,
+   "title": "Literature labels for Block C",
+   "block": "C"
+  },
+  {
+   "id": 5395,
+   "star": false,
+   "title": "Block C summary",
+   "block": "C"
+  },
+  {
+   "id": 5396,
+   "star": true,
+   "title": "θ-frame absorption theorem",
+   "block": "D"
+  },
+  {
+   "id": 5397,
+   "star": true,
+   "title": "Stabiliser images on all k = 3 orbits",
+   "block": "D"
+  },
+  {
+   "id": 5398,
+   "star": true,
+   "title": "Selection–family incompatibility",
+   "block": "D"
+  },
+  {
+   "id": 5399,
+   "star": true,
+   "title": "θ-module inside the fermion carrier",
+   "block": "D"
+  },
+  {
+   "id": 5400,
+   "star": true,
+   "title": "E8 ⊃ SU(3) × E6 decomposition and chirality",
+   "block": "D"
+  },
+  {
+   "id": 5401,
+   "star": true,
+   "title": "Reachability and grading index",
+   "block": "D"
+  },
+  {
+   "id": 5402,
+   "star": true,
+   "title": "Commutant and multiplicity spaces",
+   "block": "D"
+  },
+  {
+   "id": 5403,
+   "star": true,
+   "title": "Schur–Weyl / F_ALIGN",
+   "block": "D"
+  },
+  {
+   "id": 5404,
+   "star": true,
+   "title": "Carrier search beyond the census",
+   "block": "D"
+  },
+  {
+   "id": 5405,
+   "star": true,
+   "title": "Reduction-filtration index",
+   "block": "D"
+  },
+  {
+   "id": 5406,
+   "star": false,
+   "title": "E6 27 under SO(10) × U(1)",
+   "block": "D"
+  },
+  {
+   "id": 5407,
+   "star": false,
+   "title": "Zero-mode spectra",
+   "block": "D"
+  },
+  {
+   "id": 5408,
+   "star": false,
+   "title": "Equivariant indices on OG⁺ and Gr(2,5)",
+   "block": "D"
+  },
+  {
+   "id": 5409,
+   "star": false,
+   "title": "R1 status of EXT_SEDS3 and flux packages",
+   "block": "D"
+  },
+  {
+   "id": 5410,
+   "star": false,
+   "title": "PR-NUM-4 census extension",
+   "block": "D"
+  },
+  {
+   "id": 5411,
+   "star": false,
+   "title": "Anomaly filter",
+   "block": "D"
+  },
+  {
+   "id": 5412,
+   "star": false,
+   "title": "W ⊕ W rejection audit",
+   "block": "D"
+  },
+  {
+   "id": 5413,
+   "star": false,
+   "title": "S6.count terminal",
+   "block": "D"
+  },
+  {
+   "id": 5414,
+   "star": false,
+   "title": "S6.completeW terminal",
+   "block": "D"
+  },
+  {
+   "id": 5415,
+   "star": false,
+   "title": "S6.align terminal",
+   "block": "D"
+  },
+  {
+   "id": 5416,
+   "star": false,
+   "title": "AD-38 freeze audit",
+   "block": "D"
+  },
+  {
+   "id": 5417,
+   "star": false,
+   "title": "Register Block D operations",
+   "block": "D"
+  },
+  {
+   "id": 5418,
+   "star": false,
+   "title": "Independent Python cross-check of Block D",
+   "block": "D"
+  },
+  {
+   "id": 5419,
+   "star": false,
+   "title": "Typed-graph update for Block D",
+   "block": "D"
+  },
+  {
+   "id": 5420,
+   "star": false,
+   "title": "Falsification watch for Block D",
+   "block": "D"
+  },
+  {
+   "id": 5421,
+   "star": false,
+   "title": "Statistics audit for Block D",
+   "block": "D"
+  },
+  {
+   "id": 5422,
+   "star": false,
+   "title": "Comparator isolation for Block D",
+   "block": "D"
+  },
+  {
+   "id": 5423,
+   "star": false,
+   "title": "Decision packet for [FAM]",
+   "block": "D"
+  },
+  {
+   "id": 5424,
+   "star": false,
+   "title": "Literature labels for Block D",
+   "block": "D"
+  },
+  {
+   "id": 5425,
+   "star": false,
+   "title": "Block D summary",
+   "block": "D"
+  },
+  {
+   "id": 5426,
+   "star": true,
+   "title": "Native algebraic fermion carrier",
+   "block": "E"
+  },
+  {
+   "id": 5427,
+   "star": true,
+   "title": "Field-level universe U_fer",
+   "block": "E"
+  },
+  {
+   "id": 5428,
+   "star": true,
+   "title": "Neutral singlet and completeW at carrier level",
+   "block": "E"
+  },
+  {
+   "id": 5429,
+   "star": true,
+   "title": "Deformation complex of A1-labellings",
+   "block": "E"
+  },
+  {
+   "id": 5430,
+   "star": true,
+   "title": "Canonical projector and complementary-sector separation",
+   "block": "E"
+  },
+  {
+   "id": 5431,
+   "star": true,
+   "title": "Canonical unipotent transporters",
+   "block": "E"
+  },
+  {
+   "id": 5432,
+   "star": true,
+   "title": "Holonomy algebra",
+   "block": "E"
+  },
+  {
+   "id": 5433,
+   "star": true,
+   "title": "Discrete curvature and Bianchi identity",
+   "block": "E"
+  },
+  {
+   "id": 5434,
+   "star": true,
+   "title": "Clifford intertwiner",
+   "block": "E"
+  },
+  {
+   "id": 5435,
+   "star": true,
+   "title": "Field-residue terminal",
+   "block": "E"
+  },
+  {
+   "id": 5436,
+   "star": false,
+   "title": "Statistics / Grassmann structure",
+   "block": "E"
+  },
+  {
+   "id": 5437,
+   "star": false,
+   "title": "Lorentz content",
+   "block": "E"
+  },
+  {
+   "id": 5438,
+   "star": false,
+   "title": "Algebraic real-structure / Majorana candidate",
+   "block": "E"
+  },
+  {
+   "id": 5439,
+   "star": false,
+   "title": "Transporter composition and refinement",
+   "block": "E"
+  },
+  {
+   "id": 5440,
+   "star": false,
+   "title": "A3-everywhere versus mixed complexes",
+   "block": "E"
+  },
+  {
+   "id": 5441,
+   "star": false,
+   "title": "S82 Abelian obstruction reconciliation",
+   "block": "E"
+  },
+  {
+   "id": 5442,
+   "star": false,
+   "title": "Higgs triplet deformation class",
+   "block": "E"
+  },
+  {
+   "id": 5443,
+   "star": false,
+   "title": "Yukawa with Higgs in N_e versus V",
+   "block": "E"
+  },
+  {
+   "id": 5444,
+   "star": false,
+   "title": "X22 / X23b field-level universes",
+   "block": "E"
+  },
+  {
+   "id": 5445,
+   "star": false,
+   "title": "X_TENSOR_SECT at field level",
+   "block": "E"
+  },
+  {
+   "id": 5446,
+   "star": false,
+   "title": "Interaction audit among field premises",
+   "block": "E"
+  },
+  {
+   "id": 5447,
+   "star": false,
+   "title": "Register Block E operations",
+   "block": "E"
+  },
+  {
+   "id": 5448,
+   "star": false,
+   "title": "Independent Python cross-check of Block E",
+   "block": "E"
+  },
+  {
+   "id": 5449,
+   "star": false,
+   "title": "Typed-graph update for Block E",
+   "block": "E"
+  },
+  {
+   "id": 5450,
+   "star": false,
+   "title": "Falsification watch for Block E",
+   "block": "E"
+  },
+  {
+   "id": 5451,
+   "star": false,
+   "title": "Statistics audit for Block E",
+   "block": "E"
+  },
+  {
+   "id": 5452,
+   "star": false,
+   "title": "Comparator isolation for Block E",
+   "block": "E"
+  },
+  {
+   "id": 5453,
+   "star": false,
+   "title": "Decision packet for field premises",
+   "block": "E"
+  },
+  {
+   "id": 5454,
+   "star": false,
+   "title": "Literature labels for Block E",
+   "block": "E"
+  },
+  {
+   "id": 5455,
+   "star": false,
+   "title": "Block E summary",
+   "block": "E"
+  },
+  {
+   "id": 5456,
+   "star": true,
+   "title": "Native Chevalley bracket",
+   "block": "F"
+  },
+  {
+   "id": 5457,
+   "star": true,
+   "title": "k = 3 by characteristics",
+   "block": "F"
+  },
+  {
+   "id": 5458,
+   "star": true,
+   "title": "k = 4 by characteristics",
+   "block": "F"
+  },
+  {
+   "id": 5459,
+   "star": true,
+   "title": "k = 5 θ-group",
+   "block": "F"
+  },
+  {
+   "id": 5460,
+   "star": false,
+   "title": "Closure relations",
+   "block": "F"
+  },
+  {
+   "id": 5461,
+   "star": false,
+   "title": "Stabilisers and component groups",
+   "block": "F"
+  },
+  {
+   "id": 5462,
+   "star": false,
+   "title": "Duality k ↔ 10 − k re-check",
+   "block": "F"
+  },
+  {
+   "id": 5463,
+   "star": false,
+   "title": "Realisability by A1 neighbours update",
+   "block": "F"
+  },
+  {
+   "id": 5464,
+   "star": false,
+   "title": "Σ_SM on the closed universe",
+   "block": "F"
+  },
+  {
+   "id": 5465,
+   "star": false,
+   "title": "D5 3-grading consistency with the Jordan pair",
+   "block": "F"
+  },
+  {
+   "id": 5466,
+   "star": false,
+   "title": "E8 ⊃ SU(3) × E6 sub-decomposition",
+   "block": "F"
+  },
+  {
+   "id": 5467,
+   "star": false,
+   "title": "X.CITED_GR_CLASS final status",
+   "block": "F"
+  },
+  {
+   "id": 5468,
+   "star": false,
+   "title": "Register Block F operations",
+   "block": "F"
+  },
+  {
+   "id": 5469,
+   "star": false,
+   "title": "Independent Python cross-check of Block F",
+   "block": "F"
+  },
+  {
+   "id": 5470,
+   "star": false,
+   "title": "Typed-graph update for Block F",
+   "block": "F"
+  },
+  {
+   "id": 5471,
+   "star": false,
+   "title": "Falsification watch for Block F",
+   "block": "F"
+  },
+  {
+   "id": 5472,
+   "star": false,
+   "title": "Statistics audit for Block F",
+   "block": "F"
+  },
+  {
+   "id": 5473,
+   "star": false,
+   "title": "Comparator isolation for Block F",
+   "block": "F"
+  },
+  {
+   "id": 5474,
+   "star": false,
+   "title": "Literature labels for Block F",
+   "block": "F"
+  },
+  {
+   "id": 5475,
+   "star": false,
+   "title": "Block F summary",
+   "block": "F"
+  },
+  {
+   "id": 5476,
+   "star": true,
+   "title": "Residue ledger R84",
+   "block": "G"
+  },
+  {
+   "id": 5477,
+   "star": true,
+   "title": "SST-84 statement",
+   "block": "G"
+  },
+  {
+   "id": 5478,
+   "star": true,
+   "title": "SST-84 certificates",
+   "block": "G"
+  },
+  {
+   "id": 5479,
+   "star": true,
+   "title": "Derivation chain S1–S11",
+   "block": "G"
+  },
+  {
+   "id": 5480,
+   "star": true,
+   "title": "D-AX, D-AX-1F, D1 and D1-1F recomputation",
+   "block": "G"
+  },
+  {
+   "id": 5481,
+   "star": true,
+   "title": "Gate v19 and STRUCT84 matrix",
+   "block": "G"
+  },
+  {
+   "id": 5482,
+   "star": false,
+   "title": "Raw G_min k = 7 class",
+   "block": "G"
+  },
+  {
+   "id": 5483,
+   "star": false,
+   "title": "Gate v18 regression",
+   "block": "G"
+  },
+  {
+   "id": 5484,
+   "star": false,
+   "title": "Full D-STRAT gate status",
+   "block": "G"
+  },
+  {
+   "id": 5485,
+   "star": false,
+   "title": "P1 CDT correspondence",
+   "block": "G"
+  },
+  {
+   "id": 5486,
+   "star": false,
+   "title": "P1 formal-HC consistency audit",
+   "block": "G"
+  },
+  {
+   "id": 5487,
+   "star": false,
+   "title": "P8 CST correspondence",
+   "block": "G"
+  },
+  {
+   "id": 5488,
+   "star": false,
+   "title": "P9 CFS correspondence",
+   "block": "G"
+  },
+  {
+   "id": 5489,
+   "star": false,
+   "title": "Cross-branch common-core audit",
+   "block": "G"
+  },
+  {
+   "id": 5490,
+   "star": false,
+   "title": "Structural SM terminal matrix",
+   "block": "G"
+  },
+  {
+   "id": 5491,
+   "star": false,
+   "title": "Physical-gate firewall",
+   "block": "G"
+  },
+  {
+   "id": 5492,
+   "star": false,
+   "title": "Final adoption packet (AD-51)",
+   "block": "G"
+  },
+  {
+   "id": 5493,
+   "star": false,
+   "title": "Exports and independent re-propagation",
+   "block": "G"
+  },
+  {
+   "id": 5494,
+   "star": false,
+   "title": "Non-claims and T5511 transition-mechanism handoff",
+   "block": "G"
+  },
+  {
+   "id": 5495,
+   "star": false,
+   "title": "Final structural report",
+   "block": "G"
+  },
+  {
+   "id": 5496,
+   "star": false,
+   "title": "Clean compile",
+   "block": "H"
+  },
+  {
+   "id": 5497,
+   "star": false,
+   "title": "Focused Maven tests",
+   "block": "H"
+  },
+  {
+   "id": 5498,
+   "star": false,
+   "title": "Independent finite checks",
+   "block": "H"
+  },
+  {
+   "id": 5499,
+   "star": false,
+   "title": "Session 84 verifier",
+   "block": "H"
+  },
+  {
+   "id": 5500,
+   "star": false,
+   "title": "Mutation tests",
+   "block": "H"
+  },
+  {
+   "id": 5501,
+   "star": false,
+   "title": "Type and graph validation",
+   "block": "H"
+  },
+  {
+   "id": 5502,
+   "star": false,
+   "title": "No-hardcode and source audit",
+   "block": "H"
+  },
+  {
+   "id": 5503,
+   "star": false,
+   "title": "Full Maven suite",
+   "block": "H"
+  },
+  {
+   "id": 5504,
+   "star": false,
+   "title": "CI status",
+   "block": "H"
+  },
+  {
+   "id": 5505,
+   "star": false,
+   "title": "Telemetry",
+   "block": "H"
+  },
+  {
+   "id": 5506,
+   "star": false,
+   "title": "Reproduction script",
+   "block": "H"
+  },
+  {
+   "id": 5507,
+   "star": false,
+   "title": "Evidence manifest and hashes",
+   "block": "H"
+  },
+  {
+   "id": 5508,
+   "star": false,
+   "title": "Bundle and history delivery",
+   "block": "H"
+  },
+  {
+   "id": 5509,
+   "star": false,
+   "title": "Handoff",
+   "block": "H"
+  },
+  {
+   "id": 5510,
+   "star": false,
+   "title": "Independent final audit",
+   "block": "H"
+  }
+ ],
+ "dag_edges": [
+  [
+   5341,
+   5342
+  ],
+  [
+   5342,
+   5343
+  ],
+  [
+   5343,
+   5344
+  ],
+  [
+   5344,
+   5345
+  ],
+  [
+   5345,
+   5346
+  ],
+  [
+   5346,
+   5347
+  ],
+  [
+   5347,
+   5348
+  ],
+  [
+   5348,
+   5349
+  ],
+  [
+   5349,
+   5350
+  ],
+  [
+   5350,
+   5351
+  ],
+  [
+   5351,
+   5352
+  ],
+  [
+   5352,
+   5353
+  ],
+  [
+   5353,
+   5354
+  ],
+  [
+   5353,
+   5404
+  ],
+  [
+   5353,
+   5410
+  ],
+  [
+   5354,
+   5355
+  ],
+  [
+   5355,
+   5356
+  ],
+  [
+   5355,
+   5357
+  ],
+  [
+   5355,
+   5358
+  ],
+  [
+   5355,
+   5359
+  ],
+  [
+   5355,
+   5360
+  ],
+  [
+   5355,
+   5361
+  ],
+  [
+   5355,
+   5362
+  ],
+  [
+   5355,
+   5363
+  ],
+  [
+   5355,
+   5364
+  ],
+  [
+   5355,
+   5365
+  ],
+  [
+   5355,
+   5366
+  ],
+  [
+   5355,
+   5367
+  ],
+  [
+   5355,
+   5368
+  ],
+  [
+   5355,
+   5369
+  ],
+  [
+   5355,
+   5370
+  ],
+  [
+   5355,
+   5371
+  ],
+  [
+   5355,
+   5372
+  ],
+  [
+   5355,
+   5373
+  ],
+  [
+   5355,
+   5374
+  ],
+  [
+   5355,
+   5375
+  ],
+  [
+   5355,
+   5376
+  ],
+  [
+   5355,
+   5377
+  ],
+  [
+   5355,
+   5378
+  ],
+  [
+   5355,
+   5379
+  ],
+  [
+   5355,
+   5380
+  ],
+  [
+   5355,
+   5381
+  ],
+  [
+   5355,
+   5382
+  ],
+  [
+   5355,
+   5383
+  ],
+  [
+   5355,
+   5384
+  ],
+  [
+   5355,
+   5385
+  ],
+  [
+   5355,
+   5386
+  ],
+  [
+   5355,
+   5387
+  ],
+  [
+   5355,
+   5388
+  ],
+  [
+   5355,
+   5389
+  ],
+  [
+   5355,
+   5390
+  ],
+  [
+   5355,
+   5391
+  ],
+  [
+   5355,
+   5392
+  ],
+  [
+   5355,
+   5393
+  ],
+  [
+   5355,
+   5394
+  ],
+  [
+   5355,
+   5395
+  ],
+  [
+   5355,
+   5396
+  ],
+  [
+   5355,
+   5397
+  ],
+  [
+   5355,
+   5398
+  ],
+  [
+   5355,
+   5399
+  ],
+  [
+   5355,
+   5400
+  ],
+  [
+   5355,
+   5401
+  ],
+  [
+   5355,
+   5402
+  ],
+  [
+   5355,
+   5403
+  ],
+  [
+   5355,
+   5404
+  ],
+  [
+   5355,
+   5405
+  ],
+  [
+   5355,
+   5406
+  ],
+  [
+   5355,
+   5407
+  ],
+  [
+   5355,
+   5408
+  ],
+  [
+   5355,
+   5409
+  ],
+  [
+   5355,
+   5410
+  ],
+  [
+   5355,
+   5411
+  ],
+  [
+   5355,
+   5412
+  ],
+  [
+   5355,
+   5413
+  ],
+  [
+   5355,
+   5414
+  ],
+  [
+   5355,
+   5415
+  ],
+  [
+   5355,
+   5416
+  ],
+  [
+   5355,
+   5417
+  ],
+  [
+   5355,
+   5418
+  ],
+  [
+   5355,
+   5419
+  ],
+  [
+   5355,
+   5420
+  ],
+  [
+   5355,
+   5421
+  ],
+  [
+   5355,
+   5422
+  ],
+  [
+   5355,
+   5423
+  ],
+  [
+   5355,
+   5424
+  ],
+  [
+   5355,
+   5425
+  ],
+  [
+   5355,
+   5426
+  ],
+  [
+   5355,
+   5427
+  ],
+  [
+   5355,
+   5428
+  ],
+  [
+   5355,
+   5429
+  ],
+  [
+   5355,
+   5430
+  ],
+  [
+   5355,
+   5431
+  ],
+  [
+   5355,
+   5432
+  ],
+  [
+   5355,
+   5433
+  ],
+  [
+   5355,
+   5434
+  ],
+  [
+   5355,
+   5435
+  ],
+  [
+   5355,
+   5436
+  ],
+  [
+   5355,
+   5437
+  ],
+  [
+   5355,
+   5438
+  ],
+  [
+   5355,
+   5439
+  ],
+  [
+   5355,
+   5440
+  ],
+  [
+   5355,
+   5441
+  ],
+  [
+   5355,
+   5442
+  ],
+  [
+   5355,
+   5443
+  ],
+  [
+   5355,
+   5444
+  ],
+  [
+   5355,
+   5445
+  ],
+  [
+   5355,
+   5446
+  ],
+  [
+   5355,
+   5447
+  ],
+  [
+   5355,
+   5448
+  ],
+  [
+   5355,
+   5449
+  ],
+  [
+   5355,
+   5450
+  ],
+  [
+   5355,
+   5451
+  ],
+  [
+   5355,
+   5452
+  ],
+  [
+   5355,
+   5453
+  ],
+  [
+   5355,
+   5454
+  ],
+  [
+   5355,
+   5455
+  ],
+  [
+   5355,
+   5456
+  ],
+  [
+   5355,
+   5457
+  ],
+  [
+   5355,
+   5458
+  ],
+  [
+   5355,
+   5459
+  ],
+  [
+   5355,
+   5460
+  ],
+  [
+   5355,
+   5461
+  ],
+  [
+   5355,
+   5462
+  ],
+  [
+   5355,
+   5463
+  ],
+  [
+   5355,
+   5464
+  ],
+  [
+   5355,
+   5465
+  ],
+  [
+   5355,
+   5466
+  ],
+  [
+   5355,
+   5467
+  ],
+  [
+   5355,
+   5468
+  ],
+  [
+   5355,
+   5469
+  ],
+  [
+   5355,
+   5470
+  ],
+  [
+   5355,
+   5471
+  ],
+  [
+   5355,
+   5472
+  ],
+  [
+   5355,
+   5473
+  ],
+  [
+   5355,
+   5474
+  ],
+  [
+   5355,
+   5475
+  ],
+  [
+   5355,
+   5476
+  ],
+  [
+   5355,
+   5477
+  ],
+  [
+   5355,
+   5478
+  ],
+  [
+   5355,
+   5479
+  ],
+  [
+   5355,
+   5480
+  ],
+  [
+   5355,
+   5481
+  ],
+  [
+   5355,
+   5482
+  ],
+  [
+   5355,
+   5483
+  ],
+  [
+   5355,
+   5484
+  ],
+  [
+   5355,
+   5485
+  ],
+  [
+   5355,
+   5486
+  ],
+  [
+   5355,
+   5487
+  ],
+  [
+   5355,
+   5488
+  ],
+  [
+   5355,
+   5489
+  ],
+  [
+   5355,
+   5490
+  ],
+  [
+   5355,
+   5491
+  ],
+  [
+   5355,
+   5492
+  ],
+  [
+   5355,
+   5493
+  ],
+  [
+   5355,
+   5494
+  ],
+  [
+   5355,
+   5495
+  ],
+  [
+   5355,
+   5496
+  ],
+  [
+   5355,
+   5497
+  ],
+  [
+   5355,
+   5498
+  ],
+  [
+   5355,
+   5499
+  ],
+  [
+   5355,
+   5500
+  ],
+  [
+   5355,
+   5501
+  ],
+  [
+   5355,
+   5502
+  ],
+  [
+   5355,
+   5503
+  ],
+  [
+   5355,
+   5504
+  ],
+  [
+   5355,
+   5505
+  ],
+  [
+   5355,
+   5506
+  ],
+  [
+   5355,
+   5507
+  ],
+  [
+   5355,
+   5508
+  ],
+  [
+   5355,
+   5509
+  ],
+  [
+   5355,
+   5510
+  ],
+  [
+   5356,
+   5357
+  ],
+  [
+   5356,
+   5358
+  ],
+  [
+   5356,
+   5359
+  ],
+  [
+   5356,
+   5360
+  ],
+  [
+   5356,
+   5380
+  ],
+  [
+   5356,
+   5384
+  ],
+  [
+   5357,
+   5380
+  ],
+  [
+   5357,
+   5384
+  ],
+  [
+   5358,
+   5380
+  ],
+  [
+   5358,
+   5384
+  ],
+  [
+   5359,
+   5380
+  ],
+  [
+   5359,
+   5384
+  ],
+  [
+   5360,
+   5380
+  ],
+  [
+   5360,
+   5384
+  ],
+  [
+   5361,
+   5365
+  ],
+  [
+   5361,
+   5380
+  ],
+  [
+   5361,
+   5384
+  ],
+  [
+   5362,
+   5365
+  ],
+  [
+   5362,
+   5380
+  ],
+  [
+   5362,
+   5384
+  ],
+  [
+   5363,
+   5365
+  ],
+  [
+   5363,
+   5380
+  ],
+  [
+   5363,
+   5384
+  ],
+  [
+   5364,
+   5380
+  ],
+  [
+   5364,
+   5384
+  ],
+  [
+   5365,
+   5380
+  ],
+  [
+   5365,
+   5384
+  ],
+  [
+   5366,
+   5380
+  ],
+  [
+   5366,
+   5384
+  ],
+  [
+   5367,
+   5380
+  ],
+  [
+   5367,
+   5384
+  ],
+  [
+   5368,
+   5380
+  ],
+  [
+   5368,
+   5384
+  ],
+  [
+   5369,
+   5380
+  ],
+  [
+   5369,
+   5384
+  ],
+  [
+   5370,
+   5380
+  ],
+  [
+   5370,
+   5384
+  ],
+  [
+   5371,
+   5380
+  ],
+  [
+   5371,
+   5384
+  ],
+  [
+   5372,
+   5380
+  ],
+  [
+   5372,
+   5384
+  ],
+  [
+   5373,
+   5380
+  ],
+  [
+   5373,
+   5384
+  ],
+  [
+   5374,
+   5380
+  ],
+  [
+   5374,
+   5384
+  ],
+  [
+   5375,
+   5380
+  ],
+  [
+   5375,
+   5384
+  ],
+  [
+   5376,
+   5380
+  ],
+  [
+   5376,
+   5384
+  ],
+  [
+   5377,
+   5380
+  ],
+  [
+   5377,
+   5384
+  ],
+  [
+   5378,
+   5380
+  ],
+  [
+   5378,
+   5384
+  ],
+  [
+   5379,
+   5380
+  ],
+  [
+   5379,
+   5384
+  ],
+  [
+   5380,
+   5384
+  ],
+  [
+   5381,
+   5382
+  ],
+  [
+   5381,
+   5383
+  ],
+  [
+   5381,
+   5384
+  ],
+  [
+   5381,
+   5395
+  ],
+  [
+   5382,
+   5384
+  ],
+  [
+   5382,
+   5395
+  ],
+  [
+   5383,
+   5384
+  ],
+  [
+   5383,
+   5395
+  ],
+  [
+   5384,
+   5395
+  ],
+  [
+   5384,
+   5476
+  ],
+  [
+   5385,
+   5395
+  ],
+  [
+   5386,
+   5395
+  ],
+  [
+   5387,
+   5395
+  ],
+  [
+   5388,
+   5395
+  ],
+  [
+   5389,
+   5395
+  ],
+  [
+   5390,
+   5395
+  ],
+  [
+   5391,
+   5395
+  ],
+  [
+   5392,
+   5395
+  ],
+  [
+   5393,
+   5395
+  ],
+  [
+   5394,
+   5395
+  ],
+  [
+   5396,
+   5425
+  ],
+  [
+   5397,
+   5425
+  ],
+  [
+   5398,
+   5425
+  ],
+  [
+   5399,
+   5425
+  ],
+  [
+   5400,
+   5425
+  ],
+  [
+   5401,
+   5425
+  ],
+  [
+   5402,
+   5425
+  ],
+  [
+   5403,
+   5425
+  ],
+  [
+   5404,
+   5425
+  ],
+  [
+   5405,
+   5425
+  ],
+  [
+   5406,
+   5425
+  ],
+  [
+   5407,
+   5425
+  ],
+  [
+   5408,
+   5425
+  ],
+  [
+   5409,
+   5425
+  ],
+  [
+   5410,
+   5425
+  ],
+  [
+   5411,
+   5425
+  ],
+  [
+   5412,
+   5425
+  ],
+  [
+   5413,
+   5425
+  ],
+  [
+   5413,
+   5476
+  ],
+  [
+   5414,
+   5425
+  ],
+  [
+   5414,
+   5476
+  ],
+  [
+   5415,
+   5425
+  ],
+  [
+   5415,
+   5476
+  ],
+  [
+   5416,
+   5425
+  ],
+  [
+   5417,
+   5425
+  ],
+  [
+   5418,
+   5425
+  ],
+  [
+   5419,
+   5425
+  ],
+  [
+   5420,
+   5425
+  ],
+  [
+   5421,
+   5425
+  ],
+  [
+   5422,
+   5425
+  ],
+  [
+   5423,
+   5425
+  ],
+  [
+   5424,
+   5425
+  ],
+  [
+   5426,
+   5455
+  ],
+  [
+   5427,
+   5455
+  ],
+  [
+   5428,
+   5455
+  ],
+  [
+   5429,
+   5430
+  ],
+  [
+   5429,
+   5455
+  ],
+  [
+   5430,
+   5455
+  ],
+  [
+   5431,
+   5432
+  ],
+  [
+   5431,
+   5433
+  ],
+  [
+   5431,
+   5455
+  ],
+  [
+   5432,
+   5455
+  ],
+  [
+   5433,
+   5455
+  ],
+  [
+   5434,
+   5455
+  ],
+  [
+   5435,
+   5455
+  ],
+  [
+   5435,
+   5476
+  ],
+  [
+   5436,
+   5455
+  ],
+  [
+   5437,
+   5455
+  ],
+  [
+   5438,
+   5455
+  ],
+  [
+   5439,
+   5455
+  ],
+  [
+   5440,
+   5455
+  ],
+  [
+   5441,
+   5455
+  ],
+  [
+   5442,
+   5455
+  ],
+  [
+   5443,
+   5455
+  ],
+  [
+   5444,
+   5455
+  ],
+  [
+   5445,
+   5455
+  ],
+  [
+   5446,
+   5455
+  ],
+  [
+   5447,
+   5455
+  ],
+  [
+   5448,
+   5455
+  ],
+  [
+   5449,
+   5455
+  ],
+  [
+   5450,
+   5455
+  ],
+  [
+   5451,
+   5455
+  ],
+  [
+   5452,
+   5455
+  ],
+  [
+   5453,
+   5455
+  ],
+  [
+   5454,
+   5455
+  ],
+  [
+   5456,
+   5396
+  ],
+  [
+   5456,
+   5400
+  ],
+  [
+   5456,
+   5406
+  ],
+  [
+   5456,
+   5457
+  ],
+  [
+   5456,
+   5458
+  ],
+  [
+   5456,
+   5459
+  ],
+  [
+   5456,
+   5466
+  ],
+  [
+   5456,
+   5475
+  ],
+  [
+   5457,
+   5396
+  ],
+  [
+   5457,
+   5397
+  ],
+  [
+   5457,
+   5475
+  ],
+  [
+   5458,
+   5475
+  ],
+  [
+   5459,
+   5475
+  ],
+  [
+   5460,
+   5475
+  ],
+  [
+   5461,
+   5475
+  ],
+  [
+   5462,
+   5475
+  ],
+  [
+   5463,
+   5475
+  ],
+  [
+   5464,
+   5475
+  ],
+  [
+   5465,
+   5475
+  ],
+  [
+   5466,
+   5475
+  ],
+  [
+   5467,
+   5475
+  ],
+  [
+   5468,
+   5475
+  ],
+  [
+   5469,
+   5475
+  ],
+  [
+   5470,
+   5475
+  ],
+  [
+   5471,
+   5475
+  ],
+  [
+   5472,
+   5475
+  ],
+  [
+   5473,
+   5475
+  ],
+  [
+   5474,
+   5475
+  ],
+  [
+   5476,
+   5477
+  ],
+  [
+   5476,
+   5495
+  ],
+  [
+   5476,
+   5496
+  ],
+  [
+   5477,
+   5478
+  ],
+  [
+   5477,
+   5495
+  ],
+  [
+   5477,
+   5496
+  ],
+  [
+   5478,
+   5479
+  ],
+  [
+   5478,
+   5495
+  ],
+  [
+   5478,
+   5496
+  ],
+  [
+   5479,
+   5480
+  ],
+  [
+   5479,
+   5495
+  ],
+  [
+   5479,
+   5496
+  ],
+  [
+   5480,
+   5481
+  ],
+  [
+   5480,
+   5495
+  ],
+  [
+   5480,
+   5496
+  ],
+  [
+   5481,
+   5495
+  ],
+  [
+   5481,
+   5496
+  ],
+  [
+   5482,
+   5495
+  ],
+  [
+   5482,
+   5496
+  ],
+  [
+   5483,
+   5495
+  ],
+  [
+   5483,
+   5496
+  ],
+  [
+   5484,
+   5495
+  ],
+  [
+   5484,
+   5496
+  ],
+  [
+   5485,
+   5495
+  ],
+  [
+   5485,
+   5496
+  ],
+  [
+   5486,
+   5495
+  ],
+  [
+   5486,
+   5496
+  ],
+  [
+   5487,
+   5495
+  ],
+  [
+   5487,
+   5496
+  ],
+  [
+   5488,
+   5495
+  ],
+  [
+   5488,
+   5496
+  ],
+  [
+   5489,
+   5495
+  ],
+  [
+   5489,
+   5496
+  ],
+  [
+   5490,
+   5495
+  ],
+  [
+   5490,
+   5496
+  ],
+  [
+   5491,
+   5495
+  ],
+  [
+   5491,
+   5496
+  ],
+  [
+   5492,
+   5495
+  ],
+  [
+   5492,
+   5496
+  ],
+  [
+   5493,
+   5495
+  ],
+  [
+   5493,
+   5496
+  ],
+  [
+   5494,
+   5495
+  ],
+  [
+   5494,
+   5496
+  ],
+  [
+   5495,
+   5496
+  ],
+  [
+   5496,
+   5510
+  ],
+  [
+   5497,
+   5510
+  ],
+  [
+   5498,
+   5510
+  ],
+  [
+   5499,
+   5510
+  ],
+  [
+   5500,
+   5510
+  ],
+  [
+   5501,
+   5510
+  ],
+  [
+   5502,
+   5510
+  ],
+  [
+   5503,
+   5510
+  ],
+  [
+   5504,
+   5510
+  ],
+  [
+   5505,
+   5510
+  ],
+  [
+   5506,
+   5510
+  ],
+  [
+   5507,
+   5510
+  ],
+  [
+   5508,
+   5510
+  ],
+  [
+   5509,
+   5510
+  ]
+ ],
+ "execution_order": [
+  5341,
+  5342,
+  5343,
+  5344,
+  5345,
+  5346,
+  5347,
+  5348,
+  5349,
+  5350,
+  5351,
+  5352,
+  5353,
+  5354,
+  5355,
+  5356,
+  5361,
+  5362,
+  5363,
+  5364,
+  5366,
+  5367,
+  5368,
+  5369,
+  5370,
+  5371,
+  5372,
+  5373,
+  5374,
+  5375,
+  5376,
+  5377,
+  5378,
+  5379,
+  5381,
+  5385,
+  5386,
+  5387,
+  5388,
+  5389,
+  5390,
+  5391,
+  5392,
+  5393,
+  5394,
+  5398,
+  5399,
+  5401,
+  5402,
+  5403,
+  5404,
+  5405,
+  5407,
+  5408,
+  5409,
+  5410,
+  5411,
+  5412,
+  5413,
+  5414,
+  5415,
+  5416,
+  5417,
+  5418,
+  5419,
+  5420,
+  5421,
+  5422,
+  5423,
+  5424,
+  5426,
+  5427,
+  5428,
+  5429,
+  5431,
+  5434,
+  5435,
+  5436,
+  5437,
+  5438,
+  5439,
+  5440,
+  5441,
+  5442,
+  5443,
+  5444,
+  5445,
+  5446,
+  5447,
+  5448,
+  5449,
+  5450,
+  5451,
+  5452,
+  5453,
+  5454,
+  5456,
+  5460,
+  5461,
+  5462,
+  5463,
+  5464,
+  5465,
+  5467,
+  5468,
+  5469,
+  5470,
+  5471,
+  5472,
+  5473,
+  5474,
+  5482,
+  5483,
+  5484,
+  5485,
+  5486,
+  5487,
+  5488,
+  5489,
+  5490,
+  5491,
+  5492,
+  5493,
+  5494,
+  5497,
+  5498,
+  5499,
+  5500,
+  5501,
+  5502,
+  5503,
+  5504,
+  5505,
+  5506,
+  5507,
+  5508,
+  5509,
+  5357,
+  5358,
+  5359,
+  5360,
+  5365,
+  5382,
+  5383,
+  5430,
+  5432,
+  5433,
+  5400,
+  5406,
+  5457,
+  5458,
+  5459,
+  5466,
+  5380,
+  5455,
+  5396,
+  5397,
+  5475,
+  5384,
+  5425,
+  5395,
+  5476,
+  5477,
+  5478,
+  5479,
+  5480,
+  5481,
+  5495,
+  5496,
+  5510
+ ],
+ "rule": "every result commit must have S84-PREREG as an ancestor; extremal selections are written before the A3/Sigma columns; census and candidate lists frozen before comparison"
+}

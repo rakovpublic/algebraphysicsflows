@@ -1,0 +1,57 @@
+{
+ "register": "PR-A84",
+ "task": "T5352",
+ "incidence_conditions": [
+  "T_nat (A1 with the centre + N_DIST)",
+  "CLIQUE (pairwise A1 adjacency of all labels incl. centre)",
+  "TRI (N_uv = N_vw = N_wu on every 2-simplex of the clique complex)",
+  "CECH-PATCH (N locally constant on every patch: maximal cliques through the centre)",
+  "N-CONST (all non-degenerate N_{p y_i} equal = A3)",
+  "LINE (rank{p, y_i} = 2)"
+ ],
+ "git": {
+  "group_primary": "SL5 acting on Lambda^2 C^5 (rho model); stars as points [Lambda^k U] of P(Lambda^k(Lambda^2 C^5)) (Pluecker embedding of Gr(k, Lambda^2 C^5))",
+  "linearisation": "O(1) of the Pluecker embedding (degree-1 rational character: trivial character of SL5)",
+  "quotient": "affine cone, nullcone = HM-unstable",
+  "compact_form": "SU(5) (declared input, rule 5)",
+  "cocharacter_norm": "||lambda||^2 = sum_i w_i^2 for lambda = diag(t^w_1..t^w_5), sum w_i = 0 (trace form of sl5 restricted to the diagonal; Killing form / 10)",
+  "central_cocharacter": "excluded (SL5); GL5 central direction acts by a scalar on every point and is not used",
+  "hm_weight": "mu(x, lambda) = min { <chi, lambda> : chi in wt-support of x }, x unstable iff mu > 0 for some lambda (sign: weights of the support positive)",
+  "kn_rate": "M(x) = sup over g in SL5 and lambda of mu(g x, lambda)/||lambda||; for the diagonal torus T, m_T(x) = distance from 0 to conv(wt-support(x)) (exact squared value in Q)",
+  "rate_readings": {
+   "RAW": "M(x) as defined (Pluecker degree not normalised)",
+   "DEG": "M(x)/k for x in P(Lambda^k(Lambda^2 C^5)) (degree-normalised)"
+  },
+  "exactness": "m_T(x) exact; m_T(x) = M(x) certified when the projective stabiliser torus of x has centraliser T (Kempf: some optimal lambda centralises any torus fixing x); otherwise m_T is a lower bound only",
+  "upper_bound": "M(x) <= max over k-subsets I of the 10 weights of ||sum_I chi||_tracefree (support of any g x has its Pluecker weights among these sums)",
+  "secondary_groups": {
+   "SPIN10": "Spin(10,C) on P(S+) and on Gr(j, S+) for star spans incl. the centre; weights (+-1/2)^5 even; norm sum of squares of the D5 coordinates",
+   "LINE_STAB": "Levi GL(M) x GL(N) of the line stabiliser (torus as above)"
+  },
+  "cross_group_comparison": "forbidden without matched conventions"
+ },
+ "extremal_principles": {
+  "E1_deepest_RAW": "select the stratum with maximal RAW rate",
+  "E2_deepest_DEG": "select the stratum with maximal DEG rate",
+  "E3_closed_orbit": "select closed orbits in the cone (polystable)",
+  "E4_max_stabiliser": "select maximal dim stab_sl5(U) per dimension k",
+  "E5_min_rank": "select minimal dim span (k)",
+  "E6_rigidity": "select H^1 = 0 configurations",
+  "E7_min_H1": "select minimal dim H^1 per number of labels"
+ },
+ "selection_protocol": "for each principle the selected stratum/configuration is computed and written to the selections table BEFORE the A3 / Sigma columns are joined (Session84Selection.extremal84 mode 0 computes selections without reading A3; mode 1 joins A3/Sigma)",
+ "strata": "U84-STRATA of PR-I84 (k = 7 computed directly)",
+ "deformation_complex": {
+  "labels": "y_i = s_i p + Psi(u_i)",
+  "equations": "u_i ^ u_i = 0 (A1 with the centre)",
+  "C0": "Lie(P_p) + C^n, Lie(P_p) = gl5 + Lambda^2 C^5* (35-dim Lie stabiliser of the line [p] in so(10); gl5 acts on S+ = Lambda^even C^5 (x) det^-1/2: on s by -tr/2, on u by rho - tr/2; xi in Lambda^2 C^5* acts by contraction u -> <xi, u> p) + C^n (label scalings)",
+  "C1": "(C + Lambda^2 C^5)^n",
+  "C2": "(Lambda^4 C^5)^n",
+  "d0": "(X, xi, c) -> (c_i s_i - tr(X)/2 s_i + <xi, u_i>, rho(X) u_i - tr(X)/2 u_i + c_i u_i)",
+  "d1": "(ds_i, du_i) -> 2 u_i ^ du_i",
+  "obstruction": "H^2 = coker d1 is reported; an obstruction is claimed only through the Kuranishi map (here: smoothness of the decomposable cone off 0)"
+ },
+ "spinor_model": "Lambda^even C^5 model of S+ (p = 1, W = C^5, L_p = W*; gamma(w + xi) = w ^ + iota_xi); cross-validated against the native annihilators on every U84-PAIRS label pair before use",
+ "jordan": "Jordan pair V+ = V- = Alt(5) with Q_x y = x y x (matrix product), {x y z} = x y z + z y x; idempotents (e, f): Q_e f = e, Q_f e = f; Peirce spaces by D(e, f) = {e f .} eigenvalues 2, 1, 0",
+ "functional_search": "predating texts CCDR_v7_10_EN.docx (blob 6ed06504), Synthesis_v3_9_EN.docx (blob 9ac4bba1): every paragraph matching saturat|chi_k|order parameter|functional|occupancy|isoperimetric is listed; a functional counts only if it is defined on star configurations of P7"
+}

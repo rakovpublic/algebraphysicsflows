@@ -1,0 +1,269 @@
+{
+ "session": 84,
+ "register": "PR-NUM-4",
+ "frozen_before_comparison": true,
+ "sha48": 131246533644246,
+ "s83_census_sha48_recomputed": 11057418654996,
+ "entries": [
+  {
+   "index": 0,
+   "name": "dim N (A1 edge)",
+   "value": 3,
+   "defined": true,
+   "canonical": true,
+   "native": true,
+   "carrier_type": "subspace dim",
+   "equals_3": true,
+   "carrier": false,
+   "verdict": "NUMERICAL_COINCIDENCE"
+  },
+  {
+   "index": 1,
+   "name": "projective rigidity of PGL2",
+   "value": 3,
+   "defined": true,
+   "canonical": true,
+   "native": true,
+   "carrier_type": "frame size",
+   "equals_3": true,
+   "carrier": false,
+   "verdict": "NUMERICAL_COINCIDENCE"
+  },
+  {
+   "index": 2,
+   "name": "number of Peirce summands of a primitive tripotent",
+   "value": 3,
+   "defined": true,
+   "canonical": true,
+   "native": true,
+   "carrier_type": "summand count",
+   "equals_3": true,
+   "carrier": false,
+   "verdict": "NUMERICAL_COINCIDENCE"
+  },
+  {
+   "index": 3,
+   "name": "dim V0 (Peirce-0) = dim Lambda^2 N",
+   "value": 3,
+   "defined": true,
+   "canonical": false,
+   "native": true,
+   "carrier_type": "subspace dim",
+   "equals_3": true,
+   "carrier": false,
+   "verdict": "NUMERICAL_COINCIDENCE"
+  },
+  {
+   "index": 4,
+   "name": "frame dimension k of the k = 3 theta module",
+   "value": 3,
+   "defined": true,
+   "canonical": false,
+   "native": false,
+   "carrier_type": "grading index (input)",
+   "equals_3": true,
+   "carrier": false,
+   "verdict": "NUMERICAL_COINCIDENCE"
+  },
+  {
+   "index": 5,
+   "name": "dim of the A2 fundamental in E8 > A2 x E6",
+   "value": 3,
+   "defined": true,
+   "canonical": false,
+   "native": false,
+   "carrier_type": "module dim",
+   "equals_3": true,
+   "carrier": false,
+   "verdict": "NUMERICAL_COINCIDENCE"
+  },
+  {
+   "index": 6,
+   "name": "number of E6 27-copies in E8 g1",
+   "value": 3,
+   "defined": true,
+   "canonical": false,
+   "native": false,
+   "carrier_type": "copy count",
+   "equals_3": true,
+   "carrier": false,
+   "verdict": "NUMERICAL_COINCIDENCE"
+  },
+  {
+   "index": 7,
+   "name": "dim H^0(OG+, O(1))",
+   "value": 16,
+   "defined": true,
+   "canonical": true,
+   "native": true,
+   "carrier_type": "module dim",
+   "equals_3": false,
+   "carrier": false,
+   "verdict": "not 3"
+  },
+  {
+   "index": 8,
+   "name": "dim H^0(Gr(2,5), O(1))",
+   "value": 10,
+   "defined": true,
+   "canonical": true,
+   "native": true,
+   "carrier_type": "module dim",
+   "equals_3": false,
+   "carrier": false,
+   "verdict": "not 3"
+  },
+  {
+   "index": 9,
+   "name": "number of chirality classes of S+ under l_M (types)",
+   "value": 6,
+   "defined": true,
+   "canonical": false,
+   "native": false,
+   "carrier_type": "class count",
+   "equals_3": false,
+   "carrier": false,
+   "verdict": "not 3"
+  },
+  {
+   "index": 10,
+   "name": "dim of the Cartan subspace of the k = 5 theta group (if computed)",
+   "value": 2,
+   "defined": true,
+   "canonical": true,
+   "native": true,
+   "carrier_type": "subspace dim",
+   "equals_3": false,
+   "carrier": false,
+   "verdict": "not 3"
+  },
+  {
+   "index": 11,
+   "name": "cascade integer N - 4 (R6: N not native)",
+   "value": 0,
+   "defined": false,
+   "canonical": false,
+   "native": false,
+   "carrier_type": "copy count",
+   "equals_3": false,
+   "carrier": false,
+   "verdict": "REMOVED (ill-defined)"
+  },
+  {
+   "index": 12,
+   "name": "number of nontrivial sl2 eigenvalue strings",
+   "value": 0,
+   "defined": false,
+   "canonical": false,
+   "native": false,
+   "carrier_type": "class count",
+   "equals_3": false,
+   "carrier": false,
+   "verdict": "REMOVED (ill-defined)"
+  },
+  {
+   "index": 13,
+   "name": "order of the volume element",
+   "value": 2,
+   "defined": true,
+   "canonical": true,
+   "native": true,
+   "carrier_type": "order",
+   "equals_3": false,
+   "carrier": false,
+   "verdict": "not 3"
+  }
+ ],
+ "summary": {
+  "entries": 14,
+  "defined": 12,
+  "equal_to_3": 7,
+  "carriers": 0,
+  "hash_unchanged": true,
+  "removed": 2
+ },
+ "carrier_criterion": "a carrier for m families = native multiplicity space of dimension m of independent, complete, same-chirality S+ copies with native so(10) action",
+ "carrier_search": [
+  {
+   "id": "CAR-1",
+   "name": "Hom_so10(S+, S+)",
+   "S+": 1,
+   "S-": 0,
+   "net": 1,
+   "native": 1,
+   "carrier": 0
+  },
+  {
+   "id": "CAR-2",
+   "name": "Hom_so10(S+, S+ (x) V)",
+   "S+": 0,
+   "S-": 1,
+   "net": -1,
+   "native": 1,
+   "carrier": 0
+  },
+  {
+   "id": "CAR-3",
+   "name": "Hom_so10(S+, Lambda^2 V (x) S+)",
+   "S+": 1,
+   "S-": 0,
+   "net": 1,
+   "native": 1,
+   "carrier": 0
+  },
+  {
+   "id": "CAR-4",
+   "name": "H^0(Gr(2,5), O(1)) (Borel-Weil)",
+   "S+": 0,
+   "S-": 0,
+   "net": 0,
+   "native": 1,
+   "carrier": 0
+  },
+  {
+   "id": "CAR-5",
+   "name": "H^0(OG+(5,10), O(1)) = S+*",
+   "S+": 0,
+   "S-": 1,
+   "net": -1,
+   "native": 1,
+   "carrier": 0
+  },
+  {
+   "id": "CAR-6",
+   "name": "ker of the transporter difference operator on C0(K; S+) for the U83 T_nat stars",
+   "S+": 1,
+   "S-": 0,
+   "net": 1,
+   "native": 1,
+   "carrier": 0
+  },
+  {
+   "id": "CAR-7",
+   "name": "theta multiplicity space of Lambda^2 C^5 (x) C^3 (k = 3)",
+   "S+": 0,
+   "S-": 0,
+   "net": 0,
+   "native": 1,
+   "carrier": 0
+  },
+  {
+   "id": "CAR-8",
+   "name": "E8 g1 = (3,27) under A2 x E6",
+   "S+": 3,
+   "S-": 3,
+   "net": 0,
+   "native": 0,
+   "carrier": 0
+  },
+  {
+   "id": "CAR-9",
+   "name": "Peirce summands V2 + V1 + V0 of a primitive tripotent",
+   "S+": 0,
+   "S-": 0,
+   "net": 0,
+   "native": 1,
+   "carrier": 0
+  }
+ ]
+}

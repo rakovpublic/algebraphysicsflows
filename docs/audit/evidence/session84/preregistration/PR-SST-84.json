@@ -1,0 +1,35 @@
+{
+ "register": "PR-SST-84",
+ "task": "T5354",
+ "residues": [
+  "[SEL]",
+  "[FAM]",
+  "SEL_B",
+  "X_TENSOR/D0_EQ_M",
+  "F_ALIGN",
+  "X_GAUGE",
+  "X22",
+  "X23b",
+  "X_TENSOR_SECT"
+ ],
+ "labels": [
+  "DERIVED_OVER[I84]",
+  "CONDITIONAL_ON_PRINCIPLE[P]",
+  "NO_GO_SCOPED[U]",
+  "BLOCKED_WITH_EXACT_REASON",
+  "INDEPENDENT[U]",
+  "ENTAILMENT_NECESSARY[U]",
+  "FLAG_LEVEL"
+ ],
+ "entailment_necessity": "for every sufficient package P of the frozen package universe S (the v18 gate antichain, 60 members, reused by hash) there is an individual member c_P of the class C with HC + T_pre + Lambda_gen^- + P |= c_P; the mapping P -> c_P is stored; entailment of a disjunction alone is insufficient",
+ "count": "two-level: grouped classes and individual atoms; compared with S83 (2 classes + 12 BLOCKED Lambda_gen members)",
+ "non_claims": [
+  "physical compactification mechanism and transition multiplicity n",
+  "spacetime dynamics",
+  "Lorentz structure",
+  "physical spin-statistics",
+  "masses/couplings/values",
+  "N-gates (0/54)",
+  "adoption (AD-51 NOT YET)"
+ ]
+}

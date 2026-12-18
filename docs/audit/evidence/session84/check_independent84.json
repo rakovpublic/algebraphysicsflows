@@ -1,0 +1,87 @@
+{
+ "session": 84,
+ "tool": "tools/session84/check_independent84.py",
+ "passed": 10,
+ "total": 10,
+ "elapsed_s": 58.3,
+ "checks": [
+  {
+   "check": "C1 E7 alpha5 grading [5, 15, 30, 33, 30, 15, 5]; E8 alpha5: g0 40, max degree 5; Z/5: {1: 50, 4: 50, 2: 50, 3: 50, 0: 48}; Z/3 (alpha7): {1: 81, 2: 81, 0: 86}",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C2 non-pure spinors: dim L_y [1] (all 1); Pluecker formula on 30/30 random label pairs; rank-4 label: dim(L_x cap L_y) = 1",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C3 SL5: DEG max 6/5 only at k = 1 (10 lines), RAW maxima {1: '6/5', 2: '14/5', 3: '24/5', 4: '36/5', 5: '6', 6: '36/5', 7: '24/5', 8: '14/5', 9: '6/5', 10: '0'}; Spin(10): j = 2 max 3/4 attained by 80 pairs (80 adjacent), max over j >= 3 = 7/12; Java rows [4, 36, 5, 1, 6, 5, 1, 10, 1, 1] / [3, 4, 80, 80, 1]",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C4 unipotent transport: max |[T,T']| 8.9e-16, cocycle defect 1.8e-15, triangle holonomy defect 3.6e-15 (flat abelian)",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C5 functional search (own extraction): [('CCDR_v7_10_EN.docx', 865, 126, 50, 17, 2, 0), ('Synthesis_v3_9_EN.docx', 852, 99, 34, 6, 0, 0)]; Java [[865, 126, 50, 17, 2, 0], [852, 99, 34, 6, 0, 0]]; blobs {'CCDR_v7_10_EN.docx': '6ed06504', 'Synthesis_v3_9_EN.docx': '9ac4bba1'}",
+   "pass": true,
+   "detail": {
+    "rows": [
+     [
+      "CCDR_v7_10_EN.docx",
+      865,
+      126,
+      50,
+      17,
+      2,
+      0
+     ],
+     [
+      "Synthesis_v3_9_EN.docx",
+      852,
+      99,
+      34,
+      6,
+      0,
+      0
+     ]
+    ],
+    "blobs": {
+     "CCDR_v7_10_EN.docx": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+     "Synthesis_v3_9_EN.docx": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199"
+    }
+   }
+  },
+  {
+   "check": "C6 STRUCT84 re-propagation: 180 node-mode evaluations (0 mismatches), 504 matrix cells over 8 columns (0 mismatches); own gate antichain 68 members (= Java True); entail [SEL] 68, [FAM] 68",
+   "pass": true,
+   "detail": {
+    "mism": [],
+    "cells": []
+   }
+  },
+  {
+   "check": "C7 ledger: |Lambda_all| 29 = |SEL| 8 + |FAM| 1 + |Lambda_gen| 20, disjoint True, verdicts complete True / vocabulary True, tally (derived, no-go, blocked) (6, 4, 10); core ['X.SEL_B.P7', 'X.X_GAUGE.P7', 'X.X_TENSOR.P7'] (= Java True); minimal residual size 4, 2 sets (= Java True); new premises ['X.P_KN_DEG.P7'] TARGET_SHAPED True adopted 0",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C8 preregistration commit 76853866 ancestor of HEAD True; 11 preregistered files present (0 missing); 170 tasks, 398 DAG edges, acyclic True",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C9 chirality on S+ = (1+0j) (constant True), omega^2 = 1 True; so(10) commutant on S+ dim 1; invariant bilinear forms on S+ dim 0",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "C10 SST-83(b-ent): v18 gate antichain 60 members; [SEL] containment 52, entailment 60; [FAM] containment 15, entailment 60",
+   "pass": true,
+   "detail": null
+  }
+ ]
+}
