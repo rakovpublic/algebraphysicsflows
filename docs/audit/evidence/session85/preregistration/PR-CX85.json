@@ -1,0 +1,131 @@
+{
+ "register": "PR-CX85",
+ "task": "T5523/T5561",
+ "model": "Lambda^even C^5 spinor model of Session84Base (cross-validated against native annihilators); chart 0: p = exp(omega) . 1 (omega in Lambda^2 Q(i)^5); chart beta: p = g_beta exp(omega) . 1 with g_beta the Clifford element gamma_1 gamma_2 (maps 1 to a multiple of e_12)",
+ "edges": "A1 pairs: dim(L_x cap L_y) = 3 (modelAdj), computed for all vertex pairs",
+ "simplices": "cliques of the A1 graph (flag complex)",
+ "complexes": {
+  "CX-LINE4": {
+   "chart": 0,
+   "omega": [
+    "0",
+    "e12",
+    "2 e12",
+    "3 e12"
+   ],
+   "class": "A3-everywhere"
+  },
+  "CX-PLANE": {
+   "chart": 0,
+   "omega": [
+    "0",
+    "e12",
+    "e13",
+    "e12 + e13"
+   ],
+   "class": "mixed (plane star)"
+  },
+  "CX-TWOLINE": {
+   "chart": 0,
+   "omega": [
+    "0",
+    "e12",
+    "e34",
+    "2 e12"
+   ],
+   "class": "mixed (two-line star at 0)"
+  },
+  "CX-C4": {
+   "chart": 0,
+   "omega": [
+    "0",
+    "e12",
+    "e12 + e34",
+    "e34"
+   ],
+   "class": "4-cycle (no diagonals)"
+  },
+  "CX-C6": {
+   "chart": 0,
+   "omega": [
+    "0",
+    "e12",
+    "e12 + e34",
+    "e12 + e34 + e15",
+    "e34 + e15",
+    "e15"
+   ],
+   "class": "6-cycle candidate (edges computed)"
+  },
+  "CX-C4-REF": {
+   "chart": 0,
+   "omega": [
+    "0",
+    "e12/2",
+    "e12",
+    "e12 + e34/2",
+    "e12 + e34",
+    "e12/2 + e34",
+    "e34",
+    "e34/2"
+   ],
+   "class": "refinement of CX-C4 (edge midpoints)"
+  },
+  "CX-LINE4-REF": {
+   "chart": 0,
+   "omega": [
+    "0",
+    "e12/2",
+    "e12",
+    "3 e12/2",
+    "2 e12",
+    "5 e12/2",
+    "3 e12"
+   ],
+   "class": "refinement of CX-LINE4"
+  },
+  "CX-PL": {
+   "chart": 0,
+   "omega": [
+    "0",
+    "e12",
+    "e13",
+    "e14"
+   ],
+   "class": "l ^ L (P4-type pencil) star"
+  },
+  "CX-2CH": {
+   "charts": [
+    0,
+    "beta"
+   ],
+   "vertices": "chart-0 vertices 0, e12, e12 + e34, e34 and chart-beta vertices obtained as g_beta exp(omega') . 1 for omega' in {0, e34, e35}",
+   "class": "two-chart complex; loops through both charts"
+  },
+  "CX-MIX": {
+   "chart": 0,
+   "omega": [
+    "0",
+    "e12",
+    "2 e12",
+    "e13",
+    "e12 + e13",
+    "e45"
+   ],
+   "class": "mixed complex: A3 and non-A3 vertices"
+  }
+ },
+ "bounds": {
+  "max_vertices": 12,
+  "field": "Q(i)",
+  "coefficients": "{-1, 0, 1, 1/2, 2, 3}"
+ },
+ "census_fields": [
+  "#vertices",
+  "#A1 edges",
+  "#triangles",
+  "#A3 vertices",
+  "#cycles (first Betti number of the graph)",
+  "sha48"
+ ]
+}

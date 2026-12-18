@@ -1,0 +1,242 @@
+{
+ "session": 85,
+ "head": "faac2c09c1d6ac85c8ff04e07823a4ad9fd21672",
+ "passed": 28,
+ "total": 28,
+ "mutations": 20,
+ "mutations_rejected": 20,
+ "checks": [
+  {
+   "check": "A1 required section-7 files present (27)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "A2 S85-PREREG f30257f2 strict ancestor of HEAD, two-parent merge",
+   "pass": true,
+   "detail": [
+    "f30257f2da19028394084177838f75d4ce596622",
+    "1bb59ababb7896f9e135d3e23f7847e622d4259c",
+    "9e1fbcfb0384391e11f9baaf5357ffc3367489f3"
+   ]
+  },
+  {
+   "check": "A3 preregistration commit contains no implementation code",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "A4 every result file postdates the preregistration",
+   "pass": true,
+   "detail": [
+    "31a4cfe36e28c6029819f8eaa86e01cff75d36a0"
+   ]
+  },
+  {
+   "check": "A5 hygiene: no pax_global_header tracked, .gitattributes present",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "B1 170 task titles/ids once, vocabulary, 45 stars, no star PARTIAL, no formal claim",
+   "pass": true,
+   "detail": {
+    "n": 170,
+    "bad": [],
+    "star_pp": [],
+    "formal": []
+   }
+  },
+  {
+   "check": "B2 graph v20: 0 violations, transition firewalled (no dependants, no HC)",
+   "pass": true,
+   "detail": {
+    "violations": 0,
+    "dangling": [],
+    "transition_dependants": [],
+    "hc85": []
+   }
+  },
+  {
+   "check": "B3 one status per cell, 8 columns",
+   "pass": true,
+   "detail": {
+    "bad": []
+   }
+  },
+  {
+   "check": "B4 complete reading table (6 readings x TT-1..TT-6)",
+   "pass": true,
+   "detail": {
+    "readings": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "prereg_selectors": 6
+   }
+  },
+  {
+   "check": "B5 no single-chart gauge verdict (X_GAUGE scoped to U85-CX)",
+   "pass": true,
+   "detail": [
+    "NO_GO_SCOPED[U85-CX]",
+    "NO_GO_SCOPED[U85-CX]"
+   ]
+  },
+  {
+   "check": "B6 three-column counting, no evidence relabel",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "evidence_changes": []
+   }
+  },
+  {
+   "check": "B7 AD-52 native-object audit (U_a, M_ab native; U_hat declared)",
+   "pass": true,
+   "detail": {
+    "native": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "declared": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ]
+   }
+  },
+  {
+   "check": "B8 three-n accounting",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "B9 no ambient-to-CCDR genericity upgrade",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "B10 geometric quotient / integrability checks",
+   "pass": true,
+   "detail": {
+    "contact_integrable": "0",
+    "radial_bundle_like": "0",
+    "u_nonhausdorff": "1"
+   }
+  },
+  {
+   "check": "B11 full box-selector argmin tie sets",
+   "pass": true,
+   "detail": {
+    "mask_mismatch": 0,
+    "extreme_formula_criterion_all": true
+   }
+  },
+  {
+   "check": "B12 moment-map equality locus vs S83 rank-2 A3",
+   "pass": true,
+   "detail": {
+    "witness": [
+     "1",
+     "14/5",
+     "24/5",
+     "3"
+    ]
+   }
+  },
+  {
+   "check": "B13 AD-52..56 YES, AD-57 NOT YET",
+   "pass": true,
+   "detail": {
+    "AD-52": "YES",
+    "AD-53": "YES",
+    "AD-54": "YES",
+    "AD-55": "YES",
+    "AD-56": "YES",
+    "AD-57": "NOT YET"
+   }
+  },
+  {
+   "check": "B14 report: 34 tables, 170 tasks, non-claims",
+   "pass": true,
+   "detail": {
+    "tables": true,
+    "tasks": true
+   }
+  },
+  {
+   "check": "B15 handoff first line",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "B16 ISO_CARRIER TARGET_SHAPED, not adopted",
+   "pass": true,
+   "detail": {
+    "new": [
+     "X.ISO_CARRIER.P7"
+    ]
+   }
+  },
+  {
+   "check": "B17 no family from sites / virtual index",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "B18 external K-theory inputs labelled",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "H no-hardcode audit on 11 registry-generated production files (R7)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "H2 43 operations registered and exported",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "I independent Python 18/18",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "check": "K bundle verifies and carries session80..session85",
+   "pass": true,
+   "detail": [
+    "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36 refs/heads/session80",
+    "05d0594eb74de3a6ddef76128c50015d07ef6973 refs/heads/session81",
+    "57d5a306d0451f3106f211727ca59bef7a841cef refs/heads/session82",
+    "b7a4d694e2704f23bf23e19aeead707e464742a0 refs/heads/session83",
+    "1bb59ababb7896f9e135d3e23f7847e622d4259c refs/heads/session84",
+    "faac2c09c1d6ac85c8ff04e07823a4ad9fd21672 refs/heads/session85",
+    "1bb59ababb7896f9e135d3e23f7847e622d4259c refs/tags/S84-FINAL",
+    "76853866de45fafcc7080f30f8a2368e819e7319 refs/tags/S84-PREREG",
+    "42c6a6e9d1aab4300d2414096579d2af4c01b30b refs/tags/S84-RESULTS",
+    "e57abb0eed50190f27895950fbbfb9825549c65c refs/tags/S84-VERIFY"
+   ]
+  },
+  {
+   "check": "M mutation tests: 20/20 mutants detected",
+   "pass": true,
+   "detail": {
+    "survived": []
+   }
+  }
+ ]
+}

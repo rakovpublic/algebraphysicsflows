@@ -1,0 +1,413 @@
+{
+ "session": 85,
+ "task": "T5522/T5526",
+ "rule": "verbatim w:p paragraphs of word/document.xml (non-empty, 0-based), XML byte offset of the <w:p> start; no paraphrase (rule 24, section 6.3)",
+ "searched_absent": {
+  "terms": [
+   "re-trigger",
+   "retrigger",
+   "L_c",
+   "chi'",
+   "G_k = L_c G_{k-1}",
+   "U_ab",
+   "Jacobian",
+   "F_k flow",
+   "one dimension at a time"
+  ],
+  "result_in_CCDR_v7_10": "recorded by stream-t (T5526) from the same paragraph list"
+ },
+ "quotes": [
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 17,
+   "xml_byte_offset": 56987,
+   "label": "s1.1 heading",
+   "text": "1.1 The Single Rule (dimension-general statement)"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 18,
+   "xml_byte_offset": 57341,
+   "label": "s1.1 single rule",
+   "text": "The framework rests on one idea: dimensional reduction is a local, scale-dependent phase transition that fires whenever the information content of a region saturates the holographic bound for its current dimensionality. The dimension-general order parameter of CCDR is"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 19,
+   "xml_byte_offset": 57916,
+   "label": "s1.1 chi_k definition",
+   "text": "χ_k(V, t) ≡ S_total(V, t) / [A_{(k−1)D}(∂V, t) / (4G_k)]"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 20,
+   "xml_byte_offset": 58279,
+   "label": "s1.1 V k-dimensional SPATIAL, [G_k] = L^(k-2)",
+   "text": "where V is a k-dimensional spatial region at time t, ∂V its (k−1)-dimensional boundary, A_{(k−1)D} the (k−1)-dimensional measure of the boundary, and G_k the Newton constant in the k-dimensional ambient spacetime (with [G_k] = L^{k−2} so that S = A/(4G_k) is dimensionless). When χ_k → 1, the k-dimensional description fails and the state of the region must be re-encoded on its (k−1)-dimensional boundary. Information is not lost, but the manifold on which the state is represented becomes lower-dimensional."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 21,
+   "xml_byte_offset": 59095,
+   "label": "s1.1 S_total decomposition intro",
+   "text": "Total-entropy decomposition (new in v7.5). S_total has two contributions, with relative weights that depend on k:"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 22,
+   "xml_byte_offset": 59742,
+   "label": "s1.1 S_total with d^k x",
+   "text": "S_total(V, t) = ∫_V [ ρ_matter(x, t) + (c_W / G_k) × W_k(x, t) ] d^{k}x"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 23,
+   "xml_byte_offset": 60120,
+   "label": "s1.1 W_4 vanishes; W_k for k >= 5",
+   "text": "where ρ_matter is the local matter-entropy density (in entropic units) and W_k is the contribution from pure-gravity modes — for k = 4 (3+1D), W_4 vanishes by dimensional accident (the trace-free Weyl tensor in 3+1D has the right number of components to be absorbed into matter entropy via the Hawking–Bekenstein form), but for k ≥ 5 the bulk Weyl-squared invariant W_k = C_k^{ABCD} C_{ABCD}^k contributes meaningfully. The coefficient c_W is an O(1) holographic-anomaly factor (c_W ≈ 1/(8π²) in standard AdS/CFT settings, with O(1) theoretical uncertainty from bulk-geometry dependence). This decomposition is structurally important: it explains why the k = 4 case in standard 3+1D physics looks like a pure matter-entropy criterion (the gravity term is absent in our slice), while the k = 5 → 4 transition that produced our Big Bang sees a non-trivial gravitational contribution to the trigger."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 25,
+   "xml_byte_offset": 62072,
+   "label": "s1.2 locality and asynchrony",
+   "text": "1.2 Locality and Asynchrony"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 26,
+   "xml_byte_offset": 62404,
+   "label": "s1.2 local events",
+   "text": "Earlier versions (v5, v6) treated the cascade either as a single Big Bang event or as a fast early-universe succession. That treatment was internally inconsistent with identifying black-hole formation and de Sitter radiation as ongoing reductions. v7 resolved the inconsistency: each cascade stage is a locally triggered event. The Big Bang is just the earliest, most-globally-synchronised reduction in our patch, not the only one."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 27,
+   "xml_byte_offset": 63142,
+   "label": "s1.2 reductions k -> k-1 completed/ongoing",
+   "text": "Each reduction k → k−1 may be: completed (the residue DM_k is a frozen relic), ongoing (the residue mass m_k(t) drifts, ε_k(t) grows), or not yet triggered globally. Different patches of the universe may have different cascade histories, predicting density-correlated spatial variation in the local composition of the dark sector. The Round-7 and Round-8 results, taken together, are increasingly consistent with this picture: the empirical pattern emerging across rounds is one of density-stratified excesses in multiple independent observables (P30 κ, P3 filament texture, P38 void-wall kurtosis, CL2 PTA-residual × κ cross-link), all in the predicted direction, against a still-undetermined heavy-DM peak structure."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 50,
+   "xml_byte_offset": 87519,
+   "label": "s3.1 heading",
+   "text": "3.1 The Trigger in Dimension-General Form"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 51,
+   "xml_byte_offset": 87865,
+   "label": "s3.1 k -> k-1 in V_k",
+   "text": "Specialising §1.1 to the cascade’s most relevant transitions: for the k → k−1 reduction at time t in a region V_k of k-dimensional volume,"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 52,
+   "xml_byte_offset": 88310,
+   "label": "s3.1 trigger with d^(k-1)x dt",
+   "text": "χ_k(V_k, t) = (4G_k / A_{(k−1)D}(∂V_k, t)) × ∫_{V_k} [ ρ_matter(x, t) + (c_W / G_k) C_k^{ABCD} C_{ABCD}^k(x, t) ] d^{k−1}x dt → 1"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 55,
+   "xml_byte_offset": 89472,
+   "label": "s3.2 5 -> 4 (4+1D bulk)",
+   "text": "The transition that produced our 3+1D universe is k = 5 → 4: a 4+1D bulk region V_5 saturated its holographic bound and reduced to a 3+1D encoding on its 4-dimensional boundary. Two structural features distinguish this case from the 4 → 3 (BH-formation) transition:"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 56,
+   "xml_byte_offset": 90044,
+   "label": "s3.2 Weyl term",
+   "text": "(a) The Weyl-squared term contributes. In 3+1D the trace-free Weyl tensor has too few components to source a non-trivial gravitational entropy contribution (this is a dimensional accident of d = 4). In 4+1D the Weyl tensor has 10 independent components, and W_5 = C_5^{ABCD} C_{ABCD}^5 contributes meaningfully to S_total. The trigger criterion at 5 → 4 is therefore"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 57,
+   "xml_byte_offset": 90944,
+   "label": "s3.2 chi_5 with d^4 x",
+   "text": "χ_5(V_5, t) = (4G_5 / A_4D(∂V_5, t)) × ∫_{V_5} [ ρ_matter(x, t) + (c_W / G_5) C_5²(x, t) ] d^4x → 1"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 58,
+   "xml_byte_offset": 91350,
+   "label": "s3.2 'G_5 of dimension L^3 and A_4D of dimension L^4 ... dimensionless'",
+   "text": "with G_5 of dimension L³ and A_4D of dimension L⁴, so the ratio is dimensionless as required."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 61,
+   "xml_byte_offset": 93002,
+   "label": "s3.3 G_5 ~ G_4/k_RS (stated G_k matching)",
+   "text": "For roughly spherical V_5 with characteristic radius R, A_4D ~ R⁴ and Volume ~ R⁵. Assuming entropy content scales with volume, the trigger condition R_trigger ~ G_5 × ρ_pre-Bang. In Randall–Sundrum-type embeddings G_5 ~ G_4/k_RS with k_RS the inverse warp scale; for k_RS ~ TeV, R_trigger ~ 10⁻²² m — well above the 5D Planck length. The 5 → 4 trigger fires in the semiclassical regime, not deep quantum gravity. This is reassuring for the framework’s internal consistency — CCDR’s calculations need not invoke unknown quantum-gravity corrections to describe the Big Bang."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 67,
+   "xml_byte_offset": 97088,
+   "label": "s3.6 statement",
+   "text": "Statement. Given a local region approaching χ_k → 1, the reduction selects a boundary geometry that extremises holographic encoding efficiency: it minimises interface/boundary area A_{k−1} while maximising the stabilised interior volume V_k, subject to fixed entropy, flux, curvature, topology, and causal constraints. The leading-order variational object is the isoperimetric ratio"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 68,
+   "xml_byte_offset": 99450,
+   "label": "s3.6 I_k(V) = A_{k-1}/V_k^{(k-1)/k}",
+   "text": "I_k(V) = A_{k−1}(∂V) / V_k^{(k−1)/k},"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 69,
+   "xml_byte_offset": 99794,
+   "label": "s3.6 round sphere",
+   "text": "corrected by Weyl curvature, extrinsic-curvature smoothing, surface tension, tidal, and cascade-residue terms. The ideal compactified boundary is the (k−1)-sphere (a slightly closed hyperspherical surface in the pre-reduction frame), because the standard Euclidean isoperimetric inequality saturates uniquely at the round ball."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 113,
+   "xml_byte_offset": 138869,
+   "label": "s3.7 scope; residual directions relax to isotropic",
+   "text": "Scope and relation to §3.6. §3.6 fixes the shape of the reducing boundary — the round (k−1)-sphere — under the implicit assumption that the surviving directions are isotropic. §3.7 supplies the two questions §3.6 leaves open: (i) which of the candidate spatial directions the reduction removes when the bulk region is anisotropic, and (ii) how the identity and orientation of that removed direction propagate into the physics on both sides of the reduction — in particular into the chirality of the 3+1D effective theory. The two sections compose: §3.7 selects the axis to fold and orients it; once the least-occupied axis is removed, the residual directions relax to the isotropic configuration whose extremal boundary is the (k−1)-sphere of §3.6. §3.7 modifies no prior commitment of §§1–3; it makes explicit a direction label that the scalar χ_k criterion suppresses."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 114,
+   "xml_byte_offset": 140273,
+   "label": "s3.7.1 heading",
+   "text": "3.7.1 The reduction co-vector: physics depends on which direction is folded, not only on k"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 115,
+   "xml_byte_offset": 140668,
+   "label": "s3.7.1 scalar trigger; isotropic omission harmless",
+   "text": "The dimension-general trigger χ_k (§1.1, §3.1) is a scalar criterion: it depends on the count k through G_k, A_{k−1}, and the bulk-Weyl term, but it does not record which physical direction is eliminated at the k → k−1 step. In an isotropic bulk this omission is harmless — all candidate directions are equivalent. In a realistic anisotropic bulk it is not: the induced boundary metric, the Kaluza–Klein spectrum, the surviving isometries, and hence the residual gauge and matter content all depend on the identity of the folded direction. The anisotropy is not a new assumption — §8’s polycrystalline grain picture requires it at cosmic scales, and OP15’s tensor-validated bulk-metric scan already includes an anisotropic-bulk geometry."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 116,
+   "xml_byte_offset": 141712,
+   "label": "s3.7.1 one spatial direction removed; fold address (n_k, eps_k)",
+   "text": "We promote the folded direction to a primary datum of each reduction. Let the pre-reduction region V_k carry, at the trigger, an orthonormal frame {e_0 (time), e_1, …, e_{k−1}} (unit vectors; hats suppressed) adapted to the local cascade geometry. The k → k−1 reduction removes one spatial direction; label the unit vector along it the reduction co-vector n_k ∈ {e_1, …, e_{k−1}}, together with a cascade orientation ε_k = ±1 fixing the arrow along n_k (defined in §3.7.3). The pair (n_k, ε_k) is the fold address of the step. The post-reduction physics is a functional of the fold address, not only of k:"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 117,
+   "xml_byte_offset": 144552,
+   "label": "s3.7.1 induced metric h_ab",
+   "text": "Boundary (holographic) side. The induced metric on ∂V is h_{ab} = g_{ab} − (g·n_k)_a (g·n_k)_b / |n_k|² — the bulk metric with the n_k direction projected out. For an anisotropic bulk g, distinct choices of n_k give inequivalent h, hence inequivalent boundary CFT data, a distinct warp factor K(y) (§3.4), and distinct cascade-residue surface densities ρ_residue (the α_R term of the §3.6 functional). The holographically encoded theory therefore carries the index n_k: the boundary on which the reduced state is written is not merely (k−1)-dimensional, it is the specific (k−1)-dimensional quotient transverse to n_k."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 118,
+   "xml_byte_offset": 145704,
+   "label": "s3.7.1 interior side KK",
+   "text": "Interior side. The Kaluza–Klein tower built on the folded direction has masses m_n ~ n / r(n_k) set by the compactification radius of that specific direction; the isometry spent by the fold is the one along n_k; and the surviving automorphism content of the C ⊗ H ⊗ O structure (§1.10, DA/O) — which factors remain as unbroken gauge symmetry — depends on which direction was used. Different folds leave different residual gauge structure on the 3+1D slice. The exact dimensions that have been compactified therefore enter both the interior effective theory and the boundary encoding directly, as the framework’s guiding assumption now requires."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 120,
+   "xml_byte_offset": 147273,
+   "label": "s3.7.2 least-occupancy statement",
+   "text": "Selection statement. Among the (k−1) candidate spatial directions, the k → k−1 reduction folds the direction of least matter occupancy — the direction along which the region’s substance, particles, and content are most sparsely distributed. Equivalently, and provably so under the bridging proposition below, it folds the direction whose removal yields the lowest area-to-volume ratio of the resulting (k−1)-configuration, i.e. the smallest isoperimetric deformation from the round ball. This is the directional companion of §3.6: §3.6 chose the shape, §3.7.2 chooses the axis, by the same holographic-efficiency logic."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 121,
+   "xml_byte_offset": 148426,
+   "label": "s3.7.2 directional occupancy",
+   "text": "Directional occupancy. Resolve the entropic content of §1.1 along each candidate direction. The occupancy of direction e_a in V_k is"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 122,
+   "xml_byte_offset": 149092,
+   "label": "s3.7.2 U_a formula",
+   "text": "U_a = ∫_{V_k} [ ρ_matter(x) + (c_W / G_k) W_k(x) ] · ω_a(x) d^k x ,"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 123,
+   "xml_byte_offset": 149474,
+   "label": "s3.7.2 omega_a = a-a component of normalised M_ab",
+   "text": "where ω_a(x) is the directional extent weight — the fraction of the local content spread along e_a, operationally the a-a component of the normalised content-extent (second-moment) tensor M_{ab}(x) = ⟨ (Δx_a)(Δx_b) ⟩_content. U_a is large for a direction richly filled and extended by matter, small for a direction along which the region is thin and matter-poor. The reduction selects"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 124,
+   "xml_byte_offset": 150165,
+   "label": "s3.7.2 n_k = e_a*, a* = argmin_a U_a",
+   "text": "n_k = e_{a*} ,   a* = argmin_a U_a ."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 125,
+   "xml_byte_offset": 150516,
+   "label": "s3.7.2 bridging proposition (c_g > 0, OP19)",
+   "text": "Why “least-occupied” is “lowest area-to-volume”: the bridging proposition. In a self-gravitating, crystallising medium the matter content of a direction and the geometric extent of the region along that direction are positively correlated: content sources curvature and swells the region along the directions it occupies, while a matter-poor direction stays geometrically thin. Write this as ℓ_a ≈ ℓ_0 (1 + c_g U_a / U_0) with c_g > 0 (the self-extent correlation, registered as OP19). Folding the thinnest direction — smallest ℓ_a, hence smallest U_a — is exactly the operation that minimises the isoperimetric ratio of the residual configuration,"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 126,
+   "xml_byte_offset": 151701,
+   "label": "s3.7.2 I_{k-1}(fold a)",
+   "text": "I_{k−1}(fold a) = A_{k−2}(∂V′) / V_{k−1}^{(k−2)/(k−1)} ,"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 127,
+   "xml_byte_offset": 152072,
+   "label": "s3.7.2 slab limit",
+   "text": "because removing the shortest extent collapses the largest contribution to the boundary-to-bulk surplus. The plain area-to-volume intuition is the slab limit: a region of extents L^{k−2} × ε with ε ≪ L has its lower-dimensional area-to-volume ratio drop from O(1/ε) to O(1/L) when the thin ε-direction is folded — so the fold of the least-occupied direction is the fold that most reduces A/V. Hence"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 128,
+   "xml_byte_offset": 152777,
+   "label": "s3.7.2 argmin equality",
+   "text": "argmin_a U_a = argmin_a I_{k−1}(fold a) ,"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 129,
+   "xml_byte_offset": 153133,
+   "label": "s3.7.2 OP19",
+   "text": "the least-matter-occupancy rule and the lowest-area-to-volume rule are the same rule under the self-extent correlation; the proof that c_g > 0 holds generically rather than as a modelling assumption is OP19."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 130,
+   "xml_byte_offset": 153650,
+   "label": "s3.7.2 consistency with trigger",
+   "text": "Consistency with the holographic trigger. The rule introduces no tension with §1.1. The trigger χ_k = S_total / [A_{k−1}/4G_k] saturates first along the configuration that packs the most stabilised content behind the least boundary capacity; folding the least-occupied direction is precisely the move that does so. §3.7.2 therefore identifies the direction in which the χ_k → 1 saturation is geometrically cheapest, and §3.6 then fixes the residual boundary as the round (k−1)-sphere."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 131,
+   "xml_byte_offset": 154668,
+   "label": "s3.7.2 ordering of folds over the cascade",
+   "text": "Consequence for the cascade history. Applied at every stage, the rule orders the folds from least- to most-occupied among the original extra directions. The extra direction folded last — at the terminal 5 → 4 step that produced our slice — is therefore the most-occupied (largest-extent, largest-radius) of the original extra directions. This single geometric fact does double duty: it is the direction whose KK and bulk-graviton modes are lightest (largest r, hence P-A31), and it is the direction whose orientation sets 3+1D chirality (§3.7.3)."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 149,
+   "xml_byte_offset": 171364,
+   "label": "OP19",
+   "text": "OP19 — Equivalence of least-occupancy and lowest-area-to-volume selection. Prove that the self-extent correlation c_g > 0 — matter occupancy implies geometric extent — holds generically for χ_k → 1 regions, so that argmin_a U_a = argmin_a I_{k−1}(fold a) is a theorem rather than a modelling assumption. Resolution path: the isoperimetric machinery of §3.6 (Osserman) combined with a self-gravitating-extent lemma; conformal-bootstrap and CDT-IR tools (Resolution Path 7) for the strong-coupling regime."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 150,
+   "xml_byte_offset": 172404,
+   "label": "OP20",
+   "text": "OP20 — Uniqueness of the terminal orientation ε_5. Determine whether the cascade-flow arrow fixes ε_5 — and hence the handedness sign — uniquely from first principles, or whether ε_5 is a spontaneously selected sign, in which case our left-handedness is one of two a-priori-equal outcomes and the prediction content of §3.7.3 is the correlation CL9, not the absolute sign. Resolution path: overlap-Dirac on CDT (Resolution Path 4) with full anti-Hermitian structure; ties to OP5 closure."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 155,
+   "xml_byte_offset": 175605,
+   "label": "s4.1 cascade N -> ... -> 4",
+   "text": "N → N−1 → … → 5 → 4 (= 3+1). Each step is a local phase transition triggered by χ_k → 1, with the dimension-general form of §1.1 / §3.1 evaluated at the appropriate k."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 166,
+   "xml_byte_offset": 182464,
+   "label": "s4.5 r_k, L_k",
+   "text": "Let r_k denote the compactification radius set during the k → k−1 reduction (equivalently ℏ/m_k by §4.3 mass-ratio theorem) and L_k the characteristic distribution scale of species in the (k−4)-dimensional extra space at the time of reduction. If species are uniformly or weakly clustered in the extra dimensions, the presence probability scales as"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 167,
+   "xml_byte_offset": 183119,
+   "label": "s4.5 P_presence",
+   "text": "P_presence(k) ~ (r_k / L_k)^{k−4}"
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 168,
+   "xml_byte_offset": 183459,
+   "label": "s4.5 exponent k-4",
+   "text": "The exponent (k−4) is the number of extra dimensions at stage k. For the earliest, most multidimensional stages (k near N) this exponent is largest; if L_k > r_k, then P_presence(k) is multiplicatively suppressed in the number of extra dimensions. For stages approaching k = 5, the exponent reduces to 1, and the presence probability approaches unity up to geometric O(1) factors."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 170,
+   "xml_byte_offset": 186899,
+   "label": "s4.5 E[n_peaks]",
+   "text": "The expected count of directly observable dark-matter peaks in our patch becomes E[n_peaks] = Σ_{k=5}^{N} P_presence(k). If P_presence(k) is approximated by a common suppression coefficient ρ < 1 between successive stages, the sum reduces to a geometric series in (N−4). Calculated values: for ρ = 0.3 and N = 11, E[n_peaks] ≈ 1.4; for ρ = 0.5 and N = 11, E[n_peaks] ≈ 3.0; for ρ = 0.7 and N = 11, E[n_peaks] ≈ 5.0. The empirically informative quantity, therefore, is not the peak count itself but its distribution across the mass tower: the dimension-origin prior predicts depletion at the heavy end."
+  },
+  {
+   "source": "CCDR_v7_10_EN.docx",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph_index": 663,
+   "xml_byte_offset": 661337,
+   "label": "OP7 asynchronous simulator",
+   "text": "OP7 — Asynchronous Cascade Timing. *Status: SIMULATION_RESOLVED.* The v14 OP7 module runs a 2000-patch asynchronous-cascade simulator with OP13-calibrated L_k/r_k = 1.195 input. Completion fractions per stage: stage 5 at 0.968, stages 6–11 at 0.977 (saturation). Local memory mean 6.83 stages, median trigger time {5: 0.31, 6: 0.34, 7: 0.37, 8: 0.40, 9: 0.44, 10: 0.48, 11: 0.52}. Delay quantiles (5th/50th/95th): −0.043 / −0.033 / −0.007 — small negative delays consistent with the asynchronous-trigger picture of §1.2. Out-of-order pair fraction 0.938; density-perturbation sensitivity vector exported. Feeds local-history correction terms into the OP12/P33 likelihood and into mass-tower visibility predictions."
+  },
+  {
+   "source": "Synthesis_v3_9_EN.docx",
+   "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+   "paragraph_index": 653,
+   "xml_byte_offset": 641018,
+   "label": "s21.9.1 scalar trigger (Synthesis)",
+   "text": "The χ_k → 1 trigger is dimension-general but scalar: it records the count k, not which spatial direction is removed at the k → k−1 step (CCDR §3.7.1). In an anisotropic bulk the identity of the folded direction is physical — it fixes the induced boundary metric, the KK spectrum, and which automorphisms of the C ⊗ H ⊗ O structure survive as unbroken gauge symmetry. The folded direction is promoted to a primary datum, the fold address (n_k, ε_k): a reduction co-vector n_k (the unit vector along the removed direction) and a cascade orientation ε_k = ±1. For the SM-derivation chain the consequence is that which gauge factor is chiral, and with which handedness, is a function of the terminal fold address — not merely of the simplex combinatorics of Stage 1."
+  },
+  {
+   "source": "Synthesis_v3_9_EN.docx",
+   "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+   "paragraph_index": 655,
+   "xml_byte_offset": 642450,
+   "label": "s21.9.2 least occupancy (Synthesis)",
+   "text": "Among the (k−1) candidate spatial directions the reduction folds the one of least matter occupancy U_a = ∫ (ρ_matter + (c_W/G_k) W_k) · ω_a (CCDR §3.7.2). Under the self-extent correlation — matter content swells geometric extent, registered as OP19 — this coincides with the direction whose removal yields the lowest area-to-volume ratio of the residual configuration, so the same holographic-efficiency logic that §3.6 uses to fix the boundary shape now fixes the axis. Applied across the cascade, the direction folded last — at the terminal 5 → 4 step that produced our slice — is the most-occupied, hence largest-radius, surviving extra direction; its orientation sets 3+1D chirality (§21.9.3) and its KK modes are the lightest (P-A31)."
+  }
+ ]
+}

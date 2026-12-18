@@ -1,0 +1,126 @@
+{
+ "register": "PR-T85",
+ "task": "T5522",
+ "rule": "rule 18: every formalisation choice is a declared reading registered here before evaluation; rule 24: only chi_k, U_a, omega_a, M_ab, I_k, G_k matching and (n_k, eps_k) are source-native",
+ "conventions": {
+  "K-ST": {
+   "primary": true,
+   "spatial_dim": "d = k_st - 1",
+   "basis": "AD-53; s1.1 [G_k] = L^(k-2); s3.2 '4+1D bulk V_5'"
+  },
+  "K-SP": {
+   "primary": false,
+   "spatial_dim": "d = k",
+   "basis": "s1.1 'V is a k-dimensional spatial region'; s3.6 I_k exponent"
+  }
+ },
+ "selectors": {
+  "S-FRAME": {
+   "status": "VERBATIM (para 124)",
+   "construction": "a* = argmin_a U_a in the given orthonormal frame; U_a = S_total * omega_a with omega_a = M_aa / tr M (normalised: fractions sum to 1); uniform density rho = 1"
+  },
+  "S-EIG-U": {
+   "status": "DECLARED_COMPLETION (not source)",
+   "construction": "U_hat_ab = S_total * M_ab / tr M (content-weighted covariant completion); E_coll = lowest eigenspace"
+  },
+  "S-EIG-M": {
+   "status": "DECLARED_READING (native M_ab used as selector; not source rule)",
+   "construction": "E_coll = lowest eigenspace of M_ab"
+  },
+  "S-ISO": {
+   "status": "VERBATIM-SUPPORTED (para 126/128, equivalence conditional on OP19)",
+   "construction": "minimise I_{d-1}(fold a) = A(dV')/V'^{(d-2)/(d-1)}, V' = region with axis a removed (box: remaining extents; ellipsoid: remaining semi-axes)"
+  },
+  "S-AV": {
+   "status": "VERBATIM-SUPPORTED (para 127 'plain area-to-volume intuition')",
+   "construction": "minimise A(dV')/V'"
+  },
+  "S-BLOCK": {
+   "status": "DECLARED_READING",
+   "construction": "minimise I over fixed-size subsets of n axes (residual box of d - n extents), n = 1..d-2"
+  }
+ },
+ "multiplicities": {
+  "N-DEG-U": "multiplicity of the lowest eigenvalue of U_hat_ab",
+  "N-DEG-M": "multiplicity of the lowest eigenvalue of M_ab",
+  "N-THR": "number of extents below a declared external scale l_c in {2, 5, 50} at trigger (= n_large)",
+  "N-RETRIG": "number of successive one-step trigger events under a declared update and matching",
+  "N-ENC": "codimension of the encoding boundary in the region",
+  "N-GEOM": "rank(E_coll) only where a collapse distribution is independently defined; otherwise UNDEFINED",
+  "N-LARGE": "large spatial extents lost in one event (threshold reading)",
+  "separate_fields": [
+   "n_enc",
+   "n_geom",
+   "n_large",
+   "n_retrig",
+   "N_events",
+   "n_peaks"
+  ]
+ },
+ "matching": {
+  "L_c": {
+   "LC-1": "l_fold",
+   "LC-2": "2 l_fold",
+   "LC-PI": "pi l_fold (pi enclosed in [314159265358979/10^14, 314159265358980/10^14])",
+   "LC-RS": "constant external length 1/k_RS (s3.3 para 61 G_5 ~ G_4/k_RS)"
+  },
+  "entropy": {
+   "S-CONS": "S_total conserved through the step",
+   "S-LOSS": "S' = (1 - delta) S with delta in [0, 1/2] (bounded loss)"
+  },
+  "re_trigger_expression": "chi'_{k-1} = S / [A(dV')/(4 G_{k-1})] with G_k = L_c G_{k-1} and chi_k = 1  =>  chi' = A(dV) / (L_c A(dV')) (derived from para 19 under S-CONS and the matching reading; NOT verbatim)"
+ },
+ "updates": {
+  "U-NONE": "only the first step is defined",
+  "U-RESTRICT": "restrict U / M to the quotient (drop the folded row/column) [CONDITIONAL_ON_PRINCIPLE]",
+  "U-RECOMPUTE": "recompute M and the region from the successor region [CONDITIONAL_ON_PRINCIPLE]",
+  "U-ISO-RELAX": "residual directions relax to isotropy (s3.7 para 113 verbatim sentence) [VERBATIM-SUPPORTED, tested for consistency with para 131]"
+ },
+ "model_families": {
+  "BOX": "axis-aligned boxes, d = 2..6, extents nondecreasing tuples from G = {1, 2, 3, 4, 6, 9, 100} (all multisets), plus named (1,2,100), (1,2,4), (1,1,1), (1,1,2), (1,2,2)",
+  "BOX-ROT": "box (1,2,3) and (1,1,2) rotated by the Pythagorean rotation (cos, sin) = (3/5, 4/5) in the (e1, e2) plane (frame-dependence test)",
+  "ELL3": "ellipsoids d = 3 with semi-axes from G (all multisets); residual ellipse perimeter by the Gauss-Kummer series with rational tail bound",
+  "ELL-HI": "ellipsoids d = 4..6: second moments only (S-EIG, S-FRAME, N-DEG); S-ISO/S-AV surface areas: no closed form, recorded as an exact gap unless certified",
+  "PROD": "disc(R) x interval(h) and disc x disc products with rational R, h in G",
+  "SIMP": "simplices with vertices {0, e1, e2}, {0, 2e1, e2}, {0, e1, e2, e3}, {0, 3e1, e2, e3}; non-convex L-shaped union of three unit squares (as 6 triangles)",
+  "FIELD": "declared position-dependent readings for TT-4/TT-5: constant field (box), contact field M(x) = I + n n^T with n = (-y, 0, 1), radial line field on an annulus"
+ },
+ "decision_rule_overall_label": [
+  "R1 N_DERIVED iff n_geom is an OUTPUT (computed from the state by a defined collapse distribution) and is the same for every predating-compatible reading; a reading whose selector codomain is single directions fixes n_geom = 1 as an INPUT and cannot count toward N_DERIVED (prompt section 0: n must be an output).",
+  "R2 N_READING_DEPENDENT iff two predating-compatible readings (VERBATIM or VERBATIM-SUPPORTED) yield different defined n_geom outputs.",
+  "R3 N_PRESCRIBED_ONLY iff the predating content fixes a one-direction step (fold address n_k a single unit vector) and every n_geom != 1 arises only under DECLARED completion readings.",
+  "R4 BLOCKED_WITH_EXACT_REASON otherwise."
+ ],
+ "tt_component_rule": "TT_DERIVED[reading] only if invariant over all predating-compatible readings or fixed verbatim; TT_PRESCRIBED_ONLY when fixed by definition not mechanism; TT_READING_DEPENDENT when declared readings differ; TT_UNDERDETERMINED when the model data do not decide; TT_BLOCKED when a needed object is absent.",
+ "expected_competing_outcomes": {
+  "TT-1": [
+   "trigger determines E_coll",
+   "trigger is dimension-count-blind (determines neither E_coll nor n)"
+  ],
+  "TT-2": [
+   "S-FRAME = S-EIG-M for all models",
+   "frame dependence on rotated boxes"
+  ],
+  "TT-3": [
+   "n_geom = 1 derived",
+   "n = 1 prescribed only",
+   "reading-dependent n"
+  ],
+  "TT-4": [
+   "geometric quotient always exists",
+   "only fibrewise quotient in general (integrability / leaf-space obstruction)"
+  ],
+  "TT-5": [
+   "local quotients glue",
+   "gluing obstructed for independent patch data"
+  ],
+  "TT-6": [
+   "proved map E_coll -> Pi",
+   "conditional on D_FOLD / exact blocker"
+  ]
+ },
+ "pi_enclosure": [
+  "314159265358979/100000000000000",
+  "314159265358980/100000000000000"
+ ]
+}

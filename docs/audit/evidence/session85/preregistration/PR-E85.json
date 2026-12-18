@@ -1,0 +1,17 @@
+{
+ "register": "PR-E85",
+ "task": "T5523",
+ "trivialisations": "vertex parabolics P_x = Stab(p_x) in Spin(10, C) acting on the Lambda^even model",
+ "transition_rule": "chart transporter g^alpha_xy = g_alpha exp((omega_y - omega_x) ^) g_alpha^-1 for an edge whose endpoints lie in chart alpha",
+ "edge_chart_assignment": [
+  "ASSIGN-0: every edge of CX-2CH contained in chart 0 uses chart 0",
+  "ASSIGN-BETA: edges in both charts use chart beta"
+ ],
+ "holonomy": "loop products at the base vertex; unipotency, log, Lie algebra generated, dimension",
+ "bordism": [
+  "SPIN",
+  "SPIN-Z4"
+ ],
+ "rule_20": "single-chart loops are coboundaries and support no verdict",
+ "rule_22": "a connection is a gauge field only with bundle, structure group, transformation law and curvature on a multi-chart universe"
+}

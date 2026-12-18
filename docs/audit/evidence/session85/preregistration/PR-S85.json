@@ -1,0 +1,25 @@
+{
+ "register": "PR-S85",
+ "task": "T5523",
+ "moment_map": {
+  "action": "U(5) on configurations of 2-planes M_i in C^5 (Pluecker points of decomposable u_i)",
+  "formula": "mu = sum_i (P_{M_i} - (2/5) I) with P the H-orthogonal projector",
+  "norm": "Frobenius norm of the H-self-adjoint matrix",
+  "compact_forms": [
+   "H-STD",
+   "H-DIAG12345"
+  ],
+  "spin_action": "Spin(10) on P(S+)^n: mu_y(X_ab) = <y, gamma_a gamma_b y>/<y, y>, H-SPIN",
+  "test_universe": "U83 T_nat stars (Session 83 models, reused by hash) and U85-CX vertex stars",
+  "comparison": "S83 native A3 (equal annihilator intersections) and LINE (rank{p, y_i} = 2)"
+ },
+ "derived_incidence": {
+  "ambient": "A = Lambda^2 C^5 (big-cell chart at the centre)",
+  "D": "decomposable cone u ^ u = 0 (Pfaffian ideal, Buchsbaum-Eisenbud resolution R <- R(-2)^5 <- R(-3)^5 <- R(-5))",
+  "W": "star span span{u_i}",
+  "Tor": "Tor_i^R(R/I_D, R/I_W) = H_i(BE complex restricted to W), graded dimensions in degrees 0..8",
+  "scheme": "restricted Pluecker quadrics on W: rank, reducedness (binary forms exact)",
+  "pointwise_derived_tangent": "H0 = T_u D cap W, H1 = A/(T_u D + W) at each label"
+ },
+ "descent": "on U85-CX: A3 line field l_x = span of star differences; compatibility on edges; refinement invariance on the refinement pairs"
+}

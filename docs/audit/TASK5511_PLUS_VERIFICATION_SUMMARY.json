@@ -1,0 +1,52 @@
+{
+ "session": 85,
+ "head_at_write": "faac2c09c1d6ac85c8ff04e07823a4ad9fd21672",
+ "tree_at_write": "e80859c59182ae2f7c0992dd4354baf8e867c276",
+ "prereg": "f30257f2da19028394084177838f75d4ce596622",
+ "compile": "clean offline compile (mvn -o -q clean compile): exit 0, 18 s, JDK 17.0.21.1, Maven 3.9.11, 0 warning lines",
+ "focused_maven": "focused Maven (Session70-85 critical derivation tests + ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest, one invocation): exit 0, Tests run: 119, Failures: 0, Errors: 0, Skipped: 0 (Session85CriticalDerivationTest 8/8), 11:12 min",
+ "independent": "18/18 PASS (0.7 s)",
+ "verifier": "28/28 PASS",
+ "mutations": "20/20 mutations rejected",
+ "full_maven": "NOT_RUN_RESOURCE_LIMIT (600 s per tool call)",
+ "ci": "CI_NOT_RUN",
+ "ops": {
+  "before": 4372,
+  "after": 4415
+ },
+ "graph": {
+  "v19": [
+   1636,
+   3756,
+   97,
+   0
+  ],
+  "v20": [
+   1718,
+   3976,
+   98,
+   0
+  ]
+ },
+ "task_counts": {
+  "PROVEN_AND_IMPLEMENTED": 77,
+  "PROVEN_COMPUTER_ASSISTED": 65,
+  "CONDITIONAL": 6,
+  "BLOCKED_WITH_EXACT_REASON": 18,
+  "NO_GO_SCOPED[U85-CX]": 2,
+  "OPEN": 2
+ },
+ "star_counts": {
+  "PROVEN_COMPUTER_ASSISTED": 38,
+  "PROVEN_AND_IMPLEMENTED": 1,
+  "BLOCKED_WITH_EXACT_REASON": 5,
+  "NO_GO_SCOPED[U85-CX]": 1
+ },
+ "manifest": {
+  "docs/audit/AUTHOR_DECISIONS_S85.json": "64dfcac9e8da8f86aecf42caba4882758e0f17b1af5a121fe0ece12f1687260f",
+  "docs/audit/ERRATA_S84_IN_S85.md": "1d892b140e4ee0771b9c7aa2079d1c00d114929d43428e2e101bd3e15cda560c",
+  "docs/audit/evidence/session85/OPS_ROWS_S85.json": "09cb8b27e4cc21c3fa47b68bc9ad06a934800e21c23f3bd75d638b5417e8b64a",
+  "docs/audit/TASK5511_PLUS_TYPED_GRAPH.json": "3784a1429a12398814b3ccc912ca7572d05123624ff9f7881c8f9b4fcbf8cf0a",
+  "docs/audit/evidence/session85/check_independent85.json": "527c67cce88b402a1d96a104d941cc05509dbe86e237a55833134a06fa10e6b1"
+ }
+}

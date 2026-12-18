@@ -1,0 +1,53 @@
+{
+  "session": 85,
+  "date": "2026-12-18",
+  "status": "ANSWERED_LOCKED",
+  "source": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md section 2 (author-approved, locked)",
+  "carried": "AD-1..AD-51 unchanged; AD-41 strict; AD-47 NOT YET; AD-51 NOT YET; S3 frozen (AD-38)",
+  "decisions": [
+    {
+      "id": "AD-52",
+      "question": "Stream T scope",
+      "decision_verbatim": "**YES.** Formalise only transition objects already present in predating texts: `χ_k`, `U_a`, `ω_a`, `M_ab`, `I_k`, the stated `G_k` matching and fold address `(n_k, ε_k)` (where source `n_k` denotes a direction, not a scalar rank). The source does not define a full `U_ab`; any covariant occupancy completion `Û_ab`, flow `F_k`, Jacobian `J_k`, rank-n projection rule or post-fold update is a declared reading, not a derivation. No action functional is invented.",
+      "locked": true,
+      "answer": "YES"
+    },
+    {
+      "id": "AD-53",
+      "question": "Dimension convention",
+      "decision_verbatim": "**YES.** `k_st` = spacetime dimension is primary; `d = k_st − 1` is spatial dimension. Preserve the predating inconsistencies in §1.1 and §3.1 and report the alternative spatial-k convention wherever outcomes differ.",
+      "locked": true,
+      "answer": "YES"
+    },
+    {
+      "id": "AD-54",
+      "question": "Hard core",
+      "decision_verbatim": "**YES.** HC unchanged. It remains the formal P7 premise whatever Stream T finds. Any `n_geom ≠ 1` or reading-dependent outcome is reported as a tension for the author's decision and is never acted on in S85.",
+      "locked": true,
+      "answer": "YES"
+    },
+    {
+      "id": "AD-55",
+      "question": "Proof assistant",
+      "decision_verbatim": "**YES.** Lean 4 (mathlib if installable) is a certificate checker only. It checks certificates exported by registered Java operations; it is not a production or alternative mathematical engine. If unavailable, record `BLOCKED_WITH_EXACT_REASON` and emit checker-ready certificates.",
+      "locked": true,
+      "answer": "YES"
+    },
+    {
+      "id": "AD-56",
+      "question": "Inputs to new mathematics",
+      "decision_verbatim": "**YES.** Tannakian fibre functors, quiver dimension vectors/stability parameters, K-theory spaces/bundles/twists, compact or Hermitian forms, and bordism tangential structures are declared inputs unless independently shown native. Freeze every choice before evaluation. A frozen external input remains external and conditional.",
+      "locked": true,
+      "answer": "YES"
+    },
+    {
+      "id": "AD-57",
+      "question": "Adoption",
+      "decision_verbatim": "**NOT YET.** S₃ stays frozen. D_FOLD, H_UNIQUE and P_KN_DEG are not adopted. Produce the adoption packet only; no new premise adoption.",
+      "locked": true,
+      "answer": "NOT YET",
+      "adopted": false
+    }
+  ],
+  "note": "Investigation / governance decisions only. None adopts a physical, algebraic or selection premise. HC unchanged (AD-54). Next AD number: AD-58."
+}

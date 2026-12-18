@@ -1,0 +1,11 @@
+{
+ "register": "PR-GATE-20",
+ "task": "T5524",
+ "schema": "v19 plus node CCDR_DIMENSIONAL_TRANSITION (cells TT-1..TT-6 x readings), firewalled from HC (no edge from the node into HC or any HC-dependent node); nodes I85, U85-CX, ISO_CARRIER, R85, SST-85",
+ "one_status_per_cell": true,
+ "counting_fields": [
+  "evidence_change",
+  "scope_change",
+  "relabel"
+ ]
+}

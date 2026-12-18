@@ -1,0 +1,1366 @@
+{
+ "session": 85,
+ "vocabulary": "prompt section 0.3",
+ "records": [
+  {
+   "task": 5511,
+   "title": "Branch and input snapshot",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PREFLIGHT_S85.json: public head 9e1fbcfb (parent 65cb2c51, tree 23f3034d), S84 tip 1bb59aba (tree 6d5c2a2b); JDK 17.0.21.1, Maven 3.9.11; 4372 operations; graph v19 1636/3756/97 EXT/0 violations; pointer T5511."
+  },
+  {
+   "task": 5512,
+   "title": "Session 84 bundle verification",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "session84.bundle refs resolved (session80 49e9db4e, session81 05d0594e, session82 57d5a306, session83 b7a4d694, 1bb59aba, e57abb0e, 42c6a6e9, 76853866); every parent link present (PREFLIGHT_S85.json bundle_refs)."
+  },
+  {
+   "task": 5513,
+   "title": "Merge, restoration and hygiene",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S85-PREREG f30257f2 is a two-parent merge (1bb59aba, 9e1fbcfb); ninth-squash diff: 88 paths, 85 mode-only; .gitattributes, modes and .gitignore restored from the S84 tree; pax_global_header not tracked."
+  },
+  {
+   "task": 5514,
+   "title": "Session 84 source audit",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S84 report, handoff, SST-84 note, stream documents, errata, the T5511 brief, JSON exports, Session84 Java classes and tools hashed in PR-I85.json (sha256)."
+  },
+  {
+   "task": 5515,
+   "title": "Baseline reproduction and R7",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S84 results consumed by S85 reproduced (ops 4372, v19 1636/3756/97/0 = gate-v20-85 regression column); reproduce85.sh runs exactly the focused set quoted in the report; the no-hardcode file list is generated from ops85.tsv (registry) by verify_session85.py (R7)."
+  },
+  {
+   "task": 5516,
+   "title": "Erratum R1 (X_GAUGE)",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Erratum R1 (ERRATA_S84_IN_S85.md): one-chart g_xy = exp(w_y - w_x) is a coboundary; edge ambiguity dim 9; X_GAUGE relabelled BLOCKED pending Block E (final: NO_GO_SCOPED[U85-CX], T5614). S84 record immutable."
+  },
+  {
+   "task": 5517,
+   "title": "Erratum R2 (ISO_CARRIER)",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Erratum R2: D0_EQ_M, F_ALIGN, SPINZ4 restated DERIVED_OVER[I85|ISO_CARRIER] (ledger-85); class theorem on isotypic carriers S+ (x) F: commutant End = gl(F), d0 = m, m-bar = 0 (iso-carrier-85 rows 5588); ISO_CARRIER registered as a Lambda_gen atom."
+  },
+  {
+   "task": 5518,
+   "title": "Erratum R3 (P_KN_DEG)",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Erratum R3: DEG is the S_n-symmetric linearisation; P_KN_DEG reclassified R1 + CONDITIONAL_ON_PRINCIPLE[max-instability]; T5562 settles the equality case (it is equal planes, not A3)."
+  },
+  {
+   "task": 5519,
+   "title": "Erratum R4 (counting)",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Erratum R4: S84 verdict changes re-tabulated in three columns (evidence / scope / relabel); only X22 and X23b are evidence changes (ERRATA_S84_IN_S85.md, ledger-85 s84 columns)."
+  },
+  {
+   "task": 5520,
+   "title": "AD-52..AD-57 decision file",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "docs/audit/AUTHOR_DECISIONS_S85.json: AD-52..AD-56 YES, AD-57 NOT YET, stored verbatim; AD-41 strict, AD-47 NOT YET, AD-51 NOT YET carried."
+  },
+  {
+   "task": 5521,
+   "title": "Freeze PR-I85",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-I85.json frozen in S85-PREREG f30257f2 before any result: native U_a, omega_a, M_ab separate from declared U_hat completions; compact/Hermitian forms, fibre functors, quiver vectors/stability, K-theory spaces/bundles/twists, bordism structures tagged NATIVE/EXTERNAL (AD-56)."
+  },
+  {
+   "task": 5522,
+   "title": "Freeze PR-T85",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-T85.json frozen (conventions K-ST/K-SP, selectors S-FRAME/S-EIG-U/S-EIG-M/S-ISO/S-AV/S-BLOCK, L_c, entropy, updates U-NONE/U-RESTRICT/U-RECOMPUTE/U-ISO-RELAX), every non-predating completion labelled; 49 predating quotes with blob offsets; n_enc, n_geom, n_large, n_retrig, N_events, n_peaks as separate fields."
+  },
+  {
+   "task": 5523,
+   "title": "Freeze PR-CX85, PR-S85, PR-M85 and PR-E85",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-CX85, PR-S85, PR-M85, PR-E85, PR-F85 and PR-NUM-5 frozen in S85-PREREG before any result; every external object tagged EXTERNAL."
+  },
+  {
+   "task": 5524,
+   "title": "Typed graph v20 schema and PR-SST-85",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR-GATE-20 + PR-SST-85: v20 schema = v19 + CCDR_DIMENSIONAL_TRANSITION node (firewalled) + I85, U85-CX, ISO_CARRIER, R85, SST-85 nodes, one status per cell, three-column counting fields."
+  },
+  {
+   "task": 5525,
+   "title": "S85 preregistration commit",
+   "block": "A",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S85-PREREG f30257f2: prompt, AD file, all PR files, 170-task ledger (45 stars), DAG 305 edges acyclic; no implementation code; strict ancestor of S85-RESULTS (verify_session85 check A2)."
+  },
+  {
+   "task": 5526,
+   "title": "Predating extraction and convention theorem",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "49 predating quotes (PREDATING_QUOTES_S85.json, blob offsets). C1: the fold address (n_k, eps_k) is a single unit direction, n = 1 stated, no F_k (transition-state-85 mode 0 rows 5527: 7 native objects, 5 declared). C2: chi exponent G - A = 0 under K-ST and -1 under K-SP (rows 15526, k = 4..11); para 58 G_5 ~ L^3 vs A ~ L^4 (row 25526, mismatch 1); measure d^k x vs d^(k-1)x dt (rows 35526): conventions inconsistent."
+  },
+  {
+   "task": 5527,
+   "title": "Formal transition state space",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "transition-state-85: native objects chi_k, U_a, omega_a, M_ab, I_k, G_k matching, fold address registered; U_hat, F_k, J_k, rank-n projection, post-fold update only as declared readings; exact box states (mode 1 rows 5527/15527: M_aa = l_a^2/12, omega_a, U_a, V/A); simplices/products in selector-85."
+  },
+  {
+   "task": 5528,
+   "title": "TT-1 trigger",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "TT-1 (trigger-85): chi = 1 is the level set V/A = 1/(4 G rho), symmetric in the extents: 1708/1708 BOX members (d = 2..6) permutation-invariant, selector equivariant (row 15528); four boxes on the same level V/A = 1/3 have lowest multiplicity 3, 1, 2, 1 and different selector outputs (rows 5528). The scalar trigger determines neither E_coll nor n: TT-1 = TT_UNDERDETERMINED under every reading (stream-t-terminal-85 rows 5540, column TT-1)."
+  },
+  {
+   "task": 5529,
+   "title": "Selector covariance (C3)",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "C3 (selector-85 mode 0): S-FRAME argmin_a U_a is frame-dependent: rotated box (1,2,3) by (3/5,4/5) gives a frame argmin that is not an eigenvector (row 5529); simplices: frame argmin = eigen-selector only on axis-adapted simplices (rows 15529). S-EIG-U = S-EIG-M on all 1708 BOX members under U_hat = S M / tr M (row 25529); neither is called the source rule; 'adapted frame' classified as a frame convention, not a covariant selector."
+  },
+  {
+   "task": 5530,
+   "title": "Selector equivalence and OP19 (C4)",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "S-ISO box criterion (selector-85 mode 1 rows 5530, d = 2..6): argmin always in {l_min, l_max} (extremeOk = n), formula I^m = 2^m (S - x_a)^m P x_a on every member, d = 3 criterion (l2^2 > l1 l3 fold l1; < fold l3; = both; isotropic all tie) 84/84; full tie sets returned; ellipsoids d = 3: Gauss-Kummer intervals decide 81/84, 3 unresolved (row 25530); d >= 4 ellipsoid S-ISO an exact gap (rows 35530). OP19: S-FRAME = S-AV but S-ISO differs (e.g. (1,2,100): frame folds 1, S-ISO folds 100): READING_DEPENDENT."
+  },
+  {
+   "task": 5531,
+   "title": "Genericity and degeneracy under N-DEG",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "eigmult-85: tangent-rank certificates give codim m(m+1)/2 - 1 of the multiplicity-m lowest stratum in Sym_d for d = 2..6 (rows 15531), ambient generic m = 1. Model-relative: BOX image is diagonal (rank d), multiplicity-m stratum has codim m - 1 inside BOX (rows 25531/35531); symmetry-forced degeneracies (isotropic limit, products) recorded. No promotion of ambient genericity to n_geom."
+  },
+  {
+   "task": 5532,
+   "title": "Threshold multiplicity N-THR",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "N-THR (iso-box-85 mode 2 rows 5532): for thresholds l_c in {2, 5, 50} and d = 2..6 every value 0..d of n_large is realised on the frozen grid (realised = d + 1 in every row); n_large equals the lowest-eigenvalue multiplicity only on a subset (e.g. l_c = 5, d = 3: 40/84); the scale is external (not predating); no identification."
+  },
+  {
+   "task": 5533,
+   "title": "Re-trigger cascade N-RETRIG (C5)",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "N-RETRIG (retrigger-85): identity chi' = 1/(c (1 - x_a/S)) checked on 18004/18004 box-axis pairs (row 5533); first-step re-trigger per L_c and entropy reading (rows 15533/25533); LC-RS depends on the external length (rows 35533); U-ISO-RELAX ties all axes. A sequence of one-step triggers is not one rank-n event: event grouping is CONDITIONAL (no predating grouping rule)."
+  },
+  {
+   "task": 5534,
+   "title": "Encoding versus geometric and large-dimension multiplicity (C6)",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "n_enc = 1 for every d (iso-box-85 mode 4 rows 5534: boundary codim 1); n_large slab (1,100,100) = 1, tube (1,1,100) = 2, product = 2 (rows 15534, external threshold 5); n_geom only where a distribution is defined. The predating passages describe n_enc (codim-1 boundary encoding) and the one-step fold address; no equality between the three is used."
+  },
+  {
+   "task": 5535,
+   "title": "Block versus sequential selection",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "iso-box-85 mode 3 rows 5535: S-BLOCK rank-n quotients agree with sequential folds only on a subset (e.g. d = 4, n = 2: 178/210 agree); second fold in the same lowest eigenspace under U-RESTRICT occurs exactly on multiplicity >= 2 boxes; path dependence recorded; updates other than verbatim are CONDITIONAL."
+  },
+  {
+   "task": 5536,
+   "title": "TT-4 successor state",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "TT-4 (successor-85): fibrewise quotient T_xV/E_coll always defined; geometric quotient only with integrability + regular leaf space + bundle-like metric: constant field OK (row 5536); contact distribution non-integrable (row 15536, bracket outside span); radial field: leaf space Hausdorff but metric not bundle-like (row 25536); U-region: non-Hausdorff leaf space (row 35536). Successor geometry is reading-/model-dependent; no P7 map asserted."
+  },
+  {
+   "task": 5537,
+   "title": "TT-5 gluing",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "TT-5 (collapse-glue-85): constant-rank chains glue (Grassmannian-valued, Cech class trivial on the frozen chains), rank-changing chain 2 cannot be one Grassmannian bundle (rows 5537); asynchrony separated (row 15537); U85-CX patches: no map vertex -> region V_k in I85 (row 25537): TT_BLOCKED on U85-CX."
+  },
+  {
+   "task": 5538,
+   "title": "TT-6 fold-plane link",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "TT-6 (foldlink-85): case n_geom = 1 sequential: no plane persistence (row 5538 case 1, 153/210 boxes with an alternative second fold); n_geom = 2: equal dimension, map conditional on D_FOLD (case 2); n_geom > 2: O(m) transitive on Gr(2,m), dim 2(m-2) > 0, NO_GO_SCOPED[eigenspace data] (rows 15538); variable n_geom: exact blocker (case 4). AD-41 strict."
+  },
+  {
+   "task": 5539,
+   "title": "Event-count versus dimension-count and species-count discriminator (C7)",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "C7 bookkeeping: N_events, Sum n_geom,j (where defined), N - 4 and E[n_peaks] kept separate; identity Sum_j n_geom,j = k0 - 4 holds only under the three explicit assumptions; no individual event rank is identifiable under S-FRAME (rank 1 by prescription) and none under eigen-readings without an event-grouping rule. Test-design only; N stays non-native."
+  },
+  {
+   "task": 5540,
+   "title": "Stream T terminal",
+   "block": "B",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "stream-t-terminal-85: overall N_PRESCRIBED_ONLY (row 15540 code 3): the only verbatim reading (S-FRAME) gives single-direction k -> k - 1 by prescription; S-ISO / S-AV (verbatim-supported) are single-direction (n = 1); declared S-EIG-U / S-EIG-M give n in [1, 6] on BOX+PROD and S-BLOCK n in [1, 4] (reading-dependent). Per-reading TT matrix in rows 5540 (TT-1 UNDERDETERMINED; TT-2 DERIVED[S-FRAME] / READING_DEPENDENT; TT-3 PRESCRIBED_ONLY / READING_DEPENDENT; TT-4, TT-5 UNDERDETERMINED; TT-6 BLOCKED). HC tension: none (row 25540: 0 edits, 0 HC-dependent nodes); HC unchanged (AD-54)."
+  },
+  {
+   "task": 5541,
+   "title": "Orientation of rank-n blocks",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "successor-85 row 45536: rank-1 distribution on a 3-patch loop with transition signs (+1,+1,-1): det line non-trivial (w1 != 0); global orientation not assumed; eps_k orientation is per-step data only."
+  },
+  {
+   "task": 5542,
+   "title": "Weyl contribution to occupancy data",
+   "block": "B",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "Weyl term W_k contributes uniformly to rho (retrigger-85 rows 45533 family): argmin and re-trigger ratio unchanged; any W-dependent U_hat is declared, CONDITIONAL on the frozen completion."
+  },
+  {
+   "task": 5543,
+   "title": "Isotropic limit",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Isotropic limit: M = c I has multiplicity d (eigmult-85 rows 35531); every axis ties under S-FRAME (successor-85 rows 55536): no unique direction selected; not n_geom = d. Predating remark on harmless omission in an isotropic bulk recorded."
+  },
+  {
+   "task": 5544,
+   "title": "Perturbation stability",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Davis-Kahan: diag(1,4,9) with gap 3 keeps multiplicity 1 under eps = 1/10 off-diagonal perturbation; diag(1,1,9) splits (eigmult-85 row 45531). Eigenspace stability differs from multiplicity stability; no n_geom stability claimed."
+  },
+  {
+   "task": 5545,
+   "title": "Asynchrony on patch chains",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "collapse-glue-85 row 15537: asynchronous folds commute on overlaps only with equal fold addresses (3-patch chain, 2 overlaps, 0 commuting otherwise)."
+  },
+  {
+   "task": 5546,
+   "title": "Cascade compositions",
+   "block": "B",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "Compositions of k0 - 4 into event ranks enumerated only under eigen-readings (stream-t-terminal-85 nmin/nmax); k0 and cascade history non-native; one-step counts and threshold-loss counts tabulated separately; identifiability NONE without grouping rule."
+  },
+  {
+   "task": 5547,
+   "title": "Re-trigger with the Weyl term",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "retrigger-85: constant Weyl term scales chi by (rho + W)/rho; argmin unchanged and re-trigger ratio unchanged (rows 45533)."
+  },
+  {
+   "task": 5548,
+   "title": "OP7 simulator assumptions",
+   "block": "B",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "OP7 asynchronous simulator assumes one direction per event (n = 1), classified as the S-FRAME reading (PR-T85 reading table); CONDITIONAL on that reading."
+  },
+  {
+   "task": 5549,
+   "title": "Shape versus axis",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Round-ball shape selection (s3.6) is isotropic: every axis ties under S-FRAME for d = 2..6 (successor-85 rows 55536); shape minimiser and anisotropic E_coll selection are different questions; no contradiction, no selection."
+  },
+  {
+   "task": 5550,
+   "title": "Convention sensitivity table",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Convention table: chi exponents differ (K-ST 0, K-SP -1, transition-state-85 rows 15526); selector, multiplicity and re-trigger results are dimension-ratio statements and agree under both conventions (eigmult/selector rows are convention-free)."
+  },
+  {
+   "task": 5551,
+   "title": "Register Stream T operations",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "transition-state-85, trigger-85, selector-85, eigmult-85, iso-box-85, retrigger-85, successor-85, collapse-glue-85, foldlink-85, stream-t-terminal-85 registered (CCDRFinitePathSession85Operations, DAOModuleFlow typed flows); Session85CriticalDerivationTest#streamT."
+  },
+  {
+   "task": 5552,
+   "title": "Independent Python cross-check of Stream T",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "check_independent85.py D1 (trigger witnesses Sum 1/l = 3/2, box argmin in {l_min, l_max}) plus Java-side identity checks (18004/18004): 18/18 PASS (0.7 s)."
+  },
+  {
+   "task": 5553,
+   "title": "Typed-graph update for Stream T",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Typed graph v20: SHARED.ccdr_dimensional_transition85 (kind CCDR_DIMENSIONAL_TRANSITION) with P1/P7 edges recorded as annotations, no dependants, in no STRUCT85 closure (check D6; gate-v20-85 regression column 8 = 0)."
+  },
+  {
+   "task": 5554,
+   "title": "Falsification watch for Stream T",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Falsification watch: none of the eight patterns occurs (readings frozen in PR-T85 before results; n_enc/n_retrig/n_large/n_geom separate fields; ambient codim not promoted; U_hat declared; no n = 1 from asynchrony; non-integrable fields not quotients; no F_k, no update, no fold dictionary). Mutation checks M1-M6 in verify_session85."
+  },
+  {
+   "task": 5555,
+   "title": "Comparator isolation for Stream T",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Per-reading n_geom (or UNDEFINED), n_enc, n_large, n_retrig recorded in stream-t-terminal-85 rows 5540 before the foldlink-85 TT-6 comparison (separate operation, no A3 input)."
+  },
+  {
+   "task": 5556,
+   "title": "Statistics audit for Stream T",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "All Stream T results exact (Rational); the only non-exact step (ellipse perimeters) uses rational Gauss-Kummer enclosures with certified tail bounds; no random sampling in verdicts."
+  },
+  {
+   "task": 5557,
+   "title": "Literature labels for Stream T",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Labels only: von Neumann-Wigner (codim of degenerate eigenvalues), Davis-Kahan, isoperimetric inequalities, Kaluza-Klein reduction, holographic bound."
+  },
+  {
+   "task": 5558,
+   "title": "Author decision packet for Stream T",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Packet AD-58/AD-59: choose a selector reading (S-FRAME verbatim vs S-EIG-M declared) and an event-grouping rule if n_geom is to be defined; no HC tension to resolve."
+  },
+  {
+   "task": 5559,
+   "title": "T5511 brief reconciliation",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Brief T5511 answered: (1) chi_D^sat has no native finite-complex definition in I85 (no vertex -> region map, row 25537): BLOCKED; (2) deformation-complex morphism: H1 computed (selb-derived-85) but no stratum selector; (3) ordering/refinement: 720 orders 1 status, refinement 0 changes (derived-descent-85); (4) P_KN_DEG: equality locus is equal planes, not A3 (T5562); (5) simultaneous vs sequential: path-dependent (iso-box-85 mode 3), not evidence for n = 1."
+  },
+  {
+   "task": 5560,
+   "title": "Block B summary",
+   "block": "B",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B summary in CCDR_DIMENSIONAL_TRANSITION_S85.md (stars first)."
+  },
+  {
+   "task": 5561,
+   "title": "U85-CX construction and freeze",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "u85cx-85: 10 multi-vertex A1 complexes over Q(i) (A3-everywhere, mixed, two-chart, cycles, refinement pairs) with frozen bounds and census hash (rows 5561/15561), frozen in PR-CX85."
+  },
+  {
+   "task": 5562,
+   "title": "Moment-map triangle-equality theorem (R3): prove or refute",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "moment-map-85: with mu = Sum (P_Mi - (2/5) I) (U(5), standard and diagonal Hermitian forms frozen), triangle inequality exact and equality <=> all P_Mi equal (84/84 configurations, both forms, rows 15562); witness e1^e2, e1^e3: tr(P1 P2) = 1, ||mu||^2 = 14/5 < 24/5, rank{p, y1, y2} = 3 (row 35562): not A3. Equality locus = equal planes (A3 with one plane) is strictly smaller than the S83 rank-2 A3 locus; the loci differ. Spin(10) form never attains equality (row 25562). P_KN_DEG stays CONDITIONAL_ON_PRINCIPLE; not adopted."
+  },
+  {
+   "task": 5563,
+   "title": "Moment-map strata",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Moment-map strata (moment-map-85 rows 5562): mu^-1(0) and critical sets of ||mu||^2 on the frozen configurations with stabiliser dims; compared with HM/KN strata (S84); compact-form dependence: U(5) vs Spin(10) norms differ (row 25562)."
+  },
+  {
+   "task": 5564,
+   "title": "Scheme-theoretic incidence",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "scheme-incidence-85: ideals and primary decompositions; A3 <=> width-1 component on 84/84, W subset D on 29, A3 and q0 on 13 (row 15564); non-reduced structure recorded per countermodel (rows 5564)."
+  },
+  {
+   "task": 5565,
+   "title": "Derived intersections",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "derived-tor-85: Tor_i for A3 vs plane, two-line, l^L and k = 7 stars: separation 84/84, Tor3 in degree 5 non-zero on 29 (row 15565): higher Tor distinguishes A3 from the countermodels only through the classical rank data (no new selector)."
+  },
+  {
+   "task": 5566,
+   "title": "Derived descent on U85-CX and [SEL] update",
+   "block": "C",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "derived-descent-85: CX-LINE4 descends (row 5566), refinement LINE4-REF 7/7 A3; [SEL] over U85-CX: no native selector (BLOCKED at radius over U85-CX; ledger SEL members unchanged)."
+  },
+  {
+   "task": 5567,
+   "title": "Refinement invariance",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Refinement invariance on U85-CX refinement pairs: 0 status changes (derived-descent-85 rows 5567)."
+  },
+  {
+   "task": 5568,
+   "title": "Event-ordering invariance",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Event ordering: 720 orders, 1 final status, 14 histories (row 5568)."
+  },
+  {
+   "task": 5569,
+   "title": "Mixed complexes",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Mixed complexes: per complex #A3 vs #non-A3 vertices recorded (rows 5569)."
+  },
+  {
+   "task": 5570,
+   "title": "Raw G_min k = 7 class",
+   "block": "C",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Raw G_min k = 7: no finite certificate within PR-CX85 bounds (row 5570 = gap): the raw search space is not finitely bounded by I85."
+  },
+  {
+   "task": 5571,
+   "title": "Incidence poset over U85-CX",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Incidence poset TRI / CECH / CLIQUE over U85-CX recorded by u85cx-85 rows 5561 (per-complex columns)."
+  },
+  {
+   "task": 5572,
+   "title": "Register Block C operations",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "u85cx-85, moment-map-85, scheme-incidence-85, derived-tor-85, derived-descent-85 registered; Session85CriticalDerivationTest#blockCSelection."
+  },
+  {
+   "task": 5573,
+   "title": "Independent Python cross-check of Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "check_independent85 D2 (moment-map witness 14/5 vs 24/5, 200 random equal/distinct plane pairs): 18/18 PASS (0.7 s)."
+  },
+  {
+   "task": 5574,
+   "title": "Typed-graph update for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "v20 nodes for U85-CX, moment-map and descent (STRUCT85 kinds), zero violations."
+  },
+  {
+   "task": 5575,
+   "title": "Falsification watch for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Compact forms and the derived enhancement frozen in PR-S85 before evaluation; no enhancement chosen to separate A3."
+  },
+  {
+   "task": 5576,
+   "title": "Statistics audit and comparator isolation for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "All Block C results exact; comparators (A3 rank-2) applied only after the equality-locus computation."
+  },
+  {
+   "task": 5577,
+   "title": "Literature labels for Block C",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Labels only: Kirwan, Ness, Kempf, Serre Tor formula, Ciocan-Fontanine-Kapranov, Toen-Vezzosi, Lurie."
+  },
+  {
+   "task": 5578,
+   "title": "Decision packet for [SEL]",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "[SEL] packet: AD-58 asks whether a selector principle beyond I85 is admissible; default NO."
+  },
+  {
+   "task": 5579,
+   "title": "[SEL] terminal over U85-CX",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "[SEL] over U85-CX: no native selector; equality locus of the moment map is not A3; SEL members remain in R85 (ledger-85)."
+  },
+  {
+   "task": 5580,
+   "title": "Block C summary",
+   "block": "C",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C summary in SELECTION_U85CX_S85.md (stars first)."
+  },
+  {
+   "task": 5581,
+   "title": "Highest-weight theory and complete branching",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "weights-85: Weyl characters S+/S- 16, V 10, L2V 45, L3V 120, L4V 210 (rows 15581); S+(x)S+ 3 components, S+(x)S- 3, S+(x)V 2 with intertwiner multiplicities (rows 25581); 4 Levis of dim 13 (A2 x A1); S+ splits in 6 multiplicity-free sectors 6,3,3,2,1,1 (rows 45581): dimension, multiplicity space and copy kept distinct."
+  },
+  {
+   "task": 5582,
+   "title": "Tannakian category and fibre functor",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "tannaka-85: category generated by native modules and Clifford/transport morphisms is rigid, abelian, semisimple (row 5593); no canonical native fibre functor beyond the forgetful functor of the input modules; external functors frozen in PR-M85."
+  },
+  {
+   "task": 5583,
+   "title": "Reconstruction and the family object",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Reconstruction: stabiliser of the Clifford tensor has equation rank 565 -> dim 47 (47 exact solutions), with metric 566 -> 46 (rows 5582); FF-RES reconstructs the input category (row 15583, rule 21); no common F forced: dim F not determined."
+  },
+  {
+   "task": 5584,
+   "title": "Quiver of the six sectors",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "quiver-85: 6 vertices, 22 arrows, 0 loops, Tits form indefinite (q(1) = -16, q(dims) = -116) on every frozen vector (rows 15584); Clifford pairs 17 (rows 25584); no three copies encoded; no F_lambda forced."
+  },
+  {
+   "task": 5585,
+   "title": "Equivariant K-theory on native or declared candidate spaces",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "ktheory-85: OG+ (external candidate): |W| 1920/120 -> K rank 16, dim 10, c1 8, spin; Gr(2,5): 120/12 -> 10, dim 6, c1 5, not spin (rows 5585). Dirac indices chi(m) for m = +-4..+-10 are 1, 16, 126, 672, 2772, 9504, 28314 and 0 for |m| <= 3 (rows 5586), each labelled by its twist; untwisted zero from the spin/c1 hypothesis."
+  },
+  {
+   "task": 5586,
+   "title": "Chiral kernels",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Both chiral kernels per candidate: negative kernel 0 on every row (ktheory-85 rows 5586); virtual vs actual multiplicities equal here; no virtual index counted as a family number."
+  },
+  {
+   "task": 5587,
+   "title": "Reduction-filtration spectral sequence",
+   "block": "D",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "specseq-85 row 5587 = (3, 0, 1): Stream T derives no native reduction filtration with event ranks n_geom,j (overall N_PRESCRIBED_ONLY): missing native filtration and event-history object."
+  },
+  {
+   "task": 5588,
+   "title": "ISO_CARRIER status",
+   "block": "D",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "iso-carrier-85: over U85-CX carriers 11 isotypic and 1 non-isotypic native carrier (row 15588, code 2): ISO_CARRIER is INDEPENDENT[U85-CX] (ledger label NO_GO_SCOPED[U85-CX]); TARGET_SHAPED (features 110100); adoption NONE."
+  },
+  {
+   "task": 5589,
+   "title": "θ-module multiplicities via highest weight",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "theta-module multiplicities via highest weight (weights-85 rows 5589, k = 1..4) agree with the S84 frame counts; frame != multiplicity."
+  },
+  {
+   "task": 5590,
+   "title": "Commutants on U85-CX carriers and completeW",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Commutants on U85-CX carriers: End = |V|^2 for S+ (x) C^|V| (rows 5590); completeW needs ISO_CARRIER (v20 P7.L5.s6_completew85)."
+  },
+  {
+   "task": 5591,
+   "title": "Quiver relations versus the Clifford pairing",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Quiver arrows vs Clifford pairing: 17 Clifford pairs among the 22 arrows (quiver-85 rows 25584); Gamma(y_i, y_j) = 0 <=> A1 recovered on the pairs."
+  },
+  {
+   "task": 5592,
+   "title": "Complete representation table",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Complete representation table (neutral sectors, both chiralities) in MATTER_CATEGORIES_S85.md from weights-85."
+  },
+  {
+   "task": 5593,
+   "title": "Rigidity, abelianness and semisimplicity of the category",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "tannaka-85 row 5593: rigid, semisimple, abelian; simple objects in the S+ Levi decomposition counted."
+  },
+  {
+   "task": 5594,
+   "title": "Schur–Weyl on multi-vertex carriers",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Schur-Weyl: dim End_g(S+ (x) C^n) = n^2 for n = 1..8 (weights-85 rows 5594)."
+  },
+  {
+   "task": 5595,
+   "title": "PR-NUM-5 census extension",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "PR-NUM-5 census: 9 frozen entries (4, 6, 22, 16, 10, 0, 10, 46, 6); none equals 3, so no carrier test triggered (census-85 rows 5595/15595)."
+  },
+  {
+   "task": 5596,
+   "title": "S6.count terminal",
+   "block": "D",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "S6.count: no native family count (no entry 3, no filtration, dim F undetermined): BLOCKED."
+  },
+  {
+   "task": 5597,
+   "title": "S6.completeW terminal",
+   "block": "D",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "S6.completeW: derived over I85 only under ISO_CARRIER (DERIVED_OVER[I85|ISO_CARRIER]); ISO_CARRIER independent, not adopted."
+  },
+  {
+   "task": 5598,
+   "title": "S6.align terminal",
+   "block": "D",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "S6.align: DERIVED_OVER[I85|ISO_CARRIER] (isotypic carriers give aligned F_lambda); CONDITIONAL."
+  },
+  {
+   "task": 5599,
+   "title": "Register Block D operations",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "weights-85, tannaka-85, quiver-85, ktheory-85, chiral-kernel-85, specseq-85, iso-carrier-85, census-85 registered; Session85CriticalDerivationTest#blockDMatter."
+  },
+  {
+   "task": 5600,
+   "title": "Independent Python cross-check of Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "check_independent85 D3 (D5 Weyl dims, Weyl orders 1920/120/12, Borel-Weil dims), D4 (Clifford relations, Tannaka ranks 565/566 mod 1000003): 18/18 PASS (0.7 s)."
+  },
+  {
+   "task": 5601,
+   "title": "Typed-graph update for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "v20 ISO_CARRIER node (EXT, TARGET_SHAPED) and conditional S6 nodes; zero violations."
+  },
+  {
+   "task": 5602,
+   "title": "Falsification watch for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "No reconstruction of fed-in data counted (FF-RES flagged), no sites counted as families, no virtual index counted."
+  },
+  {
+   "task": 5603,
+   "title": "Statistics audit and comparator isolation for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "All Block D results exact (Tannaka rank: exact solutions over Q confirm the mod-p rank)."
+  },
+  {
+   "task": 5604,
+   "title": "Literature labels for Block D",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Labels only: Deligne-Milne, Saavedra Rivano, Gabriel, King, Atiyah-Segal, Atiyah-Bott, Bott, Lichnerowicz, Leray-Serre."
+  },
+  {
+   "task": 5605,
+   "title": "Block D summary and [FAM] packet",
+   "block": "D",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block D summary and [FAM] packet in MATTER_CATEGORIES_S85.md (stars first)."
+  },
+  {
+   "task": 5606,
+   "title": "Principal bundle on U85-CX",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "bundle-85: trivialisations from vertex parabolics (stabiliser dim 35 on every vertex), edge structure group = joint stabiliser (dim 28), transition functions with ambiguity; single-chart triangle cocycles trivial (rows 25606); no canonical bundle across charts (chart-dependent transport)."
+  },
+  {
+   "task": 5607,
+   "title": "Canonical connection and transformation law",
+   "block": "E",
+   "star": true,
+   "verdict": "NO_GO_SCOPED[U85-CX]",
+   "evidence": "connection-85 / holonomy-cx-85 rows 5607: chart-dependent transport D_e != 1 on LINE4 3/3 and CX-C6 15/15 edges: no canonical connection over U85-CX (scoped to U85-CX)."
+  },
+  {
+   "task": 5608,
+   "title": "Holonomy on multi-chart complexes",
+   "block": "E",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "holonomy-cx-85: on multi-chart complexes holonomies are non-identity, non-unipotent, non-commuting and fix [p] (rows 5608/15608); single-chart holonomy trivial. The S82 abelian obstruction disappears on multi-chart complexes (rule 20), but the result depends on the chart assignment (no canonical connection)."
+  },
+  {
+   "task": 5609,
+   "title": "Curvature, Bianchi identity and Chern–Weil classes",
+   "block": "E",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "chern-weil-85 row 5609: no derived connection (T5607), so no curvature, Bianchi or Chern-Weil classes."
+  },
+  {
+   "task": 5610,
+   "title": "Bordism / global anomaly filter",
+   "block": "E",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "bordism-85 row 5610: no native tangential structure (no Lorentz / spin^c data in I85; AD-49)."
+  },
+  {
+   "task": 5611,
+   "title": "SEL_B via derived deformation",
+   "block": "E",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "selb-derived-85: deformation of A1 labellings on LINE4: Def 31, trivial 17, H1 14 (row 5611); no N_e field in I85 and no selector output (row 15611): doublet-triplet verdict BLOCKED."
+  },
+  {
+   "task": 5612,
+   "title": "Refinement behaviour of the connection",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Refinement: non-identity holonomy counts on coarse vs fine complexes recorded (holonomy-cx-85 rows 5612)."
+  },
+  {
+   "task": 5613,
+   "title": "Gauge-transformation law under vertex-stabiliser changes",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Gauge law under vertex-stabiliser changes: 0 conjugation-invariance failures (bundle-85 rows 5613)."
+  },
+  {
+   "task": 5614,
+   "title": "X_GAUGE terminal",
+   "block": "E",
+   "star": false,
+   "verdict": "NO_GO_SCOPED[U85-CX]",
+   "evidence": "X_GAUGE terminal (gauge-terminal-85 row 5614 code 1): no canonical connection over U85-CX; not a single-chart verdict."
+  },
+  {
+   "task": 5615,
+   "title": "X_TENSOR / X_TENSOR_SECT algebraic-part recheck",
+   "block": "E",
+   "star": false,
+   "verdict": "CONDITIONAL",
+   "evidence": "X_TENSOR / X_TENSOR_SECT: algebraic part derived on isotypic carriers (row 5615), Lorentz factor BLOCKED (AD-49 scope)."
+  },
+  {
+   "task": 5616,
+   "title": "Clifford Yukawa with transport on U85-CX",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Clifford Yukawa with transport: 89 of 91 edges carry a transported label proportional to the target (row 5616)."
+  },
+  {
+   "task": 5617,
+   "title": "Anomaly filters on Block D candidates",
+   "block": "E",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Anomaly filters: 2 Block D candidates, 0 with anomaly data (row 5617): no native fermion content to filter."
+  },
+  {
+   "task": 5618,
+   "title": "Interaction audit and package-core recomputation",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Package core recomputed: {SEL_B, X_GAUGE, X_TENSOR}; minimal residual size 4, 2 minimal sets (sst85-certificate-85 row 25477)."
+  },
+  {
+   "task": 5619,
+   "title": "Register Block E operations",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "bundle-85, connection-85, holonomy-cx-85, chern-weil-85, bordism-85, selb-derived-85 registered; Session85CriticalDerivationTest#blockEGauge."
+  },
+  {
+   "task": 5620,
+   "title": "Independent Python cross-check of Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E cross-check: exact integer/rational transport in Java; Python D-checks cover the Clifford model used by the transport (D4): 18/18 PASS (0.7 s)."
+  },
+  {
+   "task": 5621,
+   "title": "Typed-graph update for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "v20 X_GAUGE relabelled NO_GO_SCOPED[U85-CX]; zero violations."
+  },
+  {
+   "task": 5622,
+   "title": "Falsification watch for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "No single-chart flatness reused for a verdict; no connection called a gauge field (rule 22 not met)."
+  },
+  {
+   "task": 5623,
+   "title": "Statistics audit and comparator isolation for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Exact arithmetic throughout Block E."
+  },
+  {
+   "task": 5624,
+   "title": "Literature labels for Block E",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Labels only: Kobayashi-Nomizu, Chern-Weil, Wilson, Witten SU(2), Freed-Hopkins, Garcia-Etxebarria-Montero."
+  },
+  {
+   "task": 5625,
+   "title": "Block E summary",
+   "block": "E",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E summary in GAUGE_BUNDLES_S85.md (stars first)."
+  },
+  {
+   "task": 5626,
+   "title": "k = 4 ambiguous candidate and completeness",
+   "block": "F",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "theta-k4-85 (theta-char-85): the ambiguous candidate has max rank mod p 12 = d2 over 24 trials (open G00-orbit), exact span rank 12 but no exact sl2-triple over Q: rejected (row 5626 verdict 0); k = 4 complete with 63 characteristics (row 15626: 1/1 resolved)."
+  },
+  {
+   "task": 5627,
+   "title": "k = 5 normaliser and little Weyl group",
+   "block": "F",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "theta-z5-weyl-85: h = 30, w = c^6 with char poly Phi5^2, free on roots, 48 orbits, Cartan subspace dim 2, |Z_W(w)| = 600, 48 reflections, degrees 20 and 30 (20 x 30 = 600) (row 5627); Kac coordinates of rho/5 = mark-5 node (row 15627); g0/g1 = 48/50 (row 25627). Literature compared afterwards (Springer, Vinberg: W_theta = Z_W(w), G31 order 46080 not involved; here the rank-2 group of order 600 = G16)."
+  },
+  {
+   "task": 5628,
+   "title": "k = 5 orbit classification",
+   "block": "F",
+   "star": true,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "orbit-closure-85 row 5628: semisimple quotient c/W has degrees 20, 30; nilpotent and mixed classification not done within resource bounds: BLOCKED (exact reason: no native nilpotent-orbit enumeration for the Z/5 grading)."
+  },
+  {
+   "task": 5629,
+   "title": "Closure relations k ≤ 4",
+   "block": "F",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Closure relations k <= 4 not computed this session (no closure-order operation); BLOCKED."
+  },
+  {
+   "task": 5630,
+   "title": "Closure relations k = 5",
+   "block": "F",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Closure relations k = 5 depend on T5628 (BLOCKED)."
+  },
+  {
+   "task": 5631,
+   "title": "Stabilisers and component groups",
+   "block": "F",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "Stabilisers / component groups: only k = 4 open-orbit data (rank 12) available; OPEN."
+  },
+  {
+   "task": 5632,
+   "title": "Σ_SM on the closed universe",
+   "block": "F",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Sigma_SM on the closed universe: universe not closed (T5628 BLOCKED)."
+  },
+  {
+   "task": 5633,
+   "title": "Realisability by A1 neighbours on U85-CX",
+   "block": "F",
+   "star": false,
+   "verdict": "OPEN",
+   "evidence": "Realisability by A1 neighbours on U85-CX: not evaluated; OPEN."
+  },
+  {
+   "task": 5634,
+   "title": "X.CITED_GR_CLASS retirement",
+   "block": "F",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "X.CITED_GR_CLASS not retired: k = 4 complete natively, but k = 5 classification still blocked."
+  },
+  {
+   "task": 5635,
+   "title": "Register Block F operations",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "theta-char-85, theta-z5-weyl-85, orbit-closure-85 registered (+ theta-k4-85); Session85CriticalDerivationTest#blockFDStrat."
+  },
+  {
+   "task": 5636,
+   "title": "Independent Python cross-check of Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "check_independent85 D5: E8 roots 240, h = 30, Phi5^2, free, |Z_W(w)| = 600, 48 reflections, degrees 20/30, Kac rho/5: 18/18 PASS (0.7 s)."
+  },
+  {
+   "task": 5637,
+   "title": "Typed-graph update for Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "v20 P7.DSTRAT85 (status 0, proven part) and P7.DSTRAT85_FULL (BLOCKED)."
+  },
+  {
+   "task": 5638,
+   "title": "Falsification watch and comparator isolation for Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "No literature value used as input; comparisons after computation."
+  },
+  {
+   "task": 5639,
+   "title": "Literature labels for Block F",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Labels only: Vinberg, Vinberg-Elashvili, de Graaf, Shephard-Todd, Popov."
+  },
+  {
+   "task": 5640,
+   "title": "Block F summary",
+   "block": "F",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F summary in DSTRAT_CLOSURE_S85.md."
+  },
+  {
+   "task": 5641,
+   "title": "Residue ledger R85",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "R85 (ledger-85): 15 residues A1, CLIFFOLD, D_FOLD, EXT_SEDS3, H_UNIQUE, INT_FLUX_SELECT, INT_T2FLUX, ISO_CARRIER, N_DIST, SCALAR_U1_FLUX, SEL_B, X23a, X_GAUGE, X_TENSOR, X_TENSOR_SECT with verdicts and scopes; Lambda_all 30, gen 21, derived 3 (+3 conditional on ISO_CARRIER)."
+  },
+  {
+   "task": 5642,
+   "title": "Three-column counting against R84",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Three-column counting vs R84: evidence changes 0 relabelled as evidence; scope changes D0_EQ_M, F_ALIGN, SPINZ4 (-> |ISO_CARRIER), X_GAUGE (-> U85-CX); new atom ISO_CARRIER; relabel P_KN_DEG (R3)."
+  },
+  {
+   "task": 5643,
+   "title": "SST-85 statement",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "SST85_TRANSITION_AND_RESIDUE_THEOREM.md: Part I Stream T overall N_PRESCRIBED_ONLY; Part II R85 (15 atoms, core {SEL_B, X_GAUGE, X_TENSOR}, minimal residual 4), I85 hash, non-claims."
+  },
+  {
+   "task": 5644,
+   "title": "SST-85 certificates",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "sst85-certificate-85: entailment necessity on the v20 antichain 68/68/68 (row 5478), independence labels, gate per column (row 5480); re-checked by check D6 and verify_session85."
+  },
+  {
+   "task": 5645,
+   "title": "Derivation chain S1–S11",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Derivation chain S1-S11 with S6 split count / completeW / align (STRUCT85 matrix per column), each step citing its operation and test."
+  },
+  {
+   "task": 5646,
+   "title": "D-AX, D-AX-1F, D1 and D1-1F recomputation",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "D-AX, D-AX-1F, D1, D1-1F recomputed on v20 (struct-matrix-85): unchanged (no adoption)."
+  },
+  {
+   "task": 5647,
+   "title": "Gate v20 and STRUCT85 matrix",
+   "block": "G",
+   "star": true,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Gate v20: 1718 nodes, 3976 edges, 98 EXT, 0 violations, one status per cell over 8 columns; P7.STRUCT85.GATE BLOCKED under author column; transition node rows present (firewalled)."
+  },
+  {
+   "task": 5648,
+   "title": "Gate v19 regression",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "v19 regression: pre-85 nodes unchanged 0; regression vector [0,0,0,0,0,0,1,0,0] (the 1 = the declared new transition-node annotation)."
+  },
+  {
+   "task": 5649,
+   "title": "Full D-STRAT gate status",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "D-STRAT: DSTRAT85 proven part status 0; DSTRAT85_FULL BLOCKED (k = 5 orbits)."
+  },
+  {
+   "task": 5650,
+   "title": "HC firewall audit (AD-54)",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "HC firewall: transition node has no dependants and appears in no STRUCT closure (check D6, regression column 8 = 0); no HC edit."
+  },
+  {
+   "task": 5651,
+   "title": "Structural SM terminal matrix",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "Structural SM terminal: BLOCKED under author column; CONDITIONAL under all-extensions; not derived."
+  },
+  {
+   "task": 5652,
+   "title": "P1 CDT correspondence through transitions",
+   "block": "G",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "P1 CDT correspondence through transitions: no proved map between CDT reduction structure and Stream T objects."
+  },
+  {
+   "task": 5653,
+   "title": "P8 CST correspondence",
+   "block": "G",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "P8 CST correspondence: no S85 map."
+  },
+  {
+   "task": 5654,
+   "title": "P9 CFS correspondence",
+   "block": "G",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "P9 CFS correspondence: no S85 map."
+  },
+  {
+   "task": 5655,
+   "title": "Proof-assistant preflight",
+   "block": "G",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Lean 4 not installed in the sandbox (`lean`/`lake` absent, no network install path for mathlib): checker-ready sources emitted in formal/session85/ (BLOCKED note included)."
+  },
+  {
+   "task": 5656,
+   "title": "Formal certificate format and export",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "formal-export-85 registered; formal/session85/*.lean generated from its rows (not from a parallel engine)."
+  },
+  {
+   "task": 5657,
+   "title": "Formal certificates: incidence",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Incidence certificate: Pluecker relation on 59049 decomposable u over {-1,0,1}^5 pairs, 0 failures (formal-export-85 row 5657); Lean source emitted, unchecked."
+  },
+  {
+   "task": 5658,
+   "title": "Formal certificates: algebra",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Algebra certificate: det Cartan D5 = 4, E8 = 1 (row 5658); Lean source emitted, unchecked."
+  },
+  {
+   "task": 5659,
+   "title": "Formal certificates: Stream T",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Stream T certificate: trigger witnesses, codim table m = 1..6, d = 3 box criterion argmin masks for l <= 4 (rows 5659); Lean source emitted, unchecked."
+  },
+  {
+   "task": 5660,
+   "title": "Formalisation status table",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Formalisation table: 0 PROVEN_FORMALLY_CHECKED, 3 checked computational certificates (Java + Python), 3 Lean sources not checked (rule 23)."
+  },
+  {
+   "task": 5661,
+   "title": "Cross-branch common-core audit",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Common core across branches: {SEL_B, X_GAUGE, X_TENSOR} in every sufficient package."
+  },
+  {
+   "task": 5662,
+   "title": "Physical-gate firewall",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Physical gates 0/54 (no real tests run)."
+  },
+  {
+   "task": 5663,
+   "title": "Adoption packet (AD-57)",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Adoption packet: AD-57 NOT YET; nothing adopted; ISO_CARRIER proposed as candidate only."
+  },
+  {
+   "task": 5664,
+   "title": "Exports and independent re-propagation",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "export-session85 + OPS_ROWS_S85.json + TASK5511_PLUS_TYPED_GRAPH.json; independent re-propagation by check D6 and verify_session85."
+  },
+  {
+   "task": 5665,
+   "title": "Non-claims, next tasks from T5681 and final structural report",
+   "block": "G",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Non-claims and next tasks from T5681 in the report section 34 and the handoff."
+  },
+  {
+   "task": 5666,
+   "title": "Clean compile",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Clean offline compile: clean offline compile (mvn -o -q clean compile): exit 0, 18 s, JDK 17.0.21.1, Maven 3.9.11, 0 warning lines."
+  },
+  {
+   "task": 5667,
+   "title": "Focused Maven tests",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Focused Maven (Session 70-85 critical + coverage manifest, one invocation): focused Maven (Session70-85 critical derivation tests + ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest, one invocation): exit 0, Tests run: 119, Failures: 0, Errors: 0, Skipped: 0 (Session85CriticalDerivationTest 8/8), 11:12 min."
+  },
+  {
+   "task": 5668,
+   "title": "Independent finite checks",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "check_independent85.py: 18/18 PASS (0.7 s)."
+  },
+  {
+   "task": 5669,
+   "title": "Session 85 verifier",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "verify_session85.py --bundle: 28/28 PASS."
+  },
+  {
+   "task": 5670,
+   "title": "Mutation tests",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Mutations: 20/20 mutations rejected."
+  },
+  {
+   "task": 5671,
+   "title": "Type and graph validation",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Graph validation: 0 violations (v20)."
+  },
+  {
+   "task": 5672,
+   "title": "No-hardcode and source audit",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "No-hardcode audit over the registry-generated file list (verify_session85 check H)."
+  },
+  {
+   "task": 5673,
+   "title": "Full Maven suite",
+   "block": "H",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Full Maven suite NOT_RUN_RESOURCE_LIMIT: bash tool limit 600 s per call, full suite exceeds it (S84 precedent)."
+  },
+  {
+   "task": 5674,
+   "title": "CI status",
+   "block": "H",
+   "star": false,
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "CI_NOT_RUN: Co-Scientist cannot launch CI in this session."
+  },
+  {
+   "task": 5675,
+   "title": "Telemetry",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Telemetry: 4372 -> 4415 operations (+43, ops85.tsv); graph 1636/3756/97 -> 1718/3976/98; test totals in VERIFICATION_SUMMARY."
+  },
+  {
+   "task": 5676,
+   "title": "Reproduction script",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "tools/session85/reproduce85.sh (compile, focused tests, exports, Python check, writer, verifier)."
+  },
+  {
+   "task": 5677,
+   "title": "Evidence manifest and hashes",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Evidence manifest with sha256 in TASK5511_PLUS_VERIFICATION_SUMMARY.json."
+  },
+  {
+   "task": 5678,
+   "title": "Bundle and history delivery",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "session85.bundle (refs session80..session85 + S85 tags) verified with git bundle verify; patch fallback."
+  },
+  {
+   "task": 5679,
+   "title": "Handoff",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "SESSION85_HANDOFF.md first line states the verified bundle; AD-57 NOT YET; S3 frozen; HC unchanged; next T5681."
+  },
+  {
+   "task": 5680,
+   "title": "Independent final audit",
+   "block": "H",
+   "star": false,
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Final audit: 170 tasks T5511-T5680 once each, no star PARTIAL, statuses match evidence rows, no SM-derived claim, no HC change; signed with HEAD/tree in the verification summary."
+  }
+ ]
+}

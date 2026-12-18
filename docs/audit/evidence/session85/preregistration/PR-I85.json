@@ -1,0 +1,167 @@
+{
+ "register": "PR-I85",
+ "task": "T5521",
+ "base": "I84 (PR-I84, Session 84) by hash",
+ "pr_i84_sha256": "83e9f859489824af6800cebf5e795b9124ff7710edfe6bea8ae1870272f0e2e4",
+ "items": {
+  "11": {
+   "name": "Stream T formal models",
+   "tag": "NATIVE_OBJECTS_ONLY_FOR_chi_k_U_a_omega_a_M_ab_I_k_Gk_fold_address",
+   "native": [
+    "chi_k (s1.1 para 19, s3.1 para 52)",
+    "U_a (s3.7.2 para 122)",
+    "omega_a = a-a component of normalised M_ab (para 123)",
+    "M_ab = <(dx_a)(dx_b)>_content (para 123)",
+    "I_k (s3.6 para 68), I_{k-1}(fold a) (para 126)",
+    "G_k matching: G_5 ~ G_4/k_RS (s3.3 para 61)",
+    "fold address (n_k^fold, eps_k) (s3.7.1 para 116)"
+   ],
+   "declared_readings_not_native": [
+    "U_hat_ab (covariant occupancy completion)",
+    "F_k (flow)",
+    "J_k (Jacobian)",
+    "rank-n projection rule",
+    "post-fold update (U-RESTRICT, U-RECOMPUTE, U-ISO-RELAX)",
+    "L_c in {l_fold, 2 l_fold, pi l_fold}"
+   ],
+   "models": "rational boxes d = 2..6, ellipsoids (exact second moments a_i^2/(d+2)), products (disc x interval), finite simplicial regions; densities rho and W_k as exact data (rho = 1, W_k = 0 for k_st <= 4 per para 23; W_k a declared rational constant otherwise)"
+  },
+  "12": {
+   "name": "U85-CX",
+   "frozen_in": "PR-CX85"
+  },
+  "13": {
+   "name": "moment maps",
+   "frozen_in": "PR-S85 (compact forms declared, EXTERNAL)"
+  },
+  "14": {
+   "name": "derived incidence",
+   "frozen_in": "PR-S85 (Buchsbaum-Eisenbud Pfaffian resolution of the Grassmannian cone, Koszul/Tor on star spans)"
+  },
+  "15": {
+   "name": "highest-weight data",
+   "frozen_in": "PR-M85 (D5 from the native root data roots(1); E6/E7/E8 roots(2..4))"
+  },
+  "16": {
+   "name": "tensor categories",
+   "frozen_in": "PR-M85"
+  },
+  "17": {
+   "name": "quivers",
+   "frozen_in": "PR-M85"
+  },
+  "18": {
+   "name": "K-theory",
+   "frozen_in": "PR-M85"
+  },
+  "19": {
+   "name": "filtrations",
+   "rule": "exist only if Stream T derives a native reduction filtration with event ranks (T5587 waits for T5540)"
+  },
+  "20": {
+   "name": "principal bundles",
+   "frozen_in": "PR-E85"
+  },
+  "21": {
+   "name": "bordism",
+   "frozen_in": "PR-E85"
+  },
+  "22": {
+   "name": "proof-assistant certificates",
+   "rule": "checker only (AD-55); Lean 4 availability tested in T5655; if absent BLOCKED_WITH_EXACT_REASON with checker-ready sources in formal/session85/"
+  }
+ },
+ "frozen_external_inputs": {
+  "compact_forms": [
+   {
+    "id": "H-STD",
+    "group": "U(5) on C^5",
+    "form": "standard Hermitian <x,y> = sum conj(x_i) y_i in the frozen e_1..e_5 basis",
+    "tag": "EXTERNAL"
+   },
+   {
+    "id": "H-DIAG12345",
+    "group": "U(5) on C^5",
+    "form": "<x,y> = sum i * conj(x_i) y_i (i = 1..5)",
+    "tag": "EXTERNAL",
+    "purpose": "compact-form dependence test"
+   },
+   {
+    "id": "H-SPIN",
+    "group": "Spin(10) on S+ (Lambda^even C^5 model)",
+    "form": "standard Hermitian form on the 16 even basis monomials",
+    "tag": "EXTERNAL"
+   }
+  ],
+  "fibre_functors": [
+   {
+    "id": "FF-FORGET",
+    "description": "forgetful functor of the concrete native modules (they are subspaces of C^16, C^10, C^32)",
+    "tag": "NATIVE_CANDIDATE (tested T5582)"
+   },
+   {
+    "id": "FF-RES-GPP",
+    "description": "restriction to the S84 native stabiliser g'' (13-dim) then forget",
+    "tag": "EXTERNAL"
+   }
+  ],
+  "quiver_dimension_vectors": [
+   {
+    "id": "DV-ONES",
+    "vector": "(1,...,1) on the six vertices",
+    "tag": "EXTERNAL"
+   },
+   {
+    "id": "DV-DIM",
+    "vector": "irrep dimensions of the vertices",
+    "tag": "EXTERNAL"
+   }
+  ],
+  "stability_parameters": [
+   {
+    "id": "THETA-ZERO",
+    "theta": "0",
+    "tag": "EXTERNAL"
+   }
+  ],
+  "ktheory_spaces": [
+   {
+    "id": "OGP",
+    "space": "OG+(5,10) = Spin(10)/P5 (pure spinors of S+)",
+    "tag": "NATIVE (vertex labels are pure spinors)"
+   },
+   {
+    "id": "GR25",
+    "space": "Gr(2,5) = SL5/P2",
+    "tag": "EXTERNAL"
+   },
+   {
+    "id": "FL-D5-B",
+    "space": "full flag Spin(10)/B",
+    "tag": "EXTERNAL"
+   }
+  ],
+  "ktheory_twists": [
+   {
+    "id": "OGP-O(m)",
+    "bundle": "O(m) on OG+ (m = -10..10), spin structure from K = O(-8)",
+    "tag": "EXTERNAL"
+   },
+   {
+    "id": "GR25-O(m)",
+    "bundle": "O(m) on Gr(2,5), K = O(-5)",
+    "tag": "EXTERNAL"
+   }
+  ],
+  "bordism_structures": [
+   {
+    "id": "SPIN",
+    "tag": "EXTERNAL"
+   },
+   {
+    "id": "SPIN-Z4",
+    "tag": "EXTERNAL (S82 premise)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "session": 85,
+ "r85": [
+  "A1",
+  "CLIFFOLD",
+  "D_FOLD",
+  "EXT_SEDS3",
+  "H_UNIQUE",
+  "INT_FLUX_SELECT",
+  "INT_T2FLUX",
+  "ISO_CARRIER",
+  "N_DIST",
+  "SCALAR_U1_FLUX",
+  "SEL_B",
+  "X23a",
+  "X_GAUGE",
+  "X_TENSOR",
+  "X_TENSOR_SECT"
+ ],
+ "core_every_package": [
+  "SEL_B",
+  "X_GAUGE",
+  "X_TENSOR"
+ ],
+ "minimal_residual_sets": [
+  [
+   "EXT_SEDS3",
+   "SEL_B",
+   "X_GAUGE",
+   "X_TENSOR"
+  ],
+  [
+   "SEL_B",
+   "X_GAUGE",
+   "X_TENSOR",
+   "X_TENSOR_SECT"
+  ]
+ ],
+ "residual_size_histogram": "{4=2, 5=4, 6=14, 7=24, 8=16, 9=6, 10=2}",
+ "derived_over_i85": [
+  "D0_EQ_M",
+  "F_ALIGN",
+  "SPINZ4",
+  "X10",
+  "X22",
+  "X23b"
+ ],
+ "verdicts": {
+  "A1": {
+   "verdict": "NO_GO_SCOPED[U83]",
+   "s84_verdict": "NO_GO_SCOPED[U83]",
+   "class": "GENERIC",
+   "in_r85": true,
+   "reason": "U83 countermodels: N_DIST holds and A1 fails, and T_nat models where both hold (independence83): not derivable over I84 at scope U83",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "CLIFFOLD": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "in_r85": true,
+   "reason": "its dictionary clause fold = A0 normal is the D_FOLD content (AD-47 NOT YET)",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "D0_EQ_M": {
+   "verdict": "DERIVED_OVER[I85|ISO_CARRIER]",
+   "s84_verdict": "DERIVED_OVER[I84]",
+   "class": "TARGET_SHAPED",
+   "in_r85": false,
+   "reason": "conditional on ISO_CARRIER: on the isotypic native carrier every multiplicity copy is one S+: d0 = m on 84/84 (clifford-carrier-84); the S83 Ufam countermodels use carriers that are not native",
+   "three_column": {
+    "evidence": "-",
+    "scope": "scope: DERIVED_OVER[I84] -> DERIVED_OVER[I85|ISO_CARRIER]",
+    "relabel": "-"
+   }
+  },
+  "D_FOLD": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "in_r85": true,
+   "reason": "AD-47 NOT YET: not in the predating texts (dictionary-search-83, functional-search-84); stronger than [SEL]",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "EXT_SEDS3": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "in_r85": true,
+   "reason": "AD-50 investigate-only exceptional / external route; flux and external degree data are not I84 objects",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "F_ALIGN": {
+   "verdict": "DERIVED_OVER[I85|ISO_CARRIER]",
+   "s84_verdict": "DERIVED_OVER[I84]",
+   "class": "TARGET_SHAPED",
+   "in_r85": false,
+   "reason": "conditional on ISO_CARRIER (iso-carrier-85: INDEPENDENT[U85-CX]); native algebraic carrier C^0(K; S+) = S+ (x) C^V (clifford-carrier-84) and End_so10(S+) = C (commutant-84): Schur-Weyl gives one multiplicity space for every component (align flag 1)",
+   "three_column": {
+    "evidence": "-",
+    "scope": "scope: DERIVED_OVER[I84] -> DERIVED_OVER[I85|ISO_CARRIER]",
+    "relabel": "-"
+   }
+  },
+  "H_UNIQUE": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "in_r85": true,
+   "reason": "AD-47 NOT YET: not in the predating texts (dictionary-search-83, functional-search-84); stronger than [SEL]",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "INT_FLUX_SELECT": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "in_r85": true,
+   "reason": "AD-50 investigate-only exceptional / external route; flux and external degree data are not I84 objects",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "INT_T2FLUX": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "in_r85": true,
+   "reason": "AD-50 investigate-only exceptional / external route; flux and external degree data are not I84 objects",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "ISO_CARRIER": {
+   "verdict": "NO_GO_SCOPED[U85-CX]",
+   "s84_verdict": "NEW_OR_CLASS",
+   "class": "TARGET_SHAPED",
+   "in_r85": true,
+   "reason": "INDEPENDENT[U85-CX]: isotypic native carriers C^0(K; S+) on the ten complexes and the non-isotypic native carrier S+ + S- (iso-carrier-85)",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "new atom"
+   }
+  },
+  "N_DIST": {
+   "verdict": "NO_GO_SCOPED[U83]",
+   "s84_verdict": "NO_GO_SCOPED[U83]",
+   "class": "GENERIC",
+   "in_r85": true,
+   "reason": "U83 countermodels: A1 holds and N_DIST fails (repeated label): not derivable over I84 at scope U83",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "SCALAR_U1_FLUX": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "TARGET_SHAPED",
+   "in_r85": true,
+   "reason": "AD-50 investigate-only exceptional / external route; flux and external degree data are not I84 objects",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "SEL_B": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "in_r85": true,
+   "reason": "selb-derived-85: the derived deformation complex is computed on U85-CX (Def, trivial gl5 + translations, H1) but I85 defines no N_e field, so no SEL_B selector is output; Lorentz-scalar property BLOCKED (AD-49)",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "SPINZ4": {
+   "verdict": "DERIVED_OVER[I85|ISO_CARRIER]",
+   "s84_verdict": "DERIVED_OVER[I84]",
+   "class": "TARGET_SHAPED",
+   "in_r85": false,
+   "reason": "conditional on ISO_CARRIER: nu16 = 15 (m - mbar) + d0_total with D0_EQ_M derived and mbar = 0 (the native carrier is S+ only: omega = +1, clifford-carrier-84)",
+   "three_column": {
+    "evidence": "-",
+    "scope": "scope: DERIVED_OVER[I84] -> DERIVED_OVER[I85|ISO_CARRIER]",
+    "relabel": "-"
+   }
+  },
+  "X10": {
+   "verdict": "DERIVED_OVER[I85]",
+   "s84_verdict": "DERIVED_OVER[I84]",
+   "class": "CONVENTION",
+   "in_r85": false,
+   "reason": "convention: native symmetry transitive on the frame choices, endpoint outputs representative-independent (S78 T4336, T4509/T4521)",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "relabel: DERIVED_OVER[I84] -> DERIVED_OVER[I85]"
+   }
+  },
+  "X22": {
+   "verdict": "DERIVED_OVER[I85]",
+   "s84_verdict": "DERIVED_OVER[I84]",
+   "class": "GENERIC",
+   "in_r85": false,
+   "reason": "entailed by the A1 clause dim(L_p cap L_y) = 3: Pluecker theorem (plucker-84 5356) gives y = s p + Psi(u) with u decomposable (rank one) on 360/360 labels",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "relabel: DERIVED_OVER[I84] -> DERIVED_OVER[I85]"
+   }
+  },
+  "X23a": {
+   "verdict": "NO_GO_SCOPED[U83]",
+   "s84_verdict": "NO_GO_SCOPED[U83]",
+   "class": "AUTHOR_DEFINITION",
+   "in_r85": true,
+   "reason": "U83 countermodels: N_DIST holds and A1 fails, and T_nat models where both hold (independence83): not derivable over I84 at scope U83",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "X23b": {
+   "verdict": "DERIVED_OVER[I85]",
+   "s84_verdict": "DERIVED_OVER[I84]",
+   "class": "GENERIC",
+   "in_r85": false,
+   "reason": "entailed by the A1 clause: a non-pure D5 spinor has dim L_y = 1 (L_y = span Q(y); plucker-84 25356, 12/12), so dim(L_p cap L_y) = 3 forces purity (cone admissibility)",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "relabel: DERIVED_OVER[I84] -> DERIVED_OVER[I85]"
+   }
+  },
+  "X_GAUGE": {
+   "verdict": "NO_GO_SCOPED[U85-CX]",
+   "s84_verdict": "NO_GO_SCOPED[U84-GAU]",
+   "class": "GENERIC",
+   "in_r85": true,
+   "reason": "U85-CX (holonomy-cx-85, bundle-85): the two native chart transports differ by non-trivial stabiliser elements D_e on edges in both charts, so no chart-independent connection exists in I85; single-chart holonomy is trivial and mixed assignments are not native",
+   "three_column": {
+    "evidence": "-",
+    "scope": "scope: NO_GO_SCOPED[U84-GAU] -> NO_GO_SCOPED[U85-CX]",
+    "relabel": "-"
+   }
+  },
+  "X_TENSOR": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "in_r85": true,
+   "reason": "algebraic content derived (native carrier S+ (x) C^V); the remaining S_L Lorentz-spinor factor is outside the algebraic scope (AD-49: Lorentz BLOCKED)",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  },
+  "X_TENSOR_SECT": {
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "s84_verdict": "BLOCKED_WITH_EXACT_REASON",
+   "class": "GENERIC",
+   "in_r85": true,
+   "reason": "sector-wise split subsumed by the aligned native carrier; the S_L Lorentz factor is BLOCKED (AD-49)",
+   "three_column": {
+    "evidence": "-",
+    "scope": "-",
+    "relabel": "-"
+   }
+  }
+ }
+}
