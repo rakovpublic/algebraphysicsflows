@@ -1,0 +1,1425 @@
+{
+ "session": 88,
+ "terminal": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+ "telemetry": {
+  "session": 88,
+  "toolchain": "Temurin JDK 17.0.21.1, Apache Maven 3.9.11 (offline -o), Python 3.14.4; Lean not on PATH; CI not available",
+  "baseline_focused": {
+   "ok": true,
+   "summary": "S86 tree: mvn -o test -Dtest=Session86CriticalDerivationTest: Tests run: 8, Failures: 0, Errors: 0 (exit 0, 1184 s)"
+  },
+  "baseline_independent": {
+   "ok": true,
+   "summary": "check_independent86 12/12 PASS"
+  },
+  "baseline_verify": {
+   "ok": true,
+   "summary": "verify_session86 28/28 PASS, mutations 22/22"
+  },
+  "focused": {
+   "ok": true,
+   "summary": "mvn -o test -Dtest=Session88CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine=-Xmx5g: Tests run: 8, Failures: 0, Errors: 0, Skipped: 0 (exit 0, 177 s)"
+  },
+  "independent": {
+   "ok": true,
+   "summary": "check_independent88 24/24 PASS"
+  },
+  "regression": {
+   "ok": true,
+   "summary": "mvn -o test -Dtest=Session7*CriticalDerivationTest,Session8*CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine=-Xmx5g: Tests run: 134, Failures: 0, Errors: 0, Skipped: 0 (18 critical-derivation classes S70-S86, S88 + manifest; exit 0, 693 s)"
+  },
+  "verify": {
+   "ok": true,
+   "summary": "verify_session88 (tree mode, at S88-VERIFY): 29/29 PASS, mutations 22/22; bundle mode run after S88-FINAL (verify_session88_bundle.json beside the archive)"
+  },
+  "chain": {
+   "ok": true,
+   "summary": "tags S88-PREREG 53411270 -> S88-FLOW 85a6a846 -> S88-RESULTS c186f8ad -> S88-VERIFY 5eafe312 -> S88-FINAL (this commit); preregistration strict ancestor checked by verify_session88 V1/V3"
+  },
+  "zip": {
+   "ok": null,
+   "summary": "algebraphysicsflows_session88_source.zip is built after tagging by git archive S88-FINAL; tree/zip blob equality checked by verify_session88.py --bundle (result in verify_session88_bundle.json beside the archive, not inside this tree)"
+  },
+  "bundle": {
+   "ok": null,
+   "summary": "session88.bundle (refs session80..86 + session88, tags S84-S88) is built after tagging; checked by verify_session88.py --bundle (bundle verify + fresh clone at S88-FINAL); Session87 history not supplied"
+  },
+  "sha": {
+   "ok": null,
+   "summary": "SHA256SUMS written beside the deliverables after tagging (sha256sum -c recorded outside this tree)"
+  },
+  "handoff_first_line": "HISTORY: session88.bundle carries refs session80, session81, session82, session83, session84, session85, session86 and session88 (Session87 history was not supplied and is NOT included, so 'refs session80..88' cannot be claimed); bundle verification, fresh-clone and ZIP/tree equality are run after S88-FINAL by verify_session88.py --bundle and recorded in verify_session88_bundle.json and SHA256SUMS beside the archive. The author should fast-forward ccdr-derivation-audit to the session88 ref. Do not upload a squashed snapshot; if uploading a ZIP, use algebraphysicsflows_session88_source.zip (git archive of S88-FINAL)."
+ },
+ "independent": {
+  "pass": 24,
+  "total": 24
+ },
+ "verifier": {
+  "pass": 29,
+  "total": 29,
+  "mutations_detected": 22,
+  "mutations": 22
+ },
+ "tasks": [
+  {
+   "task": 6021,
+   "star": false,
+   "block": "A",
+   "title": "Branch and input snapshot",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "PREFLIGHT_S88.json (live HEAD, tree, op count)"
+  },
+  {
+   "task": 6022,
+   "star": false,
+   "block": "A",
+   "title": "Bundle and history verification",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "session86.bundle verified; Session87 bundle/history not supplied — exact reason recorded"
+  },
+  {
+   "task": 6023,
+   "star": false,
+   "block": "A",
+   "title": "History merge/restoration",
+   "verdict": "PARTIALLY_PROVEN",
+   "evidence": "merge dfdd1e40 (-s ours) of S86-FINAL 0475028a with live 29d5e559; Session87 absent"
+  },
+  {
+   "task": 6024,
+   "star": false,
+   "block": "A",
+   "title": "Packaging root-cause proof",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "ERRATA E8 / packaging: git archive + tree equality (Rule 40)"
+  },
+  {
+   "task": 6025,
+   "star": false,
+   "block": "A",
+   "title": "S86 baseline reproduction",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "S86 baseline re-run on S86 tree (focused, independent, verifier)"
+  },
+  {
+   "task": 6026,
+   "star": false,
+   "block": "A",
+   "title": "Errata E1–E3",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "ERRATA_S86_IN_S88.md E1-E8"
+  },
+  {
+   "task": 6027,
+   "star": false,
+   "block": "A",
+   "title": "Errata E4, E7 and E8",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "ERRATA_S86_IN_S88.md E1-E8"
+  },
+  {
+   "task": 6028,
+   "star": false,
+   "block": "A",
+   "title": "Author decision ledger",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "AUTHOR_DECISIONS_S88.json"
+  },
+  {
+   "task": 6029,
+   "star": true,
+   "block": "A",
+   "title": "Freeze PR-B88 and PR-SEM88",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR files frozen in S88-PREREG (hashes in TASK6021_PLUS_PREREGISTRATION_LEDGER.json)"
+  },
+  {
+   "task": 6030,
+   "star": true,
+   "block": "A",
+   "title": "Freeze PR-FLOW88",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR files frozen in S88-PREREG (hashes in TASK6021_PLUS_PREREGISTRATION_LEDGER.json)"
+  },
+  {
+   "task": 6031,
+   "star": true,
+   "block": "A",
+   "title": "Freeze PR-CMP88",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR files frozen in S88-PREREG (hashes in TASK6021_PLUS_PREREGISTRATION_LEDGER.json)"
+  },
+  {
+   "task": 6032,
+   "star": true,
+   "block": "A",
+   "title": "Freeze PR-GR88 and PR-FAM88",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR files frozen in S88-PREREG (hashes in TASK6021_PLUS_PREREGISTRATION_LEDGER.json)"
+  },
+  {
+   "task": 6033,
+   "star": true,
+   "block": "A",
+   "title": "Freeze PR-GATE-23 and terminal truth table",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "PR files frozen in S88-PREREG (hashes in TASK6021_PLUS_PREREGISTRATION_LEDGER.json)"
+  },
+  {
+   "task": 6034,
+   "star": false,
+   "block": "A",
+   "title": "Task ledger and dependency DAG",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "TASK_LEDGER_S88.json (170 tasks)"
+  },
+  {
+   "task": 6035,
+   "star": false,
+   "block": "A",
+   "title": "Session88 preregistration commit",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "tag S88-PREREG"
+  },
+  {
+   "task": 6036,
+   "star": true,
+   "block": "B",
+   "title": "Typed premise semantics",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "premise-sem-88, proof-kernel-88"
+  },
+  {
+   "task": 6037,
+   "star": true,
+   "block": "B",
+   "title": "Frozen proof kernel and L2 soundness interface",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "premise-sem-88, proof-kernel-88"
+  },
+  {
+   "task": 6038,
+   "star": true,
+   "block": "B",
+   "title": "Independence, countermodels and redundancy",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "countermodel-88 (20 atoms: countermodel / redundancy / exact reason)"
+  },
+  {
+   "task": 6039,
+   "star": true,
+   "block": "B",
+   "title": "Registered chain-step proofs",
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Cartan-Killing classification]",
+   "evidence": "proof-kernel-88; R9 is UNIVERSAL_MODULO"
+  },
+  {
+   "task": 6040,
+   "star": true,
+   "block": "B",
+   "title": "L2 evaluation on frozen S86 sets",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "l2-entail-88 exhaustive 2^19 / 2^20"
+  },
+  {
+   "task": 6041,
+   "star": true,
+   "block": "B",
+   "title": "L2 antichain search",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "l2-entail-88 exhaustive 2^19 / 2^20"
+  },
+  {
+   "task": 6042,
+   "star": true,
+   "block": "B",
+   "title": "L3 common-model construction",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "STRICT: SEL_B / X_TENSOR_SECT LORENTZ clause uninterpretable in M88 (no Lorentz structure); SPLIT_ALL models certified (AD-85 pending)"
+  },
+  {
+   "task": 6043,
+   "star": true,
+   "block": "B",
+   "title": "L3 provenance/interpreter audit",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "l3-provenance-88, l2-entail-88 (L1 column), l4-minimal-88"
+  },
+  {
+   "task": 6044,
+   "star": true,
+   "block": "B",
+   "title": "L1/L2/L3/L4 comparison",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "l3-provenance-88, l2-entail-88 (L1 column), l4-minimal-88"
+  },
+  {
+   "task": 6045,
+   "star": true,
+   "block": "B",
+   "title": "L4 minimality certificates",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "l3-provenance-88, l2-entail-88 (L1 column), l4-minimal-88"
+  },
+  {
+   "task": 6046,
+   "star": true,
+   "block": "B",
+   "title": "X23a/A1 terminal",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "x23a-a1-88: X23a definition; A1 redundant over X22 + X23b on 129/129 edges"
+  },
+  {
+   "task": 6047,
+   "star": false,
+   "block": "B",
+   "title": "X23a source provenance",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6048,
+   "star": false,
+   "block": "B",
+   "title": "A1 redundancy proof",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6049,
+   "star": false,
+   "block": "B",
+   "title": "Corrected PR-CL86 countermodel",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6050,
+   "star": false,
+   "block": "B",
+   "title": "L1 legacy/Variant-A comparison",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6051,
+   "star": false,
+   "block": "B",
+   "title": "Selection-role relations",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6052,
+   "star": false,
+   "block": "B",
+   "title": "Closure semantics split",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6053,
+   "star": true,
+   "block": "B",
+   "title": "Base-theory scope audit",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "B88 scope table (I86 retained, AD-80)"
+  },
+  {
+   "task": 6054,
+   "star": false,
+   "block": "B",
+   "title": "Semantic freeze audit",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6055,
+   "star": false,
+   "block": "B",
+   "title": "Independent Python L2/L3 checker",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "check_independent88 I1-I5"
+  },
+  {
+   "task": 6056,
+   "star": false,
+   "block": "B",
+   "title": "Register Block B operations",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6057,
+   "star": false,
+   "block": "B",
+   "title": "Typed-graph v23 L-layer nodes",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6058,
+   "star": false,
+   "block": "B",
+   "title": "Falsification watch for Block B",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "mutation tests + verify_session88"
+  },
+  {
+   "task": 6059,
+   "star": false,
+   "block": "B",
+   "title": "Narrative/evidence audit for Block B",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "mutation tests + verify_session88"
+  },
+  {
+   "task": 6060,
+   "star": false,
+   "block": "B",
+   "title": "Text-ready premise definitions",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6061,
+   "star": false,
+   "block": "B",
+   "title": "Literature/theorem dependencies",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6062,
+   "star": false,
+   "block": "B",
+   "title": "Statistics and completeness audit",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6063,
+   "star": false,
+   "block": "B",
+   "title": "Decision packet for P*",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6064,
+   "star": true,
+   "block": "B",
+   "title": "Block B terminal evaluation",
+   "verdict": "CONDITIONAL",
+   "evidence": "Block B terminal: SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*] (L3 STRICT fails on SEL_B)"
+  },
+  {
+   "task": 6065,
+   "star": true,
+   "block": "B",
+   "title": "Adversarial L2/L3 integration tests",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "mutation tests + verify_session88"
+  },
+  {
+   "task": 6066,
+   "star": false,
+   "block": "B",
+   "title": "Block B summary",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block B docs / operations"
+  },
+  {
+   "task": 6067,
+   "star": true,
+   "block": "C",
+   "title": "Parametrised bi-Cayley chain",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "BiCayleyStandardModelChain.ofModel / Session88Clifford.chainAt"
+  },
+  {
+   "task": 6068,
+   "star": true,
+   "block": "C",
+   "title": "Tripotent/pure-spinor theorem",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "tripotent-spinor-88: Peirce (1,10,5), delta/l2 = -4/5 on 81/81 vertices; Spin(10)-homogeneity"
+  },
+  {
+   "task": 6069,
+   "star": true,
+   "block": "C",
+   "title": "Colinear pair/A1-edge theorem",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "colinear-edge-88: 182 pairs, colinear iff A1 edge (after orthogonalisation)"
+  },
+  {
+   "task": 6070,
+   "star": true,
+   "block": "C",
+   "title": "General A1 transitivity theorem",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "edge-transitive-88: constructive Witt argument, 129/129 compact conjugating elements"
+  },
+  {
+   "task": 6071,
+   "star": false,
+   "block": "C",
+   "title": "Conjugating-element regression",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "edge-transitive-88 rows"
+  },
+  {
+   "task": 6072,
+   "star": true,
+   "block": "C",
+   "title": "EDGE-LEVI bracket theorem",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "edge-levi-88 (reference edge exact; transported by T6070)"
+  },
+  {
+   "task": 6073,
+   "star": false,
+   "block": "C",
+   "title": "Central direction and 28/13/15 audit",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "edge-levi-88: 28/26/17/15/11/13/13, g'' = l_c cap ker"
+  },
+  {
+   "task": 6074,
+   "star": true,
+   "block": "C",
+   "title": "Representative independence",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "rep-indep-88: 1 digest on 129 edges = W-native digest"
+  },
+  {
+   "task": 6075,
+   "star": true,
+   "block": "C",
+   "title": "P*-driven flow implementation",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "sm-flow-88 (P*-driven, 8 primary runs)"
+  },
+  {
+   "task": 6076,
+   "star": true,
+   "block": "C",
+   "title": "Complete ablation matrix",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "ablation-88 (576 cells), cross-P* hashes"
+  },
+  {
+   "task": 6077,
+   "star": true,
+   "block": "C",
+   "title": "Cross-P* output comparison",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "ablation-88 (576 cells), cross-P* hashes"
+  },
+  {
+   "task": 6078,
+   "star": true,
+   "block": "C",
+   "title": "Flow provenance and classification",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "output classes (Rule 34/35)"
+  },
+  {
+   "task": 6079,
+   "star": false,
+   "block": "C",
+   "title": "Negative controls",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6080,
+   "star": false,
+   "block": "C",
+   "title": "Native central/U(1) direction",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6081,
+   "star": false,
+   "block": "C",
+   "title": "Chirality from native edge data",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6082,
+   "star": false,
+   "block": "C",
+   "title": "Sector decomposition",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6083,
+   "star": false,
+   "block": "C",
+   "title": "Selection-role-to-edge maps",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6084,
+   "star": false,
+   "block": "C",
+   "title": "Family premise-to-F supply",
+   "verdict": "CONDITIONAL",
+   "evidence": "family premise supplies declared F (EXT_SEDS3 / X_TENSOR_SECT+MULT_F_3) — declared data, not native"
+  },
+  {
+   "task": 6085,
+   "star": false,
+   "block": "C",
+   "title": "Field premise-to-field supply",
+   "verdict": "CONDITIONAL",
+   "evidence": "SEL_B / X_GAUGE supply field slots (FIELD_CONTENT clauses)"
+  },
+  {
+   "task": 6086,
+   "star": false,
+   "block": "C",
+   "title": "Global coherence",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6087,
+   "star": false,
+   "block": "C",
+   "title": "Hashing protocol",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6088,
+   "star": false,
+   "block": "C",
+   "title": "Fixed-coordinate source audit",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6089,
+   "star": false,
+   "block": "C",
+   "title": "Register Block C operations",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6090,
+   "star": false,
+   "block": "C",
+   "title": "Independent Python Block C check",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "check_independent88 I8, I9"
+  },
+  {
+   "task": 6091,
+   "star": false,
+   "block": "C",
+   "title": "Typed-graph update",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6092,
+   "star": false,
+   "block": "C",
+   "title": "Falsification watch for Block C",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "mutation tests"
+  },
+  {
+   "task": 6093,
+   "star": false,
+   "block": "C",
+   "title": "Narrative/evidence and scope audit",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6094,
+   "star": false,
+   "block": "C",
+   "title": "Block C summary",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block C"
+  },
+  {
+   "task": 6095,
+   "star": true,
+   "block": "D",
+   "title": "Lie-type and real-form certificates",
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Cartan-Killing classification]",
+   "evidence": "lie-type-88: compact A2 (dim 8, rank 2), A1 (dim 3)"
+  },
+  {
+   "task": 6096,
+   "star": true,
+   "block": "D",
+   "title": "Primitive charge-lattice normalisation",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "sm-comparator-88"
+  },
+  {
+   "task": 6097,
+   "star": true,
+   "block": "D",
+   "title": "Exact irreducible-component comparison",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "sm-comparator-88"
+  },
+  {
+   "task": 6098,
+   "star": true,
+   "block": "D",
+   "title": "Exact chirality comparison",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "sm-comparator-88"
+  },
+  {
+   "task": 6099,
+   "star": true,
+   "block": "D",
+   "title": "Yukawa exact-set comparison",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Yukawa NOT_DERIVED: no flow-produced Higgs field object (AD-77)"
+  },
+  {
+   "task": 6100,
+   "star": true,
+   "block": "D",
+   "title": "Higgs and doublet/triplet comparison",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Higgs / doublet-triplet NOT_DERIVED (graded doublet is not a scalar field)"
+  },
+  {
+   "task": 6101,
+   "star": false,
+   "block": "D",
+   "title": "Anomaly-polynomial comparison",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "comparator v2"
+  },
+  {
+   "task": 6102,
+   "star": false,
+   "block": "D",
+   "title": "Family comparator",
+   "verdict": "CONDITIONAL",
+   "evidence": "families NOT_DERIVED ([FAM] UNDERDETERMINED)"
+  },
+  {
+   "task": 6103,
+   "star": false,
+   "block": "D",
+   "title": "S86 comparator regression",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "comparator v2"
+  },
+  {
+   "task": 6104,
+   "star": false,
+   "block": "D",
+   "title": "Comparator v2 on S86 and S88",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "comparator v2"
+  },
+  {
+   "task": 6105,
+   "star": false,
+   "block": "D",
+   "title": "Extra-coupling catalogue",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "comparator v2"
+  },
+  {
+   "task": 6106,
+   "star": false,
+   "block": "D",
+   "title": "Target table versioning",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "comparator v2"
+  },
+  {
+   "task": 6107,
+   "star": false,
+   "block": "D",
+   "title": "Register comparator operations",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "comparator v2"
+  },
+  {
+   "task": 6108,
+   "star": false,
+   "block": "D",
+   "title": "Independent comparator and isolation audit",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "check_independent88 I10, hash isolation"
+  },
+  {
+   "task": 6109,
+   "star": false,
+   "block": "D",
+   "title": "Block D summary",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "comparator v2"
+  },
+  {
+   "task": 6110,
+   "star": true,
+   "block": "E",
+   "title": "Graded pieces and edge action",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "gr-edge-88 / ext-class-88 (reference edge; transported to 129 edges by compact edge-transitivity)"
+  },
+  {
+   "task": 6111,
+   "star": true,
+   "block": "E",
+   "title": "Irreducibility and highest weights",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "gr-edge-88 / ext-class-88 (reference edge; transported to 129 edges by compact edge-transitivity)"
+  },
+  {
+   "task": 6112,
+   "star": true,
+   "block": "E",
+   "title": "Colour/weak identification",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "gr-edge-88 / ext-class-88 (reference edge; transported to 129 edges by compact edge-transitivity)"
+  },
+  {
+   "task": 6113,
+   "star": true,
+   "block": "E",
+   "title": "Freeze Ext category and compute class",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "gr-edge-88 / ext-class-88 (reference edge; transported to 129 edges by compact edge-transitivity)"
+  },
+  {
+   "task": 6114,
+   "star": true,
+   "block": "E",
+   "title": "Ext non-splitting and canonicity",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "gr-edge-88 / ext-class-88 (reference edge; transported to 129 edges by compact edge-transitivity)"
+  },
+  {
+   "task": 6115,
+   "star": true,
+   "block": "E",
+   "title": "Building compatibility",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "gr-transport-88 (U86-BLD: 129 edges, 94 triangles, 60 with a common N)"
+  },
+  {
+   "task": 6116,
+   "star": true,
+   "block": "E",
+   "title": "Graded fibre families",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "gr-transport-88 (U86-BLD: 129 edges, 94 triangles, 60 with a common N)"
+  },
+  {
+   "task": 6117,
+   "star": true,
+   "block": "E",
+   "title": "Equivariant maps and composition",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "no genuine connection (projection != connection, AD-61); holonomy / curvature not defined"
+  },
+  {
+   "task": 6118,
+   "star": true,
+   "block": "E",
+   "title": "Holonomy/curvature terminal",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "no genuine connection (projection != connection, AD-61); holonomy / curvature not defined"
+  },
+  {
+   "task": 6119,
+   "star": true,
+   "block": "E",
+   "title": "X_GAUGE and SEL_B terminals after grading",
+   "verdict": "NO_GO_SCOPED[U86-BLD native connections]",
+   "evidence": "gauge-terminal-88 (X_GAUGE) and selb-gr-88 (SEL_B CONDITIONAL[field content])"
+  },
+  {
+   "task": 6120,
+   "star": false,
+   "block": "E",
+   "title": "Induced filtration on S+",
+   "verdict": "OPEN",
+   "evidence": "S+ filtration under the edge stabiliser not computed in S88"
+  },
+  {
+   "task": 6121,
+   "star": false,
+   "block": "E",
+   "title": "Parabolic algebra filtration",
+   "verdict": "PARTIALLY_PROVEN",
+   "evidence": "edge Levi / radical dimensions computed; highest weights of the 15-dim nil module not computed"
+  },
+  {
+   "task": 6122,
+   "star": false,
+   "block": "E",
+   "title": "Unipotent-radical module",
+   "verdict": "PARTIALLY_PROVEN",
+   "evidence": "edge Levi / radical dimensions computed; highest weights of the 15-dim nil module not computed"
+  },
+  {
+   "task": 6123,
+   "star": false,
+   "block": "E",
+   "title": "Kostant H1",
+   "verdict": "OPEN",
+   "evidence": "Kostant H1 not computed; MODULO[Kostant] retained"
+  },
+  {
+   "task": 6124,
+   "star": false,
+   "block": "E",
+   "title": "Triangle comparison",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "gr-transport-88 (U86-BLD: 129 edges, 94 triangles, 60 with a common N)"
+  },
+  {
+   "task": 6125,
+   "star": false,
+   "block": "E",
+   "title": "Curvature-class audit",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E docs / operations"
+  },
+  {
+   "task": 6126,
+   "star": false,
+   "block": "E",
+   "title": "Graded doublet/triplet statement",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E docs / operations"
+  },
+  {
+   "task": 6127,
+   "star": false,
+   "block": "E",
+   "title": "Scalar-Higgs candidate audit",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "no native Lorentz-scalar field carrier in M88"
+  },
+  {
+   "task": 6128,
+   "star": false,
+   "block": "E",
+   "title": "Refinement behaviour",
+   "verdict": "OPEN",
+   "evidence": "refinement behaviour not tested in S88"
+  },
+  {
+   "task": 6129,
+   "star": false,
+   "block": "E",
+   "title": "Register Block E operations",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E docs / operations"
+  },
+  {
+   "task": 6130,
+   "star": false,
+   "block": "E",
+   "title": "Independent Python Block E check",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "check_independent88 I8"
+  },
+  {
+   "task": 6131,
+   "star": false,
+   "block": "E",
+   "title": "Typed-graph update",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E docs / operations"
+  },
+  {
+   "task": 6132,
+   "star": false,
+   "block": "E",
+   "title": "Falsification watch",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "mutation tests"
+  },
+  {
+   "task": 6133,
+   "star": false,
+   "block": "E",
+   "title": "Block E summary",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block E docs / operations"
+  },
+  {
+   "task": 6134,
+   "star": true,
+   "block": "F",
+   "title": "Freeze category C88",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "fam-category-88 / C88 / F definition (AD-81 guard)"
+  },
+  {
+   "task": 6135,
+   "star": false,
+   "block": "F",
+   "title": "Weight-lattice domain",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "fam-category-88 / C88 / F definition (AD-81 guard)"
+  },
+  {
+   "task": 6136,
+   "star": true,
+   "block": "F",
+   "title": "Native symbolic BWB machinery",
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]",
+   "evidence": "bwb-symbolic-88 / splus-mult-88"
+  },
+  {
+   "task": 6137,
+   "star": false,
+   "block": "F",
+   "title": "BWB theorem dependency",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "theorem dependency ledger"
+  },
+  {
+   "task": 6138,
+   "star": true,
+   "block": "F",
+   "title": "S+ multiplicity formula",
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]",
+   "evidence": "bwb-symbolic-88 / splus-mult-88"
+  },
+  {
+   "task": 6139,
+   "star": true,
+   "block": "F",
+   "title": "Dot-orbit completeness",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "splus-mult-88: complete 1920-element Weyl group, 16 P5-dominant orbit elements"
+  },
+  {
+   "task": 6140,
+   "star": true,
+   "block": "F",
+   "title": "Direct-sum anti-manufacture rule",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "fam-category-88 / C88 / F definition (AD-81 guard)"
+  },
+  {
+   "task": 6141,
+   "star": true,
+   "block": "F",
+   "title": "Indecomposable extension classification",
+   "verdict": "UNDERDETERMINED",
+   "evidence": "fam-terminal-88: UNDERDETERMINED[C_ext u C_label]; NO_GO_SCOPED[C_irr]; MODULO[BWB]"
+  },
+  {
+   "task": 6142,
+   "star": true,
+   "block": "F",
+   "title": "Reducible/extension cohomology",
+   "verdict": "UNDERDETERMINED",
+   "evidence": "fam-terminal-88: UNDERDETERMINED[C_ext u C_label]; NO_GO_SCOPED[C_irr]; MODULO[BWB]"
+  },
+  {
+   "task": 6143,
+   "star": true,
+   "block": "F",
+   "title": "Irreducible-bundle classification",
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]",
+   "evidence": "bwb-symbolic-88 / splus-mult-88"
+  },
+  {
+   "task": 6144,
+   "star": true,
+   "block": "F",
+   "title": "Full admissible-object classification",
+   "verdict": "UNDERDETERMINED",
+   "evidence": "fam-terminal-88: UNDERDETERMINED[C_ext u C_label]; NO_GO_SCOPED[C_irr]; MODULO[BWB]"
+  },
+  {
+   "task": 6145,
+   "star": true,
+   "block": "F",
+   "title": "Define common family multiplicity F",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "fam-category-88 / C88 / F definition (AD-81 guard)"
+  },
+  {
+   "task": 6146,
+   "star": true,
+   "block": "F",
+   "title": "Family dimension and Rule 38",
+   "verdict": "UNDERDETERMINED",
+   "evidence": "fam-terminal-88: UNDERDETERMINED[C_ext u C_label]; NO_GO_SCOPED[C_irr]; MODULO[BWB]"
+  },
+  {
+   "task": 6147,
+   "star": true,
+   "block": "F",
+   "title": "[FAM] terminal",
+   "verdict": "UNDERDETERMINED",
+   "evidence": "fam-terminal-88: UNDERDETERMINED[C_ext u C_label]; NO_GO_SCOPED[C_irr]; MODULO[BWB]"
+  },
+  {
+   "task": 6148,
+   "star": false,
+   "block": "F",
+   "title": "Edge-flag variety",
+   "verdict": "OPEN",
+   "evidence": "edge-flag variety not analysed in S88"
+  },
+  {
+   "task": 6149,
+   "star": false,
+   "block": "F",
+   "title": "Twisted-Dirac kernels",
+   "verdict": "PROVEN_COMPUTER_ASSISTED_MODULO[Borel-Weil-Bott]",
+   "evidence": "fam-terminal-88 twisted rows (singular)"
+  },
+  {
+   "task": 6150,
+   "star": false,
+   "block": "F",
+   "title": "Equivariant-index cross-check",
+   "verdict": "PARTIALLY_PROVEN",
+   "evidence": "single-degree BWB gives Euler characteristic = +- multiplicity; equivariant index not separately computed"
+  },
+  {
+   "task": 6151,
+   "star": false,
+   "block": "F",
+   "title": "S86 bounded census regression",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "fam-category-88: 147 S86 labels, 2 with S+ cohomology"
+  },
+  {
+   "task": 6152,
+   "star": false,
+   "block": "F",
+   "title": "Four-statement table",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F docs / operations"
+  },
+  {
+   "task": 6153,
+   "star": false,
+   "block": "F",
+   "title": "Chirality compatibility",
+   "verdict": "UNDERDETERMINED",
+   "evidence": "fam-terminal-88: UNDERDETERMINED[C_ext u C_label]; NO_GO_SCOPED[C_irr]; MODULO[BWB]"
+  },
+  {
+   "task": 6154,
+   "star": false,
+   "block": "F",
+   "title": "Premise semantics comparison",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F docs / operations"
+  },
+  {
+   "task": 6155,
+   "star": false,
+   "block": "F",
+   "title": "Register Block F operations",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F docs / operations"
+  },
+  {
+   "task": 6156,
+   "star": false,
+   "block": "F",
+   "title": "Independent Python symbolic check",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "check_independent88 I6, I7"
+  },
+  {
+   "task": 6157,
+   "star": false,
+   "block": "F",
+   "title": "Formal certificate attempt",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Lean / Mathlib not on PATH: sources exported to formal/session88, CI_NOT_RUN"
+  },
+  {
+   "task": 6158,
+   "star": false,
+   "block": "F",
+   "title": "Typed-graph update",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F docs / operations"
+  },
+  {
+   "task": 6159,
+   "star": false,
+   "block": "F",
+   "title": "Falsification watch",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "mutation tests"
+  },
+  {
+   "task": 6160,
+   "star": false,
+   "block": "F",
+   "title": "Narrative/evidence check",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F docs / operations"
+  },
+  {
+   "task": 6161,
+   "star": false,
+   "block": "F",
+   "title": "Statistics audit",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F docs / operations"
+  },
+  {
+   "task": 6162,
+   "star": false,
+   "block": "F",
+   "title": "Literature/theorem ledger",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F docs / operations"
+  },
+  {
+   "task": 6163,
+   "star": false,
+   "block": "F",
+   "title": "Family decision packet",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F docs / operations"
+  },
+  {
+   "task": 6164,
+   "star": false,
+   "block": "F",
+   "title": "Block F summary",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "Block F docs / operations"
+  },
+  {
+   "task": 6165,
+   "star": true,
+   "block": "G",
+   "title": "X_TENSOR^alg terminal",
+   "verdict": "PROVEN_COMPUTER_ASSISTED",
+   "evidence": "tensor-alg-88: X_TENSOR^alg DERIVED_OVER[I88] (carrier C^0(K; S+), 6 irreducible g'' sectors)"
+  },
+  {
+   "task": 6166,
+   "star": true,
+   "block": "G",
+   "title": "X_TENSOR^Lorentz terminal",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "tensor-lorentz-88: no spacetime / Lorentz structure in B88 / M88"
+  },
+  {
+   "task": 6167,
+   "star": true,
+   "block": "G",
+   "title": "Label reconciliation",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "one label per X_TENSOR variant; terminal-rule-88; gate-v23 / struct88-matrix"
+  },
+  {
+   "task": 6168,
+   "star": true,
+   "block": "G",
+   "title": "SST-88 statement",
+   "verdict": "CONDITIONAL",
+   "evidence": "SST-88 = SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+  },
+  {
+   "task": 6169,
+   "star": true,
+   "block": "G",
+   "title": "SST-88 certificate bundle",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "sst88-certificate-88"
+  },
+  {
+   "task": 6170,
+   "star": true,
+   "block": "G",
+   "title": "Terminal evaluator",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "one label per X_TENSOR variant; terminal-rule-88; gate-v23 / struct88-matrix"
+  },
+  {
+   "task": 6171,
+   "star": true,
+   "block": "G",
+   "title": "Gate v23 and STRUCT88 matrix",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "one label per X_TENSOR variant; terminal-rule-88; gate-v23 / struct88-matrix"
+  },
+  {
+   "task": 6172,
+   "star": false,
+   "block": "G",
+   "title": "R88 ledger",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "ledger-88, chain-of-88, export"
+  },
+  {
+   "task": 6173,
+   "star": false,
+   "block": "G",
+   "title": "S1–S11 derivation chain",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "ledger-88, chain-of-88, export"
+  },
+  {
+   "task": 6174,
+   "star": false,
+   "block": "G",
+   "title": "Gate v22 regression",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "gate-v23 header: S86 flow gate reproduced"
+  },
+  {
+   "task": 6175,
+   "star": false,
+   "block": "G",
+   "title": "D-STRAT dependency check (AD-75)",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "D-STRAT: no SST-88 statement depends on theta strata (0 compute tasks)"
+  },
+  {
+   "task": 6176,
+   "star": false,
+   "block": "G",
+   "title": "P1/P8/P9 correspondences",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "no exact proved P1/P8/P9 maps; none counted"
+  },
+  {
+   "task": 6177,
+   "star": false,
+   "block": "G",
+   "title": "Physical-gate firewall and adoption packet",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "0/54 N-gates unchanged; Stream T unchanged; adoption NOT YET"
+  },
+  {
+   "task": 6178,
+   "star": false,
+   "block": "G",
+   "title": "Lean/Mathlib and formalisation status",
+   "verdict": "BLOCKED_WITH_EXACT_REASON",
+   "evidence": "Lean not on PATH (CI_NOT_RUN)"
+  },
+  {
+   "task": 6179,
+   "star": false,
+   "block": "G",
+   "title": "Global narrative/evidence, export and propagation audit",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "ledger-88, chain-of-88, export"
+  },
+  {
+   "task": 6180,
+   "star": false,
+   "block": "G",
+   "title": "Final structural report and next tasks",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "ledger-88, chain-of-88, export"
+  },
+  {
+   "task": 6181,
+   "star": false,
+   "block": "H",
+   "title": "Focused Maven",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "focused Maven: mvn -o test -Dtest=Session88CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine=-Xmx5g: Tests run: 8, Failures: 0, Errors: 0, Skipped: 0 (exit 0, 177 s)"
+  },
+  {
+   "task": 6182,
+   "star": false,
+   "block": "H",
+   "title": "Regression Maven",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "regression Maven: mvn -o test -Dtest=Session7*CriticalDerivationTest,Session8*CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine=-Xmx5g: Tests run: 134, Failures: 0, Errors: 0, Skipped: 0 (18 critical-derivation classes S70-S86, S88 + manifest; exit 0, 693 s)"
+  },
+  {
+   "task": 6183,
+   "star": false,
+   "block": "H",
+   "title": "Independent Python",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "check_independent88 24/24"
+  },
+  {
+   "task": 6184,
+   "star": false,
+   "block": "H",
+   "title": "Verifier and mutation suite",
+   "verdict": "FINITE_CERTIFICATE_CHECKED",
+   "evidence": "verify_session88 --bundle: verify_session88 (tree mode, at S88-VERIFY): 29/29 PASS, mutations 22/22; bundle mode run after S88-FINAL (verify_session88_bundle.json beside the archive)"
+  },
+  {
+   "task": 6185,
+   "star": false,
+   "block": "H",
+   "title": "Packaging",
+   "verdict": "OPEN",
+   "evidence": "git archive ZIP, tree equality: algebraphysicsflows_session88_source.zip is built after tagging by git archive S88-FINAL; tree/zip blob equality checked by verify_session88.py --bundle (result in verify_session88_bundle.json beside the archive, not inside this tree)"
+  },
+  {
+   "task": 6186,
+   "star": false,
+   "block": "H",
+   "title": "Commit chain",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "S88-PREREG -> S88-FLOW -> S88-RESULTS -> S88-VERIFY -> S88-FINAL: tags S88-PREREG 53411270 -> S88-FLOW 85a6a846 -> S88-RESULTS c186f8ad -> S88-VERIFY 5eafe312 -> S88-FINAL (this commit); preregistration strict ancestor checked by verify_session88 V1/V3"
+  },
+  {
+   "task": 6187,
+   "star": false,
+   "block": "H",
+   "title": "Bundle",
+   "verdict": "PARTIALLY_PROVEN",
+   "evidence": "session88.bundle: refs session80..86 + session88 (Session87 unavailable): session88.bundle (refs session80..86 + session88, tags S84-S88) is built after tagging; checked by verify_session88.py --bundle (bundle verify + fresh clone at S88-FINAL); Session87 history not supplied"
+  },
+  {
+   "task": 6188,
+   "star": false,
+   "block": "H",
+   "title": "Handoff",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "SESSION88_HANDOFF.md (truthful replacement first line)"
+  },
+  {
+   "task": 6189,
+   "star": false,
+   "block": "H",
+   "title": "SHA256 and hygiene",
+   "verdict": "OPEN",
+   "evidence": "SHA256SUMS: SHA256SUMS written beside the deliverables after tagging (sha256sum -c recorded outside this tree)"
+  },
+  {
+   "task": 6190,
+   "star": false,
+   "block": "H",
+   "title": "Final response",
+   "verdict": "PROVEN_AND_IMPLEMENTED",
+   "evidence": "final response, next pointer T6191"
+  }
+ ]
+}

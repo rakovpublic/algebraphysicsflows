@@ -1,0 +1,383 @@
+{
+ "id": "PR-SEM88",
+ "session": 88,
+ "model_class": "M88 = U86-BLD complexes x (selected vertex / A1 edge) x native field spaces (Whitney selector, C^0(K; W), link fields with values in G'') x declared-data slots",
+ "atoms": [
+  {
+   "atom": "A1",
+   "type": "CONFIGURATION",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "every edge of K is an A1 edge: the X23a-extended selector is cone-valued (dim L_x cap L_y = 3 on distinct-label edges)"
+    }
+   ],
+   "interpreter": "a1",
+   "consumes_steps_L1": [
+    "S1",
+    "S2"
+   ],
+   "note": "T4166: A1 <=> X22 + X23b (polarisation identity); REDUNDANT_OVER[B88] expected"
+  },
+  {
+   "atom": "CLIFFOLD",
+   "type": "CONFIGURATION",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "A1 edges realised by non-isotropic two-reflection lifts"
+    },
+    {
+     "kind": "CASCADE",
+     "text": "fold plane Pi with N = L_x cap Pi^perp supplied by the fold data"
+    }
+   ],
+   "interpreter": "undefined",
+   "consumes_steps_L1": [
+    "S1",
+    "S2"
+   ],
+   "note": "AD-29 candidate"
+  },
+  {
+   "atom": "D_FOLD",
+   "type": "PRINCIPLE",
+   "clauses": [
+    {
+     "kind": "CASCADE",
+     "text": "canonical equivariant map from cascade fold addresses (n_k, eps_k) to non-isotropic vectors of A0"
+    }
+   ],
+   "interpreter": "undefined",
+   "consumes_steps_L1": [
+    "S1",
+    "S2"
+   ],
+   "note": "not in predating texts"
+  },
+  {
+   "atom": "EXT_SEDS3",
+   "type": "OBJECT_EXISTENCE",
+   "clauses": [
+    {
+     "kind": "EXTERNAL",
+     "text": "sedenion-induced Cl(10)-S3 construction (Gresnigt 2026)"
+    },
+    {
+     "kind": "TARGET",
+     "text": "supplies a common charged multiplicity space F with dim F = 3"
+    }
+   ],
+   "interpreter": "declared",
+   "consumes_steps_L1": [
+    "S6_count",
+    "S6_completeW",
+    "S6_align"
+   ],
+   "note": "external"
+  },
+  {
+   "atom": "H_UNIQUE",
+   "type": "PRINCIPLE",
+   "clauses": [
+    {
+     "kind": "CASCADE",
+     "text": "all A1 steps at one locality use the last two folds of the unique cascade history"
+    }
+   ],
+   "interpreter": "undefined",
+   "consumes_steps_L1": [
+    "S1",
+    "S2"
+   ],
+   "note": "cascade history"
+  },
+  {
+   "atom": "INT_FLUX_SELECT",
+   "type": "NUMERICAL",
+   "clauses": [
+    {
+     "kind": "TARGET",
+     "text": "choice of flux / degree giving index 3"
+    }
+   ],
+   "interpreter": "declared",
+   "consumes_steps_L1": [
+    "S6_count"
+   ],
+   "note": "index, not multiplicity (rule 38)"
+  },
+  {
+   "atom": "INT_T2FLUX",
+   "type": "OBJECT_EXISTENCE",
+   "clauses": [
+    {
+     "kind": "EXTERNAL",
+     "text": "flat T^2 with U(1) flux M as internal space"
+    }
+   ],
+   "interpreter": "declared",
+   "consumes_steps_L1": [
+    "S6_count"
+   ],
+   "note": "pilot"
+  },
+  {
+   "atom": "ISO_CARRIER",
+   "type": "CONFIGURATION",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "fermion carrier isotypic of type S+: C^0(K; S+)"
+    }
+   ],
+   "interpreter": "native",
+   "consumes_steps_L1": [
+    "S6"
+   ],
+   "note": "NO_GO_SCOPED[CM-ISO] in S85/S86"
+  },
+  {
+   "atom": "N_DIST",
+   "type": "CONFIGURATION",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "adjacent vertices carry projectively distinct labels"
+    }
+   ],
+   "interpreter": "ndist",
+   "consumes_steps_L1": [
+    "S1",
+    "S2"
+   ],
+   "note": "PR-NDIST-1"
+  },
+  {
+   "atom": "SCALAR_U1_FLUX",
+   "type": "FIELD",
+   "clauses": [
+    {
+     "kind": "EXTERNAL",
+     "text": "flux of the scalar u(1) acting uniformly on W"
+    }
+   ],
+   "interpreter": "declared",
+   "consumes_steps_L1": [
+    "S6_count"
+   ],
+   "note": "index route"
+  },
+  {
+   "atom": "SEL_B",
+   "type": "FIELD",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "W-valued selector field on the X23a domain with A1 background values"
+    },
+    {
+     "kind": "ALG",
+     "text": "normal fluctuation carrier N_e"
+    },
+    {
+     "kind": "FIELD_CONTENT",
+     "text": "the theory contains the selector as an independent field"
+    },
+    {
+     "kind": "LORENTZ",
+     "text": "bosonic Lorentz-scalar"
+    }
+   ],
+   "interpreter": "selb",
+   "consumes_steps_L1": [
+    "S1",
+    "S7",
+    "S8",
+    "S9",
+    "S11"
+   ],
+   "note": "PR-SELB-1; selb79: only the Lorentz-scalar clause is strict"
+  },
+  {
+   "atom": "X23a",
+   "type": "DEFINITION",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "AD-2: Whitney 0-cochain with affine extension, the domain on which the selector field is interpreted"
+    }
+   ],
+   "interpreter": "native",
+   "consumes_steps_L1": [
+    "S1",
+    "S2",
+    "S11"
+   ],
+   "note": "AUTHOR_DEFINITION (AD-2)"
+  },
+  {
+   "atom": "X_GAUGE",
+   "type": "FIELD",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "G''-valued link field on the edges of K, G'' = stabiliser of the selected background"
+    },
+    {
+     "kind": "FIELD_CONTENT",
+     "text": "the link field is an independent field with the standard lattice transformation law"
+    }
+   ],
+   "interpreter": "gauge",
+   "consumes_steps_L1": [
+    "S10"
+   ],
+   "note": "PR-S10A-1"
+  },
+  {
+   "atom": "X_TENSOR",
+   "type": "FIELD",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "X_TENSOR^alg: matter carrier with internal factor W, one copy (C^0(K; W))"
+    },
+    {
+     "kind": "FIELD_CONTENT",
+     "text": "the theory contains this matter field"
+    },
+    {
+     "kind": "LORENTZ",
+     "text": "X_TENSOR^Lorentz: fermionic, valued in S_L (x) W"
+    }
+   ],
+   "interpreter": "tensor",
+   "consumes_steps_L1": [
+    "S3",
+    "S7",
+    "S8"
+   ],
+   "note": "PR-XT-1; AD-66 split binding"
+  },
+  {
+   "atom": "X_TENSOR_SECT",
+   "type": "FIELD",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "sector-wise carrier (+)_lambda W_lambda (x) F_lambda"
+    },
+    {
+     "kind": "FIELD_CONTENT",
+     "text": "the theory contains this matter field"
+    },
+    {
+     "kind": "LORENTZ",
+     "text": "fermionic, S_L factor"
+    }
+   ],
+   "interpreter": "tsect",
+   "consumes_steps_L1": [
+    "S3",
+    "S6"
+   ],
+   "note": "AD-24"
+  },
+  {
+   "atom": "NPU",
+   "type": "CONFIGURATION",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "every vertex star has equal neighbour planes N_{x,y} = L_x cap L_y"
+    }
+   ],
+   "interpreter": "npu",
+   "consumes_steps_L1": [
+    "S1",
+    "S2"
+   ],
+   "note": "TARGET_SHAPED; AD-64/65 NOT YET"
+  },
+  {
+   "atom": "FSB",
+   "type": "PRINCIPLE",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "fold-to-star bridge (FSB-FREE / FSB-SFRAME) on the fold data of K"
+    },
+    {
+     "kind": "CASCADE",
+     "text": "fold data"
+    }
+   ],
+   "interpreter": "fsb",
+   "consumes_steps_L1": [
+    "S1",
+    "S2"
+   ],
+   "note": "CONDITIONAL_ON_PRINCIPLE (AD-60)"
+  },
+  {
+   "atom": "MULT_F_3",
+   "type": "NUMERICAL",
+   "clauses": [
+    {
+     "kind": "TARGET",
+     "text": "dim F_lambda = 3 for the charged multiplicity spaces supplied by X_TENSOR_SECT"
+    }
+   ],
+   "interpreter": "declared",
+   "consumes_steps_L1": [
+    "S6"
+   ],
+   "note": "target instantiation"
+  },
+  {
+   "atom": "P_KN_DEG",
+   "type": "PRINCIPLE",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "select the vertex star of maximal normalised Hilbert-Mumford degree"
+    }
+   ],
+   "interpreter": "pkn",
+   "consumes_steps_L1": [
+    "S1",
+    "S2"
+   ],
+   "note": "relabelling of A3 (DEG theorem)"
+  },
+  {
+   "atom": "MAX_INSTABILITY",
+   "type": "CONFIGURATION",
+   "clauses": [
+    {
+     "kind": "ALG",
+     "text": "every vertex star attains max DEG_G = 6/5"
+    }
+   ],
+   "interpreter": "maxinst",
+   "consumes_steps_L1": [
+    "S1",
+    "S2"
+   ],
+   "note": "<=> NPU by deg_theorem86"
+  }
+ ],
+ "clause_policies": {
+  "STRICT": "binding reading: an atom is interpretable in M88 iff every clause is ALG, FIELD_CONTENT (interpreted by adding the native field space), EXTERNAL/TARGET (interpreted only as DECLARED_DATA, counted); any LORENTZ or CASCADE clause makes the atom UNDEFINED in M88 (L1_ONLY for L3). X_TENSOR is split by AD-66 (binding): X_TENSOR^Lorentz is a separate atom outside the structural conclusion.",
+  "SPLIT_ALL": "AD-85 (proposed, DEFAULT_PENDING): the AD-66 alg/Lorentz split is applied to every field atom (SEL_B, X_TENSOR_SECT); LORENTZ clauses leave the structural pool and are reported under X_TENSOR^Lorentz / physical gates."
+ },
+ "interpretation_values": [
+  "TRUE_NATIVE",
+  "TRUE_NATIVE_TRIVIAL",
+  "TRUE_DECLARED_DATA",
+  "FALSE",
+  "UNDEFINED"
+ ],
+ "rule": "No atom enters L2/L3 before this object is frozen (rule 31). The Java constants of Session88Semantics.ATOMS must hash to the same canonical content (T6054)."
+}

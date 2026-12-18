@@ -1,0 +1,127 @@
+{
+ "session": 88,
+ "checks": [
+  {
+   "check": "I1 L2 antichain variant A (Horn closure from PR-GATE-23)",
+   "pass": true,
+   "detail": "4 sets, min card 5; relevant atoms 8"
+  },
+  {
+   "check": "I1 L2 antichain variant B (Horn closure from PR-GATE-23)",
+   "pass": true,
+   "detail": "4 sets, min card 6; relevant atoms 9"
+  },
+  {
+   "check": "I1 empty set does not entail (no DERIVED)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "I2 every L2 proof object re-checked against the frozen rules",
+   "pass": true,
+   "detail": "8 proofs, 0 bad"
+  },
+  {
+   "check": "I3 L3 STRICT / SPLIT_ALL interpretation agrees with PR-SEM88 clause kinds",
+   "pass": true,
+   "detail": "STRICT undefined atoms: ['SEL_B', 'X_TENSOR_SECT']"
+  },
+  {
+   "check": "I4 L1 (graph) antichain variant A recorded; L2-entailing L1 sets counted",
+   "pass": true,
+   "detail": "20 L1 sets, 4 L2-entail"
+  },
+  {
+   "check": "I4 L1 (graph) antichain variant B recorded; L2-entailing L1 sets counted",
+   "pass": true,
+   "detail": "20 L1 sets, 4 L2-entail"
+  },
+  {
+   "check": "I5 terminal variant A re-evaluated",
+   "pass": true,
+   "detail": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; SPLIT_ALL alternative SM_STRUCT_CONDITIONAL[P*; L1..L4]; failing atom SEL_B"
+  },
+  {
+   "check": "I5 terminal variant B re-evaluated",
+   "pass": true,
+   "detail": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; SPLIT_ALL alternative SM_STRUCT_CONDITIONAL[P*; L1..L4]; failing atom SEL_B"
+  },
+  {
+   "check": "I5 resource limitation never yields OBSTRUCTED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "I6 |W(D5)| = 1920 (even signed permutations)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "I6 Weyl dimension dim V(omega5) = 16, dim V(omega1) = 10",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "I6 S+ dot orbit: 16 P5-dominant weights, Betti numbers (1,1,1,2,2,2,2,2,1,1,1)",
+   "pass": true,
+   "detail": "betti [1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 1]"
+  },
+  {
+   "check": "I7 Java S+ orbit (Dynkin labels) equals the epsilon-coordinate orbit with degrees",
+   "pass": true,
+   "detail": "16 elements"
+  },
+  {
+   "check": "I7 BWB samples (singularity, degree, highest weight, dimension) agree",
+   "pass": true,
+   "detail": "3 samples"
+  },
+  {
+   "check": "I8 reference pair (vacuum, e0^e1 vacuum): dim L_x = dim L_y = 5, dim L_x cap L_y = 3 (A1 edge)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "I8 midpoint p_x + p_y pure (X23b, pure pencil)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "I8 complex stabiliser of the reference lines in so(10,C) has the Java edge-Levi dimension",
+   "pass": true,
+   "detail": "numpy 28, Java 28"
+  },
+  {
+   "check": "I9 flow reference-table hashes recomputed from the exported rows",
+   "pass": true,
+   "detail": "12/12"
+  },
+  {
+   "check": "I10 Java comparator target rows equal the PR-CMP88 target table",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "I10 representation verdicts recomputed (SM16 exact, SM15 partial)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "I10 anomalies recomputed from the derived content: all vanish, even number of doublets",
+   "pass": true,
+   "detail": "(0, 0, 0, 0, 0, 4)"
+  },
+  {
+   "check": "I10 Higgs / Yukawa / doublet-triplet NOT_DERIVED; families NOT_DERIVED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "I10 flow hashes unchanged by the comparator; S86 oracle regression 8/8",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "pass": 24,
+ "total": 24
+}

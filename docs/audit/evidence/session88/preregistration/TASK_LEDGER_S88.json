@@ -1,0 +1,1565 @@
+[
+ {
+  "task": 6021,
+  "star": false,
+  "title": "Branch and input snapshot",
+  "block": "A",
+  "deps": []
+ },
+ {
+  "task": 6022,
+  "star": false,
+  "title": "Bundle and history verification",
+  "block": "A",
+  "deps": [
+   6021
+  ]
+ },
+ {
+  "task": 6023,
+  "star": false,
+  "title": "History merge/restoration",
+  "block": "A",
+  "deps": [
+   6022
+  ]
+ },
+ {
+  "task": 6024,
+  "star": false,
+  "title": "Packaging root-cause proof",
+  "block": "A",
+  "deps": [
+   6023
+  ]
+ },
+ {
+  "task": 6025,
+  "star": false,
+  "title": "S86 baseline reproduction",
+  "block": "A",
+  "deps": [
+   6024
+  ]
+ },
+ {
+  "task": 6026,
+  "star": false,
+  "title": "Errata E1–E3",
+  "block": "A",
+  "deps": [
+   6025
+  ]
+ },
+ {
+  "task": 6027,
+  "star": false,
+  "title": "Errata E4, E7 and E8",
+  "block": "A",
+  "deps": [
+   6026
+  ]
+ },
+ {
+  "task": 6028,
+  "star": false,
+  "title": "Author decision ledger",
+  "block": "A",
+  "deps": [
+   6027
+  ]
+ },
+ {
+  "task": 6029,
+  "star": true,
+  "title": "Freeze PR-B88 and PR-SEM88",
+  "block": "A",
+  "deps": [
+   6028
+  ]
+ },
+ {
+  "task": 6030,
+  "star": true,
+  "title": "Freeze PR-FLOW88",
+  "block": "A",
+  "deps": [
+   6029
+  ]
+ },
+ {
+  "task": 6031,
+  "star": true,
+  "title": "Freeze PR-CMP88",
+  "block": "A",
+  "deps": [
+   6030
+  ]
+ },
+ {
+  "task": 6032,
+  "star": true,
+  "title": "Freeze PR-GR88 and PR-FAM88",
+  "block": "A",
+  "deps": [
+   6031
+  ]
+ },
+ {
+  "task": 6033,
+  "star": true,
+  "title": "Freeze PR-GATE-23 and terminal truth table",
+  "block": "A",
+  "deps": [
+   6032
+  ]
+ },
+ {
+  "task": 6034,
+  "star": false,
+  "title": "Task ledger and dependency DAG",
+  "block": "A",
+  "deps": [
+   6033
+  ]
+ },
+ {
+  "task": 6035,
+  "star": false,
+  "title": "Session88 preregistration commit",
+  "block": "A",
+  "deps": [
+   6034
+  ]
+ },
+ {
+  "task": 6036,
+  "star": true,
+  "title": "Typed premise semantics",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6037,
+  "star": true,
+  "title": "Frozen proof kernel and L2 soundness interface",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6038,
+  "star": true,
+  "title": "Independence, countermodels and redundancy",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6039,
+  "star": true,
+  "title": "Registered chain-step proofs",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6040,
+  "star": true,
+  "title": "L2 evaluation on frozen S86 sets",
+  "block": "B",
+  "deps": [
+   6035,
+   6036,
+   6037,
+   6039
+  ]
+ },
+ {
+  "task": 6041,
+  "star": true,
+  "title": "L2 antichain search",
+  "block": "B",
+  "deps": [
+   6035,
+   6040
+  ]
+ },
+ {
+  "task": 6042,
+  "star": true,
+  "title": "L3 common-model construction",
+  "block": "B",
+  "deps": [
+   6035,
+   6041
+  ]
+ },
+ {
+  "task": 6043,
+  "star": true,
+  "title": "L3 provenance/interpreter audit",
+  "block": "B",
+  "deps": [
+   6035,
+   6042
+  ]
+ },
+ {
+  "task": 6044,
+  "star": true,
+  "title": "L1/L2/L3/L4 comparison",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6045,
+  "star": true,
+  "title": "L4 minimality certificates",
+  "block": "B",
+  "deps": [
+   6035,
+   6041
+  ]
+ },
+ {
+  "task": 6046,
+  "star": true,
+  "title": "X23a/A1 terminal",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6047,
+  "star": false,
+  "title": "X23a source provenance",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6048,
+  "star": false,
+  "title": "A1 redundancy proof",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6049,
+  "star": false,
+  "title": "Corrected PR-CL86 countermodel",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6050,
+  "star": false,
+  "title": "L1 legacy/Variant-A comparison",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6051,
+  "star": false,
+  "title": "Selection-role relations",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6052,
+  "star": false,
+  "title": "Closure semantics split",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6053,
+  "star": true,
+  "title": "Base-theory scope audit",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6054,
+  "star": false,
+  "title": "Semantic freeze audit",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6055,
+  "star": false,
+  "title": "Independent Python L2/L3 checker",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6056,
+  "star": false,
+  "title": "Register Block B operations",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6057,
+  "star": false,
+  "title": "Typed-graph v23 L-layer nodes",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6058,
+  "star": false,
+  "title": "Falsification watch for Block B",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6059,
+  "star": false,
+  "title": "Narrative/evidence audit for Block B",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6060,
+  "star": false,
+  "title": "Text-ready premise definitions",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6061,
+  "star": false,
+  "title": "Literature/theorem dependencies",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6062,
+  "star": false,
+  "title": "Statistics and completeness audit",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6063,
+  "star": false,
+  "title": "Decision packet for P*",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6064,
+  "star": true,
+  "title": "Block B terminal evaluation",
+  "block": "B",
+  "deps": [
+   6035,
+   6043,
+   6045
+  ]
+ },
+ {
+  "task": 6065,
+  "star": true,
+  "title": "Adversarial L2/L3 integration tests",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6066,
+  "star": false,
+  "title": "Block B summary",
+  "block": "B",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6067,
+  "star": true,
+  "title": "Parametrised bi-Cayley chain",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6068,
+  "star": true,
+  "title": "Tripotent/pure-spinor theorem",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6069,
+  "star": true,
+  "title": "Colinear pair/A1-edge theorem",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6070,
+  "star": true,
+  "title": "General A1 transitivity theorem",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6071,
+  "star": false,
+  "title": "Conjugating-element regression",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6072,
+  "star": true,
+  "title": "EDGE-LEVI bracket theorem",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6073,
+  "star": false,
+  "title": "Central direction and 28/13/15 audit",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6074,
+  "star": true,
+  "title": "Representative independence",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6075,
+  "star": true,
+  "title": "P*-driven flow implementation",
+  "block": "C",
+  "deps": [
+   6035,
+   6042,
+   6072,
+   6074
+  ]
+ },
+ {
+  "task": 6076,
+  "star": true,
+  "title": "Complete ablation matrix",
+  "block": "C",
+  "deps": [
+   6035,
+   6075
+  ]
+ },
+ {
+  "task": 6077,
+  "star": true,
+  "title": "Cross-P* output comparison",
+  "block": "C",
+  "deps": [
+   6035,
+   6076
+  ]
+ },
+ {
+  "task": 6078,
+  "star": true,
+  "title": "Flow provenance and classification",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6079,
+  "star": false,
+  "title": "Negative controls",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6080,
+  "star": false,
+  "title": "Native central/U(1) direction",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6081,
+  "star": false,
+  "title": "Chirality from native edge data",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6082,
+  "star": false,
+  "title": "Sector decomposition",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6083,
+  "star": false,
+  "title": "Selection-role-to-edge maps",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6084,
+  "star": false,
+  "title": "Family premise-to-F supply",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6085,
+  "star": false,
+  "title": "Field premise-to-field supply",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6086,
+  "star": false,
+  "title": "Global coherence",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6087,
+  "star": false,
+  "title": "Hashing protocol",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6088,
+  "star": false,
+  "title": "Fixed-coordinate source audit",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6089,
+  "star": false,
+  "title": "Register Block C operations",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6090,
+  "star": false,
+  "title": "Independent Python Block C check",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6091,
+  "star": false,
+  "title": "Typed-graph update",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6092,
+  "star": false,
+  "title": "Falsification watch for Block C",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6093,
+  "star": false,
+  "title": "Narrative/evidence and scope audit",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6094,
+  "star": false,
+  "title": "Block C summary",
+  "block": "C",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6095,
+  "star": true,
+  "title": "Lie-type and real-form certificates",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6096,
+  "star": true,
+  "title": "Primitive charge-lattice normalisation",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6097,
+  "star": true,
+  "title": "Exact irreducible-component comparison",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6098,
+  "star": true,
+  "title": "Exact chirality comparison",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6099,
+  "star": true,
+  "title": "Yukawa exact-set comparison",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6100,
+  "star": true,
+  "title": "Higgs and doublet/triplet comparison",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6101,
+  "star": false,
+  "title": "Anomaly-polynomial comparison",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6102,
+  "star": false,
+  "title": "Family comparator",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6103,
+  "star": false,
+  "title": "S86 comparator regression",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6104,
+  "star": false,
+  "title": "Comparator v2 on S86 and S88",
+  "block": "D",
+  "deps": [
+   6035,
+   6087
+  ]
+ },
+ {
+  "task": 6105,
+  "star": false,
+  "title": "Extra-coupling catalogue",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6106,
+  "star": false,
+  "title": "Target table versioning",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6107,
+  "star": false,
+  "title": "Register comparator operations",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6108,
+  "star": false,
+  "title": "Independent comparator and isolation audit",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6109,
+  "star": false,
+  "title": "Block D summary",
+  "block": "D",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6110,
+  "star": true,
+  "title": "Graded pieces and edge action",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6111,
+  "star": true,
+  "title": "Irreducibility and highest weights",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6112,
+  "star": true,
+  "title": "Colour/weak identification",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6113,
+  "star": true,
+  "title": "Freeze Ext category and compute class",
+  "block": "E",
+  "deps": [
+   6032,
+   6035
+  ]
+ },
+ {
+  "task": 6114,
+  "star": true,
+  "title": "Ext non-splitting and canonicity",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6115,
+  "star": true,
+  "title": "Building compatibility",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6116,
+  "star": true,
+  "title": "Graded fibre families",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6117,
+  "star": true,
+  "title": "Equivariant maps and composition",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6118,
+  "star": true,
+  "title": "Holonomy/curvature terminal",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6119,
+  "star": true,
+  "title": "X_GAUGE and SEL_B terminals after grading",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6120,
+  "star": false,
+  "title": "Induced filtration on S+",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6121,
+  "star": false,
+  "title": "Parabolic algebra filtration",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6122,
+  "star": false,
+  "title": "Unipotent-radical module",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6123,
+  "star": false,
+  "title": "Kostant H1",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6124,
+  "star": false,
+  "title": "Triangle comparison",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6125,
+  "star": false,
+  "title": "Curvature-class audit",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6126,
+  "star": false,
+  "title": "Graded doublet/triplet statement",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6127,
+  "star": false,
+  "title": "Scalar-Higgs candidate audit",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6128,
+  "star": false,
+  "title": "Refinement behaviour",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6129,
+  "star": false,
+  "title": "Register Block E operations",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6130,
+  "star": false,
+  "title": "Independent Python Block E check",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6131,
+  "star": false,
+  "title": "Typed-graph update",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6132,
+  "star": false,
+  "title": "Falsification watch",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6133,
+  "star": false,
+  "title": "Block E summary",
+  "block": "E",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6134,
+  "star": true,
+  "title": "Freeze category C88",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6135,
+  "star": false,
+  "title": "Weight-lattice domain",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6136,
+  "star": true,
+  "title": "Native symbolic BWB machinery",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6137,
+  "star": false,
+  "title": "BWB theorem dependency",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6138,
+  "star": true,
+  "title": "S+ multiplicity formula",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6139,
+  "star": true,
+  "title": "Dot-orbit completeness",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6140,
+  "star": true,
+  "title": "Direct-sum anti-manufacture rule",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6141,
+  "star": true,
+  "title": "Indecomposable extension classification",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6142,
+  "star": true,
+  "title": "Reducible/extension cohomology",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6143,
+  "star": true,
+  "title": "Irreducible-bundle classification",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6144,
+  "star": true,
+  "title": "Full admissible-object classification",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6145,
+  "star": true,
+  "title": "Define common family multiplicity F",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6146,
+  "star": true,
+  "title": "Family dimension and Rule 38",
+  "block": "F",
+  "deps": [
+   6035,
+   6145
+  ]
+ },
+ {
+  "task": 6147,
+  "star": true,
+  "title": "[FAM] terminal",
+  "block": "F",
+  "deps": [
+   6035,
+   6146
+  ]
+ },
+ {
+  "task": 6148,
+  "star": false,
+  "title": "Edge-flag variety",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6149,
+  "star": false,
+  "title": "Twisted-Dirac kernels",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6150,
+  "star": false,
+  "title": "Equivariant-index cross-check",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6151,
+  "star": false,
+  "title": "S86 bounded census regression",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6152,
+  "star": false,
+  "title": "Four-statement table",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6153,
+  "star": false,
+  "title": "Chirality compatibility",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6154,
+  "star": false,
+  "title": "Premise semantics comparison",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6155,
+  "star": false,
+  "title": "Register Block F operations",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6156,
+  "star": false,
+  "title": "Independent Python symbolic check",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6157,
+  "star": false,
+  "title": "Formal certificate attempt",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6158,
+  "star": false,
+  "title": "Typed-graph update",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6159,
+  "star": false,
+  "title": "Falsification watch",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6160,
+  "star": false,
+  "title": "Narrative/evidence check",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6161,
+  "star": false,
+  "title": "Statistics audit",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6162,
+  "star": false,
+  "title": "Literature/theorem ledger",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6163,
+  "star": false,
+  "title": "Family decision packet",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6164,
+  "star": false,
+  "title": "Block F summary",
+  "block": "F",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6165,
+  "star": true,
+  "title": "X_TENSOR^alg terminal",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6166,
+  "star": true,
+  "title": "X_TENSOR^Lorentz terminal",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6167,
+  "star": true,
+  "title": "Label reconciliation",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6168,
+  "star": true,
+  "title": "SST-88 statement",
+  "block": "G",
+  "deps": [
+   6035,
+   6064,
+   6094,
+   6109,
+   6133,
+   6164,
+   6167
+  ]
+ },
+ {
+  "task": 6169,
+  "star": true,
+  "title": "SST-88 certificate bundle",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6170,
+  "star": true,
+  "title": "Terminal evaluator",
+  "block": "G",
+  "deps": [
+   6033,
+   6035,
+   6168
+  ]
+ },
+ {
+  "task": 6171,
+  "star": true,
+  "title": "Gate v23 and STRUCT88 matrix",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6172,
+  "star": false,
+  "title": "R88 ledger",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6173,
+  "star": false,
+  "title": "S1–S11 derivation chain",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6174,
+  "star": false,
+  "title": "Gate v22 regression",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6175,
+  "star": false,
+  "title": "D-STRAT dependency check (AD-75)",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6176,
+  "star": false,
+  "title": "P1/P8/P9 correspondences",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6177,
+  "star": false,
+  "title": "Physical-gate firewall and adoption packet",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6178,
+  "star": false,
+  "title": "Lean/Mathlib and formalisation status",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6179,
+  "star": false,
+  "title": "Global narrative/evidence, export and propagation audit",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6180,
+  "star": false,
+  "title": "Final structural report and next tasks",
+  "block": "G",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6181,
+  "star": false,
+  "title": "Focused Maven",
+  "block": "H",
+  "deps": [
+   6035
+  ]
+ },
+ {
+  "task": 6182,
+  "star": false,
+  "title": "Regression Maven",
+  "block": "H",
+  "deps": [
+   6035,
+   6181
+  ]
+ },
+ {
+  "task": 6183,
+  "star": false,
+  "title": "Independent Python",
+  "block": "H",
+  "deps": [
+   6035,
+   6182
+  ]
+ },
+ {
+  "task": 6184,
+  "star": false,
+  "title": "Verifier and mutation suite",
+  "block": "H",
+  "deps": [
+   6035,
+   6183
+  ]
+ },
+ {
+  "task": 6185,
+  "star": false,
+  "title": "Packaging",
+  "block": "H",
+  "deps": [
+   6035,
+   6184
+  ]
+ },
+ {
+  "task": 6186,
+  "star": false,
+  "title": "Commit chain",
+  "block": "H",
+  "deps": [
+   6035,
+   6185
+  ]
+ },
+ {
+  "task": 6187,
+  "star": false,
+  "title": "Bundle",
+  "block": "H",
+  "deps": [
+   6035,
+   6186
+  ]
+ },
+ {
+  "task": 6188,
+  "star": false,
+  "title": "Handoff",
+  "block": "H",
+  "deps": [
+   6035,
+   6187
+  ]
+ },
+ {
+  "task": 6189,
+  "star": false,
+  "title": "SHA256 and hygiene",
+  "block": "H",
+  "deps": [
+   6035,
+   6188
+  ]
+ },
+ {
+  "task": 6190,
+  "star": false,
+  "title": "Final response",
+  "block": "H",
+  "deps": [
+   6035,
+   6189
+  ]
+ }
+]

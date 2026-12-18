@@ -32,28 +32,61 @@ public final class BiCayleyStandardModelChain implements Serializable {
 
     private static volatile BiCayleyStandardModelChain instance;
     public static BiCayleyStandardModelChain get() { BiCayleyStandardModelChain c = instance; if (c == null) { c = new BiCayleyStandardModelChain(); instance = c; } return c; }
-
-    private BiCayleyStandardModelChain() {
-        e1 = ExceptionalJordanPairs.column(ExceptionalJordanPairs.halfIdempotent(1, 1), mathematics.numbers.Bioctonion.ZERO);
-        e2 = ExceptionalJordanPairs.column(mathematics.numbers.Bioctonion.ZERO, ExceptionalJordanPairs.halfIdempotent(1, 1));
-        gram = pair.traceGram();
-        RationalEchelon e = new RationalEchelon(2 * N * N);
+    /** Session 88 (T6067): real basis of k = inn_R(W), computed once (same order as the Session 69 constructor) and shared by every W-native chain. */
+    private static volatile List<RationalComplex[][]> K_W;
+    private static synchronized List<RationalComplex[][]> kW(JordanPairStructure pair) { if (K_W != null) return K_W; List<RationalComplex[][]> k = new ArrayList<>(); RationalEchelon e = new RationalEchelon(2 * N * N);
         for (int a = 0; a < N; a++) for (int b = 0; b < N; b++) {
             RationalComplex[][] dab = pair.hermD(Qi.unit(N, a), Qi.unit(N, b)), dba = pair.hermD(Qi.unit(N, b), Qi.unit(N, a));
             RationalComplex[][] x = Qi.sub(dab, dba), y = Qi.scale(Qi.add(dab, dba), Qi.I);
             if (e.add(Qi.flattenRealified(x))) k.add(x);
             if (e.add(Qi.flattenRealified(y))) k.add(y);
         }
-        peirce1 = JordanTripleAnalysis.peirce(pair, e1); peirce2 = JordanTripleAnalysis.peirce(pair, e2);
+        K_W = Collections.unmodifiableList(k); return K_W; }
+
+    private BiCayleyStandardModelChain() {
+        this(ExceptionalJordanPairs.column(ExceptionalJordanPairs.halfIdempotent(1, 1), mathematics.numbers.Bioctonion.ZERO),
+             ExceptionalJordanPairs.column(mathematics.numbers.Bioctonion.ZERO, ExceptionalJordanPairs.halfIdempotent(1, 1)), null, null, null, null);
+    }
+    /**
+     * Session 88 general constructor (T6067). W-native when kIn == null (k = inn_R(W), Peirce from the Jordan triple, trace gram); otherwise a module model
+     * (the Clifford model S+ of Session88Clifford) supplying its own real basis of k, Peirce data of e1 / e2 and hermitian gram. The defining conditions of g' and g''
+     * are exactly those of the Session 69 chain; get() is this constructor at the Session 69 fixed pair.
+     */
+    private BiCayleyStandardModelChain(RationalComplex[] e1, RationalComplex[] e2, List<RationalComplex[][]> kIn, JordanTripleAnalysis.Peirce p1, JordanTripleAnalysis.Peirce p2, RationalComplex[][] gramIn) {
+        need(e1 != null && e2 != null && e1.length == N && e2.length == N, "chain input: two vectors of length 16");
+        this.e1 = e1.clone(); this.e2 = e2.clone();
+        gram = gramIn == null ? pair.traceGram() : gramIn;
+        k.addAll(kIn == null ? kW(pair) : kIn);
+        peirce1 = p1 == null ? JordanTripleAnalysis.peirce(pair, this.e1) : p1; peirce2 = p2 == null ? JordanTripleAnalysis.peirce(pair, this.e2) : p2;
         // g'
         List<Rational[]> cond = new ArrayList<>();
         addComplexCondition(cond, k, a -> Qi.trace(a));
-        addVectorCondition(cond, k, a -> Qi.sub(Qi.apply(a, e1), project(Qi.apply(a, e1), e1)));
+        addVectorCondition(cond, k, a -> Qi.sub(Qi.apply(a, this.e1), project(Qi.apply(a, this.e1), this.e1)));
         gPrime = combine(k, RationalEchelon.nullspace(cond, k.size()));
         List<Rational[]> cond2 = new ArrayList<>();
         addComplexCondition(cond2, gPrime, a -> Qi.trace(Qi.mul(peirce1.pHalf, a)));
-        addVectorCondition(cond2, gPrime, a -> Qi.sub(Qi.apply(a, e2), project(Qi.apply(a, e2), e2)));
+        addVectorCondition(cond2, gPrime, a -> Qi.sub(Qi.apply(a, this.e2), project(Qi.apply(a, this.e2), this.e2)));
         gDoublePrime = combine(gPrime, RationalEchelon.nullspace(cond2, gPrime.size()));
+    }
+    private static void need(boolean b, String m) { if (!b) throw MathFailure.invalid(m); }
+    /**
+     * Session 88 (T6067): the chain at an arbitrary W-native pair. Requires e1, e2 minimal tripotents (Peirce dims (1, 10, 5)) with e2 in W_1/2(e1) (colinear);
+     * otherwise MathFailure. No fixed coordinates are used.
+     */
+    public static BiCayleyStandardModelChain of(RationalComplex[] e1, RationalComplex[] e2) {
+        JordanPairStructure pair = ExceptionalJordanPairs.biCayleyPair();
+        JordanTripleAnalysis.Peirce a = JordanTripleAnalysis.peirce(pair, e1), b = JordanTripleAnalysis.peirce(pair, e2);
+        need(a.dim1 == 1 && a.dimHalf == 10 && a.dim0 == 5, "e1 is not a minimal tripotent");
+        need(b.dim1 == 1 && b.dimHalf == 10 && b.dim0 == 5, "e2 is not a minimal tripotent");
+        need(Qi.equal(Qi.apply(a.pHalf, e2), e2), "e2 is not colinear with e1 (e2 not in W_1/2(e1))");
+        return new BiCayleyStandardModelChain(e1, e2, null, a, b, null);
+    }
+    /** Session 88 (T6067): the chain in a 16-dimensional module model (k basis, Peirce data, hermitian gram supplied and checked by the caller). */
+    public static BiCayleyStandardModelChain ofModel(List<RationalComplex[][]> kBasis, RationalComplex[] e1, RationalComplex[] e2, JordanTripleAnalysis.Peirce p1, JordanTripleAnalysis.Peirce p2, RationalComplex[][] gram) {
+        need(kBasis != null && !kBasis.isEmpty() && p1 != null && p2 != null && gram != null, "ofModel: complete model data");
+        need(p1.dim1 == 1 && p2.dim1 == 1, "ofModel: minimal (rank-one) inputs");
+        need(Qi.equal(Qi.apply(p1.pHalf, e2), e2), "ofModel: e2 not colinear with e1");
+        return new BiCayleyStandardModelChain(e1, e2, kBasis, p1, p2, gram);
     }
     interface ScalarMap { RationalComplex apply(RationalComplex[][] a); }
     interface VectorMap { RationalComplex[] apply(RationalComplex[][] a); }

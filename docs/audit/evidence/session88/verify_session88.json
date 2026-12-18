@@ -1,0 +1,245 @@
+{
+ "session": 88,
+ "bundle_mode": false,
+ "pass": 29,
+ "total": 29,
+ "mutations_detected": 22,
+ "mutations": 22,
+ "checks": [
+  {
+   "check": "V1 S88-PREREG is a strict ancestor; no result / implementation file in it",
+   "pass": true,
+   "detail": "PREREG 53411270"
+  },
+  {
+   "check": "V2 PR files unchanged since S88-PREREG",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "V3 flow hashes committed (S88-FLOW) before comparator evidence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "tasks: 170, titles, vocabulary, no ★ PARTIAL",
+   "pass": true,
+   "detail": "170 tasks, vocabulary errors [], ★ PARTIAL []"
+  },
+  {
+   "check": "Rule 31 semantics frozen before use",
+   "pass": true,
+   "detail": "rules equal PR-GATE-23: True; atoms equal PR-SEM88: True"
+  },
+  {
+   "check": "Rule 32 / L2 soundness: proof objects",
+   "pass": true,
+   "detail": "8 proof objects, 0 invalid (one-model construction / unsound rule never counts)"
+  },
+  {
+   "check": "Rule 33 scoped base theory",
+   "pass": true,
+   "detail": "terminal uses the unscoped antichain (4 sets); I86 scope recorded in PR-B88: True"
+  },
+  {
+   "check": "Rules 34/35 flow dependence and orbit invariance",
+   "pass": true,
+   "detail": "classes consistent with ablation evidence; inconsistent []"
+  },
+  {
+   "check": "Rule 36 representative independence",
+   "pass": true,
+   "detail": "edge digests 1, W = S+ digest 1, transitivity 129/129"
+  },
+  {
+   "check": "Rule 37 comparator exactness",
+   "pass": true,
+   "detail": "higgs NOT_DERIVED, yukawa NOT_DERIVED, SM15 PARTIAL_MATCH"
+  },
+  {
+   "check": "Rule 38 index ≠ multiplicity / direct-sum guard",
+   "pass": true,
+   "detail": "[FAM] code 2 (UNDERDETERMINED), Rule-38 rows 4, C_sum excluded 1"
+  },
+  {
+   "check": "Rule 39 filtration ≠ connection",
+   "pass": true,
+   "detail": "no genuine connection constructed; holonomy BLOCKED"
+  },
+  {
+   "check": "L3 provenance",
+   "pass": true,
+   "detail": "declared data never relabelled native (0 violations)"
+  },
+  {
+   "check": "L4 completeness flags",
+   "pass": true,
+   "detail": "exhaustive 2^19 / 2^20, leave-one-out and all-proper-subset minimality"
+  },
+  {
+   "check": "X23a not double counted",
+   "pass": true,
+   "detail": "Variant A P* never contains X23a"
+  },
+  {
+   "check": "no fixed-coordinate production path",
+   "pass": true,
+   "detail": "fixed-coordinate calls outside the post-hash oracle: []"
+  },
+  {
+   "check": "no hardcoded SM data in production",
+   "pass": true,
+   "detail": "SM target tuples outside the comparator: []"
+  },
+  {
+   "check": "comparator isolation",
+   "pass": true,
+   "detail": "comparator reads only Session88Flow.out / referenceHashes; forbidden references []"
+  },
+  {
+   "check": "complete ablation",
+   "pass": true,
+   "detail": "576 cells = Σ|P*| × 12 = 576"
+  },
+  {
+   "check": "one status per STRUCT88 cell",
+   "pass": true,
+   "detail": "18 cells, one status each"
+  },
+  {
+   "check": "terminal truth table",
+   "pass": true,
+   "detail": "8 truth-table cases, all four labels exercised; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+  },
+  {
+   "check": "AD compliance",
+   "pass": true,
+   "detail": "AD-76/77 DEFAULT_PENDING, AD-78..85 PROPOSED_NOT_BINDING; STRICT policy governs the terminal"
+  },
+  {
+   "check": "theorem-modulo labels",
+   "pass": true,
+   "detail": "BWB / Cartan-Killing dependencies stated"
+  },
+  {
+   "check": "independent Python",
+   "pass": true,
+   "detail": "24/24"
+  },
+  {
+   "check": "required deliverable documents present",
+   "pass": true,
+   "detail": "missing []"
+  },
+  {
+   "check": "report has the 30 required tables",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "flow hashes reproduce from exported tables",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "post-hash oracle reproduces S86 flow hashes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mutation suite: 22/22 mutants detected",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "mutants": [
+  {
+   "mutant": "graph->L2 laundering (L1_ONLY rule in a proof)",
+   "detected": true
+  },
+  {
+   "mutant": "one-model->entailment laundering",
+   "detected": true
+  },
+  {
+   "mutant": "unsound construction (Rule-38 flux rule)",
+   "detected": true
+  },
+  {
+   "mutant": "declared-data common model relabelled native",
+   "detected": true
+  },
+  {
+   "mutant": "fixed-coordinate flow",
+   "detected": true
+  },
+  {
+   "mutant": "gate-driven output (class without ablation evidence)",
+   "detected": true
+  },
+  {
+   "mutant": "inclusion-only Yukawa match",
+   "detected": true
+  },
+  {
+   "mutant": "Higgs stand-in",
+   "detected": true
+  },
+  {
+   "mutant": "SM15 inclusion called exact",
+   "detected": true
+  },
+  {
+   "mutant": "arbitrary direct-sum dim 3 family",
+   "detected": true
+  },
+  {
+   "mutant": "omitted BWB dependency",
+   "detected": true
+  },
+  {
+   "mutant": "X23a double counting",
+   "detected": true
+  },
+  {
+   "mutant": "I86 scope promotion (scoped antichain used)",
+   "detected": true
+  },
+  {
+   "mutant": "★ task PARTIALLY_PROVEN",
+   "detected": true
+  },
+  {
+   "mutant": "comparator recomputes flow",
+   "detected": true
+  },
+  {
+   "mutant": "hardcoded SM tuple in flow",
+   "detected": true
+  },
+  {
+   "mutant": "incomplete ablation",
+   "detected": true
+  },
+  {
+   "mutant": "two statuses in one STRUCT88 cell",
+   "detected": true
+  },
+  {
+   "mutant": "terminal forced CONDITIONAL",
+   "detected": true
+  },
+  {
+   "mutant": "AD-85 treated as binding",
+   "detected": true
+  },
+  {
+   "mutant": "connection claimed from projection",
+   "detected": true
+  },
+  {
+   "mutant": "ZIP omission (tree listing)",
+   "detected": true
+  }
+ ]
+}

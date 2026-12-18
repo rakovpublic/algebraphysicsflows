@@ -1,0 +1,3843 @@
+{
+ "session": 88,
+ "runs": [
+  {
+   "variant": "A",
+   "pstar": [
+    "EXT_SEDS3",
+    "MAX_INSTABILITY",
+    "SEL_B",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "selection_route": "MAX_INSTABILITY->NPU[deg_theorem86]",
+   "complex": "CX-LINE4",
+   "x": 0,
+   "y": 1,
+   "model": "CX-LINE4:0-e12",
+   "status": [
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED"
+   ],
+   "sha256": [
+    "fb9f3b0204619002dd0fea65a08c2efaa66aac98d2aa98ec6b01f4657ebed8a5",
+    "266659d6598af5b38feb63dd61cd22d0735af6ecaaa1736b9c1a26c9e3efb4a3",
+    "52eabb8c204e33bfc3a8c00feae40fdb4640ef10ce6af2031e14782aecfd1e15",
+    "efdd5bcb807d347ffed52d175a893b3e18dd6bb2d348b33e01e2ef5d4561b855",
+    "47e97643c2fdc96ff2bbc695769fc0360b65cbd6b0b9714408059104b05548a6",
+    "7641cce44571368725342d6a485c63bac6fb288566558b629b9c1598340b0f49",
+    "4eb6f5a51925f6d4f86c6bbee400d216f370b64b8baf9fc1167bdd2f9f01c62d",
+    "91146e23bc432d1fb3ef4b68fc3c5d5189d0c5232518548640a8b6496a79dfc8",
+    "8be841f6cdf018aa4c6bf9ade3d1b79cbb1a30a0d0f9664ef2777ebeb04374bb",
+    "4babd6dcacc1e5b4a367e1ccedaa5be44f76be7f7e6f3199fbde6cd7f5ecf797",
+    "7e05bb382990b4998490a600234ea5bbeaea7b72ce5d956a8c6ceca3cae9c98b",
+    "edd6dac0002aabffb91dcdc6446e9cc49a1d2ce5132d9a19f4ceebff92360ecb"
+   ]
+  },
+  {
+   "variant": "A",
+   "pstar": [
+    "EXT_SEDS3",
+    "NPU",
+    "SEL_B",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "selection_route": "NPU",
+   "complex": "CX-LINE4",
+   "x": 0,
+   "y": 1,
+   "model": "CX-LINE4:0-e12",
+   "status": [
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED"
+   ],
+   "sha256": [
+    "fb9f3b0204619002dd0fea65a08c2efaa66aac98d2aa98ec6b01f4657ebed8a5",
+    "266659d6598af5b38feb63dd61cd22d0735af6ecaaa1736b9c1a26c9e3efb4a3",
+    "52eabb8c204e33bfc3a8c00feae40fdb4640ef10ce6af2031e14782aecfd1e15",
+    "efdd5bcb807d347ffed52d175a893b3e18dd6bb2d348b33e01e2ef5d4561b855",
+    "47e97643c2fdc96ff2bbc695769fc0360b65cbd6b0b9714408059104b05548a6",
+    "7641cce44571368725342d6a485c63bac6fb288566558b629b9c1598340b0f49",
+    "4eb6f5a51925f6d4f86c6bbee400d216f370b64b8baf9fc1167bdd2f9f01c62d",
+    "91146e23bc432d1fb3ef4b68fc3c5d5189d0c5232518548640a8b6496a79dfc8",
+    "8be841f6cdf018aa4c6bf9ade3d1b79cbb1a30a0d0f9664ef2777ebeb04374bb",
+    "4babd6dcacc1e5b4a367e1ccedaa5be44f76be7f7e6f3199fbde6cd7f5ecf797",
+    "7e05bb382990b4998490a600234ea5bbeaea7b72ce5d956a8c6ceca3cae9c98b",
+    "edd6dac0002aabffb91dcdc6446e9cc49a1d2ce5132d9a19f4ceebff92360ecb"
+   ]
+  },
+  {
+   "variant": "A",
+   "pstar": [
+    "MAX_INSTABILITY",
+    "MULT_F_3",
+    "SEL_B",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "selection_route": "MAX_INSTABILITY->NPU[deg_theorem86]",
+   "complex": "CX-LINE4",
+   "x": 0,
+   "y": 1,
+   "model": "CX-LINE4:0-e12",
+   "status": [
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED"
+   ],
+   "sha256": [
+    "fb9f3b0204619002dd0fea65a08c2efaa66aac98d2aa98ec6b01f4657ebed8a5",
+    "266659d6598af5b38feb63dd61cd22d0735af6ecaaa1736b9c1a26c9e3efb4a3",
+    "52eabb8c204e33bfc3a8c00feae40fdb4640ef10ce6af2031e14782aecfd1e15",
+    "efdd5bcb807d347ffed52d175a893b3e18dd6bb2d348b33e01e2ef5d4561b855",
+    "841618b3506302b51905ee6064e78a88aac0a863bafaff93278744a406030730",
+    "7641cce44571368725342d6a485c63bac6fb288566558b629b9c1598340b0f49",
+    "4eb6f5a51925f6d4f86c6bbee400d216f370b64b8baf9fc1167bdd2f9f01c62d",
+    "91146e23bc432d1fb3ef4b68fc3c5d5189d0c5232518548640a8b6496a79dfc8",
+    "8be841f6cdf018aa4c6bf9ade3d1b79cbb1a30a0d0f9664ef2777ebeb04374bb",
+    "4babd6dcacc1e5b4a367e1ccedaa5be44f76be7f7e6f3199fbde6cd7f5ecf797",
+    "7e05bb382990b4998490a600234ea5bbeaea7b72ce5d956a8c6ceca3cae9c98b",
+    "edd6dac0002aabffb91dcdc6446e9cc49a1d2ce5132d9a19f4ceebff92360ecb"
+   ]
+  },
+  {
+   "variant": "A",
+   "pstar": [
+    "MULT_F_3",
+    "NPU",
+    "SEL_B",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "selection_route": "NPU",
+   "complex": "CX-LINE4",
+   "x": 0,
+   "y": 1,
+   "model": "CX-LINE4:0-e12",
+   "status": [
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED"
+   ],
+   "sha256": [
+    "fb9f3b0204619002dd0fea65a08c2efaa66aac98d2aa98ec6b01f4657ebed8a5",
+    "266659d6598af5b38feb63dd61cd22d0735af6ecaaa1736b9c1a26c9e3efb4a3",
+    "52eabb8c204e33bfc3a8c00feae40fdb4640ef10ce6af2031e14782aecfd1e15",
+    "efdd5bcb807d347ffed52d175a893b3e18dd6bb2d348b33e01e2ef5d4561b855",
+    "841618b3506302b51905ee6064e78a88aac0a863bafaff93278744a406030730",
+    "7641cce44571368725342d6a485c63bac6fb288566558b629b9c1598340b0f49",
+    "4eb6f5a51925f6d4f86c6bbee400d216f370b64b8baf9fc1167bdd2f9f01c62d",
+    "91146e23bc432d1fb3ef4b68fc3c5d5189d0c5232518548640a8b6496a79dfc8",
+    "8be841f6cdf018aa4c6bf9ade3d1b79cbb1a30a0d0f9664ef2777ebeb04374bb",
+    "4babd6dcacc1e5b4a367e1ccedaa5be44f76be7f7e6f3199fbde6cd7f5ecf797",
+    "7e05bb382990b4998490a600234ea5bbeaea7b72ce5d956a8c6ceca3cae9c98b",
+    "edd6dac0002aabffb91dcdc6446e9cc49a1d2ce5132d9a19f4ceebff92360ecb"
+   ]
+  },
+  {
+   "variant": "B",
+   "pstar": [
+    "EXT_SEDS3",
+    "MAX_INSTABILITY",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "selection_route": "MAX_INSTABILITY->NPU[deg_theorem86]",
+   "complex": "CX-LINE4",
+   "x": 0,
+   "y": 1,
+   "model": "CX-LINE4:0-e12",
+   "status": [
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED"
+   ],
+   "sha256": [
+    "fb9f3b0204619002dd0fea65a08c2efaa66aac98d2aa98ec6b01f4657ebed8a5",
+    "266659d6598af5b38feb63dd61cd22d0735af6ecaaa1736b9c1a26c9e3efb4a3",
+    "52eabb8c204e33bfc3a8c00feae40fdb4640ef10ce6af2031e14782aecfd1e15",
+    "efdd5bcb807d347ffed52d175a893b3e18dd6bb2d348b33e01e2ef5d4561b855",
+    "47e97643c2fdc96ff2bbc695769fc0360b65cbd6b0b9714408059104b05548a6",
+    "7641cce44571368725342d6a485c63bac6fb288566558b629b9c1598340b0f49",
+    "4eb6f5a51925f6d4f86c6bbee400d216f370b64b8baf9fc1167bdd2f9f01c62d",
+    "91146e23bc432d1fb3ef4b68fc3c5d5189d0c5232518548640a8b6496a79dfc8",
+    "8be841f6cdf018aa4c6bf9ade3d1b79cbb1a30a0d0f9664ef2777ebeb04374bb",
+    "4babd6dcacc1e5b4a367e1ccedaa5be44f76be7f7e6f3199fbde6cd7f5ecf797",
+    "7e05bb382990b4998490a600234ea5bbeaea7b72ce5d956a8c6ceca3cae9c98b",
+    "edd6dac0002aabffb91dcdc6446e9cc49a1d2ce5132d9a19f4ceebff92360ecb"
+   ]
+  },
+  {
+   "variant": "B",
+   "pstar": [
+    "EXT_SEDS3",
+    "NPU",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR"
+   ],
+   "selection_route": "NPU",
+   "complex": "CX-LINE4",
+   "x": 0,
+   "y": 1,
+   "model": "CX-LINE4:0-e12",
+   "status": [
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED"
+   ],
+   "sha256": [
+    "fb9f3b0204619002dd0fea65a08c2efaa66aac98d2aa98ec6b01f4657ebed8a5",
+    "266659d6598af5b38feb63dd61cd22d0735af6ecaaa1736b9c1a26c9e3efb4a3",
+    "52eabb8c204e33bfc3a8c00feae40fdb4640ef10ce6af2031e14782aecfd1e15",
+    "efdd5bcb807d347ffed52d175a893b3e18dd6bb2d348b33e01e2ef5d4561b855",
+    "47e97643c2fdc96ff2bbc695769fc0360b65cbd6b0b9714408059104b05548a6",
+    "7641cce44571368725342d6a485c63bac6fb288566558b629b9c1598340b0f49",
+    "4eb6f5a51925f6d4f86c6bbee400d216f370b64b8baf9fc1167bdd2f9f01c62d",
+    "91146e23bc432d1fb3ef4b68fc3c5d5189d0c5232518548640a8b6496a79dfc8",
+    "8be841f6cdf018aa4c6bf9ade3d1b79cbb1a30a0d0f9664ef2777ebeb04374bb",
+    "4babd6dcacc1e5b4a367e1ccedaa5be44f76be7f7e6f3199fbde6cd7f5ecf797",
+    "7e05bb382990b4998490a600234ea5bbeaea7b72ce5d956a8c6ceca3cae9c98b",
+    "edd6dac0002aabffb91dcdc6446e9cc49a1d2ce5132d9a19f4ceebff92360ecb"
+   ]
+  },
+  {
+   "variant": "B",
+   "pstar": [
+    "MAX_INSTABILITY",
+    "MULT_F_3",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "selection_route": "MAX_INSTABILITY->NPU[deg_theorem86]",
+   "complex": "CX-LINE4",
+   "x": 0,
+   "y": 1,
+   "model": "CX-LINE4:0-e12",
+   "status": [
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED"
+   ],
+   "sha256": [
+    "fb9f3b0204619002dd0fea65a08c2efaa66aac98d2aa98ec6b01f4657ebed8a5",
+    "266659d6598af5b38feb63dd61cd22d0735af6ecaaa1736b9c1a26c9e3efb4a3",
+    "52eabb8c204e33bfc3a8c00feae40fdb4640ef10ce6af2031e14782aecfd1e15",
+    "efdd5bcb807d347ffed52d175a893b3e18dd6bb2d348b33e01e2ef5d4561b855",
+    "841618b3506302b51905ee6064e78a88aac0a863bafaff93278744a406030730",
+    "7641cce44571368725342d6a485c63bac6fb288566558b629b9c1598340b0f49",
+    "4eb6f5a51925f6d4f86c6bbee400d216f370b64b8baf9fc1167bdd2f9f01c62d",
+    "91146e23bc432d1fb3ef4b68fc3c5d5189d0c5232518548640a8b6496a79dfc8",
+    "8be841f6cdf018aa4c6bf9ade3d1b79cbb1a30a0d0f9664ef2777ebeb04374bb",
+    "4babd6dcacc1e5b4a367e1ccedaa5be44f76be7f7e6f3199fbde6cd7f5ecf797",
+    "7e05bb382990b4998490a600234ea5bbeaea7b72ce5d956a8c6ceca3cae9c98b",
+    "edd6dac0002aabffb91dcdc6446e9cc49a1d2ce5132d9a19f4ceebff92360ecb"
+   ]
+  },
+  {
+   "variant": "B",
+   "pstar": [
+    "MULT_F_3",
+    "NPU",
+    "SEL_B",
+    "X23a",
+    "X_GAUGE",
+    "X_TENSOR",
+    "X_TENSOR_SECT"
+   ],
+   "selection_route": "NPU",
+   "complex": "CX-LINE4",
+   "x": 0,
+   "y": 1,
+   "model": "CX-LINE4:0-e12",
+   "status": [
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED",
+    "DEFINED"
+   ],
+   "sha256": [
+    "fb9f3b0204619002dd0fea65a08c2efaa66aac98d2aa98ec6b01f4657ebed8a5",
+    "266659d6598af5b38feb63dd61cd22d0735af6ecaaa1736b9c1a26c9e3efb4a3",
+    "52eabb8c204e33bfc3a8c00feae40fdb4640ef10ce6af2031e14782aecfd1e15",
+    "efdd5bcb807d347ffed52d175a893b3e18dd6bb2d348b33e01e2ef5d4561b855",
+    "841618b3506302b51905ee6064e78a88aac0a863bafaff93278744a406030730",
+    "7641cce44571368725342d6a485c63bac6fb288566558b629b9c1598340b0f49",
+    "4eb6f5a51925f6d4f86c6bbee400d216f370b64b8baf9fc1167bdd2f9f01c62d",
+    "91146e23bc432d1fb3ef4b68fc3c5d5189d0c5232518548640a8b6496a79dfc8",
+    "8be841f6cdf018aa4c6bf9ade3d1b79cbb1a30a0d0f9664ef2777ebeb04374bb",
+    "4babd6dcacc1e5b4a367e1ccedaa5be44f76be7f7e6f3199fbde6cd7f5ecf797",
+    "7e05bb382990b4998490a600234ea5bbeaea7b72ce5d956a8c6ceca3cae9c98b",
+    "edd6dac0002aabffb91dcdc6446e9cc49a1d2ce5132d9a19f4ceebff92360ecb"
+   ]
+  }
+ ],
+ "output_classes": {
+  "gpp_structure_constants": "LOCAL_INVARIANT_OF_A1_ORBIT",
+  "hypercharge_generator_and_spectrum_on_W": "LOCAL_INVARIANT_OF_A1_ORBIT",
+  "chirality_assignment": "LOCAL_INVARIANT_OF_A1_ORBIT",
+  "sector_content_and_multiplicities": "LOCAL_INVARIANT_OF_A1_ORBIT",
+  "family_structure": "DRIVEN_BY_PSTAR",
+  "yukawa_selection_pattern": "LOCAL_INVARIANT_OF_A1_ORBIT",
+  "doublet_triplet_sector": "LOCAL_INVARIANT_OF_A1_ORBIT",
+  "anomaly_sums": "LOCAL_INVARIANT_OF_A1_ORBIT",
+  "s11_graded_doublet_triplet": "DRIVEN_BY_PSTAR",
+  "gauge_link_witness": "DRIVEN_BY_PSTAR",
+  "colour_weak_orientation": "LOCAL_INVARIANT_OF_A1_ORBIT",
+  "ideal_lie_data": "LOCAL_INVARIANT_OF_A1_ORBIT"
+ },
+ "ablation": [
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "EXT_SEDS3",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "MAX_INSTABILITY",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "SEL_B",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_GAUGE",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "chirality_assignment",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "yukawa_selection_pattern",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "doublet_triplet_sector",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "anomaly_sums",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "colour_weak_orientation",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 0,
+   "atom": "X_TENSOR",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "EXT_SEDS3",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "NPU",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "SEL_B",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_GAUGE",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "chirality_assignment",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "yukawa_selection_pattern",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "doublet_triplet_sector",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "anomaly_sums",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "colour_weak_orientation",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 1,
+   "atom": "X_TENSOR",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MAX_INSTABILITY",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "MULT_F_3",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "SEL_B",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_GAUGE",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "chirality_assignment",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "yukawa_selection_pattern",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "doublet_triplet_sector",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "anomaly_sums",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "colour_weak_orientation",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 2,
+   "atom": "X_TENSOR_SECT",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "MULT_F_3",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "NPU",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "SEL_B",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_GAUGE",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "chirality_assignment",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "yukawa_selection_pattern",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "doublet_triplet_sector",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "anomaly_sums",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "colour_weak_orientation",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 3,
+   "atom": "X_TENSOR_SECT",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "EXT_SEDS3",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "MAX_INSTABILITY",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "SEL_B",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X23a",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_GAUGE",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "chirality_assignment",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "yukawa_selection_pattern",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "doublet_triplet_sector",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "anomaly_sums",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "colour_weak_orientation",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 4,
+   "atom": "X_TENSOR",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "EXT_SEDS3",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "NPU",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "SEL_B",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X23a",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_GAUGE",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "chirality_assignment",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "yukawa_selection_pattern",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "doublet_triplet_sector",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "anomaly_sums",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "colour_weak_orientation",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 5,
+   "atom": "X_TENSOR",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MAX_INSTABILITY",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "MULT_F_3",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "SEL_B",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X23a",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_GAUGE",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "chirality_assignment",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "yukawa_selection_pattern",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "doublet_triplet_sector",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "anomaly_sums",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "colour_weak_orientation",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 6,
+   "atom": "X_TENSOR_SECT",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "MULT_F_3",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "NPU",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "SEL_B",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "gpp_structure_constants",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "chirality_assignment",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "family_structure",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "anomaly_sums",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "colour_weak_orientation",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X23a",
+   "output": "ideal_lie_data",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "gauge_link_witness",
+   "verdict": "UNDEFINED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_GAUGE",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "chirality_assignment",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "family_structure",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "yukawa_selection_pattern",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "doublet_triplet_sector",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "anomaly_sums",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "colour_weak_orientation",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "gpp_structure_constants",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "hypercharge_generator_and_spectrum_on_W",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "chirality_assignment",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "sector_content_and_multiplicities",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "family_structure",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "yukawa_selection_pattern",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "doublet_triplet_sector",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "anomaly_sums",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "s11_graded_doublet_triplet",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "gauge_link_witness",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "colour_weak_orientation",
+   "verdict": "UNCHANGED"
+  },
+  {
+   "run": 7,
+   "atom": "X_TENSOR_SECT",
+   "output": "ideal_lie_data",
+   "verdict": "UNCHANGED"
+  }
+ ],
+ "flow_hashes": {
+  "gpp_structure_constants": "fb9f3b0204619002dd0fea65a08c2efaa66aac98d2aa98ec6b01f4657ebed8a5",
+  "hypercharge_generator_and_spectrum_on_W": "266659d6598af5b38feb63dd61cd22d0735af6ecaaa1736b9c1a26c9e3efb4a3",
+  "chirality_assignment": "52eabb8c204e33bfc3a8c00feae40fdb4640ef10ce6af2031e14782aecfd1e15",
+  "sector_content_and_multiplicities": "efdd5bcb807d347ffed52d175a893b3e18dd6bb2d348b33e01e2ef5d4561b855",
+  "family_structure": "47e97643c2fdc96ff2bbc695769fc0360b65cbd6b0b9714408059104b05548a6",
+  "yukawa_selection_pattern": "7641cce44571368725342d6a485c63bac6fb288566558b629b9c1598340b0f49",
+  "doublet_triplet_sector": "4eb6f5a51925f6d4f86c6bbee400d216f370b64b8baf9fc1167bdd2f9f01c62d",
+  "anomaly_sums": "91146e23bc432d1fb3ef4b68fc3c5d5189d0c5232518548640a8b6496a79dfc8",
+  "s11_graded_doublet_triplet": "8be841f6cdf018aa4c6bf9ade3d1b79cbb1a30a0d0f9664ef2777ebeb04374bb",
+  "gauge_link_witness": "4babd6dcacc1e5b4a367e1ccedaa5be44f76be7f7e6f3199fbde6cd7f5ecf797",
+  "colour_weak_orientation": "7e05bb382990b4998490a600234ea5bbeaea7b72ce5d956a8c6ceca3cae9c98b",
+  "ideal_lie_data": "edd6dac0002aabffb91dcdc6446e9cc49a1d2ce5132d9a19f4ceebff92360ecb"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "session": 88,
+ "toolchain": "Temurin JDK 17.0.21.1, Apache Maven 3.9.11 (offline -o), Python 3.14.4; Lean not on PATH; CI not available",
+ "baseline_focused": {
+  "ok": true,
+  "summary": "S86 tree: mvn -o test -Dtest=Session86CriticalDerivationTest: Tests run: 8, Failures: 0, Errors: 0 (exit 0, 1184 s)"
+ },
+ "baseline_independent": {
+  "ok": true,
+  "summary": "check_independent86 12/12 PASS"
+ },
+ "baseline_verify": {
+  "ok": true,
+  "summary": "verify_session86 28/28 PASS, mutations 22/22"
+ },
+ "focused": {
+  "ok": true,
+  "summary": "mvn -o test -Dtest=Session88CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine=-Xmx5g: Tests run: 8, Failures: 0, Errors: 0, Skipped: 0 (exit 0, 177 s)"
+ },
+ "independent": {
+  "ok": true,
+  "summary": "check_independent88 24/24 PASS"
+ },
+ "regression": {
+  "ok": true,
+  "summary": "mvn -o test -Dtest=Session7*CriticalDerivationTest,Session8*CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine=-Xmx5g: Tests run: 134, Failures: 0, Errors: 0, Skipped: 0 (18 critical-derivation classes S70-S86, S88 + manifest; exit 0, 693 s)"
+ },
+ "verify": {
+  "ok": true,
+  "summary": "verify_session88 (tree mode, at S88-VERIFY): 29/29 PASS, mutations 22/22; bundle mode run after S88-FINAL (verify_session88_bundle.json beside the archive)"
+ },
+ "chain": {
+  "ok": true,
+  "summary": "tags S88-PREREG 53411270 -> S88-FLOW 85a6a846 -> S88-RESULTS c186f8ad -> S88-VERIFY 5eafe312 -> S88-FINAL (this commit); preregistration strict ancestor checked by verify_session88 V1/V3"
+ },
+ "zip": {
+  "ok": null,
+  "summary": "algebraphysicsflows_session88_source.zip is built after tagging by git archive S88-FINAL; tree/zip blob equality checked by verify_session88.py --bundle (result in verify_session88_bundle.json beside the archive, not inside this tree)"
+ },
+ "bundle": {
+  "ok": null,
+  "summary": "session88.bundle (refs session80..86 + session88, tags S84-S88) is built after tagging; checked by verify_session88.py --bundle (bundle verify + fresh clone at S88-FINAL); Session87 history not supplied"
+ },
+ "sha": {
+  "ok": null,
+  "summary": "SHA256SUMS written beside the deliverables after tagging (sha256sum -c recorded outside this tree)"
+ },
+ "handoff_first_line": "HISTORY: session88.bundle carries refs session80, session81, session82, session83, session84, session85, session86 and session88 (Session87 history was not supplied and is NOT included, so 'refs session80..88' cannot be claimed); bundle verification, fresh-clone and ZIP/tree equality are run after S88-FINAL by verify_session88.py --bundle and recorded in verify_session88_bundle.json and SHA256SUMS beside the archive. The author should fast-forward ccdr-derivation-audit to the session88 ref. Do not upload a squashed snapshot; if uploading a ZIP, use algebraphysicsflows_session88_source.zip (git archive of S88-FINAL)."
+}

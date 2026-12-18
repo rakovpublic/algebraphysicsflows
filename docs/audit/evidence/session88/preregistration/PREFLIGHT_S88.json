@@ -1,0 +1,24 @@
+{
+ "session": 88,
+ "branch": "session88",
+ "prereg_parent": "dfdd1e401bff0a1aaa25cc885ab4b1858a0272e0",
+ "prereg_parent_tree": "2892022eaae835c75c5535380abf28e649ed5867",
+ "live_public_head": "29d5e559d2ac9f76e7dfa0520990996c0bbac425",
+ "live_public_tree": "573a27c8ba0af20fb1c3ded5c85fb4c17695a331",
+ "s86_final": "0475028a37d933d0098425b60409448b7daebac0",
+ "s86_final_tree": "2892022eaae835c75c5535380abf28e649ed5867",
+ "session87_history": "UNAVAILABLE: no Session 87 commit, tag, bundle or result exists in the public branch, the S86 bundle or the workspace (only the S87 prompt). T6022/T6023 S87 parts BLOCKED_WITH_EXACT_REASON.",
+ "toolchain": {
+  "java": "Temurin 17.0.21.1 (/tmp/ccdr-java-toolchain/jdk)",
+  "maven": "3.9.11 offline (-o, ~/.m2)",
+  "python": "3.14.4",
+  "lean": "not on PATH (CI_NOT_RUN unless installed)"
+ },
+ "baseline_compile": "mvn -o -q clean compile exit 0 (18 s)",
+ "s86_ops": 4458,
+ "graph_v21": {
+  "nodes": 1804,
+  "edges": 4232,
+  "ext": 101
+ }
+}

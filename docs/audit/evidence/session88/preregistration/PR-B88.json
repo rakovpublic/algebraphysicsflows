@@ -1,0 +1,56 @@
+{
+ "id": "PR-B88",
+ "session": 88,
+ "base_definitions": [
+  {
+   "id": "W",
+   "kind": "DEFINITION",
+   "content": "bi-Cayley hermitian triple W = O_C^2 (JordanPairStructure biCayleyPair), k = inn_R(W) (real span of D(a,b)-D(b,a), i(D(a,b)+D(b,a)))",
+   "scope": "PREDATING_NATIVE"
+  },
+  {
+   "id": "CLIFF",
+   "kind": "DEFINITION",
+   "content": "Clifford model: c_a = e_a ^ (a<5), iota_{a-5} (a>=5) on Lambda C^5 (32-dim), S+ = Lambda^even C^5 (16-dim); compact so(10) = span Gamma_a Gamma_b with Gamma_j = c_j + c_{j+5}, Gamma_{j+5} = i(c_j - c_{j+5}); real structure c_a -> c_{a+-5} with complex conjugation of coefficients; standard hermitian form on S+",
+   "scope": "PREDATING_NATIVE"
+  },
+  {
+   "id": "BLD",
+   "kind": "DEFINITION",
+   "content": "U86-BLD: the 16 complexes of U85-CX + U86-CX (Session86Selection.allCx), vertices labelled by pure spinors p_x in S+, edges with dim(L_x cap L_y) recorded",
+   "scope": "FINITE_MODEL_CLASS[U86-BLD]"
+  },
+  {
+   "id": "X10",
+   "kind": "IMPORTED_THEOREM",
+   "content": "tripotent/frame selection on P7 (selected (E22, e1, e2) at a vertex)",
+   "scope": "DERIVED_OVER[I86]",
+   "source": "Session86StructGate.D_NATIVE; graph node X.X10.P7 (v21)"
+  },
+  {
+   "id": "X22",
+   "kind": "IMPORTED_THEOREM",
+   "content": "vertex / element / frame labels on P7 restricted to native Jordan rank-one elements (pure spinors)",
+   "scope": "DERIVED_OVER[I86]",
+   "source": "Session86StructGate.D_NATIVE; graph node X.X22.P7 (v21)"
+  },
+  {
+   "id": "X23b",
+   "kind": "IMPORTED_THEOREM",
+   "content": "admissibility: the X23a-interpolated field stays in the pure-spinor cone on every link",
+   "scope": "DERIVED_OVER[I86]",
+   "source": "Session86StructGate.D_NATIVE; graph node X.X23b.P7 (v21)"
+  }
+ ],
+ "variants": {
+  "B88-A": {
+   "X23a": "IN_BASE_AS_AD2_DEFINITION (AD-76 default YES, DEFAULT_PENDING)",
+   "pool": "U_PM86 minus X23a (19 atoms)"
+  },
+  "B88-B": {
+   "X23a": "LEGACY_POOL_ATOM (S86 arrangement)",
+   "pool": "U_PM86 (20 atoms)"
+  }
+ },
+ "scope_rule": "X10, X22, X23b retain DERIVED_OVER[I86]; every theorem, model, antichain and terminal is stated over B88-A[I86] / B88-B[I86] unless an independent scope-widening proof is registered (none preregistered). AD-76 moves X23a into B as a definition/domain item only; no consequence of X23a is assumed."
+}

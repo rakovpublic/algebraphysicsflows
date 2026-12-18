@@ -1,0 +1,122 @@
+{
+ "id": "PR-CMP88",
+ "session": 88,
+ "target_table": {
+  "gauge": {
+   "simple_ideals": [
+    {
+     "type": "A2",
+     "dim": 8,
+     "real_form": "compact su(3)"
+    },
+    {
+     "type": "A1",
+     "dim": 3,
+     "real_form": "compact su(2)"
+    }
+   ],
+   "centre_dim": 1,
+   "global_form_note": "SM global form (SU3 x SU2 x U1)/Gamma with Gamma in {1, Z2, Z3, Z6} not fixed by data; Z6 recorded as compatible"
+  },
+  "fermions_SM15": [
+   {
+    "colour": "3",
+    "weak": 2,
+    "y6": 1
+   },
+   {
+    "colour": "3bar",
+    "weak": 1,
+    "y6": -4
+   },
+   {
+    "colour": "3bar",
+    "weak": 1,
+    "y6": 2
+   },
+   {
+    "colour": "1",
+    "weak": 2,
+    "y6": -3
+   },
+   {
+    "colour": "1",
+    "weak": 1,
+    "y6": 6
+   }
+  ],
+  "fermions_SM16": [
+   {
+    "colour": "3",
+    "weak": 2,
+    "y6": 1
+   },
+   {
+    "colour": "3bar",
+    "weak": 1,
+    "y6": -4
+   },
+   {
+    "colour": "3bar",
+    "weak": 1,
+    "y6": 2
+   },
+   {
+    "colour": "1",
+    "weak": 2,
+    "y6": -3
+   },
+   {
+    "colour": "1",
+    "weak": 1,
+    "y6": 6
+   },
+   {
+    "colour": "1",
+    "weak": 1,
+    "y6": 0
+   }
+  ],
+  "chirality": "left-handed Weyl multiplet: W not isomorphic to W-bar; only gauge-singlet neutral components may be self-conjugate",
+  "higgs": {
+   "lorentz_spin": 0,
+   "colour": "1",
+   "weak": 2,
+   "y6": 3,
+   "required_object": "explicit flow-produced scalar field"
+  },
+  "yukawa": "allowed set {Q H d^c, Q H~ u^c, L H e^c (+ L H~ nu^c for SM16)} with an explicit scalar doublet (AD-77)",
+  "anomalies": [
+   "SU3^3",
+   "SU2^2 Y",
+   "SU3^2 Y",
+   "Y^3",
+   "grav Y",
+   "Witten SU2 (even number of doublets)"
+  ],
+  "families": "common multiplicity space F with dim F = 3 for all sectors (compare only after Block F)"
+ },
+ "target_table_hash": "5cd778bf366d8079bafe7cd5b4de0db681112b6be6ceca74ea290bd1279bab1b",
+ "normalisation_protocol": "U(1) generator = centre of g''; charges = eigenvalues on the Peirce sectors in iQ; primitive integer vector (Session88 uses BiCayleyStandardModelChain.primitive with reference = largest sector, positive); residual ambiguity = Aut(U(1)) = {+-1}; never rescaled to the target (AD-82 default)",
+ "verdicts": [
+  "EXACT_MATCH",
+  "MATCH_WITH_EXTRA_COUPLINGS",
+  "PARTIAL_MATCH",
+  "MISMATCH",
+  "NOT_DERIVED"
+ ],
+ "categories": [
+  "gauge_algebra",
+  "representation_content_SM15",
+  "representation_content_SM16",
+  "charge_lattice",
+  "chirality",
+  "higgs",
+  "yukawa",
+  "doublet_triplet",
+  "anomalies",
+  "families"
+ ],
+ "higgs_yukawa_rule": "AD-77 default: without a flow-produced Lorentz-scalar doublet object, higgs, yukawa and doublet_triplet (field level) are NOT_DERIVED; W-internal trilinears are reported in a separate structural table",
+ "isolation": "Session88Comparator reads the immutable hashed tables of Session88Flow only; it has no reference to builders / premises; verify_session88.py checks the import graph"
+}

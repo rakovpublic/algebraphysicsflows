@@ -1,0 +1,239 @@
+{
+ "id": "PR-GATE-23",
+ "session": 88,
+ "graph_schema": "v23 (v21 nodes + L1/L2/L3/L4 layer nodes per P*; object construction vs predicate proof edges)",
+ "steps": [
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "S5",
+  "S6_count",
+  "S6_completeW",
+  "S6_align",
+  "S7",
+  "S8",
+  "S9",
+  "S10",
+  "S11"
+ ],
+ "rules": [
+  {
+   "id": "R1.npu",
+   "concl": "S1",
+   "prem": [
+    "X23a",
+    "NPU"
+   ],
+   "tag": "UNIVERSAL",
+   "evidence": "npu_theorem86 (symbolic) + line_constancy78 (two distinct collinear pure points span one line) + X22/X23b[I86]"
+  },
+  {
+   "id": "R1.maxinst",
+   "concl": "S1",
+   "prem": [
+    "X23a",
+    "MAX_INSTABILITY"
+   ],
+   "tag": "UNIVERSAL",
+   "evidence": "deg_theorem86 (exhaustive over its complete finite domain of 1023 subsets) => NPU, then R1.npu"
+  },
+  {
+   "id": "R1.fsb",
+   "concl": "S1",
+   "prem": [
+    "X23a",
+    "FSB"
+   ],
+   "tag": "FINITE_SCOPE[U85-CX+U86-CX]",
+   "evidence": "fsb_theorem86: FSB => NPU certified on the 16 complexes only"
+  },
+  {
+   "id": "R1.pkn",
+   "concl": "S1",
+   "prem": [
+    "X23a",
+    "P_KN_DEG",
+    "N_DIST"
+   ],
+   "tag": "FINITE_SCOPE[strip [3,3]]",
+   "evidence": "git_route84 needs line_constancy79 (exhaustive 8-label alphabet on [3,3] only)"
+  },
+  {
+   "id": "R1.cascade",
+   "concl": "S1",
+   "prem": [
+    "X23a",
+    "D_FOLD",
+    "H_UNIQUE",
+    "N_DIST"
+   ],
+   "tag": "L1_ONLY",
+   "evidence": "S84 cascade route: D_FOLD / H_UNIQUE have CASCADE clauses with no M88 semantics"
+  },
+  {
+   "id": "R2.edge",
+   "concl": "S2",
+   "prem": [
+    "S1",
+    "X23a"
+   ],
+   "tag": "UNIVERSAL",
+   "evidence": "T6069 colinear <=> A1 edge + hermitian orthogonalisation in the pencil (Session88Clifford)"
+  },
+  {
+   "id": "R3.carrier",
+   "concl": "S3",
+   "prem": [
+    "X_TENSOR"
+   ],
+   "tag": "UNIVERSAL_DEFINITIONAL",
+   "evidence": "X_TENSOR^alg field content: matter carrier W, one copy"
+  },
+  {
+   "id": "R4.chain",
+   "concl": "S4",
+   "prem": [
+    "S2"
+   ],
+   "tag": "UNIVERSAL",
+   "evidence": "T6070 transitivity (Witt) + T6074 equivariance + exact computation on the reference edge"
+  },
+  {
+   "id": "R5.sectors",
+   "concl": "S5",
+   "prem": [
+    "S4",
+    "S3"
+   ],
+   "tag": "UNIVERSAL",
+   "evidence": "chain sectors; orbit-invariant (T6074)"
+  },
+  {
+   "id": "R6.count.seds",
+   "concl": "S6_count",
+   "prem": [
+    "EXT_SEDS3"
+   ],
+   "tag": "UNIVERSAL_DEFINITIONAL",
+   "evidence": "EXT_SEDS3 asserts a common multiplicity space F, dim 3 (external, declared)"
+  },
+  {
+   "id": "R6.count.sect",
+   "concl": "S6_count",
+   "prem": [
+    "X_TENSOR_SECT",
+    "MULT_F_3"
+   ],
+   "tag": "UNIVERSAL_DEFINITIONAL",
+   "evidence": "MULT_F_3 constrains the F_lambda supplied by X_TENSOR_SECT"
+  },
+  {
+   "id": "R6.count.flux",
+   "concl": "S6_count",
+   "prem": [
+    "INT_T2FLUX",
+    "INT_FLUX_SELECT"
+   ],
+   "tag": "UNSOUND_RULE38",
+   "evidence": "index 3 is not dim F = 3 (rule 38)"
+  },
+  {
+   "id": "R6.count.scalarflux",
+   "concl": "S6_count",
+   "prem": [
+    "INT_FLUX_SELECT",
+    "SCALAR_U1_FLUX"
+   ],
+   "tag": "UNSOUND_RULE38",
+   "evidence": "index 3 is not dim F = 3 (rule 38)"
+  },
+  {
+   "id": "R6.completeW",
+   "concl": "S6_completeW",
+   "prem": [
+    "S6_count",
+    "S3"
+   ],
+   "tag": "UNIVERSAL_DEFINITIONAL",
+   "evidence": "the declared multiplicity space tensors the full carrier"
+  },
+  {
+   "id": "R6.align",
+   "concl": "S6_align",
+   "prem": [
+    "S6_count",
+    "S5"
+   ],
+   "tag": "UNIVERSAL_DEFINITIONAL",
+   "evidence": "common F for all sectors (predicate of the family premise)"
+  },
+  {
+   "id": "R7.hyper",
+   "concl": "S7",
+   "prem": [
+    "S4"
+   ],
+   "tag": "UNIVERSAL",
+   "evidence": "centre of g'' (dim 1) and its spectrum; orbit-invariant"
+  },
+  {
+   "id": "R8.chiral",
+   "concl": "S8",
+   "prem": [
+    "S5"
+   ],
+   "tag": "UNIVERSAL",
+   "evidence": "Hom_{g''}(W, W-bar) computed; orbit-invariant"
+  },
+  {
+   "id": "R9.liealg",
+   "concl": "S9",
+   "prem": [
+    "S4"
+   ],
+   "tag": "UNIVERSAL_MODULO[Cartan-Killing classification]",
+   "evidence": "compact simple ideals of dims 8 and 3 with ranks 2 and 1"
+  },
+  {
+   "id": "R10.gauge",
+   "concl": "S10",
+   "prem": [
+    "X_GAUGE",
+    "S4"
+   ],
+   "tag": "UNIVERSAL_DEFINITIONAL",
+   "evidence": "X_GAUGE field content: G''-valued link field"
+  },
+  {
+   "id": "R11.s11alg",
+   "concl": "S11",
+   "prem": [
+    "S4",
+    "X23a",
+    "SEL_B"
+   ],
+   "tag": "UNIVERSAL",
+   "evidence": "S11-ALG: bosonic fluctuation carrier (SEL_B field content) graded by N subset L_x; K-equivariant hermitian splitting (Block E)"
+  }
+ ],
+ "l2_admissible_tags": [
+  "UNIVERSAL",
+  "UNIVERSAL_DEFINITIONAL",
+  "UNIVERSAL_MODULO[Cartan-Killing classification]"
+ ],
+ "finite_scope_policy": "FINITE_SCOPE rules are L2-admissible only in the scoped base B88[...][U86-CX] report column, never for the unrestricted L2 antichain.",
+ "terminal_order": [
+  "SM_STRUCT_OBSTRUCTED",
+  "SM_STRUCT_DERIVED_OVER[I88]",
+  "SM_STRUCT_CONDITIONAL[P*; L1..L4]",
+  "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+ ],
+ "truth_table": {
+  "SM_STRUCT_OBSTRUCTED": "a checkable contradiction / countermodel to a claimed universal statement / proven inconsistency of B88 + every P* in the declared scope (never a timeout, missing file or incomplete search)",
+  "SM_STRUCT_DERIVED_OVER[I88]": "the empty premise set L2-entails every structural step (all rules L2-admissible), no unresolved contradiction",
+  "SM_STRUCT_CONDITIONAL[P*; L1..L4]": "nonempty L2 antichain; for every L2-minimal P*: L1 recorded, L2 proof objects checked, L3 common model with every atom TRUE (UNDEFINED count 0), L4 exhaustive",
+  "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]": "otherwise, with the exact failing layer / premise / clause"
+ },
+ "binding_policy_for_terminal": "STRICT clause policy, AD-76 Variant A (default pending; Variant B reported alongside). SPLIT_ALL (AD-85 proposal) is reported as a conditional alternative, never as the terminal."
+}
