@@ -1,0 +1,31 @@
+{
+ "task": "T6534",
+ "tree": "4f76e5bf52099f673db147299c3300d06ee86915",
+ "focused_maven": {
+  "command": "mvn -o test -Dtest=Session90CriticalDerivationTest,Session89CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine=-Xmx5g",
+  "summary": [
+   "14",
+   "0",
+   "0",
+   "0"
+  ],
+  "build": "SUCCESS",
+  "per_class": {
+   "Session89CriticalDerivationTest": 6,
+   "Session90CriticalDerivationTest": 7,
+   "ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest": 1
+  },
+  "s90_reported": "8/0 for Session90CriticalDerivationTest + coverage manifest (7 + 1): reproduced"
+ },
+ "check_independent90": "14/14",
+ "verify_session90": "verify_session90: 34/34 PASS; mutants killed 25/25; CI_NOT_RUN",
+ "check_independent89": "check_independent89: 27/27 PASS",
+ "verify_session89": "verify_session89: 12/12 PASS; mutants killed 22/22; CI_NOT_RUN",
+ "side_effect": "check_independent89.py rewrites docs/audit/evidence/session89/TASK6191_PLUS_CHECK_INDEPENDENT.json; the tracked file was restored with git checkout (no content change committed)",
+ "not_rerun_here": [
+  "S70-S79 regression (run at T6692)",
+  "S90 Lean S90Certificates (12 theorems) — rerun at T6686",
+  "S90 SHA256SUMS 9/9 (release artefacts outside the tree)"
+ ],
+ "deviations": []
+}

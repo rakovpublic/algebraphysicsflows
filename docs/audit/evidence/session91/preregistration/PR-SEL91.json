@@ -1,0 +1,43 @@
+{
+ "id": "PR-SEL91",
+ "task": "T6540",
+ "frozen_before_results": true,
+ "tensor_catalogue_criteria": "every object already computed by S84-S90 operations that lives on L_x (or End L_x) at a native vertex x: include iff non-scalar and not fixed by all of u(5) = stab(x); per entry compute the commutant / stabiliser subalgebra in u(5) exactly over Q(i)",
+ "candidates": [
+  "Peirce / tripotent projectors of x",
+  "Clifford bilinears of the pure spinor x",
+  "edge centres X_y for A1 neighbours y",
+  "building-star subspaces N_y = L_x cap L_y and Q_y = L_x cap N_y^perp_h",
+  "transported covariance M (lives on the box, not on L_x: typed check)",
+  "S+ filtration pieces (Lambda^even L_x)"
+ ],
+ "star_frame": "for a native vertex x: the set {P_{N_y} : y an A1 neighbour of x in the native complex} of h-orthogonal projectors; the star-frame candidate is the finest common orthogonal decomposition of L_x into joint eigenspaces of the commutative or non-commutative algebra they generate; frame determined iff that decomposition is into 5 lines",
+ "full_building_star": "all A1 neighbours of x in the building (= all 3-planes N in L_x, Gr_C(3,5)); homogeneous under U(5)",
+ "stabiliser_protocol": [
+  "commutant dimension of {P_N} in gl(5,C) (= complexified stabiliser algebra)",
+  "centre of the commutant",
+  "connected stabiliser = unitary group of the commutant",
+  "phase torus = unitary centre",
+  "finite part = permutations of joint eigenlines preserving the set {P_N}"
+ ],
+ "equivariance": {
+  "symbolic": "naturality: the star of g.x is g.(star of x) for g in Spin(10) because N_y, Q_y, P_N are defined by intersections and h-orthogonal complements which commute with unitary g",
+  "random_tests": "seeded exact Gaussian-rational unitary (Cayley) conjugations of a vertex and its star, seed 91; tests only (Rule 63)"
+ },
+ "matching_candidates": [
+  "MATCHING_NATIVE[G_k] (S85 G_k matching)",
+  "MATCHING_NATIVE[fold address] (S85 fold address)",
+  "MATCHING_SUPPLIED"
+ ],
+ "locality_candidates": [
+  "star region R(x) = {x} cup A1-neighbours of x in its native complex",
+  "chamber set of x"
+ ],
+ "Q_type_alternatives": [
+  "REAL_2_PLANE_IN_REAL_FORM_R5",
+  "REAL_2_PLANE_IN_R10",
+  "COMPLEX_2_PLANE_IN_C5",
+  "OTHER"
+ ],
+ "Q_type_protocol": "read the S88-S90 Java definitions of L_x, N, Q (field of coefficients, closure under multiplication by i, Hermitian form h) and record field, dimension, inner product, projector type, complement type"
+}

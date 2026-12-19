@@ -1,0 +1,103 @@
+{
+ "id": "PR-GATE-26",
+ "task": "T6543",
+ "frozen_before_results": true,
+ "layers": [
+  "LOCAL",
+  "UPDATE",
+  "SELECTION_CASCADE",
+  "ORIENTATION",
+  "TRANSPORT_FIELD",
+  "FAMILY"
+ ],
+ "layer_codes": {
+  "0": "DERIVED",
+  "1": "CONDITIONAL (typed premises, certified)",
+  "2": "GRAPH_ONLY / UNDERDETERMINED / BLOCKED / NO_GO_SCOPED for the target",
+  "3": "CONTRADICTED"
+ },
+ "rule47_cap": "a layer whose only support is DECLARED, TRIVIAL_WITNESS, PREMISE_SUPPLIED or EXPLICIT_USER_DECISION is capped at CONDITIONAL (code >= 1)",
+ "labels": {
+  "A": "SM_STRUCT_DERIVED_OVER[I91]",
+  "B": "SM_STRUCT_CONDITIONAL[P*; Q*_91; L1..L4]",
+  "C": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "D": "SM_STRUCT_OBSTRUCTED"
+ },
+ "truth_table": [
+  "D if some layer = 3 and the run is not resource-limited",
+  "A if all layers = 0, empty premises, orientation global, comparator exact",
+  "B if all layers <= 1 and L1..L4 hold and Q*_91 is non-empty",
+  "SM_STRUCT_CONDITIONAL[P*; L1..L4] if all layers <= 1, L1..L4 hold, Q*_91 empty",
+  "C otherwise"
+ ],
+ "policies": {
+  "STRICT": "governing (AD-94); SELECTION layer from S89 L3 STRICT evaluation",
+  "SPLIT_ALL": "separate comparator record (AD-85 pending)"
+ },
+ "layer_sources_S91_tasks": {
+  "LOCAL": [
+   "T6630"
+  ],
+  "UPDATE": [
+   "T6557"
+  ],
+  "SELECTION_CASCADE": [
+   "T6599",
+   "T6588"
+  ],
+  "ORIENTATION": [
+   "T6639"
+  ],
+  "TRANSPORT_FIELD": [
+   "T6619",
+   "T6609"
+  ],
+  "FAMILY": [
+   "T6664"
+  ]
+ },
+ "diagram_from_verdicts": {
+  "TransitionState->selector": [
+   "T6558",
+   "T6559"
+  ],
+  "selector->update": [
+   "T6557"
+  ],
+  "update->retrigger": [
+   "T6563"
+  ],
+  "retrigger->history": [
+   "T6561",
+   "T6562"
+  ],
+  "history->D_FOLD": [
+   "T6580"
+  ],
+  "D_FOLD->two-fold A1 edge": [
+   "T6585",
+   "T6592"
+  ],
+  "history->orientation": [
+   "T6636",
+   "T6639"
+  ],
+  "coherence->NPU/A3": [
+   "T6589"
+  ],
+  "oriented edge->LOCAL SM": [
+   "T6630"
+  ],
+  "LOCAL->gauge field": [
+   "T6619"
+  ],
+  "LOCAL->Higgs/Yukawa": [
+   "T6685"
+  ],
+  "LOCAL->family": [
+   "T6664"
+  ]
+ },
+ "arrow_status_function": "status(arrow) = worst (max) status class over its source task verdicts, classes: 0 PROVEN, 1 CONDITIONAL, 2 BLOCKED, 3 UNDERDETERMINED, 4 NOT_DERIVED, 6 PATH_DEPENDENT / NO_GO_SCOPED",
+ "synthetic_cases": "the S89 synthetic gate cases plus: UPDATE conditional only (B), FAMILY index-only (layer 2 -> C), ORIENTATION obstructed (layer 2 -> C), provenance-capped layer (no A)"
+}

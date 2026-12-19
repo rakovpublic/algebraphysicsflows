@@ -1,0 +1,377 @@
+{
+ "task": "T6533",
+ "merge": "dd46ac1a4322f8edad3664ba2ea1844a0ad284cb",
+ "tree": "4f76e5bf52099f673db147299c3300d06ee86915",
+ "parents_ordered": [
+  "4e326c249dc6c83a61818dff963e57c2a3e8b5af",
+  "91b04eea1e95bdfb48bb0c0d371396c48c65ed64"
+ ],
+ "first_parent_is_public": true,
+ "second_parent_is_S90_RESULTS": true,
+ "strategy": "git merge --no-ff (ort), no -s ours",
+ "conflicts": [],
+ "tree_equals_S90_RESULTS_tree": true,
+ "merge_base": "ef199e8a49b26d3554a712a000dd391418e4354e",
+ "diff_vs_public": {
+  "files": 113,
+  "added": 20,
+  "modified": 92,
+  "deleted": 1
+ },
+ "restored_files": [
+  ".gitattributes",
+  "docs/audit/evidence/session90/TASK6361_PLUS_CHECK_INDEPENDENT.json",
+  "docs/audit/evidence/session90/TASK6361_PLUS_NARRATIVE_MAP.json",
+  "docs/audit/evidence/session90/TASK6361_PLUS_OPS_ROWS.json",
+  "docs/audit/evidence/session90/TASK6361_PLUS_STRUCT90.json",
+  "docs/audit/evidence/session90/TASK6361_PLUS_TASK_LEDGER.json",
+  "docs/audit/evidence/session90/TASK6361_PLUS_TELEMETRY.json",
+  "docs/audit/evidence/session90/TASK6361_PLUS_TYPED_GRAPH.json",
+  "docs/audit/evidence/session90/TASK6361_PLUS_VERIFY.json",
+  "docs/audit/evidence/session90/preregistration/PR-FAM90.json",
+  "docs/audit/evidence/session90/preregistration/PR-ORI90.json",
+  "docs/audit/evidence/session90/preregistration/PR-STATE90.json",
+  "docs/audit/evidence/session90/preregistration/PR-TRN90.json",
+  "docs/audit/evidence/session90/preregistration/PR-UPD90.json",
+  "tools/session90/check_independent90.py",
+  "tools/session90/ops90.tsv",
+  "tools/session90/register_ops90.py",
+  "tools/session90/reproduce90.sh",
+  "tools/session90/verify_session90.py",
+  "tools/session90/write_session90.py"
+ ],
+ "deleted_files": [
+  "pax_global_header"
+ ],
+ "modified_files": [
+  ".gitignore",
+  "docs/audit/evidence/session89/TASK6191_PLUS_ABLATION.json",
+  "docs/audit/evidence/session89/TASK6191_PLUS_TYPED_GRAPH.json",
+  "tools/hooks/pre-commit",
+  "tools/session73/check_pairs73.py",
+  "tools/session73/check_signs73.py",
+  "tools/session73/check_tree.py",
+  "tools/session73/preregister.py",
+  "tools/session73/records73.py",
+  "tools/session73/run_p1_stack.sh",
+  "tools/session73/verify_session73.py",
+  "tools/session73/write_session73.py",
+  "tools/session74/check_spectral74.py",
+  "tools/session74/check_spinor74.py",
+  "tools/session74/preregister.py",
+  "tools/session74/records74.py",
+  "tools/session74/register_ops74.py",
+  "tools/session74/run_p1_stack.sh",
+  "tools/session74/verify_session74.py",
+  "tools/session74/write_session74.py",
+  "tools/session75/check_independent75.py",
+  "tools/session75/preregister.py",
+  "tools/session75/provenance75.py",
+  "tools/session75/records75.py",
+  "tools/session75/register_ops75.py",
+  "tools/session75/verify_session75.py",
+  "tools/session75/write_session75.py",
+  "tools/session76/check_independent76.py",
+  "tools/session76/preregister.py",
+  "tools/session76/records76.py",
+  "tools/session76/register_ops76.py",
+  "tools/session76/upload_manifest.py",
+  "tools/session76/verify_session76.py",
+  "tools/session76/write_session76.py",
+  "tools/session77/check_independent77.py",
+  "tools/session77/preregister.py",
+  "tools/session77/records77.py",
+  "tools/session77/records77_ab.py",
+  "tools/session77/records77_dh.py",
+  "tools/session77/records77_head.py",
+  "tools/session77/register_ops77.py",
+  "tools/session77/upload_manifest.py",
+  "tools/session77/verify_session77.py",
+  "tools/session77/write_session77.py",
+  "tools/session78/check_independent78.py",
+  "tools/session78/preregister.py",
+  "tools/session78/records78.py",
+  "tools/session78/records78_ab.py",
+  "tools/session78/records78_dh.py",
+  "tools/session78/records78_head.py",
+  "tools/session78/register_ops78.py",
+  "tools/session78/upload_manifest.py",
+  "tools/session78/verify_session78.py",
+  "tools/session78/write_session78.py",
+  "tools/session79/check_independent79.py",
+  "tools/session79/preregister.py",
+  "tools/session79/records79.py",
+  "tools/session79/records79_ac.py",
+  "tools/session79/records79_dh.py",
+  "tools/session79/records79_head.py",
+  "tools/session79/register_ops79.py",
+  "tools/session79/upload_manifest.py",
+  "tools/session79/verify_session79.py",
+  "tools/session79/write_session79.py",
+  "tools/session80/check_independent80.py",
+  "tools/session80/preregister.py",
+  "tools/session80/records80.py",
+  "tools/session80/register_ops80.py",
+  "tools/session80/upload_manifest.py",
+  "tools/session80/verify_session80.py",
+  "tools/session80/write_session80.py",
+  "tools/session81/check_independent81.py",
+  "tools/session81/preregister.py",
+  "tools/session81/records81.py",
+  "tools/session81/register_ops81.py",
+  "tools/session81/upload_manifest.py",
+  "tools/session81/verify_session81.py",
+  "tools/session81/write_session81.py",
+  "tools/session82/check_independent82.py",
+  "tools/session82/preregister82.py",
+  "tools/session82/records82.py",
+  "tools/session82/register_ops82.py",
+  "tools/session82/reproduce82.sh",
+  "tools/session82/upload_manifest.py",
+  "tools/session82/verify_session82.py",
+  "tools/session82/write_session82.py",
+  "tools/session83/reproduce83.sh",
+  "tools/session84/reproduce84.sh",
+  "tools/session85/reproduce85.sh",
+  "tools/session86/reproduce86.sh",
+  "tools/session88/reproduce88.sh",
+  "tools/session89/write_session89.py"
+ ],
+ "public_changes_vs_merge_base": [
+  {
+   "path": "SESSION89_REPORT_T6191_PLUS.md",
+   "public_status_vs_base": "M",
+   "public_blob": "34f59046eede14f9d8c089edbac1d48bfbd4f9a1",
+   "merge_blob": "34f59046eede14f9d8c089edbac1d48bfbd4f9a1",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "SESSION90_HANDOFF.md",
+   "public_status_vs_base": "A",
+   "public_blob": "da7d6aadd4781cdecc58e45db9a120dba8d36501",
+   "merge_blob": "da7d6aadd4781cdecc58e45db9a120dba8d36501",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "SESSION90_REPORT_T6361_PLUS.md",
+   "public_status_vs_base": "A",
+   "public_blob": "83aee28d4548c49f08ae2916dd9c7153384adbfe",
+   "merge_blob": "83aee28d4548c49f08ae2916dd9c7153384adbfe",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/AUTHOR_DECISIONS_S90.json",
+   "public_status_vs_base": "A",
+   "public_blob": "f0e9794a8db9791a18c1262fbd36287b3e82f436",
+   "merge_blob": "f0e9794a8db9791a18c1262fbd36287b3e82f436",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/EDGE_TRANSPORT_S90.md",
+   "public_status_vs_base": "A",
+   "public_blob": "747b797fa295288ed3f4aceb4af45a40a4884bbe",
+   "merge_blob": "747b797fa295288ed3f4aceb4af45a40a4884bbe",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/ERRATA_S89_IN_S90.md",
+   "public_status_vs_base": "A",
+   "public_blob": "50792c9da303a3d1586a00ce436430322c956fd5",
+   "merge_blob": "50792c9da303a3d1586a00ce436430322c956fd5",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/FAMILY_CARRIER_S90.md",
+   "public_status_vs_base": "A",
+   "public_blob": "4403a8b8644e898bd50e38d2709d68f88fa5bf1b",
+   "merge_blob": "4403a8b8644e898bd50e38d2709d68f88fa5bf1b",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/FAMILY_S89.md",
+   "public_status_vs_base": "M",
+   "public_blob": "059d43b37af67f3863d26315b501d918f6d8e142",
+   "merge_blob": "059d43b37af67f3863d26315b501d918f6d8e142",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/FRAME_FREE_SELECTION_S90.md",
+   "public_status_vs_base": "A",
+   "public_blob": "e44fc3824d189f83e64f0331554a4bbbc31eb6ae",
+   "merge_blob": "e44fc3824d189f83e64f0331554a4bbbc31eb6ae",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/ORIENTATION_S90.md",
+   "public_status_vs_base": "A",
+   "public_blob": "32443e9d4099410c356e8aa5c91ce17e47929fc3",
+   "merge_blob": "32443e9d4099410c356e8aa5c91ce17e47929fc3",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/PROVENANCE_S90.md",
+   "public_status_vs_base": "A",
+   "public_blob": "c28584e842d941833fcf9d24ba2d47b342b60d11",
+   "merge_blob": "c28584e842d941833fcf9d24ba2d47b342b60d11",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/SELECTION_COHERENCE_S89.md",
+   "public_status_vs_base": "M",
+   "public_blob": "7336d1f3ad4b4da8069b2ab2433228984140e25d",
+   "merge_blob": "7336d1f3ad4b4da8069b2ab2433228984140e25d",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/SST89_LAYERED_STRUCTURAL_SM_THEOREM.md",
+   "public_status_vs_base": "M",
+   "public_blob": "32188491f2866d61fd17953efd3ec0920e2b3c4e",
+   "merge_blob": "32188491f2866d61fd17953efd3ec0920e2b3c4e",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/SST90_LAYERED_STRUCTURAL_SM_THEOREM.md",
+   "public_status_vs_base": "A",
+   "public_blob": "a899c73e8d31318717a546e1c067f6a2b2437ad9",
+   "merge_blob": "a899c73e8d31318717a546e1c067f6a2b2437ad9",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/audit/UPDATE_LAW_S90.md",
+   "public_status_vs_base": "A",
+   "public_blob": "9275ee8cc4d4f2addd00391bd9fed104ca70c40d",
+   "merge_blob": "9275ee8cc4d4f2addd00391bd9fed104ca70c40d",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "docs/prompts/SESSION90_PROMPT_T6361-T6530.md",
+   "public_status_vs_base": "A",
+   "public_blob": "c7939d9dc70948a24b0c1ae1e84a0d5021ce5407",
+   "merge_blob": "c7939d9dc70948a24b0c1ae1e84a0d5021ce5407",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "formal/session90/S90Certificates.lean",
+   "public_status_vs_base": "A",
+   "public_blob": "1b8588e1a8b7a5ec95a5930060e1ad3de24fffa7",
+   "merge_blob": "1b8588e1a8b7a5ec95a5930060e1ad3de24fffa7",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "formal/session90/S90NegativeControl2.lean",
+   "public_status_vs_base": "A",
+   "public_blob": "b4076655b0aa01a3e93c19574cce1d3030e229fd",
+   "merge_blob": "b4076655b0aa01a3e93c19574cce1d3030e229fd",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "formal/session90/S90NegativeControls.lean",
+   "public_status_vs_base": "A",
+   "public_blob": "269f57ead32c8ee3caa3c867718e76d1458492f5",
+   "merge_blob": "269f57ead32c8ee3caa3c867718e76d1458492f5",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java",
+   "public_status_vs_base": "M",
+   "public_blob": "fb2d68557ae04a2a362585295b5c97577f38f11f",
+   "merge_blob": "fb2d68557ae04a2a362585295b5c97577f38f11f",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession90Operations.java",
+   "public_status_vs_base": "A",
+   "public_blob": "8fa6813340d0df521da30283a19cb8076c884602",
+   "merge_blob": "8fa6813340d0df521da30283a19cb8076c884602",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java",
+   "public_status_vs_base": "M",
+   "public_blob": "b1b8fa00a89f3f0a3974bd25686dd0e23511dee9",
+   "merge_blob": "b1b8fa00a89f3f0a3974bd25686dd0e23511dee9",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session90Export.java",
+   "public_status_vs_base": "A",
+   "public_blob": "ebe6f0a483ae939514692e074eb479511798a1fc",
+   "merge_blob": "ebe6f0a483ae939514692e074eb479511798a1fc",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session90Family.java",
+   "public_status_vs_base": "A",
+   "public_blob": "8ca4f72cb353ec9470079a00d2c987c7abc3d112",
+   "merge_blob": "8ca4f72cb353ec9470079a00d2c987c7abc3d112",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session90Orientation.java",
+   "public_status_vs_base": "A",
+   "public_blob": "e474d3263a60212aa28eed676919934bd7a8e177",
+   "merge_blob": "e474d3263a60212aa28eed676919934bd7a8e177",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session90Spectral.java",
+   "public_status_vs_base": "A",
+   "public_blob": "aa393dfbbe3a179456c5a525c50ac7411e57baab",
+   "merge_blob": "aa393dfbbe3a179456c5a525c50ac7411e57baab",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session90Terminal.java",
+   "public_status_vs_base": "A",
+   "public_blob": "fdc3a2977112919ffce66f2c123243848b928505",
+   "merge_blob": "fdc3a2977112919ffce66f2c123243848b928505",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session90Transport.java",
+   "public_status_vs_base": "A",
+   "public_blob": "8d6c02443cdc082965fa19d7695197503138a129",
+   "merge_blob": "8d6c02443cdc082965fa19d7695197503138a129",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/main/java/mathematics/jordan/Session90Update.java",
+   "public_status_vs_base": "A",
+   "public_blob": "28fd2a212f8d41806b1925c4bb3abe4987546b63",
+   "merge_blob": "28fd2a212f8d41806b1925c4bb3abe4987546b63",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/test/java/mathematics/jordan/Session90CriticalDerivationTest.java",
+   "public_status_vs_base": "A",
+   "public_blob": "de7edb9da9015bd62582213c8453839d2325c643",
+   "merge_blob": "de7edb9da9015bd62582213c8453839d2325c643",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+   "public_status_vs_base": "M",
+   "public_blob": "c5df829feddd3ed2e43d1147bed3a57673f6a5d0",
+   "merge_blob": "c5df829feddd3ed2e43d1147bed3a57673f6a5d0",
+   "public_change_present_in_merge": true
+  },
+  {
+   "path": "mathematics-coverage.json",
+   "public_status_vs_base": "M",
+   "public_blob": "59e41f7bc9259af68db68bd16ae2b1b1851997b4",
+   "merge_blob": "59e41f7bc9259af68db68bd16ae2b1b1851997b4",
+   "public_change_present_in_merge": true
+  }
+ ],
+ "all_public_changes_retained": true,
+ "pax_global_header_present": false,
+ "gitattributes_present": true,
+ "s90_tools_present": [
+  "check_independent90.py",
+  "ops90.tsv",
+  "register_ops90.py",
+  "reproduce90.sh",
+  "verify_session90.py",
+  "write_session90.py"
+ ]
+}

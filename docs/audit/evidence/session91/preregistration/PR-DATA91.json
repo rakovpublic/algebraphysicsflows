@@ -1,0 +1,54 @@
+{
+ "id": "PR-DATA91",
+ "task": "T6538",
+ "frozen_before_results": true,
+ "LCG": {
+  "generator": "x -> (1103515245 x + 12345) mod 2^31, coordinate (x >> 16) mod 31, 12 draws per tetrahedron (vertex-major, x,y,z)",
+  "seed": 90,
+  "N_drawn": 4000,
+  "java_source": "Session90Update.lcgSample (GENERIC_N = 4000), unchanged since S90-RESULTS",
+  "sample_sha256": "0429d315fc3a7bface3e894183f87f3d9bd139653a11389d2bc68011fee9377f",
+  "hash_format": "sha256 of compact JSON list [[[x,y,z]x4]x4000]",
+  "exclusions": "degenerate tetrahedron (det = 0), tie in the first S-FRAME fold, degenerate shadow polygon (as Session90Update.step)",
+  "historical_counts_not_frozen_as_targets": "S90 reported 3977 non-degenerate, 139 strict U0/U1 disagreements — re-derived at T6565"
+ },
+ "W90": {
+  "coordinates": [
+   [
+    24,
+    14,
+    2
+   ],
+   [
+    20,
+    18,
+    20
+   ],
+   [
+    10,
+    30,
+    7
+   ],
+   [
+    12,
+    30,
+    9
+   ]
+  ],
+  "perturbation_protocol": "scale all coordinates by 1000 and add +1 or -1 to one coordinate at a time (24 perturbations); recompute exactly; stability = next folds under U0 and U1 unchanged and strict for all 24"
+ },
+ "TS89": {
+  "states": "BOX GRID multisets Session85Transition.multisets(d), d = 3 (84 states), d = 4 (210 states), extents in {1..7}; SIMP3-89 (Session89Cascade.simp3)",
+  "role": "historical regression and structural data set (AD-107)"
+ },
+ "historical_results_not_rerun": [
+  "S90 Th 1-7 proofs (cited)",
+  "S90 polar singularity on 258 edges (regression only at T6614)",
+  "S90 COMM/AFF/BODY candidate tables (cited, placement at T6556)",
+  "S89 LOCAL orientation tables",
+  "S89 L2 2^21 search (pool unchanged; no-change proof at T6670)",
+  "S88 EDGE-LEVI",
+  "S86 closure enumeration",
+  "k = 5 D-STRAT classification"
+ ]
+}

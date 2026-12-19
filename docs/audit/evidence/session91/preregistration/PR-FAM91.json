@@ -1,0 +1,27 @@
+{
+ "id": "PR-FAM91",
+ "task": "T6542",
+ "frozen_before_results": true,
+ "base": "Lambda(5) = U(5)/O(5) (compact, real dim 15)",
+ "fibre_candidates_by_Q_type": {
+  "COMPLEX_2_PLANE_IN_C5": "Gr_C(2,5)",
+  "REAL_2_PLANE_IN_REAL_FORM_R5": "Gr_R(2,5)",
+  "REAL_2_PLANE_IN_R10": "Gr_R(2,10)"
+ },
+ "associated_bundle": "E = U(5) x_{O(5)} G_Q -> U(5)/O(5) with the natural O(5) action on G_Q; existence: O(5) closed subgroup, U(5) -> U(5)/O(5) principal O(5)-bundle",
+ "operators": [
+  "vertical Dolbeault twisted by a homogeneous holomorphic bundle (only if fibre complex and action holomorphic)",
+  "vertical spin^c Dirac (only if vertical spin^c structure exists)"
+ ],
+ "index_criteria": "family index in K(B) or as a virtual representation; INDEX_WITH_MULTIPLICITY only with a vanishing/concentration theorem and an identification with the family representation; else INDEX_ONLY",
+ "forbidden_sources": [
+  "stabiliser cardinalities",
+  "orbit counts",
+  "history counts",
+  "label counts",
+  "dim N",
+  "Betti numbers",
+  "direct-sum decompositions alone"
+ ],
+ "not_frozen": "the Grassmannian is not chosen before T6573 resolves the Q type (Rule 66)"
+}

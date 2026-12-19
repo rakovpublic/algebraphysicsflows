@@ -1,0 +1,94 @@
+{
+ "task": "T6531",
+ "branch": "session91",
+ "head": {
+  "sha": "dd46ac1a4322f8edad3664ba2ea1844a0ad284cb",
+  "tree": "4f76e5bf52099f673db147299c3300d06ee86915",
+  "parents": [
+   "4e326c249dc6c83a61818dff963e57c2a3e8b5af",
+   "91b04eea1e95bdfb48bb0c0d371396c48c65ed64"
+  ],
+  "date": "2026-12-19 02:30:43 +0000",
+  "subject": "S91-MERGE (T6533): normal three-way merge (ort, no strategy override) of public ccdr-derivation-audit 4e326c24 with bundle-verified S90-RESULTS 91b04eea; merge base ef199e8a; restores tools/session90, docs/audit/evidence/session90, S90 PR files, S90-G2 writer fix, corrected S89 ABLATION/TYPED_GRAPH, .gitattributes and file modes; removes pax_global_header; resulting tree equals S90-RESULTS tree (all public changes were contained in S90-RESULTS)"
+ },
+ "public_origin": {
+  "sha": "4e326c249dc6c83a61818dff963e57c2a3e8b5af",
+  "tree": "02e6cb50ba7982ac26a9eb230c761b84682e0486",
+  "parents": [
+   "ef199e8a49b26d3554a712a000dd391418e4354e"
+  ],
+  "date": "2026-12-19 03:52:23 +0200",
+  "subject": "upd"
+ },
+ "origin_ref": "4e326c249dc6c83a61818dff963e57c2a3e8b5af",
+ "working_tree_status": "?? docs/audit/AUTHOR_DECISIONS_S91.json\n?? docs/audit/ERRATA_S90_IN_S91.md\n?? docs/audit/RULEBOOK_S91.json\n?? docs/audit/evidence/session91/\n?? docs/audit/inputs/\n?? docs/prompts/SESSION91_PROMPT_T6531-T6700.md\n?? tools/session91/",
+ "runtime": {
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "python": "Python 3.14.4",
+  "lean": "Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)"
+ },
+ "operation_count": {
+  "concrete_operations": 4553,
+  "CCDRFinitePath_operations": 1090,
+  "source": "mathematics-coverage.json"
+ },
+ "graph_counts_s90_typed_graph": {
+  "diagram_arrows": 12,
+  "typed_results": 15
+ },
+ "tracked_files": 16989,
+ "task_pointer": "T6531",
+ "log_graph": [
+  "*   dd46ac1a (HEAD -> session91, tag: S91-MERGE) S91-MERGE (T6533): normal three-way merge (ort, no strategy override) of public ccdr-derivation-audit 4e326c24 with bundle-verified S90-RESULTS 91b04eea; merge base ef199e8a; restores tools/session90, docs/audit/evidence/session90, S90 PR files, S90-G2 writer fix, corrected S89 ABLATION/TYPED_GRAPH, .gitattributes and file modes; removes pax_global_header; resulting tree equals S90-RESULTS tree (all public changes were contained in S90-RESULTS)",
+  "|\\  ",
+  "| * 91b04eea (tag: S90-RESULTS, tag: S90-FINAL, s90/session90, origin/session90, origin/HEAD, session90) S90-RESULTS: Session 90 evidence, independent checks, writer, verifier, Lean certificates, reports (T6361-T6530)",
+  "| * 39586669 (tag: S90-G2) S90-G2: fix tools/session89/write_session89.py (ablation verdict named column -> 522/18/396/24 of 960; Betti count column -> [1,1,1,2,2,2,2,2,1,1,1]; diagram names in Session89Terminal.ARROWS order, Java status codes, literal-coded arrows flagged); regenerate S89 report/audit docs/ABLATION/TYPED_GRAPH JSON from unchanged evidence",
+  "| * 0d2bafcc (tag: S90-FLOW) S90-FLOW: Session 90 operations (17) registered on CCDRFinitePath -> DAOModuleFlow -> catalog/coverage: update law (B), spectral flag + A1 bridge (C), orientation (D), polar transport + edge intertwiner (E), family carrier (F), ablation recount/topology/selection/typed outputs/diagram/SST-90/export (G,H)",
+  "| *   4b4a297d (tag: S90-MERGE) S90-MERGE: normal three-way merge (ort, no strategy override) of public ccdr-derivation-audit ef199e8a with bundle-authenticated S89-FINAL 86d1dc09; merge base 90169fc3; resulting tree 74269211 == S89-FINAL tree (git diff S89-FINAL empty): restores Session89 registration in CCDRFinitePathAlgebra, DAOModuleFlow (+128), concrete-catalog (+42), .gitattributes; removes pax_global_header (T6365-T6367)",
+  "| |\\  ",
+  "| | * 86d1dc09 (tag: S89-FINAL, s90/session89, origin/session89, session89) S89-FINAL: SESSION89_REPORT_T6191_PLUS.md (28 tables, 170 task verdicts generated from committed JSON) and SESSION89_HANDOFF.md; next T6361",
+  "| | * 45f4a075 (tag: S89-VERIFY) S89-VERIFY: verify_session89 12/12 PASS, mutants 22/22 killed, CI_NOT_RUN; telemetry: focused Maven 7/0, regression Maven 140/0 (15:08), check_independent 27/27, Lean 4.15 core HornKernel89 (12) + LocalSM89 (5) exit 0 with negative control; pre-existing all1880 NPE reproduced on S88 base",
+  "| | * 2d63dbdd (tag: S89-RESULTS) S89-RESULTS: comparator v2.1 phase after frozen hashes (LOCAL 3/3, flow 144/144); terminal STRICT SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*], SPLIT_ALL SM_STRUCT_CONDITIONAL[P*; Q*; L1..L4]; check_independent89 27/27 PASS; 9 audit docs + split TASK6191_PLUS JSONs (write_session89.py); reproduce89.sh; Lean header maxRecDepth (op rows unchanged except timings)",
+  "| | * b79de23f (tag: S89-FLOW) S89-FLOW: Session 89 Blocks B-F implementation (Session89Local/Cascade/Selection/Fields/Terminal/Export; 42 CCDRFinitePath ops registered, catalogue + coverage); flow phase evidence written before comparator: LOCAL hashes (local-sm-89 o=0/1, central-cut-89), 12 P*-driven role-object runs (selector 64 / cascade 81 edges, digests equal), semantics, ops rows, formal/session89 Lean; errata renumbered F1-F6; Session89CriticalDerivationTest (6 tests)",
+  "| | *   f8a4fd3f (tag: S89-PREREG) S89-PREREG: merge live ccdr-derivation-audit 90169fc3 (metadata-only diff vs S88-FINAL: 88 mode changes, .gitattributes deleted, .gitignore -3, pax header; content kept from S88-FINAL) + Session 89 preregistration (PR-B89, PR-SEM89, PR-CAS89, PR-LOCAL89, PR-FLOW89, PR-CMP89, PR-GATE-24; AD-76..91; 170-task ledger/DAG; errata E1-E5); Session87 void (AD-86 default)",
+  "| | |\\  ",
+  "| | * | 4d529a4d (tag: S88-FINAL, s90/session88, origin/session88, session88) S88-FINAL: Session 88 T6021-T6190 (170 tasks) — SST-88 = SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*] (STRICT); focused 8/0, regression 134/0, independent 24/24, verify 29/29 + 22/22 mutants; next T6191",
+  "| | * | 5eafe312 (tag: S88-VERIFY) S88-VERIFY: regression Maven Tests run 134, Failures 0 (693 s); verify_session88 29/29 PASS, mutations 22/22; check_independent88 24/24"
+ ],
+ "rulebook": "docs/audit/RULEBOOK_S91.json",
+ "session90_audit": {
+  "task": "T6531",
+  "tracked_in_repository_history": false,
+  "tracked_paths": [],
+  "status": "NOT_TRACKED_IN_REPOSITORY: supplied as a workspace input; imported at docs/audit/inputs/Session90_audit.md",
+  "workspace_path": "co-scientist-outputs/CCDR Standard Model derivation audit/Session90_audit.md",
+  "sha256": "3a42d2df88c8b7bb21c7058fc52736c68a9a5f64245d8d414c62ee13c8d1ce1f",
+  "imported_path": "docs/audit/inputs/Session90_audit.md",
+  "findings": [
+   "H1",
+   "H2",
+   "H3",
+   "H4",
+   "H5",
+   "H6",
+   "H7",
+   "H8"
+  ]
+ },
+ "predating_texts": {
+  "paragraph_index": "0-based index of <w:p> elements in word/document.xml",
+  "CCDR_v7_10_EN.docx": {
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 120,
+   "text": "Selection statement. Among the (k−1) candidate spatial directions, the k → k−1 reduction folds the direction of least matter occupancy — the direction along which the region’s substance, particles, and content are most sparsely distributed. Equivalently, and provably so under the bridging proposition below, it folds the direction whose removal yields the lowest area-to-volume ratio of the resulting (k−1)-configuration, i.e. the smallest isoperimetric deformation from the round ball. This is the directional companion of §3.6: §3.6 chose the shape, §3.7.2 chooses the axis, by the same holographic-efficiency logic.",
+   "sha256": "b556de52319ff4f479b0126ed9d1b573a3927dede16536ae062c702f084867cf"
+  },
+  "Synthesis_v3_9_EN.docx": {
+   "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+   "paragraph": 655,
+   "text": "Among the (k−1) candidate spatial directions the reduction folds the one of least matter occupancy U_a = ∫ (ρ_matter + (c_W/G_k) W_k) · ω_a (CCDR §3.7.2). Under the self-extent correlation — matter content swells geometric extent, registered as OP19 — this coincides with the direction whose removal yields the lowest area-to-volume ratio of the residual configuration, so the same holographic-efficiency logic that §3.6 uses to fix the boundary shape now fixes the axis. Applied across the cascade, the direction folded last — at the terminal 5 → 4 step that produced our slice — is the most-occupied, hence largest-radius, surviving extra direction; its orientation sets 3+1D chirality (§21.9.3) and its KK modes are the lightest (P-A31).",
+   "sha256": "b4d2e883e25f39eac6e6058968939327e5236de71b0b4ae26d152076e31dc66e"
+  }
+ }
+}

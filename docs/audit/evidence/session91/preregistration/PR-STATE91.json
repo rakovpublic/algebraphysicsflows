@@ -1,0 +1,57 @@
+{
+ "id": "PR-STATE91",
+ "task": "T6539",
+ "frozen_before_results": true,
+ "CascadeState": {
+  "K": "geometric body: convex hull of integer points in Q^d (polytope), updated by K' = F(K) (shadow)",
+  "mu": "transported physical measure: finite positive Radon measure on K, represented exactly either by finitely many atoms (mass, point) or by a uniform-on-simplex piece (mass, vertices) and its pushforwards",
+  "mass": "total mass m(mu) kept in the state (finite-measure branch); probability measures are the slice m = 1",
+  "M": "M(mu) = (1/m) int (x - xbar)(x - xbar)^T dmu, xbar = (1/m) int x dmu (normalised by mass; mass recorded separately)",
+  "h": "ordered fold history (list of folded coordinate axes, oldest first)",
+  "ReferenceMeasure": "u_K = normalised Lebesgue measure on K; stored separately, never written into mu"
+ },
+ "read_sets": [
+  "K_ONLY",
+  "MU_ONLY",
+  "M_ONLY",
+  "HISTORY_ONLY",
+  "K_AND_MU",
+  "MU_AND_HISTORY",
+  "K_MU_M_H"
+ ],
+ "branch": "FINITE_POSITIVE_RADON (mass kept); probability branch obtained by m = 1; no source fixes m = 1 (Synthesis 3.9 para 655 gives a density, not a probability)",
+ "update_class": "maps U from finite positive Radon measures on K to those on K' = F(K), K compact metrisable, F continuous (linear coordinate projection)",
+ "hypotheses": {
+  "AFFINE_MAP": "U(sum a_i mu_i) = sum a_i U(mu_i) for finite convex combinations (finite-measure branch: positive combinations)",
+  "WEAK_STAR_CONTINUOUS": "mu_n -> mu weak* (against C(K)) implies U(mu_n) -> U(mu) weak* (against C(K'))",
+  "DIRAC_COMPATIBLE": "U(c delta_x) = c delta_{F(x)} for all x in K, c > 0"
+ },
+ "countermodel_protocols": {
+  "affinity": "K = [0,1], F = id, nu = delta_0, U(mu) = (1 - v(mu)) mu + v(mu) nu, v = variance; exact pair (delta_0, delta_1) at weight 1/2",
+  "continuity": "K = [0,1], F = id, U(mu) = mu_at + mu_na(K) nu, nu = delta_0; atomic approximations mu_n = (1/n) sum delta_{(i - 1/2)/n} -> Lebesgue; test function f(x) = x",
+  "dirac": "U_eps(mu) = (1 - eps) F_# mu + eps m(mu) nu, eps = 1/10, nu a fixed measure on K'; test on a point x with F(x) not in a point where nu = delta_F(x)",
+  "lcg_comparison": "next-fold comparison of U_eps with nu = reference measure u_{K'} on the frozen LCG sample"
+ },
+ "source_provenance": {
+  "STATE_TYPE": "EXPLICIT_USER_DECISION (AD-104)",
+  "AFFINE_MAP": "to be classified at T6555-T6557",
+  "WEAK_STAR_CONTINUOUS": "to be classified",
+  "DIRAC_COMPATIBLE": "quote search in CCDR v7.10 para 120 and Synthesis v3.9 para 655 (T6555); no quote is invented"
+ },
+ "selectors": {
+  "S-FRAME_mu": "argmin_a M(mu)_aa (reads MU)",
+  "S-FRAME_K": "argmin_a cov(u_K)_aa (reads K via the reference measure)",
+  "AREA_VOLUME_K": "argmin_a perimeter/area of the shadow pi_a(K) (reads K; NUMERICAL comparisons of sums of square roots)",
+  "S-EIG-1": "eigenspace of the lowest eigenvalue of M(mu) (reads MU)"
+ },
+ "update_candidates_to_place": [
+  "U0",
+  "U1",
+  "U2",
+  "U½",
+  "U-NONE",
+  "U-RESTRICT",
+  "U-RECOMPUTE",
+  "U-ISO-RELAX"
+ ]
+}

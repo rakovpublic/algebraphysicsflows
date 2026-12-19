@@ -1,0 +1,338 @@
+{
+ "session": 91,
+ "checks": [
+  {
+   "check": "B1 barycentric finite core: projected atoms reproduce the compressed moments, mass and affinity (own random measures)",
+   "area": "B",
+   "independent": [
+    true,
+    true
+   ],
+   "java": [
+    true,
+    true
+   ],
+   "pass": true
+  },
+  {
+   "check": "B2 affinity countermodel: mean U(mu) = 3/8 vs affine 1/2; U(delta_x) = delta_x",
+   "area": "B",
+   "independent": [
+    "3/8",
+    "1/2",
+    true
+   ],
+   "java": [
+    "3/8",
+    "1/2",
+    true
+   ],
+   "pass": true
+  },
+  {
+   "check": "B2 weak* countermodel: atomic integrals (n+1)/(2n) -> 1/2, U(Lebesgue) integral 0",
+   "area": "B",
+   "independent": [
+    [
+     "1",
+     "3/4",
+     "11/20",
+     "101/200",
+     "1001/2000"
+    ],
+    "0",
+    "1/2"
+   ],
+   "java": [
+    [
+     "1",
+     "3/4",
+     "11/20",
+     "101/200",
+     "1001/2000"
+    ],
+    "0",
+    "1/2"
+   ],
+   "pass": true
+  },
+  {
+   "check": "B2 Dirac countermodel: Var U_eps(delta_x) = eps Var u + eps(1-eps)(x - Eu)^2 > 0",
+   "area": "B",
+   "independent": [
+    true,
+    true
+   ],
+   "java": [
+    true,
+    true
+   ],
+   "pass": true
+  },
+  {
+   "check": "C1 Q type: dim_R Gr_C(2,5) = 2*2*3*... = dim U(5) - dim U(2) - dim U(3); dim Lambda(5) = 15; Gr_R(2,5) dim 6, non-orientable (n odd); stabiliser u(3)+u(2) dim 13",
+   "area": "C",
+   "independent": [
+    12,
+    12,
+    15,
+    6,
+    true,
+    13
+   ],
+   "java": [
+    12,
+    12,
+    15,
+    6,
+    true,
+    13
+   ],
+   "pass": true
+  },
+  {
+   "check": "C2 star stabiliser at complex 7: some subgroup of S5 has (order, pair orbits, fixed lines) = Java; Pi != S5",
+   "area": "C",
+   "independent": [
+    true,
+    true
+   ],
+   "java": [
+    true,
+    true
+   ],
+   "pass": true
+  },
+  {
+   "check": "C2 star stabiliser at complex 15: some subgroup of S5 has (order, pair orbits, fixed lines) = Java; Pi != S5",
+   "area": "C",
+   "independent": [
+    true,
+    true
+   ],
+   "java": [
+    true,
+    true
+   ],
+   "pass": true
+  },
+  {
+   "check": "C2 full stabiliser order = 2^5 x |Pi| (torus discrete part x Pi), per frame vertex",
+   "area": "C",
+   "independent": [
+    192,
+    768
+   ],
+   "java": [
+    192,
+    768
+   ],
+   "pass": true
+  },
+  {
+   "check": "D1 Fock group: order 2^4 * 5! = 1920 with kernel 16 and image S5 (index 2 in W(B5))",
+   "area": "D",
+   "independent": [
+    1920,
+    1920
+   ],
+   "java": [
+    1920,
+    1920
+   ],
+   "pass": true
+  },
+  {
+   "check": "D1 triangle element: monomial +-1, chi1 = prod eps = -1, sgn pi = -1 => group = twisted ker(chi1 chi2), not standard W(D5); trace 3 (audit prediction 1)",
+   "area": "D",
+   "independent": [
+    true,
+    -1,
+    -1,
+    true,
+    3
+   ],
+   "java": [
+    true,
+    -1,
+    -1,
+    true,
+    3
+   ],
+   "pass": true
+  },
+  {
+   "check": "D1 twisted subgroup ~ W(D5) abstractly: -I central with chi1(-I) = -1 (n = 5 odd) so W(B5) = W(D5) x {+-I}",
+   "area": "D",
+   "independent": [
+    -1,
+    true
+   ],
+   "java": [
+    -1,
+    true
+   ],
+   "pass": true
+  },
+  {
+   "check": "D2 triangle classes sum and b1 = E - V + C",
+   "area": "D",
+   "independent": [
+    94,
+    65
+   ],
+   "java": [
+    94,
+    65
+   ],
+   "pass": true
+  },
+  {
+   "check": "E1 overlaps: line-graph pairs, 2x, 4x, charts 2E, star intersections (distance <= 2)",
+   "area": "E",
+   "independent": [
+    350,
+    700,
+    1400,
+    258,
+    177
+   ],
+   "java": [
+    350,
+    700,
+    1400,
+    258,
+    177
+   ],
+   "pass": true
+  },
+  {
+   "check": "E1 overlap counts agree with matching-91 (incidence = E, region = distance <= 2)",
+   "area": "E",
+   "independent": [
+    129,
+    177
+   ],
+   "java": [
+    129,
+    177
+   ],
+   "pass": true
+  },
+  {
+   "check": "E2 SRC = non-bipartite complexes, HT = complexes with a vertex of degree >= 3; vertices of degree >= 3; triangles",
+   "area": "E",
+   "independent": [
+    14,
+    13,
+    58,
+    94
+   ],
+   "java": [
+    14,
+    13,
+    58,
+    94
+   ],
+   "pass": true
+  },
+  {
+   "check": "F1 chi(O(k)) k = 0..3 (Weyl dimension of (k,k,0,0,0)); chi(O(-k)) = 0 k = 1..4 (singular rho-shift)",
+   "area": "F",
+   "independent": [
+    [
+     "1",
+     "10",
+     "50",
+     "175"
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "java": [
+    [
+     1,
+     10,
+     50,
+     175
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "F2 Betti numbers of Gr_C(2,5) from the Gaussian binomial [5 choose 2]_q; Euler characteristic",
+   "area": "F",
+   "independent": [
+    [
+     1,
+     1,
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    10
+   ],
+   "java": [
+    [
+     1,
+     1,
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    10
+   ],
+   "pass": true
+  },
+  {
+   "check": "F3 S+ = Lambda^even(Q + N) rank (Q rank 2, N rank 3)",
+   "area": "F",
+   "independent": 16,
+   "java": 16,
+   "pass": true
+  },
+  {
+   "check": "S90 Th 5 scope: S90 polar zero on 258/258 orth representatives vs Session 91 native 4/258 (relabelled, not regularised)",
+   "area": "S90",
+   "independent": [
+    258,
+    true
+   ],
+   "java": [
+    258,
+    true
+   ],
+   "pass": true
+  }
+ ],
+ "n": 19,
+ "passed": 19,
+ "not_rechecked": [
+  {
+   "item": "Levi reducibility per component (16/17) and CX86-PENCIL irreducibility",
+   "reason": "needs the native vertex fibres L_x (Spin(10) spinor machinery); covered by Maven test Session91CriticalDerivationTest.blockDTransport only"
+  },
+  {
+   "item": "H^1(Gr_C(2,5), Hom(N, Q)) = 1",
+   "reason": "BWB for a non-line bundle not reimplemented here; MODULO AD-83"
+  },
+  {
+   "item": "LCG next-fold changes 8/3977 under U_eps",
+   "reason": "uses the frozen LCG sample through Java; the inequality Var > 0 is checked symbolically (B2)"
+  }
+ ]
+}

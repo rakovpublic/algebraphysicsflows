@@ -1,0 +1,14 @@
+{
+ "id": "PR-ORI91",
+ "task": "T6542",
+ "frozen_before_results": true,
+ "overlaps": {
+  "INCIDENCE": "unordered pairs of distinct oriented edges sharing a vertex",
+  "STAR": "pairs of distinct vertices in one complex whose star regions R(x), R(x') intersect",
+  "TRANSPORT": "pairs of consecutive oriented edges (x->y, y->z), x != z, along which Phi is composable",
+  "CHART": "edges carrying both an orientation datum of Lambda^2 z_e and centre data (X_x, X_y)"
+ },
+ "centre_transport": "test whether Phi_xy maps X_x-data to X_y-data (on L via the induced action on End L) and whether the edge orientation of z_e = span(X_x, X_y) is carried to the next edge",
+ "monodromy": "sign of the orientation transition along triangle paths and fundamental cycles; trivial / Z2 / undefined",
+ "flip_label": "FLIP_INNER[Spin(10) ambient] unless a derived gauge group realises the flip"
+}

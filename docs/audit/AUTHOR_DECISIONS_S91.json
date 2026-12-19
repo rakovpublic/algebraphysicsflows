@@ -1,0 +1,315 @@
+{
+ "session": 91,
+ "tasks": "T6531-T6700",
+ "date": "2026-12-19",
+ "governing_policy": "STRICT (AD-94)",
+ "AD-85": "PENDING_AUTHOR (separate SPLIT_ALL record)",
+ "adoption": "nothing adopted; AD-97 NOT YET",
+ "carried": {
+  "AD-1..AD-75": "carried with recorded answers (AD-41 STRICT; AD-47/51/57/64/65/70 NOT YET; AD-75 NO; AD-58 S-FRAME primary; AD-59 no grouping; AD-60 FSB conditional only; AD-61 projection != connection; AD-62 listed OG+ bundles native)",
+  "AD-76..AD-84": "YES as recorded",
+  "AD-86": "Session 87 void",
+  "AD-87": "Stream T reopened",
+  "AD-92..AD-96": "answered in S90 (see AUTHOR_DECISIONS_S90.json)",
+  "AD-94": "STRICT governs",
+  "AD-97": "NOT YET (nothing adopted)"
+ },
+ "audit_findings_binding": [
+  "H1 public 4e326c24 dropped tools/evidence session90 and reverted G2 fix",
+  "H2 source zip 2899/16989 files",
+  "H3 prereg after FLOW",
+  "H4 diagram coherence->NPU/A3 PROVEN vs T6242/T6420",
+  "H5 vacuous overlap consistency; FLIP_IS_GAUGE -> FLIP_INNER[Spin(10) ambient]",
+  "H6 U(1)-only X_GAUGE residual understated",
+  "H7 family carrier frame-free by construction",
+  "H8 11/83 star tasks non-terminal"
+ ],
+ "audit_predictions": [
+  "R2: vertex-fibre intertwiner transport on 16-label Fock model has holonomy group of order 1920 = |W(D5)|, permutation image S5, independent of edge phases"
+ ],
+ "decisions": [
+  {
+   "id": "AD-76",
+   "question": "X23a in base theory B as the AD-2 definition",
+   "default": "YES; report both variants",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-77",
+   "question": "Yukawa requires a flow-produced scalar doublet",
+   "default": "YES; otherwise NOT_DERIVED",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-78",
+   "question": "General A1-edge transitivity theorem required",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-79",
+   "question": "L2 requires proof objects / universal soundness",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-80",
+   "question": "Imported X10/X22/X23b keep exact source scope",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-81",
+   "question": "Direct sums excluded as family evidence",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-82",
+   "question": "U(1) normalisation from native lattice",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-83",
+   "question": "BWB stays MODULO unless formalised",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-84",
+   "question": "DERIVED requires all outputs from B alone",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-85",
+   "question": "Uniform alg/Lorentz split of every field atom (SEL_B, X_TENSOR_SECT)",
+   "default": "YES; report STRICT and SPLIT_ALL side by side",
+   "status": "PENDING_AUTHOR",
+   "origin": "S87/S88",
+   "note": "recorded separately from AD-94; SPLIT_ALL evaluated as a separate comparator record"
+  },
+  {
+   "id": "AD-86",
+   "question": "Session 87 never run (prompt became S88): declare void",
+   "default": "YES; bundles carry session80..86, 88, 89",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit"
+  },
+  {
+   "id": "AD-87",
+   "question": "Reopen Stream T as the cascade-derivation stream (structural scope)",
+   "author_answer": "YES (author instruction 18 Dec 2026, incorporating GPT cascade recommendations)",
+   "consequence": "Block C: five cascade theorems; outcomes SEQUENTIAL_CASCADE_DERIVED / _CONDITIONAL[Q*] / SEQUENTIAL_RULE_ONLY; MULTI_DIM_EVENT_READING separate; HC unchanged; numerology firewall kept",
+   "status": "ANSWERED"
+  },
+  {
+   "id": "AD-88",
+   "question": "May the cascade arrow orient A1 edges (standard vs flipped hypercharge)?",
+   "default": "Evaluate as reading; ORIENTED_BY[cascade] native only if F_k and D_FOLD native/derived",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit"
+  },
+  {
+   "id": "AD-89",
+   "question": "Evaluate frame-free S-EIG-1 (simple lowest eigenvector of M_ab) as frame-covariant form of verbatim S-FRAME",
+   "default": "Evaluate as reading; not adopted; S-FRAME primary (AD-58)",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit"
+  },
+  {
+   "id": "AD-90",
+   "question": "X_TENSOR^alg (DERIVED_OVER[I88]) enters B89; pool keeps X_TENSOR^Lorentz only",
+   "default": "YES; S88 pool reported as variant",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit"
+  },
+  {
+   "id": "AD-91",
+   "question": "Fold-reflection transport r_m r_n as candidate native connection",
+   "default": "Candidate only; must pass rule-22 / AD-61 criteria",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit",
+   "note": "Fold-reflection transport is now CONNECTION_NO_GO_SCOPED (S89); the no-go is kept by AD-95."
+  },
+  {
+   "id": "AD-92",
+   "question": "State the LOCAL theorem with an explicit orientation datum",
+   "answer": "YES",
+   "consequence": "LOCAL_SM_DERIVED_OVER[B89_scoped + e_A1 + o]; reversal (e,o) -> (e,o_bar); o is never suppressed.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-93",
+   "question": "Keep Q* = {F_UPDATE, D_FOLD, H_UNIQUE, CLIFFOLD} conditional; pursue a forced-update theorem and a countermodel family",
+   "answer": "YES",
+   "consequence": "Counterexamples count only if they satisfy every source-derived condition; U-RESTRICT is not promoted.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-94",
+   "question": "Governing clause policy",
+   "answer": "STRICT",
+   "consequence": "STRICT (SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]) governs; SPLIT_ALL is reported separately. AD-85 stays pending and is recorded separately.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-95",
+   "question": "Keep the fold-reflection no-go and investigate alternative transports",
+   "answer": "YES",
+   "consequence": "Polar transport first; a failure must name the missing structure.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-96",
+   "question": "Frame-free history carrier before any equivariant index",
+   "answer": "YES",
+   "consequence": "Keep genuine chronological order; the index needs a multiplicity theorem.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-97",
+   "question": "Adopt new premises (U-RESTRICT, an orientation reading, polar transport, a history-count family)",
+   "answer": "NOT YET",
+   "consequence": "Nothing is adopted.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-98",
+   "question": "Evaluate SPECTRAL-FLAG (k-step plane = E_{<=k}(M) under U-RESTRICT + S-EIG-1) as a reading",
+   "default": "Evaluate as a reading; it counts toward H_UNIQUE only if the update is UPDATE_FORCED.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90"
+  },
+  {
+   "id": "AD-99",
+   "question": "Measure mu_k as a candidate CascadeState component, with pushforward (F_k)_# mu_k as an update candidate",
+   "default": "Candidate only, and only with a predating quote that supports a measure; otherwise UPDATE_STATE_UNDEFINED[measure].",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90"
+  },
+  {
+   "id": "AD-100",
+   "question": "ORIENTATION_TORSOR[local system] as an acceptable LOCAL-layer form if no native section exists",
+   "default": "YES as a terminal form, provided consistency on overlaps is proved; not an adoption.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90",
+   "note": "S91: overlap consistency must be non-vacuous (S90 T6440 had 0 overlaps; erratum H5)."
+  },
+  {
+   "id": "AD-101",
+   "question": "Restate X_GAUGE as a centre-valued link-field residual if the edge isomorphisms form a Levi-centre torsor (EDGE-INTERTWINER)",
+   "default": "YES as a statement of the residual; no adoption.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90",
+   "note": "S91: residual must include non-abelian links relative to the intertwiner (rule 59, erratum H6)."
+  },
+  {
+   "id": "AD-102",
+   "question": "DF-SPEC (spectral fold dictionary) as a D_FOLD candidate",
+   "default": "Candidate only, frozen in PR-UPD90, with a TARGET_SHAPED audit.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90",
+   "note": "S90: DF-SPEC not definable natively (only scalar invariant forms); reopened only if a non-scalar native tensor is found."
+  },
+  {
+   "id": "AD-103",
+   "question": "Narrative-evidence verification as an acceptance criterion (report number != JSON fails the session)",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90",
+   "note": "S91: extended by rule 64 (diagram statuses must agree with T-verdicts)."
+  },
+  {
+   "id": "AD-104",
+   "question": "State type of the cascade",
+   "answer": "AFF for mu_k, BODY for K_k, no conflation",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "consequence": "CascadeState = (K, mu, M, h); K' = F(K); mu' = F_# mu; M from transported mu; reference measure separate",
+   "provenance": "EXPLICIT_USER_DECISION"
+  },
+  {
+   "id": "AD-105",
+   "question": "Accept D_FOLD == choice of Q subset L_x, dim Q = 2",
+   "answer": "YES, as a reduction",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "consequence": "D_FOLD is parameterised by a choice of Q; it has not been shown to select Q natively"
+  },
+  {
+   "id": "AD-106",
+   "question": "Universal triangle plane equality",
+   "answer": "NO; YES to typed composability and defined holonomy",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "consequence": "comparison maps allowed; flatness optional"
+  },
+  {
+   "id": "AD-107",
+   "question": "Replace TS89 by LCG + W90",
+   "answer": "NO globally; YES for the update subproblem",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "consequence": "both data sets retained and frozen"
+  },
+  {
+   "id": "AD-108",
+   "question": "May the native building star reduce U(5) to its Weyl stabiliser?",
+   "default": "Evaluate as a reading; native only if AD-62 and Rule 63 pass",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  },
+  {
+   "id": "AD-109",
+   "question": "Is Phi_xy = id_N (+) T_xy the composable candidate?",
+   "default": "Candidate only; must pass all tests",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  },
+  {
+   "id": "AD-110",
+   "question": "If canonical holonomy has no Levi reduction, unify X_GAUGE and D_FOLD residuals?",
+   "default": "YES as a residual statement; no adoption",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  },
+  {
+   "id": "AD-111",
+   "question": "Use Lambda(5) and the correct Q-space for a compact family carrier?",
+   "default": "Candidate only; Rule 66 and Rule 70 apply",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  },
+  {
+   "id": "AD-112",
+   "question": "Bundle-authoritative release and public-tree verification?",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  }
+ ],
+ "source_input": "co-scientist-outputs/CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S91.json (workspace) + AD-104..112 from the S91 prompt"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "PR-TRN91",
+ "task": "T6541",
+ "frozen_before_results": true,
+ "transport_L": "Phi_xy = id on N_xy = L_x cap L_y, (+) T_xy : Q_x -> Q_y with Q_x = L_x cap N_xy^perp_h; T_xy the unique-up-to-scalar complex-linear map with q(w, T w) = 0 for all w in Q_x (Segre / beta-plane map of the Clifford quadratic form q); on the S90 orthogonal representatives T_xy agrees with sigma o j up to scalar (checked)",
+ "phase_convention": "T_xy normalised by a declared Gaussian-rational representative; phases e^{i theta_e} per unoriented edge, reverse edge Phi_yx := Phi_xy^{-1}; phase-1 holonomies are reported as convention-dependent; statements are reported only if phase-invariant or generic-phase",
+ "transport_Splus": "Hom_h(S+_x, S+_y) computed as the intertwiner space of the stabiliser algebras; a lift exists iff Phi_xy is in the image of Spin(10) -> SO(10) restricted to the edge; obstruction recorded otherwise",
+ "comparison_maps": [
+  "HERMITIAN_POLAR (P_{Q'} restricted to Q, then polar part)",
+  "LAMBDA2_LINE (Lambda^2 Q -> Lambda^2 Q' via the pairing of the lines)",
+  "PHI_INDUCED (Phi along the third edge)"
+ ],
+ "cycle_basis": "spanning forest by BFS from the lowest vertex index of each component; fundamental cycles of the non-tree edges",
+ "holonomy_outputs": [
+  "full group (generators, exact traces, finite/infinite)",
+  "central phase kernel",
+  "permutation image on recovered lines (if a frame exists)",
+  "signed-permutation image (if real Witt frame and signs exist)"
+ ],
+ "levi_classes": {
+  "A": "vertex gauge transformations Phi' = g_y Phi g_x^-1",
+  "B": "torsor representatives (edge phases)",
+  "C": "additional independent G_SM links (extra structure, not native)"
+ },
+ "tests": [
+  "seven S90 transport tests",
+  "identity path",
+  "reverse edge",
+  "associativity",
+  "path composability",
+  "phase consistency",
+  "triangle holonomy definedness"
+ ],
+ "fock_model": "16 labels = even subsets of {0..4}; edges = labels differing by a 2-subset; transport by the same Segre rule; tested before the native complex",
+ "not_frozen": "the holonomy group, its order and the permutation image are outputs, not targets (the audit prediction 1920 / W(D5) / S5 is a hypothesis under test)"
+}

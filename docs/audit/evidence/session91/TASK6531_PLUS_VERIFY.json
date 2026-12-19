@@ -1,0 +1,471 @@
+{
+ "session": 91,
+ "n": 54,
+ "passed": 54,
+ "mutants": 34,
+ "killed": 34,
+ "checks": [
+  {
+   "rule": "R55",
+   "check": "ledger has exactly T6531..T6700, one verdict each",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R55",
+   "check": "star set equals the frozen plan (92)",
+   "pass": true,
+   "detail": "92"
+  },
+  {
+   "rule": "R55",
+   "check": "every star task has a terminal class and no unresolved / unmet label",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R55",
+   "check": "Java star discipline row (diagram-91 #6682): 83/83, 0 violations",
+   "pass": true,
+   "detail": "['83', '83', '0']"
+  },
+  {
+   "rule": "R55",
+   "check": "ledger rule55_violations empty",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R56",
+   "check": "S91-PREREG is an ancestor of S91-FLOW",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R56",
+   "check": "S91-PREREG changes nothing under groupimp/src/main",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R56",
+   "check": "all seven PR files frozen_before_results and committed in S91-PREREG",
+   "pass": true,
+   "detail": "['PR-DATA91', 'PR-FAM91', 'PR-GATE-26', 'PR-ORI91', 'PR-SEL91', 'PR-STATE91', 'PR-TRN91']"
+  },
+  {
+   "rule": "R56",
+   "check": "FLOW carries the implementation (src/main changes > 0)",
+   "pass": true,
+   "detail": "11"
+  },
+  {
+   "rule": "R60",
+   "check": "orientation overlaps non-empty (#6621 counts > 0, #empty = 0)",
+   "pass": true,
+   "detail": "['1400', '350', '177', '700', '258', '0']"
+  },
+  {
+   "rule": "R60",
+   "check": "selection overlaps non-empty (matching-91 #6587)",
+   "pass": true,
+   "detail": "['129', '177', '129', '0']"
+  },
+  {
+   "rule": "R60",
+   "check": "independent overlap recount agrees (check_independent E1)",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "R61",
+   "check": "zip union manifest equals the tree (path, mode, blob)",
+   "pass": true,
+   "detail": "(17046, 17046)"
+  },
+  {
+   "rule": "R61",
+   "check": "public-tree check: public ref fails, candidate passes",
+   "pass": true,
+   "detail": "(True, True)"
+  },
+  {
+   "rule": "R61",
+   "check": "bundle verifies and carries session80-86, 88-91 refs",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R64",
+   "check": "diagram arrows recomputed from S91 ledger classes (worst over sources, missing = NOT_DERIVED)",
+   "pass": true,
+   "detail": "[1, 1, 0, 6, 1, 1, 6, 1, 1, 6, 4, 3]"
+  },
+  {
+   "rule": "R64",
+   "check": "every arrow source is a Session 91 task",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "rule": "R64",
+   "check": "STRUCT91 arrows equal the recomputed classes",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "rule": "R64",
+   "check": "STRICT layers recomputed (worst + Rule 47 cap) equal Java",
+   "pass": true,
+   "detail": "[1, 1, 6, 6, 6, 3]"
+  },
+  {
+   "rule": "R64",
+   "check": "SPLIT_ALL layers recomputed equal Java",
+   "pass": true,
+   "detail": "[1, 1, 6, 6, 6, 3]"
+  },
+  {
+   "rule": "R64",
+   "check": "STRICT gate code recomputed equals gate-91 #16674 and STRUCT91",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "R64",
+   "check": "SPLIT_ALL reported separately, does not govern, AD-85 pending",
+   "pass": true,
+   "detail": "False"
+  },
+  {
+   "rule": "R65",
+   "check": "forbidden-source scan: 0 forbidden sources, family numbers from the Bott character only",
+   "pass": true,
+   "detail": "['4', '4', '0']"
+  },
+  {
+   "rule": "R65",
+   "check": "no family multiplicity promoted: FAMILY layer and T6664 not class 0 while the multiplicity code is index-only",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "R70",
+   "check": "vertical family conditions: elliptic vertical Dolbeault on the complex route, no vertical spin^c on the real route",
+   "pass": true,
+   "detail": "('1', '0')"
+  },
+  {
+   "rule": "R70",
+   "check": "index without multiplicity theorem is not PROVEN (T6652 class != 0)",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R66",
+   "check": "Q type established on all vertices and traversals (tensor-catalogue #6573)",
+   "pass": true,
+   "detail": "['81', '81', '81', '81', '258', '258']"
+  },
+  {
+   "rule": "R66",
+   "check": "every q_type_dependent task depends transitively on T6573",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R66",
+   "check": "family carrier T6642 depends on T6573",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R67",
+   "check": "full STAR-FRAME stabiliser order = 2^5 |Pi| at each frame vertex",
+   "pass": true,
+   "detail": "[('6', '192'), ('24', '768')]"
+  },
+  {
+   "rule": "R67",
+   "check": "building stabiliser not assumed S5 (|Pi| != 120)",
+   "pass": true,
+   "detail": "['6', '24']"
+  },
+  {
+   "rule": "R68",
+   "check": "full holonomy, phase kernel and permutation image reported separately",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R68",
+   "check": "Fock order = permutation image x sign kernel (not hardcoded)",
+   "pass": true,
+   "detail": "['1920', '1920', '120', '16']"
+  },
+  {
+   "rule": "R68",
+   "check": "Fock group identified correctly: twisted (all elements prod eps = sgn pi), not standard W(D5)",
+   "pass": true,
+   "detail": "('960', '1920')"
+  },
+  {
+   "rule": "R68",
+   "check": "independent W(B5) argument agrees (check_independent D1)",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R69",
+   "check": "Levi reduction reported per component with witness and class-C extra structure (holonomy-91 #6609)",
+   "pass": true,
+   "detail": "['2', '2', '3', '1', '16', '0']"
+  },
+  {
+   "rule": "R69",
+   "check": "TRANSPORT_FIELD layer not PROVEN while a Levi-irreducible witness exists",
+   "pass": true,
+   "detail": "('1', 6)"
+  },
+  {
+   "rule": "NARR",
+   "check": "every narrative entry resolves to its JSON value",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "NARR",
+   "check": "report has 45 numbered tables and STRICT terminal from STRUCT91",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "NARR",
+   "check": "handoff sets next pointer T6701",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "REG",
+   "check": "ops89/90/91 registered, flow-reachable, catalogued, coverage records",
+   "pass": true,
+   "detail": "77 ops; missing []"
+  },
+  {
+   "rule": "REG",
+   "check": "every Session 91 op exported with certificate rows",
+   "pass": true,
+   "detail": "18"
+  },
+  {
+   "rule": "REG",
+   "check": "every Java verdict source is a registered Session 91 op",
+   "pass": true,
+   "detail": "117"
+  },
+  {
+   "rule": "READ",
+   "check": "CascadeState declares 7 read sets (cascade-state-91 #16546) as frozen in PR-STATE91",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "rule": "PROV",
+   "check": "every ledger entry carries a known provenance",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "PROV",
+   "check": "UPDATE: T6557 EXPLICIT_USER_DECISION (AD-104), T6551 THEOREM",
+   "pass": true,
+   "detail": "('EXPLICIT_USER_DECISION', 'THEOREM')"
+  },
+  {
+   "rule": "PROV",
+   "check": "Rule 47: no class-0 layer rests only on weak provenance",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "PROV",
+   "check": "ledger classes of Java tasks equal the Java verdicts",
+   "pass": true,
+   "detail": "117"
+  },
+  {
+   "rule": "RUN",
+   "check": "independent checks all pass",
+   "pass": true,
+   "detail": "(19, 19)"
+  },
+  {
+   "rule": "RUN",
+   "check": "Lean: certificates check, every negative control fails",
+   "pass": true,
+   "detail": "{'S91Certificates.lean': 0, 'S91NegativeControl1.lean': 1, 'S91NegativeControl2.lean': 1, 'S91NegativeControl3.lean': 1}"
+  },
+  {
+   "rule": "RUN",
+   "check": "focused Maven exit 0, 0 failures / errors",
+   "pass": true,
+   "detail": "(7, 0)"
+  },
+  {
+   "rule": "RUN",
+   "check": "regression chunks S70-S91 exit 0",
+   "pass": true,
+   "detail": "{'s70_79': 0, 's80_86': 0, 's88_91': 0}"
+  },
+  {
+   "rule": "RUN",
+   "check": "CI reported as CI_NOT_RUN",
+   "pass": true,
+   "detail": "CI_NOT_RUN"
+  },
+  {
+   "rule": "NARR",
+   "check": "committed documents equal a fresh writer run (no hand edits)",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "mutations": [
+  {
+   "target": "ledger has exactly T6531..T6700, one verdict each",
+   "killed": true
+  },
+  {
+   "target": "star set equals the frozen plan (92)",
+   "killed": true
+  },
+  {
+   "target": "every star task has a terminal class and no unresolved / unmet label",
+   "killed": true
+  },
+  {
+   "target": "Java star discipline row (diagram-91 #6682): 83/83, 0 violations",
+   "killed": true
+  },
+  {
+   "target": "ledger rule55_violations empty",
+   "killed": true
+  },
+  {
+   "target": "S91-PREREG is an ancestor of S91-FLOW",
+   "killed": true
+  },
+  {
+   "target": "S91-PREREG changes nothing under groupimp/src/main",
+   "killed": true
+  },
+  {
+   "target": "all seven PR files frozen_before_results and committed in S91-PREREG",
+   "killed": true
+  },
+  {
+   "target": "orientation overlaps non-empty (#6621 counts > 0, #empty = 0)",
+   "killed": true
+  },
+  {
+   "target": "selection overlaps non-empty (matching-91 #6587)",
+   "killed": true
+  },
+  {
+   "target": "zip union manifest equals the tree (path, mode, blob)",
+   "killed": true
+  },
+  {
+   "target": "public-tree check: public ref fails, candidate passes",
+   "killed": true
+  },
+  {
+   "target": "diagram arrows recomputed from S91 ledger classes (worst over sources, missing = NOT_DERIVED)",
+   "killed": true
+  },
+  {
+   "target": "every arrow source is a Session 91 task",
+   "killed": true
+  },
+  {
+   "target": "STRICT layers recomputed (worst + Rule 47 cap) equal Java",
+   "killed": true
+  },
+  {
+   "target": "SPLIT_ALL layers recomputed equal Java",
+   "killed": true
+  },
+  {
+   "target": "STRICT gate code recomputed equals gate-91 #16674 and STRUCT91",
+   "killed": true
+  },
+  {
+   "target": "SPLIT_ALL reported separately, does not govern, AD-85 pending",
+   "killed": true
+  },
+  {
+   "target": "forbidden-source scan: 0 forbidden sources, family numbers from the Bott character only",
+   "killed": true
+  },
+  {
+   "target": "no family multiplicity promoted: FAMILY layer and T6664 not class 0 while the multiplicity code is index-only",
+   "killed": true
+  },
+  {
+   "target": "index without multiplicity theorem is not PROVEN (T6652 class != 0)",
+   "killed": true
+  },
+  {
+   "target": "Q type established on all vertices and traversals (tensor-catalogue #6573)",
+   "killed": true
+  },
+  {
+   "target": "full STAR-FRAME stabiliser order = 2^5 |Pi| at each frame vertex",
+   "killed": true
+  },
+  {
+   "target": "building stabiliser not assumed S5 (|Pi| != 120)",
+   "killed": true
+  },
+  {
+   "target": "Fock order = permutation image x sign kernel (not hardcoded)",
+   "killed": true
+  },
+  {
+   "target": "Fock group identified correctly: twisted (all elements prod eps = sgn pi), not standard W(D5)",
+   "killed": true
+  },
+  {
+   "target": "TRANSPORT_FIELD layer not PROVEN while a Levi-irreducible witness exists",
+   "killed": true
+  },
+  {
+   "target": "every narrative entry resolves to its JSON value",
+   "killed": true
+  },
+  {
+   "target": "ops89/90/91 registered, flow-reachable, catalogued, coverage records",
+   "killed": true
+  },
+  {
+   "target": "UPDATE: T6557 EXPLICIT_USER_DECISION (AD-104), T6551 THEOREM",
+   "killed": true
+  },
+  {
+   "target": "ledger classes of Java tasks equal the Java verdicts",
+   "killed": true
+  },
+  {
+   "target": "Lean: certificates check, every negative control fails",
+   "killed": true
+  },
+  {
+   "target": "focused Maven exit 0, 0 failures / errors",
+   "killed": true
+  },
+  {
+   "target": "CI reported as CI_NOT_RUN",
+   "killed": true
+  }
+ ]
+}
