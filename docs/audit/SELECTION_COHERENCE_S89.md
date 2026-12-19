@@ -32,4 +32,4 @@ There are 12 P*-driven role-object runs: selector route 64 edges, cascade route 
 | orientation_datum | ORIENTATION-FREE |
 | ideal_root_data | ORIENTATION-SENSITIVE |
 
-Ablation: 960 cells = UNCHANGED 80, CHANGED 80, UNDEFINED 80, STATUS 80. S88 had 576 cells and 0 CHANGED, because its ablation was name-keyed (F1).
+Ablation: 960 cells = UNCHANGED 522, CHANGED 18, UNDEFINED 396, STATUS 24. S88 had 576 cells and 0 CHANGED, because its ablation was name-keyed (F1).

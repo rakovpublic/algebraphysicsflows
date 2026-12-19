@@ -11,6 +11,6 @@ Status: **FAMILY: UNDERDETERMINED[C_ext u C_label]; history carrier NO_GO_SCOPED
 | history multiplicity | PROVEN_AND_IMPLEMENTED | each label has 2 histories differing only by order; all A1 |
 | common F | NOT_DERIVED | no common F constructed (row 26317) |
 | [FAM] | UNDERDETERMINED[C_ext u C_label] | fam-terminal-89 row 2 1 0 0; no literal count (rule 42) |
-| Betti | FINITE_CERTIFICATE_CHECKED | Schubert Betti numbers of the S+ dot orbit [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] (sum 16, palindromic) |
+| Betti | FINITE_CERTIFICATE_CHECKED | Schubert Betti numbers of the S+ dot orbit [1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 1] (sum 16, palindromic) |
 
 No family count is read from a premise name or a literal (rule 42), and no index is used as a multiplicity (rule 38).

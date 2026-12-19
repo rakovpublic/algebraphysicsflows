@@ -18,15 +18,15 @@ Cascade-to-SM diagram:
 
 | arrow | status |
 |---|---|
-| B89 -> oriented A1 edge | CONDITIONAL |
-| oriented edge -> endpoint cut [1:-5]/[5:-1] | UNDERDETERMINED |
-| cut -> SM16 per orientation | CONDITIONAL |
-| S-FRAME selector -> fold plane | NOT_DERIVED |
-| fold plane -> two-fold A1 edge | CONDITIONAL |
-| update F_UPDATE -> next selector | DERIVED |
-| retrigger -> cascade continuation | CONDITIONAL |
-| history -> plane (H_UNIQUE) | DERIVED |
-| D_FOLD -> plane at A1 | DERIVED |
-| coherence -> NPU/A3 | NOT_DERIVED |
-| fold transport -> X_GAUGE connection | NO_GO_SCOPED |
-| families -> F (3) | UNDERDETERMINED |
+| TransitionState->selector | CONDITIONAL/READING |
+| selector->update | UNDERDETERMINED |
+| update->retrigger | CONDITIONAL/READING |
+| retrigger->history | PATH_DEPENDENT/NO_GO_SCOPED |
+| history->D_FOLD | CONDITIONAL/READING |
+| D_FOLD->two-fold A1 edge | PROVEN (literal in S89 Java; superseded by cascade-diagram-90) |
+| history->orientation | CONDITIONAL/READING (literal in S89 Java; superseded by cascade-diagram-90) |
+| coherence->NPU/A3 | PROVEN |
+| oriented edge->LOCAL SM | PROVEN |
+| LOCAL->gauge field | PATH_DEPENDENT/NO_GO_SCOPED |
+| LOCAL->Higgs/Yukawa | NOT_DERIVED (literal in S89 Java; superseded by cascade-diagram-90) |
+| LOCAL->family | UNDERDETERMINED (literal in S89 Java; superseded by cascade-diagram-90) |

@@ -1,5 +1,7 @@
 # SESSION 89 REPORT — T6191–T6360
 
+> **Regenerated in Session 90 (T6501).** The earlier rendering of this report printed the ablation as 80/80/80/80 (writer counted the output index), the Betti numbers as their degrees, and diagram arrows under names that did not match `Session89Terminal.ARROWS`. Those renderings are superseded; the numbers below are recomputed from the unchanged S89 evidence rows. See `SESSION90_COMPARATOR_AUDIT.md`.
+
 **Overall SST-89 terminal (STRICT, binding-provisional): `SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]`.** SPLIT_ALL alternative: `SM_STRUCT_CONDITIONAL[P*; Q*; L1..L4]`, provisional while AD-85 is pending. Scope: local gauge-and-fermion representation theorem; this is not a full SM derivation. The code assigns the terminal (PR-GATE-24).
 
 Layers: LOCAL `LOCAL_SM_DERIVED_OVER[B89_scoped+oriented-edge]`; CASCADE `SEQUENTIAL_CASCADE_CONDITIONAL[F_UPDATE,D_FOLD,H_UNIQUE,CLIFFOLD]`; SELECTION: STRICT GRAPH_ONLY; SPLIT_ALL CONDITIONAL (provisional, AD-85 pending); FIELD: X_GAUGE CONNECTION_NO_GO_SCOPED[label-edge fold transport]; SEL_B^alg CONDITIONAL[SEL_B]; SEL_B^Lorentz BLOCKED; Higgs NOT_DERIVED; X_TENSOR^Lorentz BLOCKED; FAMILY: UNDERDETERMINED[C_ext u C_label]; history carrier NO_GO_SCOPED[frame dependent].
@@ -212,7 +214,7 @@ Six quantities per reading (no equivalences inferred):
 | B | CLIFFOLD,D_FOLD,H_UNIQUE,SEL_B,X23a,X_GAUGE,X_TENSOR_SECT,MULT_F_3,F_UPDATE | GRAPH_ONLY | CONDITIONAL |
 
 ## 18. Ablation
-ablation-89: 960 cells = UNCHANGED 80 / CHANGED 80 / UNDEFINED 80 / STATUS 80; computed by re-running the flow without the atom. S88: 576 cells, 0 CHANGED (name-keyed, F1). S89: 960 cells, 80 CHANGED.
+ablation-89: 960 cells = UNCHANGED 522 / CHANGED 18 / UNDEFINED 396 / STATUS 24; computed by re-running the flow without the atom. S88: 576 cells, 0 CHANGED (name-keyed, F1). S89: 960 cells, 18 CHANGED.
 
 | output | class |
 |---|---|
@@ -323,18 +325,18 @@ R89 ledger 10 / 4 / 8; gate v24 27 cells; STRUCT89 54 rows.
 ## 24. Cascade-to-SM diagram
 | arrow | status |
 |---|---|
-| B89 -> oriented A1 edge | CONDITIONAL |
-| oriented edge -> endpoint cut [1:-5]/[5:-1] | UNDERDETERMINED |
-| cut -> SM16 per orientation | CONDITIONAL |
-| S-FRAME selector -> fold plane | NOT_DERIVED |
-| fold plane -> two-fold A1 edge | CONDITIONAL |
-| update F_UPDATE -> next selector | DERIVED |
-| retrigger -> cascade continuation | CONDITIONAL |
-| history -> plane (H_UNIQUE) | DERIVED |
-| D_FOLD -> plane at A1 | DERIVED |
-| coherence -> NPU/A3 | NOT_DERIVED |
-| fold transport -> X_GAUGE connection | NO_GO_SCOPED |
-| families -> F (3) | UNDERDETERMINED |
+| TransitionState->selector | CONDITIONAL/READING |
+| selector->update | UNDERDETERMINED |
+| update->retrigger | CONDITIONAL/READING |
+| retrigger->history | PATH_DEPENDENT/NO_GO_SCOPED |
+| history->D_FOLD | CONDITIONAL/READING |
+| D_FOLD->two-fold A1 edge | PROVEN (literal in S89 Java; superseded by cascade-diagram-90) |
+| history->orientation | CONDITIONAL/READING (literal in S89 Java; superseded by cascade-diagram-90) |
+| coherence->NPU/A3 | PROVEN |
+| oriented edge->LOCAL SM | PROVEN |
+| LOCAL->gauge field | PATH_DEPENDENT/NO_GO_SCOPED |
+| LOCAL->Higgs/Yukawa | NOT_DERIVED (literal in S89 Java; superseded by cascade-diagram-90) |
+| LOCAL->family | UNDERDETERMINED (literal in S89 Java; superseded by cascade-diagram-90) |
 
 ## 25. Formalisation and imported theorems
 Lean 4.15.0 (elan, core only, no Mathlib) (core only, no Mathlib): HornKernel89.lean exit 0 (12 theorems); LocalSM89.lean exit 0 (5 theorems). Status CHECKED[Lean core decide]. Imported (MODULO): Cartan–Killing, Borel–Weil–Bott, Kostant, Cartan pure spinors, Witt.
@@ -427,9 +429,9 @@ Lean 4.15.0 (elan, core only, no Mathlib) (core only, no Mathlib): HornKernel89.
 | 6273 | ★ | L2 cascade kernel | PROVEN_AND_IMPLEMENTED | L2: A 2097152 subsets, 135680 entailing, 6 minimal, min 5; B 4194304 subsets, 6 minimal, min 6; compat 524288/30720, 4 minimal, min 5 |
 | 6274 | ★ | L1–L4 recomputation | GRAPH_ONLY[STRICT] | L1-L4 recomputed for A/B x STRICT/SPLIT_ALL: STRICT 6/6 GRAPH_ONLY (Lorentz / field-content clauses undefined in M89); SPLIT_ALL 6/6 CONDITIONAL (provisional, AD-85) |
 | 6275 | ★ | Cascade constructs edge | CONDITIONAL[F_UPDATE, D_FOLD, H_UNIQUE, CLIFFOLD] | sm-flow-89: cascade route constructs edges from 81 labels; digests equal to the selector route (64 edges) |
-| 6276 | ★ | Non-circular ablation | PROVEN_AND_IMPLEMENTED | ablation-89: 960 cells = UNCHANGED 80 / CHANGED 80 / UNDEFINED 80 / STATUS 80; computed by re-running the flow without the atom |
+| 6276 | ★ | Non-circular ablation | PROVEN_AND_IMPLEMENTED | ablation-89: 960 cells = UNCHANGED 522 / CHANGED 18 / UNDEFINED 396 / STATUS 24; computed by re-running the flow without the atom |
 | 6277 | ★ | Recomputed output classes | PROVEN_AND_IMPLEMENTED | output classes computed from runs (orientationSensitive by edge reversal): [1, 2, 1, 1, 0, 2, 0, 1, 0, 0, 2, 1] |
-| 6278 |  | Ablation comparison | RECORDED | S88: 576 cells, 0 CHANGED (name-keyed, F1). S89: 960 cells, 80 CHANGED |
+| 6278 |  | Ablation comparison | RECORDED | S88: 576 cells, 0 CHANGED (name-keyed, F1). S89: 960 cells, 18 CHANGED |
 | 6279 |  | Selection-role relations | RECORDED | selection-role relations: SELECTOR, EDGE_DOMAIN, FOLD_REFLECTION, FOLD_DICTIONARY, HISTORY_COHERENCE, UPDATE |
 | 6280 |  | Global coherence | CONDITIONAL[NPU] | global coherence: NPU holds everywhere in 4 of 16 complexes; elsewhere conditional |
 | 6281 | ★ | Global orientation section | ORIENTATION_FREE_Z2 | orientation-cover-89: 129 edges / 258 oriented, native cocycle 0, line graph 350, H^1 rank 238, 17 components; SRC reading obstructed in 14 complexes, HT in 13 (ORIENTATION_OBSTRUCTED for those readings) |
@@ -473,7 +475,7 @@ Lean 4.15.0 (elan, core only, no Mathlib) (core only, no Mathlib): HornKernel89.
 | 6319 |  | Nil-module highest weights | MODULO[Borel-Weil-Bott] | nil-module highest weights regressed |
 | 6320 |  | Kostant H¹ | MODULO[Kostant] | Kostant H^1 regressed |
 | 6321 |  | Equivariant index | OPEN | equivariant index not computed in S89 (rule 38: index is not multiplicity) |
-| 6322 |  | Edge-flag variety | FINITE_CERTIFICATE_CHECKED | Schubert Betti numbers of the S+ dot orbit [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] (sum 16, palindromic) |
+| 6322 |  | Edge-flag variety | FINITE_CERTIFICATE_CHECKED | Schubert Betti numbers of the S+ dot orbit [1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 1] (sum 16, palindromic) |
 | 6323 |  | Rule 35/38 audit | PASS | rule 35/38 audit: no index used as multiplicity, no declared count used (F4 fixed) |
 | 6324 |  | Register Block F operations | PROVEN_AND_IMPLEMENTED | Block F ops registered (fam-cext-89, fam-label-89, fam-history-89, fam-terminal-89) |
 | 6325 |  | Independent Python family cross-check | PASS | check_independent89 I11 |
