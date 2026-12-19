@@ -1,0 +1,65 @@
+{
+ "id": "PR-GATE-28",
+ "task": "T6883",
+ "frozen_before_results": true,
+ "layers": [
+  "RANK_IDENTIFIABILITY",
+  "LOCAL_MAP",
+  "CAPACITY",
+  "A3",
+  "Q_CARRIER",
+  "ORIENTATION",
+  "BUNDLE_CONNECTION",
+  "SPECTRAL_TRIPLE",
+  "FAMILY"
+ ],
+ "layer_codes": {
+  "0": "DERIVED",
+  "1": "CONDITIONAL",
+  "2": "UNDERDETERMINED / BLOCKED / NO_GO_SCOPED / PREMISE",
+  "3": "CONTRADICTED"
+ },
+ "rule47_cap": "a layer supported only by DECLARED / TRIVIAL_WITNESS / PREMISE_SUPPLIED / EXPLICIT_USER_DECISION is capped at CONDITIONAL",
+ "labels": {
+  "A": "SM_STRUCT_DERIVED_OVER[I93]",
+  "B": "SM_STRUCT_CONDITIONAL[P*; Q*; L1..L4]",
+  "C": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "D": "SM_STRUCT_OBSTRUCTED"
+ },
+ "truth_table": [
+  "D if some layer = 3",
+  "A if all layers = 0",
+  "B if all layers <= 1",
+  "C otherwise"
+ ],
+ "policies": {
+  "STRICT": "governing (AD-94)",
+  "SPLIT_ALL": "separate (AD-85 pending)"
+ },
+ "diagram": [
+  "TransitionState->event class/rank",
+  "event class/rank->local map",
+  "local map->selector",
+  "selector->update",
+  "update->cascade",
+  "cascade->A3",
+  "A3->Q carrier",
+  "Q carrier->orientation",
+  "orientation->bundle/connection",
+  "bundle/connection->spectral triple",
+  "spectral triple->family"
+ ],
+ "synthetic_cases": [
+  "all 0 -> A",
+  "one 1 -> B",
+  "one 2 -> C",
+  "one 3 -> D",
+  "all 1 -> B",
+  "mixed 2 -> C"
+ ],
+ "negative_controls": [
+  "capped layer not A",
+  "missing verdict -> 2",
+  "single 1 not A"
+ ]
+}

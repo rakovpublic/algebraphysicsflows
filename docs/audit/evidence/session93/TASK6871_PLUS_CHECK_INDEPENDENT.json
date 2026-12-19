@@ -1,0 +1,1188 @@
+{
+ "session": 93,
+ "checks": [
+  {
+   "check": "D0 frozen box sets TS89 (d3, d4) and TS92 (d5, d6)",
+   "area": "D",
+   "independent": [
+    84,
+    210,
+    462,
+    924
+   ],
+   "java": [
+    84,
+    210,
+    462,
+    924
+   ],
+   "pass": true
+  },
+  {
+   "check": "B1 telescoping: direct ratio = product of stage ratios in every order (d = 3..6, c = 1, 2)",
+   "area": "B",
+   "independent": {
+    "(3, 1)": [
+     756,
+     756
+    ],
+    "(3, 2)": [
+     756,
+     756
+    ],
+    "(4, 1)": [
+     8400,
+     8400
+    ],
+    "(4, 2)": [
+     8400,
+     8400
+    ],
+    "(5, 1)": [
+     43890,
+     43890
+    ],
+    "(5, 2)": [
+     43890,
+     43890
+    ],
+    "(6, 1)": [
+     182952,
+     182952
+    ],
+    "(6, 2)": [
+     182952,
+     182952
+    ]
+   },
+   "java": {
+    "(3, 1)": [
+     756,
+     756
+    ],
+    "(3, 2)": [
+     756,
+     756
+    ],
+    "(4, 1)": [
+     8400,
+     8400
+    ],
+    "(4, 2)": [
+     8400,
+     8400
+    ],
+    "(5, 1)": [
+     43890,
+     43890
+    ],
+    "(5, 2)": [
+     43890,
+     43890
+    ],
+    "(6, 1)": [
+     182952,
+     182952
+    ],
+    "(6, 2)": [
+     182952,
+     182952
+    ]
+   },
+   "pass": true
+  },
+  {
+   "check": "B2 admissible realisations (intermediate chi >= 1 before each further stage), direct records r >= 2",
+   "area": "B",
+   "independent": {
+    "(3, 1)": [
+     252,
+     252
+    ],
+    "(3, 2)": [
+     252,
+     96
+    ],
+    "(4, 1)": [
+     2100,
+     2100
+    ],
+    "(4, 2)": [
+     2100,
+     403
+    ],
+    "(5, 1)": [
+     11550,
+     11550
+    ],
+    "(5, 2)": [
+     11550,
+     262
+    ],
+    "(6, 1)": [
+     51744,
+     51744
+    ],
+    "(6, 2)": [
+     51744,
+     230
+    ]
+   },
+   "java": {
+    "(3, 1)": [
+     252,
+     252
+    ],
+    "(3, 2)": [
+     252,
+     96
+    ],
+    "(4, 1)": [
+     2100,
+     2100
+    ],
+    "(4, 2)": [
+     2100,
+     403
+    ],
+    "(5, 1)": [
+     11550,
+     11550
+    ],
+    "(5, 2)": [
+     11550,
+     262
+    ],
+    "(6, 1)": [
+     51744,
+     51744
+    ],
+    "(6, 2)": [
+     51744,
+     230
+    ]
+   },
+   "pass": true
+  },
+  {
+   "check": "B3 unit 4-cube direct rank-2 ratio (c = 1) = 2",
+   "area": "B",
+   "independent": "2",
+   "java": "2",
+   "pass": true
+  },
+  {
+   "check": "B4 premise-independence box counts d5 / d6 (TS92)",
+   "area": "B",
+   "independent": [
+    462,
+    924
+   ],
+   "java": [
+    462,
+    924
+   ],
+   "pass": true
+  },
+  {
+   "check": "B5 d = 4 endpoint cap: TS89 d4 boxes",
+   "area": "B",
+   "independent": 210,
+   "java": 210,
+   "pass": true
+  },
+  {
+   "check": "B6 K4 axial branch tr A^3 = p(n-p)(n-2p)n (n = 2..6)",
+   "area": "B",
+   "independent": [
+    [
+     2,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     6
+    ],
+    [
+     3,
+     2,
+     -6
+    ],
+    [
+     4,
+     1,
+     24
+    ],
+    [
+     4,
+     2,
+     0
+    ],
+    [
+     4,
+     3,
+     -24
+    ],
+    [
+     5,
+     1,
+     60
+    ],
+    [
+     5,
+     2,
+     30
+    ],
+    [
+     5,
+     3,
+     -30
+    ],
+    [
+     5,
+     4,
+     -60
+    ],
+    [
+     6,
+     1,
+     120
+    ],
+    [
+     6,
+     2,
+     96
+    ],
+    [
+     6,
+     3,
+     0
+    ],
+    [
+     6,
+     4,
+     -96
+    ],
+    [
+     6,
+     5,
+     -120
+    ]
+   ],
+   "java": [
+    [
+     2,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     6
+    ],
+    [
+     3,
+     2,
+     -6
+    ],
+    [
+     4,
+     1,
+     24
+    ],
+    [
+     4,
+     2,
+     0
+    ],
+    [
+     4,
+     3,
+     -24
+    ],
+    [
+     5,
+     1,
+     60
+    ],
+    [
+     5,
+     2,
+     30
+    ],
+    [
+     5,
+     3,
+     -30
+    ],
+    [
+     5,
+     4,
+     -60
+    ],
+    [
+     6,
+     1,
+     120
+    ],
+    [
+     6,
+     2,
+     96
+    ],
+    [
+     6,
+     3,
+     0
+    ],
+    [
+     6,
+     4,
+     -96
+    ],
+    [
+     6,
+     5,
+     -120
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "D1 KK area ratio at G_(D-r) = G_D/(c^r prod l) equals S/(c^r(S - sum x))",
+   "area": "D",
+   "independent": [
+    [
+     1,
+     74592,
+     74592
+    ],
+    [
+     2,
+     74592,
+     74592
+    ]
+   ],
+   "java": [
+    [
+     1,
+     74592,
+     74592
+    ],
+    [
+     2,
+     74592,
+     74592
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "D2 ball rho_n = n omega_n / (2 c (n-1) omega_(n-1)) as q pi^e and sign(rho - 1)",
+   "area": "D",
+   "independent": [
+    [
+     1,
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     3,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     4,
+     1,
+     4,
+     1,
+     -1
+    ],
+    [
+     1,
+     5,
+     2,
+     3,
+     0,
+     -1
+    ],
+    [
+     1,
+     6,
+     3,
+     16,
+     1,
+     -1
+    ],
+    [
+     2,
+     2,
+     1,
+     4,
+     1,
+     -1
+    ],
+    [
+     2,
+     3,
+     1,
+     2,
+     0,
+     -1
+    ],
+    [
+     2,
+     4,
+     1,
+     8,
+     1,
+     -1
+    ],
+    [
+     2,
+     5,
+     1,
+     3,
+     0,
+     -1
+    ],
+    [
+     2,
+     6,
+     3,
+     32,
+     1,
+     -1
+    ]
+   ],
+   "java": [
+    [
+     1,
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     3,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     4,
+     1,
+     4,
+     1,
+     -1
+    ],
+    [
+     1,
+     5,
+     2,
+     3,
+     0,
+     -1
+    ],
+    [
+     1,
+     6,
+     3,
+     16,
+     1,
+     -1
+    ],
+    [
+     2,
+     2,
+     1,
+     4,
+     1,
+     -1
+    ],
+    [
+     2,
+     3,
+     1,
+     2,
+     0,
+     -1
+    ],
+    [
+     2,
+     4,
+     1,
+     8,
+     1,
+     -1
+    ],
+    [
+     2,
+     5,
+     1,
+     3,
+     0,
+     -1
+    ],
+    [
+     2,
+     6,
+     3,
+     32,
+     1,
+     -1
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "D3 subthreshold first stages (least extent)",
+   "area": "D",
+   "independent": [
+    [
+     1,
+     3,
+     84,
+     0
+    ],
+    [
+     1,
+     4,
+     210,
+     0
+    ],
+    [
+     1,
+     5,
+     462,
+     0
+    ],
+    [
+     1,
+     6,
+     924,
+     0
+    ],
+    [
+     2,
+     3,
+     84,
+     36
+    ],
+    [
+     2,
+     4,
+     210,
+     132
+    ],
+    [
+     2,
+     5,
+     462,
+     401
+    ],
+    [
+     2,
+     6,
+     924,
+     878
+    ]
+   ],
+   "java": [
+    [
+     1,
+     3,
+     84,
+     0
+    ],
+    [
+     1,
+     4,
+     210,
+     0
+    ],
+    [
+     1,
+     5,
+     462,
+     0
+    ],
+    [
+     1,
+     6,
+     924,
+     0
+    ],
+    [
+     2,
+     3,
+     84,
+     36
+    ],
+    [
+     2,
+     4,
+     210,
+     132
+    ],
+    [
+     2,
+     5,
+     462,
+     401
+    ],
+    [
+     2,
+     6,
+     924,
+     878
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "D4 Path D irreducible pairs = criterion 2 x_a < S and 2 x_b < S (c = 2)",
+   "area": "D",
+   "independent": [
+    [
+     1,
+     4,
+     1260,
+     0,
+     0
+    ],
+    [
+     1,
+     5,
+     4620,
+     0,
+     0
+    ],
+    [
+     2,
+     4,
+     1260,
+     1026,
+     1026
+    ],
+    [
+     2,
+     5,
+     4620,
+     4376,
+     4376
+    ]
+   ],
+   "java": [
+    [
+     1,
+     4,
+     1260,
+     0,
+     0
+    ],
+    [
+     1,
+     5,
+     4620,
+     0,
+     0
+    ],
+    [
+     2,
+     4,
+     1260,
+     1026,
+     1026
+    ],
+    [
+     2,
+     5,
+     4620,
+     4376,
+     4376
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "D5 OP19 d = 3, r = 1 theorem: equal iff b^2 > ac or a = b = c",
+   "area": "D",
+   "independent": [
+    84,
+    38,
+    38,
+    84
+   ],
+   "java": [
+    84,
+    38,
+    38,
+    84
+   ],
+   "pass": true
+  },
+  {
+   "check": "D6 signed tensor controls: [[3/2,-1/2],[-1/2,3/2]] PD; diag(1, -2) not PSD (own eigenvalues)",
+   "area": "D",
+   "independent": [
+    1,
+    0
+   ],
+   "java": [
+    1,
+    0
+   ],
+   "pass": true
+  },
+  {
+   "check": "F1 Hom_(so(n) + gl(5)) dims: linear, Lambda^2 -> Lambda^2, Sym^2 -> Sym^2, Sym^2 -> End (n = 2..4)",
+   "area": "F",
+   "independent": [
+    [
+     2,
+     "0",
+     "0",
+     "0",
+     "1"
+    ],
+    [
+     3,
+     "0",
+     "0",
+     "0",
+     "1"
+    ],
+    [
+     4,
+     "0",
+     "0",
+     "0",
+     "1"
+    ]
+   ],
+   "java": [
+    [
+     2,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     3,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     4,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "G1 Lambda^even C^5 sectors (colour, SU2 dim, Y) and dimensions",
+   "area": "G",
+   "independent": [
+    [
+     [
+      -3,
+      1,
+      "-2/3"
+     ],
+     3
+    ],
+    [
+     [
+      -3,
+      1,
+      "1/3"
+     ],
+     3
+    ],
+    [
+     [
+      1,
+      1,
+      "0"
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      1,
+      "1"
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      2,
+      "-1/2"
+     ],
+     2
+    ],
+    [
+     [
+      3,
+      2,
+      "1/6"
+     ],
+     6
+    ]
+   ],
+   "java": [
+    [
+     [
+      -3,
+      1,
+      "-2/3"
+     ],
+     3
+    ],
+    [
+     [
+      -3,
+      1,
+      "1/3"
+     ],
+     3
+    ],
+    [
+     [
+      1,
+      1,
+      "0"
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      1,
+      "1"
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      2,
+      "-1/2"
+     ],
+     2
+    ],
+    [
+     [
+      3,
+      2,
+      "1/6"
+     ],
+     6
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "G2 H_F dimension = 2 dim W",
+   "area": "G",
+   "independent": 32,
+   "java": 32,
+   "pass": true
+  },
+  {
+   "check": "G3 A_F dim = sum dim^2 over pairwise distinct sectors; components",
+   "area": "G",
+   "independent": [
+    60,
+    6,
+    6
+   ],
+   "java": [
+    60,
+    6,
+    6
+   ],
+   "pass": true
+  },
+  {
+   "check": "G4 Yukawa: sector pairs and doublet couplings",
+   "area": "G",
+   "independent": [
+    21,
+    4,
+    [
+     [
+      0,
+      4,
+      -1
+     ],
+     [
+      1,
+      2,
+      -1
+     ],
+     [
+      2,
+      5,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ]
+    ]
+   ],
+   "java": [
+    21,
+    4,
+    [
+     [
+      0,
+      4,
+      -1
+     ],
+     [
+      1,
+      2,
+      -1
+     ],
+     [
+      2,
+      5,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ]
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "G5 per-generation anomalies Y^3, grav-Y, SU3^2 Y, SU2^2 Y",
+   "area": "G",
+   "independent": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "java": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "pass": true
+  },
+  {
+   "check": "G6 chi(Gr(2,5), O(k)) = dim S_(k,k) C^5 (hook-content), k = 0..3",
+   "area": "G",
+   "independent": [
+    1,
+    10,
+    50,
+    175
+   ],
+   "java": [
+    1,
+    10,
+    50,
+    175
+   ],
+   "pass": true
+  },
+  {
+   "check": "H1 E8 degrees divisible by 5 and their product",
+   "area": "H",
+   "independent": [
+    8,
+    2,
+    600
+   ],
+   "java": [
+    8,
+    2,
+    600
+   ],
+   "pass": true
+  },
+  {
+   "check": "H2 E8 = sl5 + sl5 + 4 x (5 x 10): 48 + 4 x 50 = 248",
+   "area": "H",
+   "independent": [
+    48,
+    50,
+    248
+   ],
+   "java": [
+    48,
+    50,
+    248
+   ],
+   "pass": true
+  },
+  {
+   "check": "G7 KO-dimension from (J^2 = +1, JD = DJ, J Gamma = -Gamma J)",
+   "area": "G",
+   "independent": [
+    6
+   ],
+   "java": [
+    6
+   ],
+   "pass": true
+  },
+  {
+   "check": "H3 STRICT layer codes recomputed from verdict classes and Rule 47",
+   "area": "H",
+   "independent": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "java": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "pass": true
+  },
+  {
+   "check": "H4 STRICT label from the truth table",
+   "area": "H",
+   "independent": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "java": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "pass": true
+  },
+  {
+   "check": "H5 gate v28 synthetic truth table (7 cases)",
+   "area": "H",
+   "independent": [
+    0,
+    1,
+    2,
+    3,
+    1,
+    2,
+    2
+   ],
+   "java": [
+    0,
+    1,
+    2,
+    3,
+    1,
+    2,
+    2
+   ],
+   "pass": true
+  },
+  {
+   "check": "H6 diagram arrow classes = worst class over source verdicts",
+   "area": "H",
+   "independent": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "java": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "pass": true
+  },
+  {
+   "check": "H7 star verdicts in OPS_ROWS (Java part)",
+   "area": "H",
+   "independent": 122,
+   "java": 122,
+   "pass": true
+  },
+  {
+   "check": "H8 no UNRESOLVED labels",
+   "area": "H",
+   "independent": 0,
+   "java": 0,
+   "pass": true
+  }
+ ],
+ "n": 29,
+ "passed": 29,
+ "not_rechecked": [
+  {
+   "area": "C",
+   "what": "collar derivative / overlap / curved-error rows (6907-6920)",
+   "reason": "rational-geometry sample sets are defined inside the Java operation; covered by the focused test and Lean affine-pushforward certificate"
+  },
+  {
+   "area": "E",
+   "what": "A3 star catalogue (84 stars, 13 one-line / 71 multi-line), Hilbert-Mumford excess, closed-orbit and gluing rows",
+   "reason": "star data and SL5 weights are generated by the Session 77-83 Java fixtures; no independent star enumerator in Python"
+  },
+  {
+   "area": "F",
+   "what": "OG+(5,10) carrier and orientation holonomy rows (6971-6986)",
+   "reason": "complex isotropic-subspace fixtures live in Java (Session 86 cover); only the Hom no-go is recomputed"
+  },
+  {
+   "area": "G",
+   "what": "bundle transport / holonomy (6991-6997) and D_F / fluctuation ranks (7002-7003)",
+   "reason": "same Java fixtures; D_F = 0 cross-checked against S74"
+  }
+ ]
+}

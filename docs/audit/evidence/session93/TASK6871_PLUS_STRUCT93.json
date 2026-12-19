@@ -1,0 +1,380 @@
+{
+ "session": 93,
+ "strict": {
+  "layers": {
+   "RANK_IDENTIFIABILITY": 2,
+   "LOCAL_MAP": 1,
+   "CAPACITY": 1,
+   "A3": 2,
+   "Q_CARRIER": 2,
+   "ORIENTATION": 2,
+   "BUNDLE_CONNECTION": 2,
+   "SPECTRAL_TRIPLE": 2,
+   "FAMILY": 2
+  },
+  "terminal": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "code": 2
+ },
+ "split_all": {
+  "layers": {
+   "RANK_IDENTIFIABILITY": 2,
+   "LOCAL_MAP": 1,
+   "CAPACITY": 1,
+   "A3": 2,
+   "Q_CARRIER": 2,
+   "ORIENTATION": 2,
+   "BUNDLE_CONNECTION": 2,
+   "SPECTRAL_TRIPLE": 2,
+   "FAMILY": 2
+  },
+  "terminal": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "code": 2,
+  "governs": false,
+  "AD-85": "PENDING_AUTHOR (separate SPLIT_ALL record)"
+ },
+ "arrows": {
+  "TransitionState->event class/rank": 2,
+  "event class/rank->local map": 2,
+  "local map->selector": 1,
+  "selector->update": 1,
+  "update->cascade": 1,
+  "cascade->A3": 2,
+  "A3->Q carrier": 2,
+  "Q carrier->orientation": 2,
+  "orientation->bundle/connection": 2,
+  "bundle/connection->spectral triple": 2,
+  "spectral triple->family": 2
+ },
+ "P_star": [
+  {
+   "task": "T6906",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "SOURCE_FRAME_AT_TRIGGER[S_x = span(e_1..e_(k-1)) of the para-116 adapted frame, time-free, not boost-invariant; distribution over U = AD-130 premise (PENDING_DEFAULT_YES)]"
+  },
+  {
+   "task": "T6907",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CANDIDATE_LOCAL_MAP[collar F = x - phi P_E x: continuous (boundary jump^2 0 vs S92 sharp cutoff 32); identity outside U; projection on the core (AD-134)]"
+  },
+  {
+   "task": "T6910",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CANDIDATE_LOCAL_MAP[AD-134: continuous collar with exact derivative; no source map]"
+  },
+  {
+   "task": "T6919",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CONDITIONAL[S_active + S_residue = S_total over 6 orders 64/64 (AD-124 premise)]"
+  },
+  {
+   "task": "T6925",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CANDIDATE_LOCAL_MAP[continuous collar (AD-134), exact DF; overlaps commute iff projections commute, collars invariant and P1P2(c1 - c2) = 0; ASYNC_ORDER_DEPENDENT outside; exclusion BLOCKED]"
+  },
+  {
+   "task": "T6926",
+   "provenance": "EXPLICIT_USER_DECISION",
+   "label": "CAPACITY_REINDEXED[A_(D-2)/(4 G_D) dimensionless after the D = k reindex (AD-121); literal source exponent 1]"
+  },
+  {
+   "task": "T6927",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "POST_CAPACITY_CONDITIONAL[KK premises: fibre topology, normalisation, area law in D - r]"
+  },
+  {
+   "task": "T6929",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CONDITIONAL[S-conservation is the AD-124 premise; no source quote]"
+  },
+  {
+   "task": "T6931",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CONDITIONAL[KK by topology (c = 1 S^1, c = 2 S^1/Z2): area ratio at G_(D-r) = G_D/(c^r prod l) equals S/(c^r(S - sum x)) on 149184/149184]"
+  },
+  {
+   "task": "T6937",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "TENSOR_FRAME_LABELLED[STRICT] + TENSOR_EXTENSION[X-UTENSOR]"
+  },
+  {
+   "task": "T6945",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CAPACITY_TRIAD[pre REINDEXED (AD-121); post CONDITIONAL (KK); direct NOT_DERIVED; AD-124 premise] + TENSOR_FRAME_LABELLED + OP19 corrected"
+  },
+  {
+   "task": "T6972",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CONDITIONAL_CONSTRUCTION[pi_L(span_C(iota u, iota v)): real-injective at 81/81; requires an embedding iota: S_x -> sigma-real form (none native)]"
+  },
+  {
+   "task": "T6991",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CONDITIONAL[tautological rank-5 bundle native (81/81 fibres); reduction to P_ell needs A3 (premise)]"
+  },
+  {
+   "task": "T6996",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CONDITIONAL[fermion bundle Lambda^even of the rank-5 bundle: 1 + 10 + 5 = 16; G_SM action needs the P_ell reduction (A3 premise)]"
+  },
+  {
+   "task": "T6999",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CONDITIONAL[H_F = W + Wbar (dim 32); W six sectors (1,1)_0, (3b,1)_-2/3, (3,2)_1/6, (1,1)_1, (1,2)_-1/2, (3b,1)_1/3, Y matched 16/16; selected stabiliser = A3 premise; Lorentz / Clifford part not native]"
+  },
+  {
+   "task": "T7026",
+   "provenance": "EXPLICIT_USER_DECISION",
+   "label": "SST93_SPLIT_ALL[RANK_IDENTIFIABILITY=2, LOCAL_MAP=1, CAPACITY=1, A3=2, Q_CARRIER=2, ORIENTATION=2, BUNDLE_CONNECTION=2, SPECTRAL_TRIPLE=2, FAMILY=2] => SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*] (AD-85 pending; separate)"
+  }
+ ],
+ "L1L4": {
+  "pool": [
+   "T6906",
+   "T6907",
+   "T6910",
+   "T6919",
+   "T6925",
+   "T6926",
+   "T6927",
+   "T6929",
+   "T6931",
+   "T6937",
+   "T6945",
+   "T6972",
+   "T6991",
+   "T6996",
+   "T6999",
+   "T7026"
+  ],
+  "layers": [
+   {
+    "layer": "RANK_IDENTIFIABILITY",
+    "strict": 2,
+    "blocking": [
+     "T6905"
+    ],
+    "blocking_provenance": [
+     "FINITE_COMPUTATION"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "LOCAL_MAP",
+    "strict": 1,
+    "blocking": [],
+    "blocking_provenance": [],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "CAPACITY",
+    "strict": 1,
+    "blocking": [],
+    "blocking_provenance": [],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "A3",
+    "strict": 2,
+    "blocking": [
+     "T6970"
+    ],
+    "blocking_provenance": [
+     "FINITE_COMPUTATION"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "Q_CARRIER",
+    "strict": 2,
+    "blocking": [
+     "T6979"
+    ],
+    "blocking_provenance": [
+     "FINITE_COMPUTATION"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "ORIENTATION",
+    "strict": 2,
+    "blocking": [
+     "T6986"
+    ],
+    "blocking_provenance": [
+     "FINITE_COMPUTATION"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "BUNDLE_CONNECTION",
+    "strict": 2,
+    "blocking": [
+     "T6998"
+    ],
+    "blocking_provenance": [
+     "FINITE_COMPUTATION"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "SPECTRAL_TRIPLE",
+    "strict": 2,
+    "blocking": [
+     "T7006"
+    ],
+    "blocking_provenance": [
+     "FINITE_COMPUTATION"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "FAMILY",
+    "strict": 2,
+    "blocking": [
+     "T7012"
+    ],
+    "blocking_provenance": [
+     "FINITE_COMPUTATION"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   }
+  ],
+  "minimal_sets": []
+ },
+ "ablation": [
+  {
+   "premise_task": "T6906",
+   "label": "SOURCE_FRAME_AT_TRIGGER[S_x = span(e_1..e_(k-1)) of the para-116 adapted frame, time-free,",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6907",
+   "label": "CANDIDATE_LOCAL_MAP[collar F = x - phi P_E x: continuous (boundary jump^2 0 vs S92 sharp c",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6910",
+   "label": "CANDIDATE_LOCAL_MAP[AD-134: continuous collar with exact derivative; no source map]",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6919",
+   "label": "CONDITIONAL[S_active + S_residue = S_total over 6 orders 64/64 (AD-124 premise)]",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6925",
+   "label": "CANDIDATE_LOCAL_MAP[continuous collar (AD-134), exact DF; overlaps commute iff projections",
+   "layers_changed": [
+    "LOCAL_MAP"
+   ],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6926",
+   "label": "CAPACITY_REINDEXED[A_(D-2)/(4 G_D) dimensionless after the D = k reindex (AD-121); literal",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6927",
+   "label": "POST_CAPACITY_CONDITIONAL[KK premises: fibre topology, normalisation, area law in D - r]",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6929",
+   "label": "CONDITIONAL[S-conservation is the AD-124 premise; no source quote]",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6931",
+   "label": "CONDITIONAL[KK by topology (c = 1 S^1, c = 2 S^1/Z2): area ratio at G_(D-r) = G_D/(c^r pro",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6937",
+   "label": "TENSOR_FRAME_LABELLED[STRICT] + TENSOR_EXTENSION[X-UTENSOR]",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6945",
+   "label": "CAPACITY_TRIAD[pre REINDEXED (AD-121); post CONDITIONAL (KK); direct NOT_DERIVED; AD-124 p",
+   "layers_changed": [
+    "CAPACITY"
+   ],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6972",
+   "label": "CONDITIONAL_CONSTRUCTION[pi_L(span_C(iota u, iota v)): real-injective at 81/81; requires a",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6991",
+   "label": "CONDITIONAL[tautological rank-5 bundle native (81/81 fibres); reduction to P_ell needs A3 ",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6996",
+   "label": "CONDITIONAL[fermion bundle Lambda^even of the rank-5 bundle: 1 + 10 + 5 = 16; G_SM action ",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6999",
+   "label": "CONDITIONAL[H_F = W + Wbar (dim 32); W six sectors (1,1)_0, (3b,1)_-2/3, (3,2)_1/6, (1,1)_",
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T7026",
+   "label": "SST93_SPLIT_ALL[RANK_IDENTIFIABILITY=2, LOCAL_MAP=1, CAPACITY=1, A3=2, Q_CARRIER=2, ORIENT",
+   "layers_changed": [],
+   "gate": 2
+  }
+ ],
+ "cross_matrix": [
+  "1",
+  "1",
+  "0",
+  "0"
+ ],
+ "nonclaims": [
+  "AD-97 adoption NOT YET (nothing adopted)",
+  "direct rank is premise-independent under P-RET-core (RANK_UNDERDETERMINED)",
+  "outcome identifiability depends on the symbolic relaxation ordering (AD-133)",
+  "the collar local map is a candidate (AD-134), not a source map",
+  "capacity ratio conditional on AD-121 reindex and KK premises; direct rank capacity not derived",
+  "S-conservation is the AD-124 premise",
+  "U_ab tensor is frame-labelled; extension X-UTENSOR",
+  "A3 remains a premise (GIT polarity mismatch; closed orbit = maximum isotropy)",
+  "no native S_x -> L_x map; Q not derived",
+  "orientation (SAME_ROLE -1) not reproduced natively",
+  "no native bundle cocycle or unitary connection (scoped NO_GO)",
+  "D_F != 0 and Higgs fluctuation not derived",
+  "no family multiplicity",
+  "E8/Z5 bracket BLOCKED (Q(zeta_5))",
+  "STRICT governs; SPLIT_ALL separate (AD-85 pending)",
+  "AD-130 PENDING_DEFAULT_YES"
+ ],
+ "adoption": "NOT YET (AD-97)"
+}

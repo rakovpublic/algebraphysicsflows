@@ -1,0 +1,1869 @@
+{
+ "session": 93,
+ "n": 170,
+ "stars": 135,
+ "blocks": {
+  "A": 15,
+  "B": 20,
+  "C": 20,
+  "D": 20,
+  "E": 25,
+  "F": 20,
+  "G": 25,
+  "H": 25
+ },
+ "acyclic": true,
+ "acyclicity_check": "depth-first search over the dependency graph (cross-block edges T6915/T6916 -> T6931/T6932, T6992 -> T6976, T7008 -> T6949 included)",
+ "blocked_propagation": "if a prerequisite fails, dependent ★ tasks end BLOCKED_WITH_EXACT_REASON[dependency] or UNDERDETERMINED, never open",
+ "tasks": [
+  {
+   "id": "T6871",
+   "title": "Branch and input snapshot",
+   "star": false,
+   "block": "A",
+   "deps": [],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6872",
+   "title": "S92 bundle verification",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6871"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6873",
+   "title": "S93-MERGE (K1)",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6872"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6874",
+   "title": "Baseline reproduction",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6873"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6875",
+   "title": "Errata K1–K4",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6874"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6876",
+   "title": "Errata K5–K9",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6875"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6877",
+   "title": "AD file",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6876"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6878",
+   "title": "Rulebook 86–104",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6877"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6879",
+   "title": "Freeze data",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6878"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6880",
+   "title": "Freeze PR-RANK93",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6879"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6881",
+   "title": "Freeze PR-LOCAL93 and PR-CAP93",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6880"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6882",
+   "title": "Freeze PR-SM93",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6881"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6883",
+   "title": "Freeze PR-GATE-28, ledger and DAG",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6879",
+    "T6880",
+    "T6881",
+    "T6882"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6884",
+   "title": "Upload-profile tooling (Rule 97)",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6883"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6885",
+   "title": "S93-PREREG, git-verified (Rule 56)",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6875",
+    "T6876",
+    "T6877",
+    "T6878",
+    "T6883",
+    "T6884"
+   ],
+   "artefact": "docs/audit/ERRATA_S92_IN_S93.md"
+  },
+  {
+   "id": "T6886",
+   "title": "P-RET axioms",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6887",
+   "title": "P-RET consistency",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6886"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6888",
+   "title": "Identifiability operators",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6886"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6889",
+   "title": "Model M1 (rank-1 law)",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6887",
+    "T6888"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6890",
+   "title": "Model M2 (direct rank-2 on a declared stratum)",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6887",
+    "T6888"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6891",
+   "title": "Independence theorem",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6889",
+    "T6890"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6892",
+   "title": "Endpoint level",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6888"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6893",
+   "title": "Telescoping class",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6888"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6894",
+   "title": "Telescoping ⇒ mechanism history-only",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6893"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6895",
+   "title": "Relaxation regime (AD-133)",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6894"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6896",
+   "title": "4-cube witness",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6895"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6897",
+   "title": "Identifiability criterion (Rule 99)",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6894",
+    "T6895",
+    "T6896"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6898",
+   "title": "Dynamical-route input audit",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6899",
+   "title": "Candidate branches restated (K4)",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6900",
+   "title": "Native cubic-sign search",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6901",
+   "title": "Information-route input audit",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6902",
+   "title": "Relaxation regime: premise-determined or independent",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6897"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6903",
+   "title": "Lean certificates",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6891",
+    "T6896"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6904",
+   "title": "Independent checks and provenance",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6891",
+    "T6897"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6905",
+   "title": "RANK_IDENTIFIABILITY terminal and document",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6891",
+    "T6892",
+    "T6894",
+    "T6897",
+    "T6898",
+    "T6899",
+    "T6900",
+    "T6901",
+    "T6902"
+   ],
+   "artefact": "docs/audit/RANK_IDENTIFIABILITY_S93.md"
+  },
+  {
+   "id": "T6906",
+   "title": "Spatial distribution S_x (AD-130)",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6907",
+   "title": "Collar map",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6906"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6908",
+   "title": "Continuity and differential",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6907"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6909",
+   "title": "Pushforward axioms",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6908"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6910",
+   "title": "Mass, image and support",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6909"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6911",
+   "title": "Same-E charts",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6912",
+   "title": "Overlap commutation",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6913",
+   "title": "Order-dependence witnesses",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6914",
+   "title": "Measures on overlaps",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6915",
+   "title": "Exclusion-law candidate",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6912",
+    "T6931",
+    "T6932"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6916",
+   "title": "Exclusion by topology",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6915",
+    "T6932"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6917",
+   "title": "Asynchrony terminal",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6912",
+    "T6913",
+    "T6915",
+    "T6916"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6918",
+   "title": "Triple-overlap cocycle",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6912"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6919",
+   "title": "Residue bookkeeping on overlaps",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6920",
+   "title": "Curved or varying geometry",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6921",
+   "title": "Euclidean model regression",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6922",
+   "title": "Update theorem for local maps",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6923",
+   "title": "Lean and independent checks",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6924",
+   "title": "Provenance rows",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6906",
+    "T6907",
+    "T6908",
+    "T6909",
+    "T6910"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6925",
+   "title": "LOCAL_MAP terminal and document",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6917",
+    "T6918",
+    "T6919",
+    "T6920"
+   ],
+   "artefact": "docs/audit/LOCAL_EVENT_GEOMETRY_S93.md"
+  },
+  {
+   "id": "T6926",
+   "title": "Pre-event capacity",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6927",
+   "title": "Post-event capacity",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6928",
+   "title": "Direct rank-r capacity",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6929",
+   "title": "Entropy partition",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6930",
+   "title": "Transfer fraction and residual boundary entropy",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6931",
+   "title": "KK statement by topology (AD-131)",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6926",
+    "T6927",
+    "T6928",
+    "T6929",
+    "T6930"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6932",
+   "title": "Ratios under both topologies",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6931"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6933",
+   "title": "Irreducibility by topology",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6932"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6934",
+   "title": "Source contraction for U_a",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6935",
+   "title": "Equivariant extension",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6936",
+   "title": "PSD criterion",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6937",
+   "title": "Tensor terminal (AD-135)",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6934",
+    "T6935",
+    "T6936"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6938",
+   "title": "Anisotropy regeneration",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6939",
+   "title": "Cluster rule at isotropy (K8)",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6937"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6940",
+   "title": "OP19 corrected and the d = 3 theorem",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6941",
+   "title": "OP19, d = 4 and 5",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6940"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6942",
+   "title": "OP19 on ellipsoids and simplices",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6940"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6943",
+   "title": "OP19, generic and vacuous cases",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6940"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6944",
+   "title": "Lean, independent checks and provenance",
+   "star": false,
+   "block": "D",
+   "deps": [
+    "T6940",
+    "T6936"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6945",
+   "title": "CAPACITY / TENSOR / OP19 terminal and document",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6933",
+    "T6937",
+    "T6939",
+    "T6943"
+   ],
+   "artefact": "docs/audit/CAPACITY_TENSOR_OP19_S93.md"
+  },
+  {
+   "id": "T6946",
+   "title": "Countermodel catalogue",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6947",
+   "title": "Native group action",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6948",
+   "title": "Native invariants",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6949",
+   "title": "Linearisation (AD-136)",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6950",
+   "title": "Hilbert–Mumford function",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6949"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6951",
+   "title": "Semistable locus",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6950"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6952",
+   "title": "Stable and polystable loci",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6951"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6953",
+   "title": "Countermodel exclusion",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6951"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6954",
+   "title": "Nonemptiness and stability of the one-line locus",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6950"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6955",
+   "title": "Equivalence closure",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6951"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6956",
+   "title": "Chamber dependence",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6949"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6957",
+   "title": "Route A terminal",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6949",
+    "T6953",
+    "T6954",
+    "T6955",
+    "T6956"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6958",
+   "title": "Incidence objects",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6959",
+   "title": "Incidence schemes and orbit closures",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6960",
+   "title": "Selection mechanism",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6961",
+   "title": "Route B terminal",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6962",
+   "title": "Local→global formalisation",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6963",
+   "title": "S83 two-patch test",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6962"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6964",
+   "title": "Gluing theorem or stronger countermodel",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6962"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6965",
+   "title": "Route C terminal",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6963",
+    "T6964"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6966",
+   "title": "Cross-route consistency",
+   "star": false,
+   "block": "E",
+   "deps": [
+    "T6957",
+    "T6961",
+    "T6965"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6967",
+   "title": "Effect on P7 conditionality",
+   "star": false,
+   "block": "E",
+   "deps": [
+    "T6966"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6968",
+   "title": "Lean and independent checks",
+   "star": false,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6969",
+   "title": "Provenance rows",
+   "star": false,
+   "block": "E",
+   "deps": [
+    "T6946"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6970",
+   "title": "A3 terminal and document",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6957",
+    "T6961",
+    "T6965"
+   ],
+   "artefact": "docs/audit/A3_SELECTION_S93.md"
+  },
+  {
+   "id": "T6971",
+   "title": "Typing",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6972",
+   "title": "Clifford-bilinear construction",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6971"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6973",
+   "title": "Equivariance, kernel, image and rank",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6971"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6974",
+   "title": "σ-compatibility and recovery of Q",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6971"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6975",
+   "title": "Incidence correspondence",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6971"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6976",
+   "title": "Q as fibre or quotient",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6971"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6977",
+   "title": "Hom-space classification, linear",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6971"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6978",
+   "title": "Hom-space classification, bilinear",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6971"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6979",
+   "title": "Q-carrier terminal",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6972",
+    "T6973",
+    "T6974",
+    "T6975",
+    "T6976",
+    "T6977",
+    "T6978"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6980",
+   "title": "Native chiral Dirac-type operator",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6981",
+   "title": "Determinant and Pfaffian line",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6980"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6982",
+   "title": "w₁ computation",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6980"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6983",
+   "title": "Orientation local system",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6980"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6984",
+   "title": "Real-structure involution",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6980"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6985",
+   "title": "Reproduction test",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6980",
+    "T6983"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6986",
+   "title": "ORIENTATION terminal",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6980",
+    "T6981",
+    "T6982",
+    "T6983",
+    "T6984",
+    "T6985"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6987",
+   "title": "Non-claims",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6988",
+   "title": "Lean and independent checks",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6989",
+   "title": "Provenance rows",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6885"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6990",
+   "title": "Document",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6979",
+    "T6986"
+   ],
+   "artefact": "docs/audit/Q_CARRIER_ORIENTATION_S93.md"
+  },
+  {
+   "id": "T6991",
+   "title": "Principal bundle candidate",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T6992",
+   "title": "Transition maps",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6991",
+    "T6976"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T6993",
+   "title": "Triple-overlap cocycle",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6992"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T6994",
+   "title": "Connection",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6991"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T6995",
+   "title": "Curvature and holonomy",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6994"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T6996",
+   "title": "Action on the fermion bundle",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T6997",
+   "title": "Doublet/triplet splitting",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T6998",
+   "title": "Bundle/connection terminal",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6993",
+    "T6994",
+    "T6995",
+    "T6996",
+    "T6997"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T6999",
+   "title": "H_F from P7 modules",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7000",
+   "title": "J_F, Γ_F and KO-dimension",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6999"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7001",
+   "title": "Order conditions",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6999"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7002",
+   "title": "Admissible D_F",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6999"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7003",
+   "title": "Inner fluctuations",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T7002"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7004",
+   "title": "Colour-triplet removal",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6999"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7005",
+   "title": "Yukawa Hom spaces",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6999"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7006",
+   "title": "Spectral triple terminal",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T7000",
+    "T7001",
+    "T7002",
+    "T7003",
+    "T7004",
+    "T7005"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7007",
+   "title": "Flag bundles",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7008",
+   "title": "P7-derived homogeneous bundle",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6949",
+    "T7007"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7009",
+   "title": "Index and kernel theorem",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T7008"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7010",
+   "title": "Ext and derived moduli",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7011",
+   "title": "Anomaly and chirality constraints",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7012",
+   "title": "FAMILY terminal",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T7007",
+    "T7008",
+    "T7009",
+    "T7010",
+    "T7011"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7013",
+   "title": "Lean and independent checks",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7014",
+   "title": "Provenance rows",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7015",
+   "title": "Document",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "docs/audit/SM_CARRIERS_S93.md"
+  },
+  {
+   "id": "T7016",
+   "title": "Stratum → layer map",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T6970"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7017",
+   "title": "k = 5 Cartan subspace",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7016"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7018",
+   "title": "k = 5 nilpotent orbits",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7016"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7019",
+   "title": "Closure order and stabiliser jumps",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7016"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7020",
+   "title": "Strata supporting P7 data",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7016"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7021",
+   "title": "Stratification terminal",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7016"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7022",
+   "title": "Cross-workstream matrix",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6905",
+    "T6925",
+    "T6979"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7023",
+   "title": "L1–L4 and L2 proof objects",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6905",
+    "T6925",
+    "T6945",
+    "T6970",
+    "T6979",
+    "T6986",
+    "T6998",
+    "T7006",
+    "T7012"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7024",
+   "title": "Comparator v2.5",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6905",
+    "T6925",
+    "T6945",
+    "T6970",
+    "T6979",
+    "T6986",
+    "T6998",
+    "T7006",
+    "T7012"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7025",
+   "title": "STRICT terminal",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6905",
+    "T6925",
+    "T6945",
+    "T6970",
+    "T6979",
+    "T6986",
+    "T6998",
+    "T7006",
+    "T7012",
+    "T7021"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7026",
+   "title": "SPLIT_ALL and AD-85",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7025"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7027",
+   "title": "SST-93 and gate v28",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7025",
+    "T7026"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7028",
+   "title": "Diagram from T-verdicts",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7027"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7029",
+   "title": "Star discipline",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7028"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7030",
+   "title": "Writer and narrative map (Rule 96)",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T7029"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7031",
+   "title": "Focused Maven and regression",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T7030"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7032",
+   "title": "Independent checks",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T7030"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7033",
+   "title": "Verifier",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T7031",
+    "T7032"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7034",
+   "title": "Formalisation summary",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T7033"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7035",
+   "title": "Archive of FINAL",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7034"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7036",
+   "title": "Public delta",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7035"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7037",
+   "title": "Public tree checks",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T7036"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7038",
+   "title": "Bundle and RELEASE",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T7035",
+    "T7036",
+    "T7037"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7039",
+   "title": "Post-FINAL release record (K8)",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T7038"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  },
+  {
+   "id": "T7040",
+   "title": "Report, handoff and pointer",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T7038",
+    "T7039"
+   ],
+   "artefact": "SESSION93_REPORT_T6871_PLUS.md"
+  }
+ ]
+}

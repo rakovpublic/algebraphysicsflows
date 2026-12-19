@@ -1,0 +1,65 @@
+{
+ "task": "T6871",
+ "branch": "session93",
+ "head": {
+  "sha": "c6f41162d0fd127779bddc78ee09301cd5911a5a",
+  "tree": "8b76c2d6ceb3d3ec72afd435f9b8a7a1b9c27af7",
+  "parents": [
+   "0608b0b4fe3bf9dd6a44a5c8043cf018a82d553e",
+   "aed7522f15e813d615ce96c8645a6080b542405d"
+  ],
+  "date": "2026-12-19 17:48:22 +0000",
+  "subject": "S93-MERGE (T6873, K1): two-parent merge of public ccdr-derivation-audit 0608b0b4 with S92-FINAL aed7522f retaining the S92-FINAL tree 8b76c2d6 exactly: restores .gitattributes, the S92 .gitignore and 99 executable modes lost in the web upload; removes pax_global_header. No content change (public 0608b0b4 is content-complete)."
+ },
+ "public_head": {
+  "sha": "0608b0b4fe3bf9dd6a44a5c8043cf018a82d553e",
+  "tree": "ace16f65e86aaab74c68fb0a785ca1bbc100e41a",
+  "parents": [
+   "26763d8cf3959157cf651f27673602e6a614d1ba"
+  ],
+  "date": "2026-12-19 17:52:34 +0200",
+  "subject": "upd"
+ },
+ "public_refetched": {
+  "remote": "https://github.com/rakovpublic/algebraphysicsflows",
+  "ref": "ccdr-derivation-audit",
+  "sha": "0608b0b4fe3bf9dd6a44a5c8043cf018a82d553e",
+  "note": "re-fetched in Session 93 before the merge; equal to the SHA named in the prompt (0608b0b4...) - recorded, not assumed"
+ },
+ "working_tree_status": "?? WEB_UPLOAD_FIXUP.md\n?? docs/audit/AUTHOR_DECISIONS_S93.json\n?? docs/audit/ERRATA_S92_IN_S93.md\n?? docs/audit/RULEBOOK_S93.json\n?? docs/audit/evidence/session93/\n?? docs/audit/inputs/Session92_audit.md\n?? docs/prompts/SESSION93_PROMPT_T6871-T7040.md\n?? tools/session93/",
+ "runtime": {
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "python": "Python 3.14.4",
+  "lean": "Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)"
+ },
+ "operation_count": {
+  "concrete_operations": 4600,
+  "CCDRFinitePath_operations": 1137,
+  "source": "mathematics-coverage.json"
+ },
+ "tracked_files": 17105,
+ "task_pointer": "T6871",
+ "log_graph": [
+  "*   c6f41162 (HEAD -> session93, tag: S93-MERGE) S93-MERGE (T6873, K1): two-parent merge of public ccdr-derivation-audit 0608b0b4 with S92-FINAL aed7522f retaining the S92-FINAL tree 8b76c2d6 exactly: restores .gitattributes, the S92 .gitignore and 99 executable modes lost in the web upload; removes pax_global_header. No content change (public 0608b0b4 is content-complete).",
+  "|\\  ",
+  "| * aed7522f (tag: S92-FINAL, session92) S92-FINAL: release candidate S92-VERIFY archive 17105=17105, delta vs 26763d8c dry-run tree = target, public-tree check FAIL/PASS as expected, bundle verified; verifier 81/81, mutants 51/51; ledger 170 tasks, 116 stars, 0 violations",
+  "| * b30712be (tag: S92-VERIFY) S92-VERIFY: regression focused 9/0, S70-79/S80-86/S88-92 exit 0, all1880 pre-existing NPE; verifier 74/81 (7 release checks pending), mutants 51/51",
+  "| * 6a026145 (tag: S92-RESULTS) S92-RESULTS: documents, independent checks (26/26), Lean certificates + 3 negative controls, writer/verifier/release tools; focused Maven 9/0",
+  "| * edff4152 (tag: S92-FLOW) S92-FLOW: Session 92 ops (29 registered CCDRFinitePath.*-92), typed flows, export, focused test; mvn focused Session92CriticalDerivationTest+manifest: 9 tests, 0 failures",
+  "| * 01226776 (tag: S92-PREREG) S92-PREREG T6701-T6715: snapshot, S91 bundle, merge, baseline (focused 7/0; ind91 19/19; ver91 54/54, 34/34 mutants), errata J1-J7, AD-113..130, rulebook 1-85 + hidden r=1 scan, PR-DATA92/RANK92/PATHS92/CONV92/SM92/GATE-27, plan 170/116 acyclic; no groupimp/src/main change",
+  "| *   8699e4c1 (tag: S92-MERGE) S92-MERGE (T6703, J1): two-parent merge of public ccdr-derivation-audit 26763d8c with S91-FINAL 9d6281e8 retaining the S91-FINAL tree exactly: restores tools/session90 (6 files), docs/audit/evidence/session90 (13 files), .gitattributes, S90-G2 fix (S89 ABLATION/TYPED_GRAPH), .gitignore and 97 executable modes; removes pax_global_header.",
+  "| |\\  ",
+  "| | * 9d6281e8 (tag: S91-FINAL, s91/session91, session91) S91-FINAL: release checks on S91-VERIFY recorded (public 4e326c24 FAIL as expected, candidate PASS; git archive 6 parts = ls-tree 17046 entries by path/mode/blob; candidate bundle verifies), archive91 compressed-size splitting, final documents; verify_session91 54/54, mutants 34/34; 170 tasks, 92 stars, Rule 55 violations 0; next pointer T6701; CI_NOT_RUN"
+ ],
+ "session92_audit": {
+  "workspace_path": "co-scientist-outputs/CCDR Standard Model derivation audit/Session92_audit.md",
+  "sha256": "f5b249b13d07b636380453a5b1041af4d1bc889c6d6f9be5f5bbbbc71d7aa733",
+  "imported_path": "docs/audit/inputs/Session92_audit.md"
+ },
+ "prompt": {
+  "path": "docs/prompts/SESSION93_PROMPT_T6871-T7040.md",
+  "sha256": "567f879734577e4f6cd7e562f8dbf074db7d958f9c930c2ad7a543676df4b531",
+  "source": "uploads/SESSION93_PROMPT_T6871-T7040_REVISED.md"
+ }
+}

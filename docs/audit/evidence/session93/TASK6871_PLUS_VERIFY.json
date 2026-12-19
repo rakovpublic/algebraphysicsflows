@@ -1,0 +1,1051 @@
+{
+ "session": 93,
+ "n": 118,
+ "passed": 118,
+ "mutants": 83,
+ "killed": 83,
+ "checks": [
+  {
+   "rule": "R55",
+   "check": "ledger has exactly 170 tasks T6871..T7040, one verdict each",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R55",
+   "check": "star set equals the task plan (135)",
+   "pass": true,
+   "detail": "135"
+  },
+  {
+   "rule": "R55",
+   "check": "every star task has a terminal label (no UNRESOLVED / RECORDED / OPEN / condition not met)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R55",
+   "check": "Java star discipline row (diagram-93 #7029) reports 0 violations",
+   "pass": true,
+   "detail": "['122', '122', '0']"
+  },
+  {
+   "rule": "R55",
+   "check": "ledger rule55_violations empty",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R55",
+   "check": "122 Java star verdicts in Blocks B-H",
+   "pass": true,
+   "detail": "122"
+  },
+  {
+   "rule": "R56",
+   "check": "S93-PREREG is an ancestor of S93-FLOW",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R56",
+   "check": "S93-PREREG changes nothing under groupimp/src/main",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R56",
+   "check": "all six PR files frozen and present in the S93-PREREG tree",
+   "pass": true,
+   "detail": "['PR-CAP93', 'PR-DATA93', 'PR-GATE-28', 'PR-LOCAL93', 'PR-RANK93', 'PR-SM93']"
+  },
+  {
+   "rule": "R56",
+   "check": "FLOW adds the Session 93 operations under groupimp/src/main",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "rule": "R56",
+   "check": "S93-MERGE first parent is the actual public head, second S92-FINAL",
+   "pass": true,
+   "detail": "['0608b0b4fe3bf9dd6a44a5c8043cf018a82d553e', 'aed7522f15e813d615ce96c8645a6080b542405d']"
+  },
+  {
+   "rule": "K1",
+   "check": "S93-MERGE tree = S92-FINAL tree; CONTENT class empty; dotfiles restored",
+   "pass": true,
+   "detail": "{'CONTENT': 0, 'DOTFILE': 2, 'MODE': 99, 'EXTRA': 1}"
+  },
+  {
+   "rule": "R86",
+   "check": "RANK_IDENTIFIABILITY terminal is RANK_UNDERDETERMINED (not PROVEN)",
+   "pass": true,
+   "detail": "RANK_UNDERDETERMINED[premise-independent"
+  },
+  {
+   "rule": "R86",
+   "check": "outcome identifiability: O_ev 1, O_term relax-first 1, relax-after 0 (6896)",
+   "pass": true,
+   "detail": "[['0', '1'], ['1', '1'], ['2', '0']]"
+  },
+  {
+   "rule": "R86",
+   "check": "identifiability verdicts carry the AD-133 symbolic ordering",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "R87",
+   "check": "independence pair: equal observables and different direct rank on every common box (6889)",
+   "pass": true,
+   "detail": "[['5', '1', '462', '462', '462', '462'], ['5', '2', '462', '462', '462', '462'], ['6', '1', '924', '924', '924', '924'], ['6', '2', '924', '924', '924', '924']]"
+  },
+  {
+   "rule": "R87",
+   "check": "per-axiom certificates of both models (6890 all 1)",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "rule": "R87",
+   "check": "minimal witness: unit 5-cube with r(M1) != r(M2) (16889)",
+   "pass": true,
+   "detail": "['5', '1', '1', '2']"
+  },
+  {
+   "rule": "R98",
+   "check": "no coercion from m_cascade to r_direct (16886 coercions 0) and typed domains frozen",
+   "pass": true,
+   "detail": "['1', '3', '0']"
+  },
+  {
+   "rule": "R98",
+   "check": "direct / sequential theorem stated as event decomposition (history only), not a rank statement",
+   "pass": true,
+   "detail": "EVENT_DECOMPOSITION_HISTORY_ONLY[direct record out"
+  },
+  {
+   "rule": "R99",
+   "check": "O_term with relaxation after re-trigger has colliding keys for every (d, c); O_ev none (6895)",
+   "pass": true,
+   "detail": "[['2', '5', '1', '462', '65', '65'], ['2', '5', '2', '462', '205', '23'], ['2', '6', '1', '924', '65', '65'], ['2', '6', '2', '924', '471', '24']]"
+  },
+  {
+   "rule": "R99",
+   "check": "O_term with relaxation first: 0 collisions, 0 undecided (6895)",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "rule": "R99",
+   "check": "T6897 criterion not inferred from relaxation non-triviality",
+   "pass": true,
+   "detail": "RANK_OUTCOME_ORDERING_DEPENDENT[outcome-fibre rank criterion"
+  },
+  {
+   "rule": "R100",
+   "check": "PR-RANK93: P-RET-core LOC/ASY/TRG/ENC frozen separately from the SEL augmentation",
+   "pass": true,
+   "detail": "['ASY', 'ENC', 'LOC', 'TRG']"
+  },
+  {
+   "rule": "R100",
+   "check": "augmented selector conditional on the tensor gate (T6891 + T6937 not PROVEN)",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "R100",
+   "check": "premise determination tested separately (T6902 both orderings, certificates 4/4)",
+   "pass": true,
+   "detail": "[['0', '4', '4', '1'], ['1', '4', '4', '1']]"
+  },
+  {
+   "rule": "TEL",
+   "check": "telescoping holds on every (box, F, order) (6893)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "TEL",
+   "check": "relaxation breaks telescoping on the unit 4-cube: 2 vs 4/3 (26893)",
+   "pass": true,
+   "detail": "['2', '4/3']"
+  },
+  {
+   "rule": "TEL",
+   "check": "c = 1: every direct record has an admissible realisation; c = 2: proper subset (6894)",
+   "pass": true,
+   "detail": "[['3', '1', '252', '252', '252'], ['3', '2', '252', '252', '96'], ['4', '1', '2100', '2100', '2100'], ['4', '2', '2100', '2100', '403'], ['5', '1', '11550', '11550', '11550'], ['5', '2', '11550', '11550', '262'], ['6', '1', '51744', '51744', '51744'], ['6', '2', '51744', '51744', '230']]"
+  },
+  {
+   "rule": "ROUTE",
+   "check": "dynamical route inputs: only the second variation (as a condition) is stated (6898)",
+   "pass": true,
+   "detail": "[['1', '0', '0'], ['2', '2', '72'], ['3', '0', '0'], ['4', '0', '0'], ['5', '0', '0']]"
+  },
+  {
+   "rule": "ROUTE",
+   "check": "K4 axial tr A^3 = p(n-p)(n-2p)n on all 15 (n, p) (6899)",
+   "pass": true,
+   "detail": "15"
+  },
+  {
+   "rule": "ROUTE",
+   "check": "cubic sign UNDERDETERMINED; one-trigger chi BLOCKED",
+   "pass": true,
+   "detail": "(3, 2)"
+  },
+  {
+   "rule": "R104",
+   "check": "collar continuous (jump^2 0) vs S92 sharp cutoff (> 0) (6907)",
+   "pass": true,
+   "detail": "[['0', '32'], ['0', '32']]"
+  },
+  {
+   "rule": "R104",
+   "check": "fixed-plane derivative exact remainder and Lipschitz bound hold on every sample (6908 / 16908)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R104",
+   "check": "varying-plane first-order term present (26908)",
+   "pass": true,
+   "detail": "['132', '132']"
+  },
+  {
+   "rule": "R104",
+   "check": "pushforward preserves mass not volume (6909 det DF = 0 on core; transition points det != 1)",
+   "pass": true,
+   "detail": "[['2', '169', '1', '1', '1', '1', '132'], ['3', '2197', '1', '1', '1', '1', '2226']]"
+  },
+  {
+   "rule": "R104",
+   "check": "local chi exclusion BLOCKED; global ratio not a local law (T6915 class 2, T6916 GLOBAL_ONLY)",
+   "pass": true,
+   "detail": "(2,)"
+  },
+  {
+   "rule": "LOC",
+   "check": "same-E chart compatibility equals the prediction (6911)",
+   "pass": true,
+   "detail": "['6', '3', '3']"
+  },
+  {
+   "rule": "LOC",
+   "check": "commuting projections alone insufficient: case 1 commuting < total (6912)",
+   "pass": true,
+   "detail": "['1', '380', '204', '380']"
+  },
+  {
+   "rule": "LOC",
+   "check": "S_x premise AD-130: T6906 CONDITIONAL on PREMISE_SUPPLIED; collar CANDIDATE (AD-134)",
+   "pass": true,
+   "detail": "PREMISE_SUPPLIED"
+  },
+  {
+   "rule": "LOC",
+   "check": "S conservation over 6 orders (6919) is the AD-124 premise",
+   "pass": true,
+   "detail": "['64', '64']"
+  },
+  {
+   "rule": "R88",
+   "check": "no CAPACITY_DERIVED label anywhere in the ledger",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R88",
+   "check": "direct rank capacity NOT_DERIVED (6928 = 0, 3 missing items)",
+   "pass": true,
+   "detail": "['0', '3']"
+  },
+  {
+   "rule": "R88",
+   "check": "pre capacity re-indexed only: ratio exponent 0, literal exponent 1 (6926)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R89",
+   "check": "KK area identity on every (box, F) for c = 1, 2 (6931)",
+   "pass": true,
+   "detail": "[['1', '74592', '74592'], ['2', '74592', '74592']]"
+  },
+  {
+   "rule": "R89",
+   "check": "Path D: c = 2 irreducible = criterion; c = 1 none (6933)",
+   "pass": true,
+   "detail": "[['1', '4', '2', '1260', '0', '0'], ['1', '5', '2', '4620', '0', '0'], ['2', '4', '2', '1260', '1026', '1026'], ['2', '5', '2', '4620', '4376', '4376']]"
+  },
+  {
+   "rule": "R89",
+   "check": "ball ratios: c = 1 marginal at n = 3, below 1 for n >= 4; c = 2 below 1 everywhere (6932)",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "rule": "R101",
+   "check": "signed PSD control PD, signed non-PSD control detected, quadratic-form identity 49/49 (6936)",
+   "pass": true,
+   "detail": "[['1', '3/2', '-1/2', '3/2', '1', '1', '49'], ['2', '1', '0', '-2', '0', '0', '49'], ['3', '3/2', '1/2', '3/2', '1', '1', '49']]"
+  },
+  {
+   "rule": "R101",
+   "check": "polarisation reconstructs U_ab in every frame (6935)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R101",
+   "check": "tensor is frame-labelled (T6937 CONDITIONAL, extension X-UTENSOR)",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "CLU",
+   "check": "cluster rule refuted at isotropy: r = n, endpoint-inadmissible (6939)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "K2",
+   "check": "corrected OP19 table equals S92 selectors-92 #6773 rows [d, r, n, eq] with differ = n - eq",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "rule": "K2",
+   "check": "errata K2 totals: equality 196/798 from the rows",
+   "pass": true,
+   "detail": "(196, 798)"
+  },
+  {
+   "rule": "K2",
+   "check": "d = 3, r = 1 theorem matches on every TS89 box (16940)",
+   "pass": true,
+   "detail": "['84', '38', '38', '84']"
+  },
+  {
+   "rule": "OP19",
+   "check": "restricted regions carry endpoint labels r <= d - 3 (6941)",
+   "pass": true,
+   "detail": "[['4', '1', '210', '77', '3', '1'], ['4', '2', '210', '67', '5', '0'], ['5', '1', '462', '265', '4', '1'], ['5', '2', '462', '228', '9', '1'], ['5', '3', '462', '114', '9', '0']]"
+  },
+  {
+   "rule": "R102",
+   "check": "SL5 action fixed before line selection; invariance on every realisation (6947)",
+   "pass": true,
+   "detail": "['84', '28', '28', '1']"
+  },
+  {
+   "rule": "R102",
+   "check": "linearisation derived (Pl\u00fccker O(1)), no inserted coefficient (6949)",
+   "pass": true,
+   "detail": "['1', '1', '0', '0']"
+  },
+  {
+   "rule": "R102",
+   "check": "one-line locus unstable for every k; semistable 0 (6954, 16951)",
+   "pass": true,
+   "detail": "(['13', '13'], ['13', '0'])"
+  },
+  {
+   "rule": "R102",
+   "check": "multi-line exclusion finite-only: uncertified stars > 0 so T6953 not PROVEN",
+   "pass": true,
+   "detail": "['71', '68', '3']"
+  },
+  {
+   "rule": "R90",
+   "check": "closed orbit = maximum isotropy recorded as classification only; stratification not a selector",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R90",
+   "check": "no A3_SELECTED anywhere; A3 terminal A3_PREMISE",
+   "pass": true,
+   "detail": "A3_PREMISE[GIT polar"
+  },
+  {
+   "rule": "A3",
+   "check": "gluing countermodel: S83 two-patch, union not A3, overlap carries no label (6963)",
+   "pass": true,
+   "detail": "['4', '1', '1', '0', '1', '0']"
+  },
+  {
+   "rule": "Q",
+   "check": "linear Hom no-go: all 0 for n = 2..4 (6977)",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "Q",
+   "check": "bilinear Hom: only Sym^2 -> End is 1 (6978)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "Q",
+   "check": "no native iota (6972) and Q not recovered without Q (6974)",
+   "pass": true,
+   "detail": "(['81', '81', '0'], ['129', '0', '129'])"
+  },
+  {
+   "rule": "R103",
+   "check": "determinant holonomy: no negative or non-real cycle (6982, 16982)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R103",
+   "check": "w1 = 0 reported separately from the local-system test; ORIENTATION not derived",
+   "pass": true,
+   "detail": "ORIENTATION_NOT_DERIVED[native determina"
+  },
+  {
+   "rule": "Q",
+   "check": "non-claims T6987 recorded (E_coll orientation, projective order, Segre scalars)",
+   "pass": true,
+   "detail": "PROVEN[the orientation of E_coll does no"
+  },
+  {
+   "rule": "BUN",
+   "check": "projection transport non-isometric on every edge and holonomy != id on every triangle (6992, 6993)",
+   "pass": true,
+   "detail": "(['129', '127', '0'], ['94', '0', '60'])"
+  },
+  {
+   "rule": "BUN",
+   "check": "BUNDLE_CONNECTION scoped NO_GO (T6998 class 6, AD-116)",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "rule": "SPT",
+   "check": "H_F sectors: dimension matched in every sector, total 16, H_F 32 (6999, 16999)",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "rule": "SPT",
+   "check": "A_F dimension = sum of squared sector dims (7001)",
+   "pass": true,
+   "detail": "['60', '6', '6']"
+  },
+  {
+   "rule": "SPT",
+   "check": "KO-dimension 6 from J^2 = +1, J Gamma = -Gamma J (7000)",
+   "pass": true,
+   "detail": "['1', '1', '6', '1']"
+  },
+  {
+   "rule": "SPT",
+   "check": "D_F first-order admissible space 0 and no doublet fluctuation; T7006 NOT_DERIVED",
+   "pass": true,
+   "detail": "(['1', '0'], ['0', '1'])"
+  },
+  {
+   "rule": "SPT",
+   "check": "Yukawa doublet couplings counted from the 17005 rows (7005)",
+   "pass": true,
+   "detail": "['21', '4', '7']"
+  },
+  {
+   "rule": "FAM",
+   "check": "per-generation anomalies all 0 and do not constrain m (7011, 17011)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "FAM",
+   "check": "index != kernel: chi = 1, 10, 50, 175; family count not claimed (T7012 UNDERDETERMINED)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "STR",
+   "check": "E8 grading 48 + 4 x 50 = 248 (7020)",
+   "pass": true,
+   "detail": "['48', '50', '248']"
+  },
+  {
+   "rule": "STR",
+   "check": "E8/Z5 bracket blocked (7017 = 0) and T7018 / T7019 inherit the blocker",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "CRS",
+   "check": "cross matrix computed: feeds = (B identifiable and native iota) (7022)",
+   "pass": true,
+   "detail": "['1', '1', '0', '0']"
+  },
+  {
+   "rule": "CMP",
+   "check": "comparator v2.5 has 9 categories; spectral triple partial iff KO = 6",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "rule": "R64",
+   "check": "diagram arrows recomputed from ledger classes (worst over sources)",
+   "pass": true,
+   "detail": "11"
+  },
+  {
+   "rule": "R64",
+   "check": "diagram chain matches T7028 (11 arrows, TransitionState first, family last), sources are S93 tasks",
+   "pass": true,
+   "detail": "11"
+  },
+  {
+   "rule": "R64",
+   "check": "STRICT layers recomputed from the ledger",
+   "pass": true,
+   "detail": "[2, 1, 1, 2, 2, 2, 2, 2, 2]"
+  },
+  {
+   "rule": "R64",
+   "check": "SPLIT_ALL layers recomputed from the ledger",
+   "pass": true,
+   "detail": "[2, 1, 1, 2, 2, 2, 2, 2, 2]"
+  },
+  {
+   "rule": "R64",
+   "check": "STRICT gate code equals the truth table, gate-93 #17025 and STRUCT93",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "R64",
+   "check": "SPLIT_ALL separate, does not govern; AD-85 pending",
+   "pass": true,
+   "detail": "False"
+  },
+  {
+   "rule": "R64",
+   "check": "gate v28: 7/7 synthetic cases, 3 negative controls rejected (17027)",
+   "pass": true,
+   "detail": "['7', '7', '3']"
+  },
+  {
+   "rule": "R64",
+   "check": "gate v28 truth table: expected = got per case and every terminal reachable",
+   "pass": true,
+   "detail": "[['0', '0', '0'], ['1', '1', '1'], ['2', '2', '2'], ['3', '3', '3'], ['4', '1', '1'], ['5', '2', '2'], ['6', '2', '2']]"
+  },
+  {
+   "rule": "R64",
+   "check": "nine layers in the preregistered order",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R96",
+   "check": "every narrative entry resolves to its JSON value",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R96",
+   "check": "every number displayed in a Java verdict is recomputed from its source rows",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R96",
+   "check": "report has 41 numbered tables with STRICT and RANK_IDENTIFIABILITY from JSON",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R96",
+   "check": "handoff first line follows template 7.2, next pointer T7041 (export row 17030)",
+   "pass": true,
+   "detail": "HISTORY: session93.bundle VERIFIED (refs session80..86, sess"
+  },
+  {
+   "rule": "REG",
+   "check": "ops89..93 registered, flow-reachable, catalogued, coverage records",
+   "pass": true,
+   "detail": "127 ops; missing []"
+  },
+  {
+   "rule": "REG",
+   "check": "every Session 93 op exported with certificate rows",
+   "pass": true,
+   "detail": "21"
+  },
+  {
+   "rule": "REG",
+   "check": "every Java verdict source is a registered Session 93 op",
+   "pass": true,
+   "detail": "127"
+  },
+  {
+   "rule": "REG",
+   "check": "every Session 93 op is called in the focused test through DAOModuleFlow",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "REG",
+   "check": "no Session 93 operation takes an argument (target rank / plane / Q never supplied)",
+   "pass": true,
+   "detail": "(7, 21)"
+  },
+  {
+   "rule": "PROV",
+   "check": "every ledger entry carries a known provenance",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "PROV",
+   "check": "Rule 47: no class-0 layer rests only on weak provenance",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "PROV",
+   "check": "ledger classes of Java tasks equal the Java verdicts",
+   "pass": true,
+   "detail": "127"
+  },
+  {
+   "rule": "PROV",
+   "check": "nothing adopted: AD-97 NOT YET in non-claims and STRUCT93",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "AD",
+   "check": "AD-131..138 recorded with defaults; AD-130 PENDING_DEFAULT_YES; next AD-139",
+   "pass": true,
+   "detail": "['AD-97', 'AD-98', 'AD-99']"
+  },
+  {
+   "rule": "AD",
+   "check": "rulebook: rules 1-104 located",
+   "pass": true,
+   "detail": "104"
+  },
+  {
+   "rule": "R97",
+   "check": "upload profile: S93 tools invoked through interpreters (0 bare invocations)",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "ERR",
+   "check": "errata K1-K9 present",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "RUN",
+   "check": "independent checks all pass (>= 25)",
+   "pass": true,
+   "detail": "(29, 29)"
+  },
+  {
+   "rule": "RUN",
+   "check": "Lean: certificates check, every negative control fails",
+   "pass": true,
+   "detail": "{'S93Certificates.lean': 0, 'S93NegativeControl1.lean': 1, 'S93NegativeControl2.lean': 1, 'S93NegativeControl3.lean': 1}"
+  },
+  {
+   "rule": "RUN",
+   "check": "focused Maven exit 0, 0 failures / errors",
+   "pass": true,
+   "detail": "(9, 0)"
+  },
+  {
+   "rule": "RUN",
+   "check": "regression chunks S70-S93 exit 0",
+   "pass": true,
+   "detail": "{'s70_79': 0, 's80_86': 0, 's88_93': 0}"
+  },
+  {
+   "rule": "RUN",
+   "check": "CI reported as CI_NOT_RUN",
+   "pass": true,
+   "detail": "CI_NOT_RUN"
+  },
+  {
+   "rule": "REL",
+   "check": "public delta against the actual public head, dry-run equals the target tree",
+   "pass": true,
+   "detail": "('0608b0b4fe3bf9dd6a44a5c8043cf018a82d553e', True)"
+  },
+  {
+   "rule": "REL",
+   "check": "zip union manifest equals ls-tree of the release ref",
+   "pass": true,
+   "detail": "(17167, 17167)"
+  },
+  {
+   "rule": "REL",
+   "check": "CONTENT profile: dry-run vs target PASS; never a self-comparison; WEB_UPLOAD profile run",
+   "pass": true,
+   "detail": "False"
+  },
+  {
+   "rule": "REL",
+   "check": "bundle verified with refs session80..86, 88..93",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "REL",
+   "check": "post-FINAL record names FINAL (K8); no VERIFY-named release claim",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R96",
+   "check": "committed documents equal a fresh writer run (no hand edits)",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "mutations": [
+  {
+   "target": "ledger has exactly 170 tasks T6871..T7040, one verdict each",
+   "killed": true
+  },
+  {
+   "target": "star set equals the task plan (135)",
+   "killed": true
+  },
+  {
+   "target": "every star task has a terminal label (no UNRESOLVED / RECORDED / OPEN / condition not met)",
+   "killed": true
+  },
+  {
+   "target": "Java star discipline row (diagram-93 #7029) reports 0 violations",
+   "killed": true
+  },
+  {
+   "target": "ledger rule55_violations empty",
+   "killed": true
+  },
+  {
+   "target": "122 Java star verdicts in Blocks B-H",
+   "killed": true
+  },
+  {
+   "target": "S93-PREREG is an ancestor of S93-FLOW",
+   "killed": true
+  },
+  {
+   "target": "S93-PREREG changes nothing under groupimp/src/main",
+   "killed": true
+  },
+  {
+   "target": "all six PR files frozen and present in the S93-PREREG tree",
+   "killed": true
+  },
+  {
+   "target": "S93-MERGE first parent is the actual public head, second S92-FINAL",
+   "killed": true
+  },
+  {
+   "target": "S93-MERGE tree = S92-FINAL tree; CONTENT class empty; dotfiles restored",
+   "killed": true
+  },
+  {
+   "target": "RANK_IDENTIFIABILITY terminal is RANK_UNDERDETERMINED (not PROVEN)",
+   "killed": true
+  },
+  {
+   "target": "outcome identifiability: O_ev 1, O_term relax-first 1, relax-after 0 (6896)",
+   "killed": true
+  },
+  {
+   "target": "independence pair: equal observables and different direct rank on every common box (6889)",
+   "killed": true
+  },
+  {
+   "target": "per-axiom certificates of both models (6890 all 1)",
+   "killed": true
+  },
+  {
+   "target": "minimal witness: unit 5-cube with r(M1) != r(M2) (16889)",
+   "killed": true
+  },
+  {
+   "target": "no coercion from m_cascade to r_direct (16886 coercions 0) and typed domains frozen",
+   "killed": true
+  },
+  {
+   "target": "direct / sequential theorem stated as event decomposition (history only), not a rank statement",
+   "killed": true
+  },
+  {
+   "target": "O_term with relaxation after re-trigger has colliding keys for every (d, c); O_ev none (6895)",
+   "killed": true
+  },
+  {
+   "target": "O_term with relaxation first: 0 collisions, 0 undecided (6895)",
+   "killed": true
+  },
+  {
+   "target": "T6897 criterion not inferred from relaxation non-triviality",
+   "killed": true
+  },
+  {
+   "target": "PR-RANK93: P-RET-core LOC/ASY/TRG/ENC frozen separately from the SEL augmentation",
+   "killed": true
+  },
+  {
+   "target": "augmented selector conditional on the tensor gate (T6891 + T6937 not PROVEN)",
+   "killed": true
+  },
+  {
+   "target": "telescoping holds on every (box, F, order) (6893)",
+   "killed": true
+  },
+  {
+   "target": "relaxation breaks telescoping on the unit 4-cube: 2 vs 4/3 (26893)",
+   "killed": true
+  },
+  {
+   "target": "dynamical route inputs: only the second variation (as a condition) is stated (6898)",
+   "killed": true
+  },
+  {
+   "target": "K4 axial tr A^3 = p(n-p)(n-2p)n on all 15 (n, p) (6899)",
+   "killed": true
+  },
+  {
+   "target": "collar continuous (jump^2 0) vs S92 sharp cutoff (> 0) (6907)",
+   "killed": true
+  },
+  {
+   "target": "pushforward preserves mass not volume (6909 det DF = 0 on core; transition points det != 1)",
+   "killed": true
+  },
+  {
+   "target": "local chi exclusion BLOCKED; global ratio not a local law (T6915 class 2, T6916 GLOBAL_ONLY)",
+   "killed": true
+  },
+  {
+   "target": "commuting projections alone insufficient: case 1 commuting < total (6912)",
+   "killed": true
+  },
+  {
+   "target": "S_x premise AD-130: T6906 CONDITIONAL on PREMISE_SUPPLIED; collar CANDIDATE (AD-134)",
+   "killed": true
+  },
+  {
+   "target": "no CAPACITY_DERIVED label anywhere in the ledger",
+   "killed": true
+  },
+  {
+   "target": "direct rank capacity NOT_DERIVED (6928 = 0, 3 missing items)",
+   "killed": true
+  },
+  {
+   "target": "KK area identity on every (box, F) for c = 1, 2 (6931)",
+   "killed": true
+  },
+  {
+   "target": "Path D: c = 2 irreducible = criterion; c = 1 none (6933)",
+   "killed": true
+  },
+  {
+   "target": "ball ratios: c = 1 marginal at n = 3, below 1 for n >= 4; c = 2 below 1 everywhere (6932)",
+   "killed": true
+  },
+  {
+   "target": "signed PSD control PD, signed non-PSD control detected, quadratic-form identity 49/49 (6936)",
+   "killed": true
+  },
+  {
+   "target": "tensor is frame-labelled (T6937 CONDITIONAL, extension X-UTENSOR)",
+   "killed": true
+  },
+  {
+   "target": "cluster rule refuted at isotropy: r = n, endpoint-inadmissible (6939)",
+   "killed": true
+  },
+  {
+   "target": "corrected OP19 table equals S92 selectors-92 #6773 rows [d, r, n, eq] with differ = n - eq",
+   "killed": true
+  },
+  {
+   "target": "d = 3, r = 1 theorem matches on every TS89 box (16940)",
+   "killed": true
+  },
+  {
+   "target": "restricted regions carry endpoint labels r <= d - 3 (6941)",
+   "killed": true
+  },
+  {
+   "target": "linearisation derived (Pl\u00fccker O(1)), no inserted coefficient (6949)",
+   "killed": true
+  },
+  {
+   "target": "one-line locus unstable for every k; semistable 0 (6954, 16951)",
+   "killed": true
+  },
+  {
+   "target": "multi-line exclusion finite-only: uncertified stars > 0 so T6953 not PROVEN",
+   "killed": true
+  },
+  {
+   "target": "no A3_SELECTED anywhere; A3 terminal A3_PREMISE",
+   "killed": true
+  },
+  {
+   "target": "gluing countermodel: S83 two-patch, union not A3, overlap carries no label (6963)",
+   "killed": true
+  },
+  {
+   "target": "linear Hom no-go: all 0 for n = 2..4 (6977)",
+   "killed": true
+  },
+  {
+   "target": "bilinear Hom: only Sym^2 -> End is 1 (6978)",
+   "killed": true
+  },
+  {
+   "target": "no native iota (6972) and Q not recovered without Q (6974)",
+   "killed": true
+  },
+  {
+   "target": "determinant holonomy: no negative or non-real cycle (6982, 16982)",
+   "killed": true
+  },
+  {
+   "target": "w1 = 0 reported separately from the local-system test; ORIENTATION not derived",
+   "killed": true
+  },
+  {
+   "target": "projection transport non-isometric on every edge and holonomy != id on every triangle (6992, 6993)",
+   "killed": true
+  },
+  {
+   "target": "H_F sectors: dimension matched in every sector, total 16, H_F 32 (6999, 16999)",
+   "killed": true
+  },
+  {
+   "target": "A_F dimension = sum of squared sector dims (7001)",
+   "killed": true
+  },
+  {
+   "target": "KO-dimension 6 from J^2 = +1, J Gamma = -Gamma J (7000)",
+   "killed": true
+  },
+  {
+   "target": "D_F first-order admissible space 0 and no doublet fluctuation; T7006 NOT_DERIVED",
+   "killed": true
+  },
+  {
+   "target": "Yukawa doublet couplings counted from the 17005 rows (7005)",
+   "killed": true
+  },
+  {
+   "target": "per-generation anomalies all 0 and do not constrain m (7011, 17011)",
+   "killed": true
+  },
+  {
+   "target": "E8 grading 48 + 4 x 50 = 248 (7020)",
+   "killed": true
+  },
+  {
+   "target": "E8/Z5 bracket blocked (7017 = 0) and T7018 / T7019 inherit the blocker",
+   "killed": true
+  },
+  {
+   "target": "cross matrix computed: feeds = (B identifiable and native iota) (7022)",
+   "killed": true
+  },
+  {
+   "target": "diagram arrows recomputed from ledger classes (worst over sources)",
+   "killed": true
+  },
+  {
+   "target": "STRICT layers recomputed from the ledger",
+   "killed": true
+  },
+  {
+   "target": "SPLIT_ALL layers recomputed from the ledger",
+   "killed": true
+  },
+  {
+   "target": "STRICT gate code equals the truth table, gate-93 #17025 and STRUCT93",
+   "killed": true
+  },
+  {
+   "target": "SPLIT_ALL separate, does not govern; AD-85 pending",
+   "killed": true
+  },
+  {
+   "target": "gate v28: 7/7 synthetic cases, 3 negative controls rejected (17027)",
+   "killed": true
+  },
+  {
+   "target": "every narrative entry resolves to its JSON value",
+   "killed": true
+  },
+  {
+   "target": "every number displayed in a Java verdict is recomputed from its source rows",
+   "killed": true
+  },
+  {
+   "target": "ops89..93 registered, flow-reachable, catalogued, coverage records",
+   "killed": true
+  },
+  {
+   "target": "ledger classes of Java tasks equal the Java verdicts",
+   "killed": true
+  },
+  {
+   "target": "AD-131..138 recorded with defaults; AD-130 PENDING_DEFAULT_YES; next AD-139",
+   "killed": true
+  },
+  {
+   "target": "Lean: certificates check, every negative control fails",
+   "killed": true
+  },
+  {
+   "target": "focused Maven exit 0, 0 failures / errors",
+   "killed": true
+  },
+  {
+   "target": "regression chunks S70-S93 exit 0",
+   "killed": true
+  },
+  {
+   "target": "CI reported as CI_NOT_RUN",
+   "killed": true
+  },
+  {
+   "target": "public delta against the actual public head, dry-run equals the target tree",
+   "killed": true
+  },
+  {
+   "target": "zip union manifest equals ls-tree of the release ref",
+   "killed": true
+  },
+  {
+   "target": "CONTENT profile: dry-run vs target PASS; never a self-comparison; WEB_UPLOAD profile run",
+   "killed": true
+  },
+  {
+   "target": "bundle verified with refs session80..86, 88..93",
+   "killed": true
+  },
+  {
+   "target": "post-FINAL record names FINAL (K8); no VERIFY-named release claim",
+   "killed": true
+  }
+ ]
+}

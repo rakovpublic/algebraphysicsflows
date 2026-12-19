@@ -1,0 +1,129 @@
+{
+ "id": "PR-CAP93",
+ "task": "T6881",
+ "frozen_before_results": true,
+ "triad": {
+  "pre": "B^pre_D = A_(D-2) / 4 G_D (CAPACITY_REINDEXED)",
+  "post": "B^post_(D,r) = A_(D-r-2)(dK') / 4 G_(D-r), G_(D-r) = G_D / Vol_r(F) (POST_CAPACITY_CONDITIONAL[fibre; normalisation; area law])",
+  "direct": "a capacity deciding a direct rank-r event within one trigger (DIRECT_RANK_CAPACITY_NOT_DERIVED unless derived)"
+ },
+ "KK": {
+  "c=1": "S^1, circumference = extent",
+  "c=2": "S^1/Z2, circumference = 2 x extent",
+  "induced_measure": "product measure on K' x F"
+ },
+ "tensor_routes": [
+  "source contraction U_a (§3.7.2 para 122/123)",
+  "polarisation of the quadratic form a -> U(e_a) over all orthonormal frames",
+  "X-UTENSOR extension"
+ ],
+ "psd_controls": {
+  "signed_psd": "nu = 2 delta_e1 + 2 delta_e2 - delta_(e1+e2)/sqrt2 -> U = [[3/2,-1/2],[-1/2,3/2]]",
+  "signed_non_psd": "nu = delta_e1 - 2 delta_e2 -> U = diag(1,-2)"
+ },
+ "OP19_classes": {
+  "boxes": "d = 3, 4, 5 (TS89 / TS92)",
+  "ellipsoid": "solid ellipsoids, semi-axes a <= b <= c",
+  "simplex": "corner simplices conv(0, a e1, b e2, c e3)",
+  "generic": "LCG / W90 correlated states",
+  "endpoint_label": "every (d, r) row carries r <= d - 3 separately (Rule 80)"
+ },
+ "quotes": [
+  {
+   "label": "trigger",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 19,
+   "sha256": "0c24d9c4c11a3fb9a78c69367cb503be73769ac6fca4276780280c3364fd15d1",
+   "text": "χ_k(V, t) ≡ S_total(V, t) / [A_{(k−1)D}(∂V, t) / (4G_k)]"
+  },
+  {
+   "label": "trigger",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 20,
+   "sha256": "0efae5f7caa14e628467e2489aaed8cb66f8b70a1db7411a76589272b01a98a9",
+   "text": "where V is a k-dimensional spatial region at time t, ∂V its (k−1)-dimensional boundary, A_{(k−1)D} the (k−1)-dimensional measure of the boundary, and G_k the Newton constant in the k-dimensional ambient spacetime (with [G_k] = L^{k−2} so that S = A/(4G_k) is dimensionless). When χ_k → 1, the k-dimensional description fails and the state of the region must be re-encoded on its (k−1)-dimensional boundary. Information is not lost, but the manifold on which the state is represented becomes lower-dimensional."
+  },
+  {
+   "label": "trigger",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 53,
+   "sha256": "6ec68edbc95b7ced13c40f5a01e523d2aefb828a7ece9717266cce880aa97115",
+   "text": "The trigger fires when this fractional saturation reaches unity locally."
+  },
+  {
+   "label": "information_entropy",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 21,
+   "sha256": "2873e18c0d980919f2186c6fca78c92997798e6445b074bddc4a8c3e63213503",
+   "text": "Total-entropy decomposition (new in v7.5). S_total has two contributions, with relative weights that depend on k:"
+  },
+  {
+   "label": "information_entropy",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 22,
+   "sha256": "ed8aa98bee6214b23db61955d299392eb79f3399073cacdb79063cea0a52bbac",
+   "text": "S_total(V, t) = ∫_V [ ρ_matter(x, t) + (c_W / G_k) × W_k(x, t) ] d^{k}x"
+  },
+  {
+   "label": "U_a",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 121,
+   "sha256": "af39172355065e1b727428b53d1fa9a6855b3de07f469b38ed4b3f2dd16dd00d",
+   "text": "Directional occupancy. Resolve the entropic content of §1.1 along each candidate direction. The occupancy of direction e_a in V_k is"
+  },
+  {
+   "label": "U_a",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 122,
+   "sha256": "dc8d917cdfb75d771f6b8ff39bd3724f17992a64aaab14d8bd40de46ba1e5b19",
+   "text": "U_a = ∫_{V_k} [ ρ_matter(x) + (c_W / G_k) W_k(x) ] · ω_a(x) d^k x ,"
+  },
+  {
+   "label": "U_a",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 123,
+   "sha256": "6a5067f56292793e13f4cc6f7edf725be422e6225dc642965e7ae093e539bb8c",
+   "text": "where ω_a(x) is the directional extent weight — the fraction of the local content spread along e_a, operationally the a-a component of the normalised content-extent (second-moment) tensor M_{ab}(x) = ⟨ (Δx_a)(Δx_b) ⟩_content. U_a is large for a direction richly filled and extended by matter, small for a direction along which the region is thin and matter-poor. The reduction selects"
+  },
+  {
+   "label": "I_k",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 126,
+   "sha256": "d1872180a01844338fdfd67c81c08260ff9787b877518370ab27bc6fe24ecb64",
+   "text": "I_{k−1}(fold a) = A_{k−2}(∂V′) / V_{k−1}^{(k−2)/(k−1)} ,"
+  },
+  {
+   "label": "OP19",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 128,
+   "sha256": "c01209f586224a25595ef235deb43524d6d633b83a0bb04cafc4098a79807d53",
+   "text": "argmin_a U_a = argmin_a I_{k−1}(fold a) ,"
+  },
+  {
+   "label": "OP19",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 129,
+   "sha256": "ea59d8ad385ae134b10ba197ccd628c5b6e41cc7d4c3e570d88be568697532be",
+   "text": "the least-matter-occupancy rule and the lowest-area-to-volume rule are the same rule under the self-extent correlation; the proof that c_g &gt; 0 holds generically rather than as a modelling assumption is OP19."
+  },
+  {
+   "label": "OP19",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 149,
+   "sha256": "1b9264263c0a18b643973e623086b1458cf9ae53ad0f1f992cebda86e7ad81f7",
+   "text": "OP19 — Equivalence of least-occupancy and lowest-area-to-volume selection. Prove that the self-extent correlation c_g &gt; 0 — matter occupancy implies geometric extent — holds generically for χ_k → 1 regions, so that argmin_a U_a = argmin_a I_{k−1}(fold a) is a theorem rather than a modelling assumption. Resolution path: the isoperimetric machinery of §3.6 (Osserman) combined with a self-gravitating-extent lemma; conformal-bootstrap and CDT-IR tools (Resolution Path 7) for the strong-coupling regime."
+  }
+ ]
+}

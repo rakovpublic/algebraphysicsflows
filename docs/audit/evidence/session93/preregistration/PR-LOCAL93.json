@@ -1,0 +1,22 @@
+{
+ "id": "PR-LOCAL93",
+ "task": "T6881",
+ "frozen_before_results": true,
+ "collar": "F(x) = x - phi(x) P_E x, phi continuous piecewise-linear radial: phi = 1 on |x| <= r0, (r1 - |x|)/(r1 - r0) on r0 <= |x| <= r1, 0 outside (sup-norm radius, rational); CANDIDATE_LOCAL_MAP (AD-134)",
+ "classes": {
+  "fixed_plane": "E constant",
+  "varying_plane": "E_x = span(e1 + t(x) e2) with t piecewise linear (projection field derivative included)"
+ },
+ "overlap_classes": [
+  "orthogonal planes",
+  "equal planes",
+  "nested planes",
+  "generic planes"
+ ],
+ "commutation_test": "exact rational evaluation of F1(F2(x)) - F2(F1(x)) on grid points of U1 cap U2 plus symbolic component formula",
+ "exclusion_candidates": [
+  "global post-fold ratio rho < 1 (ball n >= 4 at c = 1; all n at c = 2)",
+  "pointwise chi_post(y) < 1 on the overlap (requires a pointwise chi field: source check)"
+ ],
+ "cocycle": "three supports with common intersection: event records, pushforward masses and residue partition compared over all 6 orders"
+}

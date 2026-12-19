@@ -1,0 +1,19 @@
+{
+ "task": "T6874",
+ "tree": "8b76c2d6ceb3d3ec72afd435f9b8a7a1b9c27af7",
+ "focused_maven": {
+  "command": "mvn -o test -Dtest=Session92CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest (groupimp)",
+  "tests": 9,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "exit": 0,
+  "seconds": 79,
+  "s92_reported": "8 + 1 / 0 failures"
+ },
+ "check_independent92": "26/26",
+ "verify_session92": "verify_session92: 81/81 checks, mutants killed 51/51",
+ "all1880": "pre-existing NullPointerException in ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues (S88-S92); scope re-confirmed at T7031",
+ "CI": "CI_NOT_RUN",
+ "side_effects": "git status after the baseline runs: "
+}

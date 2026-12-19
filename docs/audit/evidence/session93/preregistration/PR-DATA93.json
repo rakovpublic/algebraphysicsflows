@@ -1,0 +1,201 @@
+{
+ "id": "PR-DATA93",
+ "task": "T6879",
+ "frozen_before_results": true,
+ "S92_data": {
+  "LCG": {
+   "seed": 90,
+   "N": 4000,
+   "shape": "4 x 3 integer vertices",
+   "generator": "x -> (1103515245 x + 12345) mod 2^31, coordinate (x >> 16) mod 31",
+   "sha256": "0429d315fc3a7bface3e894183f87f3d9bd139653a11389d2bc68011fee9377f",
+   "java": "Session90Update.lcgSample"
+  },
+  "W90": {
+   "coordinates": [
+    [
+     24,
+     14,
+     2
+    ],
+    [
+     20,
+     18,
+     20
+    ],
+    [
+     10,
+     30,
+     7
+    ],
+    [
+     12,
+     30,
+     9
+    ]
+   ],
+   "perturbation": "scale by 1000, +-1 on one coordinate (24 perturbations)"
+  },
+  "TS89": {
+   "grid": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    100
+   ],
+   "d3": 84,
+   "d4": 210,
+   "sha256": "c1d341b897a45614e24d6c26afe8487283cef34b45137dcc6db681e353b112a4",
+   "java": "Session85Transition.multisets(d)"
+  },
+  "TS92": {
+   "extents": "1..7",
+   "d5": 462,
+   "d6": 924,
+   "sha256": "c0153441fc842f1eeab7281f39de0c0d17fc64a3c5afdff8675f528f2646c8b4",
+   "symbolic": "ordered extent equality strata (compositions of n) classified symbolically at T6818"
+  },
+  "SIMP3-89": {
+   "java": "Session89Cascade.simp3 (tetrahedra with vertex 0 and three points of {0,1,2}^3, det != 0)"
+  },
+  "SIMP4-92": {
+   "seed": 92,
+   "N": 600,
+   "shape": "5 x 4 integer vertices (4-simplices), degenerate (det = 0) excluded",
+   "sha256": "5c6268aeb9bf91ffd560dd7dc25db7a1f6f643c929fe4e865a9047e3161d3930"
+  },
+  "ELL92": {
+   "generator": "Sigma = Q diag(a_1^2..a_n^2) Q^T / (n + 2) (uniform measure on the solid ellipsoid), Q = Cayley transform (I - S)(I + S)^-1 of the integer skew matrix S with S_ij = ((i + 2 j + seed) mod 5) - 2 (i < j), rational orthogonal",
+   "semi_axes": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     2,
+     3,
+     3,
+     5
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     1,
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "endpoint": {
+   "3": {
+    "D": 4,
+    "endpoint_admissible_max_rank": 0,
+    "endpoint_admissible_ranks": []
+   },
+   "4": {
+    "D": 5,
+    "endpoint_admissible_max_rank": 1,
+    "endpoint_admissible_ranks": [
+     1
+    ]
+   },
+   "5": {
+    "D": 6,
+    "endpoint_admissible_max_rank": 2,
+    "endpoint_admissible_ranks": [
+     1,
+     2
+    ]
+   },
+   "6": {
+    "D": 7,
+    "endpoint_admissible_max_rank": 3,
+    "endpoint_admissible_ranks": [
+     1,
+     2,
+     3
+    ]
+   }
+  }
+ },
+ "S92_data_sha256": "2b30d7404dea4c8e7264858a5a8ef8adcdf7de8008fdccd1cde9a1b185262607",
+ "relaxation_models": {
+  "rule": "after an event the residual body relaxes to the round ball of equal n-volume (§3.7 para 113: 'the residual directions relax to the isotropic configuration')",
+  "ball_ratio": "rho_n(c) = n omega_n / (2 c (n - 1) omega_(n-1)) (S92 T6793, fibre = one diameter with circumference convention c)",
+  "box_ratio": "rho_a(c) = S / (c (S - x_a)), S = sum_i 1/l_i, x_a = 1/l_a (S85 chi', S92 T6792)",
+  "orderings": [
+   "tau_relax < tau_retrig",
+   "tau_relax > tau_retrig"
+  ]
+ },
+ "fibre_topologies": {
+  "c=1": "S^1 with circumference = folded extent",
+  "c=2": "S^1/Z2 orbifold (circumference 2 x extent)"
+ },
+ "SM_catalogues": {
+  "S77_multi_line_census": "T_nat stars from Session84Base.tnat() with >= 2 distinct label lines (degree-six interior)",
+  "S83_two_patch": "Session83Geometry fold-pair-83 mode 3 (row 5220)",
+  "S86_stars": "84 T_nat stars, 13 NPU / A3 (SELECTION_NPU_S86.md), 71 non-NPU",
+  "building": "81-vertex star complexes (Session85Complex / Session91Base.cxs()): 129 edges, 94 triangles, 65 fundamental cycles"
+ },
+ "generator_blobs": {
+  "groupimp/src/main/java/mathematics/jordan/Session85Transition.java": "058f731e1c6fd646b32f08c9fb82b73241ce91a8",
+  "groupimp/src/main/java/mathematics/jordan/Session92Base.java": "86773edb3067636fc293e0a8966043c63097c64a",
+  "groupimp/src/main/java/mathematics/jordan/Session84Base.java": "89fa155544beb6ba861d709cc523fb8e6cab664f",
+  "groupimp/src/main/java/mathematics/jordan/Session83Geometry.java": "5a50980f466b0c78530654842122e4e341d437d4",
+  "groupimp/src/main/java/mathematics/jordan/Session83Universe.java": "4d3bcf9862e1719491bbe10227df56bede4389bd",
+  "groupimp/src/main/java/mathematics/jordan/Session85Complex.java": "12327cbb501f2701460549c73e897de1fb0dd6b2",
+  "groupimp/src/main/java/mathematics/jordan/Session91Base.java": "e46ef29ed7a6d5b144c9ff56d50a25505b576a8f",
+  "docs/audit/SELECTION_NPU_S86.md": "1218df8549434b9bf7e7cccad9b16a7d8ece7518",
+  "docs/audit/CASCADE_HISTORY_ROUTE_S83.md": "ea9f372228be63c332dd366f31efa8837f536731",
+  "docs/audit/STRUCTURAL_MODE_S77.md": "f2eed0d1ef4bcc3cf5d08f618808c84c0bf1f02b",
+  "docs/audit/evidence/session91/TASK6531_PLUS_OPS_ROWS.json": "9e0407c51e888e931a6acf6adba10d06a6eab84c",
+  "docs/audit/evidence/session86/OPS_ROWS_S86.json": "f93a55bb0a8e4a9e598747ed3906424cc81a6c28"
+ }
+}

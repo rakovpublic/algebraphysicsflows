@@ -1,0 +1,198 @@
+{
+ "id": "PR-RANK93",
+ "task": "T6880",
+ "frozen_before_results": true,
+ "target_rank_supplied": false,
+ "paragraph_index": "0-based <w:p> index of word/document.xml of the CCDR v7.10 blob",
+ "P-RET-core": {
+  "axioms": {
+   "LOC": "locality: an event at x modifies the state only on its support U_x (quotes: locality)",
+   "ASY": "source-scoped asynchrony: events with disjoint supports commute; overlapping supports are NOT asserted to commute (quotes: asynchrony)",
+   "TRG": "trigger: an event fires at x only if chi >= 1 at x in the pre-state (quotes: trigger)",
+   "ENC": "information re-encoding S_active + S_residue = S_total (AD-124 PREMISE, not a source quote; f_j a transfer fraction only)"
+  },
+  "open_hypotheses": {
+   "AD-120": "rank one is an open hypothesis, not a core axiom",
+   "AD-128": "DIRECT r_direct and SEQUENTIAL m_cascade never identified"
+  },
+  "source_observables": [
+   "chi (trigger)",
+   "U_a (frame-labelled diagonal, §3.7.2)",
+   "M_ab (second moment)",
+   "I_k (isoperimetric)",
+   "F[dV]"
+  ],
+  "quotes": [
+   {
+    "label": "locality",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 26,
+    "sha256": "a8942e1e3689488cbd4082c163dc5084a95a0fb6c3f7162612848f7e00961a4d",
+    "text": "Earlier versions (v5, v6) treated the cascade either as a single Big Bang event or as a fast early-universe succession. That treatment was internally inconsistent with identifying black-hole formation and de Sitter radiation as ongoing reductions. v7 resolved the inconsistency: each cascade stage is a locally triggered event. The Big Bang is just the earliest, most-globally-synchronised reduction in our patch, not the only one."
+   },
+   {
+    "label": "locality",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 27,
+    "sha256": "810e7319cf8c732e49084905757fa529647e552722306122068d00366d0223a0",
+    "text": "Each reduction k → k−1 may be: completed (the residue DM_k is a frozen relic), ongoing (the residue mass m_k(t) drifts, ε_k(t) grows), or not yet triggered globally. Different patches of the universe may have different cascade histories, predicting density-correlated spatial variation in the local composition of the dark sector. The Round-7 and Round-8 results, taken together, are increasingly consistent with this picture: the empirical pattern emerging across rounds is one of density-stratified excesses in multiple independent observables (P30 κ, P3 filament texture, P38 void-wall kurtosis, CL2 PTA-residual × κ cross-link), all in the predicted direction, against a still-undetermined heavy-DM peak structure."
+   },
+   {
+    "label": "asynchrony",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 5,
+    "sha256": "dd0b194af0f3c55833231829862d2f533015bed369d4ff1e9bc827fd779c4fa8",
+    "text": "The framework treats dimensional reductions as local, asynchronous, and potentially ongoing — the same physics governs the Big Bang, black-hole formation, and de Sitter evaporation. The number of bulk dimensions N is an observable, to be determined by counting distinct dark-matter species in direct-detection experiments, not a theoretical input. The framework explicitly forbids superluminal information transfer and respects thermodynamic time directionality."
+   },
+   {
+    "label": "asynchrony",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 27,
+    "sha256": "810e7319cf8c732e49084905757fa529647e552722306122068d00366d0223a0",
+    "text": "Each reduction k → k−1 may be: completed (the residue DM_k is a frozen relic), ongoing (the residue mass m_k(t) drifts, ε_k(t) grows), or not yet triggered globally. Different patches of the universe may have different cascade histories, predicting density-correlated spatial variation in the local composition of the dark sector. The Round-7 and Round-8 results, taken together, are increasingly consistent with this picture: the empirical pattern emerging across rounds is one of density-stratified excesses in multiple independent observables (P30 κ, P3 filament texture, P38 void-wall kurtosis, CL2 PTA-residual × κ cross-link), all in the predicted direction, against a still-undetermined heavy-DM peak structure."
+   },
+   {
+    "label": "trigger",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 19,
+    "sha256": "0c24d9c4c11a3fb9a78c69367cb503be73769ac6fca4276780280c3364fd15d1",
+    "text": "χ_k(V, t) ≡ S_total(V, t) / [A_{(k−1)D}(∂V, t) / (4G_k)]"
+   },
+   {
+    "label": "trigger",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 20,
+    "sha256": "0efae5f7caa14e628467e2489aaed8cb66f8b70a1db7411a76589272b01a98a9",
+    "text": "where V is a k-dimensional spatial region at time t, ∂V its (k−1)-dimensional boundary, A_{(k−1)D} the (k−1)-dimensional measure of the boundary, and G_k the Newton constant in the k-dimensional ambient spacetime (with [G_k] = L^{k−2} so that S = A/(4G_k) is dimensionless). When χ_k → 1, the k-dimensional description fails and the state of the region must be re-encoded on its (k−1)-dimensional boundary. Information is not lost, but the manifold on which the state is represented becomes lower-dimensional."
+   },
+   {
+    "label": "trigger",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 53,
+    "sha256": "6ec68edbc95b7ced13c40f5a01e523d2aefb828a7ece9717266cce880aa97115",
+    "text": "The trigger fires when this fractional saturation reaches unity locally."
+   },
+   {
+    "label": "information_entropy",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 21,
+    "sha256": "2873e18c0d980919f2186c6fca78c92997798e6445b074bddc4a8c3e63213503",
+    "text": "Total-entropy decomposition (new in v7.5). S_total has two contributions, with relative weights that depend on k:"
+   },
+   {
+    "label": "information_entropy",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 22,
+    "sha256": "ed8aa98bee6214b23db61955d299392eb79f3399073cacdb79063cea0a52bbac",
+    "text": "S_total(V, t) = ∫_V [ ρ_matter(x, t) + (c_W / G_k) × W_k(x, t) ] d^{k}x"
+   }
+  ]
+ },
+ "P-RET+selector": {
+  "axiom": "SEL: given r, the folded plane E minimises tr(P_E U) (Ky Fan); admissible only if a native basis-independent tensor U_ab is established (Block D tensor gate, AD-135)",
+  "status_rule": "conditional / blocked by the tensor gate; never used for a core independence claim (Rule 100)",
+  "quotes": [
+   {
+    "label": "selector",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 120,
+    "sha256": "b556de52319ff4f479b0126ed9d1b573a3927dede16536ae062c702f084867cf",
+    "text": "Selection statement. Among the (k−1) candidate spatial directions, the k → k−1 reduction folds the direction of least matter occupancy — the direction along which the region’s substance, particles, and content are most sparsely distributed. Equivalently, and provably so under the bridging proposition below, it folds the direction whose removal yields the lowest area-to-volume ratio of the resulting (k−1)-configuration, i.e. the smallest isoperimetric deformation from the round ball. This is the directional companion of §3.6: §3.6 chose the shape, §3.7.2 chooses the axis, by the same holographic-efficiency logic."
+   },
+   {
+    "label": "selector",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 124,
+    "sha256": "bbc69e6c967e1f0d927d287d74bccdc936752dfa380f8bc31ee1e13d9274a903",
+    "text": "n_k = e_{a*} ,   a* = argmin_a U_a ."
+   },
+   {
+    "label": "U_a",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 121,
+    "sha256": "af39172355065e1b727428b53d1fa9a6855b3de07f469b38ed4b3f2dd16dd00d",
+    "text": "Directional occupancy. Resolve the entropic content of §1.1 along each candidate direction. The occupancy of direction e_a in V_k is"
+   },
+   {
+    "label": "U_a",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 122,
+    "sha256": "dc8d917cdfb75d771f6b8ff39bd3724f17992a64aaab14d8bd40de46ba1e5b19",
+    "text": "U_a = ∫_{V_k} [ ρ_matter(x) + (c_W / G_k) W_k(x) ] · ω_a(x) d^k x ,"
+   },
+   {
+    "label": "U_a",
+    "doc": "CCDR v7.10",
+    "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+    "paragraph": 123,
+    "sha256": "6a5067f56292793e13f4cc6f7edf725be422e6225dc642965e7ae093e539bb8c",
+    "text": "where ω_a(x) is the directional extent weight — the fraction of the local content spread along e_a, operationally the a-a component of the normalised content-extent (second-moment) tensor M_{ab}(x) = ⟨ (Δx_a)(Δx_b) ⟩_content. U_a is large for a direction richly filled and extended by matter, small for a direction along which the region is thin and matter-poor. The reduction selects"
+   }
+  ]
+ },
+ "typed_domains": {
+  "H_direct": "DIRECT one-trigger events, carry r_direct",
+  "H_seq": "SEQUENTIAL histories, carry m_cascade",
+  "H_unresolved": "UNRESOLVED_SEQUENTIAL, keep all records, no r_direct, no inferred equivalence",
+  "coercion": "no method maps m_cascade to r_direct (verified by the Java type scan)"
+ },
+ "identifiability": {
+  "outcome": "q outcome-identifiable on C iff h ~outcome h' => q(h) = q(h')",
+  "premise": "premise-determined iff every model of the named premise set assigns the same q to the same initial state",
+  "history_only": "neither",
+  "criterion": "r_direct outcome-identifiable on C iff O(H_r) cap O(H_s) = empty for all r != s (Rule 99)"
+ },
+ "countermodel_protocol": "Rule 87: two models of the named premise set, per-axiom certificates, equal source observables at the same initial state, different r_direct on a common nonempty endpoint-admissible direct domain (d >= 5)",
+ "telescoping": "product bodies (boxes) with product fibres; rho^dir_r = prod_j rho_(a_j) in every order; residual fold-order independent; compared with the ball (non-product) class",
+ "outcome_maps": {
+  "O_ev": "single direct event: (residual dimension, residual shape class, residual extents / volume, defect R, post ratio class)",
+  "O_term": "terminal state of the complete admissible cascade started by the event under the declared ordering (tau_relax vs tau_retrig): (terminal dimension, terminal shape class, terminal size data, total defect)"
+ },
+ "relaxation_orderings": [
+  "tau_relax < tau_retrig (relax before the post-fold trigger is evaluated)",
+  "tau_relax > tau_retrig (trigger evaluated on the unrelaxed residual; relaxation after the cascade)"
+ ],
+ "route_checklists": {
+  "dynamical": [
+   "fold-deformation space",
+   "second variation",
+   "cubic tr A^3 coefficient sign",
+   "quartic beta and gamma",
+   "mode -> direction map"
+  ],
+  "information": [
+   "dimensionless chi_(D,r)(E) comparable across r within one trigger (not post-fold, not KK-conditional)"
+  ]
+ },
+ "quotes_relaxation": [
+  {
+   "label": "relaxation",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 113,
+   "sha256": "9c5b313c0b6abb50e81c263eaf6d215752ac46f2c03d63f4896ecb5353996c66",
+   "text": "Scope and relation to §3.6. §3.6 fixes the shape of the reducing boundary — the round (k−1)-sphere — under the implicit assumption that the surviving directions are isotropic. §3.7 supplies the two questions §3.6 leaves open: (i) which of the candidate spatial directions the reduction removes when the bulk region is anisotropic, and (ii) how the identity and orientation of that removed direction propagate into the physics on both sides of the reduction — in particular into the chirality of the 3+1D effective theory. The two sections compose: §3.7 selects the axis to fold and orients it; once the least-occupied axis is removed, the residual directions relax to the isotropic configuration whose extremal boundary is the (k−1)-sphere of §3.6. §3.7 modifies no prior commitment of §§1–3; it makes explicit a direction label that the scalar χ_k criterion suppresses."
+  },
+  {
+   "label": "fold_frame",
+   "doc": "CCDR v7.10",
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "paragraph": 116,
+   "sha256": "c83cb6dbbf3a8a28e3c7d55caf8a34dc87ff11831a2ced8805b6c794fb56d6de",
+   "text": "We promote the folded direction to a primary datum of each reduction. Let the pre-reduction region V_k carry, at the trigger, an orthonormal frame {e_0 (time), e_1, …, e_{k−1}} (unit vectors; hats suppressed) adapted to the local cascade geometry. The k → k−1 reduction removes one spatial direction; label the unit vector along it the reduction co-vector n_k ∈ {e_1, …, e_{k−1}}, together with a cascade orientation ε_k = ±1 fixing the arrow along n_k (defined in §3.7.3). The pair (n_k, ε_k) is the fold address of the step. The post-reduction physics is a functional of the fold address, not only of k:"
+  }
+ ]
+}
