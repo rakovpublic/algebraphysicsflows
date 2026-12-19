@@ -1,0 +1,24 @@
+{
+ "session": 90,
+ "frozen_after_implementation": true,
+ "note": "Written after S90-FLOW as a record of what the code freezes; it does not predate the results (rule 45/49 precedence NOT satisfied).",
+ "candidates": [
+  "U0 pushforward (F_k)_# mu_k",
+  "U1 shadow-uniform (U-RECOMPUTE)",
+  "U2 central-section-uniform",
+  "U_1/2 mixture"
+ ],
+ "axioms": [
+  "LOC",
+  "ONE",
+  "POS",
+  "NORM",
+  "EQ",
+  "COMM",
+  "COV",
+  "BODY",
+  "AFF"
+ ],
+ "generic_sample": "LCG seed 90, x -> 1103515245x + 12345 mod 2^31, coordinate (x >> 16) % 31, N = 4000",
+ "witness": "W90 = {(24,14,2),(20,18,20),(10,30,7),(12,30,9)}"
+}

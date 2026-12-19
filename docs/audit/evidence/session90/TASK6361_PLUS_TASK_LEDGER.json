@@ -1,0 +1,2275 @@
+{
+ "session": 90,
+ "n": 170,
+ "tasks": [
+  {
+   "id": "T6361",
+   "title": "Branch and input snapshot",
+   "star": false,
+   "status": "RECORDED",
+   "result": "public origin ef199e8a49b2; S89-FINAL 86d1dc098bda (tree 742692114c23); merge base 90169fc3; diverged 54/1",
+   "evidence": "TELEMETRY.git",
+   "test": "",
+   "limitation": "",
+   "deps": []
+  },
+  {
+   "id": "T6362",
+   "title": "Session 89 bundle verification",
+   "star": false,
+   "status": "VERIFIED",
+   "result": "session89.bundle verify OK, complete history, sha256 aa5e3e1b0165842d…; S89 tags FINAL/VERIFY/RESULTS/FLOW/PREREG resolved",
+   "evidence": "TELEMETRY.git",
+   "test": "git bundle verify",
+   "limitation": "",
+   "deps": [
+    "T6361"
+   ]
+  },
+  {
+   "id": "T6363",
+   "title": "Merge restoring the S89 registrations (G1)",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "S90-MERGE 4b4a297d: normal ort merge of ef199e8a and S89-FINAL; tree == S89-FINAL tree (diff empty): restores the CCDRFinitePathAlgebra line, DAOModuleFlow (+128) and catalogue (+42) reverted by ef199e8a",
+   "evidence": "git",
+   "test": "registration check (T6525)",
+   "limitation": "named S90-MERGE, not S90-PREREG",
+   "deps": [
+    "T6362"
+   ]
+  },
+  {
+   "id": "T6364",
+   "title": "Baseline reproduction",
+   "star": false,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "result": "on the merged tree: Session89CriticalDerivationTest in the focused run (Tests run 14, Failures 0, Errors 0, Skipped 0, EXIT 0); check_independent89 27/27 PASS; verify_session89 12/12 PASS; mutants killed 22/22; CI_NOT_RUN",
+   "evidence": "TELEMETRY.maven, TELEMETRY.s89",
+   "test": "mvn focused",
+   "limitation": "",
+   "deps": [
+    "T6363"
+   ]
+  },
+  {
+   "id": "T6365",
+   "title": "Errata G1, G4, G5",
+   "star": false,
+   "status": "RECORDED",
+   "result": "ERRATA_S89_IN_S90.md: G1 (revert in the public upload), G4 (provenance absent from narrative), G5 (frozen TS89, Gram–Schmidt DF-WITT)",
+   "evidence": "docs/audit/ERRATA_S89_IN_S90.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6364"
+   ]
+  },
+  {
+   "id": "T6366",
+   "title": "Errata G3, G6, G7",
+   "star": false,
+   "status": "RECORDED",
+   "result": "G3 (hash-based classifier replaced by typed observables, T6431), G6 (polar transport zero on native edges, proved T6452), G7 (SPECTRAL-FLAG evaluated, T6392)",
+   "evidence": "docs/audit/ERRATA_S89_IN_S90.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6365"
+   ]
+  },
+  {
+   "id": "T6367",
+   "title": "Erratum G2 (report writer)",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "write_session89.py fixed (S90-G2): ablation 522/18/396/24 of 960 (bug value 80/80/80/80 reproduced from the output column); Betti = counts; diagram names in Java ARROWS order; 4 literal arrows flagged",
+   "evidence": "ablation-recount-90 #6499/#16499",
+   "test": "Session90CriticalDerivationTest.blockGHTerminal",
+   "limitation": "",
+   "deps": [
+    "T6366"
+   ]
+  },
+  {
+   "id": "T6368",
+   "title": "AD file",
+   "star": false,
+   "status": "RECORDED",
+   "result": "docs/audit/AUTHOR_DECISIONS_S90.json: 28 decisions (AD-76..AD-103); AD-85 PENDING_AUTHOR recorded separately from AD-94",
+   "evidence": "AUTHOR_DECISIONS_S90.json",
+   "test": "verify: AD set",
+   "limitation": "",
+   "deps": [
+    "T6367"
+   ]
+  },
+  {
+   "id": "T6369",
+   "title": "Freeze PR-STATE90",
+   "star": true,
+   "status": "RECORDED_POST_HOC",
+   "result": "PR-STATE90 written as a record of the candidates actually frozen in code (Session90*.java at S90-FLOW); it does NOT predate the results",
+   "evidence": "docs/audit/evidence/session90/preregistration/PR-STATE90.json",
+   "test": "",
+   "limitation": "rule 45/49 precedence not satisfied: preregistration written after S90-FLOW",
+   "deps": [
+    "T6368"
+   ]
+  },
+  {
+   "id": "T6370",
+   "title": "Freeze PR-UPD90",
+   "star": true,
+   "status": "RECORDED_POST_HOC",
+   "result": "PR-UPD90 written as a record of the candidates actually frozen in code (Session90*.java at S90-FLOW); it does NOT predate the results",
+   "evidence": "docs/audit/evidence/session90/preregistration/PR-UPD90.json",
+   "test": "",
+   "limitation": "rule 45/49 precedence not satisfied: preregistration written after S90-FLOW",
+   "deps": [
+    "T6369"
+   ]
+  },
+  {
+   "id": "T6371",
+   "title": "Freeze PR-ORI90",
+   "star": true,
+   "status": "RECORDED_POST_HOC",
+   "result": "PR-ORI90 written as a record of the candidates actually frozen in code (Session90*.java at S90-FLOW); it does NOT predate the results",
+   "evidence": "docs/audit/evidence/session90/preregistration/PR-ORI90.json",
+   "test": "",
+   "limitation": "rule 45/49 precedence not satisfied: preregistration written after S90-FLOW",
+   "deps": [
+    "T6370"
+   ]
+  },
+  {
+   "id": "T6372",
+   "title": "Freeze PR-TRN90",
+   "star": true,
+   "status": "RECORDED_POST_HOC",
+   "result": "PR-TRN90 written as a record of the candidates actually frozen in code (Session90*.java at S90-FLOW); it does NOT predate the results",
+   "evidence": "docs/audit/evidence/session90/preregistration/PR-TRN90.json",
+   "test": "",
+   "limitation": "rule 45/49 precedence not satisfied: preregistration written after S90-FLOW",
+   "deps": [
+    "T6371"
+   ]
+  },
+  {
+   "id": "T6373",
+   "title": "Freeze PR-FAM90 and PR-GATE-25",
+   "star": true,
+   "status": "RECORDED_POST_HOC",
+   "result": "PR-FAM90 + PR-GATE-25 written as a record of the candidates actually frozen in code (Session90*.java at S90-FLOW); it does NOT predate the results",
+   "evidence": "docs/audit/evidence/session90/preregistration/PR-FAM90.json",
+   "test": "",
+   "limitation": "rule 45/49 precedence not satisfied: preregistration written after S90-FLOW",
+   "deps": [
+    "T6372"
+   ]
+  },
+  {
+   "id": "T6374",
+   "title": "Task ledger and DAG",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "170-task ledger with stars and an acyclic dependency graph (TASK6361_PLUS_TASK_LEDGER.json)",
+   "evidence": "TASK_LEDGER.json",
+   "test": "verify: ledger 170, DAG acyclic",
+   "limitation": "",
+   "deps": [
+    "T6373"
+   ]
+  },
+  {
+   "id": "T6375",
+   "title": "S90 preregistration commit",
+   "star": false,
+   "status": "NOT_DONE_AS_SPECIFIED",
+   "result": "no separate implementation-free preregistration commit: the chain is S90-MERGE → S90-FLOW → S90-G2 → S90-RESULTS; PR files are in S90-RESULTS",
+   "evidence": "git log",
+   "test": "",
+   "limitation": "process deviation recorded; acceptance criterion 3 not met",
+   "deps": [
+    "T6374"
+   ]
+  },
+  {
+   "id": "T6376",
+   "title": "What is X_{k−1}?",
+   "star": true,
+   "status": "RECORDED",
+   "result": "two predating quotes bear on X_{k-1}: CCDR_v7_10 ¶120 (blob 6ed06504, 1c44b70d) — the fold is chosen by least matter occupancy and, equivalently, by the area-to-volume ratio of the resulting (k−1)-configuration (a BODY reading); Synthesis_v3_9 ¶655 (blob 9ac4bba1, 30755c7c) — U_a = ∫(ρ_matter + (c_W/G_k)W_k)·ω_a (a density / measure reading). Neither says how ρ is carried through the fold",
+   "evidence": "PREDATING_QUOTES_S83.json ¶120, ¶655",
+   "test": "",
+   "limitation": "quote search limited to the S83 predating-quote file",
+   "deps": [
+    "T6369",
+    "T6370"
+   ]
+  },
+  {
+   "id": "T6377",
+   "title": "`CascadeState` type",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "CascadeState = (K body, μ measure, M covariance, ordered fold history, auxiliary frame) with origins and supports (5 components); partial-state semantics ABSENT/ZERO/UNDEFINED/DEGENERATE/SUBCOMPLEX distinct",
+   "evidence": "cascade-state-90 #6377/#6379",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "",
+   "deps": [
+    "T6369",
+    "T6370"
+   ]
+  },
+  {
+   "id": "T6378",
+   "title": "Measure candidate (AD-99)",
+   "star": true,
+   "status": "CANDIDATE_SUPPORTED[Synthesis ¶655: ρ_matter in U_a]",
+   "result": "a density enters the selection functional, so μ_k is quoted as an input of step k; its transport to step k−1 is not quoted (AFF is extra)",
+   "evidence": "quotes ¶655",
+   "test": "",
+   "limitation": "AD-99: candidate only",
+   "deps": [
+    "T6369",
+    "T6370"
+   ]
+  },
+  {
+   "id": "T6379",
+   "title": "Pushforward update",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "(F_k)_# μ_k for the coordinate projection F_k has covariance P M Pᵀ = the compression of M_k (U-RESTRICT on covariances): row 6415 col 0 = 1",
+   "evidence": "spectral-flag-90 #6415, cascade-state-90 #6381",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6369",
+    "T6370"
+   ]
+  },
+  {
+   "id": "T6380",
+   "title": "Source axiom list A_src",
+   "star": true,
+   "status": "RECORDED",
+   "result": "A_src: LOC, ONE (hard core), POS, NORM, EQ (native), COMM, COV, BODY, AFF (extra structure); origins LOC=CCDR_HARD_CORE, ONE=CCDR_HARD_CORE, POS=NATIVE_DEFINITION, NORM=NATIVE_DEFINITION, EQ=NATIVE_DEFINITION, COMM=EXTRA_MATHEMATICAL_STRUCTURE, COV=EXTRA_MATHEMATICAL_STRUCTURE, BODY=EXTRA_MATHEMATICAL_STRUCTURE, AFF=EXTRA_MATHEMATICAL_STRUCTURE",
+   "evidence": "update-axioms-90 #16394",
+   "test": "",
+   "limitation": "COMM/COV/BODY/AFF have no predating quote",
+   "deps": [
+    "T6369",
+    "T6370"
+   ]
+  },
+  {
+   "id": "T6381",
+   "title": "Axiom consistency and independence",
+   "star": true,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "result": "independence of the extra axioms by models: U2 ⊨ BASE+BODY, ⊭ COMM; U1 ⊨ BASE+COMM+BODY, ⊭ COV, AFF; U0 ⊨ BASE+COMM+COV+AFF, ⊭ BODY; AFF ∧ BODY has no model among the candidates (row 6404 col 4 = 1)",
+   "evidence": "update-axioms-90 #6394, update-theorem-90 #6404",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "independence of the five BASE axioms from each other is OPEN (all candidates satisfy them)",
+   "deps": [
+    "T6369",
+    "T6370"
+   ]
+  },
+  {
+   "id": "T6382",
+   "title": "U-NONE profile",
+   "star": false,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "result": "U-NONE keeps M_k on V_k; the next selector needs a form on V_k/⟨e_a⟩, so U-NONE is not typed on the quotient (fails ONE as a typed map)",
+   "evidence": "cascade-state-90 #6381 (typed domains)",
+   "test": "",
+   "limitation": "no separate operation",
+   "deps": [
+    "T6380",
+    "T6381"
+   ]
+  },
+  {
+   "id": "T6383",
+   "title": "U-RESTRICT profile",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "U-RESTRICT = U0 on covariances; profile 111111101 over LOC,ONE,POS,NORM,EQ,COMM,COV,BODY,AFF; frame covariant (EQ); never promoted (AD-93, AD-97)",
+   "evidence": "update-axioms-90 #6394 row 0",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "",
+   "deps": [
+    "T6380",
+    "T6381"
+   ]
+  },
+  {
+   "id": "T6384",
+   "title": "U-RECOMPUTE profile",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "U-RECOMPUTE = U1; profile 111111010; violates COV (90 (shared M, axis) witnesses) and AFF (Dirac test variances 1/4 vs 1/12)",
+   "evidence": "update-candidates-90 #6391/#16393",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "",
+   "deps": [
+    "T6380",
+    "T6381"
+   ]
+  },
+  {
+   "id": "T6385",
+   "title": "U-ISO-RELAX profile",
+   "star": false,
+   "status": "NOT_RUN",
+   "result": "U-ISO-RELAX has no frozen definition in the S90 candidate inventory; the S89 profile is carried unchanged",
+   "evidence": "cascade-state-90 #6382 (inventory)",
+   "test": "",
+   "limitation": "candidate not implemented",
+   "deps": [
+    "T6380",
+    "T6381"
+   ]
+  },
+  {
+   "id": "T6386",
+   "title": "PUSHFORWARD profile",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "PUSHFORWARD = U0 (measure-level); conditional on T6378 (CANDIDATE_SUPPORTED); profile as T6383",
+   "evidence": "update-axioms-90 #6394 row 0",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "",
+   "deps": [
+    "T6380",
+    "T6381"
+   ]
+  },
+  {
+   "id": "T6387",
+   "title": "Frame covariance of every candidate",
+   "star": true,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "result": "EQ holds for all four candidates (column EQ of 6394); S89 frame test cov(QS) = Q cov(S)Qᵀ on 88/88 (simplex, Cayley) pairs; SIMP3 2132 simplices, unique first fold 1605",
+   "evidence": "cascade-state-90 #6380, update-axioms-90 #6394",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "",
+   "deps": [
+    "T6380",
+    "T6381"
+   ]
+  },
+  {
+   "id": "T6388",
+   "title": "Countermodel family U_λ",
+   "star": true,
+   "status": "NO_GO_SCOPED[convex U_λ]",
+   "result": "the convex family U_λ = (1−λ)U0 + λU1 preserves POS, NORM and the quotient (row 6395 = 1 1 1 1 0) but breaks COMM for 0 < λ < 1 (3480 order-dependent of 6396 at λ = 1/2); the countermodel to uniqueness is the discrete pair {U0, U1}",
+   "evidence": "update-axioms-90 #6385/#6395",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "no continuous family in A_src",
+   "deps": [
+    "T6380",
+    "T6381"
+   ]
+  },
+  {
+   "id": "T6389",
+   "title": "Certificates for U_λ ⊨ A_src",
+   "star": true,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "result": "certificates for the endpoints: U0 and U1 satisfy BASE + COMM exactly on SIMP3 (6396 (simplex, pair) checks, 0 order-dependent each); U_1/2 fails COMM (witness simplex 1, axes 0,1)",
+   "evidence": "update-axioms-90 #6385/#16385",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "λ ∈ {1/4, 3/4} not sampled; symbolic proof in λ not given",
+   "deps": [
+    "T6380",
+    "T6381"
+   ]
+  },
+  {
+   "id": "T6390",
+   "title": "λ-sweep",
+   "star": true,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "result": "sweep over the candidates on SIMP3: covariance differs U0/U1 1605, U0/U2 1605, U1/U2 1575; next fold differs U0/U1 450, U0/U2 666, U1/U2 726, U0/U½ 120, U1/U½ 330; ties U0 507, U1 717, U2 357",
+   "evidence": "update-candidates-90 #6383/#6384/#16384",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "plane/A1/orientation per λ are downstream of the next fold only",
+   "deps": [
+    "T6380",
+    "T6381"
+   ]
+  },
+  {
+   "id": "T6391",
+   "title": "Uniqueness attempt",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "uniqueness fails: BASE+COMM admits ['U0', 'U1']; the disagreement is generic: 139 of 3977 LCG states disagree strictly (first index 76); frozen W90 first fold 0, U0 next 2, U1 next 1; on SIMP3 all 450 disagreements are tie-vs-nontie (0 strict)",
+   "evidence": "update-theorem-90 #6398/#6402/#16402",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw, mutations M3",
+   "limitation": "",
+   "deps": [
+    "T6380",
+    "T6381",
+    "T6388",
+    "T6389",
+    "T6390"
+   ]
+  },
+  {
+   "id": "T6392",
+   "title": "SPECTRAL-FLAG theorem (AD-98)",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "SPECTRAL_FLAG[U-RESTRICT]: compressing an eigenline leaves the other eigenpairs (45/45 invariant, char poly 45/45); iterated 90/90; projectors are sign-free 45/45",
+   "evidence": "spectral-flag-90 #6408/#6410/#6413",
+   "test": "Session90CriticalDerivationTest.blockCSpectral; check_independent90 C",
+   "limitation": "",
+   "deps": [
+    "T6379"
+   ]
+  },
+  {
+   "id": "T6393",
+   "title": "Tie locus of the flag",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "SPECTRAL_TIE[λ_j = λ_j+1]: on 10 tied cases first-step compressions differ 10, same char poly 10, E_≤2 canonical 10; SIMP3 2132 = 2122 simple + 8 (m=2) + 2 (m=3); codimension of the tie locus 2 in Sym³ (structural)",
+   "evidence": "spectral-flag-90 #6411/#16414",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6379"
+   ]
+  },
+  {
+   "id": "T6394",
+   "title": "Which U_λ preserve the flag",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "flag preserved iff the update is the covariance compression: U0 yes (row 6415 col 0 = 1); U1, U2 change the covariance on 1605 / 1605 states; flag preservation ⇔ AFF on covariances",
+   "evidence": "spectral-flag-90 #6415, update-candidates-90 #6383",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6379"
+   ]
+  },
+  {
+   "id": "T6395",
+   "title": "U-RECOMPUTE in flag terms",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "U-RECOMPUTE replaces M by the shadow body covariance, leaving the flag on 1605 states; the S89 1605/450 rows are exactly the U0/U1 covariance and next-fold disagreements; the S-FRAME axis is an eigenvector in 0 of 15 rational rotated cases",
+   "evidence": "update-candidates-90 #6383/#6384, spectral-flag-90 #6414",
+   "test": "Session90CriticalDerivationTest.blockAIntegration",
+   "limitation": "",
+   "deps": [
+    "T6379"
+   ]
+  },
+  {
+   "id": "T6396",
+   "title": "Re-trigger under each candidate",
+   "star": false,
+   "status": "CONDITIONAL",
+   "result": "re-trigger is defined on the quotient for every candidate (ONE, NORM hold); cascade stops only at d = 1; the χ re-saturation premise is carried from the hard core",
+   "evidence": "update-axioms-90 #6394",
+   "test": "",
+   "limitation": "χ re-saturation not computed per candidate",
+   "deps": [
+    "T6391"
+   ]
+  },
+  {
+   "id": "T6397",
+   "title": "Cascade length and the six quantities",
+   "star": false,
+   "status": "RECORDED",
+   "result": "history dependence (S89 T4) re-run: d = 3: 84 states, 28 path dependent; d = 4: 210, 84; n_enc, n_geom, n_large, n_retrig, N_events, n_peaks kept separate and not recomputed (S89 values carried)",
+   "evidence": "update-theorem-90 #6403",
+   "test": "",
+   "limitation": "six quantities not recomputed per candidate",
+   "deps": [
+    "T6391"
+   ]
+  },
+  {
+   "id": "T6398",
+   "title": "Minimal extra premise per candidate",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "minimal extra premise: AFF singles out U0 (['U0']), BODY singles out U1 (['U1']), AFF ∧ BODY admits []",
+   "evidence": "update-theorem-90 #6398",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "",
+   "deps": [
+    "T6391"
+   ]
+  },
+  {
+   "id": "T6399",
+   "title": "Symbolic versus finite",
+   "star": false,
+   "status": "RECORDED",
+   "result": "symbolic: compression = pushforward covariance; spectral flag; AFF ⇒ U0, BODY ⇒ U1, AFF ∧ BODY inconsistent (proofs in UPDATE_LAW_S90.md). Finite: SIMP3 counts, LCG sample, W90, box coincidence",
+   "evidence": "UPDATE_LAW_S90.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6391"
+   ]
+  },
+  {
+   "id": "T6400",
+   "title": "UPDATE terminal",
+   "star": true,
+   "status": "UPDATE_UNDERDETERMINED[{U0, U1}; A_src = BASE + COMM]",
+   "result": "classification code 3 (MULTIPLE_ADMISSIBLE), status 2; F_UPDATE residual = STATE_TYPE[μ_k transported (AFF) vs body-determined (BODY)]",
+   "evidence": "update-theorem-90 #6404",
+   "test": "Session90CriticalDerivationTest.blockBUpdateLaw",
+   "limitation": "U-RESTRICT not promoted",
+   "deps": [
+    "T6391",
+    "T6394"
+   ]
+  },
+  {
+   "id": "T6401",
+   "title": "H_UNIQUE per locality from the update",
+   "star": true,
+   "status": "CONDITIONAL[AFF]",
+   "result": "H_UNIQUE per locality follows from the spectral flag only under U0 (AFF); under U1 it fails on the disagreement locus",
+   "evidence": "update-theorem-90 #6404, spectral-flag-90 #6415",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6400",
+    "T6392"
+   ]
+  },
+  {
+   "id": "T6402",
+   "title": "MULTI_DIM readings",
+   "star": false,
+   "status": "RECORDED",
+   "result": "MULTI_DIM readings reported separately (AD-59); plane dimension never used as an event count",
+   "evidence": "selection-90",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6400"
+   ]
+  },
+  {
+   "id": "T6403",
+   "title": "Row-16235 countermodel re-certified",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "S89 row-16235 countermodel re-certified as U0/U1 at d = 3 (1605 covariance disagreements, 450 next-fold disagreements)",
+   "evidence": "t2-update-89 #6235 via the S90 test",
+   "test": "Session90CriticalDerivationTest.blockAIntegration",
+   "limitation": "",
+   "deps": [
+    "T6400"
+   ]
+  },
+  {
+   "id": "T6404",
+   "title": "Lean certificate",
+   "star": false,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "result": "Lean core certificate: eigen-relations, orthogonality and a 3-fold tie witness (formal/session90/S90Certificates.lean: eig1..eig3, orth, tie_witness)",
+   "evidence": "formal/session90",
+   "test": "lean exit 0",
+   "limitation": "finite integer witness, not the general lemma",
+   "deps": [
+    "T6400"
+   ]
+  },
+  {
+   "id": "T6405",
+   "title": "Document",
+   "star": false,
+   "status": "RECORDED",
+   "result": "UPDATE_LAW_S90.md",
+   "evidence": "docs/audit/UPDATE_LAW_S90.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6400"
+   ]
+  },
+  {
+   "id": "T6406",
+   "title": "Projector-form selector",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "S-EIG-1 as a rank-1 spectral projector; sign-free on 45/45; equivariance = the charpoly/commutation rows",
+   "evidence": "spectral-flag-90 #6413",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6392"
+   ]
+  },
+  {
+   "id": "T6407",
+   "title": "Degenerate eigenspaces",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "TT_DEGENERATE[m]: m = 2 on 8, m = 3 on 2 SIMP3 states; at a tie the eigenspace projector is canonical (10/10) while the choice of line is not",
+   "evidence": "spectral-flag-90 #6411/#16414",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6392"
+   ]
+  },
+  {
+   "id": "T6408",
+   "title": "Two-fold plane as a projector object",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "two-fold plane = range of the rank-2 projector E_≤2, basis independent (90/90 nested)",
+   "evidence": "spectral-flag-90 #6410",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6392"
+   ]
+  },
+  {
+   "id": "T6409",
+   "title": "Stage 1: fold data ⇒ Π",
+   "star": true,
+   "status": "NO_GO_SCOPED[native map fold data → Π]",
+   "result": "the u(5) stabiliser of L_x (25 generators, all in so(q), compact, preserving L_x) acts irreducibly of complex type: complex commutant dim 1, antilinear commutant dim 0 ⇒ no Stab-invariant real structure or real 2-plane; Π needs a frame ι ∈ U(5)/O(5)",
+   "evidence": "a1-bridge-90 #6418",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6410",
+   "title": "D_FOLD reduction theorem (G5)",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "D_FOLD reduction: on 10 DF-WITT planes L_y = N + σQ (10) and the twisted Π gives the same L_y (10): the edge depends only on Q ⊂ L_x, so D_FOLD ≡ a native choice of a 2-plane Q",
+   "evidence": "a1-bridge-90 #6425",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6411",
+   "title": "DF-SPEC candidate (AD-102)",
+   "star": true,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "result": "DF-SPEC needs a Hermitian transition form on L_x from native data; the only native forms are U(5)-invariant (complex commutant dim 1 ⇒ scalar), which select no plane",
+   "evidence": "a1-bridge-90 #6418",
+   "test": "",
+   "limitation": "AD-102 candidate cannot be defined natively",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6412",
+   "title": "TARGET_SHAPED audit",
+   "star": true,
+   "status": "RECORDED",
+   "result": "TARGET_SHAPED audit: DF-WITT uses the Witt frame order (frame-dependent, rule 52); DF-SPEC undefined; no candidate defined from x alone",
+   "evidence": "a1-bridge-90 #6427",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6413",
+   "title": "Stage 2: Π ⇒ A1",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "Π ⇒ A1 criterion reused: every constructed edge isotropic of dim 5 with dim L_x ∩ L_y = 3 (3/3, 3/3); Clifford γ(m)² = ½q(m,m) on 10/10, anticommutation 10/10",
+   "evidence": "a1-bridge-90 #6423/#6427",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6414",
+   "title": "Claim 1 — `A1_GENERIC`",
+   "star": true,
+   "status": "CARRIED",
+   "result": "A1_GENERIC: carried from S89 (40/40 sample + S83 criterion); no new symbolic genericity proof in S90",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "symbolic proof OPEN",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6415",
+   "title": "Claim 2 — `A1_AVOIDS_LOCUS[selector]`",
+   "star": true,
+   "status": "CONDITIONAL[frame ι]",
+   "result": "A1_AVOIDS_LOCUS[DF-WITT]: the three frame choices give 3 distinct edges, all A1",
+   "evidence": "a1-bridge-90 #6427",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6410",
+    "T6411",
+    "T6412"
+   ]
+  },
+  {
+   "id": "T6416",
+   "title": "Claim 3 — `A1_CANONICAL[selector]`",
+   "star": true,
+   "status": "NO_GO_SCOPED[A1_CANONICAL]",
+   "result": "A1_CANONICAL fails: real and complex frame changes give different Q (cols 0, 0) and different edges",
+   "evidence": "a1-bridge-90 #6427",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6410",
+    "T6411",
+    "T6412"
+   ]
+  },
+  {
+   "id": "T6417",
+   "title": "Symbolic transition-state families",
+   "star": false,
+   "status": "OPEN",
+   "result": "symbolic transition-state families not constructed; the LCG generic sample (N = 4000) and W90 replace TS89 for the update question only",
+   "evidence": "update-theorem-90 #6402",
+   "test": "",
+   "limitation": "S89 T6257 stays OPEN",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6418",
+   "title": "History dependence in projector form",
+   "star": false,
+   "status": "RECORDED",
+   "result": "history dependence d3 84/28, d4 210/84 carried; projector re-run not done",
+   "evidence": "update-theorem-90 #6403",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6419",
+   "title": "Locality",
+   "star": true,
+   "status": "OPEN",
+   "result": "no native vertex-to-region map constructed",
+   "evidence": "",
+   "test": "",
+   "limitation": "S89 T6253 stays OPEN",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6420",
+   "title": "H_UNIQUE across overlapping stars",
+   "star": true,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "result": "H_UNIQUE across stars needs T6419",
+   "evidence": "",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6419"
+   ]
+  },
+  {
+   "id": "T6421",
+   "title": "Coherence ⇒ NPU / A3",
+   "star": false,
+   "status": "CARRIED",
+   "result": "NPU/A3 per complex carried from S89 (4/16)",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6422",
+   "title": "CASCADE terminal re-evaluated",
+   "star": false,
+   "status": "CONDITIONAL",
+   "result": "SEQUENTIAL_CASCADE_CONDITIONAL[Q*_90 = {STATE_TYPE, S-FRAME, S-EIG-1, D_FOLD frame ι}]",
+   "evidence": "update-theorem-90 #6404, a1-bridge-90 #6429",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6400",
+    "T6416",
+    "T6420"
+   ]
+  },
+  {
+   "id": "T6423",
+   "title": "Q*_90 minimality",
+   "star": false,
+   "status": "OPEN",
+   "result": "Q*_90 minimality not computed by removal",
+   "evidence": "",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6424",
+   "title": "Sequential versus simultaneous",
+   "star": false,
+   "status": "CARRIED",
+   "result": "sequential vs simultaneous: S89 result carried",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6425",
+   "title": "Colour piece as the unfolded complement",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "colour piece: N = L_x ∩ L_y has dimension 3 = the unfolded complement of Q (dim 2) on every DF-WITT plane",
+   "evidence": "family-carrier-90 #6484, a1-bridge-90 #6425",
+   "test": "Session90CriticalDerivationTest.blockFFamily",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6426",
+   "title": "Frame-change tests",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "frame-change tests: real rotation f0+f2 and complex f0+i f2 change Q and the edge (3 distinct edges); Cayley O(3) on boxes: S-FRAME axis an eigenvector 0/15",
+   "evidence": "a1-bridge-90 #6427, spectral-flag-90 #6414",
+   "test": "Session90CriticalDerivationTest.blockCSpectral",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6427",
+   "title": "Predating quotes",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "predating quotes for the cascade premises: ¶120 and ¶655 (blobs above); the update, D_FOLD and orientation premises have none",
+   "evidence": "PREDATING_QUOTES_S83.json",
+   "test": "",
+   "limitation": "S89 T6258 closed as 'no quote for F_UPDATE, D_FOLD, ORIENT'",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6428",
+   "title": "The six quantities",
+   "star": false,
+   "status": "CARRIED",
+   "result": "six quantities per route carried from S89",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6429",
+   "title": "SELECTION/CASCADE terminal",
+   "star": true,
+   "status": "CONDITIONAL",
+   "result": "SELECTION/CASCADE: UPDATE_UNDERDETERMINED[{U0, U1}; A_src = BASE + COMM]; SPECTRAL_FLAG[U0]; A1 edge CONDITIONAL[frame / real structure iota in U(5)/O(5)]; provenance: STATE_TYPE and ι are PREMISE_SUPPLIED",
+   "evidence": "typed-output-90 #6513",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6400",
+    "T6416",
+    "T6420",
+    "T6422"
+   ]
+  },
+  {
+   "id": "T6430",
+   "title": "Document",
+   "star": false,
+   "status": "RECORDED",
+   "result": "FRAME_FREE_SELECTION_S90.md",
+   "evidence": "docs/audit/FRAME_FREE_SELECTION_S90.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6408"
+   ]
+  },
+  {
+   "id": "T6431",
+   "title": "Typed orientation classifier (G3)",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "typed classifier: 129 unordered / 258 oriented edges; dim z_e = 2 on 258; observables classified by typed value (multiset, per-cell, scalar)",
+   "evidence": "orientation-90 #6431/#6444",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "replaces the S89 hash classifier (G3)",
+   "deps": [
+    "T6371"
+   ]
+  },
+  {
+   "id": "T6432",
+   "title": "Flip action on cells",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "FLIP_ACTS_AS[4 cells moved, 2 nonzero cells fixed, multiset preserved]: 129/129/129 of 129 edges; anomaly sums equal 129",
+   "evidence": "orientation-90 #6444",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6433",
+   "title": "Compare with named operators (rule 53)",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "the flip is realised by a compact normaliser element T with det(Ad_T|z_e) = −1 on 258/258: it is an inner (Spin(10)) element exchanging the endpoint charges, not C (which conjugates all cells) and not P",
+   "evidence": "orientation-90 #6433",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "comparison with C/P/CP is structural (cell action), not a separate operation",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6434",
+   "title": "Gauge or physical?",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "FLIP_IS_GAUGE in Spin(10): T fixes the unoriented edge and realises the reversal on every oriented edge",
+   "evidence": "orientation-90 #6433",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6435",
+   "title": "Native history-order candidates",
+   "star": true,
+   "status": "NO_GO_SCOPED[eigenvalue order]",
+   "result": "the eigenvalue order orients only under U0 and S-EIG-1, and the fold-plane orientation is invisible (258/258 sign rows)",
+   "evidence": "orientation-90 #6432",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6436",
+   "title": "Frame invariance of each order",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "no order is Spin-invariant: T reverses every orientation while fixing the edge",
+   "evidence": "orientation-90 #6433",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6437",
+   "title": "Cycle compatibility",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "edge graph over F_2: V 81, E 129, C 17, b_1 65; the S89 cover: line-graph edges 350, components 17, cycle rank 238 (a line-graph cycle rank, not H¹ of the orientation object)",
+   "evidence": "orientation-90 #16442/#26442",
+   "test": "check_independent90 D",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6438",
+   "title": "Orientation from SPECTRAL-FLAG",
+   "star": true,
+   "status": "CONDITIONAL[AFF]",
+   "result": "orientation from SPECTRAL-FLAG exists only if U0 is the update; even then T reverses it (no invariant choice)",
+   "evidence": "update-theorem-90 #6404",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6400"
+   ]
+  },
+  {
+   "id": "T6439",
+   "title": "Orientation local system",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "local system Or(Λ²z_e) over 129 discrete objects, overlaps 0, 2^129 sections, Spin-equivariant sections 0",
+   "evidence": "orientation-90 #6437",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6440",
+   "title": "Overlap consistency (AD-100)",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "overlap consistency is vacuous (no overlaps) and the typed observables (multiset, anomaly sums) agree in both trivialisations on 129/129 (AD-100 satisfied)",
+   "evidence": "orientation-90 #6437/#6444",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6432",
+    "T6433",
+    "T6434"
+   ]
+  },
+  {
+   "id": "T6441",
+   "title": "SRC/HT obstructions as monodromy",
+   "star": false,
+   "status": "RECORDED",
+   "result": "S89 odd SRC 14 and HT 13 are odd cycles of the line graph; with no overlaps they are not monodromy of Or(Λ²z_e)",
+   "evidence": "orientation-90 #26442",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6442",
+   "title": "Cascade 81/73",
+   "star": false,
+   "status": "RECORDED",
+   "result": "cascade 81/73: the 8 inconsistent labels come from the line-graph labelling, not from a nontrivial local-system class",
+   "evidence": "orientation-90 #26442",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6443",
+   "title": "Orientation datum on every output",
+   "star": false,
+   "status": "CARRIED",
+   "result": "orientation datum on every LOCAL output (AD-92) carried from S89",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6444",
+   "title": "Comparator per trivialisation",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "comparator per trivialisation: orientation_assignment EXACT in each trivialisation",
+   "evidence": "selection-90 #6511",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6445",
+   "title": "ORIENT provenance test",
+   "star": false,
+   "status": "RECORDED",
+   "result": "ORIENT stays DECLARED: no native section (T6439)",
+   "evidence": "orientation-90 #6449",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6446",
+   "title": "One-fold chirality parity",
+   "star": false,
+   "status": "CARRIED",
+   "result": "one-fold chirality parity (S83 T5215) carried",
+   "evidence": "S83",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6447",
+   "title": "Reversal in the normaliser",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "normaliser element re-certified (258 edges)",
+   "evidence": "orientation-90 #6433",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6448",
+   "title": "Lean certificate",
+   "star": false,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "result": "Lean: b_1 Euler count (b1_edge_graph); the F_2 rank is checked independently in Python",
+   "evidence": "formal/session90",
+   "test": "lean exit 0",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6449",
+   "title": "ORIENTATION terminal",
+   "star": true,
+   "status": "ORIENTATION_TORSOR[local system on the oriented-edge set]",
+   "result": "code 3; native global orientation 0; local orientations 1",
+   "evidence": "orientation-90 #6449",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "AD-100 default: torsor as terminal form, not an adoption",
+   "deps": [
+    "T6431",
+    "T6439",
+    "T6440"
+   ]
+  },
+  {
+   "id": "T6450",
+   "title": "Document",
+   "star": false,
+   "status": "RECORDED",
+   "result": "ORIENTATION_S90.md",
+   "evidence": "docs/audit/ORIENTATION_S90.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6431"
+   ]
+  },
+  {
+   "id": "T6451",
+   "title": "Basis-free edge fibres",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "basis-free fibres on 258 edges: dim Q = 2 (258), Q_y = σQ_x (258)",
+   "evidence": "polar-transport-90 #6451",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "",
+   "deps": [
+    "T6372"
+   ]
+  },
+  {
+   "id": "T6452",
+   "title": "Polar singular-locus theorem (G6)",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "TRANSPORT_SINGULAR[native edges]: h(Q_x, Q_y) = 0 on 258/258 ⇒ A = 0 (rank 0); proof: h(a, σb) = conj q(a, b) = 0 for a, b ∈ L_x isotropic",
+   "evidence": "polar-transport-90 #6451/#16452",
+   "test": "check_independent90 E",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6453",
+   "title": "Neighbour family with fixed N",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "neighbour family Q_y(a), a ∈ C* ∪ {∞}: rank A(a) = 2 for a ∈ {1, 2+i, 7/10+3/10 i}, A*A scalar; native end a = ∞ rank 0",
+   "evidence": "polar-transport-90 #6452",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6454",
+   "title": "Polar tests 1–2 (regular domain)",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "polar tests 1–2 on the regular domain a ∈ C*: defined; A*A scalar ⇒ U independent of auxiliary bases",
+   "evidence": "polar-transport-90 #6452",
+   "test": "",
+   "limitation": "regular domain contains no native edge",
+   "deps": [
+    "T6452",
+    "T6453"
+   ]
+  },
+  {
+   "id": "T6455",
+   "title": "Polar tests 3–4",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "tests 3–4: U_yx = U_xy^{-1} for the scalar polar part; N fixed by construction",
+   "evidence": "polar-transport-90 #6452",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6452",
+    "T6453"
+   ]
+  },
+  {
+   "id": "T6456",
+   "title": "Polar test 5",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "test 5: P_gQ = g P_Q g^-1 on 258 (edge, gauge) pairs",
+   "evidence": "polar-transport-90 #6458",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6452",
+    "T6453"
+   ]
+  },
+  {
+   "id": "T6457",
+   "title": "Polar test 6",
+   "star": true,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "result": "BLOCKED[no native cycle]: no native edge lies in the regular domain",
+   "evidence": "polar-transport-90 #6464",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6452",
+    "T6453"
+   ]
+  },
+  {
+   "id": "T6458",
+   "title": "Polar test 7",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "test 7 (rule 51): every native link is singular ⇒ no non-trivial native polar data",
+   "evidence": "polar-transport-90 #6464",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6452",
+    "T6453"
+   ]
+  },
+  {
+   "id": "T6459",
+   "title": "POLAR terminal",
+   "star": true,
+   "status": "TRANSPORT_SINGULAR[native edges]",
+   "result": "POLAR: defined natively 0, structural singularity 1, composition 0; triangles 94, all-A1 94, composable planes 60",
+   "evidence": "polar-transport-90 #6463/#6464",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6460",
+   "title": "SIGMA transport",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "SIGMA: σ² = id (258), σ: Q_x → Q_y antilinear; composed with j_x (j² = −1/(n1n2), 258) gives the linear T = σ∘j",
+   "evidence": "edge-intertwiner-90 #6466",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6461",
+   "title": "PAIRING transport",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "PAIRING: Gram of h(σq_i, σq_j) non-degenerate on 258; T_yx T_xy = −c id (c > 0) on 258; the induced map depends on a choice in Λ²Q_x (the U(1) below)",
+   "evidence": "edge-intertwiner-90 #6468/#6461",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6462",
+   "title": "EDGE-INTERTWINER",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "Hom_su(2)(Q_x, Q_y) has dimension 1 on 258; T ∈ Hom on 258; T(Q_x) = Q_y 258, linear 258",
+   "evidence": "edge-intertwiner-90 #6470",
+   "test": "check_independent90 E",
+   "limitation": "Hom_h(N, N), Hom_h(S⁺_x, S⁺_y) not computed",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6463",
+   "title": "Torsor theorem (AD-101)",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "torsor theorem: the invertible intertwiners form a C*-torsor; the unitary ones a U(1)-torsor of the Levi centre acting with charge 2 (g_y T g_x^-1 = conj(c)² T on 258; SU(2) invariance 258; U(2) det rescaling 258)",
+   "evidence": "edge-intertwiner-90 #6469",
+   "test": "check_independent90 E; Lean T_intertwines, T_sign",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6464",
+   "title": "Global section obstruction",
+   "star": true,
+   "status": "NO_GO_SCOPED[global section]",
+   "result": "a global section needs composable planes on triangles; only 60 of 94 triangles compose (Q_y^(yx) = Q_y^(yz)), so the obstruction is a missing composition, before any cohomology class",
+   "evidence": "polar-transport-90 #6463",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6465",
+   "title": "Seven tests for SIGMA / PAIRING / INTERTWINER",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "seven-test table (EDGE_TRANSPORT_S90.md): POLAR fails 1 on native edges; SIGMA is antilinear (fails 5 as a linear transport); PAIRING and INTERTWINER pass 1–5 up to the U(1) choice, 6 BLOCKED, 7 fails without a section",
+   "evidence": "polar-transport-90, edge-intertwiner-90",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6466",
+   "title": "Berry/Kato gate",
+   "star": false,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "result": "BLOCKED[native path]: the update is UNDERDETERMINED (T6400), so no native path between successive states",
+   "evidence": "update-theorem-90 #6404",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6400"
+   ]
+  },
+  {
+   "id": "T6467",
+   "title": "S⁺ transport",
+   "star": false,
+   "status": "OPEN",
+   "result": "S⁺ transport not computed",
+   "evidence": "",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6468",
+   "title": "Relation to τ",
+   "star": false,
+   "status": "RECORDED",
+   "result": "the S89 fold-reflection τ stays CONNECTION_NO_GO_SCOPED; T differs from τ by the U(1) choice",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6469",
+   "title": "X_GAUGE terminal",
+   "star": true,
+   "status": "LINK_TORSOR[U(1) = Levi centre acting with charge 2]",
+   "result": "X_GAUGE code 3; native connection 0; residual: a U(1)-valued link field (section of the intertwiner torsor) and triangle composition",
+   "evidence": "edge-intertwiner-90 #6473",
+   "test": "Session90CriticalDerivationTest.blockDEOrientationTransport",
+   "limitation": "AD-101 default: statement of the residual, no adoption",
+   "deps": [
+    "T6459",
+    "T6465"
+   ]
+  },
+  {
+   "id": "T6470",
+   "title": "SEL_B under STRICT",
+   "star": false,
+   "status": "CARRIED",
+   "result": "SEL_B: STRICT and SPLIT_ALL differ only in SELECTION (layer sensitivity ['0', '0', '1', '0', '0'])",
+   "evidence": "selection-90 #6508",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6471",
+   "title": "Higgs candidate",
+   "star": false,
+   "status": "NOT_DERIVED",
+   "result": "Higgs: no flow-produced scalar doublet (AD-77)",
+   "evidence": "higgs-terminal-89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6472",
+   "title": "Yukawa and doublet/triplet",
+   "star": false,
+   "status": "NOT_DERIVED",
+   "result": "Yukawa and doublet/triplet: NOT_DERIVED (AD-77)",
+   "evidence": "selection-90 #6511",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6473",
+   "title": "X_TENSOR^Lorentz",
+   "star": false,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "result": "X_TENSOR^Lorentz: BLOCKED (no Lorentz factor produced by the flow)",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6474",
+   "title": "FIELD terminal",
+   "star": false,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "result": "FIELD: gauge field needs a torsor section; Higgs/Yukawa NOT_DERIVED",
+   "evidence": "typed-output-90",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6475",
+   "title": "Document",
+   "star": false,
+   "status": "RECORDED",
+   "result": "EDGE_TRANSPORT_S90.md",
+   "evidence": "docs/audit/EDGE_TRANSPORT_S90.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6451"
+   ]
+  },
+  {
+   "id": "T6476",
+   "title": "History category",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "history category = action groupoid of S_d on k-histories: one orbit for every d = 3..6, k = 1..3; S89 re-run 20 histories, 10 targets, 2 per target",
+   "evidence": "family-carrier-90 #6480/#6476",
+   "test": "Session90CriticalDerivationTest.blockFFamily; check_independent90 F",
+   "limitation": "",
+   "deps": [
+    "T6373"
+   ]
+  },
+  {
+   "id": "T6477",
+   "title": "Auxiliary-frame group",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "auxiliary-frame group = S_d permuting box axes (frame relabelling), separated from the physical Spin(10)",
+   "evidence": "family-carrier-90 #6480",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6373"
+   ]
+  },
+  {
+   "id": "T6478",
+   "title": "Order retention",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "order retained: ordered vs unordered 2-histories in 5 axes give |Aut| 6 vs 12 (cardinality 1/6 vs 1/12)",
+   "evidence": "family-carrier-90 #6480",
+   "test": "Session90CriticalDerivationTest.mutations M4; Lean aut_ordered_d5k2",
+   "limitation": "",
+   "deps": [
+    "T6373"
+   ]
+  },
+  {
+   "id": "T6479",
+   "title": "Quotient construction",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "quotient = quotient stack [histories / S_d], well defined (groupoid); a single point with automorphism group",
+   "evidence": "family-carrier-90 #6480",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6373"
+   ]
+  },
+  {
+   "id": "T6480",
+   "title": "Frame invariance",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "frame invariance holds by construction of the quotient; S89 twisted frame 10 targets, 4 shared — explained by the stabiliser, not a frame defect",
+   "evidence": "family-carrier-90 #6476",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6373"
+   ]
+  },
+  {
+   "id": "T6481",
+   "title": "CARRIER terminal",
+   "star": true,
+   "status": "CARRIER_FRAME_FREE[conditional quotient stack]",
+   "result": "carrier code 1",
+   "evidence": "family-carrier-90 #6494",
+   "test": "",
+   "limitation": "conditional on the cascade premises",
+   "deps": [
+    "T6373"
+   ]
+  },
+  {
+   "id": "T6482",
+   "title": "Associated module",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "associated module = representation of the stabiliser S_3 on the N block: trivial 1, sign 0, standard 1",
+   "evidence": "family-carrier-90 #6479",
+   "test": "Session90CriticalDerivationTest.blockFFamily",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6483",
+   "title": "Gauge-algebra action",
+   "star": true,
+   "status": "CONDITIONAL",
+   "result": "gauge-algebra action on the module through the edge Levi; well defined only edge by edge (no section, T6464)",
+   "evidence": "edge-intertwiner-90",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6484",
+   "title": "Ext¹ reconciliation",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "Ext¹_h(Q, N) = 1 (non-split 0); Ext¹_lc = 0 (split 1)",
+   "evidence": "family-carrier-90 #6484",
+   "test": "Session90CriticalDerivationTest.blockFFamily",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6485",
+   "title": "C_label",
+   "star": false,
+   "status": "UNDERDETERMINED[C_label]",
+   "result": "C_label re-scoped: labels of the quotient are orbits (one per (d, k)), not families",
+   "evidence": "family-carrier-90 #6480",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6486",
+   "title": "Equivariant index (gated, AD-96)",
+   "star": true,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "result": "no Fredholm family is constructed (0); only a finite-dimensional index (1 = INDEX_ONLY)",
+   "evidence": "family-carrier-90 #6489",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6481",
+    "T6483"
+   ]
+  },
+  {
+   "id": "T6487",
+   "title": "Multiplicity theorem",
+   "star": true,
+   "status": "NO_GO_SCOPED[multiplicity theorem]",
+   "result": "frame-invariant integers available: #orbits 1, |Aut| 6; forced multiplicity 0; three forced 0; dim N = 3 is colour, not family (1)",
+   "evidence": "family-carrier-90 #6491",
+   "test": "Session90CriticalDerivationTest.blockFFamily",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6488",
+   "title": "Index label",
+   "star": true,
+   "status": "INDEX_ONLY",
+   "result": "INDEX_ONLY (never a family result, rule 54)",
+   "evidence": "family-carrier-90 #6489",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6489",
+   "title": "Common F",
+   "star": false,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "result": "common F across edges needs a torsor section (T6464)",
+   "evidence": "",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6490",
+   "title": "No-count scan",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "no-count scan: no integer family count emitted by any S90 operation",
+   "evidence": "verify_session90 no-count check",
+   "test": "verify",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6491",
+   "title": "BWB",
+   "star": false,
+   "status": "CARRIED",
+   "result": "BWB MODULO (AD-83)",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6492",
+   "title": "Filtration and Betti",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "Betti [1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 1] sum 16, palindromic 1 — used only as a check",
+   "evidence": "topology-90 #6504/#16504",
+   "test": "check_independent90 G; Lean betti_OG510",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6493",
+   "title": "Kostant H¹",
+   "star": false,
+   "status": "CARRIED",
+   "result": "Kostant H¹ status carried from S89",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6494",
+   "title": "[FAM] terminal",
+   "star": true,
+   "status": "UNDERDETERMINED[family multiplicity]",
+   "result": "[FAM] code 2; no family number appears",
+   "evidence": "family-carrier-90 #6494",
+   "test": "Session90CriticalDerivationTest.blockFFamily",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6495",
+   "title": "Document",
+   "star": false,
+   "status": "RECORDED",
+   "result": "FAMILY_CARRIER_S90.md",
+   "evidence": "docs/audit/FAMILY_CARRIER_S90.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6481"
+   ]
+  },
+  {
+   "id": "T6496",
+   "title": "Provenance tag",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "provenance tag on every typed result (15 results)",
+   "evidence": "typed-output-90 #6513",
+   "test": "Session90CriticalDerivationTest.mutations M1",
+   "limitation": "the tag is carried by the typed results, not by every flow object",
+   "deps": [
+    "T6494"
+   ]
+  },
+  {
+   "id": "T6497",
+   "title": "Provenance table",
+   "star": false,
+   "status": "RECORDED",
+   "result": "PROVENANCE_S90.md (all typed results and residual premises)",
+   "evidence": "docs/audit/PROVENANCE_S90.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6498",
+   "title": "Rule-47 enforcement",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "rule-47 check: inconsistent (type, status) pairs 0",
+   "evidence": "typed-output-90 #16515",
+   "test": "Session90CriticalDerivationTest.mutations M1; verify",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6499",
+   "title": "M90 semantics",
+   "star": false,
+   "status": "RECORDED",
+   "result": "M90 semantics = M89 + CascadeState + candidate update laws + orientation local system + edge intertwiner",
+   "evidence": "cascade-state-90",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6500",
+   "title": "L1–L4 re-run",
+   "star": false,
+   "status": "CARRIED",
+   "result": "L1–L4: pool unchanged by S90 (nothing adopted, AD-97), so the S89 2²¹ search is not re-run (§0.5)",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6501",
+   "title": "L2 proof objects with provenance",
+   "star": false,
+   "status": "CARRIED",
+   "result": "L2 proof objects carried from S89",
+   "evidence": "S89",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6502",
+   "title": "Computed ablation",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "computed ablation: 960 = UNCHANGED 522 / CHANGED 18 / UNDEFINED 396 / STATUS 24; sum 1; equals in-op totals 1",
+   "evidence": "ablation-recount-90 #6499",
+   "test": "Session90CriticalDerivationTest.blockGHTerminal; check_independent90 G",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6503",
+   "title": "Comparator v2.2",
+   "star": true,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "comparator v2.1 per trivialisation (orientation-aware); v2.2 typed: gauge_algebra_root_data EXACT, sm16_multiset EXACT, charge_lattice_primitive EXACT, chirality EXACT, anomalies EXACT, sm15 PARTIAL, global_group NOT_DERIVED, higgs NOT_DERIVED, yukawa NOT_DERIVED, doublet_triplet NOT_DERIVED, families NOT_DERIVED, orientation_assignment EXACT",
+   "evidence": "selection-90 #6511",
+   "test": "Session90CriticalDerivationTest.blockGHTerminal",
+   "limitation": "comparator rows are the S89 v2.1 per-orientation comparator",
+   "deps": [
+    "T6400",
+    "T6429",
+    "T6449",
+    "T6469",
+    "T6494"
+   ]
+  },
+  {
+   "id": "T6504",
+   "title": "STRICT terminal (governing, AD-94)",
+   "star": true,
+   "status": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "result": "STRICT (governing, AD-94): code 2",
+   "evidence": "selection-90 #6506",
+   "test": "Session90CriticalDerivationTest.blockGHTerminal",
+   "limitation": "",
+   "deps": [
+    "T6400",
+    "T6429",
+    "T6449",
+    "T6469",
+    "T6494"
+   ]
+  },
+  {
+   "id": "T6505",
+   "title": "SPLIT_ALL, separately; AD-85 record",
+   "star": true,
+   "status": "SM_STRUCT_CONDITIONAL[P*; Q*; L1..L4]",
+   "result": "SPLIT_ALL (separate): code 1; AD-85 PENDING_AUTHOR, distinct from AD-94",
+   "evidence": "selection-90 #6506",
+   "test": "Session90CriticalDerivationTest.blockGHTerminal",
+   "limitation": "",
+   "deps": [
+    "T6400",
+    "T6429",
+    "T6449",
+    "T6469",
+    "T6494"
+   ]
+  },
+  {
+   "id": "T6506",
+   "title": "SST-90 statement",
+   "star": true,
+   "status": "RECORDED",
+   "result": "SST-90 statement (SST90_LAYERED_STRUCTURAL_SM_THEOREM.md)",
+   "evidence": "sst90-certificate",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6400",
+    "T6429",
+    "T6449",
+    "T6469",
+    "T6494"
+   ]
+  },
+  {
+   "id": "T6507",
+   "title": "SST-90 terminal and gate v25",
+   "star": true,
+   "status": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "result": "SST-90 terminal by code: layers [B 8, C flag 0, C bridge 3, D 7, E 9, F 8]; terminal not promoted relative to S89 (0)",
+   "evidence": "sst90-certificate #6528/#26528",
+   "test": "Session90CriticalDerivationTest.blockGHTerminal",
+   "limitation": "gate v25 not built separately",
+   "deps": [
+    "T6400",
+    "T6429",
+    "T6449",
+    "T6469",
+    "T6494"
+   ]
+  },
+  {
+   "id": "T6508",
+   "title": "R90 ledger",
+   "star": false,
+   "status": "RECORDED",
+   "result": "R90: 10 residual premises, 0 adopted",
+   "evidence": "sst90-certificate #16528",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6509",
+   "title": "Non-claims",
+   "star": false,
+   "status": "RECORDED",
+   "result": "non-claims listed (SST-90 §Non-claims), including every AD-97 item",
+   "evidence": "SST90 document",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6510",
+   "title": "Writer fix (G2, rule 48)",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "this writer: every number via N() from JSON; the S89 writer fix reproduces the corrected tables",
+   "evidence": "write_session90.py, write_session89.py",
+   "test": "verify: narrative map",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6511",
+   "title": "Narrative-evidence map",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "narrative-evidence map TASK6361_PLUS_NARRATIVE_MAP.json",
+   "evidence": "NARRATIVE_MAP.json",
+   "test": "verify",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6512",
+   "title": "S89 OPEN items",
+   "star": false,
+   "status": "RECORDED",
+   "result": "S89 OPEN: T6253 OPEN (no locality map), T6257 OPEN (no symbolic families), T6258 closed (quotes ¶120, ¶655; none for F_UPDATE/D_FOLD/ORIENT), T6321 INDEX_ONLY, T6342 not touched",
+   "evidence": "",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6513",
+   "title": "P1/P8/P9",
+   "star": false,
+   "status": "NOT_RUN",
+   "result": "P1/P8/P9: no proved map in S90",
+   "evidence": "",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6514",
+   "title": "Lean / Mathlib",
+   "star": false,
+   "status": "RECORDED",
+   "result": "Lean 4.15.0 core installed in /tmp for this run; Mathlib not installed",
+   "evidence": "TELEMETRY.lean",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6515",
+   "title": "Lean certificates",
+   "star": false,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "result": "formal/session90/S90Certificates.lean exit 0 (12 theorems): Betti, flag witness, intertwiner, stabiliser, Euler count",
+   "evidence": "formal/session90",
+   "test": "lean",
+   "limitation": "L2 kernels not formalised",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6516",
+   "title": "Negative controls",
+   "star": false,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "result": "negative controls fail as required: exits [1, 1]",
+   "evidence": "formal/session90/S90NegativeControl*.lean",
+   "test": "lean",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6517",
+   "title": "STRUCT90",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "STRUCT90 = TASK6361_PLUS_STRUCT90.json (strata, transitions, DAG)",
+   "evidence": "typed-output-90 #6516/#6517/#6518",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6518",
+   "title": "Cascade-to-SM diagram",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "cascade-to-SM diagram with statuses from operations (cascade-diagram-90), no literals",
+   "evidence": "cascade-diagram-90 #6522",
+   "test": "Session90CriticalDerivationTest.blockGHTerminal",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6519",
+   "title": "Next-step ledger",
+   "star": false,
+   "status": "RECORDED",
+   "result": "next-step ledger from T6531 (SESSION90_HANDOFF.md)",
+   "evidence": "",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6520",
+   "title": "Document",
+   "star": false,
+   "status": "RECORDED",
+   "result": "SST90_LAYERED_STRUCTURAL_SM_THEOREM.md",
+   "evidence": "docs/audit/SST90_LAYERED_STRUCTURAL_SM_THEOREM.md",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6496"
+   ]
+  },
+  {
+   "id": "T6521",
+   "title": "Focused Maven",
+   "star": false,
+   "status": "PASS",
+   "result": "focused: Tests run 14, Failures 0, Errors 0, Skipped 0, EXIT 0",
+   "evidence": "TELEMETRY.maven.focused",
+   "test": "mvn",
+   "limitation": "",
+   "deps": [
+    "T6520"
+   ]
+  },
+  {
+   "id": "T6522",
+   "title": "Regression",
+   "star": false,
+   "status": "PASS",
+   "result": "regression: Tests run 78, Failures 0, Errors 0, Skipped 0, EXIT 0",
+   "evidence": "TELEMETRY.maven.regression",
+   "test": "mvn",
+   "limitation": "S70–S79 suites not in this run",
+   "deps": [
+    "T6521"
+   ]
+  },
+  {
+   "id": "T6523",
+   "title": "Independent checks",
+   "star": false,
+   "status": "PASS",
+   "result": "check_independent90: 14/14",
+   "evidence": "CHECK_INDEPENDENT.json",
+   "test": "python",
+   "limitation": "",
+   "deps": [
+    "T6522"
+   ]
+  },
+  {
+   "id": "T6524",
+   "title": "Verifier",
+   "star": false,
+   "status": "PASS",
+   "result": "verify_session90: 34/34 checks; mutants killed 25/25",
+   "evidence": "VERIFY.json",
+   "test": "python",
+   "limitation": "",
+   "deps": [
+    "T6523"
+   ]
+  },
+  {
+   "id": "T6525",
+   "title": "Registration check (G1)",
+   "star": false,
+   "status": "PASS",
+   "result": "ops89.tsv (42) and ops90.tsv (17) registered, MathTool-visible, catalogued",
+   "evidence": "VERIFY.json",
+   "test": "ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest",
+   "limitation": "",
+   "deps": [
+    "T6524"
+   ]
+  },
+  {
+   "id": "T6526",
+   "title": "Pre-existing NPE",
+   "star": false,
+   "status": "DOCUMENTED_PREEXISTING",
+   "result": "ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues NPE at line 516 also fails on the S88 base; not fixed",
+   "evidence": "S89 handoff",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6525"
+   ]
+  },
+  {
+   "id": "T6527",
+   "title": "Reproduce script",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "tools/session90/reproduce90.sh",
+   "evidence": "",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6526"
+   ]
+  },
+  {
+   "id": "T6528",
+   "title": "Bundle",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "session90.bundle with refs session80..86, 88, 89, 90 and S89/S90 tags",
+   "evidence": "",
+   "test": "git bundle verify",
+   "limitation": "",
+   "deps": [
+    "T6527"
+   ]
+  },
+  {
+   "id": "T6529",
+   "title": "Zip and checksums",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "git archive zip (source only, evidence bulk excluded, see handoff) + SHA256SUMS",
+   "evidence": "",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6528"
+   ]
+  },
+  {
+   "id": "T6530",
+   "title": "Report and handoff",
+   "star": false,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "result": "SESSION90_REPORT_T6361_PLUS.md and SESSION90_HANDOFF.md generated by this writer; next pointer 6531",
+   "evidence": "export-session90 #16530",
+   "test": "",
+   "limitation": "",
+   "deps": [
+    "T6529"
+   ]
+  }
+ ]
+}

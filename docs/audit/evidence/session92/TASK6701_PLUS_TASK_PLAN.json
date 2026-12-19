@@ -1,0 +1,1838 @@
+{
+ "session": 92,
+ "n": 170,
+ "stars": 116,
+ "blocks": {
+  "A": 15,
+  "B": 20,
+  "C": 25,
+  "D": 25,
+  "E": 25,
+  "F": 25,
+  "G": 20,
+  "H": 15
+ },
+ "acyclic": true,
+ "acyclicity_check": "depth-first search over the dependency graph (forward edges T6771/T6772 -> T6789/T6791 included)",
+ "blocked_propagation": "if a prerequisite fails, dependent ★ tasks end BLOCKED_WITH_EXACT_REASON[dependency] or UNDERDETERMINED, never open",
+ "tasks": [
+  {
+   "id": "T6701",
+   "title": "Branch and input snapshot",
+   "star": false,
+   "block": "A",
+   "deps": [],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6702",
+   "title": "S91 bundle verification",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6701"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6703",
+   "title": "S92-MERGE (J1)",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6702"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6704",
+   "title": "Baseline reproduction",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6703"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6705",
+   "title": "Errata J1–J2",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6704"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6706",
+   "title": "Errata J3–J7",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6705"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6707",
+   "title": "AD file",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6706"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6708",
+   "title": "AD-120 and rulebook update",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6707"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6709",
+   "title": "Freeze data sets",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6708"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6710",
+   "title": "Freeze PR-RANK92",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6709"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6711",
+   "title": "Freeze PR-PATHS92",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6710"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6712",
+   "title": "Convention/capacity gate (AD-121)",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6711"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6713",
+   "title": "Freeze PR-SM92 and PR-GATE-27",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6710",
+    "T6711",
+    "T6712"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6714",
+   "title": "Task ledger and DAG",
+   "star": false,
+   "block": "A",
+   "deps": [
+    "T6713"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6715",
+   "title": "S92-PREREG",
+   "star": true,
+   "block": "A",
+   "deps": [
+    "T6705",
+    "T6706",
+    "T6707",
+    "T6708",
+    "T6709",
+    "T6714"
+   ],
+   "artefact": "docs/audit/ERRATA_S91_IN_S92.md"
+  },
+  {
+   "id": "T6716",
+   "title": "Typed objects",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6715"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6717",
+   "title": "Local general event",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6715",
+    "T6716"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6718",
+   "title": "Rank-r measure update",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6717"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6719",
+   "title": "Correct composition theorem",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6716"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6720",
+   "title": "Event classes",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6715",
+    "T6716"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6721",
+   "title": "Two equivalence relations",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6720"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6722",
+   "title": "Irreducibility",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6721"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6723",
+   "title": "Outcome reduction lemma",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6719",
+    "T6722"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6724",
+   "title": "Orientation map",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6715",
+    "T6716"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6725",
+   "title": "Chirality consequence",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6724"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6726",
+   "title": "Stabilizers",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6715",
+    "T6716"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6727",
+   "title": "Six quantities with rank",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6720"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6728",
+   "title": "§9 structural consequence",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6727"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6729",
+   "title": "Endpoint bound",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6715",
+    "T6716"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6730",
+   "title": "Trigger typing",
+   "star": true,
+   "block": "B",
+   "deps": [
+    "T6715",
+    "T6716"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6731",
+   "title": "Locality/gluing",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6715",
+    "T6716"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6732",
+   "title": "Cascade semantics",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6727"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6733",
+   "title": "Lean/exact certificates",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6719",
+    "T6724",
+    "T6727"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6734",
+   "title": "Provenance rows",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6715",
+    "T6716"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6735",
+   "title": "Document",
+   "star": false,
+   "block": "B",
+   "deps": [
+    "T6734"
+   ],
+   "artefact": "docs/audit/EVENT_RANK_FOUNDATIONS_S92.md"
+  },
+  {
+   "id": "T6736",
+   "title": "Native functional audit",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6737",
+   "title": "Deformation families",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6736"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6738",
+   "title": "Stability operator",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6737"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6739",
+   "title": "Critical spectrum",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6738"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6740",
+   "title": "Genericity",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6741",
+   "title": "Conditional isotropy (J4)",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6736"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6742",
+   "title": "Anisotropy regeneration",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6741"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6743",
+   "title": "O(n) isotropy lattice",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6741"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6744",
+   "title": "Cubic branch coefficient",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6743"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6745",
+   "title": "Quartic degeneracy",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6744"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6746",
+   "title": "Branch-to-rank map",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6743"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6747",
+   "title": "Full mode-competition Hessian",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6741"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6748",
+   "title": "Candidate dynamics (AD-123)",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6747"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6749",
+   "title": "Closely spaced crossings",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6750",
+   "title": "Mode-to-direction map",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6746"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6751",
+   "title": "Gravitational-collapse comparator",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6752",
+   "title": "Generic versus lattice",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6753",
+   "title": "OP19/OP20 relation",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6754",
+   "title": "S91 witness",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6755",
+   "title": "Six quantities",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6756",
+   "title": "Lean certificates",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6743",
+    "T6747"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6757",
+   "title": "Independent checks",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6758",
+   "title": "Provenance",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6759",
+   "title": "Path A terminal",
+   "star": true,
+   "block": "C",
+   "deps": [
+    "T6738",
+    "T6747",
+    "T6750"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6760",
+   "title": "Document",
+   "star": false,
+   "block": "C",
+   "deps": [
+    "T6759"
+   ],
+   "artefact": "docs/audit/PATH_A_CRITICAL_MODES_S92.md"
+  },
+  {
+   "id": "T6761",
+   "title": "Occupancy tensor gate",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6762",
+   "title": "Subspace occupancy",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6763",
+   "title": "Ky Fan theorem",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6764",
+   "title": "Gap uniqueness",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6765",
+   "title": "Nesting",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6766",
+   "title": "Rank non-selection",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6767",
+   "title": "Correlation witnesses",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6768",
+   "title": "Isoperimetric candidate",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6769",
+   "title": "Log-det/volume candidate",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6770",
+   "title": "Fourth-moment candidate",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6771",
+   "title": "Cross-rank currency",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6766",
+    "T6789"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6772",
+   "title": "χ compatibility",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6771",
+    "T6791"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6773",
+   "title": "Generalized OP19",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6774",
+   "title": "Slab limit",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6775",
+   "title": "Spectral-cluster candidate",
+   "star": false,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6776",
+   "title": "Cluster-rule theorem",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6775"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6777",
+   "title": "J3 as extent sets",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6778",
+   "title": "Actual occupancy spectrum",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6779",
+   "title": "Λ^r orientation",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6780",
+   "title": "S-FRAME vs S-EIG-1",
+   "star": false,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6781",
+   "title": "Lean certificates",
+   "star": false,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6782",
+   "title": "Independent checks",
+   "star": false,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6783",
+   "title": "Provenance rows",
+   "star": false,
+   "block": "D",
+   "deps": [
+    "T6723",
+    "T6761"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6784",
+   "title": "Path B terminal",
+   "star": true,
+   "block": "D",
+   "deps": [
+    "T6766",
+    "T6771",
+    "T6776"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6785",
+   "title": "Document",
+   "star": false,
+   "block": "D",
+   "deps": [
+    "T6784"
+   ],
+   "artefact": "docs/audit/PATH_B_GRASSMANNIAN_SELECTOR_S92.md"
+  },
+  {
+   "id": "T6786",
+   "title": "Capacity derivation",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6787",
+   "title": "Units and entropy",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6788",
+   "title": "Rank-one consistency",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6789",
+   "title": "Capacity label",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6790",
+   "title": "Entropy partition",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6791",
+   "title": "Post-fold identity",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6786",
+    "T6787",
+    "T6788",
+    "T6789",
+    "T6790"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6792",
+   "title": "Box theorem",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6791"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6793",
+   "title": "Ball",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6791"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6794",
+   "title": "Convex bodies",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6791"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6795",
+   "title": "Length convention",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6796",
+   "title": "Relaxation",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6797",
+   "title": "Rank-r vs sequential composition",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6791"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6798",
+   "title": "Cascade stopping criterion",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6797"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6799",
+   "title": "Direct r_max vs cascade maximum",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6798"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6800",
+   "title": "Event classification",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6801",
+   "title": "Least occupancy versus avalanche",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6802",
+   "title": "CDT channels",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6803",
+   "title": "Tensor-network toy",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6804",
+   "title": "GFT/TGFT",
+   "star": false,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6805",
+   "title": "Channel-to-direction map",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6806",
+   "title": "Path A agreement",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6807",
+   "title": "Lean certificates",
+   "star": false,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6808",
+   "title": "Provenance",
+   "star": false,
+   "block": "E",
+   "deps": [
+    "T6712",
+    "T6730"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6809",
+   "title": "Path C terminal",
+   "star": true,
+   "block": "E",
+   "deps": [
+    "T6789",
+    "T6799",
+    "T6805"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6810",
+   "title": "Document",
+   "star": false,
+   "block": "E",
+   "deps": [
+    "T6809"
+   ],
+   "artefact": "docs/audit/PATH_C_INFORMATION_SATURATION_S92.md"
+  },
+  {
+   "id": "T6811",
+   "title": "Model classes",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6812",
+   "title": "Direct enumerator",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6813",
+   "title": "Sequential enumerator",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6814",
+   "title": "Intermediate admissibility",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6815",
+   "title": "Invariant table",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6816",
+   "title": "d=3,4 classification",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6817",
+   "title": "Gap strata",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6777",
+    "T6815"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6818",
+   "title": "d=5,6 boxes",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6819",
+   "title": "Simplices",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6820",
+   "title": "Ellipsoids",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6821",
+   "title": "Generic data",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6822",
+   "title": "Irreducible witnesses",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6722",
+    "T6816"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6823",
+   "title": "Rank/cascade distributions",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6824",
+   "title": "Maxima",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6825",
+   "title": "Orientation comparison",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6826",
+   "title": "Stabilizer comparison",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6827",
+   "title": "Residue/six quantities",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6828",
+   "title": "Conjectures",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6829",
+   "title": "Symbolic proofs",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6830",
+   "title": "Finite-only flags",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6831",
+   "title": "Tensor-network cross-check",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6832",
+   "title": "Lean certificates",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6833",
+   "title": "Independent enumerator",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6721",
+    "T6722",
+    "T6811"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6834",
+   "title": "Path D terminal",
+   "star": true,
+   "block": "F",
+   "deps": [
+    "T6816",
+    "T6822",
+    "T6823",
+    "T6824"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6835",
+   "title": "Document",
+   "star": false,
+   "block": "F",
+   "deps": [
+    "T6834"
+   ],
+   "artefact": "docs/audit/PATH_D_EXACT_MODELS_S92.md"
+  },
+  {
+   "id": "T6836",
+   "title": "UPDATE",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6837",
+   "title": "Holonomy comparator",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6838",
+   "title": "Second-neighbourhood stars",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6839",
+   "title": "Frame/matching",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6838"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6840",
+   "title": "MATCHING verdict",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6839"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6841",
+   "title": "E_coll→Q (AD-125)",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6838",
+    "T6839",
+    "T6840"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6842",
+   "title": "Class C comparator",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6843",
+   "title": "Non-abelian residual",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6844",
+   "title": "Native double cover",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6845",
+   "title": "Orientation terminal",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6844"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6846",
+   "title": "81/73 retirement",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6847",
+   "title": "FAMILY",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6848",
+   "title": "L1–L4 recompute",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6849",
+   "title": "L2 proof objects",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6850",
+   "title": "Computed ablation",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6851",
+   "title": "Constant family",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6852",
+   "title": "H_UNIQUE",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6853",
+   "title": "CASCADE terminal",
+   "star": true,
+   "block": "G",
+   "deps": [
+    "T6799",
+    "T6798"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6854",
+   "title": "Provenance propagation",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6723"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6855",
+   "title": "Document",
+   "star": false,
+   "block": "G",
+   "deps": [
+    "T6854"
+   ],
+   "artefact": "docs/audit/SM_CHAIN_S92.md"
+  },
+  {
+   "id": "T6856",
+   "title": "Cross-path agreement",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6759",
+    "T6784",
+    "T6809",
+    "T6834"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6857",
+   "title": "EVENT-RANK terminal",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6856"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6858",
+   "title": "Comparator v2.4",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6759",
+    "T6784",
+    "T6809",
+    "T6834"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6859",
+   "title": "STRICT terminal",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6857",
+    "T6845",
+    "T6847"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6860",
+   "title": "SPLIT_ALL",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6859"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6861",
+   "title": "SST-92 and gate v27",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6859",
+    "T6860"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6862",
+   "title": "Diagram from T-verdicts",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6861"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6863",
+   "title": "Star discipline",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6862"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6864",
+   "title": "Writer/narrative map",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T6863"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6865",
+   "title": "Focused Maven/regression",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T6864"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6866",
+   "title": "Independent checks/verifier",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T6865"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6867",
+   "title": "Archive exact FINAL tree",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6866"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6868",
+   "title": "Public delta",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6867"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6869",
+   "title": "Public tree checks",
+   "star": true,
+   "block": "H",
+   "deps": [
+    "T6868"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  },
+  {
+   "id": "T6870",
+   "title": "Delivery",
+   "star": false,
+   "block": "H",
+   "deps": [
+    "T6867",
+    "T6868",
+    "T6869"
+   ],
+   "artefact": "SESSION92_REPORT_T6701_PLUS.md"
+  }
+ ]
+}

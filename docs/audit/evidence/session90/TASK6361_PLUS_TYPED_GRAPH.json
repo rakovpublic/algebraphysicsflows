@@ -1,0 +1,171 @@
+{
+ "diagram": [
+  {
+   "arrow": "TransitionState->selector",
+   "status": "CONDITIONAL",
+   "source": "spectral-flag-90"
+  },
+  {
+   "arrow": "selector->update",
+   "status": "UNDERDETERMINED",
+   "source": "update-theorem-90"
+  },
+  {
+   "arrow": "update->retrigger",
+   "status": "CONDITIONAL",
+   "source": "cascade-terminal-89"
+  },
+  {
+   "arrow": "retrigger->history",
+   "status": "NO_GO_SCOPED",
+   "source": "update-theorem-90"
+  },
+  {
+   "arrow": "history->D_FOLD",
+   "status": "CONDITIONAL",
+   "source": "a1-bridge-90"
+  },
+  {
+   "arrow": "D_FOLD->two-fold A1 edge",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "source": "a1-bridge-90"
+  },
+  {
+   "arrow": "history->orientation",
+   "status": "NO_GO_SCOPED",
+   "source": "orientation-90"
+  },
+  {
+   "arrow": "coherence->NPU/A3",
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "source": "cascade-terminal-89"
+  },
+  {
+   "arrow": "oriented edge->LOCAL SM",
+   "status": "CONDITIONAL",
+   "source": "local-sm-89"
+  },
+  {
+   "arrow": "LOCAL->gauge field",
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "source": "edge-intertwiner-90"
+  },
+  {
+   "arrow": "LOCAL->Higgs/Yukawa",
+   "status": "OPEN",
+   "source": "higgs-terminal-89"
+  },
+  {
+   "arrow": "LOCAL->family",
+   "status": "UNDERDETERMINED",
+   "source": "family-carrier-90"
+  }
+ ],
+ "typed_results": [
+  {
+   "id": "B.update_law_nonunique",
+   "type": "COUNTEREXAMPLE",
+   "prov": 2,
+   "status": "UNDERDETERMINED",
+   "consistent": true
+  },
+  {
+   "id": "B.uniqueness_under_AFF",
+   "type": "CONDITIONAL_THEOREM",
+   "prov": 1,
+   "status": "CONDITIONAL",
+   "consistent": true
+  },
+  {
+   "id": "B.uniqueness_under_BODY",
+   "type": "CONDITIONAL_THEOREM",
+   "prov": 1,
+   "status": "CONDITIONAL",
+   "consistent": true
+  },
+  {
+   "id": "C.spectral_flag_simple",
+   "type": "THEOREM",
+   "prov": 1,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "consistent": true
+  },
+  {
+   "id": "C.SFRAME_vs_SEIG1_domain",
+   "type": "FINITE_EXACT",
+   "prov": 2,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "consistent": true
+  },
+  {
+   "id": "C.no_native_bridge",
+   "type": "SCOPED_NO_GO",
+   "prov": 1,
+   "status": "NO_GO_SCOPED",
+   "consistent": true
+  },
+  {
+   "id": "C.bridge_conditional_on_frame",
+   "type": "CONDITIONAL_THEOREM",
+   "prov": 1,
+   "status": "CONDITIONAL",
+   "consistent": true
+  },
+  {
+   "id": "D.orientation_torsor",
+   "type": "THEOREM",
+   "prov": 2,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "consistent": true
+  },
+  {
+   "id": "D.no_equivariant_global_orientation",
+   "type": "SCOPED_NO_GO",
+   "prov": 1,
+   "status": "NO_GO_SCOPED",
+   "consistent": true
+  },
+  {
+   "id": "E.polar_zero_on_native_edges",
+   "type": "THEOREM",
+   "prov": 1,
+   "status": "PROVEN_AND_IMPLEMENTED",
+   "consistent": true
+  },
+  {
+   "id": "E.intertwiner_U1_torsor",
+   "type": "FINITE_EXACT",
+   "prov": 2,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "consistent": true
+  },
+  {
+   "id": "E.native_connection",
+   "type": "MISSING_INPUT",
+   "prov": 1,
+   "status": "BLOCKED_WITH_EXACT_REASON",
+   "consistent": true
+  },
+  {
+   "id": "F.family_multiplicity",
+   "type": "UNDERDETERMINATION",
+   "prov": 1,
+   "status": "UNDERDETERMINED",
+   "consistent": true
+  },
+  {
+   "id": "G.ablation_recount",
+   "type": "FINITE_EXACT",
+   "prov": 2,
+   "status": "PROVEN_COMPUTER_ASSISTED",
+   "consistent": true
+  },
+  {
+   "id": "H.terminal_STRICT",
+   "type": "CONDITIONAL_THEOREM",
+   "prov": 1,
+   "status": "CONDITIONAL",
+   "consistent": true
+  }
+ ]
+}

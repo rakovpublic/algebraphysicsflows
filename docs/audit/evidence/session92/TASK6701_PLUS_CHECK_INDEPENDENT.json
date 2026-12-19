@@ -1,0 +1,1383 @@
+{
+ "session": 92,
+ "checks": [
+  {
+   "check": "D0 frozen box sets: TS89 d3/d4 multisets of the grid, TS92 d5/d6 multisets of 1..7",
+   "area": "D",
+   "independent": [
+    84,
+    210,
+    462,
+    924
+   ],
+   "java": [
+    84,
+    210,
+    462,
+    924
+   ],
+   "pass": true
+  },
+  {
+   "check": "B1 R^2 counterexample: pi_{E2perp} pi_{E1perp}(0,1) with E1 = span(1,0), E2 = span(1,1); (E1 + E2)^perp = 0 so the product is not its projector",
+   "area": "B",
+   "independent": [
+    "-1/2",
+    "1/2",
+    true
+   ],
+   "java": [
+    "-1/2",
+    "1/2",
+    true
+   ],
+   "pass": true
+  },
+  {
+   "check": "B2 d = 4 equivalence counts: direct rank-2 records 210 C(4,2), sequential histories x 2! orders x 2^2 signs, outcome-equivalent = orientation-matching half, history-equivalent 0",
+   "area": "B",
+   "independent": [
+    1260,
+    10080,
+    5040,
+    0
+   ],
+   "java": [
+    1260,
+    10080,
+    5040,
+    0
+   ],
+   "pass": true
+  },
+  {
+   "check": "B3 forgetting map (eps, sigma) -> prod eps sgn sigma: |frames| = 2^r r!, fibres r! 2^(r-1) (r = 1..4)",
+   "area": "B",
+   "independent": [
+    [
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     8,
+     4,
+     4
+    ],
+    [
+     3,
+     48,
+     24,
+     24
+    ],
+    [
+     4,
+     384,
+     192,
+     192
+    ]
+   ],
+   "java": [
+    [
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     8,
+     4,
+     4
+    ],
+    [
+     3,
+     48,
+     24,
+     24
+    ],
+    [
+     4,
+     384,
+     192,
+     192
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "B4 endpoint r <= D - 4 = d - 3 with D = d + 1 (Rule 80): [d, D, max r, #model ranks, #admissible]",
+   "area": "B",
+   "independent": [
+    [
+     3,
+     4,
+     0,
+     2,
+     0
+    ],
+    [
+     4,
+     5,
+     1,
+     3,
+     1
+    ],
+    [
+     5,
+     6,
+     2,
+     4,
+     2
+    ],
+    [
+     6,
+     7,
+     3,
+     5,
+     3
+    ]
+   ],
+   "java": [
+    [
+     3,
+     4,
+     0,
+     2,
+     0
+    ],
+    [
+     4,
+     5,
+     1,
+     3,
+     1
+    ],
+    [
+     5,
+     6,
+     2,
+     4,
+     2
+    ],
+    [
+     6,
+     7,
+     3,
+     5,
+     3
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "B5 N_events <= R_total on all compositions of R <= 6, equality iff all ranks one",
+   "area": "B",
+   "independent": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     4,
+     4,
+     1,
+     1
+    ],
+    [
+     4,
+     8,
+     8,
+     1,
+     1
+    ],
+    [
+     5,
+     16,
+     16,
+     1,
+     1
+    ],
+    [
+     6,
+     32,
+     32,
+     1,
+     1
+    ]
+   ],
+   "java": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     4,
+     4,
+     1,
+     1
+    ],
+    [
+     4,
+     8,
+     8,
+     1,
+     1
+    ],
+    [
+     5,
+     16,
+     16,
+     1,
+     1
+    ],
+    [
+     6,
+     32,
+     32,
+     1,
+     1
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "B6 cube stabiliser order 2^d d! (hyperoctahedral) on the frozen box sets",
+   "area": "B",
+   "independent": [
+    [
+     3,
+     48
+    ],
+    [
+     4,
+     384
+    ],
+    [
+     5,
+     3840
+    ],
+    [
+     6,
+     46080
+    ]
+   ],
+   "java": [
+    [
+     3,
+     48
+    ],
+    [
+     4,
+     384
+    ],
+    [
+     5,
+     3840
+    ],
+    [
+     6,
+     46080
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "C1 Hessian of (sum e^-s_i)^n at the cube on traceless directions: eigenvalue n^n with multiplicity n - 1, positive semidefinite (sympy)",
+   "area": "C",
+   "independent": [
+    [
+     2,
+     true,
+     true
+    ],
+    [
+     3,
+     true,
+     true
+    ],
+    [
+     4,
+     true,
+     true
+    ],
+    [
+     5,
+     true,
+     true
+    ],
+    [
+     6,
+     true,
+     true
+    ]
+   ],
+   "java": [
+    [
+     2,
+     true,
+     true
+    ],
+    [
+     3,
+     true,
+     true
+    ],
+    [
+     4,
+     true,
+     true
+    ],
+    [
+     5,
+     true,
+     true
+    ],
+    [
+     6,
+     true,
+     true
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "C2 tr A^3 on the axial line A = diag((n-p) x p, -p x (n-p)): p (n-p) (n-2p) n",
+   "area": "C",
+   "independent": [
+    [
+     3,
+     1,
+     6
+    ],
+    [
+     3,
+     2,
+     -6
+    ],
+    [
+     4,
+     1,
+     24
+    ],
+    [
+     4,
+     2,
+     0
+    ],
+    [
+     4,
+     3,
+     -24
+    ],
+    [
+     5,
+     1,
+     60
+    ],
+    [
+     5,
+     2,
+     30
+    ],
+    [
+     5,
+     3,
+     -30
+    ],
+    [
+     5,
+     4,
+     -60
+    ],
+    [
+     6,
+     1,
+     120
+    ],
+    [
+     6,
+     2,
+     96
+    ],
+    [
+     6,
+     3,
+     0
+    ],
+    [
+     6,
+     4,
+     -96
+    ],
+    [
+     6,
+     5,
+     -120
+    ]
+   ],
+   "java": [
+    [
+     3,
+     1,
+     6
+    ],
+    [
+     3,
+     2,
+     -6
+    ],
+    [
+     4,
+     1,
+     24
+    ],
+    [
+     4,
+     2,
+     0
+    ],
+    [
+     4,
+     3,
+     -24
+    ],
+    [
+     5,
+     1,
+     60
+    ],
+    [
+     5,
+     2,
+     30
+    ],
+    [
+     5,
+     3,
+     -30
+    ],
+    [
+     5,
+     4,
+     -60
+    ],
+    [
+     6,
+     1,
+     120
+    ],
+    [
+     6,
+     2,
+     96
+    ],
+    [
+     6,
+     3,
+     0
+    ],
+    [
+     6,
+     4,
+     -96
+    ],
+    [
+     6,
+     5,
+     -120
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "C3 quartic invariants (tr A^2)^2 and tr A^4 on traceless diagonal A: dependent (1) for n <= 3, independent (2) for n >= 4",
+   "area": "C",
+   "independent": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "java": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "C4 isotropy lattice: partitions of n = 2..6 (28)",
+   "area": "C",
+   "independent": 28,
+   "java": 28,
+   "pass": true
+  },
+  {
+   "check": "C5 genericity: TS89 boxes with an extent tie (d = 3: 49/84, d = 4: 175/210)",
+   "area": "C",
+   "independent": [
+    [
+     84,
+     49
+    ],
+    [
+     210,
+     175
+    ]
+   ],
+   "java": [
+    [
+     84,
+     49
+    ],
+    [
+     210,
+     175
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "C6 OP19 countermodel (1,1,10): argmin U folds extent 1, argmin I folds extent 10 (Java I_2^2 242/5 vs 16)",
+   "area": "C",
+   "independent": [
+    true,
+    true
+   ],
+   "java": [
+    true,
+    true
+   ],
+   "pass": true
+  },
+  {
+   "check": "D1 cluster r = mult(lambda_min) on TS89 d = 3: histogram r = 1..3",
+   "area": "D",
+   "independent": [
+    84,
+    56,
+    21,
+    7
+   ],
+   "java": [
+    84,
+    56,
+    21,
+    7
+   ],
+   "pass": true
+  },
+  {
+   "check": "D2 cluster r = mult(lambda_min) on TS89 d = 4: histogram r = 1..4",
+   "area": "D",
+   "independent": [
+    210,
+    126,
+    56,
+    21,
+    7
+   ],
+   "java": [
+    210,
+    126,
+    56,
+    21,
+    7
+   ],
+   "pass": true
+  },
+  {
+   "check": "D3 Ky Fan gap on boxes: (box, r) with lambda_r < lambda_(r+1) (unique minimiser) and tied (box, r), d = 3..6",
+   "area": "D",
+   "independent": [
+    [
+     3,
+     112,
+     56
+    ],
+    [
+     4,
+     378,
+     252
+    ],
+    [
+     5,
+     1008,
+     840
+    ],
+    [
+     6,
+     2310,
+     2310
+    ]
+   ],
+   "java": [
+    [
+     3,
+     112,
+     56
+    ],
+    [
+     4,
+     378,
+     252
+    ],
+    [
+     5,
+     1008,
+     840
+    ],
+    [
+     6,
+     2310,
+     2310
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "E1 ball ratio rho_n = n omega_n / (2 (n-1) omega_(n-1)) = c pi^e and sign(rho_n - 1), n = 2..6 (sympy gamma functions)",
+   "area": "E",
+   "independent": [
+    [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     4,
+     1,
+     4,
+     1,
+     -1
+    ],
+    [
+     5,
+     2,
+     3,
+     0,
+     -1
+    ],
+    [
+     6,
+     3,
+     16,
+     1,
+     -1
+    ]
+   ],
+   "java": [
+    [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     4,
+     1,
+     4,
+     1,
+     -1
+    ],
+    [
+     5,
+     2,
+     3,
+     0,
+     -1
+    ],
+    [
+     6,
+     3,
+     16,
+     1,
+     -1
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "E2 cascade stop histogram on boxes (least extent folded first, chi' = 1 / (c (1 - x_a / S)), x = 1 / l), d = 3..6, c = 1, 2",
+   "area": "E",
+   "independent": [
+    [
+     3,
+     1,
+     84,
+     84,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     84,
+     48,
+     36,
+     0
+    ],
+    [
+     4,
+     1,
+     210,
+     210,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     210,
+     68,
+     132,
+     10,
+     0
+    ],
+    [
+     5,
+     1,
+     462,
+     462,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     2,
+     462,
+     0,
+     401,
+     55,
+     6,
+     0
+    ],
+    [
+     6,
+     1,
+     924,
+     924,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     2,
+     924,
+     0,
+     878,
+     46,
+     0,
+     0,
+     0
+    ]
+   ],
+   "java": [
+    [
+     3,
+     1,
+     84,
+     84,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     84,
+     48,
+     36,
+     0
+    ],
+    [
+     4,
+     1,
+     210,
+     210,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     210,
+     68,
+     132,
+     10,
+     0
+    ],
+    [
+     5,
+     1,
+     462,
+     462,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     2,
+     462,
+     0,
+     401,
+     55,
+     6,
+     0
+    ],
+    [
+     6,
+     1,
+     924,
+     924,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     2,
+     924,
+     0,
+     878,
+     46,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "E3 rank-one capacity consistency checked on every (box, axis) of TS89 + TS92: sum d |B_d|",
+   "area": "E",
+   "independent": 8946,
+   "java": 8946,
+   "pass": true
+  },
+  {
+   "check": "E4 box theorem rho_a = 1 + x_a / (S - x_a) > 1 and argmax rho = least extent, d = 3..6",
+   "area": "E",
+   "independent": [
+    [
+     3,
+     84,
+     252,
+     84
+    ],
+    [
+     4,
+     210,
+     840,
+     210
+    ],
+    [
+     5,
+     462,
+     2310,
+     462
+    ],
+    [
+     6,
+     924,
+     5544,
+     924
+    ]
+   ],
+   "java": [
+    [
+     3,
+     84,
+     252,
+     84
+    ],
+    [
+     4,
+     210,
+     840,
+     210
+    ],
+    [
+     5,
+     462,
+     2310,
+     462
+    ],
+    [
+     6,
+     924,
+     5544,
+     924
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "E5 length convention: first stages with chi' < 1 on TS89 d = 3, 4 (c = 1: 0, c = 2: Java 966/1092)",
+   "area": "E",
+   "independent": [
+    [
+     1,
+     0,
+     1092
+    ],
+    [
+     2,
+     966,
+     1092
+    ]
+   ],
+   "java": [
+    [
+     1,
+     0,
+     1092
+    ],
+    [
+     2,
+     966,
+     1092
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "F1 direct KF records (all tie choices) per (d, r) on boxes, c = 1 rows",
+   "area": "F",
+   "independent": [
+    [
+     3,
+     1,
+     119
+    ],
+    [
+     3,
+     2,
+     119
+    ],
+    [
+     4,
+     1,
+     329
+    ],
+    [
+     4,
+     2,
+     364
+    ],
+    [
+     4,
+     3,
+     329
+    ],
+    [
+     5,
+     1,
+     791
+    ],
+    [
+     5,
+     2,
+     945
+    ],
+    [
+     5,
+     3,
+     945
+    ],
+    [
+     5,
+     4,
+     791
+    ],
+    [
+     6,
+     1,
+     1715
+    ],
+    [
+     6,
+     2,
+     2198
+    ],
+    [
+     6,
+     3,
+     2352
+    ],
+    [
+     6,
+     4,
+     2198
+    ],
+    [
+     6,
+     5,
+     1715
+    ]
+   ],
+   "java": [
+    [
+     3,
+     1,
+     119
+    ],
+    [
+     3,
+     2,
+     119
+    ],
+    [
+     4,
+     1,
+     329
+    ],
+    [
+     4,
+     2,
+     364
+    ],
+    [
+     4,
+     3,
+     329
+    ],
+    [
+     5,
+     1,
+     791
+    ],
+    [
+     5,
+     2,
+     945
+    ],
+    [
+     5,
+     3,
+     945
+    ],
+    [
+     5,
+     4,
+     791
+    ],
+    [
+     6,
+     1,
+     1715
+    ],
+    [
+     6,
+     2,
+     2198
+    ],
+    [
+     6,
+     3,
+     2352
+    ],
+    [
+     6,
+     4,
+     2198
+    ],
+    [
+     6,
+     5,
+     1715
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "F2 direct records total over d = 3..6, r = 1..d-1 (Java sum of 6816 c = 1 rows; label T6812)",
+   "area": "F",
+   "independent": 14910,
+   "java": 14910,
+   "pass": true
+  },
+  {
+   "check": "F3 ordered equality strata (compositions of d): #strata, (stratum, r) pairs, KF = S-FRAME pairs (all), unique at a gap",
+   "area": "F",
+   "independent": [
+    [
+     3,
+     4,
+     8,
+     8,
+     4
+    ],
+    [
+     4,
+     8,
+     24,
+     24,
+     12
+    ],
+    [
+     5,
+     16,
+     64,
+     64,
+     32
+    ],
+    [
+     6,
+     32,
+     160,
+     160,
+     80
+    ]
+   ],
+   "java": [
+    [
+     3,
+     4,
+     8,
+     8,
+     4
+    ],
+    [
+     4,
+     8,
+     24,
+     24,
+     12
+    ],
+    [
+     5,
+     16,
+     64,
+     64,
+     32
+    ],
+    [
+     6,
+     32,
+     160,
+     160,
+     80
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "F4 cluster-rule rank distributions on boxes d = 3..6 with endpoint-admissible counts (r <= d - 3)",
+   "area": "F",
+   "independent": [
+    [
+     84,
+     56,
+     21,
+     7,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     210,
+     126,
+     56,
+     21,
+     7,
+     0,
+     0,
+     126
+    ],
+    [
+     462,
+     252,
+     126,
+     56,
+     21,
+     7,
+     0,
+     378
+    ],
+    [
+     924,
+     462,
+     252,
+     126,
+     56,
+     21,
+     7,
+     840
+    ]
+   ],
+   "java": [
+    [
+     84,
+     56,
+     21,
+     7,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     210,
+     126,
+     56,
+     21,
+     7,
+     0,
+     0,
+     126
+    ],
+    [
+     462,
+     252,
+     126,
+     56,
+     21,
+     7,
+     0,
+     378
+    ],
+    [
+     924,
+     462,
+     252,
+     126,
+     56,
+     21,
+     7,
+     840
+    ]
+   ],
+   "pass": true
+  },
+  {
+   "check": "G1 twisted group {prod eps = sgn pi}: order, phi(g) = g (-I)^par(pi) lands in W(D5), bijective, homomorphism (1/7 of pairs), |G cap W(D5)|",
+   "area": "G",
+   "independent": [
+    1920,
+    true,
+    true,
+    true,
+    960
+   ],
+   "java": [
+    1920,
+    true,
+    true,
+    true,
+    960
+   ],
+   "pass": true
+  }
+ ],
+ "n": 26,
+ "passed": 26,
+ "not_rechecked": [
+  {
+   "item": "Ky Fan / Rayleigh certificates and selector correlation witnesses on the frozen LCG sample (3994)",
+   "reason": "needs the Session 90 LCG generator and exact spectral certificates; Maven test blockDPathB"
+  },
+  {
+   "item": "Path D generic families (LCG, W90 + perturbations, SIMP3/4, ELL92) and the 23 off-diagonal witnesses",
+   "reason": "exact Sturm root separation not reimplemented here; Maven test blockFPathD"
+  },
+  {
+   "item": "second-neighbourhood stars (81), E_coll -> Q (81/81), double-cover candidates (129 edges, 94 triangles)",
+   "reason": "needs the native Spin(10) fibres L_x; Maven test blockGSMChain"
+  },
+  {
+   "item": "full mode Hessian strict-minimum rule (6747)",
+   "reason": "candidate dynamics only (AD-123); Maven test blockCPathA"
+  },
+  {
+   "item": "CDT transfer-matrix-64 primitivity (6802)",
+   "reason": "Session 64 transfer matrix not reimplemented"
+  }
+ ]
+}

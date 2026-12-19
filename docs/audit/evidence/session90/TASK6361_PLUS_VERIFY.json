@@ -1,0 +1,265 @@
+{
+ "session": 90,
+ "checks": [
+  {
+   "check": "ops90.tsv lists 17 operations",
+   "pass": true
+  },
+  {
+   "check": "every S90 op registered in CCDRFinitePathSession90Operations",
+   "pass": true
+  },
+  {
+   "check": "every S90 op has a DAOModuleFlow flow",
+   "pass": true
+  },
+  {
+   "check": "every S90 op is in the concrete catalogue",
+   "pass": true
+  },
+  {
+   "check": "every S90 op is in mathematics-coverage.json",
+   "pass": true
+  },
+  {
+   "check": "ops89.tsv lists 42 operations, all registered (G1)",
+   "pass": true
+  },
+  {
+   "check": "every S89 op has a DAOModuleFlow flow (G1)",
+   "pass": true
+  },
+  {
+   "check": "every S89 op is in the catalogue (G1)",
+   "pass": true
+  },
+  {
+   "check": "Session89 and Session90 registered on the algebra",
+   "pass": true
+  },
+  {
+   "check": "evidence JSON has rows for all 17 S90 ops",
+   "pass": true
+  },
+  {
+   "check": "ledger: exactly 170 tasks T6361..T6530",
+   "pass": true
+  },
+  {
+   "check": "ledger: dependency graph acyclic and backward",
+   "pass": true
+  },
+  {
+   "check": "ledger: no \u2605 task PARTIALLY_PROVEN",
+   "pass": true
+  },
+  {
+   "check": "ledger: every task has a title and a status",
+   "pass": true
+  },
+  {
+   "check": "narrative map: every recorded number re-resolves to its JSON value (AD-103)",
+   "pass": true
+  },
+  {
+   "check": "narrative map: every recorded number appears in the generated documents",
+   "pass": true
+  },
+  {
+   "check": "documents equal a fresh regeneration from JSON (no hand edits)",
+   "pass": true
+  },
+  {
+   "check": "no stale 80/80/80/80 ablation in S89/S90 documents",
+   "pass": true
+  },
+  {
+   "check": "S89 Betti row in the regenerated report equals topology-90",
+   "pass": true
+  },
+  {
+   "check": "typed outputs: 0 inconsistent (type, status) pairs",
+   "pass": true
+  },
+  {
+   "check": "rule 47: no PROVEN status resting on a PREMISE provenance",
+   "pass": true
+  },
+  {
+   "check": "diagram from verdicts: report diagram = cascade-diagram-90 rows",
+   "pass": true
+  },
+  {
+   "check": "no-literal scan: every diagram status in cascadeDiagram90 is computed",
+   "pass": true
+  },
+  {
+   "check": "no-count scan: no forced family count emitted (rules 38, 46, 54)",
+   "pass": true
+  },
+  {
+   "check": "AD set: AD-76..AD-103 present; AD-85 pending; AD-94 STRICT; AD-97 NOT YET",
+   "pass": true
+  },
+  {
+   "check": "STRICT governs: SST-90 headline uses the STRICT terminal code",
+   "pass": true
+  },
+  {
+   "check": "nothing adopted; terminal not promoted; U-RESTRICT not adopted",
+   "pass": true
+  },
+  {
+   "check": "UPDATE terminal is not FORCED while two laws are admissible",
+   "pass": true
+  },
+  {
+   "check": "S89 ablation evidence recount equals ablation-recount-90",
+   "pass": true
+  },
+  {
+   "check": "independent checks all pass",
+   "pass": true
+  },
+  {
+   "check": "Lean: certificates exit 0, negative controls non-zero",
+   "pass": true
+  },
+  {
+   "check": "Maven focused: 0 failures, 0 errors",
+   "pass": true
+  },
+  {
+   "check": "handoff: next pointer T6531",
+   "pass": true
+  },
+  {
+   "check": "AD-85 recorded separately from AD-94 in the SST document",
+   "pass": true
+  }
+ ],
+ "n_checks": 34,
+ "passed": 34,
+ "all_pass": true,
+ "mutants": 25,
+ "mutants_killed": 25,
+ "mutation": [
+  {
+   "mutant": "drop an S90 flow",
+   "killed": true
+  },
+  {
+   "mutant": "drop an S89 catalogue row",
+   "killed": true
+  },
+  {
+   "mutant": "drop the Session90 algebra line",
+   "killed": true
+  },
+  {
+   "mutant": "drop an S90 coverage record",
+   "killed": true
+  },
+  {
+   "mutant": "169 tasks",
+   "killed": true
+  },
+  {
+   "mutant": "forward dependency",
+   "killed": true
+  },
+  {
+   "mutant": "\u2605 PARTIALLY_PROVEN",
+   "killed": true
+  },
+  {
+   "mutant": "narrative value drift",
+   "killed": true
+  },
+  {
+   "mutant": "report number edited",
+   "killed": true
+  },
+  {
+   "mutant": "stale 80/80 reintroduced",
+   "killed": true
+  },
+  {
+   "mutant": "Betti as degrees",
+   "killed": true
+  },
+  {
+   "mutant": "typed result inconsistent",
+   "killed": true
+  },
+  {
+   "mutant": "PROVEN on a premise",
+   "killed": true
+  },
+  {
+   "mutant": "diagram status edited in the document",
+   "killed": true
+  },
+  {
+   "mutant": "literal diagram status",
+   "killed": true
+  },
+  {
+   "mutant": "forced family count",
+   "killed": true
+  },
+  {
+   "mutant": "AD-85 answered",
+   "killed": true
+  },
+  {
+   "mutant": "premise adopted",
+   "killed": true
+  },
+  {
+   "mutant": "update claimed forced",
+   "killed": true
+  },
+  {
+   "mutant": "ablation recount edited",
+   "killed": true
+  },
+  {
+   "mutant": "independent check failed",
+   "killed": true
+  },
+  {
+   "mutant": "negative control passes",
+   "killed": true
+  },
+  {
+   "mutant": "Maven failure",
+   "killed": true
+  },
+  {
+   "mutant": "wrong next pointer",
+   "killed": true
+  },
+  {
+   "mutant": "SPLIT_ALL headline",
+   "killed": true
+  }
+ ],
+ "registration_ok": true,
+ "ci": "CI_NOT_RUN",
+ "artifact_sha256": {
+  "SESSION90_REPORT_T6361_PLUS.md": "0aa5664b16af4bfe90cff0966575a6b6b48e3a2025b12d527bf6a1b634738bce",
+  "SESSION90_HANDOFF.md": "cd2f45303aaa7b74c8a34fcfbd693610082192a15017170faf80b479e2361528",
+  "docs/audit/UPDATE_LAW_S90.md": "5dc6ea08bdd18727afea1b265c1fa9113764c8bb7a2f8cce653edcb14bc075f7",
+  "docs/audit/FRAME_FREE_SELECTION_S90.md": "912d44faadcef361854fa0aea9ab5264ec6dd685701b528491180ce48d5806f7",
+  "docs/audit/ORIENTATION_S90.md": "88b9607678d0681c87dcbbfad822781ac2bdd0e24f496dd66706ac25b77f3807",
+  "docs/audit/EDGE_TRANSPORT_S90.md": "f89df20cc023b6964213396cfd07a3f948b08b0c570e57d9b58084900edde728",
+  "docs/audit/FAMILY_CARRIER_S90.md": "1e9fd5cad624d77debf10f30304fa834a9d16f4b3ffb6a342d889990d0b70b99",
+  "docs/audit/SST90_LAYERED_STRUCTURAL_SM_THEOREM.md": "6664220aba1950bc0d998a60fb5fd0e42f2bd8e1ee2fc028f4f7065ce8b03a9d",
+  "docs/audit/PROVENANCE_S90.md": "e62c439ba329d71171fdebb04102e71baf0df4a4f859d3fc9031f426b40382a4",
+  "docs/audit/ERRATA_S89_IN_S90.md": "72a2c51f5994241805ec44cd3579c8307827572fba729a63ee33bbbd81bbfac1",
+  "docs/audit/evidence/session90/TASK6361_PLUS_OPS_ROWS.json": "6676072eb59bc4ddbb6af3ee0b9b74b05f6c9b26da2ea6d1267121574ca0de06",
+  "docs/audit/evidence/session90/TASK6361_PLUS_TASK_LEDGER.json": "0880dd8742324e6d1352431af0bf495533f97f62f89de01d9824f4f584df1f13",
+  "docs/audit/evidence/session90/TASK6361_PLUS_NARRATIVE_MAP.json": "4ceb354ad966b99c0686a6e4e9fad8f1c2832ad9511895b770da5b8d6ff79eb1"
+ }
+}

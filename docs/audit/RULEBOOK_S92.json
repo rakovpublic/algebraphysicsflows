@@ -1,0 +1,805 @@
+{
+ "task": "T6708",
+ "status": "LOCATED_DISTRIBUTED",
+ "located": 85,
+ "missing": [],
+ "note": "Rules 1-54 from RULEBOOK_S91 (prompts S81-S90); 55-85 located in the session prompts S88-S92 (first occurrence). Rules 71-85 are new in the S92 prompt.",
+ "AD-120": {
+  "hard_core_change": "one-dimension-per-fold reclassified OPEN_HYPOTHESIS_RANK_ONE",
+  "retained": [
+   "locality",
+   "asynchronous reduction",
+   "saturation principle"
+  ],
+  "AD-54": "narrowed: k -> k-1 is the r = 1 instance of F_{k,r,E}",
+  "AD-59": "superseded: rank-r events first-class hypotheses"
+ },
+ "hidden_r1_scan": {
+  "files": 10,
+  "rows": [
+   {
+    "file": "Session85Transition.java",
+    "hits": {
+     "drop_axis": 13,
+     "k_minus_1": 19,
+     "single_fold": 23
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   },
+   {
+    "file": "Session86Closure.java",
+    "hits": {
+     "drop_axis": 0,
+     "k_minus_1": 2,
+     "single_fold": 0
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   },
+   {
+    "file": "Session89Cascade.java",
+    "hits": {
+     "drop_axis": 3,
+     "k_minus_1": 4,
+     "single_fold": 10
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   },
+   {
+    "file": "Session89Local.java",
+    "hits": {
+     "drop_axis": 0,
+     "k_minus_1": 4,
+     "single_fold": 0
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   },
+   {
+    "file": "Session90Spectral.java",
+    "hits": {
+     "drop_axis": 1,
+     "k_minus_1": 0,
+     "single_fold": 1
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   },
+   {
+    "file": "Session90Update.java",
+    "hits": {
+     "drop_axis": 4,
+     "k_minus_1": 0,
+     "single_fold": 15
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   },
+   {
+    "file": "Session91Base.java",
+    "hits": {
+     "drop_axis": 0,
+     "k_minus_1": 1,
+     "single_fold": 0
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   },
+   {
+    "file": "Session91Orientation.java",
+    "hits": {
+     "drop_axis": 0,
+     "k_minus_1": 1,
+     "single_fold": 0
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   },
+   {
+    "file": "Session91Selection.java",
+    "hits": {
+     "drop_axis": 1,
+     "k_minus_1": 0,
+     "single_fold": 0
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   },
+   {
+    "file": "Session91State.java",
+    "hits": {
+     "drop_axis": 7,
+     "k_minus_1": 2,
+     "single_fold": 17
+    },
+    "classification": "RANK_ONE_INSTANCE",
+    "reason": "historical S85-S91 operations implement the k -> k-1 (one axis per fold) instance; their rows are rank-one-instance records, not rank laws; Session 92 operations take the event rank from a typed EventRecord (Rule 71)"
+   }
+  ],
+  "rule": "no S92 operation may call these helpers as a rank law; the verifier greps Session92*.java for a rank parameter taken from a minimiser count"
+ },
+ "rules": [
+  {
+   "rule": 1,
+   "path": "docs/prompts/SESSION81_PROMPT_T4831-T5000.md",
+   "line": 96,
+   "blob": "903315fc8533be4a8ca5f385abfef7439f52cfc8",
+   "text_sha256": "38f5d0c27485cbb73261c721182b364c1bdcfcfd16fa4d4760f812257fbfc14d",
+   "head": "1. `PR-TS-1.md` **contains G1–G6**. Its verified Session 79 blob was `fd145ecfaf89f7f27356ecfc7bf14aa2e6ef0181`. Do not repeat the withdrawn claim that G1–G6 ar"
+  },
+  {
+   "rule": 2,
+   "path": "docs/prompts/SESSION81_PROMPT_T4831-T5000.md",
+   "line": 97,
+   "blob": "903315fc8533be4a8ca5f385abfef7439f52cfc8",
+   "text_sha256": "a5d12096ca1a57c1510909f7b9e8213602917f649cbe5f0dac5f62a010a6df65",
+   "head": "2. G1–G6 mean, in brief: uniform formulation for every applicable `(G,V)`; no SM datum; formulated before comparator access; counterfactual portability; uniform"
+  },
+  {
+   "rule": 3,
+   "path": "docs/prompts/SESSION81_PROMPT_T4831-T5000.md",
+   "line": 98,
+   "blob": "903315fc8533be4a8ca5f385abfef7439f52cfc8",
+   "text_sha256": "dc7b6ccfb63766638163f93dd4a532e66596f5e12898ee8f7ecd7d5867361bf4",
+   "head": "3. Session 80 `PR-SELP-1` and `PR-NATSRC-1` are at their verified repository paths; fetch their exact blobs. If the prompt's expected path differs from the chec"
+  },
+  {
+   "rule": 4,
+   "path": "docs/prompts/SESSION81_PROMPT_T4831-T5000.md",
+   "line": 99,
+   "blob": "903315fc8533be4a8ca5f385abfef7439f52cfc8",
+   "text_sha256": "253a6744a1905df5ff1a77e2aaaa1477c52cefd4540ac89ece1f049d7cd25769",
+   "head": "4. Historical preregistrations and class tables are immutable. Correct them only by new, versioned errata."
+  },
+  {
+   "rule": 5,
+   "path": "docs/prompts/SESSION81_PROMPT_T4831-T5000.md",
+   "line": 100,
+   "blob": "903315fc8533be4a8ca5f385abfef7439f52cfc8",
+   "text_sha256": "d3b8a59e6391fc1b5c965589a5391bd2204aae3307a800e8d3d9c19a573dd94a",
+   "head": "5. An equivalence between A3 and an annihilator condition is a relabelling (R1). A Clifford identification by fiat is an added premise. Neither changes A3's cla"
+  },
+  {
+   "rule": 6,
+   "path": "docs/prompts/SESSION81_PROMPT_T4831-T5000.md",
+   "line": 101,
+   "blob": "903315fc8533be4a8ca5f385abfef7439f52cfc8",
+   "text_sha256": "ece294ec0a98fdd8f15b5c91b323e21653d4f4786dc5d34c66198b41faea1919",
+   "head": "6. A theorem proved on all weight vectors, a finite sample of complex spinors, or a restricted orbit family is not automatically a theorem for arbitrary complex"
+  },
+  {
+   "rule": 7,
+   "path": "docs/prompts/SESSION81_PROMPT_T4831-T5000.md",
+   "line": 102,
+   "blob": "903315fc8533be4a8ca5f385abfef7439f52cfc8",
+   "text_sha256": "64335cff54a658f990735c7ddd72a4011b06141d561f13dff023f70ffbd8f38e",
+   "head": "7. A representation-theoretic multiplicity, invariant subspace, overlapping copy, orbit of a state, or algebra basis vector is not by itself an independent ferm"
+  },
+  {
+   "rule": 8,
+   "path": "docs/prompts/SESSION82_PROMPT_T5001-T5170.md",
+   "line": 81,
+   "blob": "6b80bd694dde62dab38723d457959df3e0a8f0cf",
+   "text_sha256": "eb75f0e970939db18f47838fd32596e511cdaa0ed0300a01a5d61ef3b8aeab24",
+   "head": "8. Never silently promote a finite matrix result to a theorem on all dimensions, all complexes, all modules or all representations."
+  },
+  {
+   "rule": 9,
+   "path": "docs/prompts/SESSION82_PROMPT_T5001-T5170.md",
+   "line": 82,
+   "blob": "6b80bd694dde62dab38723d457959df3e0a8f0cf",
+   "text_sha256": "1bfd324fa44d718275ea4f3e177369c2d1b0eecaa137551d1e762eed7e94cfdd",
+   "head": "9. If an earlier result is corrected, add a versioned erratum with the old result, exact correction, evidence and affected dependencies. Do not edit immutable p"
+  },
+  {
+   "rule": 10,
+   "path": "docs/prompts/SESSION82_PROMPT_T5001-T5170.md",
+   "line": 83,
+   "blob": "6b80bd694dde62dab38723d457959df3e0a8f0cf",
+   "text_sha256": "d892e2a418eb12fcc34da830892b71f8decd5298e163b741ad6c080914365716",
+   "head": "10. Maintain the compact-stabiliser / complex-stabiliser distinction from S81: the S81 falsification of complex-stabiliser M3 does not falsify the separate comp"
+  },
+  {
+   "rule": 11,
+   "path": "docs/prompts/SESSION83_PROMPT_T5171-T5340.md",
+   "line": 172,
+   "blob": "249c2035913e18307dadbbf239c6a0a8d67e5b4d",
+   "text_sha256": "f89f93d7752a1f98e45d683837639e8a91e080abf478ec758e02880370adf43b",
+   "head": "11. Never report an irreducibility theorem on a universe where the frozen grammar defines every subset of models."
+  },
+  {
+   "rule": 12,
+   "path": "docs/prompts/SESSION83_PROMPT_T5171-T5340.md",
+   "line": 173,
+   "blob": "249c2035913e18307dadbbf239c6a0a8d67e5b4d",
+   "text_sha256": "7b94cde57ebd9acfc75bd8c3893f30ee9cd6e46de4ea80fb7f8f04c065bf2d48",
+   "head": "12. A status matrix cell reports the status of its own node. Never print another node's status in that cell."
+  },
+  {
+   "rule": 13,
+   "path": "docs/prompts/SESSION83_PROMPT_T5171-T5340.md",
+   "line": 174,
+   "blob": "249c2035913e18307dadbbf239c6a0a8d67e5b4d",
+   "text_sha256": "72a2af236dc5a1cd5296e78714ca298bcc92a470965998a1d96c7c8c263cd5bb",
+   "head": "13. Preserve the compact- versus complex-stabiliser distinction from S81."
+  },
+  {
+   "rule": 14,
+   "path": "docs/prompts/SESSION83_PROMPT_T5171-T5340.md",
+   "line": 175,
+   "blob": "249c2035913e18307dadbbf239c6a0a8d67e5b4d",
+   "text_sha256": "d4797d79372beff63bf39f51ee890a02abed35c0ca5f5d693308b45513b5f1e8",
+   "head": "14. Corrections are versioned errata with old result, correction, evidence and affected dependencies. Immutable preregistrations are never edited."
+  },
+  {
+   "rule": 15,
+   "path": "docs/prompts/SESSION83_PROMPT_T5171-T5340.md",
+   "line": 176,
+   "blob": "249c2035913e18307dadbbf239c6a0a8d67e5b4d",
+   "text_sha256": "9cb9258614a1811f86e8652fc708a46e4bba2a1a4e89e1298d37cecf6b9d380e",
+   "head": "15. Do not change the S3 line. AD-38 remains frozen."
+  },
+  {
+   "rule": 16,
+   "path": "docs/prompts/SESSION83_PROMPT_T5171-T5340.md",
+   "line": 177,
+   "blob": "249c2035913e18307dadbbf239c6a0a8d67e5b4d",
+   "text_sha256": "86f972a704892ed78fd54e55ed05448fe9fbfff5fd5d946b832ec1bb1e1afb95",
+   "head": "16. Do not adopt any premise in Session 83. AD-45 remains NOT YET."
+  },
+  {
+   "rule": 17,
+   "path": "docs/prompts/SESSION84_PROMPT_T5341-T5510.md",
+   "line": 131,
+   "blob": "3c1c0bedf6498f91644162ae86b25716b1f067ce",
+   "text_sha256": "2375ff3a5d57da8c996f55e58f8872c9ea07dc5a0760f443e94bb9b65947e25a",
+   "head": "17. **New. Compactification-mechanism firewall.** The formal HC rule `k → k−1` is a premise in S84, not a derived physical mechanism. Do not infer `n=1` from lo"
+  },
+  {
+   "rule": 18,
+   "path": "docs/prompts/SESSION84_PROMPT_T5341-T5510.md",
+   "line": 132,
+   "blob": "3c1c0bedf6498f91644162ae86b25716b1f067ce",
+   "text_sha256": "d825455603f384a8f722a5458de25bf3ee99dd5075e40f0a73a940739eeb791d",
+   "head": "18. **New. Scope firewall.** Every computed universe, candidate list, finite complex-size bound, grading, bundle class, linearisation, compact real form and coc"
+  },
+  {
+   "rule": 19,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 146,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "6ea80264485c8377c1a04eb92a4a2f5dc536c4a2e4419fcc4135d3740c944044",
+   "head": "19. **Fold-dictionary firewall** (AD-41 restated). A map from a physical collapse subspace E_coll ⊂ T_xV_k to an algebraic plane Π (the S83 fold-pair theorem) i"
+  },
+  {
+   "rule": 20,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 147,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "aaae41048dfe645e31e9f2203fd17675f0a54e29ea9ec36b51d70688da51929f",
+   "head": "20. **Single-chart vacuity.** Transport, holonomy or cocycle results computed inside one chart, where transporters are exponentials of differences in an abelian"
+  },
+  {
+   "rule": 21,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 148,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "3e8287c84a80140b8e27c3cad4fd823a3245c925ca5bc60e65817b0aac982512",
+   "head": "21. **Reconstruction rule.** Tannakian, quiver, K-theory and spectral-sequence outputs reconstruct only the structure fed in. A multiplicity object of dimension"
+  },
+  {
+   "rule": 22,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 152,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "2866fbfd82b389e34f0c8720e7f58319940490f7c4513e286a488c4140200dce",
+   "head": "22. **Connection rule.** A connection is not a gauge field until all of the following are established on a multi-chart universe:"
+  },
+  {
+   "rule": 23,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 156,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "6d11b360013e45c73cae9f755548fb3fb36f23f535e9fd6a2712c3e66e401c90",
+   "head": "23. **Formalisation rule.** A proof-assistant encoding of an assumed statement does not prove the assumption. Each formal certificate states its exact statement"
+  },
+  {
+   "rule": 24,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 157,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "0d0766400f2bbd023558105de49c488f6302886fee956755d6645ff6038a06a5",
+   "head": "24. **Predating-object boundary (AD-52).** The source-native Stream T inventory consists only of objects explicitly present in the predating texts: `χ_k`, `U_a`"
+  },
+  {
+   "rule": 25,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 158,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "c6a11bf9b76a0c17d10e44694cc958cbdce2331ea3ffb5a2787cd01511becba9",
+   "head": "25. **Dimension-notation rule (AD-53).** Use `k_st` for spacetime dimension and `d = k_st − 1` for spatial dimension in the primary convention. Report the alter"
+  },
+  {
+   "rule": 26,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 159,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "4a8d10d0482590249dbeeb6353ab54a8bcdab102b1c02552f627a9359208e943",
+   "head": "26. **Geometric-quotient rule.** A fibrewise vector-space quotient `T_xV/E_coll(x)` is not automatically a quotient manifold. A global/local regular successor `"
+  },
+  {
+   "rule": 27,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 160,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "4b0e3b46e017ff588cbbf2caf3ca97adf5222c72b197aafd57e30df45c825548",
+   "head": "27. **Multiplicity-accounting rule.** Keep separate: `n_enc` (codimension of the holographic encoding boundary), `n_geom = rank(E_coll)` (dimensions collapsed i"
+  },
+  {
+   "rule": 28,
+   "path": "docs/prompts/SESSION85_PROMPT_T5511-T5680.md",
+   "line": 161,
+   "blob": "f704f3ea5886cdba0c02b9dbf0ac91e691051352",
+   "text_sha256": "440a40017b48c5e15af90643cd8f9b70beb8f854cb91b9e87e31a308a6bfbcc5",
+   "head": "28. **Frozen-external-input rule (AD-56).** A declared fibre functor, quiver dimension vector/stability parameter, K-theory bundle/twist/space, compact or Hermi"
+  },
+  {
+   "rule": 29,
+   "path": "docs/prompts/SESSION86_PROMPT_T5681-T5850.md",
+   "line": 200,
+   "blob": "886620432ff8fef962f5ae644e2f4c43e49e906b",
+   "text_sha256": "1a8164aa1f824dbc084950bb77d108f647b8e209477560c519bb60850f2f5a66",
+   "head": "**29 — Cited-theorem provenance.** Any result using a cited theorem as a mathematical step (Borel–Weil–Bott, Atiyah–Bott, Springer–Vinberg, Lichnerowicz, etc.) "
+  },
+  {
+   "rule": 30,
+   "path": "docs/prompts/SESSION86_PROMPT_T5681-T5850.md",
+   "line": 202,
+   "blob": "886620432ff8fef962f5ae644e2f4c43e49e906b",
+   "text_sha256": "87b33b316d9adf2aa7a2c0a76109ec95c13f8fa949ebcf964e42263ced31a9eb",
+   "head": "**30 — Native-object inventory firewall.** AD-52 is binding. Native Stream T objects include `chi_k`, `U_a`, `omega_a`, `M_ab`, `I_k`, the stated `G_k` matching"
+  },
+  {
+   "rule": 31,
+   "path": "docs/prompts/SESSION86_PROMPT_T5681-T5850.md",
+   "line": 204,
+   "blob": "886620432ff8fef962f5ae644e2f4c43e49e906b",
+   "text_sha256": "06e9b7f23ca2a7214368ea23534ef93725295da914c00bea753cf49d972b2ea0",
+   "head": "**31 — OG⁺ native-bundle boundary.** AD-62 promotes only: the native base OG⁺(5,10), its tautological rank-five bundle, explicitly typed exterior powers, the sp"
+  },
+  {
+   "rule": 32,
+   "path": "docs/prompts/SESSION86_PROMPT_T5681-T5850.md",
+   "line": 206,
+   "blob": "886620432ff8fef962f5ae644e2f4c43e49e906b",
+   "text_sha256": "207fe6928388d8e301e491a4e92694df7850621b14b7cab1cd0c16872aff983b",
+   "head": "**32 — Building projection versus fibre transport.** A canonical combinatorial projection between chambers/residues is not automatically an invertible linear ma"
+  },
+  {
+   "rule": 33,
+   "path": "docs/prompts/SESSION86_PROMPT_T5681-T5850.md",
+   "line": 208,
+   "blob": "886620432ff8fef962f5ae644e2f4c43e49e906b",
+   "text_sha256": "4e5cc7c0308c978172d415180f0f3b503de50599a7dfb5d5c7b155ff6dbd4d6a",
+   "head": "**33 — PMT candidate-universe freeze.** Freeze the exact, finite candidate atom pool and chain semantics in PR-PMT86 before Block B–F results. No ellipsis, post"
+  },
+  {
+   "rule": 34,
+   "path": "docs/prompts/SESSION86_PROMPT_T5681-T5850.md",
+   "line": 210,
+   "blob": "886620432ff8fef962f5ae644e2f4c43e49e906b",
+   "text_sha256": "9a077ace64f70a58db3c4841209a7c380471969b4bf76c8540cbd551f17667af",
+   "head": "**34 — No premise by output leakage.** Do not put A3, NPU, a three-family result, a desired gauge group, a desired hypercharge, six sector types or known SM out"
+  },
+  {
+   "rule": 35,
+   "path": "docs/prompts/SESSION88_PROMPT_T6021-T6190.md",
+   "line": 217,
+   "blob": "233de6f6d04075593e370448afd06725eb6cb78d",
+   "text_sha256": "c4b1e4fe5e71f3775e310645a9cc1ca5a8424864fe42506d967fc588ca3ab498",
+   "head": "35. **Orbit invariance.** If a result is constant on the A1-edge orbit, label it `LOCAL_INVARIANT_OF_A1_ORBIT`; do not falsely call it P*-dependent. A P* may se"
+  },
+  {
+   "rule": 36,
+   "path": "docs/prompts/SESSION88_PROMPT_T6021-T6190.md",
+   "line": 218,
+   "blob": "233de6f6d04075593e370448afd06725eb6cb78d",
+   "text_sha256": "ef0493de306074950afc3c9951025fe26a68354a59a10aaedcfcf77b3428b8d4",
+   "head": "36. **Representative independence.** Prove the general equivariance/orbit-invariance theorem. Conjugating elements for at least 20 sampled edges are regression "
+  },
+  {
+   "rule": 37,
+   "path": "docs/prompts/SESSION88_PROMPT_T6021-T6190.md",
+   "line": 219,
+   "blob": "233de6f6d04075593e370448afd06725eb6cb78d",
+   "text_sha256": "97cac1b9b9ff5943b72d8f32b1cbb3ca0f825e8ff0c395cba95c2599e5d545d3",
+   "head": "37. **Comparator exactness.** Compare exact Lie types, real forms, representations with multiplicities, charge lattices/normalisations, chirality, scalar fields"
+  },
+  {
+   "rule": 38,
+   "path": "docs/prompts/SESSION88_PROMPT_T6021-T6190.md",
+   "line": 220,
+   "blob": "233de6f6d04075593e370448afd06725eb6cb78d",
+   "text_sha256": "ed170ce9e1b1ed796c27e30f244b249bc0726a61bc3d9c8a16a5a44c42146a9a",
+   "head": "38. **Index is not multiplicity.** Euler characteristic, virtual index, a 3-dimensional sector, and a 3-dimensional family multiplicity space are different stat"
+  },
+  {
+   "rule": 39,
+   "path": "docs/prompts/SESSION88_PROMPT_T6021-T6190.md",
+   "line": 221,
+   "blob": "233de6f6d04075593e370448afd06725eb6cb78d",
+   "text_sha256": "63bdb729fdf71460e8c50d7ec99ddf415ff8c56cf0a6662e9d1b1fe8c6785428",
+   "head": "39. **Filtration is not splitting or connection.** `gr L` is a native intermediate under AD-67. It yields neither a splitting, gauge connection, curvature, nor "
+  },
+  {
+   "rule": 40,
+   "path": "docs/prompts/SESSION88_PROMPT_T6021-T6190.md",
+   "line": 222,
+   "blob": "233de6f6d04075593e370448afd06725eb6cb78d",
+   "text_sha256": "dd3f9c2ce13ebd6e8dcc0e19433134c34398276a97ad4391db514f2fef4e9718",
+   "head": "40. **Packaging integrity.** The source archive is created from the final commit using `git archive`. The verifier compares paths, modes where represented, and "
+  },
+  {
+   "rule": 41,
+   "path": "docs/prompts/SESSION89_PROMPT_T6191-T6360.md",
+   "line": 189,
+   "blob": "968ae56e792c3ec21aa4cbe11ff86f8e2f49de62",
+   "text_sha256": "9eaba97d4d96cd0dfec89ef44c5e063ce702cea15d3f899708411bba6219c2f6",
+   "head": "**Rule 41 — computed status only.** Flow and ablation statuses come from executing the construction on the actual ablated premise semantic objects. Atom-name ch"
+  },
+  {
+   "rule": 42,
+   "path": "docs/prompts/SESSION89_PROMPT_T6191-T6360.md",
+   "line": 191,
+   "blob": "968ae56e792c3ec21aa4cbe11ff86f8e2f49de62",
+   "text_sha256": "d3f1f96428a79ad80565d1daf6f53ad47d68d2fdd1cecf69ba01bbc006fa370b",
+   "head": "**Rule 42 — orientation honesty.** Every orientation-dependent output records the actual orientation datum and provenance. Standard and flipped assignments are "
+  },
+  {
+   "rule": 43,
+   "path": "docs/prompts/SESSION89_PROMPT_T6191-T6360.md",
+   "line": 193,
+   "blob": "968ae56e792c3ec21aa4cbe11ff86f8e2f49de62",
+   "text_sha256": "d38aa2b67082529cf5996d7b60bc4c84692b722d0c51361ccecd0fb45af6d7a5",
+   "head": "**Rule 43 — sequential is not simultaneous.** A plane generated by two sequential one-direction folds does not imply a simultaneous rank-two event. Event counts"
+  },
+  {
+   "rule": 44,
+   "path": "docs/prompts/SESSION89_PROMPT_T6191-T6360.md",
+   "line": 195,
+   "blob": "968ae56e792c3ec21aa4cbe11ff86f8e2f49de62",
+   "text_sha256": "9fdd03e827b05bb1ebd11ec8fae5f21e231a28aa51d27410c71173d77d9d026c",
+   "head": "**Rule 44 — frame covariance versus sign/order.** A simple eigenspace of `M_ab` may define a frame-covariant line. A line is not an oriented vector. The reflect"
+  },
+  {
+   "rule": 45,
+   "path": "docs/prompts/SESSION89_PROMPT_T6191-T6360.md",
+   "line": 197,
+   "blob": "968ae56e792c3ec21aa4cbe11ff86f8e2f49de62",
+   "text_sha256": "022d8864395ecedf78be1cfb828d6961f4e8b64436603234911f04bfbee09248",
+   "head": "**Rule 45 — no retro-fitting.** All selector, update, dictionary, orientation and history candidates are frozen in `PR-CAS89` before any A1-edge, A3, orientatio"
+  },
+  {
+   "rule": 46,
+   "path": "docs/prompts/SESSION89_PROMPT_T6191-T6360.md",
+   "line": 199,
+   "blob": "968ae56e792c3ec21aa4cbe11ff86f8e2f49de62",
+   "text_sha256": "89a52d446f8b7df08295f637e367de3a0570ee95b209a7a9ab2ceaaba2ea8cd7",
+   "head": "**Rule 46 — declared-value provenance.** Every count, dimension, multiplicity and coefficient enters through a frozen typed semantic object or a proved construc"
+  },
+  {
+   "rule": 47,
+   "path": "docs/prompts/SESSION89_PROMPT_T6191-T6360.md",
+   "line": 201,
+   "blob": "968ae56e792c3ec21aa4cbe11ff86f8e2f49de62",
+   "text_sha256": "225a99860502cfe5397bb1578afbfe3af05f4907fed85399d50fa3c7d4895547",
+   "head": "**Rule 47 — spin-lift discipline.** A vector-space orthogonal transformation may have two Spin lifts differing by the central element. If transport acts on `S+`"
+  },
+  {
+   "rule": 48,
+   "path": "docs/prompts/SESSION89_PROMPT_T6191-T6360.md",
+   "line": 203,
+   "blob": "968ae56e792c3ec21aa4cbe11ff86f8e2f49de62",
+   "text_sha256": "4850c36668c2fe509b923a969f8b79defcb0634aa720358c3cab16946da6722f",
+   "head": "**Rule 48 — global orientation discipline.** Local edge orientations define a two-sheeted orientation cover. A global oriented SM assignment requires a section "
+  },
+  {
+   "rule": 49,
+   "path": "docs/prompts/SESSION90_PROMPT_T6361-T6530.md",
+   "line": 137,
+   "blob": "c7939d9dc70948a24b0c1ae1e84a0d5021ce5407",
+   "text_sha256": "7204cfc8bcf44e28b88c63c8af6852e4ad1020d70a7dee6b459e7eb72c31bfa1",
+   "head": "49. **Update honesty.** An update law is native only if it follows from axioms that are each quoted from the predating texts (with blob) or derived. Choosing an"
+  },
+  {
+   "rule": 50,
+   "path": "docs/prompts/SESSION90_PROMPT_T6361-T6530.md",
+   "line": 138,
+   "blob": "c7939d9dc70948a24b0c1ae1e84a0d5021ce5407",
+   "text_sha256": "29fca3b73004369427d48cfd20da1c9fb959313c734b5e0186b56a00d240fce0",
+   "head": "50. **Three selection claims stay separate:** generic pairs give A1; the actual selector avoids the exceptional locus; the actual selector is canonical and fram"
+  },
+  {
+   "rule": 51,
+   "path": "docs/prompts/SESSION90_PROMPT_T6361-T6530.md",
+   "line": 139,
+   "blob": "c7939d9dc70948a24b0c1ae1e84a0d5021ce5407",
+   "text_sha256": "1e5c9377d2b3a59fcf69c26f502b03e6684d391847ce1640545442636eb577ac",
+   "head": "51. **No singular transport counted.** A transport is evaluated only on its domain of definition. Its singular locus is classified and reported, including wheth"
+  },
+  {
+   "rule": 52,
+   "path": "docs/prompts/SESSION90_PROMPT_T6361-T6530.md",
+   "line": 140,
+   "blob": "c7939d9dc70948a24b0c1ae1e84a0d5021ce5407",
+   "text_sha256": "cc54186556c967df1e0ab5f73b1b231eb44ccdf73ef97d995ef65d144c4ff67b",
+   "head": "52. **Basis-free spectral objects.** Eigen-objects are reported as projectors or eigenspaces, with tie loci. Results that depend on an eigenvector sign, an eige"
+  },
+  {
+   "rule": 53,
+   "path": "docs/prompts/SESSION90_PROMPT_T6361-T6530.md",
+   "line": 141,
+   "blob": "c7939d9dc70948a24b0c1ae1e84a0d5021ce5407",
+   "text_sha256": "723326dcbbe9691061be87e303da7c6322c56ade9909933f14fd8272a938b512",
+   "head": "53. **Orientation flip classified, not named.** The orientation flip is never called C, P, CP or relabelling until its action on the actual representation cells"
+  },
+  {
+   "rule": 54,
+   "path": "docs/prompts/SESSION90_PROMPT_T6361-T6530.md",
+   "line": 142,
+   "blob": "c7939d9dc70948a24b0c1ae1e84a0d5021ce5407",
+   "text_sha256": "cb18f1bbfe63b966d235e02c6765a88d3b26a02b7dd01e592d7793e4d588733a",
+   "head": "54. **Index ≠ count.** An equivariant index enters a family statement only together with a vanishing or concentration theorem equating it with the multiplicity "
+  },
+  {
+   "rule": 55,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 289,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "9ad39a199a51ba43e7efeaf53d528a348800d9c4b6f6d645c37f99df2ad1597a",
+   "head": "**Rule 55 — ★ terminal discipline.** Every ★ task ends with a terminal verdict."
+  },
+  {
+   "rule": 56,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 291,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "a06dc9f649480be32e8528f94137d3b69686829eb1f21262eab4bc9cc3740da8",
+   "head": "**Rule 56 — Preregistration precedence.** The S91-PREREG commit changes no file under `groupimp/src/main/`, is an ancestor of S91-FLOW, and contains every PR fi"
+  },
+  {
+   "rule": 57,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 293,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "5e1f269614f294d474825afa0c330c4a2658473c5a00b9da69742c90c896231f",
+   "head": "**Rule 57 — No invariant-data search for Q.** Th 4 excludes a selector from data invariant under the full U(5) stabiliser. Every selector proposal must identify"
+  },
+  {
+   "rule": 58,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 295,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "bfa174eb285a068011e22988e4c7add305ccb24e50f7bee79605bcc89446b127",
+   "head": "**Rule 58 — Typed composability.** Every transport has exact source and target fibres. Every path used in a composition is well-typed. Triangle holonomy must be"
+  },
+  {
+   "rule": 59,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 297,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "fc921ba7437f1e71a6207238490a42e9fab0616eed779b0e65e4b39e30d5d870",
+   "head": "**Rule 59 — Identification is not a connection.** A representation intertwiner identifies fibres. Gauge links are group-valued fields relative to that identific"
+  },
+  {
+   "rule": 60,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 299,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "60766967fea81c336338025fb920ccb0b33e6c319f4a004b4ee5dbd0ef15d46c",
+   "head": "**Rule 60 — Non-vacuous overlaps.** Every consistency claim reports its overlap definition and actual overlap count. An empty overlap set proves no compatibilit"
+  },
+  {
+   "rule": 61,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 301,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "7ec55c3e0bfa02bc44f5849389e1f3d8f0c623800e4b74e4873be9cf0fbf0925",
+   "head": "**Rule 61 — Release completeness.** The delivered ref and upload package contain tools, evidence, preregistration files, and all prior fixes. A full zip must eq"
+  },
+  {
+   "rule": 62,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 303,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "6c3c1dda70f7d5d2973690b04f5ee755b942cfe21ec993e44c703efe81866194",
+   "head": "**Rule 62 — State-component read sets.** Every state operation declares which component of `CascadeState` it reads. A reference measure never substitutes for tr"
+  },
+  {
+   "rule": 63,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 305,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "e91efe30793b271710d7300ead65123363deba79ebe6fe5684f4052c7626b0ea",
+   "head": "**Rule 63 — Realisation equivariance.** Building, Fock-coordinate, and Witt-frame results must transform covariantly under Spin(10) or U(5) changes of realisati"
+  },
+  {
+   "rule": 64,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 307,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "2432870c6797e7b473a50dd82381ebc402b57edf4bd0f112dc1c738d4c0161bd",
+   "head": "**Rule 64 — Diagram from T-verdicts.** Every diagram arrow is a declared function of named Session 91 task verdicts. Earlier-session operation statuses cannot b"
+  },
+  {
+   "rule": 65,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 309,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "7dc9c476a04bbf89a83ca98ee96f81b711591ca44cd643a644e5de4e308835c6",
+   "head": "**Rule 65 — Family-source firewall.** Family number cannot be inferred from stabiliser cardinalities, history counts, label counts, orbit counts, or \\(\\dim N\\)."
+  },
+  {
+   "rule": 66,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 311,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "72c961b68985b81bf0daecdb0672c47458a092edec09952a5a40e2ca3faab969",
+   "head": "**Rule 66 — Q-type gate.** The field, real/complex dimension, inner product, projector type, and complement type of \\(Q\\) must be resolved from the native defin"
+  },
+  {
+   "rule": 67,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 313,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "5b3c70c5cb899f096009608721d69670c42105e92482865053b6671a53236f0d",
+   "head": "**Rule 67 — Full stabiliser.** A permutation group such as \\(S_5\\) is not assumed to be the full stabiliser of a set of complex lines. Compute the continuous ph"
+  },
+  {
+   "rule": 68,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 315,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "aa5d8f05be7d488eedc34dd370028f7ec7ea8216dd1c652214f5c4dd2c863739",
+   "head": "**Rule 68 — Holonomy layers.** Separate full holonomy, its central phase kernel, its action on the five lines, and any finite signed-permutation representation."
+  },
+  {
+   "rule": 69,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 317,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "1987030c6eb72904322d4519cb6b26a143e21f476c421808fae707691b75140a",
+   "head": "**Rule 69 — Admissible modification classes.** Separate vertex gauge transformations, changes of torsor representative, and additional independent gauge link fi"
+  },
+  {
+   "rule": 70,
+   "path": "docs/prompts/SESSION91_PROMPT_T6531-T6700.md",
+   "line": 319,
+   "blob": "b02d65e7f992aad1fed7e78390143f5add3b5ba7",
+   "text_sha256": "f8d779dfeee9c0f4febf9492cbdd24c5a65026dbd4f4945fa12a7375f0a4e737",
+   "head": "**Rule 70 — Family fibration and vertical operator.** A compact parameter space is not by itself a Fredholm family. Define the carrier map, compact fibres, vert"
+  },
+  {
+   "rule": 71,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 305,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "7254ad31538f67f31fe1e54cfcd73a65fdb4eeff11a557307e69bcd9afdce23b",
+   "head": "**Rule 71 — Rank is an event property.** Read r from a typed event record. Never infer it from minimizer count, eigenvalue multiplicity, plane dimension outside"
+  },
+  {
+   "rule": 72,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 307,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "aed56b819012bfe7e0301bb2587d504433c66c0909b6511a93d924760cf1a3a4",
+   "head": "**Rule 72 — Physical versus algebraic planes.** `PhysicalCollapseSubspace` and `AlgebraicFoldPlane` are distinct typed objects. Any map between them must prove "
+  },
+  {
+   "rule": 73,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 309,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "ec44345a92798cd80136758984a67fbac57c4528a11ca45f56d753ec3a5657f3",
+   "head": "**Rule 73 — Outcome irreducibility, not history tautology.** Direct-event irreducibility is decided with \\(\\sim_{\\rm outcome}\\), after testing every admissible "
+  },
+  {
+   "rule": 74,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 311,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "fe0cec9e1c2fd9e8f3f92a83c9e4e1261465148c56c50ef58b80aafa98fc642c",
+   "head": "**Rule 74 — Multiplicity is not rank.** A critical eigenspace of dimension m does not imply r=m. Need nonlinear mode selection and a proved mode-to-geometric-di"
+  },
+  {
+   "rule": 75,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 313,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "a548b8184a6f8e760210b1d3ba16c406c2b4129b9a1d200ab795830c4d82e658",
+   "head": "**Rule 75 — No inserted capacity.** A higher-rank capacity must be derived from the information principle, with dimensions, entropy interpretation and exact ran"
+  },
+  {
+   "rule": 76,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 315,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "661839a239b8073717faa24fd286c50b736076ea7e7c161e36ad509c75150205",
+   "head": "**Rule 76 — Cross-rank comparability.** Comparing different r requires a dimensionless, natively derived and semantically comparable quantity. A selector that c"
+  },
+  {
+   "rule": 77,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 317,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "a88577084070e5e00edbd386ce107e280528e98f3651b480b9b8d825a520c7c6",
+   "head": "**Rule 77 — Dynamics provenance.** Any evolution equation not quoted/derived from CCDR is `CANDIDATE_DYNAMICS`. If no native stability functional/operator exist"
+  },
+  {
+   "rule": 78,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 319,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "e7f6bd514e89966f436f23a9fc0daeca188da8f78eeb18859d252c3458e1fb3d",
+   "head": "**Rule 78 — Dimension convention.** State D, n and boundary measure dimension in every formula; report alternative source index reading and literal-source misma"
+  },
+  {
+   "rule": 79,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 321,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "86e263517420bb8509b5412f5fdf5c318ee77c45236b835ec8f48af77170947e",
+   "head": "**Rule 79 — Generic versus stratum.** State whether a rank claim is generic, symmetry-stratum, tie-locus, lattice-only or finite-only. Separate generic LCG/W90 "
+  },
+  {
+   "rule": 80,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 323,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "414a39978a2341abcce2f7ec0f30d914cc332f21c386c584b75a27c0d1451887",
+   "head": "**Rule 80 — Endpoint is not event law.** The terminal-spacetime condition r≤D−4 is only an admissibility cap."
+  },
+  {
+   "rule": 81,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 325,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "07a2c2622eae23b1717ae4fb1a62b6171f7b873c9a6806362ffe6a5f43ba4ef8",
+   "head": "**Rule 81 — Delta release.** Public upload delta is computed against the actual current public head, with delete list and mode restoration. Archive must equal F"
+  },
+  {
+   "rule": 82,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 327,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "3936aa7ab345a4117a3b54e873368d5640f93b71a4020393e5acc2a9418e1b99",
+   "head": "**Rule 82 — External comparators.** Zel'dovich/Doroshkevich, T-web, von Neumann–Wigner, equivariant branching, Busse mode competition, BWB/Kodaira and KK reduct"
+  },
+  {
+   "rule": 83,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 329,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "9941826ec7222d24b79d9d066d93703b424fb6868915032274a30a1ed43b82ae",
+   "head": "**Rule 83 — Local event support.** A tangent-plane event at x is local. Global projection of K is allowed only for explicitly declared Euclidean finite models. "
+  },
+  {
+   "rule": 84,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 331,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "8ebe3ba0d44e74f9b0845f1c0fb903482d9c4a214d871da7500ca9acd7efbc50",
+   "head": "**Rule 84 — Cascade length is not event rank.** \\(m_{\\rm cascade}\\) counts sequential re-trigger stages. It must never be labelled or substituted for \\(r_{\\rm d"
+  },
+  {
+   "rule": 85,
+   "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "line": 333,
+   "blob": "HEAD:docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+   "text_sha256": "5daf30b5838fcde6c36eca45ba1cec4b1feb7327a55384574772a6944ae3beb0",
+   "head": "**Rule 85 — Occupancy tensor gate.** Before Ky Fan monotonicity, PSD claims, eigenvalue-cluster statistics or rank rules, prove the exact type, symmetry/self-ad"
+  }
+ ]
+}

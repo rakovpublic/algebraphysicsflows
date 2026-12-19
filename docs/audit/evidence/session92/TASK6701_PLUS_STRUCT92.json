@@ -1,0 +1,470 @@
+{
+ "session": 92,
+ "strict": {
+  "layers": {
+   "EVENT_RANK": 2,
+   "UPDATE": 1,
+   "SELECTION_CASCADE": 2,
+   "ORIENTATION": 2,
+   "TRANSPORT_FIELD": 2,
+   "FAMILY": 2
+  },
+  "terminal": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "code": 2
+ },
+ "split_all": {
+  "layers": {
+   "EVENT_RANK": 2,
+   "UPDATE": 1,
+   "SELECTION_CASCADE": 2,
+   "ORIENTATION": 2,
+   "TRANSPORT_FIELD": 2,
+   "FAMILY": 2
+  },
+  "terminal": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "code": 2,
+  "governs": false,
+  "AD-85": "PENDING_AUTHOR (separate SPLIT_ALL record)"
+ },
+ "event_rank": "RANK_UNDERDETERMINED[no native one-trigger rank law: no stability operator (A), rank supplied (B), no direct law (C)]",
+ "arrows": {
+  "TransitionState->event class/rank": 2,
+  "event class/rank->selector": 2,
+  "selector->update": 1,
+  "update->retrigger/cascade": 1,
+  "cascade->D_FOLD/Q": 2,
+  "D_FOLD->orientation": 2,
+  "orientation->LOCAL SM": 2,
+  "LOCAL->gauge field": 2,
+  "LOCAL->family": 2
+ },
+ "P_star": [
+  {
+   "task": "T6718",
+   "provenance": "EXPLICIT_USER_DECISION",
+   "label": "CONDITIONAL[rank-r measure update = F_# for global linear F (exact on 2000 atoms); local F_{U,E,c} discontinuous across dU (jump^2 = 32): weak* continuity and DIRAC (AD-104 / AD-113) remain premises]"
+  },
+  {
+   "task": "T6720",
+   "provenance": "DECLARED",
+   "label": "PROVEN[3 disjoint event classes DIRECT / SEQUENTIAL / UNRESOLVED_SEQUENTIAL; unresolved keeps all records]"
+  },
+  {
+   "task": "T6730",
+   "provenance": "DECLARED",
+   "label": "PROVEN[two trigger types (direct chi_D for rank r; post-fold chi^(j)); not identified]"
+  },
+  {
+   "task": "T6732",
+   "provenance": "DECLARED",
+   "label": "PROVEN[cascade semantics: two-stage cascade has m_cascade 2, r_direct none, N_events 2, n_retrig 1 (Rule 77)]"
+  },
+  {
+   "task": "T6742",
+   "provenance": "DECLARED",
+   "label": "ANISOTROPY_REGENERATED[matter M_ab and tidal terms are rank-2 tensors; Weyl, extrinsic and residue enter as scalars; coefficients not in source]"
+  },
+  {
+   "task": "T6748",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CANDIDATE_DYNAMICS[AD-123: selected mode counts {1, n} only; beta, gamma not native]"
+  },
+  {
+   "task": "T6749",
+   "provenance": "DECLARED",
+   "label": "UNRESOLVED_SEQUENTIAL[closely spaced crossings with equal symbolic tau_local keep all records]"
+  },
+  {
+   "task": "T6755",
+   "provenance": "DECLARED",
+   "label": "PROVEN[six quantities per candidate branch kept separate]"
+  },
+  {
+   "task": "T6761",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "TENSOR_GATE[source defines diagonal U_a only; U_ab CANDIDATE extension (AD-129); symmetric and finite; PSD on frozen w = 1 models 4204/4204; PSD for signed w not established]"
+  },
+  {
+   "task": "T6771",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "NO_CROSS_RANK_CURRENCY[only chi_(D-r) is comparable across r, conditional on AD-122 KK]"
+  },
+  {
+   "task": "T6775",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CLUSTER_CANDIDATE[U = cI gives r = d: endpoint-inadmissible]"
+  },
+  {
+   "task": "T6776",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CLUSTER_RULE_CANDIDATE[r = mult(lambda_min): generic LCG simple 3994/3994 (r = 1); ELL92 with designed axis ties simple 15/27); boxes d4 r = 1/2/3/4: 126/56/21/7]"
+  },
+  {
+   "task": "T6786",
+   "provenance": "EXPLICIT_USER_DECISION",
+   "label": "CAPACITY_DERIVED_CONDITIONAL[ratio dimensionless at D - r under AD-121 reindex; literal source reading A_(k-1)/G_k carries L^1 (flagged)]"
+  },
+  {
+   "task": "T6787",
+   "provenance": "EXPLICIT_USER_DECISION",
+   "label": "PROVEN[pre/post: boundary index D - r - 2 = [G] exponent; ratio dimensionless (AD-121, AD-122)]"
+  },
+  {
+   "task": "T6789",
+   "provenance": "EXPLICIT_USER_DECISION",
+   "label": "CAPACITY_LABEL[CAPACITY_DERIVED at D - r with AD-121; post capacity needs AD-122 KK (EXTERNAL_STANDARD); no inserted area]"
+  },
+  {
+   "task": "T6790",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "ENTROPY_PREMISE[no source quote for S-conservation; AD-124 premise; f_j symbolic]"
+  },
+  {
+   "task": "T6795",
+   "provenance": "DECLARED",
+   "label": "CONVENTION_DEPENDENT[c = 1: no subthreshold stage; c = 2: 966/1092 first stages subthreshold]"
+  },
+  {
+   "task": "T6800",
+   "provenance": "DECLARED",
+   "label": "PROVEN[post-fold retrigger = SEQUENTIAL with its own trigger record]"
+  },
+  {
+   "task": "T6836",
+   "provenance": "EXPLICIT_USER_DECISION",
+   "label": "UPDATE_CONDITIONAL[AD-113 rank-r; AFFINE_MAP + WEAK_STAR_CONTINUOUS + DIRAC_COMPATIBLE visible]"
+  },
+  {
+   "task": "T6840",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "MATCHING_SUPPLIED[equivariant axis matching possible at 0/81 vertices; no invented matching]"
+  },
+  {
+   "task": "T6843",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "NOT_DERIVED[U(3) x U(2) links extra structure; S91 scope kept]"
+  },
+  {
+   "task": "T6846",
+   "provenance": "DECLARED",
+   "label": "RETIRED[81/73 not used by any active status]"
+  },
+  {
+   "task": "T6853",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CASCADE_CONDITIONAL[rank-one premise (AD-120) | cluster candidate r = 3 at (1,1,1,2) inadmissible | Path C sequential: no stop on boxes (c = 1); m_cascade not merged]"
+  },
+  {
+   "task": "T6860",
+   "provenance": "EXPLICIT_USER_DECISION",
+   "label": "SST92_SPLIT_ALL[EVENT_RANK=2, UPDATE=1, SELECTION_CASCADE=2, ORIENTATION=2, TRANSPORT_FIELD=2, FAMILY=2] => SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*] (AD-85 pending; separate)"
+  }
+ ],
+ "L1L4": {
+  "pool": [
+   "T6718",
+   "T6720",
+   "T6730",
+   "T6732",
+   "T6742",
+   "T6748",
+   "T6749",
+   "T6755",
+   "T6761",
+   "T6771",
+   "T6775",
+   "T6776",
+   "T6786",
+   "T6787",
+   "T6789",
+   "T6790",
+   "T6795",
+   "T6800",
+   "T6836",
+   "T6840",
+   "T6843",
+   "T6846",
+   "T6853",
+   "T6860"
+  ],
+  "rank_premises": [
+   [
+    "RANK_ONE (AD-120 open hypothesis)",
+    "T6853"
+   ],
+   [
+    "RANK_R_CLUSTER (cluster rule candidate)",
+    "T6776"
+   ],
+   [
+    "CASCADE_STOP (sequential stop rule)",
+    "T6798"
+   ]
+  ],
+  "layers": [
+   {
+    "layer": "EVENT_RANK",
+    "strict": 2,
+    "blocking": [
+     "T6857"
+    ],
+    "blocking_provenance": [
+     "THEOREM"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "UPDATE",
+    "strict": 1,
+    "blocking": [],
+    "blocking_provenance": [],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "SELECTION_CASCADE",
+    "strict": 2,
+    "blocking": [
+     "T6784"
+    ],
+    "blocking_provenance": [
+     "THEOREM"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "ORIENTATION",
+    "strict": 2,
+    "blocking": [
+     "T6845"
+    ],
+    "blocking_provenance": [
+     "FINITE_COMPUTATION"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "TRANSPORT_FIELD",
+    "strict": 2,
+    "blocking": [
+     "T6842"
+    ],
+    "blocking_provenance": [
+     "THEOREM"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   },
+   {
+    "layer": "FAMILY",
+    "strict": 2,
+    "blocking": [
+     "T6847"
+    ],
+    "blocking_provenance": [
+     "THEOREM"
+    ],
+    "liftable": false,
+    "minimal_set": null
+   }
+  ],
+  "minimal_sets": []
+ },
+ "ablation": [
+  {
+   "premise_task": "T6718",
+   "label": "CONDITIONAL[rank-r measure update = F_# for global linear F (exact on 2000 atoms); local F",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6720",
+   "label": "PROVEN[3 disjoint event classes DIRECT / SEQUENTIAL / UNRESOLVED_SEQUENTIAL; unresolved ke",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6730",
+   "label": "PROVEN[two trigger types (direct chi_D for rank r; post-fold chi^(j)); not identified]",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6732",
+   "label": "PROVEN[cascade semantics: two-stage cascade has m_cascade 2, r_direct none, N_events 2, n_",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6742",
+   "label": "ANISOTROPY_REGENERATED[matter M_ab and tidal terms are rank-2 tensors; Weyl, extrinsic and",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6748",
+   "label": "CANDIDATE_DYNAMICS[AD-123: selected mode counts {1, n} only; beta, gamma not native]",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6749",
+   "label": "UNRESOLVED_SEQUENTIAL[closely spaced crossings with equal symbolic tau_local keep all reco",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6755",
+   "label": "PROVEN[six quantities per candidate branch kept separate]",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6761",
+   "label": "TENSOR_GATE[source defines diagonal U_a only; U_ab CANDIDATE extension (AD-129); symmetric",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6771",
+   "label": "NO_CROSS_RANK_CURRENCY[only chi_(D-r) is comparable across r, conditional on AD-122 KK]",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6775",
+   "label": "CLUSTER_CANDIDATE[U = cI gives r = d: endpoint-inadmissible]",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6776",
+   "label": "CLUSTER_RULE_CANDIDATE[r = mult(lambda_min): generic LCG simple 3994/3994 (r = 1); ELL92 w",
+   "rank_premise": true,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6786",
+   "label": "CAPACITY_DERIVED_CONDITIONAL[ratio dimensionless at D - r under AD-121 reindex; literal so",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6787",
+   "label": "PROVEN[pre/post: boundary index D - r - 2 = [G] exponent; ratio dimensionless (AD-121, AD-",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6789",
+   "label": "CAPACITY_LABEL[CAPACITY_DERIVED at D - r with AD-121; post capacity needs AD-122 KK (EXTER",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6790",
+   "label": "ENTROPY_PREMISE[no source quote for S-conservation; AD-124 premise; f_j symbolic]",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6795",
+   "label": "CONVENTION_DEPENDENT[c = 1: no subthreshold stage; c = 2: 966/1092 first stages subthresho",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6800",
+   "label": "PROVEN[post-fold retrigger = SEQUENTIAL with its own trigger record]",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6836",
+   "label": "UPDATE_CONDITIONAL[AD-113 rank-r; AFFINE_MAP + WEAK_STAR_CONTINUOUS + DIRAC_COMPATIBLE vis",
+   "rank_premise": false,
+   "layers_changed": [
+    "UPDATE"
+   ],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6840",
+   "label": "MATCHING_SUPPLIED[equivariant axis matching possible at 0/81 vertices; no invented matchin",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6843",
+   "label": "NOT_DERIVED[U(3) x U(2) links extra structure; S91 scope kept]",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6846",
+   "label": "RETIRED[81/73 not used by any active status]",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6853",
+   "label": "CASCADE_CONDITIONAL[rank-one premise (AD-120) | cluster candidate r = 3 at (1,1,1,2) inadm",
+   "rank_premise": true,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6860",
+   "label": "SST92_SPLIT_ALL[EVENT_RANK=2, UPDATE=1, SELECTION_CASCADE=2, ORIENTATION=2, TRANSPORT_FIEL",
+   "rank_premise": false,
+   "layers_changed": [],
+   "gate": 2
+  },
+  {
+   "premise_task": "T6798",
+   "label": "NO_SUBTHRESHOLD_STOP_BEFORE_ENDPOINT[boxes c = 1: 210/210 (d4); c = 2 stops: d4 142/210; b",
+   "rank_premise": true,
+   "layers_changed": [],
+   "gate": 2
+  }
+ ],
+ "nonclaims": [
+  "AD-97 adoption NOT YET (nothing adopted)",
+  "no native one-trigger rank law (EVENT-RANK RANK_UNDERDETERMINED)",
+  "candidate dynamics (AD-123) coefficients are not native",
+  "U_ab tensor is a candidate extension (AD-129)",
+  "capacity ratio conditional on AD-121 reindex and AD-122 KK",
+  "S-conservation is the AD-124 premise",
+  "m_cascade is never a direct rank",
+  "no native Q selection or axis matching",
+  "no native connection, no gauge group G_SM",
+  "no native orientation double cover",
+  "no family multiplicity",
+  "STRICT governs; SPLIT_ALL separate (AD-85 pending)"
+ ],
+ "adoption": "NOT YET (AD-97)"
+}

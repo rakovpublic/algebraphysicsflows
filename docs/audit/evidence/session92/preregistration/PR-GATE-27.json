@@ -1,0 +1,82 @@
+{
+ "id": "PR-GATE-27",
+ "task": "T6713",
+ "frozen_before_results": true,
+ "layers": [
+  "EVENT_RANK",
+  "UPDATE",
+  "SELECTION_CASCADE",
+  "ORIENTATION",
+  "TRANSPORT_FIELD",
+  "FAMILY"
+ ],
+ "layer_codes": {
+  "0": "DERIVED",
+  "1": "CONDITIONAL",
+  "2": "UNDERDETERMINED / BLOCKED / NO_GO_SCOPED",
+  "3": "CONTRADICTED"
+ },
+ "rule47_cap": "a layer supported only by DECLARED / TRIVIAL_WITNESS / PREMISE_SUPPLIED / EXPLICIT_USER_DECISION is capped at CONDITIONAL",
+ "event_rank_terminals": [
+  "RANK_ONE_FORCED[scope; premises]",
+  "RANK_STATE_DEPENDENT[rule; premises]",
+  "RANK_BOUNDED[r_max(D); premises]",
+  "RANK_UNDERDETERMINED[missing object]"
+ ],
+ "terminal_rule": "RANK_UNDERDETERMINED unless one of Paths A-C yields a NATIVE one-trigger rank law (Path A BRANCH_SELECTED / RANK_ONE_FORCED native, Path B SELECTOR_RANK_NATIVE, Path C direct law); cascade length never substitutes (Rule 84)",
+ "labels": {
+  "A": "SM_STRUCT_DERIVED_OVER[I92]",
+  "B": "SM_STRUCT_CONDITIONAL[P*; Q*; L1..L4]",
+  "C": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "D": "SM_STRUCT_OBSTRUCTED"
+ },
+ "truth_table": [
+  "D if some layer = 3",
+  "A if all layers = 0",
+  "B if all layers <= 1",
+  "C otherwise"
+ ],
+ "policies": {
+  "STRICT": "governing (AD-94)",
+  "SPLIT_ALL": "separate (AD-85 pending)"
+ },
+ "diagram": {
+  "TransitionState->event class/rank": [
+   "T6720",
+   "T6857"
+  ],
+  "event class/rank->selector": [
+   "T6784"
+  ],
+  "selector->update": [
+   "T6836"
+  ],
+  "update->retrigger/cascade": [
+   "T6798",
+   "T6853"
+  ],
+  "cascade->D_FOLD/Q": [
+   "T6841"
+  ],
+  "D_FOLD->orientation": [
+   "T6845"
+  ],
+  "orientation->LOCAL SM": [
+   "T6845",
+   "T6842"
+  ],
+  "LOCAL->gauge field": [
+   "T6842"
+  ],
+  "LOCAL->family": [
+   "T6847"
+  ]
+ },
+ "synthetic_cases": [
+  "all layers 0 -> A",
+  "one layer 1 -> B",
+  "one layer 2 -> C",
+  "one layer 3 -> D",
+  "provenance-capped layer -> not A"
+ ]
+}

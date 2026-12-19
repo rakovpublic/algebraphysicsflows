@@ -1,0 +1,167 @@
+{
+ "id": "PR-DATA92",
+ "task": "T6709",
+ "frozen_before_results": true,
+ "dimension_labels": "every d below is the SPATIAL dimension n; spacetime D = d + 1 (AD-121); endpoint cap r <= D - 4 = d - 3 (Rule 80)",
+ "endpoint": {
+  "3": {
+   "D": 4,
+   "endpoint_admissible_max_rank": 0,
+   "endpoint_admissible_ranks": []
+  },
+  "4": {
+   "D": 5,
+   "endpoint_admissible_max_rank": 1,
+   "endpoint_admissible_ranks": [
+    1
+   ]
+  },
+  "5": {
+   "D": 6,
+   "endpoint_admissible_max_rank": 2,
+   "endpoint_admissible_ranks": [
+    1,
+    2
+   ]
+  },
+  "6": {
+   "D": 7,
+   "endpoint_admissible_max_rank": 3,
+   "endpoint_admissible_ranks": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "LCG": {
+  "seed": 90,
+  "N": 4000,
+  "shape": "4 x 3 integer vertices",
+  "generator": "x -> (1103515245 x + 12345) mod 2^31, coordinate (x >> 16) mod 31",
+  "sha256": "0429d315fc3a7bface3e894183f87f3d9bd139653a11389d2bc68011fee9377f",
+  "java": "Session90Update.lcgSample"
+ },
+ "W90": {
+  "coordinates": [
+   [
+    24,
+    14,
+    2
+   ],
+   [
+    20,
+    18,
+    20
+   ],
+   [
+    10,
+    30,
+    7
+   ],
+   [
+    12,
+    30,
+    9
+   ]
+  ],
+  "perturbation": "scale by 1000, +-1 on one coordinate (24 perturbations)"
+ },
+ "TS89": {
+  "grid": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   9,
+   100
+  ],
+  "d3": 84,
+  "d4": 210,
+  "sha256": "c1d341b897a45614e24d6c26afe8487283cef34b45137dcc6db681e353b112a4",
+  "java": "Session85Transition.multisets(d)"
+ },
+ "TS92": {
+  "extents": "1..7",
+  "d5": 462,
+  "d6": 924,
+  "sha256": "c0153441fc842f1eeab7281f39de0c0d17fc64a3c5afdff8675f528f2646c8b4",
+  "symbolic": "ordered extent equality strata (compositions of n) classified symbolically at T6818"
+ },
+ "SIMP3-89": {
+  "java": "Session89Cascade.simp3 (tetrahedra with vertex 0 and three points of {0,1,2}^3, det != 0)"
+ },
+ "SIMP4-92": {
+  "seed": 92,
+  "N": 600,
+  "shape": "5 x 4 integer vertices (4-simplices), degenerate (det = 0) excluded",
+  "sha256": "5c6268aeb9bf91ffd560dd7dc25db7a1f6f643c929fe4e865a9047e3161d3930"
+ },
+ "ELL92": {
+  "generator": "Sigma = Q diag(a_1^2..a_n^2) Q^T / (n + 2) (uniform measure on the solid ellipsoid), Q = Cayley transform (I - S)(I + S)^-1 of the integer skew matrix S with S_ij = ((i + 2 j + seed) mod 5) - 2 (i < j), rational orthogonal",
+  "semi_axes": [
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    2,
+    2,
+    3
+   ],
+   [
+    1,
+    1,
+    2
+   ],
+   [
+    1,
+    2,
+    3,
+    4
+   ],
+   [
+    1,
+    1,
+    2,
+    3
+   ],
+   [
+    2,
+    3,
+    3,
+    5
+   ],
+   [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    1,
+    1,
+    2,
+    2,
+    3
+   ],
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "random_sampling": "finite-only; never a theorem (Rule 79)"
+}

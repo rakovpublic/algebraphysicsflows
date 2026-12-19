@@ -1,0 +1,208 @@
+{
+ "strata": [
+  {
+   "stratum": "0",
+   "count": "2132"
+  },
+  {
+   "stratum": "1",
+   "count": "2122"
+  },
+  {
+   "stratum": "2",
+   "count": "8"
+  },
+  {
+   "stratum": "3",
+   "count": "2"
+  },
+  {
+   "stratum": "4",
+   "count": "42"
+  },
+  {
+   "stratum": "5",
+   "count": "1605"
+  },
+  {
+   "stratum": "6",
+   "count": "507"
+  },
+  {
+   "stratum": "7",
+   "count": "717"
+  },
+  {
+   "stratum": "8",
+   "count": "258"
+  },
+  {
+   "stratum": "9",
+   "count": "258"
+  },
+  {
+   "stratum": "10",
+   "count": "6"
+  }
+ ],
+ "transitions": [
+  [
+   "1",
+   "2",
+   "2",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "2",
+   "3",
+   "2",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "5",
+   "6",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "6",
+   "5",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "8",
+   "9",
+   "3",
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ ],
+ "dag": [
+  [
+   "0",
+   "1",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "1",
+   "2",
+   "2",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "2",
+   "3",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "2",
+   "4",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "3",
+   "4",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "2",
+   "5",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "0",
+   "5",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "6",
+   "7",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "3",
+   "7",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "4",
+   "7",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "5",
+   "7",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ ],
+ "residual": [
+  "STATE_TYPE[mu_k independent transported component (AFF) vs body-determined (BODY)]",
+  "S-FRAME selector (AD-58)",
+  "S-EIG-1 simple lowest eigenvalue on the cell",
+  "D_FOLD = Lagrangian real structure / frame iota in U(5)/O(5)",
+  "ORIENTATION section of Or(Lambda^2 z_e) (AD-100)",
+  "X_GAUGE section of the U(1) intertwiner torsor (AD-101)",
+  "triangle plane coherence Q_y^(yx) = Q_y^(yz)",
+  "family multiplicity",
+  "comparator v2.1 target data",
+  "one dimension per fold, local asynchronous chi -> 1"
+ ]
+}

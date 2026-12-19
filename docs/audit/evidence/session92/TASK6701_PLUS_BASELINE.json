@@ -1,0 +1,22 @@
+{
+ "task": "T6704",
+ "tree": "1f5e6afd1ca2245da5b477f983af2b82d3318dc7",
+ "focused_maven": {
+  "command": "mvn -o -q test -pl groupimp -Dtest=Session91CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest",
+  "tests": 7,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "exit": 0,
+  "per_class": {
+   "Session91CriticalDerivationTest": 6,
+   "ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest": 1
+  },
+  "s91_reported": "7/0 reproduced"
+ },
+ "check_independent91": "19/19",
+ "verify_session91": "verify_session91: 54/54 checks, mutants killed 34/34",
+ "all1880": "pre-existing NullPointerException in the full suite (documented since S88, Session91 report T6692); re-run at T6865",
+ "CI": "CI_NOT_RUN",
+ "side_effects": "check_independent91 / verify_session91 may rewrite tracked S91 evidence JSON; git status after the runs: ?? docs/audit/evidence/session92/\n?? docs/audit/inputs/Session91_audit.md\n?? docs/prompts/SESSION92_PROMPT_T6701-T6870.md\n?? tools/session92/"
+}

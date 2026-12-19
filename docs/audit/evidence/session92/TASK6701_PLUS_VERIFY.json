@@ -1,0 +1,701 @@
+{
+ "session": 92,
+ "n": 81,
+ "passed": 81,
+ "mutants": 51,
+ "killed": 51,
+ "checks": [
+  {
+   "rule": "R55",
+   "check": "ledger has exactly 170 tasks T6701..T6870, one verdict each",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R55",
+   "check": "star set equals the task plan (116)",
+   "pass": true,
+   "detail": "116"
+  },
+  {
+   "rule": "R55",
+   "check": "every star task has a terminal label (no UNRESOLVED / RECORDED / OPEN / condition not met)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R55",
+   "check": "Java star discipline row (diagram-92 #6863) reports 0 violations",
+   "pass": true,
+   "detail": "['106', '106', '0']"
+  },
+  {
+   "rule": "R55",
+   "check": "ledger rule55_violations empty",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R55",
+   "check": "all 98 Block B-G star tasks carry a Java-computed verdict",
+   "pass": true,
+   "detail": "98"
+  },
+  {
+   "rule": "R56",
+   "check": "S92-PREREG is an ancestor of S92-FLOW",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R56",
+   "check": "S92-PREREG changes nothing under groupimp/src/main",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R56",
+   "check": "all six PR files frozen and present in the S92-PREREG tree",
+   "pass": true,
+   "detail": "['PR-CONV92', 'PR-DATA92', 'PR-GATE-27', 'PR-PATHS92', 'PR-RANK92', 'PR-SM92']"
+  },
+  {
+   "rule": "R56",
+   "check": "FLOW adds the Session 92 operations under groupimp/src/main",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "rule": "R56",
+   "check": "S92-MERGE first parent is the actual public head, second S91-FINAL",
+   "pass": true,
+   "detail": "['26763d8cf3959157cf651f27673602e6a614d1ba', '9d6281e8b37f5ade1991ef96e28f6b84e224cfae']"
+  },
+  {
+   "rule": "R71",
+   "check": "no Session 92 operation takes an argument (rank never supplied): every op rejects non-empty input in the focused test",
+   "pass": true,
+   "detail": "(7, 29)"
+  },
+  {
+   "rule": "R71",
+   "check": "typed objects 8, rank read from the record (event-types-92 #6716)",
+   "pass": true,
+   "detail": "['8', '0', '1', '1', '1']"
+  },
+  {
+   "rule": "R71",
+   "check": "hidden r = 1 scan classified every historical hit (RULEBOOK_S92)",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "rule": "R72",
+   "check": "E_coll -> Q: no native map (L_x cap sigma L_x = 0 at every vertex)",
+   "pass": true,
+   "detail": "['81', '81', '2', '2', '1', '0', '0']"
+  },
+  {
+   "rule": "R72",
+   "check": "T6841 not PROVEN",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "rule": "R73",
+   "check": "equivalence tautology regression: history equivalence would make every direct record irreducible, outcome equivalence none",
+   "pass": true,
+   "detail": "(['1260', '0'], '0')"
+  },
+  {
+   "rule": "R73",
+   "check": "c = 1 boxes: every direct record outcome-equivalent",
+   "pass": true,
+   "detail": "28"
+  },
+  {
+   "rule": "R73",
+   "check": "irreducibility witnesses are subspace inequalities, never N_events (6822 kind = 1)",
+   "pass": true,
+   "detail": "23"
+  },
+  {
+   "rule": "R73",
+   "check": "history-equivalent direct records 0 (16816)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R74",
+   "check": "(1,1,1,2): lambda_min multiplicity 3 but endpoint-inadmissible in d = 4 (6754)",
+   "pass": true,
+   "detail": "['3', '3', '0']"
+  },
+  {
+   "rule": "R74",
+   "check": "symmetry-forced multiplicity n - 1 recorded as multiplicity, Path A terminal not a rank law",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "rule": "R75",
+   "check": "rank-one capacity consistency 8946/8946 (6788) and no inserted area",
+   "pass": true,
+   "detail": "['8946', '8946']"
+  },
+  {
+   "rule": "R75",
+   "check": "capacity layer CONDITIONAL (AD-121 / AD-122), not PROVEN",
+   "pass": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "rule": "R76",
+   "check": "Ky Fan selects E given r: RANK_SUPPLIED (T6766) and no cross-rank currency (T6771)",
+   "pass": true,
+   "detail": "(3, 1)"
+  },
+  {
+   "rule": "R76",
+   "check": "raw isoperimetric across ranks NOT_COMPARABLE",
+   "pass": true,
+   "detail": "NOT_COMPARABLE[raw isoperimetric across "
+  },
+  {
+   "rule": "R77",
+   "check": "Path A: NO_STABILITY_OPERATOR natively; candidate dynamics labelled CANDIDATE",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R77",
+   "check": "candidate Hessian rows: interior 2 <= m <= n-1 never strict (6747 violations 0)",
+   "pass": true,
+   "detail": "['0', '0', '0', '0', '0']"
+  },
+  {
+   "rule": "R78",
+   "check": "endpoint table D = d + 1, max r = d - 3 (6729)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R78",
+   "check": "PR-CONV92 quotes the literal source indices and an alternative reading",
+   "pass": true,
+   "detail": "25"
+  },
+  {
+   "rule": "R78",
+   "check": "ratio dimensionless under AD-121 (6786 ratio exponent 0), literal source exponent flagged (1)",
+   "pass": true,
+   "detail": "['4', '2', '2', '0', '1', '0']"
+  },
+  {
+   "rule": "R79",
+   "check": "genericity: TS89 lattice ties vs LCG 0 ties reported separately (6752)",
+   "pass": true,
+   "detail": "[['1', '84', '49'], ['2', '210', '175'], ['3', '3994', '0'], ['4', '1', '0']]"
+  },
+  {
+   "rule": "R79",
+   "check": "finite-only flags 6/6 (T6830) and generic families labelled finite samples (T6821)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R80",
+   "check": "endpoint labels separate from rank distributions (6823 endpoint column, 6816 endpoint column)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R80",
+   "check": "EVENT-RANK terminal does not cite the endpoint as a law",
+   "pass": true,
+   "detail": "RANK_UNDERDETERMINED[no native one-trigg"
+  },
+  {
+   "rule": "R81",
+   "check": "public delta computed against the actual public head and dry-run equals the target tree",
+   "pass": true,
+   "detail": "('26763d8cf3959157cf651f27673602e6a614d1ba', True)"
+  },
+  {
+   "rule": "R81",
+   "check": "zip union manifest equals ls-tree of the release ref",
+   "pass": true,
+   "detail": "(17105, 17105)"
+  },
+  {
+   "rule": "R81",
+   "check": "public-tree check: public vs target FAIL expected, dry-run vs target PASS, never a self-comparison",
+   "pass": true,
+   "detail": "False"
+  },
+  {
+   "rule": "R81",
+   "check": "bundle verified with refs session80..86, 88..92",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R82",
+   "check": "Zel'dovich comparator labelled EXTERNAL_COMPARATOR (T6751), KK EXTERNAL_STANDARD (T6789)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R82",
+   "check": "BWB / Kodaira only MODULO (T6847 not PROVEN)",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R83",
+   "check": "local map discontinuous across dU: weak* continuity remains a premise (T6718 CONDITIONAL)",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "R83",
+   "check": "overlaps: commuting direction pairs proper subset (6731)",
+   "pass": true,
+   "detail": "['21', '8', '6', '3']"
+  },
+  {
+   "rule": "R84",
+   "check": "m_cascade reported separately from the direct rank (6799 direct law 0; 26823 separate rows)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R84",
+   "check": "T6799 NO_DIRECT_ONE_TRIGGER_LAW and T6857 not RANK_BOUNDED by cascade",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R85",
+   "check": "tensor gate: U_ab symmetric and finite; PSD only on frozen w = 1 models (6761)",
+   "pass": true,
+   "detail": "['1', '1', '1', '1', '0', '4204', '4204', '0']"
+  },
+  {
+   "rule": "R85",
+   "check": "Ky Fan monotonicity not claimed for indefinite U (T6766 class != 0)",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "FND",
+   "check": "projection counterexample (-1/2, 1/2) and orthogonal special case (6719 / 26719)",
+   "pass": true,
+   "detail": "(['-1/2', '1/2'], ['42', '42', '38', '0'])"
+  },
+  {
+   "rule": "FND",
+   "check": "quotient composition 40/40 and pushforward functoriality 4000/4000",
+   "pass": true,
+   "detail": "(['40', '40'], ['4000', '4000'])"
+  },
+  {
+   "rule": "FND",
+   "check": "N_events <= R_total, equality iff all ranks one (6727)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "SM",
+   "check": "AD-114: twisted group isomorphic to W(D5), not equal as subsets (6837)",
+   "pass": true,
+   "detail": "['1920', '1920', '1920', '3686400', '3686400', '1', '960', '0', '1']"
+  },
+  {
+   "rule": "SM",
+   "check": "AD-115: second neighbourhood searched before any supplied matching; no new frames (6839)",
+   "pass": true,
+   "detail": "['81', '2', '2', '2', '0']"
+  },
+  {
+   "rule": "SM",
+   "check": "AD-117: no native double cover; ORIENTATION layer not DERIVED",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "SM",
+   "check": "AD-118: 81/73 retired",
+   "pass": true,
+   "detail": "RETIRED[81/73 not used by any "
+  },
+  {
+   "rule": "R64",
+   "check": "diagram arrows recomputed from ledger classes (worst over sources)",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "rule": "R64",
+   "check": "every arrow source is a Session 92 task and diagram includes TransitionState -> event class/rank",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "rule": "R64",
+   "check": "STRICT layers recomputed from the ledger",
+   "pass": true,
+   "detail": "[2, 1, 2, 2, 2, 2]"
+  },
+  {
+   "rule": "R64",
+   "check": "SPLIT_ALL layers recomputed from the ledger",
+   "pass": true,
+   "detail": "[2, 1, 2, 2, 2, 2]"
+  },
+  {
+   "rule": "R64",
+   "check": "STRICT gate code equals the truth table and STRUCT92",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "R64",
+   "check": "SPLIT_ALL reported separately and does not govern; AD-85 pending",
+   "pass": true,
+   "detail": "False"
+  },
+  {
+   "rule": "R64",
+   "check": "gate v27: 6/6 synthetic cases reached, 3 negative controls rejected (16861)",
+   "pass": true,
+   "detail": "['6', '6', '3']"
+  },
+  {
+   "rule": "R64",
+   "check": "EVENT_RANK layer is first and sourced from T6857",
+   "pass": true,
+   "detail": "{'layer': 'EVENT_RANK', 'sources': [6857], 'strict': 2, 'split_all': 2}"
+  },
+  {
+   "rule": "R64",
+   "check": "EVENT-RANK terminal is one of the four preregistered forms",
+   "pass": true,
+   "detail": "RANK_UNDERDETERMINED[no native one-trigg"
+  },
+  {
+   "rule": "NARR",
+   "check": "every narrative entry resolves to its JSON value",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "NARR",
+   "check": "report has 31 numbered tables and the STRICT terminal / EVENT-RANK from JSON",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "NARR",
+   "check": "handoff first line follows template 7.2 when release verified, next pointer T6871",
+   "pass": true,
+   "detail": "HISTORY: session92.bundle VERIFIED (refs session80..86, sess"
+  },
+  {
+   "rule": "REG",
+   "check": "ops89/90/91/92 registered, flow-reachable, catalogued, coverage records",
+   "pass": true,
+   "detail": "106 ops; missing []"
+  },
+  {
+   "rule": "REG",
+   "check": "every Session 92 op exported with certificate rows",
+   "pass": true,
+   "detail": "29"
+  },
+  {
+   "rule": "REG",
+   "check": "every Java verdict source is a registered Session 92 op",
+   "pass": true,
+   "detail": "125"
+  },
+  {
+   "rule": "REG",
+   "check": "every Session 92 op is called in the focused test through DAOModuleFlow",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "PROV",
+   "check": "every ledger entry carries a known provenance",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "PROV",
+   "check": "Rule 47: no class-0 layer rests only on weak provenance",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "PROV",
+   "check": "ledger classes of Java tasks equal the Java verdicts",
+   "pass": true,
+   "detail": "125"
+  },
+  {
+   "rule": "PROV",
+   "check": "UPDATE layer: T6836 CONDITIONAL (AD-113 hypotheses visible)",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "PROV",
+   "check": "nothing adopted: AD-97 NOT YET in non-claims and STRUCT92",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "RUN",
+   "check": "independent checks all pass (>= 20)",
+   "pass": true,
+   "detail": "(26, 26)"
+  },
+  {
+   "rule": "RUN",
+   "check": "Lean: certificates check, every negative control fails",
+   "pass": true,
+   "detail": "{'S92Certificates.lean': 0, 'S92NegativeControl1.lean': 1, 'S92NegativeControl2.lean': 1, 'S92NegativeControl3.lean': 1}"
+  },
+  {
+   "rule": "RUN",
+   "check": "focused Maven exit 0, 0 failures / errors",
+   "pass": true,
+   "detail": "(9, 0)"
+  },
+  {
+   "rule": "RUN",
+   "check": "regression chunks S70-S92 exit 0",
+   "pass": true,
+   "detail": "{'s70_79': 0, 's80_86': 0, 's88_92': 0}"
+  },
+  {
+   "rule": "RUN",
+   "check": "CI reported as CI_NOT_RUN",
+   "pass": true,
+   "detail": "CI_NOT_RUN"
+  },
+  {
+   "rule": "NARR",
+   "check": "committed documents equal a fresh writer run (no hand edits)",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "mutations": [
+  {
+   "target": "ledger has exactly 170 tasks T6701..T6870, one verdict each",
+   "killed": true
+  },
+  {
+   "target": "star set equals the task plan (116)",
+   "killed": true
+  },
+  {
+   "target": "every star task has a terminal label (no UNRESOLVED / RECORDED / OPEN / condition not met)",
+   "killed": true
+  },
+  {
+   "target": "Java star discipline row (diagram-92 #6863) reports 0 violations",
+   "killed": true
+  },
+  {
+   "target": "ledger rule55_violations empty",
+   "killed": true
+  },
+  {
+   "target": "all 98 Block B-G star tasks carry a Java-computed verdict",
+   "killed": true
+  },
+  {
+   "target": "S92-PREREG is an ancestor of S92-FLOW",
+   "killed": true
+  },
+  {
+   "target": "S92-PREREG changes nothing under groupimp/src/main",
+   "killed": true
+  },
+  {
+   "target": "all six PR files frozen and present in the S92-PREREG tree",
+   "killed": true
+  },
+  {
+   "target": "S92-MERGE first parent is the actual public head, second S91-FINAL",
+   "killed": true
+  },
+  {
+   "target": "no Session 92 operation takes an argument (rank never supplied): every op rejects non-empty input in the focused test",
+   "killed": true
+  },
+  {
+   "target": "E_coll -> Q: no native map (L_x cap sigma L_x = 0 at every vertex)",
+   "killed": true
+  },
+  {
+   "target": "equivalence tautology regression: history equivalence would make every direct record irreducible, outcome equivalence none",
+   "killed": true
+  },
+  {
+   "target": "c = 1 boxes: every direct record outcome-equivalent",
+   "killed": true
+  },
+  {
+   "target": "irreducibility witnesses are subspace inequalities, never N_events (6822 kind = 1)",
+   "killed": true
+  },
+  {
+   "target": "(1,1,1,2): lambda_min multiplicity 3 but endpoint-inadmissible in d = 4 (6754)",
+   "killed": true
+  },
+  {
+   "target": "rank-one capacity consistency 8946/8946 (6788) and no inserted area",
+   "killed": true
+  },
+  {
+   "target": "capacity layer CONDITIONAL (AD-121 / AD-122), not PROVEN",
+   "killed": true
+  },
+  {
+   "target": "Ky Fan selects E given r: RANK_SUPPLIED (T6766) and no cross-rank currency (T6771)",
+   "killed": true
+  },
+  {
+   "target": "Path A: NO_STABILITY_OPERATOR natively; candidate dynamics labelled CANDIDATE",
+   "killed": true
+  },
+  {
+   "target": "candidate Hessian rows: interior 2 <= m <= n-1 never strict (6747 violations 0)",
+   "killed": true
+  },
+  {
+   "target": "endpoint table D = d + 1, max r = d - 3 (6729)",
+   "killed": true
+  },
+  {
+   "target": "ratio dimensionless under AD-121 (6786 ratio exponent 0), literal source exponent flagged (1)",
+   "killed": true
+  },
+  {
+   "target": "genericity: TS89 lattice ties vs LCG 0 ties reported separately (6752)",
+   "killed": true
+  },
+  {
+   "target": "public delta computed against the actual public head and dry-run equals the target tree",
+   "killed": true
+  },
+  {
+   "target": "zip union manifest equals ls-tree of the release ref",
+   "killed": true
+  },
+  {
+   "target": "public-tree check: public vs target FAIL expected, dry-run vs target PASS, never a self-comparison",
+   "killed": true
+  },
+  {
+   "target": "bundle verified with refs session80..86, 88..92",
+   "killed": true
+  },
+  {
+   "target": "Zel'dovich comparator labelled EXTERNAL_COMPARATOR (T6751), KK EXTERNAL_STANDARD (T6789)",
+   "killed": true
+  },
+  {
+   "target": "local map discontinuous across dU: weak* continuity remains a premise (T6718 CONDITIONAL)",
+   "killed": true
+  },
+  {
+   "target": "m_cascade reported separately from the direct rank (6799 direct law 0; 26823 separate rows)",
+   "killed": true
+  },
+  {
+   "target": "T6799 NO_DIRECT_ONE_TRIGGER_LAW and T6857 not RANK_BOUNDED by cascade",
+   "killed": true
+  },
+  {
+   "target": "tensor gate: U_ab symmetric and finite; PSD only on frozen w = 1 models (6761)",
+   "killed": true
+  },
+  {
+   "target": "projection counterexample (-1/2, 1/2) and orthogonal special case (6719 / 26719)",
+   "killed": true
+  },
+  {
+   "target": "AD-114: twisted group isomorphic to W(D5), not equal as subsets (6837)",
+   "killed": true
+  },
+  {
+   "target": "AD-117: no native double cover; ORIENTATION layer not DERIVED",
+   "killed": true
+  },
+  {
+   "target": "diagram arrows recomputed from ledger classes (worst over sources)",
+   "killed": true
+  },
+  {
+   "target": "STRICT layers recomputed from the ledger",
+   "killed": true
+  },
+  {
+   "target": "SPLIT_ALL layers recomputed from the ledger",
+   "killed": true
+  },
+  {
+   "target": "STRICT gate code equals the truth table and STRUCT92",
+   "killed": true
+  },
+  {
+   "target": "SPLIT_ALL reported separately and does not govern; AD-85 pending",
+   "killed": true
+  },
+  {
+   "target": "gate v27: 6/6 synthetic cases reached, 3 negative controls rejected (16861)",
+   "killed": true
+  },
+  {
+   "target": "EVENT-RANK terminal is one of the four preregistered forms",
+   "killed": true
+  },
+  {
+   "target": "every narrative entry resolves to its JSON value",
+   "killed": true
+  },
+  {
+   "target": "ops89/90/91/92 registered, flow-reachable, catalogued, coverage records",
+   "killed": true
+  },
+  {
+   "target": "ledger classes of Java tasks equal the Java verdicts",
+   "killed": true
+  },
+  {
+   "target": "UPDATE layer: T6836 CONDITIONAL (AD-113 hypotheses visible)",
+   "killed": true
+  },
+  {
+   "target": "Lean: certificates check, every negative control fails",
+   "killed": true
+  },
+  {
+   "target": "focused Maven exit 0, 0 failures / errors",
+   "killed": true
+  },
+  {
+   "target": "regression chunks S70-S92 exit 0",
+   "killed": true
+  },
+  {
+   "target": "CI reported as CI_NOT_RUN",
+   "killed": true
+  }
+ ]
+}

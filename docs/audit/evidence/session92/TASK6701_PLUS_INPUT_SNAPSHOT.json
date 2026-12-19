@@ -1,0 +1,64 @@
+{
+ "task": "T6701",
+ "branch": "session92",
+ "head": {
+  "sha": "8699e4c15c78f1b0d85fe75766cdaa0a404b2879",
+  "tree": "1f5e6afd1ca2245da5b477f983af2b82d3318dc7",
+  "parents": [
+   "26763d8cf3959157cf651f27673602e6a614d1ba",
+   "9d6281e8b37f5ade1991ef96e28f6b84e224cfae"
+  ],
+  "date": "2026-12-19 09:56:33 +0000",
+  "subject": "S92-MERGE (T6703, J1): two-parent merge of public ccdr-derivation-audit 26763d8c with S91-FINAL 9d6281e8 retaining the S91-FINAL tree exactly: restores tools/session90 (6 files), docs/audit/evidence/session90 (13 files), .gitattributes, S90-G2 fix (S89 ABLATION/TYPED_GRAPH), .gitignore and 97 executable modes; removes pax_global_header."
+ },
+ "public_head": {
+  "sha": "26763d8cf3959157cf651f27673602e6a614d1ba",
+  "tree": "4d8512753caed60bf5e83fafe0dc64558a7b7f24",
+  "parents": [
+   "4e326c249dc6c83a61818dff963e57c2a3e8b5af"
+  ],
+  "date": "2026-12-19 10:26:54 +0200",
+  "subject": "upd"
+ },
+ "public_refetched": {
+  "remote": "https://github.com/rakovpublic/algebraphysicsflows",
+  "ref": "ccdr-derivation-audit",
+  "sha": "26763d8cf3959157cf651f27673602e6a614d1ba",
+  "note": "fetched again in Session 92 before the merge; equal to the SHA named in the prompt (26763d8c...) - recorded, not assumed"
+ },
+ "working_tree_status": "?? docs/audit/inputs/Session91_audit.md\n?? docs/prompts/SESSION92_PROMPT_T6701-T6870.md\n?? tools/session92/",
+ "runtime": {
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "maven": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)",
+  "python": "Python 3.14.4",
+  "lean": "Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)"
+ },
+ "operation_count": {
+  "concrete_operations": 4571,
+  "CCDRFinitePath_operations": 1108,
+  "source": "mathematics-coverage.json"
+ },
+ "tracked_files": 17046,
+ "task_pointer": "T6701",
+ "log_graph": [
+  "*   8699e4c1 (HEAD -> session92, tag: S92-MERGE) S92-MERGE (T6703, J1): two-parent merge of public ccdr-derivation-audit 26763d8c with S91-FINAL 9d6281e8 retaining the S91-FINAL tree exactly: restores tools/session90 (6 files), docs/audit/evidence/session90 (13 files), .gitattributes, S90-G2 fix (S89 ABLATION/TYPED_GRAPH), .gitignore and 97 executable modes; removes pax_global_header.",
+  "|\\  ",
+  "| * 9d6281e8 (tag: S91-FINAL, s91/session91, session91) S91-FINAL: release checks on S91-VERIFY recorded (public 4e326c24 FAIL as expected, candidate PASS; git archive 6 parts = ls-tree 17046 entries by path/mode/blob; candidate bundle verifies), archive91 compressed-size splitting, final documents; verify_session91 54/54, mutants 34/34; 170 tasks, 92 stars, Rule 55 violations 0; next pointer T6701; CI_NOT_RUN",
+  "| * ead01e6f (tag: S91-VERIFY) S91-VERIFY: regression S70-S91 recorded (focused 7/0, s70_79 69/0, s80_86 57/0, s88_91 27/0; all1880 NPE pre-existing since S88, documented), telemetry, regenerated documents; verify_session91 49/54 (release checks pending), mutants 34/34; CI_NOT_RUN",
+  "| * ffa49bf3 (tag: S91-RESULTS) S91-RESULTS: Session 91 evidence (OPS_ROWS with Java T-verdicts), independent checks, writer, verifier, telemetry, public-tree and archive tools, Lean certificates, block documents, SST-91, report and handoff (T6531-T6700)",
+  "| * 1a17fff9 (tag: S91-FLOW) S91-FLOW: Session 91 Blocks B-G operations (18 ops: state/update, selection, vertex transport/holonomy, orientation, family, provenance/gate/diagram/export), registrations, coverage; mvn focused S91+S90+S89+coverage 20/0/0/0",
+  "| * 6f2335f3 (tag: S91-PREREG) S91-PREREG (T6531-T6545): input snapshot, S90 bundle/merge/baseline records, rulebook location (54/54 distributed), errata H1-H8, AUTHOR_DECISIONS_S91, PR-DATA91/STATE91/SEL91/TRN91/ORI91/FAM91/GATE-26, 170-task plan (92 stars, acyclic). No change under groupimp/src/main.",
+  "| *   dd46ac1a (tag: S91-MERGE) S91-MERGE (T6533): normal three-way merge (ort, no strategy override) of public ccdr-derivation-audit 4e326c24 with bundle-verified S90-RESULTS 91b04eea; merge base ef199e8a; restores tools/session90, docs/audit/evidence/session90, S90 PR files, S90-G2 writer fix, corrected S89 ABLATION/TYPED_GRAPH, .gitattributes and file modes; removes pax_global_header; resulting tree equals S90-RESULTS tree (all public changes were contained in S90-RESULTS)",
+  "| |\\  ",
+  "| | * 91b04eea (tag: S90-RESULTS, tag: S90-FINAL, s91/session90, session90) S90-RESULTS: Session 90 evidence, independent checks, writer, verifier, Lean certificates, reports (T6361-T6530)"
+ ],
+ "session91_audit": {
+  "workspace_path": "co-scientist-outputs/CCDR Standard Model derivation audit/Session91_audit.md",
+  "sha256": "c4a03e486e1397a22f6a3ff866fe0907cdbb637059b3e869f9dddb614c2f7f99",
+  "imported_path": "docs/audit/inputs/Session91_audit.md"
+ },
+ "prompt": {
+  "path": "docs/prompts/SESSION92_PROMPT_T6701-T6870.md",
+  "sha256": "07cdecb0f505db0bda07e0586d2667ca1924a419370d1433950c4a5e48b6ca9a"
+ }
+}

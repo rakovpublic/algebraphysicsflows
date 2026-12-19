@@ -1,0 +1,70 @@
+{
+ "id": "PR-PATHS92",
+ "task": "T6711",
+ "frozen_before_results": true,
+ "PathA": {
+  "native_functional_audit": [
+   "chi_k (C19/C52)",
+   "I_k (C68)",
+   "F[dV] (C71-C72)",
+   "U_a (C122)",
+   "M_ab (C123)"
+  ],
+  "stability_operator_rule": "H = delta^2 of a native functional on a declared fold-deformation space with source coefficients; if any of (deformation space, coefficients, mode->direction map) is absent the verdict is NO_STABILITY_OPERATOR[missing objects]",
+  "candidate_dynamics": "AD-123 gradient flow of the O(n)-invariant quartic truncation V(A) = -mu tr A^2 / 2 + beta sum a_i^4 + gamma sum_{i<j} a_i^2 a_j^2 on m active amplitudes; reported as CANDIDATE_DYNAMICS",
+  "isotropy": "fixed subspaces of Sym^2_0(R^n) under the block subgroups B_{p1} x ... x B_{pk} of the hyperoctahedral group; commutant of B_n on Sym^2",
+  "branches": "tr A^3 and quartic invariants on the axial lines"
+ },
+ "PathB": {
+  "tensor_gate": [
+   "type (2-tensor on S_x)",
+   "symmetry",
+   "finiteness on frozen states",
+   "PSD (separately; integrand weight sign)"
+  ],
+  "selectors": [
+   "Ky Fan tr(P_E U)",
+   "isoperimetric A/V of the shadow",
+   "log-det / volume",
+   "fourth-moment"
+  ],
+  "cluster_rule": "r = mult(lambda_min), E = minimal eigenspace (candidate)",
+  "data": [
+   "TS89 d = 3, 4",
+   "TS92 d = 5, 6",
+   "LCG",
+   "W90",
+   "SIMP3-89",
+   "SIMP4-92",
+   "ELL92"
+  ]
+ },
+ "PathC": {
+  "capacity": {
+   "pre": "B_D^pre = A_{D-2}(dK) / (4 G_D)",
+   "post_rank_r": "B_{D-r}^post = A_{D-r-2}(dK') / (4 G_{D-r})",
+   "KK": "G_{D-r} = G_D / Vol_r(F_r) (AD-122, EXTERNAL_STANDARD)"
+  },
+  "entropy": "AD-124: S conserved; f_j = active -> residue fraction, symbolic",
+  "box": "shadow model, product fibre Vol_r = prod of folded extents (declared)",
+  "ball": "round n-ball, fibre convention stated",
+  "cascade": "m_cascade = min{j >= 1 : chi^(j) < 1}; NO_SUBTHRESHOLD_STOP_BEFORE_ENDPOINT if none",
+  "channels": [
+   "P1 CDT transfer matrix (if present)",
+   "EPR-bond tensor-network toy",
+   "GFT/TGFT (if present)"
+  ]
+ },
+ "PathD": {
+  "direct": "all E in the model's admissible subspace class (coordinate subspaces for boxes; Ky Fan / eigen-flags for generic covariance models), r = 1..d-1",
+  "sequential": "all rank-one orders under S-FRAME, S-EIG-1 and the cluster candidate, one record per trigger",
+  "admissibility": "trigger (chi >= 1 at each stage under the KK box ratio, f = 0), selector, locality (Euclidean model: global), update",
+  "scope": "Euclidean finite models: whole-body projection declared (Rule 83)",
+  "endpoint": "MODEL_ONLY_ENDPOINT_INADMISSIBLE for r > d - 3"
+ },
+ "premise_sets": {
+  "AD-122": "KK fibre and circumference convention",
+  "AD-124": "f_j symbolic, total S conserved",
+  "AD-130": "spatial distribution S_x (supplied if not source-native)"
+ }
+}

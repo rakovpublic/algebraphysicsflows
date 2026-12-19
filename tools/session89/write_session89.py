@@ -93,17 +93,23 @@ fexp = tag("formal-export-89", 6346)
 TS, TP = CMP["terminal_STRICT"], CMP["alternative_SPLIT_ALL"]
 LAY = CMP["layers"]
 QSTAR = "{F_UPDATE, D_FOLD, H_UNIQUE, CLIFFOLD}"
-AB = [sum(1 for r in abl if r[2] == str(k)) for k in range(4)]
+# Session 90 fix (T6496-T6498): ablation-89 raw row = [tag, run, atom, output, verdict]; tag() strips the tag, so a tagged row is [run, atom, output, verdict].
+# The S89 writer counted r[2] (= OUTPUT index) as the verdict, giving 80/80/80/80; the verdict is the named column ABL_COL["verdict"].
+ABL_COL = {"run": 0, "atom": 1, "output": 2, "verdict": 3}
+AB = [sum(1 for r in abl if r[ABL_COL["verdict"]] == str(k)) for k in range(4)]
+assert sum(AB) == len(abl), "ablation verdict totals must sum to the row count"
 CLS = FLOW["output_class"]
 CLSN = {0: "SELECTION-ROLE (excluded)", 1: "ORIENTATION-SENSITIVE", 2: "ORIENTATION-FREE"}
 lean = TEL.get("lean", {})
 LEAN_OK = all(v.get("exit") == 0 for v in lean.get("files", {}).values()) if lean.get("files") else False
 LEAN_LINE = (f"Lean {lean.get('version','?')} (core only, no Mathlib): " + "; ".join(f"{k} exit {v['exit']} ({v['theorems']} theorems)" for k, v in lean.get("files", {}).items())) if lean else "NOT_RUN"
 
-DIAG_NAMES = ["B89 -> oriented A1 edge", "oriented edge -> endpoint cut [1:-5]/[5:-1]", "cut -> SM16 per orientation", "S-FRAME selector -> fold plane", "fold plane -> two-fold A1 edge",
-              "update F_UPDATE -> next selector", "retrigger -> cascade continuation", "history -> plane (H_UNIQUE)", "D_FOLD -> plane at A1", "coherence -> NPU/A3", "fold transport -> X_GAUGE connection",
-              "families -> F (3)"]
-DIAG_ST = {0: "DERIVED", 1: "CONDITIONAL", 2: "READING", 3: "UNDERDETERMINED", 4: "NO_GO_SCOPED", 5: "BLOCKED", 6: "NOT_DERIVED"}
+# Session 90 fix (T6503): arrow names in the order of Session89Terminal.ARROWS and status codes as documented in cascade-diagram-89 (Java is the source of truth).
+DIAG_NAMES = ["TransitionState->selector", "selector->update", "update->retrigger", "retrigger->history", "history->D_FOLD", "D_FOLD->two-fold A1 edge", "history->orientation",
+              "coherence->NPU/A3", "oriented edge->LOCAL SM", "LOCAL->gauge field", "LOCAL->Higgs/Yukawa", "LOCAL->family"]
+DIAG_ST = {0: "PROVEN", 1: "CONDITIONAL/READING", 2: "BLOCKED", 3: "UNDERDETERMINED", 4: "NOT_DERIVED", 6: "PATH_DEPENDENT/NO_GO_SCOPED"}
+# arrows whose S89 status is a literal in Session89Terminal.cascadeDiagram89 (not computed); superseded by cascade-diagram-90
+DIAG_LITERAL = {5, 6, 10, 11}
 
 # ------------------------------------------------------------------ task verdicts (evidence = computed rows; Block H from telemetry)
 def H(key, default="NOT_RUN"):
@@ -243,7 +249,7 @@ put(6318, "UNDERDETERMINED[C_ext u C_label]", f"fam-terminal-89 row {' '.join(ft
 put(6319, "MODULO[Borel-Weil-Bott]", "nil-module highest weights regressed")
 put(6320, "MODULO[Kostant]", "Kostant H^1 regressed")
 put(6321, "OPEN", "equivariant index not computed in S89 (rule 38: index is not multiplicity)")
-put(6322, "FINITE_CERTIFICATE_CHECKED", "Schubert Betti numbers of the S+ dot orbit " + str([int(r[1]) for r in flb[1:]]) + " (sum 16, palindromic)")
+put(6322, "FINITE_CERTIFICATE_CHECKED", "Schubert Betti numbers of the S+ dot orbit " + str([int(r[2]) for r in flb[1:]]) + " (sum 16, palindromic)")
 put(6323, "PASS", "rule 35/38 audit: no index used as multiplicity, no declared count used (F4 fixed)")
 put(6324, "PROVEN_AND_IMPLEMENTED", "Block F ops registered (fam-cext-89, fam-label-89, fam-history-89, fam-terminal-89)")
 put(6325, "PASS", "check_independent89 I11")
@@ -294,7 +300,7 @@ def docs():
          "TASK6191_PLUS_ORIENTATION_COVER.json": {"rows": oc, "legend": "6281 edges, oriented edges, -, native cocycle, line-graph adjacencies, H1 rank, components; 16281 reading, odd complexes; 26281 cascade labels, consistent; 36281 edges"},
          "TASK6191_PLUS_ABLATION.json": {"rows": rows("ablation-89"), "counts": dict(zip(["UNCHANGED", "CHANGED", "UNDEFINED", "STATUS"], AB)), "output_class": CLS},
          "TASK6191_PLUS_RESIDUES.json": {"Q_star": QSTAR, "P_star_A": SEM["antichains"]["A"], "P_star_B": SEM["antichains"]["B"], "STRICT": TS, "SPLIT_ALL": TP},
-         "TASK6191_PLUS_TYPED_GRAPH.json": {"gate_v24": gate, "diagram": [{"arrow": DIAG_NAMES[int(r[0])], "status": DIAG_ST[int(r[1])]} for r in diag]},
+         "TASK6191_PLUS_TYPED_GRAPH.json": {"gate_v24": gate, "diagram": [{"arrow": DIAG_NAMES[int(r[0])], "status": DIAG_ST[int(r[1])], "literal_in_java": int(r[0]) in DIAG_LITERAL} for r in diag]},
          "TASK6191_PLUS_STRUCT89.json": {"struct89": rows("struct89-matrix"), "sst89": rows("sst89-certificate"), "ledger": ledger}}
     for k, v in J.items():
         write(EV / k, json.dumps(v, indent=1))
@@ -448,7 +454,7 @@ SST row 6332: `{' '.join(sst)}`. The code assigns the terminal (terminal-rule-89
 
 Cascade-to-SM diagram:
 
-{table(["arrow", "status"], [[DIAG_NAMES[int(r[0])], DIAG_ST[int(r[1])]] for r in diag])}
+{table(["arrow", "status"], [[DIAG_NAMES[int(r[0])], DIAG_ST[int(r[1])] + (" (literal in S89 Java; superseded by cascade-diagram-90)" if int(r[0]) in DIAG_LITERAL else "")] for r in diag])}
 """)
 
     write(AUD / "FORMAL_CERTIFICATES_S89.md", f"""# Formal certificates (Session 89, T6345–T6347)
@@ -476,6 +482,8 @@ def final():
     tv = [[t["task"], "★" if t["star"] else "", t["title"], V[t["task"]][0], V[t["task"]][1]] for t in TASKS]
     S = []
     S.append(f"""# SESSION 89 REPORT — T6191–T6360
+
+> **Regenerated in Session 90 (T6501).** The earlier rendering of this report printed the ablation as 80/80/80/80 (writer counted the output index), the Betti numbers as their degrees, and diagram arrows under names that did not match `Session89Terminal.ARROWS`. Those renderings are superseded; the numbers below are recomputed from the unchanged S89 evidence rows. See `SESSION90_COMPARATOR_AUDIT.md`.
 
 **Overall SST-89 terminal (STRICT, binding-provisional): `{TS}`.** SPLIT_ALL alternative: `{TP}`, provisional while AD-85 is pending. Scope: local gauge-and-fermion representation theorem; this is not a full SM derivation. The code assigns the terminal (PR-GATE-24).
 
@@ -509,7 +517,7 @@ Layers: LOCAL `{LAY[0]}`; CASCADE `{LAY[1]}`; {LAY[2]}; {LAY[3]}; {LAY[4]}.
              "\n\nCartan matrices (rows 36331): A2 [[2,−1],[−1,2]], A1 [2] for both orientations. Changes from S88: orientation_assignment added (EXACT per orientation); the single-orientation S88 table is now one of two torsor-related assignments.")
     S.append("## 23. SST-89, truth table, R89, gate v24, STRUCT89\n" + f"SST row 6332 `{' '.join(sst)}`.\n\n" + table(["case", "LOCAL", "CASCADE", "SEL", "FIELD", "FAMILY", "terminal code"], [[r[0], *r[1:6], r[15]] for r in trr]) +
              f"\n\nR89 ledger {' / '.join(tag('ledger-89', 16337)[0])}; gate v24 {gate[0][1]} cells; STRUCT89 {len(rows('struct89-matrix'))} rows.")
-    S.append("## 24. Cascade-to-SM diagram\n" + table(["arrow", "status"], [[DIAG_NAMES[int(r[0])], DIAG_ST[int(r[1])]] for r in diag]))
+    S.append("## 24. Cascade-to-SM diagram\n" + table(["arrow", "status"], [[DIAG_NAMES[int(r[0])], DIAG_ST[int(r[1])] + (" (literal in S89 Java; superseded by cascade-diagram-90)" if int(r[0]) in DIAG_LITERAL else "")] for r in diag]))
     S.append("## 25. Formalisation and imported theorems\n" + f"{LEAN_LINE}. Status {V[6346][0]}. Imported (MODULO): Cartan–Killing, Borel–Weil–Bott, Kostant, Cartan pure spinors, Witt.")
     S.append("## 26. Task verdicts (170)\n" + table(["task", "★", "title", "verdict", "evidence"], tv))
     tel = [["focused Maven", T.get("focused", "")], ["regression Maven", T.get("regression", "")], ["pre-existing failure", T.get("preexisting", "")], ["independent Python", f"{IND.get('passed')}/{IND.get('total')} PASS"],

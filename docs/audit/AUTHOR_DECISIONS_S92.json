@@ -1,0 +1,476 @@
+{
+ "session": 92,
+ "tasks": "T6701-T6870",
+ "date": "2026-12-19",
+ "governing_policy": "STRICT (AD-94)",
+ "AD-85": "PENDING_AUTHOR (separate SPLIT_ALL record)",
+ "adoption": "nothing adopted; AD-97 NOT YET",
+ "text_amendments": "none authorised",
+ "carried": "AD-1..AD-75 (AD-41 strict; AD-47/51/57/64/65/70 NOT YET; AD-75 NO; others YES as recorded); AD-58 S-FRAME primary; AD-59 no grouping; AD-60 FSB conditional only; AD-61 projection != connection; AD-62 listed OG+ bundles native",
+ "hard_core": "Locality, asynchrony, saturation chi->1 preserved; rank one OPEN_HYPOTHESIS_RANK_ONE (AD-120)",
+ "central_objective": "Determine r_max(k) and the conditions governing r",
+ "audit_findings_binding": [
+  "J1 public 26763d8c (squash on 4e326c24) again lost tools/evidence session90, G2 fix, .gitattributes, modes (check: missing 20, extra 1, modified 4, modes 97); cause: changed-files zip computed from S91-MERGE",
+  "J2 archive/manifest of S91-VERIFY ead01e6f not FINAL 9d6281e8 (6 files differ); delivered tree check compared FINAL with itself",
+  "J3 S91 history counts are spectral-gap strata: unique a1<a2<a3, order-only a1=a2<a3, different-plane a2=a3; T6560 tie locus (a1=a2) is a different set with equal counts (overlap 7/28, 28/84)",
+  "J4 CCDR 3.7 relaxation to isotropy forces full degeneracy at the next trigger",
+  "J5 post-fold saturation chi' = chi*rho_a under KK + S conservation; box rho>1 always (max for least-extent fold); ball rho = n w_n/(2(n-1) w_{n-1})",
+  "J6 dimension typing differs across CCDR 1.1, 3.1, 3.7",
+  "J7 family over Lambda(5) constant product; STAR-FRAME 2/81; D_FOLD two-fold edge (E_coll -> Q only via proved map)"
+ ],
+ "decisions": [
+  {
+   "id": "AD-54",
+   "s92_status": "NARROWED by AD-120: k -> k-1 is the r = 1 instance only"
+  },
+  {
+   "id": "AD-59",
+   "s92_status": "SUPERSEDED by AD-120: rank-r events are first-class hypotheses"
+  },
+  {
+   "id": "AD-76",
+   "question": "X23a in base theory B as the AD-2 definition",
+   "default": "YES; report both variants",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-77",
+   "question": "Yukawa requires a flow-produced scalar doublet",
+   "default": "YES; otherwise NOT_DERIVED",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-78",
+   "question": "General A1-edge transitivity theorem required",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-79",
+   "question": "L2 requires proof objects / universal soundness",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-80",
+   "question": "Imported X10/X22/X23b keep exact source scope",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-81",
+   "question": "Direct sums excluded as family evidence",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-82",
+   "question": "U(1) normalisation from native lattice",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-83",
+   "question": "BWB stays MODULO unless formalised",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-84",
+   "question": "DERIVED requires all outputs from B alone",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S87/S88"
+  },
+  {
+   "id": "AD-85",
+   "question": "Uniform alg/Lorentz split of every field atom (SEL_B, X_TENSOR_SECT)",
+   "default": "YES; report STRICT and SPLIT_ALL side by side",
+   "status": "PENDING_AUTHOR",
+   "origin": "S87/S88",
+   "note": "governs only SPLIT_ALL; reported separately from STRICT (AD-94)"
+  },
+  {
+   "id": "AD-86",
+   "question": "Session 87 never run (prompt became S88): declare void",
+   "default": "YES; bundles carry session80..86, 88, 89",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit"
+  },
+  {
+   "id": "AD-87",
+   "question": "Reopen Stream T as the cascade-derivation stream (structural scope)",
+   "author_answer": "YES (author instruction 18 Dec 2026, incorporating GPT cascade recommendations)",
+   "consequence": "Block C: five cascade theorems; outcomes SEQUENTIAL_CASCADE_DERIVED / _CONDITIONAL[Q*] / SEQUENTIAL_RULE_ONLY; MULTI_DIM_EVENT_READING separate; HC unchanged; numerology firewall kept",
+   "status": "ANSWERED"
+  },
+  {
+   "id": "AD-88",
+   "question": "May the cascade arrow orient A1 edges (standard vs flipped hypercharge)?",
+   "default": "Evaluate as reading; ORIENTED_BY[cascade] native only if F_k and D_FOLD native/derived",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit"
+  },
+  {
+   "id": "AD-89",
+   "question": "Evaluate frame-free S-EIG-1 (simple lowest eigenvector of M_ab) as frame-covariant form of verbatim S-FRAME",
+   "default": "Evaluate as reading; not adopted; S-FRAME primary (AD-58)",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit"
+  },
+  {
+   "id": "AD-90",
+   "question": "X_TENSOR^alg (DERIVED_OVER[I88]) enters B89; pool keeps X_TENSOR^Lorentz only",
+   "default": "YES; S88 pool reported as variant",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit"
+  },
+  {
+   "id": "AD-91",
+   "question": "Fold-reflection transport r_m r_n as candidate native connection",
+   "default": "Candidate only; must pass rule-22 / AD-61 criteria",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S88 audit",
+   "note": "Fold-reflection transport is now CONNECTION_NO_GO_SCOPED (S89); the no-go is kept by AD-95."
+  },
+  {
+   "id": "AD-92",
+   "question": "State the LOCAL theorem with an explicit orientation datum",
+   "answer": "YES",
+   "consequence": "LOCAL_SM_DERIVED_OVER[B89_scoped + e_A1 + o]; reversal (e,o) -> (e,o_bar); o is never suppressed.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-93",
+   "question": "Keep Q* = {F_UPDATE, D_FOLD, H_UNIQUE, CLIFFOLD} conditional; pursue a forced-update theorem and a countermodel family",
+   "answer": "YES",
+   "consequence": "Counterexamples count only if they satisfy every source-derived condition; U-RESTRICT is not promoted.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-94",
+   "question": "Governing clause policy",
+   "answer": "STRICT",
+   "consequence": "STRICT (SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]) governs; SPLIT_ALL is reported separately. AD-85 stays pending and is recorded separately.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-95",
+   "question": "Keep the fold-reflection no-go and investigate alternative transports",
+   "answer": "YES",
+   "consequence": "Polar transport first; a failure must name the missing structure.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-96",
+   "question": "Frame-free history carrier before any equivariant index",
+   "answer": "YES",
+   "consequence": "Keep genuine chronological order; the index needs a multiplicity theorem.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-97",
+   "question": "Adopt new premises (U-RESTRICT, an orientation reading, polar transport, a history-count family)",
+   "answer": "NOT YET",
+   "consequence": "Nothing is adopted.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S89",
+   "answered": "2026-12-18"
+  },
+  {
+   "id": "AD-98",
+   "question": "Evaluate SPECTRAL-FLAG (k-step plane = E_{<=k}(M) under U-RESTRICT + S-EIG-1) as a reading",
+   "default": "Evaluate as a reading; it counts toward H_UNIQUE only if the update is UPDATE_FORCED.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90"
+  },
+  {
+   "id": "AD-99",
+   "question": "Measure mu_k as a candidate CascadeState component, with pushforward (F_k)_# mu_k as an update candidate",
+   "default": "Candidate only, and only with a predating quote that supports a measure; otherwise UPDATE_STATE_UNDEFINED[measure].",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90"
+  },
+  {
+   "id": "AD-100",
+   "question": "ORIENTATION_TORSOR[local system] as an acceptable LOCAL-layer form if no native section exists",
+   "default": "YES as a terminal form, provided consistency on overlaps is proved; not an adoption.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90",
+   "note": "S91: overlap consistency must be non-vacuous (S90 T6440 had 0 overlaps; erratum H5)."
+  },
+  {
+   "id": "AD-101",
+   "question": "Restate X_GAUGE as a centre-valued link-field residual if the edge isomorphisms form a Levi-centre torsor (EDGE-INTERTWINER)",
+   "default": "YES as a statement of the residual; no adoption.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90",
+   "note": "S91: residual must include non-abelian links relative to the intertwiner (rule 59, erratum H6)."
+  },
+  {
+   "id": "AD-102",
+   "question": "DF-SPEC (spectral fold dictionary) as a D_FOLD candidate",
+   "default": "Candidate only, frozen in PR-UPD90, with a TARGET_SHAPED audit.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90",
+   "note": "S90: DF-SPEC not definable natively (only scalar invariant forms); reopened only if a non-scalar native tensor is found."
+  },
+  {
+   "id": "AD-103",
+   "question": "Narrative-evidence verification as an acceptance criterion (report number != JSON fails the session)",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S90",
+   "note": "S91: extended by rule 64 (diagram statuses must agree with T-verdicts)."
+  },
+  {
+   "id": "AD-104",
+   "question": "State type: AFF or BODY?",
+   "answer": "AFF for mu_k; BODY for K_k; no conflation",
+   "consequence": "CascadeState=(K,mu,M,h); K_{k+1}=F_k(K_k); mu_{k+1}=(F_k)_# mu_k; M from transported mu; uniform-on-body is a separate reference measure. Recorded as an explicit state-type premise (EXPLICIT_USER_DECISION), not a hard-core theorem. AFF uniqueness must be proved for the full admissible update class (barycentric theorem: affine + weak*-continuous + Dirac rule).",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S90",
+   "answered": "2026-12-19"
+  },
+  {
+   "id": "AD-105",
+   "question": "Treat D_FOLD as the choice of Q subset L_x (dim 2)?",
+   "answer": "YES, as a reduction",
+   "consequence": "D_FOLD is parametrised by a choice of Q; it has not been shown to select Q natively. Work targets the selector x -> Q_x in Gr_2(L_x); the frame / real-structure premise remains.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S90",
+   "answered": "2026-12-19"
+  },
+  {
+   "id": "AD-106",
+   "question": "Is triangle composability (Q_y^(yx)=Q_y^(yz)) a required axiom for any transport?",
+   "answer": "NO as a universal equality axiom; YES to typed composability and defined holonomy",
+   "consequence": "Identity holonomy is an additional flatness condition, not a default. Investigate comparison isomorphisms C_y for the 34 failing triangles and groupoid / vertex-fibre transport.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S90",
+   "answered": "2026-12-19"
+  },
+  {
+   "id": "AD-107",
+   "question": "Can the LCG sample + W90 replace the frozen TS89 states?",
+   "answer": "NO as a full replacement; YES for the update-law subproblem",
+   "consequence": "Keep both. Freeze LCG seed, generator/version, generation rules, sample hash, W90 exact coordinates and perturbation protocol. TS89 kept for regression, history, symbolic families, locality, overlapping stars, exact comparison; report results not re-run.",
+   "status": "ANSWERED_BY_AUTHOR",
+   "origin": "S90",
+   "answered": "2026-12-19"
+  },
+  {
+   "id": "AD-108",
+   "question": "Native building star at x as a frame datum reducing U(5) to its Weyl stabiliser (S-FRAME and D_FOLD evaluated relative to the building)",
+   "default": "Evaluate as a reading; native only if the building is native (AD-62 scope) and results pass realisation equivariance (rule 63).",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  },
+  {
+   "id": "AD-109",
+   "question": "Vertex-fibre transport Phi_xy = id_N (+) T_xy (on L_x and S+_x) as the typed-composable candidate required by AD-106",
+   "default": "Candidate only; must pass the seven S90 tests and rule 58.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  },
+  {
+   "id": "AD-110",
+   "question": "If the canonical holonomy permutes Witt lines (no Levi reduction for any U(1) section), record X_GAUGE and D_FOLD as one residual (a coherent Q-section)",
+   "default": "YES as a statement of the residual; no adoption.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  },
+  {
+   "id": "AD-111",
+   "question": "Lambda(5)=U(5)/O(5) and Gr(2,5) as compact parameter spaces for the family carrier and Fredholm family",
+   "default": "Candidate only; rule 65 (forbidden family sources) applies.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  },
+  {
+   "id": "AD-112",
+   "question": "Release protocol: bundle authoritative; upload package = full tree (split allowed with union manifest) incl. tools, evidence, PR files; author runs check_public_tree.py after upload; next preflight fails on mismatch",
+   "default": "YES",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "origin": "S91"
+  },
+  {
+   "id": "AD-113",
+   "question": "Keep AFFINE_MAP, WEAK_STAR_CONTINUOUS, DIRAC_COMPATIBLE as explicit hypotheses of the update theorem?",
+   "answer": "YES",
+   "consequence": "Retain all three as explicit hypotheses; do not claim derivation from CCDR; UPDATE = CONDITIONAL; each hypothesis independently visible in every theorem statement (incl. rank-r generalisation).",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "answered": "2026-12-19",
+   "binding_treatment": "Keep AFFINE_MAP, WEAK_STAR_CONTINUOUS and DIRAC_COMPATIBLE as independently visible hypotheses; UPDATE CONDITIONAL incl. every rank-r statement."
+  },
+  {
+   "id": "AD-114",
+   "question": "Describe the twisted 1920-element Fock holonomy group as W(D5)?",
+   "answer": "YES",
+   "consequence": "Describe as isomorphic to W(D5), not identical to the chosen realization; comparator row PARTIAL (abstract isomorphism does not establish equality of representations, embeddings, actions or geometric structures).",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "answered": "2026-12-19",
+   "binding_treatment": "Twisted 1920-element group described as isomorphic to W(D5), not equal to the chosen realisation; comparator PARTIAL; explicit isomorphism verified on domain / codomain."
+  },
+  {
+   "id": "AD-115",
+   "question": "Search native second-neighbourhood stars before accepting supplied matchings at the 79 non-frame vertices?",
+   "answer": "YES - search first",
+   "consequence": "MATCHING_SUPPLIED retained as explicit premise until a native construction is found and verified; a failed search does not justify inventing a native matching.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "answered": "2026-12-19",
+   "binding_treatment": "SEARCH FIRST: native second-neighbourhood stars before any supplied matching at the 79 non-frame vertices; MATCHING_SUPPLIED stays a premise where not proved."
+  },
+  {
+   "id": "AD-116",
+   "question": "Levi modification class C?",
+   "answer": "YES - comparator-only",
+   "consequence": "Additional-structure comparison, not native. Under STRICT, TRANSPORT/FIELD = NO_GO; scope: excluded by the strict native-data requirement, not proven impossible in every extension.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "answered": "2026-12-19",
+   "binding_treatment": "Class C comparator-only (extra structure); STRICT TRANSPORT/FIELD NO_GO scoped to exclusion by the strict native-data requirement."
+  },
+  {
+   "id": "AD-117",
+   "question": "Orientation double cover?",
+   "answer": "YES",
+   "consequence": "Native only when constructed from native data (Rule 63); no externally supplied cover may bypass the obstruction; ORIENTATION = OBSTRUCTED under current native construction.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "answered": "2026-12-19",
+   "binding_treatment": "Double cover native only if built from native data (Rule 63); ORIENTATION obstructed unless native construction succeeds."
+  },
+  {
+   "id": "AD-118",
+   "question": "81/73 count?",
+   "answer": "YES - retire",
+   "consequence": "Removed from active narrative and from arguments supporting any theorem; historical records preserved for traceability; no influence on any layer status.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "answered": "2026-12-19",
+   "binding_treatment": "Retire 81/73 from active narrative and status arguments; historical records retained."
+  },
+  {
+   "id": "AD-119",
+   "question": "BWB/Kodaira vanishing?",
+   "answer": "MODULO only",
+   "consequence": "External mathematical comparator with stated assumptions; cannot establish the CCDR result without a verified map from the native construction; FAMILY = UNDERDETERMINED until a multiplicity theorem.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S91",
+   "answered": "2026-12-19",
+   "binding_treatment": "BWB/Kodaira MODULO only; FAMILY UNDERDETERMINED until a native multiplicity theorem."
+  },
+  {
+   "id": "AD-120",
+   "question": "Event rank: keep one-dimension-per-fold as hard core?",
+   "answer": "NO - reclassify as OPEN_HYPOTHESIS_RANK_ONE (author directive 19 Dec 2026)",
+   "consequence": "Locality, asynchronous reduction and the saturation principle preserved; AD-54 narrowed (k->k-1 is the r=1 instance of F_{k,r,E}); AD-59 superseded (rank-r events first-class hypotheses, per path); endpoint r <= k-4 is a terminal constraint only. Central objective: determine r_max(k) and the conditions governing r via Paths A-D.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19",
+   "binding_treatment": "OPEN_HYPOTHESIS_RANK_ONE: locality, asynchrony, saturation retained; AD-54 narrowed to the r = 1 instance; AD-59 superseded; no assumed event rank."
+  },
+  {
+   "id": "AD-121",
+   "question": "Dimension convention",
+   "answer": "YES: D = k spacetime; n = k-1 spatial; initial spatial boundary dimension k-2; alternative source reading reported separately with dimensionally correct spacetime Newton-constant index; literal source indices quoted without amendment.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19 (S92 prompt §2.3)"
+  },
+  {
+   "id": "AD-122",
+   "question": "KK relation",
+   "answer": "YES, CONDITIONAL / EXTERNAL_STANDARD: G_{D-r} = G_D / Vol_r(F) only with compactification topology, fibre, normalisation and induced measure stated; r = 1 length = compact fibre circumference; extent / diameter / mean width are not automatically that circumference; all consequences conditional.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19 (S92 prompt §2.3)"
+  },
+  {
+   "id": "AD-123",
+   "question": "Gradient flow",
+   "answer": "YES, CANDIDATE ONLY: gradients of F[dV] or I_k evaluated as candidate dynamics, kept separate; cannot change the native Path A verdict.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19 (S92 prompt §2.3)"
+  },
+  {
+   "id": "AD-124",
+   "question": "Entropy",
+   "answer": "S conserved as total information; f_j is only the fraction transferred from the active to the residue sector; f_j symbolic.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19 (S92 prompt §2.3)"
+  },
+  {
+   "id": "AD-125",
+   "question": "Physical plane to Q",
+   "answer": "YES, investigate: native typed, field-compatible, equivariant map required; no identification by equal dimension or by the name D_FOLD.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19 (S92 prompt §2.3)"
+  },
+  {
+   "id": "AD-126",
+   "question": "Direct/sequential equivalence",
+   "answer": "REVISE: ~outcome for physical outcome / irreducibility, ~history for complete event history, counts and intermediate records; Rule 73 uses outcome equivalence only.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19 (S92 prompt §2.3)"
+  },
+  {
+   "id": "AD-127",
+   "question": "Local event map",
+   "answer": "YES: a generic physical event is local to a neighbourhood with chart / overlap / gluing compatibility; whole-body Euclidean projection is a finite-model special case only.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19 (S92 prompt §2.3)"
+  },
+  {
+   "id": "AD-128",
+   "question": "Cascade length versus event rank",
+   "answer": "YES: m_cascade for sequential rank-one stages, r_direct for one-trigger rank; never identified.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19 (S92 prompt §2.3)"
+  },
+  {
+   "id": "AD-129",
+   "question": "Occupancy tensor type",
+   "answer": "YES: exact source contraction, tensor type, symmetry / self-adjointness, finiteness and PSD established separately before positivity, monotonicity or cluster statistics.",
+   "status": "ANSWERED_BINDING",
+   "origin": "S92",
+   "answered": "2026-12-19 (S92 prompt §2.3)"
+  },
+  {
+   "id": "AD-130",
+   "question": "Spatial tangent structure",
+   "default": "YES: collapse directions lie in a source-native local spatial distribution S_x of rank D-1; if the source does not define it, explicit supplied premise and all rank conclusions conditional; never remove the time direction.",
+   "status": "PENDING_DEFAULT_YES",
+   "origin": "S92"
+  }
+ ],
+ "source_input": "co-scientist-outputs/CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S92.json (workspace) updated with the S92 prompt §2.1-§2.3 answers"
+}

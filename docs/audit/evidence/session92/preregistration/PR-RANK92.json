@@ -1,0 +1,49 @@
+{
+ "id": "PR-RANK92",
+ "task": "T6710",
+ "frozen_before_results": true,
+ "target_rank_supplied": false,
+ "types": {
+  "SpatialTangentSpace": "S_x subset T_x V_D, real, rank n = D - 1, with induced positive metric; source-native status decided at T6716 (AD-130 default: supplied premise if not source-defined)",
+  "PhysicalCollapseSubspace": "real r-plane E subset S_x, 1 <= r <= n (orthogonal projector P_E, P_E^2 = P_E = P_E^T, tr = r)",
+  "AlgebraicFoldPlane": "complex 2-plane Q subset L_x = C^5 (P7); distinct type (Rule 72)",
+  "EventRecord": "(trigger id, support U subset V, E, r = dim E read from the record, pre-state, post-state, residue record, orientation of Lambda^r E)",
+  "EventClass": [
+   "DIRECT (one trigger, one E, one record)",
+   "SEQUENTIAL (ordered list of records, each its own trigger)",
+   "UNRESOLVED_SEQUENTIAL (several records whose order is not fixed by tau_local; retains all records)"
+  ],
+  "LocalEventMap": "F_{U,E}: support U with chart phi: U -> R^n, update inside U, identity outside U; global Euclidean projection = special case U = V for declared finite models"
+ },
+ "outcome_equivalence": [
+  "body / local state (K up to the declared identification of the post space)",
+  "mu (pushforward measure)",
+  "covariance and higher moments",
+  "orientation of Lambda^R E_total",
+  "actual residual stabiliser",
+  "residue partition (sector content)",
+  "total geometric defect R_total",
+  "endpoint status"
+ ],
+ "history_equivalence": "outcome invariants + ordered event records + N_events, n_retrig, n_enc, n_large, n_peaks + intermediate states",
+ "coarser": [
+  "GEOMETRY_ONLY (K and E_total)",
+  "GEOMETRY_MEASURE (K, mu)"
+ ],
+ "irreducibility": "direct record e is outcome-irreducible iff for every admissible sequential history h with R_total(h) = dim E_e (every intermediate state passes trigger, selector, locality and update) h is not ~outcome e; a difference in N_events alone is never a witness",
+ "orientation_forgetting": "(ordered frame signs eps in {+-1}^r, permutation sigma) -> (prod eps) sgn(sigma) (orientation of Lambda^r E); non-orthogonal transported frames add sign det(Gram-Schmidt change)",
+ "six_quantities": [
+  "n_geom(e) = dim E_e",
+  "n_enc",
+  "n_large",
+  "n_retrig",
+  "N_events",
+  "n_peaks"
+ ],
+ "R_total": "sum_e n_geom(e)",
+ "composition": {
+  "quotient": "V -> V/E1 -> (V/E1)/E2bar = V/(E1 + E2) with E2bar the image of the lifted E2",
+  "orthogonal": "P_{E2'} after P_{E1} equals P_{(E1+E2)^perp-complement} only if E2 subset E1^perp (induced metric)",
+  "counterexample": "R^2, E1 = span(1,0), E2 = span(1,1)"
+ }
+}

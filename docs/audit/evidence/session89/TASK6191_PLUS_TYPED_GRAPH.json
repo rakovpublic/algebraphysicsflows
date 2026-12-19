@@ -171,52 +171,64 @@
  ],
  "diagram": [
   {
-   "arrow": "B89 -> oriented A1 edge",
-   "status": "CONDITIONAL"
+   "arrow": "TransitionState->selector",
+   "status": "CONDITIONAL/READING",
+   "literal_in_java": false
   },
   {
-   "arrow": "oriented edge -> endpoint cut [1:-5]/[5:-1]",
-   "status": "UNDERDETERMINED"
+   "arrow": "selector->update",
+   "status": "UNDERDETERMINED",
+   "literal_in_java": false
   },
   {
-   "arrow": "cut -> SM16 per orientation",
-   "status": "CONDITIONAL"
+   "arrow": "update->retrigger",
+   "status": "CONDITIONAL/READING",
+   "literal_in_java": false
   },
   {
-   "arrow": "S-FRAME selector -> fold plane",
-   "status": "NOT_DERIVED"
+   "arrow": "retrigger->history",
+   "status": "PATH_DEPENDENT/NO_GO_SCOPED",
+   "literal_in_java": false
   },
   {
-   "arrow": "fold plane -> two-fold A1 edge",
-   "status": "CONDITIONAL"
+   "arrow": "history->D_FOLD",
+   "status": "CONDITIONAL/READING",
+   "literal_in_java": false
   },
   {
-   "arrow": "update F_UPDATE -> next selector",
-   "status": "DERIVED"
+   "arrow": "D_FOLD->two-fold A1 edge",
+   "status": "PROVEN",
+   "literal_in_java": true
   },
   {
-   "arrow": "retrigger -> cascade continuation",
-   "status": "CONDITIONAL"
+   "arrow": "history->orientation",
+   "status": "CONDITIONAL/READING",
+   "literal_in_java": true
   },
   {
-   "arrow": "history -> plane (H_UNIQUE)",
-   "status": "DERIVED"
+   "arrow": "coherence->NPU/A3",
+   "status": "PROVEN",
+   "literal_in_java": false
   },
   {
-   "arrow": "D_FOLD -> plane at A1",
-   "status": "DERIVED"
+   "arrow": "oriented edge->LOCAL SM",
+   "status": "PROVEN",
+   "literal_in_java": false
   },
   {
-   "arrow": "coherence -> NPU/A3",
-   "status": "NOT_DERIVED"
+   "arrow": "LOCAL->gauge field",
+   "status": "PATH_DEPENDENT/NO_GO_SCOPED",
+   "literal_in_java": false
   },
   {
-   "arrow": "fold transport -> X_GAUGE connection",
-   "status": "NO_GO_SCOPED"
+   "arrow": "LOCAL->Higgs/Yukawa",
+   "status": "NOT_DERIVED",
+   "literal_in_java": true
   },
   {
-   "arrow": "families -> F (3)",
-   "status": "UNDERDETERMINED"
+   "arrow": "LOCAL->family",
+   "status": "UNDERDETERMINED",
+   "literal_in_java": true
   }
  ]
 }

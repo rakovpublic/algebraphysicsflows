@@ -1,0 +1,135 @@
+{
+ "session": 90,
+ "git": {
+  "origin": "ef199e8a49b26d3554a712a000dd391418e4354e",
+  "s89_final": "86d1dc098bda4c1dd9dda2419fd2bfdc668f6c5b",
+  "s89_tree": "742692114c23915a083f4591d950f1e64d87cf1f",
+  "merge_base": "90169fc3",
+  "diverged": "54/1",
+  "merge": "4b4a297d4eda8ce51fa9d2371e9f95b1fc7f0f96",
+  "bundle_sha256": "aa5e3e1b0165842d2c763bb37a96739d2d86ed509a4ea05a2ccc766d3dfea7f5"
+ },
+ "maven": {
+  "focused": {
+   "summary": "Tests run 14, Failures 0, Errors 0, Skipped 0, EXIT 0",
+   "tests": 14,
+   "failures": 0,
+   "errors": 0,
+   "per_class": [
+    {
+     "class": "mathematics.jordan.Session89CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session90CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.ConcreteAlgebrasTest",
+     "tests": 1,
+     "failures": 0,
+     "errors": 0
+    }
+   ],
+   "command": "mvn -o test -Dtest=Session90CriticalDerivationTest,Session89CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine=-Xmx5g"
+  },
+  "regression": {
+   "summary": "Tests run 78, Failures 0, Errors 0, Skipped 0, EXIT 0",
+   "tests": 78,
+   "failures": 0,
+   "errors": 0,
+   "per_class": [
+    {
+     "class": "mathematics.jordan.Session88CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session86CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session89CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session83CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session82CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session90CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session81CriticalDerivationTest",
+     "tests": 11,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session84CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session80CriticalDerivationTest",
+     "tests": 9,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.jordan.Session85CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0
+    },
+    {
+     "class": "mathematics.ConcreteAlgebrasTest",
+     "tests": 1,
+     "failures": 0,
+     "errors": 0
+    }
+   ],
+   "command": "mvn -o test -Dtest=Session8*CriticalDerivationTest,Session90CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest -DargLine='-Xmx5g'",
+   "elapsed_s": 807
+  },
+  "jdk": "17.0.21.1",
+  "maven": "3.9.11",
+  "preexisting_failure": "ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues NPE at :516 (also on the S88 base; not in these runs)"
+ },
+ "s89": {
+  "check": "27/27 PASS",
+  "verify": "12/12 PASS; mutants killed 22/22; CI_NOT_RUN"
+ },
+ "lean": {
+  "version": "4.15.0",
+  "mathlib": "NOT_INSTALLED",
+  "certificates_exit": 0,
+  "theorems": 12,
+  "negative_exits": [
+   1,
+   1
+  ]
+ },
+ "export_elapsed_ms": 20129
+}
