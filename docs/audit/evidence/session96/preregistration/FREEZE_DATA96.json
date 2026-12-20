@@ -1,0 +1,70 @@
+{
+ "task": "T7391",
+ "frozen_before_results": true,
+ "ref": "S96-MERGE",
+ "native_fixtures": {
+  "stars": "84-star census (Session84Base)",
+  "graph": "S95 holonomy graph: 81 vertices, 129 edges, 94 triangles, 63 fundamental cycles, 17 components",
+  "boxes": "5 exact rational boxes (CCDRBoxFoldGeometry) for the coarea regression",
+  "CC": "one-generation CC triple (Session95Spectral.cc, KO 6, generic Yukawa + Majorana)",
+  "E8": "inner Z5 grading of E8 (g0 roots 40, g1 roots 50) as in S95"
+ },
+ "test_fixtures": "symmetric rational matrices for the Rayleigh / Davis-Kahan / projection checks are test fixtures, not CCDR state data",
+ "generator_blobs": {
+  "groupimp/src/main/java/mathematics/jordan/Session95Spectral.java": "7679f5aea6c929d42e53ed3da69071be7d85f5dc",
+  "groupimp/src/main/java/mathematics/jordan/Session94Spectral.java": "f2dfd340322eff9fd38a924d34353823cda6b81b",
+  "groupimp/src/main/java/mathematics/jordan/Session84Base.java": "89fa155544beb6ba861d709cc523fb8e6cab664f",
+  "groupimp/src/main/java/mathematics/jordan/Session95Terminal.java": "f9f3fb32e486a60a991d3404d2548c591dc72020",
+  "groupimp/src/main/java/mathematics/topology/CCDRBoxFoldGeometry.java": "99fcc9e569efc074feb5c66a082c6a546f25c280",
+  "docs/audit/evidence/session95/TASK7211_PLUS_OPS_ROWS.json": "9d3bfc9cfeb2f5b5dcb84446c08f391ec1d401f2",
+  "CCDR_v7_10_EN.docx": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3"
+ },
+ "S95_op_rows_sha256": {
+  "groupoid-95": "ece1c80c50c11dcaf182d2d10fda5ed9701102547cec9cf086724c73cc96a938",
+  "wedderburn-95": "e14b0f440ed6f8e441cc9dc4494948129078cfde3186308b92f54873d4b7f523",
+  "hhold-95": "2e77d6c5e3fb1b87fcd57b7e2c641ea881a05a0c5b871b9aa7ce07248ba67083",
+  "gluing-95": "217e7ded564861906eff9ff0d5181996ee7bb8563ef3622fb756aa18cb09199b",
+  "dirichlet-95": "aa8c8979819b693035785f7a028ed669a5015f0ba13864f751e7ab636b14b8ce",
+  "plucker-95": "fe9f88e2f9d67482975cb2e62eec3d6bfbb9141f34ea2eb864af655da2f5a689",
+  "incidence-95": "92a62feb6bafabbe067800ef93551baef78ba182161976e22863eddd06849cdc",
+  "characters-95": "aba2e9c215b8eb88acaf10fe5d45761e040d66046d2888d61ad2a025aa48c5a0",
+  "nullcone-95": "9484c40ce29f56bc5250a450a98bb7222f54fd811c61460ea11f1ab8bd7000cb",
+  "traces-95": "4b66262beced5c700cc3ff4f67f4d51a1fc1c8c3b6e21cb36abfd66207f045c0",
+  "peirce-95": "40da20aab10e3b6cc588f0fb2880759ace91348f83b2c68ccfb199876b58be18",
+  "closures-95": "80476dc45e2e9301c8ad10cd60e89a5106af674c9d5eeb914d47dd6c3cdf0267",
+  "tannaka-95": "bc7d278ba8cd4445e6c013b87686366c5910f6ef8710b4730652676de2558a5b",
+  "hiso-95": "3ebea213d108e2af3e9af771e8939386974ead416134eb1b1b4a346776e13ebf",
+  "fluct-95": "c1702c1e3ad673c4fc53b3eb237cfbe671967b5806a528d6fc06f4d9a055b595",
+  "joint-95": "b0c8945463b17d79735f131e79bc571fe5a40384d412ae9b073c523a56968a63",
+  "orientation-95": "a2fffc1afb4897ad79bcfef90aed47dbb277f20f19457738abc2073263df7c77",
+  "dirac-95": "96ee301c65685fbeaf796bfdab3944b5d60c32ab6bf08c35e2255fbeeec9b000",
+  "quiver-95": "4711bf8aac6ded7f7c7d2e33b63660b9060036ede3bab6fb51b45fc3d3ff7e72",
+  "homog-95": "57f3312fcbf988fce6845c1dece559b1b10c2ffb0e594a0aac89059ff49a90b0",
+  "modes-95": "a4bef297ccc5b99f99d62150a937555ee326081d1ba7668e276cff148f8db39d",
+  "postevent-95": "68b37046332e5843e9b833f9648e4b05d27b89834c912da04b971c6bb82b0d62",
+  "transfer-95": "d9ece3b35590cfc9e6304ce5d7a4e1e036c58b9cffccbe42c64153cce5c87cba",
+  "quotient-95": "6d375db9b406115a2c8b8fa4635190dd059f6c4b12b39f73a82a70ad1b712bbd",
+  "e8-supports-95": "322c92422d467ed71dc01b8e97d44a7df5a7ed5f8275c4009e357ca0ca1e365a",
+  "provenance-95": "a291ddc502ddce0f5008c1c059752f7d39335ec2e0b6a8dc0b2121a5aa39dc40",
+  "gate-95": "456101491feff42f597db6cd2122ac9b8e056ad6b8f3c490d0d47667b97db797",
+  "diagram-95": "a82c96846f0c432d5be730e326d2cfc7a30b62c5dcaff8727f4042424e9a0fd3",
+  "export-session95": "4b28eb6c0b27195804919eef3db035305e11791a7f004f15e53d7911e813e003"
+ },
+ "source_quotes": {
+  "CCDR_v7_10": {
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "occupancy_rule": {
+    "line": 239,
+    "text": "3.7.2 The least-matter-occupancy selection rule (equivalence to lowest area-to-volume)"
+   },
+   "occupancy_definition": {
+    "line": 243,
+    "text": "Directional occupancy. Resolve the entropic content of §1.1 along each candidate direction. The occupancy of direction e_a in V_k is"
+   },
+   "gamma_RS": {
+    "line": 123,
+    "text": "For roughly spherical V_5 with characteristic radius R, A_4D ~ R⁴ and Volume ~ R⁵. Assuming entropy content scales with volume, the trigger condition R_trigger ~ G_5 × ρ_pre-Bang. In Randall–Sundrum-type embeddings G_5 ~ G_4/k_RS with k_RS the inverse warp scale; for k_RS ~ TeV, R_trigger ~ 10⁻²² m — well above the 5D Planck length. The 5 → 4 trigger fires in the semiclassical regime, not deep quantum gravity. This is reassuring for the framework’s internal consistency — CCDR’s calculations need not invoke unknown quantum-gravity corrections to describe the Big Bang."
+   }
+  }
+ }
+}

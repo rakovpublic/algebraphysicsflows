@@ -4073,4 +4073,78 @@ public final class DAOModuleFlow {
         return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.export-session95");
     }
     // Session 95 typed flows END
+    // Session 96 typed flows BEGIN
+    public static IAlgebraFlow<RationalMatrix> foldOccupancy96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-occupancy-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldProjection96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-projection-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldRayleigh96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-rayleigh-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldStability96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-stability-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldCascade96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-cascade-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldTransition96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-transition-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> qGenerator96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.q-generator-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> qGluing96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.q-gluing-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> a3Kempf96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.a3-kempf-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> comparatorCc0896(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.comparator-cc08-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> comparatorCcm0796(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.comparator-ccm07-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> comparatorNative96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.comparator-native-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldChirality96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.fold-chirality-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> e8SupportEnumerate(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.e8-support-enumerate");
+    }
+    public static IAlgebraFlow<RationalMatrix> e8SupportIndependent(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.e8-support-independent");
+    }
+    public static IAlgebraFlow<RationalMatrix> e8VinbergCarrier(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.e8-vinberg-carrier");
+    }
+    public static IAlgebraFlow<RationalMatrix> provenance96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.provenance-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> gate96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.gate-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> diagram96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.diagram-96");
+    }
+    public static IAlgebraFlow<RationalMatrix> exportSession96(ConcreteMathematics m,RationalVector v) {
+        return m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath.export-session96");
+    }
+    public static IAlgebraFlow<mathematics.jordan.OccupancyTensor> foldOccupancyTensor(ConcreteMathematics m,RationalMatrix u) {
+        return m.flow(m.rectangularMatrices,Collections.singletonList(u)).performAlgebraTransfer("CCDRFinitePath.fold-occupancy-tensor");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldRayleighCertificate(ConcreteMathematics m,RationalMatrix u) {
+        return foldOccupancyTensor(m,u).performAlgebraTransfer("CCDRFinitePath.fold-rayleigh-certificate");
+    }
+    public static IAlgebraFlow<mathematics.jordan.FoldDirection> foldDirectionLine(ConcreteMathematics m,RationalMatrix u) {
+        return foldOccupancyTensor(m,u).performAlgebraTransfer("CCDRFinitePath.fold-direction-line");
+    }
+    public static IAlgebraFlow<RationalMatrix> foldDirectionCertificate(ConcreteMathematics m,RationalMatrix u) {
+        return foldDirectionLine(m,u).performAlgebraTransfer("CCDRFinitePath.fold-direction-certificate");
+    }
+    // Session 96 typed flows END
 }

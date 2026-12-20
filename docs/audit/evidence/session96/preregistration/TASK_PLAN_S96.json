@@ -1,0 +1,3383 @@
+{
+ "task": "T7389",
+ "tasks": [
+  {
+   "task": "T7381",
+   "star": true,
+   "title": "Live repository preflight",
+   "block": "A",
+   "deps": [],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7382",
+   "star": true,
+   "title": "S95 bundle verification",
+   "block": "A",
+   "deps": [
+    7381
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7383",
+   "star": true,
+   "title": "S95 source/audit input recovery",
+   "block": "A",
+   "deps": [
+    7382
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7384",
+   "star": true,
+   "title": "Public-tree reconciliation",
+   "block": "A",
+   "deps": [
+    7383
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7385",
+   "star": true,
+   "title": "S95 regression reproduction",
+   "block": "A",
+   "deps": [
+    7384
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7386",
+   "star": true,
+   "title": "AD ledger",
+   "block": "A",
+   "deps": [
+    7385
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7387",
+   "star": true,
+   "title": "Rulebook merge",
+   "block": "A",
+   "deps": [
+    7386
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7388",
+   "star": true,
+   "title": "Mathematical correction register",
+   "block": "A",
+   "deps": [
+    7387
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7389",
+   "star": true,
+   "title": "Task and evidence preregistration",
+   "block": "A",
+   "deps": [
+    7388
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7390",
+   "star": true,
+   "title": "Architecture inventory",
+   "block": "A",
+   "deps": [
+    7389
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7391",
+   "star": true,
+   "title": "Data fixture freeze",
+   "block": "A",
+   "deps": [
+    7390
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7392",
+   "star": true,
+   "title": "Units and convention preregistration",
+   "block": "A",
+   "deps": [
+    7391
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7393",
+   "star": true,
+   "title": "Provenance schema",
+   "block": "A",
+   "deps": [
+    7392
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7394",
+   "star": true,
+   "title": "PREREG commit",
+   "block": "A",
+   "deps": [
+    7393
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7395",
+   "star": true,
+   "title": "A-block stop gate",
+   "block": "A",
+   "deps": [
+    7394
+   ],
+   "schema": "preregistration JSON/MD under docs/audit (no result)"
+  },
+  {
+   "task": "T7396",
+   "star": true,
+   "title": "Occupancy carrier",
+   "block": "B",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7397",
+   "star": true,
+   "title": "Moment kernel definition",
+   "block": "B",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7398",
+   "star": true,
+   "title": "Origin and normalization",
+   "block": "B",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7399",
+   "star": true,
+   "title": "Raw-moment additivity",
+   "block": "B",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7400",
+   "star": true,
+   "title": "Central-moment parallel-axis law",
+   "block": "B",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7401",
+   "star": true,
+   "title": "Dimensional audit",
+   "block": "B",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7402",
+   "star": true,
+   "title": "Positivity audit",
+   "block": "B",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7403",
+   "star": true,
+   "title": "Frame covariance",
+   "block": "B",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7404",
+   "star": true,
+   "title": "Exact occupancy regression",
+   "block": "B",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7405",
+   "star": true,
+   "title": "Ellipsoid projection volume theorem",
+   "block": "B",
+   "deps": [
+    7394,
+    7396,
+    7397,
+    7398,
+    7399,
+    7400,
+    7401,
+    7402,
+    7403,
+    7404
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7406",
+   "star": true,
+   "title": "Projected shape matrix",
+   "block": "B",
+   "deps": [
+    7394,
+    7396,
+    7397,
+    7398,
+    7399,
+    7400,
+    7401,
+    7402,
+    7403,
+    7404
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7407",
+   "star": true,
+   "title": "Boundary-measure counterexample",
+   "block": "B",
+   "deps": [
+    7394,
+    7396,
+    7397,
+    7398,
+    7399,
+    7400,
+    7401,
+    7402,
+    7403,
+    7404
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7408",
+   "star": true,
+   "title": "Proposed scalar Phi audit",
+   "block": "B",
+   "deps": [
+    7394,
+    7396,
+    7397,
+    7398,
+    7399,
+    7400,
+    7401,
+    7402,
+    7403,
+    7404
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7409",
+   "star": true,
+   "title": "Shape functional definition",
+   "block": "B",
+   "deps": [
+    7394,
+    7405,
+    7406,
+    7407,
+    7408
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7410",
+   "star": true,
+   "title": "Rayleigh–Ritz identity",
+   "block": "B",
+   "deps": [
+    7394,
+    7405,
+    7406,
+    7407,
+    7408
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7411",
+   "star": true,
+   "title": "Equality locus",
+   "block": "B",
+   "deps": [
+    7394,
+    7405,
+    7406,
+    7407,
+    7408
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7412",
+   "star": true,
+   "title": "Degenerate minimum",
+   "block": "B",
+   "deps": [
+    7394,
+    7405,
+    7406,
+    7407,
+    7408
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7413",
+   "star": true,
+   "title": "Candidate direction object",
+   "block": "B",
+   "deps": [
+    7394,
+    7405,
+    7406,
+    7407,
+    7408
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7414",
+   "star": true,
+   "title": "Line versus vector",
+   "block": "B",
+   "deps": [
+    7394,
+    7405,
+    7406,
+    7407,
+    7408
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7415",
+   "star": true,
+   "title": "Native update-law inventory",
+   "block": "B",
+   "deps": [
+    7394,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7416",
+   "star": true,
+   "title": "Mode-to-direction bridge",
+   "block": "B",
+   "deps": [
+    7394,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7417",
+   "star": true,
+   "title": "Eigenmode classification",
+   "block": "B",
+   "deps": [
+    7394,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7418",
+   "star": true,
+   "title": "Deformation families",
+   "block": "B",
+   "deps": [
+    7394,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7419",
+   "star": true,
+   "title": "Curvature coefficient audit",
+   "block": "B",
+   "deps": [
+    7394,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7420",
+   "star": true,
+   "title": "Gamma relation",
+   "block": "B",
+   "deps": [
+    7394,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7421",
+   "star": true,
+   "title": "Shape Hessian",
+   "block": "B",
+   "deps": [
+    7394,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7422",
+   "star": true,
+   "title": "Morse hypotheses",
+   "block": "B",
+   "deps": [
+    7394,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7423",
+   "star": true,
+   "title": "Matrix-space multiplicity codimension",
+   "block": "B",
+   "deps": [
+    7394,
+    7415,
+    7416,
+    7417,
+    7418,
+    7419,
+    7420,
+    7421,
+    7422
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7424",
+   "star": true,
+   "title": "Pullback genericity",
+   "block": "B",
+   "deps": [
+    7394,
+    7415,
+    7416,
+    7417,
+    7418,
+    7419,
+    7420,
+    7421,
+    7422
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7425",
+   "star": true,
+   "title": "Davis–Kahan bound",
+   "block": "B",
+   "deps": [
+    7394,
+    7415,
+    7416,
+    7417,
+    7418,
+    7419,
+    7420,
+    7421,
+    7422
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7426",
+   "star": true,
+   "title": "Local selector stability",
+   "block": "B",
+   "deps": [
+    7394,
+    7415,
+    7416,
+    7417,
+    7418,
+    7419,
+    7420,
+    7421,
+    7422
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7427",
+   "star": true,
+   "title": "Initial versus recursive flag",
+   "block": "B",
+   "deps": [
+    7394,
+    7423,
+    7424,
+    7425,
+    7426
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7428",
+   "star": true,
+   "title": "Cascade commutation",
+   "block": "B",
+   "deps": [
+    7394,
+    7423,
+    7424,
+    7425,
+    7426
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7429",
+   "star": true,
+   "title": "Rank and saturation separation",
+   "block": "B",
+   "deps": [
+    7394,
+    7423,
+    7424,
+    7425,
+    7426
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7430",
+   "star": true,
+   "title": "Fold-direction terminal",
+   "block": "B",
+   "deps": [
+    7394,
+    7396,
+    7397,
+    7398,
+    7399,
+    7400,
+    7401,
+    7402,
+    7403,
+    7404,
+    7405,
+    7406,
+    7407,
+    7408,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414,
+    7415,
+    7416,
+    7417,
+    7418,
+    7419,
+    7420,
+    7421,
+    7422,
+    7423,
+    7424,
+    7425,
+    7426,
+    7427,
+    7428,
+    7429
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-occupancy-96",
+    "fold-projection-96",
+    "fold-rayleigh-96",
+    "fold-stability-96",
+    "fold-cascade-96",
+    "fold-occupancy-tensor",
+    "fold-rayleigh-certificate",
+    "fold-direction-line",
+    "fold-direction-certificate",
+    "fold-occupancy-moment"
+   ]
+  },
+  {
+   "task": "T7431",
+   "star": true,
+   "title": "Source chi definition",
+   "block": "C",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7432",
+   "star": true,
+   "title": "Gamma dimensions",
+   "block": "C",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7433",
+   "star": true,
+   "title": "Coarea convention",
+   "block": "C",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7434",
+   "star": true,
+   "title": "Box pre-event derivation",
+   "block": "C",
+   "deps": [
+    7394,
+    7431,
+    7432,
+    7433
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7435",
+   "star": true,
+   "title": "Box post-event derivation",
+   "block": "C",
+   "deps": [
+    7394,
+    7431,
+    7432,
+    7433
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7436",
+   "star": true,
+   "title": "Corrected quotient ratio",
+   "block": "C",
+   "deps": [
+    7394,
+    7431,
+    7432,
+    7433
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7437",
+   "star": true,
+   "title": "Alternative fixed-density convention",
+   "block": "C",
+   "deps": [
+    7394,
+    7431,
+    7432,
+    7433
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7438",
+   "star": true,
+   "title": "Exact box regression",
+   "block": "C",
+   "deps": [
+    7394,
+    7434,
+    7435,
+    7436,
+    7437
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7439",
+   "star": true,
+   "title": "Native update operator",
+   "block": "C",
+   "deps": [
+    7394,
+    7438
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7440",
+   "star": true,
+   "title": "One-dimension-at-a-time check",
+   "block": "C",
+   "deps": [
+    7394,
+    7438
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7441",
+   "star": true,
+   "title": "Local saturation condition",
+   "block": "C",
+   "deps": [
+    7394,
+    7438
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7442",
+   "star": true,
+   "title": "Regional event",
+   "block": "C",
+   "deps": [
+    7394,
+    7438
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7443",
+   "star": true,
+   "title": "Re-trigger conditions",
+   "block": "C",
+   "deps": [
+    7394,
+    7438
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7444",
+   "star": true,
+   "title": "Residue fraction",
+   "block": "C",
+   "deps": [
+    7394,
+    7438
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7445",
+   "star": true,
+   "title": "Termination threshold",
+   "block": "C",
+   "deps": [
+    7394,
+    7438
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7446",
+   "star": true,
+   "title": "Sequential versus direct quotient",
+   "block": "C",
+   "deps": [
+    7394,
+    7439,
+    7440,
+    7441,
+    7442,
+    7443,
+    7444,
+    7445
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7447",
+   "star": true,
+   "title": "Confluence",
+   "block": "C",
+   "deps": [
+    7394,
+    7439,
+    7440,
+    7441,
+    7442,
+    7443,
+    7444,
+    7445
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7448",
+   "star": true,
+   "title": "CDT transfer gap",
+   "block": "C",
+   "deps": [
+    7394,
+    7439,
+    7440,
+    7441,
+    7442,
+    7443,
+    7444,
+    7445
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7449",
+   "star": true,
+   "title": "Perturbed event stability",
+   "block": "C",
+   "deps": [
+    7394,
+    7439,
+    7440,
+    7441,
+    7442,
+    7443,
+    7444,
+    7445
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7450",
+   "star": true,
+   "title": "Transition terminal",
+   "block": "C",
+   "deps": [
+    7394,
+    7431,
+    7432,
+    7433,
+    7434,
+    7435,
+    7436,
+    7437,
+    7438,
+    7439,
+    7440,
+    7441,
+    7442,
+    7443,
+    7444,
+    7445,
+    7446,
+    7447,
+    7448,
+    7449
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-transition-96",
+    "fold-coarea-law"
+   ]
+  },
+  {
+   "task": "T7451",
+   "star": true,
+   "title": "Q input carrier",
+   "block": "D",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7452",
+   "star": true,
+   "title": "Local generator construction",
+   "block": "D",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7453",
+   "star": true,
+   "title": "Self-adjointness",
+   "block": "D",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7454",
+   "star": true,
+   "title": "Equivariance",
+   "block": "D",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7455",
+   "star": true,
+   "title": "Gap definition",
+   "block": "D",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7456",
+   "star": true,
+   "title": "Isolated eigenspace",
+   "block": "D",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7457",
+   "star": true,
+   "title": "Gap stability",
+   "block": "D",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7458",
+   "star": true,
+   "title": "Local Q projector",
+   "block": "D",
+   "deps": [
+    7394,
+    7451,
+    7452,
+    7453,
+    7454,
+    7455,
+    7456,
+    7457
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7459",
+   "star": true,
+   "title": "Overlap data",
+   "block": "D",
+   "deps": [
+    7394,
+    7451,
+    7452,
+    7453,
+    7454,
+    7455,
+    7456,
+    7457
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7460",
+   "star": true,
+   "title": "Cocycle condition",
+   "block": "D",
+   "deps": [
+    7394,
+    7451,
+    7452,
+    7453,
+    7454,
+    7455,
+    7456,
+    7457
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7461",
+   "star": true,
+   "title": "Gluing construction",
+   "block": "D",
+   "deps": [
+    7394,
+    7458,
+    7459,
+    7460
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7462",
+   "star": true,
+   "title": "Gluing obstruction",
+   "block": "D",
+   "deps": [
+    7394,
+    7458,
+    7459,
+    7460
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7463",
+   "star": true,
+   "title": "Path-independence",
+   "block": "D",
+   "deps": [
+    7394,
+    7458,
+    7459,
+    7460
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7464",
+   "star": true,
+   "title": "Q versus holonomy plane",
+   "block": "D",
+   "deps": [
+    7394,
+    7458,
+    7459,
+    7460
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7465",
+   "star": true,
+   "title": "Connection compatibility",
+   "block": "D",
+   "deps": [
+    7394,
+    7458,
+    7459,
+    7460
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7466",
+   "star": true,
+   "title": "Tannakian tensor category",
+   "block": "D",
+   "deps": [
+    7394,
+    7461,
+    7462,
+    7463,
+    7464,
+    7465
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7467",
+   "star": true,
+   "title": "Endomorphism algebra",
+   "block": "D",
+   "deps": [
+    7394,
+    7461,
+    7462,
+    7463,
+    7464,
+    7465
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7468",
+   "star": true,
+   "title": "H-ISO branch",
+   "block": "D",
+   "deps": [
+    7394,
+    7461,
+    7462,
+    7463,
+    7464,
+    7465
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7469",
+   "star": true,
+   "title": "Q_ISO versus Q_hol",
+   "block": "D",
+   "deps": [
+    7394,
+    7461,
+    7462,
+    7463,
+    7464,
+    7465
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7470",
+   "star": true,
+   "title": "Native compatibility test",
+   "block": "D",
+   "deps": [
+    7394,
+    7461,
+    7462,
+    7463,
+    7464,
+    7465
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7471",
+   "star": true,
+   "title": "Common-plane criterion",
+   "block": "D",
+   "deps": [
+    7394,
+    7466,
+    7467,
+    7468,
+    7469,
+    7470
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7472",
+   "star": true,
+   "title": "Q-generator countermodels",
+   "block": "D",
+   "deps": [
+    7394,
+    7466,
+    7467,
+    7468,
+    7469,
+    7470
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7473",
+   "star": true,
+   "title": "Typed Q arrow",
+   "block": "D",
+   "deps": [
+    7394,
+    7466,
+    7467,
+    7468,
+    7469,
+    7470
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7474",
+   "star": true,
+   "title": "Q terminal matrix",
+   "block": "D",
+   "deps": [
+    7394,
+    7466,
+    7467,
+    7468,
+    7469,
+    7470
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7475",
+   "star": true,
+   "title": "Q-carrier terminal",
+   "block": "D",
+   "deps": [
+    7394,
+    7451,
+    7452,
+    7453,
+    7454,
+    7455,
+    7456,
+    7457,
+    7458,
+    7459,
+    7460,
+    7461,
+    7462,
+    7463,
+    7464,
+    7465,
+    7466,
+    7467,
+    7468,
+    7469,
+    7470,
+    7471,
+    7472,
+    7473,
+    7474
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "q-generator-96",
+    "q-gluing-96"
+   ]
+  },
+  {
+   "task": "T7476",
+   "star": true,
+   "title": "84-star census",
+   "block": "E",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7477",
+   "star": true,
+   "title": "Torus discrepancy audit",
+   "block": "E",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7478",
+   "star": true,
+   "title": "SL(5) action preregistration",
+   "block": "E",
+   "deps": [
+    7394,
+    7476,
+    7477
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7479",
+   "star": true,
+   "title": "Full instability predicate",
+   "block": "E",
+   "deps": [
+    7394,
+    7476,
+    7477
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7480",
+   "star": true,
+   "title": "Kempf optimal parabolic",
+   "block": "E",
+   "deps": [
+    7394,
+    7478,
+    7479
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7481",
+   "star": true,
+   "title": "Adapted one-parameter subgroups",
+   "block": "E",
+   "deps": [
+    7394,
+    7478,
+    7479
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7482",
+   "star": true,
+   "title": "Kempf filtration",
+   "block": "E",
+   "deps": [
+    7394,
+    7478,
+    7479
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7483",
+   "star": true,
+   "title": "Hesselink strata",
+   "block": "E",
+   "deps": [
+    7394,
+    7478,
+    7479
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7484",
+   "star": true,
+   "title": "Initial versus recursive filtration",
+   "block": "E",
+   "deps": [
+    7394,
+    7480,
+    7481,
+    7482,
+    7483
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7485",
+   "star": true,
+   "title": "Plücker–Gram certificate",
+   "block": "E",
+   "deps": [
+    7394,
+    7480,
+    7481,
+    7482,
+    7483
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7486",
+   "star": true,
+   "title": "Invariant blindness",
+   "block": "E",
+   "deps": [
+    7394,
+    7480,
+    7481,
+    7482,
+    7483
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7487",
+   "star": true,
+   "title": "Incidence covariants",
+   "block": "E",
+   "deps": [
+    7394,
+    7480,
+    7481,
+    7482,
+    7483
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7488",
+   "star": true,
+   "title": "U(5)/Hermitian data",
+   "block": "E",
+   "deps": [
+    7394,
+    7480,
+    7481,
+    7482,
+    7483
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7489",
+   "star": true,
+   "title": "Stabiliser theorem",
+   "block": "E",
+   "deps": [
+    7394,
+    7480,
+    7481,
+    7482,
+    7483
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7490",
+   "star": true,
+   "title": "Descent",
+   "block": "E",
+   "deps": [
+    7394,
+    7484,
+    7485,
+    7486,
+    7487,
+    7488,
+    7489
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7491",
+   "star": true,
+   "title": "Candidate selector",
+   "block": "E",
+   "deps": [
+    7394,
+    7484,
+    7485,
+    7486,
+    7487,
+    7488,
+    7489
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7492",
+   "star": true,
+   "title": "Falsification suite",
+   "block": "E",
+   "deps": [
+    7394,
+    7484,
+    7485,
+    7486,
+    7487,
+    7488,
+    7489
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7493",
+   "star": true,
+   "title": "Native status",
+   "block": "E",
+   "deps": [
+    7394,
+    7484,
+    7485,
+    7486,
+    7487,
+    7488,
+    7489
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7494",
+   "star": true,
+   "title": "A3 decision",
+   "block": "E",
+   "deps": [
+    7394,
+    7484,
+    7485,
+    7486,
+    7487,
+    7488,
+    7489
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7495",
+   "star": true,
+   "title": "A3/Kempf terminal",
+   "block": "E",
+   "deps": [
+    7394,
+    7476,
+    7477,
+    7478,
+    7479,
+    7480,
+    7481,
+    7482,
+    7483,
+    7484,
+    7485,
+    7486,
+    7487,
+    7488,
+    7489,
+    7490,
+    7491,
+    7492,
+    7493,
+    7494
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "a3-kempf-96"
+   ]
+  },
+  {
+   "task": "T7496",
+   "star": true,
+   "title": "Comparator branch types",
+   "block": "F",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7497",
+   "star": true,
+   "title": "CC08 initial triple",
+   "block": "F",
+   "deps": [
+    7394,
+    7496
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7498",
+   "star": true,
+   "title": "CC08 grading stage",
+   "block": "F",
+   "deps": [
+    7394,
+    7496,
+    7497
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7499",
+   "star": true,
+   "title": "CC08 order-one subalgebra",
+   "block": "F",
+   "deps": [
+    7394,
+    7496,
+    7498
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7500",
+   "star": true,
+   "title": "CC08 finite data",
+   "block": "F",
+   "deps": [
+    7394,
+    7496,
+    7499
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7501",
+   "star": true,
+   "title": "CCM07 A_LR stage",
+   "block": "F",
+   "deps": [
+    7394,
+    7496
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7502",
+   "star": true,
+   "title": "CCM07 bimodule",
+   "block": "F",
+   "deps": [
+    7394,
+    7496,
+    7501
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7503",
+   "star": true,
+   "title": "CCM07 off-diagonal T",
+   "block": "F",
+   "deps": [
+    7394,
+    7496,
+    7502
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7504",
+   "star": true,
+   "title": "CCM07 maximal A(T)",
+   "block": "F",
+   "deps": [
+    7394,
+    7496,
+    7503
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7505",
+   "star": true,
+   "title": "Generation count input audit",
+   "block": "F",
+   "deps": [
+    7394,
+    7496,
+    7504
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7506",
+   "star": true,
+   "title": "Comparator-stage separation",
+   "block": "F",
+   "deps": [
+    7394,
+    7500,
+    7505
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7507",
+   "star": true,
+   "title": "Native finite algebra candidates",
+   "block": "F",
+   "deps": [
+    7394,
+    7475,
+    7495,
+    7506
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7508",
+   "star": true,
+   "title": "Representation and multiplicity",
+   "block": "F",
+   "deps": [
+    7394,
+    7475,
+    7495,
+    7506
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7509",
+   "star": true,
+   "title": "First-order condition",
+   "block": "F",
+   "deps": [
+    7394,
+    7475,
+    7495,
+    7506
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7510",
+   "star": true,
+   "title": "Real structure and grading",
+   "block": "F",
+   "deps": [
+    7394,
+    7475,
+    7495,
+    7506
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7511",
+   "star": true,
+   "title": "D_F constraints",
+   "block": "F",
+   "deps": [
+    7394,
+    7475,
+    7495,
+    7506
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7512",
+   "star": true,
+   "title": "Higgs/fluctuation module",
+   "block": "F",
+   "deps": [
+    7394,
+    7475,
+    7495,
+    7506
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7513",
+   "star": true,
+   "title": "Yukawa and family status",
+   "block": "F",
+   "deps": [
+    7394,
+    7475,
+    7495,
+    7506
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7514",
+   "star": true,
+   "title": "Cross-branch comparison",
+   "block": "F",
+   "deps": [
+    7394,
+    7475,
+    7495,
+    7506
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7515",
+   "star": true,
+   "title": "Spectral comparator terminal",
+   "block": "F",
+   "deps": [
+    7394,
+    7496,
+    7497,
+    7498,
+    7499,
+    7500,
+    7501,
+    7502,
+    7503,
+    7504,
+    7505,
+    7506,
+    7507,
+    7508,
+    7509,
+    7510,
+    7511,
+    7512,
+    7513,
+    7514
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "comparator-cc08-96",
+    "comparator-ccm07-96",
+    "comparator-native-96"
+   ]
+  },
+  {
+   "task": "T7516",
+   "star": true,
+   "title": "Fold orientation carrier",
+   "block": "G",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7517",
+   "star": true,
+   "title": "Clifford dimension audit",
+   "block": "G",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7518",
+   "star": true,
+   "title": "Pin/spin lift",
+   "block": "G",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7519",
+   "star": true,
+   "title": "Fixed-point geometry",
+   "block": "G",
+   "deps": [
+    7394,
+    7516,
+    7517,
+    7518
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7520",
+   "star": true,
+   "title": "Boundary condition at first fixed point",
+   "block": "G",
+   "deps": [
+    7394,
+    7516,
+    7517,
+    7518
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7521",
+   "star": true,
+   "title": "Boundary condition at second fixed point",
+   "block": "G",
+   "deps": [
+    7394,
+    7516,
+    7517,
+    7518
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7522",
+   "star": true,
+   "title": "Zero-mode equation",
+   "block": "G",
+   "deps": [
+    7394,
+    7519,
+    7520,
+    7521
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7523",
+   "star": true,
+   "title": "Chiral kernel/cokernel",
+   "block": "G",
+   "deps": [
+    7394,
+    7519,
+    7520,
+    7521
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7524",
+   "star": true,
+   "title": "Single chiral mode test",
+   "block": "G",
+   "deps": [
+    7394,
+    7519,
+    7520,
+    7521
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7525",
+   "star": true,
+   "title": "Orientation/holonomy comparison",
+   "block": "G",
+   "deps": [
+    7394,
+    7522,
+    7523,
+    7524
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7526",
+   "star": true,
+   "title": "Reflection countermodels",
+   "block": "G",
+   "deps": [
+    7394,
+    7522,
+    7523,
+    7524
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7527",
+   "star": true,
+   "title": "5D/4D notation test",
+   "block": "G",
+   "deps": [
+    7394,
+    7522,
+    7523,
+    7524
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7528",
+   "star": true,
+   "title": "Local-to-global orientation",
+   "block": "G",
+   "deps": [
+    7394,
+    7522,
+    7523,
+    7524
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7529",
+   "star": true,
+   "title": "Chirality provenance",
+   "block": "G",
+   "deps": [
+    7394,
+    7522,
+    7523,
+    7524
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7530",
+   "star": true,
+   "title": "Chirality terminal",
+   "block": "G",
+   "deps": [
+    7394,
+    7516,
+    7517,
+    7518,
+    7519,
+    7520,
+    7521,
+    7522,
+    7523,
+    7524,
+    7525,
+    7526,
+    7527,
+    7528,
+    7529
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "fold-chirality-96"
+   ]
+  },
+  {
+   "task": "T7531",
+   "star": true,
+   "title": "E8 exact carrier/input",
+   "block": "H",
+   "deps": [
+    7394
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7532",
+   "star": true,
+   "title": "E8 bounded enumeration",
+   "block": "H",
+   "deps": [
+    7394,
+    7531
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7533",
+   "star": true,
+   "title": "Independent enumeration A",
+   "block": "H",
+   "deps": [
+    7394,
+    7532
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7534",
+   "star": true,
+   "title": "Independent enumeration B",
+   "block": "H",
+   "deps": [
+    7394,
+    7532
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7535",
+   "star": true,
+   "title": "Support-count reconciliation",
+   "block": "H",
+   "deps": [
+    7394,
+    7533,
+    7534
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7536",
+   "star": true,
+   "title": "W₀ orbit certification",
+   "block": "H",
+   "deps": [
+    7394,
+    7533,
+    7534
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7537",
+   "star": true,
+   "title": "Grading/coweight",
+   "block": "H",
+   "deps": [
+    7394,
+    7533,
+    7534
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7538",
+   "star": true,
+   "title": "Generic nilpotent carrier",
+   "block": "H",
+   "deps": [
+    7394,
+    7533,
+    7534
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7539",
+   "star": true,
+   "title": "Vinberg criteria",
+   "block": "H",
+   "deps": [
+    7394,
+    7533,
+    7534
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7540",
+   "star": true,
+   "title": "E8 carrier terminal",
+   "block": "H",
+   "deps": [
+    7394,
+    7533,
+    7534
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7541",
+   "star": true,
+   "title": "Integration graph",
+   "block": "H",
+   "deps": [
+    7394,
+    7430,
+    7450,
+    7475,
+    7495,
+    7515,
+    7530,
+    7535,
+    7536,
+    7537,
+    7538,
+    7539,
+    7540
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7542",
+   "star": true,
+   "title": "Provenance closure",
+   "block": "H",
+   "deps": [
+    7394,
+    7430,
+    7450,
+    7475,
+    7495,
+    7515,
+    7530,
+    7535,
+    7536,
+    7537,
+    7538,
+    7539,
+    7540
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7543",
+   "star": true,
+   "title": "STRICT synthesis",
+   "block": "H",
+   "deps": [
+    7394,
+    7430,
+    7450,
+    7475,
+    7495,
+    7515,
+    7530,
+    7535,
+    7536,
+    7537,
+    7538,
+    7539,
+    7540
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7544",
+   "star": true,
+   "title": "SPLIT_ALL synthesis",
+   "block": "H",
+   "deps": [
+    7394,
+    7430,
+    7450,
+    7475,
+    7495,
+    7515,
+    7530,
+    7535,
+    7536,
+    7537,
+    7538,
+    7539,
+    7540
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7545",
+   "star": true,
+   "title": "Common-origin theorem gate",
+   "block": "H",
+   "deps": [
+    7394,
+    7430,
+    7450,
+    7475,
+    7495,
+    7515,
+    7530,
+    7535,
+    7536,
+    7537,
+    7538,
+    7539,
+    7540
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7546",
+   "star": true,
+   "title": "Gate and diagram",
+   "block": "H",
+   "deps": [
+    7394,
+    7430,
+    7450,
+    7475,
+    7495,
+    7515,
+    7530,
+    7535,
+    7536,
+    7537,
+    7538,
+    7539,
+    7540
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7547",
+   "star": true,
+   "title": "Complete ledger",
+   "block": "H",
+   "deps": [
+    7394,
+    7430,
+    7450,
+    7475,
+    7495,
+    7515,
+    7530,
+    7535,
+    7536,
+    7537,
+    7538,
+    7539,
+    7540
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7548",
+   "star": true,
+   "title": "Code, test, and coverage acceptance",
+   "block": "H",
+   "deps": [
+    7394,
+    7541,
+    7542,
+    7543,
+    7544,
+    7545,
+    7546,
+    7547
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7549",
+   "star": true,
+   "title": "Independent verification and release fixpoint",
+   "block": "H",
+   "deps": [
+    7394,
+    7541,
+    7542,
+    7543,
+    7544,
+    7545,
+    7546,
+    7547,
+    7548
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  },
+  {
+   "task": "T7550",
+   "star": true,
+   "title": "FINAL and handoff",
+   "block": "H",
+   "deps": [
+    7394,
+    7541,
+    7542,
+    7543,
+    7544,
+    7545,
+    7546,
+    7547,
+    7549
+   ],
+   "schema": "verdict {task, star, label, class, provenance, source op}; rows [task, ...] of the source op",
+   "operations": [
+    "e8-support-enumerate",
+    "e8-support-independent",
+    "e8-vinberg-carrier",
+    "provenance-96",
+    "gate-96",
+    "diagram-96",
+    "export-session96"
+   ]
+  }
+ ],
+ "count": 170,
+ "stars": 170,
+ "contiguous": true,
+ "acyclic": true,
+ "negative_tests": [
+  "fold-occupancy-tensor rejects asymmetric / non-square / empty input",
+  "every *-96 table op rejects a non-empty argument ('takes []')",
+  "fold-coarea-law rejects a convention outside {0,1} and an axis out of range",
+  "OccupancyTensor.directionLine on a degenerate minimum gives NO_SELECTION",
+  "Q countermodels (no gap, degenerate, non-self-adjoint, non-equivariant, failed cocycle) each rejected",
+  "hand-inserted chirality parities rejected as native",
+  "gate negative controls: capped layer, missing verdict, single-layer change"
+ ],
+ "proof_obligations": [
+  "every verdict reads its rows through the registered CCDRFinitePath op via the MathTool flow",
+  "no row argument is a literal (Rule 121 scan)",
+  "two independent E8 support enumerations agree on every size",
+  "STRICT and SPLIT_ALL reported separately; STRICT governs"
+ ]
+}

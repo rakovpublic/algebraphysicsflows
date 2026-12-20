@@ -1,0 +1,74 @@
+{
+ "task": "T7390",
+ "files": {
+  "algebra/concrete/CCDRFinitePathAlgebra.java": "7633b1296a89c376dc3cede32a3082ba54ca3022",
+  "algebra/concrete/ConcreteMathematics.java": "aa8e794c340d5ee0f9d6420f6bf5df4ea5c77e12",
+  "mathematics/topology/CCDRBoxFoldGeometry.java": "99fcc9e569efc074feb5c66a082c6a546f25c280",
+  "algebra/concrete/CCDRFinitePathSession95Operations.java": "5284c5277d3943230fc0e4057eebed8c404eef80",
+  "algebraflow/imp/DAOModuleFlow.java": "1194c3c3c8b981d4a43d30f78f2b1326d7c8a1f1",
+  "mathematics/jordan/Session95Terminal.java": "f9f3fb32e486a60a991d3404d2548c591dc72020",
+  "mathematics/jordan/Session95Spectral.java": "7679f5aea6c929d42e53ed3da69071be7d85f5dc",
+  "mathematics/jordan/Session94Spectral.java": "f2dfd340322eff9fd38a924d34353823cda6b81b",
+  "mathematics/jordan/Session84Base.java": "89fa155544beb6ba861d709cc523fb8e6cab664f"
+ },
+ "existing_fold_and_selection_op_ids": [
+  "box-fold-from-self-extent",
+  "box-fold-geometry",
+  "box-fold-isotropic-relaxation-scores",
+  "box-fold-minimizers",
+  "box-fold-occupancy-comparison",
+  "box-fold-scores",
+  "fold-holonomy-action",
+  "fold-nonlocal-transport",
+  "fold-orientation-derivation",
+  "fold-orientation-rule"
+ ],
+ "reuse_map": [
+  {
+   "component": "CCDRFinitePathAlgebra",
+   "decision": "EXTEND",
+   "how": "one registration line CCDRFinitePathSession96Operations.register(this, math) + two box ops (fold-coarea-law, fold-occupancy-moment) next to box-fold-occupancy-comparison"
+  },
+  {
+   "component": "CCDRBoxFoldGeometry",
+   "decision": "EXTEND",
+   "how": "coareaQuotient(convention, axis) and secondMoments(); the existing extents / minimizers / scores are reused"
+  },
+  {
+   "component": "ConcreteMathematics",
+   "decision": "REUSE",
+   "how": "finiteVectors / rectangularMatrices carriers and the MathTool flow(...) entry"
+  },
+  {
+   "component": "CCDRFinitePathSession95Operations",
+   "decision": "PATTERN",
+   "how": "the S96 registrar copies the pattern (unary table ops, terminal resolver bound through the MathTool flow)"
+  },
+  {
+   "component": "DAOModuleFlow",
+   "decision": "EXTEND",
+   "how": "typed entry points in a 'Session 96 typed flows' block"
+  },
+  {
+   "component": "Session94Spectral / Session95Spectral",
+   "decision": "REUSE",
+   "how": "J (KO 6), the CC triple D and Gamma for the CC08 comparator"
+  },
+  {
+   "component": "Session84Base (84-star census), Session95 holonomy graph",
+   "decision": "REUSE",
+   "how": "inputs of q-generator-96, q-gluing-96, a3-kempf-96"
+  },
+  {
+   "component": "new carriers",
+   "decision": "ADD",
+   "how": "OccupancyTensor and FoldDirection (concrete builders registered as CCDRFinitePath carriers); no new concrete algebra family"
+  }
+ ],
+ "prohibited": [
+  "parallel engine",
+  "direct production call bypassing the registered op",
+  "docs-only implementation",
+  "duplicate operation family"
+ ]
+}

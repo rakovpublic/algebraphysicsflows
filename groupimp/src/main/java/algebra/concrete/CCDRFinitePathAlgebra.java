@@ -757,6 +757,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         CCDRFinitePathSession93Operations.register(this,math);
         CCDRFinitePathSession94Operations.register(this,math);
         CCDRFinitePathSession95Operations.register(this,math);
+        CCDRFinitePathSession96Operations.register(this,math);
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);
@@ -765,6 +766,8 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         unary("box-fold-minimizers",boxFoldGeometries,math.finiteVectors.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::minimizers);
         binary("box-anisotropic-completion-certificate",boxFoldGeometries,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.CCDRBoxFoldGeometry::anisotropicCompletionCertificate);
         binary("box-fold-occupancy-comparison",boxFoldGeometries,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.CCDRBoxFoldGeometry::occupancyComparison);
+        binary("fold-coarea-law",boxFoldGeometries,math.finiteVectors.algebra(),math.rectangularMatrices.algebra(),true,mathematics.topology.CCDRBoxFoldGeometry::coareaQuotient);
+        unary("fold-occupancy-moment",boxFoldGeometries,math.rectangularMatrices.algebra(),false,mathematics.topology.CCDRBoxFoldGeometry::secondMoments);
         law("Each path evaluates its own finite spacetime data and independent algebra input; no spacetime-to-gauge map or continuum limit is inferred.");
         law("Rooted strip transfer entries count explicit causal words; finite time blocking need not close in the original one-coupling family.");
         law("Finite causal-set Mobius matrices invert their own order zeta matrices; CFS variations differentiate the actual n=1 action on smooth spectral branches.");

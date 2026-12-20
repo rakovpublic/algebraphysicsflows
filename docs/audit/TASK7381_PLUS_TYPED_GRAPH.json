@@ -1,0 +1,438 @@
+{
+ "session": 96,
+ "graph": "v32 = v31 + Session 96 typed cells",
+ "architecture": "Algebra -> concrete builder / registered op -> MathTool -> typed flow (DAOModuleFlow)",
+ "domains": [
+  "CCDRBoxFoldGeometry",
+  "FoldDirection",
+  "Mat(Q)",
+  "OccupancyTensor",
+  "Vec(Q)"
+ ],
+ "operations": [
+  {
+   "id": "CCDRFinitePath.fold-occupancy-tensor",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Mat(Q)",
+   "second": null,
+   "result": "OccupancyTensor",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-rayleigh-certificate",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "OccupancyTensor",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-direction-line",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "OccupancyTensor",
+   "second": null,
+   "result": "FoldDirection",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-direction-certificate",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "FoldDirection",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-occupancy-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-projection-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-rayleigh-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-stability-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-cascade-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-transition-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.q-generator-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.q-gluing-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.a3-kempf-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.comparator-cc08-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.comparator-ccm07-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.comparator-native-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-chirality-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.e8-support-enumerate",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.e8-support-independent",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.e8-vinberg-carrier",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.provenance-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.gate-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.diagram-96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.export-session96",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-coarea-law",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "CCDRBoxFoldGeometry",
+   "second": "Vec(Q)",
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fold-occupancy-moment",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "CCDRBoxFoldGeometry",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  }
+ ],
+ "builders": {
+  "OccupancyTensor": "mathematics.jordan.OccupancyTensor",
+  "FoldDirection": "mathematics.jordan.FoldDirection",
+  "CCDRBoxFoldGeometry": "mathematics.topology.CCDRBoxFoldGeometry"
+ },
+ "source_scan": {
+  "registrar_in_algebra": true,
+  "ops_in_catalog": 26,
+  "ops_in_coverage": 26,
+  "ops": 26,
+  "terminal_static_op_calls": 0,
+  "export_static_op_calls": 0,
+  "terminal_reads_via_flow": true,
+  "typed_flow_block": true,
+  "carriers": {
+   "OccupancyTensor": true,
+   "FoldDirection": true
+  },
+  "test_flow_calls": 33,
+  "test_direct_builder_calls": 0
+ },
+ "cells": {
+  "RANK_IDENTIFIABILITY": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T6905"
+   ]
+  },
+  "LOCAL_MAP": {
+   "strict": 1,
+   "split_all": 1,
+   "sources": [
+    "T6925"
+   ]
+  },
+  "CAPACITY": {
+   "strict": 1,
+   "split_all": 1,
+   "sources": [
+    "T6945"
+   ]
+  },
+  "CONNECTION": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7463",
+    "T7464"
+   ]
+  },
+  "FOLD_DIRECTION": {
+   "strict": 1,
+   "split_all": 1,
+   "sources": [
+    "T7430"
+   ]
+  },
+  "Q_CARRIER": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7475"
+   ]
+  },
+  "A3": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7495"
+   ]
+  },
+  "CARRIER": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7467"
+   ]
+  },
+  "SPECTRAL": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7515"
+   ]
+  },
+  "ORIENTATION": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7530"
+   ]
+  },
+  "FAMILY": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7505",
+    "T7513"
+   ]
+  },
+  "TRANSITION": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7450"
+   ]
+  },
+  "COMMON_ORIGIN": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7545"
+   ]
+  }
+ },
+ "arrows": [
+  {
+   "arrow": "occupancy->mode",
+   "code": 2,
+   "sources": [
+    "T7397",
+    "T7402"
+   ]
+  },
+  {
+   "arrow": "mode->direction",
+   "code": 2,
+   "sources": [
+    "T7416",
+    "T7413"
+   ]
+  },
+  {
+   "arrow": "direction->fold",
+   "code": 2,
+   "sources": [
+    "T7430",
+    "T7428"
+   ]
+  },
+  {
+   "arrow": "fold->Q",
+   "code": 2,
+   "sources": [
+    "T7473",
+    "T7475"
+   ]
+  },
+  {
+   "arrow": "Q->A3",
+   "code": 2,
+   "sources": [
+    "T7491",
+    "T7494"
+   ]
+  },
+  {
+   "arrow": "A3->finite comparator",
+   "code": 2,
+   "sources": [
+    "T7507"
+   ]
+  },
+  {
+   "arrow": "finite comparator->spectral",
+   "code": 2,
+   "sources": [
+    "T7515"
+   ]
+  },
+  {
+   "arrow": "->orientation/chirality",
+   "code": 2,
+   "sources": [
+    "T7530"
+   ]
+  },
+  {
+   "arrow": "transition->SM objects",
+   "code": 2,
+   "sources": [
+    "T7450",
+    "T7473",
+    "T7507"
+   ]
+  }
+ ],
+ "label_strict": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+ "label_split_all": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+}

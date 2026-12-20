@@ -1,0 +1,79 @@
+{
+ "task": "T7393",
+ "verdict": {
+  "task": "T7xxx",
+  "star": "bool",
+  "label": "TYPED_LABEL[...]",
+  "class": "0 PROVEN | 1 CONDITIONAL | 2 BLOCKED | 3 UNDERDETERMINED | 4 NOT_DERIVED | 6 NO_GO",
+  "provenance": "0 PREMISE_SUPPLIED | 1 THEOREM | 2 FINITE_COMPUTATION | 4 EXTERNAL_COMPARATOR | 5 EXPLICIT_USER_DECISION | 6 DECLARED",
+  "source": "registered CCDRFinitePath op id"
+ },
+ "objects": {
+  "occupancy": {
+   "carrier": "OccupancyTensor",
+   "fields": [
+    "matrix (symmetric rational)",
+    "psd status PSD | SIGNED decided by principal minors",
+    "provenance"
+   ]
+  },
+  "direction": {
+   "carrier": "FoldDirection",
+   "fields": [
+    "line in P(R^n) or NO_SELECTION",
+    "orientation NOT_DETERMINED",
+    "dynamics UPDATE_LAW_ABSENT"
+   ]
+  },
+  "Q_generator": {
+   "rows": "q-generator-96",
+   "fields": [
+    "Hermitian",
+    "top multiplicity",
+    "gap lower bound",
+    "equivariance",
+    "cocycle"
+   ]
+  },
+  "filtration": {
+   "rows": "a3-kempf-96",
+   "fields": [
+    "certified unstable",
+    "Kempf optimum certified",
+    "parabolic type",
+    "equal to label flag"
+   ]
+  },
+  "comparator": {
+   "rows": "comparator-cc08-96 | comparator-ccm07-96",
+   "fields": [
+    "branch CC08_WHY_SM | CCM07_ALR",
+    "stage",
+    "provenance EXTERNAL_COMPARATOR"
+   ]
+  },
+  "orientation": {
+   "rows": "fold-chirality-96",
+   "fields": [
+    "orientation datum",
+    "lift sign",
+    "fixed-point parities",
+    "provenance PREMISE_SUPPLIED unless derived"
+   ]
+  },
+  "E8": {
+   "rows": "e8-support-enumerate | e8-support-independent | e8-vinberg-carrier",
+   "fields": [
+    "size",
+    "supports",
+    "W0 orbits",
+    "carrier tests"
+   ]
+  }
+ },
+ "rejected": [
+  "untyped boolean as proof certificate",
+  "free-form claim without a source op",
+  "PREMISE_SUPPLIED object entering an arrow labelled native"
+ ]
+}

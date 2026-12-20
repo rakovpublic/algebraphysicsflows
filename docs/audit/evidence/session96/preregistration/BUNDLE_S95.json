@@ -1,0 +1,251 @@
+{
+ "task": "T7382",
+ "bundle_path": "/home/sprite/workspace/co-scientist-outputs/Session 95 Maven Java toolchain check/session95.bundle",
+ "bundle_sha256": "69c1f42335fb5f1355e4737abdb5a0b5d4a432dd526b670ace6165e2a351f845",
+ "bundle_bytes": 29082625,
+ "verify_ok": true,
+ "verify_output": [
+  "The bundle records a complete history.",
+  "The bundle uses this hash algorithm: sha1"
+ ],
+ "heads": {
+  "refs/heads/session80": "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36",
+  "refs/heads/session81": "05d0594eb74de3a6ddef76128c50015d07ef6973",
+  "refs/heads/session82": "57d5a306d0451f3106f211727ca59bef7a841cef",
+  "refs/heads/session83": "b7a4d694e2704f23bf23e19aeead707e464742a0",
+  "refs/heads/session84": "1bb59ababb7896f9e135d3e23f7847e622d4259c",
+  "refs/heads/session85": "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e",
+  "refs/heads/session86": "0475028a37d933d0098425b60409448b7daebac0",
+  "refs/heads/session88": "4d529a4d15decb2daad9dee049542241869731a8",
+  "refs/heads/session89": "86d1dc098bda4c1dd9dda2419fd2bfdc668f6c5b",
+  "refs/heads/session90": "91b04eea1e95bdfb48bb0c0d371396c48c65ed64",
+  "refs/heads/session91": "9d6281e8b37f5ade1991ef96e28f6b84e224cfae",
+  "refs/heads/session92": "aed7522f15e813d615ce96c8645a6080b542405d",
+  "refs/heads/session93": "71334619600519c82f1e19df27262c854705c25b",
+  "refs/heads/session94": "5d8c6426cd19e35a6b11f7d95873b19bdec2db62",
+  "refs/heads/session95": "8bc660c5860e951c4042d91070f4a6a26eabc699",
+  "refs/tags/S84-FINAL": "1bb59ababb7896f9e135d3e23f7847e622d4259c",
+  "refs/tags/S84-PREREG": "76853866de45fafcc7080f30f8a2368e819e7319",
+  "refs/tags/S84-RESULTS": "42c6a6e9d1aab4300d2414096579d2af4c01b30b",
+  "refs/tags/S84-VERIFY": "e57abb0eed50190f27895950fbbfb9825549c65c",
+  "refs/tags/S85-FINAL": "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e",
+  "refs/tags/S85-PREREG": "f30257f2da19028394084177838f75d4ce596622",
+  "refs/tags/S85-RESULTS": "31a4cfe36e28c6029819f8eaa86e01cff75d36a0",
+  "refs/tags/S85-VERIFY": "faac2c09c1d6ac85c8ff04e07823a4ad9fd21672",
+  "refs/tags/S86-FINAL": "0475028a37d933d0098425b60409448b7daebac0",
+  "refs/tags/S86-PREREG": "3e1360dcfe6cf6eeec5dea69bc02f5d78ffc10f2",
+  "refs/tags/S86-RESULTS": "a75dbfb560409ed67351138610e332d8d8344a60",
+  "refs/tags/S86-VERIFY": "a49525b7ce9662c38371d3b395f8e04a12f57b07",
+  "refs/tags/S88-FINAL": "4d529a4d15decb2daad9dee049542241869731a8",
+  "refs/tags/S88-FLOW": "85a6a8468fd17438984e70bc3e5b8828f8bae3cc",
+  "refs/tags/S88-PREREG": "53411270cd8c8de16c74b0c50f3d0ee5c071aadf",
+  "refs/tags/S88-RESULTS": "c186f8add0567b8b516936a7289a20733d40fe6e",
+  "refs/tags/S88-VERIFY": "5eafe31263840f07b90dd164d743e19c32d51977",
+  "refs/tags/S89-FINAL": "86d1dc098bda4c1dd9dda2419fd2bfdc668f6c5b",
+  "refs/tags/S89-FLOW": "b79de23f1665b86b940f8d76f4d2c11c10144457",
+  "refs/tags/S89-PREREG": "f8a4fd3f9389827eb1bda83605bde049469b33d9",
+  "refs/tags/S89-RESULTS": "2d63dbdd05922e0501b8d88ac7bb9f8bf4c13e25",
+  "refs/tags/S89-VERIFY": "45f4a0753f2afed8490b79a1132d0144796b42b6",
+  "refs/tags/S90-FINAL": "91b04eea1e95bdfb48bb0c0d371396c48c65ed64",
+  "refs/tags/S90-FLOW": "0d2bafcc8160f6731f612185123a7108292c55bd",
+  "refs/tags/S90-G2": "39586669baa8ef8eb802c81f5550cbe465b27cbc",
+  "refs/tags/S90-MERGE": "4b4a297d4eda8ce51fa9d2371e9f95b1fc7f0f96",
+  "refs/tags/S90-RESULTS": "91b04eea1e95bdfb48bb0c0d371396c48c65ed64",
+  "refs/tags/S91-FINAL": "9d6281e8b37f5ade1991ef96e28f6b84e224cfae",
+  "refs/tags/S91-FLOW": "1a17fff9b3f586d092f83ddd0939e6273e38e6ff",
+  "refs/tags/S91-MERGE": "dd46ac1a4322f8edad3664ba2ea1844a0ad284cb",
+  "refs/tags/S91-PREREG": "6f2335f3a46df2ab6fe2ba1d4ae22e075a5d4fe7",
+  "refs/tags/S91-RESULTS": "ffa49bf3a3bbcd73396bfdd2fd6906c89d98441b",
+  "refs/tags/S91-VERIFY": "ead01e6f40f34006d8fdd4024a8d5b29bdfa5d7a",
+  "refs/tags/S92-FINAL": "aed7522f15e813d615ce96c8645a6080b542405d",
+  "refs/tags/S92-FLOW": "edff415255df858647a10aba0b401e15d8599187",
+  "refs/tags/S92-MERGE": "8699e4c15c78f1b0d85fe75766cdaa0a404b2879",
+  "refs/tags/S92-PREREG": "01226776d8c6ba5855522f799419d23ab52ae8ea",
+  "refs/tags/S92-RESULTS": "6a02614574076254d67102b62828becccafda7f0",
+  "refs/tags/S92-VERIFY": "b30712be8d568faafc9c7e987729bb2e53b17c2e",
+  "refs/tags/S93-FINAL": "71334619600519c82f1e19df27262c854705c25b",
+  "refs/tags/S93-FLOW": "74994b5a9b6175035dc2cb12554c2037b8a9e589",
+  "refs/tags/S93-MERGE": "c6f41162d0fd127779bddc78ee09301cd5911a5a",
+  "refs/tags/S93-PREREG": "b792258a2bbe4ebc68393ebec19accaaf64e4fd5",
+  "refs/tags/S93-RESULTS": "d00c3eb83bb8565036fdd23dcd2872adb25f0e3d",
+  "refs/tags/S93-VERIFY": "4ab3e113ed5c660bd2263f1a060ab6459e52d050",
+  "refs/tags/S94-FINAL": "5d8c6426cd19e35a6b11f7d95873b19bdec2db62",
+  "refs/tags/S94-FLOW": "1081cd471c8cca0fe7f052569c50d0c301c9c132",
+  "refs/tags/S94-FLOW2": "4169a34213a61c96bf5a79a0ec40a2e36cd0069b",
+  "refs/tags/S94-MERGE": "c70354e6e32ac63bbc697280d6496a5414a71df0",
+  "refs/tags/S94-PREREG": "a11b47bce3f8a23369f24760899f552f6e58e5cc",
+  "refs/tags/S94-RESULTS": "b77848bfbd604b337aef764e14a76f55d861d051",
+  "refs/tags/S94-VERIFY": "da75dd226d9558da162425075b1f9f8cb633fd36",
+  "refs/tags/S95-ARCH": "1e03b8e134de1514de24c85796414258697f0eac",
+  "refs/tags/S95-FINAL": "0377ebd14eb6eecc3af66cd1bd9fed291b4b6c7d",
+  "refs/tags/S95-FINAL2": "8bc660c5860e951c4042d91070f4a6a26eabc699",
+  "refs/tags/S95-FLOW": "b34322463915a3fce42944ba781a4564246f3375",
+  "refs/tags/S95-FLOW2": "a2ed9a7c55fe6132efa2b932008216f64c6a347b",
+  "refs/tags/S95-MERGE": "e79b5d5bece581d406f03698b86f5eb90dac24e2",
+  "refs/tags/S95-PREREG": "5999b08f1fe090664a89cd8b93023d94af4a8c21",
+  "refs/tags/S95-RESULTS": "cd176bbdcad669de39047dc67e4aabe2b0aa6f49",
+  "refs/tags/S95-VERIFY": "e5b3c022efacc794b0ebda53b2db5246ccd49149"
+ },
+ "resolved": {
+  "S95-MERGE": "e79b5d5bece581d406f03698b86f5eb90dac24e2",
+  "S95-PREREG": "5999b08f1fe090664a89cd8b93023d94af4a8c21",
+  "S95-FLOW": "b34322463915a3fce42944ba781a4564246f3375",
+  "S95-FLOW2": "a2ed9a7c55fe6132efa2b932008216f64c6a347b",
+  "S95-RESULTS": "cd176bbdcad669de39047dc67e4aabe2b0aa6f49",
+  "S95-VERIFY": "e5b3c022efacc794b0ebda53b2db5246ccd49149",
+  "S95-FINAL": "0377ebd14eb6eecc3af66cd1bd9fed291b4b6c7d",
+  "S95-ARCH": "1e03b8e134de1514de24c85796414258697f0eac",
+  "S95-FINAL2": "8bc660c5860e951c4042d91070f4a6a26eabc699",
+  "session80": "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36",
+  "session81": "05d0594eb74de3a6ddef76128c50015d07ef6973",
+  "session82": "57d5a306d0451f3106f211727ca59bef7a841cef",
+  "session83": "b7a4d694e2704f23bf23e19aeead707e464742a0",
+  "session84": "1bb59ababb7896f9e135d3e23f7847e622d4259c",
+  "session85": "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e",
+  "session86": "0475028a37d933d0098425b60409448b7daebac0",
+  "session88": "4d529a4d15decb2daad9dee049542241869731a8",
+  "session89": "86d1dc098bda4c1dd9dda2419fd2bfdc668f6c5b",
+  "session90": "91b04eea1e95bdfb48bb0c0d371396c48c65ed64",
+  "session91": "9d6281e8b37f5ade1991ef96e28f6b84e224cfae",
+  "session92": "aed7522f15e813d615ce96c8645a6080b542405d",
+  "session93": "71334619600519c82f1e19df27262c854705c25b",
+  "session94": "5d8c6426cd19e35a6b11f7d95873b19bdec2db62",
+  "session95": "8bc660c5860e951c4042d91070f4a6a26eabc699"
+ },
+ "tags_match_expected": {
+  "S95-MERGE": true,
+  "S95-PREREG": true,
+  "S95-FLOW": true,
+  "S95-FLOW2": true,
+  "S95-RESULTS": true,
+  "S95-VERIFY": true,
+  "S95-FINAL": true,
+  "S95-ARCH": true,
+  "S95-FINAL2": true
+ },
+ "S95_FINAL2_tree": "706778349bcbe6b7cbf4ccf2fbc995fac3b56e9f",
+ "S95_FINAL2_tree_ok": true,
+ "all_full_40": true,
+ "session87": "VOID (AD-86)",
+ "handoff_report_sha256": {
+  "SESSION95_HANDOFF.md": "eb490bfbe1b23a71f29b063815035c0fc87932a04d78a949d8de7f7bd2d70dfe",
+  "SESSION95_REPORT_T7211_PLUS.md": "3fb630019f28b9fd461d80c4955b8e975fa7a616ed92de7f69bd9b9132f59879",
+  "RELEASE_S95.json": "e859b54e38c6269382c27a20606ce7d236f6d4150af461dc2bc4f2a7e4fef88b"
+ },
+ "release_claims": {
+  "session": 95,
+  "tasks": "T7211-T7380",
+  "branch": "session95",
+  "public_head": "b8f6c2687e5743a51d8dae8f1862905877a08082",
+  "s94_final": "5d8c6426cd19e35a6b11f7d95873b19bdec2db62",
+  "commits": {
+   "S95-MERGE": {
+    "commit": "e79b5d5bece581d406f03698b86f5eb90dac24e2",
+    "tree": "d5dd896a190472d25b328d70eb00cb0ed3de59ae"
+   },
+   "S95-PREREG": {
+    "commit": "5999b08f1fe090664a89cd8b93023d94af4a8c21",
+    "tree": "6915788f527ac076b7488408c444c14371c42f57"
+   },
+   "S95-FLOW": {
+    "commit": "b34322463915a3fce42944ba781a4564246f3375",
+    "tree": "1960cec14dfe6787f4409bda72fde98cf4985cf2"
+   },
+   "S95-FLOW2": {
+    "commit": "a2ed9a7c55fe6132efa2b932008216f64c6a347b",
+    "tree": "2b4625ec3dd60b642b7285c4ca9196eb98711529"
+   },
+   "S95-RESULTS": {
+    "commit": "cd176bbdcad669de39047dc67e4aabe2b0aa6f49",
+    "tree": "abac78f589c971ae2444d416f824aaf5aa3025dd"
+   },
+   "S95-VERIFY": {
+    "commit": "e5b3c022efacc794b0ebda53b2db5246ccd49149",
+    "tree": "134938b7bbbf6b69600507a66695485062fb9a8f"
+   },
+   "S95-FINAL": {
+    "commit": "0377ebd14eb6eecc3af66cd1bd9fed291b4b6c7d",
+    "tree": "63db7790ff08d0ebe0d4dadba171c26ce228bf13"
+   },
+   "S95-ARCH": {
+    "commit": "1e03b8e134de1514de24c85796414258697f0eac",
+    "tree": "4bbe39850f25e96413ac318d1266ea38c1d5388b"
+   },
+   "S95-FINAL2": {
+    "commit": "8bc660c5860e951c4042d91070f4a6a26eabc699",
+    "tree": "706778349bcbe6b7cbf4ccf2fbc995fac3b56e9f"
+   },
+   "S95-ARCH-RESULTS": {
+    "commit": "425b06ea9460fa141ce4ba70f086675ebc62e667",
+    "tree": "0da29fb22c033d9270b3f1c1f3c3316131ba0b43",
+    "tagged": false
+   }
+  },
+  "terminal": {
+   "STRICT": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "SPLIT_ALL": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+  },
+  "verifier": {
+   "checks": "161/161",
+   "mutants": "62/62",
+   "fixpoint": true,
+   "arch_checks": "ARCH-1..8 PASS"
+  },
+  "maven": {
+   "focused": {
+    "exit": 0,
+    "tests": 11,
+    "failures": 0,
+    "errors": 0
+   },
+   "s94": {
+    "exit": 0,
+    "tests": 9,
+    "failures": 0,
+    "errors": 0
+   },
+   "s88_93": {
+    "exit": 0,
+    "tests": 42,
+    "failures": 0,
+    "errors": 0
+   },
+   "s80_86": {
+    "exit": 0,
+    "tests": 57,
+    "failures": 0,
+    "errors": 0
+   },
+   "s70_79": {
+    "exit": 0,
+    "tests": 69,
+    "failures": 0,
+    "errors": 0
+   },
+   "all1880": {
+    "exit": 1,
+    "tests": 1,
+    "failures": 0,
+    "errors": 1
+   }
+  },
+  "maven_note": "all1880 errors with the pre-existing NullPointerException at ConcreteAlgebrasTest:516 (same as S94; not introduced by S95)",
+  "source_zip_note": "source-only: README, session documents, S95 docs/evidence/prompt/input, formal, groupimp (src, pom), tools; files > 1 MB and other sessions' evidence excluded. Full 6-part archive (17308 entries) reproducible with tools/session95/archive95.py make S95-FINAL2 <dir> 9",
+  "patch_note": "git diff S95-MERGE..S95-FINAL2 excluding mathematics-coverage/ shards (regenerated, in the bundle and the public delta)"
+ },
+ "bundle_vs_public_objects": {
+  "S95 tags reachable from the public head (second parent of S96-MERGE)": {
+   "S95-MERGE": false,
+   "S95-PREREG": false,
+   "S95-FLOW": false,
+   "S95-FLOW2": false,
+   "S95-RESULTS": false,
+   "S95-VERIFY": false,
+   "S95-FINAL": false,
+   "S95-ARCH": false,
+   "S95-FINAL2": false
+  },
+  "reading": "the public head is a web-upload commit 'upd' whose tree approximates S95-FINAL2; the S95 commits themselves exist only in the bundle"
+ },
+ "CI": "CI_NOT_RUN"
+}

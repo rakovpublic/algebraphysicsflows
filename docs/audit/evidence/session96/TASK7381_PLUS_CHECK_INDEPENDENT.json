@@ -1,0 +1,188 @@
+{
+ "session": 96,
+ "checks": [
+  {
+   "task": "T7405",
+   "check": "determinant-compression identity on own fixtures (8/8) = Java count",
+   "java": "[8, 8]",
+   "independent": "[8, 8]",
+   "ok": true
+  },
+  {
+   "task": "T7407",
+   "check": "det A = 8; v^T A^-1 v = 1/2 for both v; compressions {1,4} and {2,2}: equal area, different shape",
+   "java": "[8, '1/2', '1/2', True]",
+   "independent": "[8, '1/2', '1/2', True]",
+   "ok": true
+  },
+  {
+   "task": "T7410",
+   "check": "Schur-Horn: min diagonal >= lambda_min on 125 own Cayley rotations",
+   "java": "125",
+   "independent": "125",
+   "ok": true
+  },
+  {
+   "task": "T7423",
+   "check": "degenerate-stratum codimension r(r+1)/2 - 1 (own formula)",
+   "java": "[[3, 2, 2], [3, 3, 5], [4, 2, 2], [4, 3, 5], [4, 4, 9], [5, 2, 2], [5, 3, 5], [5, 4, 9], [5, 5, 14]]",
+   "independent": "[[3, 2, 2], [3, 3, 5], [4, 2, 2], [4, 3, 5], [4, 4, 9], [5, 2, 2], [5, 3, 5], [5, 4, 9], [5, 5, 14]]",
+   "ok": true
+  },
+  {
+   "task": "T7424",
+   "check": "diagonal-box family vs degenerate stratum: span rank < dim Sym (own ranks; not transversal)",
+   "java": "[[3, 5, 6], [4, 9, 10]]",
+   "independent": "[[3, 5, 6], [4, 9, 10]]",
+   "ok": true
+  },
+  {
+   "task": "T7425",
+   "check": "Davis-Kahan: ||E|| < Delta, sin^2 <= (||E||/(Delta - ||E||))^2, naive ||E||/Delta flags (own exact)",
+   "java": "[[1, 1, 1, 0], [2, 1, 1, 1], [3, 1, 1, 0], [4, 1, 1, 1]]",
+   "independent": "[[1, 1, 1, 0], [2, 1, 1, 1], [3, 1, 1, 0], [4, 1, 1, 1]]",
+   "ok": true
+  },
+  {
+   "task": "T7425",
+   "check": "naive ||E||/Delta fails on at least one example (the mutant is detectable)",
+   "java": "0",
+   "independent": "0",
+   "ok": true
+  },
+  {
+   "task": "T7434",
+   "check": "A_pre = 2 sum_i prod_(j != i) l_j (own)",
+   "java": "[[1, 0, Fraction(6, 1)], [1, 1, Fraction(6, 1)], [1, 2, Fraction(6, 1)], [2, 0, Fraction(22, 1)], [2, 1, Fraction(22, 1)], [2, 2, Fraction(22, 1)], [3, 0, Fraction(82, 1)], [3, 1, Fraction(82, 1)], [3, 2, Fraction(82, 1)], [4, 0, Fraction(48, 1)], [4, 1, Fraction(48, 1)], [4, 2, Fraction(48, 1)], [5, 0, Fraction(34, 1)], [5, 1, Fraction(34, 1)], [5, 2, Fraction(34, 1)], [5, 3, Fraction(34, 1)]]",
+   "independent": "[[1, 0, Fraction(6, 1)], [1, 1, Fraction(6, 1)], [1, 2, Fraction(6, 1)], [2, 0, Fraction(22, 1)], [2, 1, Fraction(22, 1)], [2, 2, Fraction(22, 1)], [3, 0, Fraction(82, 1)], [3, 1, Fraction(82, 1)], [3, 2, Fraction(82, 1)], [4, 0, Fraction(48, 1)], [4, 1, Fraction(48, 1)], [4, 2, Fraction(48, 1)], [5, 0, Fraction(34, 1)], [5, 1, Fraction(34, 1)], [5, 2, Fraction(34, 1)], [5, 3, Fraction(34, 1)]]",
+   "ok": true
+  },
+  {
+   "task": "T7435",
+   "check": "A_post on the (n-1)-box (own)",
+   "java": "[[1, 0, Fraction(4, 1)], [1, 1, Fraction(4, 1)], [1, 2, Fraction(4, 1)], [2, 0, Fraction(10, 1)], [2, 1, Fraction(8, 1)], [2, 2, Fraction(6, 1)], [3, 0, Fraction(20, 1)], [3, 1, Fraction(18, 1)], [3, 2, Fraction(10, 1)], [4, 0, Fraction(16, 1)], [4, 1, Fraction(10, 1)], [4, 2, Fraction(10, 1)], [5, 0, Fraction(22, 1)], [5, 1, Fraction(22, 1)], [5, 2, Fraction(14, 1)], [5, 3, Fraction(10, 1)]]",
+   "independent": "[[1, 0, Fraction(4, 1)], [1, 1, Fraction(4, 1)], [1, 2, Fraction(4, 1)], [2, 0, Fraction(10, 1)], [2, 1, Fraction(8, 1)], [2, 2, Fraction(6, 1)], [3, 0, Fraction(20, 1)], [3, 1, Fraction(18, 1)], [3, 2, Fraction(10, 1)], [4, 0, Fraction(16, 1)], [4, 1, Fraction(10, 1)], [4, 2, Fraction(10, 1)], [5, 0, Fraction(22, 1)], [5, 1, Fraction(22, 1)], [5, 2, Fraction(14, 1)], [5, 3, Fraction(10, 1)]]",
+   "ok": true
+  },
+  {
+   "task": "T7436",
+   "check": "content ratio = l_a + 1/Sigma' = A_pre/A_post (own)",
+   "java": "[[1, 0, Fraction(3, 2), Fraction(3, 2)], [1, 1, Fraction(3, 2), Fraction(3, 2)], [1, 2, Fraction(3, 2), Fraction(3, 2)], [2, 0, Fraction(11, 5), Fraction(11, 5)], [2, 1, Fraction(11, 4), Fraction(11, 4)], [2, 2, Fraction(11, 3), Fraction(11, 3)], [3, 0, Fraction(41, 10), Fraction(41, 10)], [3, 1, Fraction(41, 9), Fraction(41, 9)], [3, 2, Fraction(41, 5), Fraction(41, 5)], [4, 0, Fraction(3, 1), Fraction(3, 1)], [4, 1, Fraction(24, 5), Fraction(24, 5)], [4, 2, Fraction(24, 5), Fraction(24, 5)], [5, 0, Fraction(17, 11), Fraction(17, 11)], [5, 1, Fraction(17, 11), Fraction(17, 11)], [5, 2, Fraction(17, 7), Fraction(17, 7)], [5, 3, Fraction(17, 5), Fraction(17, 5)]]",
+   "independent": "[[1, 0, Fraction(3, 2), Fraction(3, 2)], [1, 1, Fraction(3, 2), Fraction(3, 2)], [1, 2, Fraction(3, 2), Fraction(3, 2)], [2, 0, Fraction(11, 5), Fraction(11, 5)], [2, 1, Fraction(11, 4), Fraction(11, 4)], [2, 2, Fraction(11, 3), Fraction(11, 3)], [3, 0, Fraction(41, 10), Fraction(41, 10)], [3, 1, Fraction(41, 9), Fraction(41, 9)], [3, 2, Fraction(41, 5), Fraction(41, 5)], [4, 0, Fraction(3, 1), Fraction(3, 1)], [4, 1, Fraction(24, 5), Fraction(24, 5)], [4, 2, Fraction(24, 5), Fraction(24, 5)], [5, 0, Fraction(17, 11), Fraction(17, 11)], [5, 1, Fraction(17, 11), Fraction(17, 11)], [5, 2, Fraction(17, 7), Fraction(17, 7)], [5, 3, Fraction(17, 5), Fraction(17, 5)]]",
+   "ok": true
+  },
+  {
+   "task": "T7436",
+   "check": "#axes where the shortened form Sigma/Sigma' differs",
+   "java": "9",
+   "independent": "9",
+   "ok": true
+  },
+  {
+   "task": "T7437",
+   "check": "fixed-density ratio = Sigma/Sigma' (own)",
+   "java": "[[1, 0, Fraction(3, 2)], [1, 1, Fraction(3, 2)], [1, 2, Fraction(3, 2)], [2, 0, Fraction(11, 5)], [2, 1, Fraction(11, 8)], [2, 2, Fraction(11, 9)], [3, 0, Fraction(41, 20)], [3, 1, Fraction(41, 27)], [3, 2, Fraction(41, 35)], [4, 0, Fraction(3, 1)], [4, 1, Fraction(6, 5)], [4, 2, Fraction(6, 5)], [5, 0, Fraction(17, 11)], [5, 1, Fraction(17, 11)], [5, 2, Fraction(17, 14)], [5, 3, Fraction(17, 15)]]",
+   "independent": "[[1, 0, Fraction(3, 2)], [1, 1, Fraction(3, 2)], [1, 2, Fraction(3, 2)], [2, 0, Fraction(11, 5)], [2, 1, Fraction(11, 8)], [2, 2, Fraction(11, 9)], [3, 0, Fraction(41, 20)], [3, 1, Fraction(41, 27)], [3, 2, Fraction(41, 35)], [4, 0, Fraction(3, 1)], [4, 1, Fraction(6, 5)], [4, 2, Fraction(6, 5)], [5, 0, Fraction(17, 11)], [5, 1, Fraction(17, 11)], [5, 2, Fraction(17, 14)], [5, 3, Fraction(17, 15)]]",
+   "ok": true
+  },
+  {
+   "task": "T7438",
+   "check": "#boxes, #axes",
+   "java": "[5, 16]",
+   "independent": "[5, 16]",
+   "ok": true
+  },
+  {
+   "task": "T7476",
+   "check": "#stars = #A3 + #non-A3",
+   "java": "84",
+   "independent": "84",
+   "ok": true
+  },
+  {
+   "task": "T7452",
+   "check": "#stars in the Q census = #stars in the A3 census",
+   "java": "84",
+   "independent": "84",
+   "ok": true
+  },
+  {
+   "task": "T7476",
+   "check": "#A3 stars = Q-generator A3 count",
+   "java": "13",
+   "independent": "13",
+   "ok": true
+  },
+  {
+   "task": "T7497",
+   "check": "dim_R M2(H) + M4(C) = 48",
+   "java": "48",
+   "independent": "48",
+   "ok": true
+  },
+  {
+   "task": "T7498",
+   "check": "dim_R A^ev = H + H + M4(C) = 40",
+   "java": "40",
+   "independent": "40",
+   "ok": true
+  },
+  {
+   "task": "T7499",
+   "check": "dim A_F = C + H + M3(C) = 24; S = A_F + W with dim W = dim H_R = 4",
+   "java": "[24, 4]",
+   "independent": "[24, 4]",
+   "ok": true
+  },
+  {
+   "task": "T7501",
+   "check": "dim_R A_LR = C + H_L + H_R + M3(C) = 28",
+   "java": "28",
+   "independent": "28",
+   "ok": true
+  },
+  {
+   "task": "T7504",
+   "check": "dim A(T) = dim A_F = 24",
+   "java": "24",
+   "independent": "24",
+   "ok": true
+  },
+  {
+   "task": "T7531",
+   "check": "#grade-0 and #grade-1 roots (own grading)",
+   "java": "[40, 50]",
+   "independent": "[40, 50]",
+   "ok": true
+  },
+  {
+   "task": "T7533",
+   "check": "e8-support-enumerate: Vinberg supports and W_0-orbits |S| = 1..8 (own enumeration, numpy rank, union-find)",
+   "java": "[[1, 50, 1], [2, 975, 3], [3, 9600, 6], [4, 51900, 14], [5, 156600, 21], [6, 262500, 30], [7, 231600, 22], [8, 97200, 10]]",
+   "independent": "[[1, 50, 1], [2, 975, 3], [3, 9600, 6], [4, 51900, 14], [5, 156600, 21], [6, 262500, 30], [7, 231600, 22], [8, 97200, 10]]",
+   "ok": true
+  },
+  {
+   "task": "T7534",
+   "check": "e8-support-independent: Vinberg supports and W_0-orbits |S| = 1..8 (own enumeration, numpy rank, union-find)",
+   "java": "[[1, 50, 1], [2, 975, 3], [3, 9600, 6], [4, 51900, 14], [5, 156600, 21], [6, 262500, 30], [7, 231600, 22], [8, 97200, 10]]",
+   "independent": "[[1, 50, 1], [2, 975, 3], [3, 9600, 6], [4, 51900, 14], [5, 156600, 21], [6, 262500, 30], [7, 231600, 22], [8, 97200, 10]]",
+   "ok": true
+  },
+  {
+   "task": "T7534",
+   "check": "totals 810425 supports / 107 orbits (own)",
+   "java": "[810425, 107]",
+   "independent": "[810425, 107]",
+   "ok": true
+  }
+ ],
+ "passed": 25,
+ "total": 25,
+ "not_rechecked": {
+  "q-gluing-96 / a3-kempf-96 per-star Kempf and gluing data": "need the 84 star Pluecker data; rechecked as accounting identities",
+  "comparator-cc08-96 / comparator-ccm07-96 operator algebra": "the CC08 / CCM07 finite spectral triples are not re-implemented; algebra dimensions are rechecked",
+  "fold-chirality-96 Clifford / orientation data": "not re-implemented",
+  "e8-vinberg-carrier-96 Cartan solves": "not re-implemented; the support census it starts from is"
+ }
+}

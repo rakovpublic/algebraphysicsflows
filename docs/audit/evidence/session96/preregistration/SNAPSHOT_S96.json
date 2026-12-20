@@ -1,0 +1,60 @@
+{
+ "task": "T7381",
+ "branch": "session96",
+ "head": {
+  "sha": "3f4a14254987c62372ff3d47b4e6d7fda68f779d",
+  "tree": "706778349bcbe6b7cbf4ccf2fbc995fac3b56e9f",
+  "parents": [
+   "8bc660c5860e951c4042d91070f4a6a26eabc699",
+   "54c554d083dc91f164cac0b6f8b5091051401801"
+  ],
+  "date": "2026-12-20 17:40:31 +0000",
+  "subject": "S96-MERGE: two-parent merge of live public head 54c554d0 ('upd') into S95-FINAL2 8bc660c5 keeping the S95-FINAL2 tree (restores .gitattributes, .gitignore, Session92_audit.md, SESSION93/94 prompts, ma"
+ },
+ "public_head": {
+  "sha": "54c554d083dc91f164cac0b6f8b5091051401801",
+  "tree": "272d6a0b4119fef5ed88f40dd6b958bc831b5fbf",
+  "parents": [
+   "b8f6c2687e5743a51d8dae8f1862905877a08082"
+  ],
+  "date": "2026-12-20 18:05:11 +0200",
+  "subject": "upd"
+ },
+ "public_refetched": {
+  "remote": "https://github.com/rakovpublic/algebraphysicsflows",
+  "ref": "ccdr-derivation-audit",
+  "sha": "54c554d083dc91f164cac0b6f8b5091051401801",
+  "note": "fetched live in Session 96 (git fetch) before the merge; not assumed from the S95 handoff"
+ },
+ "divergence": {
+  "public_ahead_of_S95_FINAL2": "1",
+  "S95_FINAL2_ahead_of_public": "93"
+ },
+ "remotes": [
+  "origin\t/tmp/s95/apf (fetch)",
+  "origin\t/tmp/s95/apf (push)",
+  "public\thttps://github.com/rakovpublic/algebraphysicsflows.git (fetch)",
+  "public\thttps://github.com/rakovpublic/algebraphysicsflows.git (push)"
+ ],
+ "runtime": {
+  "java": "/bin/sh: 1: java: not found",
+  "maven": "/bin/sh: 1: mvn: not found",
+  "python": "Python 3.14.4"
+ },
+ "operation_count_at_merge": {
+  "concrete_operations": 4740,
+  "concrete_algebras": 147,
+  "CCDRFinitePath_operations": 1210,
+  "concepts": 5294
+ },
+ "tracked_files_at_merge": 17308,
+ "task_pointer": "T7381",
+ "log_graph": [
+  "*   3f4a1425 (HEAD -> session96, tag: S96-MERGE) S96-MERGE: two-parent merge of live public head 54c554d0 ('upd') into S95-FINAL2 8bc660c5 keeping the S95-FINAL2 tree (restores .gitattributes, .gitignore, Session92_audit.md, SESSION93/94 prompts, mathematics-coverage shards; drops pax_global_header and the mathematics-coverage.json monolith; ~100 mode-only differences resolved to S95 modes). Checked: tree == 8bc660c5^{tree}",
+  "|\\  ",
+  "| * 54c554d0 (public/ccdr-derivation-audit) upd",
+  "* | 8bc660c5 (tag: S95-FINAL2, origin/session95, origin/HEAD, session95) S95-FINAL2: release checks on 425b06ea after architecture fix: ZIP 17308/17308 entries (6 parts, blob+mode exact); public delta b8f6c268->425b06ea +85 ~8 -2 modes 100, dry-run tree = target tree; public head CONTENT FAIL as expected (92 content); dry-run commit CONTENT PASS and WEB_UPLOAD PASS, Rule 127 PASS; telemetry/writer/verifier fixpoint 161/161, mutants 62/62",
+  "* | 425b06ea S95-ARCH-RESULTS: telemetry/writer/verifier on S95-ARCH: verifier 161/161, mutants 62/62, fixpoint; T7368 PROVEN with source-scan architecture condition; T7225 discloses S95-ARCH; typed graph v31, extension register v15, scenario catalog written; Maven focused 11/0, s94 9/0, s88_93 42/0, s80_86 57/0, s70_79 69/0, all1880 pre-existing NPE; independent 49/49; Lean certificates exit 0, negative controls 1/1/1",
+  "* | 1e03b8e1 (tag: S95-ARCH) S95-ARCH: architecture fixes D1-D7 (Algebra -> concrete builder / registered op -> MathTool -> typed flow). Concrete builders HolonomyTransportGraph, IncidenceInvariantRing, TannakianCategoryObject, HIsoFrame are the carriers of GraphHolonomyStar/ReductiveIncidenceInvariant/TannakianReconstruction (ops compute from carrier + argument; typed N/Bool/Vec/Q/Mat/Poly results; Session95AlgebraSupport row selectors removed); 6.1 extensions EJP star-joint-peirce, Clifford h-iso-test/ec-splitting; Session95Terminal verdicts and Session95Export read tables only through registered CCDRFinitePath ops via the MathTool flow (registrar binds resolver); catalogue regenerated from runtime, coverage 5294 records; verifier ARCH-1..8 + 5 mutants; writer typed graph v31 / extension register v15 / scenario catalog. Checked: mvn -o compile 0; focused 11/0, s94 9/0, s88_93 42/0, s80_86 57/0, s70_79 69/0, all1880 pre-existing NPE ConcreteAlgebrasTest:516; coverage.validate []; independent 49/49; rule121 0; re-export: verdicts/layers/arrows/labels identical, rows identical except joint-95 timing column"
+ ]
+}

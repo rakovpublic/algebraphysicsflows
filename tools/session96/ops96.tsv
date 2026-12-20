@@ -1,0 +1,27 @@
+# op id	signature	implementation
+CCDRFinitePath.fold-occupancy-tensor	Mat(Q) -> OccupancyTensor	groupimp/src/main/java/mathematics/jordan/OccupancyTensor.java
+CCDRFinitePath.fold-rayleigh-certificate	OccupancyTensor -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/OccupancyTensor.java
+CCDRFinitePath.fold-direction-line	OccupancyTensor -> FoldDirection	groupimp/src/main/java/mathematics/jordan/OccupancyTensor.java
+CCDRFinitePath.fold-direction-certificate	FoldDirection -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/FoldDirection.java
+CCDRFinitePath.fold-occupancy-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Fold.java
+CCDRFinitePath.fold-projection-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Fold.java
+CCDRFinitePath.fold-rayleigh-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Fold.java
+CCDRFinitePath.fold-stability-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Fold.java
+CCDRFinitePath.fold-cascade-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Fold.java
+CCDRFinitePath.fold-transition-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Fold.java
+CCDRFinitePath.q-generator-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Q.java
+CCDRFinitePath.q-gluing-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Q.java
+CCDRFinitePath.a3-kempf-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Kempf.java
+CCDRFinitePath.comparator-cc08-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Comparator.java
+CCDRFinitePath.comparator-ccm07-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Comparator.java
+CCDRFinitePath.comparator-native-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Comparator.java
+CCDRFinitePath.fold-chirality-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Chirality.java
+CCDRFinitePath.e8-support-enumerate	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96E8.java
+CCDRFinitePath.e8-support-independent	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96E8.java
+CCDRFinitePath.e8-vinberg-carrier	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96E8.java
+CCDRFinitePath.provenance-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Terminal.java
+CCDRFinitePath.gate-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Terminal.java
+CCDRFinitePath.diagram-96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Terminal.java
+CCDRFinitePath.export-session96	Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/jordan/Session96Terminal.java
+CCDRFinitePath.fold-coarea-law	CCDRBoxFoldGeometry x Vec(Q) -> Mat(Q)	groupimp/src/main/java/mathematics/topology/CCDRBoxFoldGeometry.java
+CCDRFinitePath.fold-occupancy-moment	CCDRBoxFoldGeometry -> Mat(Q)	groupimp/src/main/java/mathematics/topology/CCDRBoxFoldGeometry.java

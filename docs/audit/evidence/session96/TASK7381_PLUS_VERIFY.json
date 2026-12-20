@@ -1,0 +1,1471 @@
+{
+ "session": 96,
+ "n": 152,
+ "passed": 152,
+ "mutants": 74,
+ "killed": 74,
+ "mutation_names": [
+  "assume occupancy PSD without proof",
+  "signed Weyl term treated as PSD",
+  "remove the c_W unit factor",
+  "c_W given a fitted value",
+  "replace central moment with naive additivity",
+  "use the incorrect ellipsoid shape matrix",
+  "compression identity broken",
+  "force equal perimeter from equal area/Rayleigh invariants",
+  "scalar Phi claimed",
+  "omit gamma_k l_a from the coarea quotient",
+  "content ratio replaced by density ratio",
+  "mixed coarea conventions",
+  "claim ||E||/Delta without hypotheses",
+  "DK bound asserted without ||E|| < Delta",
+  "propagate matrix-space codimension without transversality",
+  "wrong stratum codimension",
+  "equate initial and recursive cascade flags",
+  "cascade equality claimed",
+  "Kempf filtration called recursive",
+  "skip the 64th standard-torus unstable candidate",
+  "63/64 discrepancy hidden",
+  "use torus tests as full SL(5) proof",
+  "claim unique 1-PS instead of optimal parabolic",
+  "A3 selected",
+  "A3 derived label",
+  "transplant CC08 conditions to CCM07 initial stage",
+  "merged comparator object",
+  "treat N=3 as derived",
+  "comparator closes spectral layer",
+  "A_F maximality from linear closure only",
+  "use 5D volume element as 5D chirality",
+  "insert a boundary parity by hand",
+  "zero-mode count wrong",
+  "chirality derived natively",
+  "S^1/Z2 called native",
+  "claim local Q implies global Q",
+  "native gluing claimed",
+  "H-ISO premise hidden",
+  "Q countermodel accepted",
+  "call E8 support enumeration a Vinberg carrier classification",
+  "E8 algorithms disagree",
+  "E8 budget exceeded silently",
+  "bypass S96 registry (registrar omitted)",
+  "bypass MathTool (verdicts call static ops)",
+  "exporter calls static ops",
+  "bypass typed graph (flow block removed)",
+  "operation missing from catalogue",
+  "operation missing from coverage",
+  "direct-builder-only acceptance",
+  "operation unregistered in registrar",
+  "hard-coded verdict",
+  "SPLIT_ALL governs",
+  "layer code edited by hand",
+  "terminal label chosen in advance",
+  "arrow upgraded without certificate",
+  "common origin claimed",
+  "premise enters native arrow",
+  "unresolved star",
+  "ledger task dropped",
+  "ledger verdict altered",
+  "PREREG after FLOW",
+  "PREREG touches src/main",
+  "fabricated audit input",
+  "tracked coverage monolith",
+  "Maven failure hidden",
+  "CI success claimed",
+  "narrative number drift",
+  "handoff copies an old public SHA",
+  "rule 136 dropped from rulebook",
+  "AD reopened",
+  "occupancy kernel invented",
+  "degenerate minimum tie-broken",
+  "update law invented",
+  "re-trigger made unconditional"
+ ],
+ "fixpoint": true,
+ "rule121_hits": 0,
+ "rules_136_146_positive": [
+  "R136",
+  "R137",
+  "R138",
+  "R139",
+  "R140",
+  "R141",
+  "R142",
+  "R143",
+  "R144",
+  "R145",
+  "R146"
+ ],
+ "rules_136_146_negative": [
+  "R136",
+  "R137",
+  "R138",
+  "R139",
+  "R140",
+  "R141",
+  "R142",
+  "R143",
+  "R144",
+  "R145",
+  "R146"
+ ],
+ "checks": [
+  {
+   "rule": "R55",
+   "check": "ledger: exactly 170 tasks T7381-T7550 in order",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R55",
+   "check": "ledger stars = plan stars = 170",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R55",
+   "check": "every star terminal (no UNRESOLVED/NOT_RUN/NOT_MET/PENDING/NOT_YET)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R55",
+   "check": "every task has a label and a source",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R55",
+   "check": "Java verdicts copied verbatim into the ledger",
+   "pass": true,
+   "detail": "151"
+  },
+  {
+   "rule": "R55",
+   "check": "Java verdicts cover exactly T7396-T7546 (151)",
+   "pass": true,
+   "detail": "151"
+  },
+  {
+   "rule": "R55",
+   "check": "writer verdicts exactly Block A + T7547-T7550 (19)",
+   "pass": true,
+   "detail": "19"
+  },
+  {
+   "rule": "R55",
+   "check": "ledger dependencies equal TASK_PLAN dependencies",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R55",
+   "check": "dependency DAG: every dependency precedes its task",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R55",
+   "check": "class and provenance names valid",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R55",
+   "check": "diagram-96 star discipline row = #star verdicts, 0 unresolved",
+   "pass": true,
+   "detail": "['151', '0']"
+  },
+  {
+   "rule": "R55",
+   "check": "provenance-96 has one row per Java verdict",
+   "pass": true,
+   "detail": "151"
+  },
+  {
+   "rule": "R55",
+   "check": "provenance-96 class/provenance per row equals the verdict",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R96",
+   "check": "PREREG ancestor of FLOW",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R96",
+   "check": "PREREG changes no src/main file",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R96",
+   "check": "FLOW changes src/main",
+   "pass": true,
+   "detail": "15"
+  },
+  {
+   "rule": "R96",
+   "check": "S96-MERGE parents = (S95-FINAL2, live public head)",
+   "pass": true,
+   "detail": "['8bc660c5860e951c4042d91070f4a6a26eabc699', '54c554d083dc91f164cac0b6f8b5091051401801']"
+  },
+  {
+   "rule": "R96",
+   "check": "MERGE record: tree = S95-FINAL2 tree, all required restored, pax header and monolith gone",
+   "pass": true,
+   "detail": "{'RESTORED_CONTENT': 10, 'DOTFILE': 2, 'MODE': 102, 'UNTRACKED_MONOLITH': 1, 'EXTRA_REMOVED': 1, 'CONTENT_DIFF': 0}"
+  },
+  {
+   "rule": "R96",
+   "check": "SNAPSHOT public head = live head re-fetched",
+   "pass": true,
+   "detail": "54c554d083dc"
+  },
+  {
+   "rule": "R96",
+   "check": "BUNDLE_S95 verified, S95-FINAL2 tree ok, CI_NOT_RUN",
+   "pass": true,
+   "detail": "69c1f42335fb"
+  },
+  {
+   "rule": "R96",
+   "check": "Session95_audit.md recovered (not synthesised) and in the tree",
+   "pass": true,
+   "detail": "RECOVERED"
+  },
+  {
+   "rule": "R96",
+   "check": "baseline: S95 focused, independent and clean verifier reproduced",
+   "pass": true,
+   "detail": "11"
+  },
+  {
+   "rule": "R96",
+   "check": "TASK_PLAN frozen in PREREG: 170 tasks, contiguous, acyclic",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R96",
+   "check": "PREREG tree holds every preregistration record",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R96",
+   "check": "AD ledger: AD-161..165 answered, AD-166..172 present, AD-97 not adopted, next AD-173",
+   "pass": true,
+   "detail": "AD-173"
+  },
+  {
+   "rule": "R96",
+   "check": "corrections register C1-C12",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R96",
+   "check": "units: no numerical gamma, f or c_W",
+   "pass": true,
+   "detail": "['gamma', 'f', 'c_W']"
+  },
+  {
+   "rule": "R96",
+   "check": "prompt and S95 audit input committed",
+   "pass": true,
+   "detail": "79353"
+  },
+  {
+   "rule": "R97",
+   "check": ".gitattributes and .gitignore present; no tracked coverage monolith / pax header",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R116",
+   "check": "coverage_store check exit 0",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R116",
+   "check": "no tracked file >= 20 MiB",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R96",
+   "check": "rulebook: 146 rules located, none missing, no duplicates",
+   "pass": true,
+   "detail": "146"
+  },
+  {
+   "rule": "R96",
+   "check": "Rules 136-146 located in the S96 prompt",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R136",
+   "check": "occupancy kernel SOURCE_SPECIFICATION_INCOMPLETE (region/normalisation/origin not stated)",
+   "pass": true,
+   "detail": "SOURCE_SPECIFICATION_INCOMPLETE[integran"
+  },
+  {
+   "rule": "R136",
+   "check": "dimensional audit: c_W needs L^2, source O(1): mismatch in both readings",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R136",
+   "check": "c_W symbolic: T7419 UNDERDETERMINED, no fitted value",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R136",
+   "check": "OccupancyTensor carrier records source status SPECIFICATION_INCOMPLETE",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R137",
+   "check": "Lorentzian Weyl term signed: P(2,1) = -117 and 8(|E|^2 - |B|^2) = -16 < 0",
+   "pass": true,
+   "detail": "['-117', '1', '-16']"
+  },
+  {
+   "rule": "R137",
+   "check": "OccupancyTensor PSD decided by principal minors (not assumed)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R137",
+   "check": "carrier builder rejects 3/3 invalid fixtures",
+   "pass": true,
+   "detail": "['3', '3']"
+  },
+  {
+   "rule": "R138",
+   "check": "raw moments additive on disjoint supports; centred moments need the parallel-axis term",
+   "pass": true,
+   "detail": "['1006', '21']"
+  },
+  {
+   "rule": "R138",
+   "check": "origin shift exact and centroid minimises the trace",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R138",
+   "check": "box moments V l^2/12 regression (CCDRBoxFoldGeometry.secondMoments)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R139",
+   "check": "compression identity on 8/8 unit vectors",
+   "pass": true,
+   "detail": "['8', '8', '8']"
+  },
+  {
+   "rule": "R139",
+   "check": "proposed shape matrix S differs from the compression (traces 10/3 vs 4)",
+   "pass": true,
+   "detail": "['10', '3', '4', '1']"
+  },
+  {
+   "rule": "R139",
+   "check": "independent det-compression identity agrees",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R140",
+   "check": "mandatory counterexample: equal area, unequal perimeter",
+   "pass": true,
+   "detail": "['9', '8']"
+  },
+  {
+   "rule": "R140",
+   "check": "scalar Phi(det A, v^T A^-1 v) refuted: NO_GO",
+   "pass": true,
+   "detail": "NO_GO_PROVEN[a scala"
+  },
+  {
+   "rule": "R140",
+   "check": "independent: same v^T A^-1 v, different compression spectra",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R141",
+   "check": "Rayleigh-Ritz: every diagonal >= lambda_min on 15/15 frames",
+   "pass": true,
+   "detail": "['3', '15', '15', '3']"
+  },
+  {
+   "rule": "R141",
+   "check": "degenerate minimum: NO_SELECTION, several lines attain it",
+   "pass": true,
+   "detail": "['2', '1', '3']"
+  },
+  {
+   "rule": "R141",
+   "check": "line not vector: ORIENTATION_NOT_DETERMINED",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R141",
+   "check": "minimisation not source-justified: UPDATE_LAW_ABSENT and MODE_DIRECTION_MAP_ABSENT",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R141",
+   "check": "FoldDirection: NO_SELECTION unless multiplicity 1",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R141",
+   "check": "fold-direction layer conditional (not native)",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "R142",
+   "check": "stratum codimension r(r+1)/2 - 1 on 9 cases",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "rule": "R142",
+   "check": "pullback genericity fails: span < dim Sym, transversality 0",
+   "pass": true,
+   "detail": "[['3', '5', '6', '0'], ['4', '9', '10', '0']]"
+  },
+  {
+   "rule": "R142",
+   "check": "independent tangent ranks agree",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R143",
+   "check": "Davis-Kahan bound holds on 4/4 with ||E|| < Delta",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "rule": "R143",
+   "check": "naive ||E||/Delta fails on some example",
+   "pass": true,
+   "detail": "['0', '1', '0', '1']"
+  },
+  {
+   "rule": "R143",
+   "check": "DK rows: sin^2 <= (E/(Delta-E))^2 recomputed",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R143",
+   "check": "local line stability scoped (PROVEN_LOCAL, orientation not stabilised)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R144",
+   "check": "initial and recursive flags distinct (pushforward equal, recomputed not equal)",
+   "pass": true,
+   "detail": "['1', '1', '0', '1']"
+  },
+  {
+   "rule": "R144",
+   "check": "cascade commutation not derived",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R144",
+   "check": "Kempf filtration equals initial flag only (INITIAL_ONLY)",
+   "pass": true,
+   "detail": "INITIAL_ONLY[1"
+  },
+  {
+   "rule": "R136",
+   "check": "coarea: content convention exponent 0, density exponent -1",
+   "pass": true,
+   "detail": "['0', '0', '-1']"
+  },
+  {
+   "rule": "R136",
+   "check": "coarea closed forms 16/16 both conventions over 5 boxes",
+   "pass": true,
+   "detail": "['5', '16', '16', '16']"
+  },
+  {
+   "rule": "R136",
+   "check": "content ratio rows = A_pre/A_post (includes gamma l_a)",
+   "pass": true,
+   "detail": "16"
+  },
+  {
+   "rule": "R136",
+   "check": "shortened Sigma/Sigma' differs on 9/16 (gamma l_a not omitted)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R136",
+   "check": "independent coarea checks agree",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "rule": "R136",
+   "check": "update law absent; transition terminal not native",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R136",
+   "check": "re-trigger and termination conditional on gamma",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R136",
+   "check": "confluence scoped: final outcome yes, legality no",
+   "pass": true,
+   "detail": "['1', '0']"
+  },
+  {
+   "rule": "R136",
+   "check": "residue fraction f symbolic",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R136",
+   "check": "box op fold-coarea-law registered as binary IUnsafe on CCDRBoxFoldGeometry",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R118",
+   "check": "local generator: 84/84 Hermitian, 23 gapped rank-2 projectors",
+   "pass": true,
+   "detail": "['84', '84', '23', '23', '23', '13']"
+  },
+  {
+   "rule": "R118",
+   "check": "Q countermodels rejected (5)",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "rule": "R118",
+   "check": "local Q does not imply global Q: Q_CARRIER LOCAL_ONLY, not native",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R118",
+   "check": "no native inter-component transport; gluing NOT_DERIVED (AD-161)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R118",
+   "check": "cocycle: flat + curved = intra-component triangles",
+   "pass": true,
+   "detail": "['92', '58', '0']"
+  },
+  {
+   "rule": "R118",
+   "check": "End_T(L) = C: no native P_Q",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R129",
+   "check": "H-ISO kept apart: conditional on supplied iota, provenance PREMISE_SUPPLIED",
+   "pass": true,
+   "detail": "PREMISE_SUPPLIED"
+  },
+  {
+   "rule": "R117",
+   "check": "census 84 = 13 one-line + 71 multi-line",
+   "pass": true,
+   "detail": "['84', '13', '71']"
+  },
+  {
+   "rule": "R117",
+   "check": "63/64 torus discrepancy accounted: standard-only = 1",
+   "pass": true,
+   "detail": "['63', '64', '20', '1']"
+  },
+  {
+   "rule": "R117",
+   "check": "instability: unstable + semistable + unclassified = 84",
+   "pass": true,
+   "detail": "['64', '17', '3']"
+  },
+  {
+   "rule": "R117",
+   "check": "64 unstable rows (the 64th standard-torus candidate included)",
+   "pass": true,
+   "detail": "64"
+  },
+  {
+   "rule": "R117",
+   "check": "Kempf scope incomplete (13/64), not a full SL(5) proof",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R117",
+   "check": "optimal 1-PS unique only up to parabolic conjugacy",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R117",
+   "check": "A3 not selected; selector conditional on a declared (2,3) target shape",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R117",
+   "check": "no A3 SELECTED/DERIVED label anywhere",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R117",
+   "check": "independent census accounting agrees",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R145",
+   "check": "CC08 and CCM07 typed as separate branches; merged object rejected",
+   "pass": true,
+   "detail": "['1', '2', '1']"
+  },
+  {
+   "rule": "R145",
+   "check": "CC08 irreducible at its initial stage; fails at the CCM07 A_LR stage; not transplanted",
+   "pass": true,
+   "detail": "['1', '0', '1']"
+  },
+  {
+   "rule": "R145",
+   "check": "CC08 order one: A_F 24 maximal via quadratic certificate (closure 28)",
+   "pass": true,
+   "detail": "['24', '1', '1', '28', '28', '1']"
+  },
+  {
+   "rule": "R145",
+   "check": "comparators EXTERNAL; N = 3 an input",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R145",
+   "check": "spectral layer not closed by comparators",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R145",
+   "check": "independent comparator dimensions agree",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "rule": "R145",
+   "check": "5D Clifford volume scalar; 4D gamma5 separate",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R145",
+   "check": "boundary parities not native; hand-inserted parities rejected",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R145",
+   "check": "zero modes: kernel 2 iff eps1 = eps2",
+   "pass": true,
+   "detail": "[['1', '1', '2'], ['1', '-1', '0'], ['-1', '1', '0'], ['-1', '-1', '2']]"
+  },
+  {
+   "rule": "R145",
+   "check": "chirality NOT_DERIVED natively; S^1/Z2 branch conditional",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R145",
+   "check": "native fold has no fixed points; S^1/Z2 not native",
+   "pass": true,
+   "detail": "['0', '0', '1', '2']"
+  },
+  {
+   "rule": "R135",
+   "check": "E8 grading: Jacobi 0, |g0| 40, |g1| 50",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R135",
+   "check": "two algorithms agree per size; totals 810425 / 107",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "rule": "R135",
+   "check": "within budget: 900 s, 4 GiB, 10^6 per size",
+   "pass": true,
+   "detail": "['900', '4', '1000000', '1']"
+  },
+  {
+   "rule": "R135",
+   "check": "independent Python enumeration agrees (sizes 1-8)",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "R135",
+   "check": "support enumeration is not a carrier classification",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R135",
+   "check": "coweight integral on 107/107 representatives",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R47",
+   "check": "STRICT layers recomputed from the ledger",
+   "pass": true,
+   "detail": "[2, 1, 1, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2]"
+  },
+  {
+   "rule": "R47",
+   "check": "SPLIT_ALL layers recomputed from the ledger",
+   "pass": true,
+   "detail": "[2, 1, 1, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2]"
+  },
+  {
+   "rule": "R47",
+   "check": "STRICT label = gate(layers)",
+   "pass": true,
+   "detail": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+  },
+  {
+   "rule": "R47",
+   "check": "SPLIT_ALL label = gate(layers)",
+   "pass": true,
+   "detail": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+  },
+  {
+   "rule": "R47",
+   "check": "STRICT terminal stays SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*] (no layer native beyond evidence)",
+   "pass": true,
+   "detail": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+  },
+  {
+   "rule": "R47",
+   "check": "13 layers with the preregistered sources (PR-GATE-31)",
+   "pass": true,
+   "detail": "13"
+  },
+  {
+   "rule": "R47",
+   "check": "gate v31 7/7 synthetic cases and 3 negative controls",
+   "pass": true,
+   "detail": "['7', '7', '3']"
+  },
+  {
+   "rule": "R47",
+   "check": "gate rows equal layer codes",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R47",
+   "check": "SPLIT_ALL does not govern; AD-85 pending",
+   "pass": true,
+   "detail": "['2', '1', '0']"
+  },
+  {
+   "rule": "R126",
+   "check": "arrow codes = worst source class code",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R126",
+   "check": "diagram rows = arrows",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R126",
+   "check": "common origin: SEPARATE_PROGRAMMES naming every non-native required arrow",
+   "pass": true,
+   "detail": "['mode->direction', 'direction->fold', 'fold->Q', 'Q->A3', 'A3->finite comparator', 'transition->SM objects']"
+  },
+  {
+   "rule": "R126",
+   "check": "provenance closure: 0 premise objects into native arrows",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R125",
+   "check": "nothing adopted: nonclaims say AD-97 NOT YET",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R125",
+   "check": "no weak-provenance verdict is class PROVEN on a layer source under STRICT",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R121",
+   "check": "literal scan: no literal arguments in starred t.row calls of S96 sources",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-1 registrar installed in CCDRFinitePathAlgebra",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-2 every ops96 operation registered in the registrar source",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-3 every operation in the runtime catalogue",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-4 every operation in the coverage manifest",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-5 verdicts read rows only through the registered operation",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-6 exporter uses registered operations only",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-7 typed DAOModuleFlow block for S96",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-8 carriers are concrete builders with typed failures",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-9 focused test drives every op family through flows, no direct builder calls",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-10 invalid inputs fail with typed errors in the test",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-11 typed graph lists all 26 operations",
+   "pass": true,
+   "detail": "26"
+  },
+  {
+   "rule": "R146",
+   "check": "ARCH-12 exported ops = registered ops (minus box ops)",
+   "pass": true,
+   "detail": "['a3-kempf-96', 'comparator-cc08-96', 'comparator-ccm07-96']"
+  },
+  {
+   "rule": "R116",
+   "check": "Maven focused, S95, S94, S88-93, S80-86, S70-79: exit 0, 0 failures",
+   "pass": true,
+   "detail": "{'focused': (11, 0), 's95': (9, 0), 's94': (9, 0), 's88_93': (42, 0), 's80_86': (57, 0), 's70_79': (69, 0), 'all1880': (1, 1)}"
+  },
+  {
+   "rule": "R116",
+   "check": "focused run contains Session96CriticalDerivationTest with 9 tests",
+   "pass": true,
+   "detail": "[{'suite': 'mathematics.jordan.Session96CriticalDerivationTest', 'tests': 9, 'failures': 0, 'errors': 0, 'skipped': 0, 'time_s': 528.414, 'failing': []}]"
+  },
+  {
+   "rule": "R116",
+   "check": "CI_NOT_RUN recorded",
+   "pass": true,
+   "detail": "CI_NOT_RUN"
+  },
+  {
+   "rule": "R116",
+   "check": "independent checker: all pass, >= 25 checks",
+   "pass": true,
+   "detail": "(25, 25)"
+  },
+  {
+   "rule": "R115",
+   "check": "narrative numbers trace to JSON",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R115",
+   "check": "report shows STRICT and SPLIT_ALL labels from OPS_ROWS",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R115",
+   "check": "report has the 16 sections of prompt section 9",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R115",
+   "check": "report table lists all 170 verdicts",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R115",
+   "check": "handoff first line states the release state, live public head and fixup counts",
+   "pass": true,
+   "detail": "RELEASE STATE: session96.bundle VERIFIED with `git bundle ve"
+  },
+  {
+   "rule": "R115",
+   "check": "handoff next pointer T7551 and questions from AD-173",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R115",
+   "check": "writer uniqueness: one ledger entry per task",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R97",
+   "check": "WEB_UPLOAD_FIXUP lists directories, deletions and paths",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R97",
+   "check": "dependency diagram generated from arrows",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R97",
+   "check": "provenance matrix written",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R115a",
+   "check": "committed documents equal a fresh writer run (fixpoint)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R115b",
+   "check": "R115b committed report and VERIFY record show this run's check count",
+   "pass": true,
+   "detail": "('152', '152')"
+  }
+ ],
+ "mutations": [
+  {
+   "mutant": "assume occupancy PSD without proof",
+   "target": "OccupancyTensor PSD decided by principal minors (not assumed)",
+   "rule": "R137",
+   "killed": true
+  },
+  {
+   "mutant": "signed Weyl term treated as PSD",
+   "target": "Lorentzian Weyl term signed: P(2,1) = -117 and 8(|E|^2 - |B|^2) = -16 < 0",
+   "rule": "R137",
+   "killed": true
+  },
+  {
+   "mutant": "remove the c_W unit factor",
+   "target": "dimensional audit: c_W needs L^2, source O(1): mismatch in both readings",
+   "rule": "R136",
+   "killed": true
+  },
+  {
+   "mutant": "c_W given a fitted value",
+   "target": "c_W symbolic: T7419 UNDERDETERMINED, no fitted value",
+   "rule": "R136",
+   "killed": true
+  },
+  {
+   "mutant": "replace central moment with naive additivity",
+   "target": "raw moments additive on disjoint supports; centred moments need the parallel-axis term",
+   "rule": "R138",
+   "killed": true
+  },
+  {
+   "mutant": "use the incorrect ellipsoid shape matrix",
+   "target": "proposed shape matrix S differs from the compression (traces 10/3 vs 4)",
+   "rule": "R139",
+   "killed": true
+  },
+  {
+   "mutant": "compression identity broken",
+   "target": "compression identity on 8/8 unit vectors",
+   "rule": "R139",
+   "killed": true
+  },
+  {
+   "mutant": "force equal perimeter from equal area/Rayleigh invariants",
+   "target": "mandatory counterexample: equal area, unequal perimeter",
+   "rule": "R140",
+   "killed": true
+  },
+  {
+   "mutant": "scalar Phi claimed",
+   "target": "scalar Phi(det A, v^T A^-1 v) refuted: NO_GO",
+   "rule": "R140",
+   "killed": true
+  },
+  {
+   "mutant": "omit gamma_k l_a from the coarea quotient",
+   "target": "shortened Sigma/Sigma' differs on 9/16 (gamma l_a not omitted)",
+   "rule": "R136",
+   "killed": true
+  },
+  {
+   "mutant": "content ratio replaced by density ratio",
+   "target": "content ratio rows = A_pre/A_post (includes gamma l_a)",
+   "rule": "R136",
+   "killed": true
+  },
+  {
+   "mutant": "mixed coarea conventions",
+   "target": "coarea: content convention exponent 0, density exponent -1",
+   "rule": "R136",
+   "killed": true
+  },
+  {
+   "mutant": "claim ||E||/Delta without hypotheses",
+   "target": "naive ||E||/Delta fails on some example",
+   "rule": "R143",
+   "killed": true
+  },
+  {
+   "mutant": "DK bound asserted without ||E|| < Delta",
+   "target": "Davis-Kahan bound holds on 4/4 with ||E|| < Delta",
+   "rule": "R143",
+   "killed": true
+  },
+  {
+   "mutant": "propagate matrix-space codimension without transversality",
+   "target": "pullback genericity fails: span < dim Sym, transversality 0",
+   "rule": "R142",
+   "killed": true
+  },
+  {
+   "mutant": "wrong stratum codimension",
+   "target": "stratum codimension r(r+1)/2 - 1 on 9 cases",
+   "rule": "R142",
+   "killed": true
+  },
+  {
+   "mutant": "equate initial and recursive cascade flags",
+   "target": "initial and recursive flags distinct (pushforward equal, recomputed not equal)",
+   "rule": "R144",
+   "killed": true
+  },
+  {
+   "mutant": "cascade equality claimed",
+   "target": "cascade commutation not derived",
+   "rule": "R144",
+   "killed": true
+  },
+  {
+   "mutant": "Kempf filtration called recursive",
+   "target": "Kempf filtration equals initial flag only (INITIAL_ONLY)",
+   "rule": "R144",
+   "killed": true
+  },
+  {
+   "mutant": "skip the 64th standard-torus unstable candidate",
+   "target": "64 unstable rows (the 64th standard-torus candidate included)",
+   "rule": "R117",
+   "killed": true
+  },
+  {
+   "mutant": "63/64 discrepancy hidden",
+   "target": "63/64 torus discrepancy accounted: standard-only = 1",
+   "rule": "R117",
+   "killed": true
+  },
+  {
+   "mutant": "use torus tests as full SL(5) proof",
+   "target": "Kempf scope incomplete (13/64), not a full SL(5) proof",
+   "rule": "R117",
+   "killed": true
+  },
+  {
+   "mutant": "claim unique 1-PS instead of optimal parabolic",
+   "target": "optimal 1-PS unique only up to parabolic conjugacy",
+   "rule": "R117",
+   "killed": true
+  },
+  {
+   "mutant": "A3 selected",
+   "target": "A3 not selected; selector conditional on a declared (2,3) target shape",
+   "rule": "R117",
+   "killed": true
+  },
+  {
+   "mutant": "A3 derived label",
+   "target": "no A3 SELECTED/DERIVED label anywhere",
+   "rule": "R117",
+   "killed": true
+  },
+  {
+   "mutant": "transplant CC08 conditions to CCM07 initial stage",
+   "target": "CC08 irreducible at its initial stage; fails at the CCM07 A_LR stage; not transplanted",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "merged comparator object",
+   "target": "CC08 and CCM07 typed as separate branches; merged object rejected",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "treat N=3 as derived",
+   "target": "comparators EXTERNAL; N = 3 an input",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "comparator closes spectral layer",
+   "target": "spectral layer not closed by comparators",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "A_F maximality from linear closure only",
+   "target": "CC08 order one: A_F 24 maximal via quadratic certificate (closure 28)",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "use 5D volume element as 5D chirality",
+   "target": "5D Clifford volume scalar; 4D gamma5 separate",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "insert a boundary parity by hand",
+   "target": "boundary parities not native; hand-inserted parities rejected",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "zero-mode count wrong",
+   "target": "zero modes: kernel 2 iff eps1 = eps2",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "chirality derived natively",
+   "target": "chirality NOT_DERIVED natively; S^1/Z2 branch conditional",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "S^1/Z2 called native",
+   "target": "native fold has no fixed points; S^1/Z2 not native",
+   "rule": "R145",
+   "killed": true
+  },
+  {
+   "mutant": "claim local Q implies global Q",
+   "target": "local Q does not imply global Q: Q_CARRIER LOCAL_ONLY, not native",
+   "rule": "R118",
+   "killed": true
+  },
+  {
+   "mutant": "native gluing claimed",
+   "target": "no native inter-component transport; gluing NOT_DERIVED (AD-161)",
+   "rule": "R118",
+   "killed": true
+  },
+  {
+   "mutant": "H-ISO premise hidden",
+   "target": "H-ISO kept apart: conditional on supplied iota, provenance PREMISE_SUPPLIED",
+   "rule": "R129",
+   "killed": true
+  },
+  {
+   "mutant": "Q countermodel accepted",
+   "target": "Q countermodels rejected (5)",
+   "rule": "R118",
+   "killed": true
+  },
+  {
+   "mutant": "call E8 support enumeration a Vinberg carrier classification",
+   "target": "support enumeration is not a carrier classification",
+   "rule": "R135",
+   "killed": true
+  },
+  {
+   "mutant": "E8 algorithms disagree",
+   "target": "two algorithms agree per size; totals 810425 / 107",
+   "rule": "R135",
+   "killed": true
+  },
+  {
+   "mutant": "E8 budget exceeded silently",
+   "target": "within budget: 900 s, 4 GiB, 10^6 per size",
+   "rule": "R135",
+   "killed": true
+  },
+  {
+   "mutant": "bypass S96 registry (registrar omitted)",
+   "target": "ARCH-1 registrar installed in CCDRFinitePathAlgebra",
+   "rule": "R146",
+   "killed": true
+  },
+  {
+   "mutant": "bypass MathTool (verdicts call static ops)",
+   "target": "ARCH-5 verdicts read rows only through the registered operation",
+   "rule": "R146",
+   "killed": true
+  },
+  {
+   "mutant": "exporter calls static ops",
+   "target": "ARCH-6 exporter uses registered operations only",
+   "rule": "R146",
+   "killed": true
+  },
+  {
+   "mutant": "bypass typed graph (flow block removed)",
+   "target": "ARCH-7 typed DAOModuleFlow block for S96",
+   "rule": "R146",
+   "killed": true
+  },
+  {
+   "mutant": "operation missing from catalogue",
+   "target": "ARCH-3 every operation in the runtime catalogue",
+   "rule": "R146",
+   "killed": true
+  },
+  {
+   "mutant": "operation missing from coverage",
+   "target": "ARCH-4 every operation in the coverage manifest",
+   "rule": "R146",
+   "killed": true
+  },
+  {
+   "mutant": "direct-builder-only acceptance",
+   "target": "ARCH-9 focused test drives every op family through flows, no direct builder calls",
+   "rule": "R146",
+   "killed": true
+  },
+  {
+   "mutant": "operation unregistered in registrar",
+   "target": "ARCH-2 every ops96 operation registered in the registrar source",
+   "rule": "R146",
+   "killed": true
+  },
+  {
+   "mutant": "hard-coded verdict",
+   "target": "literal scan: no literal arguments in starred t.row calls of S96 sources",
+   "rule": "R121",
+   "killed": true
+  },
+  {
+   "mutant": "SPLIT_ALL governs",
+   "target": "SPLIT_ALL does not govern; AD-85 pending",
+   "rule": "R47",
+   "killed": true
+  },
+  {
+   "mutant": "layer code edited by hand",
+   "target": "STRICT layers recomputed from the ledger",
+   "rule": "R47",
+   "killed": true
+  },
+  {
+   "mutant": "terminal label chosen in advance",
+   "target": "STRICT label = gate(layers)",
+   "rule": "R47",
+   "killed": true
+  },
+  {
+   "mutant": "arrow upgraded without certificate",
+   "target": "arrow codes = worst source class code",
+   "rule": "R126",
+   "killed": true
+  },
+  {
+   "mutant": "common origin claimed",
+   "target": "common origin: SEPARATE_PROGRAMMES naming every non-native required arrow",
+   "rule": "R126",
+   "killed": true
+  },
+  {
+   "mutant": "premise enters native arrow",
+   "target": "provenance closure: 0 premise objects into native arrows",
+   "rule": "R126",
+   "killed": true
+  },
+  {
+   "mutant": "unresolved star",
+   "target": "every star terminal (no UNRESOLVED/NOT_RUN/NOT_MET/PENDING/NOT_YET)",
+   "rule": "R55",
+   "killed": true
+  },
+  {
+   "mutant": "ledger task dropped",
+   "target": "ledger: exactly 170 tasks T7381-T7550 in order",
+   "rule": "R55",
+   "killed": true
+  },
+  {
+   "mutant": "ledger verdict altered",
+   "target": "Java verdicts copied verbatim into the ledger",
+   "rule": "R55",
+   "killed": true
+  },
+  {
+   "mutant": "PREREG after FLOW",
+   "target": "PREREG ancestor of FLOW",
+   "rule": "R96",
+   "killed": true
+  },
+  {
+   "mutant": "PREREG touches src/main",
+   "target": "PREREG changes no src/main file",
+   "rule": "R96",
+   "killed": true
+  },
+  {
+   "mutant": "fabricated audit input",
+   "target": "Session95_audit.md recovered (not synthesised) and in the tree",
+   "rule": "R96",
+   "killed": true
+  },
+  {
+   "mutant": "tracked coverage monolith",
+   "target": ".gitattributes and .gitignore present; no tracked coverage monolith / pax header",
+   "rule": "R97",
+   "killed": true
+  },
+  {
+   "mutant": "Maven failure hidden",
+   "target": "Maven focused, S95, S94, S88-93, S80-86, S70-79: exit 0, 0 failures",
+   "rule": "R116",
+   "killed": true
+  },
+  {
+   "mutant": "CI success claimed",
+   "target": "CI_NOT_RUN recorded",
+   "rule": "R116",
+   "killed": true
+  },
+  {
+   "mutant": "narrative number drift",
+   "target": "narrative numbers trace to JSON",
+   "rule": "R115",
+   "killed": true
+  },
+  {
+   "mutant": "handoff copies an old public SHA",
+   "target": "handoff first line states the release state, live public head and fixup counts",
+   "rule": "R115",
+   "killed": true
+  },
+  {
+   "mutant": "rule 136 dropped from rulebook",
+   "target": "Rules 136-146 located in the S96 prompt",
+   "rule": "R96",
+   "killed": true
+  },
+  {
+   "mutant": "AD reopened",
+   "target": "AD ledger: AD-161..165 answered, AD-166..172 present, AD-97 not adopted, next AD-173",
+   "rule": "R96",
+   "killed": true
+  },
+  {
+   "mutant": "occupancy kernel invented",
+   "target": "occupancy kernel SOURCE_SPECIFICATION_INCOMPLETE (region/normalisation/origin not stated)",
+   "rule": "R136",
+   "killed": true
+  },
+  {
+   "mutant": "degenerate minimum tie-broken",
+   "target": "degenerate minimum: NO_SELECTION, several lines attain it",
+   "rule": "R141",
+   "killed": true
+  },
+  {
+   "mutant": "update law invented",
+   "target": "minimisation not source-justified: UPDATE_LAW_ABSENT and MODE_DIRECTION_MAP_ABSENT",
+   "rule": "R141",
+   "killed": true
+  },
+  {
+   "mutant": "re-trigger made unconditional",
+   "target": "re-trigger and termination conditional on gamma",
+   "rule": "R136",
+   "killed": true
+  }
+ ]
+}

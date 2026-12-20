@@ -1,0 +1,49 @@
+{
+ "id": "PR-GATE-31",
+ "task": "T7389",
+ "frozen_before_results": true,
+ "layers": [
+  "RANK_IDENTIFIABILITY (S93 T6905)",
+  "LOCAL_MAP (S93 T6925)",
+  "CAPACITY (S93 T6945)",
+  "CONNECTION (T7463, T7464)",
+  "FOLD_DIRECTION (T7430)",
+  "Q_CARRIER (T7475)",
+  "A3 (T7495)",
+  "CARRIER (T7467)",
+  "SPECTRAL (T7515)",
+  "ORIENTATION (T7530)",
+  "FAMILY (T7505, T7513)",
+  "TRANSITION (T7450)",
+  "COMMON_ORIGIN (T7545)"
+ ],
+ "layer_codes": {
+  "0": "DERIVED",
+  "1": "CONDITIONAL",
+  "2": "UNDERDETERMINED / BLOCKED / NOT_DERIVED / PREMISE",
+  "3": "CONTRADICTED"
+ },
+ "rule47_cap": "a layer supported only by DECLARED / PREMISE_SUPPLIED / EXPLICIT_USER_DECISION is capped at CONDITIONAL",
+ "labels": {
+  "A": "SM_STRUCT_DERIVED_OVER[I96]",
+  "B": "SM_STRUCT_CONDITIONAL[P*; Q*; L1..L4]",
+  "C": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "D": "SM_STRUCT_OBSTRUCTED"
+ },
+ "truth_table": [
+  "D if some layer = 3",
+  "A if all layers = 0",
+  "B if all layers <= 1",
+  "C otherwise"
+ ],
+ "policies": {
+  "STRICT": "governing (AD-94)",
+  "SPLIT_ALL": "separate (AD-85 pending)"
+ },
+ "synthetic_cases": 7,
+ "negative_controls": [
+  "capped layer not A",
+  "missing verdict -> 2",
+  "single-layer change moves the label"
+ ]
+}

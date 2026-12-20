@@ -105,4 +105,28 @@ public final class CCDRBoxFoldGeometry implements Serializable {
         for(int a=0;a<n;a++) { out[a][0]=occupancy.get(a).equals(min)?Rational.ONE:Rational.ZERO; out[a][1]=geometric.get(a); }
         return new RationalMatrix(out);
     }
+
+    /** Session 96 coarea conventions for the axis fold k -&gt; k-1 (Rules 136, 140; prompt section 3.4). */
+    public static final int CONTENT_PRESERVED=0, FIXED_DENSITY=1;
+    /**
+     * Session 96 (T7433-T7438): exact quotient ratio of chi = G_k S / A for the fold along axis a. Input [convention (0 content preserved S' = S, 1 fixed quotient density S' = S / l_a), a].
+     * Row [A_pre = 2 V sum_i 1/l_i, A_post = 2 (V / l_a) sum_(b != a) 1/l_b, (chi'/chi) / gamma_k, closed form ((l_a + 1/Sigma') for content, Sigma/Sigma' for density), length exponent of chi'/chi
+     * (0 dimensionless for content; -1 for fixed density since [gamma_k] = L^-1), shortened ratio Sigma/Sigma' equals the convention's ratio / gamma_k (1/0)]. gamma_k = G_(k-1)/G_k stays symbolic.
+     */
+    public RationalMatrix coareaQuotient(RationalVector in) {
+        if(in.dimension()!=2) throw MathFailure.invalid("Supply [convention (0 content, 1 fixed density), axis]");
+        int conv=in.get(0).numerator().intValue(), a=in.get(1).numerator().intValue(), n=extents.dimension();
+        if(!in.get(0).denominator().equals(java.math.BigInteger.ONE)||(conv!=CONTENT_PRESERVED&&conv!=FIXED_DENSITY)) throw MathFailure.invalid("Convention must be 0 (content preserved) or 1 (fixed density)");
+        if(!in.get(1).denominator().equals(java.math.BigInteger.ONE)||a<0||a>=n) throw MathFailure.invalid("Axis index out of range");
+        Rational V=Rational.ONE,sig=Rational.ZERO,sigp=Rational.ZERO; for(int i=0;i<n;i++) { V=V.multiply(extents.get(i)); Rational r=Rational.ONE.divide(extents.get(i)); sig=sig.add(r); if(i!=a) sigp=sigp.add(r); }
+        Rational la=extents.get(a), pre=Rational.of(2).multiply(V).multiply(sig), post=Rational.of(2).multiply(V.divide(la)).multiply(sigp), area=pre.divide(post);
+        Rational ratio=conv==CONTENT_PRESERVED?area:area.divide(la), closed=conv==CONTENT_PRESERVED?la.add(Rational.ONE.divide(sigp)):sig.divide(sigp);
+        if(!ratio.equals(closed)) throw new IllegalStateException("coarea closed form failed");
+        Rational shortened=sig.divide(sigp);
+        return new RationalMatrix(new Rational[][]{{pre,post,ratio,closed,Rational.of(conv==CONTENT_PRESERVED?0:-1),shortened.equals(ratio)?Rational.ONE:Rational.ZERO}});
+    }
+    /** Session 96 (T7404): centred second-moment tensor of the uniform box, diag(V l_a^2 / 12) (exact antiderivative of x^2 on [-l/2, l/2]); row a = [l_a, V, M_aa]. */
+    public RationalMatrix secondMoments() { int n=extents.dimension(); Rational V=Rational.ONE; for(int i=0;i<n;i++) V=V.multiply(extents.get(i)); Rational[][] o=new Rational[n][3];
+        for(int a=0;a<n;a++) { Rational l=extents.get(a), half=l.divide(Rational.of(2)), cube=half.pow(3).multiply(Rational.of(2)).divide(Rational.of(3)); o[a][0]=l; o[a][1]=V; o[a][2]=V.divide(l).multiply(cube); }
+        return new RationalMatrix(o); }
 }

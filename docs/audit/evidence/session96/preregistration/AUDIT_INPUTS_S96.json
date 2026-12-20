@@ -1,0 +1,30 @@
+{
+ "task": "T7383",
+ "Session95_audit": {
+  "status": "RECOVERED",
+  "source": "co-scientist-outputs/CCDR Standard Model derivation audit/Session95_audit.md (workspace, written by the S95 audit 20 Dec 2026)",
+  "sha256": "2e2d0e403efd820f8dd667feea423fafe9548153e457792330739590d6e97200",
+  "path": "docs/audit/inputs/Session95_audit.md",
+  "bytes": 11599,
+  "in_S95_bundle": false
+ },
+ "Session93_audit": {
+  "status": "RESTORED",
+  "reason": "absent from docs/audit/inputs at S96-MERGE (S93 audit never committed)",
+  "sha256": "035c66b102cc02e09bf9ba260ad62661094b3d33403db12a6f4f90211f2727df",
+  "path": "docs/audit/inputs/Session93_audit.md"
+ },
+ "present_after": {
+  "Session90_audit.md": true,
+  "Session91_audit.md": true,
+  "Session92_audit.md": true,
+  "Session93_audit.md": true,
+  "Session94_audit.md": true,
+  "Session95_audit.md": true
+ },
+ "S92_S94_blobs": {
+  "Session92_audit.md": "33c2a4a3d32540e923f866c01d6d68897005c5f1",
+  "Session94_audit.md": "9db8af93c73feeac0fd705239d5c9945efd3f7ca"
+ },
+ "rule": "no audit text synthesised; inputs copied byte-for-byte from the author workspace"
+}

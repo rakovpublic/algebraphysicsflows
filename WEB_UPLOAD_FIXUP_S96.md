@@ -1,0 +1,196 @@
+# WEB_UPLOAD_FIXUP_S96 — Session 96 (T7550; Rules 97, 116, 127)
+
+Preferred: `git fetch session96.bundle session96 && git push origin session96:ccdr-derivation-audit` (preserves modes, dotfiles, new directories and history).
+The GitHub web UI has dropped new directories, `docs/prompts` and `docs/audit/inputs` in earlier sessions.
+
+Web UI route: apply `PUBLIC_DELTA_S96.zip` on top of public head `54c554d083dc91f164cac0b6f8b5091051401801`; then
+
+1. create **every directory** below by hand and upload each file into it;
+2. delete every path in `DELETE_LIST.txt` (listed below);
+3. keep `.gitattributes` / `.gitignore` (present in the delta);
+4. run `python3 tools/session96/check_public_tree.py --profile WEB_UPLOAD <new public head> S96-FINAL`: CONTENT must PASS with 0 missing paths and the Rule 127 block must PASS.
+
+## Directories to create by hand (4)
+- `docs/audit/evidence/session96/`
+- `docs/audit/evidence/session96/preregistration/`
+- `mathematics-coverage/`
+- `tools/session96/`
+
+## Paths to delete (2)
+- `mathematics-coverage.json`
+- `pax_global_header`
+
+## CONTENT paths the upload must contain (173)
+- [ ] `.gitattributes`
+- [ ] `.gitignore`
+- [ ] `SESSION96_HANDOFF.md`
+- [ ] `SESSION96_REPORT_T7381_PLUS.md`
+- [ ] `WEB_UPLOAD_FIXUP_S96.md`
+- [ ] `docs/audit/AUTHOR_DECISIONS_S96.json`
+- [ ] `docs/audit/CORRECTIONS_S96.md`
+- [ ] `docs/audit/DEPENDENCY_DIAGRAM_S96.md`
+- [ ] `docs/audit/PROVENANCE_S96.md`
+- [ ] `docs/audit/RULEBOOK_S96.json`
+- [ ] `docs/audit/SST96_LAYERED_STRUCTURAL_THEOREM.md`
+- [ ] `docs/audit/TASK7381_PLUS_TYPED_GRAPH.json`
+- [ ] `docs/audit/evidence/session96/TASK7381_PLUS_CHECK_INDEPENDENT.json`
+- [ ] `docs/audit/evidence/session96/TASK7381_PLUS_NARRATIVE_MAP.json`
+- [ ] `docs/audit/evidence/session96/TASK7381_PLUS_OPS_ROWS.json`
+- [ ] `docs/audit/evidence/session96/TASK7381_PLUS_TASK_LEDGER.json`
+- [ ] `docs/audit/evidence/session96/TASK7381_PLUS_TELEMETRY.json`
+- [ ] `docs/audit/evidence/session96/TASK7381_PLUS_VERIFY.json`
+- [ ] `docs/audit/evidence/session96/preregistration/ARCHITECTURE_INVENTORY_S96.json`
+- [ ] `docs/audit/evidence/session96/preregistration/AUDIT_INPUTS_S96.json`
+- [ ] `docs/audit/evidence/session96/preregistration/BASELINE_S96.json`
+- [ ] `docs/audit/evidence/session96/preregistration/BUNDLE_S95.json`
+- [ ] `docs/audit/evidence/session96/preregistration/FREEZE_DATA96.json`
+- [ ] `docs/audit/evidence/session96/preregistration/MERGE_S96.json`
+- [ ] `docs/audit/evidence/session96/preregistration/PR-GATE-31.json`
+- [ ] `docs/audit/evidence/session96/preregistration/PROVENANCE_SCHEMA_S96.json`
+- [ ] `docs/audit/evidence/session96/preregistration/SNAPSHOT_S96.json`
+- [ ] `docs/audit/evidence/session96/preregistration/TASK_PLAN_S96.json`
+- [ ] `docs/audit/evidence/session96/preregistration/UNITS_S96.json`
+- [ ] `docs/audit/inputs/Session92_audit.md`
+- [ ] `docs/audit/inputs/Session93_audit.md`
+- [ ] `docs/audit/inputs/Session95_audit.md`
+- [ ] `docs/prompts/SESSION93_PROMPT_T6871-T7040.md`
+- [ ] `docs/prompts/SESSION94_PROMPT_T7041-T7210.md`
+- [ ] `docs/prompts/SESSION96_PROMPT_T7381-T7550.md`
+- [ ] `groupimp/src/main/java/algebra/concrete/CCDRFinitePathAlgebra.java`
+- [ ] `groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession96Operations.java`
+- [ ] `groupimp/src/main/java/algebraflow/imp/DAOModuleFlow.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/FoldDirection.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/OccupancyTensor.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/Session96Base.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/Session96Chirality.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/Session96Comparator.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/Session96E8.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/Session96Export.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/Session96Fold.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/Session96Kempf.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/Session96Q.java`
+- [ ] `groupimp/src/main/java/mathematics/jordan/Session96Terminal.java`
+- [ ] `groupimp/src/main/java/mathematics/topology/CCDRBoxFoldGeometry.java`
+- [ ] `groupimp/src/test/java/mathematics/jordan/Session96CriticalDerivationTest.java`
+- [ ] `groupimp/src/test/resources/mathematics/concrete-catalog.tsv`
+- [ ] `mathematics-coverage/concepts-00.json`
+- [ ] `mathematics-coverage/concepts-01.json`
+- [ ] `mathematics-coverage/concepts-02.json`
+- [ ] `mathematics-coverage/concepts-03.json`
+- [ ] `mathematics-coverage/concepts-04.json`
+- [ ] `mathematics-coverage/concepts-05.json`
+- [ ] `mathematics-coverage/index.json`
+- [ ] `tools/hooks/pre-commit`
+- [ ] `tools/session73/check_pairs73.py`
+- [ ] `tools/session73/check_signs73.py`
+- [ ] `tools/session73/check_tree.py`
+- [ ] `tools/session73/preregister.py`
+- [ ] `tools/session73/records73.py`
+- [ ] `tools/session73/run_p1_stack.sh`
+- [ ] `tools/session73/verify_session73.py`
+- [ ] `tools/session73/write_session73.py`
+- [ ] `tools/session74/check_spectral74.py`
+- [ ] `tools/session74/check_spinor74.py`
+- [ ] `tools/session74/preregister.py`
+- [ ] `tools/session74/records74.py`
+- [ ] `tools/session74/register_ops74.py`
+- [ ] `tools/session74/run_p1_stack.sh`
+- [ ] `tools/session74/verify_session74.py`
+- [ ] `tools/session74/write_session74.py`
+- [ ] `tools/session75/check_independent75.py`
+- [ ] `tools/session75/preregister.py`
+- [ ] `tools/session75/provenance75.py`
+- [ ] `tools/session75/records75.py`
+- [ ] `tools/session75/register_ops75.py`
+- [ ] `tools/session75/verify_session75.py`
+- [ ] `tools/session75/write_session75.py`
+- [ ] `tools/session76/check_independent76.py`
+- [ ] `tools/session76/preregister.py`
+- [ ] `tools/session76/records76.py`
+- [ ] `tools/session76/register_ops76.py`
+- [ ] `tools/session76/upload_manifest.py`
+- [ ] `tools/session76/verify_session76.py`
+- [ ] `tools/session76/write_session76.py`
+- [ ] `tools/session77/check_independent77.py`
+- [ ] `tools/session77/preregister.py`
+- [ ] `tools/session77/records77.py`
+- [ ] `tools/session77/records77_ab.py`
+- [ ] `tools/session77/records77_dh.py`
+- [ ] `tools/session77/records77_head.py`
+- [ ] `tools/session77/register_ops77.py`
+- [ ] `tools/session77/upload_manifest.py`
+- [ ] `tools/session77/verify_session77.py`
+- [ ] `tools/session77/write_session77.py`
+- [ ] `tools/session78/check_independent78.py`
+- [ ] `tools/session78/preregister.py`
+- [ ] `tools/session78/records78.py`
+- [ ] `tools/session78/records78_ab.py`
+- [ ] `tools/session78/records78_dh.py`
+- [ ] `tools/session78/records78_head.py`
+- [ ] `tools/session78/register_ops78.py`
+- [ ] `tools/session78/upload_manifest.py`
+- [ ] `tools/session78/verify_session78.py`
+- [ ] `tools/session78/write_session78.py`
+- [ ] `tools/session79/check_independent79.py`
+- [ ] `tools/session79/preregister.py`
+- [ ] `tools/session79/records79.py`
+- [ ] `tools/session79/records79_ac.py`
+- [ ] `tools/session79/records79_dh.py`
+- [ ] `tools/session79/records79_head.py`
+- [ ] `tools/session79/register_ops79.py`
+- [ ] `tools/session79/upload_manifest.py`
+- [ ] `tools/session79/verify_session79.py`
+- [ ] `tools/session79/write_session79.py`
+- [ ] `tools/session80/check_independent80.py`
+- [ ] `tools/session80/preregister.py`
+- [ ] `tools/session80/records80.py`
+- [ ] `tools/session80/register_ops80.py`
+- [ ] `tools/session80/upload_manifest.py`
+- [ ] `tools/session80/verify_session80.py`
+- [ ] `tools/session80/write_session80.py`
+- [ ] `tools/session81/check_independent81.py`
+- [ ] `tools/session81/preregister.py`
+- [ ] `tools/session81/records81.py`
+- [ ] `tools/session81/register_ops81.py`
+- [ ] `tools/session81/upload_manifest.py`
+- [ ] `tools/session81/verify_session81.py`
+- [ ] `tools/session81/write_session81.py`
+- [ ] `tools/session82/check_independent82.py`
+- [ ] `tools/session82/preregister82.py`
+- [ ] `tools/session82/records82.py`
+- [ ] `tools/session82/register_ops82.py`
+- [ ] `tools/session82/reproduce82.sh`
+- [ ] `tools/session82/upload_manifest.py`
+- [ ] `tools/session82/verify_session82.py`
+- [ ] `tools/session82/write_session82.py`
+- [ ] `tools/session83/reproduce83.sh`
+- [ ] `tools/session84/reproduce84.sh`
+- [ ] `tools/session85/reproduce85.sh`
+- [ ] `tools/session86/reproduce86.sh`
+- [ ] `tools/session88/reproduce88.sh`
+- [ ] `tools/session90/reproduce90.sh`
+- [ ] `tools/session91/archive91.py`
+- [ ] `tools/session91/check_independent91.py`
+- [ ] `tools/session91/check_public_tree.py`
+- [ ] `tools/session91/preregister91.py`
+- [ ] `tools/session91/register_ops91.py`
+- [ ] `tools/session91/reproduce91.sh`
+- [ ] `tools/session91/telemetry91.py`
+- [ ] `tools/session91/verify_session91.py`
+- [ ] `tools/session91/write_session91.py`
+- [ ] `tools/session92/reproduce92.sh`
+- [ ] `tools/session93/reproduce93.sh`
+- [ ] `tools/session95/regression95.sh`
+- [ ] `tools/session95/reproduce95.sh`
+- [ ] `tools/session96/archive96.py`
+- [ ] `tools/session96/check_independent96.py`
+- [ ] `tools/session96/check_public_tree.py`
+- [ ] `tools/session96/make_public_delta.py`
+- [ ] `tools/session96/ops96.tsv`
+- [ ] `tools/session96/preregister96.py`
+- [ ] `tools/session96/register_ops96.py`
+- [ ] `tools/session96/regression96.sh`
+- [ ] `tools/session96/rule121_scan.py`
+- [ ] `tools/session96/telemetry96.py`
+- [ ] `tools/session96/verify_session96.py`
+- [ ] `tools/session96/write_session96.py`

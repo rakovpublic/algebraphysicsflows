@@ -1,0 +1,613 @@
+{
+ "task": "T7384",
+ "merge": "3f4a14254987c62372ff3d47b4e6d7fda68f779d",
+ "tree": "706778349bcbe6b7cbf4ccf2fbc995fac3b56e9f",
+ "parents_ordered": [
+  "8bc660c5860e951c4042d91070f4a6a26eabc699",
+  "54c554d083dc91f164cac0b6f8b5091051401801"
+ ],
+ "first_parent_is_S95_FINAL2": true,
+ "second_parent_is_public": true,
+ "tree_equals_S95_FINAL2_tree": true,
+ "strategy": "git merge -s ours (keeps the S95-FINAL2 tree; live public head recorded as second parent)",
+ "classification_counts": {
+  "RESTORED_CONTENT": 10,
+  "DOTFILE": 2,
+  "MODE": 102,
+  "UNTRACKED_MONOLITH": 1,
+  "EXTRA_REMOVED": 1,
+  "CONTENT_DIFF": 0
+ },
+ "classified_by_path": {
+  "RESTORED_CONTENT": [
+   {
+    "path": "docs/audit/inputs/Session92_audit.md",
+    "status": "A"
+   },
+   {
+    "path": "docs/prompts/SESSION93_PROMPT_T6871-T7040.md",
+    "status": "A"
+   },
+   {
+    "path": "docs/prompts/SESSION94_PROMPT_T7041-T7210.md",
+    "status": "A"
+   },
+   {
+    "path": "mathematics-coverage/concepts-00.json",
+    "status": "A"
+   },
+   {
+    "path": "mathematics-coverage/concepts-01.json",
+    "status": "A"
+   },
+   {
+    "path": "mathematics-coverage/concepts-02.json",
+    "status": "A"
+   },
+   {
+    "path": "mathematics-coverage/concepts-03.json",
+    "status": "A"
+   },
+   {
+    "path": "mathematics-coverage/concepts-04.json",
+    "status": "A"
+   },
+   {
+    "path": "mathematics-coverage/concepts-05.json",
+    "status": "A"
+   },
+   {
+    "path": "mathematics-coverage/index.json",
+    "status": "A"
+   }
+  ],
+  "DOTFILE": [
+   {
+    "path": ".gitattributes",
+    "status": "A"
+   },
+   {
+    "path": ".gitignore",
+    "status": "M"
+   }
+  ],
+  "MODE": [
+   {
+    "path": "tools/hooks/pre-commit",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session73/check_pairs73.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session73/check_signs73.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session73/check_tree.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session73/preregister.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session73/records73.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session73/run_p1_stack.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session73/verify_session73.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session73/write_session73.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session74/check_spectral74.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session74/check_spinor74.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session74/preregister.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session74/records74.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session74/register_ops74.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session74/run_p1_stack.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session74/verify_session74.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session74/write_session74.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session75/check_independent75.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session75/preregister.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session75/provenance75.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session75/records75.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session75/register_ops75.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session75/verify_session75.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session75/write_session75.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session76/check_independent76.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session76/preregister.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session76/records76.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session76/register_ops76.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session76/upload_manifest.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session76/verify_session76.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session76/write_session76.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/check_independent77.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/preregister.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/records77.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/records77_ab.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/records77_dh.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/records77_head.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/register_ops77.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/upload_manifest.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/verify_session77.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session77/write_session77.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/check_independent78.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/preregister.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/records78.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/records78_ab.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/records78_dh.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/records78_head.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/register_ops78.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/upload_manifest.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/verify_session78.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session78/write_session78.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/check_independent79.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/preregister.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/records79.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/records79_ac.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/records79_dh.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/records79_head.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/register_ops79.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/upload_manifest.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/verify_session79.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session79/write_session79.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session80/check_independent80.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session80/preregister.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session80/records80.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session80/register_ops80.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session80/upload_manifest.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session80/verify_session80.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session80/write_session80.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session81/check_independent81.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session81/preregister.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session81/records81.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session81/register_ops81.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session81/upload_manifest.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session81/verify_session81.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session81/write_session81.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session82/check_independent82.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session82/preregister82.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session82/records82.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session82/register_ops82.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session82/reproduce82.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session82/upload_manifest.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session82/verify_session82.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session82/write_session82.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session83/reproduce83.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session84/reproduce84.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session85/reproduce85.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session86/reproduce86.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session88/reproduce88.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session90/reproduce90.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session91/archive91.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session91/check_independent91.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session91/check_public_tree.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session91/preregister91.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session91/register_ops91.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session91/reproduce91.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session91/telemetry91.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session91/verify_session91.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session91/write_session91.py",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session92/reproduce92.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session93/reproduce93.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session95/regression95.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   },
+   {
+    "path": "tools/session95/reproduce95.sh",
+    "public_mode": "100644",
+    "merge_mode": "100755"
+   }
+  ],
+  "UNTRACKED_MONOLITH": [
+   {
+    "path": "mathematics-coverage.json",
+    "status": "D"
+   }
+  ],
+  "EXTRA_REMOVED": [
+   {
+    "path": "pax_global_header",
+    "status": "D"
+   }
+  ],
+  "CONTENT_DIFF": []
+ },
+ "diff_paths_public_to_merge": 116,
+ "restored_required_paths": {
+  "docs/prompts/SESSION93_PROMPT_T6871-T7040.md": true,
+  "docs/prompts/SESSION94_PROMPT_T7041-T7210.md": true,
+  "docs/audit/inputs/Session92_audit.md": true,
+  ".gitattributes": true,
+  ".gitignore": true,
+  "mathematics-coverage/index.json": true
+ },
+ "all_required_restored": true,
+ "monolith_tracked_after_merge": false,
+ "pax_global_header_after_merge": false,
+ "reading": "public 54c554d0 ('upd', parent b8f6c268) is the S95 web upload: the same paths were dropped as in S92-S95 (prompts S93/S94, Session92_audit, coverage shards, dotfiles); no later valid work exists on the public branch (content differences are the dropped paths, the stale monolith, pax_global_header and file modes)"
+}

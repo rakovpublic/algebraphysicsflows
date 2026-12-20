@@ -1,0 +1,659 @@
+{
+ "session": 96,
+ "ci": "CI_NOT_RUN",
+ "maven": {
+  "focused": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session96CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 535,
+   "tests": 11,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.ConcreteAlgebrasTest",
+     "tests": 2,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 2.833,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session96CriticalDerivationTest",
+     "tests": 9,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 528.414,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "s95": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session95CriticalDerivationTest\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 160,
+   "tests": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.jordan.Session95CriticalDerivationTest",
+     "tests": 9,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 134.483,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "s94": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session94CriticalDerivationTest\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 381,
+   "tests": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.jordan.Session94CriticalDerivationTest",
+     "tests": 9,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 377.705,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "s88_93": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session88CriticalDerivationTest,Session89CriticalDerivationTest,Session90CriticalDerivationTest,Session91CriticalDerivationTest,Session92CriticalDerivationTest,Session93CriticalDerivationTest\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 253,
+   "tests": 42,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.jordan.Session88CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 165.2,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session89CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 4.79,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session90CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 3.987,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session91CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 10.935,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session92CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 46.673,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session93CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 17.602,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "s80_86": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session80CriticalDerivationTest,Session81CriticalDerivationTest,Session82CriticalDerivationTest,Session83CriticalDerivationTest,Session84CriticalDerivationTest,Session85CriticalDerivationTest,Session86CriticalDerivationTest\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 398,
+   "tests": 57,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.jordan.Session80CriticalDerivationTest",
+     "tests": 9,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 15.537,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session81CriticalDerivationTest",
+     "tests": 11,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 13.644,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session82CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 8.762,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session83CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 19.214,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session84CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 31.061,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session85CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 29.915,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session86CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 276.447,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "s70_79": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session70CriticalDerivationTest,Session71CriticalDerivationTest,Session72CriticalDerivationTest,Session73CriticalDerivationTest,Session74CriticalDerivationTest,Session75CriticalDerivationTest,Session76CriticalDerivationTest,Session77CriticalDerivationTest,Session78CriticalDerivationTest,Session79CriticalDerivationTest\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 246,
+   "tests": 69,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.jordan.Session70CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 18.649,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session71CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 25.586,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session72CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 17.89,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session73CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 61.201,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session74CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 8.443,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session75CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 15.267,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session76CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 23.311,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session77CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 13.809,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session78CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 26.473,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session79CriticalDerivationTest",
+     "tests": 9,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 31.742,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "all1880": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 1,
+   "elapsed_s": 6,
+   "tests": 1,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.ConcreteAlgebrasTest",
+     "tests": 1,
+     "failures": 0,
+     "errors": 1,
+     "skipped": 0,
+     "time_s": 3.208,
+     "failing": [
+      "all1880RegisteredOperationsReturnIndependentExpectedValues"
+     ]
+    }
+   ],
+   "npe_excerpt": "s <<< FAILURE! -- in mathematics.ConcreteAlgebrasTest\n[ERROR] mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues -- Time elapsed: 3.159 s <<< ERROR!\njava.lang.NullPointerException: Cannot invoke \"String.split(String, int)\" because the return value of \"java.util.Map.get(Object)\" is null\n\tat mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues(ConcreteAlgebrasTest.java:516)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.base/java.lang.reflect.Method.invoke(Method"
+  }
+ },
+ "independent": {
+  "command": "python3 tools/session96/check_independent96.py",
+  "n": 25,
+  "passed": 25
+ },
+ "verifier": {
+  "command": "python3 tools/session96/verify_session96.py",
+  "n": 152,
+  "passed": 152,
+  "mutants": 74,
+  "killed": 74
+ },
+ "git": {
+  "tags": {
+   "S96-MERGE": "3f4a14254987c62372ff3d47b4e6d7fda68f779d",
+   "S96-PREREG": "60ec6649a875f62179fe10cd59aed4a9416a6b65",
+   "S96-FLOW": "d0751ec65ca8f01254fdb9cb261411bec2580e30",
+   "S96-FLOW2": "91cb42bebde4639cf29f109830bb2adb862a335b",
+   "S96-RESULTS": "998119b6303d26c90e618c94b089a0c68452b2af",
+   "S96-VERIFY": "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a"
+  },
+  "trees": {
+   "S96-MERGE": "706778349bcbe6b7cbf4ccf2fbc995fac3b56e9f",
+   "S96-PREREG": "95be93327b9a593be4f2a439dbac975b1afbb632",
+   "S96-FLOW": "ecc416fa642126a2dcb07c2b4f075429e18f41cc",
+   "S96-FLOW2": "4bdde73ee2bc7dcae7d117075b115d62576f07a3",
+   "S96-RESULTS": "29481c1227d767a65a245e6af5b338d9da30915a",
+   "S96-VERIFY": "1f7898c1b82b6813b19bfbd1f1085db476e0ca2a"
+  },
+  "parents": {
+   "S96-MERGE": [
+    "8bc660c5860e951c4042d91070f4a6a26eabc699",
+    "54c554d083dc91f164cac0b6f8b5091051401801"
+   ],
+   "S96-PREREG": [
+    "3f4a14254987c62372ff3d47b4e6d7fda68f779d"
+   ],
+   "S96-FLOW": [
+    "60ec6649a875f62179fe10cd59aed4a9416a6b65"
+   ],
+   "S96-FLOW2": [
+    "d0751ec65ca8f01254fdb9cb261411bec2580e30"
+   ],
+   "S96-RESULTS": [
+    "91cb42bebde4639cf29f109830bb2adb862a335b"
+   ],
+   "S96-VERIFY": [
+    "998119b6303d26c90e618c94b089a0c68452b2af"
+   ]
+  },
+  "prereg_is_ancestor_of_flow": true,
+  "prereg_src_main_changes": 0,
+  "flow_src_main_changes": 15,
+  "public": "54c554d083dc91f164cac0b6f8b5091051401801",
+  "s95_final2": "8bc660c5860e951c4042d91070f4a6a26eabc699",
+  "post_flow_src_main_files": [
+   "groupimp/src/main/java/mathematics/jordan/Session96Terminal.java"
+  ],
+  "largest_tracked_bytes": [
+   6453846,
+   "docs/audit/evidence/task060/changes-since-last-verified-49d4fd8.diff.txt"
+  ],
+  "tracked_over_20MiB": [],
+  "coverage_store_check": 0
+ },
+ "release": {
+  "DELTA": {
+   "base": "54c554d083dc91f164cac0b6f8b5091051401801",
+   "target": "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a",
+   "target_tree": "1f7898c1b82b6813b19bfbd1f1085db476e0ca2a",
+   "added": 66,
+   "modified": 5,
+   "deleted": 2,
+   "mode_changes": 102,
+   "mode_entries": 102,
+   "shipped": 173,
+   "dry_run_exit": 0,
+   "dry_run_tree": "1f7898c1b82b6813b19bfbd1f1085db476e0ca2a",
+   "dry_run_equals_target": true,
+   "sha256": {
+    "PUBLIC_DELTA_S96.zip": "7efd1aadf25220721829d4bf6e82e5671c93aace25ad6f4ebe6d36154a158a80",
+    "DELETE_LIST.txt": "ed1b0697f3a5725a45a323aaf5ddf3b81f50c4c697282b38e39b9fb25e999fa3",
+    "MODES.txt": "48a40fedec52a1fbb4f6d83f96fea41d52c5058eccddd753cb8c01e2f43a56c4",
+    "apply_public_delta.sh": "c5a2c732ba7dcc1e12bbd3dba6c1bf042137a35d1cbb58d2e9b5abb4750d0f40"
+   },
+   "zip_bytes": 1846203,
+   "deleted_paths": [
+    "mathematics-coverage.json",
+    "pax_global_header"
+   ],
+   "stderr": ""
+  },
+  "DRYRUN_CONTENT": {
+   "profile": "CONTENT",
+   "candidate": "80f58a54508768c493fc0768ea2b2a1feb68b5a5",
+   "release": "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a",
+   "candidate_tree": "1f7898c1b82b6813b19bfbd1f1085db476e0ca2a",
+   "release_tree": "1f7898c1b82b6813b19bfbd1f1085db476e0ca2a",
+   "entries_candidate": 17363,
+   "entries_release": 17363,
+   "missing": 0,
+   "extra": 0,
+   "modified": 0,
+   "mode_diffs": 0,
+   "classes": {
+    "CONTENT": 0,
+    "MODE": 0,
+    "DOTFILE": 0
+   },
+   "examples": {
+    "CONTENT": [],
+    "MODE": [],
+    "DOTFILE": []
+   },
+   "gitattributes": {
+    "candidate": true,
+    "release": true
+   },
+   "pax_global_header": {
+    "candidate": false,
+    "release": false
+   },
+   "rule127": {
+    "prompts": true,
+    "inputs": 6,
+    "shards_required": 7,
+    "shards_present": 7,
+    "monolith_tracked": false,
+    "gitattributes": true,
+    "gitignore": true,
+    "pax_global_header": false,
+    "pass": true,
+    "hygiene_pass": true
+   },
+   "self_comparison": false,
+   "pass": true
+  },
+  "PUBLIC_CONTENT": {
+   "profile": "CONTENT",
+   "candidate": "54c554d083dc91f164cac0b6f8b5091051401801",
+   "release": "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a",
+   "candidate_tree": "272d6a0b4119fef5ed88f40dd6b958bc831b5fbf",
+   "release_tree": "1f7898c1b82b6813b19bfbd1f1085db476e0ca2a",
+   "entries_candidate": 17299,
+   "entries_release": 17363,
+   "missing": 66,
+   "extra": 2,
+   "modified": 5,
+   "mode_diffs": 102,
+   "classes": {
+    "CONTENT": 70,
+    "MODE": 102,
+    "DOTFILE": 3
+   },
+   "examples": {
+    "CONTENT": [
+     "SESSION96_HANDOFF.md",
+     "SESSION96_REPORT_T7381_PLUS.md",
+     "WEB_UPLOAD_FIXUP_S96.md",
+     "docs/audit/AUTHOR_DECISIONS_S96.json",
+     "docs/audit/CORRECTIONS_S96.md",
+     "docs/audit/DEPENDENCY_DIAGRAM_S96.md",
+     "docs/audit/PROVENANCE_S96.md",
+     "docs/audit/RULEBOOK_S96.json",
+     "docs/audit/SST96_LAYERED_STRUCTURAL_THEOREM.md",
+     "docs/audit/TASK7381_PLUS_TYPED_GRAPH.json"
+    ],
+    "MODE": [
+     "tools/hooks/pre-commit",
+     "tools/session73/check_pairs73.py",
+     "tools/session73/check_signs73.py",
+     "tools/session73/check_tree.py",
+     "tools/session73/preregister.py",
+     "tools/session73/records73.py",
+     "tools/session73/run_p1_stack.sh",
+     "tools/session73/verify_session73.py",
+     "tools/session73/write_session73.py",
+     "tools/session74/check_spectral74.py"
+    ],
+    "DOTFILE": [
+     ".gitattributes",
+     "pax_global_header",
+     ".gitignore"
+    ]
+   },
+   "gitattributes": {
+    "candidate": false,
+    "release": true
+   },
+   "pax_global_header": {
+    "candidate": true,
+    "release": false
+   },
+   "rule127": {
+    "prompts": true,
+    "inputs": 3,
+    "shards_required": 7,
+    "shards_present": 0,
+    "monolith_tracked": true,
+    "gitattributes": false,
+    "gitignore": true,
+    "pax_global_header": true,
+    "pass": false,
+    "hygiene_pass": false
+   },
+   "self_comparison": false,
+   "pass": false
+  },
+  "PUBLIC_WEB": {
+   "profile": "WEB_UPLOAD",
+   "candidate": "80f58a54508768c493fc0768ea2b2a1feb68b5a5",
+   "release": "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a",
+   "candidate_tree": "1f7898c1b82b6813b19bfbd1f1085db476e0ca2a",
+   "release_tree": "1f7898c1b82b6813b19bfbd1f1085db476e0ca2a",
+   "entries_candidate": 17363,
+   "entries_release": 17363,
+   "missing": 0,
+   "extra": 0,
+   "modified": 0,
+   "mode_diffs": 0,
+   "classes": {
+    "CONTENT": 0,
+    "MODE": 0,
+    "DOTFILE": 0
+   },
+   "examples": {
+    "CONTENT": [],
+    "MODE": [],
+    "DOTFILE": []
+   },
+   "gitattributes": {
+    "candidate": true,
+    "release": true
+   },
+   "pax_global_header": {
+    "candidate": false,
+    "release": false
+   },
+   "rule127": {
+    "prompts": true,
+    "inputs": 6,
+    "shards_required": 7,
+    "shards_present": 7,
+    "monolith_tracked": false,
+    "gitattributes": true,
+    "gitignore": true,
+    "pax_global_header": false,
+    "pass": true,
+    "hygiene_pass": true
+   },
+   "self_comparison": false,
+   "pass": true
+  },
+  "ZIP_CHECK": {
+   "ref": "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a",
+   "parts": 2,
+   "entries": 17363,
+   "tree_entries": 17363,
+   "union_equals_tree": true,
+   "manifest_equals_tree": true,
+   "missing": [],
+   "extra": [],
+   "mismatched": [],
+   "manifest_sha256": "638b52df95aff32bbd05afd20157c05352af5fd3acb4c1b2667a6c4d2054e6f5",
+   "part_hashes": {
+    "algebraphysicsflows_session96_source.part01.zip": "592ef2e05e9630c5d5f32a4d99b99475d91dfb91a41e0659bd2e2974d5d7300d",
+    "algebraphysicsflows_session96_source.part02.zip": "b712bf03e5016de925d585171638507a58a1642ff28863686b22c3b89b085a1c"
+   }
+  }
+ },
+ "baseline_s95": {
+  "task": "T7385",
+  "tree": "706778349bcbe6b7cbf4ccf2fbc995fac3b56e9f",
+  "worktree": "checkout of S96-MERGE (tree = S95-FINAL2)",
+  "coverage_check": {
+   "command": "python3 tools/coverage_store.py check",
+   "exit": 0
+  },
+  "compile": {
+   "command": "mvn -o -q compile (groupimp)",
+   "exit": 0,
+   "seconds": 123
+  },
+  "focused_maven": {
+   "command": "mvn -o test -Dtest=Session95CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+   "tests": 11,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "exit": 0,
+   "seconds": 284,
+   "inherited_report": "S95-FINAL2 focused 11/0"
+  },
+  "check_independent95": {
+   "tail": "49/49 independent checks pass",
+   "exit": 0,
+   "inherited_report": "49/49"
+  },
+  "verify_session95_in_working_tree": {
+   "tail": [
+    "FAIL R115a committed documents equal a fresh writer run (fixpoint) ['SESSION95_REPORT_T7211_PLUS.md', 'WEB_UPLOAD_FIXUP.md', 'docs/audit/evidence/session95/TASK7211_PLUS_TASK_LEDGER.json']",
+    "verify_session95: 160/161 checks, mutants killed 62/62; rules 117-135 positive 19, negative 19"
+   ],
+   "exit": 1,
+   "reading": "160/161: R115a (writer fixpoint) failed only because an untracked S96 file was present in the working tree (the S95 writer lists working-tree files)"
+  },
+  "verify_session95_clean": {
+   "result": "161/161 mutants 62/62 (R115a initial FAIL caused by untracked Session96Base.java in working tree: S95 writer lists working-tree files in WEB_UPLOAD_FIXUP and reads the mid-run VERIFY record)",
+   "exit": 0,
+   "worktree": "git worktree at S96-MERGE with no untracked files (removed after the run)"
+  },
+  "reconciliation": "reproduced counts equal the inherited S95-FINAL2 counts (161/161, mutants 62/62, independent 49/49, focused 11/0)",
+  "all1880": "pre-existing NullPointerException in ConcreteAlgebrasTest:516 (S88-S95), not re-run, scope unchanged",
+  "CI": "CI_NOT_RUN"
+ }
+}

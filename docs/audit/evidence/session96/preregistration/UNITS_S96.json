@@ -1,0 +1,22 @@
+{
+ "task": "T7392",
+ "symbols": {
+  "chi_k": "S_total / (A / (4 G_k)); [chi_k] from the region convention (k-dim region: L^-1 under [S] = L^0 per k-volume; (k-1)-dim: L^0)",
+  "G_k": "L^(k-2) (k spatial dimensions, hbar = c = 1)",
+  "rho": "L^-k (energy density per k-volume)",
+  "W_k": "L^-4 (Weyl-squared)",
+  "c_W": "symbolic; required L^2 for homogeneity",
+  "M_ab": "L^2 (second moment kernel)",
+  "gamma_k": "G_(k-1)/G_k, [gamma_k] = L^-1 (AD-162, RS-specific; no numerical value)",
+  "f": "residue fraction, symbolic in [0, 1)"
+ },
+ "quotient_conventions": {
+  "CONTENT_PRESERVED (0)": "S' = S (source reading: information is not lost)",
+  "FIXED_DENSITY (1)": "S' = S / l_a (alternative, computed separately)"
+ },
+ "no_numeric": [
+  "gamma",
+  "f",
+  "c_W"
+ ]
+}
