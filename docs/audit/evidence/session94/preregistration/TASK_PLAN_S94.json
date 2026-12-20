@@ -1,0 +1,1649 @@
+{
+ "task": "T7054",
+ "tasks": [
+  {
+   "task": "T7041",
+   "star": false,
+   "title": "Branch and input snapshot.",
+   "block": "A",
+   "deps": []
+  },
+  {
+   "task": "T7042",
+   "star": false,
+   "title": "S93 bundle verification.",
+   "block": "A",
+   "deps": [
+    7041
+   ]
+  },
+  {
+   "task": "T7043",
+   "star": false,
+   "title": "S94-MERGE (M1).",
+   "block": "A",
+   "deps": [
+    7042
+   ]
+  },
+  {
+   "task": "T7044",
+   "star": false,
+   "title": "Baseline reproduction.",
+   "block": "A",
+   "deps": [
+    7043
+   ]
+  },
+  {
+   "task": "T7045",
+   "star": false,
+   "title": "Errata M1–M2.",
+   "block": "A",
+   "deps": [
+    7044
+   ]
+  },
+  {
+   "task": "T7046",
+   "star": false,
+   "title": "Errata M3–M4.",
+   "block": "A",
+   "deps": [
+    7045
+   ]
+  },
+  {
+   "task": "T7047",
+   "star": false,
+   "title": "Errata M5–M10.",
+   "block": "A",
+   "deps": [
+    7046
+   ]
+  },
+  {
+   "task": "T7048",
+   "star": false,
+   "title": "AD file.",
+   "block": "A",
+   "deps": [
+    7047
+   ]
+  },
+  {
+   "task": "T7049",
+   "star": true,
+   "title": "Rulebook 105–116.",
+   "block": "A",
+   "deps": [
+    7048
+   ]
+  },
+  {
+   "task": "T7050",
+   "star": true,
+   "title": "Freeze data.",
+   "block": "A",
+   "deps": [
+    7049
+   ]
+  },
+  {
+   "task": "T7051",
+   "star": true,
+   "title": "Freeze PR-CONN94 and PR-A3-94.",
+   "block": "A",
+   "deps": [
+    7050
+   ]
+  },
+  {
+   "task": "T7052",
+   "star": true,
+   "title": "Freeze PR-CARRIER94 and PR-SPEC94.",
+   "block": "A",
+   "deps": [
+    7051
+   ]
+  },
+  {
+   "task": "T7053",
+   "star": true,
+   "title": "Freeze PR-TRANS94.",
+   "block": "A",
+   "deps": [
+    7052
+   ]
+  },
+  {
+   "task": "T7054",
+   "star": true,
+   "title": "Freeze PR-GATE-29, ledger and DAG.",
+   "block": "A",
+   "deps": [
+    7053
+   ]
+  },
+  {
+   "task": "T7055",
+   "star": true,
+   "title": "S94-PREREG (git-verified).",
+   "block": "A",
+   "deps": [
+    7054
+   ]
+  },
+  {
+   "task": "T7056",
+   "star": true,
+   "title": "Native projector field.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7057",
+   "star": true,
+   "title": "Kato transport.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7058",
+   "star": true,
+   "title": "Singular edges.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7059",
+   "star": true,
+   "title": "Chart independence.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7060",
+   "star": true,
+   "title": "Continuum connection.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7061",
+   "star": true,
+   "title": "Triangle holonomies.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7062",
+   "star": true,
+   "title": "Cycle holonomies.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7063",
+   "star": true,
+   "title": "Holonomy algebra.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7064",
+   "star": true,
+   "title": "Invariant subspaces.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7065",
+   "star": true,
+   "title": "Base-point independence.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7066",
+   "star": true,
+   "title": "H-HOL decision.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7067",
+   "star": true,
+   "title": "Comparison with P7 labels.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7068",
+   "star": true,
+   "title": "Star-subcomplex holonomy.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7069",
+   "star": true,
+   "title": "Descent.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7070",
+   "star": true,
+   "title": "Two-patch under transport.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7071",
+   "star": true,
+   "title": "Reduced bundle and curvature.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7072",
+   "star": true,
+   "title": "Action on the 16.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7073",
+   "star": true,
+   "title": "Comparators.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7074",
+   "star": true,
+   "title": "Spin-lift cocycle.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7075",
+   "star": true,
+   "title": "Discrete Ambrose–Singer.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7076",
+   "star": true,
+   "title": "Complex robustness.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7077",
+   "star": false,
+   "title": "Lean and formal certificates.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7078",
+   "star": false,
+   "title": "Independent recomputation.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7079",
+   "star": false,
+   "title": "Provenance rows.",
+   "block": "B",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7080",
+   "star": true,
+   "title": "CONNECTION / HOLONOMY terminal and document.",
+   "block": "B",
+   "deps": [
+    7055,
+    7056,
+    7057,
+    7058,
+    7059,
+    7060,
+    7061,
+    7062,
+    7063,
+    7064,
+    7065,
+    7066,
+    7067,
+    7068,
+    7069,
+    7070,
+    7071,
+    7072,
+    7073,
+    7074,
+    7075,
+    7076,
+    7077,
+    7078,
+    7079
+   ]
+  },
+  {
+   "task": "T7081",
+   "star": true,
+   "title": "AD-142 star 1.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7082",
+   "star": true,
+   "title": "AD-142 star 2.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7083",
+   "star": true,
+   "title": "AD-142 star 3.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7084",
+   "star": true,
+   "title": "Catalogue status.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7085",
+   "star": true,
+   "title": "GIT retirement theorem.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7086",
+   "star": true,
+   "title": "Intersection stabilisers.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7087",
+   "star": true,
+   "title": "Stabiliser theorem.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7088",
+   "star": true,
+   "title": "Generated algebras.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7089",
+   "star": true,
+   "title": "Whole-star route terminal.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7090",
+   "star": true,
+   "title": "Plücker–Gram matrix.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7091",
+   "star": true,
+   "title": "A3 ⇔ rank one.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7092",
+   "star": true,
+   "title": "Gram forcing.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7093",
+   "star": true,
+   "title": "Descent datum.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7094",
+   "star": true,
+   "title": "Descent on the two-patch.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7095",
+   "star": true,
+   "title": "Gluing with transported labels.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7096",
+   "star": true,
+   "title": "Cross-route matrix.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7097",
+   "star": false,
+   "title": "Effect on P7.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7098",
+   "star": false,
+   "title": "Lean and independent checks.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7099",
+   "star": false,
+   "title": "Provenance rows.",
+   "block": "C",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7100",
+   "star": true,
+   "title": "A3 terminal and document.",
+   "block": "C",
+   "deps": [
+    7055,
+    7081,
+    7082,
+    7083,
+    7084,
+    7085,
+    7086,
+    7087,
+    7088,
+    7089,
+    7090,
+    7091,
+    7092,
+    7093,
+    7094,
+    7095,
+    7096,
+    7097,
+    7098,
+    7099
+   ]
+  },
+  {
+   "task": "T7101",
+   "star": true,
+   "title": "No-go scope.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7102",
+   "star": true,
+   "title": "Spin(n) → SU(5).",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7103",
+   "star": true,
+   "title": "Spin(n) → Spin(10).",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7104",
+   "star": true,
+   "title": "Unique invariant 2-planes.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7105",
+   "star": true,
+   "title": "Native real form.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7106",
+   "star": true,
+   "title": "Clifford module of S_x.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7107",
+   "star": true,
+   "title": "Native ι.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7108",
+   "star": true,
+   "title": "PS branch (AD-140).",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7109",
+   "star": true,
+   "title": "PS-induced Q.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7110",
+   "star": true,
+   "title": "PS vs holonomy Q.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7111",
+   "star": true,
+   "title": "Physical rotations vs hol.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7112",
+   "star": true,
+   "title": "Common-subgroup theorem.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7113",
+   "star": true,
+   "title": "Clifford projection re-evaluated.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7114",
+   "star": true,
+   "title": "Incidence fibre cut.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7115",
+   "star": true,
+   "title": "Q-CARRIER terminal.",
+   "block": "D",
+   "deps": [
+    7055,
+    7101,
+    7102,
+    7103,
+    7104,
+    7105,
+    7106,
+    7107,
+    7108,
+    7109,
+    7110,
+    7111,
+    7112,
+    7113,
+    7114
+   ]
+  },
+  {
+   "task": "T7116",
+   "star": false,
+   "title": "Non-claims.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7117",
+   "star": false,
+   "title": "Lean and formal checks.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7118",
+   "star": false,
+   "title": "Independent checks.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7119",
+   "star": false,
+   "title": "Provenance rows.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7120",
+   "star": false,
+   "title": "Document.",
+   "block": "D",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7121",
+   "star": true,
+   "title": "METHOD_INVALID and regression.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7122",
+   "star": true,
+   "title": "H_F sectors.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7123",
+   "star": true,
+   "title": "Γ candidates (AD-144).",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7124",
+   "star": true,
+   "title": "KO-dimension per Γ.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7125",
+   "star": true,
+   "title": "ℍ_Q canonical.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7126",
+   "star": true,
+   "title": "A_F derived (AD-145).",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7127",
+   "star": true,
+   "title": "Order zero.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7128",
+   "star": true,
+   "title": "First-order system.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7129",
+   "star": true,
+   "title": "First-order kernel.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7130",
+   "star": true,
+   "title": "Block structure.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7131",
+   "star": true,
+   "title": "D_F ≠ 0.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7132",
+   "star": true,
+   "title": "D_F invariance group.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7133",
+   "star": true,
+   "title": "Inner fluctuations.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7134",
+   "star": true,
+   "title": "Higgs content.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7135",
+   "star": true,
+   "title": "Leptoquark exclusion.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7136",
+   "star": true,
+   "title": "Yukawa structure.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7137",
+   "star": true,
+   "title": "Gauge group from A_F.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7138",
+   "star": true,
+   "title": "Anomaly regression.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7139",
+   "star": true,
+   "title": "External comparator.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7140",
+   "star": true,
+   "title": "Alternative algebras.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7141",
+   "star": true,
+   "title": "SPECTRAL terminal.",
+   "block": "E",
+   "deps": [
+    7055,
+    7121,
+    7122,
+    7123,
+    7124,
+    7125,
+    7126,
+    7127,
+    7128,
+    7129,
+    7130,
+    7131,
+    7132,
+    7133,
+    7134,
+    7135,
+    7136,
+    7137,
+    7138,
+    7139,
+    7140
+   ]
+  },
+  {
+   "task": "T7142",
+   "star": false,
+   "title": "Kernel recomputation.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7143",
+   "star": false,
+   "title": "Independent checks.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7144",
+   "star": false,
+   "title": "Provenance rows.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7145",
+   "star": false,
+   "title": "Document.",
+   "block": "E",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7146",
+   "star": true,
+   "title": "Unitary det and Pfaffian phases.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7147",
+   "star": true,
+   "title": "Spin-lift sign vs SAME_ROLE.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7148",
+   "star": true,
+   "title": "Spectral flow.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7149",
+   "star": true,
+   "title": "Local system vs w₁.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7150",
+   "star": true,
+   "title": "ORIENTATION terminal.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7151",
+   "star": true,
+   "title": "Twisted discrete Dirac operator.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7152",
+   "star": true,
+   "title": "Chiral kernel and cokernel.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7153",
+   "star": true,
+   "title": "Common multiplicity.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7154",
+   "star": true,
+   "title": "Kernel vs index.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7155",
+   "star": true,
+   "title": "Complex dependence.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7156",
+   "star": true,
+   "title": "Anomaly constraints.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7157",
+   "star": true,
+   "title": "FAMILY terminal.",
+   "block": "F",
+   "deps": [
+    7055,
+    7146,
+    7147,
+    7148,
+    7149,
+    7150,
+    7151,
+    7152,
+    7153,
+    7154,
+    7155,
+    7156
+   ]
+  },
+  {
+   "task": "T7158",
+   "star": false,
+   "title": "Lean and independent checks.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7159",
+   "star": false,
+   "title": "Provenance rows.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7160",
+   "star": false,
+   "title": "Document.",
+   "block": "F",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7161",
+   "star": true,
+   "title": "χ_k and deformation families.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7162",
+   "star": true,
+   "title": "Box Hessian.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7163",
+   "star": true,
+   "title": "Ball and ellipsoid Hessian.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7164",
+   "star": true,
+   "title": "Cubic term.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7165",
+   "star": true,
+   "title": "Quartic term.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7166",
+   "star": true,
+   "title": "Spectral flow along growth.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7167",
+   "star": true,
+   "title": "Isotropic splitting.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7168",
+   "star": true,
+   "title": "Mode → direction map.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7169",
+   "star": true,
+   "title": "Rank implication.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7170",
+   "star": true,
+   "title": "Regional event.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7171",
+   "star": true,
+   "title": "Regional re-trigger.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7172",
+   "star": true,
+   "title": "Foliation integrability.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7173",
+   "star": true,
+   "title": "Hausdorff and bundle-like.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7174",
+   "star": true,
+   "title": "Direct vs composed quotients.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7175",
+   "star": true,
+   "title": "OP19 selector separation.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7176",
+   "star": true,
+   "title": "Degeneracy as multi-direction.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7177",
+   "star": true,
+   "title": "Fibre reflection involution.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7178",
+   "star": true,
+   "title": "Zero modes.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7179",
+   "star": false,
+   "title": "Independent, formal and provenance.",
+   "block": "G",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7180",
+   "star": true,
+   "title": "TRANSITION terminal and document.",
+   "block": "G",
+   "deps": [
+    7055,
+    7161,
+    7162,
+    7163,
+    7164,
+    7165,
+    7166,
+    7167,
+    7168,
+    7169,
+    7170,
+    7171,
+    7172,
+    7173,
+    7174,
+    7175,
+    7176,
+    7177,
+    7178,
+    7179
+   ]
+  },
+  {
+   "task": "T7181",
+   "star": true,
+   "title": "Integer inner grading.",
+   "block": "H",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7182",
+   "star": true,
+   "title": "Integral bracket.",
+   "block": "H",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7183",
+   "star": true,
+   "title": "Bracket and Cartan subspace.",
+   "block": "H",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7184",
+   "star": true,
+   "title": "Nilpotent orbits.",
+   "block": "H",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7185",
+   "star": false,
+   "title": "Stratification terminal.",
+   "block": "H",
+   "deps": [
+    7055
+   ]
+  },
+  {
+   "task": "T7186",
+   "star": true,
+   "title": "Common-origin gate.",
+   "block": "H",
+   "deps": [
+    7080,
+    7100,
+    7115,
+    7141,
+    7157,
+    7180
+   ]
+  },
+  {
+   "task": "T7187",
+   "star": true,
+   "title": "Cross-workstream matrix.",
+   "block": "H",
+   "deps": [
+    7186
+   ]
+  },
+  {
+   "task": "T7188",
+   "star": true,
+   "title": "L1–L4 / L2.",
+   "block": "H",
+   "deps": [
+    7186
+   ]
+  },
+  {
+   "task": "T7189",
+   "star": true,
+   "title": "Comparator v2.6.",
+   "block": "H",
+   "deps": [
+    7186
+   ]
+  },
+  {
+   "task": "T7190",
+   "star": true,
+   "title": "STRICT terminal.",
+   "block": "H",
+   "deps": [
+    7186
+   ]
+  },
+  {
+   "task": "T7191",
+   "star": true,
+   "title": "SPLIT_ALL and AD-85.",
+   "block": "H",
+   "deps": [
+    7186
+   ]
+  },
+  {
+   "task": "T7192",
+   "star": true,
+   "title": "SST-94 and gate v29.",
+   "block": "H",
+   "deps": [
+    7186
+   ]
+  },
+  {
+   "task": "T7193",
+   "star": true,
+   "title": "Diagram from T-verdicts.",
+   "block": "H",
+   "deps": [
+    7186
+   ]
+  },
+  {
+   "task": "T7194",
+   "star": true,
+   "title": "Star discipline.",
+   "block": "H",
+   "deps": [
+    7186
+   ]
+  },
+  {
+   "task": "T7195",
+   "star": false,
+   "title": "Writer and narrative map.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7196",
+   "star": false,
+   "title": "Focused Maven and regression.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7197",
+   "star": false,
+   "title": "Independent checks.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7198",
+   "star": false,
+   "title": "Verifier.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7199",
+   "star": false,
+   "title": "Formalisation summary.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7200",
+   "star": false,
+   "title": "Writer uniqueness (M9).",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7201",
+   "star": false,
+   "title": "Mutation suite.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7202",
+   "star": true,
+   "title": "Coverage sharding (AD-148).",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7203",
+   "star": true,
+   "title": "Size and completeness gate.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7204",
+   "star": true,
+   "title": "Release fixpoint (Rule 115).",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7205",
+   "star": true,
+   "title": "Archive of FINAL.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7206",
+   "star": true,
+   "title": "Public delta.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7207",
+   "star": true,
+   "title": "Public tree checks.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7208",
+   "star": false,
+   "title": "Bundle and RELEASE.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7209",
+   "star": false,
+   "title": "Author questions.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  },
+  {
+   "task": "T7210",
+   "star": false,
+   "title": "Report, handoff and pointer.",
+   "block": "H",
+   "deps": [
+    7194
+   ]
+  }
+ ],
+ "count": 170,
+ "stars": 132,
+ "contiguous": true,
+ "acyclic": true
+}

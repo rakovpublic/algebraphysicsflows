@@ -1,0 +1,349 @@
+{
+ "session": 94,
+ "checks": [
+  {
+   "task": "T7181",
+   "check": "grade dims",
+   "java": "[48, 50, 50, 50, 50]",
+   "independent": "[48, 50, 50, 50, 50]",
+   "ok": true
+  },
+  {
+   "task": "T7181",
+   "check": "g0 = A4 + A4 (two orthogonal 20-root components)",
+   "java": "[20, 20]",
+   "independent": "[20, 20]",
+   "ok": true
+  },
+  {
+   "task": "T7183",
+   "check": "image dim of g1 x g1 -> g2",
+   "java": "50",
+   "independent": "50",
+   "ok": true
+  },
+  {
+   "task": "T7182",
+   "check": "basis triples C(248, 3)",
+   "java": "2511496",
+   "independent": "2511496",
+   "ok": true
+  },
+  {
+   "task": "T7184",
+   "check": "nullcone dim = dim g1 - dim Cartan subspace",
+   "java": "48",
+   "independent": "48",
+   "ok": true
+  },
+  {
+   "task": "T7102",
+   "check": "Spin(3) -> SU(5): reps, faithful, unique 2-plane, faithful+unique",
+   "java": "[7, 4, 2, 1]",
+   "independent": "[7, 4, 2, 1]",
+   "ok": true
+  },
+  {
+   "task": "T7102",
+   "check": "Spin(4) -> SU(5): reps, faithful, unique, faithful+unique",
+   "java": "[17, 1, 6, 0]",
+   "independent": "[17, 1, 6, 0]",
+   "ok": true
+  },
+  {
+   "task": "T7102",
+   "check": "Spin(2) -> SU(5): weight-multiplicity patterns = partitions of 5",
+   "java": "7",
+   "independent": "7",
+   "ok": true
+  },
+  {
+   "task": "T7103",
+   "check": "Spin(3) real 10-dim orthogonal reps",
+   "java": "16",
+   "independent": "16",
+   "ok": true
+  },
+  {
+   "task": "T7103",
+   "check": "Spin(4) real 10-dim orthogonal reps",
+   "java": "62",
+   "independent": "62",
+   "ok": true
+  },
+  {
+   "task": "T7103",
+   "check": "Spin(2) -> Spin(10): W(D5) classes in the box |m| <= 2",
+   "java": "27",
+   "independent": "27",
+   "ok": true
+  },
+  {
+   "task": "T7106",
+   "check": "irreducible Cl(n,0) module real dims n = 2, 3, 4",
+   "java": "[2, 4, 8]",
+   "independent": "[2, 4, 8]",
+   "ok": true
+  },
+  {
+   "task": "T7122",
+   "check": "sector hypercharges",
+   "java": "[Fraction(-2, 3), Fraction(-1, 2), Fraction(0, 1), Fraction(1, 6), Fraction(1, 3), Fraction(1, 1)]",
+   "independent": "[Fraction(-2, 3), Fraction(-1, 2), Fraction(0, 1), Fraction(1, 6), Fraction(1, 3), Fraction(1, 1)]",
+   "ok": true
+  },
+  {
+   "task": "T7122",
+   "check": "sector dims sum to 16",
+   "java": "16",
+   "independent": "16",
+   "ok": true
+  },
+  {
+   "task": "T7138",
+   "check": "Tr Y and Tr Y^3 on the 16",
+   "java": "[Fraction(0, 1), Fraction(0, 1)]",
+   "independent": "[Fraction(0, 1), Fraction(0, 1)]",
+   "ok": true
+  },
+  {
+   "task": "T7124",
+   "check": "KO dims per Gamma (J^2 = +1, -1)",
+   "java": "[(0, 4), (6, 2), (6, 2)]",
+   "independent": "[(0, 4), (6, 2), (6, 2)]",
+   "ok": true
+  },
+  {
+   "task": "T7153",
+   "check": "sector multiplicities component 7",
+   "java": "[1, 1, 0, 0, 0, 2]",
+   "independent": "[1, 1, 0, 0, 0, 2]",
+   "ok": true
+  },
+  {
+   "task": "T7156",
+   "check": "Tr Y, Tr Y^3 on ker d (component 7)",
+   "java": "[Fraction(0, 1), Fraction(3, 4)]",
+   "independent": "[Fraction(0, 1), Fraction(3, 4)]",
+   "ok": true
+  },
+  {
+   "task": "T7153",
+   "check": "sector multiplicities component 14",
+   "java": "[1, 1, 0, 0, 0, 2]",
+   "independent": "[1, 1, 0, 0, 0, 2]",
+   "ok": true
+  },
+  {
+   "task": "T7156",
+   "check": "Tr Y, Tr Y^3 on ker d (component 14)",
+   "java": "[Fraction(0, 1), Fraction(3, 4)]",
+   "independent": "[Fraction(0, 1), Fraction(3, 4)]",
+   "ok": true
+  },
+  {
+   "task": "T7151",
+   "check": "fundamental cycles sum (E - V + 1 per component)",
+   "java": "63",
+   "independent": "63",
+   "ok": true
+  },
+  {
+   "task": "T7066",
+   "check": "H-HOL counts (unique, degenerate, none)",
+   "java": "[2, 14, 1]",
+   "independent": "[2, 14, 1]",
+   "ok": true
+  },
+  {
+   "task": "T7164",
+   "check": "box cubic coefficient k = 3",
+   "java": "1/3",
+   "independent": "1/3",
+   "ok": true
+  },
+  {
+   "task": "T7162",
+   "check": "box Hessian h k = 3",
+   "java": "-1/6",
+   "independent": "-1/6",
+   "ok": true
+  },
+  {
+   "task": "T7164",
+   "check": "ellipsoid cubic coefficient k = 3",
+   "java": "16/21",
+   "independent": "16/21",
+   "ok": true
+  },
+  {
+   "task": "T7163",
+   "check": "ellipsoid Hessian h k = 3",
+   "java": "-4/15",
+   "independent": "-4/15",
+   "ok": true
+  },
+  {
+   "task": "T7164",
+   "check": "box cubic coefficient k = 4",
+   "java": "1",
+   "independent": "1",
+   "ok": true
+  },
+  {
+   "task": "T7162",
+   "check": "box Hessian h k = 4",
+   "java": "-1/8",
+   "independent": "-1/8",
+   "ok": true
+  },
+  {
+   "task": "T7164",
+   "check": "ellipsoid cubic coefficient k = 4",
+   "java": "5/2",
+   "independent": "5/2",
+   "ok": true
+  },
+  {
+   "task": "T7163",
+   "check": "ellipsoid Hessian h k = 4",
+   "java": "-5/24",
+   "independent": "-5/24",
+   "ok": true
+  },
+  {
+   "task": "T7164",
+   "check": "box cubic coefficient k = 5",
+   "java": "2",
+   "independent": "2",
+   "ok": true
+  },
+  {
+   "task": "T7162",
+   "check": "box Hessian h k = 5",
+   "java": "-1/10",
+   "independent": "-1/10",
+   "ok": true
+  },
+  {
+   "task": "T7164",
+   "check": "ellipsoid cubic coefficient k = 5",
+   "java": "16/3",
+   "independent": "16/3",
+   "ok": true
+  },
+  {
+   "task": "T7163",
+   "check": "ellipsoid Hessian h k = 5",
+   "java": "-6/35",
+   "independent": "-6/35",
+   "ok": true
+  },
+  {
+   "task": "T7175",
+   "check": "OP19 k = 3 (boxes, agree, degenerate, disagree)",
+   "java": "[64, 42, 22, 0]",
+   "independent": "[64, 42, 22, 0]",
+   "ok": true
+  },
+  {
+   "task": "T7176",
+   "check": "tie distribution k = 3",
+   "java": "{1: 42, 2: 18, 3: 4}",
+   "independent": "{3: 4, 2: 18, 1: 42}",
+   "ok": true
+  },
+  {
+   "task": "T7175",
+   "check": "OP19 k = 4 (boxes, agree, degenerate, disagree)",
+   "java": "[256, 144, 112, 0]",
+   "independent": "[256, 144, 112, 0]",
+   "ok": true
+  },
+  {
+   "task": "T7176",
+   "check": "tie distribution k = 4",
+   "java": "{1: 144, 2: 84, 3: 24, 4: 4}",
+   "independent": "{4: 4, 3: 24, 2: 84, 1: 144}",
+   "ok": true
+  },
+  {
+   "task": "T7175",
+   "check": "OP19 k = 5 (boxes, agree, degenerate, disagree)",
+   "java": "[1024, 490, 534, 0]",
+   "independent": "[1024, 490, 534, 0]",
+   "ok": true
+  },
+  {
+   "task": "T7176",
+   "check": "tie distribution k = 5",
+   "java": "{1: 490, 2: 360, 3: 140, 4: 30, 5: 4}",
+   "independent": "{5: 4, 4: 30, 3: 140, 2: 360, 1: 490}",
+   "ok": true
+  },
+  {
+   "task": "T7171",
+   "check": "strict re-trigger cases",
+   "java": "4992",
+   "independent": "4992",
+   "ok": true
+  },
+  {
+   "task": "T7084",
+   "check": "multi-line = 71 = 84 - 13; unstable = S93 destabilised + AD-142 unstable",
+   "java": "[71, 70]",
+   "independent": "[71, 70]",
+   "ok": true
+  },
+  {
+   "task": "T7085",
+   "check": "one-line excess 6k, k = 1..9",
+   "java": "[(1, 6), (2, 12), (3, 18), (4, 24), (5, 30), (6, 36), (7, 42), (8, 48), (9, 54)]",
+   "independent": "[(1, 6), (2, 12), (3, 18), (4, 24), (5, 30), (6, 36), (7, 42), (8, 48), (9, 54)]",
+   "ok": true
+  },
+  {
+   "task": "T7087",
+   "check": "stabiliser dim of a one-line star: dim u(2) + dim u(3) = 4 + 9",
+   "java": "13",
+   "independent": "13",
+   "ok": true
+  },
+  {
+   "task": "T7127",
+   "check": "branches, order-zero, by antiparticle option (CONJ, LAM, LAMBAR)",
+   "java": "[7776, 5568, 384, 2592, 2592]",
+   "independent": "[7776, 5568, 384, 2592, 2592]",
+   "ok": true
+  },
+  {
+   "task": "T7142",
+   "check": "first-order kernel: #order-zero, #nonzero, min, max (complex dim; numpy rank = rank mod p)",
+   "java": "[5568, 5464, 0, 512]",
+   "independent": "[5568, 5464, 0, 512]",
+   "ok": true
+  },
+  {
+   "task": "T7132",
+   "check": "invariance algebra in u(A_F) over the kernel != 0 branches: #, min, max, #su2_H, #su3, #both (own model, SVD)",
+   "java": "[5464, 0, 13, 2936, 2088, 1140]",
+   "independent": "[5464, 0, 13, 2936, 2088, 1140]",
+   "ok": true
+  },
+  {
+   "task": "T7132",
+   "check": "invariance dimension distribution",
+   "java": "{0: 1580, 3: 1716, 4: 80, 9: 948, 12: 744, 13: 396}",
+   "independent": "{0: 1580, 3: 1716, 4: 80, 9: 948, 12: 744, 13: 396}",
+   "ok": true
+  }
+ ],
+ "passed": 48,
+ "total": 48,
+ "not_rechecked": {
+  "kato-94 / holonomy-94 exact transports": "needs the 81 native fibres over the multiquadratic field; recomputed only as invariants (type solver, Euler / rank-nullity, H-HOL counts)",
+  "spectral-census-94 D_F real dimensions": "the Hermitian / J / Gamma-odd real D_F spaces and the Higgs / leptoquark block counts are not re-derived; the complex first-order kernels are (census_checks)",
+  "carrier-94 Kahler-angle witness": "requires the native real structure; dimension formula n(n-1)/2 checked in the report only",
+  "e8-grading-94 Jacobi over all triples": "the Frenkel-Kac cocycle bracket is not re-implemented; the triple count and root-level grading / image are rechecked"
+ }
+}

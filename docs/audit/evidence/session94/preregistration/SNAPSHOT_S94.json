@@ -1,0 +1,59 @@
+{
+ "task": "T7041",
+ "branch": "session94",
+ "head": {
+  "sha": "c70354e6e32ac63bbc697280d6496a5414a71df0",
+  "tree": "241e61fea299010b4c55efb53d51c2c60af849e3",
+  "parents": [
+   "347962fcba53dc4e9b1c18d2accf6cce1920dfdf",
+   "71334619600519c82f1e19df27262c854705c25b"
+  ],
+  "date": "2026-12-19 21:40:00 +0000",
+  "subject": "S94-MERGE: two-parent merge of public ccdr-derivation-audit 347962fc and S93-FINAL 71334619 keeping the S93-FINAL tree (restores 3 CONTENT paths, 2 dotfiles, mode bits; removes pax_global_header)"
+ },
+ "public_head": {
+  "sha": "347962fcba53dc4e9b1c18d2accf6cce1920dfdf",
+  "tree": "704e11506ca9cc1276e495caf15ef2e63e9d8d01",
+  "parents": [
+   "0608b0b4fe3bf9dd6a44a5c8043cf018a82d553e"
+  ],
+  "date": "2026-12-19 22:26:46 +0200",
+  "subject": "upd"
+ },
+ "public_refetched": {
+  "remote": "https://github.com/rakovpublic/algebraphysicsflows",
+  "ref": "ccdr-derivation-audit",
+  "sha": "347962fcba53dc4e9b1c18d2accf6cce1920dfdf",
+  "note": "re-fetched in Session 94 before the merge; equal to the SHA named in the prompt (347962fc...) - recorded, not assumed"
+ },
+ "runtime": {
+  "java": "/bin/sh: 1: java: not found",
+  "maven": "/bin/sh: 1: mvn: not found",
+  "python": "Python 3.14.4",
+  "lean": "Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)"
+ },
+ "operation_count_at_merge": {
+  "concrete_operations": 4644,
+  "CCDRFinitePath_operations": 1181,
+  "source": "mathematics-coverage (sharded store; S93 content plus any S94 registrations present in the working tree)"
+ },
+ "graph_counts": {
+  "vertices": 81,
+  "edges": 129,
+  "triangles": 94,
+  "fundamental_cycles_prompt": 65,
+  "complexes": 16,
+  "stars": 84
+ },
+ "tracked_files_at_merge": 17167,
+ "task_pointer": "T7041",
+ "log_graph": [
+  "*   c70354e6 (HEAD -> session94, tag: S94-MERGE) S94-MERGE: two-parent merge of public ccdr-derivation-audit 347962fc and S93-FINAL 71334619 keeping the S93-FINAL tree (restores 3 CONTENT paths, 2 dotfiles, mode bits; removes pax_global_header)",
+  "|\\  ",
+  "| * 71334619 (tag: S93-FINAL) S93-FINAL: release candidate S93-VERIFY checked (zip 17167/17167 entries, delta dry-run = target tree, CONTENT dry-run PASS, WEB_UPLOAD PASS, bundle verified); verify_session93 118/118, mutants 83/83; ledger 170 tasks, 135 stars, 0 Rule-55 violations; STRICT SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; next T7041",
+  "| * 4ab3e113 (tag: S93-VERIFY) S93-VERIFY: telemetry (focused 9/0/0; s70_79 69/0/0; s80_86 57/0/0; s88_93 43/0/0; all1880 pre-existing NPE at ConcreteAlgebrasTest:516; Lean cert exit 0, 3 neg controls fail), verify_session93 110/118 (8 release checks pending), mutants 83/83 killed; archive93.py, make_public_delta.py",
+  "| * d00c3eb8 (tag: S93-RESULTS) S93-RESULTS: writer outputs (170 verdicts, 135 stars; 9 block/SST/provenance docs, report 41 tables, handoff, ledger, narrative map 527 entries), check_independent93 29/29, Lean S93Certificates (exit 0) + 3 negative controls (fail), verify/telemetry/reproduce tools; STRICT SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "| * 74994b5a (tag: S93-FLOW) S93-FLOW: Session 93 operations (21 ops, CCDRFinitePath.*-93), typed flows, catalogue/coverage (5172), OPS_ROWS export (127 verdicts, 122 star, 0 UNRESOLVED; STRICT C); focused mvn: Session93CriticalDerivationTest 8/8 + coverage manifest 1/1, 0 failures",
+  "| * b792258a (tag: S93-PREREG) S93-PREREG (T6871-T6885): Block A records, errata K1-K9 (corrected T6773 table), AUTHOR_DECISIONS_S93 (AD-131..138 defaults, AD-130/AD-85 pending), rulebook 1-104, PR-DATA93/PR-RANK93/PR-LOCAL93/PR-CAP93/PR-SM93/PR-GATE-28, 170-task plan (135 stars, acyclic), WEB_UPLOAD profile tooling; no groupimp/src/main change"
+ ]
+}

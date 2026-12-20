@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Session 94 formal certificates (T7077, T7098, T7117, T7143, T7158, T7179, T7199). Generates formal/session94/S94Certificates.lean (core Lean 4.15, no Mathlib,
+kernel-checked by `decide`) and three negative controls (false statements that must fail) from the committed OPS_ROWS. The Lean layer re-checks finite
+bookkeeping and one decision rule (invariant 2-plane classification of holonomy types); it does not re-derive the linear algebra (that is check_independent94.py)."""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+D = json.loads((ROOT / "docs/audit/evidence/session94/TASK7041_PLUS_OPS_ROWS.json").read_text())["ops"]
+OUT = ROOT / "formal/session94"
+
+
+def rows(op, tag): return [r[1:] for r in D[op][""]["rows"] if r[0] == str(tag)]
+
+
+def types(code):
+    s = str(code); return [(int(s[i]), int(s[i + 1])) for i in range(0, len(s), 2)]
+
+
+H = rows("holonomy-94", 7064)
+TY = [types(r[10]) for r in H]; JC = [int(r[11]) for r in H]                      # Java class code: 2 degenerate, 1 unique, 0 none
+lean_types = "[" + ", ".join("[" + ", ".join(f"({d}, {m})" for d, m in t) + "]" for t in TY) + "]"
+HEAD = """set_option maxRecDepth 200000
+
+-- (1) invariant 2-planes of a holonomy type [(irrep dim, multiplicity)]: options and positive-dimensional families (Rule 107)
+def opts : List (Nat × Nat) → Nat × Bool
+  | [] => (0, false)
+  | (d, m) :: rest =>
+    let r := opts rest
+    let own : Nat × Bool := if d == 2 then (1, m ≥ 2) else if d == 1 && m ≥ 2 then (1, m ≥ 3) else (0, false)
+    let prs : Nat × Bool := if d == 1 then rest.foldl (fun acc t => if t.1 == 1 then (acc.1 + 1, acc.2 || m ≥ 2 || t.2 ≥ 2) else acc) (0, false) else (0, false)
+    (r.1 + own.1 + prs.1, r.2 || own.2 || prs.2)
+def cls (t : List (Nat × Nat)) : Nat := let o := opts t; if o.1 == 0 then 0 else if o.1 == 1 && !o.2 then 1 else 2
+def holTypes : List (List (Nat × Nat)) := %s
+def javaCls : List Nat := %s
+def gateLabel (c : List Nat) : Nat := let w := c.foldl max 0; if w == 3 then 3 else if w == 0 then 0 else if w == 1 then 1 else 2
+def setAt (l : List Nat) (i v : Nat) : List Nat := l.set i v
+def c3 (n : Nat) : Nat := n * (n - 1) * (n - 2) / 6
+""" % (lean_types, "[" + ", ".join(map(str, JC)) + "]")
+uq, nn, dg = JC.count(1), JC.count(0), JC.count(2)
+o7084 = rows("a3-cert-94", 7084)[0]; o7127 = rows("spectral-census-94", 7127)[0]; o7129 = rows("spectral-census-94", 7129)[0]
+ko = {int(r[0]): (int(r[1]), int(r[2])) for r in rows("spectral-census-94", 17129)}
+e8 = {int(r[0]): int(r[1]) for r in rows("e8-grading-94", 7181)}
+THM = f"""
+theorem hol_rule_matches_java : holTypes.length = {len(TY)} ∧ (holTypes.map cls) = javaCls := by decide
+theorem hol_counts : (javaCls.filter (· == 1)).length = {uq} ∧ (javaCls.filter (· == 0)).length = {nn} ∧ (javaCls.filter (· == 2)).length = {dg} := by decide
+-- (2) A3 excess bookkeeping (T7084): certified - excess = stable + unstable lines, and 13 + 71 = 84 labelled vertices
+theorem a3_book : {o7084[1]} + {o7084[3]} = {o7084[5]} ∧ {o7084[0]} - 1 = {o7084[5]} := by decide
+-- (3) per-generation anomalies of W = Lambda^even C^5 with 6Y = 3 nQ - 2 nP on the six sectors (dims 1, 1, 6, 3, 3, 2)
+def secs : List (Int × Int) := [(1, 0), (1, 6), (6, 1), (3, -4), (3, 2), (2, -3)]
+theorem anomalies : (secs.map fun p => p.1 * p.2).foldl (· + ·) 0 = 0 ∧ (secs.map fun p => p.1 * p.2 ^ 3).foldl (· + ·) 0 = 0 ∧ (secs.map (·.1)).foldl (· + ·) 0 = 16 := by decide
+-- (4) census arithmetic (T7127, T7129, T17129): 2*2*4*3*3*3 sector codes x 3 antiparticle options x 3 gradings x 2 signs; order-zero split; D_F != 0 by KO class
+theorem census : 2 * 2 * 4 * 3 * 3 * 3 * 3 * 3 * 2 = {o7127[0]} ∧ {o7127[2]} + {o7127[3]} + {o7127[4]} = {o7127[1]} ∧ {' + '.join(str(v[0]) for v in ko.values())} = {o7129[0]} ∧ {' + '.join(str(v[1]) for v in ko.values())} = {o7129[4]} := by decide
+-- (5) chi_k: box h_k = -1/(2k); ellipsoid h_k = -(k+1)/(k(k+2)) matches -4/15, -5/24, -6/35 (cross-multiplied)
+theorem chi_ellipsoid : 4 * (3 * 5) = 15 * 4 ∧ 5 * (4 * 6) = 24 * 5 ∧ 6 * (5 * 7) = 35 * 6 := by decide
+-- (6) OP19 (T7175): agree + disagree-by-degree = 4^(k-1) * 4 for k = 3, 4, 5
+theorem op19 : 42 + 22 = 4 ^ 3 ∧ 144 + 112 = 4 ^ 4 ∧ 490 + 534 = 4 ^ 5 := by decide
+-- (7) E8 Z5 grading (T7181-T7182): grade dims and Jacobi triple count
+theorem e8 : {' + '.join(str(e8[g]) for g in sorted(e8))} = 248 ∧ c3 248 = {rows('e8-grading-94', 7182)[0][0]} := by decide
+-- (8) gate v29 truth table over 11 layers (7 synthetic cases)
+def z : List Nat := List.replicate 11 0
+theorem gate29 : gateLabel z = 0 ∧ gateLabel (List.replicate 11 1) = 1 ∧ gateLabel (List.replicate 11 2) = 2 ∧ gateLabel (setAt z 3 1) = 1 ∧ gateLabel (setAt z 4 2) = 2
+    ∧ gateLabel (setAt (List.replicate 11 1) 10 2) = 2 ∧ gateLabel (setAt z 0 3) = 3 ∧ gateLabel [2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2] = 2 := by decide
+"""
+DOC = """/-! Session 94 finite certificates (core Lean 4.15, no Mathlib). Kernel-checked by `decide`. Generated by tools/session94/lean94.py from TASK7041_PLUS_OPS_ROWS.json.
+  T7077 (Block B): (1) the invariant 2-plane rule (Rule 107) applied to the 17 computed holonomy types reproduces the Java classes: unique %d, none %d, degenerate %d.
+  T7098 (Block C): (2) A3 excess bookkeeping.   T7117/T7143 (Blocks D, E): (3) anomaly-free W; (4) census arithmetic.
+  T7158/T7179 (Blocks F, G): (5) chi_k ellipsoid h_k; (6) OP19 counts.   T7199 (Block H): (7) E8 grade dimensions, C(248, 3); (8) gate v29 truth table. -/
+
+""" % (uq, nn, dg)
+OUT.mkdir(parents=True, exist_ok=True)
+(OUT / "S94Certificates.lean").write_text(DOC + HEAD + THM)
+NEG = {1: ("the unique-Q count is %d, not %d" % (uq, uq + 1), f"theorem wrong : (javaCls.filter (· == 1)).length = {uq + 1} := by decide"),
+       2: ("C(248, 3) is 2511496, not 2511495", "theorem wrong : c3 248 = 2511495 := by decide"),
+       3: ("a layer coded 3 gives label 3, not 2", "theorem wrong : gateLabel (setAt z 0 3) = 2 := by decide\ndef z : List Nat := List.replicate 11 0")}
+for i, (why, thm) in NEG.items():
+    body = HEAD + ("def z : List Nat := List.replicate 11 0\n" if i == 3 else "") + thm.replace("\ndef z : List Nat := List.replicate 11 0", "") + "\n"
+    (OUT / f"S94NegativeControl{i}.lean").write_text(f"/-! Negative control {i} (Session 94): FALSE statement, must fail to check: {why}. -/\n" + body)
+print("lean94: wrote", sorted(p.name for p in OUT.glob("*.lean")))

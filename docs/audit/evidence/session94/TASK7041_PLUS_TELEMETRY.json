@@ -1,0 +1,608 @@
+{
+ "session": 94,
+ "ci": "CI_NOT_RUN",
+ "maven": {
+  "focused": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session94CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 390,
+   "tests": 10,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.ConcreteAlgebrasTest",
+     "tests": 1,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 0.085,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session94CriticalDerivationTest",
+     "tests": 9,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 385.183,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "s70_79": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session70CriticalDerivationTest,Session71CriticalDerivationTest,Session72CriticalDerivationTest,Session73CriticalDerivationTest,Session74CriticalDerivationTest,Session75CriticalDerivationTest,Session76CriticalDerivationTest,Session77CriticalDerivationTest,Session78CriticalDerivationTest,Session79CriticalDerivationTest\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 266,
+   "tests": 69,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.jordan.Session70CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 18.649,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session71CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 27.478,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session72CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 20.725,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session73CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 64.718,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session74CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 9.144,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session75CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 17.859,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session76CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 26.417,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session77CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 14.461,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session78CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 29.37,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session79CriticalDerivationTest",
+     "tests": 9,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 33.422,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "s80_86": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session80CriticalDerivationTest,Session81CriticalDerivationTest,Session82CriticalDerivationTest,Session83CriticalDerivationTest,Session84CriticalDerivationTest,Session85CriticalDerivationTest,Session86CriticalDerivationTest\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 406,
+   "tests": 57,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.jordan.Session80CriticalDerivationTest",
+     "tests": 9,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 16.258,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session81CriticalDerivationTest",
+     "tests": 11,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 14.178,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session82CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 9.515,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session83CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 21.021,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session84CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 33.439,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session85CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 29.955,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session86CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 278.674,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "s88_93": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"Session88CriticalDerivationTest,Session89CriticalDerivationTest,Session90CriticalDerivationTest,Session91CriticalDerivationTest,Session92CriticalDerivationTest,Session93CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 0,
+   "elapsed_s": 257,
+   "tests": 43,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.ConcreteAlgebrasTest",
+     "tests": 1,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 0.125,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session88CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 170.783,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session89CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 4.901,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session90CriticalDerivationTest",
+     "tests": 7,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 4.005,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session91CriticalDerivationTest",
+     "tests": 6,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 10.914,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session92CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 45.426,
+     "failing": []
+    },
+    {
+     "suite": "mathematics.jordan.Session93CriticalDerivationTest",
+     "tests": 8,
+     "failures": 0,
+     "errors": 0,
+     "skipped": 0,
+     "time_s": 17.575,
+     "failing": []
+    }
+   ],
+   "npe_excerpt": ""
+  },
+  "all1880": {
+   "command": "cd groupimp && mvn -o test -Dtest=\"ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues\" -DargLine=-Xmx5g -DfailIfNoTests=false",
+   "exit": 1,
+   "elapsed_s": 6,
+   "tests": 1,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "suites": [
+    {
+     "suite": "mathematics.ConcreteAlgebrasTest",
+     "tests": 1,
+     "failures": 0,
+     "errors": 1,
+     "skipped": 0,
+     "time_s": 3.176,
+     "failing": [
+      "all1880RegisteredOperationsReturnIndependentExpectedValues"
+     ]
+    }
+   ],
+   "npe_excerpt": "s <<< FAILURE! -- in mathematics.ConcreteAlgebrasTest\n[ERROR] mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues -- Time elapsed: 3.126 s <<< ERROR!\njava.lang.NullPointerException: Cannot invoke \"String.split(String, int)\" because the return value of \"java.util.Map.get(Object)\" is null\n\tat mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues(ConcreteAlgebrasTest.java:516)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.base/java.lang.reflect.Method.invoke(Method"
+  }
+ },
+ "lean": {
+  "version": "Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)",
+  "dependencies": "core Lean 4.15.0, no Mathlib; Session 94 adds no Lean files (exact Java + Python certificates)",
+  "command": "lean <file> (from formal/session94)",
+  "files": {
+   "S94Certificates.lean": {
+    "exit": 0,
+    "seconds": 0.7,
+    "expect_fail": false,
+    "theorems": 9,
+    "first_error": ""
+   },
+   "S94NegativeControl1.lean": {
+    "exit": 1,
+    "seconds": 0.3,
+    "expect_fail": true,
+    "theorems": 1,
+    "first_error": "S94NegativeControl1.lean:18:59: error: tactic 'decide' proved that the proposition"
+   },
+   "S94NegativeControl2.lean": {
+    "exit": 1,
+    "seconds": 0.3,
+    "expect_fail": true,
+    "theorems": 1,
+    "first_error": "S94NegativeControl2.lean:18:39: error: tactic 'decide' proved that the proposition"
+   },
+   "S94NegativeControl3.lean": {
+    "exit": 1,
+    "seconds": 0.3,
+    "expect_fail": true,
+    "theorems": 1,
+    "first_error": "S94NegativeControl3.lean:19:50: error: tactic 'decide' proved that the proposition"
+   }
+  }
+ },
+ "independent": {
+  "command": "python3 tools/session94/check_independent93.py",
+  "n": null,
+  "passed": 48
+ },
+ "verifier": {
+  "command": "python3 tools/session94/verify_session94.py",
+  "n": 134,
+  "passed": 128,
+  "mutants": 49,
+  "killed": 49
+ },
+ "git": {
+  "tags": {
+   "S94-MERGE": "c70354e6e32ac63bbc697280d6496a5414a71df0",
+   "S94-PREREG": "a11b47bce3f8a23369f24760899f552f6e58e5cc",
+   "S94-FLOW": "1081cd471c8cca0fe7f052569c50d0c301c9c132",
+   "S94-FLOW2": "4169a34213a61c96bf5a79a0ec40a2e36cd0069b",
+   "S94-RESULTS": "b77848bfbd604b337aef764e14a76f55d861d051",
+   "S94-VERIFY": "da75dd226d9558da162425075b1f9f8cb633fd36"
+  },
+  "trees": {
+   "S94-MERGE": "241e61fea299010b4c55efb53d51c2c60af849e3",
+   "S94-PREREG": "465569448a3673b82ec1ba483a50a3cf45a1d19f",
+   "S94-FLOW": "6dc6be374f24354a981fea94f5d0d37f1ec516a9",
+   "S94-FLOW2": "6c441ebfde0548fbeae0ad294f374f3fcd71d88a",
+   "S94-RESULTS": "cc7bb6370ace2bcd08f176f3f91603cf23e268a7",
+   "S94-VERIFY": "83a5fadddd554ee0836fa747de1223b8bd2e5d59"
+  },
+  "parents": {
+   "S94-MERGE": [
+    "347962fcba53dc4e9b1c18d2accf6cce1920dfdf",
+    "71334619600519c82f1e19df27262c854705c25b"
+   ],
+   "S94-PREREG": [
+    "c70354e6e32ac63bbc697280d6496a5414a71df0"
+   ],
+   "S94-FLOW": [
+    "a11b47bce3f8a23369f24760899f552f6e58e5cc"
+   ],
+   "S94-FLOW2": [
+    "1081cd471c8cca0fe7f052569c50d0c301c9c132"
+   ],
+   "S94-RESULTS": [
+    "4169a34213a61c96bf5a79a0ec40a2e36cd0069b"
+   ],
+   "S94-VERIFY": [
+    "b77848bfbd604b337aef764e14a76f55d861d051"
+   ]
+  },
+  "prereg_is_ancestor_of_flow": true,
+  "prereg_src_main_changes": 0,
+  "flow2_src_main_files": [
+   "groupimp/src/main/java/mathematics/jordan/Session94Spectral.java",
+   "groupimp/src/main/java/mathematics/jordan/Session94Terminal.java",
+   "groupimp/src/test/java/mathematics/jordan/Session94CriticalDerivationTest.java"
+  ],
+  "flow_src_main_changes": 14,
+  "public": "347962fcba53dc4e9b1c18d2accf6cce1920dfdf",
+  "s93_final": "71334619600519c82f1e19df27262c854705c25b",
+  "largest_tracked_bytes": [
+   6453846,
+   "docs/audit/evidence/task060/changes-since-last-verified-49d4fd8.diff.txt"
+  ],
+  "tracked_over_20MiB": [],
+  "coverage_store_check": 0
+ },
+ "release": {
+  "DELTA": {
+   "base": "347962fcba53dc4e9b1c18d2accf6cce1920dfdf",
+   "target": "da75dd226d9558da162425075b1f9f8cb633fd36",
+   "target_tree": "83a5fadddd554ee0836fa747de1223b8bd2e5d59",
+   "added": 71,
+   "modified": 8,
+   "deleted": 2,
+   "mode_changes": 100,
+   "mode_entries": 100,
+   "shipped": 179,
+   "dry_run_exit": 0,
+   "dry_run_tree": "83a5fadddd554ee0836fa747de1223b8bd2e5d59",
+   "dry_run_equals_target": true,
+   "sha256": {
+    "PUBLIC_DELTA_S94.zip": "9cd99bb1ad1b83eafc9a22c5e8d8f59b915111765bfd3736c9b0e51c2189492c",
+    "DELETE_LIST.txt": "ed1b0697f3a5725a45a323aaf5ddf3b81f50c4c697282b38e39b9fb25e999fa3",
+    "MODES.txt": "ef8fa55ff9408fcce223157731147253cc4f4ea59bb52f249233a50e67c7137b",
+    "apply_public_delta.sh": "eabb874e42f48c099934b056d9c41531f61d6a81d0c40bfce1753dfc9515aa13"
+   },
+   "zip_bytes": 1911685,
+   "deleted_paths": [
+    "mathematics-coverage.json",
+    "pax_global_header"
+   ],
+   "stderr": ""
+  },
+  "DRYRUN_CONTENT": {
+   "profile": "CONTENT",
+   "candidate": "32cf1915e01c4988a23b3a061359632dceef11c3",
+   "release": "da75dd226d9558da162425075b1f9f8cb633fd36",
+   "candidate_tree": "83a5fadddd554ee0836fa747de1223b8bd2e5d59",
+   "release_tree": "83a5fadddd554ee0836fa747de1223b8bd2e5d59",
+   "entries_candidate": 17234,
+   "entries_release": 17234,
+   "missing": 0,
+   "extra": 0,
+   "modified": 0,
+   "mode_diffs": 0,
+   "classes": {
+    "CONTENT": 0,
+    "MODE": 0,
+    "DOTFILE": 0
+   },
+   "examples": {
+    "CONTENT": [],
+    "MODE": [],
+    "DOTFILE": []
+   },
+   "gitattributes": {
+    "candidate": true,
+    "release": true
+   },
+   "pax_global_header": {
+    "candidate": false,
+    "release": false
+   },
+   "self_comparison": false,
+   "pass": true
+  },
+  "PUBLIC_CONTENT": {
+   "profile": "CONTENT",
+   "candidate": "347962fcba53dc4e9b1c18d2accf6cce1920dfdf",
+   "release": "da75dd226d9558da162425075b1f9f8cb633fd36",
+   "candidate_tree": "704e11506ca9cc1276e495caf15ef2e63e9d8d01",
+   "release_tree": "83a5fadddd554ee0836fa747de1223b8bd2e5d59",
+   "entries_candidate": 17165,
+   "entries_release": 17234,
+   "missing": 71,
+   "extra": 2,
+   "modified": 8,
+   "mode_diffs": 100,
+   "classes": {
+    "CONTENT": 78,
+    "MODE": 100,
+    "DOTFILE": 3
+   },
+   "examples": {
+    "CONTENT": [
+     "SESSION94_HANDOFF.md",
+     "SESSION94_REPORT_T7041_PLUS.md",
+     "docs/audit/A3_S94.md",
+     "docs/audit/AUTHOR_DECISIONS_S94.json",
+     "docs/audit/CARRIER_S94.md",
+     "docs/audit/CONNECTION_HOLONOMY_S94.md",
+     "docs/audit/ERRATA_S93_IN_S94.md",
+     "docs/audit/ORIENTATION_FAMILY_S94.md",
+     "docs/audit/RULEBOOK_S94.json",
+     "docs/audit/SPECTRAL_TRIPLE_S94.md"
+    ],
+    "MODE": [
+     "tools/hooks/pre-commit",
+     "tools/session73/check_pairs73.py",
+     "tools/session73/check_signs73.py",
+     "tools/session73/check_tree.py",
+     "tools/session73/preregister.py",
+     "tools/session73/records73.py",
+     "tools/session73/run_p1_stack.sh",
+     "tools/session73/verify_session73.py",
+     "tools/session73/write_session73.py",
+     "tools/session74/check_spectral74.py"
+    ],
+    "DOTFILE": [
+     ".gitattributes",
+     "pax_global_header",
+     ".gitignore"
+    ]
+   },
+   "gitattributes": {
+    "candidate": false,
+    "release": true
+   },
+   "pax_global_header": {
+    "candidate": true,
+    "release": false
+   },
+   "self_comparison": false,
+   "pass": false
+  },
+  "PUBLIC_WEB": {
+   "profile": "WEB_UPLOAD",
+   "candidate": "32cf1915e01c4988a23b3a061359632dceef11c3",
+   "release": "da75dd226d9558da162425075b1f9f8cb633fd36",
+   "candidate_tree": "83a5fadddd554ee0836fa747de1223b8bd2e5d59",
+   "release_tree": "83a5fadddd554ee0836fa747de1223b8bd2e5d59",
+   "entries_candidate": 17234,
+   "entries_release": 17234,
+   "missing": 0,
+   "extra": 0,
+   "modified": 0,
+   "mode_diffs": 0,
+   "classes": {
+    "CONTENT": 0,
+    "MODE": 0,
+    "DOTFILE": 0
+   },
+   "examples": {
+    "CONTENT": [],
+    "MODE": [],
+    "DOTFILE": []
+   },
+   "gitattributes": {
+    "candidate": true,
+    "release": true
+   },
+   "pax_global_header": {
+    "candidate": false,
+    "release": false
+   },
+   "self_comparison": false,
+   "pass": true
+  },
+  "ZIP_CHECK": {
+   "ref": "da75dd226d9558da162425075b1f9f8cb633fd36",
+   "parts": 6,
+   "entries": 17234,
+   "tree_entries": 17234,
+   "union_equals_tree": true,
+   "manifest_equals_tree": true,
+   "missing": [],
+   "extra": [],
+   "mismatched": [],
+   "manifest_sha256": "a5d4f85b48f79a3b297b622df11174422184171ff7f42f930966918f50a8dd9e",
+   "part_hashes": {
+    "algebraphysicsflows_session94_source.part01.zip": "614fb36f410b645a89daa088088d1ffb3f1a50136ba95a0271fd2cd1334f1b0e",
+    "algebraphysicsflows_session94_source.part02.zip": "d65af49fcfae7538ef5bb398ee0c7c945b6996e7b45dbf73dac37b977e6372de",
+    "algebraphysicsflows_session94_source.part03.zip": "8683162fb4a2300276e52764014edf04f113ab479024c2f48f0604d40a2b0741",
+    "algebraphysicsflows_session94_source.part04.zip": "c470f53824d416bd6c6188956bd12f0555b2fca7ed9e4e63da528d7c20a7bf84",
+    "algebraphysicsflows_session94_source.part05.zip": "470f1efee6c6b36c05afe7c52fe700461bd4ee3b0add364f7352f504eb055537",
+    "algebraphysicsflows_session94_source.part06.zip": "a1c914783d74705d9971e505938e1e478f57710529570eb72d9844b5e432996a"
+   }
+  }
+ },
+ "baseline_s93": {
+  "task": "T7044",
+  "tree": "241e61fea299010b4c55efb53d51c2c60af849e3",
+  "worktree": "detached worktree at S94-MERGE (clean checkout)",
+  "focused_maven": {
+   "command": "mvn -o test -Dtest=Session93CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest (groupimp)",
+   "tests": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "exit": 0,
+   "seconds": 184,
+   "s93_reported": "9 / 0"
+  },
+  "check_independent93": "29/29",
+  "verify_session93": "verify_session93: 117/118 checks, mutants killed 83/83",
+  "verify_session93_exit": "1",
+  "M2_note": "S93 FINAL commit message records 118/118; the S93 audit (M2) found R96 fails on the committed FINAL tree because T7033 is stale. The value above is the honest re-run at S94-MERGE.",
+  "all1880": "pre-existing NullPointerException in ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues (S88-S93), scope unchanged",
+  "CI": "CI_NOT_RUN",
+  "side_effects": "M docs/audit/evidence/session93/TASK6871_PLUS_VERIFY.json"
+ }
+}

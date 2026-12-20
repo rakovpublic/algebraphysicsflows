@@ -7,7 +7,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATABASE = ROOT / "mathematics-coverage.json"
+DATABASE = ROOT / "mathematics-coverage.json"  # legacy name; stored sharded under mathematics-coverage/ (tools/coverage_store.py, S94 T7202)
+import sys as _cs_sys; _cs_sys.path.insert(0, str(ROOT / "tools")); import coverage_store  # noqa: E402
 REPRESENTATIONS = ("DIRECTLY_SUPPORTED", "SUPPORTED_WITH_COMPOSITION", "REQUIRES_EXTENSION", "NOT_FAITHFULLY_REPRESENTABLE")
 IMPLEMENTATIONS = ("IMPLEMENTED", "PARTIAL", "CATALOG_ONLY", "PROPOSED")
 SEMANTICS = ("SCALAR", "LIST", "SET", "MULTISET", "SEQUENCE", "DISTRIBUTION", "SOLUTION_FAMILY")
@@ -240,7 +241,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Validate without writing; fail on stale generated reports.")
     args = parser.parse_args()
-    data = json.loads(DATABASE.read_text(encoding="utf-8"))
+    data = coverage_store.load()
     errors = validate(data)
     import sys as _sys
     _sys.path.insert(0, str(ROOT / "tools" / "session67"))

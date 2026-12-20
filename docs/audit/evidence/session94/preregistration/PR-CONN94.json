@@ -1,0 +1,17 @@
+{
+ "id": "PR-CONN94",
+ "task": "T7051",
+ "frozen_before_results": true,
+ "transport": "U_yx = P_y P_x (P_x P_y P_x)^(-1/2) on L_x; implemented exactly as U = Pi_N + lambda^(-1/2) P_y Pi_Qx with N = L_x cap L_y (dim 3), Q_x = L_x cap N^perp_h, lambda from T*T = lambda Pi_Qx, over the multiquadratic field Q(i, sqrt(lambda_e)) (Rule 106)",
+ "singular_edges": "lambda = 0: transport undefined; cycles through them excluded; no regularisation in STRICT",
+ "holonomy_algebra": "associative / Lie closure of the cycle holonomies at the component root by exact echelon closure over K (no tolerance); invariants dim A, dim commutant, dim centre; isotypic type = the unique solution of sum d_i m_i = 5, sum d_i^2 = dim A, sum m_i^2 = dim commutant, #types = dim centre (Rule 107)",
+ "H_HOL_table": {
+  "HOL_REDUCTION": "a unique invariant 2-plane Q and hol in s(u(2) + u(3))",
+  "HOL_DEGENERATE": "invariant 2-planes form a positive-dimensional family",
+  "HOL_NO_REDUCTION": "no invariant 2-plane"
+ },
+ "infinite_order_witness": "N_{K/Q(i)}(tr hol) not a Gaussian integer => tr hol not an algebraic integer => hol not of finite order",
+ "descent": "labels N_y transported along star edges; parallel iff U N_y = N_y'; A3 iff a common label",
+ "spin_lift": "det on L and on Lambda^even L; Bargmann phases of the pure-spinor lines on triangles",
+ "continuum": "nabla = P d on OG+(5,10); curvature span; Kato edge vs OG geodesic (q-isotropy of the Grassmann geodesic)"
+}

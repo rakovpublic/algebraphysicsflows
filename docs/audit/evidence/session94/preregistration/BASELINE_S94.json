@@ -1,0 +1,22 @@
+{
+ "task": "T7044",
+ "tree": "241e61fea299010b4c55efb53d51c2c60af849e3",
+ "worktree": "detached worktree at S94-MERGE (clean checkout)",
+ "focused_maven": {
+  "command": "mvn -o test -Dtest=Session93CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest (groupimp)",
+  "tests": 9,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "exit": 0,
+  "seconds": 184,
+  "s93_reported": "9 / 0"
+ },
+ "check_independent93": "29/29",
+ "verify_session93": "verify_session93: 117/118 checks, mutants killed 83/83",
+ "verify_session93_exit": "1",
+ "M2_note": "S93 FINAL commit message records 118/118; the S93 audit (M2) found R96 fails on the committed FINAL tree because T7033 is stale. The value above is the honest re-run at S94-MERGE.",
+ "all1880": "pre-existing NullPointerException in ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues (S88-S93), scope unchanged",
+ "CI": "CI_NOT_RUN",
+ "side_effects": "M docs/audit/evidence/session93/TASK6871_PLUS_VERIFY.json"
+}

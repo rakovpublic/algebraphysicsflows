@@ -6,7 +6,8 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATABASE = ROOT / "mathematics-coverage.json"
+DATABASE = ROOT / "mathematics-coverage.json"  # legacy name; stored sharded under mathematics-coverage/ (tools/coverage_store.py, S94 T7202)
+import sys as _cs_sys; _cs_sys.path.insert(0, str(ROOT / "tools")); import coverage_store  # noqa: E402
 MANIFEST = ROOT / "groupimp/src/test/resources/mathematics/concrete-catalog.tsv"
 DATE = "2026-12-08"
 CRYSTALLOGRAPHY_SOURCES = {
@@ -3475,7 +3476,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    data = json.loads(DATABASE.read_text(encoding="utf-8"))
+    data = coverage_store.load()
     with MANIFEST.open(encoding="utf-8-sig") as source:
         rows = list(csv.DictReader(source, delimiter="\t"))
     updated = synchronize(data, rows)
@@ -3484,7 +3485,7 @@ def main():
             print("Native catalog metadata is stale; run python tools/sync_native_catalog.py.")
             return 1
     else:
-        DATABASE.write_text(json.dumps(updated, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        coverage_store.save(updated)
     print("Synchronized native facts for %s operations and %s algebra builders." % (len(rows), len(OWNERS)))
     return 0
 

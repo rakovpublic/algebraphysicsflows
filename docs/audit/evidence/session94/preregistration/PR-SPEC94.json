@@ -1,0 +1,19 @@
+{
+ "id": "PR-SPEC94",
+ "task": "T7052",
+ "frozen_before_results": true,
+ "H_F": "W + Wbar, sectors from Q (P* premise)",
+ "Gamma": "all native involutions found by the declared scan: Lambda(R_Q), Lambda(-1), Clifford volume, particle/antiparticle (Rule 110)",
+ "A_F": "admissible native algebras from (L, Q, h, J): C + H_Q + M3, C + M2 + M3, M5, C + C + M3, H_Q + M3 (Rule 111); sector-wise actions and antiparticle options enumerated",
+ "order_zero": "[a, J b* J^-1] = 0 as a computed linear system (Rule 108)",
+ "first_order": "[[D, a], J b* J^-1] = 0 as an exact linear system per branch; Hermitian, Gamma-odd, J D = eps' D J",
+ "outputs": [
+  "kernel dimension",
+  "Yukawa / Majorana blocks",
+  "Higgs doublet count",
+  "leptoquark blocks",
+  "unimodularity",
+  "anomalies"
+ ],
+ "symmetry": "D_F symmetry is an output (Rule 109)"
+}

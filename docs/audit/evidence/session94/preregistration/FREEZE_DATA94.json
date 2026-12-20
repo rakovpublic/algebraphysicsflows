@@ -1,0 +1,36 @@
+{
+ "task": "T7050",
+ "frozen_before_results": true,
+ "ref": "S94-MERGE",
+ "data": {
+  "vertices": "81 vertices with L_x (Session91Base.L(ci, x)) and native projectors P_x (h-orthogonal, h(u, v) = q(sigma u, v))",
+  "edges": 129,
+  "triangles": 94,
+  "cycles_prompt": 65,
+  "complexes": 16,
+  "stars": "84-star catalogue (Session84Base.tnat) + the 3 uncertified stars 71, 78, 83 (S93 T6951 residue)",
+  "two_patch": "S83 two-patch configuration (Session83Geometry fold-pair)",
+  "W": "W = Lambda^even L (16), six sectors (6, 3, 3, 2, 1, 1) relative to a 2-plane Q",
+  "E8": "Bourbaki simple roots, grade = coefficient of alpha_5 mod 5"
+ },
+ "generator_blobs": {
+  "groupimp/src/main/java/mathematics/jordan/Session91Base.java": "e46ef29ed7a6d5b144c9ff56d50a25505b576a8f",
+  "groupimp/src/main/java/mathematics/jordan/Session85Complex.java": "12327cbb501f2701460549c73e897de1fb0dd6b2",
+  "groupimp/src/main/java/mathematics/jordan/Session84Base.java": "89fa155544beb6ba861d709cc523fb8e6cab664f",
+  "groupimp/src/main/java/mathematics/jordan/Session86Base.java": "13fa06825a263d1e2e168d60d4368fb4426983f4",
+  "groupimp/src/main/java/mathematics/jordan/Session83Geometry.java": "5a50980f466b0c78530654842122e4e341d437d4",
+  "groupimp/src/main/java/mathematics/jordan/Session88Clifford.java": "9ba4a908c2f72bbacd31f2442438d2d63a1ffaaa",
+  "groupimp/src/main/java/mathematics/jordan/Session90Spectral.java": "aa393dfbbe3a179456c5a525c50ac7411e57baab",
+  "groupimp/src/main/java/mathematics/jordan/Session93Bundle.java": "26953881cce187f6192f331a5c7713fac5414e71",
+  "docs/audit/evidence/session93/TASK6871_PLUS_OPS_ROWS.json": "28ab59f1344c8bbb6509f65c3e3856c36519daf3",
+  "CCDR_v7_10_EN.docx": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3"
+ },
+ "S93_op_rows_sha256": {
+  "carrier-93": "53a3d4350a582848a3453c49a73f9cc3bf1e1473ca1c54a1f10188b0930aa36b",
+  "orientation-93": "4dc289d0730013947fcd9bd20a9a67b40da4c8eddb28bcc31c498f8fda51148d",
+  "bundle-93": "1e86f6bb054eb86e04cdc4f1514816276aa14e537cdaa68c1de02c71bb955dce",
+  "spectral-93": "3986e5497151af23c6652d06b05559052df6450d0e5f623d6c03641659557cae",
+  "a3-git-93": "f771a8754b549eabacc666ca8fb1617a3495f4ff7391ea55b459117d21f92716",
+  "op19-93": "2c2082b78277948644e4f60e488dab9ffbc886ea36dbdc729aae161b3e760030"
+ }
+}

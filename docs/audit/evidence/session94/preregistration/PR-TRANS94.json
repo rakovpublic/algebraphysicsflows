@@ -1,0 +1,30 @@
+{
+ "id": "PR-TRANS94",
+ "task": "T7053",
+ "frozen_before_results": true,
+ "chi_quote": {
+  "doc": "CCDR v7.10",
+  "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+  "lines": {
+   "39": "χ_k(V, t) ≡ S_total(V, t) / [A_{(k−1)D}(∂V, t) / (4G_k)]",
+   "41": "where V is a k-dimensional spatial region at time t, ∂V its (k−1)-dimensional boundary, A_{(k−1)D} the (k−1)-dimensional measure of the boundary, and G_k the Newton constant in the k-dimensional ambient spacetime (with [G_k] = L^{k−2} so that S = A/(4G_k) is dimensionless). When χ_k → 1, the k-dimensional description fails and the state of the region must be re-encoded on its (k−1)-dimensional boundary. Information is not lost, but the manifold on which the state is represented becomes lower-dimensional.",
+   "45": "S_total(V, t) = ∫_V [ ρ_matter(x, t) + (c_W / G_k) × W_k(x, t) ] d^{k}x",
+   "249": "n_k = e_{a*} , a* = argmin_a U_a ."
+  }
+ },
+ "families": {
+  "A": "volume-preserving log-extent deformation l_a = l exp(s_a), sum s_a = 0 (box) / semi-axes (ellipsoid)",
+  "B": "dilation (AD-146)"
+ },
+ "expansion_order": 4,
+ "content": "uniform content (declared)",
+ "growth_path": "dilation (declared; source path NOT_SOURCE_SPECIFIED)",
+ "mode_direction_criterion": "a distinguished (non-degenerate) Hessian eigenvalue at the symmetric point selects an axis",
+ "regional_event": "chi_k(U) >= 1; Pi_(k,r): U -> U/E; capacity A_(k-r-1)/(4 G_(k-r)), G_(k-r) = G_k / mu(fibre)",
+ "foliation": [
+  "Frobenius integrability",
+  "Hausdorff leaf space",
+  "composed vs direct quotient"
+ ],
+ "OP19": "boxes k = 3, 4, 5 with integer extents 1..4 (uniform content) + S93 rows carried"
+}

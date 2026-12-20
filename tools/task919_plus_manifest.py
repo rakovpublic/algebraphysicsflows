@@ -15,7 +15,7 @@ EXTS = {".java", ".py", ".tsv", ".json", ".xml", ".properties"}
 
 def in_scope(path: Path) -> bool:
     text = path.as_posix()
-    if path.name == "mathematics-coverage.json":
+    if path.name == "mathematics-coverage.json" or path.as_posix().startswith("mathematics-coverage/"):  # sharded since S94 (T7202)
         return True
     if text == "groupimp/pom.xml":
         return True
