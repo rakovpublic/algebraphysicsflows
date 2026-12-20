@@ -1,0 +1,103 @@
+{
+ "id": "PR-ALG95",
+ "task": "T7222",
+ "frozen_before_results": true,
+ "GraphHolonomyStarAlgebra": {
+  "carrier": "mathematics.jordan.HolonomyGraph: finite graph, vertex fibres L_x (5-dim, Hermitian h), exact unitary edge transports over a multiquadratic field K = Q(i)(sqrt p_j), singular edges flagged",
+  "operations": [
+   "path-groupoid",
+   "components",
+   "path-transport",
+   "path-independence",
+   "cycle-basis",
+   "holonomy-group-generators",
+   "generated-star-algebra",
+   "centre",
+   "commutant",
+   "wedderburn",
+   "invariant-subspaces",
+   "projector-lattice",
+   "unitarity-check",
+   "cocycle-check",
+   "basepoint-conjugation",
+   "dirichlet-label-energy",
+   "dirichlet-zero-set"
+  ],
+  "laws": [
+   "groupoid: composition associative, identities, inverses (U_xy U_yx = P_x)",
+   "generated algebra closed under product and h-adjoint",
+   "centre = A cap A'"
+  ],
+  "field": "K multiquadratic over Q(i) with certified square roots (Session94Field); a central-idempotent pair from an irreducible quadratic factor x^2 - t x + n is certified in K[s]/(s^2 - (t^2/4 - n)) by the identity (z - t/2)^2 E = (t^2/4 - n) E",
+  "wedderburn_certificate": "central idempotents e_i (e_i^2 = e_i = e_i*, e_i e_j = 0, sum e_i = 1, e_i central) from the Yun square-free factorisation of the characteristic polynomial of a central element; matrix units e_ab (e_ab e_cd = delta_bc e_ad, sum e_aa = e_i, e_ab* = (n_a/n_b) e_ba with n_a = h(v_a, v_a) > 0, i.e. *-units after the positive rescaling sqrt(n_b/n_a)); block size n_i = sqrt(dim A e_i), multiplicity m_i = rank e_i / n_i",
+  "supported_domain": "fibre dimension <= 5; components of the 16 S91 complexes and the star / two-patch graphs; matrix units certified for blocks with n_i = 1 or m_i = 1 (outside: BLOCKED_WITH_EXACT_REASON[matrix-unit profile])",
+  "invariant_plane_algorithm": "Rule 128: coprod over d (0 <= d_i <= m_i, sum n_i d_i = k) of prod Gr(d_i, m_i); unique iff exactly one d and every d_i in {0, m_i}"
+ },
+ "ReductiveIncidenceInvariantAlgebra": {
+  "carrier": "mathematics.jordan.IncidenceRing: Q[x_1..x_n] (sparse, n <= 12) with declared reductive action data (SL5 / U5 / finite) on Lambda^2 C^5 copies",
+  "operations": [
+   "groebner-basis",
+   "normal-form",
+   "ideal-member",
+   "hilbert-series",
+   "plucker-ideal",
+   "decomposable",
+   "incidence-covariant",
+   "character-decomposition",
+   "invariant-dimension",
+   "molien-weyl",
+   "bracket-invariants",
+   "one-ps-weights",
+   "nullcone-certificate",
+   "hesselink-stratum",
+   "trace-invariants",
+   "orbit-closure",
+   "descent-ideal"
+  ],
+  "groebner": {
+   "orders": [
+    "grevlex",
+    "lex"
+   ],
+   "field": "Q (Q(i) coefficients represented by the real/imaginary split; not needed for the Pluecker ideal)",
+   "variables_max": 12,
+   "degree_max": 6,
+   "budget": "at most 20000 S-pairs and 2000 basis elements; Buchberger criteria 1 (coprime leading monomials) and 2 (chain); exceeding the budget => BLOCKED_WITH_EXACT_REASON[budget]",
+   "certificate": "reduced Groebner basis + S-pair log (pairs examined, reduced to zero, added)"
+  },
+  "characters": "exact multigraded weight multiplicities of S^d1(Lambda^2) x ... x S^dk(Lambda^2), k <= 4, d_i <= 3, by enumeration of multisets of the 10 weights e_a + e_b; decomposition by dominant-weight peeling with Weyl-dimension / Freudenthal-free Racah-Speiser (W = S_5); invariant dimension = trivial multiplicity",
+  "molien_weyl": "cross-check only for k = 1 (one copy, Hilbert series of Lambda^2 C^5 invariants = 1, i.e. no invariants in degree <= 3) where the residue calculation is specified as the trivial-character count; otherwise NOT_RUN",
+  "nullcone": "Hilbert-Mumford 1-PS diag(t^w) with integer weights; certificate = all Pluecker coordinates of all labels have positive weight",
+  "hesselink": "coordinate-torus data only: the minimal-norm point of the convex hull of the nonzero weights (exact rational quadratic programme over the weight polytope by enumeration of faces of dimension <= 3); global Kempf optimality claimed only where the configuration is torus-adapted (A3); else BLOCKED_WITH_EXACT_REASON",
+  "trace_invariants": "tr(P_i1 ... P_im) of rank-2 h-orthogonal projectors, word length m <= 3 (Procesi-Razmyslov bound for 2x... not reached: bounded profile)"
+ },
+ "TannakianReconstructionAlgebra": {
+  "carrier": "mathematics.jordan.TensorCategory: finite list of objects (Lie-algebra action matrices over Q(i)) closed under the declared tensor / dual / Lambda^k constructions up to the generation bound",
+  "operations": [
+   "object",
+   "tensor",
+   "dual",
+   "hom",
+   "end",
+   "generate",
+   "reconstruct-lie",
+   "compact-form",
+   "centre",
+   "branching",
+   "multiplicity-space",
+   "schur-test",
+   "add-tensor"
+  ],
+  "generation_bound": "objects L, Lbar, Lambda^k L (k <= 5), the 16, H_F (32), S_x (real 2, 3, 4); tensor degree <= 2; Hom spaces computed exactly as Lie-algebra intertwiners",
+  "add_tensor": "premise-labelled only (AD-154): an added tensor is recorded with provenance PREMISE_SUPPLIED"
+ },
+ "QuiverRepresentationAlgebra_optional": {
+  "implemented_as": "session operation quiver-95 (no new concrete algebra)",
+  "stability": "theta must carry provenance from CCDR/P7 data; none exists => CONDITIONAL[supplied theta], not evaluated"
+ },
+ "frontier_labels": [
+  "BLOCKED_WITH_EXACT_REASON[...]",
+  "OPEN",
+  "UNDERDETERMINED"
+ ]
+}

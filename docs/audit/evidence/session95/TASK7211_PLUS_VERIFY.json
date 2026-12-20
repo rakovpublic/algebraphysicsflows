@@ -1,0 +1,1472 @@
+{
+ "session": 95,
+ "n": 161,
+ "passed": 161,
+ "mutants": 62,
+ "killed": 62,
+ "mutation_names": [
+  "hard-coded verdict",
+  "algebra row-selector regression",
+  "untyped blob results",
+  "verdicts bypass the MathTool",
+  "exporter calls static ops",
+  "missing 6.1 extension",
+  "block-count Higgs",
+  "conjugate-field double count",
+  "SL5-invariant selector on nullcone",
+  "false invariant-plane uniqueness by multiplicity-one",
+  "post-hoc H-ISO match",
+  "assumed homogeneity exponent",
+  "omitted eta in the threshold",
+  "pointwise chi superlevel without density",
+  "Newman without termination",
+  "supplied theta",
+  "untyped arrow",
+  "T7166 literal flipped",
+  "stale verifier count",
+  "P_Q appended as native",
+  "Wedderburn inferred",
+  "continuum promotion",
+  "Morse without dynamics",
+  "reset repairs runaway",
+  "common origin claimed",
+  "monolith tracked in public check",
+  "handoff without push primary",
+  "budget ignored",
+  "E8 orbits extrapolated",
+  "conditional closes a layer",
+  "SPLIT_ALL governs",
+  "gate case failed",
+  "arrow edited",
+  "H-HOL-D summary miscounted",
+  "variety row edited",
+  "A3 forced",
+  "Q-CARRIER promoted",
+  "CC comparator promoted",
+  "irreducibility witness edited",
+  "census incomplete",
+  "file over 20 MiB",
+  "coverage json re-tracked",
+  "missing paths not named",
+  "PREREG touches src/main",
+  "PREREG after FLOW",
+  "merge parent wrong",
+  "non-terminal star",
+  "ledger edited",
+  "number not in rows",
+  "unregistered op",
+  "phantom tsv op",
+  "Lean negative control passes",
+  "focused fails",
+  "regression fails",
+  "CI claimed",
+  "independent mismatch",
+  "duplicate task row",
+  "zip union broken",
+  "delta against stale head",
+  "author question without default",
+  "errata missing",
+  "AD pending miscount"
+ ],
+ "named_t7371": [
+  "hard-coded verdict",
+  "algebra row-selector regression",
+  "untyped blob results",
+  "verdicts bypass the MathTool",
+  "exporter calls static ops",
+  "missing 6.1 extension",
+  "block-count Higgs",
+  "conjugate-field double count",
+  "SL5-invariant selector on nullcone",
+  "false invariant-plane uniqueness by multiplicity-one",
+  "post-hoc H-ISO match",
+  "assumed homogeneity exponent"
+ ],
+ "uniqueness": true,
+ "fixpoint": true,
+ "rule121_hits": 0,
+ "rules_117_135_positive": [
+  "R117",
+  "R118",
+  "R119",
+  "R120",
+  "R121",
+  "R122",
+  "R123",
+  "R124",
+  "R125",
+  "R126",
+  "R127",
+  "R128",
+  "R129",
+  "R130",
+  "R131",
+  "R132",
+  "R133",
+  "R134",
+  "R135"
+ ],
+ "rules_117_135_negative": [
+  "R117",
+  "R118",
+  "R119",
+  "R120",
+  "R121",
+  "R122",
+  "R123",
+  "R124",
+  "R125",
+  "R126",
+  "R127",
+  "R128",
+  "R129",
+  "R130",
+  "R131",
+  "R132",
+  "R133",
+  "R134",
+  "R135"
+ ],
+ "checks": [
+  {
+   "rule": "R55",
+   "check": "ledger: exactly 170 tasks T7211-T7380 in order",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R55",
+   "check": "ledger stars = preregistered stars (149)",
+   "pass": true,
+   "detail": "149"
+  },
+  {
+   "rule": "R55",
+   "check": "every star terminal (no UNRESOLVED / NOT_RUN / NOT_MET / PENDING / NOT_YET)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R55",
+   "check": "every task has exactly one verdict and a source",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R55",
+   "check": "Java verdicts copied verbatim into the ledger (label, class, provenance)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R55",
+   "check": "Java star verdicts = 130, plus non-star T7365",
+   "pass": true,
+   "detail": "(130, 131)"
+  },
+  {
+   "rule": "R55",
+   "check": "star-discipline row 7367 = Java star count, 0 violations",
+   "pass": true,
+   "detail": "['130', '0']"
+  },
+  {
+   "rule": "R55",
+   "check": "writer covers exactly the non-Java tasks (39)",
+   "pass": true,
+   "detail": "39"
+  },
+  {
+   "rule": "R96",
+   "check": "every number >= 13 in a Java verdict is a value of its source rows",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R96",
+   "check": "every narrative-map entry appears in the report and matches its source",
+   "pass": true,
+   "detail": "24"
+  },
+  {
+   "rule": "R96",
+   "check": "narrative map: ledger counts and checker counts recomputed",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R96",
+   "check": "narrative numbers equal their OPS sources (joint census, H-HOL-D)",
+   "pass": true,
+   "detail": "('5464', '2')"
+  },
+  {
+   "rule": "R94",
+   "check": "classes and provenance names are the fixed vocabularies",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "rule": "R96",
+   "check": "provenance-95 rows: one per Java verdict, class and provenance equal",
+   "pass": true,
+   "detail": "131"
+  },
+  {
+   "rule": "R47",
+   "check": "provenance capping recomputed per layer (capped >= worst)",
+   "pass": true,
+   "detail": "11"
+  },
+  {
+   "rule": "A",
+   "check": "S95-PREREG is an ancestor of S95-FLOW",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "A",
+   "check": "S95-PREREG has no groupimp/src/main change",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "A",
+   "check": "S95-FLOW carries the src/main changes",
+   "pass": true,
+   "detail": "18"
+  },
+  {
+   "rule": "A",
+   "check": "S95-FLOW2 disclosed: only the export file name changed (1 src/main file)",
+   "pass": true,
+   "detail": "['groupimp/src/main/java/mathematics/jordan/Session95Export.java']"
+  },
+  {
+   "rule": "A",
+   "check": "S95-MERGE parents = (S94-FINAL, actual public head)",
+   "pass": true,
+   "detail": "['5d8c6426cd19e35a6b11f7d95873b19bdec2db62', 'b8f6c2687e5743a51d8dae8f1862905877a08082']"
+  },
+  {
+   "rule": "A",
+   "check": "S95-MERGE tree = S94-FINAL tree; 10 CONTENT paths restored, monolith untracked, pax header removed (N1)",
+   "pass": true,
+   "detail": "{'RESTORED_CONTENT': 10, 'DOTFILE': 2, 'MODE': 100, 'UNTRACKED_MONOLITH': 1, 'EXTRA_REMOVED': 1, 'CONTENT_DIFF': 0}"
+  },
+  {
+   "rule": "A",
+   "check": "PR files frozen in the S95-PREREG tree",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "A",
+   "check": "S94 bundle verified (complete history)",
+   "pass": true,
+   "detail": "3e04de4f9eed"
+  },
+  {
+   "rule": "A",
+   "check": "baseline at S95-MERGE: focused S94 10/0, coverage check 0, compile 0",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "rule": "A",
+   "check": "process disclosure: exploratory (not blind) development stated in the report",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "A",
+   "check": "task plan: 170 tasks, contiguous, acyclic",
+   "pass": true,
+   "detail": "(170, True)"
+  },
+  {
+   "rule": "A",
+   "check": "errata N1-N9 all recorded",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "A",
+   "check": "errata quote T7166 (N2) and T7134 (N3) with file and line",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "A",
+   "check": "author decisions: 85; AD-149..152 DEFAULT_APPLIED; AD-153..160 defaults; AD-85 and AD-130 pending; AD-97 NOT YET",
+   "pass": true,
+   "detail": "['AD-85 (separate SPLIT_ALL record)', 'AD-130 (default YES)']"
+  },
+  {
+   "rule": "A",
+   "check": "rulebook: 135 rules located, 0 missing",
+   "pass": true,
+   "detail": "135"
+  },
+  {
+   "rule": "R127",
+   "check": "prompt and S94 audit input are tracked (docs/prompts, docs/audit/inputs)",
+   "pass": true,
+   "detail": "(112462, 9714)"
+  },
+  {
+   "rule": "REG",
+   "check": "ops95.tsv: 29 Session 95 operations",
+   "pass": true,
+   "detail": "29"
+  },
+  {
+   "rule": "REG",
+   "check": "every op registered in CCDRFinitePathSession95Operations",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "REG",
+   "check": "Session 95 registrations hooked into CCDRFinitePathAlgebra",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "REG",
+   "check": "every op in the concrete catalogue",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "REG",
+   "check": "every op has a coverage record (sharded manifest)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "REG",
+   "check": "typed DAOModuleFlow block for Session 95",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "REG",
+   "check": "every exported op is a registered op",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "REG",
+   "check": "AD-153: three new concrete algebras registered in ConcreteMathematics with catalogue rows",
+   "pass": true,
+   "detail": "{'GraphHolonomyStarAlgebra': 25, 'ReductiveIncidenceInvariantAlgebra': 23, 'TannakianReconstructionAlgebra': 16}"
+  },
+  {
+   "rule": "REG",
+   "check": "new algebras have coverage records",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "ARCH",
+   "check": "ARCH-1 the three S95 algebras have concrete-builder carriers and no static session-op calls (no row selectors)",
+   "pass": true,
+   "detail": "{'static': {'GraphHolonomyStar': 0, 'ReductiveIncidenceInvariant': 0, 'TannakianReconstruction': 0}, 'carrier': {'GraphHolonomyStar': True, 'ReductiveIncidenceInvariant': True, 'TannakianReconstructio"
+  },
+  {
+   "rule": "ARCH",
+   "check": "ARCH-2 algebra operations take arguments and return typed results (binary ops; N/Bool/Vec/Mat/Poly)",
+   "pass": true,
+   "detail": "{'binary': {'GraphHolonomyStar': 18, 'ReductiveIncidenceInvariant': 8, 'TannakianReconstruction': 5}, 'typed': {'GraphHolonomyStar': ['booleans', 'finiteVectors', 'naturals', 'rectangularMatrices'], '"
+  },
+  {
+   "rule": "ARCH",
+   "check": "ARCH-3 Terminal verdicts read tables only through the registered-op flow resolver",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "ARCH",
+   "check": "ARCH-4 registrar binds the resolver to the MathTool flow on CCDRFinitePath",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "ARCH",
+   "check": "ARCH-5 exporter calls no static session op (registered op -> MathTool flow)",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "ARCH",
+   "check": "ARCH-6 prompt 6.1 extensions registered (EJP star-joint-peirce, Clifford h-iso-test, ec-splitting) on builders",
+   "pass": true,
+   "detail": "{'ExceptionalJordanPair(Q(i)).star-joint-peirce': True, 'CliffordMinimalIdeal(Q).h-iso-test': True, 'CliffordMinimalIdeal(Q).ec-splitting': True}"
+  },
+  {
+   "rule": "ARCH",
+   "check": "ARCH-7 typed graph, extension register and scenario catalog agree with the catalogue and OPS_ROWS",
+   "pass": true,
+   "detail": "(96, 64)"
+  },
+  {
+   "rule": "ARCH",
+   "check": "ARCH-8 focused test drives argument-dependent algebra ops through MathTool flows (positive and negative)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R117",
+   "check": "INVARIANT_BLIND names its group and representation (SL5, Lambda^2 C^5)",
+   "pass": true,
+   "detail": "INVARIANT_BLIND[SL5, Lambda^2 C^5 (+)k: "
+  },
+  {
+   "rule": "R117",
+   "check": "A3 in the nullcone: 13 one-line stars, adapted basis exact, all support weights positive under (3,3,-2,-2,-2)",
+   "pass": true,
+   "detail": "13"
+  },
+  {
+   "rule": "R117",
+   "check": "SL5-invariant selector regression: 0 nullcone stars carry a nonzero bracket; hook row 7262 = 1",
+   "pass": true,
+   "detail": "['0', '0']"
+  },
+  {
+   "rule": "R117",
+   "check": "no verdict selects A3 by an SL5 invariant / moment map / GIT",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R117",
+   "check": "A3 terminal NOT_DERIVED (premise)",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "rule": "R118",
+   "check": "frozen tensor set with provenance (10 tensors, codes 1/2); I_L and J_ch distinguished",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "rule": "R118",
+   "check": "End_T(L) computed = C: NO_NATIVE_P_Q (P_Q not appended as native)",
+   "pass": true,
+   "detail": "['1', '1']"
+  },
+  {
+   "rule": "R118",
+   "check": "P_Q only as a labelled premise (T7289 CONDITIONAL, PREMISE_SUPPLIED)",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "R118",
+   "check": "reconstructed group compact simple su(5): dim 24, rank 4, centre 0",
+   "pass": true,
+   "detail": "['24', '24', '0', '0', '24', '0', '4']"
+  },
+  {
+   "rule": "R119",
+   "check": "matrix units certified on 17/17 components (central idempotents + matrix units, not inferred)",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "rule": "R119",
+   "check": "central idempotent identities e^2 = e, central, orthogonal, sum 1, e* = e on every component",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "rule": "R119",
+   "check": "closure under products and h-adjoints exact on every component",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "rule": "R119",
+   "check": "quadratic-path control (delta = 5/4 not a square) passes",
+   "pass": true,
+   "detail": "['2', '1', '1']"
+  },
+  {
+   "rule": "R120",
+   "check": "connection terminal graph-scoped (Rule 120) and not native",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R120",
+   "check": "no Block B/F verdict claims a continuum statement from graph data",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R121",
+   "check": "literal scan: 0 literal true/false/constant-count arguments in starred t.row calls of Session95*.java",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R121",
+   "check": "T7326 HARD_CODED: S94 row 7166 writes literals (scan) and the S95 derivation contradicts it (dilation: no critical point)",
+   "pass": true,
+   "detail": "(True, ['0', '0', '0'])"
+  },
+  {
+   "rule": "R121",
+   "check": "Java test carries the literal-flip guard for T7166",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R122",
+   "check": "axes typed: Morse index reported with family and dynamics (volume-preserving, static) only",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R122",
+   "check": "Morse rows: index = n - 1 from the second variation (Hessian eigenvalue negative), family 0 only",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "rule": "R122",
+   "check": "dynamics separate: gradient, Hamiltonian (no attractor), Langevin rows present",
+   "pass": true,
+   "detail": "(6, 6)"
+  },
+  {
+   "rule": "R123",
+   "check": "T7134 block-count criterion METHOD_INVALID on the CC comparator (N3)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R123",
+   "check": "Higgs counted as irreducible summands of Omega^1_D, never as sector-pair blocks",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R123",
+   "check": "field-content histogram counts physical doublets per branch (sums to analysed)",
+   "pass": true,
+   "detail": "[['0', '2936'], ['1', '64'], ['2', '2464']]"
+  },
+  {
+   "rule": "R124",
+   "check": "post-event map with residue: chi_post = rho (1 - eta f), eta carried from AD-124",
+   "pass": true,
+   "detail": "CONDITIONAL[post-event map chi_post = rho (1 - eta"
+  },
+  {
+   "rule": "R124",
+   "check": "runaway recorded as an obstruction, never repaired by a supplied reset",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R124",
+   "check": "S94 T7171 TAUTOLOGICAL recorded (N4)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R125",
+   "check": "quiver stability: theta not derivable => CONDITIONAL[supplied theta]",
+   "pass": true,
+   "detail": "RESTATEMENT[S-multiplicity 2 iff A3 on 8"
+  },
+  {
+   "rule": "R125",
+   "check": "no supplied Landau potential / mobility constant / reset: gamma not derived is a typed gap",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R126",
+   "check": "every arrow (T7352, T7356-T7359) has a construction source, conditions and a falsifier that ran",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R126",
+   "check": "COMMON_ORIGIN only if every arrow is native: composition SEPARATE_PROGRAMMES",
+   "pass": true,
+   "detail": "SEPARATE_PROGRAMMES[arrows 1-5"
+  },
+  {
+   "rule": "R126",
+   "check": "diagram arrows = worst class over source verdicts (14 arrows)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R127",
+   "check": "public check asserts docs/prompts, docs/audit/inputs, every coverage shard, no tracked monolith (dry-run tree)",
+   "pass": true,
+   "detail": "{'prompts': True, 'inputs': 4, 'shards_required': 7, 'shards_present': 7, 'monolith_tracked': False, 'pass': True}"
+  },
+  {
+   "rule": "R127",
+   "check": "handoff first line: bundle VERIFIED, git push primary, web UI drops new directories",
+   "pass": true,
+   "detail": "HISTORY: session95.bundle VERIFIED (refs session80..86, sess"
+  },
+  {
+   "rule": "R127",
+   "check": "WEB_UPLOAD_FIXUP lists the directories to create, the coverage shards and the monolith deletion",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R128",
+   "check": "variety (#components, max dim, unique point) recomputed from certified types on 17/17",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R128",
+   "check": "unique iff one admissible dimension vector and every factor a point (not multiplicity one)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R128",
+   "check": "H-HOL-D summary 17236 = recomputed counts (unique / family / none)",
+   "pass": true,
+   "detail": "['17', '17', '2', '14', '1']"
+  },
+  {
+   "rule": "R128",
+   "check": "Lean certificate re-checks the variety rule; independent solver agrees",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "R129",
+   "check": "H-ISO transitivity only for fixed n with supplied iota: 9/9 witnesses; stabilisers pointwise / setwise / splitting distinguished",
+   "pass": true,
+   "detail": "['3', '3', '3']"
+  },
+  {
+   "rule": "R129",
+   "check": "iota not native, n not selected: 0 frozen tensors constrain iota; countermodel satisfies every frozen condition",
+   "pass": true,
+   "detail": "['0', '4', '5', '1', '1', '0', '0']"
+  },
+  {
+   "rule": "R129",
+   "check": "post-hoc Q match is not a derivation: Q_MATCH_POST_HOC, none forced",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "rule": "R129",
+   "check": "Q-CARRIER terminal NOT_DERIVED",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "rule": "R130",
+   "check": "complex (1,2)+- summands reported separately from the physical count; conjugate pair counted once",
+   "pass": true,
+   "detail": "['1', '1', '1']"
+  },
+  {
+   "rule": "R130",
+   "check": "CC sanity: Omega^1 8, Phi 4, 1 physical doublet, EXTERNAL_COMPARATOR",
+   "pass": true,
+   "detail": "['8', '4', '4', '1']"
+  },
+  {
+   "rule": "R130",
+   "check": "Higgs count is a comparison only (spectral terminal not native)",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R131",
+   "check": "homogeneity weight derived per convention: w = n - (n - 1) from measure dims, both conventions",
+   "pass": true,
+   "detail": "[('0', '4', '1'), ('0', '5', '1'), ('1', '3', '1'), ('1', '4', '1')]"
+  },
+  {
+   "rule": "R131",
+   "check": "dilation family: chi has no critical point (w = 1 != 0)",
+   "pass": true,
+   "detail": "[['3', '1', '0', '0', '0', '0', '0', '0', '0'], ['4', '1', '0', '0', '0', '0', '0', '0', '0'], ['5', '1', '0', '0', '0', '0', '0', '0', '0']]"
+  },
+  {
+   "rule": "R131",
+   "check": "independent series agree (a2 box / ellipsoid, homogeneity)",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R132",
+   "check": "threshold f* = (1 - 1/rho)/eta with eta from the residue row; chi_post(f*) = 1",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "R132",
+   "check": "factorisation stated: chi_pre = 1, eta = S_E/S carried (AD-124), gamma not derived",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R133",
+   "check": "support defined from regions with a density; no pointwise chi superlevel set",
+   "pass": true,
+   "detail": "PROVEN[regional support U_sat = union of saturated"
+  },
+  {
+   "rule": "R133",
+   "check": "U_sat threshold rows: saturated above rho_c, empty below",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R134",
+   "check": "confluence scoped: diamond + termination => Newman; contact witness non-confluent",
+   "pass": true,
+   "detail": "['1', '1', '1', '1']"
+  },
+  {
+   "rule": "R134",
+   "check": "no global confluence claimed from local confluence alone",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R135",
+   "check": "Groebner budget control BLOCKED as designed (27252 = 1)",
+   "pass": true,
+   "detail": "['1', '0', '0', '0', '0', '0', '0', '0']"
+  },
+  {
+   "rule": "R135",
+   "check": "SL5 invariants certified in profile only (MODULO FFT; Molien-Weyl NOT_RUN recorded)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R135",
+   "check": "out-of-profile results BLOCKED_WITH_EXACT_REASON (E8 orbits, 3D CDT)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R135",
+   "check": "transfer comparator labelled finite-cutoff; no rate promotion",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "B",
+   "check": "groupoid totals = per-complex sums (vertices, edges, singular, triangles)",
+   "pass": true,
+   "detail": "['16', '81', '129', '2', '94', '0', '0', '0']"
+  },
+  {
+   "rule": "B",
+   "check": "inverse law U_yx U_xy = P_x on every non-singular oriented edge; associativity on every triangle",
+   "pass": true,
+   "detail": "254"
+  },
+  {
+   "rule": "B",
+   "check": "unitarity on every non-singular edge",
+   "pass": true,
+   "detail": "254"
+  },
+  {
+   "rule": "B",
+   "check": "reconciliation with S94 inferred types 17/17",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "rule": "B",
+   "check": "gluing: 0 native inter-component transports; verdict code 2",
+   "pass": true,
+   "detail": "['81', '28', '13', '120', '0', '0']"
+  },
+  {
+   "rule": "B",
+   "check": "Dirichlet energy: zero set = invariant variety; not an A3 selector (multi-line all-zero stars)",
+   "pass": true,
+   "detail": "['84', '26', '13', '13', '13', '0', '0', '0']"
+  },
+  {
+   "rule": "C",
+   "check": "Pluecker Groebner: grevlex 5 quadrics, lex 6 (max degree 3)",
+   "pass": true,
+   "detail": "[['5', '2'], ['6', '3']]"
+  },
+  {
+   "rule": "C",
+   "check": "Hilbert function equals the closed form on every computed degree",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "rule": "C",
+   "check": "character dims = Weyl-dimension sums on every multidegree",
+   "pass": true,
+   "detail": "34"
+  },
+  {
+   "rule": "C",
+   "check": "bracket bases certified on every degree-5 multidegree",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "rule": "C",
+   "check": "descent: 0 of the A3 generators in the native ideal => A3 generator needed",
+   "pass": true,
+   "detail": "['45', '0', '15']"
+  },
+  {
+   "rule": "C",
+   "check": "U5 / Peirce characterisations are restatements (class not native-forcing)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "D",
+   "check": "Hom dims by linear equations agree with characters where computed",
+   "pass": true,
+   "detail": "41"
+  },
+  {
+   "rule": "D",
+   "check": "H-ISO (a): totally real iff g-orthonormal + pullback on every witness",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "E",
+   "check": "joint census complete: analysed = total, blocked 0 (budget 3 000 000 ms)",
+   "pass": true,
+   "detail": "['5464', '5464', '0', '783718']"
+  },
+  {
+   "rule": "E",
+   "check": "joint survivors recomputed from the constraint matrix (irreducibility 0 alone => 0 survivors)",
+   "pass": true,
+   "detail": "({'1': 5080, '2': 5464, '3': 1776, '4': 0, '5': 0, '6': 5458, '7': 5464}, ['0', '0'])"
+  },
+  {
+   "rule": "E",
+   "check": "irreducibility fails universally (CC witness dim 2)",
+   "pass": true,
+   "detail": "['2', '0']"
+  },
+  {
+   "rule": "E",
+   "check": "anomalies cancel on the CC comparator",
+   "pass": true,
+   "detail": "['0', '0', '0', '0', '0', '0']"
+  },
+  {
+   "rule": "F",
+   "check": "Dirac kernel = holonomy-fixed sections on 16/16 complexes; index not a count",
+   "pass": true,
+   "detail": "16"
+  },
+  {
+   "rule": "F",
+   "check": "orientation and family terminals not derived / underdetermined",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "F",
+   "check": "quiver: S-multiplicity 2 iff A3 on 84/84 (restatement)",
+   "pass": true,
+   "detail": "84"
+  },
+  {
+   "rule": "G",
+   "check": "transfer gap Sturm-certified: lambda1_lo > lambda2_hi, entries positive",
+   "pass": true,
+   "detail": "['18821/262144', '75285/1048576', '1351/262144', '5405/1048576', '1']"
+  },
+  {
+   "rule": "G",
+   "check": "genericity codim r(r+1)/2 - 1 on 20 (n, r) cases; CONDITIONAL (AD-159)",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "rule": "G",
+   "check": "MODE_DIRECTION_MAP ABSENT: extremal mode not an axis eigenvector on 6/6",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "rule": "G",
+   "check": "coarea identity exact for n = 2..5",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "rule": "H",
+   "check": "E8 grading: 40 grade-0 roots, 50 grade-1 roots; supports frontier |S| <= 4",
+   "pass": true,
+   "detail": "['40', '50', '1']"
+  },
+  {
+   "rule": "H",
+   "check": "STRICT layers recomputed from ledger classes and provenance",
+   "pass": true,
+   "detail": "[2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2]"
+  },
+  {
+   "rule": "H",
+   "check": "SPLIT_ALL layers recomputed (separate, not governing)",
+   "pass": true,
+   "detail": "[2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2]"
+  },
+  {
+   "rule": "H",
+   "check": "STRICT terminal label = truth table over the layers",
+   "pass": true,
+   "detail": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+  },
+  {
+   "rule": "H",
+   "check": "gate v30: 7/7 synthetic cases, 3 negative controls rejected",
+   "pass": true,
+   "detail": "['7', '7', '3']"
+  },
+  {
+   "rule": "H",
+   "check": "AD-85 pending: SPLIT_ALL recorded separately and labelled",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "H",
+   "check": "nothing adopted (AD-97 NOT YET) in the non-claims",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "V",
+   "check": "independent checks all pass (>= 40), all blocks covered",
+   "pass": true,
+   "detail": "(49, 49)"
+  },
+  {
+   "rule": "V",
+   "check": "independent checker lists what it does not re-check",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "rule": "V",
+   "check": "Lean: certificates check, every negative control fails",
+   "pass": true,
+   "detail": "{'S95Certificates.lean': 0, 'S95NegativeControl1.lean': 1, 'S95NegativeControl2.lean': 1, 'S95NegativeControl3.lean': 1}"
+  },
+  {
+   "rule": "V",
+   "check": "focused Maven: Session95CriticalDerivationTest + coverage tests pass",
+   "pass": true,
+   "detail": "11"
+  },
+  {
+   "rule": "V",
+   "check": "regression chunks s94, s88_93, s80_86, s70_79 pass",
+   "pass": true,
+   "detail": "{'s94': 9, 's88_93': 42, 's80_86': 57, 's70_79': 69}"
+  },
+  {
+   "rule": "V",
+   "check": "all1880 scope recorded (pre-existing NPE disclosed if present)",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "V",
+   "check": "CI reported as CI_NOT_RUN",
+   "pass": true,
+   "detail": "CI_NOT_RUN"
+  },
+  {
+   "rule": "V",
+   "check": "focused test covers blocks B-H and the new algebras",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "M9",
+   "check": "writer uniqueness: no duplicated task rows in any document",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "M9",
+   "check": "block documents cover all Block B-H tasks T7226-T7367 exactly once",
+   "pass": true,
+   "detail": "142"
+  },
+  {
+   "rule": "M9",
+   "check": "report has the 57 section-7.1 tables and all 170 verdicts once",
+   "pass": true,
+   "detail": "(57, 170)"
+  },
+  {
+   "rule": "REL",
+   "check": "no tracked file >= 20 MiB",
+   "pass": true,
+   "detail": "[6453846, 'docs/audit/evidence/task060/changes-since-last-verified-49d4fd8.diff.txt']"
+  },
+  {
+   "rule": "REL",
+   "check": "mathematics-coverage.json untracked and ignored; shards assemble to the legacy bytes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "rule": "REL",
+   "check": "archive union manifest = ls-tree of the candidate",
+   "pass": true,
+   "detail": "17308"
+  },
+  {
+   "rule": "REL",
+   "check": "public delta against the actual public head; dry-run = target tree",
+   "pass": true,
+   "detail": "0da29fb22c033d9270b3f1c1f3c3316131ba0b43"
+  },
+  {
+   "rule": "REL",
+   "check": "CONTENT dry-run PASS and WEB_UPLOAD PASS, no self-comparison",
+   "pass": true,
+   "detail": "(True, True)"
+  },
+  {
+   "rule": "REL",
+   "check": "public CONTENT check names the missing / stale paths",
+   "pass": true,
+   "detail": "{'CONTENT': 92, 'MODE': 100, 'DOTFILE': 3}"
+  },
+  {
+   "rule": "REL",
+   "check": "release tasks T7374-T7376 terminal in the ledger",
+   "pass": true,
+   "detail": "['PROVEN[git a', 'PROVEN[delta', 'PROVEN[CONTE']"
+  },
+  {
+   "rule": "REL",
+   "check": "next pointer T7381 (export row 17380 and handoff)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "REL",
+   "check": "author questions AD-161 onward, each with a default",
+   "pass": true,
+   "detail": "['161', '162', '163', '164', '165']"
+  },
+  {
+   "rule": "R115a",
+   "check": "committed documents equal a fresh writer run (fixpoint)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R115b",
+   "check": "R115b committed report and VERIFY record show this run's check count",
+   "pass": true,
+   "detail": "('161', '161')"
+  }
+ ],
+ "mutations": [
+  {
+   "mutant": "hard-coded verdict",
+   "target": "literal scan: 0 literal true/false/constant-count arguments in starred t.row calls of Session95*.java",
+   "rule": "R121",
+   "killed": true
+  },
+  {
+   "mutant": "algebra row-selector regression",
+   "target": "ARCH-1 the three S95 algebras have concrete-builder carriers and no static session-op calls (no row selectors)",
+   "rule": "ARCH",
+   "killed": true
+  },
+  {
+   "mutant": "untyped blob results",
+   "target": "ARCH-2 algebra operations take arguments and return typed results (binary ops; N/Bool/Vec/Mat/Poly)",
+   "rule": "ARCH",
+   "killed": true
+  },
+  {
+   "mutant": "verdicts bypass the MathTool",
+   "target": "ARCH-3 Terminal verdicts read tables only through the registered-op flow resolver",
+   "rule": "ARCH",
+   "killed": true
+  },
+  {
+   "mutant": "exporter calls static ops",
+   "target": "ARCH-5 exporter calls no static session op (registered op -> MathTool flow)",
+   "rule": "ARCH",
+   "killed": true
+  },
+  {
+   "mutant": "missing 6.1 extension",
+   "target": "ARCH-6 prompt 6.1 extensions registered (EJP star-joint-peirce, Clifford h-iso-test, ec-splitting) on builders",
+   "rule": "ARCH",
+   "killed": true
+  },
+  {
+   "mutant": "block-count Higgs",
+   "target": "Higgs counted as irreducible summands of Omega^1_D, never as sector-pair blocks",
+   "rule": "R123",
+   "killed": true
+  },
+  {
+   "mutant": "conjugate-field double count",
+   "target": "complex (1,2)+- summands reported separately from the physical count; conjugate pair counted once",
+   "rule": "R130",
+   "killed": true
+  },
+  {
+   "mutant": "SL5-invariant selector on nullcone",
+   "target": "SL5-invariant selector regression: 0 nullcone stars carry a nonzero bracket; hook row 7262 = 1",
+   "rule": "R117",
+   "killed": true
+  },
+  {
+   "mutant": "false invariant-plane uniqueness by multiplicity-one",
+   "target": "unique iff one admissible dimension vector and every factor a point (not multiplicity one)",
+   "rule": "R128",
+   "killed": true
+  },
+  {
+   "mutant": "post-hoc H-ISO match",
+   "target": "post-hoc Q match is not a derivation: Q_MATCH_POST_HOC, none forced",
+   "rule": "R129",
+   "killed": true
+  },
+  {
+   "mutant": "assumed homogeneity exponent",
+   "target": "homogeneity weight derived per convention: w = n - (n - 1) from measure dims, both conventions",
+   "rule": "R131",
+   "killed": true
+  },
+  {
+   "mutant": "omitted eta in the threshold",
+   "target": "threshold f* = (1 - 1/rho)/eta with eta from the residue row; chi_post(f*) = 1",
+   "rule": "R132",
+   "killed": true
+  },
+  {
+   "mutant": "pointwise chi superlevel without density",
+   "target": "support defined from regions with a density; no pointwise chi superlevel set",
+   "rule": "R133",
+   "killed": true
+  },
+  {
+   "mutant": "Newman without termination",
+   "target": "no global confluence claimed from local confluence alone",
+   "rule": "R134",
+   "killed": true
+  },
+  {
+   "mutant": "supplied theta",
+   "target": "quiver stability: theta not derivable => CONDITIONAL[supplied theta]",
+   "rule": "R125",
+   "killed": true
+  },
+  {
+   "mutant": "untyped arrow",
+   "target": "every arrow (T7352, T7356-T7359) has a construction source, conditions and a falsifier that ran",
+   "rule": "R126",
+   "killed": true
+  },
+  {
+   "mutant": "T7166 literal flipped",
+   "target": "T7326 HARD_CODED: S94 row 7166 writes literals (scan) and the S95 derivation contradicts it (dilation: no critical point)",
+   "rule": "R121",
+   "killed": true
+  },
+  {
+   "mutant": "stale verifier count",
+   "target": "R115b committed report and VERIFY record show this run's check count",
+   "rule": "R115b",
+   "killed": true
+  },
+  {
+   "mutant": "P_Q appended as native",
+   "target": "End_T(L) computed = C: NO_NATIVE_P_Q (P_Q not appended as native)",
+   "rule": "R118",
+   "killed": true
+  },
+  {
+   "mutant": "Wedderburn inferred",
+   "target": "matrix units certified on 17/17 components (central idempotents + matrix units, not inferred)",
+   "rule": "R119",
+   "killed": true
+  },
+  {
+   "mutant": "continuum promotion",
+   "target": "no Block B/F verdict claims a continuum statement from graph data",
+   "rule": "R120",
+   "killed": true
+  },
+  {
+   "mutant": "Morse without dynamics",
+   "target": "axes typed: Morse index reported with family and dynamics (volume-preserving, static) only",
+   "rule": "R122",
+   "killed": true
+  },
+  {
+   "mutant": "reset repairs runaway",
+   "target": "runaway recorded as an obstruction, never repaired by a supplied reset",
+   "rule": "R124",
+   "killed": true
+  },
+  {
+   "mutant": "common origin claimed",
+   "target": "COMMON_ORIGIN only if every arrow is native: composition SEPARATE_PROGRAMMES",
+   "rule": "R126",
+   "killed": true
+  },
+  {
+   "mutant": "monolith tracked in public check",
+   "target": "public check asserts docs/prompts, docs/audit/inputs, every coverage shard, no tracked monolith (dry-run tree)",
+   "rule": "R127",
+   "killed": true
+  },
+  {
+   "mutant": "handoff without push primary",
+   "target": "handoff first line: bundle VERIFIED, git push primary, web UI drops new directories",
+   "rule": "R127",
+   "killed": true
+  },
+  {
+   "mutant": "budget ignored",
+   "target": "Groebner budget control BLOCKED as designed (27252 = 1)",
+   "rule": "R135",
+   "killed": true
+  },
+  {
+   "mutant": "E8 orbits extrapolated",
+   "target": "out-of-profile results BLOCKED_WITH_EXACT_REASON (E8 orbits, 3D CDT)",
+   "rule": "R135",
+   "killed": true
+  },
+  {
+   "mutant": "conditional closes a layer",
+   "target": "STRICT layers recomputed from ledger classes and provenance",
+   "rule": "H",
+   "killed": true
+  },
+  {
+   "mutant": "SPLIT_ALL governs",
+   "target": "SPLIT_ALL layers recomputed (separate, not governing)",
+   "rule": "H",
+   "killed": true
+  },
+  {
+   "mutant": "gate case failed",
+   "target": "gate v30: 7/7 synthetic cases, 3 negative controls rejected",
+   "rule": "H",
+   "killed": true
+  },
+  {
+   "mutant": "arrow edited",
+   "target": "diagram arrows = worst class over source verdicts (14 arrows)",
+   "rule": "R126",
+   "killed": true
+  },
+  {
+   "mutant": "H-HOL-D summary miscounted",
+   "target": "H-HOL-D summary 17236 = recomputed counts (unique / family / none)",
+   "rule": "R128",
+   "killed": true
+  },
+  {
+   "mutant": "variety row edited",
+   "target": "variety (#components, max dim, unique point) recomputed from certified types on 17/17",
+   "rule": "R128",
+   "killed": true
+  },
+  {
+   "mutant": "A3 forced",
+   "target": "A3 terminal NOT_DERIVED (premise)",
+   "rule": "R117",
+   "killed": true
+  },
+  {
+   "mutant": "Q-CARRIER promoted",
+   "target": "Q-CARRIER terminal NOT_DERIVED",
+   "rule": "R129",
+   "killed": true
+  },
+  {
+   "mutant": "CC comparator promoted",
+   "target": "CC sanity: Omega^1 8, Phi 4, 1 physical doublet, EXTERNAL_COMPARATOR",
+   "rule": "R130",
+   "killed": true
+  },
+  {
+   "mutant": "irreducibility witness edited",
+   "target": "irreducibility fails universally (CC witness dim 2)",
+   "rule": "E",
+   "killed": true
+  },
+  {
+   "mutant": "census incomplete",
+   "target": "joint census complete: analysed = total, blocked 0 (budget 3 000 000 ms)",
+   "rule": "E",
+   "killed": true
+  },
+  {
+   "mutant": "file over 20 MiB",
+   "target": "no tracked file >= 20 MiB",
+   "rule": "REL",
+   "killed": true
+  },
+  {
+   "mutant": "coverage json re-tracked",
+   "target": "mathematics-coverage.json untracked and ignored; shards assemble to the legacy bytes",
+   "rule": "REL",
+   "killed": true
+  },
+  {
+   "mutant": "missing paths not named",
+   "target": "public CONTENT check names the missing / stale paths",
+   "rule": "REL",
+   "killed": true
+  },
+  {
+   "mutant": "PREREG touches src/main",
+   "target": "S95-PREREG has no groupimp/src/main change",
+   "rule": "A",
+   "killed": true
+  },
+  {
+   "mutant": "PREREG after FLOW",
+   "target": "S95-PREREG is an ancestor of S95-FLOW",
+   "rule": "A",
+   "killed": true
+  },
+  {
+   "mutant": "merge parent wrong",
+   "target": "S95-MERGE parents = (S94-FINAL, actual public head)",
+   "rule": "A",
+   "killed": true
+  },
+  {
+   "mutant": "non-terminal star",
+   "target": "every star terminal (no UNRESOLVED / NOT_RUN / NOT_MET / PENDING / NOT_YET)",
+   "rule": "R55",
+   "killed": true
+  },
+  {
+   "mutant": "ledger edited",
+   "target": "Java verdicts copied verbatim into the ledger (label, class, provenance)",
+   "rule": "R55",
+   "killed": true
+  },
+  {
+   "mutant": "number not in rows",
+   "target": "every number >= 13 in a Java verdict is a value of its source rows",
+   "rule": "R96",
+   "killed": true
+  },
+  {
+   "mutant": "unregistered op",
+   "target": "every exported op is a registered op",
+   "rule": "REG",
+   "killed": true
+  },
+  {
+   "mutant": "phantom tsv op",
+   "target": "every op registered in CCDRFinitePathSession95Operations",
+   "rule": "REG",
+   "killed": true
+  },
+  {
+   "mutant": "Lean negative control passes",
+   "target": "Lean: certificates check, every negative control fails",
+   "rule": "V",
+   "killed": true
+  },
+  {
+   "mutant": "focused fails",
+   "target": "focused Maven: Session95CriticalDerivationTest + coverage tests pass",
+   "rule": "V",
+   "killed": true
+  },
+  {
+   "mutant": "regression fails",
+   "target": "regression chunks s94, s88_93, s80_86, s70_79 pass",
+   "rule": "V",
+   "killed": true
+  },
+  {
+   "mutant": "CI claimed",
+   "target": "CI reported as CI_NOT_RUN",
+   "rule": "V",
+   "killed": true
+  },
+  {
+   "mutant": "independent mismatch",
+   "target": "independent checks all pass (>= 40), all blocks covered",
+   "rule": "V",
+   "killed": true
+  },
+  {
+   "mutant": "duplicate task row",
+   "target": "writer uniqueness: no duplicated task rows in any document",
+   "rule": "M9",
+   "killed": true
+  },
+  {
+   "mutant": "zip union broken",
+   "target": "archive union manifest = ls-tree of the candidate",
+   "rule": "REL",
+   "killed": true
+  },
+  {
+   "mutant": "delta against stale head",
+   "target": "public delta against the actual public head; dry-run = target tree",
+   "rule": "REL",
+   "killed": true
+  },
+  {
+   "mutant": "author question without default",
+   "target": "author questions AD-161 onward, each with a default",
+   "rule": "REL",
+   "killed": true
+  },
+  {
+   "mutant": "errata missing",
+   "target": "errata N1-N9 all recorded",
+   "rule": "A",
+   "killed": true
+  },
+  {
+   "mutant": "AD pending miscount",
+   "target": "author decisions: 85; AD-149..152 DEFAULT_APPLIED; AD-153..160 defaults; AD-85 and AD-130 pending; AD-97 NOT YET",
+   "rule": "A",
+   "killed": true
+  }
+ ]
+}

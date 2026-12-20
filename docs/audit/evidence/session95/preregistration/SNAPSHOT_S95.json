@@ -1,0 +1,64 @@
+{
+ "task": "T7211",
+ "branch": "session95",
+ "head": {
+  "sha": "e79b5d5bece581d406f03698b86f5eb90dac24e2",
+  "tree": "d5dd896a190472d25b328d70eb00cb0ed3de59ae",
+  "parents": [
+   "5d8c6426cd19e35a6b11f7d95873b19bdec2db62",
+   "b8f6c2687e5743a51d8dae8f1862905877a08082"
+  ],
+  "date": "2026-12-20 11:46:39 +0000",
+  "subject": "S95-MERGE (T7213): two-parent merge of the actual public head b8f6c2687e5743a51d8dae8f1862905877a08082 and S94-FINAL 5d8c6426cd19e35a6b11f7d95873b19bdec2db62 keeping the S94-FINAL tree d5dd896a190472d"
+ },
+ "public_head": {
+  "sha": "b8f6c2687e5743a51d8dae8f1862905877a08082",
+  "tree": "7388b16ee217b301b34c745e73e796ff86e2a950",
+  "parents": [
+   "347962fcba53dc4e9b1c18d2accf6cce1920dfdf"
+  ],
+  "date": "2026-12-20 12:17:14 +0200",
+  "subject": "upd"
+ },
+ "public_refetched": {
+  "remote": "https://github.com/rakovpublic/algebraphysicsflows",
+  "ref": "ccdr-derivation-audit",
+  "sha": "b8f6c2687e5743a51d8dae8f1862905877a08082",
+  "expected_in_prompt": "b8f6c268...",
+  "equal": true,
+  "note": "re-fetched in Session 95 before the merge (git ls-remote / fetch); recorded, not assumed"
+ },
+ "runtime": {
+  "java": "/bin/sh: 1: java: not found",
+  "maven": "/bin/sh: 1: mvn: not found",
+  "python": "Python 3.14.4",
+  "lean": "Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)"
+ },
+ "operation_count_at_merge": {
+  "concrete_operations": 4644,
+  "concrete_algebras": 144,
+  "CCDRFinitePath_operations": 1181,
+  "concepts": 5195
+ },
+ "graph_counts": {
+  "vertices": 81,
+  "edges": 129,
+  "singular_edges": 2,
+  "triangles": 94,
+  "fundamental_cycles": 63,
+  "components": 17,
+  "complexes": 16,
+  "stars": 84
+ },
+ "tracked_files_at_merge": 17234,
+ "task_pointer": "T7211",
+ "log_graph": [
+  "*   e79b5d5b (HEAD -> session95, tag: S95-MERGE) S95-MERGE (T7213): two-parent merge of the actual public head b8f6c2687e5743a51d8dae8f1862905877a08082 and S94-FINAL 5d8c6426cd19e35a6b11f7d95873b19bdec2db62 keeping the S94-FINAL tree d5dd896a190472d25b328d70eb00cb0ed3de59ae (restores docs/prompts/SESSION93_*, SESSION94_*, docs/audit/inputs/Session92_audit.md, 7 mathematics-coverage shards, .gitattributes, .gitignore, 100 modes; untracks mathematics-coverage.json; removes pax_global_header)",
+  "|\\  ",
+  "| * b8f6c268 (public/ccdr-derivation-audit) upd",
+  "* | 5d8c6426 (tag: S94-FINAL, origin/session94, origin/HEAD, session94) S94-FINAL (T7203-T7210): release checks on the S94-VERIFY candidate (archive 17234/17234 entries in 6 parts; public delta 347962fc -> candidate +71 ~8 -2, 100 modes, dry-run tree = candidate tree; CONTENT and WEB_UPLOAD dry-run PASS; public-vs-candidate CONTENT FAIL naming 78 paths, as expected before upload) recorded in telemetry; documents at fixpoint. Checked: verify_session94 134/134, mutants 49/49; writer+verifier rerun leaves the tree unchanged.",
+  "* | da75dd22 (tag: S94-VERIFY) S94-VERIFY: telemetry with S94-RESULTS tag, regenerated documents, VERIFY record (release-stage checks pending: archive, delta, public tree)",
+  "* | b77848bf (tag: S94-RESULTS) S94-RESULTS (T7056-T7202): evidence (OPS_ROWS export of 23 ops / 120 Java verdicts from S94-FLOW2; CHECK_INDEPENDENT 48/48; TELEMETRY; ledger; narrative map), generated block documents, report and handoff, tools/session94 (independent checker, Lean generator, writer, verifier, telemetry, release tools, reproduce94.sh), formal/session94 Lean certificates + 3 negative controls. Terminal STRICT = SPLIT_ALL = SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]. Checked: Maven focused 10/0, S70-79 69/0, S80-86 57/0, S88-93 43/0, all1880 pre-existing NPE (ConcreteAlgebrasTest:516, as at baseline); Lean certificates exit 0, negative controls exit 1; verify_session94 128/134 before release checks (remaining fails are release-stage checks), mutants 49/49.",
+  "* | 4169a342 (tag: S94-FLOW2) S94-FLOW2 (T7132, test guards): disclosed post-FLOW code change. spectral-census-94 gains rows 7132/17132: invariance algebra in u(A_F) (13 anti-Hermitian generators) of the Gamma-odd first-order kernel per D_F != 0 branch, computed exactly as an output (Rule 109, nothing imposed); T7132 becomes INVARIANCE_OUTPUT (class 0) instead of OUTPUT_ONLY/not evaluated. Session94CriticalDerivationTest gains mutation guards M5 (kernel sum > 0) and M6 (two-plane classes 2/1/0). No op added or removed; catalogue and coverage unchanged. Checked: mvn -o compile exit 0; standalone census 5464 branches, dims 0..13; re-export exit 0 (389 s)."
+ ]
+}

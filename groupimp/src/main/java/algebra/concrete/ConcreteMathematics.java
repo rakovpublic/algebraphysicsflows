@@ -156,6 +156,9 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final LocalBRSTCohomologyAlgebra localBRST;
     public final TwistedKahlerDiracAlgebra kahlerDirac;
     public final FiniteTensorInvariantAlgebra tensorInvariants;
+    public final GraphHolonomyStarAlgebra graphHolonomyStars;
+    public final ReductiveIncidenceInvariantAlgebra incidenceInvariants;
+    public final TannakianReconstructionAlgebra tannakianReconstruction;
     public final MathTool mathTool=new MathTool("concrete-mathematics");
     private final List<ConcreteAlgebra<?>> algebras;
     private final Map<String,OperationRegistration> operations=new LinkedHashMap<>();
@@ -330,6 +333,9 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         localBRST=new LocalBRSTCohomologyAlgebra(this,matrixLie); values.add(localBRST);
         kahlerDirac=new TwistedKahlerDiracAlgebra(this); values.add(kahlerDirac);
         tensorInvariants=new FiniteTensorInvariantAlgebra(this); values.add(tensorInvariants);
+        graphHolonomyStars=new GraphHolonomyStarAlgebra(this); values.add(graphHolonomyStars);
+        incidenceInvariants=new ReductiveIncidenceInvariantAlgebra(this); values.add(incidenceInvariants);
+        tannakianReconstruction=new TannakianReconstructionAlgebra(this); values.add(tannakianReconstruction);
         values.addAll(fields); algebras=Collections.unmodifiableList(values);
         for(ConcreteAlgebra<?> algebra : algebras) {
             algebra.register(mathTool);

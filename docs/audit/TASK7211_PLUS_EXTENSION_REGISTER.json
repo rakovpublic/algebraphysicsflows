@@ -1,0 +1,51 @@
+{
+ "schema": "extension-register v15",
+ "session": 95,
+ "date": "2026-12-20",
+ "adoption_changes_vs_v14": [],
+ "note": "S80-S94 kept no register; v15 records the Session 95 algebra extensions only (adoption NONE; hard core unchanged)",
+ "added_vs_v14": [
+  {
+   "id": "GraphHolonomyStarAlgebra",
+   "builder": "mathematics.jordan.HolonomyTransportGraph",
+   "ops": 25,
+   "adoption": "NONE (native finite computation)"
+  },
+  {
+   "id": "ReductiveIncidenceInvariantAlgebra",
+   "builder": "mathematics.jordan.IncidenceInvariantRing",
+   "ops": 23,
+   "adoption": "NONE (native finite computation)"
+  },
+  {
+   "id": "TannakianReconstructionAlgebra",
+   "builder": "mathematics.jordan.TannakianCategoryObject",
+   "ops": 16,
+   "adoption": "NONE (native finite computation)"
+  },
+  {
+   "id": "ExceptionalJordanPair(Q(i)).star-joint-peirce",
+   "builder": "mathematics.jordan.HIsoFrame",
+   "adoption": "NONE",
+   "premise": "native stars"
+  },
+  {
+   "id": "CliffordMinimalIdeal(Q).h-iso-test",
+   "builder": "mathematics.jordan.HIsoFrame",
+   "adoption": "NONE",
+   "premise": "frame supplied by the caller (H-ISO test only)"
+  },
+  {
+   "id": "CliffordMinimalIdeal(Q).ec-splitting",
+   "builder": "mathematics.jordan.HIsoFrame",
+   "adoption": "NONE",
+   "premise": "frame supplied by the caller (H-ISO test only)"
+  }
+ ],
+ "premise_labelled": [
+  "TannakianReconstruction(Q(i)).add-tensor-premise (P_Q = span(e1, e2) PREMISE)"
+ ],
+ "not_run": [
+  "ReductiveIncidenceInvariant(Q).molien-weyl (NOT_RUN; character route implemented)"
+ ]
+}

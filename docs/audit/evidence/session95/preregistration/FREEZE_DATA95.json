@@ -1,0 +1,78 @@
+{
+ "task": "T7221",
+ "frozen_before_results": true,
+ "ref": "S95-MERGE",
+ "data": {
+  "vertices": 81,
+  "projectors": "P_x = h-orthogonal projector onto L_x (Session94Kato.P)",
+  "edges": 129,
+  "singular_edges": 2,
+  "triangles": 94,
+  "cycles": 63,
+  "components": 17,
+  "stars": "84-star catalogue (Session84Base.tnat)",
+  "two_patch": "S83 two-patch configuration (Session83Geometry)",
+  "W": "W = Lambda^even L (16), six sectors (1, 1, 6, 3, 3, 2) relative to Q = span(e3, e4)",
+  "order_zero_census": "5568 branches (Session94Spectral.all()), 5464 with D_F != 0",
+  "chi_series": "S94 chi-shape-94 rows (sha below)"
+ },
+ "generator_blobs": {
+  "groupimp/src/main/java/mathematics/jordan/Session94Kato.java": "756500b782ef86cb50f6e7296c83a9475e1006b4",
+  "groupimp/src/main/java/mathematics/jordan/Session94Field.java": "7c42b022b8811746aa93a070728fdb6207b424e7",
+  "groupimp/src/main/java/mathematics/jordan/Session94Spectral.java": "f2dfd340322eff9fd38a924d34353823cda6b81b",
+  "groupimp/src/main/java/mathematics/jordan/Session94A3.java": "67d5d73bcfd45b6d5eae759a29d9c7c29ce361a6",
+  "groupimp/src/main/java/mathematics/jordan/Session94Transition.java": "2884d0c903ff71bd0af8d968b2f6a604c8803e8e",
+  "groupimp/src/main/java/mathematics/jordan/Session91Base.java": "e46ef29ed7a6d5b144c9ff56d50a25505b576a8f",
+  "groupimp/src/main/java/mathematics/jordan/Session85Complex.java": "12327cbb501f2701460549c73e897de1fb0dd6b2",
+  "groupimp/src/main/java/mathematics/jordan/Session84Base.java": "89fa155544beb6ba861d709cc523fb8e6cab664f",
+  "groupimp/src/main/java/mathematics/jordan/Session86Base.java": "13fa06825a263d1e2e168d60d4368fb4426983f4",
+  "groupimp/src/main/java/mathematics/jordan/Session83Geometry.java": "5a50980f466b0c78530654842122e4e341d437d4",
+  "docs/audit/evidence/session94/TASK7041_PLUS_OPS_ROWS.json": "25d35b3a84ebf077558fd79e4949bd1b7c16d9c6",
+  "CCDR_v7_10_EN.docx": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+  "Synthesis_v3_9_EN.docx": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199"
+ },
+ "S94_op_rows_sha256": {
+  "projectors-94": "f49d3d18f5719316d40f1ddc28d8526de0b78e6a5bcce8ba1f6e37fb7f6b62fd",
+  "kato-94": "a77d637576f46cf2dc6def0f63d46c7e7bba286dde9af6df4665540a4575e54b",
+  "holonomy-94": "44371d1976b53ec017171307bf87668061c8acb747de2673dec62018e3254256",
+  "labels-94": "b8efc87ce7dafd2513749890aee41794b3cd5d2b63edf7bc1ecd4ca6a25b5b6d",
+  "two-patch-94": "99d265c543d3f72fe025fdf9985ad43f8de43c100b95872c573eb0cb7e480486",
+  "continuum-94": "98d4457027d4b09a07c81d4f0758a04fbdd5f8b1daea725653cc72042e27ab8d",
+  "spin-lift-94": "6b63e56349b5451546ef0b9fd03d3aac9219328668a60ba0adc248cbb0e9b4c2",
+  "a3-cert-94": "017842a79d2d2f001b6164ed64acd98f131665897d7c3151fb4370b7db2c5be8",
+  "a3-stab-94": "d48e9d81a0405d0ebeb4cc93a0659a8d8de9309f7011e376909bde9ac5a069c2",
+  "a3-gram-94": "3e793996db976ae3262efc93351f0e077559021b135c85ebac75d79a0ae36be9",
+  "spin-classes-94": "71e4f107fa3c814652e719edd7569368e043dac88605c55ca086474d8f19a088",
+  "carrier-94": "55eb9f9aae69a86be4a4e4ddf5b0166b0d3e93481de2a4e6dcb6cc5226be8dfb",
+  "spectral-setup-94": "80f293553b8776e54caee657950647acf613d9cf4539b4383deb0b4f4e85b100",
+  "spectral-census-94": "07951971701b5589b1aee639e2c60d170df5fe894630bd3db83d93190ebdcf38",
+  "spectral-gauge-94": "fbdfcb2f119cf8effd9f8470ff0a5dd99e55f612a81bf44514d56d1be9d8dd5a",
+  "family-94": "d9c72134fd75df0b13fcf012e6e144c0f7442a556007451d6b952799390685bf",
+  "chi-shape-94": "60443ab77b57361b7d30cfcc84b310a19676fe515b8c09b29462360c3852f1f5",
+  "transition-94": "9eb82b5ff687d9248f81a5e4ddafd5a83a47968e7dd8ea2536d71d2a55bb2d51",
+  "e8-grading-94": "952603d26cbddf5b6fe14abe2e597aa59fd0c3635740115816735413ec6cbc7b",
+  "provenance-94": "19799809dd6df6077fcb049ed73fe7a246ccf92c20cb062ced57f09b458378fc",
+  "gate-94": "b0e8b0cf400a7111393342fb79f6d740427bbd209bacae09a20beb56cbc1f55a",
+  "diagram-94": "6b7eeb2e440358855ab4111e83e69169bd9ea0d2f7a683c3618571a36c632b04",
+  "export-session94": "5ab3741a4eeacbf410ea7eac98ac2b2e69996b4102d41f4a5ea277015aaf4df1"
+ },
+ "source_quotes": {
+  "CCDR_v7_10": {
+   "blob": "6ed065041d3ac1cce157be1cbbd0314666bc6ae3",
+   "extraction": "pandoc -t plain --wrap=none CCDR_v7_10_EN.docx (line numbers of that text)",
+   "line39": "χ_k(V, t) ≡ S_total(V, t) / [A_{(k−1)D}(∂V, t) / (4G_k)]",
+   "line45": "S_total(V, t) = ∫_V [ ρ_matter(x, t) + (c_W / G_k) × W_k(x, t) ] d^{k}x",
+   "line249": "n_k = e_{a*} , a* = argmin_a U_a .",
+   "five_to_four": {
+    "line": 105,
+    "text": "χ_k(V_k, t) = (4G_k / A_{(k−1)D}(∂V_k, t)) × ∫_{V_k} [ ρ_matter(x, t) + (c_W / G_k) C_k^{ABCD} C_{ABCD}^k(x, t) ] d^{k−1}x dt → 1"
+   },
+   "line41": "where V is a k-dimensional spatial region at time t, ∂V its (k−1)-dimensional boundary, A_{(k−1)D} the (k−1)-dimensional measure of the boundary, and G_k the Newton constant in the k-dimensional ambient spacetime (with [G_k] = L^{k−2} so that S = A/(4G_k) is dimensionless). When χ_k → 1, the k-dimensional description fails and the state of the region must be re-encoded on its (k−1)-dimensional boundary. Information is not lost, but the manifold on which the state is represented becomes lower-dimensional."
+  },
+  "Synthesis_v3_9": {
+   "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+   "extraction": "pandoc -t plain --wrap=none Synthesis_v3_9_EN.docx",
+   "line9": "Synthesis v3.5 is the current architecture of a twelve-framework, four-branch, nine-path research programme anchored to CCDR v7.5. The architecture rests on four principles: (1) N is an observable determined by direct-detection peak counting under the dimension-origin prior, not a theoretical constant; (2) dimensional reductions are local, asynchronous, and potentially ongoing; (3) the framework explicitly forbids FTL information transfer and respects thermodynamic time directionality; (4) the universe’s endpoint is full evaporation back into the (N+1)-dimensional bulk, restoring symmetry with black-hole evaporation and removing the eternal-cycle metaphysics of v3.4."
+  }
+ }
+}

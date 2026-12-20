@@ -1,0 +1,1018 @@
+{
+ "session": 95,
+ "graph": "v31 = v23 (read-only) + Session 95 typed cells (S89-S94 kept no typed graph; v31 restarts from the catalogue)",
+ "architecture": "Algebra -> concrete builder / registered op -> MathTool -> typed flow (DAOModuleFlow)",
+ "domains": [
+  "Boolean",
+  "GraphHolonomyStar(K)",
+  "Mat(Q)",
+  "N",
+  "Poly(Q)",
+  "Q",
+  "ReductiveIncidenceInvariant(Q)",
+  "TannakianReconstruction(Q(i))",
+  "Vec(Q)"
+ ],
+ "operations": [
+  {
+   "id": "CCDRFinitePath.groupoid-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.wedderburn-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.hhold-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.gluing-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.dirichlet-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.plucker-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.incidence-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.characters-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.nullcone-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.traces-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.peirce-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.closures-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.tannaka-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.hiso-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.fluct-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.joint-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.orientation-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.dirac-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.quiver-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.homog-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.modes-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.postevent-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.transfer-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.quotient-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.e8-supports-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.provenance-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.gate-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.diagram-95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CCDRFinitePath.export-session95",
+   "class": "CCDRFinitePathAlgebra",
+   "first": "Vec(Q)",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ExceptionalJordanPair(Q(i)).star-joint-peirce",
+   "class": "ExceptionalJordanPairAlgebra",
+   "first": "N",
+   "second": null,
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CliffordMinimalIdeal(Q).h-iso-test",
+   "class": "CliffordSpinorModuleAlgebra",
+   "first": "Mat(Q)",
+   "second": null,
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "CliffordMinimalIdeal(Q).ec-splitting",
+   "class": "CliffordSpinorModuleAlgebra",
+   "first": "Mat(Q)",
+   "second": null,
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).complex",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "N",
+   "second": null,
+   "result": "GraphHolonomyStar(K)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).index",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).vertices",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).edges",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).singular-edges",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).triangles",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).fibre-dimension",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).path-groupoid",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).components",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).path-transport",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "Vec(Q)",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).path-independence",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "Vec(Q)",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).cycle-basis",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).holonomy-group-generators",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).generated-star-algebra",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).centre",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).commutant",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).wedderburn",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).central-idempotents",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).invariant-subspaces",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).projector-lattice",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "Vec(Q)",
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).unitarity-check",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).cocycle-check",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).basepoint-conjugation",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "Vec(Q)",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).dirichlet-label-energy",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "Vec(Q)",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "GraphHolonomyStar(K).dirichlet-zero-set",
+   "class": "GraphHolonomyStarAlgebra",
+   "first": "GraphHolonomyStar(K)",
+   "second": "N",
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).plucker-ring",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "N",
+   "second": null,
+   "result": "ReductiveIncidenceInvariant(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).incidence-ring",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "N",
+   "second": null,
+   "result": "ReductiveIncidenceInvariant(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).star",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "N",
+   "second": null,
+   "result": "ReductiveIncidenceInvariant(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).copies",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).plucker-ideal",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).groebner-basis",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).hilbert-series",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).hilbert-function",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": "N",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).normal-form",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": "Poly(Q)",
+   "result": "Poly(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).ideal-member",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": "Poly(Q)",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).decomposable",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": "N",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).incidence-covariant",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": "Vec(Q)",
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).character-decomposition",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": "Vec(Q)",
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).invariant-dimension",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": "Vec(Q)",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).molien-weyl",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": "Vec(Q)",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "IUnsafeOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).bracket-invariants",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).one-ps-weights",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).nullcone-certificate",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).hesselink-stratum",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "Q",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).trace-invariants",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).orbit-closure",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).stabiliser",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "ReductiveIncidenceInvariant(Q).descent-ideal",
+   "class": "ReductiveIncidenceInvariantAlgebra",
+   "first": "ReductiveIncidenceInvariant(Q)",
+   "second": null,
+   "result": "Vec(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).object",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "N",
+   "second": null,
+   "result": "TannakianReconstruction(Q(i))",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).tensor",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": "TannakianReconstruction(Q(i))",
+   "result": "TannakianReconstruction(Q(i))",
+   "partiality": "PARTIAL",
+   "interface": "IOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).direct-sum",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": "TannakianReconstruction(Q(i))",
+   "result": "TannakianReconstruction(Q(i))",
+   "partiality": "TOTAL",
+   "interface": "IOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).dual",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "TannakianReconstruction(Q(i))",
+   "partiality": "TOTAL",
+   "interface": "IOneOperandOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).dimension",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).hom",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": "TannakianReconstruction(Q(i))",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ICustomResultOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).hom-character",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": "TannakianReconstruction(Q(i))",
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ICustomResultOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).end",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).schur-test",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).generate",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).reconstruct-lie",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).compact-form",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "Boolean",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).centre",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "N",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).branching",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "Mat(Q)",
+   "partiality": "TOTAL",
+   "interface": "ITransferOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).multiplicity-space",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": "N",
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ILeftProjectionOperation"
+  },
+  {
+   "id": "TannakianReconstruction(Q(i)).add-tensor-premise",
+   "class": "TannakianReconstructionAlgebra",
+   "first": "TannakianReconstruction(Q(i))",
+   "second": null,
+   "result": "N",
+   "partiality": "PARTIAL",
+   "interface": "ITransferOperation"
+  }
+ ],
+ "builders": {
+  "GraphHolonomyStarAlgebra": "mathematics.jordan.HolonomyTransportGraph",
+  "ReductiveIncidenceInvariantAlgebra": "mathematics.jordan.IncidenceInvariantRing",
+  "TannakianReconstructionAlgebra": "mathematics.jordan.TannakianCategoryObject",
+  "ExceptionalJordanPairAlgebra(star-joint-peirce)": "mathematics.jordan.HIsoFrame",
+  "CliffordSpinorModuleAlgebra(h-iso-test, ec-splitting)": "mathematics.jordan.HIsoFrame"
+ },
+ "source_scan": {
+  "algebras": {
+   "GraphHolonomyStar": {
+    "builder": "HolonomyTransportGraph",
+    "carrier_is_builder": true,
+    "static_session_op_calls": 0,
+    "typed_results": [
+     "booleans",
+     "finiteVectors",
+     "naturals",
+     "rectangularMatrices"
+    ],
+    "binary_ops": 18
+   },
+   "ReductiveIncidenceInvariant": {
+    "builder": "IncidenceInvariantRing",
+    "carrier_is_builder": true,
+    "static_session_op_calls": 0,
+    "typed_results": [
+     "booleans",
+     "finiteVectors",
+     "multivariatePolynomials",
+     "naturals",
+     "rationals",
+     "rectangularMatrices"
+    ],
+    "binary_ops": 8
+   },
+   "TannakianReconstruction": {
+    "builder": "TannakianCategoryObject",
+    "carrier_is_builder": true,
+    "static_session_op_calls": 0,
+    "typed_results": [
+     "booleans",
+     "naturals",
+     "rectangularMatrices"
+    ],
+    "binary_ops": 5
+   }
+  },
+  "flow": {
+   "verdicts_static_op_calls": 0,
+   "export_static_op_calls": 0,
+   "registrar_binds_flow": true,
+   "support_removed": true
+  },
+  "extensions_present": true
+ },
+ "cells": {
+  "RANK_IDENTIFIABILITY": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T6905"
+   ]
+  },
+  "LOCAL_MAP": {
+   "strict": 1,
+   "split_all": 1,
+   "sources": [
+    "T6925"
+   ]
+  },
+  "CAPACITY": {
+   "strict": 1,
+   "split_all": 1,
+   "sources": [
+    "T6945"
+   ]
+  },
+  "CONNECTION": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7250"
+   ]
+  },
+  "A3": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7272"
+   ]
+  },
+  "CARRIER": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7295"
+   ]
+  },
+  "SPECTRAL": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7315"
+   ]
+  },
+  "ORIENTATION": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7319"
+   ]
+  },
+  "FAMILY": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7322"
+   ]
+  },
+  "TRANSITION": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7355"
+   ]
+  },
+  "COMMON_ORIGIN": {
+   "strict": 2,
+   "split_all": 2,
+   "sources": [
+    "T7360"
+   ]
+  }
+ },
+ "label_strict": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+ "label_split_all": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]"
+}

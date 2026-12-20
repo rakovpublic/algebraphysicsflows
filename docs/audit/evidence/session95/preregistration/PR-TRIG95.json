@@ -1,0 +1,53 @@
+{
+ "id": "PR-TRIG95",
+ "task": "T7224",
+ "frozen_before_results": true,
+ "axes": {
+  "geometry": [
+   "box",
+   "ellipsoid",
+   "ball"
+  ],
+  "family": [
+   "volume-preserving",
+   "dilation",
+   "general strain"
+  ],
+  "dynamics": [
+   "static functional",
+   "gradient ascent",
+   "gradient descent",
+   "Hamiltonian",
+   "stochastic (Langevin / transfer)"
+  ]
+ },
+ "U_ab": "quadratic form from the source contraction (occupancy M_ab, Weyl and matter terms) if and only if the source defines one; validation over all frames by exact polarisation; else NOT_CONSTRUCTED",
+ "homogeneity": "w from the transformation of numerator (density x measure) and denominator (boundary measure / 4G_k) under spatial homothety (time fixed) and joint scaling, per convention; no exponent assumed",
+ "response": "s* = -H^-1 g0 only if H invertible on the constrained subspace and g0 derived as first-order forcing",
+ "mode_selection": "linearised evolution per dynamics; AD-159 conditional",
+ "post_event": "S_post = S - S_E + f S_E (residue fraction f symbolic, AD-158), A_post, G_post, mu_post from the declared reduction; threshold from the full inequality",
+ "eta": "eta = S_E / S",
+ "transfer": {
+  "2D_CDT": "spatial length cutoff N = 2..6 (periodic, l >= 1), coupling symbolic -> fixed rational sample points for spectra",
+  "3D": "slice spaces: triangulated 2-spheres with <= 6 triangles... declared as the 2-sphere boundary set {tetrahedron boundary (4), double-tetra (6)}; positivity and characteristic polynomials exact"
+ },
+ "chi_kr": "coarea on the quotient with fibre measure mu(fibre); DERIVED only if the entropy-area functional descends",
+ "quotient": [
+  "Frobenius",
+  "Hausdorff leaf space",
+  "bundle-like metric",
+  "coarea"
+ ],
+ "confluence": [
+  "local diamond",
+  "termination / well-foundedness",
+  "global confluence only under termination (Newman)"
+ ],
+ "arrow_template": [
+  "construction (operation id)",
+  "hypotheses",
+  "falsifier (runs, could fail)",
+  "result",
+  "status"
+ ]
+}

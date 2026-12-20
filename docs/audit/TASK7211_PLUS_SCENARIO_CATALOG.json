@@ -1,0 +1,149 @@
+{
+ "session": 95,
+ "governing": "STRICT",
+ "scenarios": [
+  {
+   "id": "STRICT",
+   "status": "GOVERNS",
+   "label": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "layers": {
+    "RANK_IDENTIFIABILITY": 2,
+    "LOCAL_MAP": 1,
+    "CAPACITY": 1,
+    "CONNECTION": 2,
+    "A3": 2,
+    "CARRIER": 2,
+    "SPECTRAL": 2,
+    "ORIENTATION": 2,
+    "FAMILY": 2,
+    "TRANSITION": 2,
+    "COMMON_ORIGIN": 2
+   }
+  },
+  {
+   "id": "SPLIT_ALL",
+   "status": "SEPARATE (AD-85 pending)",
+   "label": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "layers": {
+    "RANK_IDENTIFIABILITY": 2,
+    "LOCAL_MAP": 1,
+    "CAPACITY": 1,
+    "CONNECTION": 2,
+    "A3": 2,
+    "CARRIER": 2,
+    "SPECTRAL": 2,
+    "ORIENTATION": 2,
+    "FAMILY": 2,
+    "TRANSITION": 2,
+    "COMMON_ORIGIN": 2
+   }
+  }
+ ],
+ "arrows": [
+  {
+   "arrow": "native data->connection",
+   "code": 0,
+   "sources": [
+    "T7226",
+    "T7228"
+   ]
+  },
+  {
+   "arrow": "connection->holonomy *-algebra",
+   "code": 0,
+   "sources": [
+    "T7234"
+   ]
+  },
+  {
+   "arrow": "holonomy->Q (H-HOL-D)",
+   "code": 2,
+   "sources": [
+    "T7237",
+    "T7250"
+   ]
+  },
+  {
+   "arrow": "invariants->A3",
+   "code": 2,
+   "sources": [
+    "T7261",
+    "T7272"
+   ]
+  },
+  {
+   "arrow": "Tannakian->End_T(L)",
+   "code": 2,
+   "sources": [
+    "T7281"
+   ]
+  },
+  {
+   "arrow": "H-ISO->Q_ISO",
+   "code": 1,
+   "sources": [
+    "T7287",
+    "T7288"
+   ]
+  },
+  {
+   "arrow": "Q->A_F, Gamma, D_F",
+   "code": 1,
+   "sources": [
+    "T7289",
+    "T7312"
+   ]
+  },
+  {
+   "arrow": "D_F->fields (CC sanity)",
+   "code": 2,
+   "sources": [
+    "T7302",
+    "T7315"
+   ]
+  },
+  {
+   "arrow": "chi->E_coll (Arrow 1)",
+   "code": 1,
+   "sources": [
+    "T7352"
+   ]
+  },
+  {
+   "arrow": "E_coll->(Q, iota) (Arrow 2)",
+   "code": 2,
+   "sources": [
+    "T7356"
+   ]
+  },
+  {
+   "arrow": "(Q, iota)->spectral (Arrow 3)",
+   "code": 1,
+   "sources": [
+    "T7357"
+   ]
+  },
+  {
+   "arrow": "spectral->gauge, Higgs, matter (Arrow 4)",
+   "code": 2,
+   "sources": [
+    "T7358"
+   ]
+  },
+  {
+   "arrow": "->chirality, families (Arrow 5)",
+   "code": 2,
+   "sources": [
+    "T7359"
+   ]
+  },
+  {
+   "arrow": "chain composition",
+   "code": 2,
+   "sources": [
+    "T7360"
+   ]
+  }
+ ],
+ "next_pointer": "T7381"
+}

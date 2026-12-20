@@ -1,0 +1,96 @@
+{
+ "id": "PR-SM95",
+ "task": "T7223",
+ "frozen_before_results": true,
+ "T": [
+  {
+   "tensor": "q",
+   "provenance": "S88 Clifford quadratic form on C^10 (Session88Clifford.q)"
+  },
+  {
+   "tensor": "sigma",
+   "provenance": "S88 conjugation (Session88Clifford.sigma)"
+  },
+  {
+   "tensor": "h = q(sigma ., .)",
+   "provenance": "S94 T7056"
+  },
+  {
+   "tensor": "epsilon_L (volume form on L)",
+   "provenance": "det on L (S94 T7074)"
+  },
+  {
+   "tensor": "I_L (target complex structure, multiplication by i on L)",
+   "provenance": "complex structure of L (S86)"
+  },
+  {
+   "tensor": "J_ch (spectral charge conjugation W <-> Wbar, antilinear)",
+   "provenance": "S94 T7128"
+  },
+  {
+   "tensor": "Clifford action on the 16",
+   "provenance": "S88"
+  },
+  {
+   "tensor": "projector field P_x",
+   "provenance": "S94 T7056"
+  },
+  {
+   "tensor": "Kato transports",
+   "provenance": "S94 T7057"
+  },
+  {
+   "tensor": "Pluecker map",
+   "provenance": "S84"
+  }
+ ],
+ "I_L_vs_J_ch": "I_L is complex-linear on L (a tensor of type (1,1) commuting with u(5)); J_ch is antilinear on H_F = W + Wbar. They are distinct tensors; neither is used in place of the other.",
+ "End_rule": "End_<T>(L) = {X in End(L): X commutes with g_T}; equal to C => NO_NATIVE_P_Q[vertex data]; a native Q needs a rank-2 orthogonal projector in End_<T>(L) (image and compatibility certified)",
+ "H_ISO": {
+  "(a)": "iota real-linear isometric: omega|iota(S) = 0 <=> iota* h = g <=> totally real image (I_L iota(S) perp iota(S))",
+  "(b)": "U(5) transitive on ordered h-orthonormal totally real n-frames, fixed n; pointwise stabiliser U(5-n), setwise stabiliser of the real image O(n) x U(5-n), stabiliser of the complex splitting U(n) x U(5-n)",
+  "(c)": "E_C = span_C iota(S), dim n; n = 2: Q = E_C; n = 3: Q = E_C^perp; n >= 4: no canonical 2-plane",
+  "(d)": "Spin(3) on 3 + 2 needs the vector action on E_C and an independent spinor action on the 2-plane",
+  "(e)": "native derivation or countermodel with nonzero Kaehler angle satisfying every frozen native condition",
+  "(f)": "post-hoc match is not a theorem; a match must intertwine the frozen tensors and be stabiliser-equivariant",
+  "separation": "fixed-n orbit geometry is separated from any native selection of iota or n"
+ },
+ "fluctuation": {
+  "Omega1": "Omega^1_D = span_R{a [D, b]} over the 24 real generators of A_F (pairs (a, b)), D a generic point of the Hermitian J-compatible first-order family",
+  "physical": "Phi = {X + X* + eps' J (X + X*) J^-1 : X in Omega^1}; complexification Phi_C = span_C Phi (Phi Hermitian, so Phi_C = Phi (x) C)",
+  "decomposition": "weights of the gauge Cartan (Xi = pi + J pi J^-1) on matrix units E_kl, exact weight multiplicities of Phi_C, Racah-Speiser for su(2) + su(3) (W = S2 x S3) per abelian charge",
+  "higgs_complex": "multiplicity of SU(2)-doublet colour-singlet summands with abelian charge +y and -y reported separately (AD-156)",
+  "higgs_physical": "Phi_C is self-conjugate; a complex-type irreducible V and its conjugate together form one real irreducible of Phi, so #physical doublets = mult(V) for y != 0 and mult/2 for the pseudo-real y = 0 doublet",
+  "arithmetic": "exact over Q(i) for the CC comparator and the joint survivors; the 5464-branch census in F_(p^2), p = 2^31 - 1 (rank mod p is a certified lower bound of the rank over Q(i); labelled MOD_P)"
+ },
+ "CC_sanity": "external comparator: one generation of the Chamseddine-Connes finite triple (A = C + H + M3, H_F = 32 with nu_R, KO 6, D_F with Yukawa and Majorana blocks, generic coefficients); expected after identification: exactly one physical complex Higgs doublet, no leptoquark; failure => METHOD_INVALID and Block E stops",
+ "constraints_order": [
+  "first order (S94)",
+  "unimodularity",
+  "reality/KO",
+  "anomaly",
+  "irreducibility",
+  "separating vector",
+  "generic D_F"
+ ],
+ "constraint_definitions": {
+  "unimodularity": "su(A_F): tr_{H_F} pi(xi) = 0 on the abelian part; records the abelian rank; never filters by itself",
+  "KO": "KO class defined (eps'' = +-1) for (Gamma, J)",
+  "anomaly": "sum over W of Gamma(v) (w(v).h)^3 = 0 and sum Gamma(v) (w(v).h_ab) = 0 on the unimodular Cartan (exact polynomial identity)",
+  "irreducibility": "literal (A_F, H_F, J): no proper subspace invariant under A_F and J; and (A_F, H_F, J, D): with the generic D (both computed; reading recorded)",
+  "separating": "exact witness xi with rank_R{pi(g) xi} = dim_R pi(A_F)",
+  "generic": "every block of the first-order support carries a nonzero entry at the chosen point"
+ },
+ "AD151": "invariance algebra of the Gamma-odd first-order kernel in u(A_F) (S94 machinery), with ideal summary [dim, su(2)_H inside, su(3) inside]",
+ "internal_dirac_checklist": [
+  "fibre graph",
+  "Hilbert space",
+  "domain (finite-dimensional, full)",
+  "inner product",
+  "boundary conditions (none: finite graph)",
+  "connection (Kato)",
+  "Clifford action / grading (vertex-edge)",
+  "self-adjointness",
+  "KO / symmetry relations"
+ ]
+}

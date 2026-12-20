@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Session 95 formal certificates (T7248, T7273, T7313, T7353, T7370). Generates formal/session95/S95Certificates.lean (core Lean 4.15, no Mathlib, kernel-checked by
+`decide`) and three negative controls (false statements that must fail) from the committed OPS_ROWS. The Lean layer re-checks finite bookkeeping and one decision
+rule (Rule 128: the invariant 2-plane variety; max dim -1 codes the empty variety of a Wedderburn type); it does not re-derive the linear algebra (that is check_independent95.py)."""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+D = json.loads((ROOT / "docs/audit/evidence/session95/TASK7211_PLUS_OPS_ROWS.json").read_text())["ops"]
+OUT = ROOT / "formal/session95"
+
+
+def rows(op, tag): return [r[1:] for r in D[op][""]["rows"] if r[0] == str(tag)]
+
+
+def types(code):
+    code, out = int(code), []
+    while code > 0:
+        t = code % 100; out.append((t // 10, t % 10)); code //= 100
+    return out
+
+
+W = rows("wedderburn-95", 7235); H = {(r[0], r[1]): r for r in rows("hhold-95", 7236)}
+TY = [types(r[3]) for r in W]
+JC = [[int(H[(r[0], r[1])][2]), int(H[(r[0], r[1])][3]), int(H[(r[0], r[1])][4])] for r in W]   # (#components, max dim, unique point) from Java
+lean_types = "[" + ", ".join("[" + ", ".join(f"({n}, {m})" for n, m in t) + "]" for t in TY) + "]"
+HEAD = """set_option maxRecDepth 400000
+
+-- (1) Rule 128: invariant k-planes of A = ⊕ M_{n_i} on ⊕ C^{n_i} ⊗ C^{m_i} are ⊕ C^{n_i} ⊗ W_i, Σ n_i dim W_i = k; component dim Σ d_i (m_i - d_i).
+-- comps t k = list of component dimensions over all admissible dimension vectors d
+def comps : List (Nat × Nat) → Nat → List Nat
+  | [], k => if k == 0 then [0] else []
+  | (n, m) :: rest, k => (List.range (m + 1)).foldr (fun d acc => (if n * d ≤ k then (comps rest (k - n * d)).map (· + d * (m - d)) else []) ++ acc) []
+def variety (t : List (Nat × Nat)) : List Int :=
+  let c := comps t 2
+  [(c.length : Int), if c.isEmpty then -1 else ((c.foldl max 0 : Nat) : Int), if c == [0] then 1 else 0]
+def wtypes : List (List (Nat × Nat)) := %s
+def javaVar : List (List Int) := %s
+def gateLabel (c : List Nat) : Nat := let w := c.foldl max 0; if w == 3 then 3 else if w == 0 then 0 else if w == 1 then 1 else 2
+def setAt (l : List Nat) (i v : Nat) : List Nat := l.set i v
+def hilb (d : Nat) : Nat := (d + 1) * (d + 2) * (d + 2) * (d + 3) * (d + 3) * (d + 4) / 144
+def codim (n r : Nat) : Nat := n * (n + 1) / 2 - (r * (n - r) + 1 + (n - r) * (n - r + 1) / 2)
+""" % (lean_types, "[" + ", ".join("[" + ", ".join(map(str, j)) + "]" for j in JC) + "]")
+none_ = sum(1 for j in JC if j[0] == 0); uniq = sum(1 for j in JC if j[2] == 1); fam = sum(1 for j in JC if j[0] > 0 and j[1] > 0)
+hf = rows("plucker-95", 17253)
+j = rows("joint-95", 7309)[0]; hist = rows("joint-95", 17310); lq = rows("joint-95", 27310)[0]
+ge = rows("modes-95", 7337)
+q = rows("quiver-95", 7323)
+nl = len(rows("gate-95", 17362)) if rows("gate-95", 17362) else 11
+THM = f"""
+theorem rule128_matches_java : wtypes.length = {len(TY)} ∧ wtypes.map variety = javaVar := by decide
+theorem hhold_counts : (javaVar.filter (fun v => v.get! 2 == 1)).length = {uniq} ∧ (javaVar.filter (fun v => v.get! 0 == 0)).length = {none_}
+    ∧ (javaVar.filter (fun v => v.get! 0 > 0 && v.get! 1 > 0)).length = {fam} := by decide
+-- (2) Plücker Gr(2,5): Hilbert function (d+1)(d+2)^2(d+3)^2(d+4)/144 = Java values
+theorem hilbert : {' ∧ '.join(f'hilb {r[0]} = {r[1]}' for r in hf)} := by decide
+-- (3) one SM generation (6Y, left-handed): Σ mult·Y = 0 and Σ mult·Y^3 = 0 (comparator arithmetic, Rule 130)
+def gen : List (Int × Int) := [(6, 1), (3, -4), (3, 2), (2, -3), (1, 6), (1, 0)]
+theorem anomalies : (gen.map fun p => p.1 * p.2).foldl (· + ·) 0 = 0 ∧ (gen.map fun p => p.1 * p.2 ^ 3).foldl (· + ·) 0 = 0 := by decide
+-- (4) joint census accounting (T7309-T7310): analysed + blocked = total; histogram and colour-triplet split cover the analysed branches
+theorem census : {j[1]} + {j[2]} = {j[0]} ∧ {' + '.join(r[1] for r in hist)} = {j[1]} ∧ {lq[0]} + {lq[1]} = {j[1]} := by decide
+-- (5) genericity (T7337): codim of rank-r degeneracy in symmetric n×n = r(r+1)/2 - 1
+theorem genericity : {' ∧ '.join(f'codim {r[0]} {r[1]} = {r[2]}' for r in ge)} := by decide
+-- (6) star quiver Euler form (T7323): <d, d> = 25 - 6k for dimension vector (5; 2, ..., 2), k arms (as integers)
+theorem euler : {' ∧ '.join(sorted({f'(25 : Int) - 6 * {r[1]} = {r[3]}' for r in q}))} := by decide
+-- (7) gate v30 truth table over 11 layers
+def z : List Nat := List.replicate 11 0
+theorem gate30 : gateLabel z = 0 ∧ gateLabel (List.replicate 11 1) = 1 ∧ gateLabel (List.replicate 11 2) = 2 ∧ gateLabel (setAt z 3 1) = 1 ∧ gateLabel (setAt z 4 2) = 2
+    ∧ gateLabel (setAt (List.replicate 11 1) 10 2) = 2 ∧ gateLabel (setAt z 0 3) = 3 ∧ gateLabel [2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2] = 2 := by decide
+"""
+DOC = """/-! Session 95 finite certificates (core Lean 4.15, no Mathlib). Kernel-checked by `decide`. Generated by tools/session95/lean95.py from TASK7211_PLUS_OPS_ROWS.json.
+  Block B: (1) the Rule 128 variety rule on the 17 certified Wedderburn types reproduces the Java H-HOL-D rows: unique %d, family %d, none %d.
+  Block C: (2) Plücker Hilbert function.   Block E: (3) SM comparator anomalies; (4) census accounting.
+  Block F/G: (5) genericity codimension; (6) quiver Euler form.   Block H: (7) gate v30 truth table. -/
+
+""" % (uniq, fam, none_)
+OUT.mkdir(parents=True, exist_ok=True)
+(OUT / "S95Certificates.lean").write_text(DOC + HEAD + THM)
+NEG = {1: ("the unique-plane count is %d, not %d (multiplicity one is not uniqueness)" % (uniq, uniq + 1), f"theorem wrong : (javaVar.filter (fun v => v.get! 2 == 1)).length = {uniq + 1} := by decide"),
+       2: ("the Hilbert function at degree 2 is 50, not 55 (dim S^2 of the 10 Plücker coordinates ignores the relations)", "theorem wrong : hilb 2 = 55 := by decide"),
+       3: ("a layer coded 3 gives label 3, not 2", "theorem wrong : gateLabel (setAt (List.replicate 11 0) 0 3) = 2 := by decide")}
+for i, (why, thm) in NEG.items():
+    (OUT / f"S95NegativeControl{i}.lean").write_text(f"/-! Negative control {i} (Session 95): FALSE statement, must fail to check: {why}. -/\n" + HEAD + thm + "\n")
+print("lean95: wrote", sorted(p.name for p in OUT.glob("*.lean")), "unique", uniq, "family", fam, "none", none_)
