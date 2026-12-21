@@ -1,0 +1,36 @@
+# Session 97 typed graph (T7704-T7709, prompt section 6.1 layer 4). Kinds: OP = registered operation (domain Algebra -> concrete builder -> registry -> MathTool -> typed flow); CONSUMER = downstream typed-flow consumer with an admission rule.
+# Columns: id	kind	family	algebra	input_type	output_type	prerequisites	rule
+fold-chi-dimension	OP	OCCUPANCY	CCDRFinitePath	RationalVector	ChiDimensionResult	-	-
+fold-occupancy-branch	OP	OCCUPANCY	CCDRFinitePath	RationalVector	OccupancyTensorResult	fold-chi-dimension	-
+fold-weyl-eb-split	OP	OCCUPANCY	CCDRFinitePath	RationalVector	WeylDecompositionResult	-	-
+fold-kasner-classify	OP	DYNAMICS	CCDRFinitePath	RationalVector	KasnerClassificationResult	-	-
+fold-tidal-operator	OP	DYNAMICS	CCDRFinitePath	RationalVector	TidalOperatorResult	fold-kasner-classify	-
+fold-bianchi1-flow	OP	DYNAMICS	CCDRFinitePath	RationalVector	UpdateOperatorResult	fold-kasner-classify	-
+fold-instability-eigenspace	OP	DYNAMICS	CCDRFinitePath	RationalVector	InstabilityEigenspaceResult	fold-bianchi1-flow	-
+fold-dynamics-theorem	OP	DYNAMICS	CCDRFinitePath	RationalVector	ModeDirectionResult	fold-instability-eigenspace,fold-tidal-operator	-
+fold-sign-reconcile	OP	DYNAMICS	CCDRFinitePath	RationalVector	SignReconciliationResult	-	-
+fold-trigger-predicate	OP	EVENT	CCDRFinitePath	RationalVector	TriggerTimeResult	fold-kasner-classify	-
+fold-quotient-rank-q	OP	EVENT	CCDRFinitePath	RationalVector	QuotientLawResult	-	-
+fold-polytope-quotient	OP	EVENT	CCDRFinitePath	RationalVector	QuotientLawResult	fold-quotient-rank-q	-
+fold-ellipsoid-projection-q	OP	EVENT	CCDRFinitePath	RationalVector	QuotientLawResult	fold-quotient-rank-q	-
+fold-event-rank	OP	EVENT	CCDRFinitePath	UpdateOperatorResult	EventRankResult	fold-bianchi1-flow	-
+fold-direct-vs-sequential	OP	EVENT	CCDRFinitePath	RationalVector	SequentialDirectResult	fold-quotient-rank-q	-
+fold-avalanche	OP	EVENT	CCDRFinitePath	RationalVector	AvalancheResult	fold-quotient-rank-q	-
+q-kato-transport	OP	Q	GraphHolonomyStar(K)	HolonomyTransportGraph	QTransportResult	-	-
+q-descent-object	OP	Q	GraphHolonomyStar(K)	HolonomyTransportGraph	QDescentResult	q-kato-transport	-
+q-transport-census	OP	Q	CCDRFinitePath	RationalVector	QTransportResult	q-kato-transport	-
+q-intercomponent-probe	OP	Q	CCDRFinitePath	RationalVector	QDescentResult	q-descent-object	-
+a3-mumford-certificate	OP	KEMPF	ReductiveIncidenceInvariant(Q)	IncidenceInvariantRing	MumfordCertificateResult	-	-
+a3-hn-filtration	OP	KEMPF	ReductiveIncidenceInvariant(Q)	IncidenceInvariantRing	HNFiltrationResult	a3-mumford-certificate	-
+a3-selection-audit	OP	KEMPF	CCDRFinitePath	RationalVector	HNCensusResult	a3-hn-filtration	-
+e8-carrier-closure	OP	E8	CCDRFinitePath	RationalVector	VinbergCarrierResult	-	-
+sst97-arrow-certificate	OP	INTEGRATION	CCDRFinitePath	RationalVector	SST97Result	fold-occupancy-branch,fold-dynamics-theorem,fold-event-rank,q-intercomponent-probe,a3-selection-audit,e8-carrier-closure	-
+sst97-gate	OP	INTEGRATION	CCDRFinitePath	SST97Result	Boolean	sst97-arrow-certificate	-
+C-OCCUPANCY-TYPED	CONSUMER	OCCUPANCY	-	OccupancyTensorResult	-	fold-occupancy-branch	R1 occupancy object without branch/reading
+C-DYNAMICS	CONSUMER	DYNAMICS	-	ModeDirectionResult	-	fold-dynamics-theorem	R2 selection result used as a dynamics result
+C-UPDATE-LAW	CONSUMER	DYNAMICS	-	UpdateOperatorResult	-	fold-bianchi1-flow	R3 update law without source/branch provenance
+C-EVENT	CONSUMER	EVENT	-	EventRankResult	-	fold-event-rank	R4 event with q not computed
+C-SEQUENTIAL-EQUIVALENCE	CONSUMER	EVENT	-	SequentialDirectResult	-	fold-direct-vs-sequential	R5 sequential/direct equivalence claim without residue and legality records
+C-GLOBAL-Q	CONSUMER	Q	-	QDescentResult	-	q-intercomponent-probe	R6 local Q used as global
+C-KEMPF-HN	CONSUMER	KEMPF	-	HNFiltrationResult	-	a3-hn-filtration	R7 HN used before model equivalence
+C-E8-CARRIER	CONSUMER	E8	-	VinbergCarrierResult	-	e8-carrier-closure	R8 a support used as an E8 carrier

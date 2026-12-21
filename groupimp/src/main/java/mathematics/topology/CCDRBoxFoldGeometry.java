@@ -129,4 +129,22 @@ public final class CCDRBoxFoldGeometry implements Serializable {
     public RationalMatrix secondMoments() { int n=extents.dimension(); Rational V=Rational.ONE; for(int i=0;i<n;i++) V=V.multiply(extents.get(i)); Rational[][] o=new Rational[n][3];
         for(int a=0;a<n;a++) { Rational l=extents.get(a), half=l.divide(Rational.of(2)), cube=half.pow(3).multiply(Rational.of(2)).divide(Rational.of(3)); o[a][0]=l; o[a][1]=V; o[a][2]=V.divide(l).multiply(cube); }
         return new RationalMatrix(o); }
+
+    /**
+     * Session 97 (T7628-T7629): content-preserving rank-q quotient of the box along the coordinate subspace W = span{e_a : a in S}, 1 <= q = |S| <= n - 1.
+     * Pre: volume V = prod l, boundary measure A = 2 V sum 1/l. Post: the box on the complementary axes with V' = V / prod_S l_a and A' = 2 V' sum_{b not in S} 1/l_b
+     * (for q = n - 1 the post region is a segment with A' = 2, the 0-dimensional counting measure of its endpoints). Returns
+     * [A_pre, A_post, A_pre / A_post, closed form prod_S l_a * sum_all(1/l) / sum_{not S}(1/l), V_pre, V_post]; q = n is undefined (no complementary axis).
+     */
+    public Rational[] rankQQuotient(int[] s) { return rankQQuotient(extentArray(), s); }
+    public Rational[] extentArray() { Rational[] l=new Rational[extents.dimension()]; for(int i=0;i<l.length;i++) l[i]=extents.get(i); return l; }
+    /** Static form on raw positive extents (n >= 1), used for intermediate stages of sequential quotients. */
+    public static Rational[] rankQQuotient(Rational[] ext, int[] s) { int n=ext.length; for(Rational x:ext) if(x.signum()<=0) throw mathematics.core.MathFailure.invalid("positive extents required"); boolean[] in=new boolean[n]; for(int a:s) { if(a<0||a>=n||in[a]) throw mathematics.core.MathFailure.invalid("rank-q quotient: distinct axis indices required"); in[a]=true; }
+        if(s.length<1||s.length>n-1) throw mathematics.core.MathFailure.invalid("rank-q quotient: 1 <= q <= n - 1 (q = n leaves no region)");
+        Rational V=Rational.ONE, sumAll=Rational.ZERO, sumOut=Rational.ZERO, prodS=Rational.ONE; for(int a=0;a<n;a++) { Rational l=ext[a]; V=V.multiply(l); Rational r=Rational.ONE.divide(l); sumAll=sumAll.add(r); if(in[a]) prodS=prodS.multiply(l); else sumOut=sumOut.add(r); }
+        Rational Vp=V.divide(prodS), A=Rational.of(2).multiply(V).multiply(sumAll), Ap=Rational.of(2).multiply(Vp).multiply(sumOut);
+        return new Rational[]{A,Ap,A.divide(Ap),prodS.multiply(sumAll).divide(sumOut),V,Vp}; }
+    /** Session 97: extents of the post-quotient region (axes outside S, original order). */
+    public static Rational[] quotientExtents(Rational[] ext, int[] s) { boolean[] in=new boolean[ext.length]; for(int a:s) in[a]=true; java.util.List<Rational> o=new java.util.ArrayList<>(); for(int a=0;a<ext.length;a++) if(!in[a]) o.add(ext[a]);
+        if(o.isEmpty()) throw mathematics.core.MathFailure.invalid("quotient: no complementary axis"); return o.toArray(new Rational[0]); }
 }

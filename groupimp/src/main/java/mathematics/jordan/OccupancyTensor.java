@@ -32,6 +32,9 @@ public final class OccupancyTensor implements Serializable {
     /** PSD iff every principal minor is non-negative (exact). */
     static boolean psdExact(Rational[][] a) { int n = a.length; for (int mask = 1; mask < (1 << n); mask++) { int k = Integer.bitCount(mask); Rational[][] s = new Rational[k][k]; int r = 0;
             for (int i = 0; i < n; i++) if ((mask >> i & 1) == 1) { int c = 0; for (int j = 0; j < n; j++) if ((mask >> j & 1) == 1) s[r][c++] = a[i][j]; r++; } if (Session96Base.det(s).signum() < 0) return false; } return true; }
+    /** Session 97 predicate (replaces the S96 x -&gt; true carrier rule): square, symmetric, n &gt;= 2, exact PSD flag consistent with the data. */
+    public static boolean valid(OccupancyTensor t) { if (t == null || t.u == null || t.n < 2 || t.u.length != t.n) return false; for (Rational[] r : t.u) if (r == null || r.length != t.n) return false;
+        return Session96Base.symmetric(t.u) && t.psd == (psdExact(t.u) ? PSD_PROVEN : NOT_PSD); }
     public int dimension() { return n; }
     public int psdStatus() { return psd; }
     Rational[][] matrix() { return u; }

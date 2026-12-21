@@ -18,6 +18,10 @@ public final class FoldDirection implements Serializable {
     final int n, multiplicity, selection, orientation = ORIENTATION_NOT_DETERMINED, dynamics = UPDATE_LAW_ABSENT, psd;
     final Rational[] interval, line; final Rational gapLo;
     FoldDirection(int n, int multiplicity, Rational[] interval, Rational gapLo, Rational[] line, int psd) { this.n = n; this.multiplicity = multiplicity; this.interval = interval; this.gapLo = gapLo; this.line = line; this.psd = psd; this.selection = multiplicity == 1 ? LINE : NO_SELECTION; }
+    /** Session 97 predicate (replaces the S96 x -&gt; true carrier rule): multiplicity in 1..n, LINE iff simple minimum, a line has n non-trivial coordinates, orientation and dynamics stay undetermined. */
+    public static boolean valid(FoldDirection d) { if (d == null || d.n < 2 || d.multiplicity < 1 || d.multiplicity > d.n || d.interval == null || d.gapLo == null || d.gapLo.signum() < 0) return false;
+        if ((d.selection == LINE) != (d.multiplicity == 1)) return false; if (d.selection == LINE) { if (d.line == null || d.line.length != d.n) return false; boolean nz = false; for (Rational x : d.line) nz |= x.signum() != 0; if (!nz) return false; }
+        return d.orientation == ORIENTATION_NOT_DETERMINED && d.dynamics == UPDATE_LAW_ABSENT; }
     public int selection() { return selection; }
     /** Davis-Kahan admissible perturbation radius: ||E|| &lt;= gap / 2 gives sin(theta) &lt;= 2 ||E|| / gap (0 when NO_SELECTION). */
     public Rational admissibleRadius() { return selection == LINE ? gapLo.divide(Rational.of(2)) : Rational.ZERO; }

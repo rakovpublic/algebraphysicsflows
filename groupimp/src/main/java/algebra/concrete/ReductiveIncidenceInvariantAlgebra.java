@@ -2,6 +2,8 @@ package algebra.concrete;
 
 import mathematics.jordan.IncidenceInvariantRing;
 import java.math.BigInteger;
+import mathematics.jordan.SubspaceConfigurationStability;
+import mathematics.core.MathFailure;
 
 /**
  * Session 95 / T7251-T7271: ReductiveIncidenceInvariantAlgebra. Carrier: {@link IncidenceInvariantRing}, the polynomial ring on k copies of Lambda^2 C^5 with the diagonal SL5 action, a native
@@ -33,10 +35,16 @@ public final class ReductiveIncidenceInvariantAlgebra extends ConcreteAlgebra<In
         unary("orbit-closure",algebra(),m.finiteVectors.algebra(),true,IncidenceInvariantRing::orbitClosure);
         unary("stabiliser",algebra(),m.naturals.algebra(),true,IncidenceInvariantRing::stabiliser);
         unary("descent-ideal",algebra(),m.finiteVectors.algebra(),true,IncidenceInvariantRing::descentIdeal);
+        CCDRFinitePathSession97Operations.Carriers s97=m.ccdrFinitePaths.session97;
+        unary("a3-mumford-certificate",algebra(),s97.mumford,true,r->SubspaceConfigurationStability.mumford(starOf(r)));
+        unary("a3-hn-filtration",algebra(),s97.hn,true,r->SubspaceConfigurationStability.hn(starOf(r)));
+        law("Session 97: a3-mumford-certificate decides Mumford's subspace criterion for SL5 on Gr(2,5)^k with O(1,...,1) exactly (D(d) = max sum dim(N_i cap U)); instability carries a rational destabilising subspace checked by Hilbert-Mumford weights.");
+        law("Session 97: a3-hn-filtration is the incidence-polygon (HN) filtration with direct Kempf weights (slope - 2k/5); the Kempf = HN quiver correspondence is EXTERNAL_COMPARATOR_ONLY.");
         law("Groebner bases are reduced grevlex bases computed by Buchberger with criteria 1 and 2 under explicit budgets; an exceeded budget is BLOCKED_WITH_EXACT_REASON, never a value.");
         law("normal-form(R, f) is the remainder of f modulo the reduced basis of R; ideal-member(R, f) holds iff it is zero.");
         law("character-decomposition and invariant-dimension decompose the GL5 character of the multidegree component of the free ring (total degree at most 6) into SL5 irreducibles.");
         law("Point operations (decomposable, incidence-covariant, brackets, nullcone, Hesselink, traces, closures, stabiliser) are undefined on rings without a star point; nullcone data are torus-level (standard and flag-adapted torus).");
         law("molien-weyl is NOT_RUN: Molien-Weyl residue integration is not implemented; the character route is the implemented invariant count.");
     }
+    static int starOf(IncidenceInvariantRing r) { if(r.star<0) throw MathFailure.undefined("Mumford/HN need a ring with a native star point (build it with star)"); return r.star; }
 }

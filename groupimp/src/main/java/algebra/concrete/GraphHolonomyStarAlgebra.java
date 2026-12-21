@@ -2,6 +2,7 @@ package algebra.concrete;
 
 import mathematics.core.MathFailure;
 import mathematics.jordan.HolonomyTransportGraph;
+import mathematics.jordan.ProjectorTransportDescent;
 import mathematics.linear.RationalVector;
 import java.math.BigInteger;
 
@@ -38,6 +39,11 @@ public final class GraphHolonomyStarAlgebra extends ConcreteAlgebra<HolonomyTran
         binary("dirichlet-label-energy",algebra(),m.finiteVectors.algebra(),m.booleans.algebra(),true,(g,v)->{ if(v.dimension()!=3) throw MathFailure.invalid("argument (component, i, j)");
             BigInteger k=whole(v.get(0)); return g.dirichletEnergyZero(k,new RationalVector(v.get(1),v.get(2))); });
         binary("dirichlet-zero-set",algebra(),m.naturals.algebra(),m.finiteVectors.algebra(),true,HolonomyTransportGraph::dirichletZeroSet);
+        CCDRFinitePathSession97Operations.Carriers s97=m.ccdrFinitePaths.session97;
+        unary("q-kato-transport",algebra(),s97.qTransport,true,g->ProjectorTransportDescent.transport(g.complex));
+        unary("q-descent-object",algebra(),s97.qDescent,true,g->ProjectorTransportDescent.descent(g.complex));
+        law("Session 97: q-kato-transport certifies the discrete projector transport of the complex (intertwining P_y U P_x = U P_x, isometry, groupoid inverse, flat triangles, identity holonomies); Kato adiabatic transport is NOT_APPLICABLE on a finite complex.");
+        law("Session 97: q-descent-object is LOCAL_DESCENT on components with a unique invariant 2-plane; no transition maps exist between components (GLUING_ABSENT); local Q is never global.");
         law("The carrier is graph-scoped (Rule 120): finite complexes of the native projector field only; no continuum connection is asserted.");
         law("Transports are Kato transports U_yx = Pi_N + lambda^(-1/2) P_y Pi_Qx, exact over the splitting field K; singular edges are excluded from the groupoid and operations on them are undefined.");
         law("path-transport(g, path) holds iff the transport is a partial isometry L_x0 -> L_xn; path-independence(g, loop) holds iff the loop holonomy is the identity on L_x0.");

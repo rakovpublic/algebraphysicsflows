@@ -15,6 +15,8 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
     public final algebra.imp.Algebra<mathematics.topology.FiniteAlgebraConnection> fieldConnections;
     public final algebra.imp.Algebra<mathematics.numbers.FiniteCausalFermionSystem> cfsMeasures;
     public final algebra.imp.Algebra<mathematics.topology.CCDRBoxFoldGeometry> boxFoldGeometries;
+    /** Session 97 typed carriers (shared with GraphHolonomyStarAlgebra and ReductiveIncidenceInvariantAlgebra). */
+    final CCDRFinitePathSession97Operations.Carriers session97;
     public CCDRFinitePathAlgebra(ConcreteMathematics math) {
         super(carrier("CCDRFinitePath",CCDRFinitePath.class,"Typed finite spacetime/algebra inputs; continuum and coupling unresolved",x->true),math.unit);
         algebra.imp.Algebra<CCDRFinitePath.Result> result=carrier("CCDRFinitePathResult",CCDRFinitePath.Result.class,"Computed finite ingredients, not an SM derivation",x->x.finiteObservables!=null);
@@ -758,6 +760,7 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
         CCDRFinitePathSession94Operations.register(this,math);
         CCDRFinitePathSession95Operations.register(this,math);
         CCDRFinitePathSession96Operations.register(this,math);
+        session97=CCDRFinitePathSession97Operations.register(this,math);
         boxFoldGeometries=carrier("CCDRBoxFoldGeometry",mathematics.topology.CCDRBoxFoldGeometry.class,"Exact box quotient geometry testing the optional occupancy-axis implication; not a physical fold",x->true);
         unary("box-fold-geometry",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::new);
         unary("box-fold-from-self-extent",math.finiteVectors.algebra(),boxFoldGeometries,true,mathematics.topology.CCDRBoxFoldGeometry::fromSelfExtent);

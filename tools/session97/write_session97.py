@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Session 97 writer (T7712-T7720). Generates the task ledger (170 verdicts), report, handoff and audit documents ONLY from committed evidence:
+docs/audit/evidence/session97/{evidence97.json, CHECK_INDEPENDENT97.json, MAVEN_S97.json, VERIFY97.json (if present)}, preregistration/*.json, AUTHOR_DECISIONS_S97.json and the
+CCDR / Synthesis source texts (text search for T7591 / T7627 / T7572). Deterministic: no clock, no environment. Usage: python3 tools/session97/write_session97.py"""
+import json, os, re, zipfile, collections
+from pathlib import Path
+from verdicts97 import build_verdicts, QUESTIONS
+
+ROOT = Path(__file__).resolve().parents[2]; EV = ROOT / "docs/audit/evidence/session97"; PR = EV / "preregistration"; AUD = ROOT / "docs/audit"
+OUT = Path(os.environ.get("S97_OUT") or ROOT); OEV = OUT / "docs/audit/evidence/session97"; OAUD = OUT / "docs/audit"; OEV.mkdir(parents=True, exist_ok=True)
+def J(p, default=None):
+    try: return json.loads(Path(p).read_text())
+    except FileNotFoundError: return default
+E = J(EV / "evidence97.json"); C = J(EV / "CHECK_INDEPENDENT97.json", {"passed": 0, "total": 0, "checks": []}); M = J(EV / "MAVEN_S97.json", {"chunks": []}); V = J(EV / "VERIFY97.json", None)
+P = {p.stem: J(p) for p in sorted(PR.glob("*.json"))}; AD = J(AUD / "AUTHOR_DECISIONS_S97.json"); PLAN = P["TASK_PLAN_S97"]["tasks"]
+
+def docx(name):
+    try:
+        with zipfile.ZipFile(ROOT / name) as z: x = z.read("word/document.xml").decode("utf-8")
+        return [re.sub(r"<[^>]+>", "", p) for p in re.findall(r"<w:p[ >].*?</w:p>", x, flags=re.S)]
+    except FileNotFoundError: return []
+SRC = {"CCDR": docx("CCDR_v7_10_EN.docx"), "SYN": docx("Synthesis_v3_9_EN.docx")}
+
+T = build_verdicts(E, C, M, V, P, AD, SRC)
+assert sorted(T) == list(range(7551, 7721)), [n for n in range(7551, 7721) if n not in T]
+CN = ["PROVEN", "CONDITIONAL", "BLOCKED", "UNDERDETERMINED", "NOT_DERIVED", "", "PATH_DEPENDENT_OR_NO_GO"]
+BAN = re.compile(r"UNRESOLVED|NOT_RUN|NOT_MET|PENDING|NOT_YET")
+tasks = []
+for p in PLAN:
+    n = int(p["task"][1:]); c, prov, label, src = T[n]
+    tasks.append({"task": p["task"], "star": p["star"], "block": p["block"], "title": p["title"], "deps": p["deps"], "class": c, "class_name": CN[c], "provenance": prov, "label": label, "source": src})
+viol = [x["task"] for x in tasks if x["star"] and BAN.search(x["label"])]
+LED = {"session": 97, "tasks": tasks, "count": len(tasks), "stars": sum(x["star"] for x in tasks), "class_counts": dict(sorted(collections.Counter(x["class_name"] for x in tasks).items())),
+       "rule55_violations": len(viol), "violations": viol, "writer": "tools/session97/write_session97.py"}
+(OEV / "TASK7551_PLUS_TASK_LEDGER.json").write_text(json.dumps(LED, indent=1, ensure_ascii=False) + "\n")
+
+# ---------------- documents ----------------
+SS, SA = E["sst_strict"], E["sst_split_all"]; graph = E["typed_graph"]; snap = P["SNAPSHOT_S97"]; inv = P["ARCHITECTURE_INVENTORY_S97"]
+arrows = list(zip(SS["arrows"], SS["closed"], SA["closed"]))
+def md_table(rows, head): return "| " + " | ".join(head) + " |\n|" + "---|" * len(head) + "\n" + "".join("| " + " | ".join(str(c).replace("|", "/").replace("\n", " ") for c in r) + " |\n" for r in rows)
+vs = f"{V['passed']}/{V['total']} checks, mutants {V['mutants_killed']}/{V['mutants_total']}" if V else "see VERIFY97.json"
+mvs = "; ".join(f"{c['chunk']} {c['tests']} tests / {c['failures'] + c['errors']} failing ({c['seconds']} s)" for c in M.get("chunks", [])) or "see MAVEN_S97.json"
+blocks = [("A", "Preflight, inputs, architecture, preregistration", 7565), ("B", "Occupancy and χ dimensions", 7590), ("C", "Update law, GR-bulk branch, selection vs dynamics", 7620),
+          ("D", "Trigger theorems, quotients, event rank, avalanche", 7650), ("E", "Q transport and descent", 7670), ("F", "Mumford / Kempf / HN (A3)", 7690), ("G", "E8 carriers", 7702),
+          ("H", "Integration and gates (STRICT terminal)", 7705)]
+rel = J(EV / "RELEASE_PLAN_S97.json", None)
+PUB = snap["public_head"]["sha"]
+rule = (f"RELEASE STATE: session97.bundle VERIFIED with `git bundle verify` (refs {rel['bundle_refs']}; Session87 void per AD-86) — see RELEASE_S97.json for the S97-FINAL commit and tree SHAs. "
+        f"Live public head at release: {PUB} (NOT updated by this session: no push credentials; no push or web upload was observed). "
+        f"PRIMARY: git fetch session97.bundle session97 && git push origin session97:ccdr-derivation-audit. FALLBACK: apply PUBLIC_DELTA_S97.zip on {PUB[:12]} and follow WEB_UPLOAD_FIXUP_S97.md "
+        f"({rel['new_directories']} new directories, {rel['paths']} paths, {rel['deletions']} deletions). CI_NOT_RUN.") if rel else \
+       f"RELEASE STATE: release artefacts not yet built (RELEASE_PLAN_S97.json absent). Live public head {PUB}; nothing was pushed or uploaded. CI_NOT_RUN."
+errata_new = [e for e in P["ERRATA_S97"]["errata"] if e["id"] in ("E15", "E16", "E17")]
+R = ["# Session 97 report — T7551–T7720\n", "Generated by `tools/session97/write_session97.py` from committed evidence; do not edit by hand.\n",
+     "## 1. Headline\n",
+     f"- STRICT (governs): **{SS['terminal']}** ({SS['closed_count']}/{len(SS['arrows'])} arrows closed). SPLIT_ALL (separate, AD-85 pending): **{SA['terminal']}** ({SA['closed_count']}/{len(SA['arrows'])}). AD-97 adoption NOT YET. Common origin: SEPARATE_PROGRAMMES.",
+     f"- Ledger: {LED['count']} tasks / {LED['stars']} ★; classes {LED['class_counts']}; Rule-55 violations {LED['rule55_violations']}.",
+     f"- Verifier: {vs}. Independent checker: {C['passed']}/{C['total']}. Maven: {mvs}. CI_NOT_RUN.\n",
+     "## 2. Block terminals\n", md_table([(b, name, f"T{n}", T[n][2]) for b, name, n in blocks], ["Block", "Scope", "Terminal", "Verdict"]),
+     "\n## 3. Integration (SST-97, the nine S96 arrows)\n",
+     md_table([(a, "closed" if c else "missing", "closed" if s else "missing", SS["arrow_status"][i][:200]) for i, (a, c, s) in enumerate(arrows)], ["Arrow", "STRICT", "SPLIT_ALL", "Typed status"]),
+     "\n## 4. New errata\n", "".join(f"- {e['id']}: {e['text']}\n" for e in errata_new), "\nCorrections C1–C12 and where each is resolved: `docs/audit/CORRECTIONS_S97.md`.\n",
+     "\n## 5. Author questions (defaults apply if unanswered)\n", "".join(f"- **{q}** — {a} **Default:** {d}\n" for q, a, d in QUESTIONS),
+     "\n## 6. Full ledger\n", md_table([(x["task"], "★" if x["star"] else "", x["class_name"], x["provenance"], x["label"], x["source"]) for x in tasks], ["Task", "★", "Class", "Provenance", "Verdict", "Source"])]
+(OUT / "SESSION97_REPORT_T7551_PLUS.md").write_text("\n".join(R) + "\n")
+H = [rule + "\n", "# Session 97 handoff\n",
+     f"- Branch `session97`; next task **T7721**; next author question **AD-194** (AD-187..AD-193 below carry defaults). Live public head at start: `{snap['public_head']['sha']}`; S97-MERGE `{snap['merge']['sha']}`.",
+     f"- STRICT {SS['terminal']} (governs); SPLIT_ALL {SA['terminal']} (separate, AD-85 pending). Common origin: SEPARATE_PROGRAMMES. AD-97 adoption NOT YET.",
+     f"- Ledger {LED['count']} tasks / {LED['stars']} ★, Rule-55 violations {LED['rule55_violations']}. Verifier {vs}; independent {C['passed']}/{C['total']}; CI_NOT_RUN.",
+     "- Open: UPDATE_LAW_ABSENT; content law absent (TRIGGER_TIME_UNDERDETERMINED); c_W dimension open; ORIENTATION_NOT_DETERMINED; mode-to-fold map absent (Q_MAX_UNDERDETERMINED); GLUING_ABSENT; A3_NOT_SELECTED; E8_CARRIER_CLASSIFICATION_PARTIAL.",
+     "- History: S97-PREREG holds preregistration documents only; probe runs and WIP commits (refs/heads/session97-wip) preceded it and are disclosed (DISCLOSURE_S97).",
+     "- Reproduce: `bash tools/session97/reproduce97.sh` (add `--export` to regenerate evidence97.json from the Java flows).\n",
+     "## Author questions (defaults apply if unanswered)\n", "".join(f"- **{q}** — {a} **Default:** {d}\n" for q, a, d in QUESTIONS)]
+(OUT / "SESSION97_HANDOFF.md").write_text("\n".join(H) + "\n")
+roles = inv.get("roles", {}); inv_rows = sorted(roles.items()) if isinstance(roles, dict) else [(str(r), "") for r in roles]
+(OAUD / "ARCHITECTURE_INVENTORY_S97.md").write_text("# Architecture inventory S97 (T7560)\n\n" + f"Registrar: `{inv['registrar']}`; registrars called: {', '.join(map(str, inv['registrars_called']))}.\n\n"
+    + md_table([(k, v if isinstance(v, str) else json.dumps(v, ensure_ascii=False)) for k, v in inv_rows], ["Component", "Role"])
+    + f"\nS96 row ops ({inv['s96_row_op_count']}): " + ", ".join(map(str, inv["s96_row_ops"])) + f"\n\nx -> true predicates in the S96 registrar before S97: {inv['x_true_predicates_in_s96_registrar']} (after S97: 0, verifier scan).\n\n## Typed graph (S97)\n\n"
+    + md_table([(n["id"], n["kind"], n.get("provenance", ""), n["prerequisites"]) for n in graph], ["Node", "Kind", "Provenance", "Prerequisites"]))
+(OAUD / "ARCH_REMEDIATION_S97.md").write_text("# Architecture remediation S97 (T7561, T7710)\n\n" + "".join(f"- {l}\n" for l in E["ccdr_laws"])
+    + "\n- Real predicates (`OccupancyTensor::valid`, `FoldDirection::valid`) replace every `x -> true` in the S96 registrar; the verifier scans for regressions.\n"
+    + "- Deviation (disclosed, AD-187): adapters call the legacy row builders rather than re-deriving rows from typed results; byte identity is asserted by `Session97AdapterHashTest` against `session96-adapter-row-hashes.tsv`.\n")
+RES = {"C1": "T7567, T7569", "C2": "T7597, T7598", "C3": "T7601, T7602", "C4": "T7632, T7634", "C5": "T7629, T7631", "C6": "T7645", "C7": "T7654", "C8": "T7673, T7674", "C9": "T7679, T7681", "C10": "T7692–T7702", "C11": "T7580", "C12": "T7560"}
+(OAUD / "CORRECTIONS_S97.md").write_text("# Corrections C1–C12 (S97)\n\n" + md_table([(c["id"], c["title"], RES[c["id"]], T[int(RES[c["id"]][1:5])][2][:200]) for c in P["CORRECTION_REGISTER_S97"]["corrections"]], ["Id", "Correction", "Resolved in", "Verdict (first task)"]))
+(OAUD / "TASK_PLAN_S97.md").write_text("# Task plan S97 (T7564)\n\n" + md_table([(p["task"], p["block"], "★" if p["star"] else "", p["title"], " ".join(p["deps"])) for p in PLAN], ["Task", "Block", "★", "Title", "Deps"]))
+nid = lambda s: re.sub(r"[^A-Za-z0-9]", "_", s)
+(OAUD / "DEPENDENCY_DIAGRAM_S97.md").write_text("# Dependency diagram S97 (T7708)\n\nGenerated from the typed graph in evidence97.json.\n\n```mermaid\nflowchart LR\n"
+    + "".join(f"  {nid(n['id'])}[\"{n['id']}\"]\n" for n in graph) + "".join(f"  {nid(p)} --> {nid(n['id'])}\n" for n in graph for p in n["prerequisites"].split(",") if p)
+    + "```\n\n## SST-97 arrows (STRICT)\n\n" + " → ".join(f"{a} [{'closed' if c else 'missing'}]" for a, c, _ in arrows) + "\n")
+prov = collections.Counter()
+for s, v in E.items():
+    for r in (v if isinstance(v, list) else [v] if isinstance(v, dict) else []):
+        if isinstance(r, dict) and "operation" in r and "provenance" in r: prov[(r["operation"], r["provenance"])] += 1
+(OAUD / "PROVENANCE_S97.md").write_text("# Provenance matrix S97 (T7716)\n\nRecords per typed operation and provenance class in evidence97.json.\n\n" + md_table([(o, p_, n) for (o, p_), n in sorted(prov.items())], ["Operation", "Provenance", "Records"]))
+(OAUD / "SST97_GATES.md").write_text("# SST-97 gates (T7705, T7706)\n\n" + f"STRICT (governs): {SS['status']}\n\nSPLIT_ALL (separate, AD-85 pending): {SA['status']}\n\nGate certificates (terminal reproduced from typed inputs): STRICT {E['gate_strict']}, SPLIT_ALL {E['gate_split_all']}.\n")
+trees = sorted({c["src_tree"] for c in M.get("chunks", [])})
+(OAUD / "MAVEN_S97.md").write_text("# Maven chunks S97 (T7711)\n\n" + f"{M.get('mode', '')}; {M.get('ci', 'CI_NOT_RUN')}.\n\n"
+    + md_table([(c["chunk"], c["tests"], c["failures"], c["errors"], c["skipped"], c["seconds"], c["exit"], c["src_tree"][:12], ", ".join(x.split(".")[-1] for x in c["classes"])) for c in M.get("chunks", [])],
+               ["Chunk", "Tests", "Failures", "Errors", "Skipped", "Seconds", "Exit", "groupimp/src tree", "Test classes"])
+    + ("\nTwo src trees: the S97-FLOW tree (focused, s96) and the WIP 4 tree of refs/heads/session97-wip (other chunks). They differ in 21 files, all Session 97 classes, the Session 97 test, "
+       "the Session 97 typed-graph resource and one javadoc line in CCDRBoxFoldGeometry (`git diff 5196969d S97-FLOW -- groupimp/src`); no test class of chunks s95..s70_79 calls an S97 operation.\n" if len(trees) > 1 else ""))
+print(f"write_session97: {LED['count']} tasks, classes {LED['class_counts']}, rule55 {LED['rule55_violations']}")

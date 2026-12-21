@@ -4147,4 +4147,52 @@ public final class DAOModuleFlow {
         return foldDirectionLine(m,u).performAlgebraTransfer("CCDRFinitePath.fold-direction-certificate");
     }
     // Session 96 typed flows END
+    // Session 97 typed flows BEGIN
+    /** Runs CCDRFinitePath.op on a vector input through MathTool and checks the result against the Session 97 typed graph (declared output type). */
+    public static <T> T typed97(ConcreteMathematics m,String op,RationalVector v) {
+        mathematics.jordan.Session97TypedGraph.node(op);
+        IAlgebraFlow<T> f=m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath."+op);
+        return mathematics.jordan.Session97TypedGraph.checkOutput(op,f.<T>collectAlgebraItems().get(0).getResult());
+    }
+    public static mathematics.topology.ChiDimensionResult chiDimension97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-chi-dimension",v); }
+    public static mathematics.topology.OccupancyTensorResult occupancyBranch97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-occupancy-branch",v); }
+    public static mathematics.topology.WeylDecompositionResult weylSplit97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-weyl-eb-split",v); }
+    public static mathematics.topology.KasnerClassificationResult kasner97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-kasner-classify",v); }
+    public static mathematics.topology.TidalOperatorResult tidal97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-tidal-operator",v); }
+    public static mathematics.topology.UpdateOperatorResult bianchi1Flow97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-bianchi1-flow",v); }
+    public static mathematics.topology.InstabilityEigenspaceResult instability97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-instability-eigenspace",v); }
+    public static mathematics.topology.ModeDirectionResult dynamicsTheorem97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-dynamics-theorem",v); }
+    public static mathematics.topology.SignReconciliationResult signReconcile97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-sign-reconcile",v); }
+    public static mathematics.topology.TriggerTimeResult trigger97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-trigger-predicate",v); }
+    public static mathematics.topology.QuotientLawResult quotient97(ConcreteMathematics m,String op,RationalVector v) { return typed97(m,op,v); }
+    /** Typed chain: vector -&gt; fold-bianchi1-flow (UpdateOperatorResult) -&gt; fold-event-rank (EventRankResult). */
+    public static mathematics.topology.EventRankResult eventRank97(ConcreteMathematics m,RationalVector p) {
+        IAlgebraFlow<mathematics.topology.EventRankResult> f=m.flow(m.finiteVectors,Collections.singletonList(p)).performAlgebraTransfer("CCDRFinitePath.fold-bianchi1-flow").performAlgebraTransfer("CCDRFinitePath.fold-event-rank");
+        return mathematics.jordan.Session97TypedGraph.checkOutput("fold-event-rank",f.<mathematics.topology.EventRankResult>collectAlgebraItems().get(0).getResult());
+    }
+    public static mathematics.topology.SequentialDirectResult directVsSequential97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-direct-vs-sequential",v); }
+    public static mathematics.topology.AvalancheResult avalanche97(ConcreteMathematics m,RationalVector v) { return typed97(m,"fold-avalanche",v); }
+    /** Typed chain: complex index -&gt; GraphHolonomyStar(K).complex -&gt; q-kato-transport / q-descent-object. */
+    public static <T> T graph97(ConcreteMathematics m,java.math.BigInteger complex,String op) {
+        mathematics.jordan.Session97TypedGraph.node(op);
+        IAlgebraFlow<T> f=m.flow(m.naturals,Collections.singletonList(complex)).performAlgebraTransfer("GraphHolonomyStar(K).complex").performAlgebraTransfer(op);
+        return mathematics.jordan.Session97TypedGraph.checkOutput(op,f.<T>collectAlgebraItems().get(0).getResult());
+    }
+    /** Typed chain: star index -&gt; ReductiveIncidenceInvariant(Q).star -&gt; a3-mumford-certificate / a3-hn-filtration. */
+    public static <T> T star97(ConcreteMathematics m,java.math.BigInteger star,String op) {
+        mathematics.jordan.Session97TypedGraph.node(op);
+        IAlgebraFlow<T> f=m.flow(m.naturals,Collections.singletonList(star)).performAlgebraTransfer("ReductiveIncidenceInvariant(Q).star").performAlgebraTransfer(op);
+        return mathematics.jordan.Session97TypedGraph.checkOutput(op,f.<T>collectAlgebraItems().get(0).getResult());
+    }
+    public static mathematics.jordan.QTransportResult qTransportCensus97(ConcreteMathematics m) { return typed97(m,"q-transport-census",new RationalVector()); }
+    public static mathematics.jordan.QDescentResult qIntercomponent97(ConcreteMathematics m) { return typed97(m,"q-intercomponent-probe",new RationalVector()); }
+    public static mathematics.jordan.HNCensusResult a3Audit97(ConcreteMathematics m) { return typed97(m,"a3-selection-audit",new RationalVector()); }
+    public static mathematics.jordan.VinbergCarrierResult e8Carrier97(ConcreteMathematics m,int representative) { return typed97(m,"e8-carrier-closure",new RationalVector(mathematics.numbers.Rational.of(representative))); }
+    /** Typed chain: mode -&gt; sst97-arrow-certificate (SST97Result) -&gt; sst97-gate (Boolean). */
+    public static mathematics.jordan.SST97Result sst97(ConcreteMathematics m,int mode) { return typed97(m,"sst97-arrow-certificate",new RationalVector(mathematics.numbers.Rational.of(mode))); }
+    public static Boolean sst97Gate(ConcreteMathematics m,int mode) {
+        IAlgebraFlow<Boolean> f=m.flow(m.finiteVectors,Collections.singletonList(new RationalVector(mathematics.numbers.Rational.of(mode)))).performAlgebraTransfer("CCDRFinitePath.sst97-arrow-certificate").performAlgebraTransfer("CCDRFinitePath.sst97-gate");
+        return mathematics.jordan.Session97TypedGraph.checkOutput("sst97-gate",f.<Boolean>collectAlgebraItems().get(0).getResult());
+    }
+    // Session 97 typed flows END
 }
