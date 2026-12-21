@@ -1,0 +1,152 @@
+{
+ "session": 98,
+ "record": "S98",
+ "groupimp_tree": "3a4937f950537aff6fc1ea311893d386ad5cd11f",
+ "mode": "mvn -o test (offline, module root groupimp, one JVM at a time, -Xmx5g; Temurin 17.0.21.1, Maven 3.9.11)",
+ "ci": "CI_NOT_RUN",
+ "complete": true,
+ "chunks": [
+  {
+   "chunk": "focused",
+   "selector": "Session98CriticalDerivationTest,Session98AdapterHashTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+   "tests": 12,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 209,
+   "exit": 0,
+   "classes": [
+    "algebra.concrete.Session98AdapterHashTest",
+    "mathematics.ConcreteAlgebrasTest",
+    "mathematics.jordan.Session98CriticalDerivationTest"
+   ]
+  },
+  {
+   "chunk": "s97",
+   "selector": "Session97CriticalDerivationTest,Session97AdapterHashTest",
+   "tests": 10,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 362,
+   "exit": 0,
+   "classes": [
+    "algebra.concrete.Session97AdapterHashTest",
+    "mathematics.jordan.Session97CriticalDerivationTest"
+   ]
+  },
+  {
+   "chunk": "s96",
+   "selector": "Session96CriticalDerivationTest",
+   "tests": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 617,
+   "exit": 0,
+   "classes": [
+    "mathematics.jordan.Session96CriticalDerivationTest"
+   ]
+  },
+  {
+   "chunk": "s95",
+   "selector": "Session95CriticalDerivationTest",
+   "tests": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 114,
+   "exit": 0,
+   "classes": [
+    "mathematics.jordan.Session95CriticalDerivationTest"
+   ]
+  },
+  {
+   "chunk": "s94",
+   "selector": "Session94CriticalDerivationTest",
+   "tests": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 414,
+   "exit": 0,
+   "classes": [
+    "mathematics.jordan.Session94CriticalDerivationTest"
+   ]
+  },
+  {
+   "chunk": "s88_93",
+   "selector": "Session88CriticalDerivationTest,Session89CriticalDerivationTest,Session90CriticalDerivationTest,Session91CriticalDerivationTest,Session92CriticalDerivationTest,Session93CriticalDerivationTest",
+   "tests": 42,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 261,
+   "exit": 0,
+   "classes": [
+    "mathematics.jordan.Session88CriticalDerivationTest",
+    "mathematics.jordan.Session89CriticalDerivationTest",
+    "mathematics.jordan.Session90CriticalDerivationTest",
+    "mathematics.jordan.Session91CriticalDerivationTest",
+    "mathematics.jordan.Session92CriticalDerivationTest",
+    "mathematics.jordan.Session93CriticalDerivationTest"
+   ]
+  },
+  {
+   "chunk": "s80_86",
+   "selector": "Session80CriticalDerivationTest,Session81CriticalDerivationTest,Session82CriticalDerivationTest,Session83CriticalDerivationTest,Session84CriticalDerivationTest,Session85CriticalDerivationTest,Session86CriticalDerivationTest",
+   "tests": 57,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 414,
+   "exit": 0,
+   "classes": [
+    "mathematics.jordan.Session80CriticalDerivationTest",
+    "mathematics.jordan.Session81CriticalDerivationTest",
+    "mathematics.jordan.Session82CriticalDerivationTest",
+    "mathematics.jordan.Session83CriticalDerivationTest",
+    "mathematics.jordan.Session84CriticalDerivationTest",
+    "mathematics.jordan.Session85CriticalDerivationTest",
+    "mathematics.jordan.Session86CriticalDerivationTest"
+   ]
+  },
+  {
+   "chunk": "s70_79",
+   "selector": "Session70CriticalDerivationTest,Session71CriticalDerivationTest,Session72CriticalDerivationTest,Session73CriticalDerivationTest,Session74CriticalDerivationTest,Session75CriticalDerivationTest,Session76CriticalDerivationTest,Session77CriticalDerivationTest,Session78CriticalDerivationTest,Session79CriticalDerivationTest",
+   "tests": 69,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "seconds": 243,
+   "exit": 0,
+   "classes": [
+    "mathematics.jordan.Session70CriticalDerivationTest",
+    "mathematics.jordan.Session71CriticalDerivationTest",
+    "mathematics.jordan.Session72CriticalDerivationTest",
+    "mathematics.jordan.Session73CriticalDerivationTest",
+    "mathematics.jordan.Session74CriticalDerivationTest",
+    "mathematics.jordan.Session75CriticalDerivationTest",
+    "mathematics.jordan.Session76CriticalDerivationTest",
+    "mathematics.jordan.Session77CriticalDerivationTest",
+    "mathematics.jordan.Session78CriticalDerivationTest",
+    "mathematics.jordan.Session79CriticalDerivationTest"
+   ]
+  },
+  {
+   "chunk": "all1880",
+   "selector": "ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues",
+   "tests": 1,
+   "failures": 0,
+   "errors": 1,
+   "skipped": 0,
+   "seconds": 7,
+   "exit": 1,
+   "classes": [
+    "mathematics.ConcreteAlgebrasTest"
+   ],
+   "known_issue": "pre-existing NullPointerException (Map.get(...) null before .split) documented since S91; reproduced in this session on the S97-FINAL groupimp tree at ConcreteAlgebrasTest:516; at line 520 on S98 because the S98 skip list adds 4 lines; not introduced by S98"
+  }
+ ],
+ "missing": []
+}

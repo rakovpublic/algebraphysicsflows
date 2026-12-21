@@ -1,0 +1,74 @@
+# op id	signature	implementation
+CCDRFinitePath.fold-bifurcation-adm	Vec(Q) -> BifurcationResult	groupimp/src/main/java/mathematics/topology/CompactificationRankTheory.java
+CCDRFinitePath.fold-bifurcation-occupancy	Vec(Q) -> StabilityOperatorResult	groupimp/src/main/java/mathematics/topology/OccupancyHessianAnalysis.java
+CCDRFinitePath.fold-bifurcation-cluster	Vec(Q) -> BifurcationResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+CCDRFinitePath.fold-rank-theorem	Vec(Q) -> RankTheoremResult	groupimp/src/main/java/mathematics/topology/CompactificationRankTheory.java
+CCDRFinitePath.fold-kk-reduce	Vec(Q) -> CarrierTransitionResult	groupimp/src/main/java/mathematics/topology/KaluzaKleinReduction.java
+CCDRFinitePath.fold-nu-bridge	Vec(Q) -> NuTriggerBridgeResult	groupimp/src/main/java/mathematics/topology/RunningVacuumBridge.java
+CCDRFinitePath.fold-cascade-recurrence	Vec(Q) -> CascadeResult	groupimp/src/main/java/mathematics/topology/CascadeRecurrence.java
+CCDRFinitePath.sm-deformation-comparator	Vec(Q) -> DeformationResult	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+CCDRFinitePath.sm-deformation-native	Vec(Q) -> DeformationResult	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+CCDRFinitePath.q-extension-uniqueness	Vec(Q) -> DeformationResult	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+CCDRFinitePath.q-shared-vertex-morphism	Vec(Q) -> QMorphismResult	groupimp/src/main/java/mathematics/jordan/QStarStructureAnalysis.java
+CCDRFinitePath.q-groupoid-holonomy	Vec(Q) -> QMorphismResult	groupimp/src/main/java/mathematics/jordan/QStarStructureAnalysis.java
+CCDRFinitePath.a3-star71-analysis	Vec(Q) -> StarAnalysisResult	groupimp/src/main/java/mathematics/jordan/QStarStructureAnalysis.java
+CCDRFinitePath.a3-native-selector	Vec(Q) -> StarAnalysisResult	groupimp/src/main/java/mathematics/jordan/QStarStructureAnalysis.java
+CCDRFinitePath.a3-finite-map	Vec(Q) -> StarAnalysisResult	groupimp/src/main/java/mathematics/jordan/QStarStructureAnalysis.java
+CCDRFinitePath.e8-carrier-subalgebra	Vec(Q) -> EmbeddingResult	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+CCDRFinitePath.e8-carrier-branching	Vec(Q) -> BranchingResult	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+CCDRFinitePath.e8-g0-conjugacy	Vec(Q) -> ConjugacyResult	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+CCDRFinitePath.e8-sm-chain	Vec(Q) -> EmbeddingResult	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+CCDRFinitePath.fold-index-free-quotient	Vec(Q) -> IndexResult	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+CCDRFinitePath.fold-index-boundary	Vec(Q) -> IndexResult	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+CCDRFinitePath.fold-index-family	Vec(Q) -> IndexResult	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+CCDRFinitePath.sm-anomaly-derived	Vec(Q) -> AnomalyResult	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+CCDRFinitePath.sst98-inputs	Vec(Q) -> SST98Inputs	groupimp/src/main/java/mathematics/jordan/Session98Pipeline.java
+CCDRFinitePath.sst98-arrow-certificate	SST98Inputs -> SST98Result	groupimp/src/main/java/mathematics/jordan/Session98Integration.java
+CCDRFinitePath.sst98-split-all	SST98Inputs -> SST98Result	groupimp/src/main/java/mathematics/jordan/Session98Integration.java
+CCDRFinitePath.sst98-fixture-gate	SST98Inputs -> SST98Result	groupimp/src/main/java/mathematics/jordan/Session98Integration.java
+CCDRFinitePath.sst98-gate	SST98Result -> Boolean	groupimp/src/main/java/mathematics/jordan/Session98Integration.java
+SpinAtlas(Q).post-fold-spin-support	Vec(Q) -> ExtensionResult	groupimp/src/main/java/mathematics/jordan/AlgebraExtensionScopes.java
+MatrixLie(Q).carrier-embedding-branching	N -> ExtensionResult	groupimp/src/main/java/mathematics/jordan/AlgebraExtensionScopes.java
+FiniteDiracModuli(Q(i)).derived-carrier-constraints	Vec(Q) -> ExtensionResult	groupimp/src/main/java/mathematics/jordan/AlgebraExtensionScopes.java
+LocalBRSTComplex(Q).derived-mixed-anomaly	N -> AnomalyResult	groupimp/src/main/java/mathematics/jordan/AlgebraExtensionScopes.java
+ReductiveIncidenceInvariant(Q).kempf-certification-scope	ReductiveIncidenceInvariant(Q) -> ExtensionResult	groupimp/src/main/java/mathematics/jordan/AlgebraExtensionScopes.java
+TannakianReconstruction(Q(i)).native-descent-scope	Vec(Q) -> ExtensionResult	groupimp/src/main/java/mathematics/jordan/AlgebraExtensionScopes.java
+EquivariantBifurcation(Q).symmetric-standard-family	N -> EquivariantBifurcation(Q)	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).kasner-circle-tidal-family	Vec(Q) -> EquivariantBifurcation(Q)	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).operator-family	Vec(Q) -> EquivariantBifurcation(Q)	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).spectral-decomposition	EquivariantBifurcation(Q) x Q -> SpectralDecompositionResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).isotypic-decomposition	EquivariantBifurcation(Q) -> IsotypicResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).isotropy-lattice	EquivariantBifurcation(Q) -> IsotropyResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).spectral-flow	EquivariantBifurcation(Q) x Vec(Q) -> SpectralFlowResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).morse-index	EquivariantBifurcation(Q) x Vec(Q) -> MorseIndexResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).crossing-classify	EquivariantBifurcation(Q) x Q -> CrossingResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).persistence	EquivariantBifurcation(Q) x Vec(Q) -> PersistenceResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).linear-only-branching	EquivariantBifurcation(Q) -> BifurcationResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).symmetric-standard-branching	N -> BifurcationResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).symmetric-standard-lyapunov-schmidt	N x N -> BifurcationResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+EquivariantBifurcation(Q).symmetric-standard-admissibility	N -> BifurcationResult	groupimp/src/main/java/mathematics/linear/EquivariantBifurcationTheory.java
+SpectralTripleDeformation(Q).two-point-problem	Q -> SpectralTripleDeformation(Q)	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+SpectralTripleDeformation(Q).algebra-problem	N -> SpectralTripleDeformation(Q)	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+SpectralTripleDeformation(Q).representation-problem	N -> SpectralTripleDeformation(Q)	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+SpectralTripleDeformation(Q).deformation-cohomology	SpectralTripleDeformation(Q) -> DeformationResult	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+SpectralTripleDeformation(Q).hochschild-cohomology	SpectralTripleDeformation(Q) -> DeformationResult	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+SpectralTripleDeformation(Q).representation-deformation	SpectralTripleDeformation(Q) -> DeformationResult	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+SpectralTripleDeformation(Q).separability-certificate	SpectralTripleDeformation(Q) -> DeformationResult	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+SpectralTripleDeformation(Q).q-carrier-deformation	Vec(Q) -> DeformationResult	groupimp/src/main/java/mathematics/linear/SpectralTripleDeformationTheory.java
+ExceptionalLieRepresentation(Q).exceptional-type	N -> ExceptionalLieRepresentation(Q)	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+ExceptionalLieRepresentation(Q).lie-dimension	ExceptionalLieRepresentation(Q) -> N	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+ExceptionalLieRepresentation(Q).jacobi-certificate	ExceptionalLieRepresentation(Q) -> ExceptionalRepresentationResult	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+ExceptionalLieRepresentation(Q).highest-weight-module	ExceptionalLieRepresentation(Q) x Vec(Q) -> ExceptionalRepresentationResult	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+ExceptionalLieRepresentation(Q).weyl-dimension	ExceptionalLieRepresentation(Q) x Vec(Q) -> Q	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+ExceptionalLieRepresentation(Q).fundamental-of-dimension	ExceptionalLieRepresentation(Q) x N -> Vec(Q)	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+ExceptionalLieRepresentation(Q).carrier-subalgebra	ExceptionalLieRepresentation(Q) x N -> EmbeddingResult	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+ExceptionalLieRepresentation(Q).carrier-branching	ExceptionalLieRepresentation(Q) x N -> BranchingResult	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+ExceptionalLieRepresentation(Q).carrier-classification	ExceptionalLieRepresentation(Q) x N -> ConjugacyResult	groupimp/src/main/java/mathematics/jordan/ExceptionalLieAlgorithms.java
+EquivariantIndex(Q).figure-eight-cover	N -> EquivariantIndex(Q)	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+EquivariantIndex(Q).graph-geometry	Vec(Q) -> EquivariantIndex(Q)	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+EquivariantIndex(Q).graph-with-action	Vec(Q) -> EquivariantIndex(Q)	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+EquivariantIndex(Q).graph-with-boundary	Vec(Q) -> EquivariantIndex(Q)	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+EquivariantIndex(Q).dirac-index	EquivariantIndex(Q) -> IndexResult	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+EquivariantIndex(Q).equivariant-index	EquivariantIndex(Q) -> IndexResult	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+EquivariantIndex(Q).eta-boundary	EquivariantIndex(Q) x Vec(Q) -> IndexResult	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java
+EquivariantIndex(Q).spectral-flow-index	EquivariantBifurcation(Q) x Vec(Q) -> IndexResult	groupimp/src/main/java/mathematics/topology/EquivariantIndexTheory.java

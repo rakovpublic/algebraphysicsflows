@@ -1,0 +1,43 @@
+# Session 98 typed graph: id	kind	family	algebra	input_type	output_type	prerequisites	rule
+fold-rank-theorem	OP	rank	CCDRFinitePath	RationalVector	RankTheoremResult	-	R1-R4 structural; identification lemmas NOT_IDENTIFIED
+fold-bifurcation-adm	OP	bifurcation	CCDRFinitePath	RationalVector	BifurcationResult	fold-rank-theorem	linear-only (no native nonlinear ADM equation)
+fold-bifurcation-cluster	OP	bifurcation	CCDRFinitePath	RationalVector	BifurcationResult	fold-rank-theorem	S_n tied-cluster equivariant branching (DECLARED test family)
+fold-bifurcation-occupancy	OP	bifurcation	CCDRFinitePath	RationalVector	StabilityOperatorResult	-	occupancy Hessian with branch and norm provenance
+fold-kk-reduce	OP	carrier	CCDRFinitePath	RationalVector	CarrierTransitionResult	fold-rank-theorem	K_{d,m} -> K_{d-1,m+1} SOURCE_CONDITIONAL
+fold-index-family	OP	index	CCDRFinitePath	RationalVector	IndexResult	fold-kk-reduce	INDEX_FAMILY_NOT_DEFINED
+fold-nu-bridge	OP	trigger	CCDRFinitePath	RationalVector	NuTriggerBridgeResult	fold-kk-reduce	symbolic nu only
+fold-cascade-recurrence	OP	cascade	CCDRFinitePath	RationalVector	CascadeResult	fold-kk-reduce,fold-nu-bridge	declared selection never closes
+q-shared-vertex-morphism	OP	q	CCDRFinitePath	RationalVector	QMorphismResult	-	no clique closure
+q-groupoid-holonomy	OP	q	CCDRFinitePath	RationalVector	QMorphismResult	q-shared-vertex-morphism	holonomy on certified graph
+q-extension-uniqueness	OP	deformation	CCDRFinitePath	RationalVector	DeformationResult	q-shared-vertex-morphism	Q_EXTENSION_NOT_DEFINED
+a3-star71-analysis	OP	a3	CCDRFinitePath	RationalVector	StarAnalysisResult	-	reads registered closures-95
+a3-native-selector	OP	a3	CCDRFinitePath	RationalVector	StarAnalysisResult	a3-star71-analysis	invariant is not a selector
+a3-finite-map	OP	a3	CCDRFinitePath	RationalVector	StarAnalysisResult	a3-star71-analysis	A3 -> finite NOT_DERIVED
+sm-deformation-comparator	OP	deformation	CCDRFinitePath	RationalVector	DeformationResult	-	comparator only
+sm-deformation-native	OP	deformation	CCDRFinitePath	RationalVector	DeformationResult	a3-finite-map	native finite triple required
+e8-carrier-subalgebra	OP	exceptional	CCDRFinitePath	RationalVector	EmbeddingResult	-	types from invariants
+e8-carrier-branching	OP	exceptional	CCDRFinitePath	RationalVector	BranchingResult	e8-carrier-subalgebra	torus branching of 248
+e8-g0-conjugacy	OP	exceptional	CCDRFinitePath	RationalVector	ConjugacyResult	-	bounded search cap 4000
+e8-sm-chain	OP	exceptional	CCDRFinitePath	RationalVector	EmbeddingResult	e8-carrier-subalgebra,e8-carrier-branching	chirality from self-conjugacy; no hypercharge
+fold-index-free-quotient	OP	index	CCDRFinitePath	RationalVector	IndexResult	fold-kk-reduce	INDEX_ACTION_NOT_DEFINED without native action
+fold-index-boundary	OP	index	CCDRFinitePath	RationalVector	IndexResult	fold-kk-reduce	BOUNDARY_INDEX_NOT_DEFINED
+sm-anomaly-derived	OP	index	CCDRFinitePath	RationalVector	AnomalyResult	e8-carrier-branching	derived weights only
+sst98-inputs	ORCH	integration	CCDRFinitePath	RationalVector	SST98Inputs	-	same-run MathTool pipeline
+sst98-arrow-certificate	ORCH	integration	CCDRFinitePath	SST98Inputs	SST98Result	sst98-inputs	STRICT
+sst98-split-all	ORCH	integration	CCDRFinitePath	SST98Inputs	SST98Result	sst98-inputs	SPLIT_ALL (separate)
+sst98-fixture-gate	ORCH	integration	CCDRFinitePath	SST98Inputs	SST98Result	sst98-inputs	FIXTURE (tests only; Rule 164)
+sst98-gate	ORCH	integration	CCDRFinitePath	SST98Result	Boolean	sst98-arrow-certificate	admissible and reproducible
+EquivariantBifurcation(Q).symmetric-standard-family	ALGEBRA_OP	bifurcation	EquivariantBifurcation(Q)	BigInteger	EquivariantOperatorFamily	-	declared S_n family
+EquivariantBifurcation(Q).spectral-flow	ALGEBRA_OP	bifurcation	EquivariantBifurcation(Q)	EquivariantOperatorFamily	SpectralFlowResult	EquivariantBifurcation(Q).symmetric-standard-family	signed flow
+EquivariantBifurcation(Q).isotropy-lattice	ALGEBRA_OP	bifurcation	EquivariantBifurcation(Q)	EquivariantOperatorFamily	IsotropyResult	EquivariantBifurcation(Q).symmetric-standard-family	isotropy lattice
+SpectralTripleDeformation(Q).two-point-problem	ALGEBRA_OP	deformation	SpectralTripleDeformation(Q)	Rational	DeformationProblem	-	declared toy
+SpectralTripleDeformation(Q).deformation-cohomology	ALGEBRA_OP	deformation	SpectralTripleDeformation(Q)	DeformationProblem	DeformationResult	SpectralTripleDeformation(Q).two-point-problem	H^0, H^1, H^2
+ExceptionalLieRepresentation(Q).exceptional-type	ALGEBRA_OP	exceptional	ExceptionalLieRepresentation(Q)	BigInteger	ExceptionalLieData	-	G2/F4/E8
+ExceptionalLieRepresentation(Q).jacobi-certificate	ALGEBRA_OP	exceptional	ExceptionalLieRepresentation(Q)	ExceptionalLieData	ExceptionalRepresentationResult	ExceptionalLieRepresentation(Q).exceptional-type	all triples
+EquivariantIndex(Q).figure-eight-cover	ALGEBRA_OP	index	EquivariantIndex(Q)	BigInteger	IndexProblem	-	free deck action
+EquivariantIndex(Q).equivariant-index	ALGEBRA_OP	index	EquivariantIndex(Q)	IndexProblem	IndexResult	EquivariantIndex(Q).figure-eight-cover	regular representation
+EquivariantBifurcation(Q).isotypic-decomposition	ALGEBRA_OP	bifurcation	EquivariantBifurcation(Q)	EquivariantOperatorFamily	IsotypicResult	EquivariantBifurcation(Q).symmetric-standard-family	character projectors
+SpectralTripleDeformation(Q).algebra-problem	ALGEBRA_OP	deformation	SpectralTripleDeformation(Q)	BigInteger	DeformationProblem	-	named finite algebra (ALGEBRA_HOCHSCHILD)
+SpectralTripleDeformation(Q).hochschild-cohomology	ALGEBRA_OP	deformation	SpectralTripleDeformation(Q)	DeformationProblem	DeformationResult	SpectralTripleDeformation(Q).algebra-problem	HH^1, HH^2
+SpectralTripleDeformation(Q).representation-problem	ALGEBRA_OP	deformation	SpectralTripleDeformation(Q)	BigInteger	DeformationProblem	-	named finite algebra (REPRESENTATION)
+SpectralTripleDeformation(Q).representation-deformation	ALGEBRA_OP	deformation	SpectralTripleDeformation(Q)	DeformationProblem	DeformationResult	SpectralTripleDeformation(Q).representation-problem	H^1(A, End H)

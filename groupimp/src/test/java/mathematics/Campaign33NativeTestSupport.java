@@ -39,6 +39,7 @@ public final class Campaign33NativeTestSupport {
                 if(n.equals("flat-torus"))a=v(1,-1);
                 if(n.equals("scalar-curvature-at")||n.equals("heat-densities-at"))b=v(0,1,2);
                 if(n.equals("chart-area-over-pi"))b=BigInteger.ZERO;
+                if(n.equals("post-fold-spin-support"))a=rv(q(5),r(-1,2),r(1,2),r(1,2),r(1,2),q(1),q(0)); // Session 98 extension: [d, p_1..p_(d-1), s, axes]
             }
             if(owner==m.superAtlases){
                 if(n.equals("berezinian-at"))b=v(0,2);

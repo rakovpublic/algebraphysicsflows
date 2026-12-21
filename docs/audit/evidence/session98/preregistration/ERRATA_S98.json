@@ -1,0 +1,40 @@
+{
+ "task": "T7726",
+ "errata": [
+  {
+   "id": "E18",
+   "location": "docs/audit/ARCHITECTURE_INVENTORY_S97.md",
+   "finding": "component table iterates a string character by character (one row per letter)",
+   "consequence": "S97 inventory unusable as an architecture record",
+   "repair": "T7730 regenerates ARCHITECTURE_INVENTORY_S98.md with a well-formedness test (>= 6 non-empty cells per row)"
+  },
+  {
+   "id": "E19",
+   "location": "CCDRFinitePathSession97Operations (sst97-arrow-certificate, sst97-gate) -> Session97Integration.standardInputs()",
+   "finding": "the gate builds fixed sample inputs internally (Kasner p = (-2/7, 3/7, 6/7), fixture occupancy)",
+   "consequence": "S97 '0/9 arrows' is a fixture census, not a pipeline result",
+   "repair": "T7871-T7878: SST98Inputs assembled from same-run MathTool results with op ids and hashes; standardInputs() kept as FIXTURE for tests (sst98-fixture-gate)"
+  },
+  {
+   "id": "E20",
+   "location": "FoldEventRankAnalysis.avalanche",
+   "finding": "one (chi0, f, gamma) fixture for all stages, immediate re-trigger, implicit shortest-extent selection",
+   "consequence": "the avalanche is not stage-indexed and carries an undeclared selection premise",
+   "repair": "T7796-T7810: fold-cascade-recurrence with stage-indexed symbolic f_i, gamma_i, r_i = A_pre/A_post, declared selection rule, three timing branches; fold-avalanche becomes a deprecated adapter"
+  },
+  {
+   "id": "E21",
+   "location": "session97.bundle / MAVEN_S97.json",
+   "finding": "refs/heads/session97-wip (5196969d) absent from the bundle; Maven chunks s95..s70_79 ran on the WIP-4 source tree",
+   "consequence": "verify_session97 148/149 from the bundle; regression evidence not reproducible from the bundle",
+   "repair": "T7725 reruns the S97 chunks on the S97-FINAL tree; S98 bundle includes session97-wip; all S98 chunks run on the S98-FINAL groupimp tree (Rule 169)"
+  },
+  {
+   "id": "E22",
+   "location": "S97 KasnerBianchiModel.update (T7597/T7598: full-state spectrum t*lambda in {0 (x3), -1 (x2), -2 (x1)})",
+   "finding": "the full state operator was taken as the block [[0, I], [0, A]]; with the derived variables (delta beta, delta h = t delta H) in log time the autonomous system is [[0, I], [0, I + A]] = [[0, I], [0, -p 1^T]]",
+   "consequence": "the S97 six-mode full-state spectrum is not derived; the A-spectrum and the constrained q_mode counts stand",
+   "repair": "T7753-T7755 (C19)"
+  }
+ ]
+}

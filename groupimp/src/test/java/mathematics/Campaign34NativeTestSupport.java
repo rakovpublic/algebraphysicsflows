@@ -93,6 +93,7 @@ public final class Campaign34NativeTestSupport {
                 if(n.equals("solve-graded-plus")||n.equals("solve-graded-minus")){a=toyAlgebra();b=toyUGamma();}
                 if(n.equals("epsilon-double-prime"))a=toyGraded();
                 if(n.equals("basis-element"))b=n(0);
+                if(n.equals("derived-carrier-constraints"))a=new RationalVector(new Rational[0]); // Session 98 extension: argument []
             }
             if(owner==m.localBRST){
                 if(n.equals("abelian")){a=n(2);b=v(1,2);}

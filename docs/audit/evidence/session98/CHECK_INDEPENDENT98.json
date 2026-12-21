@@ -1,0 +1,555 @@
+{
+ "session": 98,
+ "checker": "tools/session98/check_independent98.py",
+ "imports": "fractions, itertools, json, sys, time, pathlib (no session modules)",
+ "quick": false,
+ "passed": 109,
+ "total": 109,
+ "checks": [
+  {
+   "check": "R1 witness n=3 max positive",
+   "pass": true,
+   "detail": "(2, 1)"
+  },
+  {
+   "check": "R1 witness n=3 max negative",
+   "pass": true,
+   "detail": "(2, 1)"
+  },
+  {
+   "check": "R1 attainment n=3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R1 witness n=4 max positive",
+   "pass": true,
+   "detail": "(3, 1)"
+  },
+  {
+   "check": "R1 witness n=4 max negative",
+   "pass": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "check": "R1 attainment n=4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R1 witness n=5 max positive",
+   "pass": true,
+   "detail": "(4, 1)"
+  },
+  {
+   "check": "R1 witness n=5 max negative",
+   "pass": true,
+   "detail": "(2, 3)"
+  },
+  {
+   "check": "R1 attainment n=5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R1 witness n=6 max positive",
+   "pass": true,
+   "detail": "(5, 1)"
+  },
+  {
+   "check": "R1 witness n=6 max negative",
+   "pass": true,
+   "detail": "(2, 4)"
+  },
+  {
+   "check": "R1 attainment n=6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R1 witness n=7 max positive",
+   "pass": true,
+   "detail": "(6, 1)"
+  },
+  {
+   "check": "R1 witness n=7 max negative",
+   "pass": true,
+   "detail": "(2, 5)"
+  },
+  {
+   "check": "R1 attainment n=7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R1 witness n=8 max positive",
+   "pass": true,
+   "detail": "(7, 1)"
+  },
+  {
+   "check": "R1 witness n=8 max negative",
+   "pass": true,
+   "detail": "(2, 6)"
+  },
+  {
+   "check": "R1 attainment n=8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R1 witness n=9 max positive",
+   "pass": true,
+   "detail": "(8, 1)"
+  },
+  {
+   "check": "R1 witness n=9 max negative",
+   "pass": true,
+   "detail": "(2, 7)"
+  },
+  {
+   "check": "R1 attainment n=9",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R1 witness n=10 max positive",
+   "pass": true,
+   "detail": "(9, 1)"
+  },
+  {
+   "check": "R1 witness n=10 max negative",
+   "pass": true,
+   "detail": "(2, 8)"
+  },
+  {
+   "check": "R1 attainment n=10",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R1 exhaustive rational box n=3 den=9",
+   "pass": true,
+   "detail": "3 points, 0 violations"
+  },
+  {
+   "check": "R1 exhaustive rational box n=4 den=6",
+   "pass": true,
+   "detail": "28 points, 0 violations"
+  },
+  {
+   "check": "R1 exhaustive rational box n=5 den=4",
+   "pass": true,
+   "detail": "100 points, 0 violations"
+  },
+  {
+   "check": "R1 algebraic lemma: nonnegative Kasner points are trivial",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R2 spectrum n=3",
+   "pass": true,
+   "detail": "(2, 1)"
+  },
+  {
+   "check": "R2 constrained multiplicities n=3",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "check": "R2 spectrum n=4",
+   "pass": true,
+   "detail": "(3, 1)"
+  },
+  {
+   "check": "R2 constrained multiplicities n=4",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "check": "R2 spectrum n=5",
+   "pass": true,
+   "detail": "(4, 1)"
+  },
+  {
+   "check": "R2 constrained multiplicities n=5",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "check": "R2 spectrum n=6",
+   "pass": true,
+   "detail": "(5, 1)"
+  },
+  {
+   "check": "R2 constrained multiplicities n=6",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "check": "R2 spectrum n=7",
+   "pass": true,
+   "detail": "(6, 1)"
+  },
+  {
+   "check": "R2 constrained multiplicities n=7",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "check": "R2 spectrum n=8",
+   "pass": true,
+   "detail": "(7, 1)"
+  },
+  {
+   "check": "R2 constrained multiplicities n=8",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "check": "R2 spectrum n=9",
+   "pass": true,
+   "detail": "(8, 1)"
+  },
+  {
+   "check": "R2 constrained multiplicities n=9",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "check": "R2 spectrum n=10",
+   "pass": true,
+   "detail": "(9, 1)"
+  },
+  {
+   "check": "R2 constrained multiplicities n=10",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "check": "R5 KK map d=5 p=['-1/2', '1/2', '1/2', '1/2'] axis 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=5 p=['-1/2', '1/2', '1/2', '1/2'] axis 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=5 p=['-1/2', '1/2', '1/2', '1/2'] axis 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=5 p=['-1/2', '1/2', '1/2', '1/2'] axis 3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=6 p=['2/5', '2/5', '2/5', '2/5', '-3/5'] axis 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=6 p=['2/5', '2/5', '2/5', '2/5', '-3/5'] axis 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=6 p=['2/5', '2/5', '2/5', '2/5', '-3/5'] axis 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=6 p=['2/5', '2/5', '2/5', '2/5', '-3/5'] axis 3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=6 p=['2/5', '2/5', '2/5', '2/5', '-3/5'] axis 4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=5 p=['5/6', '-1/6', '-1/6', '1/2'] axis 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=5 p=['5/6', '-1/6', '-1/6', '1/2'] axis 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=5 p=['5/6', '-1/6', '-1/6', '1/2'] axis 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=5 p=['5/6', '-1/6', '-1/6', '1/2'] axis 3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=7 p=['1/3', '1/3', '1/3', '1/3', '1/3', '-2/3'] axis 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=7 p=['1/3', '1/3', '1/3', '1/3', '1/3', '-2/3'] axis 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=7 p=['1/3', '1/3', '1/3', '1/3', '1/3', '-2/3'] axis 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=7 p=['1/3', '1/3', '1/3', '1/3', '1/3', '-2/3'] axis 3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=7 p=['1/3', '1/3', '1/3', '1/3', '1/3', '-2/3'] axis 4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 KK map d=7 p=['1/3', '1/3', '1/3', '1/3', '1/3', '-2/3'] axis 5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 p_a lower bound d=5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 p_a lower bound d=6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 p_a lower bound d=7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 p_a lower bound d=8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 p_a lower bound d=9",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 p_a lower bound d=10",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "R5 p_a lower bound d=11",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "nu NO_GO nu=0",
+   "pass": true,
+   "detail": "exponent -1"
+  },
+  {
+   "check": "nu NO_GO nu=1/1000",
+   "pass": true,
+   "detail": "exponent -997/1000"
+  },
+  {
+   "check": "nu NO_GO nu=1/10",
+   "pass": true,
+   "detail": "exponent -7/10"
+  },
+  {
+   "check": "nu NO_GO nu=1/4",
+   "pass": true,
+   "detail": "exponent -1/4"
+  },
+  {
+   "check": "nu NO_GO nu=33/100",
+   "pass": true,
+   "detail": "exponent -1/100"
+  },
+  {
+   "check": "nu exponent sign flips only at nu = 1/3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "S_1 subgroup classes = 1",
+   "pass": true,
+   "detail": "1 classes, 0 axial (two orbits)"
+  },
+  {
+   "check": "S_2 subgroup classes = 2",
+   "pass": true,
+   "detail": "2 classes, 1 axial (two orbits)"
+  },
+  {
+   "check": "S_3 subgroup classes = 4",
+   "pass": true,
+   "detail": "4 classes, 1 axial (two orbits)"
+  },
+  {
+   "check": "S_3 two-orbit (axial for the permutation action) classes = 1, the Z2 class",
+   "pass": true,
+   "detail": "[(2, 3, 2)]"
+  },
+  {
+   "check": "S_4 subgroup classes = 11",
+   "pass": true,
+   "detail": "11 classes, 4 axial (two orbits)"
+  },
+  {
+   "check": "S_5 subgroup classes = 19",
+   "pass": true,
+   "detail": "19 classes, 8 axial (two orbits)"
+  },
+  {
+   "check": "S_6 subgroup classes = 56",
+   "pass": true,
+   "detail": "56 classes, 22 axial (two orbits)"
+  },
+  {
+   "check": "cascade fixture chi (box area ratio A_pre/A_post)",
+   "pass": true,
+   "detail": "['3', '141399/58540', '1272591/354400', '11453319/1336000']"
+  },
+  {
+   "check": "cascade events <= D - 4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "cascade no first event when chi0 < 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "cascade ratio orientation pre/post > 1 for box removal",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "direct vs sequential residue not identified (two models differ)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "HH^1(Q+Q) = 0 (separable)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "HH^1(M2(Q)) = 0 (separable)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "HH^1(dual numbers) = 1 (non-separable)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "trace form nondegenerate: Q+Q, M2(Q); degenerate: dual numbers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "groupoid laws: identities, associativity on identity-on-fibre morphisms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clique closure is not a groupoid law (A~B, B~C does not certify A~C)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E8 positive roots = 120, dimension 8 + 240 = 248",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E8 Frenkel-Kac bracket antisymmetric on all basis pairs",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "E8 Jacobi on the Chevalley spanning set (16 generators x all pairs; ad of generators are derivations => Jacobi everywhere)",
+   "pass": true,
+   "detail": "490048 triples, 0 failures"
+  },
+  {
+   "check": "E8 Jacobi mutant (one structure-constant sign flipped) is detected by the generator test",
+   "pass": true,
+   "detail": "64 failing triples"
+  },
+  {
+   "check": "E8 fundamental Weyl dimensions contain 248 and 3875",
+   "pass": true,
+   "detail": "[248, 3875, 30380, 147250, 2450240, 6696000, 146325270, 6899079264]"
+  },
+  {
+   "check": "E8 248 = 240 x 1 + 1 x 8 (Freudenthal, Weyl orbits)",
+   "pass": true,
+   "detail": "[(240, 1), (1, 8)]"
+  },
+  {
+   "check": "E8 3875 = 2160 x 1 + 240 x 7 + 1 x 35",
+   "pass": true,
+   "detail": "[(2160, 1), (240, 7), (1, 35)]"
+  },
+  {
+   "check": "free Z_1 action on the figure-eight 1-cover: index -k, characters 0 off identity, -1 x Reg",
+   "pass": true,
+   "detail": "(-1, [-1])"
+  },
+  {
+   "check": "free Z_2 action on the figure-eight 2-cover: index -k, characters 0 off identity, -1 x Reg",
+   "pass": true,
+   "detail": "(-2, [-2, 0])"
+  },
+  {
+   "check": "free Z_3 action on the figure-eight 3-cover: index -k, characters 0 off identity, -1 x Reg",
+   "pass": true,
+   "detail": "(-3, [-3, 0, 0])"
+  },
+  {
+   "check": "free Z_4 action on the figure-eight 4-cover: index -k, characters 0 off identity, -1 x Reg",
+   "pass": true,
+   "detail": "(-4, [-4, 0, 0, 0])"
+  },
+  {
+   "check": "free Z_5 action on the figure-eight 5-cover: index -k, characters 0 off identity, -1 x Reg",
+   "pass": true,
+   "detail": "(-5, [-5, 0, 0, 0, 0])"
+  },
+  {
+   "check": "4-cycle index 0 (rotation: 0 x Reg)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "4-cycle reflection Lefschetz number 2 (fixed vertices 0, 2; no fixed edge)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "path P3 bulk index 1",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

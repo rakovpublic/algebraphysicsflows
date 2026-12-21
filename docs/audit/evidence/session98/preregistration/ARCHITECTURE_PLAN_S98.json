@@ -1,0 +1,85 @@
+{
+ "tasks": [
+  "T7731",
+  "T7732"
+ ],
+ "pipeline": "Algebra -> concrete builder / registered operations -> MathTool -> typed flow",
+ "order_AD_194": [
+  "EquivariantBifurcationAlgebra",
+  "SpectralTripleDeformationAlgebra",
+  "ExceptionalLieRepresentationAlgebra",
+  "EquivariantIndexAlgebra"
+ ],
+ "algebras": {
+  "EquivariantBifurcationAlgebra": {
+   "carrier": "EquivariantOperatorFamily (mathematics.linear); nonlinear EquivariantEquationFamily",
+   "field": "equivariantBifurcation",
+   "ops": [
+    "spectral-decomposition",
+    "isotypic-decomposition",
+    "spectral-flow",
+    "morse-index",
+    "crossing-classify",
+    "isotropy-lattice",
+    "axial-subgroups",
+    "equivariant-branching",
+    "lyapunov-schmidt",
+    "persistence",
+    "multi-eigen-admissibility"
+   ],
+   "slice": "ADM operator A = -I - p 1^T with its tie group -> spectral-decomposition -> SpectralDecompositionResult (exact Jordan data)"
+  },
+  "SpectralTripleDeformationAlgebra": {
+   "carrier": "DeformationProblem (mathematics.structures)",
+   "field": "spectralTripleDeformation",
+   "ops": [
+    "d-deformation-complex",
+    "representation-ext1",
+    "embedding-tangent",
+    "q-carrier-constrained",
+    "separability-certificate",
+    "deformation-cohomology"
+   ],
+   "slice": "finite real spectral triple -> d-deformation-complex -> DeformationResult (H^0, H^1, linear problem: unobstructed)"
+  },
+  "ExceptionalLieRepresentationAlgebra": {
+   "carrier": "ExceptionalLieData (mathematics.jordan, wraps Session94Strat E8)",
+   "field": "exceptionalLieRepresentation",
+   "ops": [
+    "structure-constants",
+    "jacobi-verify",
+    "weyl-dimension",
+    "highest-weight-module",
+    "centraliser-type",
+    "subalgebra-from-carrier",
+    "carrier-branching",
+    "g0-invariants"
+   ],
+   "slice": "E8 data -> weyl-dimension / highest-weight-module -> ExceptionalRepresentationResult (248, 3875 multiplicities)"
+  },
+  "EquivariantIndexAlgebra": {
+   "carrier": "IndexProblem (mathematics.topology): finite Z/2-graded spectral geometry with optional native finite action",
+   "field": "equivariantIndex",
+   "ops": [
+    "dirac-index",
+    "equivariant-index",
+    "localisation-check",
+    "eta-invariant",
+    "free-action-theorem",
+    "spectral-flow-index"
+   ],
+   "slice": "finite graph de Rham operator with a free Z_k action -> equivariant-index -> EquivariantIndexResult (character, regular-representation coefficient)"
+  }
+ },
+ "registrar": "CCDRFinitePathSession98Operations.register(this, math) called from CCDRFinitePathAlgebra after the S97 registrar; CCDR registrations delegate lazily to math.<algebra field>",
+ "extensions": {
+  "ReductiveIncidenceInvariantAlgebra": "a3-kempf-scope (Kempf/Hesselink certification scope; model equivalence as hypothesis)",
+  "TannakianReconstructionAlgebra": "multiplicity-provenance",
+  "MatrixLieRepresentationAlgebra": "cartan-weight-branching (exact eigenvalue multiplicities of a Cartan element)",
+  "FiniteDiracModuliAlgebra": "projector-constrained-moduli",
+  "SpinGeometryAlgebra": "torus-spin-structures (count on flat T^n slices of K_{d,m})",
+  "LocalBRSTCohomologyAlgebra": "abelian-anomaly-traces (cubic / mixed-gravitational traces on typed charge data)"
+ },
+ "no_new_GIT_algebra": true,
+ "no_parallel_engine": true
+}

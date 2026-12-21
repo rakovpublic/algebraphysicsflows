@@ -1,0 +1,21 @@
+{
+ "task": "T7733",
+ "common": [
+  "operation",
+  "provenance",
+  "status",
+  "assumptions",
+  "source_quotes",
+  "result_sha256 (SHA-256 of json())"
+ ],
+ "records": {
+  "SpectralDecompositionResult": "eigen data per irreducible factor (minimal polynomial, algebraic/geometric multiplicity, Jordan block sizes)",
+  "BifurcationResult": "q_mode per orientation, E_crit dimension, isotypic data, axial subgroups, nonlinear residual hash or NOT_AVAILABLE, q_fold_candidate, verdict",
+  "RankTheoremResult": "R1-R5 statements, certificates, verdicts; identification lemmas; q_fold provenance HARD_CORE",
+  "CarrierTransitionResult": "spacetime d, spatial n = d-1, exponents before/after, old/new scalar exponents, field-space metric before/after, radius convention, denominator and constraint certificates",
+  "CascadeResult": "stages (symbolic f_i, gamma_i, r_i = A_pre/A_post), selection rule, timing branch, admissibility, bound",
+  "NuTriggerBridgeResult": "nu / nu_bulk provenance, RVM law, continuity, content law, verdict",
+  "IndexResult/EquivariantIndexResult": "ordinary and equivariant index separately; action and lift certificates",
+  "SST98Inputs": "per field: run id, op id, input hash, result hash, provenance, upstream hashes"
+ }
+}

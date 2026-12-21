@@ -505,6 +505,10 @@ public class ConcreteAlgebrasTest {
                 // FiniteSpacetimeExactTest, MandateFiniteDynamicsExactTest, CFSConstrainedExactTest,
                 // FiniteAlgebraFieldActionExactTest. Every added operation has native item/flow coverage.
             }
+            if(algebra==math.equivariantBifurcation || algebra==math.spectralTripleDeformation || algebra==math.exceptionalLieRepresentation || algebra==math.equivariantIndex) {
+                count+=algebra.operations().size();
+                continue; // Session 98 algebras: every operation is dispatched through AlgebraFlow in Session98CriticalDerivationTest.
+            }
             if(algebra==math.crystalLattices || algebra==math.crystalSymmetry || algebra==math.crystalPhysics) {
                 count+=algebra.operations().size();
                 continue; // Crystallography operations: CrystallographyExactTest and CrystallographyNativeTest (every operation natively dispatched).

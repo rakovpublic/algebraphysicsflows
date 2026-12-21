@@ -1,0 +1,866 @@
+{
+ "task": "T7734",
+ "count": 170,
+ "blocks": {
+  "A": 15,
+  "B": 35,
+  "C": 25,
+  "D": 15,
+  "E": 25,
+  "F": 20,
+  "G": 15,
+  "H": 20
+ },
+ "tasks": [
+  {
+   "id": "T7721",
+   "block": "A",
+   "title": "Live repository preflight"
+  },
+  {
+   "id": "T7722",
+   "block": "A",
+   "title": "S97 bundle and release verification"
+  },
+  {
+   "id": "T7723",
+   "block": "A",
+   "title": "Audit-input recovery"
+  },
+  {
+   "id": "T7724",
+   "block": "A",
+   "title": "S98-MERGE public reconciliation"
+  },
+  {
+   "id": "T7725",
+   "block": "A",
+   "title": "S97 reproduction at S98-MERGE"
+  },
+  {
+   "id": "T7726",
+   "block": "A",
+   "title": "Correction register E18–E21"
+  },
+  {
+   "id": "T7727",
+   "block": "A",
+   "title": "AD ledger"
+  },
+  {
+   "id": "T7728",
+   "block": "A",
+   "title": "Rulebook 158–169"
+  },
+  {
+   "id": "T7729",
+   "block": "A",
+   "title": "Source quotation pass"
+  },
+  {
+   "id": "T7730",
+   "block": "A",
+   "title": "Architecture inventory regenerated"
+  },
+  {
+   "id": "T7731",
+   "block": "A",
+   "title": "Four-algebra architecture plan"
+  },
+  {
+   "id": "T7732",
+   "block": "A",
+   "title": "Existing-algebra extension plan"
+  },
+  {
+   "id": "T7733",
+   "block": "A",
+   "title": "Typed result schema"
+  },
+  {
+   "id": "T7734",
+   "block": "A",
+   "title": "Prediction and budget preregistration"
+  },
+  {
+   "id": "T7735",
+   "block": "A",
+   "title": "Preregistration freeze"
+  },
+  {
+   "id": "T7736",
+   "block": "B",
+   "title": "EquivariantOperatorFamily / EquivariantEquationFamily carriers"
+  },
+  {
+   "id": "T7737",
+   "block": "B",
+   "title": "EquivariantBifurcationAlgebra class"
+  },
+  {
+   "id": "T7738",
+   "block": "B",
+   "title": "spectral-decomposition"
+  },
+  {
+   "id": "T7739",
+   "block": "B",
+   "title": "isotypic-decomposition"
+  },
+  {
+   "id": "T7740",
+   "block": "B",
+   "title": "crossing-form and spectral-flow"
+  },
+  {
+   "id": "T7741",
+   "block": "B",
+   "title": "morse-index"
+  },
+  {
+   "id": "T7742",
+   "block": "B",
+   "title": "crossing-classify"
+  },
+  {
+   "id": "T7743",
+   "block": "B",
+   "title": "isotropy-lattice and axial-subgroups"
+  },
+  {
+   "id": "T7744",
+   "block": "B",
+   "title": "equivariant-branching"
+  },
+  {
+   "id": "T7745",
+   "block": "B",
+   "title": "lyapunov-schmidt"
+  },
+  {
+   "id": "T7746",
+   "block": "B",
+   "title": "persistence"
+  },
+  {
+   "id": "T7747",
+   "block": "B",
+   "title": "multi-eigen-admissibility"
+  },
+  {
+   "id": "T7748",
+   "block": "B",
+   "title": "Algebra laws, negatives and discovery"
+  },
+  {
+   "id": "T7749",
+   "block": "B",
+   "title": "R1(a)–(c) Kasner sign lemma"
+  },
+  {
+   "id": "T7750",
+   "block": "B",
+   "title": "R1(d) attainment"
+  },
+  {
+   "id": "T7751",
+   "block": "B",
+   "title": "R1(e) multiplicity classification"
+  },
+  {
+   "id": "T7752",
+   "block": "B",
+   "title": "q_shrink both orientations"
+  },
+  {
+   "id": "T7753",
+   "block": "B",
+   "title": "R2 ADM linearisation derivation"
+  },
+  {
+   "id": "T7754",
+   "block": "B",
+   "title": "R2 spectrum and Jordan data"
+  },
+  {
+   "id": "T7755",
+   "block": "B",
+   "title": "R2 constraint reduction"
+  },
+  {
+   "id": "T7756",
+   "block": "B",
+   "title": "Direction-blindness theorem"
+  },
+  {
+   "id": "T7757",
+   "block": "B",
+   "title": "R3 hard-core record"
+  },
+  {
+   "id": "T7758",
+   "block": "B",
+   "title": "R4 sequential endpoint bound"
+  },
+  {
+   "id": "T7759",
+   "block": "B",
+   "title": "Direct versus sequential"
+  },
+  {
+   "id": "T7760",
+   "block": "B",
+   "title": "Identification lemma q_mode = q_fold"
+  },
+  {
+   "id": "T7761",
+   "block": "B",
+   "title": "Identification lemma q_shrink = q_fold"
+  },
+  {
+   "id": "T7762",
+   "block": "B",
+   "title": "Identification lemma q_mode = q_shrink"
+  },
+  {
+   "id": "T7763",
+   "block": "B",
+   "title": "Worked point (−1/3, 2/3, 2/3)"
+  },
+  {
+   "id": "T7764",
+   "block": "B",
+   "title": "Tied-cluster symmetry"
+  },
+  {
+   "id": "T7765",
+   "block": "B",
+   "title": "Axial subgroups of S_m"
+  },
+  {
+   "id": "T7766",
+   "block": "B",
+   "title": "Branching on the ADM operator"
+  },
+  {
+   "id": "T7767",
+   "block": "B",
+   "title": "Branching on the box-quotient functional"
+  },
+  {
+   "id": "T7768",
+   "block": "B",
+   "title": "Mode→fold map verdict"
+  },
+  {
+   "id": "T7769",
+   "block": "B",
+   "title": "fold-rank-theorem operation"
+  },
+  {
+   "id": "T7770",
+   "block": "B",
+   "title": "Block B certificate"
+  },
+  {
+   "id": "T7771",
+   "block": "C",
+   "title": "KK source reading"
+  },
+  {
+   "id": "T7772",
+   "block": "C",
+   "title": "Reduced metric, radion and action"
+  },
+  {
+   "id": "T7773",
+   "block": "C",
+   "title": "Einstein frame and proper time"
+  },
+  {
+   "id": "T7774",
+   "block": "C",
+   "title": "Exponent map and denominator"
+  },
+  {
+   "id": "T7775",
+   "block": "C",
+   "title": "Kasner–scalar constraint and field-space metric"
+  },
+  {
+   "id": "T7776",
+   "block": "C",
+   "title": "Recovery of S97 T7616"
+  },
+  {
+   "id": "T7777",
+   "block": "C",
+   "title": "Closure K_{d,m}→K_{d−1,m+1}"
+  },
+  {
+   "id": "T7778",
+   "block": "C",
+   "title": "Sign counts in K_{d,m}"
+  },
+  {
+   "id": "T7779",
+   "block": "C",
+   "title": "What is not derived"
+  },
+  {
+   "id": "T7780",
+   "block": "C",
+   "title": "fold-kk-reduce and R5 verdict"
+  },
+  {
+   "id": "T7781",
+   "block": "C",
+   "title": "Occupancy functional and variation domain"
+  },
+  {
+   "id": "T7782",
+   "block": "C",
+   "title": "First variation at saturation"
+  },
+  {
+   "id": "T7783",
+   "block": "C",
+   "title": "Second variation — SIGNED"
+  },
+  {
+   "id": "T7784",
+   "block": "C",
+   "title": "Second variation — POSITIVE_MEASURE"
+  },
+  {
+   "id": "T7785",
+   "block": "C",
+   "title": "Hessian into bifurcation algebra"
+  },
+  {
+   "id": "T7786",
+   "block": "C",
+   "title": "Finite-trigger-surface evaluation"
+  },
+  {
+   "id": "T7787",
+   "block": "C",
+   "title": "Occupancy verdict"
+  },
+  {
+   "id": "T7788",
+   "block": "C",
+   "title": "ν and ν_bulk source search"
+  },
+  {
+   "id": "T7789",
+   "block": "C",
+   "title": "RVM law and permitted appearances"
+  },
+  {
+   "id": "T7790",
+   "block": "C",
+   "title": "Content law symbolic in ν"
+  },
+  {
+   "id": "T7791",
+   "block": "C",
+   "title": "Regional measure and G_k"
+  },
+  {
+   "id": "T7792",
+   "block": "C",
+   "title": "Homogeneous expanding NO_GO"
+  },
+  {
+   "id": "T7793",
+   "block": "C",
+   "title": "k=4→3 conditional bridge"
+  },
+  {
+   "id": "T7794",
+   "block": "C",
+   "title": "Bulk triggers and ν_bulk"
+  },
+  {
+   "id": "T7795",
+   "block": "C",
+   "title": "NuTriggerBridgeResult verdict"
+  },
+  {
+   "id": "T7796",
+   "block": "D",
+   "title": "Avalanche audit"
+  },
+  {
+   "id": "T7797",
+   "block": "D",
+   "title": "CascadeStage types"
+  },
+  {
+   "id": "T7798",
+   "block": "D",
+   "title": "r_i orientation on the post-fold carrier"
+  },
+  {
+   "id": "T7799",
+   "block": "D",
+   "title": "Selection rule as declared input"
+  },
+  {
+   "id": "T7800",
+   "block": "D",
+   "title": "General recurrence"
+  },
+  {
+   "id": "T7801",
+   "block": "D",
+   "title": "Branch τ_retrig<τ_relax"
+  },
+  {
+   "id": "T7802",
+   "block": "D",
+   "title": "Branch τ_retrig=τ_relax"
+  },
+  {
+   "id": "T7803",
+   "block": "D",
+   "title": "Branch τ_retrig>τ_relax"
+  },
+  {
+   "id": "T7804",
+   "block": "D",
+   "title": "Sharp conditional event bound"
+  },
+  {
+   "id": "T7805",
+   "block": "D",
+   "title": "Direct rank-q residue vs product"
+  },
+  {
+   "id": "T7806",
+   "block": "D",
+   "title": "Full-cascade conditions"
+  },
+  {
+   "id": "T7807",
+   "block": "D",
+   "title": "Fixture regression"
+  },
+  {
+   "id": "T7808",
+   "block": "D",
+   "title": "fold-cascade-recurrence operation"
+  },
+  {
+   "id": "T7809",
+   "block": "D",
+   "title": "Orientation interaction"
+  },
+  {
+   "id": "T7810",
+   "block": "D",
+   "title": "Block D verdict"
+  },
+  {
+   "id": "T7811",
+   "block": "E",
+   "title": "DeformationProblem carrier"
+  },
+  {
+   "id": "T7812",
+   "block": "E",
+   "title": "SpectralTripleDeformationAlgebra class"
+  },
+  {
+   "id": "T7813",
+   "block": "E",
+   "title": "Complex type (a): D-deformations"
+  },
+  {
+   "id": "T7814",
+   "block": "E",
+   "title": "Complex type (b): representation deformations"
+  },
+  {
+   "id": "T7815",
+   "block": "E",
+   "title": "Complex type (c): subalgebra embedding variety"
+  },
+  {
+   "id": "T7816",
+   "block": "E",
+   "title": "Complex type (d): Q-carrier-compatible deformations"
+  },
+  {
+   "id": "T7817",
+   "block": "E",
+   "title": "cohomology, obstruction-map, moduli-dimension"
+  },
+  {
+   "id": "T7818",
+   "block": "E",
+   "title": "local-to-global-compatibility"
+  },
+  {
+   "id": "T7819",
+   "block": "E",
+   "title": "Laws, negatives and discovery"
+  },
+  {
+   "id": "T7820",
+   "block": "E",
+   "title": "Comparator Q1: gauge-algebra rigidity"
+  },
+  {
+   "id": "T7821",
+   "block": "E",
+   "title": "Comparator Q3: D_F moduli"
+  },
+  {
+   "id": "T7822",
+   "block": "E",
+   "title": "Native Q2: q-extension-uniqueness"
+  },
+  {
+   "id": "T7823",
+   "block": "E",
+   "title": "sm-deformation-native verdict"
+  },
+  {
+   "id": "T7824",
+   "block": "E",
+   "title": "FiniteDiracModuliAlgebra extension"
+  },
+  {
+   "id": "T7825",
+   "block": "E",
+   "title": "TannakianReconstructionAlgebra extension"
+  },
+  {
+   "id": "T7826",
+   "block": "E",
+   "title": "Shared vertex fibres"
+  },
+  {
+   "id": "T7827",
+   "block": "E",
+   "title": "Candidate canonical morphisms"
+  },
+  {
+   "id": "T7828",
+   "block": "E",
+   "title": "Groupoid laws"
+  },
+  {
+   "id": "T7829",
+   "block": "E",
+   "title": "Loop holonomy"
+  },
+  {
+   "id": "T7830",
+   "block": "E",
+   "title": "Q gluing verdict"
+  },
+  {
+   "id": "T7831",
+   "block": "E",
+   "title": "ReductiveIncidenceInvariantAlgebra extension"
+  },
+  {
+   "id": "T7832",
+   "block": "E",
+   "title": "Star 71 structure"
+  },
+  {
+   "id": "T7833",
+   "block": "E",
+   "title": "Star 71 relations"
+  },
+  {
+   "id": "T7834",
+   "block": "E",
+   "title": "Native selector search"
+  },
+  {
+   "id": "T7835",
+   "block": "E",
+   "title": "A3 → finite comparator"
+  },
+  {
+   "id": "T7836",
+   "block": "F",
+   "title": "ExceptionalLieData carrier"
+  },
+  {
+   "id": "T7837",
+   "block": "F",
+   "title": "ExceptionalLieRepresentationAlgebra class"
+  },
+  {
+   "id": "T7838",
+   "block": "F",
+   "title": "chevalley-basis and structure-constants"
+  },
+  {
+   "id": "T7839",
+   "block": "F",
+   "title": "jacobi-verify"
+  },
+  {
+   "id": "T7840",
+   "block": "F",
+   "title": "highest-weight-module"
+  },
+  {
+   "id": "T7841",
+   "block": "F",
+   "title": "weyl-dimension, centraliser, stabiliser"
+  },
+  {
+   "id": "T7842",
+   "block": "F",
+   "title": "subalgebra-from-carrier"
+  },
+  {
+   "id": "T7843",
+   "block": "F",
+   "title": "embedding-index, branching, decomposition"
+  },
+  {
+   "id": "T7844",
+   "block": "F",
+   "title": "MatrixLieRepresentationAlgebra extension"
+  },
+  {
+   "id": "T7845",
+   "block": "F",
+   "title": "Laws, negatives and discovery"
+  },
+  {
+   "id": "T7846",
+   "block": "F",
+   "title": "AD-193 budget execution: non-root-support carriers"
+  },
+  {
+   "id": "T7847",
+   "block": "F",
+   "title": "Completeness of remaining representatives"
+  },
+  {
+   "id": "T7848",
+   "block": "F",
+   "title": "G_0-conjugacy"
+  },
+  {
+   "id": "T7849",
+   "block": "F",
+   "title": "Independent check"
+  },
+  {
+   "id": "T7850",
+   "block": "F",
+   "title": "E8 classification verdict"
+  },
+  {
+   "id": "T7851",
+   "block": "F",
+   "title": "e8-carrier-subalgebra"
+  },
+  {
+   "id": "T7852",
+   "block": "F",
+   "title": "Cartan-type identification"
+  },
+  {
+   "id": "T7853",
+   "block": "F",
+   "title": "e8-carrier-branching"
+  },
+  {
+   "id": "T7854",
+   "block": "F",
+   "title": "E8 → SM-object test"
+  },
+  {
+   "id": "T7855",
+   "block": "F",
+   "title": "Block F verdict"
+  },
+  {
+   "id": "T7856",
+   "block": "G",
+   "title": "IndexProblem carrier"
+  },
+  {
+   "id": "T7857",
+   "block": "G",
+   "title": "EquivariantIndexAlgebra class"
+  },
+  {
+   "id": "T7858",
+   "block": "G",
+   "title": "dirac-index"
+  },
+  {
+   "id": "T7859",
+   "block": "G",
+   "title": "spectral-flow-index"
+  },
+  {
+   "id": "T7860",
+   "block": "G",
+   "title": "equivariant-index and localisation-check"
+  },
+  {
+   "id": "T7861",
+   "block": "G",
+   "title": "eta-boundary"
+  },
+  {
+   "id": "T7862",
+   "block": "G",
+   "title": "SpinGeometryAlgebra extension"
+  },
+  {
+   "id": "T7863",
+   "block": "G",
+   "title": "LocalBRSTCohomologyAlgebra extension"
+  },
+  {
+   "id": "T7864",
+   "block": "G",
+   "title": "Laws, negatives and discovery"
+  },
+  {
+   "id": "T7865",
+   "block": "G",
+   "title": "Free-action theorem"
+  },
+  {
+   "id": "T7866",
+   "block": "G",
+   "title": "Native fold application"
+  },
+  {
+   "id": "T7867",
+   "block": "G",
+   "title": "Boundary route on ∂V"
+  },
+  {
+   "id": "T7868",
+   "block": "G",
+   "title": "Index change across the fold"
+  },
+  {
+   "id": "T7869",
+   "block": "G",
+   "title": "sm-anomaly-derived"
+  },
+  {
+   "id": "T7870",
+   "block": "G",
+   "title": "Block G verdict"
+  },
+  {
+   "id": "T7871",
+   "block": "H",
+   "title": "SST98Inputs aggregate"
+  },
+  {
+   "id": "T7872",
+   "block": "H",
+   "title": "MathTool pipeline runner"
+  },
+  {
+   "id": "T7873",
+   "block": "H",
+   "title": "FIXTURE gate separation"
+  },
+  {
+   "id": "T7874",
+   "block": "H",
+   "title": "Arrows fold → Q and Q → A3"
+  },
+  {
+   "id": "T7875",
+   "block": "H",
+   "title": "Arrows A3 → finite and finite → SM objects"
+  },
+  {
+   "id": "T7876",
+   "block": "H",
+   "title": "Arrows rank, carrier, trigger, cascade, index"
+  },
+  {
+   "id": "T7877",
+   "block": "H",
+   "title": "SST-98 STRICT"
+  },
+  {
+   "id": "T7878",
+   "block": "H",
+   "title": "SST-98 SPLIT_ALL"
+  },
+  {
+   "id": "T7879",
+   "block": "H",
+   "title": "Common-origin test"
+  },
+  {
+   "id": "T7880",
+   "block": "H",
+   "title": "S97/S96 regression on typed results"
+  },
+  {
+   "id": "T7881",
+   "block": "H",
+   "title": "Errata propagation"
+  },
+  {
+   "id": "T7882",
+   "block": "H",
+   "title": "Mutation suite"
+  },
+  {
+   "id": "T7883",
+   "block": "H",
+   "title": "Adapter re-derivation (AD-187)"
+  },
+  {
+   "id": "T7884",
+   "block": "H",
+   "title": "Maven on FINAL tree"
+  },
+  {
+   "id": "T7885",
+   "block": "H",
+   "title": "Independent checker"
+  },
+  {
+   "id": "T7886",
+   "block": "H",
+   "title": "Verifier"
+  },
+  {
+   "id": "T7887",
+   "block": "H",
+   "title": "Reproduction script and coverage"
+  },
+  {
+   "id": "T7888",
+   "block": "H",
+   "title": "Fixpoint and FINAL"
+  },
+  {
+   "id": "T7889",
+   "block": "H",
+   "title": "Release artefacts"
+  },
+  {
+   "id": "T7890",
+   "block": "H",
+   "title": "Handoff"
+  }
+ ]
+}

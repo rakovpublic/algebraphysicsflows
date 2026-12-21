@@ -25,6 +25,8 @@ public final class TannakianReconstructionAlgebra extends ConcreteAlgebra<Tannak
         unary("branching",algebra(),m.rectangularMatrices.algebra(),false,TannakianCategoryObject::branching);
         binary("multiplicity-space",algebra(),m.naturals.algebra(),m.naturals.algebra(),true,TannakianCategoryObject::multiplicitySpace);
         unary("add-tensor-premise",algebra(),m.naturals.algebra(),true,TannakianCategoryObject::addTensorPremise);
+        unary("native-descent-scope",m.finiteVectors.algebra(),m.ccdrFinitePaths.session98.extension,true,v->{ if(v.dimension()!=0) throw mathematics.core.MathFailure.invalid("argument []"); return mathematics.jordan.AlgebraExtensionScopes.tannakianDescent(); });
+        law("Session 98: native-descent-scope: descent of Q only over the certified shared-fibre groupoid (no clique closure); derived-tensor reconstruction uses frozen native tensors with multiplicity provenance.");
         law("hom(A, B) is computed by exact linear equations T rho_A(X) = rho_B(X) T over the Chevalley generators in Q(i) (dim A * dim B <= 640, else BLOCKED_WITH_EXACT_REASON); hom-character is the semisimple character count.");
         law("tensor and direct-sum are associative up to the canonical reordering of words; dual is an involution on objects; dimension is multiplicative under tensor and additive under direct-sum.");
         law("reconstruct-lie(A) is the dimension of the image of g_T (stabiliser of the frozen native tensors) in End(A); compact-form(A) holds iff g_T acts by anti-Hermitian matrices.");

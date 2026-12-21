@@ -1,0 +1,13 @@
+{
+ "task": "T7725",
+ "from_bundle_alone": {
+  "verify_session97": "148/149 (check A 'non-blind preregistration disclosed with the WIP ref' FAILS: refs/heads/session97-wip absent)",
+  "mutants": "73/73",
+  "check_independent97": "48/48"
+ },
+ "with_recovered_wip_ref": {
+  "verify_session97": "149/149",
+  "mutants": "73/73"
+ },
+ "maven_s97_chunks_on_S97_FINAL_tree": "run in this session on worktree S98-MERGE (tree = S97-FINAL tree 9c7c96b6); results: docs/audit/evidence/session98/MAVEN_S97_ON_FINAL.json (written after the run; disclosed: the run started before PREREG and finished after it, it touches no source)"
+}

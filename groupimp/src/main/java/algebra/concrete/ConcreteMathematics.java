@@ -158,6 +158,10 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final FiniteTensorInvariantAlgebra tensorInvariants;
     public final GraphHolonomyStarAlgebra graphHolonomyStars;
     public final ReductiveIncidenceInvariantAlgebra incidenceInvariants;
+    public final EquivariantBifurcationAlgebra equivariantBifurcation;
+    public final SpectralTripleDeformationAlgebra spectralTripleDeformation;
+    public final ExceptionalLieRepresentationAlgebra exceptionalLieRepresentation;
+    public final EquivariantIndexAlgebra equivariantIndex;
     public final TannakianReconstructionAlgebra tannakianReconstruction;
     public final MathTool mathTool=new MathTool("concrete-mathematics");
     private final List<ConcreteAlgebra<?>> algebras;
@@ -336,6 +340,11 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         graphHolonomyStars=new GraphHolonomyStarAlgebra(this); values.add(graphHolonomyStars);
         incidenceInvariants=new ReductiveIncidenceInvariantAlgebra(this); values.add(incidenceInvariants);
         tannakianReconstruction=new TannakianReconstructionAlgebra(this); values.add(tannakianReconstruction);
+        // Session 98 (AD-194 order): EquivariantBifurcation -> SpectralTripleDeformation -> ExceptionalLieRepresentation -> EquivariantIndex
+        equivariantBifurcation=new EquivariantBifurcationAlgebra(this); values.add(equivariantBifurcation);
+        spectralTripleDeformation=new SpectralTripleDeformationAlgebra(this); values.add(spectralTripleDeformation);
+        exceptionalLieRepresentation=new ExceptionalLieRepresentationAlgebra(this); values.add(exceptionalLieRepresentation);
+        equivariantIndex=new EquivariantIndexAlgebra(this,equivariantBifurcation); values.add(equivariantIndex);
         values.addAll(fields); algebras=Collections.unmodifiableList(values);
         for(ConcreteAlgebra<?> algebra : algebras) {
             algebra.register(mathTool);

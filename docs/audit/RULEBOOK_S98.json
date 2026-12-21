@@ -1,0 +1,130 @@
+{
+ "session": 98,
+ "carried": "Rules 1-157 unchanged (RULEBOOK_S97.json) including correction lock C1-C12",
+ "new": [
+  {
+   "rule": 158,
+   "name": "Four-rank rule",
+   "text": "`q_mode`, `q_shrink`, `q_fold`, `q_eff` are distinct typed quantities; identifications require a proved map with the correct rank."
+  },
+  {
+   "rule": 159,
+   "name": "Hard-core event-rank rule",
+   "text": "`q_fold=1` is the CCDR hard-core rule (`HARD_CORE`), not a GR result; contrary mathematics is `HARD_CORE_TENSION`."
+  },
+  {
+   "rule": 160,
+   "name": "Carrier-transition rule",
+   "text": "the post-fold carrier is produced by a derived/conditional KK map with unambiguous spacetime indexing, scalar-exponent transport and dimension-dependent field-space metric, or an exact scoped obstruction; no exponent renormalisation."
+  },
+  {
+   "rule": 161,
+   "name": "Orientation rule",
+   "text": "both time orientations are reported; fixing future-pointing `e₀` does not choose local expanding/contracting state data."
+  },
+  {
+   "rule": 162,
+   "name": "ν-provenance rule",
+   "text": "`ν` and `ν_bulk` are distinct; the RVM continuity/Friedmann assumptions must be complete; no numeric ν in triggers."
+  },
+  {
+   "rule": 163,
+   "name": "Stage-cascade rule",
+   "text": "`f_i`, `γ_i`, `r_i=A_pre/A_post`, selection and timing are stage-indexed; the three timing branches are separate."
+  },
+  {
+   "rule": 164,
+   "name": "Integration-provenance rule",
+   "text": "STRICT/SPLIT_ALL inputs are same-run typed op results with IDs/hashes; fixtures cannot close arrows."
+  },
+  {
+   "rule": 165,
+   "name": "New-algebra rule",
+   "text": "four AD-194 algebras are substantive `ConcreteAlgebra` subclasses instantiated in `ConcreteMathematics`, with executable predicates, laws, a vertical slice and MathTool/typed-flow route; six existing algebras are extended in place."
+  },
+  {
+   "rule": 166,
+   "name": "Deformation/Hessian rule",
+   "text": "cohomology is used only with a governing-complex certificate; Hochschild/separability conclusions are scoped to the complex they control; positivity of a measure does not imply PSD Hessian."
+  },
+  {
+   "rule": 167,
+   "name": "Exceptional-representation rule",
+   "text": "no hard-coded SM data; all embeddings derived; completeness requires an exhaustive parametrisation proof."
+  },
+  {
+   "rule": 168,
+   "name": "Index rule",
+   "text": "actual geometry/operator and native action/lift are prerequisites; a free finite action gives a regular-representation character constraint, not a trivial/zero index or a family count."
+  },
+  {
+   "rule": 169,
+   "name": "Release-reproducibility rule",
+   "text": "every cited ref is in the bundle; all Maven chunks run on FINAL; checks are environment-independent."
+  }
+ ],
+ "correction_locks": [
+  {
+   "id": "C13",
+   "name": "KK dimension",
+   "text": "write `d` for spacetime and `n=d−1` for spatial dimension; use `K_{d,m}` and terminate at `K_{4,D−4}`."
+  },
+  {
+   "id": "C14",
+   "name": "KK scalar carrier",
+   "text": "transport every existing scalar exponent, derive the new radion kinetic coefficient from the reduced action, and store the full field-space metric at each dimension."
+  },
+  {
+   "id": "C15",
+   "name": "KK denominator",
+   "text": "prove `d−3+p_a>0` from the full Kasner–scalar constraint; `p_a≤1` alone is insufficient."
+  },
+  {
+   "id": "C16",
+   "name": "nonlinear branching",
+   "text": "a linear operator does not define nonlinear branches; require an actual equivariant residual `F` and check the theorem-specific hypotheses."
+  },
+  {
+   "id": "C17",
+   "name": "finite-group scope",
+   "text": "finite character projectors and subgroup enumeration require a finite group; compact Lie symmetries are separate comparator work."
+  },
+  {
+   "id": "C18",
+   "name": "axial completeness",
+   "text": "`S_{m−j}×S_j` are canonical examples, not the complete axial-subgroup list; enumerate all relevant conjugacy classes for the bounded `m≤6` task."
+  },
+  {
+   "id": "C19",
+   "name": "ADM state coordinates",
+   "text": "`A` does not determine an unspecified full block-state operator; derive all variables and scalings explicitly."
+  },
+  {
+   "id": "C20",
+   "name": "cascade ratio",
+   "text": "`r_i` is pre-area/post-area. If storing post/pre, invert it in the recurrence."
+  },
+  {
+   "id": "C21",
+   "name": "RVM conservation",
+   "text": "`dotρ_vac=−dotρ_m` alone is not the dust continuity law; derive the matter law from full continuity and the model's vacuum ansatz."
+  },
+  {
+   "id": "C22",
+   "name": "Hessian",
+   "text": "positive measure/integrand does not imply positive-semidefinite constrained Hessian; operator conversion requires an inner product."
+  },
+  {
+   "id": "C23",
+   "name": "free index",
+   "text": "free finite action implies regular-representation character under exact geometric/lift hypotheses; it does not imply zero index/chirality."
+  },
+  {
+   "id": "C24",
+   "name": "bounded E8 search",
+   "text": "no completeness claim without an exhaustive parametrisation proof; resource exhaustion is an explicit partial terminal."
+  }
+ ],
+ "tests": "each rule has one positive and one negative executable check in tools/session98/verify_session98.py (R158..R169 / N158..N169)",
+ "numbering_ok": true
+}

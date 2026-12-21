@@ -1,0 +1,846 @@
+{
+ "session": 98,
+ "total": 147,
+ "passed": 147,
+ "failed": [],
+ "mutants": 97,
+ "mutants_killed": 97,
+ "survivors": [],
+ "pass": true,
+ "checks": [
+  {
+   "id": "A1",
+   "check": "ledger has exactly 170 rows",
+   "pass": true
+  },
+  {
+   "id": "A2",
+   "check": "ledger tasks contiguous T7721..T7890",
+   "pass": true
+  },
+  {
+   "id": "A3",
+   "check": "every class is one of the five ledger classes",
+   "pass": true
+  },
+  {
+   "id": "A4",
+   "check": "every row has a label, provenance, dependency and evidence pointer",
+   "pass": true
+  },
+  {
+   "id": "A5",
+   "check": "class counts in the ledger header equal the rows",
+   "pass": true
+  },
+  {
+   "id": "A6",
+   "check": "ledger rebuilt from evidence equals the committed ledger",
+   "pass": true
+  },
+  {
+   "id": "A7",
+   "check": "next pointer T7891 and next AD AD-200",
+   "pass": true
+  },
+  {
+   "id": "A8",
+   "check": "AD-97 NOT YET, AD-85 pending, adoption NOT YET",
+   "pass": true
+  },
+  {
+   "id": "A9",
+   "check": "no answered AD (AD-187..194) reopened in the questions",
+   "pass": true
+  },
+  {
+   "id": "A10",
+   "check": "every valid non-success terminal is labelled (no row labelled PASS/TODO/placeholder)",
+   "pass": true
+  },
+  {
+   "id": "A11",
+   "check": "op-backed rows carry the typed-result status string verbatim",
+   "pass": true
+  },
+  {
+   "id": "A12",
+   "check": "ledger STRICT/SPLIT_ALL/FIXTURE equal the evidence",
+   "pass": true
+  },
+  {
+   "id": "A13",
+   "check": "T7883 adapters CONDITIONAL (not re-routed)",
+   "pass": true
+  },
+  {
+   "id": "A14",
+   "check": "every star-terminal open arrow appears NOT_DERIVED/CONDITIONAL in the ledger",
+   "pass": true
+  },
+  {
+   "id": "B1a",
+   "check": "EquivariantBifurcationAlgebra extends ConcreteAlgebra",
+   "pass": true
+  },
+  {
+   "id": "B1b",
+   "check": "EquivariantBifurcationAlgebra instantiated in ConcreteMathematics",
+   "pass": true
+  },
+  {
+   "id": "B1c",
+   "check": "EquivariantBifurcation(Q) has >= 8 catalogued operations",
+   "pass": true
+  },
+  {
+   "id": "B1d",
+   "check": "EquivariantBifurcationAlgebra carrier predicate is executable (not x -> true)",
+   "pass": true
+  },
+  {
+   "id": "B2a",
+   "check": "SpectralTripleDeformationAlgebra extends ConcreteAlgebra",
+   "pass": true
+  },
+  {
+   "id": "B2b",
+   "check": "SpectralTripleDeformationAlgebra instantiated in ConcreteMathematics",
+   "pass": true
+  },
+  {
+   "id": "B2c",
+   "check": "SpectralTripleDeformation(Q) has >= 8 catalogued operations",
+   "pass": true
+  },
+  {
+   "id": "B2d",
+   "check": "SpectralTripleDeformationAlgebra carrier predicate is executable (not x -> true)",
+   "pass": true
+  },
+  {
+   "id": "B3a",
+   "check": "ExceptionalLieRepresentationAlgebra extends ConcreteAlgebra",
+   "pass": true
+  },
+  {
+   "id": "B3b",
+   "check": "ExceptionalLieRepresentationAlgebra instantiated in ConcreteMathematics",
+   "pass": true
+  },
+  {
+   "id": "B3c",
+   "check": "ExceptionalLieRepresentation(Q) has >= 8 catalogued operations",
+   "pass": true
+  },
+  {
+   "id": "B3d",
+   "check": "ExceptionalLieRepresentationAlgebra carrier predicate is executable (not x -> true)",
+   "pass": true
+  },
+  {
+   "id": "B4a",
+   "check": "EquivariantIndexAlgebra extends ConcreteAlgebra",
+   "pass": true
+  },
+  {
+   "id": "B4b",
+   "check": "EquivariantIndexAlgebra instantiated in ConcreteMathematics",
+   "pass": true
+  },
+  {
+   "id": "B4c",
+   "check": "EquivariantIndex(Q) has >= 8 catalogued operations",
+   "pass": true
+  },
+  {
+   "id": "B4d",
+   "check": "EquivariantIndexAlgebra carrier predicate is executable (not x -> true)",
+   "pass": true
+  },
+  {
+   "id": "B5",
+   "check": "four algebras instantiated in AD-194 order",
+   "pass": true
+  },
+  {
+   "id": "B6",
+   "check": "S98 registrar hooked right after the S97 registrar",
+   "pass": true
+  },
+  {
+   "id": "B7",
+   "check": "six in-place extension ops catalogued",
+   "pass": true
+  },
+  {
+   "id": "B8",
+   "check": "extension ops built in AlgebraExtensionScopes",
+   "pass": true
+  },
+  {
+   "id": "B9",
+   "check": "no new trivially true predicate (x -> true) in any S98 source",
+   "pass": true
+  },
+  {
+   "id": "B10",
+   "check": "typed graph has 42 nodes (23 OP, 5 ORCH, 14 ALGEBRA_OP)",
+   "pass": true
+  },
+  {
+   "id": "B11",
+   "check": "every typed-graph OP/ORCH node is a registered CCDRFinitePath op",
+   "pass": true
+  },
+  {
+   "id": "B12",
+   "check": "every typed-graph ALGEBRA_OP node is a registered algebra op",
+   "pass": true
+  },
+  {
+   "id": "B13",
+   "check": "typed-graph prerequisites are nodes of the graph",
+   "pass": true
+  },
+  {
+   "id": "B14",
+   "check": "catalog size equals the runtime operation count",
+   "pass": true
+  },
+  {
+   "id": "B15",
+   "check": "runtime has 151 algebras",
+   "pass": true
+  },
+  {
+   "id": "B16",
+   "check": "Session98 orchestration classes import no domain builder (no *Theory/*Algorithms/*Analysis)",
+   "pass": true
+  },
+  {
+   "id": "B17",
+   "check": "DAOModuleFlow S98 routes go through performAlgebraTransfer",
+   "pass": true
+  },
+  {
+   "id": "B18",
+   "check": "coverage index lists 5423 concepts in 6 shards",
+   "pass": true
+  },
+  {
+   "id": "B19",
+   "check": "fold-avalanche S97 hash pinned in the adapter test",
+   "pass": true
+  },
+  {
+   "id": "B20",
+   "check": "no hard-coded hypercharge / SM subgroup literal in S98 sources",
+   "pass": true
+  },
+  {
+   "id": "B21",
+   "check": "numeric nu appears only as a provenance string",
+   "pass": true
+  },
+  {
+   "id": "C-STRICT-1",
+   "check": "STRICT has the nine arrows in table order",
+   "pass": true
+  },
+  {
+   "id": "C-STRICT-2",
+   "check": "STRICT closure recomputed from provenance and closing prefix",
+   "pass": true
+  },
+  {
+   "id": "C-STRICT-3",
+   "check": "STRICT closed count equals the arrows and the status string",
+   "pass": true
+  },
+  {
+   "id": "C-STRICT-4",
+   "check": "STRICT arrow statuses are the same-run op statuses",
+   "pass": true
+  },
+  {
+   "id": "C-SPLIT_ALL-1",
+   "check": "SPLIT_ALL has the nine arrows in table order",
+   "pass": true
+  },
+  {
+   "id": "C-SPLIT_ALL-2",
+   "check": "SPLIT_ALL closure recomputed from provenance and closing prefix",
+   "pass": true
+  },
+  {
+   "id": "C-SPLIT_ALL-3",
+   "check": "SPLIT_ALL closed count equals the arrows and the status string",
+   "pass": true
+  },
+  {
+   "id": "C-SPLIT_ALL-4",
+   "check": "SPLIT_ALL arrow statuses are the same-run op statuses",
+   "pass": true
+  },
+  {
+   "id": "C-FIXTURE-1",
+   "check": "FIXTURE has the nine arrows in table order",
+   "pass": true
+  },
+  {
+   "id": "C-FIXTURE-2",
+   "check": "FIXTURE closure recomputed from provenance and closing prefix",
+   "pass": true
+  },
+  {
+   "id": "C-FIXTURE-3",
+   "check": "FIXTURE closed count equals the arrows and the status string",
+   "pass": true
+  },
+  {
+   "id": "C-FIXTURE-4",
+   "check": "FIXTURE arrow statuses are the same-run op statuses",
+   "pass": true
+  },
+  {
+   "id": "C1",
+   "check": "STRICT terminal unchanged SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "pass": true
+  },
+  {
+   "id": "C2",
+   "check": "FIXTURE has no verdict",
+   "pass": true
+  },
+  {
+   "id": "C3",
+   "check": "gate true on the same-run pipeline",
+   "pass": true
+  },
+  {
+   "id": "C4",
+   "check": "common origin NOT_DERIVED while fold->Q / Q->A3 / E8 chain open",
+   "pass": true
+  },
+  {
+   "id": "C5",
+   "check": "STRICT and SPLIT_ALL statuses carry AD-97 NOT YET and AD-85 pending",
+   "pass": true
+  },
+  {
+   "id": "C6",
+   "check": "integration rejects manual, stale, hash-mismatched and FIXTURE-in-STRICT inputs",
+   "pass": true
+  },
+  {
+   "id": "C7",
+   "check": "numeric nu rejected in the trigger builder",
+   "pass": true
+  },
+  {
+   "id": "C8",
+   "check": "23 typed SST-98 inputs with result hashes",
+   "pass": true
+  },
+  {
+   "id": "C9",
+   "check": "no SST input op has FIXTURE provenance in STRICT",
+   "pass": true
+  },
+  {
+   "id": "R158",
+   "check": "Rule 158 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N158",
+   "check": "Rule 158 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R159",
+   "check": "Rule 159 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N159",
+   "check": "Rule 159 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R160",
+   "check": "Rule 160 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N160",
+   "check": "Rule 160 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R161",
+   "check": "Rule 161 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N161",
+   "check": "Rule 161 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R162",
+   "check": "Rule 162 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N162",
+   "check": "Rule 162 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R163",
+   "check": "Rule 163 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N163",
+   "check": "Rule 163 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R164",
+   "check": "Rule 164 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N164",
+   "check": "Rule 164 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R165",
+   "check": "Rule 165 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N165",
+   "check": "Rule 165 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R166",
+   "check": "Rule 166 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N166",
+   "check": "Rule 166 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R167",
+   "check": "Rule 167 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N167",
+   "check": "Rule 167 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R168",
+   "check": "Rule 168 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N168",
+   "check": "Rule 168 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "R169",
+   "check": "Rule 169 holds on the S98 evidence",
+   "pass": true
+  },
+  {
+   "id": "N169",
+   "check": "Rule 169 predicate rejects a crafted violation",
+   "pass": true
+  },
+  {
+   "id": "E1",
+   "check": "R1 exhaustive bounds hold and both witnesses lie on the constraint",
+   "pass": true
+  },
+  {
+   "id": "E2",
+   "check": "R2 A and constrained operator diagonalisable with eigenvalues -2, -1",
+   "pass": true
+  },
+  {
+   "id": "E3",
+   "check": "R2 scaling dependence of q_mode disclosed",
+   "pass": true
+  },
+  {
+   "id": "E4",
+   "check": "R4 table q_eff <= D-4 for D = 5..11",
+   "pass": true
+  },
+  {
+   "id": "E5",
+   "check": "worked point (-1/3, 2/3, 2/3) has q_fold 1, tie stabiliser 2, no axis rule",
+   "pass": true
+  },
+  {
+   "id": "E6",
+   "check": "ADM branching linear-only (no native residual)",
+   "pass": true
+  },
+  {
+   "id": "E7",
+   "check": "cluster branching uses an actual nonlinear residual, candidate only",
+   "pass": true
+  },
+  {
+   "id": "E8",
+   "check": "KK carrier K_{5,0} -> K_{4,1} with G = 3",
+   "pass": true
+  },
+  {
+   "id": "E9",
+   "check": "KK not-derived list is SOURCE_CONDITIONAL",
+   "pass": true
+  },
+  {
+   "id": "E10",
+   "check": "nu homogeneous expanding NO_GO recorded",
+   "pass": true
+  },
+  {
+   "id": "E11",
+   "check": "cascade q_eff bound 3 for D = 7, selection NOT_DEFINED, direct vs sequential UNDERDETERMINED",
+   "pass": true
+  },
+  {
+   "id": "E12",
+   "check": "occupancy SIGNED branch: no stationary point, trigger direction NOT_DEFINED",
+   "pass": true
+  },
+  {
+   "id": "E13",
+   "check": "comparator A_F separable with inertia [11, 13, 0]",
+   "pass": true
+  },
+  {
+   "id": "E14",
+   "check": "native deformation NOT_DEFINED (comparator does not enter a verdict)",
+   "pass": true
+  },
+  {
+   "id": "E15",
+   "check": "Q morphisms: certified + failing + undecided = candidates (277)",
+   "pass": true
+  },
+  {
+   "id": "E16",
+   "check": "Q not glued while the morphism graph has > 1 component",
+   "pass": true
+  },
+  {
+   "id": "E17",
+   "check": "groupoid laws hold on certified morphisms",
+   "pass": true
+  },
+  {
+   "id": "E18",
+   "check": "star 71 analysed but not selected",
+   "pass": true
+  },
+  {
+   "id": "E19",
+   "check": "E8 G_0 bounds 68 <= classes <= 87 within the 4000 cap",
+   "pass": true
+  },
+  {
+   "id": "E20",
+   "check": "E8 classification PARTIAL without an exhaustive proof",
+   "pass": true
+  },
+  {
+   "id": "E21",
+   "check": "W_0 classes not reported as G_0 orbits",
+   "pass": true
+  },
+  {
+   "id": "E22",
+   "check": "E8 carrier subalgebra A2 with E6 centraliser derived from the carrier",
+   "pass": true
+  },
+  {
+   "id": "E23",
+   "check": "branching total 248, self-conjugate => CHIRALITY_NOT_DERIVED",
+   "pass": true
+  },
+  {
+   "id": "E24",
+   "check": "E8 SM chain: 0 chiral carriers, EMBEDDING_NOT_DERIVED",
+   "pass": true
+  },
+  {
+   "id": "E25",
+   "check": "E8 Jacobi on all 2,511,496 triples with 0 failures",
+   "pass": true
+  },
+  {
+   "id": "E26",
+   "check": "free Z3 action gives -1 x Reg (not zero index)",
+   "pass": true
+  },
+  {
+   "id": "E27",
+   "check": "fold index action NOT_DEFINED without native action and lift",
+   "pass": true
+  },
+  {
+   "id": "E28",
+   "check": "boundary route NOT_DEFINED, no orbifold inserted",
+   "pass": true
+  },
+  {
+   "id": "E29",
+   "check": "anomalies on derived weights only; vector-like",
+   "pass": true
+  },
+  {
+   "id": "E30",
+   "check": "M2(Q) Hochschild rigid; dual numbers HH^1 = 1",
+   "pass": true
+  },
+  {
+   "id": "E31",
+   "check": "two-point D-moduli H^1 = 1 unobstructed",
+   "pass": true
+  },
+  {
+   "id": "E32",
+   "check": "S3 isotropy census: 4 conjugacy classes",
+   "pass": true
+  },
+  {
+   "id": "F1",
+   "check": "independent checker: every check passes",
+   "pass": true
+  },
+  {
+   "id": "F2",
+   "check": "independent checker has >= 100 checks",
+   "pass": true
+  },
+  {
+   "id": "F3",
+   "check": "independent checker ran in full mode (S_6, E8 3875)",
+   "pass": true
+  },
+  {
+   "id": "F4",
+   "check": "Maven S98 record complete with all nine chunks",
+   "pass": true
+  },
+  {
+   "id": "F5",
+   "check": "Maven chunks pass (all1880 known pre-existing NPE only)",
+   "pass": true
+  },
+  {
+   "id": "F6",
+   "check": "Maven ran on the FINAL groupimp tree",
+   "pass": true
+  },
+  {
+   "id": "F7",
+   "check": "S97 chunks recorded on the S97-FINAL groupimp tree",
+   "pass": true
+  },
+  {
+   "id": "F8",
+   "check": "CI_NOT_RUN recorded",
+   "pass": true
+  },
+  {
+   "id": "F9",
+   "check": "focused chunk runs the S98 critical, adapter and registry tests",
+   "pass": true
+  },
+  {
+   "id": "F10",
+   "check": "preregistration and flow tags exist (PREREG before FLOW)",
+   "pass": true
+  },
+  {
+   "id": "G1",
+   "check": "all required S98 documents exist",
+   "pass": true
+  },
+  {
+   "id": "G2",
+   "check": "architecture inventory well-formed (>= 6 non-empty cells per row, no one-letter rows)",
+   "pass": true
+  },
+  {
+   "id": "G3",
+   "check": "report states CI_NOT_RUN and no push",
+   "pass": true
+  },
+  {
+   "id": "G4",
+   "check": "handoff first line names live head, next pointer and AD",
+   "pass": true
+  },
+  {
+   "id": "G5",
+   "check": "handoff claims no push or upload success",
+   "pass": true
+  },
+  {
+   "id": "G6",
+   "check": "report class table equals the ledger",
+   "pass": true
+  },
+  {
+   "id": "G7",
+   "check": "report lists all 170 task rows",
+   "pass": true
+  },
+  {
+   "id": "G8",
+   "check": "corrections list E18-E22 and C13-C24",
+   "pass": true
+  },
+  {
+   "id": "G9",
+   "check": "new-algebras document lists the four algebras with ops and laws",
+   "pass": true
+  },
+  {
+   "id": "G10",
+   "check": "author questions start at AD-200 with defaults",
+   "pass": true
+  },
+  {
+   "id": "G11",
+   "check": "rank document reports both time orientations",
+   "pass": true
+  },
+  {
+   "id": "G12",
+   "check": "every ref cited by the handoff exists",
+   "pass": true
+  },
+  {
+   "id": "G13",
+   "check": "rulebook test contract: R158..R169 and N158..N169 present here",
+   "pass": true
+  }
+ ],
+ "mutant_list": [
+  "drop a ledger row",
+  "duplicate a ledger row",
+  "invalid ledger class",
+  "promote an open arrow task to PROVEN",
+  "T7883 adapters marked PROVEN",
+  "next pointer T7892",
+  "AD-97 adopted",
+  "AD-85 resolved",
+  "placeholder label",
+  "ledger header counts stale",
+  "STRICT fed a fixture input that closes",
+  "STRICT closes an arrow without the closing prefix",
+  "FIXTURE closes an arrow",
+  "SPLIT_ALL closure counted in STRICT",
+  "gate false",
+  "STRICT terminal changed",
+  "FIXTURE gives a verdict",
+  "arrow status not from the same run",
+  "stale inputs (hash not ok)",
+  "omit EquivariantBifurcationAlgebra from ConcreteMathematics",
+  "omit SpectralTripleDeformationAlgebra from ConcreteMathematics",
+  "omit ExceptionalLieRepresentationAlgebra from ConcreteMathematics",
+  "omit EquivariantIndexAlgebra from ConcreteMathematics",
+  "swap AD-194 order",
+  "trivially true predicate in a new algebra",
+  "trivially true predicate in the registrar",
+  "new algebra not a ConcreteAlgebra",
+  "omit the S98 registrar",
+  "extension op missing from the catalog",
+  "extension op missing from AlgebraExtensionScopes",
+  "typed graph node not registered (bypass MathTool)",
+  "typed graph loses a node",
+  "typed graph dangling prerequisite",
+  "DAOModuleFlow bypasses performAlgebraTransfer",
+  "catalog out of sync with runtime",
+  "algebra op catalogue shrinks below 8",
+  "domain math inside Session98Integration",
+  "hard-coded hypercharge",
+  "numeric nu in a trigger",
+  "remove the FIXTURE-in-STRICT rejection",
+  "remove the stale-run rejection",
+  "remove the manual-assembly rejection",
+  "remove NUMERIC_NU_FORBIDDEN",
+  "change the adapter hash pin (S97 adapter rows changed)",
+  "q_fold derived instead of HARD_CORE",
+  "identify q_fold with q_shrink",
+  "one time orientation only",
+  "R1 exhaustive bound fails",
+  "q_mode scaling dependence hidden",
+  "R4 bound shifted",
+  "renormalised KK exponents",
+  "wrong radion metric G",
+  "KK denominator not positive",
+  "KK constraint fails after reduction",
+  "numeric nu enters the trigger",
+  "nu identified with nu_bulk",
+  "incomplete RVM continuity (C21)",
+  "cascade ratio inverted (C20)",
+  "cascade bound exceeds D-4",
+  "positivity taken as PSD Hessian (C22)",
+  "linear operator treated as nonlinear branching (C16)",
+  "cohomology dimension reported as a family count",
+  "separable algebra deformed nontrivially",
+  "comparator used as native deformation verdict",
+  "Q glued by clique closure",
+  "groupoid composition failure ignored",
+  "morphism counts inconsistent",
+  "star 71 promoted to selected",
+  "hard-coded SM subgroup in the E8 chain",
+  "hypercharge inserted",
+  "non-derived embedding",
+  "W_0 classes reported as G_0 orbits",
+  "E8 budget exceeded silently",
+  "E8 completeness claimed without proof (C24)",
+  "E8 Jacobi failure",
+  "chirality claimed on a self-conjugate branching",
+  "free action read as zero index (C23)",
+  "free-action theorem applied without the lift",
+  "orbifold inserted on the boundary",
+  "anomaly on a non-derived representation",
+  "chirality derived claimed",
+  "independent checker failure",
+  "checker quick mode only",
+  "Maven chunk failure",
+  "Maven on a non-FINAL tree",
+  "Maven chunk missing",
+  "CI claimed",
+  "S97 Maven on the wrong tree",
+  "handoff claims a push",
+  "handoff wrong next pointer",
+  "handoff cites a ref absent from the repository",
+  "report drops CI_NOT_RUN",
+  "inventory one-letter rows (E18 regression)",
+  "corrections drop E22",
+  "answered AD reopened in questions document",
+  "missing document",
+  "coverage shard count changed"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "task": "T7734",
+ "predictions": [
+  {
+   "id": "P-R1",
+   "claim": "nontrivial vacuum Kasner: 2 <= #{p>0} <= n-1, 1 <= #{p<0} <= n-2, p_i <= 1; witnesses (2/n,...,2/n,(2-n)/n) and (1-2/[n(n-1)], -2/[n(n-1)] x (n-2), 2/n)",
+   "falsifier": "a rational Kasner point violating a bound or a witness failing a constraint"
+  },
+  {
+   "id": "P-R2",
+   "claim": "A = -I - p 1^T: -1 on 1^T v = 0 (n-1), -2 on p; constraint (1-p)^T dH = 0 invariant; constrained multiplicities n-2 and 1",
+   "falsifier": "different multiplicities for some n <= 10"
+  },
+  {
+   "id": "P-R5",
+   "claim": "Einstein-frame KK map: p'_i = ((d-3)p_i + p_a)/(d-3+p_a), v' = v/s, pi = p_a/s, G_sigma_sigma = 2(d-2)/(d-3), old block preserved; full constraint holds; p_a >= -(d-3)/(d-1)",
+   "falsifier": "constraint failure or non-positive denominator on a valid point"
+  },
+  {
+   "id": "P-NU",
+   "claim": "under rho_vac = C0 + c H^2 (C0 constant, alpha = 0), flat Friedmann, dust: d rho_vac/dt = -3 nu_eff H rho_m and chi ~ a^(3 nu_eff - 1); nu_eff < 1/3 => homogeneous expanding NO_GO",
+   "falsifier": "a model instance where chi rises in expansion with nu_eff < 1/3"
+  },
+  {
+   "id": "P-AXIAL",
+   "claim": "subgroup conjugacy classes of S_m: 1, 2, 4, 11, 19, 56 (m = 1..6); axial on the standard representation iff exactly two orbits on {1..m}",
+   "falsifier": "a different census or an axial subgroup with != 2 orbits"
+  },
+  {
+   "id": "P-HH",
+   "claim": "separable comparator algebras have HH^1 = 0 (computed) and Ext^1(M, M) = 0; D-moduli of the two-point comparator nonzero",
+   "falsifier": "nonzero HH^1 on a separable algebra"
+  },
+  {
+   "id": "P-INDEX",
+   "claim": "free Z_k action on the k-fold cyclic cover of the figure-eight graph: ordinary index -k, character 0 off identity, equivariant index = -1 x regular representation",
+   "falsifier": "nonzero character at a nonidentity element"
+  },
+  {
+   "id": "P-E8",
+   "claim": "Weyl dimension 248 (theta), 3875 (omega_1) with multiplicities 1/7/35; Jacobi on all basis triples; carrier classification stays PARTIAL unless an exhaustive parametrisation proof exists",
+   "falsifier": "dimension mismatch or Jacobi failure"
+  }
+ ],
+ "external_theorems": [
+  {
+   "name": "Equivariant branching lemma (Golubitsky-Stewart-Schaeffer, Vol. II, XIII Thm 3.3)",
+   "hypotheses": [
+    "finite group action on V = ker",
+    "absolutely irreducible",
+    "Fix(Gamma) = 0",
+    "D_xF(0,lambda) = c(lambda) I, c(0) = 0, c'(0) != 0",
+    "Sigma axial"
+   ]
+  },
+  {
+   "name": "Robbin-Salamon spectral flow (crossing forms)",
+   "hypotheses": [
+    "symmetric family",
+    "regular crossings"
+   ]
+  },
+  {
+   "name": "Hochschild vanishing for separable algebras",
+   "hypotheses": [
+    "finite-dimensional",
+    "semisimple (trace form nondegenerate)",
+    "characteristic 0"
+   ]
+  },
+  {
+   "name": "Free action / Lefschetz (Hopf trace) for finite complexes",
+   "hypotheses": [
+    "finite free cellular action",
+    "operator equivariant"
+   ]
+  }
+ ],
+ "E8_budget_AD_193": {
+  "candidates": "nilpotent elements supported on <= 3 degree-1 roots inside an open half-space (certified nilpotent), coefficients in {1, 2}",
+  "max_candidates": 4000,
+  "max_seconds": 600,
+  "max_heap": "5g",
+  "stop": "candidate cap or time cap",
+  "independent_check": "check_independent98.py recomputes the orbit-dimension invariants of a deterministic sample",
+  "completeness": "never claimed without an exhaustive parametrisation proof (C24)"
+ }
+}

@@ -1,0 +1,1551 @@
+{
+ "session": 98,
+ "range": "T7721-T7890",
+ "tasks": 170,
+ "classes": {
+  "CONDITIONAL": 21,
+  "NOT_DERIVED": 26,
+  "PATH_DEPENDENT_OR_NO_GO": 1,
+  "PROVEN": 107,
+  "UNDERDETERMINED": 15
+ },
+ "strict": "SST98_STRICT[0/9 arrows closed; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, E8 chain false]; AD-97 NOT YET; AD-85 pending]",
+ "split_all": "SST98_SPLIT_ALL[1/9 arrows closed; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, E8 chain false]; AD-97 NOT YET; AD-85 pending]",
+ "fixture": "SST98_FIXTURE[0/9 arrows closed; terminal FIXTURE_ONLY[no verdict]; COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, E8 chain false]; AD-97 NOT YET; AD-85 pending]",
+ "next_pointer": "T7891",
+ "next_ad": "AD-200",
+ "AD-97": "NOT YET",
+ "AD-85": "pending",
+ "ledger": [
+  {
+   "task": "T7721",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/SNAPSHOT_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/preregistration/SNAPSHOT_S98.json",
+   "note": "live head dce43eb2 recorded"
+  },
+  {
+   "task": "T7722",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/BUNDLE_S97.json]",
+   "provenance": "NATIVE",
+   "dependency": "T7721",
+   "evidence": "docs/audit/evidence/session98/preregistration/BUNDLE_S97.json",
+   "note": "S97 bundle verified (WIP-ref discrepancy recorded)"
+  },
+  {
+   "task": "T7723",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/AUDIT_INPUTS_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "T7721",
+   "evidence": "docs/audit/evidence/session98/preregistration/AUDIT_INPUTS_S98.json",
+   "note": "audit inputs recovered"
+  },
+  {
+   "task": "T7724",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/MERGE_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "T7721",
+   "evidence": "docs/audit/evidence/session98/preregistration/MERGE_S98.json",
+   "note": "two-parent S98-MERGE"
+  },
+  {
+   "task": "T7725",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/MAVEN_S97_ON_FINAL.json]",
+   "provenance": "NATIVE",
+   "dependency": "T7724",
+   "evidence": "docs/audit/evidence/session98/MAVEN_S97_ON_FINAL.json",
+   "note": "S97 Maven chunks on the S98-MERGE tree"
+  },
+  {
+   "task": "T7726",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/ERRATA_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/preregistration/ERRATA_S98.json",
+   "note": "E18-E22"
+  },
+  {
+   "task": "T7727",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/AUTHOR_DECISIONS_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/AUTHOR_DECISIONS_S98.json",
+   "note": "AD-187..199"
+  },
+  {
+   "task": "T7728",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/RULEBOOK_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/RULEBOOK_S98.json",
+   "note": "Rules 158-169, C13-C24"
+  },
+  {
+   "task": "T7729",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/SOURCE_QUOTES_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/preregistration/SOURCE_QUOTES_S98.json",
+   "note": "19 quotes with line hashes"
+  },
+  {
+   "task": "T7730",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/ARCHITECTURE_INVENTORY_S98.md]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/ARCHITECTURE_INVENTORY_S98.md",
+   "note": "regenerated inventory"
+  },
+  {
+   "task": "T7731",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/ARCHITECTURE_PLAN_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/preregistration/ARCHITECTURE_PLAN_S98.json",
+   "note": "AD-194 order"
+  },
+  {
+   "task": "T7732",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/ARCHITECTURE_PLAN_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "T7731",
+   "evidence": "docs/audit/evidence/session98/preregistration/ARCHITECTURE_PLAN_S98.json",
+   "note": "six in-place extensions"
+  },
+  {
+   "task": "T7733",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/SCHEMA_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/preregistration/SCHEMA_S98.json",
+   "note": "typed result schema"
+  },
+  {
+   "task": "T7734",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/PREDICTIONS_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/preregistration/PREDICTIONS_S98.json",
+   "note": "predictions + E8 budget (AD-193)"
+  },
+  {
+   "task": "T7735",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/TASK_PLAN_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "T7721-T7734",
+   "evidence": "docs/audit/evidence/session98/preregistration/TASK_PLAN_S98.json",
+   "note": "S98-PREREG d773f685 precedes S98-FLOW"
+  },
+  {
+   "task": "T7736",
+   "class": "PROVEN",
+   "label": "REDUCIBLE_OR_NOT_ABSOLUTELY_IRREDUCIBLE[|Gamma| = 6, dim 3, <chi,chi> = 2, dim Fix(Gamma) = 1, isotypic components (dim, <chi_W,chi_W>) [[2, 1], [1, 1]]]",
+   "provenance": "NATIVE",
+   "dependency": "T7731",
+   "evidence": "evidence98.json#algebra_chains/EquivariantBifurcation(Q).isotypic-decomposition",
+   "note": "EquivariantOperatorFamily / EquivariantEquationFamily carriers"
+  },
+  {
+   "task": "T7737",
+   "class": "PROVEN",
+   "label": "ISOTROPY_CENSUS[|Gamma| = 6: 4 conjugacy classes of subgroups (6 subgroups, enumeration complete by the maximal-subgroup join lemma); axial classes (dim Fix = 1) 2: [order 3, orbits [3], order 6, orbits [3]]; lattice inclusions 5, Fix monotonicity violations 0]",
+   "provenance": "NATIVE",
+   "dependency": "T7736",
+   "evidence": "evidence98.json#algebra_chains/EquivariantBifurcation(Q).isotropy-lattice",
+   "note": "EquivariantBifurcationAlgebra in ConcreteMathematics"
+  },
+  {
+   "task": "T7738",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#bifurcationAlgebraSpectralFlowMorseIsotropyBranching]",
+   "provenance": "NATIVE",
+   "dependency": "T7737",
+   "evidence": "MAVEN_S98.json#focused/bifurcationAlgebraSpectralFlowMorseIsotropyBranching",
+   "note": "spectral-decomposition"
+  },
+  {
+   "task": "T7739",
+   "class": "PROVEN",
+   "label": "REDUCIBLE_OR_NOT_ABSOLUTELY_IRREDUCIBLE[|Gamma| = 6, dim 3, <chi,chi> = 2, dim Fix(Gamma) = 1, isotypic components (dim, <chi_W,chi_W>) [[2, 1], [1, 1]]]",
+   "provenance": "NATIVE",
+   "dependency": "T7737",
+   "evidence": "evidence98.json#algebra_chains/EquivariantBifurcation(Q).isotypic-decomposition",
+   "note": "character projectors"
+  },
+  {
+   "task": "T7740",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#bifurcationAlgebraSpectralFlowMorseIsotropyBranching]",
+   "provenance": "NATIVE",
+   "dependency": "T7737",
+   "evidence": "MAVEN_S98.json#focused/bifurcationAlgebraSpectralFlowMorseIsotropyBranching",
+   "note": "spectral flow = 2 on S3-standard [-1, 1] (independent)"
+  },
+  {
+   "task": "T7741",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#bifurcationAlgebraSpectralFlowMorseIsotropyBranching]",
+   "provenance": "NATIVE",
+   "dependency": "T7737",
+   "evidence": "MAVEN_S98.json#focused/bifurcationAlgebraSpectralFlowMorseIsotropyBranching",
+   "note": "Morse index, both conventions and orientations"
+  },
+  {
+   "task": "T7742",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#bifurcationAlgebraSpectralFlowMorseIsotropyBranching]",
+   "provenance": "NATIVE",
+   "dependency": "T7737",
+   "evidence": "MAVEN_S98.json#focused/bifurcationAlgebraSpectralFlowMorseIsotropyBranching",
+   "note": "crossing-classify"
+  },
+  {
+   "task": "T7743",
+   "class": "PROVEN",
+   "label": "ISOTROPY_CENSUS[|Gamma| = 6: 4 conjugacy classes of subgroups (6 subgroups, enumeration complete by the maximal-subgroup join lemma); axial classes (dim Fix = 1) 2: [order 3, orbits [3], order 6, orbits [3]]; lattice inclusions 5, Fix monotonicity violations 0]",
+   "provenance": "NATIVE",
+   "dependency": "T7737",
+   "evidence": "evidence98.json#algebra_chains/EquivariantBifurcation(Q).isotropy-lattice",
+   "note": "S3: 6 subgroups, 4 classes"
+  },
+  {
+   "task": "T7744",
+   "class": "PROVEN",
+   "label": "EQUIVARIANT_BRANCHING[S3-standard: 1 axial isotropy classes, one branch each (Fix(Sigma) dim 1); branch geometry only]",
+   "provenance": "EXTERNAL_THEOREM",
+   "dependency": "T7743",
+   "evidence": "evidence98.json#ops/fold-bifurcation-cluster",
+   "note": "branching lemma on a declared S_n residual, hypotheses checked"
+  },
+  {
+   "task": "T7745",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#bifurcationAlgebraSpectralFlowMorseIsotropyBranching]",
+   "provenance": "NATIVE",
+   "dependency": "T7744",
+   "evidence": "MAVEN_S98.json#focused/bifurcationAlgebraSpectralFlowMorseIsotropyBranching",
+   "note": "Lyapunov-Schmidt on declared polynomial family"
+  },
+  {
+   "task": "T7746",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#bifurcationAlgebraSpectralFlowMorseIsotropyBranching]",
+   "provenance": "NATIVE",
+   "dependency": "T7737",
+   "evidence": "MAVEN_S98.json#focused/bifurcationAlgebraSpectralFlowMorseIsotropyBranching",
+   "note": "persistence radius gap^2/4"
+  },
+  {
+   "task": "T7747",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#bifurcationAlgebraSpectralFlowMorseIsotropyBranching]",
+   "provenance": "NATIVE",
+   "dependency": "T7744",
+   "evidence": "MAVEN_S98.json#focused/bifurcationAlgebraSpectralFlowMorseIsotropyBranching",
+   "note": "multi-eigen admissibility"
+  },
+  {
+   "task": "T7748",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#architectureFourAlgebrasInOrderAndTypedGraph]",
+   "provenance": "NATIVE",
+   "dependency": "T7737",
+   "evidence": "MAVEN_S98.json#focused/architectureFourAlgebrasInOrderAndTypedGraph",
+   "note": "laws, negatives, discovery"
+  },
+  {
+   "task": "T7749",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[R1 witness*: 16/16 pass]",
+   "provenance": "DERIVED",
+   "dependency": "-",
+   "evidence": "CHECK_INDEPENDENT98.json#R1 witness",
+   "note": "R1(a)-(c)"
+  },
+  {
+   "task": "T7750",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[R1 attainment*: 8/8 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7749",
+   "evidence": "CHECK_INDEPENDENT98.json#R1 attainment",
+   "note": "R1(d)"
+  },
+  {
+   "task": "T7751",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[R1 exhaustive*: 3/3 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7749",
+   "evidence": "CHECK_INDEPENDENT98.json#R1 exhaustive",
+   "note": "R1(e)"
+  },
+  {
+   "task": "T7752",
+   "class": "PROVEN",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7749",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "q_shrink both orientations"
+  },
+  {
+   "task": "T7753",
+   "class": "PROVEN",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "-",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "R2 ADM linearisation DERIVED (E22)"
+  },
+  {
+   "task": "T7754",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[R2 spectrum*: 8/8 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7753",
+   "evidence": "CHECK_INDEPENDENT98.json#R2 spectrum",
+   "note": "-1 (n-1), -2 (1)"
+  },
+  {
+   "task": "T7755",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[R2 constrained*: 8/8 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7754",
+   "evidence": "CHECK_INDEPENDENT98.json#R2 constrained",
+   "note": "n-2 and 1"
+  },
+  {
+   "task": "T7756",
+   "class": "PROVEN",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7754",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "direction-blindness"
+  },
+  {
+   "task": "T7757",
+   "class": "CONDITIONAL",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "-",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "R3: q_fold = 1 HARD_CORE (record only)"
+  },
+  {
+   "task": "T7758",
+   "class": "CONDITIONAL",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7757",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "R4: q_eff <= D-4 SOURCE_ENDPOINT_RULE"
+  },
+  {
+   "task": "T7759",
+   "class": "UNDERDETERMINED",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7758",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "direct vs sequential: no composition law"
+  },
+  {
+   "task": "T7760",
+   "class": "NOT_DERIVED",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7753",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "q_mode = q_fold NOT_IDENTIFIED"
+  },
+  {
+   "task": "T7761",
+   "class": "NOT_DERIVED",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7749",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "q_shrink = q_fold NOT_IDENTIFIED"
+  },
+  {
+   "task": "T7762",
+   "class": "NOT_DERIVED",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7753",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "q_mode = q_shrink NOT_IDENTIFIED"
+  },
+  {
+   "task": "T7763",
+   "class": "PROVEN",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7749-T7756",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "worked point (-1/3, 2/3, 2/3)"
+  },
+  {
+   "task": "T7764",
+   "class": "PROVEN",
+   "label": "EQUIVARIANT_BRANCHING[S3-standard: 1 axial isotropy classes, one branch each (Fix(Sigma) dim 1); branch geometry only]",
+   "provenance": "EXTERNAL_THEOREM",
+   "dependency": "T7743",
+   "evidence": "evidence98.json#ops/fold-bifurcation-cluster",
+   "note": "tied-cluster symmetry"
+  },
+  {
+   "task": "T7765",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[S_*: 7/7 pass]",
+   "provenance": "DERIVED",
+   "dependency": "-",
+   "evidence": "CHECK_INDEPENDENT98.json#S_",
+   "note": "S_m classes 1,2,4,11,19,56; axial iff two orbits"
+  },
+  {
+   "task": "T7766",
+   "class": "NOT_DERIVED",
+   "label": "REDUCTION_LINEAR_ONLY[kasner-circle-tidal: no native nonlinear ADM update equation beyond the linearised Bianchi I generator (S97 E22)]",
+   "provenance": "NATIVE",
+   "dependency": "T7753",
+   "evidence": "evidence98.json#ops/fold-bifurcation-adm",
+   "note": "no native nonlinear ADM residual"
+  },
+  {
+   "task": "T7767",
+   "class": "NOT_DERIVED",
+   "label": "REDUCTION_LINEAR_ONLY[kasner-circle-tidal: no native nonlinear ADM update equation beyond the linearised Bianchi I generator (S97 E22)]",
+   "provenance": "NATIVE",
+   "dependency": "T7766",
+   "evidence": "evidence98.json#ops/fold-bifurcation-adm",
+   "note": "box-quotient functional: no equivariant residual (MODE_FOLD_MAP_ABSENT)"
+  },
+  {
+   "task": "T7768",
+   "class": "NOT_DERIVED",
+   "label": "REDUCTION_LINEAR_ONLY[kasner-circle-tidal: no native nonlinear ADM update equation beyond the linearised Bianchi I generator (S97 E22)]",
+   "provenance": "NATIVE",
+   "dependency": "T7766-T7767",
+   "evidence": "evidence98.json#ops/fold-bifurcation-adm",
+   "note": "MODE_FOLD_MAP_ABSENT"
+  },
+  {
+   "task": "T7769",
+   "class": "PROVEN",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7749-T7763",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "op registered + flow"
+  },
+  {
+   "task": "T7770",
+   "class": "PROVEN",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7749-T7769",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "block B certificate"
+  },
+  {
+   "task": "T7771",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/SOURCE_QUOTES_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/preregistration/SOURCE_QUOTES_S98.json",
+   "note": "KK reading (AD-196 default)"
+  },
+  {
+   "task": "T7772",
+   "class": "CONDITIONAL",
+   "label": "CARRIER_PRESERVED[K_{4,1},SOURCE_CONDITIONAL[GR_BULK,KK,circle,isometry,truncation]][1 step(s) from K_{5,0}; sum rule and full constraint transported exactly (polynomial identity); G'_{sigma sigma} = 2(d-2)/(d-3); vacuum preserved iff p_a = 0: true]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7771",
+   "evidence": "evidence98.json#ops/fold-kk-reduce",
+   "note": "reduced metric, radion, action"
+  },
+  {
+   "task": "T7773",
+   "class": "CONDITIONAL",
+   "label": "CARRIER_PRESERVED[K_{4,1},SOURCE_CONDITIONAL[GR_BULK,KK,circle,isometry,truncation]][1 step(s) from K_{5,0}; sum rule and full constraint transported exactly (polynomial identity); G'_{sigma sigma} = 2(d-2)/(d-3); vacuum preserved iff p_a = 0: true]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7772",
+   "evidence": "evidence98.json#ops/fold-kk-reduce",
+   "note": "Einstein frame, tau ~ t^s"
+  },
+  {
+   "task": "T7774",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[R5 p_a lower bound*: 7/7 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7773",
+   "evidence": "CHECK_INDEPENDENT98.json#R5 p_a lower bound",
+   "note": "exponent map, d-3+p_a > 0 from the full constraint (C15)"
+  },
+  {
+   "task": "T7775",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[R5 KK map*: 19/19 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7774",
+   "evidence": "CHECK_INDEPENDENT98.json#R5 KK map",
+   "note": "Kasner-scalar constraint, G_ss = 2(d-2)/(d-3)"
+  },
+  {
+   "task": "T7776",
+   "class": "CONDITIONAL",
+   "label": "CARRIER_PRESERVED[K_{4,1},SOURCE_CONDITIONAL[GR_BULK,KK,circle,isometry,truncation]][1 step(s) from K_{5,0}; sum rule and full constraint transported exactly (polynomial identity); G'_{sigma sigma} = 2(d-2)/(d-3); vacuum preserved iff p_a = 0: true]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7775",
+   "evidence": "evidence98.json#ops/fold-kk-reduce",
+   "note": "S97 T7616 recovered as K_{4,1}"
+  },
+  {
+   "task": "T7777",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[R5 KK map*: 19/19 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7775",
+   "evidence": "CHECK_INDEPENDENT98.json#R5 KK map",
+   "note": "closure K_{d,m} -> K_{d-1,m+1}"
+  },
+  {
+   "task": "T7778",
+   "class": "PROVEN",
+   "label": "CARRIER_PRESERVED[K_{4,1},SOURCE_CONDITIONAL[GR_BULK,KK,circle,isometry,truncation]][1 step(s) from K_{5,0}; sum rule and full constraint transported exactly (polynomial identity); G'_{sigma sigma} = 2(d-2)/(d-3); vacuum preserved iff p_a = 0: true]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7777",
+   "evidence": "evidence98.json#ops/fold-kk-reduce",
+   "note": "sign counts in K_{d,m}"
+  },
+  {
+   "task": "T7779",
+   "class": "NOT_DERIVED",
+   "label": "CARRIER_PRESERVED[K_{4,1},SOURCE_CONDITIONAL[GR_BULK,KK,circle,isometry,truncation]][1 step(s) from K_{5,0}; sum rule and full constraint transported exactly (polynomial identity); G'_{sigma sigma} = 2(d-2)/(d-3); vacuum preserved iff p_a = 0: true]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7772",
+   "evidence": "evidence98.json#ops/fold-kk-reduce",
+   "note": "not derived: GR bulk, KK truncation, circle isometry (SOURCE_CONDITIONAL list)"
+  },
+  {
+   "task": "T7780",
+   "class": "CONDITIONAL",
+   "label": "CARRIER_PRESERVED[K_{4,1},SOURCE_CONDITIONAL[GR_BULK,KK,circle,isometry,truncation]][1 step(s) from K_{5,0}; sum rule and full constraint transported exactly (polynomial identity); G'_{sigma sigma} = 2(d-2)/(d-3); vacuum preserved iff p_a = 0: true]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7772-T7779",
+   "evidence": "evidence98.json#ops/fold-kk-reduce",
+   "note": "R5 verdict"
+  },
+  {
+   "task": "T7781",
+   "class": "PROVEN",
+   "label": "NATIVE_ROUTE_UNDERDETERMINED[SIGNED: box form at 0 inertia [1, 1, 0], no stationary point; strain inertia [1, 2, 2]; operator with DECLARED_COMPARATOR metric; trigger-surface direction NOT_DEFINED]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "-",
+   "evidence": "evidence98.json#ops/fold-bifurcation-occupancy",
+   "note": "functional and variation domain recorded"
+  },
+  {
+   "task": "T7782",
+   "class": "CONDITIONAL",
+   "label": "NATIVE_ROUTE_UNDERDETERMINED[SIGNED: box form at 0 inertia [1, 1, 0], no stationary point; strain inertia [1, 2, 2]; operator with DECLARED_COMPARATOR metric; trigger-surface direction NOT_DEFINED]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7781",
+   "evidence": "evidence98.json#ops/fold-bifurcation-occupancy",
+   "note": "first variation at saturation"
+  },
+  {
+   "task": "T7783",
+   "class": "UNDERDETERMINED",
+   "label": "NATIVE_ROUTE_UNDERDETERMINED[SIGNED: box form at 0 inertia [1, 1, 0], no stationary point; strain inertia [1, 2, 2]; operator with DECLARED_COMPARATOR metric; trigger-surface direction NOT_DEFINED]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7781",
+   "evidence": "evidence98.json#ops/fold-bifurcation-occupancy",
+   "note": "SIGNED branch"
+  },
+  {
+   "task": "T7784",
+   "class": "UNDERDETERMINED",
+   "label": "NATIVE_ROUTE_UNDERDETERMINED[SIGNED: box form at 0 inertia [1, 1, 0], no stationary point; strain inertia [1, 2, 2]; operator with DECLARED_COMPARATOR metric; trigger-surface direction NOT_DEFINED]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7781",
+   "evidence": "evidence98.json#ops/fold-bifurcation-occupancy",
+   "note": "POSITIVE_MEASURE: positivity does not give a PSD Hessian (C22)"
+  },
+  {
+   "task": "T7785",
+   "class": "CONDITIONAL",
+   "label": "NATIVE_ROUTE_UNDERDETERMINED[SIGNED: box form at 0 inertia [1, 1, 0], no stationary point; strain inertia [1, 2, 2]; operator with DECLARED_COMPARATOR metric; trigger-surface direction NOT_DEFINED]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7783",
+   "evidence": "evidence98.json#ops/fold-bifurcation-occupancy",
+   "note": "operator only with DECLARED_COMPARATOR metric"
+  },
+  {
+   "task": "T7786",
+   "class": "UNDERDETERMINED",
+   "label": "NATIVE_ROUTE_UNDERDETERMINED[SIGNED: box form at 0 inertia [1, 1, 0], no stationary point; strain inertia [1, 2, 2]; operator with DECLARED_COMPARATOR metric; trigger-surface direction NOT_DEFINED]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7783",
+   "evidence": "evidence98.json#ops/fold-bifurcation-occupancy",
+   "note": "trigger-surface direction NOT_DEFINED; S50 extremum retired"
+  },
+  {
+   "task": "T7787",
+   "class": "UNDERDETERMINED",
+   "label": "NATIVE_ROUTE_UNDERDETERMINED[SIGNED: box form at 0 inertia [1, 1, 0], no stationary point; strain inertia [1, 2, 2]; operator with DECLARED_COMPARATOR metric; trigger-surface direction NOT_DEFINED]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7781-T7786",
+   "evidence": "evidence98.json#ops/fold-bifurcation-occupancy",
+   "note": "occupancy verdict"
+  },
+  {
+   "task": "T7788",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/preregistration/SOURCE_QUOTES_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/preregistration/SOURCE_QUOTES_S98.json",
+   "note": "nu / nu_bulk source search"
+  },
+  {
+   "task": "T7789",
+   "class": "PROVEN",
+   "label": "NU_TRIGGER_CONDITIONAL[RVM,k=4->3,local collapse law absent][exchange identity true, Raychaudhuri identity true; source relation omits 3 H rho_m; nu_eff != nu in general]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7788",
+   "evidence": "evidence98.json#ops/fold-nu-bridge",
+   "note": "RVM law, exchange identity exact"
+  },
+  {
+   "task": "T7790",
+   "class": "PROVEN",
+   "label": "NU_TRIGGER_CONDITIONAL[RVM,k=4->3,local collapse law absent][exchange identity true, Raychaudhuri identity true; source relation omits 3 H rho_m; nu_eff != nu in general]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7789",
+   "evidence": "evidence98.json#ops/fold-nu-bridge",
+   "note": "content law symbolic in nu"
+  },
+  {
+   "task": "T7791",
+   "class": "UNDERDETERMINED",
+   "label": "NU_TRIGGER_CONDITIONAL[RVM,k=4->3,local collapse law absent][exchange identity true, Raychaudhuri identity true; source relation omits 3 H rho_m; nu_eff != nu in general]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7790",
+   "evidence": "evidence98.json#ops/fold-nu-bridge",
+   "note": "regional measure / G_k not supplied"
+  },
+  {
+   "task": "T7792",
+   "class": "PATH_DEPENDENT_OR_NO_GO",
+   "label": "CHECK_INDEPENDENT98[nu NO_GO*: 5/5 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7790",
+   "evidence": "CHECK_INDEPENDENT98.json#nu NO_GO",
+   "note": "homogeneous expanding NO_GO (nu_eff < 1/3)"
+  },
+  {
+   "task": "T7793",
+   "class": "CONDITIONAL",
+   "label": "NU_TRIGGER_CONDITIONAL[RVM,k=4->3,local collapse law absent][exchange identity true, Raychaudhuri identity true; source relation omits 3 H rho_m; nu_eff != nu in general]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7792",
+   "evidence": "evidence98.json#ops/fold-nu-bridge",
+   "note": "k=4->3 conditional bridge"
+  },
+  {
+   "task": "T7794",
+   "class": "NOT_DERIVED",
+   "label": "NU_TRIGGER_CONDITIONAL[RVM,k=4->3,local collapse law absent][exchange identity true, Raychaudhuri identity true; source relation omits 3 H rho_m; nu_eff != nu in general]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7788",
+   "evidence": "evidence98.json#ops/fold-nu-bridge",
+   "note": "bulk triggers: nu_bulk symbolic, never numeric"
+  },
+  {
+   "task": "T7795",
+   "class": "CONDITIONAL",
+   "label": "NU_TRIGGER_CONDITIONAL[RVM,k=4->3,local collapse law absent][exchange identity true, Raychaudhuri identity true; source relation omits 3 H rho_m; nu_eff != nu in general]",
+   "provenance": "SOURCE_CONDITIONAL",
+   "dependency": "T7788-T7794",
+   "evidence": "evidence98.json#ops/fold-nu-bridge",
+   "note": "NuTriggerBridgeResult verdict"
+  },
+  {
+   "task": "T7796",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/evidence98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/evidence98.json",
+   "note": "avalanche audit: fold-avalanche byte-identical (Session98AdapterHashTest)"
+  },
+  {
+   "task": "T7797",
+   "class": "PROVEN",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7796",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "CascadeStage types"
+  },
+  {
+   "task": "T7798",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[cascade ratio orientation*: 1/1 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7797",
+   "evidence": "CHECK_INDEPENDENT98.json#cascade ratio orientation",
+   "note": "r_i = A_pre/A_post (C20)"
+  },
+  {
+   "task": "T7799",
+   "class": "CONDITIONAL",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7797",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "selection rule declared input, never closes"
+  },
+  {
+   "task": "T7800",
+   "class": "CONDITIONAL",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7797-T7799",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "general recurrence"
+  },
+  {
+   "task": "T7801",
+   "class": "CONDITIONAL",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7800",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "tau_retrig < tau_relax"
+  },
+  {
+   "task": "T7802",
+   "class": "UNDERDETERMINED",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7800",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "TIMING_ORDER_UNDERDETERMINED"
+  },
+  {
+   "task": "T7803",
+   "class": "NOT_DERIVED",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7800",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "RELAXATION_LAW_ABSENT"
+  },
+  {
+   "task": "T7804",
+   "class": "CONDITIONAL",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7800",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "q_eff <= min(D-4, j*) with first-undershoot convention"
+  },
+  {
+   "task": "T7805",
+   "class": "UNDERDETERMINED",
+   "label": "CHECK_INDEPENDENT98[direct vs sequential*: 1/1 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7800",
+   "evidence": "CHECK_INDEPENDENT98.json#direct vs sequential",
+   "note": "counter-model: residues differ"
+  },
+  {
+   "task": "T7806",
+   "class": "CONDITIONAL",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7800",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "full-cascade conditions"
+  },
+  {
+   "task": "T7807",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[cascade fixture chi*: 1/1 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7796",
+   "evidence": "CHECK_INDEPENDENT98.json#cascade fixture chi",
+   "note": "fixture regression = fold-avalanche chi"
+  },
+  {
+   "task": "T7808",
+   "class": "CONDITIONAL",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7800",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "op registered + flow"
+  },
+  {
+   "task": "T7809",
+   "class": "UNDERDETERMINED",
+   "label": "RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box 5 points, bounds true); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]",
+   "provenance": "DERIVED",
+   "dependency": "T7752",
+   "evidence": "evidence98.json#ops/fold-rank-theorem",
+   "note": "orientation interaction: both orientations reported (AD-195 default)"
+  },
+  {
+   "task": "T7810",
+   "class": "CONDITIONAL",
+   "label": "CASCADE_RECURRENCE_PROVED[conditional: content-preserving quotient, r_i = A_pre/A_post, stage-indexed gamma_(k_i,1)]; Q_EFF_BOUND[min(D-4, j*) = 3 (no undershoot: endpoint)]; events 0 (symbolic: upper count only); stop SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]; timing EQUAL; selection NOT_DEFINED",
+   "provenance": "DERIVED",
+   "dependency": "T7796-T7809",
+   "evidence": "evidence98.json#ops/fold-cascade-recurrence",
+   "note": "block D verdict"
+  },
+  {
+   "task": "T7811",
+   "class": "PROVEN",
+   "label": "DEFORMATION_COMPLEX[D_MODULI two-point R+R: dim C = (0, 1, 0), H^0 = 0, H^1 = 1, H^2 = 0 (unobstructed); local moduli dimension 1]",
+   "provenance": "NATIVE",
+   "dependency": "T7731",
+   "evidence": "evidence98.json#algebra_chains/SpectralTripleDeformation(Q).deformation-cohomology",
+   "note": "DeformationProblem carrier"
+  },
+  {
+   "task": "T7812",
+   "class": "PROVEN",
+   "label": "HOCHSCHILD[M2(Q): dim A = 4, center 1, HH^1 = 0 (Der 3 / Inn 3), HH^2 = 0 (algebra rigid)]",
+   "provenance": "NATIVE",
+   "dependency": "T7811",
+   "evidence": "evidence98.json#algebra_chains/SpectralTripleDeformation(Q).hochschild-cohomology",
+   "note": "SpectralTripleDeformationAlgebra"
+  },
+  {
+   "task": "T7813",
+   "class": "PROVEN",
+   "label": "DEFORMATION_COMPLEX[D_MODULI two-point R+R: dim C = (0, 1, 0), H^0 = 0, H^1 = 1, H^2 = 0 (unobstructed); local moduli dimension 1]",
+   "provenance": "NATIVE",
+   "dependency": "T7812",
+   "evidence": "evidence98.json#algebra_chains/SpectralTripleDeformation(Q).deformation-cohomology",
+   "note": "D-deformations: two-point H^1 = 1"
+  },
+  {
+   "task": "T7814",
+   "class": "PROVEN",
+   "label": "REPRESENTATION_DEFORMATION[M2(Q): H^1(A, End H) = 0 (derivations 3, inner 3, commutant 1); representation rigid]",
+   "provenance": "NATIVE",
+   "dependency": "T7812",
+   "evidence": "evidence98.json#algebra_chains/SpectralTripleDeformation(Q).representation-deformation",
+   "note": "representation deformations"
+  },
+  {
+   "task": "T7815",
+   "class": "NOT_DERIVED",
+   "label": "NATIVE_DEFORMATION_NOT_DEFINED[no native finite spectral triple: A3_FINITE_MAP_NOT_DERIVED[no native map from the A3 filtration / star configuration to finite spectral data (A, H, D, J, Gamma); deformation rigidity of comparators constrains the finite side only]; comparator results (A_F rigid) do not enter a verdict]",
+   "provenance": "NATIVE",
+   "dependency": "T7812",
+   "evidence": "evidence98.json#ops/sm-deformation-native",
+   "note": "subalgebra embedding variety: no native finite triple to embed"
+  },
+  {
+   "task": "T7816",
+   "class": "NOT_DERIVED",
+   "label": "Q_EXTENSION_NOT_DEFINED[no source Q-carrier deformation complex: Q-fibre extension classes and their gluing differential are not specified]",
+   "provenance": "NATIVE",
+   "dependency": "T7812",
+   "evidence": "evidence98.json#ops/q-extension-uniqueness",
+   "note": "Q-carrier-compatible"
+  },
+  {
+   "task": "T7817",
+   "class": "PROVEN",
+   "label": "DEFORMATION_COMPLEX[D_MODULI two-point R+R: dim C = (0, 1, 0), H^0 = 0, H^1 = 1, H^2 = 0 (unobstructed); local moduli dimension 1]",
+   "provenance": "NATIVE",
+   "dependency": "T7813",
+   "evidence": "evidence98.json#algebra_chains/SpectralTripleDeformation(Q).deformation-cohomology",
+   "note": "cohomology, obstruction, moduli dimension"
+  },
+  {
+   "task": "T7818",
+   "class": "NOT_DERIVED",
+   "label": "GLUING_ABSENT[intertwining fails on 0 pair(s), 276 undecided][16 complexes, 17 Q components (2 with a unique local Q plane); shared fibres 13, candidate morphisms 277 (identity on the common fibre: canonical), certified intertwiners 1, failing 0, undecided (local Q at the vertex not available) 276; INVESTIGATE_ONLY (AD-191), no clique closure]",
+   "provenance": "NATIVE",
+   "dependency": "T7817",
+   "evidence": "evidence98.json#ops/q-shared-vertex-morphism",
+   "note": "local-to-global"
+  },
+  {
+   "task": "T7819",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#deformationAlgebraAndComparators]",
+   "provenance": "NATIVE",
+   "dependency": "T7812",
+   "evidence": "MAVEN_S98.json#focused/deformationAlgebraAndComparators",
+   "note": "laws, negatives, discovery"
+  },
+  {
+   "task": "T7820",
+   "class": "PROVEN",
+   "label": "SEPARABLE[A_F: dim 24, regular trace form det != 0, inertia [11, 13, 0]; HH^k(A, M) = 0 for k >= 1 and every bimodule M: algebra and representation deformations rigid]",
+   "provenance": "EXTERNAL_THEOREM",
+   "dependency": "T7812",
+   "evidence": "evidence98.json#ops/sm-deformation-comparator",
+   "note": "gauge-algebra rigidity (comparator)"
+  },
+  {
+   "task": "T7821",
+   "class": "UNDERDETERMINED",
+   "label": "DEFORMATION_COMPLEX[D_MODULI two-point R+R: dim C = (0, 1, 0), H^0 = 0, H^1 = 1, H^2 = 0 (unobstructed); local moduli dimension 1]",
+   "provenance": "NATIVE",
+   "dependency": "T7813",
+   "evidence": "evidence98.json#algebra_chains/SpectralTripleDeformation(Q).deformation-cohomology",
+   "note": "D_F moduli of the SM comparator not computed; two-point comparator H^1 = 1"
+  },
+  {
+   "task": "T7822",
+   "class": "NOT_DERIVED",
+   "label": "Q_EXTENSION_NOT_DEFINED[no source Q-carrier deformation complex: Q-fibre extension classes and their gluing differential are not specified]",
+   "provenance": "NATIVE",
+   "dependency": "T7816",
+   "evidence": "evidence98.json#ops/q-extension-uniqueness",
+   "note": "native Q2"
+  },
+  {
+   "task": "T7823",
+   "class": "NOT_DERIVED",
+   "label": "NATIVE_DEFORMATION_NOT_DEFINED[no native finite spectral triple: A3_FINITE_MAP_NOT_DERIVED[no native map from the A3 filtration / star configuration to finite spectral data (A, H, D, J, Gamma); deformation rigidity of comparators constrains the finite side only]; comparator results (A_F rigid) do not enter a verdict]",
+   "provenance": "NATIVE",
+   "dependency": "T7835",
+   "evidence": "evidence98.json#ops/sm-deformation-native",
+   "note": "native deformation verdict"
+  },
+  {
+   "task": "T7824",
+   "class": "PROVEN",
+   "label": "EXTENSION[derived-carrier-constraints: registered, exercised through AlgebraFlow in extensionsOfSixExistingAlgebras]",
+   "provenance": "NATIVE",
+   "dependency": "T7835",
+   "evidence": "MAVEN_S98.json#focused/derived-carrier-constraints",
+   "note": "FiniteDiracModuli extension"
+  },
+  {
+   "task": "T7825",
+   "class": "PROVEN",
+   "label": "EXTENSION[native-descent-scope: registered, exercised through AlgebraFlow in extensionsOfSixExistingAlgebras]",
+   "provenance": "NATIVE",
+   "dependency": "T7830",
+   "evidence": "MAVEN_S98.json#focused/native-descent-scope",
+   "note": "Tannakian extension"
+  },
+  {
+   "task": "T7826",
+   "class": "PROVEN",
+   "label": "GLUING_ABSENT[intertwining fails on 0 pair(s), 276 undecided][16 complexes, 17 Q components (2 with a unique local Q plane); shared fibres 13, candidate morphisms 277 (identity on the common fibre: canonical), certified intertwiners 1, failing 0, undecided (local Q at the vertex not available) 276; INVESTIGATE_ONLY (AD-191), no clique closure]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "evidence98.json#ops/q-shared-vertex-morphism",
+   "note": "13 shared fibres"
+  },
+  {
+   "task": "T7827",
+   "class": "PROVEN",
+   "label": "GLUING_ABSENT[intertwining fails on 0 pair(s), 276 undecided][16 complexes, 17 Q components (2 with a unique local Q plane); shared fibres 13, candidate morphisms 277 (identity on the common fibre: canonical), certified intertwiners 1, failing 0, undecided (local Q at the vertex not available) 276; INVESTIGATE_ONLY (AD-191), no clique closure]",
+   "provenance": "NATIVE",
+   "dependency": "T7826",
+   "evidence": "evidence98.json#ops/q-shared-vertex-morphism",
+   "note": "277 candidates"
+  },
+  {
+   "task": "T7828",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[groupoid laws*: 1/1 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7827",
+   "evidence": "CHECK_INDEPENDENT98.json#groupoid laws",
+   "note": "groupoid laws on certified morphisms"
+  },
+  {
+   "task": "T7829",
+   "class": "PROVEN",
+   "label": "GROUPOID_NOT_CONNECTED[1 certified intertwiner(s), 16 connected component(s) of the morphism graph; holonomy of identity morphisms is trivial on every cycle; global Q NOT glued (no clique closure)]",
+   "provenance": "NATIVE",
+   "dependency": "T7828",
+   "evidence": "evidence98.json#ops/q-groupoid-holonomy",
+   "note": "holonomy trivial on identity morphisms"
+  },
+  {
+   "task": "T7830",
+   "class": "NOT_DERIVED",
+   "label": "GROUPOID_NOT_CONNECTED[1 certified intertwiner(s), 16 connected component(s) of the morphism graph; holonomy of identity morphisms is trivial on every cycle; global Q NOT glued (no clique closure)]",
+   "provenance": "NATIVE",
+   "dependency": "T7826-T7829",
+   "evidence": "evidence98.json#ops/q-groupoid-holonomy",
+   "note": "Q gluing verdict"
+  },
+  {
+   "task": "T7831",
+   "class": "PROVEN",
+   "label": "EXTENSION[kempf-certification-scope: registered, exercised through AlgebraFlow in extensionsOfSixExistingAlgebras]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "MAVEN_S98.json#focused/kempf-certification-scope",
+   "note": "ReductiveIncidenceInvariant extension"
+  },
+  {
+   "task": "T7832",
+   "class": "PROVEN",
+   "label": "A3_NOT_SELECTED[missing selector: no native map from fold/Q history to star configurations; star 71 is separated by its invariant tuple (sl5 stabiliser 0, u(5) commutant 1, class 20), 4 labels, 96 nonzero degree-5 brackets, flag-torus unstable false; 13 one-line stars; A3 -> finite: NOT_DERIVED (no native map; deformation results constrain only the finite side)]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "evidence98.json#ops/a3-star71-analysis",
+   "note": "star 71 invariant tuple unique"
+  },
+  {
+   "task": "T7833",
+   "class": "PROVEN",
+   "label": "A3_NOT_SELECTED[missing selector: no native map from fold/Q history to star configurations; star 71 is separated by its invariant tuple (sl5 stabiliser 0, u(5) commutant 1, class 20), 4 labels, 96 nonzero degree-5 brackets, flag-torus unstable false; 13 one-line stars; A3 -> finite: NOT_DERIVED (no native map; deformation results constrain only the finite side)]",
+   "provenance": "NATIVE",
+   "dependency": "T7832",
+   "evidence": "evidence98.json#ops/a3-star71-analysis",
+   "note": "96 nonzero brackets, 4 labels"
+  },
+  {
+   "task": "T7834",
+   "class": "NOT_DERIVED",
+   "label": "A3_NOT_SELECTED[missing selector: no native map fold/Q history -> star configuration; invariants distinguish star 71: true (an invariant is not a selector)]",
+   "provenance": "NATIVE",
+   "dependency": "T7832",
+   "evidence": "evidence98.json#ops/a3-native-selector",
+   "note": "native selector search"
+  },
+  {
+   "task": "T7835",
+   "class": "NOT_DERIVED",
+   "label": "A3_FINITE_MAP_NOT_DERIVED[no native map from the A3 filtration / star configuration to finite spectral data (A, H, D, J, Gamma); deformation rigidity of comparators constrains the finite side only]",
+   "provenance": "NATIVE",
+   "dependency": "T7834",
+   "evidence": "evidence98.json#ops/a3-finite-map",
+   "note": "A3 -> finite"
+  },
+  {
+   "task": "T7836",
+   "class": "PROVEN",
+   "label": "JACOBI_VERIFIED[E8: 2511496 unordered basis triples, 0 failures; antisymmetry failures 0; integral structure constants, max |c| = 6; Frenkel-Kac sign cocycle eps of S94]",
+   "provenance": "NATIVE",
+   "dependency": "T7731",
+   "evidence": "evidence98.json#algebra_chains/ExceptionalLieRepresentation(Q).jacobi-certificate",
+   "note": "ExceptionalLieData carrier"
+  },
+  {
+   "task": "T7837",
+   "class": "PROVEN",
+   "label": "JACOBI_VERIFIED[E8: 2511496 unordered basis triples, 0 failures; antisymmetry failures 0; integral structure constants, max |c| = 6; Frenkel-Kac sign cocycle eps of S94]",
+   "provenance": "NATIVE",
+   "dependency": "T7836",
+   "evidence": "evidence98.json#algebra_chains/ExceptionalLieRepresentation(Q).jacobi-certificate",
+   "note": "ExceptionalLieRepresentationAlgebra"
+  },
+  {
+   "task": "T7838",
+   "class": "PROVEN",
+   "label": "JACOBI_VERIFIED[E8: 2511496 unordered basis triples, 0 failures; antisymmetry failures 0; integral structure constants, max |c| = 6; Frenkel-Kac sign cocycle eps of S94]",
+   "provenance": "NATIVE",
+   "dependency": "T7837",
+   "evidence": "evidence98.json#algebra_chains/ExceptionalLieRepresentation(Q).jacobi-certificate",
+   "note": "S94 integral bracket, hash-checked"
+  },
+  {
+   "task": "T7839",
+   "class": "PROVEN",
+   "label": "JACOBI_VERIFIED[E8: 2511496 unordered basis triples, 0 failures; antisymmetry failures 0; integral structure constants, max |c| = 6; Frenkel-Kac sign cocycle eps of S94]",
+   "provenance": "NATIVE",
+   "dependency": "T7838",
+   "evidence": "evidence98.json#algebra_chains/ExceptionalLieRepresentation(Q).jacobi-certificate",
+   "note": "Jacobi on all 2,511,496 triples"
+  },
+  {
+   "task": "T7840",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[E8 248*: 1/1 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7837",
+   "evidence": "CHECK_INDEPENDENT98.json#E8 248",
+   "note": "highest-weight modules (Freudenthal)"
+  },
+  {
+   "task": "T7841",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[E8 fundamental Weyl*: 1/1 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7840",
+   "evidence": "CHECK_INDEPENDENT98.json#E8 fundamental Weyl",
+   "note": "Weyl dimension; centraliser via S-perp"
+  },
+  {
+   "task": "T7842",
+   "class": "PROVEN",
+   "label": "SUBALGEBRA_FROM_CARRIER[class 2, |S| = 2: Psi = Phi cap span S has 6 roots, rank 2, components [A2]; centraliser roots S-perp 72 (rank 6, [E6]), extra torus dim 0; types read from (rank, #roots) only]",
+   "provenance": "NATIVE",
+   "dependency": "T7837",
+   "evidence": "evidence98.json#ops/e8-carrier-subalgebra",
+   "note": "subalgebra from carrier"
+  },
+  {
+   "task": "T7843",
+   "class": "PROVEN",
+   "label": "BRANCHING_ALONG_CARRIER_TORUS[class 2: 248 -> 13 weight classes of the rank-2 torus (pairings with S), total 248; self-conjugate true => vector-like: CHIRALITY_NOT_DERIVED; no hypercharge inserted]",
+   "provenance": "NATIVE",
+   "dependency": "T7842",
+   "evidence": "evidence98.json#ops/e8-carrier-branching",
+   "note": "branching / decomposition"
+  },
+  {
+   "task": "T7844",
+   "class": "PROVEN",
+   "label": "EXTENSION[carrier-embedding-branching: registered, exercised through AlgebraFlow in extensionsOfSixExistingAlgebras]",
+   "provenance": "NATIVE",
+   "dependency": "T7843",
+   "evidence": "MAVEN_S98.json#focused/carrier-embedding-branching",
+   "note": "MatrixLie extension"
+  },
+  {
+   "task": "T7845",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#exceptionalLieJacobiWeylFreudenthalAndCarriers]",
+   "provenance": "NATIVE",
+   "dependency": "T7837",
+   "evidence": "MAVEN_S98.json#focused/exceptionalLieJacobiWeylFreudenthalAndCarriers",
+   "note": "laws, negatives, discovery"
+  },
+  {
+   "task": "T7846",
+   "class": "UNDERDETERMINED",
+   "label": "E8_CARRIER_CLASSIFICATION_PARTIAL[covered: 87 W_0-classes of root-support carriers; G_0-classes between 68 (distinct graded invariants) and 87 (W_0 classes); bounded search 4000 candidates (CAP_REACHED[4000]), G_0-orbit dimensions [11, 14, 18, 22], carrier dimensions [11, 14, 18, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48], dimensions not",
+   "provenance": "NATIVE",
+   "dependency": "T7734",
+   "evidence": "evidence98.json#ops/e8-g0-conjugacy",
+   "note": "AD-193 budget executed (cap 4000)"
+  },
+  {
+   "task": "T7847",
+   "class": "UNDERDETERMINED",
+   "label": "E8_CARRIER_CLASSIFICATION_PARTIAL[covered: 87 W_0-classes of root-support carriers; G_0-classes between 68 (distinct graded invariants) and 87 (W_0 classes); bounded search 4000 candidates (CAP_REACHED[4000]), G_0-orbit dimensions [11, 14, 18, 22], carrier dimensions [11, 14, 18, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48], dimensions not",
+   "provenance": "NATIVE",
+   "dependency": "T7846",
+   "evidence": "evidence98.json#ops/e8-g0-conjugacy",
+   "note": "completeness not proved (C24)"
+  },
+  {
+   "task": "T7848",
+   "class": "UNDERDETERMINED",
+   "label": "E8_CARRIER_CLASSIFICATION_PARTIAL[covered: 87 W_0-classes of root-support carriers; G_0-classes between 68 (distinct graded invariants) and 87 (W_0 classes); bounded search 4000 candidates (CAP_REACHED[4000]), G_0-orbit dimensions [11, 14, 18, 22], carrier dimensions [11, 14, 18, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48], dimensions not",
+   "provenance": "NATIVE",
+   "dependency": "T7846",
+   "evidence": "evidence98.json#ops/e8-g0-conjugacy",
+   "note": "G_0 classes between 68 and 87"
+  },
+  {
+   "task": "T7849",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[E8*: 7/7 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7846",
+   "evidence": "CHECK_INDEPENDENT98.json#E8",
+   "note": "independent E8 checks"
+  },
+  {
+   "task": "T7850",
+   "class": "UNDERDETERMINED",
+   "label": "E8_CARRIER_CLASSIFICATION_PARTIAL[covered: 87 W_0-classes of root-support carriers; G_0-classes between 68 (distinct graded invariants) and 87 (W_0 classes); bounded search 4000 candidates (CAP_REACHED[4000]), G_0-orbit dimensions [11, 14, 18, 22], carrier dimensions [11, 14, 18, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48], dimensions not",
+   "provenance": "NATIVE",
+   "dependency": "T7846-T7849",
+   "evidence": "evidence98.json#ops/e8-g0-conjugacy",
+   "note": "E8 classification verdict"
+  },
+  {
+   "task": "T7851",
+   "class": "PROVEN",
+   "label": "SUBALGEBRA_FROM_CARRIER[class 2, |S| = 2: Psi = Phi cap span S has 6 roots, rank 2, components [A2]; centraliser roots S-perp 72 (rank 6, [E6]), extra torus dim 0; types read from (rank, #roots) only]",
+   "provenance": "NATIVE",
+   "dependency": "T7842",
+   "evidence": "evidence98.json#ops/e8-carrier-subalgebra",
+   "note": "op registered + flow"
+  },
+  {
+   "task": "T7852",
+   "class": "PROVEN",
+   "label": "SUBALGEBRA_FROM_CARRIER[class 2, |S| = 2: Psi = Phi cap span S has 6 roots, rank 2, components [A2]; centraliser roots S-perp 72 (rank 6, [E6]), extra torus dim 0; types read from (rank, #roots) only]",
+   "provenance": "NATIVE",
+   "dependency": "T7851",
+   "evidence": "evidence98.json#ops/e8-carrier-subalgebra",
+   "note": "types from (rank, #roots)"
+  },
+  {
+   "task": "T7853",
+   "class": "PROVEN",
+   "label": "BRANCHING_ALONG_CARRIER_TORUS[class 2: 248 -> 13 weight classes of the rank-2 torus (pairings with S), total 248; self-conjugate true => vector-like: CHIRALITY_NOT_DERIVED; no hypercharge inserted]",
+   "provenance": "NATIVE",
+   "dependency": "T7843",
+   "evidence": "evidence98.json#ops/e8-carrier-branching",
+   "note": "op registered + flow"
+  },
+  {
+   "task": "T7854",
+   "class": "NOT_DERIVED",
+   "label": "EMBEDDING_NOT_DERIVED[22/87 carrier classes reach a subalgebra containing A2 + A1 (types from invariants; first [5, 8, 10, 13, 14, 19, 23, 24, 26, 28, 29, 32]); chiral one-family content on 0 (the branched 248 is self-conjugate on every carrier torus => CHIRALITY_NOT_DERIVED); hypercharge never inserted]",
+   "provenance": "NATIVE",
+   "dependency": "T7853",
+   "evidence": "evidence98.json#ops/e8-sm-chain",
+   "note": "E8 -> SM-object test"
+  },
+  {
+   "task": "T7855",
+   "class": "UNDERDETERMINED",
+   "label": "E8_CARRIER_CLASSIFICATION_PARTIAL[covered: 87 W_0-classes of root-support carriers; G_0-classes between 68 (distinct graded invariants) and 87 (W_0 classes); bounded search 4000 candidates (CAP_REACHED[4000]), G_0-orbit dimensions [11, 14, 18, 22], carrier dimensions [11, 14, 18, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48], dimensions not",
+   "provenance": "NATIVE",
+   "dependency": "T7836-T7854",
+   "evidence": "evidence98.json#ops/e8-g0-conjugacy",
+   "note": "block F verdict (partial)"
+  },
+  {
+   "task": "T7856",
+   "class": "PROVEN",
+   "label": "EQUIVARIANT_INDEX_REGULAR_REPRESENTATION[figure-eight 3-cover: |Gamma| = 3, ordinary index -3, virtual index = -1 x Reg; characters vanish off identity (free action, no fixed cells); this does not imply zero ordinary index or absent chirality]",
+   "provenance": "NATIVE",
+   "dependency": "T7731",
+   "evidence": "evidence98.json#algebra_chains/EquivariantIndex(Q).equivariant-index",
+   "note": "IndexProblem carrier"
+  },
+  {
+   "task": "T7857",
+   "class": "PROVEN",
+   "label": "EQUIVARIANT_INDEX_REGULAR_REPRESENTATION[figure-eight 3-cover: |Gamma| = 3, ordinary index -3, virtual index = -1 x Reg; characters vanish off identity (free action, no fixed cells); this does not imply zero ordinary index or absent chirality]",
+   "provenance": "NATIVE",
+   "dependency": "T7856",
+   "evidence": "evidence98.json#algebra_chains/EquivariantIndex(Q).equivariant-index",
+   "note": "EquivariantIndexAlgebra"
+  },
+  {
+   "task": "T7858",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#equivariantIndexLocalisationEtaAndFoldScope]",
+   "provenance": "NATIVE",
+   "dependency": "T7857",
+   "evidence": "MAVEN_S98.json#focused/equivariantIndexLocalisationEtaAndFoldScope",
+   "note": "dirac-index = V - E"
+  },
+  {
+   "task": "T7859",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#equivariantIndexLocalisationEtaAndFoldScope]",
+   "provenance": "NATIVE",
+   "dependency": "T7857",
+   "evidence": "MAVEN_S98.json#focused/equivariantIndexLocalisationEtaAndFoldScope",
+   "note": "spectral-flow-index"
+  },
+  {
+   "task": "T7860",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#equivariantIndexLocalisationEtaAndFoldScope]",
+   "provenance": "NATIVE",
+   "dependency": "T7857",
+   "evidence": "MAVEN_S98.json#focused/equivariantIndexLocalisationEtaAndFoldScope",
+   "note": "equivariant index, Lefschetz localisation"
+  },
+  {
+   "task": "T7861",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#equivariantIndexLocalisationEtaAndFoldScope]",
+   "provenance": "NATIVE",
+   "dependency": "T7857",
+   "evidence": "MAVEN_S98.json#focused/equivariantIndexLocalisationEtaAndFoldScope",
+   "note": "eta / boundary correction"
+  },
+  {
+   "task": "T7862",
+   "class": "PROVEN",
+   "label": "EXTENSION[post-fold-spin-support: registered, exercised through AlgebraFlow in extensionsOfSixExistingAlgebras]",
+   "provenance": "NATIVE",
+   "dependency": "T7780",
+   "evidence": "MAVEN_S98.json#focused/post-fold-spin-support",
+   "note": "SpinGeometry extension"
+  },
+  {
+   "task": "T7863",
+   "class": "PROVEN",
+   "label": "EXTENSION[derived-mixed-anomaly: registered, exercised through AlgebraFlow in extensionsOfSixExistingAlgebras]",
+   "provenance": "NATIVE",
+   "dependency": "T7843",
+   "evidence": "MAVEN_S98.json#focused/derived-mixed-anomaly",
+   "note": "LocalBRST extension"
+  },
+  {
+   "task": "T7864",
+   "class": "PROVEN",
+   "label": "MAVEN[Session98CriticalDerivationTest#equivariantIndexLocalisationEtaAndFoldScope]",
+   "provenance": "NATIVE",
+   "dependency": "T7857",
+   "evidence": "MAVEN_S98.json#focused/equivariantIndexLocalisationEtaAndFoldScope",
+   "note": "laws, negatives, discovery"
+  },
+  {
+   "task": "T7865",
+   "class": "PROVEN",
+   "label": "CHECK_INDEPENDENT98[free Z_*: 5/5 pass]",
+   "provenance": "DERIVED",
+   "dependency": "T7857",
+   "evidence": "CHECK_INDEPENDENT98.json#free Z_",
+   "note": "free-action theorem: -1 x Reg on the figure-eight covers"
+  },
+  {
+   "task": "T7866",
+   "class": "NOT_DERIVED",
+   "label": "INDEX_ACTION_NOT_DEFINED[fold: S96/S97 supply a fixed-point-free fold description and a Z2 orientation datum, but no finite group action on the fold geometry, no spinor-bundle lift and no equivariant Dirac operator; the free-action theorem is not applied]",
+   "provenance": "NATIVE",
+   "dependency": "T7865",
+   "evidence": "evidence98.json#ops/fold-index-free-quotient",
+   "note": "native fold application"
+  },
+  {
+   "task": "T7867",
+   "class": "NOT_DERIVED",
+   "label": "BOUNDARY_INDEX_NOT_DEFINED[dV: the source supplies no compact manifold-with-boundary with an elliptic operator and an admissible boundary condition; no APS condition, orbifold or fixed point inserted (AD-179 NO)]",
+   "provenance": "NATIVE",
+   "dependency": "T7861",
+   "evidence": "evidence98.json#ops/fold-index-boundary",
+   "note": "boundary route on dV"
+  },
+  {
+   "task": "T7868",
+   "class": "NOT_DERIVED",
+   "label": "INDEX_FAMILY_NOT_DEFINED[K_{d,0} -> K_{d-1,1}: the carrier map exists (CARRIER_PRESERVED[K_{4,1},SOURCE_CONDITIONAL[GR_BULK,KK,circle,isometry,truncation]][1 step(s) from K_{5,0}; sum rule and full constraint transported exactly (polynomial identity); G'_{sigma sigma} = 2(d-2)/(d-3); vacuum preserved iff p_a = 0: true]) but no Dirac family on the transition and no spinor-bundle identification acro",
+   "provenance": "NATIVE",
+   "dependency": "T7780",
+   "evidence": "evidence98.json#ops/fold-index-family",
+   "note": "index change across the fold"
+  },
+  {
+   "task": "T7869",
+   "class": "NOT_DERIVED",
+   "label": "ANOMALY_TRACES_VECTOR_LIKE[E8 carrier class 2 adjoint 248 on the carrier torus: 13 weights of a rank-2 torus; mixed-gravitational traces [0, 0], nonzero cubic traces 0/4; CHIRALITY_NOT_DERIVED: chirality assignment not derived, traces evaluated with the declared assignment]",
+   "provenance": "NATIVE",
+   "dependency": "T7843",
+   "evidence": "evidence98.json#ops/sm-anomaly-derived",
+   "note": "anomalies on derived weights"
+  },
+  {
+   "task": "T7870",
+   "class": "NOT_DERIVED",
+   "label": "INDEX_ACTION_NOT_DEFINED[fold: S96/S97 supply a fixed-point-free fold description and a Z2 orientation datum, but no finite group action on the fold geometry, no spinor-bundle lift and no equivariant Dirac operator; the free-action theorem is not applied]",
+   "provenance": "NATIVE",
+   "dependency": "T7856-T7869",
+   "evidence": "evidence98.json#ops/fold-index-free-quotient",
+   "note": "block G verdict"
+  },
+  {
+   "task": "T7871",
+   "class": "PROVEN",
+   "label": "SST98_STRICT[0/9 arrows closed; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, E8 chain false]; AD-97 NOT YET; AD-85 pending]",
+   "provenance": "NATIVE",
+   "dependency": "T7736-T7870",
+   "evidence": "evidence98.json#sst/STRICT",
+   "note": "SST98Inputs: same-run typed results with hashes"
+  },
+  {
+   "task": "T7872",
+   "class": "PROVEN",
+   "label": "SST98_STRICT[0/9 arrows closed; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, E8 chain false]; AD-97 NOT YET; AD-85 pending]",
+   "provenance": "NATIVE",
+   "dependency": "T7871",
+   "evidence": "evidence98.json#sst/STRICT",
+   "note": "MathTool pipeline runner (Session98Pipeline.bind)"
+  },
+  {
+   "task": "T7873",
+   "class": "PROVEN",
+   "label": "SST98_FIXTURE[0/9 arrows closed; terminal FIXTURE_ONLY[no verdict]; COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, E8 chain false]; AD-97 NOT YET; AD-85 pending]",
+   "provenance": "FIXTURE",
+   "dependency": "T7871",
+   "evidence": "evidence98.json#sst/FIXTURE",
+   "note": "fixture gate separated; cannot close"
+  },
+  {
+   "task": "T7874",
+   "class": "NOT_DERIVED",
+   "label": "fold->Q (shared-vertex gluing): OPEN NATIVE GLUING_ABSENT[intertwining fails on 0 pair(s), 276 undecided][16 complexes, 17 Q co; Q->A3 (native selector): OPEN NATIVE A3_NOT_SELECTED[missing selector: no native map fold/Q history -> star configuratio",
+   "provenance": "NATIVE",
+   "dependency": "T7830,T7834",
+   "evidence": "evidence98.json#sst/STRICT",
+   "note": "fold -> Q, Q -> A3 open"
+  },
+  {
+   "task": "T7875",
+   "class": "NOT_DERIVED",
+   "label": "A3->finite spectral data: OPEN NATIVE A3_FINITE_MAP_NOT_DERIVED[no native map from the A3 filtration / star configuration; finite->SM objects (E8 chain): OPEN NATIVE EMBEDDING_NOT_DERIVED[22/87 carrier classes reach a subalgebra containing A2 + A1 (",
+   "provenance": "NATIVE",
+   "dependency": "T7835,T7854",
+   "evidence": "evidence98.json#sst/STRICT",
+   "note": "A3 -> finite, finite -> SM open"
+  },
+  {
+   "task": "T7876",
+   "class": "CONDITIONAL",
+   "label": "mode->fold (rank R1-R5, identification): OPEN DERIVED RANK_THEOREM_R1_R4[n = 3: R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <; fold->post-fold carrier (KK): OPEN SOURCE_CONDITIONAL CARRIER_PRESERVED[K_{4,1},SOURCE_CONDITIONAL[GR_BULK,KK,circle,isometry; carrier->re-trigger (nu bridge): OPEN SOURCE_CONDITIONAL NU_TRIGGER_CONDITIONAL[RVM,k=4->3,local collapse law absent][exchange i; re-tr",
+   "provenance": "NATIVE",
+   "dependency": "T7770,T7780,T7795,T7810,T7870",
+   "evidence": "evidence98.json#sst/STRICT",
+   "note": "rank, carrier, trigger, cascade, index"
+  },
+  {
+   "task": "T7877",
+   "class": "CONDITIONAL",
+   "label": "SST98_STRICT[0/9 arrows closed; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, E8 chain false]; AD-97 NOT YET; AD-85 pending]",
+   "provenance": "NATIVE",
+   "dependency": "T7871-T7876",
+   "evidence": "evidence98.json#sst/STRICT",
+   "note": "STRICT terminal unchanged"
+  },
+  {
+   "task": "T7878",
+   "class": "CONDITIONAL",
+   "label": "SST98_SPLIT_ALL[1/9 arrows closed; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, E8 chain false]; AD-97 NOT YET; AD-85 pending]",
+   "provenance": "NATIVE",
+   "dependency": "T7877",
+   "evidence": "evidence98.json#sst/SPLIT_ALL",
+   "note": "SPLIT_ALL separate record (AD-85)"
+  },
+  {
+   "task": "T7879",
+   "class": "NOT_DERIVED",
+   "label": "SST98_STRICT[0/9 arrows closed; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]; COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, E8 chain false]; AD-97 NOT YET; AD-85 pending]",
+   "provenance": "NATIVE",
+   "dependency": "T7874,T7875",
+   "evidence": "evidence98.json#sst/STRICT",
+   "note": "common origin"
+  },
+  {
+   "task": "T7880",
+   "class": "PROVEN",
+   "label": "MAVEN_S98[9 chunks, 218 tests on groupimp tree 3a4937f95053; all1880 known pre-existing NPE]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/MAVEN_S98.json",
+   "note": "S97..S70 regression on typed results (FINAL tree)"
+  },
+  {
+   "task": "T7881",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/CORRECTIONS_S98.md]",
+   "provenance": "NATIVE",
+   "dependency": "T7726",
+   "evidence": "docs/audit/CORRECTIONS_S98.md",
+   "note": "errata propagated"
+  },
+  {
+   "task": "T7882",
+   "class": "PROVEN",
+   "label": "VERIFY98[147/147 checks, mutants 97/97]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/VERIFY98.json",
+   "note": "mutation suite"
+  },
+  {
+   "task": "T7883",
+   "class": "CONDITIONAL",
+   "label": "FILE[docs/audit/evidence/session98/evidence98.json]",
+   "provenance": "NATIVE",
+   "dependency": "T7807",
+   "evidence": "docs/audit/evidence/session98/evidence98.json",
+   "note": "fold-avalanche byte-identical and reproduced by the cascade FIXTURE; adapters not re-routed (legacy builders kept)"
+  },
+  {
+   "task": "T7884",
+   "class": "PROVEN",
+   "label": "MAVEN_S98[9 chunks, 218 tests on groupimp tree 3a4937f95053; all1880 known pre-existing NPE]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/MAVEN_S98.json",
+   "note": "Maven on FINAL tree"
+  },
+  {
+   "task": "T7885",
+   "class": "PROVEN",
+   "label": "FILE[docs/audit/evidence/session98/CHECK_INDEPENDENT98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/CHECK_INDEPENDENT98.json",
+   "note": "independent checker"
+  },
+  {
+   "task": "T7886",
+   "class": "PROVEN",
+   "label": "VERIFY98[147/147 checks, mutants 97/97]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "docs/audit/evidence/session98/VERIFY98.json",
+   "note": "verifier"
+  },
+  {
+   "task": "T7887",
+   "class": "PROVEN",
+   "label": "FILE[tools/session98/reproduce98.sh]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "tools/session98/reproduce98.sh",
+   "note": "reproduction + coverage"
+  },
+  {
+   "task": "T7888",
+   "class": "PROVEN",
+   "label": "FILE[tools/session98/reproduce98.sh]",
+   "provenance": "NATIVE",
+   "dependency": "T7887",
+   "evidence": "tools/session98/reproduce98.sh",
+   "note": "fixpoint"
+  },
+  {
+   "task": "T7889",
+   "class": "PROVEN",
+   "label": "FILE[RELEASE_S98.json]",
+   "provenance": "NATIVE",
+   "dependency": "-",
+   "evidence": "RELEASE_S98.json",
+   "note": "release artefacts"
+  },
+  {
+   "task": "T7890",
+   "class": "PROVEN",
+   "label": "FILE[SESSION98_HANDOFF.md]",
+   "provenance": "NATIVE",
+   "dependency": "T7889",
+   "evidence": "SESSION98_HANDOFF.md",
+   "note": "handoff; next T7891, AD-200"
+  }
+ ]
+}
